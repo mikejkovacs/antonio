@@ -135,3 +135,52 @@ prog_cdcp,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,
 prog_cdcp,req_no_other_dental_coverage,et_cdcp_application_form,true,true,,,,,,Declared on application,initial_application,high,
 prog_cdcp,req_consent_release_information,et_cdcp_application_form,true,true,,,,,,Application form signature,initial_application,high,
 prog_cdcp,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,18,,,Care Receiver is an adult unable to self-sign,Held by representative,initial_application,high,
+prog_ssah,req_applicant_name,et_ssah_application_form,true,true,,,,,,SSAH application form,initial_application,high,
+prog_ssah,req_applicant_dob,et_ssah_application_form,true,true,,,,,,SSAH application form,initial_application,high,
+prog_ssah,req_applicant_dob,et_birth_certificate,true,false,,,,,If MCCSS requests age verification,Held by family,initial_application,medium,
+prog_ssah,req_applicant_address,et_ssah_application_form,true,true,,,,,,SSAH application form,initial_application,high,
+prog_ssah,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Submitted with application,initial_application,high,
+prog_ssah,req_consent_release_information,et_ssah_application_form,true,true,,,,,,Application signature,initial_application,high,
+prog_ssah,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,true,12,,,,,Attached to SSAH application,initial_application,high,Most common path — a paediatrician's letter is typically sufficient
+prog_ssah,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,false,60,,,,,Attached to SSAH application,initial_application,high,Accepted alternate — a psychoed produced for IEP or DSO can be reused
+prog_ssah,req_funding_plan,et_ssah_application_form,true,true,,,,,,Captured within the application form (requested services and amounts),initial_application,high,
+prog_ssah,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,Submitted via MyDirectPlan or paper claim forms,triggered_event,high,
+prog_acsd,req_applicant_name,et_acsd_application_form,true,true,,,,,,ACSD application form,initial_application,high,
+prog_acsd,req_applicant_dob,et_acsd_application_form,true,true,,,,,,ACSD application form,initial_application,high,
+prog_acsd,req_applicant_dob,et_birth_certificate,true,false,,,,,If MCCSS requests age verification,Held by family,initial_application,medium,
+prog_acsd,req_applicant_address,et_acsd_application_form,true,true,,,,,,ACSD application form,initial_application,high,
+prog_acsd,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Submitted with application,initial_application,high,
+prog_acsd,req_consent_release_information,et_acsd_application_form,true,true,,,,,,Application signature,initial_application,high,
+prog_acsd,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,true,12,,,,,Attached to ACSD application,initial_application,high,Letter from regulated health professional
+prog_acsd,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,false,60,,,,,Attached to ACSD application,initial_application,high,Accepted alternate
+prog_acsd,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,Submitted with application,initial_application,high,Household income test ≤ $76,920 (2026 threshold)
+prog_acsd,req_financial_eligibility,et_financial_disclosure_documents,true,false,12,,,,,Submitted with application if NOA insufficient,initial_application,medium,Alternate when NOA alone doesn't capture full picture
+prog_oap_foundational,req_applicant_name,et_oap_registration,true,true,,,,,,AccessOAP registration,initial_application,high,
+prog_oap_foundational,req_applicant_dob,et_oap_registration,true,true,,,,,,AccessOAP registration,initial_application,high,
+prog_oap_foundational,req_applicant_dob,et_birth_certificate,true,false,,,,,,Held by family,initial_application,medium,
+prog_oap_foundational,req_applicant_address,et_oap_registration,true,true,,,,,,AccessOAP registration,initial_application,high,
+prog_oap_foundational,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Submitted with registration,initial_application,high,
+prog_oap_foundational,req_consent_release_information,et_oap_registration,true,true,,,,,,Registration signature,initial_application,high,
+prog_oap_foundational,req_autism_diagnosis,et_autism_diagnosis_letter,true,true,,,,,,Submitted to AccessOAP at registration,initial_application,high,Primary path
+prog_oap_foundational,req_autism_diagnosis,et_psychoed_assessment,true,false,60,,,,,Submitted to AccessOAP at registration,initial_application,medium,Accepted alternate if the psychoed contains a written autism diagnosis from a qualified clinician
+prog_oap_core,req_applicant_name,et_oap_registration,true,true,,,,,,On file via AccessOAP,initial_application,high,Cascade from registration
+prog_oap_core,req_applicant_dob,et_oap_registration,true,true,,,,,,On file via AccessOAP,initial_application,high,Cascade
+prog_oap_core,req_applicant_address,et_oap_registration,true,true,,,,,,On file via AccessOAP,initial_application,high,Cascade
+prog_oap_core,req_autism_diagnosis,et_autism_diagnosis_letter,true,true,,,,,,On file via AccessOAP,initial_application,high,Cascade
+prog_oap_core,req_consent_release_information,et_oap_registration,true,true,,,,,,On file via AccessOAP,initial_application,high,Cascade
+prog_oap_core,req_oap_determination_of_needs,et_oap_core_funding_decision,true,true,,,,,,Determination of Needs result captured in funding decision,assessment_phase,high,
+prog_oap_core,req_funding_plan,et_oap_core_funding_decision,true,true,,,,,,Approved expense categories captured in funding decision,assessment_phase,high,
+prog_oap_core,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,Submitted via AccessOAP claim portal,triggered_event,high,
+prog_enhanced_respite,req_applicant_name,et_mftd_assessment,true,true,,,,,,MFTD assessment record,initial_application,medium,
+prog_enhanced_respite,req_applicant_dob,et_mftd_assessment,true,true,,,,,,MFTD assessment record,initial_application,medium,
+prog_enhanced_respite,req_applicant_address,et_mftd_assessment,true,true,,,,,,MFTD assessment record,initial_application,medium,
+prog_enhanced_respite,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Submitted with application,initial_application,medium,
+prog_enhanced_respite,req_medically_fragile_technology_dependent,et_mftd_assessment,true,true,,,,,,Ontario Health atHome MFTD assessment,assessment_phase,medium,Eligibility-determining
+prog_enhanced_respite,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,Submitted via designated claim channel,triggered_event,medium,
+prog_iep,req_applicant_name,et_iep_document,true,true,,,,,,IEP document,initial_application,high,
+prog_iep,req_applicant_name,et_iprc_statement_of_decision,true,false,,,,,,IPRC decision document,initial_application,high,
+prog_iep,req_applicant_dob,et_iep_document,true,true,,,,,,IEP document,initial_application,high,
+prog_iep,req_applicant_dob,et_birth_certificate,true,false,,,,,Used at school enrollment,Held by family / school,initial_application,medium,
+prog_iep,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,true,60,,,,,Submitted as supporting documentation to IPRC,assessment_phase,high,"School-board psychoed is the most common route (free but waitlisted); privately-obtained psychoed ($3,000–$4,500) accelerates."
+prog_iep,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,false,12,,,,,Submitted as supporting documentation to IPRC,assessment_phase,medium,Alternate — doctor reports and similar can support IPRC identification even without a full psychoed
+prog_iep,req_iprc_identification,et_iprc_statement_of_decision,true,true,,,,,,IPRC formal meeting,assessment_phase,high,Procedural identification under Education Act
