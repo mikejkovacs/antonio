@@ -1,8 +1,11 @@
 # Caregiver Exploration — Data Schema (Layer One)
 
-**Version:** 0.5 (adds `professional_certification` to the category enum)
+**Version:** 0.6 (adds `acquisition_model` column to Programs)
 **Scope:** Federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
 **Purpose:** Describe the programs and what each requires, in a Layer-one neutral way — true for any applicant, not specific to any family. Designed so Layer two (per-family projection) can be added later without restructuring.
+
+**Changes since v0.5:**
+- Added `acquisition_model` enum column to `programs` (Table 1). Distinguishes *entitlement* programs (qualify → receive) from *discretionary_allocation* programs (qualify → enter a queue or pool, may not receive, or may receive less than the maximum) from *gateway* programs (eligibility itself is the benefit because it unlocks downstream programs). This was surfaced before the full population pass began because the question "what will I actually get" vs "what might I get" is one of the most important framings for a family navigating the cobble, and burying it in `notes` would have made the distinction informal and inconsistent. Backfilled `prog_dtc` as `entitlement`. If a program turns out to need a fourth value during population (e.g. a hybrid core/focused funding structure), the enum will be extended at that point.
 
 **Changes since v0.4:**
 - Added `professional_certification` to the `category` enum used by both Requirements (Table 2) and Evidence Types (Table 3). Captures requirements/artifacts whose substance is *a qualified professional's attestation* (signature, credentials), distinct from the content being attested (`functional_assessment`, `proof_of_disability`, etc.) and from `produced_by` (which records who *makes* the artifact). The DTC's `req_practitioner_certification`, `req_practitioner_credentials`, and `et_t2201_part_b` already use this value; this change brings the schema doc in line with the populated sample data. Expected to recur across DSO, ODSP, ACSD, OAP, SSAH and any other program with a clinical sign-off gate.
@@ -63,6 +66,7 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `jurisdiction` | enum | yes | `federal` / `provincial_on` (Ontario-specific in v1; province field allows extension) |
 | `administering_body` | string | yes | Department or agency (e.g. `MCCSS`, `CRA`, `ESDC`, `Ministry of Education`) |
 | `program_type` | enum | yes | `income_support` / `reimbursement_funding` / `tax_credit` / `savings_vehicle` / `service_eligibility_gateway` / `direct_service` / `education` |
+| `acquisition_model` | enum | yes | `entitlement` (eligibility confirmed → benefit follows; "what I get") / `discretionary_allocation` (eligibility confirmed → enter queue or pool, may not receive or may receive less than maximum; "what I may get") / `gateway` (eligibility itself is the benefit because it unlocks downstream programs) |
 | `age_min` | integer | no | Youngest age eligible. `null` = no minimum (e.g. `0`) |
 | `age_max` | integer | no | Oldest age eligible. `null` = no maximum |
 | `gateway_program_id` | string | no | If this program requires eligibility in a *gateway* program (e.g. RDSP requires DTC), the program_id of the gateway. `null` if no upstream gateway. |
@@ -82,6 +86,8 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `notes` | string | no | Free text |
 
 ### Notes on key columns
+
+**`acquisition_model`** captures the family-facing distinction between *what you get* and *what you may get*. `entitlement` programs deliver the benefit once eligibility is confirmed (DTC, ODSP, RDSP grants, CDB, CDB-child, CDCP, Passport baseline, IEP services, ACSD where qualifying triggers a rate). `discretionary_allocation` programs put qualifying applicants into a queue or pool where receipt depends on available funding, MCCSS prioritisation, or per-application assessment of need (Passport full, SSAH, OAP focused funding where applicable). `gateway` describes programs whose only "benefit" is conferring eligibility status that unlocks other programs (DSO). The distinction matters because a family deserves to know in advance whether their effort produces a near-certain outcome or a contingent one. It is *not* a substitute for `is_means_tested` or `gateway_program_id` — those answer different questions.
 
 **`gateway_program_id`** is the link that creates the dependency cascade. Most federal programs point at `prog_dtc`; most provincial adult-side programs point at `prog_dso`. Child-side programs and the gateways themselves have `null` here. This is *not* a generic foreign key — it specifically captures "what must this person already be enrolled in for this program to be reachable."
 
@@ -249,8 +255,8 @@ When Layer two is built, the five Layer-one tables don't change. The new tables 
 
 ---
 
-## Status after v0.5
+## Status after v0.6
 
-Schema is four source tables, two derived views. Evidence Types is first-class. Reuse principle is structural. The three-way join (`program_requirement_evidence`) replaces what were two separate joins, because per-program acceptance of evidence types is a real-world fact that needed structural support. The `category` enum now includes `professional_certification`, surfaced during the DTC sample pass and expected to recur across every program with a clinical sign-off gate.
+Schema is four source tables, two derived views. Evidence Types is first-class. Reuse principle is structural. The three-way join (`program_requirement_evidence`) replaces what were two separate joins, because per-program acceptance of evidence types is a real-world fact that needed structural support. The `category` enum includes `professional_certification`. The `programs` table now carries `acquisition_model`, distinguishing entitlement programs from discretionary-allocation programs from gateways — a family-facing distinction surfaced before the full population pass so it stays structural rather than note-buried.
 
-DTC sample is populated and validates. Proceeding to the full Layer-one population pass across the remaining ~13 programs.
+DTC sample is populated, backfilled to `entitlement` under the new column, and validates. Proceeding to the full Layer-one population pass across the remaining ~13 programs, starting with the provincial adult-side cluster (DSO, Passport baseline, Passport full, ODSP).
