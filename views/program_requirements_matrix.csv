@@ -1,16 +1,19 @@
-requirement_id,name,category,prog_dtc,prog_dso,count
-req_applicant_name,Legal name of the person with the disability,identification,M,M,2
-req_applicant_dob,Date of birth of the person with the disability,demographics,M,M,2
-req_applicant_address,Mailing address of the person with the disability,demographics,M,M,2
-req_legal_authority_to_represent,Legal authority to act on behalf of the Care Receiver, guardianship order,M*,M*,2
-req_practitioner_certification,Certification by a qualified medical practitioner,professional_certification,M,M,2
-req_diagnosis_or_clinical_history,Clinical history relevant to the disability,historical_documentation,M,M,2
-req_practitioner_credentials,Credentials of the certifying practitioner, profession,M,M,2
-req_consent_release_information,Consent to release medical or clinical information to the program administrator,consent,M,M,2
-req_applicant_sin,SIN of the person with the disability,identification,M,,1
-req_representative_name_sin,Name and SIN of the legal representative or person claiming the credit,identification,M*,,1
-req_functional_impact_description,Description of the functional impact of the disability,functional_assessment,M,,1
-req_proof_of_ontario_residency,Proof of current Ontario residency,demographics,,M,1
-req_proof_of_developmental_disability,Proof of developmental disability per Ontario criteria,proof_of_disability,,M,1
-req_adss_completion,Completion of the ADSS (Application for Developmental Services and Supports) intake,application_action,,M,1
-req_sis_a_completion,Completion of the SIS-A 2nd Edition (Supports Intensity Scale - Adult) assessment,functional_assessment,,M,1
+requirement_id,name,category,prog_dtc,prog_dso,prog_passport_baseline,count
+req_applicant_name,Legal name of the person with the disability,identification,M,M,M,3
+req_applicant_dob,Date of birth of the person with the disability,demographics,M,M,M,3
+req_applicant_address,Mailing address of the person with the disability,demographics,M,M,M,3
+req_legal_authority_to_represent,Legal authority to act on behalf of the Care Receiver, guardianship order,M*,M*,M*,3
+req_consent_release_information,Consent to release medical or clinical information to the program administrator,consent,M,M,M,3
+req_applicant_sin,SIN of the person with the disability,identification,M,,M,2
+req_practitioner_certification,Certification by a qualified medical practitioner,professional_certification,M,M,,2
+req_diagnosis_or_clinical_history,Clinical history relevant to the disability,historical_documentation,M,M,,2
+req_practitioner_credentials,Credentials of the certifying practitioner, profession,M,M,,2
+req_proof_of_ontario_residency,Proof of current Ontario residency,demographics,,M,M*,2
+req_proof_of_developmental_disability,Proof of developmental disability per Ontario criteria,proof_of_disability,,M,M,2
+req_representative_name_sin,Name and SIN of the legal representative or person claiming the credit,identification,M*,,,1
+req_functional_impact_description,Description of the functional impact of the disability,functional_assessment,M,,,1
+req_adss_completion,Completion of the ADSS (Application for Developmental Services and Supports) intake,application_action,,M,,1
+req_sis_a_completion,Completion of the SIS-A 2nd Edition (Supports Intensity Scale - Adult) assessment,functional_assessment,,M,,1
+req_funding_plan,Submission of a program funding plan,application_action,,,M,1
+req_pmf_designation,Designation of a Person Managing Funds (or equivalent funds-management role),application_action,,,M,1
+req_receipts_submission_reimbursement,Submission of receipts and invoices for reimbursement of eligible expenses,application_action,,,M,1

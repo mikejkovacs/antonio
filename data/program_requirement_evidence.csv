@@ -32,3 +32,17 @@ prog_dso,req_practitioner_credentials,et_psychoed_assessment,true,true,60,,,,,Ca
 prog_dso,req_diagnosis_or_clinical_history,et_psychoed_assessment,true,true,60,,,,,Narrative sections of the psychoed report,initial_application,high,
 prog_dso,req_adss_completion,et_adss_report,true,true,,,,,,Completed during DSO intake,assessment_phase,high,~3-hour interview
 prog_dso,req_sis_a_completion,et_sis_a_report,true,true,,,,,,Completed during DSO intake,assessment_phase,high,~3-hour interview; standardised by AAIDD
+prog_passport_baseline,req_applicant_name,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
+prog_passport_baseline,req_applicant_name,et_dso_eligibility_letter,true,false,,,,,Name carried over from DSO record,On file via DSO,initial_application,high,Cascade — the DSO letter already carries the applicant's identifying information
+prog_passport_baseline,req_applicant_dob,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
+prog_passport_baseline,req_applicant_dob,et_dso_eligibility_letter,true,false,,,,,DOB carried over from DSO record,On file via DSO,initial_application,high,Cascade
+prog_passport_baseline,req_applicant_address,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
+prog_passport_baseline,req_applicant_sin,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,medium,"SIN requirement at Passport intake confirmed unclear at desk-research level; the PMF's banking info is the primary payment vector. Leaving as required pending direct confirmation."
+prog_passport_baseline,req_proof_of_ontario_residency,et_dso_eligibility_letter,true,true,,,,,Inherited from DSO confirmation,On file via DSO,initial_application,high,Cascade — DSO eligibility already establishes Ontario residency
+prog_passport_baseline,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative; verified by Passport agency,initial_application,high,
+prog_passport_baseline,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative,initial_application,medium,
+prog_passport_baseline,req_consent_release_information,et_passport_service_agreement,true,true,,,,,,Passport service agreement signature,initial_application,high,
+prog_passport_baseline,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,Reviewed by Passport agency,initial_application,high,Cascade — Passport does NOT re-evaluate disability; DSO letter is dispositive
+prog_passport_baseline,req_pmf_designation,et_passport_service_agreement,true,true,,,,,,Captured on service agreement,initial_application,high,
+prog_passport_baseline,req_funding_plan,et_passport_funding_plan,true,true,,,,,,Submitted via local Passport coordinator,initial_application,high,Developed with Passport coordinator; refreshed as needs change
+prog_passport_baseline,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Submitted via Passport eCLAIM, MyDirectPlan, or manual claim forms",triggered_event,high,"Ongoing throughout the funding year; current MCCSS rule sets a deadline of 31 March of the year following the expense"
