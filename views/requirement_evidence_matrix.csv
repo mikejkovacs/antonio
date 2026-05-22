@@ -1,0 +1,8 @@
+evidence_type_id,name,category,req_applicant_name,req_applicant_sin,req_applicant_dob,req_applicant_address,req_representative_name_sin,req_legal_authority_to_represent,req_functional_impact_description,req_practitioner_certification,req_diagnosis_or_clinical_history,req_practitioner_credentials,req_consent_release_information,count
+et_t2201_part_a,T2201 Part A — applicant information, SIN,P,P,P,P,P,,,,,,P,6
+et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,4
+et_birth_certificate,Provincial birth certificate,identification,A,,A,,,,,,,,,2
+et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,1
+et_power_of_attorney_personal_care,Power of Attorney for personal care,legal_authority,,,,,,P,,,,,,1
+et_guardianship_order,Court order for guardianship of an adult,legal_authority,,,,,,A,,,,,,1
+et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,,,,,,,,,,,,0

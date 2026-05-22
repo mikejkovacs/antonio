@@ -1,0 +1,16 @@
+program_id,requirement_id,evidence_type_id,is_mandatory,is_primary,recency_required_months,applies_when_age_min,applies_when_age_max,applies_when_diagnosis_category,applies_when_other_condition,where_submitted,submission_stage,confidence,notes
+prog_dtc,req_applicant_name,et_t2201_part_a,true,true,,,,,,T2201 Part A,initial_application,high,
+prog_dtc,req_applicant_name,et_birth_certificate,true,false,,,,,If CRA requests verification of identity,,initial_application,medium,CRA may request supporting identity documents; usually not required at initial submission
+prog_dtc,req_applicant_sin,et_t2201_part_a,true,true,,,,,,T2201 Part A,initial_application,high,
+prog_dtc,req_applicant_sin,et_sin_record,true,false,,,,,If CRA requests verification of SIN,,initial_application,medium,
+prog_dtc,req_applicant_dob,et_t2201_part_a,true,true,,,,,,T2201 Part A,initial_application,high,
+prog_dtc,req_applicant_dob,et_birth_certificate,true,false,,,,,If CRA requests verification,,initial_application,medium,
+prog_dtc,req_applicant_address,et_t2201_part_a,true,true,,,,,,T2201 Part A,initial_application,high,
+prog_dtc,req_representative_name_sin,et_t2201_part_a,true,true,,,,,Only if applicant is a minor or has a legal representative,T2201 Part A representative section,initial_application,high,Conditional — applies when the Care Receiver is a minor or unable to self-sign
+prog_dtc,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,18,,,Only if applicant is an adult unable to self-sign,Not submitted to CRA but held by representative for verification if challenged,initial_application,medium,Parental authority is implicit for minors. POA is the most common artifact for adults; guardianship order is the alternative path for adults who become incapable without prior POA.
+prog_dtc,req_legal_authority_to_represent,et_guardianship_order,true,false,,18,,,Only if applicant is an adult unable to self-sign,Not submitted to CRA but held by representative,initial_application,medium,Alternative to POA when POA was never executed and the adult is incapable
+prog_dtc,req_functional_impact_description,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,Core eligibility requirement. Must use CRA's specific language: 'markedly restricted', 'all or substantially all of the time' (90%+), 'even with appropriate devices/medication/therapy', 12+ months duration.
+prog_dtc,req_practitioner_certification,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,
+prog_dtc,req_practitioner_credentials,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,
+prog_dtc,req_diagnosis_or_clinical_history,et_t2201_part_b,true,true,,,,,,T2201 Part B (narrative sections),initial_application,medium,Captured within Part B; not a separate document
+prog_dtc,req_consent_release_information,et_t2201_part_a,true,true,,,,,,T2201 Part A signature line,initial_application,medium,Consent is implicit in submission
