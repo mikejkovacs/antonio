@@ -83,3 +83,55 @@ prog_odsp,req_practitioner_credentials,et_odsp_ddp_health_status,true,true,,,,,N
 prog_odsp,req_diagnosis_or_clinical_history,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,HSR narrative sections,assessment_phase,high,Conditional.
 prog_odsp,req_functional_impact_description,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ADL form,assessment_phase,medium,"ODSP's functional language differs from CRA's; the ADL form structures the answers."
 prog_odsp,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,Reviewed by caseworker,initial_application,high,"Bank statements, income records, asset declarations; caseworker collects what they need to verify $40k asset cap and earnings exemption rules"
+prog_rdsp,req_applicant_name,et_rdsp_account_documentation,true,true,,,,,,Bank account-opening documentation,initial_application,high,
+prog_rdsp,req_applicant_name,et_dtc_approval_notice,true,false,,,,,Carried over from DTC record,On CRA file,initial_application,high,Cascade — the DTC notice carries beneficiary identification
+prog_rdsp,req_applicant_sin,et_rdsp_account_documentation,true,true,,,,,,Account-opening documentation,initial_application,high,
+prog_rdsp,req_applicant_sin,et_cra_notice_of_assessment,true,false,,,,,,On CRA file,initial_application,high,Alternate
+prog_rdsp,req_applicant_dob,et_rdsp_account_documentation,true,true,,,,,,Account-opening documentation,initial_application,high,
+prog_rdsp,req_applicant_dob,et_dtc_approval_notice,true,false,,,,,,On CRA file,initial_application,high,Cascade
+prog_rdsp,req_applicant_address,et_rdsp_account_documentation,true,true,,,,,,Account-opening documentation,initial_application,high,
+prog_rdsp,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_rdsp,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,,Verified by CRA at grant/bond calculation,initial_application,high,Cascade — RDSP does NOT re-evaluate disability
+prog_rdsp,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Annual filing required for grant/bond income test
+prog_rdsp,req_open_rdsp_plan,et_rdsp_account_documentation,true,true,,,,,,At participating financial institution,initial_application,high,
+prog_rdsp,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,18,,,Care Receiver is an adult unable to self-sign as plan holder,Held by representative,initial_application,high,
+prog_rdsp,req_legal_authority_to_represent,et_guardianship_order,true,false,,18,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative,initial_application,medium,
+prog_cdb,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb,req_applicant_name,et_dtc_approval_notice,true,false,,,,,,On CRA file,initial_application,high,Cascade
+prog_cdb,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb,req_applicant_dob,et_dtc_approval_notice,true,false,,,,,,On CRA file,initial_application,high,Cascade
+prog_cdb,req_applicant_address,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,,On CRA file,initial_application,high,Cascade — automatic enrollment driver
+prog_cdb,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Annual return required to maintain payment
+prog_cdb,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative,initial_application,high,
+prog_cdb_child,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,Child captured on parent's CCB file at CRA,initial_application,high,
+prog_cdb_child,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,medium,Child SIN often issued at birth via Newborn Registration Service
+prog_cdb_child,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb_child,req_applicant_dob,et_dtc_approval_notice,true,false,,,,,,On CRA file,initial_application,high,Cascade
+prog_cdb_child,req_applicant_address,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb_child,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdb_child,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,,On CRA file,initial_application,high,Cascade — automatic enrollment driver
+prog_cdb_child,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Parent's return drives CCB and therefore CDB-child
+prog_cdb_child,req_receiving_canada_child_benefit,et_cra_notice_of_assessment,true,true,,,,,,CCB amounts shown on NOA,initial_application,high,
+prog_cwb_disability,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_applicant_address,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,,On CRA file,annual_renewal,high,Cascade
+prog_cwb_disability,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,
+prog_cwb_disability,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,"Must show $1,150+ working income to qualify; phase-out at higher AFNI"
+prog_cdcp,req_applicant_name,et_cdcp_application_form,true,true,,,,,,CDCP application form,initial_application,high,
+prog_cdcp,req_applicant_name,et_cra_notice_of_assessment,true,false,,,,,,On CRA file,initial_application,high,Alternate/verification
+prog_cdcp,req_applicant_sin,et_cdcp_application_form,true,true,,,,,,CDCP application form,initial_application,high,
+prog_cdcp,req_applicant_dob,et_cdcp_application_form,true,true,,,,,,CDCP application form,initial_application,high,
+prog_cdcp,req_applicant_address,et_cdcp_application_form,true,true,,,,,,CDCP application form,initial_application,high,
+prog_cdcp,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cdcp,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,Priority-access route for under-65 adults,On CRA file,initial_application,high,Cascade — DTC is the priority enrollment route
+prog_cdcp,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Required annually for income confirmation
+prog_cdcp,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,initial_application,high,"AFNI threshold: full coverage <$70k, partial $70k–$89,999, ineligible $90k+"
+prog_cdcp,req_no_other_dental_coverage,et_cdcp_application_form,true,true,,,,,,Declared on application,initial_application,high,
+prog_cdcp,req_consent_release_information,et_cdcp_application_form,true,true,,,,,,Application form signature,initial_application,high,
+prog_cdcp,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,18,,,Care Receiver is an adult unable to self-sign,Held by representative,initial_application,high,
