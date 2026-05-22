@@ -1,0 +1,133 @@
+# Layer One — Findings After Full Population
+
+**Status as of this writing.** Schema v0.6. 16 programs, 31 requirements, 35 evidence types, 185 join rows. Validation passing. All commits since `df4bb17` (initial DTC-only state) are per-batch and per-program where appropriate.
+
+This note is a reflective pass over the populated data. The point is to find out what the model is actually showing — what surprised me, what hypotheses held, and where the data is telling a different story than the README's prior text.
+
+---
+
+## Top requirements by program-count
+
+| Count | Requirement |
+|---|---|
+| 16 | `req_applicant_name` |
+| 16 | `req_applicant_dob` |
+| 15 | `req_applicant_address` |
+| 10 | `req_consent_release_information` |
+| 9 | `req_applicant_sin` |
+| 8 | `req_legal_authority_to_represent` |
+| 8 | `req_proof_of_ontario_residency` |
+| 5 | `req_receipts_submission_reimbursement` |
+| 5 | `req_dtc_approval_status` |
+| 5 | `req_canadian_residency_tax_purposes` |
+
+The top three are unsurprising. They tell us nothing strategic — every program needs an applicant's name and DOB. The structural reality is captured but it isn't insight.
+
+The interesting band is 5-9. Address-at-15 is universal-minus-IEP because school records handle that one implicitly. SIN-at-9 is the federal-cluster signature. Consent-at-10 spans all programs that touch clinical information. Receipts-submission, DTC-approval-status, and Canadian-tax-residency clustering at 5 each is the federal cascade revealed structurally: every program that piggybacks on the DTC needs the same three things — the DTC approval, a filed return, and tax residency. That's the navigable shape of the federal half of the cobble.
+
+The provincial cobble doesn't have an equivalent triple. `req_proof_of_ontario_residency` at 8 covers every provincial program, but the disability-proof requirement is *fragmented across three* (`req_proof_of_developmental_disability`, `req_proof_of_substantial_disability`, `req_proof_of_child_disability_functional_needs`) because each program family has its own criterion. That fragmentation is real, not an artifact of how I modeled it.
+
+---
+
+## Top evidence types by requirement-count
+
+| Count | Evidence Type |
+|---|---|
+| 8 | `et_cra_notice_of_assessment` |
+| 6 | `et_t2201_part_a` |
+| 6 | `et_psychoed_assessment` |
+| 6 | `et_passport_service_agreement` |
+| 6 | `et_cdcp_application_form` |
+| 5 | `et_adss_report` |
+| 5 | `et_dso_eligibility_letter` |
+| 5 | `et_odsp_application_form` |
+| 5 | `et_odsp_ddp_health_status` |
+| 5 | `et_rdsp_account_documentation` |
+
+This table is more interesting and warrants a wrinkle worth naming. The matrix counts **distinct requirements satisfied per evidence type**, not the cascade reach of an artifact across programs. Those are not the same thing.
+
+The CRA NOA tops the table at 8 because it carries identity, SIN, address, income, residency status, *and* CCB receipt — many different requirements, all in one document, across 5 federal programs. That's leverage of the swiss-army-knife kind: the single artifact does many jobs.
+
+Compare to `et_dtc_approval_notice` and `et_dso_eligibility_letter`, the two great cascade artifacts. Each cascades through 5 downstream programs — but within each program they typically satisfy only 1-3 requirements (the disability proof, sometimes name/DOB as alternates). So they don't dominate the distinct-requirements ranking. Their value is *cascade reach*, not *requirement diversity*. The model surfaces both kinds of leverage but the matrix view foregrounds the second. Worth noting if and when a UI is built — both views matter, and they answer different questions.
+
+The second band tells the composite-application-form story. T2201 Part A, the Passport service agreement, the CDCP application form, the ODSP application form, the ADSS report, and the RDSP account documentation are all program-specific composite artifacts that carry 5-6 requirements each (identification + DOB + address + SIN + consent + program-specific things). This is the structural shape of "intake forms" across the cobble — they look different but they do the same things.
+
+The psychoeducational assessment at 6 deserves a special note. It satisfies the disability proof for DSO (3 sub-requirements there: the proof itself, the practitioner certification, the practitioner credentials, plus diagnosis history), and serves as alternate evidence for SSAH, ACSD, OAP foundational, and IEP. **This is the single most leveraged piece of clinical evidence in the cobble.** It is also expensive ($2,000-$4,500 if privately obtained), and the routes to a free or subsidised one (school-board for IEP, OAP-funded if eligible, sometimes hospital-based) are non-obvious. If there is a single piece of paperwork around which a navigation product could organise high-value advice, it is this one.
+
+---
+
+## What held up
+
+**The bespoke-at-scale thesis.** The model now shows structurally that the same evidence satisfies many requirements. The CRA NOA at 8, the psychoed at 6, the cascade artifacts at 5 each — these aren't notional, they're countable. The whole point of the data model was to make this concrete, and it does.
+
+**The cascade pattern.** `is_enrollment_artifact = true` plus `produced_by_enrollment_in_program_id` was the right shape. The DSO cascade (Passport baseline, Passport full, ODSP) and the DTC cascade (RDSP, CDB, CDB-child, CWB-disability, CDCP) are expressed by the same mechanism with no special-casing.
+
+**The granularity rule.** The temptation to over-split requirements was real, especially around disability-proof variants. Following the rule — collapse where one artifact could satisfy multiple programs; split only when artifacts are structurally different — produced cleaner output. Three disability-proof requirements emerged (developmental / substantial / child-functional-needs / DTC status — actually four if you count the federal cascade), but each captures a genuinely different criterion. None are program-of-one.
+
+**The three-way join.** The most validating moment was modeling ODSP, where the DSO bypass means the same disability-proof requirement is satisfied either by `et_dso_eligibility_letter` (cascade) OR by `et_odsp_ddp_health_status` + `et_odsp_ddp_self_report` (DDP path). Two separate two-way joins could not have expressed that without contortion. The merge was justified.
+
+**Conditional-mandatory.** ODSP's DDP-path requirements are mandatory *if* the family doesn't use a bypass. Modeled via `applies_when_other_condition` and rendered as `M*` in the matrix. The cost: a slightly more complex matrix interpretation. The benefit: the data is honest. Worth it.
+
+## What strained or broke
+
+**`program_type` and `application_lifecycle` together didn't capture the entitlement-vs-allocation distinction.** Resolved by adding `acquisition_model` in v0.6 before the bulk population. In hindsight this was the most important structural addition during the population pass — the family-facing distinction between "what you get" and "what you may get" matters and would have been buried in `notes` without it.
+
+**The `category` enum lacked `professional_certification`.** Surfaced during the DTC sample (before this population pass) and added in v0.5. Recurred in DSO (psychoed certification), ODSP (DDP signing), IEP (psychoed for IPRC). Validated.
+
+**The one-program-per-row assumption needed two splits.** Passport (baseline / full) and OAP (foundational / core) both needed splitting because the `acquisition_model` differs within what is colloquially one program. The Passport split was easy. The OAP split was harder to justify until the data made it obvious — the same autism diagnosis gates two completely different family experiences. A single row would have hidden that.
+
+**IEP fit loosely but didn't break the schema.** No dollar value, no waitlist, no real "application" in the application-form sense. The Education Act entitlement shape is captured via `acquisition_model = entitlement` plus minimal evidence-type modeling for IPRC decision and IEP document. The slight awkwardness (the schema doesn't have a clean way to say "the application is a procedural referral, not a form submission") is acceptable for Layer one. Flagged for revisit if other entitlement-shaped programs accumulate.
+
+---
+
+## Surprises
+
+**The CRA NOA's quiet centrality.** I didn't expect the Notice of Assessment to come out at the top of the leverage table. It's not the artifact families think about — they think about T2201 or the psychoed or the DSO letter. But the NOA is what the entire federal cascade reads from. A practical implication: any navigation product that helps a family file taxes correctly and on time is doing far more leveraged work than its surface suggests.
+
+**The psychoed assessment is the central provincial artifact.** Six distinct requirements satisfied, across at least four programs, at a private cost of $2,000-$4,500. The school-board route is free but waitlisted; the OAP-funded route exists for autism families. Navigating which route a family takes is one of the highest-impact decisions for the provincial side of the cobble. The model surfaces this but no public source frames it that way.
+
+**The ODSP DDP is free and the T2201 isn't.** The disability adjudication processes look superficially parallel — both are clinical documents signed by qualified professionals — but ODSP DDP completion is free (clinicians bill the ministry directly) while T2201 is uninsured paperwork at $50-$300 per family per filing. This inversion (the program with more detailed clinical documentation has lower family cost) is a real fact of the cobble and isn't intuitive.
+
+**The CDB cascade is more important than it looks.** Once a DTC is approved and a tax return is filed, *four* federal benefits flow automatically: CDB (adult), CDB-child, CWB-disability supplement, and CDCP eligibility. There is no separate application for any of these. From a leverage perspective the DTC approval is even more valuable than the README characterised it as — and the binding constraint really is upstream DTC uptake, not any downstream complexity.
+
+**Enhanced Respite is documentary thin.** I went looking for clear program documentation and didn't find much. Confidence is medium throughout. This is itself a finding: a program that families rely on is poorly served by public-facing documentation. May be worth a direct verification pass before the model relies on the current rows.
+
+---
+
+## Strategic implications worth carrying forward
+
+These are observations about the *navigation problem* now that the data is populated. They are not product decisions.
+
+1. **The two cascades carry most of the leverage.** A family that has both the DTC approval and the DSO eligibility letter has, structurally, half of the cobble in hand. Targeting these two upstream artifacts is the highest-leverage move available.
+
+2. **The psychoed assessment is the single most reused clinical artifact.** Helping families route it correctly — through school, OAP, hospital, private — is a concrete and tractable value-add.
+
+3. **Discretionary-allocation programs are where the wait actually lives.** Passport full and OAP core both have multi-year waits as their steady state. SSAH is similar at lower amounts. From a family perspective these are very different from the entitlement programs that flow automatically — and the schema's `acquisition_model` makes that distinction visible without inspection.
+
+4. **There is no fragmented federal disability proof.** The DTC's functional criterion is the single federal gate. Provincial disability proofs are fragmented across DSO, ODSP, SSAH/ACSD, OAP, IEP — five different criteria for five (or six) different programs. The fragmentation is the actual fact, not a modeling artifact.
+
+5. **The bounded population's typical path-through is now legible.** DTC → federal cascade (RDSP, CDB-child during childhood; CDB-adult after 18; CDCP throughout; CWB-disability only if working). Provincial path: SSAH/ACSD/OAP through childhood and IEP through school; DSO at 16-18 transition; Passport baseline + (eventually) full and ODSP from 18. The transition window is where DSO entries cluster and where the highest-stakes pieces of paperwork are produced. That validates the README's framing of "16-22 transition" as the acquisition wedge.
+
+---
+
+## What this pass did not establish
+
+The model is correct *as far as desk research goes.* It is not validated against real caregivers, practitioners, or front-line workers. Every "confidence: high" row was sourced from official documentation; every "medium" row was inferred from credible secondary sources; everywhere I had doubt I marked it. But the binding constraint (CP2 in the README's kill checkpoints) remains real-caregiver access, and nothing this pass produced changes that.
+
+The model is also *Ontario-specific* by construction. Federal programs apply nationally, but provincial paths are different in BC, Alberta, Quebec, etc. The schema generalises (the `jurisdiction` column allows for it) but no other province is populated.
+
+Finally, the model is *Layer one only*. No actual family is modeled. The cascade artifacts can be reasoned about abstractly, but until Layer two is built, the "this specific family has this DSO letter dated April 2023" reality is not captured. Layer two is the next structural step — but the deliberate choice was to validate Layer one first and accumulate population data before adding per-family state. That choice held up.
+
+---
+
+## Calls made during population that warrant your review
+
+A few decisions I made that aren't fully defensible from documentation alone and may want revisiting:
+
+- **OAP split into two programs.** Same argument as Passport. Defensible but a judgment call.
+- **Three disability-proof requirements** (developmental / substantial / child-functional-needs) plus the `req_dtc_approval_status` cascade. The granularity rule justifies the split but a future pass might consolidate one or two.
+- **Enhanced Respite confidence at medium.** Marked honestly; needs verification.
+- **`req_applicant_sin` not added to provincial child programs.** Confidence medium that they really don't need it. Could be wrong.
+- **`req_citizenship_or_status` not added at all.** Federal programs verify via CRA records; provincial programs handle it via residency documents. May warrant explicit modeling later.
+
+Stopping here for your review per the original instructions. Not proceeding to Layer two or any UI work without your input.
