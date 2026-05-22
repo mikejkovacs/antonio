@@ -14,3 +14,21 @@ prog_dtc,req_practitioner_certification,et_t2201_part_b,true,true,,,,,,T2201 Par
 prog_dtc,req_practitioner_credentials,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,
 prog_dtc,req_diagnosis_or_clinical_history,et_t2201_part_b,true,true,,,,,,T2201 Part B (narrative sections),initial_application,medium,Captured within Part B; not a separate document
 prog_dtc,req_consent_release_information,et_t2201_part_a,true,true,,,,,,T2201 Part A signature line,initial_application,medium,Consent is implicit in submission
+prog_dso,req_applicant_name,et_adss_report,true,true,,,,,,ADSS intake record,initial_application,high,Captured during ADSS interview
+prog_dso,req_applicant_name,et_government_photo_id,true,false,,,,,Used to verify name at intake,Held by applicant; shown to DSO at intake,initial_application,high,Alternate/verification path
+prog_dso,req_applicant_dob,et_adss_report,true,true,,,,,,ADSS intake record,initial_application,high,
+prog_dso,req_applicant_dob,et_government_photo_id,true,false,,,,,DSO accepts any government photo ID for age verification,Shown to DSO at intake,initial_application,high,
+prog_dso,req_applicant_dob,et_birth_certificate,true,false,,,,,,Shown to DSO at intake if photo ID lacks DOB,initial_application,high,
+prog_dso,req_applicant_address,et_adss_report,true,true,,,,,,ADSS intake record,initial_application,high,
+prog_dso,req_applicant_address,et_proof_of_residency_document,true,false,3,,,,Used to verify address,Shown to DSO at intake,initial_application,high,Alternate; doubles as Ontario residency proof
+prog_dso,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Shown to DSO at intake,initial_application,high,
+prog_dso,req_proof_of_ontario_residency,et_government_photo_id,true,false,,,,,Ontario-issued health card or driver's licence,Shown to DSO at intake,initial_application,high,Alternate; an Ontario-issued photo ID is treated as residency evidence
+prog_dso,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative; verified by DSO when caregiver signs,initial_application,high,Most common path for adults who cannot self-consent
+prog_dso,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative; verified by DSO,initial_application,medium,Alternate to POA where capacity was lost without prior planning
+prog_dso,req_consent_release_information,et_adss_report,true,true,,,,,,ADSS intake signature,initial_application,high,Consent to information-sharing captured at ADSS intake
+prog_dso,req_proof_of_developmental_disability,et_psychoed_assessment,true,true,60,,,,,Submitted to DSO ahead of or at intake,initial_application,high,"Must establish cognitive AND adaptive impairment AND onset before 18. DSO will typically accept assessments up to ~5 years old where adaptive scores remain credible; older assessments may trigger a request for an updated adaptive evaluation."
+prog_dso,req_practitioner_certification,et_psychoed_assessment,true,true,60,,,,,Signed by registered psychologist or psychological associate,initial_application,high,
+prog_dso,req_practitioner_credentials,et_psychoed_assessment,true,true,60,,,,,Captured in the psychoed report header,initial_application,high,
+prog_dso,req_diagnosis_or_clinical_history,et_psychoed_assessment,true,true,60,,,,,Narrative sections of the psychoed report,initial_application,high,
+prog_dso,req_adss_completion,et_adss_report,true,true,,,,,,Completed during DSO intake,assessment_phase,high,~3-hour interview
+prog_dso,req_sis_a_completion,et_sis_a_report,true,true,,,,,,Completed during DSO intake,assessment_phase,high,~3-hour interview; standardised by AAIDD

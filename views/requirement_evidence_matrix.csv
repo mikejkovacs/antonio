@@ -1,8 +1,14 @@
-evidence_type_id,name,category,req_applicant_name,req_applicant_sin,req_applicant_dob,req_applicant_address,req_representative_name_sin,req_legal_authority_to_represent,req_functional_impact_description,req_practitioner_certification,req_diagnosis_or_clinical_history,req_practitioner_credentials,req_consent_release_information,count
-et_t2201_part_a,T2201 Part A — applicant information, SIN,P,P,P,P,P,,,,,,P,6
-et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,4
-et_birth_certificate,Provincial birth certificate,identification,A,,A,,,,,,,,,2
-et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,1
-et_power_of_attorney_personal_care,Power of Attorney for personal care,legal_authority,,,,,,P,,,,,,1
-et_guardianship_order,Court order for guardianship of an adult,legal_authority,,,,,,A,,,,,,1
-et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,,,,,,,,,,,,0
+evidence_type_id,name,category,req_applicant_name,req_applicant_sin,req_applicant_dob,req_applicant_address,req_representative_name_sin,req_legal_authority_to_represent,req_functional_impact_description,req_practitioner_certification,req_diagnosis_or_clinical_history,req_practitioner_credentials,req_consent_release_information,req_proof_of_ontario_residency,req_proof_of_developmental_disability,req_adss_completion,req_sis_a_completion,count
+et_t2201_part_a,T2201 Part A — applicant information, SIN,P,P,P,P,P,,,,,,P,,,,,6
+et_adss_report,ADSS — Application for Developmental Services and Supports record,functional_assessment,P,,P,P,,,,,,,P,,,P,,5
+et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,,,,,4
+et_psychoed_assessment,Psychoeducational assessment,proof_of_disability,,,,,,,,P,P,P,,,P,,,4
+et_government_photo_id,Government-issued photo ID,identification,A,,A,,,,,,,,,A,,,,3
+et_birth_certificate,Provincial birth certificate,identification,A,,A,,,,,,,,,,,,,2
+et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,A,,,,,,,,P,,,,2
+et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,,,,,1
+et_power_of_attorney_personal_care,Power of Attorney for personal care,legal_authority,,,,,,P,,,,,,,,,,1
+et_guardianship_order,Court order for guardianship of an adult,legal_authority,,,,,,A,,,,,,,,,,1
+et_sis_a_report,SIS-A 2nd Edition assessment record,functional_assessment,,,,,,,,,,,,,,,P,1
+et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,,,,,,,,,,,,,,,,0
+et_dso_eligibility_letter,DSO eligibility confirmation letter,proof_of_disability,,,,,,,,,,,,,,,,0
