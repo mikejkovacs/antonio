@@ -62,3 +62,24 @@ prog_passport_full,req_funding_plan,et_passport_funding_plan,true,true,,,,,,Upda
 prog_passport_full,req_adss_completion,et_adss_report,true,true,,,,,,On file via DSO intake,assessment_phase,high,"Required for full-allocation review; the ADSS captures support history that informs need-weighting"
 prog_passport_full,req_sis_a_completion,et_sis_a_report,true,true,,,,,,On file via DSO intake,assessment_phase,high,SIS-A score directly informs the MCCSS allocation calculation
 prog_passport_full,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Submitted via Passport eCLAIM, MyDirectPlan, or manual claim forms",triggered_event,high,
+prog_odsp,req_applicant_name,et_odsp_application_form,true,true,,,,,,ODSP application form,initial_application,high,
+prog_odsp,req_applicant_name,et_government_photo_id,true,false,,,,,Used for verification,Shown to caseworker,initial_application,high,
+prog_odsp,req_applicant_sin,et_odsp_application_form,true,true,,,,,,ODSP application form,initial_application,high,Required for federal cross-checks
+prog_odsp,req_applicant_sin,et_sin_record,true,false,,,,,Used for verification,Shown to caseworker,initial_application,high,
+prog_odsp,req_applicant_dob,et_odsp_application_form,true,true,,,,,,ODSP application form,initial_application,high,
+prog_odsp,req_applicant_dob,et_government_photo_id,true,false,,,,,,Shown to caseworker,initial_application,high,
+prog_odsp,req_applicant_dob,et_birth_certificate,true,false,,,,,,Shown to caseworker,initial_application,high,
+prog_odsp,req_applicant_address,et_odsp_application_form,true,true,,,,,,ODSP application form,initial_application,high,
+prog_odsp,req_proof_of_ontario_residency,et_proof_of_residency_document,true,true,3,,,,,Shown to caseworker,initial_application,high,
+prog_odsp,req_proof_of_ontario_residency,et_government_photo_id,true,false,,,,,Ontario-issued health card or driver's licence,Shown to caseworker,initial_application,high,
+prog_odsp,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative,initial_application,high,
+prog_odsp,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative,initial_application,medium,
+prog_odsp,req_consent_release_information,et_odsp_application_form,true,true,,,,,,ODSP application form signature,initial_application,high,Explicit signed release captured at intake
+prog_odsp,req_proof_of_substantial_disability,et_dso_eligibility_letter,true,true,,,,,,Submitted at intake; bypasses DDP,initial_application,high,Primary path for the bounded population — the DSO bypass since 2016
+prog_odsp,req_proof_of_substantial_disability,et_odsp_ddp_health_status,true,false,,,,,No prescribed-class bypass available,ODSP DDP package,assessment_phase,high,Alternate path — full medical adjudication via DDP
+prog_odsp,req_proof_of_substantial_disability,et_odsp_ddp_self_report,true,false,,,,,No prescribed-class bypass available,ODSP DDP package,assessment_phase,high,Alternate path — Self-Report complements the clinical sections
+prog_odsp,req_practitioner_certification,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ODSP DDP,assessment_phase,high,"Different professional types may sign HSR vs ADL; see evidence type notes. Conditional: not required when entering via DSO bypass."
+prog_odsp,req_practitioner_credentials,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ODSP DDP,assessment_phase,high,Conditional: not required when entering via DSO bypass.
+prog_odsp,req_diagnosis_or_clinical_history,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,HSR narrative sections,assessment_phase,high,Conditional.
+prog_odsp,req_functional_impact_description,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ADL form,assessment_phase,medium,"ODSP's functional language differs from CRA's; the ADL form structures the answers."
+prog_odsp,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,Reviewed by caseworker,initial_application,high,"Bank statements, income records, asset declarations; caseworker collects what they need to verify $40k asset cap and earnings exemption rules"
