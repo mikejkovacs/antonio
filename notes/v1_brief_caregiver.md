@@ -1,30 +1,32 @@
-# Hi — thank you for reading this
+# V1 Brief — Caregiver Discussion
 
-I'm working on something for families like yours, and I'd value 20–30 minutes of your time to tell me where I have it right and where I have it wrong. No prep needed. The goal is to listen.
+I'm working on something to help families like yours feel confident you're getting everything you deserve from Ontario's disability benefits and supports — and aren't missing out on anything. It's meant to be a system by your side, one that knows the whole landscape and your specific situation, and is there to help.
 
-This is short on purpose. If you have a few minutes, here's what I'm trying to build, why, and what I want your help with.
+I'd value 20–30 minutes of your time to tell me where I have it right and where I have it wrong. No prep needed.
+
+If you have a few minutes, here's what I'm trying to build, why, and where I'd value your help — thank you for reading this.
 
 ---
 
 ## What this is for
 
-A family caring for someone with a serious lifelong disability — a child or adult who has needed full ongoing support since childhood or early adulthood and will continue to. The diagnosis itself can vary: severe non-verbal autism, profound intellectual disability, cerebral palsy, Down syndrome, FASD, complex medical needs. What's common across these families is the system they have to navigate: 16 or more federal and Ontario provincial programs, each with their own paperwork, their own deadlines, their own rules about who qualifies and what evidence they accept.
+A family caring for someone with a serious lifelong disability — a child or adult who has needed full ongoing support since childhood or early adulthood and will continue to.
 
-Most of the families I know about have spent hundreds of hours figuring this out themselves, missing things they qualified for, missing deadlines, paying for clinical assessments they later discovered could have been used five different ways instead of one. The work falls disproportionately on one parent — usually a mother, usually carrying it alone.
+The diagnosis itself can vary: non-verbal autism, intellectual disability, cerebral palsy, Down syndrome, FASD, complex medical needs. What's common across these families is the system they have to navigate: 16 or more Federal and Ontario provincial programs, each with their own paperwork, deadlines, rules about who qualifies and what evidence they accept.
 
-If you've been doing this for years, you know what I'm talking about. If you've recently been told your child needs more support and you're not sure where to start, you know a different version of it.
+Most families I know about have spent hundreds of hours figuring this out themselves — missing things they qualified for, missing deadlines, paying for clinical assessments that could have been used more ways than just one. This work falls on the parents as care givers.
+
+Families that have been doing this for years experience it daily; families that have been recently told their child needs more support and are not sure where to start will have to begin to navigate it.
 
 ## What I'm trying to build
 
-A calm, always-available assistant that knows the entire landscape of Ontario disability benefits and supports, and knows *your specific situation* well enough to give you useful answers when you need them. Not a list of links. Not a stack of PDFs. An actual conversation, with someone who remembers what you told them last week.
+A system that knows the entire landscape of Federal and Ontario disability benefits and supports, and knows *your specific situation* well enough to give you useful answers when you need them. Not a list of links. Not a stack of PDFs. An actual conversation, with someone who remembers what you told them last week. Specifically it helps with:
 
-Concretely, three things:
-
-**1. Where you stand.** A quiet view that shows you, across all the programs you might qualify for, what you're already receiving, what's in process, what you could be doing but haven't, and what's coming up. Most weeks this view should look calm — confirmation that things are on track. When something actually needs your attention, it surfaces. Otherwise it stays out of your way.
+**1. Where you stand.** An understanding that shows you, across all the programs you might qualify for, what you're already receiving, what's in process, what you could be doing but haven't, and what's coming up. Most weeks it's calm, with confirmation things are on track. When something actually needs your attention, it surfaces. Otherwise it stays out of your way.
 
 **2. Answers when you ask.** Chat or voice — whichever is easier for you in the moment. Cooking, driving (as a passenger), at the kitchen table after the kids are in bed. You can ask anything from "what's the status of our DTC?" to "I heard about something called Passport — would it apply to us?" to "when's our next renewal?" and get an answer grounded in the actual rules, with sources you can verify.
 
-**3. Help shaping the paperwork you're about to get.** This is the one I think is most underrated. The same psychoeducational assessment your child might be getting next year, if written with a few specific things in it, can satisfy paperwork requirements 10 years later when they're transitioning into the adult system. Almost no one tells families this in advance. The system would.
+**3. Help shaping the paperwork you're about to get.** The same psychoeducational assessment your child might be getting next year, if written with a few specific things in it, can satisfy paperwork requirements 10 years later when they're transitioning into the adult system. Almost no one tells families this in advance. The system would.
 
 ---
 
@@ -36,13 +38,11 @@ Everything you share is stored under your account. The system always tells you w
 
 When it gives you an answer, it cites where the answer comes from — the government page, the program rules. So you can verify. If it doesn't know something, it says so. It doesn't guess.
 
-The tone we're trying for is a really good nurse — direct, caring, calm, in control. Not cheerful. Not clinical. Not pretending to be your friend.
+The tone we're trying for is — direct, caring, calm, in control.
 
 ---
 
 ## What it doesn't do
-
-I want to be clear up front about what's *not* on offer, because every product like this needs to be honest about its limits.
 
 - **No medical or clinical advice.** Diagnoses, medications, therapy decisions — those are between you and your professionals. The system can help you prepare for appointments, hold the information you've been told, and explain how it interacts with the benefits side. It can't tell you whether your child needs ABA or which medication to try.
 - **No therapy or direct care.** It won't hire a PSW, won't book a therapist for you, won't take over scheduling.
@@ -61,23 +61,20 @@ Specifically:
 
 - **Does the way I described the problem match what your family actually experiences?** What did I get wrong, what's missing, what's overstated?
 - **Of the three concrete things (where you stand / answers when you ask / help shaping paperwork) — which would you actually use? Which feels like noise?**
-- **The "calm by default" approach to the home view — does that sound right, or do you want something more active? Or less?**
+- **The "calm by default" approach — does that sound right, or do you want something more active? Or less?**
 - **The voice option — would you use it? When?**
 - **What's the single most painful thing about the navigation work that I haven't mentioned?**
 - **What would make you trust this enough to use it once?** And then come back?
-- **Where do I have my tone wrong?** Specifically — anything that sounds patronising, condescending, performative, or just off.
+- **Where do I have my tone wrong?** Specifically — anything that sounds condescending, performative, or just off.
 
-I'd also like to ask you about specific questions the system would ask new users, to test whether the wording lands. Some are easy (what's your child's name); some are harder (the legal-authority question once a child turns 18; how to ask about income). I'd value your read.
+I'd also like to ask you about specific questions the system would ask new users, to test whether the wording lands. Some are easy (what's your child's name); some are harder (the legal-authority question once a child turns 18; how to ask about income).
 
 ---
 
-## Practical
+## My Ask
 
 - **Time:** 20-30 minutes. We can split into two shorter calls if that works better.
 - **Format:** Phone, video, voice, in person — your call.
-- **Privacy:** Nothing you tell me leaves this conversation unless you give specific permission. No sharing with anyone, no using your family's situation as an example without your explicit consent. Anonymised insights only.
-- **What I'm offering in return:** A small honorarium for your time, an honest report-back of what I learned from our conversation, and the option to be among the first families invited to test what we build.
+- **Privacy:** Nothing you tell me leaves this conversation unless you give specific permission. No sharing with anyone, no using your family's situation as an example without your explicit consent. Anonymized insights only.
 
-Thank you for considering this. The honest reality is that the people most affected by how poorly this system works are the ones least available to help fix it. I know you're tired. I know your time is the most expensive thing you have. If you have it to give, I'd be grateful.
-
-Whenever's good for you.
+Thank you for considering this.
