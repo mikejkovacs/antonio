@@ -1,0 +1,196 @@
+# Jobs To Be Done — Caregivers Across the Cobble
+
+**Status:** v0 working list. Not final. Meant to be added to, sharpened, and pruned as caregiver interviews surface signal. Each job uses the People > Problem > Outcome scaffold, plus four signals: **Trigger** (what makes them open the product), **Frequency** (one-time / recurring / windowed), **Acuity** (high / medium / low emotional weight), **Layer 1 dependence** (whether the cobble dataset directly supports the answer).
+
+Organized into clusters: orientation jobs, operational jobs, change-driven jobs, decision-support jobs, continuity-of-care jobs. Clusters share shape — same products of design tend to serve multiple jobs in the same cluster.
+
+---
+
+## Cluster A: Orientation jobs
+
+Shared shape: high cognitive load, low prior knowledge, high stakes, caregiver in degraded emotional state. The "one thing at a time, withhold the rest" pattern fits all of these.
+
+### A1. "I don't even know what I don't know."
+
+- **People**: Family that has just received a diagnosis (or strong indication of one) for a child or adult. Zero prior orientation to the disability cobble. May be in shock; may be exhausted; may be in denial; almost certainly time-poor.
+- **Problem**: The system requires action — register with OAP, start DTC paperwork, request school accommodation, apply for ACSD — but the family doesn't know any of these exist, doesn't know what order to do them in, doesn't know which apply to their specific situation, and doesn't have capacity to absorb a comprehensive briefing even if one existed.
+- **Outcome**: The family has *one* next action they understand and can do this week, with confidence that whatever else exists will be surfaced when they're ready for it. They feel oriented, not drowning.
+- **Trigger**: Diagnosis appointment. First conversation with a paediatrician about concerns. Referral to a developmental clinic.
+- **Frequency**: One-time per condition per family, but the *job* recurs whenever there's a major new diagnosis or change in understanding.
+- **Acuity**: Very high.
+- **Layer 1 dependence**: Partial. Layer 1 tells you what programs exist; the *sequencing* and *prioritisation* of "what to do first" isn't in Layer 1 and needs additional structure.
+
+### A2. "Help me prepare for the 16–21 transition."
+
+- **People**: Family of a young person (typically 14–22) approaching or in the transition from the child-side cobble to the adult-side cobble. Caregiver knows the child-side programs reasonably well; the adult-side is structurally different (DSO gateway, ODSP, Passport, residential supports) and they have to learn it from scratch under deadline pressure.
+- **Problem**: There is no formal handoff between systems. SSAH/ACSD/OAP/Enhanced Respite all sunset at 18. DSO applications should start at 16 because of multi-year processing. Passport waitlists are long. ODSP can be applied for at 17.5. School ends somewhere between 18 and 21. Each program has its own paperwork, its own diagnostic gate, its own evidence requirements. Missed deadlines compound. The family is also navigating their child's own transition into adulthood emotionally.
+- **Outcome**: Family enters the adult cobble with paperwork done in the right order at the right time, no missed deadlines, no scrambling for fresh evidence under time pressure, child's psychoed and other documents already shaped for adult-side use.
+- **Trigger**: Child turning 14, 15, or 16. Mention of "transition planning" by school. End-of-school-year approaching.
+- **Frequency**: One window per family, lasting 2–4 years.
+- **Acuity**: High.
+- **Layer 1 dependence**: Very high. The cobble data directly maps the cascade through DSO → Passport → ODSP, and the timing/sequencing is well-captured by the join data plus age constraints on programs.
+
+### A3. "Catch-up: I've been told for years I should apply for X and I never have."
+
+- **People**: Family that is years into caregiving, has been told repeatedly by friends / professionals / online sources that they should apply for something (most commonly DTC) but has never crossed the activation threshold. The 25% of likely-DTC-eligible Canadians who never apply largely live here.
+- **Problem**: They know in some abstract way that the program exists and might apply to them. They don't know specifically how to start, what the criteria are in their case, what it'll cost, what it'll get them, or what to expect. The lack of a clear "next action" combined with the friction of the activation step has kept them parked.
+- **Outcome**: They get a clear-eyed read on whether they likely qualify, what they'd specifically gain (concrete numbers), what the cost is (including the $50–$300 T2201 fee if DTC), and what the single next step is — book the appointment, request the form, ask the doctor.
+- **Trigger**: Heard about it from a friend / new advisor / random article. New financial pressure that makes them reconsider.
+- **Frequency**: One-time per program per family.
+- **Acuity**: Medium. They've been managing without it; this isn't acute.
+- **Layer 1 dependence**: High. Eligibility check and cascade-of-benefits are exactly what Layer 1 supports.
+
+---
+
+## Cluster B: Operational jobs
+
+Shared shape: lower emotional load, more transactional, recurring. The product needs to be reliable rather than emotionally rich.
+
+### B1. "What renewals or actions are due in the next 90 days?"
+
+- **People**: Family that is established in the cobble — has multiple programs running, multiple deadlines, multiple renewal cycles. Often years into caregiving.
+- **Problem**: DTC needs re-verification every ~5 years; Passport receipts have annual submission deadlines (31 March); CDB requires annual tax filing; IEP needs an annual review; ODSP has periodic financial recertification. Caregivers reliably forget these. Lapsed paperwork can mean lost benefits, gaps in coverage, or being kicked back to the start of a queue.
+- **Outcome**: They know what's coming up, when it's due, and what to do about each item. Nothing lapses by oversight.
+- **Trigger**: Recurring (the product proactively surfaces) or on-demand ("what's next" check).
+- **Frequency**: Continuous / monthly tickle.
+- **Acuity**: Low until something is about to lapse, then high.
+- **Layer 1 dependence**: Layer 1 captures program lifecycles and recency requirements; Layer 2 carries the specific dates per family. Both layers are needed.
+
+### B2. "I heard about something — can I claim that too?"
+
+- **People**: Caregiver who hears about a program / benefit / service from a peer (Facebook group, school parent, other family at a clinic) and wants to know if it applies to their situation.
+- **Problem**: Their information source is informal and may be wrong, partial, or specific to a different family situation. They don't know whether to invest the effort of pursuing it.
+- **Outcome**: They get a quick read — yes/no/maybe — on whether the program likely applies to them, what the rough effort to apply is, and what the rough benefit would be. Enough to decide whether to pursue.
+- **Trigger**: A specific conversation or post.
+- **Frequency**: Occasional, ad hoc.
+- **Acuity**: Low.
+- **Layer 1 dependence**: Very high. Eligibility check is exactly what Layer 1 surfaces.
+
+### B3. "I'm preparing for a meeting and need to remember everything I know."
+
+- **People**: Caregiver heading into an appointment with a DSO coordinator, IPRC, ODSP caseworker, paediatrician, OAP coordinator, school principal, etc. Needs to walk in armed.
+- **Problem**: Their relevant context is scattered across emails, paper files, a notebook, several apps, and their memory. They forget which version of which document is current, what's been promised, what's outstanding, what they were supposed to bring. Often the meeting determines a real outcome (allocation, identification, approval).
+- **Outcome**: A short, accurate brief on their current state with this program/professional, what's open or pending, what to ask, what to bring. They walk in prepared.
+- **Trigger**: Calendar event approaching; the family explicitly asks ("I have an OAP meeting Friday").
+- **Frequency**: Recurring — multiple times per year for an established family.
+- **Acuity**: Medium (mild anxiety, manageable).
+- **Layer 1 dependence**: Low for Layer 1 directly; high for Layer 2 (this job is mostly about the family's own state). Layer 1 informs what *kinds* of things matter for which kinds of meetings.
+
+### B4. "Take stock for me — am I missing anything?"
+
+- **People**: Exhausted caregiver who has the nagging sense they might be leaving something on the table but doesn't have the bandwidth to systematically audit.
+- **Problem**: The cobble is wide; they entered it via one or two programs; they suspect there are others they qualify for. They don't have time to research everything. They want a sanity check.
+- **Outcome**: A short, honest list — "based on what we know about you, here's what you're probably missing; here's what doesn't apply; here's what's borderline and worth checking." Closure of the open loop in their head.
+- **Trigger**: Periodically — the product offers, or the user explicitly asks during a moment of capacity.
+- **Frequency**: Occasional. Probably 1–2 times a year for a settled family.
+- **Acuity**: Medium. Background anxiety rather than acute.
+- **Layer 1 dependence**: Very high. Gap analysis across the cobble is exactly what Layer 1 supports.
+
+---
+
+## Cluster C: Change-driven jobs
+
+Shared shape: a specific external trigger requires recomputing where the family stands. Reactive rather than scheduled.
+
+### C1. "Something just changed in our situation. What does that change?"
+
+- **People**: Family where a specific event has happened: child turned 18; parent changed jobs (affecting AFNI for CDB/ACSD); spouse separated (changing household composition for ODSP); child got a new or revised diagnosis; family moved within Ontario.
+- **Problem**: Each change ripples across multiple programs. The family doesn't know which programs are affected and how. Some changes require proactive notification to a program (failure to notify can mean overpayment and clawback). Others unlock new eligibility.
+- **Outcome**: A clear list of which programs are affected by this change, what each program needs to know, what new eligibility might open up, what risks (clawback, ineligibility) need to be managed.
+- **Trigger**: The specific event happens; the family reports it; the product computes consequences.
+- **Frequency**: Occasional. Punctuates the cobble lifecycle.
+- **Acuity**: Variable — minor changes are low, major life events are high.
+- **Layer 1 dependence**: Very high. The cascade reasoning the model is built for is exactly this kind of "if X, then which programs are affected."
+
+### C2. "We're moving / changing schools / switching providers. What needs to come with us?"
+
+- **People**: Family relocating, changing school boards, switching paediatricians, transferring OAP region.
+- **Problem**: Each transition risks losing institutional memory, missing records, falling out of a queue, having to re-establish things. The cobble has regional variation (DSO offices, Passport agencies, school boards) so even an intra-Ontario move has consequences.
+- **Outcome**: A checklist of what needs to be transferred, notified, or re-registered, in priority order. No queue position lost; no records dropped.
+- **Trigger**: Family announces an upcoming move / change.
+- **Frequency**: Rare per family but recurring across the user base.
+- **Acuity**: Medium-high during the transition window.
+- **Layer 1 dependence**: Medium. Layer 1 captures program structure; the family-specific records are Layer 2.
+
+---
+
+## Cluster D: Decision-support jobs
+
+Shared shape: forward-looking, hypothetical. The user is considering an action and wants to know what changes if they take it. Requires hypothetical reasoning capability.
+
+### D1. "If we get X approved, what cascades?"
+
+- **People**: Family considering whether to pursue a specific application (most commonly DTC, but also DSO, OAP, ACSD).
+- **Problem**: They don't know what unlocks downstream. The cascade is non-obvious. They don't know if it's worth the effort and cost.
+- **Outcome**: A clear picture of "if you get DTC, you also gain access to CDB ($2,400/yr), CDB-child if applicable, CDCP, RDSP grants (up to $4,500/yr), CWB-disability supplement if applicable" — a specific, quantified picture of the downstream value.
+- **Trigger**: They explicitly ask, or the product proactively surfaces when it sees they're sitting on an unfiled application.
+- **Frequency**: One-time per consideration; the question recurs across families.
+- **Acuity**: Medium.
+- **Layer 1 dependence**: Very high. The cascade map is the core of Layer 1.
+
+### D2. "We're considering a strategic life decision. What's the impact?"
+
+- **People**: Family weighing a real-money decision — parent reducing work hours (changing AFNI), starting RDSP contributions (timing relative to age 49 grant cutoff), accepting an inheritance for the Care Receiver (asset implications for ODSP), taking on care for a sibling, etc.
+- **Problem**: These decisions interact with the cobble in non-obvious ways. RDSP contribution windows close. ODSP asset limits matter. AFNI thresholds compound. Most caregivers aren't financially fluent and aren't told these things by anyone.
+- **Outcome**: An honest analysis of how the considered decision changes their cobble situation, with magnitudes and trade-offs surfaced. Not financial advice — but enough to let them decide whether to pursue professional advice.
+- **Trigger**: Explicit ask. ("We're thinking about Y. What would that mean for us?")
+- **Frequency**: Rare per family, ongoing across user base.
+- **Acuity**: Medium. Anxiety-shaped — they're considering something consequential.
+- **Layer 1 dependence**: High. Hypothetical reasoning over Layer 1 + Layer 2 is the load-bearing capability for this job.
+
+### D3. "We just got denied. Can we appeal? Should we?"
+
+- **People**: Family whose application was denied or whose allocation was less than expected. Could be DTC denial, ODSP DDP rejection, OAP determination they disagree with, IPRC identification they want to challenge.
+- **Problem**: They don't know the appeal process, their odds, the cost (time, money, emotional), or whether reapplication is a better path than appeal.
+- **Outcome**: They understand their options (appeal vs reapply vs accept), the rough success rates for each program's appeals, the steps, and whether their specific case has typical or atypical features.
+- **Trigger**: Denial letter arrives.
+- **Frequency**: Occasional. Higher for DTC than for most other programs.
+- **Acuity**: High — feels like a closed door.
+- **Layer 1 dependence**: Medium. Layer 1 doesn't currently capture appeal processes; this would be an extension if the job is prioritised.
+
+---
+
+## Cluster E: Continuity-of-care jobs
+
+Shared shape: about the *caregiver's* fragility rather than the Care Receiver's. Often unaddressed because caregivers don't take time to think about their own contingency.
+
+### E1. "What's the contingency plan if something happens to me?"
+
+- **People**: Primary caregiver — often the parent of a lifelong-dependent adult child — confronting the reality that they will not always be the caregiver. Triggered by their own health scare, aging, or simply a quiet moment of forward-looking honesty.
+- **Problem**: Most of the knowledge of how this family navigates the cobble lives in one head — theirs. If they're suddenly unable to manage, the rest of the family (sibling, spouse, other caregiver, eventual successor) doesn't have it. The cared-for person's continuity of services depends on this transfer of knowledge happening.
+- **Outcome**: A coherent handoff document the caregiver can hand to a successor — who's eligible for what, where the documents are, what's due when, who the contacts are at each program, what the open issues are. Not a panic move; a planned artifact.
+- **Trigger**: Often life-stage triggered (parent turns 60, 65, 70); sometimes acute (their own diagnosis).
+- **Frequency**: Once per caregiver per lifetime, with maintenance.
+- **Acuity**: High emotionally; not always urgent in time.
+- **Layer 1 dependence**: Medium. Layer 1 informs what to include; the specific family content is Layer 2.
+
+### E2. "Someone new is helping with my child. How do I get them up to speed?"
+
+- **People**: Caregiver onboarding a new EA, therapist, family member, paid support worker, sibling who's stepping into more involvement.
+- **Problem**: The receiving person doesn't have the context. The caregiver doesn't have time to brief them in detail. Important things get missed.
+- **Outcome**: A briefable artifact (or guided conversation) that conveys what the new person needs to know to be useful, calibrated to their role — a therapist needs different things from a sibling.
+- **Trigger**: New person enters the care orbit.
+- **Frequency**: Occasional, across the user base.
+- **Acuity**: Medium.
+- **Layer 1 dependence**: Low directly; Layer 2 is the source of the content; Layer 1 informs what *kinds* of context matter for which kinds of roles.
+
+---
+
+## Notes on this list
+
+**What's likely missing.** This list is desk-reasoned. Real caregivers will surface JTBDs that aren't here, and they'll downweight some of these. Don't treat the list as authoritative; treat it as a working hypothesis to test against interview signal.
+
+**Likely under-served.** The continuity-of-care jobs (E1, E2) are deeply important and largely unaddressed by any existing tool. They may also be the hardest emotionally to engage caregivers on, which is why they're under-served — products that ask "what if you die" don't get used. Worth keeping in mind as a hard-to-serve-but-real category.
+
+**Likely over-emphasised by desk research.** The 16–21 transition (A2) gets a lot of weight because the README and the Layer 1 work both highlighted it. Real caregiver signal might show that families don't think about it in those terms — they think about specific deadlines (DSO at 16, school ending at 18, etc.) rather than a unified "transition." Worth validating.
+
+**Connection to the wedge question.** Different wedges serve different JTBD subsets:
+
+- The newly-diagnosed wedge (PDF-style) primarily serves A1.
+- The psychoed wedge primarily serves A1 (forward-looking when assessment is upcoming), A2 (preparing for DSO/ODSP), and partly B4 (audit / gap analysis).
+- The 16–21 transition wedge primarily serves A2 and A3 (catch-up if family hadn't filed DTC etc. earlier).
+- A "cobble dashboard" wedge would serve B1, B3, B4, and partly C1.
+
+No single wedge serves all the JTBDs. Picking a wedge is implicitly picking a JTBD cluster to lead with.
+
+**Open question to revisit.** Whether the same data-and-reasoning architecture serves all JTBDs equally well, or whether some JTBDs require fundamentally different capabilities (e.g., D3 — appeals — needs appeal-process data that isn't in Layer 1). Worth noting which JTBDs require Layer 1 extensions if pursued.

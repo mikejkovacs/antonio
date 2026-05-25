@@ -1,8 +1,11 @@
-# Caregiver Exploration — Data Schema (Layer One)
+# Caregiver Exploration — Data Schema (Layer One and Layer Two)
 
-**Version:** 0.6 (adds `acquisition_model` column to Programs)
-**Scope:** Federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
-**Purpose:** Describe the programs and what each requires, in a Layer-one neutral way — true for any applicant, not specific to any family. Designed so Layer two (per-family projection) can be added later without restructuring.
+**Version:** 0.7 (adds Layer Two — per-family projection — as a first hypothesis)
+**Scope:** Layer One: federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. Layer Two: per-family projection of that landscape onto a specific Care Receiver, Caregiver(s), evidence on hand, and enrollment states. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
+**Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is added in v0.7 as a **hypothesis to be broken** by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+
+**Changes since v0.6:**
+- Added Layer Two (Tables 7–13) as a first hypothesis. Entities: persons, care_receivers, caregivers, relationships, professionals, evidence (instances), enrollments. Plus state machines on evidence and enrollments, a persistent profile composition (structured Layer Two + open-form context document), conversation/explanation audit log, and question-map progress tracking. Every Layer Two element carries a confidence tag against caregiver validation; nothing here is committed until tested against lived experience. Layer One is unchanged.
 
 **Changes since v0.5:**
 - Added `acquisition_model` enum column to `programs` (Table 1). Distinguishes *entitlement* programs (qualify → receive) from *discretionary_allocation* programs (qualify → enter a queue or pool, may not receive, or may receive less than the maximum) from *gateway* programs (eligibility itself is the benefit because it unlocks downstream programs). This was surfaced before the full population pass began because the question "what will I actually get" vs "what might I get" is one of the most important framings for a family navigating the cobble, and burying it in `notes` would have made the distinction informal and inconsistent. Backfilled `prog_dtc` as `entitlement`. If a program turns out to need a fourth value during population (e.g. a hybrid core/focused funding structure), the enum will be extended at that point.
@@ -228,19 +231,280 @@ Plus a final column `requirement_count` showing how many Requirements this Evide
 
 ---
 
-## What's deferred (Layer two)
+---
 
-The following entities are explicitly *not* in this Layer-one schema. They'll be added when a real family is being modelled:
+# Layer Two — Per-Family Projection
 
-- **`persons`** — actual identities with names, SINs, addresses, etc.
-- **`care_receivers`** — a Person playing the Care Receiver role, with attached diagnosis, functional profile, and history
-- **`caregivers`** — a Person playing the Caregiver role
-- **`relationships`** — links between Persons with roles and effective dates
-- **`professionals`** — specific practitioners (Dr. Mehta, etc.) with contact info, credentials, and history of producing Evidence
-- **`evidence`** — specific artifacts (this family's actual T2201 PDF, dated, expiring) — each Evidence is an *instance of* an Evidence Type defined in Layer one
-- **`enrollments`** — the state of a Care Receiver's relationship with each Program (applied, approved, allocation, expiry, renewal)
+Layer Two captures one specific family's state against the Layer One landscape. Where Layer One says "the DTC requires X, Y, Z," Layer Two says "*this family* has applied for the DTC on date A, holds these specific evidence artifacts B and C, and is in state D."
 
-When Layer two is built, the five Layer-one tables don't change. The new tables reference them.
+**Status:** v0.7 first draft. Treat every Layer Two element as a hypothesis to be tested against real caregivers, except where marked **decided**. Confidence tags throughout:
+- **decided** — committed based on prior conversation; not seeking caregiver validation on this aspect.
+- **drafted** — derived from Layer One logic; reasonable but not validated.
+- **wants caregiver validation** — explicit uncertainty; the caregiver conversation should test this.
+
+Layer Two does NOT change Layer One. Layer One tables and rows remain the canonical landscape; Layer Two references them via foreign keys.
+
+---
+
+## Conventions for Layer Two
+
+- IDs use stable prefixes per entity: `per_` for persons, `cr_` for care_receivers, `cg_` for caregivers, `pro_` for professionals, `ev_` for evidence instances, `en_` for enrollments, `rel_` for relationships.
+- Every Layer Two row carries `confidence` (`high` / `medium` / `low`) describing how confident the system is in the *family's* report of this fact (e.g. "user said exact date" = high; "user said 'sometime in 2020'" = medium; "user said 'I think we have it'" = low). Separate from Layer One's `confidence` which is about the data quality of the cobble itself.
+- Every Layer Two row carries `source` describing how the fact was captured: `user_chat` / `user_voice` / `user_interview` / `user_upload` / `system_inference` / `professional_provided`.
+- Every Layer Two row carries `last_verified_at` so the system can re-confirm stale facts on a cadence (parallel to Layer One's freshness commitment).
+- Every Layer Two row carries `is_hypothetical` boolean, defaulting to `false`. V1 only writes `false`; V2's state-change reasoning will use `true` for sandboxed scenarios. Reserved upfront so V2 is a small delta rather than a schema migration.
+- Dates are ISO 8601. Imprecise dates can use `YYYY-MM` or `YYYY` — the confidence field captures the imprecision.
+
+**[decided]** The hypothetical flag is reserved in V1 but only used by V2. All confidence/source/last_verified/is_hypothetical fields are present from day one.
+
+---
+
+## Table 7 — `persons`
+
+**[drafted]** The base entity. A Person is identified by an ID and can play multiple roles (Care Receiver in one family, Professional in another, Caregiver across multiple families if applicable).
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `person_id` | string | yes | Stable ID, prefix `per_` |
+| `legal_name` | string | yes | Full legal name |
+| `preferred_name` | string | no | What the person actually goes by, if different |
+| `date_of_birth` | date | no | ISO 8601 — required for most cobble reasoning but may be deferred during onboarding |
+| `sin` | string | no | Sensitive. **[decided]** Deferred until needed for a specific application; storage policy still being designed (see open question in V1 brief). |
+| `contact_email` | string | no | |
+| `contact_phone` | string | no | |
+| `address_current` | string | no | Mailing address |
+| `address_province` | string | no | Two-letter code; used to gate Ontario-only programs |
+| `pronouns` | string | no | Optional |
+| `created_at` | timestamp | yes | |
+| `notes` | string | no | Free text |
+
+**[wants caregiver validation]** Whether caregivers think of Persons as distinct entities or whether everyone in the family blurs together in their mental model. May affect how the UI presents this.
+
+---
+
+## Table 8 — `care_receivers`
+
+**[drafted]** A Person playing the Care Receiver role for one family. One Person can be a Care Receiver in only one family at a time in V1 (multi-family CRs are a V2+ edge case).
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `care_receiver_id` | string | yes | Stable ID, prefix `cr_` |
+| `person_id` | string | yes | FK to `persons` |
+| `primary_diagnoses` | string | no | Pipe-separated list of diagnostic categories: `autism` / `intellectual_disability` / `cerebral_palsy` / `down_syndrome` / `fasd` / `developmental_disability` / `physical_disability` / `other`. Maps to Layer One's `eligible_diagnosis_categories` for eligibility reasoning. |
+| `diagnosis_details` | string | no | Free text — specific diagnoses, severity levels (e.g. autism Level 1/2/3), specifics that don't fit the category list |
+| `diagnosis_first_documented_at` | date | no | Approximate; used by DSO criterion (onset before 18) and others |
+| `school_status` | enum | no | `not_yet_school_age` / `in_school` / `aged_out` / `home_school` / `not_in_school` |
+| `school_board_or_provider` | string | no | If in school |
+| `iprc_identified` | boolean | no | Whether IPRC identification has happened |
+| `iprc_categories` | string | no | Pipe-separated Ministry of Education exceptionality categories if identified |
+| `residential_status` | enum | no | `lives_with_family` / `supported_independent` / `group_home` / `institutional` / `other` |
+| `notes` | string | no | Free text |
+
+**[wants caregiver validation]** The `primary_diagnoses` enum — whether this list covers the bounded population, whether the granularity (e.g. autism levels in `diagnosis_details` rather than in the enum) feels right, whether anything's missing.
+
+**[wants caregiver validation]** Whether caregivers can confidently report `diagnosis_first_documented_at` or whether it's typically fuzzy. Affects how the system asks and how strict downstream reasoning can be.
+
+---
+
+## Table 9 — `caregivers`
+
+**[drafted]** A Person playing the Caregiver role for one Care Receiver. Multiple caregivers per care receiver are allowed (primary + secondary).
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `caregiver_id` | string | yes | Stable ID, prefix `cg_` |
+| `person_id` | string | yes | FK to `persons` |
+| `care_receiver_id` | string | yes | FK to `care_receivers` |
+| `is_primary` | boolean | yes | `true` if this is the primary caregiver. Exactly one per care_receiver. |
+| `relationship_to_care_receiver` | enum | yes | `parent` / `step_parent` / `spouse_or_partner` / `sibling` / `adult_child` / `grandparent` / `other_relative` / `friend` / `paid_caregiver` |
+| `legal_authority_type` | enum | no | `parental_implicit` (for minor CRs) / `poa_personal_care` / `guardianship` / `none` |
+| `communication_preferences` | string | no | Free text — e.g. "voice ok during work hours, text preferred otherwise" |
+| `notes` | string | no | Free text |
+
+**[wants caregiver validation]** The `relationship_to_care_receiver` enum — coverage and whether the categories match how caregivers describe their roles.
+
+**[decided]** One Person can be a Caregiver in multiple families (e.g. caring for both a child and a sibling). Layer Two captures this through separate `caregivers` rows pointing to the same `person_id`.
+
+---
+
+## Table 10 — `relationships`
+
+**[drafted]** Links between Persons with effective dates. Most relationships are implicit in the caregivers / care_receivers tables; this table is for relationships that don't fit those (e.g. "this person is the back-up caregiver if I'm unavailable" — a relationship that doesn't map cleanly to is_primary). Lightweight in V1.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `relationship_id` | string | yes | Stable ID, prefix `rel_` |
+| `person_id_a` | string | yes | FK |
+| `person_id_b` | string | yes | FK |
+| `relationship_type` | enum | yes | `parent_of` / `spouse_of` / `sibling_of` / `child_of` / `backup_caregiver_for` / `supports` / `other` |
+| `effective_from` | date | no | |
+| `effective_to` | date | no | `null` if current |
+| `notes` | string | no | Free text |
+
+**[wants caregiver validation]** Whether this table earns its keep in V1 or whether the relationship vocabulary lives entirely on `caregivers`. Possible to defer this table to V2.
+
+---
+
+## Table 11 — `professionals`
+
+**[drafted]** Specific practitioners (Dr. Mehta, psychologist at clinic X, ABA therapist, EA at school) the family interacts with. Linked to evidence they produce.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `professional_id` | string | yes | Stable ID, prefix `pro_` |
+| `person_id` | string | no | FK to `persons` — optional; many professionals don't need full Person records |
+| `display_name` | string | yes | E.g. "Dr. Mehta" or "Sarah at OAP coordinator" |
+| `specialty` | enum | yes | Same enum as Layer One's `produced_by` |
+| `organization` | string | no | Clinic, hospital, agency name |
+| `license_number` | string | no | If known |
+| `contact_email` | string | no | |
+| `contact_phone` | string | no | |
+| `notes` | string | no | Free text — e.g. "great with Antonio; long appointment wait times" |
+
+**[wants caregiver validation]** Whether caregivers want the system to track individual professionals at all, or whether this is overhead. The product can deliver value without modeling professionals as first-class.
+
+---
+
+## Table 12 — `evidence` (instances)
+
+**[drafted]** Specific artifacts the family holds — instances of Layer One's Evidence Types. The actual T2201 PDF dated 2024-03-15 signed by Dr. Mehta is one evidence instance of `et_t2201_part_b`.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `evidence_id` | string | yes | Stable ID, prefix `ev_` |
+| `evidence_type_id` | string | yes | FK to Layer One `evidence_types` |
+| `care_receiver_id` | string | yes | FK to `care_receivers` — whose evidence is this |
+| `produced_by_professional_id` | string | no | FK to `professionals` if applicable |
+| `produced_date` | date | no | When the document was created/signed |
+| `expires_date` | date | no | If the artifact has a freshness window; null otherwise |
+| `state` | enum | yes | See Evidence state machine below |
+| `file_location` | string | no | Where the actual document lives — local file path, cloud URL, or a reference like "filed in red folder" if not digital |
+| `last_used_at` | date | no | When this evidence was last submitted to satisfy a requirement |
+| `confidence` | enum | yes | `high` / `medium` / `low` — how confident the system is in the captured details |
+| `source` | enum | yes | How this was captured |
+| `last_verified_at` | timestamp | yes | |
+| `is_hypothetical` | boolean | yes | Default `false`; V2 use |
+| `notes` | string | no | |
+
+**Evidence state machine** (drafted; the named states are hypothetical, want caregiver validation):
+
+- `not_yet_acquired` — the family knows they'll need this but doesn't have it yet
+- `in_progress` — being produced (e.g. psychoed appointment is booked; T2201 is at the doctor)
+- `on_file` — acquired and held by the family
+- `expired` — past its expiry date; still in records but no longer satisfies recency-required requirements
+- `superseded` — replaced by a newer version of the same Evidence Type
+
+**[wants caregiver validation]** Whether the state granularity is useful or whether caregivers mostly think in just two states ("we have it" / "we don't"). May simplify to fewer states if validation shows the fine distinctions aren't tracked in caregivers' heads.
+
+**[wants caregiver validation]** Whether `file_location` should accept non-digital references ("red folder," "the filing cabinet") gracefully, since not all caregivers have everything digitised.
+
+---
+
+## Table 13 — `enrollments`
+
+**[drafted]** The state of a Care Receiver's relationship with each Program in Layer One.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `enrollment_id` | string | yes | Stable ID, prefix `en_` |
+| `care_receiver_id` | string | yes | FK |
+| `program_id` | string | yes | FK to Layer One `programs` |
+| `state` | enum | yes | See Enrollment state machine below |
+| `applied_date` | date | no | When the application was submitted |
+| `approved_date` | date | no | When approval came through, if applicable |
+| `rejected_date` | date | no | If denied |
+| `expires_date` | date | no | If the enrollment has a periodic renewal |
+| `next_action_due` | date | no | The next thing the caregiver needs to do (renewal, receipts submission, recertification) |
+| `current_allocation_amount_cad` | integer | no | Annualised, where applicable (Passport allocation, ODSP monthly × 12, etc.) |
+| `confidence` | enum | yes | |
+| `source` | enum | yes | |
+| `last_verified_at` | timestamp | yes | |
+| `is_hypothetical` | boolean | yes | Default `false`; V2 use |
+| `notes` | string | no | |
+
+**Enrollment state machine** (drafted; wants caregiver validation):
+
+- `not_applied` — eligible (or potentially eligible) but the family hasn't applied
+- `not_eligible` — determined to not qualify
+- `preparing` — gathering documents, not yet submitted
+- `applied` — submitted, awaiting decision
+- `approved_active` — approved and currently receiving / enrolled
+- `approved_waitlisted` — approved-in-principle but waiting for allocation (Passport full, OAP Core)
+- `rejected` — denied
+- `under_appeal` — appeal in progress (V1: state can be set; reasoning support is V2)
+- `expired` — was active, no longer is, did not renew
+- `closed` — intentionally exited (e.g. moved out of province)
+
+**[wants caregiver validation]** The state set above — whether the granularity matches how caregivers think (especially the `preparing` vs `applied` split, and `approved_active` vs `approved_waitlisted`).
+
+---
+
+## Persistent profile — the open-form context document
+
+**[decided]** Alongside the structured Layer Two tables, each user has an open-form context document — markdown-shaped, freely-edited (with confirmation) by the system over time. This captures everything that doesn't fit a schema:
+
+- Caregiver's communication preferences ("she prefers email; voice ok after 8pm")
+- The Care Receiver's quirks, preferences, interests, names of important people in their orbit
+- The family's experiences with specific professionals or agencies (good, bad, mixed)
+- Things the caregiver has shared in conversation that don't map to a column
+
+This document is globally available across all threads / conversations. It is the "what makes the system feel like it knows the family" layer. The Claude-project analogy from earlier — a project has both structured assets and a freeform context document, and both are always in scope.
+
+**[wants caregiver validation]** What goes in this document and what doesn't. Caregivers will probably surface kinds of information we haven't anticipated.
+
+**[wants caregiver validation]** Whether caregivers want to be able to read/edit this document directly (transparency) or whether the system curates and surfaces it without exposing the raw form.
+
+---
+
+## Conversation log / explanation audit
+
+**[decided]** The system logs:
+- Every user-system exchange (chat or voice), including direction, timestamp, content, thread identifier
+- Every *derivation* the system narrates to the user ("you qualify for X because you have Y") — captured at the moment of narration, not re-derived later
+
+Purpose: trust-building (the user can see what the system has said), debugging (when the system was wrong, we can trace), and providing the substrate that V2's hypothetical reasoning will eventually learn from.
+
+**[drafted]** Schema for the log table: minimum needed is `(timestamp, user_id, thread_id, direction, content, mode, references_to_entities, derivations_narrated)`. Will be sketched more precisely when V1 build begins.
+
+---
+
+## Question map progress tracking
+
+**[decided]** For each user, the system tracks which questions from the question map (the artifact described in V1 brief, step 2) have been asked, answered, deferred, or declined. State per question:
+
+- `not_yet_asked`
+- `asked_pending` — asked, no answer yet
+- `answered` — captured response
+- `declined` — user opted not to answer
+- `deferred` — system or user chose to come back later
+- `not_applicable` — dependency-resolved to "doesn't apply" (e.g. asked about adoption arrangements when the CR has no adopted siblings)
+
+This is what enables the progressive interview pattern — the system always knows what it still needs to learn.
+
+**[drafted]** Schema: `(question_id, user_id, state, answer, answered_at, last_asked_at)`. Question map definitions live in the question map artifact, not in Layer Two.
+
+---
+
+## Cross-cutting principles
+
+**[decided]** Memory is global to the user. Threads can be separated for conversation organisation, but the underlying profile (structured Layer Two + open-form context + question map progress) is shared across all threads. The system should not behave as if information from one thread is unknown in another.
+
+**[decided]** Derivations are computed live from Layer One + Layer Two. Stored derivations are not used. The conversation log captures *explanations of derivations* at the moment they're given to the user, separately from the derivations themselves.
+
+**[decided]** Updates to Layer Two from user input require explicit confirmation. "I just got the DSO letter" → "Got it. Confirming — DSO eligibility letter on file, dated [date]?" → only then captured. Conflicts (user says one thing now, said something different earlier) are surfaced explicitly: "you mentioned X earlier; today you mentioned Y; which is current?"
+
+**[decided]** The system never guesses memory. If it doesn't have a fact, it says so and offers to be reminded. No fabricated continuity.
+
+---
+
+## What's deliberately NOT in Layer Two (V1)
+
+- **Hypothetical state sandboxes.** The `is_hypothetical` flag is reserved but unused in V1; state-change hypothetical reasoning is V2.
+- **Multi-family per user.** V1 assumes one user account = one primary caregiver = one (or possibly multiple) care receivers in one family unit. Extended-family coordination is V2+.
+- **Cross-family analytics.** V1 keeps each family's Layer Two isolated. Population-level insights are not a V1 capability.
+- **Automated import from external sources.** No CRA / school board / medical records integrations. User input only (chat / voice / manual upload).
+
+---
 
 ---
 
@@ -255,8 +519,10 @@ When Layer two is built, the five Layer-one tables don't change. The new tables 
 
 ---
 
-## Status after v0.6
+## Status after v0.7
 
-Schema is four source tables, two derived views. Evidence Types is first-class. Reuse principle is structural. The three-way join (`program_requirement_evidence`) replaces what were two separate joins, because per-program acceptance of evidence types is a real-world fact that needed structural support. The `category` enum includes `professional_certification`. The `programs` table now carries `acquisition_model`, distinguishing entitlement programs from discretionary-allocation programs from gateways — a family-facing distinction surfaced before the full population pass so it stays structural rather than note-buried.
+**Layer One:** four source tables, two derived views, fully populated (16 programs, 31 requirements, 35 evidence types, 185 join rows). Validated. Layer One is stable and unchanged in v0.7.
 
-DTC sample is populated, backfilled to `entitlement` under the new column, and validates. Proceeding to the full Layer-one population pass across the remaining ~13 programs, starting with the provincial adult-side cluster (DSO, Passport baseline, Passport full, ODSP).
+**Layer Two:** seven tables (persons, care_receivers, caregivers, relationships, professionals, evidence, enrollments) plus three cross-cutting elements (persistent profile open-form context, conversation log, question map progress) drafted as a first hypothesis. Every element carries a confidence tag — `decided` / `drafted` / `wants caregiver validation` — so the validation conversations have a specific agenda. Nothing in Layer Two is committed until tested against lived experience. The `is_hypothetical` flag is reserved across Evidence and Enrollment rows for V2's state-change reasoning.
+
+**Next steps:** sketch the question map artifact (a hand-curated dependency tree of what the system needs to know from each family, with Layer One informing which questions unlock which programs); consolidate the V1 picture into a brief (internal + caregiver-facing versions); take to real caregivers for validation. The Layer Two draft is the input to all three.
