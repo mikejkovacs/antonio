@@ -21,8 +21,8 @@ def load_csv(filename):
             rows.append(row)
     return rows
 
-def validate(programs, requirements, evidence_types, pre):
-    """Sanity checks across the four source tables."""
+def validate(programs, requirements, evidence_types, pre, interactions):
+    """Sanity checks across the five source tables."""
     errors = []
     program_ids = {p["program_id"] for p in programs}
     requirement_ids = {r["requirement_id"] for r in requirements}
@@ -58,6 +58,17 @@ def validate(programs, requirements, evidence_types, pre):
                 f"Inconsistent is_mandatory for ({key[0]}, {key[1]}): {values}. "
                 f"All rows for the same program-requirement pair must agree."
             )
+
+    # Check that program_interactions references valid program_ids
+    for row in interactions:
+        involved = row.get("programs_involved", "")
+        if involved:
+            for pid in involved.split("|"):
+                pid = pid.strip()
+                if pid and pid not in program_ids:
+                    errors.append(
+                        f"Interaction {row['interaction_id']} references unknown program_id: {pid}"
+                    )
 
     return errors
 
@@ -151,11 +162,13 @@ def main():
     requirements = load_csv("requirements.csv")
     evidence_types = load_csv("evidence_types.csv")
     pre = load_csv("program_requirement_evidence.csv")
+    interactions = load_csv("program_interactions.csv")
 
     print(f"Loaded: {len(programs)} programs, {len(requirements)} requirements, "
-          f"{len(evidence_types)} evidence types, {len(pre)} program_requirement_evidence rows.")
+          f"{len(evidence_types)} evidence types, {len(pre)} program_requirement_evidence rows, "
+          f"{len(interactions)} program_interactions rows.")
 
-    errors = validate(programs, requirements, evidence_types, pre)
+    errors = validate(programs, requirements, evidence_types, pre, interactions)
     if errors:
         print(f"\nVALIDATION ERRORS ({len(errors)}):")
         for e in errors:

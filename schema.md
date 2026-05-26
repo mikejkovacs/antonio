@@ -1,8 +1,14 @@
 # Caregiver Exploration — Data Schema (Layer One and Layer Two)
 
-**Version:** 0.7 (adds Layer Two — per-family projection — as a first hypothesis)
+**Version:** 0.8 (adds `last_verified_date` to programs and a new `program_interactions` table for multi-program rules)
 **Scope:** Layer One: federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. Layer Two: per-family projection of that landscape onto a specific Care Receiver, Caregiver(s), evidence on hand, and enrollment states. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
-**Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is added in v0.7 as a **hypothesis to be broken** by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+**Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is drafted as a hypothesis-to-be-broken by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+
+**Changes since v0.7:**
+- Added `last_verified_date` field to `programs` (Table 1). Captures the date each program row was last verified against its authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). Will be populated as part of the cluster verification chunks (Chunks 2–4).
+- Added new **Table 5: `program_interactions`** to capture multi-program rules and interactions that don't fit cleanly as gateway relationships or join rows. Examples: the RDSP 10-year clawback rule, RDSP-balances-exempt-from-ODSP-asset-test, CDB-doesn't-claw-back-ODSP, DTC re-verification dynamics at 18, ODSP earnings exemption math. Reliable multi-hop reasoning in V1 depends on having these explicitly captured rather than buried in `notes` columns. Will be populated through the cluster chunks and the cross-cluster chunk.
+- The derived views (formerly Tables 5–6) are renumbered to Tables 6–7. Layer Two tables (formerly 7–13) are renumbered to 8–14. Substantive content is unchanged.
+- Extended `program_type` enum on Table 1 to include `legal_mechanism` (for Henson Trust and similar Ontario-recognised legal instruments). This landed during Chunk 0 (gap pass) ahead of the v0.8 cut.
 
 **Changes since v0.6:**
 - Added Layer Two (Tables 7–13) as a first hypothesis. Entities: persons, care_receivers, caregivers, relationships, professionals, evidence (instances), enrollments. Plus state machines on evidence and enrollments, a persistent profile composition (structured Layer Two + open-form context document), conversation/explanation audit log, and question-map progress tracking. Every Layer Two element carries a confidence tag against caregiver validation; nothing here is committed until tested against lived experience. Layer One is unchanged.
@@ -29,19 +35,22 @@
 
 ## What's in this document
 
-Four source tables and the schema for each:
+Five source tables and the schema for each:
 
 1. **`programs`** — one row per program
 2. **`requirements`** — one row per distinct piece of information or action a program needs
 3. **`evidence_types`** — one row per kind of artifact that can satisfy Requirements
 4. **`program_requirement_evidence`** — the three-way join: per (program, requirement, evidence_type), captures whether the requirement is mandatory for the program, whether this evidence type is the primary path for that program-requirement, per-program recency rules, and conditional application
+5. **`program_interactions`** — multi-program rules and interactions that don't fit as gateway relationships or join rows: clawback rules, asset-exemption rules, re-verification dynamics, earnings-exemption math, etc. Captures the rule-level facts that reliable multi-hop reasoning needs to surface explicitly.
 
 Plus two derived views:
 
-5. **`program_requirements_matrix`** — Programs × Requirements (overlap heatmap)
-6. **`requirement_evidence_matrix`** — Requirements × Evidence Types (artifact reuse heatmap)
+6. **`program_requirements_matrix`** — Programs × Requirements (overlap heatmap)
+7. **`requirement_evidence_matrix`** — Requirements × Evidence Types (artifact reuse heatmap)
 
 Both derived views regenerate from the source tables.
+
+Then Layer Two — per-family projection — is captured across Tables 8–14 (see *Layer Two* section below).
 
 ---
 
@@ -85,6 +94,7 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `renewal_interval_years` | integer | no | If `periodic`, how often. `null` otherwise. |
 | `legislation_reference` | string | no | Statute or regulation, e.g. "Income Tax Act s. 118.3" |
 | `official_url` | string | no | Canonical government URL for the program |
+| `last_verified_date` | date | no | ISO 8601 — date this row was last verified against the authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). When stale beyond the threshold, answers grounded in this row should surface the staleness to the user. |
 | `confidence` | enum | yes | `high` / `medium` / `low` |
 | `notes` | string | no | Free text |
 
@@ -202,7 +212,44 @@ If Program A references "proof of disability" and accepts a doctor's letter, the
 
 ---
 
-## Table 5 (derived) — `program_requirements_matrix`
+## Table 5 — `program_interactions`
+
+Multi-program rules that don't fit cleanly into gateway relationships, evidence reuse, or join rows. One row per distinct rule/interaction. Captures the kinds of facts that reliable multi-hop reasoning needs to surface explicitly: clawbacks, exemptions, calculation rules, bypass routes, re-verification triggers, evidence reuse patterns.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `interaction_id` | string | yes | Stable ID, prefix `int_` (e.g., `int_rdsp_ten_year_clawback`, `int_rdsp_exempt_from_odsp_assets`) |
+| `name` | string | yes | Short human-readable name |
+| `description` | string | yes | Plain-language rule statement — what the interaction actually does in concrete terms |
+| `programs_involved` | string | yes | Pipe-separated list of `program_id`s the rule touches |
+| `kind` | enum | yes | `cascade` / `clawback` / `exemption` / `bypass` / `re_verification_trigger` / `calculation_rule` / `evidence_reuse` |
+| `trigger` | string | no | What event/condition triggers the interaction (e.g., "withdrawal from RDSP within 10 years of grant/bond") |
+| `consequence` | string | no | What happens when triggered (e.g., "Assistance Holdback Amount of grants and bonds is clawed back") |
+| `applies_when_age_min` | integer | no | If the rule has an age-gated trigger |
+| `applies_when_age_max` | integer | no | If the rule has an age-gated trigger |
+| `applies_when_other_condition` | string | no | Free-text condition (e.g., "applicant has CPP contribution history") |
+| `source_url` | string | no | Authoritative source URL for the rule |
+| `last_verified_date` | date | no | ISO 8601 — date this rule was last verified against source. Parallel to the `programs` field. |
+| `confidence` | enum | yes | `high` / `medium` / `low` |
+| `notes` | string | no | Free text — caveats, edge cases, common misunderstandings |
+
+### Notes on the `kind` enum
+
+- **`cascade`** — A's outcome enables/unlocks something at B. Most cascade relationships are already captured by `gateway_program_id`; use this `kind` for cascades that aren't gateway-shaped (e.g., a state of A creates a *condition* for B without B requiring A).
+- **`clawback`** — A's outcome reduces or reverses B's value. RDSP 10-year clawback if grants/bonds were paid and the holder withdraws too early.
+- **`exemption`** — A is excluded from B's rule. RDSP balances are exempt from ODSP's $40K asset limit. CDB payments are exempt from ODSP income calculation.
+- **`bypass`** — A's status satisfies B's eligibility requirement, replacing what B would otherwise demand. The DSO eligibility letter bypasses ODSP's DDP requirement.
+- **`re_verification_trigger`** — An event/age-gate triggers A to require re-confirmation. DTC re-verification at age 18 because adult eligibility criteria differ from child criteria.
+- **`calculation_rule`** — Math or formula governing how A affects B's amount. ODSP's earnings-exemption rules ($1,000/month free, then 75% deduction).
+- **`evidence_reuse`** — The same artifact satisfies disability-proof requirements in multiple programs. The psychoeducational assessment satisfies DSO, ODSP-via-bypass, Passport (inherits), OAP, IEP.
+
+### Notes on use
+
+Interaction rules are read alongside the four source tables when the system answers multi-hop questions. They are *not* alternatives to the existing gateway/enrollment relationships in `programs` and `evidence_types`; they capture rules that aren't naturally representable there. When a rule *could* be modeled either as an interaction row or as a structural relationship in the other tables, prefer the structural representation; reserve `program_interactions` for genuinely cross-cutting rules.
+
+---
+
+## Table 6 (derived) — `program_requirements_matrix`
 
 Not a source — regenerated from Programs, Requirements, and `program_requirement_evidence` whenever they change. Useful for human reading.
 
@@ -217,7 +264,7 @@ Plus a final column `program_count` showing how many programs reference each req
 
 ---
 
-## Table 6 (derived) — `requirement_evidence_matrix`
+## Table 7 (derived) — `requirement_evidence_matrix`
 
 Not a source — regenerated from Requirements, Evidence Types, and `program_requirement_evidence`. Useful for seeing artifact reuse opportunities.
 
@@ -259,7 +306,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 7 — `persons`
+## Table 8 — `persons`
 
 **[drafted]** The base entity. A Person is identified by an ID and can play multiple roles (Care Receiver in one family, Professional in another, Caregiver across multiple families if applicable).
 
@@ -282,7 +329,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 8 — `care_receivers`
+## Table 9 — `care_receivers`
 
 **[drafted]** A Person playing the Care Receiver role for one family. One Person can be a Care Receiver in only one family at a time in V1 (multi-family CRs are a V2+ edge case).
 
@@ -306,7 +353,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 9 — `caregivers`
+## Table 10 — `caregivers`
 
 **[drafted]** A Person playing the Caregiver role for one Care Receiver. Multiple caregivers per care receiver are allowed (primary + secondary).
 
@@ -327,7 +374,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 10 — `relationships`
+## Table 11 — `relationships`
 
 **[drafted]** Links between Persons with effective dates. Most relationships are implicit in the caregivers / care_receivers tables; this table is for relationships that don't fit those (e.g. "this person is the back-up caregiver if I'm unavailable" — a relationship that doesn't map cleanly to is_primary). Lightweight in V1.
 
@@ -345,7 +392,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 11 — `professionals`
+## Table 12 — `professionals`
 
 **[drafted]** Specific practitioners (Dr. Mehta, psychologist at clinic X, ABA therapist, EA at school) the family interacts with. Linked to evidence they produce.
 
@@ -365,7 +412,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 12 — `evidence` (instances)
+## Table 13 — `evidence` (instances)
 
 **[drafted]** Specific artifacts the family holds — instances of Layer One's Evidence Types. The actual T2201 PDF dated 2024-03-15 signed by Dr. Mehta is one evidence instance of `et_t2201_part_b`.
 
@@ -400,7 +447,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 
 ---
 
-## Table 13 — `enrollments`
+## Table 14 — `enrollments`
 
 **[drafted]** The state of a Care Receiver's relationship with each Program in Layer One.
 
@@ -519,10 +566,10 @@ This is what enables the progressive interview pattern — the system always kno
 
 ---
 
-## Status after v0.7
+## Status after v0.8
 
-**Layer One:** four source tables, two derived views, fully populated (16 programs, 31 requirements, 35 evidence types, 185 join rows). Validated. Layer One is stable and unchanged in v0.7.
+**Layer One:** five source tables (programs, requirements, evidence_types, program_requirement_evidence, **program_interactions**), two derived views. 25 programs (16 populated + 9 stubs from the Chunk 0 gap pass), 31 requirements, 35 evidence types, 185 join rows. `program_interactions` table is defined in this version (v0.8) but unpopulated; cluster chunks (Chunks 2–4) will populate it with multi-program rules. `last_verified_date` field is defined on programs but not yet populated.
 
-**Layer Two:** seven tables (persons, care_receivers, caregivers, relationships, professionals, evidence, enrollments) plus three cross-cutting elements (persistent profile open-form context, conversation log, question map progress) drafted as a first hypothesis. Every element carries a confidence tag — `decided` / `drafted` / `wants caregiver validation` — so the validation conversations have a specific agenda. Nothing in Layer Two is committed until tested against lived experience. The `is_hypothetical` flag is reserved across Evidence and Enrollment rows for V2's state-change reasoning.
+**Layer Two:** seven tables (persons, care_receivers, caregivers, relationships, professionals, evidence, enrollments) plus three cross-cutting elements (persistent profile open-form context, conversation log, question map progress) drafted as a first hypothesis in v0.7. Every element carries a confidence tag — `decided` / `drafted` / `wants caregiver validation`. The `is_hypothetical` flag is reserved across Evidence and Enrollment rows for V2's state-change reasoning.
 
-**Next steps:** sketch the question map artifact (a hand-curated dependency tree of what the system needs to know from each family, with Layer One informing which questions unlock which programs); consolidate the V1 picture into a brief (internal + caregiver-facing versions); take to real caregivers for validation. The Layer Two draft is the input to all three.
+**Next steps (Layer One confirmatory pass, Chunks 2–6):** verify each cluster's existing program rows against authoritative sources, refresh values to current figures, populate `last_verified_date`, capture multi-program interaction rules in the new `program_interactions` table, and fully populate the 9 stubs from Chunk 0. Then take Layer Two and the question map to real caregivers for validation.
