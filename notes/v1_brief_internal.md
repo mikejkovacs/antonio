@@ -6,17 +6,15 @@
 
 ## What this is
 
-A caregiver-navigation product for families in Ontario caring for someone with severe lifelong disability. Helps the caregiver understand where they stand across the cobble of federal and Ontario provincial benefits and supports, what's coming, and what their next concrete action is. Operationally, it is an AI-assisted assistant grounded in a structured data model of the cobble. Conversationally, it is a calm, competent presence that knows the family and the landscape.
-
-The exploration that produced V1 is conducted for-profit but explicitly *not* under venture-scale assumptions. A hundred families paying sustainable prices for something genuinely helpful is a success.
+A caregiver-navigation product for families in Ontario caring for someone with severe lifelong disability. Helps the caregiver understand where they stand across the landscape of federal and Ontario provincial benefits and supports, what's coming, and what their next concrete action is. Operationally, it is an AI-assisted assistant grounded in a structured data model of the landscape. Conversationally, it is a calm, competent presence that knows the family and the landscape.
 
 ---
 
 ## The bounded population
 
-Caregivers of a person who has required full, ongoing care since childhood or early adulthood, and will continue to. The cared-for person is not geriatric and not in temporary decline — this is lifelong dependency. Diagnosis is a variable to track but not the organising axis: severe non-verbal autism, profound intellectual disability, severe cerebral palsy, FASD, progressive neuromuscular conditions all qualify.
+Caregivers of a person who has required full, ongoing care since childhood or early adulthood, and will continue to. The cared-for person is not geriatric and not in temporary decline. Diagnosis is a variable to track but not the organising axis: non-verbal autism, intellectual disability, severe cerebral palsy, FASD, progressive neuromuscular conditions all qualify.
 
-The caregiver is the linchpin. Improving caregiver capacity propagates to the dependent person. The product is operational and informational, not clinical or direct-care.
+The caregiver is the focus. Improving caregiver capacity propagates to the dependent person. The product is operational and informational, not clinical or direct-care.
 
 **Geographic constraint:** V1 (and likely several subsequent versions) serves Ontario residents only. The Layer 1 data model is Ontario provincial + federal Canadian programs. Other provinces are deliberately deferred.
 
@@ -24,37 +22,39 @@ The caregiver is the linchpin. Improving caregiver capacity propagates to the de
 
 ## The problem worth solving
 
-The Ontario disability cobble has 16+ active programs spanning federal and provincial jurisdictions. Each has its own eligibility rules, evidence requirements, application processes, deadlines, and renewal cycles. A family with a developmentally-disabled adult child interacts with 8-12 of these simultaneously. The interactions cascade: DTC approval unlocks five federal programs; DSO eligibility unlocks the entire provincial adult-side. A single well-routed psychoeducational assessment can satisfy disability-proof requirements across DSO, ODSP (via bypass), Passport, OAP, and IEP — but only if the family knows to ask for it that way.
+The Ontario disability landscape has 16+ active programs spanning federal and provincial jurisdictions. Each has its own eligibility rules, evidence requirements, application processes, deadlines, and renewal cycles. A family with a developmentally-disabled dependant may interact with 8-12 of these simultaneously. The interactions cascade: Disability-Tax-Credit approval unlocks five federal programs; Development Services Ontario (DSO) eligibility unlocks the entire provincial adult-side. A single well-routed psychoeducational assessment can satisfy disability-proof requirements across DSO, ODSP (via bypass), Passport, OAP, and IEP — but only if the family knows to ask for it that way.
 
-The information is in principle public. In practice, it is fragmented across dozens of government pages, scattered in caregiver Facebook groups, and held in the heads of a small number of specialist practitioners. Families spend hundreds of hours assembling a partial picture, miss benefits they qualify for, miss deadlines that lapse their existing benefits, and arrive at major transitions (the 16-21 child-to-adult-system shift, especially) without paperwork that should have been in place.
+The information is in principle public for families. In practice, it is fragmented across dozens of government pages, scattered in caregiver Facebook groups, and held in the heads of a small number of specialist practitioners. Families spend hundreds of hours assembling a partial picture, miss benefits they qualify for, miss deadlines that lapse their existing benefits, and arrive at major transitions (the 16-21 child-to-adult-system shift, especially) without paperwork that should have been in place.
 
-The candidate problem is **cross-program lifetime benefits navigation**, anchored at the highest-stakes moments. The wedge being developed via the broader exploration is around the psychoeducational assessment — the single most leveraged piece of clinical paperwork in the cobble.
+Additionally, Families don't just miss things — they live with the constant background anxiety of not knowing what they're missing. *Am I doing this right? Am I going to miss something? What don't I know?* Delivering well-founded confidence — the grounded sense that nothing is being left on the table — is itself a substantial part of the value proposition, distinct from the answers themselves.
+
+The candidate problem is **cross-program lifetime benefits navigation**, anchored at high-stakes moments. (The wedge being developed in exploration is around the psychoeducational assessment — the single most leveraged piece of clinical paperwork)
 
 ---
 
-## Why this is possible now (the bespoke-at-scale framing)
+## Why this is possible now
 
-Historically, navigating a bureaucratic landscape this complex required either an expert helper (paid case management, advocacy organisations, specialised lawyers) or self-education on the scale of a part-time job. Both options miss most of the population: paid help is unaffordable for the lower-income end, and self-education is impossible for the most overwhelmed caregivers.
+Historically, navigating a bureaucratic landscape this complex required either an expert helper (paid case management, advocacy organisations, specialised lawyers) or self-education on the scale of a full-time job. Both options miss most of the population: paid help is unaffordable for the lower-income end, and self-education is impossible for the most overwhelmed caregivers.
 
-The technology window has shifted what's possible. A structured data model of the cobble combined with an LLM-powered conversational interface lets the system reason about *each family's specific situation* against the *same underlying knowledge*. This is bespoke-at-scale: the same backend serves every family with answers tuned to their actual circumstances, without per-family human labour. The economic structure that historically made this domain unservable at scale (low per-customer revenue × high per-customer effort) inverts when the per-customer effort approaches zero.
+Technology has shifted what's possible. A structured data model of the landscape combined with an LLM-powered conversational interface lets the system reason about *each family's specific situation* against the *same underlying knowledge*. This is bespoke-at-scale: the same backend serves every family with answers tuned to their actual circumstances, without per-family human labour. The economic structure that historically made this domain unservable at scale (low per-customer revenue × high per-customer effort) inverts when the per-customer effort approaches zero.
 
-This is not a claim that AI solves everything; it claims that AI removes the labour bottleneck that previously made personalised navigation impossible to deliver economically. Reliability still has to be designed for. Trust still has to be earned. The data still has to be correct.
+This is not a claim that AI solves everything; it claims that AI removes the labour bottleneck that previously made personalised navigation impossible to deliver economically. Reliability still has to be designed for. Trust still has to be earned. The data still has to be dependable.
 
 ---
 
 ## What V1 does
 
-V1's capability set is the smallest thing that delivers real value to a real family and clears the trust bar. It serves the following caregiver jobs, captured in `notes/jobs_to_be_done.md`:
+V1's capability set is the smallest thing that delivers real value to a real family and clears the trust bar. It serves the following caregiver jobs:
 
 - **A1** — "I don't even know what I don't know" (newly diagnosed orientation)
-- **A2** — Preparing for the 16-21 transition (concrete deadlines, not "transition" language)
+- **A2** — Preparing for the 16-21 transition (concrete deadlines, will not use "transition" language)
 - **A3** — Catch-up ("I've been told for years I should apply for DTC")
 - **B1** — Renewals and deadlines awareness
 - **B2** — Peer-discovery ("I heard about something — can I claim that too?")
 - **C1** — Actual state changes ("we just moved" / "we got the DSO letter")
 - **D1** — Cascade questions ("if I get DTC, what unlocks") — answerable from Layer 1 alone, deterministically
 
-Operationally, V1 maintains a persistent understanding of the family (structured Layer 2 + open-form context), surfaces where they stand across the cobble in a calm visible-state home view, answers questions in conversation when asked, captures updates with explicit confirmation, and proactively flags upcoming deadlines and newly-unlocked eligibilities. It does not lecture, does not present long task lists, does not push action. It whispers; only raises its voice when something warrants it.
+Operationally, V1 maintains a persistent understanding of the family (structured Layer 2 + open-form context), it surfaces where they stand across the landscape in a calm visible-state home view, answers questions in conversation when asked, captures updates with explicit confirmation, and proactively flags upcoming deadlines and newly-unlocked eligibilities. It does not lecture, does not present long task lists, does not push action, and only raises items when something warrants it.
 
 ---
 
@@ -81,7 +81,7 @@ The product's posture on out-of-scope topics is *productive handoff*: name what 
 
 Three persistent artifacts plus a runtime.
 
-**Layer 1 — `schema.md` Tables 1-6, `data/*.csv`.** The cobble. 16 programs, 31 requirements, 35 evidence types, 185 join rows. Federal + Ontario provincial. Carries `acquisition_model` (entitlement / discretionary_allocation / gateway), age gates, diagnostic gates, means-testing structure, cascade relationships (gateway_program_id, is_enrollment_artifact). Reviewed against authoritative sources on a quarterly cadence plus event-driven triggers (see `memory/layer_one_freshness_commitment.md`). Same data for every family.
+**Layer 1 — `schema.md` Tables 1-6, `data/*.csv`.** The landscape. 16 programs, 31 requirements, 35 evidence types, 185 join rows. Federal + Ontario provincial. Carries `acquisition_model` (entitlement / discretionary_allocation / gateway), age gates, diagnostic gates, means-testing structure, cascade relationships (gateway_program_id, is_enrollment_artifact). Reviewed against authoritative sources on a quarterly cadence plus event-driven triggers. Same data for every family.
 
 **Layer 2 — `schema.md` Tables 7-13.** Per-family state. Persons, care_receivers, caregivers, relationships, professionals, evidence (specific instances of Evidence Types with state machines: not_yet_acquired / in_progress / on_file / expired / superseded), enrollments (state machines: not_applied / preparing / applied / approved_active / approved_waitlisted / rejected / etc.). Plus three cross-cutting elements: persistent profile (open-form context document, the "what makes the system feel like it knows the family" layer), conversation log (audit history of what the system said when), question-map progress tracking (state per question per user — enables progressive interview). Every Layer 2 row carries confidence, source, last_verified_at, and is_hypothetical (reserved for V2). Currently drafted as v0.7 hypothesis; awaits caregiver validation.
 
@@ -107,11 +107,11 @@ State-mutating actions (updates to Layer 2) require explicit confirmation: "I ju
 
 ## Design principles
 
-**Reliability over polish.** Trustworthiness and correctness clear the value bar before polish does. Caregivers will accept rough UX in exchange for confidence; they will not return after one confidently-wrong answer. Less coach-feeling, more reliable-feeling. Boring-but-correct beats polished-but-uncertain. See `memory/reliability_over_polish.md`.
+**Reliability over polish.** Trustworthiness and correctness clear the value bar before polish does. Caregivers will accept rough UX in exchange for confidence; they will not return after one confidently-wrong answer. Less coach-feeling, more reliable-feeling. Boring-but-correct beats polished-but-uncertain.
 
-**Caregiver-warm tone (nurse-by-your-side).** Direct, caring, competent. Not soft, not performative. The signal of caring is "I remembered this thing about you" and "I noticed this," not "I'm so sorry." Empathy expressed through attentiveness, not through feeling-statements. See `memory/caregiver_warm_nurse_tone.md`.
+**Caregiver-warm tone (nurse-by-your-side).** Direct, caring, competent. Not soft, not performative. The signal of caring is "I remembered this thing about you" and "I noticed this," not "I'm so sorry." Empathy expressed through attentiveness, not through feeling-statements.
 
-**Bespoke-at-scale.** The same data model serves every family with bespoke per-family answers. No per-family human labour. See "Why this is possible now" above.
+**Bespoke-at-scale.** The same data model serves every family with bespoke per-family answers. No per-family human labour.
 
 **Data minimisation (as design thinking, not fixed principle).** Collect what's needed when it's needed. Sensitive items (SIN especially) deferred until load-bearing for a specific application. The exact policy on storage vs. re-entry is per-data-type and being designed; not a blanket rule.
 
@@ -167,15 +167,14 @@ The Layer 2 schema and question map are both first drafts marked as hypotheses t
 - **drafted** — derived from Layer 1 logic; reasonable but unvalidated
 - **wants caregiver validation** — explicit uncertainty
 
-The validation pass takes the schema, the question map, and the caregiver-facing brief (see `notes/v1_brief_caregiver.md`) to a small number of real Ontario caregivers of severely-disabled lifelong-dependent people. Focus is on breaking assumptions: which questions feel intrusive or premature, which categories don't match how caregivers think, which state-machine states are too granular, which terminology lands and which doesn't, which omissions matter.
+The validation pass takes the schema, the question map, and the caregiver-facing brief to a small number of real Ontario caregivers of severely-disabled lifelong-dependent people. Focus is on breaking assumptions: which questions feel intrusive or premature, which categories don't match how caregivers think, which state-machine states are too granular, which terminology lands and which doesn't, which omissions matter.
 
-This is the binding constraint on V1 progress (CP2 in the README's kill checkpoints). No build proceeds until at least three caregiver conversations have surfaced enough signal to either confirm the design or trigger revisions.
+This is the binding constraint on V1 progress. No build proceeds until at least three caregiver conversations have surfaced enough signal to either confirm the design or trigger revisions.
 
 ---
 
 ## Open risks worth tracking
 
-- **The "fast and cheap" framing trap.** The product cannot deliver faster diagnostic waits or cheaper psychoeds. It can deliver better preparedness, better routing, better navigation. If V1 positioning slips into promising what it can't deliver, trust erodes. Honest framing: help families *get the most out of* what's available, not change what's available.
 - **Conversation-driven interview is harder than scripted intake.** The "weave between interview and free conversation" ideal is the right north star but technically demanding. Fallback to more-structured interview mode if weaving fails.
 - **Caregivers may not return.** Even well-designed products in this space have low engagement because caregivers are time-poor. The home view's "calm by default" posture is meant to address this, but the design isn't validated yet.
 - **Reliability under multi-step reasoning.** Cascade questions (D1) are deterministic queries — low risk. The progressive accumulation of family state plus correct application of complex eligibility rules (e.g., ODSP earnings exemption math) is where errors can compound. Golden test scenarios are the mitigation.
