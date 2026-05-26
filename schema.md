@@ -68,7 +68,7 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `short_name` | string | no | Common abbreviation (e.g. `DTC`, `ODSP`) |
 | `jurisdiction` | enum | yes | `federal` / `provincial_on` (Ontario-specific in v1; province field allows extension) |
 | `administering_body` | string | yes | Department or agency (e.g. `MCCSS`, `CRA`, `ESDC`, `Ministry of Education`) |
-| `program_type` | enum | yes | `income_support` / `reimbursement_funding` / `tax_credit` / `savings_vehicle` / `service_eligibility_gateway` / `direct_service` / `education` |
+| `program_type` | enum | yes | `income_support` / `reimbursement_funding` / `tax_credit` / `savings_vehicle` / `service_eligibility_gateway` / `direct_service` / `education` / `legal_mechanism` (the last for Ontario-recognised legal instruments like Henson Trust that aren't government programs but interact with the cobble's rules) |
 | `acquisition_model` | enum | yes | `entitlement` (eligibility confirmed → benefit follows; "what I get") / `discretionary_allocation` (eligibility confirmed → enter queue or pool, may not receive or may receive less than maximum; "what I may get") / `gateway` (eligibility itself is the benefit because it unlocks downstream programs) |
 | `age_min` | integer | no | Youngest age eligible. `null` = no minimum (e.g. `0`) |
 | `age_max` | integer | no | Oldest age eligible. `null` = no maximum |
