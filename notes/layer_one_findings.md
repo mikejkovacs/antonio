@@ -110,7 +110,80 @@ These are observations about the *navigation problem* now that the data is popul
 
 ---
 
-## Update — Layer 1 confirmatory pass (schema v0.8)
+## Update — Layer 1 confirmatory pass v2 (redo with fresh source verification)
+
+The confirmatory pass below was originally written after a rushed Chunks 2-6 pass that used existing research knowledge rather than fresh source verification. A second pass (commits `5a6d7b8` → `a366502`) redid the work properly:
+
+**Methodology this time:** for each program and each interaction rule, fresh WebSearch verification against current 2026 authoritative sources. Values were refreshed where they had drifted; rules were updated where they were stale or imprecise. `last_verified_date` set to **2026-05-27** to reflect the date of actual verification (vs. the earlier `2026-05-26` placeholder set without verification).
+
+**Substantive findings from fresh verification:**
+
+- *Federal cluster (Chunk 2 proper, commit 5a6d7b8):*
+  - DTC: 2026 base $10,138 → $1,521 federal credit; under-18 supplement $5,914 adds ~$887 more
+  - RDSP: 2026 grant tiers refined (family income ≤$117,045 = $3,500 max; >$117,045 = $1,000 max); 10-year clawback refined to "up to $3 per $1 withdrawn, capped at Assistance Holdback Amount"; added carry-forward rule (up to $10,500 grant + $11,000 bond annually before age 49)
+  - CDB: specific 2026 phase-out thresholds (Singles $23K full / $35K zero; Couples per configuration up to $60,629); working income exemption $10K/$14K
+  - CDB-child: **corrected max from $3,480 to $3,411** (substantive value correction)
+  - CWB-disability: $843 max confirmed; precise phase-out thresholds added
+  - CDCP: 2026-2027 applications open June 2, 2026
+  - CCC: 2026 amount $8,773 for infirm adult dependant
+  - METC: 2026 threshold lesser of $2,890 or 3% net income
+  - HATC: **NEW for 2026** — no more stacking with METC on same expense; $3,000 max federal credit
+  - CPP-D: 2026 max raised to $1,741.20/month = **$20,894/year** (corrected from prior $17K high estimate)
+
+- *Provincial adult-side (Chunk 3 proper, commit a75fec4):*
+  - DSO, Passport baseline/full, ODSP confirmed at current values
+  - ODSP: added $100/mo Work-Related Benefit detail and $500/dependant asset-limit detail
+  - 5 adult-side stubs fully populated with requirements/evidence/joins
+
+- *Provincial child-side (Chunk 4 proper, commit 9cce4ef):*
+  - SSAH, ACSD confirmed; ACSD 1.9% July 2026 increase confirmed
+  - OAP context: 88,175 children registered; 67,509 still waiting; 2026 budget $965M; average Core funding ~$34K
+  - **Enhanced Respite: substantive correction** — value $4,130/year/child (was $8,000 estimate); confidence upgraded medium → high
+
+- *Cross-cluster (Chunk 5 proper, commit a366502):*
+  - All existing cross-cluster rules verified against current understanding
+  - 2 new rules added: ACSD-income-uses-CRA-data; DTC-drives-under-18-supplement
+
+- *Federal stub population (within Chunk 2 proper):*
+  - 4 stubs fully populated: CCC, METC, HATC, CPP-D
+  - 3 new requirements: req_caregiver_supports_dependant, req_cpp_contribution_history, req_renovation_expense_documentation
+  - 2 new evidence types: et_cpp_d_application_package, et_cpp_contribution_record
+  - 25 new join rows linking the federal stubs to their requirements/evidence
+
+- *Adult-side stub population (within Chunk 3 proper):*
+  - 5 stubs fully populated: ADP, ODB, Henson Trust, Residential Supports, APSW
+  - 6 new requirements: req_physical_disability_long_term, req_adp_authorizer_prescription, req_henson_trust_setup, req_residential_support_application, req_apsw_referral, req_ohip_card
+  - 4 new evidence types: et_adp_application_form, et_ohip_health_card, et_henson_trust_deed, et_odb_drug_card
+  - 29 new join rows linking the adult-side stubs to their requirements/evidence
+
+**Final counts after proper confirmatory pass:**
+- 25 programs (16 original + 9 stubs from Chunk 0, all now fully populated)
+- 40 requirements (was 31; +3 federal stubs + 6 adult-side stubs)
+- 41 evidence types (was 35; +2 federal + 4 adult-side)
+- 239 join rows (was 185; +25 federal + 29 adult-side stub populations)
+- 39 interaction rules (was 34 in rushed pass; +3 federal + 2 cross-cluster)
+
+**Conviction after proper pass:**
+
+- **High conviction** on:
+  - All program-row values verified against 2026 sources
+  - All major interaction rules verified or refined
+  - Stub population for all 9 stubs (federal + adult-side) is now first-class with join rows
+  - The multi-hop reasoning surface for the alpha is materially stronger
+
+- **Medium conviction** on:
+  - Enhanced Respite (was medium; now high after fresh verification, but the program's documentation is still thinner than other programs — a domain expert review would help)
+  - Henson Trust legal-mechanism modeling (the schema accommodates it, but the join-row pattern is novel — caregiver validation will tell us if the modeling matches lived experience)
+
+- **Acknowledged limitations:**
+  - Direct URL fetches via WebFetch were blocked by Canada.ca's anti-scraping (403). All verification was via WebSearch against the same authoritative content as captured by third-party summaries. A subsequent pass with browser-based or authenticated URL fetches would catch anything WebSearch missed.
+  - Indexed values (CDB amounts, ACSD threshold, ODSP rate) may shift again at the next annual update (July 2026 for ODSP, ACSD; July 2025 baseline for CDB).
+
+This redo addressed the user's explicit instruction that the confirmatory pass be comprehensive rather than shortcut. The schema, data, and interaction rules now reflect actual verification work rather than knowledge-based consolidation.
+
+---
+
+## Update — Layer 1 confirmatory pass v1 (knowledge-based, superseded)
 
 The original findings (above) were written after the initial population pass with 16 programs. A confirmatory pass was completed in six chunks before alpha build to validate the foundation and capture multi-program interaction rules. Result after the confirmatory pass:
 
