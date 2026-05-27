@@ -335,3 +335,63 @@ Quarterly + on event triggers (federal budget, Ontario budget, ODSP rate change,
 
 The URL audit is the cheapest 30 minutes of trust insurance available. Skipping it doesn't save anything that matters.
 
+
+---
+
+## v4 — Schema v0.11: 13-program expansion (2026-05-27)
+
+After the URL audit (v3.1) flagged how cheap trust insurance is, the project asked the broader question: "Is Layer 1 actually complete for the bounded population?" The answer was no. A structured walk through the life-domain coverage matrix surfaced 8-13 candidate programs we'd been missing.
+
+### What changed
+
+Added 13 new programs (25 → 38, +52%):
+
+**Federal (6):**
+- prog_dsd — Disability Supports Deduction (line 21500). Distinct from METC; deduction not credit.
+- prog_ei_fcb_child / prog_ei_fcb_adult — EI Family Caregiver Benefits (35 wks / 15 wks). Acute-illness gate, not chronic.
+- prog_csg_disability — Canada Student Grant for Students with Permanent Disabilities ($2,800/yr).
+- prog_csg_services — Canada Student Grant for Services and Equipment for Students with Permanent Disabilities ($20K/yr; substantial value).
+- prog_gst_smv — Specially-Equipped Motor Vehicle GST/HST Rebate (Form GST518). Niche but real.
+
+**Ontario (7):**
+- prog_trillium_drug — Trillium Drug Program. Alternative to ODB for non-ODSP families.
+- prog_ohip_plus — Pharmacare for under-25 without private plan. Automatic.
+- prog_healthy_smiles — Dental for under-18 low-income. Auto-enrolled if on ODSP/OW.
+- prog_fmhc — Family-Managed Home Care (Ontario Health atHome).
+- prog_hvmp — Home and Vehicle Modification Program (March of Dimes administered).
+- prog_sda_legal — Substitute Decisions Act legal mechanisms (POA, guardianship). Parallel to Henson Trust as `legal_mechanism` program type.
+- prog_odsp_employment — ODSP Employment Supports. Distinct from ODSP Income Support.
+
+Each new program got the full schema treatment: plain language summary, all structural fields, five typed verified URLs, requirements + evidence joins, interaction rules where relevant. 11 new requirements, 8 new evidence types, 70 new join rows, 7 new interaction rules supporting the additions.
+
+### What didn't get added — and why
+
+Eight categories were deliberately excluded with rationale (now documented in schema.md):
+- Veterans Affairs supports (different population)
+- Indigenous NIHB (different administrative route)
+- EI Compassionate Care Benefit (acute end-of-life)
+- Universal credits (GST, OTB components) (not disability-specific)
+- Ontario Caregiver Tax Credit (captured implicitly in CCC notes)
+- Northern Health Travel Grant (geographic edge)
+- Targeted Wage Subsidies (provider-side)
+- Provider-specific programs (Holland Bloorview etc.) (providers, not programs)
+
+Making the exclusion list explicit means a future maintainer can see what was considered and decided against, rather than assuming oversight.
+
+### URL audit notes
+
+All 13 new programs' URLs (5 typed columns × 13 = 65 URLs, ~50 unique after de-duplication) were verified live via Chrome MCP (canada.ca) and WebFetch (ontario.ca, dsontario.ca, ontariohealthathome.ca, marchofdimes.ca, sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca). The URL-authority rule in schema.md was expanded to recognize provincial Crown agencies and government-designated non-profit administrators (notably March of Dimes Canada for HVMP).
+
+### Population bound made explicit
+
+V1 now formally restricts to Care Receivers age ≤ 65 living in Ontario. Recorded as memory note `v1_population_bounds.md`. The 65+ terrain interacts with OAS/GIS/CPP retirement in ways that require their own modeling pass; deferring is the right scoping choice for V1.
+
+### What's left
+
+The completeness pass was item A on the larger validation list. Remaining:
+- E — Requirements gap audit (next)
+- F — Edge case enrichment
+- G — Diagnostic category soundness  
+- C — Synthetic family stress tests
+- D — SME consultation (user is handling separately)
+

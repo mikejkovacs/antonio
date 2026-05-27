@@ -66,7 +66,7 @@ Then Layer Two — per-family projection — is captured across Tables 8–14 (s
 - Free-text notes go in their dedicated `notes` columns, never in structured columns.
 - Multi-value fields use a `|` (pipe) separator (e.g. `child|adult|both`), never commas, because commas live inside notes.
 - A `confidence` column on populated rows uses: `high` (directly sourced from official documentation), `medium` (inferred from practitioner guides or news), `low` (inferred from general pattern, needs validation).
-- All URLs stored in Layer 1 are authoritative government sources (canada.ca / ontario.ca / dsontario.ca). Third-party explainers, news articles, and aggregator sites are not stored.
+- All URLs stored in Layer 1 are authoritative sources — either a relevant federal, Ontario, or Crown-agency government domain (`canada.ca`, `ontario.ca`, `dsontario.ca`, `ontariohealthathome.ca`, `sada.mcss.gov.on.ca`, `services.gov.on.ca`, `forms.ontariodrugbenefit.ca`), or a non-profit organization formally designated by government to administer a specific program (e.g., `marchofdimes.ca` for HVMP). Third-party explainers, news articles, and aggregator sites are not stored.
 
 ---
 
@@ -576,6 +576,32 @@ This is what enables the progressive interview pattern — the system always kno
 - Notes are encouraged for anything that doesn't fit structured columns. Especially: edge cases, gotchas, things that look simple but aren't (the "treatment is working" trap on T2201 Part B is exactly this kind of note).
 
 ---
+
+## Status after v0.11
+
+**Layer One:** five source tables, two derived views, fully populated and verified against 2026 authoritative sources. 38 programs (25 from earlier versions + 13 added in v0.11), 51 requirements, 48 evidence types, 309 join rows, 46 multi-program interaction rules. `last_verified_date` populated as 2026-05-27 across the full set.
+
+**v0.11 change:** added 13 programs identified in the completeness pass — 6 federal (Disability Supports Deduction; EI Family Caregiver Benefit for Children and for Adults; Canada Student Grants for Students with Permanent Disabilities and for Services and Equipment; Specially-Equipped Motor Vehicle GST/HST Rebate) and 7 Ontario provincial (Trillium Drug Program; OHIP+; Healthy Smiles Ontario; Family-Managed Home Care; Home and Vehicle Modification Program; Substitute Decisions Act Legal Mechanisms; ODSP Employment Supports). Schema also expanded the URL-authority rule to include `ontariohealthathome.ca`, `marchofdimes.ca`, `forms.ontariodrugbenefit.ca`, `sada.mcss.gov.on.ca`, and `services.gov.on.ca` (provincial Crown agencies and government-designated administrators).
+
+V1 population bound made explicit: every program respects `age_max` ≤ 65 to reflect the V1 scoping choice (defer 65+ terrain to a later version).
+
+## Deliberately excluded from Layer 1
+
+These programs and benefit categories were considered during the v0.11 completeness pass and deliberately excluded. Listed here so the exclusion is auditable rather than implicit.
+
+| Excluded | Why |
+|---|---|
+| Veterans Affairs Canada disability supports | Different population (veterans), administered separately from CRA/ESDC disability stream |
+| Indigenous Non-Insured Health Benefits (NIHB) | Different administrative route (FNIHB); intersects with bounded population only when Care Receiver is First Nations or Inuit |
+| EI Compassionate Care Benefit (26 weeks, end-of-life) | Acute end-of-life only; outside lifelong-disability bounded population |
+| Universal credits (GST/HST credit, Ontario Trillium Benefit components, Climate Action Incentive) | Not disability-specific; captured implicitly via "tax filing as prerequisite" interactions |
+| Ontario Caregiver Tax Credit (provincial parallel to federal CCC) | Captured in CCC `notes` field as "provincial parallel credit applies on top"; consistent with how DTC and METC provincial parallels are handled |
+| Northern Health Travel Grant | Geographic edge case; applies only to Northern Ontario residents who need to travel for specialist care. Defer to a later version. |
+| Targeted Wage Subsidies / Opportunities Fund | Provider-side employment support funding, not direct-to-individual benefit |
+| Provider-specific programs (Holland Bloorview, ErinoakKids, regional service agencies, etc.) | Providers, not programs. Layer 2 will track relationships with specific providers per family. |
+| Ontario Works | Universal social assistance; not disability-specific. Mentioned only as transitional context in some `notes` fields. |
+
+V1.x / V2 may revisit these decisions. Adding a program here is a deliberate scoping choice that should be made explicitly, not by drift.
 
 ## Status after v0.10
 
