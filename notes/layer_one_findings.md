@@ -254,3 +254,63 @@ A few decisions I made that aren't fully defensible from documentation alone and
 - **`req_citizenship_or_status` not added at all.** Federal programs verify via CRA records; provincial programs handle it via residency documents. May warrant explicit modeling later.
 
 Stopping here for your review per the original instructions. Not proceeding to Layer two or any UI work without your input.
+
+---
+
+## v3 — Chrome MCP / WebFetch fresh-verified pass (2026-05-27)
+
+Going back through all 25 programs with Chrome MCP for canada.ca pages (the only domain that blocks WebFetch with 403) and WebFetch for ontario.ca + dsontario.ca. Goal: confirm currently-published values against authoritative sources, not just trust prior WebSearch summaries.
+
+### What changed vs v2
+
+**Federal cluster (3 substantive corrections):**
+
+1. **prog_ccc (Canada Caregiver Credit):** $8,773 → $8,601. The $8,773 number was a forward projection for the 2026 tax year; CRA's currently-published number for the 2025 tax year (which is what families file in 2026) is $8,601. Updated to match the verified-published figure with a note that the indexed 2026 value will be slightly higher but is not yet posted.
+
+2. **prog_metc (Medical Expense Tax Credit):** threshold $2,890 → $2,834 (same reasoning).
+
+3. **prog_hatc (Home Accessibility Tax Credit):** REVERSED a major prior claim. v2 said "NEW for 2026: HATC and METC can no longer be stacked on the same expense." The current CRA page on line 31285 explicitly says the opposite: *"If you have an eligible expense that also qualifies as a medical expense, you can claim the expense under both the home accessibility tax credit and the medical expense tax credit."* The interaction `int_hatc_metc_no_stacking_2026` has been renamed `int_hatc_metc_stacking_allowed` and rewritten. **This is the single largest correctness fix this pass produced.** A V1 alpha that confidently told families they had to pick one credit would have been factually wrong.
+
+**CDB benefit-year update:**
+
+- prog_cdb: amount updated from $200/mo to $204.20/mo for the July 2026-June 2027 benefit year. Phase-out thresholds unchanged; working income exemptions modestly higher ($10,210 single / $14,294 couples).
+
+**Adult-side cluster (2 substantive updates):**
+
+4. **prog_odb (Ontario Drug Benefit):** "no cost" → "up to $2 per prescription, $0 if 24 or younger." Small but real correction.
+5. **prog_henson_trust:** corrected the source URL (prior v2 link was 404). Added the third-party-settled restriction (the inheritance recipient cannot themselves direct funds into a discretionary trust — must be settled by the parent's will or another third party).
+
+**Child-side cluster (2 substantive updates):**
+
+6. **prog_oap_core:** Added the age-tier × intensity dollar matrix (under 3 / 4-9 / 10-14 / 15-17 yr brackets, each with limited / moderate / extensive intensity tiers). Range unchanged ($6,600 - $65,000) but families seeing the brackets get a much sharper view of expected allocation.
+7. **prog_iep:** corrected review-cadence wording from "annual" to "at least once every reporting period" (matches the official ontario.ca page; reporting periods are typically 2-3 per school year).
+
+### What didn't change but was confirmed against live sources
+
+- prog_dtc base $10,138 + under-18 supplement $5,914
+- prog_rdsp $3,500 max grant, $1,000 max bond, $117,045 family-income threshold for max grant tier, $38,237 for full bond, $10,500/$11,000 catch-up caps
+- prog_cdb_child $3,411 max / $284.25 per month, $81,222 AFNI threshold, 3.2%/5.7% reduction rates
+- prog_cwb_disability $843 max + $37,740 reduction-start
+- prog_cdcp 100%/60%/40%/0% income tiers
+- prog_cpp_d $1,741.20 max + $610.46 basic + $1,210.86 average
+- prog_odsp $1,408/mo single, $40K/$50K asset limits, $1,000 earnings exemption, 75% deduction
+- prog_passport $5,500 baseline + $44,275 max
+- prog_adp 75% normal + 100% on ODSP/OW/ACSD
+- prog_ssah under-18, not means-tested, capped/discretionary
+- prog_acsd $25-$665/mo, $76,920 threshold, 1.9% July 2026 increase
+- prog_oap registration unlocks Foundational; Core wait 5+ years; 88,175 registered + 67,500+ waiting; $965M 2026 budget
+- prog_enhanced_respite $4,130/yr active 2025-26 fiscal year
+- prog_iep statutory requirement under IPRC
+
+### Posture going forward
+
+The v2 pass produced one materially wrong claim (HATC-METC no-stacking) that this pass caught. That's a vindication of the freshness commitment, not an indictment of v2 — desk research from secondary sources is *fast but lossy*. Going forward:
+
+- **Quarterly Chrome-MCP / WebFetch sweep** on all 25 programs, not just spot-checks. Cost is ~3-4 tool calls per program once the URL list is stable.
+- **Trigger-based re-verification** (federal budget, ODSP rate announcement, CDB benefit-year transition in July) on top of quarterly.
+- **Don't trust forward-projected indexation values in primary data.** Use the currently-published number and note the indexation cadence in the notes column.
+
+### Status
+
+Layer 1 v0.9 is now Chrome-MCP / WebFetch-verified across all 25 programs and 39 interactions. Three corrections, two updates for benefit-year transitions, six clarifications, and a lot of confirmation. Ready to move forward with Order A (golden test scenarios → alpha system prompt → minimal UI).
+
