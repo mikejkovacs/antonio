@@ -314,3 +314,24 @@ The v2 pass produced one materially wrong claim (HATC-METC no-stacking) that thi
 
 Layer 1 v0.9 is now Chrome-MCP / WebFetch-verified across all 25 programs and 39 interactions. Three corrections, two updates for benefit-year transitions, six clarifications, and a lot of confirmation. Ready to move forward with Order A (golden test scenarios → alpha system prompt → minimal UI).
 
+
+---
+
+## v3.1 — URL audit + freshness ritual update (2026-05-27)
+
+After the v3 verification pass added typed URL columns to programs, I tested every URL in the file (51 unique). **14 were broken** — about 28%. Specifically: most of the deeper sub-page URLs I had populated based on assumed canada.ca naming conventions weren't real paths. The DTC alone had four wrong URLs (the actual paths use `/eligible-dtc.html`, `/how-apply-dtc.html`, etc., not what I'd guessed).
+
+The cost of shipping with broken URLs is high — even one user clicking a citation and landing on "Page not found" damages trust meaningfully. So the URL audit is now part of the freshness ritual, not optional:
+
+### Freshness ritual (revised)
+
+Quarterly + on event triggers (federal budget, Ontario budget, ODSP rate change, CDB benefit-year transition in July):
+
+1. **Source verification** — Chrome MCP (canada.ca) / WebFetch (ontario.ca, dsontario.ca) every program's amount + eligibility pages; confirm cited dollar values, thresholds, and rule statements against the live page.
+2. **URL audit** — navigate to every URL in `programs.csv` (overview, amount, eligibility, apply, contact for all 25 programs = ~51 unique URLs) AND every `source_url` in `program_interactions.csv`. Any 404 or redirected-to-error must be fixed before close of pass.
+3. **Validation script** — `python3 scripts/build_views.py` must PASS.
+4. **`last_verified_date` bumped** on every touched row.
+5. **Findings note appended** with summary of corrections.
+
+The URL audit is the cheapest 30 minutes of trust insurance available. Skipping it doesn't save anything that matters.
+
