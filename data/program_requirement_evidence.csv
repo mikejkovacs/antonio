@@ -184,3 +184,28 @@ prog_iep,req_applicant_dob,et_birth_certificate,true,false,,,,,Used at school en
 prog_iep,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,true,60,,,,,Submitted as supporting documentation to IPRC,assessment_phase,high,"School-board psychoed is the most common route (free but waitlisted); privately-obtained psychoed ($3,000–$4,500) accelerates."
 prog_iep,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,false,12,,,,,Submitted as supporting documentation to IPRC,assessment_phase,medium,Alternate — doctor reports and similar can support IPRC identification even without a full psychoed
 prog_iep,req_iprc_identification,et_iprc_statement_of_decision,true,true,,,,,,IPRC formal meeting,assessment_phase,high,Procedural identification under Education Act
+prog_ccc,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,T1 return - dependant identification,annual_renewal,high,Care receiver named as dependant on caregiver's return
+prog_ccc,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,T1 return,annual_renewal,high,
+prog_ccc,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_ccc,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Caregiver's tax return filed for the credit year
+prog_ccc,req_caregiver_supports_dependant,et_health_professional_disability_letter,true,true,12,,,,,Held by caregiver; submitted on CRA request,annual_renewal,high,Signed statement from medical practitioner confirming dependant's impairment and the dependence relationship. NO DTC required.
+prog_metc,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,T1 return lines 33099/33199,annual_renewal,high,
+prog_metc,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,T1 return,annual_renewal,high,
+prog_metc,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_metc,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Eligible medical expenses claimed on lines 33099 (taxpayer/spouse/minor children) or 33199 (other dependants)
+prog_hatc,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,T1 return line 31285,annual_renewal,high,
+prog_hatc,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,T1 return,annual_renewal,high,
+prog_hatc,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,annual_renewal,high,
+prog_hatc,req_tax_return_filed,et_cra_notice_of_assessment,true,true,12,,,,,On CRA file,annual_renewal,high,Eligible accessibility expenses claimed on line 31285
+prog_hatc,req_dtc_approval_status,et_dtc_approval_notice,true,true,,,,,Eligible individual must be DTC-approved (or age 65+),On CRA file,annual_renewal,high,Eligibility cascade — DTC OR age 65+. NEW for 2026: cannot stack same expense with METC.
+prog_hatc,req_renovation_expense_documentation,et_consumer_receipts_invoices,true,true,12,,,,,Held by family; submitted on CRA request,annual_renewal,high,"Receipts/invoices for accessibility renovation work. Eligible: grab bars, ramps, lifts, walk-in tubs, accessible bathrooms, widened doorways."
+prog_cpp_d,req_applicant_name,et_cpp_d_application_package,true,true,,,,,,ISP-1151 form,initial_application,high,
+prog_cpp_d,req_applicant_sin,et_cpp_d_application_package,true,true,,,,,,ISP-1151 form,initial_application,high,
+prog_cpp_d,req_applicant_dob,et_cpp_d_application_package,true,true,,,,,,ISP-1151 form,initial_application,high,
+prog_cpp_d,req_applicant_address,et_cpp_d_application_package,true,true,,,,,,ISP-1151 form,initial_application,high,
+prog_cpp_d,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,On CRA file,initial_application,high,
+prog_cpp_d,req_cpp_contribution_history,et_cpp_contribution_record,true,true,,,,,,Service Canada record,initial_application,high,4 of last 6 years (or 3 of 6 if 25+ years total). Most lifelong-dependent persons fail this test.
+prog_cpp_d,req_proof_of_substantial_disability,et_cpp_d_application_package,true,true,,18,64,,,ISP-2519 medical report within ISP-1151 package,assessment_phase,high,ISP-2519 medical report completed by physician or nurse practitioner; documents severe and prolonged disability preventing substantially gainful employment
+prog_cpp_d,req_practitioner_certification,et_cpp_d_application_package,true,true,,,,,,ISP-2519 medical report section,assessment_phase,high,Physician or nurse practitioner signs the medical report
+prog_cpp_d,req_practitioner_credentials,et_cpp_d_application_package,true,true,,,,,,ISP-2519 medical report section,assessment_phase,high,
+prog_cpp_d,req_diagnosis_or_clinical_history,et_cpp_d_application_package,true,true,,,,,,ISP-2519 narrative sections,assessment_phase,high,Captured within the ISP-2519 medical report narrative

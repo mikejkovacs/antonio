@@ -1,32 +1,35 @@
 requirement_id,name,category,prog_dtc,prog_dso,prog_passport_baseline,prog_passport_full,prog_odsp,prog_rdsp,prog_cdb,prog_cdb_child,prog_cwb_disability,prog_cdcp,prog_ssah,prog_acsd,prog_oap_foundational,prog_oap_core,prog_enhanced_respite,prog_iep,prog_adp,prog_odb,prog_ccc,prog_metc,prog_hatc,prog_cpp_d,prog_henson_trust,prog_residential_supports,prog_apsw,count
-req_applicant_name,Legal name of the person with the disability,identification,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,,,,,,,,16
-req_applicant_dob,Date of birth of the person with the disability,demographics,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,,,,,,,,16
-req_applicant_address,Mailing address of the person with the disability,demographics,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,,,,,,,,,15
+req_applicant_name,Legal name of the person with the disability,identification,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,M,,,,20
+req_applicant_dob,Date of birth of the person with the disability,demographics,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,M,,,,20
+req_applicant_address,Mailing address of the person with the disability,demographics,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,,,,,,,M,,,,16
+req_applicant_sin,SIN of the person with the disability,identification,M,,M,M,M,M,M,M,M,M,,,,,,,,,,,,M,,,,10
 req_consent_release_information,Consent to release medical or clinical information to the program administrator,consent,M,M,M,M,M,,,,,M,M,M,M,M,,,,,,,,,,,,10
-req_applicant_sin,SIN of the person with the disability,identification,M,,M,M,M,M,M,M,M,M,,,,,,,,,,,,,,,,9
+req_canadian_residency_tax_purposes,Canadian residency for tax purposes,demographics,,,,,,M,M,M,M,M,,,,,,,,,M,M,M,M,,,,9
 req_legal_authority_to_represent,Legal authority to act on behalf of the Care Receiver, guardianship order,M*,M*,M*,M*,M*,M*,M*,,,M*,,,,,,,,,,,,,,,,8
 req_proof_of_ontario_residency,Proof of current Ontario residency,demographics,,M,M*,M*,M,,,,,,M,M,M,,M,,,,,,,,,,,8
+req_tax_return_filed,Annual income tax return on file with CRA,financial,,,,,,M,M,M,M,M,,,,,,,,,M,M,M,,,,,8
+req_dtc_approval_status,Current DTC approval on file with CRA,proof_of_disability,,,,,,M,M,M,M,M*,,,,,,,,,,,M*,,,,,6
 req_receipts_submission_reimbursement,Submission of receipts and invoices for reimbursement of eligible expenses,application_action,,,M,M,,,,,,,M,,,M,M,,,,,,,,,,,5
-req_dtc_approval_status,Current DTC approval on file with CRA,proof_of_disability,,,,,,M,M,M,M,M*,,,,,,,,,,,,,,,,5
-req_canadian_residency_tax_purposes,Canadian residency for tax purposes,demographics,,,,,,M,M,M,M,M,,,,,,,,,,,,,,,,5
-req_tax_return_filed,Annual income tax return on file with CRA,financial,,,,,,M,M,M,M,M,,,,,,,,,,,,,,,,5
+req_practitioner_certification,Certification by a qualified medical practitioner,professional_certification,M,M,,,M*,,,,,,,,,,,,,,,,,M,,,,4
+req_diagnosis_or_clinical_history,Clinical history relevant to the disability,historical_documentation,M,M,,,M*,,,,,,,,,,,,,,,,,M,,,,4
+req_practitioner_credentials,Credentials of the certifying practitioner, profession,M,M,,,M*,,,,,,,,,,,,,,,,,M,,,,4
 req_funding_plan,Submission of a program funding plan,application_action,,,M,M,,,,,,,M,,,M,,,,,,,,,,,,4
 req_financial_eligibility,Demonstration of financial eligibility for a means-tested program,financial,,,,,M,,,,M,M,,M,,,,,,,,,,,,,,4
-req_practitioner_certification,Certification by a qualified medical practitioner,professional_certification,M,M,,,M*,,,,,,,,,,,,,,,,,,,,,3
-req_diagnosis_or_clinical_history,Clinical history relevant to the disability,historical_documentation,M,M,,,M*,,,,,,,,,,,,,,,,,,,,,3
-req_practitioner_credentials,Credentials of the certifying practitioner, profession,M,M,,,M*,,,,,,,,,,,,,,,,,,,,,3
 req_proof_of_developmental_disability,Proof of developmental disability per Ontario criteria,proof_of_disability,,M,M,M,,,,,,,,,,,,,,,,,,,,,,3
 req_proof_of_child_disability_functional_needs,Proof of child's disability and functional support needs,proof_of_disability,,,,,,,,,,,M,M,,,,M,,,,,,,,,,3
 req_functional_impact_description,Description of the functional impact of the disability,functional_assessment,M,,,,M*,,,,,,,,,,,,,,,,,,,,,2
 req_adss_completion,Completion of the ADSS (Application for Developmental Services and Supports) intake,application_action,,M,,M,,,,,,,,,,,,,,,,,,,,,,2
 req_sis_a_completion,Completion of the SIS-A 2nd Edition (Supports Intensity Scale - Adult) assessment,functional_assessment,,M,,M,,,,,,,,,,,,,,,,,,,,,,2
 req_pmf_designation,Designation of a Person Managing Funds (or equivalent funds-management role),application_action,,,M,M,,,,,,,,,,,,,,,,,,,,,,2
+req_proof_of_substantial_disability,Proof of substantial disability per ODSP-style criteria,proof_of_disability,,,,,M,,,,,,,,,,,,,,,,,M*,,,,2
 req_autism_diagnosis,Written diagnosis of Autism Spectrum Disorder,proof_of_disability,,,,,,,,,,,,,M,M,,,,,,,,,,,,2
 req_representative_name_sin,Name and SIN of the legal representative or person claiming the credit,identification,M*,,,,,,,,,,,,,,,,,,,,,,,,,1
-req_proof_of_substantial_disability,Proof of substantial disability per ODSP-style criteria,proof_of_disability,,,,,M,,,,,,,,,,,,,,,,,,,,,1
 req_open_rdsp_plan,Open an RDSP at an approved financial institution,application_action,,,,,,M,,,,,,,,,,,,,,,,,,,,1
 req_receiving_canada_child_benefit,Parent / guardian receiving the Canada Child Benefit for the child,application_action,,,,,,,,M,,,,,,,,,,,,,,,,,,1
 req_no_other_dental_coverage,Declaration that the Care Receiver has no other dental coverage,application_action,,,,,,,,,,M,,,,,,,,,,,,,,,,1
 req_iprc_identification,IPRC identification as an exceptional pupil,proof_of_disability,,,,,,,,,,,,,,,,M,,,,,,,,,,1
 req_medically_fragile_technology_dependent,Assessment confirming the child is medically fragile and/or technology dependent (MFTD),proof_of_disability,,,,,,,,,,,,,,,M,,,,,,,,,,,1
 req_oap_determination_of_needs,Completion of the OAP Determination of Needs process,functional_assessment,,,,,,,,,,,,,,M,,,,,,,,,,,,1
+req_caregiver_supports_dependant,Caregiver provides support for dependant due to impairment,demographics,,,,,,,,,,,,,,,,,,,M,,,,,,,1
+req_cpp_contribution_history,CPP contribution history meeting CPP-D thresholds,historical_documentation,,,,,,,,,,,,,,,,,,,,,,M,,,,1
+req_renovation_expense_documentation,Documentation of qualifying accessibility renovation expenses,financial,,,,,,,,,,,,,,,,,,,,,M,,,,,1
