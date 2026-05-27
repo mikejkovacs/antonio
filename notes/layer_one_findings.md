@@ -431,3 +431,41 @@ Confidence ratings: all `high` or `medium` (no `low`-confidence rows remaining);
 - **Phase D — SME consultation.** User is handling separately.
 - **Bounded population reminder.** V1 serves CR ≤ 65 living in Ontario; 65+ and other provinces remain deferred.
 
+
+---
+
+## v4.2 — Phase C: synthetic family stress tests (2026-05-27)
+
+Ran 7 hypothetical families end-to-end through Layer 1 (`notes/layer_one_stress_tests.md`):
+
+1. 4-year-old newly-diagnosed ASD, two working parents, high HH income
+2. 16-year-old severe ID, single parent on ODSP
+3. 22-year-old aged out of OAP, DSO-confirmed, Passport baseline
+4. 45-year-old medically fragile adult, elderly parents, no Henson Trust
+5. 12-year-old MFTD child, two-parent family, high medical expenses
+6. 18-year-old turning 18, DTC re-verification pending, RDSP not opened
+7. 8-year-old severe ADHD + ASD, OAP wait, income just over ACSD threshold
+
+**Result:** Layer 1 holds up. No structural rewrites needed.
+
+**Gap surfaced and fixed:** CDB-child → CDB-adult transition timing at 18th birthday wasn't an explicit interaction rule. Added `int_cdb_child_to_adult_transition_at_18` documenting the month-of-birthday cutoff + possible one-month payment gap. Surfaced by Scenario 6.
+
+**Other "gaps" were not Layer 1 issues:**
+- Order-of-operations heuristics ("pursue OAP registration before DTC") belong in the alpha system prompt, not Layer 1 data.
+- Threshold-edge experiences ("$80K just over ACSD's $76,920") — Layer 1 captures the rule; surfacing closeness is retrieval / alpha concern.
+- Multi-diagnosis reasoning (ASD + ADHD) — diagnoses table handles each; alpha must reason about union.
+- Anticipatory planning prompts — alpha territory.
+- Household composition changes over time — Layer 2's persons + relationships handles this.
+
+**Confidence after stress tests:** Layer 1 is fit for purpose for the V1 alpha. The model captures the structural reality of the bounded population's program landscape. What remains is alpha-system-prompt design + retrieval setup (the Order A continuation), and SME validation (Phase D, user-handled).
+
+### Final Layer 1 state (schema v0.11)
+
+- 38 programs, 55 requirements, 50 evidence types
+- 359 program_requirement_evidence join rows
+- 52 multi-program interaction rules (5 from Phase F + 1 from Phase C)
+- 26 diagnoses (lookup table)
+- All URLs verified live
+- All `last_verified_date` = 2026-05-27
+- No `low`-confidence rows remaining
+
