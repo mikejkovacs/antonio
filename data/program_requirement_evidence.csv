@@ -308,3 +308,53 @@ prog_odsp_employment,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initi
 prog_odsp_employment,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
 prog_odsp_employment,req_substantial_barrier_to_employment,et_odsp_es_verification_disability,true,true,,,,,,,initial_application,high,
 prog_odsp_employment,req_consent_release_information,et_ohip_health_card,true,false,,,,,,,initial_application,high,
+prog_cdb,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_cdb_child,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_cpp_d,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_cwb_disability,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_child,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_odsp,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_acsd,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_passport_baseline,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_passport_full,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_ssah,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_enhanced_respite,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_oap_core,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_fmhc,req_banking_direct_deposit,et_banking_information,true,true,,,,,,,initial_application,high,
+prog_cdb,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_cdb_child,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_cwb_disability,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_cdcp,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_ccc,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_metc,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_odsp,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_acsd,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_healthy_smiles,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_rdsp,req_marital_status_household_composition,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_ccc,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_cdb_child,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_cdb,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_cdcp,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_metc,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_hatc,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_dtc,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_rdsp,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_ssah,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_acsd,req_caregiver_sin,et_sin_record,true,true,,,,,,,initial_application,high,Caregiver / claimant SIN (distinct from Care Receiver's). For tax credits the SIN appears on the caregiver's T1.
+prog_cdb_child,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_ssah,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_acsd,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_oap_foundational,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_oap_core,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_iep,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_healthy_smiles,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_enhanced_respite,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
+prog_ohip_plus,req_custody_documentation_separated_parents,et_custody_order_or_separation_agreement,false,true,,,,,Parents are separated or divorced and one parent claims,,initial_application,high,Conditional: only required when parents are not in an intact-family situation. For intact families this requirement does not apply.
