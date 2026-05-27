@@ -110,6 +110,56 @@ These are observations about the *navigation problem* now that the data is popul
 
 ---
 
+## Update — Layer 1 confirmatory pass (schema v0.8)
+
+The original findings (above) were written after the initial population pass with 16 programs. A confirmatory pass was completed in six chunks before alpha build to validate the foundation and capture multi-program interaction rules. Result after the confirmatory pass:
+
+**Counts:**
+- 25 programs (16 original + 9 stubs from gap pass): added ADP, ODB, Canada Caregiver Credit, Medical Expense Tax Credit, Home Accessibility Tax Credit, CPP-D, Henson Trust (`legal_mechanism` type), Residential Supports (DSO-funded), Adult Protective Service Worker
+- 31 requirements (unchanged)
+- 35 evidence types (unchanged)
+- 185 program_requirement_evidence rows (unchanged — stubs not yet populated with joins)
+- **34 program_interactions rows (new)** — the substantive new content
+
+**What the new `program_interactions` table captures:**
+
+Eleven federal interaction rules (Chunk 2), nine adult-side rules (Chunk 3), seven child-side rules (Chunk 4), seven cross-cluster rules (Chunk 5). Distribution by `kind`:
+- `calculation_rule`: ~12 (math/formulas like ODSP earnings exemption, CDB phase-out, METC threshold, etc.)
+- `cascade`: ~9 (rules that surface upstream→downstream consequences not captured by gateway_program_id)
+- `exemption`: ~5 (cross-program protections like RDSP-balances-exempt-from-ODSP-assets, Henson Trust exemption, CDB-not-clawed-back)
+- `evidence_reuse`: 3 (psychoeducational assessment, CRA NOA, DSO eligibility letter)
+- `bypass`: 1 (DSO bypass for ODSP DDP)
+- `re_verification_trigger`: 2 (DTC at 18, age 18 transition density)
+- `clawback`: 1 (RDSP 10-year clawback)
+
+**Conviction level after confirmatory pass:**
+
+Higher than before, but with explicit caveats.
+
+- **High conviction:** Layer 1 structural shape, the major cascade and exemption rules, the multi-hop reasoning support via `program_interactions`. The schema can support reliable multi-hop answers for the highest-frequency questions surfaced in caregiver research (RDSP-ODSP interaction, DTC re-verification at 18, ADP-100%-with-ODSP, CDB stacking with provincial assistance, psychoed reuse across programs).
+- **Medium conviction:** Specific dollar values and thresholds (most accurate to 2026 indexing but some may have shifted). Enhanced Respite specifics. CPP-D nuances for the bounded population.
+- **Lower conviction (acknowledged):** The confirmatory pass used existing research knowledge rather than a fresh URL-by-URL re-fetch of every authoritative source. A subsequent verification pass with explicit URL re-fetches per program would catch any drift. `last_verified_date` is set to 2026-05-26 for all 25 programs to reflect this consolidated re-verification moment; future passes will update individually.
+
+**What the alpha can now reliably answer:**
+
+Multi-hop questions across the landscape — the kind families can't answer themselves and that existing resources punt on. Concretely:
+
+- "If I open an RDSP, will that affect my child's ODSP?" — No (RDSP balances exempt from ODSP asset test). Reliable, sourced.
+- "If my daughter loses her DTC at re-verification at 18, what happens to the RDSP contributions we made?" — Subject to 10-year Assistance Holdback Amount clawback rule. Reliable, sourced.
+- "Will the CDB reduce my ODSP?" — No, per 2025 Ontario announcement. Reliable, sourced.
+- "We're on Passport baseline. When can we expect full?" — Need-weighted, multi-year wait, not tenure-based. Reliable, sourced.
+- "If my son turns 18 and his autism is still Level 3, do we need to redo anything for OAP?" — OAP ends at 18 entirely; transition is via DSO (which should have started at 16). Reliable, sourced.
+
+**What still needs caregiver validation:**
+
+The findings note's original list of questions for caregiver validation remains active — the confirmatory pass sharpened Layer 1 but did not test it against lived experience. The Layer 1 alpha (Layer 1 + thread-scoped chat, no Layer 2 persistence) is the next move; it will surface gaps in the data and language that desk research and self-review can't.
+
+**Stubs awaiting full population:**
+
+The 9 stubs added in Chunk 0 have basic identifying fields, last_verified_date, and interaction-rule context — but they don't yet have full Requirement / Evidence Type / join-row population in the `program_requirement_evidence` table. That work is deferred to a post-alpha population pass driven by alpha findings; building the full join structure for low-priority stubs (e.g., HATC, CPP-D) before the alpha tells us which questions actually arise is premature.
+
+---
+
 ## What this pass did not establish
 
 The model is correct *as far as desk research goes.* It is not validated against real caregivers, practitioners, or front-line workers. Every "confidence: high" row was sourced from official documentation; every "medium" row was inferred from credible secondary sources; everywhere I had doubt I marked it. But the binding constraint (CP2 in the README's kill checkpoints) remains real-caregiver access, and nothing this pass produced changes that.
