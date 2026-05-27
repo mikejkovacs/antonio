@@ -209,3 +209,32 @@ prog_cpp_d,req_proof_of_substantial_disability,et_cpp_d_application_package,true
 prog_cpp_d,req_practitioner_certification,et_cpp_d_application_package,true,true,,,,,,ISP-2519 medical report section,assessment_phase,high,Physician or nurse practitioner signs the medical report
 prog_cpp_d,req_practitioner_credentials,et_cpp_d_application_package,true,true,,,,,,ISP-2519 medical report section,assessment_phase,high,
 prog_cpp_d,req_diagnosis_or_clinical_history,et_cpp_d_application_package,true,true,,,,,,ISP-2519 narrative sections,assessment_phase,high,Captured within the ISP-2519 medical report narrative
+prog_adp,req_applicant_name,et_adp_application_form,true,true,,,,,,ADP application form,initial_application,high,
+prog_adp,req_applicant_dob,et_adp_application_form,true,true,,,,,,ADP application form,initial_application,high,
+prog_adp,req_applicant_address,et_adp_application_form,true,true,,,,,,ADP application form,initial_application,high,
+prog_adp,req_ohip_card,et_ohip_health_card,true,true,,,,,,Held by family; OHIP number on application,initial_application,high,Valid OHIP card required for ADP eligibility
+prog_adp,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,OHIP card serves as residency evidence,initial_application,high,
+prog_adp,req_proof_of_ontario_residency,et_proof_of_residency_document,true,false,3,,,,Alternate if OHIP card not used as residency evidence,Held by family,initial_application,high,
+prog_adp,req_physical_disability_long_term,et_adp_application_form,true,true,,,,physical_disability,,Documented within authorizer's prescription on ADP form,assessment_phase,high,6+ months physical disability required; specific to device category being requested
+prog_adp,req_adp_authorizer_prescription,et_adp_application_form,true,true,,,,,,Authorizer's section of the ADP form,assessment_phase,high,Authorizer must be registered with ADP for the specific device category
+prog_adp,req_practitioner_credentials,et_adp_application_form,true,true,,,,,,Authorizer's credentials section,assessment_phase,high,"OT, PT, audiologist, MD, SLP — registered with ADP for that device category"
+prog_odb,req_applicant_name,et_odsp_eligibility_letter,true,true,,,,,,ODSP eligibility triggers ODB auto-enrollment,initial_application,high,Cascade — ODSP enrollment triggers ODB drug card mailing
+prog_odb,req_applicant_dob,et_odsp_eligibility_letter,true,true,,,,,,On ODSP file,initial_application,high,Cascade
+prog_odb,req_applicant_address,et_odsp_eligibility_letter,true,true,,,,,,On ODSP file,initial_application,high,Cascade
+prog_odb,req_ohip_card,et_ohip_health_card,true,true,,,,,,OHIP card carries ODB enrollment status,initial_application,high,ODB requires valid OHIP
+prog_odb,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,OHIP card serves as residency evidence,initial_application,high,
+prog_henson_trust,req_applicant_name,et_henson_trust_deed,true,true,,,,,,Named beneficiary in the trust deed,initial_application,high,Care Receiver named as beneficiary
+prog_henson_trust,req_applicant_dob,et_henson_trust_deed,true,true,,,,,,Named beneficiary section,initial_application,medium,
+prog_henson_trust,req_henson_trust_setup,et_henson_trust_deed,true,true,,,,,,Signed trust deed,initial_application,high,The trust deed wording matters substantively — fully discretionary is required
+prog_henson_trust,req_legal_authority_to_represent,et_henson_trust_deed,true,true,,,,,Trustees named in deed; not parental authority,Trustees named in trust deed,initial_application,high,Trustees rather than POA hold the discretionary authority over distributions
+prog_residential_supports,req_applicant_name,et_dso_eligibility_letter,true,true,,,,,,On DSO file,initial_application,high,Cascade — DSO record carries applicant information
+prog_residential_supports,req_applicant_dob,et_dso_eligibility_letter,true,true,,,,,,On DSO file,initial_application,high,Cascade
+prog_residential_supports,req_applicant_address,et_dso_eligibility_letter,true,true,,,,,,On DSO file,initial_application,high,Cascade
+prog_residential_supports,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,DSO eligibility letter is the gateway,initial_application,high,Cascade — DSO confirmation is the prerequisite
+prog_residential_supports,req_proof_of_ontario_residency,et_dso_eligibility_letter,true,true,,,,,,Inherited from DSO confirmation,initial_application,high,Cascade
+prog_residential_supports,req_residential_support_application,et_dso_eligibility_letter,true,true,,18,,,,Applied via DSO; allocation by MCCSS need-priority,initial_application,medium,Multi-year waitlist common; allocation not by tenure
+prog_apsw,req_applicant_name,et_dso_eligibility_letter,true,true,,,,,,On DSO file,initial_application,high,Cascade
+prog_apsw,req_applicant_dob,et_dso_eligibility_letter,true,true,,,,,,On DSO file,initial_application,high,Cascade
+prog_apsw,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,DSO eligibility letter,initial_application,high,Cascade
+prog_apsw,req_proof_of_ontario_residency,et_dso_eligibility_letter,true,true,,,,,,Inherited from DSO,initial_application,high,Cascade
+prog_apsw,req_apsw_referral,et_dso_eligibility_letter,true,true,,18,,,,Requested/referred via DSO,initial_application,medium,Caseload-limited; not guaranteed

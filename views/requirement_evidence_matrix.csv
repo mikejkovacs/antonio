@@ -1,38 +1,42 @@
-evidence_type_id,name,category,req_applicant_name,req_applicant_sin,req_applicant_dob,req_applicant_address,req_representative_name_sin,req_legal_authority_to_represent,req_functional_impact_description,req_practitioner_certification,req_diagnosis_or_clinical_history,req_practitioner_credentials,req_consent_release_information,req_proof_of_ontario_residency,req_proof_of_developmental_disability,req_adss_completion,req_sis_a_completion,req_funding_plan,req_pmf_designation,req_receipts_submission_reimbursement,req_proof_of_substantial_disability,req_financial_eligibility,req_dtc_approval_status,req_canadian_residency_tax_purposes,req_tax_return_filed,req_open_rdsp_plan,req_receiving_canada_child_benefit,req_no_other_dental_coverage,req_proof_of_child_disability_functional_needs,req_autism_diagnosis,req_iprc_identification,req_medically_fragile_technology_dependent,req_oap_determination_of_needs,req_caregiver_supports_dependant,req_cpp_contribution_history,req_renovation_expense_documentation,count
-et_cra_notice_of_assessment,CRA Notice of Assessment (T1 NOA),financial,P,P,P,P,,,,,,,,,,,,,,,,P,,P,P,,P,,,,,,,,,,8
-et_cpp_d_application_package,CPP Disability application package,application_action,P,P,P,P,,,,P,P,P,,,,,,,,,P,,,,,,,,,,,,,,,,8
-et_t2201_part_a,T2201 Part A — applicant information, SIN,P,P,P,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,6
-et_psychoed_assessment,Psychoeducational assessment,proof_of_disability,,,,,,,,P,P,P,,,P,,,,,,,,,,,,,,P,A,,,,,,,6
-et_passport_service_agreement,Passport service agreement,application_action,P,P,P,P,,,,,,,P,,,,,,P,,,,,,,,,,,,,,,,,,6
-et_cdcp_application_form,CDCP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,P,,,,,,,,,6
-et_adss_report,ADSS — Application for Developmental Services and Supports record,functional_assessment,P,,P,P,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,,,,5
-et_dso_eligibility_letter,DSO eligibility confirmation letter,proof_of_disability,A,,A,,,,,,,,,P,P,,,,,,P,,,,,,,,,,,,,,,,5
-et_odsp_application_form,ODSP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,5
-et_odsp_ddp_health_status,ODSP Disability Determination Package — Health Status Report + Activities of Daily Living,professional_certification,,,,,,,P,P,P,P,,,,,,,,,A,,,,,,,,,,,,,,,,5
-et_rdsp_account_documentation,RDSP account documentation at a financial institution,application_action,P,P,P,P,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,5
-et_ssah_application_form,SSAH application form,application_action,P,,P,P,,,,,,,P,,,,,P,,,,,,,,,,,,,,,,,,,5
-et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,,,,,,,,,,,,,,,,,,,,,,,,4
-et_acsd_application_form,ACSD application form,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,4
-et_oap_registration,OAP registration with AccessOAP,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,4
-et_mftd_assessment,Ontario Health atHome MFTD assessment,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,4
-et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,A,,A,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,3
-et_government_photo_id,Government-issued photo ID,identification,A,,A,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,3
-et_birth_certificate,Provincial birth certificate,identification,A,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
-et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,A,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,2
-et_consumer_receipts_invoices,Consumer receipts and invoices for eligible expenses,application_action,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,P,2
-et_health_professional_disability_letter,Regulated health professional disability letter,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,P,,,2
-et_oap_core_funding_decision,OAP Core Clinical Services Funding decision,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,P,,,,2
-et_iprc_statement_of_decision,IPRC Statement of Decision,proof_of_disability,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,2
-et_iep_document,Individual Education Plan (IEP) document,application_action,P,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
-et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
-et_power_of_attorney_personal_care,Power of Attorney for personal care,legal_authority,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
-et_guardianship_order,Court order for guardianship of an adult,legal_authority,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
-et_sis_a_report,SIS-A 2nd Edition assessment record,functional_assessment,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,1
-et_passport_funding_plan,Passport funding plan,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,1
-et_odsp_ddp_self_report,ODSP Disability Determination Package — Self-Report Form,functional_assessment,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,1
-et_financial_disclosure_documents,Financial disclosure documents,financial,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,1
-et_autism_diagnosis_letter,Written autism diagnosis from a qualified diagnosing professional,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,1
-et_cpp_contribution_record,Service Canada CPP contribution statement,historical_documentation,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,1
-et_odsp_eligibility_letter,ODSP eligibility letter,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
-et_cdb_payment_notice,Canada Disability Benefit payment notice,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
-et_cdcp_enrollment_confirmation,CDCP enrollment confirmation / member card,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
+evidence_type_id,name,category,req_applicant_name,req_applicant_sin,req_applicant_dob,req_applicant_address,req_representative_name_sin,req_legal_authority_to_represent,req_functional_impact_description,req_practitioner_certification,req_diagnosis_or_clinical_history,req_practitioner_credentials,req_consent_release_information,req_proof_of_ontario_residency,req_proof_of_developmental_disability,req_adss_completion,req_sis_a_completion,req_funding_plan,req_pmf_designation,req_receipts_submission_reimbursement,req_proof_of_substantial_disability,req_financial_eligibility,req_dtc_approval_status,req_canadian_residency_tax_purposes,req_tax_return_filed,req_open_rdsp_plan,req_receiving_canada_child_benefit,req_no_other_dental_coverage,req_proof_of_child_disability_functional_needs,req_autism_diagnosis,req_iprc_identification,req_medically_fragile_technology_dependent,req_oap_determination_of_needs,req_caregiver_supports_dependant,req_cpp_contribution_history,req_renovation_expense_documentation,req_physical_disability_long_term,req_adp_authorizer_prescription,req_henson_trust_setup,req_residential_support_application,req_apsw_referral,req_ohip_card,count
+et_dso_eligibility_letter,DSO eligibility confirmation letter,proof_of_disability,P,,P,P,,,,,,,,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,P,P,,8
+et_cra_notice_of_assessment,CRA Notice of Assessment (T1 NOA),financial,P,P,P,P,,,,,,,,,,,,,,,,P,,P,P,,P,,,,,,,,,,,,,,,,8
+et_cpp_d_application_package,CPP Disability application package,application_action,P,P,P,P,,,,P,P,P,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,8
+et_t2201_part_a,T2201 Part A — applicant information, SIN,P,P,P,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
+et_psychoed_assessment,Psychoeducational assessment,proof_of_disability,,,,,,,,P,P,P,,,P,,,,,,,,,,,,,,P,A,,,,,,,,,,,,,6
+et_passport_service_agreement,Passport service agreement,application_action,P,P,P,P,,,,,,,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,6
+et_cdcp_application_form,CDCP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,6
+et_adp_application_form,ADP application form,application_action,P,,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,P,P,,,,,6
+et_adss_report,ADSS — Application for Developmental Services and Supports record,functional_assessment,P,,P,P,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,5
+et_odsp_application_form,ODSP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
+et_odsp_ddp_health_status,ODSP Disability Determination Package — Health Status Report + Activities of Daily Living,professional_certification,,,,,,,P,P,P,P,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,5
+et_rdsp_account_documentation,RDSP account documentation at a financial institution,application_action,P,P,P,P,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,5
+et_ssah_application_form,SSAH application form,application_action,P,,P,P,,,,,,,P,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,5
+et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
+et_acsd_application_form,ACSD application form,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
+et_oap_registration,OAP registration with AccessOAP,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
+et_mftd_assessment,Ontario Health atHome MFTD assessment,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,4
+et_henson_trust_deed,Henson Trust deed,legal_authority,P,,P,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,4
+et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,A,,A,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,3
+et_government_photo_id,Government-issued photo ID,identification,A,,A,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3
+et_odsp_eligibility_letter,ODSP eligibility letter,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3
+et_birth_certificate,Provincial birth certificate,identification,A,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
+et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,A,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
+et_consumer_receipts_invoices,Consumer receipts and invoices for eligible expenses,application_action,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,P,,,,,,,2
+et_health_professional_disability_letter,Regulated health professional disability letter,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,P,,,,,,,,,2
+et_oap_core_funding_decision,OAP Core Clinical Services Funding decision,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,P,,,,,,,,,,2
+et_iprc_statement_of_decision,IPRC Statement of Decision,proof_of_disability,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,2
+et_iep_document,Individual Education Plan (IEP) document,application_action,P,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
+et_ohip_health_card,Ontario Health Insurance Plan (OHIP) card,identification,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,2
+et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
+et_power_of_attorney_personal_care,Power of Attorney for personal care,legal_authority,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
+et_guardianship_order,Court order for guardianship of an adult,legal_authority,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
+et_sis_a_report,SIS-A 2nd Edition assessment record,functional_assessment,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,1
+et_passport_funding_plan,Passport funding plan,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,1
+et_odsp_ddp_self_report,ODSP Disability Determination Package — Self-Report Form,functional_assessment,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,1
+et_financial_disclosure_documents,Financial disclosure documents,financial,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,1
+et_autism_diagnosis_letter,Written autism diagnosis from a qualified diagnosing professional,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,1
+et_cpp_contribution_record,Service Canada CPP contribution statement,historical_documentation,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,1
+et_cdb_payment_notice,Canada Disability Benefit payment notice,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
+et_cdcp_enrollment_confirmation,CDCP enrollment confirmation / member card,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
+et_odb_drug_card,Ontario Drug Benefit card,identification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
