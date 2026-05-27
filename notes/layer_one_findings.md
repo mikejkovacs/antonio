@@ -395,3 +395,39 @@ The completeness pass was item A on the larger validation list. Remaining:
 - C — Synthetic family stress tests
 - D — SME consultation (user is handling separately)
 
+
+---
+
+## v4.1 — Phases E + F + G summary (2026-05-27)
+
+After v0.11's 13-program expansion, three follow-on phases tightened the model:
+
+**Phase E — Requirements gap audit.** Identified four universal-needs that nearly every program asks for but weren't modeled: banking/direct-deposit, marital status / household composition, caregiver SIN (distinct from CR SIN), and custody documentation for separated parents. Added the four requirements + two evidence types + 50 join rows across the applicable programs. The custody-docs requirement is conditional (`applies_when_other_condition` populated) since it only applies when parents are separated.
+
+**Phase F — Edge case interaction rules.** Added five interaction rules for low-frequency / high-impact scenarios:
+- DTC retroactivity unlocks RDSP retroactivity (one of the highest-leverage federal-cascade dynamics)
+- ODSP rules during 90+ day hospital stays (suspended shelter portion)
+- Marriage of adult Care Receiver (multi-program re-evaluation)
+- Death of Care Receiver clawback stack
+- Move out of Ontario (federal continues; provincial terminates; coverage gap)
+
+**Phase G — Diagnostic category soundness.** Added a new lookup table `diagnoses.csv` mapping 26 common diagnoses (ASD, Down syndrome, CP, FASD, ABI, Rett, Fragile X, etc.) to the `eligible_diagnosis_categories` enum. The table is a *vocabulary bridge* — it translates user-vocabulary diagnoses into the schema's categorical model — but it does NOT substitute for the functional gates baked into each program's `diagnosis_gate_notes`. The alpha system prompt must reflect this distinction: diagnosis maps to category; category maps to candidate programs; actual eligibility requires the functional test.
+
+### Layer 1 final-state metrics
+
+After v0.11 + E + F + G:
+- 38 programs (6 federal + 7 Ontario new in v0.11)
+- 55 requirements (4 added in Phase E)
+- 50 evidence types (2 added in Phase E)
+- 359 program × requirement × evidence join rows (+120 vs v0.10)
+- 51 interaction rules (5 added in Phase F)
+- 26 diagnoses in the new lookup table (Phase G)
+
+Confidence ratings: all `high` or `medium` (no `low`-confidence rows remaining); URLs all verified live as of 2026-05-27; schema.md and the freshness ritual reflect the new shape.
+
+### Still to come
+
+- **Phase C — Synthetic family stress tests.** 5-7 hypothetical families run through Layer 1 end-to-end. Highest signal-per-hour activity remaining; catches structural blind spots desk-research can't see. Recommended before claiming "unparalleled understanding."
+- **Phase D — SME consultation.** User is handling separately.
+- **Bounded population reminder.** V1 serves CR ≤ 65 living in Ontario; 65+ and other provinces remain deferred.
+

@@ -223,6 +223,40 @@ If Program A references "proof of disability" and accepts a doctor's letter, the
 
 ---
 
+## Table 5b — `diagnoses` (lookup table; added in v0.11 Phase G)
+
+A reference table mapping common diagnosis names users would say to the schema's `eligible_diagnosis_categories` enum on programs. Not a clinical taxonomy — it's a *vocabulary bridge* so that when a user says "my child has FASD" or "Down syndrome" or "level 3 autism", the alpha can map that to the categories used in program gates.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `diagnosis_id` | string | yes | Stable ID, prefix `dx_` |
+| `common_name` | string | yes | The primary name users will recognize |
+| `alternate_names` | string | no | Pipe-separated synonyms / older names / common variants |
+| `maps_to_categories` | string | yes | Pipe-separated subset of program-level categories: `autism` / `intellectual_disability` / `developmental_disability` / `physical_disability` / `mental_health` / `sensory`. Multiple categories OK for multi-system conditions. |
+| `description` | string | yes | 1-2 sentence plain-language description |
+| `typical_severity_range` | enum | no | `mild` / `moderate` / `severe` / `varies` |
+| `typical_onset` | string | no | When the condition typically presents — at birth / early childhood / adult onset / any age |
+| `notes` | string | no | Free text — which programs typically apply, edge cases, clarifying considerations |
+
+### How this table is used
+
+The `diagnoses` table is a *lookup*, not a gating mechanism. It exists because users will describe their situation in diagnostic terms ("my son has CP, what programs does he qualify for?") and the alpha needs to translate that into the categorical model.
+
+**Critical limitation — this table does not substitute for functional gates.** Every program in Layer 1 has a `diagnosis_gate_notes` field that explains the *actual* eligibility test, which is almost always functional rather than diagnostic. For example: a person with autism *may* qualify for DSO, but only if they also have intellectual + adaptive impairment per SIPDDA criteria. A person with CP may qualify for ADP, but the eligibility test is for the specific equipment category, not the underlying diagnosis.
+
+The alpha must never tell a user "your diagnosis is X, therefore you qualify for Y." The honest answer is always: "Your diagnosis maps to these program categories; here's what each program actually tests for; here's what evidence you'd need to demonstrate qualification."
+
+### Population conventions
+
+The table is intentionally not exhaustive. Coverage targets:
+- The 20-30 most common diagnoses in the bounded population (severe lifelong disability in Ontario)
+- Conditions whose mapping to schema categories is tricky (FASD straddling developmental + intellectual + behavioural; ABI not meeting DSO's pre-18 onset; severe mental illness as a non-developmental disability category)
+- Conditions named differently in lay vs. clinical terminology (Asperger's → ASD; legacy "mental retardation" → ID)
+
+Adding a diagnosis here should be done when caregiver-research surfaces a name not currently covered, or when a real edge case emerges where the existing categorization fails. Not every rare genetic syndrome needs its own row — `any` + `diagnosis_gate_notes` already covers the long tail.
+
+---
+
 ## Table 5 — `program_interactions`
 
 Multi-program rules that don't fit cleanly into gateway relationships, evidence reuse, or join rows. One row per distinct rule/interaction. Captures the kinds of facts that reliable multi-hop reasoning needs to surface explicitly: clawbacks, exemptions, calculation rules, bypass routes, re-verification triggers, evidence reuse patterns.
