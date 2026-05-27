@@ -28,6 +28,23 @@ def validate(programs, requirements, evidence_types, pre, interactions):
     requirement_ids = {r["requirement_id"] for r in requirements}
     evidence_type_ids = {e["evidence_type_id"] for e in evidence_types}
 
+    # Require the five typed URL columns on every program (schema v0.10).
+    # Per convention, when one page serves multiple intents the same URL
+    # repeats across columns — no nulls allowed.
+    typed_url_columns = (
+        "overview_url",
+        "amount_url",
+        "eligibility_url",
+        "apply_url",
+        "contact_url",
+    )
+    for p in programs:
+        for col in typed_url_columns:
+            if not p.get(col, "").strip():
+                errors.append(
+                    f"Program {p['program_id']} missing required URL column: {col}"
+                )
+
     for row in pre:
         if row["program_id"] not in program_ids:
             errors.append(f"PRE row references unknown program_id: {row['program_id']}")

@@ -66,6 +66,7 @@ Then Layer Two — per-family projection — is captured across Tables 8–14 (s
 - Free-text notes go in their dedicated `notes` columns, never in structured columns.
 - Multi-value fields use a `|` (pipe) separator (e.g. `child|adult|both`), never commas, because commas live inside notes.
 - A `confidence` column on populated rows uses: `high` (directly sourced from official documentation), `medium` (inferred from practitioner guides or news), `low` (inferred from general pattern, needs validation).
+- All URLs stored in Layer 1 are authoritative government sources (canada.ca / ontario.ca / dsontario.ca). Third-party explainers, news articles, and aggregator sites are not stored.
 
 ---
 
@@ -97,7 +98,11 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `application_lifecycle` | enum | yes | `one_time` (apply once, lasts indefinitely) / `periodic` (renews every N years) / `annual` / `ongoing_reimbursement` |
 | `renewal_interval_years` | integer | no | If `periodic`, how often. `null` otherwise. |
 | `legislation_reference` | string | no | Statute or regulation, e.g. "Income Tax Act s. 118.3" |
-| `official_url` | string | no | Canonical government URL for the program |
+| `overview_url` | string | yes | Canonical landing page — what the program is. Default URL surfaced when no specific intent is detected. |
+| `amount_url` | string | yes | Page where dollar values / amounts / thresholds live. Surfaced for "how much" queries. May equal `overview_url` when both intents live on the same page. |
+| `eligibility_url` | string | yes | Page where eligibility criteria / gates live. Surfaced for "do I qualify" queries. May equal `overview_url`. |
+| `apply_url` | string | yes | Page where the application process / forms live. Surfaced for "how do I apply" queries. May equal `overview_url`. |
+| `contact_url` | string | yes | Page with phone / email / contact information for the administering body. Surfaced when the user needs to take an action we can't take on their behalf. May equal `overview_url` when contact info is on the landing page. |
 | `last_verified_date` | date | no | ISO 8601 — date this row was last verified against the authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). When stale beyond the threshold, answers grounded in this row should surface the staleness to the user. |
 | `confidence` | enum | yes | `high` / `medium` / `low` |
 | `notes` | string | no | Free text |
@@ -111,6 +116,8 @@ One row per program. Captures what the program is, who runs it, when it's active
 **`age_min` and `age_max`** apply to the *Care Receiver's* age, not the Caregiver's. Whether the Caregiver's age matters is captured in the requirements themselves.
 
 **`means_tested_on`** is a Layer-one neutral property — it doesn't say what the threshold is, only whose income is checked. The specific threshold lives in a Requirement (e.g. `req_acsd_family_income_below_threshold`) rather than as a Program attribute, because thresholds change.
+
+**Typed URLs (`overview_url` / `amount_url` / `eligibility_url` / `apply_url` / `contact_url`)** replace the earlier single `official_url`. Each maps to a user-intent: "tell me about this" → `overview_url`; "how much" → `amount_url`; "do I qualify" → `eligibility_url`; "how do I apply" → `apply_url`; "who do I contact" → `contact_url`. All five are required and always populated explicitly — when the same page serves multiple intents (Henson Trust, IEP, single-page tax-credit pages), the same URL is repeated across columns. No nulls; no implicit "same as overview." Per-rule provenance for multi-program interactions continues to live on `program_interactions.source_url`, which is unchanged.
 
 ---
 
@@ -570,9 +577,13 @@ This is what enables the progressive interview pattern — the system always kno
 
 ---
 
-## Status after v0.9
+## Status after v0.10
 
-**Layer One:** five source tables, two derived views, fully populated and verified against 2026 authoritative sources. 25 programs (each with `plain_language_summary` added in v0.9), 40 requirements, 41 evidence types, 239 join rows, 39 multi-program interaction rules. `last_verified_date` populated as 2026-05-27 across the cluster verification pass.
+**Layer One:** five source tables, two derived views, fully populated and verified against 2026 authoritative sources. 25 programs (each with `plain_language_summary` from v0.9, plus five typed URL columns added in v0.10: `overview_url`, `amount_url`, `eligibility_url`, `apply_url`, `contact_url`), 40 requirements, 41 evidence types, 239 join rows, 39 multi-program interaction rules. `last_verified_date` populated as 2026-05-27 across the Chrome-MCP / WebFetch verification pass.
+
+**v0.10 change:** `programs.official_url` replaced with five typed URL columns mapping to user-intent (overview / amount / eligibility / apply / contact). This supports deep-linking the most relevant source page based on what the user asked, rather than always returning the canonical landing page. All five are required; when one page serves multiple intents, the same URL repeats across columns (no nulls).
+
+## Status after v0.9
 
 **Layer Two:** seven tables (persons, care_receivers, caregivers, relationships, professionals, evidence, enrollments) plus three cross-cutting elements drafted as v0.7 hypothesis. Awaits caregiver validation.
 
