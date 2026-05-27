@@ -9,7 +9,7 @@ prog_dtc,req_applicant_address,et_t2201_part_a,true,true,,,,,,T2201 Part A,initi
 prog_dtc,req_representative_name_sin,et_t2201_part_a,true,true,,,,,Only if applicant is a minor or has a legal representative,T2201 Part A representative section,initial_application,high,Conditional — applies when the Care Receiver is a minor or unable to self-sign
 prog_dtc,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,18,,,Only if applicant is an adult unable to self-sign,Not submitted to CRA but held by representative for verification if challenged,initial_application,medium,Parental authority is implicit for minors. POA is the most common artifact for adults; guardianship order is the alternative path for adults who become incapable without prior POA.
 prog_dtc,req_legal_authority_to_represent,et_guardianship_order,true,false,,18,,,Only if applicant is an adult unable to self-sign,Not submitted to CRA but held by representative,initial_application,medium,Alternative to POA when POA was never executed and the adult is incapable
-prog_dtc,req_functional_impact_description,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,Core eligibility requirement. Must use CRA's specific language: 'markedly restricted', 'all or substantially all of the time' (90%+), 'even with appropriate devices/medication/therapy', 12+ months duration.
+prog_dtc,req_functional_impact_description,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,Core eligibility requirement. Must use CRA's specific language: 'markedly restricted'
 prog_dtc,req_practitioner_certification,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,
 prog_dtc,req_practitioner_credentials,et_t2201_part_b,true,true,,,,,,T2201 Part B,initial_application,high,
 prog_dtc,req_diagnosis_or_clinical_history,et_t2201_part_b,true,true,,,,,,T2201 Part B (narrative sections),initial_application,medium,Captured within Part B; not a separate document
@@ -26,7 +26,7 @@ prog_dso,req_proof_of_ontario_residency,et_government_photo_id,true,false,,,,,On
 prog_dso,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative; verified by DSO when caregiver signs,initial_application,high,Most common path for adults who cannot self-consent
 prog_dso,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative; verified by DSO,initial_application,medium,Alternate to POA where capacity was lost without prior planning
 prog_dso,req_consent_release_information,et_adss_report,true,true,,,,,,ADSS intake signature,initial_application,high,Consent to information-sharing captured at ADSS intake
-prog_dso,req_proof_of_developmental_disability,et_psychoed_assessment,true,true,60,,,,,Submitted to DSO ahead of or at intake,initial_application,high,"Must establish cognitive AND adaptive impairment AND onset before 18. DSO will typically accept assessments up to ~5 years old where adaptive scores remain credible; older assessments may trigger a request for an updated adaptive evaluation."
+prog_dso,req_proof_of_developmental_disability,et_psychoed_assessment,true,true,60,,,,,Submitted to DSO ahead of or at intake,initial_application,high,Must establish cognitive AND adaptive impairment AND onset before 18. DSO will typically accept assessments up to ~5 years old where adaptive scores remain credible; older assessments may trigger a request for an updated adaptive evaluation.
 prog_dso,req_practitioner_certification,et_psychoed_assessment,true,true,60,,,,,Signed by registered psychologist or psychological associate,initial_application,high,
 prog_dso,req_practitioner_credentials,et_psychoed_assessment,true,true,60,,,,,Captured in the psychoed report header,initial_application,high,
 prog_dso,req_diagnosis_or_clinical_history,et_psychoed_assessment,true,true,60,,,,,Narrative sections of the psychoed report,initial_application,high,
@@ -37,7 +37,7 @@ prog_passport_baseline,req_applicant_name,et_dso_eligibility_letter,true,false,,
 prog_passport_baseline,req_applicant_dob,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
 prog_passport_baseline,req_applicant_dob,et_dso_eligibility_letter,true,false,,,,,DOB carried over from DSO record,On file via DSO,initial_application,high,Cascade
 prog_passport_baseline,req_applicant_address,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
-prog_passport_baseline,req_applicant_sin,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,medium,"SIN requirement at Passport intake confirmed unclear at desk-research level; the PMF's banking info is the primary payment vector. Leaving as required pending direct confirmation."
+prog_passport_baseline,req_applicant_sin,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,medium,SIN requirement at Passport intake confirmed unclear at desk-research level; the PMF's banking info is the primary payment vector. Leaving as required pending direct confirmation.
 prog_passport_baseline,req_proof_of_ontario_residency,et_dso_eligibility_letter,true,true,,,,,Inherited from DSO confirmation,On file via DSO,initial_application,high,Cascade — DSO eligibility already establishes Ontario residency
 prog_passport_baseline,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,true,,,,,Care Receiver is an adult unable to self-sign,Held by representative; verified by Passport agency,initial_application,high,
 prog_passport_baseline,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,Care Receiver is an adult unable to self-sign and POA was never executed,Held by representative,initial_application,medium,
@@ -45,7 +45,7 @@ prog_passport_baseline,req_consent_release_information,et_passport_service_agree
 prog_passport_baseline,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,Reviewed by Passport agency,initial_application,high,Cascade — Passport does NOT re-evaluate disability; DSO letter is dispositive
 prog_passport_baseline,req_pmf_designation,et_passport_service_agreement,true,true,,,,,,Captured on service agreement,initial_application,high,
 prog_passport_baseline,req_funding_plan,et_passport_funding_plan,true,true,,,,,,Submitted via local Passport coordinator,initial_application,high,Developed with Passport coordinator; refreshed as needs change
-prog_passport_baseline,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Submitted via Passport eCLAIM, MyDirectPlan, or manual claim forms",triggered_event,high,"Ongoing throughout the funding year; current MCCSS rule sets a deadline of 31 March of the year following the expense"
+prog_passport_baseline,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Submitted via Passport eCLAIM, MyDirectPlan, or manual claim forms",triggered_event,high,Ongoing throughout the funding year; current MCCSS rule sets a deadline of 31 March of the year following the expense
 prog_passport_full,req_applicant_name,et_passport_service_agreement,true,true,,,,,,Passport service agreement (same instrument as baseline; updated rather than replaced),initial_application,high,
 prog_passport_full,req_applicant_name,et_dso_eligibility_letter,true,false,,,,,Name carried over from DSO record,On file via DSO,initial_application,high,Cascade
 prog_passport_full,req_applicant_dob,et_passport_service_agreement,true,true,,,,,,Passport service agreement,initial_application,high,
@@ -59,7 +59,7 @@ prog_passport_full,req_consent_release_information,et_passport_service_agreement
 prog_passport_full,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,Reviewed by Passport agency and MCCSS allocation team,initial_application,high,Cascade — Passport does NOT re-evaluate disability
 prog_passport_full,req_pmf_designation,et_passport_service_agreement,true,true,,,,,,Captured on service agreement,initial_application,high,
 prog_passport_full,req_funding_plan,et_passport_funding_plan,true,true,,,,,,Updated to reflect the full allocation,initial_application,high,
-prog_passport_full,req_adss_completion,et_adss_report,true,true,,,,,,On file via DSO intake,assessment_phase,high,"Required for full-allocation review; the ADSS captures support history that informs need-weighting"
+prog_passport_full,req_adss_completion,et_adss_report,true,true,,,,,,On file via DSO intake,assessment_phase,high,Required for full-allocation review; the ADSS captures support history that informs need-weighting
 prog_passport_full,req_sis_a_completion,et_sis_a_report,true,true,,,,,,On file via DSO intake,assessment_phase,high,SIS-A score directly informs the MCCSS allocation calculation
 prog_passport_full,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Submitted via Passport eCLAIM, MyDirectPlan, or manual claim forms",triggered_event,high,
 prog_odsp,req_applicant_name,et_odsp_application_form,true,true,,,,,,ODSP application form,initial_application,high,
@@ -78,10 +78,10 @@ prog_odsp,req_consent_release_information,et_odsp_application_form,true,true,,,,
 prog_odsp,req_proof_of_substantial_disability,et_dso_eligibility_letter,true,true,,,,,,Submitted at intake; bypasses DDP,initial_application,high,Primary path for the bounded population — the DSO bypass since 2016
 prog_odsp,req_proof_of_substantial_disability,et_odsp_ddp_health_status,true,false,,,,,No prescribed-class bypass available,ODSP DDP package,assessment_phase,high,Alternate path — full medical adjudication via DDP
 prog_odsp,req_proof_of_substantial_disability,et_odsp_ddp_self_report,true,false,,,,,No prescribed-class bypass available,ODSP DDP package,assessment_phase,high,Alternate path — Self-Report complements the clinical sections
-prog_odsp,req_practitioner_certification,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ODSP DDP,assessment_phase,high,"Different professional types may sign HSR vs ADL; see evidence type notes. Conditional: not required when entering via DSO bypass."
+prog_odsp,req_practitioner_certification,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ODSP DDP,assessment_phase,high,Different professional types may sign HSR vs ADL; see evidence type notes. Conditional: not required when entering via DSO bypass.
 prog_odsp,req_practitioner_credentials,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ODSP DDP,assessment_phase,high,Conditional: not required when entering via DSO bypass.
 prog_odsp,req_diagnosis_or_clinical_history,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,HSR narrative sections,assessment_phase,high,Conditional.
-prog_odsp,req_functional_impact_description,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ADL form,assessment_phase,medium,"ODSP's functional language differs from CRA's; the ADL form structures the answers."
+prog_odsp,req_functional_impact_description,et_odsp_ddp_health_status,true,true,,,,,No prescribed-class bypass available — DDP path is in use,ADL form,assessment_phase,medium,ODSP's functional language differs from CRA's; the ADL form structures the answers.
 prog_odsp,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,Reviewed by caseworker,initial_application,high,"Bank statements, income records, asset declarations; caseworker collects what they need to verify $40k asset cap and earnings exemption rules"
 prog_rdsp,req_applicant_name,et_rdsp_account_documentation,true,true,,,,,,Bank account-opening documentation,initial_application,high,
 prog_rdsp,req_applicant_name,et_dtc_approval_notice,true,false,,,,,Carried over from DTC record,On CRA file,initial_application,high,Cascade — the DTC notice carries beneficiary identification
@@ -153,7 +153,7 @@ prog_acsd,req_proof_of_ontario_residency,et_proof_of_residency_document,true,tru
 prog_acsd,req_consent_release_information,et_acsd_application_form,true,true,,,,,,Application signature,initial_application,high,
 prog_acsd,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,true,12,,,,,Attached to ACSD application,initial_application,high,Letter from regulated health professional
 prog_acsd,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,false,60,,,,,Attached to ACSD application,initial_application,high,Accepted alternate
-prog_acsd,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,Submitted with application,initial_application,high,Household income test ≤ $76,920 (2026 threshold)
+prog_acsd,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,Submitted with application,initial_application,high,Household income test ≤ $76
 prog_acsd,req_financial_eligibility,et_financial_disclosure_documents,true,false,12,,,,,Submitted with application if NOA insufficient,initial_application,medium,Alternate when NOA alone doesn't capture full picture
 prog_oap_foundational,req_applicant_name,et_oap_registration,true,true,,,,,,AccessOAP registration,initial_application,high,
 prog_oap_foundational,req_applicant_dob,et_oap_registration,true,true,,,,,,AccessOAP registration,initial_application,high,
@@ -238,3 +238,73 @@ prog_apsw,req_applicant_dob,et_dso_eligibility_letter,true,true,,,,,,On DSO file
 prog_apsw,req_proof_of_developmental_disability,et_dso_eligibility_letter,true,true,,,,,,DSO eligibility letter,initial_application,high,Cascade
 prog_apsw,req_proof_of_ontario_residency,et_dso_eligibility_letter,true,true,,,,,,Inherited from DSO,initial_application,high,Cascade
 prog_apsw,req_apsw_referral,et_dso_eligibility_letter,true,true,,18,,,,Requested/referred via DSO,initial_application,medium,Caseload-limited; not guaranteed
+prog_dsd,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_dsd,req_applicant_dob,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_dsd,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_dsd,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_dsd,req_tax_return_filed,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_dsd,req_practitioner_certification,et_t2201_part_b,true,true,,,,,,,initial_application,high,"DSD does not require DTC approval, but T2201 Part B or equivalent practitioner letter establishes the impairment and the need for supports."
+prog_ei_fcb_child,req_applicant_name,et_birth_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_child,req_applicant_dob,et_birth_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_child,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_child,req_specialist_medical_certificate_critical,et_ei_specialist_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_child,req_ei_insurable_hours,et_record_of_employment,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_applicant_name,et_birth_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_applicant_dob,et_birth_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_specialist_medical_certificate_critical,et_ei_specialist_certificate,true,true,,,,,,,initial_application,high,
+prog_ei_fcb_adult,req_ei_insurable_hours,et_record_of_employment,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_applicant_name,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_applicant_dob,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_applicant_sin,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_proof_of_ontario_residency,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_post_secondary_enrollment,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_disability,req_permanent_disability_documentation_education,et_psychoed_assessment,true,false,,,,,,,initial_application,high,
+prog_csg_disability,req_permanent_disability_documentation_education,et_t2201_part_b,true,true,,,,,,,initial_application,high,"If DTC approval is on file, the same documentation supports the CSG permanent-disability gate."
+prog_csg_services,req_applicant_name,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_applicant_dob,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_applicant_sin,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_post_secondary_enrollment,et_osap_application_form,true,true,,,,,,,initial_application,high,
+prog_csg_services,req_permanent_disability_documentation_education,et_psychoed_assessment,true,false,,,,,,,initial_application,high,
+prog_csg_services,req_permanent_disability_documentation_education,et_t2201_part_b,true,true,,,,,,,initial_application,high,"DTC approval, where on file, satisfies the CSG-SE permanent-disability gate."
+prog_gst_smv,req_applicant_name,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_gst_smv,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_gst_smv,req_canadian_residency_tax_purposes,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_gst_smv,req_vehicle_modification_documentation,et_t2201_part_a,true,false,,,,,,,initial_application,high,Form GST518 captures the vehicle modification documentation.
+prog_trillium_drug,req_applicant_name,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_applicant_sin,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_tax_return_filed,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_trillium_drug,req_no_other_drug_coverage,et_ohip_health_card,true,false,,,,,,,initial_application,high,Declaration on Trillium application.
+prog_trillium_drug,req_consent_release_information,et_ohip_health_card,true,false,,,,,,,initial_application,high,
+prog_ohip_plus,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_ohip_plus,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_ohip_plus,req_no_other_drug_coverage,et_ohip_health_card,true,false,,,,,,,initial_application,high,"OHIP+ excludes those with private plan; checked at pharmacy adjudication, not declared on application."
+prog_healthy_smiles,req_applicant_name,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_healthy_smiles,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_healthy_smiles,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_healthy_smiles,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_healthy_smiles,req_consent_release_information,et_ohip_health_card,true,false,,,,,,,initial_application,high,
+prog_fmhc,req_applicant_name,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_fmhc,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_fmhc,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_fmhc,req_ontario_health_athome_care_plan,et_ohah_care_plan,true,true,,,,,,,initial_application,high,
+prog_fmhc,req_legal_authority_to_represent,et_power_of_attorney_personal_care,true,false,,,,,,,initial_application,high,SDM identification — POA or guardianship for adult Care Receivers.
+prog_fmhc,req_legal_authority_to_represent,et_guardianship_order,true,false,,,,,,,initial_application,high,
+prog_hvmp,req_applicant_name,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_ot_modification_assessment,et_ot_assessment_hvmp,true,true,,,,,,,initial_application,high,
+prog_hvmp,req_physical_disability_long_term,et_t2201_part_b,true,false,,,,,,,initial_application,high,HVMP requires mobility-impairing disability; medical certification document can be the T2201 or other medical letter.
+prog_sda_legal,req_capacity_to_grant_poa,et_power_of_attorney_personal_care,true,true,,,,,,,initial_application,high,The act of executing a valid POA is itself evidence of capacity; lawyer-drafted POAs typically include capacity confirmation.
+prog_sda_legal,req_capacity_to_grant_poa,et_poa_property,true,false,,,,,,,initial_application,high,
+prog_sda_legal,req_guardianship_court_application,et_guardianship_order,true,true,,,,,,,initial_application,high,"Court order is the output, not the input; the application + capacity assessment lead to the order."
+prog_odsp_employment,req_applicant_name,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_odsp_employment,req_applicant_dob,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_odsp_employment,req_proof_of_ontario_residency,et_ohip_health_card,true,true,,,,,,,initial_application,high,
+prog_odsp_employment,req_substantial_barrier_to_employment,et_odsp_es_verification_disability,true,true,,,,,,,initial_application,high,
+prog_odsp_employment,req_consent_release_information,et_ohip_health_card,true,false,,,,,,,initial_application,high,
