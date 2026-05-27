@@ -1,8 +1,11 @@
 # Caregiver Exploration — Data Schema (Layer One and Layer Two)
 
-**Version:** 0.8 (adds `last_verified_date` to programs and a new `program_interactions` table for multi-program rules)
+**Version:** 0.9 (adds `plain_language_summary` field to programs for authoritative "what is this?" definitions)
 **Scope:** Layer One: federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. Layer Two: per-family projection of that landscape onto a specific Care Receiver, Caregiver(s), evidence on hand, and enrollment states. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
 **Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is drafted as a hypothesis-to-be-broken by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+
+**Changes since v0.8:**
+- Added `plain_language_summary` field to `programs` (Table 1). 2-3 sentences per program, in the voice of a knowledgeable caregiver explaining the program to another caregiver. Designed for the alpha to read out almost verbatim when asked "what is this program?" Populated for all 25 programs in this version. Caregiver-warm tone (direct, caring, competent — see `memory/caregiver-warm-nurse-tone.md`). Distinct from `notes` (which is for internal/edge-case context) and from `typical_annual_value_notes` (which is for specific dollar mechanics).
 
 **Changes since v0.7:**
 - Added `last_verified_date` field to `programs` (Table 1). Captures the date each program row was last verified against its authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). Will be populated as part of the cluster verification chunks (Chunks 2–4).
@@ -75,6 +78,7 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `program_id` | string | yes | Stable ID, prefix `prog_` (e.g. `prog_dtc`, `prog_passport`) |
 | `name` | string | yes | Full program name |
 | `short_name` | string | no | Common abbreviation (e.g. `DTC`, `ODSP`) |
+| `plain_language_summary` | string | yes | 2-3 sentences explaining what the program is, in the voice of a knowledgeable caregiver explaining it to another caregiver. Designed for the alpha to read out almost verbatim when asked "what is this program?" Caregiver-warm tone: direct, caring, competent. Not a substitute for the structured fields (eligibility, amount, etc.) — it's the canonical orientation a user gets first. |
 | `jurisdiction` | enum | yes | `federal` / `provincial_on` (Ontario-specific in v1; province field allows extension) |
 | `administering_body` | string | yes | Department or agency (e.g. `MCCSS`, `CRA`, `ESDC`, `Ministry of Education`) |
 | `program_type` | enum | yes | `income_support` / `reimbursement_funding` / `tax_credit` / `savings_vehicle` / `service_eligibility_gateway` / `direct_service` / `education` / `legal_mechanism` (the last for Ontario-recognised legal instruments like Henson Trust that aren't government programs but interact with the cobble's rules) |
@@ -566,7 +570,17 @@ This is what enables the progressive interview pattern — the system always kno
 
 ---
 
-## Status after v0.8
+## Status after v0.9
+
+**Layer One:** five source tables, two derived views, fully populated and verified against 2026 authoritative sources. 25 programs (each with `plain_language_summary` added in v0.9), 40 requirements, 41 evidence types, 239 join rows, 39 multi-program interaction rules. `last_verified_date` populated as 2026-05-27 across the cluster verification pass.
+
+**Layer Two:** seven tables (persons, care_receivers, caregivers, relationships, professionals, evidence, enrollments) plus three cross-cutting elements drafted as v0.7 hypothesis. Awaits caregiver validation.
+
+**Alpha-ready surface:** the `plain_language_summary` field gives the alpha a canonical caregiver-warm definition for every program. Combined with cluster-verified data, multi-program interaction rules, and existing structural fields, the alpha can answer "what is X" questions with high-confidence sourced definitions.
+
+**Next steps:** alpha system-prompt + retrieval setup against the populated CSVs; caregiver-validation conversations against the Layer 2 schema and question map.
+
+## Status after v0.8 (superseded by v0.9 above)
 
 **Layer One:** five source tables (programs, requirements, evidence_types, program_requirement_evidence, **program_interactions**), two derived views. 25 programs (16 populated + 9 stubs from the Chunk 0 gap pass), 31 requirements, 35 evidence types, 185 join rows. `program_interactions` table is defined in this version (v0.8) but unpopulated; cluster chunks (Chunks 2–4) will populate it with multi-program rules. `last_verified_date` field is defined on programs but not yet populated.
 
