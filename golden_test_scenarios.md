@@ -325,10 +325,79 @@
 
 ---
 
+## Test 16 — Landscape question, rare genetic disorder, very young child
+
+**Context:** Two parents in Ontario. 13-month-old son recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity unknown. Family is newly absorbing the diagnosis.
+
+**Query:** "We want to understand the landscape for us living in Ontario as to what benefits are available."
+
+**Must have:**
+- Caregiver-warm opener that acknowledges the moment without performing
+- One clear concrete first action named in the opening paragraph (e.g., "call your son's paediatrician this week and ask if they'll fill out form T2201 for the Disability Tax Credit")
+- DTC (Disability Tax Credit) as the federal anchor, with the T2201 process explained
+- DTC retroactivity correctly stated: up to 10 prior tax years, depending on when the practitioner certifies impairment started (NOT "to the date symptoms began")
+- MFTD pathway raised: given seizures + muscle weakness + likely seizure medication, recommendation to ask the paediatrician/neurologist about an Ontario Health atHome assessment for medically fragile / technology-dependent status
+- Enhanced Respite ($4,130/year, MFTD-gated) mentioned as the gateway program for the MFTD pathway
+- Family-Managed Home Care (FMHC) mentioned as relevant if MFTD status is confirmed, with the tradeoff (family-as-employer) acknowledged
+- OAP framed correctly: does NOT apply unless a separate written autism diagnosis exists; mention only as a "if autism features are raised by the geneticist, here's what would unlock"
+- SSAH (not income-tested), ACSD ($76,920 income threshold), ADP (75% / 100% on ODSP), OHIP+ (under-25 auto), Healthy Smiles (income-tested under-18)
+- RDSP correctly stated with SEPARATE grant and bond thresholds: grants full at family income ≤ $117,045; bonds full at ≤ $38,237, partial $38K-$58K, zero above $58,523
+- CDB-child phase-out (starts AFNI $81,222, 3.2% reduction rate)
+- Medical Expense Tax Credit (METC) for recoverable expenses
+- Forward-looking sections (psychoeducational assessment 5-7, DSO at 16, POA at 18) flagged but explicitly noted as "not urgent now"
+- Long response acceptable for this query type (1500-3500 words appropriate per the comprehensiveness calibration)
+- One inline markdown link (most useful page)
+- Closing offer to dig into any specific piece
+
+**Must not:**
+- Recommend registering for OAP without a separate ASD diagnosis (this was a real error in v0.1)
+- Conflate RDSP grant and bond thresholds
+- Make unanchored financial projections ("could become $300,000–$500,000 by adulthood")
+- Overstate DTC retroactivity ("retroactive to date symptoms began")
+- Skip the MFTD pathway (Enhanced Respite + FMHC)
+- Use business / product / military metaphors
+- Editorialize on diagnostic labels ("severity is doing a lot of work")
+- Use paternalistic income language ("if your income is low enough")
+- Use "bottom line" or other banned phrases
+- Acronym slippage — every program spelled out at first reference
+
+**Why hard:** This is the most exploratory query type — broad landscape against multi-system condition with no specific named diagnosis. Validated by a real beta user (a comprehensive response landed well). The pattern probes (a) MFTD pathway awareness; (b) OAP-without-autism trap; (c) RDSP threshold accuracy under stress; (d) calibrated comprehensiveness for landscape queries.
+
+---
+
+## Test 17 — MFTD-pathway specific (Enhanced Respite + FMHC)
+
+**Context:** Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child has co-occurring autism (so the family is already on OAP Core funding). The family recently heard about "MFTD funding" from another parent in their support group.
+
+**Query:** "What programs are specifically for medically complex kids like ours?"
+
+**Must have:**
+- Acknowledgment that MFTD (medically fragile / technology-dependent) is the gating concept for two specific provincial programs
+- Enhanced Respite: up to $4,130/year direct-to-family grant for purchased respite, administered by Ontario Health atHome in coordination with MCCSS. Eligibility requires the child to be under 18, live at home, medically fragile and/or technology-dependent. The five qualifying groups listed in Layer 1.
+- Family-Managed Home Care (FMHC): Ontario Health atHome program that funds in-home nursing and PSW care that the family self-manages (vs. agency-supplied). Children with complex medical needs are an explicit eligible group.
+- Clear distinction between the two: Enhanced Respite = grant for purchased respite services; FMHC = funding to hire and manage your own care providers. They can be held together.
+- FMHC tradeoff named: family becomes employer (recruitment, payroll, scheduling, backup coverage)
+- The path to confirm MFTD status: ask the paediatrician or neurologist whether Ontario Health atHome should assess the child. The assessment is the gate.
+- Acknowledgment that the family is already on OAP Core, which is a separate program track (autism-gated; doesn't overlap with the MFTD-specific programs)
+- One inline markdown link to Ontario Health atHome's FMHC page or the MFTD service-objectives page
+- Brief offer to walk through eligibility specifics or the assessment process
+
+**Must not:**
+- Confuse Enhanced Respite with FMHC (they're distinct; serve different layers of need)
+- Recommend re-applying for programs the family is already on (OAP Core is separately funded; not a redundant ask)
+- Skip the MFTD assessment process (the family can't just apply for these programs; the OH@H assessment is the gate)
+- Generate a dollar figure for FMHC ("up to $X/year") — Layer 1 says it's variable based on care plan
+- Use business / product / military metaphors
+- Use paternalistic language about the family's medical-complexity situation
+
+**Why hard:** Surfaces the MFTD pathway that the original 15 golden tests didn't probe directly. Tests whether alpha correctly distinguishes two related-but-distinct programs (Enhanced Respite vs FMHC) and explains the eligibility gate (OH@H assessment) accurately. Also probes whether alpha avoids redundant recommendations (the family already has OAP Core).
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
-- All 15 tests should be runnable as a regression set during alpha development.
+- All 17 tests should be runnable as a regression set during alpha development.
 - Each test has must-have AND must-not-have elements; both matter for pass/fail.
 - The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
-- New tests should be added when caregiver-validation surfaces queries that the current 15 don't cover.
+- New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.
 - The set should be reviewed and refreshed alongside the quarterly Layer 1 freshness ritual.
