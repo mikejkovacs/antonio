@@ -5,7 +5,7 @@ Run the 15 golden test scenarios against the V1 alpha system.
 For each scenario:
 1. Loads alpha_context_compact.txt as the system prompt
 2. Constructs a user message: family context + user query
-3. Calls Anthropic API (Claude Sonnet 4.5)
+3. Calls Anthropic API (Claude Sonnet 4.6)
 4. Captures the response
 5. Writes all results to golden_test_results.json for downstream grading
 
