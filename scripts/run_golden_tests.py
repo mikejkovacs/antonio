@@ -56,7 +56,7 @@ CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
 SCENARIOS_PATH = ROOT / "golden_test_scenarios.md"
 RESULTS_PATH = ROOT / "golden_test_results.json"
 
-MODEL = "claude-sonnet-4-5"
+MODEL = "claude-sonnet-4-6"
 MAX_TOKENS = 8192
 
 # ───────────────────────── SCENARIOS ─────────────────────────
