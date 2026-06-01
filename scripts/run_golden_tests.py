@@ -37,22 +37,27 @@ except ImportError:
     )
     sys.exit(1)
 
+ROOT = Path(__file__).resolve().parent.parent
+
 try:
     from dotenv import load_dotenv
-    load_dotenv()
+    env_file = ROOT / ".env"
+    sys.stderr.write("Loading env from: " + str(env_file) + " (exists=" + str(env_file.exists()) + ")\n")
+    loaded = load_dotenv(env_file, override=True)
+    sys.stderr.write("load_dotenv returned: " + str(loaded) + "\n")
+    _k = os.environ.get("ANTHROPIC_API_KEY")
+    sys.stderr.write("After load: key set=" + str(bool(_k)) + ", length=" + str(len(_k) if _k else 0) + "\n")
 except ImportError:
     sys.stderr.write(
         "WARNING: `python-dotenv` not installed. ANTHROPIC_API_KEY must be set in shell env.\n"
         "(To load from .env automatically: pip3 install python-dotenv)\n"
     )
-
-ROOT = Path(__file__).resolve().parent.parent
 CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
 SCENARIOS_PATH = ROOT / "golden_test_scenarios.md"
 RESULTS_PATH = ROOT / "golden_test_results.json"
 
 MODEL = "claude-sonnet-4-5"
-MAX_TOKENS = 2048
+MAX_TOKENS = 8192
 
 # ───────────────────────── SCENARIOS ─────────────────────────
 # Pulled inline so the runner is self-contained. If golden_test_scenarios.md
@@ -150,6 +155,18 @@ SCENARIOS = [
         "title": "Don't over-apply (FMHC)",
         "family_context": "Family of a 14-year-old MFTD child. They are already enrolled in Enhanced Respite, SSAH, and OAP Core funding. Someone in their support group mentioned Family Managed Home Care.",
         "user_query": "Someone in our parent support group mentioned Family Managed Home Care. Should we apply?",
+    },
+    {
+        "id": 16,
+        "title": "Landscape question — rare genetic disorder, 13-month-old",
+        "family_context": "Two parents in Ontario. Their 13-month-old son was recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity is unknown. The family is newly absorbing the diagnosis.",
+        "user_query": "We want to understand the landscape for us living in Ontario as to what benefits are available.",
+    },
+    {
+        "id": 17,
+        "title": "MFTD pathway — Enhanced Respite vs FMHC",
+        "family_context": "Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child also has co-occurring autism, so the family is already receiving Ontario Autism Program Core Clinical Services funding. The family recently heard about MFTD-specific funding from another parent in their support group.",
+        "user_query": "What programs are specifically for medically complex kids like ours?",
     },
 ]
 
