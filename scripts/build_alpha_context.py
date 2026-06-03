@@ -184,7 +184,7 @@ def schema_compact_summary() -> str:
     """A 1-page schema overview for compact mode."""
     return """Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
 
-programs (59 rows): one row per government program or legal mechanism.
+programs (72 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -216,7 +216,7 @@ evidence_types (66 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (58 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions (62 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -229,8 +229,8 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
 
 LOCAL TIER (Hamilton + Peel). Two tables describe the municipal layer:
 
-geography_crosswalk (4 rows — Hamilton; and Peel's three lower-tier cities Mississauga,
-Brampton, Caledon): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk (5 rows — Hamilton; Peel's three lower-tier cities Mississauga,
+Brampton, Caledon; and Toronto): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -241,17 +241,19 @@ social services (Ontario Works, child care, social housing) AND the region-wide 
 programs (TransHelp, Affordable Transit) are delivered by the Region of Peel; only
 conventional transit and recreation are delivered by the lower-tier city. When you answer a
 family in a lower-tier municipality, BRIDGE the locale for them — say "the Region of Peel,
-which Mississauga is part of" rather than a bare "Peel". Hamilton, by contrast, is
-single-tier (one level delivers everything).
+which Mississauga is part of" rather than a bare "Peel". Hamilton and Toronto, by contrast, are
+single-tier (one level delivers everything; Toronto's six former municipalities — North York,
+Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
+subdivides by former municipality).
 
-local_resources (40 rows): the LOCAL providers, routing/intake points, community hubs,
+local_resources (60 rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),
 service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: Hamilton, and the Region of Peel (Mississauga, Brampton, Caledon). confidence
+areas: Hamilton, the Region of Peel (Mississauga, Brampton, Caledon), and Toronto. confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.
@@ -286,7 +288,7 @@ sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.c
 def build_full() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — FULL MODE\n")
-    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel). Last verified: 2026-06-03.\n")
+    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel + Toronto). Last verified: 2026-06-03.\n")
     parts.append("# This is the comprehensive baseline; runtime uses the compact variant.\n")
 
     parts.append(header("SYSTEM PROMPT"))
@@ -336,7 +338,7 @@ def build_full() -> str:
 def build_compact() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — COMPACT MODE\n")
-    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel). Last verified: 2026-06-03.\n")
+    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel + Toronto). Last verified: 2026-06-03.\n")
     parts.append("# This is the V1 alpha runtime variant. Trimmed for production use.\n")
 
     parts.append(header("SYSTEM PROMPT"))

@@ -19,7 +19,10 @@
 - [MVP validation criteria](mvp_validation_criteria.md) — What the concierge demo tests: one hypothesis (can we codify + reason over the landscape well enough to meaningfully help a real caregiver?) via three signals — Discovery, Activation, Trust.
 - [Clean eval feedback loop](feedback_clean_eval_loop.md) — Keep the refinement loop confound-free: same model internally (golden tests) and externally (demos); single source of truth for data (generated artifacts OK, hand-maintained duplicates not).
 - [CMSM / city program split](cmsm_city_program_split.md) — Ontario two-tier regions split local programs: Region delivers OW/childcare/housing+disability supports; city delivers transit/rec. Single-tier (Toronto/Hamilton) do both.
+- [Commit by default on meaningful work](commit_by_default_on_meaningful_work.md) — Proactively commit each completed meaningful chunk (area, doc, milestone) without being asked; judgment call; commit to main per repo pattern; still pause before pushing.
 - [Antonio wedge & long-term roadmap](antonio_wedge_and_longterm_roadmap.md) — Benefits navigation is a credible FIRST WEDGE, not a benefits-only product; future directions (multi-user/village, beyond-benefits continuity, professional-facing) seeded as a roadmap idea bank.
+- [Benefit-gap individual framing](benefit_gap_individual_framing.md) — The "why now" numbers at human scale: ~$40-50K/yr stack, ~1 in 8 claim anything, $30K+ left behind. Sources + must-keep caveats (don't overstate, DTC is start-not-story).
+- [Positioning doc](positioning_doc.md) — Living messaging capture at notes/positioning.md, anchored by "speak to one person" (one-to-one voice = website voice). Precursor to formal GTM.
 
 ## Industry notes (providers / professionals)
 - [LifePlan HQ — Empowering Ability (Eric Gall)](industry_notes/lifeplan_hq_empowering_ability.md) — Teardown of an adjacent continuity/life-planning SaaS for disability families: supportive validations, new ideas (gap-detection, reusable profile, 48-hr test), and conflicts (benefits-as-feature, coach-vs-tool, single-user vs village).

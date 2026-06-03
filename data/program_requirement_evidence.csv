@@ -424,3 +424,30 @@ prog_mississauga_activeassist,req_financial_eligibility,et_cra_notice_of_assessm
 prog_mississauga_activeassist,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Mississauga resident
 prog_brampton_activeassist,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Total family net income below the Low-Income Cut-Off (LICO)
 prog_brampton_activeassist,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Brampton resident (proof of residency required)
+prog_toronto_fair_pass,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Primary: household income below 75% LIM-AT
+prog_toronto_fair_pass,req_financial_eligibility,et_odsp_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — ODSP auto-qualifies; income test waived
+prog_toronto_fair_pass,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — Ontario Works auto-qualifies; income test waived
+prog_toronto_fair_pass,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,initial_application,high,"Toronto resident, age 20-64"
+prog_toronto_welcome_policy,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Primary: household income below LIM-AT
+prog_toronto_welcome_policy,req_financial_eligibility,et_odsp_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — ODSP/OW/child-care-subsidy auto-qualifies
+prog_toronto_welcome_policy,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — Ontario Works auto-qualifies
+prog_toronto_welcome_policy,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto resident
+prog_ttc_wheel_trans,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Functional transit eligibility — health professional certifies; assessment may be requested
+prog_ttc_support_person_card,req_proof_of_health_related_need,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Regulated health professional certifies the person needs a support person to accompany them
+prog_toronto_access_to_housing,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,initial_application,high,"Toronto resident, 16+"
+prog_toronto_access_to_housing,req_financial_eligibility,et_cra_notice_of_assessment,true,false,12,,,,,,initial_application,high,RGI / income-and-assets within limits
+prog_toronto_housing_stabilization_fund,req_financial_eligibility,et_odsp_eligibility_letter,true,true,,,,,,,initial_application,high,Requires OW/ODSP/Emergency Assistance — ODSP receipt is the eligibility proof
+prog_toronto_housing_stabilization_fund,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Ontario Works receipt also qualifies
+prog_toronto_housing_stabilization_fund,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto resident
+prog_toronto_rent_bank,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Income under cap; NOT on OW/ODSP
+prog_toronto_rent_bank,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto market-rent renter
+prog_toronto_emergency_energy_fund,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Low-income; NOT on OW/ODSP
+prog_toronto_property_tax_relief,req_proof_of_home_ownership_occupancy,et_property_assessment_notice,true,true,,,,,,,initial_application,high,Own and occupy the Toronto home 1+ year
+prog_toronto_property_tax_relief,req_financial_eligibility,et_cra_notice_of_assessment,true,false,12,,,,,,initial_application,high,"Combined household income <= ~$62,000"
+prog_toronto_property_tax_relief,req_proof_of_disability_status_municipal,et_disability_benefit_award_letter,true,false,,,,,,,initial_application,high,ODSP/CPP-D/WSIB/EI-sickness satisfies the disability gate (see int_toronto_disability_proof_reuse_property_tax)
+prog_toronto_hardship_fund,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Low-income; NOT on OW/ODSP
+prog_toronto_hardship_fund,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto resident
+prog_toronto_public_health_dental,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,initial_application,high,Toronto resident
+prog_toronto_public_health_dental,req_financial_eligibility,et_cra_notice_of_assessment,false,false,12,,,,,,initial_application,high,Cannot afford a dentist (case-by-case income screen)
+prog_toronto_cohb,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Income-based; must be on/eligible for the social-housing waiting list
+prog_toronto_cohb,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto resident (referral-based intake)
