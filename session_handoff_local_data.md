@@ -1,3 +1,7 @@
+> **⚠ SUPERSEDED 2026-06-03 — historical.** This handoff drove the original Hamilton local-data
+> pilot, which is complete; the local tier has since been extended to Peel, Toronto, and Halton
+> (M2 done). For the next session use **`session_handoff_mvp_build.md`**. Kept for history.
+
 # Session Handoff Prompt — Local Data Layer (research + strategy first)
 
 **Purpose:** Paste the block below verbatim as the opening message to start a fresh Claude session focused on extending Layer 1 to a **local / municipal** tier.
