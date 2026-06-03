@@ -3,10 +3,10 @@
 Assembles the alpha runtime context block from Layer 1 + supporting docs.
 
 Two modes:
-  --mode=full    Comprehensive dump of everything in Layer 1 (~112K tokens).
-                 Reference baseline; used for design audits and future scaling.
-  --mode=compact V1 alpha runtime version (~52K tokens). Trims verbose internal
-                 fields the runtime doesn't need. Used by run_golden_tests.py
+  --mode=full    Comprehensive dump of everything in Layer 1 (~147K tokens at
+                 v0.13). Reference baseline; used for design audits and future scaling.
+  --mode=compact V1 alpha runtime version (~107K tokens at v0.13). Trims verbose
+                 internal fields the runtime doesn't need. Used by run_golden_tests.py
                  and the eventual alpha runtime.
 
 Usage:
@@ -28,7 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 COMPACT_FIELDS = {
     "programs": [
         "program_id", "name", "short_name", "plain_language_summary",
-        "jurisdiction", "administering_body", "program_type", "acquisition_model",
+        "jurisdiction", "serves_municipalities",
+        "administering_body", "program_type", "acquisition_model",
         "age_min", "age_max", "gateway_program_id", "is_gateway",
         "is_means_tested", "means_tested_on", "eligible_diagnosis_categories",
         "diagnosis_gate_notes",
@@ -60,6 +61,21 @@ COMPACT_FIELDS = {
         "applies_when_diagnosis_category", "applies_when_other_condition",
         # `where_submitted`, `submission_stage`, internal `notes` excluded
     ],
+    "local_resources": [
+        "resource_id", "name", "short_name", "plain_language_summary",
+        "resource_type", "jurisdiction", "geography_type",
+        "serves_municipalities", "service_system_region", "administers_programs",
+        "parent_org", "address", "phone",
+        "overview_url", "intake_url", "contact_url",
+        "last_verified_date", "confidence",
+        # Long internal `notes` excluded in compact mode
+    ],
+    "geography_crosswalk": [
+        "municipality", "municipality_type", "upper_tier",
+        "former_municipalities", "cmsm", "dso_region", "oh_athome_region",
+        "ctc_name", "school_boards", "last_verified_date", "confidence",
+        # Long internal `notes` excluded in compact mode
+    ],
     # Interactions and diagnoses keep all fields in compact mode — they're
     # already small and every field is reasoning-relevant.
 }
@@ -68,6 +84,12 @@ COMPACT_FIELDS = {
 COMPACT_TRUNCATE = {
     "diagnosis_gate_notes": 400,
     "typical_annual_value_notes": 350,
+}
+
+# Truncation applied only to the local_resources block (keeps the provider
+# blurbs from ballooning the compact context).
+COMPACT_TRUNCATE_LOCAL = {
+    "plain_language_summary": 400,
 }
 
 
@@ -123,6 +145,10 @@ def csv_to_yaml_like(
             row_label = f"{row['interaction_id']} ({row['name']})"
         elif "diagnosis_id" in row and "common_name" in row:
             row_label = f"{row['diagnosis_id']} ({row['common_name']})"
+        elif "resource_id" in row and "name" in row:
+            row_label = f"{row['resource_id']} ({row['name']})"
+        elif "municipality" in row:
+            row_label = f"{row['municipality']}"
         else:
             row_label = next(iter(row.values()))
 
@@ -156,10 +182,13 @@ def schema_full_section() -> str:
 
 def schema_compact_summary() -> str:
     """A 1-page schema overview for compact mode."""
-    return """Layer 1 (schema v0.11) consists of six tables. Use these to reason about programs.
+    return """Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
 
-programs (38 rows): one row per government program or legal mechanism.
-  Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on),
+programs (59 rows): one row per government program or legal mechanism.
+  Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
+  serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
+  applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
+  residents of that municipality — surface it only when the user's locale matches),
   program_type (income_support / reimbursement_funding / tax_credit / savings_vehicle /
   service_eligibility_gateway / direct_service / education / legal_mechanism),
   acquisition_model (entitlement / discretionary_allocation / gateway), age_min/age_max
@@ -173,12 +202,12 @@ programs (38 rows): one row per government program or legal mechanism.
   "do I qualify" → eligibility; "how to apply" → apply; "who do I contact" → contact).
   Every program has last_verified_date and confidence (high / medium / low).
 
-requirements (55 rows): one row per kind of info or action programs ask for.
+requirements (68 rows): one row per kind of info or action programs ask for.
   Identification, demographics, financial, proof_of_disability, functional_assessment,
   professional_certification, legal_authority, application_action, consent,
   historical_documentation. Relates to care_receiver / caregiver / both / family_unit.
 
-evidence_types (50 rows): kinds of artifacts that satisfy requirements.
+evidence_types (66 rows): kinds of artifacts that satisfy requirements.
   Examples: et_t2201_part_b (DTC practitioner form), et_dso_eligibility_letter,
   et_psychoed_assessment, et_cra_notice_of_assessment, et_henson_trust_deed.
   Some are enrollment artifacts (produced by completing enrollment in another program).
@@ -187,7 +216,7 @@ evidence_types (50 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (52 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions (58 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -198,16 +227,66 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-All URLs in Layer 1 are authoritative government sources or government-designated
-administrators (canada.ca, ontario.ca, dsontario.ca, ontariohealthathome.ca,
-marchofdimes.ca, sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca).
+LOCAL TIER (Hamilton + Peel). Two tables describe the municipal layer:
+
+geography_crosswalk (4 rows — Hamilton; and Peel's three lower-tier cities Mississauga,
+Brampton, Caledon): resolves a municipality to the set of non-coincident service regions
+that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
+school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
+Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
+-> Caledon). Use it to (a) recognize a locale from a former-municipality or neighbourhood
+name, and (b) name the correct regional body. TWO-TIER REGIONS: Mississauga, Brampton, and
+Caledon are lower-tier municipalities whose upper_tier/cmsm is the Region of Peel. In Peel,
+social services (Ontario Works, child care, social housing) AND the region-wide transit
+programs (TransHelp, Affordable Transit) are delivered by the Region of Peel; only
+conventional transit and recreation are delivered by the lower-tier city. When you answer a
+family in a lower-tier municipality, BRIDGE the locale for them — say "the Region of Peel,
+which Mississauga is part of" rather than a bare "Peel". Hamilton, by contrast, is
+single-tier (one level delivers everything).
+
+local_resources (40 rows): the LOCAL providers, routing/intake points, community hubs,
+and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
+e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
+PROVINCIAL program — see administers_programs FK back to programs.program_id),
+service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
+filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
+Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
+areas: Hamilton, and the Region of Peel (Mississauga, Brampton, Caledon). confidence
+high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
+is present in these two tables. If the family's locale is not covered here, name the TYPE
+of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.
+
+LOCAL DEPTH (Hamilton + Peel). Municipal programs carry the SAME relational
+structure as federal/provincial ones: gateway_program_id, requirements, evidence_types,
+join rows, and program_interactions. Reason about local order-of-operations exactly as you
+do upstream. Modeled local dependencies include: the Hamilton Reserved Accessible On-Street
+Parking Permit is gated by the PROVINCIAL Accessible Parking Permit (get the provincial
+permit first — int_provincial_app_gates_hamilton_parking); and being on ODSP or Ontario
+Works auto-qualifies a household for HSR Fare Assist, bypassing the income test
+(int_odsp_ow_auto_eligible_fare_assist). The 7 programs added in the v0.13 confirmatory
+sweep now carry the same depth: e.g. Taxi Scrip is hard-gated on ATS/DARTS registration
+(gateway + the ATS Photo ID enrollment artifact — int_ats_gates_taxi_scrip); ODSP/OW
+receipt auto-qualifies a household for Special Supports (int_odsp_ow_auto_eligible_special_supports);
+and an ODSP/CPP-Disability/DTC benefit letter is reused as municipal disability proof across
+Property Tax Deferral and the Snow Clearing Subsidy (int_disability_proof_reuse_snow_clearing).
+In Peel the same patterns appear at the region level: being on ODSP or Ontario Works
+auto-qualifies a household for the region-wide Affordable Transit Program, bypassing the
+income test (int_peel_odsp_ow_affordable_transit), and TransHelp registration is a
+functional-eligibility decision (health-professional assessment). Where local reality is
+thin (e.g. inclusive recreation, Caledon recreation via partner orgs) the data stays thin —
+do not invent dependencies that aren't in Layer 1.
+
+All URLs in Layer 1 are authoritative government sources, government-designated
+administrators, or (local tier) the resource's own org-owned site verified live
+(canada.ca, ontario.ca, dsontario.ca, ontariohealthathome.ca, marchofdimes.ca,
+sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.ca, etc.).
 """
 
 
 def build_full() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — FULL MODE\n")
-    parts.append("# Generated from Layer 1 v0.11. Last verified: 2026-05-27.\n")
+    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel). Last verified: 2026-06-03.\n")
     parts.append("# This is the comprehensive baseline; runtime uses the compact variant.\n")
 
     parts.append(header("SYSTEM PROMPT"))
@@ -241,13 +320,23 @@ def build_full() -> str:
     parts.append(header("DIAGNOSES LOOKUP"))
     parts.append(csv_to_yaml_like(ROOT / "data" / "diagnoses.csv", "diagnoses"))
 
+    parts.append(header("GEOGRAPHY CROSSWALK (LOCAL TIER)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "geography_crosswalk.csv", "geography_crosswalk"
+    ))
+
+    parts.append(header("LOCAL RESOURCES (LOCAL TIER)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "local_resources.csv", "local_resources"
+    ))
+
     return "".join(parts)
 
 
 def build_compact() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — COMPACT MODE\n")
-    parts.append("# Generated from Layer 1 v0.11. Last verified: 2026-05-27.\n")
+    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel). Last verified: 2026-06-03.\n")
     parts.append("# This is the V1 alpha runtime variant. Trimmed for production use.\n")
 
     parts.append(header("SYSTEM PROMPT"))
@@ -297,6 +386,21 @@ def build_compact() -> str:
     parts.append(header("DIAGNOSES LOOKUP"))
     parts.append(csv_to_yaml_like(ROOT / "data" / "diagnoses.csv", "diagnoses"))
 
+    parts.append(header("GEOGRAPHY CROSSWALK (LOCAL TIER)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "geography_crosswalk.csv",
+        "geography_crosswalk",
+        field_filter=COMPACT_FIELDS["geography_crosswalk"],
+    ))
+
+    parts.append(header("LOCAL RESOURCES (LOCAL TIER)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "local_resources.csv",
+        "local_resources",
+        field_filter=COMPACT_FIELDS["local_resources"],
+        truncate_fields=COMPACT_TRUNCATE_LOCAL,
+    ))
+
     return "".join(parts)
 
 
@@ -306,7 +410,7 @@ def main():
         "--mode",
         choices=["full", "compact"],
         default="compact",
-        help="full = comprehensive (~112K tokens); compact = V1 alpha runtime (~52K tokens).",
+        help="full = comprehensive (~147K tokens); compact = V1 alpha runtime (~107K tokens).",
     )
     args = parser.parse_args()
 

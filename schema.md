@@ -80,8 +80,9 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `name` | string | yes | Full program name |
 | `short_name` | string | no | Common abbreviation (e.g. `DTC`, `ODSP`) |
 | `plain_language_summary` | string | yes | 2-3 sentences explaining what the program is, in the voice of a knowledgeable caregiver explaining it to another caregiver. Designed for the alpha to read out almost verbatim when asked "what is this program?" Caregiver-warm tone: direct, caring, competent. Not a substitute for the structured fields (eligibility, amount, etc.) — it's the canonical orientation a user gets first. |
-| `jurisdiction` | enum | yes | `federal` / `provincial_on` (Ontario-specific in v1; province field allows extension) |
-| `administering_body` | string | yes | Department or agency (e.g. `MCCSS`, `CRA`, `ESDC`, `Ministry of Education`) |
+| `jurisdiction` | enum | yes | `federal` / `provincial_on` / `local_on` (Ontario-specific in v1; province field allows extension). `local_on` = a genuine municipal/regional program (city creates, funds, and rule-sets it). See the local-tier section below. |
+| `serves_municipalities` | string | no | Pipe-separated locale filter key. **Empty** = serves the whole jurisdiction (all `federal` and `provincial_on` rows) and is always loaded. Populated only for `local_on` rows (e.g. `Hamilton`) so the retrieval layer can include just the relevant locale's slice. Resolve municipality → overlapping service regions via `geography_crosswalk`. |
+| `administering_body` | string | yes | Department or agency (e.g. `MCCSS`, `CRA`, `ESDC`, `Ministry of Education`, `City of Hamilton`) |
 | `program_type` | enum | yes | `income_support` / `reimbursement_funding` / `tax_credit` / `savings_vehicle` / `service_eligibility_gateway` / `direct_service` / `education` / `legal_mechanism` (the last for Ontario-recognised legal instruments like Henson Trust that aren't government programs but interact with the cobble's rules) |
 | `acquisition_model` | enum | yes | `entitlement` (eligibility confirmed → benefit follows; "what I get") / `discretionary_allocation` (eligibility confirmed → enter queue or pool, may not receive or may receive less than maximum; "what I may get") / `gateway` (eligibility itself is the benefit because it unlocks downstream programs) |
 | `age_min` | integer | no | Youngest age eligible. `null` = no minimum (e.g. `0`) |
@@ -611,6 +612,64 @@ This is what enables the progressive interview pattern — the system always kno
 
 ---
 
+## Status after v0.13 confirmatory sweep (Hamilton municipal completeness)
+
+**Coverage gap closed.** A directed re-sweep of `hamilton.ca` (Chrome MCP, 2026-06-02) tested the suspicion that 7 municipal programs under-counted Hamilton's actual offering. It did: **+7 genuine Kind-1 municipal programs** were found, verified to the six-test bar, and added. Municipal programs 7 → 14; programs total 47 → 54 (still 40 federal/provincial).
+
+**Change:**
+- `programs`: +7 `local_on` Hamilton rows — `prog_hamilton_property_tax_deferral` (low-income seniors/persons-with-disabilities property-tax deferral; ODSP/GIS/CPP-D qualifier makes working-age disabled homeowners eligible), `prog_hamilton_special_supports` (City-funded health equipment/devices/services), `prog_hamilton_snow_clearing_subsidy` (sidewalk snow-clearing subsidy; serves under-65 disabled with proof), `prog_hamilton_access_to_housing` (central RGI/subsidized-housing registry; `service_eligibility_gateway`), `prog_hamilton_taxi_scrip` (subsidized taxi coupons; gated on ATS/DARTS registration — promoted from a notes-only mention to its own row), `prog_hamilton_home_management` (short-term in-home life-skills coaching; capacity-to-perform requirement limits fit for severe DD, kept for milder cases), `prog_hamilton_ontario_renovates_pwd` (forgivable accessibility-reno loan ≤ $25k; provincially funded / Hamilton-administered, borderline Kind 2 modeled as `local_on` for navigation). All `confidence=medium` (new pass; contacts verified, dollar thresholds read from site accordions and flagged for re-verification).
+- `program_interactions`: +3 — `int_ats_gates_taxi_scrip` (`cascade`: ATS/DARTS registration gates Taxi Scrip; also set via `gateway_program_id`), `int_odsp_ow_auto_eligible_special_supports` (`bypass`: OW/ODSP waives the LIM test for Special Supports), `int_disability_proof_reuse_snow_clearing` (`evidence_reuse`: ODSP/CPP-D/DTC satisfies the disability test for Snow Clearing; income test still applies). 54 → 57.
+- **Verified absent:** no low-income water/sewer-rate subsidy exists in Hamilton (searched; only general billing pages). Out of scope/skipped: Housing Allowances (chronic-homelessness gate), Dental & Denture and COHB (Kind-2 pointers, weak local contact), AODA accessibility info page (Kind 3).
+- Depth was modeled only where a real dependency exists (Taxi Scrip gate; the two OW/ODSP reuse rules, mirroring the existing Fare Assist bypass). The remaining new programs are documented but structurally thin — depth matches reality.
+
+**Carry-forward:** the medium-confidence dollar thresholds (property-tax income limits ~$43,704/$44,568; Special Supports and Home Management LIM tables; Ontario Renovates caps ~$300k home / ~$60k income) were visually confirmed on the City site but not copy-paste sourced — re-verify before any are promoted to `high`.
+
+---
+
+## Status after v0.13 depth backfill (7 confirmatory-sweep programs → full relational depth)
+
+**Closes the depth gap the confirmatory sweep opened.** The +7 programs above shipped with program-row eligibility + 3 interactions but **zero** requirement/evidence joins — a half-finished pass by the [[model-programs-full-depth]] working principle (model every included program to full depth *to the extent it exists in reality*). This backfill brings all 7 up to the federal/provincial-grade depth target: requirements, evidence types, requirement→evidence joins, and the parent/child + apply-form URLs. No schema changes — depth expressed entirely through existing relational machinery.
+
+**Change (data only — voice v0.7 untouched):**
+- `requirements`: +10 reusable municipal requirements (58 → 68) — `req_proof_of_municipal_residency`, `req_proof_of_home_ownership_occupancy`, `req_proof_of_disability_status_municipal`, `req_municipal_program_application`, `req_proof_of_health_related_need`, `req_citizenship_or_immigration_status`, `req_no_social_housing_arrears`, `req_accessibility_modification_need`, `req_proof_of_ats_registration`, `req_property_value_limit`.
+- `evidence_types`: +10 (56 → 66) — `et_property_assessment_notice` (MPAC; dual-use ownership + value), `et_disability_benefit_award_letter` (`multiple_acceptable`: ODSP/CPP-D/GIS), `et_property_tax_deferral_form`, `et_special_supports_application`, `et_snow_clearing_application` (the City's own form is branded "Snow Angels Application"), `et_ath_application_package`, `et_immigration_status_document`, `et_ats_photo_id` (**enrollment artifact** — `is_enrollment_artifact=true`, `produced_by_enrollment_in_program_id=prog_hamilton_ats_darts`; the hard-gate token for Taxi Scrip), `et_home_management_referral`, `et_ontario_renovates_application`.
+- `program_requirement_evidence`: +38 join rows (375 → 413), distributed by real depth — Property Tax Deferral 6, Special Supports 6, Snow Clearing 6, Access to Housing 7, Home Management 5, Ontario Renovates 7, **Taxi Scrip 1** (only the hard gate — thin-where-real). Joins surface evidence-reuse: the ODSP/CPP-D disability letter satisfies the municipal disability test across programs; OW/ODSP status bypasses the income test for Special Supports and Snow Clearing (tied to `int_odsp_ow_auto_eligible_special_supports`, `int_disability_proof_reuse_snow_clearing`, `int_ats_gates_taxi_scrip`).
+- The third upstream-dependency pattern now appears purely within the municipal tier: **local→local hard gate** via `gateway_program_id` + enrollment artifact (ATS/DARTS registration → `et_ats_photo_id` → Taxi Scrip), alongside the v0.12/v0.13 local→provincial gate and the OW/ODSP bypass.
+- **URLs:** captured distinct parent/child + apply-form pages where they exist — all 7 `apply_url`s set to verified application-form PDFs/portals; `prog_hamilton_taxi_scrip` `eligibility_url` → ATS eligibility/registration page; `prog_hamilton_access_to_housing` `eligibility_url` → priority-applications child page. Verified in-browser before commit (Chrome MCP; hamilton.ca WAF-blocks curl/WebFetch).
+
+**Depth matches reality:** Taxi Scrip carries a single join (its gate) by design; the structurally rich programs carry 5–7. Nothing was invented to equalize counts.
+
+---
+
+## Status after v0.13 (local relational depth — Hamilton pilot)
+
+**Local tier reaches federal/provincial-grade relational depth.** v0.12 proved local *content* could be grounded; v0.13 proves local *structure* (dependencies, order-of-operations, requirements, evidence, timing) can be modeled at the same depth as the upstream tiers — the explicit goal of the Hamilton pilot before scaling. No new tables or columns; depth is expressed entirely through the existing relational machinery (`gateway_program_id`, `requirements`, `evidence_types`, `program_requirement_evidence` joins, `program_interactions`).
+
+**v0.13 change:**
+- `programs`: +2 backfilled `provincial_on` upstream targets the local tier depends on — `prog_accessible_parking_permit` (the provincial Accessible Parking Permit, `is_gateway=true`, form SR-LV-129, 5-yr renewal, O. Reg. 581/90) and `prog_ow` (Ontario Works, modeled minimally as the status that unlocks downstream local benefits). Programs total 45 → 47 (40 federal/provincial + 7 municipal). Backfill scoped to what the Hamilton pilot actually references.
+- `requirements`: +3 — `req_proof_of_provincial_app`, `req_vehicle_registered_to_home_address`, `req_residential_care_need_assessment` (55 → 58).
+- `evidence_types`: +6 — `et_provincial_app_application` (SR-LV-129), `et_provincial_app_permit` (enrollment artifact of `prog_accessible_parking_permit`), `et_vehicle_registration`, `et_ats_application_form`, `et_rcf_schedule20_assessment` (Schedule 20), `et_ow_eligibility_letter` (enrollment artifact of `prog_ow`) (50 → 56).
+- `program_requirement_evidence`: +16 join rows wiring requirements↔evidence for the *deep* local programs (provincial APP, Hamilton reserved on-street permit, ATS/DARTS, RCF Subsidy, HSR Fare Assist, RAP, OW). The genuinely *thin* programs (Adapted/Inclusive Recreation, Camp Kidaca Support) were left without join rows on purpose — **depth matches reality; structure is not invented where none exists**.
+- `gateway_program_id`: set on `prog_hamilton_accessible_parking_permit` → `prog_accessible_parking_permit` (first local→provincial hard gate).
+- `program_interactions`: +2 — `int_provincial_app_gates_hamilton_parking` (`cascade`: provincial permit must precede the municipal reserved space) and `int_odsp_ow_auto_eligible_fare_assist` (`bypass`: ODSP/OW status auto-qualifies a household for HSR Fare Assist, waiving the income test). `prog_ow` was also folded into `int_adp_full_coverage_on_odsp_ow_acsd`'s `programs_involved` for consistency (52 → 54 interaction rows).
+- The two upstream-dependency patterns established at the federal/provincial level now both appear locally: **hard "must-have-first"** via `gateway_program_id` + an enrollment-artifact evidence type (provincial APP → Hamilton parking), and **softer auto-eligibility** via a `program_interactions` bypass consuming an enrollment artifact (ODSP/OW letter → Fare Assist).
+
+**Pilot conclusion:** local relational depth is achievable with the existing schema, no extensions required. The constraint for scaling is data labor (per-municipality dependency verification), not modeling capability. See `notes/local_data_pilot_findings.md`.
+
+---
+
+## Status after v0.12 (local tier — Hamilton pilot)
+
+**Local tier added.** Third jurisdiction `local_on` introduced alongside `federal` / `provincial_on`, plus two new tables (`local_resources`, `geography_crosswalk`) and one new `programs` column (`serves_municipalities`). Built locale-by-locale; **Hamilton is the pilot**.
+
+**v0.12 change:**
+- `programs`: +1 column `serves_municipalities` (empty for all 38 existing federal/provincial rows = always-loaded); +7 `local_on` Hamilton municipal programs (HSR Fare Assist; Accessible Transportation Services/DARTS; Reserved Accessible On-Street Parking Permit; Recreation Assistance Program; Camp Kidaca Support Program; Adapted and Inclusive Recreation Programming; Residential Care Facilities Subsidy). Programs total 38 → 45.
+- `local_resources` (new): 30 verified Hamilton + province-wide entities — 4 intake/routing, 1 program administrator, 18 service providers, 3 community hubs, 4 advocacy/legal (27 `local_on` + 3 `provincial_on` province-wide orgs with context).
+- `geography_crosswalk` (new): Hamilton row (single-tier; CMSM = City of Hamilton; DSO = Hamilton Niagara Region; OH atHome = HNHB; CTC = Ron Joyce Children's Health Centre; boards = HWDSB|HWCDSB|CS Viamonde|CSC MonAvenir; former municipalities = Dundas|Ancaster|Stoney Creek|Flamborough|Glanbrook).
+- Six-test quality bar and three-kinds model promoted from the strategy doc into this schema (above). All local-tier URLs verified live (HTTP 200) on 2026-06-02; WAF-blocked org pages flagged in `notes`.
+
+**Closes voice-calibration issue VC-2** (local-info hallucination): grounded local entities (e.g. Hamilton Community Legal Clinic at `hamiltonjustice.ca` — the correct name, not "Community Legal Clinic of Hamilton") replace fabricated specifics.
+
 ## Status after v0.11
 
 **Layer One:** five source tables, two derived views, fully populated and verified against 2026 authoritative sources. 38 programs (25 from earlier versions + 13 added in v0.11), 51 requirements, 48 evidence types, 309 join rows, 46 multi-program interaction rules. `last_verified_date` populated as 2026-05-27 across the full set.
@@ -632,10 +691,90 @@ These programs and benefit categories were considered during the v0.11 completen
 | Ontario Caregiver Tax Credit (provincial parallel to federal CCC) | Captured in CCC `notes` field as "provincial parallel credit applies on top"; consistent with how DTC and METC provincial parallels are handled |
 | Northern Health Travel Grant | Geographic edge case; applies only to Northern Ontario residents who need to travel for specialist care. Defer to a later version. |
 | Targeted Wage Subsidies / Opportunities Fund | Provider-side employment support funding, not direct-to-individual benefit |
-| Provider-specific programs (Holland Bloorview, ErinoakKids, regional service agencies, etc.) | Providers, not programs. Layer 2 will track relationships with specific providers per family. |
+| Provider-specific *programs* baked into `programs` | Providers are not programs and do not belong in the `programs` table. **Partially reversed for the local tier (v0.12):** in-scope local providers now live in the separate `local_resources` table — see the local-tier section. Layer 2 will still track a family's *relationship* with specific providers. |
 | Ontario Works | Universal social assistance; not disability-specific. Mentioned only as transitional context in some `notes` fields. |
 
 V1.x / V2 may revisit these decisions. Adding a program here is a deliberate scoping choice that should be made explicitly, not by drift.
+
+---
+
+## Local tier (v0.12) — `local_on` programs, `local_resources`, `geography_crosswalk`
+
+The local tier adds municipal/regional knowledge as a third jurisdiction alongside `federal` and `provincial_on`. It is built **locale by locale** (pilot: Hamilton) and partitioned so the retrieval layer loads only the slice a query's locale touches (`serves_municipalities` is the filter key).
+
+### Three kinds of local content
+
+1. **Kind 1 — genuine municipal programs.** The city creates, funds, and rule-sets a benefit (e.g. HSR Fare Assist, the Residential Care Facilities Subsidy). These are **rows in `programs`** with `jurisdiction = local_on` and `serves_municipalities` set.
+2. **Kind 2 — provincial programs administered locally.** A provincial program delivered by the municipality as Service Manager. The program stays **one `provincial_on` row — never forked per municipality**; the *local delivery fact* (who administers it here) attaches as a `local_resources` row of `resource_type = program_administrator` whose `administers_programs` points back at the provincial `program_id`.
+3. **Kind 3 — providers/routing/advocacy.** Organizations that deliver services, route intake, or advocate. These are **rows in `local_resources`**. This is the deliberate, bounded reversal of the old provider exclusion.
+
+### Program vs. provider test
+
+"Where do I apply for a benefit?" → program (`programs`). "Who delivers the service near me?" → provider (`local_resources`). Eligibility/admission criteria do **not** classify — providers have admission rules too.
+
+### Kind-3 inclusion criteria (all three required)
+
+A provider is admitted to `local_resources` only if it is (a) **inside the disability-service system**, (b) **scarce, specialized, or hard to find** (not a commodity any directory lists), and (c) **clears the quality bar** below. Province-wide non-program orgs (ARCH, Autism Ontario, Community Living Ontario) are included with `jurisdiction = provincial_on`, `geography_type = province`, and explicit "what they do / do NOT do" context in `notes`.
+
+### The six-test quality bar (population gate)
+
+Every program/resource row in the local tier must pass **all six** to ship; any failure → held back. (Promoted here from the strategy doc; applies to `local_on` programs and to `local_resources`.)
+
+1. **Real, independently-verifiable entity** — ≥2 authoritative sources, ≥1 governmental/registry/federation (CRA charity BN, Ontario Business Registry, or government/sector-federation listing).
+2. **Live, organization-owned URL** — verified at population (HTTP 200). 211 is **discovery-only and never the stored citation**.
+3. **Documented catchment / service area.**
+4. **In-population service match** — clearly serves the in-scope population.
+5. **Verifiable contact** (phone/address).
+6. **Evidence of current operation.**
+
+**Confidence grading:** `high` = own site + governmental/registry/federation corroboration + catchment; `medium` = own site + catchment, weak corroboration; `low` = anything inferred → **does not ship**. Trust-damaging errors (wrong figure, fabricated eligibility) are fixed immediately regardless of grade.
+
+> WAF caveat: some legitimate org sites (e.g. `hwdsb.on.ca` deep paths) block automated checks (curl 404 / WebFetch 403) even though the page is live in a browser. Treat search-index + a current dated document as corroboration, store the org-owned URL, and flag "verify in browser" in `notes`.
+
+### Table — `local_resources`
+
+One row per local provider / routing hub / administrator / advocacy-legal / community hub. Prefix `loc_`.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `resource_id` | string | yes | Stable ID, prefix `loc_` |
+| `name` | string | yes | Full official name (carry name corrections here) |
+| `short_name` | string | no | Common name |
+| `plain_language_summary` | string | yes | Caregiver-warm 1-3 sentences; for province-wide orgs, state precisely what they do **and do NOT do** |
+| `resource_type` | enum | yes | `intake_routing` / `program_administrator` / `service_provider` / `advocacy_legal` / `community_hub` |
+| `jurisdiction` | enum | yes | `local_on` or `provincial_on` (province-wide orgs included with context) |
+| `geography_type` | enum | yes | `municipal` / `dso_region` / `oh_athome_region` / `school_board` / `ctc_catchment` / `cmsm` / `province` / `custom` |
+| `serves_municipalities` | string | no | Pipe-separated locale filter key (empty for `province`) |
+| `service_system_region` | string | no | Named region (e.g. `Hamilton Niagara Region`, `HNHB`) |
+| `administers_programs` | string | no | Pipe-separated `program_id` FKs (Kind-2 link back to the provincial program) |
+| `parent_org` | string | no | Umbrella/affiliation (e.g. `The Salvation Army`, `L'Arche Canada`) |
+| `address` | string | no | Street address |
+| `phone` | string | no | Phone |
+| `overview_url` | string | yes | Org-owned landing page (HTTP 200 at population) |
+| `intake_url` | string | no | Intake/referral page |
+| `contact_url` | string | no | Contact page |
+| `last_verified_date` | date | yes | ISO 8601 |
+| `confidence` | enum | yes | `high` / `medium` (`low` does not ship) |
+| `notes` | string | no | Six-test grade, name corrections, verification flags |
+
+### Table — `geography_crosswalk`
+
+Resolves a municipality to its **non-coincident** overlapping service regions (a family overlaps ~5 region systems at once), plus former-municipality aliases for amalgamated cities. One row per municipality.
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `municipality` | string | yes | Canonical municipality name (the `serves_municipalities` value) |
+| `municipality_type` | enum | yes | `single_tier` / `lower_tier` / `upper_tier` |
+| `upper_tier` | string | no | Upper-tier municipality, if any |
+| `former_municipalities` | string | no | Pipe-separated pre-amalgamation names to match as aliases (e.g. Hamilton ⊇ Dundas, Ancaster, Stoney Creek, Flamborough, Glanbrook) |
+| `cmsm` | string | yes | Consolidated Municipal Service Manager / Service System Manager |
+| `dso_region` | string | yes | Developmental Services Ontario region (adult DD access) |
+| `oh_athome_region` | string | yes | Ontario Health atHome region (legacy LHIN boundaries) |
+| `ctc_name` | string | no | Children's Treatment Centre / CTC-function provider |
+| `school_boards` | string | yes | Pipe-separated boards serving the municipality |
+| `last_verified_date` | date | yes | ISO 8601 |
+| `confidence` | enum | yes | `high` / `medium` / `low` |
+| `notes` | string | no | Amalgamation history, non-coincidence caveats, board-specificity flags |
 
 ## Status after v0.10
 

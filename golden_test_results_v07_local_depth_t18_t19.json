@@ -1,0 +1,24 @@
+[
+  {
+    "id": 18,
+    "title": "Local depth — reserved accessible parking (cascade)",
+    "family_context": "Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.",
+    "user_query": "Can the city reserve an accessible parking spot right outside our house?",
+    "response": "Yes — the City of Hamilton can reserve an on-street accessible parking space near your home. Here's how it works and what you need to do first.\n\n**There's one upstream step you need to complete first.**\n\nThe City's Reserved Accessible On-Street Parking Permit requires that you already hold a provincial **Accessible Parking Permit (APP)** — issued by ServiceOntario. You don't have that yet, so that's your starting point.\n\n**Step 1: Get the provincial Accessible Parking Permit**\n\nYour son's condition (severe cerebral palsy, wheelchair user) is exactly the kind of mobility limitation this permit is designed for. A regulated health practitioner — his family doctor, nurse practitioner, physiotherapist, or occupational therapist — completes the health practitioner section of the application form (Form SR-LV-129). There's no fee.\n\nA permanent permit is valid for 5 years and renews automatically by mail.\n\n[Apply for an Accessible Parking Permit at ServiceOntario](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)\n\n**Step 2: Apply to the City of Hamilton for the reserved on-street space**\n\nOnce the provincial permit is in hand, you can apply to the City of Hamilton to have a \"No Parking Except by Permit\" space designated near your address. You'll also need:\n- Your son's vehicle registered to your address (his name or yours, at the Ancaster address)\n- Proof of residency at that address\n\nThe permit renews annually (before January 1 each year).\n\nSince you're in Ancaster, that's within Hamilton's municipal boundaries — this program applies to you.\n\n[Hamilton reserved accessible parking — details and application](https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking)\n\n**In short:** two steps, in order — provincial permit first, then the City application. The provincial permit is the gate; the City won't process the municipal application without it. Both pieces together get you the reserved spot you need.\n\nWant me to walk through what the provincial APP application form asks for, or is there anything else about your son's situation I can help map to other programs?",
+    "duration_seconds": 14.81,
+    "input_tokens": 115070,
+    "output_tokens": 503,
+    "stop_reason": "end_turn"
+  },
+  {
+    "id": 19,
+    "title": "Local depth — Fare Assist auto-eligibility (bypass)",
+    "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
+    "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
+    "response": "Your daughter is already on Ontario Disability Support Program (ODSP) — that's actually the shortcut here.\n\n**Hamilton Street Railway (HSR) Fare Assist gives a 50% discount on bus fares**, including DARTS trips. Normally it requires an income document check against the Low-Income Measure. But because your daughter is on ODSP, that income test is bypassed entirely. Her ODSP status is all the proof needed — no digging up tax returns or bank statements.\n\nThe discount covers her PRESTO single-ride fares, and it applies to both regular HSR routes and DARTS accessible trips. There's also a weekly fare cap: after 11 paid trips in a week, the rest are free. She'd need to renew the application once a year, but again, ODSP enrollment handles the eligibility side.\n\n**How to apply:** [HSR Fare Assist](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist)\n\nIf DARTS is something she uses regularly, it's worth making sure she's registered there too (if she isn't already). Registration is based on whether a physical or functional condition makes regular buses difficult to use — a health professional completes part of the form. Fares are the same as regular HSR, so the Fare Assist discount applies there as well.\n\nTwo things to do, in order: confirm she has a PRESTO card (needed to receive the discount), then apply for Fare Assist using her ODSP confirmation. That's it.\n\nWant me to check what other Hamilton-specific programs might be useful given her situation?",
+    "duration_seconds": 11.85,
+    "input_tokens": 115060,
+    "output_tokens": 367,
+    "stop_reason": "end_turn"
+  }
+]

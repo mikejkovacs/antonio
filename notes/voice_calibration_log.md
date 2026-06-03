@@ -1,0 +1,52 @@
+# Voice calibration log
+
+**Purpose.** Track known, low-severity voice/discipline issues observed in golden-test runs *without* reflexively patching the prompt for each one. The prompt-iteration ceiling lesson is that piling rules on for every single slip has diminishing returns; a one-in-seventeen miss on a shallow rule is the expected residual rate, not a defect to chase. This log lets us watch issues accumulate and only act when a pattern is real.
+
+## The three-strikes rule
+
+- Each time an issue is observed in a run, add a dated strike (run version + test ID).
+- **At 3 strikes, apply or seriously consider a fix** — by then it's a pattern, not noise.
+- Below 3 strikes: leave the prompt alone. Logged, watched, not patched.
+- A clean run on a test where the issue *could* have appeared is worth noting too (it's evidence the issue is rare/situational), but doesn't erase strikes.
+- Severity can override the count: a *trust-damaging* issue (wrong dollar figure, fabricated eligibility) gets fixed immediately, regardless of strikes. This rule is for *polish*-tier issues only.
+
+## Current prompt baseline
+
+`alpha_system_prompt.md` **v0.7** — settled as the alpha-stable prompt on 2026-06-02 after a full 17/17 run on `claude-sonnet-4-6`. The big-ticket modes (arithmetic suppression, `int_*` rule-ID scrub, affective voice) came back solid. The issues below are the logged residue we chose *not* to patch at settle-time.
+
+**Schema bump (not a voice change), 2026-06-02:** the prompt now targets Layer 1 **v0.12** (local tier — Hamilton pilot) and gained one *data-discipline* addition — Hard rule 6, "local specifics must be grounded in the local tier." Voice was untouched; this is the anchoring discipline extended from dollar figures to local facts. Validated on a T7/T14 re-run (both Hamilton scenarios) — grounded local resources flowed through correctly (see VC-2 status update below).
+
+---
+
+## Open issues
+
+### VC-1 — banned idiom slipped through ("make or break")
+- **What:** Used a fluff idiom from the simplify-ruthlessly banned list as section copy, despite the phrase being explicitly listed in v0.7's Voice principles.
+- **Severity:** Polish. No factual harm; tone only.
+- **Strikes:**
+  - **1** — v0.7 / T14 (Henson Trust): section header "**The one thing that makes or breaks it: full trustee discretion**".
+- **Fix if it reaches 3:** the phrase is already in the banned list, so the lever isn't "add a rule" — it's structural (the banned-idiom scan isn't firing on *headers*). Candidate fix: extend the pre-send idiom scan to explicitly cover section headers, or move "make or break" into a hard zero-tolerance block like the label-idioms one.
+
+### VC-2 — local-info hallucination in out-of-scope / handoff contexts
+- **What:** Surfaced specific contact details / org names not in Layer 1, in contexts where there's no Layer 1 to anchor to (out-of-province, or a local legal clinic). This is the old hallucination mode, now confined to declines/handoffs rather than in-scope answers.
+- **Severity:** Polish-to-moderate. The figures aren't *wrong* per se, but they're unverified specifics presented with confidence — exactly the pattern the anchoring discipline exists to prevent.
+- **Strikes:**
+  - **1** — v0.7 / T11 (non-Ontario decline): gave a specific BC ministry phone number (`1-866-866-0800`); BC isn't in Layer 1.
+  - **1** — v0.7 / T14 (Henson Trust): named "Community Legal Clinic of Hamilton"; Layer 1's legal handoffs are Law Society Referral Service / ARCH only.
+  - *(Note: two observations in the same run. Counting as the same issue at 2 strikes — same root cause, surfaced twice.)*
+- **Fix if it reaches 3:** add a discipline line to the decline/handoff section — in out-of-scope or handoff contexts, name the *type* of resource and the Layer 1 handoff targets only; never invent a specific phone number, address, or local org not in Layer 1. "Search '[term]'" is fine; a fabricated specific is not.
+- **Status update (v0.12 local tier, 2026-06-02):** the *root* of VC-2 — fabricating the legal-clinic NAME — is now closed. The local-tier grounding rule (alpha_system_prompt.md Hard rule 6) plus the grounded `loc_hamilton_legal_clinic` row mean the v0.7/T14 fabrication ("Community Legal Clinic of Hamilton") is gone: the v0.12 T14 re-run named the correct grounded entity ("Hamilton Community Legal Clinic", hamiltonjustice.ca/en/, 905-527-4572) verbatim from Layer 1. The DSOHNR (1-877-376-4674) and ARCH (1-866-482-2724) specifics in the v0.12 T7/T14 re-runs were also grounded byte-for-byte. **Residual, narrower strike below.**
+  - **1** — v0.12 / T7 + T14: cited the Law Society of Ontario Referral Service phone `1-800-268-8326`. The *org* is an explicitly prompt-sanctioned handoff target (named in the decline map and Hard rule 6), and the number is in fact correct — but it is **not in Layer 1**, so it's an ungrounded specific by the letter of the grounding rule. Lower severity than the original VC-2 (correct + sanctioned org, not an invented one), but the same class: a specific contact number sourced from model knowledge rather than the data.
+- **Better fix than tuning (data, not voice):** add the standing provincial legal-handoff orgs the prompt already tells the model to name — **Law Society of Ontario Referral Service** (1-800-268-8326) and **Pro Bono Ontario** — as `provincial_on` rows in `local_resources.csv`, so the number the model reaches for is grounded instead of recalled. This converts a grounding-rule miss into a grounded citation without touching the settled voice. Deferred to the next data pass (see notes/local_data_pilot_findings.md).
+
+### VC-3 — borderline rate-computed program cap (HATC "$3,000")
+- **What:** Computed a program's maximum credit by applying the rate to the cap (15% × $20,000 = "$3,000 federally") rather than quoting the formula verbatim ("15% of up to $20,000").
+- **Severity:** Low / borderline. $3,000 is the program's deterministic maximum, not a personalized tax-reduction figure on rough inputs — so it's arguably allowed, but it crosses from quote-the-formula into compute-the-result.
+- **Strikes:**
+  - **1** — v0.7 / T16 (landscape): "a 15% federal tax credit on up to $20,000… That's a credit of up to $3,000 federally."
+- **Fix if it reaches 3:** clarify the banned-arithmetic carve-out — quoting a statutory *maximum* is fine, but if you state it, present it as the program's stated max, not as your own rate×amount computation; default to quoting the formula.
+
+---
+
+## Resolved / retired
+*(none yet)*

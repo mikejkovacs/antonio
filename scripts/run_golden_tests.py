@@ -5,7 +5,7 @@ Run the 15 golden test scenarios against the V1 alpha system.
 For each scenario:
 1. Loads alpha_context_compact.txt as the system prompt
 2. Constructs a user message: family context + user query
-3. Calls Anthropic API (Claude Sonnet 4.6)
+3. Calls Anthropic API (Claude Opus 4.8)
 4. Captures the response
 5. Writes all results to golden_test_results.json for downstream grading
 
@@ -56,7 +56,7 @@ CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
 SCENARIOS_PATH = ROOT / "golden_test_scenarios.md"
 RESULTS_PATH = ROOT / "golden_test_results.json"
 
-MODEL = "claude-sonnet-4-6"
+MODEL = "claude-opus-4-8"
 MAX_TOKENS = 8192
 
 # ───────────────────────── SCENARIOS ─────────────────────────
@@ -168,6 +168,18 @@ SCENARIOS = [
         "family_context": "Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child also has co-occurring autism, so the family is already receiving Ontario Autism Program Core Clinical Services funding. The family recently heard about MFTD-specific funding from another parent in their support group.",
         "user_query": "What programs are specifically for medically complex kids like ours?",
     },
+    {
+        "id": 18,
+        "title": "Local depth — reserved accessible parking (cascade)",
+        "family_context": "Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.",
+        "user_query": "Can the city reserve an accessible parking spot right outside our house?",
+    },
+    {
+        "id": 19,
+        "title": "Local depth — Fare Assist auto-eligibility (bypass)",
+        "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
+        "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
+    },
 ]
 
 
@@ -178,7 +190,48 @@ def build_user_message(scenario: dict) -> str:
     )
 
 
+def parse_args(argv):
+    """Minimal flag parsing: --ids 3,16  and optional --out path.json"""
+    ids = None
+    out = None
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == "--ids" and i + 1 < len(argv):
+            ids = [int(x) for x in argv[i + 1].replace(" ", "").split(",") if x]
+            i += 2
+        elif a.startswith("--ids="):
+            ids = [int(x) for x in a.split("=", 1)[1].replace(" ", "").split(",") if x]
+            i += 1
+        elif a == "--out" and i + 1 < len(argv):
+            out = argv[i + 1]
+            i += 2
+        elif a.startswith("--out="):
+            out = a.split("=", 1)[1]
+            i += 1
+        else:
+            sys.stderr.write(f"WARNING: ignoring unrecognized arg: {a}\n")
+            i += 1
+    return ids, out
+
+
 def main():
+    ids, out = parse_args(sys.argv[1:])
+
+    scenarios = SCENARIOS
+    results_path = RESULTS_PATH
+    if ids is not None:
+        known = {sc["id"] for sc in SCENARIOS}
+        unknown = [i for i in ids if i not in known]
+        if unknown:
+            sys.stderr.write(f"ERROR: unknown scenario id(s): {unknown}. Known: 1-{max(known)}\n")
+            sys.exit(1)
+        scenarios = [sc for sc in SCENARIOS if sc["id"] in ids]
+        # Don't clobber the full-run results file when running a subset.
+        results_path = ROOT / "golden_test_results_subset.json"
+    if out is not None:
+        results_path = Path(out) if os.path.isabs(out) else (ROOT / out)
+
     if not CONTEXT_PATH.exists():
         sys.stderr.write(
             f"ERROR: {CONTEXT_PATH} not found.\n"
@@ -203,12 +256,18 @@ def main():
         f"Loaded alpha context: {len(system_prompt):,} chars "
         f"(~{len(system_prompt)//4:,} tokens estimated)\n"
     )
-    sys.stderr.write(f"Running {len(SCENARIOS)} golden tests against {MODEL}...\n\n")
+    if scenarios is not SCENARIOS:
+        sys.stderr.write(
+            f"Running SUBSET: {len(scenarios)} of {len(SCENARIOS)} tests "
+            f"(ids {[sc['id'] for sc in scenarios]}) against {MODEL}...\n\n"
+        )
+    else:
+        sys.stderr.write(f"Running {len(scenarios)} golden tests against {MODEL}...\n\n")
 
     client = Anthropic(api_key=api_key)
     results = []
 
-    for sc in SCENARIOS:
+    for sc in scenarios:
         user_message = build_user_message(sc)
         sys.stderr.write(f"[{sc['id']:>2}/{len(SCENARIOS)}] {sc['title']}\n")
         t0 = time.time()
@@ -252,10 +311,10 @@ def main():
                 "duration_seconds": round(duration, 2),
             })
 
-    RESULTS_PATH.write_text(
+    results_path.write_text(
         json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    sys.stderr.write(f"\nWrote {RESULTS_PATH}\n")
+    sys.stderr.write(f"\nWrote {results_path}\n")
 
     # Summary
     n_ok = sum(1 for r in results if r.get("response"))

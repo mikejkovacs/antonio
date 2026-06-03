@@ -13,6 +13,8 @@ metadata:
 
 **Onboarding sequence (decided 2026-06-02):** the runbook is **done (M1 v1 complete)** ([[landscape-onboarding-runbook-plan]]). Population (M2) happens in a **dedicated new session** with this order: **Peel FIRST** (proves the runbook on a two-tier region) → **review/improve the runbook** into v1.1 → then **Toronto + Halton**. Goal: all three onboarded by end of that session.
 
+**M2 progress (2026-06-03):** ✅ **Peel DONE** (3 crosswalk rows Mississauga/Brampton/Caledon; 5 Kind-1 programs; 10 providers; 1 bypass; 12 joins; no new requirements/evidence minted). ✅ **Runbook revised to v1.1** (two-tier modeling, split-is-a-default, per-city geography subdivision, alias-resolution §2.10, reuse-regional-bodies §2.11, access-method probe, compact-survival caveat, Peel worked example). ⏳ **Toronto + Halton remaining.** Key Peel wrinkle: specialized transit (TransHelp) + the fare subsidy (Affordable Transit) are REGIONAL in Peel, not city. Reuse for Halton: DSOCWR + ErinoakKids + CWSDS all serve Central West (Peel+Halton) — extend serves_municipalities, don't re-author. Details: notes/peel_onboarding_research.md.
+
 **How to apply:**
 - The onboarding runbook is built ([[landscape-onboarding-runbook-plan]]) — it gates and guides population. Run §4 of the runbook against each area's §6 parameter block.
 - Labor shape per the [[cmsm-city-program-split]]: **Toronto** = 1 single-tier combined sweep, heavier (~1.5–2× Hamilton); **Peel** = 1 regional sweep + light Mississauga city transit/rec; **Halton** = 1 regional sweep + light Oakville city transit/rec. Add Burlington/Brampton later only if interviewees land there.
