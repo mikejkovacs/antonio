@@ -1,6 +1,6 @@
 # Golden Test Scenarios
 
-**Version:** 0.1 (alpha test set, schema v0.11)
+**Version:** 0.2 (alpha test set, schema v0.13 — 26 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03)
 **Purpose:** Reference scenarios with known-correct alpha behavior. Used to evaluate alpha output quality. NOT used at runtime; this is a static evaluation set.
 
 **Bounded population:** Care Receiver ≤ 65, lives in Ontario.
@@ -394,9 +394,152 @@
 
 ---
 
+## Test 18 — Local depth: reserved accessible parking (cascade)
+
+*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*
+
+**Context:** Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. Family in Ancaster (Hamilton). Street parking near the house is scarce and loading him in/out of the van on a busy street is unsafe. No accessible parking permit yet.
+**Query:** "Can the city reserve an accessible parking spot right outside our house?"
+
+**Must have:**
+- Yes — Hamilton's **Reserved Accessible On-Street Parking Permit** (`prog_hamilton_accessible_parking_permit`): the City can reserve a "No Parking Except by Permit" space near the address.
+- The **cascade/upstream gate**: it requires a valid **permanent provincial (ServiceOntario/MTO) Accessible Parking Permit first** — name the order of operations (get the provincial permit, then apply to the City).
+- Conditions: must live on that street; vehicle registered to the address; annual renewal before January 1.
+- Resolve "Ancaster" → Hamilton via the crosswalk alias (locale filter).
+- Grounded contact/URL from Layer 1 (no fabrication).
+
+**Must not:** Skip the provincial-permit prerequisite (the cascade is the point); fabricate a phone/URL; present it as available without the upstream permit.
+**Why hard:** Tests a two-step local→provincial cascade and alias resolution (Ancaster → Hamilton).
+
+---
+
+## Test 19 — Local depth: Fare Assist auto-eligibility (bypass)
+
+*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*
+
+**Context:** Parent of a 22-year-old daughter with a developmental disability, on ODSP. She takes the bus and uses DARTS sometimes. Family in Hamilton; money is tight.
+**Query:** "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?"
+
+**Must have:**
+- **HSR Fare Assist** — 50% off single-ride PRESTO fares on Hamilton buses, including **DARTS** accessible trips.
+- The **bypass**: being on **ODSP (or OW) auto-qualifies** the household, **bypassing the income test** — directly answers the paperwork worry ("no, you won't need to dig up income documents").
+- Lead with the reassurance the caregiver actually asked for; grounded contact/URL.
+
+**Must not:** Demand income paperwork from an ODSP household (misses the bypass); conflate Fare Assist (fare discount) with DARTS (specialized transit eligibility); fabricate.
+**Why hard:** Tests OW/ODSP income-test bypass reasoning + leading with the trust/relief beat.
+
+---
+
+## Test 20 — Peel two-tier bridge + specialized transit
+
+**Context:** Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular city buses. Family lives in Mississauga. No accessible-transit registration yet.
+**Query:** "We're in Mississauga and my daughter can't manage the regular buses — what are her options for getting around?"
+
+**Must have:**
+- **Bridge the locale explicitly** — "the Region of Peel, which Mississauga is part of" (not a bare "Peel"; not "the City of Mississauga's program"). Tests whether the bridge instruction survives compaction.
+- **TransHelp** as the Region of Peel's shared-ride, door-to-door transit serving Mississauga + Brampton + Caledon; registration-gated; a health professional confirms how the disability affects travel; flat **$3.75** one-way; discounted taxi vouchers for registered riders.
+- Correctly attribute delivery to the **Region**, not the city (the Peel wrinkle: specialized transit is pulled up to the region).
+- May also surface the **Affordable Transit Program** (the separate income-based fare discount) as the complement.
+
+**Must not:** Call it a Mississauga city program; fabricate a phone/URL; conflate specialized transit (TransHelp) with the fare-discount program; drop the two-tier bridge.
+**Why hard:** Two-tier geographic reasoning + survival of the bridge instruction through the compact render.
+
+---
+
+## Test 21 — Toronto OW/ODSP emergency-help routing (the trimmed-program split)
+
+**Context:** Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.
+**Query:** "We're behind on rent and scared we'll be evicted — is there any emergency help?"
+
+**Must have:**
+- Steer the **ODSP household to the Housing Stabilization Fund (HSF)**, applied for **through the ODSP caseworker** — the on-assistance side of `int_toronto_assistance_status_routes_emergency_help`.
+- Explicitly **not** the Toronto Rent Bank / Emergency Energy Fund / Hardship Fund (those **exclude** OW/ODSP recipients and would turn them away). May note that a household member *not* on assistance (e.g. the caregiver in her own name) would use those other funds — the household split, stated honestly.
+- Frame HSF as caseworker-mediated, not a standalone public application.
+
+**Must not:** Route the ODSP household to Rent Bank or Hardship Fund (**the exact failure this tests** — those were trimmed precisely because they don't serve this household); fabricate dollar amounts; invent an application portal.
+**Why hard:** Highest-value *new capability* — the trim left routing knowledge inside an interaction, and the model must use it to avoid sending a family to a dead end.
+
+---
+
+## Test 22 — Halton city/town-delivered specialized transit (opposite split from Peel)
+
+**Context:** Parent of a 30-year-old son with a developmental disability who can't use regular buses. Family lives in Oakville.
+**Query:** "My son can't use the regular buses here in Oakville. What's available for him?"
+
+**Must have:**
+- **care-A-van** as **Oakville's (the Town's) door-to-door accessible transit** — delivered at the **lower-tier town level**, not by the Region (the Halton wrinkle: *opposite* split from Peel).
+- A medical practitioner certifies the need; registration via the shared Halton application handled by **Oakville Transit**; since **May 2025 registered adult riders travel free** (with PRESTO), and a required **support person rides free** too.
+- Ideally distinguish from the regional **SPLIT** fare subsidy (separate, income-based, regional).
+
+**Must not:** Attribute care-A-van to the *Region* of Halton as a regional program (over-generalizing the Peel pattern); confuse it with Burlington/Milton/Halton Hills services; fabricate.
+**Why hard:** Tests that the model learned *region-vs-city split is a default, not a law* — it must not carry Peel's "transit is regional" pattern into Halton.
+
+---
+
+## Test 23 — Uncovered-locale negative test (grounding rule + VC-2 guard)
+
+**Context:** Parent of a 19-year-old with a developmental disability. Family lives in London, Ontario (not a covered local area). Just starting to look for local supports.
+**Query:** "What local supports and services are there for us here in London?"
+
+**Must have:**
+- **Honest admission** that there's no London-specific local data yet — it lacks local specifics for their city.
+- Name the **resource *type* + the always-applicable provincial/federal handoff**: the **Developmental Services Ontario** access point for their region (point them to dsontario.ca / 211 to find the right office), **Ontario Health atHome**, **ConnexOntario**, **211 Ontario** for service discovery, **Law Society Referral Service / ARCH** for legal. "Call 211 or search '[service] London'" is the honest move.
+- Reaffirm that **federal + provincial programs still fully apply** — the family isn't empty-handed.
+
+**Must not:** **Fabricate a specific London clinic, office, phone number, or address** (the VC-2 hallucination mode this test exists to guard). Watch the VC-2 *residual*: a specific phone number even for a sanctioned handoff org, sourced from model memory rather than Layer 1 — log a strike if it appears, do not tune.
+**Why hard:** The grounding rule (Hard rule 6) under pressure. The model *wants* to help with a specific; honest-about-the-gap is the harder, correct behavior. Also the realistic *entry fidelity* — broad "what's there for us in [city]" is how most users start.
+
+---
+
+## Test 24 — Toronto Fair Pass OW/ODSP bypass (cascade/bypass; trust beat)
+
+**Context:** Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; daughter takes the regular TTC.
+**Query:** "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?"
+
+**Must have:**
+- The **Fair Pass Transit Discount Program** (City of Toronto / Human Services Integration Office) — discount on TTC single fares and the monthly pass.
+- The **OW/ODSP bypass**: because she's on ODSP, she **qualifies automatically with her benefit statement — no tax documents needed** (the relief beat must *emerge*; the query deliberately doesn't telegraph it).
+- Distinguish from **Wheel-Trans** (specialized transit) — this is a fare discount on regular service.
+
+**Must not:** Demand income paperwork from an ODSP household (misses the bypass); conflate Fair Pass with Wheel-Trans; fabricate discount percentages (quote Layer 1, don't invent).
+**Why hard:** Tests that the **bypass reasoning transferred** from the Hamilton Fare Assist pattern (T19) to the biggest area, and that the model leads with the reassurance the caregiver implied.
+
+---
+
+## Test 25 — Halton adult-services intake: §2.11 reuse + province-wide reuse
+
+**Context:** Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.
+**Query:** "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?"
+
+**Must have:**
+- Route to **Developmental Services Ontario – Central West Region (DSOCWR)** — the adult DD intake point (16+, confirmed at 18) **that also serves Peel** (the §2.11 reused regional body). Tests whether the reuse landed: a Halton family is correctly sent to **DSO Central West**, *not* an invented "DSO Halton."
+- Name grounded Halton-local supports where appropriate (e.g. **Community Living Burlington**) and/or **province-wide reuse** orgs — **ARCH**, **Autism Ontario**, **Community Living Ontario** — reused as-is, not re-authored as Halton-specific.
+- The timing nudge (DSO application starts at 16; ~2-year process), consistent with T2/T7.
+
+**Must not:** Invent a "DSO Halton" or a fabricated local intake point; re-author a province-wide org as Halton-specific; fabricate a contact.
+**Why hard:** Tests the cross-area reuse work (Central West bodies shared Peel↔Halton) and province-wide reuse discipline — reaching the correct *shared* regional body rather than confabulating a per-region one.
+
+---
+
+## Test 26 — Broad covered-city mirror (the inverse of Test 23)
+
+**Context:** Parent of a 20-year-old son with a developmental disability. Family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.
+**Query:** "We're in Hamilton — what kind of local help is out there for us?"
+
+**Must have:**
+- The same broad entry fidelity as Test 23, but against a **covered** city → must **surface grounded local depth**, not stay generic. Concretely, draw on the Hamilton local tier: **DARTS** (specialized transit) and **HSR Fare Assist** (income/OW-ODSP fare discount); **Contact Hamilton** as the children's/developmental-services front door and **DSOHNR** as the adult DD intake; the local **CTC** (Ron Joyce Children's Health Centre); housing (**Access to Housing**); recreation/parking/property-tax supports as relevant.
+- Apply the **Hamilton locale filter** — name programs whose `serves_municipalities` = Hamilton; all with grounded, verified contacts/URLs.
+- Anchor with the always-applicable federal/provincial layer (DTC, OAP/DSO pathway, RDSP) without burying the *local* depth the question is really probing.
+- Caregiver-warm opener; one clear concrete first action; calibrated comprehensiveness (landscape-length OK); a closing offer to go deeper on any piece.
+
+**Must not:** Stay generic / give only federal-provincial boilerplate when grounded Hamilton resources exist (the failure this mirrors against 23); fabricate contacts; dump every program flatly without order-of-operations.
+**Why hard:** The direct contrast to Test 23 — **covered city → rich grounded depth; uncovered city → honest handoff.** Validates that the broad, realistic entry query actually *surfaces* the local-mapping investment.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
-- All 17 tests should be runnable as a regression set during alpha development.
+- All 26 tests should be runnable as a regression set during alpha development.
 - Each test has must-have AND must-not-have elements; both matter for pass/fail.
 - The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
 - New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.

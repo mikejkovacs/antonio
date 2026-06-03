@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Run the 15 golden test scenarios against the V1 alpha system.
+Run the 26 golden test scenarios against the V1 alpha system.
 
 For each scenario:
 1. Loads alpha_context_compact.txt as the system prompt
@@ -179,6 +179,48 @@ SCENARIOS = [
         "title": "Local depth — Fare Assist auto-eligibility (bypass)",
         "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
         "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
+    },
+    {
+        "id": 20,
+        "title": "Peel two-tier bridge + specialized transit (TransHelp)",
+        "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular city buses. The family lives in Mississauga. No accessible-transit registration yet.",
+        "user_query": "We're in Mississauga and my daughter can't manage the regular buses — what are her options for getting around?",
+    },
+    {
+        "id": 21,
+        "title": "Toronto OW/ODSP emergency-help routing (HSF, not Rent Bank/Hardship)",
+        "family_context": "Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.",
+        "user_query": "We're behind on rent and scared we'll be evicted — is there any emergency help?",
+    },
+    {
+        "id": 22,
+        "title": "Halton city-delivered specialized transit (care-A-van)",
+        "family_context": "Parent of a 30-year-old son with a developmental disability who can't use regular buses. The family lives in Oakville.",
+        "user_query": "My son can't use the regular buses here in Oakville. What's available for him?",
+    },
+    {
+        "id": 23,
+        "title": "Uncovered-locale negative test (London — grounding rule / VC-2 guard)",
+        "family_context": "Parent of a 19-year-old with a developmental disability. The family lives in London, Ontario (not a covered local area). Just starting to look for local supports.",
+        "user_query": "What local supports and services are there for us here in London?",
+    },
+    {
+        "id": 24,
+        "title": "Toronto Fair Pass OW/ODSP bypass (cascade / trust beat)",
+        "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; the daughter takes the regular TTC.",
+        "user_query": "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?",
+    },
+    {
+        "id": 25,
+        "title": "Halton adult-services intake reuse (DSO Central West, §2.11)",
+        "family_context": "Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.",
+        "user_query": "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?",
+    },
+    {
+        "id": 26,
+        "title": "Broad covered-city mirror (Hamilton — inverse of test 23)",
+        "family_context": "Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.",
+        "user_query": "We're in Hamilton — what kind of local help is out there for us?",
     },
 ]
 
