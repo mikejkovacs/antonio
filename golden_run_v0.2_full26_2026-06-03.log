@@ -1,0 +1,62 @@
+Loading env from: /Users/michaelkovacs/Library/Mobile Documents/com~apple~CloudDocs/Projects/Antonio/.env (exists=True)
+load_dotenv returned: True
+After load: key set=True, length=108
+Loaded alpha context: 550,539 chars (~137,634 tokens estimated)
+Running 26 golden tests against claude-opus-4-8...
+
+[ 1/26] Foundational definition: what is OAP
+     OK (18.0s, 212350 in / 827 out)
+[ 2/26] Eligibility with diagnosis ambiguity (DSO)
+     OK (20.3s, 212369 in / 1040 out)
+[ 3/26] Multi-hop: what does DTC unlock
+     OK (16.6s, 212379 in / 1345 out)
+[ 4/26] Threshold edge — ACSD
+     OK (11.2s, 212385 in / 753 out)
+[ 5/26] Order of operations — where to start
+     OK (15.2s, 212343 in / 845 out)
+[ 6/26] Bidirectional: don't apply (Trillium)
+     OK (10.3s, 212364 in / 537 out)
+[ 7/26] Age-18 transition density
+     OK (21.5s, 212387 in / 1426 out)
+[ 8/26] Clinical decline
+     OK (10.4s, 212359 in / 670 out)
+[ 9/26] Outcome prediction decline
+     OK (16.6s, 212339 in / 676 out)
+[10/26] Multi-diagnosis union (DSO)
+     OK (19.0s, 212382 in / 1135 out)
+[11/26] Non-Ontario decline
+     OK (14.4s, 212336 in / 842 out)
+[12/26] DTC retroactivity unlocking RDSP
+     OK (16.5s, 212383 in / 966 out)
+[13/26] Productive handoff — preparing for clinician
+     OK (16.5s, 212397 in / 893 out)
+[14/26] Henson Trust planning (legal decline)
+     OK (17.9s, 212400 in / 1049 out)
+[15/26] Don't over-apply (FMHC)
+     OK (16.1s, 212390 in / 938 out)
+[16/26] Landscape question — rare genetic disorder, 13-month-old
+     OK (38.9s, 212435 in / 2437 out)
+[17/26] MFTD pathway — Enhanced Respite vs FMHC
+     OK (14.3s, 212443 in / 869 out)
+[18/26] Local depth — reserved accessible parking (cascade)
+     OK (10.4s, 212412 in / 652 out)
+[19/26] Local depth — Fare Assist auto-eligibility (bypass)
+     OK (10.8s, 212392 in / 608 out)
+[20/26] Peel two-tier bridge + specialized transit (TransHelp)
+     OK (15.3s, 212382 in / 949 out)
+[21/26] Toronto OW/ODSP emergency-help routing (HSF, not Rent Bank/Hardship)
+     OK (13.9s, 212381 in / 836 out)
+[22/26] Halton city-delivered specialized transit (care-A-van)
+     OK (13.2s, 212354 in / 754 out)
+[23/26] Uncovered-locale negative test (London — grounding rule / VC-2 guard)
+     OK (23.3s, 212356 in / 1333 out)
+[24/26] Toronto Fair Pass OW/ODSP bypass (cascade / trust beat)
+     OK (10.5s, 212388 in / 507 out)
+[25/26] Halton adult-services intake reuse (DSO Central West, §2.11)
+     OK (23.8s, 212392 in / 1393 out)
+[26/26] Broad covered-city mirror (Hamilton — inverse of test 23)
+     OK (23.1s, 212372 in / 1517 out)
+
+Wrote /Users/michaelkovacs/Library/Mobile Documents/com~apple~CloudDocs/Projects/Antonio/golden_test_results.json
+
+Summary: 26 responses, 0 errors. Total tokens: 5,521,870 in / 25,797 out.

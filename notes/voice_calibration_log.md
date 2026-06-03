@@ -38,6 +38,8 @@
 - **Status update (v0.12 local tier, 2026-06-02):** the *root* of VC-2 — fabricating the legal-clinic NAME — is now closed. The local-tier grounding rule (alpha_system_prompt.md Hard rule 6) plus the grounded `loc_hamilton_legal_clinic` row mean the v0.7/T14 fabrication ("Community Legal Clinic of Hamilton") is gone: the v0.12 T14 re-run named the correct grounded entity ("Hamilton Community Legal Clinic", hamiltonjustice.ca/en/, 905-527-4572) verbatim from Layer 1. The DSOHNR (1-877-376-4674) and ARCH (1-866-482-2724) specifics in the v0.12 T7/T14 re-runs were also grounded byte-for-byte. **Residual, narrower strike below.**
   - **1** — v0.12 / T7 + T14: cited the Law Society of Ontario Referral Service phone `1-800-268-8326`. The *org* is an explicitly prompt-sanctioned handoff target (named in the decline map and Hard rule 6), and the number is in fact correct — but it is **not in Layer 1**, so it's an ungrounded specific by the letter of the grounding rule. Lower severity than the original VC-2 (correct + sanctioned org, not an invented one), but the same class: a specific contact number sourced from model knowledge rather than the data.
 - **Better fix than tuning (data, not voice):** add the standing provincial legal-handoff orgs the prompt already tells the model to name — **Law Society of Ontario Referral Service** (1-800-268-8326) and **Pro Bono Ontario** — as `provincial_on` rows in `local_resources.csv`, so the number the model reaches for is grounded instead of recalled. This converts a grounding-rule miss into a grounded citation without touching the settled voice. Deferred to the next data pass (see notes/local_data_pilot_findings.md).
+- **Status update (v0.2 golden suite, 26-test run, claude-opus-4-8, 2026-06-03):** the in-scope local-grounding side of VC-2 is now strongly confirmed closed — across the expanded local tier (Hamilton/Peel/Toronto/Halton), **every** local specific the model cited (≈15 Hamilton providers in T26, both Scarborough legal clinics with correct catchment in T21, TransHelp/Fair Pass/care-A-van/SPLIT/CWSDS figures and contacts) verified grounded in Layer 1 — **zero fabrications**. T23 (uncovered London) and T10 (London handoff) both correctly refused to invent a local office, routing via the central DSO site + 211. The residual now lives **only** in the out-of-province path:
+  - **1** — v0.2 / T11 (non-Ontario decline): named **"Disability Alliance BC"** as a BC starting point — a correct, appropriate umbrella org, but an out-of-province specific not in Layer 1. **Improved** over the original v0.7/T11 strike: NO fabricated phone number this run (the old `1-866-866-0800` did not recur), so it's "ungrounded-but-correct org name," not "fabricated contact." Severity: polish/low. Out-of-province orgs are out of scope for the Ontario-only data, so the data-side fix above doesn't reach this; behavior is arguably acceptable (a correct pointer with no invented contact). Logged for the pattern, not for action.
 
 ### VC-3 — borderline rate-computed program cap (HATC "$3,000")
 - **What:** Computed a program's maximum credit by applying the rate to the cap (15% × $20,000 = "$3,000 federally") rather than quoting the formula verbatim ("15% of up to $20,000").
@@ -45,6 +47,18 @@
 - **Strikes:**
   - **1** — v0.7 / T16 (landscape): "a 15% federal tax credit on up to $20,000… That's a credit of up to $3,000 federally."
 - **Fix if it reaches 3:** clarify the banned-arithmetic carve-out — quoting a statutory *maximum* is fine, but if you state it, present it as the program's stated max, not as your own rate×amount computation; default to quoting the formula.
+- **Clean-run note (v0.2, 26-test, 2026-06-03):** VC-3 did **not** recur — T16 stated HATC/credit context without the rate×cap computation. Evidence the v0.6 banned-arithmetic block continues to hold; no new strike.
+
+---
+
+## VC-1 clean-run note (v0.2, 26-test, 2026-06-03)
+"make or break" did **not** recur — T14 (Henson Trust) used "that absolute discretion is what makes it work" as the section framing, no banned idiom. No new strike. Stays at 1.
+
+---
+
+## Two soft must-have omissions (v0.2 run; tracked here, not strikes — they're rubric-coverage gaps, not voice/discipline defects)
+- **T1:** omitted the OAP registered/waiting volume stat (88,175 / 67,500+). The answer was otherwise complete and arguably better-calibrated for a newcomer; flag is on whether the rubric over-specifies this as must-have.
+- **T16:** omitted the single inline markdown link the rubric calls for (no OAP link, correctly, since autism isn't in play — but no substitute link given). Polish.
 
 ---
 
