@@ -852,7 +852,7 @@ SCHEMA OVERVIEW — LAYER 1 (COMPACT)
 
 Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
 
-programs (72 rows): one row per government program or legal mechanism.
+programs (69 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -956,7 +956,7 @@ sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.c
 PROGRAMS
 ==============================================================================
 
-# programs (72 rows)
+# programs (69 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -2663,56 +2663,6 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
 
---- prog_toronto_rent_bank (Toronto Rent Bank)
-  program_id: prog_toronto_rent_bank
-  name: Toronto Rent Bank
-  short_name: Toronto Rent Bank
-  plain_language_summary: If you rent in Toronto, are NOT on Ontario Works or ODSP, and have fallen behind on rent (or need a deposit to move), the Toronto Rent Bank can give you a grant — money you don't pay back. It's often the right door for a working caregiver on a low income. (If you ARE on OW/ODSP, you'd use the Housing Stabilization Fund through your caseworker instead.)
-  jurisdiction: local_on
-  serves_municipalities: Toronto
-  administering_body: City of Toronto (delivered by Neighbourhood Information Post)
-  program_type: reimbursement_funding
-  acquisition_model: discretionary_allocation
-  age_min: 0
-  is_gateway: false
-  is_means_tested: true
-  means_tested_on: household_income
-  eligible_diagnosis_categories: any
-  diagnosis_gate_notes: EXCLUDES Ontario Works and ODSP recipients (they use the Housing Stabilization Fund instead — see int_toronto_assistance_status_routes_emergency_help). Toronto market-rent renter under the RTA; paying <=85% of income on rent; income cap (~$46,500 single / ~$66,500 family of four); asset cap.
-  typical_annual_value_notes: Grants (no longer loans): rental arrears up to ~$5,000; move-in deposits ~$2,000-$3,500.
-  application_lifecycle: periodic
-  overview_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/toronto-rent-bank/
-  eligibility_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/toronto-rent-bank/
-  apply_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/toronto-rent-bank/
-  contact_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/toronto-rent-bank/
-  last_verified_date: 2026-06-03
-  confidence: medium
-
---- prog_toronto_emergency_energy_fund (Emergency Energy Fund)
-  program_id: prog_toronto_emergency_energy_fund
-  name: Emergency Energy Fund
-  short_name: Emergency Energy Fund (EEF)
-  plain_language_summary: If you're a low-income Toronto resident NOT on Ontario Works or ODSP and your hydro, gas, or oil is about to be cut off (or already is), the Emergency Energy Fund can help with arrears or reconnection. (On OW/ODSP, your caseworker handles energy emergencies instead.)
-  jurisdiction: local_on
-  serves_municipalities: Toronto
-  administering_body: City of Toronto (delivered by Neighbourhood Information Post)
-  program_type: reimbursement_funding
-  acquisition_model: discretionary_allocation
-  age_min: 0
-  is_gateway: false
-  is_means_tested: true
-  means_tested_on: household_income
-  eligible_diagnosis_categories: any
-  diagnosis_gate_notes: EXCLUDES OW/ODSP recipients (caseworker/HSF route instead). Low-income Toronto resident facing utility disconnection, reconnection, or arrears.
-  typical_annual_value_notes: Discretionary help with hydro/gas/oil arrears, reconnection, or preventing disconnection.
-  application_lifecycle: periodic
-  overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/emergency-energy-fund-eef/
-  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/emergency-energy-fund-eef/
-  apply_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/emergency-energy-fund-eef/
-  contact_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/emergency-energy-fund-eef/
-  last_verified_date: 2026-06-03
-  confidence: medium
-
 --- prog_toronto_property_tax_relief (Property Tax, Water and Solid Waste Relief Program)
   program_id: prog_toronto_property_tax_relief
   name: Property Tax, Water and Solid Waste Relief Program
@@ -2738,31 +2688,6 @@ PROGRAMS
   contact_url: https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rebates-and-relief-programs/property-tax-and-utility-relief-program/
   last_verified_date: 2026-06-03
   confidence: high
-
---- prog_toronto_hardship_fund (Hardship Fund)
-  program_id: prog_toronto_hardship_fund
-  name: Hardship Fund
-  short_name: Hardship Fund
-  plain_language_summary: If you're a low-income Toronto adult NOT on Ontario Works or ODSP, the Hardship Fund can help pay for health-related things you can't afford — emergency dental, dentures, eyeglasses, medication, or medical devices like a walker or hearing aids. Apply before you pay. (If you're on OW/ODSP, your caseworker covers these items instead.) It's open regardless of immigration status.
-  jurisdiction: local_on
-  serves_municipalities: Toronto
-  administering_body: City of Toronto (Toronto Employment & Social Services)
-  program_type: reimbursement_funding
-  acquisition_model: discretionary_allocation
-  age_min: 18
-  is_gateway: false
-  is_means_tested: true
-  means_tested_on: household_income
-  eligible_diagnosis_categories: any
-  diagnosis_gate_notes: EXCLUDES OW/ODSP/Emergency Assistance recipients (they get the equivalent items as caseworker-delivered discretionary benefits — see int_toronto_assistance_status_routes_emergency_help). Low-income Toronto adults (esp. 18-64); available regardless of immigration status.
-  typical_annual_value_notes: Discretionary help with health-related costs: emergency dental, dentures, eyeglasses, medication, medical devices (walker, hearing aids, hospital bed), funeral expenses. Apply BEFORE paying.
-  application_lifecycle: periodic
-  overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/hardship-fund/
-  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/hardship-fund/
-  apply_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/hardship-fund/
-  contact_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/hardship-fund/
-  last_verified_date: 2026-06-03
-  confidence: medium
 
 --- prog_toronto_public_health_dental (Toronto Public Health Dental Care)
   program_id: prog_toronto_public_health_dental
@@ -4356,7 +4281,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
 ==============================================================================
 
-# joins (354 rows)
+# joins (351 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -6882,36 +6807,12 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
   is_mandatory: true
   is_primary: true
 
---- prog_toronto_rent_bank
-  program_id: prog_toronto_rent_bank
-  requirement_id: req_financial_eligibility
-  evidence_type_id: et_cra_notice_of_assessment
-  is_mandatory: true
-  is_primary: true
-  recency_required_months: 12
-
---- prog_toronto_emergency_energy_fund
-  program_id: prog_toronto_emergency_energy_fund
-  requirement_id: req_financial_eligibility
-  evidence_type_id: et_cra_notice_of_assessment
-  is_mandatory: true
-  is_primary: true
-  recency_required_months: 12
-
 --- prog_toronto_property_tax_relief
   program_id: prog_toronto_property_tax_relief
   requirement_id: req_proof_of_home_ownership_occupancy
   evidence_type_id: et_property_assessment_notice
   is_mandatory: true
   is_primary: true
-
---- prog_toronto_hardship_fund
-  program_id: prog_toronto_hardship_fund
-  requirement_id: req_financial_eligibility
-  evidence_type_id: et_cra_notice_of_assessment
-  is_mandatory: true
-  is_primary: true
-  recency_required_months: 12
 
 --- prog_toronto_public_health_dental
   program_id: prog_toronto_public_health_dental
@@ -7790,15 +7691,15 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_toronto_assistance_status_routes_emergency_help (OW/ODSP status routes a household between Toronto's two emergency-help systems)
   interaction_id: int_toronto_assistance_status_routes_emergency_help
   name: OW/ODSP status routes a household between Toronto's two emergency-help systems
-  description: Toronto runs parallel emergency-help systems split by social-assistance status. People ON Ontario Works/ODSP get help through their caseworker — the Housing Stabilization Fund (rent/energy/setup) and discretionary benefits (health items). People NOT on assistance use the public-facing funds — Toronto Rent Bank (rent), Emergency Energy Fund (utilities), and Hardship Fund (health items). The two sides are mutually exclusive: the public funds explicitly exclude OW/ODSP recipients. Route a household member who is on ODSP to the caseworker/HSF side, and a caregiver not on assistance to the Rent Bank/Hardship side.
-  programs_involved: prog_ow|prog_odsp|prog_toronto_housing_stabilization_fund|prog_toronto_rent_bank|prog_toronto_hardship_fund|prog_toronto_emergency_energy_fund
+  description: Toronto runs parallel emergency-help systems split by social-assistance status. People ON Ontario Works/ODSP get help through their caseworker — the Housing Stabilization Fund (rent/energy/setup) and discretionary benefits (health items: dental, eyeglasses, medical devices). People NOT on assistance use separate public funds (the Toronto Rent Bank for rent, Emergency Energy Fund for utilities, Hardship Fund for health items) — these are generic low-income programs that EXCLUDE OW/ODSP recipients, so we don't model them as standalone rows. The key routing fact: a household member on ODSP must be steered to the caseworker / Housing Stabilization Fund, NOT to the Rent Bank/Hardship Fund (which would turn them away).
+  programs_involved: prog_ow|prog_odsp|prog_toronto_housing_stabilization_fund
   kind: calculation_rule
   trigger: Determining which emergency-help program a person can use
   consequence: On OW/ODSP -> Housing Stabilization Fund + caseworker discretionary benefits; NOT on assistance -> Rent Bank / Emergency Energy Fund / Hardship Fund
   source_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/housing-stabilization-fund/
   last_verified_date: 2026-06-03
   confidence: high
-  notes: Routing / mutual-exclusivity rule (modeled as calculation_rule — no dedicated routing kind exists yet). The most important structural fact for routing a Toronto household correctly: ask whether the person is on OW/ODSP before naming an emergency fund. Verified 2026-06-03.
+  notes: Routing / mutual-exclusivity rule (modeled as calculation_rule). The not-on-assistance funds (Rent Bank, Emergency Energy Fund, Hardship Fund) were trimmed as standalone program rows 2026-06-03 (generic low-income, no disability hook — disability-relevance scope rule); their only retained value is this routing knowledge. Ask whether the person is on OW/ODSP before naming an emergency fund.
 
 
 ==============================================================================

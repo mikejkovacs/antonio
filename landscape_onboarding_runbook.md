@@ -1,9 +1,10 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.1 (2026-06-03 — revised after onboarding Peel)
+**Version:** 1.2 (2026-06-03 — added the disability-relevance scope rule after the Toronto pass)
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.2 (2026-06-03)** — added principle **§2.12 (disability-relevance scope — not a poverty directory)** and a disability-relevance scope gate as the first step of Phase C, after the Toronto pass trimmed three generic low-income emergency funds (Rent Bank, Energy Fund, Hardship Fund) that had no disability hook. (memory `disability-relevance-inclusion-rule`.)
 - **v1.1 (2026-06-03)** — validation-by-use revision after onboarding **Peel** (the first
   two-tier region). Changes, all from lessons that slowed or could have misled the Peel run:
   (1) Phase A now specifies **two-tier modeling** — one crosswalk row *per lower-tier
@@ -57,6 +58,7 @@ These hold regardless of jurisdiction or trigger.
 9. **Population bounds are fixed.** Care Receiver lives in Ontario, age ≤ 65, severe lifelong developmental disability. An entity that doesn't serve this population doesn't ship. (memory `v1-population-bounds`, `v1-ontario-only-scope`.)
 10. **Alias resolution lives in the crosswalk, not in program rows.** Former-municipality / neighbourhood aliases are recorded **once**, in the crosswalk row's `former_municipalities`. A program's locale filter (`serves_municipalities`) carries only the **canonical municipality name(s)**. Resolution is **alias → city → region**: recognise the alias via the crosswalk, then match the canonical city against `serves_municipalities`. Do **not** stuff aliases into every program row — it doesn't scale past a single-city area and blurs which municipality owns a program. (Confirmed against Hamilton, which already follows this; formalised after Peel, where 3 cities made the anti-pattern obvious.)
 11. **Regional bodies span multiple local units — reuse, don't re-author.** A single DSO region, Children's Treatment Centre, or Passport agency often serves several of our local units (e.g. DSO Central West, ErinoakKids, and the CWSDS Passport agency all serve **both Peel and Halton**). When the next unit in the same region is onboarded, **extend the existing row's `serves_municipalities`** rather than creating a duplicate provider. Flag such spanning rows in their `notes` at authoring time so the reuse is obvious to the next run.
+12. **Disability-relevance scope — not a poverty directory.** Only include a program/provider that is **disability-specific or clearly disability-relevant** to a person with a severe lifelong developmental disability or their caregiver. *Income-based ≠ out of scope* — a program with no disability gate stays if it has a real disability hook (transit for a non-driver, the affordability lever for adapted recreation, accessible-unit housing, supported independent living, OW/ODSP-gating, or a documented high-need area like DD dental access). But a **generic low-income program with no disability hook does not ship as a row** (e.g. a rent bank/hardship fund any low-income renter uses that excludes ODSP). If it matters only for *routing* the household correctly, keep that as **interaction knowledge**, not a program row. (memory `disability-relevance-inclusion-rule`; added after the Toronto pass trimmed three generic emergency funds.)
 
 ---
 
@@ -106,8 +108,9 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
    - **Kind 2 — provincial program administered locally:** a provincial framework the municipality runs as Service Manager (child-care subsidy, social housing, OW/ODSP discretionary benefits). **Never fork a per-municipality program record.** The program stays a single provincial-tier record; the *local delivery fact* (who administers it here, local waitlist, where to apply) attaches as a **provider record** that points at the provincial program.
    - **Kind 3 — pure *provider*:** an organization that *delivers* services (the "who," not the "what"). Becomes a **provider record**.
    - **Borderline test:** *"where do I apply for a benefit/entitlement?"* → program (Kind 1/2). *"who delivers the service near me?"* → provider (Kind 3). Admission/eligibility criteria do **not** classify — providers routinely have admission rules; that's a property, not the discriminator.
-2. **Apply the six-test quality bar** (all six; see §5 Definition of Done). Anything that can't clear it ships at `low` confidence — which means **it does not ship**.
-3. **Grade confidence** (`high` / `medium` / `low`) per §5.
+2. **Apply the disability-relevance scope gate (do this first, before the quality bar).** Is the candidate disability-specific or clearly disability-relevant (principle §2.12)? A generic low-income program with no disability hook does not ship as a row — if it only matters for routing, capture it as interaction knowledge. This gate is about *relevance*; the six-test bar below is about *trustworthiness* — both must pass.
+3. **Apply the six-test quality bar** (all six; see §5 Definition of Done). Anything that can't clear it ships at `low` confidence — which means **it does not ship**.
+4. **Grade confidence** (`high` / `medium` / `low`) per §5.
 **Exit:** every surviving candidate has a kind, a confidence grade ≥ `medium`, and a verified live org-owned URL.
 
 ### Phase D — Depth modeling (the relational layer — to the extent real)

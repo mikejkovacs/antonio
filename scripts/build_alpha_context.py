@@ -184,7 +184,7 @@ def schema_compact_summary() -> str:
     """A 1-page schema overview for compact mode."""
     return """Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
 
-programs (72 rows): one row per government program or legal mechanism.
+programs (69 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to

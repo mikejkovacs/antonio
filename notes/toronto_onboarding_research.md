@@ -2,7 +2,12 @@
 
 **Date:** 2026-06-03
 **Status:** ✅ POPULATED 2026-06-03 (signed off; Phases A–H complete). Shipped: 1 crosswalk row,
-13 programs, 20 providers, 4 interactions, 27 joins — 0 new requirements/evidence minted.
+**10 programs**, 20 providers, 4 interactions, 22 joins — 0 new requirements/evidence minted.
+**TRIM 2026-06-03:** Rent Bank, Emergency Energy Fund, and Hardship Fund were removed as
+standalone program rows (generic low-income, no disability hook — see the disability-relevance
+scope rule). Their routing value is retained inside int_toronto_assistance_status_routes_emergency_help
+(steer an ODSP household to the Housing Stabilization Fund, not these). TPH Free Dental kept
+(DD dental-access relevance).
 Discovery used a 5-agent multi-silo fan-out + independent completeness cross-check. Freshness
 flags are in the VERIFIED CANDIDATE INVENTORY section below.
 **Structure:** SINGLE-TIER (the City of Toronto is its own service manager and delivers
