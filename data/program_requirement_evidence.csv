@@ -446,3 +446,22 @@ prog_toronto_public_health_dental,req_proof_of_municipal_residency,et_proof_of_r
 prog_toronto_public_health_dental,req_financial_eligibility,et_cra_notice_of_assessment,false,false,12,,,,,,initial_application,high,Cannot afford a dentist (case-by-case income screen)
 prog_toronto_cohb,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Income-based; must be on/eligible for the social-housing waiting list
 prog_toronto_cohb,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Toronto resident (referral-based intake)
+prog_halton_split,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Primary: low-income Halton resident
+prog_halton_split,req_financial_eligibility,et_odsp_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — ODSP auto-qualifies
+prog_halton_split,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Bypass — Ontario Works auto-qualifies
+prog_halton_split,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,initial_application,high,Halton resident
+prog_halton_hatch_housing,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,initial_application,high,"Halton resident, 16+"
+prog_halton_hatch_housing,req_financial_eligibility,et_cra_notice_of_assessment,true,false,12,,,,,,initial_application,high,RGI / income-and-assets within limits
+prog_halton_hatch_housing,req_accessibility_modification_need,et_health_professional_disability_letter,false,false,,,,,,,initial_application,high,Optional: medical request for a wheelchair-accessible/modified unit
+prog_oakville_care_a_van,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Functional transit eligibility — medical practitioner certifies
+prog_burlington_specialized_transit,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Functional transit eligibility — doctor certifies
+prog_milton_access_plus,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Functional transit eligibility — medical practitioner certifies
+prog_halton_hills_activan,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,initial_application,high,Disability stream — medical practitioner certifies (seniors 65+ qualify by age instead)
+prog_oakville_recreation_connection,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Net family income below LICO
+prog_oakville_recreation_connection,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Oakville resident
+prog_burlington_rec_fee_assistance,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Income below LICO+25% (ODSP/OW docs accepted)
+prog_burlington_rec_fee_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Burlington resident
+prog_milton_financial_assistance,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Household income below LICO (before tax)
+prog_milton_financial_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Milton resident
+prog_halton_hills_rec_assistance,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Proof of household income
+prog_halton_hills_rec_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Halton Hills resident
