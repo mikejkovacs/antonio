@@ -1,0 +1,41 @@
+---
+name: mvp-definition
+description: "Shape of the Antonio MVP, as decided 2026-06-02: a concierge-driven, text-chat demo over federal+provincial+4 local units, no generated artifact, scoped context assembly (not full-stuff, not yet RAG). Working backwards from putting it in front of real caregivers."
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: d967130a-3f98-4133-b714-01603322c637
+---
+
+Working backwards from "something we can put in front of a real caregiver." Validated demand via conversations (a parent of a newly-diagnosed young son helped by an overview doc; a friend who was overwhelmed early and "spent on stuff without knowing what he was doing") — but there is no artifact to show yet.
+
+**MVP shape, decided 2026-06-02:**
+- **Concierge-guided demo is the primary first contact** — the user drives, the caregiver reacts; in that setting feedback is captured in the room and nothing needs to be stored. **PLUS a shareable follow-up surface (added 2026-06-02):** a link the user can send so a caregiver can use it async / again, or forward it onward. This **supersedes the earlier "no public hosting, no auth" framing** — the shareable mode needs light public hosting + token access + server-side capture (see the access/capture decision below). Full live-generation safety rails are still deferred, but because shared use is *unsupervised* (no concierge in the room), the shared surface carries a **light disclaimer/guardrail**.
+- **Text chat is enough.** Speech-to-text *input* is a nice add-on (off-the-shelf) but not required; voiced back-and-forth is deferred.
+- **No generated artifact.** Pure Q&A; the user copy-pastes the answer into a doc/PDF himself. (Note: the validated pain is *upfront orientation*, so a personalized program-overview artifact is a strong later candidate.)
+- **Coverage:** federal + provincial (universal to all Ontario users) + the 4 local units ([[mvp-local-launch-set]]). Out-of-scope users (65+, non-Ontario, non-DD, uncovered locale) get graceful decline/redirect.
+- **Plumbing = scoped context assembly, NOT full-stuff and NOT (yet) vector RAG.** Each query is single-location + a few diagnoses, and Layer 1 is *structured*, so the right slice is a deterministic filter (jurisdiction IN fed/prov OR serves_municipalities matches user's units, + their diagnoses + interaction rules that fire). Persistence is needed (multi-city won't fit one prompt), but for MVP it can be a filter over the CSVs / a light SQLite mirror — real RAG waits until breadth or free-text volume forces it.
+- **Voice = the settled v0.7 prompt as the stable spine**; assembly only changes which *facts* are injected, not the behavior. Open risk: v0.7 was tuned on 17 *scripted* golden scenarios — needs a check that it holds on *unscripted* live caregiver input + the uncovered-locale negative path (gated: user said don't run validation tests without his go-ahead).
+
+**MVP milestone chain (status as of 2026-06-02):**
+1. Onboarding runbook ([[landscape-onboarding-runbook-plan]]) — **DONE (M1 v1 complete)**: `landscape_onboarding_runbook.md` at root.
+2. **NEXT (M2, dedicated session):** Populate **Peel first** (proves the runbook) → review/improve runbook → then Toronto + Halton, all to Hamilton depth.
+3. Scoped context assembly + persistence (location→units via crosswalk; replaces build_alpha_context.py stuff-everything).
+4. Concierge chat surface (minimal; form TBD — terminal/notebook/local web) + optional STT.
+5. Live-input voice/safety validation (realistic free-form + out-of-scope/uncovered-locale).
+6. First concierge demo with a real caregiver + structured feedback capture (becomes future fine-tune data per notes/mvp_build_plan.md).
+
+**Decisions settled (2026-06-02):**
+- **Persistence = CSVs, in-memory filter. No SQLite/Postgres.** Dataset is small (hundreds–low-thousands of rows); scoped assembly = load CSVs into memory + filter in Python. CSVs stay the single source of truth. A *generated* DB (compiled from CSVs, never hand-edited) is a scale-only, later move. User rejected a hand-maintained mirror as drift-prone ([[feedback-clean-eval-loop]]).
+- **Interface = minimal viable web page** that looks/feels as much like a real product as possible (not a notebook/REPL).
+- **Access / identity / capture (settled 2026-06-02) — three required properties: concurrency + user-facing ephemerality + server-side capture.**
+  - **Access = ONE shared passphrase** (a single gate everyone enters; **chosen 2026-06-02 over per-user tokens** for more anonymity). **No accounts, no passwords-per-user, no credential store** — the only stored fact is the one valid passphrase. Rationale: keep it maximally anonymous / less identifying; at MVP scale (**first 3–5 people**) the user can remember who he sent it to, so per-caregiver attribution isn't needed in the system yet. Tradeoff accepted: server-side capture is **anonymous-by-session** (see below) and revocation is **all-or-nothing** (changing the passphrase resets access for everyone). If/when n grows past what the user can track by memory, revisit per-user bearer tokens (the considered alternative — `/?t=…`, per-token revocation + attribution; rejected now for anonymity).
+  - **Concurrency:** each visitor gets an independent in-memory ephemeral session; N concurrent users, fully isolated. Concurrency is a server/session property, independent of the access scheme.
+  - **User-facing ephemerality:** no login history; close/logout = the user's view is gone. Nothing for the *user* to return to.
+  - **Server-side capture:** transcripts logged server-side **keyed to session, anonymous** (not to a person — everyone shares the one passphrase). You get the conversation content + aggregate signal (Discovery/Activation/Trust patterns per [[mvp-validation-criteria]]; future fine-tune data per notes/mvp_build_plan.md); **who-said-what is reconstructed manually by the user from memory at this small n**, not stored in the system. NOTE the key insight that made this possible: ephemerality (user-facing) and capture (server-side) are *separate switches* — the user experiences "nothing persists" while we retain the (anonymous) transcript.
+  - **Two obligations that ride with capture (non-optional):** (1) a one-line in-product **disclosure** ("this conversation is recorded to improve the service") because we're retaining sensitive family/disability Q&A; (2) a **light disclaimer/guardrail** on the shared link since it's used unsupervised. Live concierge demo (concierge in the room) still needs neither — capture happens in the room, store nothing.
+- **Citations + last-verified dates: shown, lightly.** Makes the reliability promise tangible ([[reliability-over-polish]]).
+- **Success criteria: codified** — see [[mvp-validation-criteria]] (Discovery / Activation / Trust).
+- **Model: Opus 4.8 both sides** (recommended, pending final ratify). Pricing verified 2026-06-02: Opus 4.8 = $5/$25 per M tok (standard; identical to 4.7, tokenizer unchanged — no effective-cost penalty) vs Sonnet 4.6 $3/$15 → **~1.67×** ("almost double," per the user; not the old 5×). Fast Mode Opus = $10/$50 (2× again → ~3.3× Sonnet) — avoid unless responsiveness demands it. Logic for paying the premium *this phase*: (a) absolute spend is trivial at concierge+golden volume — 1.67× of a tiny base; (b) the validation hypothesis ([[mvp-validation-criteria]]) is "can we reason over the landscape well enough" — validating on the weaker model confounds data-quality with model-quality, so use the best reasoning to get a true read, optimize cost AFTER the concept is proven; (c) same model internally+externally keeps the loop clean ([[feedback-clean-eval-loop]]); (d) lock-in-prone voice/fine-tune work should target the ship model now; data is model-agnostic and transfers free. Cost levers to pull before ever downgrading the model: scoped assembly (~112K→~30K tok), prompt caching (90% off cached input), batch (50% off). **Ratified Opus 4.8 both sides (2026-06-02)** — see [[opus-48-default-model]]; operative config switched in run_golden_tests.py. (Sonnet-both-sides was the considered leaner alternative = weaker read on the hypothesis.)
+
+Related: [[mvp-local-launch-set]], [[reliability-over-polish]], [[caregiver-warm-nurse-tone]], [[opus-48-default-model]], [[v1-alpha-approach]].

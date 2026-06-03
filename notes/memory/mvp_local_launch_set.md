@@ -1,0 +1,22 @@
+---
+name: mvp-local-launch-set
+description: "Committed MVP local-tier footprint = 4 service-delivery units: Hamilton (done) + Toronto + Peel + Halton. The runbook is a gating prerequisite — build it before populating the three new units."
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: d967130a-3f98-4133-b714-01603322c637
+---
+
+**Committed (2026-06-02):** the MVP local tier covers **4 service-delivery units** — **Hamilton** (already populated), **Toronto**, **Peel Region**, **Halton Region**.
+
+**Why:** covers essentially every caregiver the user can realistically reach for concierge demos — his interviewees cluster in Toronto / Mississauga / Oakville and the GTHA corridor (rough box: London W, Collingwood N, Kingston E, lake S). Verified these 4 CMSMs cover all the named cities (North York/Scarborough/Etobicoke = Toronto aliases; Mississauga/Brampton/Caledon = Peel; Oakville/Burlington/Milton = Halton). Federal + provincial (40 programs) already apply to everyone in Ontario, so the local tier is the only geographic increment.
+
+**Onboarding sequence (decided 2026-06-02):** the runbook is **done (M1 v1 complete)** ([[landscape-onboarding-runbook-plan]]). Population (M2) happens in a **dedicated new session** with this order: **Peel FIRST** (proves the runbook on a two-tier region) → **review/improve the runbook** into v1.1 → then **Toronto + Halton**. Goal: all three onboarded by end of that session.
+
+**How to apply:**
+- The onboarding runbook is built ([[landscape-onboarding-runbook-plan]]) — it gates and guides population. Run §4 of the runbook against each area's §6 parameter block.
+- Labor shape per the [[cmsm-city-program-split]]: **Toronto** = 1 single-tier combined sweep, heavier (~1.5–2× Hamilton); **Peel** = 1 regional sweep + light Mississauga city transit/rec; **Halton** = 1 regional sweep + light Oakville city transit/rec. Add Burlington/Brampton later only if interviewees land there.
+- Everywhere outside these 4 units: the uncovered-locale graceful-degradation path (name program type + provincial handoff, say we lack city specifics) — Hard rule 6; negative path still needs a dedicated test.
+- Two-tier user-facing framing requirement: never answer a Mississauga user with a bare "Peel" — bridge it ("Peel Region, which Mississauga is part of"). Crosswalk must carry the human-readable bridge, not just the machine mapping.
+
+Related: [[mvp-definition]], [[v1-population-bounds]], [[v1-ontario-only-scope]].
