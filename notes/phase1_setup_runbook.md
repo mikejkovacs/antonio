@@ -49,6 +49,27 @@ ls -la .env                        # confirm the secret file exists locally
 
 ---
 
+## Part 0 — Clean the working tree before copying
+
+The Pre-flight found uncommitted memory-mirror changes (this session's memory updates, synced into
+`notes/memory/` by the Stop hook) and two disposable stray logs. We commit the memory so the move
+copies a clean, current state (and GitHub later carries it), and drop the logs.
+
+### 0.1 Remove the two stray logs [Claude]
+```bash
+rm -f baseline_run.log build_stderr.log
+```
+
+### 0.2 Commit the synced memory mirror [Claude]
+```bash
+git add notes/memory && git commit -m "Sync project memory mirror before environment move"
+```
+**✅ Verify:** `git status --porcelain` prints **nothing** (clean tree).
+
+⛔ **CHECKPOINT 0.5** — confirm the tree is clean before we copy.
+
+---
+
 ## Part 1 — Copy the repo out of iCloud (non-destructive)
 
 ### 1.1 Create the destination parent folder [Claude]
@@ -120,7 +141,15 @@ diff -rq "/Users/michaelkovacs/.claude/projects/-Users-michaelkovacs-Library-Mob
 ```
 **✅ Verify:** prints `MEMORY IDENTICAL` (no differing files).
 
-### 2.5 Empirical confirmation that Claude Code reads it [You]
+### 2.5 Repoint the memory-sync Stop hook in the MOVED repo [Claude]
+The hook in `~/Developer/Antonio/.claude/settings.local.json` still has the OLD paths. Update the
+`Stop` hook command's two paths so it syncs the new canonical memory into the new repo's mirror:
+- source: `…/projects/-Users-michaelkovacs-Library-Mobile-Documents-com-apple-CloudDocs-Projects-Antonio/memory/` → `…/projects/-Users-michaelkovacs-Developer-Antonio/memory/`
+- dest: `$HOME/Library/Mobile Documents/com~apple~CloudDocs/Projects/Antonio/notes/memory/` → `$HOME/Developer/Antonio/notes/memory/`
+
+**✅ Verify:** `grep -n "Developer-Antonio" "/Users/michaelkovacs/Developer/Antonio/.claude/settings.local.json"` shows the new source hash and new dest path; no remaining `CloudDocs-Projects-Antonio` in the hook command.
+
+### 2.6 Empirical confirmation that Claude Code reads it [You]
 Open a **new** Claude Code session with `/Users/michaelkovacs/Developer/Antonio` as the working
 directory. Ask it: *"What's in your project memory? List the MEMORY.md index."*
 **✅ Verify:** it lists the same memory index you have now.
