@@ -38,5 +38,14 @@ The project lives in iCloud Drive (`~/Library/Mobile Documents/com~apple~CloudDo
 ## Scope discipline
 "One page, one model call, log, deploy." IN: single chat screen (thread + text box + send + mic), one cached opus call/turn, Neon logging, deployed passphrase-gated URL. OUT until a caregiver actually uses it: accounts/login, saved-history sidebar, settings/admin/analytics pages, retrieval, fine-tuning. ([[reliability-over-polish]])
 
-## Status / next
-Decisions locked; no hosted code written yet. Next is the **environment+process setup** (iCloud move → memory migration → GitHub → Vercel → Neon → env), then the **build** (service core → STT route → minimal UI → deploy). Setup gated on owner readiness; owner + agent pair on deploy/secrets.
+## Environment setup — DONE (2026-06-04, Phase 1a per `notes/phase1_setup_runbook.md`)
+The migration is complete and verified:
+- **Project now lives at `/Users/michaelkovacs/Developer/Antonio`** (moved OUT of iCloud). The old iCloud copy is being archived as `…/Projects/Antonio_ARCHIVED_DO_NOT_USE` (Part 6) — do NOT use it; delete it later once confident.
+- **Canonical memory migrated** to `~/.claude/projects/-Users-michaelkovacs-Developer-Antonio/memory/` (verified: a new-location session loads the full index). The memory-sync **Stop hook** in `.claude/settings.local.json` was repointed to the new source-hash + new dest (`$HOME/Developer/Antonio/notes/memory/`).
+- **Private GitHub repo: `github.com/mikejkovacs/antonio`** (origin, `main` pushed, `.env` confirmed NOT on GitHub). `gh` CLI installed + authed as `mikejkovacs`; git credential helper wired to gh.
+- **Neon** project `antonio` created (US-East, to match Vercel's `iad1`); pooled connection string saved by owner in their password manager — NOT yet placed anywhere.
+- **Vercel** CLI installed + logged in as `mikejkovacs-4102`, team `mikejkovacs-gmailcoms-projects`. (Vercel Claude-Code plugin install failed — harmless, not needed; the CLI covers everything.) Project import deferred to 1b.
+- `.gitignore` now includes Node/Next/Vercel entries (`node_modules/`, `.next/`, `.vercel/`, `.env*.local`, `*.tsbuildinfo`).
+
+## Status / next — START PHASE 1b (the build)
+Environment is ready; no hosted code written yet. Next: scaffold the Next.js app in `/web`, then build **Layer A** (the service core: cached opus-4-8 `/chat` + thread history + Neon turn-logging) → `/transcribe` (Groq Whisper) → minimal caregiver-warm UI (text + mic) + passphrase gate → import to Vercel (Root Directory = `web`) + set env vars (`ANTHROPIC_API_KEY`, `GROQ_API_KEY`, `APP_PASSPHRASE`, `DATABASE_URL`=Neon pooled) → deploy. Owner + agent pair on the Vercel import/secrets step.
