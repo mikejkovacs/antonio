@@ -19,6 +19,7 @@ export default function Chat() {
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const scrollRef = useRef<HTMLDivElement | null>(null);
+  const inputRef = useRef<HTMLTextAreaElement | null>(null);
 
   // Stable per-thread id, persisted across reloads (no accounts in alpha).
   useEffect(() => {
@@ -33,6 +34,15 @@ export default function Chat() {
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
   }, [messages]);
+
+  // Auto-grow the composer with the text, up to ~6 lines (160px), then scroll
+  // internally so the most recent line stays visible.
+  useEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, 160)}px`;
+  }, [input]);
 
   async function send() {
     const text = input.trim();
@@ -131,10 +141,15 @@ export default function Chat() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6">
       <header className="py-5">
-        <h1 className="text-lg font-semibold text-fg">Antonio</h1>
-        <p className="text-sm text-muted">
-          A calm guide to Ontario disability supports. Tell me about your
-          situation — type it, or tap the mic and just talk.
+        <h1 className="text-xl font-semibold text-fg">Antonio</h1>
+        <p className="mt-1.5 text-sm text-muted">
+          Helping you find and claim the support your family is entitled to in
+          Ontario.
+        </p>
+        <p className="mt-2 text-sm text-muted">
+          Start by telling me about yourself and the person you care for — where
+          you live, their situation, whatever feels important. The more you
+          share, the more I can do. Type it, or tap the mic and talk.
         </p>
       </header>
 
@@ -187,6 +202,7 @@ export default function Chat() {
       <div className="sticky bottom-0 bg-bg pb-4 pt-2">
         <div className="flex items-end gap-2 rounded-2xl border border-border bg-surface p-2">
           <textarea
+            ref={inputRef}
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => {
@@ -197,7 +213,7 @@ export default function Chat() {
             }}
             rows={1}
             placeholder={transcribing ? "Transcribing…" : "Type or tap the mic…"}
-            className="max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-fg outline-none"
+            className="max-h-40 flex-1 resize-none overflow-y-auto bg-transparent px-2 py-2 text-fg outline-none"
           />
           <button
             type="button"
@@ -207,17 +223,39 @@ export default function Chat() {
             title={recording ? "Stop recording" : "Speak"}
             className={
               recording
-                ? "rounded-full bg-red-600 px-3 py-2 text-white"
-                : "rounded-full border border-border px-3 py-2 text-accent disabled:opacity-50"
+                ? "flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-white"
+                : "flex h-10 w-10 items-center justify-center rounded-full border border-border text-accent disabled:opacity-50"
             }
           >
-            {recording ? "■" : "🎙"}
+            {recording ? (
+              // Stop
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+              </svg>
+            ) : (
+              // Flat microphone
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="9" y="2" width="6" height="12" rx="3" />
+                <path d="M5 10v2a7 7 0 0 0 14 0v-2" />
+                <line x1="12" y1="19" x2="12" y2="22" />
+              </svg>
+            )}
           </button>
           <button
             type="button"
             onClick={send}
             disabled={sending || input.trim().length === 0}
-            className="rounded-full bg-accent px-4 py-2 font-medium text-white disabled:opacity-50"
+            className="flex h-10 items-center rounded-full bg-accent px-4 font-medium text-white disabled:opacity-50"
           >
             Send
           </button>
