@@ -26,3 +26,10 @@ Thumbs.db
 
 # Local Claude config (keep project rules separate from local overrides)
 .claude/settings.local.json
+
+# Node / Next.js / Vercel
+node_modules/
+.next/
+.vercel/
+.env*.local
+*.tsbuildinfo
