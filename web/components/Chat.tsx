@@ -140,9 +140,9 @@ export default function Chat() {
 
   return (
     <main className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6">
-      <header className="py-5">
+      <header className="border-b border-border py-5">
         <h1 className="text-xl font-semibold text-fg">Antonio</h1>
-        <p className="mt-1.5 text-sm text-muted">
+        <p className="mt-1.5 text-base text-fg">
           Helping you find and claim the support your family is entitled to in
           Ontario.
         </p>
@@ -153,12 +153,7 @@ export default function Chat() {
         </p>
       </header>
 
-      <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto pb-4">
-        {messages.length === 0 && (
-          <p className="mt-8 text-center text-sm text-muted">
-            What are you trying to sort out? Take your time.
-          </p>
-        )}
+      <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-4">
         {messages.map((m, i) =>
           m.role === "user" ? (
             // Your messages: a compact bubble, right-aligned.
