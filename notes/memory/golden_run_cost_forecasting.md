@@ -25,4 +25,6 @@ Measured on the v0.2 full 26-test golden run (`claude-opus-4-8`, no caching), 20
 
 Pre-run estimate vs actual: input was dead-on (~5.52M est vs 5,521,870); output over-estimated (~41K est vs 25,797 — opus-4-8 answers were more economical, ~990 tok avg incl. landscape tests).
 
-Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[layer-one-freshness-commitment]].
+**Caching lever — CONFIRMED LIVE (2026-06-04, Phase-1b production):** two real turns on https://antonio-three.vercel.app. Turn 1 (cold): 212,379 input, `cache_write=212,279`, `cache_read=0` → ~$1.37. Turn 2 (within 5 min): 214,158 input, `cache_read=212,279`, `cache_write=1,838` → ~$0.13. So the predicted ~90% cut on a cache hit is real with actual token counts. Caveat: 5-min ephemeral TTL → sparse caregiver traffic pays the ~$1.37 cold write often; **retrieval (shrinking the prefix) is the lever for the COLD cost**, caching only helps the warm follow-ups. Seam is in `web/lib/context.ts`.
+
+Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]].
