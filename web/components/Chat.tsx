@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 type Message = { role: "user" | "assistant"; content: string };
 
@@ -127,7 +129,7 @@ export default function Chat() {
   }
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-2xl flex-col px-4">
+    <main className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6">
       <header className="py-5">
         <h1 className="text-lg font-semibold text-fg">Antonio</h1>
         <p className="text-sm text-muted">
@@ -136,28 +138,50 @@ export default function Chat() {
         </p>
       </header>
 
-      <div ref={scrollRef} className="flex-1 space-y-4 overflow-y-auto pb-4">
+      <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto pb-4">
         {messages.length === 0 && (
           <p className="mt-8 text-center text-sm text-muted">
             What are you trying to sort out? Take your time.
           </p>
         )}
-        {messages.map((m, i) => (
-          <div
-            key={i}
-            className={m.role === "user" ? "flex justify-end" : "flex justify-start"}
-          >
-            <div
-              className={
-                m.role === "user"
-                  ? "max-w-[85%] whitespace-pre-wrap rounded-2xl bg-accent px-4 py-2.5 text-white"
-                  : "max-w-[90%] whitespace-pre-wrap rounded-2xl border border-border bg-surface px-4 py-2.5 text-fg"
-              }
-            >
-              {m.content || (m.role === "assistant" && sending ? "…" : "")}
+        {messages.map((m, i) =>
+          m.role === "user" ? (
+            // Your messages: a compact bubble, right-aligned.
+            <div key={i} className="flex justify-end">
+              <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl bg-accent px-4 py-2.5 text-white">
+                {m.content}
+              </div>
             </div>
-          </div>
-        ))}
+          ) : (
+            // Answers: full-width, rendered Markdown, sized for long-form reading.
+            <div
+              key={i}
+              className="prose prose-sm sm:prose-base max-w-none leading-relaxed text-fg
+                prose-headings:text-fg prose-headings:font-semibold prose-headings:mt-5 prose-headings:mb-2
+                prose-p:text-fg prose-p:my-3
+                prose-li:text-fg prose-li:my-1 prose-ul:my-3 prose-ol:my-3
+                prose-strong:text-fg prose-strong:font-semibold
+                prose-a:text-accent prose-a:underline prose-a:underline-offset-2"
+            >
+              {m.content ? (
+                <ReactMarkdown
+                  remarkPlugins={[remarkGfm]}
+                  components={{
+                    a: ({ href, children }) => (
+                      <a href={href} target="_blank" rel="noopener noreferrer">
+                        {children}
+                      </a>
+                    ),
+                  }}
+                >
+                  {m.content}
+                </ReactMarkdown>
+              ) : sending ? (
+                <span className="text-muted">…</span>
+              ) : null}
+            </div>
+          ),
+        )}
       </div>
 
       <div className="sticky bottom-0 bg-bg pb-4 pt-2">
