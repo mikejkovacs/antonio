@@ -137,6 +137,13 @@ directory. Ask it: *"What's in your project memory? List the MEMORY.md index."*
 
 All steps run from the NEW repo: `cd /Users/michaelkovacs/Developer/Antonio`
 
+### 3.0 Install + authenticate the GitHub CLI — ONE-TIME (gh is not currently installed)
+- **[Claude]** Install it (Homebrew is present): `brew install gh`
+- **[You]** Authenticate (interactive, ~30s): `gh auth login` → choose **GitHub.com** → **HTTPS** →
+  authenticate in the browser **as the `mikejkovacs` account** → then run `gh auth setup-git` so git
+  pushes use this auth too.
+**✅ Verify:** step 3.1 below shows you logged in as `mikejkovacs` with `repo` scope.
+
 ### 3.1 Confirm GitHub CLI is authenticated as the right account [Claude]
 ```bash
 gh auth status
