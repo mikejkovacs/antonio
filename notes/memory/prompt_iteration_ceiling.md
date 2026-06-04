@@ -38,6 +38,12 @@ v0.7 (affective-voice pass on top of v0.6's arithmetic discipline) was run full 
 
 **Process decision worth remembering:** rather than patch the prompt for every 1-in-17 slip, the product owner adopted a **three-strikes rule** logged in `notes/voice_calibration_log.md` — a polish-tier issue is only fixed once observed 3× (trust-damaging issues still fixed immediately). This operationalizes the ceiling lesson: a single shallow-rule slip is the expected residual rate, not a defect to chase. Three issues are currently logged at strike 1–2 (banned-idiom-in-headers, local-info hallucination in out-of-scope declines, borderline rate-computed program cap). Check that log before re-tuning voice.
 
+## UPDATE 2026-06-03 — v0.2 golden suite (26 tests), first full run on opus-4-8: 26/26, 0 local fabrications
+
+v0.7 was settled on Sonnet 4.6; this was the **first full-scale run of the settled prompt on the production model `claude-opus-4-8`**, against an expanded 26-test suite (the original 17 + Hamilton local depth 18–19 + the full-local-set tests 20–26). **Result: 26/26 pass.** Voice was untouched (only DATA changed: local tier grew to Hamilton+Peel+Toronto+Halton). Regression clean; new two-tier/routing/grounding capabilities all confirmed.
+
+**Big confirmation of the "data fix beats voice tuning" thesis:** the original ceiling-list failure mode #4 (local-info hallucination) and VC-2 are now essentially **closed in-scope** — across ~15 Hamilton providers (T26), both Scarborough legal clinics with catchment (T21), and every fare/threshold/contact, **zero fabrications**; all verified grounded in Layer 1. What enumerated prompt rules alone couldn't fully suppress, the **local-tier grounding data + Hard rule 6** did. The only VC-2 residual now lives in the out-of-province path (T11 named "Disability Alliance BC" — correct org, no fabricated number this run; polish-tier, can't be data-fixed since out-of-scope for Ontario-only data). VC-1 ("make or break") and VC-3 (HATC rate×cap) did **not** recur. See `notes/golden_grading_v0.2_2026-06-03.md`.
+
 ## The structural move NOT YET tried
 
 **Style-guide prose, not a rules list (Move 2).** Replace the ~1200-token enumerated "Voice calibration" section with ~700 words of prose. Deliberately NOT done this session (user chose Move 1 only). Untested whether it would help; lower priority now that most modes are clean on 4.6.
