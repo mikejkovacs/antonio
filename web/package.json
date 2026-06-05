@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "next lint",
     "sync-prompt": "node scripts/sync-prompt.mjs",
-    "db-init": "node --env-file=.env.local scripts/db-init.mjs"
+    "db-init": "node --env-file=.env.local scripts/db-init.mjs",
+    "convos:list": "node --env-file=.env.local scripts/conversations.mjs list",
+    "convos:show": "node --env-file=.env.local scripts/conversations.mjs show",
+    "convos:export": "node --env-file=.env.local scripts/conversations.mjs export"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.81",

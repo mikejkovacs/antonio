@@ -29,12 +29,17 @@ export async function POST(req: Request) {
   const result = streamText({
     model: anthropic(MODEL),
     // The ~212K Layer-1 prefix, marked for prompt caching. The same prefix is
-    // sent on every turn for every user, so cache reads (~0.1x) dominate after
-    // the first cold write within the 5-minute TTL.
+    // sent on every turn for EVERY user (shared, identical prefix), so one
+    // person's question keeps it warm for everyone. ttl '1h' (vs the 5m
+    // default) means intermittent testers who come back within the hour hit the
+    // cache (~$0.13) instead of paying cold (~$1.37) — the dominant cost lever
+    // for sparse feedback traffic. 1h cache is GA (no beta header needed).
     system: {
       role: "system",
       content: systemText,
-      providerOptions: { anthropic: { cacheControl: { type: "ephemeral" } } },
+      providerOptions: {
+        anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } },
+      },
     },
     messages: messages as ModelMessage[],
     onFinish: async ({ text, usage, providerMetadata }) => {
