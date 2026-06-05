@@ -1,6 +1,8 @@
-# Transcript learning runbook
+# Conversation learning runbook
 
-**Purpose:** an on-demand working process to pull logged conversations out of Neon, catalogue them, review them against our success signals, and stage the good ones for learning/training. This is the loop that turns live usage into product improvement.
+**Purpose:** a defined, on-demand process to pull the logged conversations back out of Neon, catalogue them, review them against our success signals, and use them to improve the product — good answers become training references later, bad answers are signal to fix the prompt/data now. This is the loop that turns live usage into product improvement.
+
+**Who runs it:** Claude can run the whole pull/catalogue/export end-to-end on command (e.g. "pull and catalogue the recent conversations"), provided the real Neon `DATABASE_URL` is in `web/.env.local` on the machine. Scoring and curation are collaborative judgment calls — Claude does a first pass, the owner confirms.
 
 **Status:** v1 (2026-06-04). Tooling: `web/scripts/conversations.mjs` (+ `convos:*` npm scripts). Pairs with `notes/mvp_build_plan.md` (Phase 2 fine-tuning) and the Discovery/Activation/Trust criteria.
 
@@ -49,13 +51,12 @@ Per session, mark the three [mvp-validation-criteria] axes + the failure-mode di
 - **Trust** — tone trust (felt on-their-side) + reliability trust (grounded, citable, no fabricated specifics).
 - **Failure mode if any:** learned-but-didn't-trust (reliability gap) / trusted-but-not-actionable (didn't navigate) / surfaced-something-that-didn't-apply (over-claiming). Each points at a different fix — data, tone, or reasoning.
 
-### 4. Curate for training (the step people skip)
-**Raw logged answers are NOT automatically training data.** Review each `user_text → assistant_text` pair and decide:
-- **Keep** — the answer is the voice + correctness we want to reinforce. → training candidate.
-- **Fix** — good shape, wrong/edited detail. → correct it, then keep the corrected version.
-- **Drop** — wrong, over-applied, off-voice. → exclude (and note the failure mode for a prompt/data fix).
+### 4. Sort the answers — good and bad both have a use
+We keep every conversation, but they split into two streams, each with a different job:
+- **Good answers → training references (later).** Pairs whose voice + correctness we'd want to reinforce. These accumulate toward the Phase-2 fine-tune corpus. (If a good answer has one wrong detail, correct it and keep the corrected version.)
+- **Bad answers → diagnostic signal (now).** Wrong, over-applied, or off-voice answers tell us what to fix. Two fix paths: **now** — edit the prompt or the Layer 1 data (i.e. the system-prompt + data that gets cached as the 212K prefix; you improve answers by editing that source, then re-rendering); **later** — shape the tuned model (what to correct, what to exclude). Tag each with its failure mode (reliability / not-actionable / over-claiming) so the fix is obvious.
 
-Training on un-curated logs would bake in our mistakes. The curated keepers are the asset.
+The point: don't pour un-sorted logs into a fine-tune — that bakes in the mistakes. Good answers are the training asset; bad answers are the improvement to-do list.
 
 ### 5. Stage
 Collect the keepers (corrected where needed) into the fine-tune dataset, same shape as the golden corpus: input scenario → ideal voiced, disciplined answer. This is **accumulated now, used later** — fine-tuning is Phase 2 in `notes/mvp_build_plan.md`, deferred until the voice is locked. Facts stay retrieved/citable, never trained into weights.

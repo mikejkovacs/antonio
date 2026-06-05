@@ -1,5 +1,5 @@
 // Pull logged conversations out of Neon for review, cataloguing, and training.
-// See notes/transcript_learning_runbook.md for the working process this supports.
+// See conversation_learning_runbook.md (repo root) for the working process.
 //
 // Usage (DATABASE_URL is loaded from web/.env.local via --env-file):
 //   npm run convos:list                      # recent sessions, one line each
