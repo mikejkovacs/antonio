@@ -8460,7 +8460,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 LOCAL RESOURCES (LOCAL TIER)
 ==============================================================================
 
-# local_resources (65 rows)
+# local_resources (69 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -9575,4 +9575,76 @@ LOCAL RESOURCES (LOCAL TIER)
   contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance
   last_verified_date: 2026-06-03
   confidence: medium
+
+--- loc_corbrook (Corbrook Awakening Abilities)
+  resource_id: loc_corbrook
+  name: Corbrook Awakening Abilities
+  short_name: Corbrook
+  plain_language_summary: Corbrook is a Toronto charitable agency supporting youth and adults with developmental disabilities through day programs, skills development, and employment services (job training and supported employment). It runs several locations across Toronto and also serves York Region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  service_system_region: Toronto
+  address: 300 Supertest Rd, Unit 4, Toronto, ON M3J 2M2
+  phone: 416-245-5565
+  overview_url: https://corbrook.com/
+  intake_url: https://corbrook.com/employment-services/
+  contact_url: https://corbrook.com/contact/
+  last_verified_date: 2026-06-09
+  confidence: high
+
+--- loc_pegasus (Pegasus Community Project)
+  resource_id: loc_pegasus
+  name: Pegasus Community Project
+  short_name: Pegasus
+  plain_language_summary: Pegasus Community Project is an east-Toronto grassroots agency (founded 1994) offering day supports and community-participation programming for adults with developmental disabilities — learning, life skills, and adult community roles after school ends.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  service_system_region: Toronto
+  address: 931 Kingston Rd, Toronto, ON M4E 1S6
+  phone: 416-691-6835
+  overview_url: https://www.pegasustoronto.ca/
+  intake_url: https://www.pegasustoronto.ca/services/
+  contact_url: https://www.pegasustoronto.ca/about-us/
+  last_verified_date: 2026-06-09
+  confidence: high
+
+--- loc_larche_toronto (L'Arche Toronto)
+  resource_id: loc_larche_toronto
+  name: L'Arche Toronto
+  short_name: L'Arche Toronto
+  plain_language_summary: L'Arche Toronto is an inclusive community (part of L'Arche Canada) where people with and without intellectual disabilities share life — five community homes plus supports for daily living, employment, volunteering, and community participation.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  service_system_region: Toronto
+  parent_org: L'Arche Canada
+  address: 186 Floyd Avenue, Toronto, ON M4J 2J1
+  phone: 416-406-2869
+  overview_url: https://larchetoronto.org/
+  contact_url: https://larchetoronto.org/contact/
+  last_verified_date: 2026-06-09
+  confidence: high
+
+--- loc_springboard (Springboard)
+  resource_id: loc_springboard
+  name: Springboard
+  short_name: Springboard
+  plain_language_summary: Springboard is a Toronto multi-service agency whose Developmental Services arm supports adults with a developmental disability or dual diagnosis — supported independent living and community-participation programs. Fee-for-service programming can be purchased with Passport funding; community programs are accessed by Developmental Services Ontario (DSO) referral.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  service_system_region: Toronto
+  address: 2 Carlton Street, Suite 800, Toronto, ON M5B 1J3
+  phone: 416-977-0089
+  overview_url: https://springboardservices.ca/
+  intake_url: https://springboardservices.ca/springboard-developmental-services-ds/
+  contact_url: https://springboardservices.ca/contact-springboard/
+  last_verified_date: 2026-06-09
+  confidence: high
 
