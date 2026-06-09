@@ -110,14 +110,17 @@ export default function Chat() {
       recorder.onstop = async () => {
         stream.getTracks().forEach((t) => t.stop());
         setRecording(false);
-        const blob = new Blob(chunksRef.current, {
-          type: recorder.mimeType || "audio/webm",
-        });
+        // recorder.mimeType is the format the browser actually captured —
+        // webm/ogg on Chrome/Firefox, mp4 on Safari (iOS + desktop). Pass it
+        // through so the server can name the file correctly for Groq.
+        const mimeType = recorder.mimeType || "audio/webm";
+        const blob = new Blob(chunksRef.current, { type: mimeType });
         if (blob.size === 0) return;
         setTranscribing(true);
         try {
           const fd = new FormData();
           fd.append("audio", blob, "speech");
+          fd.append("mimeType", mimeType);
           const res = await fetch("/api/transcribe", { method: "POST", body: fd });
           const data = await res.json();
           if (data.text) {
