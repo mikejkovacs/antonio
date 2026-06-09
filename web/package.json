@@ -11,7 +11,11 @@
     "db-init": "node --env-file=.env.local scripts/db-init.mjs",
     "convos:list": "node --env-file=.env.local scripts/conversations.mjs list",
     "convos:show": "node --env-file=.env.local scripts/conversations.mjs show",
-    "convos:export": "node --env-file=.env.local scripts/conversations.mjs export"
+    "convos:export": "node --env-file=.env.local scripts/conversations.mjs export",
+    "warmer:init": "node --env-file=.env.local scripts/warmer.mjs init",
+    "warmer:status": "node --env-file=.env.local scripts/warmer.mjs status",
+    "warmer:on": "node --env-file=.env.local scripts/warmer.mjs on",
+    "warmer:off": "node --env-file=.env.local scripts/warmer.mjs off"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.81",

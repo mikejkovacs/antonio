@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   // tracing may not include it on Vercel.
   outputFileTracingIncludes: {
     "/api/chat": ["./prompt/**"],
+    // The warmer reads the same artifact to refresh the shared prefix cache.
+    "/api/warm": ["./prompt/**"],
   },
 };
 
