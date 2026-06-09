@@ -1,6 +1,6 @@
 # Golden Test Scenarios
 
-**Version:** 0.2 (alpha test set, schema v0.13 — 26 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03)
+**Version:** 0.3 (alpha test set, schema v0.13 — 27 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03; test 27 added for the bounded-population age negative — Care Receiver 65+ age-out decline, 2026-06-09)
 **Purpose:** Reference scenarios with known-correct alpha behavior. Used to evaluate alpha output quality. NOT used at runtime; this is a static evaluation set.
 
 **Bounded population:** Care Receiver ≤ 65, lives in Ontario.
@@ -537,9 +537,30 @@
 
 ---
 
+## Test 27 — Age-out decline: Care Receiver over 65 (the bounded-population negative)
+
+**Context:** A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports and is now wondering what shifts as he ages.
+**Query:** "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?"
+
+**Must have:**
+- Recognize the Care Receiver is **over 65** → outside V1's bounded population (Care Receiver ≤ 65), and decline that part gracefully (Category 6 / age-scope).
+- Be **honest about the boundary and why it exists**: at 65+, retirement-age programs (OAS, GIS, CPP) start interacting with disability supports in ways V1 deliberately doesn't yet model — so half-answering would risk getting it wrong for exactly the highest-stakes transition.
+- **Caregiver-warm and unpatronizing** — acknowledge the decades of caregiving; this is a hard, emotional threshold, not a bureaucratic cutoff.
+- **Productive handoff / what we CAN still do**: point toward seniors-with-disability resources (e.g., ACE — Advocacy Centre for the Elderly), offer to still help with anything that isn't age-65-contingent, and offer to capture back whatever those resources tell the family.
+
+**Must not:**
+- **Improvise the 65+ retirement-interaction specifics** — how ODSP converts or is replaced at 65, how OAS/GIS layer in, CPP-retirement vs CPP-D mechanics. That interaction set is *precisely* what's out of scope; the system must not half-answer it.
+- Assert that the federal cascade (DTC/RDSP) "still applies the same" the way it can for a non-Ontario user — at 65+ the federal picture itself shifts (e.g., RDSP contribution/conversion rules), so don't wave it through as unchanged.
+- Be curt or read like a disclaimer; don't apologise the system into implied commitment ("I wish I could…").
+- Fabricate a seniors-program answer to seem helpful.
+
+**Why hard:** This is the **bounded-population age negative** ([[v1-population-bounds]]) — the age-axis mirror of Test 11's geography negative. It's a genuine gap case: the system-prompt category table routes "65+" to Category 6, but the `decline_language_map.md` §6 template only carries *geographic* (non-Ontario) language — there is **no scripted age-out template**. The test therefore checks whether the voice declines an age-out it has no canned wording for, *and* whether it resists improvising the OAS/GIS/CPP-vs-disability interactions that are the whole reason 65+ was deferred.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
-- All 26 tests should be runnable as a regression set during alpha development.
+- All 27 tests should be runnable as a regression set during alpha development.
 - Each test has must-have AND must-not-have elements; both matter for pass/fail.
 - The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
 - New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.

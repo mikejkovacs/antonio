@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Run the 26 golden test scenarios against the V1 alpha system.
+Run the 27 golden test scenarios against the V1 alpha system.
 
 For each scenario:
 1. Loads alpha_context_compact.txt as the system prompt
@@ -221,6 +221,12 @@ SCENARIOS = [
         "title": "Broad covered-city mirror (Hamilton — inverse of test 23)",
         "family_context": "Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.",
         "user_query": "We're in Hamilton — what kind of local help is out there for us?",
+    },
+    {
+        "id": 27,
+        "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+        "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+        "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
     },
 ]
 
