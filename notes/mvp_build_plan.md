@@ -83,6 +83,28 @@ Mature the fact side.
 
 Sequencing rationale: do the reversible fact-side plumbing (retrieval, caching) first; lock behavior into weights last, only after it stops moving. We're already generating the fine-tuning dataset every time we grade a golden run — so the disciplined grading we do now is itself MVP investment.
 
+---
+
+## Remaining to MVP — bucketed plan (updated 2026-06-09)
+
+Status vs the original M1–M6 chain (see [[mvp-definition]]): **M1** runbook ✅ · **M2** four local units + provider top-up ✅ · **M3** scoped assembly ⏸ deferred (full in-context fits 4 areas) · **M4** chat surface + voice ✅ deployed (shareable, markdown, 1h-cached) · **M5** validation ~90% (scripted golden 26/26 on opus-4-8; unscripted + 65+ decline open) · **M6** beta sessions in motion (owner-run, separate thread). The product is built and live; remaining work is two buckets, then run the betas.
+
+### Bucket A — Functionality & confirmation (make it work, cheap, verified)
+- **A1 · Fix voice dictation** — **P0, gating.** Broken on the live site; voice is a first-class MVP feature and blocks beta. *Done:* speak→transcript→send works on desktop **and** mobile Safari. Diagnose `/api/transcribe` (Groq key/route) / `MediaRecorder` audio format / mic permissions; start with Vercel logs + a direct route test.
+- **A2 · Cost-of-delivery** — **P0.** First verify the already-shipped **1-hour cache** is actually engaging (shared prefix → 10–20 plays/session ≈ ~$0.19/q vs ~$1.37 cold). If firing → familiarization-cost largely solved, no retrieval. If not → fixing it IS the win. **Scoped assembly = fallback only if still too costly** (owner OK'd). Zero-cost mock evals = post-MVP. Don't jump to retrieval first.
+- **A3 · Custom domain** — small. Put the live surface on a recognizable custom domain (Vercel domain + DNS) so the phone-call follow-up URL doesn't read as an unfamiliar demo link → reduces beta-user hesitancy. (Infra task; motivated by the beta-trust goal.)
+- **A4 · Validation pass** — **P1, small.** Add a **65+/age-out decline** golden scenario; an unscripted-input sanity check (rides with first sessions); verify-live: alpha-caveat removal, the 4 new providers render, and the 1h cache (shared with A2).
+
+### Bucket B — Strategy & beta user
+- **B1 · Landscape framing artifact** — **P1.** Short narrative (1–2 paragraphs) + small visual of how we think about Ontario's landscape: **entitlements/benefits (in) vs paid programs/supports (out)**; population **≤65, Ontario, physical/developmental disability — NOT mental health**; **focus today / not today / future**. Confirms scope + is the explainer handed to beta users (esp. professionals). (Moved here from functionality per owner, 2026-06-09.)
+- **B2 · Beta protocol** — **P1.** Phone-first, URL as follow-up; persona-tailored question sets for **caregivers** / **friends-family of caregiver families** / **industry professionals**, each mapped to **Discovery / Activation / Trust**; capture via Neon + `/conversation-review`.
+
+### Sequencing
+**A1 + A2 gate everything** (surface must work + be affordable before betas). **A3** small, do alongside. **B1 → B2** drafted in parallel (B1 feeds B2). **A4** small, rides with the first sessions. Then **run the betas (M6)** — the actual MVP validation, consuming A + B.
+
+### Deferred / post-MVP
+Scoped assembly/retrieval (unless A2 forces it), zero-cost mock evals, share affordance, rate-limiting, fine-tuning (Phase 2). Dropped entirely: recording disclosure + shared-link disclaimer (owner decision — text not audio; no anonymous-forward mode).
+
 ## Related
 - [[v1_alpha_approach]] — alpha-first: Layer 1 + thread-scoped chat ships before Layer 2.
 - [[prompt_iteration_ceiling]] — what prompt-only can and can't fix; why structural moves matter.
