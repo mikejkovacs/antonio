@@ -33,11 +33,11 @@ A keep-alive "ping" refreshes the 1-hour TTL. One ping covers **all** users (the
 - **Command:** the owner says "turn it on/off" (Claude runs it) **and/or** runs a small script (e.g. `npm run warmer:on` / `warmer:off`).
 - **Status:** the owner can see current state at any time (e.g. `npm run warmer:status`, or just ask).
 
-### R3 — Scheduling: calendar-style on/off (SHOULD — phase 2)
-- Define explicit transitions: **on at a given date+time**, **off at a given date+time** (one-offs), and/or a **recurring daily window** (e.g. Mon–Fri 08:00–22:00).
+### R3 — Scheduling: calendar-style on/off (PHASE 2 — NOT in V1)
+- **Deferred — not part of the first version.** V1 ships manual on/off only (R1 + R2).
+- When built: a **recurring daily window of 08:00–22:00 America/Toronto**, and/or explicit one-off **on at date+time / off at date+time** transitions.
 - Effective state is computed from the schedule, with a **manual override** that wins.
 - **Must NOT run unconditionally every day** — explicit control is the point.
-- Timezone: **America/Toronto** (assumed; confirm).
 
 ### R4 — Cost safety (MUST)
 - When state is **off**, the warmer is **$0** — the endpoint no-ops before any model call.
@@ -57,13 +57,21 @@ A keep-alive "ping" refreshes the 1-hour TTL. One ping covers **all** users (the
 
 ---
 
-## Open decisions for the owner
+## Decisions (locked 2026-06-09)
 
-1. **Control surface:** npm scripts, a tiny admin page, or just-tell-Claude? (Default proposal: npm scripts + Claude command.)
-2. **Schedule model:** start with **manual on/off only** (R1/R2), add the calendar/window (R3) later? Or build scheduling in from the start?
-3. **Window + cadence:** if scheduled — 8am–10pm vs 24/7; ping every ~50 min.
-4. **Timezone:** America/Toronto?
-5. **Default state:** off (recommended) — nothing spends until explicitly turned on.
+1. **Control surface:** **npm scripts** (`warmer:status` / `warmer:on` / `warmer:off`) as the canonical, standalone control, **+ Claude can run them on command**. Both operate the same Neon flag. (No admin page in V1.)
+2. **V1 scope:** **manual on/off only (R1 + R2)**. Scheduling (R3) is deferred to a later version.
+3. **Window + cadence (phase 2 only):** when scheduled, **08:00–22:00**; external pinger every ~50 min (gated by the state flag).
+4. **Timezone:** **America/Toronto**.
+5. **Default state:** **off** — nothing spends until explicitly turned on.
+
+## V1 build scope (when approved)
+
+- Neon `warmer_state` (single-row: `enabled` bool, `updated_at`, `note`), default `enabled=false`.
+- `GET /api/warm?token=…` — reads `enabled`; if true, runs the `max_tokens:0` prefill with the shared 212K system prefix and logs the result; if false, no-ops ($0).
+- npm scripts `warmer:status` / `warmer:on` / `warmer:off` (thin CLIs over the Neon flag), runnable by the owner or by Claude.
+- External pinger (cron-job.org) hitting `/api/warm` every ~50 min, 24/7 — the **flag** gates spend, so cadence just needs to stay under the 60-min TTL.
+- Default off; turn on before a testing window, off after. Scheduling (R3) layers on later without changing this core.
 
 ---
 
