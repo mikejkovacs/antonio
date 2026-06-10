@@ -28,6 +28,8 @@
 - [Antonio wedge & long-term roadmap](antonio_wedge_and_longterm_roadmap.md) — Benefits navigation is a credible FIRST WEDGE, not a benefits-only product; future directions (multi-user/village, beyond-benefits continuity, professional-facing) seeded as a roadmap idea bank.
 - [Benefit-gap individual framing](benefit_gap_individual_framing.md) — The "why now" numbers at human scale: ~$40-50K/yr stack, ~1 in 8 claim anything, $30K+ left behind. Sources + must-keep caveats (don't overstate, DTC is start-not-story).
 - [Positioning doc](positioning_doc.md) — Living messaging capture at notes/positioning.md, anchored by "speak to one person" (one-to-one voice = website voice). Precursor to formal GTM.
+- [Landscape coverage lens](landscape_coverage_lens.md) — How we describe what Antonio covers: one benefit-structure axis (guaranteed entitlement → allocated → waitlisted, from `acquisition_model`); taxonomy is a LENS not a filter — keep + reason over ALL Layer 1 data (incl. legal tools/gateways). B1 artifact: notes/landscape_framing.md.
+- [Tone & language habits](tone_language_habits.md) — Concrete do-not-use list (no "double click", "carry the weight", "two doors"→"two ways", no product-y "calm"/"frontier"); plain over buzzy, internally too. Extends caregiver-warm tone.
 
 ## Industry notes (providers / professionals)
 - [LifePlan HQ — Empowering Ability (Eric Gall)](industry_notes/lifeplan_hq_empowering_ability.md) — Teardown of an adjacent continuity/life-planning SaaS for disability families: supportive validations, new ideas (gap-detection, reusable profile, 48-hr test), and conflicts (benefits-as-feature, coach-vs-tool, single-user vs village).
