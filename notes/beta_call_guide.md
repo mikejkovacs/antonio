@@ -47,6 +47,12 @@ sign up for.)*
 
 *Parent or primary caregiver. The richest source — they can test all three signals firsthand.*
 
+**Initial reach-out (text or quick email)**
+> Hi [name], it's Michael Kovacs. [Referrer] mentioned you're caring for [your son / your family
+> member], and I've been building a little project to help families figure out the support and
+> benefits they're entitled to. No pitch at all — I'd just love to hear about your experience and
+> learn from it. Any chance you'd be up for a quick call this week?
+
 **Before the reveal**
 - Tell me about your week — what does managing everything actually look like right now?
 - On the financial / benefits / programs side, what are you getting today, or what have you looked
@@ -80,6 +86,12 @@ that's the truest signal.*
 *Close to a caregiving family but not the primary caregiver. Their real signal is **shareability** —
 would they pass it on — plus outside-in problem validation.*
 
+**Initial reach-out (text or quick email)**
+> Hi [name], it's Michael Kovacs. I know you're close with [your friend / your daughter's family]
+> who's caring for someone with a disability — I've been building a project to help families like
+> that find the support they're entitled to. I'd love to pick your brain for a few minutes, just to
+> learn more about the space. Free for a quick call this week?
+
 **Before the reveal**
 - Tell me about your [friend / daughter and grandson] — what's their situation, and how close are
   you to the day-to-day?
@@ -112,6 +124,12 @@ co-caregivers can shift to Sheet 1 questions.)*
 *Social worker, school staff, paid caregiver — anyone who helps families for a living. Their real
 signal is **accuracy + endorsement**: would they recommend it with their name on it, and where does
 it get things wrong. They'll probe the scope boundary — that's good.*
+
+**Initial reach-out (text or quick email)**
+> Hi [name], it's Michael Kovacs. [Referrer] pointed me your way — I know you work with families
+> [supporting kids / adults with disabilities], and I've been building a project to help them
+> navigate the benefits and supports they qualify for. I'd really value your perspective — could I
+> grab 15 minutes to learn from your experience?
 
 **Before the reveal**
 - In your work, when a family needs to figure out what they're entitled to — what actually happens
