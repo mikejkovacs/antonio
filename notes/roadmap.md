@@ -6,11 +6,15 @@ would trigger picking it up. The actual **"when" and the detailed requirements g
 when we choose to pull it forward.** The ordering is a **hypothesis**, not a commitment — expect to
 re-sequence as betas and usage teach us what matters.
 
-**What this doc is *not*.** It is not the MVP build plan (that's [`mvp_build_plan.md`](mvp_build_plan.md),
-which covers Phases 0–3 + the remaining-to-MVP buckets) and not the long-term *idea bank* (the
-wedge→platform directions seeded from the LifePlan teardown — see memory
-`antonio-wedge-and-longterm-roadmap`). This doc **consolidates the forward items** that were scattered
-across those into one ordered list, and adds new ones as they surface.
+**This is the single source of truth for post-MVP work.** Everything forward-looking has been
+consolidated here as F-items. The two related docs play *different* roles, not overlapping ones:
+- [`mvp_build_plan.md`](mvp_build_plan.md) is now **MVP-scoped + architecture rationale** — what remains
+  to MVP (the full golden run + the betas) and the "split data from behaviour" thesis that is the *why*
+  behind F1/F3/F8. Its old Phase 1–3 forward items migrated here (see its "Deferred / post-MVP" map).
+- The long-term *idea bank* (wedge→platform directions, memory `antonio-wedge-and-longterm-roadmap`) is
+  the further-horizon F10–F12 source.
+
+This doc adds new items as they surface; when in doubt about "what's next after MVP," this is the doc.
 
 **Where we are (anchor, 2026-06-11).** MVP is built and live: chat surface deployed (shareable,
 markdown, 1h-cached), voice input working, Layer 1 covers 4 local units (Hamilton + Toronto + Peel +

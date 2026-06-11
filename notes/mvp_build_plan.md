@@ -92,7 +92,7 @@ Status vs the original M1–M6 chain (see [[mvp-definition]]): **M1** runbook �
 ### Bucket A — Functionality & confirmation (make it work, cheap, verified)
 - **A1 · Fix voice dictation** — ✅ **DONE (2026-06-09, commit `8cf3736`, live).** Root cause: AI SDK `experimental_transcribe` re-sniffs format from raw bytes and its `audio/mp4` signature expects `ftyp` at offset 0, but Safari's MediaRecorder mp4 (iOS + desktop) has a 4-byte box-size first → mislabeled `audio/wav` → Groq rejects; Chrome webm matched, so only Safari/mobile broke. Fix: `/api/transcribe` now calls Groq's REST endpoint directly, naming the file from the browser's real MIME type. Verified by deterministic byte proof; owner chose merge-on-diagnosis (positive live call deferred — can't self-serve, see [[mvp-phase1-build-stack]]).
 - **A2 · Cost-of-delivery** — ✅ **DONE (verified).** Neon shows a turn taken **58 min** after the prior one got a full 212K cache read (`cw=0`) → **1-hour cache IS engaging**; repeat-play cost solved (~$0.13 vs ~$1.37). **No scoped assembly needed** — the `assembleSystemPrompt()` seam stays the deferred fallback.
-- **A3 · Custom domain** — ✅ **DONE (2026-06-09).** **https://askantonio.ca is live** — registered via Vercel ($16.99/yr, Vercel nameservers), apex + www attached to project `antonio`, valid Let's Encrypt cert, serving the app (gate: `/`→307→`/login`). Optional polish remaining: set www→apex 308 redirect (dashboard one-liner) if a single canonical is wanted.
+- **A3 · Custom domain** — ✅ **DONE (2026-06-09).** **https://askantonio.ca is live** — registered via Vercel ($16.99/yr, Vercel nameservers), apex + www attached to project `antonio`, valid Let's Encrypt cert, serving the app (gate: `/`→307→`/login`). **www→apex 308 redirect set (2026-06-11) — single canonical URL. A3 fully complete, no polish remaining.**
 - **A4 · Validation pass** — ✅ **scenario DONE / live behavioral rides with sessions.** Added golden **Test 27** (Care Receiver 65+ age-out decline) to the doc (v0.3, 27 scenarios) + runner (commit `a8ef135`, held from push). Found a real gap (logged, prompt frozen): §6 decline template has no age-out wording. Suite-run gated on owner. Verify-live DATA checks pass (artifact in sync; 4 Toronto providers present; alpha caveat removed; 1h cache). Unscripted-input sanity rides with first live sessions.
 
 ### Bucket B — Strategy & beta user
@@ -102,8 +102,19 @@ Status vs the original M1–M6 chain (see [[mvp-definition]]): **M1** runbook �
 ### Sequencing
 **A1 + A2 gate everything** (surface must work + be affordable before betas). **A3** small, do alongside. **B1 → B2** drafted in parallel (B1 feeds B2). **A4** small, rides with the first sessions. Then **run the betas (M6)** — the actual MVP validation, consuming A + B.
 
-### Deferred / post-MVP
-Scoped assembly/retrieval (unless A2 forces it), zero-cost mock evals, share affordance, rate-limiting, fine-tuning (Phase 2). Dropped entirely: recording disclosure + shared-link disclaimer (owner decision — text not audio; no anonymous-forward mode).
+### Deferred / post-MVP → now tracked in `notes/roadmap.md`
+**`notes/roadmap.md` is the single source of truth for all post-MVP work.** Everything forward-looking
+in this doc (the Phase 1–3 plumbing below + the deferred list here) has migrated there as F-items; this
+build plan is now **MVP-scoped + architecture rationale** (the "split data from behaviour" thesis and
+the Phases narrative remain here as the *why* behind those F-items, referenced from the roadmap). Map:
+- Retrieval / RAG / scoped assembly (Phase 1 §2, Phase 3 §1) → **F1**
+- Freshness pipeline + per-field update-cadence runbook (Phase 3 §2/§4) → **F3**
+- Fine-tuning / voice-lock + training-data capture (Phase 1 §4, Phase 2) → **F8**
+- Share affordance + rate-limiting → **F9** · zero-cost mock evals → roadmap parking lot
+- *Already done, not future:* live service shell + prompt caching (Phase 1 §1/§3 — live, 1h cache confirmed).
+
+Dropped entirely (not in the roadmap either): recording disclosure + shared-link disclaimer (owner
+decision — text not audio; no anonymous-forward mode).
 
 ## Related
 - [[v1_alpha_approach]] — alpha-first: Layer 1 + thread-scoped chat ships before Layer 2.
