@@ -22,6 +22,25 @@ links + checklist), v0 working principles, and an evidence log fed by calls + go
 good answer" `[Answer design]` question cluster in all three persona sheets (best asked while looking
 at a real answer).
 
+**PROACTIVITY PRINCIPLE (owner-stated 2026-06-11, core to Answer Design):** the goal is **not** to
+answer only what was asked, and **not** precision for its own sake — it is to help the caregiver **gain
+understanding and capture every benefit valuable to them, including ones they didn't know existed.**
+Most people **don't know what they don't know**, so proactivity matters *more* than initially assumed.
+Answer Design must get the model to **infer from the situation behind the question what else is
+relevant** (not stay in the literal question's lane), and to *teach*. **Reconciles with the existing
+"precision over volume / don't-over-apply" principle:** the dividing line is **applicability to this
+person, not whether they asked** — *precision* = never surface the inapplicable; *proactivity* = always
+surface the applicable-but-unrequested. The hard problem F7 must solve is doing the second without the first.
+
+**Canonical case = CCC (from the 2026-06-11 LLM comparison, golden Test 3):** asked "what does DTC
+unlock?", Antonio correctly *excluded* the Canada Caregiver Credit (CCC is modeled DTC-*independent*) —
+literally precise, but CCC *applies* to the caregiver and they likely don't know it, so proactivity says
+surface it anyway. **Not a data bug** (CCC + the independence rule are in Layer 1); the lever is answer
+*behavior* (frozen v0.7 prompt → golden re-validation), and the golden Test-3 CCC must-have may itself
+need rewording (it's not a DTC unlock). Confirm systematic across runs before tuning. Full writeup:
+`notes/answer_design.md` (proactivity principle + CCC case) + `notes/llm_comparison.md`. Roadmap = F7.
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
-[[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]].
+[[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],
+[[future-roadmap-doc]] (F7).

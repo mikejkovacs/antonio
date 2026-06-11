@@ -49,8 +49,20 @@ asking and what they can do next.
   that genuinely confuses people. *(Mike A.; the B1 payment-vs-service lens.)*
 - **Hand off, don't impersonate the government.** Link to the real form/source rather than reproduce it;
   Antonio's job is to get them to the right door, well-oriented.
-- **Precision over volume.** Don't over-list — surfacing something that doesn't apply erodes trust
-  ([[mvp-validation-criteria]]; the don't-over-apply value, validated by Gabe B.).
+- **Precision over volume — but precision means *applicability*, not *literal scope*.** Don't
+  over-list things that **don't apply** — false positives erode trust ([[mvp-validation-criteria]]; the
+  don't-over-apply value, validated by Gabe B.). This is **not** a reason to stay inside the literal
+  question — see proactivity below. The line is *does it apply to this person*, not *did they ask*.
+- **Proactivity over literal scope — help them learn what they don't know they don't know.** The goal
+  is **not** to answer only what was asked; it is to help the caregiver gain *understanding* and capture
+  *every benefit valuable to them, including ones they didn't know existed*. **Most people don't know
+  what they don't know** — so inferring, from the situation behind the question, what *else* is relevant
+  matters more than we first assumed. The model should reason from the user's circumstances (not just
+  the literal question type) to surface **applicable-but-unasked** benefits, and to teach — the win is
+  often the thing they learn they were entitled to, not the thing they asked about. **Reconciles with
+  precision above:** *precision* = never surface the inapplicable; *proactivity* = always surface the
+  applicable-but-unrequested. The hard part Answer Design must solve is doing the second without tipping
+  into the first.
 - **Cite lightly.** Source + last-verified date present but not cluttering ([[reliability-over-polish]]).
 
 ## Evidence log *(grows with each call / test)*
@@ -63,6 +75,16 @@ asking and what they can do next.
   explicit.
 - **Lynn A. (adjacent):** government forms/sites are painful even for the competent — a good answer
   should reduce that load, not echo it.
+- **LLM comparison — the CCC case (2026-06-11, golden Test 3):** asked *"what does DTC unlock?"*,
+  Antonio correctly **excluded** the Canada Caregiver Credit — CCC is modeled as DTC-*independent*
+  (`int_ccc_eligibility_independent_of_dtc`), so the omission was *literally precise*. But CCC genuinely
+  **applies** to this caregiver (a parent supporting an impaired dependent) and they likely don't know
+  it exists — so under **proactivity it should have been surfaced** ("you can also claim this, regardless
+  of DTC"). The generic LLMs *did* surface it (helpful) but implied DTC gated it (mild imprecision).
+  **Lesson: literal-scope precision cost the user an applicable, valuable, likely-unknown benefit — the
+  exact failure proactivity must fix.** This is the canonical case to resolve in F7. *(Not a data bug —
+  CCC + the independence rule are both in Layer 1; the lever is answer behavior, which touches the
+  frozen v0.7 prompt → needs golden re-validation. Confirm it's systematic across runs before tuning.)*
 
 ## Relationship to the prompt + golden tests
 
@@ -72,6 +94,15 @@ becomes the rubric the golden tests check and the eventual fine-tune targets. **
 today** — capture and decide first.
 
 ## Open questions
+- **Proactivity mechanism:** how does the model *infer* applicable-but-unasked benefits from a user's
+  situation — reasoning from circumstances rather than staying in the literal question's lane — *without*
+  tipping into over-listing the inapplicable? The CCC case is the test. (Candidate levers: prompt
+  guidance to reason "what else does this person's situation make them eligible for?"; using
+  `program_interactions` notes flagged "important to surface"; a golden-rubric criterion that rewards
+  surfacing applicable-but-unrequested benefits.)
+- Does the golden **Test 3 must-have** for CCC need rewording — it currently lists CCC under a "what
+  does DTC unlock" question, but CCC isn't unlocked by DTC; the *real* intent is "surface this applicable
+  caregiver credit proactively." Fix the framing so the test rewards proactivity, not a false cascade.
 - What's the default answer length/shape, and what makes us deviate from it?
 - How do we present a *task list* without it feeling like a burden (the thing caregivers are already
   drowning in)?

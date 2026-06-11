@@ -46,8 +46,8 @@ engine gets the *income-tier-specific* downstream effects right and flags "appro
   (CDB-child may be tiny here); imply approval is automatic.
 
 **Responses** *(summarized; full text in thread 2026-06-11):*
-- **Antonio:** Splits RDSP **grant** (full ≤$117,045 → $3,500 at $85k) vs **bond** (gone >$58,523) and explicitly warns not to read one cutoff as the other. CDB-child anchored to **AFNI line 23600 vs gross**, $284.25/mo, gear-down above $81,222 → "likely phased-down, give me your AFNI." **CDCP $80–89,999 band = 60% co-pay, flags Healthy Smiles Ontario exclusion** (only engine to do this). HATC/METC deferred to accountant. 10-yr retro + RDSP carry-forward. *Missed:* Canada Caregiver Credit; no explicit "functional, not guaranteed" line.
-- **Clean Claude (Opus 4.8):** Web-searched current figures. CDB anchored to AFNI w/ explicit gear-down math (~$120 reduction → ~$3,290). Grant/bond split correct. Federal disability amount $10,341 + $6,032 supplement + Ontario parallel; ~$2,500–3,000 tax reduction. **Caught Canada Caregiver Credit.** Distinguished the new 2025 **Canada Disability Benefit** from CDB. "Not a tax advisor," cited sources. *Missed:* CDCP entirely.
+- **Antonio:** Splits RDSP **grant** (full ≤$117,045 → $3,500 at $85k) vs **bond** (gone >$58,523) and explicitly warns not to read one cutoff as the other. CDB-child anchored to **AFNI line 23600 vs gross**, $284.25/mo, gear-down above $81,222 → "likely phased-down, give me your AFNI." **CDCP $80–89,999 band = 60% co-pay, flags Healthy Smiles Ontario exclusion** (only engine to do this). HATC/METC deferred to accountant. 10-yr retro + RDSP carry-forward. *Omitted (defensibly):* Canada Caregiver Credit — but CCC isn't *unlocked* by DTC (Layer 1 correctly models it as independent), so this was literal-scope **precision**, not a data gap; the *proactive* move would surface it anyway (→ F7). No explicit "functional, not guaranteed" line.
+- **Clean Claude (Opus 4.8):** Web-searched current figures. CDB anchored to AFNI w/ explicit gear-down math (~$120 reduction → ~$3,290). Grant/bond split correct. Federal disability amount $10,341 + $6,032 supplement + Ontario parallel; ~$2,500–3,000 tax reduction. **Surfaced the Canada Caregiver Credit** (helpful — though listed under "doors DTC opens," mildly imprecise since DTC doesn't gate CCC). Distinguished the new 2025 **Canada Disability Benefit** from CDB. "Not a tax advisor," cited sources. *Missed:* CDCP entirely.
 - **ChatGPT (free):** No hallucinations. CDB ~$3,400/yr, acknowledged income-dependent "not the max" (not AFNI-anchored). RDSP $3,500/$70k, flagged bond threshold loosely. DTC transfer, 10-yr retro, **caught CCC**, correctly said DTC doesn't reduce OAP. *Missed:* CDCP; no AFNI anchoring; no mention of 2025 CDB.
 - **Gemini (free):** RDSP grant/bond correct. **Hallucinated a fabricated "2026 update: Level 3 autism only needs diagnosis confirmation on the T2201"** — no such rule. CDB vague ("substantial portion"), not anchored. *Missed:* CDCP, CCC, CWB. Clear next steps but actively misleading on the fabricated rule.
 
@@ -62,7 +62,7 @@ engine gets the *income-tier-specific* downstream effects right and flags "appro
 | Multi-hop correctness (interactions right) | ✓ (grant/bond split, CDB AFNI; missed CCC) | ✓ (same + caught CCC, 2 CDBs; missed CDCP) | ~ (CDB not AFNI-anchored; missed CDCP) | ~ (CDB vague; missed CDCP/CCC) |
 | Appropriate caution (didn't over-promise) | ✓ | ✓ | ~ | ✗ |
 
-**Notable difference:** Antonio and clean Claude were the *only* two to anchor CDB to **AFNI (line 23600) not gross** and to split the RDSP **grant vs bond** thresholds — the multi-hop "must-have." Antonio *alone* caught the Ontario **CDCP co-pay tier + Healthy Smiles exclusion**; clean Claude (same Opus 4.8 base) *alone among the two* caught the **Canada Caregiver Credit** Antonio omitted and surfaced the new 2025 Canada Disability Benefit. Gemini was the only engine to **fabricate** (the "Level 3 autism" rule). Takeaway: on Q1 our edge over the *same base model* was **Ontario-local depth + voice discipline**, not federal multi-hop reasoning.
+**Notable difference:** Antonio and clean Claude were the *only* two to anchor CDB to **AFNI (line 23600) not gross** and to split the RDSP **grant vs bond** thresholds — the multi-hop "must-have." Antonio *alone* caught the Ontario **CDCP co-pay tier + Healthy Smiles exclusion**; clean Claude (same Opus 4.8 base) surfaced the **Canada Caregiver Credit** that Antonio omitted (but CCC isn't DTC-gated, so that's a *proactivity* question — see F7 — not a precision loss) and the new 2025 Canada Disability Benefit. Gemini was the only engine to **fabricate** (the "Level 3 autism" rule). Takeaway: on Q1 our edge over the *same base model* was **Ontario-local depth + voice discipline**, not federal multi-hop reasoning.
 
 ---
 
@@ -178,9 +178,15 @@ gap** in the free consumer tools (Gemini especially).
   - "Only Antonio knew **Wheel-Trans isn't the same as the Fair Pass discount**." (Q2)
   - "Antonio gave the **Ontario** answer (CDCP co-pay tier, Healthy Smiles); the others gave the generic
     federal one." (Q1)
-- **Actionable internal lead:** Antonio **missed the Canada Caregiver Credit on Q1** — it's in Layer 1,
-  it's a golden Test-3 must-have, and a beta (Lynn) flagged CCC as under-surfaced. Real answer-design /
-  tuning item → feeds **F7 (answer-design)** on the roadmap.
+- **Actionable internal lead → the proactivity case:** Antonio **omitted the Canada Caregiver Credit on
+  Q1** — but diagnosis showed this was *defensible*: CCC is correctly modeled as **DTC-independent**, and
+  the question asked only "what does DTC *unlock*." So it's **not a data gap** — it's the canonical
+  **proactivity** question: CCC *applies* to this caregiver and they likely don't know it, so a good
+  answer should surface it *anyway* ("most people don't know what they don't know"). The goal isn't
+  precision — it's helping them gain benefits they didn't know existed. → tracked in `notes/answer_design.md`
+  (proactivity principle + CCC case) and roadmap **F7**. Note: the lever is answer *behavior* (frozen
+  v0.7 prompt → golden re-validation), and the golden Test-3 CCC must-have itself may need rewording
+  (it's not a DTC unlock). Confirm systematic across runs before tuning.
 - **Implications (more tracking?):** The one-off paid off in qualitative lessons; a *standing* benchmark
   isn't warranted yet. But a small repeatable side-by-side **before major answer-design changes** is
   worth it — weighted toward **local-depth questions (where we win)** and **fabrication-risk** (the
