@@ -11,7 +11,8 @@
 | Professional | 1 | ✓ (for herself) | ✓ intent | pending test |
 
 *Gabe B. was a **pre-build discovery call** (June 1) — D/A/T read is concept/problem validation, not
-product reaction.
+product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) — see his file's
+"Product-test feedback" section; it's the first hands-on validation of the live answer experience.
 
 ## Emerging patterns
 *(what's repeating across calls — problem texture, reactions, objections)*
@@ -37,6 +38,9 @@ product reaction.
   on the table" thesis, lived. (Mike A.)
 - **People are confused about the *form* of help** (cash to buy it vs. the item provided) — validates
   the B1 "what kind of help is it?" lens as a real source of confusion. (Mike A.)
+- **First product test validated the answer experience** — not overwhelming, warm tone, good
+  direction, actionable quick-win — *and the discovery muscle visibly worked* (asked for age when given
+  partial info). The open frontier is now the gaps below, not the basics. (Gabe B., product test)
 
 ## Reusable quotes
 *(verbatim lines worth pulling into positioning / copy)*
@@ -83,3 +87,14 @@ product reaction.
   thesis and the Layer 2 direction. (Gabe B.)
 - **Value exchange validated** — a fogged parent will willingly share info to surface applicable
   credits; underpins the progressive interview. (Gabe B.)
+- **Missed assessment/document requirement → BEHAVIOR gap (not data).** Said "my son is autistic"; the
+  answer didn't surface that OAP needs a written diagnosis + psychoed assessment. Layer 1 has it
+  (`req_autism_diagnosis`/`et_autism_diagnosis_letter` mandatory on OAP; 42/79 programs carry a
+  proof/assessment req) — lever is the prompt. Quick-win tuning candidate. (Gabe B., product test → see
+  `notes/answer_design.md`)
+- **Income as a tactful upfront question** — gate on many programs; ask early but framed gently, not
+  "what's your income." Answer-design / question-design item. (Gabe B.)
+- **Wait-time clarity** — must be unmistakable to set expectations; surface qualitative waits we have;
+  external caseload data = future (F5). (Gabe B.)
+- **Non-text formats (table)** — long text overwhelms some; a programs×wait×income×benefits×docs table
+  may land better. Answer-shape item. (Gabe B.)

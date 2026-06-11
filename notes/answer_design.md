@@ -85,6 +85,26 @@ asking and what they can do next.
 
 - **Gabe B. (caregiver, pre-build):** don't bombard — measured, progressive hand-off; over-applying is
   real pain (precision matters); deep need is *specific-to-them* guidance ("their own book").
+- **Gabe B. (caregiver, FIRST PRODUCT TEST, 2026-06-11 — caregiver *and* tech PM):** the first
+  real hands-on test. **Validated:** not overwhelming, warm/considerate tone, good level of direction,
+  actionable "most valuable quick-win thing to do now," and — notably — the **discovery muscle worked**:
+  given partial info ("trisomy 13 + autism") it *asked for age* before answering (one shot when he gave
+  everything upfront). **Gaps (all answer-behavior):** (1) **missed the assessment/documentation
+  requirement** — said "my son is autistic," it never asked if he has the diagnosis/psychoed assessment
+  these programs mandate *(see the second canonical proactivity case below)*; (2) **income** should be a
+  tactful early question, not surfaced only as a mid-answer threshold; (3) **wait times** must be
+  unmistakably clear to set expectations; (4) wants **non-text formats** (a table: programs × wait ×
+  income threshold × benefits × docs). Tension: (1)–(3) push *longer*, against his own "not overwhelming"
+  → resolve via progressive disclosure / table, not more text. Full notes:
+  `notes/user_feedback/2026-06-01_caregiver_GabeB.md`.
+- **The assessment-requirement case (2026-06-11, Gabe product test) — 2nd canonical proactivity case:**
+  user states a condition ("my son is autistic"); the answer should proactively note the
+  **documentation/assessment** those programs require and ask if it's in hand. **Confirmed a behavior
+  gap, not data:** `req_autism_diagnosis` → `et_autism_diagnosis_letter` is `mandatory, primary` on
+  OAP-Core & OAP-Foundational (+ `et_psychoed_assessment`); 42/79 programs carry a proof/assessment
+  requirement. **Cleaner than the CCC case** — purely behavior, data fully present, and *narrow to
+  encode* (when a condition is named, surface the evidence requirement + ask), so a strong quick-win
+  tuning candidate (golden scenario first).
 - **Chris C. (professional):** people think in **monthly** dollars; reacted well to natural-language
   describe-your-situation over a dropdown form.
 - **Mike A. (adjacent):** confusion about the **form** of help (cash vs item) — answers should make it
@@ -132,6 +152,22 @@ today** — capture and decide first.
 - **Discovery affordance:** should answers offer guided next-step options (e.g. tappable tiles, à la the
   Gemini example) as a lightweight way to ask "where to from here?" and drive progressive disclosure?
   *(Later — front-end question.)*
+- **Core upfront questions — which, and how tactfully?** Income gates many programs, so it likely
+  belongs alongside age/condition as an early question — but framed gently: *"Often these benefits
+  relate to your income — do you know your approximate income from last year's tax return?"*, never a
+  blunt "what's your income?" *(Gabe B.)* Which other facts earn "ask-early" status?
+- **Surfacing evidence/documentation requirements.** When a user names a condition, should the answer
+  proactively flag the proof/assessment the relevant programs require (and ask if they have it)? The
+  data supports it (42/79 programs); the open part is doing it *briefly* without overwhelming. *(Gabe B.;
+  2nd canonical proactivity case.)*
+- **Wait-time expectation-setting.** How prominent should waits be, and how do we phrase the qualitative
+  ones we have ("5+ years") vs. honestly flag where we have no number? *(Gabe B.)* Sharper, regional
+  expectations may come later from external caseload data (ODSP / social-assistance by CMSM/DSSAB) —
+  roadmap **F5**, not now.
+- **Non-text formats (tables).** A long text block overwhelms some people even when well-written; a
+  table (programs × wait × income threshold × benefits × docs) may convey more, faster. The app renders
+  markdown, so tables are feasible via the answer itself — when should an answer go tabular vs. prose?
+  *(Gabe B.; sibling of the Gemini guided-tiles affordance.)*
 - What's the default answer length/shape, and what makes us deviate from it?
 - How do we present a *task list* without it feeling like a burden (the thing caregivers are already
   drowning in)?

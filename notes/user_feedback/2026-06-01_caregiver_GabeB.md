@@ -83,3 +83,69 @@ Stage: kid ~4–5, not yet at 16–18 transition; early-diagnosis framing resona
 doesn't know what to do gets that sharing some info could let them apply for this/that credit — and
 would be willing to. What resonated: being thoughtful and measured (not bombarding) in how you
 navigate information with the user.
+
+---
+
+# Product-test feedback — 2026-06-11 *(written, after using the live product)*
+
+> Gabe's **first hands-on test** of askantonio.ca, sent as written notes. He's a **caregiver** (son
+> has **trisomy 13 — mosaic — + autism, age 3**; this round adds trisomy 13, which the June 1 call
+> note didn't have, and clarifies age ~3) **and a product manager in technology**, so this is both a
+> lived-experience read and a trained product critique. This is the **first real product-test
+> evidence** in the whole set.
+
+## What worked *(strong validation of the answer-design hypotheses)*
+1. **Not overwhelming.** *(confirms the "don't bombard" principle + his own pre-build ask.)*
+2. **Helpful, warm, considerate — good tone of voice.** *(confirms caregiver-warm tone.)*
+3. **Understood the programs and what he has to do.**
+4. **Good level of direction.**
+5. **Got most of what he needed in one shot when he put ALL info upfront** (e.g. "trisomy 13 mosaic +
+   autism + 3y").
+6. **With partial info ("trisomy 13 + autism") it asked for age right after** — so two turns got him
+   everything. *(This is the **discovery muscle working in the wild** — it asked the one question that
+   changes the answer.)*
+7. **Actionable — told him the most valuable, quick-win thing to do now.** "This is great!"
+   *(confirms "lead with the one next thing".)*
+
+## Gaps / actionable comments
+- **Income should be a core upfront question** *(tactfully framed).* Many programs are household-income-
+  gated; surfacing thresholds only mid-answer can mislead. → ask early, but **not** "what's your
+  income" — preface it: *"Often these benefits relate to your income — do you know your approximate
+  income from last year's tax return?"*
+- **Wait times must be unmistakably clear.** It mentioned some, but parents need this front-and-centre
+  to set expectations. *(Surface the qualitative waits we already hold; external caseload data =
+  future, roadmap F5.)*
+- **MISSED: the assessment / documentation requirement.** He said "my son is autistic" and it **didn't
+  check whether he has the formal assessment** these programs require. For these programs you must
+  provide documents/assessments proving the condition — important to know.
+  - **✅ Layer 1 check (2026-06-11): this is a BEHAVIOR gap, not a data gap.** The data models it fully —
+    `req_autism_diagnosis` → `et_autism_diagnosis_letter` is `mandatory, primary` on **OAP-Core &
+    OAP-Foundational** (the latter also mandates `et_psychoed_assessment`); **42/79 programs** carry a
+    proof-of-disability/assessment requirement. The data was there to say "you'll need a written
+    diagnosis letter + psychoed assessment — do you have them?"; the *answer behavior* didn't surface
+    it. A textbook **proactivity/discovery** instance.
+- **Explore non-text formats** — e.g. a **table** (programs × wait time × household-income threshold ×
+  benefits × docs required). A long block of text, even well-written, overwhelms some people.
+  *(The "shape/format" dimension; sibling of the Gemini guided-tiles affordance.)*
+
+## Note on tension
+Three of the gaps (surface requirements, wait times, income) push toward **longer** answers — which
+collides with his own #1 ("not overwhelming"). The resolution is **progressive disclosure / the table
+format**, not dumping more text. Any tuning must hold that balance (→ golden scenarios first).
+
+## Raw notes *(verbatim)*
+```
+1. It's not overwhelming
+2. It feels helpful, warm, considerate (good tone of voice)
+3. I got to understand the programs and the things I have to do
+4. good level of direction
+5. It gave most of what I needed in one shot once, when I put ALL the info upfront eg: trisomy 13 mosaic + autism + 3 y.
+6. When I gave partial information (trisomy 13 + autism) it asked for age right after, so in 2 chat I got all the info I needed
+7. It was actionable and told me the most valuable and quick win thing to do now. This is great!
+
+Other comments:
+- programs access are based on house income, so this might be misleading in some cases (it mention these thresholds in some cases, but maybe raising it to a core key question like age and health condition would be better)
+- wait times are one of the biggest issues, I noticed that it mention some of that but this needs to be really really clear to parents, so they can set expectations
+- one thing that it missed was that for autism, you need formal assessment. I just said my son was autistic and it didn't question if I had this requirement covered. For all these programs you need to provide documents and assessments that prove the child condition. This is important to know.
+- Maybe exploring other formats instead of just text, like a table that could quickly tell programs, wait time, household income threshold, benefits, docs required
+```
