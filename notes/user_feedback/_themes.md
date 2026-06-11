@@ -7,7 +7,7 @@
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
 | Caregiver | 0 | – | – | – |
-| Adjacent | 1 | ✓ (for others) | ✓✓ forwarding to 2 | positive, pending test |
+| Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 1 | ✓ (for herself) | ✓ intent | pending test |
 
 ## Emerging patterns
@@ -21,7 +21,12 @@
   imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
   (Chris C., Lynn)
 - **Natural-language > forms.** "Just describe your situation" beat a dropdown mental model. (Chris C.)
-- **Positive reception is consistent** — both calls warm and curious, no skepticism yet.
+- **Positive reception is consistent** — all calls warm and curious, no skepticism yet.
+- **The cost of not-knowing is concrete, not abstract.** Mike A.'s family paid out of pocket for a
+  wheelchair a program (likely ADP) would have covered — realized only a year+ later. The "money left
+  on the table" thesis, lived. (Mike A.)
+- **People are confused about the *form* of help** (cash to buy it vs. the item provided) — validates
+  the B1 "what kind of help is it?" lens as a real source of confusion. (Mike A.)
 
 ## Reusable quotes
 *(verbatim lines worth pulling into positioning / copy)*
@@ -30,11 +35,15 @@
   even know." — Chris C.
 - "If even I — comfortable with the CRA and Service Canada sites — hate doing it and find it hard,
   imagine someone limited in their ability, or a caregiver who's exhausted." — Lynn A.
+- "I'd still have given the gift — but the wheelchair could have been covered, and my money could have
+  gone to other things the family needed." — Mike A.
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
 - Send **Chris C.** the URL; get her colleagues' names; collect her "what's wrong" after she tests.
 - Send **Lynn A.** the URL; she'll forward to 2 named people (friend w/ MD son; her daughter) — follow up.
+- Email **Mike A.** a few questions he can use to probe the benefit-consultant industry; possible soft
+  forward to his sister (wheelchair family).
 
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
@@ -52,3 +61,8 @@
   DTC; make sure Antonio surfaces it well. (Lynn)
 - **Trillium Drug Benefit mechanics confirmed** — income sets a deductible, not a gate; matches our
   TDP modelling. (Lynn)
+- **Percentage-fee benefit consultants** — an extractive intermediary industry (take a cut to help
+  people claim). Antonio as disintermediation = positioning angle + competitive thread to understand
+  (owner probing via Mike). (Mike A.)
+- **Benefit *form* confusion** — cash-to-buy vs item-provided; reinforces surfacing the B1 payment-vs-
+  service distinction clearly in answers. (Mike A.)
