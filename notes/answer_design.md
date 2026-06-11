@@ -30,6 +30,9 @@ asking and what they can do next.
    - or just **the one next thing** to do?
 5. **Confidence / sourcing** — how to show citations + last-verified dates so it's trustworthy without
    becoming cluttered ([[reliability-over-polish]]).
+6. **When to ask vs. answer (discovery).** When is the situation clear enough to answer directly, and
+   when should the model ask a clarifying question first? The hardest judgment, and a discipline of its
+   own — see *Discovery design* below.
 
 ## Per-persona lens *(early hypothesis — confirm via calls)*
 
@@ -63,6 +66,19 @@ asking and what they can do next.
   precision above:** *precision* = never surface the inapplicable; *proactivity* = always surface the
   applicable-but-unrequested. The hard part Answer Design must solve is doing the second without tipping
   into the first.
+- **Discovery design — answer with a question when the situation is underdetermined.** *(Owner-stated
+  2026-06-11. Working label: discovery / question / progress / understanding-the-user design — name TBD.)*
+  A skilled caseworker doesn't take a situation and hand back one answer; it's a **back-and-forth** —
+  clarifying, prodding, raising things the person didn't know to consider. Antonio needs the same muscle:
+  knowing **when to ask vs. when to answer.** This is the hard part — a 20-year caseworker knows when a
+  situation clearly means "do X" and when it needs more questions before any answer is responsible; that
+  *judgment* is exactly what we have to build (it isn't an easy mental model). **Pairs with proactivity:**
+  discovery *pulls* (ask to learn what's relevant), proactivity *pushes* (surface what they didn't know)
+  — both reject "answer only the literal question." It gets far more powerful in **Layer 2** (persistent
+  profile + the existing question-map artifact, `question_map.md` / schema "question map progress"; roadmap
+  **F6**), but we can start building the muscle in **Layer 1**: ask the *one* clarifying question that
+  would change the answer, instead of answering a question we don't yet understand. (Also: this is the
+  axis the single-turn LLM comparison couldn't test — discovery is inherently multi-turn.)
 - **Cite lightly.** Source + last-verified date present but not cluttering ([[reliability-over-polish]]).
 
 ## Evidence log *(grows with each call / test)*
@@ -85,6 +101,13 @@ asking and what they can do next.
   exact failure proactivity must fix.** This is the canonical case to resolve in F7. *(Not a data bug —
   CCC + the independence rule are both in Layer 1; the lever is answer behavior, which touches the
   frozen v0.7 prompt → needs golden re-validation. Confirm it's systematic across runs before tuning.)*
+- **Gemini guided-tiles affordance (2026-06-11, from the LLM comparison):** on one answer Gemini gave a
+  **shorter, truncated reply and then offered two clickable next-step tiles** — roughly "Where would you
+  like to go from here?" with tile A ("Understand the Disability Tax Credit") and tile B (another topic).
+  A concrete **UI affordance for discovery + progressive disclosure** — guided next-steps instead of a
+  wall of text, and a lightweight way to *ask* the user where to go without a full clarifying question.
+  Worth considering for Answer Design (and it doubles as the "lead with the one next thing, expand on
+  request" principle made tangible). *(Not now — logged; it's also a front-end question.)*
 
 ## Relationship to the prompt + golden tests
 
@@ -103,6 +126,12 @@ today** — capture and decide first.
 - Does the golden **Test 3 must-have** for CCC need rewording — it currently lists CCC under a "what
   does DTC unlock" question, but CCC isn't unlocked by DTC; the *real* intent is "surface this applicable
   caregiver credit proactively." Fix the framing so the test rewards proactivity, not a false cascade.
+- **Discovery: when to ask vs. answer?** What signals in a query mean "ask a clarifying question first"
+  vs. "answer directly"? How do we build the caseworker's when-to-probe judgment — and what's the *one*
+  question most worth asking in a given situation — without turning every answer into an interrogation?
+- **Discovery affordance:** should answers offer guided next-step options (e.g. tappable tiles, à la the
+  Gemini example) as a lightweight way to ask "where to from here?" and drive progressive disclosure?
+  *(Later — front-end question.)*
 - What's the default answer length/shape, and what makes us deviate from it?
 - How do we present a *task list* without it feeling like a burden (the thing caregivers are already
   drowning in)?

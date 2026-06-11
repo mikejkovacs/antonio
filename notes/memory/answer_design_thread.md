@@ -40,6 +40,18 @@ surface it anyway. **Not a data bug** (CCC + the independence rule are in Layer 
 need rewording (it's not a DTC unlock). Confirm systematic across runs before tuning. Full writeup:
 `notes/answer_design.md` (proactivity principle + CCC case) + `notes/llm_comparison.md`. Roadmap = F7.
 
+**DISCOVERY / QUESTION DESIGN (owner-stated 2026-06-11, sibling of proactivity):** a good answer is
+often **not one answer** — like a skilled caseworker, Antonio should ask, clarify, prod, and raise
+things the user didn't know to consider. The hard muscle = knowing **when to ask a clarifying question
+vs. when to just answer** (a 20-yr caseworker knows when a situation clearly means "do X" and when it
+needs more questions). **Pairs with proactivity:** discovery *pulls* (ask), proactivity *pushes*
+(surface unasked). Far more powerful in **Layer 2** (persistent profile + `question_map.md`; F6) but
+start the muscle in **Layer 1**: ask the *one* question that would change the answer. This is also the
+axis the single-turn LLM comparison couldn't test (discovery is inherently multi-turn). Affordance idea
+logged: Gemini's shorter-answer-then-two-clickable-next-step-tiles ("where to from here?") — a UI lever
+for guided progressive disclosure. Name TBD (discovery / question / progress / understanding design).
+Full writeup in `notes/answer_design.md`.
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],
