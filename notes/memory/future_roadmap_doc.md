@@ -1,0 +1,18 @@
+---
+name: future-roadmap-doc
+description: "notes/roadmap.md is the single consolidated working list of post-MVP milestones in rough priority order. Each item = a scoping STARTING POINT (what / value / trigger), not a spec; 'when' + requirements defined when pulled forward. Distinct from mvp_build_plan.md (MVP phases) and the long-term idea-bank memory."
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: d2211619-9678-4dfc-a397-da66206b04a9
+---
+
+Created 2026-06-11. Before this, forward items were scattered across `mvp_build_plan.md` (Phases 2/3 + a one-line "deferred"), the `antonio-wedge-and-longterm-roadmap` idea bank, and individual memories. `notes/roadmap.md` consolidates them into one ordered list.
+
+**Structure:** Near-horizon (F1 retrieval/RAG · F2 user auth & accounts · F3 freshness pipeline · F4 geographic expansion) → Mid-horizon (F5 external public data-source discovery · F6 Layer 2 activation · F7 answer-design · F8 voice-lock/fine-tuning · F9 shareability/attribution/rate-limiting) → Longer-horizon idea bank (F10 V2 hypothetical engine · F11 population/scope expansion · F12 wedge→platform · F13 monetization) → a parking lot of smaller deferred items (R6 office-routing metadata, drug-formulary integration, zero-cost evals, beta-surfaced threads).
+
+**F5 = the external-data milestone** added per owner request: a bounded research pass surveying programmatic public data sources, aligning each to a Layer-1 job + user value, and prioritizing — outcome may be "none" or "some." Sits before the next expansion wave.
+
+**Ordering is a hypothesis, not a commitment.** When an item is pulled forward, that's when its real scope/acceptance criteria/requirements get written; the doc just keeps the map and rough sequence. Living doc — add/promote/re-order freely.
+
+Related: [[antonio-wedge-and-longterm-roadmap]], [[mvp-definition]], [[region-structure-audit]] (source of R6 + F5 context).
