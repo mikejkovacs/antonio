@@ -856,6 +856,12 @@ programs (79 rows): one row per government program or legal mechanism.
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
   residents of that municipality — surface it only when the user's locale matches),
+  administering_tier (local_on only: region = delivered by the upper-tier service manager
+  region-wide, e.g. Peel TransHelp covers all of Peel; city = delivered by one lower-tier
+  municipality, e.g. Mississauga ActiveAssist; single_tier = a single-tier city like Toronto
+  or Hamilton that delivers at one level. Use it to route correctly within two-tier regions,
+  which INVERT which services sit at which tier — Peel keeps specialized transit regional,
+  Halton keeps it municipal),
   program_type (income_support / reimbursement_funding / tax_credit / savings_vehicle /
   service_eligibility_gateway / direct_service / education / legal_mechanism),
   acquisition_model (entitlement / discretionary_allocation / gateway), age_min/age_max
@@ -911,9 +917,29 @@ family in a lower-tier municipality, BRIDGE the locale for them — say "the Reg
 which Mississauga is part of" rather than a bare "Peel". Hamilton and Toronto, by contrast, are
 single-tier. NB the region/city service split is NOT uniform across two-tier regions: in PEEL
 the Region delivers the specialized transit + fare subsidy, but in HALTON specialized transit
-stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. Toronto's six former municipalities — North York,
+stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. (Prefer the
+program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
 subdivides by former municipality).
+
+GEOGRAPHY — how to think about WHICH region matters. Ontario has several different,
+non-coincident region systems; a family overlaps ~5 at once, so the crosswalk holds them as
+PARALLEL axes, not a hierarchy. What changes by geography is almost never WHETHER someone
+qualifies or HOW MUCH (federal + provincial programs are uniform province-wide) — it is only
+WHERE they apply / which office or front door: cmsm (Ontario Works, social housing, childcare
+subsidy), dso_region (adult developmental-disability intake), oh_athome_region (home-care
+intake). ctc_name and school_boards are PROVIDER/INSTITUTION pointers, not eligibility gates —
+in particular IEP is province-uniform (the school board is the delivery institution, the same
+standard everywhere), and a Children's Treatment Centre is the local provider a referral routes
+to (now often fronted by a SmartStart Hub). NOTE on home care: oh_athome_region uses the former
+LHIN names, but these are CURRENT — the 14 home-care areas consolidated into one agency (Ontario
+Health atHome, 2024) that still operates 14 branches on those boundaries; a family calls one
+number (1-833-515-1234) and is auto-routed by postal code. SEPARATELY, Ontario Health has its
+own SIX administrative regions (North East, North West, East, Central, Toronto, West) — these
+are a health-system PLANNING/FUNDING layer that families never apply to; they bind NO program
+here, so do not treat them as a locale. Beware that the 6 health regions, the 14 home-care
+areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
+different maps — do not cross-wire them.
 
 local_resources (65 rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
@@ -1961,6 +1987,7 @@ PROGRAMS
   plain_language_summary: If your household income is at or below the Low-Income Measure — or anyone in the household is on ODSP or Ontario Works — you can get 50% off single-ride PRESTO fares on Hamilton's buses, including DARTS accessible trips. The discount covers you, a spouse, and children aged 13 to 17. You re-apply once a year.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (HSR)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -1988,6 +2015,7 @@ PROGRAMS
   plain_language_summary: If a physical or functional condition means the regular HSR bus doesn't work for you, you can register for door-to-door, shared-ride transit operated by DARTS. Eligibility is decided case-by-case based on what you can manage getting around — not on a specific diagnosis or your income. A health professional completes part of the application, and a decision takes up to about two weeks.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (HSR Accessible Transportation Services; service delivered by DARTS)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2012,6 +2040,7 @@ PROGRAMS
   plain_language_summary: If you hold a permanent provincial Accessible Parking Permit and street parking near your home is hard to find, the City can reserve one 'No Parking Except by Permit' space near your address just for you. You need the provincial permit first, must live on that street, and have a vehicle registered to your address. You renew it each year before January 1.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Parking)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2037,6 +2066,7 @@ PROGRAMS
   plain_language_summary: If your family lives below the Low-Income Measure, this program helps cover the cost of organized sports and recreation — 50% off affiliated minor-sport league fees (up to a cap) and 65% off year-round Camp Kidaca (up to 15 days). The subsidy is aimed at children under 18.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Recreation)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2065,6 +2095,7 @@ PROGRAMS
   plain_language_summary: Camp Kidaca is the City's day camp, and the Support Program adds extra staffing — roughly one staff member for every one to three campers — so a child who needs more help can take part. It's the route to an inclusive day-camp spot for a child with a disability.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Recreation)
   program_type: direct_service
   acquisition_model: discretionary_allocation
@@ -2088,6 +2119,7 @@ PROGRAMS
   plain_language_summary: The City runs recreation programs designed for people with disabilities — adapted activities plus support to take part in regular programs. It's the main municipal door to inclusive recreation in Hamilton, for both children and adults.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Recreation)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2112,6 +2144,7 @@ PROGRAMS
   plain_language_summary: If an adult needs to live in a licensed residential care facility (this used to be called the Domiciliary Hostel program), the City subsidizes the cost of room, board, and some care. It supports adults with developmental disabilities, acquired brain injury, or mental-health needs who can't live fully independently but don't need a nursing home.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Housing Services)
   program_type: income_support
   acquisition_model: entitlement
@@ -2186,6 +2219,7 @@ PROGRAMS
   plain_language_summary: If you own and live in your Hamilton home on a low income, the City lets you put off paying property tax. There are two options: defer just the annual increase (no interest charged) or defer the full tax bill (interest and a fee apply). You qualify if you are 65 or older OR you receive ODSP, the federal Guaranteed Income Supplement, or a CPP disability benefit. The deferred amount is repaid when the home is sold.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Taxation)
   program_type: income_support
   acquisition_model: entitlement
@@ -2211,6 +2245,7 @@ PROGRAMS
   plain_language_summary: If you live in Hamilton on a low income — or you are on Ontario Works or ODSP — and you need help paying for health-related items such as medical equipment, devices, or certain services to live independently, the City can cover the cost. You apply through the City's financial-supports office.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
   program_type: reimbursement_funding
   acquisition_model: discretionary_allocation
@@ -2236,6 +2271,7 @@ PROGRAMS
   plain_language_summary: Hamilton's by-law requires homeowners to clear the sidewalk in front of their home. If you cannot do it yourself — because you are 65 or older or have a disability — and no other adult in the home can, this subsidy helps pay for snow clearing. It is for lower-income households; if you are under 65 you show proof of disability (such as CPP disability, the Disability Tax Credit, or ODSP).
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2261,6 +2297,7 @@ PROGRAMS
   plain_language_summary: Access to Housing is the City's central waiting list for rent-geared-to-income and subsidized housing in Hamilton — one application covers many housing providers. Rent is set at about 30% of your household income. There is a special-needs / modified-unit stream for people who need an accessible unit, plus priority categories for certain situations. Income and assets must be below provincial limits, and waitlists are long.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Housing Services — Access to Housing)
   program_type: service_eligibility_gateway
   acquisition_model: entitlement
@@ -2285,6 +2322,7 @@ PROGRAMS
   plain_language_summary: If you are registered for Hamilton's Accessible Transportation Services (DARTS), you can buy books of subsidized taxi coupons (scrip) to use with licensed taxis — a flexible alternative to booking a DARTS ride. Eligibility is the same functional test as DARTS, not income-based. You need your ATS Photo ID to order.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (HSR Accessible Transportation Services)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2310,6 +2348,7 @@ PROGRAMS
   plain_language_summary: Short-term, in-home coaching to build everyday living skills — budgeting, household routines, and finding your way around community services. It is for low-income Hamilton residents (including people on Ontario Works or ODSP) who can manage tasks with some guidance. A worker visits you at home for a limited period.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
   program_type: direct_service
   acquisition_model: discretionary_allocation
@@ -2335,6 +2374,7 @@ PROGRAMS
   plain_language_summary: If you own your Hamilton home, live on a low-to-moderate income, and need accessibility modifications (ramps, bathroom changes, lifts), the City offers a forgivable loan of up to $25,000. If you stay in the home for the loan term (10 years), you do not pay it back. Your home's value and your household income must be under the program limits.
   jurisdiction: local_on
   serves_municipalities: Hamilton
+  administering_tier: single_tier
   administering_body: City of Hamilton (Housing Services) — provincially funded (Ontario Renovates)
   program_type: reimbursement_funding
   acquisition_model: discretionary_allocation
@@ -2360,6 +2400,7 @@ PROGRAMS
   plain_language_summary: If a disability means you can't always use the regular city bus, TransHelp is the Region of Peel's shared-ride, door-to-door public transit for Mississauga, Brampton, and Caledon. You register once — a health professional helps confirm how your disability affects your travel — then book trips for appointments, work, school, shopping, or visits. Fares are a flat $3.75 one way, and registered riders can also buy discounted taxi vouchers.
   jurisdiction: local_on
   serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
   administering_body: Region of Peel (TransHelp)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2385,6 +2426,7 @@ PROGRAMS
   plain_language_summary: If your household income is below the Low-Income Measure, the Region of Peel's Affordable Transit Program gives you 50% off conventional bus fare for 12 months — on MiWay (Mississauga), Brampton Transit, or Caledon transit. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your benefit statement — no need to dig up tax documents. The discount is loaded onto your PRESTO card.
   jurisdiction: local_on
   serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
   administering_body: Region of Peel (Human Services), with the cities of Mississauga and Brampton and the Town of Caledon
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2412,6 +2454,7 @@ PROGRAMS
   plain_language_summary: Peel's Housing Subsidy is rent-geared-to-income help — you pay rent based on what you earn — for community (social) housing across Mississauga, Brampton, and Caledon. The Region of Peel runs one Centralized Waiting List; you apply once and are placed on it, and waits can be several years. At least one household member must be 16+ and able to live independently with or without support services, which can include a person with a developmental disability who has the right supports in place.
   jurisdiction: local_on
   serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
   administering_body: Region of Peel (Housing Services) / Peel Living
   program_type: service_eligibility_gateway
   acquisition_model: entitlement
@@ -2437,6 +2480,7 @@ PROGRAMS
   plain_language_summary: If your household income is below the Low-Income Cut-Off, the City of Mississauga's ActiveAssist gives each family member a $275 credit each year toward City recreation and culture programs — swimming, skating, camps, fitness, and more. You reapply once a year. It's a simple way to keep a family member with a disability active and included when money is tight.
   jurisdiction: local_on
   serves_municipalities: Mississauga
+  administering_tier: city
   administering_body: City of Mississauga (Recreation)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2465,6 +2509,7 @@ PROGRAMS
   plain_language_summary: If your family's income is below the Low-Income Cut-Off, the City of Brampton's ActiveAssist gives each eligible family member a $275 credit toward recreation programs, drop-ins, camps, and memberships — and once you're approved, you're enrolled for two years before you reapply. It helps keep a family member with a disability active and connected.
   jurisdiction: local_on
   serves_municipalities: Brampton
+  administering_tier: city
   administering_body: City of Brampton (Recreation)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2493,6 +2538,7 @@ PROGRAMS
   plain_language_summary: If your household income is low, the City of Toronto's Fair Pass gives you discounted TTC fares — about 36% off single rides and 21% off the monthly pass — loaded onto your PRESTO card. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your program ID; no income paperwork needed. The discount also applies to Wheel-Trans trips.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Human Services Integration Office)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2520,6 +2566,7 @@ PROGRAMS
   plain_language_summary: If a person needs someone with them to travel safely on the TTC — for communication, mobility, personal care, or medical reasons — this free photo card lets one support person ride along free. The cardholder pays their own fare. A regulated health professional confirms the need on the application. It's valid for five years and is a real help for caregivers who travel with the person they support.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: Toronto Transit Commission (TTC)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2545,6 +2592,7 @@ PROGRAMS
   plain_language_summary: If a disability prevents you from using the regular TTC bus, streetcar, or subway — some or all of the time — Wheel-Trans is the TTC's door-to-door accessible transit. You register once; a health professional helps confirm eligibility and a functional assessment may be requested. You pay the same fare as regular transit (and the Fair Pass discount applies).
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: Toronto Transit Commission (TTC)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2569,6 +2617,7 @@ PROGRAMS
   plain_language_summary: If your household income is low, the City of Toronto's Welcome Policy gives each family member an annual credit toward City recreation programs — swimming, skating, camps, fitness, and more. If you're on Ontario Works, ODSP, or the child-care subsidy, you qualify automatically with your program ID. It's a simple way to keep a family member with a disability active and included.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Parks, Forestry & Recreation)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2597,6 +2646,7 @@ PROGRAMS
   plain_language_summary: The City of Toronto runs recreation programs adapted for people with disabilities, and provides support to take part in regular programs too. You set up an AIS membership with a needs assessment. There's no income test — and you can pair it with the Welcome Policy to cover the fees. Note: for intensive one-to-one personal care, families arrange their own support worker.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Parks, Forestry & Recreation)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2622,6 +2672,7 @@ PROGRAMS
   plain_language_summary: Access to Housing is the City of Toronto's central waiting list for rent-geared-to-income (subsidized) housing — you pay rent based on your income. You apply once through the MyAccesstoHousingTO portal and join the list; waits are long (often many years). There are priority categories and units suited to people with disabilities.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Housing Secretariat / Access to Housing)
   program_type: service_eligibility_gateway
   acquisition_model: entitlement
@@ -2647,6 +2698,7 @@ PROGRAMS
   plain_language_summary: If you're on Ontario Works or ODSP and face a housing emergency — rent or energy arrears, a move, setup costs, or bed-bug treatment — the Housing Stabilization Fund can help. You apply through your caseworker. (If you are NOT on OW/ODSP, this isn't your fund — you'd use the Toronto Rent Bank or Emergency Energy Fund instead.)
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Toronto Employment & Social Services)
   program_type: reimbursement_funding
   acquisition_model: discretionary_allocation
@@ -2672,6 +2724,7 @@ PROGRAMS
   plain_language_summary: If you own and live in your Toronto home on a low income and you (or a household member) have a disability, the City can cancel or defer your property-tax increase and rebate part of your water and solid-waste charges. Being on ODSP or receiving a CPP disability benefit meets the disability part — your income still has to be under the limit.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Revenue Services)
   program_type: income_support
   acquisition_model: entitlement
@@ -2698,6 +2751,7 @@ PROGRAMS
   plain_language_summary: Toronto Public Health runs free and low-cost dental clinics for people who live in Toronto and can't afford a dentist — exams, x-rays, fillings, cleanings, extractions, and dentures (you pay only the lab cost). It serves children, adults, and seniors. Always call the clinic first.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (Toronto Public Health)
   program_type: direct_service
   acquisition_model: discretionary_allocation
@@ -2723,6 +2777,7 @@ PROGRAMS
   plain_language_summary: The Canada-Ontario Housing Benefit is a monthly rent supplement that follows the person, not the apartment — so you can use it to help pay rent in the private market. In Toronto it's referral-only (tied to the social-housing waiting list) and is often fully allocated, so it isn't always open. Ask a referral agency or the City whether referrals are being accepted.
   jurisdiction: local_on
   serves_municipalities: Toronto
+  administering_tier: single_tier
   administering_body: City of Toronto (intake) / Ontario Ministry of Finance (payments)
   program_type: income_support
   acquisition_model: discretionary_allocation
@@ -2749,6 +2804,7 @@ PROGRAMS
   plain_language_summary: If you live in Halton on a low income — or you're on Ontario Works or ODSP — SPLIT helps pay for bus tickets and monthly passes on Oakville, Burlington, and Milton transit (and toward ActiVan/taxi fares in Halton Hills). The Region of Halton runs it. Being on OW or ODSP automatically qualifies you. It's renewed yearly.
   jurisdiction: local_on
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
   administering_body: Region of Halton (Social & Community Services)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2775,6 +2831,7 @@ PROGRAMS
   plain_language_summary: HATCH is the Region of Halton's central waiting list for rent-geared-to-income (subsidized) housing — you pay about 30% of your income for rent. You apply once and join the list; waits are long (often 7–10 years). There's a stream for wheelchair-accessible and modified units, which matters if accessibility is a need.
   jurisdiction: local_on
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
   administering_body: Region of Halton (Housing Services Division)
   program_type: service_eligibility_gateway
   acquisition_model: entitlement
@@ -2800,6 +2857,7 @@ PROGRAMS
   plain_language_summary: If a disability prevents you from using Oakville's regular buses, care-A-van is the Town's door-to-door accessible transit. A medical practitioner certifies the need, and since May 2025 registered adult riders travel free (with PRESTO), with a required support person riding free too. You register through a shared Halton application handled by Oakville Transit.
   jurisdiction: local_on
   serves_municipalities: Oakville
+  administering_tier: city
   administering_body: Town of Oakville (Oakville Transit)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2824,6 +2882,7 @@ PROGRAMS
   plain_language_summary: If a disability prevents you from using Burlington's regular buses, Burlington Transit's specialized service gives you door-to-door rides. A doctor certifies the need, and you register through the shared Halton application. You pay the same fare as a regular bus.
   jurisdiction: local_on
   serves_municipalities: Burlington
+  administering_tier: city
   administering_body: City of Burlington (Burlington Transit)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2848,6 +2907,7 @@ PROGRAMS
   plain_language_summary: If a disability prevents you from using Milton's regular buses, Milton access+ provides door-to-door accessible transit. You register through the shared Halton application and a medical practitioner confirms the need.
   jurisdiction: local_on
   serves_municipalities: Milton
+  administering_tier: city
   administering_body: Town of Milton (Milton Transit)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2872,6 +2932,7 @@ PROGRAMS
   plain_language_summary: ActiVan is Halton Hills' door-to-door accessible transit for people with disabilities (and seniors 65+). Since Halton Hills has no regular fixed-route buses, ActiVan plus GO and taxi scrip are how many residents get around. A medical practitioner certifies the disability part of the application.
   jurisdiction: local_on
   serves_municipalities: Halton Hills
+  administering_tier: city
   administering_body: Town of Halton Hills (Transportation & Public Works)
   program_type: direct_service
   acquisition_model: entitlement
@@ -2896,6 +2957,7 @@ PROGRAMS
   plain_language_summary: If your household income is below the Low-Income Cut-Off, Oakville's Recreation Connection gives each eligible family member a $400 credit each year toward Town recreation programs. If you're on Ontario Works or ODSP, you're auto-eligible through Halton Region's recreation referral.
   jurisdiction: local_on
   serves_municipalities: Oakville
+  administering_tier: city
   administering_body: Town of Oakville (Recreation & Culture)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2924,6 +2986,7 @@ PROGRAMS
   plain_language_summary: If your income is low, the City of Burlington reduces the cost of recreation programs — the discount depends on your income and household size. You can use ODSP or Ontario Works documents as your proof of income.
   jurisdiction: local_on
   serves_municipalities: Burlington
+  administering_tier: city
   administering_body: City of Burlington (Recreation Services)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2950,6 +3013,7 @@ PROGRAMS
   plain_language_summary: If your household income is low, the Town of Milton gives up to $300 per person each year toward Town recreation programs.
   jurisdiction: local_on
   serves_municipalities: Milton
+  administering_tier: city
   administering_body: Town of Milton (Recreation Services)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -2978,6 +3042,7 @@ PROGRAMS
   plain_language_summary: If your household income is low, Halton Hills gives up to 50% off a seasonal recreation program or pass (and free day camps, up to three weeks per child). Existing Halton Region OW or child-care-subsidy clients can apply through a recreation referral form.
   jurisdiction: local_on
   serves_municipalities: Halton Hills
+  administering_tier: city
   administering_body: Town of Halton Hills (Recreation & Parks)
   program_type: reimbursement_funding
   acquisition_model: entitlement
@@ -8349,7 +8414,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
   ctc_name: Ron Joyce Children's Health Centre (Hamilton Health Sciences / McMaster Children's Hospital)
   school_boards: HWDSB|HWCDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Mississauga
@@ -8362,7 +8427,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Peel DSB|Dufferin-Peel CDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Brampton
@@ -8375,7 +8440,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Central West
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Peel DSB|Dufferin-Peel CDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Caledon
@@ -8388,7 +8453,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Central West
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Peel DSB|Dufferin-Peel CDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Toronto
@@ -8400,7 +8465,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Toronto Central|Central|Central East|Mississauga Halton
   ctc_name: Holland Bloorview Kids Rehabilitation Hospital
   school_boards: TDSB|TCDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Oakville
@@ -8413,7 +8478,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Halton DSB|Halton Catholic DSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Burlington
@@ -8426,7 +8491,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Halton DSB|Halton Catholic DSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Milton
@@ -8439,7 +8504,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Halton DSB|Halton Catholic DSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 --- Halton Hills
@@ -8452,7 +8517,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Halton DSB|Halton Catholic DSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-06-11
   confidence: high
 
 
