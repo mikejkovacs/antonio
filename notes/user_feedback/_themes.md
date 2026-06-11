@@ -6,16 +6,26 @@
 
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
-| Caregiver | 0 | – | – | – |
+| Caregiver | 1* | ✓ (problem/JTBD) | n/a (pre-build) | ✓ concept | 
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 1 | ✓ (for herself) | ✓ intent | pending test |
 
+*Gabe B. was a **pre-build discovery call** (June 1) — D/A/T read is concept/problem validation, not
+product reaction.
+
 ## Emerging patterns
 *(what's repeating across calls — problem texture, reactions, objections)*
-- **Awareness precedes navigation** *(2/2 calls — strong).* People "don't know where to start,"
+- **Awareness precedes navigation** *(3/3 calls — strong).* People "don't know where to start,"
   don't come in asking about benefits, often don't even know they exist — surfaced inconsistently by
   whichever professional (worker / pharmacist / doctor / disease-org) they happen to meet. The gap
-  starts *higher up the funnel* than navigation. (Chris C., Lynn)
+  starts *higher up the funnel* than navigation. Now voiced by a **caregiver** too: at diagnosis "you
+  don't even know what you don't know." (Chris C., Lynn A., Gabe B.)
+- **Bidirectional value is real pain — not just our framing.** A parent: at diagnosis "you just apply
+  for everything" and waste money on programs you're unsure even apply. The **don't-over-apply /
+  precision** side of the value prop is lived, not theoretical. (Gabe B.)
+- **Don't bombard — be measured.** What won the parent was a thoughtful, unhurried hand-off of
+  information (progressive interview), not a wall of programs. Validates reliability-over-polish.
+  (Gabe B.)
 - **Even experts find it hard / miss things.** A 26-yr care worker still misses things; a tax pro
   fully comfortable with CRA/Service Canada still finds them painful → if it's hard for *them*,
   imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
@@ -37,6 +47,8 @@
   imagine someone limited in their ability, or a caregiver who's exhausted." — Lynn A.
 - "I'd still have given the gift — but the wheelchair could have been covered, and my money could have
   gone to other things the family needed." — Mike A.
+- "You get a diagnosis, and you're not even sure what to do, so you just apply for everything. You end
+  up wasting a lot of money on programs you're unsure if they qualify or if you should do it." — Gabe B.
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -66,3 +78,8 @@
   (owner probing via Mike). (Mike A.)
 - **Benefit *form* confusion** — cash-to-buy vs item-provided; reinforces surfacing the B1 payment-vs-
   service distinction clearly in answers. (Mike A.)
+- **Layer 2 personalization, in a parent's words: "they need their own book."** The deep need is
+  guidance specific to *this* child/family, not generic advice — supports the wedge-not-benefits-only
+  thesis and the Layer 2 direction. (Gabe B.)
+- **Value exchange validated** — a fogged parent will willingly share info to surface applicable
+  credits; underpins the progressive interview. (Gabe B.)
