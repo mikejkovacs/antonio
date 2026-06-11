@@ -24,6 +24,31 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 
 ---
 
+## At a glance
+
+*Near-horizon (scale & persistence enablers):*
+- **F1** — Retrieval / RAG over Layer 1 (stop sending the whole prefix; scale + cost headroom)
+- **F2** — User auth & account management (per-user accounts; replaces the single shared passphrase)
+- **F3** — Freshness pipeline + per-field update-cadence runbook
+- **F4** — Geographic expansion (onboard the remaining ~43 Ontario service managers)
+
+*Mid-horizon (depth, quality & inputs):*
+- **F5** — External public data-source discovery (survey programmatic sources, align to value, prioritize)
+- **F6** — Layer 2 activation (per-family projection: persons / evidence / enrollments)
+- **F7** — Answer-design productionization (incl. the proactivity + discovery principles; CCC case)
+- **F8** — Voice-lock / fine-tuning (move stable voice into weights)
+- **F9** — Shareability, per-user attribution & rate-limiting
+
+*Longer-horizon (idea bank — not commitments):*
+- **F10** — V2 hypothetical reasoning engine ("what-if" state-change sandbox)
+- **F11** — Population / scope expansion (65+, standalone mental health, other provinces)
+- **F12** — Wedge → platform (village / beyond-benefits / professional-facing)
+- **F13** — Monetization (Stripe / plan management)
+
+*Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · zero-cost mock evals · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)
+
+---
+
 ## Near-horizon — scale & persistence enablers
 
 These unblock growth and are the most likely "next real builds."
