@@ -39,7 +39,18 @@ health care. Owner's light research, verbatim:
 > working alongside Ontario Health Teams to provide coordinated patient care. The regions are:
 > Ontario Health **Toronto, Central, East, West, Northeast, Northwest**.
 
-Source (not exhaustive): https://www.ontariohealth.ca/system/regions
+**Reference URLs that surfaced this (NOT definitive — starting points to confirm via your own
+research):**
+- *Primary* — **Ontario Health regions** (the 6 administrative health regions):
+  https://www.ontariohealth.ca/system/regions
+- *Secondary* — **Ontario Health atHome** (home care; Lynn referenced it as related, and it's plausibly
+  an input to the landscape — understand whether/how it bears on geography):
+  https://ontariohealthathome.ca/
+
+**Important framing:** these two resources are simply what *surfaced* as a **potential** conflict with
+our current municipal-region model. Treat them as leads to verify, not as the answer. Do additional
+research — these URLs **and beyond** (Ontario Health, MCCSS/DSO, Ontario MMAH, etc.) — before
+concluding anything about the structure.
 
 ## The central question
 
