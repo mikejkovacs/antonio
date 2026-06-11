@@ -1,9 +1,10 @@
 # Next session — Answer-design tuning: the 3 narrow items (harness-first)
 
-*Paste this to start a fresh session. Goal: make three narrow, high-confidence answer-design
-improvements to the v0.7 prompt, the disciplined way — build a minimal eval harness first, baseline,
-iterate cheaply, validate. This session **deliberately unfreezes v0.7** for these three changes only,
-with golden re-validation as the guardrail.*
+*Copy this **entire document** and paste it as your first message in a fresh session — that's the whole
+prompt, nothing else needed. Goal: make three narrow, high-confidence answer-design improvements to the
+v0.7 prompt, the disciplined way — build a minimal eval harness first, baseline, iterate cheaply,
+validate. This session **deliberately unfreezes v0.7** for these three changes only, with golden
+re-validation as the guardrail.*
 
 ---
 

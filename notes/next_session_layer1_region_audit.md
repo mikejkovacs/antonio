@@ -1,8 +1,8 @@
 # Next session — Layer 1 geographic STRUCTURE audit
 
-*Paste this to start the next session. It is a focused audit of how Antonio's Layer 1 models
-**geography / regions** — a structural question, NOT a content-correctness pass and NOT about adding
-programs.*
+*Copy this **entire document** and paste it as your first message in a fresh session — that's the whole
+prompt, nothing else needed. It is a focused audit of how Antonio's Layer 1 models **geography /
+regions** — a structural question, NOT a content-correctness pass and NOT about adding programs.*
 
 ---
 
