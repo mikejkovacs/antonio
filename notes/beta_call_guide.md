@@ -74,6 +74,12 @@ sign up for.)*
 - **[Trust]** For something like this to be worth your time, what would you need to trust about it?
 - **[Trust / Activation]** Honestly — would you use this, or does it sound like one more thing on the
   pile?
+- *On what makes a good answer* — *(best asked while looking at a real answer: show one, or wait until they've tested)*
+  - **[Answer design]** When you picture a genuinely helpful answer, is it a short summary, a
+    step-by-step list you can check off, or more of an explanation? What fits how you'd actually use it?
+  - **[Answer design]** How much is too much — where does an answer tip from helpful into overwhelming?
+  - **[Answer design]** For the parts it can't do for you (a form, a phone call), would you rather it
+    hand you a link, a simple set of steps, or just tell you the one next thing to do?
 
 **Handoff:** "Let me send you the link — no signup, just a passphrase. Could you spend 10 minutes
 this week and tell me what you find?" → *Follow up on what they discovered and whether they acted —
@@ -112,6 +118,11 @@ would they pass it on — plus outside-in problem validation.*
 - **[Trust]** Would you feel comfortable putting your name on it — "I think this could really help
   you, take a look"?
 - **[Discovery — channel]** If it'd help, is it easier for you to send it, or for me to?
+- *On what makes a good answer* — *(best asked while looking at a real answer)*
+  - **[Answer design]** If you were going to forward an answer to [your friend / your daughter], what
+    would it need to look like for them to actually read it and not feel buried?
+  - **[Answer design]** More of a quick "here's what applies and where to start," or a fuller explanation?
+  - **[Answer design]** Where would a link vs. plain step-by-step make it most usable for them?
 
 **Handoff:** "Here's the link — if it feels right, pass it along, and tell me what they say." →
 *Follow up on whether they forwarded it and how the caregiver reacted. (Grandparents who are hands-on
@@ -150,6 +161,12 @@ it get things wrong. They'll probe the scope boundary — that's good.*
 - **[Trust]** What would it have to get right for you to recommend it — knowing your name's attached?
 - **[Coverage]** What's the one thing it would have to cover or do to be genuinely useful in your
   world?
+- *On what makes a good answer* — *(best asked while looking at a real answer)*
+  - **[Answer design]** What makes an answer actually *usable* in your work — a tight summary, a
+    checklist a family can follow, links to the source, or a narrative?
+  - **[Answer design]** What level of detail earns your trust without becoming a wall of text?
+  - **[Answer design]** Where should it stop and hand off — when do you want a link to the real
+    form/source vs. Antonio just walking them through the steps?
 
 **Handoff:** "I'd really value you kicking the tires — here's a link. Try to break it; tell me where
 it's wrong or thin." → *Pros are the best reliability stress-test, and a professional's endorsement
