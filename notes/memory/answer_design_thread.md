@@ -52,6 +52,28 @@ logged: Gemini's shorter-answer-then-two-clickable-next-step-tiles ("where to fr
 for guided progressive disclosure. Name TBD (discovery / question / progress / understanding design).
 Full writeup in `notes/answer_design.md`.
 
+**FIRST PRODUCT TEST (Gabe B., 2026-06-11 — caregiver + tech PM):** validated the live answer
+experience (not overwhelming, warm, good direction, actionable quick-win; the **discovery muscle
+visibly worked** — asked for age on partial info). Surfaced the gaps that define the **first focused
+tuning cycle = 3 narrow items**: (1) **surface evidence/document requirements** when a condition is
+named — *2nd canonical proactivity case, confirmed PURE BEHAVIOR not data:* `req_autism_diagnosis` /
+`et_autism_diagnosis_letter` are mandatory on OAP and 42/79 programs carry a proof/assessment req, so
+the data was there and the answer just didn't surface it; (2) **tactful income question** (ask early
+but gently — "often these relate to your income; do you know last year's approx?"); (3) **wait-time
+clarity** (surface the qualitative waits we hold). Also: he found it occasionally **too verbose**
+(personal proclivity) → reinforces brevity + the table/format direction. These three push answers
+*longer*, in tension with "not overwhelming" → resolve via progressive disclosure / table, not more
+text. Full notes: `notes/user_feedback/2026-06-01_caregiver_GabeB.md`.
+
+**EXECUTION = a focused F7 cycle, gated behind the F14 eval harness.** Sequence (next-session prompt
+`notes/next_session_answer_design_tuning.md`): build minimal harness (deterministic assertions;
+**LLM-judge EXCLUDED from V1**, fast-follow) → encode the 27 + author the 3 new scenarios → Opus
+baseline → cheap iteration on *affected scenarios only* → **owner-gated** Opus validation. **Cost
+strategy** ([[golden-run-cost-forecasting]]): iterate on affected scenarios on the *real* model
+(~$1 each, confound-free), full ~$30 suite is the occasional regression gate; caching does NOT help a
+tuning run by default (prompt change = cold prefix); cheap-model / trimmed-context dropped as
+confounded. General proactivity/discovery stays the F7/F6 long game; these 3 are the narrow first slice.
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],
