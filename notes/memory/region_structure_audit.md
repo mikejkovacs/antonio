@@ -1,13 +1,15 @@
 ---
 name: region-structure-audit
-description: "Layer 1 geographic-structure audit (2026-06-11) — verdict: multi-axis crosswalk is the right structure (affirm, don't rebuild); 6 Ontario Health regions do NOT bind any program (don't add as axis); oh_athome_region is NOT stale; one real gap = unstructured region-vs-city administering tier. Findings at notes/region_structure_audit.md, AWAITING owner sign-off before any schema/data edit."
+description: "Layer 1 geographic-structure audit (2026-06-11) — verdict: multi-axis crosswalk is the right structure (affirm, don't rebuild); 6 Ontario Health regions do NOT bind any program (don't add as axis); oh_athome_region is NOT stale; one real gap = unstructured region-vs-city administering tier. Findings at notes/region_structure_audit.md. R1-R5 APPROVED + IMPLEMENTED (commit 5996ae8); R6 deferred."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d2211619-9678-4dfc-a397-da66206b04a9
 ---
 
-Triggered by Lynn A.'s beta-call mention of "six Ontario Health regions" ([[beta-calls-first-learnings]]). Ran a source-grounded multi-agent pass (one agent per administrative geography, each adversarially verified). Findings + recommendation doc: **`notes/region_structure_audit.md`**. **No `schema.md`/data edits made — owner must approve recommendations first.**
+Triggered by Lynn A.'s beta-call mention of "six Ontario Health regions" ([[beta-calls-first-learnings]]). Ran a source-grounded multi-agent pass (one agent per administrative geography, each adversarially verified). Findings + recommendation doc: **`notes/region_structure_audit.md`**.
+
+**Implementation status (2026-06-11, commit 5996ae8):** owner approved R1-R5; all implemented. R1 = three-tier frame + multi-axis design documented in `schema.md` (new "Geography model" section). R2 = 6 OH regions documented as planning-only, NOT added as axis. R3 = `oh_athome_region` reworded (current, not stale), `last_verified_date` bumped to 2026-06-11. R4 = `administering_tier` enum (region/city/single_tier) added to all `local_on` `programs.csv` rows + surfaced to runtime via `build_alpha_context.py` (schema bumped to v0.14). R5 = IEP/CTC clarifications. `alpha_context_{compact,full}.txt` regenerated; v0.7 voice prompt untouched. **R6 (encode MCCSS-5 + OAP-9 office routing) = DEFERRED** — only a "where do I send the form" last-mile feature; SSAH/ACSD regional office is the lone generic spot today (everything else covered by `contact_url` + `local_resources`).
 
 **Verdicts:**
 - **Multi-axis crosswalk = correct structure.** Ontario has ~7 non-aligned regionalization schemes; a single nested hierarchy can't represent it. `geography_crosswalk.csv` already resolves each municipality into 5 parallel non-coincident axes (`cmsm`, `dso_region`, `oh_athome_region`, `ctc_name`, `school_boards`), all reaching runtime via `build_alpha_context.py` compact fields. Affirm it. The handoff's "single municipal layer in tension with health regions" worry was unfounded.
