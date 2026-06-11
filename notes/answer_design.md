@@ -95,6 +95,7 @@ asking and what they can do next.
   tactful early question, not surfaced only as a mid-answer threshold; (3) **wait times** must be
   unmistakably clear to set expectations; (4) wants **non-text formats** (a table: programs × wait ×
   income threshold × benefits × docs). Tension: (1)–(3) push *longer*, against his own "not overwhelming"
+  (and his "too verbose sometimes / I like things short and to the point" — a stated personal proclivity)
   → resolve via progressive disclosure / table, not more text. Full notes:
   `notes/user_feedback/2026-06-01_caregiver_GabeB.md`.
 - **The assessment-requirement case (2026-06-11, Gabe product test) — 2nd canonical proactivity case:**

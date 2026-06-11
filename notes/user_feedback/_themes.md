@@ -97,4 +97,5 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Wait-time clarity** — must be unmistakable to set expectations; surface qualitative waits we have;
   external caseload data = future (F5). (Gabe B.)
 - **Non-text formats (table)** — long text overwhelms some; a programs×wait×income×benefits×docs table
-  may land better. Answer-shape item. (Gabe B.)
+  may land better. Answer-shape item. Gabe also flagged it as *sometimes too verbose* and personally
+  prefers short/to-the-point (a stated personal proclivity) — points the same way. (Gabe B.)

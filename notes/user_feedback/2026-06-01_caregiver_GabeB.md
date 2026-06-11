@@ -127,11 +127,20 @@ navigate information with the user.
 - **Explore non-text formats** — e.g. a **table** (programs × wait time × household-income threshold ×
   benefits × docs required). A long block of text, even well-written, overwhelms some people.
   *(The "shape/format" dimension; sibling of the Gemini guided-tiles affordance.)*
+- **Sometimes too verbose — he prefers short and to the point** *(#8).* He flagged this as partly a
+  **personal proclivity**, so weight it as one signal, not a universal rule — but it lines up with the
+  brevity/table direction and the tension below.
 
 ## Note on tension
 Three of the gaps (surface requirements, wait times, income) push toward **longer** answers — which
-collides with his own #1 ("not overwhelming"). The resolution is **progressive disclosure / the table
-format**, not dumping more text. Any tuning must hold that balance (→ golden scenarios first).
+collides with his own #1 ("not overwhelming") *and his #8 ("too verbose sometimes")*. The resolution
+is **progressive disclosure / the table format**, not dumping more text. Any tuning must hold that
+balance (→ golden scenarios first).
+
+## Matching the Neon queries
+Tested **Thu 2026-06-11, ~2–5 PM ET**. His queries should carry identifying detail (e.g. "trisomy
+13"), so his session can be matched in Neon via `/conversation-review` if we want the actual
+transcript. (Not pulled yet — logged for certainty.)
 
 ## Raw notes *(verbatim)*
 ```
@@ -142,6 +151,7 @@ format**, not dumping more text. Any tuning must hold that balance (→ golden s
 5. It gave most of what I needed in one shot once, when I put ALL the info upfront eg: trisomy 13 mosaic + autism + 3 y.
 6. When I gave partial information (trisomy 13 + autism) it asked for age right after, so in 2 chat I got all the info I needed
 7. It was actionable and told me the most valuable and quick win thing to do now. This is great!
+8. It was too verbose some times, but I like things short and to the point
 
 Other comments:
 - programs access are based on house income, so this might be misleading in some cases (it mention these thresholds in some cases, but maybe raising it to a core key question like age and health condition would be better)

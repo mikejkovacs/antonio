@@ -38,6 +38,7 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F7** — Answer-design productionization (incl. the proactivity + discovery principles; CCC case)
 - **F8** — Voice-lock / fine-tuning (move stable voice into weights)
 - **F9** — Shareability, per-user attribution & rate-limiting
+- **F14** — Eval harness upgrade (low-cost, regular evals; enabler for F7's focused tuning cycle)
 
 *Longer-horizon (idea bank — not commitments):*
 - **F10** — V2 hypothetical reasoning engine ("what-if" state-change sandbox)
@@ -45,7 +46,7 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F12** — Wedge → platform (village / beyond-benefits / professional-facing)
 - **F13** — Monetization (Stripe / plan management)
 
-*Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · zero-cost mock evals · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)
+*Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)  *(zero-cost mock evals → promoted to F14)*
 
 ---
 
@@ -68,9 +69,10 @@ These unblock growth and are the most likely "next real builds."
 |----|-----------|-----------|----------------------|---------------------------|------------------|
 | **F5** | **External public data-source discovery** | A bounded research pass: survey publicly available *programmatic* data sources (Ontario Open Data / CKAN, StatCan, drug-formulary / device lists, geographic-boundary feeds, provider/charity registries, caseload & outcome stats), align each to a concrete Layer-1 job + user value, and prioritize. **Outcome may legitimately be "do none of it" or "do some of it."** Deliverable = a scored landscape note (per source: what job it serves / authoritative-and-citable? / update cadence / integration cost), not a build. | Identifies where a feed could *ground answers* (mainly drug/device coverage), *resolve geography* (postal-code→region), or *steer strategy* (caseload-by-region for F4 sequencing). Prevents both blind spots and premature integration. | Worth doing **before the next expansion wave** (F4) since geography/provider/caseload sources feed it. Cheap (~half-day scan). | **This roadmap item** (discussed 2026-06-11). Context: today **all** Layer 1 is hand-curated from human-readable gov pages — no programmatic sources surveyed yet. Six rough categories already mapped; core *rules* have essentially no API (validates hand-curation). |
 | **F6** | **Layer 2 activation (per-family projection)** | Build the per-family state model (persons / care_receivers / caregivers / evidence / enrollments) — the schema is drafted but unvalidated. Makes the product "know the family." | Continuity, personalization, the move from generic landscape to *this family's* picture — the wedge toward a continuity product. | Depends on **F2** (accounts). Needs caregiver validation of the drafted schema first. | `schema.md` Layer Two (Tables 8–14, drafted); memory `v1-alpha-approach` |
-| **F7** | **Answer-design productionization** | Tune answer shape — length, detail, link density, narrative vs task-list vs one-next-thing — driven by beta findings. **Includes the proactivity principle: the goal is not to answer only what was asked but to surface applicable-but-unknown benefits and *teach* (most people don't know what they don't know) — reasoning from the user's situation, not the literal question. First concrete case: the CCC "miss" (surface DTC-independent caregiver credits proactively).** | Answer quality / usefulness; the new frontier now the problem is validated. Proactivity may matter *more* than literal precision. | Ongoing beta input; touches the frozen v0.7 voice prompt → needs golden re-validation. | memory `answer-design-thread`; `notes/answer_design.md` (proactivity principle + CCC case) |
+| **F7** | **Answer-design productionization** | Tune answer shape — length, detail, link density, narrative vs task-list vs one-next-thing — driven by beta findings. **Proactivity principle:** surface applicable-but-unknown benefits and *teach* (reason from the user's situation, not the literal question) — canonical cases: the **CCC "miss"** and the **assessment/document-requirement miss** (Gabe product test — confirmed *pure behavior*, data present). **Discovery principle:** know when to *ask* a clarifying question vs. answer (matures with Layer 2 / **F6**). **Pulled forward now: a focused first cycle of 3 narrow items** — surface evidence requirements · tactful income question · wait-time clarity — distinct from the general proactivity/discovery long game, and the first use of the **F14** eval harness. | Answer quality / usefulness; the new frontier now the problem is validated. Proactivity may matter *more* than literal precision. | Ongoing beta input; touches the frozen v0.7 prompt → golden re-validation; the 3 narrow items pair with **F14**. | memory `answer-design-thread`; `notes/answer_design.md` (proactivity + discovery + CCC + Gabe assessment case); `notes/user_feedback/2026-06-01_caregiver_GabeB.md` |
 | **F8** | **Voice-lock / fine-tuning** | Move stable voice behavior into weights once it stops changing; dataset = the graded golden corpus we're already building. | Cost + consistency of the voiced behavior. | Only once voice is stable across several iterations (Phase 0 exit held). | `mvp_build_plan.md` Phase 2 |
 | **F9** | **Shareability, per-user attribution & rate-limiting** | Forwardable-link affordance hardening, per-user attribution, and basic abuse/rate protection. | Capture Discovery/Trust signals (a caregiver forwarding the link is itself a signal); protect the service. | Post-beta, as real traffic grows. | memory `shareability-as-design-driver`; deferred line in `mvp_build_plan.md` |
+| **F14** | **Eval harness upgrade (low-cost, regular evals)** | Make evals cheap + scalable so they can run routinely as test cases grow: **machine-checkable assertions** per scenario (free/instant grading vs. hand-grading), a **cheap-model dev loop** (iterate on a smaller model, validate final on Opus), and **caching** (don't re-bill unchanged scenarios). The literal "$0" part = iterating the harness/grader against cached outputs at zero cost; a prompt *change* still needs some paid Opus generations to validate behavior. | Removes the ~$28/run + hand-grading bottleneck so tuning becomes routine; pays off across all of F7 and future tuning. | Pulling forward **now** as the enabler for F7's focused cycle (the 3 narrow items = its first use). Gated execution: full Opus validation still needs owner go-ahead. | promoted from parking-lot "zero-cost mock evals"; `scripts/run_golden_tests.py`; cost basis in memory `golden-run-cost-forecasting` |
 
 ---
 
@@ -96,7 +98,7 @@ bounds.
   F5/F4.) Source: `notes/region_structure_audit.md`.
 - **Drug formulary / device-list integration** — the one external-data category that could touch
   *answer-grounding* (ODB formulary, ADP device categories). (→ a candidate inside F5.)
-- **Zero-cost mock evals** — cheaper eval harness for iteration. (deferred line, `mvp_build_plan.md`.)
+- **Zero-cost mock evals** — **promoted to F14** (eval harness upgrade — low-cost, regular evals).
 - **Beta-surfaced future threads** (logged in `notes/user_feedback/_themes.md`): SIS / "ADDS"
   assessment-acronym handling; the 16–18 transition being more seamless than expected; monthly-vs-annual
   dollar framing.
