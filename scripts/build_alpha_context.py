@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 COMPACT_FIELDS = {
     "programs": [
         "program_id", "name", "short_name", "plain_language_summary",
-        "jurisdiction", "serves_municipalities",
+        "jurisdiction", "serves_municipalities", "administering_tier",
         "administering_body", "program_type", "acquisition_model",
         "age_min", "age_max", "gateway_program_id", "is_gateway",
         "is_means_tested", "means_tested_on", "eligible_diagnosis_categories",
@@ -189,6 +189,12 @@ programs (79 rows): one row per government program or legal mechanism.
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
   residents of that municipality — surface it only when the user's locale matches),
+  administering_tier (local_on only: region = delivered by the upper-tier service manager
+  region-wide, e.g. Peel TransHelp covers all of Peel; city = delivered by one lower-tier
+  municipality, e.g. Mississauga ActiveAssist; single_tier = a single-tier city like Toronto
+  or Hamilton that delivers at one level. Use it to route correctly within two-tier regions,
+  which INVERT which services sit at which tier — Peel keeps specialized transit regional,
+  Halton keeps it municipal),
   program_type (income_support / reimbursement_funding / tax_credit / savings_vehicle /
   service_eligibility_gateway / direct_service / education / legal_mechanism),
   acquisition_model (entitlement / discretionary_allocation / gateway), age_min/age_max
@@ -244,9 +250,29 @@ family in a lower-tier municipality, BRIDGE the locale for them — say "the Reg
 which Mississauga is part of" rather than a bare "Peel". Hamilton and Toronto, by contrast, are
 single-tier. NB the region/city service split is NOT uniform across two-tier regions: in PEEL
 the Region delivers the specialized transit + fare subsidy, but in HALTON specialized transit
-stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. Toronto's six former municipalities — North York,
+stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. (Prefer the
+program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
 subdivides by former municipality).
+
+GEOGRAPHY — how to think about WHICH region matters. Ontario has several different,
+non-coincident region systems; a family overlaps ~5 at once, so the crosswalk holds them as
+PARALLEL axes, not a hierarchy. What changes by geography is almost never WHETHER someone
+qualifies or HOW MUCH (federal + provincial programs are uniform province-wide) — it is only
+WHERE they apply / which office or front door: cmsm (Ontario Works, social housing, childcare
+subsidy), dso_region (adult developmental-disability intake), oh_athome_region (home-care
+intake). ctc_name and school_boards are PROVIDER/INSTITUTION pointers, not eligibility gates —
+in particular IEP is province-uniform (the school board is the delivery institution, the same
+standard everywhere), and a Children's Treatment Centre is the local provider a referral routes
+to (now often fronted by a SmartStart Hub). NOTE on home care: oh_athome_region uses the former
+LHIN names, but these are CURRENT — the 14 home-care areas consolidated into one agency (Ontario
+Health atHome, 2024) that still operates 14 branches on those boundaries; a family calls one
+number (1-833-515-1234) and is auto-routed by postal code. SEPARATELY, Ontario Health has its
+own SIX administrative regions (North East, North West, East, Central, Toronto, West) — these
+are a health-system PLANNING/FUNDING layer that families never apply to; they bind NO program
+here, so do not treat them as a locale. Beware that the 6 health regions, the 14 home-care
+areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
+different maps — do not cross-wire them.
 
 local_resources (65 rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
