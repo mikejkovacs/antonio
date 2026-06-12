@@ -51,6 +51,13 @@
 - **Fix if it reaches 3:** clarify the banned-arithmetic carve-out — quoting a statutory *maximum* is fine, but if you state it, present it as the program's stated max, not as your own rate×amount computation; default to quoting the formula.
 - **Clean-run note (v0.2, 26-test, 2026-06-03):** VC-3 did **not** recur — T16 stated HATC/credit context without the rate×cap computation. Evidence the v0.6 banned-arithmetic block continues to hold; no new strike.
 
+### VC-4 — performative "honest / honestly" framing (the LLM honesty tic)
+- **What:** Using **"honest" / "honestly" / "to be honest" / "here's the honest answer"** as a frame or self-descriptor. A recurring LLM tic (not specific to this prompt). To a human reader the word is a red flag: announcing honesty implies you're *not* being honest the rest of the time. A trustworthy voice never has to claim it — state the thing plainly and drop the meta-label. The replacement is almost always *nothing* (open directly with the substance).
+- **Severity:** Polish, but **owner-directed to fix** (2026-06-12) — NOT a watch-and-wait. The owner wants the word out of the vocabulary, so this overrides the three-strikes count (the log's "severity/owner-call can override the count" clause).
+- **Strikes / observations:**
+  - **1** — v0.7.2 / T30 (wait-time): opened "…so here's the **honest** answer, and a piece of good news that comes first." Tends to surface in declines and expectation-setting answers, where the model braces the reader.
+- **Fix (owner-directed; deferred to the next voice pass — the prompt is frozen this session for the answer-design + age-out scope only):** add `honest / honestly / to be honest / the honest answer` to the prompt's **Voice calibration → Banned phrases (business / corporate / performative)** list, with the note that the fix is to delete the framing, not substitute another word. Mirrored to the `tone-language-habits` memory do-not-use list. (Targets the *framing/self-descriptor* use; a rare legitimate sense like "an honest mistake" is not the target, but default to avoiding the word.)
+
 ---
 
 ## VC-1 clean-run note (v0.2, 26-test, 2026-06-03)
