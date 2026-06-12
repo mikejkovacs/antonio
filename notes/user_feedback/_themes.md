@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Caregiver | 1* | ✓ (problem/JTBD) | n/a (pre-build) | ✓ concept | 
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
-| Professional | 1 | ✓ (for herself) | ✓ intent | pending test |
+| Professional | 2 | ✓✓ (problem) | ✓ intent (Chris) | concept; pending test |
 
 *Gabe B. was a **pre-build discovery call** (June 1) — D/A/T read is concept/problem validation, not
 product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) — see his file's
@@ -16,11 +16,17 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 
 ## Emerging patterns
 *(what's repeating across calls — problem texture, reactions, objections)*
-- **Awareness precedes navigation** *(3/3 calls — strong).* People "don't know where to start,"
-  don't come in asking about benefits, often don't even know they exist — surfaced inconsistently by
-  whichever professional (worker / pharmacist / doctor / disease-org) they happen to meet. The gap
-  starts *higher up the funnel* than navigation. Now voiced by a **caregiver** too: at diagnosis "you
-  don't even know what you don't know." (Chris C., Lynn A., Gabe B.)
+- **Awareness precedes navigation** *(strong — 4 independent voices, 2 pros + a caregiver + an
+  adjacent).* People "don't know where to start," don't come in asking about benefits, often don't even
+  know they exist — surfaced inconsistently by whichever professional (worker / pharmacist / doctor /
+  disease-org) they happen to meet; **"there's no one place to go for everything."** The gap starts
+  *higher up the funnel* than navigation. Voiced by a **caregiver** too ("you don't even know what you
+  don't know"). (Chris C., Lynn A., Gabe B., Sophie P.)
+- **Task-list overwhelm — the failure mode Antonio must avoid.** A pro watches well-meaning school
+  staff hand a stressed parent the full to-do list and **"you can see them glaze over."** Strongest
+  case yet for *don't bombard / lead with the one next thing / progressive disclosure* → strong
+  evidence for [[answer-design-thread]] (fold into `notes/answer_design.md` in the tuning session).
+  (Sophie P.; reinforces Gabe B.)
 - **Bidirectional value is real pain — not just our framing.** A parent: at diagnosis "you just apply
   for everything" and waste money on programs you're unsure even apply. The **don't-over-apply /
   precision** side of the value prop is lived, not theoretical. (Gabe B.)
@@ -53,6 +59,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   gone to other things the family needed." — Mike A.
 - "You get a diagnosis, and you're not even sure what to do, so you just apply for everything. You end
   up wasting a lot of money on programs you're unsure if they qualify or if you should do it." — Gabe B.
+- "Someone at the school lays out everything you have to do — and you watch the parent, already
+  stressed, just glaze over." — Sophie P., school-board professional (18 yrs)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -60,6 +68,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - Send **Lynn A.** the URL; she'll forward to 2 named people (friend w/ MD son; her daughter) — follow up.
 - Email **Mike A.** a few questions he can use to probe the benefit-consultant industry; possible soft
   forward to his sister (wheelchair family).
+- Via **Sophie P.**: connect with **Leia** (Neil's mom — future caregiver call); look into **Partners
+  for Planning** + **Children's Treatment Network**; optionally send Sophie the URL.
 
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
@@ -99,3 +109,10 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Non-text formats (table)** — long text overwhelms some; a programs×wait×income×benefits×docs table
   may land better. Answer-shape item. Gabe also flagged it as *sometimes too verbose* and personally
   prefers short/to-the-point (a stated personal proclivity) — points the same way. (Gabe B.)
+- **Hospital parking subsidy = a missed benefit** — Sick Kids 2×/wk parking (~$40–70/wk) has a subsidy
+  a pro only later realized existed. **Coverage question:** do we know hospital/Sick Kids parking
+  assistance? May be at the edge of current Layer 1 scope — flag, don't assume. (Sophie P.)
+- **Orgs to investigate** — **Partners for Planning** (P4P) + **Children's Treatment Network** (CTN):
+  provider / awareness-channel candidates for `local_resources`. (Sophie P.)
+- **Equity/awareness** — least-organized + lower-income families *least* know what's available, yet
+  need it most = Antonio's highest-value users. (Sophie P.)
