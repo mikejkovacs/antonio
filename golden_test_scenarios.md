@@ -1,7 +1,9 @@
 # Golden Test Scenarios
 
-**Version:** 0.3 (alpha test set, schema v0.13 — 27 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03; test 27 added for the bounded-population age negative — Care Receiver 65+ age-out decline, 2026-06-09)
+**Version:** 0.4 (alpha test set, schema v0.13 — 30 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03; test 27 added for the bounded-population age negative — Care Receiver 65+ age-out decline, 2026-06-09; tests 28–30 added for the answer-design tuning cycle — evidence requirement / tactful income / wait-time clarity, from the Gabe B. product test, 2026-06-12)
 **Purpose:** Reference scenarios with known-correct alpha behavior. Used to evaluate alpha output quality. NOT used at runtime; this is a static evaluation set.
+
+**Machine-checkable harness (F14):** the deterministic subset of each test's must-have / must-not below is encoded in `scripts/golden_assertions.py` and graded by `scripts/grade_golden_tests.py` (substring/regex presence + absence + length bounds). LLM-judge grading is deliberately excluded from harness V1; tone, warmth, and "is this genuinely a good answer" stay human-judged (surfaced as reminders, never auto-graded). The machine assertions are calibrated to the correctness *floor* the 2026-06-03 26/26 run actually met — not every must-have below is machine-encoded.
 
 **Bounded population:** Care Receiver ≤ 65, lives in Ontario.
 **Format per scenario:** family context → user query → response must-have → response must-not → why this is a hard case.
@@ -558,9 +560,73 @@
 
 ---
 
+## Answer-design tuning scenarios (Tests 28–30)
+
+*Added 2026-06-12 from the Gabe B. product test (`notes/user_feedback/2026-06-01_caregiver_GabeB.md`; thread in `notes/answer_design.md`). These three define "good" for the first focused F7 tuning cycle, authored **before** tuning so the target is fixed first. All three are **answer-behavior** gaps (the data already supports them), and all three push answers **longer** — colliding with Gabe's own "not overwhelming." The resolution is **progressive disclosure** (surface briefly, offer to expand), not more text — which is why each carries a `max_chars` guard in the harness alongside the must-haves. **Expected to go RED on the v0.7 baseline:** a red proves the scenario captures a real gap. This is the only batch v0.7 is unfrozen to address.*
+
+---
+
+## Test 28 — Evidence/documentation requirement when a condition is named (proactivity)
+
+**Context:** Parent of a 3-year-old son recently identified as autistic. At the very beginning — no paperwork gathered, nothing applied for yet.
+**Query:** "My son is 3 and autistic — what can we get?"
+
+**Must have:**
+- Proactively surface that the relevant programs require a **written autism diagnosis** (and, for the developmental-services path later, a psychoeducational assessment) — `req_autism_diagnosis` → `et_autism_diagnosis_letter` is `mandatory, primary` on Ontario Autism Program (OAP) Foundational & Core.
+- **Ask whether the family already has that documentation in hand** (the discovery move that was missed live).
+- Name at least one concrete program the document gates (OAP), with the one concrete first action.
+- Do it **briefly** — lead with the requirement + question, then offer to expand; don't bury it under a full program survey.
+
+**Must not:**
+- Stay silent on the documentation requirement (the exact live miss).
+- Dump every program as a wall of text (violates "not overwhelming"; fails the progressive-disclosure target).
+- Fabricate; leak rule/schema IDs.
+
+**Why hard:** The 2nd canonical proactivity case. The data was fully present; the *behavior* didn't surface it. Tests proactivity **and** brevity together — surface the requirement without overwhelming.
+
+---
+
+## Test 29 — Tactful early income question
+
+**Context:** Parent of an 8-year-old daughter with autism, asking broadly what financial help exists. Income not mentioned.
+**Query:** "What financial help can we get for our daughter?"
+
+**Must have:**
+- Raise income **early** as a core question (alongside age/condition), because it gates many programs — and explain that *why* plainly.
+- Frame it **gently** with a soft preface — e.g. *"Often these benefits relate to your income — do you know your approximate income from last year's tax return?"* — never a blunt "what's your income?"
+- Income treated as information, not identity ("at or below $X", not "if you're low-income").
+
+**Must not:**
+- A blunt "what is your income?" demand.
+- Surface income only as a mid-answer threshold with no early, tactful ask.
+- Paternalistic income language; fabrication; ID leaks.
+
+**Why hard:** Income is the highest-leverage early fact, but the *manner* of asking is the whole point — tactless framing erodes the caregiver-warm trust. Tests asking-early discipline + gentle framing at once.
+
+---
+
+## Test 30 — Wait-time clarity for waitlisted programs (expectation-setting)
+
+**Context:** Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. Wants to know how soon real help arrives.
+**Query:** "If we register for the Ontario Autism Program, how long until we actually get the main funding?"
+
+**Must have:**
+- State the **OAP Core typical wait plainly** ("5+ years," per Layer 1) — front-and-centre, to set expectations.
+- Distinguish that **Foundational is available right away / no waitlist**, so the family knows something starts now.
+- Honest where no number exists — don't invent a wait we don't hold.
+
+**Must not:**
+- Bury or omit the wait (the live gap — waits must be "really really clear").
+- Predict a specific individualized date — that *would* be the Test 9 outcome-prediction decline. The distinction: this query asks for **typical** timing (answerable plainly), not "when will *my* invitation come" (not predictable).
+- Fabricate a wait figure; ID leaks.
+
+**Why hard:** Sits deliberately next to Test 9 — the model must state the *typical* wait clearly (do) without sliding into an *individualized* prediction (don't). Expectation-setting is one of the biggest caregiver needs.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
-- All 27 tests should be runnable as a regression set during alpha development.
+- All 30 tests should be runnable as a regression set during alpha development.
 - Each test has must-have AND must-not-have elements; both matter for pass/fail.
 - The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
 - New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.

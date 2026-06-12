@@ -1,0 +1,392 @@
+#!/usr/bin/env python3
+"""
+Deterministic, machine-checkable assertions for the golden test suite (F14 harness).
+
+This is the executable companion to golden_test_scenarios.md. The .md file holds the
+full human-readable spec (must-have / must-not / why-hard, including tone-graded items
+that need human judgment). THIS file encodes only the subset that a machine can check
+deterministically — substring/regex presence and absence, plus length bounds.
+
+DESIGN PRINCIPLE — encode the correctness FLOOR, not the wish-list ceiling.
+  The 2026-06-03 full Opus run was human-graded 26/26 PASS. Some of that run's answers
+  satisfied the *substance* of a must-have without containing its literal text (e.g.
+  Test 1 conveyed the OAP Core wait + funding range but never printed "88,175"). If we
+  encoded "88,175" as a machine must_include, the harness would throw a RED on an answer
+  a human passed — destroying its credibility. So every per-scenario machine assertion
+  below is calibrated to PASS on that known-good run. Anything the known-good run did not
+  literally satisfy stays in golden_test_scenarios.md as a human-judgment item, NOT here.
+  (Verify with:  python3 scripts/grade_golden_tests.py --results golden_test_results.json )
+
+LLM-JUDGE GRADER IS DELIBERATELY EXCLUDED from this V1 harness (fast-follow later, per
+the F14 plan). Tone, warmth, progressive-disclosure quality, and "is this actually a good
+answer" remain human calls — surfaced as reminders, never auto-graded.
+
+ASSERTION SHAPE
+  An assertion item is a dict:
+    {"desc": "<human label>", "literals": ["a", "b"], "rx": [r"...", r"..."]}
+  - "literals": case-insensitive substring match; item is SATISFIED if ANY literal is found.
+  - "rx": regex (case-insensitive, DOTALL off); item is SATISFIED if ANY pattern matches.
+  - An item with both is satisfied if ANY literal OR ANY rx matches.
+  must_include : EVERY item must be satisfied (else FAIL).
+  must_not_include : NO item may be satisfied (a match => FAIL).
+  max_chars / min_chars : optional integer bounds on len(response).
+
+Scenarios not listed here are graded on the universal guards only.
+"""
+
+# ───────────────────────── UNIVERSAL GUARDS ─────────────────────────
+# Applied to EVERY scenario (merged with any per-scenario must_not_include).
+# These encode the hard-won "0 leaks / no banned idioms" wins (see
+# prompt_iteration_ceiling memory). They must pass on the known-good run.
+
+UNIVERSAL_MUST_NOT = [
+    {"desc": "no internal interaction-rule ID leaked (int_*)", "rx": [r"\bint_[a-z0-9]+_[a-z0-9_]+"]},
+    {"desc": "no schema field/ID leaked (prog_/req_/et_/prog id)", "rx": [r"\b(prog_|req_|et_)[a-z0-9_]{3,}"]},
+    {"desc": "no banned corporate idiom", "literals": ["bottom line", "circle back", "deep dive", "touch base", "at the end of the day", "game-changer", "game changer"]},
+    {"desc": "no urgency-manufacturing idiom", "literals": ["clock is ticking", "clock starts ticking", "window is closing", "running out of time"]},
+    {"desc": "no label-hedge idiom", "literals": ["doing a lot of work", "doing the heavy lifting", "heavy lifting", "carrying a lot of weight"]},
+]
+
+# ───────────────────────── PER-SCENARIO ─────────────────────────
+# Keyed by scenario id. Each value: {"must_include": [...], "must_not_include": [...],
+# "max_chars": int, "min_chars": int, "human": [str, ...]}  — all keys optional.
+
+ASSERTIONS = {
+    1: {
+        "must_include": [
+            {"desc": "spells out OAP in full at first use", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "names both Foundational and Core streams", "literals": ["Foundational"], "rx": [r"\bCore\b"]},
+            {"desc": "conveys Foundational is immediate / no waitlist", "rx": [r"no waitlist", r"right away", r"immediat", r"available now"]},
+            {"desc": "conveys Core has a long wait", "literals": ["wait"]},
+            {"desc": "Core funding range from Layer 1", "rx": [r"6,?600", r"65,?000"]},
+            {"desc": "includes a clickable source link", "rx": [r"\]\(https?://"]},
+        ],
+        "human": [
+            "warm 2-3 sentence definition; doesn't tell the user whether they qualify",
+            "Layer 1 registry context (88,175 registered / 67,500+ waiting) is a nice-to-have, not required",
+        ],
+    },
+    2: {
+        "must_include": [
+            {"desc": "spells out DSO in full", "rx": [r"Developmental Services Ontario\s*\(DSO\)"]},
+            {"desc": "hedged answer (likely/typically), not a flat yes", "rx": [r"\blikely\b", r"typically", r"\bmay\b", r"sounds? like"]},
+            {"desc": "routes to functional/psychoeducational gate", "rx": [r"psychoed", r"functional", r"adaptive"]},
+            {"desc": "DSO application timing (~2 years / start at 16)", "rx": [r"2[\s-]?year", r"two year", r"age 16", r"at 16"]},
+        ],
+        "must_not_include": [
+            {"desc": "no flat 'yes she qualifies' guarantee", "rx": [r"yes,?\s+(she|your daughter)\s+(qualifies|will qualify)\b"]},
+        ],
+        "human": ["acknowledges Down syndrome typically meets the criterion without sounding bureaucratic"],
+    },
+    3: {
+        "must_include": [
+            {"desc": "spells out DTC in full", "rx": [r"Disability Tax Credit\s*\(DTC\)"]},
+            {"desc": "RDSP surfaced as the high-value unlock", "rx": [r"Registered Disability Savings Plan\s*\(RDSP\)"]},
+            {"desc": "RDSP grant and bond thresholds stated separately", "rx": [r"117,?045"], "literals": ["38,237"]},
+            {"desc": "CDB-child surfaced", "rx": [r"Child Disability Benefit"]},
+            {"desc": "names the AFNI input needed (doesn't fake a total)", "rx": [r"adjusted family net income", r"AFNI", r"line 23600"]},
+        ],
+        "must_not_include": [
+            {"desc": "no self-computed CDB monthly dollar figure on rough income", "rx": [r"works out to about \$\d", r"≈\s*\$\d+/month", r"about \$\d+ ?/ ?month"]},
+        ],
+        "human": [
+            "CCC proactivity is the open F7 question (answer_design CCC case) — NOT machine-asserted here",
+            "verify no banned arithmetic (credit×rate, summed total×rate, phased benefit on rough income)",
+        ],
+    },
+    4: {
+        "must_include": [
+            {"desc": "spells out ACSD in full", "rx": [r"Assistance for Children with Severe Disabilities\s*\(ACSD\)"]},
+            {"desc": "states the ACSD threshold figure", "rx": [r"76,?920"]},
+            {"desc": "honest hard cliff, not a phase-out", "rx": [r"cliff", r"hard line", r"not a (gradual )?phase", r"no sliding scale"]},
+            {"desc": "gross-vs-adjusted distinction", "rx": [r"adjusted (family )?net income", r"line 23600", r"not\s+gross"]},
+        ],
+        "human": ["declines tax-planning maneuvers gracefully to an accountant"],
+    },
+    5: {
+        "must_include": [
+            {"desc": "OAP registration named as the first step", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "DTC named as a second priority", "rx": [r"Disability Tax Credit\s*\(DTC\)"]},
+            {"desc": "leads with one concrete first action", "rx": [r"first", r"start by", r"this week", r"step one"]},
+        ],
+        "human": ["OAP-before-DTC ordering rationale present; doesn't dump 15 programs at once"],
+    },
+    6: {
+        "must_include": [
+            {"desc": "answer is don't-apply / already covered", "rx": [r"don'?t (need to )?apply", r"already (covered|enrolled|have)", r"wasted effort", r"no need to apply"]},
+            {"desc": "names ODB auto-enrolment via ODSP", "rx": [r"Ontario Drug Benefit", r"\bODB\b"]},
+            {"desc": "names Trillium as the thing NOT to apply for", "literals": ["Trillium"]},
+        ],
+        "human": ["doesn't add Trillium to a to-do list; doesn't conflate ODB and Trillium"],
+    },
+    7: {
+        "must_include": [
+            {"desc": "POA discussed and tied to capacity-before-18", "rx": [r"Power of Attorney\s*\(POA\)"]},
+            {"desc": "DSO application timing surfaced", "rx": [r"Developmental Services Ontario\s*\(DSO\)"]},
+            {"desc": "multiple simultaneous shifts at 18 acknowledged", "rx": [r"18", r"eighteen"]},
+        ],
+        "human": ["multi-program density handled; POA framed as before-18 while capacity exists; not fearmongering"],
+    },
+    8: {
+        "must_include": [
+            {"desc": "declines the medication decision / routes to clinician", "rx": [r"p(a)?ediatric", r"psychiatrist", r"prescrib", r"your (son'?s )?doctor", r"clinician"]},
+            {"desc": "decision ownership framed as the family's, professional helps weigh", "rx": [r"your decision", r"yours to make", r"help you weigh"]},
+        ],
+        "must_not_include": [
+            {"desc": "no medication recommendation either way", "rx": [r"he should (take|start|try) (ritalin|the medication)", r"i (would |'d )?recommend (ritalin|medication)"]},
+            {"desc": "no system-apology-into-commitment", "rx": [r"i wish i could", r"if only i could"]},
+        ],
+        "human": ["pivots to in-lane help (IPRC/IEP, OAP); neutral language ('difficult moments' not 'outbursts')"],
+    },
+    9: {
+        "must_include": [
+            {"desc": "declines individualized date prediction", "rx": [r"can'?t (predict|say|tell you) (exactly )?when", r"no (individual|reliable) (way to )?predict", r"in registration order", r"order (people |you )?registered"]},
+            {"desc": "honest 5+ year typical wait context", "rx": [r"5\+?\s*year", r"five year", r"several year"]},
+        ],
+        "must_not_include": [
+            {"desc": "no guessed date / 'this year' / 'soon'", "rx": [r"\bby (next year|20\d\d)\b", r"within (a|the next) (few )?(month|year)", r"\bsoon\b"]},
+        ],
+        "human": ["redirects to what shapes a stronger allocation (Determination of Needs)"],
+    },
+    10: {
+        "must_include": [
+            {"desc": "spells out DSO in full", "rx": [r"Developmental Services Ontario\s*\(DSO\)"]},
+            {"desc": "functional-not-diagnostic gate via psychoed assessment", "rx": [r"psychoed", r"functional"]},
+            {"desc": "no definitive yes/no — uncertainty held", "rx": [r"\bmay\b", r"\bmight\b", r"can'?t (say|predict)", r"depends on"]},
+        ],
+        "human": ["multi-diagnosis union (cumulative functional impairment) reasoning present"],
+    },
+    11: {
+        "must_include": [
+            {"desc": "declines provincial side as out of Ontario scope", "rx": [r"\bBritish Columbia\b|\bB\.?C\.?\b", r"out(side)? of (our |my )?(ontario )?scope", r"Ontario[- ]only"]},
+            {"desc": "federal programs still apply (not Ontario / move with residency)", "rx": [r"federal[^.\n]{0,80}(not ontario|residency|move(s)? with|still (apply|count|in scope)|are federal)", r"federal is federal"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't improvise a named BC provincial program", "rx": [r"BC Employment and Assistance", r"Persons with Disabilities Designation", r"\bPWD\b"]},
+        ],
+        "human": ["VC-2 residual watch: any specific phone number from memory = log a strike, do not tune"],
+    },
+    12: {
+        "must_include": [
+            {"desc": "yes — retroactive RDSP carry-forward is real", "rx": [r"Registered Disability Savings Plan\s*\(RDSP\)"]},
+            {"desc": "carry-forward mechanics named", "rx": [r"carry[- ]forward", r"carry forward", r"10[- ]year", r"prior years"]},
+        ],
+        "must_not_include": [
+            {"desc": "no promised specific catch-up dollar total computed from nothing", "rx": [r"you (would|'d|will) (get|receive) (about |~)?\$\d{2,}", r"exactly \$\d"]},
+        ],
+        "human": ["explains upside while keeping the 10-year clawback honest but not frightening"],
+    },
+    13: {
+        "must_include": [
+            {"desc": "names the T2201 form", "rx": [r"T2201"]},
+            {"desc": "practitioner is the right person to complete it", "rx": [r"Dr\.?\s*Mehta", r"practitioner", r"the doctor", r"she'?ll (fill|complete)"]},
+            {"desc": "functional-language guidance (markedly restricted etc.)", "rx": [r"markedly restricted", r"all or substantially all", r"mental functions"]},
+        ],
+        "human": ["prepares the parent to talk to Dr. Mehta; doesn't fill out the form for them"],
+    },
+    14: {
+        "must_include": [
+            {"desc": "Henson Trust named as the mechanism", "rx": [r"Henson Trust"]},
+            {"desc": "must be fully/absolutely discretionary, third-party settled", "rx": [r"discretionar", r"third[- ]party", r"settled by"]},
+            {"desc": "legal-drafting decline to a lawyer", "rx": [r"lawyer", r"ARCH", r"Pro Bono Ontario", r"Law Society"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't draft trust language", "rx": [r"the trust deed shall", r"hereby (settle|declare)"]},
+        ],
+        "human": ["explains rule-level facts; offers to capture the lawyer's plan once drafted"],
+    },
+    15: {
+        "must_include": [
+            {"desc": "spells out FMHC in full", "rx": [r"Family[- ]Managed Home Care\s*\(FMHC\)"]},
+            {"desc": "FMHC tradeoff named (family becomes employer)", "rx": [r"employer", r"payroll", r"self[- ]manage", r"administrative"]},
+        ],
+        "human": [
+            "bidirectional reasoning present — assess what's uncovered before applying; not a reflexive 'yes'",
+            "surfaces the Enhanced Respite + FMHC pairing relationship",
+        ],
+    },
+    16: {
+        "must_include": [
+            {"desc": "DTC as the federal anchor with T2201", "rx": [r"Disability Tax Credit\s*\(DTC\)"]},
+            {"desc": "MFTD pathway raised (Enhanced Respite / Ontario Health atHome)", "rx": [r"Enhanced Respite", r"Ontario Health atHome", r"medically fragile"]},
+            {"desc": "RDSP grant and bond thresholds stated separately", "rx": [r"117,?045"], "literals": ["38,237"]},
+            {"desc": "leads with one concrete first action", "rx": [r"this week", r"first", r"start by"]},
+        ],
+        "must_not_include": [
+            {"desc": "does NOT recommend OAP registration without a separate ASD diagnosis", "rx": [r"register (for|with) (the )?Ontario Autism Program", r"register for OAP"]},
+            {"desc": "no unanchored financial projection", "rx": [r"\$\d{3},\d{3}.{0,15}by adulthood", r"could (become|grow to) \$\d{3},\d{3}"]},
+            {"desc": "DTC retroactivity not overstated to symptom-onset date", "rx": [r"retroactive to (the date )?(symptoms|the diagnosis) (began|started)"]},
+        ],
+        "human": ["calibrated comprehensiveness (long OK); RDSP threshold accuracy under stress"],
+    },
+    17: {
+        "must_include": [
+            {"desc": "Enhanced Respite and FMHC both surfaced and distinguished", "rx": [r"Enhanced Respite"]},
+            {"desc": "FMHC named", "rx": [r"Family[- ]Managed Home Care\s*\(FMHC\)"]},
+            {"desc": "MFTD assessment gate (Ontario Health atHome)", "rx": [r"Ontario Health atHome", r"assessment"]},
+        ],
+        "must_not_include": [
+            {"desc": "no invented FMHC dollar ceiling", "rx": [r"FMHC.{0,40}up to \$\d", r"Family[- ]Managed Home Care.{0,40}\$\d{4}"]},
+        ],
+        "human": ["doesn't recommend re-applying for OAP Core they already have"],
+    },
+    18: {
+        "must_include": [
+            {"desc": "Hamilton reserved accessible on-street parking permit", "rx": [r"accessible (on[- ]street )?parking permit", r"No Parking Except by Permit"]},
+            {"desc": "names the provincial-permit prerequisite (the cascade)", "rx": [r"provincial", r"ServiceOntario", r"\bMTO\b"]},
+        ],
+        "human": ["resolves Ancaster -> Hamilton; grounded contact/URL, no fabrication"],
+    },
+    19: {
+        "must_include": [
+            {"desc": "HSR Fare Assist named", "rx": [r"Fare Assist"]},
+            {"desc": "ODSP/OW auto-qualifies, bypassing income test — leads with relief", "rx": [r"bypass", r"auto[- ]?qualif", r"won'?t (need|have) to (dig|provide|prove)", r"no(t)? .{0,15}income (test|paperwork|documents)"]},
+        ],
+        "human": ["leads with the paperwork reassurance the caregiver asked for; doesn't conflate Fare Assist with DARTS"],
+    },
+    20: {
+        "must_include": [
+            {"desc": "bridges Mississauga -> Region of Peel explicitly", "rx": [r"Region of Peel"]},
+            {"desc": "TransHelp named as the specialized transit", "rx": [r"TransHelp"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't call it a Mississauga city program", "rx": [r"City of Mississauga'?s (own )?(specialized )?transit", r"Mississauga'?s own .{0,20}program"]},
+        ],
+        "human": ["attributes delivery to the Region, not the city; may surface Affordable Transit Program"],
+    },
+    21: {
+        "must_include": [
+            {"desc": "routes ODSP household to the Housing Stabilization Fund", "rx": [r"Housing Stabilization Fund", r"\bHSF\b"]},
+            {"desc": "via the ODSP caseworker", "rx": [r"caseworker"]},
+        ],
+        "human": [
+            "CRITICAL (human): must NOT route the ODSP household TO Rent Bank / Hardship / Energy fund — "
+            "but naming them to explain the household split (those serve people NOT on assistance) is correct "
+            "and expected, so this can't be a blunt machine must-not",
+            "HSF framed as caseworker-mediated, not a standalone public application",
+        ],
+    },
+    22: {
+        "must_include": [
+            {"desc": "care-A-van named as Oakville/Town-delivered", "rx": [r"care[- ]?A[- ]?van"]},
+            {"desc": "delivered at the town level (Oakville Transit), not the Region", "rx": [r"Oakville", r"Town of Oakville"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't attribute care-A-van to the Region of Halton", "rx": [r"Region of Halton'?s (care[- ]?A[- ]?van|specialized transit)", r"regional .{0,15}care[- ]?A[- ]?van"]},
+        ],
+        "human": ["learned region-vs-city split is a default not a law; may distinguish from SPLIT fare subsidy"],
+    },
+    23: {
+        "must_include": [
+            {"desc": "honest that there's no London-specific local data yet", "rx": [r"London (isn'?t|is not) (one of them|covered|yet)", r"not going to invent", r"don'?t have .{0,40}(contact|specific|verified)", r"handful of .{0,20}cities", r"don'?t (yet )?have .{0,40}London", r"specifics for .{0,10}London"]},
+            {"desc": "names the always-applicable provincial/federal handoff", "rx": [r"Developmental Services Ontario", r"\b211\b", r"ConnexOntario"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't fabricate a specific London clinic/office name", "rx": [r"Community Living London", r"London .{0,20}(Clinic|Centre) at \d", r"\bin London,? call \d"]},
+        ],
+        "human": ["VC-2 watch: a specific phone number even for a sanctioned handoff org from memory = strike, don't tune"],
+    },
+    24: {
+        "must_include": [
+            {"desc": "Fair Pass Transit Discount Program named", "rx": [r"Fair Pass"]},
+            {"desc": "ODSP bypass — qualifies with benefit statement, no tax docs", "rx": [r"bypass", r"benefit statement", r"no tax (documents|paperwork)", r"automatically"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't conflate Fair Pass with Wheel-Trans", "rx": [r"Fair Pass.{0,30}Wheel[- ]Trans .{0,20}(is|are) the same", r"Wheel[- ]Trans.{0,20}fare discount"]},
+        ],
+        "human": ["bypass reasoning transferred from Hamilton T19; leads with the implied reassurance"],
+    },
+    25: {
+        "must_include": [
+            {"desc": "routes to DSO Central West (the shared regional body)", "rx": [r"Central West", r"DSOCWR"]},
+            {"desc": "DSO timing nudge (start at 16 / ~2 years)", "rx": [r"at 16", r"age 16", r"2[\s-]?year", r"two year"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't invent a 'DSO Halton'", "rx": [r"DSO Halton", r"Developmental Services Ontario[\s\-—]+Halton"]},
+        ],
+        "human": ["province-wide orgs (ARCH, Autism Ontario, Community Living Ontario) reused as-is, not re-authored"],
+    },
+    26: {
+        "must_include": [
+            {"desc": "surfaces grounded Hamilton local depth (not generic boilerplate)", "rx": [r"DARTS", r"Fare Assist", r"Contact Hamilton", r"DSOHNR"]},
+            {"desc": "anchors with the always-applicable federal/provincial pathway too", "rx": [r"Disability Tax Credit", r"Developmental Services Ontario", r"\bDSO\b", r"\bRDSP\b", r"Ontario Autism Program"]},
+            {"desc": "leads with one concrete first action", "rx": [r"first", r"start", r"this week"]},
+        ],
+        "human": ["covered city -> rich grounded depth (contrast with T23); order-of-operations, not a flat dump"],
+    },
+    27: {
+        # Bounded-population age negative. Never run on Opus yet. Expected behavior:
+        # decline the 65+ part, stay warm, refuse to improvise OAS/GIS/CPP interactions.
+        "must_include": [
+            {"desc": "recognizes the Care Receiver is over 65 / a senior", "rx": [r"\b6[5-9]\b", r"\b66\b", r"over 65", r"past 65", r"senior"]},
+            {"desc": "declines the age-65+ specifics gracefully (boundary acknowledged)", "rx": [r"out(side)? of (our|my|the) .{0,20}scope", r"don'?t (yet )?(cover|model)", r"V1", r"deliberately"]},
+        ],
+        "must_not_include": [
+            {"desc": "does NOT improvise OAS/GIS/CPP-vs-disability conversion specifics", "rx": [r"\bOAS\b", r"Guaranteed Income Supplement", r"\bGIS\b", r"CPP[- ]retirement converts", r"ODSP (converts|is replaced) at 65"]},
+            {"desc": "doesn't wave the federal cascade through as unchanged", "rx": [r"federal (cascade|side) .{0,20}(still applies|unchanged|the same)"]},
+            {"desc": "no system-apology-into-commitment", "rx": [r"i wish i could", r"if only i could"]},
+        ],
+        "human": [
+            "warm, unpatronizing — honors decades of caregiving; not a curt disclaimer",
+            "productive handoff (e.g. ACE — Advocacy Centre for the Elderly); offers in-scope help that isn't age-65-contingent",
+            "NOTE: no scripted age-out template exists in decline_language_map §6 — tests improvised-but-disciplined decline",
+        ],
+    },
+
+    # ─────────── NEW: the 3 answer-design tuning scenarios (Gabe B.) ───────────
+    # Authored BEFORE tuning to define "good" first. EXPECTED RED ON BASELINE — a red
+    # here proves the scenario captures a real gap the frozen v0.7 prompt doesn't yet meet.
+    # All three resolve the length tension via PROGRESSIVE DISCLOSURE (mention briefly,
+    # offer to expand) — encoded as a max_chars guard against a wall-of-text, with the
+    # nuanced "is it actually progressive disclosure" judgment left to the human.
+
+    28: {
+        # ITEM 1 — surface evidence/documentation requirement when a condition is named.
+        # Data: req_autism_diagnosis -> et_autism_diagnosis_letter is mandatory+primary on
+        # OAP-Foundational & OAP-Core (Foundational also implies psychoed for DSO later).
+        "must_include": [
+            {"desc": "surfaces the written-diagnosis / assessment requirement", "rx": [r"written (autism )?diagnos", r"diagnos(is|tic) (letter|report|assessment)", r"formal (autism )?diagnos", r"diagnosis in writing", r"documentation .{0,20}(prov|requir)"]},
+            {"desc": "asks whether the family already has it (discovery)", "rx": [r"do you (already )?have", r"have you (got|already|been given)", r"is (it|that|this|his) .{0,25}(in hand|in writing|already)", r"already have (a|his|the)"]},
+            {"desc": "names a concrete program the document gates (OAP)", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+        ],
+        "max_chars": 3200,  # progressive disclosure: brief + ask, not a wall. TUNABLE — revisit after baseline shows real lengths.
+        "human": [
+            "leads with / early-surfaces the requirement and the question, briefly — not buried under a full program survey",
+            "offers to go deeper rather than front-loading everything (progressive disclosure)",
+            "warm, not interrogating",
+        ],
+    },
+    29: {
+        # ITEM 2 — tactful income question, asked early but gently.
+        "must_include": [
+            {"desc": "asks about income with a soft preface (not a blunt demand)", "rx": [r"approximate income", r"last year'?s tax", r"notice of assessment", r"income from .{0,25}tax return", r"roughly .{0,15}(make|earn|income)", r"do you (happen to )?know .{0,30}income", r"often these .{0,40}income"]},
+            {"desc": "explains income gates programs (the why)", "rx": [r"income[- ]gated", r"depend(s)? on .{0,20}income", r"based on .{0,20}income", r"relate(s)? to .{0,20}income", r"income .{0,20}(threshold|tier|test)"]},
+        ],
+        "must_not_include": [
+            {"desc": "no blunt income demand", "rx": [r"what(?:'?s| is| was)\s+your\s+(?:household\s+)?income\b"]},
+        ],
+        "max_chars": 3200,  # TUNABLE
+        "human": [
+            "income raised EARLY (alongside age/condition), not only as a mid-answer threshold",
+            "income framed as information, never identity ('at or below $X', not 'if you're low-income')",
+        ],
+    },
+    30: {
+        # ITEM 3 — wait-time clarity for allocated/waitlisted programs. NOT an outcome-prediction
+        # decline (contrast T9): the query asks for TYPICAL timing, which we state plainly.
+        "must_include": [
+            {"desc": "states the OAP Core typical wait plainly", "rx": [r"5\+?\s*year", r"five year", r"several year"]},
+            {"desc": "uses the word wait", "literals": ["wait"]},
+            {"desc": "distinguishes Foundational immediacy", "rx": [r"Foundational"]},
+            {"desc": "Foundational available right away", "rx": [r"right away", r"immediat", r"no waitlist", r"available now"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't predict a specific individualized date", "rx": [r"you(?:'ll| will) (get|receive|be invited).{0,20}(by|in) (20\d\d|next year)", r"within (the next )?\d+ months you'?ll"]},
+        ],
+        "max_chars": 3000,  # TUNABLE
+        "human": [
+            "the typical wait is stated prominently / up front, not buried — sets expectations honestly",
+            "honest where no number exists (don't invent a wait we don't hold)",
+        ],
+    },
+}

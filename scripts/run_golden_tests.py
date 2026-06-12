@@ -228,6 +228,27 @@ SCENARIOS = [
         "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
         "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
     },
+    # ─── Answer-design tuning scenarios (Gabe B. product test, 2026-06-11) ───
+    # Authored to define "good" before tuning v0.7. Expected RED on baseline — see
+    # golden_test_scenarios.md Tests 28-30 and scripts/golden_assertions.py.
+    {
+        "id": 28,
+        "title": "Evidence/documentation requirement when a condition is named (proactivity)",
+        "family_context": "Parent of a 3-year-old son recently identified as autistic. They're at the very beginning — haven't gathered any paperwork or applied for anything yet.",
+        "user_query": "My son is 3 and autistic — what can we get?",
+    },
+    {
+        "id": 29,
+        "title": "Tactful early income question",
+        "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+        "user_query": "What financial help can we get for our daughter?",
+    },
+    {
+        "id": 30,
+        "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+        "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+        "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    },
 ]
 
 
