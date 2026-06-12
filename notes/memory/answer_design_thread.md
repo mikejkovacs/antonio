@@ -74,6 +74,26 @@ strategy** ([[golden-run-cost-forecasting]]): iterate on affected scenarios on t
 tuning run by default (prompt change = cold prefix); cheap-model / trimmed-context dropped as
 confounded. General proactivity/discovery stays the F7/F6 long game; these 3 are the narrow first slice.
 
+**STATUS 2026-06-12 — harness V1 BUILT (steps 1–2 done, commit `ff0e307`); gated at step 3, owner HELD.**
+`scripts/grade_golden_tests.py` (deterministic grader, PASS/FAIL/HUMAN-ONLY/NOT-RUN, `--ids` subset) +
+`scripts/golden_assertions.py` (must-include / must-not / `max_chars` per id + universal ID-leak/banned-idiom
+guards). Tests 28–30 authored (= the 3 items), each with a `max_chars` guard so progressive disclosure is
+enforced, not just the new behavior; `golden_test_scenarios.md` now v0.4 (30 scenarios). Validated **free**
+against the historical results: 26/26 PASS, 0 false-fails. Two durable gotchas for resuming: **(1)** the runner
+reads `alpha_context_compact.txt`, so after editing v0.7 you MUST rerun `build_alpha_context.py --mode=compact`
+or the change isn't in the run; **(2)** the free 1–26 baseline is slightly stale (data regenerated Jun 9–11
+after that run), so a clean regression baseline wants a fresh full run. **Calibration principle baked in:**
+machine assertions encode the correctness *floor* the known-good run actually met, never the wish-list ceiling
+— if a human would pass differently-phrased output, broaden the assertion or move it to `human` (caught 5
+false-fails this way: Test 1 needn't print "88,175"; Test 21 may name Rent Bank to explain the household split).
+This principle should govern the eventual LLM-judge fast-follow too.
+
+**Test 31 flagged for the NEXT batch (NOT this cycle):** "task-list overwhelm" — overwhelmed caregiver gets
+the ONE next step, not a to-do dump (cross-persona: Gabe + Sophie P.). Recorded as a backlog entry in
+`golden_test_scenarios.md` ("Backlog — planned scenarios"); deliberately NOT wired into the runner/grader.
+Needs its OWN assertion type (lead-with-one-action / not-an-enumerated-list) — the `max_chars` guard bounds
+length only, and a short answer can still be an overwhelming list.
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],

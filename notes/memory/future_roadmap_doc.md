@@ -13,6 +13,13 @@ Created 2026-06-11. Before this, forward items were scattered across `mvp_build_
 
 **F5 = the external-data milestone** added per owner request: a bounded research pass surveying programmatic public data sources, aligning each to a Layer-1 job + user value, and prioritizing — outcome may be "none" or "some." Sits before the next expansion wave.
 
+**F14 status (2026-06-12):** harness **V1 SHIPPED** (commit `ff0e307` — `scripts/grade_golden_tests.py` +
+`scripts/golden_assertions.py`). The F14 row in `notes/roadmap.md` now carries the consolidated **"deferred
+to harness V2 (fast-follow)"** list — that's the single home for everything left out of V1: LLM-judge,
+structural/shape assertions (needed for backlog Test 31), single-source-of-truth for scenarios, run-to-run
+regression diff, `max_chars` recalibration. (Test *cases* to add live separately in the `golden_test_scenarios.md`
+"Backlog" section, e.g. Test 31 — a scenario is not a harness feature.)
+
 **Ordering is a hypothesis, not a commitment.** When an item is pulled forward, that's when its real scope/acceptance criteria/requirements get written; the doc just keeps the map and rough sequence. Living doc — add/promote/re-order freely.
 
 Related: [[antonio-wedge-and-longterm-roadmap]], [[mvp-definition]], [[region-structure-audit]] (source of R6 + F5 context).
