@@ -1,5 +1,12 @@
 # Next session — Layer 1 geographic STRUCTURE audit
 
+> **✅ DONE / OBSOLETE (2026-06-11). Do not re-run.** This audit was run to conclusion: the multi-axis
+> geography model was **affirmed** (data sound as-is); minor wording/structure updates implemented
+> (R1–R5, commit `5996ae8`; R6 deferred). Outcome + findings: `notes/region_structure_audit.md`;
+> summary in memory `region-structure-audit`. This prompt is kept for history only.
+
+---
+
 *Copy this **entire document** and paste it as your first message in a fresh session — that's the whole
 prompt, nothing else needed. It is a focused audit of how Antonio's Layer 1 models **geography /
 regions** — a structural question, NOT a content-correctness pass and NOT about adding programs.*

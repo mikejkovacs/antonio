@@ -8,8 +8,9 @@ administrative regions" with a federal → provincial → regional health-fundin
 Receiver ≤ 65, physical or developmental disability ([[v1-population-bounds]]).
 **Method:** source-grounded multi-agent pass — one agent per administrative geography, each finding
 adversarially verified against authoritative `.ca` sources (run `wf_0254e99f-81a`, 14 agents).
-**Status:** findings + recommendation. **No `schema.md` / data edits made — awaiting owner sign-off
-on the recommended changes.**
+**Status:** ✅ **DONE (2026-06-11).** Recommendation accepted; **R1–R5 wording/structure updates
+implemented** (commit `5996ae8`, incl. `administering_tier`), **R6 deferred**. The underlying **data
+was sound as-is** — no data-value corrections were needed.
 
 ---
 

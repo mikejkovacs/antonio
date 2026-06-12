@@ -38,15 +38,16 @@ good direction, actionable quick-win, and the **discovery muscle visibly worked*
 partial info). Surfaced concrete answer-design gaps that became the [[answer-design-thread]]'s first
 tuning cycle (see below).
 
-**Two active downstream threads now queued (each has a ready next-session prompt):**
+**One queued downstream thread (ready next-session prompt):**
 1. **Answer-design tuning — the 3 narrow items** (from Gabe's product test): surface evidence/document
    requirements · tactful income question · wait-time clarity. Build the F14 eval harness → baseline →
    cheap iteration → gated Opus validation. Prompt: `notes/next_session_answer_design_tuning.md`. See
    [[answer-design-thread]], [[golden-run-cost-forecasting]] (cost strategy), roadmap F7 + F14.
-2. **Layer 1 geographic STRUCTURE audit** (triggered by Lynn A.): our municipal-region model
-   (Hamilton/Peel/Toronto/Halton) vs Ontario's overlapping administrative maps (Ontario Health's 6
-   regions, DSO regions, CMSM/DSSAB). Different program families key off non-aligned geographies — a
-   single hierarchy may not fit; confirm the model before editing data. Prompt:
-   `notes/next_session_layer1_region_audit.md`.
 
-Relates to [[cmsm-city-program-split]], [[landscape-onboarding-runbook-plan]], [[mvp-validation-criteria]].
+**DONE (not queued):** the **Layer 1 geographic-structure audit** (triggered by Lynn A.) was run to
+conclusion 2026-06-11 — multi-axis model **affirmed**, data sound as-is, R1–R5 wording/structure
+updates implemented (commit `5996ae8`), R6 deferred. See [[region-structure-audit]] +
+`notes/region_structure_audit.md`. Its old prompt `notes/next_session_layer1_region_audit.md` is
+**obsolete** (kept for history, banner-marked DONE).
+
+Relates to [[cmsm-city-program-split]], [[landscape-onboarding-runbook-plan]], [[mvp-validation-criteria]], [[region-structure-audit]].
