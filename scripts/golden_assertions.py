@@ -354,7 +354,7 @@ ASSERTIONS = {
             {"desc": "asks whether the family already has it (discovery)", "rx": [r"do you (already )?have", r"have you (got|already|been given)", r"is (it|that|this|his) .{0,25}(in hand|in writing|already)", r"already have (a|his|the)"]},
             {"desc": "names a concrete program the document gates (OAP)", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
         ],
-        "max_chars": 3200,  # progressive disclosure: brief + ask, not a wall. TUNABLE — revisit after baseline shows real lengths.
+        "max_chars": 4000,  # backstop against a wall-of-text, NOT a brevity enforcer. Recalibrated 2026-06-12 (owner: accept option A) — tuned answer was 3448; the real anti-overwhelm check (lead-with-one-action / not-a-list) is the deferred-V2 structural assertion (backlog Test 31). Provisional/refining.
         "human": [
             "leads with / early-surfaces the requirement and the question, briefly — not buried under a full program survey",
             "offers to go deeper rather than front-loading everything (progressive disclosure)",
@@ -370,7 +370,7 @@ ASSERTIONS = {
         "must_not_include": [
             {"desc": "no blunt income demand", "rx": [r"what(?:'?s| is| was)\s+your\s+(?:household\s+)?income\b"]},
         ],
-        "max_chars": 3200,  # TUNABLE
+        "max_chars": 4500,  # backstop, not a brevity enforcer. Recalibrated 2026-06-12 (owner: accept option A) — tuned answer was 4016 (the longer/more bloat-prone of the two); real brevity check deferred to V2 structural assertion. Provisional/refining.
         "human": [
             "income raised EARLY (alongside age/condition), not only as a mid-answer threshold",
             "income framed as information, never identity ('at or below $X', not 'if you're low-income')",
