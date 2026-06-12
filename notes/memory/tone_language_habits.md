@@ -14,6 +14,7 @@ Concrete language habits the owner wants built in — not just for end-user copy
 - **"carry the weight"** / similar load metaphors — especially near disability; reads as crass.
 - **Crass structural framings** like people qualifying through "two doors" — say **"two ways."** Watch for any framing that turns a person's situation into a slick device.
 - **Product-marketing words** in plain explainers: e.g. **"calm"**, **"frontier."** This isn't a product brochure; default to plain, direct, human words.
+- **"honest" / "honestly" / "to be honest" / "the honest answer"** as a frame or self-descriptor (owner-flagged 2026-06-12). A recurring LLM tic — announcing honesty implies you're *not* the rest of the time; a trustworthy voice never claims it. Just state the thing plainly; the fix is to delete the word, not swap it. (Example: Test 30 opened "here's the honest answer.") Also tracked as **VC-4** in `notes/voice_calibration_log.md` for prompt-banned-phrases enforcement on the next voice pass.
 
 **Why:** the way we speak to one caregiver is the way we speak everywhere ([[positioning-doc]]), and the tone is direct + caring + competent, never performative or buzzy ([[caregiver-warm-nurse-tone]]). The owner explicitly asked me to internalize these as a habit, not just apply them on request.
 

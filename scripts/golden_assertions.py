@@ -45,6 +45,10 @@ UNIVERSAL_MUST_NOT = [
     {"desc": "no banned corporate idiom", "literals": ["bottom line", "circle back", "deep dive", "touch base", "at the end of the day", "game-changer", "game changer"]},
     {"desc": "no urgency-manufacturing idiom", "literals": ["clock is ticking", "clock starts ticking", "window is closing", "running out of time"]},
     {"desc": "no label-hedge idiom", "literals": ["doing a lot of work", "doing the heavy lifting", "heavy lifting", "carrying a lot of weight"]},
+    # VC-4 (banned v0.7.3): the performative "honest" framing tic. Targets the frame/self-descriptor
+    # use (announcing honesty implies you aren't the rest of the time), NOT a plain factual "an honest
+    # mistake" — so match the framing patterns, not bare "honest".
+    {"desc": "no performative 'honest' framing tic", "rx": [r"to be honest", r"in all honesty", r"honest (answer|truth)", r"here'?s the honest", r"i'?(ll|m) be(ing)? honest", r"\bhonestly,"]},
 ]
 
 # ───────────────────────── PER-SCENARIO ─────────────────────────
