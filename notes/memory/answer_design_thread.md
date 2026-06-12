@@ -94,6 +94,26 @@ the ONE next step, not a to-do dump (cross-persona: Gabe + Sophie P.). Recorded 
 Needs its OWN assertion type (lead-with-one-action / not-an-enumerated-list) — the `max_chars` guard bounds
 length only, and a short answer can still be an overwhelming list.
 
+**TUNING CYCLE RAN 2026-06-12 (targeted, ~$9 total Opus spend; owner approved targeted-only).** Baseline 27–30,
+then tuned, then re-ran.
+- **Tests 28 + 29 behaviors LANDED (v0.7.1, commit `ca3bfe5`).** One new prompt subsection ("Surface the two
+  gating facts early"): when a condition is named → name the documentation requirement AND *ask if it's in hand*
+  (T28, the discovery miss Gabe flagged); ask income *early + gently* with a soft "approximate income from last
+  year's tax return" preface + skip option (T29). Verified: both now lead with the questions and defer detail
+  (real progressive disclosure). **Test 30 (wait-time) already passed at baseline — no tuning needed.**
+- **OPEN — owner's call, NOT resolved:** both tuned answers grew (~3.4–4.0K chars), so the *provisional* `max_chars`
+  guard still fails on length. Fork: (A) accept + recalibrate the guard (behaviors done; ~600 words is short for
+  landscape queries) vs (B) one more iteration for brevity. Behaviors are green either way. T29 is the longer/more
+  bloat-prone (METC-for-accountant + CDCP could move to on-request).
+- **Test 27 (65+ age-out) FIXED as a SEPARATE effort (v0.7.2, commit `c9dc4f9`).** Baseline failed (improvised
+  ungrounded OAS/GIS/ODSP mechanics); added a warm age-out template (`decline_language_map.md` §6B) + prompt
+  boundary discipline (name OAS/GIS/CPP as the *reason*, don't improvise the mechanics, pivot to in-scope
+  future-planning). Now green. Residual: model surfaced a correct-but-ungrounded Service Canada number → logged
+  as a VC-2 strike (`voice_calibration_log.md`), not tuned; fix is data-side (ground the standing handoff orgs).
+- **STILL PENDING: the owner-gated FULL regression run (all 30 on Opus, ~$31).** Two prompt deltas (v0.7.1 +
+  v0.7.2) since the last full run; a full pass confirms Tests 1–26 didn't regress. The income-early rule is the
+  main regression-risk to watch (could over-trigger income questions in definition/decline queries).
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],
