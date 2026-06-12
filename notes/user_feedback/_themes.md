@@ -109,9 +109,14 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Non-text formats (table)** — long text overwhelms some; a programs×wait×income×benefits×docs table
   may land better. Answer-shape item. Gabe also flagged it as *sometimes too verbose* and personally
   prefers short/to-the-point (a stated personal proclivity) — points the same way. (Gabe B.)
-- **Hospital parking subsidy = a missed benefit** — Sick Kids 2×/wk parking (~$40–70/wk) has a subsidy
-  a pro only later realized existed. **Coverage question:** do we know hospital/Sick Kids parking
-  assistance? May be at the edge of current Layer 1 scope — flag, don't assume. (Sophie P.)
+- **Hospital parking/travel cost — RESEARCHED 2026-06-12, no new Layer 1 row needed.** The need is
+  already covered by **ACSD** (in Layer 1: up to $665/mo for a child <18, value explicitly factors
+  disability-related costs incl. travel to hospital/appointments). So the "missed benefit" is mainly an
+  **awareness/proactivity gap** — surface ACSD for child-disability + frequent-medical-travel cases
+  (ties to [[answer-design-thread]]). Hospital **frequent-parking passes** (e.g. SickKids **H Pass**,
+  50% off; Ontario requires hospitals to offer discounted passes) = **routing knowledge**, not a
+  program row → point families to the hospital's parking / financial-assistance office. Northern Health
+  Travel Grant = out of scope for our 4 southern areas (future northern expansion). (Sophie P.)
 - **Orgs to investigate** — **Partners for Planning** (P4P) + **Children's Treatment Network** (CTN):
   provider / awareness-channel candidates for `local_resources`. (Sophie P.)
 - **Equity/awareness** — least-organized + lower-income families *least* know what's available, yet

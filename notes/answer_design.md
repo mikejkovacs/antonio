@@ -112,6 +112,12 @@ asking and what they can do next.
   explicit.
 - **Lynn A. (adjacent):** government forms/sites are painful even for the competent — a good answer
   should reduce that load, not echo it.
+- **Sophie P. (professional, York Region school board, 18 yrs) — the task-list-overwhelm failure mode,
+  witnessed:** well-meaning school staff hand a stressed parent the full to-do list and *"you can see
+  them glaze over."* The single strongest case yet for **don't dump the list — lead with the one next
+  thing, progressive disclosure.** Directly informs the "task list without feeling like a burden" open
+  question below and the don't-bombard principle. *(2026-06-12 call;
+  `notes/user_feedback/2026-06-12_professional_SophieP.md`.)*
 - **LLM comparison — the CCC case (2026-06-11, golden Test 3):** asked *"what does DTC unlock?"*,
   Antonio correctly **excluded** the Canada Caregiver Credit — CCC is modeled as DTC-*independent*
   (`int_ccc_eligibility_independent_of_dtc`), so the omission was *literally precise*. But CCC genuinely
