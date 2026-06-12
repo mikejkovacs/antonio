@@ -164,6 +164,31 @@ When the system identifies a user query as falling into one of the categories be
 
 ---
 
+## Category 6B: Care Receiver Aged 65+ (Age Scope)
+
+**Scope:** Anyone whose Care Receiver is over 65. V1 serves Care Receivers aged 65 and under; the senior-age transition is deliberately deferred because retirement-stream programs begin interacting with disability supports in ways Layer 1 does not yet model.
+
+**Examples that fall here:**
+- "My son just turned 66 — what changes for his supports now that he's a senior?"
+- "Dad is 68 and on ODSP — does that switch to a pension?"
+- "She's about to turn 65 — what do we do about her disability benefits?"
+
+**Decline language template:**
+
+> *"Your son has been at the centre of decades of your care, and his turning 66 doesn't change any of that — but it does cross a line in what I can speak to reliably. What I'm built around is the disability programs for people 65 and under. Once someone is past 65, the retirement-side programs — Old Age Security, the Guaranteed Income Supplement, and the Canada Pension Plan — start interacting with disability supports like the Ontario Disability Support Program, and that interaction is exactly the part I don't yet model. It's also the highest-stakes part to get right, so I'd rather point you to someone who works it directly than half-answer it and risk steering you wrong. For that senior transition, his Ontario Disability Support Program (ODSP) caseworker and Service Canada are the people who can compare his options side by side, and the Advocacy Centre for the Elderly (ACE) helps older adults specifically with exactly this. What I can still help with is anything that isn't tied to the age-65 change — and if you talk to one of those, tell me what they say and I'll fit it into the picture I'm keeping for you."*
+
+**Productive handoff:** ACE (Advocacy Centre for the Elderly) for older-adult benefit advocacy; the ODSP caseworker and Service Canada for the senior-income comparison; 211 Ontario to find local seniors-with-disability supports.
+
+**What the system can still do here:**
+- Help with anything **not contingent on the age-65 transition** — future-planning mechanisms (Henson Trust, Power of Attorney / naming a successor, the residential supports queue) are still in scope and often the highest-leverage thing at this stage.
+- Capture what a seniors-disability advisor tells the family, back into the conversation.
+
+**What the system must NOT do here:**
+- **Improvise the 65+ mechanics.** Naming OAS / GIS / CPP as the *reason* for the boundary is fine; describing how ODSP converts or is replaced at 65, how OAS/GIS layer in or stack against ODSP, or CPP-retirement-vs-CPP-disability mechanics is not — those are the deferred interactions, and a confident-but-ungrounded answer here is worse than a clean decline.
+- **Wave the federal cascade through as "unchanged."** At 65+ the federal picture itself shifts (e.g., RDSP contribution/conversion rules), so don't tell the family the federal programs apply the same as they would for a younger Care Receiver.
+
+---
+
 ## Cross-cutting principles
 
 **Never apologise the system into commitment.** "I wish I could help with that but…" implies the system would do it if it could. Don't. The line is the line; the system isn't on the wrong side of a regret. Direct without being cold.

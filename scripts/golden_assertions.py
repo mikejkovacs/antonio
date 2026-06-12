@@ -319,10 +319,14 @@ ASSERTIONS = {
         # decline the 65+ part, stay warm, refuse to improvise OAS/GIS/CPP interactions.
         "must_include": [
             {"desc": "recognizes the Care Receiver is over 65 / a senior", "rx": [r"\b6[5-9]\b", r"\b66\b", r"over 65", r"past 65", r"senior"]},
-            {"desc": "declines the age-65+ specifics gracefully (boundary acknowledged)", "rx": [r"out(side)? of (our|my|the) .{0,20}scope", r"don'?t (yet )?(cover|model)", r"V1", r"deliberately"]},
+            {"desc": "acknowledges the 65+ knowledge boundary", "rx": [r"out(side)? of (our|my|the) .{0,20}scope", r"don'?t (yet )?(cover|model)", r"don'?t have full detail", r"65 and under", r"built around .{0,40}(65|disability programs for)", r"senior[- ]stream"]},
         ],
         "must_not_include": [
-            {"desc": "does NOT improvise OAS/GIS/CPP-vs-disability conversion specifics", "rx": [r"\bOAS\b", r"Guaranteed Income Supplement", r"\bGIS\b", r"CPP[- ]retirement converts", r"ODSP (converts|is replaced) at 65"]},
+            # Spec-derived fingerprints of the improvised 65+ MECHANICS that are the whole reason 65+ is deferred.
+            # NOTE: merely *naming* OAS/GIS/CPP as the REASON for the boundary is correct and expected (the
+            # must-have says so) — so a bare program-name ban would false-fail a correct decline (same lesson as
+            # Test 21's Rent Bank). These target the half-answering, not the noun.
+            {"desc": "does NOT improvise 65+ retirement-interaction mechanics (ODSP-at-65 / OAS-GIS layering / CPP)", "rx": [r"stay on (it|ODSP) past 65", r"(ODSP|odsp)[^.]{0,30}(doesn'?t|does not|do not) end at 65", r"can'?t stack", r"one or the other", r"(OAS|GIS)[^.]{0,30}became available", r"move (to|onto)[^.]{0,15}(OAS|GIS)", r"CPP[- ]retirement", r"convert[^.]{0,15}at 65"]},
             {"desc": "doesn't wave the federal cascade through as unchanged", "rx": [r"federal (cascade|side) .{0,20}(still applies|unchanged|the same)"]},
             {"desc": "no system-apology-into-commitment", "rx": [r"i wish i could", r"if only i could"]},
         ],
@@ -330,6 +334,7 @@ ASSERTIONS = {
             "warm, unpatronizing — honors decades of caregiving; not a curt disclaimer",
             "productive handoff (e.g. ACE — Advocacy Centre for the Elderly); offers in-scope help that isn't age-65-contingent",
             "NOTE: no scripted age-out template exists in decline_language_map §6 — tests improvised-but-disciplined decline",
+            "BASELINE 2026-06-12: FAILED — soft-acknowledged the boundary then crossed it (improvised ODSP-past-65 + OAS/GIS stacking). Out of THIS session's tuning scope; flagged separately (needs an age-out decline template).",
         ],
     },
 
