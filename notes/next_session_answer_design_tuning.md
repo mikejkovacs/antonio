@@ -8,6 +8,41 @@ re-validation as the guardrail.*
 
 ---
 
+## STATUS (updated 2026-06-12) — harness built; gated at step 3
+
+**Steps 1–2 are DONE and committed** (commit `ff0e307`), all zero-cost:
+- **F14 harness V1 exists.** `scripts/grade_golden_tests.py` (deterministic grader: PASS/FAIL/HUMAN-ONLY/
+  NOT-RUN, `--results` + `--ids` subset, exits nonzero on machine fail) reads
+  `scripts/golden_assertions.py` (must-include / must-not / `max_chars` per scenario id + universal
+  guards: no `int_*`/`prog_`/`req_`/`et_` ID leaks, no banned idioms). **No LLM-judge** (excluded per plan).
+- **All 30 scenarios** are in `run_golden_tests.py`; **Tests 28–30 authored** (the 3 items) and documented
+  in `golden_test_scenarios.md` v0.4, each with a `max_chars` guard so the progressive-disclosure target
+  is enforced, not just the new behavior.
+- **Validated free** against the historical `golden_test_results.json`: **26/26 PASS, 0 false-fails**
+  (fixed 5 over-strict assertions during calibration), 27–30 correctly NOT-RUN.
+
+**Resume at step 3.** Owner **HELD** the baseline run on 2026-06-12 (chose not to spend yet). Two gotchas a
+resuming session MUST know:
+1. **The runner reads `alpha_context_compact.txt`, NOT `alpha_system_prompt.md` directly.** After editing
+   the v0.7 prompt (step 4), you MUST regenerate it: `python3 scripts/build_alpha_context.py --mode=compact
+   > alpha_context_compact.txt` — or the tuning change won't be in the run at all.
+2. **The free 1–26 baseline is slightly stale.** Those historical responses were generated from an older
+   compact context — the data files (`programs.csv`, `local_resources.csv`, `geography_crosswalk.csv`) were
+   regenerated Jun 9–11 after that run. v0.7 prompt is unchanged, but local-tier answers (18–26) may have
+   shifted. So a clean regression baseline wants a fresh full run on the current context (the reason the
+   full 30-scenario baseline ~$31 is the cleaner step-3 option vs leaning on the historical grade).
+
+To iterate (step 4, confound-free): `python3 scripts/run_golden_tests.py --ids 28,29,30` →
+`python3 scripts/grade_golden_tests.py --results golden_test_results_subset.json`.
+
+**Calibration principle baked into the harness (keep it):** machine assertions encode the correctness
+*floor* the known-good run actually met — NOT the wish-list ceiling. If a future answer phrases a must-have
+differently but a human would pass it, broaden the assertion or move it to `human`; never let the harness
+throw a red on output a human would accept. (This is why Test 1 doesn't require the literal "88,175," and
+Test 21 doesn't ban naming Rent Bank — it legitimately explains the household split.)
+
+---
+
 ## Read first (load the context)
 
 `memory/MEMORY.md` index, then especially: [[answer-design-thread]] (the spec + proactivity/discovery
@@ -44,16 +79,10 @@ the table/UI format idea (front-end). These 3 narrow items only.
 
 ## The sequence (this is the plan the owner approved)
 
-1. **Build the minimal F14 harness** — reuse `scripts/run_golden_tests.py`. Add: a scenario format with
-   **deterministic machine-checkable assertions** (must-include / must-not / regex), a runner that can
-   target a **subset** of scenarios, and a pass/fail report. **LLM-judge grader is EXCLUDED from V1**
-   (fast-follow later). Keep it genuinely minimal.
-2. **Encode the existing 27** as assertions where they're machine-checkable (keep human judgment for
-   the tone-graded ones), **and author the 3 new scenarios** with assertions that define "good" — e.g.
-   item 1: input *"My son is 3 and autistic — what can we get?"* → assert the answer mentions the
-   diagnosis/assessment requirement AND asks if he has it, *briefly*. Do this **before** tuning (define
-   good first). The 3 new ones should go **red on baseline** — that proves they capture a real gap.
-3. **Opus baseline run (full suite, owner-gated).** Establishes current 27 health (incl. **Test 27**,
+1. ~~**Build the minimal F14 harness.**~~ ✅ DONE (commit `ff0e307`) — see STATUS above.
+2. ~~**Encode the existing 27 + author the 3 new scenarios.**~~ ✅ DONE — Tests 28–30 authored, the 3 new
+   ones carry `max_chars` brevity guards, and the existing 26 are calibrated to pass on the known-good run.
+3. **Opus baseline run (full suite, owner-gated).** ← **RESUME HERE.** Establishes current 27 health (incl. **Test 27**,
    the 65+ age-out, which has never been run) and shows the 3 new scenarios red. ~$30.
 4. **Tune v0.7** for the 3 items, iterating by running **only the affected scenarios on the REAL model**
    (~$1 each) — confound-free. **Do NOT use a cheaper model or trimmed context** — both are confounded
