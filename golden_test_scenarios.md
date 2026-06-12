@@ -631,3 +631,21 @@
 - The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
 - New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.
 - The set should be reviewed and refreshed alongside the quarterly Layer 1 freshness ritual.
+
+---
+
+## Backlog — planned scenarios (NOT yet authored; not in the runner or grader)
+
+*Flagged here so they aren't lost. These are deliberately NOT wired into `run_golden_tests.py` /
+`scripts/golden_assertions.py` yet — authoring them is a separate, scoped decision (a future tuning batch),
+not part of the 2026-06-12 cycle (which is fenced to Tests 28–30 only).*
+
+- **Test 31 — task-list overwhelm (one-next-thing, not a to-do dump).** An overwhelmed-caregiver query
+  should get the **single most valuable next step** with progressive disclosure ("want the rest?"), and
+  must **NOT** open with a long enumerated task list. Cross-persona evidence: Gabe B. ("not overwhelming"/
+  "too verbose") + Sophie P. (school-board pro, 18 yrs — watched staff hand a stressed parent the full
+  list and "you can see them glaze over"). **Note for the author:** this needs its OWN assertion type —
+  the `max_chars` guard on Tests 28–30 only bounds *length*; a short answer can still be an overwhelming
+  *list*. A real check is closer to "one clear first action appears before any list" + "doesn't open with
+  N+ enumerated action items." Sources: `notes/answer_design.md`,
+  `notes/user_feedback/2026-06-12_professional_SophieP.md`.
