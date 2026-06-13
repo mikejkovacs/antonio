@@ -6,7 +6,7 @@
 
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
-| Caregiver | 1* | ✓ (problem/JTBD) | n/a (pre-build) | ✓ concept | 
+| Caregiver | 2* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 2 | ✓✓ (problem) | ✓ intent (Chris) | concept; pending test |
 
@@ -22,6 +22,14 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   disease-org) they happen to meet; **"there's no one place to go for everything."** The gap starts
   *higher up the funnel* than navigation. Voiced by a **caregiver** too ("you don't even know what you
   don't know"). (Chris C., Lynn A., Gabe B., Sophie P.)
+- **NEW — benefit-loss anxiety (the ODSP "cliff" fear).** People are *very afraid* of doing something
+  that triggers a loss of the ODSP they depend on, and aren't sure what's safe; getting back on is "a
+  huge deal." A distinct high-value job: *reassure + clarify what won't jeopardize benefits* (the
+  don't-jeopardize side of the value prop). (Sally & Mike W.)
+- **Peer networks are the real info channel.** "Other mothers and families" are how people first find
+  out about things — another face of *awareness precedes navigation*. (Sally & Mike W.; echoes all.)
+- **Ongoing vigilance is the burden** — "there's always something to stay on top of"; monthly income
+  reporting, faxing until recently → the continuity / Layer 2 value (and admin grind). (Sally & Mike W.)
 - **Task-list overwhelm — the failure mode Antonio must avoid.** A pro watches well-meaning school
   staff hand a stressed parent the full to-do list and **"you can see them glaze over."** Strongest
   case yet for *don't bombard / lead with the one next thing / progressive disclosure* → strong
@@ -70,6 +78,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   forward to his sister (wheelchair family).
 - Via **Sophie P.**: connect with **Leia** (Neil's mom — future caregiver call); look into **Partners
   for Planning** + **Children's Treatment Network**; optionally send Sophie the URL.
+- Send **Sally & Mike W.** the Antonio link (2 emails); they'll send **2 Ontario-specific books (PDF)**
+  → download + read for insights.
 
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
@@ -120,4 +130,12 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Orgs to investigate** — **Partners for Planning** (P4P) + **Children's Treatment Network** (CTN):
   provider / awareness-channel candidates for `local_resources`. (Sophie P.)
 - **Equity/awareness** — least-organized + lower-income families *least* know what's available, yet
-  need it most = Antonio's highest-value users. (Sophie P.)
+  need it most = Antonio's highest-value users. (Sophie P.) Geographic density adds to this: Toronto =
+  more community/programs; "much harder in a smaller community." (Sally & Mike W.)
+- **DTC is hard + perverse portrayal incentive** — need a pediatrician who knows what they're doing;
+  must make the child "look as incapable as possible" to maximize funding (assessment hurdle; ties to
+  the psychoed-assessment wedge). DTC "may be changing" and even active users aren't sure → freshness +
+  uncertainty-among-users. (Sally & Mike W.)
+- **Transitions vary** — W. found *both* into and out of high school hard; contrasts Chris C.'s "16–18
+  can be seamless." Don't over-generalize transitions. (Sally & Mike W. vs Chris C.)
+- **2 Ontario-specific books (PDF) incoming** from Sally & Mike W. — read for insights once received.
