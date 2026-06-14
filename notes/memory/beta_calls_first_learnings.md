@@ -38,6 +38,14 @@ good direction, actionable quick-win, and the **discovery muscle visibly worked*
 partial info). Surfaced concrete answer-design gaps that became the [[answer-design-thread]]'s first
 tuning cycle (see below).
 
+**Cross-call realization (first handful, 2026-06-12) — problem validated; pivot to solution-design.**
+The problem is clearly real and self-evident: people grasp/explain it instantly (scattered benefits,
+don't-know-what-you-qualify-for, miss things, keep up with no defined way). **High conviction the
+problem exists**; open refinement = is it *not-knowing-it-exists* vs *applying-once-known*. Implication:
+tilt remaining beta discovery toward **what help / the solution looks like** (answer design + persistent
+proactive help), not just re-confirming the pain. Product framing + the help-maturity ladder now in
+`notes/positioning.md` §9 (the "care-worker who never sleeps" model; see [[positioning-doc]]).
+
 **One queued downstream thread (ready next-session prompt):**
 1. **Answer-design tuning — the 3 narrow items** (from Gabe's product test): surface evidence/document
    requirements · tactful income question · wait-time clarity. Build the F14 eval harness → baseline →

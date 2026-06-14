@@ -2,6 +2,20 @@
 
 *Updated as calls come in. This is where the hypothesis gets decided. Individual call files feed it.*
 
+## Synthesis — what the betas are teaching us *(as of 2026-06-12)*
+
+- **The problem is clearly real and self-evident.** Across the first handful of calls people grasp and
+  explain it instantly: benefits/resources are scattered and disparate; you don't know what you qualify
+  for or what's even out there; you miss things; you must keep up with no defined way. Navigating the
+  Ontario benefits landscape is plainly a problem — **high conviction.**
+- **Still being refined:** is the core problem *not knowing a benefit exists*, or *applying once you
+  know it does*? Both are live; the conviction is on the problem **existing**, less on its precise locus.
+- **The pivot (what this means for the betas):** because the problem is validated, tilt the remaining
+  beta discovery toward **what *help* looks like** — what a good solution actually *does* — not just
+  re-confirming the pain. That means answer design + the longer-term "persistent, proactive help"
+  vision: don't just bring info; figure out how the product **drives** progress. (Framing + the
+  help-maturity ladder: `notes/positioning.md` §9.)
+
 ## Running tally
 
 | | Calls | Discovery | Activation | Trust |

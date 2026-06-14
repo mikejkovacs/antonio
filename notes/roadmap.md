@@ -45,6 +45,7 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F11** — Population / scope expansion (65+, standalone mental health, other provinces)
 - **F12** — Wedge → platform (village / beyond-benefits / professional-facing)
 - **F13** — Monetization (Stripe / plan management)
+- **F15** — Help-maturity ladder (surface → pull → populate forms → doctor-completion guide; the "do-it-for-you" trajectory)
 
 *Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)  *(zero-cost mock evals → promoted to F14)*
 
@@ -87,6 +88,7 @@ bounds.
 | **F11** | **Population / scope expansion** | 65+ (OAS/GIS/CPP retirement interactions); standalone mental-health population; other provinces. | Each is a deliberate, bounded future expansion — revisit program-by-program. memories `v1-population-bounds`, `v1-ontario-only-scope`. |
 | **F12** | **Wedge → platform directions** | Multi-user "village" (granular access roles), beyond-benefits continuity / life-plan workflow, professional-facing shareable profile. | The strategic thesis: benefits is the *first wedge*, not the product. memory `antonio-wedge-and-longterm-roadmap`; `industry_notes/lifeplan_hq_empowering_ability`. |
 | **F13** | **Monetization** | Stripe / payment + plan management. | Explicitly out of MVP; revisit when value is proven. |
+| **F15** | **Help-maturity ladder (toward "do-it-for-you")** | The progression of how much the product *does for* the user: **surface** info (today) → **pull** the forms → **populate** the forms (user just reviews) → **guide a doctor** to complete what only they can (e.g. the assessment). "Tells you what exists" → "does the work, you review." | Deepens value from *informing* to *executing* — the path to **maximizing benefit utilization**. Rides on Layer 2 (F6) + answer design (F7). Framing: `notes/positioning.md` §9; memory [[positioning-doc]], [[antonio-wedge-and-longterm-roadmap]]. |
 
 ---
 

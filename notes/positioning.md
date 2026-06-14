@@ -87,7 +87,52 @@ Applied to positioning copy:
 
 ---
 
-## 9. Open questions / to refine later
+## 9. Product framing — the lens (the care-worker who never sleeps)
+
+*Added 2026-06-12, from the owner's framing notes. The lens for how to think about what Antonio is —
+informed by the betas validating the problem (see `notes/user_feedback/_themes.md` synthesis).*
+
+**The mental model.** If money were no object, every caregiver would have a personal care worker beside
+them 24/7 — one who never eats or sleeps, remembers everything, knows the family completely, and knows
+the entire benefits landscape cold. The caregiver could just ask: *"Have I applied for the DTC? What's
+its status? What do I need to do next?"* — and get an instant, grounded answer. Antonio is the attempt
+to recreate that worker in software: instant-recall expertise on **both the landscape and you.**
+
+**What it means: be proactive; drive the process.** A skilled caseworker doesn't hand a family a list
+and walk away. They mentally assemble what they still need to learn from the person, what to get the
+person to do, and what's already done — and then they *steer*. Antonio should work the same way: from
+the first thing a user says, reason over
+
+- what **additional information** we still need to get,
+- what we need to **get the user to do** next,
+- what the user **has already done**,
+
+and keep that **task list in the background.** The *system* is the driver of progress so the caregiver
+doesn't have to be — they aren't handed a long list, they're told the next thing. (This is the *why*
+under the answer-design work: the "task-list overwhelm" failure mode and the proactivity/discovery
+principles — see `notes/answer_design.md`, [[answer-design-thread]]. Families don't want more stuff to
+do; they want to be driven.)
+
+**The organizing goal: maximize benefit utilization.** Everything serves that. To maximize it the
+system has to (1) understand the **landscape**, (2) understand the **qualification process**, and (3)
+**drive through with the user to execution** — actually obtaining the benefit, not just naming it.
+(Benefits unused are like medication not taken — [[mvp-validation-criteria]].)
+
+**The help-maturity ladder (directional — not day one).** How much the product *does for* the user
+deepens over time:
+
+1. **Surface** the information (where we are today).
+2. **Pull** the relevant forms.
+3. **Populate** the forms — the user just reviews.
+4. **Guide a doctor** to complete what only they can (e.g., the assessment).
+
+The trajectory: *"tells you what exists"* → *"does the work; you review."* This rides on the Layer 1
+(landscape) + Layer 2 (knows the family) marriage and the wedge→platform thesis
+([[antonio-wedge-and-longterm-roadmap]]); also logged as forward work in [[future-roadmap-doc]] (F15).
+
+---
+
+## 10. Open questions / to refine later
 
 - Naming: does "Antonio" carry meaning we want to lean into, or stay neutral?
 - Hero line: which framing wins — the dollar gap, the calm/confidence, or the "in minutes" speed?
