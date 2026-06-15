@@ -20,7 +20,7 @@
 
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
-| Caregiver | 2* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
+| Caregiver | 3* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 2 | ✓✓ (problem) | ✓ intent (Chris) | concept; pending test |
 
@@ -36,14 +36,33 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   disease-org) they happen to meet; **"there's no one place to go for everything."** The gap starts
   *higher up the funnel* than navigation. Voiced by a **caregiver** too ("you don't even know what you
   don't know"). (Chris C., Lynn A., Gabe B., Sophie P.)
+- **NEW (major) — the negative spiral of deficit-cataloguing.** The funding system makes parents
+  repeatedly document how their child *struggles* (and the incentive is to make it "sound as big as
+  possible" — an OAP worker's near-quote), pulling them into a negative loop where they stop seeing
+  their child's positives. There's even a **seminar just to let parents vent** about it. A profound,
+  unfair structural harm — **Antonio could relieve it** by drafting the deficit-framed *free-form*
+  answers *for* the parent (knowing the child), so they don't have to live in that headspace; **tone
+  matters enormously.** Bleeds into **positioning** + **answer-design**. (Christine A.; cf. Sally &
+  Mike W.'s "make her look as incapable as possible.")
+- **NEW (major) — "fill it out once, update ongoing" = unprompted Layer 2 validation.** Christine's
+  single biggest ask: a system completed **once**, updated on change/annually, that *knows* her info
+  and she refers to — she pictured a **living document** she copy-pastes from. Direct validation of the
+  **persistent family profile (Layer 2)** + the "do it once" principle, and of **proactivity** (on "I
+  moved" or "turning 18," surface what changes — she'd learned things reactively + too late). Reinforces
+  `notes/positioning.md` §9 framing. (Christine A.)
+- **"Lucky / grateful / fortunate" recurs — 3rd family.** Caregivers use these words strikingly often
+  (Christine A., Sally & Mike W., +). A posture to honour in tone/positioning — **don't pity-frame.**
 - **NEW — benefit-loss anxiety (the ODSP "cliff" fear).** People are *very afraid* of doing something
   that triggers a loss of the ODSP they depend on, and aren't sure what's safe; getting back on is "a
   huge deal." A distinct high-value job: *reassure + clarify what won't jeopardize benefits* (the
   don't-jeopardize side of the value prop). (Sally & Mike W.)
 - **Peer networks are the real info channel.** "Other mothers and families" are how people first find
-  out about things — another face of *awareness precedes navigation*. (Sally & Mike W.; echoes all.)
+  out about things — another face of *awareness precedes navigation*. (Sally & Mike W.; **Facebook
+  groups** a biggest resource for Christine A.; echoes all.)
 - **Ongoing vigilance is the burden** — "there's always something to stay on top of"; monthly income
-  reporting, faxing until recently → the continuity / Layer 2 value (and admin grind). (Sally & Mike W.)
+  reporting, faxing until recently → the continuity / Layer 2 value (and admin grind). (Sally & Mike W.;
+  Christine A.: "it never stands still" — school/grade/behaviour changes; help also *front-loads* age
+  2–5 then drops off.)
 - **Task-list overwhelm — the failure mode Antonio must avoid.** A pro watches well-meaning school
   staff hand a stressed parent the full to-do list and **"you can see them glaze over."** Strongest
   case yet for *don't bombard / lead with the one next thing / progressive disclosure* → strong
@@ -83,6 +102,10 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   up wasting a lot of money on programs you're unsure if they qualify or if you should do it." — Gabe B.
 - "Someone at the school lays out everything you have to do — and you watch the parent, already
   stressed, just glaze over." — Sophie P., school-board professional (18 yrs)
+- "You should just do things once — or a minimal number of times." — Christine A. (on re-filling the
+  same forms; reaching for a fill-once living source of truth)
+- "They're not telling you to exaggerate — but think of every single little thing, don't minimize
+  anything." — the OAP worker, per Christine A. (the perverse deficit-maximizing incentive)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -153,3 +176,17 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Transitions vary** — W. found *both* into and out of high school hard; contrasts Chris C.'s "16–18
   can be seamless." Don't over-generalize transitions. (Sally & Mike W. vs Chris C.)
 - **2 Ontario-specific books (PDF) incoming** from Sally & Mike W. — read for insights once received.
+- **Free-form answers are the painful part (answer-design capability).** The open-ended prompts ("tell
+  me where your child struggles") hurt more than structured fields. If Antonio knows the family, it can
+  **draft** these — content + tone — for the parent to review/paste. Ties to the help-maturity ladder
+  (populate forms) + the negative-spiral relief above. (Christine A.)
+- **Clickable, clearly-labelled links** — she valued follow-ups with hyperlinked titles where she knew
+  exactly why she was clicking. Answer-design: link placement + clarity. (Christine A.)
+- **Support cliff + ~7-yr OAP funding waitlist** — help concentrates age 2–5 then drops; long
+  allocated/waitlist wait. (Christine A.)
+- **Private benefits don't cover real costs** — OT/therapy ~$120/session vs ~$200/mo private coverage;
+  no public funding for moderate-needs kids → real out-of-pocket gap. (Christine A.)
+- **Existing help is siloed** — OAP coordinator "only did OAP things"; no one helps across the whole
+  landscape (the cross-program gap Antonio targets). (Christine A.)
+- **Early diagnosis came down to luck** (teacher sister + autism-pediatrician friend) → equity gap;
+  most families don't have that head start. (Christine A.)
