@@ -11,6 +11,8 @@ Created 2026-06-11. Before this, forward items were scattered across `mvp_build_
 
 **Structure:** Near-horizon (F1 retrieval/RAG · F2 user auth & accounts · F3 freshness pipeline · F4 geographic expansion) → Mid-horizon (F5 external public data-source discovery · F6 Layer 2 activation · F7 answer-design · F8 voice-lock/fine-tuning · F9 shareability/attribution/rate-limiting · **F14 eval-harness upgrade** — low-cost regular evals, promoted from the parking lot 2026-06-11, the enabler for F7's tuning) → Longer-horizon idea bank (F10 V2 hypothetical engine · F11 population/scope expansion · F12 wedge→platform · F13 monetization) → a parking lot of smaller deferred items (R6 office-routing metadata, drug-formulary integration, beta-surfaced threads).
 
+**Added since (mid-June 2026):** **F14** eval-harness upgrade (shipped V1), **F15** help-maturity ladder (surface → pull → populate forms → doctor-completion guide), **F16** legalize 50/50 draws for ODSP families (policy/advocacy, parked). **F3** now explicitly includes building out the runbook's **§8 Refresh path** (refresh an existing area / the whole landscape, within `landscape_onboarding_runbook.md`) + the `amount_url`-gap re-check + the `re_verification_trigger` sweep.
+
 **F5 = the external-data milestone** added per owner request: a bounded research pass surveying programmatic public data sources, aligning each to a Layer-1 job + user value, and prioritizing — outcome may be "none" or "some." Sits before the next expansion wave.
 
 **F14 status (2026-06-12):** harness **V1 SHIPPED** (commit `ff0e307` — `scripts/grade_golden_tests.py` +
