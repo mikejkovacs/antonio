@@ -83,6 +83,11 @@
   the van-conversion funding Leah used (~$7–8k of $29k; HVMP caps ~$15k vehicle). Worth confirming our
   HVMP row names March of Dimes + the one-time/lifetime nature, since her confusion ("is it one-time?")
   is exactly what good data should resolve. *(HVMP is already in Layer 1 as discretionary_allocation.)*
+  - **✅ Verified 2026-06-15 — row is accurate, no change needed.** `administering_body` names March of
+    Dimes; value notes state **$15k lifetime home / $15k every 10 yrs vehicle** + means-tested tiers;
+    `apply_url` → March of Dimes; `last_verified` 2026-05-27, confidence high. It already resolves her
+    confusion. *(Tiny optional nuance: `application_lifecycle="one_time"` slightly undersells the
+    every-10-yr vehicle recurrence — not worth a change now.)*
 - **Ontario Health atHome** name-change history → a freshness/aliasing note (helped her with Special
   Services + PSWs).
 

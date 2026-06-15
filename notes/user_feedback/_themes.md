@@ -219,7 +219,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   Leah heard of "March of Dimes" funding but, unsure if one-time, **hasn't used it** — may underuse a
   benefit she qualifies for. HVMP (vehicle/home mods) *is* administered by March of Dimes and *is* in
   Layer 1 — confirm our row names March of Dimes + the lifetime/one-time terms so answers resolve her
-  exact confusion. (Leah B.)
+  exact confusion. **✅ Verified 2026-06-15 — row is accurate (names March of Dimes; $15k lifetime home /
+  $15k per 10 yrs vehicle); no change needed.** (Leah B.)
 - **Ontario Health atHome aliasing** — 3 name changes over the years; even a 10-yr veteran gets
   confused → a freshness/alias note for Layer 1. (Leah B.)
 - **DSO assessment is grueling/dehumanizing** — 6 hrs in-home; "can I see your son?" felt almost
