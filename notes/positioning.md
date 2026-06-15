@@ -30,7 +30,7 @@ Antonio helps people caring for someone with a disability in Ontario see every b
   - each with **its own form and its own paperwork**,
   - **endless research**, and **no clear place to start looking**.
 - So real money — and real help — gets missed. The barrier is not laziness or eligibility. It's that **no one can track all of this while also caregiving.**
-- **And it exacts an emotional toll, not only a financial one.** To get funding, parents must repeatedly catalogue everything their child struggles with — and make it sound as severe as possible — a negative spiral that pulls focus from everything their child *can* do. The harm isn't just the missed money; it's what the process does to the parent. *(Christine A.)*
+- **And it exacts an emotional toll, not only a financial one.** To get funding, parents must repeatedly catalogue everything their child struggles with — and make it sound as severe as possible ("make it seem like his worst day") — a negative spiral that pulls focus from everything their child *can* do. The harm isn't just the missed money; it's what the process does to the parent. *(Christine A., Sally & Mike W., Leah B. — now 3 families.)*
 - (Full numbers, sources, and caveats: [[benefit-gap-individual-framing]]. Keep at individual scale — aggregate "$1.9B unclaimed" is too big to land.)
 
 ## 4. What changes (Outcome)
@@ -140,9 +140,17 @@ do (one parent described a seminar that exists purely to let families vent about
 loop is part of the value, not a side effect. *(Christine A., 2026-06-15; cf. Sally & Mike W.)*
 
 **Personalized — a single source of truth.** Caregivers reach for exactly this in their own words:
-*"fill it out once, then update it when things change."* A living record the system *knows*, so they
-never re-enter it — one place, built for *them*, that powers both the proactive surfacing above and the
-free-form drafting. (Direct, unprompted validation of the Layer 2 persistent profile.)
+*"fill it out once, then update it when things change"* — one parent keeps files on her computer and
+pictures "one big document to keep it all." A living record the system *knows*, so they never re-enter
+it — one place, built for *them*, that powers both the proactive surfacing above and the free-form
+drafting. (Direct, unprompted validation of the Layer 2 persistent profile.)
+
+**It does the producing, and it's always there.** Knowing the family, the system can *generate* what
+caregivers now labour over by hand — not only the deficit-framed form answers, but documents like a
+**handoff brief to bring a new government care worker up to speed** (those workers change and move; the
+family is the only constant). And it's **self-serve and always available** — caregivers would rather
+get access and do it themselves than sit through "yet another webinar" to unlock help. *(Leah B.,
+2026-06-15.)*
 
 ---
 

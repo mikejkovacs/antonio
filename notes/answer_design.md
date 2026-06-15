@@ -125,6 +125,12 @@ asking and what they can do next.
   the child — with **tone chosen to avoid the deficit negative-spiral** (a real emotional harm; see
   positioning §9); (2) **clear, clickable next steps** (hyperlinked titles where she knows exactly why
   she's clicking). *(`notes/user_feedback/2026-06-15_caregiver_ChristineA.md`.)*
+- **Leah B. (caregiver, son 20, Batten disease) — 2026-06-15:** a concrete **document-generation** ask
+  — *generate a handoff / onboarding brief for a new government care worker* (those workers change and
+  move; the family is the only constant) = JTBD E2, on the help-maturity ladder. Reinforces **free-form
+  generation** (extends Christine's) and **proactivity** (she may *underuse* a benefit — "March of
+  Dimes" / HVMP — for lack of clarity; the system should surface it). A 3rd voice on the deficit
+  "worst day" tone problem. *(`notes/user_feedback/2026-06-15_caregiver_LeahB.md`.)*
 - **LLM comparison — the CCC case (2026-06-11, golden Test 3):** asked *"what does DTC unlock?"*,
   Antonio correctly **excluded** the Canada Caregiver Credit — CCC is modeled as DTC-*independent*
   (`int_ccc_eligibility_independent_of_dtc`), so the omission was *literally precise*. But CCC genuinely
@@ -192,4 +198,5 @@ today** — capture and decide first.
   demand ("describe how your child struggles"), given it knows the family? If so, the **tone is
   load-bearing**: deficit-accurate enough for funding, without forcing the parent to dwell in the
   negative spiral (Christine A.). The drafting itself sits on the help-maturity ladder (populate forms);
-  the *tone judgment* is squarely answer-design.
+  the *tone judgment* is squarely answer-design. The same capability extends to **handoff / onboarding
+  documents** generated from the family profile (e.g. briefing a new government care worker — Leah B.).

@@ -120,7 +120,10 @@ knowing the family, with **tone that avoids the deficit negative-spiral** (a rea
 positioning §3/§9). Drafting = help-maturity ladder (populate forms); the **tone judgment = answer
 design**. Christine also reinforced **proactivity** (surface changes on moves / age transitions —
 she'd learned things reactively, too late) and a **fill-once source of truth** (Layer 2). In
-`notes/answer_design.md` (evidence + open question).
+`notes/answer_design.md` (evidence + open question). **The same generation capability extends to handoff
+documents** — Leah B. (2026-06-15) wants a brief to bring a *new government care worker* up to speed
+(they change/move; the family is the only constant; = JTBD E2). Both sit on the help-maturity ladder
+(populate forms), with the **tone judgment** as the answer-design part.
 
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],

@@ -18,11 +18,13 @@ truth; themes doc = where calls add up to "is the hypothesis holding." Template 
 appended to a call doc later (decoupled — lag between call and test is fine; match by timestamp via
 `/conversation-review`).
 
-**First four touchpoints:** Chris C. (professional, 26-yr Brantford care worker, 6/10), Lynn A.
-(adjacent + former de-facto DTC navigator, 6/10), Mike A. (adjacent — wheelchair cost-of-not-knowing
-story + benefit-consultant disintermediation, 6/10), and Gabe B. (caregiver — pre-build discovery
-call 6/1 AND the **first written PRODUCT TEST** 6/11, also a tech PM). Reception warm across all; no
-skepticism yet.
+**Touchpoints so far (8):** Chris C. (professional, 26-yr Brantford care worker, 6/10), Lynn A.
+(adjacent + former de-facto DTC navigator, 6/10), Mike A. (adjacent — wheelchair cost-of-not-knowing +
+benefit-consultant disintermediation, 6/10), Gabe B. (caregiver — pre-build discovery 6/1 + **first
+PRODUCT TEST** 6/11, tech PM), Sophie P. (professional, York Region school board 18 yrs, 6/12), Sally &
+Mike W. (caregivers, daughter 36 DD+T1D, 6/12), Christine A. (caregiver, son 6 autism, 6/15), Leah B.
+(caregiver, son 20 Batten disease — referred by Sophie, 6/15). **= 2 professionals, 2 adjacent, 4
+caregiver-households.** Reception warm across all; no skepticism yet.
 
 **Dominant cross-call pattern (3/3 — incl. a caregiver voice): "awareness precedes navigation."**
 People don't know what they're entitled to, don't come in asking about benefits, often don't know
@@ -37,6 +39,17 @@ confusion, percentage-fee benefit consultants (disintermediation angle).
 good direction, actionable quick-win, and the **discovery muscle visibly worked** (asked for age on
 partial info). Surfaced concrete answer-design gaps that became the [[answer-design-thread]]'s first
 tuning cycle (see below).
+
+**Strong recurring themes (multi-family) + new ones (mid-June):** **"lucky/grateful/blessed"** (4+
+families — don't pity-frame); the **deficit "worst day" negative spiral** (3 families — Christine A.,
+Sally & Mike W., Leah B. — folded into positioning §3/§9 + answer-design as the free-form-drafting
+relief); **caregivers improvise a "one big document" source of truth** (Layer 2 validation — Christine
+A., Leah B.); **benefit-loss / ODSP-cliff anxiety** (Sally & Mike W.). New capability asks: **generate
+a handoff brief for a new government care worker** (they change/move; family is the only constant —
+Leah B., = JTBD E2, in answer-design + positioning §9) and **draft the free-form deficit answers**
+(Christine A.). New problem area: the **legal-capacity gap at adulthood** (guardianship ~$10k vs
+POA-needs-capacity → no good option — Leah B.; validates the Pooran/CLTO estate-deck assessment).
+Families want **self-serve, not gated webinars** (Leah B.).
 
 **Cross-call realization (first handful, 2026-06-12) — problem validated; pivot to solution-design.**
 The problem is clearly real and self-evident: people grasp/explain it instantly (scattered benefits,

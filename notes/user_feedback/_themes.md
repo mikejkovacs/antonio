@@ -20,7 +20,7 @@
 
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
-| Caregiver | 3* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
+| Caregiver | 4* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 2 | ✓✓ (problem) | ✓ intent (Chris) | concept; pending test |
 
@@ -36,22 +36,40 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   disease-org) they happen to meet; **"there's no one place to go for everything."** The gap starts
   *higher up the funnel* than navigation. Voiced by a **caregiver** too ("you don't even know what you
   don't know"). (Chris C., Lynn A., Gabe B., Sophie P.)
-- **NEW (major) — the negative spiral of deficit-cataloguing.** The funding system makes parents
-  repeatedly document how their child *struggles* (and the incentive is to make it "sound as big as
-  possible" — an OAP worker's near-quote), pulling them into a negative loop where they stop seeing
-  their child's positives. There's even a **seminar just to let parents vent** about it. A profound,
-  unfair structural harm — **Antonio could relieve it** by drafting the deficit-framed *free-form*
-  answers *for* the parent (knowing the child), so they don't have to live in that headspace; **tone
-  matters enormously.** Bleeds into **positioning** + **answer-design**. (Christine A.; cf. Sally &
-  Mike W.'s "make her look as incapable as possible.")
+- **NEW (major) — the negative spiral of deficit-cataloguing** *(now 3 families — strong).* The funding
+  system makes parents repeatedly document how their child *struggles*, and the incentive is to make it
+  "sound as big as possible" / "make it seem like his worst day" — pulling them into a negative loop
+  where they stop seeing their child's positives. There's even a **seminar just to let parents vent**
+  about it. A profound, unfair structural harm — **Antonio could relieve it** by drafting the
+  deficit-framed *free-form* answers *for* the parent (knowing the child), so they don't have to live
+  in that headspace; **tone matters enormously.** Bleeds into **positioning** + **answer-design**.
+  (Christine A., Sally & Mike W., Leah B.)
+- **NEW (high-value) — generate a handoff doc for a new care worker.** High-needs families are paired
+  with government caseworkers / navigators who **change and move**; there's no easy way to bring the new
+  one up to speed. **Antonio (knowing the family) could generate a comprehensive onboarding document**
+  on request. A concrete capability on the help-maturity ladder (= JTBD E2). Bleeds into **answer-design**
+  + **positioning**. (Leah B.)
+- **NEW — the legal-capacity gap at adulthood** *(validates the Pooran/CLTO estate deck).* At 18+ a
+  parent's only options can be **guardianship via court (~$10k)** or **POA — which requires the adult to
+  be intellectually able**; when they're not, there's **no good option**. The continuity / "who's there
+  when I'm gone" dimension, made painfully concrete. (Leah B.; see `notes/region_structure_audit.md`
+  sibling note — the Pooran PDF assessment.)
+- **NEW — families want self-serve, not gated webinars.** Partners for Planning is good but gates access
+  behind attending a webinar — "yet another webinar." Caregivers would rather **just get access and do
+  it themselves.** Positioning angle: Antonio as the always-available self-serve alternative. (Leah B.)
 - **NEW (major) — "fill it out once, update ongoing" = unprompted Layer 2 validation.** Christine's
   single biggest ask: a system completed **once**, updated on change/annually, that *knows* her info
   and she refers to — she pictured a **living document** she copy-pastes from. Direct validation of the
   **persistent family profile (Layer 2)** + the "do it once" principle, and of **proactivity** (on "I
   moved" or "turning 18," surface what changes — she'd learned things reactively + too late). Reinforces
   `notes/positioning.md` §9 framing. (Christine A.)
-- **"Lucky / grateful / fortunate" recurs — 3rd family.** Caregivers use these words strikingly often
-  (Christine A., Sally & Mike W., +). A posture to honour in tone/positioning — **don't pity-frame.**
+- **"Lucky / grateful / fortunate / blessed" recurs — now 4+ families.** Caregivers use these words
+  strikingly often (Christine A., Sally & Mike W., Leah B., +). A posture to honour in tone/positioning
+  — **don't pity-frame.**
+- **"Fill once / one big document" — caregivers improvise their own source of truth.** Leah keeps files
+  on her computer as her database and reaches for "one big document to keep it all" (cf. Christine A.'s
+  "fill once, update ongoing"). Repeated, unprompted validation of the Layer 2 persistent profile.
+  (Christine A., Leah B.)
 - **NEW — benefit-loss anxiety (the ODSP "cliff" fear).** People are *very afraid* of doing something
   that triggers a loss of the ODSP they depend on, and aren't sure what's safe; getting back on is "a
   huge deal." A distinct high-value job: *reassure + clarify what won't jeopardize benefits* (the
@@ -106,6 +124,9 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   same forms; reaching for a fill-once living source of truth)
 - "They're not telling you to exaggerate — but think of every single little thing, don't minimize
   anything." — the OAP worker, per Christine A. (the perverse deficit-maximizing incentive)
+- "They're scared of my son." — Leah B. (on GPs not knowing how to navigate his benefits/needs)
+- "Just make sure both of you don't get into a coma." — a lawyer to Leah B. (their guardianship dilemma:
+  no good option once their non-verbal adult son can't grant POA)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -117,6 +138,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   for Planning** + **Children's Treatment Network**; optionally send Sophie the URL.
 - Send **Sally & Mike W.** the Antonio link (2 emails); they'll send **2 Ontario-specific books (PDF)**
   → download + read for insights.
+- **Leah B.** will send **resources / lists** she's been given → review for insights. *(Side idea,
+  future-only: explore lobbying to legalize 50/50 draws for families on ODSP.)*
 
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
@@ -190,3 +213,14 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   landscape (the cross-program gap Antonio targets). (Christine A.)
 - **Early diagnosis came down to luck** (teacher sister + autism-pediatrician friend) → equity gap;
   most families don't have that head start. (Christine A.)
+- **Help is severity-gated** — a *service navigator* is offered to severe/rare cases; less-severe (still
+  disabled) families often get none. Equity again. (Leah B.; cf. Sophie P.)
+- **HVMP / March of Dimes (data + proactivity).** Van conversion ~$29k, funding covered only ~$7–8k.
+  Leah heard of "March of Dimes" funding but, unsure if one-time, **hasn't used it** — may underuse a
+  benefit she qualifies for. HVMP (vehicle/home mods) *is* administered by March of Dimes and *is* in
+  Layer 1 — confirm our row names March of Dimes + the lifetime/one-time terms so answers resolve her
+  exact confusion. (Leah B.)
+- **Ontario Health atHome aliasing** — 3 name changes over the years; even a 10-yr veteran gets
+  confused → a freshness/alias note for Layer 1. (Leah B.)
+- **DSO assessment is grueling/dehumanizing** — 6 hrs in-home; "can I see your son?" felt almost
+  ridiculous. Qualification-process texture. (Leah B.)
