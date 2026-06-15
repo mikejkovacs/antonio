@@ -465,3 +465,23 @@ prog_milton_financial_assistance,req_financial_eligibility,et_cra_notice_of_asse
 prog_milton_financial_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Milton resident
 prog_halton_hills_rec_assistance,req_financial_eligibility,et_cra_notice_of_assessment,true,true,12,,,,,,initial_application,high,Proof of household income
 prog_halton_hills_rec_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,Halton Hills resident
+prog_york_mobility_on_request,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,,high,Health professional completes part of the paratransit application (functional eligibility).
+prog_york_tap,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,"Income-tested by LIM; NOA is the primary proof. NB OW/ODSP transit recipients are EXCLUDED, not bypassed (see program notes)."
+prog_york_tap,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,,high,Must be a York resident.
+prog_york_housing_subsidy,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,,high,York residency for the Housing Access waiting list.
+prog_york_housing_subsidy,req_financial_eligibility,et_cra_notice_of_assessment,true,false,,,,,,,,high,Income/asset limits (~$80k income / ~$75k assets).
+prog_york_housing_subsidy,req_accessibility_modification_need,et_health_professional_disability_letter,false,false,,,,,,,,high,Doctor-completed Request for Modified Unit for the accessible-unit stream.
+prog_york_play,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,Income route (e.g. child-care subsidy income test) where not auto-qualified.
+prog_york_play,req_financial_eligibility,et_odsp_eligibility_letter,true,false,,,,,,,,high,ODSP status auto-qualifies (bypass) — see int_york_play_benefit_auto_qualify.
+prog_york_play,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,,high,Ontario Works status auto-qualifies (bypass).
+prog_york_play,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,,high,Must be a York resident family.
+prog_vaughan_recassist,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,LICO income test; NOA.
+prog_vaughan_recassist,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Vaughan residency.
+prog_richmond_hill_fee_assistance,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,LICO income test; NOA. No OW/ODSP bypass.
+prog_richmond_hill_fee_assistance,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Richmond Hill residency.
+prog_newmarket_care,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,LICO income test; NOA.
+prog_newmarket_care,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Newmarket residency.
+prog_aurora_fair_access,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,LIM income test; NOA.
+prog_aurora_fair_access,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Aurora residency.
+prog_king_cap,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,Income-document (NOA) based.
+prog_king_cap,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,King residency.

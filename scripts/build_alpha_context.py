@@ -184,7 +184,7 @@ def schema_compact_summary() -> str:
     """A 1-page schema overview for compact mode."""
     return """Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
 
-programs (79 rows): one row per government program or legal mechanism.
+programs (91 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -222,7 +222,7 @@ evidence_types (66 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (64 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions (72 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -233,14 +233,17 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-LOCAL TIER (Hamilton + Peel). Two tables describe the municipal layer:
+LOCAL TIER (Hamilton + Toronto + Peel + Halton + York). Two tables describe the municipal layer:
 
-geography_crosswalk (9 rows — Hamilton; Toronto; and the lower-tier municipalities of
-Peel (Mississauga, Brampton, Caledon) and Halton (Oakville, Burlington, Milton, Halton Hills)): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk (18 rows — Hamilton; Toronto; the lower-tier municipalities of
+Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills),
+and York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
+Georgina, Whitchurch-Stouffville)): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
--> Caledon). Use it to (a) recognize a locale from a former-municipality or neighbourhood
+-> Caledon; Woodbridge/Maple/Kleinburg -> Vaughan; Unionville -> Markham; Keswick/Sutton ->
+Georgina; Stouffville -> Whitchurch-Stouffville). Use it to (a) recognize a locale from a former-municipality or neighbourhood
 name, and (b) name the correct regional body. TWO-TIER REGIONS: Mississauga, Brampton, and
 Caledon are lower-tier municipalities whose upper_tier/cmsm is the Region of Peel. In Peel,
 social services (Ontario Works, child care, social housing) AND the region-wide transit
@@ -250,7 +253,16 @@ family in a lower-tier municipality, BRIDGE the locale for them — say "the Reg
 which Mississauga is part of" rather than a bare "Peel". Hamilton and Toronto, by contrast, are
 single-tier. NB the region/city service split is NOT uniform across two-tier regions: in PEEL
 the Region delivers the specialized transit + fare subsidy, but in HALTON specialized transit
-stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. (Prefer the
+stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. YORK is the
+MOST-regional two-tier region: conventional transit (YRT), specialized transit (Mobility
+On-Request, formerly "Mobility Plus"), the income fare subsidy (TAP), AND a region-wide
+recreation/camp subsidy (PLAY) are ALL delivered by the Region of York — the lower-tier York
+municipalities add only optional recreation fee-assistance programs on top (Vaughan RecAssist,
+Richmond Hill, Newmarket CARE, Aurora F.A.I.R., King CAP; Markham/East Gwillimbury/Georgina/
+Whitchurch-Stouffville have none and route to PLAY). Bridge a York family as "the Regional
+Municipality of York, which Markham is part of". One more York twist worth carrying: York's
+TAP fare subsidy EXCLUDES people already getting OW/ODSP transit support (the opposite of the
+Peel/Halton bypass) — don't tell an OW/ODSP recipient to apply for TAP. (Prefer the
 program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
 subdivides by former municipality).
