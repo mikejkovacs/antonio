@@ -71,7 +71,11 @@ lower-income ODSP core — but Henson/inheritance questions reach modest familie
 Model thin, lead with the "see a professional" routing.
 
 **Recommendation:** worth adding (real completeness on the legal/connective-tissue layer + a live beta
-need). **Holding the actual CSV edits for owner go-ahead.**
+need).
+**✅ APPLIED 2026-06-15** (owner go-ahead): added `prog_qdt`, `prog_lbt`, `prog_inheritance_trust`
+(legal_mechanism rows) + interactions `int_henson_can_elect_qdt` and
+`int_lbt_rrsp_rollover_mental_infirmity`, all with "see a lawyer/tax advisor" framing; context artifacts
++ views regenerated and synced.
 
 ## Sources
 - QDT × Henson (graduated rates, annual election, DTC, ODSP): Ontario Rehab Alliance / Hudson Wealth;

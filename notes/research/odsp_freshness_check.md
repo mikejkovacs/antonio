@@ -17,10 +17,10 @@ The deck and our data agree; no correction needed today.
 - **ODSP rates increase 1.9% effective July 1, 2026** (publicly announced; same 1.9% already noted on
   our ACSD row). After that date the $1,408 single figure (and shelter/basic components) will be stale
   → new single ≈ **$1,435/mo** (exact published amounts from ontario.ca on/after July 1).
-- **Action (proposed, held for go-ahead):** a small annotation to the ODSP `typical_annual_value_notes`
-  noting the July 1 2026 +1.9% and a **re-verify trigger on/after 2026-07-01**. Pure maintenance — does
-  not change the current (correct) figure. Bundle with the next freshness pass or the pending Layer 1
-  edits.
+- **✅ APPLIED 2026-06-15** (owner go-ahead): added `int_odsp_july_2026_rate_increase`
+  (kind=`re_verification_trigger`) + annotated the ODSP row `notes` with the July 1 2026 +1.9% and the
+  re-verify-on/after-2026-07-01 trigger, so it surfaces in the freshness cadence. Current figures
+  unchanged (they're correct until July 1).
 
 ## Sources
 - ODSP eligibility / amounts: https://www.ontario.ca/page/ontario-disability-support-program-eligibility-income-support

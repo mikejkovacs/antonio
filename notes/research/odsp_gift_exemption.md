@@ -73,8 +73,10 @@ clear consequence is probably enough.)*
 **Schema fit:** matches existing `program_interactions.csv` columns exactly — no schema change needed.
 **Effort:** ~1 row, low. **Verification cadence:** ODSP directive review (per the freshness commitment).
 
-**Recommendation:** proven correct and relevant; **worth adding.** Holding the actual CSV edit for owner
-go-ahead (Layer 1 data change).
+**Recommendation:** proven correct and relevant; **worth adding.**
+**✅ APPLIED 2026-06-15** (owner go-ahead): added `int_odsp_gift_voluntary_payment_exemption` and
+`int_odsp_cash_value_assets_100k_exemption` (segregated-fund $100k combined cap — verified vs Directive
+4.8) to `program_interactions.csv`; context artifacts + views regenerated and synced.
 
 ## Sources
 - ODSP Income Support Policy Directive **5.8 — Gifts and Voluntary Payments**:

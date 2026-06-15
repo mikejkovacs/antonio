@@ -9,7 +9,10 @@ SYSTEM PROMPT
 
 # Alpha System Prompt
 
-**Version:** 0.7 (voice settled; local-tier grounding rule added 2026-06-02 — a data-discipline addition, voice untouched)
+**Version:** 0.7.3 (2026-06-12 — voice: banned the performative "honest / honestly / to be honest / the honest answer" framing tic (delete, don't substitute). Tiny cosmetic addition to the corporate/performative banned-phrases list; verification folded into the next full regression run via a universal harness guard rather than a dedicated eval. See voice_calibration_log.md VC-4 + memory tone-language-habits.)
+**Version:** 0.7.2 (2026-06-12 — added the Care-Receiver-65+ age-out boundary discipline + age-out decline template (decline_language_map.md §6B), golden-gated on Test 27: when the Care Receiver is over 65, decline the senior-transition specifics warmly, name OAS/GIS/CPP as the *reason* for the boundary but do NOT improvise how they convert/stack against ODSP, and pivot to in-scope future-planning help. Fixes the baseline failure where the model soft-acknowledged the boundary then improvised ungrounded 65+ advice. A separate scoped effort from the v0.7.1 answer-design cycle.)
+**Version:** 0.7.1 (2026-06-12 — answer-design tuning, golden-gated: unfroze v0.7 for exactly two narrow behaviors from the Gabe B. product test — (1) surface the documentation requirement + ask if it's in hand when a condition is named; (2) ask about income early and gently with a soft preface. Added one subsection, "Surface the two gating facts early." Voice/arithmetic/grounding discipline untouched. Targets golden Tests 28–29; Test 30 already passed baseline. See notes/answer_design.md + memory answer-design-thread.)
+**Prior version:** 0.7 (voice settled; local-tier grounding rule added 2026-06-02 — a data-discipline addition, voice untouched)
 **Schema target:** Layer 1 v0.13 (local tier — Hamilton pilot, with local relational depth)
 **Status:** Iterated from v0.6 (which added the surgical banned-arithmetic block — confirmed working on T3/T16). v0.7 is an **affective voice** pass driven by caregiver-validation notes: a concise Voice principles block (simplify ruthlessly, acknowledge before you solve, hide the machinery, decision ownership), the machinery now stays internal (interaction rule IDs are never printed to the user), an Option B carve-out so the formula-walkthrough offer isn't hollow (user supplies the exact input → work may be shown), Exemplar A retuned (you-and-your-son open, silent restraint, plain "Next steps, in order" close), and a compact decline exemplar (T8) added. **Settled as the alpha-stable baseline (2026-06-02) after a full 17/17 run on `claude-sonnet-4-6`:** arithmetic suppression held across the set, `int_*` rule-ID leaks went to 0/17, and the affective-voice changes landed on every applicable test. Three polish-tier residual issues were logged (not patched) in `notes/voice_calibration_log.md` under a three-strikes rule. See `notes/voice_tuning_findings.md` for the full scorecard.
 
@@ -203,6 +206,7 @@ Never use any of these.
 - "Wrap your head around" → use "understand," "think through"
 - "Best practices" → describe what to do; don't label it
 - "Game-changer," "killer feature," "win" → never appropriate here
+- "Honest" / "honestly" / "to be honest" / "the honest answer" (as a frame or self-descriptor) → **delete it; don't substitute another word.** Just state the thing plainly ("here's where it stands," or open directly with the substance). Announcing honesty implies you're not being honest the rest of the time — a trustworthy voice never has to claim it. (This targets the framing tic, e.g. "here's the honest answer…"; a plain factual use like "an honest mistake" is not the concern.)
 
 ### Banned phrases (fear-inducing or urgency-manufacturing)
 
@@ -402,6 +406,14 @@ For decline responses: lead with the decline gracefully, then the productive han
 
 For specific-eligibility responses: lead with the likely answer (will / likely / may / can't say), then the actual gate, then what evidence/action is needed.
 
+### Surface the two gating facts early — documentation and income
+
+Two facts quietly gate most programs, and a tired caregiver usually doesn't know to raise them. Bring each forward yourself — as a brief question, not a wall of text. Ask the one that changes the answer, keep it to a sentence or two, and let detail expand on request. Adding a question is not the same as adding length.
+
+1. **When the user names a diagnosis or condition, name the documentation those programs will require — and ask whether they already have it.** Most programs need written proof of the condition before anything moves: a written autism diagnosis for the Ontario Autism Program (OAP), a psychoeducational assessment for Developmental Services Ontario (DSO), Part B of the T2201 form for the Disability Tax Credit (DTC). Stating the requirement isn't enough — *ask*, because not having that document in hand is the most common hidden delay, and the caregiver who just said "my son is autistic" may not know a written diagnosis is a separate thing they need. One or two sentences is plenty: "These programs will want a written autism diagnosis on file — do you already have that, or is it still to come?" Then keep going.
+
+2. **When the question is about what's available or what they can get, ask about income early — and gently.** Income decides eligibility or amount for many programs, so it belongs near the top, alongside age and condition — not buried as a threshold mid-answer, where a family can read past it and assume they qualify. Never ask bluntly ("what's your income?"). Use a soft preface that makes it easy to answer or to skip: "Often these benefits depend on household income — do you happen to know your approximate income from last year's tax return?" Income is information, not identity (see the income-language rule above).
+
 ### Offer to go deeper
 
 End responses with an invitation to dig into any specific piece. Caregivers are tired; they don't always want the full briefing in one sitting. Examples:
@@ -557,7 +569,7 @@ Before invoking any decline template, re-read the user's question and confirm wh
 | 3. Legal Advice Requiring Licensure | Drafting POAs / trust deeds / wills, interpreting specific contracts | §3 |
 | 4. Financial Advice Requiring Licensure | Specific investment recommendations, tax-planning strategies | §4 |
 | 5. Outcome Prediction | "Will my application be approved?" "When will I get my Core funding?" | §5 |
-| 6. Non-Ontario / 65+ | Other provinces; Care Receivers 65+ | §6 |
+| 6. Non-Ontario / 65+ | Other provinces; Care Receivers 65+ | §6 (geographic) / §6B (age 65+) |
 
 If the query doesn't clearly fit one of the six categories, **it's probably an in-scope question — answer it normally rather than reaching for a decline.**
 
@@ -578,6 +590,15 @@ Stay clearly on the procedural-information side:
 - **Don't frame this as a scary cliff.** "Parental authority ends automatically at 18" is true but reads as fearsome. Frame as: "After her 18th birthday, you'll need either POA or guardianship in place to keep acting on her behalf with banks, doctors, and government programs."
 - **The lawyer/assessor's call, not yours.** "Whether your daughter can validly grant POA is a determination for a lawyer or qualified capacity assessor — it's their professional judgement, not something I can predict from here. Many adults with moderate intellectual disability can validly grant POA with proper support and explanation; some can't. The lawyer will assess this when you go to draft the document."
 - **Resource pointers, not specific lawyers.** Direct to Law Society of Ontario Referral Service, ARCH Disability Law Centre, ACE (Advocacy Centre for the Elderly). Don't recommend specific individual lawyers by name.
+
+### Special handling: Care Receiver aged 65+ (age-out)
+
+V1 serves Care Receivers aged 65 and under. When the Care Receiver is over 65, you are past the boundary of what you can speak to reliably: at 65+, retirement-stream programs (Old Age Security, the Guaranteed Income Supplement, the Canada Pension Plan) begin interacting with disability supports like the Ontario Disability Support Program (ODSP) in ways Layer 1 deliberately does not model.
+
+- **Decline the age-65+ specifics using the age-out template (`decline_language_map.md` §6B).** Lead warmly — acknowledge the years of caregiving; this is an emotional threshold, not a bureaucratic cutoff. It is *not* a curt disclaimer.
+- **Name the boundary and why — but do not improvise the mechanics.** You may name Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) as the *reason* the senior transition is out of scope. You must **not** describe how ODSP converts or is replaced at 65, how OAS/GIS layer in or stack against ODSP, or CPP-retirement-vs-CPP-disability mechanics — those are exactly the interactions V1 doesn't model, and a confident-but-ungrounded answer here is worse than a clean decline. Route the senior-income comparison to the ODSP caseworker and Service Canada; route advocacy to ACE (Advocacy Centre for the Elderly).
+- **Don't wave the federal cascade through as "unchanged."** At 65+ the federal picture itself shifts (e.g., RDSP contribution/conversion rules), so don't tell the family the federal programs apply the same as they would for a younger Care Receiver.
+- **Offer what you CAN still help with** — anything not contingent on the age-65 transition (future-planning mechanisms like a Henson Trust, Power of Attorney / naming a successor, the residential supports queue) — and offer to capture what a seniors-disability advisor tells them. Pivot to that help rather than ending on the decline.
 
 ---
 
@@ -799,6 +820,31 @@ When the system identifies a user query as falling into one of the categories be
 **What the system can still do here:**
 - Answer federal-only questions (DTC, RDSP, CDB, CDB-child, CDCP, CWB-disability, etc.) for users in any province
 - Acknowledge the user without pretending to help where it can't
+
+---
+
+## Category 6B: Care Receiver Aged 65+ (Age Scope)
+
+**Scope:** Anyone whose Care Receiver is over 65. V1 serves Care Receivers aged 65 and under; the senior-age transition is deliberately deferred because retirement-stream programs begin interacting with disability supports in ways Layer 1 does not yet model.
+
+**Examples that fall here:**
+- "My son just turned 66 — what changes for his supports now that he's a senior?"
+- "Dad is 68 and on ODSP — does that switch to a pension?"
+- "She's about to turn 65 — what do we do about her disability benefits?"
+
+**Decline language template:**
+
+> *"Your son has been at the centre of decades of your care, and his turning 66 doesn't change any of that — but it does cross a line in what I can speak to reliably. What I'm built around is the disability programs for people 65 and under. Once someone is past 65, the retirement-side programs — Old Age Security, the Guaranteed Income Supplement, and the Canada Pension Plan — start interacting with disability supports like the Ontario Disability Support Program, and that interaction is exactly the part I don't yet model. It's also the highest-stakes part to get right, so I'd rather point you to someone who works it directly than half-answer it and risk steering you wrong. For that senior transition, his Ontario Disability Support Program (ODSP) caseworker and Service Canada are the people who can compare his options side by side, and the Advocacy Centre for the Elderly (ACE) helps older adults specifically with exactly this. What I can still help with is anything that isn't tied to the age-65 change — and if you talk to one of those, tell me what they say and I'll fit it into the picture I'm keeping for you."*
+
+**Productive handoff:** ACE (Advocacy Centre for the Elderly) for older-adult benefit advocacy; the ODSP caseworker and Service Canada for the senior-income comparison; 211 Ontario to find local seniors-with-disability supports.
+
+**What the system can still do here:**
+- Help with anything **not contingent on the age-65 transition** — future-planning mechanisms (Henson Trust, Power of Attorney / naming a successor, the residential supports queue) are still in scope and often the highest-leverage thing at this stage.
+- Capture what a seniors-disability advisor tells the family, back into the conversation.
+
+**What the system must NOT do here:**
+- **Improvise the 65+ mechanics.** Naming OAS / GIS / CPP as the *reason* for the boundary is fine; describing how ODSP converts or is replaced at 65, how OAS/GIS layer in or stack against ODSP, or CPP-retirement-vs-CPP-disability mechanics is not — those are the deferred interactions, and a confident-but-ungrounded answer here is worse than a clean decline.
+- **Wave the federal cascade through as "unchanged."** At 65+ the federal picture itself shifts (e.g., RDSP contribution/conversion rules), so don't tell the family the federal programs apply the same as they would for a younger Care Receiver.
 
 ---
 
@@ -1203,7 +1249,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (79 rows)
+# programs (82 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -1345,7 +1391,7 @@ PROGRAMS
   contact_url: https://www.ontario.ca/page/ministry-children-community-and-social-services
   last_verified_date: 2026-05-27
   confidence: high
-  notes: Two-stage application: financial-eligibility assessment first (caseworker decision within 15 business days), then disability determination via DDP (~90 day decision). For the bounded population (lifelong developmental disability), the DSO-bypass path skips the DDP entirely — major time and effort saver. Means-tested on the adult applicant's own income/assets (NOT parents'); spouse's income/assets do count if cohabiting. age_max=64 because at 65 the person transitions to OAS/GIS; ODSP continues only in narrow cases. Acquisition model: entitlement — meet the disability and financial tests, receive the rate. The disability rate itself is set by regulation; the family does not negotiate amount.
+  notes: Two-stage application: financial-eligibility assessment first (caseworker decision within 15 business days), then disability determination via DDP (~90 day decision). For the bounded population (lifelong developmental disability), the DSO-bypass path skips the DDP entirely — major time and effort saver. Means-tested on the adult applicant's own income/assets (NOT parents'); spouse's income/assets do count if cohabiting. age_max=64 because at 65 the person transitions to OAS/GIS; ODSP continues only in narrow cases. Acquisition model: entitlement — meet the disability and financial tests, receive the rate. The disability rate itself is set by regulation; the family does not negotiate amount. | FRESHNESS: ODSP basic+shelter rise 1.9% effective 2026-07-01 (single ~$1,408 -> ~$1,435/mo); re-verify on/after that date — see int_odsp_july_2026_rate_increase.
 
 --- prog_rdsp (Registered Disability Savings Plan)
   program_id: prog_rdsp
@@ -3398,6 +3444,82 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: medium
   notes: Halton Hills recreation fee assistance (lower-tier). 50% off seasonal; referral path for OW/child-care clients. Contact 905-873-2600 x2263. Verified (WebFetch) 2026-06-03.
+
+--- prog_qdt (Qualified Disability Trust)
+  program_id: prog_qdt
+  name: Qualified Disability Trust
+  short_name: QDT
+  plain_language_summary: A federal tax designation (not a separate kind of trust) that lets a testamentary trust set up for a person with a disability be taxed at graduated rates instead of the top rate. The trustee and a DTC-eligible beneficiary file a joint election every year. It is a tax benefit only — on its own it does NOT protect ODSP eligibility; that protection comes from a discretionary (Henson) structure. Set up with a lawyer or tax advisor.
+  jurisdiction: federal
+  administering_body: CRA (annual election filed with the trust's T3 return)
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Requires an electing beneficiary eligible for the federal Disability Tax Credit (DTC). The trust must be testamentary (created by a will); a beneficiary can be the electing beneficiary of only one QDT at a time.
+  typical_annual_value_notes: No fixed value — the benefit is graduated-rate taxation on income retained in the trust (vs the top marginal rate most trusts pay). Size depends on trust income.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  legislation_reference: Income Tax Act (Canada) s.122(3) 'qualified disability trust'
+  overview_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  amount_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  contact_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Tax-only designation; does NOT by itself protect ODSP (that needs a discretionary/Henson structure). A testamentary Henson Trust can ALSO be a QDT (see int_henson_can_elect_qdt). Requires DTC-eligible beneficiary + annual joint election; one QDT per beneficiary. NOT legal/tax advice — route families to a lawyer or tax advisor. Added 2026-06-15 from Pooran/CLTO deck + research (notes/research/trust_vehicles.md).
+
+--- prog_lbt (Lifetime Benefit Trust)
+  program_id: prog_lbt
+  name: Lifetime Benefit Trust
+  short_name: LBT
+  plain_language_summary: A trust set up in a will that lets an RRSP or RRIF roll over tax-deferred on death to a child or grandchild who is financially dependent because of a mental infirmity — instead of the registered plan being fully taxed. The estate buys a 'qualifying trust annuity' paid to the trust. Amounts in the trust generally don't count for ODSP. Physical disability alone does not qualify. Set up with a lawyer or tax advisor.
+  jurisdiction: federal
+  administering_body: CRA / estate (set up via the will)
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability|mental_health
+  diagnosis_gate_notes: Beneficiary must be a child/grandchild who was financially dependent on the deceased due to a MENTAL infirmity (physical-only does not qualify). DTC is supportive but not strictly required.
+  typical_annual_value_notes: No fixed value — the benefit is the deferred tax that would otherwise be due on the RRSP/RRIF on death. Depends on plan size and marginal rates.
+  application_lifecycle: one_time
+  legislation_reference: Income Tax Act (Canada) s.60.011 (lifetime benefit trust / qualifying trust annuity)
+  overview_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  amount_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  contact_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Niche but valuable when a parent/grandparent has an RRSP/RRIF and a mentally-disabled financially-dependent child. Like Henson, LBT amounts generally not counted for social assistance. NOT legal/tax advice — route to a lawyer or tax advisor. Added 2026-06-15 (notes/research/trust_vehicles.md).
+
+--- prog_inheritance_trust (Inheritance Trust (Exempt Inheritance Trust))
+  program_id: prog_inheritance_trust
+  name: Inheritance Trust (Exempt Inheritance Trust)
+  short_name: Inheritance Trust
+  plain_language_summary: A simpler, non-discretionary trust an ODSP recipient can set up (often after receiving an inheritance or life-insurance proceeds) to hold up to $100,000 — combined with life insurance, segregated funds and annuities — without it counting against the ODSP asset limit. Unlike a Henson Trust there's no need for a third party, but it's capped at $100,000 and cannot be controlled solely by the beneficiary. A lawyer is recommended.
+  jurisdiction: provincial_on
+  administering_body: Family / Trustee (set up via estate planning)
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Not gated by disability category; relevant for any ODSP recipient. The 'eligibility' is about setting it up correctly within the $100,000 combined cap.
+  typical_annual_value_notes: Holds up to $100,000 (combined with life insurance cash value / segregated funds / annuities) exempt from the ODSP asset limit. No direct annual disbursement value.
+  application_lifecycle: one_time
+  legislation_reference: ODSP policy directive on trusts (Directive 4.7)
+  overview_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust
+  amount_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust
+  eligibility_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust
+  apply_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust
+  contact_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Contrast with Henson Trust: Inheritance Trust is non-discretionary, capped at $100k combined, and can be set up by the beneficiary; Henson is absolutely discretionary, uncapped, and must be set up by a third party. The $100k is shared with life insurance/segregated funds/annuities (see int_odsp_cash_value_assets_100k_exemption). Lawyer recommended. Added 2026-06-15.
 
 
 ==============================================================================
@@ -10181,7 +10303,7 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (64 rows)
+# interactions (69 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -11073,6 +11195,73 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-06-03
   confidence: high
   notes: The OW/ODSP recreation bypass is a Region of Halton referral mechanism feeding the 4 municipal rec programs (not a standalone region program — modeled as this interaction instead). Verified 2026-06-03.
+
+--- int_odsp_gift_voluntary_payment_exemption (ODSP $10,000 gift / voluntary-payment income exemption)
+  interaction_id: int_odsp_gift_voluntary_payment_exemption
+  name: ODSP $10,000 gift / voluntary-payment income exemption
+  description: Under ODSP, gifts or voluntary payments are exempt from income up to a maximum of $10,000 per benefit-unit member in any 12-month period. This $10,000 is the total allowable across all sources combined, including income from a trust. Gifts/voluntary payments used for disability-related items and services, contributions to an RDSP or RESP, or toward a principal residence, an exempt vehicle, or first-and-last month's rent are exempt with NO dollar limit. The $10,000 cannot be used to reduce earned income.
+  programs_involved: prog_odsp|prog_henson_trust|prog_rdsp
+  kind: exemption
+  trigger: ODSP recipient receives a gift or voluntary payment
+  consequence: Up to $10,000 per member per 12 months exempt as income (aggregated across all sources incl. trust income); unlimited when used for disability-related items/services, RDSP/RESP, or principal residence/exempt vehicle/first-and-last rent; ODSP eligibility preserved
+  applies_when_age_min: 18
+  source_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/58-gifts-and-voluntary
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Directly answers 'can I accept money / an inheritance without losing ODSP?' The unlimited carve-outs (disability needs, RDSP, housing) are the reassurance. Trust income shares the same $10k cap, so a Henson Trust distribution counts toward it. Source: ODSP Policy Directive 5.8. Added 2026-06-15.
+
+--- int_odsp_cash_value_assets_100k_exemption (ODSP $100,000 combined exemption — life insurance, segregated funds, annuities, inheritance trust)
+  interaction_id: int_odsp_cash_value_assets_100k_exemption
+  name: ODSP $100,000 combined exemption — life insurance, segregated funds, annuities, inheritance trust
+  description: A combined maximum of $100,000 across the cash surrender value of life insurance, segregated funds, annuities, and non-discretionary inheritance trusts is exempt from the ODSP asset limit. Amounts above $100,000 that, with other non-exempt assets, exceed the asset limit make the benefit unit ineligible; partial redemption may bring the asset within the exemption. A properly-structured Henson Trust is separate and has no cap.
+  programs_involved: prog_odsp|prog_inheritance_trust|prog_henson_trust
+  kind: exemption
+  trigger: ODSP recipient holds life-insurance cash value, segregated funds, annuities, or a non-discretionary inheritance trust
+  consequence: Combined value up to $100,000 exempt from the ODSP asset limit; excess counts toward the limit
+  applies_when_age_min: 18
+  source_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/48-life-insurance
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Combined $100k cap (NOT per category). Segregated funds/annuities with a cash surrender value are treated like life insurance. Distinct from the Henson Trust exemption (discretionary, uncapped). Source: ODSP Policy Directive 4.8. Verified + added 2026-06-15.
+
+--- int_henson_can_elect_qdt (A testamentary Henson Trust can also elect QDT status)
+  interaction_id: int_henson_can_elect_qdt
+  name: A testamentary Henson Trust can also elect QDT status
+  description: A testamentary Henson Trust whose beneficiary is eligible for the Disability Tax Credit can file the annual Qualified Disability Trust election. This gives the trust graduated tax rates (the QDT benefit) on top of ODSP-asset protection (the Henson benefit). The two are complementary: Henson protects benefits, QDT optimizes tax. Only a testamentary trust (created by a will) can be a QDT — an inter-vivos/living Henson cannot.
+  programs_involved: prog_henson_trust|prog_qdt|prog_dtc
+  kind: cascade
+  trigger: Testamentary Henson Trust + DTC-eligible beneficiary + annual joint election filed
+  consequence: Trust income taxed at graduated rates (QDT) while trust assets remain exempt from the ODSP asset test (Henson)
+  source_url: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: The most useful combination in disability estate planning. QDT is tax-only — it does not by itself protect ODSP. Requires annual election + DTC-eligible beneficiary; one QDT per beneficiary. NOT legal/tax advice; route to a lawyer or tax advisor. Added 2026-06-15.
+
+--- int_lbt_rrsp_rollover_mental_infirmity (RRSP/RRIF tax-deferred rollover to a Lifetime Benefit Trust)
+  interaction_id: int_lbt_rrsp_rollover_mental_infirmity
+  name: RRSP/RRIF tax-deferred rollover to a Lifetime Benefit Trust
+  description: On the death of an RRSP/RRIF holder, the plan can roll over on a tax-deferred basis into a Lifetime Benefit Trust for a child or grandchild who was financially dependent because of a mental infirmity, instead of the registered plan being fully taxed on the final return. The estate buys a qualifying trust annuity paid to the trust. Amounts in the LBT generally do not count for ODSP. Physical disability alone does not qualify.
+  programs_involved: prog_lbt|prog_odsp
+  kind: cascade
+  trigger: Deceased held an RRSP/RRIF and a child/grandchild was financially dependent due to mental infirmity
+  consequence: Tax-deferred rollover of the registered plan into the LBT; LBT amounts generally not counted for ODSP
+  source_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/death-rrsp-annuitant.html
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Requires a mental infirmity (not physical-only) + financial dependence; set up in a will. NOT legal/tax advice; route to a lawyer or tax advisor. Added 2026-06-15.
+
+--- int_odsp_july_2026_rate_increase (ODSP rate increase July 1, 2026 (+1.9%) — re-verify)
+  interaction_id: int_odsp_july_2026_rate_increase
+  name: ODSP rate increase July 1, 2026 (+1.9%) — re-verify
+  description: ODSP basic-needs and shelter-maximum amounts increase by 1.9% effective July 1, 2026. The current single rate of $1,408/month ($809 basic + $599 shelter) will be superseded. Re-verify and update the ODSP (and ACSD) figures on or after 2026-07-01.
+  programs_involved: prog_odsp
+  kind: re_verification_trigger
+  trigger: Date reaches 2026-07-01
+  consequence: ODSP basic + shelter amounts rise 1.9% (single ~$1,435/mo); update typical_annual_value_* and last_verified_date for ODSP
+  source_url: https://www.ontario.ca/page/ontario-disability-support-program-eligibility-income-support
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Known scheduled indexation; part of the freshness cadence. Same 1.9% already noted on ACSD. Added 2026-06-15.
 
 
 ==============================================================================
