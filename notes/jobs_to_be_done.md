@@ -6,6 +6,48 @@ Organized into clusters: orientation jobs, operational jobs, change-driven jobs,
 
 ---
 
+## Beta validation (2026-06-15) — what the first calls confirm + add
+
+*The list below was desk-reasoned. These are the first results of testing it against beta signal — 8
+touchpoints: 4 caregiver-households (Gabe B., Sally & Mike W., Christine A., Leah B.), 2 professionals
+(Chris C., Sophie P.), 2 adjacent (Lynn A., Mike A.). Detail in `notes/user_feedback/`.*
+
+**Existing 13 jobs — status:**
+
+| Job | Status | Beta evidence |
+|---|---|---|
+| **A1** I don't know what I don't know | ✅ **Confirmed (top job)** | "Awareness precedes navigation" — 4 voices; "from the day of diagnosis" (Gabe, Christine, Leah). |
+| **A2** Prepare for the 16–21 transition | ✅ Confirmed but **variable** | Hard for some (Sally & Mike, Christine), can be seamless for others (Chris C.) — don't over-generalize. |
+| **A3** Catch-up on X I never applied for | ✅ Confirmed | The DTC catch-up / peer-heard pattern (Lynn A.). |
+| **B1** Renewals / actions due | ✅ Confirmed | "There's always something to stay on top of" (Sally & Mike, Christine, Leah). |
+| **B2** I heard about something — can I claim it? | ✅ **Confirmed (strong)** | Facebook/peer-sourced (all; PAL group — Leah; Lynn). |
+| **B3** Prep for a meeting | ◻ Partial | DSO 6-hr assessment + Passport pre-work (Leah); not yet a named need. |
+| **B4** Take stock — am I missing anything? | ✅ Confirmed | "A lot of people feel they miss things" (Sophie, Sally & Mike, Christine). |
+| **C1** Something changed — what changes? | ✅ **Confirmed (strong)** | "If I move, do benefits change?" + proactivity (Christine). |
+| **C2** Moving / switching — what comes with us? | ✅ Confirmed | Moves + school changes (Christine, Sophie, Sally & Mike). |
+| **D1** If X approved, what cascades? | ✅ Confirmed (modeled) | DTC-unlock / the CCC case. |
+| **D2** Strategic life decision impact | ✅ **Confirmed (strong)** | The ODSP-cliff: "what can I do without losing ODSP?" (Sally & Mike, Christine) — see N3. |
+| **D3** Denied — appeal? | ◻ Partial | Qualification difficulty / "make them look incapable" (Sally & Mike, Christine) — adjacent. |
+| **E1** Contingency if something happens to me | ✅ **Confirmed (strong)** | Guardianship dilemma ("don't both get in a coma" — Leah); wills (Sally & Mike, Christine, Leah) — the legal-capacity gap. |
+| **E2** Get a new helper up to speed | ✅ **Confirmed (strong, concrete)** | The care-worker handoff doc (Leah) — government workers change/move; family is the only constant. |
+
+**New jobs the betas surfaced (not cleanly in the 13):**
+- **N1 — "Complete the form/answer for me — without making me dwell on my child's deficits."** The
+  deficit free-form / negative-spiral relief. High acuity. (Christine A., Sally & Mike W., Leah B.) →
+  answer-design "draft free-form answers, right tone."
+- **N2 — "One living record so I never re-enter everything."** The fill-once source of truth; caregivers
+  already improvise it ("one big document," files on a computer). (Christine A., Leah B.) → Layer 2.
+- **N3 — "Reassure me I won't jeopardize my benefits."** The ODSP-cliff *reassurance* — a distinct,
+  high-acuity framing of D2. (Sally & Mike W., Christine A.)
+- **N5 — "Set realistic expectations on waits / timelines."** (Gabe B. wait-times; Christine A. OAP ~7-yr
+  waitlist; Passport waits.)
+
+**Evidence-based priority (top tier so far):** A1 · B2 · B4 · C1 · D2/N3 · E1 · E2 — plus the
+cross-cutting **N1** (deficit-answer relief) and **N2** (living source of truth), which recur across the
+most families and carry the highest emotional weight.
+
+---
+
 ## Cluster A: Orientation jobs
 
 Shared shape: high cognitive load, low prior knowledge, high stakes, caregiver in degraded emotional state. The "one thing at a time, withhold the rest" pattern fits all of these.
