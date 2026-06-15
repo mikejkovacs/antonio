@@ -30,6 +30,7 @@ Antonio helps people caring for someone with a disability in Ontario see every b
   - each with **its own form and its own paperwork**,
   - **endless research**, and **no clear place to start looking**.
 - So real money — and real help — gets missed. The barrier is not laziness or eligibility. It's that **no one can track all of this while also caregiving.**
+- **And it exacts an emotional toll, not only a financial one.** To get funding, parents must repeatedly catalogue everything their child struggles with — and make it sound as severe as possible — a negative spiral that pulls focus from everything their child *can* do. The harm isn't just the missed money; it's what the process does to the parent. *(Christine A.)*
 - (Full numbers, sources, and caveats: [[benefit-gap-individual-framing]]. Keep at individual scale — aggregate "$1.9B unclaimed" is too big to land.)
 
 ## 4. What changes (Outcome)
@@ -129,6 +130,19 @@ deepens over time:
 The trajectory: *"tells you what exists"* → *"does the work; you review."* This rides on the Layer 1
 (landscape) + Layer 2 (knows the family) marriage and the wedge→platform thesis
 ([[antonio-wedge-and-longterm-roadmap]]); also logged as forward work in [[future-roadmap-doc]] (F15).
+
+**It spares the emotional toll, not just the admin.** The funding system forces parents to document —
+over and over — everything their child *can't* do, and to make it sound as severe as possible. Doing
+that repeatedly pulls them into a negative spiral where they lose sight of everything their child *can*
+do (one parent described a seminar that exists purely to let families vent about this). A system that
+*knows the child* can take that on: it drafts the deficit-framed free-form answers so the parent
+**reviews** them rather than **re-lives** writing them — in language chosen with care. Relieving that
+loop is part of the value, not a side effect. *(Christine A., 2026-06-15; cf. Sally & Mike W.)*
+
+**Personalized — a single source of truth.** Caregivers reach for exactly this in their own words:
+*"fill it out once, then update it when things change."* A living record the system *knows*, so they
+never re-enter it — one place, built for *them*, that powers both the proactive surfacing above and the
+free-form drafting. (Direct, unprompted validation of the Layer 2 persistent profile.)
 
 ---
 

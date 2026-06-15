@@ -114,6 +114,14 @@ then tuned, then re-ran.
   v0.7.2) since the last full run; a full pass confirms Tests 1–26 didn't regress. The income-early rule is the
   main regression-risk to watch (could over-trigger income questions in definition/decline queries).
 
+**Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —
+Antonio *drafts* the open-ended narrative answers forms demand ("describe how your child struggles")
+knowing the family, with **tone that avoids the deficit negative-spiral** (a real emotional harm — see
+positioning §3/§9). Drafting = help-maturity ladder (populate forms); the **tone judgment = answer
+design**. Christine also reinforced **proactivity** (surface changes on moves / age transitions —
+she'd learned things reactively, too late) and a **fill-once source of truth** (Layer 2). In
+`notes/answer_design.md` (evidence + open question).
+
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],

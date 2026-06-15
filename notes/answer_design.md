@@ -118,6 +118,13 @@ asking and what they can do next.
   thing, progressive disclosure.** Directly informs the "task list without feeling like a burden" open
   question below and the don't-bombard principle. *(2026-06-12 call;
   `notes/user_feedback/2026-06-12_professional_SophieP.md`.)*
+- **Christine A. (caregiver, son 6, autism) — 2026-06-15:** pushed **proactivity** hard (surface what
+  changes on a move / age transition — she'd learned things *reactively* and too late), reinforcing the
+  proactivity principle. Wants a **fill-once living source of truth** (Layer 2). Two answer-design asks:
+  (1) **draft the free-form answers** ("tell me where your child struggles") *for* the parent, knowing
+  the child — with **tone chosen to avoid the deficit negative-spiral** (a real emotional harm; see
+  positioning §9); (2) **clear, clickable next steps** (hyperlinked titles where she knows exactly why
+  she's clicking). *(`notes/user_feedback/2026-06-15_caregiver_ChristineA.md`.)*
 - **LLM comparison — the CCC case (2026-06-11, golden Test 3):** asked *"what does DTC unlock?"*,
   Antonio correctly **excluded** the Canada Caregiver Credit — CCC is modeled as DTC-*independent*
   (`int_ccc_eligibility_independent_of_dtc`), so the omission was *literally precise*. But CCC genuinely
@@ -179,4 +186,10 @@ today** — capture and decide first.
 - How do we present a *task list* without it feeling like a burden (the thing caregivers are already
   drowning in)?
 - How many programs is "enough" in one answer before we should split or sequence?
-- How do links render so they help rather than scatter attention?
+- How do links render so they help rather than scatter attention? *(Christine A. valued clearly-labelled
+  hyperlinked titles — she knew exactly why she was clicking.)*
+- **Free-form generation + its tone.** Should Antonio *draft* the open-ended narrative answers forms
+  demand ("describe how your child struggles"), given it knows the family? If so, the **tone is
+  load-bearing**: deficit-accurate enough for funding, without forcing the parent to dwell in the
+  negative spiral (Christine A.). The drafting itself sits on the help-maturity ladder (populate forms);
+  the *tone judgment* is squarely answer-design.
