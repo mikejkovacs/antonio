@@ -4,6 +4,13 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.3 (2026-06-15)** — added the **York worked example** (§6) after onboarding York as the 5th area
+  (the most-regional two-tier region). Two reusable lessons captured there: (1) a region can pull
+  *recreation* up to the regional tier too (York PLAY), not just transit — verify the rec tier, not
+  only the transit tier; (2) a local program can **invert** a known interaction — York's TAP fare
+  subsidy *excludes* OW/ODSP transit recipients where Peel/Halton *auto-qualify* them; with no
+  mutual-exclusion interaction `kind`, carry such facts in compact-surviving program text (honesty
+  over coverage). Also: yssn.ca / vaughan.ca / ctnsy.ca WAF-block robots — recorded for the refresh path.
 - **v1.2 (2026-06-03)** — added principle **§2.12 (disability-relevance scope — not a poverty directory)** and a disability-relevance scope gate as the first step of Phase C, after the Toronto pass trimmed three generic low-income emergency funds (Rent Bank, Energy Fund, Hardship Fund) that had no disability hook. (memory `disability-relevance-inclusion-rule`.)
 - **v1.1 (2026-06-03)** — validation-by-use revision after onboarding **Peel** (the first
   two-tier region). Changes, all from lessons that slowed or could have misled the Peel run:
@@ -259,10 +266,52 @@ Strategy sign-off: owner, 2026-06-03.
 > binding constraint as Hamilton: contact verification, not modeling. Full record:
 > `notes/peel_onboarding_research.md`.
 
+### Worked example — York (5th area, the MOST-regional two-tier region, complete 2026-06-15)
+```
+Area name: Regional Municipality of York (9 lower-tier: Vaughan, Markham, Richmond Hill,
+  Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville)
+Trigger: new local area
+Service-delivery structure: TWO-TIER, and the MOST-regional one seen so far. York Region
+  (Community and Health Services = CMSM) delivers OW + child care + social housing/RGI — PLUS
+  conventional transit (YRT), specialized transit (Mobility On-Request, formerly "Mobility
+  Plus"), the income fare subsidy (TAP), AND a region-wide recreation/camp subsidy (PLAY).
+  Lower-tier municipalities add ONLY optional recreation fee-assistance programs on top (and
+  4 of 9 — Markham, East Gwillimbury, Georgina, Whitchurch-Stouffville — have none, routing to
+  PLAY). So nearly everything is regional; contrast Peel (rec at city) and Halton (specialized
+  transit at city).
+Overlapping service regions: DSO Central East (DSO CER, operated by YSSN — NOT the Central West
+  set, so NO reuse from Peel/Halton); Passport via YSSN (York sub-area only); CTC = Children's
+  Treatment Network of Simcoe York (CTNSY, host agency YSSN); OH atHome Central; school boards
+  York Region DSB + York Catholic DSB + CS Viamonde + CSC MonAvenir.
+Two-tier per-city block: all 9 share YRT conventional transit + Mobility On-Request + TAP +
+  PLAY (regional). Municipal rec: Vaughan=RecAssist; Richmond Hill=Fee Assistance Program (LICO,
+  NO OW/ODSP auto-qualify); Newmarket=CARE; Aurora=F.A.I.R. Access (waitlists when full);
+  King=CAP; Markham/East Gwillimbury/Georgina/Whitchurch-Stouffville=none (route to PLAY).
+Access method per domain: york.ca / yrt.ca → WebFetch (live). Municipal rec sites → WebFetch,
+  EXCEPT vaughan.ca (Cloudflare 403s robots — confirmed live via index, re-verify in-browser).
+  yssn.ca → 403s WebFetch (WAF) — use Chrome MCP / in-browser for DSO/Passport/Crisis re-verify.
+  ctnsy.ca pages also 403 some robot fetches.
+Same-region bodies to reuse: NONE from Peel/Halton (different DSO region). Kerry's Place (HQ
+  Aurora) extended from Toronto to York. Partners for Planning added at the PROVINCIAL tier
+  (province-wide, no locale filter). PAL (Parent Advocacy Link) NOT shipped — informal FB group,
+  fails the six-test bar (peer-support routing knowledge only).
+Strategy sign-off: owner (York beta users Leah B. + Sophie P.), 2026-06-15.
+```
+> York outcome: 9 crosswalk rows, 9 Kind-1 programs (4 regional + 5 city), 10 provider records
+> (+ Partners for Planning at the provincial tier; Kerry's Place extended), 3 interactions
+> (1 PLAY OW/ODSP/ACSD bypass + 2 re_verification_triggers: YRT fare increase 2026-07-01, TAP
+> sunset 2026-12-31), 20 joins — **zero new requirements/evidence types minted** (Hamilton's set
+> covered York, as with Peel). Compact context ~155K tokens. New wrinkle vs Peel/Halton: TAP's
+> income fare subsidy EXCLUDES anyone already getting OW/ODSP transit support (the OPPOSITE of
+> the Peel/Halton OW/ODSP→fare-subsidy bypass) — no clean interaction `kind` for a mutual
+> exclusion, so it's carried in compact-surviving program text, not an interaction row (honesty
+> over coverage). Same binding constraint: contact verification, not modeling.
+
 ### Next areas (M2 — parameter blocks to be filled at sign-off)
 - **Toronto** — single-tier; city delivers everything (former municipalities North York / Scarborough / Etobicoke are aliases). **ONE crosswalk row.**
 - **Peel** — ✅ DONE 2026-06-03 (two-tier; worked example above).
-- **Halton** — two-tier; **Region of Halton** delivers social services for Oakville / Burlington / Milton / Halton Hills; transit + rec at the lower-tier city. **Four crosswalk rows.** Reuse DSOCWR + ErinoakKids + CWSDS (all Central West, already authored for Peel — extend `serves_municipalities`). Check whether Halton pulls specialized transit up to the region as Peel does, or leaves it at the city.
+- **Halton** — ✅ DONE 2026-06-11 (two-tier; specialized transit stays at the city — the Peel inverse).
+- **York** — ✅ DONE 2026-06-15 (two-tier; worked example above; the most-regional region — transit *and* rec regional).
 (Structure verified 2026-06-02; memory `mvp-local-launch-set`, `cmsm-city-program-split`.)
 
 ---
