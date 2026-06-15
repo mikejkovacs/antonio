@@ -140,6 +140,7 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 **Steps:**
 1. **Inline spot-checks (allowed without gate):** lightweight manual checks of the new records — IDs resolve, URLs are live, a hand-traced dependency reads correctly, a representative answer would be grounded. Do these freely during/after population.
 2. **Full validation run (GATED — requires owner go-ahead):** the golden-test suite plus, for a new area: the area's representative scenarios **+** at least one dependency/order-of-operations scenario (a cascade or a bypass) **+** one *uncovered-locale* scenario confirming the grounding rule's negative path (model names the *type* + provincial handoff and admits it lacks specifics). **Do not launch this run without explicit owner approval.**
+3. **Expected validation warning — `amount_url` missing (NOT an error):** `build_views.py` flags programs with a blank `amount_url`. This is **expected and acceptable** for local/provincial programs that have **no standalone amount page** — where the amount is discretionary / city-set (e.g. Snow Clearing Subsidy), formula-set (COHB), stated on the overview page itself (Fair Pass), or there is no subsidy at all (Wheel-Trans). For these, the amount lives in `typical_annual_value_notes`. **Do not fake-populate `amount_url`** with a placeholder or a duplicate of the overview URL. On the refresh path (§8), re-check whether a dedicated amount page has since been published and add it **only if a real one exists**. (Confirmed 2026-06-15 across all 36 such rows — every one has an `overview_url`, and 35/36 describe the amount in `value_notes`.)
 **Exit:** spot-checks pass; full run deferred until the owner authorizes it.
 
 ### Phase H — Register freshness
@@ -281,6 +282,10 @@ Strategy sign-off: owner, 2026-06-03.
 - Re-verify each against source; update `last_verified_date`; downgrade confidence or flag if the source no longer corroborates.
 - Likely **does not** audit everything every quarter — the scoped/locale-filtered structure means refresh can be scoped to the slice in question. Define the prioritization rule here when first run.
 - Honor the WAF/JS access caveats recorded in each area's parameter block.
+- **Re-check `amount_url` gaps:** for any program with a blank `amount_url` (expected — see the Phase G note), confirm on each refresh whether a dedicated amount page has since been published, and populate **only if a real one exists** (never fake-populate). The same logic applies to other intentionally-blank typed URLs.
+- **Pick up the modelled event-triggers:** rows of `kind = re_verification_trigger` in `program_interactions.csv` carry known scheduled changes (e.g. `int_odsp_july_2026_rate_increase` — the ODSP +1.9% on 2026-07-01). The refresh path should action these on/after their trigger date.
+
+> **Build-out is a roadmap item (under [[future-roadmap-doc]] F3).** Intent: the *same* `landscape_onboarding_runbook.md` covers **both** onboarding a *new* part of the landscape (§4) **and** refreshing an *existing* part — or the whole landscape (this §8). Build the prioritization rule, the per-field cadence, and the event-trigger sweep here when F3 is picked up.
 
 ---
 
