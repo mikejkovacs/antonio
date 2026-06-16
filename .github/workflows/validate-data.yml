@@ -1,8 +1,11 @@
-name: Validate Layer 1 data
+name: Data integrity
 
-# Backstop for the local pre-commit hook (.githooks/pre-commit): re-runs the data
-# integrity validator on every push and PR so a malformed CSV can't slip through
-# (e.g. a commit made with --no-verify or without the hook installed).
+# Guards for the Layer 1 data, run on every push and PR:
+#   1. validate     — structural + referential integrity of data/*.csv (backstop for the
+#                     local .githooks/pre-commit hook; catches --no-verify or an un-installed hook).
+#   2. artifacts-in-sync — the committed generated files (views/*.csv, alpha_context_*.txt) still
+#                     match what data/*.csv would produce, so the app + golden tests never read
+#                     a stale artifact after a data edit.
 
 on:
   push:
@@ -18,3 +21,19 @@ jobs:
           python-version: "3.11"
       - name: Validate data/*.csv
         run: python3 scripts/validate_data.py
+
+  artifacts-in-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Regenerate generated artifacts from data/*.csv
+        run: sh scripts/regenerate_artifacts.sh
+      - name: Fail if any generated artifact drifted from its source
+        run: |
+          if ! git diff --exit-code -- views/ alpha_context_compact.txt alpha_context_full.txt web/prompt/alpha_context_compact.txt; then
+            echo "::error::Generated artifacts are out of sync with data/*.csv. Run 'sh scripts/regenerate_artifacts.sh' and commit the result."
+            exit 1
+          fi
