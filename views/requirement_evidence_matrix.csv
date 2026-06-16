@@ -7,16 +7,16 @@ et_psychoed_assessment,Psychoeducational assessment,proof_of_disability,,,,,,,,P
 et_t2201_part_b,T2201 Part B — practitioner certification,professional_certification,,,,,,,P,P,P,P,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,6
 et_passport_service_agreement,Passport service agreement,application_action,P,P,P,P,,,,,,,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
 et_cdcp_application_form,CDCP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
+et_health_professional_disability_letter,Regulated health professional disability letter,proof_of_disability,,,,,,,P,,,,,,,,,,,,,,,,,,,,P,,,,,P,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,P,,,P,,,6
 et_adp_application_form,ADP application form,application_action,P,,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
 et_ohip_health_card,Ontario Health Insurance Plan (OHIP) card,identification,P,,P,,,,,,,,A,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
+et_osap_application_form,OSAP application,application_action,P,P,P,,,,,,,,,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,6
 et_adss_report,ADSS — Application for Developmental Services and Supports record,functional_assessment,P,,P,P,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_odsp_application_form,ODSP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_odsp_ddp_health_status,ODSP Disability Determination Package — Health Status Report + Activities of Daily Living,professional_certification,,,,,,,P,P,P,P,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_odsp_eligibility_letter,ODSP eligibility letter,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,5
 et_rdsp_account_documentation,RDSP account documentation at a financial institution,application_action,P,P,P,P,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_ssah_application_form,SSAH application form,application_action,P,,P,P,,,,,,,P,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
-et_health_professional_disability_letter,Regulated health professional disability letter,proof_of_disability,,,,,,,P,,,,,,,,,,,,,,,,,,,,P,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,P,,,5
-et_osap_application_form,OSAP application,application_action,P,P,P,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,A,,A,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,4
 et_government_photo_id,Government-issued photo ID,identification,A,,A,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,4
 et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,A,,,,,,,,,4

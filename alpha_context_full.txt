@@ -1249,7 +1249,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (91 rows)
+# programs (94 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -3764,6 +3764,90 @@ PROGRAMS
   confidence: medium
   notes: Township of King recreation assistance (also reachable at enrichking.ca/cap). Contact cap@king.ca / 905-833-5321. Medium pending published threshold confirmation. URL verified live 2026-06-15.
 
+--- prog_march_break_reimbursement (March Break Reimbursement Fund)
+  program_id: prog_march_break_reimbursement
+  name: March Break Reimbursement Fund
+  short_name: March Break Reimbursement
+  plain_language_summary: Up to $350 to help cover a one-to-one support worker OR a March Break camp or program (not both) for an autistic child or youth up to their 18th birthday. It's funded by the Ontario government and run by Autism Ontario — but it's a random draw, not a guarantee. You apply each year in December–January, and if your name is drawn you submit receipts (up to $350) by the end of March. Ontario residents only.
+  jurisdiction: provincial_on
+  administering_body: Autism Ontario (funded by MCCSS)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Autistic child or youth up to the 18th birthday, Ontario resident. The family must have either retained a one-to-one support worker OR paid for a March Break camp/program — reimbursed for one, not both. Selection is by random draw from all eligible applicants, so applying does not guarantee funding (~1,000+ families funded per cycle).
+  typical_annual_value_low: 0
+  typical_annual_value_high: 350
+  typical_annual_value_notes: Up to $350 per child/youth per year, by reimbursement of receipts for a support worker OR a camp/program (not both). Random-draw allocation — not all eligible applicants receive it.
+  application_lifecycle: annual
+  overview_url: https://www.autismontario.com/marchbreak
+  amount_url: https://www.autismontario.com/marchbreak
+  eligibility_url: https://www.autismontario.com/marchbreakfaq
+  apply_url: https://www.autismontario.com/marchbreakapply
+  contact_url: https://www.autismontario.com/
+  last_verified_date: 2026-06-16
+  confidence: high
+  notes: Government-funded (MCCSS continues to fund March Break programs for children/youth with ASD), administered by Autism Ontario (loc_autism_ontario). 2026 cycle: applications Dec 20 2025–Jan 20 2026; random draw late January; receipts due Mar 31 2026. Windowed annual program with high staleness risk — re-verify the window/amount each fall (int_march_break_window_annual). Surfaced in the Leah B. resource teardown (notes/resource_teardown_leah.md). Sourced from autismontario.com/marchbreak + FAQ, verified 2026-06-16.
+
+--- prog_bswd (Bursary for Students with Disabilities (BSWD))
+  program_id: prog_bswd
+  name: Bursary for Students with Disabilities (BSWD)
+  short_name: BSWD
+  plain_language_summary: An OSAP bursary of up to $2,000 a year for the disability-related educational costs of a post-secondary student with a permanent (or persistent/prolonged) disability — a note-taker, tutor, or assistive technology your studies require. It's non-repayable (but taxable) and sits alongside the larger federal grant of up to $20,000. You apply through OSAP, working with your school's accessibility office.
+  jurisdiction: provincial_on
+  administering_body: Ministry of Colleges and Universities (OSAP)
+  program_type: education
+  acquisition_model: entitlement
+  age_min: 17
+  age_max: 65
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Permanent disability, OR a persistent/prolonged disability with verified status (documented for OSAP). Must be OSAP-eligible — full-time with at least $1 provincial need, OR a part-time grant recipient, OR institution-funded special bursary — and have disability-related educational costs not covered by other funding. No specific diagnosis gate; the test is a permanent/prolonged disability creating functional limitations at the post-secondary level.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 2000
+  typical_annual_value_notes: Up to $2,000 per academic year (Ontario portion), each eligible item subject to its own cap. Non-repayable but taxable. Stacks with the federal Canada Student Grant for Services and Equipment — up to $20,000 (prog_csg_services).
+  application_lifecycle: annual
+  overview_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  amount_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  eligibility_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  apply_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  contact_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  last_verified_date: 2026-06-16
+  confidence: high
+  notes: The Ontario sibling of the two federal student-disability grants already modelled (prog_csg_disability, prog_csg_services). Applied for together via one OSAP application + one disability verification (int_bswd_csg_se_stack). Apply through the school's accessibility/disability services office. The OSAP portal recently reorganised URLs (an older slug 404'd); the English A-Z aid page POCONT1_090876 was confirmed live 2026-06-16 (090877 is the French version). Surfaced in the Leah B. resource teardown.
+
+--- prog_york_housing_stability (Housing Stability Program — York Region)
+  program_id: prog_york_housing_stability
+  name: Housing Stability Program — York Region
+  short_name: Housing Stability Program (York)
+  plain_language_summary: If you're on Ontario Works or ODSP in York Region and hit a housing emergency — rent or utility arrears, an eviction or disconnection notice, last month's rent, moving or storage costs — the Housing Stability Program can help. You book an appointment with a Housing Stability Worker through Access York, who assesses what you need. It's available once every two years.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region (Community and Health Services)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: REQUIRES the applicant be receiving Ontario Works or ODSP in York Region — ODSP receipt is the disability hook (the on-assistance side). Must be homeless or at risk of homelessness, a York resident, and not have received the benefit within the prior two years. People NOT on OW/ODSP use the Homelessness Prevention Program instead (income-tested, generic — deliberately not modelled). Discretionary; a Housing Stability Worker assesses need.
+  typical_annual_value_notes: Discretionary emergency help — preventing eviction (rent arrears) or utility disconnection, last month's rent deposit, moving/storage, utility deposits and reconnection, household items. Amounts at program discretion, assessed by a Housing Stability Worker. Available once every two years.
+  application_lifecycle: periodic
+  renewal_interval_years: 2
+  overview_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  amount_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  eligibility_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  apply_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-16
+  confidence: high
+  notes: York analog of Toronto's Housing Stabilization Fund (prog_toronto_housing_stabilization_fund) — the on-assistance (OW/ODSP) emergency housing fund, where ODSP receipt is the disability hook. Apply via a Housing Stability Worker (toll-free 1-888-256-1112; or Access York 1-877-464-9675, TTY 711). Once every two years; follow-up support up to 6 months. The non-assistance sibling (Homelessness Prevention Program) is generic low-income and deliberately NOT modelled per the disability-relevance inclusion rule. Surfaced in the Leah B. resource teardown. Verified (york.ca) 2026-06-16.
+
 
 ==============================================================================
 REQUIREMENTS
@@ -5651,7 +5735,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (486 rows)
+# joins (498 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -10721,12 +10805,143 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   confidence: high
   notes: King residency.
 
+--- prog_march_break_reimbursement
+  program_id: prog_march_break_reimbursement
+  requirement_id: req_autism_diagnosis
+  evidence_type_id: et_autism_diagnosis_letter
+  is_mandatory: true
+  is_primary: true
+  applies_when_diagnosis_category: autism
+  where_submitted: Submitted with application
+  submission_stage: initial_application
+  confidence: high
+  notes: Child/youth must be autistic
+
+--- prog_march_break_reimbursement
+  program_id: prog_march_break_reimbursement
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  where_submitted: Submitted with application
+  submission_stage: initial_application
+  confidence: high
+  notes: Ontario resident
+
+--- prog_march_break_reimbursement
+  program_id: prog_march_break_reimbursement
+  requirement_id: req_receipts_submission_reimbursement
+  evidence_type_id: et_consumer_receipts_invoices
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  where_submitted: Receipts for support worker OR camp/program, max $350
+  submission_stage: triggered_event
+  confidence: high
+  notes: Submitted only after selection by Mar 31; one of worker OR camp, not both
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_post_secondary_enrollment
+  evidence_type_id: et_osap_application_form
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Via OSAP + school accessibility office
+  submission_stage: initial_application
+  confidence: high
+  notes: Enrolled in a designated post-secondary program
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_permanent_disability_documentation_education
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: OSAP disability verification
+  submission_stage: initial_application
+  confidence: high
+  notes: Permanent or persistent/prolonged disability, verified for OSAP purposes
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_permanent_disability_documentation_education
+  evidence_type_id: et_psychoed_assessment
+  is_mandatory: true
+  is_primary: false
+  where_submitted: OSAP disability verification
+  submission_stage: initial_application
+  confidence: medium
+  notes: A psychoeducational assessment can support the disability verification
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_osap_application_form
+  is_mandatory: true
+  is_primary: true
+  where_submitted: OSAP application
+  submission_stage: initial_application
+  confidence: high
+  notes: Must be OSAP-eligible with at least $1 provincial need (full-time), or a part-time grant, or institution-funded special bursary
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  where_submitted: OSAP residency
+  submission_stage: initial_application
+  confidence: high
+  notes: Ontario residency for OSAP
+
+--- prog_bswd
+  program_id: prog_bswd
+  requirement_id: req_receipts_submission_reimbursement
+  evidence_type_id: et_consumer_receipts_invoices
+  is_mandatory: true
+  is_primary: false
+  where_submitted: Disability-related cost documentation
+  submission_stage: assessment_phase
+  confidence: medium
+  notes: Documented disability-related educational costs/items, each subject to a funding cap
+
+--- prog_york_housing_stability
+  program_id: prog_york_housing_stability
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  is_primary: true
+  submission_stage: initial_application
+  confidence: high
+  notes: Requires OW/ODSP receipt — ODSP eligibility is the disability hook / proof
+
+--- prog_york_housing_stability
+  program_id: prog_york_housing_stability
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_ow_eligibility_letter
+  is_mandatory: true
+  is_primary: false
+  submission_stage: initial_application
+  confidence: high
+  notes: Ontario Works receipt also qualifies
+
+--- prog_york_housing_stability
+  program_id: prog_york_housing_stability
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  submission_stage: initial_application
+  confidence: high
+  notes: York Region resident
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (72 rows)
+# interactions (74 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -11725,6 +11940,32 @@ MULTI-PROGRAM INTERACTION RULES
   confidence: high
   notes: Freshness event-trigger for the §8 refresh sweep. TAP has been extended before (permanent since Feb 2023) but carries an explicit end date. Verified 2026-06-15.
 
+--- int_bswd_csg_se_stack (BSWD stacks with the federal CSG for Services & Equipment)
+  interaction_id: int_bswd_csg_se_stack
+  name: BSWD stacks with the federal CSG for Services & Equipment
+  description: The Ontario Bursary for Students with Disabilities (up to $2,000) and the federal Canada Student Grant for Services and Equipment (up to $20,000) are applied for together through one OSAP application and one disability verification, and they stack — a student with a permanent/prolonged disability and documented disability-related educational costs can receive both.
+  programs_involved: prog_bswd|prog_csg_services
+  kind: evidence_reuse
+  trigger: One OSAP application + disability verification submitted
+  consequence: Both BSWD (Ontario) and CSG-SE (federal) are assessed from the same application; amounts stack, each item subject to its own cap
+  source_url: https://osap.gov.on.ca/OSAPPortal/en/A-ZListofAid/POCONT1_090876
+  last_verified_date: 2026-06-16
+  confidence: high
+  notes: Both also relate to the CSG for Students with Permanent Disabilities (prog_csg_disability). BSWD is non-repayable but taxable. Verified 2026-06-16.
+
+--- int_march_break_window_annual (March Break Reimbursement Fund — annual window + random draw)
+  interaction_id: int_march_break_window_annual
+  name: March Break Reimbursement Fund — annual window + random draw
+  description: The March Break Reimbursement Fund opens for applications each year in mid-December and closes mid-to-late January, with a random draw deciding who is funded (~1,000+ families). The window, the $350 maximum, and continuation should be re-verified each fall before telling a family to apply.
+  programs_involved: prog_march_break_reimbursement
+  kind: re_verification_trigger
+  trigger: Each fall (Sept–Nov) ahead of the December application opening
+  consequence: Confirm the application window dates, the $350 maximum, and that the program is running for the coming March Break; update prog_march_break_reimbursement
+  source_url: https://www.autismontario.com/marchbreak
+  last_verified_date: 2026-06-16
+  confidence: high
+  notes: 2026 cycle: applied Dec 20 2025–Jan 20 2026; draw late Jan; receipts due Mar 31 2026. Windowed annual program — high staleness risk. Freshness event-trigger for the §8 refresh sweep.
+
 
 ==============================================================================
 DIAGNOSES LOOKUP
@@ -12687,9 +12928,9 @@ LOCAL RESOURCES (LOCAL TIER)
   service_system_region: Ontario (Hamilton = Central West Region)
   overview_url: https://www.autismontario.com/
   contact_url: https://www.autismontario.com/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-06-16
   confidence: high
-  notes: Province-wide info/community/navigation/family-support charity (CRA #119248789RR0001). DOES: OAP/AccessOAP navigation, funding-program info, school-advocacy toolkits, transition resources, regional programs. DOES NOT: deliver clinical/behavioural therapy or run the OAP. Hamilton is in the Central West Region. Six-test: HIGH. Verified live (HTTP 200) 2026-06-02.
+  notes: Province-wide info/community/navigation/family-support charity (CRA #119248789RR0001). DOES: OAP/AccessOAP navigation, funding-program info, school-advocacy toolkits, transition resources, regional programs. DOES NOT: deliver clinical/behavioural therapy or run the OAP. Hamilton is in the Central West Region. Six-test: HIGH. Verified live (HTTP 200) 2026-06-02. Runs its own funding programs: the MCCSS-funded March Break Reimbursement Fund (modelled as prog_march_break_reimbursement) AND donor-funded charity grants kept here as offerings (not Layer 1 program rows, since they are not government programs) — notably the Building Brighter Futures Fund (BBFF): up to $500, once per lifetime, reimbursing an autistic ADULT's community-participation costs (recreation, skill development, respite, professional supports, tuition), lottery-allocated, receipts within the calendar year; apply ~July at autismontario.com/BBFF.
 
 --- loc_community_living_ontario (Community Living Ontario)
   resource_id: loc_community_living_ontario
@@ -13097,8 +13338,7 @@ LOCAL RESOURCES (LOCAL TIER)
   contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-06-03
   confidence: high
-  notes: Largest autism-specific provider; Toronto office at 222 Lesmill Rd. info@kerrysplace.org. Accredited. Toronto address from the Toronto Health & Social Services Directory (org homepage is province-wide). [2026-06-15: serves_municipalities extended to the 9 York municipalities for York onboarding (HQ at 38B Berczy St
-  None: [' Aurora is in York) — reused per runbook §2.11', ' not re-authored.] Six-test: HIGH. Verified (WebFetch) 2026-06-03.']
+  notes: Largest autism-specific provider; Toronto office at 222 Lesmill Rd. info@kerrysplace.org. Accredited. Toronto address from the Toronto Health & Social Services Directory (org homepage is province-wide). [2026-06-15: serves_municipalities extended to the 9 York municipalities for York onboarding (HQ at 38B Berczy St, Aurora is in York) — reused per runbook §2.11, not re-authored.] Six-test: HIGH. Verified (WebFetch) 2026-06-03.
 
 --- loc_reena (Reena)
   resource_id: loc_reena
@@ -13654,14 +13894,14 @@ LOCAL RESOURCES (LOCAL TIER)
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   service_system_region: York Region (Consolidated Municipal Service Manager)
-  administers_programs: prog_ow
+  administers_programs: prog_ow|prog_york_housing_stability
   phone: 1-877-464-9675
   overview_url: https://www.york.ca/support/ontario-works
   intake_url: https://www.york.ca/support/ontario-works
   contact_url: https://www.york.ca/york-region/contact-us
-  last_verified_date: 2026-06-15
+  last_verified_date: 2026-06-16
   confidence: high
-  notes: York Region CMSM — administers Ontario Works locally + is the Access York front door (1-877-464-9675, TTY 711) for subsidized housing (prog_york_housing_subsidy), TAP, and PLAY (prog_york_play). Analog of loc_peel_human_services / loc_halton_social_services. Second source: york.ca department page + 211 government listing. Six-test: HIGH. Verified 2026-06-15.
+  notes: York Region CMSM — administers Ontario Works locally + is the Access York front door (1-877-464-9675, TTY 711) for subsidized housing (prog_york_housing_subsidy), TAP, and PLAY (prog_york_play). Analog of loc_peel_human_services / loc_halton_social_services. Second source: york.ca department page + 211 government listing. Six-test: HIGH. Verified 2026-06-15. Also delivers the Housing Stability Program (prog_york_housing_stability) — emergency rent/utility help for OW/ODSP recipients, once every two years (Housing Stability Worker, toll-free 1-888-256-1112).
 
 --- loc_ysan (York Simcoe Autism Network (YSAN))
   resource_id: loc_ysan

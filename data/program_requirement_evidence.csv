@@ -485,3 +485,15 @@ prog_aurora_fair_access,req_financial_eligibility,et_cra_notice_of_assessment,tr
 prog_aurora_fair_access,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Aurora residency.
 prog_king_cap,req_financial_eligibility,et_cra_notice_of_assessment,true,true,,,,,,,,high,Income-document (NOA) based.
 prog_king_cap,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,King residency.
+prog_march_break_reimbursement,req_autism_diagnosis,et_autism_diagnosis_letter,true,true,,,,autism,,Submitted with application,initial_application,high,Child/youth must be autistic
+prog_march_break_reimbursement,req_proof_of_ontario_residency,et_proof_of_residency_document,true,false,,,,,,Submitted with application,initial_application,high,Ontario resident
+prog_march_break_reimbursement,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,true,12,,,,,"Receipts for support worker OR camp/program, max $350",triggered_event,high,"Submitted only after selection by Mar 31; one of worker OR camp, not both"
+prog_bswd,req_post_secondary_enrollment,et_osap_application_form,true,true,,,,,,Via OSAP + school accessibility office,initial_application,high,Enrolled in a designated post-secondary program
+prog_bswd,req_permanent_disability_documentation_education,et_health_professional_disability_letter,true,true,,,,,,OSAP disability verification,initial_application,high,"Permanent or persistent/prolonged disability, verified for OSAP purposes"
+prog_bswd,req_permanent_disability_documentation_education,et_psychoed_assessment,true,false,,,,,,OSAP disability verification,initial_application,medium,A psychoeducational assessment can support the disability verification
+prog_bswd,req_financial_eligibility,et_osap_application_form,true,true,,,,,,OSAP application,initial_application,high,"Must be OSAP-eligible with at least $1 provincial need (full-time), or a part-time grant, or institution-funded special bursary"
+prog_bswd,req_proof_of_ontario_residency,et_proof_of_residency_document,true,false,,,,,,OSAP residency,initial_application,high,Ontario residency for OSAP
+prog_bswd,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,true,false,,,,,,Disability-related cost documentation,assessment_phase,medium,"Documented disability-related educational costs/items, each subject to a funding cap"
+prog_york_housing_stability,req_financial_eligibility,et_odsp_eligibility_letter,true,true,,,,,,,initial_application,high,Requires OW/ODSP receipt — ODSP eligibility is the disability hook / proof
+prog_york_housing_stability,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Ontario Works receipt also qualifies
+prog_york_housing_stability,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,York Region resident
