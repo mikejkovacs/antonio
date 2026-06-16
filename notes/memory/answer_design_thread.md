@@ -18,6 +18,21 @@ instructions vs. a checkable task list vs. just *the one next thing*. Carries pe
 (caregiver = one-next-thing + checkable step; adjacent = forwardable/short; professional = source
 links + checklist), v0 working principles, and an evidence log fed by calls + golden tests.
 
+**LENGTH/ORDER/STRUCTURE LOGIC (2026-06-16, owner-endorsed "fantastic"):** the first real answer to the
+core length tension, derived by pairing the resource teardown ([[leah-resource-teardown]],
+`notes/resource_teardown_leah.md`) with all 8 beta notes. Five parts: (1) **applicable length, set by
+the person asking** — short-vs-overwhelming is mostly an artifact of *genericness*; personalization
+dissolves it (filter to the person, don't truncate; brevity is a consequence, not the goal); (2)
+**completeness lives in the structure, not the surface** (surfaced answer + progressive disclosure + a
+background to-do list the *service* holds, not the user); (3) **default shape** = orient → one next thing
+→ the rest ordered → depth/deep-links; (4) **ordering** = dependency → time-sensitivity/value → proactive
+surfacing (lead with most-important, then as comprehensive as applies — *not a rule of three*); (5)
+**right length is a function of who's asking** (persona/moment calibrates). Full derivation +
+when-to-use *Format & structure patterns* catalogue (orientation line, question-as-heading, comparison
+table, grouped list, jargon sidebars, worked examples, deep links, non-obvious surfacing) in
+`notes/answer_design.md`. **Committed to the source-of-truth too:** `v1_brief_internal.md` → Design
+principles → "Applicable length, set by the person asking" (5-part compact version).
+
 **Capture also flows through the beta calls:** `notes/beta_call_guide.md` now has an "On what makes a
 good answer" `[Answer design]` question cluster in all three persona sheets (best asked while looking
 at a real answer).
