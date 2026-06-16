@@ -7,36 +7,48 @@ Part 2 (cost) awaits the owner's per-day dashboard figures. Connects to [`answer
 [`positioning.md`](positioning.md), [`user_feedback/_themes.md`](user_feedback/_themes.md),
 [`cost_of_delivery.md`](cost_of_delivery.md).
 
-## The headline caveat: most of this is insider testing, not organic users
-5 threads, ~11 distinct exchanges, ~14 turns. The threads are **not clean per-user sessions** — they
-bundle unrelated personas (one "thread" holds a 13-month-old, a 7yo, a 22yo, and a 12yo). Several
-exchanges are clearly **owner/insider self-tests**, not unsolicited caregivers:
-- The **7yo "what does DTC unlock" + $85k** exchange is golden **Test 3** almost verbatim.
-- The **"Gabe" session** (Trisomy-13-mosaic + autism L3 + ADHD, Toronto) probes **province-move → abroad-move** edge cases — that's Gabe B. (your tester, now in Brazil) stress-testing scope, not a natural caregiver question.
-- The 13-month-old / 22yo-TTC / 12yo-Trillium read like golden-style scenario probes.
+## The headline: real organic usage IS here — but the data can't tell us which is which
+5 threads, ~11 distinct exchanges, ~14 turns (Jun 4–16). **Owner ground-truth attribution (2026-06-16)
+confirms ≥3 genuine beta users** alongside the internal tests — so this is *not* mostly self-testing, as
+a first content-only pass guessed. The important meta-finding is that **the logs can't distinguish real
+users from internal tests at all**, and the heuristic guesses were wrong (the Toronto-22yo-TTC exchange
+*looked* like a golden-style probe; it's a real single parent).
 
-So: **genuine external beta usage is thin-to-indistinguishable in the logs.** Whether that's because the
-URL follow-ups haven't converted yet, or real users used it without distinctive markers, the honest read
-is *we don't yet have much organic caregiver traffic to learn from.* That's the #1 thing to fix on the
-usage side (and it directly shapes the cost picture — see Part 2).
+**Why attribution isn't programmatic:** the `turns` table logs `thread_id, turn_index, user/assistant
+text, model, prompt_version, token counts, stt_used` — and **nothing identifying** (no IP, user-agent,
+geo, per-user ID, or referrer), because the app uses a **single shared passphrase** (no accounts). Worse,
+**threads bundle unrelated personas** (the "Gabe" thread also holds "Jeff"), so even thread-grouping ≠
+one user. Only the owner's memory disambiguates — which doesn't scale.
 
-The flip side: the **answers are consistently strong.** If these are mostly us testing, the product is
-passing its own bar well.
+**→ Instrument it (cheap, do it at low volume):** add a **per-tester URL tag** — send the follow-up link
+as `?ref=<name>`, capture it at session start, log it as a `ref` column on the turn (owner self-tests use
+`?ref=internal` / `?test=1`). Then every session attributes exactly. (Heavier alt: log Vercel's IP/geo
+headers and mark your own — fuzzier with shared IPs/VPNs.) Logged as a Layer-1.5 gap below.
+
+The flip side, regardless of who: the **answers are consistently strong** — the product is passing its
+own bar across both the real users and the tests.
 
 ## Catalogue (Jun 4–16)
-| Date | 🎙 | Persona / topic | Locale | Likely | Quick read (D/A/T) |
+*Attribution column: ✅ owner-confirmed ground truth (2026-06-16); ❓ = unknown (not programmatically
+determinable — see headline).*
+
+| Date | 🎙 | Persona / topic | Locale | Attribution | Quick read (D/A/T) |
 |---|---|---|---|---|---|
-| 06-04 | 🎙 | Hamilton 4yo severe nonverbal autism — full landscape | Hamilton ✓ | test | D✓ A✓ T✓ |
-| 06-04 | | follow-up: "what is T2201, give me a numbered list" | — | test | A✓ (clean steps) |
-| 06-05 | | Gabe — T13-mosaic+autism L3+ADHD; →Calgary →Brazil →back | Toronto ✓ | **Gabe test** | T✓✓ (scope handling) |
-| 06-09 | | 8yo severe phys+mental, **medical-error settlement** — still entitled? | unstated | test? | D✓✓ A✓ T✓✓ |
-| 06-10 | 🎙 | couple, **13-month-old**, rare genetic — whole landscape | unstated | test | D✓ A✓ T✓ |
-| 06-11 | | 7yo autism, OAP-reg, $85k — "what does DTC unlock" (≈golden T3) | unstated | **owner test** | D✓ A✓ T✓ |
-| 06-11 | | Toronto 22yo DD on ODSP — TTC cost help | Toronto ✓ | test | D✓ A✓ T✓ |
-| 06-11 | | single parent ODSP, 12yo DTC-approved — Trillium? | unstated | test | D✓✓ A✓ T✓✓ |
-| 06-11 | | "Jeff" 3yo autistic + trisomy 21 | unstated | test? | D✓ A✓ T✓ |
-| 06-12 | 🎙 | Hamilton 4yo nonverbal autism + phys, **no formal dx yet** | Hamilton ✓ | test? | D✓ A✓ T✓ |
-| 06-16 | 🎙 | **20yo Batten**, graduating → day programs → **POA** (4 turns) | unstated | real? (Leah/Neil?) | D✓ A✓✓ T✓✓ |
+| 06-04 | 🎙 | Hamilton 4yo severe nonverbal autism — full landscape | Hamilton ✓ | test ❓ | D✓ A✓ T✓ |
+| 06-04 | | follow-up: "what is T2201, give me a numbered list" | — | test ❓ | A✓ (clean steps) |
+| 06-05 | | Gabe — T13-mosaic+autism L3+ADHD; →Calgary →Brazil →back | Toronto ✓ | **Gabe (tester)** ✅ | T✓✓ (scope handling) |
+| 06-09 | | 8yo severe phys+mental, **medical-error settlement** — still entitled? | unstated | unknown ❓ | D✓✓ A✓ T✓✓ |
+| 06-10 | 🎙 | couple, **13-month-old**, rare genetic — whole landscape | unstated | **test** ✅ (owner; modeled on a real beta user) | D✓ A✓ T✓ |
+| 06-11 | | 7yo autism, OAP-reg, $85k — "what does DTC unlock" (≈golden T3) | unstated | owner test ❓ | D✓ A✓ T✓ |
+| 06-11 | | Toronto 22yo DD on ODSP — TTC cost help | Toronto ✓ | **REAL USER** ✅ (single parent on ODSP) | D✓ A✓ T✓ |
+| 06-11 | | single parent ODSP, 12yo DTC-approved — Trillium? | unstated | unknown ❓ | D✓✓ A✓ T✓✓ |
+| 06-11 | | "Jeff" 3yo autistic + trisomy 21 | unstated | **REAL USER** ✅ | D✓ A✓ T✓ |
+| 06-12 | 🎙 | Hamilton 4yo nonverbal autism + phys, **no formal dx yet** | Hamilton ✓ | **test** ✅ | D✓ A✓ T✓ |
+| 06-16 | 🎙 | **20yo Batten**, graduating → day programs → **POA** (4 turns) | unstated | **REAL USER** ✅ (Leah / Neil) | D✓ A✓✓ T✓✓ |
+
+**Confirmed real beta users (≥3):** the Toronto 22yo-TTC parent, "Jeff", and Leah (Batten). Their
+sessions are indistinguishable from tests in the data — only owner memory tagged them. The Batten thread
+(Leah) is also the strongest answer in the set (the multi-turn POA progression).
 
 Voice (🎙) used on ~5 — validates the voice-input MVP bet. No uncovered-locale failures: when locale
 matters the model **asks for the municipality** rather than guessing.
@@ -68,6 +80,15 @@ The answers land the design principles with real consistency — these are mostl
 ## Training keepers vs prompt/data fixes
 - **Keepers (reinforce — voice + correctness):** Trillium "don't apply"; the settlement asset-reasoning answer; the Batten POA progression; the Toronto Fair Pass answer; the Calgary/Brazil out-of-scope handling.
 - **Fixes (correct now in prompt/data):** Toronto→McMaster routing slip (data/prompt); length tail on the longest answers (answer-design tuning, gated behind the F14 harness); alpha-caveat consistency.
+
+## Follow-up — attribution instrumentation (the real usage-side gap)
+The product *is* getting organic users; we just can't see them in the data. Cheapest fix, worth doing now
+while volume is low:
+- **Per-tester URL tag.** Send the follow-up link as `?ref=<name>`; capture at session start; log a `ref`
+  column on `turns` (owner self-tests use `?ref=internal` or `?test=1`). Exact attribution, no accounts.
+- **Secondary:** a new conversation should start a **new `thread_id`** (today threads bundle multiple
+  personas, which broke even thread-level grouping). Worth confirming the front-end resets the thread.
+- *(Heavier, optional)* log Vercel IP/geo headers + mark own devices — fuzzier; only if the tag isn't enough.
 
 ## Part 2 — Cost (from the Anthropic usage CSV, by token type)
 
