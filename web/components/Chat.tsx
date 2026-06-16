@@ -6,8 +6,6 @@ import remarkGfm from "remark-gfm";
 
 type Message = { role: "user" | "assistant"; content: string };
 
-const THREAD_KEY = "antonio_thread_id";
-
 export default function Chat() {
   const [threadId, setThreadId] = useState<string>("");
   const [messages, setMessages] = useState<Message[]>([]);
@@ -21,15 +19,24 @@ export default function Chat() {
   const scrollRef = useRef<HTMLDivElement | null>(null);
   const inputRef = useRef<HTMLTextAreaElement | null>(null);
 
-  // Stable per-thread id, persisted across reloads (no accounts in alpha).
+  // One conversation = one thread. We mint a fresh thread_id per conversation
+  // rather than persisting one across reloads: the message history lives in
+  // memory and doesn't survive a reload, so a persisted id would bundle
+  // unrelated conversations under a single thread — which corrupts
+  // per-conversation analysis (and, later, the persistent family profile). A
+  // fresh load or the "New conversation" action starts a new thread.
   useEffect(() => {
-    let id = localStorage.getItem(THREAD_KEY);
-    if (!id) {
-      id = crypto.randomUUID();
-      localStorage.setItem(THREAD_KEY, id);
-    }
-    setThreadId(id);
+    setThreadId(crypto.randomUUID());
   }, []);
+
+  function newConversation() {
+    if (sending) return;
+    setMessages([]);
+    setInput("");
+    sttUsedRef.current = false;
+    setThreadId(crypto.randomUUID());
+    inputRef.current?.focus();
+  }
 
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
@@ -144,7 +151,19 @@ export default function Chat() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6">
       <header className="border-b border-border py-5">
-        <h1 className="text-xl font-semibold text-fg">Antonio</h1>
+        <div className="flex items-start justify-between gap-3">
+          <h1 className="text-xl font-semibold text-fg">Antonio</h1>
+          {messages.length > 0 && (
+            <button
+              type="button"
+              onClick={newConversation}
+              disabled={sending}
+              className="shrink-0 rounded-full border border-border px-3 py-1.5 text-sm text-accent disabled:opacity-50"
+            >
+              New conversation
+            </button>
+          )}
+        </div>
         <p className="mt-1.5 text-base text-fg">
           Helping you find and claim the support your family is entitled to in
           Ontario.
