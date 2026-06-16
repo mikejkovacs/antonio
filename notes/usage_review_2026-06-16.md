@@ -69,16 +69,37 @@ The answers land the design principles with real consistency — these are mostl
 - **Keepers (reinforce — voice + correctness):** Trillium "don't apply"; the settlement asset-reasoning answer; the Batten POA progression; the Toronto Fair Pass answer; the Calgary/Brazil out-of-scope handling.
 - **Fixes (correct now in prompt/data):** Toronto→McMaster routing slip (data/prompt); length tail on the longest answers (answer-design tuning, gated behind the F14 harness); alpha-caveat consistency.
 
-## Part 2 — Cost (awaiting dashboard figures)
-**Structural read before the numbers:** the dashboard daily total mixes four streams, and only the first
-scales with real users:
-1. **User-serving turns** — what we want. Light here (~14 turns, much of it self-test; ~$1/answer per [[golden-run-cost-forecasting]]).
-2. **Cache warmer** — on since Jun 11, ~$0.11/ping 24/7 ≈ a few $/day floor regardless of users.
-3. **Golden-test / eval runs** — a full suite is ~$28–30 in a single day.
-4. **Owner/Gabe dev testing** — most of the traffic above.
+## Part 2 — Cost (from the Anthropic usage CSV, by token type)
 
-**Hypothesis to confirm against the dashboard:** the **$15 / $10 days are golden-run or heavy-test
-days**, not user days; the **$2–$4 days are warmer-only (≈no users)**. If so, true per-user serving cost
-is small and the lever as we scale is operational discipline (warmer on/off, keep big golden runs
-deliberate), not per-answer cost. **→ Owner: paste the per-day Anthropic dashboard $ for Jun 9–16 and
-I'll reconcile each day into these four buckets.**
+The hypothesis is **confirmed, and stronger than expected.** Per-day, with the giveaway being **`output$`**
+(≈$0 for the cache warmer, so it's the truest "we generated a real answer" signal):
+
+| Date | Total | cache_read | cwrite_1h | no_cache | **output** | What it was |
+|---|---|---|---|---|---|---|
+| 06-09 | $4.42 | 0.11 | 4.26 | 0.00 | 0.05 | cold writes (settlement convo); warmer not on yet |
+| 06-10 | $2.19 | 0.00 | 2.14 | 0.00 | 0.05 | one cold write (13mo voice convo) |
+| 06-11 | $6.53 | 2.15 | 4.28 | 0.00 | 0.10 | **warmer turned ON 14:47** + the 6-11 test convos |
+| 06-12 | **$15.25** | 5.26 | 0.00 | **9.71** | 0.28 | **golden / heavy-test run** (the big no_cache) |
+| 06-13 | $7.25 | 5.07 | 2.18 | 0.00 | **0.00** | **pure warmer — zero real usage** |
+| 06-14 | $5.23 | 5.23 | 0.00 | 0.00 | **0.00** | **pure warmer — zero real usage** |
+| 06-15 | $9.53 | 4.91 | 4.62 | 0.00 | **0.00** | **pure warmer + cache churn — zero usage** |
+| 06-16 | $9.48 | 4.55 | 4.82 | 0.01 | 0.08 | warmer + cache churn (deploys) + the Batten convo |
+| **Window** | **$59.88** | 27.28 | 22.30 | 9.72 | **0.56** | — |
+
+**The findings:**
+1. **Real user-serving cost is pennies.** Total `output` across Jun 9–16 = **$0.56**. The busiest real-user day (06-16, Batten) generated **$0.08** of output. We are not paying meaningfully to serve users.
+2. **The cache warmer is the dominant cost — and largely runs for nobody.** ~83% of the window ($49.60 of $59.88) is cache read+write. **06-13/14/15 had `output = $0.00`** — literally zero answers generated — yet cost **$7.25 / $5.23 / $9.53**. That's **~$22 over three days to keep the cache warm with no one using the product.**
+3. **The expensive days aren't users.** The **$15 day (06-12) is a golden/heavy-test run** ($9.71 no_cache); the ~$9–10 days (15/16) are warmer + **cache churn from our own dev** (every data edit → regenerate → deploy changes the 212K prefix and forces a ~$2.12 cold rewrite). **06-03 = $28.25 = the confirmed full golden run** ([[golden-run-cost-forecasting]]).
+4. **The pinger runs every ~30 min, not ~50.** A no-user day's cache_read ÷ $0.11/ping = ~46–48 pings/day ≈ every 30–31 min. (So the external cron is set tighter than the spec's "~50 min" target — worth loosening toward ~50 min to cut ~⅓ of the warm-read cost for free, still safely under the 60-min TTL.)
+
+**Is this smart? Not at current volume — the warmer is net-negative.** It costs **~$5–9/day on** to avoid
+cold writes that, at ~1–2 real sessions/day, would total only **~$2–4/day** anyway. The warmer's value
+(snappy first response; absorbing scattered cold writes) only pays off at **higher concurrency** — many
+users per hour. At beta trickle it's mostly overhead.
+
+**Recommendations (cost lever = operational discipline, not per-answer cost):**
+- **Treat the warmer as a beta-window tool, not always-on.** Turn it **on** when you push the URL after calls and expect a cluster of testers; **off** otherwise (the spec's default-off was right — it just got left on since 06-11). This alone removes the largest line item.
+- **Loosen the cron-job.org interval toward ~50 min** (from ~30) — still under the 60-min TTL, ~⅓ less warm-read cost.
+- **Batch dev/deploys** — each prompt/data change that redeploys invalidates the 212K cache and forces a ~$2.12 rewrite; the 06-15/16 churn is partly our own session work.
+- **Golden runs are fine but visible** — a full suite is a ~$28 day; keep iterating on `--ids` subsets (already the practice) and reserve full runs for regression gates.
+- **As real volume grows, revisit:** the warmer flips to *worth it* once enough concurrent users would otherwise each trigger cold writes. Watch `output$` as the real-usage signal — when it climbs from pennies toward dollars/day, the warmer's math improves.
