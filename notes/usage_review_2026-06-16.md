@@ -81,14 +81,24 @@ The answers land the design principles with real consistency — these are mostl
 - **Keepers (reinforce — voice + correctness):** Trillium "don't apply"; the settlement asset-reasoning answer; the Batten POA progression; the Toronto Fair Pass answer; the Calgary/Brazil out-of-scope handling.
 - **Fixes (correct now in prompt/data):** Toronto→McMaster routing slip (data/prompt); length tail on the longest answers (answer-design tuning, gated behind the F14 harness); alpha-caveat consistency.
 
-## Follow-up — attribution instrumentation (the real usage-side gap)
-The product *is* getting organic users; we just can't see them in the data. Cheapest fix, worth doing now
-while volume is low:
-- **Per-tester URL tag.** Send the follow-up link as `?ref=<name>`; capture at session start; log a `ref`
-  column on `turns` (owner self-tests use `?ref=internal` or `?test=1`). Exact attribution, no accounts.
-- **Secondary:** a new conversation should start a **new `thread_id`** (today threads bundle multiple
-  personas, which broke even thread-level grouping). Worth confirming the front-end resets the thread.
-- *(Heavier, optional)* log Vercel IP/geo headers + mark own devices — fuzzier; only if the tag isn't enough.
+## Follow-ups — logging gaps (re-prioritized 2026-06-16; NOT building now)
+Owner re-prioritized after this review. Order matters:
+
+- **P0 — Thread grouping is a NECESSITY (correctness bug, not analytics).** Today single `thread_id`s
+  bundle multiple unrelated personas (the "Gabe" thread also held "Jeff"), so we can't reliably tell
+  where one conversation ends and another begins. *Everything* downstream depends on this — per-conversation
+  review, attribution, and the Layer 2 persistent profile all assume **one conversation = one thread**.
+  Fix: confirm/repair that a new conversation starts a fresh `thread_id`. Do this **first**.
+- **P1 — Attribution (who), method UNDECIDED.** Important but secondary to P0, and **deliberately not
+  decided yet**. Two candidate mechanisms:
+  - **`?ref=<name>` URL tag** — lightweight, no accounts. *Weakness the owner flagged:* it identifies the
+    *link clicked*, not the *person* — can't tell a genuine user from the owner clicking, a return visit,
+    or a forward ("we don't know when it's a user clicking").
+  - **Account creation** — gives real per-user identity, distinguishes return visits, and **seeds Layer 2**
+    (the persistent family profile needs identity anyway). Costs signup friction — in tension with the
+    [[shareability-as-design-driver]] frictionless-forwardable-link goal. If accounts are near-term on the
+    roadmap, they may make `?ref=` a throwaway.
+  - **Decision is open** — tie it to the Layer 2 / accounts timing rather than building `?ref=` reflexively.
 
 ## Part 2 — Cost (from the Anthropic usage CSV, by token type)
 
