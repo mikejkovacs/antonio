@@ -31,10 +31,13 @@ brevity genuinely fight. Antonio isn't that document. When an answer is scoped t
 means "everything that applies to **them**" — which is small. So the short-but-misses-things fear is
 mostly a fear of the wrong tool.
 
-- **Principle 1 — length follows applicability; filter, don't truncate.** Short-by-truncation is what
-  drops things (the real worry). Short-by-personalization doesn't, because nothing *applicable* is
-  removed — you reach length by filtering to the person first, then stating what's left in full. *(Gabe
-  B. "their own book"; Christine A. "built for her, not generic"; the teardown's inverse-length finding.)*
+- **Principle 1 — applicable length, set by the person asking; filter, don't truncate.** The goal isn't
+  *short* — it's *applicable*. Brevity is a side effect of scoping to one person, not the target. **The
+  person asking — their situation, persona, and moment — is the driver of what surfaces:** we filter the
+  whole landscape to them, then state what's left in full. Short-by-truncation is what drops things (the
+  real worry); applicable-length-by-personalization doesn't, because nothing *applicable* is removed.
+  *(Gabe B. "their own book"; Christine A. "built for her, not generic"; the teardown's inverse-length
+  finding — long only from genericness.)*
 - **Principle 2 — completeness lives in the structure, not the surface.** Everything applicable still
   exists; it is layered, not dumped. Three holders: (a) the **surfaced answer** = the few things that
   matter now; (b) **progressive disclosure** = depth on request; (c) a **background to-do list the

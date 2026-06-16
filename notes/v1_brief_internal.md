@@ -117,6 +117,13 @@ State-mutating actions (updates to Layer 2) require explicit confirmation: "I ju
 
 **Productive handoffs at boundaries.** Where the product can't help (clinical / legal / financial-licensure), it names what it can't do and offers to capture the professional's input back into the family's profile. Boundaries are entry points, not dead ends.
 
+**Applicable length, set by the person asking.** The answer-shape logic, in five parts (full derivation and evidence in `answer_design.md` → *Length, order & structure*; grounded in the resource teardown + eight beta calls):
+1. *Applicable length, not short.* The short-vs-overwhelming tension is mostly an artifact of genericness — static documents are long because they must serve every reader. Personalization dissolves it: scoped to one family, "complete" is small. We filter the landscape to the person, then state what's left in full — brevity is a consequence, not the goal. The person asking (situation, persona, moment) drives what surfaces.
+2. *Completeness lives in the structure, not the surface.* Everything applicable still exists — layered, not dumped: the surfaced answer (what matters now) + progressive disclosure (depth on request) + a background to-do list the *service* holds, so the user is never handed the whole list at once.
+3. *Default answer shape:* orient ("here's where you are") → the one next thing → the rest that applies, ordered → depth on request + deep links with last-verified dates.
+4. *Ordering:* dependency first (gating actions that unlock others) → time-sensitivity / value → proactive surfacing of applicable-but-unasked. Lead with what matters most, then as comprehensive as genuinely applies — not a fixed count.
+5. *Right length is a function of who's asking* — newly-diagnosed vs. experienced vs. professional vs. adjacent each calibrate length and shape differently. Not a fixed number.
+
 ---
 
 ## Reliability scaffolding
