@@ -1,0 +1,20 @@
+name: Validate Layer 1 data
+
+# Backstop for the local pre-commit hook (.githooks/pre-commit): re-runs the data
+# integrity validator on every push and PR so a malformed CSV can't slip through
+# (e.g. a commit made with --no-verify or without the hook installed).
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate data/*.csv
+        run: python3 scripts/validate_data.py

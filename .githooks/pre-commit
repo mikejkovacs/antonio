@@ -1,0 +1,16 @@
+#!/bin/sh
+# Pre-commit guard: block commits that would introduce malformed Layer 1 data.
+# Runs the structural + referential integrity validator over data/*.csv.
+#
+# Enable once per clone:
+#     git config core.hooksPath .githooks
+#
+# (CI re-runs the same check on push as a backstop — see .github/workflows/validate-data.yml)
+
+if ! python3 scripts/validate_data.py --quiet; then
+    echo
+    echo "✗ Commit blocked — data/*.csv failed validation (errors above)."
+    echo "  Fix the rows, then re-run:  python3 scripts/validate_data.py"
+    echo "  Genuine emergency bypass:   git commit --no-verify"
+    exit 1
+fi
