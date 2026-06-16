@@ -261,8 +261,10 @@ municipalities add only optional recreation fee-assistance programs on top (Vaug
 Richmond Hill, Newmarket CARE, Aurora F.A.I.R., King CAP; Markham/East Gwillimbury/Georgina/
 Whitchurch-Stouffville have none and route to PLAY). Bridge a York family as "the Regional
 Municipality of York, which Markham is part of". One more York twist worth carrying: York's
-TAP fare subsidy EXCLUDES people already getting OW/ODSP transit support (the opposite of the
-Peel/Halton bypass) — don't tell an OW/ODSP recipient to apply for TAP. (Prefer the
+TAP fare subsidy excludes ONLY people already getting transit help through OW/ODSP (their
+Transit Discount Program) — an anti-double-dip rule, NOT a blanket OW/ODSP exclusion and the
+inverse of the Peel/Halton auto-qualify bypass; an OW/ODSP recipient who is NOT already getting
+transit help can still use TAP. (Prefer the
 program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
 subdivides by former municipality).

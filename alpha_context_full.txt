@@ -3549,7 +3549,7 @@ PROGRAMS
   program_id: prog_york_tap
   name: Transit Assistance Program (TAP) — York Region Transit
   short_name: TAP (York)
-  plain_language_summary: TAP is York Region's income-based transit discount: 50% off the adult single-ride YRT fare, and free unlimited travel after 40 trips in a calendar month. It's for lower-income York residents aged 18–64. IMPORTANT: if you already get transit help through Ontario Works or ODSP, you are NOT eligible for TAP (you can't receive both) — so an ODSP/OW recipient who gets transit support should not apply here. You reapply each year, and you load the discount onto a PRESTO card.
+  plain_language_summary: TAP is York Region's income-based transit discount: 50% off the adult single-ride YRT fare, and free unlimited travel after 40 trips in a calendar month. It's for lower-income York residents aged 18–64. IMPORTANT: TAP is for low-income residents who are NOT already getting transit help through Ontario Works or ODSP. If you already receive a transit benefit through OW/ODSP (their Transit Discount Program), you keep using that — you can't claim both — so OW/ODSP recipients aren't shut out of transit help; they just get it through that benefit instead of TAP. You reapply each year, and you load the discount onto a PRESTO card.
   jurisdiction: local_on
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   administering_tier: region
@@ -3561,7 +3561,7 @@ PROGRAMS
   is_means_tested: true
   means_tested_on: income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis gate. Income-tested at/below the Low Income Measure (~$40,025 single, 2023 figure). Eligibility: York resident, age 18–64, income within limits, and NOT already receiving transit assistance through Ontario Works or ODSP (a deliberate anti-double-dip exclusion — being on OW/ODSP with transit support makes you ineligible for TAP, the opposite of a bypass). Refugee claimants / CUAET arrivals also eligible.
+  diagnosis_gate_notes: No diagnosis gate. Income-tested at/below the Low Income Measure (~$40,025 single, 2023 figure). Eligibility: York resident, age 18–64, income within limits, and NOT already receiving a transit-specific benefit through Ontario Works or ODSP (the Transit Discount Program). NB this excludes ONLY those already getting OW/ODSP transit help — being on OW/ODSP per se does NOT exclude you; it is an anti-double-dip rule, the inverse of the Peel/Halton OW/ODSP auto-qualify bypass. Refugee claimants / CUAET arrivals also eligible.
   typical_annual_value_notes: 50% off the adult single-ride PRESTO fare; free unlimited travel after 40 trips per calendar month (resets monthly). Value varies with travel volume. No standalone amount page.
   application_lifecycle: annual
   overview_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
