@@ -1569,8 +1569,7 @@ PROGRAMS
   apply_url: https://www.ontario.ca/page/special-services-home
   contact_url: https://www.ontario.ca/page/special-services-home
   last_verified_date: 2026-05-27
-  confidence: https://www.ontario.ca/page/special-services-home
-  notes: high
+  confidence: high
 
 --- prog_acsd (Assistance for Children with Severe Disabilities)
   program_id: prog_acsd
@@ -1599,8 +1598,7 @@ PROGRAMS
   apply_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
   contact_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
   last_verified_date: 2026-05-27
-  confidence: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
-  notes: high
+  confidence: high
 
 --- prog_oap_foundational (Ontario Autism Program (Foundational Family Services))
   program_id: prog_oap_foundational
@@ -1628,7 +1626,7 @@ PROGRAMS
   apply_url: https://www.ontario.ca/page/ontario-autism-program
   contact_url: https://www.ontario.ca/page/ontario-autism-program
   last_verified_date: 2026-05-27
-  confidence: https://www.ontario.ca/page/ontario-autism-program
+  confidence: high
   notes: Modeled as a separate program from prog_oap_core to capture the genuinely different acquisition_model. Foundational services are entitlement-shaped (register, receive). The CMEYP stream excludes families currently receiving Core funding — children can be on one or the other, not both simultaneously (Foundational Family Services without CMEYP can be received alongside Core). 2026 OAP context: 88,175 children registered with the program; 67,509 still waiting for Core funding.
 
 --- prog_oap_core (Ontario Autism Program (Core Clinical Services Funding))
@@ -1658,8 +1656,7 @@ PROGRAMS
   apply_url: https://www.ontario.ca/page/ontario-autism-program
   contact_url: https://www.ontario.ca/page/ontario-autism-program
   last_verified_date: 2026-05-27
-  confidence: https://www.ontario.ca/page/ontario-autism-program-guidelines-core-clinical-services-and-supports
-  notes: high
+  confidence: high
 
 --- prog_enhanced_respite (Enhanced Respite Funding (MFTD))
   program_id: prog_enhanced_respite
@@ -3920,15 +3917,14 @@ REQUIREMENTS
 --- req_legal_authority_to_represent (Legal authority to act on behalf of the Care Receiver)
   requirement_id: req_legal_authority_to_represent
   name: Legal authority to act on behalf of the Care Receiver
-  description: Evidence that the person signing/claiming has legal authority — power of attorney for personal care
-  category:  guardianship order
-  relates_to_role:  or parental authority for a minor
-  submission_frequency: legal_authority
-  delegation_allowed: caregiver
-  reusable_across_programs: once
-  is_universal: care_receiver_only
-  confidence: true
-  notes: false
+  description: Evidence that the person signing/claiming has legal authority — power of attorney for personal care, guardianship order, or parental authority for a minor
+  category: legal_authority
+  relates_to_role: caregiver
+  submission_frequency: once
+  delegation_allowed: care_receiver_only
+  reusable_across_programs: true
+  is_universal: false
+  confidence: high
 
 --- req_functional_impact_description (Description of the functional impact of the disability)
   requirement_id: req_functional_impact_description
@@ -3972,15 +3968,14 @@ REQUIREMENTS
 --- req_practitioner_credentials (Credentials of the certifying practitioner)
   requirement_id: req_practitioner_credentials
   name: Credentials of the certifying practitioner
-  description: The practitioner's name
-  category:  profession
-  relates_to_role:  business address
-  submission_frequency:  telephone number
-  delegation_allowed:  and (where applicable) license number
-  reusable_across_programs: professional_certification
-  is_universal: care_receiver
-  confidence: per_application
-  notes: either
+  description: The practitioner's name, profession, business address, telephone number, and (where applicable) license number
+  category: professional_certification
+  relates_to_role: care_receiver
+  submission_frequency: per_application
+  delegation_allowed: either
+  reusable_across_programs: false
+  is_universal: false
+  confidence: high
 
 --- req_consent_release_information (Consent to release medical or clinical information to the program administrator)
   requirement_id: req_consent_release_information

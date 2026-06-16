@@ -10,7 +10,7 @@ req_applicant_sin,SIN of the person with the disability,identification,M,,M,M,M,
 req_canadian_residency_tax_purposes,Canadian residency for tax purposes,demographics,,,,,,M,M,M,M,M,,,,,,,,,M,M,M,M,,,,M,M,M,M,M,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15
 req_consent_release_information,Consent to release medical or clinical information to the program administrator,consent,M,M,M,M,M,,,,,M,M,M,M,M,,,,,,,,,,,,,,,,,,M,,M,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13
 req_marital_status_household_composition,Marital status and household composition,demographics,,,,,M,M,M,M,M,M,,M,,,,,,,M,M,,,,,,,,,M,,,M,,M,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13
-req_legal_authority_to_represent,Legal authority to act on behalf of the Care Receiver, guardianship order,M*,M*,M*,M*,M*,M*,M*,,,M*,,,,,,,,,,,,,M*,,,,,,,,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10
+req_legal_authority_to_represent,Legal authority to act on behalf of the Care Receiver,legal_authority,M*,M*,M*,M*,M*,M*,M*,,,M*,,,,,,,,,,,,,M*,,,,,,,,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10
 req_functional_impact_description,Description of the functional impact of the disability,functional_assessment,M,,,,M*,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M,,,,,,,,,,,,,,,M,,,,,,,M,,,,,,,,,,M,M,M,M,,,,,,,,M,,,,,,,,,,,,10
 req_tax_return_filed,Annual income tax return on file with CRA,financial,,,,,,M,M,M,M,M,,,,,,,,,M,M,M,,,,,M,,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10
 req_caregiver_sin,SIN of the caregiver claiming the benefit or credit,identification,M,,,,,M,M,M,,M,M,M,,,,,,,M,M,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10
@@ -19,7 +19,7 @@ req_practitioner_certification,Certification by a qualified medical practitioner
 req_receipts_submission_reimbursement,Submission of receipts and invoices for reimbursement of eligible expenses,application_action,,,M,M,,,,,,,M,,,M,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M,M,,7
 req_dtc_approval_status,Current DTC approval on file with CRA,proof_of_disability,,,,,,M,M,M,M,M*,,,,,,,,,,,M*,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
 req_municipal_program_application,Submission of the municipal program application form,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M,M,M,M*,,M,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
-req_practitioner_credentials,Credentials of the certifying practitioner, profession,M,M,,,M*,,,,,,,,,,,,M,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
+req_practitioner_credentials,Credentials of the certifying practitioner,professional_certification,M,M,,,M*,,,,,,,,,,,,M,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 req_proof_of_developmental_disability,Proof of developmental disability per Ontario criteria,proof_of_disability,,M,M,M,,,,,,,,,,,,,,,,,,,,M,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 req_accessibility_modification_need,Documented need for an accessible unit or home modification,functional_assessment,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M*,,,M,,,O,,,,,,,,,,,,,,O,,,,,,,,,,,,,,O,,,,,,,,,,5
 req_diagnosis_or_clinical_history,Clinical history relevant to the disability,historical_documentation,M,M,,,M*,,,,,,,,,,,,,,,,,M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
