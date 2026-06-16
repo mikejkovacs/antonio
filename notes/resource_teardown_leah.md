@@ -510,6 +510,16 @@ plain, ordered, dependency-aware, load-naming voice that Assets 2 and 6 already 
 
 ## Layer 1 gaps to research later
 
+> **Update 2026-06-16 — triaged + actioned.** Ran the two-step pass (inclusion rule → research + model).
+> Most candidates were already modelled (`prog_enhanced_respite`; the federal student-disability grants
+> `prog_csg_disability`/`prog_csg_services`; York municipal transit `prog_york_mobility_on_request`/`prog_york_tap`)
+> or excluded by the inclusion rule (hospital parking subsidy; Ceridian Cares; iRide/Routes/Dignity
+> private transport). Three genuine gaps were added to full depth, live-verified: **`prog_march_break_reimbursement`**,
+> **`prog_bswd`** (Ontario Bursary for Students with Disabilities), and **`prog_york_housing_stability`**.
+> The **Building Brighter Futures Fund** was captured as a charity *offering* on `loc_autism_ontario`
+> (not a program row — it's donor-funded, outside Layer 1's gov scope; and verification corrected the
+> source PDF's "$5k" → actually $500, autistic adults only). The list below is the original pre-action log.
+
 *Analysis only — these are logged, not chased. Programs/resources appearing in Leah's assets that may not
 be in Layer 1, or worth confirming. Apply the [[disability-relevance-inclusion-rule]] before any make it
 to a row; several are generic and may stay as routing knowledge only.*
