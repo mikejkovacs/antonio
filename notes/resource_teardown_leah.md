@@ -444,8 +444,10 @@ Lowest stakes of the corpus, since its job is emotional support, not entitlement
 - **The comparison table for genuine choices** (College Comparison Chart). When a family must *choose*
   among options, a side-by-side on decision-relevant axes (comprehension level, cohort size, cost) beats
   prose.
-- **Ruthless three-program scoping with the dependency order shown** (Govt Supports for Parents). "Here
-  are the three that matter, and do DSO first because it unlocks the others."
+- **Ruthless prioritization with the dependency order shown** (Govt Supports for Parents). "Here are the
+  ones that matter most, and do DSO first because it unlocks the others." *(The lesson is the ruthless
+  lead-with-what-matters-most, not the literal count of three — surface the most important first, then be
+  comprehensive after. See `answer_design.md` → "not a rule of three.")*
 - **Name the caregiver's load plainly** (research debrief script). Acknowledge the person, once, without
   performance — then get competent. (Matches [[caregiver-warm-nurse-tone]].)
 

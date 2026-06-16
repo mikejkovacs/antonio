@@ -17,6 +17,70 @@ A good answer lives between two failure modes:
 The target is the *right amount, in the right shape, with the right hand-offs* — calibrated to who's
 asking and what they can do next.
 
+## Length, order & structure — the working logic *(synthesis, 2026-06-16)*
+
+*First real attempt to answer the core tension above, by pairing the resource teardown
+([`resource_teardown_leah.md`](resource_teardown_leah.md)) with the eight beta notes. Working logic, not
+settled — but evidence-led.*
+
+**The tension is mostly an artifact of genericness — dissolve it before trying to balance it.** The
+teardown found the static documents are long *because they're generic*: the 30-page Passport guide
+collapses to ~4 facts once you know the family; the 37-page York directory collapses to a handful of
+nearby, age-appropriate programs. For a document that must serve every reader at once, completeness and
+brevity genuinely fight. Antonio isn't that document. When an answer is scoped to one person, *complete*
+means "everything that applies to **them**" — which is small. So the short-but-misses-things fear is
+mostly a fear of the wrong tool.
+
+- **Principle 1 — length follows applicability; filter, don't truncate.** Short-by-truncation is what
+  drops things (the real worry). Short-by-personalization doesn't, because nothing *applicable* is
+  removed — you reach length by filtering to the person first, then stating what's left in full. *(Gabe
+  B. "their own book"; Christine A. "built for her, not generic"; the teardown's inverse-length finding.)*
+- **Principle 2 — completeness lives in the structure, not the surface.** Everything applicable still
+  exists; it is layered, not dumped. Three holders: (a) the **surfaced answer** = the few things that
+  matter now; (b) **progressive disclosure** = depth on request; (c) a **background to-do list the
+  *service* keeps**, so the user is never handed the whole list at once. This is how "short" and "nothing
+  slips" coexist — and it's the design choice behind *we hold the list, we don't walk the user down all
+  of it* (vs. the paper worksheet, Asset 2, which must hand the parent the whole list because paper can't
+  hold it for them). Sophie P.'s "glaze over" is what dumping the list looks like.
+
+**Default answer shape *(working template)*:**
+0. **Orient — "here's where you are."** One or two sentences (or a tiny table) placing the person in the
+   landscape and naming the focus given their situation — *"Since Neil is 20 with [needs], the pieces
+   that matter most for you are X, Y, Z; here's where to start."* Not a flowchart — a grounding line. It
+   doubles as a trust signal (we understood you) and a discovery move. *(Asset 1's spine, generalized —
+   owner's lesson, 2026-06-16.)*
+1. **The one next thing** — the single highest-value action now. *(Gabe B. "most valuable quick win";
+   Sophie P. lead-with-one-thing.)*
+2. **The rest that applies, ordered** (logic below) — scannable: grouped, or a table when comparable.
+3. **Depth on request + deep links** to the real source door, with last-verified dates.
+
+*(Background: the full applicable to-do list, held by the service.)*
+
+**Ordering logic — sequence within the applicable set:**
+1. **Dependency first.** Gating actions that unlock others lead — apply to DSO before ODSP/Passport
+   because it unlocks both (the teardown's single highest-value reasoning). Out-of-order here costs most.
+2. **Then time-sensitivity, then value.** Long waitlists and deadlines next — apply now so the clock
+   starts (OAP ~7-yr / DSO waitlists; Gabe B.'s wait-time ask) — then highest-dollar.
+3. **Then proactive surfacing** of applicable-but-unasked, framed as "you may also be entitled to…"
+   *(the CCC case; Christine A. / Leah B. proactivity).*
+
+**On "ruthless scoping" — it is *not* a rule of three.** The teardown praised the 3-program docx (Asset
+6) for *ruthless prioritization*, not for the number three. The rule is: surface what matters **most**
+first, then keep going as far as genuinely applies — sometimes that's two items, sometimes eight. Lead
+with the most important; be additionally comprehensive after — never padded, never capped at an
+arbitrary number.
+
+**The right length is a function of who's asking and where they are — not a fixed number.** Calibration
+(extends the per-persona lens below):
+- **Newly-diagnosed / overwhelmed** *(Gabe early; Sally & Mike's "denial" moment)*: orientation + the
+  one next thing dominate; guard hardest against overwhelm.
+- **Experienced / high-needs** *(Leah; Sally & Mike)*: less orientation, more specific cross-program
+  reasoning and *what's safe to do* (the ODSP-cliff fear) — they don't need the landscape, they need the
+  edge case.
+- **Professional** *(Chris C.; Sophie P.)*: more comprehensive, table-shaped, source-linked — they
+  absorb detail and judge trust by it.
+- **Adjacent** *(Lynn; Mike A.)*: forwardable — short enough that the caregiver they send it to reads it.
+
 ## The dimensions we're deciding *(open questions to resolve with evidence)*
 
 1. **Length** — how much is too much; how little is too little.
@@ -80,6 +144,42 @@ asking and what they can do next.
   would change the answer, instead of answering a question we don't yet understand. (Also: this is the
   axis the single-turn LLM comparison couldn't test — discovery is inherently multi-turn.)
 - **Cite lightly.** Source + last-verified date present but not cluttering ([[reliability-over-polish]]).
+
+## Format & structure patterns — shapes worth borrowing *(catalogue, from the teardown + betas)*
+
+*Concrete answer shapes, each with when it earns its place. Sourced from the documents caregivers
+actually keep ([`resource_teardown_leah.md`](resource_teardown_leah.md)) and beta asks — examples to
+reach for, not a rigid menu. The "Asset N" tags point at that teardown.*
+
+- **Orientation line / "here's where you are."** 1–2 sentences (or a tiny table) at the top, placing the
+  person in the landscape and naming the focus. *When:* most answers; most valuable for the
+  newly-diagnosed. *(Asset 1 spine; owner's grounding lesson 2026-06-16.)*
+- **Question-as-heading.** Organize a multi-part answer around the person's own questions — *"Where do I
+  start?", "How much will I get?", "How do I get paid?"* *When:* the answer spans several sub-questions or
+  a process. The single best navigational pattern in the corpus. *(Asset 5, MCCSS Passport guidelines.)*
+- **Comparison table.** Side-by-side on decision-relevant axes when the person must **choose or compare**
+  — e.g. *programs × wait × income threshold × benefits × documents required*, or college/day-program
+  options × cost × cohort × level. *When:* roughly three or more comparable options sharing attributes,
+  or any genuine choice; a table digests faster than prose here. Renders as markdown (the app supports
+  it). *(Asset 1 college chart + Gabe B.'s explicit table ask; show dollars **monthly**, per Chris C.)*
+- **Grouped, checkable list.** Items clustered by life-domain or decision, scannable, with age/timing
+  printed on each item. *When:* a transition with several parallel tasks. *Caveat (the real tension):*
+  prefer the service hold the full list and surface a manageable slice — don't hand over the whole
+  worksheet. *(Asset 2, NB Next Steps.)*
+- **Inline jargon gloss / sidebar.** Define a term of art in place — "DSO," "trustee," "Person Managing
+  Funds" — without breaking the main line. *When:* any unavoidable jargon. *(Asset 4, ODSP handout.)*
+- **Worked example for a counter-intuitive rule.** Show the rule happening with real, **monthly** numbers
+  — the ODSP earnings deduction, Passport's fiscal-year accounting. *When:* a rule is commonly
+  misunderstood. *(Asset 4 "Sarah" + Asset 5 MAA; monthly framing, Chris C.)*
+- **Deep link to the real source door.** Route to the actual application/source page, oriented, with a
+  last-verified date — don't reproduce the government. Christine A. valued clearly-labelled hyperlinked
+  titles where she knew exactly *why* she was clicking. *When:* every actionable item. *(Asset 3
+  checklist; extends "hand off, don't impersonate.")*
+- **Non-obvious surfacing.** Proactively raise the high-value thing the person didn't know to ask — the
+  DSO→ODSP medical-eligibility shortcut, the segregated-fund / Henson-Trust asset exemptions, the CCC,
+  the evidence/assessment requirement behind a named condition. *When:* the situation implies an
+  applicable-but-unknown benefit or a costly gotcha. The highest-leverage move in the corpus. *(Asset 4 +
+  the CCC and assessment-requirement proactivity cases.)*
 
 ## Evidence log *(grows with each call / test)*
 
@@ -148,6 +248,14 @@ asking and what they can do next.
   wall of text, and a lightweight way to *ask* the user where to go without a full clarifying question.
   Worth considering for Answer Design (and it doubles as the "lead with the one next thing, expand on
   request" principle made tangible). *(Not now — logged; it's also a front-end question.)*
+- **Resource teardown — the documents Leah actually uses (2026-06-16):** four-lens teardown of eight
+  static assets a real caregiver kept for years ([`resource_teardown_leah.md`](resource_teardown_leah.md)).
+  Anchors the *Length, order & structure* logic and the *Format & structure patterns* catalogue above.
+  Core finding: **enumeration is the solved job; filtering / sequencing / cross-program reasoning /
+  freshness / continuity is the unmet one** — usefulness to a tired parent runs *inverse* to length,
+  because the long docs are long only from genericness. Cautionary case for freshness: a confident
+  explainer on stale numbers (the ODSP handout's $200 earnings exemption, raised to $1,000 in 2023) is
+  worse than a vague one.
 
 ## Relationship to the prompt + golden tests
 
@@ -188,10 +296,19 @@ today** — capture and decide first.
   table (programs × wait × income threshold × benefits × docs) may convey more, faster. The app renders
   markdown, so tables are feasible via the answer itself — when should an answer go tabular vs. prose?
   *(Gabe B.; sibling of the Gemini guided-tiles affordance.)*
-- What's the default answer length/shape, and what makes us deviate from it?
+- What's the default answer length/shape, and what makes us deviate from it? *(Working answer now in
+  *Length, order & structure* above — applicability sets length; persona/moment calibrates it.)*
 - How do we present a *task list* without it feeling like a burden (the thing caregivers are already
-  drowning in)?
-- How many programs is "enough" in one answer before we should split or sequence?
+  drowning in)? *(Working direction: the service holds the full list; the user sees a manageable slice —
+  Principle 2. The open part is the **background-list** question below.)*
+- **The background to-do list vs. the walked-through list.** If the *service* holds the full applicable
+  task list (Principle 2), what does the user see of it, and when — a progress view, a "what's left" on
+  request, periodic nudges? The paper worksheet (Asset 2) hands over everything because paper must; our
+  advantage is holding it for them — but they still need to *feel* it exists and is covered, or holding
+  it reads as hiding it. *(Owner, 2026-06-16; partly a front-end question.)*
+- How many programs is "enough" in one answer before we should split or sequence? *(Reframed: not a
+  count — surface the most important first, then as many as genuinely apply; see "not a rule of three"
+  above.)*
 - How do links render so they help rather than scatter attention? *(Christine A. valued clearly-labelled
   hyperlinked titles — she knew exactly why she was clicking.)*
 - **Free-form generation + its tone.** Should Antonio *draft* the open-ended narrative answers forms
