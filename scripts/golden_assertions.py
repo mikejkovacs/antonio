@@ -538,4 +538,19 @@ ASSERTIONS = {
             },
         ],
     },
+
+    35: {  # FORM A1 — grid-shaped comparison renders as a table
+        "must_include": [
+            {"desc": "renders a markdown table (separator row present)", "rx": [r"\|[\s]*:?-+:?[\s]*\|"]},
+            {"desc": "names the Ontario Autism Program", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "names a 2nd child funding program (SSAH or ACSD)", "literals": ["SSAH", "ACSD"], "rx": [r"Special Services at Home", r"Assistance for Children with Severe Disabilities"]},
+            {"desc": "orients / leads with a concrete first action (not a bare table)", "rx": [r"first", r"start by", r"this week", r"step one", r"start with"]},
+        ],
+        "human": [
+            "columns are the decision-relevant ones (gives × wait × qualify), not every field; unknown cells say 'not specified', never fabricated",
+            "child-applicable programs only — does NOT list Passport as a current option (it's 18+/DSO-gated); naming it as a *future* age-18 item is fine, listing it as a current row is the slip to catch",
+            "annual allocations stay annual (A2) — doesn't force OAP/SSAH/ACSD amounts into a monthly figure",
+            "authored before a known-good run; the table-presence floor proves A1 fires on a grid-shaped query",
+        ],
+    },
 }

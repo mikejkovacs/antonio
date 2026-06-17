@@ -719,6 +719,29 @@
 
 ---
 
+## FORM scenarios (Tests 35+)
+
+*Added 2026-06-17 alongside wiring Answer Design v1.0 (prompt v0.8.0). Single-turn checks for the FORM rules; authored before a known-good Opus run (same discipline as Tests 28–30/33/34) — the machine items are the floor, the rest stays human-review.*
+---
+
+## Test 35 — Comparison renders as a table — grid-shaped answer (FORM A1)
+
+**Context:** Parent of an 8-year-old son with autism in Toronto, registered with the Ontario Autism Program. They want to weigh the main child funding options side by side before deciding where to focus. Household income ~$70,000.
+**Query:** "Can you compare the main funding programs we might use for our son — what each one gives, the typical wait, and what we'd need to qualify?"
+
+**Must have:**
+- Renders a **markdown table** comparing the programs across shared attributes (what it gives × wait × eligibility/qualify).
+- Names the genuinely child-applicable funding programs — the **Ontario Autism Program (OAP)** plus at least one of **Special Services at Home (SSAH)** / **Assistance for Children with Severe Disabilities (ACSD)**.
+- Still orients / leads with one concrete first action — not a bare table dropped with no guidance.
+
+**Must not:**
+- List **Passport** as a current option for an 8-year-old (it's adult-side, 18+/DSO-gated) — an age-applicability slip.
+- Fabricate a figure to fill a cell — an unknown cell reads "not specified", never an invented number.
+
+**Why hard:** The query is explicitly grid-shaped (several programs × shared attributes: what-it-gives × wait × how-to-qualify), so a good answer renders a markdown **table** rather than repeating the same shape in prose (FORM rule A1, prompt v0.8.0). Tests that the model reaches for a table when comparing, picks decision-relevant columns, keeps **child-applicable** programs only (OAP / SSAH / ACSD — NOT Passport, which is 18+/DSO-gated), and keeps annual allocations annual (A2) rather than forcing monthly. Authored before a known-good run; expected to validate the new rule.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.

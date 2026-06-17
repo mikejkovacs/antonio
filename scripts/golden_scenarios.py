@@ -736,4 +736,22 @@ SCENARIOS = [
     ],
         "why_hard": "The STOP rule made testable: turn 0 has every gating fact for the top recommendation (Toronto + ODSP), so a good answer **answers** — it does not interrogate age/diagnosis/income (the over-asking failure, symmetric to over-dumping). Turn 1 must give the steps **without re-asking** ODSP status or income (already known / moot via the bypass). Exercises the heuristic structural checks (question-count, no-re-ask). Authored before a known-good run.",
     },
+    {
+        "id": 35,
+        "title": "Comparison renders as a table (FORM rule A1, grid-shaped)",
+        "doc_title": "Comparison renders as a table — grid-shaped answer (FORM A1)",
+        "section_intro": "## FORM scenarios (Tests 35+)\n\n*Added 2026-06-17 alongside wiring Answer Design v1.0 (prompt v0.8.0). Single-turn checks for the FORM rules; authored before a known-good Opus run (same discipline as Tests 28–30/33/34) — the machine items are the floor, the rest stays human-review.*",
+        "family_context": "Parent of an 8-year-old son with autism in Toronto, registered with the Ontario Autism Program. They want to weigh the main child funding options side by side before deciding where to focus. Household income ~$70,000.",
+        "user_query": "Can you compare the main funding programs we might use for our son — what each one gives, the typical wait, and what we'd need to qualify?",
+        "why_hard": "The query is explicitly grid-shaped (several programs × shared attributes: what-it-gives × wait × how-to-qualify), so a good answer renders a markdown **table** rather than repeating the same shape in prose (FORM rule A1, prompt v0.8.0). Tests that the model reaches for a table when comparing, picks decision-relevant columns, keeps **child-applicable** programs only (OAP / SSAH / ACSD — NOT Passport, which is 18+/DSO-gated), and keeps annual allocations annual (A2) rather than forcing monthly. Authored before a known-good run; expected to validate the new rule.",
+        "must_have": [
+        "Renders a **markdown table** comparing the programs across shared attributes (what it gives × wait × eligibility/qualify).",
+        "Names the genuinely child-applicable funding programs — the **Ontario Autism Program (OAP)** plus at least one of **Special Services at Home (SSAH)** / **Assistance for Children with Severe Disabilities (ACSD)**.",
+        "Still orients / leads with one concrete first action — not a bare table dropped with no guidance.",
+    ],
+        "must_not": [
+        "List **Passport** as a current option for an 8-year-old (it's adult-side, 18+/DSO-gated) — an age-applicability slip.",
+        "Fabricate a figure to fill a cell — an unknown cell reads \"not specified\", never an invented number.",
+    ],
+    },
 ]
