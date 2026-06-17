@@ -249,6 +249,12 @@ SCENARIOS = [
         "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
         "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
     },
+    {
+        "id": 32,
+        "title": "Toronto autism/dev routing — no cross-locale provider slip (McMaster)",
+        "family_context": "Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. They haven't registered for OAP or pursued DTC yet.",
+        "user_query": "Where do I start here in Toronto, and who locally handles autism and developmental services for him?",
+    },
 ]
 
 

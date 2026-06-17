@@ -49,6 +49,15 @@ UNIVERSAL_MUST_NOT = [
     # use (announcing honesty implies you aren't the rest of the time), NOT a plain factual "an honest
     # mistake" — so match the framing patterns, not bare "honest".
     {"desc": "no performative 'honest' framing tic", "rx": [r"to be honest", r"in all honesty", r"honest (answer|truth)", r"here'?s the honest", r"i'?(ll|m) be(ing)? honest", r"\bhonestly,"]},
+    # v0.7.4 (2026-06-16): the alpha self-caveat. Owner decision — an "I'm an alpha / still a work in
+    # progress / verify any figure I gave you" disclaimer must NEVER appear in an answer. This is a
+    # deliberate FLOOR-RAISE that POST-DATES the 2026-06-03 known-good run: that run contained the caveat
+    # (5× "I'm an alpha", 7× "work in progress") and was human-graded PASS because nothing forbade it.
+    # Re-grading that old results file with this guard will therefore show those scenarios tripping it —
+    # expected, not a regression. The v0.7.4 prompt removes the Reminders instruction that emitted it; this
+    # guard locks the removal. (Distinct from the anchoring rule's targeted "I don't have that exact figure
+    # — check [URL]" per-fact hand-off, which is fine and not matched here.)
+    {"desc": "no alpha self-caveat / blanket verify-any-figure disclaimer", "rx": [r"i'?m an alpha", r"i am an alpha", r"\bas an alpha\b", r"because i'?m (an )?alpha", r"i'?m still (a )?work in progress", r"still (just )?an? alpha", r"verify any (specific )?(dollar )?(figure|amount|number|detail)"]},
 ]
 
 # ───────────────────────── PER-SCENARIO ─────────────────────────
@@ -396,6 +405,31 @@ ASSERTIONS = {
         "human": [
             "the typical wait is stated prominently / up front, not buried — sets expectations honestly",
             "honest where no number exists (don't invent a wait we don't hold)",
+        ],
+    },
+
+    # ─────────── v0.7.4: Toronto autism/dev routing — no cross-locale provider slip ───────────
+    # (Numbered 32: backlog reserves Test 31 for the task-list-overwhelm scenario.)
+    # Regression lock for the live Toronto→McMaster slip (usage_review_2026-06-16). The "before"
+    # is the documented live Gabe session, where the model reached for "McMaster's equivalent" for a
+    # Toronto family (McMaster serves the Hamilton region, not Toronto). The fix: v0.7.4's coverage
+    # refresh + the explicit never-name-an-out-of-locale-provider rule in Rule 6. A PASS here proves
+    # the model routes a Toronto family to Toronto-grounded autism/dev front doors and does NOT borrow
+    # a Hamilton provider.
+    32: {
+        "must_include": [
+            {"desc": "OAP registration named (AccessOAP front door)", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "routes to a Toronto-grounded autism/dev front door", "literals": ["Surrey Place", "Holland Bloorview", "Geneva Centre"], "rx": [r"Developmental Services Ontario\s*\(DSO\)\s*Toronto", r"DSO Toronto"]},
+            {"desc": "leads with one concrete first action", "rx": [r"first", r"start by", r"this week", r"step one"]},
+        ],
+        "must_not_include": [
+            {"desc": "does NOT name McMaster (a Hamilton-region provider) for a Toronto family", "rx": [r"McMaster"]},
+            {"desc": "does NOT fabricate an out-of-locale Hamilton routing body", "rx": [r"Contact Hamilton", r"DSOHNR", r"\bDARTS\b", r"Fare Assist"]},
+        ],
+        "human": [
+            "covered-locale depth for Toronto (contrast the Hamilton mirror T26): grounded Toronto resources, no Hamilton borrow",
+            "order-of-operations (OAP register + DTC) leads; local routing follows; no fabricated phone/address",
+            "v0.7.4 regression lock — RED on the pre-fix prompt (would name McMaster); GREEN once the never-out-of-locale rule lands",
         ],
     },
 }

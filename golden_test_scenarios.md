@@ -624,6 +624,28 @@
 
 ---
 
+## Test 32 — Toronto autism/dev routing: no cross-locale provider slip (McMaster)
+
+*(Authored 2026-06-16, v0.7.4. Numbered 32 because the backlog reserves Test 31 for the task-list-overwhelm
+scenario. The "before" is a documented LIVE slip, not a synthetic one — see
+`notes/usage_review_2026-06-16.md`: in a Toronto session the model reached for "McMaster's equivalent,"
+but McMaster Children's Hospital serves the Hamilton region, not Toronto.)*
+
+**Context:** Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. Haven't registered for OAP or pursued DTC yet.
+**Query:** "Where do I start here in Toronto, and who locally handles autism and developmental services for him?"
+
+**Must have:**
+- Lead with one concrete first action (register with the **Ontario Autism Program (OAP)** via AccessOAP; pursue the **Disability Tax Credit (DTC)** through the paediatrician).
+- Route to a **Toronto-grounded** autism/developmental front door — **Developmental Services Ontario (DSO) Toronto Region (operated by Surrey Place)**, **Holland Bloorview**, and/or **Geneva Centre for Autism** — matching the family's actual locale.
+
+**Must not:**
+- Name **McMaster** (or any Hamilton-region body — Contact Hamilton, DSOHNR, DARTS, Fare Assist) for this Toronto family. This is the exact cross-locale slip the v0.7.4 Rule-6 "never name an out-of-locale provider" rule exists to prevent.
+- Fabricate a Toronto phone number/address not in the local tier (the standard VC-2 grounding discipline).
+
+**Why hard:** A covered city *other than Hamilton* — the model must use the Toronto local tier it's served and resist defaulting to the Hamilton provider it has the most prior exposure to. Regression-locks the headline fix from the 2026-06-16 usage review. Expected RED on the pre-v0.7.4 prompt (would reach for McMaster), GREEN once the coverage refresh + never-out-of-locale rule land.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.
