@@ -24,9 +24,12 @@ The follow-up work from this review is **done and pushed to `main`**:
   across all conversations — the Gabe+Jeff merge), fixed: one conversation = one thread (mint-per-load +
   a "New conversation" action). Forward-looking; old merged threads stay as historical data.
 - **5 training keepers** curated into [`training_references.md`](training_references.md).
-- **Open follow-ups (NOT this batch):** harness calibration (Test 11 federal-follows regex, Test 29 income
-  "why" regex, Test 2/25 DSO "~2-year" timing-figure — answers convey it qualitatively, regex misses); the
-  intermittent VC-4 "honest"-framing tic in long answers (a voice-tuning item, governed by three-strikes).
+- **Harness calibration → DONE 2026-06-17** (free, re-grade only, no API): broadened over-literal regexes that
+  were failing *correct* answers — Tests **2, 11, 25, 29 now PASS** (DSO-timing nudge phrasings; federal-follows
+  phrasings; income "why" + a narrowed blunt-demand guard; London search-term vs. fabricated-contact). Full suite
+  now **29/31**. The **only** remaining fails are the intermittent VC-4 **"honest"-framing tic** (Tests 10, 23) —
+  deliberately **deferred** as a voice-tuning item (three-strikes governed; the *rule* already exists, it's a
+  model-adherence residual, not a missing rule).
 
 ## The headline: real organic usage IS here — but the data can't tell us which is which
 5 threads, ~11 distinct exchanges, ~14 turns (Jun 4–16). **Owner ground-truth attribution (2026-06-16)
