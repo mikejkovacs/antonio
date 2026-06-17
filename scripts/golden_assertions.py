@@ -48,7 +48,15 @@ UNIVERSAL_MUST_NOT = [
     # VC-4 (banned v0.7.3): the performative "honest" framing tic. Targets the frame/self-descriptor
     # use (announcing honesty implies you aren't the rest of the time), NOT a plain factual "an honest
     # mistake" — so match the framing patterns, not bare "honest".
-    {"desc": "no performative 'honest' framing tic", "rx": [r"to be honest", r"in all honesty", r"honest (answer|truth)", r"here'?s the honest", r"i'?(ll|m) be(ing)? honest", r"\bhonestly,"]},
+    # VC-4 strengthened 2026-06-17 (v0.8.0 run showed ~29% prevalence across ~7 surface forms; the
+    # old guard caught only 2). Targets "honest/straight" used as a FRAME for the speech act — the
+    # noun list is speech-act words (answer/note/framing/…), so a legitimate "an honest mistake" or
+    # "honest work" does NOT match. The replacement is to delete the frame and open with the substance.
+    {"desc": "no performative 'honest'/'straight' framing tic", "rx": [
+        r"to be honest", r"in all honesty", r"here'?s the honest", r"i'?(ll|m) be(ing)? honest", r"\bhonestly,", r"\bhonest:",
+        r"\b(the|one|a|an|my)\s+honest\s+(answer|truth|note|caveat|framing|position|starting point|read|take|reality|version|assessment|picture|shape)",
+        r"to be straight", r"straight (answer|caveat|truth)", r"straight with you",
+    ]},
     # v0.7.4 (2026-06-16): the alpha self-caveat. Owner decision — an "I'm an alpha / still a work in
     # progress / verify any figure I gave you" disclaimer must NEVER appear in an answer. This is a
     # deliberate FLOOR-RAISE that POST-DATES the 2026-06-03 known-good run: that run contained the caveat
