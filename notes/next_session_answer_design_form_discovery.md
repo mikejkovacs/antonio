@@ -124,9 +124,14 @@ Question priority should be **derived from the dependency structure, not hand-gu
 **The ranking logic falls out of the graph:** a fact that gates a **`cascade` source** or a **`bypass`** ranks
 highest, because answering it unlocks the most downstream — DTC heads an 18-deep cascade (RDSP/CDB/CDCP…), so "do
 you have the DTC?" is P1 *because the graph says so*, not because we tagged it. DSO + its ODSP `bypass` is the same
-shape. **Deliverable:** a priority ranking of elicitable facts by gated-program-count, weighting cascade/bypass
-sources highest — which B1 then checks the hand-drawn `question_map` priorities against, and which resolves the
-income decision (below).
+shape. **Deliverable (committed — decided 2026-06-17): `notes/question_priority_ranking.md`** — a table of
+elicitable facts (province, age, condition, DTC status, DSO status, income, …) each scored by **(a)** how many
+programs' eligibility/amount it affects and **(b)** a boost for gating a `cascade`/`bypass` *source* (DTC's direct
+gate-count understates it — it heads an 18-deep cascade). The judgment lives in the weighting (how much to boost a
+cascade head; "gates *whether*" vs. "gates *how much*"), which is exactly why it's committed rather than left
+implicit. First pass is a hand-built markdown table; if the derivation is later scripted from the CSVs it graduates
+to a generated artifact. B1 checks the hand-drawn `question_map` P1/P2/P3 against this ranking; B2 uses it as the
+question-priority order; it resolves the income decision (below).
 
 **Income, specifically:** the graph shows income plays **two roles** — an **eligibility gate** (means-tested: ACSD
 $76,920, CDCP $90k → tier-1, decides *whether*) and an **amount-sizing input** (`calculation_rule`: CDB phase-out,
@@ -221,14 +226,13 @@ Discovery is inherently multi-turn; the harness is single-turn. **Pull a slice o
 
 - **Harness change:** add **multi-turn scenario support** to `run_golden_tests.py` — a scenario is a *sequence* of
   user turns with per-turn assertions; the runner threads the conversation. (F14 V2 item #6.)
-- **Resolve the single-source-of-truth debt as part of this (decided 2026-06-17)** — scenarios currently live in
-  *two* places (inline in `run_golden_tests.py` + prose in `golden_test_scenarios.md`); a batch of multi-turn
-  scenarios worsens the dup. **Resolution: extract scenarios to a structured data object** (a dict/list in one
-  module, or a JSON/YAML file) that `run_golden_tests.py` *imports* and `golden_test_scenarios.md` is *generated
-  from* — so the **data** is the source, the executable consumes it, and the doc renders from it (the editorial
-  "why this is hard" lives as a field, not as test logic). *If forced to pick between the two existing files, the
-  `.py` wins* (it executes, so it can't silently drift) — but the data-object extraction is the real target. Do
-  this *before* authoring the multi-turn batch.
+- **Resolve the single-source-of-truth debt as part of this (decided 2026-06-17 — do the upgrade this pass).**
+  Scenarios currently live in *two* places (inline in `run_golden_tests.py` + prose in `golden_test_scenarios.md`);
+  a batch of multi-turn scenarios worsens the dup. **Resolution: extract scenarios to a structured data object**
+  (a dict/list in one module, or a JSON/YAML file). **The data object is the single source:** `run_golden_tests.py`
+  *imports* it and `golden_test_scenarios.md` is *generated* from it — neither artifact is authored by hand, and the
+  editorial "why this is hard" lives as a field on each scenario, not as test logic. Do this *before* authoring the
+  multi-turn batch.
 - **Seed scenario — from the Batten/POA keeper (#3), all 4 turns:** Turn 0 (20-yo, Batten, into adult system,
   needs day programming) → assert DSO-as-front-door + Passport baseline auto-unlock + age-18 POA surfaced
   proactively + "capacity is a lawyer/assessor's call" boundary. Turn 1 ("he can still sign — free and clear?") →
@@ -289,16 +293,20 @@ A FORM rules ──────────────> (own gated validation; 
 2. **Stop-rule → three conviction bands + a stakes overlay** (see B2 table): high → answer-and-stop; medium →
    answer-with-confirming-question (the high-value band); low → ask-first. Conviction sets the band; *cost of being
    wrong* raises the bar. Percentages are band labels, not model-measured thresholds.
-3. **Single source of truth → extract scenarios to a structured data object** that the runner imports and the doc
-   is generated from (data is the source). `.py` over doc if forced to pick between the two existing files. Resolve
+3. **Single source of truth → extract scenarios to a structured data object** as the single source: the runner
+   imports it and the doc is generated from it (neither artifact authored by hand). Do this upgrade *this pass*,
    before the multi-turn batch.
 4. **Test 3 (CCC) → yes, test the proactive-credit framing** and reword the must-have to reward proactive surfacing,
    not a false DTC→CCC cascade.
 5. **FORM voice pass → broader tone sweep this round**, on top of the "honest"-tic + banned-idiom scrub (A7).
 
-## Still genuinely open (smaller, decide in-session)
-- Exact structural-assertion vocabulary for "asked one question" / "didn't re-ask" (build the minimum B3 needs).
-- Whether the B0 priority ranking lives as a committed artifact (a `notes/` table) or just informs B1 inline.
+## Deferred-with-a-recommendation (no owner decision needed now)
+- **Structural-assertion vocabulary** for "asked exactly one question" / "didn't re-ask a given fact" /
+  "answered without asking" — a build-time detail, not a strategic call. Build only the minimum the B3 scenarios
+  need. The one latent fork (flag when hit, don't decide now): each structural check is either a **cheap
+  deterministic heuristic** (count question marks, scan for a re-requested token) or an **LLM-judge** call (robust,
+  but costs money; ties to F14 V2 #1). *Recommendation: start with heuristics, escalate to a judge only where a
+  heuristic proves unreliable.*
 
 ---
 
