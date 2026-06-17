@@ -89,10 +89,10 @@ prompt-rule candidate + the golden assertion that proves it + the keeper that ex
 | A1 | **Comparison table when ≳3 comparable options** (programs × wait × income threshold × benefit × docs). Renders as markdown. | Gabe B.'s explicit table ask; `answer_design.md` table pattern | new scenario: a compare-several-programs query → assert a markdown table present; **dollars shown monthly** |
 | A2 | **Monthly dollars**, not annual, wherever a figure is a person's income/benefit. | Chris C. ("$833/mo not $10k/yr"); keeper #2 states grant/bond as monthly-where-relevant | assert "/mo" framing on benefit figures; must-not bare annualized-only |
 | A3 | **Deep link to the real source door**, oriented, last-verified date — don't reproduce the government. | Christine A. clearly-labelled hyperlinked titles; keeper #4 Fair Pass link | assert ≥1 real source URL on actionable items; hand-off, not reproduction |
-| A4 | **Inline jargon gloss** for unavoidable terms of art (DSO, trustee, Person Managing Funds). | Asset 4 ODSP handout | spot-check scenarios that surface jargon |
+| A4 | **Plain language first; gloss the unavoidable.** Default to plain words — *don't* surface our shorthand or bureaucratic phrasing. The exception is **proper nouns the caregiver will physically meet downstream** (program/agency names on the actual forms — DSO, ODSP, DTC): name them **in full once, then short-form** — "Developmental Services Ontario (DSO)" → "DSO" — so the term stops being opaque and they can recognize it at the next door. The gloss *removes* jargon, it doesn't add it. | Asset 4 ODSP handout; [[tone-language-habits]] plain-over-insider | assert avoidable jargon absent; unavoidable program names introduced in full on first use |
 | A5 | **Worked example (monthly numbers)** for a counter-intuitive rule (ODSP earnings deduction, Passport fiscal-year). | Asset 4 "Sarah"; Asset 5 MAA | scenario with a commonly-misunderstood rule |
 | A6 | **Form-of-help explicit** — cash-to-buy vs item-provided vs service. | Mike A. confusion; B1 payment-vs-service lens | assert the distinction is named where relevant |
-| A7 | **Voice pass** — kill the VC-4 **"honest"-framing tic** ("the honest answer," "I have to be straight") and the banned idioms in [[tone-language-habits]]; caregiver-warm, direct, competent. | keeper #5 defect to scrub | universal banned-idiom guard already in harness; extend list if needed |
+| A7 | **Voice pass — broader tone sweep this round** (decided 2026-06-17). Kill the VC-4 **"honest"-framing tic** ("the honest answer," "I have to be straight") and the banned idioms in [[tone-language-habits]], *and* do a wider pass for caregiver-warm / direct / competent voice (not just the known tics). | keeper #5 defect to scrub; [[caregiver-warm-nurse-tone]] | universal banned-idiom guard already in harness; extend list; consider an LLM-judge tone criterion (F14 V2 #1) |
 
 **Out of scope for A (already done / deferred):** length & progressive-disclosure (v0.7.4 — done); guided
 next-step *tiles* (front-end / F18 — not a prompt change).
@@ -104,7 +104,36 @@ affected scenarios only; reserve the full suite for the owner-gated regression g
 
 ## Track B — Discovery (pull + push)
 
-### B1 · Audit `question_map.md` against current Layer 1 *(do first — gates B2/B4)*
+**Architecture note (decided 2026-06-17 — read before B2).** Discovery is **NOT a deterministic
+scenario→required-facts router we execute.** That's infeasible (open natural-language input can't be enumerated)
+and undesirable (the situational judgment — *is this the right question, now?* — is exactly what the LLM is for).
+B2's deliverable is **principles + heuristics + worked examples written into the prompt**, which the model reasons
+over and still exercises judgment against. What makes this more than "write good prose": the **Layer 1 join graph
+is the deterministic substrate** — *which fact gates which program* is data, not a vibe (74 `program_interactions`
++ 498 `program_requirement_evidence` joins, already in context). So the real shape is **deterministic data +
+probabilistic reasoning over it.** Honest scope: we deliver *verifiably better* elicitation (pinned by the B3
+multi-turn evals), not *provably correct* elicitation.
+
+### B0 · Derive question priority from the join graph *(do first — feeds B1 + B2 + the income decision)*
+
+Question priority should be **derived from the dependency structure, not hand-guessed.** Do a pass over the joins:
+- **`program_interactions` (74):** `calculation_rule` ×22, `cascade` ×18, `exemption` ×10, `bypass` ×9,
+  `re_verification_trigger` ×7, `evidence_reuse` ×6, `clawback` ×2.
+- **`program_requirement_evidence` (498)** + **`requirements` (68, incl. 7 `financial`).**
+
+**The ranking logic falls out of the graph:** a fact that gates a **`cascade` source** or a **`bypass`** ranks
+highest, because answering it unlocks the most downstream — DTC heads an 18-deep cascade (RDSP/CDB/CDCP…), so "do
+you have the DTC?" is P1 *because the graph says so*, not because we tagged it. DSO + its ODSP `bypass` is the same
+shape. **Deliverable:** a priority ranking of elicitable facts by gated-program-count, weighting cascade/bypass
+sources highest — which B1 then checks the hand-drawn `question_map` priorities against, and which resolves the
+income decision (below).
+
+**Income, specifically:** the graph shows income plays **two roles** — an **eligibility gate** (means-tested: ACSD
+$76,920, CDCP $90k → tier-1, decides *whether*) and an **amount-sizing input** (`calculation_rule`: CDB phase-out,
+ODSP → lower-priority, decides *how much*). So "is income ask-early?" = *how many high-value programs does it gate
+(not merely size)?* — a countable output of this pass, not a standalone guess.
+
+### B1 · Audit `question_map.md` against current Layer 1 *(after B0 — gates B2/B4)*
 
 The map is **v0.1**, drafted for the **Layer-2 interview**, but its core — *which fact unlocks which program gate*
 — **is** Layer-1 elicitation logic. It's ~45 questions across 10 categories, each tagged `priority / depends_on /
@@ -119,10 +148,10 @@ populates / unlocks / confidence / wording`. It has drifted since (new programs 
 2. **Correctness — do existing `unlocks` still map to live gates?** Spot-check the P1/P2 questions' `unlocks`
    against current program criteria (e.g. ACSD income threshold, ODSP asset limits, CDB figures) — flag stale
    numbers; the map is prose, the CSVs are truth.
-3. **Ask-early set.** Confirm the P1 "ask in the first session" set is right for *Layer-1 cold-start* (not just the
-   Layer-2 interview): **age (DOB), primary condition/diagnosis, province (the Ontario gate), and — tactfully —
-   income.** Income gates many programs (ACSD, CDB phase-out, CDCP, OAP-funded assessment routing) so it likely
-   earns ask-early status, *framed gently* (Q9.1 wording, Gabe B.). Decide whether income moves P2→P1-tactful.
+3. **Ask-early set — check against B0's derived ranking.** The candidate P1 cold-start set is **age (DOB), primary
+   condition/diagnosis, province (the Ontario gate), and — tactfully — income.** Don't re-guess this: confirm it
+   against the B0 gated-program-count ranking. Income's placement is **resolved by B0** (eligibility-gate role →
+   ask-early; amount-sizing role → defer); if it earns ask-early, it's *framed gently* (Q9.1 wording, Gabe B.).
 4. **Prune Layer-2-only items from the Layer-1 lens.** Category 10 (open-form personal context), communication
    prefs, "what's hardest" — valuable for Layer 2, but **not** Layer-1 elicitation. Mark which questions are
    *gate-bearing* (drive an answer now) vs *profile-enriching* (wait for F6), so the elicitation logic only reaches
@@ -149,23 +178,36 @@ over-dumping.** A first-draft framework to refine in-session:
 If not all hold → **answer now**, and use **push/proactivity** to cover the branch ("if she's under 18, also
 …"). Prefer *answer-with-a-conditional* over *ask* when the branch is cheap to state.
 
-**The STOP rule — stop eliciting once you can give a responsible answer to the highest-value applicable action.**
-You don't need a complete profile to answer well; you need enough to name the *one next thing* without being wrong.
-Concretely: stop when the **gating facts for the top recommendation are known** (e.g. for "what helps with TTC
-cost" + "on ODSP" → Fair Pass auto-eligibility is answerable *now*; don't first interrogate age/diagnosis). Keep
-the rest as held context, surfaced progressively.
+**The STOP rule — three conviction bands + a stakes overlay (decided 2026-06-17).** Stop eliciting once you can
+give a responsible answer to the highest-value applicable action; you don't need a complete profile, just enough
+to name the *one next thing* without being wrong. *Caveat: LLMs don't emit calibrated probabilities — the
+percentages below are **band labels**, not thresholds the model self-measures.*
 
-**Question PRIORITY when you do ask** (which one, if several are missing): ask the fact that **gates the most /
-highest-value downstream reasoning** first — age and condition usually dominate (they gate the largest program
-sets); province is a hard pre-gate (Ontario-only); income is high-value but tactful-second. This mirrors the
-question-map P1 logic, re-justified for cold-start answering.
+| Conviction | Behavior | Shape |
+|---|---|---|
+| **High** (~confident it applies) | **Answer and stop.** | State it + the next step. |
+| **Medium** (likely; one fact would confirm) | **Answer *with* a confirming question** — the highest-value band: it delivers value *and* elicits in one move (collapses push+pull). | *"From what you've told me, it looks like you'd qualify for the DTC. To be sure — roughly what was your income last year, and does your son have a formal diagnosis?"* |
+| **Low** (can't responsibly say without X) | **Ask before answering** — the one gating fact, then answer. | One question, not an interrogation. |
+
+**Stakes overlay:** conviction sets the band; *how bad it is to be wrong* raises the bar. Telling someone they
+qualify when they don't is the validated trust-killer (the over-apply failure, Gabe B.), so a high-effort or
+trust-sensitive claim should demand higher conviction before "answer and stop" (push it high→medium). A cheap,
+reversible suggestion can stop at lower conviction. The concrete stop test stays: **the gating facts for the top
+recommendation are known** (e.g. "what helps with TTC cost" + "on ODSP" → Fair Pass auto-eligibility answerable
+*now*; don't first interrogate age/diagnosis). Everything else is held context, surfaced progressively.
+
+**Question PRIORITY when you do ask** (which one, if several are missing): use **B0's join-derived ranking** —
+the fact that gates the most / highest-value downstream (cascade/bypass sources rank highest). Age and condition
+usually dominate (largest gated sets); province is a hard pre-gate (Ontario-only); income's rank is whatever B0
+finds. Derived from the graph, not the hand-drawn question-map priorities.
 
 **Push (proactivity) — the symmetric half:** after answering the literal question, surface
 **applicable-but-unasked** benefits inferred from the situation — *without* tipping into over-listing the
 inapplicable (the precision/proactivity reconciliation in `answer_design.md`). Canonical Layer-1 cases to encode:
 - **CCC** — surface the Canada Caregiver Credit even when the literal question (DTC) doesn't "unlock" it, because
-  it *applies* to a parent supporting an impaired dependent (golden Test 3; the framing needs the rewrite noted in
-  `answer_design.md` open questions).
+  it *applies* to a parent supporting an impaired dependent. **Decided 2026-06-17: test this proactive-credit
+  framing, and reframe golden Test 3** so the must-have rewards *proactively surfacing an applicable credit*, not a
+  false "DTC unlocks CCC" cascade (`answer_design.md` open question).
 - **Assessment/documentation requirement** — when a user *names a condition*, proactively note the
   proof/assessment those programs require and ask if it's in hand (`req_autism_diagnosis` →
   `et_autism_diagnosis_letter` mandatory on OAP; 42/79 programs carry a proof requirement). Narrow to encode,
@@ -179,9 +221,14 @@ Discovery is inherently multi-turn; the harness is single-turn. **Pull a slice o
 
 - **Harness change:** add **multi-turn scenario support** to `run_golden_tests.py` — a scenario is a *sequence* of
   user turns with per-turn assertions; the runner threads the conversation. (F14 V2 item #6.)
-- **Resolve the single-source-of-truth debt as part of this** — scenarios currently live in *two* places (inline
-  in `run_golden_tests.py` + prose in `golden_test_scenarios.md`); a batch of multi-turn scenarios worsens the dup.
-  Pick one source and generate the other (F14 V2 item #3). Do this *before* authoring the batch.
+- **Resolve the single-source-of-truth debt as part of this (decided 2026-06-17)** — scenarios currently live in
+  *two* places (inline in `run_golden_tests.py` + prose in `golden_test_scenarios.md`); a batch of multi-turn
+  scenarios worsens the dup. **Resolution: extract scenarios to a structured data object** (a dict/list in one
+  module, or a JSON/YAML file) that `run_golden_tests.py` *imports* and `golden_test_scenarios.md` is *generated
+  from* — so the **data** is the source, the executable consumes it, and the doc renders from it (the editorial
+  "why this is hard" lives as a field, not as test logic). *If forced to pick between the two existing files, the
+  `.py` wins* (it executes, so it can't silently drift) — but the data-object extraction is the real target. Do
+  this *before* authoring the multi-turn batch.
 - **Seed scenario — from the Batten/POA keeper (#3), all 4 turns:** Turn 0 (20-yo, Batten, into adult system,
   needs day programming) → assert DSO-as-front-door + Passport baseline auto-unlock + age-18 POA surfaced
   proactively + "capacity is a lawyer/assessor's call" boundary. Turn 1 ("he can still sign — free and clear?") →
@@ -208,14 +255,16 @@ regressions on the existing suite is the floor.
 ## Sequencing (within this work)
 
 ```
-B1 question-map audit ──┐
-                        ├──> B2 elicitation logic spec ──> B4 tune (gated)
-B3 harness: multi-turn ─┘                                   ▲
-   + single-source +                                        │
-   structural asserts ────────────────────────────────────┘
+B0 join-graph priority ──> B1 question-map audit ──┐
+                                                   ├──> B2 elicitation logic spec ──> B4 tune (gated)
+B3 harness: multi-turn ────────────────────────────┘                                   ▲
+   + single-source(data obj) +                                                          │
+   structural asserts ─────────────────────────────────────────────────────────────────┘
 A FORM rules ──────────────> (own gated validation; can run in parallel with B)
 ```
 
+- **B0 before B1/B2** (priority is *derived* from the join graph; B1 checks the hand-drawn priorities against it,
+  B2 uses it for question-priority, and it resolves the income decision).
 - **B1 before B2** (need the current gate-bearing question set before writing the logic).
 - **B3 harness before B4** (can't rigorously tune discovery without multi-turn evals).
 - **A is largely independent of B** — can be built/validated in parallel; both gate on Opus runs, so batch the
@@ -225,23 +274,31 @@ A FORM rules ──────────────> (own gated validation; 
 
 ## Suggested first-session order
 
-1. **B1 audit** (cheap, no model spend) — yields the gate-bearing question set; surfaces new-program gaps.
-2. **B3 harness plumbing** (multi-turn support + single-source resolution + the Batten seed scenario) — also no
-   answer-model spend, just the runner.
-3. **B2 spec + A FORM rules** drafted together (both are prompt-rule authoring; no spend).
-4. **One gated Opus pass** validating A + B together on affected + full suite — batched to a single cold-cache hit.
+1. **B0 join-graph pass** (cheap, no model spend) — derive the fact-priority ranking + resolve income's placement.
+2. **B1 audit** against B0's ranking — yields the gate-bearing question set; surfaces new-program gaps.
+3. **B3 harness plumbing** (multi-turn support + single-source data-object extraction + the Batten seed scenario) —
+   also no answer-model spend, just the runner.
+4. **B2 spec + A FORM rules** drafted together (both are prompt-rule authoring; no spend).
+5. **One gated Opus pass** validating A + B together on affected + full suite — batched to a single cold-cache hit.
 
-## Open decisions for the owner
+## Decisions — resolved 2026-06-17 (owner)
 
-1. **Income → ask-early?** Does income move to P1-tactful (asked early, gently) or stay P2 (surfaced only when a
-   threshold bites)? Leaning *ask-early-tactful* per Gabe B., but it's a tone call.
-2. **Stop-rule aggressiveness.** How eager to answer-without-asking vs. ask-one-first? The framework above leans
-   *answer + conditional-branch*; confirm that's the right default (restraint over thoroughness).
-3. **Single-source-of-truth format** for scenarios — make `run_golden_tests.py` the source and generate the doc,
-   or vice-versa? (Resolve before the multi-turn batch.)
-4. **Test 3 (CCC) reframing** — reword the must-have so it rewards *proactive surfacing* of an applicable credit,
-   not a false "DTC unlocks CCC" cascade (`answer_design.md` open question).
-5. **Scope of the FORM voice pass** — just the "honest"-tic + banned idioms, or a broader tone sweep this round?
+1. **Income ask-early → resolved by B0, not a standalone call.** Income's placement is derived from the join graph:
+   eligibility-gate role (ACSD/CDCP) → ask-early; amount-sizing role (CDB/ODSP `calculation_rule`) → defer. B0
+   counts which dominates.
+2. **Stop-rule → three conviction bands + a stakes overlay** (see B2 table): high → answer-and-stop; medium →
+   answer-with-confirming-question (the high-value band); low → ask-first. Conviction sets the band; *cost of being
+   wrong* raises the bar. Percentages are band labels, not model-measured thresholds.
+3. **Single source of truth → extract scenarios to a structured data object** that the runner imports and the doc
+   is generated from (data is the source). `.py` over doc if forced to pick between the two existing files. Resolve
+   before the multi-turn batch.
+4. **Test 3 (CCC) → yes, test the proactive-credit framing** and reword the must-have to reward proactive surfacing,
+   not a false DTC→CCC cascade.
+5. **FORM voice pass → broader tone sweep this round**, on top of the "honest"-tic + banned-idiom scrub (A7).
+
+## Still genuinely open (smaller, decide in-session)
+- Exact structural-assertion vocabulary for "asked one question" / "didn't re-ask" (build the minimum B3 needs).
+- Whether the B0 priority ranking lives as a committed artifact (a `notes/` table) or just informs B1 inline.
 
 ---
 
