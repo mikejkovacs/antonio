@@ -139,8 +139,13 @@ REMOVED** + a universal golden guard (owner: never appears). New **Test 32** (To
 locks the McMaster fix. **Full 31-scenario Opus gate (the long-pending full run): 25/31, ZERO regressions** —
 v0.7.4 *fixed* baseline Tests 14/18 (caveat) + the McMaster slip; caveat 0/31. The 6 fails are pre-existing
 residuals (honest-tic 10/23, DSO-timing-figure 2/25) + calibration (11, 29). The earlier-OPEN `max_chars` fork
-on 28/29 is moot — both within guard now. **Commits `4c0d8ed` (prompt) + harness; pushed.** Open follow-ups:
-harness calibration (11/29 regexes, 2/25 DSO-timing) + the VC-4 honest-tic (three-strikes). **Test 31**
+on 28/29 is moot — both within guard now. **Commits `4c0d8ed` (prompt) + harness; pushed.**
+**Harness calibration DONE same day (commit `fb2febe`, free re-grade, no API):** broadened over-literal regexes
+that were failing *correct* answers — Tests **2, 11, 25, 29 now PASS** (DSO-timing nudge phrasings; federal-follows
+phrasings; income "why" + a narrowed blunt-demand guard backstopped by the must-include soft-preface; London
+search-term vs. fabricated-contact). Suite now **29/31**; the **lone remaining item is the VC-4 "honest"-framing
+tic** (Tests 10, 23) — *deferred by owner* as a later voice pass (the ban already exists, it's a model-adherence
+residual, three-strikes governed; per [[prompt-iteration-ceiling]] more prose has diminishing returns). **Test 31**
 (task-list-overwhelm) still a backlog scenario — my new Toronto test took **id 32** to avoid the collision.
 
 **Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —

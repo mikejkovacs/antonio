@@ -65,7 +65,9 @@ had been failing on it). **Residual confirmation:** the 6 failures are the *expe
 the VC-4 "honest"-framing tic still slips intermittently in long answers (Tests 10/23; three-strikes governed,
 not chased), the DSO "~2-year" timing figure gets phrased-not-printed (2/25), plus two assertion-calibration
 misses (11, 29) where a correct answer fails the regex. None are regressions; all pre-existing. Evidence:
-`golden_test_results_v074_full31_2026-06-17.json`.
+`golden_test_results_v074_full31_2026-06-17.json`. **Follow-up same day (commit `fb2febe`):** harness
+calibration recognized 4 of the 6 (2, 11, 25, 29) as correct-but-mis-graded → suite **29/31**; the lone real
+residual is the honest-tic (10, 23), deferred — the canonical "shallow slip you don't chase" under three-strikes.
 
 ## Related
 
