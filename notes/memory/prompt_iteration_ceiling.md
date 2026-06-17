@@ -52,6 +52,21 @@ v0.7 was settled on Sonnet 4.6; this was the **first full-scale run of the settl
 
 If a future session is trying to fix a persistent failure mode: (a) re-baseline on the current model FIRST — the swap to 4.6 erased most of the old ceiling; (b) for arithmetic specifically, a surgical operation-level ban is the indicated lever, not another exemplar.
 
+## UPDATE 2026-06-17 — v0.7.4 (F7 batch from the usage review): 25/31, zero regressions
+
+Three prompt fixes shipped (the 2026-06-16 [[usage-review-first-learnings]] batch), full 31-scenario Opus
+gate **25 PASS / 6 FAIL, zero regressions** — and a clean demonstration of the "data/grounding beats prose"
+thesis again: the **Toronto→McMaster** slip was NOT a deep behavior the prompt couldn't reach — it was a
+**stale-prompt-prose** bug (the prose claimed Hamilton-only coverage while the served data had 5 tiers; the
+model rationally distrusted the Toronto data). Fixing the prose + a one-line never-name-out-of-locale rule
+closed it (new Test 32 PASS). The **alpha-caveat removal** is a textbook shallow-rule win — deleting the
+emitting instruction + a universal guard took the caveat to **0/31** (and *fixed* baseline Tests 14/18 that
+had been failing on it). **Residual confirmation:** the 6 failures are the *expected* shallow-residual rate —
+the VC-4 "honest"-framing tic still slips intermittently in long answers (Tests 10/23; three-strikes governed,
+not chased), the DSO "~2-year" timing figure gets phrased-not-printed (2/25), plus two assertion-calibration
+misses (11, 29) where a correct answer fails the regex. None are regressions; all pre-existing. Evidence:
+`golden_test_results_v074_full31_2026-06-17.json`.
+
 ## Related
 
 - Sonnet 4.6 switch resolved most of these issues without prompt changes (4.6 had better structured-prompt adherence than 4.5). **NOTE: this is now historical — the project default is `claude-opus-4-8` (see [[opus-48-default-model]]), used the same model both internally and externally. Future re-baselining is against Opus 4.8; the Sonnet-era findings above remain valid historical records of past runs but are not directly comparable to Opus 4.8 runs.**

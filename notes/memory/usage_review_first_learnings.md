@@ -1,6 +1,6 @@
 ---
 name: usage-review-first-learnings
-description: "First review of LIVE logged conversations (Jun 4–16, notes/usage_review_2026-06-16.md): real organic usage IS here (≥3 confirmed beta users); newly-diagnosed orientation is the dominant live query shape; answer quality strong; voice primary. Queued: 3 answer fixes + 5 keepers + thread-grouping P0."
+description: "First review of LIVE logged conversations (Jun 4–16, notes/usage_review_2026-06-16.md): real organic usage IS here (≥3 confirmed beta users); newly-diagnosed orientation is the dominant live query shape; answer quality strong; voice primary. Follow-ups SHIPPED 2026-06-17: prompt v0.7.4 (3 fixes) + thread-grouping fix + 5 keepers."
 metadata: 
   node_type: memory
   type: project
@@ -16,12 +16,27 @@ First review of **live logged product conversations** (not interviews) — Jun 4
 - **Voice is the primary live input** (most sessions 🎙) — usage evidence for the voice-first bet.
 - **Answer quality is strong** across real+test vs `answer_design.md`: orient → one-next-thing → dependency-ordered landscape; proactivity; don't-over-apply (the "Trillium" answer); boundary/handoff discipline (Calgary/Brazil/POA); accurate numbers, no fabrications.
 
-**Queued work (next build chunk — see the handoff `notes/next_session_fixes_and_thread_grouping.md`):**
-- **3 answer fixes = the next [[answer-design-thread]] F7 tuning batch (gated):** (1) **Toronto→McMaster routing slip** — diagnose **data-vs-prompt first** (Toronto autism should route to Surrey Place / Holland Bloorview, not Hamilton's McMaster); data fix → validator+regenerate ([[data-integrity-guard]]), prompt fix → golden harness. (2) **Length** on longest answers (progressive disclosure; golden harness). (3) **Alpha caveat → REMOVE entirely** (owner: it should *never* appear; the fix is to find where it's still emitted and kill it, not "make consistent").
-- **5 keepers = training references** (Trillium, settlement asset-reasoning, Batten/POA, Toronto Fair Pass, Calgary/Brazil scope handling) — saved for the eventual fine-tune corpus per the conversation-review runbook; **no live change**.
-
-**Forward decisions (logging):**
-- **Thread grouping = P0 NECESSITY, next** (correctness bug — single `thread_id`s bundle multiple unrelated personas, breaking per-conversation analysis + Layer 2). Do via **diagnose → do-we → how**. Independent of attribution method; a prerequisite for it. NOT a roadmap item — near-term fix.
+**Follow-up work — SHIPPED 2026-06-17 (prompt v0.7.4 + thread fix + keepers, all pushed to `main`):**
+- **3 answer fixes → prompt v0.7.4** (the F7 batch), all diagnosed **prompt, not data**: (1) **Toronto→McMaster
+  was a *stale-prompt* bug, not a Toronto data gap** — the Scope/Rule-6 prose still said "Hamilton is the only
+  municipality covered / 54 programs" while the app serves 5 local tiers / 94 programs (the served context
+  *contradicted itself*), so the model distrusted the good Toronto data and borrowed Hamilton's McMaster. Fixed
+  via a coverage refresh + a never-name-an-out-of-locale-provider rule (Toronto autism → Surrey Place / Holland
+  Bloorview / Geneva Centre / DSO Toronto). See [[prompt-coverage-sync]]. (2) **Length** → progressive-disclosure
+  nudge with a correctness-floor carve-out (RDSP grant/bond thresholds stay inline). (3) **Alpha caveat → REMOVED**
+  + a universal golden guard locks it. Full 31-scenario Opus gate: **25/31, zero regressions**; v0.7.4 *fixed* the
+  caveat (Tests 14/18) + McMaster (new Test 32); caveat 0 trips across all 31. See [[answer-design-thread]],
+  [[prompt-iteration-ceiling]].
+- **5 keepers → [`notes/training_references.md`](notes/training_references.md)** (Trillium, settlement asset-reasoning,
+  Batten/POA, Toronto Fair Pass, Calgary/Brazil) — fine-tune corpus seed (Phase 2; the Calgary/Brazil one carries
+  the banned "honest" tic → scrub before training).
+- **Thread grouping (P0) → FIXED** (commit `7f66c3e`): confirmed a real live front-end bug — localStorage persisted
+  one `thread_id` across all conversations (the Gabe+Jeff merge). Now one conversation = one thread (mint-per-load
+  + "New conversation" action). Forward-looking; old merged threads stay historical. (Still a *conversation* id, not
+  a *person* — that's attribution/accounts, F2, below.)
+- **Open follow-ups (NOT this batch):** harness calibration (Test 11 federal-follows regex, Test 29 income-why regex,
+  Test 2/25 DSO "~2-yr" timing-figure — answers convey it, regex misses); the intermittent VC-4 "honest"-tic in long
+  answers (voice item, three-strikes governed).
 - **Attribution = do nothing now.** Accounts are the durable fix (roadmap **F2**; also seed Layer 2) — a `?ref=` URL tag could pull *some* attribution forward but identifies the *link*, not the *person* ("we don't know when it's a user clicking"). Not building either today.
 - Cost: warmer turned off — see [[warmer-cost-discipline]].
 

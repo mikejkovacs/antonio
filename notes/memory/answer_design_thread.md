@@ -129,6 +129,20 @@ then tuned, then re-ran.
   v0.7.2) since the last full run; a full pass confirms Tests 1–26 didn't regress. The income-early rule is the
   main regression-risk to watch (could over-trigger income questions in definition/decline queries).
 
+**STATUS 2026-06-17 — SECOND F7 batch shipped as v0.7.4 (the usage-review fixes) + the pending full run, DONE.**
+Three fixes from [[usage-review-first-learnings]], all **prompt, not data**: (a) **coverage refresh** (the
+Toronto→McMaster slip was *stale prose* — "Hamilton-only / 54 programs" vs. the live 5-tier / 94-program data;
+fixed counts + reframed Rule 6 + a never-name-out-of-locale rule; see [[prompt-coverage-sync]]); (b) **length**
+→ a progressive-disclosure nudge **with a correctness-floor carve-out** (RDSP grant/bond thresholds stay inline —
+caught a real regression mid-iteration where the first nudge dropped them, Test 16, fixed); (c) **alpha caveat
+REMOVED** + a universal golden guard (owner: never appears). New **Test 32** (Toronto autism routing) regression-
+locks the McMaster fix. **Full 31-scenario Opus gate (the long-pending full run): 25/31, ZERO regressions** —
+v0.7.4 *fixed* baseline Tests 14/18 (caveat) + the McMaster slip; caveat 0/31. The 6 fails are pre-existing
+residuals (honest-tic 10/23, DSO-timing-figure 2/25) + calibration (11, 29). The earlier-OPEN `max_chars` fork
+on 28/29 is moot — both within guard now. **Commits `4c0d8ed` (prompt) + harness; pushed.** Open follow-ups:
+harness calibration (11/29 regexes, 2/25 DSO-timing) + the VC-4 honest-tic (three-strikes). **Test 31**
+(task-list-overwhelm) still a backlog scenario — my new Toronto test took **id 32** to avoid the collision.
+
 **Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —
 Antonio *drafts* the open-ended narrative answers forms demand ("describe how your child struggles")
 knowing the family, with **tone that avoids the deficit negative-spiral** (a real emotional harm — see

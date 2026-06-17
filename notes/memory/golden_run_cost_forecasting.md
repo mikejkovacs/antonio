@@ -35,4 +35,15 @@ The ~$30 figure is the **full-suite *validation*** cost, NOT the per-iteration c
 - **Confounded shortcuts to AVOID for real tuning** (owner-flagged, correctly): a **cheaper dev model** = a different *capability* → optimizes for the wrong target + violates the same-model clean-eval principle ([[feedback-clean-eval-loop]]); **trimmed context** removes the breadth that **proactivity/discovery** behaviors depend on → sabotages the exact thing being tested. At most coarse "did it move at all" smoke checks, eyes open.
 - **Structural fix = F1 / retrieval** — shrinking the ~212K prefix (~7×) lowers *every* call's cost permanently; the durable answer to iteration cost. Captured in roadmap **F14** (eval harness) + **F1**.
 
-Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1).
+**UPDATE 2026-06-17 — suite is now 31 scenarios; a monthly API spend cap got hit mid-run (and was lifted).**
+The golden suite grew to 31 (added Test 32, Toronto autism routing). Validating v0.7.4 cost ~$11 in affected-
+scenario iteration (subset 10 + recheck 1) + the full run. **A hard monthly API spend cap (set in the Anthropic
+console) tripped partway through the full run** — error 400 "You have reached your specified API usage limits,
+regain access 2026-07-01," which fails *fast* (no tokens billed for the blocked calls) and is **account-wide**:
+it blocks the live web app too (same `ANTHROPIC_API_KEY` account), not just the golden runner. The owner lifted
+the cap and the run completed. **Lessons:** (1) a full 31-scenario run is ~$28–30 and can tip a tight monthly
+cap — check headroom before kicking one off; (2) the cap is a single point of failure for the live alpha — if it
+trips, users get errors until reset/raise; (3) `run_golden_tests.py --out <file>` lets a partial/blocked run be
+merged with a follow-up `--ids` run rather than re-paying for the whole suite.
+
+Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].
