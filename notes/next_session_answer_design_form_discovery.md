@@ -5,6 +5,38 @@
 return to turn this into a detailed kickoff. Context: [[usage-review-first-learnings]],
 [[answer-design-thread]], [`notes/answer_design.md`](answer_design.md).*
 
+## Refinements after the 2026-06-17 session (fold into the kickoff)
+*That session shipped the fixes + thread-grouping this seed was waiting on, plus more. The core approach
+below is unchanged and correct; these adjust for what's now done + one scoping clarification.*
+
+- **Sequencing met — this is now the IMMEDIATE next session.** The fixes+thread-grouping session is done
+  (prompt **v0.7.4** + the thread-grouping fix, pushed). Thread-grouping is live (one-conversation-one-thread),
+  so the multi-turn-analysis dependency below is **satisfied**.
+- **§A FORM builds on v0.7.4 — don't redo length.** The length/progressive-disclosure piece is **DONE**:
+  v0.7.4 added a landscape progressive-disclosure nudge (orient → one next thing → scannable rest → offer to
+  expand) **with a correctness-floor carve-out** (RDSP grant/bond thresholds stay inline), on top of v0.7.1's
+  lead-with-one-action + "surface the two gating facts early." FORM productionization **extends from there**
+  (tables, URL strategy, jargon glosses, monthly dollars, tone) rather than re-treading length.
+- **New asset — `training_references.md` (5 curated keepers, created this session).** Use as "what good looks
+  like." The **Batten/POA 4-turn thread is a real example of multi-turn discovery done well** (DSO front door →
+  capacity question → support-person → who) — **seed a §B3 multi-turn golden scenario directly from it.** The
+  settlement + Calgary/Brazil keepers are FORM exemplars. *(Caveat: the Calgary/Brazil one carries the banned
+  "honest" framing tic — scrub if reused.)*
+- **Keep Layer-1 PROACTIVITY in scope — don't let it fall into the deferred bucket.** The frame defers
+  CONTENT-SELECTION to Layer 2, but that is only the *personalized / persistent* "what to surface" (knowing the
+  family across sessions). **In-session proactivity — surfacing applicable-but-unasked by reasoning from THIS
+  conversation's situation (the canonical F7 CCC case, `answer_design.md`) — is pure Layer-1 answer behavior and
+  is in scope NOW.** Frame ELICITATION/DISCOVERY as two-sided: *pull* (ask the right question; when to stop) AND
+  *push* (proactively surface what they didn't know to ask). Only the persistent, profile-driven version waits
+  for Layer 2.
+- **Multi-turn harness (§B3): now tracked in F14 V2 (added to `roadmap.md` this session).** Also: golden
+  scenarios currently live in TWO places (inline in `run_golden_tests.py` + prose in `golden_test_scenarios.md`);
+  this session added Test 32 to both, and a batch of multi-turn scenarios will worsen that dup — resolve the
+  single-source-of-truth (an existing F14 V2 item) as part of the multi-turn build. Harness is now at **31
+  scenarios + calibrated assertions + a universal alpha-caveat guard**.
+- **Minor:** the deferred VC-4 **"honest"-framing tic** (left for a voice pass) folds naturally into §A's
+  voice/tone work.
+
 ## The frame (decided 2026-06-16)
 Answer design has **three categories**; build the two Layer-1-only ones now, defer the third:
 - **FORM** — voice, tables, URLs, length/progressive-disclosure, tone. *(Layer-1-only — now.)*
