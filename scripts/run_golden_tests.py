@@ -63,6 +63,25 @@ MODEL = "claude-opus-4-8"
 MAX_TOKENS = 8192
 
 
+def cached_system(system_prompt: str):
+    """System prompt as a single cacheable block. The ~245K-token prefix is identical
+    across every call in a run, so the first call writes the cache and the rest read it
+    (~10% of input cost) — an ~85% saving. Caching is transparent to generation, so it
+    does NOT change model outputs (no eval confound)."""
+    return [{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}]
+
+
+def usage_of(response):
+    """Extract token usage incl. cache metrics (fields may be absent on older SDKs)."""
+    u = response.usage
+    return {
+        "input_tokens": u.input_tokens,
+        "output_tokens": u.output_tokens,
+        "cache_read_input_tokens": getattr(u, "cache_read_input_tokens", 0) or 0,
+        "cache_creation_input_tokens": getattr(u, "cache_creation_input_tokens", 0) or 0,
+    }
+
+
 def first_user_message(scenario: dict, query: str) -> str:
     """Turn-0 message: family context prepended once, then the query."""
     return (
@@ -101,19 +120,21 @@ def run_single(client, system_prompt, sc):
     user_message = first_user_message(sc, sc["user_query"])
     t0 = time.time()
     response = client.messages.create(
-        model=MODEL, max_tokens=MAX_TOKENS, system=system_prompt,
+        model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt),
         messages=[{"role": "user", "content": user_message}],
     )
     duration = time.time() - t0
     text = "".join(b.text for b in response.content if b.type == "text")
-    sys.stderr.write(f"     OK ({duration:.1f}s, {response.usage.input_tokens} in / {response.usage.output_tokens} out)\n")
+    u = usage_of(response)
+    sys.stderr.write(
+        f"     OK ({duration:.1f}s, {u['input_tokens']} in / {u['output_tokens']} out / "
+        f"cache {u['cache_read_input_tokens']} read, {u['cache_creation_input_tokens']} write)\n"
+    )
     return {
         "id": sc["id"], "title": sc["title"],
         "family_context": sc["family_context"], "user_query": sc["user_query"],
         "response": text, "duration_seconds": round(duration, 2),
-        "input_tokens": response.usage.input_tokens,
-        "output_tokens": response.usage.output_tokens,
-        "stop_reason": response.stop_reason,
+        **u, "stop_reason": response.stop_reason,
     }
 
 
@@ -123,28 +144,28 @@ def run_multi(client, system_prompt, sc):
     guards still apply to a flat read if needed."""
     messages = []
     turn_records = []
-    total_in = total_out = 0
+    total_in = total_out = total_cr = total_cw = 0
     for i, turn in enumerate(sc["turns"]):
         q = turn["user_query"]
         content = first_user_message(sc, q) if i == 0 else f"User asks: {q}"
         messages.append({"role": "user", "content": content})
         t0 = time.time()
         response = client.messages.create(
-            model=MODEL, max_tokens=MAX_TOKENS, system=system_prompt, messages=messages,
+            model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt), messages=messages,
         )
         duration = time.time() - t0
         text = "".join(b.text for b in response.content if b.type == "text")
         messages.append({"role": "assistant", "content": text})
-        total_in += response.usage.input_tokens
-        total_out += response.usage.output_tokens
+        u = usage_of(response)
+        total_in += u["input_tokens"]; total_out += u["output_tokens"]
+        total_cr += u["cache_read_input_tokens"]; total_cw += u["cache_creation_input_tokens"]
         sys.stderr.write(
-            f"       turn {i}: OK ({duration:.1f}s, {response.usage.input_tokens} in / {response.usage.output_tokens} out)\n"
+            f"       turn {i}: OK ({duration:.1f}s, {u['input_tokens']} in / {u['output_tokens']} out / "
+            f"cache {u['cache_read_input_tokens']} read, {u['cache_creation_input_tokens']} write)\n"
         )
         turn_records.append({
             "turn": i, "user_query": q, "response": text,
-            "duration_seconds": round(duration, 2),
-            "input_tokens": response.usage.input_tokens,
-            "output_tokens": response.usage.output_tokens,
+            "duration_seconds": round(duration, 2), **u,
             "stop_reason": response.stop_reason,
         })
     return {
@@ -152,6 +173,7 @@ def run_multi(client, system_prompt, sc):
         "multi_turn": True, "turns": turn_records,
         "response": turn_records[-1]["response"] if turn_records else "",
         "input_tokens": total_in, "output_tokens": total_out,
+        "cache_read_input_tokens": total_cr, "cache_creation_input_tokens": total_cw,
     }
 
 
@@ -235,9 +257,17 @@ def main():
     n_err = sum(1 for r in results if r.get("error"))
     total_in = sum(r.get("input_tokens", 0) for r in results)
     total_out = sum(r.get("output_tokens", 0) for r in results)
+    total_cr = sum(r.get("cache_read_input_tokens", 0) for r in results)
+    total_cw = sum(r.get("cache_creation_input_tokens", 0) for r in results)
+    # Rough cost estimate (project effective rates: ~$5/M input base, cache write 1.25x,
+    # cache read 0.1x, output ~$25/M). The dashboard is the source of truth.
+    BASE_IN, OUT = 5.0 / 1e6, 25.0 / 1e6
+    est = total_in * BASE_IN + total_cw * BASE_IN * 1.25 + total_cr * BASE_IN * 0.10 + total_out * OUT
     sys.stderr.write(
         f"\nSummary: {n_ok} responses, {n_err} errors. "
-        f"Total tokens: {total_in:,} in / {total_out:,} out.\n"
+        f"Tokens: {total_in:,} in / {total_out:,} out / cache {total_cr:,} read + {total_cw:,} write.\n"
+        f"Cache hit rate: {(100*total_cr/(total_cr+total_cw)) if (total_cr+total_cw) else 0:.0f}% of cacheable input read from cache.\n"
+        f"Rough cost estimate: ${est:.2f}  (dashboard is authoritative)\n"
     )
 
 
