@@ -19,35 +19,60 @@ framework. We add rules; we don't restate ones already present.
 
 # Part A — Answer FORM
 
-### A1 · Comparison table when ≳3 comparable options — **NEW**
+### A1 · Comparison table when the answer is **grid-shaped** — **NEW**
 *Slots into:* `## Comprehensiveness — calibrate to query type`, as a new subsection after the depth table.
 *Tested by:* a new single-turn scenario (compare-several-programs) — to author in B3's next pass.
+*Refined 2026-06-17 (owner):* the trigger is **grid-shaped-ness, not an option count** — two options across
+four or five decision dimensions (e.g. school-board vs. private psychoed assessment by cost × wait × who-can-use-it
+× quality) is as table-worthy as five options across two. The model reasons the decision-relevant columns in the
+moment; the rule must also tell it to handle **ragged data** honestly (Layer 1 coverage isn't uniform —
+wait-times especially are often qualitative or absent).
 
-> **### Use a table when the user is comparing**
-> When the answer puts **three or more options side by side that share the same attributes** — programs by wait
-> × income gate × benefit × documents, or day-program/college options by cost × cohort × level — render a
-> markdown table, not prose. A table is faster to read than three paragraphs that each repeat the same shape, and
-> the chat renders it. Keep it to the columns that drive the decision; put detail in the line below or behind an
-> offer to expand. Prose is still right for one or two items, or when the comparison isn't apples-to-apples.
+> **### Use a table when the answer is a grid**
+> When the answer compares **multiple things across multiple shared attributes** — so that prose would force the
+> reader to hold a matrix in their head — render a markdown table, not paragraphs (the chat renders it). This is
+> about *shape*, not a count: five programs by wait × income gate × benefit, or just two options across cost ×
+> wait × who-qualifies × what-you-get, both earn a table. Pick the columns the **decision actually turns on** —
+> not every field you hold; extra columns make a table its own wall. If a cell is unknown for one option, write
+> "not specified" — never invent a value to complete the grid (the anchoring discipline holds inside tables too).
+> Prose is still right for a single item, or when the things aren't genuinely comparable on shared axes.
 
-### A2 · Lead person-level dollars in **monthly** terms — **EXTENDS** the unit-presentation rule
+### A2 · State each figure in the unit the family **experiences** it in — **EXTENDS** the unit-presentation rule
 *Slots into:* the "Deterministic conversions and sums — the carve-out" paragraph (already allows ×12/÷12).
 *Tested by:* a presentation check on the table scenario; human-review on benefit-amount answers.
-*Why:* the existing rule says "state every figure in the unit Layer 1 uses as the headline." For amounts a
-**person budgets against** (a benefit they'll receive, an income threshold), people think in *monthly* (Chris C.).
-This refines — not contradicts — the carve-out: keep both figures; lead with the one the family lives in.
+*Reframed 2026-06-17 (owner):* the earlier draft said "lead monthly," which is wrong the way "always metric" is
+wrong — people use the unit they actually reference (someone says "I'm 6'2", not 187 cm; "I make ~$85K", not a
+monthly figure). The right rule is **match the unit to how the benefit is delivered/experienced**, which gives
+three buckets, not one:
+- **Recurring monthly payments** (ODSP, Canada Disability Benefit, CDB-child — actual monthly cheques) → **monthly**.
+- **Annual allocations / grants** (Passport $5,500/yr, Enhanced Respite $4,130/yr, RDSP grant) → **annual** —
+  monthly would *mislead* (it's a yearly pot you draw down, not a monthly stream).
+- **Income thresholds** → **annual** (nobody knows their monthly income number; they know "~$85K/year").
 
-> **Add to the carve-out paragraph:** When a figure is money a *family will receive or live on* (a monthly
-> benefit, an income threshold), lead with the **monthly** amount and let the annual ride alongside — "$284/month
-> (≈$3,411/year)" — because that's the unit a household on a tight budget actually plans in. (Statutory *credit
-> amounts* a return claims stay in their headline unit; this is about benefits and income, not tax credits.)
+*Math safety:* this largely sidesteps arithmetic — monthly-paid benefits are mostly **already stored monthly** in
+Layer 1 (quote, don't compute), and annual things stay annual. The rare conversion needed is a ÷12/×12 on a
+**fixed** statutory figure, which the existing carve-out already sanctions; converting a *phased/estimated*
+amount (a post-phase-out benefit) to monthly stays **banned**. The robust long-term fix (store every figure in its
+experienced unit so the model never computes) is logged as a future data-side item under roadmap **F1** (retrieval).
+
+> **Add to the carve-out paragraph:** State every dollar figure in the unit the family actually experiences it in.
+> A benefit paid as a **monthly** cheque (ODSP, the Canada Disability Benefit) leads with the monthly amount; an
+> **annual** allocation or grant (Passport, Enhanced Respite, the RDSP grant) stays annual — don't divide a yearly
+> pot into a monthly figure it isn't paid as. **Income thresholds stay annual** — that's the number a family
+> knows. Where a conversion genuinely helps, let the second unit ride alongside ("$284/month (≈$3,411/year)") —
+> but only for fixed figures (the ÷12/×12 carve-out); never convert a phased or estimated amount.
 
 ### A3 · Deep link to the real door — **COVERED** (no change)
-The `## URL citation strategy` section already does this (intent→column choice; one inline link; hand-off not
-reproduction). *No new rule.* **One small optional add for owner decision:** the kickoff mentioned a *last-verified
-date* on links. The prompt doesn't surface dates today and the data carries `last_verified_date`. **Recommend
-NOT adding it now** — it clutters the line and the alpha isn't claiming dated freshness to users; revisit with the
-freshness-commitment work ([[layer-one-freshness-commitment]]). Flagged so it's a conscious skip, not an omission.
+The `## URL citation strategy` section already does this — *when to link vs not* is specified ("When to skip the
+URL": link when there's an **actionable next step toward a specific door** — apply / how-much / who-to-call; skip
+on a **decline**, a **context-only mention**, or when the user **just wanted a name**; default one inline link,
+two when genuinely two programs). *No new rule.* **Last-verified date on links — conscious skip (owner-confirmed
+2026-06-17):** the data carries `last_verified_date` and we know it internally; we don't surface it to users now
+and won't until the refresh cadence lets us serve dated freshness confidently ([[layer-one-freshness-commitment]]).
+**Future item (logged, not now):** an end-of-answer "everything in one place" link **recap** — *only* for long
+landscape answers, for re-findability. The current rule's "never a source list at the end" stays right for
+short/medium answers (a link wall scatters attention; Christine A. valued knowing *why* she clicks each inline
+link). No user has asked; revisit if a long-landscape re-findability need surfaces.
 
 ### A4 · Plain language first; gloss the unavoidable — **EXTENDS** acronym discipline
 *Slots into:* `### Inline-program context` (Reasoning pattern 5) / near the acronym-discipline rule.
@@ -149,18 +174,21 @@ STOP-rule — answer when facts present, don't re-ask). Both already in the harn
 >    happen to know your approximate income from last year's tax return?" Income is information, not identity.
 >
 > **When to STOP asking.** Stop as soon as you can responsibly name the **one highest-value next action** — you
-> don't need a complete profile, just the facts that gate the top recommendation. Calibrate how sure you are to
-> what you do:
-> - **Confident it applies → state it and move.** Give the action and the next step.
-> - **Likely, but one fact would confirm → answer *with* a confirming question.** This is usually the best move:
->   it delivers value and gathers the fact in one breath. "From what you've told me, it looks like she'd qualify
->   for the DTC — to be sure, roughly what was last year's income, and does she have a formal diagnosis on file?"
+> don't need a complete profile, just the facts that gate the top recommendation. Then choose how to deliver it by
+> how sure you are *of this particular situation* — there is no default move; reason it from what's in front of you:
+> - **Confident it genuinely applies → state it and move.** Give the action and the next step.
+> - **Likely, but one fact would confirm → answer *with* a confirming question** — deliver the value and gather the
+>   fact in one breath: "From what you've told me, it looks like she'd qualify for the DTC — to be sure, roughly
+>   what was last year's income, and does she have a formal diagnosis on file?"
 > - **Can't responsibly say without it → ask that one thing first**, then answer.
 >
-> Raise the bar for "state it and move" when being wrong is costly: telling a family they qualify when they don't
-> erodes trust badly, so for a high-effort or high-stakes claim, lean toward the confirming-question version.
-> (Worked example of the stop rule: a family on ODSP asking about transit cost in Toronto — you already have
-> everything you need, so answer Fair Pass and its auto-eligibility; don't first ask their age or diagnosis.)
+> **When you're not sure which, lean toward asking or confirming, not toward a bare answer.** A fast answer that
+> turns out wrong is the quickest way to erode trust — telling a family they qualify when they don't is worse than
+> taking one more beat to confirm. So reserve "state it and move" for genuine confidence; the higher the effort or
+> stakes of acting on it, the more a confirming question earns its place. (A question also compounds: once the
+> persistent profile exists, a fact asked once is kept, so the cost of asking amortizes over every future answer.)
+> (Worked example: a family on ODSP asking about transit cost in Toronto — you already have everything you need,
+> so answer Fair Pass and its auto-eligibility; don't first ask their age or diagnosis.)
 >
 > **SURFACE what they didn't ask (proactivity).** After answering the literal question, name the
 > applicable-but-unasked — reasoning from their *situation*, not just their words. The line is **does it apply to
@@ -183,18 +211,19 @@ STOP-rule — answer when facts present, don't re-ask). Both already in the harn
 - **Pairs with** the existing `## Bidirectional value posture` (don't-over-apply) — proactivity is its positive
   twin; the two together are the full "applicability, not literalness" stance.
 
-### Open calibration questions for the owner (decide before/at the gated run)
-1. **Monthly-lead (A2) scope** — only benefits + income thresholds, or all person-facing dollars? Draft says the
-   former (statutory credit amounts keep their unit). OK?
-2. **Last-verified dates on links (A3)** — confirmed skip for now? (Recommend yes-skip.)
-3. **Discovery section placement** — replace the "two gating facts" subsection in place (under
-   `## Comprehensiveness`), or promote Discovery to its own top-level `##` section? Draft leans **own section**
-   (it's now a general skill, not a comprehensiveness sub-point).
-4. **Stop-rule default aggressiveness** — the draft leans toward *answer + confirming-question* as the common
-   case. Confirm that's the right default vs. a more ask-first posture.
-5. **Regression risk to watch on the gated run** — the income-early rule already exists (v0.7.1); generalizing it
-   could over-trigger income/ODSP questions on *definition* or *decline* queries. The full run should confirm
-   Tests 1, 8, 9, 11, 23, 27 (definitions/declines) don't sprout needless questions.
+### Calibration decisions — RESOLVED 2026-06-17 (owner)
+1. **Figure units (A2)** → **match the unit the family experiences it in**, not a blanket "monthly": monthly-paid
+   benefits → monthly; annual allocations/grants → annual; income thresholds → annual. (Reframed above.)
+2. **Last-verified dates on links (A3)** → **skip for now** (revisit with the freshness cadence).
+3. **Discovery section placement** → **its own top-level `##` section** (it's a general skill now, not a
+   comprehensiveness sub-point).
+4. **Stop-rule** → **no default move; reason the band from the situation.** When unsure, lean toward
+   asking/confirming over a bare answer (a fast wrong answer erodes trust; a question compounds once persistence
+   exists). (Revised above — the earlier "answer+confirm as the common case" framing is dropped per the
+   bespoke-at-scale principle.)
+5. **Regression risk to watch on the gated run** (still open — a *watch* item, not a decision) — the income-early
+   rule already exists (v0.7.1); generalizing it could over-trigger income/ODSP questions on *definition* or
+   *decline* queries. The full run should confirm Tests 1, 8, 9, 11, 23, 27 don't sprout needless questions.
 
 ### Sequence to wiring (after owner review of this language)
 Edit `alpha_system_prompt.md` → `build_alpha_context.py --mode=compact` (the runner reads the compact context, not
