@@ -1,5 +1,6 @@
 - [Psychoeducational assessment wedge](psychoeducational_assessment_wedge.md) — The single most-leveraged piece of clinical paperwork in the cobble; a strong candidate wedge for a navigation product.
 - [Reliability over polish](reliability_over_polish.md) — Design V1 less coach-feeling and more reliable-feeling. Boring-but-correct beats polished-but-uncertain in this domain.
+- [Gated Opus run approval](gated_opus_run_approval.md) — Never start a paid Opus golden run without explicit owner go-ahead + a spend estimate up front; affected-subset by default, full suite only as the final gate.
 - [Model programs to full depth](model_programs_full_depth.md) — Every program (any tier) modeled to full depth (URLs incl. parent+child, cross-deps, requirements, evidence joins) to the extent it exists; thin-where-real OK, skipped-for-expedience not.
 - [Antonio PDF is exploratory only](pdf_exploratory_only.md) — The PDF on the user's Desktop is set aside as exploratory; do not integrate its framing into go-forward suggestions.
 - [People > Problem > Outcome framing](people_problem_outcome_framing.md) — Use this structural pattern when defining/evaluating a wedge or scope. Structural preference, separate from PDF content.

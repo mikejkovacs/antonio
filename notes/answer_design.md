@@ -8,6 +8,30 @@ tuning and the golden rubric — it is **not** a change to the frozen v0.7 promp
 
 ---
 
+## Version history *(canonical answer-design timeline)*
+
+Answer design is a **versioned discipline** (decided 2026-06-17 — it iterates continuously, so its evolution is
+tracked here, not left implicit across notes). This table is the single timeline of *how the design itself
+changed*; it cross-links the **executable** (the `alpha_system_prompt.md` version block) and the **behavior lock**
+(golden tests), without restating their detail.
+
+**Convention.** **AD vMAJOR.MINOR** — *major* = a new framework or foundational principle; *minor* = a tuning
+cycle or rule additions. **Status lifecycle:** `DRAFTED` → `WIRED` (landed in the prompt) → `VALIDATED`
+(golden-gated on Opus). Bump the version when the design changes; update Status as it moves through the lifecycle.
+
+| AD ver | Date | What changed (design) | Status | Maps to (prompt / tests) |
+|---|---|---|---|---|
+| **v1.0** | 2026-06-17 | **FORM + Discovery foundation** — the first formally-versioned spec. Establishes the three-track frame (FORM / Discovery / content-selection-deferred-to-L2); **B0** join-derived question priority (`question_priority_ranking.md`); **B1** question-map audit (`question_map_audit.md`); **B2** elicitation framework — ask / answer / STOP, re-decided every turn, + proactivity (`answer_design_b2_a_proposal.md` Part B); **A** FORM rules — grid-shaped tables, experienced-unit figures, plain-words-first, form-of-help, voice sweep (Part A); and the multi-turn + structural golden harness. | **DRAFTED + owner-reviewed** (pending WIRE → prompt + gated Opus VALIDATION) | prompt: *next version, TBD* · tests: 33 (Batten/POA multi-turn), 34 (restraint/STOP), + a new comparison-table scenario to author |
+
+**Pre-v1 lineage (folded into v1.0, not retroactively renumbered).** The work v1.0 builds on, already recorded
+elsewhere: the proactivity + discovery principles (2026-06-11, below); the length/order/structure synthesis
+(2026-06-16, below); the first F7 narrow tuning cycle — evidence-requirement / tactful-income / wait-time —
+shipped in **prompt v0.7.1** and locked by golden Tests 28–30; and the v0.7.4 usage-review batch (coverage refresh
++ progressive-disclosure nudge + caveat removal). Those live in the *Evidence log* below and the prompt version
+block; v1.0 is the point answer design became a tracked, versioned spec in its own right.
+
+---
+
 ## The core tension
 
 A good answer lives between two failure modes:

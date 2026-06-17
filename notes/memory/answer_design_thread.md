@@ -169,9 +169,21 @@ residual, three-strikes governed; per [[prompt-iteration-ceiling]] more prose ha
   **Test 33** (Batten/POA 4-turn, seeded from [[usage-review-first-learnings]]'s `training_references.md` #3) +
   **Test 34** (restraint/STOP-rule). Verified bidirectionally on mock data; existing 1–32 grades unaffected. Closes
   F14 V2 items **#2/#3/#6** (see [[future-roadmap-doc]]).
-- **REMAINING: B2 (write the elicitation prompt rules) + A (FORM rules) → then B4/A gated Opus run** (owner-gated;
-  Tests 33/34 authored before a known-good run, so expect calibration). FORM voice pass A7 = broader tone sweep
-  incl. the VC-4 "honest"-tic (Tests 10/23). Test-3 CCC reframing confirmed for that run.
+- **B2 + A DRAFTED & owner-reviewed → `notes/answer_design_b2_a_proposal.md`** (drop-in prompt language, NOT yet
+  wired). Owner-reviewed edits folded: A1 table trigger = *grid-shaped*, not an option count (+ ragged-data "not
+  specified" honesty); A2 = "match the unit the family **experiences** it in" (monthly-paid benefits → monthly;
+  annual allocations + income thresholds → annual) — *not* a blanket "lead monthly"; stop-rule has **no default
+  move** (reason the band from the situation; under uncertainty lean ask/confirm — a fast wrong answer erodes
+  trust, and a question compounds once persistence exists); link last-verified dates skipped; Discovery = its own
+  `##` section. Data-side figure-unit extraction (quote-not-compute) logged under roadmap **F1** (potential).
+- **ANSWER DESIGN IS NOW A VERSIONED DISCIPLINE (decided 2026-06-17).** Canonical timeline = a **Version history**
+  table at the top of `notes/answer_design.md`; convention **AD vMAJOR.MINOR**, status lifecycle DRAFTED → WIRED →
+  VALIDATED, cross-linking the prompt version + golden tests. **This whole cycle = AD v1.0 (FORM+Discovery
+  foundation)**, status DRAFTED+reviewed → becomes VALIDATED after the gated run.
+- **REMAINING: wire the reviewed B2+A language into the prompt → B4 gated Opus run** ([[gated-opus-run-approval]]:
+  owner-approved + spend-estimated; affected-subset first, full 33-scenario suite as the final gate). Tests 33/34
+  authored before a known-good run, so expect calibration. FORM voice pass A7 = broader tone sweep incl. the VC-4
+  "honest"-tic (Tests 10/23). Test-3 CCC reframing confirmed for that run.
 
 **Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —
 Antonio *drafts* the open-ended narrative answers forms demand ("describe how your child struggles")
