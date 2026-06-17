@@ -180,10 +180,22 @@ residual, three-strikes governed; per [[prompt-iteration-ceiling]] more prose ha
   table at the top of `notes/answer_design.md`; convention **AD vMAJOR.MINOR**, status lifecycle DRAFTED → WIRED →
   VALIDATED, cross-linking the prompt version + golden tests. **This whole cycle = AD v1.0 (FORM+Discovery
   foundation)**, status DRAFTED+reviewed → becomes VALIDATED after the gated run.
-- **REMAINING: wire the reviewed B2+A language into the prompt → B4 gated Opus run** ([[gated-opus-run-approval]]:
-  owner-approved + spend-estimated; affected-subset first, full 33-scenario suite as the final gate). Tests 33/34
-  authored before a known-good run, so expect calibration. FORM voice pass A7 = broader tone sweep incl. the VC-4
-  "honest"-tic (Tests 10/23). Test-3 CCC reframing confirmed for that run.
+- **WIRED + VALIDATED 2026-06-17 → prompt v0.8.0 = AD v1.0.** New top-level `## Discovery — ask, answer, or
+  surface` section + FORM rules (grid tables, experienced-unit figures, plain-words-first, form-of-help). An
+  **independent review pass** (agent + data checks) before the run caught 3 real issues, all fixed (DTC/HATC were
+  miscalled "tax refund" — they're non-refundable; "nearly every"→"most"; a unit-rule self-contradiction). **Runner
+  now CACHES** the 245K prefix (94–97% hit). **Gated run (owner-approved, ~$11 total): Scope B 11/12, Scope C full
+  34-scenario gate 32/34.** Discovery + FORM validated positively (ODSP/OW-before-income, doc-surfacing, multi-turn
+  POA, restraint, tables all fired). No v0.8.0 regression in Tests 1–32. Calibrated a handful of before-known-good
+  assertions against real answers. Results: `golden_test_results_v080_full34_2026-06-17.json`.
+- **⚠️ KEY FINDING — the VC-4 "honest"-tic is systematic (~29%, ~10/34) and the v0.7.3 prose ban is NOT holding**
+  (UP from 12% pre-ban). The machine guard under-detects (catches ~2 of ~7 forms). A textbook
+  [[prompt-iteration-ceiling]] case → needs a non-prose lever (fine-tune down-weight / hard self-check / accept till
+  vSLM) + a strengthened guard. Full writeup: `voice_calibration_log.md` VC-4. **Owner decision pending.** This was
+  the deferred A7 voice item; the run shows it's bigger than thought. *(Not a v1.0 behavior issue — separate voice
+  residual.)*
+- **STILL TODO (small):** Test-3 CCC reframing (reword the must-have to reward proactive surfacing) was confirmed
+  for the run but not yet done; the A1 comparison-table scenario shipped as **Test 35**.
 
 **Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —
 Antonio *drafts* the open-ended narrative answers forms demand ("describe how your child struggles")
