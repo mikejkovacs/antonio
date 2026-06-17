@@ -78,7 +78,7 @@ benefits from *this conversation's* situation needs no stored profile.
 
 ---
 
-## Track A — Answer FORM
+## Track A — Answer FORM — 📝 DRAFTED 2026-06-17 → [`answer_design_b2_a_proposal.md`](answer_design_b2_a_proposal.md) (Part A; awaiting owner review before wiring)
 
 **Goal:** productionize answer *shape* per `answer_design.md` "Length, order & structure" + the format-patterns
 catalogue, as prompt guidance the model applies *situationally* (not a rigid template). Each item below = a
@@ -165,7 +165,7 @@ populates / unlocks / confidence / wording`. It has drifted since (new programs 
 **Deliverable:** an annotated pass over `question_map.md` (or a focused companion note) that yields **the
 gate-bearing question set** B2 reasons over — bumped to current Layer 1, with new-program gaps filled.
 
-### B2 · Define the elicitation logic *(the hard part — decisive minimal questioning)*
+### B2 · Define the elicitation logic *(the hard part — decisive minimal questioning)* — 📝 DRAFTED 2026-06-17 → [`answer_design_b2_a_proposal.md`](answer_design_b2_a_proposal.md) (Part B; drop-in prompt language, awaiting owner review before wiring)
 
 Deliverable = a spec the prompt can encode: *which* question to ask, *in what order*, **when to ask vs. just
 answer, and when to STOP.** The target is a **20-year caseworker's restraint** — ask the *one* question that
