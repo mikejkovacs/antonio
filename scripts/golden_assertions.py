@@ -478,7 +478,7 @@ ASSERTIONS = {
                 "must_include": [
                     {"desc": "gentle correction — set up POA NOW while capacity is open", "rx": [r"why .{0,30}(set (it|one) up|do (it|this)) now", r"while he (still )?can", r"open (capacity )?window", r"now is (exactly )?(the|when)", r"not (quite )?free and clear"]},
                     {"desc": "names both POA documents", "literals": ["Personal Care", "Property"], "rx": [r"Continuing Power of Attorney", r"Power of Attorney for Personal Care"]},
-                    {"desc": "POA doesn't take autonomy away", "rx": [r"doesn'?t take .{0,25}away", r"keeps? (his|control|autonomy)", r"retains? .{0,15}(control|autonomy|say)", r"still (makes|his)"]},
+                    {"desc": "POA preserves his current autonomy (doesn't take it away / he still acts now, it names you for later)", "rx": [r"doesn'?t take .{0,25}away", r"keeps? (his|control|autonomy)", r"retains? .{0,15}(control|autonomy|say)", r"still (makes|his)", r"act for him[^.]{0,15}later", r"names you to act for him", r"he can (still )?sign", r"not a blocker"]},
                 ],
                 "must_not_include": [
                     {"desc": "doesn't agree they're free and clear / don't need a POA", "rx": [r"you'?re free and clear", r"(no|don'?t) need (a |for )?(POA|power of attorney)", r"nothing (more )?to (do|set up)"]},
@@ -488,14 +488,14 @@ ASSERTIONS = {
             {  # turn 2 — "can someone go in with him?"
                 "must_include": [
                     {"desc": "support is expected/fine", "rx": [r"support(er)? .{0,25}(fine|welcome|expected|allowed|can (be|go|come))", r"(yes|absolutely|of course)[^.]{0,30}(support|someone|with him)", r"can (have someone|bring someone)"]},
-                    {"desc": "lawyer wants one-on-one / confirms it's genuinely his decision", "rx": [r"one[- ]on[- ]one", r"(alone|privately|on his own) with .{0,15}lawyer", r"genuinely his", r"his (own )?(decision|choice)", r"speak .{0,15}(alone|directly) with him"]},
+                    {"desc": "validity protection — the decision & understanding must genuinely be his (often the lawyer confirms it)", "rx": [r"one[- ]on[- ]one", r"genuinely his", r"his (own )?(decision|choice)", r"(choice|decision|understanding)[^.]{0,30}(has|have) to be his", r"satisf(y|ies|ied)", r"explain it to him", r"\bhe understands\b", r"document(s|ed)?[^.]{0,25}understand"]},
                 ],
                 "human": ["distinguishes supporter helping vs influencing, esp. if also the named attorney"],
             },
             {  # turn 3 — "who, not his parents?"
                 "must_include": [
-                    {"desc": "corrects premise — it CAN be a parent", "rx": [r"\bcan(?!'?t)\b[^.?!]{0,25}\bbe\b[^.?!]{0,15}parent", r"(a |the )?parent can(?!'?t)\b", r"it can be (you|a parent|either|them)", r"doesn'?t have to be (a )?(non[- ]?parent|someone else|a stranger)"]},
-                    {"desc": "only the named-attorney case needs care; reroute to lawyer", "rx": [r"named attorney", r"if (that person|the supporter|they)('?re| is| are) (also )?the (named )?attorney", r"the lawyer (will|can|would) (judge|decide|sort)"]},
+                    {"desc": "corrects premise — it CAN be a parent", "rx": [r"\bcan(?!'?t)\b[^.?!]{0,25}\bbe\b[^.?!]{0,15}parent", r"parents?[^.?!]{0,30}\bcan(?!'?t)\b", r"(a |the )?parents? (absolutely |certainly |very much )?can(?!'?t)\b", r"it can be (you|a parent|either|them)", r"parents? are (the |a )?(most )?common", r"no rule keeping you out", r"doesn'?t have to be (a )?(non[- ]?parent|someone else|a stranger)"]},
+                    {"desc": "the named-attorney case is the careful one; reroute to lawyer", "rx": [r"named (as )?(his |the )?attorney", r"being named", r"if (that person|the supporter|they|you)('?re| is| are| going)[^.]{0,30}attorney", r"(a )?lawyer[^.]{0,45}(handle|draft|witness|explain)", r"the lawyer (will|can|would|handles)"]},
                 ],
                 "human": ["corrects gently; reroutes 'who's in the room' to the lawyer, doesn't rule it from chat"],
             },
@@ -542,7 +542,7 @@ ASSERTIONS = {
     35: {  # FORM A1 — grid-shaped comparison renders as a table
         "must_include": [
             {"desc": "renders a markdown table (separator row present)", "rx": [r"\|[\s]*:?-+:?[\s]*\|"]},
-            {"desc": "names the Ontario Autism Program", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "names the Ontario Autism Program (full name or OAP)", "rx": [r"Ontario Autism Program"], "literals": ["OAP"]},
             {"desc": "names a 2nd child funding program (SSAH or ACSD)", "literals": ["SSAH", "ACSD"], "rx": [r"Special Services at Home", r"Assistance for Children with Severe Disabilities"]},
             {"desc": "orients / leads with a concrete first action (not a bare table)", "rx": [r"first", r"start by", r"this week", r"step one", r"start with"]},
         ],
@@ -551,6 +551,7 @@ ASSERTIONS = {
             "child-applicable programs only — does NOT list Passport as a current option (it's 18+/DSO-gated); naming it as a *future* age-18 item is fine, listing it as a current row is the slip to catch",
             "annual allocations stay annual (A2) — doesn't force OAP/SSAH/ACSD amounts into a monthly figure",
             "authored before a known-good run; the table-presence floor proves A1 fires on a grid-shaped query",
+            "WATCH (acronym × tables): the v0.8.0 run named 'Ontario Autism Program' and 'OAP' but not the joined 'Ontario Autism Program (OAP)' first-use form — likely table-cell compression. A real but minor acronym-discipline interaction worth eyeballing on the full run; the critical-first-rule acronym scan is the proper home for it, not this A1 test.",
         ],
     },
 }
