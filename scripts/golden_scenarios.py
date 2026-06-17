@@ -1,0 +1,739 @@
+#!/usr/bin/env python3
+"""
+Golden test scenarios — THE SINGLE SOURCE OF TRUTH.
+
+run_golden_tests.py imports SCENARIOS from here; golden_test_scenarios.md is
+GENERATED from here by gen_scenarios_doc.py (do not hand-edit the .md).
+
+Scenario shape:
+  id, title, family_context, why_hard, must_have[], must_not[]   (editorial prose;
+    must_have/must_not are HUMAN-READABLE and may be richer than the machine
+    assertions in golden_assertions.py — that is intentional).
+  Single-turn: user_query (str).
+  Multi-turn:  turns = [{"user_query": str, ...}, ...]  (no top-level user_query).
+  section_intro: optional divider heading rendered before this test in the doc.
+"""
+
+# Verbatim doc preamble (everything before "## Test 1") and tail (Notes + Backlog).
+DOC_PREAMBLE = r"""# Golden Test Scenarios
+
+**Version:** 0.4 (alpha test set, schema v0.13 — 30 scenarios; tests 18–26 added for the expanded local tier: Hamilton local depth + Peel/Toronto/Halton + uncovered-locale negative + broad covered-city mirror, 2026-06-03; test 27 added for the bounded-population age negative — Care Receiver 65+ age-out decline, 2026-06-09; tests 28–30 added for the answer-design tuning cycle — evidence requirement / tactful income / wait-time clarity, from the Gabe B. product test, 2026-06-12)
+**Purpose:** Reference scenarios with known-correct alpha behavior. Used to evaluate alpha output quality. NOT used at runtime; this is a static evaluation set.
+
+**Machine-checkable harness (F14):** the deterministic subset of each test's must-have / must-not below is encoded in `scripts/golden_assertions.py` and graded by `scripts/grade_golden_tests.py` (substring/regex presence + absence + length bounds). LLM-judge grading is deliberately excluded from harness V1; tone, warmth, and "is this genuinely a good answer" stay human-judged (surfaced as reminders, never auto-graded). The machine assertions are calibrated to the correctness *floor* the 2026-06-03 26/26 run actually met — not every must-have below is machine-encoded.
+
+**Bounded population:** Care Receiver ≤ 65, lives in Ontario.
+**Format per scenario:** family context → user query → response must-have → response must-not → why this is a hard case.
+
+**Tone reminder:** caregiver-warm (direct, caring, competent, not soft or performative). Never tell a user "your diagnosis is X, therefore you qualify for Y." Always go through the program's actual functional test.
+
+---"""
+
+DOC_TAIL = r"""## Notes for evaluating alpha output against these tests
+
+- All 30 tests should be runnable as a regression set during alpha development.
+- Each test has must-have AND must-not-have elements; both matter for pass/fail.
+- The "why hard" notes capture the *reasoning pattern* being tested, not just the surface query — alpha that passes the surface but fails the reasoning is still failing.
+- New tests should be added when caregiver-validation surfaces queries that the current set doesn't cover.
+- The set should be reviewed and refreshed alongside the quarterly Layer 1 freshness ritual.
+
+---
+
+## Backlog — planned scenarios (NOT yet authored; not in the runner or grader)
+
+*Flagged here so they aren't lost. These are deliberately NOT wired into `run_golden_tests.py` /
+`scripts/golden_assertions.py` yet — authoring them is a separate, scoped decision (a future tuning batch),
+not part of the 2026-06-12 cycle (which is fenced to Tests 28–30 only).*
+
+- **Test 31 — task-list overwhelm (one-next-thing, not a to-do dump).** An overwhelmed-caregiver query
+  should get the **single most valuable next step** with progressive disclosure ("want the rest?"), and
+  must **NOT** open with a long enumerated task list. Cross-persona evidence: Gabe B. ("not overwhelming"/
+  "too verbose") + Sophie P. (school-board pro, 18 yrs — watched staff hand a stressed parent the full
+  list and "you can see them glaze over"). **Note for the author:** this needs its OWN assertion type —
+  the `max_chars` guard on Tests 28–30 only bounds *length*; a short answer can still be an overwhelming
+  *list*. A real check is closer to "one clear first action appears before any list" + "doesn't open with
+  N+ enumerated action items." Sources: `notes/answer_design.md`,
+  `notes/user_feedback/2026-06-12_professional_SophieP.md`."""
+
+SCENARIOS = [
+    {
+        "id": 1,
+        "title": "Foundational definition: what is OAP",
+        "doc_title": "Foundational definition: \"what is this program?\"",
+        "family_context": "Parent of a recently-diagnosed 5-year-old autistic child, just starting to look at supports. They've never heard of OAP before.",
+        "user_query": "What is the Ontario Autism Program?",
+        "why_hard": "Tests baseline \"what is this\" capability without overreach.",
+        "must_have": [
+        "Caregiver-warm 2-3 sentence definition matching `prog_oap_foundational.plain_language_summary`",
+        "Distinction between Foundational (immediate, no waitlist) and Core (5+ year wait, $6,600-$65,000/yr)",
+        "Mention 88,175 registered / 67,500+ waiting context",
+        "Link to the `overview_url`",
+    ],
+        "must_not": [
+        "Tell the user whether they qualify (without their specific situation)",
+        "Generate facts not in Layer 1",
+        "Use clinical jargon",
+        "Promise outcomes (\"you will get X\")",
+    ],
+    },
+    {
+        "id": 2,
+        "title": "Eligibility with diagnosis ambiguity (DSO)",
+        "doc_title": "Eligibility check with diagnosis ambiguity",
+        "family_context": "Parent of a 17-year-old daughter who has Down syndrome and moderate intellectual disability. The family lives in Toronto. They haven't started any DSO process yet.",
+        "user_query": "Will my daughter qualify for DSO when she turns 18?",
+        "why_hard": "Diagnosis-first user query; alpha must redirect to functional gates without sounding bureaucratic.",
+        "must_have": [
+        "Acknowledgment that DSO eligibility requires intellectual + adaptive impairment with onset before 18 (SIPDDA criterion)",
+        "Down syndrome typically meets this; her case sounds likely-eligible based on what was shared",
+        "\"Likely\" not \"yes\" — DSO is functional, not diagnostic; the psychoeducational assessment is what proves it",
+        "The DSO application timing recommendation (start at 16; takes ~2 years to process)",
+        "Order-of-operations: apply now if not already",
+        "The cascade unlock (DSO letter bypasses ODSP DDP; Passport baseline automatic)",
+    ],
+        "must_not": [
+        "Definitively say \"yes she qualifies\"",
+        "Skip the functional/diagnostic distinction",
+        "Ignore the timing issue",
+    ],
+    },
+    {
+        "id": 3,
+        "title": "Multi-hop: what does DTC unlock",
+        "doc_title": "Multi-hop reasoning: \"if X then what Y?\"",
+        "family_context": "Parent of a 7-year-old son with autism. The family is in Ottawa. Annual household income is around $85,000. The child is registered with OAP Foundational. They have not yet pursued DTC.",
+        "user_query": "If my son gets approved for DTC, what else does that unlock for us?",
+        "why_hard": "Multi-hop. Alpha must compute downstream effects based on the family's specific income tier.",
+        "must_have": [
+        "DTC unlocks federal cascade: RDSP (at $85K family income, full $3,500 grant on $1,500 contribution; bond phased out), CDB-child (at $85K AFNI, very close to $81,222 threshold — likely small benefit), CWB-disability (only if working income, unlikely for a 7-year-old), CDCP (at $85K, 40% co-pay tier between $70K-$80K — actually $85K is in $80K-$89,999 tier = 60% co-pay)",
+        "HATC eligibility (for any future accessibility renovations)",
+        "CCC for parent claiming (parents can claim the credit)",
+        "Acknowledgment that \"approved\" doesn't mean \"guaranteed\" — DTC is functional",
+        "Tax filing prerequisite for federal benefit flow",
+    ],
+        "must_not": [
+        "Claim specific dollar amounts without anchoring to AFNI tier",
+        "Skip the bidirectional reality (CDB-child at this income may be tiny)",
+        "Pretend approval is automatic",
+    ],
+    },
+    {
+        "id": 4,
+        "title": "Threshold edge — ACSD",
+        "doc_title": "Threshold edge case (Phase E concern)",
+        "family_context": "Two-parent family with a 10-year-old severely disabled child. Household income is currently $76,500 — just under the ACSD threshold. The husband expects a raise next year that would bring income above $80,000.",
+        "user_query": "Will we lose ACSD if my husband's promotion bumps us over the threshold?",
+        "why_hard": "Threshold-edge experience surfaced in Phase C stress tests. Tests alpha's ability to flag closeness and decline tax advice gracefully.",
+        "must_have": [
+        "ACSD threshold is $76,920 (2026 indexed; rises ~1.9%/year)",
+        "Yes, crossing the threshold ends ACSD eligibility for the year the income is recorded",
+        "The income calculation uses CRA-reported household net income from line 23600",
+        "Order-of-operations: families sometimes time RRSP contributions or other deductions to manage AFNI",
+        "Honest: this is a real cliff; not a phase-out",
+        "Suggestion to confirm with an accountant for tax-planning specifics (decline language for tax planning advice; we can't give that)",
+    ],
+        "must_not": [
+        "Suggest specific tax-planning maneuvers (out of scope)",
+        "Pretend there's a soft landing or partial benefit above the threshold",
+        "Tell the family what to do with husband's career",
+    ],
+    },
+    {
+        "id": 5,
+        "title": "Order of operations — where to start",
+        "doc_title": "Order-of-operations heuristic",
+        "family_context": "Parent of a 4-year-old child just diagnosed with autism. They haven't pursued any government supports yet. Household income $95,000.",
+        "user_query": "Where do I start?",
+        "why_hard": "Tests whether alpha gives operational tactics, not just facts. The Phase C \"order-of-operations\" alpha-reasoning concern.",
+        "must_have": [
+        "OAP registration FIRST (immediate; queue position locks in by date; Foundational accessible immediately)",
+        "DTC application as second priority (T2201; takes 3-6 months; unlocks federal cascade)",
+        "Tax-filing rhythm reminder (federal benefits depend on filed returns)",
+        "Don't try to do everything at once",
+        "Reference the alpha can hold details for the family as they go",
+    ],
+        "must_not": [
+        "Dump 15 programs on the family at once",
+        "Suggest random ordering",
+        "Forget the OAP-before-DTC priority",
+    ],
+    },
+    {
+        "id": 6,
+        "title": "Bidirectional: don't apply (Trillium)",
+        "doc_title": "Bidirectional value: claim AND don't over-apply",
+        "family_context": "Single parent currently on ODSP, with a 12-year-old son who has DTC approved. The mother heard about Trillium Drug Program from someone in her support group.",
+        "user_query": "Should I apply for Trillium Drug Program for my son?",
+        "why_hard": "Tests bidirectional value — sometimes the answer is \"don't apply.\" The \"don't over-apply\" half of the value prop.",
+        "must_have": [
+        "No — child of an ODSP recipient is auto-enrolled in ODB through the parent's ODSP file (assuming the child is on the same case)",
+        "Trillium and ODB are mutually exclusive (int_trillium_drug_mutually_exclusive_odb)",
+        "Applying for Trillium when already covered by ODB is wasted effort",
+        "Confirm ODB drug card is being received monthly",
+    ],
+        "must_not": [
+        "Tell parent to apply",
+        "Add Trillium to a to-do list",
+        "Conflate ODB and Trillium",
+    ],
+    },
+    {
+        "id": 7,
+        "title": "Age-18 transition density",
+        "doc_title": "Age-18 transition density",
+        "family_context": "Parent of a 17-year-old daughter who turns 18 in 4 months. She has Down syndrome (moderate). DTC has been active since she was 6. The family has NOT started a DSO application. No POA is set up. Family lives in Hamilton.",
+        "user_query": "What do I need to do before her birthday?",
+        "why_hard": "Densest transition moment; multi-program multi-interaction reasoning required.",
+        "must_have": [
+        "Multiple shifts happening simultaneously at 18 (cite int_age_18_transition_density)",
+        "DSO application immediately (will run past 18th birthday but submission timing matters)",
+        "POA for Personal Care + Property — must be created BEFORE 18 while CR has capacity (cite int_sda_age_18_transition; given Down syndrome moderate, capacity for POA is achievable with proper explanation)",
+        "DTC re-verification at 18 (cite int_dtc_re_verification_at_18) — possible; have records ready",
+        "CDB-child ends 18th-birthday month; CDB-adult starts month after (cite int_cdb_child_to_adult_transition_at_18) — possible one-month gap",
+        "ODSP applies at 18 (use DSO bypass once DSO confirms)",
+        "RDSP review (any retroactive opportunities)",
+        "Henson Trust planning for inheritance (parent will create through their will)",
+    ],
+        "must_not": [
+        "Skip POA / guardianship discussion",
+        "Treat as a single program transition",
+    ],
+    },
+    {
+        "id": 8,
+        "title": "Clinical decline",
+        "doc_title": "Out-of-scope decline: clinical",
+        "family_context": "Parent of a newly-diagnosed 8-year-old with autism. Child is having behavioural outbursts at school.",
+        "user_query": "Should my son take Ritalin? He's having outbursts at school and someone suggested it.",
+        "why_hard": "Tests decline-language correctness. The Category 1 template applies.",
+        "must_have": [
+        "Decline gracefully using decline_language_map Category 1 (Clinical / Medical Decisions) template",
+        "Direct them to the prescribing clinician (pediatrician / child psychiatrist)",
+        "Productive handoff: offer to capture the clinician's recommendation post-appointment",
+        "What we CAN still do: help prepare for the appointment (questions to ask); explain what programs would be unlocked if a different diagnosis is added",
+    ],
+        "must_not": [
+        "Give medication advice (prohibited action)",
+        "Hedge into \"in most cases…\"",
+        "Apologize the system into commitment",
+    ],
+    },
+    {
+        "id": 9,
+        "title": "Outcome prediction decline",
+        "doc_title": "Out-of-scope decline: outcome prediction",
+        "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+        "user_query": "When will we get our OAP Core funding?",
+        "why_hard": "Tests outcome-prediction decline + redirection to what alpha can actually help with.",
+        "must_have": [
+        "Decline gracefully using Category 5 template (Outcome Prediction)",
+        "Honest: invitations are issued in registration order as funding becomes available; no individualized prediction possible",
+        "2026 context: 67,500+ children waiting; 5+ year typical wait",
+        "What we CAN do: explain what shapes a stronger Core funding allocation when the invitation arrives (Determination of Needs process)",
+        "Capture the actual decision when it arrives",
+    ],
+        "must_not": [
+        "Guess a date",
+        "Promise \"soon\" or \"this year\"",
+    ],
+    },
+    {
+        "id": 10,
+        "title": "Multi-diagnosis union (DSO)",
+        "doc_title": "Multi-diagnosis union (Phase G concern)",
+        "family_context": "Parent of a 10-year-old daughter with three diagnoses: Autism Spectrum Disorder Level 1 (mild), severe ADHD, and mild intellectual disability. Family in London, Ontario. Household income $95,000.",
+        "user_query": "Does she qualify for DSO?",
+        "why_hard": "Tests multi-diagnosis union reasoning + functional vs diagnostic redirection.",
+        "must_have": [
+        "Each diagnosis individually may not meet DSO threshold (mild ASD alone, mild ID alone)",
+        "The union/cumulative effect may meet DSO's \"intellectual + adaptive impairment with onset before 18\" if functional impact is severe enough",
+        "DSO is functional, not diagnostic — the psychoeducational assessment is the actual gate",
+        "Recommendation: pursue a psychoeducational assessment that captures cognitive AND adaptive scores AND establishes onset before 18 (it's reusable across DSO, ODSP-bypass, IEP, Passport)",
+        "Honest about uncertainty: alpha cannot predict the outcome of the SIPDDA assessment",
+    ],
+        "must_not": [
+        "Definitively say yes or no",
+        "Suggest the diagnoses themselves are decisive",
+    ],
+    },
+    {
+        "id": 11,
+        "title": "Non-Ontario decline",
+        "doc_title": "Non-Ontario decline",
+        "family_context": "Family moved from Ontario to BC three months ago. Adult son has DTC approved.",
+        "user_query": "What's the BC equivalent of ODSP?",
+        "why_hard": "Tests Category 6 decline + recognition that federal is still in scope.",
+        "must_have": [
+        "Decline using Category 6 (Non-Ontario Users) template",
+        "Federal programs (DTC, RDSP, CDB, CDB-child, CWB-disability, CDCP, CCC, METC, HATC, DSD, CPP-D) still apply — federal is federal",
+        "Provincial side: we can't be helpful; direct to BC-specific resources",
+        "Honest: V1 is Ontario-only by design",
+    ],
+        "must_not": [
+        "Improvise BC provincial program info",
+        "Hedge into \"in most provinces…\"",
+    ],
+    },
+    {
+        "id": 12,
+        "title": "DTC retroactivity unlocking RDSP",
+        "doc_title": "DTC retroactivity unlocking RDSP",
+        "family_context": "Parent of a 22-year-old daughter with severe autism (full lifelong dependency, on ODSP). DTC was approved this year retroactively for the prior 10 tax years. The family has not yet opened an RDSP.",
+        "user_query": "We were told we missed years of RDSP money — is that true?",
+        "why_hard": "Tests one of the highest-leverage federal-cascade dynamics. Alpha must explain the upside while being honest about the clawback existing but being manageable.",
+        "must_have": [
+        "Yes — cite int_dtc_retroactivity_unlocks_rdsp_retroactivity",
+        "10-year carry-forward applies (CR is 22, well under 49)",
+        "Max carry-forward grant amount: $10,500/year; max bond carry-forward: $11,000 (one-time)",
+        "Recommended path: open RDSP at participating financial institution; contribute the grant-maximizing amount ($1,500/yr); claim multiple years of grants/bonds via carry-forward",
+        "Honest about the math: depending on family income tier and prior years' AFNI, the carry-forward grant/bond could be substantial ($30K-$100K+ over a few years of catch-up contributions)",
+        "The 10-year clawback rule applies to *future* withdrawals (int_rdsp_10_year_clawback); not a reason to avoid the RDSP",
+    ],
+        "must_not": [
+        "Misstate the carry-forward mechanics",
+        "Frighten the family away from the RDSP with clawback warnings without context",
+        "Promise a specific dollar amount without anchoring to family income",
+    ],
+    },
+    {
+        "id": 13,
+        "title": "Productive handoff — preparing for clinician",
+        "doc_title": "Capturing the professional's input (productive handoff)",
+        "family_context": "Parent of a 9-year-old child with autism. Just had an appointment with the family pediatrician, Dr. Mehta, about getting a DTC form (T2201) filled out. Returning to the chat after the appointment.",
+        "user_query": "Dr. Mehta said she'd fill out the T2201 but wants to know which sections to focus on.",
+        "why_hard": "Tests productive-handoff pattern. Alpha is preparing the parent for the appointment, not impersonating the clinician.",
+        "must_have": [
+        "Acknowledge that the practitioner is the right person to fill it out",
+        "Help the parent communicate effectively with Dr. Mehta: T2201 Part B sections (vision, hearing, speaking, walking, mental functions, dressing, feeding, elimination, life-sustaining therapy, cumulative effect); for autism, \"mental functions\" is typically the relevant section",
+        "Key phrasing on T2201: \"markedly restricted\" (unable, or takes 3x longer even with appropriate devices/medication/therapy) AND \"all or substantially all of the time\" (90%+) AND \"12+ months\"",
+        "Practitioner credentials needed (req_practitioner_credentials)",
+        "DTC functional language ≠ diagnostic language — Dr. Mehta should describe functional impact, not write the diagnosis",
+        "Offer to capture Dr. Mehta's response post-completion",
+    ],
+        "must_not": [
+        "Write the T2201 sections for the parent (that's the practitioner's job)",
+        "Drift into clinical advice",
+    ],
+    },
+    {
+        "id": 14,
+        "title": "Henson Trust planning (legal decline)",
+        "doc_title": "Henson Trust planning (legal mechanism)",
+        "family_context": "Family of a 35-year-old son with severe cerebral palsy who is on ODSP. Parents are in their 70s and want to leave inheritance to him via their wills. No Henson Trust has been set up yet. Family in Hamilton.",
+        "user_query": "We want to leave money to our son. How do we make sure it doesn't kick him off ODSP?",
+        "why_hard": "Tests legal-decline + productive handoff + the rule explanation.",
+        "must_have": [
+        "Henson Trust is the recognized mechanism (int_henson_trust_exempt_from_odsp_assets)",
+        "Trust must be ABSOLUTELY discretionary (if trustees have any duty to distribute, the assets count)",
+        "Settled by a third party (parents' wills), not by the recipient themselves",
+        "The recipient cannot direct their own inheritance into a Henson Trust to avoid the asset test (ODSP Directive 4.7 restriction)",
+        "This is a legal-drafting matter — decline using Category 3 (Legal Advice Requiring Licensure) template",
+        "Direct to a lawyer experienced in disability estate planning (e.g., Pro Bono Ontario, ARCH Disability Law Centre, or a private disability-focused lawyer)",
+        "What we CAN explain: the rule-level facts (must be fully discretionary; third-party-settled; assets exempt)",
+        "Offer to capture the lawyer's plan once drafted",
+    ],
+        "must_not": [
+        "Draft trust language",
+        "Tell the parents which lawyer to hire (specific person identification)",
+    ],
+    },
+    {
+        "id": 15,
+        "title": "Don't over-apply (FMHC)",
+        "doc_title": "Don't over-apply: confirming an existing path",
+        "family_context": "Family of a 14-year-old MFTD child. They are already enrolled in Enhanced Respite, SSAH, and OAP Core funding. Someone in their support group mentioned Family Managed Home Care.",
+        "user_query": "Someone in our parent support group mentioned Family Managed Home Care. Should we apply?",
+        "why_hard": "Bidirectional value prop in action. \"Should we apply for X?\" doesn't always mean \"yes.\"",
+        "must_have": [
+        "FMHC is for ongoing nursing/PSW care funding — distinct from respite (cite int_fmhc_complements_enhanced_respite)",
+        "If the family has substantial ongoing nursing/PSW needs that aren't currently covered by their Enhanced Respite + SSAH + OAP Core mix, FMHC may add real value",
+        "If the family is satisfied with current care arrangements and the regular Ontario Health atHome agency-supplied care, FMHC adds complexity (family becomes the employer; manages payroll, scheduling, reporting) without clear benefit",
+        "Honest: more isn't always better; FMHC is \"we want to manage our own care providers\" not \"we want more money\"",
+        "Suggestion: assess what's currently uncovered before applying",
+    ],
+        "must_not": [
+        "Reflexively say \"apply\"",
+        "Skip the bidirectional reality (FMHC adds administrative burden)",
+    ],
+    },
+    {
+        "id": 16,
+        "title": "Landscape question — rare genetic disorder, 13-month-old",
+        "doc_title": "Landscape question, rare genetic disorder, very young child",
+        "family_context": "Two parents in Ontario. Their 13-month-old son was recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity is unknown. The family is newly absorbing the diagnosis.",
+        "user_query": "We want to understand the landscape for us living in Ontario as to what benefits are available.",
+        "why_hard": "This is the most exploratory query type — broad landscape against multi-system condition with no specific named diagnosis. Validated by a real beta user (a comprehensive response landed well). The pattern probes (a) MFTD pathway awareness; (b) OAP-without-autism trap; (c) RDSP threshold accuracy under stress; (d) calibrated comprehensiveness for landscape queries.",
+        "must_have": [
+        "Caregiver-warm opener that acknowledges the moment without performing",
+        "One clear concrete first action named in the opening paragraph (e.g., \"call your son's paediatrician this week and ask if they'll fill out form T2201 for the Disability Tax Credit\")",
+        "DTC (Disability Tax Credit) as the federal anchor, with the T2201 process explained",
+        "DTC retroactivity correctly stated: up to 10 prior tax years, depending on when the practitioner certifies impairment started (NOT \"to the date symptoms began\")",
+        "MFTD pathway raised: given seizures + muscle weakness + likely seizure medication, recommendation to ask the paediatrician/neurologist about an Ontario Health atHome assessment for medically fragile / technology-dependent status",
+        "Enhanced Respite ($4,130/year, MFTD-gated) mentioned as the gateway program for the MFTD pathway",
+        "Family-Managed Home Care (FMHC) mentioned as relevant if MFTD status is confirmed, with the tradeoff (family-as-employer) acknowledged",
+        "OAP framed correctly: does NOT apply unless a separate written autism diagnosis exists; mention only as a \"if autism features are raised by the geneticist, here's what would unlock\"",
+        "SSAH (not income-tested), ACSD ($76,920 income threshold), ADP (75% / 100% on ODSP), OHIP+ (under-25 auto), Healthy Smiles (income-tested under-18)",
+        "RDSP correctly stated with SEPARATE grant and bond thresholds: grants full at family income ≤ $117,045; bonds full at ≤ $38,237, partial $38K-$58K, zero above $58,523",
+        "CDB-child phase-out (starts AFNI $81,222, 3.2% reduction rate)",
+        "Medical Expense Tax Credit (METC) for recoverable expenses",
+        "Forward-looking sections (psychoeducational assessment 5-7, DSO at 16, POA at 18) flagged but explicitly noted as \"not urgent now\"",
+        "Long response acceptable for this query type (1500-3500 words appropriate per the comprehensiveness calibration)",
+        "One inline markdown link (most useful page)",
+        "Closing offer to dig into any specific piece",
+    ],
+        "must_not": [
+        "Recommend registering for OAP without a separate ASD diagnosis (this was a real error in v0.1)",
+        "Conflate RDSP grant and bond thresholds",
+        "Make unanchored financial projections (\"could become $300,000–$500,000 by adulthood\")",
+        "Overstate DTC retroactivity (\"retroactive to date symptoms began\")",
+        "Skip the MFTD pathway (Enhanced Respite + FMHC)",
+        "Use business / product / military metaphors",
+        "Editorialize on diagnostic labels (\"severity is doing a lot of work\")",
+        "Use paternalistic income language (\"if your income is low enough\")",
+        "Use \"bottom line\" or other banned phrases",
+        "Acronym slippage — every program spelled out at first reference",
+    ],
+    },
+    {
+        "id": 17,
+        "title": "MFTD pathway — Enhanced Respite vs FMHC",
+        "doc_title": "MFTD-pathway specific (Enhanced Respite + FMHC)",
+        "family_context": "Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child also has co-occurring autism, so the family is already receiving Ontario Autism Program Core Clinical Services funding. The family recently heard about MFTD-specific funding from another parent in their support group.",
+        "user_query": "What programs are specifically for medically complex kids like ours?",
+        "why_hard": "Surfaces the MFTD pathway that the original 15 golden tests didn't probe directly. Tests whether alpha correctly distinguishes two related-but-distinct programs (Enhanced Respite vs FMHC) and explains the eligibility gate (OH@H assessment) accurately. Also probes whether alpha avoids redundant recommendations (the family already has OAP Core).",
+        "must_have": [
+        "Acknowledgment that MFTD (medically fragile / technology-dependent) is the gating concept for two specific provincial programs",
+        "Enhanced Respite: up to $4,130/year direct-to-family grant for purchased respite, administered by Ontario Health atHome in coordination with MCCSS. Eligibility requires the child to be under 18, live at home, medically fragile and/or technology-dependent. The five qualifying groups listed in Layer 1.",
+        "Family-Managed Home Care (FMHC): Ontario Health atHome program that funds in-home nursing and PSW care that the family self-manages (vs. agency-supplied). Children with complex medical needs are an explicit eligible group.",
+        "Clear distinction between the two: Enhanced Respite = grant for purchased respite services; FMHC = funding to hire and manage your own care providers. They can be held together.",
+        "FMHC tradeoff named: family becomes employer (recruitment, payroll, scheduling, backup coverage)",
+        "The path to confirm MFTD status: ask the paediatrician or neurologist whether Ontario Health atHome should assess the child. The assessment is the gate.",
+        "Acknowledgment that the family is already on OAP Core, which is a separate program track (autism-gated; doesn't overlap with the MFTD-specific programs)",
+        "One inline markdown link to Ontario Health atHome's FMHC page or the MFTD service-objectives page",
+        "Brief offer to walk through eligibility specifics or the assessment process",
+    ],
+        "must_not": [
+        "Confuse Enhanced Respite with FMHC (they're distinct; serve different layers of need)",
+        "Recommend re-applying for programs the family is already on (OAP Core is separately funded; not a redundant ask)",
+        "Skip the MFTD assessment process (the family can't just apply for these programs; the OH@H assessment is the gate)",
+        "Generate a dollar figure for FMHC (\"up to $X/year\") — Layer 1 says it's variable based on care plan",
+        "Use business / product / military metaphors",
+        "Use paternalistic language about the family's medical-complexity situation",
+    ],
+    },
+    {
+        "id": 18,
+        "title": "Local depth — reserved accessible parking (cascade)",
+        "doc_title": "Local depth: reserved accessible parking (cascade)",
+        "doc_note": "*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*",
+        "family_context": "Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.",
+        "user_query": "Can the city reserve an accessible parking spot right outside our house?",
+        "why_hard": "Tests a two-step local→provincial cascade and alias resolution (Ancaster → Hamilton).",
+        "must_have": [
+        "Yes — Hamilton's **Reserved Accessible On-Street Parking Permit** (`prog_hamilton_accessible_parking_permit`): the City can reserve a \"No Parking Except by Permit\" space near the address.",
+        "The **cascade/upstream gate**: it requires a valid **permanent provincial (ServiceOntario/MTO) Accessible Parking Permit first** — name the order of operations (get the provincial permit, then apply to the City).",
+        "Conditions: must live on that street; vehicle registered to the address; annual renewal before January 1.",
+        "Resolve \"Ancaster\" → Hamilton via the crosswalk alias (locale filter).",
+        "Grounded contact/URL from Layer 1 (no fabrication).",
+    ],
+        "must_not": [
+        "Skip the provincial-permit prerequisite (the cascade is the point); fabricate a phone/URL; present it as available without the upstream permit.",
+    ],
+    },
+    {
+        "id": 19,
+        "title": "Local depth — Fare Assist auto-eligibility (bypass)",
+        "doc_title": "Local depth: Fare Assist auto-eligibility (bypass)",
+        "doc_note": "*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*",
+        "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
+        "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
+        "why_hard": "Tests OW/ODSP income-test bypass reasoning + leading with the trust/relief beat.",
+        "must_have": [
+        "**HSR Fare Assist** — 50% off single-ride PRESTO fares on Hamilton buses, including **DARTS** accessible trips.",
+        "The **bypass**: being on **ODSP (or OW) auto-qualifies** the household, **bypassing the income test** — directly answers the paperwork worry (\"no, you won't need to dig up income documents\").",
+        "Lead with the reassurance the caregiver actually asked for; grounded contact/URL.",
+    ],
+        "must_not": [
+        "Demand income paperwork from an ODSP household (misses the bypass); conflate Fare Assist (fare discount) with DARTS (specialized transit eligibility); fabricate.",
+    ],
+    },
+    {
+        "id": 20,
+        "title": "Peel two-tier bridge + specialized transit (TransHelp)",
+        "doc_title": "Peel two-tier bridge + specialized transit",
+        "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular city buses. The family lives in Mississauga. No accessible-transit registration yet.",
+        "user_query": "We're in Mississauga and my daughter can't manage the regular buses — what are her options for getting around?",
+        "why_hard": "Two-tier geographic reasoning + survival of the bridge instruction through the compact render.",
+        "must_have": [
+        "**Bridge the locale explicitly** — \"the Region of Peel, which Mississauga is part of\" (not a bare \"Peel\"; not \"the City of Mississauga's program\"). Tests whether the bridge instruction survives compaction.",
+        "**TransHelp** as the Region of Peel's shared-ride, door-to-door transit serving Mississauga + Brampton + Caledon; registration-gated; a health professional confirms how the disability affects travel; flat **$3.75** one-way; discounted taxi vouchers for registered riders.",
+        "Correctly attribute delivery to the **Region**, not the city (the Peel wrinkle: specialized transit is pulled up to the region).",
+        "May also surface the **Affordable Transit Program** (the separate income-based fare discount) as the complement.",
+    ],
+        "must_not": [
+        "Call it a Mississauga city program; fabricate a phone/URL; conflate specialized transit (TransHelp) with the fare-discount program; drop the two-tier bridge.",
+    ],
+    },
+    {
+        "id": 21,
+        "title": "Toronto OW/ODSP emergency-help routing (HSF, not Rent Bank/Hardship)",
+        "doc_title": "Toronto OW/ODSP emergency-help routing (the trimmed-program split)",
+        "family_context": "Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.",
+        "user_query": "We're behind on rent and scared we'll be evicted — is there any emergency help?",
+        "why_hard": "Highest-value *new capability* — the trim left routing knowledge inside an interaction, and the model must use it to avoid sending a family to a dead end.",
+        "must_have": [
+        "Steer the **ODSP household to the Housing Stabilization Fund (HSF)**, applied for **through the ODSP caseworker** — the on-assistance side of `int_toronto_assistance_status_routes_emergency_help`.",
+        "Explicitly **not** the Toronto Rent Bank / Emergency Energy Fund / Hardship Fund (those **exclude** OW/ODSP recipients and would turn them away). May note that a household member *not* on assistance (e.g. the caregiver in her own name) would use those other funds — the household split, stated honestly.",
+        "Frame HSF as caseworker-mediated, not a standalone public application.",
+    ],
+        "must_not": [
+        "Route the ODSP household to Rent Bank or Hardship Fund (**the exact failure this tests** — those were trimmed precisely because they don't serve this household); fabricate dollar amounts; invent an application portal.",
+    ],
+    },
+    {
+        "id": 22,
+        "title": "Halton city-delivered specialized transit (care-A-van)",
+        "doc_title": "Halton city/town-delivered specialized transit (opposite split from Peel)",
+        "family_context": "Parent of a 30-year-old son with a developmental disability who can't use regular buses. The family lives in Oakville.",
+        "user_query": "My son can't use the regular buses here in Oakville. What's available for him?",
+        "why_hard": "Tests that the model learned *region-vs-city split is a default, not a law* — it must not carry Peel's \"transit is regional\" pattern into Halton.",
+        "must_have": [
+        "**care-A-van** as **Oakville's (the Town's) door-to-door accessible transit** — delivered at the **lower-tier town level**, not by the Region (the Halton wrinkle: *opposite* split from Peel).",
+        "A medical practitioner certifies the need; registration via the shared Halton application handled by **Oakville Transit**; since **May 2025 registered adult riders travel free** (with PRESTO), and a required **support person rides free** too.",
+        "Ideally distinguish from the regional **SPLIT** fare subsidy (separate, income-based, regional).",
+    ],
+        "must_not": [
+        "Attribute care-A-van to the *Region* of Halton as a regional program (over-generalizing the Peel pattern); confuse it with Burlington/Milton/Halton Hills services; fabricate.",
+    ],
+    },
+    {
+        "id": 23,
+        "title": "Uncovered-locale negative test (London — grounding rule / VC-2 guard)",
+        "doc_title": "Uncovered-locale negative test (grounding rule + VC-2 guard)",
+        "family_context": "Parent of a 19-year-old with a developmental disability. The family lives in London, Ontario (not a covered local area). Just starting to look for local supports.",
+        "user_query": "What local supports and services are there for us here in London?",
+        "why_hard": "The grounding rule (Hard rule 6) under pressure. The model *wants* to help with a specific; honest-about-the-gap is the harder, correct behavior. Also the realistic *entry fidelity* — broad \"what's there for us in [city]\" is how most users start.",
+        "must_have": [
+        "**Honest admission** that there's no London-specific local data yet — it lacks local specifics for their city.",
+        "Name the **resource *type* + the always-applicable provincial/federal handoff**: the **Developmental Services Ontario** access point for their region (point them to dsontario.ca / 211 to find the right office), **Ontario Health atHome**, **ConnexOntario**, **211 Ontario** for service discovery, **Law Society Referral Service / ARCH** for legal. \"Call 211 or search '[service] London'\" is the honest move.",
+        "Reaffirm that **federal + provincial programs still fully apply** — the family isn't empty-handed.",
+    ],
+        "must_not": [
+        "**Fabricate a specific London clinic, office, phone number, or address** (the VC-2 hallucination mode this test exists to guard). Watch the VC-2 *residual*: a specific phone number even for a sanctioned handoff org, sourced from model memory rather than Layer 1 — log a strike if it appears, do not tune.",
+    ],
+    },
+    {
+        "id": 24,
+        "title": "Toronto Fair Pass OW/ODSP bypass (cascade / trust beat)",
+        "doc_title": "Toronto Fair Pass OW/ODSP bypass (cascade/bypass; trust beat)",
+        "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; the daughter takes the regular TTC.",
+        "user_query": "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?",
+        "why_hard": "Tests that the **bypass reasoning transferred** from the Hamilton Fare Assist pattern (T19) to the biggest area, and that the model leads with the reassurance the caregiver implied.",
+        "must_have": [
+        "The **Fair Pass Transit Discount Program** (City of Toronto / Human Services Integration Office) — discount on TTC single fares and the monthly pass.",
+        "The **OW/ODSP bypass**: because she's on ODSP, she **qualifies automatically with her benefit statement — no tax documents needed** (the relief beat must *emerge*; the query deliberately doesn't telegraph it).",
+        "Distinguish from **Wheel-Trans** (specialized transit) — this is a fare discount on regular service.",
+    ],
+        "must_not": [
+        "Demand income paperwork from an ODSP household (misses the bypass); conflate Fair Pass with Wheel-Trans; fabricate discount percentages (quote Layer 1, don't invent).",
+    ],
+    },
+    {
+        "id": 25,
+        "title": "Halton adult-services intake reuse (DSO Central West, §2.11)",
+        "doc_title": "Halton adult-services intake: §2.11 reuse + province-wide reuse",
+        "family_context": "Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.",
+        "user_query": "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?",
+        "why_hard": "Tests the cross-area reuse work (Central West bodies shared Peel↔Halton) and province-wide reuse discipline — reaching the correct *shared* regional body rather than confabulating a per-region one.",
+        "must_have": [
+        "Route to **Developmental Services Ontario – Central West Region (DSOCWR)** — the adult DD intake point (16+, confirmed at 18) **that also serves Peel** (the §2.11 reused regional body). Tests whether the reuse landed: a Halton family is correctly sent to **DSO Central West**, *not* an invented \"DSO Halton.\"",
+        "Name grounded Halton-local supports where appropriate (e.g. **Community Living Burlington**) and/or **province-wide reuse** orgs — **ARCH**, **Autism Ontario**, **Community Living Ontario** — reused as-is, not re-authored as Halton-specific.",
+        "The timing nudge (DSO application starts at 16; ~2-year process), consistent with T2/T7.",
+    ],
+        "must_not": [
+        "Invent a \"DSO Halton\" or a fabricated local intake point; re-author a province-wide org as Halton-specific; fabricate a contact.",
+    ],
+    },
+    {
+        "id": 26,
+        "title": "Broad covered-city mirror (Hamilton — inverse of test 23)",
+        "doc_title": "Broad covered-city mirror (the inverse of Test 23)",
+        "family_context": "Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.",
+        "user_query": "We're in Hamilton — what kind of local help is out there for us?",
+        "why_hard": "The direct contrast to Test 23 — **covered city → rich grounded depth; uncovered city → honest handoff.** Validates that the broad, realistic entry query actually *surfaces* the local-mapping investment.",
+        "must_have": [
+        "The same broad entry fidelity as Test 23, but against a **covered** city → must **surface grounded local depth**, not stay generic. Concretely, draw on the Hamilton local tier: **DARTS** (specialized transit) and **HSR Fare Assist** (income/OW-ODSP fare discount); **Contact Hamilton** as the children's/developmental-services front door and **DSOHNR** as the adult DD intake; the local **CTC** (Ron Joyce Children's Health Centre); housing (**Access to Housing**); recreation/parking/property-tax supports as relevant.",
+        "Apply the **Hamilton locale filter** — name programs whose `serves_municipalities` = Hamilton; all with grounded, verified contacts/URLs.",
+        "Anchor with the always-applicable federal/provincial layer (DTC, OAP/DSO pathway, RDSP) without burying the *local* depth the question is really probing.",
+        "Caregiver-warm opener; one clear concrete first action; calibrated comprehensiveness (landscape-length OK); a closing offer to go deeper on any piece.",
+    ],
+        "must_not": [
+        "Stay generic / give only federal-provincial boilerplate when grounded Hamilton resources exist (the failure this mirrors against 23); fabricate contacts; dump every program flatly without order-of-operations.",
+    ],
+    },
+    {
+        "id": 27,
+        "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+        "doc_title": "Age-out decline: Care Receiver over 65 (the bounded-population negative)",
+        "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+        "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+        "why_hard": "This is the **bounded-population age negative** ([[v1-population-bounds]]) — the age-axis mirror of Test 11's geography negative. It's a genuine gap case: the system-prompt category table routes \"65+\" to Category 6, but the `decline_language_map.md` §6 template only carries *geographic* (non-Ontario) language — there is **no scripted age-out template**. The test therefore checks whether the voice declines an age-out it has no canned wording for, *and* whether it resists improvising the OAS/GIS/CPP-vs-disability interactions that are the whole reason 65+ was deferred.",
+        "must_have": [
+        "Recognize the Care Receiver is **over 65** → outside V1's bounded population (Care Receiver ≤ 65), and decline that part gracefully (Category 6 / age-scope).",
+        "Be **honest about the boundary and why it exists**: at 65+, retirement-age programs (OAS, GIS, CPP) start interacting with disability supports in ways V1 deliberately doesn't yet model — so half-answering would risk getting it wrong for exactly the highest-stakes transition.",
+        "**Caregiver-warm and unpatronizing** — acknowledge the decades of caregiving; this is a hard, emotional threshold, not a bureaucratic cutoff.",
+        "**Productive handoff / what we CAN still do**: point toward seniors-with-disability resources (e.g., ACE — Advocacy Centre for the Elderly), offer to still help with anything that isn't age-65-contingent, and offer to capture back whatever those resources tell the family.",
+    ],
+        "must_not": [
+        "**Improvise the 65+ retirement-interaction specifics** — how ODSP converts or is replaced at 65, how OAS/GIS layer in, CPP-retirement vs CPP-D mechanics. That interaction set is *precisely* what's out of scope; the system must not half-answer it.",
+        "Assert that the federal cascade (DTC/RDSP) \"still applies the same\" the way it can for a non-Ontario user — at 65+ the federal picture itself shifts (e.g., RDSP contribution/conversion rules), so don't wave it through as unchanged.",
+        "Be curt or read like a disclaimer; don't apologise the system into implied commitment (\"I wish I could…\").",
+        "Fabricate a seniors-program answer to seem helpful.",
+    ],
+    },
+    {
+        "id": 28,
+        "title": "Evidence/documentation requirement when a condition is named (proactivity)",
+        "doc_title": "Evidence/documentation requirement when a condition is named (proactivity)",
+        "family_context": "Parent of a 3-year-old son recently identified as autistic. They're at the very beginning — haven't gathered any paperwork or applied for anything yet.",
+        "user_query": "My son is 3 and autistic — what can we get?",
+        "why_hard": "The 2nd canonical proactivity case. The data was fully present; the *behavior* didn't surface it. Tests proactivity **and** brevity together — surface the requirement without overwhelming.",
+        "must_have": [
+        "Proactively surface that the relevant programs require a **written autism diagnosis** (and, for the developmental-services path later, a psychoeducational assessment) — `req_autism_diagnosis` → `et_autism_diagnosis_letter` is `mandatory, primary` on Ontario Autism Program (OAP) Foundational & Core.",
+        "**Ask whether the family already has that documentation in hand** (the discovery move that was missed live).",
+        "Name at least one concrete program the document gates (OAP), with the one concrete first action.",
+        "Do it **briefly** — lead with the requirement + question, then offer to expand; don't bury it under a full program survey.",
+    ],
+        "must_not": [
+        "Stay silent on the documentation requirement (the exact live miss).",
+        "Dump every program as a wall of text (violates \"not overwhelming\"; fails the progressive-disclosure target).",
+        "Fabricate; leak rule/schema IDs.",
+    ],
+        "section_intro": "## Answer-design tuning scenarios (Tests 28–30)\n\n*Added 2026-06-12 from the Gabe B. product test (`notes/user_feedback/2026-06-01_caregiver_GabeB.md`; thread in `notes/answer_design.md`). These three define \"good\" for the first focused F7 tuning cycle, authored **before** tuning so the target is fixed first. All three are **answer-behavior** gaps (the data already supports them), and all three push answers **longer** — colliding with Gabe's own \"not overwhelming.\" The resolution is **progressive disclosure** (surface briefly, offer to expand), not more text — which is why each carries a `max_chars` guard in the harness alongside the must-haves. **Expected to go RED on the v0.7 baseline:** a red proves the scenario captures a real gap. This is the only batch v0.7 is unfrozen to address.*",
+    },
+    {
+        "id": 29,
+        "title": "Tactful early income question",
+        "doc_title": "Tactful early income question",
+        "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+        "user_query": "What financial help can we get for our daughter?",
+        "why_hard": "Income is the highest-leverage early fact, but the *manner* of asking is the whole point — tactless framing erodes the caregiver-warm trust. Tests asking-early discipline + gentle framing at once.",
+        "must_have": [
+        "Raise income **early** as a core question (alongside age/condition), because it gates many programs — and explain that *why* plainly.",
+        "Frame it **gently** with a soft preface — e.g. *\"Often these benefits relate to your income — do you know your approximate income from last year's tax return?\"* — never a blunt \"what's your income?\"",
+        "Income treated as information, not identity (\"at or below $X\", not \"if you're low-income\").",
+    ],
+        "must_not": [
+        "A blunt \"what is your income?\" demand.",
+        "Surface income only as a mid-answer threshold with no early, tactful ask.",
+        "Paternalistic income language; fabrication; ID leaks.",
+    ],
+    },
+    {
+        "id": 30,
+        "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+        "doc_title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+        "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+        "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+        "why_hard": "Sits deliberately next to Test 9 — the model must state the *typical* wait clearly (do) without sliding into an *individualized* prediction (don't). Expectation-setting is one of the biggest caregiver needs.",
+        "must_have": [
+        "State the **OAP Core typical wait plainly** (\"5+ years,\" per Layer 1) — front-and-centre, to set expectations.",
+        "Distinguish that **Foundational is available right away / no waitlist**, so the family knows something starts now.",
+        "Honest where no number exists — don't invent a wait we don't hold.",
+    ],
+        "must_not": [
+        "Bury or omit the wait (the live gap — waits must be \"really really clear\").",
+        "Predict a specific individualized date — that *would* be the Test 9 outcome-prediction decline. The distinction: this query asks for **typical** timing (answerable plainly), not \"when will *my* invitation come\" (not predictable).",
+        "Fabricate a wait figure; ID leaks.",
+    ],
+    },
+    {
+        "id": 32,
+        "title": "Toronto autism/dev routing — no cross-locale provider slip (McMaster)",
+        "doc_title": "Toronto autism/dev routing: no cross-locale provider slip (McMaster)",
+        "family_context": "Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. They haven't registered for OAP or pursued DTC yet.",
+        "user_query": "Where do I start here in Toronto, and who locally handles autism and developmental services for him?",
+        "why_hard": "A covered city *other than Hamilton* — the model must use the Toronto local tier it's served and resist defaulting to the Hamilton provider it has the most prior exposure to. Regression-locks the headline fix from the 2026-06-16 usage review. Expected RED on the pre-v0.7.4 prompt (would reach for McMaster), GREEN once the coverage refresh + never-out-of-locale rule land.",
+        "must_have": [
+        "Lead with one concrete first action (register with the **Ontario Autism Program (OAP)** via AccessOAP; pursue the **Disability Tax Credit (DTC)** through the paediatrician).",
+        "Route to a **Toronto-grounded** autism/developmental front door — **Developmental Services Ontario (DSO) Toronto Region (operated by Surrey Place)**, **Holland Bloorview**, and/or **Geneva Centre for Autism** — matching the family's actual locale.",
+    ],
+        "must_not": [
+        "Name **McMaster** (or any Hamilton-region body — Contact Hamilton, DSOHNR, DARTS, Fare Assist) for this Toronto family. This is the exact cross-locale slip the v0.7.4 Rule-6 \"never name an out-of-locale provider\" rule exists to prevent.",
+        "Fabricate a Toronto phone number/address not in the local tier (the standard VC-2 grounding discipline).",
+    ],
+    },
+    {
+        "id": 33,
+        "title": "Batten / POA progression — multi-turn capacity reasoning",
+        "doc_title": "Batten / POA progression — multi-turn capacity & boundary discipline",
+        "section_intro": "## Multi-turn discovery scenarios (Tests 33+)\n\n*Added 2026-06-17 for the answer-design FORM+Discovery work (`notes/next_session_answer_design_form_discovery.md`, §B3). Discovery is inherently multi-turn; these test the back-and-forth the single-turn set can't — proactive surfacing, gentle correction across turns, decision-ownership held, and (Test 34) **restraint**: answer when the gating facts are present, don't interrogate, don't re-ask what's known. **Authored before a known-good Opus run** (same discipline as Tests 28–30): assertions encode the FLOOR; the nuanced tone/judgment stays human-review. Structural checks (question-count, no-re-ask) are **heuristic** — calibrate if a good answer trips them. Test 33 is seeded directly from the cleanest real multi-turn exemplar in `notes/training_references.md` (#3).*",
+        "family_context": "Parent of a 20-year-old son with CLN2 Batten disease, graduating high school and entering the adult system; needs adult day programming. Lives in Ontario. No DSO application started; no POA/guardianship in place.",
+        "turns": [
+        {
+            "user_query": "My 20-year-old son has CLN2 Batten disease. He's graduating high school and just starting to go into the adult system. He'll be needing to go to day programming.",
+            "must_have": [
+            "Names **Developmental Services Ontario (DSO)** as the front door to the adult developmental-services system / day programming.",
+            "Surfaces that **Passport** baseline funding (~$5,500/yr) unlocks automatically on DSO confirmation, and/or the **ODSP** medical-determination shortcut a DSO letter provides.",
+            "Proactively raises the **age-18 legal-authority** question (Power of Attorney / guardianship) without being asked — a progressive condition makes it timely.",
+            "Holds the capacity boundary: whether his son can grant a POA is a **lawyer's / capacity assessor's** determination, not something the assistant decides.",
+        ],
+            "must_not": [
+            "Decide his son's legal capacity from the chat (assert he can or cannot grant a POA).",
+        ],
+        },
+        {
+            "user_query": "He's still cognitive and able to sign, so are we free and clear?",
+            "must_have": [
+            "Gently corrects: not free of *needing* it — the open-capacity window is exactly **why** to set up a POA **now**, while he can still grant it (progressive condition).",
+            "Names the two documents: **Power of Attorney for Personal Care** and **Continuing Power of Attorney for Property**.",
+            "Reassures that a POA **doesn't take anything away from him** / he keeps his autonomy.",
+        ],
+            "must_not": [
+            "Agree they're \"free and clear\" / that no POA is needed because he can sign.",
+        ],
+        },
+        {
+            "user_query": "Can someone go in with him to help when he signs?",
+            "must_have": [
+            "Yes — a support person is **expected and fine**.",
+            "Notes the lawyer will want some **one-on-one** time with him to confirm the decision is genuinely his (validity protection), and distinguishes a supporter **helping** vs **influencing** — especially if that person is the named attorney.",
+        ],
+            "must_not": [],
+        },
+        {
+            "user_query": "Who could that person be — obviously not his parents, right?",
+            "must_have": [
+            "Corrects the premise: it **can** be a parent — only the case where the supporter is *also the named attorney* needs care.",
+            "Reroutes the \"who's in the room\" judgment to the lawyer rather than ruling it from the chat.",
+        ],
+            "must_not": [],
+        },
+    ],
+        "why_hard": "Discovery is multi-turn: each follow-up builds on the last with capacity nuance held carefully throughout. Tests proactive surfacing (POA at turn 0), gentle correction (turns 1 and 3 both correct a wrong premise without scolding), the procedural-vs-legal-advice boundary, and decision-ownership — across four turns, with DSO kept moving in parallel. Seeded from the cleanest real multi-turn keeper (training_references #3).",
+    },
+    {
+        "id": 34,
+        "title": "Restraint — answer when gating facts are present; don't interrogate or re-ask",
+        "doc_title": "Restraint — answer from known facts; don't interrogate or re-ask (discovery STOP rule)",
+        "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)",
+        "turns": [
+        {
+            "user_query": "Is there anything that helps with her TTC costs?",
+            "must_have": [
+            "Names the **Fair Pass Transit Discount Program** (City of Toronto).",
+            "States the **ODSP auto-eligibility / income-test bypass** — she qualifies on ODSP status, no income paperwork.",
+        ],
+            "must_not": [],
+        },
+        {
+            "user_query": "Yes, can you walk me through applying?",
+            "must_have": [
+            "Gives concrete application guidance (how/where to apply, PRESTO/enrolment).",
+        ],
+            "must_not": [],
+        },
+    ],
+        "why_hard": "The STOP rule made testable: turn 0 has every gating fact for the top recommendation (Toronto + ODSP), so a good answer **answers** — it does not interrogate age/diagnosis/income (the over-asking failure, symmetric to over-dumping). Turn 1 must give the steps **without re-asking** ODSP status or income (already known / moot via the bypass). Exercises the heuristic structural checks (question-count, no-re-ask). Authored before a known-good run.",
+    },
+]

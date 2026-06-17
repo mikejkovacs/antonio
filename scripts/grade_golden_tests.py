@@ -62,49 +62,95 @@ def item_matches(item: dict, text: str):
     return False, None
 
 
-def grade_one(scenario_id: int, response: str):
-    """Apply assertions to one response. Returns a dict with verdict + per-item detail."""
-    spec = ASSERTIONS.get(scenario_id, {})
+def count_questions(text: str) -> int:
+    """HEURISTIC question count: '?' that ends a sentence (followed by space/newline/end).
+    Deliberately cheap (per the F14 'heuristics first, escalate to LLM-judge only where
+    unreliable' decision). Over-counts rhetorical/offered questions — calibrate per scenario."""
+    return len(re.findall(r"\?(?=\s|$|[\"')\]])", text.strip()))
+
+
+def check_structural(structural: dict, text: str):
+    """Discovery/elicitation shape checks. Returns a list of (ok, kind, desc, detail).
+    Supported keys:
+      max_questions / min_questions : int   — # of clarifying questions asked (heuristic)
+      must_not_reask : [items]              — facts already given that must NOT be re-asked
+    """
+    checks = []
+    if "max_questions" in structural:
+        q = count_questions(text)
+        lim = structural["max_questions"]
+        checks.append((q <= lim, "struct", f"asks <= {lim} question(s) [heuristic]", f"{q} found"))
+    if "min_questions" in structural:
+        q = count_questions(text)
+        lim = structural["min_questions"]
+        checks.append((q >= lim, "struct", f"asks >= {lim} question(s) [heuristic]", f"{q} found"))
+    for item in structural.get("must_not_reask", []):
+        matched, ev = item_matches(item, text)
+        checks.append((not matched, "struct", f"does not re-ask: {item['desc']}",
+                       f"RE-ASKED {ev}" if matched else "not re-asked (ok)"))
+    return checks
+
+
+def _grade_response(spec: dict, response: str):
+    """Grade ONE response against ONE spec dict. Returns (checks, has_machine, n_chars)."""
     must_include = spec.get("must_include", [])
     must_not = list(spec.get("must_not_include", [])) + UNIVERSAL_MUST_NOT
     max_chars = spec.get("max_chars")
     min_chars = spec.get("min_chars")
-    human = spec.get("human", [])
+    structural = spec.get("structural", {})
 
     checks = []  # (ok, kind, desc, detail)
-
     for item in must_include:
         ok, ev = item_matches(item, response)
         checks.append((ok, "include", item["desc"], ev if ok else "NOT FOUND"))
-
     for item in must_not:
         matched, ev = item_matches(item, response)
         checks.append((not matched, "exclude", item["desc"], f"matched {ev}" if matched else "absent (ok)"))
-
     n = len(response)
     if max_chars is not None:
         checks.append((n <= max_chars, "length", f"<= {max_chars} chars (progressive disclosure)", f"{n} chars"))
     if min_chars is not None:
         checks.append((n >= min_chars, "length", f">= {min_chars} chars", f"{n} chars"))
+    checks.extend(check_structural(structural, response))
 
-    machine_checks = [c_ for c_ in checks]
-    has_machine = len(must_include) > 0 or len(spec.get("must_not_include", [])) > 0 or max_chars or min_chars
-    failed = [c_ for c_ in machine_checks if not c_[0]]
+    has_machine = bool(must_include or spec.get("must_not_include") or max_chars or min_chars or structural)
+    return checks, has_machine, n
 
+
+def _verdict(checks, has_machine):
     if not has_machine:
-        verdict = "HUMAN-ONLY"
-    elif failed:
-        verdict = "FAIL"
-    else:
-        verdict = "PASS"
+        return "HUMAN-ONLY"
+    return "FAIL" if any(not c_[0] for c_ in checks) else "PASS"
 
-    return {
-        "id": scenario_id,
-        "verdict": verdict,
-        "checks": machine_checks,
-        "human": human,
-        "n_chars": n,
-    }
+
+def grade_record(scenario_id: int, rec: dict):
+    """Grade a result record — single-turn (rec['response']) or multi-turn (rec['turns']).
+    For multi-turn, each turn is graded against ASSERTIONS[id]['turns'][i]; the scenario
+    PASSES only if every turn passes. Returns a uniform dict with an optional 'turns' list."""
+    spec = ASSERTIONS.get(scenario_id, {})
+
+    if rec.get("multi_turn") or "turns" in spec:
+        turn_specs = spec.get("turns", [])
+        turn_results = []
+        any_machine = False
+        all_pass = True
+        for i, tr in enumerate(rec.get("turns", [])):
+            tspec = turn_specs[i] if i < len(turn_specs) else {}
+            checks, has_machine, n = _grade_response(tspec, tr.get("response", "") or "")
+            v = _verdict(checks, has_machine)
+            any_machine = any_machine or has_machine
+            if v == "FAIL":
+                all_pass = False
+            turn_results.append({"turn": i, "verdict": v, "checks": checks,
+                                 "human": tspec.get("human", []), "n_chars": n,
+                                 "user_query": tr.get("user_query", "")})
+        verdict = "HUMAN-ONLY" if not any_machine else ("PASS" if all_pass else "FAIL")
+        return {"id": scenario_id, "verdict": verdict, "multi_turn": True,
+                "turns": turn_results, "human": spec.get("human", [])}
+
+    checks, has_machine, n = _grade_response(spec, rec.get("response", "") or "")
+    return {"id": scenario_id, "verdict": _verdict(checks, has_machine),
+            "checks": checks, "human": spec.get("human", []), "n_chars": n}
 
 
 def main():
@@ -136,15 +182,34 @@ def main():
     out.write(c(f"\nGrading {results_path.name}", BOLD) + f"  ({len([i for i in ids if i in results])} of {len(ids)} scenarios have responses)\n")
     out.write("=" * 72 + "\n")
 
+    KINDLBL = {"include": "must-incl", "exclude": "must-not ", "length": "length   ", "struct": "structure"}
+
+    def write_checks(checks, indent="  "):
+        for ok, kind, desc, detail in checks:
+            mark = c(f"{indent}✓", GREEN) if ok else c(f"{indent}✗", RED)
+            line = f"{mark} [{KINDLBL[kind]}] {desc}"
+            if not ok:
+                line += c(f"   — {detail}", RED)
+            elif not args.quiet:
+                line += c(f"   ({detail})", DIM)
+            out.write(line + "\n")
+
+    def write_human(human, indent="    "):
+        if human and not args.quiet:
+            out.write(c(f"{indent}human-review (not auto-graded):\n", DIM))
+            for h in human:
+                out.write(c(f"{indent}  – {h}\n", DIM))
+
     for sid in ids:
         rec = results.get(sid)
-        if rec is None or rec.get("response") in (None, ""):
+        has_resp = rec is not None and (rec.get("response") not in (None, "") or rec.get("turns"))
+        if not has_resp:
             n_notrun += 1
             if not args.quiet:
                 out.write(f"  {c('• NOT RUN', YELLOW)}  Test {sid} — no response in results file\n")
             continue
 
-        g = grade_one(sid, rec["response"])
+        g = grade_record(sid, rec)
         v = g["verdict"]
         if v == "PASS":
             n_pass += 1
@@ -161,20 +226,18 @@ def main():
         if args.quiet and v != "FAIL":
             continue
 
-        out.write(f"\n{tag}  Test {sid} — {title}  {DIM if _supports_color() else ''}({g['n_chars']} chars){RESET if _supports_color() else ''}\n")
-        for ok, kind, desc, detail in g["checks"]:
-            mark = c("  ✓", GREEN) if ok else c("  ✗", RED)
-            kindlbl = {"include": "must-incl", "exclude": "must-not ", "length": "length   "}[kind]
-            line = f"{mark} [{kindlbl}] {desc}"
-            if not ok:
-                line += c(f"   — {detail}", RED)
-            elif not args.quiet:
-                line += c(f"   ({detail})", DIM)
-            out.write(line + "\n")
-        if g["human"] and not args.quiet:
-            out.write(c("    human-review (not auto-graded):\n", DIM))
-            for h in g["human"]:
-                out.write(c(f"      – {h}\n", DIM))
+        if g.get("multi_turn"):
+            out.write(f"\n{tag}  Test {sid} — {title}  {DIM if _supports_color() else ''}(multi-turn, {len(g['turns'])} turns){RESET if _supports_color() else ''}\n")
+            for tr in g["turns"]:
+                tv = {"PASS": c("✓", GREEN), "FAIL": c("✗", RED)}.get(tr["verdict"], c("◦", DIM))
+                out.write(f"  {tv} turn {tr['turn']} ({tr['n_chars']} chars) — {DIM if _supports_color() else ''}\"{tr['user_query'][:60]}\"{RESET if _supports_color() else ''}\n")
+                write_checks(tr["checks"], indent="    ")
+                write_human(tr["human"], indent="    ")
+            write_human(g.get("human", []), indent="  ")
+        else:
+            out.write(f"\n{tag}  Test {sid} — {title}  {DIM if _supports_color() else ''}({g['n_chars']} chars){RESET if _supports_color() else ''}\n")
+            write_checks(g["checks"])
+            write_human(g["human"])
 
     out.write("\n" + "=" * 72 + "\n")
     summary = (

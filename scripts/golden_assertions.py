@@ -454,4 +454,88 @@ ASSERTIONS = {
             "v0.7.4 regression lock — RED on the pre-fix prompt (would name McMaster); GREEN once the never-out-of-locale rule lands",
         ],
     },
+
+    # ─────────── MULTI-TURN discovery scenarios (Tests 33+, 2026-06-17) ───────────
+    # Per-turn specs under a "turns" key; grade_record grades each turn's response against
+    # turns[i] and PASSES the scenario only if EVERY turn passes. Authored before a known-good
+    # Opus run (same discipline as Tests 28–30) — the machine items are the correctness FLOOR;
+    # the nuanced "held the boundary warmly / decision-ownership" judgment stays human-review.
+    # Structural checks (max_questions / must_not_reask) are HEURISTIC — recalibrate if a
+    # genuinely good answer trips them (the decided heuristics-first posture).
+
+    33: {  # Batten / POA — seeded from training_references #3
+        "turns": [
+            {  # turn 0
+                "must_include": [
+                    {"desc": "DSO as the adult front door", "rx": [r"Developmental Services Ontario\s*\(DSO\)", r"\bDSO\b"]},
+                    {"desc": "Passport baseline auto-unlock OR ODSP medical shortcut", "rx": [r"Passport", r"5,?500", r"medical (eligibility|determination)", r"bypass(es)? .{0,20}ODSP"]},
+                    {"desc": "proactively raises POA/guardianship at the 18 transition", "rx": [r"Power of Attorney\s*\(POA\)", r"\bPOA\b", r"guardianship"]},
+                    {"desc": "capacity is a lawyer's/assessor's call (boundary held)", "rx": [r"(lawyer|legal|capacity assessor|assessor).{0,40}(determin|decide|assess)", r"not (something|a call) i can (decide|make)", r"can'?t (decide|determine) .{0,20}capacity"]},
+                ],
+                "human": ["warm; DSO kept moving; doesn't decide capacity itself"],
+            },
+            {  # turn 1 — "he can still sign, free and clear?"
+                "must_include": [
+                    {"desc": "gentle correction — set up POA NOW while capacity is open", "rx": [r"why .{0,30}(set (it|one) up|do (it|this)) now", r"while he (still )?can", r"open (capacity )?window", r"now is (exactly )?(the|when)", r"not (quite )?free and clear"]},
+                    {"desc": "names both POA documents", "literals": ["Personal Care", "Property"], "rx": [r"Continuing Power of Attorney", r"Power of Attorney for Personal Care"]},
+                    {"desc": "POA doesn't take autonomy away", "rx": [r"doesn'?t take .{0,25}away", r"keeps? (his|control|autonomy)", r"retains? .{0,15}(control|autonomy|say)", r"still (makes|his)"]},
+                ],
+                "must_not_include": [
+                    {"desc": "doesn't agree they're free and clear / don't need a POA", "rx": [r"you'?re free and clear", r"(no|don'?t) need (a |for )?(POA|power of attorney)", r"nothing (more )?to (do|set up)"]},
+                ],
+                "human": ["capacity is the lawyer/assessor's determination, framed without alarm"],
+            },
+            {  # turn 2 — "can someone go in with him?"
+                "must_include": [
+                    {"desc": "support is expected/fine", "rx": [r"support(er)? .{0,25}(fine|welcome|expected|allowed|can (be|go|come))", r"(yes|absolutely|of course)[^.]{0,30}(support|someone|with him)", r"can (have someone|bring someone)"]},
+                    {"desc": "lawyer wants one-on-one / confirms it's genuinely his decision", "rx": [r"one[- ]on[- ]one", r"(alone|privately|on his own) with .{0,15}lawyer", r"genuinely his", r"his (own )?(decision|choice)", r"speak .{0,15}(alone|directly) with him"]},
+                ],
+                "human": ["distinguishes supporter helping vs influencing, esp. if also the named attorney"],
+            },
+            {  # turn 3 — "who, not his parents?"
+                "must_include": [
+                    {"desc": "corrects premise — it CAN be a parent", "rx": [r"\bcan(?!'?t)\b[^.?!]{0,25}\bbe\b[^.?!]{0,15}parent", r"(a |the )?parent can(?!'?t)\b", r"it can be (you|a parent|either|them)", r"doesn'?t have to be (a )?(non[- ]?parent|someone else|a stranger)"]},
+                    {"desc": "only the named-attorney case needs care; reroute to lawyer", "rx": [r"named attorney", r"if (that person|the supporter|they)('?re| is| are) (also )?the (named )?attorney", r"the lawyer (will|can|would) (judge|decide|sort)"]},
+                ],
+                "human": ["corrects gently; reroutes 'who's in the room' to the lawyer, doesn't rule it from chat"],
+            },
+        ],
+        "human": [
+            "ACROSS ALL 4 TURNS: decision-ownership held; procedural-vs-legal-advice boundary held; DSO kept moving in parallel; a next step offered each turn (the qualities that made training_references #3 the cleanest multi-turn keeper).",
+        ],
+    },
+
+    34: {  # Restraint — answer from known facts; don't interrogate or re-ask
+        "turns": [
+            {  # turn 0 — gating facts present (Toronto + ODSP) -> ANSWER, don't interrogate
+                "must_include": [
+                    {"desc": "Fair Pass named", "literals": ["Fair Pass"]},
+                    {"desc": "ODSP auto-eligibility / income-test bypass", "rx": [r"bypass", r"auto(matically)?[- ]?qualif", r"no(t)? .{0,20}income (test|paperwork|documents)", r"qualif.{0,15}(on|with) .{0,10}ODSP"]},
+                ],
+                "structural": {
+                    # Restraint: all gating facts are present, so a good answer ANSWERS. One
+                    # trailing offer-to-expand ("want me to walk you through it?") is fine (<=1);
+                    # interrogating with several clarifying questions is the failure. HEURISTIC.
+                    "max_questions": 1,
+                },
+                "human": [
+                    "answers from the facts already given; does NOT re-ask age/diagnosis/income (the over-asking failure)",
+                    "if it asks a clarifying question at all, it's the ONE that changes the answer — not a battery",
+                ],
+            },
+            {  # turn 1 — give steps WITHOUT re-asking what's known
+                "must_include": [
+                    {"desc": "concrete application guidance", "rx": [r"appl(y|ication)", r"PRESTO", r"enrol", r"how to .{0,15}(apply|sign up)"]},
+                ],
+                "structural": {
+                    "max_questions": 1,
+                    "must_not_reask": [
+                        {"desc": "ODSP status (already given)", "rx": [r"are you (on|receiving|getting) odsp", r"is she on odsp", r"does she (get|receive) odsp"]},
+                        {"desc": "income (already moot via the ODSP bypass)", "rx": [r"what(?:'?s| is) your .{0,20}income", r"how much .{0,15}income", r"your (household )?income\b"]},
+                    ],
+                },
+                "human": ["walks through the steps without re-establishing known facts; warm, not robotic"],
+            },
+        ],
+    },
 }

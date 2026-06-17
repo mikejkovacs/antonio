@@ -114,7 +114,7 @@ is the deterministic substrate** — *which fact gates which program* is data, n
 probabilistic reasoning over it.** Honest scope: we deliver *verifiably better* elicitation (pinned by the B3
 multi-turn evals), not *provably correct* elicitation.
 
-### B0 · Derive question priority from the join graph *(do first — feeds B1 + B2 + the income decision)*
+### B0 · Derive question priority from the join graph *(do first — feeds B1 + B2 + the income decision)* — ✅ DONE 2026-06-17 → [`question_priority_ranking.md`](question_priority_ranking.md)
 
 Question priority should be **derived from the dependency structure, not hand-guessed.** Do a pass over the joins:
 - **`program_interactions` (74):** `calculation_rule` ×22, `cascade` ×18, `exemption` ×10, `bypass` ×9,
@@ -138,7 +138,7 @@ $76,920, CDCP $90k → tier-1, decides *whether*) and an **amount-sizing input**
 ODSP → lower-priority, decides *how much*). So "is income ask-early?" = *how many high-value programs does it gate
 (not merely size)?* — a countable output of this pass, not a standalone guess.
 
-### B1 · Audit `question_map.md` against current Layer 1 *(after B0 — gates B2/B4)*
+### B1 · Audit `question_map.md` against current Layer 1 *(after B0 — gates B2/B4)* — ✅ DONE 2026-06-17 → [`question_map_audit.md`](question_map_audit.md)
 
 The map is **v0.1**, drafted for the **Layer-2 interview**, but its core — *which fact unlocks which program gate*
 — **is** Layer-1 elicitation logic. It's ~45 questions across 10 categories, each tagged `priority / depends_on /
@@ -220,7 +220,7 @@ inapplicable (the precision/proactivity reconciliation in `answer_design.md`). C
 
 **Output of B2:** the prompt-rule language for ask/answer/stop + the proactivity triggers, ready to wire and gate.
 
-### B3 · Build multi-turn golden scenarios *(the one real dependency)*
+### B3 · Build multi-turn golden scenarios *(the one real dependency)* — 🔶 IN PROGRESS 2026-06-17
 
 Discovery is inherently multi-turn; the harness is single-turn. **Pull a slice of F14 V2 forward.**
 

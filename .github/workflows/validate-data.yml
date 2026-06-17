@@ -37,3 +37,15 @@ jobs:
             echo "::error::Generated artifacts are out of sync with data/*.csv. Run 'sh scripts/regenerate_artifacts.sh' and commit the result."
             exit 1
           fi
+
+  golden-doc-in-sync:
+    # golden_test_scenarios.md is GENERATED from scripts/golden_scenarios.py (the single
+    # source of truth, F14). This guards against the .md being hand-edited or left stale.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fail if golden_test_scenarios.md drifted from golden_scenarios.py
+        run: python3 scripts/gen_scenarios_doc.py --check
