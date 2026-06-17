@@ -47,8 +47,42 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F13** — Monetization (Stripe / plan management)
 - **F15** — Help-maturity ladder (surface → pull → populate forms → doctor-completion guide; the "do-it-for-you" trajectory)
 - **F16** — *(policy/advocacy idea, very speculative — not a product feature)* lobby to legalize 50/50 draws for families on ODSP
+- **F17** — Model & serving architecture arc → dedicated vertical small language model (vSLM) end-state *(ties together F1 + F8; see the arc below)*
 
 *Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)  *(zero-cost mock evals → promoted to F14)*
+
+---
+
+## Model & serving architecture — the staged arc *(recorded 2026-06-17)*
+
+How Layer 1 reaches the model and how we serve it, as **one deliberate, user-validation-gated progression** —
+each step pulled forward only when usage/cost justifies it, never ahead of validation (the scrappy, lowest-cost,
+startup-friendly path). Most of this already exists as separate F-items; this records the **coherent arc** and the
+eventual **end-state**. The end-state is a **hypothesis, not a commitment** — a dedicated vSLM may or may not be
+the ultimate right answer.
+
+1. **Phase 1 — Prompt context *(where we are)*.** All of Layer 1 in a cached system-prefix (~212K tokens, 1h
+   cache). Cheapest and scrappiest; validates value with zero backend. *Exit when the knowledge base outgrows one
+   prefix, or per-turn cost climbs with traffic.*
+2. **Phase 2 — Retrieval / RAG (= F1).** Send only the slice a query touches instead of the whole prefix.
+   Hidden benefit = the **data trap**: log input → fetched context → final answer; that curated log *is* the
+   fine-tune dataset. *(Scrappy: use a simple embedding API + lightweight vector store; don't optimize chunking
+   early.)*
+3. **Phase 3 — Fine-tune a frontier model (= F8).** Train on the Phase-2 logs + the graded golden corpus /
+   [`training_references.md`](training_references.md) to move stable **voice + reasoning** into weights and drop
+   the long repetitive prompt. Still hosted by the API provider (no infra to run).
+4. **Phase 4 — Dedicated vertical small language model (vSLM) (= F17, the new end-state).** A small open-weights
+   model (≈3–8B, e.g. Llama 3.2 / Gemma 2) **LoRA**-fine-tuned on accumulated *real* user data, self-hosted on a
+   cheap GPU → near-zero marginal cost (flat server fee regardless of volume) + an IP / defensibility moat. The
+   vertical: a model dedicated to helping people with intellectual and physical disabilities and their caregivers.
+
+**Guardrails (traps to avoid):** (a) in the RAG phase use existing embedding APIs — don't build your own pipeline
+until people are sticking around; (b) don't over-rely on **synthetic data** — real user data (typos, slang, messy
+real workflows) is the asset, so don't jump to Phase 4 on fake conversations; (c) **keep RAG alive even at Phase
+4** — fine-tuning teaches *behavior/voice* but is bad at memorizing *changing facts* (dollar figures, program
+rules), so retrieval stays the path for the live landscape data. *(c) already matches our standing principle:*
+**facts stay retrieved/citable, never trained into weights** (memory `feedback-clean-eval-loop`, the
+conversation-review runbook). See F1 / F8 / F17 rows for the per-phase detail.
 
 ---
 
@@ -91,6 +125,7 @@ bounds.
 | **F13** | **Monetization** | Stripe / payment + plan management. | Explicitly out of MVP; revisit when value is proven. |
 | **F15** | **Help-maturity ladder (toward "do-it-for-you")** | The progression of how much the product *does for* the user: **surface** info (today) → **pull** the forms → **populate** the forms (user just reviews) → **guide a doctor** to complete what only they can (e.g. the assessment). "Tells you what exists" → "does the work, you review." | Deepens value from *informing* to *executing* — the path to **maximizing benefit utilization**. Rides on Layer 2 (F6) + answer design (F7). Framing: `notes/positioning.md` §9; memory [[positioning-doc]], [[antonio-wedge-and-longterm-roadmap]]. |
 | **F16** | **Legalize 50/50 draws for ODSP families** *(policy/advocacy — NOT a product feature; very speculative, parked)* | Families self-fund big costs (e.g. a $29k van conversion that programs covered only ~$7–8k of). Their best fundraising method — a 50/50 draw — is **illegal in Ontario for individuals**, so they do it under wraps and can't scale it. The idea: advocate/lobby to make 50/50 draws legal for families on ODSP. | Would unlock families' most effective self-funding tool for the gap public programs leave. Wholly outside the product; logged only so it isn't lost. Source: Leah B. call (`notes/user_feedback/2026-06-15_caregiver_LeahB.md`). |
+| **F17** | **Dedicated vertical small language model (vSLM)** *(the Phase-4 end-state of the staged architecture arc above)* | A small open-weights model (≈3–8B, e.g. Llama 3.2 / Gemma 2) LoRA-fine-tuned on accumulated real user data and self-hosted on a cheap GPU — a model dedicated to people with intellectual + physical disabilities and their caregivers. The end of the arc: Phase 1 prompt-context (now) → F1 RAG → F8 fine-tune → **F17 vSLM**. | Near-zero marginal cost (flat server fee regardless of volume) + speed + an IP / defensibility moat. **Hypothesis, not a commitment** — may not be the ultimate right answer; recorded so the option isn't lost. | Only once there's high volume + a large real-data corpus (F2 accounts → F1/RAG data trap → enough graded examples) and API bills are the dominant cost. Keep RAG alive alongside it (facts stay retrieved, never trained in). See the "staged arc" section above. |
 
 ---
 
