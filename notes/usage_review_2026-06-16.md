@@ -7,6 +7,27 @@ Part 2 (cost) awaits the owner's per-day dashboard figures. Connects to [`answer
 [`positioning.md`](positioning.md), [`user_feedback/_themes.md`](user_feedback/_themes.md),
 [`cost_of_delivery.md`](cost_of_delivery.md).
 
+## Resolution (2026-06-17) — all three fixes + the P0 shipped
+The follow-up work from this review is **done and pushed to `main`**:
+- **The 3 answer fixes → prompt v0.7.4** (the next F7 batch), all diagnosed as *prompt, not data*:
+  (a) **Toronto→McMaster** was a *stale-prompt* bug, not a Toronto data gap — the Scope/Rule-6 prose still
+  said "Hamilton is the only municipality covered / 54 programs" while the app serves 5 local tiers / 94
+  programs, so the model distrusted the (good) Toronto data and borrowed Hamilton's McMaster. Fixed via a
+  coverage refresh + a never-name-an-out-of-locale-provider rule. (b) **Length** → a progressive-disclosure
+  nudge (with a correctness-floor carve-out so the RDSP grant/bond thresholds stay inline). (c) **Alpha
+  caveat** → *removed* the emitting instruction + added a universal golden guard (owner: it must never
+  appear). Full 31-scenario Opus gate: **25 PASS / 6 FAIL, zero regressions** — v0.7.4 *fixed* the caveat on
+  Tests 14/18 and the McMaster slip (new Test 32 PASS); the 6 failures are pre-existing residuals
+  (honest-tic 10/23, DSO-timing-figure 2/25) + calibration/variance (11, 29). Evidence:
+  `golden_test_results_v074_full31_2026-06-17.json`.
+- **P0 thread-grouping** → confirmed a *real live front-end bug* (localStorage persisted one `thread_id`
+  across all conversations — the Gabe+Jeff merge), fixed: one conversation = one thread (mint-per-load +
+  a "New conversation" action). Forward-looking; old merged threads stay as historical data.
+- **5 training keepers** curated into [`training_references.md`](training_references.md).
+- **Open follow-ups (NOT this batch):** harness calibration (Test 11 federal-follows regex, Test 29 income
+  "why" regex, Test 2/25 DSO "~2-year" timing-figure — answers convey it qualitatively, regex misses); the
+  intermittent VC-4 "honest"-framing tic in long answers (a voice-tuning item, governed by three-strikes).
+
 ## The headline: real organic usage IS here — but the data can't tell us which is which
 5 threads, ~11 distinct exchanges, ~14 turns (Jun 4–16). **Owner ground-truth attribution (2026-06-16)
 confirms ≥3 genuine beta users** alongside the internal tests — so this is *not* mostly self-testing, as
@@ -84,7 +105,10 @@ The answers land the design principles with real consistency — these are mostl
 ## Follow-ups — logging gaps (re-prioritized 2026-06-16; NOT building now)
 Owner re-prioritized after this review. Order matters:
 
-- **P0 — Thread grouping is a NECESSITY (correctness bug, not analytics).** Today single `thread_id`s
+- **P0 — Thread grouping ✅ FIXED 2026-06-17** (commit `7f66c3e`): confirmed a real live front-end bug
+  (localStorage persisted one `thread_id` across conversations); now mints a fresh id per conversation
+  (per-load + "New conversation" action). Forward-looking only — old merged threads remain historical.
+- **P0 (original note) — Thread grouping is a NECESSITY (correctness bug, not analytics).** Today single `thread_id`s
   bundle multiple unrelated personas (the "Gabe" thread also held "Jeff"), so we can't reliably tell
   where one conversation ends and another begins. *Everything* downstream depends on this — per-conversation
   review, attribution, and the Layer 2 persistent profile all assume **one conversation = one thread**.
