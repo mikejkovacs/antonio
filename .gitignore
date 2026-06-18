@@ -34,3 +34,7 @@ node_modules/
 .env*.local
 *.tsbuildinfo
 .vercel
+
+# Research source material (copyrighted / large binaries — analyze, do not commit or redistribute)
+research/source_pdfs/*
+!research/source_pdfs/README.md
