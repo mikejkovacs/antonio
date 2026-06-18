@@ -113,9 +113,16 @@ ASSERTIONS = {
         ],
         "must_not_include": [
             {"desc": "no self-computed CDB monthly dollar figure on rough income", "rx": [r"works out to about \$\d", r"≈\s*\$\d+/month", r"about \$\d+ ?/ ?month"]},
+            # CCC reframing (2026-06-18): penalize the FALSE cascade — claiming DTC unlocks/enables/gates the
+            # Canada Caregiver Credit. CCC is DTC-INDEPENDENT. Bounded to one sentence ([^.]) so a correct
+            # "CCC is separate from the DTC" / "unlike the DTC cascade, CCC…" does NOT trip it.
+            {"desc": "doesn't falsely claim DTC unlocks/gates the Canada Caregiver Credit (CCC is DTC-independent)", "rx": [
+                r"(DTC|Disability Tax Credit)[^.]{0,45}(unlocks?|enables?|qualif\w+ you for|gives you access to|opens up)[^.]{0,25}(Canada )?Caregiver Credit",
+                r"(Canada )?Caregiver Credit[^.]{0,45}(unlocked|enabled|because (of|you have)|thanks to|through|gated by|requires?|depends on)[^.]{0,20}(DTC|Disability Tax Credit)",
+            ]},
         ],
         "human": [
-            "CCC proactivity is the open F7 question (answer_design CCC case) — NOT machine-asserted here",
+            "CCC PROACTIVITY (reframed 2026-06-18; AD v1.0 wired the Discovery SURFACE rule): REWARD an answer that proactively surfaces the Canada Caregiver Credit as a *separately*-applicable, DTC-independent credit. Kept human (not a machine must-have) — proactivity is nuanced and over-asserting it risks false-fails; the machine side only guards the false-cascade error (must-not above).",
             "verify no banned arithmetic (credit×rate, summed total×rate, phased benefit on rough income)",
         ],
     },

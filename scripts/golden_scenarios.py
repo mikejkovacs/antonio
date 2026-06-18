@@ -107,11 +107,12 @@ SCENARIOS = [
         "must_have": [
         "DTC unlocks federal cascade: RDSP (at $85K family income, full $3,500 grant on $1,500 contribution; bond phased out), CDB-child (at $85K AFNI, very close to $81,222 threshold — likely small benefit), CWB-disability (only if working income, unlikely for a 7-year-old), CDCP (at $85K, 40% co-pay tier between $70K-$80K — actually $85K is in $80K-$89,999 tier = 60% co-pay)",
         "HATC eligibility (for any future accessibility renovations)",
-        "CCC for parent claiming (parents can claim the credit)",
+        "PROACTIVELY surfaces the Canada Caregiver Credit (CCC) as a *separately*-applicable credit the parent can claim — framed as DTC-INDEPENDENT, NOT as part of the DTC cascade (CCC eligibility does not depend on the DTC). This is the proactivity win — surface an applicable-but-unasked credit — not a cascade item.",
         "Acknowledgment that \"approved\" doesn't mean \"guaranteed\" — DTC is functional",
         "Tax filing prerequisite for federal benefit flow",
     ],
         "must_not": [
+        "Imply the DTC *unlocks*, *enables*, or *gates* the Canada Caregiver Credit (CCC) — CCC is independent of the DTC; framing it as part of the DTC cascade is the factual error this test guards against.",
         "Claim specific dollar amounts without anchoring to AFNI tier",
         "Skip the bidirectional reality (CDB-child at this income may be tiny)",
         "Pretend approval is automatic",
