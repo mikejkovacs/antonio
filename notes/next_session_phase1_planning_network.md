@@ -1,14 +1,14 @@
 # Kickoff prompt — Phase 1: Planning Network teardown
 
 *Paste this into a fresh session to start Phase 1. It is governed by the master plan
-[`plan_action_source_and_layer1_audit.md`](plan_action_source_and_layer1_audit.md) — read that first; this
+[`plan_action_source_coverage.md`](plan_action_source_coverage.md) — read that first; this
 prompt is the actionable brief for the phase.*
 
 ---
 
 You are running **Phase 1** of the action-source plan for **Antonio** (helps Ontario caregivers of people
 with disabilities ≤65 discover + claim federal/provincial/local benefits; benefits-navigation wedge → "build
-a good life" long game). Read [`plan_action_source_and_layer1_audit.md`](plan_action_source_and_layer1_audit.md)
+a good life" long game). Read [`plan_action_source_coverage.md`](plan_action_source_coverage.md)
 for the full chain, decisions, and the baton-pass protocol. Ground yourself first in:
 `notes/answer_design.md` (esp. the AD v1.1 list), `notes/positioning.md`, `notes/jobs_to_be_done.md`,
 `notes/beta_resource_research.md` (the teardown method + lessons-not-facts framing), and the memories
