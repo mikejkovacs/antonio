@@ -440,6 +440,13 @@ Health Care Consent Act); (b) the **D4 capacity decision-aid** queued into **AD 
   few dollars; full suite ≈ $28 ([[golden-run-cost-forecasting]]). The deferred coordination caveat: the
   explicit SEA↔ADP duplicate-device clause is absent from the 2026-27 Directives — re-verify before
   encoding deeper routing logic.
+- **Golden validation (owner-approved affected subset, 2026-06-18): regression-clean → PUSHED.** Ran the
+  affected subset on Opus (Tests 10, 16, 33; ~$2.38, cache hit 83%). Result: the **same 3 scenarios fail
+  identically in the pre-change baseline** (`golden_test_results.json`, v0.8.1) — pre-existing known issues
+  (the VC-4 "to be straight" honest-tic on T10; RDSP grant/bond-threshold phrasing on T16; two POA
+  quality beats on T33 the grader itself marks run-to-run variable). **No new failures.** Critically, SEA
+  **did not wrongly surface** for the 13-month-old (T16, below school age) or the 20-yo leaving school
+  (T33) — the over-surfacing risk held. Change validated as regression-clean; all commits pushed live.
 
 ---
 
