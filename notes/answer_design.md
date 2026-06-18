@@ -22,6 +22,7 @@ cycle or rule additions. **Status lifecycle:** `DRAFTED` → `WIRED` (landed in 
 | AD ver | Date | What changed (design) | Status | Maps to (prompt / tests) |
 |---|---|---|---|---|
 | **v1.0** | 2026-06-17 | **FORM + Discovery foundation** — the first formally-versioned spec. Establishes the three-track frame (FORM / Discovery / content-selection-deferred-to-L2); **B0** join-derived question priority (`question_priority_ranking.md`); **B1** question-map audit (`question_map_audit.md`); **B2** elicitation framework — ask / answer / STOP, re-decided every turn, + proactivity (`answer_design_b2_a_proposal.md` Part B); **A** FORM rules — grid-shaped tables, experienced-unit figures, plain-words-first, form-of-help, voice sweep (Part A); and the multi-turn + structural golden harness. | **VALIDATED** (prompt **v0.8.0**, gated full run 2026-06-17: **32/34**) — behaviors confirmed; honest-tic is a separate pre-existing voice residual (below), not in v1.0 scope | prompt: **v0.8.0** · tests: 33, 34, 35 (table) + 28/29; full gate `golden_test_results_v080_full34_2026-06-17.json`. The 2 fails (T10/T30) = the v0.7.3 honest-tic, not a v1.0 regression — see `voice_calibration_log.md` VC-4 (now ~29% prevalence; owner decision pending) |
+| **v1.1** *(planned)* | — | **The Value Preview** — LEAD ITEM (owner-decided 2026-06-17/18). A rough, bucketed "what's at stake" summary emitted at the Discovery STOP point. Full spec in the dedicated section below. | **PLANNED** | precise per-bucket totals gated on the deterministic benefits-estimator service (roadmap **F19**); v1.1 ships the safe *range* version |
 
 **Pre-v1 lineage (folded into v1.0, not retroactively renumbered).** The work v1.0 builds on, already recorded
 elsewhere: the proactivity + discovery principles (2026-06-11, below); the length/order/structure synthesis
@@ -29,6 +30,57 @@ elsewhere: the proactivity + discovery principles (2026-06-11, below); the lengt
 shipped in **prompt v0.7.1** and locked by golden Tests 28–30; and the v0.7.4 usage-review batch (coverage refresh
 + progressive-disclosure nudge + caveat removal). Those live in the *Evidence log* below and the prompt version
 block; v1.0 is the point answer design became a tracked, versioned spec in its own right.
+
+---
+
+## AD v1.1 — next iteration (planned): the Value Preview
+
+**Lead item for the next answer-design cycle** (owner-decided 2026-06-17/18, ideated in this thread). Status:
+**PLANNED** — captured here so we resume exactly where we left off; not yet specced into golden scenarios or the
+prompt.
+
+**What it is.** Once Antonio understands enough — the **Discovery STOP point** (see *Discovery design* below) — it
+leads the answer with a rough, **bucketed** picture of the total value the family may be able to access, grounding
+them in what's at stake *before* the detailed steps. An evolution of the "orient — here's where you are" opening
+line, now *quantified*. (Could be out of the gate when the situation is clear, or after a question or two.)
+
+**The two jobs — they pull opposite ways, design for both:**
+1. **Motivate / ground** — show the prize. The benefit-gap thesis made personal (~$30k+/yr left unclaimed;
+   [[benefit-gap-individual-framing]]). Likely the single most motivating thing Antonio says — the reason to keep
+   engaging.
+2. **Set honest expectations about effort** — however good Antonio is, the family still does the applications. The
+   preview is where we quietly inoculate against "magic button." Honesty as a feature ([[reliability-over-polish]]).
+
+**Structure — two ORTHOGONAL axes, *composed* (not one axis mapped):**
+- **Buckets = form-of-help (A6):** direct income (cash) · tax credits (reduce tax owed) · services & devices
+  (provided). Each bucket **sums its same-kind members** (DTC + CCC → the tax-credit bucket) — safe *because*
+  same-kind. **No grand total across buckets** (it conflates kinds and maximizes the over-promise surface).
+- **Certainty tiers = acquisition-model + means-test** ([[landscape-coverage-lens]]): guaranteed → allocated →
+  waitlisted → means-tested. **These do NOT map onto the buckets — they're orthogonal.** A program sits at the
+  *intersection*: ODSP = income × guaranteed-but-means-tested; OAP Core = service × waitlisted; DTC = tax-credit ×
+  guaranteed-but-value-conditional (non-refundable). The bucket says *what kind* of help; the tier says *how sure /
+  how soon*.
+- **Per-bucket shape = firm floor + conditional ceiling.** Sum the guaranteed/fixed members into a **firm floor**
+  (summing *fixed* statutory amounts is inside the allowed arithmetic carve-out), then name the
+  phased/means-tested/waitlisted members as a conditional **"up to" ceiling** — never falsely summed into a precise
+  point. **Tier-by-certainty means INCLUDE everything applicable** (don't under-sell by showing only guaranteed)
+  **but LABEL each by certainty.**
+
+**The load-bearing correctness constraint.** A value preview sums dollar figures → collides with the
+**banned-arithmetic discipline** (no summing phased/estimated/means-tested amounts). So **v1.1 ships the safe
+*range* version**: ranges quoted from Layer 1 (`typical_annual_value_low/high`) + conditionals; the LLM never
+computes a phased total. **Precise** per-bucket totals are gated on the **deterministic benefits-estimator
+service** (roadmap **F19** — moves the summing into code; the LLM narrates). v1.1 = ranges; post-F19 = precise.
+
+**Decisions settled in ideation (2026-06-17/18):** bucketed with intra-bucket sums (not a grand total); tier-by-
+certainty (include all, label certainty — don't exclude the uncertain); ranges-quoted-not-computed; trigger = the
+**Discovery STOP** point; **v1.1 = one-time preview** (a future version makes it an ongoing/updating tally — the
+long-term right answer); caveat wording must dodge the VC-4 "honest"-tic (the [[pre-send-check-over-prose]]
+discipline; exact wording TBD).
+
+**Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
+but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;
+"waiting" must render as a *complete* state, not failure). See the F18 roadmap entry for the full criticism.
 
 ---
 
