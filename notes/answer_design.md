@@ -142,6 +142,12 @@ is an explainer, not the form. Three answer-design items + one data dependency:
   `action_url` column, or disciplined repointing of `apply_url`), starting with high-traffic
   federal/provincial programs (DTC→T2201, etc.); verify each against the live source before encoding
   ([[layer-one-freshness-commitment]]). This is the data half; the three items above are the surfacing half.
+- **Reason across action vs. explainer URL, and frame both (2026-06-18, owner-flagged).** Once Layer 1
+  carries the action URL additively, a program may have an `action_url` *and* an `apply_url` (form + how-to),
+  one, both, or neither. The model must (a) pick which is most useful for the user's intent, and (b) frame
+  them together when both exist — e.g. *"here's the form to fill out [action], and the step-by-step
+  instructions [explainer]."* This framing logic is the answer-design counterpart to the data column;
+  specify it alongside the "surface the action source" item above.
 
 **Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
 but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;

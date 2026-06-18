@@ -20,6 +20,66 @@ surfacing half.
 > We can't surface the action source until we *carry* the action source. **Fix the data half first
 > (Layer 1), then the product half (answer design).**
 
+## How this runs across sessions (the baton-pass protocol)
+
+This doc is the **stable spine** — it persists across sessions and is the single source of truth for status
++ protocol. Work runs as a chain of single-phase sessions:
+
+1. **Start** a session by pasting that phase's **kickoff prompt** (a `notes/next_session_phaseN_*.md` file),
+   which points back at this doc.
+2. **Execute** the phase's **milestones** until the **Definition of Done (DoD)** is met.
+3. **Check in** with the owner at the phase's named **gates** (schema decisions, any paid golden run, any
+   push/deploy) — never blow through those.
+4. **Close the session:** when DoD is met, (a) update the **Status tracker** below, and (b) **write the next
+   phase's kickoff prompt** — informed by what was actually learned (we can't pre-write it; Phase 1's
+   findings shape Phase 2's prompt, etc.) — saved as `notes/next_session_phase{N+1}_*.md`.
+5. **Hand off:** tell the owner "Phase N closed; start Phase N+1 in a fresh session with `[prompt path]`."
+
+Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_planning_network.md`). Phases 2 and
+3 prompts are written at the *end* of Phases 1 and 2.
+
+## Status tracker
+
+| Phase | Session | State | Kickoff prompt | Next-prompt to write on close |
+|---|---|---|---|---|
+| 0 — groundwork | (this session) | ✅ done | — | — |
+| 1 — Planning Network teardown | next | ⏳ ready to start | `notes/next_session_phase1_planning_network.md` | Phase 2 prompt |
+| 2 — Layer 1 audit + action URLs | pending | ◻ blocked on P1 | (written at end of P1) | Phase 3 prompt |
+| 3 — AD v1.1 surfacing | pending | ◻ blocked on P2 | (written at end of P2) | — (chain ends) |
+
+## Milestones, Definition of Done & check-ins (per phase)
+
+**Phase 1 — Planning Network teardown.**
+- *Milestones:* (M1.1) enumerate the federal + provincial resource libraries + Professional Services
+  Directory + Benefits Wayfinder; (M1.2) read each resource page, follow internal + external links, capture
+  the gov **action URLs** they point to; (M1.3) **lessons** 4-lens teardown (answer-design / positioning /
+  UI / JTBD + Benefits Wayfinder competitive study); (M1.4) **lead-list** (candidate action URLs per program
+  · coverage gaps · provider-directory leads); (M1.5) resolve the directory in/out decision (#5 above).
+- *DoD:* lessons + lead-list committed; this tracker updated; **Phase 2 kickoff prompt written** (folding in
+  the lead-list + scope refinements).
+- *Check-in:* confirm the coverage-gap list + directory in/out with the owner before they harden into P2 scope.
+
+**Phase 2 — Layer 1 audit + action-URL propagation (new session).**
+- *Milestones:* (M2.1) audit table — all 95 programs × URL columns, explainer-vs-action, last_verified;
+  (M2.2) **schema decision** — add the `action_url`/`form_url` column, document in
+  `local_data_schema_decision.md`, register in `validate_data.py`; (M2.3) research + **verify each URL to the
+  live gov source** (Phase-1 leads + WebFetch / Chrome MCP for 403s); (M2.4) populate additively + validate;
+  (M2.5) **regenerate as the FINAL step**, confirm **store-only** (not wired into the served prompt → no
+  golden gate), commit.
+- *DoD:* column populated/validated/in-sync/committed; audit table + coverage notes committed; tracker
+  updated; **Phase 3 kickoff prompt written** (which programs got action URLs; the action-vs-explainer
+  framing cases).
+- *Check-ins:* (gate) **schema decision** (M2.2); (gate) **push** of the data.
+
+**Phase 3 — AD v1.1 surfacing (new session, owner-controlled).**
+- *Milestones:* (M3.1) confirm AD v1.1 items logged + on short-term roadmap; (M3.2) wire `action_url` into
+  the served context (`build_alpha_context.py`) + add the answer-design rules (surface action source ·
+  action-vs-explainer framing · one-link budget · don't-defer-action); (M3.3) **regenerate (final step)** →
+  served prompt changes; (M3.4) **golden validation** — owner-gated, affected-subset first, spend estimate
+  up front; (M3.5) if clean, push/deploy.
+- *DoD:* changes wired + golden-validated + pushed; chain complete.
+- *Check-ins:* (gate) **golden-run approval + spend estimate**; (gate) **push/deploy approval**.
+
 ## Phase 0 — already done (this session)
 
 - ✅ **CDB confirmed in Layer 1 and current.** `prog_cdb` (up to **$204.20/mo · $2,450/yr** for the 2026-27
@@ -118,14 +178,19 @@ Facebook research = separate parked stream (independent of this chain)
   changes; owner approval + spend estimate for any paid run.
 - **Not a source of truth** — same framing as the books: lessons + leads, not imports.
 
-## Open decisions for owner ratification
+## Ratified decisions (2026-06-18)
 
-1. **Phase 1 scoping:** its own session, or the front of the Phase 2 session? (Recommend: its own focused
-   session — it's a meaty teardown + crawl with standalone lessons.)
-2. **Action-source representation:** new `form_url`/`action_url` column vs. repoint `apply_url`? (Recommend:
-   a new typed column — additive, preserves the explainer link, cleanest for the surfacing logic.)
-3. **Surfacing now vs later:** do we wire the new column into the served prompt in Phase 2 (→ golden-gated),
-   or keep it additive-only until Phase 3? (Recommend: additive-only in Phase 2; surface in Phase 3 with the
-   answer-design changes, one golden gate.)
-4. **Provider directory:** is Planning Network's Professional Services Directory in scope for `local_resources`
-   enrichment, or out (it's a non-gov referral list)? (Apply [[disability-relevance-inclusion-rule]].)
+1. **Three separate, sequential sessions** — Phase 1, Phase 2, Phase 3 each run as their own session
+   (Phase 2 alone is too large to combine with Phase 1; Phase 3 is owner-controlled). They are chained by
+   the baton-pass protocol below.
+2. **Action source = a new additive column** (`action_url`/`form_url`). `apply_url` stays. A program may have
+   the action URL, the explainer, **both**, or neither — all valid. The "*both*" case creates an
+   answer-design need (reason which to surface + how to frame the pair) → logged as an AD v1.1 item.
+3. **Store-only in Phase 2; surface in Phase 3.** Phase 2 populates the column but does **not** wire it into
+   the served prompt (so no served-prompt change, no golden gate — like `means_test_rules.csv` today).
+   Phase 3 (the answer-design session) wires it in *and* adds the framing rules → one golden gate there.
+4. **Phase 3 is deferred but committed:** not done in this chunk. Its precondition is satisfied — all AD v1.1
+   items are **logged** in `answer_design.md`, and **AD v1.1 is on the short-term roadmap** (`roadmap.md`,
+   near-horizon). The actual prompt work happens later in its own owner-controlled session.
+5. **Still open — resolve *during* Phase 1:** is Planning Network's Professional Services Directory in scope
+   for `local_resources`, or out (non-gov referral list)? Apply [[disability-relevance-inclusion-rule]].
