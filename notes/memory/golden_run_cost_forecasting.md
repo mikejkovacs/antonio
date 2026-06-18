@@ -46,4 +46,16 @@ cap — check headroom before kicking one off; (2) the cap is a single point of 
 trips, users get errors until reset/raise; (3) `run_golden_tests.py --out <file>` lets a partial/blocked run be
 merged with a follow-up `--ids` run rather than re-paying for the whole suite.
 
+**UPDATE 2026-06-18 — the golden RUNNER now CACHES; real per-run cost dropped ~4×.** `run_golden_tests.py` now
+wraps the ~245K prefix in `cache_control` (the `cached_system` helper) on every call. Within a single run all
+calls share the *identical* prefix, so the first call writes the cache and the rest read at ~0.1× — and it logs
+cache hit-rate + a cost estimate. **Measured (full 34-scenario suite, 2026-06-17): $7.11 (v0.8.0) / $7.05 (v0.8.1),
+~97% cache hit; a 12-scenario / 16-call subset = $3.81, ~94% hit.** So the old "full suite ≈ $28–30" is now **≈ $7**,
+and per-question serving dropped from ~$1.09 to **~$0.20**. **Reconciles with the line-34 caveat:** caching helps
+*within* a run (shared unchanged prefix); it still does NOT help *across* prompt-edit iterations — each prompt change
+cold-rewrites the prefix on that run's first call (~$1.5 write), then warms again. Net: iterate-then-validate still
+pays one cold write per prompt change, but every run is ~4× cheaper. (Context also grew 212K → ~245K real tokens as
+Layer 1 + the prompt expanded — so re-measure per-call size with `count_tokens`, don't assume 212K.) The hard
+monthly cap (above) is now far less likely to trip on a full run.
+
 Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].

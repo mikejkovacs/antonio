@@ -194,8 +194,16 @@ residual, three-strikes governed; per [[prompt-iteration-ceiling]] more prose ha
   vSLM) + a strengthened guard. Full writeup: `voice_calibration_log.md` VC-4. **Owner decision pending.** This was
   the deferred A7 voice item; the run shows it's bigger than thought. *(Not a v1.0 behavior issue — separate voice
   residual.)*
-- **STILL TODO (small):** Test-3 CCC reframing (reword the must-have to reward proactive surfacing) was confirmed
-  for the run but not yet done; the A1 comparison-table scenario shipped as **Test 35**.
+- **Test-3 CCC reframing DONE 2026-06-18:** must-have reworded to reward proactively surfacing CCC as a
+  *separately*-applicable, DTC-independent credit + a bounded machine must-not penalizing the false "DTC unlocks
+  CCC" cascade. A1 comparison-table scenario shipped as **Test 35**.
+- **NEXT UP = AD v1.1, lead item: the VALUE PREVIEW** (ideated + spec'd 2026-06-17/18; `answer_design.md` →
+  "AD v1.1 — the Value Preview"). A bucketed "what's at stake" summary at the Discovery STOP point: 3 buckets
+  (form-of-help) × certainty tiers (guaranteed/allocated/waitlisted/means-tested) as **orthogonal axes** →
+  firm-floor + conditional-ceiling per bucket; tier-by-certainty (include all, label it; **surface the certainty,
+  don't just use it internally**); **ranges-quoted-not-computed** (summing conditional figures collides with the
+  banned-arithmetic rule). Precise totals gated on the new **F19 deterministic benefits-estimator service** (LLM
+  narrates a code-computed result). Downstream: an **F18 value/progress-bar** (with its criticisms logged).
 
 **Free-form generation + tone (Christine A., 2026-06-15):** a candidate answer-design capability —
 Antonio *drafts* the open-ended narrative answers forms demand ("describe how your child struggles")

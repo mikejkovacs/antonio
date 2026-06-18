@@ -78,6 +78,15 @@ certainty (include all, label certainty — don't exclude the uncertain); ranges
 long-term right answer); caveat wording must dodge the VC-4 "honest"-tic (the [[pre-send-check-over-prose]]
 discipline; exact wording TBD).
 
+**Open for the v1.1 build — surface the *certainty*, don't just use it internally (owner-flagged 2026-06-18).**
+The certainty tiers (guaranteed / allocated / waitlisted / means-tested) shape the floor/ceiling math *internally*;
+the open design question is **whether and how to make that certainty visible to the family per bucket** — a label,
+an ordering, "money you can count on" vs. "if you qualify" vs. "once you're off the waitlist" phrasing — so they
+understand not just the *amount* but *how sure / how soon* each piece is. **When we tackle the buckets, tackle the
+certainty-surfacing alongside** — it's the same decision, not a separate one. (Pairs with the bucket × certainty
+orthogonality above; the question is presentation, not data — the data already carries it via `acquisition_model`
++ the means-test flags.)
+
 **Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
 but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;
 "waiting" must render as a *complete* state, not failure). See the F18 roadmap entry for the full criticism.
