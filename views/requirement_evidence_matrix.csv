@@ -24,6 +24,7 @@ et_acsd_application_form,ACSD application form,application_action,P,,P,P,,,,,,,P
 et_oap_registration,OAP registration with AccessOAP,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
 et_mftd_assessment,Ontario Health atHome MFTD assessment,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
 et_henson_trust_deed,Henson Trust deed,legal_authority,P,,P,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
+et_iep_document,Individual Education Plan (IEP) document,application_action,P,,P,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3
 et_provincial_app_application,Application for an Accessible Parking Permit (Form SR-LV-129),application_action,P,,P,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3
 et_birth_certificate,Provincial birth certificate,identification,P,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_sin_record,SIN record or SIN card,identification,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,2
@@ -32,7 +33,6 @@ et_guardianship_order,Court order for guardianship of an adult,legal_authority,,
 et_consumer_receipts_invoices,Consumer receipts and invoices for eligible expenses,application_action,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_oap_core_funding_decision,OAP Core Clinical Services Funding decision,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_iprc_statement_of_decision,IPRC Statement of Decision,proof_of_disability,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
-et_iep_document,Individual Education Plan (IEP) document,application_action,P,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_ot_assessment_hvmp,Occupational therapist assessment for HVMP,functional_assessment,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,P,,,2
 et_ats_application_form,Hamilton ATS/DARTS registration application,functional_assessment,,,,,,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_property_assessment_notice,MPAC Property Assessment Notice,financial,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,P,2

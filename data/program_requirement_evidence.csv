@@ -497,3 +497,8 @@ prog_bswd,req_receipts_submission_reimbursement,et_consumer_receipts_invoices,tr
 prog_york_housing_stability,req_financial_eligibility,et_odsp_eligibility_letter,true,true,,,,,,,initial_application,high,Requires OW/ODSP receipt — ODSP eligibility is the disability hook / proof
 prog_york_housing_stability,req_financial_eligibility,et_ow_eligibility_letter,true,false,,,,,,,initial_application,high,Ontario Works receipt also qualifies
 prog_york_housing_stability,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,initial_application,high,York Region resident
+prog_sea,req_applicant_name,et_iep_document,true,true,,,,,,IEP document held by school,initial_application,high,
+prog_sea,req_applicant_dob,et_iep_document,true,true,,,,,,IEP document held by school,initial_application,high,
+prog_sea,req_proof_of_child_disability_functional_needs,et_psychoed_assessment,true,true,60,,,,,Submitted to school board as SEA claim documentation,assessment_phase,high,
+prog_sea,req_proof_of_child_disability_functional_needs,et_health_professional_disability_letter,true,false,12,,,,,Submitted to school board as SEA claim documentation,assessment_phase,high,
+prog_sea,req_proof_of_child_disability_functional_needs,et_iep_document,true,false,,,,,,Equipment need documented in the student IEP,initial_application,high,

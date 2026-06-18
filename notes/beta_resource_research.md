@@ -424,13 +424,22 @@ Health Care Consent Act); (b) the **D4 capacity decision-aid** queued into **AD 
   insurance/charity (e.g. Easter Seals) stacks on the ~25% co-pay (illustrative, non-gov figures). **SEA is
   a separate school-only, board-owned track** — only for a *distinct device used solely at school* that ADP
   won't fund. **They fund different things; no double-funding of the same item.**
-- **PENDING owner decision:** model SEA as a **full program row + a SEA↔ADP routing interaction** (basing
-  the routing on ADP's live "not for exclusive school use" boundary, since the SEA-side clause is currently
-  absent), **OR** capture it as **routing-knowledge only** (no standalone row, since families don't apply
-  directly). Recommend the former for completeness ([[model-programs-full-depth]]); either way the
-  ADP=person-owned/SEA=board-owned distinction and the "ADP-first for personal devices" routing are the
-  load-bearing facts. (2025-26 figures — $51.10/ADE, $200k base, $5k threshold — worth a final re-verify
-  before any row ships.)
+- **DONE (owner chose: full program row + routing).** Added **`prog_sea`** to `programs.csv` (board-
+  administered, board-owned, `program_type=education`, age 4–21, no cash to family, formula + claims-based
+  streams, no deductible) + the **`int_sea_adp_routing`** interaction (`kind=exemption`, the established
+  convention for non-overlap/coordination rows like `int_trillium_drug_mutually_exclusive_odb`) basing the
+  rule on ADP's live "not for exclusive school use" boundary, + **5 requirement/evidence joins** (IEP doc +
+  qualified-professional assessment, modelled to full depth off the `prog_iep` pattern). **Figures verified
+  against the current 2026-27 SEA Directives** (dated 2026-04-30): $200k base + $51.10/ADE for items <$5k;
+  claims-based ≥$5k before tax; **no deductible** (the "$800" in Appendix 2 is a stale template artifact).
+  Validation passes (95 programs · 75 interactions · 503 joins).
+- **⚠ This changed the served prompt** (`prog_sea` flows into `alpha_context`), and the frozen prompt's
+  coverage count was synced (94→95 programs / 45→46 federal-provincial / 74→75 interactions, per
+  [[prompt-coverage-sync]]). **Committed to main but NOT pushed.** Before push/deploy: an owner-gated golden
+  validation run ([[gated-opus-run-approval]]) — affected-subset (SEA/ADP/equipment-routing scenarios) is a
+  few dollars; full suite ≈ $28 ([[golden-run-cost-forecasting]]). The deferred coordination caveat: the
+  explicit SEA↔ADP duplicate-device clause is absent from the 2026-27 Directives — re-verify before
+  encoding deeper routing logic.
 
 ---
 

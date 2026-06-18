@@ -1295,7 +1295,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (94 rows)
+# programs (95 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -3891,6 +3891,33 @@ PROGRAMS
   confidence: high
   notes: York analog of Toronto's Housing Stabilization Fund (prog_toronto_housing_stabilization_fund) — the on-assistance (OW/ODSP) emergency housing fund, where ODSP receipt is the disability hook. Apply via a Housing Stability Worker (toll-free 1-888-256-1112; or Access York 1-877-464-9675, TTY 711). Once every two years; follow-up support up to 6 months. The non-assistance sibling (Homelessness Prevention Program) is generic low-income and deliberately NOT modelled per the disability-relevance inclusion rule. Surfaced in the Leah B. resource teardown. Verified (york.ca) 2026-06-16.
 
+--- prog_sea (Special Equipment Amount)
+  program_id: prog_sea
+  name: Special Equipment Amount
+  short_name: SEA
+  plain_language_summary: SEA is Ministry of Education funding that school boards use to buy equipment a student with special education needs requires to access learning - computers/software, and sensory, hearing, vision, personal-care, and physical-assist (e.g. mobility) equipment. Families do not apply directly: you raise the need with the school (special education resource teacher/principal), the board documents it in the student's IEP with a qualified-professional assessment, and the board claims the funding. The equipment is owned by the board and stays in the school system, though it can move with the student to a new board.
+  jurisdiction: provincial_on
+  administering_body: Ministry of Education (administered by local school boards)
+  program_type: education
+  acquisition_model: entitlement
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability|physical_disability|sensory|mental_health|any
+  diagnosis_gate_notes: No IPRC identification required; student must be receiving special education programs/services and the equipment must be documented in the student's current IEP. Claims-based items require an assessment from a qualified professional (e.g. psychologist, physician, OT, PT, SLP, audiologist).
+  typical_annual_value_notes: No cash to the family - funds equipment owned by the school board. Two streams: a formula component ($200,000 base per board + $51.10 x ADE) for items under $5,000 before tax, and a claims-based component for single items $5,000 or over before tax. No deductible. (2026-27 figures.)
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Education Act (Ontario); SEA Directives 2026-27 (Ministry of Education)
+  overview_url: https://www.ontario.ca/page/education-funding-school-boards-2026-2027
+  amount_url: https://www.ontario.ca/files/2026-05/edu-sea-directives-_2026-27-en-2026-04-30.pdf
+  eligibility_url: https://www.ontario.ca/files/2026-05/edu-sea-directives-_2026-27-en-2026-04-30.pdf
+  apply_url: https://www.ontario.ca/page/education-funding-school-boards-2026-2027
+  contact_url: https://www.ontario.ca/page/education-funding-school-boards-2026-2027
+  last_verified_date: 2026-06-18
+  confidence: high
+  notes: Added 2026-06-18 from beta-resource research (notes/beta_resource_research.md s6b). Board-administered, board-owned (contrast ADP = person-owned). No parent application - family raises the need with the school; board documents in IEP + qualified-professional assessment and claims. 2026-27 figures verified vs edu-sea-directives-_2026-27 (no deductible; the $800 in Appendix 2 is a stale template artifact). Routing: for a personal mobility device use ADP first (75%, or 100% on OW/ODSP/ACSD); SEA only for a distinct school-only device ADP will not fund - see int_sea_adp_routing.
+
 
 ==============================================================================
 REQUIREMENTS
@@ -5776,7 +5803,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (498 rows)
+# joins (503 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -10977,12 +11004,64 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   confidence: high
   notes: York Region resident
 
+--- prog_sea
+  program_id: prog_sea
+  requirement_id: req_applicant_name
+  evidence_type_id: et_iep_document
+  is_mandatory: true
+  is_primary: true
+  where_submitted: IEP document held by school
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_sea
+  program_id: prog_sea
+  requirement_id: req_applicant_dob
+  evidence_type_id: et_iep_document
+  is_mandatory: true
+  is_primary: true
+  where_submitted: IEP document held by school
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_sea
+  program_id: prog_sea
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_psychoed_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 60
+  where_submitted: Submitted to school board as SEA claim documentation
+  submission_stage: assessment_phase
+  confidence: high
+
+--- prog_sea
+  program_id: prog_sea
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: false
+  recency_required_months: 12
+  where_submitted: Submitted to school board as SEA claim documentation
+  submission_stage: assessment_phase
+  confidence: high
+
+--- prog_sea
+  program_id: prog_sea
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_iep_document
+  is_mandatory: true
+  is_primary: false
+  where_submitted: Equipment need documented in the student IEP
+  submission_stage: initial_application
+  confidence: high
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (74 rows)
+# interactions (75 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -12006,6 +12085,19 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-06-16
   confidence: high
   notes: 2026 cycle: applied Dec 20 2025–Jan 20 2026; draw late Jan; receipts due Mar 31 2026. Windowed annual program — high staleness risk. Freshness event-trigger for the §8 refresh sweep.
+
+--- int_sea_adp_routing (SEA vs ADP - school equipment vs personal device)
+  interaction_id: int_sea_adp_routing
+  name: SEA vs ADP - school equipment vs personal device
+  description: SEA (school boards, Ministry of Education) and ADP (Ministry of Health) fund different things and do not double-fund the same item. ADP funds a person's device for regular daily living used in all settings (incl. school) - the device is owned by the person, ADP pays 75% (100% if on OW/ODSP/ACSD), assessed by an ADP-registered OT/PT. SEA funds equipment used to access learning that is owned by the school board and stays in the school system; it covers a school-only device only where a personal/ADP device cannot feasibly serve at school. For a personal wheelchair/mobility device, route to ADP first; SEA is not an alternative for the personal device. ADP's own rule excludes devices for 'exclusive use in sports, school or work'.
+  programs_involved: prog_sea|prog_adp
+  kind: exemption
+  trigger: Family needs a device (e.g. wheelchair/mobility aid) for a student with a disability
+  consequence: Route the personal device to ADP first (person-owned, 75%/100% coverage, OT/PT authorizer); use SEA only for a distinct school-only device ADP will not fund (board-owned). No double-funding of the same item.
+  source_url: https://www.ontario.ca/files/2026-05/edu-sea-directives-_2026-27-en-2026-04-30.pdf
+  last_verified_date: 2026-06-18
+  confidence: high
+  notes: 2026-27 SEA Directives dropped the explicit SEA-ADP duplicate-device clause that was in the 2023-24 Guidelines; complementarity now rests on ADP's live 'not for exclusive use in sports, school or work' rule. Re-verify the coordination framing if encoding deeper logic.
 
 
 ==============================================================================
