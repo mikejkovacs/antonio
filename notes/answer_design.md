@@ -87,6 +87,35 @@ certainty-surfacing alongside** — it's the same decision, not a separate one. 
 orthogonality above; the question is presentation, not data — the data already carries it via `acquisition_model`
 + the means-test flags.)
 
+**Also queued for the next answer-design iteration (2026-06-18, from beta-resource research — see
+[`beta_resource_research.md`](beta_resource_research.md)):**
+
+- **Two distinct proactivity moves — keep them separate (don't conflate "cascade" with "surface").** Layer 1
+  audit (2026-06-18) confirms the data is correct and complete here, so this is purely answer behavior:
+  1. **Surface the *true* DTC cascade.** DTC approval genuinely unlocks **RDSP · CDB · CDB-child ·
+     CWB-disability · CDCP · HATC** (modelled via `gateway_program_id` + `int_dtc_unlocks_federal_cascade`).
+     When DTC is in play, proactively name what it opens — *"getting the DTC also makes you eligible
+     for…"*.
+  2. **Surface applicable-but-*independent* credits via proactivity — NOT as a cascade.** The **CCC** is
+     correctly modelled as **independent of DTC** (`int_ccc_eligibility_independent_of_dtc`), so it must
+     **not** be presented as "unlocked by DTC." The lesson from the canonical CCC case (below) is that CCC
+     should be surfaced because **it applies to this caregiver**, reasoning from their situation — *"separately,
+     you can also claim the Canada Caregiver Credit, regardless of the DTC."* The earlier shorthand "surface
+     the cascade" was imprecise: a true dependency (move 1) and an applicable-but-independent benefit (move
+     2) are different surfacing rules, and conflating them re-introduces the exact false-dependency the
+     generic LLMs made. *(Resolves the open framing question on Test 3 — reward proactivity, not a false
+     cascade.)*
+- **Capacity decision as a high-value proactive answer (new JTBD D4).** When the situation implies the
+  legal-capacity fork — an adult turning/over 18 who may not be able to grant a POA (the **catch-22**) —
+  surface the capacity decision-aid as a first-class answer: the **3×3 instrument×domain grid** (Continuing
+  POA for Property / POA for Personal Care / Guardianship × financial / health / personal-care), guardianship
+  honestly flagged **"last resort,"** plus the reassuring **Health Care Consent Act substitute-decision-maker
+  hierarchy** (next-of-kin can consent to *health* care without a formal appointment). Data backing exists
+  in `prog_sda_legal` (POAs + guardianship + capacity-to-grant + costs) — but it is **thin on the HCCA SDM
+  hierarchy, supported-decision-making's (non-statutory) status in Ontario, and microboards**; enriching it
+  is a verification-gated Layer 1 candidate (logged in `beta_resource_research.md` §6). High emotional
+  acuity (Leah B.'s live fork); only surface when applicable.
+
 **Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
 but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;
 "waiting" must render as a *complete* state, not failure). See the F18 roadmap entry for the full criticism.

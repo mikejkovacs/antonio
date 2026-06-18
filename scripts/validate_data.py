@@ -111,6 +111,7 @@ def main():
     _, _, diagnoses = load("diagnoses")
     _, _, local = load("local_resources")
     _, _, geo = load("geography_crosswalk")
+    _, _, mtr = load("means_test_rules")
 
     # primary-key uniqueness
     prog_ids = unique("programs", programs, "program_id")
@@ -120,6 +121,7 @@ def main():
     unique("diagnoses", diagnoses, "diagnosis_id")
     unique("local_resources", local, "resource_id")
     unique("geography_crosswalk", geo, "municipality")
+    unique("means_test_rules", mtr, "rule_id")
 
     # foreign keys
     check_fk("program_requirement_evidence", pre, "program_id", prog_ids, label="program")
@@ -129,6 +131,8 @@ def main():
     check_fk("local_resources", local, "administers_programs", prog_ids, pipe=True, label="program")
     check_fk("programs", programs, "gateway_program_id", prog_ids, label="gateway program")
     check_fk("evidence_types", evidence, "produced_by_enrollment_in_program_id", prog_ids, label="program")
+    check_fk("means_test_rules", mtr, "program_id", prog_ids, label="program")
+    check_fk("means_test_rules", mtr, "source_interaction_id", set(r["interaction_id"] for r in interactions), label="interaction")
 
     # is_mandatory consistency within a (program, requirement) pair
     grp = defaultdict(set)
@@ -160,10 +164,20 @@ def main():
     check_enum("program_interactions", interactions, "confidence", CONFIDENCE)
     check_enum("diagnoses", diagnoses, "maps_to_categories", DIAGNOSIS_CATS, pipe=True)
     check_enum("local_resources", local, "confidence", CONFIDENCE)
+    check_enum("means_test_rules", mtr, "rule_class", {
+        "asset_limit", "asset_exemption", "income_exemption", "income_clawback"})
+    check_enum("means_test_rules", mtr, "treatment", {
+        "counts_to_limit", "exempt", "partial_exempt", "clawback"})
+    check_enum("means_test_rules", mtr, "amount_unit", {"cad", "percent"})
+    check_enum("means_test_rules", mtr, "period", {
+        "monthly", "annual", "per_12_months", "lifetime", "one_time", "none"})
+    check_enum("means_test_rules", mtr, "basis", {
+        "per_benefit_unit", "per_member", "per_dependant", "none"})
+    check_enum("means_test_rules", mtr, "confidence", CONFIDENCE)
 
     counts = (f"{len(programs)} programs · {len(requirements)} requirements · {len(evidence)} evidence "
               f"· {len(pre)} joins · {len(interactions)} interactions · {len(local)} local resources "
-              f"· {len(diagnoses)} diagnoses · {len(geo)} geographies")
+              f"· {len(diagnoses)} diagnoses · {len(geo)} geographies · {len(mtr)} means-test rules")
 
     if errors:
         print(f"DATA VALIDATION FAILED — {len(errors)} error(s):", file=sys.stderr)

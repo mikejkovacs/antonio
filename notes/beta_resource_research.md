@@ -155,10 +155,12 @@ points. "Asset" = a step or the worksheet set. Page refs are approximate.*
   careful persona/copy evidence). The AG *recommends the Ministry produce the plain-language checklists +
   sample IPRC/IEP meeting questions Antonio could be.*
 - **SEA (Special Equipment Amount), ~$142M/yr.** School-board-administered equipment funding for students
-  with special-education needs — two streams (per-pupil computing; **claims-based non-computer**: sensory,
-  hearing, vision, personal-care, **physical-assists** — with an **$800 deductible**). *Physical-assists
-  may cover mobility aids* → **the wheelchair a beta family paid out-of-pocket for may have been claimable
-  via the school board.** Board-owned, portability rules apply. SIP (high-needs staffing) and BEA
+  with special-education needs — two streams (per-pupil formula for items <$5,000; **claims-based** for
+  items ≥$5,000 before tax, incl. sensory, hearing, vision, personal-care, **physical-assists**).
+  *Physical-assists may cover mobility aids* → **the wheelchair a beta family paid out-of-pocket for may
+  have been claimable** — but see §6b: the routing is **ADP-first** for a personal device, SEA only for a
+  school-only device. Board-owned, portability rules apply. **(NB: the 2023-24 PDF's $800 deductible was
+  abolished in 2024-25 — corrected facts in §6b.)** SIP (high-needs staffing) and BEA
   (board ABA + **after-school skills for ASD**) noted as context. (All → Layer 1 questions, §6.)
 
 ---
@@ -367,6 +369,68 @@ imports.*
     [[antonio-wedge-and-longterm-roadmap]] — these are the "good life" destination, not V1.
 16. **MPP escalation path** for stuck provincial programs (ODSP/Passport/home-care) — a D3 affordance +
     routing knowledge.
+
+---
+
+## 6b. Resolution log (2026-06-18) — owner-directed follow-up on the Tier-1 items
+
+*The owner reviewed the Tier-1 four; this records what was checked, decided, and done. Several flipped from
+"open question" to "already modelled — verify/refine" once checked against the live data.*
+
+**1 — DTC-as-gateway: RESOLVED, no data work.** Audit confirms the cascade is **complete and correct**:
+`prog_dtc.is_gateway=true`; `gateway_program_id==prog_dtc` on RDSP, CDB, CDB-child, CWB-disability, CDCP,
+HATC; CDB-adult **is** gated; **CCC is correctly modelled as independent** (`int_ccc_eligibility_independent_of_dtc`);
+QDT captured (`int_henson_can_elect_qdt`). The only lever is **answer behavior** (proactively surface the
+cascade *and*, separately, applicable-but-independent credits like CCC — not as a false cascade) → queued
+into **AD v1.1** ([`answer_design.md`](answer_design.md)). *(Minor data nit: `int_ccc_eligibility_independent_of_dtc`
+carries `kind=cascade`, a slight mislabel — it's a non-dependency fact; low-priority cleanup, not done.)*
+
+**2 — ODSP exemptions as structured rules: DONE.** Built `data/means_test_rules.csv` (13 ODSP rows:
+asset limits $40k/$50k/+$500-per-dependant; exemptions RDSP/residence/vehicle/tools/prepaid-funeral-$15k/
+Henson/$100k-cash-value-combined; income $1k/mo earnings exempt → 75% clawback; $10k/12-mo gift exemption),
+each carrying provenance to its source interaction + ontario.ca URL + verified date. Registered in
+`validate_data.py` (new enums + FKs); validation passes. **Additive + safe:** the generators read named
+tables (no glob), so the served golden-gated prompt + views are **byte-identical** — no golden run
+triggered. This is the **canonical source going forward**; the existing interaction prose is left intact as
+the *served* representation until the **retrieval model** consumes the structured fields (the owner's
+"ultimately" step). **Deferred + gated:** converging the two (regenerate served prose from the table /
+retrieval model reads the table) changes the served prompt → a future [[gated-opus-run-approval]] step.
+*(Schema-decision rationale logged here; consider a line in `local_data_schema_decision.md`.)*
+
+**3 — Capacity decision-aid + legal instruments: PARTLY RESOLVED.** Layer 1 **does** carry legal
+instruments (`prog_sda_legal` — Substitute Decisions Act: Continuing POA for Property + POA for Personal
+Care + Guardianship + capacity-to-grant + decision-specific capacity + cost ranges $0/$200-800/$2,500-10k+;
+OPGT as last resort). It covers the catch-22 at the core ("guardianship when the person can't make a POA")
+but is **thin on**: the **HCCA substitute-decision-maker hierarchy** (the "you may not need guardianship for
+health consent" reassurance), **supported decision-making's (non-statutory) status** in Ontario, and
+**microboards**. → (a) **Verification-gated enrichment candidate** for `prog_sda_legal` (verify against the
+Health Care Consent Act); (b) the **D4 capacity decision-aid** queued into **AD v1.1**.
+
+**4 — SEA: facts CORRECTED, modelling decision pending.** Owner confirmed SEA passes the
+[[disability-relevance-inclusion-rule]]. Research against **current** Ministry sources (2026-06-18)
+**overturned the stale priors** drawn from the 2023-24 PDF:
+- **The $800 deductible was ABOLISHED in 2024-25.** Current mechanic: per-pupil formula funds items
+  **<$5,000**; **claims-based** for items **≥$5,000 before tax**. *(Do not encode $800.)*
+- **The explicit SEA↔ADP "duplicate-device" coordination clause was DROPPED** from the 2024-25 Directives
+  (it lived in the superseded 2023-24 Guidelines). Complementarity still holds from **ADP's live rule**:
+  ADP devices are "**not for exclusive use in sports, school or work**" — so a school-only device is an ADP
+  exclusion.
+- **Initiation:** no parent-facing SEA application; the **board** is the funded/accountable party, but in
+  practice the **family must raise it** (via the SERT/teacher/principal) and the board assembles the
+  professional report + IEP entry and claims. **IPRC not required** (need documented in the IEP). Equipment
+  is **board-owned** (contrast ADP = person-owned); portability rules apply when the student changes boards.
+- **Routing model (verified):** for a personal wheelchair/mobility device → **ADP first** (pays 75%, or
+  **100% if the child is on OW/ODSP/ACSD**), via an ADP-registered **OT/PT** authorizer; private
+  insurance/charity (e.g. Easter Seals) stacks on the ~25% co-pay (illustrative, non-gov figures). **SEA is
+  a separate school-only, board-owned track** — only for a *distinct device used solely at school* that ADP
+  won't fund. **They fund different things; no double-funding of the same item.**
+- **PENDING owner decision:** model SEA as a **full program row + a SEA↔ADP routing interaction** (basing
+  the routing on ADP's live "not for exclusive school use" boundary, since the SEA-side clause is currently
+  absent), **OR** capture it as **routing-knowledge only** (no standalone row, since families don't apply
+  directly). Recommend the former for completeness ([[model-programs-full-depth]]); either way the
+  ADP=person-owned/SEA=board-owned distinction and the "ADP-first for personal devices" routing are the
+  load-bearing facts. (2025-26 figures — $51.10/ADE, $200k base, $5k threshold — worth a final re-verify
+  before any row ships.)
 
 ---
 
