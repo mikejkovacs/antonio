@@ -116,6 +116,33 @@ orthogonality above; the question is presentation, not data — the data already
   is a verification-gated Layer 1 candidate (logged in `beta_resource_research.md` §6). High emotional
   acuity (Leah B.'s live fork); only surface when applicable.
 
+**Also queued for v1.1 — URL / action-surfacing (2026-06-18, owner-directed).** Triggered by a live finding:
+a full landscape answer named "Form T2201 / DTC" but **linked nothing** — and even the link we *would* give
+is an explainer, not the form. Three answer-design items + one data dependency:
+
+- **Revisit the "one inline link per response" budget.** The current rule (`alpha_system_prompt.md` → *URL
+  citation strategy*: ~1 link/response, 2 max, none-at-end) means broad multi-program answers drop links
+  entirely. The most-applicable program (often DTC, the one-next-thing) should keep its link even in a long
+  answer. Decide a smarter budget — e.g. *always* link the lead/one-next-thing action, allow more in a
+  whole-landscape answer — without becoming a link wall.
+- **Revisit progressive disclosure deferring *actionable* detail into "want me to go deeper?".** The
+  progressive-disclosure shape pushes mechanics/steps into an offer-to-expand. Right for *explanatory*
+  depth — but the **action link + the one next step are not "depth," they're the point.** Don't defer the
+  thing the user acts on; keep the action inline even while trimming explanation.
+- **Surface the ACTION SOURCE, not just the explainer.** Antonio helps people *understand* — and once they
+  do, the job is to get them to where they *act*, faster. Today we link overview/how-to pages; we should
+  link the page where the next action happens (the actual form/application/portal), e.g. the **T2201 form
+  page itself**, not the "how to apply" article. *Depends on the data item below.*
+- **Layer 1 data dependency (audited 2026-06-18) — the action source is mostly NOT in Layer 1.** For DTC we
+  carry the *how-to-apply* page, not the T2201 form. Across all 95 programs, `apply_url` points to a direct
+  form/portal in only ~26 cases (**7 direct forms/PDFs + 19 apply/portal pages**); **≈73% (~69) point to
+  info/overview pages.** The 7 direct forms are almost all **Hamilton municipal PDFs** — the local-tier
+  onboarding captured real application forms; federal/provincial rows mostly point to explainers. →
+  **Layer 1 follow-up:** add the most action-proximate URL where it exists (likely a typed `form_url` /
+  `action_url` column, or disciplined repointing of `apply_url`), starting with high-traffic
+  federal/provincial programs (DTC→T2201, etc.); verify each against the live source before encoding
+  ([[layer-one-freshness-commitment]]). This is the data half; the three items above are the surfacing half.
+
 **Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
 but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;
 "waiting" must render as a *complete* state, not failure). See the F18 roadmap entry for the full criticism.
