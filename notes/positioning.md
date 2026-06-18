@@ -193,3 +193,21 @@ Treat as positioning fuel, not facts.*
   users — cf. Sophie P.) + the [[psychoeducational-assessment-wedge]]. Cite carefully and dated.
 - **The "blank line" proof point.** The single most-trusted disability-planning resource touches benefits
   in *one blank line* — "What provincial funding do you receive?" That blank line is Antonio's wedge.
+
+## 12. Planning Network teardown — positioning notes
+
+*Added 2026-06-18, from the Phase 1 teardown of `planningnetwork.ca`. Full analysis:
+[`planning_network_teardown.md`](planning_network_teardown.md). Positioning fuel, not facts.*
+
+- **Own the literal "action guide" slot.** On the most-credible non-gov source, "Action Guide" means a
+  *reflective explainer* — never an ordered, current, do-this-next artifact. That slot is **empty.** Antonio
+  is the ordered, dependency-aware, live-facts action guide that doesn't exist yet.
+- **Be the live + dated + cited source.** Their staleness is concrete: "LHIN" still listed as a live program
+  (dissolved 2021); dollar figures undated and uncited; links route to a legacy domain. The quarterly-
+  freshness commitment is a *demonstrable* trust wedge, not a claim ([[layer-one-freshness-commitment]]).
+- **Do NOT position on "disability benefits" or "for caregivers."** Prosper Canada's **Disability Benefits
+  Compass** already claims both, at scale, gov-funded. Position on what it lacks: **personalized multi-hop
+  reasoning + local/municipal depth + don't-over-apply + continuity (holding the thread).** Differentiation
+  must be *felt*, not asserted.
+- **"Free help exists — you don't pay a cut of your refund."** A borrowable trust message (the Free-DTC-
+  Support page); Antonio can be the triage layer that page punts.

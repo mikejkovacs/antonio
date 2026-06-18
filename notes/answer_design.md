@@ -301,6 +301,17 @@ arbitrary number.
 actually keep ([`resource_teardown_leah.md`](resource_teardown_leah.md)) and beta asks — examples to
 reach for, not a rigid menu. The "Asset N" tags point at that teardown.*
 
+> **More borrow-worthy patterns (2026-06-18, Planning Network teardown — see
+> [`planning_network_teardown.md`](planning_network_teardown.md) §A2/§A4):** the **"Impact on Other
+> Benefits" module** (proactively answer "will this hurt what I already get?" before asked — the
+> bidirectional value prop); the **"effects, not diagnosis"** DTC reframe + proactive **appeal-window**
+> mention on a denial; the **eligible-vs-excluded expense contrast** ("will this be reimbursed?"); the
+> **honest numbered timeline** with "this takes months" for waitlisted programs (the wait-time-clarity
+> item); the **honest disqualifier** ("not now if you're in crisis"); the **"doesn't belong to you yet"**
+> clawback gloss; and inline **max-dollar amount + official-link-per-benefit** (borrowed from the Disability
+> Benefits Compass competitor). The teardown also specs the **two-tier RDSP calculator + clawback-penalty**
+> shape for the F19 estimator.
+
 - **Orientation line / "here's where you are."** 1–2 sentences (or a tiny table) at the top, placing the
   person in the landscape and naming the focus. *When:* most answers; most valuable for the
   newly-diagnosed. *(Asset 1 spine; owner's grounding lesson 2026-06-16.)*

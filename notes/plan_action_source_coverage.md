@@ -43,8 +43,8 @@ Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_plannin
 | Phase | Session | State | Kickoff prompt | Next-prompt to write on close |
 |---|---|---|---|---|
 | 0 — groundwork | (this session) | ✅ done | — | — |
-| 1 — Planning Network teardown | next | ⏳ ready to start | `notes/next_session_phase1_planning_network.md` | Phase 2 prompt |
-| 2 — Layer 1 audit + action URLs | pending | ◻ blocked on P1 | (written at end of P1) | Phase 3 prompt |
+| 1 — Planning Network teardown | done 2026-06-18 | ✅ done | `notes/next_session_phase1_planning_network.md` | ✅ Phase 2 prompt written |
+| 2 — Layer 1 audit + action URLs | next | ⏳ ready to start | `notes/next_session_phase2_layer1_audit.md` | Phase 3 prompt |
 | 3 — AD v1.1 surfacing | pending | ◻ blocked on P2 | (written at end of P2) | — (chain ends) |
 
 ## Milestones, Definition of Done & check-ins (per phase)
