@@ -97,7 +97,14 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
   (Chris C., Lynn)
 - **Natural-language > forms.** "Just describe your situation" beat a dropdown mental model. (Chris C.)
-- **Positive reception is consistent** — all calls warm and curious, no skepticism yet.
+- **Positive reception is consistent** — all calls warm and curious, no skepticism yet. *(Strengthened by
+  Leah B.'s post-trial email, 2026-06-18 — the strongest hands-on endorsement so far: "FREAKING AMAZING…
+  game changer.")*
+- **NEW — caregivers of *adults*, not just children, are a large underserved segment.** Leah B. (parent of a
+  20-yo) explicitly flagged "such a lot of people who are caregivers not just [to] children, but to adults."
+  Our beta set skews parent-of-child, so this segment is under-represented in what we hear — but it's squarely
+  in scope (V1 serves Care Receivers ≤65) and may be under-emphasized in positioning. Worth probing in the
+  research session (JTBD + positioning) and watching for in future betas.
 - **The cost of not-knowing is concrete, not abstract.** Mike A.'s family paid out of pocket for a
   wheelchair a program (likely ADP) would have covered — realized only a year+ later. The "money left
   on the table" thesis, lived. (Mike A.)
@@ -127,6 +134,9 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - "They're scared of my son." — Leah B. (on GPs not knowing how to navigate his benefits/needs)
 - "Just make sure both of you don't get into a coma." — a lawyer to Leah B. (their guardianship dilemma:
   no good option once their non-verbal adult son can't grant POA)
+- "I think it's FREAKING AMAZING!!!!! Where were you 10 years ago?! … this is a game changer … this would
+  really help the community of caregivers in Ontario." — Leah B. (post-trial email, 2026-06-18 — strongest
+  hands-on endorsement yet)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*

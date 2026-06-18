@@ -1,5 +1,30 @@
 # Call note — Leah B. · caregiver · 2026-06-15
 
+## Post-trial email — first hands-on reaction (received 2026-06-18)
+*She went in and used the live product after the 2026-06-15 call. Verbatim:*
+
+> Hi Mike!
+> Thank you so much for giving me the chance to go and check it out… I just went in a little bit, but I wanna go
+> back and keep digging around because I think it's FREAKING AMAZING!!!!!
+> Where were you 10 years ago?!
+> Seriously this is incredible and there is such a need for it and there are such a lot of people who are
+> caregivers not just [to] children, but to adults.. This is a game changer
+> Thank you so much for doing this and I hope it continues to work out for you because this would really help the
+> community of caregivers in Ontario!
+> Oh sorry I'll let you know if I find anything odd or questionable or whatever but truly from what I've seen this
+> is phenomenal.
+>
+> Good luck with it!
+> Leah
+
+**Takeaways:** strongest **post-trial** validation yet ("FREAKING AMAZING," "game changer," "phenomenal," "where
+were you 10 years ago"). Two signals beyond raw enthusiasm: (1) she explicitly flags **caregivers of *adults*, not
+just children** as a large underserved group (she's a parent of a 20-yo — the segment our child-parent-heavy beta
+set under-represents); (2) she **volunteered to keep testing** and report "anything odd or questionable" → an
+engaged ongoing QA channel. *(Pulled to `_themes.md`.)*
+
+---
+
 - **Persona:** caregiver (parent)
 - **Call date:** 2026-06-15 (Mon), ~1:30 PM ET, ~45 min
 - **Who:** Leah B. — mother of **Neil**, age **20**, **Batten disease** (very rare — she believes only
