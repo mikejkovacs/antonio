@@ -161,3 +161,35 @@ get access and do it themselves than sit through "yet another webinar" to unlock
 - How much to foreground the long-term "build a good life" vision vs. the concrete benefits wedge at first contact?
 - Where the one-to-one voice meets the legal/disclaimer reality of unsupervised use (the shared link carries a light guardrail — see [[mvp-definition]]).
 - Eventual structure: this doc → a real go-to-market doc (audience segments, channels, funnel, positioning vs. adjacent tools like LifePlan HQ — see [[lifeplan-hq-empowering-ability]]).
+
+---
+
+## 11. Beta-resource research — what the valued books say about how to talk about Antonio
+
+*Added 2026-06-18, from the teardown of the resources beta caregivers point to (Safe & Secure 2025 + the
+2026 Auditor General special-ed audit). Full analysis: [`beta_resource_research.md`](beta_resource_research.md).
+Treat as positioning fuel, not facts.*
+
+- **The five "good life" pillars** (Safe & Secure): *authentic relationships · a place to call home ·
+  financial security · contribution · real choice.* Adopt as a framing lattice — **benefits sits under
+  "financial security,"** making explicit that benefits is the wedge, not the product. The most-valued
+  resource in this space barely touches benefits (one chapter, one blank line); its centre of gravity is
+  the continuity/"good life" space Antonio is heading toward — direct validation of the wedge→platform
+  thesis ([[antonio-wedge-and-longterm-roadmap]]).
+- **"Plan alongside the system, rather than depending on the system."** Near-verbatim Antonio posture —
+  borrow it.
+- **"Love is not enough" → mobilize.** Validate the effort, name the fear, then give one concrete next
+  step. Pair with **"an imperfect plan beats no plan"** and **"you don't have to do everything at once"** —
+  proven anti-overwhelm copy (extends [[reliability-over-polish]] + progressive disclosure).
+- **Vision before paperwork — but invert the friction.** The book makes you do vision work *then* hire
+  pros; Antonio surfaces the concrete "what you qualify for" immediately *and* holds the human vision.
+- **Complement, don't replace.** *"Paid service should supplement — not supplant."* Counters any "app
+  replaces the caseworker/family" read; the family/Circle is the constant, Antonio is the navigation they
+  lack.
+- **Auditor-General air cover.** A government auditor found Ontario parent guides written at
+  grade-12-to-grad-school reading level and the special-ed system hard *even for experts*, and that
+  families who can afford private assessments **jump the queue** ("inequities based on ability to pay").
+  Third-party proof of the navigation gap + the **equity-for-the-underserved** angle (our highest-value
+  users — cf. Sophie P.) + the [[psychoeducational-assessment-wedge]]. Cite carefully and dated.
+- **The "blank line" proof point.** The single most-trusted disability-planning resource touches benefits
+  in *one blank line* — "What provincial funding do you receive?" That blank line is Antonio's wedge.

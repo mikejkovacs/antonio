@@ -48,6 +48,49 @@ most families and carry the highest emotional weight.
 
 ---
 
+## Beta-resource research (2026-06-18) — what the valued books/PDFs add
+
+*From the teardown of the resources beta caregivers point to (Safe & Secure 2025 + the 2026 Auditor
+General special-ed audit). Full analysis: [`beta_resource_research.md`](beta_resource_research.md). These
+sharpen/add jobs; none is yet desk-validated against live product use.*
+
+**Meta-finding:** the single most-valued resource (Safe & Secure) is almost entirely about the
+**continuity / "good life"** space (E1, E2, N2 + the new jobs below), *not* benefits enumeration — benefits
+are one chapter, framed as instruments serving a vision. Strong field validation that the unmet,
+high-acuity jobs cluster in continuity, and that benefits is a wedge into that space, not the destination.
+
+**Sharpened:**
+- **A2 (16–21 transition)** — corroborated by an auditor: school transition planning is documented as
+  near-universally failing (88–96% of IEP transition goals unrelated to meaningful outcomes). Life-stage
+  (newly-diagnosed / into-adulthood / over-21) is a first-class **segmentation axis**, not just a job.
+- **E1 / E2 / N2** — proven to be *the* job of the most-valued resource (the 11 worksheets are a paper
+  Layer 2). New sub-need under E1/E2: **handoff discoverability** — capture isn't enough; the right person
+  must be able to *find* the record at the right moment ("my executor knows where these are kept").
+- **D1, N3, N5, N1, B3** — independently corroborated with concrete, borrowable patterns (DTC cascade;
+  ODSP asset/income exemptions; wait-expectation framing; strengths-before-deficits; the "25-word ask").
+
+**New job candidates (proposed):**
+- **D4 — "Help me decide who can make decisions for my adult."** Guardianship vs POA vs supported
+  decision-making — including the **capacity catch-22** (a POA needs the adult to have capacity to grant
+  it). High acuity, high stakes, *unserved* by the static resources (they hand over a clean 3×3
+  instrument×domain grid but stop at the catch-22). Validated by Leah B. + Safe & Secure Step 4. Distinct
+  from E1 — it's a present decision, not a bequest. **Layer 1 dependence:** legal/capacity instruments as
+  routing knowledge (verify whether modelled).
+- **B5 — "Review my plan on a cadence or after a life event."** Scheduled or change-triggered self-review
+  of the *stored* record (the worksheets' "date this, update annually or after a big change"). Between B4
+  (take-stock) and C1 (something-changed), but specifically of a persistent record → Layer 2 +
+  proactivity. **Acuity:** low/background. **Layer 1 dependence:** low; mostly Layer 2.
+- **(Continuity / long-game — beyond the V1 benefits wedge; log to roadmap, not V1):**
+  - **Plan the housing future** — myth-bust ("the government won't buy a home"), two-waitlists-now, the
+    ODSP board-and-lodging-vs-tenant lever, budget/options modelling.
+  - **Build / map a support network (Circle of Support)** — relationship-circles diagnostic +
+    friendship-gap detection. The "good life" thesis made concrete.
+  - **School-accommodation help (IEP / IPRC)** — what a good IEP looks like, meeting questions, knowing a
+    child can't be informally excluded/secluded without documentation + a return plan. The AG literally
+    recommends this tool. Adjacent to A2; school-side → a scope call.
+
+---
+
 ## Cluster A: Orientation jobs
 
 Shared shape: high cognitive load, low prior knowledge, high stakes, caregiver in degraded emotional state. The "one thing at a time, withhold the rest" pattern fits all of these.
