@@ -38,3 +38,6 @@ node_modules/
 # Research source material (copyrighted / large binaries — analyze, do not commit or redistribute)
 research/source_pdfs/*
 !research/source_pdfs/README.md
+
+# Transient golden-test subset output (the full-run baseline golden_test_results.json IS tracked)
+golden_test_results_subset.json
