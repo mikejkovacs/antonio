@@ -46,9 +46,25 @@ gate).**
   `notes/local_data_schema_decision.md`; register the column in `scripts/validate_data.py` (type/enum/FK as
   needed). **Confirm with the owner before populating.**
 - **M2.3 — Research + verify each URL to the live gov source.** Start from the Phase 1 lead-list (§B1 below),
-  then fill the rest. Use WebFetch; **Chrome MCP for Canada.ca (403s)** per [[chrome-mcp-for-canada-ca]].
-  Large — plan a **sub-agent fan-out** (per-jurisdiction or per-cluster) + a verification pass. Capture
-  `last_verified_date` for each.
+  then fill the rest. Capture `last_verified_date` for each. **Tool-path matters — pick deliberately
+  (learned this session):**
+  - **WebFetch first** for `ontario.ca`, municipal, and most non-`canada.ca` sources (works; e.g. Ontario
+    Health atHome + municipal housing fetched fine).
+  - **Chrome MCP for ALL `canada.ca` / `*.gc.ca` (they 403 WebFetch)** per [[chrome-mcp-for-canada-ca]] — this
+    is **not** a rare fallback: a large share of the federal action-URL leads (T2201, CDB apply + estimator,
+    CPP-D, the CRA/ESDC RDSP pages) are canada.ca, so **plan for Chrome MCP up front.**
+  - **Chrome MCP does interactive multi-step flows, now proven** (the DTC processing-time spike: select two
+    dropdowns → click → read result). Use it for any source behind dropdowns/JS, not just plain pages. The
+    DTC recipe + the wait-time tool-path map are in [`external_wait_time_sources.md`](external_wait_time_sources.md)
+    and the D10 section below — reuse them, don't re-derive.
+  - **⚠ Owner-assisted bootstrap + fan-out caveat.** Chrome MCP needs the owner's live browser
+    (`list_connected_browsers` → `select_browser` → `tabs_context_mcp`) — so it can't run headless and **a
+    sub-agent fan-out cannot share one browser session.** Therefore: **fan out the WebFetch-able verification**
+    (ontario.ca / municipal — per-jurisdiction or per-cluster sub-agents), but run the **canada.ca / interactive
+    verification in the MAIN session** against a single owner-bootstrapped browser, batched per program. Plan
+    the session so the Chrome block is one focused owner-in-the-loop stretch, not scattered.
+  - Agents/the session must **report fetchability per source** (WebFetch-OK · Chrome-needed · interactive) so
+    the freshness runbook (§8 Refresh; F3) records the right re-pull method for each URL.
 - **M2.4 — Populate additively + validate.** Add the action URL where it exists; run `validate_data.py`.
 - **M2.5 — Regenerate as the FINAL step.** Run `scripts/regenerate_artifacts.sh` ([[data-integrity-guard]]);
   **confirm store-only** (the new column must NOT flow into `alpha_context` / the served prompt → the served
@@ -180,5 +196,8 @@ served prompt → **golden-gated** (owner-approved run + spend estimate). Pull t
 
 - **(GATE) Schema decision** (M2.2) — confirm the column design with the owner before populating.
 - **(GATE) Push** of the data — owner approval per the session's push posture.
+- **(COORDINATION) Chrome-MCP verification block needs the owner's browser available** (canada.ca/`.gc.ca` +
+  any interactive source — see M2.3). It can't run headless and can't be fanned out across sub-agents, so plan
+  it as one owner-in-the-loop stretch; flag the owner before starting it.
 - If anything would make the new column flow into the served prompt, **STOP** — that converts this into a
   golden-gated change ([[gated-opus-run-approval]]); the ratified plan keeps Phase 2 store-only.
