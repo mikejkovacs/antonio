@@ -118,13 +118,22 @@ data-prep; their answer-behavior/surfacing counterparts are Phase 3. Verify-to-s
   for the top 5–10. Capture the figure **+ the published "last updated" + cadence**. Structural waitlist
   signal already lives in `acquisition_model`; **never fabricate a duration** where none is published (flag
   honestly). Sharper regional waits later = roadmap **F5**.
-  - **⚠ Readability/runbook requirement (tested 2026-06-18):** the CRA page is **WebFetch-403-blocked** (per
-    [[chrome-mcp-for-canada-ca]]) **AND interactive** (two dropdowns + a button) — so this refresh is **not**
-    a plain-fetch pull; it needs the **Chrome-MCP interactive path**, validated per-program, likely
-    owner-assisted. **Do a one-program DTC spike** (bootstrap Chrome → navigate → select the two dropdowns →
-    click "Show targeted processing time" → read value + last-updated) to capture and document the exact
-    click-path **before** this goes into the Layer-1 freshness runbook (runbook §8 Refresh; roadmap F3). The
-    research agents must report, per source, whether it's WebFetch-readable or needs the interactive path.
+  - **✅ Runbook recipe CONFIRMED (DTC Chrome-MCP spike, 2026-06-18).** The CRA page is **WebFetch-403-blocked**
+    (per [[chrome-mcp-for-canada-ca]]) **AND interactive**, but the **Chrome-MCP interactive path works
+    end-to-end.** Captured live: *Form T2201 → "up to **8 weeks**"; "Last updated on: 2026-06-12 | Updated
+    monthly."* **Recipe:** (1) `list_connected_browsers` → `select_browser` → `tabs_context_mcp{createIfEmpty}`
+    (owner-assisted bootstrap); (2) `navigate` to the URL; (3) `form_input` dropdown-1 = **`+ Benefits and
+    credits application and correspondence`** *(category option values carry a literal `+` prefix — match
+    exactly)*; (4) a second "Select an option" dropdown appears → `form_input` = **`Form T2201, Disability
+    Tax Credit Certificate`** *(some categories also reveal a "Date submitted" field; T2201 doesn't)*; (5)
+    click **"Show targeted processing time"** — there are ~87 hidden duplicate buttons, so click the **visible**
+    one by screenshot coordinate, not by ref; (6) `get_page_text` → read the Result value + "Last updated on:
+    DATE | Updated monthly." Fold this into the Layer-1 freshness runbook (runbook §8 Refresh; roadmap F3).
+  - **⚠ Per-program scope reality (from the spike):** under "Benefits and credits" the only items are CCB
+    application, CCB correspondence, and **T2201 DTC** — so this CRA tool covers **DTC but not** CDB-adult /
+    RDSP / provincial programs. Each of the top 5–10 needs its **own** source hunt (other CRA categories for
+    RDSP/pension plans; **ontario.ca** for provincial); expect several to have **no** published processing
+    time (flag honestly, don't fabricate).
 - **(D12) Value-Preview range-data readiness.** Confirm `typical_annual_value_low/high` (+ notes) are
   populated per program so Phase 3 can quote **grounded ranges** and **narrow the band** as user facts are
   learned (precise personalized $ stays deferred to the F19 estimator; banned-arithmetic discipline holds).
