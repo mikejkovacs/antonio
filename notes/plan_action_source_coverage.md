@@ -47,6 +47,13 @@ Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_plannin
 | 2 — Layer 1 audit + action URLs | next | ⏳ ready to start | `notes/next_session_phase2_layer1_audit.md` | Phase 3 prompt |
 | 3 — AD v1.1 surfacing | pending | ◻ blocked on P2 | (written at end of P2) | — (chain ends) |
 
+**Planning Network decision register feeds this chain.** Phase 1 produced
+[`planning_network_decisions.md`](planning_network_decisions.md) — 29 owner-ruled decisions. The
+**data/Layer-1** ones (D2, D10, D12, D-data-1…7) are folded into **Phase 2**; the **answer-design** ones
+(D3–D24, per bucket P3) are folded into **Phase 3** (Phase 3 = answer design, as the owner framed it). Future
+/ roadmap items (D1, D19, D23/F19, D25, D27, D29), a positioning pass (D19/D21/D22), and an early standalone
+(D26 — hands-on Compass teardown) sit outside this chain. See the register's *Resolutions & sequencing*.
+
 ## Milestones, Definition of Done & check-ins (per phase)
 
 **Phase 1 — Planning Network teardown.**

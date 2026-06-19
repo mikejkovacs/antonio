@@ -1,15 +1,76 @@
 # Planning Network teardown — decision register
 
-**Status:** open decisions, 2026-06-18. Companion to [`planning_network_teardown.md`](planning_network_teardown.md).
-Every learning / borrow-this / be-on-par / do-better-or-different takeaway from the teardown is pulled out
-here as an **explicit decision for the owner to make**. Biased to comprehensiveness — marginal ones are
-included and flagged. **No action taken on any of these yet** — this is the menu; the owner makes the call
-(do it / don't / and what the action is), then we route each accepted decision to its home (answer-design,
-positioning, roadmap, Layer 1 / Phase 2-3, or a new doc).
+**Status:** **RESOLVED 2026-06-18** — all 29 decisions ruled by the owner; resolutions + sequencing in the
+new section directly below. Companion to [`planning_network_teardown.md`](planning_network_teardown.md). The
+sections A–F below are the original **menu** (kept intact for traceability of source + rationale); the
+**Resolutions & sequencing** section is the authoritative record of what was decided and where it goes.
 
 **Legend (my recommendation, owner overrides):** ⭐ recommend YES · 🔸 recommend yes, lower confidence ·
 ❓ flagged-uncertain, worth a ruling · ⏸ recommend defer/park · ✅ already owner-decided (listed for
 completeness/traceability).
+
+---
+
+## Resolutions & sequencing (owner rulings, 2026-06-18)
+
+**Buckets:** **P2** = worked into the in-flight action-source plan *now*, Phase 2 (Layer 1 data) · **P3** =
+in-flight plan Phase 3 (answer design — runs *after* the data) · **FUT** = future / roadmap (beyond this
+chain) · **POS** = positioning pass · **STR** = strategy / early standalone. Rationale (owner): data- and
+Layer-1-understanding-centric decisions come in now because the in-flight plan *is* about improving Layer 1;
+answer-design improvements are downstream of better data, and **Phase 3 of the in-flight plan is answer
+design** — so the AD decisions are folded there.
+
+| # | Resolution | Nuance to preserve | Bucket |
+|---|---|---|---|
+| **D1** | YES — generate steps from requirements + apply-flow + LLM (option **a**) | Mostly grounded (requirements/apply data are real); only step *ordering* is LLM. Big enough to size as a roadmap capability. | **FUT** |
+| **D2** | YES — **structured** eligible/excluded spend catalog | Flexible funds (Passport, SSAH, Enhanced Respite, FMHC). Close the empty-SSAH gap. Representation decided at the P2 schema gate (M2.2). | **P2** |
+| **D3** | YES — be the triage layer to free human help | Depends on D-data-2 (navigator orgs, P2). | **P3** |
+| **D4** | YES — but as a **guardrail**, not info-gating | **Antonio is an education tool: answer an explicit ask regardless of applicability** (the guardianship/POA asker may be asking for a friend, to learn, or on a longer timescale — never deflect). "Guide elsewhere/not now" applies only to: (a) gentle *relevance/timing* framing, no judgment ("the DTC won't help with X **right now**" — not "the DTC isn't the right move"); (b) factual eligibility from *user-stated* facts ("based on the income you shared, you wouldn't be eligible for this one"); (c) genuine crisis-routing — **needs-validation** (uncertain the model navigates the nuance reliably). | **P3** |
+| **D5** | YES — "Impact on Other Benefits" module | Data exists (`program_interactions`, `means_test_rules`). | **P3** |
+| **D6** | YES — effects-not-diagnosis reframe | | **P3** |
+| **D7** | YES — proactive appeal/objection-window | Data dep: D-data-6 (P2). | **P3** |
+| **D8** | YES — retroactive/carry-forward window | Data dep: D-data-6 (P2). | **P3** |
+| **D9** | YES — eligible-vs-excluded contrast | Pairs with D2 (P2 data). | **P3** |
+| **D10** | YES — wait/processing-time honesty | Structural-yes (`acquisition_model` → "waitlisted, expect a long wait"); precise-number-**no**, flag honestly where absent, never fabricate. **BUT** CRA publishes *targeted processing times* (verifiable URL, updated monthly) → a **research-pass deliverable** for the top 5–10 programs (P2). Sharper regional waits later = roadmap **F5**. | **P2** (data) + **P3** (surfacing) |
+| **D11** | YES — plain-language jargon glosses | "Government grants/bonds become fully the beneficiary's after 10 years in the plan → open early, avoid early withdrawals, keep every dollar" (positive/timing, not clawback-threat). | **P3** |
+| **D12** | YES — grounded ranges in-answer now; precise personalized **deferred to F19** | **Merge into the AD v1.1 Value Preview** (firm floor + conditional ceiling, tier-by-certainty). Narrow the band as user facts are learned; never compute a phased/means-tested number in-answer (banned-arithmetic). | **P2** (range-data readiness) + **P3/AD v1.1** (surfacing) |
+| **D13** | YES — "challenges you may encounter" | Conditioned on the user's situation (vs Compass boilerplate). May need a "common challenges" knowledge field — flag for P2 sizing. | **P3** (+ poss. P2 data) |
+| **D14** | **SKIP** | F-Words framing — sector branding, low stakes. | — |
+| **D15** | YES — surface ODSP Determination Package | Data already present. | **P3** |
+| **D16** | **SKIP** | Peer-example vignettes — sourcing/authenticity risk. | — |
+| **D17** | YES — "what you do / what they do" two-list | For services. | **P3** |
+| **D18** | YES to gov source · **NO** last-verified date in-answer | Keep `last_verified_date` internal (drives quarterly freshness; not shown to user). | **P3** |
+| **D19** | YES — own the action-guide slot via *service-holds-the-list* + a **"Generate Action Guide" affordance** | Resolves the to-do-list tension: we hold the ordered plan in the background, surface the one-next-thing + the full guide *on request* — available & visibly managed, not imposed. Both positioning *and* a UI affordance. | **FUT** (UI) + **POS** |
+| **D20** | CONFIRM — light **inline linked source**; date internal-only | Hyperlinked program/source title (Christine A. "knew why I was clicking"), not a date stamp / footnote wall. (Settled jointly with D18.) | **P3** |
+| **D21** | CONFIRM — caregiver/disability framing = **communicated table-stakes, not the differentiator** | Differentiate on **speed · care/quality · ease of use · unmatched comprehensiveness + depth + reasoning**. | **POS** |
+| **D22** | CONFIRM — simplify to **"free help exists, and you can get it here"** | Drop "don't pay a cut" (assumes the user knows DTC mills; faintly negative). Surface only when the need arises. | **POS** |
+| **D23** | YES — F19 two-tier estimator + **clawback-penalty** | Reegan "killer feature" = year-by-year *what you forfeit if you withdraw early* ("$3 clawed back per $1"). | **FUT (F19)** |
+| **D24** | CONFIRM — **ask-age discovery rule**, not a child/adult UI gate | Age is the highest-leverage ask-early fact (gates ODSP 18+, ACSD/SSAH <18, DSO 18+, transition cliff). Add age alongside income in the "core upfront questions." Moves out of UI, into answer design. | **P3** |
+| **D25** | DEFER but logged — guided next-step tiles | Added evidence for a future guided-next-step affordance. | **FUT (logged)** |
+| **D-data-1** | YES — Independent Facilitation (via OIFN) | Program-row vs routing decided in P2. | **P2** |
+| **D-data-2** | YES — free-help navigator orgs (verify ON catchment) | | **P2** |
+| **D-data-3** | YES — action-source URLs per program (`action_url`) | Already core P2. | **P2** |
+| **D-data-4** | YES — re-verify our URLs on legacy hosts | | **P2** |
+| **D-data-5** | YES — LHIN → Ontario Health atHome naming check | | **P2** |
+| **D-data-6** | YES — audit/fill appeal + retroactive windows | Backs D7/D8. | **P2** |
+| **D-data-7** | YES — Determination-Package coverage spot-check | Backs D15. | **P2** |
+| **D26** | YES — hands-on Compass teardown, **do early** | Standalone near-term research (parallel to P2); informs later decisions. | **STR (early)** |
+| **D27** | FLAG strategic — log as a distribution channel | Home: [`roadmap.md`](roadmap.md) idea-bank, tied to the professional-facing direction ([[antonio-wedge-and-longterm-roadmap]]). | **FUT (idea-bank)** |
+| **D28** | NO to "par via per-annotation" — refined: **par is the floor; win by reasoning more accurately over the data** | A guiding principle for P3 answer design, not a task. | principle → **P3** |
+| **D29** | DEFER but logged — revisit shareable-link bet | Revisit post-beta with real awareness/discovery signal. | **FUT (logged)** |
+
+**Sequencing summary**
+- **Into the in-flight plan NOW — Phase 2 (Layer 1 data):** D2, D10 (processing-time research pass), D12
+  (range-data readiness), D-data-1…7. *(Already folded into the Phase 2 kickoff —
+  [`next_session_phase2_layer1_audit.md`](next_session_phase2_layer1_audit.md).)*
+- **In-flight plan — Phase 3 (answer design), candidates to fold into its kickoff (written at end of P2):**
+  D3, D4, D5, D6, D7, D8, D9, D10 (surfacing), D11, D12 (Value Preview), D13, D15, D17, D18, D20, D24;
+  guided by the D28 principle.
+- **Future / roadmap:** D1 (step-walkthrough capability), D19 (action-guide affordance/UI), D23 (F19),
+  D25, D27, D29.
+- **Positioning pass:** D19 (positioning facet), D21, D22.
+- **Strategy / early standalone:** D26 (do early, parallel to P2).
+- **Closed-no:** D14, D16.
 
 ---
 

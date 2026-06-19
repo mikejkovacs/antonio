@@ -92,6 +92,33 @@ agencies, etc.). Two confirmed additions to consider in Phase 2 (apply [[disabil
 
 *Out of scope:* the broad Professional Services Directory stays OUT (routing knowledge only; M1.5 resolved).
 
+## Additional data decisions folded in (Planning Network register, owner-ruled 2026-06-18)
+
+*From [`planning_network_decisions.md`](planning_network_decisions.md) → Resolutions, bucket **P2**. These are
+data-prep; their answer-behavior/surfacing counterparts are Phase 3. Verify-to-source, additive, store-only.*
+
+- **(D2) Eligible/excluded spend catalog for flexible funds** — model where Passport / SSAH / Enhanced
+  Respite / FMHC dollars **can and cannot** be spent (the "I have the money, now what?" job). Today: broad
+  prose for Passport, **empty for SSAH**, no structured catalog. Owner ruled **structured**. Decide the
+  representation at the **schema gate (M2.2)** and size it — could be a new table or structured fields; if
+  large, it may split into its own data follow-on rather than block the action-URL work.
+- **(D10) Processing/wait-time research pass — top 5–10 programs.** CRA *does* publish targeted processing
+  times (not an API, but a verifiable, monthly-updated page): at
+  `https://www.canada.ca/en/revenue-agency/corporate/contact-information/check-cra-processing-times.html`
+  → select **Benefits → T2201 (DTC) → Show Targeted Processing Time** → e.g. *"8 weeks; last updated
+  June 12 2026; updated monthly."* Do a research pass for the highest-traffic programs, **verify to source**,
+  capture the figure **+ the published "last updated" + cadence**. Structural waitlist signal already lives in
+  `acquisition_model`; **never fabricate a duration** where none is published (flag honestly). Sharper
+  regional waits later = roadmap **F5**.
+- **(D12) Value-Preview range-data readiness.** Confirm `typical_annual_value_low/high` (+ notes) are
+  populated per program so Phase 3 can quote **grounded ranges** and **narrow the band** as user facts are
+  learned (precise personalized $ stays deferred to the F19 estimator; banned-arithmetic discipline holds).
+- **(D-data-6) Appeal / retroactive windows.** Audit + fill, per program, the **appeal/objection window**
+  (e.g. DTC 90-day notice of objection) and the **retroactive / carry-forward window** (DTC up-to-10-yrs,
+  RDSP carry-forward, ACSD, etc.). Backs the Phase 3 proactive-surfacing rules (D7/D8).
+- **(D-data-7) Determination-Package coverage spot-check.** Confirm the gating medical artifact is modeled for
+  each program that needs one (ODSP Disability Determination Package is present; spot-check the rest). Backs D15.
+
 ## Also re-verify while in the data (cheap freshness wins)
 
 - **LHIN → Ontario Health atHome** naming is current in our rows (Planning Network still lists "LHIN" live).
@@ -105,6 +132,17 @@ committed; **store-only confirmed** (no served-prompt change, no golden run trig
 updated; and **write `notes/next_session_phase3_ad_surfacing.md`** — the Phase 3 kickoff — noting which
 programs got action URLs and the action-vs-explainer framing cases (the "both" rows). Then tell the owner
 Phase 2 is closed and how to start Phase 3.
+
+**Phase 3 must also fold in the answer-design decisions** from the Planning Network register
+([`planning_network_decisions.md`](planning_network_decisions.md) → bucket **P3**): D3 (triage to free help),
+D4 (the education-not-gating *guardrail* — answer explicit asks regardless of applicability; relevance/timing
+framing only), D5 (Impact-on-Other-Benefits module), D6 (effects-not-diagnosis), D7/D8 (surface appeal +
+retroactive windows), D9 (eligible-vs-excluded), D10 (wait/processing-time surfacing), D11 (plain-language
+glosses), D12 (Value-Preview ranges — merges into AD v1.1), D13 (challenges-you-may-hit), D15 (ODSP
+Determination Package), D17 (what-you-do/what-they-do), D18+D20 (cite gov source, light inline linked source,
+**no** last-verified date in-answer), D24 (ask-age discovery rule) — all guided by D28 (par is the floor; win
+by reasoning more accurately over the data). Each lands as a prompt rule + golden scenario; these touch the
+served prompt → **golden-gated** (owner-approved run + spend estimate). Pull the exact specs from the register.
 
 ## Check-ins (gates — do not blow through)
 
