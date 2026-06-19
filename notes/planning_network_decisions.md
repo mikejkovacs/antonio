@@ -22,7 +22,7 @@ design** — so the AD decisions are folded there.
 
 | # | Resolution | Nuance to preserve | Bucket |
 |---|---|---|---|
-| **D1** | YES — generate steps from requirements + apply-flow + LLM (option **a**) | Mostly grounded (requirements/apply data are real); only step *ordering* is LLM. Big enough to size as a roadmap capability. | **FUT** |
+| **D1** | YES — generate steps from requirements + apply-flow + LLM (option **a**) | Mostly grounded (requirements/apply data are real); only step *ordering* is LLM. **D26 lowered the bar:** the Compass "steps" are a *yes/no progress-checklist wizard*, not rich prose — so the target is a **personalized progress checklist**, cheaper than first framed. Validate our Layer 1 RDSP dependency graph against their 12-step sequence. Still roadmap-sized. | **FUT** |
 | **D2** | YES — **structured** eligible/excluded spend catalog | Flexible funds (Passport, SSAH, Enhanced Respite, FMHC). Close the empty-SSAH gap. Representation decided at the P2 schema gate (M2.2). | **P2** |
 | **D3** | YES — be the triage layer to free human help | Depends on D-data-2 (navigator orgs, P2). | **P3** |
 | **D4** | YES — but as a **guardrail**, not info-gating | **Antonio is an education tool: answer an explicit ask regardless of applicability** (the guardianship/POA asker may be asking for a friend, to learn, or on a longer timescale — never deflect). "Guide elsewhere/not now" applies only to: (a) gentle *relevance/timing* framing, no judgment ("the DTC won't help with X **right now**" — not "the DTC isn't the right move"); (b) factual eligibility from *user-stated* facts ("based on the income you shared, you wouldn't be eligible for this one"); (c) genuine crisis-routing — **needs-validation** (uncertain the model navigates the nuance reliably). | **P3** |
@@ -31,7 +31,7 @@ design** — so the AD decisions are folded there.
 | **D7** | YES — proactive appeal/objection-window | Data dep: D-data-6 (P2). | **P3** |
 | **D8** | YES — retroactive/carry-forward window | Data dep: D-data-6 (P2). | **P3** |
 | **D9** | YES — eligible-vs-excluded contrast | Pairs with D2 (P2 data). | **P3** |
-| **D10** | YES — wait/processing-time honesty | Structural-yes (`acquisition_model` → "waitlisted, expect a long wait"); precise-number-**no**, flag honestly where absent, never fabricate. **BUT** CRA publishes *targeted processing times* (verifiable URL, updated monthly) → a **research-pass deliverable** for the top 5–10 programs (P2). Sharper regional waits later = roadmap **F5**. | **P2** (data) + **P3** (surfacing) |
+| **D10** | YES — wait/processing-time honesty | Structural-yes (`acquisition_model` → "waitlisted, expect a long wait"); precise-number-**no**, flag honestly where absent, never fabricate. CRA publishes *targeted processing times* (updated monthly) → a **research-pass deliverable** for the top 5–10 programs; **the CRA/DTC URL is one example — find the equivalent source per program**. **Readability/runbook check (2026-06-18): the CRA page is WebFetch-403-blocked AND interactive (two dropdowns + a button) → the refresh needs the Chrome-MCP interactive path, validated per-program, likely owner-assisted. Run a DTC spike to capture the click-path BEFORE committing it to the freshness runbook** ([[chrome-mcp-for-canada-ca]]; ties to the runbook §8 Refresh, roadmap F3). Sharper regional waits later = roadmap **F5**. | **P2** (data) + **P3** (surfacing) |
 | **D11** | YES — plain-language jargon glosses | "Government grants/bonds become fully the beneficiary's after 10 years in the plan → open early, avoid early withdrawals, keep every dollar" (positive/timing, not clawback-threat). | **P3** |
 | **D12** | YES — grounded ranges in-answer now; precise personalized **deferred to F19** | **Merge into the AD v1.1 Value Preview** (firm floor + conditional ceiling, tier-by-certainty). Narrow the band as user facts are learned; never compute a phased/means-tested number in-answer (banned-arithmetic). | **P2** (range-data readiness) + **P3/AD v1.1** (surfacing) |
 | **D13** | YES — "challenges you may encounter" | Conditioned on the user's situation (vs Compass boilerplate). May need a "common challenges" knowledge field — flag for P2 sizing. | **P3** (+ poss. P2 data) |
@@ -68,8 +68,9 @@ design** — so the AD decisions are folded there.
   guided by the D28 principle.
 - **Future / roadmap:** D1 (step-walkthrough capability), D19 (action-guide affordance/UI), D23 (F19),
   D25, D27, D29.
-- **Positioning pass:** D19 (positioning facet), D21, D22.
-- **Strategy / early standalone:** D26 (do early, parallel to P2).
+- **Positioning pass:** D19 (positioning facet), D21, D22. ✅ **applied** to [`positioning.md`](positioning.md) §12 (2026-06-18).
+- **Strategy / early standalone:** D26 (do early, parallel to P2). ✅ **done** — hands-on Compass teardown
+  in [`planning_network_teardown.md`](planning_network_teardown.md) §A3.1 (2026-06-18).
 - **Closed-no:** D14, D16.
 
 ---

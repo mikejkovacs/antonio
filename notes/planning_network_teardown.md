@@ -222,6 +222,60 @@ off at the gov-site door** — no form-help, no caseworker-brief, no one-click j
 thread + don't-over-apply + a dated/sourced estimator**. Borrow their inline max-dollar, "challenges you may
 encounter," and peer examples — but deliver them *conditioned on the user's situation*, not as boilerplate.
 
+### A3.1 Disability Benefits Compass — hands-on teardown (D26, 2026-06-18)
+
+*Deep WebFetch crawl of the live tool (the outside-in study above was structural; this went into the actual
+content). Verbatim where reachable. Competitor — capture leads/lessons, not facts.*
+
+**Structure.** Every benefit follows the same 6-section skeleton: **Introduction → Eligibility → Apply →
+After you apply → FAQ → Resources.** Critically, the "Apply" section is a **yes/no progress-checklist
+wizard** — each step is a *question about your progress* (Yes / No / "I'm not sure" branches), **not rich
+instructional prose**. The explanatory content lives in the step-detail + After-you-apply pages.
+
+**Verbatim step lists (the "granularity" — note it's a progress tracker, not a how-to):**
+- **DTC (5):** have T2201 → filled Part A → asked practitioner for Part B → sent to CRA → done.
+- **CPP-D (6):** have form → filled it → filled medical-report §1–2 → practitioner filled §3–9 → sent to
+  Service Canada → done.
+- **RDSP (12)** — *the valuable one; encodes cross-program sequencing:* resident? → SIN? → **DTC-approved?** →
+  **tax returns filed?** → chosen institution → chosen holder → opened RDSP → aware of other benefits? →
+  chosen investments → **will updated?** → protect/manage → done.
+- **CDB (3+):** received 6-digit code letter → completed form → submitted to Service Canada → done.
+- **ODSP (9)** — *exactly the owner's examples:* all family members present → collected all info → entered
+  personal info → ODSP reviewed → met office to sign/verify → met financial eligibility → submitted
+  **Disability Determination Package** → DDP reviewed → approved.
+
+**"Challenges you may encounter" — advertised but DEFERRED to the denial/after stage**, not surfaced at the
+decide-to-apply moment. The only universal up-front heads-up: *"You will need a doctor and/or medical
+professional to fill in the medical forms…"* The real candor lives in After-you-apply → denial reasons,
+verbatim e.g. DTC: *"incomplete information… Some doctors are not familiar with the eligibility criteria"*;
+CPP-D: decisions take *"up to 8 months,"* denial if not "severe and prolonged" or *"insufficient
+contributions (minimum 4 of 6 years required)."* **Antonio's win (sharpens D13): surface the snag BEFORE the
+user invests effort, not after denial.**
+
+**Peer/advocate examples — advertised but NOT reachable in static HTML** (likely JS, or aspirational). The
+"advocate" content that exists is *referral lists* (PovNet, DABC, Plan Institute), not stories. They
+**under-deliver** here → validates the D16 skip and is a potential Antonio differentiator if we ever do it well.
+
+**Action URLs — strong on APPEAL/denial, weak on PRIMARY application** (mirrors our own gap, and is an edge
+to beat). New leads for Phase 2: RDSP **Bond application EMP5608**
+(`catalogue.servicecanada.gc.ca/content/EForms/en/Detail.html?Form=EMP5608`); ODSP **Internal Review form**
+`forms.mgcs.gov.on.ca/en/dataset/006-2878`; Social Benefits Tribunal `tribunalsontario.ca/sbt/`; SST
+`sst-tss.gc.ca`. **No T2201, no ODSP online-apply, no CDB portal surfaced** — even the incumbent doesn't
+carry the action source.
+
+**Their current dollar figures (freshness benchmark; verify-candidates, not imports):** DTC max ~$10,138
+(2025); ODSP up to ~$1,408/mo single; CPP-D max ~$1,538.67 (2023); RDSP up to ~$90k grants/bonds.
+
+**Fetchability verdict (for a competitor-monitoring cadence):** the Compass's *substantive* content
+(benefits, eligibility, steps, denial guidance, action URLs) is **server-rendered → WebFetch-automatable**.
+The general Wayfinder **questionnaire** and any **peer-story** content are **JS-only → need a Chrome pass**.
+Quarterly WebFetch is sufficient to monitor content/amount/URL drift.
+
+**Decision feedback:** **D1** — the bar is a *personalized yes/no progress checklist*, not generated prose
+(cheaper than first framed); validate our **Layer 1 RDSP dependency graph** against their 12-step sequence.
+**D13** — surface challenges up-front. **Phase 2 lead-list** — add EMP5608 + 006-2878 + the appeal/tribunal
+URLs.
+
 ### A4. BORROW THIS / IMPROVE ON THIS *(quick reference)*
 
 **BORROW:** the "Impact on Other Benefits" clawback module · "effects not diagnosis" + proactive appeal

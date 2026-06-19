@@ -75,7 +75,15 @@ gate).**
 - Cross-program supports: Service Canada office locator `offices.service.canada.ca/en/Search`; CRA
   processing-times checker.
 
-*Full table + the legacy-host list: [`planning_network_teardown.md`](planning_network_teardown.md) §B1.*
+**New leads from the D26 Compass teardown (appeal/secondary action forms):** RDSP **Bond application
+EMP5608** (`catalogue.servicecanada.gc.ca/content/EForms/en/Detail.html?Form=EMP5608`); ODSP **Internal
+Review form** `forms.mgcs.gov.on.ca/en/dataset/006-2878`; Social Benefits Tribunal `tribunalsontario.ca/sbt/`;
+SST `sst-tss.gc.ca`. (Note: even the Compass surfaces **no** T2201 / ODSP online-apply / CDB portal — the
+primary action source is an edge to win, not copy.) Also **validate our Layer 1 RDSP dependency graph**
+against the Compass's 12-step sequence (resident → SIN → DTC-approved → tax-filed → institution → holder →
+open → other-benefits → invest → will).
+
+*Full table + the legacy-host list: [`planning_network_teardown.md`](planning_network_teardown.md) §B1 + §A3.1.*
 
 ## Coverage-gap work folded in (owner-confirmed 2026-06-18)
 
@@ -103,13 +111,20 @@ data-prep; their answer-behavior/surfacing counterparts are Phase 3. Verify-to-s
   representation at the **schema gate (M2.2)** and size it — could be a new table or structured fields; if
   large, it may split into its own data follow-on rather than block the action-URL work.
 - **(D10) Processing/wait-time research pass — top 5–10 programs.** CRA *does* publish targeted processing
-  times (not an API, but a verifiable, monthly-updated page): at
+  times (not an API, but a monthly-updated page): at
   `https://www.canada.ca/en/revenue-agency/corporate/contact-information/check-cra-processing-times.html`
   → select **Benefits → T2201 (DTC) → Show Targeted Processing Time** → e.g. *"8 weeks; last updated
-  June 12 2026; updated monthly."* Do a research pass for the highest-traffic programs, **verify to source**,
-  capture the figure **+ the published "last updated" + cadence**. Structural waitlist signal already lives in
-  `acquisition_model`; **never fabricate a duration** where none is published (flag honestly). Sharper
-  regional waits later = roadmap **F5**.
+  June 12 2026; updated monthly."* **The CRA/DTC URL is ONE example — find the equivalent source per program**
+  for the top 5–10. Capture the figure **+ the published "last updated" + cadence**. Structural waitlist
+  signal already lives in `acquisition_model`; **never fabricate a duration** where none is published (flag
+  honestly). Sharper regional waits later = roadmap **F5**.
+  - **⚠ Readability/runbook requirement (tested 2026-06-18):** the CRA page is **WebFetch-403-blocked** (per
+    [[chrome-mcp-for-canada-ca]]) **AND interactive** (two dropdowns + a button) — so this refresh is **not**
+    a plain-fetch pull; it needs the **Chrome-MCP interactive path**, validated per-program, likely
+    owner-assisted. **Do a one-program DTC spike** (bootstrap Chrome → navigate → select the two dropdowns →
+    click "Show targeted processing time" → read value + last-updated) to capture and document the exact
+    click-path **before** this goes into the Layer-1 freshness runbook (runbook §8 Refresh; roadmap F3). The
+    research agents must report, per source, whether it's WebFetch-readable or needs the interactive path.
 - **(D12) Value-Preview range-data readiness.** Confirm `typical_annual_value_low/high` (+ notes) are
   populated per program so Phase 3 can quote **grounded ranges** and **narrow the band** as user facts are
   learned (precise personalized $ stays deferred to the F19 estimator; banned-arithmetic discipline holds).

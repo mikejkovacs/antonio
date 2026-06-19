@@ -197,17 +197,29 @@ Treat as positioning fuel, not facts.*
 ## 12. Planning Network teardown — positioning notes
 
 *Added 2026-06-18, from the Phase 1 teardown of `planningnetwork.ca`. Full analysis:
-[`planning_network_teardown.md`](planning_network_teardown.md). Positioning fuel, not facts.*
+[`planning_network_teardown.md`](planning_network_teardown.md) + the decision register
+([`planning_network_decisions.md`](planning_network_decisions.md)). Positioning fuel, not facts. Owner-ruled
+items below carry their decision ID.*
 
-- **Own the literal "action guide" slot.** On the most-credible non-gov source, "Action Guide" means a
-  *reflective explainer* — never an ordered, current, do-this-next artifact. That slot is **empty.** Antonio
-  is the ordered, dependency-aware, live-facts action guide that doesn't exist yet.
+- **(D19) Own the "action guide" slot — but by *holding the list*, not handing it over.** On the
+  most-credible non-gov source, "Action Guide" means a *reflective explainer* — never an ordered,
+  current, do-this-next artifact. That slot is **empty.** The resolution of the to-do-list tension (we want
+  caregivers carrying *fewer* lists, not more): **Antonio holds the ordered plan in the background and
+  surfaces the one-next-thing + a "Generate Action Guide" view on request** — the plan is *available and
+  visibly managed*, not dumped. We own the action-guide slot precisely by being the tool that *doesn't* make
+  you hold it. (Both a positioning pillar and a UI affordance — the affordance is roadmap/FUT.)
 - **Be the live + dated + cited source.** Their staleness is concrete: "LHIN" still listed as a live program
   (dissolved 2021); dollar figures undated and uncited; links route to a legacy domain. The quarterly-
   freshness commitment is a *demonstrable* trust wedge, not a claim ([[layer-one-freshness-commitment]]).
-- **Do NOT position on "disability benefits" or "for caregivers."** Prosper Canada's **Disability Benefits
-  Compass** already claims both, at scale, gov-funded. Position on what it lacks: **personalized multi-hop
-  reasoning + local/municipal depth + don't-over-apply + continuity (holding the thread).** Differentiation
-  must be *felt*, not asserted.
-- **"Free help exists — you don't pay a cut of your refund."** A borrowable trust message (the Free-DTC-
-  Support page); Antonio can be the triage layer that page punts.
+  *(Surfacing nuance, D18/D20: cite the gov source via a light inline linked title; keep the last-verified
+  date internal, not shown.)*
+- **(D21) Caregiver/disability focus is communicated table-stakes, NOT the differentiator.** Prosper Canada's
+  **Disability Benefits Compass** already claims "disability benefits" and "for caregivers," at scale,
+  gov-funded — so we *say* it clearly (people need to know it's targeted to them) but we **don't differentiate
+  on it.** Our differential positioning is **speed · care/quality · ease of use · unmatched comprehensiveness
+  + depth + reasoning** (personalized multi-hop reasoning, local/municipal depth, don't-over-apply,
+  continuity). Differentiation must be *felt*, not asserted.
+- **(D22) "Free help exists, and you can get it here."** A trust message for the moment a caregiver needs
+  human help applying (the gov-funded free 1:1 navigators). **Keep it simple — drop "you don't pay a cut"**
+  (it assumes the user already knows paid DTC mills exist, and reads faintly negative). Surface only when the
+  need arises; Antonio can be the triage layer that routes them.
