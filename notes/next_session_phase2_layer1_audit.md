@@ -134,6 +134,14 @@ data-prep; their answer-behavior/surfacing counterparts are Phase 3. Verify-to-s
     RDSP / provincial programs. Each of the top 5–10 needs its **own** source hunt (other CRA categories for
     RDSP/pension plans; **ontario.ca** for provincial); expect several to have **no** published processing
     time (flag honestly, don't fabricate).
+  - **External-source scout DONE (F5 slice, 2026-06-18) — use it.** See
+    [`external_wait_time_sources.md`](external_wait_time_sources.md). Beyond CRA/DTC, the reliable signals are:
+    **Ontario Health atHome** regional home-care waitlists (quarterly, all regions, WebFetch-OK), **ESDC CPP-D**
+    service standard + actuals (120-day target + % met; Chrome-MCP like DTC), **municipal RGI housing** reports
+    (wait-years, per service manager). Caseload **proxies** (FAO/data.ontario.ca for ODSP/OW; FAO/AG snapshots
+    for DS/Passport/OAP) are province-wide + dated. The live developmental-services/OAP waitlists are
+    **privacy-sealed** and ADP has **no** source. → Apply the **three-tier wait-time model** in that doc:
+    (a) published number, (b) caveated dated proxy, (c) structural-only via `acquisition_model` — never fabricate.
 - **(D12) Value-Preview range-data readiness.** Confirm `typical_annual_value_low/high` (+ notes) are
   populated per program so Phase 3 can quote **grounded ranges** and **narrow the band** as user facts are
   learned (precise personalized $ stays deferred to the F19 estimator; banned-arithmetic discipline holds).
