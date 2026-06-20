@@ -1,0 +1,111 @@
+# Kickoff prompt — Phase 3: AD v1.1 answer-design surfacing (the action-source product half)
+
+*Paste into a **fresh** session to start Phase 3. Governed by the master plan
+[`plan_action_source_coverage.md`](plan_action_source_coverage.md) — read it first (Phase 3 section +
+ratified decisions + baton-pass). Phase 2 carried the data; **Phase 3 surfaces it.** This is the
+**owner-controlled, golden-gated** phase — nothing here ships without an owner-approved golden run + a spend
+estimate up front ([[gated-opus-run-approval]]).*
+
+---
+
+You are running **Phase 3** of the action-source plan for **Antonio** (helps Ontario caregivers of people
+with disabilities ≤65 discover + claim federal/provincial/local benefits). Ground yourself in:
+[`plan_action_source_coverage.md`](plan_action_source_coverage.md),
+[`planning_network_decisions.md`](planning_network_decisions.md) (bucket **P3**),
+[`answer_design.md`](answer_design.md) (AD v1.1), the Phase 2 outputs
+([`phase2_action_url_audit.md`](phase2_action_url_audit.md),
+[`phase2_action_url_verification.md`](phase2_action_url_verification.md),
+[`local_data_schema_decision.md`](local_data_schema_decision.md) §10), and the memories
+[[gated-opus-run-approval]], [[prompt-coverage-sync]], [[data-integrity-guard]], [[caregiver-warm-nurse-tone]],
+[[tone-language-habits]], [[reliability-over-polish]], [[golden-run-cost-forecasting]].
+
+## What Phase 2 left you (the data is now CARRIED, store-only)
+
+Phase 2 added, additively + verified-to-source + **store-only** (not yet in the served prompt):
+- **`action_url`** on `programs` — **29 programs** now carry the action source (the form/portal/registration
+  page), distinct from the explainer `apply_url`. The flagship: `prog_dtc.action_url` = the **T2201 form**.
+- **`appeal_window`** (10 programs) + **`retroactive_window`** (3 programs) on `programs` (D-data-6).
+- **`fund_spend_catalog`** table (22 rows) — eligible/excluded/conditional spend for Passport / SSAH /
+  Enhanced Respite / FMHC (D2/D9).
+- *Confirmed clean:* legacy hosts (D-data-4), LHIN→Ontario Health atHome naming (D-data-5).
+
+**None of this is in the served prompt yet.** Phase 3's job is to wire it in + add the framing rules, then
+golden-validate.
+
+### The action-vs-explainer "BOTH" cases (the core new answer-design need, ratified decision #2)
+
+A program may carry `action_url`, `apply_url` (explainer), both, or neither. Where **both** exist, the answer
+design must reason which to surface and how to frame the pair. The canonical case:
+- **`prog_dtc`** — `apply_url` = how-apply-dtc.html (hosts the *digital* application + practitioner guidance);
+  `action_url` = the **T2201 PDF** (what the practitioner fills in). A good answer points to *both* with the
+  right framing ("here's how to apply; here's the form your doctor completes").
+- **Other "both" rows to design for:** `prog_passport_full` (DSO to apply / **eClaim** to claim — two
+  *different* actions at different lifecycle stages); `prog_bswd` + `prog_csg_*` (OSAP portal as the action /
+  the A-Z page as explainer); the municipal rows where `apply_url` is the program page and `action_url` is the
+  fillable form.
+- **`action_url`-only-ish rows** (apply_url was the explainer, action_url is the real form): DSO, SSAH, ACSD,
+  OAP, Healthy Smiles, + most Hamilton/Halton/York municipal forms.
+- **Many rows have NO `action_url`** (correct): tax-return lines (METC/HATC/CCC/DSD/CWB), automatic enrolment
+  (ODB/OHIP+), legal mechanisms (Henson/Inheritance/SDA), RDSP (opened at a bank), ADP (authorizer-submitted),
+  assessment/phone-intake services. The answer design must NOT invent an action link where none exists.
+
+## Milestones
+
+- **M3.1 — Confirm scope + get the golden-run estimate approved (GATE).** Pull the exact P3 specs from the
+  decision register. Give the owner a spend estimate (per [[golden-run-cost-forecasting]]: ~$1.09/question;
+  affected-subset first, full 26-test suite only as the final gate). **No paid run without explicit go-ahead.**
+- **M3.2 — Wire the data into the served context.** In `build_alpha_context.py`, add `action_url` (and
+  `appeal_window`/`retroactive_window`, and the `fund_spend_catalog` table) to the **compact** assembly
+  (the `COMPACT_FIELDS` allow-list / a new catalog block). This is the step that **changes the served prompt**
+  → triggers the golden gate.
+- **M3.3 — Add the answer-design rules** to `alpha_system_prompt.md` (pull exact specs from the register):
+  - **action source surfacing** — surface the `action_url` (the form/portal), not just the explainer;
+    **action-vs-explainer "both" framing**; keep the lead/one-next-thing **action link inline**; stop
+    deferring actionable links into "want me to go deeper?"; revisit the one-link-per-response budget (the 3
+    logged AD v1.1 items).
+  - **D5** Impact-on-Other-Benefits module · **D6** effects-not-diagnosis · **D7** proactive appeal-window
+    (from `appeal_window`) · **D8** retroactive/carry-forward window (from `retroactive_window`) · **D9**
+    eligible-vs-excluded (from `fund_spend_catalog`) · **D10** wait/processing-time honesty (structural from
+    `acquisition_model`; the CRA/DTC 8-week + CPP-D 120-day figures from
+    [`external_wait_time_sources.md`](external_wait_time_sources.md) — never fabricate a duration) · **D11**
+    plain-language glosses · **D12** Value-Preview ranges (merge into AD v1.1; banned-arithmetic discipline) ·
+    **D13** challenges-you-may-hit (conditioned on the user's situation) · **D15** ODSP Determination Package ·
+    **D17** what-you-do/what-they-do · **D18 + D20** cite gov source + light inline linked source, **NO**
+    last-verified date in-answer · **D24** ask-age discovery rule · **D3** triage to free human help · **D4**
+    education-not-gating guardrail (answer the explicit ask regardless of applicability; relevance/timing
+    framing only) — all guided by **D28** (par is the floor; win by reasoning more accurately over the data).
+  - **[[prompt-coverage-sync]]:** if you touch the prompt's hand-written coverage prose, keep it in sync with
+    live Layer 1 (the count/coverage drift trap).
+- **M3.4 — Fold in the deferred Phase-2 `local_resources` rows (they ride THIS golden gate — see below).**
+- **M3.5 — Regenerate (FINAL step) → golden-validate (owner-gated, affected-subset first) → if clean, push.**
+
+## ⚠ Carried-over GATE from Phase 2 — the IF + navigator `local_resources` rows
+
+Phase 2 researched + verified **3 province-wide navigator rows** but **could not ship them** — `local_resources`
+IS assembled into the served compact prompt, so adding them is a **golden-gated** change (it broke store-only).
+They were pulled back out to keep Phase 2 clean. **They belong in Phase 3** (which is golden-gated anyway, so
+they ride that gate at no extra cost). The exact verified rows are preserved in this session's
+`/tmp/populate_phase2.py` `NEW_LOCAL` and in [`phase2_action_url_verification.md`](phase2_action_url_verification.md):
+- **OIFN** (`oifn.ca`, `intake_routing`, province-wide) — how **D-data-1 Independent Facilitation** enters
+  Layer 1: as **routing knowledge, not a program row** (IF is a Passport-fundable service delivered by member
+  facilitators). Caveat for copy: OIFN does not endorse listed facilitators.
+- **Plan Institute** (`planinstitute.ca`, `service_provider`, helpline **1-844-311-7526**) — free Disability
+  Planning Helpline (DTC/CDB/RDSP), serves Ontarians directly.
+- **Pathway to Benefits** (`benefitspathway.ca`, Mood Disorders Society, `service_provider`,
+  **1-888-975-9990**) — free benefits navigation (DTC/CDB), Ontario covered.
+- **SKIP (researched + rejected, do not re-litigate):** Inclusion Canada (national-only; redundant with the
+  already-modeled Community Living Ontario) and Prosper Canada/Disability Benefits Compass (our competitor +
+  a self-serve tool, not free human help — surfacing it undercuts positioning).
+- These rows back **D3** (triage to free human help) — surface them when a caregiver needs a human.
+
+## Definition of done
+
+Action source + windows + spend catalog + navigator rows wired into the served prompt; the AD v1.1 +
+register-P3 rules added; **golden-validated** (owner-approved run + spend estimate, affected-subset →
+full as the final gate); if clean, pushed/deployed (owner push approval). Plan Status tracker updated; chain
+complete.
+
+## Check-ins (gates — do not blow through)
+
+- **(GATE) Golden-run approval + spend estimate** before any paid run ([[gated-opus-run-approval]]).
+- **(GATE) Push/deploy approval** per the session's push posture.

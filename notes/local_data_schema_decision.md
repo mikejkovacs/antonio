@@ -205,3 +205,39 @@ A rough shape so the scope of Phase 3 is visible before approval — **not** pop
 2. **Province-wide non-program orgs** (ARCH, Autism Ontario): recommendation is `local_resources` with `geography_type = province` (they're providers/advocacy, not programs). Confirm.
 
 On final go I'll proceed to Phase 3 in this session: populate against the bar, verify every URL live (Chrome MCP for canada.ca, WebFetch elsewhere), update `schema.md` and the alpha prompt, re-run T7/T14, and write the findings note.
+
+---
+
+## 10. Action-source schema decisions — Phase 2 / M2.2 (owner-ratified 2026-06-19)
+
+Gate for the action-source coverage plan ([`plan_action_source_coverage.md`](plan_action_source_coverage.md)).
+Owner confirmed before any population. **All additions are additive + store-only** (none flow into the
+served prompt in V1 — exactly like `means_test_rules`).
+
+**(a) Action source = new `action_url` column on `programs`** (NOT a repoint of `apply_url`). Nullable. The
+most action-proximate gov URL (direct form / online-apply portal / registration page), distinct from the
+explainer `apply_url`. A program may have the action URL, the explainer, both, or neither — all valid. The
+"both" rows are an answer-design need for Phase 3 (which to surface + how to frame the pair).
+- *Store-only mechanics (owner choice "allow in full-mode"):* excluded from the served/**compact** context by
+  the `COMPACT_FIELDS["programs"]` allow-list in `build_alpha_context.py` (no code change needed) → served
+  prompt + `web/prompt` copy stay **byte-identical** → **no golden gate**. It DOES appear in the non-served
+  **full** reference context (`alpha_context_full.txt`), which changes additively and is committed.
+- *Validation:* `validate_data.py` hard-fails a non-`https` `action_url` and **warns** (doesn't fail) on an
+  unrecognized host, so a legitimate new agency domain flags for review rather than breaking the build.
+
+**(b) Two more additive store-only columns on `programs`** (D-data-6, back Phase-3 D7/D8):
+`appeal_window` (deadline + mechanism to challenge a denial) and `retroactive_window` (how far back a
+benefit/claim can be backdated). Both nullable text; null = none published (honest, never fabricated). Same
+store-only treatment as `action_url`.
+
+**(c) D2 eligible/excluded spend catalog = new `fund_spend_catalog` table** (owner ruled "structured"). One
+row per (flexible fund, spend category): `catalog_id` (PK, `spend_`), `program_id` (FK, pipe-OK),
+`category`, `eligibility` enum (`eligible`/`excluded`/`conditional`), `description`, `source_url`,
+`last_verified_date`, `confidence`, `notes`. **Not assembled into any context** (not even full) → fully
+store-only like `means_test_rules`. Sized small enough (22 rows) to land in Phase 2 without splitting out.
+
+**(d) D-data-1 Independent Facilitation = routing knowledge, NOT a program row.** Modeled as an `intake_routing`
+`local_resources` row pointing to OIFN's facilitator directory (IF is a Passport-fundable *use*, delivered by
+member facilitators — not a province-wide program with its own eligibility/value). **NB:** `local_resources`
+IS served → adding these rows is golden-gated, so the IF + navigator rows were deferred out of the store-only
+Phase 2 commit (see the verification log's gate finding + the Phase 3 prompt).

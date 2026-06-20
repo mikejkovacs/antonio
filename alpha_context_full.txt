@@ -943,9 +943,15 @@ SCHEMA OVERVIEW — LAYER 1 (FULL)
 
 # Caregiver Exploration — Data Schema (Layer One and Layer Two)
 
-**Version:** 0.14 (geography model made explicit + `administering_tier` added to programs; see the Geography model section under the local tier)
+**Version:** 0.15 (action-source coverage: additive `action_url` + `appeal_window` + `retroactive_window` columns on programs; new `fund_spend_catalog` table — all **store-only**, see below)
 **Scope:** Layer One: federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. Layer Two: per-family projection of that landscape onto a specific Care Receiver, Caregiver(s), evidence on hand, and enrollment states. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
 **Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is drafted as a hypothesis-to-be-broken by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+
+**Changes since v0.14 (action-source coverage — Phase 2, 2026-06-19 — see `notes/plan_action_source_coverage.md`, `notes/phase2_action_url_audit.md`, `notes/phase2_action_url_verification.md`):**
+- Added three **additive, store-only** columns to `programs` (Table 1): **`action_url`** (the most action-proximate government URL — a direct application form, online-apply portal, or registration page — distinct from the explainer `apply_url`; a program may carry the action URL, the explainer, both, or neither — all valid), **`appeal_window`** (deadline + mechanism to challenge a denial), and **`retroactive_window`** (how far back a benefit/claim can be backdated). `apply_url` is unchanged. Populated additively, verified to the live gov source: 29 `action_url`, 10 `appeal_window`, 3 `retroactive_window`.
+- Added new **`fund_spend_catalog`** table: structured eligible/excluded/conditional spend categories for the flexible funds (Passport, SSAH, Enhanced Respite, FMHC) — the "I have the money, now what can I spend it on?" job. See the table section below.
+- **Store-only (like `means_test_rules`):** none of these flow into the served/compact alpha context — `action_url`/`appeal_window`/`retroactive_window` are excluded by the compact field allow-list in `build_alpha_context.py`, and `fund_spend_catalog` is not assembled into context at all. They appear in the **full** reference context only. The served prompt + `web/prompt` copy stay byte-identical → **no golden gate** in Phase 2. Phase 3 (answer design) wires the action source + windows + spend catalog into the served prompt and adds the framing rules (golden-gated).
+- No change to the v0.7 voice prompt.
 
 **Changes since v0.13 (geography-structure audit, 2026-06-11 — see `notes/region_structure_audit.md`):**
 - Added `administering_tier` enum (`region` / `city` / `single_tier`) to `programs` (Table 1), populated for all `local_on` rows (empty for federal/provincial). Closes the one structural gap the audit found: the region-vs-city delivery tier for local programs previously lived only in free-text `administering_body`.
@@ -1056,6 +1062,9 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `last_verified_date` | date | no | ISO 8601 — date this row was last verified against the authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). When stale beyond the threshold, answers grounded in this row should surface the staleness to the user. |
 | `confidence` | enum | yes | `high` / `medium` / `low` |
 | `notes` | string | no | Free text |
+| `action_url` | string | no | **(v0.15, additive, store-only.)** The most **action-proximate** government URL — a direct application form, an online-apply portal, or a registration/application page — as distinct from the explainer `apply_url`. `null` when the `apply_url` is already the action source, or when no distinct action source exists (a tax-return line, automatic enrolment, a legal mechanism, an assessment/phone-intake-routed service, or a fund opened at a financial institution). A program may carry the action URL, the explainer, both, or neither — all valid. Verified to the live gov source; **not surfaced in the served prompt in V1** (Phase 3 wires it in). |
+| `appeal_window` | string | no | **(v0.15, additive, store-only.)** The deadline + mechanism to challenge a denial (e.g. "File a Notice of Objection within 90 days of the notice of determination"; "Internal Review within 30 days → Social Benefits Tribunal within 30 days"). `null` where no formal appeal/review is published. Backs the Phase-3 proactive appeal-window surfacing (D7). |
+| `retroactive_window` | string | no | **(v0.15, additive, store-only.)** How far back a benefit/claim can be backdated, if at all (e.g. DTC "up to 10 years"). `null` where none is published. Backs the Phase-3 retroactive-window surfacing (D8). |
 
 ### Notes on key columns
 
@@ -1244,6 +1253,26 @@ Interaction rules are read alongside the four source tables when the system answ
 
 ---
 
+## Table 5c — `fund_spend_catalog` (added v0.15; additive, store-only)
+
+Structured eligible/excluded/conditional spend categories for the **flexible funds** — the programs that hand a family money to spend (Passport, SSAH, Enhanced Respite, FMHC). Answers the post-allocation **"I have the money, now what can I spend it on?"** job that the explainers leave to prose. One row per (fund, spend category). Verified to the authoritative program page; **store-only** (not assembled into the served prompt — Phase 3 wires it in alongside the eligible-vs-excluded answer pattern, D9/D2).
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `catalog_id` | string | yes | Stable ID, prefix `spend_` (e.g. `spend_ssah_basic_living`) |
+| `program_id` | string | yes | FK to `programs.program_id`. Pipe-separated when a category applies to more than one fund row (e.g. `prog_passport_baseline\|prog_passport_full`). |
+| `category` | string | yes | Short spend-category name (e.g. "Caregiver respite", "Basic living costs") |
+| `eligibility` | enum | yes | `eligible` / `excluded` / `conditional` (conditional = allowed within a cap or only under a stated condition) |
+| `description` | string | yes | Plain-language statement of what the category covers / why it's excluded, faithful to the source |
+| `source_url` | string | yes | Authoritative gov page the rule was verified against |
+| `last_verified_date` | date | no | ISO 8601 |
+| `confidence` | enum | yes | `high` / `medium` / `low` |
+| `notes` | string | no | Free text — caps, effective dates, known-incomplete flags |
+
+**Coverage note (honest, [[reliability-over-polish]]):** the catalog carries what the **authoritative HTML** pages publish. Two known gaps are flagged in-row at `confidence: medium`: Passport's *full* inadmissible list and FMHC's *who-cannot-be-paid* rules live in PDFs (`files.ontario.ca` Passport Guidelines; the FMHC fact-sheet) that could not be decoded this session — capture them before treating those exclusion lists as exhaustive. SSAH's eligible/excluded lists are complete (published in HTML). Enhanced Respite inherits the SSAH categories (its source defers to SSAH); only its $4,130 cap + reimbursement mechanism are fund-specific.
+
+---
+
 ## Table 6 (derived) — `program_requirements_matrix`
 
 Not a source — regenerated from Programs, Requirements, and `program_requirement_evidence` whenever they change. Useful for human reading.
@@ -1324,6 +1353,9 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Gateway to 5+ federal programs (RDSP, CDB, CDB-child, CWB disability supp, dental priority). 2026 federal base amount $10,138 generating ~$1,521 federal tax reduction; under-18 supplement up to $5,914 (additional ~$887 federal tax reduction). Provincial parallel credit on top. Approval may be granted for a defined period (often 5+ years) or indefinitely depending on the condition; re-verification required at expiry. Adult (18+) DTC eligibility criteria differ subtly from child criteria — re-verification often needed at 18. Acquisition model: entitlement — once CRA approves, the credit applies for the period of approval; outcome is certain conditional on well-written paperwork.
+  action_url: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html
+  appeal_window: File a Notice of Objection with the CRA within 90 days of the notice of determination.
+  retroactive_window: Up to 10 years — once approved you can ask the CRA to adjust prior-year returns (a credit for past years can produce a refund).
 
 --- prog_dso (Developmental Services Ontario)
   program_id: prog_dso
@@ -1350,6 +1382,8 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: 9 regional DSO offices across Ontario. Applications accepted from age 16+ to allow for ~2-year processing time, but eligibility status applies and services flow from age 18. Application package = ADSS (Application for Developmental Services and Supports) + SIS-A 2nd Edition (Supports Intensity Scale - Adult); two ~3-hour in-person interviews. Psychological assessment is the eligibility-determining evidence (must contain cognitive AND adaptive scores AND establish onset before 18); ADSS and SIS-A are completed during DSO intake but their outputs are primarily used downstream (Passport allocation review etc.). No application fee and not means-tested. Acquisition model: gateway — DSO eligibility is itself the benefit. Downstream receipt of services is not guaranteed (waitlists, allocation), so confirming DSO does not equal receiving services.
+  action_url: https://www.dsontario.ca/find-your-dso
+  appeal_window: Three-stage eligibility review: request within 25 business days of the ineligibility letter; escalate within 10 business days at each of stages 2 and 3 (stage 3 decided by a different regional entity; final).
 
 --- prog_passport_baseline (Passport Program (Baseline Allocation))
   program_id: prog_passport_baseline
@@ -1379,6 +1413,8 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Administered through 9 regional Passport agencies (March of Dimes Canada for some regions, Family Service Toronto for Toronto, etc.). Once DSO confirms eligibility, the file is transferred to the local Passport agency; baseline funding follows. Steps after DSO: designate a Person Managing Funds (PMF), sign service agreement, develop funding plan with Passport coordinator, submit receipts on an ongoing basis. Acquisition model: entitlement — the $5,500 baseline is automatic on DSO confirmation. Practical timeline from DSO confirmation to first reimbursement varies by region but typically weeks to a few months. SIN of Care Receiver — confidence medium on requirement; banking information for the PMF is what processes payments.
+  action_url: https://www.dsontario.ca/find-your-dso
+  appeal_window: Eligibility decisions use the DSO three-stage review (request within 25 business days); the size/timing of the funding allocation itself has no published appeal.
 
 --- prog_passport_full (Passport Program (Full Allocation Above Baseline))
   program_id: prog_passport_full
@@ -1408,6 +1444,8 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Same administering structure as Passport baseline; same service agreement, funding plan, PMF role, and reimbursement mechanism. The differences from baseline are (1) the acquisition_model is discretionary_allocation — the family qualifies but may not receive, and the amount is need-weighted; (2) the application requires the ADSS and SIS-A from DSO intake to be on file because they feed the allocation calculation; (3) the value range is much wider. A family who has the baseline can be uplifted to a full allocation when MCCSS releases new funding without re-signing fresh paperwork — the existing service agreement and funding plan are updated. From a navigation perspective this is the single largest piece of contingent value in the provincial adult-side cobble, and the multi-year wait is the steady state.
+  action_url: https://eclaim.passportone.com/
+  appeal_window: Eligibility decisions use the DSO three-stage review (request within 25 business days); the size/timing of the funding allocation itself has no published appeal.
 
 --- prog_odsp (Ontario Disability Support Program (Income Support))
   program_id: prog_odsp
@@ -1438,6 +1476,8 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Two-stage application: financial-eligibility assessment first (caseworker decision within 15 business days), then disability determination via DDP (~90 day decision). For the bounded population (lifelong developmental disability), the DSO-bypass path skips the DDP entirely — major time and effort saver. Means-tested on the adult applicant's own income/assets (NOT parents'); spouse's income/assets do count if cohabiting. age_max=64 because at 65 the person transitions to OAS/GIS; ODSP continues only in narrow cases. Acquisition model: entitlement — meet the disability and financial tests, receive the rate. The disability rate itself is set by regulation; the family does not negotiate amount. | FRESHNESS: ODSP basic+shelter rise 1.9% effective 2026-07-01 (single ~$1,408 -> ~$1,435/mo); re-verify on/after that date — see int_odsp_july_2026_rate_increase.
+  appeal_window: Request an Internal Review within 30 days of the decision, then appeal to the Social Benefits Tribunal within 30 days of the internal-review decision (late SBT appeals possible up to 1 year with an extension request).
+  retroactive_window: No fixed limit on backdating — income support is granted effective from the date the application is complete (the former four-month cap was eliminated in 2006).
 
 --- prog_rdsp (Registered Disability Savings Plan)
   program_id: prog_rdsp
@@ -1616,6 +1656,8 @@ PROGRAMS
   contact_url: https://www.ontario.ca/page/special-services-home
   last_verified_date: 2026-05-27
   confidence: high
+  action_url: https://forms.mgcs.gov.on.ca/en/dataset/006-1915
+  appeal_window: Two-level internal review: ask the Regional Office Director to review within 20 business days of the decision, then the Assistant Deputy Minister within 20 business days of that decision (ADM decision is final; no tribunal).
 
 --- prog_acsd (Assistance for Children with Severe Disabilities)
   program_id: prog_acsd
@@ -1645,6 +1687,8 @@ PROGRAMS
   contact_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
   last_verified_date: 2026-05-27
   confidence: high
+  action_url: https://www.tpon.gov.on.ca/indiv/#/acsd
+  appeal_window: Request an Internal Review within 30 days of the decision, then appeal to the Social Benefits Tribunal (shared social-assistance review route).
 
 --- prog_oap_foundational (Ontario Autism Program (Foundational Family Services))
   program_id: prog_oap_foundational
@@ -1674,6 +1718,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Modeled as a separate program from prog_oap_core to capture the genuinely different acquisition_model. Foundational services are entitlement-shaped (register, receive). The CMEYP stream excludes families currently receiving Core funding — children can be on one or the other, not both simultaneously (Foundational Family Services without CMEYP can be received alongside Core). 2026 OAP context: 88,175 children registered with the program; 67,509 still waiting for Core funding.
+  action_url: https://accessoap.ca/
 
 --- prog_oap_core (Ontario Autism Program (Core Clinical Services Funding))
   program_id: prog_oap_core
@@ -1703,6 +1748,7 @@ PROGRAMS
   contact_url: https://www.ontario.ca/page/ontario-autism-program
   last_verified_date: 2026-05-27
   confidence: high
+  action_url: https://accessoap.ca/
 
 --- prog_enhanced_respite (Enhanced Respite Funding (MFTD))
   program_id: prog_enhanced_respite
@@ -1783,6 +1829,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Verified May 2026 via WebFetch. 75% normal coverage; 100% when on ODSP / Ontario Works / ACSD confirmed. Notable interaction: 100% coverage when on ODSP / Ontario Works / ACSD means this program's value is amplified by enrollment in those programs.
+  appeal_window: A program decision can be appealed under Part 10 of the ADP Manual; no specific day-count deadline is published on the main program page.
 
 --- prog_odb (Ontario Drug Benefit)
   program_id: prog_odb
@@ -1916,6 +1963,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: low
   notes: Stub-now-populated. Limited relevance for bounded population because requires CPP contributions in 4 of last 6 years (or 3 of 6 if 25+ total years). Most lifelong-dependent persons don't accumulate qualifying contributions. Relevant for: supported-employment cases, partial work histories before disability onset. Also serves as ODSP bypass route (one of the four prescribed-class bypass routes alongside DSO eligibility, age 65+ without OAS, designated psychiatric facility residence).
+  appeal_window: Request a reconsideration in writing within 90 days of the decision letter; a further appeal goes to the Social Security Tribunal.
 
 --- prog_henson_trust (Henson Trust)
   program_id: prog_henson_trust
@@ -2109,6 +2157,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Added in schema v0.11 (May 2026). Applied through provincial student aid offices (OSAP in Ontario); federal portion is determined automatically once disability status is confirmed. Distinct from CSG-Services. For bounded population, relevant for the subset doing post-secondary or supported education programs.
+  action_url: https://osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml?lang=en
 
 --- prog_csg_services (Canada Student Grant for Services and Equipment for Students with Permanent Disabilities)
   program_id: prog_csg_services
@@ -2138,6 +2187,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Added in schema v0.11 (May 2026). Determined APART from regular need-based assessment — significantly: students from higher-income families with permanent disability can still qualify for this grant. Stacks with CSG-PD. Substantial value (largest single-year value of any federal disability grant for the post-secondary subset).
+  action_url: https://osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml?lang=en
 
 --- prog_gst_smv (Specially-Equipped Motor Vehicle GST/HST Rebate)
   program_id: prog_gst_smv
@@ -2194,6 +2244,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Added in schema v0.11 (May 2026). Mutually exclusive with ODB (ODSP families auto-enrolled in ODB instead). Trillium is the alternative path for non-ODSP families with high drug costs. Online application portal: forms.ontariodrugbenefit.ca. Toll-free: 1-800-575-5386. Program year August-July (NOT calendar year) — deductible re-applies each Aug 1.
+  retroactive_window: Within the program year only — apply by September 30 to be reimbursed for eligible drugs purchased back to August 1 of that program year; unpaid deductible carries forward only to Q4.
 
 --- prog_ohip_plus (OHIP+ Children and Youth Pharmacare)
   program_id: prog_ohip_plus
@@ -2249,6 +2300,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Added in schema v0.11 (May 2026). Automatic enrollment for children of ODSP / Ontario Works recipients. Manual application for low-income families not on social assistance. Mutually exclusive with CDCP for the under-18 subset: a child on Healthy Smiles is considered to have other dental coverage and is therefore not eligible for CDCP. Healthy Smiles is the primary route for Ontario children under 18 from low-income families.
+  action_url: https://forms.mgcs.gov.on.ca/en/dataset/014-4953-64
 
 --- prog_fmhc (Family-Managed Home Care)
   program_id: prog_fmhc
@@ -2388,6 +2440,7 @@ PROGRAMS
   last_verified_date: 2026-06-02
   confidence: high
   notes: Made permanent effective 2026-01-01. Discount applies to conventional HSR and DARTS/ATS trips; covers spouse and children 13-17. program_type approximated as reimbursement_funding (it is a point-of-use fare discount, not a true reimbursement). URL verified live (HTTP 200) 2026-06-02.
+  action_url: https://specialsupportsbenefits.hamilton.ca/
 
 --- prog_hamilton_ats_darts (Accessible Transportation Services (DARTS))
   program_id: prog_hamilton_ats_darts
@@ -2471,6 +2524,7 @@ PROGRAMS
   last_verified_date: 2026-06-02
   confidence: high
   notes: Income-tested on after-tax LIM (line 23600). Subsidy allocated to children under 18. Pairs with the Camp Kidaca Support Program for children with disabilities. URL verified live (HTTP 200) 2026-06-02.
+  action_url: https://www.hamilton.ca/form/recreation-assistance-program-ap
 
 --- prog_hamilton_camp_kidaca_support (Camp Kidaca Support Program)
   program_id: prog_hamilton_camp_kidaca_support
@@ -2602,6 +2656,7 @@ PROGRAMS
   last_verified_date: 2026-06-02
   confidence: high
   notes: Backfilled minimally as an upstream status target — it is referenced by the HSR Fare Assist auto-eligibility bypass and the ADP 100%-coverage interaction. Modeled thin on purpose (it is not the focus of the pilot).
+  appeal_window: Request an Internal Review within 30 days of the decision, then appeal to the Social Benefits Tribunal within 30 days of the internal-review decision.
 
 --- prog_hamilton_property_tax_deferral (Property Tax Deferral for Low-Income Seniors and Persons with Disabilities)
   program_id: prog_hamilton_property_tax_deferral
@@ -2846,6 +2901,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Region of Peel income-based fare discount, partnership across all three lower-tier transit systems (MiWay, Brampton Transit, Caledon). Peel analog of Hamilton HSR Fare Assist but REGION-delivered (one program covers all 3 cities). Accepts CRA Notice of Assessment / Proof of Income, OW receipt, ODSP receipt, or T5007. Contact Peel Human Services 905-793-9200. Single page with on-page anchors (Eligibility / What you need / Fees / How to apply / Who to contact). Verified in-browser 2026-06-03.
+  action_url: https://peelregion.my.site.com/resident/s/affordable-transit
 
 --- prog_peel_housing_subsidy (Housing Subsidy (Centralized Waiting List))
   program_id: prog_peel_housing_subsidy
@@ -2934,6 +2990,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: medium
   notes: City of Brampton recreation fee assistance (lower-tier). $275/member, 2-year enrolment, LICO-tested. Apply online, in person at any Recreation Centre, or by mail (ActiveAssist Brampton, 2 Wellington St W, Brampton L6Y 4R2). Contact recreation@brampton.ca / Brampton 3-1-1 (905-874-2000). Page verified via WebFetch 2026-06-03 (deep Welcome.aspx variant rendered; short canonical path stored). Medium: no direct program phone; email + 311 the contact.
+  action_url: https://www.brampton.ca/EN/residents/Recreation/Connections/Documents/ActiveAssist%20-Program-Application-Form.pdf
 
 --- prog_toronto_fair_pass (Fair Pass Transit Discount Program)
   program_id: prog_toronto_fair_pass
@@ -2990,6 +3047,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: TTC free-companion-fare card; health-professional certification of the need to be accompanied. Strong fit for our population (caregiver travels free with the person). Contact TTC 416-393-3030; photos at Bathurst Station. The /Other-passes/ URL variant 404s — store this canonical path. Verified (WebFetch) 2026-06-03.
+  action_url: https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf
 
 --- prog_ttc_wheel_trans (Wheel-Trans)
   program_id: prog_ttc_wheel_trans
@@ -3156,6 +3214,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Toronto analog of Hamilton Property Tax Deferral. ODSP/CPP-D satisfies the disability gate; income capped ~$62k. Apply annually (deadline ~Nov). Contact 311 / Revenue Services. Verified (WebFetch) 2026-06-03.
+  action_url: https://www.toronto.ca/wp-content/uploads/2026/05/9047-2026PropertyTaxWater-ReliefApplication.pdf
 
 --- prog_toronto_public_health_dental (Toronto Public Health Dental Care)
   program_id: prog_toronto_public_health_dental
@@ -3267,6 +3326,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Halton analog of Hamilton Access to Housing / Peel Housing Subsidy / Toronto Access to Housing. RGI under the Housing Services Act, run by the Region. Accessible/modified-unit + Special Priority streams. HATCH, 1151 Bronte Rd, Oakville; 311 / 905-825-6000; accesshalton@halton.ca. Verified (WebFetch) 2026-06-03.
+  action_url: https://www.halton.ca/Repository/HATCH-Application-Form
 
 --- prog_oakville_care_a_van (care-A-van (Oakville specialized transit))
   program_id: prog_oakville_care_a_van
@@ -3293,6 +3353,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Oakville specialized transit (lower-tier — Halton keeps specialized transit at the city). Shares one application with Burlington + Milton (administered by Oakville Transit). Booking 905-337-9222. Verified (WebFetch) 2026-06-03.
+  action_url: https://www.oakvilletransit.ca/getmedia/2d496b9f-3d83-4b59-80a7-2b3177fef094/transit-specialized-transit-application.pdf
 
 --- prog_burlington_specialized_transit (Burlington Specialized Transit (Handi-Van))
   program_id: prog_burlington_specialized_transit
@@ -3319,6 +3380,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Burlington specialized transit (lower-tier). On burlington.ca (NOT burlingtontransit.ca, which redirects to a broken path). Booking 905-639-5158 (after-hours 905-330-8695). Shared application with Oakville/Milton. Verified (WebFetch) 2026-06-03.
+  action_url: https://www.burlington.ca/en/transit/resources/Accessibility-Transit/Specialized-Transit-Application-Form.pdf
 
 --- prog_milton_access_plus (Milton access+ (specialized transit))
   program_id: prog_milton_access_plus
@@ -3345,6 +3407,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Milton specialized transit (lower-tier). Booking 905-875-5417. Shared application with Oakville/Burlington. Fare value unverified (not on page). Verified live (WebFetch) 2026-06-03.
+  action_url: https://www.milton.ca/en/living-in-milton/resources/Transit/2025-Specialized-Transit-Form-v2-2025-03-11_FINAL-es.pdf
 
 --- prog_halton_hills_activan (ActiVan Specialized Transit (Halton Hills))
   program_id: prog_halton_hills_activan
@@ -3371,6 +3434,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: high
   notes: Halton Hills specialized transit (lower-tier; the town has NO fixed-route conventional transit). Age-OR-disability gate (unlike the other three, which are disability-only). Booking 905-702-6435. Fare unverified (not on page). Verified live (WebFetch) 2026-06-03.
+  action_url: https://www.haltonhills.ca/en/residents/resources/Documents/ActiVan/ActiVanApplication.pdf
 
 --- prog_oakville_recreation_connection (Recreation Connection (Oakville Affordable Access))
   program_id: prog_oakville_recreation_connection
@@ -3429,6 +3493,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: medium
   notes: Burlington recreation fee assistance (lower-tier). Percentage discount; accepts ODSP/OW as income proof. Contact 905-335-7738 x8501; feeassistance@burlington.ca. Verified (WebFetch) 2026-06-03.
+  action_url: https://webforms.burlington.ca/Parks-and-Recreation/Recreation-Fee-Assistance
 
 --- prog_milton_financial_assistance (Recreation Financial Assistance (Milton))
   program_id: prog_milton_financial_assistance
@@ -3459,6 +3524,7 @@ PROGRAMS
   last_verified_date: 2026-06-03
   confidence: medium
   notes: Milton recreation fee assistance (lower-tier). $300/person/yr, LICO-before-tax. Contact 905-864-4132. Verified (WebFetch) 2026-06-03.
+  action_url: https://forms.milton.ca/Community/Financial-Assistance-Request
 
 --- prog_halton_hills_rec_assistance (Recreation Financial Assistance (Halton Hills))
   program_id: prog_halton_hills_rec_assistance
@@ -3722,6 +3788,7 @@ PROGRAMS
   last_verified_date: 2026-06-15
   confidence: high
   notes: City of Richmond Hill recreation fee assistance. Pure LICO income test; no OW/ODSP bypass (documented) — contrast PLAY. URL verified live 2026-06-15.
+  action_url: https://forms.richmondhill.ca/Community-Services/Fee-Assistance-Program
 
 --- prog_newmarket_care (CARE — Create Accessible Recreation for Everyone (Town of Newmarket))
   program_id: prog_newmarket_care
@@ -3750,6 +3817,7 @@ PROGRAMS
   last_verified_date: 2026-06-15
   confidence: high
   notes: Town of Newmarket recreation fee assistance. Contact 905-953-5301 / ctjs@newmarket.ca. URL verified live 2026-06-15.
+  action_url: https://www.newmarket.ca/media/file/care-applicationform2023
 
 --- prog_aurora_fair_access (F.A.I.R. Access — Fee Assistance in Recreation (Town of Aurora))
   program_id: prog_aurora_fair_access
@@ -3778,6 +3846,7 @@ PROGRAMS
   last_verified_date: 2026-06-15
   confidence: high
   notes: Town of Aurora recreation fee assistance. Was FULL / waitlist-only for 2026 at verification — relevant to activation expectations; re-verify capacity on refresh. URL verified live 2026-06-15.
+  action_url: https://webforms.aurora.ca/Community-Services/FAIR-Access-Application-Form
 
 --- prog_king_cap (Community Assistance Program (CAP) — Township of King)
   program_id: prog_king_cap
@@ -3806,6 +3875,7 @@ PROGRAMS
   last_verified_date: 2026-06-15
   confidence: medium
   notes: Township of King recreation assistance (also reachable at enrichking.ca/cap). Contact cap@king.ca / 905-833-5321. Medium pending published threshold confirmation. URL verified live 2026-06-15.
+  action_url: https://forms.king.ca/Forms/FORM-COM-153-Community-Assistance-Program-CAP
 
 --- prog_march_break_reimbursement (March Break Reimbursement Fund)
   program_id: prog_march_break_reimbursement
@@ -3862,6 +3932,7 @@ PROGRAMS
   last_verified_date: 2026-06-16
   confidence: high
   notes: The Ontario sibling of the two federal student-disability grants already modelled (prog_csg_disability, prog_csg_services). Applied for together via one OSAP application + one disability verification (int_bswd_csg_se_stack). Apply through the school's accessibility/disability services office. The OSAP portal recently reorganised URLs (an older slug 404'd); the English A-Z aid page POCONT1_090876 was confirmed live 2026-06-16 (090877 is the French version). Surfaced in the Leah B. resource teardown.
+  action_url: https://osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml?lang=en
 
 --- prog_york_housing_stability (Housing Stability Program — York Region)
   program_id: prog_york_housing_stability

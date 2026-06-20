@@ -44,7 +44,7 @@ Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_plannin
 |---|---|---|---|---|
 | 0 — groundwork | (this session) | ✅ done | — | — |
 | 1 — Planning Network teardown | done 2026-06-18 | ✅ done | `notes/next_session_phase1_planning_network.md` | ✅ Phase 2 prompt written |
-| 2 — Layer 1 audit + action URLs | next | ⏳ ready to start | `notes/next_session_phase2_layer1_audit.md` | Phase 3 prompt |
+| 2 — Layer 1 audit + action URLs | done 2026-06-19 | 🔄 store-only spine committed; 1 gate open | `notes/next_session_phase2_layer1_audit.md` | ✅ Phase 3 prompt written |
 | 3 — AD v1.1 surfacing | pending | ◻ blocked on P2 | (written at end of P2) | — (chain ends) |
 
 **Planning Network decision register feeds this chain.** Phase 1 produced

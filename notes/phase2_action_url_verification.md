@@ -1,0 +1,121 @@
+# Phase 2 · M2.3 — action-source verification log
+
+**Status:** in progress, 2026-06-19. Records each `action_url` verified to the live gov source +
+the **fetchability per source** (so the freshness runbook §8 records the right re-pull method).
+Companion to the audit ([`phase2_action_url_audit.md`](phase2_action_url_audit.md)). Discipline:
+verify-to-source, additive, store-only; a wrong/dead URL is worse than `NONE`.
+
+## Federal block — Chrome-MCP (canada.ca), MAIN session, 2026-06-19
+
+Run against the owner-bootstrapped browser (canada.ca is WebFetch-403 per
+[[chrome-mcp-for-canada-ca]]). **Key finding: the federal action-source gap collapses to essentially
+just the DTC's T2201** — every other federal program is already at an apply portal, is claimed on the
+income-tax return, or is opened at a financial institution.
+
+| program_id | action_url (verified live) | fetchability | result |
+|---|---|---|---|
+| `prog_dtc` | `https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html` | **Chrome-needed** (canada.ca 403s WebFetch) | ✅ **NEW** — T2201 Disability Tax Credit Certificate (the practitioner form). The canonical **"both"** row: `apply_url` = how-apply-dtc.html (hosts the *digital* application) + `action_url` = T2201 (the PDF). Phase 3 must frame the pair. |
+| `prog_rdsp` | NONE | Chrome-needed | ✅ Confirmed **no distinct applicant action source** — an RDSP is opened at a participating financial institution; the canada.ca "issuers" page is for institutions, not families. `apply_url` (Opening an RDSP) stays as the most action-proximate. ★ resolved to `—`. |
+| `prog_gst_smv` | (already `apply_url`) | Chrome-needed | ✅ `apply_url` already = the GST518 fillable-form page (verified live, title "GST518 … Rebate Application", fillable PDF). No separate `action_url`. |
+| `prog_cdb` | (already `apply_url`) | Chrome-needed | `apply_url` = canada-disability-benefit/apply.html is already the apply portal. Optional secondary: the **CDB estimator** — see BLOCKED below. |
+| `prog_cpp_d` | (already `apply_url`) | Chrome-needed | `apply_url` = cpp-disability-benefit/apply.html already the apply landing (links ISP-1151). The standalone ISP-1151 form is on the blocked `.gc.ca` catalogue — see BLOCKED. |
+
+**BLOCKED domains (extension grant covers `canada.ca` but NOT `.gc.ca` / `service.canada.ca` subdomains):**
+- CDB estimator `estimateurpcph-cdbestimator.service.canada.ca/en` — a flagged D-data-3 lead (one-click
+  amount preview). Couldn't load (domain not in the extension allow-list). **Owner can extend the grant**
+  if we want to carry it; it's a Phase-3 / F19 surfacing asset, not needed for the action_url spine.
+- `catalogue.servicecanada.gc.ca` (ISP-1151 CPP-D kit; EMP5608 RDSP-bond form) — same block. EMP5608 is a
+  secondary/appeal form (Phase-3-ish). The `canada.ca` apply pages already cover the primary action.
+
+→ **Decision:** the `canada.ca`-hosted pages are the stable action_urls; the blocked `.gc.ca` tools are
+optional. Not blocking Phase 2. Flagged to owner for an optional permission extension.
+
+## Provincial + municipal blocks — WebFetch fan-out (5 background agents)
+
+All 5 clusters verified. **29 `action_url` values populated** (1 federal + 11 provincial + 2 Toronto +
+4 Hamilton/Peel + 7 Halton + 4 York). The rest of the 95 correctly have **no** `action_url` — `apply_url`
+is already the action source, or there is no distinct one (tax-return line, automatic enrolment, legal
+mechanism, assessment/phone-intake-routed, or opened-at-a-bank).
+
+| program_id | action_url (verified live) | fetchability | result |
+|---|---|---|---|
+| `prog_dso` | `dsontario.ca/find-your-dso` | WebFetch-OK | ✅ NEW — regional front-door finder (the DSO intake gateway). |
+| `prog_passport_baseline` | `dsontario.ca/find-your-dso` | WebFetch-OK | ✅ NEW — Passport application routes through the DSO. |
+| `prog_passport_full` | `eclaim.passportone.com/` | WebFetch-OK | ✅ NEW — PassportONE eClaim reimbursement portal (the "I have the funding, now claim it" action). |
+| `prog_ssah` | `forms.mgcs.gov.on.ca/en/dataset/006-1915` | WebFetch-OK | ✅ NEW — Form 006-1915E (used the **dataset landing page** over the deep UUID PDF for durability). |
+| `prog_acsd` | `tpon.gov.on.ca/indiv/#/acsd` | WebFetch-OK | ✅ NEW — online ACSD application (TPON portal; PDF alt also live). |
+| `prog_oap_foundational` / `prog_oap_core` | `accessoap.ca/` | **Chrome-needed/JS-only** (TLS-blocks WebFetch; authoritative — ontario.ca links it verbatim) | ✅ NEW — AccessOAP single point of access (registration). |
+| `prog_healthy_smiles` | `forms.mgcs.gov.on.ca/en/dataset/014-4953-64` | WebFetch-OK | ✅ NEW — HSO General Application (dataset landing). |
+| `prog_bswd` | `osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml` | WebFetch-OK | ✅ NEW — gating action = OSAP application + disability verification (apply_url A-Z page stays as explainer). |
+| `prog_csg_disability` / `prog_csg_services` | `osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml` | WebFetch-OK | ✅ NEW — federal grants delivered through the OSAP application. |
+| `prog_adp` | NONE | WebFetch-OK | Confirmed **no single applicant form** — device-category-specific, authorizer/vendor-submitted. |
+| `prog_ttc_support_person_card` | `cdn.ttc.ca/.../Support-Person_Assistance_Card_Application_Form.pdf` | WebFetch-OK | ✅ NEW — fillable PDF w/ professional-certification section. (CDN media path — re-pull-on-rot.) |
+| `prog_toronto_property_tax_relief` | `toronto.ca/wp-content/uploads/2026/05/9047-2026PropertyTaxWater-ReliefApplication.pdf` | WebFetch-OK | ✅ NEW — 2026 fillable PDF. **Year-stamped URL → annual freshness trigger.** (Program rebranded "Property Tax, Water & Solid Waste Relief".) |
+| `prog_hsr_fare_assist` | `specialsupportsbenefits.hamilton.ca/` | WebFetch-OK | ✅ NEW — applied via the shared Special Supports portal (same URL as `prog_hamilton_special_supports`). |
+| `prog_hamilton_rap` | `hamilton.ca/form/recreation-assistance-program-ap` | WebFetch-OK (form body JS) | ✅ NEW — online RAP form (PDF fallback exists). |
+| `prog_peel_affordable_transit` | `peelregion.my.site.com/resident/s/affordable-transit` | **Chrome-needed/JS-only** (Salesforce 403; authoritative — peelregion.ca links it) | ✅ NEW — online application portal. |
+| `prog_brampton_activeassist` | `brampton.ca/.../ActiveAssist%20-Program-Application-Form.pdf` | WebFetch-OK (PDF) | ✅ NEW — fillable PDF (online workflow portal is JS-only). |
+| `prog_halton_hatch_housing` | `halton.ca/Repository/HATCH-Application-Form` | WebFetch-OK | ✅ NEW — HATCH/RGI application PDF (mail-in; no online portal). |
+| `prog_oakville_care_a_van` | `oakvilletransit.ca/getmedia/.../transit-specialized-transit-application.pdf` | WebFetch-OK | ✅ NEW — specialized-transit application PDF. |
+| `prog_burlington_specialized_transit` | `burlington.ca/.../Specialized-Transit-Application-Form.pdf` | WebFetch-OK | ✅ NEW — specialized-transit application PDF. |
+| `prog_milton_access_plus` | `milton.ca/.../2025-Specialized-Transit-Form-...pdf` | WebFetch-OK | ✅ NEW — access+ application PDF. **Year-stamped → freshness trigger.** |
+| `prog_halton_hills_activan` | `haltonhills.ca/.../ActiVan/ActiVanApplication.pdf` | WebFetch-OK | ✅ NEW — ActiVan application PDF. |
+| `prog_burlington_rec_fee_assistance` | `webforms.burlington.ca/Parks-and-Recreation/Recreation-Fee-Assistance` | WebFetch-OK | ✅ NEW — online fee-assistance form. |
+| `prog_milton_financial_assistance` | `forms.milton.ca/Community/Financial-Assistance-Request` | WebFetch-OK | ✅ NEW — online financial-assistance form. |
+| `prog_richmond_hill_fee_assistance` | `forms.richmondhill.ca/Community-Services/Fee-Assistance-Program` | WebFetch-OK | ✅ NEW — online fee-assistance form. |
+| `prog_newmarket_care` | `newmarket.ca/media/file/care-applicationform2023` | WebFetch-OK | ✅ NEW — chose the **gov-hosted PDF** over the official Typeform (authoritative-host discipline). |
+| `prog_aurora_fair_access` | `webforms.aurora.ca/Community-Services/FAIR-Access-Application-Form` | WebFetch-OK | ✅ NEW — online F.A.I.R. Access form. |
+| `prog_king_cap` | `forms.king.ca/Forms/FORM-COM-153-Community-Assistance-Program-CAP` | WebFetch-OK | ✅ NEW — online CAP form. (FLAG: our `apply_url` `king.ca/cap` 404s intermittently — candidate repoint, Phase 3.) |
+
+**NONE / already-action (no `action_url` added — correct end-state):** HSF (caseworker-routed), Toronto Fair
+Pass / Wheel-Trans / Welcome Policy / Adapted-Inclusive (apply_url already action), Hamilton Special Supports
++ Mississauga ActiveAssist (already portals), Oakville Rec Connection + Halton Hills Rec (on-site/contact-only),
+York TAP (phone-only 2026), Vaughan RecAssist (vaughan.ca 403 — no distinct form confirmed; leave NONE), York
+Mobility/PLAY/Housing (already action), Halton SPLIT (existing apply_url is the Salesforce portal).
+
+**Fetchability flags for the freshness runbook (§8 Refresh, F3):** re-pull via **Chrome-MCP** for
+`accessoap.ca` (both OAP rows) and `peelregion.my.site.com` (Peel Affordable Transit) — both JS/TLS-block
+WebFetch but are authoritative (their gov referrer pages link them verbatim). **Annual year-stamped URLs**
+(Toronto property-tax PDF, Milton access+ PDF) are freshness triggers. Everything else is WebFetch-OK.
+
+## Appeal / retroactive windows (D-data-6) — verified
+
+**Federal (Chrome-MCP, canada.ca):**
+- `prog_dtc` — appeal: Notice of Objection within **90 days** of the notice of determination (how-apply-dtc.html);
+  retroactive: **up to 10 years** — adjust prior returns once approved (claiming-dtc.html, verified live).
+- `prog_cpp_d` — appeal: **reconsideration in writing within 90 days** of the decision letter → Social Security
+  Tribunal (after-apply.html, verified live). *Bonus D10:* the page states the **120-calendar-day** decision
+  service standard (matches `external_wait_time_sources.md`).
+
+**Provincial (WebFetch):** `prog_odsp`/`prog_ow`/`prog_acsd` — Internal Review **30 days** → Social Benefits
+Tribunal **30 days** (shared spine). `prog_ssah` — two-level: Regional Director **20 business days** → ADM
+**20 business days** (final, no tribunal). `prog_dso`/`prog_passport_*` — DSO 3-stage eligibility review
+(**25 / 10 / 10 business days**). `prog_adp` — appealable (Part 10 of the ADP Manual); no published day-count
+(`confidence: medium`). **Retroactive:** `prog_odsp` = no fixed limit (4-month cap eliminated 2006);
+`prog_trillium_drug` = within program year (apply by Sep 30 for Aug-1 reimbursement). `prog_oap_*` appeal =
+**NONE published** (informal AccessOAP IRO only) → left null (honest, not fabricated).
+
+## D2 fund_spend_catalog (eligible/excluded spend) — verified
+
+22 rows across Passport / SSAH / Enhanced Respite / FMHC. **SSAH full eligible+excluded list captured**
+(closes the empty-SSAH gap — the kickoff priority). Passport: published eligible categories + the 2023-removed
+exclusions (gaming, streaming, behavioural interventions, service fees). **Two `confidence: medium` gaps
+flagged in-row:** Passport's *full* inadmissible list + FMHC's *who-cannot-be-paid* rules live in PDFs
+(`files.ontario.ca` Passport Guidelines is AES-encrypted — `pypdf` needs `cryptography`, not installed; Read
+needs poppler; Chrome blocks `files.ontario.ca`). Captured everything the authoritative HTML publishes; the
+PDF-only details are a documented follow-on, not fabricated.
+
+## ⚠ Gate finding — IF + navigator orgs are NOT store-only
+
+The 3 navigator `local_resources` rows (OIFN, Plan Institute, Pathway to Benefits) were **researched and ready**
+(see below) but **`local_resources` IS assembled into the served compact prompt** — adding them changed the
+served prompt (≈48 lines), which is a **golden-gated** change, not store-only. Per the kickoff STOP rule +
+[[gated-opus-run-approval]], they were **pulled back out** to keep Phase 2 pure store-only. They are queued for
+the owner's gate decision (recommend: fold into the Phase 3 golden run, which is gated anyway). The rows are
+preserved in `/tmp/populate_phase2.py` `NEW_LOCAL` and below:
+- **OIFN** (`oifn.ca`, intake_routing, province-wide) — how D-data-1 Independent Facilitation enters Layer 1
+  (routing, **not** a program row). Caveat: OIFN doesn't endorse listed facilitators.
+- **Plan Institute** (`planinstitute.ca`, service_provider, helpline **1-844-311-7526**).
+- **Pathway to Benefits** (`benefitspathway.ca`, Mood Disorders Society, service_provider, **1-888-975-9990**).
+- **SKIP** (researched, rejected): Inclusion Canada (national-only, redundant with Community Living Ontario,
+  already modeled) and Prosper Canada/Compass (our competitor + a self-serve tool, not free human help).

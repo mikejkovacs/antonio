@@ -1,8 +1,14 @@
 # Caregiver Exploration — Data Schema (Layer One and Layer Two)
 
-**Version:** 0.14 (geography model made explicit + `administering_tier` added to programs; see the Geography model section under the local tier)
+**Version:** 0.15 (action-source coverage: additive `action_url` + `appeal_window` + `retroactive_window` columns on programs; new `fund_spend_catalog` table — all **store-only**, see below)
 **Scope:** Layer One: federal Canadian + Ontario provincial programs relevant to a person in Ontario with a developmental disability and their caregivers. Layer Two: per-family projection of that landscape onto a specific Care Receiver, Caregiver(s), evidence on hand, and enrollment states. A person in Ontario cares about both layers; "Ontario only" means Ontario provincial *plus* federal, since federal applies wherever the person lives.
 **Purpose:** Layer One describes the programs and what each requires, neutral to any applicant. Layer Two captures one family's actual state against that landscape — what they have, where they stand, what's coming. Layer Two is drafted as a hypothesis-to-be-broken by caregiver conversations; entries are marked `decided` / `drafted` / `wants caregiver validation` so the validation conversations have a specific agenda.
+
+**Changes since v0.14 (action-source coverage — Phase 2, 2026-06-19 — see `notes/plan_action_source_coverage.md`, `notes/phase2_action_url_audit.md`, `notes/phase2_action_url_verification.md`):**
+- Added three **additive, store-only** columns to `programs` (Table 1): **`action_url`** (the most action-proximate government URL — a direct application form, online-apply portal, or registration page — distinct from the explainer `apply_url`; a program may carry the action URL, the explainer, both, or neither — all valid), **`appeal_window`** (deadline + mechanism to challenge a denial), and **`retroactive_window`** (how far back a benefit/claim can be backdated). `apply_url` is unchanged. Populated additively, verified to the live gov source: 29 `action_url`, 10 `appeal_window`, 3 `retroactive_window`.
+- Added new **`fund_spend_catalog`** table: structured eligible/excluded/conditional spend categories for the flexible funds (Passport, SSAH, Enhanced Respite, FMHC) — the "I have the money, now what can I spend it on?" job. See the table section below.
+- **Store-only (like `means_test_rules`):** none of these flow into the served/compact alpha context — `action_url`/`appeal_window`/`retroactive_window` are excluded by the compact field allow-list in `build_alpha_context.py`, and `fund_spend_catalog` is not assembled into context at all. They appear in the **full** reference context only. The served prompt + `web/prompt` copy stay byte-identical → **no golden gate** in Phase 2. Phase 3 (answer design) wires the action source + windows + spend catalog into the served prompt and adds the framing rules (golden-gated).
+- No change to the v0.7 voice prompt.
 
 **Changes since v0.13 (geography-structure audit, 2026-06-11 — see `notes/region_structure_audit.md`):**
 - Added `administering_tier` enum (`region` / `city` / `single_tier`) to `programs` (Table 1), populated for all `local_on` rows (empty for federal/provincial). Closes the one structural gap the audit found: the region-vs-city delivery tier for local programs previously lived only in free-text `administering_body`.
@@ -113,6 +119,9 @@ One row per program. Captures what the program is, who runs it, when it's active
 | `last_verified_date` | date | no | ISO 8601 — date this row was last verified against the authoritative source. Operationalises the Layer One freshness commitment (quarterly review + event-driven triggers). When stale beyond the threshold, answers grounded in this row should surface the staleness to the user. |
 | `confidence` | enum | yes | `high` / `medium` / `low` |
 | `notes` | string | no | Free text |
+| `action_url` | string | no | **(v0.15, additive, store-only.)** The most **action-proximate** government URL — a direct application form, an online-apply portal, or a registration/application page — as distinct from the explainer `apply_url`. `null` when the `apply_url` is already the action source, or when no distinct action source exists (a tax-return line, automatic enrolment, a legal mechanism, an assessment/phone-intake-routed service, or a fund opened at a financial institution). A program may carry the action URL, the explainer, both, or neither — all valid. Verified to the live gov source; **not surfaced in the served prompt in V1** (Phase 3 wires it in). |
+| `appeal_window` | string | no | **(v0.15, additive, store-only.)** The deadline + mechanism to challenge a denial (e.g. "File a Notice of Objection within 90 days of the notice of determination"; "Internal Review within 30 days → Social Benefits Tribunal within 30 days"). `null` where no formal appeal/review is published. Backs the Phase-3 proactive appeal-window surfacing (D7). |
+| `retroactive_window` | string | no | **(v0.15, additive, store-only.)** How far back a benefit/claim can be backdated, if at all (e.g. DTC "up to 10 years"). `null` where none is published. Backs the Phase-3 retroactive-window surfacing (D8). |
 
 ### Notes on key columns
 
@@ -298,6 +307,26 @@ Multi-program rules that don't fit cleanly into gateway relationships, evidence 
 ### Notes on use
 
 Interaction rules are read alongside the four source tables when the system answers multi-hop questions. They are *not* alternatives to the existing gateway/enrollment relationships in `programs` and `evidence_types`; they capture rules that aren't naturally representable there. When a rule *could* be modeled either as an interaction row or as a structural relationship in the other tables, prefer the structural representation; reserve `program_interactions` for genuinely cross-cutting rules.
+
+---
+
+## Table 5c — `fund_spend_catalog` (added v0.15; additive, store-only)
+
+Structured eligible/excluded/conditional spend categories for the **flexible funds** — the programs that hand a family money to spend (Passport, SSAH, Enhanced Respite, FMHC). Answers the post-allocation **"I have the money, now what can I spend it on?"** job that the explainers leave to prose. One row per (fund, spend category). Verified to the authoritative program page; **store-only** (not assembled into the served prompt — Phase 3 wires it in alongside the eligible-vs-excluded answer pattern, D9/D2).
+
+| Column | Type | Required | Description |
+|---|---|---|---|
+| `catalog_id` | string | yes | Stable ID, prefix `spend_` (e.g. `spend_ssah_basic_living`) |
+| `program_id` | string | yes | FK to `programs.program_id`. Pipe-separated when a category applies to more than one fund row (e.g. `prog_passport_baseline\|prog_passport_full`). |
+| `category` | string | yes | Short spend-category name (e.g. "Caregiver respite", "Basic living costs") |
+| `eligibility` | enum | yes | `eligible` / `excluded` / `conditional` (conditional = allowed within a cap or only under a stated condition) |
+| `description` | string | yes | Plain-language statement of what the category covers / why it's excluded, faithful to the source |
+| `source_url` | string | yes | Authoritative gov page the rule was verified against |
+| `last_verified_date` | date | no | ISO 8601 |
+| `confidence` | enum | yes | `high` / `medium` / `low` |
+| `notes` | string | no | Free text — caps, effective dates, known-incomplete flags |
+
+**Coverage note (honest, [[reliability-over-polish]]):** the catalog carries what the **authoritative HTML** pages publish. Two known gaps are flagged in-row at `confidence: medium`: Passport's *full* inadmissible list and FMHC's *who-cannot-be-paid* rules live in PDFs (`files.ontario.ca` Passport Guidelines; the FMHC fact-sheet) that could not be decoded this session — capture them before treating those exclusion lists as exhaustive. SSAH's eligible/excluded lists are complete (published in HTML). Enhanced Respite inherits the SSAH categories (its source defers to SSAH); only its $4,130 cap + reimbursement mechanism are fund-specific.
 
 ---
 

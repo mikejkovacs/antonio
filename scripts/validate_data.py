@@ -112,6 +112,7 @@ def main():
     _, _, local = load("local_resources")
     _, _, geo = load("geography_crosswalk")
     _, _, mtr = load("means_test_rules")
+    _, _, catalog = load("fund_spend_catalog")
 
     # primary-key uniqueness
     prog_ids = unique("programs", programs, "program_id")
@@ -122,6 +123,7 @@ def main():
     unique("local_resources", local, "resource_id")
     unique("geography_crosswalk", geo, "municipality")
     unique("means_test_rules", mtr, "rule_id")
+    unique("fund_spend_catalog", catalog, "catalog_id")
 
     # foreign keys
     check_fk("program_requirement_evidence", pre, "program_id", prog_ids, label="program")
@@ -133,6 +135,7 @@ def main():
     check_fk("evidence_types", evidence, "produced_by_enrollment_in_program_id", prog_ids, label="program")
     check_fk("means_test_rules", mtr, "program_id", prog_ids, label="program")
     check_fk("means_test_rules", mtr, "source_interaction_id", set(r["interaction_id"] for r in interactions), label="interaction")
+    check_fk("fund_spend_catalog", catalog, "program_id", prog_ids, pipe=True, label="program")
 
     # is_mandatory consistency within a (program, requirement) pair
     grp = defaultdict(set)
@@ -174,10 +177,31 @@ def main():
     check_enum("means_test_rules", mtr, "basis", {
         "per_benefit_unit", "per_member", "per_dependant", "none"})
     check_enum("means_test_rules", mtr, "confidence", CONFIDENCE)
+    check_enum("fund_spend_catalog", catalog, "eligibility", {"eligible", "excluded", "conditional"})
+    check_enum("fund_spend_catalog", catalog, "confidence", CONFIDENCE)
+
+    # action_url (additive, store-only): must be https on a recognized gov/agency host.
+    # Hard-fail non-https; warn (don't fail) on an unrecognized host so a legitimate new
+    # agency domain flags for review rather than breaking the build.
+    from urllib.parse import urlparse
+    RECOGNIZED_NON_CA = {"eclaim.passportone.com", "peelregion.my.site.com"}
+    for r in programs:
+        u = (r.get("action_url") or "").strip()
+        if not u:
+            continue
+        if not u.startswith("https://"):
+            err(f"programs.csv: action_url for {r['program_id']!r} is not https: {u!r}")
+            continue
+        host = urlparse(u).netloc.lower()
+        if not (host.endswith(".ca") or host in RECOGNIZED_NON_CA):
+            warnings.append(
+                f"programs.csv: action_url host {host!r} for {r['program_id']!r} "
+                f"is not a recognized gov/agency host — review before shipping")
 
     counts = (f"{len(programs)} programs · {len(requirements)} requirements · {len(evidence)} evidence "
               f"· {len(pre)} joins · {len(interactions)} interactions · {len(local)} local resources "
-              f"· {len(diagnoses)} diagnoses · {len(geo)} geographies · {len(mtr)} means-test rules")
+              f"· {len(diagnoses)} diagnoses · {len(geo)} geographies · {len(mtr)} means-test rules "
+              f"· {len(catalog)} spend-catalog rows")
 
     if errors:
         print(f"DATA VALIDATION FAILED — {len(errors)} error(s):", file=sys.stderr)
