@@ -1,0 +1,31 @@
+---
+name: store-only-vs-served-gate
+description: Which Layer 1 changes are store-only (no golden gate) vs served (golden-gated) — the build mechanics.
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: 1c1a510c-9622-46e2-9ddc-c863c5ba4003
+---
+
+What flows into the **served** alpha prompt (so a change is **golden-gated**, [[gated-opus-run-approval]]) vs
+what is **store-only** (validated + committed but invisible to the model in V1 → no golden gate), as wired in
+`scripts/build_alpha_context.py` + `scripts/regenerate_artifacts.sh`:
+
+- **Served (compact mode → `alpha_context_compact.txt` + `web/prompt/` copy):** `programs` fields **only those
+  in the `COMPACT_FIELDS["programs"]` allow-list**, plus `requirements`, `evidence_types`, the joins,
+  `program_interactions`, `diagnoses`, `geography_crosswalk`, and **`local_resources`**. Changing ANY of these
+  changes the served prompt → **golden-gated**.
+- **Store-only:** (a) a NEW `programs` column **not added to `COMPACT_FIELDS`** (e.g. `action_url`,
+  `appeal_window`, `retroactive_window` from Phase 2) — excluded from compact, appears in the non-served
+  `alpha_context_full.txt` only; (b) a CSV **not assembled into context at all** (`means_test_rules`,
+  `fund_spend_catalog`). Both are byte-identical-served → **no golden gate**.
+
+**The trap (hit 2026-06-19, Phase 2):** `local_resources` IS served. Adding rows to it (the IF + navigator
+orgs — OIFN, Plan Institute, Pathway to Benefits) changed the served compact prompt (~48 lines) and broke
+"store-only", even though the action_url column itself stayed clean. They were pulled back out and deferred to
+the golden-gated Phase 3. **Rule of thumb:** adding a Layer 1 **column** can be store-only; adding **rows** to
+an already-served table (programs, local_resources, interactions, geography) is NOT — it's golden-gated.
+
+**Verify store-only by construction, not by intent:** after regenerate, run
+`git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt` — green = truly store-only.
+See [[data-integrity-guard]], [[prompt-coverage-sync]], [[golden-run-cost-forecasting]].
