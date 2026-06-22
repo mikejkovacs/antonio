@@ -182,6 +182,78 @@ domain-blocked, so I downloaded both PDFs directly; installing `cryptography` (o
 
 **Totals after both passes: action_url = 30, appeal_window = 11, retroactive_window = 5, spend-catalog = 34 (all high).**
 
+## Passport deep-dive (beta-user-driven, 2026-06-22) — claim deadline, carryover, submission channels
+
+Triggered by a beta Passport user + the PMF Client Experience Survey (Q15 claim-submission methods) and a
+"Passport claim deadline" 1-pager. Verified to the MCCSS Passport Guidelines PDF + `passportfunding.ca/filing-claims`
+(WebFetch-confirmed live). Two new store-only `programs` columns added (`alt_action_urls`, `funding_period_rules`).
+
+- **Carryover: NONE** (definitive) — "you may not carry over any unused funding from one fiscal year to the
+  next." Fiscal year = Apr 1–Mar 31. (Firms up the old vague "carryover rules vary.")
+- **NEW provincial claim-submission deadline** (supersedes the 2023 guidelines' "agency-set"): expenses
+  *received* on/after Apr 1 2026 → submit within **12 months after the fiscal year of receipt ends**
+  (= March 31 of the second year after that FY began; e.g. received FY2026-27 → by Mar 31 2028). Transition:
+  expenses received on/before Mar 31 2026 → by **Mar 31 2027**. The claim's fiscal year is set by the date the
+  item/service is **received** (not ordered/paid). Computable → Phase 3 can proactively surface "your last day
+  to claim this is …". Captured in `funding_period_rules` (both Passport rows).
+- **Claim-submission channels** (survey + guidelines): two free **ministry-endorsed** e-filing platforms —
+  **eCLAIM** and **MyDirectPlan (MDP)** — plus mail/fax/email. (Resolves the old Planning-Network "verify MDP
+  endorsement" question: YES, the official guidelines link it.) `action_url` keeps eCLAIM/DSO-finder;
+  `alt_action_urls` adds MyDirectPlan (`passportfunding.ca/learn-about-mydirectplan`).
+- **DSO ↔ Passport ↔ agency model** (recorded for clarity): DSO = eligibility front door (ADSS + SIS-A) →
+  on confirmation the file transfers to the regional Passport agency = the money administrator (service
+  agreement, funding plan, PMF, claims). 4 agencies cover our 5 regions (CWSDS Central West spans Peel+Halton).
+- **⚠ Phase-3 reconciliation:** the *served* `typical_annual_value_notes` for `prog_passport_baseline` still
+  says "Carryover and renewal rules vary; current MCCSS deadline is 31 March of the year after the expense" —
+  the carryover half is now known-wrong (there is NO carryover) and the deadline half is now precisely the new
+  rule. That field IS in the compact/served prompt, so correcting it is **golden-gated** → do it in Phase 3
+  when `funding_period_rules` is wired in (don't touch it in this store-only pass).
+- **D1 reminder (for the record):** ordered application steps (Passport: DSO confirm → file transfers to local
+  agency → designate PMF → sign service agreement → develop funding plan → submit claims via eCLAIM/MDP) live
+  in program `notes`; turning them into a personalized progress-checklist is roadmap item **D1** (FUT), an
+  answer-design capability, not a Layer-1 data gap.
+
+**Totals after the Passport deep-dive: action_url = 30, appeal_window = 11, retroactive_window = 5,
+alt_action_urls = 2, funding_period_rules = 2, spend-catalog = 34 (all high).**
+
+## Passport full-guidelines page-by-page review (2026-06-22) — mechanics added
+
+A page-by-page read of the 30-page MCCSS Passport Guidelines (Apr 2023) surfaced the program's operational
+**mechanics** (the "how the funding actually works" layer) that we hadn't modelled. Captured **store-only**:
+- **New `program_mechanics` column** on `programs`, populated for both Passport rows: the three **Service
+  Options** (Self-Administer / Transfer Payment Recipient / Broker), the **PMF role + rules** (must have one;
+  self/friend/family/OPGT/TPR; **cannot be a paid support worker**), Service-Agreement-before-claim, Modified
+  Accrual Accounting, supporting-document rules (credit-card/bank statements NOT accepted), advances for
+  hardship, the pre-approval process, and repayment/misuse.
+- **Spend-catalog refinements:** live-event tickets now note **max 2 tickets/event** (recipient + support
+  worker); added **employer costs** (CPP/EI/WSIB/vacation pay) as an eligible row when you direct-hire.
+- Cross-validation: Appendix C explicitly names **OIFN** for person-directed planning (confirms the deferred
+  OIFN/Independent-Facilitation decision); person-directed planning has a **$2,500/yr** cap (already captured).
+
+### ⚠ DEFERRED to Phase 3 (golden-gated — `program_interactions` is SERVED, not store-only)
+
+These two are rule-like and the owner wants them as discrete `program_interactions` rows for deterministic
+reasoning ("can I pay my mom?") — but adding interaction rows changes the served prompt, so they ride the
+Phase 3 golden gate (same reason the navigator `local_resources` rows are deferred). Exact content queued:
+
+1. **`int_passport_support_worker_payee_exclusions`** — programs_involved `prog_passport_baseline|prog_passport_full`.
+   *Family, friends, and neighbours CAN be registered and paid as Passport support workers, EXCEPT these who
+   cannot be paid: anyone under 18 (incl. family members under 18); the recipient's spouse; the recipient's
+   parents/stepparents; the unpaid primary caregiver(s); the spouse of a primary caregiver; the Person Managing
+   Funds (PMF); and anyone already receiving MCCSS compensation for the recipient's care (supportive living, a
+   Transfer Payment Recipient, the Adult Protective Service Worker program, or the Host Family program — incl.
+   adults living in the Host Family home).* Source: Passport Guidelines Appendix A, p.22. (kind: add an
+   `eligibility_rule` enum value, or use `calculation_rule` — decide at the Phase-3 gate.)
+2. **`int_passport_respite_removed_supportive_living`** — programs_involved `prog_passport_baseline|prog_passport_full`
+   (consider also `prog_residential_supports`). trigger: *recipient moves into a ministry-funded supportive-living
+   setting / other arrangement (e.g. LTC) with no unpaid primary caregiver providing in-person day-to-day
+   support.* consequence: *the caregiver-respite portion is removed from the annual Passport allocation; also,
+   paid caregivers in the ministry-funded Host Family program may not receive respite under Passport.* Source:
+   Passport Guidelines p.13. (kind: `calculation_rule` — it changes the allocation amount.)
+
+*Answer-design (→ Phase 3, not Layer-1 rows):* the guidelines' "quality is your job / complaints go to the
+provider / questions to ask a provider" material (p.29-30) is guidance, captured for Phase-3 answer patterns.
+
 ## ⚠ Gate finding — IF + navigator orgs are NOT store-only
 
 The 3 navigator `local_resources` rows (OIFN, Plan Institute, Pathway to Benefits) were **researched and ready**

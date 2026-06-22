@@ -98,6 +98,22 @@ they ride that gate at no extra cost). The exact verified rows are preserved in 
   a self-serve tool, not free human help — surfacing it undercuts positioning).
 - These rows back **D3** (triage to free human help) — surface them when a caregiver needs a human.
 
+## ⚠ Carried-over GATE from Phase 2 — two Passport `program_interactions` rows
+
+`program_interactions` is **served** → adding rows is golden-gated, so two verified Passport rules were captured
+store-only in `program_mechanics`/notes and **deferred here** for the Phase 3 golden batch. Add them as discrete
+interaction rows (the owner-approved deterministic representation). **Exact content is in
+[`phase2_action_url_verification.md`](phase2_action_url_verification.md)** ("DEFERRED to Phase 3" subsection):
+1. **`int_passport_support_worker_payee_exclusions`** — who can/can't be paid as a Passport support worker
+   (no spouse/parents/UPC/PMF/under-18/MCCSS-funded; other family/friends OK). Backs "can I pay my relative?"
+   answers. *(Decide the `kind`: add an `eligibility_rule` enum value to `program_interactions.kind` +
+   `validate_data.py`, or reuse `calculation_rule`.)*
+2. **`int_passport_respite_removed_supportive_living`** — caregiver-respite portion removed from the allocation
+   on a move to ministry-funded supportive living (`kind = calculation_rule`).
+Also fold in the **Passport `program_mechanics`** (Service Options, PMF, MAA, advances, pre-approval) when
+wiring the served prompt, and the **carryover correction** to the served `typical_annual_value_notes` (it still
+says "carryover rules vary" — now known-wrong; no carryover).
+
 ## Definition of done
 
 Action source + windows + spend catalog + navigator rows wired into the served prompt; the AD v1.1 +

@@ -186,17 +186,22 @@ def main():
     from urllib.parse import urlparse
     RECOGNIZED_NON_CA = {"eclaim.passportone.com", "peelregion.my.site.com"}
     for r in programs:
-        u = (r.get("action_url") or "").strip()
-        if not u:
-            continue
-        if not u.startswith("https://"):
-            err(f"programs.csv: action_url for {r['program_id']!r} is not https: {u!r}")
-            continue
-        host = urlparse(u).netloc.lower()
-        if not (host.endswith(".ca") or host in RECOGNIZED_NON_CA):
-            warnings.append(
-                f"programs.csv: action_url host {host!r} for {r['program_id']!r} "
-                f"is not a recognized gov/agency host — review before shipping")
+        for col in ("action_url", "alt_action_urls"):
+            raw = (r.get(col) or "").strip()
+            if not raw:
+                continue
+            for u in raw.split("|"):
+                u = u.strip()
+                if not u:
+                    continue
+                if not u.startswith("https://"):
+                    err(f"programs.csv: {col} for {r['program_id']!r} is not https: {u!r}")
+                    continue
+                host = urlparse(u).netloc.lower()
+                if not (host.endswith(".ca") or host in RECOGNIZED_NON_CA):
+                    warnings.append(
+                        f"programs.csv: {col} host {host!r} for {r['program_id']!r} "
+                        f"is not a recognized gov/agency host — review before shipping")
 
     counts = (f"{len(programs)} programs · {len(requirements)} requirements · {len(evidence)} evidence "
               f"· {len(pre)} joins · {len(interactions)} interactions · {len(local)} local resources "
