@@ -23,8 +23,17 @@ hub + CRA PWD page (Chrome-MCP). **~10–11 net-new in-scope programs** to deep-
 Allowance + early-childhood cluster (Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP);
 *fed* — CPP Children's Benefit, Refundable Medical Expense Supplement, Excise Gasoline Tax Refund, MHRTC(thin),
 Home Buyers' Amount(thin). **Owner triage:** both prov gaps IN as rows; served findings held as **exact-content
-queue** in `phase2.5_validation_findings.md` (not a staging branch). **NEXT = the deep-dive tier** (Tier 1–2 +
-the census-found programs; federal ones need Chrome-MCP). Census = first of the two conviction exit criteria.
+queue** in `phase2.5_validation_findings.md` (not a staging branch). Census = first of the two conviction exit criteria.
+
+**DEEP-DIVE TIER PROGRESS:** DONE = SSAH, ODSP (prior, report-only) + **DTC, CDB, RDSP** (2026-06-22 federal
+Chrome-MCP block; commits `e6321a8`/`63c12e5`; artifact `notes/phase2.5_federal_deepdive.md`). All 3 federal STRONG
+vs source (DTC Folio S1-F1-C2 end-to-end); store-only `program_mechanics` applied gate-free (served compact
+byte-identical, confirmed); served findings + 5 census-found federal rows queued. **Federal Tier-1 core = COMPLETE.**
+**REMAINING Tier-1** (provincial, WebFetch — no Chrome-MCP): DSO, Passport, ACSD, OAP, ADP + provincial
+census-found (SDA + early-childhood cluster); **then Tier 2** (FMHC, Enhanced Respite, Trillium…). A few programs
+per session. **Gate-label note:** `action_url`/`appeal_window`/`retroactive_window`/`alt_action_urls`/
+`funding_period_rules`/`program_mechanics` confirmed NOT in `COMPACT_FIELDS` → all store-only (the prior ODSP
+findings mislabeled `action_url` as served — corrected in the queue).
 
 **The four-level model → four skills + an orchestrator** (Phase 2.5 of the action-source plan
 `plan_action_source_coverage.md`; roadmap **F20**):
