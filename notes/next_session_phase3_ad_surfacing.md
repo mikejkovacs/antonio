@@ -19,6 +19,43 @@ with disabilities ≤65 discover + claim federal/provincial/local benefits). Gro
 [[gated-opus-run-approval]], [[prompt-coverage-sync]], [[data-integrity-guard]], [[caregiver-warm-nurse-tone]],
 [[tone-language-habits]], [[reliability-over-polish]], [[golden-run-cost-forecasting]].
 
+## ⚠ Phase 3 inputs manifest — walk this checklist; nothing gets missed
+
+A lot accumulated across Phase 2 / 2.5a / 2.5b, spread across files. **This manifest is the no-miss mechanism:
+before finalizing Phase 3, consult every SOURCE below and confirm every CATEGORY is either folded into the
+served prompt + a golden scenario, or explicitly deferred with a reason.** (This prompt itself is *updated at the
+end of Phase 2.5b* to inline the sweep's results — but keep this manifest as the audit checklist.)
+
+**Sources to read (all of them):**
+- [`planning_network_decisions.md`](planning_network_decisions.md) → bucket **P3** (the answer-design decisions).
+- [`answer_design.md`](answer_design.md) → **AD v1.1** items.
+- [`phase2_action_url_verification.md`](phase2_action_url_verification.md) → Phase 2 **deferred served items**.
+- [`phase2.5_validation_findings.md`](phase2.5_validation_findings.md) → SSAH/ODSP **+ ALL Phase-2.5b sweep served findings** (this file accumulates them).
+- The Layer 1 **store-only data** added in Phase 2/2.5 (the 6 `programs` columns + `fund_spend_catalog`) — to wire into the served context.
+- Memory: [[layer1-comprehensiveness-model]], [[store-only-vs-served-gate]], [[prompt-coverage-sync]].
+
+**Categories to fold in (tick each):**
+1. **Wire store-only data → served** (`build_alpha_context.py`): `action_url`, `appeal_window`,
+   `retroactive_window`, `alt_action_urls`, `funding_period_rules`, `program_mechanics`, `fund_spend_catalog`
+   — plus the framing rules that use them.
+2. **Deferred SERVED rows** (golden-gated, queued): IF + navigator `local_resources` (OIFN, Plan Institute,
+   Pathway to Benefits); the 2 Passport `program_interactions` (payee exclusions, respite-removal); the **SSAH
+   fabricated-value fix**; ODSP `action_url`/`alt` + **EHB/THB** rows + DDP roster + couple rates; the
+   **carryover correction** to the served `typical_annual_value_notes`; **+ every served finding the 2.5b sweep
+   queued** (new programs from the census, per-program deepdive served findings).
+3. **Register P3 answer-design rules** (D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D15,D17,D18,D20,D24; guided by D28)
+   — each = a prompt rule + golden scenario.
+4. **AD v1.1**: one-link-per-response budget; stop deferring actionable links into "go deeper"; surface the
+   **action source** not just the explainer.
+5. **Action-vs-explainer "BOTH" framing cases** (DTC T2201 + how-apply; Passport DSO + eClaim; OSAP rows; etc.).
+6. **"Ontario landscape = federal + provincial + local, from the resident's view"** — make sure answers reason
+   across all three tiers, not provincial-only.
+7. **Loose ends:** King CAP `apply_url` repoint (king.ca/cap flaky → forms.king.ca); the cross-program
+   `legislation_reference` placeholder cleanup (data-quality, SSAH/ACSD/OAP/Enhanced-Respite).
+8. **Golden-gate discipline:** affected-subset first → full suite as final gate; owner approval + spend
+   estimate up front ([[gated-opus-run-approval]], [[golden-run-cost-forecasting]]); [[prompt-coverage-sync]]
+   if you touch the coverage prose.
+
 ## What Phase 2 left you (the data is now CARRIED, store-only)
 
 Phase 2 added, additively + verified-to-source + **store-only** (not yet in the served prompt):
