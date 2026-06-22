@@ -1509,6 +1509,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Open the plan at a Canadian bank or credit union; thereafter grants/bonds accrue automatically when contributions are made (or for the bond, even without contributions for low-income families). Eligibility ends at 59 for new contributions; existing plans run beyond. Holder structure varies: beneficiary holds for capable adults; parent/guardian/qualifying family member holds for minors or incapable adults. Acquisition model: entitlement — once DTC is approved, the right to open and receive grants/bonds at the entitled rate is unconditional within age limits. RDSP balances are exempt from ODSP asset-limit calculation (significant).
+  retroactive_window: Grant/bond carry-forward: up to 10 years of unused grant and bond entitlements can be claimed (back to when DTC-approved + resident), before the year the beneficiary turns 49; annual max $10,500 grant / $11,000 bond.
 
 --- prog_cdb (Canada Disability Benefit (Adult))
   program_id: prog_cdb
@@ -1540,6 +1541,8 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Automatic enrollment once the Care Receiver has DTC approval, is 18–64, is a Canadian resident for tax purposes, and has a filed tax return (spouse's return also required if applicable). Acquisition model: entitlement. The PBO assessment estimated initial uptake among DTC holders would be high; the gating constraint is upstream DTC approval, not CDB itself. From a navigation product perspective the CDB is the largest CDB-cascade unlock for the lifelong-dependent adult cohort.
+  appeal_window: Request a reconsideration within 180 days of the decision letter (reviewed by Service Canada staff not involved in the original decision); a further appeal goes to the Social Security Tribunal.
+  retroactive_window: Back payments for up to 24 months from when Service Canada receives your application, but not for any month of eligibility before June 2025.
 
 --- prog_cdb_child (Child Disability Benefit)
   program_id: prog_cdb_child
@@ -2357,6 +2360,7 @@ PROGRAMS
   last_verified_date: 2026-05-27
   confidence: high
   notes: Added in schema v0.11 (May 2026). Administered by March of Dimes Canada (non-profit) on behalf of Ontario. Application requires occupational therapist assessment for modification recommendations. Reported wait times are long (months to years). Distinct from federal HATC (which covers $20,000 of home accessibility expenses at 15% credit). HVMP funds direct; HATC offsets via tax credit — both can apply to the same renovation. Toll-free contact: 1-877-369-4867.
+  action_url: https://www.marchofdimes.ca/en-ca/programs/am/hvmp/Documents/HVMP-Program-Application_2025.pdf
 
 --- prog_sda_legal (Substitute Decisions Act Legal Mechanisms)
   program_id: prog_sda_legal

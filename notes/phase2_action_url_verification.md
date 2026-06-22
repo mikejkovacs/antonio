@@ -105,6 +105,71 @@ flagged in-row:** Passport's *full* inadmissible list + FMHC's *who-cannot-be-pa
 needs poppler; Chrome blocks `files.ontario.ca`). Captured everything the authoritative HTML publishes; the
 PDF-only details are a documented follow-on, not fabricated.
 
+## Second pass — high-conviction re-verification (2026-06-19, owner-requested)
+
+A skeptical second sweep (the same multi-pass discipline the region-onboarding runbook bakes in) over every
+program marked NONE/null in pass 1, digging past overview pages and the central forms repos.
+
+**Net-new from the WebFetch half (provincial + municipal):**
+- ⭐ **`prog_hvmp` action_url = `https://www.marchofdimes.ca/en-ca/programs/am/hvmp/Documents/HVMP-Program-Application_2025.pdf`**
+  — a direct fillable application PDF, more action-proximate than the how-to-apply page (which stays `apply_url`).
+  Year-stamped (2025) → freshness trigger. (Was NONE in pass 1.)
+
+**Confirmed solid NONE / already-captured (high conviction now):**
+- Action_url genuinely NONE (dug hard, with reason): `prog_adp` (only per-category authorizer/vendor forms —
+  no single applicant form), `prog_sea` (board-claimed via IEP; no parent form), `prog_enhanced_respite`
+  (regional MCCSS office intake), `prog_fmhc` (OH atHome care-coordinator-mediated; generic referral page only),
+  `prog_residential_supports` + `prog_apsw` (DSO completes the package with the applicant), and the 4 municipal
+  NONEs (Toronto HSF caseworker-routed, Oakville Rec Connection on-site, Halton Hills Rec contact-only, York TAP
+  phone-only). All municipal captured action_urls re-confirmed HTTP 200.
+- Windows: `prog_oap_*` appeal = NONE (only informal AccessOAP/Central-Resource-Team channels, no day-count);
+  `prog_acsd` + `prog_ssah` retroactive = NONE. ACSD appeal (30d Internal Review → SBT) and SSAH appeal (two-level,
+  20 business days each) the second pass re-surfaced are **already populated from pass 1** — no change.
+- `prog_odsp_employment`: forms 006-2882/2884 are **delisted** (404) — confirmed we never cited them; action_url
+  stays NONE (office locator is the action-adjacent fallback).
+
+**Could only be closed by the guidelines PDFs (queued for the Chrome block):** the ADP appeal day-count
+(ADP Manual Part 10; manual PDF 404'd to WebFetch) and whether Passport has an appeal for the funding *amount*
+(HTML says none; the Passport Guidelines PDF is the last source).
+
+## Chrome block — second pass (federal optional + windows + PDFs + JS-blocked re-confirms)
+
+**⚠ Key infrastructure finding: the Chrome-MCP domain block is at the MCP-tool level, NOT the Chrome
+site-access setting.** The owner set the extension to "On all sites," but after reconnecting, `www.canada.ca`
+still works while `accessoap.ca` (plain `.ca`), `*.service.canada.ca` (the CDB estimator), `*.gc.ca`
+(catalogue forms), and `files.ontario.ca` all still return *"Navigation to this domain is not allowed."* So
+the MCP server has its **own** domain allowlist (effectively canada.ca-only for this project) that the Chrome
+toggle does not change. → Updated [[chrome-mcp-for-canada-ca]]. **Implication:** the estimator, `.gc.ca`
+catalogue forms (ISP-1151, EMP5608), the `files.ontario.ca` PDFs, and the `.ca` JS-portals can't be reached
+via automation regardless of the Chrome grant; they stay **authoritative-by-referrer** (their WebFetch-OK gov
+pages link them verbatim) or documented gaps.
+
+**Net-new captured (canada.ca works):**
+- `prog_cdb` — **appeal_window** = reconsideration within **180 days** → Social Security Tribunal
+  (after-apply.html); **retroactive_window** = back payments **up to 24 months** from application, not before
+  June 2025 (amount.html). *Bonus:* CDB decision standard 28 days (49 w/ legal rep); estimator is now linked
+  from amount.html (the stable canada.ca referrer for the blocked estimator subdomain) — no separate
+  action_url needed (apply.html is already the action).
+- `prog_rdsp` — **retroactive_window** = grant/bond **carry-forward up to 10 years** of unused entitlements
+  (annual max $10,500 grant / $11,000 bond), before the year the beneficiary turns 49 (CDSG/CDSB page). This
+  is the RDSP back-claim motivator (D8).
+- `prog_hvmp` — **action_url** = the direct 2025 application PDF (from the WebFetch second pass).
+
+**Looked-hard-but-left-null (honest, not fabricated):**
+- `prog_cpp_d` retroactive — checked 4 CPP-D pages (eligibility, after-apply, benefit-amount, while-receiving
+  [404]); the 12-month retroactive max isn't stated on any reachable page. Left null. (CPP-D appeal 90-day is
+  captured.) *Bonus D12:* CPP-D 2026 = $610.46 basic / $1,741.20 max / $1,210.86 avg-new.
+- METC/HATC/CCC/DSD/CWB retroactive — the CRA change-your-return page describes the T1-adjustment mechanism
+  but does **not** state the 10-year limit; these are routine return amendments, not D7/D8-style benefit
+  windows → left null.
+
+**Couldn't reach (MCP-domain-blocked; documented gaps, not failures):** CDB estimator, ISP-1151, EMP5608,
+the Passport Guidelines + FMHC PDFs (so the two `confidence: medium` spend-catalog gaps stand), and in-browser
+re-confirm of AccessOAP / Peel Salesforce / Halton SPLIT / Vaughan / King CAP (all already
+authoritative-by-referrer; King CAP's WebFetch-OK `forms.king.ca` action_url is solid).
+
+**Totals after both passes: action_url = 30, appeal_window = 11, retroactive_window = 5.**
+
 ## ⚠ Gate finding — IF + navigator orgs are NOT store-only
 
 The 3 navigator `local_resources` rows (OIFN, Plan Institute, Pathway to Benefits) were **researched and ready**

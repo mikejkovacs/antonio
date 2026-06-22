@@ -8,14 +8,20 @@ Canada.ca anti-scraping blocks WebFetch with 403. Claude in Chrome MCP bypasses 
 - Extension installed, signed in, with "On all sites" granted in Chrome (verified via screenshot)
 - Browser deviceId from prior session: `220209d4-4d30-4ba7-86a9-5407dbedef34` (may change between sessions — always call `list_connected_browsers` first to refresh)
 
-## Grant-scope caveat (observed 2026-06-19) — IMPORTANT
-- This session the grant behaved as **canada.ca-only**, NOT "On all sites": `www.canada.ca` navigated fine,
-  but `*.gc.ca` (catalogue.servicecanada.gc.ca — ISP1151/EMP5608 forms), `service.canada.ca` subdomains
-  (the CDB estimator), and `accessoap.ca` all returned "Navigation to this domain is not allowed".
-- Implication: **plan Chrome verification around canada.ca**; for `.gc.ca` / agency / municipal JS-portals,
-  either (a) ask the owner to re-grant "On all sites" before the block, or (b) verify the URL via its
-  WebFetch-OK **gov referrer page** (e.g. ontario.ca links accessoap.ca verbatim; peelregion.ca links the
-  Salesforce portal) and record fetchability = "Chrome-needed/JS-only" for the freshness runbook.
+## Domain block is MCP-TOOL-LEVEL, not the Chrome site-access setting (confirmed 2026-06-19) — IMPORTANT
+- The Chrome-MCP automation only permits **`www.canada.ca`**. Everything else returns *"Navigation to this
+  domain is not allowed"* — confirmed for `accessoap.ca` (plain `.ca`!), `*.service.canada.ca` (the CDB
+  estimator), `*.gc.ca` (catalogue.servicecanada.gc.ca — ISP1151/EMP5608), and `files.ontario.ca` (the
+  Passport Guidelines / FMHC PDFs).
+- **The owner's "On all sites" Chrome grant does NOT fix this** — verified: after the owner set "On all sites"
+  + reconnecting (list_connected_browsers → select_browser), canada.ca worked but accessoap.ca was still
+  blocked. The restriction lives in the **MCP server's own domain allowlist**, not the extension's Chrome
+  site-access permission. Don't ask the owner to toggle Chrome site-access to fix it — it won't.
+- **Workaround (works well):** verify a blocked URL via its **WebFetch-OK gov referrer page** (ontario.ca
+  links accessoap.ca verbatim; peelregion.ca links its Salesforce portal; canada.ca/.../amount.html links the
+  CDB estimator) and record fetchability = "Chrome-needed/JS-only" for the freshness runbook. To actually
+  reach those domains, the MCP server's allowed-domain config would need changing (not a Chrome setting).
+- For canada.ca itself, Chrome-MCP works great (multi-step + dropdowns + get_page_text).
 
 ## Confirmed working
 - Disability Tax Credit page: https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html
