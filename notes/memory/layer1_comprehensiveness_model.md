@@ -16,10 +16,15 @@ effort**: narrow task framing, modeling from landing pages instead of source doc
 completeness-critic. The fix is a reusable toolkit, not a persona prompt (a persona alone is persuasion and
 risks confident fabrication — [[pre-send-check-over-prose]], [[reliability-over-polish]]).
 
-**STATUS (2026-06-22):** **2.5a toolkit BUILT + validated (SSAH/ODSP) + owner-reviewed + pushed.** Skills are
-**flat under `.claude/skills/layer1-*`** (Claude Code does NOT discover nested skills — confirmed; one level
-only). **2.5b = the conviction sweep + implementation, next, fresh + multi-session** — kickoff at
-`notes/next_session_phase2.5b_conviction_sweep.md`. Findings queue: `notes/phase2.5_validation_findings.md`.
+**STATUS (2026-06-22):** **2.5a toolkit BUILT + validated + pushed.** Skills **flat under `.claude/skills/layer1-*`**.
+**2.5b CENSUS ✅ COMPLETE** — `notes/layer1_census_grid.md` (grid + triangulation + triaged gap list, committed).
+Triangulated vs Planning Network/Compass/beta logs/breadth-critic (no-browser) + canonical canada.ca disability
+hub + CRA PWD page (Chrome-MCP). **~10–11 net-new in-scope programs** to deep-dive: *prov* — Special Diet
+Allowance + early-childhood cluster (Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP);
+*fed* — CPP Children's Benefit, Refundable Medical Expense Supplement, Excise Gasoline Tax Refund, MHRTC(thin),
+Home Buyers' Amount(thin). **Owner triage:** both prov gaps IN as rows; served findings held as **exact-content
+queue** in `phase2.5_validation_findings.md` (not a staging branch). **NEXT = the deep-dive tier** (Tier 1–2 +
+the census-found programs; federal ones need Chrome-MCP). Census = first of the two conviction exit criteria.
 
 **The four-level model → four skills + an orchestrator** (Phase 2.5 of the action-source plan
 `plan_action_source_coverage.md`; roadmap **F20**):
