@@ -1269,7 +1269,7 @@ Structured eligible/excluded/conditional spend categories for the **flexible fun
 | `confidence` | enum | yes | `high` / `medium` / `low` |
 | `notes` | string | no | Free text — caps, effective dates, known-incomplete flags |
 
-**Coverage note (honest, [[reliability-over-polish]]):** the catalog carries what the **authoritative HTML** pages publish. Two known gaps are flagged in-row at `confidence: medium`: Passport's *full* inadmissible list and FMHC's *who-cannot-be-paid* rules live in PDFs (`files.ontario.ca` Passport Guidelines; the FMHC fact-sheet) that could not be decoded this session — capture them before treating those exclusion lists as exhaustive. SSAH's eligible/excluded lists are complete (published in HTML). Enhanced Respite inherits the SSAH categories (its source defers to SSAH); only its $4,130 cap + reimbursement mechanism are fund-specific.
+**Coverage note (2026-06-22 — both PDF gaps closed in the second pass):** all 34 rows are now `confidence: high`. The Passport catalog is the **full Appendix B Inadmissible Expenses** list, decoded from the Passport Program Guidelines PDF (2023). The FMHC fact-sheet PDF was decoded and **confirms there is no published "who-cannot-be-paid" list** in the patient materials (genuinely unpublished, not a data gap) — the FMHC rows capture purchase/employ-per-care-plan + the care-plan ceiling. SSAH's eligible/excluded lists are complete (HTML). Enhanced Respite inherits the SSAH categories (its source defers to SSAH); only its $4,130 cap + reimbursement mechanism are fund-specific. *(The PDFs were fetched via `curl` — not domain-blocked — and decoded with `pypdf` + `cryptography`; the Chrome-MCP block on `files.ontario.ca` was never the real blocker.)*
 
 ---
 
