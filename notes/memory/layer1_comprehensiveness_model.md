@@ -16,9 +16,13 @@ effort**: narrow task framing, modeling from landing pages instead of source doc
 completeness-critic. The fix is a reusable toolkit, not a persona prompt (a persona alone is persuasion and
 risks confident fabrication — [[pre-send-check-over-prose]], [[reliability-over-polish]]).
 
-**The four-level model → four skills + an orchestrator** (built as **Phase 2.5** of the action-source plan
-[[ ]] `plan_action_source_coverage.md`; roadmap **F20**). All skills live in **one dedicated skills folder** so
-they're findable (exact path resolved at build time against how Claude Code discovers skills):
+**STATUS (2026-06-22):** **2.5a toolkit BUILT + validated (SSAH/ODSP) + owner-reviewed + pushed.** Skills are
+**flat under `.claude/skills/layer1-*`** (Claude Code does NOT discover nested skills — confirmed; one level
+only). **2.5b = the conviction sweep + implementation, next, fresh + multi-session** — kickoff at
+`notes/next_session_phase2.5b_conviction_sweep.md`. Findings queue: `notes/phase2.5_validation_findings.md`.
+
+**The four-level model → four skills + an orchestrator** (Phase 2.5 of the action-source plan
+`plan_action_source_coverage.md`; roadmap **F20**):
 - **A — Landscape Census (breadth):** "are we missing programs at all?" Coverage grid (category × jurisdiction
   × life-stage) + multi-source triangulation (federal Benefits Finder, Ontario benefit pages, Disability
   Benefits Compass, Planning Network, 211, MCCSS/AccessOAP lists, beta users) + a breadth-critic. *This is the
