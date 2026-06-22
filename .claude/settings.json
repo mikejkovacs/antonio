@@ -26,7 +26,9 @@
       "Bash(git show*)",
       "Bash(python3 scripts/validate_data.py*)",
       "Bash(python3 scripts/build_alpha_context.py*)",
-      "Bash(bash scripts/regenerate_artifacts.sh)"
+      "Bash(bash scripts/regenerate_artifacts.sh)",
+      "Edit(//Users/michaelkovacs/Developer/Antonio/**)",
+      "Write(//Users/michaelkovacs/Developer/Antonio/**)"
     ]
   }
 }
