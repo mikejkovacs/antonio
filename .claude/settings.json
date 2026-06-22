@@ -10,7 +10,23 @@
       "mcp__Claude_in_Chrome__select_browser",
       "mcp__Claude_in_Chrome__tabs_context_mcp",
       "mcp__Claude_in_Chrome__read_network_requests",
-      "mcp__Claude_in_Chrome__read_console_messages"
+      "mcp__Claude_in_Chrome__read_console_messages",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(python3 scripts/validate_data.py*)",
+      "Bash(python3 scripts/build_alpha_context.py*)",
+      "Bash(bash scripts/regenerate_artifacts.sh)"
     ]
   }
 }
