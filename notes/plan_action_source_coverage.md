@@ -45,7 +45,7 @@ Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_plannin
 | 0 — groundwork | (this session) | ✅ done | — | — |
 | 1 — Planning Network teardown | done 2026-06-18 | ✅ done | `notes/next_session_phase1_planning_network.md` | ✅ Phase 2 prompt written |
 | 2 — Layer 1 audit + action URLs | done 2026-06-22 | ✅ **COMPLETE + pushed** (store-only; incl. Passport deep-dive; IF/navigator rows + 2 Passport interaction rows + carryover correction deferred to P3 gate) | `notes/next_session_phase2_layer1_audit.md` | ✅ Phase 3 prompt written |
-| **2.5 — Layer 1 Comprehensiveness Toolkit + conviction sweep** | next | ⏳ ready to start | (to write) | — |
+| **2.5 — Layer 1 Comprehensiveness: toolkit + conviction sweep + implementation** | in progress | 🔄 2.5a toolkit ✅ built; 2.5b sweep + implementation next | (to write) | — |
 | 3 — AD v1.1 surfacing | pending | ⏸ **ON TEMPORARY HOLD** (resume after 2.5) — prompt written but **must be reviewed/updated** for new context before resuming | `notes/next_session_phase3_ad_surfacing.md` | — (chain ends) |
 
 **Why Phase 2.5 was inserted (owner, 2026-06-22).** Phase 2's action-source pass — then a beta user's Passport
@@ -74,6 +74,14 @@ underneath it.
   **served** additions (new program rows, new requirements/evidence/interactions/local_resources rows) are
   golden-gated → owner-approved run, or they batch into Phase 3's gate.
 - **Exit criteria for "Layer 1 conviction":** census complete + deep-dive clean over Tier 1–2.
+- **2.5b is sweep + IMPLEMENTATION, not just discovery (owner, 2026-06-22).** The point of the sweep is to
+  *propagate what we learn back into Layer 1 as structured data*, not just to find gaps. Implementation splits
+  by the gate: **store-only findings are WRITTEN into Layer 1 during the sweep** (gate-free); **served findings
+  are fully specified into the queue** (exact table/column/values) and **WRITTEN + validated + shipped at the
+  single Phase 3 golden gate** (a served write can't be regenerated-and-deployed without the golden run). So
+  the comprehensive Layer 1 is store-only-implemented in 2.5b and served-implemented at Phase 3. *(Mechanic TBD
+  at sweep start: hold served findings as the exact-content queue, or stage them on a branch as real-but-unmerged
+  data — either way they go live only at the Phase 3 gate.)*
 - **Locked sequencing & gate-batching (owner, 2026-06-22):** the order is **2.5b conviction sweep → update
   the Phase 3 prompt → single Phase 3 golden gate.** During the sweep, **store-only findings are applied
   gate-free as we go**; **all served/golden-gated findings are QUEUED and bulked into the one Phase 3 golden

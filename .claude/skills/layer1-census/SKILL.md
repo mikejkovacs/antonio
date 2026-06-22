@@ -27,7 +27,10 @@ A grid that makes empty cells visible. Axes:
 - **Category:** income support · tax credit/deduction · drug · dental · vision · medical equipment & devices ·
   respite · housing/RGI · transit · recreation · education/school · employment · legal-financial (trusts/POA) ·
   developmental-services gateway · home & vehicle modification · home care.
-- **Jurisdiction:** federal · provincial (Ontario) · each onboarded local region.
+- **Jurisdiction:** federal · provincial (Ontario) · each onboarded local region. *(All three tiers are in
+  scope — a person in Ontario needs federal + provincial + local; "provincial" denotes where they live, not a
+  scope limit. A complete landscape covers all three. The grid generalizes to other provinces by adding rows —
+  roadmap F11.)*
 - **Life-stage:** child (<18) · the 16–18 transition · adult (18–64). *(65+ is out of V1 scope — [[v1-population-bounds]].)*
 Place every program we carry in its cell(s). **Empty cells are candidate gaps** — a category×jurisdiction×stage
 combination an expert would expect to be served but we don't cover.

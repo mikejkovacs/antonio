@@ -6,6 +6,22 @@ reason). The rubric exists because we kept *finding holes* — modelling from la
 operational layer, with no fixed grid to check against. The grid turns "did we think of everything?" into "did
 we fill every cell?"
 
+**Scope — what "the Ontario landscape" means (from the resident's perspective).** A person "in Ontario" relies
+on **all three jurisdictional tiers**, so every tier is in scope for a complete program: **federal** (as it
+applies in Ontario — DTC, CDB, RDSP, CPP-D, etc.), **provincial** (`provincial_on` — ODSP, Passport, …), and
+**local** (`local_on` — the resident's municipality/region). "Provincial" is just how we denote *where the
+person lives* (Ontario); it does **not** narrow the program set to provincial programs. A program is modelled
+in whichever tier it belongs to, and a complete landscape covers all three. *(Today the parameters — sources,
+program set, geographies — are Ontario-specific; the rubric's method is province-agnostic and generalizes to
+other provinces by swapping those parameters — roadmap F11.)*
+
+**The 12 dimensions work in concert — equal bar, no trade-offs.** Every dimension must clear the **same**
+standard (filled-from-source or honest N/A). A program is only "done" when *all* 12 pass; a gap in any one is a
+break in the whole (a perfect eligibility model with an unmodelled "how the money works" still fails a real
+caregiver). Where dimensions are flagged ⚠ below, that means "we have *historically skipped* this — apply
+extra **vigilance** so it doesn't get skipped again," **not** "this matters more than the others" and never
+"so the others can be lighter." Vigilance, not priority.
+
 **Two hard disciplines that make the rubric work:**
 1. **Anchor to the source DOCUMENT, not the landing page.** The ontario.ca / canada.ca *landing page* is the
    explainer; the real mechanics live in the **program guidelines / policy directives / the form itself**
@@ -40,7 +56,8 @@ have historically under-modelled — look here hardest).
 | 11 | **Common snags / challenges** | "What trips people up?" | the candid heads-up: fees, waits, frequent denial reasons, disqualifiers | `notes` now; Phase-3 answer-design field | Surface the snag BEFORE the user invests effort (not after denial). Often answer-design, but flag data needs. |
 | 12 | **Freshness** | (internal) | last-verified date, source, fetchability (WebFetch-OK / Chrome-needed / curl-PDF) | `last_verified_date`, `confidence`, + verification log | Year-stamped form URLs + JS/Salesforce portals rot fast; record the re-pull method. |
 
-⚠ = the dimensions we systematically missed before this rubric existed. Spend disproportionate effort there.
+⚠ = the two dimensions we have *historically skipped* — flagged for extra **vigilance** so they get the same
+complete treatment as every other dimension, **not** because they outrank the others (see "in concert" above).
 
 ---
 

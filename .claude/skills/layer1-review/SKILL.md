@@ -17,6 +17,13 @@ product — the explicit goal is a **world's-best understanding of the Ontario d
 that must be met before Layer 2 is built ([[layer1-comprehensiveness-model]]). The toolkit exists because we
 kept *finding holes*; these skills make comprehensiveness a **mechanism**, not vigilance.
 
+**"Ontario disability landscape" = all three tiers, from the resident's perspective.** A person in Ontario
+relies on **federal** (as it applies in Ontario), **provincial** (`provincial_on`), AND **local** (`local_on`)
+programs — "provincial" only denotes *where they live*, it does not narrow scope to provincial programs.
+World's-best means world's-best across all three tiers. *(The method is province-agnostic; the Ontario
+specifics — sources, program set, geographies — are swappable parameters for a future multi-province expansion,
+roadmap F11. Broadening = re-parameterize, not rewrite.)*
+
 ## The four levels (route by the question being asked)
 
 | If the question is… | Use | What it answers |
@@ -45,8 +52,10 @@ deep-dive and onboarding use it; the census uses it to judge whether a cell is g
 
 ## Cross-cutting disciplines (every sub-skill inherits these)
 - **Source document, not landing page; verify every fact to the live source; `N/A` beats a confident guess**
-  ([[reliability-over-polish]], [[model-programs-full-depth]]). The two historically-missed rubric dimensions
-  are **#6 how-the-money-works** and **#9 who-can-be-paid** — look there hardest.
+  ([[reliability-over-polish]], [[model-programs-full-depth]]). **All 12 rubric dimensions clear the same bar
+  and work in concert — a gap in any one breaks the program.** The two historically-*skipped* dimensions
+  (#6 how-the-money-works, #9 who-can-be-paid) get extra **vigilance** so they aren't skipped again — that's
+  attention, not higher priority; the others are never lightened to compensate.
 - **Gate-awareness** ([[store-only-vs-served-gate]]): store-only additions (new non-`COMPACT_FIELDS` columns;
   `fund_spend_catalog`) are gate-free; **served** changes (new rows in `programs` / `program_interactions` /
   `requirements` / `evidence_types` / `program_requirement_evidence` / `local_resources` / `geography_crosswalk`,
