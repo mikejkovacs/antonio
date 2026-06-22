@@ -30,6 +30,7 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F1** — Retrieval / RAG over Layer 1 (stop sending the whole prefix; scale + cost headroom)
 - **F2** — User auth & account management (per-user accounts; replaces the single shared passphrase)
 - **F3** — Freshness pipeline + per-field update-cadence runbook
+- **F20** — **Layer 1 Comprehensiveness Toolkit + conviction sweep** *(active — runs as Phase 2.5, before answer-design Phase 3; see [`plan_action_source_coverage.md`](plan_action_source_coverage.md))*. Four skills (A Census/breadth · B Area-onboarding · C Program-deep-dive via a JTBD rubric · D Refresh) + an orchestrator skill, in a dedicated skills folder, with a memory ([[layer1-comprehensiveness-model]]) describing how they compose. Then a tiered sweep over Layer 1 to reach **"world's-best Layer 1" conviction** — the explicit bar before Layer 2 (F6). Fixes the "we keep finding holes" failure mode (narrow framing / landing-page modeling / no rubric / no completeness-critic).
 - **F4** — Geographic expansion (onboard the remaining ~43 Ontario service managers)
 - **F18** — JTBD-mapped UI affordances (one-click product entry points for high-value jobs — e.g. caseworker brief, form-help) *— the first user-facing surface investment*
 - **F19** — Deterministic benefits-estimator service (compute per-program eligibility + amount in code; the LLM *narrates* the result — moves benefit summing out of the LLM) *— the safe path to precise value totals; follows answer-design v1.1*

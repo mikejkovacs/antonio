@@ -44,8 +44,36 @@ Only **Phase 1's kickoff prompt exists now** (`notes/next_session_phase1_plannin
 |---|---|---|---|---|
 | 0 — groundwork | (this session) | ✅ done | — | — |
 | 1 — Planning Network teardown | done 2026-06-18 | ✅ done | `notes/next_session_phase1_planning_network.md` | ✅ Phase 2 prompt written |
-| 2 — Layer 1 audit + action URLs | done 2026-06-19 | ✅ done (store-only; IF/navigator rows deferred to P3 gate per owner) | `notes/next_session_phase2_layer1_audit.md` | ✅ Phase 3 prompt written |
-| 3 — AD v1.1 surfacing | pending | ◻ blocked on P2 | (written at end of P2) | — (chain ends) |
+| 2 — Layer 1 audit + action URLs | done 2026-06-22 | ✅ **COMPLETE + pushed** (store-only; incl. Passport deep-dive; IF/navigator rows + 2 Passport interaction rows + carryover correction deferred to P3 gate) | `notes/next_session_phase2_layer1_audit.md` | ✅ Phase 3 prompt written |
+| **2.5 — Layer 1 Comprehensiveness Toolkit + conviction sweep** | next | ⏳ ready to start | (to write) | — |
+| 3 — AD v1.1 surfacing | pending | ⏸ **ON TEMPORARY HOLD** (resume after 2.5) — prompt written but **must be reviewed/updated** for new context before resuming | `notes/next_session_phase3_ad_surfacing.md` | — (chain ends) |
+
+**Why Phase 2.5 was inserted (owner, 2026-06-22).** Phase 2's action-source pass — then a beta user's Passport
+materials — surfaced that we *keep finding holes* when we touch Layer 1: missing **depth** within a program
+(Passport's service options / PMF / payee rules / carryover) and the risk of missing **whole programs**
+(breadth). Root cause: narrow framing, modeling from landing pages not source documents, no coverage rubric,
+no completeness-critic. Fix = build a reusable **toolkit** before going further, then run it over Layer 1 to
+reach **"world's-best Layer 1" conviction** (the explicit bar before Layer 2 is ever considered). Phase 3
+(answer design) is the natural pause point — it's golden-gated and benefits from a fully-comprehensive Layer 1
+underneath it.
+
+**Phase 2.5 shape (the four-level model → four skills + an orchestrator, in a dedicated skills folder):**
+- **Skill A — Landscape Census (breadth):** "are we missing programs?" — coverage grid (category × jurisdiction
+  × life-stage) + multi-source triangulation (federal Benefits Finder, Ontario benefit pages, Disability
+  Benefits Compass, Planning Network, 211, MCCSS/AccessOAP lists, beta users) + a breadth-critic.
+- **Skill B — Area Onboarding:** add a new geography (wraps the existing `landscape_onboarding_runbook.md` §4).
+- **Skill C — Program Deep-Dive:** model/review ONE program to caseworker depth — the shared **rubric** (the
+  ~12-dimension JTBD grid) + source-document anchoring + verify-to-source + the expert-caseworker
+  completeness-critic + loop-until-dry. (The Passport deep-dive is the proof-of-method to validate against.)
+- **Skill D — Refresh:** periodic re-verify on cadence (wraps the runbook §8 freshness path).
+- **Orchestrator skill — "Layer 1 Review":** the meta-description of how A/B/C/D compose; invokable in part or
+  in full (e.g. census→deep-dive = the conviction sweep). Plus a memory ([[layer1-comprehensiveness-model]])
+  holding the model so it's always in context.
+- **Conviction sweep (2.5b):** run **A first** (confirm the set), then **C tiered** (Tier 1 core → Tier 2
+  rich-mechanics → Tier 3 simple). **Gate-awareness:** store-only field additions need no gate, but the sweep's
+  **served** additions (new program rows, new requirements/evidence/interactions/local_resources rows) are
+  golden-gated → owner-approved run, or they batch into Phase 3's gate.
+- **Exit criteria for "Layer 1 conviction":** census complete + deep-dive clean over Tier 1–2.
 
 **Planning Network decision register feeds this chain.** Phase 1 produced
 [`planning_network_decisions.md`](planning_network_decisions.md) — 29 owner-ruled decisions. The

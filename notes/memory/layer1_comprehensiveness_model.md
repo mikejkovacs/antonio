@@ -1,0 +1,44 @@
+---
+name: layer1-comprehensiveness-model
+description: "The four-level model + skills toolkit for making Layer 1 comprehensive; the path to \"world's-best Layer 1\" conviction before Layer 2."
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: 1c1a510c-9622-46e2-9ddc-c863c5ba4003
+---
+
+**Goal:** the explicit bar before Layer 2 (accounts/per-family) is ever built is a **world's-best understanding
+of the Ontario disability landscape** in Layer 1. Layer 2 is deliberately deferred until that conviction exists.
+
+**Why this exists:** we kept finding holes whenever we touched Layer 1 (the Phase-2 action-URL pass, then a beta
+user's Passport materials, surfaced missing depth *and* whole-program risk). Root cause was **mechanism, not
+effort**: narrow task framing, modeling from landing pages instead of source documents, no coverage rubric, no
+completeness-critic. The fix is a reusable toolkit, not a persona prompt (a persona alone is persuasion and
+risks confident fabrication — [[pre-send-check-over-prose]], [[reliability-over-polish]]).
+
+**The four-level model → four skills + an orchestrator** (built as **Phase 2.5** of the action-source plan
+[[ ]] `plan_action_source_coverage.md`; roadmap **F20**). All skills live in **one dedicated skills folder** so
+they're findable (exact path resolved at build time against how Claude Code discovers skills):
+- **A — Landscape Census (breadth):** "are we missing programs at all?" Coverage grid (category × jurisdiction
+  × life-stage) + multi-source triangulation (federal Benefits Finder, Ontario benefit pages, Disability
+  Benefits Compass, Planning Network, 211, MCCSS/AccessOAP lists, beta users) + a breadth-critic. *This is the
+  level the per-program skill can't cover — it assumes the program is already known.*
+- **B — Area Onboarding:** add a new geography (wraps `landscape_onboarding_runbook.md` §4).
+- **C — Program Deep-Dive:** model/review ONE program to caseworker depth — the shared **rubric** (the
+  ~12-dimension JTBD grid: what-it-is / eligibility / value / where-&-how-to-apply / what-you-need /
+  how-the-money-works / what-it-covers / timing-appeal-retro / who-can-be-paid / interactions / common-snags /
+  freshness) + **source-document anchoring** (read the full guidelines/policy doc, not the landing page) +
+  verify-to-source + the **expert-caseworker completeness-critic** ("what would a real family still not know?")
+  + **loop-until-dry**. The Passport deep-dive (2026-06-22) is the proof-of-method to validate C against.
+- **D — Refresh:** periodic re-verify on cadence (wraps the runbook §8 freshness path).
+- **Orchestrator — "Layer 1 Review":** the meta-description of how A/B/C/D compose; invokable **in part or in
+  full** (e.g. census→deep-dive = the conviction sweep). Skills auto-trigger by description OR the owner invokes
+  `/<skill>` explicitly.
+
+**Conviction sweep (then, before Phase 3):** run **A first** (confirm the set, add missing programs), then **C
+tiered** (Tier 1 core: DTC/ODSP/DSO/Passport/CDB/RDSP/ACSD/OAP/ADP → Tier 2 rich-mechanics → Tier 3 simple).
+**Exit criteria for "Layer 1 conviction":** census complete + deep-dive clean over Tier 1–2.
+
+**Gate-awareness ([[store-only-vs-served-gate]]):** store-only field additions need no golden gate, but the
+sweep's **served** additions (new program rows, new requirements/evidence/interactions/local_resources rows)
+ARE golden-gated → owner-approved run, or batch into Phase 3's gate.
