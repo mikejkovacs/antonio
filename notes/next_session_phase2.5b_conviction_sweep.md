@@ -7,32 +7,35 @@ to do it all in one. The toolkit (2.5a) is built + validated; this runs it over 
 
 ---
 
-## ⏱ CURRENT STATE (updated 2026-06-22 after the federal block — resume here)
+## ⏱ CURRENT STATE (updated 2026-06-22 after the PROVINCIAL Tier-1 block — resume at Tier 2)
 
 **✅ CENSUS COMPLETE + committed** — `notes/layer1_census_grid.md` (grid + triangulation + triaged gap list).
-**✅ FEDERAL Tier-1 core COMPLETE** — DTC + CDB + RDSP deep-dived (Chrome-MCP block, 2026-06-22; commits
-`e6321a8`/`63c12e5`/`109b465`; artifact `notes/phase2.5_federal_deepdive.md`). Store-only `program_mechanics`
-applied + committed; served findings + the 5 census-found federal rows queued. **The remaining work is the
-PROVINCIAL deep-dive tier — NO Chrome-MCP needed (all WebFetch).**
+**✅ FEDERAL Tier-1 core COMPLETE** — DTC + CDB + RDSP (Chrome-MCP block, 2026-06-22; commits
+`e6321a8`/`63c12e5`/`109b465`; artifact `notes/phase2.5_federal_deepdive.md`).
+**✅ PROVINCIAL Tier-1 core COMPLETE (2026-06-22)** — **DSO, Passport (baseline+full), ACSD, OAP
+(foundational+core), ADP** all deep-dived via WebFetch sub-agents over the governing docs (MCCSS
+Application-Entity directives, Apr-2023 Passport Guidelines PDF, ACSD form, OAP Core Guidelines, July-2023 ADP
+Manual). **Store-only findings APPLIED + committed** (gate-free; compact served prompt verified byte-identical):
+`program_mechanics`/`funding_period_rules`/`appeal_window`/`retroactive_window`/`notes`/`legislation_reference`
+on all 7 rows + **43 new `fund_spend_catalog` rows** (ACSD 18, ADP 16, OAP-Core 9). DSO + Passport re-verified
+STRONG/clean. **Served findings queued** in `phase2.5_validation_findings.md` (the ADP `program_type`
+vendor-billed-direct correction is the headline; 2 agent false-alarms adjudicated + dropped). **The remaining
+deep-dive work is Tier 2 + the census-found NEW provincial/federal rows.**
 
 **Sweep-start decisions — RESOLVED (owner, 2026-06-22):**
 - **Gap triage:** both provincial gaps come IN **as program rows** (SDA + early-childhood cluster).
 - **Served-findings mechanic:** **exact-content queue** in `phase2.5_validation_findings.md` (NOT a staging
   branch). Store-only findings still written gate-free during the sweep.
 
-**Prioritized deep-dive queue (resume at #1 below).** "Clean over Tier 1–2" is the exit bar; the census-found
-new programs are additive coverage to model alongside. **This whole block is WebFetch (ontario.ca/municipal) —
-you can run it solo; no owner-in-the-loop needed.**
+**Prioritized deep-dive queue (resume at #6 below — Tier 1 core all ✅).** "Clean over Tier 1–2" is the exit
+bar; the census-found new programs are additive coverage to model alongside. **This whole block is WebFetch
+(ontario.ca/municipal) — you can run it solo; no owner-in-the-loop needed.**
 
 | # | Program | Tier / source | Fetch | Notes |
 |---|---|---|---|---|
-| ✅ | SSAH, ODSP, **DTC, CDB, RDSP** | Tier 1 | — | DONE (federal artifact + queue). Don't redo. |
-| 1 | **DSO** | Tier 1 core | WebFetch (ontario.ca; **policy directives** are the source doc) | Adult DS gateway → Passport |
-| 2 | **Passport** (baseline+full) | Tier 1 core | WebFetch (30-pg Guidelines PDF = source) | Beta-surfaced depth gaps; Passport deep-dive is the gold-standard template |
-| 3 | **ACSD** | Tier 1 core | WebFetch | Child income support |
-| 4 | **OAP** (foundational+core) | Tier 1 core | WebFetch | Watch sub-streams (Entry-to-School, Urgent Response) as depth |
-| 5 | **ADP** | Tier 1 core | WebFetch | Devices; categories/co-pay mechanics |
-| 6 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | WebFetch | rich-mechanics |
+| ✅ | SSAH, ODSP, **DTC, CDB, RDSP** (federal) | Tier 1 | — | DONE. Don't redo. |
+| ✅ | **DSO, Passport (×2), ACSD, OAP (×2), ADP** (provincial) | Tier 1 core | — | **DONE 2026-06-22** — store-only applied, served queued. Don't redo. |
+| 6 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | WebFetch | rich-mechanics — **RESUME HERE** |
 | — | **Provincial census-found NEW (model to row, batch Phase 3):** Special Diet Allowance, Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP — **WebFetch** | new rows | See `layer1_census_grid.md` §3 |
 | — | Already queued (don't re-discover): Independent Facilitation (OIFN), Mandatory Special Necessities (ODSP) | — | — | in queue / ODSP findings |
 | — | **Federal census-found rows** (CPP Children's Benefit, Refundable Medical Expense Supplement, MHRTC, Home Buyers', Excise Gas Refund) — **SOURCED 2026-06-22**, drafts in `phase2.5_federal_deepdive.md` §4 | new rows | Build the rows at the Phase-3 row-build (golden-gated); no re-browsing needed |

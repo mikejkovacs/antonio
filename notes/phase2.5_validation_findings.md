@@ -129,3 +129,105 @@ doc + the commit); the items below are the **SERVED (golden-gated)** findings fo
 
 *(These also need their `gateway_program_id`, `requirements`/`evidence` joins, and DTC/CPP-D cascade
 interactions filled at row-creation time — handle in the Phase-3 row-build, golden-gated.)*
+
+---
+
+# Provincial deep-dive block (DSO / Passport / ACSD / OAP / ADP) — SERVED queue (2026-06-22)
+
+Phase 2.5b provincial Tier-1 sweep (`layer1-program-deepdive`, WebFetch sub-agents over the governing docs:
+MCCSS Application-Entity directives, the Apr-2023 Passport Guidelines PDF, the ACSD application form,
+the OAP Core Guidelines, the July-2023 ADP Manual). **Store-only findings ALREADY APPLIED + committed this
+session** (gate-free; compact served prompt verified byte-identical): `program_mechanics` /
+`funding_period_rules` / `appeal_window` / `retroactive_window` / `action_url` / `alt_action_urls` /
+`notes` / `legislation_reference` on all 7 rows, plus **43 new `fund_spend_catalog` rows** (ACSD 18 cost
+categories, ADP 16 device categories, OAP-Core 9 eligible/excluded). The items below are the **SERVED
+(golden-gated)** findings for the single Phase-3 batch.
+
+**Verdicts:** DSO + Passport re-verify **STRONG/clean** (Passport is the gold-standard template; its
+fund_spend caps + full excluded list already present). ACSD/OAP/ADP were missing the operational layer
+(now filled store-only). **Two agent findings were adjudicated and DROPPED — do not action:**
+- ❌ *ACSD "5 stale 404 URLs"* — FALSE ALARM. The live `prog_acsd` row already carries the correct
+  `…/page/assistance-children-severe-disabilities-program` URLs (verified against the CSV). No fix needed.
+- ❌ *ACSD "correct int_adp_full_coverage — ADP doesn't waive co-pay for ACSD"* — REFUTED by the governing
+  **ADP Manual §310.01**, which lists ACSD alongside OW/ODSP for **100% of the ADP-approved basis**. Our
+  existing `int_adp_full_coverage_on_odsp_ow_acsd` is CORRECT. (The ACSD agent read the vaguer landing page;
+  the ADP agent read the Manual. Manual governs.) Only an *optional* complementarity nuance remains (below).
+
+## DSO (`prog_dso`) — SERVED (minimal; row already strong)
+- 🟡 **`diagnosis_gate_notes`** (OPTIONAL, low priority): could add the three cognitive-gate pathways
+  (≥2 SD on a full IQ test; OR ≥2 SD on 2+ subscales + habilitative-support history; OR psychologist clinical
+  determination + habilitative-support history). **Caveat:** this field **truncates at 400 chars in compact**
+  and the current value already ~fills it — front-load the autism-without-measured-ID trap rather than expand.
+- DSO already carries 18 requirement-evidence joins + `int_dso_bypass_for_odsp` +
+  `int_dso_eligibility_letter_unlocks_adult_side` — the agent's proposed psych-assessment/residency/age
+  requirement rows are **likely duplicates; verify before adding, don't blindly create**.
+
+## Passport (`prog_passport_baseline` / `prog_passport_full`) — SERVED
+- 🟢 **Verify the 9-agency region crosswalk in `local_resources`** (served): the Passport agency administering
+  each onboarded area — Toronto→Family Service Toronto; Hamilton→Contact Hamilton; **Peel/Halton→Central West
+  Specialized Developmental Services (CWSDS)**; **York→Your Support Services Network (YSSN)**; Durham/
+  Peterborough/Northumberland/Kawartha/Haliburton→Canopy Support Services. If missing/partial, add the
+  agency-to-region `local_resources` rows. (Store-only mechanics already capture the who-can't-be-paid list,
+  respite-removal-on-residential-move, and pre-approval limits.)
+
+## ACSD (`prog_acsd`) — SERVED
+- 🟢 **`diagnosis_gate_notes`** (append, fits 400): "Severe disability (ACSD form Appendix A): a mental,
+  developmental or physical condition that severely limits the child's development and/or functional capacity
+  for daily-life tasks — a major loss of ability, developmental-milestone delay, or inability to engage in
+  age-appropriate activity (mobility, communication, social interaction, self-feeding, dressing, hygiene,
+  learning). Functional, not diagnostic; verified via the form's Medical and Functional Questionnaire."
+- 🟡 **`typical_annual_value_notes`** (append, field truncates at **350** — keep it SHORT, append only):
+  "Paid as ONE capped monthly amount derived from household income + family size + total estimated
+  extraordinary costs; the cost categories are inputs, not separate per-receipt cheques."
+- 🟢 **New req/evidence rows** (verify against ACSD's existing 14 joins first): **CCB notice** — needs a new
+  `evidence_types` row `et_ccb_notice` (Canada Child Benefit notice; defines the payee) joined to
+  `req_financial_eligibility`; **proof of immigration/citizenship status** (applicant AND child);
+  **child's Ontario health card**. (`et_ccb_notice` confirmed absent from `evidence_types.csv`.)
+- 🟡 **OPTIONAL** complementarity note on `int_adp_full_coverage_on_odsp_ow_acsd` (interactions are served):
+  "ADP's 100% is of the ADP-approved basis; ACSD can separately reimburse the family's residual portion for
+  upgrades/accessories/non-ADP equipment." Low priority.
+
+## OAP (`prog_oap_foundational` / `prog_oap_core`) — SERVED
+- 🟢 **`diagnosis_gate_notes` correction (both rows) + `req_autism_diagnosis.description`** — our diagnoser
+  list omits two: add **licensed nurse practitioner** and **Autism Spectrum Disorder Diagnostic Hub**. Exact:
+  "Written diagnosis of ASD from a qualified professional: a licensed physician (family physician,
+  paediatrician, developmental paediatrician, or psychiatrist), a **licensed nurse practitioner**, a licensed
+  psychologist, or an **Autism Spectrum Disorder Diagnostic Hub**. Must include the child's name + DOB,
+  assessment date, a statement that ASD criteria are met, and the professional's name + credentials." (Fits 400.)
+- 🟡 **OPTIONAL new interaction row** `int_cmeyp_excluded_by_core_or_behaviour_plan` (mutual_exclusion):
+  CMEYP ineligible if receiving Core **OR** with an active behaviour plan. The fact is now in `notes`
+  (store-only); a served interaction row would make it reasoning-visible. Low priority.
+
+## ADP (`prog_adp`) — SERVED (highest-value corrections this block)
+- 🔴 **`program_type` is WRONG in the served prompt.** Currently `reimbursement_funding`; ADP is
+  **vendor-billed-direct** (Manual §315.00 — "direct payment to the Client is not available"; §200.04 denies
+  reimbursement). **Decide an enum** — e.g. `vendor_billed_direct` (a NEW value vs the current
+  income_support/reimbursement_funding/tax_credit/savings_vehicle set — see `build_alpha_context.py` ~L198).
+  High value: the model currently mis-frames how a family pays for a device.
+- 🟡 **`application_lifecycle`**: `ongoing_reimbursement` → `per_device_authorization` (also a new enum value).
+- 🟢 **`plain_language_summary`** (served, NOT truncated) — replace with: "Ontario's Assistive Devices Program
+  (ADP) helps pay for approved equipment — wheelchairs, communication aids, hearing aids, prosthetics, and more
+  — for people with a long-term physical disability. For most devices ADP pays 75% of an ADP-approved price and
+  you pay the rest (at least 25%); if you're on ODSP, Ontario Works, or ACSD, ADP pays 100% of the approved
+  amount. Important: ADP pays the vendor directly, so you only pay your share at the store — you don't pay full
+  price and get reimbursed, and you can't buy the device first and claim later. A registered health
+  professional (an 'authorizer' — often an OT, physiotherapist, audiologist, or physician depending on the
+  device) must assess you and complete the application; you can't prescribe it yourself, and you must buy from
+  a registered vendor."
+- 🟢 **`diagnosis_gate_notes`** (truncates 400 — front-load): "Long-term physical disability requiring the
+  device for 6+ months (Home Oxygen: 90+ days); valid Ontario Health number + permanent Ontario residency.
+  Eligibility is by specific device category (each has its own clinical criteria), not general disability
+  status. Excluded: a primary diagnosis of learning disability, and devices used exclusively for
+  school/education, employment, recreation, or sports."
+- 🟢 **`typical_annual_value_notes`** (truncates 350 — front-load the headline): "Varies by category. The 75%
+  is of the ADP-APPROVED price, NOT retail — on a maximum-contribution device the client can pay more than 25%
+  of retail. Four models: fixed price (75%/client ≥25%), maximum contribution, grants (paid to the client,
+  e.g. ostomy), hybrid. On ODSP/OW/ACSD, ADP pays 100% of the approved basis (not upgrades/accessories)."
+- 🟢 **New req/evidence rows** (verify against ADP's existing 9 joins): valid **Ontario Health number** (OHIP
+  card); **authorizer assessment** = the completed device-category ADP Application Form by a registered
+  Regulated Health Professional; **permanent Ontario residency**.
+
+## Cross-block note
+- `legislation_reference` placeholders "Ministry of Children" (ACSD, OAP×2) **fixed store-only this session**
+  (it is excluded from compact → gate-free). SSAH + Enhanced Respite still carry the placeholder — column-wide
+  cleanup candidate for a refresh pass (store-only).
