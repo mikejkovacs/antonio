@@ -7,39 +7,42 @@ to do it all in one. The toolkit (2.5a) is built + validated; this runs it over 
 
 ---
 
-## ⏱ CURRENT STATE (updated 2026-06-22 — resume here)
+## ⏱ CURRENT STATE (updated 2026-06-22 after the federal block — resume here)
 
 **✅ CENSUS COMPLETE + committed** — `notes/layer1_census_grid.md` (grid + triangulation + triaged gap list).
-Triangulated vs Planning Network/Compass/beta logs/breadth-critic **and** the canonical canada.ca disability
-hub + CRA PWD page (Chrome-MCP). **The remaining work is the DEEP-DIVE TIER (step 2 below).**
+**✅ FEDERAL Tier-1 core COMPLETE** — DTC + CDB + RDSP deep-dived (Chrome-MCP block, 2026-06-22; commits
+`e6321a8`/`63c12e5`/`109b465`; artifact `notes/phase2.5_federal_deepdive.md`). Store-only `program_mechanics`
+applied + committed; served findings + the 5 census-found federal rows queued. **The remaining work is the
+PROVINCIAL deep-dive tier — NO Chrome-MCP needed (all WebFetch).**
 
 **Sweep-start decisions — RESOLVED (owner, 2026-06-22):**
 - **Gap triage:** both provincial gaps come IN **as program rows** (SDA + early-childhood cluster).
 - **Served-findings mechanic:** **exact-content queue** in `phase2.5_validation_findings.md` (NOT a staging
   branch). Store-only findings still written gate-free during the sweep.
 
-**Prioritized deep-dive queue (next sessions).** "Clean over Tier 1–2" is the exit bar; the census-found
-new programs are additive coverage to model alongside.
+**Prioritized deep-dive queue (resume at #1 below).** "Clean over Tier 1–2" is the exit bar; the census-found
+new programs are additive coverage to model alongside. **This whole block is WebFetch (ontario.ca/municipal) —
+you can run it solo; no owner-in-the-loop needed.**
 
-| # | Program | Tier / source | Chrome-MCP? | Notes |
+| # | Program | Tier / source | Fetch | Notes |
 |---|---|---|---|---|
-| ✅ | SSAH, ODSP | Tier 1 | — | DONE (findings queued in `phase2.5_validation_findings.md`) |
-| 1 | **DTC** | Tier 1 core (keystone gateway) | **yes** (canada.ca) | Highest leverage — CDB/RDSP/CWB-disab/child-DB/home-buyers all key off it |
-| 2 | **CDB** (adult) | Tier 1 core | **yes** | Newer, simpler; DTC-gated |
-| 3 | **RDSP** | Tier 1 core | **yes** | Grant/Bond mechanics, 10-yr clawback rule |
-| 4 | **DSO** | Tier 1 core | no (ontario.ca) | Adult DS gateway → Passport |
-| 5 | **Passport** (baseline+full) | Tier 1 core | no | Beta-surfaced depth gaps already known |
-| 6 | **ACSD** | Tier 1 core | no | Child income support |
-| 7 | **OAP** (foundational+core) | Tier 1 core | no | Watch sub-streams (Entry-to-School, Urgent Response) as depth |
-| 8 | **ADP** | Tier 1 core | no | Devices; categories/co-pay mechanics |
-| 9 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | mixed | rich-mechanics |
-| — | **Census-found NEW (model to row, batch Phase 3):** *fed* CPP Children's Benefit, Refundable Medical Expense Supplement, Excise Gasoline Tax Refund, MHRTC(thin), Home Buyers' Amount(thin) — **all Chrome-MCP**; *prov* Special Diet Allowance, Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP — WebFetch | new rows | See `layer1_census_grid.md` §3 |
+| ✅ | SSAH, ODSP, **DTC, CDB, RDSP** | Tier 1 | — | DONE (federal artifact + queue). Don't redo. |
+| 1 | **DSO** | Tier 1 core | WebFetch (ontario.ca; **policy directives** are the source doc) | Adult DS gateway → Passport |
+| 2 | **Passport** (baseline+full) | Tier 1 core | WebFetch (30-pg Guidelines PDF = source) | Beta-surfaced depth gaps; Passport deep-dive is the gold-standard template |
+| 3 | **ACSD** | Tier 1 core | WebFetch | Child income support |
+| 4 | **OAP** (foundational+core) | Tier 1 core | WebFetch | Watch sub-streams (Entry-to-School, Urgent Response) as depth |
+| 5 | **ADP** | Tier 1 core | WebFetch | Devices; categories/co-pay mechanics |
+| 6 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | WebFetch | rich-mechanics |
+| — | **Provincial census-found NEW (model to row, batch Phase 3):** Special Diet Allowance, Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP — **WebFetch** | new rows | See `layer1_census_grid.md` §3 |
 | — | Already queued (don't re-discover): Independent Facilitation (OIFN), Mandatory Special Necessities (ODSP) | — | — | in queue / ODSP findings |
+| — | **Federal census-found rows** (CPP Children's Benefit, Refundable Medical Expense Supplement, MHRTC, Home Buyers', Excise Gas Refund) — **SOURCED 2026-06-22**, drafts in `phase2.5_federal_deepdive.md` §4 | new rows | Build the rows at the Phase-3 row-build (golden-gated); no re-browsing needed |
 
-**Tip for the federal block:** bootstrap Chrome-MCP once (list_connected_browsers → select_browser →
-tabs_context_mcp), then batch DTC+CDB+RDSP+the federal census-found programs in that one owner-in-the-loop
-stretch. The two canonical federal pages already read this session:
-`canada.ca/en/services/benefits/disability.html` + the CRA "Persons with disabilities" page.
+**Tip for the provincial block:** these fan out via **WebFetch sub-agents** (ontario.ca is not blocked). For
+policy-directive programs (DSO/ODSP/OW) the **directives ARE the governing doc** — navigate from the directives
+index, don't guess slugs. For Passport/FMHC the **PDF guidelines** are the source (`curl` + `pypdf`, or the
+Read-tool-on-PDF fallback). **One small carryover:** ODSP `action_url`/`alt_action_urls` were gate-corrected to
+**store-only** but deferred — apply them gate-free once the exact SADA apply URL is confirmed on ontario.ca
+(see the GATE CORRECTION note in `phase2.5_validation_findings.md`).
 
 ---
 
@@ -60,11 +63,11 @@ then use **`layer1-census`** (breadth) and **`layer1-program-deepdive`** (depth)
 
 1. **Census first (`layer1-census`).** ✅ **DONE 2026-06-22** → `notes/layer1_census_grid.md` (grid +
    triangulation + triaged gap list, committed). See CURRENT STATE block above.
-2. **Deep-dive, tiered (`layer1-program-deepdive`).** **Already done: SSAH + ODSP** (don't redo — their findings
-   are queued). Remaining **Tier 1:** DTC, DSO, Passport, CDB, RDSP, ACSD, OAP, ADP. Then **Tier 2:** FMHC,
-   Enhanced Respite, Trillium (+ any others). Then **Tier 3:** the simpler municipal subsidies. **Federal
-   programs (DTC/CDB/RDSP/CPP-D) need Chrome-MCP** (canada.ca) — batch them in an owner-in-the-loop stretch;
-   provincial/municipal fan out via WebFetch sub-agents. A few programs per session is realistic.
+2. **Deep-dive, tiered (`layer1-program-deepdive`).** **Already done: SSAH, ODSP, DTC, CDB, RDSP** (don't redo —
+   federal artifact `notes/phase2.5_federal_deepdive.md`; findings queued). Remaining **Tier 1 (all provincial,
+   WebFetch):** DSO, Passport, ACSD, OAP, ADP + the provincial census-found rows. Then **Tier 2:** FMHC,
+   Enhanced Respite, Trillium (+ any others). Then **Tier 3:** the simpler municipal subsidies. No Chrome-MCP
+   needed from here — provincial/municipal fan out via WebFetch sub-agents. A few programs per session is realistic.
 
 ## Implementation (this is sweep + IMPLEMENTATION, not just discovery)
 - **Store-only findings → WRITE them into Layer 1 during the sweep** (gate-free): new non-`COMPACT_FIELDS`
