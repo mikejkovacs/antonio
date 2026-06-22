@@ -74,6 +74,17 @@ underneath it.
   **served** additions (new program rows, new requirements/evidence/interactions/local_resources rows) are
   golden-gated → owner-approved run, or they batch into Phase 3's gate.
 - **Exit criteria for "Layer 1 conviction":** census complete + deep-dive clean over Tier 1–2.
+- **Locked sequencing & gate-batching (owner, 2026-06-22):** the order is **2.5b conviction sweep → update
+  the Phase 3 prompt → single Phase 3 golden gate.** During the sweep, **store-only findings are applied
+  gate-free as we go**; **all served/golden-gated findings are QUEUED and bulked into the one Phase 3 golden
+  run** (Phase 3 changes the served prompt anyway, and the answer-design rules should be validated against the
+  *final, comprehensive* Layer 1). Mitigate big-batch regression risk with affected-subset-first, full suite as
+  the final gate ([[gated-opus-run-approval]]). The **SSAH fabricated `$1,000–$7,000` value** is a served fix →
+  **bulked into Phase 3** (owner: small known beta set, no need to hot-fix it sooner). Validation findings so
+  far are queued in [`phase2.5_validation_findings.md`](phase2.5_validation_findings.md); the sweep appends to it.
+- **Toolkit built (2.5a) ✅ 2026-06-22** — five flat skills under `.claude/skills/layer1-*` + the shared rubric;
+  `layer1-program-deepdive` validated on SSAH + ODSP (PASS). Remaining in 2.5: owner review of the skills →
+  run the sweep (2.5b).
 
 **Planning Network decision register feeds this chain.** Phase 1 produced
 [`planning_network_decisions.md`](planning_network_decisions.md) — 29 owner-ruled decisions. The
