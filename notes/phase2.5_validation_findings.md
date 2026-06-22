@@ -32,7 +32,11 @@ isn't lost and feeds the eventual sweep / the Phase-3 golden batch. Full artifac
 ## ODSP (`prog_odsp`) — findings to action later
 
 **SERVED (golden-gated — queue):**
-- `action_url` (online apply / SADA) + `alt_action_urls` (phone 1-888-999-1142).
+- `action_url` (online apply / SADA) + `alt_action_urls` (phone 1-888-999-1142). **GATE CORRECTION
+  (2026-06-22):** `action_url`/`alt_action_urls` are **store-only** columns (not in `COMPACT_FIELDS` —
+  confirmed against `scripts/build_alpha_context.py`), so these are NOT golden-gated and can be written
+  gate-free. Deferred from the 2026-06-22 federal block only because the exact SADA apply URL wasn't captured
+  as a verified string — apply store-only during the provincial sweep once the URL is confirmed on ontario.ca.
 - **Extended Health Benefit + Transitional Health Benefit** as new `program_interactions` rows — "leaving ODSP
   for work doesn't instantly end drug/dental/vision coverage." **High value** (top live-query fear). Recommend
   top of the Phase-3 batch.
