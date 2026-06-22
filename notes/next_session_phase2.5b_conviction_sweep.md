@@ -7,6 +7,42 @@ to do it all in one. The toolkit (2.5a) is built + validated; this runs it over 
 
 ---
 
+## ⏱ CURRENT STATE (updated 2026-06-22 — resume here)
+
+**✅ CENSUS COMPLETE + committed** — `notes/layer1_census_grid.md` (grid + triangulation + triaged gap list).
+Triangulated vs Planning Network/Compass/beta logs/breadth-critic **and** the canonical canada.ca disability
+hub + CRA PWD page (Chrome-MCP). **The remaining work is the DEEP-DIVE TIER (step 2 below).**
+
+**Sweep-start decisions — RESOLVED (owner, 2026-06-22):**
+- **Gap triage:** both provincial gaps come IN **as program rows** (SDA + early-childhood cluster).
+- **Served-findings mechanic:** **exact-content queue** in `phase2.5_validation_findings.md` (NOT a staging
+  branch). Store-only findings still written gate-free during the sweep.
+
+**Prioritized deep-dive queue (next sessions).** "Clean over Tier 1–2" is the exit bar; the census-found
+new programs are additive coverage to model alongside.
+
+| # | Program | Tier / source | Chrome-MCP? | Notes |
+|---|---|---|---|---|
+| ✅ | SSAH, ODSP | Tier 1 | — | DONE (findings queued in `phase2.5_validation_findings.md`) |
+| 1 | **DTC** | Tier 1 core (keystone gateway) | **yes** (canada.ca) | Highest leverage — CDB/RDSP/CWB-disab/child-DB/home-buyers all key off it |
+| 2 | **CDB** (adult) | Tier 1 core | **yes** | Newer, simpler; DTC-gated |
+| 3 | **RDSP** | Tier 1 core | **yes** | Grant/Bond mechanics, 10-yr clawback rule |
+| 4 | **DSO** | Tier 1 core | no (ontario.ca) | Adult DS gateway → Passport |
+| 5 | **Passport** (baseline+full) | Tier 1 core | no | Beta-surfaced depth gaps already known |
+| 6 | **ACSD** | Tier 1 core | no | Child income support |
+| 7 | **OAP** (foundational+core) | Tier 1 core | no | Watch sub-streams (Entry-to-School, Urgent Response) as depth |
+| 8 | **ADP** | Tier 1 core | no | Devices; categories/co-pay mechanics |
+| 9 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | mixed | rich-mechanics |
+| — | **Census-found NEW (model to row, batch Phase 3):** *fed* CPP Children's Benefit, Refundable Medical Expense Supplement, Excise Gasoline Tax Refund, MHRTC(thin), Home Buyers' Amount(thin) — **all Chrome-MCP**; *prov* Special Diet Allowance, Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP — WebFetch | new rows | See `layer1_census_grid.md` §3 |
+| — | Already queued (don't re-discover): Independent Facilitation (OIFN), Mandatory Special Necessities (ODSP) | — | — | in queue / ODSP findings |
+
+**Tip for the federal block:** bootstrap Chrome-MCP once (list_connected_browsers → select_browser →
+tabs_context_mcp), then batch DTC+CDB+RDSP+the federal census-found programs in that one owner-in-the-loop
+stretch. The two canonical federal pages already read this session:
+`canada.ca/en/services/benefits/disability.html` + the CRA "Persons with disabilities" page.
+
+---
+
 You are running **Phase 2.5b** for **Antonio** (helps Ontario caregivers of people with disabilities ≤65
 discover + claim federal/provincial/local benefits). Ground yourself in: the plan above, the memories
 [[layer1-comprehensiveness-model]], [[store-only-vs-served-gate]], [[gated-opus-run-approval]],
@@ -22,10 +58,8 @@ then use **`layer1-census`** (breadth) and **`layer1-program-deepdive`** (depth)
 
 ## The sweep (run in this order; expect to span sessions)
 
-1. **Census first (`layer1-census`).** Build the coverage grid (category × jurisdiction × life-stage) +
-   triangulate against independent maps; surface missing programs; triage in/out. **Likely its own session**
-   (the canada.ca Benefits Finder needs Chrome-MCP — owner-in-the-loop). Output: the committed coverage grid +
-   the gap list (in-scope → deep-dive; out → recorded with reason).
+1. **Census first (`layer1-census`).** ✅ **DONE 2026-06-22** → `notes/layer1_census_grid.md` (grid +
+   triangulation + triaged gap list, committed). See CURRENT STATE block above.
 2. **Deep-dive, tiered (`layer1-program-deepdive`).** **Already done: SSAH + ODSP** (don't redo — their findings
    are queued). Remaining **Tier 1:** DTC, DSO, Passport, CDB, RDSP, ACSD, OAP, ADP. Then **Tier 2:** FMHC,
    Enhanced Respite, Trillium (+ any others). Then **Tier 3:** the simpler municipal subsidies. **Federal
