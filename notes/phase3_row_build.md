@@ -23,14 +23,19 @@ paid golden run happen in the **owner-controlled Phase-3 session**.
   served) — that's expected; the golden run validates the new served surface.
 
 ## Owner decisions folded in
-- **Special-needs childcare resourcing → DEFERRED (not rows this batch).** The 2 flagged candidates (Hamilton
-  Special Needs Resourcing, Toronto Child Care Fee Subsidy extra-support-needs door) are largely provider-delivered
-  inclusion *services*, and the peer regions' equivalents (Peel PIRS, York ISS/EIS) were judged provider/routing.
-  Per [[disability-relevance-inclusion-rule]] + [[reliability-over-polish]], hold them as routing/provider
-  knowledge for now — revisit only if we decide to carry household-claimable childcare benefits uniformly. **If
-  the owner wants them IN, model both together so the rule is applied consistently across all 5 regions.**
-- **Toronto Water + Solid Waste rebate** → modeled by the local agent as either a new row or an extension of the
-  carried `prog_toronto_property_tax_relief` (see Local §C, Toronto). Owner picks row-vs-extend at apply.
+- **Special-needs childcare → IN + MODELED (owner, 2026-06-23): consistent across all 5 regions via 2 PROVINCIAL
+  rows** (not 10 local). Reversed the initial defer. Verified structure: **Special Needs Resourcing** (P8 — one
+  province-wide CWELCC program, CMSM-delivered under 5 local brands → delivery agencies as `local_resources`) +
+  **Ontario Child Care Fee Subsidy** (P9 — one provincial program; disability hook = the "extra-support-needs"
+  door that waives the work/school test + extends the age cap to 18) + the `int_fee_subsidy_extra_support_needs_door`
+  interaction. This covers all five regions at once (it IS province-wide) — no per-CMSM duplicate rows.
+- **Toronto Water + Solid Waste rebate** → **EXTEND** `prog_toronto_property_tax_relief` (one combined
+  application; a separate row would mis-route). Done as a served-field edit (Local §Toronto).
+- **F4 Home Buyers' Amount → ROW (owner confirmed).** Keep as a `programs` row in the DTC home cluster.
+- **Disability-proof evidence → DISTINCT types, joined many-to-one (owner confirmed).** Keep
+  `et_odsp_eligibility_letter` / `et_dtc_eligibility_proof` / `et_cpp_disability_proof` separate (each has
+  distinct downstream reuse); express "any of these satisfies the program" by attaching multiple evidence types to
+  one requirement. Do NOT collapse to a generic `et_proof_of_disability_benefit_receipt`.
 
 ---
 
@@ -91,7 +96,7 @@ paid golden run happen in the **owner-controlled Phase-3 session**.
 - typical_annual_value_low: 0 · high: 1500 · notes: $10,000 amount × 15% = ~$1,500 federal (2025). Splittable among eligible co-purchasers. [medium]
 - application_lifecycle: one_time · legislation_reference: Income Tax Act s.118.05
 - overview/eligibility_url: canada.ca line 31270 · apply_url: T1 return
-- notes: DTC-cluster companion. **Row-vs-DTC-interaction is an owner call** — leaning row (parallels HATC/MHRTC); collapse to a DTC interaction if preferred. confidence: medium
+- notes: DTC-cluster companion. **ROW (owner confirmed 2026-06-23)** — parallels HATC/MHRTC. confidence: medium
 - JOINS: req_dtc_approval_status; evidence et_dtc_approval_notice. (If collapsed → interaction `int_dtc_waives_home_buyers_first_time_rule` instead of a row.)
 
 ### F5. `prog_excise_gas_refund` — Excise Gasoline Tax Refund (Form XE8)
@@ -109,7 +114,7 @@ paid golden run happen in the **owner-controlled Phase-3 session**.
 
 ---
 
-## TIER 2 — PROVINCIAL new rows (7) — modeled + verified 2026-06-23 (WebFetch, ontario.ca/oifn.ca)
+## TIER 2 — PROVINCIAL new rows (9) — modeled + verified 2026-06-23 (WebFetch, ontario.ca/oifn.ca)
 
 > Fields not shown follow conventions (jurisdiction provincial_on; last_verified 2026-06-23). "—" = blank/N/A.
 
@@ -150,7 +155,28 @@ paid golden run happen in the **owner-controlled Phase-3 session**.
 - legislation: — (Passport route = SIPDDA 2008) · overview_url: oifn.ca · amount_url: ontario.ca Passport guidelines · apply_url: oifn.ca "Find an Independent Facilitator"
 - notes: ongoing relationship-based person-directed planning; OIFN maintains the facilitator directory; pay self or from Passport's person-directed-planning category. Interaction: `int_independent_facilitation_passport_funded`.
 
-**Provincial joins:** mostly reuse req_proof_of_ontario_residency, req_proof_of_substantial_disability (SDA/MSN via ODSP), req_financial_eligibility, req_proof_of_child_disability_functional_needs (BLV/ICDP only — NOT IHP/PSL which are concern-based), req_proof_of_developmental_disability (IndFac). Evidence reuse et_odsp_eligibility_letter, et_health_professional_disability_letter, et_proof_of_residency_document. **New evidence proposed:** et_special_diet_schedule_form (3111E), et_msn_application_form (ON00646E), et_ow_eligibility_letter, et_newborn_hearing_screen_result. **New interaction rows:** SDA↔ACSD special-diet no-double-dip; SDA↔ODB exclusion; MSN↔ADP (ADP is primary payer); IndFac↔Passport (funding source).
+### P8. `prog_special_needs_resourcing` — Special Needs Resourcing (child-care inclusion support) [confidence high]
+- name: Special Needs Resourcing (Child Care Inclusion Support) · short: SNR · program_type: direct_service · acquisition_model: discretionary_allocation
+- age 0–12 · is_means_tested: false · eligible_diag: any · administering_tier: — (CMSM-administered; note in body) · administering_body: Ministry of Education (CWELCC), administered by each CMSM/DSSAB
+- diagnosis_gate_notes: NO diagnosis required. Functional gate — a child enrolled in (or about to start) licensed child care who needs extra support to participate. Agencies serve children identified as needing extra support, not only those with a formal diagnosis.
+- value: $0 to families — free in-kind service (resource consultant / inclusion facilitator, staff coaching, inclusion planning, sometimes enhanced staffing/equipment). CMSM-allocated from the CWELCC envelope; no per-family figure published.
+- application_lifecycle: ongoing_reimbursement (service) · legislation: Child Care and Early Years Act, 2014 (CWELCC funding guidelines) · overview_url: ontario.ca/page/child-care-and-early-years
+- action_url: — (the licensed child-care program refers the child to the local inclusion agency; NOT a family application) · appeal/retroactive: N/A
+- **ONE province-wide row (NOT 5 per-CMSM).** Local delivery brands (→ local_resources): Hamilton = Community Living Hamilton (+ASCY); Toronto = "Every Child Belongs"; Peel = "PIRS" (ErinoakKids + BCCL + CLM + EveryMind); Halton = Children's Developmental Services + ErinoakKids; York = "Inclusion Support Services" delivered **directly by York Region C&HS** (in-house — the one different delivery model; York age cap birth–13).
+- joins: req_proof_of_ontario_residency (non-mandatory); the child-care program's referral satisfies the application step. **NO disability-proof requirement** (no diagnosis needed). Not means-tested → no financial requirement.
+
+### P9. `prog_child_care_fee_subsidy` — Ontario Child Care Fee Subsidy [confidence high]
+- name: Ontario Child Care Fee Subsidy · short: Fee Subsidy · program_type: income_support · acquisition_model: entitlement
+- age 0–17 · is_means_tested: true · means_tested_on: family · eligible_diag: any · administering_body: Ministry of Education, administered by each CMSM/DSSAB
+- diagnosis_gate_notes: Income-tested; disability not required for the base subsidy. **The disability hook = the "extra-support-needs" door:** an extra support need of the CHILD or a PARENT is a qualifying activity that WAIVES the usual work/school requirement AND extends the age cap from <13 to <18. No formal diagnosis mandated (CMSM assesses the support need).
+- value: fee minus the family contribution (provincial formula: $0 if adjusted family net income <$20k; 10% of income $20–40k; +20% above $40k). No fixed figure.
+- application_lifecycle: annual · renewal 1 · legislation: Child Care and Early Years Act, 2014 (fee-subsidy regulation) · overview/apply_url: ontario.ca/page/child-care-subsidies (intake via each CMSM)
+- appeal: set by each CMSM (local review) · retroactive: generally from approved start; CMSM-set
+- joins: req_proof_of_ontario_residency, req_financial_eligibility (et_cra_notice_of_assessment), req_municipal_program_application; **disability door** = non-mandatory req_proof_of_child_disability_functional_needs ← et_health_professional_disability_letter (or et_iprc_statement_of_decision for an older child), `is_mandatory=false`, applies-when "qualifying via the extra-support-needs door."
+- **New interaction** `int_fee_subsidy_extra_support_needs_door` (kind eligibility_door): the extra-support-needs door waives the work/school activity test + extends the age cap to 18 — the disability route into an otherwise income-and-activity-tested program. Pairs with SNR (SNR = "is the support funded", subsidy door = "is the fee covered").
+
+**Provincial joins:** mostly reuse req_proof_of_ontario_residency, req_proof_of_substantial_disability (SDA/MSN via ODSP), req_financial_eligibility, req_proof_of_child_disability_functional_needs (BLV/ICDP/fee-subsidy-door — NOT IHP/PSL which are concern-based, NOT SNR which needs no diagnosis), req_proof_of_developmental_disability (IndFac). Evidence reuse et_odsp_eligibility_letter, et_health_professional_disability_letter, et_proof_of_residency_document, et_cra_notice_of_assessment, et_iprc_statement_of_decision. **New evidence proposed:** et_special_diet_schedule_form (3111E), et_msn_application_form (ON00646E), et_ow_eligibility_letter, et_newborn_hearing_screen_result. **New interaction rows:** SDA↔ACSD special-diet no-double-dip; SDA↔ODB exclusion; MSN↔ADP (ADP is primary payer); IndFac↔Passport (funding source); **int_fee_subsidy_extra_support_needs_door**.
+**local_resources updates for SNR:** extend `administers_programs` on Community Living Hamilton + ErinoakKids to include `prog_special_needs_resourcing`; extend the York Region C&HS resource (in-house ISS/EIS delivery); add a Toronto "Every Child Belongs" anchor + a Halton Children's Developmental Services anchor if not present (thin-where-real — one anchor per region, not the full agency roster).
 
 ---
 
@@ -204,6 +230,9 @@ paid golden run happen in the **owner-controlled Phase-3 session**.
 1. **Halton HARP → OUT** (discontinued). 2. **York Home Repair ≠ Ontario Renovates** (own $5k grant; the $50k figure is the housing-provider stream). 3. **Halton tax-deferral income = $69,500**, not $43,200. 4. **MSN directive = 9.12**, not 6.2. 5. **Toronto water/solid-waste = EXTEND** the existing property-tax row, not a new row. 6. **Caledon has no own fee-subsidy** (the Support & Inclusion row is the real Caledon entry). 7. **Peel Renovates page 404s → confidence LOW**, $ figures unverified (phone-verify before ship). 8. Several **URL fixes** (Hamilton HEF, Toronto property-tax, YRT card, FAIR EG, ICDP slug).
 
 ## Final tally + apply plan
-- **NEW program rows: 30** = 5 federal + 7 provincial + 18 local. **+1 served-field EXTEND** (Toronto property-tax→+water/waste). **2 deferred** (childcare — owner decision). **1 OUT** (Halton HARP). **3 LOW/medium-confidence to phone-verify before ship:** Peel Renovates (low), York Home Repair (medium $), federal figures (Chrome-MCP confirm).
+- **NEW program rows: 32** = 5 federal + **9 provincial** (incl. SNR + Fee Subsidy) + 18 local. **+1 served-field
+  EXTEND** (Toronto property-tax→+water/waste). **+local_resources updates** (attach SNR delivery agencies). **1 OUT**
+  (Halton HARP). **3 LOW/medium-confidence to phone-verify before ship:** Peel Renovates (low), York Home Repair
+  (medium $), federal figures (Chrome-MCP confirm). Childcare deferral RESOLVED → IN (2 provincial rows).
 - **Apply sequence (owner-controlled Phase-3 session, golden-gated):** (1) add the new `programs` rows + new `requirements`/`evidence_types`/`program_requirement_evidence`/`program_interactions` rows + the Toronto extend; (2) apply ALL queued deep-dive served-field edits from `phase2.5_validation_findings.md` in the same batch; (3) `validate_data.py` → `regenerate_artifacts.sh`; (4) update the frozen-prompt coverage prose (program counts + municipalities — see [[prompt-coverage-sync]]); (5) the single paid golden run validates answer-design against the final data ([[gated-opus-run-approval]] — owner go-ahead + spend estimate first).
 - **Gate:** every row here is SERVED → nothing applied until that owner-controlled session. This doc + the findings queue + census grid §3/§5 are the complete input.
