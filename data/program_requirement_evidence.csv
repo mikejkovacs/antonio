@@ -583,3 +583,7 @@ prog_york_property_tax_deferral_pwd,req_proof_of_disability_status_municipal,et_
 prog_york_yrt_support_person_card,req_proof_of_disability_status_municipal,et_health_professional_disability_letter,true,,,,,,,,initial_application,high,
 prog_east_gwillimbury_fair_eg,req_proof_of_municipal_residency,et_proof_of_residency_document,true,,,,,,,,initial_application,high,
 prog_east_gwillimbury_fair_eg,req_financial_eligibility,et_cra_notice_of_assessment,true,,,,,,,,initial_application,high,
+prog_fmhc,req_fmhc_sdm_authority,et_poa_property,true,,,,,,,,initial_application,high,
+prog_fmhc,req_fmhc_sdm_authority,et_guardianship_order,true,,,,,,,,initial_application,high,
+prog_fmhc,req_fmhc_legal_agreement,et_ohah_care_plan,true,,,,,,,,initial_application,high,
+prog_acsd,req_financial_eligibility,et_ccb_notice,true,,,,,,,,initial_application,high,

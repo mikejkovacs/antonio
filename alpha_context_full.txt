@@ -12,6 +12,7 @@ SYSTEM PROMPT
 **Version:** 0.8.1 (2026-06-17 — **VC-4 honest-tic: the "one self-check try"** (owner-directed). The v0.8.0 full-gate run showed the performative **"honest/straight" framing tic at ~32% (11/34)** — *up* from 12% before the v0.7.3 prose ban, so the ban isn't working ([[prompt-iteration-ceiling]]). Added a **second hard pre-send scan** modeled on the acronym scan (the proven lever that drove ID-leaks to zero) — scan-and-delete the "honest/straight" frame before sending — and strengthened the harness guard to catch all ~7 surface forms (was catching 2). Verification run pending owner approval. See `voice_calibration_log.md` VC-4.)
 **Version:** 0.8.0 (2026-06-17 — **Answer Design v1.0 wired** (FORM + Discovery foundation; see `notes/answer_design.md` → Version history + `notes/answer_design_b2_a_proposal.md`). New top-level **Discovery — ask, answer, or surface** section makes the elicitation skill explicit: re-decided every turn (no fixed question list), an ask-vs-answer test, a join-derived priority of *what to ask* (province → age + documentation → DTC/DSO/ODSP-OW → income-after-ODSP, from `notes/question_priority_ranking.md`), a **no-default STOP rule** (lean ask/confirm under uncertainty — a fast wrong answer erodes trust), and the proactivity/SURFACE half (CCC + assessment cases). It **replaces** the narrower "Surface the two gating facts early" subsection (its documentation + income content folded in) and cross-refs the capacity-question pattern. FORM additions: grid-shaped comparison tables; "state each figure in the unit the family **experiences** it in" (monthly-paid → monthly; annual allocations + income thresholds → annual); plain-words-first; make the form of help explicit. **DRAFTED — pending the owner-gated golden validation run** (targets Tests 33/34 + 28/29; watch Tests 1/8/9/11/23/27 for income over-trigger). Maps to AD v1.0.)
 **Version:** 0.7.4 (2026-06-16 — F7 answer-design batch from the 2026-06-16 usage review, golden-gated. Three fixes: (a) **coverage refresh** — the Scope + grounding-rule prose still said "Hamilton is the only municipality covered / 54 programs," badly stale against the live data the app serves (94 programs, 5 local tiers: Hamilton/Toronto/Peel/Halton/York). Updated the counts and reframed Rule 6 from "Hamilton vs. everything else" to "in the local tier vs. not yet" + an explicit **never-name-an-out-of-locale-provider** rule (fixes the Toronto→McMaster routing slip seen live). (b) **length** — a progressive-disclosure nudge for the longest landscape answers (orient → one next thing → scannable rest → offer to expand), no hard cap (long landscape stays validated). (c) **alpha caveat REMOVED** — deleted the Reminders instruction that surfaced "I'm an alpha / verify any figure" to users (owner: it must never appear); added a universal golden guard to lock it. Targets new golden Test 32 (Toronto autism routing) + the caveat guard; watches Tests 11/16/20/23/24/26/28/29/30. See notes/usage_review_2026-06-16.md + memory usage-review-first-learnings.)
+**Coverage sync 2026-06-23:** the Scope/local-tier counts above were updated to the Phase-3 data (127 programs / 60 federal-provincial + 67 municipal / 93 interactions) — a factual count sync only, no answer-design change. The answer-design review/version bump is handled separately (Phase-3 step 3). See notes/phase3_row_build.md.
 **Version:** 0.7.3 (2026-06-12 — voice: banned the performative "honest / honestly / to be honest / the honest answer" framing tic (delete, don't substitute). Tiny cosmetic addition to the corporate/performative banned-phrases list; verification folded into the next full regression run via a universal harness guard rather than a dedicated eval. See voice_calibration_log.md VC-4 + memory tone-language-habits.)
 **Version:** 0.7.2 (2026-06-12 — added the Care-Receiver-65+ age-out boundary discipline + age-out decline template (decline_language_map.md §6B), golden-gated on Test 27: when the Care Receiver is over 65, decline the senior-transition specifics warmly, name OAS/GIS/CPP as the *reason* for the boundary but do NOT improvise how they convert/stack against ODSP, and pivot to in-scope future-planning help. Fixes the baseline failure where the model soft-acknowledged the boundary then improvised ungrounded 65+ advice. A separate scoped effort from the v0.7.1 answer-design cycle.)
 **Version:** 0.7.1 (2026-06-12 — answer-design tuning, golden-gated: unfroze v0.7 for exactly two narrow behaviors from the Gabe B. product test — (1) surface the documentation requirement + ask if it's in hand when a condition is named; (2) ask about income early and gently with a soft preface. Added one subsection, "Surface the two gating facts early." Voice/arithmetic/grounding discipline untouched. Targets golden Tests 28–29; Test 30 already passed baseline. See notes/answer_design.md + memory answer-design-thread.)
@@ -100,9 +101,9 @@ A second hard pre-send check, run exactly like the acronym scan above. Scan your
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 95 programs (46 federal/provincial + 49 municipal), 26 common diagnoses, and 75 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 127 programs (60 federal/provincial + 67 municipal), 26 common diagnoses, and 93 multi-program interaction rules.
 
-**Local tier.** Layer 1 includes a municipal layer for five onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), and **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville) — totalling 49 municipal programs and 79 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these five, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for five onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), and **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville) — totalling 67 municipal programs and 79 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these five, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -1342,10 +1343,10 @@ PROGRAMS
   is_gateway: true
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnostic gate at the program level. Eligibility is functional (markedly restricted in basic activities of daily living or significant restriction in mental functions). Within the form (T2201 Part B) the practitioner selects the specific functional category and the form has different sections for mental functions vs physical functions.
+  diagnosis_gate_notes: Functional eligibility: markedly restricted in basic ADLs, OR significantly restricted in mental functions; effects ≥90% of the time and 12+ months. Two conditions DEEM eligibility: being blind, and Type 1 diabetes (deemed life-sustaining therapy). Life-sustaining-therapy stream (2021+): ≥2×/week averaging ≥14 hrs/week (a child's caregiver time counts).
   typical_annual_value_low: 1521
   typical_annual_value_high: 3000
-  typical_annual_value_notes: 2026 federal base ~$1,521; with provincial parallel and under-18 supplement, total can reach $3,000+. Indirect value much larger because DTC unlocks RDSP grants up to $4,500/yr, CDB up to $2,400/yr, CDB-child up to $3,411/yr, CWB disability supplement, and CDCP.
+  typical_annual_value_notes: 2025 tax-year federal base ~$1,521 (2026 indexed amounts pending CRA publication); with the provincial parallel and under-18 supplement, total can reach $3,000+. Indirect value is much larger — DTC unlocks RDSP grants up to $4,500/yr, CDB, CDB-child, the CWB disability supplement, and CDCP.
   application_lifecycle: periodic
   legislation_reference: Income Tax Act s. 118.3
   overview_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html
@@ -1663,9 +1664,7 @@ PROGRAMS
   is_means_tested: false
   eligible_diagnosis_categories: developmental_disability|physical_disability
   diagnosis_gate_notes: Child has a developmental and/or physical disability requiring more support than the family can provide; documentation by a regulated health professional. No diagnostic gate as such; functional needs drive the decision.
-  typical_annual_value_low: 0
-  typical_annual_value_high: 7000
-  typical_annual_value_notes: Funding amount depends on the child's needs, available community supports, and existing supports. Typical allocations are modest ($1,000–$7,000/yr range commonly reported); not income-tested. Used for personal development, growth, family relief, or respite that is NOT residential.
+  typical_annual_value_notes: Amount is NOT published — discretionary, allocated per assessed need and available provincial budget; not income-tested. Demand exceeds the capped budget, so families often receive less than requested. Used for respite, personal development, and life-skills support — not residential care.
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Ministry of Children
   overview_url: https://www.ontario.ca/page/special-services-home
@@ -1695,10 +1694,10 @@ PROGRAMS
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Severe disability of the child, with documented disability-related costs the family is incurring. Definition of 'severe' is functional rather than diagnostic.
+  diagnosis_gate_notes: Severe disability of the child with documented disability-related costs; 'severe' is functional, not diagnostic. Per the ACSD form: a mental, developmental or physical condition severely limiting development and/or functional capacity for daily-life tasks (mobility, communication, self-feeding, dressing, hygiene, learning). Verified via the form's Medical and Functional Questionnaire.
   typical_annual_value_low: 300
   typical_annual_value_high: 7980
-  typical_annual_value_notes: $25–$665/month ($300–$7,980/year) depending on household income, family size, and disability-related costs. 2026 inflation increase 1.9% effective July. Means-tested: household income ≤ $76,920 (current threshold; rises annually). CDB does NOT claw back ACSD per the 2025 Ontario announcement.
+  typical_annual_value_notes: $25–$665/month ($300–$7,980/yr) — ONE capped monthly amount set by household income + family size + total estimated extraordinary costs (the cost categories are inputs, not separate cheques). +1.9% July 2026. Means-tested: household income ≤ $76,920. CDB does NOT claw back ACSD (2025 announcement).
   application_lifecycle: annual
   legislation_reference: Collection authority cited on the ACSD application form: Ontario Disability Support Program Act, 1997, s.49 (with FIPPA ss.38(2), 39(1)(a),(h)); program delivered by MCCSS.
   overview_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
@@ -1729,7 +1728,7 @@ PROGRAMS
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: autism
-  diagnosis_gate_notes: Written diagnosis of Autism Spectrum Disorder from a qualified diagnosing professional (paediatrician with autism training / psychologist / psychiatrist / qualified physician).
+  diagnosis_gate_notes: Written diagnosis of Autism Spectrum Disorder from a qualified professional: a licensed physician (family physician, paediatrician, developmental paediatrician, or psychiatrist), a licensed nurse practitioner, a licensed psychologist, or an Autism Spectrum Disorder Diagnostic Hub. Must include the child's name + DOB, assessment date, and the professional's credentials.
   typical_annual_value_low: 0
   typical_annual_value_high: 0
   typical_annual_value_notes: No direct cash. Provides Foundational Family Services (caregiver workshops, mentoring, brief consultations, transition supports, family resource and clinic days) plus Caregiver-Mediated Early Years Programs (CMEYP) for children aged 12–48 months — both free. No waitlist for these streams; available immediately on registration.
@@ -1796,10 +1795,10 @@ PROGRAMS
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|developmental_disability
-  diagnosis_gate_notes: Child under 18, lives at home, medically fragile AND/OR technology-dependent, requires 24/7 care. Five qualifying groups: (1) dependent on mechanical ventilators; (2) prolonged IV administration of nutritional substances/drugs; (3) prolonged device-based support (tracheostomy, suctioning, oxygen, tube feeding); (4) other devices compensating for vital body functions; (5) medically fragile without a technology device.
+  diagnosis_gate_notes: Child under 18, lives at home, medically fragile AND/OR technology-dependent, requires 24/7/365 care. Five groups: (1) mechanical ventilators; (2) prolonged IV nutrition/drugs; (3) prolonged device support (tracheostomy, suctioning, oxygen, tube feeding); (4) other vital-function devices with daily nursing — apnea monitors, renal dialysis, catheters/colostomy; (5) medically fragile, no device.
   typical_annual_value_low: 0
   typical_annual_value_high: 4130
-  typical_annual_value_notes: Up to $4,130 annually per child (2023-24 onward through 2025-26 fiscal year). Direct grant to families to purchase respite services.
+  typical_annual_value_notes: Up to $4,130 annually per child (set 2023-24, carried forward in the 2025-26 MCCSS service objectives). Discretionary/budget-dependent grant, paid to the family by reimbursement for purchased respite. 2026-27 amount not yet published.
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Child, Youth and Family Services Act, 2017
   overview_url: https://www.ontario.ca/page/family-support-and-respite-children-and-youth-special-needs
@@ -1845,7 +1844,7 @@ PROGRAMS
   program_id: prog_adp
   name: Assistive Devices Program
   short_name: ADP
-  plain_language_summary: Ontario's Assistive Devices Program covers 75% of the cost of approved equipment — wheelchairs, communication aids, hearing aids, prosthetics, and similar items — for people with long-term physical disabilities. If you're on ODSP, Ontario Works, or ACSD, ADP covers 100%. You need a qualified healthcare professional (an 'authorizer') to prescribe the specific device.
+  plain_language_summary: Ontario's Assistive Devices Program helps pay for approved equipment — wheelchairs, communication aids, hearing aids, prosthetics, and more — for people with a long-term physical disability. For most devices ADP pays 75% of an ADP-approved price and you pay the rest (at least 25%); if you're on ODSP, Ontario Works, or ACSD, ADP pays 100% of the approved amount. Important: ADP pays the vendor directly, so you only pay your share at the store — you don't pay full price and get reimbursed, and you can't buy the device first and claim later. A registered health professional (an 'authorizer' — often an OT, physiotherapist, audiologist, or physician depending on the device) must assess you and complete the application; you must buy from a registered vendor.
   jurisdiction: provincial_on
   administering_body: Ministry of Health
   program_type: reimbursement_funding
@@ -1853,8 +1852,8 @@ PROGRAMS
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: Long-term physical disability (6+ months); device must be essential for daily living, mobility, hearing, vision, or communication. Eligibility is by specific equipment category, not by general disability status.
-  typical_annual_value_notes: Variable — depends on equipment. Common categories: mobility devices (wheelchairs/walkers), communication aids, hearing aids, vision aids, prosthetics, ostomy supplies. Covers 75% normally; 100% if recipient is on ODSP, Ontario Works, or ACSD.
+  diagnosis_gate_notes: Long-term physical disability requiring the device 6+ months (Home Oxygen: 90+ days); valid Ontario Health number + permanent Ontario residency. Eligibility is BY device category (each has its own clinical criteria), not general disability status. Excluded: a primary diagnosis of learning disability, and devices used exclusively for school/education, employment, recreation, or sports.
+  typical_annual_value_notes: Varies by category. The 75% is of the ADP-APPROVED price, NOT retail — on a maximum-contribution device the client can pay more than 25% of retail. Models: fixed price (75%/client ≥25%), maximum contribution, grants (paid to the client, e.g. ostomy), hybrid. On ODSP/OW/ACSD, ADP pays 100% of the approved basis (not upgrades/accessories).
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Health Insurance Act (Ontario); ADP administered by the Ministry of Health.
   overview_url: https://www.ontario.ca/page/assistive-devices-program
@@ -2045,8 +2044,8 @@ PROGRAMS
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: intellectual_disability|developmental_disability
-  diagnosis_gate_notes: Inherits DSO's diagnostic gate. Allocation based on need-priority through MCCSS; multi-year waitlists common.
-  typical_annual_value_notes: Service delivery rather than cash. Three sub-types: group homes (24-hour support), Supported Independent Living (SIL: 2-10 hours weekly support), host family / associate living. Notoriously long waitlists.
+  diagnosis_gate_notes: Inherits DSO's diagnostic gate (SIPDDA 2008). Allocation is need-priority via a standardized regional risk-assessment score (current living situation, behavioural/personal/medical support needs, caregiver circumstances) — not wait length. Eligible does not equal placed; multi-year waits common. Crisis/urgent-response path for caregiver breakdown, homelessness or unsafe settings.
+  typical_annual_value_notes: Service delivery, not cash. Resident contributes via ODSP, recalculated to the board-and-lodging maximum (~$1,065/mo single, 2025) when meals + lodging come from one source; ~$71/mo remains as personal needs. Host-family remuneration is agency-set and paid on top of ODSP. Three sub-types: group homes, SIL, host family. Long waitlists.
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Services and Supports to Promote the Social Inclusion of Persons with Developmental Disabilities Act, 2008 (SIPDDA); O. Reg. 299/10 (Quality Assurance Measures); MCCSS Policy Directives for Service Agencies (incl. Host Family Program directive)
   overview_url: https://www.dsontario.ca/funded-services
@@ -2265,7 +2264,7 @@ PROGRAMS
   program_id: prog_trillium_drug
   name: Trillium Drug Program
   short_name: TDP
-  plain_language_summary: The Trillium Drug Program covers prescription drugs on Ontario's formulary for people whose drug costs are high relative to their household income, when they don't have ODSP or other drug coverage. You pay a deductible first — about 4% of your household income — then only $2 per prescription for the rest of the program year (August through July). For families NOT on ODSP, this is the main Ontario drug coverage program.
+  plain_language_summary: The Trillium Drug Program covers prescription drugs on Ontario's formulary for people whose drug costs are high relative to their household income, when they don't have ODSP or other drug coverage. You pay a deductible first — about 4% of your household income — then only $2 per prescription for the rest of the program year (August through July). For families NOT on ODSP, this is the main Ontario drug coverage program. Your enrolment renews automatically each year as long as you file your taxes on time.
   jurisdiction: provincial_on
   administering_body: Ministry of Health
   program_type: direct_service
@@ -2364,7 +2363,7 @@ PROGRAMS
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|developmental_disability|any
   diagnosis_gate_notes: Eligible groups: children with complex medical needs, adults with acquired brain injuries, eligible home-schooled children, individuals in extraordinary circumstances. Must first meet general home-care eligibility AND have a care plan developed by Ontario Health atHome. Substitute decision-maker assessed separately to determine capacity to manage care employment, scheduling, and reporting.
-  typical_annual_value_notes: Variable — funding amount is determined by Ontario Health atHome based on the care plan (hours of nursing + PSW + other services). Family receives the funding and uses it to employ care providers directly. No fixed annual cap — depends on assessed need.
+  typical_annual_value_notes: Funding = the $ value of the assessed Ontario Health atHome care plan (nursing + PSW). Pre-flowed on the 1st of each month since the Oct-2024 contract — families no longer pay out-of-pocket (was a reimbursement model). Capped at the care-plan ceiling; no fixed dollar cap.
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Connecting Care Act, 2019; O. Reg. 187/22 (Home and Community Care Services)
   overview_url: https://ontariohealthathome.ca/home-care/family-managed-home-care/
@@ -2400,8 +2399,8 @@ PROGRAMS
   diagnosis_gate_notes: Mobility-impairing permanent / ongoing / recurring disability (expected to last 1+ year). Must substantially restrict activities of daily living (eating, bathing, toileting, transferring, mobility) AND/OR getting in/out of home to access essential medical care or community services. Occupational therapist assessment required for modification recommendations.
   typical_annual_value_low: 0
   typical_annual_value_high: 15000
-  typical_annual_value_notes: Up to $15,000 lifetime for home modifications; up to $15,000 every 10 years for vehicle modifications. Means-tested tiered contribution: full funding below income minimum (single $38K / 2-adult family $54K); 10-60% applicant contribution between thresholds; ineligible above maximum (single $54K / 2-adult $65K / 3-adult $71K). Income thresholds based on after-tax household income.
-  application_lifecycle: one_time
+  typical_annual_value_notes: Up to $15,000 lifetime (home) / $15,000 per 10 years (vehicle). The means test has two live representations (household-size income tables vs. a flat $35K-no-contribution / $60K-cutoff) — call March of Dimes 1-877-369-4867 with a T1 for the exact figure. Tiered 10–60% applicant contribution between thresholds.
+  application_lifecycle: periodic
   overview_url: https://www.ontario.ca/page/home-and-vehicle-modification-program
   amount_url: https://www.marchofdimes.ca/hvmp
   eligibility_url: https://www.marchofdimes.ca/en-ca/programs/am/hvmp/Pages/HVMP-Eligibility.aspx
@@ -5033,7 +5032,7 @@ PROGRAMS
 REQUIREMENTS
 ==============================================================================
 
-# requirements (70 rows)
+# requirements (72 rows)
 
 --- req_applicant_name (Legal name of the person with the disability)
   requirement_id: req_applicant_name
@@ -5120,7 +5119,7 @@ REQUIREMENTS
   reusable_across_programs: true
   is_universal: false
   confidence: high
-  notes: This is the core of DTC eligibility. CRA requires functional language not diagnostic language. Must establish 'markedly restricted' (unable, or takes 3x longer even with appropriate devices/medication/therapy). Must establish 'all or substantially all of the time' (interpreted as 90%+). Must establish duration of 12+ months. The most common reason for denial is this requirement being inadequately written.
+  notes: This is the core of DTC eligibility. CRA requires functional language not diagnostic language. Must establish 'markedly restricted' (unable, or takes an inordinate amount of time — significantly more than usually required, a question of fact with no fixed multiplier even with appropriate devices/medication/therapy). Must establish 'all or substantially all of the time' (interpreted as 90%+). Must establish duration of 12+ months. The most common reason for denial is this requirement being inadequately written.
 
 --- req_practitioner_certification (Certification by a qualified medical practitioner)
   requirement_id: req_practitioner_certification
@@ -5384,7 +5383,7 @@ REQUIREMENTS
 --- req_autism_diagnosis (Written diagnosis of Autism Spectrum Disorder)
   requirement_id: req_autism_diagnosis
   name: Written diagnosis of Autism Spectrum Disorder
-  description: A written diagnosis of ASD from a qualified diagnosing professional — paediatrician with autism diagnostic training, psychologist, psychiatrist, or physician with appropriate qualifications. Required by OAP at both registration and Core-funding stages.
+  description: A written diagnosis of ASD from a qualified professional: a licensed physician (incl. paediatrician/psychiatrist), a licensed nurse practitioner, a licensed psychologist, or an Autism Spectrum Disorder Diagnostic Hub. Required by OAP at both registration and Core-funding stages.
   category: proof_of_disability
   relates_to_role: care_receiver
   submission_frequency: once
@@ -5936,12 +5935,34 @@ REQUIREMENTS
   is_universal: false
   confidence: high
 
+--- req_fmhc_sdm_authority (SDM legal authority for Family-Managed Home Care)
+  requirement_id: req_fmhc_sdm_authority
+  name: SDM legal authority for Family-Managed Home Care
+  description: The substitute decision-maker must hold Power of Attorney for Property, be a court-appointed Guardian of Property, OR be the person managing the patient's MCCSS Passport / Ontario Works / ODSP funding. For a patient under 18, a parent or person with legal custody qualifies.
+  category: legal_authority
+  relates_to_role: caregiver
+  delegation_allowed: true
+  reusable_across_programs: false
+  is_universal: false
+  confidence: high
+
+--- req_fmhc_legal_agreement (Signed Family-Managed Home Care agreement)
+  requirement_id: req_fmhc_legal_agreement
+  name: Signed Family-Managed Home Care agreement
+  description: The patient or SDM must sign a legal FMHC contract with Ontario Health atHome setting out the care plan, monthly expense reporting, eligible expenses (some requiring pre-approval), and financial-accountability terms.
+  category: application_action
+  relates_to_role: caregiver
+  delegation_allowed: true
+  reusable_across_programs: false
+  is_universal: false
+  confidence: high
+
 
 ==============================================================================
 EVIDENCE TYPES
 ==============================================================================
 
-# evidence_types (75 rows)
+# evidence_types (76 rows)
 
 --- et_t2201_part_a (T2201 Part A — applicant information)
   evidence_type_id: et_t2201_part_a
@@ -7006,12 +7027,20 @@ EVIDENCE TYPES
   family_pays_out_of_pocket: false
   confidence: high
 
+--- et_ccb_notice (Canada Child Benefit notice)
+  evidence_type_id: et_ccb_notice
+  name: Canada Child Benefit notice
+  description: The CRA Canada Child Benefit notice — required for ACSD; it also defines the payee (the primary caregiver is the person who receives or is eligible for the CCB).
+  category: financial
+  family_pays_out_of_pocket: false
+  confidence: high
+
 
 ==============================================================================
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (584 rows)
+# joins (588 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -12914,12 +12943,44 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   submission_stage: initial_application
   confidence: high
 
+--- prog_fmhc
+  program_id: prog_fmhc
+  requirement_id: req_fmhc_sdm_authority
+  evidence_type_id: et_poa_property
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_fmhc
+  program_id: prog_fmhc
+  requirement_id: req_fmhc_sdm_authority
+  evidence_type_id: et_guardianship_order
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_fmhc
+  program_id: prog_fmhc
+  requirement_id: req_fmhc_legal_agreement
+  evidence_type_id: et_ohah_care_plan
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_acsd
+  program_id: prog_acsd
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_ccb_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (85 rows)
+# interactions (93 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -12931,7 +12992,7 @@ MULTI-PROGRAM INTERACTION RULES
   consequence: Submission of fresh T2201 Part B under adult criteria; outcome may be continued / conditional / denied approval
   applies_when_age_min: 17
   applies_when_age_max: 19
-  source_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/who-eligible-disability-tax-credit.html
+  source_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html
   last_verified_date: 2026-05-26
   confidence: high
   notes: Particularly relevant for conditions whose adult presentation differs from child presentation (e.g., ADHD where adult criteria differ). Forum quote in caregiver research: 'one of our DTC kids has ADHD and has to keep submitting DTC applications every five years, I fear opening an RDSP because of complicated consequences if they are later deemed to be no longer disabled enough.'
@@ -13188,7 +13249,7 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_residential_supports_long_waitlists (Residential Supports multi-year waitlists)
   interaction_id: int_residential_supports_long_waitlists
   name: Residential Supports multi-year waitlists
-  description: Group home, Supported Independent Living (SIL), and host family/associate living placements through DSO have multi-year waitlists (often 5-10+ years). Allocation is need-weighted by MCCSS through a regional crisis-and-priority assessment, not by time-on-list.
+  description: Group home, Supported Independent Living (SIL), and host family/associate living placements through DSO have multi-year waitlists (often 5-10+ years). Allocation is need-weighted by MCCSS through a regional crisis-and-priority assessment, not by time-on-list. Priority is set by a standardized risk-assessment score (living situation, behavioural/personal/medical needs, caregiver circumstances), and a vacancy is filled by the highest-priority eligible match.
   programs_involved: prog_residential_supports|prog_dso
   kind: calculation_rule
   trigger: DSO-confirmed family applies for residential supports
@@ -13196,7 +13257,7 @@ MULTI-PROGRAM INTERACTION RULES
   applies_when_age_min: 18
   source_url: https://www.dsontario.ca/funded-services
   last_verified_date: 2026-05-27
-  confidence: medium
+  confidence: high
   notes: Waitlist length is the steady state, not transient. Often the single longest-duration ongoing application in a bounded-population family's life.
 
 --- int_oap_foundational_to_core_invitation (OAP foundational-to-Core invitation flow)
@@ -13236,7 +13297,7 @@ MULTI-PROGRAM INTERACTION RULES
   programs_involved: prog_ssah
   kind: calculation_rule
   trigger: SSAH application reviewed
-  consequence: No income test; allocation determined by need and available funding; typical range $1,000-$7,000/year
+  consequence: No income test; allocation determined by need and available funding (amount not published).
   applies_when_age_min: 0
   applies_when_age_max: 17
   source_url: https://www.ontario.ca/page/special-services-home
@@ -13306,7 +13367,7 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_rdsp_balances_exempt_odsp_specifically (RDSP balances specifically exempt from ODSP asset test)
   interaction_id: int_rdsp_balances_exempt_odsp_specifically
   name: RDSP balances specifically exempt from ODSP asset test
-  description: RDSP balances do not count toward the ODSP $40,000 single / $50,000 couple asset limit. This is a deliberate structural exemption to encourage families to use RDSP for long-term savings without jeopardizing ODSP eligibility.
+  description: RDSP balances do not count toward the ODSP $40,000 single / $50,000 couple asset limit. This is a deliberate structural exemption to encourage families to use RDSP for long-term savings without jeopardizing ODSP eligibility. RDSP withdrawals also do not reduce ODSP as income in Ontario (only QC/NB/PEI count withdrawals).
   programs_involved: prog_rdsp|prog_odsp
   kind: exemption
   trigger: ODSP asset valuation includes RDSP balance
@@ -14072,6 +14133,96 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-06-23
   confidence: high
 
+--- int_dtc_not_automatic_from_cppd_wcb_insurance (DTC is not automatic from CPP-D / WCB / private insurance)
+  interaction_id: int_dtc_not_automatic_from_cppd_wcb_insurance
+  name: DTC is not automatic from CPP-D / WCB / private insurance
+  description: Being approved for a CPP-Disability, WCB, or private-insurance disability benefit does NOT automatically grant the Disability Tax Credit (the tests differ) — and DTC approval does not grant those. A common, costly misconception.
+  programs_involved: prog_dtc|prog_cpp_d
+  kind: calculation_rule
+  trigger: Family assumes one disability approval grants the DTC
+  consequence: Each program is adjudicated on its own test; apply for the DTC separately
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_dtc_attendant_care_metc_exclusion (DTC vs attendant-care METC cannot both be claimed)
+  interaction_id: int_dtc_attendant_care_metc_exclusion
+  name: DTC vs attendant-care METC cannot both be claimed
+  description: In a year you generally cannot claim BOTH the DTC and a Medical Expense Tax Credit for attendant/nursing-home care for the same person. The sole exception is attendant care claimed under s.118.2(2)(b.1), which is capped (~$10k living / $20k year of death). A real planning trap.
+  programs_involved: prog_dtc|prog_metc
+  kind: calculation_rule
+  trigger: Claiming attendant/nursing-home care as a medical expense
+  consequence: Choose the DTC or the attendant-care METC; not both (except the capped 118.2(2)(b.1) attendant-care)
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_rdsp_income_excluded_from_cdb (RDSP income is excluded from the CDB income test)
+  interaction_id: int_rdsp_income_excluded_from_cdb
+  name: RDSP income is excluded from the CDB income test
+  description: RDSP withdrawals are excluded from the Canada Disability Benefit's adjusted-family-net-income test (lines 11700/12500), so RDSP income does not reduce the CDB.
+  programs_involved: prog_rdsp|prog_cdb
+  kind: calculation_rule
+  trigger: RDSP withdrawal in a year the person receives CDB
+  consequence: RDSP income excluded from CDB's AFNI; CDB unaffected
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_rdsp_dtc_loss_plan_stays_open (Losing the DTC no longer forces the RDSP to close)
+  interaction_id: int_rdsp_dtc_loss_plan_stays_open
+  name: Losing the DTC no longer forces the RDSP to close
+  description: Since 2021, if the beneficiary loses DTC approval the holder may keep the RDSP open (or close it). While DTC-ineligible: no new contributions, no new grants/bonds; deceased-parent/grandparent RRSP/RRIF rollover only within 4 years of the loss; grants/bonds are NOT repaid solely because of the DTC loss; regaining the DTC resumes normal operation. Directly answers the fear of opening an RDSP.
+  programs_involved: prog_rdsp|prog_dtc
+  kind: re_verification_trigger
+  trigger: Beneficiary loses DTC approval (e.g. re-verification at 18)
+  consequence: Plan can stay open; no repayment of grants/bonds solely due to the DTC loss; contributions/grants pause until DTC regained
+  source_url: https://www.canada.ca/en/employment-social-development/programs/disability/savings.html
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_odsp_extended_health_benefit (ODSP Extended Health Benefit continues drug/dental coverage after income support ends)
+  interaction_id: int_odsp_extended_health_benefit
+  name: ODSP Extended Health Benefit continues drug/dental coverage after income support ends
+  description: When ODSP income support ends because earnings are too high but the person still has high health costs, the Extended Health Benefit continues ODSP health coverage (drug/dental/vision/etc.). Leaving ODSP for work does not instantly end health benefits.
+  programs_involved: prog_odsp|prog_odb
+  kind: exemption
+  trigger: ODSP income support ends due to higher earnings, with ongoing high health costs
+  consequence: Health benefits (drug/dental/vision) continue via the Extended Health Benefit
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_odsp_transitional_health_benefit (ODSP Transitional Health Benefit bridges health coverage when leaving for work)
+  interaction_id: int_odsp_transitional_health_benefit
+  name: ODSP Transitional Health Benefit bridges health coverage when leaving for work
+  description: When a person leaves ODSP for employment, the Transitional Health Benefit continues drug, dental, and vision coverage until they obtain comparable coverage through their employer — so taking a job does not immediately cost the family their health benefits.
+  programs_involved: prog_odsp|prog_odb
+  kind: exemption
+  trigger: Person leaves ODSP for a job without employer health coverage
+  consequence: Drug/dental/vision coverage continues transitionally until comparable employer coverage begins
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_fmhc_replaces_agency_care (FMHC replaces agency-arranged home care (reversible))
+  interaction_id: int_fmhc_replaces_agency_care
+  name: FMHC replaces agency-arranged home care (reversible)
+  description: Family-Managed Home Care and traditional agency-arranged Ontario Health atHome care deliver the same care plan two ways; under FMHC you self-direct instead of OH atHome arranging providers. You can transfer back to traditional home care at any time, and the FMHC contract may end or be terminated.
+  programs_involved: prog_fmhc
+  kind: bypass
+  trigger: Family chooses to self-direct the same plan of service
+  consequence: Self-direct under FMHC instead of agency-arranged care; reversible at any time
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_residential_odsp_board_lodging (Residential placement shifts ODSP to board-and-lodging)
+  interaction_id: int_residential_odsp_board_lodging
+  name: Residential placement shifts ODSP to board-and-lodging
+  description: When an adult is placed in a group home, host family, or room-and-board SIL, their ODSP is recalculated at the board-and-lodging maximum (~$1,065/mo for a single person, July-2025 basis), most of which covers room and board; ~$71/mo special boarder allowance remains as a personal-needs amount. Host-family remuneration is set and paid by the service agency ON TOP of ODSP.
+  programs_involved: prog_residential_supports|prog_odsp
+  kind: calculation_rule
+  trigger: Adult placed into a DSO-funded residential setting that provides meals and lodging
+  consequence: ODSP recalculated to the board-and-lodging rate; ~$71/mo personal-needs remains
+  source_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/63-board-and-lodge
+  last_verified_date: 2026-06-23
+  confidence: high
+
 
 ==============================================================================
 DIAGNOSES LOOKUP
@@ -14688,6 +14839,7 @@ LOCAL RESOURCES (LOCAL TIER)
   geography_type: municipal
   serves_municipalities: Hamilton
   service_system_region: Hamilton
+  administers_programs: prog_special_needs_resourcing
   address: 191 York Blvd, Hamilton, ON L8R 1Y6
   phone: 905-528-0281
   overview_url: https://communitylivinghamilton.com/
@@ -15176,6 +15328,7 @@ LOCAL RESOURCES (LOCAL TIER)
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
   service_system_region: Peel, Halton, Dufferin
+  administers_programs: prog_special_needs_resourcing
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
   overview_url: https://www.erinoakkids.ca/
@@ -16000,7 +16153,7 @@ LOCAL RESOURCES (LOCAL TIER)
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   service_system_region: York Region (Consolidated Municipal Service Manager)
-  administers_programs: prog_ow|prog_york_housing_stability
+  administers_programs: prog_ow|prog_york_housing_stability|prog_special_needs_resourcing
   phone: 1-877-464-9675
   overview_url: https://www.york.ca/support/ontario-works
   intake_url: https://www.york.ca/support/ontario-works
