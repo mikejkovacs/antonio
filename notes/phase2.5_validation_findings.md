@@ -227,6 +227,18 @@ fund_spend caps + full excluded list already present). ACSD/OAP/ADP were missing
   card); **authorizer assessment** = the completed device-category ADP Application Form by a registered
   Regulated Health Professional; **permanent Ontario residency**.
 
+# LOCAL census-found rows (5 regions) — SERVED queue pointer (2026-06-23)
+
+The local breadth census (Hamilton/Toronto/Peel/Halton/York) surfaced **~20 confirmed-IN new LOCAL program
+rows + 2 flagged childcare candidates**, plus one served-field fix (`prog_halton_split` mislabel). **Full
+triaged list with sources lives in [`layer1_census_grid.md`](layer1_census_grid.md) §5.3** (don't duplicate it
+here — that's the maintained artifact). Headline: the gaps are **systematic** — Peel/Halton/York were
+under-onboarded on the recurring "local disability bundle" (discretionary disability/health benefit · emergency
+housing fund · accessibility home-modification · property-tax PWD relief) that Hamilton/Toronto already carry.
+All are **served → golden-gated → build at the Phase-3 LOCAL row-build** alongside the federal/provincial
+census-found rows. The `prog_halton_split` `plain_language_summary`/`program_type` correction is a served edit
+for the same batch.
+
 ## Cross-block note
 - `legislation_reference` placeholders "Ministry of Children" (ACSD, OAP×2, **+ Enhanced Respite → fixed to
   CYFSA 2017 in the Tier-2 block below**) **fixed store-only** (excluded from compact → gate-free). SSAH still
