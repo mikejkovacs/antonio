@@ -239,6 +239,12 @@ All are **served → golden-gated → build at the Phase-3 LOCAL row-build** alo
 census-found rows. The `prog_halton_split` `plain_language_summary`/`program_type` correction is a served edit
 for the same batch.
 
+**➡ ROW-BUILD DRAFTED (2026-06-23):** all 30 new rows (5 federal + 7 provincial + 18 local) are modeled to
+apply-ready field blocks in **[`phase3_row_build.md`](phase3_row_build.md)** — verified to live source, with new
+`req_*`/`et_*`/interaction IDs, corrections (Halton HARP OUT; York Home-Repair ≠ Ontario Renovates; Halton
+threshold $69,500; MSN 9.12; Toronto water/waste = EXTEND not a row; Peel Renovates low-confidence), and the
+apply sequence. That doc + this queue + census grid §3/§5 are the complete Phase-3 input.
+
 ## Cross-block note
 - `legislation_reference` placeholders "Ministry of Children" (ACSD, OAP×2, **+ Enhanced Respite → fixed to
   CYFSA 2017 in the Tier-2 block below**) **fixed store-only** (excluded from compact → gate-free). SSAH still
