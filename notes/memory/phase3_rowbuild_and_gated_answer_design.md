@@ -1,6 +1,6 @@
 ---
 name: phase3-rowbuild-and-gated-answer-design
-description: "Phase-3 state (2026-06-23): the census-found row-build is APPLIED + data-gate PASSED (Layer 1 = 127 programs); Phase 3 remaining = a GATED answer-design cycle + store-only→served wiring. Plus the prompt-version blurring to reconcile."
+description: "Phase-3 state (2026-06-23): census row-build APPLIED + data-gate PASSED (Layer 1 = 127 programs); the GATED AD v1.1 review is now DECIDED (all items closed) — remaining = IMPLEMENT the included items (data wiring + prompt rules + golden scenarios) → owner-gated run."
 metadata:
   node_type: memory
   type: project
@@ -15,27 +15,39 @@ answer-design concerns; full 34-suite; ~$10.69). Commit `84b3eb0`. The full appl
 `notes/phase3_row_build.md`; the served-edit queue in `notes/phase2.5_validation_findings.md`; the census
 rationale in `notes/layer1_census_grid.md` (§5 = the local census). See [[layer1-comprehensiveness-model]].
 
-**Phase 3 = answer-design + remaining data-wiring, and it runs GATED (owner-directed 2026-06-23).** Do NOT
-implement "AD v1.1" wholesale. The next session runs in three parts:
-1. **REVIEW** the candidate V1.1 items (below).
-2. **OWNER DECIDES each: INCLUDE/EXCLUDE + the exact surfacing detail.**
-3. **IMPLEMENT** the included items (prompt rule + golden scenario each) + the final golden run — same session.
+**AD v1.1 review — DECIDED 2026-06-23 (all items closed; full ledger in `notes/answer_design.md` → "AD v1.1 — the
+gated include/exclude review").** One combined implementation cycle (owner: do it all in one tier; risk is only
+attribution, neutralized by **per-rule golden assertions** + **affected-subset run → full as the gate**).
+- **INCLUDE:** all of Group 1 data-wiring (1.1–1.7, see below); **2.1** DTC true-cascade-vs-independent; **2.2**
+  URL/action surfacing = two-criteria rule (important AND actionable) **on an enforced floor of ≥1 link** + ceiling
+  ≤~5; **2.3** C1 literal wait-anchor ("5+ years") + grounded CRA/CPP-D figures; **2.4** C3 surface held salient
+  figures; the **2.5 batch** D5/D6/D7/D8/D9/D11/D15/D17 (+ C4 = a Test-16 assertion, guided by D28); **2.6** D24
+  ask-age + D4 education-not-gating guardrail (with an over-deflect check); **2.7** Value Preview — **range version
+  only** (form-of-help buckets, fixed-statutory firm floor + conditional "up to" ceiling, **no grand total**,
+  certainty-labeled, Discovery-STOP trigger, golden assertion vs any summed phased total; precise totals → F19);
+  **2.8** C2 brevity = sharpen the discriminator + the **caseworker floor-then-invite-more lens** + Test-28 detector;
+  **3.1/3.2** cleanups.
+- **DEFERRED to roadmap parking lot (data-gated):** **2.9 Half 2** (capacity 3×3 grid + HCCA SDM hierarchy +
+  microboards — `prog_sda_legal` thin; keep only the grounded capacity-question lead, already in Reasoning pattern 4);
+  **2.10 Half B** (curated "common challenges" field — situation-grounded challenges already ship via wait/evidence/
+  threshold rules). Both logged in `notes/roadmap.md` parking lot.
+- Highest under-fire risk = **2.7 + 2.8** ([[prompt-iteration-ceiling]]); if prose doesn't land them → F8, don't
+  block the rest. **Remaining = IMPLEMENT** (M3.2 wiring + prompt rules + golden scenarios/assertions) → spend
+  estimate → owner-gated run.
 
-**Candidate V1.1 items (not pre-decided):** the **Value Preview** (planned lead item — bucketed "what's at
-stake," ranges-not-computed); **DTC cascade vs applicable-independent** surfacing; **capacity decision aid**
-(POA/guardianship 3×3 at the age-18 fork); **URL/action-surfacing** (one-link budget, surface the action source,
-action-vs-explainer "both"); and the **5 concerns** from the data-gate run — **C1** wait-time anchor ("5+ years"
-not "several years"), **C2** brevity/progressive-disclosure, **C3** surface held salient figures, **C4**
-landscape completeness (lead link + adjacent credit + retroactivity). C1/C2/C4 are *existing rules under-firing*
-→ a [[prompt-iteration-ceiling]] signal (golden assertion or fine-tune, not just prose). Full detail:
-`notes/answer_design.md` (AD v1.1 + Evidence log C1–C4), `notes/next_session_answer_design_tuning.md`.
-
-**Remaining DATA work (still golden-gated, distinct from answer-design):** the data ROWS are done, but the rich
-**store-only operational layer is NOT yet in the served prompt** — wiring `action_url` / `appeal_window` /
-`retroactive_window` / `alt_action_urls` / `funding_period_rules` / `program_mechanics` / `fund_spend_catalog`
-into `COMPACT_FIELDS` is what *enables* the action-source/spend/window answer-design rules. Plus the deferred
-navigator `local_resources` rows (OIFN/Plan Institute/Pathway to Benefits — note Independent Facilitation is now
-a *program* row) and the 2 Passport interaction rows (payee exclusions, respite-removal).
+**Group 1 — store-only→served data wiring (DECIDED; golden-gated; the enabler).** The rich operational layer is
+populated but NOT in the served prompt (live counts as of 2026-06-23: `action_url` 38, `appeal_window` 44,
+`retroactive_window` 40, `alt_action_urls` 10, `funding_period_rules` 38, `program_mechanics` 42, `fund_spend_catalog`
+**82 rows**). Decisions: **1.1** wire action_url + alt_action_urls; **1.2** appeal_window + retroactive_window;
+**1.3** funding_period_rules + program_mechanics (truncated); **1.4** fund_spend_catalog **ALL 82 rows** (full-vs-scoped
+delta only ~5K tok on a ~182K-tok compact prefix; scoping = a new hand-maintained drift surface; RAG handles
+selection at F1, not hand-curation now); **1.5** make `schema_compact_summary()` counts **data-derived from
+`len(rows)`** (it currently hardcodes stale "91/72/65" into *served* context — same drift class as the stale
+manifest; [[prompt-coverage-sync]]); **1.6** navigator `local_resources` rows OIFN + Plan Institute + Pathway to
+Benefits (**OIFN also gets a local_resources row** distinct from the IF *program* row); **1.7** the 2 Passport
+`program_interactions` rows + carryover correction — `kind`: `calculation_rule` for respite-removal, **new
+`eligibility_rule` enum value** for the payee-exclusion (one `validate_data.py` + `schema.md` edit; correctness over
+reuse). All into `COMPACT_FIELDS` / a new catalog block in `build_alpha_context.py`. [[store-only-vs-served-gate]].
 
 **Prompt version — RECONCILED 2026-06-23 (no contradiction; the earlier "v0.7.4 blurring" was a changelog
 misread).** The `alpha_system_prompt.md` version block is a changelog (newest at top); the **live prompt is

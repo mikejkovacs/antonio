@@ -52,7 +52,7 @@ passphrase** (no per-user accounts yet). Those two facts shape the near-horizon 
 - **F16** — *(policy/advocacy idea, very speculative — not a product feature)* lobby to legalize 50/50 draws for families on ODSP
 - **F17** — Model & serving architecture arc → dedicated vertical small language model (vSLM) end-state *(ties together F1 + F8; see the arc below)*
 
-*Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)  *(zero-cost mock evals → promoted to F14)*
+*Parking lot (smaller deferred items):* R6 office-routing metadata · drug-formulary/device-list integration · beta-surfaced threads (SIS/ADDS, 16–18 transition, monthly-vs-annual framing)  *(zero-cost mock evals → promoted to F14)* · **capacity/legal-mechanism Layer 1 enrichment** *(deferred from AD v1.1 review 2026-06-23, item 2.9 half 2 — `prog_sda_legal` is thin on the Health Care Consent Act substitute-decision-maker hierarchy, the status of supported decision-making in Ontario, microboards, and the instrument×domain matrix; enrich via a `layer1-program-deepdive` so the capacity 3×3 grid + HCCA hierarchy can be surfaced **grounded**. Verification-gated; `beta_resource_research.md` §6)* · **"common challenges" knowledge field** *(deferred from AD v1.1 review 2026-06-23, item 2.10 B — a curated field for the experiential gotchas NOT derivable from structured data ("assessors often push back on X," "applications get returned for Y"); the situation-grounded challenges already ship via the wait-time / evidence-requirement / threshold-edge rules)*
 
 ---
 

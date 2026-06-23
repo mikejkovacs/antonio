@@ -169,6 +169,82 @@ but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard de
 
 ---
 
+## AD v1.1 — the gated include/exclude review (DECIDED 2026-06-23)
+
+The Phase-3 gated review (owner walked each candidate; [[phase3-rowbuild-and-gated-answer-design]]). One combined
+implementation cycle (owner: do it all in one tier — risk is only attribution, neutralized by **per-rule golden
+assertions** + **affected-subset run → full suite as the gate**). Baseline prompt **v0.8.1**; this lands **AD v1.1**.
+
+**SETTLED — INCLUDE:**
+- **Group 1 — store-only → served wiring (all of 1.1–1.7):** `action_url` + `alt_action_urls` (1.1); `appeal_window`
+  + `retroactive_window` (1.2); `funding_period_rules` + `program_mechanics`, truncated (1.3); `fund_spend_catalog`
+  as a new served block — **ALL 82 rows** (1.4, owner-decided 2026-06-23: the full-vs-scoped delta is only ~5K tokens
+  on a ~182K-token compact prefix, and scoping would create a new hand-maintained "which funds matter" subset — the
+  exact drift surface 1.5 removes. Full depth now; RAG/retrieval handles served-subset selection when the prefix
+  genuinely overflows — F1, not hand-curation now); **make `schema_compact_summary()`
+  counts data-derived from `len(rows)`** so the served-context counts can't drift again (1.5 — same drift class as
+  the stale manifest + [[prompt-coverage-sync]]); navigator `local_resources` rows OIFN + Plan Institute + Pathway
+  to Benefits, **OIFN also gets a `local_resources` row** distinct from the IF program row (1.6); the 2 Passport
+  `program_interactions` rows + the carryover correction to served `typical_annual_value_notes` (1.7 — `kind`:
+  `calculation_rule` for respite-removal; **add a new `eligibility_rule` enum value for the payee-exclusion**
+  (owner-decided 2026-06-23 — no existing kind fits "who can be paid"; correctness wins because the cost is one
+  `validate_data.py` line + a `schema.md` note. Reusing a kind would make the data misrepresent itself).
+- **2.1 DTC true-cascade vs applicable-independent** surfacing (golden assertion on Test 3).
+- **2.2 URL/action-source surfacing** — **replace the numeric link cap with a two-criteria rule** (link when
+  *important* AND *actionable*; more than one is fine, stop before a wall) **on top of an enforced numerical floor of
+  at least one link** (owner-set 2026-06-23 — the lead/one-next-thing action is always linked, protecting the
+  downside so a soft criteria rule can't drift to zero). Surface the action source not just the explainer; frame both
+  when both exist; hyperlinked title, date internal (D18/D20). Guard **both** failure modes: assert ≥1 link present
+  (the floor) AND landscape link count stays in a sane band (≤~5, the ceiling).
+- **2.3 C1 wait-time anchor** — sharpen + **golden assertion enforcing the literal anchor** ("5+ years" OAP Core; ban
+  "several years"); fold in grounded CRA/DTC ~8-week + CPP-D 120-day figures (`external_wait_time_sources.md`); never
+  fabricate where absent (D10).
+- **2.4 C3 surface held salient figures** (cite Layer 1 concrete counts that ground the answer; scope to grounding,
+  not decoration; assertion on Tests 1/9).
+- **2.5 batch** — D5 Impact-on-Other-Benefits · D6 effects-not-diagnosis · D7 appeal-window · D8 retroactive-window ·
+  D9 eligible-vs-excluded (from fund_spend_catalog) · D11 plain-language glosses · D15 ODSP Determination Package ·
+  D17 what-you-do/what-they-do. **C4** landscape-completeness = the composition of 2.1+2.2+D8 on Test 16 (assertion,
+  not a separate rule). All guided by **D28** (par is the floor; win by reasoning more accurately over the data).
+- **2.6 D24 ask-age-early + D4 education-not-gating guardrail** — D4 add a golden scenario to confirm it doesn't
+  over-deflect (register flags it needs-validation).
+- **2.7 Value Preview (lead item)** — ship **only the safe range version** (bucket by form-of-help; sum *only* fixed
+  statutory amounts into a firm floor; phased/means-tested/waitlisted as a conditional "up to" ceiling; **no grand
+  total**; certainty-labeled; trigger = Discovery STOP). **Golden assertion against any summed phased total.**
+  Precise per-bucket totals **deferred to F19** (already captured in the F19 roadmap entry). Highest under-fire risk
+  ([[prompt-iteration-ceiling]]); if it doesn't land on prose, → F8, don't block the rest of the cycle.
+- **3.1** fix the stale v0.8.1 "verification run pending" header on the version rev. **3.2** scenario-#7 honest-tic
+  leak = a watch-item during the voice work (intermittent, non-reproducible), not a blocker.
+
+**SETTLED — INCLUDE (finalized 2026-06-23 after discussion):**
+- **2.8 C2 brevity/progressive-disclosure** — sharpen the *discriminator* (broad-but-thin query → lead-with-one-thing
+  + offer; deliberate whole-landscape ask → full) **+ the caseworker-floor-then-invite-more lens** (owner 2026-06-23):
+  lead with the confident-applicable set we *know* applies ("from what you've told me you qualify for the DTC and the
+  CCC at a minimum"), name that as the floor, then invite the one or two specifics that would unlock more ("if you can
+  tell me about X or Y, there may be more") — resolves the brevity tension by sequencing certainty, and dovetails with
+  the Value Preview's firm-floor/conditional-ceiling frame + the Discovery ask-one-thing rule. Plus a Test-28 detector
+  assertion (max_chars + must-include the offer line). Accept it may not fully land → F8 fine-tune candidate; blunt
+  `max_chars` can't tell good-long from bad-long — that judgment is the fine-tune target.
+- **2.10 D13 challenges (A only)** — **no separate rule**; the situation-grounded version (waitlists, T2201-doctor
+  delay, threshold-edge) is already delivered by 2.3 + the evidence-requirement rule + threshold-edge — **fold the
+  "what commonly trips families up" framing into those**. The curated **"common challenges" knowledge field** (B —
+  experiential gotchas not in structured data) is **deferred to the roadmap parking lot**.
+
+**DEFERRED to the roadmap (data-gated; captured 2026-06-23):**
+- **2.9 Capacity decision aid, Half 2** — keep Half 1 (lead-with-the-capacity-question, already grounded in Reasoning
+  pattern 4, ships); **defer Half 2** (the 3×3 instrument×domain grid + HCCA substitute-decision-maker hierarchy +
+  supported-decision-making + microboards) — `prog_sda_legal` is thin there; surfacing it now = ungrounded legal
+  specifics. → roadmap parking lot (capacity/legal-mechanism Layer 1 enrichment via `layer1-program-deepdive`;
+  `beta_resource_research.md` §6).
+- **2.10 Half B** — the curated "common challenges" field → roadmap parking lot.
+
+**ALL REVIEW ITEMS NOW CLOSED.** Next: implement (M3.2 data wiring + the prompt rules + golden scenarios/assertions),
+then the spend estimate → owner-gated golden run (affected-subset → full).
+
+**EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
+(F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
+
+---
+
 ## The core tension
 
 A good answer lives between two failure modes:
