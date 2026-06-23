@@ -248,3 +248,41 @@ Facebook research = separate parked stream (independent of this chain)
    near-horizon). The actual prompt work happens later in its own owner-controlled session.
 5. **Still open — resolve *during* Phase 1:** is Planning Network's Professional Services Directory in scope
    for `local_resources`, or out (non-gov referral list)? Apply [[disability-relevance-inclusion-rule]].
+
+---
+
+## Local-tier conviction pass — scope note (2026-06-22)
+
+**Q: does the local tier (the 5 onboarded regions) need the same conviction-style deep-dive sweep we ran over
+federal + provincial Tier 1–2?** Short answer: **yes, but a differently-weighted, lighter pass — and it is NOT
+a prerequisite for the "Layer 1 conviction → Layer 2" exit bar** (that bar is Tier 1–2, now met).
+
+Why local is a different shape:
+1. **Federal + provincial are shared across all 5 regions** — one DSO/ADP/Trillium. The Tier 1–2 deep-dive just
+   completed covers every region's big-dollar entitlements at once. The local residual is ~49 rows of municipal
+   transit / recreation fee-assistance / RGI housing / municipal dental / property-tax relief.
+2. **Local programs are thinner on the operational #6/#9 layer** — a rec subsidy is "apply, fee waived"; there is
+   rarely a 30-page guidelines PDF with payee-exclusion / fund-mechanics rules to mine. The deep-dive's core
+   value (the operational layer) has less to find locally.
+3. **Local depth was front-loaded at onboarding.** `layer1-onboard-area` applies the program rubric to each new
+   local program at onboard time — unlike federal/provincial, which predated the toolkit and needed a
+   retroactive deep-dive sweep. Marginal value of re-deep-diving the 49 local rows is low.
+
+So the local conviction pass re-weights the 4 skills:
+- **`layer1-census` per region (PRIMARY)** — the real local risk is **breadth**: is a region missing a whole
+  local program a caseworker there would expect (e.g. a benefit Toronto has that Peel's row set lacks)?
+  Triangulate each region against its own municipal service directory / 211 / accessibility pages.
+- **`layer1-refresh` (PRIMARY)** — local data **rots fastest** (annual municipal budgets move rates; URLs/names
+  change; fee-assistance income cutoffs update). This is where the [[layer-one-freshness-commitment]] quarterly
+  cadence earns its keep.
+- **`layer1-program-deepdive` (SELECTIVE)** — reserve for the **few** local programs with genuine operational
+  depth (a region's special-needs housing allocation, a complex rec-funding scheme, a municipal benefit with
+  real eligibility/payee rules). Do **not** run a full 12-dimension deep-dive on all ~49 rows.
+- Watch the **cross-tier interaction surface** that only appears locally (e.g. ADP-100%-on-ODSP routing to a
+  local vendor; a rec subsidy that auto-qualifies on ODSP) — many are already modeled as interactions/
+  local_resources; spot-check.
+
+**Recommended sequencing:** after the Phase-3 row-build, run a proportionate local pass = (a) per-region census
+triangulation, (b) a freshness sweep on local rates/URLs, (c) targeted deep-dives on the handful of rich-mechanics
+local programs. This is the local analogue of "world's-best Layer 1" without burning a full deep-dive on every
+municipal fee-waiver.
