@@ -1327,7 +1327,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (95 rows)
+# programs (127 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -4047,12 +4047,993 @@ PROGRAMS
   confidence: high
   notes: Added 2026-06-18 from beta-resource research (notes/beta_resource_research.md s6b). Board-administered, board-owned (contrast ADP = person-owned). No parent application - family raises the need with the school; board documents in IEP + qualified-professional assessment and claims. 2026-27 figures verified vs edu-sea-directives-_2026-27 (no deductible; the $800 in Appendix 2 is a stale template artifact). Routing: for a personal mobility device use ADP first (75%, or 100% on OW/ODSP/ACSD); SEA only for a distinct school-only device ADP will not fund - see int_sea_adp_routing.
 
+--- prog_cpp_childrens_benefit (Canada Pension Plan Children's Benefit (Disabled Contributor's Child))
+  program_id: prog_cpp_childrens_benefit
+  name: Canada Pension Plan Children's Benefit (Disabled Contributor's Child)
+  short_name: CPP Children's Benefit
+  plain_language_summary: If you receive CPP Disability, your dependent child can also get a monthly payment — for kids under 18, or 18–25 in full-time school. It's a flat monthly amount paid on top of your own CPP-D. Many families with a CPP-D parent don't realize it exists and miss it.
+  jurisdiction: federal
+  administering_body: Service Canada (ESDC)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 25
+  gateway_program_id: prog_cpp_d
+  is_gateway: false
+  is_means_tested: false
+  diagnosis_gate_notes: Not gated on the child's health — eligibility flows from a parent receiving CPP Disability. Child must be under 18, OR 18–25 in full-time attendance at a recognized school/university. Natural/adopted/in-care child. Max two children's benefits per child.
+  typical_annual_value_low: 3600
+  typical_annual_value_high: 3600
+  typical_annual_value_notes: Flat-rate monthly, indexed annually (full rate under-18 & 18–25 full-time; half for 18–25 part-time). CONFIRM the current monthly rate from the CPP payment-amounts table (~$300/mo range).
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  legislation_reference: Canada Pension Plan (R.S.C. 1985, c. C-8)
+  overview_url: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-children.html
+  eligibility_url: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-children.html
+  apply_url: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-children.html
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: DRAFT — confirm the current flat rate via Chrome-MCP (canada.ca). Apply WITH the parent's CPP-D application (don't wait for approval); students 18–25 use ISP1402 + proof of enrolment. Paid to the disabled contributor if child <18 & living with them; directly to the child if 18–25. Stops the month after 18 (if not in school) / 25 / death.
+  appeal_window: CPP reconsideration → Social Security Tribunal (same route as CPP-D).
+  retroactive_window: Up to 12 months back-pay (11 months + the month of application).
+
+--- prog_rmes (Refundable Medical Expense Supplement)
+  program_id: prog_rmes
+  name: Refundable Medical Expense Supplement
+  short_name: RMES
+  plain_language_summary: A refundable tax credit that tops up the medical-expense deduction for lower-income working people with disability/medical costs — refundable means you get cash even if you owe no tax. Claimed on your return on top of the medical expenses or disability supports you already deduct.
+  jurisdiction: federal
+  administering_body: Canada Revenue Agency
+  program_type: tax_credit
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  diagnosis_gate_notes: Not diagnosis-gated; built on having claimed the disability-supports deduction (line 21500) OR medical expenses (line 33200). 18+, Canadian resident all year, with working income above the threshold.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 1500
+  typical_annual_value_notes: Max ~$1,500 (2025) = lesser of $1,500 and 25% of eligible expenses, reduced by 5% of family net income over the threshold; phases out near AFNI ~$63,374; needs working income ≥ ~$4,390. CONFIRM 2025/26 figures.
+  application_lifecycle: annual
+  legislation_reference: Income Tax Act s.122.51
+  overview_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45200-refundable-medical-expense-supplement.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45200-refundable-medical-expense-supplement.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45200-refundable-medical-expense-supplement.html
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: DRAFT — confirm 2025/26 max + thresholds via Chrome-MCP. Refundable: real cash for low-income disabled workers with no tax owing. Filed on the T1 Federal Worksheet.
+  appeal_window: CRA Notice of Objection (90 days).
+  retroactive_window: Via a T1 adjustment (up to 10 years).
+
+--- prog_mhrtc (Multigenerational Home Renovation Tax Credit)
+  program_id: prog_mhrtc
+  name: Multigenerational Home Renovation Tax Credit
+  short_name: MHRTC
+  plain_language_summary: A refundable credit of up to $7,500 for building a self-contained secondary unit so a DTC-eligible adult (or a senior) can live with family. Claimed on your tax return for the year the renovation is finished. Sits beside HATC and the provincial/municipal home-modification programs.
+  jurisdiction: federal
+  administering_body: Canada Revenue Agency
+  program_type: tax_credit
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 65
+  gateway_program_id: prog_dtc
+  is_gateway: false
+  is_means_tested: false
+  diagnosis_gate_notes: Qualifying individual = 65+ OR 18–64 and DTC-eligible. The claimant is an 'eligible individual' relative who builds the secondary unit; the unit must be for the qualifying individual to live in.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 7500
+  typical_annual_value_notes: 15% × up to $50,000 qualifying expenses = max $7,500 refundable (2023+ tax years). Expenses already claimed under METC or HATC cannot be double-claimed here.
+  application_lifecycle: one_time
+  legislation_reference: Income Tax Act s.122.92
+  overview_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-multigenerational-home-renovation-tax-credit.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-multigenerational-home-renovation-tax-credit.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-multigenerational-home-renovation-tax-credit.html
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: DRAFT — confirm figures via Chrome-MCP. Home-modification-adjacent (DTC home cluster with HATC/HVMP). Filed on the T1 + Schedule 12.
+
+--- prog_home_buyers_amount (Home Buyers' Amount)
+  program_id: prog_home_buyers_amount
+  name: Home Buyers' Amount
+  short_name: Home Buyers' Amount
+  plain_language_summary: A non-refundable tax credit worth up to ~$1,500 on a home purchase. The usual first-time-buyer rule is waived for a person with a disability (DTC-eligible) — or for someone buying a more-accessible home for a DTC-eligible relative who will live in it.
+  jurisdiction: federal
+  administering_body: Canada Revenue Agency
+  program_type: tax_credit
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_dtc
+  is_gateway: false
+  is_means_tested: false
+  diagnosis_gate_notes: First-time-buyer requirement waived where the buyer (or a related occupant) is DTC-eligible and the home is more accessible/suitable; must be a principal residence within 1 year. Links Form T2201.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 1500
+  typical_annual_value_notes: $10,000 amount × 15% = ~$1,500 federal (2025). Splittable among eligible co-purchasers.
+  application_lifecycle: one_time
+  legislation_reference: Income Tax Act s.118.05
+  overview_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: DRAFT — confirm 2025/26 figure via Chrome-MCP. DTC-cluster companion (parallels HATC/MHRTC). Filed on the T1 return.
+
+--- prog_excise_gas_refund (Federal Excise Gasoline Tax Refund Program)
+  program_id: prog_excise_gas_refund
+  name: Federal Excise Gasoline Tax Refund Program
+  short_name: Excise Gas Refund
+  plain_language_summary: A small refund of part of the federal excise tax on gasoline for a person with a permanent mobility impairment who can't safely use public transit. Niche and modest, but disability-specific — claimed with Form XE8.
+  jurisdiction: federal
+  administering_body: Canada Revenue Agency
+  program_type: tax_credit
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Permanent mobility impairment such that the person cannot safely use public transit (certified). Disability-specific.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 0
+  typical_annual_value_notes: Small per-litre refund (rate on Form XE8); value is modest. Thin-where-real.
+  application_lifecycle: periodic
+  legislation_reference: Excise Tax Act
+  overview_url: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/xe8.html
+  eligibility_url: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/xe8.html
+  apply_url: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/xe8.html
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: DRAFT — confirm per-litre rate via Chrome-MCP. Front-and-centre on the federal disability hub despite small $. Apply via Form XE8.
+
+--- prog_special_diet_allowance (Special Diet Allowance)
+  program_id: prog_special_diet_allowance
+  name: Special Diet Allowance
+  short_name: Special Diet Allowance (SDA)
+  plain_language_summary: If the person you care for is already on ODSP or Ontario Works and has a medical condition that means extra food costs, this adds money to their monthly cheque — up to $250 a month for each person in the household who qualifies. It isn't automatic: an approved health professional has to confirm the condition on a one-page form. You ask your ODSP/OW caseworker to add it.
+  jurisdiction: provincial_on
+  administering_body: MCCSS (ODSP) / municipal OW delivery agents
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Gated by a medical condition on the Special Diets Schedule (e.g. diabetes, hypertension, dialysis, celiac, malabsorption/wasting), confirmed by an approved health professional (MD/NP/RD/midwife). Products covered by ODB can't also be claimed. Add-on for people already on ODSP/OW.
+  typical_annual_value_low: 300
+  typical_annual_value_high: 3000
+  typical_annual_value_notes: Up to $250/mo per benefit-unit member; per-condition $ is fixed by the Special Diets Schedule (low double-digits common; multiple conditions/members stack toward $250). Range illustrative, not a published figure.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  legislation_reference: Ontario Disability Support Program Act, 1997 (O.Reg 222/98 ss.25,30(1)4,33); Ontario Works Act, 1997
+  overview_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  amount_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  eligibility_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  apply_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Add-on ON TOP of ODSP or OW (OW directive 6.6, same $250/mo cap + Form 3111E). Per-condition values come from the regulated Special Diets Schedule. Paid by adding to the monthly basic-needs/shelter (or board-and-lodging) amount; cannot duplicate ODB-covered items. Apply via Form 3111E/3112F.
+  action_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  retroactive_window: Paid from the first day of the month the completed application is received (no earlier retroactivity).
+  alt_action_urls: https://www.ontario.ca/document/ontario-works-policy-directives/66-special-diet-allowance
+  funding_period_rules: Authorized for a fixed term (commonly 6 or 12 months) per the professional's confirmation; review begins 90 days before the review date.
+  program_mechanics: The recipient/caregiver asks the ODSP (or OW) caseworker to add SDA; an approved health professional (physician, NP, Registered Dietitian, midwife) completes Form 3111E confirming a Special Diets Schedule condition; the caseworker adds the allowance to the monthly payment from the 1st of the month the form is received. Recertify on the term set by the professional.
+
+--- prog_mandatory_special_necessities (Mandatory Special Necessities)
+  program_id: prog_mandatory_special_necessities
+  name: Mandatory Special Necessities
+  short_name: Mandatory Special Necessities (MSN)
+  plain_language_summary: For someone already on ODSP or Ontario Works, this mandatory benefit covers four kinds of ongoing medical costs: travel to recurring treatment (when it reaches $15+ a month), diabetic supplies, surgical and dressing supplies, and incontinence supplies. Because it's mandatory, the office must pay it once an approved health professional confirms the need.
+  jurisdiction: provincial_on
+  administering_body: MCCSS (ODSP) / municipal OW delivery agents
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No fixed diagnosis list. Covers, when verified by an approved health professional: (1) medical transport to recurring treatment ≥$15/mo; (2) diabetic supplies; (3) surgical/dressing supplies; (4) incontinence supplies. Cost must not be reimbursable from any other source.
+  typical_annual_value_low: 180
+  typical_annual_value_high: 5000
+  typical_annual_value_notes: Highly variable; per-category $ maximums are NOT published (directive = 'most economical cost'). Transport $15/mo floor; out-of-town meals $5/$8/$15, accommodation ~$180–290/night by region. Range illustrative.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Ontario Disability Support Program Act, 1997 s.21(2)3 (O.Reg 222/98 s.44(1)1.iii); Ontario Works Act, 1997
+  overview_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/912-mandatory-special
+  amount_url: https://www.ontario.ca/document/odsp-schedule-benefits-mandatory-special-necessities
+  eligibility_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/912-mandatory-special
+  apply_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/912-mandatory-special
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Add-on ON TOP of ODSP/OW. Live ODSP directive is 9.12 (the '6.2' index 404s). Per-category maximums not published as fixed figures. Apply via Form ON00646E/F.
+  action_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/912-mandatory-special
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  retroactive_window: Set by directive on an item/claim basis (e.g. mileage logged in a month); not a fixed standing window.
+  alt_action_urls: https://www.ontario.ca/document/odsp-schedule-benefits-mandatory-special-necessities
+  program_mechanics: An approved health professional verifies the need on Form ON00646E; the caseworker authorizes payment by 'pay direct' (supplier invoices ODSP) or by adding the amount to the monthly payment. Transport claimed monthly once it reaches ≥$15. Re-verified per directive as need continues.
+
+--- prog_infant_hearing (Infant Hearing Program)
+  program_id: prog_infant_hearing
+  name: Infant Hearing Program
+  short_name: IHP
+  plain_language_summary: A free Ontario program that screens every newborn's hearing and, if needed, provides full audiology assessments and language-development support as your child grows. There's no cost and you don't need a doctor's referral — your local lead agency walks you through each step.
+  jurisdiction: provincial_on
+  administering_body: MCCSS
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|sensory
+  diagnosis_gate_notes: Universal newborn hearing screening (no gate). Audiology assessment, monitoring, and language-development services follow for infants who do not pass screening, are at risk, or are identified with permanent hearing loss. No diagnosis required to enter screening.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 0
+  typical_annual_value_notes: Free service, no published $ value. Delivered at no cost through regional lead agencies.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Child, Youth and Family Services Act, 2017
+  overview_url: https://www.ontario.ca/page/infant-hearing-program
+  eligibility_url: https://www.ontario.ca/page/infant-hearing-program
+  apply_url: https://www.ontario.ca/page/infant-hearing-program
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Pathway: universal newborn screening → audiology assessment if Refer/at-risk → monitoring + language-development services. Delivered by ~13 regional lead agencies (already local_resources). Self-referral; no doctor referral; no fee.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: N/A — direct service.
+  program_mechanics: Newborn screening is automatic in hospital/community birth settings; for assessment/services families self-refer to the regional lead agency. No referral from a doctor required; no fee.
+
+--- prog_blind_low_vision_ei (Blind-Low Vision Early Intervention Program)
+  program_id: prog_blind_low_vision_ei
+  name: Blind-Low Vision Early Intervention Program
+  short_name: BLV
+  plain_language_summary: Free early-intervention support for children who are blind or have low vision, from birth until they start school. Trained vision consultants work with you at home on movement, daily skills, and making the most of your child's usable vision, while social workers help your family. You don't need a doctor's referral.
+  jurisdiction: provincial_on
+  administering_body: MCCSS
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|sensory
+  diagnosis_gate_notes: For children diagnosed with blindness or low vision (a vision diagnosis is the gate; first eye exam recommended ~6 months). No doctor's referral required to register.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 0
+  typical_annual_value_notes: Free service, no published $ value. Publicly funded; no cost to families.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Child, Youth and Family Services Act, 2017
+  overview_url: https://www.ontario.ca/page/blind-low-vision-early-intervention-program
+  eligibility_url: https://www.ontario.ca/page/blind-low-vision-early-intervention-program
+  apply_url: https://www.ontario.ca/page/blind-low-vision-early-intervention-program
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Streams: family support (social workers), in-home intervention (vision consultants), and consultation. Delivered by ~12 regional program locations (already local_resources). Self-referral; no doctor referral; no fee.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: N/A — direct service.
+  program_mechanics: Families contact a regional program location directly to register. No doctor's referral, no fee.
+
+--- prog_preschool_speech_language (Preschool Speech and Language Program)
+  program_id: prog_preschool_speech_language
+  name: Preschool Speech and Language Program
+  short_name: PSL
+  plain_language_summary: Free speech and language support for children from birth until they start school. If you have any concerns about how your child is talking or understanding language, you can register directly — no doctor's referral needed. It offers parent workshops, small-group sessions, home programs, and direct therapy.
+  jurisdiction: provincial_on
+  administering_body: MCCSS
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required. Concern-based entry — register if you have concerns about your child's speech or language development. No doctor's referral required.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 0
+  typical_annual_value_notes: Free service, no published $ value. No fees referenced.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Child, Youth and Family Services Act, 2017
+  overview_url: https://www.ontario.ca/page/preschool-speech-and-language-program
+  eligibility_url: https://www.ontario.ca/page/preschool-speech-and-language-program
+  apply_url: https://www.ontario.ca/page/preschool-speech-and-language-program
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Services: parent workshops, small-group sessions, consultation, home program, and direct therapy. Delivered by ~27 regional program locations (already local_resources). Self-referral; no doctor referral; no fee.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: N/A — direct service.
+  program_mechanics: Families contact a local program location directly. No doctor's referral, no fee.
+
+--- prog_icdp (Infant and Child Development Program)
+  program_id: prog_icdp
+  name: Infant and Child Development Program
+  short_name: ICDP
+  plain_language_summary: A free early-development program for children from birth to school entry who have, or are at risk of, a developmental delay. It's mostly home-based — a consultant works with you and your child inside your everyday routines to build skills. You don't need a medical diagnosis or a doctor's referral.
+  jurisdiction: provincial_on
+  administering_body: MCCSS
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Serves children with a developmental disability and/or at risk of developmental delay. NO diagnosis gate — a medical diagnosis is not required and no doctor's referral is needed. Concern/functional-needs entry.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 0
+  typical_annual_value_notes: Free service, no published $ value.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Child, Youth and Family Services Act, 2017
+  overview_url: https://www.ontario.ca/page/infant-child-development-program
+  eligibility_url: https://www.ontario.ca/page/infant-child-development-program
+  apply_url: https://www.ontario.ca/page/infant-child-development-program
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Primarily home-based early intervention. Find a program via the Ontario Association for Infant and Child Development (OAICD) directory or a SmartStart Hub. Referrals by parents, physicians, or agencies. Canonical URL has no 'and' (the 'infant-and-child' slug 404s).
+  appeal_window: N/A
+  retroactive_window: N/A
+  alt_action_urls: https://www.oaicd.ca/
+  funding_period_rules: N/A — direct service.
+  program_mechanics: Self-referral (parents, physicians, or community agencies may refer). Contact a local ICDP program or SmartStart Hub. No diagnosis, no doctor's referral, no fee.
+
+--- prog_independent_facilitation (Independent Facilitation)
+  program_id: prog_independent_facilitation
+  name: Independent Facilitation
+  short_name: IndFac
+  plain_language_summary: Independent facilitation is a person-directed planning service for adults with a developmental disability — a facilitator helps you and your family imagine possibilities and plan the everyday life you want. It isn't government-delivered; facilitators are independent, and you can use part of your Passport funding (the guidelines set aside up to about $2,500 for person-directed planning) to pay for it.
+  jurisdiction: provincial_on
+  administering_body: Independent practitioners; directory via the Ontario Independent Facilitation Network (OIFN); funded through Passport (MCCSS) when Passport-funded
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 65
+  gateway_program_id: prog_passport_full
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: No gate to engage a facilitator privately. To pay via Passport: must meet Passport eligibility (developmental disability determined by a psychologist + DSO confirmation).
+  typical_annual_value_low: 0
+  typical_annual_value_high: 2500
+  typical_annual_value_notes: No fixed value — facilitator rates vary and may be self-paid. When paid from Passport, the guidelines allocate up to ~$2,500 toward person-directed planning (CONFIRM cap in the live Passport guidelines).
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://oifn.ca/
+  amount_url: https://www.ontario.ca/page/passport-program-guidelines
+  eligibility_url: https://oifn.ca/
+  apply_url: https://oifn.ca/
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: Ongoing relationship-based person-directed planning; OIFN maintains the facilitator directory. Pay self or from Passport's person-directed-planning category. Person-directed planning may also be bought from developmental-services agencies.
+  alt_action_urls: https://www.ontario.ca/page/passport-program-guidelines
+  funding_period_rules: When Passport-funded, governed by the Passport fiscal-year allocation and eligible-expense rules (person-directed-planning category).
+  program_mechanics: Self-directed engagement of an independent facilitator (via the OIFN directory or word of mouth); payment self-pay OR billed against the person's Passport allocation under the person-directed-planning category.
+
+--- prog_special_needs_resourcing (Special Needs Resourcing (Child Care Inclusion Support))
+  program_id: prog_special_needs_resourcing
+  name: Special Needs Resourcing (Child Care Inclusion Support)
+  short_name: SNR
+  plain_language_summary: If your child needs extra support to take part in licensed child care, Special Needs Resourcing pays for a resource consultant or inclusion facilitator to work with your child care program — building a plan, coaching staff, and sometimes adding equipment or extra staffing — so your child can be included. It's free, you don't need a diagnosis, and your child care program makes the referral.
+  jurisdiction: provincial_on
+  administering_body: Ministry of Education (CWELCC); administered by each CMSM/DSSAB
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required. Functional gate — a child enrolled in (or about to start) licensed child care who needs extra support to participate. Agencies serve children identified as needing extra support, not only those with a formal diagnosis.
+  typical_annual_value_notes: No cash to families — a free in-kind service (resource consultation, staff coaching, inclusion planning, sometimes enhanced staffing/equipment). Funding per child/site is a CMSM allocation from the CWELCC envelope; no per-family figure published.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Child Care and Early Years Act, 2014
+  overview_url: https://www.ontario.ca/page/child-care-and-early-years
+  eligibility_url: https://www.ontario.ca/page/child-care-and-early-years
+  apply_url: https://www.ontario.ca/page/child-care-and-early-years
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: ONE province-wide program (MoE/CWELCC-funded, CMSM-administered), delivered under local brands: Hamilton=Community Living Hamilton; Toronto='Every Child Belongs'; Peel='PIRS' (ErinoakKids+BCCL+CLM); Halton=Children's Developmental Services+ErinoakKids; York='Inclusion Support Services' delivered DIRECTLY by York Region C&HS (in-house; York cap birth–13). Access is via the licensed child-care program's referral, not a family application.
+  appeal_window: N/A — resource-consultation service, not a benefit decision.
+  retroactive_window: N/A
+  funding_period_rules: Funded from the CMSM's annual CWELCC/child-care allocation; no per-family funding period — continues while the child is enrolled and needs support.
+  program_mechanics: Family enrols child in licensed child care → the program (or family) flags a support need → the program refers to the area's SNR/inclusion agency → a Resource Consultant develops an inclusion plan, coaches educators, and may arrange enhanced staffing/equipment funded by the CMSM. Free to family and program; covers licensed centre-based and home child care.
+
+--- prog_child_care_fee_subsidy (Ontario Child Care Fee Subsidy)
+  program_id: prog_child_care_fee_subsidy
+  name: Ontario Child Care Fee Subsidy
+  short_name: Fee Subsidy
+  plain_language_summary: This helps cover the cost of licensed child care based on your family's income — for many lower-income families it brings the fee to zero. Normally you must be working or in school to qualify, but there's an important door for families like yours: if your child (or a parent) has an 'extra support need,' that requirement is waived, and your child can stay eligible up to age 18 instead of 13.
+  jurisdiction: provincial_on
+  administering_body: Ministry of Education; administered by each CMSM/DSSAB
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Income-tested; disability not required for the base subsidy. The disability hook = the 'extra-support-needs' door: an extra support need of the CHILD or a PARENT is a qualifying activity that WAIVES the work/school requirement AND extends the age cap from <13 to <18. No formal diagnosis mandated (CMSM assesses the need).
+  typical_annual_value_notes: Value = the licensed fee minus the family contribution (provincial formula: $0 if adjusted family net income <$20k; 10% of income $20–40k; +20% above $40k). Actual value depends on the fee and income.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  legislation_reference: Child Care and Early Years Act, 2014
+  overview_url: https://www.ontario.ca/page/child-care-subsidies
+  amount_url: https://www.ontario.ca/page/child-care-subsidies
+  eligibility_url: https://www.ontario.ca/page/child-care-subsidies
+  apply_url: https://www.ontario.ca/page/child-care-subsidies
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: ONE provincial program, CMSM-administered, income-tested. Included because the 'extra support needs' door is a genuine codified disability pathway (waives the work/school test + extends eligibility to 18). Apply through the family's CMSM/DSSAB (per-CMSM intake).
+  appeal_window: Set by each CMSM (local review of a subsidy decision); no single provincial tribunal window.
+  retroactive_window: Generally from the approved start date; CMSM-set.
+  funding_period_rules: Reassessed annually (income re-verified via adjusted family net income); subsidy continues while eligibility and enrolment hold.
+  program_mechanics: Family applies to their CMSM/DSSAB → CMSM verifies income and confirms a qualifying activity (working / in school / OR extra support need of parent or child) → subsidy pays the licensed provider directly, family pays only the calculated contribution. The extra-support-needs door is the disability route in.
+
+--- prog_hamilton_adult_dental_clinic (Hamilton Public Health Adult Dental Clinic)
+  program_id: prog_hamilton_adult_dental_clinic
+  name: Hamilton Public Health Adult Dental Clinic
+  short_name: Hamilton Adult Dental Clinic
+  plain_language_summary: If the person you care for is a Hamilton adult under 65 with a low income and no dental insurance, Hamilton Public Health runs free dental clinics — exams, x-rays, cleanings, fillings, and extractions, at no cost. You fill out one application form, and the clinic calls to book once you're approved.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Public Health Services (Dental Health)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability diagnosis required. Income-based with a disability hook: people with disabilities are disproportionately uninsured/low-income, and dental coverage is limited for ODSP recipients. Open to any low-income, uninsured Hamilton adult under 65.
+  typical_annual_value_notes: Service is free (no fee); dollar value depends on treatment and is not published per person. Exams, x-rays, cleanings, fillings, extractions.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  eligibility_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  apply_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: City page is a JS-shell; corroborated via redbook.hpl.ca/node/33961 + hnhbhealthline. Apply via the Public Health Dental Clinic application form; clinic calls to book. Phone 905-546-2424 ext.3789; dentalclinic@hamilton.ca. 3 clinics (Downtown / Mountain / East End). Under-65 boundary is the split vs the 65+ OSDCP.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Appointment-based clinical service; capacity-limited.
+  program_mechanics: Submit application → Public Health reviews income/insurance → clinic phones approved applicants to book → treatment at no cost.
+
+--- prog_hamilton_housing_emergency_fund (Hamilton Housing Emergency Fund)
+  program_id: prog_hamilton_housing_emergency_fund
+  name: Hamilton Housing Emergency Fund
+  short_name: Hamilton HEF
+  plain_language_summary: If you're at risk of losing housing in Hamilton — behind on rent, facing a utility cutoff, or needing last month's rent to move somewhere affordable — the Housing Emergency Fund can help with a one-time payment. It's open to people on ODSP or Ontario Works and other low-income households, as long as housing costs aren't more than 95% of your income.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Social Services (intake via Hamilton Housing Help Centre)
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required. ODSP recipients are an explicitly named eligible stream and a primary user group; also open to OW recipients and low-income non-recipients.
+  typical_annual_value_notes: Maximum is set by household size over a rolling 24-month period (table on the application sheet — not a stable public figure). Covers last month's rent (ODSP/OW), rent arrears, and utility arrears.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: City page is a JS-shell; corroborated via redbook.hpl.ca/node/26161 + 211 Ontario. Eligibility: accommodation costs ≤95% of household income. Intake: low-income & ODSP → Hamilton Housing Help Centre (119 Main St E, 905-526-8100); OW → OW office; Indigenous applicants → Hamilton Regional Indian Centre. hef@hamilton.ca. ODSP/OW stub ≤30 days required; approved payment ~15 business days.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Budget-limited; per-household cap by size within a rolling 24-month period. One-time per qualifying crisis.
+  program_mechanics: Submit application + ODSP/OW stub (≤30 days) at the correct intake point → eligibility review (95% income test, residency, crisis) → if approved, payment to landlord/utility within ~15 business days.
+
+--- prog_toronto_hardship_fund (Toronto Hardship Fund)
+  program_id: prog_toronto_hardship_fund
+  name: Toronto Hardship Fund
+  short_name: Toronto Hardship Fund
+  plain_language_summary: The Hardship Fund helps low-income Toronto residents who are NOT on Ontario Works or ODSP pay for health-related essentials they can't otherwise afford — eyeglasses, emergency dental, prescription medication, and medical items such as walkers, hearing aids, or a hospital bed. Immigration status doesn't matter. You call to start an application.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: single_tier
+  administering_body: City of Toronto — Toronto Employment & Social Services (TESS)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required; strong disability hook (covers mobility aids, hearing aids, hospital beds and other devices). Explicitly for those NOT receiving OW/ODSP/Emergency Assistance, regardless of immigration status.
+  typical_annual_value_notes: Discretionary, item-based; per-item and annual maximums not published. Covers eyeglasses, emergency dental, medication, and medical items (walkers, hearing aids, hospital beds).
+  application_lifecycle: one_time
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/hardship-fund/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/hardship-fund/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/hardship-fund/
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: Apply by calling 416-338-8888 (TESS). For people NOT receiving OW/ODSP/EA (those on assistance request special health items through their caseworker). Any immigration status accepted.
+  appeal_window: N/A (discretionary).
+  retroactive_window: N/A (typically prospective approval before purchase).
+  funding_period_rules: Discretionary, budget-limited; help is per-approved-item.
+  program_mechanics: Call 416-338-8888 → eligibility/needs screen (income, not-on-assistance, item) → approval for the specific health item → fund pays the vendor or reimburses on approval.
+
+--- prog_toronto_tess_medical_items (Toronto Medical Items, Devices and Supplies (TESS))
+  program_id: prog_toronto_tess_medical_items
+  name: Toronto Medical Items, Devices and Supplies (TESS)
+  short_name: Toronto TESS Medical Devices
+  plain_language_summary: Through Toronto Employment & Social Services, this covers the cost of medical equipment and supplies — mobility aids, hearing devices, prosthetics, respiratory and incontinence supplies, hospital beds, and communication aids. It works for people on Ontario Works or ODSP and some low-income residents not on assistance. Importantly, when ADP covers most of a device, TESS can pick up the 25% co-pay.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: single_tier
+  administering_body: City of Toronto — Toronto Employment & Social Services (TESS)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Functional/medical need drives eligibility for the specific device (mobility, hearing, respiratory, communication, continence). Items must be medically required. Excludes people residing in institutions (LTC homes, jails, group homes).
+  typical_annual_value_notes: Item-based; value tracks the device and the ADP cost-share (ADP ~75%, TESS can cover the ~25% co-pay for eligible clients). No flat annual $ published.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/health-support/medical-supplies-and-devices/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/health-support/medical-supplies-and-devices/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/health-support/medical-supplies-and-devices/
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: Pairs with ADP — local mechanism that covers the ADP 25% client co-pay. Apply via TESS 416-338-8888; OW/ODSP clients route through caseworker. Covers mobility/hearing/communication aids, prosthetics, respiratory, incontinence/ostomy, hospital beds, diabetic supplies, orthotics, eyeglasses. Institutional residents excluded.
+  appeal_window: N/A (discretionary; OW/ODSP-linked decisions may follow the social-assistance review path).
+  retroactive_window: N/A (approval typically before purchase).
+  funding_period_rules: Per-item discretionary; consumable supplies can be ongoing.
+  program_mechanics: Identify the medically needed item → if ADP-eligible, apply to ADP (~75%) and request TESS for the ~25% co-pay; if non-ADP, TESS assesses directly → approval → vendor paid / item provided.
+
+--- prog_toronto_rent_bank (Toronto Rent Bank)
+  program_id: prog_toronto_rent_bank
+  name: Toronto Rent Bank
+  short_name: Toronto Rent Bank
+  plain_language_summary: If a Toronto renter has fallen behind on rent or needs help with a deposit — and is NOT on Ontario Works or ODSP — the Toronto Rent Bank offers a grant (not a loan you repay) of up to $5,000 toward arrears, plus help with rental deposits. People on OW/ODSP go through the Housing Stabilization Fund instead.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: single_tier
+  administering_body: City of Toronto (funded); delivered by Neighbourhood Information Post (NIP)
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required. Disability relevance via routing complementarity — it is the eviction-prevention door for low-income renters NOT on OW/ODSP, covering disabled tenants who don't qualify for the social-assistance-linked HSF.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 5000
+  typical_annual_value_notes: Arrears grant up to $5,000; rental-deposit help varies by unit size (roughly $2,000–$3,500 — re-verify). Grants, not repayable loans.
+  application_lifecycle: one_time
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/financial-support-for-renters/toronto-rent-bank/
+  eligibility_url: https://applicant.torontorentbank.ca/eligibility-criteria
+  apply_url: https://applicant.torontorentbank.ca/
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Eligibility: NOT on OW/ODSP; rent ≤85% of household income; income within published limits (~$46,500–$91,366 by family size — re-verify); assets < ~$10–15k. Apply online or via Local Access Centres; NIP 647-727-8988. Processing min 5 business days. ROUTING FORK: OW/ODSP → Housing Stabilization Fund instead.
+  action_url: https://applicant.torontorentbank.ca/
+  appeal_window: N/A (discretionary).
+  retroactive_window: N/A (covers existing arrears by definition).
+  funding_period_rules: Budget-limited city-funded grant delivered by NIP; one-time grant per qualifying crisis.
+  program_mechanics: Apply online/Local Access Centre with proof of income + arrears (landlord ledger / eviction notice / LTB docs) or deposit docs → NIP eligibility review (85% rent test, income/asset limits, not-on-assistance) → grant paid to landlord.
+
+--- prog_peel_housing_stability (Peel Housing Stability)
+  program_id: prog_peel_housing_stability
+  name: Peel Housing Stability
+  short_name: Peel Housing Stability
+  plain_language_summary: If you're falling behind on rent or utility bills and at risk of losing your housing in Peel, the Region may step in with one-time financial help to clear arrears. It's not automatic — they look at your need and your documents — but it's a real lifeline in a crisis. Housing Support Workers can also help with a longer-term plan.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Housing Services
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  diagnosis_gate_notes: No disability requirement. Income-/need-based emergency housing help; disability-relevant as caregivers in housing crisis commonly route here (ODSP recipients eligible).
+  typical_annual_value_notes: No dollar amounts published. One-time and need-determined: not guaranteed — eligibility is based on need.
+  application_lifecycle: one_time
+  overview_url: https://peelregion.ca/housing-social-support/financial-social-support/keep-housing-avoid-eviction
+  eligibility_url: https://peelregion.ca/housing-social-support/financial-social-support/keep-housing-avoid-eviction
+  apply_url: https://peelregion.ca/housing-social-support/help-housing
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: peelregion.ca 301-redirects https→http. One-time help for rent + utility arrears across all three Peel municipalities. Pairs with non-financial Housing Support Worker case planning.
+  appeal_window: N/A (discretionary).
+  retroactive_window: N/A (pays existing arrears by nature).
+  funding_period_rules: One-time emergency assistance; not a recurring benefit; subject to funding availability.
+
+--- prog_peel_renovates (Peel Renovates — Homeowner Renovation Assistance)
+  program_id: prog_peel_renovates
+  name: Peel Renovates — Homeowner Renovation Assistance
+  short_name: Peel Renovates
+  plain_language_summary: If you own and live in a lower-income home in Peel that needs major repairs or accessibility work — like a ramp, grab bars, or a safer bathroom — Peel Renovates may help cover the cost so you can stay safely in your home. Confirm current details by phone, as the Region's web page for this program is currently offline.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Housing Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: No diagnosis gate; income-based. Accessibility renovations (one of several eligible categories) make it directly disability-relevant for caregivers adapting a home.
+  typical_annual_value_notes: Reported max ~$15,000 per household (one-time) per aggregators; NOT confirmable on a live Region source (program page 404s). Forgivable-loan structure unconfirmed — left blank rather than fabricated.
+  application_lifecycle: one_time
+  contact_url: https://peelregion.ca/housing-social-support
+  last_verified_date: 2026-06-23
+  confidence: low
+  notes: DATA GAP — live Region paths (peelregion.ca/housing/peelrenovates/, /peelrenovates) 404; site search returns 'Page or file not found'. $15K/$60K/home-value figures are aggregator-sourced and may be stale; DO NOT serve as verified. Phone-verify 905-793-9200 before ship; layer1-refresh trigger.
+  retroactive_window: Pre-approval required (reported, unverified).
+  funding_period_rules: First-come, first-served; allocation-limited (Ontario Renovates/IAH cycle). One-time per household (reported, unverified).
+  program_mechanics: Income-tested home-repair assistance incl. accessibility renovations; pre-approval + inspection workflow typical of Ontario Renovates delivery. Forgivable-loan mechanics common to this program family but NOT confirmed for the live Peel version.
+
+--- prog_peel_property_tax_rebate_pwd (Peel Property Tax Rebate for Persons with Disabilities)
+  program_id: prog_peel_property_tax_rebate_pwd
+  name: Peel Property Tax Rebate for Persons with Disabilities
+  short_name: Peel Property Tax Rebate
+  plain_language_summary: If you own your home in Peel and receive ODSP, you can apply each year for a rebate on your property taxes. The amount is set by Council annually, and you reapply every year before December 31. It's a small but real way to lower the cost of staying in your own home.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel (administered via the three lower-tier tax departments)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Disability gate satisfied via ODSP receipt (receiving income support as a person with a disability under ODSP). No separate diagnosis required. Under-65 path only; the seniors/GIS branch is out of V1 scope.
+  typical_annual_value_notes: The amount is set by Council each year (no fixed published figure). Applies against the municipal + Regional + selected school-board portions for the current tax year.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
+  eligibility_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
+  apply_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: ODSP-recipient (under-65) path verified. Must have owned the home as primary residence ≥1 year. Administered via Brampton 905-874-2200 / Mississauga 905-615-4311 / Caledon 905-584-2272. peelregion.ca serves over http.
+  appeal_window: N/A (resubmit to the municipal tax dept).
+  retroactive_window: Current tax year only — apply before Dec 31; no retroactive multi-year rebate.
+  funding_period_rules: Annual; amount Council-set each year; one application per tax year, deadline Dec 31.
+  program_mechanics: Eligibility = ODSP receipt + ≥1 yr home ownership/primary residence. Rebate credited to the tax account across municipal/Regional/school-board portions.
+
+--- prog_peel_disability_additional_benefits (Peel Disability Additional Benefits)
+  program_id: prog_peel_disability_additional_benefits
+  name: Peel Disability Additional Benefits
+  short_name: Peel Disability Additional Benefits
+  plain_language_summary: If you're on ODSP and living in Peel, the Region can help pay for disability-related items that ODSP itself won't fully cover — grab bars, a tub seat, bed rails, hearing aids, a patient lift, or a protective helmet. It's last-resort help, so you apply after other sources (like ADP, March of Dimes, VON or CNIB) are exhausted.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — ODSP Discretionary Benefits
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: Gate is ODSP receipt (Peel residents currently on ODSP), not a specific diagnosis. Covered items skew physical/mobility (grab bars, lifts, commodes) but eligibility is via ODSP status.
+  typical_annual_value_notes: No dollar limits disclosed. Discretionary, last-resort: considered only after other sources (ADP, March of Dimes, VON, CNIB) are exhausted.
+  application_lifecycle: one_time
+  overview_url: https://peelregion.ca/services/disability-additional-benefits
+  eligibility_url: https://peelregion.ca/services/disability-additional-benefits
+  apply_url: https://peelregion.ca/services/disability-additional-benefits
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Verified covered items: medical equipment, dental, grab bars, tub seats, commodes, transfer bench, handheld shower, bed rails, hearing aids, patient lifts/slings, protective helmets. Contacts: Brampton/Mississauga 905-793-9200; Caledon 1-800-327-5379; zzg-odspdiscretionary@peelregion.ca. Routes to ADP/March of Dimes/VON/CNIB first.
+  appeal_window: N/A (discretionary; internal review via caseworker).
+  retroactive_window: Pre-approval expected; last-resort after other coverage exhausted.
+  funding_period_rules: Per-request, discretionary, as-needed; no fixed annual cap published.
+  program_mechanics: Last-resort discretionary top-up for ODSP recipients. Requires exhausting ADP/March of Dimes/VON/CNIB first. OT/MD documentation drives approval.
+
+--- prog_caledon_support_inclusion (Caledon Recreation Support & Inclusion Services)
+  program_id: prog_caledon_support_inclusion
+  name: Caledon Recreation Support & Inclusion Services
+  short_name: Caledon Support & Inclusion
+  plain_language_summary: The Town of Caledon makes its recreation programs work for people with disabilities — you can request a trained inclusion staff member for a registered program, bring a personal support worker into drop-ins for free, and use universal change rooms. Caledon doesn't run its own fee subsidy, but staff can point you to partners who do.
+  jurisdiction: local_on
+  serves_municipalities: Caledon
+  administering_tier: city
+  administering_body: Town of Caledon — Recreation (Inclusion Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Open to participants with disabilities or diverse needs; no formal diagnosis gate. Inclusion staff provide reminders/redirection/basic guidance — not medical, therapeutic, or one-to-one behavioural support.
+  typical_annual_value_notes: Direct service, not a cash benefit. PSW/support-worker admission to drop-ins is free; inclusion support staff for registered programs at no extra charge on request (2-week notice).
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.caledon.ca/en/living-here/recreation-programs.aspx
+  eligibility_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Free PSW admission to drop-ins (PSW must be 16+, know the participant); inclusion support staff on request (2-wk notice); universal change rooms. Caledon has NO own fee-subsidy — routes fee assistance to Region of Peel / Brampton Caledon Community Living / Caledon Community Services. 905-584-2272 ext.7327; recreation.inclusion@caledon.ca.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Per-program/per-session; request support ≥2 weeks ahead; subject to staff availability.
+  program_mechanics: Disability recreation inclusion: free PSW drop-in admission + on-request support staff + universal change rooms + adapted/integrated streams. No Town fee subsidy (routes out).
+
+--- prog_halton_lifa (Halton Low-Income Financial Assistance)
+  program_id: prog_halton_lifa
+  name: Halton Low-Income Financial Assistance
+  short_name: Halton LIFA
+  plain_language_summary: If money is tight, Halton Region can help cover the cost of health items and equipment that other programs don't fully pay for — bath aids, a hospital bed, a lift, orthotics, eyeglasses, medication, emergency dental, plus top-ups on ADP items. One important rule: get approval BEFORE you buy anything, because the Region won't reimburse a purchase made before it's approved.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Region of Halton
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No fixed diagnosis gate — income/need-based and varies per benefit. Many health items need documentation from a medical professional/vendor confirming need and cost, so a disability/medical need is functionally required for the disability-relevant items. Emergency dental limited to ages 18–64.
+  typical_annual_value_notes: Verified per-item maxes: bath aids $500, orthotics $350, medication $500, custom footwear $2,000, hospital bed $3,000 (bariatric $3,600), car seat $150, booster $125, crib $250. Eyeglasses/lifts/ADP top-ups covered (amount unpublished).
+  application_lifecycle: one_time
+  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  eligibility_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  apply_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Halton's discretionary health/disability benefit. One-time, need-based; covers ADP top-ups + items ADP/ODSP don't fully fund. Income thresholds set administratively (unpublished). Apply via Halton 311. PRE-APPROVAL mandatory — no reimbursement for purchases made before approval.
+  appeal_window: N/A
+  retroactive_window: N/A (no reimbursement for pre-approval purchases — strictly prospective).
+  funding_period_rules: Discretionary; subject to Region budget; one-time per need.
+  program_mechanics: Pre-approval gated; payment to vendor or reimbursement after approval. Documentation from a medical professional/vendor confirming need and cost required for many items.
+
+--- prog_halton_housing_stability_fund (Halton Housing Stability Fund)
+  program_id: prog_halton_housing_stability_fund
+  name: Halton Housing Stability Fund
+  short_name: Halton HSF
+  plain_language_summary: If you're behind on rent or a hydro/gas bill, or about to lose your housing, Halton Region can step in with one-time help to keep you housed — rent or utility arrears, last month's rent, moving and storage, or furniture if you're currently without housing, plus case-management support. You apply through Halton 311, and you must already live in Halton.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Region of Halton
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  diagnosis_gate_notes: No disability gate — a general housing-stability benefit for any at-risk Halton household. Disability-relevant by inclusion (caregiving households facing housing instability commonly need it).
+  typical_annual_value_notes: No dollar maximums published; sized to the arrears/cost. Asset test: under $5,000 (single/couple) or under $10,000 (families). In 2024 it supported 2,234 households.
+  application_lifecycle: one_time
+  overview_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-stability-fund
+  eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-stability-fund
+  apply_url: https://one.halton.ca/311/s/hsf-home-page
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: One-time emergency assistance + case management. Covers rent arrears, last month's rent, utility (hydro/gas) arrears, moving/storage, furniture (only if currently unhoused). LEAP-first for utilities; 14-day document-upload deadline. Halton-resident-only.
+  action_url: https://one.halton.ca/311/s/hsf-home-page
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Discretionary; subject to Region budget; one-time per need.
+  program_mechanics: Documentation: proof of address, CRA NOA for all adults, last 3 months banking, proof of status; arrears require landlord/utility notice. 14-day upload deadline; asset caps $5K/$10K.
+
+--- prog_halton_property_tax_increase_deferral_pwd (Halton Property Tax Increase Deferral (Low-Income Persons with Disabilities))
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  name: Halton Property Tax Increase Deferral (Low-Income Persons with Disabilities)
+  short_name: Halton Tax Increase Deferral (PWD)
+  plain_language_summary: If you own and live in your Halton home and you are a low-income person with a disability, the Region lets you defer the annual INCREASE in your property tax, interest-free, so a tax hike doesn't push you out of your home. You qualify via ODSP, CPP-Disability, a private disability insurer, or Disability Tax Credit eligibility, with combined family income of $69,500 or less. Apply through your local town/city Tax office within 45 days of your final tax bill.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Region of Halton (lower-tier municipal Tax offices administer)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: Disability proven by receipt of ODSP / CPP-Disability / private-insurer disability benefits OR eligibility for the Disability Tax Credit (DTC). No specific diagnosis required. PWD stream has no age floor; the parallel senior stream is 65+.
+  typical_annual_value_notes: Value = the deferred year-over-year tax INCREASE, not the whole bill. Interest-free; accumulated deferral cannot exceed 75% of the current value assessment; becomes a lien repayable on sale or loss of principal residence.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  legislation_reference: Halton Region By-law No. 21-26; Municipal Act, 2001 s.319
+  overview_url: https://www.halton.ca/the-region/finance-and-transparency/property-taxes
+  eligibility_url: https://www.halton.ca/the-region/finance-and-transparency/property-taxes
+  apply_url: https://www.halton.ca/Repository/Property-Tax-Increase-Deferral-Program-Application
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Income threshold is $69,500 (combined family income), confirmed in By-law 21-26 + the 2026 form (the earlier $43,200 figure was stale). Apply via the LOCAL municipal Tax office within 45 days of the final tax bill (hard deadline). Distinct from the 65+ Older Adults deferral (same by-law, same threshold).
+  appeal_window: N/A
+  retroactive_window: N/A (apply within 45 days of the final tax bill each year; no retroactive prior years).
+  funding_period_rules: Annual; income threshold ($69,500) reviewed annually in the by-law; re-apply each taxation year.
+  program_mechanics: Documentation: proof of ODSP/CPP-D/private-insurer disability OR DTC eligibility; most recent CRA NOA showing combined income ≤ $69,500; list of Halton properties owned; signed release; co-owner signatures. Deferral becomes a lien (max 75% of CVA), payable on sale or loss of principal-residence status.
+
+--- prog_york_homemakers_services (York Region Homemakers Services)
+  program_id: prog_york_homemakers_services
+  name: York Region Homemakers Services
+  short_name: Homemakers Services
+  plain_language_summary: If the person you care for is living with an illness or disability and is having trouble keeping up at home, York Region can send a homemaker to help with light housekeeping, meals, and laundry. It's income-tested, so what you pay depends on the household's finances — for many low-income families it's free or very low cost. There's no age limit.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services (intake via Access York)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility hook is being temporarily or permanently ill or disabled, plus meeting financial need — not tied to a specific diagnosis. Any illness or disability creating the homemaking need qualifies, subject to financial assessment.
+  typical_annual_value_notes: The in-home homemaking service itself, not cash. Cost to the client is set by an income test; no fee schedule or service-hour cap published.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  eligibility_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  apply_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Services = laundry, meals, light housekeeping; criteria = temporarily/permanently ill or disabled AND financial need. No age cap published. Access York 1-877-464-9675 (TTY 711). Income threshold/fee schedule not published.
+  appeal_window: N/A
+  retroactive_window: N/A (service, not reimbursement).
+  funding_period_rules: Ongoing service; reassessed as circumstances change.
+  program_mechanics: In-home homemaker provides light housekeeping, meal prep, and laundry. Intake + financial-need assessment via Access York; client contribution (if any) scaled to income.
+
+--- prog_york_home_repair_program (York Region Home Repair Program)
+  program_id: prog_york_home_repair_program
+  name: York Region Home Repair Program
+  short_name: Home Repair Program
+  plain_language_summary: If you own your home in York Region and need to make it safer or more accessible — grab bars, a ramp, a bathtub-to-shower conversion, a stair lift, or an urgent repair like a failing furnace — this program gives eligible low- and moderate-income homeowners a grant (not a loan you repay) to cover the work. Seniors and people with disabilities are specifically included. Apply before the work is done so the Region can approve the quote.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Housing Services (intake via Access York)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Names people with disabilities (with seniors and low-income homeowners) as an eligible group. Accessibility stream is oriented to physical/mobility needs (ramps, grab bars, stair lifts, bathtub conversion); critical-repair stream is need-based. No published diagnosis list.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 5000
+  typical_annual_value_notes: Council-set grants up to $5,000 for accessibility modifications or critical home repairs. Income and home-value thresholds are indexed annually, so current exact figures are not published on the live landing page.
+  application_lifecycle: one_time
+  overview_url: https://www.york.ca/support/housing/
+  eligibility_url: https://www.york.ca/support/housing/
+  apply_url: https://www.york.ca/support/housing/
+  last_verified_date: 2026-06-23
+  confidence: medium
+  notes: York Region's OWN Home Repair Program, NOT provincial 'Ontario Renovates' (York declined that for homeowners; the $50,000 forgivable loan online is the unrelated housing-PROVIDER stream). GRANTS (not repayable), base $5,000, accessibility mods + critical repairs; home-value cap ~$400k+5% / income ~2×LICO (indexed). Continuous intake; pre-approval before work. Access York 1-877-464-9675. Current indexed figures not published — confirm with Housing Services.
+  action_url: https://www.york.ca/support/housing/
+  appeal_window: N/A
+  retroactive_window: None — pre-approval required; already-completed work is ineligible.
+  funding_period_rules: Continuous budget; applications accepted year-round; pre-approval of quotes mandatory before work starts.
+  program_mechanics: One-time grant. Two streams: accessibility modifications (bathtub conversion, grab bars, ramps, stair lifts) and critical repairs (sump pump, leaking windows, furnaces). Submit application + contractor quotes → Region pre-approves eligible scope → work done → grant pays approved cost.
+
+--- prog_york_property_tax_deferral_pwd (York Region Property Tax Deferral (Low-Income Persons with Disabilities))
+  program_id: prog_york_property_tax_deferral_pwd
+  name: York Region Property Tax Deferral (Low-Income Persons with Disabilities)
+  short_name: York Property Tax Deferral (PWD)
+  plain_language_summary: If you own your home and have a disability and a low income, York Region lets you postpone paying the yearly increases on your property tax bill — interest-free — until the home is sold. You apply through your local city or town tax office and re-apply each year by September 30.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region (lower-tier municipal tax offices administer)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility = a person with a disability eligible to claim the disability amount under the Income Tax Act (DTC-eligible); ODSP payment slip accepted as proof. Not gated to a diagnosis category. Seniors-65+ branch out of V1 scope; PWD stream has no under-65 bar.
+  typical_annual_value_notes: Benefit = the deferred portion of the annual property-tax INCREASE (Regional + local + Provincial portions), not a fixed payout. Interest-free; repaid in full on sale/transfer of title (except transfer to a spouse).
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.york.ca/york-region/regional-property-taxes
+  eligibility_url: https://www.york.ca/york-region/regional-property-taxes
+  apply_url: https://www.york.ca/york-region/regional-property-taxes
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Verified thresholds: gross household income up to $23,000 (1-person) / $40,000 (2+); disability = DTC-eligible. Interest-free; repaid on sale/transfer (spousal transfer exempt). Administered by the LOWER-TIER municipality (apply at your city/town tax office); annual deadline Sept 30.
+  appeal_window: N/A
+  retroactive_window: None — apply each taxation year by Sept 30; not retroactive.
+  funding_period_rules: Annual cycle; re-apply each taxation year by September 30; deferral accrues interest-free until disposition.
+  program_mechanics: Defers all/part of the annual increase (Regional + local + Provincial portions) on the principal residence. Eligibility: DTC-eligible person with a disability + household income ≤ $23,000 (single) / ≤ $40,000 (2+). Lower-tier tax office processes; deferred balance repaid on sale/title transfer (spousal exempt).
+
+--- prog_york_yrt_support_person_card (YRT Support Person Assistance Card)
+  program_id: prog_york_yrt_support_person_card
+  name: YRT Support Person Assistance Card
+  short_name: Support Person Assistance Card
+  plain_language_summary: If the person you care for needs someone with them to travel safely on York Region Transit because of a disability, this free card lets one support person ride along at no extra charge — you just pay the rider's regular fare. It works on regular YRT buses and Viva, and on Mobility On-Request. A health professional fills out part of the form, and the card is good for up to 10 years.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region Transit (YRT) — Mobility On-Request
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_max: 65
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For customers who need to be accompanied by a support person when travelling on YRT because of their disability (permanent or temporary). Not diagnosis-specific; need is certified by a regulated health professional (Part B).
+  typical_annual_value_notes: Value = waived fare for one accompanying support person each trip; the card is free. Annual value depends on trip frequency; no fixed figure.
+  application_lifecycle: periodic
+  renewal_interval_years: 10
+  overview_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  eligibility_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  apply_url: https://www.yrt.ca/en/schedules-and-maps/resources/MOR_Support-Person-Assistance-Card_Application_JUL2024_web.pdf
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Permits one support person to travel free when the cardholder's fare is paid (conventional YRT/Viva + Mobility On-Request). Part B signed by a regulated health professional. Valid 10 yr (16+) / 5 yr (<16). Mail-in to 55 Orlando Ave, Richmond Hill; processing 2–3 weeks; card free. 1-888-762-2950 (TTY 711).
+  action_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  appeal_window: N/A
+  retroactive_window: N/A (fare waiver, not reimbursement).
+  funding_period_rules: No funding cycle; card valid up to 10 years, renew on expiry.
+  program_mechanics: Photo ID card issued to a disabled rider whose disability requires an accompanying support person; on each trip, after the cardholder's fare is paid, one support person rides free.
+
+--- prog_east_gwillimbury_fair_eg (East Gwillimbury FAIR EG Fee Assistance Program)
+  program_id: prog_east_gwillimbury_fair_eg
+  name: East Gwillimbury FAIR EG Fee Assistance Program
+  short_name: FAIR EG
+  plain_language_summary: FAIR EG ('Fair, Accessible, Inclusive Recreation') helps East Gwillimbury families afford the Town's recreation programs — including swimming, general programs, and older-adult activities — by lowering the cost on a sliding scale based on household size and income. It can make swim lessons or rec programs reachable for a child or adult with a disability when cost is the barrier.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: Town of East Gwillimbury — Recreation Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  diagnosis_gate_notes: Subsidy is income/household-size based, not disability-specific. Disability relevance is the access hook — EG also runs Specialized Swim Lessons for neurodiverse children and children with disabilities (ages 3–13), which FAIR EG can offset. No diagnosis requirement.
+  typical_annual_value_notes: Discount based on household size and income on a sliding scale. No specific percentage, dollar amount, or annual credit is published.
+  application_lifecycle: annual
+  overview_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  eligibility_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  apply_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  last_verified_date: 2026-06-23
+  confidence: high
+  notes: Three streams: FAIR EG general programs, FAIR EG – Older Adults, FAIR EG – Aquatics. Sliding scale by household size + income. Apply via the Town forms portal; subsidy@eastgwillimbury.ca; Recreation 905-478-3826. The 6th of 9 York municipalities with its own rec subsidy. Income thresholds/percentages not published.
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Town-budgeted subsidy; no published funding cycle.
+  program_mechanics: Sliding-scale fee reduction on Town recreation registrations (general, aquatics, older-adult), scaled to household size and income; applied per-household via the online application.
+
 
 ==============================================================================
 REQUIREMENTS
 ==============================================================================
 
-# requirements (68 rows)
+# requirements (70 rows)
 
 --- req_applicant_name (Legal name of the person with the disability)
   requirement_id: req_applicant_name
@@ -4933,12 +5914,34 @@ REQUIREMENTS
   confidence: medium
   notes: Ontario Renovates caps the eligible home value (approximately $300,000 in Hamilton - re-verify). Shown by the MPAC property assessment notice, which doubles as ownership proof. Distinct from req_financial_eligibility, which tests income.
 
+--- req_special_diet_medical_form (Special Diet Allowance form completed by an approved health professional)
+  requirement_id: req_special_diet_medical_form
+  name: Special Diet Allowance form completed by an approved health professional
+  description: The Special Diet Allowance application (Form 3111E) completed by a physician, nurse practitioner, registered dietitian, or midwife confirming a Special Diets Schedule condition.
+  category: professional_certification
+  relates_to_role: health_professional
+  delegation_allowed: true
+  reusable_across_programs: true
+  is_universal: false
+  confidence: high
+
+--- req_msn_prescriber_verification (MSN need verified by an approved health professional)
+  requirement_id: req_msn_prescriber_verification
+  name: MSN need verified by an approved health professional
+  description: An approved health professional verifies the specific covered supply or transportation need on the Mandatory Special Necessities application (Form ON00646E).
+  category: professional_certification
+  relates_to_role: health_professional
+  delegation_allowed: true
+  reusable_across_programs: true
+  is_universal: false
+  confidence: high
+
 
 ==============================================================================
 EVIDENCE TYPES
 ==============================================================================
 
-# evidence_types (66 rows)
+# evidence_types (75 rows)
 
 --- et_t2201_part_a (T2201 Part A — applicant information)
   evidence_type_id: et_t2201_part_a
@@ -5927,12 +6930,88 @@ EVIDENCE TYPES
   confidence: medium
   notes: Provincially funded (COCHI/OPHI), Hamilton-administered. Forgivable loan up to $25,000; 10-year forgiveness term. Contact 905-546-2424 ext. 2758 / affordablehousing@hamilton.ca.
 
+--- et_special_diet_schedule_form (Special Diet Allowance form (3111E))
+  evidence_type_id: et_special_diet_schedule_form
+  name: Special Diet Allowance form (3111E)
+  description: The Application for Special Diet Allowance (Form 3111E/3112F) completed by an approved health professional confirming a condition on the regulated Special Diets Schedule.
+  category: professional_certification
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_msn_application_form (Mandatory Special Necessities form (ON00646E))
+  evidence_type_id: et_msn_application_form
+  name: Mandatory Special Necessities form (ON00646E)
+  description: The MSN benefit application (Form ON00646E/F) with an approved health professional's verification of the covered supply/transportation need.
+  category: professional_certification
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_newborn_hearing_screen_result (Newborn hearing screening result)
+  evidence_type_id: et_newborn_hearing_screen_result
+  name: Newborn hearing screening result
+  description: The newborn hearing screening outcome (Pass / Refer / No result / Bypass) that routes a child into Infant Hearing Program audiology assessment. A pathway artifact, not an eligibility proof.
+  category: functional_assessment
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_proof_of_no_dental_insurance (Proof of no dental insurance)
+  evidence_type_id: et_proof_of_no_dental_insurance
+  name: Proof of no dental insurance
+  description: A declaration or proof that the applicant has no private or other dental coverage — gates low-income public-health dental clinics.
+  category: financial
+  family_pays_out_of_pocket: false
+  confidence: medium
+
+--- et_arrears_or_eviction_proof (Arrears / eviction proof)
+  evidence_type_id: et_arrears_or_eviction_proof
+  name: Arrears / eviction proof
+  description: Landlord arrears letter or tenant ledger, eviction notice, or LTB documents (or, for deposits, a new lease + deposit confirmation) — required by municipal rent-bank / housing-stabilization funds.
+  category: historical_documentation
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_dtc_eligibility_proof (DTC eligibility proof)
+  evidence_type_id: et_dtc_eligibility_proof
+  name: DTC eligibility proof
+  description: Proof of Disability Tax Credit eligibility (CRA DTC approval / Notice of Determination), accepted by several municipal deferral/discretionary programs as disability proof.
+  category: proof_of_disability
+  is_enrollment_artifact: true
+  produced_by_enrollment_in_program_id: prog_dtc
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_cpp_disability_proof (CPP-Disability benefit proof)
+  evidence_type_id: et_cpp_disability_proof
+  name: CPP-Disability benefit proof
+  description: Proof of receipt of the CPP Disability benefit, accepted as an alternative disability proof for municipal tax-deferral and discretionary programs.
+  category: proof_of_disability
+  is_enrollment_artifact: true
+  produced_by_enrollment_in_program_id: prog_cpp_d
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_property_tax_bill_or_deed (Property tax bill or deed)
+  evidence_type_id: et_property_tax_bill_or_deed
+  name: Property tax bill or deed
+  description: A current property tax bill or deed evidencing home ownership and occupancy for homeowner programs (renovations, property-tax relief/deferral).
+  category: financial
+  family_pays_out_of_pocket: false
+  confidence: high
+
+--- et_proof_of_full_time_enrolment (Proof of full-time school enrolment)
+  evidence_type_id: et_proof_of_full_time_enrolment
+  name: Proof of full-time school enrolment
+  description: Confirmation of full-time attendance at a recognized school/university for an 18–25 dependant (e.g. CPP children's-benefit student declaration ISP1401).
+  category: demographics
+  family_pays_out_of_pocket: false
+  confidence: high
+
 
 ==============================================================================
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (503 rows)
+# joins (584 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -11185,12 +12264,662 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   submission_stage: initial_application
   confidence: high
 
+--- prog_cpp_childrens_benefit
+  program_id: prog_cpp_childrens_benefit
+  requirement_id: req_applicant_dob
+  evidence_type_id: et_birth_certificate
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_rmes
+  program_id: prog_rmes
+  requirement_id: req_tax_return_filed
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_rmes
+  program_id: prog_rmes
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_mhrtc
+  program_id: prog_mhrtc
+  requirement_id: req_dtc_approval_status
+  evidence_type_id: et_dtc_approval_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_mhrtc
+  program_id: prog_mhrtc
+  requirement_id: req_tax_return_filed
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_home_buyers_amount
+  program_id: prog_home_buyers_amount
+  requirement_id: req_dtc_approval_status
+  evidence_type_id: et_dtc_approval_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_excise_gas_refund
+  program_id: prog_excise_gas_refund
+  requirement_id: req_functional_impact_description
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_special_diet_allowance
+  program_id: prog_special_diet_allowance
+  requirement_id: req_special_diet_medical_form
+  evidence_type_id: et_special_diet_schedule_form
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_special_diet_allowance
+  program_id: prog_special_diet_allowance
+  requirement_id: req_proof_of_substantial_disability
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_special_diet_allowance
+  program_id: prog_special_diet_allowance
+  requirement_id: req_proof_of_substantial_disability
+  evidence_type_id: et_ow_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_mandatory_special_necessities
+  program_id: prog_mandatory_special_necessities
+  requirement_id: req_msn_prescriber_verification
+  evidence_type_id: et_msn_application_form
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_mandatory_special_necessities
+  program_id: prog_mandatory_special_necessities
+  requirement_id: req_proof_of_substantial_disability
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_mandatory_special_necessities
+  program_id: prog_mandatory_special_necessities
+  requirement_id: req_proof_of_substantial_disability
+  evidence_type_id: et_ow_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_infant_hearing
+  program_id: prog_infant_hearing
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_blind_low_vision_ei
+  program_id: prog_blind_low_vision_ei
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_blind_low_vision_ei
+  program_id: prog_blind_low_vision_ei
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_preschool_speech_language
+  program_id: prog_preschool_speech_language
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_icdp
+  program_id: prog_icdp
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_icdp
+  program_id: prog_icdp
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_independent_facilitation
+  program_id: prog_independent_facilitation
+  requirement_id: req_proof_of_developmental_disability
+  evidence_type_id: et_dso_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_special_needs_resourcing
+  program_id: prog_special_needs_resourcing
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_child_care_fee_subsidy
+  program_id: prog_child_care_fee_subsidy
+  requirement_id: req_proof_of_ontario_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_child_care_fee_subsidy
+  program_id: prog_child_care_fee_subsidy
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_child_care_fee_subsidy
+  program_id: prog_child_care_fee_subsidy
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  applies_when_other_condition: qualifying via the extra-support-needs door instead of work/school
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_child_care_fee_subsidy
+  program_id: prog_child_care_fee_subsidy
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_iprc_statement_of_decision
+  is_mandatory: false
+  applies_when_other_condition: qualifying via the extra-support-needs door instead of work/school
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_adult_dental_clinic
+  program_id: prog_hamilton_adult_dental_clinic
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_adult_dental_clinic
+  program_id: prog_hamilton_adult_dental_clinic
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_adult_dental_clinic
+  program_id: prog_hamilton_adult_dental_clinic
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_proof_of_no_dental_insurance
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_housing_emergency_fund
+  program_id: prog_hamilton_housing_emergency_fund
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_housing_emergency_fund
+  program_id: prog_hamilton_housing_emergency_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_housing_emergency_fund
+  program_id: prog_hamilton_housing_emergency_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_hamilton_housing_emergency_fund
+  program_id: prog_hamilton_housing_emergency_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_arrears_or_eviction_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_hardship_fund
+  program_id: prog_toronto_hardship_fund
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_hardship_fund
+  program_id: prog_toronto_hardship_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_tess_medical_items
+  program_id: prog_toronto_tess_medical_items
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_tess_medical_items
+  program_id: prog_toronto_tess_medical_items
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_tess_medical_items
+  program_id: prog_toronto_tess_medical_items
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_rent_bank
+  program_id: prog_toronto_rent_bank
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_rent_bank
+  program_id: prog_toronto_rent_bank
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_toronto_rent_bank
+  program_id: prog_toronto_rent_bank
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_arrears_or_eviction_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_housing_stability
+  program_id: prog_peel_housing_stability
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_housing_stability
+  program_id: prog_peel_housing_stability
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_housing_stability
+  program_id: prog_peel_housing_stability
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_arrears_or_eviction_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_renovates
+  program_id: prog_peel_renovates
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_renovates
+  program_id: prog_peel_renovates
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_renovates
+  program_id: prog_peel_renovates
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_renovates
+  program_id: prog_peel_renovates
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_ot_assessment_hvmp
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_property_tax_rebate_pwd
+  program_id: prog_peel_property_tax_rebate_pwd
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_property_tax_rebate_pwd
+  program_id: prog_peel_property_tax_rebate_pwd
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_property_tax_rebate_pwd
+  program_id: prog_peel_property_tax_rebate_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_disability_additional_benefits
+  program_id: prog_peel_disability_additional_benefits
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_disability_additional_benefits
+  program_id: prog_peel_disability_additional_benefits
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_disability_additional_benefits
+  program_id: prog_peel_disability_additional_benefits
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_peel_disability_additional_benefits
+  program_id: prog_peel_disability_additional_benefits
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_ot_assessment_hvmp
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_caledon_support_inclusion
+  program_id: prog_caledon_support_inclusion
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_lifa
+  program_id: prog_halton_lifa
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_lifa
+  program_id: prog_halton_lifa
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_lifa
+  program_id: prog_halton_lifa
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_housing_stability_fund
+  program_id: prog_halton_housing_stability_fund
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_housing_stability_fund
+  program_id: prog_halton_housing_stability_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_housing_stability_fund
+  program_id: prog_halton_housing_stability_fund
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_arrears_or_eviction_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_dtc_eligibility_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_halton_property_tax_increase_deferral_pwd
+  program_id: prog_halton_property_tax_increase_deferral_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_cpp_disability_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_homemakers_services
+  program_id: prog_york_homemakers_services
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_homemakers_services
+  program_id: prog_york_homemakers_services
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_homemakers_services
+  program_id: prog_york_homemakers_services
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_home_repair_program
+  program_id: prog_york_home_repair_program
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_home_repair_program
+  program_id: prog_york_home_repair_program
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_home_repair_program
+  program_id: prog_york_home_repair_program
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_home_repair_program
+  program_id: prog_york_home_repair_program
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_ot_assessment_hvmp
+  is_mandatory: false
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_property_tax_deferral_pwd
+  program_id: prog_york_property_tax_deferral_pwd
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_property_tax_deferral_pwd
+  program_id: prog_york_property_tax_deferral_pwd
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_property_tax_deferral_pwd
+  program_id: prog_york_property_tax_deferral_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_dtc_eligibility_proof
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_property_tax_deferral_pwd
+  program_id: prog_york_property_tax_deferral_pwd
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_york_yrt_support_person_card
+  program_id: prog_york_yrt_support_person_card
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_east_gwillimbury_fair_eg
+  program_id: prog_east_gwillimbury_fair_eg
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_east_gwillimbury_fair_eg
+  program_id: prog_east_gwillimbury_fair_eg
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  submission_stage: initial_application
+  confidence: high
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (75 rows)
+# interactions (85 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -12227,6 +13956,121 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-06-18
   confidence: high
   notes: 2026-27 SEA Directives dropped the explicit SEA-ADP duplicate-device clause that was in the 2023-24 Guidelines; complementarity now rests on ADP's live 'not for exclusive use in sports, school or work' rule. Re-verify the coordination framing if encoding deeper logic.
+
+--- int_sda_acsd_special_diet_no_double_dip (SDA and ACSD special-diet cannot both fund the same diet)
+  interaction_id: int_sda_acsd_special_diet_no_double_dip
+  name: SDA and ACSD special-diet cannot both fund the same diet
+  description: The Special Diet Allowance (ODSP/OW) and ACSD's special-diet cost category cover the same need; the same special-diet cost cannot be claimed under both. The household chooses one route.
+  programs_involved: prog_special_diet_allowance|prog_acsd
+  kind: calculation_rule
+  trigger: Family has a child on ACSD and a benefit-unit member on ODSP/OW with a special diet
+  consequence: Claim the special diet under one program only; ACSD excludes costs covered by SDA
+  source_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_sda_odb_exclusion (SDA excludes items covered by the Ontario Drug Benefit)
+  interaction_id: int_sda_odb_exclusion
+  name: SDA excludes items covered by the Ontario Drug Benefit
+  description: Products and items covered under the Ontario Drug Benefit (ODB) cannot also be claimed under the Special Diet Allowance.
+  programs_involved: prog_special_diet_allowance|prog_odb
+  kind: calculation_rule
+  trigger: Requested special-diet item is an ODB-covered product
+  consequence: Item is paid through ODB, not SDA — no double coverage
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_msn_adp_primary_payer (ADP is the primary payer before MSN)
+  interaction_id: int_msn_adp_primary_payer
+  name: ADP is the primary payer before MSN
+  description: Mandatory Special Necessities covers costs NOT reimbursable from any other source; where ADP funds a device/supply (e.g. insulin-pump supplies), ADP pays and MSN does not duplicate it.
+  programs_involved: prog_mandatory_special_necessities|prog_adp
+  kind: calculation_rule
+  trigger: A needed supply/device is ADP-fundable
+  consequence: Apply to ADP first; MSN covers only the residual not covered elsewhere
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_independent_facilitation_passport_funded (Passport can fund independent facilitation)
+  interaction_id: int_independent_facilitation_passport_funded
+  name: Passport can fund independent facilitation
+  description: Passport's person-directed-planning eligible-expense category can pay for an independent facilitator/planner (up to ~$2,500 per the guidelines). Self-pay is also possible.
+  programs_involved: prog_independent_facilitation|prog_passport_full
+  kind: cascade
+  trigger: Adult with a Passport allocation engages an independent facilitator
+  consequence: Facilitation is billed against the Passport person-directed-planning category
+  source_url: https://www.ontario.ca/page/passport-program-guidelines
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_fee_subsidy_extra_support_needs_door (Child Care Fee Subsidy — extra-support-needs door waives the activity test)
+  interaction_id: int_fee_subsidy_extra_support_needs_door
+  name: Child Care Fee Subsidy — extra-support-needs door waives the activity test
+  description: The Ontario Child Care Fee Subsidy normally requires each parent/guardian to be working or in school. If the CHILD or a parent has an 'extra support need', that requirement is waived (qualify on income alone) and the child stays eligible up to 18 instead of 13.
+  programs_involved: prog_child_care_fee_subsidy
+  kind: bypass
+  trigger: Child or parent has an assessed extra support need
+  consequence: Waives the work/school activity requirement; extends the age cap to under 18
+  applies_when_age_min: 0
+  applies_when_age_max: 17
+  source_url: https://www.toronto.ca/community-people/children-parenting/children-programs-activities/licensed-child-care/services-for-children-with-extra-support-needs/
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_toronto_tess_pays_adp_copay (Toronto TESS can pay the ADP 25% co-pay)
+  interaction_id: int_toronto_tess_pays_adp_copay
+  name: Toronto TESS can pay the ADP 25% co-pay
+  description: ADP funds ~75% of an approved device; Toronto's TESS Medical Items program can cover the remaining ~25% client co-pay for eligible residents.
+  programs_involved: prog_toronto_tess_medical_items|prog_adp
+  kind: calculation_rule
+  trigger: Eligible Toronto resident needs an ADP-approved device
+  consequence: ADP pays ~75%; TESS covers the ~25% co-pay
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_toronto_rent_bank_vs_hsf_fork (Rent Bank vs Housing Stabilization Fund — on/off assistance fork)
+  interaction_id: int_toronto_rent_bank_vs_hsf_fork
+  name: Rent Bank vs Housing Stabilization Fund — on/off assistance fork
+  description: Toronto Rent Bank serves renters NOT on social assistance; people on OW/ODSP route to the Housing Stabilization Fund instead. Route by assistance status so the caregiver isn't sent to the wrong door.
+  programs_involved: prog_toronto_rent_bank|prog_toronto_housing_stabilization_fund
+  kind: bypass
+  trigger: Toronto renter needs arrears/deposit help
+  consequence: If on OW/ODSP use HSF; if not on assistance use the Rent Bank
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_peel_dab_adp_exhaust_first (Peel Disability Additional Benefits is last-resort after ADP)
+  interaction_id: int_peel_dab_adp_exhaust_first
+  name: Peel Disability Additional Benefits is last-resort after ADP
+  description: Peel's Disability Additional Benefits is a last-resort top-up; applicants must first exhaust ADP (and March of Dimes/VON/CNIB) before Peel funds the residual.
+  programs_involved: prog_peel_disability_additional_benefits|prog_adp
+  kind: calculation_rule
+  trigger: ODSP recipient in Peel needs a device/equipment
+  consequence: Exhaust ADP and other sources first; Peel DAB covers the residual
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_mhrtc_no_double_claim_metc_hatc (MHRTC cannot double-claim METC/HATC expenses)
+  interaction_id: int_mhrtc_no_double_claim_metc_hatc
+  name: MHRTC cannot double-claim METC/HATC expenses
+  description: Expenses already claimed under the Medical Expense Tax Credit or the Home Accessibility Tax Credit cannot also be claimed under the Multigenerational Home Renovation Tax Credit.
+  programs_involved: prog_mhrtc|prog_metc|prog_hatc
+  kind: calculation_rule
+  trigger: Same renovation expense is eligible under more than one credit
+  consequence: Claim each expense under only one credit — no double-claim
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- int_home_buyers_dtc_waiver (DTC waives the Home Buyers' Amount first-time-buyer rule)
+  interaction_id: int_home_buyers_dtc_waiver
+  name: DTC waives the Home Buyers' Amount first-time-buyer rule
+  description: The Home Buyers' Amount normally requires a first-time buyer; the requirement is waived for a DTC-eligible person (or someone buying a more-accessible home for a DTC-eligible relative).
+  programs_involved: prog_home_buyers_amount|prog_dtc
+  kind: bypass
+  trigger: DTC-eligible person (or relative) buys a home
+  consequence: First-time-buyer requirement is waived
+  last_verified_date: 2026-06-23
+  confidence: high
 
 
 ==============================================================================
