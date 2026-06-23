@@ -228,6 +228,97 @@ fund_spend caps + full excluded list already present). ACSD/OAP/ADP were missing
   Regulated Health Professional; **permanent Ontario residency**.
 
 ## Cross-block note
-- `legislation_reference` placeholders "Ministry of Children" (ACSD, OAP×2) **fixed store-only this session**
-  (it is excluded from compact → gate-free). SSAH + Enhanced Respite still carry the placeholder — column-wide
-  cleanup candidate for a refresh pass (store-only).
+- `legislation_reference` placeholders "Ministry of Children" (ACSD, OAP×2, **+ Enhanced Respite → fixed to
+  CYFSA 2017 in the Tier-2 block below**) **fixed store-only** (excluded from compact → gate-free). SSAH still
+  carries the placeholder — column-wide cleanup candidate for a refresh pass (store-only).
+
+---
+
+# Provincial Tier-2 block (FMHC / Enhanced Respite / Trillium / HVMP / Residential) — SERVED queue (2026-06-22)
+
+Phase 2.5b Tier-2 sweep (`layer1-program-deepdive`, WebFetch sub-agents over governing docs: OH atHome FMHC
+fact-sheet/process/contract, the 2025-26 MCCSS service objectives, ontario.ca Trillium pages, the March of
+Dimes HVMP 2025 application packages, the MCCSS Service-Agency directives incl. Host Family). **Store-only
+findings APPLIED + committed this session** (compact verified byte-identical): `program_mechanics` /
+`funding_period_rules` / `appeal_window` / `retroactive_window` / `action_url` / `alt_action_urls` / `notes` /
+`legislation_reference` across all 5 rows + **4 new `fund_spend_catalog` rows** (HVMP eligible-home /
+eligible-vehicle / excluded; FMHC who-can-be-paid, confidence medium) + de-staled the Enhanced-Respite spend
+note. Items below are the **SERVED (golden-gated)** findings for the Phase-3 batch.
+
+**Adjudications (applied, not re-litigate):**
+- ✅ **`age_max=65` KEPT on FMHC/HVMP** — agents flagged it as "program-wrong" (home care + HVMP have no upper
+  age cap), but 65 is the deliberate [[v1-population-bounds]] V1 ceiling. **Do NOT change the age.** The
+  program-level no-cap is captured store-only in each `notes`.
+- ✅ **FMHC family-pay exclusion + Trillium OHIP+ overlap** — partly contract-level/secondary or already
+  carried (`int_ohip_plus_mutually_exclusive_private`, `int_hvmp_hatc_compatibility` already exist). Flagged
+  below as optional/verify, not blindly added.
+
+## FMHC (`prog_fmhc`) — SERVED
+- 🟢 **`program_type`** is stale: `reimbursement_funding` → the Oct-2024 contract made it **pre-flowed monthly
+  advance funding** (no out-of-pocket). Pick a truthful enum (e.g. `direct_funding`/`allocated_funding` — a new
+  value vs the current set; see `build_alpha_context.py` ~L198) or nearest existing. Medium value.
+- 🟡 **`application_lifecycle`**: `ongoing_reimbursement` → `ongoing_allocation` (advance-funded + monthly-reported).
+- 🟢 **New `requirements` row** `req_fmhc_sdm_authority`: "The SDM must hold Power of Attorney for Property, be
+  a court-appointed Guardian of Property, OR be the person managing the patient's MCCSS Passport / Ontario
+  Works / ODSP funding. For a patient under 18, a parent or person with legal custody qualifies." (A real,
+  source-confirmed eligibility gate we don't carry.)
+- 🟡 **New `requirements` row** `req_fmhc_legal_agreement`: "Patient or SDM must sign a legal FMHC contract with
+  Ontario Health atHome (care plan, monthly reporting, eligible expenses incl. pre-approval, accountability)."
+- 🟢 **New `program_interactions` row** `int_fmhc_replaces_agency_care` (kind: mutual_exclusion): "FMHC and
+  traditional agency-arranged OH atHome care deliver the same care plan two ways; you self-direct under FMHC.
+  You can transfer back to traditional home care at any time; the FMHC contract may end or be terminated."
+- 🟡 **`typical_annual_value_notes`** (append, ≤350): "Funding = $ value of the assessed OH atHome care plan
+  (nursing + PSW + plan-allowed therapies). Pre-flowed on the 1st of each month since the Oct-2024 contract; no
+  out-of-pocket. Capped at the care-plan ceiling; no fixed dollar cap."
+
+## Enhanced Respite / MFTD (`prog_enhanced_respite`) — SERVED
+- 🟢 **`diagnosis_gate_notes`** (edit, ≤400 — add the Group-4 named examples): "Child under 18, lives at home,
+  medically fragile AND/OR technology-dependent, requires 24/7/365 care. Five groups: (1) mechanical
+  ventilators; (2) prolonged IV nutrition/drugs; (3) prolonged device support (tracheostomy, suctioning,
+  oxygen, tube feeding); (4) other vital-function devices w/ daily nursing — apnea monitors, renal dialysis,
+  catheters/colostomy + substantial nursing; (5) medically fragile, no device."
+- 🟡 **`typical_annual_value_notes`** (edit, ≤350): "Up to $4,130 annually per child (set 2023-24, carried
+  forward in the 2025-26 MCCSS service objectives). Discretionary/budget-dependent grant, paid to the family by
+  reimbursement for purchased respite." *(2026-27 amount not yet published.)*
+
+## Trillium Drug (`prog_trillium_drug`) — SERVED (row was already strong)
+- 🟡 **`plain_language_summary`** (optional): add a closing sentence "Your enrolment renews automatically each
+  year as long as you file your taxes on time." (Avoids implying re-application.)
+- 🟡 **OPTIONAL new/merged interaction** for the OHIP+ overlap: `int_ohip_plus_mutually_exclusive_private`
+  already exists — consider adding to it that an under-25 with a private plan uses Trillium instead, and an
+  under-25 OHIP+-eligible dependent is still counted in the Trillium household income/deductible calc. Low
+  priority (most is now in `notes`, store-only).
+- (`program_type` = `direct_service` is CORRECT — no change. `appeal_window` honestly N/A — no published route.)
+
+## HVMP (`prog_hvmp`) — SERVED
+- 🟡 **`application_lifecycle`**: `one_time` → `recurring` (home ~lifetime; **vehicle renewable every 10 yrs**;
+  reapply-able once/30 days). `acquisition_model` = `discretionary_allocation` confirmed correct.
+- 🟡 **`typical_annual_value_notes`** (append, ≤350): "Means test has two live representations (household-size
+  tables vs. flat $35K-no-contribution/$60K-cutoff); call March of Dimes 1-877-369-4867 with a T1 for the exact
+  figure." (The two-representation ambiguity is also captured in `notes`, store-only.)
+- 🟡 **OPTIONAL new interaction** `int_adp_hvmp_complementary`: ADP funds portable/personal devices
+  (wheelchairs/walkers/scooters); HVMP funds permanent installed modifications and refers those devices to ADP.
+  (`int_hvmp_hatc_compatibility` already covers the HATC pairing — don't duplicate.)
+- (`age` stays 0-65 = V1 bound; `legislation_reference` honest N/A — no enabling statute named.)
+
+## Residential Supports (`prog_residential_supports`) — SERVED
+- 🟢 **New `program_interactions` row** `int_residential_odsp_board_lodging` (high value — a real income shock
+  caregivers don't expect): "When an adult is placed in a group home, host family, or room-and-board SIL, their
+  ODSP is recalculated at the board-and-lodging maximum (~$1,065/mo single, July-2025 basis), most of which
+  covers room and board; ~$71/mo special boarder allowance remains as personal needs. Host-family remuneration
+  is set and paid by the service agency ON TOP of ODSP, and the agency may administer the person's ODSP."
+  programs: `prog_residential_supports|prog_odsp`; source = ODSP directive 6.3 board-and-lodge.
+- 🟢 **Edit `int_residential_supports_long_waitlists`**: bump confidence medium→high; tighten result to name the
+  mechanism: "Placed in a regional priority pool; allocation set by a standardized risk-assessment score
+  (living situation, behavioural/personal/medical needs, caregiver circumstances), not by time on list; vacancy
+  filled by highest-priority match."
+- 🟢 **`diagnosis_gate_notes`** (edit, ≤400): "Inherits DSO's diagnostic gate (SIPDDA 2008). Allocation is
+  need-priority via a standardized regional risk-assessment score (current living situation,
+  behavioural/personal/medical support needs, caregiver circumstances) — not wait length. Eligible does not
+  equal placed; multi-year waits common. Crisis/urgent-response path for caregiver breakdown, homelessness or
+  unsafe settings."
+- 🟡 **`typical_annual_value_notes`** (edit, ≤350): "Service delivery, not cash. Resident contributes via ODSP,
+  recalculated to the board-and-lodging maximum (~$1,065/mo single, 2025) when meals+lodging come from one
+  source; ~$71/mo remains as personal needs. Host-family remuneration is agency-set and paid on top of ODSP."
+- **Keep ONE collapsed row** (3 sub-types share gate/allocation/contribution; host-family specifics fit in
+  `program_mechanics`). Don't split.

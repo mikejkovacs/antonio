@@ -35,7 +35,21 @@ bar; the census-found new programs are additive coverage to model alongside. **T
 |---|---|---|---|---|
 | ✅ | SSAH, ODSP, **DTC, CDB, RDSP** (federal) | Tier 1 | — | DONE. Don't redo. |
 | ✅ | **DSO, Passport (×2), ACSD, OAP (×2), ADP** (provincial) | Tier 1 core | — | **DONE 2026-06-22** — store-only applied, served queued. Don't redo. |
-| 6 | Tier 2: FMHC, Enhanced Respite, Trillium (+others) | Tier 2 | WebFetch | rich-mechanics — **RESUME HERE** |
+| ✅ | **FMHC, Enhanced Respite (MFTD), Trillium, HVMP, Residential Supports** | Tier 2 | — | **DONE 2026-06-22** — store-only applied, served queued. Don't redo. |
+
+**✅ EXIT BAR MET (2026-06-22): deep-dive clean over Tier 1 + Tier 2** (federal + provincial). Combined with the
+committed census, the **"Layer 1 conviction" exit criterion is now satisfied** ([[layer1-comprehensiveness-model]]).
+Tier-2 found real fixes: FMHC funding model went pre-flowed-monthly (Oct-2024); HSARB appeal route; Residential
+ODSP board-and-lodging shift + host-family-not-relative rule. Store-only applied; served queued in
+`phase2.5_validation_findings.md`.
+
+**Remaining (additive, NOT blocking Layer 2):**
+- **Census-found NEW rows** (SDA, early-childhood cluster, the 5 federal rows) → built at the **Phase-3 row-build**
+  (served, golden-gated). Not deep-dive work — they're queued/drafted already.
+- **Tier 3 (optional):** simpler municipal subsidies — covered by `layer1-onboard-area` at onboarding +
+  census + refresh; a full 12-dimension deep-dive on all ~49 local rows is NOT required for the conviction bar
+  (see the local-tier note added to the plan).
+- **Carryover:** ODSP `action_url`/`alt_action_urls` (store-only) once the exact SADA apply URL is confirmed.
 | — | **Provincial census-found NEW (model to row, batch Phase 3):** Special Diet Allowance, Infant Hearing, Blind-Low Vision EI, Preschool Speech-Language, ICDP — **WebFetch** | new rows | See `layer1_census_grid.md` §3 |
 | — | Already queued (don't re-discover): Independent Facilitation (OIFN), Mandatory Special Necessities (ODSP) | — | — | in queue / ODSP findings |
 | — | **Federal census-found rows** (CPP Children's Benefit, Refundable Medical Expense Supplement, MHRTC, Home Buyers', Excise Gas Refund) — **SOURCED 2026-06-22**, drafts in `phase2.5_federal_deepdive.md` §4 | new rows | Build the rows at the Phase-3 row-build (golden-gated); no re-browsing needed |
