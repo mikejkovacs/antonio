@@ -16,6 +16,18 @@ effort**: narrow task framing, modeling from landing pages instead of source doc
 completeness-critic. The fix is a reusable toolkit, not a persona prompt (a persona alone is persuasion and
 risks confident fabrication — [[pre-send-check-over-prose]], [[reliability-over-polish]]).
 
+**STATUS (2026-06-23): ✅ PHASE 2.5b COMPLETE + the Phase-3 row-build DONE + DATA GATE PASSED.** The full
+conviction sweep ran: census → federal Tier-1 (DTC/CDB/RDSP) → provincial Tier-1 (DSO/Passport/ACSD/OAP/ADP) →
+Tier-2 (FMHC/Enhanced Respite/Trillium/HVMP/Residential) deep-dives → **local breadth census over all 5 regions**
+(Hamilton/Toronto/Peel/Halton/York — headline: gaps were *systematic*; the newer regions were under-onboarded on
+the "discretionary disability benefit / emergency housing fund / accessibility renovates / property-tax-PWD-relief"
+bundle Hamilton/Toronto already had) → **row-build: 32 new programs applied** (5 fed + 9 prov [incl. 2 childcare:
+Special Needs Resourcing + Child Care Fee Subsidy] + 18 local) + all queued served edits → **golden DATA-validation
+run PASSED: 0 regressions** (29 pass / 1 transient glitch / 5 answer-design concerns; ~$10.69, 100% cache hit).
+**Layer 1 = 127 programs; the "world's-best Layer 1" exit bar is MET.** Remaining for Phase 3: answer-design
+(gated review→decide→implement) + wiring the store-only operational layer into the served prompt. See
+[[phase3-rowbuild-and-gated-answer-design]]. The detail below is the pre-completion record.
+
 **STATUS (2026-06-22):** **2.5a toolkit BUILT + validated + pushed.** Skills **flat under `.claude/skills/layer1-*`**.
 **2.5b CENSUS ✅ COMPLETE** — `notes/layer1_census_grid.md` (grid + triangulation + triaged gap list, committed).
 Triangulated vs Planning Network/Compass/beta logs/breadth-critic (no-browser) + canonical canada.ca disability

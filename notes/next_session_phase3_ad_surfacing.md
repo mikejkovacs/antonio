@@ -19,7 +19,72 @@ with disabilities ≤65 discover + claim federal/provincial/local benefits). Gro
 [[gated-opus-run-approval]], [[prompt-coverage-sync]], [[data-integrity-guard]], [[caregiver-warm-nurse-tone]],
 [[tone-language-habits]], [[reliability-over-polish]], [[golden-run-cost-forecasting]].
 
+## ⏱ CURRENT STATE (updated 2026-06-23 — read FIRST; supersedes stale parts of the manifest below)
+
+**The DATA is done and validated.** Phase 2.5 + 2.5b (the Layer 1 conviction sweep) + the census-found
+row-build all landed:
+- **127 programs** in Layer 1 (was 95): the 32 census-found rows (5 federal + 9 provincial + 18 local, incl.
+  the 2 childcare rows — Special Needs Resourcing + Child Care Fee Subsidy) added, with joins/interactions/evidence.
+- **The queued deep-dive served edits are APPLIED** — including several this manifest still lists as "deferred":
+  the **SSAH fabricated-value fix** (done), **ODSP Extended/Transitional Health Benefit** interaction rows
+  (done), the **ADP vendor-billed-direct reframe**, DTC/OAP/ACSD corrections, the coverage-prose sync.
+- **The Phase-3 DATA-validation golden run PASSED (2026-06-23): 0 data regressions** (29 pass / 1
+  transient-glitch fail / 5 answer-design concerns; full 34-suite, two LLM-judge passes; ~$10.69, 100% cache
+  hit on a ~280K-token prefix). Data is clean to ship. (`golden_test_results.json` + commit `84b3eb0`.)
+
+**So Phase 3 is now the ANSWER-DESIGN + remaining-data-wiring half — and it runs GATED, not auto-implement.**
+
+### The gated answer-design flow (owner-directed 2026-06-23)
+Do **NOT** take "AD v1.1" as a spec to implement wholesale. The session runs in three parts:
+1. **REVIEW** the candidate V1.1 items (below) — present each crisply.
+2. **OWNER DECIDES each: INCLUDE or EXCLUDE**, plus the **exact surfacing detail** (how it shows up in an
+   answer). A deliberate per-item gate — decide each correctly, don't inherit a batch.
+3. **IMPLEMENT** the included items (prompt rule + golden scenario/assertion each) + the final golden run — all
+   in that same session, owner-gated.
+
+### Candidate V1.1 items for the REVIEW (include/exclude each — not pre-decided)
+*From `answer_design.md` (AD v1.1) + the 5 concerns the 2026-06-23 data-gate surfaced.*
+- **Value Preview** (the planned lead item) — bucketed "what's at stake" at the Discovery STOP; ranges-not-
+  computed; certainty-surfacing. (answer_design.md §AD v1.1.)
+- **DTC cascade vs applicable-independent surfacing** — true DTC cascade as a dependency; CCC etc. as
+  applicable-but-independent (NOT a false cascade).
+- **Capacity decision aid (JTBD D4)** — POA/guardianship 3×3 grid when the age-18 capacity fork is implied.
+- **URL / action-surfacing (3 items + data dep)** — revisit the one-link budget; stop deferring actionable
+  links; surface the action source not just the explainer; reason action-vs-explainer "both."
+- **C1 — wait-time-anchor reliability** ("5+ years," not "several years") — *existing rule under-firing* (Test 30).
+- **C2 — brevity / progressive-disclosure reliability** (lead-with-one-thing under broad queries) — *existing
+  rule under-firing* (Test 28).
+- **C3 — surface held salient figures** (use Layer 1's concrete counts) — *new* (Tests 1/9).
+- **C4 — landscape-answer completeness/citation** (keep the lead link; adjacent applicable credit; retroactivity
+  window) — overlaps URL-budget + D8 (Test 16).
+- The **register-P3 rules** (D5–D24, M3.3 below) — each is also an include/exclude candidate.
+
+### Remaining DATA work for Phase 3 (still golden-gated; distinct from answer-design)
+The data ROWS are done, but the rich **store-only operational layer is still NOT in the served prompt**:
+- **M3.2 — wire store-only → served:** `action_url` / `appeal_window` / `retroactive_window` / `alt_action_urls`
+  / `funding_period_rules` / `program_mechanics` / `fund_spend_catalog` into the compact assembly
+  (`COMPACT_FIELDS`). This is what *enables* the action-source / spend / window answer-design rules. High value;
+  changes the served prompt → rides the golden gate.
+- **Navigator `local_resources` rows** (OIFN, Plan Institute, Pathway to Benefits) — still deferred (see below).
+  NOTE: Independent Facilitation is now a **program row** (`prog_independent_facilitation`); decide whether OIFN
+  *also* needs a `local_resources` row.
+- **The 2 Passport `program_interactions` rows** (payee exclusions, respite-removal) — currently captured
+  store-only in `program_mechanics`; decide whether to *also* add as discrete interaction rows.
+
+### ⚠ BLURRING to reconcile FIRST — the prompt version
+The **live `alpha_system_prompt.md` header says v0.7.4** (+ my 2026-06-23 coverage-sync note). But
+`answer_design.md` records **AD v1.0 → prompt v0.8.0 as VALIDATED** (2026-06-17, full gate 32/34), and the F7
+3-item tuning as shipped in **v0.7.1**. These don't reconcile — the live served prompt is v0.7.4, so either
+v0.8.0 never merged into `alpha_system_prompt.md` or the header is stale. **Reconcile the version state before
+any answer-design tuning** — it determines the baseline you're tuning from and what's actually live. First
+blurring to resolve.
+
+---
+
 ## ⚠ Phase 3 inputs manifest — walk this checklist; nothing gets missed
+*(Partially superseded by CURRENT STATE above — the SSAH fix, ODSP EHB/THB, and census rows are now DONE +
+validated. Keep the manifest as the audit checklist for what REMAINS: the store-only→served wiring, the
+navigator + Passport rows, and the answer-design rules.)*
 
 A lot accumulated across Phase 2 / 2.5a / 2.5b, spread across files. **This manifest is the no-miss mechanism:
 before finalizing Phase 3, consult every SOURCE below and confirm every CATEGORY is either folded into the

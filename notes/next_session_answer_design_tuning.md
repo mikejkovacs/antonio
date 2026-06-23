@@ -43,6 +43,28 @@ Test 21 doesn't ban naming Rent Bank — it legitimately explains the household 
 
 ---
 
+## UPDATE 2026-06-23 — 5 concerns from the Phase-3 data-gate run (cross-filed here too)
+
+The Phase-3 data-validation golden run (full 34-scenario suite against the live prompt + the new 127-program
+data) passed clean on data (0 regressions) but surfaced **5 answer-design concerns** — cross-filed in
+[`answer_design.md`](answer_design.md) Evidence log (C1–C4) and queued for the gated V1.1 include/exclude review
+(see [`next_session_phase3_ad_surfacing.md`](next_session_phase3_ad_surfacing.md)). **Two of this doc's three
+items recur on the live model:**
+- **Item 3 (wait-time clarity) is NOT firing reliably** — Test 30: the model said "typically several years"
+  instead of the held "5+ years" for OAP Core. The v0.7.1 rule landed in the prompt but doesn't produce the
+  specific anchor under a real query.
+- **The brevity / progressive-disclosure tension recurs** — Test 28: a broad query still produced a full
+  program survey rather than lead-with-one-thing + offer-to-expand.
+- **New (not in the original 3):** surface held salient figures (OAP 88,175 registered / 67,509 waiting were
+  dropped, Tests 1/9); and landscape-answer completeness (a broad answer dropped the inline action link, an
+  adjacent METC credit, and the DTC 10-yr retroactivity, Test 16).
+
+**Implication for resuming this doc:** the F14 harness + the 3 items are still valid, but the headline lesson is
+that *shipped rules under-fire* — so the next cycle should lean on **golden assertions that enforce the specific
+behavior** (e.g. the literal wait anchor), and treat persistent under-firing as a [[prompt-iteration-ceiling]]
+signal (candidate for fine-tune, roadmap F8). Note also the **version blurring** flagged in the Phase-3 prompt
+(live prompt header = v0.7.4; `answer_design.md` claims AD v1.0 → v0.8.0 validated) — reconcile before tuning.
+
 ## Read first (load the context)
 
 `memory/MEMORY.md` index, then especially: [[answer-design-thread]] (the spec + proactivity/discovery

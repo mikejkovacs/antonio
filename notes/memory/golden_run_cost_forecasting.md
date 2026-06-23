@@ -58,4 +58,12 @@ pays one cold write per prompt change, but every run is ~4× cheaper. (Context a
 Layer 1 + the prompt expanded — so re-measure per-call size with `count_tokens`, don't assume 212K.) The hard
 monthly cap (above) is now far less likely to trip on a full run.
 
+**CONFIRMED 2026-06-23 (Phase-3 data gate, the caching lever realized):** full **34-scenario** run = **$6.29**,
+**100% cache hit** on a **~280K-token prefix** (727K-char compact). Staged low-cost approach total **~$10.69**
+(6-test smoke subset $2.61 → full $6.29 → 1 cold retry $1.79). Key learning: **warm caching is the ~90% lever and
+it works** — running the subset then the full back-to-back kept the prefix in-cache (the full run paid 0 cache
+writes). The retry was cold ($1.79 = full cache write on a single test) only because the 5-min TTL lapsed. So the
+real-world full-run cost is **~$6–9 warm vs ~$45 cold** — exactly the "don't run into a cold cache" rule. Prefix
+is now ~280K real tokens (the count keeps growing with Layer 1; re-measure, don't assume).
+
 Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].

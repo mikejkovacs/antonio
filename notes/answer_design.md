@@ -149,6 +149,20 @@ is an explainer, not the form. Three answer-design items + one data dependency:
   instructions [explainer]."* This framing logic is the answer-design counterpart to the data column;
   specify it alongside the "surface the action source" item above.
 
+**Also queued for the v1.1 review — the 5 concerns from the Phase-3 data-gate run (2026-06-23).** See the
+Evidence-log entry (C1–C4). These are **candidate items for the gated include/exclude review** (next session —
+the Phase-3 flow), *not* pre-decided:
+- **C1 — wait-time-anchor reliability** (state "5+ years," not "several years"). Overlaps the shipped F7
+  wait-time item — the new signal is it's *not firing reliably on the live model*.
+- **C2 — brevity / progressive-disclosure reliability** (lead with one next thing under broad queries).
+  Overlaps the v0.7.4 progressive-disclosure nudge — again, reliability, not a new rule.
+- **C3 — surface held salient figures** (use Layer 1's concrete counts, e.g. OAP registered/waiting). *New.*
+- **C4 — landscape-answer completeness/citation** (keep the lead action link; surface the adjacent applicable
+  credit; state the retroactivity window). Overlaps the AD-v1.1 URL-budget + D8 retroactive-window items.
+The recurring theme (C1/C2/C4 are *existing* rules under-firing) is itself a decision input: some of these may
+need more than prompt prose ([[prompt-iteration-ceiling]]) — a sharper rule, a golden assertion, or a
+fine-tune target. Decide per-item in the review.
+
 **Downstream (not v1.1):** a **progress-bar UI affordance** (roadmap **F18**) is the eventual visual culmination —
 but gated on Layer 2 + accounts and carrying real risks (a bar implies a hard denominator we don't have;
 "waiting" must render as a *complete* state, not failure). See the F18 roadmap entry for the full criticism.
@@ -417,6 +431,27 @@ reach for, not a rigid menu. The "Asset N" tags point at that teardown.*
   because the long docs are long only from genericness. Cautionary case for freshness: a confident
   explainer on stale numbers (the ODSP handout's $200 earnings exemption, raised to $1,000 in 2023) is
   worse than a vague one.
+
+- **Phase-3 data-gate golden run (2026-06-23) — 5 answer-design concerns, 0 data regressions.** The full
+  34-scenario suite, run to validate the Phase-3 row-build (95→127 programs + the deep-dive served edits),
+  passed clean *on data*: 29 pass / 1 fail / 5 concern, graded by two LLM-judge passes. The 1 fail (#7) was a
+  transient generation artifact ("Let me start again." leaked into the output), confirmed non-reproducible on
+  re-run — **not** a data bug. The 5 **concerns are all answer-design**, and they re-confirm known items
+  *against the live model*:
+  - **C1 — wait-time clarity not firing (#30).** For OAP Core the model said "typically several years," not the
+    held "**5+ years**"; the wait-anchor should be stated specifically and front-and-centre. *Reinforces the F7
+    wait-time item — the v0.7.1 rule isn't landing reliably.*
+  - **C2 — brevity / progressive-disclosure slipping (#28).** A broad "what's for us?" query produced a full
+    program survey instead of lead-with-the-requirement + one-next-action + offer-to-expand.
+  - **C3 — held salient figures omitted (#1, #9).** Layer 1 carries concrete numbers (OAP **88,175 registered /
+    67,509 waiting**) that ground and credibilize an answer; the model dropped them. *New observation: when a
+    salient figure is in Layer 1, prefer to use it.*
+  - **C4 — landscape-answer completeness / citation (#16).** A broad answer dropped the inline action link, an
+    adjacent applicable credit (METC), and the DTC **10-yr retroactivity** window. *Reinforces the AD-v1.1
+    URL-budget + the D8 retroactive-window + adjacent-credit proactivity.*
+  Several are "the rule exists but doesn't fire reliably" — the [[prompt-iteration-ceiling]] signal that some
+  may need more than a prompt rule. **All 5 feed the V1.1 include/exclude review (next session — see the gated
+  flow in `next_session_phase3_ad_surfacing.md`).** Source: `golden_test_results.json` + the two judge passes.
 
 ## Relationship to the prompt + golden tests
 
