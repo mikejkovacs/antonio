@@ -62,8 +62,10 @@ items recur on the live model:**
 **Implication for resuming this doc:** the F14 harness + the 3 items are still valid, but the headline lesson is
 that *shipped rules under-fire* — so the next cycle should lean on **golden assertions that enforce the specific
 behavior** (e.g. the literal wait anchor), and treat persistent under-firing as a [[prompt-iteration-ceiling]]
-signal (candidate for fine-tune, roadmap F8). Note also the **version blurring** flagged in the Phase-3 prompt
-(live prompt header = v0.7.4; `answer_design.md` claims AD v1.0 → v0.8.0 validated) — reconcile before tuning.
+signal (candidate for fine-tune, roadmap F8). **Version state (RECONCILED 2026-06-23):** the live prompt is
+**v0.8.1** (AD v1.0 wired at v0.8.0, VALIDATED 32/34; + the VC-4 honest-tic second pre-send scan at v0.8.1,
+VALIDATED, tic 32%→15%) — the earlier "v0.7.4" flag was a changelog misread. So the tuning baseline is v0.8.1
+and the next cycle is **AD v1.1**.
 
 ## Read first (load the context)
 

@@ -37,9 +37,13 @@ into `COMPACT_FIELDS` is what *enables* the action-source/spend/window answer-de
 navigator `local_resources` rows (OIFN/Plan Institute/Pathway to Benefits — note Independent Facilitation is now
 a *program* row) and the 2 Passport interaction rows (payee exclusions, respite-removal).
 
-**⚠ BLURRING to reconcile FIRST — the prompt version.** Live `alpha_system_prompt.md` header = **v0.7.4** (+ the
-2026-06-23 coverage-sync note), but `notes/answer_design.md` records **AD v1.0 → prompt v0.8.0 as VALIDATED**
-(2026-06-17) and the F7 tuning as shipped in v0.7.1. These don't reconcile — the live served prompt is v0.7.4.
-Resolve the version state before any answer-design tuning (it sets the baseline). Kickoff doc:
+**Prompt version — RECONCILED 2026-06-23 (no contradiction; the earlier "v0.7.4 blurring" was a changelog
+misread).** The `alpha_system_prompt.md` version block is a changelog (newest at top); the **live prompt is
+v0.8.1** = AD v1.0 (wired at **v0.8.0, VALIDATED 32/34**, evidence `golden_test_results_v080_full34_2026-06-17.json`)
++ the **VC-4 honest-tic second pre-send scan (v0.8.1, VALIDATED, tic 32%→15%)**. The Phase-3 data gate (2026-06-23)
+ran against v0.8.1. So the AD baseline is v0.8.1 / AD v1.0; the next cycle is **AD v1.1**. Minor residual: the
+v0.8.1 header text still reads "verification pending" (stale — it was done; clean up on the next version rev), and
+scenario #7's leaked "…and the honest / Let me start again." artifact is plausibly the honest-tic scan firing
+mid-generation (intermittent). Kickoff doc:
 `notes/next_session_phase3_ad_surfacing.md` (CURRENT STATE section, updated 2026-06-23). Gate discipline:
 [[gated-opus-run-approval]], [[store-only-vs-served-gate]], [[prompt-coverage-sync]].

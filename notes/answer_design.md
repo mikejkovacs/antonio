@@ -435,8 +435,11 @@ reach for, not a rigid menu. The "Asset N" tags point at that teardown.*
 - **Phase-3 data-gate golden run (2026-06-23) — 5 answer-design concerns, 0 data regressions.** The full
   34-scenario suite, run to validate the Phase-3 row-build (95→127 programs + the deep-dive served edits),
   passed clean *on data*: 29 pass / 1 fail / 5 concern, graded by two LLM-judge passes. The 1 fail (#7) was a
-  transient generation artifact ("Let me start again." leaked into the output), confirmed non-reproducible on
-  re-run — **not** a data bug. The 5 **concerns are all answer-design**, and they re-confirm known items
+  transient generation artifact ("…and the honest / Let me start again." leaked into the output), confirmed
+  non-reproducible on re-run — **not** a data bug. *Lead worth a look in the voice/AD work:* the truncated text
+  was about to say "the honest" — so this is plausibly the **v0.8.1 honest-tic pre-send scan firing
+  mid-generation** (catching the tic, aborting, restarting), with the abort leaking. Intermittent; ties to
+  `voice_calibration_log.md` VC-4 (residual ~15% tic). The 5 **concerns are all answer-design**, and they re-confirm known items
   *against the live model*:
   - **C1 — wait-time clarity not firing (#30).** For OAP Core the model said "typically several years," not the
     held "**5+ years**"; the wait-anchor should be stated specifically and front-and-centre. *Reinforces the F7

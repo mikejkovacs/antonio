@@ -225,8 +225,9 @@ broad queries, **C3** held salient figures dropped (OAP 88,175/67,509), **C4** l
 [[prompt-iteration-ceiling]] signal (some need a golden assertion or a fine-tune, not more prose). **Owner-set
 Phase-3 flow: REVIEW the candidate V1.1 items (Value Preview + DTC-cascade + capacity-aid + URL/action-surfacing
 + C1–C4) → owner gives each INCLUDE/EXCLUDE + the exact surfacing detail → IMPLEMENT + golden run, all gated.**
-Do NOT implement AD v1.1 wholesale. **Also: reconcile the version BLURRING first** — live prompt header = v0.7.4,
-but `answer_design.md` claims AD v1.0 → v0.8.0 validated; resolve before tuning. Kickoff:
+Do NOT implement AD v1.1 wholesale. **Version state RECONCILED (2026-06-23):** live prompt = **v0.8.1** (AD v1.0
+at v0.8.0 VALIDATED 32/34; + VC-4 honest-tic scan at v0.8.1 VALIDATED, tic 32%→15%) — the earlier "v0.7.4" flag
+was a changelog misread; the AD baseline is v0.8.1, next cycle = AD v1.1. Kickoff:
 `notes/next_session_phase3_ad_surfacing.md`. See [[phase3-rowbuild-and-gated-answer-design]].
 
 **Important:** this informs **future** prompt tuning + the golden rubric — it is NOT a change to the

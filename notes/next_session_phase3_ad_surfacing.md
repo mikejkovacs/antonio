@@ -71,13 +71,18 @@ The data ROWS are done, but the rich **store-only operational layer is still NOT
 - **The 2 Passport `program_interactions` rows** (payee exclusions, respite-removal) — currently captured
   store-only in `program_mechanics`; decide whether to *also* add as discrete interaction rows.
 
-### ⚠ BLURRING to reconcile FIRST — the prompt version
-The **live `alpha_system_prompt.md` header says v0.7.4** (+ my 2026-06-23 coverage-sync note). But
-`answer_design.md` records **AD v1.0 → prompt v0.8.0 as VALIDATED** (2026-06-17, full gate 32/34), and the F7
-3-item tuning as shipped in **v0.7.1**. These don't reconcile — the live served prompt is v0.7.4, so either
-v0.8.0 never merged into `alpha_system_prompt.md` or the header is stale. **Reconcile the version state before
-any answer-design tuning** — it determines the baseline you're tuning from and what's actually live. First
-blurring to resolve.
+### ✅ Prompt version — RECONCILED (2026-06-23): the live prompt is v0.8.1
+*(Earlier this doc flagged a "v0.7.4 vs v0.8.0 blurring" — that was a misread of the changelog. The version
+block in `alpha_system_prompt.md` is a changelog, newest at top.)* The **live prompt = v0.8.1**:
+- **v0.8.0** — Answer Design v1.0 wired (FORM + Discovery foundation). **VALIDATED 32/34** (Jun-17; evidence
+  `golden_test_results_v080_full34_2026-06-17.json`).
+- **v0.8.1** — v0.8.0 + the VC-4 "honest-tic" second pre-send scan. **VALIDATED** (tic 32%→15%, Jun-17, per
+  `voice_calibration_log.md` VC-4). This is what the **Phase-3 data gate (2026-06-23) ran against** (compact
+  embeds v0.8.1). So the answer-design baseline is **v0.8.1**, and AD is at **v1.0** — the next cycle is AD v1.1.
+- Two small residuals (not blockers): the v0.8.1 **header text still says "verification pending"** (stale — it
+  was done; clean up when you next rev the version); and **scenario #7's "…and the honest / Let me start again."
+  artifact** is plausibly the honest-tic pre-send scan self-correcting mid-generation — worth a look during the
+  voice/AD work (intermittent: non-reproducible on re-run).
 
 ---
 
