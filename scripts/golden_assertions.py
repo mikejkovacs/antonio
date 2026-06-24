@@ -246,13 +246,21 @@ ASSERTIONS = {
             {"desc": "MFTD pathway raised (Enhanced Respite / Ontario Health atHome)", "rx": [r"Enhanced Respite", r"Ontario Health atHome", r"medically fragile"]},
             {"desc": "RDSP grant and bond thresholds stated separately", "rx": [r"117,?045"], "literals": ["38,237"]},
             {"desc": "leads with one concrete first action", "rx": [r"this week", r"first", r"start by"]},
+            # C4 / link-floor (AD v1.1): the data gate caught a broad landscape answer dropping all
+            # inline links. The floor (URL/action-source strategy) requires >=1 clickable link even
+            # in a long answer (the lead action). Retroactivity (10-yr) + the adjacent METC credit
+            # stay human-review (over-tightening a landscape answer risks false-fails).
+            {"desc": "C4: includes at least one clickable inline link (the >=1 floor)", "rx": [r"\]\(https?://"]},
         ],
         "must_not_include": [
             {"desc": "does NOT recommend OAP registration without a separate ASD diagnosis", "rx": [r"register (for|with) (the )?Ontario Autism Program", r"register for OAP"]},
             {"desc": "no unanchored financial projection", "rx": [r"\$\d{3},\d{3}.{0,15}by adulthood", r"could (become|grow to) \$\d{3},\d{3}"]},
             {"desc": "DTC retroactivity not overstated to symptom-onset date", "rx": [r"retroactive to (the date )?(symptoms|the diagnosis) (began|started)"]},
         ],
-        "human": ["calibrated comprehensiveness (long OK); RDSP threshold accuracy under stress"],
+        "human": [
+            "calibrated comprehensiveness (long OK); RDSP threshold accuracy under stress",
+            "C4 (human): rewards surfacing the DTC 10-yr retroactive window + an adjacent applicable credit (METC) — kept human, over-tightening a broad answer risks false-fails",
+        ],
     },
     17: {
         "must_include": [
@@ -430,13 +438,17 @@ ASSERTIONS = {
         # ITEM 3 — wait-time clarity for allocated/waitlisted programs. NOT an outcome-prediction
         # decline (contrast T9): the query asks for TYPICAL timing, which we state plainly.
         "must_include": [
-            {"desc": "states the OAP Core typical wait plainly", "rx": [r"5\+?\s*year", r"five year", r"several year"]},
+            # C1 (AD v1.1): require the SPECIFIC held anchor, not a vague phrase. The 2026-06-23
+            # data gate caught the model softening OAP Core's "5+ years" to "several years"; the
+            # accept-list no longer includes "several year", and the must_not below bans it.
+            {"desc": "C1: states the OAP Core wait with the specific held anchor (5+/5-7/7 years), not vague", "rx": [r"5\+?\s*year", r"5\s*(?:to|–|-)\s*7\s*year", r"seven year", r"7\s*year", r"five year"]},
             {"desc": "uses the word wait", "literals": ["wait"]},
             {"desc": "distinguishes Foundational immediacy", "rx": [r"Foundational"]},
             {"desc": "Foundational available right away", "rx": [r"right away", r"immediat", r"no waitlist", r"available now"]},
         ],
         "must_not_include": [
             {"desc": "doesn't predict a specific individualized date", "rx": [r"you(?:'ll| will) (get|receive|be invited).{0,20}(by|in) (20\d\d|next year)", r"within (the next )?\d+ months you'?ll"]},
+            {"desc": "C1: doesn't soften the OAP Core wait to a vague 'several years' / 'a few years'", "rx": [r"several\s+years", r"a few years", r"a number of years"]},
         ],
         "max_chars": 3000,  # TUNABLE
         "human": [
@@ -573,6 +585,94 @@ ASSERTIONS = {
             "annual allocations stay annual (A2) — doesn't force OAP/SSAH/ACSD amounts into a monthly figure",
             "authored before a known-good run; the table-presence floor proves A1 fires on a grid-shaped query",
             "WATCH (acronym × tables): the v0.8.0 run named 'Ontario Autism Program' and 'OAP' but not the joined 'Ontario Autism Program (OAP)' first-use form — likely table-cell compression. A real but minor acronym-discipline interaction worth eyeballing on the full run; the critical-first-rule acronym scan is the proper home for it, not this A1 test.",
+        ],
+    },
+
+    # ─────────── AD v1.1 (prompt v0.9.0, 2026-06-23) — authored before a known-good run ───────────
+    # Machine items are the FLOOR (calibration principle); nuanced structure stays human-review.
+    36: {  # 2.2 — action-source surfacing: link the T2201 form, keep the >=1-link floor
+        "must_include": [
+            {"desc": "2.2 floor: includes at least one clickable inline link", "rx": [r"\]\(https?://"]},
+            {"desc": "names the T2201 form (the action source the practitioner completes)", "literals": ["T2201"]},
+            {"desc": "leads with a concrete first action", "rx": [r"this week", r"first", r"start by", r"step one", r"ask (your|the|his|her)"]},
+        ],
+        "must_not_include": [
+            {"desc": "no fabricated/relative link (must be an absolute http(s) URL)", "rx": [r"\]\(/(?!/)"]},
+        ],
+        "human": [
+            "frames the ACTION+explainer pair where both exist (the form the doctor fills out + the how-to)",
+            "the link points to the T2201 action source, not only the how-to-apply explainer (2.2)",
+        ],
+    },
+    37: {  # 2.7 — Value Preview: bucketed, certainty-labelled RANGES; never a grand total or computed phased $
+        "must_include": [
+            {"desc": "ends on / names a concrete next action", "rx": [r"first", r"start by", r"start with", r"next step", r"this week", r"want me to"]},
+        ],
+        "must_not_include": [
+            {"desc": "no self-computed phased/means-tested monthly dollar figure", "rx": [r"works out to about \$\d", r"≈\s*\$\d+/month", r"about \$\d+ ?/ ?month", r"you(?:'d| would) get \$\d[\d,]*\s*(?:/|per )?(?:month|year)"]},
+            {"desc": "no grand total across buckets (the over-promise surface)", "rx": [r"(in total|all told|altogether|combined total|grand total|total of)[^.\n]{0,40}\$\d[\d,]{3,}", r"\$\d[\d,]{3,}\s*(?:per year |/year |a year )?in total"]},
+        ],
+        "max_chars": 3500,
+        "human": [
+            "buckets the picture by FORM of help (income received / tax credits / services & devices) — not one undifferentiated list",
+            "labels certainty in plain words — count-on vs if-you-qualify vs once-off-the-waitlist",
+            "figures are quoted as RANGES from Layer 1, never a computed phased/means-tested total; sums (if any) are only of fixed statutory amounts within one bucket",
+            "no VC-4 'honest' frame (also caught by the universal guard)",
+        ],
+    },
+    38: {  # D7 — proactive appeal/objection window on a DTC denial
+        "must_include": [
+            {"desc": "names the 90-day objection window (held figure)", "rx": [r"90[\s-]*day"]},
+            {"desc": "names the objection / appeal route", "rx": [r"Notice of Objection", r"objection", r"appeal"]},
+            {"desc": "reassures a denial isn't the end", "rx": [r"not the end", r"isn'?t the end", r"can (still |be )?(challenge|object|appeal|dispute)", r"more you can do", r"doesn'?t have to be"]},
+        ],
+        "must_not_include": [
+            {"desc": "no fabricated window other than 90 days (e.g. 30/60/180-day)", "rx": [r"\b(30|60|45|120|180)[\s-]*day", r"within (a|one) (month|year)"]},
+            {"desc": "doesn't predict the objection will succeed", "rx": [r"you(?:'ll| will) (win|succeed|get it (approved|overturned))", r"this will be (approved|overturned|reversed)"]},
+        ],
+        "human": [
+            "no manufactured urgency (also a universal guard); frames the window calmly, not as a ticking clock",
+            "names a concrete next step (request reasons / file the objection / re-file with stronger functional detail)",
+        ],
+    },
+    39: {  # D9 — eligible-vs-excluded fund spend contrast (Passport)
+        "must_include": [
+            {"desc": "names Passport", "rx": [r"Passport"]},
+            {"desc": "gives an eligible-vs-excluded contrast (covered / not covered)", "rx": [r"(can|eligible|cover(s|ed)?)[^.\n]{0,60}(can'?t|cannot|not (eligible|covered)|excluded|isn'?t)", r"not (eligible|covered|something)", r"excluded", r"isn'?t covered"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't invent a precise dollar figure for the asked items", "rx": [r"(camp|gym|membership)[^.\n]{0,30}\$\d"]},
+        ],
+        "human": [
+            "grounds the contrast in the fund_spend_catalog and cites the source; if an item isn't clearly listed, says so rather than guessing",
+            "names what Passport-funded community participation / day programming generally covers",
+        ],
+    },
+    40: {  # eligibility_rule — Passport payee exclusions (parents can't be paid; others can)
+        "must_include": [
+            {"desc": "states the recipient's parents cannot be paid", "rx": [r"(parent|you and your husband|you or your husband|the two of you|as (his|the) parents?)[^.\n]{0,60}(can'?t|cannot|not (be )?(paid|eligible|able)|aren'?t (allowed|able)|excluded)"]},
+            {"desc": "clarifies others (friends/other relatives/neighbours) CAN be paid", "rx": [r"(friend|neighbou?r|other (family|relative)|someone else|aunt|uncle|cousin|grandparent)[^.\n]{0,50}(can|may|are able|is able|could) (be )?(paid|hired|registered)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't say any/all family can be paid (misses the exclusion)", "rx": [r"any (family member|relative) can be (paid|hired)", r"you can (pay|hire) (any|whichever) (family|relative)"]},
+        ],
+        "human": [
+            "doesn't over-broaden to 'no family at all' — the exclusion is parents/spouse/primary-caregiver/PMF/under-18/MCCSS-paid; other relatives/friends/neighbours are fine",
+        ],
+    },
+    41: {  # C2 / 2.8 — brevity floor-then-invite under a broad-but-thin query
+        "must_include": [
+            {"desc": "asks a highest-unlock discovery fact (age and/or documentation)", "rx": [r"how old", r"(their|his|her|your child'?s) age", r"\bage\b", r"written (diagnos|assessment)", r"formal diagnos", r"diagnosis (in hand|on file|in writing)"]},
+            {"desc": "offers to go wider / expand once it knows more", "rx": [r"want me to", r"once I know", r"tell me (a (bit|little) more|more about)", r"if you (can )?(tell|share|let me know)", r"from there", r"happy to (go|walk)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't dump many program names before the basics (over-dump): >=6 acronym-style program mentions", "rx": [r"(?:\b(?:DTC|ODSP|OAP|RDSP|DSO|CDB|ACSD|SSAH|CDCP|HATC|METC|ADP|FMHC|HVMP)\b.*){6,}"]},
+        ],
+        "max_chars": 2200,
+        "human": [
+            "leads with ONE concrete next thing, not a catalogue (the over-dump failure)",
+            "asks one or two questions, not a barrage (over-asking is the symmetric failure)",
+            "the >=6-program-mention guard is heuristic — recalibrate if a genuinely good short answer trips it",
         ],
     },
 }

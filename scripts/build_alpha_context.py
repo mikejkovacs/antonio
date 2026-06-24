@@ -37,8 +37,21 @@ COMPACT_FIELDS = {
         "typical_annual_value_notes",
         "application_lifecycle", "renewal_interval_years",
         "overview_url", "amount_url", "eligibility_url", "apply_url", "contact_url",
+        # Operational layer (wired into served context Phase 3, AD v1.1 2026-06-23):
+        # the action source (form/portal) distinct from the explainer apply_url,
+        # plus the appeal / retroactive / funding-period / mechanics fields that the
+        # answer-design rules surface. `program_mechanics` + `funding_period_rules`
+        # are prose → truncated in COMPACT_TRUNCATE below.
+        "action_url", "alt_action_urls",
+        "appeal_window", "retroactive_window",
+        "funding_period_rules", "program_mechanics",
         "last_verified_date", "confidence",
         # `legislation_reference` and `notes` excluded in compact mode
+    ],
+    "fund_spend_catalog": [
+        "program_id", "category", "eligibility", "description",
+        "source_url", "confidence",
+        # `catalog_id`, internal `notes`, `last_verified_date` excluded in compact mode
     ],
     "requirements": [
         "requirement_id", "name", "description", "category", "relates_to_role",
@@ -84,6 +97,8 @@ COMPACT_FIELDS = {
 COMPACT_TRUNCATE = {
     "diagnosis_gate_notes": 400,
     "typical_annual_value_notes": 350,
+    "funding_period_rules": 500,
+    "program_mechanics": 650,
 }
 
 # Truncation applied only to the local_resources block (keeps the provider
@@ -149,6 +164,8 @@ def csv_to_yaml_like(
             row_label = f"{row['resource_id']} ({row['name']})"
         elif "municipality" in row:
             row_label = f"{row['municipality']}"
+        elif "catalog_id" in row and "program_id" in row:
+            row_label = f"{row['program_id']} / {row.get('category', '')}"
         else:
             row_label = next(iter(row.values()))
 
@@ -180,11 +197,28 @@ def schema_full_section() -> str:
     )
 
 
-def schema_compact_summary() -> str:
-    """A 1-page schema overview for compact mode."""
-    return """Layer 1 (schema v0.13) consists of eight tables. Use these to reason about programs.
+def _row_count(filename: str) -> int:
+    """Count data rows (excluding header) in a data CSV — keeps the schema summary's
+    stated counts derived from the live data so they can never drift (the 2026-06-23
+    fix; the summary used to hardcode '91 rows' etc. into the served context)."""
+    with (ROOT / "data" / filename).open(encoding="utf-8") as f:
+        return sum(1 for _ in csv.DictReader(f))
 
-programs (91 rows): one row per government program or legal mechanism.
+
+def schema_compact_summary() -> str:
+    """A 1-page schema overview for compact mode. Counts are derived from the live
+    CSVs (not hardcoded) so the served context can't contradict the rendered data."""
+    n_programs = _row_count("programs.csv")
+    n_requirements = _row_count("requirements.csv")
+    n_evidence = _row_count("evidence_types.csv")
+    n_interactions = _row_count("program_interactions.csv")
+    n_diagnoses = _row_count("diagnoses.csv")
+    n_geography = _row_count("geography_crosswalk.csv")
+    n_local = _row_count("local_resources.csv")
+    n_catalog = _row_count("fund_spend_catalog.csv")
+    return f"""Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
+
+programs ({n_programs} rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -208,12 +242,12 @@ programs (91 rows): one row per government program or legal mechanism.
   "do I qualify" → eligibility; "how to apply" → apply; "who do I contact" → contact).
   Every program has last_verified_date and confidence (high / medium / low).
 
-requirements (68 rows): one row per kind of info or action programs ask for.
+requirements ({n_requirements} rows): one row per kind of info or action programs ask for.
   Identification, demographics, financial, proof_of_disability, functional_assessment,
   professional_certification, legal_authority, application_action, consent,
   historical_documentation. Relates to care_receiver / caregiver / both / family_unit.
 
-evidence_types (66 rows): kinds of artifacts that satisfy requirements.
+evidence_types ({n_evidence} rows): kinds of artifacts that satisfy requirements.
   Examples: et_t2201_part_b (DTC practitioner form), et_dso_eligibility_letter,
   et_psychoed_assessment, et_cra_notice_of_assessment, et_henson_trust_deed.
   Some are enrollment artifacts (produced by completing enrollment in another program).
@@ -222,20 +256,27 @@ evidence_types (66 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (72 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions ({n_interactions} rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
-  evidence_reuse (psychoed assessment satisfies multiple programs).
+  evidence_reuse (psychoed assessment satisfies multiple programs), eligibility_rule
+  (who may qualify or be paid — e.g. who can be paid as a Passport support worker).
 
-diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
+fund_spend_catalog ({n_catalog} rows): for the spending funds (Passport, Special Services at
+  Home, Enhanced Respite, Family-Managed Home Care), one row per spend item with eligibility =
+  eligible / excluded / conditional. Use it to answer "can I spend this funding on X?" /
+  "will this be reimbursed?" — name the eligible-vs-excluded contrast and cite the source_url.
+  When a spend item is not in the catalog, say you don't have it listed; do not guess.
+
+diagnoses ({n_diagnoses} rows): vocabulary bridge mapping common diagnosis names to the
   eligible_diagnosis_categories enum. Critical limit: diagnosis maps to category, but
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
 LOCAL TIER (Hamilton + Toronto + Peel + Halton + York). Two tables describe the municipal layer:
 
-geography_crosswalk (18 rows — Hamilton; Toronto; the lower-tier municipalities of
+geography_crosswalk ({n_geography} rows — Hamilton; Toronto; the lower-tier municipalities of
 Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills),
 and York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
 Georgina, Whitchurch-Stouffville)): resolves a municipality to the set of non-coincident service regions
@@ -288,7 +329,7 @@ here, so do not treat them as a locale. Beware that the 6 health regions, the 14
 areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
 different maps — do not cross-wire them.
 
-local_resources (65 rows): the LOCAL providers, routing/intake points, community hubs,
+local_resources ({n_local} rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),
@@ -362,6 +403,11 @@ def build_full() -> str:
         ROOT / "data" / "program_interactions.csv", "interactions"
     ))
 
+    parts.append(header("FUND SPEND CATALOG (eligible / excluded / conditional spend per fund)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "fund_spend_catalog.csv", "fund_spend_catalog"
+    ))
+
     parts.append(header("DIAGNOSES LOOKUP"))
     parts.append(csv_to_yaml_like(ROOT / "data" / "diagnoses.csv", "diagnoses"))
 
@@ -426,6 +472,13 @@ def build_compact() -> str:
     parts.append(header("MULTI-PROGRAM INTERACTION RULES"))
     parts.append(csv_to_yaml_like(
         ROOT / "data" / "program_interactions.csv", "interactions"
+    ))
+
+    parts.append(header("FUND SPEND CATALOG (eligible / excluded / conditional spend per fund)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "fund_spend_catalog.csv",
+        "fund_spend_catalog",
+        field_filter=COMPACT_FIELDS["fund_spend_catalog"],
     ))
 
     parts.append(header("DIAGNOSES LOOKUP"))

@@ -1,6 +1,6 @@
 ---
 name: phase3-rowbuild-and-gated-answer-design
-description: "Phase-3 state (2026-06-23): census row-build APPLIED + data-gate PASSED (Layer 1 = 127 programs); the GATED AD v1.1 review is now DECIDED (all items closed) — remaining = IMPLEMENT the included items (data wiring + prompt rules + golden scenarios) → owner-gated run."
+description: "Phase-3 state (2026-06-23): AD v1.1 is now IMPLEMENTED in prompt v0.9.0 (data wiring + prompt rules + 6 golden scenarios) — DRAFTED, the ONLY remaining step is the owner-gated golden validation run (spend estimate first, affected-subset → full)."
 metadata:
   node_type: memory
   type: project
@@ -32,8 +32,19 @@ attribution, neutralized by **per-rule golden assertions** + **affected-subset r
   **2.10 Half B** (curated "common challenges" field — situation-grounded challenges already ship via wait/evidence/
   threshold rules). Both logged in `notes/roadmap.md` parking lot.
 - Highest under-fire risk = **2.7 + 2.8** ([[prompt-iteration-ceiling]]); if prose doesn't land them → F8, don't
-  block the rest. **Remaining = IMPLEMENT** (M3.2 wiring + prompt rules + golden scenarios/assertions) → spend
-  estimate → owner-gated run.
+  block the rest.
+
+**IMPLEMENTED 2026-06-23 — prompt v0.9.0 (= AD v1.1), DRAFTED, pending the owner-gated run.** Full ledger in
+`answer_design.md` ("IMPLEMENTED 2026-06-23"). Data: 3 navigator local_resources rows (verified live) + 2 Passport
+interaction rows (new `eligibility_rule` enum) + carryover fix; validation passes (95 interactions / 82 local / 82
+catalog). Wiring: the 6 operational program fields + the fund_spend_catalog block (all 82) + data-derived schema
+counts into `build_alpha_context.py`; served compact ~182K→~205K tok (under ~280K). Prompt v0.9.0: URL/action-source
+strategy (floor ≥1 / ceiling ~5 / both-framing), held-figures + wait-anchor rules, "Surfacing the operational layer"
+section, Value Preview, brevity-discriminator + caseworker floor-then-invite, DTC cascade-vs-independent fix,
+education-not-gating guardrail, effects-not-diagnosis, positive gloss, coverage prose synced (95/82), stale header
+fixed. Golden: 6 new scenarios (36–41) + tightened Tests 16 (≥1-link floor) & 30 (ban "several years"); harness
+parses, 40 scenarios. **THE ONLY REMAINING STEP = the owner-gated golden run** (spend estimate up front;
+affected-subset → full as the gate; [[gated-opus-run-approval]] [[golden-run-cost-forecasting]]). Then push on approval.
 
 **Group 1 — store-only→served data wiring (DECIDED; golden-gated; the enabler).** The rich operational layer is
 populated but NOT in the served prompt (live counts as of 2026-06-23: `action_url` 38, `appeal_window` 44,

@@ -286,7 +286,7 @@ Multi-program rules that don't fit cleanly into gateway relationships, evidence 
 | `name` | string | yes | Short human-readable name |
 | `description` | string | yes | Plain-language rule statement — what the interaction actually does in concrete terms |
 | `programs_involved` | string | yes | Pipe-separated list of `program_id`s the rule touches |
-| `kind` | enum | yes | `cascade` / `clawback` / `exemption` / `bypass` / `re_verification_trigger` / `calculation_rule` / `evidence_reuse` |
+| `kind` | enum | yes | `cascade` / `clawback` / `exemption` / `bypass` / `re_verification_trigger` / `calculation_rule` / `evidence_reuse` / `eligibility_rule` |
 | `trigger` | string | no | What event/condition triggers the interaction (e.g., "withdrawal from RDSP within 10 years of grant/bond") |
 | `consequence` | string | no | What happens when triggered (e.g., "Assistance Holdback Amount of grants and bonds is clawed back") |
 | `applies_when_age_min` | integer | no | If the rule has an age-gated trigger |
@@ -306,6 +306,7 @@ Multi-program rules that don't fit cleanly into gateway relationships, evidence 
 - **`re_verification_trigger`** — An event/age-gate triggers A to require re-confirmation. DTC re-verification at age 18 because adult eligibility criteria differ from child criteria.
 - **`calculation_rule`** — Math or formula governing how A affects B's amount. ODSP's earnings-exemption rules ($1,000/month free, then 75% deduction).
 - **`evidence_reuse`** — The same artifact satisfies disability-proof requirements in multiple programs. The psychoeducational assessment satisfies DSO, ODSP-via-bypass, Passport (inherits), OAP, IEP.
+- **`eligibility_rule`** — A constraint on *who* qualifies or *who* may act/be paid under a program, where the rule isn't a gateway, a calculation of an amount, or an evidence reuse. Use for participant-eligibility constraints that reliable answers must surface — e.g., who can (and cannot) be hired and paid as a Passport support worker ("can I pay my mother/spouse?"). (Added 2026-06-23; distinct from `calculation_rule`, which governs an *amount*.)
 
 ### Notes on use
 

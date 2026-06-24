@@ -240,6 +240,26 @@ assertions** + **affected-subset run → full suite as the gate**). Baseline pro
 **ALL REVIEW ITEMS NOW CLOSED.** Next: implement (M3.2 data wiring + the prompt rules + golden scenarios/assertions),
 then the spend estimate → owner-gated golden run (affected-subset → full).
 
+**IMPLEMENTED 2026-06-23 (prompt v0.9.0 = AD v1.1, DRAFTED — pending the owner-gated golden run).** Landed:
+- *Data:* 3 navigator `local_resources` rows (OIFN/Plan Institute/Pathway to Benefits, all verified live), 2 Passport
+  `program_interactions` rows (new `eligibility_rule` enum added to `validate_data.py` + `schema.md`), the Passport
+  carryover correction. Validation passes (95 interactions / 82 local resources / 82 catalog rows).
+- *Wiring (`build_alpha_context.py`):* `action_url`/`alt_action_urls`/`appeal_window`/`retroactive_window`/
+  `funding_period_rules`/`program_mechanics` into `COMPACT_FIELDS["programs"]` (last two truncated); `fund_spend_catalog`
+  as a new served block (all 82 rows); `schema_compact_summary()` counts now data-derived from `len(rows)` (1.5).
+  Served compact ~182K→~205K tokens (under the ~280K ceiling).
+- *Prompt (`alpha_system_prompt.md` v0.9.0):* the URL/action-source strategy (floor ≥1 + ceiling ~5 + action-vs-explainer
+  both-framing); Rules 4–5 (surface held figures C3 + wait-anchor C1); the "Surfacing the operational layer" section
+  (D5/D7/D8/D9/D15/D17); the Value Preview section (2.7); the brevity discriminator + caseworker floor-then-invite
+  (2.8); the DTC true-cascade-vs-independent fix (2.1); the education-not-gating guardrail (D4); D6 effects-not-diagnosis;
+  D11 positive gloss; coverage prose synced (95/82). Stale "verification pending" header fixed (3.1).
+- *Golden (`golden_scenarios.py` + `golden_assertions.py`):* 6 new scenarios (36 action-source · 37 Value Preview ·
+  38 appeal-window · 39 eligible-vs-excluded · 40 payee-exclusion · 41 brevity) + tightened Test 30 (ban "several
+  years," require the 5+/7-yr anchor) and Test 16 (≥1-link floor). Harness parses; 40 scenarios; against the *old*
+  results file 16+30 flip RED as intended (old-prompt answers fail the new floor), 9+11 are pre-existing stale-baseline/
+  honest-tic residual (untouched).
+- **Remaining: the owner-gated golden run** (spend estimate first; affected-subset → full). Then push/deploy on approval.
+
 **EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
 (F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
 

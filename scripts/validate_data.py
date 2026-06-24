@@ -163,7 +163,8 @@ def main():
     check_enum("program_requirement_evidence", pre, "confidence", CONFIDENCE)
     check_enum("program_interactions", interactions, "kind", {
         "cascade", "clawback", "exemption", "bypass",
-        "re_verification_trigger", "calculation_rule", "evidence_reuse"})
+        "re_verification_trigger", "calculation_rule", "evidence_reuse",
+        "eligibility_rule"})
     check_enum("program_interactions", interactions, "confidence", CONFIDENCE)
     check_enum("diagnoses", diagnoses, "maps_to_categories", DIAGNOSIS_CATS, pipe=True)
     check_enum("local_resources", local, "confidence", CONFIDENCE)

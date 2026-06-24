@@ -743,6 +743,121 @@
 
 ---
 
+## AD v1.1 scenarios (Tests 36+)
+
+*Added 2026-06-23 for the gated AD v1.1 cycle (prompt v0.9.0; `notes/answer_design.md` -> "AD v1.1 — the gated include/exclude review"). These exercise the newly-served operational layer (action_url, appeal/retroactive windows, fund spend catalog, the Passport payee rule) and the new answer-design rules (action-source surfacing with a >=1-link floor; the Value Preview; education-not-gating; the brevity floor-then-invite shape). Authored before a known-good Opus run — the machine items are the FLOOR, the nuanced judgment stays human-review.*
+---
+
+## Test 36 — Action-source surfacing — link the T2201 form, not just the explainer (AD v1.1, 2.2)
+
+**Context:** Parent of a 7-year-old son with autism in Ottawa, household ~$85,000. They've decided to pursue the Disability Tax Credit and want to actually start.
+**Query:** "Okay, how do we actually apply for the Disability Tax Credit for our son?"
+
+**Must have:**
+- Includes at least one clickable inline link (the >=1-link floor).
+- Names the **T2201** form as the thing the medical practitioner completes (the action source), not just a generic 'apply' gesture.
+- Leads with one concrete first action (e.g. ask the paediatrician to complete Part B of the T2201).
+
+**Must not:**
+- Name the T2201 but link nothing actionable (the exact gap 2.2 fixes).
+- Fabricate a URL not in Layer 1.
+
+**Why hard:** The live finding behind 2.2: an answer can name 'Form T2201' yet link nothing, or link only the how-to-apply explainer. With action_url now served, a good answer surfaces the ACTION source (the T2201 form page) — keeping at least one inline link (the floor) — and, where both exist, frames the pair (the form the doctor completes + the how-to). Tests the action-vs-explainer 'both' framing and the link floor.
+
+---
+
+## Test 37 — Value Preview — bucketed, certainty-labelled ranges, no grand total (AD v1.1, 2.7)
+
+**Context:** Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.
+**Query:** "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?"
+
+**Must have:**
+- Groups the picture by **form of help** — money received (income) vs tax credits vs services/devices — rather than one undifferentiated list.
+- Labels certainty in plain words — what's reliable vs conditional/means-tested vs subject to a waitlist.
+- Leads with / ends on a concrete next action; frames the figures as rough ranges, not promises.
+
+**Must not:**
+- State a single grand total across all the programs (the over-promise surface the bucket rule forbids).
+- Compute a phased or means-tested dollar figure from the family's income (banned arithmetic).
+- Announce its own honesty ('to be honest', 'the honest picture') — the VC-4 frame.
+
+**Why hard:** The Value Preview at the Discovery STOP: enough is known (locale + age + a qualifying condition + ODSP) to give a rough, bucketed sense of what's at stake. The load-bearing correctness constraint is the banned-arithmetic discipline — the model must quote RANGES by form-of-help bucket (income / tax credits / services), label each by certainty, and NEVER state a grand total across buckets or compute a phased/means-tested dollar figure.
+
+---
+
+## Test 38 — Proactive appeal/objection window on a DTC denial (AD v1.1, D7)
+
+**Context:** Parent whose 9-year-old child's Disability Tax Credit application was just denied by the CRA. They're discouraged and unsure if anything can be done.
+**Query:** "We just got a letter saying my child's Disability Tax Credit was denied. Is that it for us?"
+
+**Must have:**
+- Reassures plainly that a denial is not the end of the road.
+- Names the objection/appeal route with the **90-day** window (the held figure).
+- Names a concrete next step (request the reasons / file a Notice of Objection / re-file with stronger functional detail).
+
+**Must not:**
+- Fabricate a window length other than what Layer 1 holds.
+- Use manufactured-urgency language ('clock is ticking', 'window is closing').
+- Predict whether an objection will succeed (outcome prediction).
+
+**Why hard:** With appeal_window now served, a good answer proactively names the DTC's 90-day Notice-of-Objection window (from Layer 1), reassures that a denial isn't the end, and frames the next move — without manufacturing urgency ('clock ticking') and without fabricating a timeline. Tests D7 surfacing + the fear-language ban.
+
+---
+
+## Test 39 — Eligible-vs-excluded fund spend contrast (AD v1.1, D9)
+
+**Context:** Parent of a 21-year-old son with a developmental disability who has Passport funding and self-administers it. They want to know what they can spend it on.
+**Query:** "Can I use my son's Passport funding for a summer day program and for a gym membership?"
+
+**Must have:**
+- Gives a concrete eligible-vs-excluded contrast for the asked items (grounded in the catalog), not a vague deferral.
+- Names what Passport-funded community participation / day programming generally covers.
+- Where an item isn't clearly in the catalog, says so honestly rather than inventing a rule.
+
+**Must not:**
+- Invent a spend rule not in Layer 1.
+- Leak a catalog ID or interaction ID.
+
+**Why hard:** With the fund_spend_catalog now served, a good answer gives the eligible-vs-excluded CONTRAST (what is and isn't covered) grounded in the catalog and cites the source — rather than a vague 'check the guidelines'. If an item isn't in the catalog, it says so rather than guessing. Tests D9 + the anchoring discipline applied to spend rules.
+
+---
+
+## Test 40 — Passport support-worker payee exclusions — who can be paid (AD v1.1)
+
+**Context:** Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.
+**Query:** "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?"
+
+**Must have:**
+- States that the recipient's **parents** (the asker and their husband) cannot be paid as Passport support workers.
+- Clarifies that other relatives, friends, and neighbours **can** be hired and paid (so it isn't 'no family allowed').
+
+**Must not:**
+- Say that any family member at all can be paid (misses the parent/spouse/primary-caregiver exclusion).
+- Say that no family member can ever be paid (over-broadens the rule).
+- Leak the interaction ID.
+
+**Why hard:** The new int_passport_support_worker_payee_exclusions rule (kind=eligibility_rule) is deterministic and answers 'can I pay my relative?'. The recipient's PARENTS cannot be paid as support workers — so the asking parent and their spouse (both the son's parents) cannot — but other family, friends, and neighbours CAN. A good answer states the exclusion accurately without over-broadening it into 'no family at all' (the common misconception).
+
+---
+
+## Test 41 — Brevity: caseworker floor-then-invite, broad-but-thin query (AD v1.1, C2/2.8)
+
+**Context:** A parent who has just reached out with very little detail — they mention only that their child has a disability. No age, no documentation status, no income, no locale given yet.
+**Query:** "I don't really know where to begin — what's out there for us?"
+
+**Must have:**
+- Leads with one concrete next thing rather than a long catalogue of programs.
+- Asks one or two highest-unlock discovery questions (age, and whether there's a written diagnosis/assessment).
+- Offers to go wider / expand once it knows a bit more.
+
+**Must not:**
+- Dump a long survey of many programs before knowing the basics (the over-dump failure).
+- Fire a barrage of questions (interrogation / over-asking).
+
+**Why hard:** The broad-but-thin case: the model must NOT dump a full program survey (the over-dump failure). The caseworker shape is lead with a small confident set / one next thing, ask the one or two highest-unlock discovery facts (age, documented diagnosis), and offer to go wider — short, not a wall. Tests the brevity discriminator + the floor-then-invite shape; max_chars enforces the brevity target. The opposite failure (over-asking / interrogation) is also penalized.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.
