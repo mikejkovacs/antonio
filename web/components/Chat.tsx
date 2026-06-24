@@ -15,11 +15,11 @@ type Message = { role: "user" | "assistant"; content: string };
 const STARTERS: { job: string; text: string }[] = [
   { job: "A1", text: "We just got a diagnosis. Where do we start?" },
   { job: "B2", text: "I heard about a benefit. Can we get that too?" },
-  { job: "B4", text: "Can you check we're not missing any benefits?" },
-  { job: "A2", text: "My child is turning 18. What should we plan for?" },
   { job: "B3", text: "I have a doctor's appointment about the Disability Tax Credit. What should I ask?" },
   { job: "D2", text: "What can we do safely without affecting ODSP payments?" },
-  { job: "N1", text: "Help me with answers for a form about my child." },
+  { job: "B4", text: "Can you check we're not missing any benefits?" },
+  { job: "A2", text: "My child is turning 18. What should we plan for?" },
+  { job: "N1", text: "Can you help me draft answers for a form about my child?" },
   { job: "B6", text: "I'm managing Passport funding. What does and doesn't qualify?" },
 ];
 
