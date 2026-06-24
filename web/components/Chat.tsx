@@ -6,6 +6,31 @@ import remarkGfm from "remark-gfm";
 
 type Message = { role: "user" | "assistant"; content: string };
 
+// Empty-state starter prompts. Each is a real caregiver opener in plain,
+// first-person language, mapped to a job-to-be-done (the `job` code is for our
+// own reference; the question text is what the user sees and sends). They meet
+// the dominant beta finding — "awareness precedes navigation" — by turning the
+// blank box into a map of what Antonio can help with. Tapping one sends it as
+// the first message; the tiles then disappear for the rest of the conversation.
+const STARTERS: { job: string; text: string }[] = [
+  { job: "A1", text: "We just got a diagnosis — where do I start?" },
+  { job: "B2", text: "I heard about a benefit — can we get it too?" },
+  { job: "B4", text: "Can you check we're not missing anything?" },
+  { job: "A2", text: "My child is turning 18 — what should we plan for?" },
+];
+
+// Three softly-bouncing dots, staggered. Used wherever we signal an in-progress
+// state (transcribing, thinking) so the user always knows something is happening.
+function TypingDots() {
+  return (
+    <span className="inline-flex items-center gap-1" aria-hidden="true">
+      <span className="h-1.5 w-1.5 rounded-full bg-current animate-bounce [animation-delay:-0.3s]" />
+      <span className="h-1.5 w-1.5 rounded-full bg-current animate-bounce [animation-delay:-0.15s]" />
+      <span className="h-1.5 w-1.5 rounded-full bg-current animate-bounce" />
+    </span>
+  );
+}
+
 export default function Chat() {
   const [threadId, setThreadId] = useState<string>("");
   const [messages, setMessages] = useState<Message[]>([]);
@@ -13,6 +38,7 @@ export default function Chat() {
   const [sending, setSending] = useState(false);
   const [recording, setRecording] = useState(false);
   const [transcribing, setTranscribing] = useState(false);
+  const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
   const sttUsedRef = useRef(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -51,8 +77,11 @@ export default function Chat() {
     el.style.height = `${Math.min(el.scrollHeight, 160)}px`;
   }, [input]);
 
-  async function send() {
-    const text = input.trim();
+  async function send(textArg?: string) {
+    // textArg is set when a starter tile sends its prompt; otherwise we take
+    // the composer's contents. (A bare onClick passes an event, so we only
+    // treat a real string as an override.)
+    const text = (typeof textArg === "string" ? textArg : input).trim();
     if (!text || sending || !threadId) return;
 
     const sttUsed = sttUsedRef.current;
@@ -99,6 +128,16 @@ export default function Chat() {
       });
     } finally {
       setSending(false);
+    }
+  }
+
+  async function copyAnswer(i: number, text: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedIndex(i);
+      setTimeout(() => setCopiedIndex((cur) => (cur === i ? null : cur)), 1500);
+    } catch (err) {
+      console.error("copy failed", err);
     }
   }
 
@@ -176,6 +215,28 @@ export default function Chat() {
       </header>
 
       <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-4">
+        {messages.length === 0 && (
+          // Empty-state starter tiles. Visible only before a conversation
+          // begins; they disappear once the first message is sent.
+          <div className="py-2">
+            <p className="mb-3 text-sm text-muted">
+              Not sure where to begin? Tap one of these:
+            </p>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {STARTERS.map((s) => (
+                <button
+                  key={s.text}
+                  type="button"
+                  onClick={() => send(s.text)}
+                  disabled={sending || !threadId}
+                  className="rounded-2xl border border-border bg-surface px-4 py-3 text-left text-fg transition-colors hover:border-accent disabled:opacity-50"
+                >
+                  {s.text}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
         {messages.map((m, i) =>
           m.role === "user" ? (
             // Your messages: a compact bubble, right-aligned.
@@ -186,37 +247,72 @@ export default function Chat() {
             </div>
           ) : (
             // Answers: full-width, rendered Markdown, sized for long-form reading.
-            <div
-              key={i}
-              className="prose prose-sm sm:prose-base max-w-none leading-relaxed text-fg
-                prose-headings:text-fg prose-headings:font-semibold prose-headings:mt-5 prose-headings:mb-2
-                prose-p:text-fg prose-p:my-3
-                prose-li:text-fg prose-li:my-1 prose-ul:my-3 prose-ol:my-3
-                prose-strong:text-fg prose-strong:font-semibold
-                prose-a:text-accent prose-a:underline prose-a:underline-offset-2"
-            >
-              {m.content ? (
-                <ReactMarkdown
-                  remarkPlugins={[remarkGfm]}
-                  components={{
-                    a: ({ href, children }) => (
-                      <a href={href} target="_blank" rel="noopener noreferrer">
-                        {children}
-                      </a>
-                    ),
-                  }}
+            <div key={i}>
+              <div
+                className="prose prose-sm sm:prose-base max-w-none leading-relaxed text-fg
+                  prose-headings:text-fg prose-headings:font-semibold prose-headings:mt-5 prose-headings:mb-2
+                  prose-p:text-fg prose-p:my-3
+                  prose-li:text-fg prose-li:my-1 prose-ul:my-3 prose-ol:my-3
+                  prose-strong:text-fg prose-strong:font-semibold
+                  prose-a:text-accent prose-a:underline prose-a:underline-offset-2"
+              >
+                {m.content ? (
+                  <ReactMarkdown
+                    remarkPlugins={[remarkGfm]}
+                    components={{
+                      a: ({ href, children }) => (
+                        <a href={href} target="_blank" rel="noopener noreferrer">
+                          {children}
+                        </a>
+                      ),
+                    }}
+                  >
+                    {m.content}
+                  </ReactMarkdown>
+                ) : sending ? (
+                  // Thinking state — the model is generating but nothing has
+                  // streamed back yet. A flashing word + bouncing dots so the
+                  // user knows their message landed and an answer is coming.
+                  <span className="inline-flex items-center gap-2 text-muted">
+                    <span className="animate-pulse">Thinking</span>
+                    <TypingDots />
+                  </span>
+                ) : null}
+              </div>
+              {/* Copy the answer as plain text — the "let me copy this easily"
+                  ask. Shown once an answer has fully streamed in. */}
+              {m.content && !(sending && i === messages.length - 1) && (
+                <button
+                  type="button"
+                  onClick={() => copyAnswer(i, m.content)}
+                  className="mt-2 text-sm text-muted underline-offset-2 hover:text-accent hover:underline"
                 >
-                  {m.content}
-                </ReactMarkdown>
-              ) : sending ? (
-                <span className="text-muted">…</span>
-              ) : null}
+                  {copiedIndex === i ? "Copied" : "Copy"}
+                </button>
+              )}
             </div>
           ),
         )}
       </div>
 
       <div className="sticky bottom-0 bg-bg pb-4 pt-2">
+        {(recording || transcribing) && (
+          // Mic state line — always tell the user where we are: capturing their
+          // voice, or turning it into text. Without this the wait feels broken.
+          <div className="mb-2 flex items-center gap-2 px-2 text-sm text-muted">
+            {recording ? (
+              <>
+                <span className="h-2 w-2 animate-pulse rounded-full bg-red-600" />
+                <span>Recording… tap the mic to stop</span>
+              </>
+            ) : (
+              <>
+                <span className="animate-pulse">Transcribing</span>
+                <TypingDots />
+              </>
+            )}
+          </div>
+        )}
         <div className="flex items-end gap-2 rounded-2xl border border-border bg-surface p-2">
           <textarea
             ref={inputRef}
@@ -240,7 +336,7 @@ export default function Chat() {
             title={recording ? "Stop recording" : "Speak"}
             className={
               recording
-                ? "flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-white"
+                ? "flex h-10 w-10 animate-pulse items-center justify-center rounded-full bg-red-600 text-white ring-2 ring-red-300"
                 : "flex h-10 w-10 items-center justify-center rounded-full border border-border text-accent disabled:opacity-50"
             }
           >
@@ -270,7 +366,7 @@ export default function Chat() {
           </button>
           <button
             type="button"
-            onClick={send}
+            onClick={() => send()}
             disabled={sending || input.trim().length === 0}
             className="flex h-10 items-center rounded-full bg-accent px-4 font-medium text-white disabled:opacity-50"
           >
