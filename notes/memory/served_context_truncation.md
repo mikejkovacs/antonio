@@ -30,7 +30,15 @@ claiming Antonio "can answer X today." For Passport: TPR-no-upfront, no-carryove
 DSO-(not-DTC)-eligibility ARE served; the **hardship advance** and the **receipt format / invoice-number
 rule** are NOT (truncated) — so they need a served path before the model can surface them.
 
-**STATUS — IMPLEMENTED locally 2026-06-24 (golden run BATCHED/pending, not yet shipped).** All four
+**STATUS — IMPLEMENTED + VALIDATED + SHIPPED 2026-06-24.** Pushed to origin/main; affected-subset golden
+run (low-cost approach) done 2026-06-24: 10 scenarios covering the Passport-direct change (39 spend, 40
+payee) + the other un-truncated programs (FMHC 15, Enhanced Respite 17, DSO gate 2, RDSP value 12) + the
+length-sensitive ones (landscape 16, comparison-table 35, value preview 37, brevity 41). **9 PASS / 1 FAIL,
+~$3.78, 0 errors. ZERO content regressions** — the lone fail (Test 12) is content-clean (RDSP + carry-forward
+correct) and trips only the pre-existing VC-4 "honest"-framing tic (the F8 target, ~12-17% baseline residual,
+unrelated to this change). No verbosity drift (lengths well under the guards). Full 41-suite regression gate
+NOT separately run — the affected-subset is the validation per [[gated-opus-run-approval]]. The implementation:
+All four
 `COMPACT_TRUNCATE` caps raised to safety ceilings above each field's live max (program_mechanics 650→4000,
 funding_period_rules 500→1000, diagnosis_gate_notes 400→800, typical_annual_value_notes 350→900); added
 `report_compact_truncations()` → stderr warning on regenerate (reports clean now); enriched the Passport

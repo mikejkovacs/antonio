@@ -237,11 +237,12 @@ discussion below.
 ## Follow-ups
 - [x] *(Data, researched 2026-06-24)* carryover — **VERIFIED our data correct, no change** (extended
       deadline, not carryover). DSO/DTC — **VERIFIED our data correct, no change** (SIPDDA, no DTC).
-- [x] *(Data, IMPLEMENTED locally 2026-06-24 — golden run BATCHED/pending)* enriched Passport
-      `program_mechanics` SUPPORTING DOCUMENTS with the eClaim **accepted formats** + **invoice-number-or-'Y'**
-      rule, AND raised all four `COMPACT_TRUNCATE` caps so the full Passport operational layer (receipts,
-      advances, pre-approval) is now SERVED (+~3.8K tokens / <2%), plus a truncation-visibility check.
-      Validated (validate_data ✅, artifacts-in-sync ✅, content confirmed in the served compact). **The paid
-      golden regression run is owner-gated and deferred to the next cycle** — not yet validated by golden.
+- [x] *(Data, IMPLEMENTED + VALIDATED + SHIPPED 2026-06-24)* enriched Passport `program_mechanics`
+      SUPPORTING DOCUMENTS with the eClaim **accepted formats** + **invoice-number-or-'Y'** rule, AND raised
+      all four `COMPACT_TRUNCATE` caps so the full Passport operational layer (receipts, advances, pre-approval)
+      is now SERVED (+~3.8K tokens / <2%), plus a truncation-visibility check. Pushed to origin/main.
+      **Affected-subset golden run (low-cost): 9 PASS / 1 FAIL, ~$3.78, 0 regressions** — the lone fail is the
+      pre-existing honest-tic (content-clean), unrelated; Passport scenarios 39/40 pass with the new content.
+      Now the hardship **advance** + the **receipt 'Y' rule** ARE served — immediate wins 6 & 7 are live.
 - [ ] *(JTBD)* socialize **B6** + the **action-taking layer** with the owner for sequencing.
 - [ ] Thank Sally; this is an open, willing channel for more Passport detail.
