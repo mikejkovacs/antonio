@@ -271,7 +271,7 @@ export default function Chat() {
             type="button"
             onClick={() => send()}
             disabled={sending || input.trim().length === 0}
-            className="flex h-10 cursor-pointer items-center rounded-full bg-accent px-4 font-medium text-white transition hover:brightness-95 disabled:cursor-default disabled:opacity-50"
+            className="flex h-10 cursor-pointer items-center rounded-full bg-accent px-4 font-medium text-white transition-colors enabled:hover:bg-[#264c50] disabled:cursor-default disabled:opacity-50"
           >
             Send
           </button>
