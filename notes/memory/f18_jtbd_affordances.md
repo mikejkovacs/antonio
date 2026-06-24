@@ -13,11 +13,20 @@ The roadmap **F18** (first JTBD-mapped UI surface beyond the chat box). Lives in
 All in `web/components/Chat.tsx`. **Pure UI through the existing `/api/chat` path — no served-prompt or
 Layer 1 change → not golden-gated** ([[store-only-vs-served-gate]]). The tiles ship product-authored opener
 messages, but they're ordinary user turns over the unchanged context.
-- **Empty-state starter tiles** — 4 first-person, caregiver-warm, deliberately *thin* openers mapped to
-  top-tier jobs (A1/B2/B4/A2). Tap → sends as the first message → tiles vanish once a conversation starts.
-  The four titles: "We just got a diagnosis — where do I start?" · "I heard about a benefit — can we get it
-  too?" · "Can you check we're not missing anything?" · "My child is turning 18 — what should we plan for?"
-  Meets "awareness precedes navigation" + the forwardable-link/shareability driver.
+- **Empty-state starter tiles** — first-person, caregiver-warm, deliberately *thin* openers (no em dashes —
+  owner: caregivers aren't used to them; use periods/commas). Tap → sends as the first message → tiles
+  vanish once a conversation starts. Meets "awareness precedes navigation" + the forwardable-link driver.
+  **Final 8 (owner-curated 2026-06-24; may trim later):** A1 "We just got a diagnosis. Where do we start?" ·
+  B2 "I heard about a benefit. Can we get that too?" · B4 "Can you check we're not missing any benefits?" ·
+  A2 "My child is turning 18. What should we plan for?" · B3+N1 "I have a doctor's appointment about the
+  Disability Tax Credit. What should I ask?" · D2/N3 "What can we do safely without affecting ODSP
+  payments?" · N1 "Help me with answers for a form about my child." (guide-only, NO upload/fill promise —
+  F15 "guide" rung; upload+fill is the deferred form-help build) · B6 "I'm managing Passport funding. What
+  does and doesn't qualify?" (answerable from Layer 1's 82-row spend catalog). All 8 work today off
+  conversation context, no prompt change, not golden-gated. Layout: `grid-cols-1` (mobile stack) →
+  `sm:grid-cols-2` → `lg:grid-cols-4` (2 rows of 4 on laptop); tuned compact (text-sm/leading-snug/gap-2.5/
+  rounded-xl) within the max-w-3xl chat column — known-tight, owner OK to start. Open lever if too crammed:
+  widen the tile band beyond 768px on large screens.
 - **State indicators** (were missing/static; owner flagged as critical): recording = red pulsing dot +
   "Recording… tap the mic to stop" + pulsing red stop button; transcribing = pulsing "Transcribing" +
   bouncing dots; thinking = pulsing "Thinking" + bouncing dots while the model generates.

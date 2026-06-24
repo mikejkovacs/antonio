@@ -13,10 +13,14 @@ type Message = { role: "user" | "assistant"; content: string };
 // blank box into a map of what Antonio can help with. Tapping one sends it as
 // the first message; the tiles then disappear for the rest of the conversation.
 const STARTERS: { job: string; text: string }[] = [
-  { job: "A1", text: "We just got a diagnosis — where do I start?" },
-  { job: "B2", text: "I heard about a benefit — can we get it too?" },
-  { job: "B4", text: "Can you check we're not missing anything?" },
-  { job: "A2", text: "My child is turning 18 — what should we plan for?" },
+  { job: "A1", text: "We just got a diagnosis. Where do we start?" },
+  { job: "B2", text: "I heard about a benefit. Can we get that too?" },
+  { job: "B4", text: "Can you check we're not missing any benefits?" },
+  { job: "A2", text: "My child is turning 18. What should we plan for?" },
+  { job: "B3", text: "I have a doctor's appointment about the Disability Tax Credit. What should I ask?" },
+  { job: "D2", text: "What can we do safely without affecting ODSP payments?" },
+  { job: "N1", text: "Help me with answers for a form about my child." },
+  { job: "B6", text: "I'm managing Passport funding. What does and doesn't qualify?" },
 ];
 
 // Three softly-bouncing dots, staggered. Used wherever we signal an in-progress
@@ -222,14 +226,14 @@ export default function Chat() {
             <p className="mb-3 text-sm text-muted">
               Not sure where to begin? Tap one of these:
             </p>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
               {STARTERS.map((s) => (
                 <button
                   key={s.text}
                   type="button"
                   onClick={() => send(s.text)}
                   disabled={sending || !threadId}
-                  className="rounded-2xl border border-border bg-surface px-4 py-3 text-left text-fg transition-colors hover:border-accent disabled:opacity-50"
+                  className="rounded-xl border border-border bg-surface px-3 py-2.5 text-left text-sm leading-snug text-fg transition-colors hover:border-accent hover:bg-surface disabled:opacity-50"
                 >
                   {s.text}
                 </button>
