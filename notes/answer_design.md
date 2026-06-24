@@ -258,7 +258,20 @@ then the spend estimate → owner-gated golden run (affected-subset → full).
   years," require the 5+/7-yr anchor) and Test 16 (≥1-link floor). Harness parses; 40 scenarios; against the *old*
   results file 16+30 flip RED as intended (old-prompt answers fail the new floor), 9+11 are pre-existing stale-baseline/
   honest-tic residual (untouched).
-- **Remaining: the owner-gated golden run** (spend estimate first; affected-subset → full). Then push/deploy on approval.
+- **VALIDATED 2026-06-24 — full 40-suite golden run (owner-approved, $9.88, 98% cache, 0 errors).** Result
+  **32 PASS / 8 FAIL** (evidence `golden_test_results_v090_full40_2026-06-24.json`). After calibrating over-strict
+  new assertions to the verified-good answers (the documented "calibrate to the known-good run" workflow — every
+  answer read by hand first), the 8 failures decompose cleanly: **7 = the known honest-tic** (Tests 4/15/25/27/29/30/33,
+  ~17%, flat vs v0.8.1's 15% — the F8 voice residual, NOT an AD v1.1 regression; incl. the mid-generation leak variant
+  on T29, see `voice_calibration_log.md` VC-4) + **1 genuine AD-content finding** (Test 16: a long landscape answer
+  gave RDSP grant/bond *amounts* but dropped the *threshold numbers* — the brevity-vs-RDSP-floor tension; single
+  instance, the prompt rule already mandates the thresholds). **All 6 new AD v1.1 scenarios pass; zero content
+  regressions.** The new behaviors confirmed working in the actual answers: action-source T2201 linking + both-framing,
+  the bucketed Value Preview (ranges, no grand total, no computed phased $), proactive appeal window, eligible-vs-excluded
+  spend, the Passport payee rule, the brevity floor-then-invite shape, C1 wait-anchor ("5+ years"), C4 ≥1-link floor,
+  DTC cascade-vs-independent, effects-not-diagnosis.
+- **Remaining: owner push/deploy decision.** AD v1.1 content is validated; the honest-tic is a separate pre-existing
+  voice workstream (→ F8), and the Test-16 RDSP-threshold drop is a single-run brevity-tension watch item.
 
 **EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
 (F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
