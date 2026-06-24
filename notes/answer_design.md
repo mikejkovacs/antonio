@@ -302,6 +302,16 @@ cycle on top of validated v0.9.0, doing A + B + D and explicitly NOT C:
 **EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
 (F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
 
+### AD v1.2 — candidates queued (2026-06-24, not started)
+
+- **Broaden in-answer discovery to the FULL audit gate-set** — today the Discovery section wires only the *top-tier*
+  priority shortlist (province → age+documentation → DTC/DSO/ODSP → income, the P1 of `question_priority_ranking.md`).
+  It does **not** reason against the fuller `question_map_audit.md` gate-set (e.g. **G1 post-secondary enrollment**
+  for BSWD/CSG; **G2 housing-need** for the ~24 means-tested local housing/rec programs). v1.2 candidate: have the
+  model probe these situationally too — buildable now, no accounts needed, testable with golden scenarios. (Distinct
+  from the *persistent* map-filling, which is Layer 2 / F6 — see [[question-design-architecture]].)
+- **Honest-tic + opening register** remain **F8 enforcement targets**, not prose items — don't re-litigate in prose.
+
 ---
 
 ## The core tension

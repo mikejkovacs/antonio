@@ -234,3 +234,37 @@ was a changelog misread; the AD baseline is v0.8.1, next cycle = AD v1.1. Kickof
 frozen v0.7 prompt now. Capture and decide first. Relates to [[reliability-over-polish]],
 [[mvp-validation-criteria]] (Trust/precision), [[caregiver-warm-nurse-tone]], [[beta-calls-first-learnings]],
 [[future-roadmap-doc]] (F7).
+
+---
+
+**AD v1.1 SHIPPED & VALIDATED + the v0.9.1 voice/proactivity follow-on (2026-06-23/24).** The gated Phase-3 cycle
+ran end-to-end: review → owner include/exclude → implement → owner-gated golden run → push. Two prompt versions
+landed and are **live on origin/main**:
+- **v0.9.0 (= AD v1.1):** store-only→served data wiring (action_url/windows/funding-rules/mechanics + the 82-row
+  fund_spend_catalog + data-derived schema counts), navigator local_resources rows, 2 Passport interaction rows
+  (new `eligibility_rule` enum), and the answer-design rules — URL/action-source surfacing (≥1-link floor + ~5
+  ceiling + action-vs-explainer both-framing), wait-anchor (C1), held-figures (C3), the operational-layer batch
+  (D5/7/8/9/15/17), the **Value Preview** (range-only, no grand total, no computed phased $), DTC cascade-vs-
+  independent, education-not-gating (D4). Full 40-suite: 32/8, all 8 fails = honest-tic + 1 RDSP drop. Validated.
+- **v0.9.1 (voice/proactivity tuning, owner A+B+D, NOT C):** **(A)** the opening register — situation-and-pivot,
+  not emotional mirror ([[caregiver-warm-nurse-tone]]; banned opener + a 3rd pre-send scan). **(B)** the
+  **proactivity THREE-BUCKET model** (the durable principle from this cycle): each adjacent benefit is *applicable*
+  (state it) / *inapplicable* (silent, or why-not) / **uncertain** (hinges on a fact we lack → **DON'T name the
+  speculative program; invite the gating fact with an open, non-leading question** — e.g. "tell me more about her
+  situation / any diagnoses," never "have you looked at OAP?" or "does she have autism?"). Resolves the
+  precision-vs-proactivity tension by *eliciting* the missing fact rather than guessing; applies invite-to-expand
+  even on narrow queries. New scenario 42. **(D)** RDSP-floor guardrail (ranges/brevity never compress away the
+  grant/bond thresholds). Full 41-suite: **36/5, all 5 fails = honest-tic; zero content failures/regressions; A/B/D
+  all landed.** Validated + pushed.
+- **Two deferred items now logged (don't lose):** **(1) honest-tic + opening register → F8 enforcement targets**
+  (prose/scan only partially land deep voice tics — the honest-tic plateaus ~12-17%; the golden guards we wrote ARE
+  the F8 spec/eval; see roadmap F8 + `voice_calibration_log.md` VC-4 + [[pre-send-check-over-prose]]). **(2) AD v1.2
+  CANDIDATE:** broaden in-answer discovery to reason against the **full audit gate-set** (`question_map_audit.md` —
+  e.g. post-secondary enrollment, housing-need), not just the top-tier priority shortlist now wired. Buildable
+  without accounts; logged in `answer_design.md`.
+- **2.9 capacity 3×3+HCCA grid + 2.10 curated "common challenges" field stay DEFERRED to the roadmap parking lot**
+  (data-thin / needs a knowledge field). Ledger: `answer_design.md` → "AD v1.1 — the gated include/exclude review."
+- **Question-priority mechanism today:** the live prompt does NOT consult `question_priority_ranking.md` at runtime
+  (it's a design artifact, not served); its top-tier *conclusion* is distilled into the Discovery section as prose,
+  and that guides per-turn asking via in-context reasoning (top-tier only, hand-synced snapshot). The long-term
+  mechanism = [[question-design-architecture]].
