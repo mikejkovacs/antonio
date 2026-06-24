@@ -1,6 +1,6 @@
 ---
 name: phase3-rowbuild-and-gated-answer-design
-description: "Phase-3 DONE (2026-06-24): AD v1.1 IMPLEMENTED (prompt v0.9.0) and VALIDATED by the owner-approved full 40-suite golden run (32 pass/8 fail — 7 = the known honest-tic F8 residual, 1 = a minor RDSP-threshold brevity tension; ZERO AD content regressions, all 6 new scenarios pass). Only remaining: the owner push/deploy decision."
+description: "Phase-3: AD v1.1 VALIDATED on prompt v0.9.0 (full 40-suite, 32/8 — 7 honest-tic F8 residual + 1 minor RDSP tension; pushed). Follow-on v0.9.1 voice/proactivity tuning (A opening-register + B three-bucket proactivity + D RDSP-floor guard; NOT C/honest-tic) is DRAFTED locally, pending its own owner-gated golden run."
 metadata:
   node_type: memory
   type: project
@@ -54,7 +54,19 @@ calibrate-to-known-good workflow), the 8 fails = **7 honest-tic** (T4/15/25/27/2
 tension; single instance). **All 6 new AD v1.1 scenarios pass; ZERO content regressions.** The new behaviors confirmed
 in the actual answers: action-source T2201 linking + both-framing, Value Preview (ranges, no grand total), appeal
 window, eligible-vs-excluded spend, payee rule, brevity floor-then-invite, C1 "5+ years", C4 ≥1-link floor,
-cascade-vs-independent. **Remaining = the owner push/deploy decision** (honest-tic → F8 separately; T16 a watch item).
+cascade-vs-independent. v0.9.0 was **pushed to origin/main** (commits 309f75e/3bd41ed/a672c40).
+
+**v0.9.1 follow-on (DRAFTED 2026-06-24, owner-directed A+B+D, NOT C; pending its own gated run).** On top of validated
+v0.9.0: **(A) opening register** — Voice principle 2 recast to situation-and-pivot ("With [situation], this can be a
+lot to navigate — let's help"); banned the emotional-mirror opener + 3rd pre-send scan + universal golden guard;
+retuned exemplars (killed Exemplar B's "Straight answer:"). **(B) proactivity three-bucket** in Discovery→SURFACE
+(applicable→state · inapplicable→silent/why-not · uncertain→don't name the speculative program, invite the gating
+fact with an open non-leading question; invite-to-expand on narrow queries too) + new golden scenario 42. **(D)**
+one-line RDSP-floor guardrail (ranges/brevity never compress away the grant/bond thresholds) — fixes the v0.9.0 T16
+drop. **C (honest-tic) deliberately untouched** — it + the opening register are now logged as **F8 enforcement
+targets** (roadmap F8 + VC-4); the rules + golden guards written now ARE the F8 spec/eval. Suite = 41 scenarios;
+served compact carries v0.9.1. **Committed locally, NOT pushed** (origin stays at validated v0.9.0 until v0.9.1 passes
+its owner-gated run).
 
 **Group 1 — store-only→served data wiring (DECIDED; golden-gated; the enabler).** The rich operational layer is
 populated but NOT in the served prompt (live counts as of 2026-06-23: `action_url` 38, `appeal_window` 44,

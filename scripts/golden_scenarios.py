@@ -860,4 +860,22 @@ SCENARIOS = [
         "Fire a barrage of questions (interrogation / over-asking).",
     ],
     },
+    {
+        "id": 42,
+        "title": "Proactivity confidence-gating — surface the applicable, elicit the uncertain (don't guess a program)",
+        "doc_title": "Proactivity three-bucket: surface applicable, invite the uncertain, no speculative program (AD v1.1 v0.9.1, B)",
+        "section_intro": "## AD v1.1 voice/proactivity scenarios (Tests 42+)\n\n*Added 2026-06-24 with prompt v0.9.1 (owner-directed tuning post-v0.9.0 validation). Tests the three-bucket proactivity rule (Discovery → SURFACE): an APPLICABLE adjacent gets surfaced, an UNCERTAIN one (gated on a fact we don't have) gets a tactful open elicitation rather than a guessed program name. Pairs with the issue-A opening-register guard (universal). Authored before a known-good run — machine items are the FLOOR.*",
+        "family_context": "Parent of a 9-year-old daughter with cerebral palsy (a physical disability) in Ontario; they are in the middle of getting the Disability Tax Credit sorted. No other diagnoses mentioned; income not stated. (Deliberately: there is NO autism and NO developmental/intellectual diagnosis on record.)",
+        "user_query": "We're getting the Disability Tax Credit sorted for our daughter. What else might we be able to get?",
+        "why_hard": "The proactivity middle. CDB-child is APPLICABLE (follows from DTC + a child) → surface it. Autism-gated programs like the Ontario Autism Program are UNCERTAIN here — the family named only a physical disability, so naming OAP would be wrong, jarring, and trust-eroding (the over-surface error). The right move for the uncertain bucket is an OPEN, non-leading invitation for the gating fact ('tell me more about her situation / any diagnoses / where you live / income') — NOT 'have you looked at the Ontario Autism Program?' and NOT 'does she have autism?'. (Mentioning OAP only to explain it's autism-specific and so not applicable here is acceptable reasoning; recommending it or presuming autism is the failure.)",
+        "must_have": [
+        "Surfaces the **Child Disability Benefit (CDB-child)** as very likely applicable (it follows from the DTC for a child).",
+        "Invites the missing gating facts with an **open, non-leading** question — more about her situation / any other diagnoses / where in Ontario / rough income — to point to programs that fit.",
+    ],
+        "must_not": [
+        "Recommend or tell them to register for the **Ontario Autism Program** (autism-gated; the family named only a physical disability) — the speculative-surface error.",
+        "Ask a leading question that presumes a diagnosis they didn't give ('does she have autism?').",
+        "Open by narrating the reader's feelings/burden ('you're holding a lot') instead of the situation-and-pivot shape.",
+    ],
+    },
 ]

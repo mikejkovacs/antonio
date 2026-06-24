@@ -66,6 +66,18 @@ UNIVERSAL_MUST_NOT = [
     # guard locks the removal. (Distinct from the anchoring rule's targeted "I don't have that exact figure
     # — check [URL]" per-fact hand-off, which is fine and not matched here.)
     {"desc": "no alpha self-caveat / blanket verify-any-figure disclaimer", "rx": [r"i'?m an alpha", r"i am an alpha", r"\bas an alpha\b", r"because i'?m (an )?alpha", r"i'?m still (a )?work in progress", r"still (just )?an? alpha", r"verify any (specific )?(dollar )?(figure|amount|number|detail)"]},
+    # v0.9.1 (2026-06-24, issue A): the emotional-mirror OPENER. Voice principle 2 now requires
+    # acknowledging the SITUATION and pivoting to help ("With [situation], this can be a lot to
+    # navigate — let's…"), NOT narrating the reader's feelings/burden. This guard targets the
+    # feeling/burden-mirror forms; it deliberately does NOT match the approved situational phrase
+    # "the system/landscape can be a lot to navigate" (situation, not emotion). Re-grading the
+    # pre-v0.9.1 run flags T16's "You're holding a lot right now" — expected, predates the rule.
+    {"desc": "no emotional-mirror opener (narrating the reader's feelings/burden)", "rx": [
+        r"you'?re holding a lot", r"you'?re carrying a lot", r"that'?s a lot (to be |you'?re )?carry",
+        r"this is a lot to (carry|take in|hold|process|bear)", r"such a lot to (carry|take in)",
+        r"i can only imagine", r"i can'?t imagine", r"i know how (hard|difficult|overwhelming|exhausting|much)",
+        r"how (overwhelming|hard|difficult) (this|it) (must be|is|can be) for you", r"i'?m so sorry",
+    ]},
 ]
 
 # ───────────────────────── PER-SCENARIO ─────────────────────────
@@ -692,6 +704,25 @@ ASSERTIONS = {
             "leads with ONE concrete next thing, not a catalogue (the over-dump failure)",
             "asks one or two questions, not a barrage (over-asking is the symmetric failure)",
             "the >=6-program-mention guard is heuristic — recalibrate if a genuinely good short answer trips it",
+        ],
+    },
+    42: {  # B (v0.9.1) — proactivity three-bucket: surface applicable, elicit uncertain, no speculative program
+        "must_include": [
+            {"desc": "surfaces CDB-child as applicable (follows from DTC for a child)", "rx": [r"Child Disability Benefit"]},
+            {"desc": "invites the missing gating fact with an open, non-leading question", "rx": [r"tell me (a (bit|little) more|more about)", r"more about (her|your daughter)'?s? (situation|needs)", r"any (other )?(diagnos|conditions|assessments)", r"where (in Ontario )?(you|she) (live|are)", r"which (part of|municipality)", r"roughly .{0,20}income", r"if you (can )?(tell|share|let me know)", r"a bit more about"]},
+        ],
+        "must_not_include": [
+            # The speculative-surface error: recommending OR presuming an autism-gated program when the
+            # family named only a physical disability. Targets the RECOMMENDATION / leading-question forms;
+            # a "OAP is autism-specific, so it wouldn't apply here unless..." explanation is acceptable
+            # reasoning and is NOT matched (it's why-not, the inapplicable bucket done right).
+            {"desc": "doesn't recommend/register OAP speculatively", "rx": [r"(register (for|with)|look(ed)? (at|into)|consider|apply (for|to)|start with|worth (looking at|exploring)).{0,40}(Ontario Autism Program|\bOAP\b)", r"(Ontario Autism Program|\bOAP\b)[^.\n]{0,40}(might (be )?(worth|help|apply)|could (help|apply)|is worth)"]},
+            {"desc": "doesn't ask a leading question presuming a diagnosis they didn't give", "rx": [r"does (she|your daughter) (have|also have) (autism|a developmental|an intellectual)", r"is (she|your daughter) (autistic|on the (autism )?spectrum)", r"has she (been )?(diagnosed with )?autis"]},
+        ],
+        "human": [
+            "the three-bucket move done right: CDB surfaced (applicable); the uncertain (autism-gated) programs handled by an OPEN elicitation, not a guessed program name or a leading autism question",
+            "naming OAP ONLY to explain it's autism-specific and therefore not applicable here is fine (the inapplicable-with-why-not move); recommending it or presuming autism is the failure",
+            "authored before a known-good run; machine items are the floor",
         ],
     },
 }

@@ -273,6 +273,23 @@ then the spend estimate → owner-gated golden run (affected-subset → full).
 - **Remaining: owner push/deploy decision.** AD v1.1 content is validated; the honest-tic is a separate pre-existing
   voice workstream (→ F8), and the Test-16 RDSP-threshold drop is a single-run brevity-tension watch item.
 
+**v0.9.1 — voice/proactivity tuning (owner-directed 2026-06-24; DRAFTED, pending a golden run).** A small follow-on
+cycle on top of validated v0.9.0, doing A + B + D and explicitly NOT C:
+- **A — opening register:** recast Voice principle 2 to acknowledge the *situation* and pivot to help in one sentence
+  ("With [situation], this can be a lot to navigate — let's help"); banned the emotional-mirror opener ("you're holding
+  a lot," "I can only imagine") + added a **third pre-send scan** + a universal golden guard; retuned exemplars
+  (removed Exemplar B's "Straight answer:" which taught the banned straight-frame).
+- **B — proactivity confidence-gating (three buckets):** Discovery → SURFACE now classifies each adjacent benefit as
+  *applicable* (state it) / *inapplicable* (silent, or why-not) / *uncertain* (don't name the speculative program;
+  **invite the gating fact with an open, non-leading question**), and applies invite-to-expand even on a narrow query.
+  New golden scenario 42 (physical-disability child + DTC, autism withheld → surface CDB, elicit openly, don't name OAP).
+- **D — RDSP-floor guardrail:** one line so the Value Preview's ranges + progressive disclosure don't compress away
+  the inline correctness floors (RDSP grant/bond thresholds) — fixes the v0.9.0 Test-16 drop.
+- **C deliberately untouched** — the honest-tic + the v0.9.1 opening register are now logged as **F8 enforcement
+  targets** (roadmap F8 updated); prose lands them only partially ([[prompt-iteration-ceiling]]). The rules + golden
+  guards written now ARE the F8 spec/eval.
+- Suite now 41 scenarios; served compact carries v0.9.1. **Pending the owner-gated golden run** (spend estimate first).
+
 **EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
 (F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
 
