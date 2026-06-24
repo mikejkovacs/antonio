@@ -297,8 +297,8 @@ export default function Chat() {
           )}
         </div>
         <p className="mt-1.5 text-base text-fg">
-          Helping you find and claim the support your family is entitled to in
-          Ontario.
+          Helping you find and claim the support and benefits your family is
+          entitled to in Ontario.
         </p>
       </header>
 
