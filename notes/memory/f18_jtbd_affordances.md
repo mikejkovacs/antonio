@@ -30,7 +30,16 @@ messages, but they're ordinary user turns over the unchanged context.
 - **State indicators** (were missing/static; owner flagged as critical): recording = red pulsing dot +
   "Recording… tap the mic to stop" + pulsing red stop button; transcribing = pulsing "Transcribing" +
   bouncing dots; thinking = pulsing "Thinking" + bouncing dots while the model generates.
-- **Per-answer Copy button** with "Copied" feedback.
+- **Per-answer Copy button** — clipboard icon → checkmark + "Copied" on tap (success cue works on touch;
+  title/aria give a desktop hover tooltip). Copies that one answer only.
+- **Empty-vs-active composer placement** (standard LLM-chat pattern): empty state centers the composer
+  (intro line above it, 8 tiles below) vertically; on first send it **docks to the bottom** for the rest of
+  the thread; New conversation returns to centered. Composer extracted to a `renderComposer()` helper
+  rendered in either spot. Clean *switch* (not an animated glide — glide is a deliberate separate later
+  experiment, drop-if-it-doesn't-work). Centering uses the `m-auto` flex pattern (centers when it fits,
+  scrolls from top when it overflows, e.g. 8 tiles on mobile). Header ("Antonio" + subheader + divider +
+  New-conversation button) stays anchored at top; the "Start by telling me…" intro moved out of the header
+  into the centered group.
 - Verified desktop + mobile (tiles stack to 1 col) by stubbing network/mic locally — **the dev
   `.env.local` has a smoke-test `ANTHROPIC_API_KEY` that 401s, so no live Opus round-trip runs locally.**
 
