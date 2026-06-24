@@ -1,0 +1,40 @@
+---
+name: served-context-truncation
+description: "The compact/served context truncates four prose fields per row; on our richest programs the operational tails are modelled-in-store but truncated out of what the model sees. Found 2026-06-24."
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: pending
+---
+
+The served prompt is built from the **compact** artifact (`alpha_context_compact.txt`, copied to
+`web/prompt/`), which is generated from `data/*.csv` by `scripts/build_alpha_context.py --mode=compact`.
+Compact mode applies per-field length caps in `COMPACT_TRUNCATE`: **`program_mechanics` 650**,
+`funding_period_rules` 500, `diagnosis_gate_notes` 400, `typical_annual_value_notes` 350 chars
+(sentence-aware cut + " […]"). There is also a separate, untruncated **`alpha_context_full.txt`** — a
+reference dump, **NOT** what the app serves.
+
+**The trap (found 2026-06-24 via Sally W.'s Passport email):** the caps were set before the operational
+layer got rich. On our deepest-modelled programs the field overruns the cap and the **tail is dropped from
+the served prompt while still living in the store**. Passport `program_mechanics` = 3,263 chars, so only
+the first ~650 (SERVICE OPTIONS + start of PMF) is served; **SUPPORTING DOCUMENTS (receipt rules), ADVANCES
+(hardship advance), PRE-APPROVAL, MAA are truncated out** — `grep "SUPPORTING DOCUMENTS"
+alpha_context_compact.txt` → 0. The must-serve facts survive **only because** they were given their own
+dedicated `program_interactions` rows (payee exclusions, respite removal) — that rescue pattern masked how
+much of the AD v1.1 ([[phase3-rowbuild-and-gated-answer-design]]) operational investment never reaches the
+model. **"In store" ≠ "served."** This is the served-vs-store distinction of [[store-only-vs-served-gate]],
+but a *third* failure mode: a field IS in `COMPACT_FIELDS` (served) yet still silently truncated.
+
+**Practical consequence for answers:** verify against `alpha_context_compact.txt`, not the store, before
+claiming Antonio "can answer X today." For Passport: TPR-no-upfront, no-carryover/deadline, and
+DSO-(not-DTC)-eligibility ARE served; the **hardship advance** and the **receipt format / invoice-number
+rule** are NOT (truncated) — so they need a served path before the model can surface them.
+
+**Fix (logged to `notes/roadmap.md` parking lot):** raise/remove the caps — un-truncating all four fields
+across all 127 programs ≈ **+15K chars / ~+3.7K tokens** on a ~207K-token prefix (**under 2%**, cached) —
+plus a truncation-visibility check so future silent drops become a visible flag. **It's a served change →
+golden-gated** ([[gated-opus-run-approval]]); regenerate via `scripts/regenerate_artifacts.sh` and the
+CI artifacts-in-sync check enforces the committed `.txt` match. Near-term stopgap; **F1 (RAG) makes caps
+obsolete** (retrieval sends full rows). Discovery context:
+`notes/user_feedback/2026-06-24_caregiver_SallyW_passport.md`. Relates to [[data-integrity-guard]],
+[[golden-run-cost-forecasting]].

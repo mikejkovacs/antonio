@@ -202,22 +202,35 @@ carryover/deadline correction, service options/PMF/MAA mechanics. Cross-checking
 
 ---
 
-## Immediate wins — what Antonio can help with **today** (current capability)
+## Immediate wins — checked against what's actually SERVED to the model (2026-06-24)
 
-All answerable now from Layer 1 + chat, no new build:
-1. **"Can I claim X?"** — full eligible/excluded spend catalog is loaded (Uber ✅, iPad ✅, courses ✅,
+*Important: the served prompt uses the **compact** context, which truncates `program_mechanics` to 650
+chars and `funding_period_rules` to 500. I verified each item against `alpha_context_compact.txt` rather
+than assuming the full store reaches the model.*
+
+**✅ Served today — Antonio can already do these, no build:**
+1. **"Can I claim X?"** — the full eligible/excluded spend catalog is served (Uber ✅, iPad ✅, courses ✅,
    concerts within the $150/ticket cap, etc.).
-2. **The cashflow problem** — surface the **hardship advance** + **TPR (no-upfront)** option proactively.
-3. **The spreadsheet grind** — point her to **My Direct Plan**, which exists to do what she does by hand.
-4. **Don't-lose-money** — explain the claim-submission **deadline** and the receipt rules (accepted
-   formats incl. PDF/JPEG, no credit-card slips) so nothing is rejected or lost.
-5. **The 'Y' workaround (NEW, verified)** — her single most concrete friction is hunting for invoice
-   numbers on faded movie tickets / numberless concert tickets. eClaim's rule: *if there's no
-   invoice/receipt number, just enter 'Y'.* She appears not to know this — a direct, today, time-saving fix.
-6. **Clarify eligibility** — Passport flows from the **DSO eligibility letter** (functional assessment),
-   not the DTC.
-7. **Clarify the "carryover"** — the recent change is an *extended submission deadline* (12 months after
-   fiscal year-end), not cross-year carryover; the expense still charges to the year it was delivered.
+2. **TPR (no-upfront) option** — `SERVICE OPTIONS (2)` is within the first 650 chars and IS served ("bills
+   Passport directly, so you do not pay upfront") — a real answer to her cashflow point.
+3. **Carryover/deadline clarification** — `funding_period_rules` serves "No carryover… 12-month deadline…"
+   within its 500-char window, so Antonio can correct the carryover misread.
+4. **Eligibility = DSO functional assessment, not DTC** — DSO's SIPDDA gate is served.
+5. **My Direct Plan** — point her to MDP (it exists to do her manual spreadsheet tracking).
+
+**❌ NOT served today (truncated out — would need a data change to surface):**
+6. **The hardship ADVANCE** — sits at char ~1,396 of `program_mechanics`, past the 650 cut → **not in the
+   served prompt.** (I'd wrongly listed it as an immediate win; corrected.) It's the *other* real answer to
+   her cashflow point, currently unreachable by the model.
+7. **The receipt format + invoice-number-'Y' rule** — `SUPPORTING DOCUMENTS` is at char ~1,203 → **not
+   served.** So the verified 'Y' workaround is something *we* can tell Sally directly, but **Antonio can't
+   surface it** until it's put on a served path. This is the real subject of the proposed data change below.
+
+→ **Headline finding:** much of the operational layer we modeled for AD v1.1 (supporting-docs, advances,
+pre-approval, MAA) lives in the store but is **truncated out of the served prompt** — only the first ~650
+chars of a 3,263-char field reach the model. The must-serve bits (payee exclusions, respite removal)
+survive *only* because they were given dedicated, untruncated `program_interactions` rows. See the data
+discussion below.
 
 ---
 

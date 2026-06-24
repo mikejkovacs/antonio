@@ -141,6 +141,19 @@ bounds.
   areas as program routing metadata so "where *exactly* do I send the form?" is pinpoint, not generic.
   Today covered by `contact_url` + `local_resources`; only SSAH/ACSD is generic. (→ likely folds into
   F5/F4.) Source: `notes/region_structure_audit.md`.
+- **Served-context truncation review (`COMPACT_TRUNCATE`)** — *(surfaced 2026-06-24, Sally W. Passport
+  email.)* The compact/served context truncates four prose fields per row (`program_mechanics` 650,
+  `funding_period_rules` 500, `diagnosis_gate_notes` 400, `typical_annual_value_notes` 350). Caps set
+  before the operational layer got rich → on our deepest-modelled programs the tails fall off the served
+  prompt: e.g. Passport `program_mechanics` is 3,263 chars, so SUPPORTING DOCUMENTS (receipts), ADVANCES
+  (hardship advance), pre-approval, MAA are **modelled in the store but truncated out of what the model
+  sees** (only the must-serve bits survive — payee exclusions / respite removal — *because* they were
+  given dedicated `program_interactions` rows). **Fix:** raise/remove the caps (un-truncating all four
+  across all 127 programs ≈ **+15K chars / ~+3.7K tokens** on a ~207K prefix — under 2%) + add a
+  truncation-visibility check so silent drops become a visible flag. **It's a served change → golden-gated.**
+  A near-term stopgap that **F1 (RAG) makes obsolete** — retrieval sends full rows, so caps disappear as a
+  concept. Source: `notes/user_feedback/2026-06-24_caregiver_SallyW_passport.md`; memory
+  [[served-context-truncation]].
 - **Drug formulary / device-list integration** — the one external-data category that could touch
   *answer-grounding* (ODB formulary, ADP device categories). (→ a candidate inside F5.)
 - **Zero-cost mock evals** — **promoted to F14** (eval harness upgrade — low-cost, regular evals).
