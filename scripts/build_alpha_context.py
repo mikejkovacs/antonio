@@ -93,12 +93,20 @@ COMPACT_FIELDS = {
     # already small and every field is reasoning-relevant.
 }
 
-# Long-text fields we truncate aggressively in compact mode.
+# Long-text prose fields, capped in compact mode as a safety ceiling (not a
+# squeeze). Raised 2026-06-24: the old caps predated the AD v1.1 operational
+# layer and were silently truncating the tails of our richest programs out of
+# the SERVED prompt (e.g. Passport program_mechanics = 3,263 chars vs a 650 cap
+# → SUPPORTING DOCUMENTS / ADVANCES / pre-approval never reached the model; see
+# memory served-context-truncation). Ceilings now sit comfortably above the
+# longest live value per field (full coverage today, ~+3.7K tokens / <2% of the
+# prefix) and report_compact_truncations() flags anything that overruns again.
+# F1/RAG retires caps entirely (retrieval sends full rows).
 COMPACT_TRUNCATE = {
-    "diagnosis_gate_notes": 400,
-    "typical_annual_value_notes": 350,
-    "funding_period_rules": 500,
-    "program_mechanics": 650,
+    "diagnosis_gate_notes": 800,        # live max 644 (prog_iep)
+    "typical_annual_value_notes": 900,  # live max 736 (prog_rdsp)
+    "funding_period_rules": 1000,       # live max 745 (prog_passport_baseline)
+    "program_mechanics": 4000,          # live max ~3,263 (prog_passport_*)
 }
 
 # Truncation applied only to the local_resources block (keeps the provider
@@ -114,6 +122,22 @@ def header(title: str) -> str:
 
 def read_file(path: Path) -> str:
     return path.read_text(encoding="utf-8")
+
+
+def report_compact_truncations() -> list:
+    """Flag any program field that still exceeds its COMPACT_TRUNCATE cap, so a
+    silent drop from the SERVED context becomes a visible warning rather than
+    quiet data loss (the 2026-06-24 finding: rich program_mechanics was being
+    truncated out of the served prompt). Returns a list of
+    (program_id, field, length, cap) tuples."""
+    flagged = []
+    with (ROOT / "data" / "programs.csv").open(encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            for field, cap in COMPACT_TRUNCATE.items():
+                v = row.get(field, "") or ""
+                if len(v) > cap:
+                    flagged.append((row.get("program_id", "?"), field, len(v), cap))
+    return flagged
 
 
 def truncate_field(value: str, max_chars: int) -> str:
@@ -522,6 +546,22 @@ def main():
         f"\nAssembled alpha context ({args.mode} mode): "
         f"{len(output):,} chars (~{len(output)//4:,} tokens estimated)\n"
     )
+
+    if args.mode == "compact":
+        flagged = report_compact_truncations()
+        if flagged:
+            sys.stderr.write(
+                f"⚠ TRUNCATION WARNING: {len(flagged)} program field(s) exceed their "
+                f"COMPACT_TRUNCATE cap and are being cut from the SERVED context:\n"
+            )
+            for pid, field, length, cap in flagged:
+                sys.stderr.write(f"    {pid}.{field}: {length} chars > cap {cap}\n")
+            sys.stderr.write(
+                "  Raise the cap in COMPACT_TRUNCATE (or move the must-serve facts to a "
+                "dedicated row) — see memory served-context-truncation.\n"
+            )
+        else:
+            sys.stderr.write("Truncation check: no program field exceeds its COMPACT_TRUNCATE cap.\n")
 
 
 if __name__ == "__main__":
