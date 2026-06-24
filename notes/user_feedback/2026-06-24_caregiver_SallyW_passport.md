@@ -237,8 +237,11 @@ discussion below.
 ## Follow-ups
 - [x] *(Data, researched 2026-06-24)* carryover — **VERIFIED our data correct, no change** (extended
       deadline, not carryover). DSO/DTC — **VERIFIED our data correct, no change** (SIPDDA, no DTC).
-- [ ] *(Data, PROPOSED — gated)* enrich Passport `program_mechanics` SUPPORTING DOCUMENTS with the
-      eClaim **accepted formats** (png/jpg/jpeg/bmp/gif/tiff/pdf) + the **invoice-number-or-'Y'** rule.
-      Served field → golden-gated; recommend **batching into the next golden cycle**, not a standalone run.
+- [x] *(Data, IMPLEMENTED locally 2026-06-24 — golden run BATCHED/pending)* enriched Passport
+      `program_mechanics` SUPPORTING DOCUMENTS with the eClaim **accepted formats** + **invoice-number-or-'Y'**
+      rule, AND raised all four `COMPACT_TRUNCATE` caps so the full Passport operational layer (receipts,
+      advances, pre-approval) is now SERVED (+~3.8K tokens / <2%), plus a truncation-visibility check.
+      Validated (validate_data ✅, artifacts-in-sync ✅, content confirmed in the served compact). **The paid
+      golden regression run is owner-gated and deferred to the next cycle** — not yet validated by golden.
 - [ ] *(JTBD)* socialize **B6** + the **action-taking layer** with the owner for sequencing.
 - [ ] Thank Sally; this is an open, willing channel for more Passport detail.

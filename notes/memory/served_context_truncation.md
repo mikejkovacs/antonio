@@ -30,7 +30,17 @@ claiming Antonio "can answer X today." For Passport: TPR-no-upfront, no-carryove
 DSO-(not-DTC)-eligibility ARE served; the **hardship advance** and the **receipt format / invoice-number
 rule** are NOT (truncated) — so they need a served path before the model can surface them.
 
-**Fix (logged to `notes/roadmap.md` parking lot):** raise/remove the caps — un-truncating all four fields
+**STATUS — IMPLEMENTED locally 2026-06-24 (golden run BATCHED/pending, not yet shipped).** All four
+`COMPACT_TRUNCATE` caps raised to safety ceilings above each field's live max (program_mechanics 650→4000,
+funding_period_rules 500→1000, diagnosis_gate_notes 400→800, typical_annual_value_notes 350→900); added
+`report_compact_truncations()` → stderr warning on regenerate (reports clean now); enriched the Passport
+receipt rule (formats + invoice-number-or-'Y'). validate_data ✅, artifacts-in-sync ✅, served compact now
+carries SUPPORTING DOCUMENTS + ADVANCES (+~3.8K tokens, ~210K total). **It's a served change → the paid
+golden regression gate is owner-gated and DEFERRED to the next cycle** ([[gated-opus-run-approval]]); watch
+the length backstops (4500/3500/3200) + Passport scenarios 38/40, and consider a new scenario locking the
+now-served advance / receipt-rule behavior. Committed locally; pending push + golden.
+
+**Original fix plan (logged to `notes/roadmap.md` parking lot):** raise/remove the caps — un-truncating all four fields
 across all 127 programs ≈ **+15K chars / ~+3.7K tokens** on a ~207K-token prefix (**under 2%**, cached) —
 plus a truncation-visibility check so future silent drops become a visible flag. **It's a served change →
 golden-gated** ([[gated-opus-run-approval]]); regenerate via `scripts/regenerate_artifacts.sh` and the
