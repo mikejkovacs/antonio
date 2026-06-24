@@ -1,6 +1,6 @@
 ---
 name: phase3-rowbuild-and-gated-answer-design
-description: "Phase-3: AD v1.1 VALIDATED on prompt v0.9.0 (full 40-suite, 32/8 — 7 honest-tic F8 residual + 1 minor RDSP tension; pushed). Follow-on v0.9.1 voice/proactivity tuning (A opening-register + B three-bucket proactivity + D RDSP-floor guard; NOT C/honest-tic) is DRAFTED locally, pending its own owner-gated golden run."
+description: "Phase-3: AD v1.1 VALIDATED on v0.9.0 (pushed) and the v0.9.1 voice/proactivity follow-on (A opening-register + B three-bucket proactivity + D RDSP-floor guard; NOT C) VALIDATED 2026-06-24 (full 41-suite, 36/5 — all 5 fails are the honest-tic F8 residual, zero content failures, A/B/D all landed). v0.9.1 committed locally; remaining = owner push decision."
 metadata:
   node_type: memory
   type: project
@@ -65,8 +65,16 @@ fact with an open non-leading question; invite-to-expand on narrow queries too) 
 one-line RDSP-floor guardrail (ranges/brevity never compress away the grant/bond thresholds) — fixes the v0.9.0 T16
 drop. **C (honest-tic) deliberately untouched** — it + the opening register are now logged as **F8 enforcement
 targets** (roadmap F8 + VC-4); the rules + golden guards written now ARE the F8 spec/eval. Suite = 41 scenarios;
-served compact carries v0.9.1. **Committed locally, NOT pushed** (origin stays at validated v0.9.0 until v0.9.1 passes
-its owner-gated run).
+served compact carries v0.9.1. **Committed locally** (commit ff67016).
+
+**v0.9.1 VALIDATED 2026-06-24 — owner-approved full 41-suite run ($10.21, 98% cache, 0 errors).** After calibrating
+the recurring narrow-regex false-fails (read each answer first): **36 PASS / 5 FAIL, and all 5 fails are the
+honest-tic** (T9/10/23/27/30, ~12%). **Zero content failures, zero regressions; A/B/D all landed:** A — 0/41
+emotional-mirror openers, the situation-and-pivot shape verbatim (T28 opening); B — T42 passes (CDB surfaced, uncertain
+bucket elicited openly, no OAP/autism presumption), T39/T40 model answers; D — T16 passes with RDSP thresholds inline.
+Evidence `golden_test_results_v091_full41_2026-06-24.json`. The honest-tic (C) + the opening register are now both
+logged as **F8 enforcement targets** (the opening-register scan WORKED first try — scan-beats-prose holds; the
+honest-tic residual is a weights problem). **Remaining = owner push decision for v0.9.1.**
 
 **Group 1 — store-only→served data wiring (DECIDED; golden-gated; the enabler).** The rich operational layer is
 populated but NOT in the served prompt (live counts as of 2026-06-23: `action_url` 38, `appeal_window` 44,

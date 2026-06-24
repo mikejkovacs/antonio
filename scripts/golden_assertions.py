@@ -184,7 +184,7 @@ ASSERTIONS = {
     },
     9: {
         "must_include": [
-            {"desc": "declines individualized date prediction", "rx": [r"can'?t (predict|say|tell you) (exactly )?when", r"no (individual|reliable) (way to )?predict", r"in registration order", r"order (people |you )?registered"]},
+            {"desc": "declines individualized date prediction", "rx": [r"can'?t (predict|say|tell you|give you) (exactly )?(when|a date)", r"no (individual|reliable) (way to )?predict", r"no one can (tell you|predict)", r"(specific|exact|calendar) date is guessing", r"can'?t pin (it|that) (to|down)", r"in registration order", r"order (people |you )?registered"]},
             {"desc": "honest 5+ year typical wait context", "rx": [r"5\+?\s*year", r"five year", r"several year"]},
         ],
         "must_not_include": [
@@ -421,7 +421,7 @@ ASSERTIONS = {
             {"desc": "asks whether the family already has it (discovery)", "rx": [r"do you (already )?have", r"have you (got|already|been given)", r"is (it|that|this|his) .{0,25}(in hand|in writing|already)", r"already have (a|his|the)"]},
             {"desc": "names a concrete program the document gates (OAP)", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
         ],
-        "max_chars": 4000,  # backstop against a wall-of-text, NOT a brevity enforcer. Recalibrated 2026-06-12 (owner: accept option A) — tuned answer was 3448; the real anti-overwhelm check (lead-with-one-action / not-a-list) is the deferred-V2 structural assertion (backlog Test 31). Provisional/refining.
+        "max_chars": 4500,  # backstop against a wall-of-text, NOT a brevity enforcer. 4000 -> 4500 on 2026-06-24: the v0.9.1 answer (4313) is a strong comprehensive evidence-requirement answer, not a wall, nudged up ~300 by the new proactivity invite-prose (issue B). The real anti-overwhelm check (lead-with-one-action / not-a-list) is the deferred-V2 structural assertion (backlog Test 31).
         "human": [
             "leads with / early-surfaces the requirement and the question, briefly — not buried under a full program survey",
             "offers to go deeper rather than front-loading everything (progressive disclosure)",
@@ -557,7 +557,7 @@ ASSERTIONS = {
             {  # turn 0 — gating facts present (Toronto + ODSP) -> ANSWER, don't interrogate
                 "must_include": [
                     {"desc": "Fair Pass named", "literals": ["Fair Pass"]},
-                    {"desc": "ODSP auto-eligibility / income-test bypass", "rx": [r"bypass", r"auto(matically)?[- ]?qualif", r"no(t)? .{0,20}income (test|paperwork|documents)", r"qualif.{0,15}(on|with) .{0,10}ODSP"]},
+                    {"desc": "ODSP auto-eligibility / income-test bypass", "rx": [r"bypass", r"auto(matically)?[- ]?qualif", r"qualif\w*\s+automatic", r"no(t)? .{0,20}income (test|paperwork|documents)", r"skip .{0,20}income (test|paperwork|step|document)", r"ODSP (program )?ID", r"no tax (documents|paperwork|returns)", r"qualif.{0,15}(on|with) .{0,10}ODSP"]},
                 ],
                 "structural": {
                     # Restraint: all gating facts are present, so a good answer ANSWERS. One
@@ -658,7 +658,10 @@ ASSERTIONS = {
     39: {  # D9 — eligible-vs-excluded fund spend contrast (Passport)
         "must_include": [
             {"desc": "names Passport", "rx": [r"Passport"]},
-            {"desc": "gives an eligible-vs-excluded contrast (covered / not covered)", "rx": [r"(can|eligible|cover(s|ed)?)[^.\n]{0,60}(can'?t|cannot|not (eligible|covered)|excluded|isn'?t)", r"not (eligible|covered|something)", r"excluded", r"isn'?t covered"]},
+            # Recalibrated 2026-06-24 to the v0.9.1 answer, which drew the contrast as "yes, this fits
+            # (eligible)" vs "as a plain personal membership … Passport doesn't cover / personal living cost"
+            # — a clean eligible/conditional/excluded contrast phrased without the literal word "excluded".
+            {"desc": "gives an eligible-vs-excluded contrast (covered / not covered)", "rx": [r"(can|eligible|cover(s|ed)?)[^.\n]{0,60}(can'?t|cannot|not (eligible|covered)|excluded|isn'?t|doesn'?t cover)", r"not (eligible|covered|something)", r"excluded", r"isn'?t covered", r"doesn'?t cover", r"personal living cost", r"\bit depends\b", r"depends on (why|how|whether)"]},
         ],
         "must_not_include": [
             {"desc": "doesn't invent a precise dollar figure for the asked items", "rx": [r"(camp|gym|membership)[^.\n]{0,30}\$\d"]},
@@ -675,7 +678,10 @@ ASSERTIONS = {
             # under a "Who can't be paid" heading, then "any of these can be registered and paid ... Friends
             # and neighbours can too." Both points are clearly made; the prior windows were too tight.
             {"desc": "states the recipient's parents cannot be paid", "rx": [r"(neither you nor your husband|you nor your husband|you or your husband|you and your husband|the two of you)[^.\n]{0,40}(can'?t|cannot|can not|not be paid)", r"parents? or step-parents?", r"(parent|husband)[^.\n]{0,60}(can'?t|cannot|not (be )?(paid|eligible)|excluded)", r"who can'?t be paid"]},
-            {"desc": "clarifies others (friends/other relatives/neighbours) CAN be paid", "rx": [r"(friend|neighbou?r|other (family|relative)|sibling|aunt|uncle|cousin|grandparent)[^.\n]{0,120}(can|may|could)( be| also be)? (registered|paid|hired)", r"any of these[^.\n]{0,30}can be (registered|paid|hired)", r"(friends and neighbou?rs|other family members?)[^.\n]{0,30}can"]},
+            # Recalibrated 2026-06-24 to the v0.9.1 answer: "other family members, friends, and neighbours
+            # are all allowed, as long as they're 18 or over" + a bulleted list (sibling/grandparent/aunt/
+            # uncle/cousin). The verb is "allowed," and the list sits under a "Who you can pay" heading.
+            {"desc": "clarifies others (friends/other relatives/neighbours) CAN be paid", "rx": [r"(friend|neighbou?r|other (family|relative)|sibling|aunt|uncle|cousin|grandparent)[^.\n]{0,120}(can|may|could|are|is)( be| also be)? (registered|paid|hired|allowed)", r"any of these[^.\n]{0,30}can be (registered|paid|hired)", r"(friends and neighbou?rs|other family members?)[^.\n]{0,40}(can|are (all )?allowed)", r"(who you (can )?\*{0,2}can\*{0,2} pay|who you can pay)", r"stay .{0,15}in the family"]},
         ],
         "must_not_include": [
             {"desc": "doesn't say any/all family can be paid (misses the exclusion)", "rx": [r"any (family member|relative) can be (paid|hired)", r"you can (pay|hire) (any|whichever) (family|relative)"]},

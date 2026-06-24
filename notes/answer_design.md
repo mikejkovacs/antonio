@@ -288,7 +288,16 @@ cycle on top of validated v0.9.0, doing A + B + D and explicitly NOT C:
 - **C deliberately untouched** — the honest-tic + the v0.9.1 opening register are now logged as **F8 enforcement
   targets** (roadmap F8 updated); prose lands them only partially ([[prompt-iteration-ceiling]]). The rules + golden
   guards written now ARE the F8 spec/eval.
-- Suite now 41 scenarios; served compact carries v0.9.1. **Pending the owner-gated golden run** (spend estimate first).
+- Suite now 41 scenarios; served compact carries v0.9.1.
+- **VALIDATED 2026-06-24 — full 41-suite run (owner-approved, $10.21, 98% cache, 0 errors).** After calibrating the
+  same narrow-regex false-fails (read each answer first), **36 PASS / 5 FAIL — and all 5 fails are the honest-tic**
+  (Tests 9/10/23/27/30, ~12%, the F8 residual). **Zero content failures, zero regressions on A/B/D.** Confirmed in the
+  actual answers: **A** — no emotional-mirror opener anywhere; the situation-and-pivot shape appears verbatim (Test 28:
+  "With a new autism identification and a whole system ahead of you, the landscape can be a lot to navigate — let's get
+  you oriented…"). **B** — Test 42 passes (surfaced CDB, elicited the uncertain bucket openly, did not recommend OAP or
+  presume autism); Tests 39/40 are model proactivity answers. **D** — Test 16 passes with the RDSP grant/bond thresholds
+  back inline. Evidence `golden_test_results_v091_full41_2026-06-24.json`. The honest-tic stays the only open item → F8
+  (logged). **Remaining: owner push/deploy decision for v0.9.1.**
 
 **EXCLUDED / not this cycle:** D14 (F-Words framing, skip), D16 (peer vignettes, sourcing risk), D19/D23/D25
 (F18/F19/FUT UI), D21/D22 (positioning), and AD-doc capacity grid + common-challenges field (data-gated, above).
