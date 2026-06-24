@@ -15,7 +15,7 @@ type Message = { role: "user" | "assistant"; content: string };
 const STARTERS: { job: string; text: string }[] = [
   { job: "A1", text: "We just got a diagnosis. Where do we start?" },
   { job: "B2", text: "I heard about a benefit. Can we get that too?" },
-  { job: "B3", text: "I have a doctor's appointment about the Disability Tax Credit. What should I ask?" },
+  { job: "B3", text: "I have a Dr's appointment about the Disability Tax Credit. What do I ask?" },
   { job: "D2", text: "What can we do safely without affecting ODSP payments?" },
   { job: "B4", text: "Can you check we're not missing any benefits?" },
   { job: "A2", text: "My child is turning 18. What should we plan for?" },
@@ -239,8 +239,8 @@ export default function Chat() {
             title={recording ? "Stop recording" : "Speak"}
             className={
               recording
-                ? "flex h-10 w-10 animate-pulse items-center justify-center rounded-full bg-red-600 text-white ring-2 ring-red-300"
-                : "flex h-10 w-10 items-center justify-center rounded-full border border-border text-accent disabled:opacity-50"
+                ? "flex h-10 w-10 animate-pulse cursor-pointer items-center justify-center rounded-full bg-red-600 text-white ring-2 ring-red-300"
+                : "flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-border text-accent transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
             }
           >
             {recording ? (
@@ -271,7 +271,7 @@ export default function Chat() {
             type="button"
             onClick={() => send()}
             disabled={sending || input.trim().length === 0}
-            className="flex h-10 items-center rounded-full bg-accent px-4 font-medium text-white disabled:opacity-50"
+            className="flex h-10 cursor-pointer items-center rounded-full bg-accent px-4 font-medium text-white transition hover:brightness-95 disabled:cursor-default disabled:opacity-50"
           >
             Send
           </button>
@@ -290,7 +290,7 @@ export default function Chat() {
               type="button"
               onClick={newConversation}
               disabled={sending}
-              className="shrink-0 rounded-full border border-border px-3 py-1.5 text-sm text-accent disabled:opacity-50"
+              className="shrink-0 cursor-pointer rounded-full border border-border px-3 py-1.5 text-sm text-accent transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
             >
               New conversation
             </button>
@@ -327,7 +327,7 @@ export default function Chat() {
                     type="button"
                     onClick={() => send(s.text)}
                     disabled={sending || !threadId}
-                    className="rounded-xl border border-border bg-surface px-3 py-2.5 text-left text-sm leading-snug text-fg transition-colors hover:border-accent hover:bg-surface disabled:opacity-50"
+                    className="cursor-pointer rounded-xl border border-border bg-surface px-3 py-2.5 text-left text-sm leading-snug text-fg transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
                   >
                     {s.text}
                   </button>
@@ -394,7 +394,7 @@ export default function Chat() {
                   onClick={() => copyAnswer(i, m.content)}
                   title={copiedIndex === i ? "Copied" : "Copy"}
                   aria-label={copiedIndex === i ? "Copied" : "Copy answer"}
-                  className={`mt-2 inline-flex items-center gap-1.5 text-sm transition-colors ${
+                  className={`mt-2 inline-flex cursor-pointer items-center gap-1.5 text-sm transition-colors ${
                     copiedIndex === i ? "text-accent" : "text-muted hover:text-accent"
                   }`}
                 >
