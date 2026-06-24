@@ -258,11 +258,13 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   confused → a freshness/alias note for Layer 1. (Leah B.)
 - **DSO assessment is grueling/dehumanizing** — 6 hrs in-home; "can I see your son?" felt almost
   ridiculous. Qualification-process texture. (Leah B.)
-- **Passport data — corroborations + flags (Sally W., 2026-06-24).** Email matches Layer 1 well (SSAH
-  discretionary/denied; Family Service Toronto = Toronto agency; e-file + My Direct Plan; pay-up-front
-  reimbursement; Uber/iPad/courses/concerts all eligible). **Likely misconception to correct (not a data
-  change):** she says eligibility is "based on the DTC" — it's the **DSO functional assessment**, no DTC
-  linkage in our model. **Two candidate data gaps for a future `layer1-program-deepdive`/`refresh`:** (1)
-  receipt **format (PDF/JPEG) + invoice-number** requirement isn't captured; (2) her "carryover / submit
-  prior-year items" + "**implementing**" wording vs our "no carryover" rule — reconcile (MAA late-submit vs
-  a new smoothing provision) + calendar-vs-fiscal-year language. Full detail in her Passport email doc.
+- **Passport data — corroborations + research outcome (Sally W., 2026-06-24).** Email matches Layer 1 well
+  (SSAH discretionary/denied; Family Service Toronto = Toronto agency; e-file + My Direct Plan; pay-up-front
+  reimbursement; Uber/iPad/courses/concerts all eligible). **Two claims researched against official sources
+  + RESOLVED:** (1) *"eligibility based on the DTC"* — **WRONG, our data correct** (DSO uses SIPDDA
+  cognitive+adaptive criteria, no DTC linkage); (2) *"carryover of prior-year items"* — **WRONG, our data
+  correct** (it's the new extended 12-month submission deadline, expense still charges to the delivery
+  year — not cross-year smoothing). Good illustration of *caregiver account = signal, not ground truth.*
+  **One small real enrichment proposed (gated, served field):** add the eClaim accepted **file formats** +
+  the **invoice-number-or-'Y'** rule to `program_mechanics` — and the **'Y' workaround** is a today
+  immediate-win for her receipt-number friction. Full detail in her Passport email doc.

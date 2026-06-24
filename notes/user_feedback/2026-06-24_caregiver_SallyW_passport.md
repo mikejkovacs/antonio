@@ -154,29 +154,36 @@ carryover/deadline correction, service options/PMF/MAA mechanics. Cross-checking
   `spend_passport_live_event_tickets`; **Uber home from work → `spend_passport_transportation`** ("taxis
   to employment and admissible activities"). Her Uber-for-safety case is a perfect validation.
 
-**⚠️ Likely misconception to correct (NOT a data change):**
-- *"Eligibility is determined by DSO and is based on the Disability Tax Credit information."* Our Layer 1
-  models Passport eligibility as flowing from the **DSO eligibility letter**, and DSO uses **SIPDDA
-  functional criteria** (cognitive + adaptive), **not** the DTC. There is **no DTC linkage** to
-  DSO/Passport eligibility in our model. This is almost certainly Sally conflating two prominent things
-  in their lives (DTC was "important" in the prior call). **Good thing for Antonio to be able to clarify**
-  — and a low-risk item to double-check in a refresh pass (confirm DSO never references DTC).
+**⚠️ Misconception — VERIFIED our data is correct, Sally is mistaken (NOT a data change):**
+- *"Eligibility is determined by DSO and is based on the Disability Tax Credit information."* The DSO part
+  is right; the **DTC part is wrong.** Verified 2026-06-24 against the SIPDDA policy directive
+  (ontario.ca) + DSO: eligibility requires **significant limitations in BOTH cognitive AND adaptive
+  functioning** (adaptive ≥2 SD below mean), onset before 18, determined by a **registered
+  psychologist** — *no reference to the DTC anywhere.* The DTC is a separate CRA program with a different
+  test. This is Sally conflating two prominent things in their lives (DTC was "important" in the prior
+  call). Principle in action: **a 30-yr caregiver's account is signal, not ground truth — where it
+  conflicts with verified Layer 1, we keep our data and treat it as a misconception to correct.** Good
+  Antonio clarification + reliability win. **No data change.**
 
-**🔎 Candidate data gaps — flag for a future `layer1-program-deepdive` / `layer1-refresh` (do NOT change now):**
-1. **Receipt format + invoice-number requirement.** The email gives concrete operational detail —
-   receipts must be **PDF or JPEG** and carry an **identification/invoice number** (the source of real
-   friction: faded movie tickets, huge Uber numbers, numberless concert tickets). Our
-   `program_mechanics` requires "invoices/receipts" but does **not** capture the *format* or the
-   *invoice-number* requirement. Worth adding — it's exactly the operational layer we said we kept missing.
-2. **Carryover / cross-year smoothing — verify against the email.** Sally describes *"one positive change
-   Passport is implementing… submit items from a previous calendar year to the current year as long as
-   there is still room in that year's budget… [for] more than their allotted allowance in one year while
-   using less in another."* Our `funding_period_rules` say **"No carryover of unused funding between
-   fiscal years,"** but allow late submission (≈12 months after the receipt's fiscal year, charged to
-   that origin year via MAA). Her framing reads either as (a) a loose description of the MAA late-submit
-   mechanic *or* (b) a genuinely new cross-year smoothing provision. The "**implementing**" wording = a
-   recent/in-progress change → **freshness flag.** Also note **calendar-year (her words) vs fiscal-year
-   (our data)** — worth reconciling the language.
+**🔎 The two flagged data items — RESEARCHED 2026-06-24 (owner-authorized):**
+1. **Receipt format + invoice-number requirement — REAL gap, small enrichment proposed (gated).** Verified
+   against the official **Passport eClaim training FAQ** (passportfunding.ca): the eClaim system accepts
+   **png, jpeg/jpg, bmp, gif, tiff/tif, and pdf** (Sally's "PDF or JPEG" is the common subset — correct
+   but incomplete), and **"You must enter the Invoice/Receipt number. If there is not an invoice/receipt
+   number, please enter a 'Y'."** → Two things: (a) our `program_mechanics` SUPPORTING DOCUMENTS line
+   doesn't carry the format list or the number-field rule — worth a one-line enrichment; (b) **the 'Y'
+   workaround directly solves Sally's friction** (faded movie tickets / numberless concert tickets) — she
+   appears not to know it. *`program_mechanics` is SERVED (in COMPACT_FIELDS) → any edit is golden-gated;
+   proposed, not applied, pending owner go-ahead + a batched golden run.*
+2. **Carryover / cross-year smoothing — VERIFIED our data is correct; NO change.** The official
+   passportfunding.ca filing-claims page is decisive and **contradicts Sally's "carryover" framing**: a
+   claim *"must match the date it was delivered"* and funds are *"taken from your 2026/2027 budget, not
+   your 2025/2026 budget"* by activity date, with **12 months after each fiscal year-end** to submit.
+   That is the **late-submission window charged to the origin year** (our MAA model) — **not** cross-year
+   smoothing. The recent change she calls "one positive change Passport is implementing" **is** the new
+   extended 12-month deadline (effective Apr 1 2026), which she's *interpreting* as carryover. Our
+   `funding_period_rules` already capture this correctly. **No data change** — optionally add a one-liner
+   that the extended deadline is commonly *misread* as carryover (answer-design clarification).
 
 ---
 
@@ -202,16 +209,23 @@ All answerable now from Layer 1 + chat, no new build:
    concerts within the $150/ticket cap, etc.).
 2. **The cashflow problem** — surface the **hardship advance** + **TPR (no-upfront)** option proactively.
 3. **The spreadsheet grind** — point her to **My Direct Plan**, which exists to do what she does by hand.
-4. **Don't-lose-money** — explain the claim-submission **deadline** and the receipt rules (PDF/JPEG,
-   invoice number, no credit-card slips) so nothing is rejected or lost.
-5. **Clarify eligibility** — Passport flows from the **DSO eligibility letter** (functional assessment),
+4. **Don't-lose-money** — explain the claim-submission **deadline** and the receipt rules (accepted
+   formats incl. PDF/JPEG, no credit-card slips) so nothing is rejected or lost.
+5. **The 'Y' workaround (NEW, verified)** — her single most concrete friction is hunting for invoice
+   numbers on faded movie tickets / numberless concert tickets. eClaim's rule: *if there's no
+   invoice/receipt number, just enter 'Y'.* She appears not to know this — a direct, today, time-saving fix.
+6. **Clarify eligibility** — Passport flows from the **DSO eligibility letter** (functional assessment),
    not the DTC.
+7. **Clarify the "carryover"** — the recent change is an *extended submission deadline* (12 months after
+   fiscal year-end), not cross-year carryover; the expense still charges to the year it was delivered.
 
 ---
 
 ## Follow-ups
-- [ ] *(Data, future)* `layer1-program-deepdive` / `refresh` on Passport: add **receipt format + invoice-
-      number** requirement; verify the **carryover / cross-year** wording + calendar-vs-fiscal language.
-- [ ] *(Data, low-risk)* confirm DSO/Passport eligibility never references the DTC (refresh pass).
+- [x] *(Data, researched 2026-06-24)* carryover — **VERIFIED our data correct, no change** (extended
+      deadline, not carryover). DSO/DTC — **VERIFIED our data correct, no change** (SIPDDA, no DTC).
+- [ ] *(Data, PROPOSED — gated)* enrich Passport `program_mechanics` SUPPORTING DOCUMENTS with the
+      eClaim **accepted formats** (png/jpg/jpeg/bmp/gif/tiff/pdf) + the **invoice-number-or-'Y'** rule.
+      Served field → golden-gated; recommend **batching into the next golden cycle**, not a standalone run.
 - [ ] *(JTBD)* socialize **B6** + the **action-taking layer** with the owner for sequencing.
 - [ ] Thank Sally; this is an open, willing channel for more Passport detail.
