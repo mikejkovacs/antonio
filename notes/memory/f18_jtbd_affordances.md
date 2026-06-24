@@ -9,7 +9,9 @@ metadata:
 The roadmap **F18** (first JTBD-mapped UI surface beyond the chat box). Lives in the Next.js `/web` app
 ([[mvp-phase1-build-stack]]). Started 2026-06-24.
 
-## Iteration 1 — SHIPPED + preview-verified (commit `5597e2f`, NOT pushed)
+## Iteration 1 — SHIPPED + LIVE (pushed to `origin/main` 2026-06-24, Vercel auto-deploy)
+Final pushed range `3e8aa06..fcf2393` (8 commits): tiles + state indicators + copy icon + centered/docked
+layout + the copy/order/spacing/subheader tweaks. All UI-only (no prompt/prefix change → no cache rewrite).
 All in `web/components/Chat.tsx`. **Pure UI through the existing `/api/chat` path — no served-prompt or
 Layer 1 change → not golden-gated** ([[store-only-vs-served-gate]]). The tiles ship product-authored opener
 messages, but they're ordinary user turns over the unchanged context.
