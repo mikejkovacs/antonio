@@ -113,6 +113,25 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **First product test validated the answer experience** — not overwhelming, warm tone, good
   direction, actionable quick-win — *and the discovery muscle visibly worked* (asked for age when given
   partial info). The open frontier is now the gaps below, not the basics. (Gabe B., product test)
+- **NEW (major) — the *operational* burden of an active allocation is its own job.** Once a family is
+  *enrolled*, the dominant pain shifts from discovery/applying to **administration**: capturing,
+  categorizing, format-checking, and tracking receipts against a budget and a deadline. Sally W. keeps a
+  **spreadsheet by hand** and submits monthly — *"the main challenge of passport is managing the whole
+  process."* The desk-reasoned JTBD list under-weighted this. → proposed new job **B6** ("manage an active
+  funding allocation"); see [[jobs_to_be_done]] + her Passport email. (Sally W.)
+- **NEW — the "do it for me" / action layer.** The owner wants Antonio to grow from *informing* to
+  *acting / producing an artifact* — auto-categorize receipts + running total (Sally W.), draft free-form
+  answers (N1), generate a new-caseworker handoff (E2), a doctor one-pager. Upper rungs of the
+  help-maturity ladder (F15) + the first product surface (F18); mostly Layer 2-gated. Catalogued for
+  sequencing. (Sally W. + owner direction)
+- **NEW — the pay-up-front cashflow barrier (equity).** Passport reimburses *after* you pay; *"the biggest
+  challenge here is for someone on low income who has to come up with the money up front."* Layer 1 already
+  holds the fixes (hardship **advance** + **TPR** no-upfront option) — a proactivity opportunity. An equity
+  facet of the ODSP-cliff / benefit-loss anxiety family already raised. (Sally W.)
+- **Digitization helps but isn't enough.** Passport went paper → digital (e-file + My Direct Plan), but
+  e-file was *"incredibly frustrating… nothing worked the way I expected"* (improving). Government UX is a
+  burden Antonio can guide around — and MDP is a tool families don't realize solves their manual tracking.
+  (Sally W.)
 
 ## Reusable quotes
 *(verbatim lines worth pulling into positioning / copy)*
@@ -137,6 +156,10 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - "I think it's FREAKING AMAZING!!!!! Where were you 10 years ago?! … this is a game changer … this would
   really help the community of caregivers in Ontario." — Leah B. (post-trial email, 2026-06-18 — strongest
   hands-on endorsement yet)
+- "For me, the main challenge of passport is managing the whole process… keeping track of all the
+  receipts… I keep a spreadsheet to keep track of it all." — Sally W. (the operational-burden / B6 job)
+- "You do have to pay up front… the biggest challenge here is for someone on low income who has to come up
+  with the money up front." — Sally W. (the cashflow / equity barrier)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -235,3 +258,11 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   confused → a freshness/alias note for Layer 1. (Leah B.)
 - **DSO assessment is grueling/dehumanizing** — 6 hrs in-home; "can I see your son?" felt almost
   ridiculous. Qualification-process texture. (Leah B.)
+- **Passport data — corroborations + flags (Sally W., 2026-06-24).** Email matches Layer 1 well (SSAH
+  discretionary/denied; Family Service Toronto = Toronto agency; e-file + My Direct Plan; pay-up-front
+  reimbursement; Uber/iPad/courses/concerts all eligible). **Likely misconception to correct (not a data
+  change):** she says eligibility is "based on the DTC" — it's the **DSO functional assessment**, no DTC
+  linkage in our model. **Two candidate data gaps for a future `layer1-program-deepdive`/`refresh`:** (1)
+  receipt **format (PDF/JPEG) + invoice-number** requirement isn't captured; (2) her "carryover / submit
+  prior-year items" + "**implementing**" wording vs our "no carryover" rule — reconcile (MAA late-submit vs
+  a new smoothing provision) + calendar-vs-fiscal-year language. Full detail in her Passport email doc.

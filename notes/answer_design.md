@@ -551,6 +551,20 @@ reach for, not a rigid menu. The "Asset N" tags point at that teardown.*
   generation** (extends Christine's) and **proactivity** (she may *underuse* a benefit — "March of
   Dimes" / HVMP — for lack of clarity; the system should surface it). A 3rd voice on the deficit
   "worst day" tone problem. *(`notes/user_feedback/2026-06-15_caregiver_LeahB.md`.)*
+- **Sally W. (caregiver, daughter 36) — Passport deep-dive email, 2026-06-24:** an expert user's account
+  of *administering* an active Passport allocation → four answer-design signals. **(1) Proactively surface
+  the cashflow fixes:** her stated worst part for low-income families — *"come up with the money up front"*
+  — has two answers already in Layer 1 she didn't name (a **hardship advance** + the **TPR** no-upfront
+  service option). Classic proactivity: data has it, the answer should surface it. **(2) Connect problem to
+  tool:** she hand-maintains a spreadsheet *and* "looked at **My Direct Plan** but haven't really used it"
+  — MDP is built to do exactly that; a good answer links her *problem* to the *tool that solves it*.
+  **(3) Correct gently:** she believes Passport eligibility is "based on the DTC" — it flows from the **DSO
+  eligibility letter** (functional assessment), not DTC (reliability/Trust). **(4) Operational answers need
+  operational detail** — for an *enrolled* family the eligible-vs-excluded categories *and* the receipt
+  mechanics (PDF/JPEG, invoice number, no credit-card slips, the deadline) are the answer; this is the
+  shape of the proposed **B6** job (completeness lives in the structure). Also seeds the **action layer**
+  (auto-categorize receipts → running total = the do-it-for-me form of B6; F15/F18). Full notes:
+  `notes/user_feedback/2026-06-24_caregiver_SallyW_passport.md`.
 - **LLM comparison — the CCC case (2026-06-11, golden Test 3):** asked *"what does DTC unlock?"*,
   Antonio correctly **excluded** the Canada Caregiver Credit — CCC is modeled as DTC-*independent*
   (`int_ccc_eligibility_independent_of_dtc`), so the omission was *literally precise*. But CCC genuinely

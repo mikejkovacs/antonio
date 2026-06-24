@@ -1,5 +1,22 @@
 # Call note — Sally & Mike W. · caregiver · 2026-06-12
 
+## Follow-up email — Passport deep-dive (2026-06-24)
+*Sally sent an unprompted follow-up walking through their decades with **SSAH** and **Passport** — the
+richest single-program operational account we have from a beta user. Captured + analyzed separately in
+[`2026-06-24_caregiver_SallyW_passport.md`](2026-06-24_caregiver_SallyW_passport.md).*
+
+**Headline:** the real Passport burden is **operational** — capturing, categorizing, and tracking
+receipts (she keeps a spreadsheet by hand) — which seeded a **proposed new JTBD (B6, "manage an active
+funding allocation")** and the owner-requested **action-taking / do-it-for-me** lens (auto-categorize
+receipts → running total). Strong Layer 1 corroboration (SSAH discretionary/denied, Family Service
+Toronto as the Toronto agency, e-file + My Direct Plan, pay-up-front reimbursement, Uber/iPad/courses all
+eligible). One likely misconception to correct (eligibility "based on DTC" — it's the DSO functional
+assessment) + two candidate Passport data gaps flagged for a future deep-dive (receipt format/invoice-
+number rule; carryover/cross-year wording). See that file for the full breakdown.
+
+---
+
+
 - **Persona:** caregiver (parents — husband & wife)
 - **Call date:** 2026-06-12 *(as filed; experienced, long-journey caregivers)*
 - **Who:** Sally & Mike W. — parents of **Kathleen** (currently **36**), who has **developmental

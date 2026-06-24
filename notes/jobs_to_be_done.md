@@ -91,6 +91,50 @@ high-acuity jobs cluster in continuity, and that benefits is a wedge into that s
 
 ---
 
+## Passport email (2026-06-24, Sally W.) — operational jobs + the action layer
+
+*An unprompted follow-up email from Sally W. (parent of Kathleen, 36; the same household as the
+2026-06-12 call) walking through decades with **SSAH** and **Passport**. The richest single-program
+operational account we have. Full analysis:
+[`user_feedback/2026-06-24_caregiver_SallyW_passport.md`](user_feedback/2026-06-24_caregiver_SallyW_passport.md).*
+
+**Headline:** the dominant pain of an *active* allocation is **operational** — *"the main challenge of
+passport is managing the whole process… keeping track of all the receipts."* The desk-reasoned list
+under-weighted this. It surfaces one **proposed new job (B6)** and sharpens the **action-taking** lens.
+
+**Corroborates existing jobs:**
+- **B1** (renewals/actions due) — the monthly submission rhythm + the 12-month claim deadline.
+- **B2** (can I claim it?) — sharpened to the **expense-item** level: "can I claim *this Uber / movie
+  ticket / iPad*?" is admissibility judgement on a *spend item*, not just a program.
+- **D2** (strategic/cashflow impact) — pay-up-front-then-reimbursed → *"the biggest challenge here is for
+  someone on low income who has to come up with the money up front"* (an equity facet of D2).
+- **A2** (16–21 transition) — Passport "became available around the time Kathleen was finishing high
+  school"; SSAH was the child-side analog (denied as a toddler). The child→adult arc, lived.
+- **N1** (do the clerical work for me) — extended below into the action layer.
+
+**Proposed new job: B6 — "Help me manage an active funding allocation."** (full entry in Cluster B.)
+B1=calendar deadlines, B3=meeting prep, B4=gap analysis — none covers the ongoing *spend/receipt
+administration* of an active reimbursement allocation (Passport / SSAH / Enhanced Respite). The
+operational spine of being **enrolled**, distinct from discovering or applying.
+
+### The action-taking ("do it for me") lens — owner-requested *(cross-cutting; all EVENTUAL, to sequence)*
+
+The owner asked us to start capturing jobs where Antonio doesn't just *inform* but **acts / produces an
+artifact** — the upper rungs of the help-maturity ladder (roadmap **F15**) and the first product surface
+(**F18**), mostly gated on Layer 2. These cut across clusters; cataloguing them so they're not lost, with
+a rough **today vs eventual** read. Sequencing is a future decision.
+
+| Action job | Maps to | Today (advise) | Eventual (act) |
+|---|---|---|---|
+| Read receipt → categorize vs spend catalog → check admissibility/format/number → running total vs budget → deadline nudge | **B6** | Explain eligible/excluded categories + receipt rules | Auto-categorize, maintain the ledger, total, remind |
+| Draft the free-form / deficit answers, right tone | **N1** | Suggest framing | Draft the narrative knowing the family |
+| Generate a new-caseworker handoff brief | **E2** | List what to include | Produce the brief from Layer 2 |
+| One-pager for a doctor (what to say / what a form needs) | E2 / N1 + **F15** | Explain the form's asks | Generate the one-pager |
+
+Throughline: **Antonio does the clerical work and produces the artifact**, not just answers questions.
+
+---
+
 ## Cluster A: Orientation jobs
 
 Shared shape: high cognitive load, low prior knowledge, high stakes, caregiver in degraded emotional state. The "one thing at a time, withhold the rest" pattern fits all of these.
@@ -170,6 +214,29 @@ Shared shape: lower emotional load, more transactional, recurring. The product n
 - **Frequency**: Occasional. Probably 1–2 times a year for a settled family.
 - **Acuity**: Medium. Background anxiety rather than acute.
 - **Layer 1 dependence**: Very high. Gap analysis across the cobble is exactly what Layer 1 supports.
+
+### B6. "Help me manage an active funding allocation." *(PROPOSED — Sally W., 2026-06-24)*
+
+- **People**: A family with a *live* reimbursement allocation — Passport, SSAH, Enhanced Respite — that
+  has to be **administered** on an ongoing basis. Often years in; competent but tired.
+- **Problem**: The money is allocated; the burden is the *operation*. Receipts must be captured in the
+  right format (PDF/JPEG), carry an invoice/identification number, fall in an admissible spend category,
+  be tracked against a budget that resets on a fiscal cycle, and submitted before a deadline. Receipts
+  fade, number formats vary wildly (faded movie tickets, huge Uber numbers, numberless concert tickets),
+  categories are non-obvious. Families improvise a **spreadsheet** and live in low-grade, continuous admin
+  load. *"The main challenge of passport is managing the whole process."*
+- **Outcome**: Nothing eligible goes unclaimed; nothing lapses past a deadline; the running total against
+  budget is always known; the admin load drops.
+- **Trigger**: Continuous (a receipt arrives) + periodic (monthly submission, year-end deadline).
+- **Frequency**: **Continuous / monthly** — the highest-frequency job in the list.
+- **Acuity**: Low-but-grinding (chronic load), spiking near a deadline or when money is at risk.
+- **Layer 1 dependence**: **High today (informational)** — Layer 1 carries the eligible/excluded spend
+  catalog (82 rows), receipt rules, MAA/deadline mechanics, and the advance/TPR cashflow options, so
+  Antonio can *advise* now. The **action** expression (capture / categorize / total — see the
+  action-taking lens above) is **Layer 2 + agentic**, sequenced for later.
+- **Why a new code**: B1 is calendar deadlines, B3 is meeting prep, B4 is gap analysis — none covers the
+  ongoing spend/receipt administration of an *active* allocation. This is the operational spine of being
+  **enrolled**, distinct from *discovering* (A/B2/B4) or *applying* (A3).
 
 ---
 
