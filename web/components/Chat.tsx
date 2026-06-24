@@ -309,7 +309,7 @@ export default function Chat() {
         // small phone).
         <div className="flex flex-1 flex-col overflow-y-auto">
           <div className="m-auto w-full py-6">
-            <p className="mb-4 text-sm text-muted">
+            <p className="mb-[18px] text-sm text-muted">
               Start by telling me about yourself and the person you care for —
               where you live, their situation, whatever feels important. The
               more you share, the more I can do. Type it, or tap the mic and
