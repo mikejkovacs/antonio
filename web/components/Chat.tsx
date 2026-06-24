@@ -284,14 +284,53 @@ export default function Chat() {
                 ) : null}
               </div>
               {/* Copy the answer as plain text — the "let me copy this easily"
-                  ask. Shown once an answer has fully streamed in. */}
+                  ask. Shown once an answer has fully streamed in. A clipboard
+                  icon (title/aria-label give a desktop hover tooltip + screen
+                  reader text); on tap it flips to a checkmark + "Copied" so the
+                  success feedback also works on touch, where hover doesn't. */}
               {m.content && !(sending && i === messages.length - 1) && (
                 <button
                   type="button"
                   onClick={() => copyAnswer(i, m.content)}
-                  className="mt-2 text-sm text-muted underline-offset-2 hover:text-accent hover:underline"
+                  title={copiedIndex === i ? "Copied" : "Copy"}
+                  aria-label={copiedIndex === i ? "Copied" : "Copy answer"}
+                  className={`mt-2 inline-flex items-center gap-1.5 text-sm transition-colors ${
+                    copiedIndex === i ? "text-accent" : "text-muted hover:text-accent"
+                  }`}
                 >
-                  {copiedIndex === i ? "Copied" : "Copy"}
+                  {copiedIndex === i ? (
+                    <>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                  )}
                 </button>
               )}
             </div>
