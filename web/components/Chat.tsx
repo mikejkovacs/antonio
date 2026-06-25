@@ -15,14 +15,14 @@ type Message = { role: "user" | "assistant"; content: string };
 // blank box into a map of what Antonio can help with. Tapping one sends it as
 // the first message; the tiles then disappear for the rest of the conversation.
 const STARTERS: { job: string; text: string }[] = [
-  { job: "A1", text: "We just got a diagnosis. Where do we start?" },
+  { job: "A1", text: "We just received a diagnosis. Where do we start?" },
   { job: "B2", text: "I heard about a benefit. Can we get that too?" },
-  { job: "B3", text: "I have a Dr's appointment about the Disability Tax Credit. What do I ask?" },
+  { job: "B3", text: "What should I ask my doctor about the Disability Tax Credit?" },
   { job: "D2", text: "What can we do safely without affecting ODSP payments?" },
   { job: "B4", text: "Can you check we're not missing any benefits?" },
   { job: "A2", text: "My child is turning 18. What should we plan for?" },
   { job: "N1", text: "Can you help me draft answers for a form about my child?" },
-  { job: "B6", text: "I'm managing Passport funding. What does and doesn't qualify?" },
+  { job: "B6", text: "I'm managing Passport funding. What items qualify?" },
 ];
 
 // Three softly-bouncing dots, staggered. Used wherever we signal an in-progress
@@ -313,8 +313,7 @@ export default function Chat() {
           )}
         </div>
         <p className="mt-1.5 text-base text-fg">
-          Helping you find and claim the support and benefits your family is
-          entitled to in Ontario.
+          Find every benefit your family qualifies for in Ontario
         </p>
       </header>
 
@@ -405,7 +404,7 @@ export default function Chat() {
                   exports the entire conversation regardless of which answer it
                   sits under. Both hidden while the latest answer is streaming. */}
               {m.content && !(sending && i === messages.length - 1) && (
-                <div className="mt-2 flex items-center gap-4">
+                <div className="mt-2 flex items-center gap-5">
                   <button
                     type="button"
                     onClick={() => copyAnswer(i, m.content)}
@@ -433,20 +432,23 @@ export default function Chat() {
                         <span>Copied</span>
                       </>
                     ) : (
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        aria-hidden="true"
-                      >
-                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-                      </svg>
+                      <>
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span>Copy</span>
+                      </>
                     )}
                   </button>
                   {i === messages.length - 1 && (
