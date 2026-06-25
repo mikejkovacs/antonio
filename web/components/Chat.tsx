@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { downloadConversationPdf } from "@/lib/pdf";
 
 type Message = { role: "user" | "assistant"; content: string };
 
@@ -43,6 +44,7 @@ export default function Chat() {
   const [recording, setRecording] = useState(false);
   const [transcribing, setTranscribing] = useState(false);
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
+  const [downloading, setDownloading] = useState(false);
   const sttUsedRef = useRef(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -142,6 +144,18 @@ export default function Chat() {
       setTimeout(() => setCopiedIndex((cur) => (cur === i ? null : cur)), 1500);
     } catch (err) {
       console.error("copy failed", err);
+    }
+  }
+
+  async function downloadPdf() {
+    if (downloading) return;
+    setDownloading(true);
+    try {
+      await downloadConversationPdf(messages, new Date());
+    } catch (err) {
+      console.error("pdf download failed", err);
+    } finally {
+      setDownloading(false);
     }
   }
 
@@ -383,23 +397,40 @@ export default function Chat() {
                   </span>
                 ) : null}
               </div>
-              {/* Copy the answer as plain text — the "let me copy this easily"
-                  ask. Shown once an answer has fully streamed in. A clipboard
-                  icon (title/aria-label give a desktop hover tooltip + screen
-                  reader text); on tap it flips to a checkmark + "Copied" so the
-                  success feedback also works on touch, where hover doesn't. */}
+              {/* Action row under each answer. Copy (per-answer) is on every
+                  answer. Download PDF (whole-thread) appears only on the latest
+                  answer — where the user lands when they finish reading — and
+                  exports the entire conversation regardless of which answer it
+                  sits under. Both hidden while the latest answer is streaming. */}
               {m.content && !(sending && i === messages.length - 1) && (
-                <button
-                  type="button"
-                  onClick={() => copyAnswer(i, m.content)}
-                  title={copiedIndex === i ? "Copied" : "Copy"}
-                  aria-label={copiedIndex === i ? "Copied" : "Copy answer"}
-                  className={`mt-2 inline-flex cursor-pointer items-center gap-1.5 text-sm transition-colors ${
-                    copiedIndex === i ? "text-accent" : "text-muted hover:text-accent"
-                  }`}
-                >
-                  {copiedIndex === i ? (
-                    <>
+                <div className="mt-2 flex items-center gap-4">
+                  <button
+                    type="button"
+                    onClick={() => copyAnswer(i, m.content)}
+                    title={copiedIndex === i ? "Copied" : "Copy"}
+                    aria-label={copiedIndex === i ? "Copied" : "Copy answer"}
+                    className={`inline-flex cursor-pointer items-center gap-1.5 text-sm transition-colors ${
+                      copiedIndex === i ? "text-accent" : "text-muted hover:text-accent"
+                    }`}
+                  >
+                    {copiedIndex === i ? (
+                      <>
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <span>Copied</span>
+                      </>
+                    ) : (
                       <svg
                         width="16"
                         height="16"
@@ -411,27 +442,39 @@ export default function Chat() {
                         strokeLinejoin="round"
                         aria-hidden="true"
                       >
-                        <polyline points="20 6 9 17 4 12" />
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                       </svg>
-                      <span>Copied</span>
-                    </>
-                  ) : (
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
+                    )}
+                  </button>
+                  {i === messages.length - 1 && (
+                    <button
+                      type="button"
+                      onClick={downloadPdf}
+                      disabled={downloading}
+                      title="Download this conversation as a PDF"
+                      aria-label="Download conversation as PDF"
+                      className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-muted transition-colors hover:text-accent disabled:cursor-default disabled:opacity-50"
                     >
-                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-                    </svg>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                      </svg>
+                      <span>{downloading ? "Preparing…" : "PDF"}</span>
+                    </button>
                   )}
-                </button>
+                </div>
               )}
             </div>
           ),
