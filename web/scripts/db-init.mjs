@@ -31,3 +31,18 @@ await sql`
 await sql`create index if not exists turns_thread_idx on turns (thread_id, turn_index)`;
 
 console.log("turns table ready.");
+
+// Aggregate email-share log. We record HOW MANY recipients a conversation was
+// emailed to — never the addresses themselves (see notes/memory). A shareability
+// signal: a caregiver forwarding this is itself a Discovery + Trust signal.
+await sql`
+  create table if not exists email_shares (
+    id              bigserial   primary key,
+    thread_id       text        not null,
+    recipient_count int         not null,
+    created_at      timestamptz not null default now()
+  )
+`;
+await sql`create index if not exists email_shares_thread_idx on email_shares (thread_id)`;
+
+console.log("email_shares table ready.");

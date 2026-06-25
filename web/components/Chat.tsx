@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { downloadConversationPdf } from "@/lib/pdf";
+import EmailModal from "@/components/EmailModal";
 
 type Message = { role: "user" | "assistant"; content: string };
 
@@ -45,6 +46,7 @@ export default function Chat() {
   const [transcribing, setTranscribing] = useState(false);
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
   const [downloading, setDownloading] = useState(false);
+  const [emailOpen, setEmailOpen] = useState(false);
   const sttUsedRef = useRef(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -448,6 +450,7 @@ export default function Chat() {
                     )}
                   </button>
                   {i === messages.length - 1 && (
+                    <>
                     <button
                       type="button"
                       onClick={downloadPdf}
@@ -473,6 +476,30 @@ export default function Chat() {
                       </svg>
                       <span>{downloading ? "Preparing…" : "PDF"}</span>
                     </button>
+                    <button
+                      type="button"
+                      onClick={() => setEmailOpen(true)}
+                      title="Email this conversation"
+                      aria-label="Email this conversation"
+                      className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-muted transition-colors hover:text-accent"
+                    >
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-10 5L2 7" />
+                      </svg>
+                      <span>Email</span>
+                    </button>
+                    </>
                   )}
                 </div>
               )}
@@ -483,6 +510,12 @@ export default function Chat() {
           <div className="sticky bottom-0 bg-bg pb-4 pt-2">{renderComposer()}</div>
         </>
       )}
+      <EmailModal
+        open={emailOpen}
+        onClose={() => setEmailOpen(false)}
+        messages={messages}
+        threadId={threadId}
+      />
     </main>
   );
 }

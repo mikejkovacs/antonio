@@ -27,10 +27,10 @@ function brandColumns() {
   return [corner("Antonio", "left"), corner("askantonio.ca", "right")];
 }
 
-export async function downloadConversationPdf(
+async function buildPdf(
   messages: Message[],
   date: Date,
-): Promise<void> {
+): Promise<{ doc: { download: (f: string) => void; getBase64: () => Promise<string> }; filename: string }> {
   // Dynamic imports — keep these off the initial page load.
   const [pdfMakeMod, vfsMod, markedMod, htmlMod] = await Promise.all([
     import("pdfmake/build/pdfmake"),
@@ -99,5 +99,25 @@ export async function downloadConversationPdf(
 
   // en-CA short date is YYYY-MM-DD, e.g. Antonio-conversation-2026-06-25.pdf
   const filename = `Antonio-conversation-${date.toLocaleDateString("en-CA")}.pdf`;
-  pdfMake.createPdf(docDefinition).download(filename);
+  return { doc: pdfMake.createPdf(docDefinition), filename };
+}
+
+/** Trigger a browser download of the whole-conversation PDF. */
+export async function downloadConversationPdf(
+  messages: Message[],
+  date: Date,
+): Promise<void> {
+  const { doc, filename } = await buildPdf(messages, date);
+  doc.download(filename);
+}
+
+/** Produce the same PDF as base64 — used to email it as an attachment. */
+export async function getConversationPdfBase64(
+  messages: Message[],
+  date: Date,
+): Promise<{ base64: string; filename: string }> {
+  const { doc, filename } = await buildPdf(messages, date);
+  // pdfmake 0.3: getBase64() returns a Promise (the 0.2 callback form is gone).
+  const base64 = await doc.getBase64();
+  return { base64, filename };
 }

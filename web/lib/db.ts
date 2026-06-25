@@ -52,6 +52,25 @@ export async function logTurn(t: TurnLog): Promise<void> {
 }
 
 /**
+ * Aggregate email-share log: how many recipients a conversation was emailed to,
+ * never the addresses (privacy by design — see notes/memory). Best-effort, like
+ * logTurn: a DB hiccup or missing table must never break the send.
+ */
+export async function logEmailShare(
+  threadId: string,
+  recipientCount: number,
+): Promise<void> {
+  try {
+    await getSql()`
+      insert into email_shares (thread_id, recipient_count)
+      values (${threadId}, ${recipientCount})
+    `;
+  } catch (err) {
+    console.error("logEmailShare failed (send was unaffected):", err);
+  }
+}
+
+/**
  * Cache-warmer state — a single-row `warmer_state` table (id = 1) that gates the
  * /api/warm keep-alive. The npm scripts (`warmer:on/off/status`, see
  * scripts/warmer.mjs) are the control surface that flips `enabled`; the endpoint
