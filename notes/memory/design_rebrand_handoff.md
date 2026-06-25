@@ -1,51 +1,49 @@
 ---
 name: design-rebrand-handoff
-description: "Full visual rebrand (Claude Design 'Ontario Caregiver Benefits Chat' → terracotta) is IMPLEMENTED + preview-verified (2026-06-25), committed in 3 chunks on main, awaiting owner push. Design-only: appearance restyled, zero behavior change."
+description: "Full visual rebrand (Claude Design 'Ontario Caregiver Benefits Chat' → terracotta) is SHIPPED + LIVE (2026-06-25): implemented, preview-verified desktop+mobile, pushed to main, deployed via Vercel. Design-only — appearance restyled, zero behavior change. Plus two owner follow-up tweaks (email cover-note + landing paragraph)."
 metadata:
   node_type: memory
   type: project
 ---
 
-A full **visual rebrand** of the Antonio web app was speced + decided with the owner on 2026-06-25, and
-**IMPLEMENTED the same day** — a **design-ONLY** pass (appearance restyled to the handoff at high fidelity;
-zero behavior/logic/state/data/API/event change; restyled elements wired to the existing handlers).
+A full **visual rebrand** of the Antonio web app was speced with the owner and **SHIPPED 2026-06-25** —
+a **design-ONLY** pass (appearance restyled to the handoff at high fidelity; zero behavior/logic/state/
+data/API/event change; restyled elements wired to the existing handlers). All commits are **pushed to
+`main` and deployed via Vercel**. Pure appearance → **not golden-gated** (no served-prompt/Layer-1 edit),
+so no paid golden run.
 
-**STATUS — done, awaiting push.** Committed in 3 chunks on `main` (4f17bde foundation: tokens/fonts/logo ·
-65e794a Chat.tsx landing+active · 5be1022 adjacent surfaces). `npx tsc --noEmit` + `npm run build` clean.
-Preview-verified desktop 1440 + mobile 375: landing (identity/hero/tiles), active chat (slim sticky header,
-user bubbles, logo avatar, terracotta `›` bullets + branded table, docked input). Behaviors confirmed
-intact: tile-click sends, New-conversation returns to landing, send enabled/disabled, docked placeholder.
-Email send verified end-to-end vs `delivered@resend.dev` ({sent:1}); PDF terracotta branding confirmed by
-extracting text colors (`#b56548` answer label, `#98917f` corners, `#2b2820` body) with pymupdf. **Remaining:
-owner `git push` approval** (3 commits unpushed). One narrow follow-up if owner wants it: the landing
-placeholder "Type, or tap the mic to talk…" clips slightly on the single-line textarea at 375px (cosmetic;
-resolves on focus/typing).
+**What shipped (commits on `main`):** `4f17bde` foundation (terracotta CSS-variable tokens + Newsreader/
+Hanken via `next/font` + logo PNG in `web/public/`) · `65e794a` Chat.tsx landing + active-chat restructure ·
+`5be1022` adjacent surfaces (email modal + PDF + email cover-note colors) · `21d6929` memory · `cd563f8`
+email cover-note tweak · `837c8a4` landing paragraph tweak.
 
-**The directive runbook is `notes/next_session_design_rebrand.md`** — read it first; it has the full scope,
-locked decisions, file map, test plan, and definition of done. Don't re-decide what's already locked there.
+**The rebrand itself:** palette teal→**terracotta** (`--accent #b56548`, hover/logo `#a1583d`; bg `#f3efe6`;
+surface `#fffdf8`; fg `#2b2820`; border `#e7e0d1`; + tokens for body/faint/placeholder/user-bubble/table-
+header/new-conv-border/tile-hover); typography → **Newsreader** (headings/wordmark) + **Hanken Grotesk**
+(body/UI); new **logo + wordmark identity**. **Landing** restructured (no top bar): centered identity ·
+subheading "Disability Benefits for Ontario Families" · serif hero "Let's Find Every Benefit Your Family
+Qualifies For" · supporting paragraph · input · "Or start with a common question" label · 8 tiles (2-col).
+**Active chat:** **slim ~60px sticky header** (logo + Antonio + New-conversation pill) — a **deliberate
+override** of the handoff's non-sticky note, sticky on active chat only; warm user bubbles w/ tail corner;
+logo avatar on assistant rows; terracotta `›` bullets + branded program tables via `.answer-prose` CSS over
+the existing ReactMarkdown output; docked composer. Copy/PDF/Email action row kept + recolored. Email modal,
+PDF (`web/lib/pdf.ts`), and email cover-note (`api/email/route.ts`) all terracotta.
 
-**Source design:** `~/Downloads/Ontario Caregiver Benefits Chat.zip` (persistent). Re-unzip to /tmp and read
-its `README.md` — that's the **self-sufficient, high-fidelity spec** (all hex/px/font/radius/shadow values).
-Logo: `assets/antonio-logo-terracotta.png`.
+**Two owner follow-up tweaks (also live):** (a) **email cover note** — body left-aligned (was a centered
+560px block) so it reads like a personal note, and owner-variant copy refreshed to "…If more questions come
+up about benefits, forms, or what to do next, we're here to help: askantonio.ca" (shared-variant copy
+unchanged). (b) **landing paragraph** — widened its max-width 512px→600px so it reads on two lines on desktop
+(no longer drops "I can do." to a lonely third line; still clamps to the column + collapses on mobile), and
+the em dash replaced with a period ("…you care for. Where you live…").
 
-**What changes (full rebrand):** palette teal→**terracotta** (`--accent #2f5d62→#b56548`, hover `#a1583d`;
-bg `#faf8f4→#f3efe6`; surface `#fffdf8`; fg `#2b2820`; border `#e7e0d1`); typography system-sans→**Newsreader
-+ Hanken Grotesk** (next/font); new **logo + wordmark identity**; landing restructure (identity · subheading
-"Disability Benefits for Ontario Families" · hero "Let's Find Every Benefit Your Family Qualifies For" ·
-paragraph · input · "Or start with a common question" label · 8 tiles); restyle tiles/input/mic/send/
-new-conversation/bubbles/avatar/answer-rendering (terracotta `›` bullets + styled tables).
+**Verification done:** `npx tsc --noEmit` + `npm run build` clean; preview-verified desktop 1440 + mobile 375
+(landing + active chat); behaviors confirmed intact (tile-click sends, New-conversation returns to landing,
+send enabled/disabled, docked placeholder, centered→docked transition); email send end-to-end vs
+`delivered@resend.dev` → `{sent:1}`; PDF terracotta branding confirmed by extracting text colors with pymupdf.
 
-**Owner-locked decisions:** (1) full rebrand; (2) behavior intact / appearance restyled (hover *colors*
-change, behavior doesn't); (3) **STICKY HEADER = deliberate override** of the handoff's non-sticky note —
-slim header (logo + Antonio + New conversation, ~60px) sticky on **active chat only**, landing keeps the
-centered identity block (the one intentional behavior change); (4) **keep** the Copy/PDF/Email action row
-(postdates the mock), restyle to terracotta; (5) also rebrand the **PDF** (`web/lib/pdf.ts`), **email
-cover-note accent** (`api/email/route.ts`), and **email modal** (`EmailModal.tsx`) to terracotta.
-
-**Tile copy already live + matches the design** — verify, don't change. The recent `Find every benefit…`
-subheading is **superseded** (it becomes the hero headline).
-
-**Done bar:** high-fidelity match on landing + active chat; sticky slim header on chat; all listed
-behaviors verified unchanged; action row/modal/PDF/email rebranded; tsc + `next build` clean; preview-
-verified desktop + mobile with screenshots; commit in chunks, **pause before push** (owner approves each).
-Pure appearance → **not golden-gated**. See [[f18-jtbd-affordances]] for the surfaces being restyled.
+**Reference (for any future design iteration):** source `~/Downloads/Ontario Caregiver Benefits Chat.zip`
+(persistent) — its `README.md` is the self-sufficient high-fidelity spec (all hex/px/font/radius/shadow);
+logo `assets/antonio-logo-terracotta.png`. The original directive runbook was `notes/next_session_design_
+rebrand.md`. Known cosmetic non-issue (owner OK, predates rebrand): landing placeholder "Type, or tap the
+mic to talk…" clips slightly on the single-line textarea at 375px (resolves on focus/typing).
+See [[f18-jtbd-affordances]] for the surfaces that were restyled.
