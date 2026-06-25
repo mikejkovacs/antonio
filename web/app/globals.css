@@ -2,27 +2,110 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --bg: #faf8f4;
-  --surface: #ffffff;
-  --fg: #1f2733;
-  --muted: #5d6675;
-  --accent: #2f5d62;
-  --border: #e7e1d8;
+  /* Brand palette — terracotta rebrand (2026-06-25). All values from the
+     design handoff README; kept as CSS variables so the theme stays editable. */
+  --bg: #f3efe6; /* warm cream page background */
+  --surface: #fffdf8; /* cards / input / tiles / avatar */
+  --fg: #2b2820; /* ink — headings, wordmark */
+  --body: #3a352c; /* long-form body text */
+  --muted: #76705f; /* muted supporting text */
+  --faint: #98917f; /* faint labels */
+  --placeholder: #a9a294; /* input placeholder */
+  --accent: #b56548; /* terracotta — send, markers, hover targets */
+  --accent-hover: #a1583d; /* darker terracotta — hover / logo color */
+  --border: #e7e0d1; /* default border */
+  --newconv-border: #e0d8c7; /* new-conversation pill border */
+  --tile-hover-border: #cf9d83; /* starter-tile hover border */
+  --user-bubble: #ece4d6; /* user message bubble */
+  --table-header-bg: #efe8da; /* program table header background */
+  --table-header-text: #807058; /* program table header text */
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-fg: var(--fg);
+  --color-body: var(--body);
   --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-placeholder: var(--placeholder);
   --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
   --color-border: var(--border);
+  --color-newconv-border: var(--newconv-border);
+  --color-tile-hover-border: var(--tile-hover-border);
+  --color-user-bubble: var(--user-bubble);
+  --color-table-header-bg: var(--table-header-bg);
+  --color-table-header-text: var(--table-header-text);
+
+  /* next/font wires these CSS variables in layout.tsx. */
+  --font-sans: var(--font-hanken);
+  --font-heading: var(--font-newsreader);
 }
 
 html,
 body {
   background: var(--bg);
-  color: var(--fg);
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--body);
+  font-family: var(--font-hanken), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Answer-rendering style — applied to the assistant's existing Markdown output
+   (not hardcoded). Overrides Tailwind Typography's low-specificity defaults to
+   give bullets a terracotta "›" marker and programs tables the branded look. */
+.answer-prose ul {
+  list-style: none;
+  margin: 0.75rem 0;
+  padding: 0;
+}
+.answer-prose ul > li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin: 0.5625rem 0; /* ~9px gap between items */
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--body);
+}
+.answer-prose ul > li::before {
+  content: "\203A"; /* › */
+  position: absolute;
+  left: 0.15rem;
+  top: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+.answer-prose ul > li > strong {
+  font-weight: 600;
+}
+
+.answer-prose table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow: hidden;
+  margin: 1rem 0;
+}
+.answer-prose thead th {
+  background: var(--table-header-bg);
+  color: var(--table-header-text);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 11px 16px;
+  text-align: left;
+}
+.answer-prose tbody td {
+  border-top: 1px solid var(--table-header-bg);
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--body);
+  padding: 13px 16px;
+}
+.answer-prose tbody td:first-child {
+  font-weight: 600;
 }
