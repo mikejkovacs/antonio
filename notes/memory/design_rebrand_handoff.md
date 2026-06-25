@@ -1,15 +1,25 @@
 ---
 name: design-rebrand-handoff
-description: "Full visual rebrand (Claude Design 'Ontario Caregiver Benefits Chat' → terracotta) is SPEC-LOCKED + deferred to a fresh session. Directive prompt at notes/next_session_design_rebrand.md. Design-only: restyle appearance, change zero behavior."
+description: "Full visual rebrand (Claude Design 'Ontario Caregiver Benefits Chat' → terracotta) is IMPLEMENTED + preview-verified (2026-06-25), committed in 3 chunks on main, awaiting owner push. Design-only: appearance restyled, zero behavior change."
 metadata:
   node_type: memory
   type: project
 ---
 
 A full **visual rebrand** of the Antonio web app was speced + decided with the owner on 2026-06-25, and
-**deferred to a fresh session** (this session was too long for a clean high-fidelity build). It is a
-**design-ONLY** pass — restyle appearance to match the handoff at high fidelity; **change no behavior,
-logic, state, data, API, or event handling**; wire restyled elements to the existing handlers.
+**IMPLEMENTED the same day** — a **design-ONLY** pass (appearance restyled to the handoff at high fidelity;
+zero behavior/logic/state/data/API/event change; restyled elements wired to the existing handlers).
+
+**STATUS — done, awaiting push.** Committed in 3 chunks on `main` (4f17bde foundation: tokens/fonts/logo ·
+65e794a Chat.tsx landing+active · 5be1022 adjacent surfaces). `npx tsc --noEmit` + `npm run build` clean.
+Preview-verified desktop 1440 + mobile 375: landing (identity/hero/tiles), active chat (slim sticky header,
+user bubbles, logo avatar, terracotta `›` bullets + branded table, docked input). Behaviors confirmed
+intact: tile-click sends, New-conversation returns to landing, send enabled/disabled, docked placeholder.
+Email send verified end-to-end vs `delivered@resend.dev` ({sent:1}); PDF terracotta branding confirmed by
+extracting text colors (`#b56548` answer label, `#98917f` corners, `#2b2820` body) with pymupdf. **Remaining:
+owner `git push` approval** (3 commits unpushed). One narrow follow-up if owner wants it: the landing
+placeholder "Type, or tap the mic to talk…" clips slightly on the single-line textarea at 375px (cosmetic;
+resolves on focus/typing).
 
 **The directive runbook is `notes/next_session_design_rebrand.md`** — read it first; it has the full scope,
 locked decisions, file map, test plan, and definition of done. Don't re-decide what's already locked there.
