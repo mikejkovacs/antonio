@@ -21,8 +21,8 @@ type Kind = "owner" | "shared";
 function coverNote(kind: Kind): { subject: string; html: string; text: string } {
   const link = `<a href="${SITE}" style="color:#b56548">askantonio.ca</a>`;
   const shell = (paras: string[]) =>
-    `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;padding:8px 4px">${paras
-      .map((p) => `<p style="margin:0 0 16px;color:#2b2820;font-size:15px;line-height:1.55">${p}</p>`)
+    `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:560px;margin:0;padding:8px 4px;text-align:left">${paras
+      .map((p) => `<p style="margin:0 0 16px;color:#2b2820;font-size:15px;line-height:1.55;text-align:left">${p}</p>`)
       .join("")}</div>`;
 
   if (kind === "owner") {
@@ -30,10 +30,10 @@ function coverNote(kind: Kind): { subject: string; html: string; text: string } 
       subject: "Your conversation with Antonio",
       html: shell([
         "Here's your recent conversation with Antonio, attached as a PDF.",
-        `We hope it was helpful. If more questions come up — about benefits, forms, or what to do next — Antonio is here whenever you need: ${link}`,
+        `We hope it was helpful. If more questions come up about benefits, forms, or what to do next, we're here to help: ${link}`,
         "— Antonio",
       ]),
-      text: "Here's your recent conversation with Antonio, attached as a PDF.\n\nWe hope it was helpful. If more questions come up — about benefits, forms, or what to do next — Antonio is here whenever you need: askantonio.ca\n\n— Antonio",
+      text: "Here's your recent conversation with Antonio, attached as a PDF.\n\nWe hope it was helpful. If more questions come up about benefits, forms, or what to do next, we're here to help: askantonio.ca\n\n— Antonio",
     };
   }
   return {
