@@ -56,7 +56,16 @@ broad-thin queries *sometimes* survey instead of floor-then-invite — tiles exe
 they're a useful forcing function for the F7 tuning. Empirical confirmation = a ~$1 affected-subset run
 (verification spend, NOT a gated change). See [[answer-design-thread]].
 
-## Iteration 2 — share/export affordances (DESIGNED, not built; owner-confirmed specifics 2026-06-24)
+## Iteration 2 — share/export affordances
+**Copy-icon: LIVE.** **PDF download: BUILT + LIVE 2026-06-25 (commit `1ce1192`, pushed).** Email: still
+pending (Resend-gated). PDF implementation: `web/lib/pdf.ts` dynamic-imports **pdfmake 0.3 + marked +
+html-to-pdfmake** (kept out of main bundle); text-based/selectable; answer markdown (headings/bold/italic/
+lists/links/tables) → real PDF text; corner branding "Antonio" (TL+BL) / "askantonio.ca" (TR+BR) every page;
+filename `Antonio-conversation-YYYY-MM-DD.pdf` (en-CA date, client-side). pdfmake 0.3 vfs gotcha: use
+`pdfMake.addVirtualFileSystem(vfs)` (vfs_fonts default-exports the vfs object). Button = download icon +
+"PDF" label, shown only under the **latest** answer (whole-thread action; exports all turns); per-answer Copy
+unchanged. `next build` compiles clean (the real pdfmake/vfs prod-bundle risk — passed). Verified: rendered a
+valid 2-page Letter PDF in preview. **Owner-confirmed specifics (2026-06-24):**
 Placement: under each answer / thread-level (NO left rail — fights mobile; the app is centered single-column,
 voice-first). **The PDF is the artifact; everything else just delivers it. One PDF generator feeds both
 Download and Email** (client builds the PDF, Download saves locally, Email POSTs the same bytes to the send
