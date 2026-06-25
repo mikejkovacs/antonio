@@ -57,8 +57,24 @@ they're a useful forcing function for the F7 tuning. Empirical confirmation = a 
 (verification spend, NOT a gated change). See [[answer-design-thread]].
 
 ## Iteration 2 — share/export affordances
-**Copy-icon: LIVE.** **PDF download: BUILT + LIVE 2026-06-25 (commit `1ce1192`, pushed).** Email: still
-pending (Resend-gated). PDF implementation: `web/lib/pdf.ts` dynamic-imports **pdfmake 0.3 + marked +
+**Copy-icon: LIVE.** **PDF download: BUILT + LIVE 2026-06-25 (commit `1ce1192`, pushed).**
+
+**Email: SPEC LOCKED 2026-06-25, build pending Resend/DNS.** Envelope icon + "Email" label in the action row
+under the **latest answer only** (whole-thread, like PDF). Opens a **modal** ("Email this conversation").
+Fields: **"Your email"** (the owner) + **"Share with someone else (optional)"** + **"+ Add another"** (cap 5).
+Validation: ≥1 valid email; Send disabled until valid; "Sending…"; success **"Sent ✓"** auto-close ~1.5s;
+error inline, keep addresses. Sends the **same branded whole-thread PDF as attachment** from
+**`noreply@askantonio.ca`** (Resend). **Conditional cover notes:** the "Your email" recipient gets *"Your
+conversation with Antonio / Here's your recent conversation… askantonio.ca"* (NO "pick up where you left off"
+— threads aren't stored); "Share with someone else" recipients get *"A conversation with Antonio was shared
+with you / Someone shared their recent conversation… askantonio.ca"* (honest subject + one explainer line +
+single soft CTA = not spammy). **Aggregate logging in Neon: `{thread_id, recipient_count, timestamp}`, NO
+addresses** (may persist later) — a shareability signal ([[shareability-as-design-driver]]). **DNS lives in
+VERCEL** (askantonio.ca nameservers = vercel-dns.com; GoDaddy is registrar only); Resend domain = root
+`askantonio.ca`. **Build gated on:** owner creates Resend API key + verifies the domain + sets
+`RESEND_API_KEY` in Vercel env + `web/.env.local`. Then build `/api/email` + the modal, test a real send.
+
+PDF implementation: `web/lib/pdf.ts` dynamic-imports **pdfmake 0.3 + marked +
 html-to-pdfmake** (kept out of main bundle); text-based/selectable; answer markdown (headings/bold/italic/
 lists/links/tables) → real PDF text; corner branding "Antonio" (TL+BL) / "askantonio.ca" (TR+BR) every page;
 filename `Antonio-conversation-YYYY-MM-DD.pdf` (en-CA date, client-side). pdfmake 0.3 vfs gotcha: use
