@@ -212,7 +212,7 @@ export default function Chat() {
   // bottom once a conversation is underway. It's a plain helper (not a nested
   // component) so inlining it at the call site doesn't remount the textarea on
   // every render.
-  function renderComposer() {
+  function renderComposer(docked = false) {
     return (
       <>
         {(recording || transcribing) && (
@@ -232,7 +232,11 @@ export default function Chat() {
             )}
           </div>
         )}
-        <div className="flex items-end gap-2 rounded-2xl border border-border bg-surface p-2">
+        <div
+          className={`flex items-end gap-2 rounded-2xl border border-border bg-surface shadow-[0_2px_10px_rgba(72,58,30,.05)] ${
+            docked ? "pb-[7px] pl-[18px] pr-[7px] pt-[7px]" : "py-2 pl-5 pr-2"
+          }`}
+        >
           <textarea
             ref={inputRef}
             value={input}
@@ -244,8 +248,16 @@ export default function Chat() {
               }
             }}
             rows={1}
-            placeholder={transcribing ? "Transcribing…" : "Type or tap the mic…"}
-            className="max-h-40 flex-1 resize-none overflow-y-auto bg-transparent px-2 py-2 text-fg outline-none"
+            placeholder={
+              transcribing
+                ? "Transcribing…"
+                : docked
+                  ? "Reply to Antonio…"
+                  : "Type, or tap the mic to talk…"
+            }
+            className={`max-h-40 flex-1 resize-none overflow-y-auto bg-transparent py-2 leading-[1.4] text-fg outline-none placeholder:text-placeholder ${
+              docked ? "text-[15px]" : "text-[16px]"
+            }`}
           />
           <button
             type="button"
@@ -255,8 +267,8 @@ export default function Chat() {
             title={recording ? "Stop recording" : "Speak"}
             className={
               recording
-                ? "flex h-10 w-10 animate-pulse cursor-pointer items-center justify-center rounded-full bg-red-600 text-white ring-2 ring-red-300"
-                : "flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-border text-accent transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
+                ? `flex ${docked ? "h-[38px] w-[38px]" : "h-10 w-10"} animate-pulse cursor-pointer items-center justify-center rounded-full bg-red-600 text-white ring-2 ring-red-300`
+                : `flex ${docked ? "h-[38px] w-[38px]" : "h-10 w-10"} cursor-pointer items-center justify-center rounded-full border border-border bg-white text-[#7a7363] transition-colors hover:border-accent hover:text-accent disabled:cursor-default disabled:opacity-50`
             }
           >
             {recording ? (
@@ -272,7 +284,7 @@ export default function Chat() {
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2"
+                strokeWidth="1.7"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 aria-hidden="true"
@@ -287,7 +299,9 @@ export default function Chat() {
             type="button"
             onClick={() => send()}
             disabled={sending || input.trim().length === 0}
-            className="flex h-10 cursor-pointer items-center rounded-full bg-accent px-4 font-medium text-white transition-colors enabled:hover:bg-[#264c50] disabled:cursor-default disabled:opacity-50"
+            className={`flex cursor-pointer items-center rounded-full bg-accent font-semibold text-white transition-colors enabled:hover:bg-accent-hover disabled:cursor-default disabled:opacity-50 ${
+              docked ? "h-[38px] px-[18px] text-[14px]" : "h-10 px-5 text-[14px]"
+            }`}
           >
             Send
           </button>
@@ -297,52 +311,57 @@ export default function Chat() {
   }
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6">
-      <header className="border-b border-border py-5">
-        <div className="flex items-start justify-between gap-3">
-          <h1 className="text-xl font-semibold text-fg">Antonio</h1>
-          {messages.length > 0 && (
-            <button
-              type="button"
-              onClick={newConversation}
-              disabled={sending}
-              className="shrink-0 cursor-pointer rounded-full border border-border px-3 py-1.5 text-sm text-accent transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
-            >
-              New conversation
-            </button>
-          )}
-        </div>
-        <p className="mt-1.5 text-base text-fg">
-          Find every benefit your family qualifies for in Ontario
-        </p>
-      </header>
-
+    <div className="flex h-dvh flex-col bg-bg">
       {messages.length === 0 ? (
-        // Empty state: the intro line, then the centered composer, then the
-        // starter tiles below it. Vertically centered as a group; the wrapper
-        // scrolls if the group is taller than the viewport (e.g. 8 tiles on a
-        // small phone).
-        <div className="flex flex-1 flex-col overflow-y-auto">
-          <div className="m-auto w-full py-6">
-            <p className="mb-[18px] text-sm text-muted">
-              Start by telling me about yourself and the person you care for —
-              where you live, their situation, whatever feels important. The
-              more you share, the more I can do. Type it, or tap the mic and
-              talk.
+        // Landing (empty state): no top bar — a centered identity block, hero,
+        // input, and the starter tiles. The wrapper scrolls if the group is
+        // taller than the viewport (e.g. 8 tiles on a small phone).
+        <div className="flex-1 overflow-y-auto">
+          <div className="mx-auto flex w-full max-w-[620px] flex-col items-center px-5 pb-14 pt-[60px] text-center">
+            {/* Identity — wordmark centered in the column; the logo is pulled
+                out of flow to its left so it doesn't shift the word off-center,
+                and nudged up ~12% of its height. */}
+            <div className="relative inline-flex items-center justify-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/antonio-logo-terracotta.png"
+                alt=""
+                aria-hidden="true"
+                className="absolute right-full mr-[11px] h-[34px] w-auto -translate-y-[12%]"
+              />
+              <span className="font-heading text-[19px] font-semibold tracking-[0.01em] text-fg">
+                Antonio
+              </span>
+            </div>
+
+            <p className="mt-[9px] text-[13px] font-normal text-faint">
+              Disability Benefits for Ontario Families
             </p>
-            {renderComposer()}
-            <div className="mt-6">
-              <p className="mb-3 text-sm text-muted">
-                Not sure where to begin? Tap one of these:
+
+            <h1 className="mt-[44px] max-w-[560px] text-balance font-heading text-[32px] font-normal leading-[1.25] text-fg">
+              Let&apos;s Find Every Benefit Your Family Qualifies For
+            </h1>
+
+            <p className="mt-4 max-w-[512px] text-[16px] font-normal leading-[1.6] text-muted">
+              Tell me about yourself and the person you care for — where you
+              live, their situation, whatever feels important. The more you
+              share, the more I can do.
+            </p>
+
+            <div className="mt-[30px] w-full text-left">{renderComposer(false)}</div>
+
+            <div className="mt-[30px] w-full text-left">
+              <p className="mb-[13px] text-[13px] font-medium text-faint">
+                Or start with a common question
               </p>
-              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                 {STARTERS.map((s) => (
                   <button
                     key={s.text}
                     type="button"
                     onClick={() => send(s.text)}
                     disabled={sending || !threadId}
-                    className="cursor-pointer rounded-xl border border-border bg-surface px-3 py-2.5 text-left text-sm leading-snug text-fg transition-colors hover:border-accent disabled:cursor-default disabled:opacity-50"
+                    className="cursor-pointer rounded-[13px] border border-border bg-surface px-[17px] py-[14px] text-left text-[14.5px] leading-[1.4] text-fg transition-all duration-150 hover:-translate-y-px hover:border-tile-hover-border hover:shadow-[0_4px_14px_rgba(72,58,30,.07)] disabled:cursor-default disabled:opacity-50"
                   >
                     {s.text}
                   </button>
@@ -352,26 +371,49 @@ export default function Chat() {
           </div>
         </div>
       ) : (
-        // Active conversation: messages scroll, the composer docks at the
-        // bottom and stays there for the rest of the thread.
+        // Active conversation: slim sticky header (deliberate override of the
+        // handoff — always-reachable "New conversation"), a scrolling
+        // conversation column, and the docked composer pinned at the bottom.
         <>
-          <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-4">
+          <header className="flex h-[60px] shrink-0 items-center justify-between border-b border-border bg-bg px-6">
+            <div className="flex items-center gap-[9px]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/antonio-logo-terracotta.png" alt="" aria-hidden="true" className="h-7 w-auto" />
+              <span className="font-heading text-[16px] font-semibold text-fg">Antonio</span>
+            </div>
+            <button
+              type="button"
+              onClick={newConversation}
+              disabled={sending}
+              className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-newconv-border bg-surface px-[15px] py-2 text-[13px] font-semibold text-[#5f5849] shadow-[0_1px_2px_rgba(72,58,30,.04)] transition-colors hover:border-accent hover:text-accent disabled:cursor-default disabled:opacity-50"
+            >
+              <span className="text-[16px] leading-none">+</span>
+              New conversation
+            </button>
+          </header>
+
+          <div ref={scrollRef} className="flex-1 overflow-y-auto">
+            <div className="mx-auto flex max-w-[640px] flex-col gap-5 px-5 py-7">
             {messages.map((m, i) =>
           m.role === "user" ? (
             // Your messages: a compact bubble, right-aligned.
             <div key={i} className="flex justify-end">
-              <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl bg-accent px-4 py-2.5 text-white">
+              <div className="max-w-[78%] whitespace-pre-wrap rounded-[18px_18px_4px_18px] bg-user-bubble px-[18px] py-[13px] text-[15px] leading-[1.5] text-fg">
                 {m.content}
               </div>
             </div>
           ) : (
-            // Answers: full-width, rendered Markdown, sized for long-form reading.
-            <div key={i}>
+            // Answers: avatar + rendered Markdown, sized for long-form reading.
+            <div key={i} className="flex gap-3">
+              <div className="mt-0.5 flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full border border-border bg-surface">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/antonio-logo-terracotta.png" alt="" aria-hidden="true" className="h-[22px] w-auto" />
+              </div>
+              <div className="min-w-0 flex-1">
               <div
-                className="prose prose-sm sm:prose-base max-w-none leading-relaxed text-fg
-                  prose-headings:text-fg prose-headings:font-semibold prose-headings:mt-5 prose-headings:mb-2
-                  prose-p:text-fg prose-p:my-3
-                  prose-li:text-fg prose-li:my-1 prose-ul:my-3 prose-ol:my-3
+                className="answer-prose prose prose-sm max-w-none text-[15px] leading-[1.65] text-body
+                  prose-headings:font-heading prose-headings:text-fg prose-headings:font-semibold prose-headings:mt-5 prose-headings:mb-2
+                  prose-p:text-body prose-p:my-3
                   prose-strong:text-fg prose-strong:font-semibold
                   prose-a:text-accent prose-a:underline prose-a:underline-offset-2"
               >
@@ -505,11 +547,15 @@ export default function Chat() {
                   )}
                 </div>
               )}
+              </div>
             </div>
           ),
         )}
+            </div>
           </div>
-          <div className="sticky bottom-0 bg-bg pb-4 pt-2">{renderComposer()}</div>
+          <div className="shrink-0 border-t border-border bg-bg px-5 pb-[22px] pt-[14px]">
+            <div className="mx-auto max-w-[640px]">{renderComposer(true)}</div>
+          </div>
         </>
       )}
       <EmailModal
@@ -518,6 +564,6 @@ export default function Chat() {
         messages={messages}
         threadId={threadId}
       />
-    </main>
+    </div>
   );
 }
