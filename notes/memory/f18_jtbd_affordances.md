@@ -59,7 +59,13 @@ they're a useful forcing function for the F7 tuning. Empirical confirmation = a 
 ## Iteration 2 — share/export affordances
 **Copy-icon: LIVE.** **PDF download: BUILT + LIVE 2026-06-25 (commit `1ce1192`, pushed).**
 
-**Email: SPEC LOCKED 2026-06-25, build pending Resend/DNS.** Envelope icon + "Email" label in the action row
+**Email: BUILT + LIVE 2026-06-25 (commit `3887047`, pushed).** `web/app/api/email/route.ts` (Resend) +
+`web/components/EmailModal.tsx`; `email_shares` table created in Neon (shared prod DB); `RESEND_API_KEY` in
+Vercel + local; domain `askantonio.ca` verified; sends from `noreply@askantonio.ca`. **pdfmake 0.3 gotcha
+hit + fixed:** `getBase64()` returns a Promise now (0.2's callback form hung) — `pdf.ts` shared `buildPdf()`
+feeds both download + base64-for-email. Verified vs Resend `delivered@resend.dev` sink (owner/shared notes,
+validation, dedup, attachment, aggregate row), modal e2e reached "Sent", `next build` clean. Spec as
+locked: Envelope icon + "Email" label in the action row
 under the **latest answer only** (whole-thread, like PDF). Opens a **modal** ("Email this conversation").
 Fields: **"Your email"** (the owner) + **"Share with someone else (optional)"** + **"+ Add another"** (cap 5).
 Validation: ≥1 valid email; Send disabled until valid; "Sending…"; success **"Sent ✓"** auto-close ~1.5s;
