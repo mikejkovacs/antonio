@@ -19,10 +19,10 @@ type Kind = "owner" | "shared";
  * see one another's addresses.
  */
 function coverNote(kind: Kind): { subject: string; html: string; text: string } {
-  const link = `<a href="${SITE}" style="color:#2f5d62">askantonio.ca</a>`;
+  const link = `<a href="${SITE}" style="color:#b56548">askantonio.ca</a>`;
   const shell = (paras: string[]) =>
     `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;padding:8px 4px">${paras
-      .map((p) => `<p style="margin:0 0 16px;color:#1f2733;font-size:15px;line-height:1.55">${p}</p>`)
+      .map((p) => `<p style="margin:0 0 16px;color:#2b2820;font-size:15px;line-height:1.55">${p}</p>`)
       .join("")}</div>`;
 
   if (kind === "owner") {

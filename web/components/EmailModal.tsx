@@ -183,7 +183,7 @@ export default function EmailModal({
                 type="button"
                 onClick={handleSend}
                 disabled={!canSend}
-                className="cursor-pointer rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-colors enabled:hover:bg-[#264c50] disabled:cursor-default disabled:opacity-50"
+                className="cursor-pointer rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-colors enabled:hover:bg-accent-hover disabled:cursor-default disabled:opacity-50"
               >
                 {status === "sending" ? "Sending…" : "Send"}
               </button>

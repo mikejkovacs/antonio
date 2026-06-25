@@ -12,10 +12,10 @@
 
 type Message = { role: "user" | "assistant"; content: string };
 
-const ACCENT = "#2f5d62";
-const FG = "#1f2733";
-const MUTED = "#5d6675";
-const BRAND = "#9b9183";
+const ACCENT = "#b56548";
+const FG = "#2b2820";
+const MUTED = "#76705f";
+const BRAND = "#98917f";
 
 function brandColumns() {
   const corner = (text: string, alignment: "left" | "right") => ({
