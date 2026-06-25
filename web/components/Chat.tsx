@@ -342,8 +342,8 @@ export default function Chat() {
               Let&apos;s Find Every Benefit Your Family Qualifies For
             </h1>
 
-            <p className="mt-4 max-w-[512px] text-[16px] font-normal leading-[1.6] text-muted">
-              Tell me about yourself and the person you care for — where you
+            <p className="mt-4 max-w-[600px] text-[16px] font-normal leading-[1.6] text-muted">
+              Tell me about yourself and the person you care for. Where you
               live, their situation, whatever feels important. The more you
               share, the more I can do.
             </p>
