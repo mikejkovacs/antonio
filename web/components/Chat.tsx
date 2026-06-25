@@ -334,7 +334,7 @@ export default function Chat() {
               </span>
             </div>
 
-            <p className="mt-[9px] text-[13px] font-normal text-faint">
+            <p className="mt-[9px] text-[15px] font-normal text-muted">
               Disability Benefits for Ontario Families
             </p>
 
