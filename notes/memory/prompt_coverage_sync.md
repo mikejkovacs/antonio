@@ -24,9 +24,17 @@ non-Hamilton local answer**, not just one slip.
 **hand-written prompt prose** is manual — and onboarding runbooks ([[landscape-onboarding-runbook-plan]]) focus
 on the data, so the prose gets forgotten.
 
+**Recurrence + a SECOND drift site (2026-06-26, Simcoe onboarding):** synced again for the County of Simcoe
+(127→**137** programs / 67→**77** municipal / 95→**96** interactions / 82→**94** local resources; "five"→"six
+onboarded local areas"). Caught a **second drift location beyond `alpha_system_prompt.md`**: the GENERATOR's own
+hand-written schema-summary prose in `build_alpha_context.py` (the "Covered local areas:" line) had **silently
+omitted York** since the York onboarding — so the generator is NOT fully self-describing; its prose blocks
+(local-tier header, crosswalk municipality list, the two-tier bridging block, "Covered local areas") are also
+manual and also drift. **Sync BOTH files when onboarding a tier.**
+
 **How to apply:** when onboarding a new local tier (or any data growth the prompt narrates), **also update the
-frozen prompt's coverage prose** — the §Scope counts and the Rule-6 in-the-local-tier vs. not-yet list — and
-re-run the golden harness (it's a frozen-prompt change → owner-gated full run, [[answer-design-thread]]).
+frozen prompt's coverage prose** — in BOTH `alpha_system_prompt.md` (§Scope counts + the Rule-6 in-the-local-tier
+list) AND the `build_alpha_context.py` schema-summary prose blocks — and re-run the golden harness (it's a frozen-prompt change → owner-gated full run, [[answer-design-thread]]).
 Better long-term: make the prose **defer to the served data** ("the local tier as listed in your context")
 instead of hardcoding a city list, so it can't go stale. Counts to source from data, not memory: `programs.csv`
 by `jurisdiction` (federal/provincial_on/local_on), `program_interactions.csv`, `local_resources.csv`,

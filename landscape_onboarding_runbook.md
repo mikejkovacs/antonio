@@ -4,6 +4,18 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.4 (2026-06-26)** — added the **County of Simcoe worked example** (§6) after onboarding Simcoe as the
+  6th area (the **first two-tier COUNTY**, and the largest: 16 lower-tier municipalities). Three reusable
+  lessons: (1) **a shared DSO region can still split the Passport agency by sub-area** — Simcoe is DSO Central
+  East (operated by YSSN, shared with York) yet its Passport agency is **Catulpa**, not YSSN; verify the Passport
+  agency per sub-area even when the DSO region is reused (so DSO/CTC reuse ≠ Passport reuse). (2) **the home-care
+  boundary can split a county** — 13 Simcoe municipalities are Ontario Health atHome North Simcoe Muskoka but the
+  3 southernmost (Bradford West Gwillimbury, New Tecumseth, Adjala-Tosorontio) are *Central*; when the OH atHome
+  postal-code lookup is blocked, resolve the split from a **home-care provider's service-area record** (SE Health's
+  "Simcoe County except …" enumeration nailed it). (3) **parallel research agents scale the per-municipality sweep**
+  — a regional-programs + provider-landscape + two geography agents (north/south) fan-out kept a 16-municipality
+  build thorough without 16 serial passes. Also: townofbwg.com 404s robot fetches (mid-migration), empowersimcoe.ca
+  403s WebFetch — recorded for the refresh path.
 - **v1.3 (2026-06-15)** — added the **York worked example** (§6) after onboarding York as the 5th area
   (the most-regional two-tier region). Two reusable lessons captured there: (1) a region can pull
   *recreation* up to the regional tier too (York PLAY), not just transit — verify the rec tier, not
@@ -308,11 +320,49 @@ Strategy sign-off: owner (York beta users Leah B. + Sophie P.), 2026-06-15.
 > exclusion, so it's carried in compact-surviving program text, not an interaction row (honesty
 > over coverage). Same binding constraint: contact verification, not modeling.
 
+### Worked example — County of Simcoe (6th area, the FIRST two-tier COUNTY + the largest, complete 2026-06-26)
+```
+Area name: County of Simcoe (16 lower-tier: Wasaga Beach, Collingwood, Clearview, Midland,
+  Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil,
+  Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn). Separated single-tier cities Barrie +
+  Orillia are NOT county members but the County delivers their social services.
+Trigger: new local area (beta contact Andrew R., Wasaga Beach)
+Service-delivery structure: TWO-TIER COUNTY. County of Simcoe (Service System Manager) delivers
+  OW + child care + social housing/RGI + Ontario Renovates + discretionary health benefits PLUS
+  the region-wide Simcoe County LINX conventional transit AND LINX PLUS+ specialized transit —
+  all at the COUNTY (upper) tier. Lower-tier municipalities add only some local conventional
+  transit (Wasaga Beach Transit, Colltrans, Mid-Pen, BWG Transit, Innisfil's Uber-model) and
+  recreation fee-assistance (only Collingwood, Tiny, Innisfil, Oro-Medonte have a real means-
+  tested one; most route to Jumpstart). Sub-county specialized transit: South Georgian Bay
+  TransitPLUS (Wasaga Beach+Collingwood+Clearview, Landmark Bus Lines) + New Tecumseth's own
+  Community Transportation Program; Community Reach runs Midland/Penetanguishene accessible transit.
+Overlapping service regions: DSO Central East Region (operated by YSSN — SHARED with York, reuse
+  loc_dso_central_east); Passport via CATULPA Community Support Services (Simcoe agency — NOT the
+  York YSSN agency, NEW row); CTC = Children's Treatment Network of Simcoe York (CTNSY — SHARED
+  with York, reuse) + RVH Children's Development Services as the Simcoe lead site; OH atHome SPLIT
+  (North Simcoe Muskoka for 13; Central for Bradford WG + New Tecumseth + Adjala-Tosorontio);
+  school boards Simcoe County DSB + Simcoe Muskoka Catholic DSB + CS Viamonde + CSC MonAvenir.
+Access method per domain: simcoe.ca WebFetch-OK (PDFs parse-locally; Ontario Renovates URLs are
+  year-stamped + en-dash). townofbwg.com 404s robots (mid-migration → in-browser re-verify).
+  empowersimcoe.ca 403s WebFetch (registry-corroborated). OH atHome postal lookup blocked →
+  resolve the home-care split from a home-care provider's service-area record (SE Health NSM).
+Same-region bodies to reuse: DSO Central East (loc_dso_central_east), CTNSY (loc_ctn_simcoe_york),
+  YSAN (loc_ysan) — extend serves_municipalities, do NOT re-author. Catulpa is NEW (Simcoe Passport).
+Strategy sign-off: owner, 2026-06-26 (scope = whole county).
+```
+> Simcoe outcome: 16 crosswalk rows, 10 Kind-1 programs (4 county-tier + 2 sub-county specialized transit +
+> 4 municipal rec), 12 new provider rows (+3 extended: DSO CER, CTNSY, YSAN), 1 bypass interaction, 27 joins —
+> **zero new requirements/evidence types minted** (Hamilton's set still covers everything, as with Peel/York).
+> Compact context ~225K tokens (chars/4). New wrinkles vs prior units: (1) Passport agency differs WITHIN a
+> reused DSO region (Catulpa vs YSSN); (2) the home-care boundary splits the county (3 south munis = Central).
+> Full record: `notes/simcoe_onboarding_research.md`. Same binding constraint: contact verification, not modeling.
+
 ### Next areas (M2 — parameter blocks to be filled at sign-off)
 - **Toronto** — single-tier; city delivers everything (former municipalities North York / Scarborough / Etobicoke are aliases). **ONE crosswalk row.**
 - **Peel** — ✅ DONE 2026-06-03 (two-tier; worked example above).
 - **Halton** — ✅ DONE 2026-06-11 (two-tier; specialized transit stays at the city — the Peel inverse).
 - **York** — ✅ DONE 2026-06-15 (two-tier; worked example above; the most-regional region — transit *and* rec regional).
+- **County of Simcoe** — ✅ DONE 2026-06-26 (first two-tier COUNTY + largest, 16 munis; worked example above; Passport-agency-differs-within-shared-DSO-region; home-care split).
 (Structure verified 2026-06-02; memory `mvp-local-launch-set`, `cmsm-city-program-split`.)
 
 ---
