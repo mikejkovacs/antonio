@@ -1,5 +1,5 @@
 # ALPHA RUNTIME CONTEXT — COMPACT MODE
-# Generated from Layer 1 (local tier — Hamilton + Peel + Toronto + Halton). Last verified: 2026-06-03.
+# Generated from Layer 1 (local tier — Hamilton, Peel, Toronto, Halton, York, Simcoe).
 # This is the V1 alpha runtime variant. Trimmed for production use.
 
 

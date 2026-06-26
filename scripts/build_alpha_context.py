@@ -229,6 +229,32 @@ def _row_count(filename: str) -> int:
         return sum(1 for _ in csv.DictReader(f))
 
 
+_AREA_PREFIXES = ("Regional Municipality of ", "Region of ", "County of ",
+                  "District Municipality of ", "United Counties of ", "City of ", "Town of ")
+
+
+def _local_area_list() -> str:
+    """The onboarded local areas, DERIVED from geography_crosswalk (first-appearance order) so
+    the runtime header can never drift behind the data (the Simcoe-onboarding fix: this line used
+    to hardcode 'Hamilton + Peel + Toronto + Halton' and silently shipped York/Simcoe behind).
+    single-tier -> municipality; lower-tier -> upper_tier minus its governance prefix."""
+    seen, out = set(), []
+    with (ROOT / "data" / "geography_crosswalk.csv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["municipality_type"] == "single_tier":
+                tok = r["municipality"]
+            else:
+                tok = r["upper_tier"]
+                for pre in _AREA_PREFIXES:
+                    if tok.startswith(pre):
+                        tok = tok[len(pre):].strip()
+                        break
+            if tok not in seen:
+                seen.add(tok)
+                out.append(tok)
+    return ", ".join(out)
+
+
 def schema_compact_summary() -> str:
     """A 1-page schema overview for compact mode. Counts are derived from the live
     CSVs (not hardcoded) so the served context can't contradict the rendered data."""
@@ -416,7 +442,7 @@ sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.c
 def build_full() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — FULL MODE\n")
-    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel + Toronto + Halton). Last verified: 2026-06-03.\n")
+    parts.append(f"# Generated from Layer 1 (local tier — {_local_area_list()}).\n")
     parts.append("# This is the comprehensive baseline; runtime uses the compact variant.\n")
 
     parts.append(header("SYSTEM PROMPT"))
@@ -471,7 +497,7 @@ def build_full() -> str:
 def build_compact() -> str:
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — COMPACT MODE\n")
-    parts.append("# Generated from Layer 1 (local tier — Hamilton + Peel + Toronto + Halton). Last verified: 2026-06-03.\n")
+    parts.append(f"# Generated from Layer 1 (local tier — {_local_area_list()}).\n")
     parts.append("# This is the V1 alpha runtime variant. Trimmed for production use.\n")
 
     parts.append(header("SYSTEM PROMPT"))
