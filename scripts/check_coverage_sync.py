@@ -63,7 +63,8 @@ def compute():
 # Each is a spot whose job is to list all onboarded areas. A contrastive sentence that names
 # only a subset (e.g. "in PEEL ... but in HALTON ...") is deliberately NOT listed here.
 AREA_BLOCKS = [
-    ("alpha_system_prompt.md", "**Schema target:**", "\n"),
+    # NB the "**Schema target:**" line lives ABOVE the SERVED-PROMPT-START sentinel, so it is human-only
+    # meta (not embedded) and is intentionally NOT checked — only served enumerations are guarded.
     ("alpha_system_prompt.md", "Layer 1 includes a municipal layer for", "the grounding rule below governs"),
     ("alpha_system_prompt.md", "the family's municipality is in the local tier (", ")"),
     ("scripts/build_alpha_context.py", "LOCAL TIER (", ")."),

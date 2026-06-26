@@ -221,6 +221,25 @@ def schema_full_section() -> str:
     )
 
 
+_SERVED_SENTINEL = "<!-- SERVED-PROMPT-START -->"
+
+
+def read_served_prompt() -> str:
+    """Embed only the OPERATIVE prompt — everything from the SERVED-PROMPT-START sentinel onward —
+    so the human-only Version changelog at the top of alpha_system_prompt.md (stale counts, the
+    historical 'Hamilton is the only municipality covered' phrase) never reaches the model
+    (memory: prompt-coverage-sync). Fallback: if the sentinel is missing, serve the WHOLE file and
+    warn loudly — never silently strip operative content."""
+    text = read_file(ROOT / "alpha_system_prompt.md")
+    idx = text.find(_SERVED_SENTINEL)
+    if idx < 0:
+        sys.stderr.write(
+            "WARNING: SERVED-PROMPT-START sentinel not found in alpha_system_prompt.md — serving the "
+            "WHOLE file (including the human-only changelog). Restore the sentinel before ## Identity.\n")
+        return text
+    return text[idx + len(_SERVED_SENTINEL):].lstrip("\n")
+
+
 def _row_count(filename: str) -> int:
     """Count data rows (excluding header) in a data CSV — keeps the schema summary's
     stated counts derived from the live data so they can never drift (the 2026-06-23
@@ -446,7 +465,7 @@ def build_full() -> str:
     parts.append("# This is the comprehensive baseline; runtime uses the compact variant.\n")
 
     parts.append(header("SYSTEM PROMPT"))
-    parts.append(read_file(ROOT / "alpha_system_prompt.md"))
+    parts.append(read_served_prompt())
 
     parts.append(header("DECLINE LANGUAGE TEMPLATES"))
     parts.append(read_file(ROOT / "decline_language_map.md"))
@@ -501,7 +520,7 @@ def build_compact() -> str:
     parts.append("# This is the V1 alpha runtime variant. Trimmed for production use.\n")
 
     parts.append(header("SYSTEM PROMPT"))
-    parts.append(read_file(ROOT / "alpha_system_prompt.md"))
+    parts.append(read_served_prompt())
 
     parts.append(header("DECLINE LANGUAGE TEMPLATES"))
     parts.append(read_file(ROOT / "decline_language_map.md"))
