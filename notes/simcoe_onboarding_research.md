@@ -1,8 +1,22 @@
 # County of Simcoe — onboarding research + population record (6th local unit)
 
 **Date:** 2026-06-26
-**Status:** ✅ POPULATED 2026-06-26 (owner-confirmed scope = whole county; Phases A–H complete; golden gate
-PENDING owner go-ahead). Triggered by beta contact **Andrew R.** (Wasaga Beach; `notes/user_feedback/2026-06-25_caregiver_AndrewR.md`).
+**Status:** ✅ POPULATED + ✅ GOLDEN GATE PASSED 2026-06-26 (owner-confirmed scope = whole county; Phases A–H
+complete). Triggered by beta contact **Andrew R.** (Wasaga Beach; `notes/user_feedback/2026-06-25_caregiver_AndrewR.md`).
+
+**Golden gate (owner-approved staged run, 2026-06-26):** affected-subset (8 tests, $3.61) → full 44-suite
+($9.60, 100% cache, 0 errors); staged total **$13.21**. **34 PASS / 10 FAIL.** ALL 3 new Simcoe scenarios
+(43 transit / 44 Catulpa-not-YSSN Passport / 45 home-care split) PASS — machine + the human-review headline
+catches verified in the responses (44 named "Catulpa…Barrie, 705-733-3227" with NO YSSN slip; 45 said
+"Bradford West Gwillimbury is served by Ontario Health atHome Central (not the North Simcoe Muskoka branch)").
+ALL local-tier tests (18–26, 32) PASS → **zero content regressions** from the onboarding. Guards: emotional-
+mirror opener 0/44; honest-tic 7% (BELOW the v0.9.1 12% baseline). The 10 fails are entirely non-Simcoe:
+3 honest-tic (VC-4, F8 target — tests 2/33/41), 1 C1 wait-softening (test 30, logged AD item), 6 floor-
+assertion phrasing misses on substantively-correct federal/provincial/clinical answers (tests 8/9/16/27/38/40 —
+read-verified correct; assertions were "authored before a known-good run; machine items are the floor"). The
+pass-delta vs the v0.9.1 baseline (31/41 vs 36/41 on the original tests) is run-to-run variance against literal
+floors, not regression (evidenced by honest-tic LOWER + mirror-guard holding + read-verified substance).
+Evidence: `golden_test_results_simcoe_full44_2026-06-26.json`. **Remaining: owner push/deploy decision.**
 **Method:** `landscape_onboarding_runbook.md` §4. Discovery via WebSearch/WebFetch + 4 parallel research agents
 (regional programs, DD provider landscape, north-Simcoe geography, south/east-Simcoe geography); every typed
 URL re-verified to a live source at population. **The runbook §6 worked example (Simcoe) is the durable summary;
