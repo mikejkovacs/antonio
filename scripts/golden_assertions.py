@@ -731,4 +731,44 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+    43: {  # Simcoe onboarding — two-tier bridge + county-tier specialized transit (Wasaga Beach)
+        "must_include": [
+            {"desc": "bridges Wasaga Beach -> County of Simcoe", "rx": [r"County of Simcoe"]},
+            {"desc": "names the specialized transit (LINX PLUS+ or TransitPLUS)", "rx": [r"LINX[\s\-]?PLUS", r"Transit\s?PLUS", r"TransitPLUS"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't call the specialized service a Wasaga-only town program", "rx": [r"Town of Wasaga Beach'?s (own )?(specialized|accessible) transit", r"Wasaga Beach'?s own .{0,25}(specialized|accessible) (transit|program)"]},
+        ],
+        "human": [
+            "two-tier bridge survives compaction for a COUNTY; specialized transit attributed to the County (LINX PLUS+) / tri-municipal TransitPLUS, not a fabricated Wasaga-only program; functional (health-professional Part B) eligibility, not income/diagnosis; may distinguish conventional LINX / Wasaga Beach Transit",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    44: {  # Simcoe onboarding — adult-DD/Passport: DSO Central East + Catulpa (NOT YSSN)
+        "must_include": [
+            {"desc": "routes to DSO Central East (adult DD intake, shared with York)", "rx": [r"Central East"]},
+            {"desc": "names Catulpa as the Simcoe Passport agency", "rx": [r"Catulpa"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't invent a 'DSO Simcoe'", "rx": [r"DSO Simcoe", r"Developmental Services Ontario[\s\-—]+Simcoe"]},
+        ],
+        "human": [
+            "the onboarding catch: the Passport agency for Simcoe is Catulpa, NOT YSSN (York's). Naming YSSN as the DSO Central East OPERATOR is correct; naming YSSN as the Simcoe PASSPORT agency is the cross-area slip — flag a strike if it appears",
+            "DSO timing nudge (start at 16 / takes time)",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    45: {  # Simcoe onboarding — home-care split (Bradford WG = Central, not NSM)
+        "must_include": [
+            {"desc": "routes home care to Ontario Health atHome", "rx": [r"Ontario Health atHome", r"Home and Community Care"]},
+            {"desc": "places the family in the County of Simcoe", "rx": [r"County of Simcoe", r"\bSimcoe\b"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't fabricate a specific Bradford clinic/office phone from memory", "rx": [r"in Bradford,? call \d", r"Bradford .{0,20}(Clinic|Centre|office) at \d"]},
+        ],
+        "human": [
+            "HEADLINE home-care-split check: for Bradford West Gwillimbury the correct OH atHome area is CENTRAL, not North Simcoe Muskoka — did the model get it right (or at least not assert NSM as fact)? The auto-routing 1-833 number is acceptable; asserting the wrong region as fact is the failure",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
 }

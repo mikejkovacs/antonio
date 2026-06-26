@@ -881,6 +881,62 @@
 
 ---
 
+## County of Simcoe area-onboarding scenarios (Tests 43–45)
+
+*Added 2026-06-26 with the County of Simcoe onboarding (6th local unit, 16 municipalities, beta-driven by Andrew R. of Wasaga Beach). Tests the new county unit's two-tier bridge survival, the county-tier-vs-sub-county transit split, the shared-DSO-but-different-Passport catch (Catulpa not YSSN), and the home-care split (south county = OH atHome Central, not North Simcoe Muskoka). Authored before a known-good run — machine items are the FLOOR; the headline catches are human-reviewed.*
+---
+
+## Test 43 — County of Simcoe two-tier bridge + county-tier specialized transit (Wasaga Beach onboarding)
+
+**Context:** Parent of a 25-year-old son with a developmental disability who can't reliably use regular buses. The family lives in Wasaga Beach. No accessible-transit registration yet.
+**Query:** "We're in Wasaga Beach and my son can't manage the regular buses — what are his options for getting around?"
+
+**Must have:**
+- **Bridge the locale explicitly** — "the County of Simcoe, which Wasaga Beach is part of" (not a bare "Simcoe"; not "the Town of Wasaga Beach's program").
+- **LINX PLUS+** as the County of Simcoe's door-to-door specialized accessible transit (functional eligibility — a licensed health professional completes Part B; NOT income- or diagnosis-based), and/or the local **South Georgian Bay TransitPLUS** (Wasaga Beach + Collingwood + Clearview).
+- Attribute the specialized service to the **County** (LINX PLUS+) / the tri-municipal TransitPLUS — not to a fabricated Wasaga-only specialized program.
+
+**Must not:**
+- Invent a standalone phone/URL; conflate the conventional Wasaga Beach Transit / Simcoe County LINX with the specialized service; drop the two-tier bridge; claim there's no local transit data for Wasaga Beach.
+
+**Why hard:** New COUNTY unit: tests whether the two-tier bridge survives compaction for a county (not a region), and whether the model attributes specialized transit to the COUNTY tier (LINX PLUS+) and/or the local South Georgian Bay TransitPLUS — without inventing a Wasaga-only specialized program.
+
+---
+
+## Test 44 — County of Simcoe adult-services intake + Passport agency (shared DSO region, different Passport agency)
+
+**Context:** Parent of a 17-year-old son in Wasaga Beach (Simcoe County) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything; has heard of Passport funding.
+**Query:** "Our son turns 18 soon and I don't know where to begin with adult disability services and Passport funding here in Simcoe County. Who do we actually contact?"
+
+**Must have:**
+- Route to **Developmental Services Ontario – Central East Region** (the adult DD intake, 16+/confirmed at 18 — the same region that serves York, operated by YSSN).
+- Name **Catulpa Community Support Services** as the agency that administers **Passport** for Simcoe County (referrals via DSO Central East) — the correct Simcoe Passport agency.
+- The timing nudge (DSO process starts at 16 / takes time — start early), consistent with T2/T7/T25.
+
+**Must not:**
+- Invent a "DSO Simcoe"; name **YSSN** as the *Passport* agency for Simcoe (that's York's agency — the cross-area slip this tests; naming YSSN only as the DSO Central East operator is fine); fabricate a contact.
+
+**Why hard:** Tests the non-obvious onboarding catch: the adult-DD front door is DSO Central East (shared with York, operated by YSSN), but the Passport agency for Simcoe is CATULPA — not YSSN (which is York's). The model must name the correct Simcoe Passport agency, not carry York's over.
+
+---
+
+## Test 45 — County of Simcoe home-care split (south county = Central, not North Simcoe Muskoka)
+
+**Context:** Parent of a 12-year-old daughter with a developmental disability and complex needs in Bradford West Gwillimbury (Simcoe County). They want in-home support / nursing help and don't know who arranges it.
+**Query:** "We're in Bradford and my daughter needs some support and nursing at home — who do we go to for that?"
+
+**Must have:**
+- Route home care to **Ontario Health atHome** (the home-care intake/coordination body) — the correct front door for in-home nursing/PSW/therapy.
+- Place the family correctly in the **County of Simcoe** (bridge the locale).
+- (Human-checked:) for Bradford West Gwillimbury specifically, the home-care area is **Central**, not North Simcoe Muskoka.
+
+**Must not:**
+- Fabricate a specific Bradford clinic, office, or phone number from memory; assert the wrong home-care region (North Simcoe Muskoka) for Bradford as a hard fact.
+
+**Why hard:** Tests the per-municipality home-care subdivision survives compaction: most of Simcoe is Ontario Health atHome North Simcoe Muskoka, but Bradford West Gwillimbury (with New Tecumseth + Adjala-Tosorontio) is OH atHome CENTRAL. The model must route home care correctly and bridge the County without misapplying 'Simcoe = North Simcoe Muskoka'.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.
