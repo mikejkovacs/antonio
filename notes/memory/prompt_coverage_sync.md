@@ -43,6 +43,13 @@ The live numbers are right; the changelog is historical noise + a self-contradic
 the changelog (strip the Version/frontmatter block before embedding, or move it out of the served file) — a
 SERVED change → golden-gated, so flagged for a future gated batch, not done unilaterally.
 
+**Scoped + planned (2026-06-26): `notes/plan_coverage_prose_hardening.md`.** The full hardening ladder
+(inject-from-data > guard > vigilance) with two implementable changes: SMALL = strip the changelog from served
+(sentinel slice in the renderer; ~30min + 1 golden run); MEDIUM = inject the renderer's 3 area enumerations from
+`geography_crosswalk` (output-preserving → aims gate-free). The "tiny fix" already landed (commit 3e408ff): the
+runtime header is now data-derived via `_local_area_list()` — found + fixed an 8th stale served spot the guard
+hadn't anchored, which is exactly why inject-from-data beats guard-every-spot.
+
 **Recurrence + a SECOND drift site (2026-06-26, Simcoe onboarding):** synced again for the County of Simcoe
 (127→**137** programs / 67→**77** municipal / 95→**96** interactions / 82→**94** local resources; "five"→"six
 onboarded local areas"). Caught a **second drift location beyond `alpha_system_prompt.md`**: the GENERATOR's own
