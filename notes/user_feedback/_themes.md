@@ -20,7 +20,7 @@
 
 | | Calls | Discovery | Activation | Trust |
 |---|---|---|---|---|
-| Caregiver | 4* | ✓✓ (problem/JTBD) | Gabe n/a · W. will test | ✓ concept |
+| Caregiver | 5* | ✓✓ (problem/JTBD) · Andrew: RDSP surfaced | Gabe n/a · W. will test · Andrew unlikely (forms) | ✓ concept |
 | Adjacent | 2 | ✓✓ (for others) | 1 forwarding · 1 investigating | positive, pending test |
 | Professional | 2 | ✓✓ (problem) | ✓ intent (Chris) | concept; pending test |
 
@@ -35,7 +35,25 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   know they exist — surfaced inconsistently by whichever professional (worker / pharmacist / doctor /
   disease-org) they happen to meet; **"there's no one place to go for everything."** The gap starts
   *higher up the funnel* than navigation. Voiced by a **caregiver** too ("you don't even know what you
-  don't know"). (Chris C., Lynn A., Gabe B., Sophie P.)
+  don't know"). **Purest statement yet — Andrew R.:** has the DTC + child benefits and flatly believes
+  *"this is all there is,"* doesn't actively look for more, and *"doesn't worry… as I don't know of anything
+  extra out there"* — unaware **and** content, the exact state Antonio exists to interrupt.
+  (Chris C., Lynn A., Gabe B., Sophie P., Andrew R.)
+- **NEW (major) — non-refundable tax credits don't help low-income families; the system *feels*
+  tax-credit- and severity-geared.** Andrew R. (low income): *"I do not make much money so tax credits
+  don't help me at all… So much is geared towards tax credit, or more severely disabled children."* The DTC
+  is non-refundable — near-worthless with little/no tax payable — yet it's the headline benefit everyone
+  points to, so a **low-income, moderate-needs** family concludes there's nothing for them. **Answer-design
+  + equity implication:** for low-income cases, *lead with refundable/cash + income-tested* supports (RDSP
+  **Bond**, ACSD, etc.) and be honest that the DTC's cash value to *them* is limited — don't headline a
+  credit that puts no money in their pocket. Bleeds into **positioning** + [[answer-design-thread]].
+  (Andrew R.; cf. Christine A. "no public funding for moderate-needs kids," Leah B. severity-gating.)
+- **NEW — *applying* is the wall, not just discovery.** Andrew R.'s **#1 problem**, stated plainly: *"My
+  biggest problem is applying for anything as the forms are complex and processes complicated."* Even when a
+  benefit is known and applicable, the **application/process barrier** stalls action (his RDSP = surfaced but
+  unlikely to be actioned → informed-not-navigated). Converges with Gabe B. ("you just apply for everything")
+  and the **form-help / do-it-for-me** jobs (N1, help-maturity ladder F15, F18). The highest-leverage
+  *activation* lever may be **reducing the cost of applying**, not surfacing more. (Andrew R., Gabe B.)
 - **NEW (major) — the negative spiral of deficit-cataloguing** *(now 3 families — strong).* The funding
   system makes parents repeatedly document how their child *struggles*, and the incentive is to make it
   "sound as big as possible" / "make it seem like his worst day" — pulling them into a negative loop
@@ -160,6 +178,13 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   receipts… I keep a spreadsheet to keep track of it all." — Sally W. (the operational-burden / B6 job)
 - "You do have to pay up front… the biggest challenge here is for someone on low income who has to come up
   with the money up front." — Sally W. (the cashflow / equity barrier)
+- "I do not make much money so tax credits don't help me at all… So much is geared towards tax credit, or
+  more severely disabled children." — Andrew R. (the low-income / non-refundable-DTC + severity-geared gap)
+- "I don't worry as I don't know of anything extra out there." — Andrew R. (unaware-and-content; the awareness gap)
+- "My biggest problem is applying for anything as the forms are complex and processes complicated." — Andrew R.
+  (the application barrier)
+- "I also live outside GTA so know it is unlikely there is any other services around." — Andrew R. (the
+  smaller-community / geographic-equity assumption)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
@@ -173,10 +198,26 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   → download + read for insights.
 - **Leah B.** will send **resources / lists** she's been given → review for insights. *(Side idea,
   future-only: explore lobbying to legalize 50/50 draws for families on ODSP.)*
+- **Andrew R.** (Wasaga Beach, via Mike A.) — send an **RDSP how-to nudge** (bank + income-tested Bond =
+  benefit with little/no contribution); once the **service-system area covering Wasaga Beach** is onboarded
+  (county TBD — confirm first), re-surface local supports to counter his "no services out here" belief; probe
+  ACSD/SSAH/OAP he may be missing.
 
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
 - **Region modelling (Halton / Peel / Toronto)** — flagged on a call; separate Layer 1 audit thread.
+- **NEW — uncovered region: Wasaga Beach (Andrew R.; administering area TBD — he guesses Simcoe County).** A
+  real user lives outside the 5 covered units and *assumes* "it is unlikely there is any other services
+  around" — both a coverage gap and a belief Antonio can correct once the right service-system area is
+  identified and added to Layer 1. **Onboarding session queued:** `notes/next_session_add_region.md`.
+  (Andrew R.; reinforces Sally & Mike W. "much harder in a smaller community" + the GTM-doc Mount Forest/
+  Wasaga uncovered-locale finding — [[v1-gtm-review-thread]] / F4 pull.)
+- **NEW — low-income surfacing (answer-design).** For low-income families the headline DTC is near-useless
+  (non-refundable); surface **refundable/cash + income-tested** supports first (RDSP **Bond**, ACSD) and be
+  honest about the DTC's limited cash value to them. Capture for [[answer-design-thread]]. (Andrew R.)
+- **Discovery win in the wild — RDSP.** Antonio surfaced the RDSP to a low-income parent who'd forgotten it —
+  a genuinely applicable benefit (Bond favours low income). A live, unprompted Discovery success; activation
+  blocked by the application barrier, not the surfacing. (Andrew R.)
 - **Monthly vs annual dollars** — people think in *monthly* budget terms ("$833/mo" may beat
   "$10k/yr"). Candidate answer-rendering/positioning insight (capture only; prompt frozen). (Chris C.)
 - **16–18 transition may be fairly seamless** — contradicts our "transition is uniformly hard"
