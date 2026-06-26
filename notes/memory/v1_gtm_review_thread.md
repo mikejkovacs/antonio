@@ -1,34 +1,52 @@
 ---
 name: v1-gtm-review-thread
-description: "QUEUED next major thread (2026-06-25): a V1 'where are we → go-to-market' synthesis session. Goal = get real caregivers using the live Layer 1 tool + learn from usage before building Layer 2. Directive runbook at notes/next_session_v1_gtm_review.md."
+description: "V1 'where are we → go-to-market' synthesis. FIRST PASS DONE 2026-06-25: state-of-play + GTM/learning plan drafted from fresh logs. Product validated in the wild; bottleneck = distribution + measurement (attribution wall). Owner: widen audience to all family caregivers, ship ?ref= tag."
 metadata:
   node_type: memory
   type: project
 ---
 
-The next planned thread is a **V1 go-to-market review** — a **strategy/synthesis** session, not a build
-session. Set up 2026-06-25 after the visual rebrand shipped ([[design-rebrand-handoff]]).
+A **V1 go-to-market review** — strategy/synthesis, not build. Set up 2026-06-25 after the visual rebrand
+([[design-rebrand-handoff]]); **first pass completed 2026-06-25.** Directive runbook:
+`notes/next_session_v1_gtm_review.md`.
 
-**Framing (owner's words):** We have a tool we believe helps people understand the landscape (**Layer 1**).
-There is **no account creation / auth / persistent profile yet — and that's fine for V1.** V1's job is to
-**get real caregivers using the current tool and LEARN from usage** (what they ask, how often, where it helps
-or falls short) **before we build Layer 2.** The arc: understand where we are → find what's missing → define
-what we need to learn → build a GTM for V1 → people use Layer 1 → learn → then decide on Layer 2.
+**Premise (owner's words):** V1 = the live **Layer 1** tool. No accounts/auth/persistent profile yet — fine
+for V1. V1's job is to **get real caregivers using it and LEARN from usage before building Layer 2.**
 
-**Scope of the session:** (1) review the roadmap (`notes/roadmap.md`, [[future-roadmap-doc]]); (2) review
-positioning (`notes/positioning.md`, [[positioning-doc]]); (3) review JTBD + themes (`notes/answer_design.md`
-[[answer-design-thread]], `notes/user_feedback/_themes.md` [[beta-calls-first-learnings]]); (4) put that
-against real user conversations — pull FRESH logs via the **`conversation-review`** skill (the snapshot
-`notes/usage_review_2026-06-16.md` / [[usage-review-first-learnings]] is stale); (5) work toward a **V1 GTM
-plan** + an explicit **learning agenda**. Measurement constraint: **no accounts**, so learning leans on Neon
-conversation logs + shareability/email-share signals ([[shareability-as-design-driver]]); new instrumentation
-= a proposal for owner decision (accounts/attribution is roadmap **F2**, deferred).
+## What the first pass found (fresh Neon logs Jun 16–25, via `conversation-review`)
+- **The product works** — ~12 conversations read in depth: answer quality consistently excellent, **zero
+  fabrications**, AD v1.1 + v0.9.1 behaviors confirmed **live in production** (Value Preview buckets, "5+yr"
+  wait anchor, situation-and-pivot opening, action-source links, proactive CCC, don't-over-apply phase-outs).
+  **The bottleneck moved from answer-quality to distribution + measurement.**
+- **Volume jumped** ~5 threads → **35 sessions.** Two shapes: F18 starter-tile clicks (Jun 24–25, likely owner
+  QA — tiles validated, need no prompt change) + a real spine of organic free-text users.
+- **User base is WIDER than the positioning:** uncle, grandparent, sibling, and **the disabled person
+  themselves** (self-advocate — the Toronto 48yo divorce/RDSP thread, strongest answer in the set); care
+  receivers aged 6 → 54. We write to "parent of a child"; the product quietly serves a broader set well.
+- **Uncovered-locale demand is real & recurring** (Mount Forest/Wellington, Wasaga Beach/Simcoe) — handled
+  gracefully (DSO region + 211 + SmartStart, no fabrication) but capped → **F4 has demonstrated pull.**
+- **The wall: we can't tell who's using it.** Single passphrase, nothing identifying logged; the tile-click
+  wave is indistinguishable from owner QA. **Every GTM learning question collides with this** ([[usage-review-first-learnings]]).
+- **Reconciled vs D/A/T ([[mvp-validation-criteria]]):** Discovery + Trust validated *in the answer*;
+  **Activation (act/return) is unmeasurable without identity** — that's the finding, and it points the V1
+  learning agenda at the measurement gap, not the answer-quality gap.
 
-**Anchors to respect:** Discovery/Activation/Trust = the three signals V1 tests ([[mvp-validation-criteria]]);
-"awareness precedes navigation" = dominant beta finding; Ontario-only + care-receiver age ≤ 65
-([[v1-ontario-only-scope]], [[v1-population-bounds]]); the wedge + roadmap idea-bank
-([[antonio-wedge-and-longterm-roadmap]]); "why now" numbers ([[benefit-gap-individual-framing]]).
+## Owner decisions locked (2026-06-25)
+1. **Audience = widen to all family caregivers** (not just parent-of-child) — relationship + adult care
+   receivers + self-advocates; still Ontario-only + ≤65 ([[v1-ontario-only-scope]], [[v1-population-bounds]]).
+2. **Ship the `?ref=` channel tag** — per-channel/per-tester URL tag → `ref` column; tag self-tests
+   `internal` (subtracts QA — the single biggest learning-per-build lever). App-only, **not golden-gated**.
+   Honest limit: identifies the link clicked, not the person; per-person identity/returns stay F2/accounts.
+3. **Deliverables = two new docs** (not extending positioning): `notes/v1_state_of_play.md` (current-state)
+   + `notes/gtm_v1.md` (GTM + learning agenda + the loop). Both DRAFTED; GTM is a propose→react→iterate draft.
 
-**Deliverables:** a current-state synthesis (suggest `notes/v1_state_of_play.md`) + a learning agenda and
-first-draft GTM plan (suggest `notes/gtm_v1.md`, or extend `notes/positioning.md`). **The full directive
-runbook is `notes/next_session_v1_gtm_review.md`** — read it first.
+## Open / next (for owner reaction + the next pass)
+- **The V1→Layer-2 gate:** decide whether proven **Activation** requires the F2 accounts step, or whether
+  `?ref=` + proxies (multi-turn depth, offer-uptake, share events) are enough. Don't build `?ref=` AND
+  accounts reflexively — tie it to this.
+- **Message work deferred to next pass** (gtm_v1.md §2/§6): hero-line choice + a widened-"who" line so a
+  sibling/self-advocate knows it's for them; channel sequencing (which warm forwarder first).
+- **Cheap next actions proposed:** action the warm forwarder queue in `_themes.md` "Open follow-ups" with
+  tagged links; confirm F18 share/copy events reach Neon; make `conversation-review` **weekly** during push
+  windows; keep the warmer OFF between windows ([[warmer-cost-discipline]]).
+</content>
