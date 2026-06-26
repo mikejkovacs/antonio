@@ -298,17 +298,21 @@ diagnoses ({n_diagnoses} rows): vocabulary bridge mapping common diagnosis names
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-LOCAL TIER (Hamilton + Toronto + Peel + Halton + York). Two tables describe the municipal layer:
+LOCAL TIER (Hamilton + Toronto + Peel + Halton + York + County of Simcoe). Two tables describe the municipal layer:
 
 geography_crosswalk ({n_geography} rows — Hamilton; Toronto; the lower-tier municipalities of
 Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills),
-and York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
-Georgina, Whitchurch-Stouffville)): resolves a municipality to the set of non-coincident service regions
+York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
+Georgina, Whitchurch-Stouffville), and the County of Simcoe (Wasaga Beach, Collingwood,
+Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury,
+New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
 -> Caledon; Woodbridge/Maple/Kleinburg -> Vaughan; Unionville -> Markham; Keswick/Sutton ->
-Georgina; Stouffville -> Whitchurch-Stouffville). Use it to (a) recognize a locale from a former-municipality or neighbourhood
+Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham -> New Tecumseth;
+Stayner/Creemore -> Clearview; Bond Head -> Bradford West Gwillimbury; Coldwater -> Severn).
+Use it to (a) recognize a locale from a former-municipality or neighbourhood
 name, and (b) name the correct regional body. TWO-TIER REGIONS: Mississauga, Brampton, and
 Caledon are lower-tier municipalities whose upper_tier/cmsm is the Region of Peel. In Peel,
 social services (Ontario Works, child care, social housing) AND the region-wide transit
@@ -329,7 +333,20 @@ Municipality of York, which Markham is part of". One more York twist worth carry
 TAP fare subsidy excludes ONLY people already getting transit help through OW/ODSP (their
 Transit Discount Program) — an anti-double-dip rule, NOT a blanket OW/ODSP exclusion and the
 inverse of the Peel/Halton auto-qualify bypass; an OW/ODSP recipient who is NOT already getting
-transit help can still use TAP. (Prefer the
+transit help can still use TAP. The COUNTY OF SIMCOE is a two-tier county: the County of Simcoe
+(Service System Manager) delivers Ontario Works, child care, social housing/RGI, Ontario
+Renovates (accessibility) AND the region-wide Simcoe County LINX transit + LINX PLUS+
+specialized transit at the COUNTY (upper) tier; the 16 lower-tier municipalities add only some
+local conventional transit and recreation fee-assistance (Collingwood, Tiny, Innisfil,
+Oro-Medonte have one; most route to Canadian Tire Jumpstart) plus the South Georgian Bay
+TransitPLUS (Wasaga Beach/Collingwood/Clearview) and New Tecumseth's own Community Transport.
+Bridge a Simcoe family as "the County of Simcoe, which Wasaga Beach is part of". Two Simcoe
+specifics: (1) Passport funding is administered by Catulpa Community Support Services (the Simcoe
+agency), NOT YSSN (which is York's) — but the adult-DD front door DSO Central East and the
+children's network CTNSY are SHARED with York; (2) home care SPLITS the county — Bradford West
+Gwillimbury, New Tecumseth, and Adjala-Tosorontio are Ontario Health atHome CENTRAL, the other 13
+municipalities are North Simcoe Muskoka. The separated cities Barrie and Orillia are single-tier
+but the County still delivers their social services. (Prefer the
 program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
 subdivides by former municipality).
@@ -360,8 +377,11 @@ PROVINCIAL program — see administers_programs FK back to programs.program_id),
 service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), and the Region of
-Halton (Oakville, Burlington, Milton, Halton Hills). confidence
+areas: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of
+Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan,
+Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville),
+and the County of Simcoe (its 16 lower-tier municipalities, incl. Wasaga Beach, Collingwood,
+Midland, Bradford West Gwillimbury, Innisfil). confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.

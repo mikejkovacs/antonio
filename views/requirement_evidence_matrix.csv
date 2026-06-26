@@ -12,6 +12,7 @@ et_cdcp_application_form,CDCP application form,application_action,P,P,P,P,,,,,,,
 et_adp_application_form,ADP application form,application_action,P,,P,P,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
 et_ohip_health_card,Ontario Health Insurance Plan (OHIP) card,identification,P,,P,,,,,,,,A,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
 et_osap_application_form,OSAP application,application_action,P,P,P,,,,,,,,,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6
+et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,A,,A,,,,,,,,,,,5
 et_adss_report,ADSS — Application for Developmental Services and Supports record,functional_assessment,P,,P,P,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_odsp_application_form,ODSP application form,application_action,P,P,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_odsp_ddp_health_status,ODSP Disability Determination Package — Health Status Report + Activities of Daily Living,professional_certification,,,,,,,P,P,P,P,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
@@ -19,7 +20,6 @@ et_rdsp_account_documentation,RDSP account documentation at a financial institut
 et_ssah_application_form,SSAH application form,application_action,P,,P,P,,,,,,,P,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5
 et_dtc_approval_notice,DTC approval notice from CRA,proof_of_disability,A,,A,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,4
 et_government_photo_id,Government-issued photo ID,identification,A,,A,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,4
-et_proof_of_residency_document,Proof of Ontario residency document,demographics,,,,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,A,,,,,,,,,,,,,4
 et_acsd_application_form,ACSD application form,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
 et_oap_registration,OAP registration with AccessOAP,application_action,P,,P,P,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
 et_mftd_assessment,Ontario Health atHome MFTD assessment,proof_of_disability,P,,P,P,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4
@@ -40,6 +40,8 @@ et_ats_application_form,Hamilton ATS/DARTS registration application,functional_a
 et_ow_eligibility_letter,Ontario Works eligibility/enrollment confirmation,financial,,,,,,,,,,,,,,,,,,,A,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2
 et_property_assessment_notice,MPAC Property Assessment Notice,financial,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,P,,,,,2
 et_ath_application_package,Access to Housing application package,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,P,,,,,,,,2
+et_ontario_renovates_application,Hamilton Ontario Renovates application,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,2
+et_arrears_or_eviction_proof,Arrears / eviction proof,historical_documentation,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,2
 et_sis_a_report,SIS-A 2nd Edition assessment record,functional_assessment,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
 et_passport_funding_plan,Passport funding plan,application_action,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
 et_odsp_ddp_self_report,ODSP Disability Determination Package — Self-Report Form,functional_assessment,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
@@ -61,17 +63,15 @@ et_snow_clearing_application,Hamilton Snow Clearing Subsidy (Snow Angels) applic
 et_immigration_status_document,Citizenship or immigration status document,identification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,1
 et_ats_photo_id,Hamilton ATS Photo ID,identification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,1
 et_home_management_referral,Hamilton Home Management referral/application,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,1
-et_ontario_renovates_application,Hamilton Ontario Renovates application,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,1
 et_special_diet_schedule_form,Special Diet Allowance form (3111E),professional_certification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,1
 et_msn_application_form,Mandatory Special Necessities form (ON00646E),professional_certification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,1
 et_proof_of_no_dental_insurance,Proof of no dental insurance,financial,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
-et_arrears_or_eviction_proof,Arrears / eviction proof,historical_documentation,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
 et_dtc_eligibility_proof,DTC eligibility proof,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,1
 et_cpp_disability_proof,CPP-Disability benefit proof,proof_of_disability,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,1
+et_property_tax_bill_or_deed,Property tax bill or deed,financial,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,P,,,,,,,,,,,,,1
 et_ccb_notice,Canada Child Benefit notice,financial,,,,,,,,,,,,,,,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1
 et_cdb_payment_notice,Canada Disability Benefit payment notice,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
 et_cdcp_enrollment_confirmation,CDCP enrollment confirmation / member card,application_action,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
 et_odb_drug_card,Ontario Drug Benefit card,identification,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
 et_newborn_hearing_screen_result,Newborn hearing screening result,functional_assessment,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
-et_property_tax_bill_or_deed,Property tax bill or deed,financial,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0
 et_proof_of_full_time_enrolment,Proof of full-time school enrolment,demographics,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0

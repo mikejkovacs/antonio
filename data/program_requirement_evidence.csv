@@ -587,3 +587,30 @@ prog_fmhc,req_fmhc_sdm_authority,et_poa_property,true,,,,,,,,initial_application
 prog_fmhc,req_fmhc_sdm_authority,et_guardianship_order,true,,,,,,,,initial_application,high,
 prog_fmhc,req_fmhc_legal_agreement,et_ohah_care_plan,true,,,,,,,,initial_application,high,
 prog_acsd,req_financial_eligibility,et_ccb_notice,true,,,,,,,,initial_application,high,
+prog_simcoe_linx_plus,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Simcoe County resident.
+prog_simcoe_linx_plus,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,,high,Part B functional assessment completed by a licensed health-care professional (the eligibility gate).
+prog_simcoe_linx_plus,req_municipal_program_application,et_proof_of_residency_document,true,false,,,,,,County of Simcoe Transit Department,,high,LINX PLUS+ application (Part A applicant + Part B practitioner).
+prog_simcoe_subsidized_housing,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,,high,Applies to the County's Centralized Waitlist.
+prog_simcoe_subsidized_housing,req_citizenship_or_immigration_status,et_immigration_status_document,true,false,,,,,,,,high,"Citizen / PR / refugee claimant, no removal order."
+prog_simcoe_subsidized_housing,req_financial_eligibility,et_financial_disclosure_documents,true,false,,,,,,,,high,"Household assets under $50,000; RGI = ~30% of income."
+prog_simcoe_subsidized_housing,req_no_social_housing_arrears,et_arrears_or_eviction_proof,false,false,,,,,,,,high,No outstanding social-housing arrears.
+prog_simcoe_subsidized_housing,req_accessibility_modification_need,et_health_professional_disability_letter,false,false,,,,,,,,high,Accessible/modified-unit stream: physician's written verification of disability + Housing Preference form.
+prog_simcoe_ontario_renovates,req_proof_of_home_ownership_occupancy,et_property_tax_bill_or_deed,true,true,,,,,,,,high,Owner-occupant principal residence in Simcoe County.
+prog_simcoe_ontario_renovates,req_financial_eligibility,et_cra_notice_of_assessment,true,false,,,,,,,,high,"Gross household income <= $91,000; assets < $20,000."
+prog_simcoe_ontario_renovates,req_property_value_limit,et_property_assessment_notice,true,false,,,,,,,,high,"Home value <= $799,000."
+prog_simcoe_ontario_renovates,req_accessibility_modification_need,et_health_professional_disability_letter,false,false,,,,,,,,high,Accessibility-modification work for a homeowner with a disability/physical limitation (the non-repayable grant stream).
+prog_simcoe_ontario_renovates,req_renovation_expense_documentation,et_ontario_renovates_application,true,false,,,,,,County of Simcoe Housing Programs (Attn: Ontario Renovates),,high,Documentation of the accessibility/repair work + quotes.
+prog_simcoe_discretionary_benefits,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Simcoe County resident.
+prog_simcoe_discretionary_benefits,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,Low-income assessment (income/assets/shelter); OW/ODSP receipt substitutes for the income test.
+prog_simcoe_discretionary_benefits,req_proof_of_health_related_need,et_health_professional_disability_letter,false,false,,,,,,,,high,"Health-professional support for the requested item (glasses, dentures, equipment, Domiciliary Care)."
+prog_sgb_transitplus,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Resident of Wasaga Beach / Collingwood / Clearview.
+prog_sgb_transitplus,req_functional_impact_description,et_health_professional_disability_letter,true,true,,,,,,,,high,Application co-signed by a health-care professional confirming a disability that prevents conventional-transit use.
+prog_newtecumseth_community_transport,req_proof_of_municipal_residency,et_proof_of_residency_document,true,true,,,,,,,,high,"New Tecumseth resident, 65+ or special mobility needs."
+prog_collingwood_affordable_rec,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Collingwood resident.
+prog_collingwood_affordable_rec,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,"Financial need, verified via a local health/social-service agency."
+prog_tiny_affordable_rec,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Tiny resident.
+prog_tiny_affordable_rec,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,Financial info submitted to We Are The Villagers.
+prog_innisfil_fair,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Innisfil resident.
+prog_innisfil_fair,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,Demonstrated financial need.
+prog_oro_medonte_rec_assist,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Oro-Medonte resident.
+prog_oro_medonte_rec_assist,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,Income/need documentation submitted to We Are The Villagers.

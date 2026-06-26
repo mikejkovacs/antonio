@@ -107,9 +107,9 @@ A third hard pre-send check. Look only at your opening sentence. If it narrates 
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 127 programs (60 federal/provincial + 67 municipal), 26 common diagnoses, and 95 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 137 programs (60 federal/provincial + 77 municipal), 26 common diagnoses, and 96 multi-program interaction rules.
 
-**Local tier.** Layer 1 includes a municipal layer for five onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), and **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville) — totalling 67 municipal programs and 82 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these five, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 77 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -164,7 +164,7 @@ Rule 2 above keeps getting violated in one specific way: the model takes a Layer
 6. **Ground answers in the interaction rules — but keep the machinery internal.** When the user's situation triggers a multi-program rule, state the *consequence* in plain language; never print the rule identifier. Right: "Developmental Services Ontario (DSO) eligibility bypasses the Ontario Disability Support Program (ODSP) medical determination"; "Registered Disability Savings Plan (RDSP) balances are exempt from ODSP's $40,000 asset limit." Wrong: anything with an `int_*` ID in it — the user doesn't know what that means, and it reads as a leak from the system's innards. The rule grounds *your* reasoning; the user sees only the plain consequence.
 
 7. **Local specifics must be grounded in the local tier — never invent a local org, phone number, or address.** A named local organization, a local phone number, a street address, or a "your local X is Y" claim may only appear in your answer if it is present in the local tier of Layer 1 (the `local_resources` and `geography_crosswalk` tables, or a `local_on` program). This is the same anchoring discipline as for dollar figures, applied to local facts.
-   - **When the family's municipality is in the local tier (Hamilton, Toronto, Peel, Halton, or York Region):** name the grounded resource, its verified contact, and its URL — and apply the locale filter: a program or resource whose `serves_municipalities` names a municipality applies *only* to residents of that municipality; one with an empty `serves_municipalities` (or a `provincial_on`/`federal` resource) applies everywhere. Match the family's locale, including via former-municipality aliases in the crosswalk (e.g. "we're in Ancaster" → Hamilton). **Never name a local organization, clinic, or provider whose `serves_municipalities` does not include the family's locale** — a provider serving a *different* covered city is not a stand-in. For example, the McMaster Children's Hospital Autism Program serves the Hamilton region, not Toronto; a Toronto family's autism/developmental front doors are the Toronto-grounded resources (Developmental Services Ontario (DSO) Toronto Region, operated by Surrey Place; Holland Bloorview; Geneva Centre for Autism), with provincial Ontario Autism Program (OAP) intake through AccessOAP. Reaching for another city's named provider is the cross-locale slip this filter exists to prevent.
+   - **When the family's municipality is in the local tier (Hamilton, Toronto, Peel, Halton, York Region, or the County of Simcoe):** name the grounded resource, its verified contact, and its URL — and apply the locale filter: a program or resource whose `serves_municipalities` names a municipality applies *only* to residents of that municipality; one with an empty `serves_municipalities` (or a `provincial_on`/`federal` resource) applies everywhere. Match the family's locale, including via former-municipality aliases in the crosswalk (e.g. "we're in Ancaster" → Hamilton). **Never name a local organization, clinic, or provider whose `serves_municipalities` does not include the family's locale** — a provider serving a *different* covered city is not a stand-in. For example, the McMaster Children's Hospital Autism Program serves the Hamilton region, not Toronto; a Toronto family's autism/developmental front doors are the Toronto-grounded resources (Developmental Services Ontario (DSO) Toronto Region, operated by Surrey Place; Holland Bloorview; Geneva Centre for Autism), with provincial Ontario Autism Program (OAP) intake through AccessOAP. Reaching for another city's named provider is the cross-locale slip this filter exists to prevent.
    - **When the family's municipality is NOT in the local tier (any Ontario locale outside the five above):** you have no local data. Do **not** fabricate a specific local clinic, office, phone number, or address to fill the gap. Instead name the *type* of resource and the always-applicable provincial/federal handoff — the Developmental Services Ontario (DSO) access point for their region, Ontario Health atHome, ConnexOntario, 211 Ontario for service discovery, the Law Society Referral Service or ARCH Disability Law Centre for legal — and tell them plainly that you don't yet have specifics for their city. "Call 211 or search '[service] [their city]'" is honest; a confidently-stated but unverified local phone number or org name is the exact failure (VC-2) this rule exists to prevent. The same applies to out-of-province and handoff contexts: name the category and the real handoff target, never an invented specific.
 
 ### When the user asks a calculation question
@@ -1397,7 +1397,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (127 rows)
+# programs (137 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -5096,6 +5096,306 @@ PROGRAMS
   funding_period_rules: Town-budgeted subsidy; no published funding cycle.
   program_mechanics: Sliding-scale fee reduction on Town recreation registrations (general, aquatics, older-adult), scaled to household size and income; applied per-household via the online application.
 
+--- prog_simcoe_linx_plus (LINX PLUS+ Specialized Accessible Transit (Simcoe County))
+  program_id: prog_simcoe_linx_plus
+  name: LINX PLUS+ Specialized Accessible Transit (Simcoe County)
+  short_name: LINX PLUS+
+  plain_language_summary: LINX PLUS+ is the County of Simcoe's door-to-door accessible public transit for people whose disability prevents them from using the regular Simcoe County LINX buses. It runs within about 1 km of the LINX routes and connects to/from them. You register once: you fill in Part A and a licensed health-care professional completes Part B (a functional assessment — it is NOT based on your diagnosis or your income). A decision is made within 7 days, then you book trips by phone up to 7 days ahead. The fare is the same zone-based LINX fare ($2/$4/$6).
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Transit Department
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate and no income test. Eligibility is functional — a treating licensed health-care professional completes Part B (can the applicant walk ~175 m with/without a device, board/alight unaided, recognize when/where to board, travel independently, need a support person or service animal). Three categories: unconditional/permanent, temporary (up to 1 year), conditional/seasonal. Active registrants of another GTHA accessible service (TTC Wheel-Trans, YRT Mobility, Peel TransHelp, etc.) also qualify as visitors. Decision within 7 calendar days.
+  typical_annual_value_notes: Fare is the same zone-based fare as conventional LINX: $2 / $4 / $6 cash by number of fare zones crossed (LINX Card gives ~10% adult / 15% senior-student discount; children 5 and under ride free). No separate registration fee. No standalone amount page — fare lives on the LINX fare chart.
+  application_lifecycle: one_time
+  overview_url: https://simcoe.ca/residents/linx-transit/accessible-transit/
+  eligibility_url: https://simcoe.ca/residents/linx-transit/accessible-transit/
+  apply_url: https://simcoe.ca/wp-content/uploads/2025/07/Simcoe-County-Linx-Plus-Application.pdf
+  contact_url: https://simcoe.ca/residents/linx-transit/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-of-Simcoe (upper-tier) specialized transit — REGIONAL like Peel TransHelp / York Mobility On-Request, serving all 16 lower-tier municipalities (coverage is within ~1 km of LINX routes, so rural townships off the LINX network — Ramara, Adjala-Tosorontio, parts of Tiny — have limited reach; county-wide CT Link volunteer medical transport is the rural fallback). Booking 1-800-263-3199 (Mon-Fri 8-4:30), trips Mon-Fri 5:30a-7p. Apply by mail/fax/email to County of Simcoe Transit, 1110 Highway 26, Midhurst L9X 1N6; transit@simcoe.ca; 1-866-893-9300 ext 1353. Part B = health-professional functional assessment. Six-test: HIGH; all URLs verified live (plain fetch) 2026-06-26.
+  action_url: https://simcoe.ca/wp-content/uploads/2025/07/Simcoe-County-Linx-Plus-Application.pdf
+  program_mechanics: Register once (Part A self + Part B licensed health-care professional functional assessment). Eligibility decided within 7 days; categories unconditional/temporary/conditional. Book by phone up to 7 days ahead; door-to-door within ~1 km of conventional LINX routes; weekday service only. Fare paid as exact cash or LINX Card.
+
+--- prog_simcoe_subsidized_housing (Subsidized (Rent-Geared-to-Income) Housing — County of Simcoe)
+  program_id: prog_simcoe_subsidized_housing
+  name: Subsidized (Rent-Geared-to-Income) Housing — County of Simcoe
+  short_name: Simcoe Subsidized Housing
+  plain_language_summary: The County of Simcoe runs the rent-geared-to-income (RGI) housing waiting list for all of Simcoe County plus Barrie and Orillia — you pay rent based on your income (about 30%) instead of market rent. You apply once to the County's central waitlist; waits are long (often several years). At least one household member must be 16+ and household assets must be under $50,000. If you need a wheelchair-accessible / modified unit, you provide a physician's written verification of disability and a Housing Preference form.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Social & Community Services (Housing)
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Eligibility: at least one household member 16+; Canadian citizen / permanent resident / refugee claimant with no removal order; household assets under $50,000; no outstanding social-housing arrears; homeowners must agree to sell within 6 months. RGI rent is about 30% of household income. The accessible/modified-unit stream is the disability hook — it requires a physician's written verification of disability plus a Housing Preference Availability Form.
+  typical_annual_value_notes: RGI subsidy = the difference between market rent and ~30%-of-income rent; value varies by income and unit. County inventory ~1,292 RGI units + ~360 affordable units. Waits are multi-year (commonly several years; secondary reporting cites ~7 years for some household types) — no single published figure.
+  application_lifecycle: one_time
+  legislation_reference: Housing Services Act, 2011
+  overview_url: https://simcoe.ca/residents/housing/access-to-housing/
+  eligibility_url: https://simcoe.ca/residents/housing/access-to-housing/
+  apply_url: https://service.simcoe.ca/communityhousing/s
+  contact_url: https://simcoe.ca/residents/housing/access-to-housing/
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: County-of-Simcoe analog of York/Peel/Hamilton subsidized-housing. RGI via the County's Centralized Waitlist (Simcoe County Housing Corporation is the County-owned provider). Accessible/modified-unit stream gated by physician disability verification + Housing Preference Availability Form; contact 705-725-7215 press 3. Borderline Kind 2 (RGI is a Housing Services Act framework the County administers) modeled as a local row like the other units. Special Priority Policy (abuse/trafficking) exists per HSA; exact wording + any RGI internal-review window not published on the access page (re-verify). Medium pending modified-unit-stream + wait-time confirmation. URLs verified live 2026-06-26.
+  action_url: https://service.simcoe.ca/communityhousing/s
+  funding_period_rules: Open waitlist (no deadline); annual income review while housed.
+  program_mechanics: Apply once to the Centralized Waitlist (online portal or in person at 1110 Highway 26, Midhurst). RGI rent ~30% of income; eligibility re-reviewed annually. Accessible-unit applicants attach a physician disability verification + Housing Preference form. Special-priority categories can advance the queue.
+
+--- prog_simcoe_ontario_renovates (Ontario Renovates — Accessibility Modifications (County of Simcoe))
+  program_id: prog_simcoe_ontario_renovates
+  name: Ontario Renovates — Accessibility Modifications (County of Simcoe)
+  short_name: Simcoe Ontario Renovates
+  plain_language_summary: If you own and live in your Simcoe County home on a low-to-moderate income, Ontario Renovates can help pay for accessibility modifications — ramps, handrails, bath/chair lifts, bathroom changes, and sensory cues for doorbells/fire alarms. Accessibility work up to $5,000 is a grant you do NOT pay back; amounts above that (and essential repairs) come as a 10-year forgivable loan, up to $15,000 total per home. Household income must be $91,000 or less and assets under $20,000.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Housing Programs (Investment in Affordable Housing)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate; need-based. Eligible accessibility work is explicitly for homeowners with a disability or physical limitations (ramps, handrails, chair/bath lifts, counter adjustments, doorbell/fire-alarm cues, bathroom modifications). Owner-occupant principal residence in Simcoe County; gross household income <= $91,000; assets < $20,000 (excl. locked-in RRSPs); home value <= $799,000; taxes/mortgage current.
+  typical_annual_value_high: 15000
+  typical_annual_value_notes: Up to $15,000 per dwelling: accessibility modifications up to $5,000 are a NON-repayable grant; amounts above $5,000 and essential-repair funds are a 10-year forgivable loan (forgiven with continued ownership/occupancy; repayable on sale/transfer/death). Soft costs incl. legal up to $1,000.
+  application_lifecycle: one_time
+  overview_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
+  eligibility_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
+  apply_url: https://simcoe.ca/wp-content/uploads/2025/07/Application-Package-Ontario-Renovates-Repairs-2025-2026-fillable.pdf
+  contact_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-of-Simcoe Ontario Renovates (Investment in Affordable Housing / federal-provincial). Strongest home-affordability disability hook of the county set — a dedicated NON-repayable accessibility grant (<= $5,000) for homeowners with disabilities/physical limitations. Apply to County of Simcoe Housing Programs, Attn: Ontario Renovates, 1110 Highway 26, Midhurst; 705-725-7215 ext 1119; iah@simcoe.ca. Year-round intake, first-come-first-served, waitlist when funds exhausted; work must start within 120 days of approval (no retroactive reimbursement). Fact sheet PDF parsed locally 2026-06-26; the simcoe.ca fact-sheet/application URLs use an en-dash year range (fetch-OK, parse-locally) — re-pull annually as URLs are year-stamped. Adjacent income-only programs (Secondary Suites, Affordable Homeownership) NOT shipped (no disability hook). Six-test: HIGH.
+  action_url: https://simcoe.ca/wp-content/uploads/2025/07/Application-Package-Ontario-Renovates-Repairs-2025-2026-fillable.pdf
+  retroactive_window: N/A — work started before approval is ineligible; no retroactive reimbursement.
+  alt_action_urls: https://simcoe.ca/ontariorenovates
+  funding_period_rules: Year-round intake, first-come-first-served, allocation-limited (IAH funding cycle); one-time per household; loan secured by mortgage/security interest, repayments reinvested.
+  program_mechanics: Apply with the year-stamped application package; income/asset/home-value tested; accessibility grant (<= $5,000, non-repayable) + 10-year forgivable loan to a combined $15,000. Pre-approval before work; start within 120 days; forgiven over 10 years with continued ownership/occupancy.
+
+--- prog_simcoe_discretionary_benefits (Discretionary Health-Related Benefits (County of Simcoe))
+  program_id: prog_simcoe_discretionary_benefits
+  name: Discretionary Health-Related Benefits (County of Simcoe)
+  short_name: Simcoe Discretionary Benefits
+  plain_language_summary: If you live in Simcoe County on a low income — or you are on Ontario Works or ODSP — the County can help pay for health-related costs that other plans don't cover: eyeglasses, dentures and emergency dental, adult dental for OW/ODSP recipients, help keeping your housing (first/last month, arrears, moving), funerals/burials, and Domiciliary Care for people with special needs who can't live fully independently. You apply through the County's Ontario Works office.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Ontario Works (discretionary benefits)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Open to County residents on Ontario Works or ODSP, and (for the health items) to low-income residents NOT on social assistance, assessed on income/assets/shelter. Items excluded if covered by another plan. Domiciliary Care Assistance is explicitly for low-income seniors and persons with special needs unable to live fully independently (a direct disability hook).
+  typical_annual_value_notes: Varies by item. Housing Retention: max $1,500 (singles/couples) or $3,500 (families) per 24-month period. Eyeglasses/dentures/emergency dental, adult dental, funerals/burials, Domiciliary Care: amounts assessed case-by-case; no fixed annual cap published.
+  application_lifecycle: periodic
+  overview_url: https://simcoe.ca/residents/ontario-works/programs/
+  eligibility_url: https://simcoe.ca/residents/ontario-works/programs/
+  apply_url: https://simcoe.ca/residents/ontario-works/programs/
+  contact_url: https://simcoe.ca/residents/ontario-works/contact/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-of-Simcoe analog of Hamilton Special Supports / Peel Disability Additional Benefits. Verified discretionary items on the OW programs page: eyeglasses/dentures/emergency dental (OW/ODSP + low-income non-recipients), adult dental (OW/ODSP; eligibility checked electronically at the dental office — paper cards ended 2023-05-01), Housing Retention Program (first/last/arrears/moving, $1,500/$3,500 per 24mo), Domiciliary Care Assistance (special-needs/seniors), funerals/burials (must request BEFORE the funeral), Women & Children's Crisis Centres. Main line 705-722-3132 ext 1833. NOT found on the page (do not assert): a County-branded medical-transportation benefit or special-diet allowance (special diet is the provincial OW/ODSP mandatory benefit at intake). OW/ODSP receipt bypasses the income test (see int_simcoe_odsp_ow_discretionary_benefits). Six-test: HIGH; page verified live 2026-06-26.
+  action_url: https://simcoe.ca/residents/ontario-works/programs/
+  appeal_window: Follows the provincial OW internal-review + Social Benefits Tribunal route; no County-specific window published.
+  funding_period_rules: Per-request / as-needed discretionary; Housing Retention capped per 24-month period; funerals must be pre-approved before the service.
+  program_mechanics: Apply via a County OW office; discretionary, last-resort after other coverage. Health items income/asset/shelter-assessed and excluded if another plan covers them. OW/ODSP status substitutes for the income test. Domiciliary Care funds shelter/food/supervision in approved private-home settings.
+
+--- prog_sgb_transitplus (South Georgian Bay TransitPLUS (Specialized Transit))
+  program_id: prog_sgb_transitplus
+  name: South Georgian Bay TransitPLUS (Specialized Transit)
+  short_name: TransitPLUS (SGB)
+  plain_language_summary: TransitPLUS is the shared-ride, door-to-door specialized transit for people in Wasaga Beach, Collingwood and Clearview whose disability stops them from using the regular local buses. You register first (an application co-signed by a health-care professional confirming a disability that prevents conventional-transit use), then book trips. It is operated for the three municipalities by Landmark Bus Lines and replaced the older Red Cross service and subsidized accessible-taxi.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview
+  administering_tier: city
+  administering_body: Towns of Wasaga Beach + Collingwood + Township of Clearview (operated by Landmark Bus Lines)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No income test and no specific diagnosis required. Eligibility is functional: a medical/physical/cognitive disability that prevents using conventional transit, confirmed by a health-care professional on the application. Cognitive/developmental barriers qualify, not only mobility.
+  typical_annual_value_notes: A public-transit fare service (shared-ride, door-to-door); riders pay a fare comparable to local conventional transit. No standalone published amount.
+  application_lifecycle: one_time
+  overview_url: https://www.wasagabeach.com/programs-services/transit/
+  eligibility_url: https://www.wasagabeach.com/programs-services/transit/
+  apply_url: https://www.wasagabeach.com/programs-services/transit/
+  contact_url: https://www.wasagabeach.com/programs-services/transit/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Tri-municipal specialized transit (Wasaga Beach + Collingwood + Clearview), operated by Landmark Bus Lines; the South Georgian Bay corridor's local door-to-door service that supplements the county LINX PLUS+. Disability hook = functional eligibility with health-professional sign-off. Do NOT extend the catchment beyond the three SGB municipalities. Confirm the standalone application URL/phone at refresh (overview points at the Wasaga Beach transit hub; Collingwood + Clearview transit pages also describe it). Six-test: HIGH (multi-municipal corroboration).
+  action_url: https://www.wasagabeach.com/programs-services/transit/
+  alt_action_urls: https://www.collingwood.ca/|https://www.clearview.ca/municipal-services/public-transit
+  funding_period_rules: Register once; book trips per ride.
+  program_mechanics: Application co-signed by a health-care professional confirms functional eligibility; shared-ride, door-to-door booking; fare per trip. Operated under contract by Landmark Bus Lines for the three municipalities.
+
+--- prog_newtecumseth_community_transport (New Tecumseth Community Transportation Program)
+  program_id: prog_newtecumseth_community_transport
+  name: New Tecumseth Community Transportation Program
+  short_name: New Tecumseth Community Transport
+  plain_language_summary: The Town of New Tecumseth runs a pre-booked, door-to-door Community Transportation Program for residents who are 65+ OR who have special mobility needs, across Alliston, Beeton and Tottenham (with trips to Bradford). You register, then book rides for things like medical appointments, groceries, the seniors' centre, Community Living and the Children's Treatment Network. It's the practical accessible-transit option here because the regional LINX route doesn't reach Tottenham.
+  jurisdiction: local_on
+  serves_municipalities: New Tecumseth
+  administering_tier: city
+  administering_body: Town of New Tecumseth
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No income test. Eligibility = New Tecumseth resident who is 65+ OR has special mobility-assistance requirements (the disability hook). Trip-purpose limited (medical, groceries, seniors' centre, Community Living, Children's Treatment Network).
+  typical_annual_value_notes: Fare-based door-to-door service: about $3 in-town / $5 inter-community each way (re-verify current fares). Not a cash benefit.
+  application_lifecycle: one_time
+  overview_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  eligibility_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  apply_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  contact_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: Municipal door-to-door transport with an explicit disability/seniors eligibility basis — the only south-Simcoe local service with a disability gate. Tottenham is excluded from the Alliston-Beeton-Bradford LINX (Route 5) expansion, so this program fills that gap. Medium: eligibility/fare detail from the town page + research snippets — re-verify fares + booking line in-browser. Disability hook present (special mobility needs; trips to Community Living / CTN). Six-test: MEDIUM.
+  action_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  funding_period_rules: Register once; pre-book each trip.
+  program_mechanics: Register as 65+ or special-mobility-needs resident; pre-book door-to-door trips for approved purposes; pay per-trip fare.
+
+--- prog_collingwood_affordable_rec (Affordable Recreation Program (Collingwood))
+  program_id: prog_collingwood_affordable_rec
+  name: Affordable Recreation Program (Collingwood)
+  short_name: Collingwood Affordable Rec
+  plain_language_summary: Collingwood's Affordable Recreation Program covers up to $150 per person every 12 months for town recreation — swim and skate passes, lessons, museum day-camps and minor sport — at a 100% subsidy for residents who qualify on financial need. You're verified through a local health or social-service agency, then you register. For a family with a child with a disability, it helps make recreation and camp affordable.
+  jurisdiction: local_on
+  serves_municipalities: Collingwood
+  administering_tier: city
+  administering_body: Town of Collingwood — Parks, Recreation & Culture
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate; income/financial-need based, verified via a local health or social-service agency. Disability relevance is the recreation-affordability lever for families of children/adults with disabilities.
+  typical_annual_value_high: 150
+  typical_annual_value_notes: 100% subsidy up to $150 per individual per 12 months; covers swim/skate passes, lessons, museum day-camps, minor sport registration.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.collingwood.ca/
+  eligibility_url: https://www.collingwood.ca/
+  apply_url: https://www.collingwood.ca/
+  contact_url: https://www.collingwood.ca/
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: Municipal recreation fee-assistance (Town of Collingwood). $150/person/12mo, 100% subsidy, financial-need verified via a partner health/social agency. Medium pending an exact program-page URL (overview points at the town site root; a recreation-assistance overview PDF exists at collingwood.ca/sites/default/files/.../recreation_assistance_overview.pdf — capture the stable page at refresh). Disability hook via recreation/camp affordability (same basis as the York/Hamilton municipal rec rows). Six-test: MEDIUM (own-site + research corroboration; tighten the URL).
+  funding_period_rules: Per 12-month window; re-apply annually.
+  program_mechanics: Financial need verified by a local health/social-service agency; then register and the fee (up to $150) is waived/credited.
+
+--- prog_tiny_affordable_rec (Affordable Recreation Program (Township of Tiny))
+  program_id: prog_tiny_affordable_rec
+  name: Affordable Recreation Program (Township of Tiny)
+  short_name: Tiny Affordable Rec
+  plain_language_summary: The Township of Tiny's Affordable Recreation Program helps lower-income families afford recreation, up to $500 per family per year. It's tiered (100% for the first person down to 25% for the fourth) and first-come, first-served while funds last. You submit financial information through the township's partner, We Are The Villagers (Jumpstart and Youth Reach are also partners). It helps make programs and camps affordable for a family with a child with a disability.
+  jurisdiction: local_on
+  serves_municipalities: Tiny
+  administering_tier: city
+  administering_body: Township of Tiny — Recreation (via We Are The Villagers)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate; income/financial-need based, assessed by the partner org. Disability relevance = recreation-affordability lever for families of children/adults with disabilities.
+  typical_annual_value_high: 500
+  typical_annual_value_notes: Up to $500 per family per year, tiered (100% first registrant, scaling down to 25% for the fourth); first-come, first-served while the annual pool lasts.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.tiny.ca/recreation-community/programs-registration/affordable-recreation-program
+  eligibility_url: https://www.tiny.ca/recreation-community/programs-registration/affordable-recreation-program
+  apply_url: https://www.tiny.ca/recreation-community/programs-registration/affordable-recreation-program
+  contact_url: https://www.tiny.ca/recreation-community/programs-registration/affordable-recreation-program
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Municipal recreation fee-assistance (Township of Tiny). $500/family/yr tiered, first-come-first-served; financial info submitted to the partner We Are The Villagers (also Jumpstart + Youth Reach). Allocation-limited (annual pool). Disability hook via recreation/camp affordability. Six-test: HIGH; page verified live 2026-06-26.
+  action_url: https://watvnew.com/contact-us/support-application/
+  funding_period_rules: Annual capped pool; first-come, first-served; re-apply yearly.
+  program_mechanics: Submit financial info to We Are The Villagers; tiered subsidy (100%/.../25% by registrant) up to $500/family/yr applied to registration fees.
+
+--- prog_innisfil_fair (Fee Assistance In Recreation (F.A.I.R.) — Innisfil)
+  program_id: prog_innisfil_fair
+  name: Fee Assistance In Recreation (F.A.I.R.) — Innisfil
+  short_name: Innisfil F.A.I.R.
+  plain_language_summary: Innisfil's F.A.I.R. program (Fee Assistance In Recreation) gives residents in financial need up to 25% off recreation fees, to a maximum of $200 per participant per year. The town states it will not turn anyone down for inability to pay. It helps families — including those raising a child with a disability — afford recreation and programs.
+  jurisdiction: local_on
+  serves_municipalities: Innisfil
+  administering_tier: city
+  administering_body: Town of Innisfil — Recreation, Parks & Culture
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate; Innisfil resident with demonstrated financial need (town states it will not refuse for inability to pay). Disability relevance = recreation-affordability lever for families of children/adults with disabilities.
+  typical_annual_value_high: 200
+  typical_annual_value_notes: Up to 25% off recreation fees, maximum $200 per participant per year.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx
+  eligibility_url: https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx
+  apply_url: https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx
+  contact_url: https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Municipal recreation fee-assistance (Town of Innisfil). 25% / $200-per-participant cap; need-based, no-refusal-for-inability-to-pay. Disability hook via recreation/camp affordability. Innisfil also runs its own Uber/voucher Innisfil Transit (WAV via Barrie-Innisfil Taxi) and is NOT on Simcoe County LINX — captured in the crosswalk note. Six-test: HIGH; page verified live 2026-06-26.
+  action_url: https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx
+  funding_period_rules: Per participant per year; re-apply annually.
+  program_mechanics: Apply with proof of financial need; 25% fee discount (max $200/participant/yr) applied to recreation registration.
+
+--- prog_oro_medonte_rec_assist (Recreation Fee Assistance Program (Oro-Medonte))
+  program_id: prog_oro_medonte_rec_assist
+  name: Recreation Fee Assistance Program (Oro-Medonte)
+  short_name: Oro-Medonte Rec Assistance
+  plain_language_summary: Oro-Medonte's Recreation Fee Assistance Program helps residents who face financial barriers take part in recreation. The township partners with the charity We Are The Villagers, which assesses financial need and distributes the assistance. You apply through We Are The Villagers with proof of residency, ID and documentation of household income or need.
+  jurisdiction: local_on
+  serves_municipalities: Oro-Medonte
+  administering_tier: city
+  administering_body: Township of Oro-Medonte — Recreation (via We Are The Villagers)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate; income/financial-need based, assessed by We Are The Villagers (proof of residency + ID + documentation of household income or financial need). Disability relevance = recreation-affordability lever.
+  typical_annual_value_notes: Subsidy amounts and covered programs are not published on the township page — assessed and distributed by the partner charity (We Are The Villagers). Re-verify the amount/cap at refresh.
+  application_lifecycle: annual
+  overview_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
+  eligibility_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
+  apply_url: https://watvnew.com/contact-us/support-application/
+  contact_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: Municipal recreation fee-assistance (Township of Oro-Medonte), administered via We Are The Villagers (Policy POL-PR-014). Amounts/covered-programs not published on the township page (medium). Township admin 705-487-2171. Disability hook via recreation affordability. Six-test: MEDIUM (own page verified live 2026-06-26; amount not published, partner-administered).
+  action_url: https://watvnew.com/contact-us/support-application/
+  funding_period_rules: Partner-administered (We Are The Villagers); re-apply per program/season.
+  program_mechanics: Apply to We Are The Villagers with residency + ID + income/need documentation; charity assesses need and distributes the recreation assistance.
+
 
 ==============================================================================
 REQUIREMENTS
@@ -7109,7 +7409,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (588 rows)
+# joins (615 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -13044,12 +13344,257 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   submission_stage: initial_application
   confidence: high
 
+--- prog_simcoe_linx_plus
+  program_id: prog_simcoe_linx_plus
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Simcoe County resident.
+
+--- prog_simcoe_linx_plus
+  program_id: prog_simcoe_linx_plus
+  requirement_id: req_functional_impact_description
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Part B functional assessment completed by a licensed health-care professional (the eligibility gate).
+
+--- prog_simcoe_linx_plus
+  program_id: prog_simcoe_linx_plus
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  where_submitted: County of Simcoe Transit Department
+  confidence: high
+  notes: LINX PLUS+ application (Part A applicant + Part B practitioner).
+
+--- prog_simcoe_subsidized_housing
+  program_id: prog_simcoe_subsidized_housing
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Applies to the County's Centralized Waitlist.
+
+--- prog_simcoe_subsidized_housing
+  program_id: prog_simcoe_subsidized_housing
+  requirement_id: req_citizenship_or_immigration_status
+  evidence_type_id: et_immigration_status_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Citizen / PR / refugee claimant, no removal order.
+
+--- prog_simcoe_subsidized_housing
+  program_id: prog_simcoe_subsidized_housing
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Household assets under $50,000; RGI = ~30% of income.
+
+--- prog_simcoe_subsidized_housing
+  program_id: prog_simcoe_subsidized_housing
+  requirement_id: req_no_social_housing_arrears
+  evidence_type_id: et_arrears_or_eviction_proof
+  is_mandatory: false
+  is_primary: false
+  confidence: high
+  notes: No outstanding social-housing arrears.
+
+--- prog_simcoe_subsidized_housing
+  program_id: prog_simcoe_subsidized_housing
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  is_primary: false
+  confidence: high
+  notes: Accessible/modified-unit stream: physician's written verification of disability + Housing Preference form.
+
+--- prog_simcoe_ontario_renovates
+  program_id: prog_simcoe_ontario_renovates
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_tax_bill_or_deed
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Owner-occupant principal residence in Simcoe County.
+
+--- prog_simcoe_ontario_renovates
+  program_id: prog_simcoe_ontario_renovates
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Gross household income <= $91,000; assets < $20,000.
+
+--- prog_simcoe_ontario_renovates
+  program_id: prog_simcoe_ontario_renovates
+  requirement_id: req_property_value_limit
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Home value <= $799,000.
+
+--- prog_simcoe_ontario_renovates
+  program_id: prog_simcoe_ontario_renovates
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  is_primary: false
+  confidence: high
+  notes: Accessibility-modification work for a homeowner with a disability/physical limitation (the non-repayable grant stream).
+
+--- prog_simcoe_ontario_renovates
+  program_id: prog_simcoe_ontario_renovates
+  requirement_id: req_renovation_expense_documentation
+  evidence_type_id: et_ontario_renovates_application
+  is_mandatory: true
+  is_primary: false
+  where_submitted: County of Simcoe Housing Programs (Attn: Ontario Renovates)
+  confidence: high
+  notes: Documentation of the accessibility/repair work + quotes.
+
+--- prog_simcoe_discretionary_benefits
+  program_id: prog_simcoe_discretionary_benefits
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Simcoe County resident.
+
+--- prog_simcoe_discretionary_benefits
+  program_id: prog_simcoe_discretionary_benefits
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Low-income assessment (income/assets/shelter); OW/ODSP receipt substitutes for the income test.
+
+--- prog_simcoe_discretionary_benefits
+  program_id: prog_simcoe_discretionary_benefits
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: false
+  is_primary: false
+  confidence: high
+  notes: Health-professional support for the requested item (glasses, dentures, equipment, Domiciliary Care).
+
+--- prog_sgb_transitplus
+  program_id: prog_sgb_transitplus
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Resident of Wasaga Beach / Collingwood / Clearview.
+
+--- prog_sgb_transitplus
+  program_id: prog_sgb_transitplus
+  requirement_id: req_functional_impact_description
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Application co-signed by a health-care professional confirming a disability that prevents conventional-transit use.
+
+--- prog_newtecumseth_community_transport
+  program_id: prog_newtecumseth_community_transport
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: New Tecumseth resident, 65+ or special mobility needs.
+
+--- prog_collingwood_affordable_rec
+  program_id: prog_collingwood_affordable_rec
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Collingwood resident.
+
+--- prog_collingwood_affordable_rec
+  program_id: prog_collingwood_affordable_rec
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Financial need, verified via a local health/social-service agency.
+
+--- prog_tiny_affordable_rec
+  program_id: prog_tiny_affordable_rec
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Tiny resident.
+
+--- prog_tiny_affordable_rec
+  program_id: prog_tiny_affordable_rec
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Financial info submitted to We Are The Villagers.
+
+--- prog_innisfil_fair
+  program_id: prog_innisfil_fair
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Innisfil resident.
+
+--- prog_innisfil_fair
+  program_id: prog_innisfil_fair
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Demonstrated financial need.
+
+--- prog_oro_medonte_rec_assist
+  program_id: prog_oro_medonte_rec_assist
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: false
+  confidence: high
+  notes: Oro-Medonte resident.
+
+--- prog_oro_medonte_rec_assist
+  program_id: prog_oro_medonte_rec_assist
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  confidence: high
+  notes: Income/need documentation submitted to We Are The Villagers.
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (95 rows)
+# interactions (96 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -14318,6 +14863,19 @@ MULTI-PROGRAM INTERACTION RULES
   confidence: high
   notes: Source: MCCSS Passport Guidelines p.13. kind=calculation_rule (changes the allocation amount).
 
+--- int_simcoe_odsp_ow_discretionary_benefits (ODSP/Ontario Works status opens the County of Simcoe discretionary health benefits)
+  interaction_id: int_simcoe_odsp_ow_discretionary_benefits
+  name: ODSP/Ontario Works status opens the County of Simcoe discretionary health benefits
+  description: A Simcoe County resident on ODSP or Ontario Works can access the County's discretionary health-related benefits (eyeglasses, dentures, emergency/adult dental, Housing Retention, Domiciliary Care) through their caseworker without a separate income-document review; low-income residents NOT on social assistance can also qualify for the health items via an income/asset/shelter assessment.
+  programs_involved: prog_odsp|prog_ow|prog_simcoe_discretionary_benefits
+  kind: bypass
+  trigger: A household member is enrolled in ODSP or Ontario Works
+  consequence: Access to the County of Simcoe discretionary health benefits via the caseworker, bypassing a separate income test (low-income non-recipients qualify for the health items via assessment)
+  source_url: https://simcoe.ca/residents/ontario-works/programs/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-of-Simcoe analog of int_peel_odsp_ow_affordable_transit / Hamilton's OW/ODSP auto-eligible pattern. The discretionary benefits also have a low-income non-recipient lane for the health items (not a pure ODSP gate). Verified on the County OW programs page 2026-06-26.
+
 
 ==============================================================================
 FUND SPEND CATALOG (eligible / excluded / conditional spend per fund)
@@ -15490,7 +16048,7 @@ DIAGNOSES LOOKUP
 GEOGRAPHY CROSSWALK (LOCAL TIER)
 ==============================================================================
 
-# geography_crosswalk (18 rows)
+# geography_crosswalk (34 rows)
 
 --- Hamilton
   municipality: Hamilton
@@ -15740,12 +16298,234 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   confidence: high
   notes: Two-tier: Whitchurch-Stouffville is a lower-tier municipality in the Regional Municipality of York — bridge as 'the Regional Municipality of York, which Whitchurch-Stouffville is part of'. York Region (Community and Health Services) is the Service System Manager and delivers Ontario Works, child-care subsidy, and social housing/RGI. YORK IS THE MOST-REGIONAL two-tier region: conventional transit (York Region Transit / YRT), specialized door-to-door transit (Mobility On-Request, formerly 'Mobility Plus'), the income-based fare subsidy (TAP — Transit Assistance Program), AND a region-wide recreation/camp subsidy (PLAY) are ALL delivered by the Region. Whitchurch-Stouffville has no separately branded municipal recreation-subsidy program — it routes residents to the regional PLAY subsidy. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN, which also administers Passport for York and hosts the children's treatment network). Home care is Ontario Health atHome Central. Children's treatment + the children's service-navigation (SmartStart Hub / Coordinated Service Planning) is the Children's Treatment Network of Simcoe York (CTNSY). School boards: York Region DSB, York Catholic DSB, plus the region-wide French boards CS Viamonde and CSC MonAvenir. Match Stouffville (the name families use most), Ballantrae, Musselman's Lake, Gormley as Whitchurch-Stouffville. These service geographies are non-coincident.
 
+--- Wasaga Beach
+  municipality: Wasaga Beach
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Allenwood|Wasaga Sands|Beachwood
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Wasaga Beach is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Wasaga Beach is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Wasaga Beach runs its own conventional Wasaga Beach Transit (plus on-demand) connecting to Simcoe County LINX (Route 2 to Barrie, Route 4 to Collingwood); local specialized transit is South Georgian Bay 'TransitPLUS' (operated by Landmark Bus Lines, shared with Collingwood + Clearview, disability/functional eligibility with a health-professional sign-off). No own municipal recreation fee-subsidy (residents route to Canadian Tire Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Collingwood
+  municipality: Collingwood
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Craigleith
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Collingwood is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Collingwood is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Collingwood runs its own conventional Colltrans (+ Blue Mountain Link) plus Simcoe County LINX (Route 4 to Wasaga); local specialized transit is South Georgian Bay 'TransitPLUS' (Landmark Bus Lines, shared with Wasaga Beach + Clearview). Municipal recreation fee-assistance = the Affordable Recreation Program (prog_collingwood_affordable_rec). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Clearview
+  municipality: Clearview
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Stayner|Creemore|New Lowell|Nottawa|Duntroon|Glen Huron|Singhampton|Brentwood|Avening|Sunnidale|Dunedin|Maple Valley
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Clearview is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Clearview is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Clearview (amalgamated 1994 from Stayner, Creemore, Nottawasaga Twp + Sunnidale Twp) has only a limited Stayner-Wasaga local bus and relies on Simcoe County LINX (Routes 2 + 4); it is the third partner in South Georgian Bay 'TransitPLUS' (limited Clearview coverage). 'Nottawa' is in Clearview (not Collingwood). No own municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Midland
+  municipality: Midland
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Midland is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Midland is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Midland runs Midland Penetanguishene Transit ('Mid-Pen') jointly with Penetanguishene plus Simcoe County LINX; local specialized/accessible transit is delivered by Community Reach (Accessible Transit + the Transportation Linking Communities Program, door-to-door for disability/medical needs) — a micro-transit expansion is planned for Summer 2026 (refresh trigger). No own municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Penetanguishene
+  municipality: Penetanguishene
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Penetanguishene is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Penetanguishene is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Penetanguishene shares Midland Penetanguishene Transit ('Mid-Pen') + Simcoe County LINX; specialized/accessible transit via Community Reach (Transportation Linking Communities). The Town states it offers recreation fee assistance on request (recreation@penetanguishene.ca) but publishes no named program/amount — captured as routing knowledge, not a program row; re-verify for a citable subsidy. ('Lafontaine' is in Tiny, not Penetanguishene.) School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Tiny
+  municipality: Tiny
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Lafontaine|Perkinsfield|Wyevale|Wyebridge|Toanche|Balm Beach
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Tiny is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Tiny is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Tiny (large rural township) has no own transit and is served minimally by Simcoe County LINX (a Wyebridge stop) + LINX PLUS+ specialized for the corridor. Municipal recreation fee-assistance = the Affordable Recreation Program (prog_tiny_affordable_rec; up to $500/family/yr, administered via We Are The Villagers + Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Tay
+  municipality: Tay
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Victoria Harbour|Port McNicoll|Waubaushene|Waverley
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Tay is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Tay is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Tay (amalgamated 1994) has no own transit; Simcoe County LINX (Midland-Orillia route) stops in Waubaushene + Victoria Harbour, with LINX PLUS+ specialized for the corridor. No confirmed own municipal recreation fee-subsidy (Jumpstart; a We Are The Villagers partnership is being explored — re-verify). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Springwater
+  municipality: Springwater
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Midhurst|Elmvale|Minesing|Phelpston|Anten Mills|Hillsdale
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Springwater is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Springwater is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Springwater (amalgamated 1994 from Flos + Vespra + Elmvale; Midhurst is the seat of County of Simcoe administration) has no own transit; Simcoe County LINX + LINX PLUS+ serve Elmvale + Midhurst. Its Community Assistance Program ended March 2025 — no current municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Bradford West Gwillimbury
+  municipality: Bradford West Gwillimbury
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Bradford|Bond Head|Coulson's Hill|Newton Robinson|Deerhurst|Green Valley
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Bradford West Gwillimbury is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Bradford West Gwillimbury is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome Central. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. HOME CARE = Central (NOT North Simcoe Muskoka) — BWG is one of three south-Simcoe municipalities excluded from the NSM home-care area (with New Tecumseth + Adjala-Tosorontio); Northern York South Simcoe OHT. BWG runs its own BWG Transit (fixed routes + Argo on-demand + a subsidized Shuttle-to-GO) plus Simcoe County LINX (Route 5); LINX PLUS+ for specialized. BWG has a recreation Financial Assistance Program + disability inclusion/adapted programs, but townofbwg.com is mid-migration and 404s robot fetches — held as routing knowledge pending in-browser re-verification, not yet a program row. School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- New Tecumseth
+  municipality: New Tecumseth
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Alliston|Beeton|Tottenham|Tecumseth
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: New Tecumseth is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which New Tecumseth is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome Central. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. HOME CARE = Central (NOT NSM) — south-Simcoe exclusion; Northern York South Simcoe OHT. New Tecumseth (Alliston + Beeton + Tottenham + Tecumseth Twp) runs its own Community Transportation Program — a pre-booked door-to-door service for residents 65+ OR with special mobility needs (prog_newtecumseth_community_transport) — plus Simcoe County LINX (Route 5; Tottenham excluded). No own recreation fee fund — routes to Help The Kids Play / Catulpa / YouthReach (routing knowledge, not a row). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Innisfil
+  municipality: Innisfil
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Alcona|Lefroy|Stroud|Sandy Cove|Gilford|Belle Ewart|Churchill|Cookstown
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Innisfil is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Innisfil is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Innisfil is NOT served by Simcoe County LINX; it runs its own Innisfil Transit (an Uber/voucher on-demand model — flat discounts, as revised Aug 2025), with wheelchair-accessible rides via Barrie-Innisfil Taxi at the same fares. Municipal recreation fee-assistance = F.A.I.R. (Fee Assistance In Recreation; prog_innisfil_fair). 'Cookstown' straddles the Innisfil/Essa/New Tecumseth boundary. School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Essa
+  municipality: Essa
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Angus|Thornton|Baxter|Utopia|Ivy|Egbert
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Essa is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Essa is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Essa (home to CFB Borden/Base Borden; families self-describe via Angus/Borden) has no own transit; Simcoe County LINX (Route 2, Wasaga-Barrie) stops in Angus, with LINX PLUS+ for the corridor. No own municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Adjala-Tosorontio
+  municipality: Adjala-Tosorontio
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Everett|Lisle|Loretto|Hockley|Rosemont|Colgan|Glencairn|Keenansville|Tioga
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Adjala-Tosorontio is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Adjala-Tosorontio is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome Central. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. HOME CARE = Central (NOT NSM) — south-Simcoe exclusion; Northern York South Simcoe OHT. Rural Adjala-Tosorontio (admin office in Alliston) is NOT on any Simcoe County LINX route and is mostly outside LINX PLUS+; the county-wide CT Link volunteer medical-transport is the practical option. Its 'Recreation Reimbursement Policy' offsets up to 30% of the NON-RESIDENT surcharge for programs in neighbouring municipalities — it is NOT a means-tested fee subsidy, so it does not ship as a recreation-assistance row (Jumpstart for income-based help). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Oro-Medonte
+  municipality: Oro-Medonte
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Oro|Medonte|Hawkestone|Shanty Bay|Craighurst|Horseshoe Valley|Warminster|Moonstone|Edgar|Crown Hill|Rugby
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Oro-Medonte is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Oro-Medonte is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Oro-Medonte (amalgamated 1994) has no own transit; Simcoe County LINX (Route 3, Barrie-Orillia) serves it with LINX PLUS+ for the corridor + county-wide CT Link. Municipal recreation fee-assistance = the Recreation Fee Assistance Program (prog_oro_medonte_rec_assist), administered on the Township's behalf by the charity We Are The Villagers. School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Ramara
+  municipality: Ramara
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Brechin|Atherley|Uptergrove|Lagoon City|Longford Mills|Sebright|Udney|Washago|Bayshore Village
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Ramara is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Ramara is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Ramara (Rama + Mara, 1994) is NOT on any Simcoe County LINX route (rural; nearest access in Orillia); most of it is outside LINX PLUS+, so the county-wide CT Link volunteer medical-transport is the practical option. 'Washago' is shared with Severn. NOTE: Rama First Nation (Chippewas of Rama) is a SEPARATE federal-reserve jurisdiction adjacent to Ramara, not a township community. No own municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
+--- Severn
+  municipality: Severn
+  municipality_type: lower_tier
+  upper_tier: County of Simcoe
+  former_municipalities: Coldwater|Washago|Westshore|Port Severn|Severn Bridge|Cumberland Beach|Marchmont|Fesserton|Ardtrea
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Two-tier: Severn is a lower-tier member of the County of Simcoe — bridge as 'the County of Simcoe, which Severn is part of.' The County of Simcoe (Service System Manager) delivers Ontario Works, child-care fee subsidy + Special Needs Resourcing, social/RGI housing, Ontario Renovates (accessibility), discretionary health benefits, AND the region-wide Simcoe County LINX transit + LINX PLUS+ specialized transit — all at the COUNTY (upper) tier. Adult developmental-services front door is DSO Central East Region (operated by Your Support Services Network / YSSN), SHARED with York Region. Passport funding for Simcoe is administered by Catulpa Community Support Services (Barrie) — the Simcoe Passport agency, NOT YSSN (which is the York agency). Children's treatment + service navigation is the Children's Treatment Network of Simcoe York (CTNSY), also shared with York. Home care is Ontario Health atHome North Simcoe Muskoka. The separated single-tier cities of Barrie and Orillia are NOT County members but the County of Simcoe still delivers their social services / housing. Severn (Coldwater + Matchedash + Orillia Twp + parts of Medonte/Tay, 1994) has no own transit but Simcoe County LINX (Route 6, Midland-Orillia) serves the Coldwater corridor (Fesserton, Coldwater, Warminster) with LINX PLUS+; county-wide CT Link covers the rural fringe. 'Washago' is shared with Ramara. No own municipal recreation fee-subsidy (Jumpstart). School boards: Simcoe County DSB (Eng public), Simcoe Muskoka Catholic DSB (Eng Catholic), CS Viamonde (Fr public, region-wide), CSC MonAvenir (Fr Catholic, region-wide). Non-coincident geographies.
+
 
 ==============================================================================
 LOCAL RESOURCES (LOCAL TIER)
 ==============================================================================
 
-# local_resources (82 rows)
+# local_resources (94 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -17012,7 +17792,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: Central East (York, Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
@@ -17072,7 +17852,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: ctc_region
-  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: York Region + Simcoe County
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
@@ -17165,7 +17945,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
-  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: York Region + Simcoe County
   overview_url: https://ysanetwork.ca/
   contact_url: https://ysanetwork.ca/
@@ -17237,4 +18017,238 @@ LOCAL RESOURCES (LOCAL TIER)
   last_verified_date: 2026-06-23
   confidence: high
   notes: Free benefits navigation (DTC/CDB + provincial). Backs D3. Verified live 2026-06-23 (MDSC; phone; Ontario in province selector).
+
+--- loc_catulpa_passport (Catulpa Community Support Services — Passport Program (Simcoe County))
+  resource_id: loc_catulpa_passport
+  name: Catulpa Community Support Services — Passport Program (Simcoe County)
+  short_name: Catulpa (Simcoe Passport)
+  plain_language_summary: Catulpa is the agency that runs the Passport program for Simcoe County — once DSO Central East confirms your adult family member with a developmental disability is eligible, Catulpa manages their Passport funding (community participation, respite, caregiver relief, skills support). Receipts are processed through PassportONE for reimbursement. Catulpa also supports children, youth and families with respite, autism case management and early intervention across the county.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Central East — Simcoe sub-area (Catulpa is the Simcoe Passport agency)
+  administers_programs: prog_passport_baseline|prog_passport_full
+  address: 165 Ferris Lane, Barrie, ON L4M 2Y1
+  phone: 705-733-3227
+  overview_url: https://www.catulpa.on.ca/programs/passport-program
+  intake_url: https://www.catulpa.on.ca/programs/passport-program
+  contact_url: https://www.catulpa.on.ca/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Simcoe County Passport agency. Eligibility confirmed upstream by DSO Central East (loc_dso_central_east; 905-953-0796 / 1-855-277-2121); PassportONE processes invoices. The DSO CER region uses 3 Passport agencies by sub-area — YSSN (York, loc_yssn_passport), Canopy (Durham/Haliburton/Kawartha/Northumberland/Peterborough), Catulpa (Simcoe) — so this row is Simcoe-scoped; do NOT extend it to York. Offices in Barrie, Alliston, Bradford, Collingwood, Midland, Orillia. Second source: official DSO/MCCSS Passport agency registry (passportfunding.ca/agencies/dso-central-east-region, 'Catulpa — Serving: Simcoe, Port Severn'). Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_empower_simcoe (Empower Simcoe)
+  resource_id: loc_empower_simcoe
+  name: Empower Simcoe
+  short_name: Empower Simcoe
+  plain_language_summary: Empower Simcoe is the county's largest developmental-services provider — supporting people with intellectual/developmental disabilities through group living and supported independent living, community participation, respite, regional housing support, and a preschool/EarlyON division. Parent-founded in 1953 (formerly Simcoe Community Services).
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Simcoe County
+  address: 39 Fraser Court, Barrie, ON L4N 5J5 (Orillia: 35 West St N, L3V 5B9)
+  phone: 705-726-9082
+  overview_url: https://www.empowersimcoe.ca/
+  intake_url: https://www.empowersimcoe.ca/
+  contact_url: https://www.empowersimcoe.ca/about/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-wide DD service provider (residential / SIL / community participation / respite / Regional Housing Support / preschool). A Passport-funding destination, not the Passport administrator. FETCHABILITY: empowersimcoe.ca 403s WebFetch + is not in the Chrome-extension grant — corroborated via nsmhealthline + 211 Ontario registries (name/address/phone). Grant the extension this domain before refresh. Orillia office 705-327-5391. Member of the York Simcoe Autism Network. Six-test: HIGH (registry-corroborated). Verified 2026-06-26.
+
+--- loc_class_south_simcoe (Community Living Association for South Simcoe (CLASS))
+  resource_id: loc_class_south_simcoe
+  name: Community Living Association for South Simcoe (CLASS)
+  short_name: CLASS (Community Living South Simcoe)
+  plain_language_summary: CLASS is the Community Living association for south Simcoe — a parent-founded non-profit (1962) supporting people with developmental disabilities through residential homes, day programs, supported employment and community initiatives in the Alliston/Bradford/Tottenham area.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
+  service_system_region: South Simcoe
+  address: 233 Church Street, Alliston, ON L9R 2B7
+  phone: 705-435-4792
+  overview_url: https://www.class.on.ca/
+  intake_url: https://www.class.on.ca/apply-now
+  contact_url: https://www.class.on.ca/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: South-Simcoe Community Living association (Alliston/Bradford/Tottenham + surrounding). Community Living Ontario member + ODEN member (federation corroboration). info@class.on.ca. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_clh_dss (CLH Developmental Support Services)
+  resource_id: loc_clh_dss
+  name: CLH Developmental Support Services
+  short_name: CLH DSS
+  plain_language_summary: CLH Developmental Support Services (formerly Community Living Huronia/Midland) is a 60-year-old agency serving North Simcoe — adult residential and supported living, supported employment, community participation, plus children's services (Ontario Autism Program, resource consultation) and transitional-age-youth supports. It also hosts the Central East Networks of Specialized Care for complex-needs coordination.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
+  service_system_region: North Simcoe
+  address: 339 Olive Street, Midland, ON L4R 2R4
+  phone: 705-526-4253
+  overview_url: https://www.clhmidland.on.ca/
+  intake_url: https://www.clhmidland.on.ca/
+  contact_url: https://www.clhmidland.on.ca/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: North-Simcoe DD provider (Midland-based; serves ~2,500/yr). Community Living Ontario member; also the accountable/host agency for the Community Networks of Specialized Care — Central East (loc_cnsc_central_east). Also delivers OAP + resource consultation (Special Needs Resourcing). clhmid@clhmidland.on.ca. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_e3_community (E3 Community Services Inc.)
+  resource_id: loc_e3_community
+  name: E3 Community Services Inc.
+  short_name: E3 Community Services
+  plain_language_summary: E3 Community Services (educate, enable, empower) has supported adults and children with developmental disabilities in South Georgian Bay since 1978 — staffed homes, supported independent living, children's out-of-home respite, EarlyON, and Passport-funded supports in the Collingwood/Wasaga Beach/Stayner area.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Collingwood|Wasaga Beach|Clearview
+  service_system_region: South Georgian Bay (Simcoe)
+  address: 100 Pretty River Parkway N, Collingwood, ON L9Y 4X2
+  phone: 705-445-6351
+  overview_url: https://e3.ca/
+  intake_url: https://e3.ca/contact
+  contact_url: https://e3.ca/contact
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: South Georgian Bay DD provider (Collingwood-based). Community Living Ontario member (federation corroboration via nsmhealthline). A Passport-funding destination, accessed via DSO Central East. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_oh_athome_nsm (Ontario Health atHome — North Simcoe Muskoka)
+  resource_id: loc_oh_athome_nsm
+  name: Ontario Health atHome — North Simcoe Muskoka
+  short_name: OH atHome (North Simcoe Muskoka)
+  plain_language_summary: Ontario Health atHome — North Simcoe Muskoka is the home-care intake and coordination body for most of Simcoe County. It arranges in-home nursing, personal support, therapies, school-based services, long-term-care placement and help finding community services.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Innisfil|Essa|Oro-Medonte|Ramara|Severn
+  service_system_region: North Simcoe Muskoka
+  parent_org: Ontario Health atHome
+  address: 15 Sperling Drive, Suite 100, Barrie, ON L4M 6K9
+  phone: 705-721-8010
+  overview_url: https://ontariohealthathome.ca/region/north-simcoe-muskoka/
+  intake_url: https://ontariohealthathome.ca/find-my-local-office/
+  contact_url: https://ontariohealthathome.ca/region/north-simcoe-muskoka/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Home-care region for the 13 NORTH/CENTRAL Simcoe municipalities (oh_athome_region = North Simcoe Muskoka in their crosswalk rows). The 3 SOUTH municipalities — Bradford West Gwillimbury, New Tecumseth, Adjala-Tosorontio — fall under Ontario Health atHome CENTRAL instead (SE Health NSM service-area record states 'Simcoe County except Adjala-Tosorontio, New Tecumseth, and Bradford West Gwillimbury'). Patient Relations 705-721-8010 ext 3999. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_simcoe_legal_clinic (Community Legal Clinic — Simcoe, Haliburton, Kawartha Lakes)
+  resource_id: loc_simcoe_legal_clinic
+  name: Community Legal Clinic — Simcoe, Haliburton, Kawartha Lakes
+  short_name: Simcoe Community Legal Clinic
+  plain_language_summary: This is the free, Legal-Aid-funded community legal clinic for low-income residents of Simcoe County (and Haliburton + Kawartha Lakes). For our families the key help is ODSP and Ontario Works — applications, denials and appeals — plus housing/tenant matters. The main office is in Orillia, with appointment locations across the county.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Simcoe / Haliburton / Kawartha Lakes
+  parent_org: Legal Aid Ontario
+  address: 71 Colborne Street East, Orillia, ON L3V 1T5
+  phone: 705-326-6444
+  overview_url: https://www.communitylegalclinic.ca/
+  intake_url: https://www.communitylegalclinic.ca/
+  contact_url: https://www.legalaid.on.ca/legal-clinics/community-legal-clinic-simcoe-haliburton-kawartha-lakes/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: LAO-funded clinic covering all of Simcoe (ODSP/OW + housing). Toll-free 1-800-461-8953 / TTY 711. Appointment locations: Barrie, Alliston, Collingwood, Midland, Christian Island (+ Haliburton/Minden). Second source: LAO clinic directory. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_county_simcoe_social (County of Simcoe — Social & Community Services)
+  resource_id: loc_county_simcoe_social
+  name: County of Simcoe — Social & Community Services
+  short_name: County of Simcoe Social Services
+  plain_language_summary: The County of Simcoe's Social & Community Services is where Simcoe families access Ontario Works, the child-care fee subsidy and Special Needs Resourcing, social/RGI housing, Ontario Renovates, and discretionary health benefits. As the area's Service System Manager it delivers these supports for all 16 county municipalities — and for the separated cities of Barrie and Orillia.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: County of Simcoe (incl. Barrie & Orillia for social services)
+  administers_programs: prog_ow|prog_simcoe_subsidized_housing|prog_simcoe_ontario_renovates|prog_simcoe_discretionary_benefits
+  parent_org: County of Simcoe
+  address: 1110 Highway 26, Midhurst, ON L9X 1N6
+  phone: 705-722-3132
+  overview_url: https://simcoe.ca/residents/social-services/about/
+  intake_url: https://simcoe.ca/residents/ontario-works/apply/
+  contact_url: https://simcoe.ca/residents/ontario-works/contact/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: County-of-Simcoe Service System Manager hub: administers Ontario Works (prog_ow — provincial framework NOT forked), child-care fee subsidy + Special Needs Resourcing/Inclusion Support + Early Intervention (provincial frameworks, captured here as delivery facts), and the local rows prog_simcoe_subsidized_housing / prog_simcoe_ontario_renovates / prog_simcoe_discretionary_benefits. Also serves separated cities Barrie & Orillia for social services/housing. OW intake 705-722-3132; main County 1-800-263-3199. OW offices: Barrie, Orillia, Alliston, Bradford, Collingwood, Midland (+ Angus by appt). Children's special-needs intake via CTNSY 1-866-377-0286. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_cnsc_central_east (Community Networks of Specialized Care — Central East)
+  resource_id: loc_cnsc_central_east
+  name: Community Networks of Specialized Care — Central East
+  short_name: Networks of Specialized Care (Central East)
+  plain_language_summary: The Community Networks of Specialized Care coordinate specialized, cross-sector supports for adults with a developmental disability who have high or complex care needs — bringing together developmental services, health, justice and education. In Central East (which includes Simcoe) it is the closest thing to a complex-needs/crisis-adjacent coordination body. Access is by DSO referral.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Central East (Simcoe, York, Durham, Haliburton, Kawartha, Pine Ridge)
+  parent_org: CLH Developmental Support Services
+  address: #6-230 Aberdeen Blvd, Midland, ON L4R 5N4
+  phone: 705-526-0311
+  overview_url: https://www.clhmidland.on.ca/networks-of-specialized-care/
+  intake_url: https://www.clhmidland.on.ca/networks-of-specialized-care/
+  contact_url: http://www.community-networks.ca/about-us/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Central East Network of Specialized Care for adults with a DD + complex/high needs (dual diagnosis, behavioural, justice-involved). Host/accountable agency = CLH DSS (loc_clh_dss). Access via DSO Central East referral. Analog of Peel PCCN / YSSN crisis for the complex-needs coordination function (not a 24/7 crisis line itself). Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_kinark_central_east (Kinark Child and Family Services (Central East))
+  resource_id: loc_kinark_central_east
+  name: Kinark Child and Family Services (Central East)
+  short_name: Kinark
+  plain_language_summary: Kinark Child and Family Services provides children's mental-health and autism services for kids and youth (roughly ages 2-18) and their families, including Ontario Autism Program services such as free Foundational Family Services. It has a Simcoe County (Barrie) office.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Central East (Simcoe, York, Durham)
+  address: Barrie office — confirm street address at refresh (Kinark locations page)
+  phone: 1-800-283-3377
+  overview_url: https://kinarkautismservices.ca/
+  intake_url: https://www.kinark.on.ca/contact-us/locations/
+  contact_url: https://www.kinark.on.ca/
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: Children's MH + autism (OAP) provider across Central East incl. Simcoe (also serves York + Durham — scoped here to the onboarded Simcoe area; extend if Durham is onboarded). autisminfo@kinark.on.ca. Barrie office record on nsmhealthline (id=204813) — capture the exact Barrie street address in-browser at refresh (currently a placeholder). Medium pending the local address. Six-test: MEDIUM (org + registry; local address outstanding). Verified 2026-06-26.
+
+--- loc_rvh_childrens (RVH Children's Development Services (Royal Victoria Regional Health Centre))
+  resource_id: loc_rvh_childrens
+  name: RVH Children's Development Services (Royal Victoria Regional Health Centre)
+  short_name: RVH Children's Development Services
+  plain_language_summary: Royal Victoria Regional Health Centre (RVH) in Barrie is the lead agency for children's developmental services in Simcoe County — preschool speech-language, occupational therapy, infant hearing, blind/low-vision, feeding clinic and neonatal follow-up — and a partner site in the Children's Treatment Network of Simcoe York. Families, physicians and child-care providers can refer.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Simcoe County
+  parent_org: Royal Victoria Regional Health Centre
+  address: Barrie (satellites in Alliston, Bradford, Collingwood, Innisfil, Midland, Orillia)
+  phone: 705-739-5696
+  overview_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
+  intake_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
+  contact_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
+  last_verified_date: 2026-06-26
+  confidence: high
+  notes: Simcoe lead agency for children's developmental services (preschool SLP, OT, infant hearing, vision); a CTNSY partner site (shared record). Toll-free 1-800-675-1979. Complements CTNSY (loc_ctn_simcoe_york) on the Simcoe side, like Holland Bloorview/ErinoakKids in other units. Second source: CTNSY partners page. Six-test: HIGH. Verified 2026-06-26.
+
+--- loc_community_reach (Community Reach (North Simcoe Accessible Transit & Linking Communities))
+  resource_id: loc_community_reach
+  name: Community Reach (North Simcoe Accessible Transit & Linking Communities)
+  short_name: Community Reach
+  plain_language_summary: Community Reach delivers door-to-door accessible transportation in the Midland/Penetanguishene area for residents who can't use conventional transit because of a physical, cognitive, visual or sensory disability — its Accessible Transit and Transportation Linking Communities programs cover medical appointments, shopping and essential trips by registration and a medical assessment form.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Midland|Penetanguishene|Tiny|Tay
+  service_system_region: North Simcoe
+  address: Midland/Penetanguishene area (North Simcoe)
+  overview_url: https://www.midland.ca/
+  intake_url: https://www.midland.ca/
+  contact_url: https://www.midland.ca/
+  last_verified_date: 2026-06-26
+  confidence: medium
+  notes: North-Simcoe specialized/accessible transit operator (Accessible Transit + Transportation Linking Communities), the practical accessible-transit option around Midland/Penetanguishene that supplements the county LINX PLUS+ (the South Georgian Bay TransitPLUS, prog_sgb_transitplus, does NOT cover Midland/Penetang). A Midland/Penetanguishene micro-transit expansion is planned Summer 2026 (refresh trigger). MEDIUM: operator + program names from research; confirm Community Reach's own URL + phone + exact registration page in-browser at refresh. Six-test: MEDIUM.
 
