@@ -1,5 +1,5 @@
 # ALPHA RUNTIME CONTEXT — COMPACT MODE
-# Generated from Layer 1 (local tier — Hamilton, Peel, Toronto, Halton, York, Simcoe).
+# Generated from Layer 1 (local tier — Hamilton, Toronto, Peel, Halton, York, Simcoe).
 # This is the V1 alpha runtime variant. Trimmed for production use.
 
 
@@ -1051,14 +1051,9 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-LOCAL TIER (Hamilton + Toronto + Peel + Halton + York + County of Simcoe). Two tables describe the municipal layer:
+LOCAL TIER (Hamilton + Toronto + Peel + Halton + York + Simcoe). Two tables describe the municipal layer:
 
-geography_crosswalk (34 rows — Hamilton; Toronto; the lower-tier municipalities of
-Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills),
-York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
-Georgina, Whitchurch-Stouffville), and the County of Simcoe (Wasaga Beach, Collingwood,
-Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury,
-New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk (34 rows — Hamilton; Toronto; the lower-tier municipalities of Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills), York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -1130,11 +1125,7 @@ PROVINCIAL program — see administers_programs FK back to programs.program_id),
 service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of
-Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan,
-Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville),
-and the County of Simcoe (its 16 lower-tier municipalities, incl. Wasaga Beach, Collingwood,
-Midland, Bradford West Gwillimbury, Innisfil). confidence
+areas: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the County of Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn). confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.

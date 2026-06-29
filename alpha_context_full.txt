@@ -1,5 +1,5 @@
 # ALPHA RUNTIME CONTEXT — FULL MODE
-# Generated from Layer 1 (local tier — Hamilton, Peel, Toronto, Halton, York, Simcoe).
+# Generated from Layer 1 (local tier — Hamilton, Toronto, Peel, Halton, York, Simcoe).
 # This is the comprehensive baseline; runtime uses the compact variant.
 
 

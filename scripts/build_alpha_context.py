@@ -252,26 +252,55 @@ _AREA_PREFIXES = ("Regional Municipality of ", "Region of ", "County of ",
                   "District Municipality of ", "United Counties of ", "City of ", "Town of ")
 
 
-def _local_area_list() -> str:
-    """The onboarded local areas, DERIVED from geography_crosswalk (first-appearance order) so
-    the runtime header can never drift behind the data (the Simcoe-onboarding fix: this line used
-    to hardcode 'Hamilton + Peel + Toronto + Halton' and silently shipped York/Simcoe behind).
-    single-tier -> municipality; lower-tier -> upper_tier minus its governance prefix."""
-    seen, out = set(), []
+def _area_groups() -> list:
+    """The onboarded local areas, DERIVED from geography_crosswalk — the SINGLE source for every
+    area enumeration in the served schema summary, so the lists can't drift behind the data (the
+    York-omission / Simcoe-sync class of bug). Returns ordered dicts:
+      {'short': 'Peel', 'full': 'Region of Peel', 'kind': 'single'|'lower', 'municipalities': [...]}
+    single-tier areas first (file order), then lower-tier regions (file order), each region carrying
+    its lower-tier municipalities in file order. short = upper_tier minus its governance prefix."""
+    singles, regions, idx = [], [], {}
     with (ROOT / "data" / "geography_crosswalk.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["municipality_type"] == "single_tier":
-                tok = r["municipality"]
+                singles.append({"short": r["municipality"], "full": r["municipality"],
+                                "kind": "single", "municipalities": []})
             else:
-                tok = r["upper_tier"]
+                full = r["upper_tier"]
+                short = full
                 for pre in _AREA_PREFIXES:
-                    if tok.startswith(pre):
-                        tok = tok[len(pre):].strip()
+                    if short.startswith(pre):
+                        short = short[len(pre):].strip()
                         break
-            if tok not in seen:
-                seen.add(tok)
-                out.append(tok)
-    return ", ".join(out)
+                if full not in idx:
+                    idx[full] = len(regions)
+                    regions.append({"short": short, "full": full, "kind": "lower",
+                                    "municipalities": []})
+                regions[idx[full]]["municipalities"].append(r["municipality"])
+    return singles + regions
+
+
+def _local_area_list() -> str:
+    """Short area names — e.g. 'Hamilton, Toronto, Peel, Halton, York, Simcoe' (singles first).
+    Used by the runtime header + the LOCAL TIER summary line."""
+    return ", ".join(g["short"] for g in _area_groups())
+
+
+def _local_area_breakdown(style: str) -> str:
+    """Per-area municipality breakdown for the schema summary, computed from _area_groups so the
+    renderer's area enumerations can't drift. style='geography' -> short region names, '; '-led
+    (the geography_crosswalk description); style='covered' -> full region names, ', '-led (the
+    'Covered local areas' line)."""
+    groups = _area_groups()
+    singles = [g["short"] for g in groups if g["kind"] == "single"]
+    regions = [g for g in groups if g["kind"] == "lower"]
+    full = (style == "covered")
+    parts = [f"{'the ' + g['full'] if full else g['short']} ({', '.join(g['municipalities'])})"
+             for g in regions]
+    region_str = (", ".join(parts[:-1]) + ", and " + parts[-1]) if len(parts) > 1 else (parts[0] if parts else "")
+    if style == "geography":
+        return "; ".join(singles) + "; the lower-tier municipalities of " + region_str
+    return ", ".join(singles) + ", " + region_str
 
 
 def schema_compact_summary() -> str:
@@ -285,6 +314,10 @@ def schema_compact_summary() -> str:
     n_geography = _row_count("geography_crosswalk.csv")
     n_local = _row_count("local_resources.csv")
     n_catalog = _row_count("fund_spend_catalog.csv")
+    # Area enumerations computed from geography_crosswalk (single source — can't drift; see _area_groups).
+    area_plus = " + ".join(g["short"] for g in _area_groups())
+    geo_breakdown = _local_area_breakdown("geography")
+    covered_breakdown = _local_area_breakdown("covered")
     return f"""Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
 programs ({n_programs} rows): one row per government program or legal mechanism.
@@ -343,14 +376,9 @@ diagnoses ({n_diagnoses} rows): vocabulary bridge mapping common diagnosis names
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-LOCAL TIER (Hamilton + Toronto + Peel + Halton + York + County of Simcoe). Two tables describe the municipal layer:
+LOCAL TIER ({area_plus}). Two tables describe the municipal layer:
 
-geography_crosswalk ({n_geography} rows — Hamilton; Toronto; the lower-tier municipalities of
-Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills),
-York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury,
-Georgina, Whitchurch-Stouffville), and the County of Simcoe (Wasaga Beach, Collingwood,
-Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury,
-New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk ({n_geography} rows — {geo_breakdown}): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -422,11 +450,7 @@ PROVINCIAL program — see administers_programs FK back to programs.program_id),
 service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of
-Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan,
-Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville),
-and the County of Simcoe (its 16 lower-tier municipalities, incl. Wasaga Beach, Collingwood,
-Midland, Bradford West Gwillimbury, Innisfil). confidence
+areas: {covered_breakdown}. confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.
