@@ -115,7 +115,7 @@ golden run. **Risk:** medium — get the breakdown formatting to match so the mo
 
 ---
 
-## FUTURE (noted, not scheduled) — inject the `## Scope` counts/area list too
+## FUTURE — inject the `## Scope` counts/area list too — now roadmap **F21**
 `alpha_system_prompt.md` is read verbatim, so its `## Scope` counts can't be templated in place. Two paths:
 (i) move the count/area sentence into the renderer's templated schema summary, leaving the static file
 count-free; or (ii) add `{{PLACEHOLDER}}` tokens the renderer fills. Path (i) is cleaner. After this, the guard's
