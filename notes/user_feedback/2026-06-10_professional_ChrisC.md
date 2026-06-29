@@ -42,9 +42,12 @@
 - [ ] Get the **names of the colleagues** she mentioned — more professional contacts.
 - [ ] After she plays with it: collect **"what's wrong"** — her reliability stress-test.
 
-## URL test *(fill in later, when she actually tries it)*
-- Link sent: — · Tested: — · Neon session:
-- What she actually asked:
+## URL test *(first hands-on test — see the 2026-06-29 update below)*
+- Link sent: (via the post-call follow-up) · Tested: **2026-06-29 (first time, "this morning")** · Neon
+  session: **unknown** (match by timestamp via `/conversation-review` later — no identity logged).
+- What she actually asked: she ran a **real case** — *"a young woman who lives with her mother, who I am
+  supporting."* Used **both mic and typing**. Clicked through to the **DTC portal** mid-session. Full
+  feedback in the update section.
 
 ## Notable insights *(product / data / positioning — beyond the D/A/T)*
 1. **People think in MONTHLY dollars, not annual.** Throughout, she quoted benefits as "$1,450,"
@@ -67,6 +70,137 @@
    never heard of.*
 6. **Natural-language describe-your-situation beat her dropdown mental model.** She lit up at the
    conversational approach over a form. → validates the chat interface choice.
+
+## Update — 2026-06-29 (first hands-on product test, by email)
+
+> Chris's **first time using the app** — a professional kicking the tires on a real case (a young woman
+> who lives with her mother, whom Chris supports), exactly the adversarial test she invited on the June 10
+> call. This is our **first product test from a professional** (Gabe B. was the first overall, a caregiver).
+> Strong endorsement + a genuine Discovery-for-a-pro + one real UX failure + a sharp freshness question
+> (COLA) we need to resolve.
+
+### Takeaways — the professional lens
+
+- **Strong multi-audience endorsement, from a 26-yr pro.** *"This is going to be very useful to both
+  workers and people supported and their caregivers."* A professional naming all three audiences (workers /
+  the supported person / caregivers) is the validation we want for the wedge — it's a tool a worker leans on
+  *and* hands outward.
+- **Discovery — real, and for the EXPERT.** *"I personally did not know the details of the caregiver tax
+  credit."* A 26-year front-line worker learned something genuinely applicable — strong proof of the
+  "even experts miss things" thesis (cf. her own June 10 line, Lynn A.). The **Canada Caregiver Credit**
+  being under-known by a pro reinforces Lynn A.'s "CCC is under-discussed" flag — make sure Antonio surfaces
+  it well.
+- **Professional as a distribution multiplier.** *"I'm going to share it with the mother of the person I
+  support."* The pro doesn't just consume — she **forwards a specific finding to a caregiver.** One
+  professional touch fans out to the families on her caseload. A distribution + activation pattern distinct
+  from the caregiver-to-caregiver forward.
+- **Low computer literacy even among professionals — UX must be forgiving.** *"I am not very computer
+  literate - lol."* The audience isn't tech-savvy; the navigation failure below lands harder because of it.
+  Reinforces [[reliability-over-polish]] and the F18 affordances work.
+
+### The COLA / freshness question *(the one to resolve — owner-flagged)*
+
+- She wrote: *"I see that Antonio gives the maximum amount of ODSP ($1408). As ODSP now goes up annually by
+  COLA (July, I) I assume that the new amount will be reflected?"*
+- **What she's asking (clarified):** **COLA = cost-of-living adjustment.** ODSP rates are indexed to
+  inflation and step up **annually in July**; she's asking whether Antonio's **$1,408 ODSP max** will
+  **automatically update** to the new July figure. This is a **reliability / freshness** probe from a pro
+  who quotes dollar amounts — exactly the kind of scrutiny we want, and the kind that catches stale data.
+- **The gap (owner's read 2026-06-29):** we do **not** appear to do automatic COLA indexing today — Layer 1
+  dollar figures are static/manually maintained, so an indexed benefit like ODSP goes **stale** between
+  manual refreshes when the July COLA lands. → Validates [[layer-one-freshness-commitment]] + the refresh
+  path (F3); **likely a new roadmap item** (auto/triggered COLA updates for indexed benefits). **NOT added
+  to the roadmap yet — owner wants to clarify her exact ask + verify the current figure first.**
+- **Also verify:** is **$1,408** the right *current* ODSP single max, and what's the post-July-2026 figure?
+  (Flag for a freshness pass — not edited here; notes-only session.)
+
+### Operational ground-truth from a pro *(useful for Layer 1 cross-check — verify, don't edit here)*
+
+- **DTC eligibility has expanded to many "mental" conditions.** She was aware of the DTC but *"just recently
+  found out the categories now considered eligible have expanded to include many 'mental' conditions."* A
+  dozen years ago she supported someone **denied for lack of physical limitations**; she's now **re-applying
+  for a few people.** → confirms a real DTC eligibility broadening; worth a Layer 1 accuracy check that our
+  DTC criteria reflect mental-function eligibility (and the re-apply-after-past-denial angle).
+- **RDSP without the DTC — FLAG to verify (possible misconception or nuance).** She wrote: *"I was able to
+  open a RDSP for people, without needing the Disability tax credit. TD bank staff seemed the most
+  knowledgeable… The application is sent to their Head Office, and once verified that the person is on ODSP,
+  it is accepted. This takes a few weeks."* **Federally, RDSP eligibility generally requires DTC
+  approval** — so "without needing the DTC, just ODSP enrolment" is surprising and may be a misconception,
+  a bank-specific process, or a nuance worth pinning down. **Cross-check before relying on it**; good
+  candidate for a clarifying question. (Principle: a pro's account is signal, not ground truth — same as the
+  Sally W. DSO/DTC case.)
+- **TD named as the most knowledgeable RDSP processor; ~a few weeks to process.** Operational color
+  (which institution is easiest, processing time) — the kind of practical routing knowledge a pro carries
+  and families value.
+
+### UX failure — external-link navigation loss *(real, reproduced once)*
+
+- *"The only problem I had is that after I went to the Disability Tax Credit portal, I could not figure out
+  how to get back to where I left off with Antonio. I used my iPad."* She'll retry on her office computer.
+- **The issue:** clicking an external link (DTC portal) navigated her **away** from the Antonio thread with
+  **no clear way back to her place** — on iPad, for a self-described non-tech-savvy user. A genuine
+  session-continuity / link-handling UX bug. → candidate fixes: open external links in a **new tab**, and/or
+  **persist the thread** so returning lands her where she left off. Maps to **F18** (UI affordances). Not a
+  content failure — a usability one.
+
+### Liked *(keep doing)*
+- *"I liked how easy it was to reply to questions."*
+- *"I liked the options of using the mic or typing."* → validates the [[voice-input-mvp-priority]] choice,
+  now confirmed by a low-computer-literacy professional.
+
+### Signals (this test)
+
+- **Discovery:** ✓ **strong, for a professional** — learned the caregiver tax credit details (genuinely
+  applicable; she'll forward it). Precision intact.
+- **Activation:** ✓ **forwarding + real-case use** — using it on an actual client, and sharing a finding
+  with that client's mother. The pro-as-multiplier activation.
+- **Trust:** ✓ **positive + scrutinizing** — "very useful"; and the COLA question shows she's checking the
+  numbers for currency (a sophisticated reliability test, not a complaint). Tone trust high; reliability
+  trust will hinge on us keeping indexed figures current.
+- **Failure mode:** **usability (navigation loss)**, not content. Plus a *latent* reliability risk if COLA
+  figures drift stale — she'd be the kind of user to catch it.
+
+### In their words *(verbatim — gold)*
+> "This is going to be very useful to both workers and people supported and their caregivers."
+> "I personally did not know the details of the caregiver tax credit. I'm going to share it with the mother
+> of the person I support."
+> "I see that Antonio gives the maximum amount of ODSP ($1408). As ODSP now goes up annually by COLA (July)
+> I assume that the new amount will be reflected?"
+> "The only problem I had is that after I went to the Disability Tax Credit portal, I could not figure out
+> how to get back to where I left off with Antonio. I used my iPad."
+> "I am not very computer literate - lol."
+
+### Follow-ups added
+- [ ] **Clarify COLA** with her (exact ask + how much quoting current dollars matters in her work) → then
+  decide the roadmap item for indexed-figure freshness. **Owner: don't add to roadmap yet.**
+- [ ] **Verify** the current ODSP single max ($1,408?) + post-July-2026 COLA figure (freshness pass).
+- [ ] **Verify** the RDSP-without-DTC claim (federal rule vs. her TD experience) before relying on it.
+- [ ] **UX:** log the external-link navigation-loss bug → F18 (new-tab links / thread persistence).
+- [ ] Confirm Antonio surfaces the **Canada Caregiver Credit** well (pro didn't know its details; cf. Lynn A.).
+
+### Raw email *(2026-06-29 — keep the original words)*
+> Hi Mike,
+> I tried your app for the first time this morning. I used the situation of a young woman, who lives with her
+> mother, who I am supporting. Here is my feedback so far:
+> I liked how easy it was to reply to questions. I liked the options of using the mic or typing.
+> This is going to be very useful to both workers and people supported and their caregivers.
+> I personally did not know the details of the caregiver tax credit. I'm going to share it with the mother of
+> the person I support.
+> I have been aware of the Disability Tax credit, but just recently found out the categories now considered
+> eligible have expanded to include many "mental" conditions. (A dozen years ago I supported someone to apply
+> for this. At that time he was denied because he did not have physical limitations. I am now supporting a few
+> people with applying again.)
+> I was able to open a RDSP for people, without needing the Disability tax credit. TD bank staff seemed the
+> most knowledgeable about how to process it. The application is sent to their Head Office, and once verified
+> that the person is on ODSP, it is accepted. This takes a few weeks.
+> I see that Antonio gives the maximum amount of ODSP ($1408). As ODSP now goes up annually by COLA (July, I)
+> I assume that the new amount will be reflected?
+> The only problem I had is that after I went to the Disability Tax Credit portal, I could not figure out how
+> to get back to where I left off with Antonio. I used my IPad. I will try this on my office computer next
+> week, and see if I can retrieve my spot on that. You should also know that I am not very computer literate-
+> lol.
+
+---
 
 ## Raw notes *(dictation dump)*
 Christine "Chris" C., professional. Care worker in Brantford ~26 yrs, retiring soon. Guides people on

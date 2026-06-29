@@ -234,6 +234,80 @@ discussion below.
 
 ---
 
+---
+
+## Update — 2026-06-29 (follow-up email, reply in the same thread)
+
+> Reply after the owner told her the receipt-submission window info was useful and pointed her at My
+> Direct Plan. This email is **pure B6 texture** — the most granular account we have of what "managing
+> the whole process" actually costs, minute by minute. It also surfaces a fresh answer-design signal
+> (information overload → defer) and a small **activation** flicker (she'll re-look at My Direct Plan).
+
+### The email, in their words *(verbatim)*
+
+> I'm glad that the feedback on Passport was useful. Overall, it is a great program inspite of the issues
+> I have had. I will take another look at My Direct Plan as it was quite a long time ago when I looked at
+> it. As far as the time involved to record and submit receipts. When Kathleen takes an Uber, I download
+> and save the PDF. Other receipts come by e-mail so download those as well. Movie tickets or other
+> activity receipts I photograph and save.
+>
+> Right now I have about 24 items to submit. If the receipt doesn't come directly to me, there is time
+> involved in chasing down Kathleen and Mike to get the receipt to me. Although it doesn't seem like a lot
+> of time on an individual item basis, it always seems to take longer than I think it will. The e-form is
+> a bit awkward. Each page will only accommodate about 4-5 entries. Then when you add a new page you go
+> back to the beginning of the form and need to scroll through a few pages to get back to where you were.
+>
+> Once I am ready to submit items, it takes maybe an average of half an hour or more to manually enter and
+> categorize all the items on the form. Once that is done, I download each of the items and submit. When
+> there are a lot of UBER receipts to record, I often get Mike to help me by reading out the long receipt
+> number while I record them. It is never my favorite job.
+>
+> Thanks also for the information on the window for submitting receipt. I haven't paid too much attention to
+> the information at this point. Sometimes I am on information overload, so items get pushed to the bottom
+> of the pile. — Sally
+
+### Takeaways
+
+- **The B6 burden, quantified + made physical.** This is the clearest cost accounting we have of an active
+  allocation: **~24 items currently pending**; **~30+ minutes** to manually enter and categorize per
+  submission session; then a second pass to download each item and submit. Confirms B6 as the
+  highest-frequency, grinding job — and now with real numbers.
+- **The caregiver is a collection hub — it's a multi-person coordination problem.** Receipts arrive three
+  ways (Uber → save PDF; email → download; movie/activity → photograph) and from three people. When a
+  receipt doesn't come to her directly, she's **"chasing down Kathleen and Mike."** B6 isn't one person's
+  admin — it's Sally aggregating a distributed family. New texture: an action-layer that lets others *drop*
+  receipts to the hub would attack the chasing cost, not just the entry cost.
+- **"Always takes longer than I think."** Per-item it feels trivial; in aggregate it's a real time sink that
+  resists estimation — the classic shape of grinding admin. Emotional tag: **"It is never my favorite job."**
+- **Government form UX is a concrete, nameable barrier** — not vague. The eClaim e-form holds only **4–5
+  entries per page**, and **adding a page dumps you back to the start** so you scroll through pages to find
+  your place. Sharp validation of *digitization-helps-but-isn't-enough*; this is precisely the friction a
+  do-it-for-me / form-autofill action layer would remove.
+- **The Uber invoice-number friction, lived.** "Long receipt number" → she has Mike **read it out loud**
+  while she types. (Note: the **'Y' workaround** we verified helps the *numberless/faded* cases — movie and
+  concert tickets — not Uber, which has a number that's merely long. Don't mis-sell it to her.)
+- **NEW answer-design signal — information overload → defer-to-bottom-of-pile.** Even a sophisticated,
+  decades-in caregiver says she **hasn't absorbed the deadline info** because **"sometimes I am on
+  information overload, so items get pushed to the bottom of the pile."** Passive information — however
+  correct — gets buried when the recipient is saturated. The leverage isn't *more* info; it's a **timely
+  nudge or an action taken at the right moment.** Reinforces the *don't-bombard / progressive-disclosure*
+  theme (Sophie P., Gabe B.) and the *proactivity* lever. → `answer_design.md` + roadmap proactivity/F15/F18.
+
+### Signals (this email)
+
+- **Discovery:** n/a (expert user).
+- **Activation:** **small positive flicker** — "I will take another look at My Direct Plan." The proactivity
+  suggestion (connect her spreadsheet grind to the tool built to replace it) landed enough to reconsider.
+  Watch whether she actually adopts MDP.
+- **Trust:** sustained — candid, generous, still an open channel ("issues I have had" stated plainly inside
+  "it is a great program").
+
+### Follow-up added
+- [ ] If she re-looks at My Direct Plan, ask whether it actually replaces her spreadsheet — MDP-adoption is a
+  concrete activation outcome worth capturing.
+
+---
+
 ## Follow-ups
 - [x] *(Data, researched 2026-06-24)* carryover — **VERIFIED our data correct, no change** (extended
       deadline, not carryover). DSO/DTC — **VERIFIED our data correct, no change** (SIPDDA, no DTC).

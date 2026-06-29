@@ -54,6 +54,60 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   unlikely to be actioned → informed-not-navigated). Converges with Gabe B. ("you just apply for everything")
   and the **form-help / do-it-for-me** jobs (N1, help-maturity ladder F15, F18). The highest-leverage
   *activation* lever may be **reducing the cost of applying**, not surfacing more. (Andrew R., Gabe B.)
+  - **UPDATE 2026-06-29 (Andrew R. email chain) — root-caused: the wall is ENERGY, not information.** Even with
+    perfect instructions, *"I still then have to find the energy to read, understand, process and act."* Parents
+    are *"exhausted… It's simply easier to do without"*; deferral is explicit (*"I'll do it tomorrow when I have
+    more energy"*). **Information — however good — does not produce activation; the lever is lowering the cost of
+    acting, ideally doing it WITH/FOR them.** Strongest evidence yet that the action layer (not better answers)
+    is the activation unlock. (Andrew R.; reinforces Gabe B., the B6 / do-it-for-me threads.)
+- **NEW (major) — the effort-to-reward threshold: small/deferred benefits lose to present exhaustion.** Andrew
+  R. rationally discounts real money because the reward feels small + far-off while the effort is now: *"$200
+  isn't that much these days, and how much work do I have to go through to get that money"*; on the RDSP,
+  *"Even $1000/year… doesn't do anything for me today. I intellectually understand compound interest… but it's
+  a 'I'll do it tomorrow.'"* **Answer-design implication:** a correct long-run/compound-interest explanation
+  does NOT move him — make the value **concrete + present** (and honest about size) and **slash the effort**.
+  Bleeds into [[answer-design-thread]] + the low-income/refundable-first finding. (Andrew R.)
+- **NEW (major) — neurodivergence-aware answer design is CORE, not an edge case.** *"Many of us with autistic
+  children are likely on the spectrum as well… I have a learning disability where I have trouble reading
+  between the lines, everything needs to be explicitly said."* Plus the recipe analogy (needs the **whole
+  process "loaded in my head"** before starting, or the first attempt fails). Because the core user base
+  (parents of autistic kids) skews neurodivergent, the answer contract is: **(a) be explicit — never imply or
+  require reading between lines; (b) load the whole process up front; (c) use visual examples / screenshots.**
+  Good design for everyone, mandatory for many. → [[answer-design-thread]]. (Andrew R.)
+- **NEW — a concrete "walk me through applying" answer template (from the user's own hand).** Andrew R. spec'd
+  the shape he wants: **documents to gather + example photos** ("so I know what I am looking for in my files")
+  → **what other info is involved** (get it ready) → **how long it should take** ("so I know how much time to
+  schedule") → **per-field requirements + explanations/examples + where to find** each value. A reusable
+  template for N1 / form-help / the step-by-step guide; prototype against RDSP. → [[answer-design-thread]],
+  F15, F18. (Andrew R.)
+- **NEW — PII-input willingness is a SPECTRUM (one data point, not a directive).** Andrew R. *wants* the
+  interview-and-fill product, then rules it out: *"I wouldn't trust a third party tool to safeguard my
+  information"* (forms need SIN, birthdate). What he said would help, from the owner's probe: **gov't stamp /
+  gov't *service* > (everything else); delete-after-use promises REJECTED** (*"I wouldn't trust any promises
+  about deleting data… too many people doing bad things"*); social proof not sufficient. Underlying baseline
+  **institutional distrust + perceived adversarial incentive** (*"they don't want to make it easier for us to
+  get the government money"*).
+  **Owner framing (2026-06-29) — read this as input, NOT a product mandate.** PII willingness runs along a
+  spectrum: *"never"* → hesitant-but-movable (Andrew) → *"make it easy and I'll give you whatever you want."*
+  **Adoption goes less-hesitant → more-hesitant**, so the early-user window (next 12–18 months) is the
+  forward-leaning end (someone like **Leah B.**), not Andrew — he's plausibly a strong user **~2 years out**,
+  not a beta/early adopter. One user doesn't dictate product behavior or our read on the market. So this does
+  **NOT** change the roadmap and is **NOT** a memory rule — it's logged as one point on the trust-spectrum to
+  weigh once we have many. (Andrew R.; owner direction.)
+  - **Refinement 2026-06-30 (Andrew R. follow-up):** his trust gate is **relational, not architectural** — a
+    "we don't store your data" guarantee doesn't clear it, because in any *guided* (screen-share) scenario the
+    helper still *sees* the info (*"they would get access… easy to write it down or screenshot it"*). What moves
+    him is trusting the *person*, earned via relatability + lived experience (*"somebody with their own autistic
+    child… I could relate to them"*). Confirms the peer-consultant model; consistent with "promises don't move
+    him." Implication: for users at his point on the spectrum, you can't engineer past the wall with privacy
+    design alone.
+- **NEW — the highest-trust help is a paid, lived-experience, local, live human ("a grant consultant").** What
+  Andrew R. trusts most: *"somebody with autistic children that has been through the processes… I could pay for
+  an hour or 2 of Zoom time… some sort of grant consultant."* Live walkthrough *eliminates* the read/process/act
+  steps (*"would make it EASY"*). **Tension with the Mike A. extractive-consultant theme** — same actor (paid
+  human helper), opposite valence; the difference is **trust + lived experience + transparency**, not the
+  existence of a fee. Open product question: how much of that live-walkthrough value can a tool replicate, and
+  where's the human-only ceiling? (Andrew R.; cf. Mike A. disintermediation.)
 - **NEW (major) — the negative spiral of deficit-cataloguing** *(now 3 families — strong).* The funding
   system makes parents repeatedly document how their child *struggles*, and the incentive is to make it
   "sound as big as possible" / "make it seem like his worst day" — pulling them into a negative loop
@@ -104,6 +158,13 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   case yet for *don't bombard / lead with the one next thing / progressive disclosure* → strong
   evidence for [[answer-design-thread]] (fold into `notes/answer_design.md` in the tuning session).
   (Sophie P.; reinforces Gabe B.)
+  - **UPDATE 2026-06-29 — information overload → defer-to-bottom-of-pile (even sophisticated users).** Sally W.,
+    a decades-in caregiver, hadn't absorbed correct deadline info she was given: *"Sometimes I am on
+    information overload, so items get pushed to the bottom of the pile."* Passive information — however
+    accurate — gets buried when the recipient is saturated. **The leverage isn't *more* info; it's a timely
+    nudge or an action taken at the right moment.** Pushes the same direction as task-list overwhelm but adds
+    the *proactivity* corollary: a reminder beats a correct info-dump. → [[answer-design-thread]] + roadmap
+    proactivity / F15 / F18. (Sally W.; reinforces Sophie P., Gabe B.)
 - **Bidirectional value is real pain — not just our framing.** A parent: at diagnosis "you just apply
   for everything" and waste money on programs you're unsure even apply. The **don't-over-apply /
   precision** side of the value prop is lived, not theoretical. (Gabe B.)
@@ -114,6 +175,20 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   fully comfortable with CRA/Service Canada still finds them painful → if it's hard for *them*,
   imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
   (Chris C., Lynn)
+  - **CONFIRMED in a product test 2026-06-29 (Chris C.).** First hands-on test by a professional: a 26-yr
+    front-line worker *"did not know the details of the caregiver tax credit"* and learned it from Antonio —
+    a real Discovery-for-an-expert. Reinforces the Canada Caregiver Credit being under-known (cf. Lynn A.).
+- **NEW — the professional as a distribution multiplier.** A pro doesn't just consume — she **forwards a
+  specific finding to the family she supports**: Chris C., *"I'm going to share it with the mother of the
+  person I support."* One professional touch fans out to a whole caseload of caregivers — a distribution +
+  activation channel distinct from caregiver-to-caregiver forwarding, and an argument for professionals as a
+  high-leverage early audience. Ties to the GTM/distribution thread ([[v1-gtm-review-thread]]). (Chris C.;
+  cf. Lynn A. forwarding, Sophie P. referrals.)
+- **NEW — professionals scrutinize the *numbers* for currency (a sophisticated reliability test).** Chris C.
+  immediately checked whether the ODSP max figure tracks the annual July **COLA** increase — *"I assume the
+  new amount will be reflected?"* Pros who quote dollar amounts to clients will catch stale indexed figures
+  first. This is the reliability bar in action: tone trust is easy, *number* trust must be earned by staying
+  current. → [[layer-one-freshness-commitment]], answer-design, product/data issues below. (Chris C.)
 - **Natural-language > forms.** "Just describe your situation" beat a dropdown mental model. (Chris C.)
 - **Positive reception is consistent** — all calls warm and curious, no skepticism yet. *(Strengthened by
   Leah B.'s post-trial email, 2026-06-18 — the strongest hands-on endorsement so far: "FREAKING AMAZING…
@@ -137,6 +212,15 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   **spreadsheet by hand** and submits monthly — *"the main challenge of passport is managing the whole
   process."* The desk-reasoned JTBD list under-weighted this. → proposed new job **B6** ("manage an active
   funding allocation"); see [[jobs_to_be_done]] + her Passport email. (Sally W.)
+  - **UPDATE 2026-06-29 (Sally W. follow-up) — B6 quantified + made physical.** Hard numbers: **~24 items
+    pending**, **~30+ min** to manually enter + categorize per submission session, then a second download/submit
+    pass; *"it always seems to take longer than I think it will… it is never my favorite job."* And B6 is a
+    **multi-person coordination problem**, not solo admin — receipts arrive 3 ways (Uber PDF / email / photo)
+    from 3 people; the caregiver is the **collection hub**, often *"chasing down Kathleen and Mike"* for a
+    receipt. **Government form UX is the concrete barrier:** eClaim holds only **4–5 entries/page** and
+    **adding a page dumps you back to the start**. Implication for the action layer: attack both the **chasing**
+    cost (let others drop receipts to the hub) *and* the **entry** cost (auto-categorize + autofill the e-form),
+    not just inform. (Sally W.)
 - **NEW — the "do it for me" / action layer.** The owner wants Antonio to grow from *informing* to
   *acting / producing an artifact* — auto-categorize receipts + running total (Sally W.), draft free-form
   answers (N1), generate a new-caseworker handoff (E2), a doctor one-pager. Upper rungs of the
@@ -154,6 +238,11 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 ## Reusable quotes
 *(verbatim lines worth pulling into positioning / copy)*
 - "Even after 26 years, I still don't know everything — I miss things." — Chris C., care worker (26 yrs)
+- "This is going to be very useful to both workers and people supported and their caregivers." — Chris C.
+  (professional naming all three audiences, after her first hands-on test)
+- "I personally did not know the details of the caregiver tax credit. I'm going to share it with the mother of
+  the person I support." — Chris C. (pro learns + forwards to a family — the multiplier)
+- "I am not very computer literate - lol." — Chris C. (UX must be forgiving, even for professionals)
 - "People don't know where to start. They don't come in asking about benefits — a lot of them don't
   even know." — Chris C.
 - "If even I — comfortable with the CRA and Service Canada sites — hate doing it and find it hard,
@@ -178,6 +267,10 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   receipts… I keep a spreadsheet to keep track of it all." — Sally W. (the operational-burden / B6 job)
 - "You do have to pay up front… the biggest challenge here is for someone on low income who has to come up
   with the money up front." — Sally W. (the cashflow / equity barrier)
+- "It always seems to take longer than I think it will… It is never my favorite job." — Sally W. (the
+  grinding, hard-to-estimate cost of B6 receipt admin)
+- "Sometimes I am on information overload, so items get pushed to the bottom of the pile." — Sally W. (why a
+  correct info-dump fails; a timely nudge beats more information)
 - "I do not make much money so tax credits don't help me at all… So much is geared towards tax credit, or
   more severely disabled children." — Andrew R. (the low-income / non-refundable-DTC + severity-geared gap)
 - "I don't worry as I don't know of anything extra out there." — Andrew R. (unaware-and-content; the awareness gap)
@@ -185,10 +278,25 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   (the application barrier)
 - "I also live outside GTA so know it is unlikely there is any other services around." — Andrew R. (the
   smaller-community / geographic-equity assumption)
+- "All the instructions and guides would help, but I still then have to find the energy to read, understand,
+  process and act. Eliminating those steps by having somebody talking me through it would make it EASY." —
+  Andrew R. (activation is blocked by energy, not information)
+- "It's simply easier to do without. An extra $200 a month would be great, but… how much work do I have to go
+  through to get that money." — Andrew R. (the effort-to-reward threshold)
+- "Many of us with autistic children are likely on the spectrum as well… I have a learning disability where I
+  have trouble reading between the lines, everything needs to be explicitly said." — Andrew R. (neurodivergence-
+  aware answer design as core)
+- "I wouldn't trust any promises about deleting data… Too many people doing bad things out there these days." —
+  Andrew R. (the PII trust wall; promises don't move privacy-sensitive users)
+- "A government stamp of approval would help, or better yet, a government service… they don't want to make it
+  easier for us to get the government money." — Andrew R. (institutional distrust + perceived adversarial
+  incentive)
 
 ## Open follow-ups
 *(across all calls — who to re-contact, links to send, things to chase)*
-- Send **Chris C.** the URL; get her colleagues' names; collect her "what's wrong" after she tests.
+- **Chris C.** — TESTED 2026-06-29 (first pro product test). Still open: get her **colleagues' names**;
+  **clarify her COLA question** (+ then decide the indexed-figure freshness roadmap item); verify the
+  **ODSP $1,408** figure + the **RDSP-without-DTC** claim; log the **external-link navigation-loss** UX bug.
 - Send **Lynn A.** the URL; she'll forward to 2 named people (friend w/ MD son; her daughter) — follow up.
 - Email **Mike A.** a few questions he can use to probe the benefit-consultant industry; possible soft
   forward to his sister (wheelchair family).
@@ -198,6 +306,8 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   → download + read for insights.
 - **Leah B.** will send **resources / lists** she's been given → review for insights. *(Side idea,
   future-only: explore lobbying to legalize 50/50 draws for families on ODSP.)*
+- **Sally W.** (2026-06-29) — she said she'll **re-look at My Direct Plan**; capture whether she adopts it
+  (it's built to replace her hand spreadsheet → a concrete B6 **activation** outcome). Open, willing channel.
 - **Andrew R.** (Wasaga Beach, via Mike A.) — send an **RDSP how-to nudge** (bank + income-tested Bond =
   benefit with little/no contribution); once the **service-system area covering Wasaga Beach** is onboarded
   (county TBD — confirm first), re-surface local supports to counter his "no services out here" belief; probe
@@ -206,6 +316,29 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
 - **Region modelling (Halton / Peel / Toronto)** — flagged on a call; separate Layer 1 audit thread.
+- **NEW (freshness) — indexed-figure staleness (COLA) → now roadmap F22 (NEAR-TERM).** Chris C. asked whether
+  the ODSP **$1,408** max updates for the annual July **cost-of-living adjustment (COLA)**. We do **not**
+  auto-index dollar figures today, so an indexed benefit like ODSP goes stale between manual refreshes when the
+  July COLA lands. **Owner decision (2026-06-29): added to the near-term roadmap as F22** — two parts: (1)
+  IMMEDIATE — update the ODSP amount this July; (2) MECHANISM — a recurring trigger that auto-updates ODSP +
+  *all* COLA-indexed programs on the correct cadence (cadence per program is an open question: annual/July vs.
+  multiple times/year — confirm against source). Still to do: verify $1,408 is the correct current single max +
+  the post-July-2026 figure. → roadmap **F22** (carved out of **F3**), [[layer-one-freshness-commitment]].
+  (Chris C.)
+- **NEW (UX bug) — external-link navigation loss.** After clicking through to the DTC portal, Chris C.
+  *"could not figure out how to get back to where I left off with Antonio"* (on iPad, self-described non-tech
+  user). External links navigate away with no clear return to the thread. Candidate fixes: open external
+  links in a **new tab** and/or **persist the thread** so return lands in place. → F18 (UI affordances).
+  A usability failure, not content. (Chris C.)
+- **NEW (data cross-check) — RDSP-without-DTC claim (verify).** Chris C. reports opening RDSPs *"without
+  needing the DTC… once verified the person is on ODSP"* (via TD). Federally, RDSP eligibility generally
+  **requires DTC approval**, so this is surprising — possible misconception, bank-specific process, or a
+  nuance. Cross-check before relying on it. (Chris C.; principle: a pro's account is signal, not ground
+  truth — cf. Sally W. DSO/DTC.)
+- **NEW (data check) — DTC eligibility expanded to "mental" conditions.** Chris C.: someone denied a dozen
+  years ago for lack of *physical* limitations is now re-applying because eligible categories broadened to
+  many mental-function conditions. Verify our DTC criteria reflect mental-function eligibility + the
+  re-apply-after-denial angle. (Chris C.)
 - **NEW — uncovered region: Wasaga Beach (Andrew R.; administering area TBD — he guesses Simcoe County).** A
   real user lives outside the 5 covered units and *assumes* "it is unlikely there is any other services
   around" — both a coverage gap and a belief Antonio can correct once the right service-system area is
@@ -218,6 +351,15 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - **Discovery win in the wild — RDSP.** Antonio surfaced the RDSP to a low-income parent who'd forgotten it —
   a genuinely applicable benefit (Bond favours low income). A live, unprompted Discovery success; activation
   blocked by the application barrier, not the surfacing. (Andrew R.)
+- **NEW — stale guidance is worse than none (freshness as a usefulness gate).** Andrew R.: *"The hard part
+  becomes keeping up as the government makes changes to their systems/processes."* Lived failure — the OAP's
+  DTC-form help Zoom *"was only for the previous version… and I haven't seen anything for the new systems."*
+  Directly validates [[layer-one-freshness-commitment]] + the maintenance cost of any **screenshot/step guide**
+  (screenshots go stale fastest). Capture for answer-design + F3 refresh. (Andrew R.)
+- **NEW — format preference: step-guide with screenshots over video.** *"Some people would like a video,
+  personally I would prefer a guide with screenshots of what I should be seeing."* A personal-proclivity
+  answer-shape signal — offer the visual step-guide, don't assume video (cf. Gabe B.'s short-and-to-the-point).
+  (Andrew R.)
 - **Monthly vs annual dollars** — people think in *monthly* budget terms ("$833/mo" may beat
   "$10k/yr"). Candidate answer-rendering/positioning insight (capture only; prompt frozen). (Chris C.)
 - **16–18 transition may be fairly seamless** — contradicts our "transition is uniformly hard"
