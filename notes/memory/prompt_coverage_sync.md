@@ -35,13 +35,27 @@ NOT police the dated Version changelog (see the open item). Proven: it caught th
 made *during* the Simcoe sync before I fixed it. Mechanism over vigilance ([[pre-send-check-over-prose]],
 [[data-integrity-guard]]).
 
-**OPEN (golden-gated, owner's call): the served Version changelog carries stale counts.** The renderer embeds
-the WHOLE `alpha_system_prompt.md` (incl. its growing top-of-file Version changelog) into the served context, so
-the model is served OLD count-claims (e.g. the v0.9.0/AD-v1.1 "127 programs / 82 local resources" line) and even
-the literal v0.7.4 phrase "Hamilton is the only municipality covered" — all contradicting the correct live Scope.
-The live numbers are right; the changelog is historical noise + a self-contradiction surface. Fix = stop serving
-the changelog (strip the Version/frontmatter block before embedding, or move it out of the served file) — a
-SERVED change → golden-gated, so flagged for a future gated batch, not done unilaterally.
+**✅ DONE (2026-06-26) — the whole hardening ladder shipped.** Three changes, all live on main:
+- **TINY** (3e408ff): the runtime-context header is data-derived (`_local_area_list`), killing an 8th stale
+  served spot the guard hadn't anchored.
+- **SMALL** (957b409): the human-only Version changelog is no longer served. A `<!-- SERVED-PROMPT-START -->`
+  sentinel before `## Identity` + `read_served_prompt()` embed only content from the sentinel onward (whole-file
+  fallback + warn if missing). Removed ~9.3K chars of self-contradicting noise (the stale "127 programs / 82
+  local resources" + the literal "Hamilton is the only municipality covered") from the prefix. **Golden-gated:
+  staged subset→full 44-suite, 32 PASS / 12 FAIL, $13.05, ZERO content regressions** (all fails = honest-tic F8
+  residual + floor-regex noise; grounding/decline tests T11/T23/T32 all held). Evidence
+  `golden_test_results_small_changelog_strip_full44_2026-06-26.json`.
+- **MEDIUM** (153c130): the renderer's 3 area enumerations (LOCAL TIER header / geography_crosswalk list /
+  "Covered local areas") are now computed from geography_crosswalk via `_area_groups` (single source) +
+  `_local_area_breakdown()` — un-driftable; onboarding a region updates ONLY the CSV. Dropped the 3 computed
+  blocks from the guard's `AREA_BLOCKS` (no literal names left). Served-output delta was purely cosmetic (naming
+  consistency + reflow + a redundant 5→16 Simcoe-muni completeness bump) → owner-approved **gate-free** (same
+  knowledge, no behavior content changed).
+
+**Net state:** the data-derived facts (area lists + the runtime header) are now rung-1 (computed, can't drift);
+the counts + 2 remaining `alpha_system_prompt.md` enumerations stay rung-2 (guarded by `check_coverage_sync.py`);
+the hand-written-prose drift class is largely retired. FUTURE (deferred, see the plan): inject the `## Scope`
+counts/area list too, to retire the data-fact surface almost entirely.
 
 **Scoped + planned (2026-06-26): `notes/plan_coverage_prose_hardening.md`.** The full hardening ladder
 (inject-from-data > guard > vigilance) with two implementable changes: SMALL = strip the changelog from served

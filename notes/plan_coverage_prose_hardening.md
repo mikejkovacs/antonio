@@ -3,6 +3,12 @@
 **Created:** 2026-06-26 (after the County of Simcoe onboarding surfaced the York omission + 7 other
 hand-written area/count spots). **Owner-requested.** Memory: [[prompt-coverage-sync]].
 
+> **✅ STATUS 2026-06-26 — TINY + SMALL + MEDIUM all SHIPPED to main.** TINY = data-derived runtime header
+> (3e408ff). SMALL = changelog stripped from served via sentinel + `read_served_prompt()` (957b409;
+> golden-gated 32/44, zero content regressions, $13.05). MEDIUM = renderer enumerations computed from
+> `_area_groups` (153c130; cosmetic delta → owner-approved gate-free). Only the FUTURE item (inject the
+> `## Scope` counts/area list) remains deferred.
+
 ## The problem in one line
 Facts that already live in `data/` (the onboarded **area list** and the program/interaction/resource
 **counts**) are *also* hand-typed into prose in ~8 places across `alpha_system_prompt.md` and the
