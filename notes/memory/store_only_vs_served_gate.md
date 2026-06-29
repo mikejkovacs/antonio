@@ -28,4 +28,16 @@ an already-served table (programs, local_resources, interactions, geography) is 
 
 **Verify store-only by construction, not by intent:** after regenerate, run
 `git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt` — green = truly store-only.
-See [[data-integrity-guard]], [[prompt-coverage-sync]], [[golden-run-cost-forecasting]].
+
+**Refinement (2026-06-26) — the gate tracks the served OUTPUT, not the source, and not every served-diff needs a
+run.** A golden run validates the model's *behavior*, and the model only sees the rendered
+`alpha_context_compact.txt`. So: (1) a **pure refactor** that changes source code but renders **byte-identical**
+output (`git diff` empty on the compact) is gate-free — there's no behavioral change to test (the MEDIUM
+area-injection aimed for this). (2) A served diff that is **non-empty but purely cosmetic** — naming
+consistency, whitespace/reflow, reordering, a redundant completeness bump that adds no information the model
+didn't already have — is **owner-can-call-it gate-free** (the line-13 / runtime-header / MEDIUM class; owner bar
+2026-06-26: "small enough"). (3) A served diff that changes **behavior-relevant content** (a program fact, a
+rule, a voice instruction, the operative prompt body — e.g. the SMALL changelog-strip removed ~9.3K served
+chars) **needs the golden gate**. The discriminator is "does the model's *knowledge or instructions* change,"
+not "did any byte change." See [[data-integrity-guard]], [[prompt-coverage-sync]], [[golden-run-cost-forecasting]],
+[[gated-opus-run-approval]].
