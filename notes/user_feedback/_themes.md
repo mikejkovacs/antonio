@@ -165,16 +165,57 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
     nudge or an action taken at the right moment.** Pushes the same direction as task-list overwhelm but adds
     the *proactivity* corollary: a reminder beats a correct info-dump. → [[answer-design-thread]] + roadmap
     proactivity / F15 / F18. (Sally W.; reinforces Sophie P., Gabe B.)
+  - **UPDATE 2026-06-29 (Heather A.) — "how much do you want?" is clinical judgment → make it user-selectable.**
+    A social worker calibrates per person: some clients say *"give it all to me, I'll work through it,"* others
+    *"don't give me another note or flyer or task."* The variance is by **caregiver AND care receiver.** Product
+    idea (owner, sparked here): let users **self-identify the delivery mode** — full list / nothing / keep it in
+    the background / next task / next five. Turns the "don't bombard" problem from a guess into a setting. →
+    [[answer-design-thread]], F7, F18. (Heather A.; owner idea.)
+- **NEW — "no wrong door" posture (never dead-end a user).** Heather A.'s org: if someone comes to them and
+  *doesn't* qualify, they **don't just say no — they route them onward** to other helpful services, even
+  outside their own expertise. A posture worth building into Antonio's answers: cross-program/cross-domain
+  routing, never a dead end. → positioning + [[answer-design-thread]]. (Heather A.)
+- **NEW — "learn before you guide": pros run intake + checklists (validates the progressive interview + Layer 2).**
+  Heather A.'s org has a **separate intake team** (you must learn a lot about a person before you can guide
+  them) and a **visit checklist** for check-ins. The learn-the-person-first pattern generalizes → supports the
+  **discovery/progressive interview** and the **Layer 2 family profile** (F6). (Heather A.)
+- **NEW — service navigation is a paid job; the referral/form/tracking load is heavy.** Heather A.: navigation
+  is literally a role at her org and others; clients face *"so many referral forms, so many things to fill out,
+  so many things to track."* Reinforces the applying-is-the-wall + B6 operational-burden + N1 form-help threads;
+  **OneLink** (one form → many referrals) is a relevant existing pattern. (Heather A.; reinforces Andrew R.,
+  Sally W., Gabe B.)
+- **NEW — keeping current is a full-time, *staffed* job (freshness as the core promise).** Heather A.: her
+  team's full-time work is *often just keeping up with the changes in the system.* The freshness burden isn't
+  abstract — orgs staff it. Direct validation of the freshness pipeline (F3) + COLA auto-indexing (F22), and
+  of why a maintained Layer 1 is the value. (Heather A.; reinforces Chris C. COLA, Leah B. atHome aliasing.)
 - **Bidirectional value is real pain — not just our framing.** A parent: at diagnosis "you just apply
   for everything" and waste money on programs you're unsure even apply. The **don't-over-apply /
   precision** side of the value prop is lived, not theoretical. (Gabe B.)
 - **Don't bombard — be measured.** What won the parent was a thoughtful, unhurried hand-off of
   information (progressive interview), not a wall of programs. Validates reliability-over-polish.
   (Gabe B.)
-- **Even experts find it hard / miss things.** A 26-yr care worker still misses things; a tax pro
-  fully comfortable with CRA/Service Canada still finds them painful → if it's hard for *them*,
-  imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
+- **Even experts find it hard / miss things — and so does the official gateway itself.** A 26-yr care worker
+  still misses things; a tax pro fully comfortable with CRA/Service Canada still finds them painful → if it's
+  hard for *them*, imagine a limited person or a tired caregiver. Antonio as a guide *for professionals too*.
   (Chris C., Lynn)
+  - **UPDATE 2026-06-29 (Heather A.) — even the DSO gateway is incomplete + variable.** A social-worker
+    coordinator: *"some [workers] are good, some are bad, and sometimes they just don't know everything"*; and
+    **DSO told her no crisis service for developmental disabilities existed — she found the Peel Crisis Capacity
+    Network herself.** Quality varies by which worker (and which DSO office) a client happens to get, and the
+    official gateway misses real services. Strong validation of the comprehensive, cross-program value — and a
+    Layer 1 coverage check (crisis services). (Heather A.; reinforces Chris C., Lynn A.)
+- **NEW (major, builder lesson) — internal knowledge bases ROT under the maintenance burden.** Heather A.'s
+  org *tried* to build the exact thing we're building — an internal database of programs/benefits so workers
+  wouldn't navigate by memory. **It kept breaking, needed staff to constantly update, they stood up a team for
+  it, and she "hates that system."** A near-peer's failed build is the single best validation of our thesis:
+  **separate data from behavior + a real freshness pipeline (F3/F22) is the moat; keeping-current is a
+  full-time, *staffed* job that still fails when bolted onto an org.** Also the strongest **build-vs-buy**
+  signal yet (orgs build these and they decay). (Heather A.)
+- **NEW (major) — regional-overlap ambiguity is real and hard even for insiders.** Heather A.: *"in Brampton
+  you may get this, in Toronto that, in Sudbury you may miss something — people don't know that unless they
+  work in the system, and even then it's hard."* The clearest insider validation we have of the **CMSM/city
+  split + per-region program variation** Layer 1 encodes — the thing that's hard to do by memory is *exactly*
+  this. → [[cmsm-city-program-split]], region audit, F4 expansion. (Heather A.)
   - **CONFIRMED in a product test 2026-06-29 (Chris C.).** First hands-on test by a professional: a 26-yr
     front-line worker *"did not know the details of the caregiver tax credit"* and learned it from Antonio —
     a real Discovery-for-an-expert. Reinforces the Canada Caregiver Credit being under-known (cf. Lynn A.).
@@ -243,6 +284,15 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 - "I personally did not know the details of the caregiver tax credit. I'm going to share it with the mother of
   the person I support." — Chris C. (pro learns + forwards to a family — the multiplier)
 - "I am not very computer literate - lol." — Chris C. (UX must be forgiving, even for professionals)
+- "Our internal database just kept breaking and needed staff to constantly update it — honestly, I hate that
+  system." — Heather A. *(paraphrase)* (a near-peer's failed build = the maintained-data / freshness moat)
+- "In Brampton you may get this, in Toronto that, in Sudbury you may miss something — people don't know that
+  unless they work in the system, and even then it's hard." — Heather A. *(paraphrase)* (regional-overlap
+  ambiguity, validated by an insider)
+- "No wrong door — if you come to us and don't qualify, we don't just say no, we help guide you elsewhere." —
+  Heather A. *(paraphrase)* (the never-dead-end posture)
+- "Keeping up with the changes in the system is often a full-time job." — Heather A. *(paraphrase)* (freshness
+  as a staffed burden)
 - "People don't know where to start. They don't come in asking about benefits — a lot of them don't
   even know." — Chris C.
 - "If even I — comfortable with the CRA and Service Canada sites — hate doing it and find it hard,
@@ -306,6 +356,12 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   → download + read for insights.
 - **Leah B.** will send **resources / lists** she's been given → review for insights. *(Side idea,
   future-only: explore lobbying to legalize 50/50 draws for families on ODSP.)*
+- **Sheri** (via Chris C., 2026-06-30) — Chris read her the email over lunch; *"she will definitely reach
+  out."* Watch for the inbound; new professional beta contact (pro-as-multiplier).
+- **Heather A.** (2026-06-29, professional) — **send the Antonio link** (this session's email; steer regional
+  tests at covered units Toronto/Peel/York). Then: Layer 1 cross-check **DD crisis services / Peel Crisis
+  Capacity Network**; review **thehealthline.ca / OneLink**; verify **DSO scope-down** + **Community Living**
+  in `local_resources`; confirm her exact org name.
 - **Sally W.** (2026-06-29) — she said she'll **re-look at My Direct Plan**; capture whether she adopts it
   (it's built to replace her hand spreadsheet → a concrete B6 **activation** outcome). Open, willing channel.
 - **Andrew R.** (Wasaga Beach, via Mike A.) — send an **RDSP how-to nudge** (bank + income-tested Bond =
@@ -316,6 +372,19 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
 ## Product / data issues surfaced
 *(concrete things callers flagged — bugs, gaps, scope questions, data corrections)*
 - **Region modelling (Halton / Peel / Toronto)** — flagged on a call; separate Layer 1 audit thread.
+- **NEW (coverage gap candidate) — crisis services for developmental disabilities, incl. the Peel Crisis
+  Capacity Network.** Heather A. found it herself after **DSO told her no such service existed.** Cross-check
+  whether Layer 1 carries DD crisis services (and this one). Both a real coverage check *and* proof the official
+  gateway misses things. (Heather A.)
+- **NEW (sources/competitors to review) — thehealthline.ca / gethealthline.ca + OneLink.** Healthline = rated
+  one of the best existing services but *"still just drop-downs and pages"* (reinforces natural-language >
+  forms; owner has the tab open). **OneLink** = one form → many provider referrals (relevant to N1 + the
+  do-it-once / referral-burden pattern). Also **Community Living (Ontario)** — provider/channel, check
+  `local_resources`. (Heather A.)
+- **NEW (freshness/data) — DSO care-coordination scoped DOWN.** Heather A. (paraphrase): DSO care coordinators
+  *used to be all-encompassing*, now scoped to **PSW / long-term care**. Verify against source + update DSO
+  modeling if confirmed. Plus: **DSO has huge waitlists** and *"different areas of DSO can be ill-informed."*
+  (Heather A.)
 - **NEW (freshness) — indexed-figure staleness (COLA) → now roadmap F22 (NEAR-TERM).** Chris C. asked whether
   the ODSP **$1,408** max updates for the annual July **cost-of-living adjustment (COLA)**. We do **not**
   auto-index dollar figures today, so an indexed benefit like ODSP goes stale between manual refreshes when the
@@ -324,17 +393,22 @@ product reaction. He also gave the **first written PRODUCT-TEST** (2026-06-11) �
   *all* COLA-indexed programs on the correct cadence (cadence per program is an open question: annual/July vs.
   multiple times/year — confirm against source). Still to do: verify $1,408 is the correct current single max +
   the post-July-2026 figure. → roadmap **F22** (carved out of **F3**), [[layer-one-freshness-commitment]].
-  (Chris C.)
+  **Cadence CONFIRMED (Chris C., 2026-06-30): ODSP COLA is annual, in July, started ~a couple years ago.** She
+  "isn't aware of any other program" doing it — but that's an ODSP-centric view; **federal benefits are indexed
+  too** (CPP/OAS/CCB/GST credit), so F22 must still enumerate every indexed program, not treat ODSP as the only
+  one. (Chris C.)
 - **NEW (UX bug) — external-link navigation loss.** After clicking through to the DTC portal, Chris C.
   *"could not figure out how to get back to where I left off with Antonio"* (on iPad, self-described non-tech
   user). External links navigate away with no clear return to the thread. Candidate fixes: open external
   links in a **new tab** and/or **persist the thread** so return lands in place. → F18 (UI affordances).
   A usability failure, not content. (Chris C.)
-- **NEW (data cross-check) — RDSP-without-DTC claim (verify).** Chris C. reports opening RDSPs *"without
-  needing the DTC… once verified the person is on ODSP"* (via TD). Federally, RDSP eligibility generally
-  **requires DTC approval**, so this is surprising — possible misconception, bank-specific process, or a
-  nuance. Cross-check before relying on it. (Chris C.; principle: a pro's account is signal, not ground
-  truth — cf. Sally W. DSO/DTC.)
+- **RDSP eligibility-path question → now roadmap F23 (NEAR-TERM).** Chris C. reports opening RDSPs *"with only
+  their ODSP identification number"* (bank → government verification, ~a few weeks) — sharpening her earlier
+  "without needing the DTC" flag. Federally, RDSP eligibility generally **requires DTC approval**, so this is
+  surprising — real ODSP path? bank-specific? ODSP-recipients-usually-DTC-eligible? misremembered? **Owner
+  decision (2026-06-30): dig out exactly what's required to open an RDSP and fix our "how to open" answer →
+  roadmap F23.** Both a reliability fix and an activation lever on a high-value benefit. (Chris C.; principle:
+  a pro's account is signal, not ground truth — cf. Sally W. DSO/DTC.)
 - **NEW (data check) — DTC eligibility expanded to "mental" conditions.** Chris C.: someone denied a dozen
   years ago for lack of *physical* limitations is now re-applying because eligible categories broadened to
   many mental-function conditions. Verify our DTC criteria reflect mental-function eligibility + the

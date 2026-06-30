@@ -202,6 +202,73 @@
 
 ---
 
+## Update — 2026-06-30 (reply to the COLA / account / RDSP questions)
+
+> Chris's reply to the owner's follow-up (the COLA scope questions + the account question). Resolves several
+> open items in our favour, narrows the F22 cadence, reframes the RDSP-eligibility flag into a concrete
+> dig-it-out task, and produces a new referral (Sheri).
+
+### Takeaways
+
+- **Multi-audience endorsement, with the variance caveat.** *"I think the app is fine for workers /
+  professionals / supported people and caregivers as there is such a wide variety of competencies on supported
+  people and their families. Some people will need assistance from workers, some will not."* Echoes Heather A.'s
+  competency-variance point and reinforces the wide-audience read — and the case for a self-selectable
+  help/verbosity mode (see [[answer-design-thread]]).
+- **RDSP — she clarifies her earlier flag: opened with ONLY an ODSP ID number.** *"I have opened up a few
+  RDSPs with people over the last 12 years with only their ODSP identification number. It takes a few weeks as
+  the bank sends off to the government to verify."* This sharpens the earlier "RDSP-without-DTC" flag into a
+  concrete claim. **Federally, RDSP eligibility generally requires DTC approval**, so "just the ODSP number"
+  is surprising — possibly a bank/ODSP path, an ODSP-recipients-are-usually-DTC-eligible shortcut, or a
+  misremembered detail. **→ Owner: dig out exactly what's needed to open an RDSP** (now a near-term roadmap
+  item, **F23**). It's also a today-accuracy question: when Antonio tells someone *how* to open an RDSP, we
+  must state the real requirement.
+- **COLA — confirmed cadence: annual, in July; recent.** *"COLA increase for ODSP is raised annually now. In
+  July. This only started a couple of years ago… I am not aware of any other program that does this."* Pins
+  the **F22** cadence for ODSP (annual / July). **Caveat:** her "no other program" is from an ODSP-centric
+  lens — federal benefits (CPP, OAS, CCB/CDB, GST/HST credit, etc.) *are* indexed too, so F22 must still
+  enumerate every indexed program rather than treat ODSP as the only one.
+- **Account need — confirmed.** *"Yes, having an account to switch back and forth would be useful."* Another
+  data point for **F2** (accounts) — the same need Heather A. and the Chris navigation-loss bug pointed at.
+- **NEW referral — Sheri.** *"I had lunch with Sheri today and read this email to her. She will definitely
+  reach out."* A warm inbound professional contact incoming. (The pro-as-multiplier pattern again.)
+
+### Signals (this email)
+- **Discovery:** n/a (already a user/pro). **Activation:** strong — actively recommending it across audiences
+  and **generating a referral** (Sheri). **Trust:** sustained; she's giving precise operational detail and
+  scrutinizing currency (COLA), the mark of a pro who'd quote it.
+
+### In their words *(verbatim)*
+> "I think the app is fine for workers/ professionals/ supported people and caregivers as there is such a wide
+> variety of competencies on supported people and their families. Some people will need assistance from
+> workers, some will not."
+> "I have opened up a few RDSPs with people over the last 12 years with only their ODSP identification number.
+> It takes a few weeks as the bank sends off to the government to verify."
+> "COLA increase for ODSP is raised annually now. In July. This only started a couple of years ago. Thank you
+> Doug Ford. I am not aware of any other program that does this."
+> "Yes, having an account to switch back and forth would be useful."
+> "I had lunch with Sheri today and read this email to her. She will definitely reach out."
+
+### Follow-ups added
+- [ ] **RDSP path (F23):** dig out exactly what's required to open an RDSP — does an ODSP ID number alone
+  suffice (per Chris), or is DTC approval still required? Fix our RDSP "how to open" answer accordingly.
+- [ ] **F22 (COLA):** record the confirmed ODSP cadence (annual/July); still enumerate other indexed programs
+  (federal benefits are indexed — don't take "ODSP only" at face value).
+- [ ] **Sheri** — watch for her inbound reach-out; new professional beta contact.
+
+### Raw email *(2026-06-30 — keep the original words)*
+> I think the app is fine for workers/ professionals/ supported people and caregivers as there is such a wide
+> variety of competencies on supported people and their families. Some people will need assistance from
+> workers, some will not.
+> RDSP. I have opened up a few RDSPs with people over the last 12 years with only their ODSP identification
+> number. It takes a few weeks as the bank sends off to the government to verify.
+> COLA increase for ODSP is raised annually now. In July. This only started a couple of years ago. Thank you
+> Doug Ford. I am not aware of any other program that does this.
+> Yes, having an account to switch back and forth would be useful.
+> I had lunch with Sheri today and read this email to her. She will definitely reach out.
+
+---
+
 ## Raw notes *(dictation dump)*
 Christine "Chris" C., professional. Care worker in Brantford ~26 yrs, retiring soon. Guides people on
 what benefits they qualify for / how to apply. Front line for people who may have no one to advocate
