@@ -3961,7 +3961,7 @@ PROGRAMS
   program_id: prog_king_cap
   name: Community Assistance Program (CAP) — Township of King
   short_name: King CAP
-  plain_language_summary: CAP is the Township of King's recreation Community Assistance Program — up to about $300 per person per 12 months toward township recreation programs for lower-income residents. It's income-tested (you submit a Notice of Assessment). York Region's PLAY subsidy sits on top for families on OW/ODSP/ACSD.
+  plain_language_summary: CAP is the Township of King's recreation Community Assistance Program — up to about $300 per person per 12 months toward township recreation programs for lower-income residents (a child's annual maximum can reach $600). It's income-tested (you submit a Notice of Assessment) and you apply through the Township's Enrich King online platform. York Region's PLAY subsidy sits on top for families on OW/ODSP/ACSD.
   jurisdiction: local_on
   serves_municipalities: King
   administering_tier: city
@@ -3974,16 +3974,16 @@ PROGRAMS
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: No diagnosis gate. Income-document (Notice of Assessment) based; no published threshold. OW/ODSP auto-qualify not documented — use regional PLAY for that route.
   typical_annual_value_low: 0
-  typical_annual_value_high: 300
-  typical_annual_value_notes: Up to ~$300 per person per 12 months toward township recreation programs.
+  typical_annual_value_high: 600
+  typical_annual_value_notes: Up to $300 per person per 12 months; families may apply up to $300 per activity and a child's annual maximum can reach $600 (subject to Chapter discretion and local demand).
   application_lifecycle: annual
-  overview_url: https://www.king.ca/cap
-  eligibility_url: https://www.king.ca/cap
-  apply_url: https://www.king.ca/cap
-  contact_url: https://www.king.ca/cap
-  last_verified_date: 2026-06-15
+  overview_url: https://www.enrichking.ca/cap
+  eligibility_url: https://www.enrichking.ca/cap
+  apply_url: https://www.enrichking.ca/cap
+  contact_url: https://www.enrichking.ca/cap
+  last_verified_date: 2026-07-15
   confidence: medium
-  notes: Township of King recreation assistance (also reachable at enrichking.ca/cap). Contact cap@king.ca / 905-833-5321. Medium pending published threshold confirmation. URL verified live 2026-06-15.
+  notes: Township of King recreation assistance; the dedicated program page is now enrichking.ca/cap (king.ca/cap 404s after the move to the Enrich King online platform). Contact cap@king.ca / 905-833-5321 / toll-free 1-800-688-5013. The CAP application form (FORM-COM-153) is live at forms.king.ca — it 404s to curl/automated checks but WebFetch confirmed a working e-signature form (bot-block not a dead link; do not repoint on an automated 404 alone). Re-verified 2026-07-15 (Enrich King page + WebFetch). Medium pending published income threshold — still not disclosed.
   action_url: https://forms.king.ca/Forms/FORM-COM-153-Community-Assistance-Program-CAP
 
 --- prog_march_break_reimbursement (March Break Reimbursement Fund)
