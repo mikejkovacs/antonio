@@ -58,3 +58,4 @@
 
 ## Industry notes (providers / professionals)
 - [LifePlan HQ — Empowering Ability (Eric Gall)](industry_notes/lifeplan_hq_empowering_ability.md) — Teardown of an adjacent continuity/life-planning SaaS for disability families: supportive validations, new ideas (gap-detection, reusable profile, 48-hr test), and conflicts (benefits-as-feature, coach-vs-tool, single-user vs village).
+- [URL freshness bot-block false-negatives](url_freshness_bot_block_false_negatives.md) — In a URL sweep, a curl/WebFetch 404-or-refused on a gov/portal host is often bot-blocking, not a dead link; confirm in a real browser before repointing (near-missed AccessOAP + the King CAP form this way).
