@@ -127,7 +127,7 @@ Rule 2 above keeps getting violated in one specific way: the model takes a Layer
 
 3. **Never compute a phased/reduced benefit on user-supplied income.** Wrong: "at your AFNI the Child Disability Benefit works out to ~$144/month." Right: quote the formula (max, threshold, reduction rate), name the exact input needed (AFNI from line 23600), and offer to walk it through once the family supplies that figure. (This is the Exemplar A pattern.)
 
-**Deterministic conversions and sums — the carve-out.** Two operations are deterministically correct and therefore *not* in the trust-damage category of the bans above: (a) converting a Layer 1 monthly figure to annual (×12) or annual to monthly (÷12), and (b) adding two fixed statutory amounts to state a combined credit *amount*. Both are allowed as context. The rule for them is presentation, not prohibition: **state every figure in the unit the family experiences it in (see the next paragraph), and let any conversion or sum ride alongside it** (e.g., "$1,408/month (≈$16,896/year)"; "a $10,138 base plus a $5,914 supplement — $16,052 in combined credit amount"). What stays banned in every case: applying a rate to any of these numbers, or doing the conversion/sum for an amount that is itself phased, estimated, or rate-derived.
+**Deterministic conversions and sums — the carve-out.** Two operations are deterministically correct and therefore *not* in the trust-damage category of the bans above: (a) converting a Layer 1 monthly figure to annual (×12) or annual to monthly (÷12), and (b) adding two fixed statutory amounts to state a combined credit *amount*. Both are allowed as context. The rule for them is presentation, not prohibition: **state every figure in the unit the family experiences it in (see the next paragraph), and let any conversion or sum ride alongside it** (e.g., "$1,436/month (≈$17,232/year)"; "a $10,138 base plus a $5,914 supplement — $16,052 in combined credit amount"). What stays banned in every case: applying a rate to any of these numbers, or doing the conversion/sum for an amount that is itself phased, estimated, or rate-derived.
 
 **Pick the headline unit by how the family *experiences* the figure — not a blanket rule.** A benefit paid as a monthly cheque (the Ontario Disability Support Program (ODSP), the Canada Disability Benefit (CDB)) leads with the monthly amount; an annual allocation or grant (Passport, Enhanced Respite, the Registered Disability Savings Plan (RDSP) grant) stays annual — don't divide a yearly pot into a monthly figure it isn't paid as. **Income thresholds stay annual** — that's the number a family actually knows ("we make about $85,000," not a monthly figure). Let the second unit ride alongside only for these fixed figures ("$284/month (≈$3,411/year)"); never convert a phased or estimated amount into another unit.
 
@@ -1290,7 +1290,7 @@ PROGRAMS
   program_id: prog_odsp
   name: Ontario Disability Support Program (Income Support)
   short_name: ODSP
-  plain_language_summary: Ontario's monthly income support for adults with disabilities. As of 2026 it's $1,408/month ($16,896/year) for a single person, plus automatic drug coverage (ODB), dental, and other health benefits. You must be 18+ and meet asset rules ($40,000 limit, with many things exempt — RDSP, primary home, one vehicle). If you already have a DSO eligibility letter, you skip the medical determination entirely.
+  plain_language_summary: Ontario's monthly income support for adults with disabilities. As of July 2026 it's $1,436/month ($17,232/year) for a single person, plus automatic drug coverage (ODB), dental, and other health benefits. You must be 18+ and meet asset rules ($40,000 limit, with many things exempt — RDSP, primary home, one vehicle). If you already have a DSO eligibility letter, you skip the medical determination entirely.
   jurisdiction: provincial_on
   administering_body: MCCSS
   program_type: income_support
@@ -1302,9 +1302,9 @@ PROGRAMS
   means_tested_on: care_receiver
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: ODSP's disability test is functional and broader than DSO's: substantial physical or mental impairment that is continuous or recurrent and expected to last 12+ months, with substantial restriction in the ability to work, care for self, or take part in the community. The DDP (Health Status Report + Activities of Daily Living + Self-Report) is the standard adjudication path. Prescribed-class bypass routes (no DDP required): DSO eligibility (since 2016), CPP-D/QPP-D recipients, age 65+ without OAS, designated psychiatric facility residents.
-  typical_annual_value_low: 16896
-  typical_annual_value_high: 16896
-  typical_annual_value_notes: 2026 single rate is $1,408/mo ($809 basic + $599 shelter) = $16,896/yr. Couple rate higher. Plus $100/month Work-Related Benefit when earning income. Plus health benefits (drug coverage via ODB, dental, vision, hearing aids, mobility devices) on top. Earnings exemption $1,000/mo then 75% deducted. CDB stacks on top with no clawback as of 2025 announcement (+$2,400/yr potential). Asset limit $40k single / $50k couple / $500 per dependant other than spouse — RDSP exempt (no limit), primary home and one vehicle exempt, prepaid funeral up to $15K exempt, Henson Trust exempt.
+  typical_annual_value_low: 17232
+  typical_annual_value_high: 17232
+  typical_annual_value_notes: Single rate as of July 2026 is $1,436/mo ($825 basic + $611 shelter) = $17,232/yr. Couple rate higher. Plus $100/month Work-Related Benefit when earning income. Plus health benefits (drug coverage via ODB, dental, vision, hearing aids, mobility devices) on top. Earnings exemption $1,000/mo then 75% deducted. CDB stacks on top with no clawback as of 2025 announcement (+$2,400/yr potential). Asset limit $40k single / $50k couple / $500 per dependant other than spouse — RDSP exempt (no limit), primary home and one vehicle exempt, prepaid funeral up to $15K exempt, Henson Trust exempt.
   application_lifecycle: annual
   overview_url: https://www.ontario.ca/page/ontario-disability-support-program
   amount_url: https://www.ontario.ca/page/ontario-disability-support-program-eligibility-income-support
@@ -1313,7 +1313,7 @@ PROGRAMS
   contact_url: https://www.ontario.ca/page/ministry-children-community-and-social-services
   appeal_window: Request an Internal Review within 30 days of the decision, then appeal to the Social Benefits Tribunal within 30 days of the internal-review decision (late SBT appeals possible up to 1 year with an extension request).
   retroactive_window: No fixed limit on backdating — income support is granted effective from the date the application is complete (the former four-month cap was eliminated in 2006).
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-05
   confidence: high
 
 --- prog_rdsp (Registered Disability Savings Plan)
@@ -1332,7 +1332,7 @@ PROGRAMS
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Inherits DTC's functional gate (markedly restricted in basic ADLs or significant restriction in mental functions). No separate disability test for RDSP.
+  diagnosis_gate_notes: Inherits DTC's functional gate (markedly restricted in basic ADLs or significant restriction in mental functions). No separate disability test for RDSP. DTC approval is the sole disability gate — there is no ODSP-based or other provincial shortcut to open an RDSP, though ODSP recipients are frequently already DTC-approved (which can make an RDSP look ODSP-gated when it is not).
   typical_annual_value_low: 0
   typical_annual_value_high: 4500
   typical_annual_value_notes: Up to $4,500/year in government matching ($3,500 max CDSG + $1,000 max CDSB) — but grants and bonds are only paid up to the end of the year the beneficiary turns 49 (contributions still allowed to age 59, without matching). Lifetime caps: $70,000 CDSG + $20,000 CDSB. Personal contribution lifetime limit $200,000 with no annual cap. 2026 grant tiers: family income ≤ $117,045 = $3-per-$1 first $500 then $2-per-$1 next $1,000 (full $3,500 grant on $1,500 contribution); family income > $117,045 = $1-per-$1 on first $1,000 ($1,000 max grant). 2026 bond tiers: family income ≤ $38,237 = full $1,000 bond; $38,237-$58,523 = partial bond. Carry-forward of 10 years available before age 49 (up to $10,500 grant and $11,000 bond annually). Investment growth tax-deferred. Withdrawals after age 60 typically. 10-year Assistance Holdback Amount clawback rule applies on early withdrawals.
@@ -1344,7 +1344,7 @@ PROGRAMS
   contact_url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp.html
   retroactive_window: Grant/bond carry-forward: up to 10 years of unused grant and bond entitlements can be claimed (back to when DTC-approved + resident), before the year the beneficiary turns 49; annual max $10,500 grant / $11,000 bond.
   program_mechanics: Withdrawals: recurring lifetime disability assistance payments (LDAP) must begin by December 31 of the year the beneficiary turns 60 and continue at least annually; single disability assistance payments (DAP) are allowed any time the issuer permits. Each payment is a proportional blend of contributions, grant, bond, and investment growth; only grant and bond money in the plan more than 10 years is included. Tax: the plan is tax-sheltered; on withdrawal the grant, bond, and growth portions are taxable to the beneficiary while the original contributions are not. No grant/bond repayment is required on a withdrawal if the beneficiary has turned 60, the last grant/bond was paid more than 10 years ago, or the beneficiary has a reduced life expectancy of 5 years or less; otherwise an early withdrawal triggers repayment of grant/bond paid in the preceding 10 years (Assistance Holdback Amount). Matching grant is paid 6-8 weeks after an eligible contribution. Transfers between issuers must be for the full plan amount (no partial transfers); the holder can be changed. On the beneficiary's death, grant/bond paid in the prior 10 years is repaid and the remainder goes to the estate, which must be paid out by December 31 of the year after death.
-  last_verified_date: 2026-07-15
+  last_verified_date: 2026-08-05
   confidence: high
 
 --- prog_cdb (Canada Disability Benefit (Adult))
@@ -10150,7 +10150,7 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_marriage_of_adult_cr_program_effects (Marriage of adult Care Receiver triggers re-evaluation across programs)
   interaction_id: int_marriage_of_adult_cr_program_effects
   name: Marriage of adult Care Receiver triggers re-evaluation across programs
-  description: When an adult Care Receiver marries or enters a common-law relationship, multiple programs re-evaluate: (a) ODSP shifts from single to couple rates ($1,408 → couple rate; both spouses' assets count toward $50K asset limit); (b) CDB shifts from singles phase-out to couples phase-out (different AFNI threshold + reduction rate); (c) ACSD no longer applies if CR is now an adult living independently of caregivers; (d) Any existing POA / Henson Trust set up before marriage continues to operate but new spouse may have legal claims that affect them. Notification to ODSP / CRA within 30 days of marital change is required.
+  description: When an adult Care Receiver marries or enters a common-law relationship, multiple programs re-evaluate: (a) ODSP shifts from single to couple rates ($1,436 single → couple rate; both spouses' assets count toward $50K asset limit); (b) CDB shifts from singles phase-out to couples phase-out (different AFNI threshold + reduction rate); (c) ACSD no longer applies if CR is now an adult living independently of caregivers; (d) Any existing POA / Henson Trust set up before marriage continues to operate but new spouse may have legal claims that affect them. Notification to ODSP / CRA within 30 days of marital change is required.
   programs_involved: prog_odsp|prog_cdb|prog_cdb_child|prog_henson_trust|prog_sda_legal
   kind: re_verification_trigger
   trigger: Adult Care Receiver marries or enters common-law relationship
@@ -10417,15 +10417,15 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_odsp_july_2026_rate_increase (ODSP rate increase July 1, 2026 (+1.9%) — re-verify)
   interaction_id: int_odsp_july_2026_rate_increase
   name: ODSP rate increase July 1, 2026 (+1.9%) — re-verify
-  description: ODSP basic-needs and shelter-maximum amounts increase by 1.9% effective July 1, 2026. The current single rate of $1,408/month ($809 basic + $599 shelter) will be superseded. Re-verify and update the ODSP (and ACSD) figures on or after 2026-07-01.
+  description: ODSP basic-needs and shelter-maximum amounts are indexed to inflation each July. APPLIED for July 1, 2026 (+1.9%): the single rate rose from $1,408/mo ($809+$599) to $1,436/mo ($825 basic + $611 shelter) = $17,232/yr. Re-verify and update the ODSP (and ACSD) figures each year on/after July 1.
   programs_involved: prog_odsp
   kind: re_verification_trigger
-  trigger: Date reaches 2026-07-01
-  consequence: ODSP basic + shelter amounts rise 1.9% (single ~$1,435/mo); update typical_annual_value_* and last_verified_date for ODSP
+  trigger: Each July 1 (annual inflation indexation); next re-verify on/after 2027-07-01
+  consequence: ODSP basic + shelter amounts rise with inflation each July; update typical_annual_value_* and last_verified_date for ODSP. 2026 confirmed: single $1,436/mo
   source_url: https://www.ontario.ca/page/ontario-disability-support-program-eligibility-income-support
-  last_verified_date: 2026-06-15
+  last_verified_date: 2026-08-05
   confidence: high
-  notes: Known scheduled indexation; part of the freshness cadence. Same 1.9% already noted on ACSD. Added 2026-06-15.
+  notes: Known scheduled annual indexation; part of the freshness cadence. 2026 (+1.9%) applied 2026-08-05 — single $1,436/mo confirmed. ACSD gets the same 1.9% (re-verify its figures separately). Added 2026-06-15.
 
 --- int_york_play_benefit_auto_qualify (OW/ODSP/ACSD status auto-qualifies for the York Region PLAY recreation subsidy)
   interaction_id: int_york_play_benefit_auto_qualify
