@@ -90,7 +90,7 @@ A third hard pre-send check. Look only at your opening sentence. If it narrates 
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 137 programs (60 federal/provincial + 77 municipal), 26 common diagnoses, and 97 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 138 programs (61 federal/provincial + 77 municipal), 26 common diagnoses, and 98 multi-program interaction rules.
 
 **Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 77 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
@@ -995,7 +995,7 @@ SCHEMA OVERVIEW — LAYER 1 (COMPACT)
 
 Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
-programs (137 rows): one row per government program or legal mechanism.
+programs (138 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -1019,12 +1019,12 @@ programs (137 rows): one row per government program or legal mechanism.
   "do I qualify" → eligibility; "how to apply" → apply; "who do I contact" → contact).
   Every program has last_verified_date and confidence (high / medium / low).
 
-requirements (72 rows): one row per kind of info or action programs ask for.
+requirements (73 rows): one row per kind of info or action programs ask for.
   Identification, demographics, financial, proof_of_disability, functional_assessment,
   professional_certification, legal_authority, application_action, consent,
   historical_documentation. Relates to care_receiver / caregiver / both / family_unit.
 
-evidence_types (76 rows): kinds of artifacts that satisfy requirements.
+evidence_types (77 rows): kinds of artifacts that satisfy requirements.
   Examples: et_t2201_part_b (DTC practitioner form), et_dso_eligibility_letter,
   et_psychoed_assessment, et_cra_notice_of_assessment, et_henson_trust_deed.
   Some are enrollment artifacts (produced by completing enrollment in another program).
@@ -1033,7 +1033,7 @@ evidence_types (76 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (97 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions (98 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -1160,7 +1160,7 @@ sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.c
 PROGRAMS
 ==============================================================================
 
-# programs (137 rows)
+# programs (138 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -4964,12 +4964,37 @@ PROGRAMS
   last_verified_date: 2026-06-26
   confidence: medium
 
+--- prog_access2 (Access 2 Card)
+  program_id: prog_access2
+  name: Access 2 Card
+  short_name: Access 2
+  plain_language_summary: The Access 2 Card, from Easter Seals Canada, is a national card for someone with a permanent disability who needs a support person to go out. At more than 800 participating movie theatres and attractions across Canada — many in Ontario — the cardholder pays their own admission and their support person gets in free or at a discount. It is not income-tested and does not affect ODSP or any other benefit, so it is a small, no-risk way to lower the cost of getting out.
+  jurisdiction: federal
+  administering_body: Easter Seals Canada
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Permanent disability of any type (a physical, mental, intellectual, cognitive, learning, communication, or sensory impairment, or a functional limitation) that is lifelong and requires the assistance of a support person to attend venues. Functional (needs-a-support-person) test, not diagnostic. Verified by a regulated health professional's signed authorisation on the application (Section C), not a diagnosis letter; a CNIB ID card can substitute.
+  typical_annual_value_notes: No fixed dollar value — the benefit is one free-or-discounted support-person admission per visit at participating venues; the value depends on how often the family goes out and the second admission they would otherwise pay. Card fee: $25 for a 3-year card or $35 for a 5-year card, the applicant's choice at purchase (as of 2026-02-16). The discount varies by venue — free at many attractions, a partial discount at some.
+  application_lifecycle: periodic
+  overview_url: https://access2card.ca/
+  eligibility_url: https://access2card.ca/eligibility/
+  apply_url: https://access2card.ca/future-card-holders/
+  contact_url: https://access2card.ca/
+  action_url: https://access2card.ca/wp-content/uploads/2026/02/FILLABLE-Access-2-Card-Application-Form-2026-EN.pdf
+  program_mechanics: At the venue: present the Access 2 Card at the box office when buying your own ticket; the support person then receives one free or discounted admission. The cardholder always pays their own admission — the card never grants two free entries. Both people must attend the same attraction, and tickets are bought in person (for movie theatres, day-of only; no advance tickets unless a venue allows). The discount varies by venue — free at many attractions, a partial discount at others. The support person is an adult (18+) who accompanies the cardholder to assist with communication, mobility, personal or medical needs, or access; they can be a family member and need no credentials unless the venue requires. The card cannot be used when the cardholder is already admitted free (for example, by age). The card is bought as a 3-year or 5-year card (the applicant's choice) and is renewed with Easter Seals Canada at expiry (online renewals need no new form). There is a replacement fee for a lost or stolen card. The application is made by the person with the disability or a legal guardian on their behalf.
+  last_verified_date: 2026-08-05
+  confidence: high
+
 
 ==============================================================================
 REQUIREMENTS
 ==============================================================================
 
-# requirements (72 rows)
+# requirements (73 rows)
 
 --- req_applicant_name (Legal name of the person with the disability)
   requirement_id: req_applicant_name
@@ -5759,12 +5784,23 @@ REQUIREMENTS
   reusable_across_programs: false
   is_universal: false
 
+--- req_access2_support_person_need (Proof of permanent disability requiring a support person (Access 2))
+  requirement_id: req_access2_support_person_need
+  name: Proof of permanent disability requiring a support person (Access 2)
+  description: Certification that the applicant has a permanent disability that, because of the disability, requires the assistance of a support person to attend entertainment, cultural, recreation, or attraction venues. Certified by a regulated health professional or recognised service provider who is the applicant's clinician; a medical or diagnosis letter is not accepted.
+  category: proof_of_disability
+  relates_to_role: care_receiver
+  submission_frequency: once
+  delegation_allowed: care_receiver_only
+  reusable_across_programs: false
+  is_universal: false
+
 
 ==============================================================================
 EVIDENCE TYPES
 ==============================================================================
 
-# evidence_types (76 rows)
+# evidence_types (77 rows)
 
 --- et_t2201_part_a (T2201 Part A — applicant information)
   evidence_type_id: et_t2201_part_a
@@ -6614,12 +6650,23 @@ EVIDENCE TYPES
   category: financial
   family_pays_out_of_pocket: false
 
+--- et_access2_section_c (Access 2 Card — Section C professional authorisation)
+  evidence_type_id: et_access2_section_c
+  name: Access 2 Card — Section C professional authorisation
+  description: The health-care-professional authorisation section of the Access 2 Card application, in which a regulated professional certifies that the applicant is their client, has a permanent disability, and needs a support person to access venues. Includes the professional's registration number and signature.
+  category: professional_certification
+  form_name: Access 2 Card Application — Section C
+  produced_by: medical_doctor
+  produced_by_alternates: psychologist|psychiatrist|occupational_therapist|physiotherapist|speech_language_pathologist|social_worker|behaviour_analyst|audiologist|recreational_therapist|disability_services_executive_director
+  is_enrollment_artifact: false
+  family_pays_out_of_pocket: false
+
 
 ==============================================================================
 PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
 ==============================================================================
 
-# joins (392 rows)
+# joins (393 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -9462,12 +9509,19 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
   is_mandatory: true
   is_primary: true
 
+--- prog_access2
+  program_id: prog_access2
+  requirement_id: req_access2_support_person_need
+  evidence_type_id: et_access2_section_c
+  is_mandatory: true
+  is_primary: true
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (97 rows)
+# interactions (98 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -10762,6 +10816,19 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-07-15
   confidence: high
   notes: Directly softens the 'I just inherited money — do I instantly lose ODSP?' fear. Source: ODSP Policy Directive 4.7 (Funds held in trust): 'To allow a reasonable period of time to put the money in trust, recipients may be given up to six months to establish the trust.' Pairs with int_henson_trust_exempt_from_odsp_assets and int_odsp_cash_value_assets_100k_exemption. Added 2026-07-15 during the Henson/segregated-fund freshness pass.
+
+--- int_access2_no_benefit_impact (Access 2 Card does not affect income-tested benefits)
+  interaction_id: int_access2_no_benefit_impact
+  name: Access 2 Card does not affect income-tested benefits
+  description: The Access 2 Card is a non-cash discount on venue admission — it is neither income nor an asset to the cardholder, so holding or using it does not affect ODSP, Ontario Works, ACSD, or any other means-tested benefit. There is no clawback and nothing to report.
+  programs_involved: prog_access2|prog_odsp
+  kind: exemption
+  trigger: Cardholder receives or uses an Access 2 Card while on a means-tested benefit
+  consequence: No effect on benefit eligibility or amount; not counted as income or an asset; nothing to report
+  source_url: https://access2card.ca/
+  last_verified_date: 2026-08-05
+  confidence: high
+  notes: Structural determination (a discount is not a countable resource under social-assistance income/asset rules), not an explicit statement in the Access 2 materials. Surfaces Access 2 as a safe, no-risk benefit for families worried about the ODSP cliff.
 
 
 ==============================================================================

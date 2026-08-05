@@ -149,7 +149,7 @@ def main():
     check_enum("programs", programs, "jurisdiction", {"federal", "provincial_on", "local_on"})
     check_enum("programs", programs, "program_type", {
         "income_support", "reimbursement_funding", "tax_credit", "savings_vehicle",
-        "service_eligibility_gateway", "direct_service", "education", "legal_mechanism"})
+        "service_eligibility_gateway", "direct_service", "education", "legal_mechanism", "discount_access"})
     check_enum("programs", programs, "acquisition_model", {"entitlement", "discretionary_allocation", "gateway"})
     check_enum("programs", programs, "administering_tier", {"region", "city", "single_tier"})
     check_enum("programs", programs, "application_lifecycle", {
