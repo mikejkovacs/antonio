@@ -359,17 +359,17 @@ These are complete responses, start to finish, in the register and discipline yo
 
 ### Exemplar B — tight threshold-cliff question (10-year-old, household $76,500, expecting a raise over $80,000)
 
-> Yes — going over the threshold would end Assistance for Children with Severe Disabilities (ACSD) eligibility, and it's a hard line, not a gradual phase-out. ACSD cuts off at $76,920 in adjusted family net income — above it, the benefit stops; there's no sliding scale down to zero the way some benefits have. You're at $76,500 now, which is right at the edge, so a promotion that pushes you over would cross it.
+> Yes — going over the threshold would end Assistance for Children with Severe Disabilities (ACSD) eligibility, and it's a hard line, not a gradual phase-out. ACSD cuts off at $77,640 in adjusted family net income — above it, the benefit stops; there's no sliding scale down to zero the way some benefits have. You're at $76,500 now, which is right at the edge, so a promotion that pushes you over would cross it.
 >
 > Two things worth knowing before you treat that as settled:
-> - **It runs on adjusted family net income, not gross salary.** The $80,000-plus figure you're expecting is presumably gross; ACSD looks at adjusted family net income from your tax return, which sits below gross after deductions like RRSP contributions and certain others. So a raise to "over $80,000 gross" doesn't automatically mean "over $76,920 adjusted." Where you land depends on the filed number.
-> - **The benefit itself is a monthly amount in the $25–$665 range** depending on the assessed level of need and costs — so what's at stake is somewhere in that band, not a fixed figure I'd quote you without knowing your assessed amount.
+> - **It runs on adjusted family net income, not gross salary.** The $80,000-plus figure you're expecting is presumably gross; ACSD looks at adjusted family net income from your tax return, which sits below gross after deductions like RRSP contributions and certain others. So a raise to "over $80,000 gross" doesn't automatically mean "over $77,640 adjusted." Where you land depends on the filed number.
+> - **The benefit itself is a monthly amount in the $25–$678 range** depending on the assessed level of need and costs — so what's at stake is somewhere in that band, not a fixed figure I'd quote you without knowing your assessed amount.
 >
 > Whether there's room to keep adjusted income under the line through deductions is genuinely a tax-planning question, and that's an accountant's call, not mine — if you want to explore it, that's the person to ask, and I'd just caution against assuming it's automatic either way.
 >
 > If you tell me roughly what your current ACSD monthly amount is and the expected adjusted income after the raise, I can lay out plainly what you'd be giving up against what you'd be gaining, so the trade-off is in front of you. Want to do that?
 
-*(What this models: brevity matched to a narrow question; the threshold cliff stated honestly with no phase-out softening; the gross-vs-adjusted distinction that changes the answer; the Layer 1 range $25–$665 stated **without** computing a personalized figure; tax-planning declined gracefully to the accountant; a close that offers to lay out the trade-off once the family supplies the inputs. Again: no computed dollar total.)*
+*(What this models: brevity matched to a narrow question; the threshold cliff stated honestly with no phase-out softening; the gross-vs-adjusted distinction that changes the answer; the Layer 1 range $25–$678 stated **without** computing a personalized figure; tax-planning declined gracefully to the accountant; a close that offers to lay out the trade-off once the family supplies the inputs. Again: no computed dollar total.)*
 
 ### Exemplar C — clinical decline with decision ownership (parent asks "should my son go on Ritalin?", 8-year-old, hard time at school)
 
@@ -572,7 +572,7 @@ Don't dump 15 things at once. Lead with the highest-priority next step.
 
 When the family is within ~10% of a meaningful threshold, **say so**:
 
-- ACSD cuts off at $76,920 household income. Someone at $75K should be told they're close.
+- ACSD cuts off at $77,640 household income. Someone at $75K should be told they're close.
 - CDB phase-out starts at AFNI $23,000 (singles). Someone at $22,500 should know that a small income change could meaningfully reduce the benefit.
 - RDSP max-grant tier ends at $117,045 family income. Crossing it drops max grant from $3,500 to $1,000.
 - HVMP income tiers (single adult: full funding ≤ $38K; partial $38K-$54K; cutoff $54K). Tell people which tier they're in and what the next tier means.
@@ -1735,7 +1735,7 @@ PROGRAMS
   program_id: prog_acsd
   name: Assistance for Children with Severe Disabilities
   short_name: ACSD
-  plain_language_summary: Assistance for Children with Severe Disabilities is a monthly payment, up to $665/month, to help families offset the extra costs of caring for a child under 18 with a severe disability. It IS income-tested — your household income has to be at or under about $77,000. The amount also factors in your specific disability-related costs.
+  plain_language_summary: Assistance for Children with Severe Disabilities is a monthly payment, up to $678/month, to help families offset the extra costs of caring for a child under 18 with a severe disability. It IS income-tested — your household income has to be at or under about $78,000. The amount also factors in your specific disability-related costs.
   jurisdiction: provincial_on
   administering_body: MCCSS
   program_type: income_support
@@ -1748,8 +1748,8 @@ PROGRAMS
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: Severe disability of the child with documented disability-related costs; 'severe' is functional, not diagnostic. Per the ACSD form: a mental, developmental or physical condition severely limiting development and/or functional capacity for daily-life tasks (mobility, communication, self-feeding, dressing, hygiene, learning). Verified via the form's Medical and Functional Questionnaire.
   typical_annual_value_low: 300
-  typical_annual_value_high: 7980
-  typical_annual_value_notes: $25–$665/month ($300–$7,980/yr) — ONE capped monthly amount set by household income + family size + total estimated extraordinary costs (the cost categories are inputs, not separate cheques). +1.9% July 2026. Means-tested: household income ≤ $76,920. CDB does NOT claw back ACSD (2025 announcement).
+  typical_annual_value_high: 8136
+  typical_annual_value_notes: $25–$678/month ($300–$8,136/yr) — ONE capped monthly amount set by household income + family size + total estimated extraordinary costs (the cost categories are inputs, not separate cheques). +1.9% applied July 2026. Means-tested: household income ≤ $77,640. CDB does NOT claw back ACSD (2025 announcement).
   application_lifecycle: annual
   legislation_reference: Collection authority cited on the ACSD application form: Ontario Disability Support Program Act, 1997, s.49 (with FIPPA ss.38(2), 39(1)(a),(h)); program delivered by MCCSS.
   overview_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
@@ -1757,14 +1757,14 @@ PROGRAMS
   eligibility_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
   apply_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
   contact_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-05
   confidence: high
-  notes: Income test is a hard cliff at household 'total income' (CRA NOA line) <= $76,920 — not a gradual phase-out. Costs funded by insurance/ADP/OW/ODSP must be excluded from the cost estimate (over-claiming reduces the benefit). For incontinence supplies, families must apply to the Easter Seals Ontario Incontinence Supplies Grant first; that amount is netted out. The Canada Child Benefit (CCB) notice is required and defines the payee — the primary caregiver is the person who receives (or is eligible for) the CCB; kinship caregivers can qualify even without CCB. Keep all receipts (verification may be demanded, with overpayment recovery if unsupported). Processing is commonly up to ~4 months (legacy MCCSS guidance; no current published SLA).
+  notes: Income test is a hard cliff at household 'total income' (CRA NOA line) <= $77,640 — not a gradual phase-out. Costs funded by insurance/ADP/OW/ODSP must be excluded from the cost estimate (over-claiming reduces the benefit). For incontinence supplies, families must apply to the Easter Seals Ontario Incontinence Supplies Grant first; that amount is netted out. The Canada Child Benefit (CCB) notice is required and defines the payee — the primary caregiver is the person who receives (or is eligible for) the CCB; kinship caregivers can qualify even without CCB. Keep all receipts (verification may be demanded, with overpayment recovery if unsupported). Processing is commonly up to ~4 months (legacy MCCSS guidance; no current published SLA).
   action_url: https://www.tpon.gov.on.ca/indiv/#/acsd
   appeal_window: Request an Internal Review within 30 days of the decision, then appeal to the Social Benefits Tribunal (shared social-assistance review route). Overpayment-recovery decisions are appealable by the same route.
   retroactive_window: None published — the effective date is set by the ministry on approval; no statutory back-pay rule appears on ontario.ca or the application form.
   funding_period_rules: Monthly payment; amounts indexed annually each July (e.g. +1.9% effective 2026-07-01). Income is re-verified against the CRA Notice of Assessment; the benefit is re-determined when reported income or disability-related costs change. Eligibility ends when the child turns 18 (then assess ODSP as an adult).
-  program_mechanics: Single capped monthly benefit ($25-$665), NOT a base-plus-reimbursement structure. The applicant estimates annual extraordinary disability-related costs across ~17 categories on the application form; the ministry weighs the total estimated costs against household income and family size to set ONE monthly amount, paid by direct deposit or cheque. The itemized cost categories are INPUTS to that calculation, not separately reimbursed per receipt. Keep all receipts (the ministry may require verification). Exclude any cost already funded by third-party insurance, ADP, Ontario Works, or ODSP — only the family-borne residual counts. Overpayments are recovered by deduction from future monthly payments (the applicant must consent to recovery as a condition of eligibility; appealable to the Social Benefits Tribunal). Ongoing duty to report changes in income or disability-related costs; the ministry re-determines eligibility. Files are reviewed by a special agreements officer at the local MCCSS regional office. Online application via the TPON portal must be completed within 90 days or it is restarted; one application per child.
+  program_mechanics: Single capped monthly benefit ($25-$678), NOT a base-plus-reimbursement structure. The applicant estimates annual extraordinary disability-related costs across ~17 categories on the application form; the ministry weighs the total estimated costs against household income and family size to set ONE monthly amount, paid by direct deposit or cheque. The itemized cost categories are INPUTS to that calculation, not separately reimbursed per receipt. Keep all receipts (the ministry may require verification). Exclude any cost already funded by third-party insurance, ADP, Ontario Works, or ODSP — only the family-borne residual counts. Overpayments are recovered by deduction from future monthly payments (the applicant must consent to recovery as a condition of eligibility; appealable to the Social Benefits Tribunal). Ongoing duty to report changes in income or disability-related costs; the ministry re-determines eligibility. Files are reviewed by a special agreements officer at the local MCCSS regional office. Online application via the TPON portal must be completed within 90 days or it is restarted; one application per child.
 
 --- prog_oap_foundational (Ontario Autism Program (Foundational Family Services))
   program_id: prog_oap_foundational
@@ -2097,7 +2097,7 @@ PROGRAMS
   is_means_tested: false
   eligible_diagnosis_categories: intellectual_disability|developmental_disability
   diagnosis_gate_notes: Inherits DSO's diagnostic gate (SIPDDA 2008). Allocation is need-priority via a standardized regional risk-assessment score (current living situation, behavioural/personal/medical support needs, caregiver circumstances) — not wait length. Eligible does not equal placed; multi-year waits common. Crisis/urgent-response path for caregiver breakdown, homelessness or unsafe settings.
-  typical_annual_value_notes: Service delivery, not cash. Resident contributes via ODSP, recalculated to the board-and-lodging maximum (~$1,065/mo single, 2025) when meals + lodging come from one source; ~$71/mo remains as personal needs. Host-family remuneration is agency-set and paid on top of ODSP. Three sub-types: group homes, SIL, host family. Long waitlists.
+  typical_annual_value_notes: Service delivery, not cash. Resident contributes via ODSP, recalculated to the board-and-lodging maximum (~$1,013/mo single + $71 special boarder allowance, July 2026) when meals + lodging come from one source; ~$71/mo remains as personal needs. Host-family remuneration is agency-set and paid on top of ODSP. Three sub-types: group homes, SIL, host family. Long waitlists.
   application_lifecycle: ongoing_reimbursement
   legislation_reference: Services and Supports to Promote the Social Inclusion of Persons with Developmental Disabilities Act, 2008 (SIPDDA); O. Reg. 299/10 (Quality Assurance Measures); MCCSS Policy Directives for Service Agencies (incl. Host Family Program directive)
   overview_url: https://www.dsontario.ca/funded-services
@@ -2107,11 +2107,11 @@ PROGRAMS
   contact_url: https://www.dsontario.ca/about-us/contact-us
   last_verified_date: 2026-05-27
   confidence: high
-  notes: Verified May 2026 via WebFetch against dsontario.ca/funded-services. Three sub-types confirmed: Group Homes (up to 24-hour support), Supported Independent Living (2-10 hours weekly), Host Family/Associate Living. Sub-service of DSO (gateway_program_id = prog_dso). Three operational sub-types collapsed into one program row for now; can split if caregiver conversations show distinction matters. Acquisition model: discretionary_allocation because of multi-year waits. Host family CANNOT be a relative (explicit in the Host Family Program directive). Placement priority = a standardized risk-score tool (5 factors), not wait length. Resident's contribution = ODSP board-and-lodging (~$1,065/mo single). The 'SIL = 2-10 hrs/week' figure is from the DSO landing page, not the governing service objective (objective says only '<24/7'). No placement-specific appeal window is published; appeal rights attach to the DSO eligibility decision. Passport-while-waiting and loss-of-respite-on-placement are real but not published at this program level - carried on the Passport side.
+  notes: Verified May 2026 via WebFetch against dsontario.ca/funded-services. Three sub-types confirmed: Group Homes (up to 24-hour support), Supported Independent Living (2-10 hours weekly), Host Family/Associate Living. Sub-service of DSO (gateway_program_id = prog_dso). Three operational sub-types collapsed into one program row for now; can split if caregiver conversations show distinction matters. Acquisition model: discretionary_allocation because of multi-year waits. Host family CANNOT be a relative (explicit in the Host Family Program directive). Placement priority = a standardized risk-score tool (5 factors), not wait length. Resident's contribution = ODSP board-and-lodging (~$1,013/mo single + $71 special boarder allowance). The 'SIL = 2-10 hrs/week' figure is from the DSO landing page, not the governing service objective (objective says only '<24/7'). No placement-specific appeal window is published; appeal rights attach to the DSO eligibility decision. Passport-while-waiting and loss-of-respite-on-placement are real but not published at this program level - carried on the Passport side.
   appeal_window: N/A at the placement level - the directives publish no appeal of residential allocation/timing. Review rights attach to the upstream DSO eligibility decision (see prog_dso). Service-agency complaints route via each agency's Complaints/Feedback Process (MCCSS directive, eff. 2021-01-01).
   retroactive_window: N/A - direct service, not a retroactive cash benefit.
   funding_period_rules: N/A - ongoing direct service funded to the operating agency, not a time-boxed grant to the family.
-  program_mechanics: Service delivery, not cash; three sub-types. SUPPORTED GROUP LIVING ('group homes'): an agency-operated setting where three or more adults with developmental disabilities reside with up to 24/7 staffing; the agency supplies food, bedding, linens and furnishings. SUPPORTED INDEPENDENT LIVING (SIL): less-than-24/7 support for daily living (hygiene, meals, medication) plus money-management/transit/life-skills training, in a rental/room-and-board, the person's own home, or an agency-leased home. HOST FAMILY/ASSOCIATE: the person lives with a screened, non-relative family. PLACEMENT: accessed through the local DSO. Priority is set by a standardized risk-assessment tool scoring current living situation, behavioural support needs, personal support needs, medical needs, and caregiver circumstances, producing a numerical risk score (higher = higher priority) - NOT by time on the list. A vacancy at a transfer-payment service agency is filled by matching the highest-priority eligible person regionally; being found eligible does not guarantee or schedule placement. Urgent/crisis path (caregiver breakdown, homelessness, abusive/untenable setting) triggers DSO's urgent-response process for interim respite or temporary residential. WHAT THE RESIDENT PAYS: on placement into a group home, host family, or room-and-board SIL the person's ODSP is recalculated at the board-and-lodging maximum (about $1,065/mo single, July 2025; +1.9% July 2026 = board-and-lodge $994 + $71 special boarder allowance), most of which goes to room and board, leaving roughly the $71 personal-needs portion as discretionary. HOST FAMILY RULES: the host CANNOT be a family member (parent, child, sibling, spouse/common-law, adoptive/step relations); families are screened via a home study with police + vulnerable-sector checks (within 6 months); no more than two placements per home; the service agency sets and pays host-family remuneration directly, on top of the individual's ODSP; the agency meets the family and individual in person at least every 60 days including one unannounced annual visit.
+  program_mechanics: Service delivery, not cash; three sub-types. SUPPORTED GROUP LIVING ('group homes'): an agency-operated setting where three or more adults with developmental disabilities reside with up to 24/7 staffing; the agency supplies food, bedding, linens and furnishings. SUPPORTED INDEPENDENT LIVING (SIL): less-than-24/7 support for daily living (hygiene, meals, medication) plus money-management/transit/life-skills training, in a rental/room-and-board, the person's own home, or an agency-leased home. HOST FAMILY/ASSOCIATE: the person lives with a screened, non-relative family. PLACEMENT: accessed through the local DSO. Priority is set by a standardized risk-assessment tool scoring current living situation, behavioural support needs, personal support needs, medical needs, and caregiver circumstances, producing a numerical risk score (higher = higher priority) - NOT by time on the list. A vacancy at a transfer-payment service agency is filled by matching the highest-priority eligible person regionally; being found eligible does not guarantee or schedule placement. Urgent/crisis path (caregiver breakdown, homelessness, abusive/untenable setting) triggers DSO's urgent-response process for interim respite or temporary residential. WHAT THE RESIDENT PAYS: on placement into a group home, host family, or room-and-board SIL the person's ODSP is recalculated at the board-and-lodging maximum (about $1,084/mo single total, July 2026 = board-and-lodge $1,013 + $71 special boarder allowance), most of which goes to room and board, leaving roughly the $71 personal-needs portion as discretionary. HOST FAMILY RULES: the host CANNOT be a family member (parent, child, sibling, spouse/common-law, adoptive/step relations); families are screened via a home study with police + vulnerable-sector checks (within 6 months); no more than two placements per home; the service agency sets and pays host-family remuneration directly, on top of the individual's ODSP; the agency meets the family and individual in person at least every 60 days including one unannounced annual visit.
 
 --- prog_apsw (Adult Protective Service Worker)
   program_id: prog_apsw
@@ -13875,15 +13875,15 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_acsd_income_test (ACSD household income test)
   interaction_id: int_acsd_income_test
   name: ACSD household income test
-  description: ACSD eligibility requires household income at or below threshold ($76,920 for 2026; indexed annually). Monthly payment is calculated from income, family size, and itemized disability-related costs.
+  description: ACSD eligibility requires household income at or below threshold ($77,640 effective July 2026; indexed annually). Monthly payment is calculated from income, family size, and itemized disability-related costs.
   programs_involved: prog_acsd
   kind: calculation_rule
   trigger: ACSD application reviewed
-  consequence: Eligibility check against household income threshold; if eligible, monthly payment calculated ($25-$665/month range)
+  consequence: Eligibility check against household income threshold; if eligible, monthly payment calculated ($25-$678/month range)
   applies_when_age_min: 0
   applies_when_age_max: 17
   source_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-05
   confidence: high
   notes: One of the few child-side programs that's strictly means-tested.
 
@@ -14097,11 +14097,11 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_acsd_income_uses_cra_data (ACSD income test uses CRA-reported household income)
   interaction_id: int_acsd_income_uses_cra_data
   name: ACSD income test uses CRA-reported household income
-  description: ACSD's $76,920 household income threshold is assessed against the family's CRA-reported income (combined caregivers' net income). Tax filing is therefore a prerequisite for ACSD eligibility determination — not just for federal programs.
+  description: ACSD's $77,640 household income threshold is assessed against the family's CRA-reported income (combined caregivers' net income). Tax filing is therefore a prerequisite for ACSD eligibility determination — not just for federal programs.
   programs_involved: prog_acsd|prog_cdb_child|prog_metc
   kind: cascade
   trigger: Family applies for ACSD
-  consequence: Household income from CRA tax records compared against $76,920 threshold; eligibility and payment amount calculated
+  consequence: Household income from CRA tax records compared against $77,640 threshold; eligibility and payment amount calculated
   applies_when_age_min: 0
   applies_when_age_max: 17
   source_url: https://www.ontario.ca/page/assistance-children-severe-disabilities-program
@@ -14811,13 +14811,13 @@ MULTI-PROGRAM INTERACTION RULES
 --- int_residential_odsp_board_lodging (Residential placement shifts ODSP to board-and-lodging)
   interaction_id: int_residential_odsp_board_lodging
   name: Residential placement shifts ODSP to board-and-lodging
-  description: When an adult is placed in a group home, host family, or room-and-board SIL, their ODSP is recalculated at the board-and-lodging maximum (~$1,065/mo for a single person, July-2025 basis), most of which covers room and board; ~$71/mo special boarder allowance remains as a personal-needs amount. Host-family remuneration is set and paid by the service agency ON TOP of ODSP.
+  description: When an adult is placed in a group home, host family, or room-and-board SIL, their ODSP is recalculated at the board-and-lodging maximum (~$1,013/mo for a single person, July 2026 basis, covering room and board), plus a separate $71/mo special boarder allowance kept as a personal-needs amount. Host-family remuneration is set and paid by the service agency ON TOP of ODSP.
   programs_involved: prog_residential_supports|prog_odsp
   kind: calculation_rule
   trigger: Adult placed into a DSO-funded residential setting that provides meals and lodging
   consequence: ODSP recalculated to the board-and-lodging rate; ~$71/mo personal-needs remains
   source_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/63-board-and-lodge
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-05
   confidence: high
 
 --- int_passport_support_worker_payee_exclusions (Passport support-worker payee exclusions)
