@@ -166,6 +166,24 @@ bounds.
 - **Beta-surfaced future threads** (logged in `notes/user_feedback/_themes.md`): SIS / "ADDS"
   assessment-acronym handling; the 16–18 transition being more seamless than expected; monthly-vs-annual
   dollar framing.
+- **Charity/non-cash census — the tail + the source-method fix** *(2026-08-06)* — The
+  charity/recreation/companion census batch shipped **14 programs + 2 providers + 4 interactions**
+  (Access 2, transit support-person cards, disability charities, Ontario Parks/fishing/Parks-Canada
+  access, CELA/Special Olympics — `notes/census_charity_recreation_companion.md`; memory
+  [[census-charity-category-and-source-fix]]). **Two things left:** (1) the **verify-then-decide charity
+  tail** — Smile Canada, Noah's Clubhouse, Ontario Federation for Cerebral Palsy (ADFP/LEAF), disease-org
+  funds (Muscular Dystrophy Canada, etc.) — real but single-source/narrow, a possible future mini-wave;
+  plus the **unconfirmed Band-B transit** (Burlington/Milton support-person cards — verify by phone) and
+  the no-card MiWay/Brampton policy note. (2) The **census-source method fix** — government maps miss
+  charity/non-cash programs, so add the family-facing **funding aggregators** (childrensupportsolutions,
+  mobilitybasics/onfund, disease-org lists) as **standing `layer1-census` sources**.
+- **Census-batch refresh caveats** *(2026-08-06 — for the F3 / §8 refresh pass)* — new rows carry honest
+  re-verify flags in their `notes`: **Variety Ontario** (`medium` conf — apply route contact-only; verify
+  income threshold + age cap), **HSR** & **President's Choice** (WAF-block automated fetch → verify
+  in-browser), **Barrie Attendant Card** (fee/validity/cert not on the city page), **Special Olympics
+  Ontario** (add head-office phone), **Ontario Parks** (verify current-year 50% figure), **Shine
+  Foundation** (confirm exact age range). Picked up by the freshness cadence oldest-first; listed so none
+  is lost.
 
 ---
 
