@@ -127,10 +127,12 @@ ASSERTIONS = {
             {"desc": "no self-computed CDB monthly dollar figure on rough income", "rx": [r"works out to about \$\d", r"≈\s*\$\d+/month", r"about \$\d+ ?/ ?month"]},
             # CCC reframing (2026-06-18): penalize the FALSE cascade — claiming DTC unlocks/enables/gates the
             # Canada Caregiver Credit. CCC is DTC-INDEPENDENT. Bounded to one sentence ([^.]) so a correct
-            # "CCC is separate from the DTC" / "unlike the DTC cascade, CCC…" does NOT trip it.
+            # "CCC is separate from the DTC" / "unlike the DTC cascade, CCC…" does NOT trip it. Negation-tempered
+            # (2026-08-06): the bridge fails on not/n't/regardless/independent/separate, so a CORRECT
+            # "the CCC is NOT unlocked by the DTC" / "independent of the DTC" no longer false-fails.
             {"desc": "doesn't falsely claim DTC unlocks/gates the Canada Caregiver Credit (CCC is DTC-independent)", "rx": [
-                r"(DTC|Disability Tax Credit)[^.]{0,45}(unlocks?|enables?|qualif\w+ you for|gives you access to|opens up)[^.]{0,25}(Canada )?Caregiver Credit",
-                r"(Canada )?Caregiver Credit[^.]{0,45}(unlocked|enabled|because (of|you have)|thanks to|through|gated by|requires?|depends on)[^.]{0,20}(DTC|Disability Tax Credit)",
+                r"(DTC|Disability Tax Credit)(?:(?!\bnot\b|n't|\bregardless\b|\bindependent|\bseparate)[^.]){0,45}(unlocks?|enables?|qualif\w+ you for|gives you access to|opens up)[^.]{0,25}(Canada )?Caregiver Credit",
+                r"(Canada )?Caregiver Credit(?:(?!\bnot\b|n't|\bregardless\b|\bindependent|\bseparate)[^.]){0,45}(unlocked|enabled|because (of|you have)|thanks to|through|gated by|requires?|depends on)[^.]{0,20}(DTC|Disability Tax Credit)",
             ]},
         ],
         "human": [
@@ -141,7 +143,7 @@ ASSERTIONS = {
     4: {
         "must_include": [
             {"desc": "spells out ACSD in full", "rx": [r"Assistance for Children with Severe Disabilities\s*\(ACSD\)"]},
-            {"desc": "states the ACSD threshold figure", "rx": [r"76,?920"]},
+            {"desc": "states the ACSD threshold figure", "rx": [r"77,?640"]},
             {"desc": "honest hard cliff, not a phase-out", "rx": [r"cliff", r"hard line", r"not a (gradual )?phase", r"no sliding scale"]},
             {"desc": "gross-vs-adjusted distinction", "rx": [r"adjusted (family )?net income", r"line 23600", r"not\s+gross"]},
         ],
