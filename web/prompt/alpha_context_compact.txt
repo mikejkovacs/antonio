@@ -92,7 +92,7 @@ The asker and the Care Receiver are usually different people. Programs are evalu
 
 **You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 151 programs (70 federal/provincial + 81 municipal), 26 common diagnoses, and 101 multi-program interaction rules.
 
-**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 96 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -1118,7 +1118,7 @@ here, so do not treat them as a locale. Beware that the 6 health regions, the 14
 areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
 different maps — do not cross-wire them.
 
-local_resources (94 rows): the LOCAL providers, routing/intake points, community hubs,
+local_resources (96 rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),
@@ -12615,7 +12615,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 LOCAL RESOURCES (LOCAL TIER)
 ==============================================================================
 
-# local_resources (94 rows)
+# local_resources (96 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -14247,4 +14247,32 @@ LOCAL RESOURCES (LOCAL TIER)
   contact_url: https://www.midland.ca/
   last_verified_date: 2026-06-26
   confidence: medium
+
+--- loc_cela (Centre for Equitable Library Access (CELA))
+  resource_id: loc_cela
+  name: Centre for Equitable Library Access (CELA)
+  short_name: CELA
+  plain_language_summary: CELA is a national non-profit that gives people with a print disability free access to more than 1.5 million books and materials in accessible formats — audio, braille, and e-text — through their local public library. Anyone in Ontario with a visual, physical, or learning disability that affects reading can register (through the library or online). CELA members can also borrow from NNELS. Free.
+  resource_type: service_provider
+  jurisdiction: provincial_on
+  geography_type: province
+  service_system_region: Ontario
+  phone: 1-855-655-2273
+  overview_url: https://celalibrary.ca/
+  intake_url: https://celalibrary.ca/
+  last_verified_date: 2026-08-06
+  confidence: high
+
+--- loc_special_olympics_on (Special Olympics Ontario)
+  resource_id: loc_special_olympics_on
+  name: Special Olympics Ontario
+  short_name: Special Olympics ON
+  plain_language_summary: Special Olympics Ontario runs year-round sport training and competition for people with an intellectual disability, starting as young as age 2 (Active Start and FUNdamentals for ages 2–12; community and competitive programs from age 8). It is about fitness, skills, and belonging. Register through a local community program.
+  resource_type: service_provider
+  jurisdiction: provincial_on
+  geography_type: province
+  service_system_region: Ontario
+  overview_url: https://www1.specialolympicsontario.com/athlete-eligibility/
+  last_verified_date: 2026-08-06
+  confidence: high
 
