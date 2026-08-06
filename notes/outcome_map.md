@@ -1,6 +1,6 @@
 # Antonio — The Outcome Map (the decision spine)
 
-**Status:** working strategy doc, 2026-08-05. The consolidated re-sort of the roadmap, the
+**Status:** working strategy doc, 2026-08-05 (refreshed 2026-08-06). The consolidated re-sort of the roadmap, the
 jobs-to-be-done, and the architecture around **what a family achieves**, not what we build. This is the
 "why" layer that governs everything below it. Supersedes the exploratory visual sketch; incorporates the
 debate that settled the foundations, the burden principle, and the earned-not-asked profile.
@@ -10,28 +10,31 @@ Related: [`roadmap.md`](roadmap.md) (the F-items, which now hang off outcomes/fo
 
 ---
 
-## The stack, top to bottom
+## How the pieces relate
+
+Not a rigid top-to-bottom stack — three parts that play different roles:
 
 ```
-GUIDING PRINCIPLE   — remove the burden from the family
-   ↓ (held up by)
-FOUNDATIONS         — Trust · Persistence · Legibility · Efficiency   (the floor, under every outcome)
-   ↓ (which let us deliver)
-OUTCOMES            — Know → Get → Keep → Protect → Secure   (what the family achieves)
-   ↓ (each outcome is made of)
-JOBS TO BE DONE     — the situations that make a family want that outcome
-   ↓ (served by)
-CAPABILITIES / FEATURES — what we build
-   ↓ (sliced into)
-USER STORIES        — the granular functional pieces we ship
+GUIDING IDEA  —  remove the burden from the family
+                 (a lens over everything below, not a step in a sequence)
+
+── THE WORK WE ACTIVELY TRIAGE & PRIORITIZE (each layer built on the one beneath it) ──
+   OUTCOMES                what a family achieves    (Know → Get → Keep → Protect → Secure)
+     built on  JOBS TO BE DONE            the situations that make them want it
+       built on  CAPABILITIES / FEATURES        what we build
+         built on  USER STORIES                       the granular pieces we ship
+
+── ALWAYS-ON FOUNDATIONS  (the floor under every outcome — separate, ongoing, funded on their own) ──
+   Trust  ·  Persistence  ·  Legibility  ·  Efficiency
 ```
 
-The value chain runs **Principle → Outcome → JTBD → Capability → User story**. The **foundations sit
-underneath**, supporting every outcome — they are not outcomes themselves, so they get funded on their own.
+So: the **guiding idea** is the *lens*; the **outcome axis** (Outcomes → JTBD → Capabilities → User stories)
+is the nested chain we *constantly triage and prioritize*; and the **foundations** run *alongside* it — always
+being worked on, funded on their own, never confused with an outcome.
 
 ---
 
-## 0. Guiding principle
+## 0. The guiding idea
 
 **Remove the burden from the family. An outcome only counts when they reach it at a cost they can bear.**
 
@@ -73,7 +76,7 @@ family's own voice.
 today; Know-that-remembers is the honest gap — and it's the real dividing line of the whole map: "works once"
 vs "works because it remembers you.")*
 - **JTBD:** A1 (don't know what I don't know) · B2 (heard about something — can I claim it) · B4 (take stock — am I missing anything) · A3-discovery (catch-up on what I never applied for).
-- **Capabilities / features:** Layer 1 (137 programs); proactive answer design (AD v1.1); multi-turn discovery / smart elicitation; the bidirectional "don't-over-apply" flag; Value Preview (ranges). *Coming:* broaden discovery to the full gate-set (AD v1.2); precise value via the estimator (**F19**).
+- **Capabilities / features:** Layer 1 (151 programs); proactive answer design (AD v1.1); multi-turn discovery / smart elicitation; the bidirectional "don't-over-apply" flag; Value Preview (ranges). *Coming:* broaden discovery to the full gate-set (AD v1.2); precise value via the estimator (**F19**).
 - **Sample user story:** *"As a newly-diagnosed parent, I can describe our situation in plain language or voice and get the few things that apply to us first, not a wall of programs."*
 
 ### 2 · GET — *"I successfully applied for a benefit — and it triggered the cascade."*  ← **V1 hero / frontier**
@@ -142,7 +145,7 @@ today essentially lives in one outcome — we've largely finished *telling peopl
 started *helping them get it*.
 
 **The settled near-term stack rank:**
-1. **Trust** — close the freshness gaps. *(Done 2026-08-05: ODSP/RDSP + ACSD/board-and-lodging COLA live; golden run owed. F22 part 2 = the recurring mechanism, still roadmapped.)*
+1. **Trust** — close the freshness gaps. *(Done + golden-validated 2026-08-06: ODSP/RDSP + ACSD/board-and-lodging COLA live, 0 content regressions; plus the charity/companion census batch — 14 programs + 2 providers — shipped live. F22 part 2 = the recurring COLA mechanism, still roadmapped.)*
 2. **Legibility v1 + simple Identity** — `?ref=` + share/copy logging now; lightweight sign-in soon (earlier than first planned — it's cheap and doubles as measurement + the anchor the profile attaches to).
 3. **Get** — the form-help wedge, in-session, **emitting** the key events ("uploaded a DTC form → applying for DTC") from day one.
 4. **Thin profile** — start persisting the events Get already produces (a program-status ledger: what's in flight / applied / approved). The Layer 2 seed, **earned as a byproduct of their activity, not asked via a form.**
@@ -152,3 +155,7 @@ started *helping them get it*.
 your details" burden); and the profile's "what to keep" map is also a **"what to refuse to keep"** map (store
 the low-toxicity facts that do the burden-removal work; don't hold SIN-class data — read-and-draft forms
 without persisting them).
+
+**Next, deferred (a dedicated pass, not yet done):** enumerate the full roadmap (the F-items) and the existing
+jobs-to-be-done into an explicit **priority order** under this map — so triage runs off one ranked list rather
+than scattered judgment. Owner-flagged 2026-08-06.
