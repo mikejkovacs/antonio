@@ -90,7 +90,7 @@ A third hard pre-send check. Look only at your opening sentence. If it narrates 
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 143 programs (62 federal/provincial + 81 municipal), 26 common diagnoses, and 100 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 148 programs (67 federal/provincial + 81 municipal), 26 common diagnoses, and 100 multi-program interaction rules.
 
 **Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
@@ -1380,7 +1380,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (143 rows)
+# programs (148 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -5539,6 +5539,131 @@ PROGRAMS
   notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. Obtained in person at a staffed GO station; the designation belongs to the rider (the support person can change). Accepted proof: Access 2 card, CNIB card, or another transit agency’s support-person card (e.g. TTC). See int_go_support_person_via_credential.
   program_mechanics: Visit any staffed GO/Metrolinx station and show an accepted credential (Access 2 card, CNIB card, or another agency’s support-person card). Staff apply a Support Person sticker to your PRESTO pass. One support person then travels free with you; extra companions pay.
 
+--- prog_easterseals_on_equipment (Easter Seals Ontario Equipment Funding)
+  program_id: prog_easterseals_on_equipment
+  name: Easter Seals Ontario Equipment Funding
+  short_name: Easter Seals Equipment
+  plain_language_summary: Easter Seals Ontario helps families of a child with a permanent physical disability pay for approved equipment — mobility aids, communication devices, orthotics, ramps, van lifts, bathing and toileting aids — up to $3,000 per child each year. It's not income-tested; you need to be a registered Easter Seals client.
+  jurisdiction: provincial_on
+  administering_body: Easter Seals Ontario (Ontario Society for Crippled Children)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Permanent physical disability that restricts independent mobility and results in the use of a primary mobility device. Must be a registered Easter Seals Ontario client. Not income-tested.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 3000
+  typical_annual_value_notes: Up to $3,000 per child per calendar year toward approved equipment (mobility aids, communication/writing aids, orthotics, accessibility aids, ramps, van lifts, bathing/toileting aids on the Approved Equipment List). Family contributes $100 per request if possible and exhausts other funding (e.g. ADP) first. Excludes installation, labour, taxes, repairs, batteries, delivery.
+  application_lifecycle: annual
+  overview_url: https://services.easterseals.org/equipment-funding/
+  apply_url: https://services.easterseals.org/equipment-funding/
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: CRA registered charity — Ontario Society for Crippled Children, BN 119068377RR0001. Apply by email (services@easterseals.org, preferred), mail, or fax. Requires one or two quotes, proof of ADP authorization (for mobility/orthotic/communication aids), and a health-professional authorization. Approval 6-8 weeks. Registered Easter Seals Ontario client only.
+  action_url: https://services.easterseals.org/wp-content/uploads/2026/06/Equipment-Funding-Program-Guidelines-and-Application-2025v3.pdf
+  program_mechanics: Registered Easter Seals Ontario clients under 19 apply (email preferred) with quotes, ADP-authorization proof, and health-professional authorization for approved equipment. Easter Seals funds up to $3,000/child/calendar year; the family pays $100/request and exhausts other funding (ADP) first. Approval 6-8 weeks.
+
+--- prog_pc_childrens_charity (President's Choice Children's Charity)
+  program_id: prog_pc_childrens_charity
+  name: President's Choice Children's Charity
+  short_name: PC Children’s Charity
+  plain_language_summary: A national charity that helps lower-income families of a child with a physical or developmental disability pay for things government programs miss — mobility and accessibility equipment, home modifications, an accessible vehicle, respite care, or physical/developmental therapy. For households earning $70,000 or less.
+  jurisdiction: federal
+  administering_body: President's Choice Children's Charity
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: physical_disability|developmental_disability
+  diagnosis_gate_notes: Child under 18 with a diagnosed physical or developmental disability. Household income $70,000 or less.
+  typical_annual_value_notes: Discretionary grants toward mobility/accessibility equipment, home accessibility modifications, an accessible vehicle, respite care, and physical or developmental therapy. No published fixed maximum; the amount depends on need and available funds.
+  application_lifecycle: periodic
+  overview_url: https://www.pc.ca/charity
+  apply_url: https://www.pc.ca/charity
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: CRA registered charity, BN 868421546RR0001. National (serves Ontario). Household income must be $70,000 or less; child under 18 with a diagnosed physical or developmental disability. Apply via pc.ca/charity or 1-866-996-9918. pc.ca WAF-blocks automated fetch — criteria verified via research; re-verify the application page in-browser on the next refresh.
+  program_mechanics: Families with a child under 18 who has a diagnosed physical or developmental disability and household income ≤ $70,000 apply for funding toward equipment, home/vehicle accessibility, respite, or therapy. Discretionary — reviewed against need and available funds.
+
+--- prog_jennifer_ashleigh (Jennifer Ashleigh Children's Charity)
+  program_id: prog_jennifer_ashleigh
+  name: Jennifer Ashleigh Children's Charity
+  short_name: Jennifer Ashleigh
+  plain_language_summary: An Ontario charity that helps families of a seriously ill child or a child with a permanent disability (up to age 21) pay for things other funding won't cover — respite, therapies, prescription medications, specialized equipment, and hospital-related travel and household costs. It's a funder of last resort, so you apply after other options are used up.
+  jurisdiction: provincial_on
+  administering_body: Jennifer Ashleigh Children's Charity
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Child aged 21 or under, resident in Ontario, who is seriously ill or has a permanent disability. Not a fixed income test, but you must have exhausted other government/insurance funding first (funder of last resort).
+  typical_annual_value_notes: Discretionary financial relief, once per 12 months per child, for costs not covered elsewhere: respite, developmental/rehabilitation therapies, prescription medications, specialized/adapted equipment, and hospital-related travel, accommodation, and household costs. Amount by need.
+  application_lifecycle: periodic
+  overview_url: https://jenash.org/
+  apply_url: https://jenash.org/apply/
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: CRA registered charity, BN 139423875RR0001. Ontario residents, child ≤ 21. Funder of last resort — must exhaust other government/insurance funding first; apply once per 12 months per child via the GOapply portal (jenash.org/apply/). Contact (905) 852-1799 x32 / admin@jenash.org. Requires a specialist/medical confirmation of the illness or disability.
+  action_url: https://jenash.org/wp-content/uploads/2025/04/2025QualifyingCriteria_JenAsh_Apr2025.pdf
+  program_mechanics: Ontario families with a child ≤ 21 who is seriously ill or has a permanent disability apply (once per 12 months), after exhausting other government/insurance funding, via the GOapply portal. The charity grants relief for uncovered costs (respite, therapies, medications, adapted equipment, hospital travel and household costs).
+
+--- prog_variety_ontario (Variety - The Children’s Charity (Ontario))
+  program_id: prog_variety_ontario
+  name: Variety - The Children’s Charity (Ontario)
+  short_name: Variety Ontario
+  plain_language_summary: Variety helps Ontario children with disabilities or special needs who fall through the gaps of government funding. Through three grant streams it funds mobility and adaptive equipment (Freedom), medical equipment (Care), and communication devices and education support (Future). It's income-tested; you apply by contacting Variety.
+  jurisdiction: provincial_on
+  administering_body: Variety - The Children’s Charity (Ontario)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: physical_disability|developmental_disability
+  diagnosis_gate_notes: Children with disabilities or special needs who fall through the gaps of government funding. Income-tested (Ontario threshold not clearly published — verify).
+  typical_annual_value_notes: Individual-child grants via three streams: Freedom (mobility/adaptive equipment — wheelchairs, adaptive trikes, walkers, orthotics, van conversions), Care (medical equipment), Future (communication devices, education/self-esteem support). Amount by need; income-tested.
+  application_lifecycle: periodic
+  overview_url: https://varietyontario.ca/
+  last_verified_date: 2026-08-06
+  confidence: medium
+  notes: CRA registered charity, BN 118955137RR0001. Ontario children with disabilities/special needs; income-tested. Three individual-grant streams (Freedom / Care / Future). The public site does not surface an online individual-family grant application — apply by contacting Variety (416-699-7167; 3701 Danforth Ave, Scarborough, M1N 2G2). MEDIUM confidence: verify the current intake route, exact income threshold, and age cap on the next refresh.
+  program_mechanics: Ontario families of a child with a disability apply (by contacting Variety) to one of three streams — Freedom (mobility/adaptive equipment), Care (medical equipment), Future (communication/education) — income-tested; the amount depends on need.
+
+--- prog_shine_foundation (Shine Foundation (formerly Sunshine Foundation of Canada))
+  program_id: prog_shine_foundation
+  name: Shine Foundation (formerly Sunshine Foundation of Canada)
+  short_name: Shine Foundation
+  plain_language_summary: Shine Foundation gives young people in Canada living with a severe physical disability a personalized 'Shine Dream' — a funded, life-changing experience chosen for them. It's not money to the family; the Foundation arranges and pays for the dream. Not income-tested.
+  jurisdiction: federal
+  administering_body: Shine Foundation (formerly Sunshine Foundation of Canada)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Young person in Canada living with a severe physical disability. Not income-tested.
+  typical_annual_value_notes: Provides an individual 'Shine Dream' — a personalized, funded life experience arranged by the Foundation (not cash to the family). No dollar value to the family.
+  application_lifecycle: one_time
+  overview_url: https://www.shinefoundation.ca/
+  apply_url: https://www.shinefoundation.ca/
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: CRA registered charity, BN 129954822RR0001. Formerly the Sunshine Foundation of Canada (sunshine.ca now redirects to shinefoundation.ca). National (serves Ontario). Individual Shine Dream experiences for young people with severe physical disabilities. Refer/apply via shinefoundation.ca (Dream Programs) or 519-642-0990. Exact age range and referral process to confirm on next refresh.
+  program_mechanics: A young person in Canada with a severe physical disability is referred or applies for a personalized 'Shine Dream', which the Foundation funds and arranges. Not cash to the family.
+
 
 ==============================================================================
 REQUIREMENTS
@@ -7579,7 +7704,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (619 rows)
+# joins (624 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -13797,6 +13922,56 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   is_mandatory: true
   is_primary: true
   where_submitted: Simcoe County LINX Support Person application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_easterseals_on_equipment
+  program_id: prog_easterseals_on_equipment
+  requirement_id: req_physical_disability_long_term
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Easter Seals Equipment Funding application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_pc_childrens_charity
+  program_id: prog_pc_childrens_charity
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: President’s Choice Children’s Charity application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_jennifer_ashleigh
+  program_id: prog_jennifer_ashleigh
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Jennifer Ashleigh GOapply application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_variety_ontario
+  program_id: prog_variety_ontario
+  requirement_id: req_proof_of_child_disability_functional_needs
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Variety Ontario grant application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_shine_foundation
+  program_id: prog_shine_foundation
+  requirement_id: req_physical_disability_long_term
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Shine Foundation dream referral/application
   submission_stage: initial_application
   confidence: high
 
