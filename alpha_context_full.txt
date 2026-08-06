@@ -90,9 +90,9 @@ A third hard pre-send check. Look only at your opening sentence. If it narrates 
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 138 programs (61 federal/provincial + 77 municipal), 26 common diagnoses, and 98 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 143 programs (62 federal/provincial + 81 municipal), 26 common diagnoses, and 100 multi-program interaction rules.
 
-**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 77 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -1380,7 +1380,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (138 rows)
+# programs (143 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -5405,6 +5405,140 @@ PROGRAMS
   action_url: https://access2card.ca/wp-content/uploads/2026/02/FILLABLE-Access-2-Card-Application-Form-2026-EN.pdf
   program_mechanics: At the venue: present the Access 2 Card at the box office when buying your own ticket; the support person then receives one free or discounted admission. The cardholder always pays their own admission — the card never grants two free entries. Both people must attend the same attraction, and tickets are bought in person (for movie theatres, day-of only; no advance tickets unless a venue allows). The discount varies by venue — free at many attractions, a partial discount at others. The support person is an adult (18+) who accompanies the cardholder to assist with communication, mobility, personal or medical needs, or access; they can be a family member and need no credentials unless the venue requires. The card cannot be used when the cardholder is already admitted free (for example, by age). The card is bought as a 3-year or 5-year card (the applicant's choice) and is renewed with Easter Seals Canada at expiry (online renewals need no new form). There is a replacement fee for a lost or stolen card. The application is made by the person with the disability or a legal guardian on their behalf.
 
+--- prog_hsr_support_person (HSR Support Person ID Card)
+  program_id: prog_hsr_support_person
+  name: HSR Support Person ID Card
+  short_name: HSR Support Person
+  plain_language_summary: If someone needs a person with them to travel safely on Hamilton's HSR buses — for communication, mobility, personal care, or medical reasons — this free photo ID card lets one support person ride free on every trip. A health-care professional certifies the need; the card is issued through Accessible Transportation Services (ATS).
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (HSR — Accessible Transportation Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Permanent or temporary disability requiring help when travelling on HSR; a health-care professional certifies the need for a support person.
+  typical_annual_value_notes: Free fare for one support person on every HSR trip; the rider pays their own fare. The card is free; valid 3 years; about $18.84 to replace a lost card.
+  application_lifecycle: periodic
+  renewal_interval_years: 3
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. hamilton.ca WAF-blocks robot fetches (runbook Hamilton caveat); the application PDF was verified via search index — re-verify in-browser on the next Hamilton refresh pass.
+  action_url: https://www.hamilton.ca/sites/default/files/2022-04/hsr-ats-support-person-application.pdf
+  program_mechanics: Apply through Accessible Transportation Services (ATS) with a health-care professional's certification of the need for a support person. Present the card when a support person travels with you; one support person rides free per trip (the person can change). Renew every 3 years.
+
+--- prog_oakville_support_person (Oakville Transit Support Person ID Card)
+  program_id: prog_oakville_support_person
+  name: Oakville Transit Support Person ID Card
+  short_name: Oakville Support Person
+  plain_language_summary: If someone needs a person with them to travel safely on Oakville Transit, this free ID card lets one support person ride free on each trip. The application includes a medical certification of the need.
+  jurisdiction: local_on
+  serves_municipalities: Oakville
+  administering_tier: city
+  administering_body: Town of Oakville (Oakville Transit)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Disability requiring regular or occasional assistance travelling on Oakville Transit; the application includes medical certification of the need for a support person.
+  typical_annual_value_notes: Free fare for one support person per trip (the support person can change); the card is free; valid 3 years.
+  application_lifecycle: periodic
+  renewal_interval_years: 3
+  overview_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
+  eligibility_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
+  apply_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. Apply in person (430 Wyecroft Rd or Town Hall, 1225 Trafalgar Rd), by email (transit@oakville.ca), or by fax.
+  action_url: https://www.oakvilletransit.ca/getmedia/4f88eb9f-1373-4859-8a42-bed2bccaebb5/transit-support-person-application.pdf
+  program_mechanics: Complete the application including a health professional's medical certification; submit in person, by email, or by fax. Present the card to the driver each trip a support person travels; one rides free (the person can change). Renew every 3 years.
+
+--- prog_barrie_attendant_card (Barrie Transit Attendant Card)
+  program_id: prog_barrie_attendant_card
+  name: Barrie Transit Attendant Card
+  short_name: Barrie Attendant Card
+  plain_language_summary: If someone with a disability can't use Barrie Transit on their own and needs an attendant with them, this photo card lets one attendant (age 12+) travel free while the rider pays their own fare.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: City of Barrie (Barrie Transit)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A disability such that you cannot use conventional Barrie Transit independently and need an attendant to accompany you. The attendant must be 12 or older.
+  typical_annual_value_notes: One attendant travels free with the cardholder; the rider pays their own fare. Obtained via the Attendant Card application.
+  application_lifecycle: one_time
+  overview_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
+  eligibility_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
+  apply_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. The city page does not state a card fee, validity period, or whether a health-professional certification is required — verify on the application form on the next refresh pass. Attendant must be 12+.
+  action_url: https://www.barrie.ca/media/6396
+  program_mechanics: Complete the Attendant Card application form and submit by mail, fax, email, or in person at the transit terminal. One attendant (12+) then travels free with the cardholder, who pays their own fare.
+
+--- prog_simcoe_linx_support_person (Simcoe County LINX Support Person Card)
+  program_id: prog_simcoe_linx_support_person
+  name: Simcoe County LINX Support Person Card
+  short_name: LINX Support Person
+  plain_language_summary: If someone can't travel independently on Simcoe County's LINX transit because of a disability, this free card lets one support person ride free on both LINX conventional and specialized service.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Transit Department
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A disability such that you cannot travel independently on conventional or specialized transit; the application is completed by a regulated health-care professional (physician, nurse practitioner, psychologist, physiotherapist, occupational therapist, and others).
+  typical_annual_value_notes: Support person travels free on LINX conventional and specialized service; the rider pays their own fare. First card free; free replacement for a damaged card.
+  application_lifecycle: one_time
+  overview_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
+  eligibility_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
+  apply_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. Applies to both LINX conventional and specialized service. Submit to the County Transit Department (1110 Highway 26, Midhurst) or call 705-735-6901.
+  action_url: https://simcoe.ca/wp-content/uploads/2023/12/LINX-Support-Person-Application.pdf
+  program_mechanics: A regulated health-care professional completes the application certifying the need; submit to the County Transit Department. The card covers a support person free on both conventional and specialized LINX; the rider pays their own fare.
+
+--- prog_go_support_person (GO Transit Support Person Designation)
+  program_id: prog_go_support_person
+  name: GO Transit Support Person Designation
+  short_name: GO Support Person
+  plain_language_summary: On GO Transit, one support person travels free with you while you pay your own fare. You set it up at any staffed GO station by showing an Access 2 card, a CNIB card, or another transit agency’s support-person card — staff add a Support Person sticker to your PRESTO.
+  jurisdiction: provincial_on
+  administering_body: Metrolinx (GO Transit)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Any disability where you need a support person. No separate medical form — you show an accepted credential (Access 2 card, CNIB card, or another transit agency’s support-person card such as the TTC’s) to get the Metrolinx Support Person designation.
+  typical_annual_value_notes: One support person travels free on GO Transit; you pay your own fare. Set up as a Support Person sticker on your PRESTO card at any staffed GO station by showing an Access 2 card, a CNIB card, or another agency’s support-person card. Additional companions pay.
+  application_lifecycle: one_time
+  overview_url: https://www.metrolinx.com/en/about-us/accessibility/support-person-policy
+  eligibility_url: https://www.metrolinx.com/en/about-us/accessibility/support-person-policy
+  apply_url: https://www.metrolinx.com/en/about-us/accessibility/support-person-policy
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards) — see int_aoda_support_person_transit_universal. Obtained in person at a staffed GO station; the designation belongs to the rider (the support person can change). Accepted proof: Access 2 card, CNIB card, or another transit agency’s support-person card (e.g. TTC). See int_go_support_person_via_credential.
+  program_mechanics: Visit any staffed GO/Metrolinx station and show an accepted credential (Access 2 card, CNIB card, or another agency’s support-person card). Staff apply a Support Person sticker to your PRESTO pass. One support person then travels free with you; extra companions pay.
+
 
 ==============================================================================
 REQUIREMENTS
@@ -7445,7 +7579,7 @@ EVIDENCE TYPES
 PROGRAM × REQUIREMENT × EVIDENCE JOINS
 ==============================================================================
 
-# joins (616 rows)
+# joins (619 rows)
 
 --- prog_dtc
   program_id: prog_dtc
@@ -13636,12 +13770,42 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS
   confidence: high
   notes: Waived if a CNIB ID card photocopy is provided instead of Section C.
 
+--- prog_hsr_support_person
+  program_id: prog_hsr_support_person
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: HSR ATS Support Person application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_oakville_support_person
+  program_id: prog_oakville_support_person
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Oakville Transit Support Person ID Card application
+  submission_stage: initial_application
+  confidence: high
+
+--- prog_simcoe_linx_support_person
+  program_id: prog_simcoe_linx_support_person
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  where_submitted: Simcoe County LINX Support Person application
+  submission_stage: initial_application
+  confidence: high
+
 
 ==============================================================================
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (98 rows)
+# interactions (100 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -14949,6 +15113,32 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-08-05
   confidence: high
   notes: Structural determination (a discount is not a countable resource under social-assistance income/asset rules), not an explicit statement in the Access 2 materials. Surfaces Access 2 as a safe, no-risk benefit for families worried about the ODSP cliff.
+
+--- int_aoda_support_person_transit_universal (A support person rides free on any Ontario transit (AODA))
+  interaction_id: int_aoda_support_person_transit_universal
+  name: A support person rides free on any Ontario transit (AODA)
+  description: Under the AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards), every Ontario conventional and specialized transit provider must let a support person accompanying a person with a disability travel free of charge; the person with the disability pays their own fare. Administration varies: some systems issue a support-person/attendant card you apply for (Hamilton HSR, Oakville, Barrie, Simcoe LINX, TTC, York YRT); GO/Metrolinx adds a Support Person sticker to the PRESTO card (shown via an Access 2 or CNIB card); some (MiWay in Mississauga, Brampton Transit) apply it automatically — just tell the operator. No income test; does not affect other benefits.
+  programs_involved: prog_hsr_support_person|prog_oakville_support_person|prog_barrie_attendant_card|prog_simcoe_linx_support_person|prog_go_support_person|prog_ttc_support_person_card|prog_york_yrt_support_person_card
+  kind: eligibility_rule
+  trigger: A person with a disability who needs a support person to travel uses any Ontario transit
+  consequence: One accompanying support person travels free; the person with the disability pays their own fare
+  source_url: https://www.metrolinx.com/en/about-us/accessibility/support-person-policy
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Universal AODA entitlement stated once at the provincial level so answers never under-claim it, including for areas we have not onboarded. Where a system issues a card, that card is a separate program row.
+
+--- int_go_support_person_via_credential (GO support-person designation obtained via an existing disability credential)
+  interaction_id: int_go_support_person_via_credential
+  name: GO support-person designation obtained via an existing disability credential
+  description: The GO Transit / Metrolinx Support Person designation is obtained not with a medical form but by showing an existing disability credential — an Access 2 card (Easter Seals), a CNIB card, or another transit agency’s support-person card (e.g. the TTC Support Person Assistance Card) — at a staffed GO station, where staff add a Support Person sticker to the rider’s PRESTO.
+  programs_involved: prog_go_support_person|prog_access2|prog_ttc_support_person_card
+  kind: evidence_reuse
+  trigger: Rider already holds an Access 2 card, a CNIB card, or another transit agency’s support-person card
+  consequence: GO/Metrolinx applies the Support Person sticker to the rider’s PRESTO with no separate medical certification
+  source_url: https://www.metrolinx.com/en/about-us/accessibility/support-person-policy
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: A useful multi-hop: getting an Access 2 card (or already having a TTC/CNIB card) unlocks the GO support-person benefit with no extra paperwork.
 
 
 ==============================================================================

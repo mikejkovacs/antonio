@@ -615,3 +615,6 @@ prog_innisfil_fair,req_financial_eligibility,et_financial_disclosure_documents,t
 prog_oro_medonte_rec_assist,req_proof_of_municipal_residency,et_proof_of_residency_document,true,false,,,,,,,,high,Oro-Medonte resident.
 prog_oro_medonte_rec_assist,req_financial_eligibility,et_financial_disclosure_documents,true,true,,,,,,,,high,Income/need documentation submitted to We Are The Villagers.
 prog_access2,req_access2_support_person_need,et_access2_section_c,true,true,,,,,,Access 2 Card Application — Section C,initial_application,high,Waived if a CNIB ID card photocopy is provided instead of Section C.
+prog_hsr_support_person,req_proof_of_health_related_need,et_health_professional_disability_letter,true,true,,,,,,HSR ATS Support Person application,initial_application,high,
+prog_oakville_support_person,req_proof_of_health_related_need,et_health_professional_disability_letter,true,true,,,,,,Oakville Transit Support Person ID Card application,initial_application,high,
+prog_simcoe_linx_support_person,req_proof_of_health_related_need,et_health_professional_disability_letter,true,true,,,,,,Simcoe County LINX Support Person application,initial_application,high,
