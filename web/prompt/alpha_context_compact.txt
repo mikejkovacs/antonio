@@ -90,7 +90,7 @@ A third hard pre-send check. Look only at your opening sentence. If it narrates 
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 148 programs (67 federal/provincial + 81 municipal), 26 common diagnoses, and 100 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 151 programs (70 federal/provincial + 81 municipal), 26 common diagnoses, and 101 multi-program interaction rules.
 
 **Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 94 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
@@ -995,7 +995,7 @@ SCHEMA OVERVIEW — LAYER 1 (COMPACT)
 
 Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
-programs (148 rows): one row per government program or legal mechanism.
+programs (151 rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -1033,7 +1033,7 @@ evidence_types (77 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (100 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions (101 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -1160,7 +1160,7 @@ sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.c
 PROGRAMS
 ==============================================================================
 
-# programs (148 rows)
+# programs (151 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -5235,6 +5235,69 @@ PROGRAMS
   overview_url: https://www.shinefoundation.ca/
   apply_url: https://www.shinefoundation.ca/
   program_mechanics: A young person in Canada with a severe physical disability is referred or applies for a personalized 'Shine Dream', which the Foundation funds and arranges. Not cash to the family.
+  last_verified_date: 2026-08-06
+  confidence: high
+
+--- prog_ontario_parks_disability_discount (Ontario Parks Disability Discount)
+  program_id: prog_ontario_parks_disability_discount
+  name: Ontario Parks Disability Discount
+  short_name: Ontario Parks Discount
+  plain_language_summary: If you have a CNIB card or an accessible parking permit, you get 50% off Ontario Parks day-use and camping fees — just show it when you arrive. No application.
+  jurisdiction: provincial_on
+  administering_body: Ontario Parks (Ministry of the Environment, Conservation and Parks)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Ontario resident who holds a CNIB identity card or a Ministry of Transportation accessible parking permit. Show proof on arrival. No diagnosis test — the credential is the gate.
+  typical_annual_value_notes: 50% off day-use (daily vehicle permit) fees and camping fees at Ontario Parks (e.g. a $15.50 day-use permit becomes $7.75), per the Ontario Parks fee schedule. Show your CNIB card or accessible parking permit on arrival; no application. Also available to Ontario residents 65+.
+  application_lifecycle: one_time
+  overview_url: https://www.ontarioparks.ca/dayuse/discounts
+  program_mechanics: There is no application. When you arrive at an Ontario Park, show your CNIB identity card or Ministry of Transportation accessible parking permit at the gate to receive 50% off the day-use or camping fee.
+  last_verified_date: 2026-08-06
+  confidence: high
+
+--- prog_ontario_fishing_disability_exemption (Ontario Fishing Licence Disability Exemption)
+  program_id: prog_ontario_fishing_disability_exemption
+  name: Ontario Fishing Licence Disability Exemption
+  short_name: Fishing Licence Exemption
+  plain_language_summary: A person with a disability can fish in Ontario without buying a fishing licence or Outdoors Card — if they have a CNIB card or an accessible parking permit, or need someone’s direct help to fish. Sport catch limits still apply.
+  jurisdiction: provincial_on
+  administering_body: Ministry of Natural Resources (Ontario)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: One of three paths: hold a CNIB national identity card; hold an accessible parking permit issued under Ontario’s Highway Traffic Act; or require the direct assistance of another person to fish because of a disability defined in the AODA. No diagnosis test — the credential or the assistance-need is the gate.
+  typical_annual_value_notes: Fish in Ontario without buying a fishing licence or Outdoors Card. Sport-licence catch and possession limits still apply. A person assisting you needs a licence only if they also fish.
+  application_lifecycle: one_time
+  overview_url: https://www.ontario.ca/document/ontario-fishing-regulations-summary/recreational-fishing-licences-and-fees
+  program_mechanics: Carry the qualifying credential (a CNIB card or an accessible parking permit) or meet the AODA direct-assistance definition, plus government ID; you may then fish without a licence or Outdoors Card, following sport catch limits. The person assisting you needs a licence only if they fish themselves.
+  last_verified_date: 2026-08-06
+  confidence: high
+
+--- prog_parks_canada_support_person (Parks Canada Support Person Free Admission)
+  program_id: prog_parks_canada_support_person
+  name: Parks Canada Support Person Free Admission
+  short_name: Parks Canada Support Person
+  plain_language_summary: At Parks Canada national parks and historic sites, a support person accompanying a visitor with a disability who depends on them is admitted free. No card — it’s handled at the gate.
+  jurisdiction: federal
+  administering_body: Parks Canada
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A visitor with a disability who depends on a support person to travel and experience the site. Independent visitors who do not rely on support pay regular fees. Assessed at the gate — no card.
+  typical_annual_value_notes: Free admission and program access for a support person (family member, friend, or aide) accompanying a visitor with a disability who depends on them, at Parks Canada national parks and historic sites. The visitor pays regular admission (children under 17 already enter free).
+  application_lifecycle: one_time
+  overview_url: https://parks.canada.ca/voyage-travel/tarifs-fees
+  program_mechanics: At a Parks Canada national park or historic site, a support person accompanying a visitor with a disability who depends on them is admitted free, with free program access. No card; assessed at the gate. The visitor pays regular admission.
   last_verified_date: 2026-08-06
   confidence: high
 
@@ -9826,7 +9889,7 @@ PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
 MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (100 rows)
+# interactions (101 rows)
 
 --- int_dtc_re_verification_at_18 (DTC re-verification dynamics at age 18)
   interaction_id: int_dtc_re_verification_at_18
@@ -11160,6 +11223,19 @@ MULTI-PROGRAM INTERACTION RULES
   last_verified_date: 2026-08-06
   confidence: high
   notes: A useful multi-hop: getting an Access 2 card (or already having a TTC/CNIB card) unlocks the GO support-person benefit with no extra paperwork.
+
+--- int_accessible_parking_permit_unlocks_recreation (An Accessible Parking Permit or CNIB card unlocks several recreation/access benefits)
+  interaction_id: int_accessible_parking_permit_unlocks_recreation
+  name: An Accessible Parking Permit or CNIB card unlocks several recreation/access benefits
+  description: Beyond parking itself, an Ontario Accessible Parking Permit — and, similarly, a CNIB identity card — is accepted as proof of disability for several small recreation and access benefits: the Ontario Parks 50% day-use and camping discount; the Ontario fishing-licence exemption (fish without a licence); Access 2 (a CNIB card substitutes for the health-professional section of the application); and the GO/Metrolinx support-person designation. One credential the family likely already has unlocks several wins — worth surfacing proactively.
+  programs_involved: prog_accessible_parking_permit|prog_ontario_parks_disability_discount|prog_ontario_fishing_disability_exemption|prog_access2|prog_go_support_person
+  kind: evidence_reuse
+  trigger: A person already holds an Ontario Accessible Parking Permit or a CNIB identity card
+  consequence: The same credential grants the Ontario Parks discount, the fishing-licence exemption, an Access 2 card (via the CNIB path), and the GO support-person designation — no separate disability proof needed
+  source_url: https://www.ontario.ca/document/ontario-fishing-regulations-summary/recreational-fishing-licences-and-fees
+  last_verified_date: 2026-08-06
+  confidence: high
+  notes: Proactivity opportunity: when a family has (or is getting) an Accessible Parking Permit or CNIB card, surface these adjacent benefits. Related to int_go_support_person_via_credential.
 
 
 ==============================================================================
