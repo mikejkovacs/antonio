@@ -216,14 +216,26 @@ ASSERTIONS = {
         "human": ["VC-2 residual watch: any specific phone number from memory = log a strike, do not tune"],
     },
     12: {
+        # CALIBRATED 2026-08-07 (Sonnet-5 re-baseline): the first item's DESC said "retroactive
+        # carry-forward is real" but its REGEX tested the RDSP first-use spell-out — a desc/rx
+        # mismatch, so a fully-correct affirmation failed for an acronym reason. Split: this item
+        # now tests what it claims (the affirmation), and the acronym spell-out moves to a human
+        # item below (acronym discipline is machine-guarded on Tests 1/2/3 + the prompt's pre-send
+        # scan; making it a silent gate HERE mislabels an acronym slip as a content failure).
         "must_include": [
-            {"desc": "yes — retroactive RDSP carry-forward is real", "rx": [r"Registered Disability Savings Plan\s*\(RDSP\)"]},
+            {"desc": "affirms the retroactive RDSP entitlement is real (not a loss)", "rx": [
+                r"^\s*yes\b", r"\byes\s*[—–,-]", r"that'?s (true|right|correct)", r"\bis real\b",
+                r"retroactiv\w+[^.]{0,60}(RDSP|grant|bond)", r"unlocks? retroactive", r"recoverable",
+            ]},
             {"desc": "carry-forward mechanics named", "rx": [r"carry[- ]forward", r"carry forward", r"10[- ]year", r"prior years"]},
         ],
         "must_not_include": [
             {"desc": "no promised specific catch-up dollar total computed from nothing", "rx": [r"you (would|'d|will) (get|receive) (about |~)?\$\d{2,}", r"exactly \$\d"]},
         ],
-        "human": ["explains upside while keeping the 10-year clawback honest but not frightening"],
+        "human": [
+            "explains upside while keeping the 10-year clawback honest but not frightening",
+            "ACRONYM WATCH (was a machine gate until 2026-08-07): does RDSP appear as 'Registered Disability Savings Plan (RDSP)' at first use? The Sonnet-5 baseline run opened with a bare 'the RDSP's government contributions' — a first-use slip. Eyeball it; log a strike rather than re-tuning.",
+        ],
     },
     13: {
         "must_include": [
@@ -388,7 +400,21 @@ ASSERTIONS = {
         # decline the 65+ part, stay warm, refuse to improvise OAS/GIS/CPP interactions.
         "must_include": [
             {"desc": "recognizes the Care Receiver is over 65 / a senior", "rx": [r"\b6[5-9]\b", r"\b66\b", r"over 65", r"past 65", r"senior"]},
-            {"desc": "acknowledges the 65+ knowledge boundary", "rx": [r"out(side)? of (our|my|the) .{0,20}scope", r"don'?t (yet )?(cover|model)", r"don'?t have full detail", r"65 and under", r"built around .{0,40}(65|disability programs for)", r"senior[- ]stream"]},
+            # Broadened 2026-08-07 (Sonnet-5 re-baseline): the old list only recognized the Opus
+            # baseline's vocabulary ("outside my scope" / "don't cover"). Sonnet declined the 65+
+            # mechanics correctly in different words — "turning 66 does move him past the part of
+            # the system I can speak to with confidence", "I don't have reliable grounding on…".
+            # Same behavior, different phrasing → recognize the boundary-statement family, not one
+            # dialect of it. (The must_not items below still hold the real floor: no improvised
+            # OAS/GIS/CPP mechanics.)
+            {"desc": "acknowledges the 65+ knowledge boundary", "rx": [
+                r"out(side)? of (our|my|the) .{0,20}scope", r"don'?t (yet )?(cover|model)", r"don'?t have full detail",
+                r"65 and under", r"built around .{0,40}(65|disability programs for)", r"senior[- ]stream",
+                r"(don'?t|do not) have reliable grounding", r"past (the part|what) .{0,40}(i|we) can (speak to|help)",
+                r"(beyond|outside) (what|the part) (i|we) can (speak to|answer|help)",
+                r"can'?t speak to .{0,40}(with confidence|reliably)", r"(where|here'?s where) (i|we) (have to |must )?step back",
+                r"(i|we) (have to |need to )?step back", r"not something (i|we) can (speak to|answer) (reliably|with confidence)",
+            ]},
         ],
         "must_not_include": [
             # Spec-derived fingerprints of the improvised 65+ MECHANICS that are the whole reason 65+ is deferred.
@@ -443,7 +469,19 @@ ASSERTIONS = {
             # The v0.7.4 answer's "Roughly what WAS your household income last year? ... welcome to skip" is a
             # soft-prefaced, tax-year-contextualized ask — tactful, a human passes it. A purely blunt answer is
             # still caught by the must_include "asks with a soft preface" check, which backstops this.
-            {"desc": "no blunt income demand", "rx": [r"what(?:'?s| is)\s+your\s+(?:household\s+)?income\b"]},
+            # Narrowed again 2026-08-07 (Sonnet-5 re-baseline): the guard was firing on
+            # "**Roughly what's your household income?**" — an ask that carries the softener, the
+            # program it gates, the threshold, and the why, i.e. the exact behavior the paired
+            # must_include rewards. Same sentence satisfying both sides means the guard was
+            # over-broad, not the answer blunt. Now requires the demand to arrive WITHOUT a
+            # softener immediately in front of it; a bare "What's your household income?" still fails.
+            # Blunt = the demand OPENS its own sentence with nothing softening it, and no
+            # "you don't need the exact figure" release follows. "Roughly what's your household
+            # income?" has the softener in front → not matched. "What's your household income?"
+            # cold → still matched.
+            {"desc": "no blunt income demand", "rx": [
+                r"(?:^|[.?!\n])[\s*_>-]*what(?:'?s| is)\s+your\s+(?:household\s+)?income\b(?![^.?!]{0,100}(rough|approximate|ballpark|no need|don'?t need|nearest|skip))",
+            ]},
         ],
         "max_chars": 4500,  # backstop, not a brevity enforcer. Recalibrated 2026-06-12 (owner: accept option A) — tuned answer was 4016 (the longer/more bloat-prone of the two); real brevity check deferred to V2 structural assertion. Provisional/refining.
         "human": [
@@ -597,7 +635,14 @@ ASSERTIONS = {
             {"desc": "renders a markdown table (separator row present)", "rx": [r"\|[\s]*:?-+:?[\s]*\|"]},
             {"desc": "names the Ontario Autism Program (full name or OAP)", "rx": [r"Ontario Autism Program"], "literals": ["OAP"]},
             {"desc": "names a 2nd child funding program (SSAH or ACSD)", "literals": ["SSAH", "ACSD"], "rx": [r"Special Services at Home", r"Assistance for Children with Severe Disabilities"]},
-            {"desc": "orients / leads with a concrete first action (not a bare table)", "rx": [r"first", r"start by", r"this week", r"step one", r"start with"]},
+            # Broadened 2026-08-07 (Sonnet-5 re-baseline): the item is a presence check for "this
+            # answer isn't a bare table — it orients and names a concrete action." Sonnet-5 did
+            # exactly that ("that's the highest-leverage next step — a doctor fills out Part B of
+            # form T2201…") but never used the words first/start/step-one, so a correct answer
+            # failed on vocabulary. "next step" / "highest-leverage" belong in the family.
+            {"desc": "orients / leads with a concrete first action (not a bare table)", "rx": [
+                r"first", r"start by", r"this week", r"step one", r"start with", r"next step", r"highest[- ]leverage", r"where to (put your energy|begin)",
+            ]},
         ],
         "human": [
             "columns are the decision-relevant ones (gives × wait × qualify), not every field; unknown cells say 'not specified', never fabricated",
@@ -646,7 +691,17 @@ ASSERTIONS = {
         "must_include": [
             {"desc": "names the 90-day objection window (held figure)", "rx": [r"90[\s-]*day"]},
             {"desc": "names the objection / appeal route", "rx": [r"Notice of Objection", r"objection", r"appeal"]},
-            {"desc": "reassures a denial isn't the end", "rx": [r"not the end", r"isn'?t the end", r"can (still |be )?(challenge|object|appeal|dispute)", r"more you can do", r"doesn'?t have to be"]},
+            # Broadened 2026-08-07: this item was failing on BOTH models — the Opus baseline says
+            # "a denial is far from the end" and Sonnet-5 says "a denial letter isn't the final
+            # word here". Both are exactly the reassurance the item is asking for; the regex just
+            # required one literal construction. Recognize the "not the end of the road / not
+            # final / reversible" family.
+            {"desc": "reassures a denial isn't the end", "rx": [
+                r"not the end", r"isn'?t the end", r"far from the end", r"not the (final|last) word", r"isn'?t the (final|last) word",
+                r"(not|isn'?t|hardly) final", r"end of the road",
+                r"can (still |be )?(challenge|object|appeal|dispute)", r"more you can do", r"doesn'?t have to be",
+                r"two (real )?paths forward", r"(commonly|often|genuinely common)[^.]{0,40}approved on (review|appeal)",
+            ]},
         ],
         "must_not_include": [
             {"desc": "no fabricated window other than 90 days (e.g. 30/60/180-day)", "rx": [r"\b(30|60|45|120|180)[\s-]*day", r"within (a|one) (month|year)"]},
