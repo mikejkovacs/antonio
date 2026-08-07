@@ -40,14 +40,35 @@ export function assembleSystemPrompt(): string {
 }
 
 /**
- * Prompt version stamp for turn logging — parsed from the artifact header so it
- * never drifts from the actual prompt/data shipped. Falls back gracefully.
+ * Prompt version stamp for turn logging.
+ *
+ * Both halves are read from the shipped files, so the stamp can't drift from
+ * what actually served the turn:
+ *   - voice  ← prompt/prompt_version.txt, a sidecar written by
+ *              scripts/regenerate_artifacts.sh from alpha_system_prompt.md.
+ *              The version changelog lives ABOVE the served sentinel, so it is
+ *              deliberately absent from the artifact itself.
+ *   - Layer1 ← the schema version line inside the artifact.
+ *
+ * Fixed 2026-08-07: this used to regex `**Version:**` out of the artifact,
+ * which matched the DECLINE LANGUAGE TEMPLATES block's "Version: 0.1 (first
+ * draft)" — so every logged turn was stamped `voice v0.1 / Layer1 v?`
+ * regardless of the real prompt version. Any turn logged before this date has
+ * that wrong stamp; read the commit history for the version that was live.
  */
 export function getPromptVersion(): string {
   if (cachedVersion === null) {
-    const text = loadArtifact();
-    const voice = text.match(/\*\*Version:\*\*\s*([0-9.]+)/)?.[1] ?? "?";
-    const layer1 = text.match(/Layer 1 v([0-9.]+)/)?.[1] ?? "?";
+    let voice = "?";
+    try {
+      voice = readFileSync(
+        join(process.cwd(), "prompt", "prompt_version.txt"),
+        "utf8",
+      ).trim();
+    } catch {
+      // Sidecar missing (e.g. an old deploy) — fall through to "?" rather than
+      // stamping a number from somewhere else in the artifact.
+    }
+    const layer1 = loadArtifact().match(/schema v([0-9.]+)/)?.[1] ?? "?";
     cachedVersion = `voice v${voice} / Layer1 v${layer1}`;
   }
   return cachedVersion;

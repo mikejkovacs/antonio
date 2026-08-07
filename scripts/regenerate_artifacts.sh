@@ -8,6 +8,7 @@
 #     views/requirement_evidence_matrix.csv   (build_views.py)
 #     alpha_context_compact.txt               (build_alpha_context.py --mode=compact)
 #     web/prompt/alpha_context_compact.txt     (copy of the above — what the web app consumes)
+#     web/prompt/prompt_version.txt           (the live prompt version, for the Neon turn log)
 #     alpha_context_full.txt                  (build_alpha_context.py --mode=full)
 set -e
 cd "$(dirname "$0")/.."
@@ -17,9 +18,25 @@ python3 scripts/build_alpha_context.py --mode=compact > alpha_context_compact.tx
 cp alpha_context_compact.txt web/prompt/alpha_context_compact.txt
 python3 scripts/build_alpha_context.py --mode=full > alpha_context_full.txt
 
+# Prompt-version sidecar for the turn log. The version changelog lives ABOVE the
+# served sentinel in alpha_system_prompt.md, so it is deliberately not in the
+# artifact the model sees — which meant web/lib/context.ts had nothing real to
+# parse and was silently stamping every Neon row with the DECLINE MAP's
+# "Version: 0.1 (first draft)". This writes the true live version beside the
+# artifact instead. It is a sidecar, never part of the served prompt: changing
+# it costs no golden run (memory: store-only-vs-served-gate).
+python3 - <<'PY' > web/prompt/prompt_version.txt
+import re, pathlib
+text = pathlib.Path("alpha_system_prompt.md").read_text(encoding="utf-8")
+m = re.search(r"^\*\*Version:\*\*\s*([0-9][0-9.]*)", text, re.M)
+if not m:
+    raise SystemExit("no **Version:** line found in alpha_system_prompt.md")
+print(m.group(1), end="")
+PY
+
 # Coverage-prose sync guard: abort (set -e) if the hand-written area lists / Scope counts in
 # alpha_system_prompt.md + the build_alpha_context.py schema summary drifted from data/.
 # (memory: prompt-coverage-sync — the silent partial-update miss that shipped York one unit behind.)
 python3 scripts/check_coverage_sync.py
 
-echo "Regenerated: views/*.csv, alpha_context_compact.txt, web/prompt/alpha_context_compact.txt, alpha_context_full.txt"
+echo "Regenerated: views/*.csv, alpha_context_compact.txt, web/prompt/alpha_context_compact.txt, web/prompt/prompt_version.txt, alpha_context_full.txt"

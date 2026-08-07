@@ -6,7 +6,9 @@ import { getWarmerState, recordWarmPing } from "@/lib/db";
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
-const MODEL = "claude-opus-4-8";
+// MUST match /api/chat's model — the warm call refreshes the SAME cache entry
+// real turns read, and cache entries are model-scoped.
+const MODEL = "claude-sonnet-5";
 
 /**
  * Cache keep-alive. A scheduled external pinger (cron-job.org) hits this every

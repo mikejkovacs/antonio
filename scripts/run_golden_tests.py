@@ -59,8 +59,26 @@ except ImportError:
 CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
 RESULTS_PATH = ROOT / "golden_test_results.json"
 
-MODEL = "claude-opus-4-8"
-MAX_TOKENS = 8192
+# Kept in lockstep with web/app/api/chat/route.ts (same model, same max tokens,
+# same thinking mode) — the clean-eval rule: grade the exact configuration that
+# serves real caregivers. `thinking` is left unset on both sides, which is
+# adaptive on claude-sonnet-5.
+MODEL = "claude-sonnet-5"
+MAX_TOKENS = 16000
+
+# Per-model rates ($/M tokens, input/output) for the run-cost estimate. This
+# used to hardcode the Opus rates, which silently overstated every non-Opus run
+# by ~2x. The dashboard is still the source of truth; this is a sanity check.
+PRICING = {
+    # Sonnet 5 intro pricing ($2/$10) runs through 2026-08-31, then $3/$15.
+    "claude-sonnet-5": (2.0, 10.0),
+    "claude-sonnet-4-6": (3.0, 15.0),
+    "claude-opus-4-8": (5.0, 25.0),
+    "claude-opus-4-7": (5.0, 25.0),
+    "claude-opus-5": (5.0, 25.0),
+    "claude-haiku-4-5": (1.0, 5.0),
+}
+FALLBACK_PRICING = (5.0, 25.0)  # unknown model → assume Opus-tier, i.e. don't under-quote
 
 
 def cached_system(system_prompt: str):
@@ -278,15 +296,18 @@ def main():
     total_out = sum(r.get("output_tokens", 0) for r in results)
     total_cr = sum(r.get("cache_read_input_tokens", 0) for r in results)
     total_cw = sum(r.get("cache_creation_input_tokens", 0) for r in results)
-    # Rough cost estimate (project effective rates: ~$5/M input base, cache write 1.25x,
-    # cache read 0.1x, output ~$25/M). The dashboard is the source of truth.
-    BASE_IN, OUT = 5.0 / 1e6, 25.0 / 1e6
+    # Rough cost estimate at THIS run's model rates (cache write 1.25x, cache read 0.1x).
+    # The dashboard is the source of truth.
+    in_rate, out_rate = PRICING.get(MODEL, FALLBACK_PRICING)
+    known = MODEL in PRICING
+    BASE_IN, OUT = in_rate / 1e6, out_rate / 1e6
     est = total_in * BASE_IN + total_cw * BASE_IN * 1.25 + total_cr * BASE_IN * 0.10 + total_out * OUT
+    rate_note = f"{MODEL} @ ${in_rate:g}/${out_rate:g} per M" + ("" if known else ", ASSUMED — model not in PRICING")
     sys.stderr.write(
         f"\nSummary: {n_ok} responses, {n_err} errors. "
         f"Tokens: {total_in:,} in / {total_out:,} out / cache {total_cr:,} read + {total_cw:,} write.\n"
         f"Cache hit rate: {(100*total_cr/(total_cr+total_cw)) if (total_cr+total_cw) else 0:.0f}% of cacheable input read from cache.\n"
-        f"Rough cost estimate: ${est:.2f}  (dashboard is authoritative)\n"
+        f"Rough cost estimate: ${est:.2f}  ({rate_note}; dashboard is authoritative)\n"
     )
 
 

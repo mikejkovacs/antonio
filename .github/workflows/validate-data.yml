@@ -35,7 +35,7 @@ jobs:
         run: sh scripts/regenerate_artifacts.sh
       - name: Fail if any generated artifact drifted from its source
         run: |
-          if ! git diff --exit-code -- views/ alpha_context_compact.txt alpha_context_full.txt web/prompt/alpha_context_compact.txt; then
+          if ! git diff --exit-code -- views/ alpha_context_compact.txt alpha_context_full.txt web/prompt/alpha_context_compact.txt web/prompt/prompt_version.txt; then
             echo "::error::Generated artifacts are out of sync with data/*.csv. Run 'sh scripts/regenerate_artifacts.sh' and commit the result."
             exit 1
           fi

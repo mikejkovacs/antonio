@@ -4,9 +4,14 @@ import { assembleSystemPrompt, getPromptVersion } from "@/lib/context";
 import { logTurn } from "@/lib/db";
 
 export const runtime = "nodejs";
-export const maxDuration = 60; // Hobby ceiling; worst-case opus latency ~39s. We stream.
+export const maxDuration = 60; // Hobby ceiling; worst-case latency ~39s on opus. We stream.
 
-const MODEL = "claude-opus-4-8";
+// Kept in lockstep with scripts/run_golden_tests.py (same model, same max tokens,
+// same thinking mode) so the golden suite grades the exact configuration that
+// serves real caregivers — the clean-eval rule. Adaptive thinking is the
+// claude-sonnet-5 default when `thinking` is unset, which is what both sides do.
+const MODEL = "claude-sonnet-5";
+const MAX_OUTPUT_TOKENS = 16000;
 
 type ClientMessage = { role: "user" | "assistant"; content: string };
 
@@ -28,7 +33,8 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model: anthropic(MODEL),
-    // The ~212K Layer-1 prefix, marked for prompt caching. The same prefix is
+    maxOutputTokens: MAX_OUTPUT_TOKENS,
+    // The ~233K Layer-1 prefix, marked for prompt caching. The same prefix is
     // sent on every turn for EVERY user (shared, identical prefix), so one
     // person's question keeps it warm for everyone. ttl '1h' (vs the 5m
     // default) means intermittent testers who come back within the hour hit the
