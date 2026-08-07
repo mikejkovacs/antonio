@@ -151,3 +151,23 @@ Sharding changes served bytes ⇒ **golden-gated** (store-only-vs-served rule), 
 | Agentic index+fetch retrieval (D) | The **core** outgrows ~300K (fed/prov depth growth, not geography) — then the same golden-diff harness validates it |
 | Embedding infra | A real fuzzy-matching failure mode shows up in usage logs that the in-context model doesn't already absorb |
 | Prose compression pass (E) | Cheap add-on to any future renderer session; never a blocker |
+
+---
+
+## 9. Layer 2 compatibility (stress-tested 2026-08-07)
+
+Question examined: does the earned-profile future (accounts; "7yo autistic son" stored structurally and always in context) change this decision? **No — it slots in as the third tier of the same cascade, and it strengthens the design. But it imposes one invariant and three amendments.**
+
+**The invariant (write it on the wall): the profile lives *after* the shared prefix, never inside it.** The architecture is a cascade of decreasing sharing — core (everyone) → slice (per area) → **profile (per user, ~0.5–2K distilled facts)** → conversation. Breakpoint matching is hierarchical, so a per-user block after the slice leaves the shared core/slice cache entries intact (optionally give the profile its own breakpoint — a per-user entry for turns 2+; we'd use 3 of 4). The failure mode is anyone interpolating a profile fact into the system prompt or slice: one per-user byte ahead of the breakpoints ⇒ per-user 165K cache entries ⇒ the exact economics that killed per-query retrieval. This is an architectural rule from now, not a Layer-2-era decision.
+
+**Layer 2 strengthens sharding:** locale becomes a stored profile fact. The string matcher (§4.3) — the most heuristic part of this design — demotes to a first-session/anonymous fallback; slice selection for returning users is a profile read, deterministic and sticky.
+
+**The tempting wrong turn, pre-rejected:** a structured profile makes per-user context filtering (option A reborn: "send only programs relevant to this family") look viable, since the situation-extraction problem is gone. Still wrong, twice over: (1) the caseworker value prop is surfacing what the family *didn't* ask (age-18 ahead of that 7-year-old, the unopened RDSP, the unmentioned CCC) — filtering to predicted relevance is the recall trap in its purest form; the model must see every gate and edge and reason over the profile against all of it; (2) a per-user-filtered prefix means per-user cache entries, and sporadic users pay cold-write prices (~$0.50+/session on an 80K prefix) vs the shared warm read ($0.083/turn). Sharing beats personalizing the prefix as long as the shared thing fits in context — which the sharded core+slice always does.
+
+**Amendments adopted into the build spec:**
+1. **Slice-set, not single slice.** Multi-area families are real (care receiver and caregiver in different areas; separated parents; "would we get more in Halton?"). Seam becomes `assembleSystemPrompt(areas: string[])`, slices concatenated in canonical order (~13K each, cacheable). Build it this way from day one.
+2. **Tool-schema stability.** Profile writes will be tool calls; tools render *before* system in the cache order, so tool-set changes invalidate every cache entry org-wide. One-time re-price at Layer 2 launch is fine; design the tool schema stable-first, like the prefix.
+3. **Model constraint noted for the swap:** Sonnet 5 does not support mid-conversation `system`-role messages (Opus 4.8 does). Profile injection = prefix block or user-turn content, never a mid-stream system message. The cascade already complies; future "push a profile update into a live conversation" features must too.
+4. **Profile scope discipline:** the profile is distilled structured facts (~1K). Uploaded documents (the PDF form-help wedge) are conversation-tail content, never merged into the standing profile block — otherwise the per-user tail stops being negligible.
+
+**Unchanged:** nothing in Layer 2 breaks sharding; the revisit trigger remains core growth past ~300K (§8), and the profile cascade carries over unchanged to the agentic-retrieval refinement if that day comes.
