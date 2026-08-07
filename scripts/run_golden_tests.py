@@ -61,10 +61,17 @@ RESULTS_PATH = ROOT / "golden_test_results.json"
 
 # Kept in lockstep with web/app/api/chat/route.ts (same model, same max tokens,
 # same thinking mode) — the clean-eval rule: grade the exact configuration that
-# serves real caregivers. `thinking` is left unset on both sides, which is
-# adaptive on claude-sonnet-5.
+# serves real caregivers.
 MODEL = "claude-sonnet-5"
 MAX_TOKENS = 16000
+
+# Thinking mode. This MUST be stated explicitly rather than left to the model
+# default, because the default FLIPPED between model generations: omitting
+# `thinking` runs WITHOUT thinking on claude-opus-4-8, but runs adaptive
+# thinking on claude-sonnet-5. Leaving it unset silently made every
+# Opus-vs-Sonnet comparison thinking-off vs thinking-on — a confound that cost
+# a full run to notice (2026-08-07). "disabled" | "adaptive".
+THINKING = "disabled"
 
 # Per-model rates ($/M tokens, input/output) for the run-cost estimate. This
 # used to hardcode the Opus rates, which silently overstated every non-Opus run
@@ -87,6 +94,11 @@ def cached_system(system_prompt: str):
     (~10% of input cost) — an ~85% saving. Caching is transparent to generation, so it
     does NOT change model outputs (no eval confound)."""
     return [{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}]
+
+
+def thinking_param():
+    """The `thinking` kwarg for this run. Always sent explicitly — see THINKING."""
+    return {"type": "adaptive"} if THINKING == "adaptive" else {"type": "disabled"}
 
 
 def usage_of(response):
@@ -114,6 +126,7 @@ def parse_args(argv):
     out = None
     model = None
     max_tokens = None
+    thinking = None
     i = 0
     while i < len(argv):
         a = argv[i]
@@ -141,10 +154,16 @@ def parse_args(argv):
         elif a.startswith("--max-tokens="):
             max_tokens = int(a.split("=", 1)[1])
             i += 1
+        elif a == "--thinking" and i + 1 < len(argv):
+            thinking = argv[i + 1]
+            i += 2
+        elif a.startswith("--thinking="):
+            thinking = a.split("=", 1)[1]
+            i += 1
         else:
             sys.stderr.write(f"WARNING: ignoring unrecognized arg: {a}\n")
             i += 1
-    return ids, out, model, max_tokens
+    return ids, out, model, max_tokens, thinking
 
 
 def run_single(client, system_prompt, sc):
@@ -153,6 +172,7 @@ def run_single(client, system_prompt, sc):
     t0 = time.time()
     response = client.messages.create(
         model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt),
+        thinking=thinking_param(),
         messages=[{"role": "user", "content": user_message}],
     )
     duration = time.time() - t0
@@ -167,6 +187,7 @@ def run_single(client, system_prompt, sc):
         "family_context": sc["family_context"], "user_query": sc["user_query"],
         "response": text, "duration_seconds": round(duration, 2),
         **u, "stop_reason": response.stop_reason,
+        "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
     }
 
 
@@ -183,7 +204,8 @@ def run_multi(client, system_prompt, sc):
         messages.append({"role": "user", "content": content})
         t0 = time.time()
         response = client.messages.create(
-            model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt), messages=messages,
+            model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt),
+            thinking=thinking_param(), messages=messages,
         )
         duration = time.time() - t0
         text = "".join(b.text for b in response.content if b.type == "text")
@@ -206,16 +228,22 @@ def run_multi(client, system_prompt, sc):
         "response": turn_records[-1]["response"] if turn_records else "",
         "input_tokens": total_in, "output_tokens": total_out,
         "cache_read_input_tokens": total_cr, "cache_creation_input_tokens": total_cw,
+        "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
     }
 
 
 def main():
-    global MODEL, MAX_TOKENS
-    ids, out, model, max_tokens = parse_args(sys.argv[1:])
+    global MODEL, MAX_TOKENS, THINKING
+    ids, out, model, max_tokens, thinking = parse_args(sys.argv[1:])
     if model is not None:
         MODEL = model
     if max_tokens is not None:
         MAX_TOKENS = max_tokens
+    if thinking is not None:
+        if thinking not in ("adaptive", "disabled"):
+            sys.stderr.write(f"ERROR: --thinking must be 'adaptive' or 'disabled', got {thinking!r}\n")
+            sys.exit(1)
+        THINKING = thinking
 
     scenarios = SCENARIOS
     results_path = RESULTS_PATH
@@ -261,7 +289,8 @@ def main():
             f"(ids {[sc['id'] for sc in scenarios]}) against {MODEL}...\n\n"
         )
     else:
-        sys.stderr.write(f"Running {len(scenarios)} golden tests against {MODEL}...\n\n")
+        sys.stderr.write(f"Running {len(scenarios)} golden tests against {MODEL} "
+                         f"(thinking={THINKING}, max_tokens={MAX_TOKENS})...\n\n")
 
     client = Anthropic(api_key=api_key)
     results = []

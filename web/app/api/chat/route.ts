@@ -8,10 +8,22 @@ export const maxDuration = 60; // Hobby ceiling; worst-case latency ~39s on opus
 
 // Kept in lockstep with scripts/run_golden_tests.py (same model, same max tokens,
 // same thinking mode) so the golden suite grades the exact configuration that
-// serves real caregivers — the clean-eval rule. Adaptive thinking is the
-// claude-sonnet-5 default when `thinking` is unset, which is what both sides do.
+// serves real caregivers — the clean-eval rule.
 const MODEL = "claude-sonnet-5";
 const MAX_OUTPUT_TOKENS = 16000;
+
+// Thinking is OFF, stated explicitly. Two reasons it must never be left to the
+// model default:
+//   1. The default FLIPPED between generations — omitting `thinking` meant OFF
+//      on claude-opus-4-8 but ADAPTIVE on claude-sonnet-5. Leaving it unset is
+//      what silently turned thinking on during the swap.
+//   2. With adaptive thinking on, ~70% of output tokens were private reasoning
+//      and 5 of 48 golden calls ran past this route's 60s maxDuration — which
+//      kills the function mid-stream, truncating the answer AND skipping the
+//      onFinish log write. Measured 2026-08-07.
+// Thinking-off was validated on the full golden suite: 38/44 machine (best of
+// any run), proactivity + discovery canaries intact, median latency 14.6s.
+const THINKING = { type: "disabled" } as const;
 
 type ClientMessage = { role: "user" | "assistant"; content: string };
 
@@ -47,6 +59,7 @@ export async function POST(req: Request) {
         anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } },
       },
     },
+    providerOptions: { anthropic: { thinking: THINKING } },
     messages: messages as ModelMessage[],
     onFinish: async ({ text, usage, providerMetadata }) => {
       const cacheWrite = providerMetadata?.anthropic?.cacheCreationInputTokens;

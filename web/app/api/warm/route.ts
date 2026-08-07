@@ -62,6 +62,7 @@ export async function GET(req: Request) {
         },
       },
       messages: [{ role: "user", content: "warm" }],
+      providerOptions: { anthropic: { thinking: { type: "disabled" } } },
       maxOutputTokens: 1,
     });
 
