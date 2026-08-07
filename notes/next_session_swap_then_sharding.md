@@ -10,6 +10,8 @@
 
 *Paste from here.*
 
+**Operate autonomously end-to-end.** Execute the whole session without checking in; the ONLY stop points are (1) the paid golden run (spend estimate + go-ahead first), (2) the production push (confirm what goes live), (3) a genuine judgment fork. Everything else — edits, regeneration, validation, local commits — just do. **Ground truth is the repo + project memory, not this prompt:** ground yourself first, and wherever current repo/memory state disagrees with an instruction here, the repo wins — this handoff was written before you ran.
+
 You're picking up **Antonio**. Job: make the already-validated `claude-sonnet-5` swap **clean**, then execute it. Capability is proven (memory `sonnet5-solo-golden-eval`: 0 reasoning regressions on the full 44, canaries #3/#7/#28 pass; artifact `golden_test_results_sonnet5.json`); what remains is style-tuning + re-baseline + swap. **Timebox the style work — if it drags past one session, ship the swap with the best prompt you have and log residuals to the roadmap. Sharding (Sessions 2–3) must not queue behind style-tuning.**
 
 Ground yourself: memories `sonnet5-solo-golden-eval`, `answer-design-thread`, `pre-send-check-over-prose`, `prompt-iteration-ceiling` (three-strikes log governs tuning), `opus-48-default-model`, `feedback-clean-eval-loop`, `golden-run-cost-forecasting`. Files: `alpha_system_prompt.md` (live v0.9.1), `notes/answer_design.md`, `scripts/golden_assertions.py`, `golden_test_results_sonnet5.json` (the 9 machine-fails), `scripts/run_golden_tests.py`.
@@ -20,7 +22,7 @@ Ground yourself: memories `sonnet5-solo-golden-eval`, `answer-design-thread`, `p
 3. **Regenerate + verify:** `./regenerate_artifacts.sh` (final step, per `data-integrity-guard`); `git diff` shows the compact artifact changed → **served change → golden-gated**.
 4. **Re-baseline run (STOP POINT — paid):** estimate ≈ **$6 at Sonnet intro pricing** (full 44, warm-cached), get go-ahead, then `python3 scripts/run_golden_tests.py --model claude-sonnet-5 --max-tokens 16000` → grade with the two-gate method (machine floor + manual read vs the Opus baseline). **Bar: 0 content regressions; the 6 style fails resolved or explicitly accepted.** This run becomes the new standing baseline → write it to `golden_test_results.json` (clean-eval rule: one source of truth).
 5. **Production swap (STOP POINT — push):** grep the repo for `claude-opus-4-8` and classify each hit (caller vs doc/baseline): the web chat route model constant, harness `MODEL` default, any max_tokens/thinking config — production must match the harness config exactly (sonnet-5, max_tokens 16000, adaptive thinking). Fix the harness cost line that hardcodes Opus rates → per-model pricing table. Confirm what goes live, deploy, spot-check one live conversation + Neon log row (model + prompt version stamp).
-6. **Close-out:** update memories `opus-48-default-model` (default is now sonnet-5 — rename/rewrite), `sonnet5-solo-golden-eval` (swap SHIPPED), MEMORY.md lines; note in `notes/roadmap.md` any accepted style residuals. Batch the deploy with a `warmer:on` window if beta traffic warrants (memory `warmer-cost-discipline`).
+6. **Close-out:** update memories `opus-48-default-model` (default is now sonnet-5 — rename/rewrite), `sonnet5-solo-golden-eval` (swap SHIPPED), MEMORY.md lines; note in `notes/roadmap.md` any accepted style residuals. Batch the deploy with a `warmer:on` window if beta traffic warrants (memory `warmer-cost-discipline`). **Then edit the SESSION 2 and SESSION 3 blocks in this file** (`notes/next_session_swap_then_sharding.md`) with anything this session changed that they should know (renamed files, config values, accepted residuals) and commit — the next session pastes its block verbatim.
 
 Known constraint to carry: Sonnet 5 does not support mid-conversation `system`-role messages (nothing in production uses them today; relevant to future Layer-2 injection design only — see `retrieval_design.md` §9.3).
 
@@ -29,6 +31,8 @@ Known constraint to carry: Sonnet 5 does not support mid-conversation `system`-r
 ## SESSION 2 — Sharded renderer + classification validation (store-only; no paid runs, no push)
 
 *Paste from here.*
+
+**Operate autonomously end-to-end.** This session has NO paid runs and NO production push — there are no stop points unless you hit a genuine judgment fork; execute the whole thing and report once. **Ground truth is the repo + project memory, not this prompt:** ground yourself first (including the Session-1 close-out commits); wherever current repo/memory state disagrees with an instruction here, the repo wins.
 
 You're picking up **Antonio**. Job: make the renderer emit the sharded artifacts, with classification enforced — **without changing a served byte** (`alpha_context_compact.txt` must remain byte-identical → store-only, no golden gate this session; verify with `git diff --quiet` on the compact after regen, per memory `store-only-vs-served-gate`).
 
@@ -41,7 +45,7 @@ Read first: `notes/retrieval_design.md` (§4.1 artifacts + classification rules;
 4. **Coverage index (derived, drift-proof):** from `_area_groups()` + per-area program/resource counts — every covered area with municipalities + one line each; states plainly that other areas get provincial front-door routing. Lives in core.
 5. **Validation:** extend `validate_data.py` — (a) classification totality: every program/resource/interaction/join/crosswalk row classifies to exactly one of {core, exactly-one-area}; a local-touching interaction spanning >1 area FAILS unless carried on an explicit universal-rules allowlist; (b) slice-size report (warn if any slice > 25K tok or core > 200K — early drift signal vs `retrieval_design.md` §2.1). Extend `regenerate_artifacts.sh` + the artifacts-in-sync check to core+slices.
 6. **Reconstruction check (one-off script, keep in `scripts/`):** every rendered row of the compact artifact appears in exactly one of core/slices, and vice versa — zero lost, zero duplicated (modulo the schema-overview prose deltas, which the script whitelists). This is the recall-by-construction proof at the artifact level.
-7. **Close-out:** commit; expected sizes vs plan (~core 153K, slices 10–15K) noted in the commit message; no memory changes needed beyond a progress line in `retrieval-sharding-decision` if sizes deviate materially.
+7. **Close-out:** commit; expected sizes vs plan (~core 153K, slices 10–15K) noted in the commit message; no memory changes needed beyond a progress line in `retrieval-sharding-decision` if sizes deviate materially. **Then edit the SESSION 3 block in this file** with anything this session changed that it should know (module/file names, flag spellings, size deviations) and commit — Session 3 pastes its block verbatim.
 
 **Layer-2 invariants to honor in anything you touch (from `retrieval_design.md` §9):** no per-user or per-request byte may ever precede the shared blocks; slice logic must support a slice *set*, not a single slice.
 
@@ -50,6 +54,8 @@ Read first: `notes/retrieval_design.md` (§4.1 artifacts + classification rules;
 ## SESSION 3 — Seam + locale matcher + two-arm gate + ship
 
 *Paste from here.*
+
+**Operate autonomously end-to-end.** Execute without checking in; the ONLY stop points are (1) the paid two-arm gate run (spend estimate + go-ahead first), (2) the production push (confirm what goes live), (3) the named escalation in step 5 (a recall regression classification fixes can't close). **Ground truth is the repo + project memory, not this prompt:** ground yourself first (including Session 1–2 close-out commits); wherever current repo/memory state disagrees with an instruction here, the repo wins.
 
 You're picking up **Antonio**. Job: wire the sharded artifacts into the serving path, prove zero recall loss with the two-arm golden diff, and ship. Read first: `notes/retrieval_design.md` (§4.2–§5, §9 amendments). Prereqs: Session 1 shipped (production + baseline = sonnet-5), Session 2 merged (core/slice artifacts + validation green).
 
