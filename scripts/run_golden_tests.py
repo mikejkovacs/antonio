@@ -91,9 +91,11 @@ def first_user_message(scenario: dict, query: str) -> str:
 
 
 def parse_args(argv):
-    """Minimal flag parsing: --ids 3,16  and optional --out path.json"""
+    """Minimal flag parsing: --ids 3,16  --out path.json  --model ID  --max-tokens N"""
     ids = None
     out = None
+    model = None
+    max_tokens = None
     i = 0
     while i < len(argv):
         a = argv[i]
@@ -109,10 +111,22 @@ def parse_args(argv):
         elif a.startswith("--out="):
             out = a.split("=", 1)[1]
             i += 1
+        elif a == "--model" and i + 1 < len(argv):
+            model = argv[i + 1]
+            i += 2
+        elif a.startswith("--model="):
+            model = a.split("=", 1)[1]
+            i += 1
+        elif a == "--max-tokens" and i + 1 < len(argv):
+            max_tokens = int(argv[i + 1])
+            i += 2
+        elif a.startswith("--max-tokens="):
+            max_tokens = int(a.split("=", 1)[1])
+            i += 1
         else:
             sys.stderr.write(f"WARNING: ignoring unrecognized arg: {a}\n")
             i += 1
-    return ids, out
+    return ids, out, model, max_tokens
 
 
 def run_single(client, system_prompt, sc):
@@ -178,7 +192,12 @@ def run_multi(client, system_prompt, sc):
 
 
 def main():
-    ids, out = parse_args(sys.argv[1:])
+    global MODEL, MAX_TOKENS
+    ids, out, model, max_tokens = parse_args(sys.argv[1:])
+    if model is not None:
+        MODEL = model
+    if max_tokens is not None:
+        MAX_TOKENS = max_tokens
 
     scenarios = SCENARIOS
     results_path = RESULTS_PATH
