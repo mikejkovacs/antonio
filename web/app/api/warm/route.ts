@@ -1,14 +1,15 @@
-import { anthropic } from "@ai-sdk/anthropic";
 import { generateText } from "ai";
+import {
+  anthropic,
+  MODEL,
+  PREFIX_CACHE_CONTROL,
+  THINKING_OFF,
+} from "@/lib/anthropic";
 import { assembleSystemPrompt } from "@/lib/context";
 import { getWarmerState, recordWarmPing } from "@/lib/db";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
-
-// MUST match /api/chat's model — the warm call refreshes the SAME cache entry
-// real turns read, and cache entries are model-scoped.
-const MODEL = "claude-sonnet-5";
 
 /**
  * Cache keep-alive. A scheduled external pinger (cron-job.org) hits this every
@@ -21,9 +22,11 @@ const MODEL = "claude-sonnet-5";
  * when off, this no-ops and spends $0. Protected by a shared WARM_TOKEN so it
  * can't be used to trigger paid calls.
  *
- * The model call is byte-identical to /api/chat's system block (same model, same
- * 212K prefix, same `cacheControl` ttl '1h'), so it refreshes the SAME cache
- * entry every real turn reads. We run it non-streaming with maxOutputTokens: 1
+ * The model call is byte-identical to /api/chat's system block — enforced now by
+ * both routes importing the same model id, thinking mode and `cacheControl` from
+ * lib/anthropic.ts rather than each declaring its own — so it refreshes the SAME
+ * cache entry every real turn reads (cache entries are model-scoped, and the
+ * prefix must match byte for byte). We run it non-streaming with maxOutputTokens: 1
  * — the cache is written/refreshed during prefill regardless of output, so this
  * costs a cache read (~$0.11 warm) or write (~$2.12 cold) plus ~1 output token.
  */
@@ -57,12 +60,10 @@ export async function GET(req: Request) {
       system: {
         role: "system",
         content: systemText,
-        providerOptions: {
-          anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } },
-        },
+        providerOptions: PREFIX_CACHE_CONTROL,
       },
       messages: [{ role: "user", content: "warm" }],
-      providerOptions: { anthropic: { thinking: { type: "disabled" } } },
+      providerOptions: THINKING_OFF,
       maxOutputTokens: 1,
     });
 

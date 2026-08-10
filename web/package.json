@@ -18,7 +18,7 @@
     "warmer:off": "node --env-file=.env.local scripts/warmer.mjs off"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.81",
+    "@ai-sdk/anthropic": "^3.0.107",
     "@ai-sdk/groq": "^3.0.39",
     "@neondatabase/serverless": "^1.1.0",
     "ai": "^6.0.196",
