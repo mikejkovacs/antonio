@@ -125,6 +125,8 @@ You're picking up **Antonio**. Job: upgrade `@ai-sdk/anthropic` from `^3.0.81` t
 
 **Note from Session 2 (nothing for you to do — just don't be surprised):** `web/prompt/` now also contains `alpha_context_core.txt` and six `alpha_context_slice_*.txt` files. **Nothing reads them yet** — `web/lib/context.ts` still loads only `alpha_context_compact.txt`, so the serving path and the request body you are observing are unchanged. Leave them alone; Session 3 wires them.
 
+**Attribution baseline you inherit:** Session 2 shipped store-only and deployed CI-green (deployment `426c5f0`) with the served prefix byte-identical — zero behavior change, no cache rewrite. That means the production you observe in step 1 is a known-good baseline, and **any regression you see after your upgrade attributes to the SDK bump alone.** Don't squander that: if step 3 or 5 shows an anomaly, it is yours, not latent drift from Session 2.
+
 **Rollback:** `git revert` of the upgrade commit restores v3 + the hack, which is version-independent and known-good. **Out of scope:** any thinking/effort experimentation — `effort: low` with thinking ON becomes *testable* after this upgrade, but it is Session 3's contingency rung, not a change to make here.
 
 ---
