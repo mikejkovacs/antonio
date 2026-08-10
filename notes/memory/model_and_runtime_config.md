@@ -68,6 +68,25 @@ written** — we'd be blind to it in the very logs used to detect it. Adaptive t
 `effort: high` breached this on 5 of 48 calls. **`effort: low` with thinking on is a genuine untested
 middle rung** if a future need for reasoning appears — that option is open; high effort is not.
 
+## Verified live 2026-08-10 (production, not inferred)
+
+Neon row from a real turn after the hotfix:
+`claude-sonnet-5 | voice v0.9.2 / Layer1 v0.13 | in=358164 cr=0 cw=358101 out=1485 4435ch`
+
+Confirms all four at once: model swapped, prompt-version stamp fixed, `onFinish` firing again, and
+thinking genuinely off (output/visible ratio **1.34** — matches the thinking-off signature; thinking-on
+is ≈3.3). **`cr=0, cw=358101` means this was a COLD write** — a full 358K-token cold prefill delivered
+its first token in **under 10 seconds**. So cold prefill is NOT the latency bottleneck; the 40–45s blank
+screens were entirely thinking.
+
+**Latency framing that matters:** the golden harness is NON-streaming, so its `duration` is *total
+generation* (median 14.6s, long answers 20–26s). Production streams, so what a caregiver feels is
+time-to-first-token (<10s even cold). Total generation only matters against the 60s `maxDuration`.
+Owner's bar: **15–20s acceptable, 20s absolute limit** — measured on TTFT, we're inside it.
+
+**Cache warmer: deliberately OFF** (owner decision 2026-08-10). Cold turns are cheap ($0.91) and fast
+enough, and usage is unpredictable enough that pre-warming can't be targeted well.
+
 ## Pricing
 
 Sonnet 5 **$2/$10 intro through 2026-08-31**, then **$3/$15**. Opus 4.8 was $5/$25. Per-turn served cost:

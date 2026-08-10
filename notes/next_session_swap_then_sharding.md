@@ -2,6 +2,16 @@
 
 *Execution handoffs for the decided plan in `notes/retrieval_design.md` (canonical; read it first in every session). Order is fixed: **Session 1 = Sonnet swap → Session 2 = sharded renderer (store-only) → Session 3 = seam + gate + ship.** Design is settled — these sessions execute, they do not re-litigate. **Model: Opus 4.8-class is sufficient for all three** (well-specified execution); escalate to a stronger model only if a gate run surfaces a genuine design fork (e.g., the two-arm diff shows recall regressions that classification fixes can't close).*
 
+**⚠️ STANDING LESSON FROM SESSION 1 (2026-08-10) — cost two paid runs and two broken production answers:**
+**Verify runtime config at the WIRE, not in the source.** Reading the code proved nothing, twice:
+(a) omitting `thinking` means OFF on `claude-opus-4-8` but ADAPTIVE on `claude-sonnet-5` — the default
+flipped between generations; (b) setting `providerOptions.anthropic.thinking = {type:"disabled"}` is
+**silently dropped** by `@ai-sdk/anthropic` v3, which only forwards `thinking` when *enabled* — so the
+"explicit" config was a no-op and shipped thinking-ON to real caregivers. Both were invisible in review.
+If a config value matters, intercept the outgoing request body (`createAnthropic({ fetch })`) and assert
+on it, or confirm it from logged usage (thinking-off shows an output/visible-token ratio ≈1.34;
+thinking-on ≈3.3).
+
 **Standing rules for all sessions:** faster-operating-model (autonomy; stop points = paid golden run · production push · genuine judgment fork). Grounding rule and proactivity-is-the-product are non-negotiable — no change may narrow what the model can see relative to the design. Memory store is single-source (edit `notes/memory/` + commit same turn). Commit each completed chunk to main; pause before pushing.
 
 ---
@@ -60,7 +70,15 @@ Read first: `notes/retrieval_design.md` — **start with the CORRECTIONS banner 
 4. **Coverage index (derived, drift-proof):** from `_area_groups()` + per-area program/resource counts — every covered area with municipalities + one line each; states plainly that other areas get provincial front-door routing. Lives in core.
 5. **Validation:** extend `validate_data.py` — (a) classification totality: every program/resource/interaction/join/crosswalk row classifies to exactly one of {core, exactly-one-area}; a local-touching interaction spanning >1 area FAILS unless carried on an explicit universal-rules allowlist; (b) slice-size report (warn if any slice > 25K tok or core > 200K — early drift signal vs `retrieval_design.md` §2.1). Extend `scripts/regenerate_artifacts.sh` + the CI artifacts-in-sync check to core+slices. **Note the script moved/gained a step:** it now also writes `web/prompt/prompt_version.txt` (the prompt-version sidecar the Neon log stamps from), and the CI check covers that file — don't drop it when you extend the list.
 6. **Reconstruction check (one-off script, keep in `scripts/`):** every rendered row of the compact artifact appears in exactly one of core/slices, and vice versa — zero lost, zero duplicated (modulo the schema-overview prose deltas, which the script whitelists). This is the recall-by-construction proof at the artifact level.
-7. **Close-out:** commit; expected sizes vs plan (~core 153K, slices 10–15K) noted in the commit message; no memory changes needed beyond a progress line in `retrieval-sharding-decision` if sizes deviate materially. **Then edit the SESSION 3 block in this file** with anything this session changed that it should know (module/file names, flag spellings, size deviations) and commit — Session 3 pastes its block verbatim.
+7. **Assertion calibration (free, no API spend) — pay down the debt Session 1 deliberately left.**
+   Golden assertions fail on regex word-forms while the answers are correct: #28 asks "**does he** have
+   anything written…" against a pattern accepting only "do you have"; #6 says "already **covers**" vs
+   "already covered"; #2 conveys the timing as "start this week, at 17" and Opus fails the same item only
+   because markdown bold breaks `at 16`. Recalibrate against the BANKED baseline
+   (`golden_test_results.json`) and re-grade for free — **never against a run you are currently gating**,
+   which turns a floor into a rubber stamp. Target: the machine floor should stop understating quality by
+   ~7% before Session 3's two-arm gate uses it as the ruler.
+8. **Close-out:** commit; expected sizes vs plan (~core 153K, slices 10–15K) noted in the commit message; no memory changes needed beyond a progress line in `retrieval-sharding-decision` if sizes deviate materially. **Then edit the SESSION 3 block in this file** with anything this session changed that it should know (module/file names, flag spellings, size deviations) and commit — Session 3 pastes its block verbatim.
 
 **Layer-2 invariants to honor in anything you touch (from `retrieval_design.md` §9):** no per-user or per-request byte may ever precede the shared blocks; slice logic must support a slice *set*, not a single slice.
 
@@ -74,7 +92,8 @@ Read first: `notes/retrieval_design.md` — **start with the CORRECTIONS banner 
 
 **⚠️ TWO THINGS SESSION 1 LEARNED THE HARD WAY — carry them:**
 - **Both arms MUST run `--thinking disabled`** (the shipped config). Omitting `thinking` means different things on different models and silently confounded two full runs in Session 1. The harness stamps the config into every record — check it in the results file, don't trust the invocation.
-- **Grade latency, not just content.** The chat route's `maxDuration = 60` truncates mid-stream and skips the Neon log write when breached. Sharding *should* cut prefill time, but verify it: report median/p90/max and any call >60s alongside the machine grade. **Ground truth is the repo + project memory, not this prompt:** ground yourself first (including Session 1–2 close-out commits); wherever current repo/memory state disagrees with an instruction here, the repo wins.
+- **Grade latency, not just content.** The chat route's `maxDuration = 60` truncates mid-stream and skips the Neon log write when breached. Sharding *should* cut prefill time, but verify it: report median/p90/max and any call >60s alongside the machine grade. **Distinguish TTFT from total generation** — the harness is non-streaming, so its `duration` is TOTAL time; production streams, and what a caregiver experiences is time-to-first-token. Measured 2026-08-10 in production: a COLD 358K-token prefill delivered its first token in <10s, so prefill is NOT the bottleneck people feel. The 60s ceiling is about total generation.
+- **PREREQUISITE — do the `@ai-sdk/anthropic` v3 → v4 upgrade BEFORE this session, as its own change.** v3 silently drops `thinking:{type:"disabled"}` (the route currently sets it via a `createAnthropic({ fetch })` wire injection; v4 sends it natively and the hack becomes removable). The sharded design needs TWO `cache_control` breakpoints — exactly the provider code path a major bump changes — so upgrading *during* this session would confound "sharding is wrong" with "the upgrade broke caching". Verify the upgrade with a couple of live turns + a wire check + `cache_read` in Neon, then start here. **Ground truth is the repo + project memory, not this prompt:** ground yourself first (including Session 1–2 close-out commits); wherever current repo/memory state disagrees with an instruction here, the repo wins.
 
 You're picking up **Antonio**. Job: wire the sharded artifacts into the serving path, prove zero recall loss with the two-arm golden diff, and ship. Read first: `notes/retrieval_design.md` (§4.2–§5, §9 amendments). Prereqs: Session 1 shipped (production + baseline = sonnet-5), Session 2 merged (core/slice artifacts + validation green).
 
