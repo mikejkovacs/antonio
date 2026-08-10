@@ -31,7 +31,7 @@ Prompt caching is **not** something we're doing today, and there was nothing to 
 
 - **Prompt-only alpha.** `alpha_system_prompt.md` at v0.7. Full Layer 1 stuffed into context on every call.
 - **Golden test harness.** 17 scenarios, graded by hand against named failure modes. Results files versioned per iteration.
-- **Model:** `claude-opus-4-8` ([[opus-48-default-model]]) — used the same model both internally (golden tests) and externally (concierge demos) to keep the refinement loop free of confounds ([[feedback-clean-eval-loop]]). Supersedes the prior Sonnet 4.6 default; the 4.5→4.6 swap had erased most of the old prompt-iteration ceiling ([[prompt_iteration_ceiling]]), and Opus 4.8 re-baselines from there.
+- **Model:** `claude-opus-4-8` ([[model-and-runtime-config]]) — used the same model both internally (golden tests) and externally (concierge demos) to keep the refinement loop free of confounds ([[feedback-clean-eval-loop]]). Supersedes the prior Sonnet 4.6 default; the 4.5→4.6 swap had erased most of the old prompt-iteration ceiling ([[prompt_iteration_ceiling]]), and Opus 4.8 re-baselines from there.
 - **What's proven:** shallow/specific rules adhere (banned phrases, banned arithmetic ops). Deep behavioral change is harder; few-shot helps but doesn't fully suppress ingrained habits. Voice is still in flux — which is *why we don't fine-tune yet*.
 
 **Exit criterion for Phase 0:** voice stable across a full 17-test run at v0.7+ (no new regressions; arithmetic clean; affective tone validated by a real caregiver). That stability is the precondition for everything below.
@@ -121,4 +121,4 @@ decision — text not audio; no anonymous-forward mode).
 - [[prompt_iteration_ceiling]] — what prompt-only can and can't fix; why structural moves matter.
 - [[layer_one_freshness_commitment]] — the freshness cadence that argues against baking facts into weights.
 - [[caregiver_warm_nurse_tone]] / [[reliability_over_polish]] — the voice and trust targets the fine-tune must preserve.
-- [[opus-48-default-model]] — current base model (Opus 4.8, same model both sides); supersedes the prior Sonnet 4.6 default.
+- [[model-and-runtime-config]] — current base model (Opus 4.8, same model both sides); supersedes the prior Sonnet 4.6 default.

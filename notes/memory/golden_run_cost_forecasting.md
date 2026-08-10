@@ -15,7 +15,7 @@ Measured on the v0.2 full 26-test golden run (`claude-opus-4-8`, no caching), 20
 
 **Full 26-test run actuals:** 5,521,870 input / 25,797 output tokens.
 - **CONFIRMED COST = $28.25** (owner, from the Claude dashboard, 2026-06-03). Ground-truth, not an estimate.
-- Working back from $28.25: **effective opus-4-8 rate ≈ $5/M input, $25/M output** — which exactly matches the "~1.67× Sonnet" basis in [[opus-48-default-model]]. So that recorded multiplier is **confirmed accurate**, and the Opus-list scenario ($15/$75 → ~$85) was the wrong basis. Pre-run estimate at the 1.67× basis (~$28.3) was essentially perfect.
+- Working back from $28.25: **effective opus-4-8 rate ≈ $5/M input, $25/M output** — which exactly matches the "~1.67× Sonnet" basis in [[model-and-runtime-config]]. So that recorded multiplier is **confirmed accurate**, and the Opus-list scenario ($15/$75 → ~$85) was the wrong basis. Pre-run estimate at the 1.67× basis (~$28.3) was essentially perfect.
 - **Per-question serving cost ≈ $1.09** ($28.25 / 26) — over $1/question, and climbs for longer responses. The owner's flag: this is **NOT cheap to serve at scale** — caching + retrieval are the levers that have to bring it down before serving real users at volume.
 
 **Forecasting rules of thumb:**
@@ -66,4 +66,4 @@ writes). The retry was cold ($1.79 = full cache write on a single test) only bec
 real-world full-run cost is **~$6–9 warm vs ~$45 cold** — exactly the "don't run into a cold cache" rule. Prefix
 is now ~280K real tokens (the count keeps growing with Layer 1; re-measure, don't assume).
 
-Related: [[opus-48-default-model]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].
+Related: [[model-and-runtime-config]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].

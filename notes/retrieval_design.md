@@ -1,5 +1,23 @@
 # Retrieval design + model-swap sequencing — go-forward plan
 
+> **⚠️ CORRECTIONS 2026-08-10 (post-swap) — read before building to any number in this doc.**
+> 1. **Token counts here are in chars/4 units and understate reality by ~54%.** Measured served prefix is
+>    **358K real tokens**, not the "232K" used below; so core ≈ 236K real and per-area ≈ 254K real, not 165K.
+>    The 0.71× *ratio* holds — the absolute targets do not. (See memory `golden-run-cost-forecasting`.)
+>    This also matters for the §Null all-Ontario row: recompute it against the 1M window in *real* tokens.
+> 2. **Every dollar figure below is at Opus 4.8 rates ($5/$25).** Live model is `claude-sonnet-5` at
+>    $2/$10 (intro, → $3/$15 after 2026-08-31), so costs here are ~2.5× too high and the relative
+>    attractiveness of the options changes.
+> 3. **The thinking-off decision was validated on FULL context only.** Proactivity survives without
+>    thinking because the reasoning is pre-structured in Layer 1 — but sharding removes ~30% of that from
+>    any given request. Session 3's two-arm gate MUST run both arms at `thinking: disabled` (the shipped
+>    config) and must not assume the full-context result carries over. If it degrades under sharding,
+>    `effort: low` with thinking on is the next rung, not `effort: high`.
+>
+> Post-swap economics for reference: warm turn **$0.083**, cold write **$0.91** (was $0.205 / $2.24 on
+> Opus). Sharding's remaining value is mostly **cold-write amortization** — the core becomes one entry
+> shared by all users — not per-token savings.
+
 **Date:** 2026-08-07 · **Status:** DECIDED (design session; no code/production changes yet)
 **Supersedes:** the "deterministic structured filter + join traversal" sketch floated in the efficiency thread — evaluated below as alternative (A) and rejected as the primary shape.
 

@@ -4,7 +4,13 @@ import { assembleSystemPrompt, getPromptVersion } from "@/lib/context";
 import { logTurn } from "@/lib/db";
 
 export const runtime = "nodejs";
-export const maxDuration = 60; // Hobby ceiling; worst-case latency ~39s on opus. We stream.
+// Vercel Hobby ceiling. Measured worst case on the golden suite: 26.3s
+// (sonnet-5, thinking off) — ~2.3x headroom. For contrast, adaptive thinking at
+// the DEFAULT effort (high) put 5 of 48 calls past this limit, peaking at
+// 105.6s; blowing it kills the stream mid-answer AND skips the onFinish log
+// write. That was high effort specifically, not thinking as such — thinking on
+// at `effort: low` is a real, still-untested middle option. See THINKING below.
+export const maxDuration = 60;
 
 // Kept in lockstep with scripts/run_golden_tests.py (same model, same max tokens,
 // same thinking mode) so the golden suite grades the exact configuration that

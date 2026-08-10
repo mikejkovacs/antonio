@@ -1,5 +1,29 @@
 # Antonio — future roadmap (post-MVP milestones)
 
+## Accepted residuals from the Sonnet-5 swap (2026-08-10)
+
+Logged deliberately rather than chased — see memory `model-and-runtime-config` and
+`prompt-iteration-ceiling`.
+
+- **F8 — answer length (third strike).** Golden #37 runs 4182 chars against a 3500 cap. Three prompt
+  attempts have now failed to fix length (v0.7.4 progressive-disclosure nudge, v0.9.0 "keep it a
+  preview", v0.9.2 concrete word bands). Per the three-strikes rule this stops being a prose problem.
+  Note thinking-off already cut it 42% unprompted (7213 → 4182), so some of the verbosity was reasoning
+  spill, not writing style. Next lever is F8/fine-tune, not a fourth rewrite.
+- **F8 — the VC-4 honest-tic.** 2/44 on Sonnet (vs 7/44 on Opus — the swap fixed five of seven). The
+  machine guard still under-detects: it missed "the honest gap" on #23 because `gap` isn't in its noun
+  list. True prevalence is >2/44.
+- **VC-2 out-of-province residual.** #11 names BC's "Persons with Disabilities (PWD)" designation to
+  route a family leaving Ontario. Correct routing, ungrounded in Layer 1, and unfixable with
+  Ontario-only data. Opus does the same. Polish-tier, logged since 2026-06-03.
+- **Golden assertion brittleness (NEW debt).** #2, #6, #28 fail on regex word-forms while the answers
+  are correct and in two cases better than the versions that passed ("does he have" vs "do you have";
+  #2 conveys timing as "start this week, at 17" but never prints "16" — Opus fails the same item purely
+  because markdown bold breaks `at 16`). Deliberately NOT calibrated during the swap, since loosening
+  assertions against the run they are grading turns a floor into a rubber stamp. **Pay down against a
+  run that isn't the gate.**
+
+
 **Purpose.** A single working list of post-MVP milestones in *rough* priority order. Each item is a
 **starting point, not a spec** — enough to know roughly what it is, the user/business value, and what
 would trigger picking it up. The actual **"when" and the detailed requirements get defined per-item

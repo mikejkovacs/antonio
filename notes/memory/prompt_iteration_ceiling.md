@@ -71,5 +71,5 @@ residual is the honest-tic (10, 23), deferred — the canonical "shallow slip yo
 
 ## Related
 
-- Sonnet 4.6 switch resolved most of these issues without prompt changes (4.6 had better structured-prompt adherence than 4.5). **NOTE: this is now historical — the project default is `claude-opus-4-8` (see [[opus-48-default-model]]), used the same model both internally and externally. Future re-baselining is against Opus 4.8; the Sonnet-era findings above remain valid historical records of past runs but are not directly comparable to Opus 4.8 runs.**
+- Sonnet 4.6 switch resolved most of these issues without prompt changes (4.6 had better structured-prompt adherence than 4.5). **NOTE: this is now historical — the project default is `claude-opus-4-8` (see [[model-and-runtime-config]]), used the same model both internally and externally. Future re-baselining is against Opus 4.8; the Sonnet-era findings above remain valid historical records of past runs but are not directly comparable to Opus 4.8 runs.**
 - Voice-tuning session prompt: `session_handoff_voice_tuning.md` at project root.

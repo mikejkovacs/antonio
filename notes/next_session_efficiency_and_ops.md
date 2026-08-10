@@ -1,5 +1,13 @@
 # Handoff prompt — Efficiency (cost-to-serve) + the faster operating model
 
+> **STATUS 2026-08-10 — the model half of this plan is DONE.** Shipped `claude-sonnet-5`, **thinking OFF**,
+> `max_tokens` 16000 (memory `model-and-runtime-config`). Cost-to-serve is now **0.40×** Opus: warm turn
+> $0.083, cold write $0.91 (was $0.205 / $2.24). Retrieval is **NOT** built — Sessions 2–3 of
+> `notes/next_session_swap_then_sharding.md` are outstanding, and its remaining value is mostly
+> cold-write amortization rather than per-token savings. Any model/thinking reference below predates the
+> swap; treat `model-and-runtime-config` as canonical. NB the served prefix is **358K real tokens**, not
+> the ~232K chars/4 figure used in the cost maths here.
+
 *Paste the block below to kick off the next thread. It also lives here for reference.*
 
 ---
