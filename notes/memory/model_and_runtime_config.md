@@ -1,8 +1,11 @@
 ---
 name: model-and-runtime-config
-description: "CANONICAL runtime config: claude-sonnet-5, thinking OFF, max_tokens 16000 — same on both sides (production + golden harness). Supersedes the Opus 4.8 default. Includes the thinking-default trap that cost two runs to find."
-metadata:
+description: "CANONICAL runtime config: claude-sonnet-5, thinking OFF (native, @ai-sdk/anthropic 3.0.107), max_tokens 16000 — same on both sides (production + golden harness). One shared provider module at web/lib/anthropic.ts. Includes the two thinking traps and the wire-assertion that now catches them."
+metadata: 
+  node_type: memory
   type: project
+  originSessionId: 4509bfe2-44ca-457e-93e2-7f1aba39d120
+  modified: 2026-08-10T22:06:13.919Z
 ---
 
 **The single source of truth for what model serves users and how. Check here before assuming.**
@@ -12,11 +15,11 @@ Supersedes the former `opus-48-default-model` memory (Opus 4.8 was the default 2
 
 | Setting | Value | Set in |
 |---|---|---|
-| Model | `claude-sonnet-5` | `web/app/api/chat/route.ts`, `web/app/api/warm/route.ts`, `scripts/run_golden_tests.py` |
-| Thinking | **disabled** (explicit) | same three files |
-| Max output tokens | 16000 | chat route + harness |
+| Model | `claude-sonnet-5` | **`web/lib/anthropic.ts`** (both web routes), `scripts/run_golden_tests.py` |
+| Thinking | **disabled** (explicit, native) | same two places |
+| Max output tokens | 16000 | same two places |
 
-There is **no env-var model override** anywhere. Those three files are the only places a model is chosen; the Groq STT path (`whisper-large-v3`) is separate and unaffected.
+There is **no env-var model override** anywhere. Since 2026-08-10 the web side has **one** provider module — `web/lib/anthropic.ts` — that `/api/chat` and `/api/warm` both import; they used to declare the model id separately. The Python golden harness is the only other place a model is chosen. The Groq STT path (`whisper-large-v3`) is separate and unaffected.
 
 ## ⚠️ The thinking-default trap — the expensive lesson
 
@@ -30,16 +33,29 @@ Symptom to recognise: ~70% of output tokens unaccounted for by visible text (≈
 tokens/answer) while visible answer length barely moved. It was never "Sonnet is wordier."
 
 **⚠️ SECOND TRAP, worse than the first (2026-08-10): setting it explicitly in the AI SDK was a NO-OP.**
-`providerOptions.anthropic.thinking` is **silently dropped** by `@ai-sdk/anthropic` v3 when the value is
-`{type:"disabled"}` — the provider only forwards `thinking` when it is *enabled* (legacy budget_tokens-era
-behaviour). The request then goes out with no `thinking` field, which on sonnet-5 means ADAPTIVE. So the
-"explicit" config shipped thinking-ON to production and truncated real caregiver answers at the 60s
-ceiling. Verified by intercepting the outgoing request body: v3 sends `thinking: undefined`, v4.0.36 sends
-`{"type":"disabled"}`.
-**The fix in `web/app/api/chat/route.ts` sets the field on the wire via a `createAnthropic({ fetch })`
-wrapper** — independent of provider version. Upgrading to v4 is the proper fix and is a separate, planned
-change (major bump touching streaming + caching + providerMetadata).
+`providerOptions.anthropic.thinking` was **silently dropped** by `@ai-sdk/anthropic` **≤ 3.0.91** when the
+value was `{type:"disabled"}` — the provider only forwarded `thinking` when it was *enabled* (legacy
+budget_tokens-era behaviour). The request then went out with no `thinking` field, which on sonnet-5 means
+ADAPTIVE. So the "explicit" config shipped thinking-ON to production and truncated real caregiver answers
+at the 60s ceiling. The stopgap was a `createAnthropic({ fetch })` wrapper writing the field onto the wire.
 **The lesson: verify config at the WIRE, not in the source.** Reading the code proved nothing both times.
+
+**RESOLVED 2026-08-10 (`b175442`).** Upstream fixed it in **3.0.93** (`sendThinking = isThinking || type
+=== "disabled"`); we run **3.0.107** and set `thinking` natively through `providerOptions`. The wire hack
+is retired. **The planned v4 major was NOT done and is not scheduled** — v4 declares
+`specificationVersion: "v4"` on `@ai-sdk/provider` 4.x, which `ai` v6 cannot consume, so it would force
+`ai` 6→7 *and* `@ai-sdk/groq` 3→4 (the STT path). It buys nothing here: the thinking fix and the
+multi-block system / per-block `cache_control` code are **byte-identical** in 3.0.107 and 4.0.36.
+Pinned: `@ai-sdk/anthropic ^3.0.107`, `ai ^6.0.196`, `@ai-sdk/groq ^3.0.39`.
+
+**The sharp edge that remains:** 3.0.93 was *inside* the existing `^3.0.81` range. From the day it
+published, any clean `npm install` would have changed serving behaviour with no code change and no review
+— the lockfile was the only thing pinning the bug. **Provider-version drift is a silent config change on
+this project.** What now catches it: `assertWireInvariants` in `web/lib/anthropic.ts`, the observe-only
+descendant of the hack. It parses every outgoing body and checks model / `thinking` / `cache_control`,
+logging `[WIRE]` verbosely off-production and `console.error` on violation anywhere. It never throws — a
+serving turn must not die because an assertion tripped. Second, independent signal: `npm run verify:turns`
+reads the usage ratio back out of Neon.
 
 **Rules from this:** always set `thinking` explicitly, never rely on the default. Any future model swap
 re-checks the defaults for *both* models before comparing. The harness now stamps
@@ -85,7 +101,31 @@ time-to-first-token (<10s even cold). Total generation only matters against the 
 Owner's bar: **15–20s acceptable, 20s absolute limit** — measured on TTFT, we're inside it.
 
 **Cache warmer: deliberately OFF** (owner decision 2026-08-10). Cold turns are cheap ($0.91) and fast
-enough, and usage is unpredictable enough that pre-warming can't be targeted well.
+enough, and usage is unpredictable enough that pre-warming can't be targeted well. Note that while it was
+off it was also *wrong*: `/api/warm` passed `thinking` through `providerOptions` on the old SDK, so warm
+calls ran ADAPTIVE — and may have been refreshing a different cache entry than real turns read. Both
+routes now share `web/lib/anthropic.ts`, so they are identical by construction. **If the warmer is ever
+switched back on, verify the entry it writes is the one chat reads before trusting it.**
+
+## Wire-verified 2026-08-10 (`b175442`) — how, not just that
+
+Three local runs captured the outgoing body at the fetch boundary: 3.0.81+hack, 3.0.107+hack, 3.0.107 with
+the hack removed. **Identical across all three** — `model=claude-sonnet-5 max_tokens=16000
+thinking={"type":"disabled"} system_blocks=1 cache_control=[{"type":"ephemeral","ttl":"1h"}]
+system_chars=932014` — with `thinking` merely moving from our hand to the provider's. The middle run is
+what isolates the bump from the hack's removal.
+
+Live behaviour came from a Vercel **preview** deploy (real env, production untouched), two turns one thread:
+`#0 in=358121 cr=0 cw=358101 out=1056 3020ch ratio=1.40` · `#1 in=359189 cr=358101 cw=0 out=950 2734ch
+ratio=1.39`. Turn 2's `cache_read` equals turn 1's `cache_write` exactly → the upgraded provider produces
+the **same cache key**, so no deploy-time cache rewrite. `cw=358101` also matches the pre-upgrade row byte
+for byte.
+
+**Two local-environment facts worth knowing before the next session:** `web/.env.local` has
+`ANTHROPIC_API_KEY=placeholder` (DATABASE_URL, APP_PASSPHRASE, WARM_TOKEN are real), so no local turn can
+reach the API — but the wire observer runs *before* the fetch, so request-body verification still works at
+$0 with the call 401ing after. And Vercel **preview** URLs sit behind Vercel SSO: curl gets a 401
+`"Protected deployment"`, so drive them from a real browser.
 
 ## Pricing
 
