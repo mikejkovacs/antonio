@@ -1,4 +1,4 @@
-import { anthropic } from "@ai-sdk/anthropic";
+import { createAnthropic } from "@ai-sdk/anthropic";
 import { streamText, type ModelMessage } from "ai";
 import { assembleSystemPrompt, getPromptVersion } from "@/lib/context";
 import { logTurn } from "@/lib/db";
@@ -29,7 +29,36 @@ const MAX_OUTPUT_TOKENS = 16000;
 //      onFinish log write. Measured 2026-08-07.
 // Thinking-off was validated on the full golden suite: 38/44 machine (best of
 // any run), proactivity + discovery canaries intact, median latency 14.6s.
+//
+// HOW it is set matters. `providerOptions.anthropic.thinking` does NOT work on
+// @ai-sdk/anthropic v3: the provider only forwards `thinking` when it is
+// *enabled* (legacy budget_tokens-era behaviour) and silently DROPS
+// {type:"disabled"} — so the request goes out with no `thinking` field, which
+// on sonnet-5 means ADAPTIVE. Verified by inspecting the outgoing request body:
+// v3 sends `thinking: undefined`, v4.0.36 sends `{"type":"disabled"}`.
+// That silent drop shipped thinking-ON to production on 2026-08-10 and
+// truncated real answers at the 60s ceiling.
+//
+// Until the provider is upgraded to v4 (a major bump touching streaming +
+// caching + providerMetadata — deserves its own verification pass), we set the
+// field on the wire ourselves. Explicit, and independent of provider version:
+// if a future v4 upgrade also sets it, this writes the identical value.
 const THINKING = { type: "disabled" } as const;
+
+const anthropic = createAnthropic({
+  fetch: async (url, init) => {
+    if (init?.body && typeof init.body === "string") {
+      try {
+        const body = JSON.parse(init.body);
+        body.thinking = THINKING;
+        init = { ...init, body: JSON.stringify(body) };
+      } catch {
+        // Non-JSON body: leave untouched rather than break the request.
+      }
+    }
+    return fetch(url, init);
+  },
+});
 
 type ClientMessage = { role: "user" | "assistant"; content: string };
 
@@ -65,7 +94,6 @@ export async function POST(req: Request) {
         anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } },
       },
     },
-    providerOptions: { anthropic: { thinking: THINKING } },
     messages: messages as ModelMessage[],
     onFinish: async ({ text, usage, providerMetadata }) => {
       const cacheWrite = providerMetadata?.anthropic?.cacheCreationInputTokens;

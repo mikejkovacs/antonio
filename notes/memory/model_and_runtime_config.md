@@ -29,6 +29,18 @@ exists to prevent, and it survived two full golden runs unnoticed.
 Symptom to recognise: ~70% of output tokens unaccounted for by visible text (≈1,940 private reasoning
 tokens/answer) while visible answer length barely moved. It was never "Sonnet is wordier."
 
+**⚠️ SECOND TRAP, worse than the first (2026-08-10): setting it explicitly in the AI SDK was a NO-OP.**
+`providerOptions.anthropic.thinking` is **silently dropped** by `@ai-sdk/anthropic` v3 when the value is
+`{type:"disabled"}` — the provider only forwards `thinking` when it is *enabled* (legacy budget_tokens-era
+behaviour). The request then goes out with no `thinking` field, which on sonnet-5 means ADAPTIVE. So the
+"explicit" config shipped thinking-ON to production and truncated real caregiver answers at the 60s
+ceiling. Verified by intercepting the outgoing request body: v3 sends `thinking: undefined`, v4.0.36 sends
+`{"type":"disabled"}`.
+**The fix in `web/app/api/chat/route.ts` sets the field on the wire via a `createAnthropic({ fetch })`
+wrapper** — independent of provider version. Upgrading to v4 is the proper fix and is a separate, planned
+change (major bump touching streaming + caching + providerMetadata).
+**The lesson: verify config at the WIRE, not in the source.** Reading the code proved nothing both times.
+
 **Rules from this:** always set `thinking` explicitly, never rely on the default. Any future model swap
 re-checks the defaults for *both* models before comparing. The harness now stamps
 `model`/`thinking`/`max_tokens` into every result record, so a results file is self-describing and this
