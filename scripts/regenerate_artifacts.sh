@@ -10,6 +10,9 @@
 #     web/prompt/alpha_context_compact.txt     (copy of the above — what the web app consumes)
 #     web/prompt/prompt_version.txt           (the live prompt version, for the Neon turn log)
 #     alpha_context_full.txt                  (build_alpha_context.py --mode=full)
+#     alpha_context_core.txt                  (build_alpha_context.py --mode=core)
+#     alpha_context_slice_<area>.txt          (build_alpha_context.py --mode=slices)
+#     web/prompt/ copies of the core + slices  (what the sharded seam will consume)
 set -e
 cd "$(dirname "$0")/.."
 
@@ -17,6 +20,19 @@ python3 scripts/build_views.py >/dev/null
 python3 scripts/build_alpha_context.py --mode=compact > alpha_context_compact.txt
 cp alpha_context_compact.txt web/prompt/alpha_context_compact.txt
 python3 scripts/build_alpha_context.py --mode=full > alpha_context_full.txt
+
+# Sharded artifacts: the shared core + one slice per service area (retrieval_design.md §4.1).
+# STORE-ONLY until the seam lands — nothing serves these yet, so they carry no golden gate
+# (memory: store-only-vs-served-gate). The compact artifact above must stay byte-identical.
+python3 scripts/build_alpha_context.py --mode=core > alpha_context_core.txt
+python3 scripts/build_alpha_context.py --mode=slices --outdir .
+rm -f web/prompt/alpha_context_slice_*.txt
+cp alpha_context_core.txt web/prompt/alpha_context_core.txt
+cp alpha_context_slice_*.txt web/prompt/
+
+# Recall-by-construction proof: core + slices reconstruct the compact artifact exactly (zero
+# rows lost, invented or duplicated) AND every row sits in the area its own fields put it in.
+python3 scripts/check_shard_reconstruction.py
 
 # Prompt-version sidecar for the turn log. The version changelog lives ABOVE the
 # served sentinel in alpha_system_prompt.md, so it is deliberately not in the
@@ -39,4 +55,4 @@ PY
 # (memory: prompt-coverage-sync — the silent partial-update miss that shipped York one unit behind.)
 python3 scripts/check_coverage_sync.py
 
-echo "Regenerated: views/*.csv, alpha_context_compact.txt, web/prompt/alpha_context_compact.txt, web/prompt/prompt_version.txt, alpha_context_full.txt"
+echo "Regenerated: views/*.csv, alpha_context_compact.txt, web/prompt/alpha_context_compact.txt, web/prompt/prompt_version.txt, alpha_context_full.txt, alpha_context_core.txt, alpha_context_slice_*.txt (+ web/prompt/ copies)"

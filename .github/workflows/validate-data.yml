@@ -35,8 +35,19 @@ jobs:
         run: sh scripts/regenerate_artifacts.sh
       - name: Fail if any generated artifact drifted from its source
         run: |
-          if ! git diff --exit-code -- views/ alpha_context_compact.txt alpha_context_full.txt web/prompt/alpha_context_compact.txt web/prompt/prompt_version.txt; then
+          if ! git diff --exit-code -- views/ alpha_context_compact.txt alpha_context_full.txt alpha_context_core.txt 'alpha_context_slice_*.txt' web/prompt/; then
             echo "::error::Generated artifacts are out of sync with data/*.csv. Run 'sh scripts/regenerate_artifacts.sh' and commit the result."
+            exit 1
+          fi
+      - name: Fail if regeneration produced an UNCOMMITTED artifact
+        # `git diff` only sees tracked files. Onboarding a new service area emits a NEW
+        # alpha_context_slice_<area>.txt; without this the slice could go missing from the
+        # repo (and so from the deploy) while every other check stayed green.
+        run: |
+          untracked=$(git ls-files --others --exclude-standard -- 'alpha_context_*.txt' web/prompt/)
+          if [ -n "$untracked" ]; then
+            echo "::error::Regeneration produced artifacts that are not committed:"
+            echo "$untracked"
             exit 1
           fi
 

@@ -2,24 +2,43 @@
 """
 Assembles the alpha runtime context block from Layer 1 + supporting docs.
 
-Two modes:
-  --mode=full    Comprehensive dump of everything in Layer 1 (~147K tokens at
-                 v0.13). Reference baseline; used for design audits and future scaling.
-  --mode=compact V1 alpha runtime version (~107K tokens at v0.13). Trims verbose
-                 internal fields the runtime doesn't need. Used by run_golden_tests.py
-                 and the eventual alpha runtime.
+Four modes:
+  --mode=full    Comprehensive dump of everything in Layer 1. Reference baseline; used
+                 for design audits and future scaling.
+  --mode=compact The full-context runtime artifact. Trims verbose internal fields the
+                 runtime doesn't need. What production serves today, and Arm A of the
+                 sharding golden gate.
+  --mode=core    The SHARED core of the locale-sharded context: behavior, the whole
+                 federal/provincial layer, every reasoning table, the province-wide
+                 interaction rules, and the derived coverage index. Byte-identical for
+                 every user, so it caches once for all traffic.
+  --mode=slices  One alpha_context_slice_<area>.txt per service area: that area's local
+                 programs, resources, geography rows, local joins, single-area interaction
+                 rules and routing prose — whole, not a query-matched subset.
+
+Core + one slice is the sharded prefix (notes/retrieval_design.md §4.1–§4.4). The split is
+by GEOGRAPHY only — the one axis that partitions Layer 1 losslessly; age, diagnosis, income
+and life-stage are never filtered, because surfacing what the family didn't ask is the
+product. `scripts/shard_classify.py` owns the row-level rules, `validate_data.py` enforces
+them, and `check_shard_reconstruction.py` proves core+slices == compact at the artifact level.
 
 Usage:
   python3 scripts/build_alpha_context.py --mode=full    > alpha_context_full.txt
   python3 scripts/build_alpha_context.py --mode=compact > alpha_context_compact.txt
+  python3 scripts/build_alpha_context.py --mode=core    > alpha_context_core.txt
+  python3 scripts/build_alpha_context.py --mode=slices --outdir .
 
-Rebuild both whenever Layer 1 changes; commit both to the repo as snapshots
-of "what the alpha sees at this schema version."
+Never run these by hand for a commit — `sh scripts/regenerate_artifacts.sh` emits all of
+them together and CI fails if any drifts from data/*.csv.
 """
 import argparse
 import csv
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import shard_classify  # noqa: E402  (sibling module; see its docstring for the rules)
+from shard_classify import CORE  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -248,36 +267,12 @@ def _row_count(filename: str) -> int:
         return sum(1 for _ in csv.DictReader(f))
 
 
-_AREA_PREFIXES = ("Regional Municipality of ", "Region of ", "County of ",
-                  "District Municipality of ", "United Counties of ", "City of ", "Town of ")
+_AREA_PREFIXES = shard_classify.AREA_PREFIXES
 
-
-def _area_groups() -> list:
-    """The onboarded local areas, DERIVED from geography_crosswalk — the SINGLE source for every
-    area enumeration in the served schema summary, so the lists can't drift behind the data (the
-    York-omission / Simcoe-sync class of bug). Returns ordered dicts:
-      {'short': 'Peel', 'full': 'Region of Peel', 'kind': 'single'|'lower', 'municipalities': [...]}
-    single-tier areas first (file order), then lower-tier regions (file order), each region carrying
-    its lower-tier municipalities in file order. short = upper_tier minus its governance prefix."""
-    singles, regions, idx = [], [], {}
-    with (ROOT / "data" / "geography_crosswalk.csv").open(encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if r["municipality_type"] == "single_tier":
-                singles.append({"short": r["municipality"], "full": r["municipality"],
-                                "kind": "single", "municipalities": []})
-            else:
-                full = r["upper_tier"]
-                short = full
-                for pre in _AREA_PREFIXES:
-                    if short.startswith(pre):
-                        short = short[len(pre):].strip()
-                        break
-                if full not in idx:
-                    idx[full] = len(regions)
-                    regions.append({"short": short, "full": full, "kind": "lower",
-                                    "municipalities": []})
-                regions[idx[full]]["municipalities"].append(r["municipality"])
-    return singles + regions
+# The onboarded local areas, DERIVED from geography_crosswalk (single source; see
+# shard_classify.area_groups). Kept under the old private name because every area
+# enumeration in the served schema summary is computed from it.
+_area_groups = shard_classify.area_groups
 
 
 def _local_area_list() -> str:
@@ -303,9 +298,26 @@ def _local_area_breakdown(style: str) -> str:
     return ", ".join(singles) + ", " + region_str
 
 
-def schema_compact_summary() -> str:
-    """A 1-page schema overview for compact mode. Counts are derived from the live
-    CSVs (not hardcoded) so the served context can't contradict the rendered data."""
+def _schema_fragments() -> list:
+    """The schema overview as ORDERED, AUDIENCE-TAGGED fragments — one source of prose for
+    three artifacts.
+
+      'both'        -> compact AND core
+      'compact'     -> the compact (full-context) artifact only
+      'core'        -> the sharded core artifact only
+      <area slug>   -> that area's slice (and, concatenated in order, the compact artifact)
+
+    Concatenating every fragment tagged 'both' / 'compact' / <any area> in order reproduces
+    the compact schema summary BYTE-FOR-BYTE (the store-only constraint: this session must not
+    change a served byte — `git diff --quiet alpha_context_compact.txt web/prompt/`).
+
+    The split is the whole point of the rework: the per-area two-tier narratives (how Peel /
+    Halton / York / Simcoe / Toronto route services between tiers, and which local dependencies
+    are modelled) are exactly the prose a family in another area never needs, so it travels with
+    that area's slice. What stays in core is the province-general geography guidance — which
+    region systems exist, that they are parallel axes, and that geography changes WHERE you
+    apply, not WHETHER you qualify.
+    """
     n_programs = _row_count("programs.csv")
     n_requirements = _row_count("requirements.csv")
     n_evidence = _row_count("evidence_types.csv")
@@ -318,7 +330,9 @@ def schema_compact_summary() -> str:
     area_plus = " + ".join(g["short"] for g in _area_groups())
     geo_breakdown = _local_area_breakdown("geography")
     covered_breakdown = _local_area_breakdown("covered")
-    return f"""Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
+
+    return [
+        ("both", f"""Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
 programs ({n_programs} rows): one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
@@ -376,9 +390,27 @@ diagnoses ({n_diagnoses} rows): vocabulary bridge mapping common diagnosis names
   category alone does NOT determine eligibility — every program has a functional gate
   in diagnosis_gate_notes that must be evaluated.
 
-LOCAL TIER ({area_plus}). Two tables describe the municipal layer:
+"""),
 
-geography_crosswalk ({n_geography} rows — {geo_breakdown}): resolves a municipality to the set of non-coincident service regions
+        # ── LOCAL TIER lead-in: the compact artifact carries the whole municipal layer;
+        #    the core artifact carries none of it and explains where it arrives from.
+        ("compact", f"""LOCAL TIER ({area_plus}). Two tables describe the municipal layer:
+
+"""),
+        ("core", """LOCAL TIER — CORE + AREA SLICE. This block is the CORE: everything that is the same for
+every family in Ontario. The municipal layer is sharded by SERVICE AREA and travels in a
+separate slice appended after this block. When the family's locale is known, that area's
+local programs, local resources, geography rows, local joins and local interaction rules
+arrive WHOLE — not a query-matched subset — so reason across them exactly as you do here.
+Until a locale is known, and for any area not yet onboarded, the federal and provincial
+layer below is complete on its own: answer it fully, and route locally by naming the TYPE
+of resource plus the provincial front door (DSO, Ontario Health atHome, 211). The COVERAGE
+INDEX below lists which areas have a slice. Two tables describe the municipal layer:
+
+"""),
+
+        # ── geography_crosswalk: general framing in core, per-area routing in the slices ──
+        ("both", f"""geography_crosswalk ({n_geography} rows — {geo_breakdown}): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -386,16 +418,30 @@ Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Cal
 Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham -> New Tecumseth;
 Stayner/Creemore -> Clearview; Bond Head -> Bradford West Gwillimbury; Coldwater -> Severn).
 Use it to (a) recognize a locale from a former-municipality or neighbourhood
-name, and (b) name the correct regional body. TWO-TIER REGIONS: Mississauga, Brampton, and
+name, and (b) name the correct regional body. """),
+        # The core keeps the two-tier CONCEPT (it needs it to bridge a locale and to know the
+        # detail exists); the per-region specifics travel with their slice.
+        ("core", """TWO-TIER REGIONS: several areas split delivery between an upper-tier
+region or county — the Service System Manager, which delivers Ontario Works, child care and
+social housing — and a lower-tier city or town. WHICH services sit at WHICH tier is not
+uniform: some regions keep specialized transit and fare subsidies regional, others leave them
+with the town. Prefer the program's administering_tier field over inferring the tier, and
+always BRIDGE the locale for the family — say "the Region of Peel, which Mississauga is part
+of" rather than a bare "Peel". The routing detail for the family's own area arrives with that
+area's slice. """),
+        ("peel", """TWO-TIER REGIONS: Mississauga, Brampton, and
 Caledon are lower-tier municipalities whose upper_tier/cmsm is the Region of Peel. In Peel,
 social services (Ontario Works, child care, social housing) AND the region-wide transit
 programs (TransHelp, Affordable Transit) are delivered by the Region of Peel; only
 conventional transit and recreation are delivered by the lower-tier city. When you answer a
 family in a lower-tier municipality, BRIDGE the locale for them — say "the Region of Peel,
-which Mississauga is part of" rather than a bare "Peel". Hamilton and Toronto, by contrast, are
-single-tier. NB the region/city service split is NOT uniform across two-tier regions: in PEEL
+which Mississauga is part of" rather than a bare "Peel". """),
+        ("both", """Hamilton and Toronto, by contrast, are
+single-tier. """),
+        ("halton", """NB the region/city service split is NOT uniform across two-tier regions: in PEEL
 the Region delivers the specialized transit + fare subsidy, but in HALTON specialized transit
-stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. YORK is the
+stays at the lower-tier town/city and only the SPLIT fare subsidy is regional. """),
+        ("york", """YORK is the
 MOST-regional two-tier region: conventional transit (YRT), specialized transit (Mobility
 On-Request, formerly "Mobility Plus"), the income fare subsidy (TAP), AND a region-wide
 recreation/camp subsidy (PLAY) are ALL delivered by the Region of York — the lower-tier York
@@ -406,7 +452,8 @@ Municipality of York, which Markham is part of". One more York twist worth carry
 TAP fare subsidy excludes ONLY people already getting transit help through OW/ODSP (their
 Transit Discount Program) — an anti-double-dip rule, NOT a blanket OW/ODSP exclusion and the
 inverse of the Peel/Halton auto-qualify bypass; an OW/ODSP recipient who is NOT already getting
-transit help can still use TAP. The COUNTY OF SIMCOE is a two-tier county: the County of Simcoe
+transit help can still use TAP. """),
+        ("simcoe", """The COUNTY OF SIMCOE is a two-tier county: the County of Simcoe
 (Service System Manager) delivers Ontario Works, child care, social housing/RGI, Ontario
 Renovates (accessibility) AND the region-wide Simcoe County LINX transit + LINX PLUS+
 specialized transit at the COUNTY (upper) tier; the 16 lower-tier municipalities add only some
@@ -419,10 +466,13 @@ agency), NOT YSSN (which is York's) — but the adult-DD front door DSO Central 
 children's network CTNSY are SHARED with York; (2) home care SPLITS the county — Bradford West
 Gwillimbury, New Tecumseth, and Adjala-Tosorontio are Ontario Health atHome CENTRAL, the other 13
 municipalities are North Simcoe Muskoka. The separated cities Barrie and Orillia are single-tier
-but the County still delivers their social services. (Prefer the
-program's administering_tier field over inferring the tier from prose.) Toronto's six former municipalities — North York,
+but the County still delivers their social services. """),
+        ("both", """(Prefer the
+program's administering_tier field over inferring the tier from prose.)"""),
+        ("toronto", """ Toronto's six former municipalities — North York,
 Scarborough, Etobicoke, York, East York, old Toronto — are aliases, and its home-care region
-subdivides by former municipality).
+subdivides by former municipality)."""),
+        ("both", """
 
 GEOGRAPHY — how to think about WHICH region matters. Ontario has several different,
 non-coincident region systems; a family overlaps ~5 at once, so the crosswalk holds them as
@@ -443,22 +493,38 @@ here, so do not treat them as a locale. Beware that the 6 health regions, the 14
 areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
 different maps — do not cross-wire them.
 
-local_resources ({n_local} rows): the LOCAL providers, routing/intake points, community hubs,
+"""),
+
+        # ── local_resources: shared description, then a compact vs core tail ──
+        ("both", f"""local_resources ({n_local} rows): the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),
-service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
+service_provider, community_hub, advocacy_legal. """),
+        ("compact", f"""serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: {covered_breakdown}. confidence
+areas: {covered_breakdown}. """),
+        ("core", """serves_municipalities is the locale filter. THE CORE
+carries only the province-wide orgs (ARCH, Autism Ontario, Community Living Ontario and the
+other jurisdiction=provincial_on rows) plus the handful of local orgs whose catchment spans
+more than one covered service area; the orgs for the family's own area arrive in that area's
+slice, whole. Covered areas are listed in the COVERAGE INDEX below. """),
+        ("both", """confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.
 
-LOCAL DEPTH (Hamilton + Peel). Municipal programs carry the SAME relational
+"""),
+
+        # ── LOCAL DEPTH: the principle is core; the modelled per-area dependencies are slice ──
+        ("compact", """LOCAL DEPTH (Hamilton + Peel). """),
+        ("core", """LOCAL DEPTH. """),
+        ("both", """Municipal programs carry the SAME relational
 structure as federal/provincial ones: gateway_program_id, requirements, evidence_types,
 join rows, and program_interactions. Reason about local order-of-operations exactly as you
-do upstream. Modeled local dependencies include: the Hamilton Reserved Accessible On-Street
+do upstream. """),
+        ("hamilton", """Modeled local dependencies include: the Hamilton Reserved Accessible On-Street
 Parking Permit is gated by the PROVINCIAL Accessible Parking Permit (get the provincial
 permit first — int_provincial_app_gates_hamilton_parking); and being on ODSP or Ontario
 Works auto-qualifies a household for HSR Fare Assist, bypassing the income test
@@ -468,10 +534,12 @@ sweep now carry the same depth: e.g. Taxi Scrip is hard-gated on ATS/DARTS regis
 receipt auto-qualifies a household for Special Supports (int_odsp_ow_auto_eligible_special_supports);
 and an ODSP/CPP-Disability/DTC benefit letter is reused as municipal disability proof across
 Property Tax Deferral and the Snow Clearing Subsidy (int_disability_proof_reuse_snow_clearing).
-In Peel the same patterns appear at the region level: being on ODSP or Ontario Works
+"""),
+        ("peel", """In Peel the same patterns appear at the region level: being on ODSP or Ontario Works
 auto-qualifies a household for the region-wide Affordable Transit Program, bypassing the
 income test (int_peel_odsp_ow_affordable_transit), and TransHelp registration is a
-functional-eligibility decision (health-professional assessment). Where local reality is
+functional-eligibility decision (health-professional assessment). """),
+        ("both", """Where local reality is
 thin (e.g. inclusive recreation, Caledon recreation via partner orgs) the data stays thin —
 do not invent dependencies that aren't in Layer 1.
 
@@ -479,7 +547,111 @@ All URLs in Layer 1 are authoritative government sources, government-designated
 administrators, or (local tier) the resource's own org-owned site verified live
 (canada.ca, ontario.ca, dsontario.ca, ontariohealthathome.ca, marchofdimes.ca,
 sada.mcss.gov.on.ca, forms.ontariodrugbenefit.ca, services.gov.on.ca, hamilton.ca, etc.).
-"""
+"""),
+    ]
+
+
+def schema_compact_summary() -> str:
+    """The 1-page schema overview for compact mode — assembled from _schema_fragments so the
+    compact artifact stays byte-identical while the same prose feeds core + slices. Counts are
+    derived from the live CSVs (not hardcoded) so the served context can't contradict the
+    rendered data."""
+    return "".join(t for a, t in _schema_fragments() if a != "core")
+
+
+def schema_core_summary() -> str:
+    """The schema overview for the CORE artifact: same table vocabulary, province-general
+    geography guidance, and an explanation of the core + area-slice structure. The per-area
+    two-tier narratives are gone — they travel with their slice."""
+    return "".join(t for a, t in _schema_fragments() if a in ("both", "core"))
+
+
+def _area_lead_in(group: dict) -> str:
+    """A derived one-paragraph lead for a slice's routing block — who the service manager is,
+    which municipalities it covers, and the bridge-the-locale instruction. Computed from
+    geography_crosswalk so a newly onboarded area gets it for free."""
+    if group["kind"] == "single":
+        return (f"{group['full'].upper()} is a SINGLE-TIER municipality: it delivers both the "
+                f"upper-tier services (Ontario Works, child care, social housing) and the "
+                f"lower-tier ones (transit, recreation), so there is no region to bridge to — "
+                f"name {group['full']} directly.")
+    muni = group["municipalities"]
+    muni_str = ", ".join(muni[:-1]) + f", and {muni[-1]}" if len(muni) > 1 else muni[0]
+    the = f"the {group['full']}"
+    extra = ""
+    if group["separated"]:
+        sep = " and ".join(group["separated"])
+        extra = (f" The separated cities {sep} are single-tier municipally, but {the} "
+                 f"still delivers their social services — treat them as part of this service area.")
+    return (f"{group['full'].upper()} is a TWO-TIER service area. {muni_str} are its lower-tier "
+            f"municipalities; {the} is the Service System Manager (Ontario Works, child "
+            f"care, social housing). BRIDGE the locale when you answer — say \"{the}, "
+            f"which {muni[0]} is part of\" rather than a bare \"{group['short']}\"."
+            + extra)
+
+
+def area_routing_prose(slug: str) -> str:
+    """The routing narrative for one service area: a derived lead-in plus the per-area two-tier
+    prose lifted out of the schema summary."""
+    group = next(g for g in _area_groups() if g["slug"] == slug)
+    blocks = [_area_lead_in(group)]
+    blocks += [t.strip() for a, t in _schema_fragments() if a == slug and t.strip()]
+    return "\n\n".join(blocks)
+
+
+def coverage_index() -> str:
+    """The COVERAGE INDEX — derived, therefore drift-proof.
+
+    Sharding means a family outside the loaded slice has NO local rows in context. Without this
+    block the model cannot tell "we have no local data for Ottawa" from "we have none for
+    Markham either" — so it either under-claims coverage it has or invents specifics it doesn't.
+    The index is computed from _area_groups() plus live per-area row counts: onboarding a new
+    area updates it automatically, and it can never enumerate an area the data doesn't carry
+    (memory: prompt-coverage-sync)."""
+    groups = _area_groups()
+    counts = _area_row_counts()
+    lines = [
+        "Local coverage, area by area. An area listed here has a LOCAL SLICE: its municipal",
+        "programs, local organizations, geography rows and local interaction rules. You see the",
+        "slice for the family's own area only — if their area is listed but you have no local rows",
+        "in front of you, the locale hasn't been identified yet, so ask which municipality they're",
+        "in rather than concluding there is nothing local.",
+        "",
+    ]
+    for g in groups:
+        c = counts[g["slug"]]
+        where = (f"{g['full']} — {', '.join(g['municipalities'])}"
+                 if g["kind"] == "lower" else f"{g['full']} (single-tier)")
+        if g["separated"]:
+            where += f" (plus the separated cities {' and '.join(g['separated'])}, whose social services the County delivers)"
+        lines.append(f"- {where}: {c['programs']} municipal programs, {c['resources']} local organizations.")
+    lines += [
+        "",
+        "Everywhere else in Ontario: the federal and provincial layer applies in full and is",
+        "complete in this block — that is where every flagship program and multi-program rule",
+        "lives, and none of it varies by municipality. What is missing for an uncovered area is",
+        "only the municipal top-up layer (local transit fare programs, recreation fee assistance,",
+        "municipal tax/utility relief and the local organization names). Say so plainly, name the",
+        "TYPE of local support to ask about, and route to the provincial front door — Developmental",
+        "Services Ontario for adult developmental services, Ontario Health atHome (1-833-515-1234)",
+        "for home care, 211 Ontario for local community services, and the municipality's own",
+        "accessibility or social-services office. Never invent a local program, office or phone",
+        "number for an area not listed above.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def _area_row_counts() -> dict:
+    """Per-area program + local-resource counts, from the classification layer."""
+    classified = shard_classify.classify_all()
+    counts = {g["slug"]: {"programs": 0, "resources": 0} for g in _area_groups()}
+    for row, dest in classified["programs"]:
+        if dest in counts:
+            counts[dest]["programs"] += 1
+    for row, dest in classified["local_resources"]:
+        if dest in counts:
+            counts[dest]["resources"] += 1
+    return counts
 
 
 def build_full() -> str:
@@ -615,18 +787,228 @@ def build_compact() -> str:
     return "".join(parts)
 
 
+# ══════════════════════════════════════════════════════════════════════════════
+# SHARDED MODES — core + one slice per service area (notes/retrieval_design.md §4.1)
+#
+# Same CSVs, same renderer, same COMPACT_FIELDS/COMPACT_TRUNCATE as compact mode: the
+# only difference is WHICH rows land in which artifact. That is deliberate — it makes
+# `check_shard_reconstruction.py` able to prove core+slices == compact by comparing
+# rendered row blocks, so equivalence is observed, not argued from the code.
+#
+# Layer-2 invariant (§9): the assembled prefix is core → slice(s) → [profile] →
+# conversation, in decreasing order of sharing. Nothing per-user or per-request may
+# ever precede the shared blocks, and the seam takes a slice SET, not one slice —
+# which is why slices are emitted independently and in a canonical order.
+# ══════════════════════════════════════════════════════════════════════════════
+
+SLICE_FILENAME = "alpha_context_slice_{slug}.txt"
+CORE_FILENAME = "alpha_context_core.txt"
+
+
+def _classification():
+    """Row → destination for every shardable table (cached per process)."""
+    global _CLASSIFIED
+    try:
+        return _CLASSIFIED
+    except NameError:
+        _CLASSIFIED = shard_classify.classify_all()
+        return _CLASSIFIED
+
+
+def _dest_map(table: str, key: str) -> dict:
+    return {row[key]: dest for row, dest in _classification()[table]}
+
+
+def build_core() -> str:
+    """The shared core: byte-identical for every user, cached once for all traffic."""
+    prog_dest = _dest_map("programs", "program_id")
+    inter_dest = _dest_map("program_interactions", "interaction_id")
+    res_dest = _dest_map("local_resources", "resource_id")
+
+    parts = []
+    parts.append("# ALPHA RUNTIME CONTEXT — CORE\n")
+    parts.append(f"# Generated from Layer 1 (local tier — {_local_area_list()}).\n")
+    parts.append("# Shared by every user. One or more alpha_context_slice_<area>.txt blocks follow\n")
+    parts.append("# this one when the family's service area is known; nothing per-user precedes it.\n")
+
+    parts.append(header("SYSTEM PROMPT"))
+    parts.append(read_served_prompt())
+
+    parts.append(header("DECLINE LANGUAGE TEMPLATES"))
+    parts.append(read_file(ROOT / "decline_language_map.md"))
+
+    parts.append(header("SCHEMA OVERVIEW — LAYER 1 (CORE)"))
+    parts.append(schema_core_summary())
+
+    parts.append(header("COVERAGE INDEX — WHICH LOCAL AREAS LAYER 1 CARRIES"))
+    parts.append(coverage_index())
+
+    parts.append(header("PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "programs.csv",
+        "programs",
+        field_filter=COMPACT_FIELDS["programs"],
+        row_filter=lambda r: prog_dest.get(r["program_id"]) == CORE,
+        truncate_fields=COMPACT_TRUNCATE,
+    ))
+
+    parts.append(header("REQUIREMENTS"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "requirements.csv",
+        "requirements",
+        field_filter=COMPACT_FIELDS["requirements"],
+    ))
+
+    parts.append(header("EVIDENCE TYPES"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "evidence_types.csv",
+        "evidence_types",
+        field_filter=COMPACT_FIELDS["evidence_types"],
+    ))
+
+    parts.append(header("PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "program_requirement_evidence.csv",
+        "joins",
+        field_filter=COMPACT_FIELDS["program_requirement_evidence"],
+        row_filter=lambda r: (r.get("is_mandatory") == "true" and r.get("is_primary") == "true"
+                              and prog_dest.get(r["program_id"]) == CORE),
+    ))
+
+    parts.append(header("MULTI-PROGRAM INTERACTION RULES (PROVINCE-WIDE)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "program_interactions.csv", "interactions",
+        row_filter=lambda r: inter_dest.get(r["interaction_id"]) == CORE,
+    ))
+
+    parts.append(header("FUND SPEND CATALOG (eligible / excluded / conditional spend per fund)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "fund_spend_catalog.csv",
+        "fund_spend_catalog",
+        field_filter=COMPACT_FIELDS["fund_spend_catalog"],
+    ))
+
+    parts.append(header("DIAGNOSES LOOKUP"))
+    parts.append(csv_to_yaml_like(ROOT / "data" / "diagnoses.csv", "diagnoses"))
+
+    parts.append(header("LOCAL RESOURCES — PROVINCE-WIDE + MULTI-AREA ORGS"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "local_resources.csv",
+        "local_resources",
+        field_filter=COMPACT_FIELDS["local_resources"],
+        row_filter=lambda r: res_dest.get(r["resource_id"]) == CORE,
+        truncate_fields=COMPACT_TRUNCATE_LOCAL,
+    ))
+
+    return "".join(parts)
+
+
+def build_slice(slug: str) -> str:
+    """One service area's local tier, whole — every local program for the area, not a
+    query-matched subset. §4.4: that wholeness is why sharding can't lose local recall."""
+    group = next(g for g in _area_groups() if g["slug"] == slug)
+    prog_dest = _dest_map("programs", "program_id")
+    inter_dest = _dest_map("program_interactions", "interaction_id")
+    res_dest = _dest_map("local_resources", "resource_id")
+    geo_dest = _dest_map("geography_crosswalk", "municipality")
+
+    where = (", ".join(group["municipalities"] + group["separated"]) if group["kind"] == "lower"
+             else f"{group['full']} (single-tier)")
+
+    parts = []
+    parts.append(f"# ALPHA RUNTIME CONTEXT — LOCAL SLICE: {group['full']}\n")
+    parts.append(f"# Municipalities: {where}\n")
+    parts.append("# Appended after alpha_context_core.txt for a family in this service area.\n")
+    parts.append("# The federal/provincial layer, all reasoning tables and the province-wide rules\n")
+    parts.append("# are in the core block — this file is the municipal layer only, and it is complete\n")
+    parts.append("# for this area.\n")
+
+    routing = area_routing_prose(slug)
+    if routing:
+        parts.append(header(f"LOCAL ROUTING — {group['full'].upper()}"))
+        parts.append(routing + "\n")
+
+    parts.append(header(f"GEOGRAPHY CROSSWALK — {group['full'].upper()}"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "geography_crosswalk.csv",
+        "geography_crosswalk",
+        field_filter=COMPACT_FIELDS["geography_crosswalk"],
+        row_filter=lambda r: geo_dest.get(r["municipality"]) == slug,
+    ))
+
+    parts.append(header(f"LOCAL PROGRAMS — {group['full'].upper()}"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "programs.csv",
+        "programs",
+        field_filter=COMPACT_FIELDS["programs"],
+        row_filter=lambda r: prog_dest.get(r["program_id"]) == slug,
+        truncate_fields=COMPACT_TRUNCATE,
+    ))
+
+    parts.append(header("LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "program_requirement_evidence.csv",
+        "joins",
+        field_filter=COMPACT_FIELDS["program_requirement_evidence"],
+        row_filter=lambda r: (r.get("is_mandatory") == "true" and r.get("is_primary") == "true"
+                              and prog_dest.get(r["program_id"]) == slug),
+    ))
+
+    parts.append(header("LOCAL MULTI-PROGRAM INTERACTION RULES"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "program_interactions.csv", "interactions",
+        row_filter=lambda r: inter_dest.get(r["interaction_id"]) == slug,
+    ))
+
+    parts.append(header("LOCAL RESOURCES"))
+    parts.append(csv_to_yaml_like(
+        ROOT / "data" / "local_resources.csv",
+        "local_resources",
+        field_filter=COMPACT_FIELDS["local_resources"],
+        row_filter=lambda r: res_dest.get(r["resource_id"]) == slug,
+        truncate_fields=COMPACT_TRUNCATE_LOCAL,
+    ))
+
+    return "".join(parts)
+
+
+def write_slices(outdir: Path) -> list:
+    """Emit every slice in canonical order. Returns [(slug, path, chars)]."""
+    written = []
+    for slug in shard_classify.area_slugs():
+        text = build_slice(slug)
+        path = outdir / SLICE_FILENAME.format(slug=slug)
+        path.write_text(text, encoding="utf-8")
+        written.append((slug, path, len(text)))
+    return written
+
+
 def main():
     parser = argparse.ArgumentParser(description="Build alpha runtime context block.")
     parser.add_argument(
         "--mode",
-        choices=["full", "compact"],
+        choices=["full", "compact", "core", "slices"],
         default="compact",
-        help="full = comprehensive (~147K tokens); compact = V1 alpha runtime (~107K tokens).",
+        help="full = comprehensive; compact = the V1 full-context runtime artifact; "
+             "core = the shared sharded core (stdout); "
+             "slices = one alpha_context_slice_<area>.txt per service area (written to --outdir).",
+    )
+    parser.add_argument(
+        "--outdir", default=str(ROOT),
+        help="Directory the --mode=slices files are written to (default: repo root).",
     )
     args = parser.parse_args()
 
+    if args.mode == "slices":
+        written = write_slices(Path(args.outdir))
+        for slug, path, n in written:
+            sys.stderr.write(f"Wrote {path.name}: {n:,} chars (~{n//4:,} tokens estimated)\n")
+        return
+
     if args.mode == "full":
         output = build_full()
+    elif args.mode == "core":
+        output = build_core()
     else:
         output = build_compact()
 
@@ -636,7 +1018,7 @@ def main():
         f"{len(output):,} chars (~{len(output)//4:,} tokens estimated)\n"
     )
 
-    if args.mode == "compact":
+    if args.mode in ("compact", "core"):
         flagged = report_compact_truncations()
         if flagged:
             sys.stderr.write(

@@ -1,0 +1,1269 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Hamilton
+# Municipalities: Hamilton (single-tier)
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — HAMILTON
+==============================================================================
+
+HAMILTON is a SINGLE-TIER municipality: it delivers both the upper-tier services (Ontario Works, child care, social housing) and the lower-tier ones (transit, recreation), so there is no region to bridge to — name Hamilton directly.
+
+Modeled local dependencies include: the Hamilton Reserved Accessible On-Street
+Parking Permit is gated by the PROVINCIAL Accessible Parking Permit (get the provincial
+permit first — int_provincial_app_gates_hamilton_parking); and being on ODSP or Ontario
+Works auto-qualifies a household for HSR Fare Assist, bypassing the income test
+(int_odsp_ow_auto_eligible_fare_assist). The 7 programs added in the v0.13 confirmatory
+sweep now carry the same depth: e.g. Taxi Scrip is hard-gated on ATS/DARTS registration
+(gateway + the ATS Photo ID enrollment artifact — int_ats_gates_taxi_scrip); ODSP/OW
+receipt auto-qualifies a household for Special Supports (int_odsp_ow_auto_eligible_special_supports);
+and an ODSP/CPP-Disability/DTC benefit letter is reused as municipal disability proof across
+Property Tax Deferral and the Snow Clearing Subsidy (int_disability_proof_reuse_snow_clearing).
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — HAMILTON
+==============================================================================
+
+# geography_crosswalk (1 rows)
+
+--- Hamilton
+  municipality: Hamilton
+  municipality_type: single_tier
+  former_municipalities: Dundas|Ancaster|Stoney Creek|Flamborough|Glanbrook
+  cmsm: City of Hamilton (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Ron Joyce Children's Health Centre (Hamilton Health Sciences / McMaster Children's Hospital)
+  school_boards: HWDSB|HWCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-11
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — HAMILTON
+==============================================================================
+
+# programs (17 rows)
+
+--- prog_hsr_fare_assist (HSR Fare Assist)
+  program_id: prog_hsr_fare_assist
+  name: HSR Fare Assist
+  short_name: Fare Assist
+  plain_language_summary: If your household income is at or below the Low-Income Measure — or anyone in the household is on ODSP or Ontario Works — you can get 50% off single-ride PRESTO fares on Hamilton's buses, including DARTS accessible trips. The discount covers you, a spouse, and children aged 13 to 17. You re-apply once a year.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (HSR)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability gate; income-based. Recipients of ODSP or Ontario Works are automatically eligible; otherwise household income at or below the Statistics Canada Low-Income Measure (LIM).
+  typical_annual_value_notes: 50% off single-ride PRESTO fares; weekly fare-capping after 11 paid trips. Dollar value depends on how much the household rides.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  amount_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  action_url: https://specialsupportsbenefits.hamilton.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_ats_darts (Accessible Transportation Services (DARTS))
+  program_id: prog_hamilton_ats_darts
+  name: Accessible Transportation Services (DARTS)
+  short_name: ATS / DARTS
+  plain_language_summary: If a physical or functional condition means the regular HSR bus doesn't work for you, you can register for door-to-door, shared-ride transit operated by DARTS. Eligibility is decided case-by-case based on what you can manage getting around — not on a specific diagnosis or your income. A health professional completes part of the application, and a decision takes up to about two weeks.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (HSR Accessible Transportation Services; service delivered by DARTS)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Functional eligibility — a physical/functional limitation or health condition preventing use of conventional HSR. Not diagnosis- or income-based, decided case-by-case. A Health Care Professional (physician, nurse practitioner, RN, chiropractor, physiotherapist, occupational therapist, or regulated/licensed MSW) must complete part of the application.
+  typical_annual_value_notes: Fares are the same as conventional HSR; HSR Fare Assist discount also applies to DARTS trips.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
+  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
+  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/darts
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_accessible_parking_permit (Reserved Accessible On-Street Parking Permit)
+  program_id: prog_hamilton_accessible_parking_permit
+  name: Reserved Accessible On-Street Parking Permit
+  short_name: Reserved Accessible Parking Permit
+  plain_language_summary: If you hold a permanent provincial Accessible Parking Permit and street parking near your home is hard to find, the City can reserve one 'No Parking Except by Permit' space near your address just for you. You need the provincial permit first, must live on that street, and have a vehicle registered to your address. You renew it each year before January 1.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Parking)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Requires a valid permanent provincial (ServiceOntario/MTO) Accessible Parking Permit as the upstream gate. No separate diagnostic test at the municipal level.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  apply_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_rap (Recreation Assistance Program)
+  program_id: prog_hamilton_rap
+  name: Recreation Assistance Program
+  short_name: RAP
+  plain_language_summary: If your family lives below the Low-Income Measure, this program helps cover the cost of organized sports and recreation — 50% off affiliated minor-sport league fees (up to a cap) and 65% off year-round Camp Kidaca (up to 15 days). The subsidy is aimed at children under 18.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Recreation)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability gate; income-based (after-tax Low-Income Measure, line 23600). Subsidy is allocated to children under 18.
+  typical_annual_value_notes: 50% off affiliated minor-sport league fees (max $100 on baseball/soccer/lacrosse, $150 on aquatics/hockey/skating/ringette); 65% off year-round Camp Kidaca up to 15 days at base fee.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  amount_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  eligibility_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  apply_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  contact_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  action_url: https://www.hamilton.ca/form/recreation-assistance-program-ap
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_camp_kidaca_support (Camp Kidaca Support Program)
+  program_id: prog_hamilton_camp_kidaca_support
+  name: Camp Kidaca Support Program
+  short_name: Camp Kidaca Support
+  plain_language_summary: Camp Kidaca is the City's day camp, and the Support Program adds extra staffing — roughly one staff member for every one to three campers — so a child who needs more help can take part. It's the route to an inclusive day-camp spot for a child with a disability.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Recreation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For school-age campers who need additional support to participate; support-need based, not a specific diagnosis.
+  typical_annual_value_notes: Support staffing ratio roughly 1:1 to 1:3. Camp fees themselves can be subsidized via the Recreation Assistance Program (65% off, up to 15 days).
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
+  eligibility_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
+  apply_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
+  contact_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_adapted_inclusive_rec (Adapted and Inclusive Recreation Programming)
+  program_id: prog_hamilton_adapted_inclusive_rec
+  name: Adapted and Inclusive Recreation Programming
+  short_name: Adapted & Inclusive Programming
+  plain_language_summary: The City runs recreation programs designed for people with disabilities — adapted activities plus support to take part in regular programs. It's the main municipal door to inclusive recreation in Hamilton, for both children and adults.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Recreation)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For people with disabilities; support-need based, not a specific diagnosis.
+  typical_annual_value_notes: Program fees apply and may be offset by the Recreation Assistance Program.
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
+  eligibility_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
+  apply_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
+  contact_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_rcf_subsidy (Residential Care Facilities Subsidy Program)
+  program_id: prog_hamilton_rcf_subsidy
+  name: Residential Care Facilities Subsidy Program
+  short_name: RCF Subsidy
+  plain_language_summary: If an adult needs to live in a licensed residential care facility (this used to be called the Domiciliary Hostel program), the City subsidizes the cost of room, board, and some care. It supports adults with developmental disabilities, acquired brain injury, or mental-health needs who can't live fully independently but don't need a nursing home.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Housing Services)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Serves adults who need supervised residential care — including those with developmental disabilities, acquired brain injury, mental-health needs, or age-related frailty — who do not require long-term care (nursing-home) level. Need-based, not a single diagnosis.
+  typical_annual_value_notes: Per-diem subsidy paid toward room, board and care in a licensed residential care facility (a figure around $65/day is commonly cited; confirm the current rate with the City). Annual total not pre-computed here.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
+  apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- prog_hamilton_property_tax_deferral (Property Tax Deferral for Low-Income Seniors and Persons with Disabilities)
+  program_id: prog_hamilton_property_tax_deferral
+  name: Property Tax Deferral for Low-Income Seniors and Persons with Disabilities
+  short_name: Property Tax Deferral
+  plain_language_summary: If you own and live in your Hamilton home on a low income, the City lets you put off paying property tax. There are two options: defer just the annual increase (no interest charged) or defer the full tax bill (interest and a fee apply). You qualify if you are 65 or older OR you receive ODSP, the federal Guaranteed Income Supplement, or a CPP disability benefit. The deferred amount is repaid when the home is sold.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Taxation)
+  program_type: income_support
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic test. The disability pathway qualifies homeowners who receive ODSP, the federal Guaranteed Income Supplement, or a CPP disability benefit; the parallel 65+ pathway is age-based.
+  typical_annual_value_notes: Value equals the deferred property-tax amount, which varies by assessment. Increase-only deferral carries no interest; full deferral carries interest (4.45% in 2026) plus a $200 application fee and an annual renewal fee. Confirm current income thresholds and rates with the City.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
+  apply_url: https://www.hamilton.ca/sites/default/files/2026-03/propertytaxes-full-deferral-of-tax-application-2026.pdf
+  contact_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_special_supports (Special Supports Program)
+  program_id: prog_hamilton_special_supports
+  name: Special Supports Program
+  short_name: Special Supports
+  plain_language_summary: If you live in Hamilton on a low income — or you are on Ontario Works or ODSP — and you need help paying for health-related items such as medical equipment, devices, or certain services to live independently, the City can cover the cost. You apply through the City's financial-supports office.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Open to OW/ODSP recipients and to low-income Hamilton residents 18+ below the Low-Income Measure. Excludes people living in care facilities, sponsored immigrants, and the self-employed.
+  typical_annual_value_notes: Covers approved health-related equipment, devices, and services. Amount depends on the item approved.
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
+  apply_url: https://specialsupportsbenefits.hamilton.ca/
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_snow_clearing_subsidy (Snow Clearing Subsidy)
+  program_id: prog_hamilton_snow_clearing_subsidy
+  name: Snow Clearing Subsidy
+  short_name: Snow Clearing Subsidy
+  plain_language_summary: Hamilton's by-law requires homeowners to clear the sidewalk in front of their home. If you cannot do it yourself — because you are 65 or older or have a disability — and no other adult in the home can, this subsidy helps pay for snow clearing. It is for lower-income households; if you are under 65 you show proof of disability (such as CPP disability, the Disability Tax Credit, or ODSP).
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility is based on inability to clear snow due to age (65+) or disability, not a specific diagnosis. Under-65 applicants provide proof of disability (CPP-Disability, Disability Tax Credit, or ODSP). No able-bodied adult may live in the home.
+  typical_annual_value_notes: Seasonal subsidy toward sidewalk snow-clearing costs. Amount set by the City.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
+  apply_url: https://www.hamilton.ca/sites/default/files/2026-02/Snow-Angels-Application-Snow-Removal-Subsidy-Fillable-2026.pdf
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_access_to_housing (Access to Housing (Subsidized Housing Registry))
+  program_id: prog_hamilton_access_to_housing
+  name: Access to Housing (Subsidized Housing Registry)
+  short_name: Access to Housing
+  plain_language_summary: Access to Housing is the City's central waiting list for rent-geared-to-income and subsidized housing in Hamilton — one application covers many housing providers. Rent is set at about 30% of your household income. There is a special-needs / modified-unit stream for people who need an accessible unit, plus priority categories for certain situations. Income and assets must be below provincial limits, and waitlists are long.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Housing Services — Access to Housing)
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. A special-needs / modified-unit pathway exists for applicants who require an accessible or supportive unit.
+  typical_annual_value_notes: Rent-geared-to-income (about 30% of gross household income, or the social-assistance rent scale). Subsidy value depends on income and market rent.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/priority-applications
+  apply_url: https://www.hamilton.ca/sites/default/files/2026-02/supportedhousing-access-to-housing-application-package-2026.pdf
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_taxi_scrip (Taxi Scrip Program)
+  program_id: prog_hamilton_taxi_scrip
+  name: Taxi Scrip Program
+  short_name: Taxi Scrip
+  plain_language_summary: If you are registered for Hamilton's Accessible Transportation Services (DARTS), you can buy books of subsidized taxi coupons (scrip) to use with licensed taxis — a flexible alternative to booking a DARTS ride. Eligibility is the same functional test as DARTS, not income-based. You need your ATS Photo ID to order.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (HSR Accessible Transportation Services)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_hamilton_ats_darts
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Same functional eligibility as ATS/DARTS — a physical or functional condition preventing use of conventional HSR. Not diagnosis- or income-based. Requires existing ATS registration and an ATS Photo ID.
+  typical_annual_value_notes: Subsidized taxi coupon books; the City discounts the face value. Used with licensed Hamilton taxis.
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
+  apply_url: https://www.hamilton.ca/sites/default/files/2026-04/hsr-taxi-scrip-program-user-guide-mar2026.pdf
+  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_home_management (Home Management Program)
+  program_id: prog_hamilton_home_management
+  name: Home Management Program
+  short_name: Home Management
+  plain_language_summary: Short-term, in-home coaching to build everyday living skills — budgeting, household routines, and finding your way around community services. It is for low-income Hamilton residents (including people on Ontario Works or ODSP) who can manage tasks with some guidance. A worker visits you at home for a limited period.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Ontario Works / Financial Stability Supports)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Requires the capacity to perform tasks independently with coaching — may not fit people who need ongoing hands-on support rather than short-term skill-building. Most relevant for milder developmental disability or independent-living transitions.
+  typical_annual_value_notes: Free short-term in-home coaching. No cash benefit.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
+  apply_url: https://www.hamilton.ca/sites/default/files/2025-02/supports-home-management-referral-form-fillable-feb2025.pdf
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_ontario_renovates_pwd (Person with Disabilities Ontario Renovates)
+  program_id: prog_hamilton_ontario_renovates_pwd
+  name: Person with Disabilities Ontario Renovates
+  short_name: Ontario Renovates (Accessibility)
+  plain_language_summary: If you own your Hamilton home, live on a low-to-moderate income, and need accessibility modifications (ramps, bathroom changes, lifts), the City offers a forgivable loan of up to $25,000. If you stay in the home for the loan term (10 years), you do not pay it back. Your home's value and your household income must be under the program limits.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (Housing Services) — provincially funded (Ontario Renovates)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For low-to-moderate-income owner-occupant households that include a person with a disability requiring home accessibility modifications. Need-based, not a specific diagnosis.
+  typical_annual_value_high: 25000
+  typical_annual_value_notes: Forgivable loan up to $25,000 for accessibility modifications; forgiven if the owner remains in the home for the 10-year term. Home value and income caps apply (home value <= ~$300,000; household income <= ~$60,000 — confirm current limits).
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
+  apply_url: https://www.hamilton.ca/sites/default/files/2022-11/supportedhousing-ontario-renovates-homeowner-application.pdf
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- prog_hamilton_adult_dental_clinic (Hamilton Public Health Adult Dental Clinic)
+  program_id: prog_hamilton_adult_dental_clinic
+  name: Hamilton Public Health Adult Dental Clinic
+  short_name: Hamilton Adult Dental Clinic
+  plain_language_summary: If the person you care for is a Hamilton adult under 65 with a low income and no dental insurance, Hamilton Public Health runs free dental clinics — exams, x-rays, cleanings, fillings, and extractions, at no cost. You fill out one application form, and the clinic calls to book once you're approved.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Public Health Services (Dental Health)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability diagnosis required. Income-based with a disability hook: people with disabilities are disproportionately uninsured/low-income, and dental coverage is limited for ODSP recipients. Open to any low-income, uninsured Hamilton adult under 65.
+  typical_annual_value_notes: Service is free (no fee); dollar value depends on treatment and is not published per person. Exams, x-rays, cleanings, fillings, extractions.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  eligibility_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  apply_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Appointment-based clinical service; capacity-limited.
+  program_mechanics: Submit application → Public Health reviews income/insurance → clinic phones approved applicants to book → treatment at no cost.
+  last_verified_date: 2026-06-23
+  confidence: medium
+
+--- prog_hamilton_housing_emergency_fund (Hamilton Housing Emergency Fund)
+  program_id: prog_hamilton_housing_emergency_fund
+  name: Hamilton Housing Emergency Fund
+  short_name: Hamilton HEF
+  plain_language_summary: If you're at risk of losing housing in Hamilton — behind on rent, facing a utility cutoff, or needing last month's rent to move somewhere affordable — the Housing Emergency Fund can help with a one-time payment. It's open to people on ODSP or Ontario Works and other low-income households, as long as housing costs aren't more than 95% of your income.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Social Services (intake via Hamilton Housing Help Centre)
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required. ODSP recipients are an explicitly named eligible stream and a primary user group; also open to OW recipients and low-income non-recipients.
+  typical_annual_value_notes: Maximum is set by household size over a rolling 24-month period (table on the application sheet — not a stable public figure). Covers last month's rent (ODSP/OW), rent arrears, and utility arrears.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Budget-limited; per-household cap by size within a rolling 24-month period. One-time per qualifying crisis.
+  program_mechanics: Submit application + ODSP/OW stub (≤30 days) at the correct intake point → eligibility review (95% income test, residency, crisis) → if approved, payment to landlord/utility within ~15 business days.
+  last_verified_date: 2026-06-23
+  confidence: medium
+
+--- prog_hsr_support_person (HSR Support Person ID Card)
+  program_id: prog_hsr_support_person
+  name: HSR Support Person ID Card
+  short_name: HSR Support Person
+  plain_language_summary: If someone needs a person with them to travel safely on Hamilton's HSR buses — for communication, mobility, personal care, or medical reasons — this free photo ID card lets one support person ride free on every trip. A health-care professional certifies the need; the card is issued through Accessible Transportation Services (ATS).
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton (HSR — Accessible Transportation Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Permanent or temporary disability requiring help when travelling on HSR; a health-care professional certifies the need for a support person.
+  typical_annual_value_notes: Free fare for one support person on every HSR trip; the rider pays their own fare. The card is free; valid 3 years; about $18.84 to replace a lost card.
+  application_lifecycle: periodic
+  renewal_interval_years: 3
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  action_url: https://www.hamilton.ca/sites/default/files/2022-04/hsr-ats-support-person-application.pdf
+  program_mechanics: Apply through Accessible Transportation Services (ATS) with a health-care professional's certification of the need for a support person. Present the card when a support person travels with you; one support person rides free per trip (the person can change). Renew every 3 years.
+  last_verified_date: 2026-08-06
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (36 rows)
+
+--- prog_hamilton_accessible_parking_permit
+  program_id: prog_hamilton_accessible_parking_permit
+  requirement_id: req_proof_of_provincial_app
+  evidence_type_id: et_provincial_app_permit
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_accessible_parking_permit
+  program_id: prog_hamilton_accessible_parking_permit
+  requirement_id: req_applicant_address
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 3
+
+--- prog_hamilton_accessible_parking_permit
+  program_id: prog_hamilton_accessible_parking_permit
+  requirement_id: req_vehicle_registered_to_home_address
+  evidence_type_id: et_vehicle_registration
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_ats_darts
+  program_id: prog_hamilton_ats_darts
+  requirement_id: req_functional_impact_description
+  evidence_type_id: et_ats_application_form
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_ats_darts
+  program_id: prog_hamilton_ats_darts
+  requirement_id: req_practitioner_certification
+  evidence_type_id: et_ats_application_form
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_rcf_subsidy
+  program_id: prog_hamilton_rcf_subsidy
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_rcf_subsidy
+  program_id: prog_hamilton_rcf_subsidy
+  requirement_id: req_residential_care_need_assessment
+  evidence_type_id: et_rcf_schedule20_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hsr_fare_assist
+  program_id: prog_hsr_fare_assist
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_rap
+  program_id: prog_hamilton_rap
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_property_tax_deferral
+  program_id: prog_hamilton_property_tax_deferral
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_property_tax_deferral
+  program_id: prog_hamilton_property_tax_deferral
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_property_tax_deferral
+  program_id: prog_hamilton_property_tax_deferral
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_disability_benefit_award_letter
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  applies_when_age_max: 64
+  applies_when_other_condition: Disability pathway (under-65 applicants); 65+ qualify by age
+
+--- prog_hamilton_property_tax_deferral
+  program_id: prog_hamilton_property_tax_deferral
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_property_tax_deferral_form
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_special_supports
+  program_id: prog_hamilton_special_supports
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 3
+
+--- prog_hamilton_special_supports
+  program_id: prog_hamilton_special_supports
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  applies_when_other_condition: Income pathway (non-OW/ODSP applicants)
+
+--- prog_hamilton_special_supports
+  program_id: prog_hamilton_special_supports
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_special_supports
+  program_id: prog_hamilton_special_supports
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_special_supports_application
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_snow_clearing_subsidy
+  program_id: prog_hamilton_snow_clearing_subsidy
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_snow_clearing_subsidy
+  program_id: prog_hamilton_snow_clearing_subsidy
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_snow_clearing_subsidy
+  program_id: prog_hamilton_snow_clearing_subsidy
+  requirement_id: req_proof_of_disability_status_municipal
+  evidence_type_id: et_disability_benefit_award_letter
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  applies_when_age_max: 64
+  applies_when_other_condition: Under-65 applicants (65+ qualify by age)
+
+--- prog_hamilton_snow_clearing_subsidy
+  program_id: prog_hamilton_snow_clearing_subsidy
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_snow_clearing_application
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_access_to_housing
+  program_id: prog_hamilton_access_to_housing
+  requirement_id: req_citizenship_or_immigration_status
+  evidence_type_id: et_immigration_status_document
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_access_to_housing
+  program_id: prog_hamilton_access_to_housing
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_financial_disclosure_documents
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_access_to_housing
+  program_id: prog_hamilton_access_to_housing
+  requirement_id: req_no_social_housing_arrears
+  evidence_type_id: et_ath_application_package
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_access_to_housing
+  program_id: prog_hamilton_access_to_housing
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  applies_when_other_condition: Special-needs/modified-unit stream only
+
+--- prog_hamilton_access_to_housing
+  program_id: prog_hamilton_access_to_housing
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_ath_application_package
+  is_mandatory: true
+  is_primary: true
+  applies_when_age_min: 16
+  applies_when_other_condition: Applicant must be 16+
+
+--- prog_hamilton_taxi_scrip
+  program_id: prog_hamilton_taxi_scrip
+  requirement_id: req_proof_of_ats_registration
+  evidence_type_id: et_ats_photo_id
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_home_management
+  program_id: prog_hamilton_home_management
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 3
+
+--- prog_hamilton_home_management
+  program_id: prog_hamilton_home_management
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+  applies_when_other_condition: Income pathway
+
+--- prog_hamilton_home_management
+  program_id: prog_hamilton_home_management
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_home_management_referral
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_ontario_renovates_pwd
+  program_id: prog_hamilton_ontario_renovates_pwd
+  requirement_id: req_proof_of_home_ownership_occupancy
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_ontario_renovates_pwd
+  program_id: prog_hamilton_ontario_renovates_pwd
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_ontario_renovates_pwd
+  program_id: prog_hamilton_ontario_renovates_pwd
+  requirement_id: req_property_value_limit
+  evidence_type_id: et_property_assessment_notice
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hamilton_ontario_renovates_pwd
+  program_id: prog_hamilton_ontario_renovates_pwd
+  requirement_id: req_accessibility_modification_need
+  evidence_type_id: et_ot_assessment_hvmp
+  is_mandatory: true
+  is_primary: true
+  recency_required_months: 12
+
+--- prog_hamilton_ontario_renovates_pwd
+  program_id: prog_hamilton_ontario_renovates_pwd
+  requirement_id: req_municipal_program_application
+  evidence_type_id: et_ontario_renovates_application
+  is_mandatory: true
+  is_primary: true
+
+--- prog_hsr_support_person
+  program_id: prog_hsr_support_person
+  requirement_id: req_proof_of_health_related_need
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (5 rows)
+
+--- int_provincial_app_gates_hamilton_parking (Provincial Accessible Parking Permit gates Hamilton reserved on-street permit)
+  interaction_id: int_provincial_app_gates_hamilton_parking
+  name: Provincial Accessible Parking Permit gates Hamilton reserved on-street permit
+  description: Hamilton's Reserved Accessible On-Street Parking Permit requires the applicant to already hold a valid permanent provincial (ServiceOntario) Accessible Parking Permit. The provincial permit is the upstream gate; without it the municipal reserved space cannot be requested.
+  programs_involved: prog_accessible_parking_permit|prog_hamilton_accessible_parking_permit
+  kind: cascade
+  trigger: Applicant holds a valid permanent provincial Accessible Parking Permit
+  consequence: Applicant may apply to the City of Hamilton to reserve an accessible on-street parking space near their home
+  applies_when_other_condition: Applicant lives on the street and has a vehicle registered to that address
+  source_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  last_verified_date: 2026-06-02
+  confidence: high
+  notes: Captured structurally via gateway_program_id on prog_hamilton_accessible_parking_permit; this row makes the local-to-provincial dependency explicit for multi-hop reasoning. First modeled local-tier cascade in the Hamilton pilot.
+
+--- int_odsp_ow_auto_eligible_fare_assist (ODSP/Ontario Works status auto-qualifies for HSR Fare Assist)
+  interaction_id: int_odsp_ow_auto_eligible_fare_assist
+  name: ODSP/Ontario Works status auto-qualifies for HSR Fare Assist
+  description: Anyone in the household who is on ODSP or Ontario Works makes the household automatically eligible for HSR Fare Assist (50% off PRESTO single-ride fares), bypassing the Low-Income Measure income test.
+  programs_involved: prog_odsp|prog_ow|prog_hsr_fare_assist
+  kind: bypass
+  trigger: A household member is enrolled in ODSP or Ontario Works
+  consequence: Household qualifies for HSR Fare Assist without an income-document review (LIM test bypassed)
+  source_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  last_verified_date: 2026-06-02
+  confidence: high
+  notes: Local program consuming provincial-enrollment status as a bypass — the ODSP/OW eligibility letter substitutes for the income test. Demonstrates provincial-to-local evidence reuse in the pilot.
+
+--- int_ats_gates_taxi_scrip (ATS/DARTS registration gates the Taxi Scrip Program)
+  interaction_id: int_ats_gates_taxi_scrip
+  name: ATS/DARTS registration gates the Taxi Scrip Program
+  description: Hamilton's Taxi Scrip Program is available only to people already registered for Accessible Transportation Services (ATS/DARTS). ATS registration — the functional transit-eligibility decision — is the upstream gate; the ATS Photo ID it produces is required to order scrip.
+  programs_involved: prog_hamilton_ats_darts|prog_hamilton_taxi_scrip
+  kind: cascade
+  trigger: Applicant is a registered ATS/DARTS user holding a valid ATS Photo ID
+  consequence: Applicant may purchase subsidized taxi-scrip coupon books as an alternative to booking DARTS rides
+  source_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
+  last_verified_date: 2026-06-02
+  confidence: medium
+  notes: Captured structurally via gateway_program_id on prog_hamilton_taxi_scrip; this row makes the local-to-local dependency explicit for multi-hop reasoning. Added in the v0.13 confirmatory hamilton.ca sweep.
+
+--- int_odsp_ow_auto_eligible_special_supports (ODSP/Ontario Works status auto-qualifies for the Special Supports Program)
+  interaction_id: int_odsp_ow_auto_eligible_special_supports
+  name: ODSP/Ontario Works status auto-qualifies for the Special Supports Program
+  description: Recipients of ODSP or Ontario Works are automatically eligible for the City of Hamilton Special Supports Program, bypassing the separate Low-Income Measure income test that other low-income applicants must meet.
+  programs_involved: prog_odsp|prog_ow|prog_hamilton_special_supports
+  kind: bypass
+  trigger: Applicant is enrolled in ODSP or Ontario Works
+  consequence: Applicant qualifies for Special Supports without a separate LIM income-document review
+  source_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
+  last_verified_date: 2026-06-02
+  confidence: medium
+  notes: Local program consuming provincial-enrollment status as a bypass — mirrors int_odsp_ow_auto_eligible_fare_assist. Added in the v0.13 confirmatory hamilton.ca sweep.
+
+--- int_disability_proof_reuse_snow_clearing (ODSP/CPP-Disability/DTC status serves as disability proof for the Snow Clearing Subsidy)
+  interaction_id: int_disability_proof_reuse_snow_clearing
+  name: ODSP/CPP-Disability/DTC status serves as disability proof for the Snow Clearing Subsidy
+  description: For under-65 applicants to Hamilton's Snow Clearing Subsidy, enrollment in ODSP, receipt of a CPP disability benefit, or holding the Disability Tax Credit satisfies the proof-of-disability requirement; the household income test still applies.
+  programs_involved: prog_odsp|prog_dtc|prog_hamilton_snow_clearing_subsidy
+  kind: evidence_reuse
+  trigger: Under-65 applicant holds ODSP, a CPP disability benefit, or the Disability Tax Credit
+  consequence: Disability proof requirement is satisfied without separate medical documentation (income test still applies)
+  applies_when_age_max: 64
+  source_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
+  last_verified_date: 2026-06-02
+  confidence: medium
+  notes: evidence_reuse (not a full bypass): the disability test is satisfied by existing enrollment, but the income test remains. Added in the v0.13 confirmatory hamilton.ca sweep.
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (24 rows)
+
+--- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
+  resource_id: loc_contact_hamilton
+  name: Contact Hamilton for Children's and Developmental Services
+  short_name: Contact Hamilton
+  plain_language_summary: Contact Hamilton is the single front door for the city's children's and developmental services. You call them to get information, talk through what your child or family member needs, and get connected to funded services — including coordinated planning when several services are involved at once.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
+  phone: 905-570-8888
+  overview_url: https://contacthamilton.ca/
+  intake_url: https://contacthamilton.ca/our-services/
+  contact_url: https://contacthamilton.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_dsohnr (Developmental Services Ontario Hamilton Niagara Region)
+  resource_id: loc_dsohnr
+  name: Developmental Services Ontario Hamilton Niagara Region
+  short_name: DSOHNR
+  plain_language_summary: DSOHNR is the regional front door to Ontario-funded adult developmental services. You apply here (from age 16, confirmed at 18) to be found eligible — which is what unlocks Passport funding and adult supports. It's the local office of the province-wide DSO system.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
+  service_system_region: Hamilton Niagara Region
+  administers_programs: prog_dso
+  address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
+  phone: 1-877-376-4674
+  overview_url: https://dsohnr.ca/
+  intake_url: https://dsohnr.ca/
+  contact_url: https://dsohnr.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_passport_hn (Passport Hamilton Niagara)
+  resource_id: loc_passport_hn
+  name: Passport Hamilton Niagara
+  short_name: Passport HN
+  plain_language_summary: Passport HN runs the Passport funding program locally — the money adults with a developmental disability can use for community participation, respite, and caregiver relief. Once DSO confirms eligibility, this is the office that helps set up and manage your Passport funding.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
+  service_system_region: Hamilton Niagara Region
+  administers_programs: prog_passport_baseline|prog_passport_full
+  parent_org: Contact Hamilton
+  address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
+  phone: 1-866-288-9659
+  overview_url: https://passporthn.ca/
+  intake_url: https://passporthn.ca/
+  contact_url: https://passporthn.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_community_living_hamilton (Community Living Hamilton)
+  resource_id: loc_community_living_hamilton
+  name: Community Living Hamilton
+  short_name: CLH
+  plain_language_summary: Community Living Hamilton is the city's largest agency supporting adults with developmental disabilities — about 1,400 people — with housing, day programs, employment, respite, and childcare inclusion. For many Hamilton families it's the anchor provider.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  administers_programs: prog_special_needs_resourcing
+  address: 191 York Blvd, Hamilton, ON L8R 1Y6
+  phone: 905-528-0281
+  overview_url: https://communitylivinghamilton.com/
+  contact_url: https://communitylivinghamilton.com/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_ywca_hamilton_dev_services (YWCA Hamilton Developmental Services)
+  resource_id: loc_ywca_hamilton_dev_services
+  name: YWCA Hamilton Developmental Services
+  short_name: YWCA Imagine Day Program
+  plain_language_summary: YWCA Hamilton runs the Imagine Day Program and other community-participation day programs for adults with developmental disabilities — recreation and social activities out in the community that build skills and connection. Access is by DSO referral.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: YWCA MacNab Street, Hamilton (+ Putman Family YWCA satellite)
+  phone: 905-522-9922 ext. 178
+  overview_url: https://ywcahamilton.org/programs-services/developmental-services
+  contact_url: https://ywcahamilton.org/programs-services/developmental-services
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_rygiel_supports (Rygiel Supports)
+  resource_id: loc_rygiel_supports
+  name: Rygiel Supports
+  short_name: Rygiel
+  plain_language_summary: Rygiel Supports provides residential and community supports for adults with developmental disabilities, often those with more complex needs. A long-running Hamilton charity.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  overview_url: https://rygiel.ca/
+  contact_url: https://rygiel.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_lawson_ministries (The Salvation Army Lawson Ministries Hamilton)
+  resource_id: loc_lawson_ministries
+  name: The Salvation Army Lawson Ministries Hamilton
+  short_name: Lawson Ministries
+  plain_language_summary: Lawson Ministries (part of The Salvation Army) supports adults with developmental disabilities in Hamilton, including people with a dual diagnosis, through residential homes and community programs.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  parent_org: The Salvation Army
+  overview_url: https://lawsonministries.org/
+  contact_url: https://lawsonministries.org/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_banyan (Banyan Community Services)
+  resource_id: loc_banyan
+  name: Banyan Community Services
+  short_name: Banyan
+  plain_language_summary: Banyan Community Services delivers a range of community supports in Hamilton, including developmental-services support as a delivery agent in the local system.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  overview_url: https://www.banyancommunityservices.org/
+  contact_url: https://www.banyancommunityservices.org/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_karis (Karis Disability Services)
+  resource_id: loc_karis
+  name: Karis Disability Services
+  short_name: Karis (formerly Christian Horizons)
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults with developmental disabilities with housing and community supports. Its West District covers the Hamilton-Niagara area.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton
+  service_system_region: West District (Hamilton-Niagara)
+  overview_url: https://karis.org/
+  contact_url: https://karis.org/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_bethesda (Bethesda Services)
+  resource_id: loc_bethesda
+  name: Bethesda Services
+  short_name: Bethesda
+  plain_language_summary: Bethesda is a long-running not-for-profit (since 1937) delivering autism (OAP) services, children's behaviour services, clinical ABA, and autism respite and camps for children and youth. It serves the Hamilton area from a Niagara base.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton|Niagara|Brant|Haldimand|Norfolk
+  service_system_region: Niagara/Hamilton region
+  overview_url: https://www.bethesdaservices.com/
+  intake_url: https://www.bethesdaservices.com/en/youth/home
+  contact_url: https://www.bethesdaservices.com/
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- loc_stjoes_dual_diagnosis (St. Joseph's Healthcare Hamilton - Developmental Services / Dual Diagnosis Program)
+  resource_id: loc_stjoes_dual_diagnosis
+  name: St. Joseph's Healthcare Hamilton - Developmental Services / Dual Diagnosis Program
+  short_name: St. Joe's Dual Diagnosis
+  plain_language_summary: St. Joseph's Healthcare Hamilton runs specialized clinical services for adults who have both a developmental disability and a mental-health diagnosis (a 'dual diagnosis') — psychiatric and behavioural support that general services often can't provide.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton region
+  parent_org: St. Joseph's Healthcare Hamilton
+  overview_url: https://www.stjoes.ca/
+  contact_url: https://www.stjoes.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_larche_hamilton (L'Arche Hamilton)
+  resource_id: loc_larche_hamilton
+  name: L'Arche Hamilton
+  short_name: L'Arche Hamilton
+  plain_language_summary: L'Arche Hamilton is an inclusive community where people with and without intellectual disabilities share life together — with homes plus the Creative Hands Art Studio, an inclusive arts day program. It's been part of Hamilton for about 50 years.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  parent_org: L'Arche Canada
+  address: 664 Main Street East, Hamilton, ON L8M 1K2
+  phone: 905-312-0162
+  overview_url: https://www.larchehamilton.org/
+  contact_url: https://www.larchehamilton.org/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_modc_employment (March of Dimes Canada Employment Services (Hamilton))
+  resource_id: loc_modc_employment
+  name: March of Dimes Canada Employment Services (Hamilton)
+  short_name: March of Dimes Employment
+  plain_language_summary: March of Dimes Canada runs employment services in Hamilton that help people with disabilities prepare for, find, and keep work.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  parent_org: March of Dimes Canada
+  overview_url: https://www.marchofdimes.ca/
+  contact_url: https://www.marchofdimes.ca/
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- loc_path_employment (PATH Employment Services)
+  resource_id: loc_path_employment
+  name: PATH Employment Services
+  short_name: PATH Employment
+  plain_language_summary: PATH Employment Services is a Hamilton agency that helps people with disabilities and health conditions find and keep employment.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  overview_url: https://pathemployment.com/
+  contact_url: https://pathemployment.com/
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- loc_rjchc (Ron Joyce Children's Health Centre)
+  resource_id: loc_rjchc
+  name: Ron Joyce Children's Health Centre
+  short_name: RJCHC
+  plain_language_summary: The Ron Joyce Children's Health Centre is Hamilton's hub for children's developmental pediatrics, rehabilitation, and the West Region autism diagnostic service — a site of McMaster Children's Hospital. It's effectively the local children's treatment centre.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: ctc_catchment
+  serves_municipalities: Hamilton
+  service_system_region: West Region
+  parent_org: Hamilton Health Sciences / McMaster Children's Hospital
+  address: 325 Wellington St N, Hamilton, ON L8L 0A4
+  phone: 905-521-2100
+  overview_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
+  contact_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_lynwood_charlton (Lynwood Charlton Centre)
+  resource_id: loc_lynwood_charlton
+  name: Lynwood Charlton Centre
+  short_name: Lynwood Charlton
+  plain_language_summary: Lynwood Charlton Centre is Hamilton's lead agency for child and youth mental health — free mental-health services for ages 0 to 18 and the coordinator of the local children's mental-health system. Relevant when a developmental disability comes with mental-health needs.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 526 Upper Paradise Rd, Hamilton, ON L9C 5E3
+  overview_url: https://www.lynwoodcharlton.ca/
+  intake_url: https://www.lynwoodcharlton.ca/lead-agency
+  contact_url: https://www.lynwoodcharlton.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_extend_a_family (Hamilton & District Extend-A-Family)
+  resource_id: loc_extend_a_family
+  name: Hamilton & District Extend-A-Family
+  short_name: Extend-A-Family
+  plain_language_summary: Hamilton & District Extend-A-Family matches volunteers with children and teens who are neurodivergent or have developmental delays, and runs social and recreation programs — giving families connection and respite. Note: it's focused on children and teens, not adults.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 200 Glendale Avenue North, Unit 3, Hamilton, ON L8L 7K3
+  phone: 905-383-2885
+  overview_url: https://www.hamiltonextendafamily.com/
+  contact_url: https://www.hamiltonextendafamily.com/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_special_olympics_hamilton (Special Olympics Hamilton)
+  resource_id: loc_special_olympics_hamilton
+  name: Special Olympics Hamilton
+  short_name: Special Olympics Hamilton
+  plain_language_summary: Special Olympics Hamilton offers year-round sport training and competition for people with intellectual disabilities — many sports across all ages — run by local volunteers under Special Olympics Ontario.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  parent_org: Special Olympics Ontario
+  overview_url: https://hamilton.specialolympicsontario.ca/
+  contact_url: https://hamilton.specialolympicsontario.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_hamilton_legal_clinic (Hamilton Community Legal Clinic)
+  resource_id: loc_hamilton_legal_clinic
+  name: Hamilton Community Legal Clinic
+  short_name: Hamilton Community Legal Clinic
+  plain_language_summary: The Hamilton Community Legal Clinic gives free legal help to low-income Hamilton residents — including ODSP and Ontario Works problems (denials, appeals, reductions), tenant rights, and human rights. This is the local clinic for everyday disability-income legal issues.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 100 Main Street East, Suite 203, Hamilton, ON L8N 3W4
+  phone: 905-527-4572
+  overview_url: https://hamiltonjustice.ca/en/
+  contact_url: https://hamiltonjustice.ca/en/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_djno (Disability Justice Network of Ontario)
+  resource_id: loc_djno
+  name: Disability Justice Network of Ontario
+  short_name: DJNO
+  plain_language_summary: DJNO is a Hamilton-based grassroots disability-justice group that works on systemic issues — accessible transit, policy change, and community organizing. It's a place for broader disability-rights advocacy, not individual case help, and it isn't specific to developmental disability.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  overview_url: https://www.djno.ca/
+  contact_url: https://www.djno.ca/
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- loc_hwdsb_specialed (Hamilton-Wentworth District School Board - Special Education)
+  resource_id: loc_hwdsb_specialed
+  name: Hamilton-Wentworth District School Board - Special Education
+  short_name: HWDSB Special Education
+  plain_language_summary: HWDSB is Hamilton's English public school board. Its special-education process runs through the IPRC (Identification, Placement and Review Committee), which identifies a student's needs and decides placement, with an Individual Education Plan (IEP) to follow.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 20 Education Court, Hamilton, ON L9A 0B9
+  overview_url: https://www.hwdsb.on.ca/special-education
+  contact_url: https://www.hwdsb.on.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_hwcdsb_specialed (Hamilton-Wentworth Catholic District School Board - Special Education)
+  resource_id: loc_hwcdsb_specialed
+  name: Hamilton-Wentworth Catholic District School Board - Special Education
+  short_name: HWCDSB Special Education
+  plain_language_summary: HWCDSB is Hamilton's English Catholic school board, using an inclusive 'Each Belongs' model. Special education runs through the IPRC and IEP process and covers all the Ministry's exceptionalities, including autism and intellectual disabilities.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Hamilton
+  service_system_region: Hamilton
+  address: 90 Mulberry St, Hamilton, ON L8N 3R9
+  phone: 905-525-2930
+  overview_url: https://www.hwcdsb.ca/school_life/programs_curriculum/special_education
+  contact_url: https://www.hwcdsb.ca/our_board/committees_consultation/special_education_advisory_committee
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_csviamonde_specialed (Conseil scolaire Viamonde - Education specialisee)
+  resource_id: loc_csviamonde_specialed
+  name: Conseil scolaire Viamonde - Education specialisee
+  short_name: CS Viamonde (French public)
+  plain_language_summary: CS Viamonde is the French-language public school board whose territory includes Hamilton. Its special-education process uses the CIPR (the French equivalent of the IPRC) and a PEI (individual education plan).
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Hamilton
+  service_system_region: Region-wide (Ontario peninsula / Greater Golden Horseshoe)
+  address: 116 Cornelius Pkwy, Toronto, ON M6L 2K5 (admin Toronto/Welland)
+  phone: 1-888-583-5383
+  overview_url: https://csviamonde.ca/services/enfance-en-difficulte
+  contact_url: https://csviamonde.ca/services/enfance-en-difficulte
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_cscmonavenir_specialed (Conseil scolaire catholique MonAvenir - Education specialisee)
+  resource_id: loc_cscmonavenir_specialed
+  name: Conseil scolaire catholique MonAvenir - Education specialisee
+  short_name: CSC MonAvenir (French Catholic)
+  plain_language_summary: CSC MonAvenir is the French-language Catholic school board whose territory includes Hamilton (with a Hamilton satellite office). Special education uses the CIPR (French IPRC) and offers a 'Classe de preparation a la vie' for students with ASD or intellectual/developmental disabilities.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Hamilton
+  service_system_region: Region-wide (Niagara to Peterborough)
+  address: Hamilton satellite: 52 rue Pearl Sud, Hamilton, ON L8P 3W8 (head office Toronto)
+  phone: 905-524-2503
+  overview_url: https://cscmonavenir.ca/service-education-specialisee/
+  contact_url: https://cscmonavenir.ca/service-education-specialisee/
+  last_verified_date: 2026-06-02
+  confidence: high

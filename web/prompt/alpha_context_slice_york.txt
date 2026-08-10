@@ -1,0 +1,821 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Regional Municipality of York
+# Municipalities: Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — REGIONAL MUNICIPALITY OF YORK
+==============================================================================
+
+REGIONAL MUNICIPALITY OF YORK is a TWO-TIER service area. Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, and Whitchurch-Stouffville are its lower-tier municipalities; the Regional Municipality of York is the Service System Manager (Ontario Works, child care, social housing). BRIDGE the locale when you answer — say "the Regional Municipality of York, which Vaughan is part of" rather than a bare "York".
+
+YORK is the
+MOST-regional two-tier region: conventional transit (YRT), specialized transit (Mobility
+On-Request, formerly "Mobility Plus"), the income fare subsidy (TAP), AND a region-wide
+recreation/camp subsidy (PLAY) are ALL delivered by the Region of York — the lower-tier York
+municipalities add only optional recreation fee-assistance programs on top (Vaughan RecAssist,
+Richmond Hill, Newmarket CARE, Aurora F.A.I.R., King CAP; Markham/East Gwillimbury/Georgina/
+Whitchurch-Stouffville have none and route to PLAY). Bridge a York family as "the Regional
+Municipality of York, which Markham is part of". One more York twist worth carrying: York's
+TAP fare subsidy excludes ONLY people already getting transit help through OW/ODSP (their
+Transit Discount Program) — an anti-double-dip rule, NOT a blanket OW/ODSP exclusion and the
+inverse of the Peel/Halton auto-qualify bypass; an OW/ODSP recipient who is NOT already getting
+transit help can still use TAP.
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
+==============================================================================
+
+# geography_crosswalk (9 rows)
+
+--- Vaughan
+  municipality: Vaughan
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Woodbridge|Maple|Thornhill|Kleinburg|Concord
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Markham
+  municipality: Markham
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Unionville|Thornhill|Milliken|Markham Village|Cornell|Berczy Village|Cathedraltown|Box Grove|Cachet|Buttonville
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Richmond Hill
+  municipality: Richmond Hill
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Oak Ridges|Jefferson|Mill Pond|Bayview Hill
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Newmarket
+  municipality: Newmarket
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Aurora
+  municipality: Aurora
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- King
+  municipality: King
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: King City|Nobleton|Schomberg|Pottageville|Kettleby|Lloydtown|Ansnorveldt|Laskay|Snowball
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- East Gwillimbury
+  municipality: East Gwillimbury
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Holland Landing|Sharon|Mount Albert|Queensville|River Drive Park|Brown Hill|Holt|Ravenshoe
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Georgina
+  municipality: Georgina
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Keswick|Sutton|Sutton West|Pefferlaw|Jackson's Point|Belhaven|Baldwin|Virginia|Port Bolster|Udora|Willow Beach
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- Whitchurch-Stouffville
+  municipality: Whitchurch-Stouffville
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of York
+  former_municipalities: Stouffville|Ballantrae|Musselman's Lake|Gormley
+  cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: York Region DSB|York Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-06-15
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
+==============================================================================
+
+# programs (15 rows)
+
+--- prog_york_mobility_on_request (Mobility On-Request Paratransit (York Region Transit))
+  program_id: prog_york_mobility_on_request
+  name: Mobility On-Request Paratransit (York Region Transit)
+  short_name: Mobility On-Request
+  plain_language_summary: If a disability means you can't always use the regular YRT bus, Mobility On-Request is York Region's shared-ride, door-to-door accessible public transit — the same service families long knew as 'Mobility Plus'. It runs region-wide across all nine York municipalities. You register once (a case-by-case functional assessment, with help from a health professional for part of the form — it is NOT based on your diagnosis or your income), then book trips. The fare is the same as a regular YRT trip.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region Transit (YRT) — Region of York
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate and no income test. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional YRT transit for some or all of a trip (e.g. cannot walk ~175m, legally blind, cognitive/sensory barrier). A registered health professional completes part of the application. Three eligibility categories: unconditional, conditional, temporary. Processing ~14 days.
+  typical_annual_value_notes: Fare is the same as a regular YRT trip ($4.12 PRESTO / $4.50 cash adult, as of 2026; YRT fares increase July 1, 2026). No separate registration fee. There is no standalone fare page for paratransit — the fare lives on the general YRT fare chart.
+  application_lifecycle: one_time
+  overview_url: https://www.yrt.ca/en/schedules-and-maps/mobility-on-request.aspx
+  eligibility_url: https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx
+  apply_url: https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx
+  contact_url: https://www.yrt.ca/en/about-us/contact-us.aspx
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_york_tap (Transit Assistance Program (TAP) — York Region Transit)
+  program_id: prog_york_tap
+  name: Transit Assistance Program (TAP) — York Region Transit
+  short_name: TAP (York)
+  plain_language_summary: TAP is York Region's income-based transit discount: 50% off the adult single-ride YRT fare, and free unlimited travel after 40 trips in a calendar month. It's for lower-income York residents aged 18–64. IMPORTANT: TAP is for low-income residents who are NOT already getting transit help through Ontario Works or ODSP. If you already receive a transit benefit through OW/ODSP (their Transit Discount Program), you keep using that — you can't claim both — so OW/ODSP recipients aren't shut out of transit help; they just get it through that benefit instead of TAP. You reapply each year, and you load the discount onto a PRESTO card.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region Transit (YRT) with York Region Community and Health Services
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 64
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-tested at/below the Low Income Measure (~$40,025 single, 2023 figure). Eligibility: York resident, age 18–64, income within limits, and NOT already receiving a transit-specific benefit through Ontario Works or ODSP (the Transit Discount Program). NB this excludes ONLY those already getting OW/ODSP transit help — being on OW/ODSP per se does NOT exclude you; it is an anti-double-dip rule, the inverse of the Peel/Halton OW/ODSP auto-qualify bypass. Refugee claimants / CUAET arrivals also eligible.
+  typical_annual_value_notes: 50% off the adult single-ride PRESTO fare; free unlimited travel after 40 trips per calendar month (resets monthly). Value varies with travel volume. No standalone amount page.
+  application_lifecycle: annual
+  overview_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
+  eligibility_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
+  apply_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_york_housing_subsidy (Subsidized Housing (rent-geared-to-income) — York Region)
+  program_id: prog_york_housing_subsidy
+  name: Subsidized Housing (rent-geared-to-income) — York Region
+  short_name: York Subsidized Housing
+  plain_language_summary: York Region's subsidized housing is rent-geared-to-income help — you pay rent based on what you earn (about 30% of income) instead of market rent — for community/social housing across York. You apply once through the Region's central Housing Access waiting list; waits are long (often many years). At least one household member must be 16+ and able to live independently with or without supports, which can include a person with a developmental disability who has the right supports. If you need a wheelchair-accessible/modified unit, a doctor completes a 'Request for Modified Unit' form.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region (Housing Access) / Housing York Inc.
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 16
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Eligibility: at least one household member 16+; Canadian citizen/PR/refugee-claimant with no removal order; able to live independently with or without support services; household income under ~$80,000 and assets under ~$75,000 (registered accounts excluded); no qualifying social-housing arrears or related convictions. Accessible/modified units exist via a doctor-completed Request for Modified Unit; Special Priority (e.g. domestic violence) can jump the queue.
+  typical_annual_value_notes: Rent geared to income (typically ~30% of gross household income) instead of market rent; value varies by income and unit. Wait times often several years (historically ~8–12 years depending on household type).
+  application_lifecycle: one_time
+  overview_url: https://www.york.ca/support/housing
+  eligibility_url: https://www.york.ca/support/housing/applying-subsidized-housing
+  apply_url: https://www.york.ca/support/housing/applying-subsidized-housing
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-15
+  confidence: medium
+
+--- prog_york_play (Recreation Subsidies (PLAY) — York Region)
+  program_id: prog_york_play
+  name: Recreation Subsidies (PLAY) — York Region
+  short_name: York PLAY
+  plain_language_summary: PLAY is York Region's region-wide help with the cost of recreation and camp for kids in lower-income families — it underwrites the registration fees for municipal recreation programs (and there are linked Summer Day Camp and Youth Overnight Camp streams). If your family already receives Ontario Works, ODSP, or Assistance for Children with Severe Disabilities (ACSD), you automatically qualify — no income paperwork needed. You reapply each year, then register your child at your town/city's recreation department.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region Community and Health Services
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 4
+  age_max: 18
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate, but a clear disability hook: receiving Ontario Works, ODSP, or Assistance for Children with Severe Disabilities (ACSD) AUTO-QUALIFIES the family (no income review). Otherwise qualify via Child Care Fee Subsidy with annual income ≤ $43,000, or by receiving a rent subsidy. Covers children ages 4–18 (Summer Day Camp 4–12; Youth Overnight Camp 12–17, restricted to Housing York Inc./non-profit/co-op residents).
+  typical_annual_value_notes: No flat dollar amount published — it offsets municipal recreation/camp registration fees. Once approved you self-register at a municipal recreation department (space not guaranteed).
+  application_lifecycle: annual
+  overview_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
+  eligibility_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
+  apply_url: https://www.york.ca/form/app-for-recreation-subsidy-2026
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_vaughan_recassist (RecAssist (City of Vaughan))
+  program_id: prog_vaughan_recassist
+  name: RecAssist (City of Vaughan)
+  short_name: Vaughan RecAssist
+  plain_language_summary: RecAssist is the City of Vaughan's help with recreation-program and swim fees for lower-income Vaughan residents. It's income-tested (Low Income Cut-Off) and you submit proof of income. For a child with a disability it helps cover the cost of inclusive/adapted recreation. York Region's PLAY subsidy sits on top of this for families on OW/ODSP/ACSD.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan
+  administering_tier: city
+  administering_body: City of Vaughan (Recreation Services)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-tested by Low Income Cut-Off (LICO); submit a Notice of Assessment. Donor-funded, so the subsidy amount is variable and not published. No documented OW/ODSP auto-qualify (use the regional PLAY subsidy for the OW/ODSP/ACSD auto route).
+  typical_annual_value_notes: Subsidizes recreation/swim program fees; amount variable (donor-funded), not published.
+  application_lifecycle: annual
+  overview_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
+  eligibility_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
+  apply_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
+  contact_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
+  last_verified_date: 2026-06-15
+  confidence: medium
+
+--- prog_richmond_hill_fee_assistance (Fee Assistance Program (City of Richmond Hill))
+  program_id: prog_richmond_hill_fee_assistance
+  name: Fee Assistance Program (City of Richmond Hill)
+  short_name: Richmond Hill Fee Assistance
+  plain_language_summary: Richmond Hill's Fee Assistance Program helps lower-income residents pay for city recreation programs — up to $200 per family member per year, claimed through your ActiveRH account. It's income-tested by Low Income Cut-Off. Note: being on ODSP or social assistance does NOT automatically qualify you here (only York Region's PLAY subsidy auto-qualifies OW/ODSP/ACSD) — you qualify by meeting the income threshold with tax documents.
+  jurisdiction: local_on
+  serves_municipalities: Richmond Hill
+  administering_tier: city
+  administering_body: City of Richmond Hill (Recreation)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-tested by Low Income Cut-Off (e.g. single < ~$29,380; family of 4 < ~$54,594); submit a Notice of Assessment. EXPLICITLY does not auto-qualify ODSP/social assistance — income test applies to everyone.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 200
+  typical_annual_value_notes: Up to $200 per family member per year toward city recreation program fees, via the ActiveRH account.
+  application_lifecycle: annual
+  overview_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
+  eligibility_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
+  apply_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
+  contact_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
+  action_url: https://forms.richmondhill.ca/Community-Services/Fee-Assistance-Program
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_newmarket_care (CARE — Create Accessible Recreation for Everyone (Town of Newmarket))
+  program_id: prog_newmarket_care
+  name: CARE — Create Accessible Recreation for Everyone (Town of Newmarket)
+  short_name: Newmarket CARE
+  plain_language_summary: CARE is the Town of Newmarket's recreation fee-assistance program — up to 50% off town recreation programs, to a maximum of about $250 per person per year, for lower-income residents. It's income-tested (you submit a Notice of Assessment) and helps a family afford inclusive/adapted recreation. York Region's PLAY subsidy sits on top for families on OW/ODSP/ACSD.
+  jurisdiction: local_on
+  serves_municipalities: Newmarket
+  administering_tier: city
+  administering_body: Town of Newmarket (Recreation & Culture)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-tested (LICO-based); submit a Notice of Assessment. OW/ODSP auto-qualify not documented — use regional PLAY for that route.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 250
+  typical_annual_value_notes: Up to 50% off town recreation programs, maximum ~$250 per person per year.
+  application_lifecycle: annual
+  overview_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
+  eligibility_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
+  apply_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
+  contact_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
+  action_url: https://www.newmarket.ca/media/file/care-applicationform2023
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_aurora_fair_access (F.A.I.R. Access — Fee Assistance in Recreation (Town of Aurora))
+  program_id: prog_aurora_fair_access
+  name: F.A.I.R. Access — Fee Assistance in Recreation (Town of Aurora)
+  short_name: Aurora F.A.I.R. Access
+  plain_language_summary: F.A.I.R. Access is the Town of Aurora's recreation fee-assistance program — about $250 per person per year toward town recreation programs for lower-income residents. It's income-tested (Low Income Measure). Note it can fill up and run a waitlist seasonally. York Region's PLAY subsidy sits on top for families on OW/ODSP/ACSD.
+  jurisdiction: local_on
+  serves_municipalities: Aurora
+  administering_tier: city
+  administering_body: Town of Aurora (Recreation)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-tested by Low Income Measure (LIM). No documented OW/ODSP auto-qualify. Program can be full / waitlisted seasonally (was full for 2026 at time of verification).
+  typical_annual_value_low: 0
+  typical_annual_value_high: 250
+  typical_annual_value_notes: ~$250 per person per year toward town recreation programs. Can be capped/waitlisted when full.
+  application_lifecycle: annual
+  overview_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
+  eligibility_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
+  apply_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
+  contact_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
+  action_url: https://webforms.aurora.ca/Community-Services/FAIR-Access-Application-Form
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- prog_king_cap (Community Assistance Program (CAP) — Township of King)
+  program_id: prog_king_cap
+  name: Community Assistance Program (CAP) — Township of King
+  short_name: King CAP
+  plain_language_summary: CAP is the Township of King's recreation Community Assistance Program — up to about $300 per person per 12 months toward township recreation programs for lower-income residents (a child's annual maximum can reach $600). It's income-tested (you submit a Notice of Assessment) and you apply through the Township's Enrich King online platform. York Region's PLAY subsidy sits on top for families on OW/ODSP/ACSD.
+  jurisdiction: local_on
+  serves_municipalities: King
+  administering_tier: city
+  administering_body: Township of King (Community Services)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Income-document (Notice of Assessment) based; no published threshold. OW/ODSP auto-qualify not documented — use regional PLAY for that route.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 600
+  typical_annual_value_notes: Up to $300 per person per 12 months; families may apply up to $300 per activity and a child's annual maximum can reach $600 (subject to Chapter discretion and local demand).
+  application_lifecycle: annual
+  overview_url: https://www.enrichking.ca/cap
+  eligibility_url: https://www.enrichking.ca/cap
+  apply_url: https://www.enrichking.ca/cap
+  contact_url: https://www.enrichking.ca/cap
+  action_url: https://forms.king.ca/Forms/FORM-COM-153-Community-Assistance-Program-CAP
+  last_verified_date: 2026-07-15
+  confidence: medium
+
+--- prog_york_housing_stability (Housing Stability Program — York Region)
+  program_id: prog_york_housing_stability
+  name: Housing Stability Program — York Region
+  short_name: Housing Stability Program (York)
+  plain_language_summary: If you're on Ontario Works or ODSP in York Region and hit a housing emergency — rent or utility arrears, an eviction or disconnection notice, last month's rent, moving or storage costs — the Housing Stability Program can help. You book an appointment with a Housing Stability Worker through Access York, who assesses what you need. It's available once every two years.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region (Community and Health Services)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: REQUIRES the applicant be receiving Ontario Works or ODSP in York Region — ODSP receipt is the disability hook (the on-assistance side). Must be homeless or at risk of homelessness, a York resident, and not have received the benefit within the prior two years. People NOT on OW/ODSP use the Homelessness Prevention Program instead (income-tested, generic — deliberately not modelled). Discretionary; a Housing Stability Worker assesses need.
+  typical_annual_value_notes: Discretionary emergency help — preventing eviction (rent arrears) or utility disconnection, last month's rent deposit, moving/storage, utility deposits and reconnection, household items. Amounts at program discretion, assessed by a Housing Stability Worker. Available once every two years.
+  application_lifecycle: periodic
+  renewal_interval_years: 2
+  overview_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  amount_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  eligibility_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  apply_url: https://www.york.ca/support/financial-assistance/rent-and-utility-assistance
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-16
+  confidence: high
+
+--- prog_york_homemakers_services (York Region Homemakers Services)
+  program_id: prog_york_homemakers_services
+  name: York Region Homemakers Services
+  short_name: Homemakers Services
+  plain_language_summary: If the person you care for is living with an illness or disability and is having trouble keeping up at home, York Region can send a homemaker to help with light housekeeping, meals, and laundry. It's income-tested, so what you pay depends on the household's finances — for many low-income families it's free or very low cost. There's no age limit.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services (intake via Access York)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility hook is being temporarily or permanently ill or disabled, plus meeting financial need — not tied to a specific diagnosis. Any illness or disability creating the homemaking need qualifies, subject to financial assessment.
+  typical_annual_value_notes: The in-home homemaking service itself, not cash. Cost to the client is set by an income test; no fee schedule or service-hour cap published.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  eligibility_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  apply_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  appeal_window: N/A
+  retroactive_window: N/A (service, not reimbursement).
+  funding_period_rules: Ongoing service; reassessed as circumstances change.
+  program_mechanics: In-home homemaker provides light housekeeping, meal prep, and laundry. Intake + financial-need assessment via Access York; client contribution (if any) scaled to income.
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- prog_york_home_repair_program (York Region Home Repair Program)
+  program_id: prog_york_home_repair_program
+  name: York Region Home Repair Program
+  short_name: Home Repair Program
+  plain_language_summary: If you own your home in York Region and need to make it safer or more accessible — grab bars, a ramp, a bathtub-to-shower conversion, a stair lift, or an urgent repair like a failing furnace — this program gives eligible low- and moderate-income homeowners a grant (not a loan you repay) to cover the work. Seniors and people with disabilities are specifically included. Apply before the work is done so the Region can approve the quote.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Housing Services (intake via Access York)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Names people with disabilities (with seniors and low-income homeowners) as an eligible group. Accessibility stream is oriented to physical/mobility needs (ramps, grab bars, stair lifts, bathtub conversion); critical-repair stream is need-based. No published diagnosis list.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 5000
+  typical_annual_value_notes: Council-set grants up to $5,000 for accessibility modifications or critical home repairs. Income and home-value thresholds are indexed annually, so current exact figures are not published on the live landing page.
+  application_lifecycle: one_time
+  overview_url: https://www.york.ca/support/housing/
+  eligibility_url: https://www.york.ca/support/housing/
+  apply_url: https://www.york.ca/support/housing/
+  action_url: https://www.york.ca/support/housing/
+  appeal_window: N/A
+  retroactive_window: None — pre-approval required; already-completed work is ineligible.
+  funding_period_rules: Continuous budget; applications accepted year-round; pre-approval of quotes mandatory before work starts.
+  program_mechanics: One-time grant. Two streams: accessibility modifications (bathtub conversion, grab bars, ramps, stair lifts) and critical repairs (sump pump, leaking windows, furnaces). Submit application + contractor quotes → Region pre-approves eligible scope → work done → grant pays approved cost.
+  last_verified_date: 2026-06-23
+  confidence: medium
+
+--- prog_york_property_tax_deferral_pwd (York Region Property Tax Deferral (Low-Income Persons with Disabilities))
+  program_id: prog_york_property_tax_deferral_pwd
+  name: York Region Property Tax Deferral (Low-Income Persons with Disabilities)
+  short_name: York Property Tax Deferral (PWD)
+  plain_language_summary: If you own your home and have a disability and a low income, York Region lets you postpone paying the yearly increases on your property tax bill — interest-free — until the home is sold. You apply through your local city or town tax office and re-apply each year by September 30.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region (lower-tier municipal tax offices administer)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility = a person with a disability eligible to claim the disability amount under the Income Tax Act (DTC-eligible); ODSP payment slip accepted as proof. Not gated to a diagnosis category. Seniors-65+ branch out of V1 scope; PWD stream has no under-65 bar.
+  typical_annual_value_notes: Benefit = the deferred portion of the annual property-tax INCREASE (Regional + local + Provincial portions), not a fixed payout. Interest-free; repaid in full on sale/transfer of title (except transfer to a spouse).
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.york.ca/york-region/regional-property-taxes
+  eligibility_url: https://www.york.ca/york-region/regional-property-taxes
+  apply_url: https://www.york.ca/york-region/regional-property-taxes
+  appeal_window: N/A
+  retroactive_window: None — apply each taxation year by Sept 30; not retroactive.
+  funding_period_rules: Annual cycle; re-apply each taxation year by September 30; deferral accrues interest-free until disposition.
+  program_mechanics: Defers all/part of the annual increase (Regional + local + Provincial portions) on the principal residence. Eligibility: DTC-eligible person with a disability + household income ≤ $23,000 (single) / ≤ $40,000 (2+). Lower-tier tax office processes; deferred balance repaid on sale/title transfer (spousal exempt).
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- prog_york_yrt_support_person_card (YRT Support Person Assistance Card)
+  program_id: prog_york_yrt_support_person_card
+  name: YRT Support Person Assistance Card
+  short_name: Support Person Assistance Card
+  plain_language_summary: If the person you care for needs someone with them to travel safely on York Region Transit because of a disability, this free card lets one support person ride along at no extra charge — you just pay the rider's regular fare. It works on regular YRT buses and Viva, and on Mobility On-Request. A health professional fills out part of the form, and the card is good for up to 10 years.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region Transit (YRT) — Mobility On-Request
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_max: 65
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For customers who need to be accompanied by a support person when travelling on YRT because of their disability (permanent or temporary). Not diagnosis-specific; need is certified by a regulated health professional (Part B).
+  typical_annual_value_notes: Value = waived fare for one accompanying support person each trip; the card is free. Annual value depends on trip frequency; no fixed figure.
+  application_lifecycle: periodic
+  renewal_interval_years: 10
+  overview_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  eligibility_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  apply_url: https://www.yrt.ca/en/schedules-and-maps/resources/MOR_Support-Person-Assistance-Card_Application_JUL2024_web.pdf
+  action_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  appeal_window: N/A
+  retroactive_window: N/A (fare waiver, not reimbursement).
+  funding_period_rules: No funding cycle; card valid up to 10 years, renew on expiry.
+  program_mechanics: Photo ID card issued to a disabled rider whose disability requires an accompanying support person; on each trip, after the cardholder's fare is paid, one support person rides free.
+  last_verified_date: 2026-06-23
+  confidence: high
+
+--- prog_east_gwillimbury_fair_eg (East Gwillimbury FAIR EG Fee Assistance Program)
+  program_id: prog_east_gwillimbury_fair_eg
+  name: East Gwillimbury FAIR EG Fee Assistance Program
+  short_name: FAIR EG
+  plain_language_summary: FAIR EG ('Fair, Accessible, Inclusive Recreation') helps East Gwillimbury families afford the Town's recreation programs — including swimming, general programs, and older-adult activities — by lowering the cost on a sliding scale based on household size and income. It can make swim lessons or rec programs reachable for a child or adult with a disability when cost is the barrier.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: Town of East Gwillimbury — Recreation Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_max: 65
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  diagnosis_gate_notes: Subsidy is income/household-size based, not disability-specific. Disability relevance is the access hook — EG also runs Specialized Swim Lessons for neurodiverse children and children with disabilities (ages 3–13), which FAIR EG can offset. No diagnosis requirement.
+  typical_annual_value_notes: Discount based on household size and income on a sliding scale. No specific percentage, dollar amount, or annual credit is published.
+  application_lifecycle: annual
+  overview_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  eligibility_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  apply_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  appeal_window: N/A
+  retroactive_window: N/A
+  funding_period_rules: Town-budgeted subsidy; no published funding cycle.
+  program_mechanics: Sliding-scale fee reduction on Town recreation registrations (general, aquatics, older-adult), scaled to household size and income; applied per-household via the online application.
+  last_verified_date: 2026-06-23
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (12 rows)
+
+--- prog_york_mobility_on_request
+  program_id: prog_york_mobility_on_request
+  requirement_id: req_functional_impact_description
+  evidence_type_id: et_health_professional_disability_letter
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_tap
+  program_id: prog_york_tap
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_tap
+  program_id: prog_york_tap
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_housing_subsidy
+  program_id: prog_york_housing_subsidy
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_play
+  program_id: prog_york_play
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_play
+  program_id: prog_york_play
+  requirement_id: req_proof_of_municipal_residency
+  evidence_type_id: et_proof_of_residency_document
+  is_mandatory: true
+  is_primary: true
+
+--- prog_vaughan_recassist
+  program_id: prog_vaughan_recassist
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_richmond_hill_fee_assistance
+  program_id: prog_richmond_hill_fee_assistance
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_newmarket_care
+  program_id: prog_newmarket_care
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_aurora_fair_access
+  program_id: prog_aurora_fair_access
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_king_cap
+  program_id: prog_king_cap
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_cra_notice_of_assessment
+  is_mandatory: true
+  is_primary: true
+
+--- prog_york_housing_stability
+  program_id: prog_york_housing_stability
+  requirement_id: req_financial_eligibility
+  evidence_type_id: et_odsp_eligibility_letter
+  is_mandatory: true
+  is_primary: true
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (3 rows)
+
+--- int_york_play_benefit_auto_qualify (OW/ODSP/ACSD status auto-qualifies for the York Region PLAY recreation subsidy)
+  interaction_id: int_york_play_benefit_auto_qualify
+  name: OW/ODSP/ACSD status auto-qualifies for the York Region PLAY recreation subsidy
+  description: A York family receiving Ontario Works, ODSP, or Assistance for Children with Severe Disabilities (ACSD) is automatically eligible for the Region's PLAY recreation/camp subsidy, bypassing the income-document review. (Note: this regional auto-qualify does NOT extend to the optional municipal recreation programs such as Richmond Hill Fee Assistance, which apply their own income test regardless of OW/ODSP.)
+  programs_involved: prog_odsp|prog_ow|prog_york_play
+  kind: bypass
+  trigger: A household member receives ODSP, Ontario Works, or ACSD
+  consequence: Family qualifies for the York Region PLAY subsidy without an income-document review
+  source_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Local program consuming provincial-enrollment status as a bypass — the OW/ODSP/ACSD receipt substitutes for the income test. York analog of int_peel_odsp_ow_affordable_transit / int_halton_odsp_ow_split. ACSD has no program_id of its own here; named in description. Verified 2026-06-15.
+
+--- int_york_yrt_fare_increase_july_2026 (York Region Transit fare increase — July 1, 2026)
+  interaction_id: int_york_yrt_fare_increase_july_2026
+  name: York Region Transit fare increase — July 1, 2026
+  description: YRT fares (including the Mobility On-Request paratransit fare, which matches the regular fare, and the base fare that TAP discounts) increase on July 1, 2026. Re-verify the fare figures in the York transit program rows on/after that date.
+  programs_involved: prog_york_mobility_on_request|prog_york_tap
+  kind: re_verification_trigger
+  trigger: Calendar date reaches 2026-07-01 (scheduled YRT fare increase)
+  consequence: Update the fare figures in typical_annual_value_notes for the York transit programs
+  source_url: https://www.yrt.ca/en/fares-and-passes/fare-chart.aspx
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Freshness event-trigger for the §8 refresh sweep (runbook). Fares stated as $4.12 PRESTO / $4.50 cash adult pre-increase. Verified 2026-06-15.
+
+--- int_york_tap_program_sunset_dec_2026 (York TAP program authorization sunsets December 31, 2026)
+  interaction_id: int_york_tap_program_sunset_dec_2026
+  name: York TAP program authorization sunsets December 31, 2026
+  description: The York Transit Assistance Program (TAP) is authorized through December 31, 2026. Re-verify on/after that date whether the program has been renewed, extended, or replaced before telling a family to apply.
+  programs_involved: prog_york_tap
+  kind: re_verification_trigger
+  trigger: Calendar date approaches/reaches 2026-12-31 (stated program end date)
+  consequence: Confirm TAP renewal/continuation; update prog_york_tap confidence/last_verified or flag if discontinued
+  source_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
+  last_verified_date: 2026-06-15
+  confidence: high
+  notes: Freshness event-trigger for the §8 refresh sweep. TAP has been extended before (permanent since Feb 2023) but carries an explicit end date. Verified 2026-06-15.
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (6 rows)
+
+--- loc_yssn_passport (Your Support Services Network — Passport Program (York Region))
+  resource_id: loc_yssn_passport
+  name: Your Support Services Network — Passport Program (York Region)
+  short_name: YSSN Passport (York)
+  plain_language_summary: YSSN administers Passport funding for York Region — once DSO Central East confirms your adult family member is eligible, YSSN manages their Passport dollars (community participation, respite, skills support). Receipts and invoices are processed through PassportONE for reimbursement.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Central East — York sub-area (YSSN is the York Passport agency)
+  administers_programs: prog_passport_baseline|prog_passport_full
+  parent_org: Your Support Services Network (YSSN)
+  address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
+  phone: 1-855-277-2121
+  overview_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
+  intake_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
+  contact_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_yssn_crisis (YSSN Crisis Response Network (York Region))
+  resource_id: loc_yssn_crisis
+  name: YSSN Crisis Response Network (York Region)
+  short_name: YSSN Crisis (York)
+  plain_language_summary: YSSN runs York Region's 24/7 crisis support for children and adults with a developmental disability and their families — when a situation is escalating and you need help now. The crisis line is 1-855-310-COPE (2673).
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: Your Support Services Network (YSSN)
+  address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
+  phone: 1-855-310-2673
+  overview_url: https://yssn.ca/
+  contact_url: https://yssn.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_community_living_york_south (Community Living York South)
+  resource_id: loc_community_living_york_south
+  name: Community Living York South
+  short_name: CL York South
+  plain_language_summary: Community Living York South supports people with a developmental disability and their families in the southern part of York Region — Markham, Richmond Hill, Vaughan and Thornhill — with supported living, community participation, respite and family support.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Markham|Richmond Hill|Vaughan
+  service_system_region: Southern York Region
+  address: 101 Edward Avenue, Richmond Hill, ON L4C 5E5
+  phone: 905-884-9110
+  overview_url: https://www.communitylivingyorksouth.ca/
+  contact_url: https://www.communitylivingyorksouth.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_community_living_central_york (Community Living Central York)
+  resource_id: loc_community_living_central_york
+  name: Community Living Central York
+  short_name: CL Central York
+  plain_language_summary: Community Living Central York supports people with a developmental disability and their families in the northern York towns — Newmarket, Aurora, East Gwillimbury, King and Whitchurch-Stouffville — with supported living, day supports, respite and family support.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Newmarket|Aurora|East Gwillimbury|King|Whitchurch-Stouffville
+  service_system_region: Central/Northern York Region
+  address: 575 Penrose Street, Newmarket, ON L3Y 1A5
+  phone: 905-898-3000
+  overview_url: https://www.clcy.ca/
+  contact_url: https://www.clcy.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_clcyr (Community Legal Clinic of York Region (CLCYR))
+  resource_id: loc_clcyr
+  name: Community Legal Clinic of York Region (CLCYR)
+  short_name: CLCYR
+  plain_language_summary: CLCYR offers free legal help to lower-income York residents — including ODSP and Ontario Works appeals, residential tenancy, and other poverty-law matters. For a family fighting an ODSP denial or a housing problem, this is the local legal clinic.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  address: 21 Dunlop Street, Suite 200, Richmond Hill, ON L4C 2M6
+  phone: 1-888-365-5226
+  overview_url: https://clcyr.on.ca/
+  intake_url: https://clcyr.on.ca/
+  contact_url: https://clcyr.on.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_york_community_health_services (York Region — Community and Health Services (Income Support / Access York))
+  resource_id: loc_york_community_health_services
+  name: York Region — Community and Health Services (Income Support / Access York)
+  short_name: York Region Income Support
+  plain_language_summary: York Region's Community and Health Services department administers Ontario Works (monthly financial assistance) locally and is the front door (Access York) for the Region's social supports — subsidized housing, child-care subsidy, and the PLAY recreation subsidy. ODSP itself is provincial, not run here.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region (Consolidated Municipal Service Manager)
+  administers_programs: prog_ow|prog_york_housing_stability|prog_special_needs_resourcing
+  phone: 1-877-464-9675
+  overview_url: https://www.york.ca/support/ontario-works
+  intake_url: https://www.york.ca/support/ontario-works
+  contact_url: https://www.york.ca/york-region/contact-us
+  last_verified_date: 2026-06-16
+  confidence: high

@@ -1,0 +1,275 @@
+#!/usr/bin/env python3
+"""
+shard_classify.py — the CLASSIFICATION LAYER for the locale-sharded context
+(`notes/retrieval_design.md` §4.1).
+
+Every Layer 1 row belongs in exactly ONE place: the shared **core** (behavior +
+federal/provincial data + all reasoning tables, byte-identical for every user) or
+exactly ONE **area slice** (the local tier for one service area). This module is
+the single source of that decision, imported by:
+
+  - `build_alpha_context.py`  — to emit `alpha_context_core.txt` + the slices
+  - `validate_data.py`        — to enforce classification totality on every commit
+  - `check_shard_reconstruction.py` — to prove core+slices == the compact artifact
+
+WHY A SEPARATE MODULE. Sharding's recall risk is not "retrieval missed a row" — it
+is "a row was mis-filed". That makes classification the load-bearing correctness
+surface, so it lives in one place, is derived from the data (never hand-listed),
+and is enforced by the validator rather than by reading the renderer.
+
+THE RULES (mechanical):
+  service area   a municipality's SERVICE-SYSTEM area: upper_tier for a lower-tier
+                 municipality, itself for a single-tier one. The separated cities
+                 Barrie and Orillia are municipally single-tier but the County of
+                 Simcoe is their Service System Manager, so they group into the
+                 Simcoe service area (see SEPARATED_CITY_SERVICE_AREA).
+  program        jurisdiction=local_on -> the service area of serves_municipalities;
+                 federal / provincial_on -> core.
+  local resource jurisdiction=provincial_on -> core; local_on -> its area, EXCEPT a
+                 resource serving more than one covered service area, which is
+                 core (the resource analogue of a universal rule — recall-safe,
+                 costs a little core size, and is reported so drift is visible).
+  interaction    collect every `prog_` reference across ALL columns (description,
+                 trigger, consequence and notes carry references the
+                 programs_involved column does not). No local program referenced
+                 -> core. All local references inside ONE area -> that slice.
+                 Local references spanning >1 area -> a universal rule -> core
+                 (validator requires it to be on UNIVERSAL_INTERACTION_ALLOWLIST).
+  join           follows its program.
+  crosswalk row  its own service area.
+  requirements / evidence_types / diagnoses / fund_spend_catalog -> core
+                 (shared vocabulary + provincial funds).
+
+Areas are keyed by SLUG (hamilton, toronto, peel, halton, york, simcoe) — the same
+token used in `alpha_context_slice_<slug>.txt` and, from Session 3, by the locale
+matcher. CORE is the sentinel string "core".
+"""
+import csv
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+
+CORE = "core"
+
+AREA_PREFIXES = ("Regional Municipality of ", "Region of ", "County of ",
+                 "District Municipality of ", "United Counties of ", "City of ", "Town of ")
+
+# Separated cities: single-tier municipally, but the County of Simcoe remains their
+# Service System Manager (it delivers their social services), so they belong to the
+# Simcoe SERVICE area. They are not rows in geography_crosswalk — they reach the data
+# only through programs.serves_municipalities (e.g. prog_barrie_attendant_card), which
+# is why this mapping is explicit rather than derived.
+SEPARATED_CITY_SERVICE_AREA = {
+    "Barrie": "County of Simcoe",
+    "Orillia": "County of Simcoe",
+}
+
+# Interaction rules whose local references span MORE than one service area. Such a rule
+# is province-wide by nature and renders into core. The validator FAILS on any multi-area
+# rule that is not listed here — so a new cross-area edge (which would otherwise be a
+# silent recall leak between slices) has to be looked at by a human.
+UNIVERSAL_INTERACTION_ALLOWLIST = {
+    # AODA support-person entitlement: every Ontario transit provider must carry a
+    # support person free. Names one transit program per area; the rule itself is
+    # province-wide and must reach families in areas we have not onboarded.
+    "int_aoda_support_person_transit_universal",
+}
+
+# Interactions that classify to a single area by the mechanical rule but are in
+# substance province-wide, so they are PROMOTED to core. Recall-conservative by
+# construction (core is seen by everyone); each entry needs a reason.
+INTERACTION_CORE_OVERRIDES = {
+    # GO/Metrolinx support-person designation obtained by showing an existing disability
+    # credential. The rule is province-wide (Access 2 / CNIB are the main paths); it
+    # touches exactly one local program only because the TTC card is named as an example.
+    # Filing it in the Toronto slice would hide a province-wide multi-hop from everyone else.
+    "int_go_support_person_via_credential": "province-wide GO/Metrolinx rule; TTC card is one example credential",
+}
+
+_PROG_REF = re.compile(r"\bprog_[a-z0-9_]+")
+
+
+# ─────────────────────────── data access ───────────────────────────
+
+def load(name: str) -> list:
+    """Read data/<name>.csv as a list of dict rows."""
+    with (DATA / f"{name}.csv").open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def short_name(full: str) -> str:
+    """'Regional Municipality of York' -> 'York'; 'Hamilton' -> 'Hamilton'."""
+    for pre in AREA_PREFIXES:
+        if full.startswith(pre):
+            return full[len(pre):].strip()
+    return full.strip()
+
+
+def slug_of(full_or_short: str) -> str:
+    """Area slug used in filenames and as the classification key."""
+    return re.sub(r"[^a-z0-9]+", "_", short_name(full_or_short).lower()).strip("_")
+
+
+def area_groups() -> list:
+    """The onboarded local areas, DERIVED from geography_crosswalk — the SINGLE source for
+    every area enumeration in the served context, so the lists can't drift behind the data
+    (the York-omission / Simcoe-sync class of bug). Returns ordered dicts:
+      {'slug': 'peel', 'short': 'Peel', 'full': 'Region of Peel',
+       'kind': 'single'|'lower', 'municipalities': [...]}
+    single-tier areas first (file order), then lower-tier regions (file order), each region
+    carrying its lower-tier municipalities in file order, plus any separated cities that group
+    into it for service delivery ('separated' — Barrie/Orillia under Simcoe)."""
+    singles, regions, idx = [], [], {}
+    for r in load("geography_crosswalk"):
+        if r["municipality_type"] == "single_tier":
+            singles.append({"slug": slug_of(r["municipality"]), "short": r["municipality"],
+                            "full": r["municipality"], "kind": "single", "municipalities": []})
+        else:
+            full = r["upper_tier"]
+            if full not in idx:
+                idx[full] = len(regions)
+                regions.append({"slug": slug_of(full), "short": short_name(full), "full": full,
+                                "kind": "lower", "municipalities": []})
+            regions[idx[full]]["municipalities"].append(r["municipality"])
+    groups = singles + regions
+    for g in groups:
+        g["separated"] = [city for city, area in SEPARATED_CITY_SERVICE_AREA.items()
+                          if slug_of(area) == g["slug"]]
+    return groups
+
+
+def area_slugs() -> list:
+    """Canonical slice order — the order slices are emitted and concatenated."""
+    return [g["slug"] for g in area_groups()]
+
+
+# ─────────────────────────── geography ───────────────────────────
+
+def municipality_area_map() -> dict:
+    """municipality name -> area slug, for every municipality the local tier covers.
+    Derived from geography_crosswalk plus the separated-city grouping."""
+    m = {}
+    for r in load("geography_crosswalk"):
+        full = r["municipality"] if r["municipality_type"] == "single_tier" else r["upper_tier"]
+        m[r["municipality"]] = slug_of(full)
+    for city, area in SEPARATED_CITY_SERVICE_AREA.items():
+        m.setdefault(city, slug_of(area))
+    return m
+
+
+def service_area_of(municipality: str, _map=None) -> str:
+    """The service-area slug for a municipality, or None if it is not in the local tier
+    (an un-onboarded municipality — e.g. Niagara appearing in a regional org's catchment)."""
+    m = _map if _map is not None else municipality_area_map()
+    return m.get((municipality or "").strip())
+
+
+def areas_of_serves(serves_municipalities: str, _map=None) -> set:
+    """The set of COVERED service areas a pipe-separated serves_municipalities spans.
+    Municipalities outside the local tier are ignored — they carry no slice."""
+    m = _map if _map is not None else municipality_area_map()
+    out = set()
+    for name in (serves_municipalities or "").split("|"):
+        a = service_area_of(name, m)
+        if a:
+            out.add(a)
+    return out
+
+
+# ─────────────────────────── classifiers ───────────────────────────
+
+def classify_program(row: dict, _map=None) -> str:
+    """CORE for federal/provincial; the area slug for a local_on program.
+    Returns None if a local program's serves_municipalities resolves to no covered
+    area or to more than one (both are classification FAILURES — the validator reports)."""
+    if row.get("jurisdiction") != "local_on":
+        return CORE
+    areas = areas_of_serves(row.get("serves_municipalities", ""), _map)
+    return next(iter(areas)) if len(areas) == 1 else None
+
+
+def classify_resource(row: dict, _map=None) -> str:
+    """CORE for province-wide orgs AND for local orgs whose catchment spans more than one
+    covered service area (recall-safe: everyone sees them). Otherwise the area slug.
+    Returns None only if a local_on row resolves to no covered area at all."""
+    if row.get("jurisdiction") == "provincial_on":
+        return CORE
+    areas = areas_of_serves(row.get("serves_municipalities", ""), _map)
+    if len(areas) == 1:
+        return next(iter(areas))
+    if len(areas) > 1:
+        return CORE
+    return None
+
+
+def program_area_index(programs=None, _map=None) -> dict:
+    """program_id -> area slug, for LOCAL programs only."""
+    programs = programs if programs is not None else load("programs")
+    m = _map if _map is not None else municipality_area_map()
+    return {r["program_id"]: classify_program(r, m)
+            for r in programs if r.get("jurisdiction") == "local_on"}
+
+
+def interaction_areas(row: dict, local_areas: dict) -> set:
+    """The covered service areas an interaction touches, from every `prog_` reference in
+    ANY column — programs_involved is not the only place references appear (description,
+    trigger, consequence and notes all carry them)."""
+    refs = set()
+    for v in row.values():
+        if v:
+            refs.update(_PROG_REF.findall(v))
+    return {local_areas[p] for p in refs if p in local_areas and local_areas[p]}
+
+
+def classify_interaction(row: dict, local_areas: dict) -> str:
+    """CORE when the rule touches no local program, spans >1 area (universal rule), or is
+    explicitly promoted; otherwise the single area it belongs to."""
+    if row.get("interaction_id") in INTERACTION_CORE_OVERRIDES:
+        return CORE
+    areas = interaction_areas(row, local_areas)
+    if len(areas) == 1:
+        return next(iter(areas))
+    return CORE
+
+
+def classify_join(row: dict, program_areas: dict) -> str:
+    """A join follows its program."""
+    return program_areas.get(row["program_id"], CORE)
+
+
+def classify_crosswalk(row: dict, _map=None) -> str:
+    """A crosswalk row belongs to its own service area."""
+    return service_area_of(row["municipality"], _map)
+
+
+# ─────────────────────────── whole-dataset view ───────────────────────────
+
+def classify_all() -> dict:
+    """Classify every shardable table once. Returns
+    {table: [(row, destination_or_None), ...]} plus derived indexes under '_'.
+    Destination is CORE, an area slug, or None = UNCLASSIFIABLE (a validator failure)."""
+    m = municipality_area_map()
+    programs = load("programs")
+    prog_areas = program_area_index(programs, m)
+    full_prog_areas = {r["program_id"]: classify_program(r, m) for r in programs}
+
+    resources = load("local_resources")
+    interactions = load("program_interactions")
+    joins = load("program_requirement_evidence")
+    geo = load("geography_crosswalk")
+
+    return {
+        "programs": [(r, classify_program(r, m)) for r in programs],
+        "local_resources": [(r, classify_resource(r, m)) for r in resources],
+        "program_interactions": [(r, classify_interaction(r, prog_areas)) for r in interactions],
+        "program_requirement_evidence": [(r, classify_join(r, full_prog_areas)) for r in joins],
+        "geography_crosswalk": [(r, classify_crosswalk(r, m)) for r in geo],
+        "_": {
+            "municipality_area_map": m,
+            "local_program_areas": prog_areas,
+            "interaction_area_sets": {r["interaction_id"]: interaction_areas(r, prog_areas)
+                                      for r in interactions},
+        },
+    }

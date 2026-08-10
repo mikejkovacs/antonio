@@ -97,6 +97,85 @@ def check_enum(name, rows, col, allowed, *, pipe=False):
                 err(f"{name}.csv: {col}={v!r} not in allowed set {sorted(allowed)}")
 
 
+# ── sharding guards (notes/retrieval_design.md §4.1) ─────────────────────────
+# Sharding's failure mode is NOT "retrieval missed a row" — it is "a row was mis-filed", which
+# looks like working code. So classification is enforced here, on every commit, rather than
+# trusted: every shardable row must land in exactly one of {core, one area}. The one rule class
+# that legitimately spans areas (a province-wide rule naming one program per area) must be
+# named on shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST — so a NEW cross-area edge, which
+# would otherwise be a silent recall leak between slices, stops the build for a human look.
+SIZE_WARN_CORE_PCT = 70.0   # §2.1 puts core ≈ 66% of the served artifact
+SIZE_WARN_SLICE_PCT = 8.0   # …and each area slice ≈ 4–6%
+
+
+def check_shard_classification():
+    """Classification totality + a size report in RATIOS (chars, same units both sides — the
+    absolute token counts in retrieval_design.md are chars/4 and understate reality ~54%).
+    Appends to `errors` / `warnings`; returns report lines."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import shard_classify
+    import build_alpha_context as bac
+
+    classified = shard_classify.classify_all()
+    valid = set(shard_classify.area_slugs()) | {shard_classify.CORE}
+    key_col = {"programs": "program_id", "local_resources": "resource_id",
+               "program_interactions": "interaction_id", "geography_crosswalk": "municipality",
+               "program_requirement_evidence": None}
+
+    for table, rows in classified.items():
+        if table == "_":
+            continue
+        for i, (row, dest) in enumerate(rows):
+            if dest in valid:
+                continue
+            col = key_col[table]
+            ident = row[col] if col else f"{row['program_id']}/{row['requirement_id']}/{row['evidence_type_id']}"
+            err(f"{table}: row {ident!r} classifies to {dest!r} — every row must reach exactly one "
+                f"of core or a single service area (see scripts/shard_classify.py)")
+
+    # A local-touching interaction spanning >1 area is a universal rule and must be declared.
+    for iid, areas in classified["_"]["interaction_area_sets"].items():
+        if len(areas) > 1 and iid not in shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST:
+            err(f"program_interactions: {iid!r} references local programs in {len(areas)} service "
+                f"areas ({', '.join(sorted(areas))}). A cross-area rule is either province-wide — "
+                f"add it to shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST so it renders into core "
+                f"— or the rule/data is wrong. It must not be filed in one slice.")
+    for iid in shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST:
+        if len(classified["_"]["interaction_area_sets"].get(iid, ())) <= 1:
+            warnings.append(f"shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST lists {iid!r}, which no "
+                            f"longer spans >1 service area — drop it or confirm it is still universal")
+
+    # Size report, as a share of the served compact artifact.
+    compact = len(bac.build_compact())
+    core = len(bac.build_core())
+    core_pct = 100.0 * core / compact
+    lines = [f"SHARDING — core {core:,} chars = {core_pct:.1f}% of the compact artifact "
+             f"(warn >{SIZE_WARN_CORE_PCT:.0f}%)"]
+    if core_pct > SIZE_WARN_CORE_PCT:
+        warnings.append(f"core is {core_pct:.1f}% of the compact artifact (> {SIZE_WARN_CORE_PCT:.0f}%) — "
+                        f"fed/prov depth is growing faster than the local tier; re-read "
+                        f"retrieval_design.md §8 (core past ~300K tokens reopens agentic retrieval)")
+    for slug in shard_classify.area_slugs():
+        n = len(bac.build_slice(slug))
+        pct = 100.0 * n / compact
+        lines.append(f"SHARDING — slice {slug}: {n:,} chars = {pct:.1f}% "
+                     f"(served prefix core+slice = {core_pct + pct:.1f}% of today's)")
+        if pct > SIZE_WARN_SLICE_PCT:
+            warnings.append(f"slice {slug} is {pct:.1f}% of the compact artifact "
+                            f"(> {SIZE_WARN_SLICE_PCT:.0f}%) — slice growth past ~50K tokens/area "
+                            f"reopens per-query retrieval (retrieval_design.md §8)")
+    overrides = shard_classify.INTERACTION_CORE_OVERRIDES
+    if overrides:
+        lines.append(f"SHARDING — {len(overrides)} interaction(s) promoted to core by hand: "
+                     + "; ".join(f"{k} ({v})" for k, v in overrides.items()))
+    cross_area = [r["resource_id"] for r, d in classified["local_resources"]
+                  if d == shard_classify.CORE and r.get("jurisdiction") != "provincial_on"]
+    if cross_area:
+        lines.append(f"SHARDING — {len(cross_area)} local resource(s) serve >1 area and render into "
+                     f"core: {', '.join(cross_area)}")
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser(description="Validate Layer 1 data CSVs.")
     ap.add_argument("--quiet", action="store_true", help="only print on failure")
@@ -204,6 +283,9 @@ def main():
                         f"programs.csv: {col} host {host!r} for {r['program_id']!r} "
                         f"is not a recognized gov/agency host — review before shipping")
 
+    # --- sharding: classification totality + slice-size drift ---
+    shard_lines = check_shard_classification()
+
     counts = (f"{len(programs)} programs · {len(requirements)} requirements · {len(evidence)} evidence "
               f"· {len(pre)} joins · {len(interactions)} interactions · {len(local)} local resources "
               f"· {len(diagnoses)} diagnoses · {len(geo)} geographies · {len(mtr)} means-test rules "
@@ -217,6 +299,8 @@ def main():
 
     if not args.quiet:
         print(f"DATA VALIDATION PASSED — {counts}")
+        for line in shard_lines:
+            print(f"  {line}")
         for w in warnings:
             print(f"  ! {w}")
     return 0
