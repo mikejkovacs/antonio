@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4509bfe2-44ca-457e-93e2-7f1aba39d120
-  modified: 2026-08-10T22:06:13.919Z
+  modified: 2026-08-10T22:16:18.711Z
 ---
 
 **The single source of truth for what model serves users and how. Check here before assuming.**
@@ -47,6 +47,22 @@ is retired. **The planned v4 major was NOT done and is not scheduled** — v4 de
 `ai` 6→7 *and* `@ai-sdk/groq` 3→4 (the STT path). It buys nothing here: the thinking fix and the
 multi-block system / per-block `cache_control` code are **byte-identical** in 3.0.107 and 4.0.36.
 Pinned: `@ai-sdk/anthropic ^3.0.107`, `ai ^6.0.196`, `@ai-sdk/groq ^3.0.39`.
+
+**Method for the next AI-SDK upgrade — two checks, both cheap, both done before installing anything:**
+1. **The `@ai-sdk/*` packages version in lockstep generations with `ai`.** Provider v3 ↔ `ai` v6, provider
+   v4 ↔ `ai` v7 (`specificationVersion` in the provider dist is the tell). `npm view @ai-sdk/<pkg>
+   dist-tags` names the compatible line directly — `ai-v6: 3.0.107`, `ai-v5: 2.0.94`. Take a provider major
+   and you take the whole generation, every `@ai-sdk/*` package included.
+2. **Check whether the fix you want already exists in your current major line before accepting a major.**
+   `npm pack <pkg>@<version>` + grep the dist is enough; it is how the 3.0.93 backport was found and how
+   the "v4 is needed for multi-block caching" premise was disproved. A planned major that buys nothing is
+   worth ten minutes of source-diffing to avoid.
+
+**Probe design, learned the hard way here:** a verification script that exits 0 on timeout is
+indistinguishable from success in a completion notification, and it *was* misread as success once. Exit
+non-zero on timeout, compare full-precision timestamps (a truncated-millisecond boundary made a row
+compare as "newer than itself" twice), and calibrate a probe against a known-good record before trusting
+it. Verification tooling gets the same observe-don't-assume treatment as the code under test.
 
 **The sharp edge that remains:** 3.0.93 was *inside* the existing `^3.0.81` range. From the day it
 published, any clean `npm install` would have changed serving behaviour with no code change and no review

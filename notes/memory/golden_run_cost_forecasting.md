@@ -5,6 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: 34f161e1-edd6-4ad4-9983-0f774caedb38
+  modified: 2026-08-10T22:16:04.587Z
 ---
 
 Measured on the v0.2 full 26-test golden run (`claude-opus-4-8`, no caching), 2026-06-03.
@@ -66,4 +67,11 @@ writes). The retry was cold ($1.79 = full cache write on a single test) only bec
 real-world full-run cost is **~$6–9 warm vs ~$45 cold** — exactly the "don't run into a cold cache" rule. Prefix
 is now ~280K real tokens (the count keeps growing with Layer 1; re-measure, don't assume).
 
-Related: [[model-and-runtime-config]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]].
+**NEW 2026-08-10 — the prefix cache entry is shared across DEPLOYMENTS, not scoped to one.** A Vercel
+**preview** deploy wrote the prefix (`cw=358101`); 14 minutes later the first turn on a freshly-promoted
+**production** deploy read it (`cr=358101`, `cw=0`). Different deployments, same cache entry — the key is
+the prefix bytes + model + API key, and nothing about the deployment. Two consequences:
+- **A deploy costs no cold prefill as long as the prefix is unchanged** — confirms the [[store-only-vs-served-gate]] rule from the cost side, now measured across a real promote.
+- **A preview deploy can warm the entry production will read.** If you ever want a push window to start warm without the warmer, exercising the preview first does it. Conversely, verification turns on a preview are NOT free of production's cache state — they warm or cold-write the same entry, so a "$0.91 cold" estimate for a preview check may come back $0.08 warm (it did).
+
+Related: [[model-and-runtime-config]], [[mvp-build-plan]] (Phase-1 caching/retrieval), [[mvp-phase1-build-stack]] (live deploy), [[layer-one-freshness-commitment]], [[feedback-clean-eval-loop]], [[future-roadmap-doc]] (F14/F1), [[warmer-cost-discipline]], [[store-only-vs-served-gate]].
