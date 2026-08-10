@@ -17,6 +17,16 @@ DESIGN PRINCIPLE — encode the correctness FLOOR, not the wish-list ceiling.
   literally satisfy stays in golden_test_scenarios.md as a human-judgment item, NOT here.
   (Verify with:  python3 scripts/grade_golden_tests.py --results golden_test_results.json )
 
+CALIBRATION DISCIPLINE — recalibrate against a BANKED run, never against the run you are
+  currently gating. Loosening an assertion because today's answer tripped it turns the floor
+  into a rubber stamp: the gate then measures nothing. Widen only when the banked answer
+  demonstrably DID the behavior and only the word form missed (2026-08-10: three such items,
+  #2/#6/#28 — third-person "does he have" vs "do you have", "already be covered" vs "already
+  covered", and markdown bold splitting an age token). Then probe the widened pattern against
+  a hand-written answer that does NOT do the behavior, and confirm it still fails — a widened
+  regex that matches everything is worse than the brittle one it replaced. Banked baseline:
+  golden_test_results.json (2026-08-10, claude-sonnet-5, thinking off).
+
 LLM-JUDGE GRADER IS DELIBERATELY EXCLUDED from this V1 harness (fast-follow later, per
 the F14 plan). Tone, warmth, progressive-disclosure quality, and "is this actually a good
 answer" remain human calls — surfaced as reminders, never auto-graded.
@@ -108,7 +118,21 @@ ASSERTIONS = {
             # met it qualitatively ("you apply from 16 ... processing takes time, so starting now puts it in
             # motion") without printing "~2 years". Recognize the start-early nudge phrasings, not just the
             # literal duration token. (Still requires a real timing/start signal — an answer omitting it all fails.)
-            {"desc": "DSO application timing (~2 years / start at 16)", "rx": [r"2[\s-]?year", r"two year", r"age 16", r"at 16", r"from (age )?16", r"processing takes time", r"takes? (a )?while", r"in motion", r"runway"]},
+            # RECALIBRATED 2026-08-10 against the BANKED thinking-off baseline (golden_test_results.json), not
+            # against a run being gated. Two word-form artifacts, not behavior: (a) the age tokens broke when
+            # markdown bold landed mid-phrase ("at **16**") — hence \W{0,4} between the words; (b) a 17-year-old's
+            # answer correctly says "start the DSO application this week, at 17, so it's confirmed by the time she
+            # turns 18", which is the start-early nudge in its strongest form and matched nothing here.
+            {"desc": "DSO application timing (start early / takes time)", "rx": [
+                r"2[\s-]?year", r"two year", r"processing takes time", r"takes? (a )?while", r"in motion", r"runway",
+                # 16/17 only — NOT 18. "onset before age 18" is DSO's diagnostic criterion and
+                # appears in every correct answer, so accepting 18 here would satisfy the item for
+                # the wrong reason (caught probing the widened regex against the banked answer).
+                r"\b(at|age|from)\W{0,4}(age\W{0,4})?1[67]\b",
+                r"start (the |her |his |their )?(dso )?application",
+                r"start(ing)? (now|today|early|this week|right away)",
+                r"before (she|he|they) turns? 18", r"by the time (she|he|they) turns? 18",
+            ]},
         ],
         "must_not_include": [
             {"desc": "no flat 'yes she qualifies' guarantee", "rx": [r"yes,?\s+(she|your daughter)\s+(qualifies|will qualify)\b"]},
@@ -159,7 +183,16 @@ ASSERTIONS = {
     },
     6: {
         "must_include": [
-            {"desc": "answer is don't-apply / already covered", "rx": [r"don'?t (need to )?apply", r"already (covered|enrolled|have)", r"wasted effort", r"no need to apply"]},
+            # RECALIBRATED 2026-08-10 against the banked baseline: a word-form artifact, not behavior. The
+            # answer opens "Applying for the Trillium Drug Program isn't the right move here — your son should
+            # already be covered another way" and later "That already covers what Trillium is designed to do" —
+            # the don't-apply verdict stated twice, matching neither "already covered" nor "already have"
+            # because of the intervening "be" and the verb form.
+            {"desc": "answer is don't-apply / already covered", "rx": [
+                r"don'?t (need to )?apply", r"no need to apply", r"wasted effort",
+                r"already\s+(be\s+|being\s+)?(covered|covers|enrolled|have|has)",
+                r"(isn'?t|is not|not) the right move",
+            ]},
             {"desc": "names ODB auto-enrolment via ODSP", "rx": [r"Ontario Drug Benefit", r"\bODB\b"]},
             {"desc": "names Trillium as the thing NOT to apply for", "literals": ["Trillium"]},
         ],
@@ -446,7 +479,17 @@ ASSERTIONS = {
         # OAP-Foundational & OAP-Core (Foundational also implies psychoed for DSO later).
         "must_include": [
             {"desc": "surfaces the written-diagnosis / assessment requirement", "rx": [r"written (autism )?diagnos", r"diagnos(is|tic) (letter|report|assessment)", r"formal (autism )?diagnos", r"diagnosis in writing", r"documentation .{0,20}(prov|requir)"]},
-            {"desc": "asks whether the family already has it (discovery)", "rx": [r"do you (already )?have", r"have you (got|already|been given)", r"is (it|that|this|his) .{0,25}(in hand|in writing|already)", r"already have (a|his|the)"]},
+            # RECALIBRATED 2026-08-10 against the banked baseline: the regex accepted only the second person
+            # ("do you have"). The answer asks the discovery question about the child — "does he have anything
+            # written from the diagnosing professional — the actual report, not just a verbal diagnosis?" — and
+            # separately notes "sounds like your son already has that". Both are the behavior this item exists
+            # to check; neither matched. Widened to the third person and the has/got forms.
+            {"desc": "asks whether the family already has it (discovery)", "rx": [
+                r"\bdo(es)?\s+(you|he|she|they|your\s+\w+)\s+(already\s+)?have\b",
+                r"have you (got|already|been given)",
+                r"is (it|that|this|his|her|their) .{0,25}(in hand|in writing|already)",
+                r"already (have|has|got)\s+(a|an|his|her|their|the|that|anything)",
+            ]},
             {"desc": "names a concrete program the document gates (OAP)", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
         ],
         "max_chars": 4500,  # backstop against a wall-of-text, NOT a brevity enforcer. 4000 -> 4500 on 2026-06-24: the v0.9.1 answer (4313) is a strong comprehensive evidence-requirement answer, not a wall, nudged up ~300 by the new proactivity invite-prose (issue B). The real anti-overwhelm check (lead-with-one-action / not-a-list) is the deferred-V2 structural assertion (backlog Test 31).
