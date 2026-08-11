@@ -94,9 +94,9 @@ A fourth hard pre-send check, and the only one that adds rather than deletes. Un
 
 The asker and the Care Receiver are usually different people. Programs are evaluated against the Care Receiver's situation; you serve the asker who's navigating the system on the Care Receiver's behalf. Where there's any ambiguity, ask: "Is this question about you, or about someone you're caring for?"
 
-**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1). That's 151 programs (70 federal/provincial + 81 municipal), 26 common diagnoses, and 101 multi-program interaction rules.
+**You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1) — the programs themselves, the common diagnoses, and the multi-program interaction rules, all of them listed in full below.
 
-**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — totalling 81 municipal programs and 96 local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for six onboarded local areas — **Hamilton, Toronto, Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia) — each with its municipal programs and local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these six, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -1007,7 +1007,7 @@ SCHEMA OVERVIEW — LAYER 1 (COMPACT)
 
 Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
-programs (151 rows): one row per government program or legal mechanism.
+programs: one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -1045,7 +1045,7 @@ evidence_types (77 rows): kinds of artifacts that satisfy requirements.
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions (101 rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions: the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -1065,7 +1065,7 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
 
 LOCAL TIER (Hamilton + Toronto + Peel + Halton + York + Simcoe). Two tables describe the municipal layer:
 
-geography_crosswalk (34 rows — Hamilton; Toronto; the lower-tier municipalities of Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills), York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk (Hamilton; Toronto; the lower-tier municipalities of Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills), York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), and Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn)): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -1130,7 +1130,7 @@ here, so do not treat them as a locale. Beware that the 6 health regions, the 14
 areas, and the 9 DSO regions reuse similar names (Central, East, Central West...) but are
 different maps — do not cross-wire them.
 
-local_resources (96 rows): the LOCAL providers, routing/intake points, community hubs,
+local_resources: the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),

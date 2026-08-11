@@ -179,9 +179,12 @@ def check_shard_classification():
             warnings.append(f"shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST lists {iid!r}, which no "
                             f"longer spans >1 service area — drop it or confirm it is still universal")
 
-    # Size report against the ABSOLUTE real-token budgets.
+    # Size report against the ABSOLUTE real-token budgets, plus the per-area row counts —
+    # which the COVERAGE INDEX stopped serving on 2026-08-11 (see coverage_index's docstring)
+    # and which the wave tracker still wants. Reported here, not in the prompt.
     core_text = bac.build_core()
     core_tok = bac.real_tokens(core_text, "core")
+    area_counts = bac.area_row_counts()
     lines = [f"SHARDING — core {core_tok:,} real tokens "
              f"({100.0 * core_tok / SIZE_FAIL_CORE_TOKENS:.0f}% of the {SIZE_FAIL_CORE_TOKENS:,} "
              f"trigger; warn >{SIZE_WARN_CORE_TOKENS:,})"]
@@ -195,9 +198,11 @@ def check_shard_classification():
                         f"this is federal/provincial depth growing. Budget it deliberately.")
     for slug in shard_classify.area_slugs():
         n = bac.real_tokens(bac.build_slice(slug), "slice")
+        c = area_counts[slug]
         lines.append(f"SHARDING — slice {slug}: {n:,} real tokens "
                      f"({100.0 * n / SIZE_FAIL_SLICE_TOKENS:.0f}% of the {SIZE_FAIL_SLICE_TOKENS:,} "
-                     f"trigger) · served prefix core+slice = {core_tok + n:,}")
+                     f"trigger) · {c['programs']} municipal programs, {c['resources']} local orgs "
+                     f"· served prefix core+slice = {core_tok + n:,}")
         if n > SIZE_FAIL_SLICE_TOKENS:
             err(f"slice {slug} is {n:,} real tokens, past the {SIZE_FAIL_SLICE_TOKENS:,} budget — "
                 f"past this an area needs per-query retrieval within its own slice "

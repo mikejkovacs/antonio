@@ -2,18 +2,31 @@
 """Coverage-prose sync guard — fail if the hand-written coverage prose drifts from data/.
 
 WHY THIS EXISTS (memory: prompt-coverage-sync). The served context hand-enumerates the onboarded
-local areas and the program/interaction/resource COUNTS in ~7 places across two files
-(alpha_system_prompt.md + the schema summary in build_alpha_context.py). Every onboarding must
-update ALL of them; a miss is SILENT and ships a self-contradicting context that degrades answers
-(the v0.7.4 "Hamilton-only" drift; the York omission in build_alpha_context.py's "Covered local
-areas" line that sat one unit behind from York→Simcoe; line 13's "Schema target" missed in the
-Simcoe sync). This converts that silent partial-update miss into a hard failure — mechanism over
-vigilance (memory: pre-send-check-over-prose, data-integrity-guard).
+local areas in alpha_system_prompt.md. Every onboarding must update every such place; a miss is
+SILENT and ships a self-contradicting context that degrades answers (the v0.7.4 "Hamilton-only"
+drift; the York omission in build_alpha_context.py's "Covered local areas" line that sat one unit
+behind from York→Simcoe; line 13's "Schema target" missed in the Simcoe sync). This converts that
+silent partial-update miss into a hard failure — mechanism over vigilance (memory:
+pre-send-check-over-prose, data-integrity-guard).
 
-CHECKS (against data/ as the source of truth):
-  1. AREA COMPLETENESS — every onboarded area (derived from geography_crosswalk) appears in each
-     prose block that is SUPPOSED to enumerate all areas (anchored blocks below).
-  2. COUNTS — the live Scope counts in alpha_system_prompt.md equal the computed data counts.
+CHECK (against data/ as the source of truth):
+  AREA COMPLETENESS — every onboarded area (derived from geography_crosswalk) appears in each
+  prose block that is SUPPOSED to enumerate all areas (anchored blocks below).
+
+SCOPE NARROWED 2026-08-11 — the COUNT check is gone because the counts are gone. The served
+context used to carry derived row counts in three places: the schema summary's `programs (N
+rows)`-style lines, the COVERAGE INDEX's per-area "17 municipal programs, 24 local
+organizations", and the Scope prose this file policed. All three rendered into the SHARED core,
+so adding one local row to one area rewrote the block every user in the province reads — a full
+golden gate and a ~$0.59 cold cache rewrite for a row nobody outside that area can use. The
+counts were decoration (the model reads the rows themselves), so they went; this guard's count
+check went with them. Live per-area counts are still reported by `validate_data.py` on every run
+— off the served path, where they cost nothing.
+
+What did NOT change, and must not: the AREA LIST. A family in an uncovered area gets no slice,
+so "do you cover Ottawa?" is answerable only from the enumeration in core. Onboarding a new area
+therefore still rewrites core and still needs a full gate (`landscape_onboarding_runbook.md`
+§4A) — and this guard is still the thing that catches a half-finished onboarding.
 
 It does NOT police the dated Version changelog at the top of alpha_system_prompt.md (those are
 historical entries; see the separate note in prompt-coverage-sync about the changelog being served).
@@ -41,23 +54,13 @@ def _area_token(geo_row):
     return ut.strip()
 
 def compute():
-    progs = rows("programs.csv")
-    municipal = sum(1 for r in progs if r["jurisdiction"] == "local_on")
     geo = rows("geography_crosswalk.csv")
     areas = []
     for g in geo:
         t = _area_token(g)
         if t not in areas:
             areas.append(t)
-    return {
-        "areas": areas,
-        "n_programs": len(progs),
-        "n_municipal": municipal,
-        "n_fedprov": len(progs) - municipal,
-        "n_interactions": len(rows("program_interactions.csv")),
-        "n_local": len(rows("local_resources.csv")),
-        "n_diagnoses": len(rows("diagnoses.csv")),
-    }
+    return {"areas": areas}
 
 # ── the prose blocks that MUST enumerate every area (file, start_anchor, end_anchor) ──
 # Each is a spot whose job is to list all onboarded areas. A contrastive sentence that names
@@ -98,19 +101,22 @@ def main():
             errors.append(f"[{fname}] block {start!r} is missing area(s) {missing} "
                           f"(expected all of {d['areas']})")
 
-    # 2. counts in the live Scope of alpha_system_prompt.md
+    # 2. NO derived counts may reappear in the SERVED prose. The counts were removed on
+    #    2026-08-11 so that a local row add/remove leaves core byte-identical (see the module
+    #    docstring). Nothing stops someone reintroducing one in a later edit, and the failure
+    #    would be silent — a re-widened gate that nobody notices until a wave costs a full
+    #    suite over one row. So the guard is inverted: it now fails on a count, not without one.
     sp = file_cache.get("alpha_system_prompt.md") or open(p("alpha_system_prompt.md"), encoding="utf-8").read()
-    required_phrases = [
-        (f"{d['n_programs']} programs", "total program count"),
-        (f"{d['n_fedprov']} federal/provincial + {d['n_municipal']} municipal", "fed/prov + municipal split"),
-        (f"{d['n_diagnoses']} common diagnoses", "diagnosis count"),
-        (f"{d['n_interactions']} multi-program interaction", "interaction count"),
-        (f"{d['n_municipal']} municipal programs and {d['n_local']} local resources", "municipal + local-resource totals"),
-    ]
-    for phrase, label in required_phrases:
-        if phrase not in sp:
-            errors.append(f"[alpha_system_prompt.md] Scope {label} stale/missing — "
-                          f"expected the phrase {phrase!r} (computed from data/)")
+    served = sp.split("<!-- SERVED-PROMPT-START -->", 1)[-1]
+    COUNT_PROSE = re.compile(
+        r"\b\d+\s+(?:programs|municipal programs|federal/provincial|local resources|"
+        r"local organizations|common diagnoses|multi-program interaction)", re.I)
+    for m in COUNT_PROSE.finditer(served):
+        line = served[:m.start()].count("\n") + 1
+        errors.append(f"[alpha_system_prompt.md] a derived ROW COUNT is back in the served "
+                      f"prose (~line {line} after the sentinel): {m.group(0)!r}. Counts were "
+                      f"removed so a local row add leaves core byte-identical and its gate "
+                      f"narrows to that area. Describe the data, don't count it.")
 
     if errors:
         sys.stderr.write("COVERAGE SYNC FAILED — prose drifted from data/:\n")
@@ -119,9 +125,8 @@ def main():
         sys.stderr.write("\nFix the prose in the named file(s), then re-run "
                          "scripts/regenerate_artifacts.sh. (See memory prompt-coverage-sync.)\n")
         return 1
-    print(f"COVERAGE SYNC OK — areas {d['areas']} + counts "
-          f"({d['n_programs']} programs / {d['n_municipal']} municipal / {d['n_interactions']} interactions / "
-          f"{d['n_local']} local resources) consistent across all enumerating prose blocks.")
+    print(f"COVERAGE SYNC OK — areas {d['areas']} present in every enumerating prose block; "
+          f"no derived row count in the served prose.")
     return 0
 
 if __name__ == "__main__":

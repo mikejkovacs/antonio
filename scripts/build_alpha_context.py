@@ -356,13 +356,13 @@ def _schema_fragments() -> list:
     region systems exist, that they are parallel axes, and that geography changes WHERE you
     apply, not WHETHER you qualify.
     """
-    n_programs = _row_count("programs.csv")
+    # Row counts survive ONLY for the wholly-core tables. The four that a local row
+    # add/remove would move — programs, program_interactions, geography_crosswalk,
+    # local_resources — carry no count, so core stays byte-identical across a local
+    # change and its gate narrows to that area (see coverage_index's docstring).
     n_requirements = _row_count("requirements.csv")
     n_evidence = _row_count("evidence_types.csv")
-    n_interactions = _row_count("program_interactions.csv")
     n_diagnoses = _row_count("diagnoses.csv")
-    n_geography = _row_count("geography_crosswalk.csv")
-    n_local = _row_count("local_resources.csv")
     n_catalog = _row_count("fund_spend_catalog.csv")
     # Area enumerations computed from geography_crosswalk (single source — can't drift; see _area_groups).
     area_plus = " + ".join(g["short"] for g in _area_groups())
@@ -372,7 +372,7 @@ def _schema_fragments() -> list:
     return [
         ("both", f"""Layer 1 (schema v0.13) consists of nine tables. Use these to reason about programs.
 
-programs ({n_programs} rows): one row per government program or legal mechanism.
+programs: one row per government program or legal mechanism.
   Key fields: program_id, name, plain_language_summary, jurisdiction (federal/provincial_on/local_on),
   serves_municipalities (LOCALE FILTER: empty = serves the whole jurisdiction, always
   applicable; populated, e.g. "Hamilton", = a municipal program that applies ONLY to
@@ -410,7 +410,7 @@ evidence_types ({n_evidence} rows): kinds of artifacts that satisfy requirements
 program_requirement_evidence joins: which programs ask for which requirements and which
   evidence types satisfy. is_primary indicates the main satisfying artifact.
 
-program_interactions ({n_interactions} rows): the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
+program_interactions: the multi-program rules. cascades (DTC unlocks RDSP/CDB/etc.),
   bypasses (DSO letter bypasses ODSP DDP), exemptions (RDSP balance exempt from ODSP asset
   test; CDB doesn't claw back from ODSP), clawbacks (RDSP 10-year AHA), calculation_rule
   (phase-outs, thresholds), re_verification_triggers (age-18 transition density),
@@ -448,7 +448,7 @@ INDEX below lists which areas have a slice. Two tables describe the municipal la
 """),
 
         # ── geography_crosswalk: general framing in core, per-area routing in the slices ──
-        ("both", f"""geography_crosswalk ({n_geography} rows — {geo_breakdown}): resolves a municipality to the set of non-coincident service regions
+        ("both", f"""geography_crosswalk ({geo_breakdown}): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
 Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
@@ -534,7 +534,7 @@ different maps — do not cross-wire them.
 """),
 
         # ── local_resources: shared description, then a compact vs core tail ──
-        ("both", f"""local_resources ({n_local} rows): the LOCAL providers, routing/intake points, community hubs,
+        ("both", f"""local_resources: the LOCAL providers, routing/intake points, community hubs,
 and advocacy/legal orgs. resource_type is one of intake_routing (single points of access,
 e.g. Contact Hamilton, DSOHNR), program_administrator (the local office delivering a
 PROVINCIAL program — see administers_programs FK back to programs.program_id),
@@ -645,11 +645,21 @@ def coverage_index() -> str:
     Sharding means a family outside the loaded slice has NO local rows in context. Without this
     block the model cannot tell "we have no local data for Ottawa" from "we have none for
     Markham either" — so it either under-claims coverage it has or invents specifics it doesn't.
-    The index is computed from _area_groups() plus live per-area row counts: onboarding a new
-    area updates it automatically, and it can never enumerate an area the data doesn't carry
-    (memory: prompt-coverage-sync)."""
+    The index is computed from _area_groups(): onboarding a new area updates it automatically,
+    and it can never enumerate an area the data doesn't carry (memory: prompt-coverage-sync).
+
+    IT LISTS AREAS, NOT COUNTS (2026-08-11). It used to end each line with "N municipal
+    programs, N local organizations". Those counts were decoration — the model reads the slice
+    itself, and the family never asked how many rows there are — but they were also the last
+    thing making a local row add/remove rewrite the SHARED core, which forced a full golden gate
+    and a ~$0.59 cold cache rewrite for every user in the province over one added row. Removing
+    them makes that change class slice-only and its gate structurally narrow
+    (`landscape_onboarding_runbook.md` §4A).
+
+    WHAT CANNOT LEAVE, and why the gate for a NEW AREA stays full: the area names and their
+    municipalities. A family in Ottawa gets no slice at all, so "do you cover Ottawa?" is
+    answerable only from this block. Onboarding therefore still rewrites core."""
     groups = _area_groups()
-    counts = _area_row_counts()
     lines = [
         "Local coverage, area by area. An area listed here has a LOCAL SLICE: its municipal",
         "programs, local organizations, geography rows and local interaction rules. You see the",
@@ -659,12 +669,11 @@ def coverage_index() -> str:
         "",
     ]
     for g in groups:
-        c = counts[g["slug"]]
         where = (f"{g['full']} — {', '.join(g['municipalities'])}"
                  if g["kind"] == "lower" else f"{g['full']} (single-tier)")
         if g["separated"]:
             where += f" (plus the separated cities {' and '.join(g['separated'])}, whose social services the County delivers)"
-        lines.append(f"- {where}: {c['programs']} municipal programs, {c['resources']} local organizations.")
+        lines.append(f"- {where}")
     lines += [
         "",
         "Everywhere else in Ontario: the federal and provincial layer applies in full and is",
@@ -681,11 +690,16 @@ def coverage_index() -> str:
     return "\n".join(lines) + "\n"
 
 
-def _area_row_counts() -> dict:
+def area_row_counts() -> dict:
     """Per-area program + local-resource counts, from the classification layer. A resource
     serving several covered areas is counted in EACH of them — which is what the family in
     each of those areas actually has in front of them (shard_classify: duplication, not
-    promotion)."""
+    promotion).
+
+    OFF THE SERVED PATH since 2026-08-11: the COVERAGE INDEX no longer prints these (see its
+    docstring — they were the last thing making a local row add rewrite core). They are still
+    the number a wave's tracker row wants, so `validate_data.py` prints them on every run
+    instead. Operational visibility kept; served bytes not spent."""
     classified = shard_classify.classify_all()
     counts = {g["slug"]: {"programs": 0, "resources": 0} for g in _area_groups()}
     for table, key in (("programs", "programs"), ("local_resources", "resources")):
