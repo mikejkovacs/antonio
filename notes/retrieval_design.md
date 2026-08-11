@@ -194,3 +194,87 @@ Question examined: does the earned-profile future (accounts; "7yo autistic son" 
 4. **Profile scope discipline:** the profile is distilled structured facts (~1K). Uploaded documents (the PDF form-help wedge) are conversation-tail content, never merged into the standing profile block — otherwise the per-user tail stops being negligible.
 
 **Unchanged:** nothing in Layer 2 breaks sharding; the revisit trigger remains core growth past ~300K (§8), and the profile cascade carries over unchanged to the agentic-retrieval refinement if that day comes.
+
+---
+
+## 10. Shipped — what was measured (2026-08-11)
+
+Live on askantonio.ca. Everything below is **measured**, in real tokens off the wire or out of Neon, not
+derived from the chars/4 estimates in §2.
+
+### 10.1 The cascade, from the production Neon rows
+
+| turn | `areas` | `cache_read` | `cache_write` | reading |
+|---|---|---:|---:|---|
+| #0 | core-only | 0 | 235,650 | cold — wrote the shared core |
+| #1 | peel | 235,650 | 13,431 | locale landed; core read, **only the slice written** |
+| #2 | peel | 249,081 | 0 | warm; both entries read (`235,650 + 13,431` exactly) |
+
+Turn 0 was the deliberately awkward case Session 1 never tested: a **cold prefix under a long four-part
+question**. It completed and wrote its row — the absence of a row is the signature of a turn killed by the
+60s ceiling. **Coldness was read from turn 0's own row (`cw>0, cr=0`), never from deploy freshness**: cache
+entries key on prefix bytes + model + API key and are shared across deployments (measured 2026-08-10: a
+preview deploy warmed the entry production read 14 minutes later).
+
+### 10.2 Sizes and cost, in real tokens
+
+Full prefix **358,101**; core **235,650** (65.8%); slices **13,431 peel · 15,968 halton · 23,948 toronto ·
+24,879 simcoe · 28,036 hamilton** (york not exercised). Warm per-area prefix **249K–264K = 0.70–0.74×** the
+old 358K — the §2.1 ratio holds; the absolute numbers there do not. A core rewrite is now ~$0.59 cold
+(235,650 × 1.25 × $2/M) against ~$0.90 for the old full prefix.
+
+**Latency, and what it is not.** Two-arm golden: sharded median 14.8s, p90 18.3s, max 22.4s; full 14.3 /
+20.7 / 26.3. No call near the 60s ceiling in either arm. This is TOTAL GENERATION on non-streaming calls —
+it answers "does this breach the ceiling", **not** "what does a user feel". Sharding is justified on cost,
+generation headroom and cold-write amortization. Never sell or evaluate it on TTFT.
+
+### 10.3 Recall and proactivity: measured, no longer assumed
+
+Every scenario whose slice was attached passes its local must-includes in the sharded arm. §4.4 argued
+proactivity was safe by construction; the canary hand-read converts that to measured — #3 gained 2 program
+mentions with the CCC-as-DTC-independent beat and the RDSP two-income-tests catch both intact, #7 flat, #28
+gained 3.
+
+### 10.4 The finding that outlived the gate: the suite's variance floor
+
+The raw two-arm diff showed 7 machine regressions and 29 scenarios dropping a program mention. Re-sampling
+**Arm A against itself**, same context, four days apart, over the 8 scenarios all runs covered:
+
+    A(banked) vs A(today)    12 mentions lost, 18 gained, 6/8 scenarios dropped something
+    A(banked) vs B(sharded)  11 mentions lost, 16 gained, 5/8 scenarios dropped something
+
+**A churns more against itself than against B.** The A re-sample also "regressed" 3 of those 8 scenarios — a
+higher rate than B managed across all 49. Any mention-drop threshold strict enough to catch a real loss also
+fails a run against its own re-run, so the mention diff is a diagnostic to read, never a gate.
+`diff_golden_arms.py` now takes `--resample` / `--b-resample` and reports which regressions survive
+attribution. Detail in memory `golden-suite-variance-floor` — this governs how EVERY future gate is read,
+not just this one.
+
+**One residual is real:** test 29's tactful income ask fails in the sharded arm 3 of 5 samples and in the
+full arm 0 of 5 ("Tell me your family income…" vs "If you can tell me roughly your household income…"). One
+beat, one scenario, no identified mechanism — the behaviour blocks are byte-identical in core and compact and
+the scenario runs core-only in both arms. Shipped with it logged to F8; see the roadmap.
+
+### 10.5 Does the golden gate narrow for a slice-only change? **No — and the premise was wrong**
+
+Session 3A was waiting on this. The hoped-for answer was "onboarding a new area no longer touches core, so
+existing users' cached prefix and answers are untouched, so an onboarding's gate shrinks to that area's
+scenarios." **Checked against the built artifact, and it does not hold.** Four enumerations that an
+onboarding changes all render into CORE, and none into any slice:
+
+  - `alpha_context_core.txt:98` — the §Scope program counts;
+  - `:100` — the "six onboarded local areas" list in the behaviour block;
+  - `:1077` — the `geography_crosswalk (34 rows — …)` municipality list;
+  - `:1151-1156` — the COVERAGE INDEX itself, one line per area with its municipal counts.
+
+So onboarding Ottawa rewrites the shared core, invalidates every user's cached prefix (one ~$0.59 cold
+rewrite, down from ~$0.90), and changes served bytes for every family in every area. It stays golden-gated.
+
+What sharding *did* change is narrower and still worth having: an onboarding can no longer alter another
+area's **local** data — `check_shard_reconstruction.py` proves the slices are disjoint and that every row sits
+where its own fields put it. So the residual risk to an existing area is confined to those four enumerations,
+which is a real argument for gating an onboarding on a **representative subset plus the new area's scenarios**
+rather than the full suite. That is a judgement about risk, not a structural guarantee, and it should be
+recorded as a judgement. If the gate is ever to narrow structurally, the move is to get the coverage index and
+the counts out of the shared block — which cannot simply be done, because the model needs the index in core to
+answer "do you cover Ottawa?" at all.

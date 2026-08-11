@@ -72,6 +72,19 @@ omitted York** since the York onboarding — so the generator is NOT fully self-
 (local-tier header, crosswalk municipality list, the two-tier bridging block, "Covered local areas") are also
 manual and also drift. **Sync BOTH files when onboarding a tier.**
 
+**⚠️ Sharding did NOT retire this (checked against the built artifact, 2026-08-11).** The coverage prose and
+the derived COVERAGE INDEX both render into the shared **core** block, and none of it into any slice. Four
+enumerations in `alpha_context_core.txt` change when an area is onboarded: `:98` the §Scope counts, `:100` the
+"six onboarded local areas" list, `:1077` the `geography_crosswalk (34 rows — …)` municipality list, and
+`:1151-1156` the COVERAGE INDEX itself (one line per area with its municipal counts). Consequences worth
+holding: (a) onboarding still rewrites every user's cached prefix — one ~$0.59 cold core write — and still
+changes served bytes for every family in every area, so it stays golden-gated (this is the answer to the
+question Session 3A was waiting on, see [[retrieval-sharding-decision]]); (b) `check_coverage_sync.py` remains
+in scope and unchanged — it guards the two rung-2 hand-written spots in `alpha_system_prompt.md`, while the
+COVERAGE INDEX and the renderer's area lists are rung-1 (computed from `geography_crosswalk`, drift-proof by
+construction, no guard needed and none added). The rung-1/rung-2 split below is what sharding inherited, not
+something it changed.
+
 **How to apply:** when onboarding a new local tier (or any data growth the prompt narrates), **also update the
 frozen prompt's coverage prose** — in BOTH `alpha_system_prompt.md` (§Scope counts + the Rule-6 in-the-local-tier
 list) AND the `build_alpha_context.py` schema-summary prose blocks — and re-run the golden harness (it's a frozen-prompt change → owner-gated full run, [[answer-design-thread]]).

@@ -21,6 +21,14 @@ Supersedes the former `opus-48-default-model` memory (Opus 4.8 was the default 2
 
 There is **no env-var model override** anywhere. Since 2026-08-10 the web side has **one** provider module — `web/lib/anthropic.ts` — that `/api/chat` and `/api/warm` both import; they used to declare the model id separately. The Python golden harness is the only other place a model is chosen. The Groq STT path (`whisper-large-v3`) is separate and unaffected.
 
+## Context assembly is SHARDED since 2026-08-11 ([[retrieval-sharding-decision]])
+
+The system prompt is no longer one block. `assembleSystemPrompt(areas)` in `web/lib/context.ts` returns an ordered list — the shared **core** (`prompt/alpha_context_core.txt`, 235,650 real tokens) then each attached area slice (13K–28K) in `shard_classify.area_slugs()` order — with `PREFIX_CACHE_CONTROL` on the **core block and on the last block**, 2 of the 4 permitted breakpoints. Which slices attach comes from `web/lib/locale.ts`, recomputed from the whole conversation every request and never stored. `/api/chat`, `/api/warm` (core-only) and `scripts/run_golden_tests.py --context-mode=sharded` all assemble through the same path, and the harness mirrors the matcher via `scripts/locale_match.py` with `check_locale_parity.py` as the drift guard.
+
+**Two things this changes for anyone reading usage numbers.** (1) A warm turn now reads **249K–264K**, not 358K — a row still showing `cache_read ≈ 358,101` is pre-sharding. (2) `cache_write` on a warm turn is no longer an alarm: writing ~13–28K while reading ~235,650 is the *correct* signature of a locale landing mid-conversation. `npm run verify:turns` labels these; the `areas` column on `turns` says which slices rode along. Order is load-bearing — the same area set must always produce byte-identical prefix bytes or the cache entries fragment silently, changing no answer.
+
+**Ordering caution for the warmer:** `/api/warm` warms the core only, deliberately. If it is ever taught to warm slices it must go through `assembleSystemPrompt()`, or it writes an entry real turns never read.
+
 ## ⚠️ The thinking-default trap — the expensive lesson
 
 **Omitting the `thinking` parameter does NOT mean the same thing across model generations.** It runs

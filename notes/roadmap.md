@@ -21,7 +21,53 @@ Logged deliberately rather than chased — see memory `model-and-runtime-config`
   #2 conveys timing as "start this week, at 17" but never prints "16" — Opus fails the same item purely
   because markdown bold breaks `at 16`). Deliberately NOT calibrated during the swap, since loosening
   assertions against the run they are grading turns a floor into a rubber stamp. **Pay down against a
-  run that isn't the gate.**
+  run that isn't the gate.** *Grew during the sharding gate (2026-08-11): #38, #48 and #47-turn-0 were
+  recalibrated with negative probes, and the underlying scale of the problem is now measured — see
+  memory `golden-suite-variance-floor`. The suite churns MORE against its own re-run than between two
+  different systems, so this is not cosmetic debt; it is the reason a single-sample diff cannot attribute
+  a regression at all.*
+
+## Accepted residuals from the sharding ship (2026-08-11)
+
+See memory `retrieval-sharding-decision` and `notes/retrieval_design.md` §10.
+
+- **F8 — the tactful income ask degrades under the sharded prefix.** Golden #29 fails
+  "asks about income with a soft preface" **3 of 5 sharded samples, 0 of 5 full-context samples**.
+  Concretely: *"Tell me your family income and I can tell you exactly which tier you're in"* against the
+  full-context form *"If you can tell me roughly your household income, I can tell you more precisely
+  which of these apply."* Shipped with it. **No mechanism identified** — the system prompt and decline
+  templates are byte-identical in core and compact (`check_shard_reconstruction.py` proves it) and the
+  scenario runs core-only in BOTH arms, and a shorter context should if anything help instruction
+  following. It is the one finding of the gate that survived attribution, so it is a genuine target for
+  the next answer-design pass rather than a watch item. Evidence: `golden_tact_A_*.json` /
+  `golden_tact_B_*.json`, five samples per arm.
+- **Grounding note (not a residual, worth remembering).** With the local rows gone from a core-only
+  request, the model still names local transit programs — correctly, because the core carries the
+  province-wide AODA support-person rule which names one transit provider per area. Removing rows from
+  context does not remove a name from the model. Assertions that assume "core-only ⇒ it cannot say
+  TransHelp" are wrong; the real test is whether it PRESCRIBES one before knowing the municipality.
+
+## Standing architectural constraints from the sharding design
+
+Not roadmap items — constraints any future context/retrieval work inherits. Full argument in
+`notes/retrieval_design.md` §8–§9.
+
+- **The cascade invariant.** Sharing decreases outward: core (everyone) → slice (per area) → profile (per
+  user, Layer 2) → conversation. **Anything per-user goes AFTER the shared blocks, never inside them.**
+  One per-user byte ahead of a breakpoint turns a shared cache entry into a per-user one and reinstates
+  the economics that killed per-query retrieval.
+- **Revisit triggers (§8).** Per-query retrieval reopens if a slice outgrows ~50K tokens or per-query
+  assembly stops being cache-shareable. Agentic index+fetch reopens when the **core** outgrows ~300K
+  (it is 235,650 today) — i.e. when fed/prov depth, not geography, becomes the growth axis. Embedding
+  infra reopens only on a real fuzzy-matching failure in the usage logs.
+- **Layer-2 amendments already adopted (§9).** The seam takes a slice SET, not one slice (multi-area
+  families are real) — already built that way. Tool schemas must be stable-first, because tools render
+  before system in the cache order and a tool-set change invalidates every entry org-wide. Sonnet 5 has
+  no mid-conversation `system` role, so profile injection is a prefix block or user-turn content, never
+  a mid-stream system message. The profile stays ~1K distilled facts; uploaded documents are
+  conversation-tail content and never merge into it.
+- **Onboarding still rewrites the shared core**, so it stays golden-gated — see the Session 3A answer in
+  `retrieval_design.md` §10.5. Sharding narrowed the *risk*, not the gate.
 
 
 **Purpose.** A single working list of post-MVP milestones in *rough* priority order. Each item is a
