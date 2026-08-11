@@ -36,7 +36,18 @@ the full, validated method lives in `landscape_onboarding_runbook.md` (root). Do
 - **Regenerate-as-final-step** + validate ([[data-integrity-guard]]).
 
 ## Gate-awareness
-A new area adds **rows to served tables** (`programs` local rows, `local_resources`, `geography_crosswalk`) →
-**golden-gated** ([[store-only-vs-served-gate]], [[gated-opus-run-approval]]). Plan an owner-approved golden run
-for the area, or batch with the next gated change. Store-only fields (e.g. `program_mechanics`) on the new
-local programs are free.
+**Read `landscape_onboarding_runbook.md` §4A — the gate-scope rule lives there and only there.** Short version
+for this skill: an onboarding **adds rows**, which rewrites the shared core, so it is **golden-gated** in full
+by default ([[store-only-vs-served-gate]], [[gated-opus-run-approval]]); sharding did *not* narrow it. Gating on
+a representative subset + the new area's scenarios is defensible as a **judgement about risk**, never as a
+structural guarantee — put that scope in the owner's approval request. Store-only fields (e.g.
+`program_mechanics`) on the new local programs stay free. Read the result per [[golden-suite-variance-floor]].
+
+## Sharding — four things that now block the commit, and one that breaks another area
+The classification rules are enforced by the pre-commit hook + CI; the authoritative source is the
+`scripts/shard_classify.py` docstring, and the runbook flags each one in its phase. Don't start without
+skimming them: `municipality_type`/`upper_tier` + the hand-maintained separated-city map (Phase A) · **one
+service area per local program row** (Phase C) · **cross-area interactions** must be re-modelled or allowlisted
+(Phase D) · the new `alpha_context_slice_<slug>.txt` must be committed at **both** paths (Phase F). And the
+second-order one: a new area's names can collide with an existing area's and **both** lose the token — so read
+the locale **exclusion-list diff** after regenerating (Phase A step 6 → Phase F step 3).

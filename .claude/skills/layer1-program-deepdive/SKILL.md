@@ -75,11 +75,16 @@ usually the highest-value, least-obvious fact.
 Tag every finding **store-only** or **served (golden-gated)** per the rubric's gate section. Then:
 - **Apply store-only changes** (new non-`COMPACT_FIELDS` columns; `fund_spend_catalog` rows): edit the CSV,
   run `scripts/validate_data.py`, run `scripts/regenerate_artifacts.sh` as the FINAL step, and confirm
-  store-only by construction: `git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt`
-  ([[data-integrity-guard]]).
+  store-only by construction — the served bytes are now the **core + slices**, so diff those:
+  `git diff --stat -- alpha_context_core.txt 'alpha_context_slice_*.txt' web/prompt/` ([[data-integrity-guard]]).
 - **Do NOT apply served changes** (new program/interaction/requirement/evidence/local_resource rows, or edits
   to served fields) without owner approval — queue them with exact content for the next golden-gated batch
   ([[gated-opus-run-approval]], [[store-only-vs-served-gate]]).
+- **Scope the gate with `landscape_onboarding_runbook.md` §4A — the rule lives there and only there.** It
+  splits this skill's work in two: a depth pass on a **federal or provincial** program is a **core** change and
+  a **full gate**, always; a depth pass that only edits **fields on an existing local** program touches one
+  slice and gates on that area's scenarios alone. Adding rows, or changing `serves_municipalities`/
+  `jurisdiction`, is a full gate either way. Read any gate result per [[golden-suite-variance-floor]].
 - Record verified sources + fetchability in the verification log so `layer1-refresh` knows the re-pull method.
 
 ## Output: the review artifact

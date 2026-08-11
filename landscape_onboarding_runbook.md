@@ -1,9 +1,23 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.2 (2026-06-03 — added the disability-relevance scope rule after the Toronto pass)
+**Version:** 1.5 (2026-08-11 — taught the runbook about SHARDING: new §4A gate-scope rule + the classification hazards folded into Phases A–G)
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.5 (2026-08-11)** — **sharding fast-follow.** The sharded context shipped live 2026-08-11
+  (`notes/retrieval_design.md` §10) and its classification rules are enforced by the pre-commit hook + CI, so
+  this runbook was rewritten to match the terrain: new **§4A** carries the **gate-scope rule** — gate size is
+  decided by **row count and jurisdiction, not workflow** (field edit on a local row narrows structurally; a
+  local row add, any fed/prov change, or a reclassifying edit is a core rewrite and a full gate) — plus the
+  seconds-long core-diff check that settles it and the **attribution protocol** for reading any gate. Four
+  hazards that now **block a commit** are folded into their phases: `municipality_type`/`upper_tier` and the
+  hand-maintained separated-city map (A), **one service area per local program** (C), **cross-area
+  interactions** and the two allowlists (D), and the regenerate/commit surface incl. the new slice file (F).
+  One genuinely new hazard is documented for the first time: **a new area can silently break an existing
+  area's locale routing** by colliding on a name, so Phase F now requires reading the matcher
+  **exclusion-list diff** (A step 6, F step 3). Also: golden scenarios carry an `area` and new spellings become
+  locale fixtures (G); the compact-survival caveat is half-retired (the locale bridge is now derived per slice);
+  the province stub records that the area model is Ontario-specific and must be generalised first.
 - **v1.4 (2026-06-26)** — added the **County of Simcoe worked example** (§6) after onboarding Simcoe as the
   6th area (the **first two-tier COUNTY**, and the largest: 16 lower-tier municipalities). Three reusable
   lessons: (1) **a shared DSO region can still split the Passport agency by sub-area** — Simcoe is DSO Central
@@ -93,6 +107,81 @@ These hold regardless of jurisdiction or trigger.
 
 Phases run in order. Each phase states its **goal**, **steps**, and **exit condition**. Steps name logical operations (e.g. "add a geography entry"); the storage binding for each logical operation is in Appendix A.
 
+**Read §4A first.** Since the sharded context shipped, some steps below can fail at *commit* time, and the size
+of the validation run at the end is decided by what you changed, not by which workflow you ran.
+
+---
+
+## 4A. Sharding — where a row renders, and how big a gate the change needs (read before Phase A)
+
+Since **2026-08-11** the served context is **sharded** (`notes/retrieval_design.md` §10): one shared **core**
+(behaviour + every federal/provincial row + all reasoning tables + the derived COVERAGE INDEX), byte-identical
+for every user, plus one **slice per service area** carrying that area's local tier. `web/lib/context.ts`
+serves the core plus whichever slice(s) the locale matcher picks from the conversation. Two consequences for
+this runbook:
+
+1. **Every row must classify to exactly one destination** — core, or *one* service area. This is enforced by
+   `scripts/validate_data.py` via the pre-commit hook and CI, so a row that doesn't classify is **rejected at
+   commit time**. The authoritative classification rules are the docstring of **`scripts/shard_classify.py`** —
+   read them there; they are deliberately not restated anywhere else. The phases below flag the four places a
+   real onboarding trips them.
+2. **How big a gate a change needs is decided by ROW COUNT and JURISDICTION — not by which workflow you are
+   running.** That rule is below, and it lives only here.
+
+### The gate-scope rule (measured 2026-08-11 — `notes/retrieval_design.md` §10.5–§10.6)
+
+| What you changed | What moves | Gate |
+|---|---|---|
+| **Field edit on an existing LOCAL row** — a URL, prose, a corrected amount, `last_verified_date` | core stays **byte-identical**; only that area's slice changes | **Narrows structurally to that area's scenarios.** A guarantee, not a judgement — no other area's users can see a changed byte, and their cached prefix survives. |
+| **Add or remove a LOCAL row** (program / local resource / crosswalk) | core changes in exactly two derived lines — `programs (N rows)` in the schema summary and that area's COVERAGE INDEX count — plus the hand-written Scope prose `check_coverage_sync.py` forces you to update | **Core rewrite for every user → full gate.** |
+| **Any FEDERAL or PROVINCIAL row, any change at all** — edit, add, remove; a census addition, a deep-dive depth pass | core, by definition | **Full gate.** Sharding changed nothing on this axis. |
+| **A reclassifying edit** — `serves_municipalities` or `jurisdiction` changes on an existing row | the row **MOVES** between artifacts (core ↔ slice, slice ↔ slice): served content changes in *two* places | **Full gate.** A "routine refresh" that touches these two fields is not routine. |
+
+**Onboarding a new area is the second row, not the first.** Session 2 hoped sharding would shrink the
+onboarding gate. Measured against the built artifact, it does not: four core enumerations change when an area
+is added — the §Scope counts, the "six onboarded local areas" list, the `geography_crosswalk (34 rows — …)`
+municipality list, and the COVERAGE INDEX itself — and none of them live in any slice. So onboarding rewrites
+the shared core, invalidates every user's cached prefix (one ~$0.59 cold rewrite), and changes served bytes
+for every family in every area.
+
+What sharding *did* buy is narrower and still worth having: `check_shard_reconstruction.py` proves the slices
+are **disjoint**, so an onboarding **cannot alter another area's local data**. Residual risk to an existing
+area is confined to those four enumerations. That is a real argument for gating an onboarding on **a
+representative subset plus the new area's scenarios** rather than the full suite — but it is a **judgement
+about risk, never a structural guarantee**. Record it as one, and get owner sign-off on the scope you pick
+(memory `gated-opus-run-approval`).
+
+### Check it, don't argue it (seconds, not reasoning)
+
+Regenerate, then diff the core:
+
+```bash
+sh scripts/regenerate_artifacts.sh && git diff --stat -- alpha_context_core.txt web/prompt/alpha_context_core.txt
+```
+
+Byte-identical core = the narrow gate applies, and nothing outside the touched slice moved. Non-empty = core
+rewrite, full gate. Run this **before** proposing a gate scope; it settles the question mechanically instead
+of by argument.
+
+### Reading a gate once you have run one
+
+Whenever you run or read a golden gate, apply the attribution protocol in memory
+**`golden-suite-variance-floor`**: the suite churns **more against its own re-run** than between two different
+systems, so **no regression is attributable from one sample per arm**. Re-sample the disputed scenarios in the
+control arm (`scripts/diff_golden_arms.py --resample`, and `--b-resample` for the treatment), read the failing
+**item** rather than the pass/fail, then read the **answer** rather than the item. Program-mention diffs are a
+diagnostic, never a gate. This is not sharding-specific — it governs every gate this runbook triggers.
+
+### The COVERAGE INDEX is derived — nobody hand-writes area prose for it
+
+`build_alpha_context.coverage_index()` computes the per-area lines from `geography_crosswalk` plus live row
+counts, so a newly onboarded area appears there for free and the index can never enumerate an area the data
+doesn't carry. What *is* hand-written is the coverage prose in `alpha_system_prompt.md` and the schema summary;
+`check_coverage_sync.py` fails the build if it drifts from `data/` (memory `prompt-coverage-sync`). Those two
+are the reason a local row add still needs a human edit, not just a regenerate.
+
+---
+
 ### Phase A — Geography resolution (do this first; nothing else is trustworthy without it)
 **Goal:** resolve the municipality to the non-coincident service regions that actually deliver to it, plus the names families use for it.
 **Steps:**
@@ -103,7 +192,31 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 3. Capture **former-municipality / neighbourhood aliases** (names families still use — e.g. "Ancaster" → Hamilton; "Streetsville"/"Port Credit" → Mississauga; "Bolton" → Caledon). In a two-tier region, aliases resolve to the **lower-tier city**, which then resolves to the region (principle §2.10).
 4. Create the geography entry/entries:
    - **Single-tier area → ONE crosswalk row** (Hamilton).
-   - **Two-tier region → ONE crosswalk row PER LOWER-TIER MUNICIPALITY** (Peel = 3 rows: Mississauga, Brampton, Caledon). Each row shares the region-level fields (`upper_tier`/`cmsm` = the region; DSO, CTC, school boards) but carries that city's own `former_municipalities`, its conventional-transit/recreation reality, and any **per-city** subdivided geography (e.g. `oh_athome_region`). Put the **human-readable bridge** ("the Region of Peel, which Mississauga is part of") in each row — and note that compact rendering drops crosswalk `notes`, so the bridge must ALSO be ensured in the runtime schema summary (Appendix A, compact-survival caveat).
+   - **Two-tier region → ONE crosswalk row PER LOWER-TIER MUNICIPALITY** (Peel = 3 rows: Mississauga, Brampton, Caledon). Each row shares the region-level fields (`upper_tier`/`cmsm` = the region; DSO, CTC, school boards) but carries that city's own `former_municipalities`, its conventional-transit/recreation reality, and any **per-city** subdivided geography (e.g. `oh_athome_region`). Put the **human-readable bridge** ("the Region of Peel, which Mississauga is part of") in each row — the *derived* bridge now renders per slice for free (Appendix A, compact-survival caveat).
+   - **⚠ SHARDING — `municipality_type` and `upper_tier` are load-bearing, not descriptive.** The crosswalk is
+     what defines a service area at all: `shard_classify.service_area_of()` reads `municipality_type`
+     (`single_tier` → the municipality is its own area; otherwise → `upper_tier` is the area). Get either
+     wrong or blank and the row classifies to nothing and **the commit is blocked**:
+     `geography_crosswalk: row '<municipality>' classifies to None — every row must reach exactly one of core or a single service area (see scripts/shard_classify.py)`.
+     The area's **slug** — the filename token for its slice, and the value golden scenarios pin — is derived
+     from these same fields (`County of Simcoe` → `simcoe`), so they also decide what the new slice is called.
+5. **⚠ SHARDING — separated cities are a HAND-MAINTAINED map.** A city that is single-tier municipally but
+   whose social services another body delivers is **not** derivable from the crosswalk, because it is not a
+   crosswalk row at all — it reaches the data only through `programs.serves_municipalities`. Those cities live
+   in `shard_classify.SEPARATED_CITY_SERVICE_AREA`, which today holds exactly **Barrie → County of Simcoe** and
+   **Orillia → County of Simcoe**. **Any new county/region with separated cities needs its own entries** —
+   Brantford/Brant, Peterborough/Peterborough County, Smiths Falls/Lanark, Prince Edward, and so on. Without
+   the entry, a program serving that city resolves to **no** service area (the commit-blocking error above),
+   and a family writing their city's name reaches no slice.
+6. **⚠ SHARDING — check the new area's names for collisions with areas already onboarded.** Municipality and
+   former-municipality names enter the locale matcher automatically, and **any token that resolves to more
+   than one area is dropped as ambiguous — symmetrically**, so the *existing* area loses the token too. This is
+   the one second-order effect an onboarding can have on an area nobody touched: today `york`, `sheridan` and
+   `clearview` are dropped exactly this way. Scan the candidate municipality and alias list against
+   `web/prompt/locale_matcher.json` before you author, and expect to confirm the actual exclusion diff in
+   Phase F. A dropped token is not fatal — compound forms still route ("Clearview Township", "King City") —
+   but it means families in the *older* area need another name to land their slice, so it is a decision, not
+   an accident.
 **Exit:** a geography entry exists for the area (one row single-tier; one per lower-tier city two-tier) that lets a downstream answer say "your developmental-services office is X" and "the Region of Peel, which Mississauga is part of" instead of guessing, and resolves an alias/lower-tier place name to the right area.
 
 ### Phase B — Entity discovery (two sweeps, not one)
@@ -114,6 +227,15 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
    - **WebFetch** — works for many org/city sites (mississauga.ca, brampton.ca, and the Peel DD-provider/legal-clinic sites). Note: the Chrome MCP allowlist **blocks** mississauga.ca / brampton.ca ("Navigation to this domain is not allowed"), but WebFetch serves them — the opposite of hamilton.ca. There is no universal rule; probe.
    - **Extract child URLs, don't guess them.** Deep pages rarely follow the obvious pattern (Peel's TransHelp apply page is `/services/transhelp-eligibility`, not `/transhelp/apply` — the guess 404'd). Pull real hrefs from the hub page via `javascript_tool` (map links to `URL.pathname` to dodge the privacy guard that blocks query-string output), then verify each.
 1. **Reuse province-wide entities as-is.** Province-wide organizations (e.g. ARCH, Autism Ontario, Community Living Ontario) are authored **once** at the provincial tier with no locale filter and apply everywhere — do **not** re-enter them per area. **Also reuse same-region bodies** already authored for an adjacent unit (principle §2.11): a DSO region / CTC / Passport agency that spans this area and a previously-onboarded one gets its `serves_municipalities` extended, not a duplicate row.
+   - **⚠ SHARDING — know what extending costs.** Extending is still right (a duplicate row is worse), but a
+     **local resource whose catchment spans more than one covered service area renders into CORE**, not into
+     either slice (`shard_classify.classify_resource` — recall-safe: everyone sees it). **10 rows do this
+     today**, and the validator reports the list on every run
+     (`SHARDING — N local resource(s) serve >1 area and render into core: …`). So extending a shared DSO/CTC/
+     Passport body to the new area grows the block **every user in every area** reads. That is intended and
+     recall-conservative, but it is a **conscious decision each time**, not a default — check the reported
+     count after regenerating and confirm the growth is warranted. (Programs get no such escape hatch — see
+     Phase C.)
    - **Passport-agency coverage is partial by design — author the new region's agency when onboarding it.** We currently carry **4 of the ~9 provincial Passport agencies**, which fully cover our 5 local regions (Passport Hamilton-Niagara → Hamilton; **CWSDS Central West → both Peel and Halton**; Family Service Toronto → Toronto; YSSN → York). A new local area in a *different* DSO/Passport region has **no** Passport agency modelled yet — add it as part of that area's Phase B (the program rows `prog_passport_*` already exist; you're adding the local `program_administrator` `local_resources` row + phone, FK'd via `administers_programs`). Without it, the alpha can only fall back to "find your DSO."
 2. **First sweep — framed search:** the obvious disability / recreation / transit pages of the municipal site + the relevant regional bodies.
 3. **Second (confirmatory) sweep — the full A–Z / services index**, *not* just disability-framed pages. The Hamilton pilot found nearly as many genuine programs on the second sweep as the first — the misses hid in property-tax, social-services, and housing silos a disability search skips. **Budget this sweep every time; one pass is not complete.**
@@ -131,7 +253,17 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 2. **Apply the disability-relevance scope gate (do this first, before the quality bar).** Is the candidate disability-specific or clearly disability-relevant (principle §2.12)? A generic low-income program with no disability hook does not ship as a row — if it only matters for routing, capture it as interaction knowledge. This gate is about *relevance*; the six-test bar below is about *trustworthiness* — both must pass.
 3. **Apply the six-test quality bar** (all six; see §5 Definition of Done). Anything that can't clear it ships at `low` confidence — which means **it does not ship**.
 4. **Grade confidence** (`high` / `medium` / `low`) per §5.
-**Exit:** every surviving candidate has a kind, a confidence grade ≥ `medium`, and a verified live org-owned URL.
+5. **⚠ SHARDING — ONE service area per local program row.** A `local_on` program's `serves_municipalities`
+   must resolve to **exactly one** covered service area. Zero (a municipality we haven't onboarded, or a
+   separated city missing from the map in Phase A) and more than one (a genuinely bi-regional program) both
+   fail the same way, and the commit is blocked:
+   `programs: row 'prog_x' classifies to None — every row must reach exactly one of core or a single service area (see scripts/shard_classify.py)`
+   A program that really does serve two covered areas is **two rows**, one per area — or, if it is province-wide
+   in substance, a **provincial row plus local `program_administrator` resources** naming who runs it where.
+   Do not widen `serves_municipalities` to make an error go away: that is the mis-filing sharding exists to
+   prevent. (Note the asymmetry with local *resources*, which may span areas and then render into core — a
+   provider is a "who", a program is an entitlement whose locale decides who may claim it.)
+**Exit:** every surviving candidate has a kind, a confidence grade ≥ `medium`, a verified live org-owned URL, and — for local programs — a `serves_municipalities` that resolves to exactly one service area.
 
 ### Phase D — Depth modeling (the relational layer — to the extent real)
 **Goal:** each surviving Kind-1 program carries the same relational depth as the federal/provincial tiers, *where that depth genuinely exists*.
@@ -143,7 +275,26 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 2. **Author the requirement / evidence-type / join records** for each program: reuse existing requirements and evidence types wherever possible; mint new ones only when genuinely new. Add one **program↔requirement↔evidence join** per acceptable (program, requirement, evidence-type) combination.
 3. **Scoped upstream backfill only.** If a local program depends on a federal/provincial target that isn't modeled yet, backfill that target **only as far as the local program references it** — not a full upstream sweep.
 4. **Leave genuinely thin programs structureless.** Depth matches reality; a program whose only real dependency is a single gate gets a single join, not invented scaffolding.
-**Exit:** every Kind-1 program is modeled to the depth that exists; thin-where-real is explicit, not accidental.
+5. **⚠ SHARDING — a CROSS-AREA interaction fails the build.** An interaction rule is classified by **every**
+   `prog_` reference in **any** of its columns (description, trigger and consequence carry references
+   `programs_involved` does not). References confined to one area → that slice. No local reference → core.
+   References spanning **more than one** covered area → blocked:
+   `program_interactions: 'int_x' references local programs in 2 service areas (hamilton, peel). A cross-area rule is either province-wide — add it to shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST so it renders into core — or the rule/data is wrong. It must not be filed in one slice.`
+   This friction is **deliberate**: a cross-area edge is exactly what would leak one area's local data into
+   another area's recall. Two legitimate resolutions, in order of likelihood:
+   - **Re-model it.** Usually the rule is really one per-area rule stated once because two areas happened to
+     do the same thing. Write it per area — the pattern transfers, the edge doesn't.
+   - **Allowlist it, if it is genuinely province-wide.** `shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST`
+     holds exactly one rule today — `int_aoda_support_person_transit_universal`, the AODA support-person
+     entitlement, which every Ontario transit provider must honour and which must reach families in areas we
+     have not onboarded. Adding an entry means asserting the rule holds *outside* our covered areas too.
+   Also know its mirror: **`shard_classify.INTERACTION_CORE_OVERRIDES`** promotes a rule that classifies to a
+   single area *mechanically* but is province-wide *in substance* (1 today —
+   `int_go_support_person_via_credential`, the GO/Metrolinx support-person designation, which touches one
+   local program only because the TTC card is named as an example). Filing such a rule in one slice would hide
+   a province-wide multi-hop from everyone else. Each entry carries its reason; the validator prints the list
+   on every run.
+**Exit:** every Kind-1 program is modeled to the depth that exists; thin-where-real is explicit, not accidental; every interaction resolves to core or a single area, with any allowlist/override entry reasoned in place.
 
 ### Phase E — Bind records to storage
 **Goal:** the logical records from A–D are written to the source-of-truth store.
@@ -152,14 +303,66 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 
 ### Phase F — Rebuild rendered artifacts
 **Goal:** the assembled context the model reads reflects the new records.
-**Steps:** regenerate the rendered context(s) from the source of truth (the renderer is the only thing that reads the store and writes context). Confirm the new area's slice appears and token budgets are within range.
-**Exit:** rendered artifacts rebuilt and the new locale's content is present in them.
+**Steps:**
+1. **One command, several artifacts — and every one of them is committed.** Run
+   `sh scripts/regenerate_artifacts.sh` (never the individual builders by hand). For a new area it emits a
+   **new file that has never existed before**: `alpha_context_slice_<slug>.txt`, at the repo root **and** in
+   `web/prompt/` (the only copy Vercel ships), alongside the rebuilt core, compact, full and views. It also
+   rebuilds `web/prompt/locale_matcher.json` and then runs three guards that will stop you:
+   `check_shard_reconstruction.py` (core + slices reconstruct the compact exactly, and each row sits where its
+   own fields put it), `check_coverage_sync.py` (the hand-written coverage prose vs `data/`), and
+   `check_locale_parity.py` (both matcher implementations over `scripts/locale_fixtures.json`; needs
+   `web/node_modules` and **fails rather than skips** without it).
+2. **`git add` the new slice explicitly.** A brand-new file is *untracked*, so it silently escapes `git commit -a`
+   and every diff you eyeball. CI catches it — the workflow fails on any untracked `alpha_context_*.txt` or
+   `web/prompt/` file — but catch it here.
+3. **⚠ READ THE LOCALE EXCLUSION-LIST DIFF.** `build_locale_matcher.py` prints both lists on every run, e.g.
+   `LOCALE MATCHER — 406 tokens over 6 areas · 3 dropped as ambiguous (clearview, sheridan, york) · 43 dropped as risky bare forms`,
+   and the full lists are in `web/prompt/locale_matcher.json` under `excluded_ambiguous` /
+   `excluded_risky_bare`. **Diff them against the previous commit and confirm every newly-dropped token is
+   acceptable.** A new area that collides with an existing token costs *both* areas that token (Phase A step 6)
+   — that is the one way an onboarding degrades an area nobody touched, and this is where it becomes visible.
+   For each new drop, confirm a qualified form still routes ("Clearview Township", "King City", "Town of Tiny");
+   if the only name a community actually uses has been dropped, that is a finding for the parameter block, not
+   a shrug.
+4. **Confirm the numbers.** The validator's size report (`SHARDING — core … % of the compact artifact`,
+   `SHARDING — slice <slug>: …`) warns as core or a slice approaches the thresholds that would reopen
+   per-query retrieval (`notes/retrieval_design.md` §8). Check the new slice landed in range and that the
+   cross-area-resource count (Phase B) is what you expected.
+5. **Decide the per-area routing narrative.** The *derived* lead-in — service-manager, municipality list, and
+   the "the Region of Peel, which Mississauga is part of" bridge — is generated per slice by
+   `build_alpha_context._area_lead_in()`, so a new area gets it **for free** (this is what the old
+   compact-survival caveat used to require by hand). What is still hand-written is the **richer routing
+   narrative**: an area-slug-tagged fragment in `_schema_fragments()` describing how *this* area splits
+   services between tiers and which local dependencies are modelled. It is **optional** — an area ships
+   correctly without one — but author one whenever the area's tier split would surprise a reader of the
+   default lead-in (Peel pulling specialized transit up to the region; York's everything-is-regional; Simcoe's
+   split home-care boundary). Editing that fragment is a **renderer** change and part of the same golden gate.
+**Exit:** artifacts rebuilt via the script, the new slice tracked in git at both paths, the exclusion-list diff read and accepted, sizes in range.
 
 ### Phase G — Validation
 **Goal:** confirm the new data flows through and is grounded, and the uncovered-locale negative path still holds.
 **Steps:**
 1. **Inline spot-checks (allowed without gate):** lightweight manual checks of the new records — IDs resolve, URLs are live, a hand-traced dependency reads correctly, a representative answer would be grounded. Do these freely during/after population.
 2. **Full validation run (GATED — requires owner go-ahead):** the golden-test suite plus, for a new area: the area's representative scenarios **+** at least one dependency/order-of-operations scenario (a cascade or a bypass) **+** one *uncovered-locale* scenario confirming the grounding rule's negative path (model names the *type* + provincial handoff and admits it lacks specifics). **Do not launch this run without explicit owner approval.**
+   - **Scope of the run: §4A decides it, not this phase.** An onboarding adds rows → core rewrite → **full
+     gate** by default; a representative subset plus the new area's scenarios is defensible as a *judgement*
+     about risk (§4A), so put the scope in the approval request rather than assuming it.
+   - **⚠ SHARDING — new scenarios carry an `area`.** Every scenario in `scripts/golden_scenarios.py` has an
+     `area` field telling the sharded arm which slice to attach: **the area slug** (the default for any
+     scenario that fixes a locale — the gate is testing whether a correctly-sliced context answers as well as
+     the full one, so it hands the arm the *correct* slice rather than also betting on the matcher), `None`
+     for core-only (no locale, or an uncovered one), or `"auto"` to run the production matcher (reserved for
+     the seam scenarios where the matcher's decision **is** what's under test). A new area's scenarios pin its
+     slug; the uncovered-locale negative stays `None`.
+   - **⚠ SHARDING — new locale spellings become fixtures.** Any name, alias or spelling a family would
+     plausibly write for the new area goes into `scripts/locale_fixtures.json` with its expected slice (`[]`
+     for one that must *not* attach). `check_locale_parity.py` runs every fixture through **both** matcher
+     implementations — the real `web/lib/locale.ts` compiled with the repo's own tsc, and the harness mirror
+     `scripts/locale_match.py` — and fails on any divergence. Add at minimum: one bare municipality name, one
+     former-municipality alias, and one token you deliberately excluded in Phase F.
+   - **Reading the result:** memory `golden-suite-variance-floor` and §4A — re-sample before attributing any
+     regression.
 3. **Expected validation warning — `amount_url` missing (NOT an error):** `build_views.py` flags programs with a blank `amount_url`. This is **expected and acceptable** for local/provincial programs that have **no standalone amount page** — where the amount is discretionary / city-set (e.g. Snow Clearing Subsidy), formula-set (COHB), stated on the overview page itself (Fair Pass), or there is no subsidy at all (Wheel-Trans). For these, the amount lives in `typical_annual_value_notes`. **Do not fake-populate `amount_url`** with a placeholder or a duplicate of the overview URL. On the refresh path (§8), re-check whether a dedicated amount page has since been published and add it **only if a real one exists**. (Confirmed 2026-06-15 across all 36 such rows — every one has an `overview_url`, and 35/36 describe the amount in `value_notes`.)
 **Exit:** spot-checks pass; full run deferred until the owner authorizes it.
 
@@ -197,10 +400,15 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 - [ ] Thin-where-real is deliberate and noted, not an omission.
 
 ### Area-level done
-- [ ] Geography entry exists (regions + aliases + delivery-structure note).
-- [ ] Province-wide entities reused, not duplicated.
+- [ ] Geography entry exists (regions + aliases + delivery-structure note), with `municipality_type` + `upper_tier` set correctly.
+- [ ] Any **separated city** added to `shard_classify.SEPARATED_CITY_SERVICE_AREA`.
+- [ ] Province-wide entities reused, not duplicated; cross-area resources now rendering into core are counted and accepted.
 - [ ] Second (index-wide) discovery sweep completed.
-- [ ] Rendered artifacts rebuilt; locale slice present; token budget in range.
+- [ ] Every local program resolves to exactly **one** service area; every interaction to core or one area (allowlist/override entries reasoned).
+- [ ] Rendered artifacts rebuilt **via `scripts/regenerate_artifacts.sh`**; the new `alpha_context_slice_<slug>.txt` is tracked at **both** the root and `web/prompt/`; token budget in range.
+- [ ] Locale **exclusion-list diff** read and accepted (no community left without a routable name).
+- [ ] Golden scenarios carry `area`; new locale spellings added to `scripts/locale_fixtures.json`.
+- [ ] Gate scope chosen per **§4A** and approved by the owner.
 - [ ] Inline spot-checks pass.
 - [ ] All new rows enrolled in the freshness cadence.
 
@@ -374,6 +582,14 @@ Strategy sign-off: owner, 2026-06-26 (scope = whole county).
 - Phase A becomes "provincial program inventory + provincial gateway mapping" rather than a single geography entry.
 - The local path then runs *per municipality* within the new province, reusing §4 as-is.
 - Population bounds and scope memories may need revisiting (current scope is Ontario-only).
+- **⚠ SHARDING — the area model is Ontario-specific and must be generalised first.**
+  `shard_classify.service_area_of()` encodes the Ontario CMSM / upper-tier structure (single-tier → itself,
+  lower-tier → `upper_tier`, plus the separated-city map), and `AREA_PREFIXES` is a list of Ontario naming
+  conventions ("Regional Municipality of", "County of", "United Counties of"). A province with different
+  local-government structure — BC regional districts, Quebec MRCs, Alberta's municipal districts — does not
+  fit either, and both the slice slugs and the locale matcher are derived from them. **Generalising the area
+  model is a prerequisite of the second province, not a detail of it**, and the whole provincial tier is core
+  by definition, so the work is a full-gate change (§4A).
 
 ## 8. Refresh path — STUB
 
@@ -381,6 +597,12 @@ Strategy sign-off: owner, 2026-06-26 (scope = whole county).
 - No new entities; iterate existing records due for review (oldest `last_verified_date` first, plus any hit by an event trigger — a budget change, a program rename, a dead URL report).
 - Re-verify each against source; update `last_verified_date`; downgrade confidence or flag if the source no longer corroborates.
 - Likely **does not** audit everything every quarter — the scoped/locale-filtered structure means refresh can be scoped to the slice in question. Define the prioritization rule here when first run.
+- **⚠ SHARDING — this is the one path whose gate can genuinely narrow. Scope it with §4A** (field edits vs row
+  adds/retirements vs fed/prov vs a reclassifying edit — the rule is written there, once). Two consequences to
+  build the prioritization rule around: **"re-verify Hamilton" and "re-verify Hamilton and drop the two dead
+  programs" are different-cost jobs**, so split them when you scope a pass; and a refresh that touches
+  `serves_municipalities` or `jurisdiction` is **never routine**. Confirm which case you are in with §4A's core
+  diff, not by intent.
 - Honor the WAF/JS access caveats recorded in each area's parameter block.
 - **Re-check `amount_url` gaps:** for any program with a blank `amount_url` (expected — see the Phase G note), confirm on each refresh whether a dedicated amount page has since been published, and populate **only if a real one exists** (never fake-populate). The same logic applies to other intentionally-blank typed URLs.
 - **Pick up the modelled event-triggers:** rows of `kind = re_verification_trigger` in `program_interactions.csv` carry known scheduled changes (e.g. `int_odsp_july_2026_rate_increase` — the ODSP +1.9% on 2026-07-01). The refresh path should action these on/after their trigger date.
@@ -407,18 +629,39 @@ Strategy sign-off: owner, 2026-06-26 (scope = whole county).
 | Record a **hard "must-have-first" gate** (Phase D) | `programs.csv` `gateway_program_id` **+** an enrollment-artifact row in `evidence_types.csv` | the gate link + the artifact the downstream consumes |
 | Record a **soft bypass / evidence-reuse** interaction (Phase D) | `data/program_interactions.csv` | `interaction_id` (prefix `int_`), `kind` ∈ bypass / evidence_reuse / cascade / …, `programs_involved`, `source_url` |
 | Diagnosis vocabulary bridge (if a new name surfaces) | `data/diagnoses.csv` | `dx_`-prefixed; `maps_to_categories` |
-| **Rebuild rendered context** (Phase F) | run `scripts/build_alpha_context.py --mode=compact > alpha_context_compact.txt` (and `--mode=full > alpha_context_full.txt`) | regenerates the rendered artifacts from the CSVs (output is **stdout** — must be redirected to the file; compact filters joins to mandatory+primary). **Then sync the web deploy copy:** `node web/scripts/sync-prompt.mjs` copies the root artifact into `web/prompt/` (the only file Vercel ships). This sync is now also wired into `web` `npm run build` so a deploy self-heals, but run it locally + commit `web/prompt/` so the tracked copy never drifts from root. Forgetting it ships **stale Layer 1 data** to users. |
-| **Validation run** (Phase G, gated) | `scripts/run_golden_tests.py` (defaults: `claude-sonnet-5`, `--thinking disabled`, `--max-tokens 16000`) | golden suite; only with owner go-ahead. Full 44 ≈ **$4.76** |
+| Record a **separated city**'s service area (Phase A) | `scripts/shard_classify.py` `SEPARATED_CITY_SERVICE_AREA` | hand-maintained `{city: service area}`; not derivable — separated cities are not crosswalk rows |
+| Declare a **province-wide interaction** that spans areas (Phase D) | `scripts/shard_classify.py` `UNIVERSAL_INTERACTION_ALLOWLIST` (and `INTERACTION_CORE_OVERRIDES` for its mirror) | `interaction_id` + a written reason; both lists are printed by the validator on every run |
+| **Rebuild rendered context** (Phase F) | run **`sh scripts/regenerate_artifacts.sh`** — one command, do not call the builders by hand | regenerates *everything* generated: `views/*.csv`; `alpha_context_{compact,full,core}.txt`; `alpha_context_slice_<slug>.txt` per service area; the `web/prompt/` copies of core + slices (the only files Vercel ships, synced by `web/scripts/sync-prompt.mjs`); `web/prompt/locale_matcher.json`; `web/prompt/prompt_version.txt`. Then runs the guards: `check_shard_reconstruction.py`, `check_coverage_sync.py`, `check_locale_parity.py` (needs `web/node_modules`; fails rather than skips). **A new area's slice is a new, untracked file at two paths — `git add` it** (CI fails on any untracked `alpha_context_*.txt` / `web/prompt/` file). Forgetting the rebuild ships **stale Layer 1 data**; forgetting the `git add` ships an area with **no local tier at all**. |
+| **Validation run** (Phase G, gated) | `scripts/run_golden_tests.py` (defaults: `claude-sonnet-5`, `--thinking disabled`, `--max-tokens 16000`; `--context-mode=sharded` uses each scenario's `area`) | golden suite; only with owner go-ahead. Full 44 ≈ **$4.76**. Scope per **§4A**; read the result per memory `golden-suite-variance-floor` (`scripts/diff_golden_arms.py --resample`). |
 
 **Storage conventions (current store):** stable lowercase snake_case IDs (never reused/changed); pipe `|` for multi-value fields (commas live in notes); blank = `null` (not `"unknown"`); booleans `true`/`false`; `confidence` + `last_verified_date` on every authored row. Match each file's existing **line-ending convention** when appending (today the LF files are `diagnoses.csv`, `geography_crosswalk.csv`, `local_resources.csv`, and `means_test_rules.csv`; the other six — `programs`, `program_interactions`, `program_requirement_evidence`, `requirements`, `evidence_types`, `fund_spend_catalog` — are CRLF. **Detect per file, never assume** — a wrong guess appends a mixed-ending line that validates fine but corrupts the diff; a robust guard `rstrip`s trailing terminators and re-adds the *detected* one. Corrected 2026-08-06 after the note's old "only geography_crosswalk is LF" claim caused a slip on `local_resources`). For batch appends, a guarded one-off script (csv module + per-file line-ending detection + an abort-if-already-present check) writes cleanly and is safe to re-run; delete it after — the CSVs are the source of truth, not the script. (Full schema: `schema.md`.)
 
-> **⚠ Compact-survival caveat (Phase F gotcha).** The runtime reads the **compact** context, which **drops some fields** — notably `geography_crosswalk` **`notes`** and program/resource `notes`, and it filters joins to mandatory+primary (see `build_alpha_context.py` `COMPACT_FIELDS`). So **any behavioral requirement must reach the compact context, not live only in a `notes` field.** Concretely: the two-tier user-facing **bridge** ("the Region of Peel, which Mississauga is part of") can't rely on crosswalk `notes` alone — it must be derivable from compact-surfaced fields (`municipality` + `municipality_type` + `upper_tier`/`cmsm`) **and** stated as an instruction in the renderer's schema summary (`schema_compact_summary` in `build_alpha_context.py`). Editing that schema summary is a **renderer** change, not a voice change — `alpha_system_prompt.md` (v0.7 voice) stays untouched. After any Phase E write, **rebuild compact and grep it** to confirm the new slice — and any behavior that depends on it — actually appears.
+> **⚠ Served-survival caveat (Phase F gotcha) — updated for sharding.** The runtime no longer reads the compact
+> artifact at all: **the served bytes are `alpha_context_core.txt` + the area slices.** Both are built by the
+> same renderer and drop the same fields — notably `geography_crosswalk` **`notes`** and program/resource
+> `notes`, and joins are filtered to mandatory+primary (`build_alpha_context.py` `COMPACT_FIELDS`). So the rule
+> stands, restated: **any behavioral requirement must reach the core or the right slice, never live only in a
+> `notes` field.**
+>
+> **What is now automatic:** the two-tier user-facing **bridge** ("the Region of Peel, which Mississauga is part
+> of") is *derived per slice* by `build_alpha_context._area_lead_in()` from `municipality_type` / `upper_tier` /
+> the municipality list, so a newly onboarded area gets it for free. That part of this caveat is retired.
+> **What is still hand-written:** the richer per-area routing narrative (an area-slug-tagged fragment in
+> `_schema_fragments()`) — optional, but author one when the area's tier split would surprise a reader
+> (Phase F step 5). Editing a fragment is a **renderer** change, not a voice change: `alpha_system_prompt.md`
+> stays untouched, and the served diff is golden-gated (§4A).
+>
+> After any Phase E write, **regenerate and grep the new slice** (`alpha_context_slice_<slug>.txt`) to confirm
+> the area's rows — and any behavior that depends on them — actually appear where a family in that area will
+> see them.
 
 ---
 
 ## Related
+- `scripts/shard_classify.py` — **the authoritative classification rules** (its docstring): which artifact every row renders into, and the two hand-maintained maps (separated cities, universal interactions).
+- `notes/retrieval_design.md` §10 — the shipped sharding record, incl. §10.5–§10.6, the measurements §4A's gate-scope rule is derived from.
 - `notes/local_data_pilot_findings.md` — the Hamilton pilot this runbook generalizes (raw lessons, re-verify list).
 - `notes/local_data_schema_decision.md` — the three-kinds model + six-test bar, with rationale.
 - `schema.md` — the full Layer 1 / Layer 2 table definitions (storage detail).
 - `notes/mvp_build_plan.md` — where this runbook sits in the MVP milestone chain (it gates M2).
-- Memories: `model-programs-full-depth`, `reliability-over-polish`, `feedback-clean-eval-loop`, `cmsm-city-program-split`, `mvp-local-launch-set`, `layer-one-freshness-commitment`, `v1-population-bounds`, `v1-ontario-only-scope`, `landscape-not-cobble`, `chrome-mcp-for-canada-ca`, `model-and-runtime-config`.
+- Memories: `model-programs-full-depth`, `reliability-over-polish`, `feedback-clean-eval-loop`, `cmsm-city-program-split`, `mvp-local-launch-set`, `layer-one-freshness-commitment`, `v1-population-bounds`, `v1-ontario-only-scope`, `landscape-not-cobble`, `chrome-mcp-for-canada-ca`, `model-and-runtime-config`, `retrieval-sharding-decision`, `store-only-vs-served-gate`, `golden-suite-variance-floor`, `prompt-coverage-sync`, `gated-opus-run-approval`.

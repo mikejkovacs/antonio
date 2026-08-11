@@ -1,13 +1,43 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "M1 COMPLETE (v1) — landscape_onboarding_runbook.md (root). Repeatable method for bringing a new portion of the landscape (new local area in full; province + refresh stubbed) to depth. Validation plan: use it to onboard PEEL FIRST, review/improve the runbook, then Toronto + Halton."
+description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.5: sharding-aware, with §4A carrying the gate-scope rule the whole toolkit points at."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d967130a-3f98-4133-b714-01603322c637
 ---
 
-**⚠ OPEN DEBT (2026-08-10): the runbook predates SHARDING and must be updated before the next onboarding or region refresh.** The sharded renderer landed store-only ([[retrieval-sharding-decision]]) and its classification rules are enforced by the pre-commit hook + CI *now*, so following §4 as written can produce rows that are REJECTED at commit time with a message the runbook never mentions. Four hard items (separated cities are a hand-maintained map in `shard_classify.SEPARATED_CITY_SERVICE_AREA`; one service area per `local_on` row; cross-area interactions need allowlisting; a new area emits a new slice file that must be committed) + four advisory (compact-survival caveat now partly derived; multi-area resources render into core; the province stub needs the area model generalised; a refresh that changes `serves_municipalities`/`jurisdiction` MOVES a row between artifacts). Owner confirmed no onboarding happens before Session 3, so this is scheduled as **SESSION 3A** in `notes/next_session_swap_then_sharding.md` — written once, after Session 3 answers whether the golden gate narrows for a slice-only change (it should: onboarding no longer touches core).
+## ✅ DEBT PAID — runbook **v1.5** (Session 3A, 2026-08-11). The map matches the terrain again.
+
+The sharding debt flagged below is closed. What landed:
+
+- **New `landscape_onboarding_runbook.md` §4A** — the **gate-scope rule**, written **once**, everywhere else
+  points at it: gate size is decided by **row count + jurisdiction, not workflow**. Field edit on a local row
+  narrows *structurally*; a local row add (**including an onboarding**), any fed/prov change, or a reclassifying
+  edit is a core rewrite + full gate. Plus the seconds-long core-diff check that settles it, the
+  [[golden-suite-variance-floor]] attribution protocol for reading any gate, and the note that the COVERAGE
+  INDEX is derived.
+- **The commit-blocking hazards folded into their phases** — `municipality_type`/`upper_tier` + the
+  hand-maintained separated-city map (A) · one service area per local program, with the real error text (C) ·
+  cross-area interactions + both allowlists (D) · regenerate via `regenerate_artifacts.sh` and `git add` the new
+  slice at both paths (F) · golden `area` field + locale fixtures (G).
+- **The one genuinely new hazard**, found while writing: **a new area can silently break an existing area's
+  locale routing.** Colliding tokens are dropped *symmetrically*, so both areas lose the name (`york`,
+  `sheridan`, `clearview` today). Phase A scans for it; Phase F requires reading the **exclusion-list diff**.
+- **Skills** (`layer1-onboard-area` / `-refresh` / `-census` / `-program-deepdive` + the deep-dive rubric) carry
+  one-line pointers to §4A, the attribution protocol, and a corrected store-only check — the old one named
+  `web/prompt/alpha_context_compact.txt`, which regenerate now deletes. Census gained the **batching** rule
+  (one gate, one prefix-changing deploy — compounds [[warmer-cost-discipline]]).
+- **Decision logged, not made:** removing the per-area counts from the COVERAGE INDEX would make local row adds
+  slice-only — a structural narrowing of every future gate, at the price of its own one-time gate. On
+  `notes/roadmap.md` parking lot.
+
+Authoritative classification rules stay in the **`scripts/shard_classify.py` docstring** — the runbook points,
+never restates. Memory [[store-only-vs-served-gate]] now carries the row-count rule too.
+
+---
+
+**(Historical) ⚠ OPEN DEBT (2026-08-10) — resolved above.** The runbook predated SHARDING and had to be updated before the next onboarding or region refresh. The sharded renderer landed store-only ([[retrieval-sharding-decision]]) and its classification rules are enforced by the pre-commit hook + CI *now*, so following §4 as written could produce rows REJECTED at commit time with a message the runbook never mentioned. Four hard items (separated cities are a hand-maintained map in `shard_classify.SEPARATED_CITY_SERVICE_AREA`; one service area per `local_on` row; cross-area interactions need allowlisting; a new area emits a new slice file that must be committed) + four advisory (compact-survival caveat now partly derived; multi-area resources render into core; the province stub needs the area model generalised; a refresh that changes `serves_municipalities`/`jurisdiction` MOVES a row between artifacts). Scheduled as **SESSION 3A** in `notes/next_session_swap_then_sharding.md`, deliberately after Session 3 so the gate-scope question was answered by measurement — **and the hoped-for answer was wrong**: onboarding still rewrites core, so its gate did *not* narrow; the refresh path's did.
 
 **STATUS: M1 + M2 COMPLETE (2026-06-03).** Runbook iterated by validation-by-use to **v1.2**: Peel onboarded → folded lessons into v1.1 (two-tier modeling, split-is-a-default, per-city geography subdivision, alias-resolution §2.10, reuse-regional-bodies §2.11, access-method probe, compact-survival caveat) → Toronto + Halton onboarded → v1.2 added the disability-relevance scope rule (§2.12) after trimming three generic Toronto funds. All four MVP local units now live (Hamilton + Peel + Toronto + Halton). See [[mvp-local-launch-set]] (M2 COMPLETE) and [[disability-relevance-inclusion-rule]]. The runbook is now a proven, repeatable artifact for the remaining ~43 Ontario Service System Managers (10 big ones ≈ most of the population). Original M1 record below.
 

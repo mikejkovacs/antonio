@@ -71,5 +71,10 @@ Layer 1 changes split into two kinds — tag each so the owner can batch them co
   or edits to a served field (e.g. `typical_annual_value_notes`). These need an owner-approved golden run, or
   they batch into the answer-design (Phase 3) gate.
 
-Verify by construction after `scripts/regenerate_artifacts.sh`:
-`git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt`.
+Verify by construction after `scripts/regenerate_artifacts.sh` — the **served** bytes are the sharded core +
+slices (the compact artifact is no longer served, only the golden suite's full-context arm):
+`git diff --stat -- alpha_context_core.txt 'alpha_context_slice_*.txt' web/prompt/`.
+
+**How big a gate a served change needs** is decided by row count and jurisdiction, not by workflow — the rule
+lives in `landscape_onboarding_runbook.md` **§4A**. For this rubric: fed/prov = core = full gate, always;
+field-level edits to an existing local program touch one slice only.

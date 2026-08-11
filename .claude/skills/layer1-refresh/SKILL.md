@@ -40,5 +40,15 @@ path) and the freshness commitment ([[layer-one-freshness-commitment]]); follow 
 - **Regenerate-as-final-step** + validate ([[data-integrity-guard]]).
 - Correcting a **store-only** field (e.g. `funding_period_rules`, `fund_spend_catalog`) is gate-free. Correcting
   a **served** field (`typical_annual_value*`, `apply_url`, a served row, an interaction) is **golden-gated** —
-  fix it in an owner-approved batch ([[store-only-vs-served-gate]]). Confirm store-only by construction:
-  `git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt`.
+  fix it in an owner-approved batch ([[store-only-vs-served-gate]]).
+- **Scope the gate with `landscape_onboarding_runbook.md` §4A — the rule lives there and only there.** It
+  matters most on this path, because a refresh is the one workflow whose gate **narrows structurally**: a pass
+  that only corrects **fields on existing local rows** leaves the core byte-identical and touches one slice, so
+  it gates on that area's scenarios alone. Retiring or adding a row, touching any fed/prov row, or changing
+  `serves_municipalities`/`jurisdiction` (which **moves** the row between artifacts) is a core rewrite and a
+  full gate. Scope "re-verify X" and "re-verify X and drop the dead rows" as separate jobs — they cost
+  differently now.
+- **Confirm by construction, not intent** — after regenerating:
+  `git diff --stat -- alpha_context_core.txt web/prompt/alpha_context_core.txt` (byte-identical core = the
+  narrow gate applies). The served bytes are the **core + slices**; the compact artifact is no longer served.
+- Read any gate result per [[golden-suite-variance-floor]] — re-sample before attributing a regression.

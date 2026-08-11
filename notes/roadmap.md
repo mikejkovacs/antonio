@@ -230,6 +230,18 @@ bounds.
   A near-term stopgap that **F1 (RAG) makes obsolete** — retrieval sends full rows, so caps disappear as a
   concept. Source: `notes/user_feedback/2026-06-24_caregiver_SallyW_passport.md`; memory
   [[served-context-truncation]].
+- **Get the per-area COUNTS out of the COVERAGE INDEX — a candidate, logged not decided** *(2026-08-11,
+  Session 3A)* — Today the COVERAGE INDEX in the shared core reads
+  `- Hamilton (single-tier): 17 municipal programs, 24 local organizations.` **Those counts are the only
+  reason adding a local row rewrites the core** (with `programs (N rows)` in the schema summary). Drop them and
+  a local row add becomes **slice-only** — a *structural* narrowing of every future onboarding and census gate,
+  and one fewer ~$0.59 cold core rewrite per deploy for every user. **The area LIST cannot go**: the model needs
+  it in core to answer "do you cover Ottawa?" at all when no slice is attached. The counts are decoration by
+  comparison — but they are decoration the model may be using to calibrate how much local depth to promise, so
+  this is not free. **It is itself a served-bytes change needing its own one-time full gate**, which is the
+  trade: pay one gate now to make every future onboarding/refresh gate narrower. Not implemented in Session 3A
+  (docs-only). Rationale + measurements: `notes/retrieval_design.md` §10.5–§10.6; the gate-scope rule it would
+  change is `landscape_onboarding_runbook.md` §4A.
 - **Drug formulary / device-list integration** — the one external-data category that could touch
   *answer-grounding* (ODB formulary, ADP device categories). (→ a candidate inside F5.)
 - **Zero-cost mock evals** — **promoted to F14** (eval harness upgrade — low-cost, regular evals).

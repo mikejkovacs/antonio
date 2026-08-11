@@ -1,10 +1,42 @@
 ---
 name: store-only-vs-served-gate
-description: Which Layer 1 changes are store-only (no golden gate) vs served (golden-gated) — the build mechanics.
+description: Which Layer 1 changes are store-only (no golden gate) vs served (golden-gated), and — since sharding — how BIG the gate is, by row count and jurisdiction.
 metadata: 
   node_type: memory
   type: project
   originSessionId: 1c1a510c-9622-46e2-9ddc-c863c5ba4003
+---
+
+## ⚠ Post-sharding (2026-08-11): the served artifacts changed, and gate SIZE is now a separate question
+
+**What is served is no longer `alpha_context_compact.txt`.** Since the seam shipped, the runtime serves
+`alpha_context_core.txt` **+ the area slices** (`alpha_context_slice_<slug>.txt`, `web/prompt/` copies). The
+compact artifact is still generated and committed, but only as the golden suite's full-context arm and the base
+of `check_shard_reconstruction.py`. So the store-only verification below is now:
+`git diff --stat -- alpha_context_core.txt 'alpha_context_slice_*.txt' web/prompt/`.
+
+**And the served/store-only split no longer answers the whole question.** A served change is golden-gated —
+that part is unchanged — but HOW BIG the gate is depends on **row count and jurisdiction, not workflow**
+(measured 2026-08-11, `notes/retrieval_design.md` §10.5–§10.6):
+
+- **Field edit on an existing LOCAL row** (URL, prose, `last_verified_date`) → core stays **byte-identical**,
+  one slice changes → gate narrows **structurally** to that area's scenarios. A guarantee.
+- **Add/remove a LOCAL row** → core changes in exactly 2 derived lines (`programs (N rows)` + that area's
+  COVERAGE INDEX count), plus the hand-written coverage prose `check_coverage_sync.py` forces you to fix →
+  core rewrite for every user → **full gate**. **Onboarding a new area is this case** — sharding did NOT narrow
+  it (four core enumerations change). A representative subset + the new area's scenarios is a defensible
+  **judgement about risk**, never a structural guarantee, because slices are provably disjoint.
+- **Any FEDERAL/PROVINCIAL row, any change** → core by definition → **full gate**. Sharding changed nothing here.
+- **A reclassifying edit** (`serves_municipalities` / `jurisdiction`) → the row **MOVES** between artifacts →
+  served change in two places → **full gate**. A "routine refresh" touching these two fields is not routine.
+
+**Check it in seconds, don't argue it:** regenerate, then `git diff --stat -- alpha_context_core.txt` —
+byte-identical core = the narrow gate applies.
+
+**The rule is written out once, in `landscape_onboarding_runbook.md` §4A** (the four Layer-1 skills point at
+it; `scripts/shard_classify.py`'s docstring is the authoritative source for *which artifact a row renders
+into*). See [[retrieval-sharding-decision]]; read every gate result per [[golden-suite-variance-floor]].
+
 ---
 
 What flows into the **served** alpha prompt (so a change is **golden-gated**, [[gated-opus-run-approval]]) vs
@@ -26,8 +58,10 @@ orgs — OIFN, Plan Institute, Pathway to Benefits) changed the served compact p
 the golden-gated Phase 3. **Rule of thumb:** adding a Layer 1 **column** can be store-only; adding **rows** to
 an already-served table (programs, local_resources, interactions, geography) is NOT — it's golden-gated.
 
-**Verify store-only by construction, not by intent:** after regenerate, run
-`git diff --quiet -- alpha_context_compact.txt web/prompt/alpha_context_compact.txt` — green = truly store-only.
+**Verify store-only by construction, not by intent:** after regenerate, diff the served artifacts — since
+sharding that means `git diff --quiet -- alpha_context_core.txt 'alpha_context_slice_*.txt' web/prompt/`
+(the original form named the compact artifact + a `web/prompt/` copy that no longer exists) — green = truly
+store-only.
 
 **Refinement (2026-06-26) — the gate tracks the served OUTPUT, not the source, and not every served-diff needs a
 run.** A golden run validates the model's *behavior*, and the model only sees the rendered

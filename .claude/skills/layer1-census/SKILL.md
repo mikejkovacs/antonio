@@ -64,7 +64,13 @@ re-litigate them.
 3. **Source-diff notes** — what each independent map carried that we didn't, and the disposition.
 
 ## Gate-awareness
-Adding a new **program row** changes the served prompt (`programs` is served) → **golden-gated**
-([[store-only-vs-served-gate]], [[gated-opus-run-approval]]). So the census *produces the list*; actually
-adding the programs (via deep-dive) batches into an owner-approved golden run. Building the grid + gap list
-itself is just analysis (no gate).
+Adding a new **program row** changes the served prompt → **golden-gated** ([[store-only-vs-served-gate]],
+[[gated-opus-run-approval]]). Building the grid + gap list itself is just analysis (no gate). Scope the gate
+with **`landscape_onboarding_runbook.md` §4A — the rule lives there and only there**; for a census it always
+lands on the full-gate side, since census additions are either fed/prov rows (core by definition) or local row
+**adds** (core rewrite).
+
+**So BATCH them.** Every prefix-changing deploy costs one ~$0.59 cold core rewrite **for every user**, on top
+of the gate run itself. Ship a census wave as **one gate and one deploy**, not a program at a time — this
+compounds [[warmer-cost-discipline]]. The census *produces the list*; the deep-dive models each program; they
+land together.
