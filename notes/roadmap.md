@@ -257,7 +257,10 @@ bounds.
   attribution ([[feedback-clean-eval-loop]], [[golden-suite-variance-floor]]). Weight the scenarios toward
   where counts could plausibly matter: "do you cover X", the uncovered-locale negative path, and local-depth
   answers. Not implemented in Session 3A (docs-only). Measurements: `notes/retrieval_design.md` §10.5–§10.6;
-  the rule it would change is `landscape_onboarding_runbook.md` §4A.
+  the rule it would change is `landscape_onboarding_runbook.md` §4A. **Sequenced as prereq §1 of the Ontario
+  expansion sprint — `notes/spec_ontario_expansion_prereqs.md`** ([[ontario-expansion-prereqs]]), which also
+  carries the prereq that matters more: measuring what a 45-area landscape does to **core size**, since shared
+  regional bodies migrate out of slices into core as coverage grows.
 - **Drug formulary / device-list integration** — the one external-data category that could touch
   *answer-grounding* (ODB formulary, ADP device categories). (→ a candidate inside F5.)
 - **Zero-cost mock evals** — **promoted to F14** (eval harness upgrade — low-cost, regular evals).

@@ -15,6 +15,15 @@ description: >-
 Adding a new local area to the landscape. This skill is a **thin entry point over the detailed playbook** —
 the full, validated method lives in `landscape_onboarding_runbook.md` (root). Don't duplicate it; follow it.
 
+## ⚠ First: is this ONE area, or the start of a sprint?
+**One area → carry on below.** But if the ask is to onboard **many** areas — "add the rest of Ontario",
+"onboard Durham, Waterloo and Niagara", a province-wide expansion — **stop and read
+`notes/spec_ontario_expansion_prereqs.md`** ([[ontario-expansion-prereqs]]). Four prerequisites must be settled
+first, and one of them can change the plan: at ~45 areas the shared regional bodies (DSO regions, CTCs, Passport
+agencies, OH atHome) each span many *covered* areas, so they **migrate out of slices into core** — and core is
+already 67.2% of the compact artifact against a 70% warn and a ~300K-token trigger that would reopen agentic
+retrieval. **Do not start a multi-area sprint without that measurement.**
+
 ## Run it
 1. **Follow `landscape_onboarding_runbook.md` §4 — the invariant method**, phase by phase:
    Phase A geography resolution (crosswalk first — nothing else is trustworthy without it) → B entity discovery
