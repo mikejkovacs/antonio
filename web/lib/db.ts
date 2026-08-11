@@ -19,6 +19,8 @@ export type TurnLog = {
   outputTokens?: number;
   cacheReadTokens?: number;
   cacheWriteTokens?: number;
+  /** Comma-separated area slices attached to this turn's prefix; null = core only. */
+  areas?: string | null;
   sttUsed: boolean;
 };
 
@@ -38,12 +40,13 @@ export async function logTurn(t: TurnLog): Promise<void> {
     await getSql()`
       insert into turns (
         thread_id, turn_index, user_text, assistant_text, model, prompt_version,
-        input_tokens, output_tokens, cache_read_tokens, cache_write_tokens, stt_used
+        input_tokens, output_tokens, cache_read_tokens, cache_write_tokens, areas, stt_used
       ) values (
         ${t.threadId}, ${t.turnIndex}, ${t.userText}, ${t.assistantText},
         ${t.model}, ${t.promptVersion},
         ${t.inputTokens ?? null}, ${t.outputTokens ?? null},
-        ${t.cacheReadTokens ?? null}, ${t.cacheWriteTokens ?? null}, ${t.sttUsed}
+        ${t.cacheReadTokens ?? null}, ${t.cacheWriteTokens ?? null},
+        ${t.areas ?? null}, ${t.sttUsed}
       )
     `;
   } catch (err) {

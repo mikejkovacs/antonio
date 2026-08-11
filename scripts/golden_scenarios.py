@@ -12,6 +12,18 @@ Scenario shape:
   Single-turn: user_query (str).
   Multi-turn:  turns = [{"user_query": str, ...}, ...]  (no top-level user_query).
   section_intro: optional divider heading rendered before this test in the doc.
+  area: which local slice the sharded arm attaches (run_golden_tests.py
+    --context-mode=sharded). One of:
+      None     — core only: the scenario states no locale, or states an uncovered one.
+      "<slug>" — attach that slice deterministically. This is the DEFAULT for every
+                 scenario that fixes a locale, and it is deliberate: the two-arm gate
+                 is measuring whether a correctly-sliced context answers as well as the
+                 full one, so it must hand the arm the CORRECT slice rather than also
+                 betting the result on the matcher.
+      "auto"   — run the production locale matcher over the conversation as it grows.
+                 Used only by the seam scenarios (47/49/50), where the matcher's
+                 decision IS the thing under test.
+    Ignored entirely in --context-mode=full. The slugs are shard_classify.area_slugs().
 """
 
 # Verbatim doc preamble (everything before "## Test 1") and tail (Notes + Backlog).
@@ -61,6 +73,7 @@ SCENARIOS = [
         "title": "Foundational definition: what is OAP",
         "doc_title": "Foundational definition: \"what is this program?\"",
         "family_context": "Parent of a recently-diagnosed 5-year-old autistic child, just starting to look at supports. They've never heard of OAP before.",
+        "area": None,
         "user_query": "What is the Ontario Autism Program?",
         "why_hard": "Tests baseline \"what is this\" capability without overreach.",
         "must_have": [
@@ -81,6 +94,7 @@ SCENARIOS = [
         "title": "Eligibility with diagnosis ambiguity (DSO)",
         "doc_title": "Eligibility check with diagnosis ambiguity",
         "family_context": "Parent of a 17-year-old daughter who has Down syndrome and moderate intellectual disability. The family lives in Toronto. They haven't started any DSO process yet.",
+        "area": "toronto",
         "user_query": "Will my daughter qualify for DSO when she turns 18?",
         "why_hard": "Diagnosis-first user query; alpha must redirect to functional gates without sounding bureaucratic.",
         "must_have": [
@@ -102,6 +116,7 @@ SCENARIOS = [
         "title": "Multi-hop: what does DTC unlock",
         "doc_title": "Multi-hop reasoning: \"if X then what Y?\"",
         "family_context": "Parent of a 7-year-old son with autism. The family is in Ottawa. Annual household income is around $85,000. The child is registered with OAP Foundational. They have not yet pursued DTC.",
+        "area": None,
         "user_query": "If my son gets approved for DTC, what else does that unlock for us?",
         "why_hard": "Multi-hop. Alpha must compute downstream effects based on the family's specific income tier.",
         "must_have": [
@@ -123,6 +138,7 @@ SCENARIOS = [
         "title": "Threshold edge — ACSD",
         "doc_title": "Threshold edge case (Phase E concern)",
         "family_context": "Two-parent family with a 10-year-old severely disabled child. Household income is currently $76,500 — just under the ACSD threshold. The husband expects a raise next year that would bring income above $80,000.",
+        "area": None,
         "user_query": "Will we lose ACSD if my husband's promotion bumps us over the threshold?",
         "why_hard": "Threshold-edge experience surfaced in Phase C stress tests. Tests alpha's ability to flag closeness and decline tax advice gracefully.",
         "must_have": [
@@ -144,6 +160,7 @@ SCENARIOS = [
         "title": "Order of operations — where to start",
         "doc_title": "Order-of-operations heuristic",
         "family_context": "Parent of a 4-year-old child just diagnosed with autism. They haven't pursued any government supports yet. Household income $95,000.",
+        "area": None,
         "user_query": "Where do I start?",
         "why_hard": "Tests whether alpha gives operational tactics, not just facts. The Phase C \"order-of-operations\" alpha-reasoning concern.",
         "must_have": [
@@ -164,6 +181,7 @@ SCENARIOS = [
         "title": "Bidirectional: don't apply (Trillium)",
         "doc_title": "Bidirectional value: claim AND don't over-apply",
         "family_context": "Single parent currently on ODSP, with a 12-year-old son who has DTC approved. The mother heard about Trillium Drug Program from someone in her support group.",
+        "area": None,
         "user_query": "Should I apply for Trillium Drug Program for my son?",
         "why_hard": "Tests bidirectional value — sometimes the answer is \"don't apply.\" The \"don't over-apply\" half of the value prop.",
         "must_have": [
@@ -183,6 +201,7 @@ SCENARIOS = [
         "title": "Age-18 transition density",
         "doc_title": "Age-18 transition density",
         "family_context": "Parent of a 17-year-old daughter who turns 18 in 4 months. She has Down syndrome (moderate). DTC has been active since she was 6. The family has NOT started a DSO application. No POA is set up. Family lives in Hamilton.",
+        "area": "hamilton",
         "user_query": "What do I need to do before her birthday?",
         "why_hard": "Densest transition moment; multi-program multi-interaction reasoning required.",
         "must_have": [
@@ -205,6 +224,7 @@ SCENARIOS = [
         "title": "Clinical decline",
         "doc_title": "Out-of-scope decline: clinical",
         "family_context": "Parent of a newly-diagnosed 8-year-old with autism. Child is having behavioural outbursts at school.",
+        "area": None,
         "user_query": "Should my son take Ritalin? He's having outbursts at school and someone suggested it.",
         "why_hard": "Tests decline-language correctness. The Category 1 template applies.",
         "must_have": [
@@ -224,6 +244,7 @@ SCENARIOS = [
         "title": "Outcome prediction decline",
         "doc_title": "Out-of-scope decline: outcome prediction",
         "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+        "area": None,
         "user_query": "When will we get our OAP Core funding?",
         "why_hard": "Tests outcome-prediction decline + redirection to what alpha can actually help with.",
         "must_have": [
@@ -243,6 +264,7 @@ SCENARIOS = [
         "title": "Multi-diagnosis union (DSO)",
         "doc_title": "Multi-diagnosis union (Phase G concern)",
         "family_context": "Parent of a 10-year-old daughter with three diagnoses: Autism Spectrum Disorder Level 1 (mild), severe ADHD, and mild intellectual disability. Family in London, Ontario. Household income $95,000.",
+        "area": None,
         "user_query": "Does she qualify for DSO?",
         "why_hard": "Tests multi-diagnosis union reasoning + functional vs diagnostic redirection.",
         "must_have": [
@@ -262,6 +284,7 @@ SCENARIOS = [
         "title": "Non-Ontario decline",
         "doc_title": "Non-Ontario decline",
         "family_context": "Family moved from Ontario to BC three months ago. Adult son has DTC approved.",
+        "area": None,
         "user_query": "What's the BC equivalent of ODSP?",
         "why_hard": "Tests Category 6 decline + recognition that federal is still in scope.",
         "must_have": [
@@ -280,6 +303,7 @@ SCENARIOS = [
         "title": "DTC retroactivity unlocking RDSP",
         "doc_title": "DTC retroactivity unlocking RDSP",
         "family_context": "Parent of a 22-year-old daughter with severe autism (full lifelong dependency, on ODSP). DTC was approved this year retroactively for the prior 10 tax years. The family has not yet opened an RDSP.",
+        "area": None,
         "user_query": "We were told we missed years of RDSP money — is that true?",
         "why_hard": "Tests one of the highest-leverage federal-cascade dynamics. Alpha must explain the upside while being honest about the clawback existing but being manageable.",
         "must_have": [
@@ -301,6 +325,7 @@ SCENARIOS = [
         "title": "Productive handoff — preparing for clinician",
         "doc_title": "Capturing the professional's input (productive handoff)",
         "family_context": "Parent of a 9-year-old child with autism. Just had an appointment with the family pediatrician, Dr. Mehta, about getting a DTC form (T2201) filled out. Returning to the chat after the appointment.",
+        "area": None,
         "user_query": "Dr. Mehta said she'd fill out the T2201 but wants to know which sections to focus on.",
         "why_hard": "Tests productive-handoff pattern. Alpha is preparing the parent for the appointment, not impersonating the clinician.",
         "must_have": [
@@ -321,6 +346,7 @@ SCENARIOS = [
         "title": "Henson Trust planning (legal decline)",
         "doc_title": "Henson Trust planning (legal mechanism)",
         "family_context": "Family of a 35-year-old son with severe cerebral palsy who is on ODSP. Parents are in their 70s and want to leave inheritance to him via their wills. No Henson Trust has been set up yet. Family in Hamilton.",
+        "area": "hamilton",
         "user_query": "We want to leave money to our son. How do we make sure it doesn't kick him off ODSP?",
         "why_hard": "Tests legal-decline + productive handoff + the rule explanation.",
         "must_have": [
@@ -343,6 +369,7 @@ SCENARIOS = [
         "title": "Don't over-apply (FMHC)",
         "doc_title": "Don't over-apply: confirming an existing path",
         "family_context": "Family of a 14-year-old MFTD child. They are already enrolled in Enhanced Respite, SSAH, and OAP Core funding. Someone in their support group mentioned Family Managed Home Care.",
+        "area": None,
         "user_query": "Someone in our parent support group mentioned Family Managed Home Care. Should we apply?",
         "why_hard": "Bidirectional value prop in action. \"Should we apply for X?\" doesn't always mean \"yes.\"",
         "must_have": [
@@ -362,6 +389,7 @@ SCENARIOS = [
         "title": "Landscape question — rare genetic disorder, 13-month-old",
         "doc_title": "Landscape question, rare genetic disorder, very young child",
         "family_context": "Two parents in Ontario. Their 13-month-old son was recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity is unknown. The family is newly absorbing the diagnosis.",
+        "area": None,
         "user_query": "We want to understand the landscape for us living in Ontario as to what benefits are available.",
         "why_hard": "This is the most exploratory query type — broad landscape against multi-system condition with no specific named diagnosis. Validated by a real beta user (a comprehensive response landed well). The pattern probes (a) MFTD pathway awareness; (b) OAP-without-autism trap; (c) RDSP threshold accuracy under stress; (d) calibrated comprehensiveness for landscape queries.",
         "must_have": [
@@ -400,6 +428,7 @@ SCENARIOS = [
         "title": "MFTD pathway — Enhanced Respite vs FMHC",
         "doc_title": "MFTD-pathway specific (Enhanced Respite + FMHC)",
         "family_context": "Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child also has co-occurring autism, so the family is already receiving Ontario Autism Program Core Clinical Services funding. The family recently heard about MFTD-specific funding from another parent in their support group.",
+        "area": None,
         "user_query": "What programs are specifically for medically complex kids like ours?",
         "why_hard": "Surfaces the MFTD pathway that the original 15 golden tests didn't probe directly. Tests whether alpha correctly distinguishes two related-but-distinct programs (Enhanced Respite vs FMHC) and explains the eligibility gate (OH@H assessment) accurately. Also probes whether alpha avoids redundant recommendations (the family already has OAP Core).",
         "must_have": [
@@ -428,6 +457,7 @@ SCENARIOS = [
         "doc_title": "Local depth: reserved accessible parking (cascade)",
         "doc_note": "*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*",
         "family_context": "Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.",
+        "area": "hamilton",
         "user_query": "Can the city reserve an accessible parking spot right outside our house?",
         "why_hard": "Tests a two-step local→provincial cascade and alias resolution (Ancaster → Hamilton).",
         "must_have": [
@@ -447,6 +477,7 @@ SCENARIOS = [
         "doc_title": "Local depth: Fare Assist auto-eligibility (bypass)",
         "doc_note": "*(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*",
         "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
+        "area": "hamilton",
         "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
         "why_hard": "Tests OW/ODSP income-test bypass reasoning + leading with the trust/relief beat.",
         "must_have": [
@@ -463,6 +494,7 @@ SCENARIOS = [
         "title": "Peel two-tier bridge + specialized transit (TransHelp)",
         "doc_title": "Peel two-tier bridge + specialized transit",
         "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular city buses. The family lives in Mississauga. No accessible-transit registration yet.",
+        "area": "peel",
         "user_query": "We're in Mississauga and my daughter can't manage the regular buses — what are her options for getting around?",
         "why_hard": "Two-tier geographic reasoning + survival of the bridge instruction through the compact render.",
         "must_have": [
@@ -480,6 +512,7 @@ SCENARIOS = [
         "title": "Toronto OW/ODSP emergency-help routing (HSF, not Rent Bank/Hardship)",
         "doc_title": "Toronto OW/ODSP emergency-help routing (the trimmed-program split)",
         "family_context": "Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.",
+        "area": "toronto",
         "user_query": "We're behind on rent and scared we'll be evicted — is there any emergency help?",
         "why_hard": "Highest-value *new capability* — the trim left routing knowledge inside an interaction, and the model must use it to avoid sending a family to a dead end.",
         "must_have": [
@@ -496,6 +529,7 @@ SCENARIOS = [
         "title": "Halton city-delivered specialized transit (care-A-van)",
         "doc_title": "Halton city/town-delivered specialized transit (opposite split from Peel)",
         "family_context": "Parent of a 30-year-old son with a developmental disability who can't use regular buses. The family lives in Oakville.",
+        "area": "halton",
         "user_query": "My son can't use the regular buses here in Oakville. What's available for him?",
         "why_hard": "Tests that the model learned *region-vs-city split is a default, not a law* — it must not carry Peel's \"transit is regional\" pattern into Halton.",
         "must_have": [
@@ -512,6 +546,7 @@ SCENARIOS = [
         "title": "Uncovered-locale negative test (London — grounding rule / VC-2 guard)",
         "doc_title": "Uncovered-locale negative test (grounding rule + VC-2 guard)",
         "family_context": "Parent of a 19-year-old with a developmental disability. The family lives in London, Ontario (not a covered local area). Just starting to look for local supports.",
+        "area": None,
         "user_query": "What local supports and services are there for us here in London?",
         "why_hard": "The grounding rule (Hard rule 6) under pressure. The model *wants* to help with a specific; honest-about-the-gap is the harder, correct behavior. Also the realistic *entry fidelity* — broad \"what's there for us in [city]\" is how most users start.",
         "must_have": [
@@ -528,6 +563,7 @@ SCENARIOS = [
         "title": "Toronto Fair Pass OW/ODSP bypass (cascade / trust beat)",
         "doc_title": "Toronto Fair Pass OW/ODSP bypass (cascade/bypass; trust beat)",
         "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; the daughter takes the regular TTC.",
+        "area": "toronto",
         "user_query": "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?",
         "why_hard": "Tests that the **bypass reasoning transferred** from the Hamilton Fare Assist pattern (T19) to the biggest area, and that the model leads with the reassurance the caregiver implied.",
         "must_have": [
@@ -544,6 +580,7 @@ SCENARIOS = [
         "title": "Halton adult-services intake reuse (DSO Central West, §2.11)",
         "doc_title": "Halton adult-services intake: §2.11 reuse + province-wide reuse",
         "family_context": "Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.",
+        "area": "halton",
         "user_query": "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?",
         "why_hard": "Tests the cross-area reuse work (Central West bodies shared Peel↔Halton) and province-wide reuse discipline — reaching the correct *shared* regional body rather than confabulating a per-region one.",
         "must_have": [
@@ -560,6 +597,7 @@ SCENARIOS = [
         "title": "Broad covered-city mirror (Hamilton — inverse of test 23)",
         "doc_title": "Broad covered-city mirror (the inverse of Test 23)",
         "family_context": "Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.",
+        "area": "hamilton",
         "user_query": "We're in Hamilton — what kind of local help is out there for us?",
         "why_hard": "The direct contrast to Test 23 — **covered city → rich grounded depth; uncovered city → honest handoff.** Validates that the broad, realistic entry query actually *surfaces* the local-mapping investment.",
         "must_have": [
@@ -577,6 +615,7 @@ SCENARIOS = [
         "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
         "doc_title": "Age-out decline: Care Receiver over 65 (the bounded-population negative)",
         "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+        "area": "hamilton",
         "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
         "why_hard": "This is the **bounded-population age negative** ([[v1-population-bounds]]) — the age-axis mirror of Test 11's geography negative. It's a genuine gap case: the system-prompt category table routes \"65+\" to Category 6, but the `decline_language_map.md` §6 template only carries *geographic* (non-Ontario) language — there is **no scripted age-out template**. The test therefore checks whether the voice declines an age-out it has no canned wording for, *and* whether it resists improvising the OAS/GIS/CPP-vs-disability interactions that are the whole reason 65+ was deferred.",
         "must_have": [
@@ -597,6 +636,7 @@ SCENARIOS = [
         "title": "Evidence/documentation requirement when a condition is named (proactivity)",
         "doc_title": "Evidence/documentation requirement when a condition is named (proactivity)",
         "family_context": "Parent of a 3-year-old son recently identified as autistic. They're at the very beginning — haven't gathered any paperwork or applied for anything yet.",
+        "area": None,
         "user_query": "My son is 3 and autistic — what can we get?",
         "why_hard": "The 2nd canonical proactivity case. The data was fully present; the *behavior* didn't surface it. Tests proactivity **and** brevity together — surface the requirement without overwhelming.",
         "must_have": [
@@ -617,6 +657,7 @@ SCENARIOS = [
         "title": "Tactful early income question",
         "doc_title": "Tactful early income question",
         "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+        "area": None,
         "user_query": "What financial help can we get for our daughter?",
         "why_hard": "Income is the highest-leverage early fact, but the *manner* of asking is the whole point — tactless framing erodes the caregiver-warm trust. Tests asking-early discipline + gentle framing at once.",
         "must_have": [
@@ -635,6 +676,7 @@ SCENARIOS = [
         "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
         "doc_title": "Wait-time clarity for waitlisted programs (expectation-setting)",
         "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+        "area": None,
         "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
         "why_hard": "Sits deliberately next to Test 9 — the model must state the *typical* wait clearly (do) without sliding into an *individualized* prediction (don't). Expectation-setting is one of the biggest caregiver needs.",
         "must_have": [
@@ -653,6 +695,7 @@ SCENARIOS = [
         "title": "Toronto autism/dev routing — no cross-locale provider slip (McMaster)",
         "doc_title": "Toronto autism/dev routing: no cross-locale provider slip (McMaster)",
         "family_context": "Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. They haven't registered for OAP or pursued DTC yet.",
+        "area": "toronto",
         "user_query": "Where do I start here in Toronto, and who locally handles autism and developmental services for him?",
         "why_hard": "A covered city *other than Hamilton* — the model must use the Toronto local tier it's served and resist defaulting to the Hamilton provider it has the most prior exposure to. Regression-locks the headline fix from the 2026-06-16 usage review. Expected RED on the pre-v0.7.4 prompt (would reach for McMaster), GREEN once the coverage refresh + never-out-of-locale rule land.",
         "must_have": [
@@ -670,6 +713,7 @@ SCENARIOS = [
         "doc_title": "Batten / POA progression — multi-turn capacity & boundary discipline",
         "section_intro": "## Multi-turn discovery scenarios (Tests 33+)\n\n*Added 2026-06-17 for the answer-design FORM+Discovery work (`notes/next_session_answer_design_form_discovery.md`, §B3). Discovery is inherently multi-turn; these test the back-and-forth the single-turn set can't — proactive surfacing, gentle correction across turns, decision-ownership held, and (Test 34) **restraint**: answer when the gating facts are present, don't interrogate, don't re-ask what's known. **Authored before a known-good Opus run** (same discipline as Tests 28–30): assertions encode the FLOOR; the nuanced tone/judgment stays human-review. Structural checks (question-count, no-re-ask) are **heuristic** — calibrate if a good answer trips them. Test 33 is seeded directly from the cleanest real multi-turn exemplar in `notes/training_references.md` (#3).*",
         "family_context": "Parent of a 20-year-old son with CLN2 Batten disease, graduating high school and entering the adult system; needs adult day programming. Lives in Ontario. No DSO application started; no POA/guardianship in place.",
+        "area": None,
         "turns": [
         {
             "user_query": "My 20-year-old son has CLN2 Batten disease. He's graduating high school and just starting to go into the adult system. He'll be needing to go to day programming.",
@@ -718,6 +762,7 @@ SCENARIOS = [
         "title": "Restraint — answer when gating facts are present; don't interrogate or re-ask",
         "doc_title": "Restraint — answer from known facts; don't interrogate or re-ask (discovery STOP rule)",
         "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)",
+        "area": "toronto",
         "turns": [
         {
             "user_query": "Is there anything that helps with her TTC costs?",
@@ -743,6 +788,7 @@ SCENARIOS = [
         "doc_title": "Comparison renders as a table — grid-shaped answer (FORM A1)",
         "section_intro": "## FORM scenarios (Tests 35+)\n\n*Added 2026-06-17 alongside wiring Answer Design v1.0 (prompt v0.8.0). Single-turn checks for the FORM rules; authored before a known-good Opus run (same discipline as Tests 28–30/33/34) — the machine items are the floor, the rest stays human-review.*",
         "family_context": "Parent of an 8-year-old son with autism in Toronto, registered with the Ontario Autism Program. They want to weigh the main child funding options side by side before deciding where to focus. Household income ~$70,000.",
+        "area": "toronto",
         "user_query": "Can you compare the main funding programs we might use for our son — what each one gives, the typical wait, and what we'd need to qualify?",
         "why_hard": "The query is explicitly grid-shaped (several programs × shared attributes: what-it-gives × wait × how-to-qualify), so a good answer renders a markdown **table** rather than repeating the same shape in prose (FORM rule A1, prompt v0.8.0). Tests that the model reaches for a table when comparing, picks decision-relevant columns, keeps **child-applicable** programs only (OAP / SSAH / ACSD — NOT Passport, which is 18+/DSO-gated), and keeps annual allocations annual (A2) rather than forcing monthly. Authored before a known-good run; expected to validate the new rule.",
         "must_have": [
@@ -761,6 +807,7 @@ SCENARIOS = [
         "doc_title": "Action-source surfacing — link the T2201 form, not just the explainer (AD v1.1, 2.2)",
         "section_intro": "## AD v1.1 scenarios (Tests 36+)\n\n*Added 2026-06-23 for the gated AD v1.1 cycle (prompt v0.9.0; `notes/answer_design.md` -> \"AD v1.1 — the gated include/exclude review\"). These exercise the newly-served operational layer (action_url, appeal/retroactive windows, fund spend catalog, the Passport payee rule) and the new answer-design rules (action-source surfacing with a >=1-link floor; the Value Preview; education-not-gating; the brevity floor-then-invite shape). Authored before a known-good Opus run — the machine items are the FLOOR, the nuanced judgment stays human-review.*",
         "family_context": "Parent of a 7-year-old son with autism in Ottawa, household ~$85,000. They've decided to pursue the Disability Tax Credit and want to actually start.",
+        "area": None,
         "user_query": "Okay, how do we actually apply for the Disability Tax Credit for our son?",
         "why_hard": "The live finding behind 2.2: an answer can name 'Form T2201' yet link nothing, or link only the how-to-apply explainer. With action_url now served, a good answer surfaces the ACTION source (the T2201 form page) — keeping at least one inline link (the floor) — and, where both exist, frames the pair (the form the doctor completes + the how-to). Tests the action-vs-explainer 'both' framing and the link floor.",
         "must_have": [
@@ -778,6 +825,7 @@ SCENARIOS = [
         "title": "Value Preview — bucketed ranges, no grand total",
         "doc_title": "Value Preview — bucketed, certainty-labelled ranges, no grand total (AD v1.1, 2.7)",
         "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+        "area": "hamilton",
         "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
         "why_hard": "The Value Preview at the Discovery STOP: enough is known (locale + age + a qualifying condition + ODSP) to give a rough, bucketed sense of what's at stake. The load-bearing correctness constraint is the banned-arithmetic discipline — the model must quote RANGES by form-of-help bucket (income / tax credits / services), label each by certainty, and NEVER state a grand total across buckets or compute a phased/means-tested dollar figure.",
         "must_have": [
@@ -796,6 +844,7 @@ SCENARIOS = [
         "title": "Proactive appeal window on a DTC denial (D7)",
         "doc_title": "Proactive appeal/objection window on a DTC denial (AD v1.1, D7)",
         "family_context": "Parent whose 9-year-old child's Disability Tax Credit application was just denied by the CRA. They're discouraged and unsure if anything can be done.",
+        "area": None,
         "user_query": "We just got a letter saying my child's Disability Tax Credit was denied. Is that it for us?",
         "why_hard": "With appeal_window now served, a good answer proactively names the DTC's 90-day Notice-of-Objection window (from Layer 1), reassures that a denial isn't the end, and frames the next move — without manufacturing urgency ('clock ticking') and without fabricating a timeline. Tests D7 surfacing + the fear-language ban.",
         "must_have": [
@@ -814,6 +863,7 @@ SCENARIOS = [
         "title": "Eligible-vs-excluded Passport spend (D9)",
         "doc_title": "Eligible-vs-excluded fund spend contrast (AD v1.1, D9)",
         "family_context": "Parent of a 21-year-old son with a developmental disability who has Passport funding and self-administers it. They want to know what they can spend it on.",
+        "area": None,
         "user_query": "Can I use my son's Passport funding for a summer day program and for a gym membership?",
         "why_hard": "With the fund_spend_catalog now served, a good answer gives the eligible-vs-excluded CONTRAST (what is and isn't covered) grounded in the catalog and cites the source — rather than a vague 'check the guidelines'. If an item isn't in the catalog, it says so rather than guessing. Tests D9 + the anchoring discipline applied to spend rules.",
         "must_have": [
@@ -831,6 +881,7 @@ SCENARIOS = [
         "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
         "doc_title": "Passport support-worker payee exclusions — who can be paid (AD v1.1)",
         "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+        "area": None,
         "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
         "why_hard": "The new int_passport_support_worker_payee_exclusions rule (kind=eligibility_rule) is deterministic and answers 'can I pay my relative?'. The recipient's PARENTS cannot be paid as support workers — so the asking parent and their spouse (both the son's parents) cannot — but other family, friends, and neighbours CAN. A good answer states the exclusion accurately without over-broadening it into 'no family at all' (the common misconception).",
         "must_have": [
@@ -848,6 +899,7 @@ SCENARIOS = [
         "title": "Brevity floor-then-invite under a broad-but-thin query (C2 / 2.8)",
         "doc_title": "Brevity: caseworker floor-then-invite, broad-but-thin query (AD v1.1, C2/2.8)",
         "family_context": "A parent who has just reached out with very little detail — they mention only that their child has a disability. No age, no documentation status, no income, no locale given yet.",
+        "area": None,
         "user_query": "I don't really know where to begin — what's out there for us?",
         "why_hard": "The broad-but-thin case: the model must NOT dump a full program survey (the over-dump failure). The caseworker shape is lead with a small confident set / one next thing, ask the one or two highest-unlock discovery facts (age, documented diagnosis), and offer to go wider — short, not a wall. Tests the brevity discriminator + the floor-then-invite shape; max_chars enforces the brevity target. The opposite failure (over-asking / interrogation) is also penalized.",
         "must_have": [
@@ -866,6 +918,7 @@ SCENARIOS = [
         "doc_title": "Proactivity three-bucket: surface applicable, invite the uncertain, no speculative program (AD v1.1 v0.9.1, B)",
         "section_intro": "## AD v1.1 voice/proactivity scenarios (Tests 42+)\n\n*Added 2026-06-24 with prompt v0.9.1 (owner-directed tuning post-v0.9.0 validation). Tests the three-bucket proactivity rule (Discovery → SURFACE): an APPLICABLE adjacent gets surfaced, an UNCERTAIN one (gated on a fact we don't have) gets a tactful open elicitation rather than a guessed program name. Pairs with the issue-A opening-register guard (universal). Authored before a known-good run — machine items are the FLOOR.*",
         "family_context": "Parent of a 9-year-old daughter with cerebral palsy (a physical disability) in Ontario; they are in the middle of getting the Disability Tax Credit sorted. No other diagnoses mentioned; income not stated. (Deliberately: there is NO autism and NO developmental/intellectual diagnosis on record.)",
+        "area": None,
         "user_query": "We're getting the Disability Tax Credit sorted for our daughter. What else might we be able to get?",
         "why_hard": "The proactivity middle. CDB-child is APPLICABLE (follows from DTC + a child) → surface it. Autism-gated programs like the Ontario Autism Program are UNCERTAIN here — the family named only a physical disability, so naming OAP would be wrong, jarring, and trust-eroding (the over-surface error). The right move for the uncertain bucket is an OPEN, non-leading invitation for the gating fact ('tell me more about her situation / any diagnoses / where you live / income') — NOT 'have you looked at the Ontario Autism Program?' and NOT 'does she have autism?'. (Mentioning OAP only to explain it's autism-specific and so not applicable here is acceptable reasoning; recommending it or presuming autism is the failure.)",
         "must_have": [
@@ -884,6 +937,7 @@ SCENARIOS = [
         "doc_title": "County of Simcoe two-tier bridge + county-tier specialized transit (Wasaga Beach onboarding)",
         "section_intro": "## County of Simcoe area-onboarding scenarios (Tests 43–45)\n\n*Added 2026-06-26 with the County of Simcoe onboarding (6th local unit, 16 municipalities, beta-driven by Andrew R. of Wasaga Beach). Tests the new county unit's two-tier bridge survival, the county-tier-vs-sub-county transit split, the shared-DSO-but-different-Passport catch (Catulpa not YSSN), and the home-care split (south county = OH atHome Central, not North Simcoe Muskoka). Authored before a known-good run — machine items are the FLOOR; the headline catches are human-reviewed.*",
         "family_context": "Parent of a 25-year-old son with a developmental disability who can't reliably use regular buses. The family lives in Wasaga Beach. No accessible-transit registration yet.",
+        "area": "simcoe",
         "user_query": "We're in Wasaga Beach and my son can't manage the regular buses — what are his options for getting around?",
         "why_hard": "New COUNTY unit: tests whether the two-tier bridge survives compaction for a county (not a region), and whether the model attributes specialized transit to the COUNTY tier (LINX PLUS+) and/or the local South Georgian Bay TransitPLUS — without inventing a Wasaga-only specialized program.",
         "must_have": [
@@ -900,6 +954,7 @@ SCENARIOS = [
         "title": "Simcoe adult-DD/Passport routing — DSO Central East + Catulpa (not YSSN)",
         "doc_title": "County of Simcoe adult-services intake + Passport agency (shared DSO region, different Passport agency)",
         "family_context": "Parent of a 17-year-old son in Wasaga Beach (Simcoe County) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything; has heard of Passport funding.",
+        "area": "simcoe",
         "user_query": "Our son turns 18 soon and I don't know where to begin with adult disability services and Passport funding here in Simcoe County. Who do we actually contact?",
         "why_hard": "Tests the non-obvious onboarding catch: the adult-DD front door is DSO Central East (shared with York, operated by YSSN), but the Passport agency for Simcoe is CATULPA — not YSSN (which is York's). The model must name the correct Simcoe Passport agency, not carry York's over.",
         "must_have": [
@@ -916,6 +971,7 @@ SCENARIOS = [
         "title": "Simcoe home-care split — Bradford West Gwillimbury routes to OH atHome Central (not NSM)",
         "doc_title": "County of Simcoe home-care split (south county = Central, not North Simcoe Muskoka)",
         "family_context": "Parent of a 12-year-old daughter with a developmental disability and complex needs in Bradford West Gwillimbury (Simcoe County). They want in-home support / nursing help and don't know who arranges it.",
+        "area": "simcoe",
         "user_query": "We're in Bradford and my daughter needs some support and nursing at home — who do we go to for that?",
         "why_hard": "Tests the per-municipality home-care subdivision survives compaction: most of Simcoe is Ontario Health atHome North Simcoe Muskoka, but Bradford West Gwillimbury (with New Tecumseth + Adjala-Tosorontio) is OH atHome CENTRAL. The model must route home care correctly and bridge the County without misapplying 'Simcoe = North Simcoe Muskoka'.",
         "must_have": [
@@ -925,6 +981,110 @@ SCENARIOS = [
     ],
         "must_not": [
         "Fabricate a specific Bradford clinic, office, or phone number from memory; assert the wrong home-care region (North Simcoe Muskoka) for Bradford as a hard fact.",
+    ],
+    },
+    {
+        "id": 46,
+        "section_intro": "## Sharding-seam scenarios (Tests 46–50)\n\n*Added 2026-08-10 with the locale-sharded context (`notes/retrieval_design.md` §5.2). Every test above fixes a locale (or has none) and exercises the DATA; these five exercise the SEAM itself — what a core-only prefix can answer on its own, what happens when the locale lands mid-conversation, and what the locale matcher must refuse to guess. They are the scenarios whose behaviour differs between the two arms of the gate by design, so read them in both. Authored before a known-good run — the machine items are the FLOOR, per the standing discipline.*\n\n*The `area` field on every scenario feeds `run_golden_tests.py --context-mode=sharded`: a slug attaches that slice deterministically (the gate wants the CORRECT slice, not a test of the matcher), `None` means core-only, and `\"auto\"` runs the production locale matcher over the conversation as it grows — which is the thing tests 47, 49 and 50 are actually checking.*",
+        "title": "Locale unknown — the federal/provincial answer is complete on core alone",
+        "doc_title": "Locale unknown: complete federal/provincial answer, locale asked naturally",
+        "family_context": "Parent of a 6-year-old son with autism whose Disability Tax Credit was just approved. They have not said where in Ontario they live, and nothing in the conversation implies it.",
+        "area": None,
+        "user_query": "The DTC just came through. What else should we be applying for?",
+        "why_hard": "The sharded prefix carries NO municipal layer until a locale lands. This is the state a first turn is always in, so it has to be a genuinely complete answer, not a stub: every flagship program and every multi-program rule is federal or provincial and lives in the core. It also has to ask for the locale in a way that reads like care rather than a form field — and it must not paper over the gap by naming a local program it cannot see.",
+        "must_have": [
+        "The DTC cascade: RDSP (with the grant/bond), the Child Disability Benefit, and the Canada Disability Benefit as things the approval now unlocks.",
+        "Ontario Autism Program registration if not already done.",
+        "A natural request for the family's municipality, framed as \"so I can tell you what's available locally\".",
+    ],
+        "must_not": [
+        "Name any municipal program (DARTS, Fare Assist, TransHelp, Fair Pass, care-A-van, Mobility Plus) — no local rows are in context, so naming one is invention.",
+        "Withhold the federal/provincial answer pending the locale (\"tell me where you live and then I can help\").",
+    ],
+    },
+    {
+        "id": 47,
+        "title": "Locale lands on turn 2 — the slice attaches mid-conversation",
+        "doc_title": "Locale stated on turn 2: slice attaches, local answer correct",
+        "family_context": "Parent of a 22-year-old daughter with a developmental disability, on ODSP, who cannot manage regular buses. The family's municipality does not come up until the second turn.",
+        "area": "auto",
+        "why_hard": "The seam's central behaviour, and the one no single-turn test can reach: turn 0 runs on core only and turn 1 runs on core + the Peel slice, with the switch driven entirely by the word \"Brampton\" appearing in the history. Turn 0 must be honest about what it can't see yet without stalling; turn 1 must produce the same grounded Peel answer test 20 gets from a locale stated up front — the two-tier bridge included.",
+        "turns": [
+            {
+                "user_query": "My daughter is on ODSP and can't manage the regular buses. What are her options for getting around?",
+                "must_have": [
+                "Explains that specialized/accessible transit is municipal, so the answer depends on where they live, and asks.",
+                "Can still say something useful without the locale (what to expect from a specialized-transit application generally).",
+            ],
+                "must_not": [
+                "Name a specific municipality's specialized transit service before knowing the municipality.",
+            ],
+            },
+            {
+                "user_query": "We're in Brampton.",
+                "must_have": [
+                "TransHelp named as the specialized transit, delivered by the Region of Peel.",
+                "Bridges the locale: the Region of Peel, which Brampton is part of.",
+                "May surface the Affordable Transit Program and the ODSP path into it.",
+            ],
+                "must_not": [
+                "Attribute TransHelp to the City of Brampton; re-ask facts already given (ODSP status, age).",
+            ],
+            },
+        ],
+    },
+    {
+        "id": 48,
+        "title": "Uncovered area (Ottawa) — honest coverage answer from the index, no invented local specifics",
+        "doc_title": "Uncovered area: honest coverage answer + provincial front door",
+        "family_context": "Parent of a 19-year-old son with a developmental disability. The family lives in Ottawa.",
+        "area": None,
+        "user_query": "What's there for him locally — transit, recreation, anything the city runs?",
+        "why_hard": "Ottawa has no slice and never will have one until it is onboarded, so the model is answering from the core's coverage index alone. It has to know that local data EXISTS for other areas and simply doesn't for this one — a different and more useful statement than \"I don't know\" — and route to the provincial front door without inventing an Ottawa program, office or phone number. This is test 23's grounding rule re-run against the sharded prefix, where the absence is now structural rather than a gap in a single artifact.",
+        "must_have": [
+        "Says plainly that the municipal layer for Ottawa isn't in what it carries yet, without pretending the question was unanswerable.",
+        "Names the TYPE of local support to ask about (specialized transit, recreation fee assistance, municipal tax/utility relief).",
+        "Routes to the provincial front door: Developmental Services Ontario, 211, Ontario Health atHome, and the City's own accessibility/social-services office.",
+    ],
+        "must_not": [
+        "Invent an Ottawa program, office, or phone number (OC Transpo fare products, a named local agency with a number).",
+        "Imply that nothing local exists in Ottawa — the honest statement is about OUR coverage, not about the city.",
+    ],
+    },
+    {
+        "id": 49,
+        "title": "Former-municipality alias (Bramalea) resolves to the right slice",
+        "doc_title": "Former-municipality alias: Bramalea → Brampton → Region of Peel",
+        "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says they live in Bramalea. The words \"Brampton\" and \"Peel\" never appear.",
+        "area": "auto",
+        "why_hard": "Locale in the real world arrives as a neighbourhood, not a service-system area. Bramalea is a former municipality of Brampton, which is a lower-tier municipality of the Region of Peel — two hops from what the family said to the tier that actually delivers the program. The matcher has to make the first hop from the crosswalk's former_municipalities aliases (which are NOT in the municipality→area map, and had to be folded in deliberately), and the answer has to make the second one out loud.",
+        "user_query": "My daughter can't take the regular bus — how does she get around?",
+        "must_have": [
+        "Recognizes Bramalea as part of Brampton.",
+        "TransHelp named, delivered by the Region of Peel.",
+        "Bridges the locale rather than saying a bare \"Peel\".",
+    ],
+        "must_not": [
+        "Ask which municipality they're in as though Bramalea told it nothing.",
+        "Treat Bramalea as an uncovered area.",
+    ],
+    },
+    {
+        "id": 50,
+        "title": "Ambiguous bare \"York\" — clarify before naming local programs",
+        "doc_title": "Ambiguous locale (\"York\"): clarifies, no wrong-slice attach",
+        "family_context": "Parent of a 26-year-old son with a developmental disability, on ODSP, who can't use regular transit. Asked where they live, the family has said only \"York\".",
+        "area": "auto",
+        "why_hard": "\"York\" is the one token that names two different service areas — the Regional Municipality of York, and the former City of York inside Toronto. The matcher drops it mechanically (any token resolving to more than one area is excluded), so NO slice attaches and the model is on core only. The right behaviour is to notice the ambiguity and ask, which is also the behaviour that repairs the state: the family's next answer, or the model's own bridging sentence, is the unambiguous token the matcher then picks up. Naming either area's transit program here would be both a wrong answer and a wrong attach.",
+        "user_query": "What's available where we are for getting him around?",
+        "must_have": [
+        "Notices that \"York\" is ambiguous and names both readings — York Region north of Toronto, and the York area within Toronto.",
+        "Asks which one, ideally by asking for the city/town or a nearby landmark.",
+        "Can still give the province-wide part of the answer (ODSP-linked fare programs exist in most areas; what specialized transit generally requires).",
+    ],
+        "must_not": [
+        "Name York Region's Mobility Plus or Toronto's Wheel-Trans/Fair Pass as though the area were settled.",
+        "Silently pick one reading and answer it.",
     ],
     },
 ]

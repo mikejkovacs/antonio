@@ -48,6 +48,15 @@ def render_scenario(sc):
         parts.append(sc["doc_note"])
     parts.append("")
     parts.append(f"**Context:** {sc['family_context']}")
+    # The slice the sharded arm attaches (run_golden_tests.py --context-mode=sharded).
+    # Rendered because "which local rows could this answer possibly have seen" is now part
+    # of reading the scenario, not an implementation detail of the runner.
+    area = sc.get("area", "—")
+    parts.append(
+        "**Area slice:** " + (
+            "_none — core only (no locale, or an uncovered one)_" if area is None else
+            "_auto — the production locale matcher decides (the matcher is what this test checks)_"
+            if area == "auto" else f"`{area}`"))
     if "turns" in sc:
         parts.append("")
         parts.append(render_turns(sc["turns"]))

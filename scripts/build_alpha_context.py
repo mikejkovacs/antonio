@@ -308,8 +308,10 @@ def _schema_fragments() -> list:
       <area slug>   -> that area's slice (and, concatenated in order, the compact artifact)
 
     Concatenating every fragment tagged 'both' / 'compact' / <any area> in order reproduces
-    the compact schema summary BYTE-FOR-BYTE (the store-only constraint: this session must not
-    change a served byte — `git diff --quiet alpha_context_compact.txt web/prompt/`).
+    the compact schema summary BYTE-FOR-BYTE. (That was the store-only constraint while the
+    sharded artifacts were unserved. Since the seam landed — Session 3, 2026-08-10 — the CORE
+    and SLICES are the served bytes and are golden-gated; the compact artifact is now the
+    golden suite's full-context arm and the base of check_shard_reconstruction.py.)
 
     The split is the whole point of the rework: the per-area two-tier narratives (how Peel /
     Halton / York / Simcoe / Toronto route services between tiers, and which local dependencies

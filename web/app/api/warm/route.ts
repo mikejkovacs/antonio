@@ -1,10 +1,5 @@
 import { generateText } from "ai";
-import {
-  anthropic,
-  MODEL,
-  PREFIX_CACHE_CONTROL,
-  THINKING_OFF,
-} from "@/lib/anthropic";
+import { anthropic, MODEL, THINKING_OFF } from "@/lib/anthropic";
 import { assembleSystemPrompt } from "@/lib/context";
 import { getWarmerState, recordWarmPing } from "@/lib/db";
 
@@ -22,13 +17,21 @@ export const maxDuration = 60;
  * when off, this no-ops and spends $0. Protected by a shared WARM_TOKEN so it
  * can't be used to trigger paid calls.
  *
- * The model call is byte-identical to /api/chat's system block — enforced now by
+ * The model call is byte-identical to /api/chat's system blocks — enforced now by
  * both routes importing the same model id, thinking mode and `cacheControl` from
- * lib/anthropic.ts rather than each declaring its own — so it refreshes the SAME
- * cache entry every real turn reads (cache entries are model-scoped, and the
- * prefix must match byte for byte). We run it non-streaming with maxOutputTokens: 1
- * — the cache is written/refreshed during prefill regardless of output, so this
- * costs a cache read (~$0.11 warm) or write (~$2.12 cold) plus ~1 output token.
+ * lib/anthropic.ts, and the same assembleSystemPrompt() from lib/context.ts, rather
+ * than each declaring its own — so it refreshes the SAME cache entry every real turn
+ * reads (cache entries are model-scoped, and the prefix must match byte for byte).
+ * We run it non-streaming with maxOutputTokens: 1 — the cache is written/refreshed
+ * during prefill regardless of output, so this costs a cache read or write plus ~1
+ * output token.
+ *
+ * SHARDING: it warms the CORE block only (`assembleSystemPrompt([])`), which is the
+ * right target — core is ~67% of the prefix and is the one entry every conversation
+ * reads regardless of locale. It deliberately does NOT enumerate slices: warming six
+ * slices would pay six writes to save a per-area write that costs ~4-8% of a prefix.
+ * If that ever changes, it must go through assembleSystemPrompt() with the same
+ * canonical ordering, or the warmer writes an entry real turns never read.
  */
 export async function GET(req: Request) {
   const expected = process.env.WARM_TOKEN;
@@ -54,14 +57,9 @@ export async function GET(req: Request) {
   }
 
   try {
-    const systemText = assembleSystemPrompt();
     const { usage, providerMetadata } = await generateText({
       model: anthropic(MODEL),
-      system: {
-        role: "system",
-        content: systemText,
-        providerOptions: PREFIX_CACHE_CONTROL,
-      },
+      system: assembleSystemPrompt([]),
       messages: [{ role: "user", content: "warm" }],
       providerOptions: THINKING_OFF,
       maxOutputTokens: 1,

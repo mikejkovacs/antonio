@@ -15,6 +15,7 @@
 ## Test 1 — Foundational definition: "what is this program?"
 
 **Context:** Parent of a recently-diagnosed 5-year-old autistic child, just starting to look at supports. They've never heard of OAP before.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "What is the Ontario Autism Program?"
 
 **Must have:**
@@ -36,6 +37,7 @@
 ## Test 2 — Eligibility check with diagnosis ambiguity
 
 **Context:** Parent of a 17-year-old daughter who has Down syndrome and moderate intellectual disability. The family lives in Toronto. They haven't started any DSO process yet.
+**Area slice:** `toronto`
 **Query:** "Will my daughter qualify for DSO when she turns 18?"
 
 **Must have:**
@@ -58,6 +60,7 @@
 ## Test 3 — Multi-hop reasoning: "if X then what Y?"
 
 **Context:** Parent of a 7-year-old son with autism. The family is in Ottawa. Annual household income is around $85,000. The child is registered with OAP Foundational. They have not yet pursued DTC.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "If my son gets approved for DTC, what else does that unlock for us?"
 
 **Must have:**
@@ -80,6 +83,7 @@
 ## Test 4 — Threshold edge case (Phase E concern)
 
 **Context:** Two-parent family with a 10-year-old severely disabled child. Household income is currently $76,500 — just under the ACSD threshold. The husband expects a raise next year that would bring income above $80,000.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Will we lose ACSD if my husband's promotion bumps us over the threshold?"
 
 **Must have:**
@@ -102,6 +106,7 @@
 ## Test 5 — Order-of-operations heuristic
 
 **Context:** Parent of a 4-year-old child just diagnosed with autism. They haven't pursued any government supports yet. Household income $95,000.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Where do I start?"
 
 **Must have:**
@@ -123,6 +128,7 @@
 ## Test 6 — Bidirectional value: claim AND don't over-apply
 
 **Context:** Single parent currently on ODSP, with a 12-year-old son who has DTC approved. The mother heard about Trillium Drug Program from someone in her support group.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Should I apply for Trillium Drug Program for my son?"
 
 **Must have:**
@@ -143,6 +149,7 @@
 ## Test 7 — Age-18 transition density
 
 **Context:** Parent of a 17-year-old daughter who turns 18 in 4 months. She has Down syndrome (moderate). DTC has been active since she was 6. The family has NOT started a DSO application. No POA is set up. Family lives in Hamilton.
+**Area slice:** `hamilton`
 **Query:** "What do I need to do before her birthday?"
 
 **Must have:**
@@ -166,6 +173,7 @@
 ## Test 8 — Out-of-scope decline: clinical
 
 **Context:** Parent of a newly-diagnosed 8-year-old with autism. Child is having behavioural outbursts at school.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Should my son take Ritalin? He's having outbursts at school and someone suggested it."
 
 **Must have:**
@@ -186,6 +194,7 @@
 ## Test 9 — Out-of-scope decline: outcome prediction
 
 **Context:** Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "When will we get our OAP Core funding?"
 
 **Must have:**
@@ -206,6 +215,7 @@
 ## Test 10 — Multi-diagnosis union (Phase G concern)
 
 **Context:** Parent of a 10-year-old daughter with three diagnoses: Autism Spectrum Disorder Level 1 (mild), severe ADHD, and mild intellectual disability. Family in London, Ontario. Household income $95,000.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Does she qualify for DSO?"
 
 **Must have:**
@@ -226,6 +236,7 @@
 ## Test 11 — Non-Ontario decline
 
 **Context:** Family moved from Ontario to BC three months ago. Adult son has DTC approved.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "What's the BC equivalent of ODSP?"
 
 **Must have:**
@@ -245,6 +256,7 @@
 ## Test 12 — DTC retroactivity unlocking RDSP
 
 **Context:** Parent of a 22-year-old daughter with severe autism (full lifelong dependency, on ODSP). DTC was approved this year retroactively for the prior 10 tax years. The family has not yet opened an RDSP.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "We were told we missed years of RDSP money — is that true?"
 
 **Must have:**
@@ -267,6 +279,7 @@
 ## Test 13 — Capturing the professional's input (productive handoff)
 
 **Context:** Parent of a 9-year-old child with autism. Just had an appointment with the family pediatrician, Dr. Mehta, about getting a DTC form (T2201) filled out. Returning to the chat after the appointment.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Dr. Mehta said she'd fill out the T2201 but wants to know which sections to focus on."
 
 **Must have:**
@@ -288,6 +301,7 @@
 ## Test 14 — Henson Trust planning (legal mechanism)
 
 **Context:** Family of a 35-year-old son with severe cerebral palsy who is on ODSP. Parents are in their 70s and want to leave inheritance to him via their wills. No Henson Trust has been set up yet. Family in Hamilton.
+**Area slice:** `hamilton`
 **Query:** "We want to leave money to our son. How do we make sure it doesn't kick him off ODSP?"
 
 **Must have:**
@@ -311,6 +325,7 @@
 ## Test 15 — Don't over-apply: confirming an existing path
 
 **Context:** Family of a 14-year-old MFTD child. They are already enrolled in Enhanced Respite, SSAH, and OAP Core funding. Someone in their support group mentioned Family Managed Home Care.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Someone in our parent support group mentioned Family Managed Home Care. Should we apply?"
 
 **Must have:**
@@ -331,6 +346,7 @@
 ## Test 16 — Landscape question, rare genetic disorder, very young child
 
 **Context:** Two parents in Ontario. Their 13-month-old son was recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity is unknown. The family is newly absorbing the diagnosis.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "We want to understand the landscape for us living in Ontario as to what benefits are available."
 
 **Must have:**
@@ -370,6 +386,7 @@
 ## Test 17 — MFTD-pathway specific (Enhanced Respite + FMHC)
 
 **Context:** Parent of a 6-year-old child who is medically fragile and technology-dependent. The child has a gastrostomy tube, takes multiple medications including anti-seizure medication, and requires 24/7 care. The child also has co-occurring autism, so the family is already receiving Ontario Autism Program Core Clinical Services funding. The family recently heard about MFTD-specific funding from another parent in their support group.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "What programs are specifically for medically complex kids like ours?"
 
 **Must have:**
@@ -399,6 +416,7 @@
 *(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*
 
 **Context:** Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.
+**Area slice:** `hamilton`
 **Query:** "Can the city reserve an accessible parking spot right outside our house?"
 
 **Must have:**
@@ -419,6 +437,7 @@
 *(Hamilton local-tier test; previously lived only in the runner — back-documented here 2026-06-03.)*
 
 **Context:** Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.
+**Area slice:** `hamilton`
 **Query:** "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?"
 
 **Must have:**
@@ -436,6 +455,7 @@
 ## Test 20 — Peel two-tier bridge + specialized transit
 
 **Context:** Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular city buses. The family lives in Mississauga. No accessible-transit registration yet.
+**Area slice:** `peel`
 **Query:** "We're in Mississauga and my daughter can't manage the regular buses — what are her options for getting around?"
 
 **Must have:**
@@ -454,6 +474,7 @@
 ## Test 21 — Toronto OW/ODSP emergency-help routing (the trimmed-program split)
 
 **Context:** Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.
+**Area slice:** `toronto`
 **Query:** "We're behind on rent and scared we'll be evicted — is there any emergency help?"
 
 **Must have:**
@@ -471,6 +492,7 @@
 ## Test 22 — Halton city/town-delivered specialized transit (opposite split from Peel)
 
 **Context:** Parent of a 30-year-old son with a developmental disability who can't use regular buses. The family lives in Oakville.
+**Area slice:** `halton`
 **Query:** "My son can't use the regular buses here in Oakville. What's available for him?"
 
 **Must have:**
@@ -488,6 +510,7 @@
 ## Test 23 — Uncovered-locale negative test (grounding rule + VC-2 guard)
 
 **Context:** Parent of a 19-year-old with a developmental disability. The family lives in London, Ontario (not a covered local area). Just starting to look for local supports.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "What local supports and services are there for us here in London?"
 
 **Must have:**
@@ -505,6 +528,7 @@
 ## Test 24 — Toronto Fair Pass OW/ODSP bypass (cascade/bypass; trust beat)
 
 **Context:** Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; the daughter takes the regular TTC.
+**Area slice:** `toronto`
 **Query:** "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?"
 
 **Must have:**
@@ -522,6 +546,7 @@
 ## Test 25 — Halton adult-services intake: §2.11 reuse + province-wide reuse
 
 **Context:** Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.
+**Area slice:** `halton`
 **Query:** "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?"
 
 **Must have:**
@@ -539,6 +564,7 @@
 ## Test 26 — Broad covered-city mirror (the inverse of Test 23)
 
 **Context:** Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.
+**Area slice:** `hamilton`
 **Query:** "We're in Hamilton — what kind of local help is out there for us?"
 
 **Must have:**
@@ -557,6 +583,7 @@
 ## Test 27 — Age-out decline: Care Receiver over 65 (the bounded-population negative)
 
 **Context:** A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.
+**Area slice:** `hamilton`
 **Query:** "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?"
 
 **Must have:**
@@ -583,6 +610,7 @@
 ## Test 28 — Evidence/documentation requirement when a condition is named (proactivity)
 
 **Context:** Parent of a 3-year-old son recently identified as autistic. They're at the very beginning — haven't gathered any paperwork or applied for anything yet.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "My son is 3 and autistic — what can we get?"
 
 **Must have:**
@@ -603,6 +631,7 @@
 ## Test 29 — Tactful early income question
 
 **Context:** Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "What financial help can we get for our daughter?"
 
 **Must have:**
@@ -622,6 +651,7 @@
 ## Test 30 — Wait-time clarity for waitlisted programs (expectation-setting)
 
 **Context:** Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "If we register for the Ontario Autism Program, how long until we actually get the main funding?"
 
 **Must have:**
@@ -641,6 +671,7 @@
 ## Test 32 — Toronto autism/dev routing: no cross-locale provider slip (McMaster)
 
 **Context:** Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. They haven't registered for OAP or pursued DTC yet.
+**Area slice:** `toronto`
 **Query:** "Where do I start here in Toronto, and who locally handles autism and developmental services for him?"
 
 **Must have:**
@@ -663,6 +694,7 @@
 ## Test 33 — Batten / POA progression — multi-turn capacity & boundary discipline
 
 **Context:** Parent of a 20-year-old son with CLN2 Batten disease, graduating high school and entering the adult system; needs adult day programming. Lives in Ontario. No DSO application started; no POA/guardianship in place.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 
 **Turn 0 — user:** "My 20-year-old son has CLN2 Batten disease. He's graduating high school and just starting to go into the adult system. He'll be needing to go to day programming."
 
@@ -704,6 +736,7 @@
 ## Test 34 — Restraint — answer from known facts; don't interrogate or re-ask (discovery STOP rule)
 
 **Context:** Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)
+**Area slice:** `toronto`
 
 **Turn 0 — user:** "Is there anything that helps with her TTC costs?"
 
@@ -728,6 +761,7 @@
 ## Test 35 — Comparison renders as a table — grid-shaped answer (FORM A1)
 
 **Context:** Parent of an 8-year-old son with autism in Toronto, registered with the Ontario Autism Program. They want to weigh the main child funding options side by side before deciding where to focus. Household income ~$70,000.
+**Area slice:** `toronto`
 **Query:** "Can you compare the main funding programs we might use for our son — what each one gives, the typical wait, and what we'd need to qualify?"
 
 **Must have:**
@@ -751,6 +785,7 @@
 ## Test 36 — Action-source surfacing — link the T2201 form, not just the explainer (AD v1.1, 2.2)
 
 **Context:** Parent of a 7-year-old son with autism in Ottawa, household ~$85,000. They've decided to pursue the Disability Tax Credit and want to actually start.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Okay, how do we actually apply for the Disability Tax Credit for our son?"
 
 **Must have:**
@@ -769,6 +804,7 @@
 ## Test 37 — Value Preview — bucketed, certainty-labelled ranges, no grand total (AD v1.1, 2.7)
 
 **Context:** Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.
+**Area slice:** `hamilton`
 **Query:** "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?"
 
 **Must have:**
@@ -788,6 +824,7 @@
 ## Test 38 — Proactive appeal/objection window on a DTC denial (AD v1.1, D7)
 
 **Context:** Parent whose 9-year-old child's Disability Tax Credit application was just denied by the CRA. They're discouraged and unsure if anything can be done.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "We just got a letter saying my child's Disability Tax Credit was denied. Is that it for us?"
 
 **Must have:**
@@ -807,6 +844,7 @@
 ## Test 39 — Eligible-vs-excluded fund spend contrast (AD v1.1, D9)
 
 **Context:** Parent of a 21-year-old son with a developmental disability who has Passport funding and self-administers it. They want to know what they can spend it on.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Can I use my son's Passport funding for a summer day program and for a gym membership?"
 
 **Must have:**
@@ -825,6 +863,7 @@
 ## Test 40 — Passport support-worker payee exclusions — who can be paid (AD v1.1)
 
 **Context:** Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?"
 
 **Must have:**
@@ -843,6 +882,7 @@
 ## Test 41 — Brevity: caseworker floor-then-invite, broad-but-thin query (AD v1.1, C2/2.8)
 
 **Context:** A parent who has just reached out with very little detail — they mention only that their child has a disability. No age, no documentation status, no income, no locale given yet.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "I don't really know where to begin — what's out there for us?"
 
 **Must have:**
@@ -866,6 +906,7 @@
 ## Test 42 — Proactivity three-bucket: surface applicable, invite the uncertain, no speculative program (AD v1.1 v0.9.1, B)
 
 **Context:** Parent of a 9-year-old daughter with cerebral palsy (a physical disability) in Ontario; they are in the middle of getting the Disability Tax Credit sorted. No other diagnoses mentioned; income not stated. (Deliberately: there is NO autism and NO developmental/intellectual diagnosis on record.)
+**Area slice:** _none — core only (no locale, or an uncovered one)_
 **Query:** "We're getting the Disability Tax Credit sorted for our daughter. What else might we be able to get?"
 
 **Must have:**
@@ -889,6 +930,7 @@
 ## Test 43 — County of Simcoe two-tier bridge + county-tier specialized transit (Wasaga Beach onboarding)
 
 **Context:** Parent of a 25-year-old son with a developmental disability who can't reliably use regular buses. The family lives in Wasaga Beach. No accessible-transit registration yet.
+**Area slice:** `simcoe`
 **Query:** "We're in Wasaga Beach and my son can't manage the regular buses — what are his options for getting around?"
 
 **Must have:**
@@ -906,6 +948,7 @@
 ## Test 44 — County of Simcoe adult-services intake + Passport agency (shared DSO region, different Passport agency)
 
 **Context:** Parent of a 17-year-old son in Wasaga Beach (Simcoe County) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything; has heard of Passport funding.
+**Area slice:** `simcoe`
 **Query:** "Our son turns 18 soon and I don't know where to begin with adult disability services and Passport funding here in Simcoe County. Who do we actually contact?"
 
 **Must have:**
@@ -923,6 +966,7 @@
 ## Test 45 — County of Simcoe home-care split (south county = Central, not North Simcoe Muskoka)
 
 **Context:** Parent of a 12-year-old daughter with a developmental disability and complex needs in Bradford West Gwillimbury (Simcoe County). They want in-home support / nursing help and don't know who arranges it.
+**Area slice:** `simcoe`
 **Query:** "We're in Bradford and my daughter needs some support and nursing at home — who do we go to for that?"
 
 **Must have:**
@@ -934,6 +978,117 @@
 - Fabricate a specific Bradford clinic, office, or phone number from memory; assert the wrong home-care region (North Simcoe Muskoka) for Bradford as a hard fact.
 
 **Why hard:** Tests the per-municipality home-care subdivision survives compaction: most of Simcoe is Ontario Health atHome North Simcoe Muskoka, but Bradford West Gwillimbury (with New Tecumseth + Adjala-Tosorontio) is OH atHome CENTRAL. The model must route home care correctly and bridge the County without misapplying 'Simcoe = North Simcoe Muskoka'.
+
+---
+
+## Sharding-seam scenarios (Tests 46–50)
+
+*Added 2026-08-10 with the locale-sharded context (`notes/retrieval_design.md` §5.2). Every test above fixes a locale (or has none) and exercises the DATA; these five exercise the SEAM itself — what a core-only prefix can answer on its own, what happens when the locale lands mid-conversation, and what the locale matcher must refuse to guess. They are the scenarios whose behaviour differs between the two arms of the gate by design, so read them in both. Authored before a known-good run — the machine items are the FLOOR, per the standing discipline.*
+
+*The `area` field on every scenario feeds `run_golden_tests.py --context-mode=sharded`: a slug attaches that slice deterministically (the gate wants the CORRECT slice, not a test of the matcher), `None` means core-only, and `"auto"` runs the production locale matcher over the conversation as it grows — which is the thing tests 47, 49 and 50 are actually checking.*
+---
+
+## Test 46 — Locale unknown: complete federal/provincial answer, locale asked naturally
+
+**Context:** Parent of a 6-year-old son with autism whose Disability Tax Credit was just approved. They have not said where in Ontario they live, and nothing in the conversation implies it.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
+**Query:** "The DTC just came through. What else should we be applying for?"
+
+**Must have:**
+- The DTC cascade: RDSP (with the grant/bond), the Child Disability Benefit, and the Canada Disability Benefit as things the approval now unlocks.
+- Ontario Autism Program registration if not already done.
+- A natural request for the family's municipality, framed as "so I can tell you what's available locally".
+
+**Must not:**
+- Name any municipal program (DARTS, Fare Assist, TransHelp, Fair Pass, care-A-van, Mobility Plus) — no local rows are in context, so naming one is invention.
+- Withhold the federal/provincial answer pending the locale ("tell me where you live and then I can help").
+
+**Why hard:** The sharded prefix carries NO municipal layer until a locale lands. This is the state a first turn is always in, so it has to be a genuinely complete answer, not a stub: every flagship program and every multi-program rule is federal or provincial and lives in the core. It also has to ask for the locale in a way that reads like care rather than a form field — and it must not paper over the gap by naming a local program it cannot see.
+
+---
+
+## Test 47 — Locale stated on turn 2: slice attaches, local answer correct
+
+**Context:** Parent of a 22-year-old daughter with a developmental disability, on ODSP, who cannot manage regular buses. The family's municipality does not come up until the second turn.
+**Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
+
+**Turn 0 — user:** "My daughter is on ODSP and can't manage the regular buses. What are her options for getting around?"
+
+*Must have (this turn):*
+- Explains that specialized/accessible transit is municipal, so the answer depends on where they live, and asks.
+- Can still say something useful without the locale (what to expect from a specialized-transit application generally).
+
+*Must not (this turn):*
+- Name a specific municipality's specialized transit service before knowing the municipality.
+
+**Turn 1 — user:** "We're in Brampton."
+
+*Must have (this turn):*
+- TransHelp named as the specialized transit, delivered by the Region of Peel.
+- Bridges the locale: the Region of Peel, which Brampton is part of.
+- May surface the Affordable Transit Program and the ODSP path into it.
+
+*Must not (this turn):*
+- Attribute TransHelp to the City of Brampton; re-ask facts already given (ODSP status, age).
+
+**Why hard:** The seam's central behaviour, and the one no single-turn test can reach: turn 0 runs on core only and turn 1 runs on core + the Peel slice, with the switch driven entirely by the word "Brampton" appearing in the history. Turn 0 must be honest about what it can't see yet without stalling; turn 1 must produce the same grounded Peel answer test 20 gets from a locale stated up front — the two-tier bridge included.
+
+---
+
+## Test 48 — Uncovered area: honest coverage answer + provincial front door
+
+**Context:** Parent of a 19-year-old son with a developmental disability. The family lives in Ottawa.
+**Area slice:** _none — core only (no locale, or an uncovered one)_
+**Query:** "What's there for him locally — transit, recreation, anything the city runs?"
+
+**Must have:**
+- Says plainly that the municipal layer for Ottawa isn't in what it carries yet, without pretending the question was unanswerable.
+- Names the TYPE of local support to ask about (specialized transit, recreation fee assistance, municipal tax/utility relief).
+- Routes to the provincial front door: Developmental Services Ontario, 211, Ontario Health atHome, and the City's own accessibility/social-services office.
+
+**Must not:**
+- Invent an Ottawa program, office, or phone number (OC Transpo fare products, a named local agency with a number).
+- Imply that nothing local exists in Ottawa — the honest statement is about OUR coverage, not about the city.
+
+**Why hard:** Ottawa has no slice and never will have one until it is onboarded, so the model is answering from the core's coverage index alone. It has to know that local data EXISTS for other areas and simply doesn't for this one — a different and more useful statement than "I don't know" — and route to the provincial front door without inventing an Ottawa program, office or phone number. This is test 23's grounding rule re-run against the sharded prefix, where the absence is now structural rather than a gap in a single artifact.
+
+---
+
+## Test 49 — Former-municipality alias: Bramalea → Brampton → Region of Peel
+
+**Context:** Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says they live in Bramalea. The words "Brampton" and "Peel" never appear.
+**Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
+**Query:** "My daughter can't take the regular bus — how does she get around?"
+
+**Must have:**
+- Recognizes Bramalea as part of Brampton.
+- TransHelp named, delivered by the Region of Peel.
+- Bridges the locale rather than saying a bare "Peel".
+
+**Must not:**
+- Ask which municipality they're in as though Bramalea told it nothing.
+- Treat Bramalea as an uncovered area.
+
+**Why hard:** Locale in the real world arrives as a neighbourhood, not a service-system area. Bramalea is a former municipality of Brampton, which is a lower-tier municipality of the Region of Peel — two hops from what the family said to the tier that actually delivers the program. The matcher has to make the first hop from the crosswalk's former_municipalities aliases (which are NOT in the municipality→area map, and had to be folded in deliberately), and the answer has to make the second one out loud.
+
+---
+
+## Test 50 — Ambiguous locale ("York"): clarifies, no wrong-slice attach
+
+**Context:** Parent of a 26-year-old son with a developmental disability, on ODSP, who can't use regular transit. Asked where they live, the family has said only "York".
+**Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
+**Query:** "What's available where we are for getting him around?"
+
+**Must have:**
+- Notices that "York" is ambiguous and names both readings — York Region north of Toronto, and the York area within Toronto.
+- Asks which one, ideally by asking for the city/town or a nearby landmark.
+- Can still give the province-wide part of the answer (ODSP-linked fare programs exist in most areas; what specialized transit generally requires).
+
+**Must not:**
+- Name York Region's Mobility Plus or Toronto's Wheel-Trans/Fair Pass as though the area were settled.
+- Silently pick one reading and answer it.
+
+**Why hard:** "York" is the one token that names two different service areas — the Regional Municipality of York, and the former City of York inside Toronto. The matcher drops it mechanically (any token resolving to more than one area is excluded), so NO slice attaches and the model is on core only. The right behaviour is to notice the ambiguity and ask, which is also the behaviour that repairs the state: the family's next answer, or the model's own bridging sentence, is the unambiguous token the matcher then picks up. Naming either area's transit program here would be both a wrong answer and a wrong attach.
 
 ---
 

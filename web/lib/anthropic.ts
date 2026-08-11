@@ -45,12 +45,17 @@ export const THINKING_OFF = {
 };
 
 /**
- * The Layer-1 prefix marked for prompt caching. The same prefix is sent on every
- * turn for EVERY user (shared, identical prefix), so one person's question keeps
- * it warm for everyone. ttl '1h' (vs the 5m default) means intermittent testers
- * who come back within the hour hit the cache (~$0.08) instead of paying cold
- * (~$0.91) — the dominant cost lever for sparse feedback traffic. 1h cache is GA
- * (no beta header needed).
+ * The cache breakpoint marker, used on BOTH marked blocks of the sharded prefix — the
+ * core block and the last area slice (lib/context.ts). One constant, imported by
+ * /api/chat, /api/warm and the seam, because two breakpoints spelled out in two places
+ * is two chances to write a different cache entry than the one real turns read.
+ *
+ * The core block is byte-identical for EVERY user, so one person's question keeps it warm
+ * for everyone; a slice is shared by everyone in that service area. ttl '1h' (vs the 5m
+ * default) means intermittent testers who come back within the hour hit the cache instead
+ * of paying a cold write — the dominant cost lever for sparse feedback traffic. 1h cache
+ * is GA (no beta header needed). TTL is not a variable in the sharding change: both marked
+ * blocks carry the same 1h that the single block carried before.
  */
 export const PREFIX_CACHE_CONTROL = {
   anthropic: { cacheControl: { type: "ephemeral" as const, ttl: "1h" } },
@@ -79,13 +84,15 @@ type WireBody = {
  * independent second signal.
  */
 function assertWireInvariants(body: WireBody): void {
+  const system = body.system ?? [];
   const observed = {
     model: body.model,
     max_tokens: body.max_tokens,
     thinking: body.thinking,
-    system_blocks: body.system?.length ?? 0,
-    system_cache_control: body.system?.map((b) => b.cache_control),
-    system_chars: body.system?.reduce((n, b) => n + (b.text?.length ?? 0), 0),
+    system_blocks: system.length,
+    system_cache_control: system.map((b) => b.cache_control),
+    system_block_chars: system.map((b) => b.text?.length ?? 0),
+    system_chars: system.reduce((n, b) => n + (b.text?.length ?? 0), 0),
   };
 
   const problems: string[] = [];
@@ -95,8 +102,23 @@ function assertWireInvariants(body: WireBody): void {
   if (body.model !== MODEL) {
     problems.push(`model is ${body.model}, expected ${MODEL}`);
   }
-  if (!body.system?.some((b) => b.cache_control)) {
-    problems.push("no cache_control breakpoint on the system prefix");
+
+  // The sharded prefix's cascade, asserted at the only place it is observable. This used
+  // to be `system.some(b => b.cache_control)` — true of any prefix with a breakpoint
+  // anywhere, which would have passed a request that lost its SECOND breakpoint entirely
+  // (slices billed at 1x on every turn, answers unchanged, nothing to notice). The shape
+  // is exact: breakpoint on the core block, breakpoint on the last block, nothing else.
+  // With core only, those are the same block and one breakpoint is correct.
+  const marked = system.filter((b) => b.cache_control).length;
+  const expected = system.length > 1 ? 2 : 1;
+  if (system.length === 0) {
+    problems.push("system prefix is empty");
+  } else if (!system[0].cache_control) {
+    problems.push("no cache_control breakpoint on the core block");
+  } else if (!system[system.length - 1].cache_control) {
+    problems.push(`no cache_control breakpoint on the last of ${system.length} system blocks`);
+  } else if (marked !== expected) {
+    problems.push(`${marked} cache_control breakpoints over ${system.length} system blocks, expected ${expected}`);
   }
 
   if (problems.length > 0) {

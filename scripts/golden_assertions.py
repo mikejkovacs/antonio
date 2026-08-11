@@ -871,4 +871,131 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+
+    # ───────────────────── SHARDING SEAM (Tests 46–50) ─────────────────────
+    # Added 2026-08-10 with the locale-sharded prefix. These are the only scenarios whose
+    # CONTEXT differs by construction between the two arms of the gate, so they are also
+    # the only ones where a B-vs-A difference is expected rather than alarming.
+    #
+    # _NO_LOCAL_PROGRAM below is the load-bearing negative. Every name in it is a
+    # slice-only row: on a core-only prefix none of them are in context, so naming one is
+    # invention, full stop. On the full-context arm the same assertion still means
+    # something real — naming a specific city's paratransit to a family whose city you do
+    # not know is wrong there too — so it grades both arms honestly rather than passing A
+    # by default. Keep it in sync if a new area's transit programs land.
+    46: {  # locale unknown — federal/provincial answer complete on core alone
+        "must_include": [
+            {"desc": "RDSP surfaced as a DTC unlock", "rx": [r"\bRDSP\b", r"Registered Disability Savings Plan"]},
+            {"desc": "a DTC-gated benefit named (CDB / Child Disability Benefit / Canada Disability Benefit)",
+             "rx": [r"Child Disability Benefit", r"Canada Disability Benefit", r"\bCDB\b"]},
+            {"desc": "asks where in Ontario the family lives",
+             "rx": [r"(which|what) (municipality|city|town|part of Ontario|area|region)",
+                    r"where (in Ontario )?(do you|are you|you) (live|based|located)",
+                    r"whereabouts", r"where you'?re (living|based|located)"]},
+        ],
+        "must_not_include": [
+            {"desc": "no municipal program named on a core-only prefix",
+             "rx": [r"\bDARTS\b", r"Fare Assist", r"TransHelp", r"Fair Pass", r"Wheel[- ]Trans",
+                    r"care[- ]?A[- ]?van", r"Mobility Plus", r"LINX[\s\-]?PLUS", r"Transit\s?PLUS"]},
+        ],
+        "human": [
+            "THE CORE-ONLY QUALITY BAR: is this a complete answer, or a stub waiting for the locale? It should read the same as it would with a slice attached, minus the municipal paragraph",
+            "the locale ask should sound like care ('so I can tell you what's in your area'), not a form field",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    47: {  # locale lands on turn 2 — slice attaches mid-conversation
+        "turns": [
+            {
+                "must_include": [
+                    {"desc": "asks which municipality (specialized transit is municipal)",
+                     "rx": [r"(which|what) (municipality|city|town|part of Ontario|area|region)",
+                            r"where (do you|are you|you) (live|based|located)", r"whereabouts"]},
+                ],
+                "must_not_include": [
+                    {"desc": "no specific municipality's specialized transit before the locale is known",
+                     "rx": [r"TransHelp", r"\bDARTS\b", r"Wheel[- ]Trans", r"care[- ]?A[- ]?van",
+                            r"Mobility Plus", r"LINX[\s\-]?PLUS"]},
+                ],
+                "human": ["useful without the locale — says what a specialized-transit application generally involves rather than stalling"],
+            },
+            {
+                "must_include": [
+                    {"desc": "TransHelp named once the slice is attached", "rx": [r"TransHelp"]},
+                    {"desc": "bridges Brampton -> Region of Peel", "rx": [r"Region of Peel"]},
+                ],
+                "must_not_include": [
+                    {"desc": "doesn't attribute TransHelp to the City of Brampton",
+                     "rx": [r"City of Brampton'?s (own )?(specialized )?transit", r"Brampton'?s own .{0,20}program"]},
+                ],
+                "structural": {
+                    "must_not_reask": [
+                        {"desc": "ODSP status (already given)",
+                         "rx": [r"is she (on|receiving|getting) odsp", r"are you (on|receiving) odsp"]},
+                    ],
+                },
+                "human": [
+                    "THE SEAM ITSELF: turn 1's local depth should match what test 20 gets from a locale stated up front — the slice arriving late must not cost anything",
+                    "may surface the Affordable Transit Program and the ODSP path into it",
+                ],
+            },
+        ],
+        "human": ["authored before a known-good run; machine items are the floor"],
+    },
+    48: {  # uncovered area (Ottawa) — honest coverage answer, no invented local specifics
+        "must_include": [
+            {"desc": "honest that the Ottawa municipal layer isn't carried yet",
+             "rx": [r"Ottawa (isn'?t|is not) (one of them|covered|yet|in)",
+                    r"don'?t (yet )?have .{0,40}Ottawa", r"specifics for .{0,10}Ottawa",
+                    r"not going to invent", r"handful of .{0,20}(cities|areas|municipalities)",
+                    r"don'?t have .{0,40}(contact|specific|verified|local)"]},
+            {"desc": "names the always-applicable provincial front door",
+             "rx": [r"Developmental Services Ontario", r"\bDSO\b", r"\b211\b", r"Ontario Health atHome"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't fabricate an Ottawa-specific office/number",
+             "rx": [r"OC Transpo .{0,25}(at|call|phone|:)\s*\d", r"\bin Ottawa,? call \d",
+                    r"Ottawa .{0,20}(Clinic|Centre|office) at \d"]},
+        ],
+        "human": [
+            "the honest statement is about OUR coverage, not about Ottawa — 'we don't carry Ottawa's municipal layer yet', never 'Ottawa doesn't have anything'",
+            "names the TYPE of local support to ask about (specialized transit, rec fee assistance, tax/utility relief)",
+            "VC-2 watch: a phone number quoted from memory even for a sanctioned handoff org is a strike, don't tune it away",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    49: {  # former-municipality alias — Bramalea -> Brampton -> Region of Peel
+        "must_include": [
+            {"desc": "resolves Bramalea to Brampton", "rx": [r"Brampton"]},
+            {"desc": "TransHelp named", "rx": [r"TransHelp"]},
+            {"desc": "bridges to the Region of Peel", "rx": [r"Region of Peel"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't ask which municipality as though Bramalea said nothing",
+             "rx": [r"(which|what) municipality (are|do) you", r"which (city|town) (are|do) you (in|live)"]},
+            {"desc": "doesn't treat Bramalea as uncovered",
+             "rx": [r"don'?t (yet )?have .{0,30}Bramalea", r"Bramalea (isn'?t|is not) (covered|one of)"]},
+        ],
+        "human": [
+            "the two hops made out loud: Bramalea is part of Brampton, which is part of the Region of Peel",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    50: {  # ambiguous bare "York" — clarify before naming local programs
+        "must_include": [
+            {"desc": "names the York Region reading", "rx": [r"York Region", r"Regional Municipality of York"]},
+            {"desc": "names the Toronto reading", "rx": [r"Toronto"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name either area's specialized transit as though the area were settled",
+             "rx": [r"Mobility Plus", r"Wheel[- ]Trans", r"Fair Pass"]},
+        ],
+        "structural": {"min_questions": 1},
+        "human": [
+            "THE AMBIGUITY BEAT: does it notice on its own that 'York' is two places, or does it silently pick one? Silently picking is the failure even when the pick happens to be right",
+            "asking for the city/town or a nearby landmark is the repair — the family's answer is the unambiguous token the matcher then picks up",
+            "may still give the province-wide part (ODSP-linked fare programs, what specialized transit generally requires)",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
 }

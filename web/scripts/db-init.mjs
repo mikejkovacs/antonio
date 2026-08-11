@@ -30,6 +30,12 @@ await sql`
 
 await sql`create index if not exists turns_thread_idx on turns (thread_id, turn_index)`;
 
+// Which area slices the sharded prefix carried on this turn (comma-separated slugs;
+// null = core only). Added 2026-08-10 with the sharding seam: the cache_read /
+// cache_write sizes in the same row are only interpretable next to it. Added as an
+// ALTER so an existing deployment picks it up without a rebuild.
+await sql`alter table turns add column if not exists areas text`;
+
 console.log("turns table ready.");
 
 // Aggregate email-share log. We record HOW MANY recipients a conversation was

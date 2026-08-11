@@ -1,0 +1,111 @@
+{
+  "_comment": "Shared fixtures for the locale matcher. Run by scripts/check_locale_parity.py, which executes BOTH implementations (scripts/locale_match.py and web/lib/locale.ts) over this file and fails on any divergence in expectation OR between the two. Expectations are in canonical slice order.",
+
+  "text_cases": [
+    {"name": "former municipality — Bramalea", "text": "We live in Bramalea.", "expect": ["peel"]},
+    {"name": "former municipality — Stayner", "text": "We're in Stayner.", "expect": ["simcoe"]},
+    {"name": "separated city — Barrie routes to the County of Simcoe", "text": "My son lives in Barrie.", "expect": ["simcoe"]},
+    {"name": "bare York is ambiguous — never attaches", "text": "We're in York.", "expect": []},
+    {"name": "York Region is unambiguous", "text": "We're in York Region.", "expect": ["york"]},
+    {"name": "Regional Municipality of York", "text": "The Regional Municipality of York sent us a letter.", "expect": ["york"]},
+    {"name": "the assistant's locale bridge", "text": "Mississauga — part of the Region of Peel — runs TransHelp.", "expect": ["peel"]},
+    {"name": "no locale at all", "text": "My daughter was just diagnosed with autism. Where do I start?", "expect": []},
+    {"name": "uncovered area names nothing", "text": "We live in Ottawa.", "expect": []},
+    {"name": "single-tier city", "text": "We're in Hamilton.", "expect": ["hamilton"]},
+    {"name": "Toronto former municipality — Scarborough", "text": "We're in Scarborough.", "expect": ["toronto"]},
+    {"name": "East York is Toronto, not York Region", "text": "We're in East York.", "expect": ["toronto"]},
+    {"name": "hyphenated municipality", "text": "We live in Whitchurch-Stouffville.", "expect": ["york"]},
+    {"name": "hyphen written as a space", "text": "We live in Whitchurch Stouffville.", "expect": ["york"]},
+    {"name": "apostrophe dropped by the user", "text": "We're near Jacksons Point.", "expect": ["york"]},
+    {"name": "apostrophe written", "text": "We're near Jackson's Point.", "expect": ["york"]},
+    {"name": "case insensitive", "text": "WASAGA BEACH", "expect": ["simcoe"]},
+    {"name": "longest match wins — Churchill Meadows is Peel, not Innisfil", "text": "We're in Churchill Meadows.", "expect": ["peel"]},
+    {"name": "risky bare alias — Maple does not fire on prose", "text": "She loves maple syrup on her pancakes.", "expect": []},
+    {"name": "risky bare alias — Tiny does not fire on prose", "text": "There's a tiny chance he qualifies.", "expect": []},
+    {"name": "risky bare alias — King does not fire on prose", "text": "We're on King Street.", "expect": []},
+    {"name": "qualified form rescues a risky bare alias", "text": "We're in King City.", "expect": ["york"]},
+    {"name": "qualified form rescues an ambiguous alias", "text": "We live in Clearview Township.", "expect": ["simcoe"]},
+    {"name": "word boundary — Yorkville is not York", "text": "We're in Yorkville.", "expect": []},
+    {"name": "two areas in one sentence", "text": "He lives in Hamilton, I'm in Burlington.", "expect": ["hamilton", "halton"]},
+    {"name": "bare area short name — Peel", "text": "Does Peel have anything for transit?", "expect": ["peel"]},
+    {"name": "County of Simcoe", "text": "We deal with the County of Simcoe.", "expect": ["simcoe"]},
+    {"name": "coverage enumeration names every area", "text": "Hamilton, Toronto, the Region of Peel, the Region of Halton, York Region and the County of Simcoe.", "expect": ["hamilton", "toronto", "peel", "halton", "york", "simcoe"]}
+  ],
+
+  "conversation_cases": [
+    {
+      "name": "locale unknown throughout",
+      "turns": [
+        {"role": "user", "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"},
+        {"role": "assistant", "content": "Start with the Disability Tax Credit and register for the Ontario Autism Program. Which municipality are you in?"}
+      ],
+      "expect": []
+    },
+    {
+      "name": "locale stated on turn 2 attaches mid-conversation",
+      "turns": [
+        {"role": "user", "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"},
+        {"role": "assistant", "content": "Start with the Disability Tax Credit. Which municipality are you in?"},
+        {"role": "user", "content": "Brampton."}
+      ],
+      "expect": ["peel"]
+    },
+    {
+      "name": "assistant bridge resolves a user's ambiguous token",
+      "turns": [
+        {"role": "user", "content": "We're in York."},
+        {"role": "assistant", "content": "Do you mean York Region, north of Toronto?"}
+      ],
+      "expect": []
+    },
+    {
+      "name": "assistant bridge naming exactly one area does attach",
+      "turns": [
+        {"role": "user", "content": "We're in Stouffville."},
+        {"role": "assistant", "content": "Whitchurch-Stouffville is part of the Regional Municipality of York, which runs Mobility Plus."}
+      ],
+      "expect": ["york"]
+    },
+    {
+      "name": "assistant enumeration of the coverage index attaches nothing",
+      "turns": [
+        {"role": "user", "content": "Which areas do you have local information for?"},
+        {"role": "assistant", "content": "Local coverage today: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton, the Regional Municipality of York and the County of Simcoe."}
+      ],
+      "expect": []
+    },
+    {
+      "name": "a user enumeration is authoritative — the user, not the boilerplate",
+      "turns": [
+        {"role": "user", "content": "My mother is in Oakville and my brother is in Mississauga. Can they both get help?"}
+      ],
+      "expect": ["peel", "halton"]
+    },
+    {
+      "name": "monotone — an assistant enumeration cannot remove an attached slice",
+      "turns": [
+        {"role": "user", "content": "We're in Brampton."},
+        {"role": "assistant", "content": "The Region of Peel runs TransHelp."},
+        {"role": "user", "content": "Do you cover anywhere else?"},
+        {"role": "assistant", "content": "Yes — Hamilton, Toronto, the Region of Halton, York Region and the County of Simcoe as well."}
+      ],
+      "expect": ["peel"]
+    },
+    {
+      "name": "family context in the harness turn-0 wrapper",
+      "turns": [
+        {"role": "user", "content": "[Family context: Parent of a 25-year-old son with a developmental disability in Wasaga Beach (Simcoe County).]\n\nUser asks: how does he get around?"}
+      ],
+      "expect": ["simcoe"]
+    },
+    {
+      "name": "a genuine locale switch adds the new area, keeps the old",
+      "turns": [
+        {"role": "user", "content": "We're in Milton."},
+        {"role": "assistant", "content": "The Region of Halton delivers those."},
+        {"role": "user", "content": "Actually we're moving to Hamilton next month — would we get more there?"}
+      ],
+      "expect": ["hamilton", "halton"]
+    }
+  ]
+}

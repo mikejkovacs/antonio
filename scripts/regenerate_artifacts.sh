@@ -7,28 +7,35 @@
 #     views/program_requirements_matrix.csv   (build_views.py)
 #     views/requirement_evidence_matrix.csv   (build_views.py)
 #     alpha_context_compact.txt               (build_alpha_context.py --mode=compact)
-#     web/prompt/alpha_context_compact.txt     (copy of the above — what the web app consumes)
-#     web/prompt/prompt_version.txt           (the live prompt version, for the Neon turn log)
 #     alpha_context_full.txt                  (build_alpha_context.py --mode=full)
 #     alpha_context_core.txt                  (build_alpha_context.py --mode=core)
 #     alpha_context_slice_<area>.txt          (build_alpha_context.py --mode=slices)
-#     web/prompt/ copies of the core + slices  (what the sharded seam will consume)
+#     web/prompt/ copies of the core + slices  (what the sharded seam serves)
+#     web/prompt/locale_matcher.json          (build_locale_matcher.py — which slice to attach)
+#     web/prompt/prompt_version.txt           (the live prompt version, for the Neon turn log)
+#
+# alpha_context_compact.txt stays generated and committed at the ROOT — it is the golden
+# suite's full-context arm and the base of check_shard_reconstruction.py — but it is no
+# longer copied into web/, because nothing there reads it since the seam landed.
 set -e
 cd "$(dirname "$0")/.."
 
 python3 scripts/build_views.py >/dev/null
 python3 scripts/build_alpha_context.py --mode=compact > alpha_context_compact.txt
-cp alpha_context_compact.txt web/prompt/alpha_context_compact.txt
 python3 scripts/build_alpha_context.py --mode=full > alpha_context_full.txt
 
 # Sharded artifacts: the shared core + one slice per service area (retrieval_design.md §4.1).
-# STORE-ONLY until the seam lands — nothing serves these yet, so they carry no golden gate
-# (memory: store-only-vs-served-gate). The compact artifact above must stay byte-identical.
+# THESE ARE THE SERVED BYTES since the seam landed — any change here is golden-gated
+# (memory: store-only-vs-served-gate).
 python3 scripts/build_alpha_context.py --mode=core > alpha_context_core.txt
 python3 scripts/build_alpha_context.py --mode=slices --outdir .
-rm -f web/prompt/alpha_context_slice_*.txt
-cp alpha_context_core.txt web/prompt/alpha_context_core.txt
-cp alpha_context_slice_*.txt web/prompt/
+rm -f web/prompt/alpha_context_compact.txt
+node web/scripts/sync-prompt.mjs
+
+# The locale matcher table: which written forms of a place name attach which slice. Derived
+# from geography_crosswalk through shard_classify — the SAME module that decides where a row
+# renders — so the matcher and the classifier cannot disagree about what "Bramalea" means.
+python3 scripts/build_locale_matcher.py
 
 # Recall-by-construction proof: core + slices reconstruct the compact artifact exactly (zero
 # rows lost, invented or duplicated) AND every row sits in the area its own fields put it in.
@@ -55,4 +62,10 @@ PY
 # (memory: prompt-coverage-sync — the silent partial-update miss that shipped York one unit behind.)
 python3 scripts/check_coverage_sync.py
 
-echo "Regenerated: views/*.csv, alpha_context_compact.txt, web/prompt/alpha_context_compact.txt, web/prompt/prompt_version.txt, alpha_context_full.txt, alpha_context_core.txt, alpha_context_slice_*.txt (+ web/prompt/ copies)"
+# The locale matcher exists twice — web/lib/locale.ts serves, scripts/locale_match.py picks
+# the slice for the golden gate's sharded arm. Both are run over the same fixtures here so a
+# divergence surfaces at build time rather than as a clean-looking gate on a system nobody
+# ships. Needs web/node_modules; it fails rather than skipping if that is missing.
+python3 scripts/check_locale_parity.py
+
+echo "Regenerated: views/*.csv, alpha_context_{compact,full,core}.txt, alpha_context_slice_*.txt, web/prompt/ (core + slices + locale_matcher.json + prompt_version.txt)"

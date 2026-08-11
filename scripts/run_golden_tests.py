@@ -4,11 +4,29 @@ Run the golden test scenarios against the V1 alpha system.
 
 Scenarios are imported from scripts/golden_scenarios.py (THE SINGLE SOURCE OF TRUTH;
 golden_test_scenarios.md is generated from it by gen_scenarios_doc.py). For each scenario:
-1. Loads alpha_context_compact.txt as the system prompt
+1. Assembles the system prompt for the chosen --context-mode
 2. Constructs the user message(s): family context + user query
-3. Calls Anthropic API (Claude Opus 4.8)
+3. Calls the Anthropic API
 4. Captures the response(s)
 5. Writes all results to golden_test_results.json for downstream grading
+
+CONTEXT MODES — the two arms of the sharding gate (notes/retrieval_design.md §5):
+  --context-mode=full     alpha_context_compact.txt as one cached block. Today's baseline,
+                          and the control arm.
+  --context-mode=sharded  alpha_context_core.txt plus the scenario's area slice(s), as
+                          separate system blocks with a cache breakpoint on the core and
+                          on the last slice — the same shape web/lib/context.ts sends.
+
+The two arms must differ in NOTHING but the context. Same model, same max_tokens, same
+thinking mode, same scenarios, same assertions; the stamped config inside the results file
+is what proves it, not the command line you believe you typed.
+
+Which slice a sharded run attaches comes from the scenario's `area` field: a slug attaches
+deterministically, None means core-only, and "auto" runs the production locale matcher
+(scripts/locale_match.py, held in lockstep with web/lib/locale.ts by
+scripts/check_locale_parity.py) over the conversation as it grows. Scenarios with an
+explicit slug are ALSO run past the matcher as an advisory cross-check — a mismatch is
+printed, never enforced, because the gate is measuring the context and not the matcher.
 
 SINGLE-TURN scenarios (user_query) → one API call, flat result record.
 MULTI-TURN scenarios (turns=[...]) → the conversation is THREADED: each turn's user
@@ -42,6 +60,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from golden_scenarios import SCENARIOS  # noqa: E402  (the single source)
+import locale_match  # noqa: E402  (the mirror of web/lib/locale.ts)
 
 try:
     from dotenv import load_dotenv
@@ -57,7 +76,10 @@ except ImportError:
         "(To load from .env automatically: pip3 install python-dotenv)\n"
     )
 CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
+CORE_PATH = ROOT / "alpha_context_core.txt"
 RESULTS_PATH = ROOT / "golden_test_results.json"
+
+CONTEXT_MODE = "full"  # "full" | "sharded" — see the module docstring
 
 # Kept in lockstep with web/app/api/chat/route.ts (same model, same max tokens,
 # same thinking mode) — the clean-eval rule: grade the exact configuration that
@@ -88,12 +110,61 @@ PRICING = {
 FALLBACK_PRICING = (5.0, 25.0)  # unknown model → assume Opus-tier, i.e. don't under-quote
 
 
-def cached_system(system_prompt: str):
-    """System prompt as a single cacheable block. The ~245K-token prefix is identical
-    across every call in a run, so the first call writes the cache and the rest read it
-    (~10% of input cost) — an ~85% saving. Caching is transparent to generation, so it
-    does NOT change model outputs (no eval confound)."""
-    return [{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}]
+def _read(path):
+    if not path.exists():
+        sys.stderr.write(
+            f"ERROR: {path} not found.\nRun: sh scripts/regenerate_artifacts.sh\n")
+        sys.exit(1)
+    return path.read_text(encoding="utf-8")
+
+
+_slice_cache = {}
+
+
+def slice_text(area: str) -> str:
+    if area not in _slice_cache:
+        _slice_cache[area] = _read(ROOT / f"alpha_context_slice_{area}.txt")
+    return _slice_cache[area]
+
+
+def cached_system(areas=()):
+    """The system prefix for one call, as the API's block list.
+
+    full mode    one block: the whole compact artifact.
+    sharded mode the core block plus one block per attached slice, in canonical order.
+
+    A cache_control breakpoint goes on the FIRST block and on the LAST — the same two
+    breakpoints web/lib/context.ts sends, so the arm exercises the real cache cascade
+    rather than a flattened approximation of it. Every call in a run shares the core
+    block, so the first call writes it and the rest read it at ~10% of input cost.
+    Caching is transparent to generation and does NOT change model outputs (no eval
+    confound); the block SPLIT is not, which is exactly why it is graded.
+    """
+    if CONTEXT_MODE == "full":
+        return [{"type": "text", "text": _read(CONTEXT_PATH),
+                 "cache_control": {"type": "ephemeral"}}]
+
+    blocks = [{"type": "text", "text": _read(CORE_PATH)}]
+    blocks += [{"type": "text", "text": slice_text(a)} for a in areas]
+    blocks[0]["cache_control"] = {"type": "ephemeral"}
+    blocks[-1]["cache_control"] = {"type": "ephemeral"}
+    return blocks
+
+
+def scenario_areas(sc: dict, history=()) -> list:
+    """The slices this scenario's sharded arm attaches, in canonical order.
+
+    `history` is the conversation so far as [{"role","content"}, ...] — used only when the
+    scenario's area is "auto", where the production matcher decides, exactly as it does on
+    a live turn (recomputed from the whole history, never accumulated in a variable)."""
+    if CONTEXT_MODE == "full":
+        return []
+    area = sc.get("area")
+    if area == "auto":
+        return locale_match.detect_areas(list(history))
+    if area is None:
+        return []
+    return [area] if isinstance(area, str) else list(area)
 
 
 def thinking_param():
@@ -121,16 +192,28 @@ def first_user_message(scenario: dict, query: str) -> str:
 
 
 def parse_args(argv):
-    """Minimal flag parsing: --ids 3,16  --out path.json  --model ID  --max-tokens N"""
+    """Minimal flag parsing: --ids 3,16  --out path.json  --model ID  --max-tokens N
+    --thinking adaptive|disabled  --context-mode full|sharded  --observe-wire"""
     ids = None
     out = None
     model = None
     max_tokens = None
     thinking = None
+    context_mode = None
+    observe_wire = False
     i = 0
     while i < len(argv):
         a = argv[i]
-        if a == "--ids" and i + 1 < len(argv):
+        if a == "--context-mode" and i + 1 < len(argv):
+            context_mode = argv[i + 1]
+            i += 2
+        elif a.startswith("--context-mode="):
+            context_mode = a.split("=", 1)[1]
+            i += 1
+        elif a == "--observe-wire":
+            observe_wire = True
+            i += 1
+        elif a == "--ids" and i + 1 < len(argv):
             ids = [int(x) for x in argv[i + 1].replace(" ", "").split(",") if x]
             i += 2
         elif a.startswith("--ids="):
@@ -163,15 +246,16 @@ def parse_args(argv):
         else:
             sys.stderr.write(f"WARNING: ignoring unrecognized arg: {a}\n")
             i += 1
-    return ids, out, model, max_tokens, thinking
+    return ids, out, model, max_tokens, thinking, context_mode, observe_wire
 
 
-def run_single(client, system_prompt, sc):
+def run_single(client, sc):
     """One-shot scenario. Returns a flat result record (backward-compatible shape)."""
     user_message = first_user_message(sc, sc["user_query"])
+    areas = scenario_areas(sc, [{"role": "user", "content": user_message}])
     t0 = time.time()
     response = client.messages.create(
-        model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt),
+        model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(areas),
         thinking=thinking_param(),
         messages=[{"role": "user", "content": user_message}],
     )
@@ -180,7 +264,8 @@ def run_single(client, system_prompt, sc):
     u = usage_of(response)
     sys.stderr.write(
         f"     OK ({duration:.1f}s, {u['input_tokens']} in / {u['output_tokens']} out / "
-        f"cache {u['cache_read_input_tokens']} read, {u['cache_creation_input_tokens']} write)\n"
+        f"cache {u['cache_read_input_tokens']} read, {u['cache_creation_input_tokens']} write"
+        f"{'' if CONTEXT_MODE == 'full' else ' / slices ' + (','.join(areas) or 'core-only')})\n"
     )
     return {
         "id": sc["id"], "title": sc["title"],
@@ -188,23 +273,30 @@ def run_single(client, system_prompt, sc):
         "response": text, "duration_seconds": round(duration, 2),
         **u, "stop_reason": response.stop_reason,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
+        "context_mode": CONTEXT_MODE, "areas": areas,
     }
 
 
-def run_multi(client, system_prompt, sc):
+def run_multi(client, sc):
     """Multi-turn scenario: thread the conversation across turns. Returns a record with
     a per-turn list. `response` (top-level) = the LAST turn's text, so the universal
     guards still apply to a flat read if needed."""
     messages = []
     turn_records = []
+    turn_areas = []
     total_in = total_out = total_cr = total_cw = 0
     for i, turn in enumerate(sc["turns"]):
         q = turn["user_query"]
         content = first_user_message(sc, q) if i == 0 else f"User asks: {q}"
         messages.append({"role": "user", "content": content})
+        # Recomputed from the whole history before EVERY turn, exactly as the chat route
+        # does — which is what makes a mid-conversation slice attach (test 47) observable
+        # here at all.
+        areas = scenario_areas(sc, messages)
+        turn_areas.append(areas)
         t0 = time.time()
         response = client.messages.create(
-            model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(system_prompt),
+            model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(areas),
             thinking=thinking_param(), messages=messages,
         )
         duration = time.time() - t0
@@ -220,7 +312,7 @@ def run_multi(client, system_prompt, sc):
         turn_records.append({
             "turn": i, "user_query": q, "response": text,
             "duration_seconds": round(duration, 2), **u,
-            "stop_reason": response.stop_reason,
+            "stop_reason": response.stop_reason, "areas": areas,
         })
     return {
         "id": sc["id"], "title": sc["title"], "family_context": sc["family_context"],
@@ -229,12 +321,63 @@ def run_multi(client, system_prompt, sc):
         "input_tokens": total_in, "output_tokens": total_out,
         "cache_read_input_tokens": total_cr, "cache_creation_input_tokens": total_cw,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
+        "context_mode": CONTEXT_MODE, "areas": turn_areas[-1] if turn_areas else [],
     }
 
 
+def observe_wire_probe(scenarios):
+    """Print the OUTGOING REQUEST SHAPE for a few scenarios and exit. No network, $0.
+
+    The point is the same one lib/anthropic.ts makes on the web side: two config bugs
+    shipped to real caregivers because reading the source proved nothing. A malformed
+    request would grade the wrong thing invisibly — which is how Session 1 burned two
+    paid runs — so the request is observed BEFORE the gate is authorised, not after it
+    disappoints. A stub transport captures the body the SDK would have sent and returns a
+    canned 401, so nothing is billed and nothing leaves the machine."""
+    import httpx
+    seen = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(json.loads(request.content))
+        # A canned SUCCESS, not an error: a multi-turn scenario has to get past turn 0 for
+        # the mid-conversation slice attach to be observable at all, which is the single
+        # most important shape to see before paying for the gate.
+        return httpx.Response(200, json={
+            "id": "msg_wire_probe", "type": "message", "role": "assistant", "model": MODEL,
+            "content": [{"type": "text", "text": "(wire probe — no model was called)"}],
+            "stop_reason": "end_turn", "stop_sequence": None,
+            "usage": {"input_tokens": 0, "output_tokens": 0},
+        })
+
+    client = Anthropic(api_key="wire-probe", http_client=httpx.Client(transport=httpx.MockTransport(handler)))
+    sys.stderr.write(f"\nWIRE PROBE — context-mode={CONTEXT_MODE}, no API calls\n\n")
+    for sc in scenarios:
+        try:
+            run_multi(client, sc) if "turns" in sc else run_single(client, sc)
+        except Exception:
+            pass  # the canned 401 is expected; the body is already captured
+    ok = True
+    for sc, body in zip([s for s in scenarios for _ in range(len(s.get("turns", [1])))], seen):
+        system = body.get("system") or []
+        marks = [bool(b.get("cache_control")) for b in system]
+        sizes = [len(b.get("text", "")) for b in system]
+        expected = 2 if len(system) > 1 else 1
+        good = (body.get("thinking") == {"type": "disabled"}
+                and body.get("model") == MODEL
+                and marks and marks[0] and marks[-1] and sum(marks) == expected)
+        ok = ok and good
+        sys.stderr.write(
+            f"  [{sc['id']:>2}] {'OK ' if good else 'BAD'} model={body.get('model')} "
+            f"thinking={body.get('thinking')} max_tokens={body.get('max_tokens')} "
+            f"system_blocks={len(system)} breakpoints={marks} block_chars={sizes}\n")
+    sys.stderr.write("\n" + ("WIRE PROBE OK — request shape is what the seam intends\n"
+                             if ok else "WIRE PROBE FAILED — do NOT start a paid run\n"))
+    sys.exit(0 if ok else 1)
+
+
 def main():
-    global MODEL, MAX_TOKENS, THINKING
-    ids, out, model, max_tokens, thinking = parse_args(sys.argv[1:])
+    global MODEL, MAX_TOKENS, THINKING, CONTEXT_MODE
+    ids, out, model, max_tokens, thinking, context_mode, observe_wire = parse_args(sys.argv[1:])
     if model is not None:
         MODEL = model
     if max_tokens is not None:
@@ -244,6 +387,11 @@ def main():
             sys.stderr.write(f"ERROR: --thinking must be 'adaptive' or 'disabled', got {thinking!r}\n")
             sys.exit(1)
         THINKING = thinking
+    if context_mode is not None:
+        if context_mode not in ("full", "sharded"):
+            sys.stderr.write(f"ERROR: --context-mode must be 'full' or 'sharded', got {context_mode!r}\n")
+            sys.exit(1)
+        CONTEXT_MODE = context_mode
 
     scenarios = SCENARIOS
     results_path = RESULTS_PATH
@@ -259,12 +407,9 @@ def main():
     if out is not None:
         results_path = Path(out) if os.path.isabs(out) else (ROOT / out)
 
-    if not CONTEXT_PATH.exists():
-        sys.stderr.write(
-            f"ERROR: {CONTEXT_PATH} not found.\n"
-            f"Run: python3 scripts/build_alpha_context.py --mode=compact > alpha_context_compact.txt\n"
-        )
-        sys.exit(1)
+    if observe_wire:
+        observe_wire_probe(scenarios if ids is not None else
+                           [sc for sc in SCENARIOS if sc["id"] in (1, 20, 47)])
 
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
@@ -278,11 +423,30 @@ def main():
         )
         sys.exit(1)
 
-    system_prompt = CONTEXT_PATH.read_text(encoding="utf-8")
-    sys.stderr.write(
-        f"Loaded alpha context: {len(system_prompt):,} chars "
-        f"(~{len(system_prompt)//4:,} tokens estimated)\n"
-    )
+    if CONTEXT_MODE == "full":
+        sys.stderr.write(
+            f"Context mode FULL — alpha_context_compact.txt, {len(_read(CONTEXT_PATH)):,} chars\n")
+    else:
+        core_chars = len(_read(CORE_PATH))
+        sys.stderr.write(
+            f"Context mode SHARDED — core {core_chars:,} chars + per-scenario slice(s)\n")
+        # Advisory only. Where a scenario pins its area, run the production matcher over
+        # the same text and report any disagreement: it is a cheap early warning that the
+        # matcher would route a real family differently than the gate assumes, without
+        # letting the matcher's judgement decide what the gate measures.
+        drift = []
+        for sc in scenarios:
+            if sc.get("area") in (None, "auto"):
+                continue
+            q = sc.get("user_query") or sc["turns"][0]["user_query"]
+            matched = locale_match.detect_areas(
+                [{"role": "user", "content": first_user_message(sc, q)}])
+            if matched != [sc["area"]]:
+                drift.append(f"    [{sc['id']:>2}] pinned {sc['area']!r}, matcher says {matched}")
+        if drift:
+            sys.stderr.write("  ADVISORY — matcher disagrees with a pinned area (not enforced):\n"
+                             + "\n".join(drift) + "\n")
+
     if scenarios is not SCENARIOS:
         sys.stderr.write(
             f"Running SUBSET: {len(scenarios)} of {len(SCENARIOS)} tests "
@@ -290,7 +454,8 @@ def main():
         )
     else:
         sys.stderr.write(f"Running {len(scenarios)} golden tests against {MODEL} "
-                         f"(thinking={THINKING}, max_tokens={MAX_TOKENS})...\n\n")
+                         f"(thinking={THINKING}, max_tokens={MAX_TOKENS}, "
+                         f"context-mode={CONTEXT_MODE})...\n\n")
 
     client = Anthropic(api_key=api_key)
     results = []
@@ -300,7 +465,7 @@ def main():
         sys.stderr.write(f"[{sc['id']:>2}] {sc['title']}  ({kind})\n")
         t0 = time.time()
         try:
-            rec = run_multi(client, system_prompt, sc) if "turns" in sc else run_single(client, system_prompt, sc)
+            rec = run_multi(client, sc) if "turns" in sc else run_single(client, sc)
             results.append(rec)
         except Exception as e:
             duration = time.time() - t0

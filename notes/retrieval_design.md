@@ -18,7 +18,12 @@
 > Opus). Sharding's remaining value is mostly **cold-write amortization** — the core becomes one entry
 > shared by all users — not per-token savings.
 
-**Date:** 2026-08-07 · **Status:** DECIDED (design session; no code/production changes yet)
+**Date:** 2026-08-07 · **Status:** BUILT — renderer + classification (Session 2), seam + locale matcher +
+two-arm harness (Session 3, 2026-08-10). §4.2's `assembleSystemPrompt` takes `areas: string[]` (the §9
+amendment-1 shape) and lives in `web/lib/context.ts`; §4.3's matcher is `scripts/build_locale_matcher.py`
+(build-time table) + `web/lib/locale.ts` (runtime) + `scripts/locale_match.py` (harness mirror, held in
+lockstep by `scripts/check_locale_parity.py`). Ship status is recorded in memory
+`retrieval-sharding-decision`, not here.
 **Supersedes:** the "deterministic structured filter + join traversal" sketch floated in the efficiency thread — evaluated below as alternative (A) and rejected as the primary shape.
 
 ---
