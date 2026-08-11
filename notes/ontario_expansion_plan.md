@@ -46,6 +46,27 @@ sharding record), memories `retrieval-sharding-decision` · `golden-suite-varian
 - **Verify config and coverage by OBSERVATION, never by reading source** — wire bodies, Neon usage rows, rendered
   diffs. Coldness is read from the row (`cw>0, cr=0`), never from deploy freshness.
 
+## Replanning protocol (how this plan absorbs reality without owner-synthesis round trips)
+
+Plans meeting measurement WILL produce corrections — the last arc's replans were almost all ASSUMED→MEASURED
+transitions, and this arc schedules its own revision points (E0c go/no-go, the collision decision, W2's
+wave-size review). Every session close-out classifies its discoveries:
+
+- **LOCAL** — affects only the *details* of later blocks (file names, sizes, flag spellings, calibration
+  weights). The executor updates those blocks in THIS file itself, as part of close-out. No escalation.
+- **STRUCTURAL** — any of: a later block's PREMISE is refuted · an architecture trigger crossed (core >280K,
+  any slice >45K, matcher-collision policy invalidated) · a gate regression sustained through the resample
+  protocol · a budget or scope breach. The session writes a **replan brief** (self-contained, measured-vs-
+  assumed tagged, like `session1_learnings_for_replan.md`) and commits it. The owner then pastes ONE line into
+  a frontier-model (Fable) session: *"read `<brief path>`, update `notes/ontario_expansion_plan.md`"* — the
+  planner replans from the brief + repo; the owner never synthesizes.
+
+**Model assignment:** executor sessions run Opus-class. **Frontier capability (Fable) is used where judgment
+concentrates, not where labor concentrates:** (a) the per-wave adversarial-critic subagents, (b) the gate
+attribution read whenever a regression survives the first resample, (c) structural replans per the above.
+Escape hatch: if the owner judges W1's critic/verification quality insufficient from the dossier, W2 runs
+Fable end-to-end and the two waves are compared before deciding the remainder.
+
 ## Milestones and measurables
 
 | Milestone | Measurable definition of done |
@@ -228,7 +249,8 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
    funding aggregators · CTC/hospital family-resource guides · regional legal clinic · municipal sites ·
    anything E0c's calibration weighted up. **Continue until two consecutive passes surface zero new candidates**
    — record the convergence curve in the dossier.
-3. **Adversarial critic pass:** a FRESH agent, different search angles, scored solely on holes found. Its
+3. **Adversarial critic pass:** a FRESH agent on the **frontier model (`model: fable` via the Agent tool — per
+   the plan's replanning-protocol section)**, different search angles, scored solely on holes found. Its
    findings are dispositioned like any candidate. An empty critic report after a genuine hunt is itself
    evidence; a lazy one is not — the critic must document where it hunted.
 4. **Verification to the six-test bar** per candidate: two independent sources, parent+child URLs live (Chrome
@@ -256,7 +278,8 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
 12. **Gate (STOP POINT):** control = core + this wave's areas + the retro area (E0b's redefinition); treatment =
     the wave build. Both arms `--thinking disabled`, verified from stamped results config. New areas' scenarios
     + the standing suite subset per §4A. Attribution protocol strictly: resample before believing any
-    regression; canaries #3/#7/#28 hand-read. Zero sustained content regressions to ship.
+    regression — and any regression that SURVIVES the first resample gets its attribution read done by a
+    frontier-model (Fable) subagent before it is either accepted or escalated; canaries #3/#7/#28 hand-read. Zero sustained content regressions to ship.
 13. **Ship (STOP POINT):** one batched deploy (slices + core rewrite together). Post-deploy observation: one
     real conversation in a NEW wave area — locale lands, slice attaches, Neon row shows the exact core+slice
     sum; `npm run verify:turns` clean.
