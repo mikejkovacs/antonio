@@ -1,10 +1,26 @@
-// Session 2A verification probe: read the newest logged turns and check the
-// thinking-off usage signature at the point where it is actually observable.
+// Verification probe: read the newest logged turns and check, at the point where they
+// are actually observable, the two things about a served turn that source code cannot
+// prove — the thinking-off usage signature (Session 2A) and the sharded two-breakpoint
+// cache cascade (Session 3).
 //
-// The wire observer in lib/anthropic.ts proves what was SENT. This proves what
-// came back: that onFinish fired at all (a row exists), that the cached prefix
-// was read rather than rewritten, and that the output/visible-token ratio sits
-// at the thinking-off value (~1.34) rather than the thinking-on one (~3.3).
+// The wire observer in lib/anthropic.ts proves what was SENT. This proves what came
+// back: that onFinish fired at all (a row exists — its ABSENCE is the failure signature
+// for a turn killed by the 60s ceiling), that the cached prefix was read rather than
+// rewritten, and that the output/visible-token ratio sits at the thinking-off value
+// (~1.34) rather than the thinking-on one (~3.3).
+//
+// THE CASCADE SIGNATURE. With the sharded prefix, cache_read and cache_write together
+// say which entries a turn hit, and the `areas` column says which slices it asked for:
+//
+//   cw ≈ CORE,      cr ≈ 0            cold — this turn wrote the shared core
+//   cw ≈ slice,     cr ≈ CORE         first turn after a locale landed: core read, slice written
+//   cw ≈ 0,         cr ≈ CORE+slice   warm, sliced — the cascade working
+//   cw ≈ 0,         cr ≈ CORE         warm, core only (no locale yet)
+//
+// COLDNESS IS READ FROM THE ROW, NEVER FROM DEPLOY FRESHNESS. Cache entries are keyed on
+// prefix bytes + model + API key and are shared across deployments — a preview deploy can
+// warm the exact entry production then reads (measured 2026-08-10: 14 minutes apart). A
+// turn is cold if and only if its own row shows a write with no read.
 //
 //   node --env-file=.env.local scripts/wire_check.mjs [limit]
 import { neon } from "@neondatabase/serverless";
@@ -17,8 +33,15 @@ if (!url || url.includes("placeholder")) {
 const sql = neon(url);
 const limit = Number(process.argv[2] ?? 6);
 
+// Real token counts, measured on the wire 2026-08-11 (NOT chars/4, which understates the
+// Sonnet-5 tokenizer by ~54%). The compact prefix billed 358,101 tokens; core is 67.2% of
+// its characters, and slices run 3.7-7.6%. Used only to label a row, so approximate is fine.
+const PREFIX_TOKENS = 358101;
+const CORE_TOKENS = Math.round(PREFIX_TOKENS * 0.672);
+const near = (a, b, tol = 0.12) => b > 0 && Math.abs(a - b) / b < tol;
+
 const rows = await sql`
-  select thread_id, turn_index, created_at, model, prompt_version,
+  select thread_id, turn_index, created_at, model, prompt_version, areas,
          input_tokens, output_tokens, cache_read_tokens, cache_write_tokens,
          length(assistant_text) as answer_chars, stt_used
   from turns
@@ -37,21 +60,38 @@ for (const r of rows.reverse()) {
   // near 1.3 is thinking-off, anything near 3 means private reasoning is back.
   const visible = r.answer_chars / 4;
   const ratio = r.output_tokens ? r.output_tokens / visible : 0;
-  const verdict =
+  const thinking =
     ratio === 0 ? "?" : ratio < 2 ? "thinking-OFF" : "THINKING-ON (!)";
+
+  const cr = r.cache_read_tokens ?? 0;
+  const cw = r.cache_write_tokens ?? 0;
+  const cache =
+    cw === 0 && cr === 0 ? "NO CACHE (!)"
+    : cr === 0 ? (near(cw, CORE_TOKENS) || near(cw, PREFIX_TOKENS) ? "COLD (wrote the core)" : "cold-ish write")
+    : cw === 0 ? (r.areas ? "warm sliced" : "warm core-only")
+    : near(cr, CORE_TOKENS) ? "SLICE ATTACHED (core read + slice written)"
+    : "read + write";
+
   console.log(
     [
       new Date(r.created_at).toISOString().replace("T", " ").slice(0, 19),
       `${r.thread_id.slice(0, 8)}#${r.turn_index}`,
       r.model,
       r.prompt_version,
+      `areas=${r.areas ?? "core-only"}`,
       `in=${r.input_tokens}`,
-      `cr=${r.cache_read_tokens}`,
-      `cw=${r.cache_write_tokens}`,
+      `cr=${cr}`,
+      `cw=${cw}`,
       `out=${r.output_tokens}`,
       `${r.answer_chars}ch`,
       `ratio=${ratio.toFixed(2)}`,
-      verdict,
+      thinking,
+      cache,
     ].join(" | "),
   );
 }
+
+console.log(
+  `\nreference: prefix ${PREFIX_TOKENS.toLocaleString()} tok · core ~${CORE_TOKENS.toLocaleString()} tok · ` +
+  `slices ~13k-27k tok. A turn is COLD only if its own row shows cw>0 with cr=0.`,
+);

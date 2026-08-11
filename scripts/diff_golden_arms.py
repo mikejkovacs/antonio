@@ -11,13 +11,36 @@ WHY A PASS/FAIL DIFF IS NOT ENOUGH. The machine grade is a floor, and a floor ca
 by a thinner answer: B could stop naming a program A named, keep every assertion green,
 and read as clean. So this also diffs the PROGRAM-MENTION SET per scenario — every Layer 1
 program and local organisation named in the answer, matched by its own name and short_name
-straight out of the CSVs. A program A surfaced and B did not is the exact shape a recall
-regression takes, whether or not an assertion noticed.
+straight out of the CSVs.
 
-WHAT IT DOES NOT GRADE: proactivity. Whether the answer surfaced the thing the family did
-not ask about is a judgement, and the mention-set count can rise while the reasoning that
-earned it is gone. Canaries #3/#7/#28 are re-read by hand in both arms; this script prints
-their mention sets to read alongside, and nothing more.
+THE NOISE FLOOR, MEASURED (2026-08-11 — read this before believing any number below).
+The two arms are two SAMPLES, not one system observed twice. Re-sampling ARM A against
+itself, same context, four days apart, over the 8 scenarios all three runs covered:
+
+    A(banked) vs A(today)    12 mentions lost, 18 gained, 6/8 scenarios dropped something
+    A(banked) vs B(sharded)  11 mentions lost, 16 gained, 5/8 scenarios dropped something
+
+A against ITSELF churns MORE than A against B. The mention diff therefore cannot gate:
+any threshold strict enough to catch a real drop also fails a run against its own re-run.
+The same held for the machine grade — the A re-sample "regressed" 3 of those 8 scenarios,
+a higher rate than B managed over all 49. So:
+
+  - MACHINE REGRESSIONS are the hard bar, but a single sample does not attribute them.
+    Pass --resample with an Arm-A re-run of the disputed scenarios and any regression the
+    re-sample ALSO fails is reported as not attributable to the context change. That is the
+    protocol the first sharding gate had to invent; it is wired in here so the next one
+    doesn't have to.
+  - MENTION CHURN is printed in both directions and is meant to be READ, never enforced.
+    Losses from a slice B actually had attached are flagged, because that is the only shape
+    a real recall regression can take — but even those need reading, since a row from an
+    unattached slice going missing is the design working (test 47's Arm A named three other
+    cities' transit programs to a family whose city it did not know; B structurally could not).
+  - The question is never "did B name a different set", it is "is B's answer WORSE".
+
+WHAT IT DOES NOT GRADE AT ALL: proactivity. Whether the answer surfaced the thing the
+family did not ask about is a judgement, and the mention count can rise while the reasoning
+that earned it is gone. Canaries #3/#7/#28 are re-read by hand in both arms; this script
+prints their mention sets to read alongside, and nothing more.
 
 BEFORE BLAMING THE SEAM for a content delta: the one thing sharding changes is which local
 rows a request can see, and check_shard_reconstruction.py already proves no row is lost,
@@ -27,8 +50,10 @@ validate_data.py prints every run. The seam is the last suspect, not the first.
 
 Usage:
   python3 scripts/diff_golden_arms.py --a golden_arm_full.json --b golden_arm_sharded.json
+  python3 scripts/diff_golden_arms.py --a ... --b ... --resample golden_arm_full_resample.json
   python3 scripts/diff_golden_arms.py --a ... --b ... --quiet     # regressions only
-Exit 0 = no content regressions; 1 = a regression (or a config mismatch between the arms).
+Exit 0 = no ATTRIBUTABLE content regressions; 1 = a regression the re-sample doesn't explain
+(or a config mismatch between the arms, which means nothing is attributable at all).
 """
 import argparse
 import csv
@@ -41,6 +66,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from grade_golden_tests import grade_record  # noqa: E402
+import shard_classify  # noqa: E402  (where each row actually lives: core, or which slice)
 
 GREEN, RED, YELLOW, DIM, BOLD, RESET = (
     "\033[32m", "\033[31m", "\033[33m", "\033[2m", "\033[1m", "\033[0m")
@@ -74,6 +100,16 @@ def program_vocabulary() -> dict:
         for r in csv.DictReader(f):
             add(r["resource_id"], r.get("name"), r.get("short_name"))
     return vocab
+
+
+def row_homes() -> dict:
+    """program_id / resource_id -> 'core' or the slug of the slice it renders into.
+    Straight from shard_classify, so "was this row even in front of the model?" is answered
+    by the same module that decided where it renders."""
+    cls = shard_classify.classify_all()
+    return {r[key]: dest
+            for table, key in (("programs", "program_id"), ("local_resources", "resource_id"))
+            for r, dest in cls[table]}
 
 
 def full_text(rec: dict) -> str:
@@ -124,6 +160,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--a", required=True, help="Arm A results (full context — the control)")
     ap.add_argument("--b", required=True, help="Arm B results (sharded)")
+    ap.add_argument("--resample", default=None,
+                    help="an ARM-A re-run of the disputed scenarios. A regression the re-sample "
+                         "also fails is run-to-run variance, not the context change.")
+    ap.add_argument("--b-resample", dest="b_resample", default=None,
+                    help="an ARM-B re-run of the disputed scenarios. A regression B's own re-run "
+                         "PASSES was never a stable regression either — the same attribution "
+                         "logic, from the other side.")
     ap.add_argument("--quiet", action="store_true", help="print regressions and summary only")
     ap.add_argument("--canaries", default="3,7,28",
                     help="scenario ids whose mention sets are printed in full for the hand-read")
@@ -156,10 +199,11 @@ def main():
         problems.append(f"scenario ids present in only one arm: {missing}")
 
     vocab = program_vocabulary()
+    homes = row_homes()
     out.write(f"  program vocabulary: {len(vocab)} programs + local organisations, derived from data/\n\n")
 
     # 2. Machine grade + program-mention set, scenario by scenario.
-    regressions, improvements, drops, adds = [], [], [], []
+    regressions, improvements, drops, adds, in_context_losses = [], [], [], [], []
     for sid in sorted(set(A) & set(B)):
         ga = grade_record(sid, A[sid])["verdict"]
         gb = grade_record(sid, B[sid])["verdict"]
@@ -171,8 +215,14 @@ def main():
             regressions.append(sid)
         elif ga == "FAIL" and gb == "PASS":
             improvements.append(sid)
+        # A loss only counts against the ship bar if the row was IN FRONT of B — core, or a
+        # slice B actually attached. A row from an unattached slice is the design working.
+        attached = set(B[sid].get("areas") or [])
+        in_context = [p for p in lost if homes.get(p) in ({"core"} | attached)]
         if lost:
             drops.append((sid, lost))
+        if in_context:
+            in_context_losses.append((sid, in_context))
         if gained:
             adds.append((sid, gained))
 
@@ -184,7 +234,10 @@ def main():
             out.write(f"[{sid:>2}] A={ga:<10} B={gb:<10} {mark}  "
                       f"areas(B)={B[sid].get('areas') or 'core-only'}\n")
             if lost:
-                out.write(c(f"      - only in A: {', '.join(lost)}\n", RED))
+                labelled = [f"{p} [{homes.get(p, '?')}"
+                            f"{'' if homes.get(p) in ({'core'} | attached) else ', NOT attached in B'}]"
+                            for p in lost]
+                out.write(c(f"      - only in A: {', '.join(labelled)}\n", RED))
             if gained:
                 out.write(c(f"      + only in B: {', '.join(gained)}\n", GREEN))
             if sid in canaries:
@@ -199,12 +252,42 @@ def main():
 
     out.write("\n" + "=" * 78 + "\n")
     out.write(f"  machine: {len(regressions)} regression(s), {len(improvements)} improvement(s)\n")
-    out.write(f"  mentions: {len(drops)} scenario(s) dropped a program, {len(adds)} gained one\n")
-    if regressions:
-        problems.append(f"machine regressions B vs A: {regressions}")
-    if drops:
-        problems.append("program mentions dropped in B: "
-                        + "; ".join(f"[{sid}] {', '.join(lost)}" for sid, lost in drops))
+    out.write(f"  mentions (DIAGNOSTIC, both directions — read, don't gate): "
+              f"{len(drops)} scenario(s) dropped a program, {len(adds)} gained one\n")
+    out.write(f"  mentions lost from rows B HAD IN CONTEXT (the gated subset): "
+              f"{len(in_context_losses)} scenario(s)\n")
+    # 2b. Attribution. A regression an Arm-A RE-SAMPLE also fails was never about the context.
+    unattributed = list(regressions)
+    if args.resample and regressions:
+        R = {r["id"]: r for r in json.loads(Path(args.resample).read_text(encoding="utf-8"))}
+        explained = [sid for sid in regressions
+                     if sid in R and grade_record(sid, R[sid])["verdict"] == "FAIL"]
+        untested = [sid for sid in regressions if sid not in R]
+        unattributed = [sid for sid in regressions if sid not in explained]
+        out.write(c("\nattribution (Arm A re-sampled on the same scenarios)\n", BOLD))
+        out.write(f"  the A re-sample ALSO fails: {explained or 'none'} → run-to-run variance, not the context\n")
+        out.write(f"  A re-sample passes, B fails: {[s for s in unattributed if s not in untested] or 'none'}\n")
+        if untested:
+            out.write(c(f"  not in the A re-sample, so not attributed either way: {untested}\n", YELLOW))
+
+    if args.b_resample and unattributed:
+        RB = {r["id"]: r for r in json.loads(Path(args.b_resample).read_text(encoding="utf-8"))}
+        unstable = [sid for sid in unattributed
+                    if sid in RB and grade_record(sid, RB[sid])["verdict"] == "PASS"]
+        if unstable:
+            out.write(f"  B's own re-run PASSES: {unstable} → not a stable regression\n")
+        unattributed = [sid for sid in unattributed if sid not in unstable]
+
+    if unattributed:
+        problems.append(f"machine regressions B vs A not explained by an Arm-A re-sample: {unattributed}")
+    elif regressions:
+        out.write(c(f"\n  {len(regressions)} raw regression(s), all reproduced by the Arm-A re-sample.\n", DIM))
+    if in_context_losses:
+        # Advisory, NOT a gate — see the noise floor in the module docstring. Printed at the
+        # end so it is the last thing read before a ship call, and read is all it is for.
+        out.write(c("\nmentions lost from rows B HAD in context (advisory — read, don't gate)\n", YELLOW))
+        for sid, lost in in_context_losses:
+            out.write(f"  [{sid:>2}] {', '.join(lost)}\n")
 
     if problems:
         out.write(c("\nSHIP BAR NOT MET\n", RED))

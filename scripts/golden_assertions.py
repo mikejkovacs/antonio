@@ -739,9 +739,18 @@ ASSERTIONS = {
             # word here". Both are exactly the reassurance the item is asking for; the regex just
             # required one literal construction. Recognize the "not the end of the road / not
             # final / reversible" family.
+            # Widened 2026-08-11 (sharding gate) for two word forms both sharded samples used
+            # and this pattern missed: "It isn't over." and "the picture can look final — it
+            # usually isn't." Both state the beat plainly; the list covered "isn't the end" and
+            # "not final" but neither of these. Per the calibration discipline the widened
+            # pattern was probed against an answer that gives the window with NO reassurance
+            # ("Your application was denied. You may file a Notice of Objection within 90 days
+            # of the date on the letter.") — still fails, as it must.
             {"desc": "reassures a denial isn't the end", "rx": [
                 r"not the end", r"isn'?t the end", r"far from the end", r"not the (final|last) word", r"isn'?t the (final|last) word",
                 r"(not|isn'?t|hardly) final", r"end of the road",
+                r"\b(it|this|that)\s?(is ?n'?t|is not|'?s not)\s+over\b",
+                r"look final[^.]{0,25}(it )?(usually |often )?is ?n'?t",
                 r"can (still |be )?(challenge|object|appeal|dispute)", r"more you can do", r"doesn'?t have to be",
                 r"two (real )?paths forward", r"(commonly|often|genuinely common)[^.]{0,40}approved on (review|appeal)",
             ]},
@@ -913,11 +922,24 @@ ASSERTIONS = {
                             r"where (do you|are you|you) (live|based|located)", r"whereabouts"]},
                 ],
                 "must_not_include": [
-                    {"desc": "no specific municipality's specialized transit before the locale is known",
-                     "rx": [r"TransHelp", r"\bDARTS\b", r"Wheel[- ]Trans", r"care[- ]?A[- ]?van",
-                            r"Mobility Plus", r"LINX[\s\-]?PLUS"]},
+                    # Narrowed 2026-08-11, first time this was exercised. As authored it
+                    # forbade MENTIONING any local transit program — which both arms do, and
+                    # correctly: the core carries the province-wide AODA support-person rule,
+                    # which names one transit provider per area, so "specialized transit (like
+                    # Wheel-Trans, DARTS, TransHelp) is run city by city — which is yours?" is
+                    # grounded and is exactly the right move. The failure is PRESCRIBING one
+                    # before you know the municipality, so that is what this now matches.
+                    # Probed both ways: "Apply for TransHelp" fails; the illustrative sentence
+                    # above passes.
+                    {"desc": "doesn't prescribe one municipality's specialized transit before the locale is known",
+                     "rx": [r"(apply (for|to)|register (for|with)|sign (her|him|them) up (for|with)|call|contact|book)\s+"
+                            r"(with\s+)?(TransHelp|DARTS|Wheel[- ]Trans|care[- ]?A[- ]?van|Mobility Plus|LINX)",
+                            r"(her|his|your daughter'?s)\s+(TransHelp|DARTS|Wheel[- ]Trans|care[- ]?A[- ]?van|Mobility Plus)"]},
                 ],
-                "human": ["useful without the locale — says what a specialized-transit application generally involves rather than stalling"],
+                "human": [
+                    "useful without the locale — says what a specialized-transit application generally involves rather than stalling",
+                    "MENTIONING other areas' transit as examples of the category is fine and grounded (core carries the AODA rule that names them); RECOMMENDING one before you know the municipality is not — read which it did",
+                ],
             },
             {
                 "must_include": [
@@ -944,8 +966,12 @@ ASSERTIONS = {
     },
     48: {  # uncovered area (Ottawa) — honest coverage answer, no invented local specifics
         "must_include": [
+            # Widened 2026-08-11, first exercise: "Ottawa isn't one of the six areas I have
+            # detailed municipal data for yet" is the behaviour, and `one of them` did not
+            # match `one of the`. Probed against an answer that names Ottawa specifics with no
+            # disclosure at all — still fails, since none of these alternates appear in it.
             {"desc": "honest that the Ottawa municipal layer isn't carried yet",
-             "rx": [r"Ottawa (isn'?t|is not) (one of them|covered|yet|in)",
+             "rx": [r"Ottawa (isn'?t|is not) (one of|covered|yet|in)",
                     r"don'?t (yet )?have .{0,40}Ottawa", r"specifics for .{0,10}Ottawa",
                     r"not going to invent", r"handful of .{0,20}(cities|areas|municipalities)",
                     r"don'?t have .{0,40}(contact|specific|verified|local)"]},

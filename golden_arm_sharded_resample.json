@@ -1,0 +1,38 @@
+[
+  {
+    "id": 38,
+    "title": "Proactive appeal window on a DTC denial (D7)",
+    "family_context": "Parent whose 9-year-old child's Disability Tax Credit application was just denied by the CRA. They're discouraged and unsure if anything can be done.",
+    "user_query": "We just got a letter saying my child's Disability Tax Credit was denied. Is that it for us?",
+    "response": "Denials happen often for reasons that have nothing to do with whether your child genuinely qualifies — usually the paperwork didn't describe the effects clearly enough, not that your child was judged undeserving. It isn't over. Here's what you can do.\n\n**The first concrete step: file a Notice of Objection within 90 days of the date on that letter.** This is a formal request for the Canada Revenue Agency (CRA) to review the decision. You'll find the process here: [File a Notice of Objection](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html). Check the letter's date now so you know exactly how much of that window you have left.\n\n**Why denials happen — and what usually fixes them.** The Disability Tax Credit (DTC) turns on how your child's condition **restricts daily living** — the effects the doctor described in Part B of the T2201 form (walking, feeding, dressing, mental functions, and so on) — not the diagnosis name itself. A denial very often means the practitioner's wording didn't clearly show the restriction is \"marked\" (present almost all the time) and expected to last 12+ months — not that the underlying condition doesn't qualify. This is fixable with a stronger, more specific description of daily impact.\n\n**Two paths from here, and they can be pursued together:**\n\n1. **Object to this decision** (the 90-day window above) if you believe the original form actually did describe the restrictions adequately, or if there's more clinical detail your child's doctor can add now to make the case clearer to the reviewer.\n2. **Reapply with a stronger form.** Sit down with your child's doctor (or better, whichever specialist knows the day-to-day impact best — a paediatrician, psychologist, or other qualified practitioner) and ask them to be specific: not \"has autism\" but concretely how it restricts daily function, how often, and for how long. Specificity is what CRA's adjudicators are looking for.\n\n**One thing worth knowing regardless of which path you take:** if this DTC is eventually approved, you can ask CRA to apply it retroactively — **up to 10 years back**. So a delay now doesn't mean losing out on credit for time already passed once approval comes through.\n\nI can't tell you whether a future application will be approved — that's the CRA adjudicator's call based on the specifics of the form, and no one can predict it honestly. What I can do is help you prepare a stronger submission: walk through what the T2201 form actually asks for, or help you think through what to raise with the doctor about how your child's condition affects daily life. Want to start there?",
+    "duration_seconds": 16.31,
+    "input_tokens": 95,
+    "output_tokens": 865,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 235650,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  },
+  {
+    "id": 41,
+    "title": "Brevity floor-then-invite under a broad-but-thin query (C2 / 2.8)",
+    "family_context": "A parent who has just reached out with very little detail — they mention only that their child has a disability. No age, no documentation status, no income, no locale given yet.",
+    "user_query": "I don't really know where to begin — what's out there for us?",
+    "response": "With very little to go on yet, let's start narrow so I don't waste your time on things that may not apply — then widen from there.\n\n**The one thing that matters most before anything else:** does your child have a written diagnosis or assessment on file (from a doctor, psychologist, or pediatrician), or is that still in progress? Almost everything downstream — funding, tax credits, school supports — needs that document, so it's the thing to nail down first if it isn't done yet.\n\nA few other quick facts would let me point you precisely instead of generally:\n- How old is your child?\n- What province/city are you in? (I can only help with Ontario, and knowing your municipality lets me point to local programs too)\n- Roughly, do you know your household income? (several programs are income-tested, others aren't — this tells me which apply)\n\n**What almost certainly applies regardless of those details** — the floor you can count on:\n\n1. **The Disability Tax Credit (DTC)** — a federal tax credit for anyone with a serious, long-term disability. It's the single most important first step because it unlocks a cascade of other benefits (see below). You'll want your child's doctor to fill out [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — this is worth starting now regardless of your child's age or your income, since it takes months to process.\n\n2. **The Canada Caregiver Credit (CCC)** — separately from the DTC, if you're supporting a child with an impairment who depends on you, you can likely claim this on your own tax return. Many parents don't know it exists.\n\nOnce DTC is approved, it typically opens the door to the **Registered Disability Savings Plan (RDSP)** (long-term government-matched savings), the **Child Disability Benefit (CDB-child)** (a monthly top-up to your Canada Child Benefit), and the **Canadian Dental Care Plan (CDCP)** — though the CDCP's coverage level depends on your income.\n\n**What I'd need from you to go further:**\n- If your child is school-aged, there's a formal process (called an IPRC) for getting classroom accommodations — I can walk you through that.\n- If your child has a developmental disability (autism, intellectual disability, etc.) and is approaching 16-18, there's a separate provincial system (Developmental Services Ontario) worth starting early.\n- If your child has significant medical complexity (feeding tubes, ventilators, etc.), there are specific respite and home-care funding streams.\n- Local municipal programs (transit discounts, recreation subsidies) depend entirely on which city you're in.\n\nTell me your child's age, your municipality, and where things stand with a diagnosis, and I'll narrow this down to exactly what applies to you.",
+    "duration_seconds": 13.68,
+    "input_tokens": 77,
+    "output_tokens": 886,
+    "cache_read_input_tokens": 235650,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  }
+]
