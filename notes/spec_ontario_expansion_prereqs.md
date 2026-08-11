@@ -1,260 +1,237 @@
-# Spec — prerequisites for the Ontario-wide local expansion sprint
+# Can the current architecture serve every resident of Ontario? — the verdict, the risks, the thresholds
 
-**Status:** SPEC, not scheduled. Written 2026-08-11 (Session 3A), before any sprint is planned.
-**Trigger:** read this **before** onboarding a batch of new local areas — i.e. before the sprint that takes us
-from 6 Service System Managers to most or all of Ontario's ~45.
-**Owner decision required** on §1 (do it / skip it) and §3–§4 (policy) before the sprint starts.
-
----
-
-## 0. The correction this spec exists to record
-
-The obvious reading — *"adding row counts to core is what makes onboarding expensive, so remove them and the
-sprint gets cheap"* — is **half right, and the wrong half is load-bearing.**
-
-**Measured 2026-08-11** (append a dummy Hamilton program, rebuild core, diff — `retrieval_design.md` §10.5–§10.6):
-
-| Change | What it moves in core | Does §1 fix it? |
-|---|---|---|
-| Add a local **row to an area we already cover** | three counts only (schema summary `programs (N rows)`, the COVERAGE INDEX per-area count, the hand-written Scope prose) | **Yes** — it becomes slice-only |
-| Onboard a **brand-new area** | those counts **plus** the area LIST, the municipality enumeration in the `geography_crosswalk (34 rows — …)` line, and the "six onboarded local areas" prose | **No** — and it can't be fixed |
-
-**Why the second row can't be fixed:** the model needs the area list *in core* to answer *"do you cover
-Ottawa?"* at all. A family whose area has no slice sees only core. Remove the list and the model cannot tell
-"we have no local data for Ottawa" from "we have none for Markham either" — it will either under-claim coverage
-it has or invent specifics it doesn't. **The list stays. Therefore every new-area onboarding rewrites core and
-carries a full gate, before and after §1.**
-
-**So why do §1 before the sprint at all?** Three reasons, and they are good ones:
-
-1. **The change gets more expensive the longer we wait.** §1 is itself a served-bytes change needing its own
-   full gate. Validating it against 6 areas and a 44-scenario suite is cheap and attributable. Validating it
-   against 45 areas and whatever the suite has grown into is neither.
-2. **The sprint multiplies the work §1 removes.** Every local row add today forces a human to fix three
-   hand-written prose phrases or the build fails (`check_coverage_sync.py`). Across a sprint's worth of
-   backfill, corrections and census waves, that is a recurring manual step on a path we want boring.
-3. **The payback lands *after* the sprint, and it is large.** Post-sprint the dominant Layer 1 workload stops
-   being "new areas" and becomes census waves, refreshes and corrections across ~45 areas — exactly the class
-   §1 converts from full gate to slice-only.
-
-**Bottom line: yes, do §1 before the sprint — but for the post-sprint payback and the cheap-now validation, not
-because it makes onboarding itself cheaper. It does not.** And §1 is **not the only prerequisite**: §2 is the
-one that could genuinely block the sprint.
+**Status:** SPEC + feasibility verdict. Written 2026-08-11 (Session 3A). Not scheduled.
+**Design target (owner, 2026-08-11):** every resident of Ontario. Federal + provincial-Ontario programs apply
+to **every** user and stay in the shared core; local content is sliced per service area. **Multi-province is a
+future plan and is explicitly NOT designed here** (see §6).
+**Read before** a sprint that expands the local tier beyond one-off areas.
 
 ---
 
-## 1. Prereq A — take the derived row counts out of the shared core
+## VERDICT
 
-**Goal:** adding or removing a local row in an already-covered area leaves `alpha_context_core.txt`
-byte-identical, so its gate narrows structurally to that area's scenarios (`landscape_onboarding_runbook.md`
-§4A, row 1) instead of being a core rewrite for everyone.
+**Yes — full Ontario coverage is achievable on the current architecture, and per-turn cost stays flat while we
+do it. But one classification rule has to change first, and it is not the one we were worried about.**
 
-### What changes (all three, or the narrowing doesn't happen)
+- **The rule that must change:** a local resource serving more than one *covered* service area is currently
+  **promoted into core** — read by every user in the province. That rule was written when 6 areas were covered
+  and almost nothing spanned them. At 47 areas it inverts: **every regional body in Ontario spans several
+  covered areas by construction**, so the province's entire regional infrastructure migrates into the block
+  everyone reads. Projected core: **278K–334K tokens against a ~300K design trigger.** That is the sprint
+  walking into the architecture reopen sharding was chosen to avoid.
+- **The fix, and it is the cheap one:** render a cross-area resource into **each** covered area's slice
+  (duplicated) instead of promoting it to core. Then **core does not grow with geography at all** — it stays
+  ~241K tokens, and the only thing that grows it is federal/provincial depth, which is exactly what the design
+  intended. Slices absorb the duplication where it belongs: the family reading it is a family the body serves.
+- **What that buys, in numbers:** core **~241K** (vs a ~300K trigger, ~20% headroom retained); deepest slice
+  **~32K** (vs a ~50K/area trigger, 64% used); **per-turn warm prefix ~261K tokens — statistically identical
+  to today's 249K–264K.** Cost per answer does not rise as Ontario coverage goes from 13% of SSMs to 100%.
+  That is the sharding thesis holding up under its design load.
 
-1. **`scripts/build_alpha_context.py` `_schema_fragments()`** — the per-table row counts in the schema summary
-   (`programs (151 rows): one row per government program…`, and the same pattern for the other tables).
-   Decide per table: drop the count, or keep it only where the table is core-only (a fed/prov-only count
-   doesn't move when a local row is added). **Recommended: keep counts for tables that are wholly core, drop
-   them for `programs`, `local_resources`, `geography_crosswalk` and `program_interactions`,** which all carry
-   local rows.
-2. **`scripts/build_alpha_context.py` `coverage_index()`** — drop `: N municipal programs, N local
-   organizations` from each area line. **Keep the area name, the municipality list, and the separated-city
-   clause.** Keep the surrounding guidance paragraph verbatim.
-3. **`alpha_system_prompt.md` Scope prose** — the three phrases `check_coverage_sync.py` enforces
-   (`151 programs`, `70 federal/provincial + 82 municipal`, `82 municipal programs and 96 local resources`).
-   Rewrite them without counts, then **update `check_coverage_sync.py` to stop requiring them** — the area
-   *completeness* checks stay (they are the drift guard that caught the York omission); only the count
-   assertions go. Leaving the guard asserting counts that no longer exist would fail the build forever.
-
-### Verification (before any model run)
-
-```bash
-sh scripts/regenerate_artifacts.sh
-```
-
-Then prove the narrowing by construction — append a throwaway local program row to an existing area, rebuild,
-and diff:
-
-```bash
-python3 scripts/build_alpha_context.py --mode=core | diff alpha_context_core.txt -
-```
-
-**Empty diff = done.** Non-empty = a count is still leaking into core; find it before spending anything on a
-model run. Revert the throwaway row. (This is exactly how the three-count finding was measured; it takes
-under a minute.)
-
-### The gate
-
-- **Two arms, counts-in vs counts-out, model held constant** (`claude-sonnet-5`, thinking OFF, max_tokens
-  16000 — memory `model-and-runtime-config`).
-- **Run it as its own clean arm.** Do **not** bundle it with a data change or an onboarding: two changes in one
-  run cannot be attributed (memory `feedback-clean-eval-loop`).
-- **Weight the reading toward where counts could plausibly matter.** The hypothesis being tested is *"the model
-  reads these counts to calibrate how much local depth to promise."* So the scenarios that decide it are:
-  the **uncovered-locale negative path** (does it still decline cleanly for London/Ottawa?), any **"do you
-  cover X"** scenario, and **local-depth answers** in a covered area (does it get vaguer, or start
-  overpromising?). Run the full suite, but read those first.
-- **Attribution:** memory `golden-suite-variance-floor`. No regression is attributable from one sample per arm
-  — re-sample the disputed scenarios (`scripts/diff_golden_arms.py --resample` / `--b-resample`), read the
-  failing **item**, then the **answer**.
-- **Cost:** full 44 ≈ **$4.76/arm** → ~$9.50 for two arms, ~**$10–12** with resampling. Same shape and roughly
-  the same price as the sharding gate ($9.86 all-in). **Owner go-ahead required** (memory
-  `gated-opus-run-approval`).
-
-### Done when
-
-- [ ] All three count sites removed; `check_coverage_sync.py` updated to match (area completeness still enforced).
-- [ ] The throwaway-row diff above comes back **empty**.
-- [ ] Two-arm gate run, owner-approved, result attributed per the variance floor.
-- [ ] `landscape_onboarding_runbook.md` §4A table row 2 updated — a local row add is now slice-only.
-- [ ] Memory `store-only-vs-served-gate` + `retrieval-sharding-decision` updated with the new rule.
-- [ ] **If the gate says the counts were load-bearing** (declines get vaguer, local promises get looser):
-      **keep them, revert, and record that in §4A as a measured negative.** That is a real result, not a
-      failure — it means the shared block is doing calibration work we didn't know about.
+**The binding constraint on Ontario coverage is not the architecture. It is data labour** — 41 more areas of
+contact verification, the constraint every onboarding record from Hamilton onward names as the long pole.
 
 ---
 
-## 2. Prereq B — measure what a sprint does to CORE SIZE (the one that could block it)
+## 1. The target, sized
 
-**This is the prerequisite that matters most, and §1 does nothing for it.**
+**47 Service System Managers** cover Ontario — 37 CMSMs + 10 DSSABs (`notes/region_structure_audit.md` §6,
+sourced from the MCCSS list; audited 2026-06-11). That is the number of area slices at full coverage. **We
+have 6.**
 
-A local resource whose catchment spans **more than one covered service area renders into CORE**, not into any
-slice (`shard_classify.classify_resource` — recall-safe by design). **Today that is 10 rows**, and the
-validator prints them on every run:
+The other region systems are what generate the cross-area problem, and they are all far coarser than the SSM
+partition — each one spans several SSMs by construction:
 
-```
-SHARDING — 10 local resource(s) serve >1 area and render into core: loc_oh_athome_hnhb, loc_woodview,
-loc_mch_autism_program, loc_dsocwr, loc_cwsds_passport, loc_erinoakkids, loc_kerrys_place,
-loc_dso_central_east, loc_ctn_simcoe_york, loc_ysan
-```
+| Region system | Units | SSMs per unit |
+|---|---:|---:|
+| DSO regions (adult-DD front door) | 9 | ~5.2 |
+| Ontario Health atHome branches (home care) | 14 | ~3.4 |
+| Children's Treatment Centres | 21 | ~2.2 |
+| Passport agencies | ~9 | ~5.2 |
 
-**The hazard: that number is a function of how much of Ontario we cover.** With 6 areas, few regional bodies
-span more than one of them. With ~45 areas, **the 9 DSO regions, the Children's Treatment Centres, the Passport
-agencies and the Ontario Health atHome regions each span many covered areas** — so a large share of what is
-today slice-local **migrates into core**. Core grows, slices shrink, and the per-area prefix stops being cheap.
+**~53 infrastructure rows that are multi-SSM by definition**, before counting regional legal clinics
+(Ontario has ~72 community legal clinics) and regional service providers.
 
-### Two thresholds, and only one of them is about this sprint
+**Projected Layer 1 at 47 areas** (linear from today's 6 areas: 81 local programs, 87 local `local_on`
+resources): **~634 local programs · ~682 local resources.** Federal/provincial is fixed at 70 programs.
 
-They are easy to confuse. They measure different things and move in **opposite directions** as we add areas.
+---
 
-| | What it is | Today | Adding local areas… |
+## 2. The numbers behind the verdict
+
+**Measured** (`retrieval_design.md` §10.2, and today's validator run):
+
+- core **235,650 tokens** = 67.2% of the whole rendered Layer 1
+- slices **13,431 peel · 15,968 halton · 23,948 toronto · 24,879 simcoe · 28,036 hamilton**
+- **10** local resources currently span >1 covered area and render into core
+- real per-row cost, derived from §2.1 × the measured 1.543 tokenizer ratio: **~372 tokens per resource row**,
+  **~810 per local program row** (cross-checks against the Hamilton slice to within a few %)
+
+**Two thresholds — they measure different things and move in OPPOSITE directions as areas are added:**
+
+| | What it is | Today | Adding areas… |
 |---|---|---|---|
-| **Ratio warn — 70%** | core chars ÷ the **whole** rendered Layer 1 (`alpha_context_compact.txt` = core + every slice). A **sharding-effectiveness** signal: the higher it goes, the less sharding buys, because more of the corpus is in the block everyone reads. `SIZE_WARN_CORE_PCT` in `validate_data.py`; the warn text names the cause it watches for — *"fed/prov depth is growing faster than the local tier"*. | **67.2%** (so ~33% is dispersed across the six slices) | **pushes it DOWN.** Every new area adds slice content to the denominator. A 45-area landscape would put this well below 70%. **This threshold is not the sprint's problem.** |
-| **Absolute core — ~300K tokens** | the real size of the block every user reads. `retrieval_design.md` §8: core past **~300K tokens reopens agentic retrieval** — i.e. reverses the architecture decision sharding was chosen over. | **235,650 tokens** → **~64K tokens of headroom (~27%)** | **pushes it UP**, via the resource migration above. **This is the sprint's problem.** |
+| **Ratio warn, 70%** | core ÷ the whole rendered Layer 1. A *sharding-effectiveness* signal — how much of the corpus everyone reads. `SIZE_WARN_CORE_PCT`; the warn text names what it watches for: *"fed/prov depth growing faster than the local tier"*. | 67.2% | **pushes it DOWN** (new slice content enlarges the denominator). **Not the sprint's problem.** |
+| **Absolute core, ~300K tokens** | the real size of the block every user reads. `retrieval_design.md` §8: past this, agentic index+fetch retrieval reopens — the architecture decision sharding won. | **235,650** → ~64K headroom (~27%) | **pushes it UP**, via the resource migration. **This is the sprint's problem.** |
 
-So the sprint makes the *ratio* look better while eating the *absolute* headroom. Measure the absolute.
+**Projection at 47 areas, current rule vs the fix** (assumption: enumerations in core grow ~5K tokens across
+47 areas / 444 municipalities; the cross-area row count is the uncertain input, so it is bracketed):
 
-### The measurement (cheap, do it before committing to the sprint)
+| Scenario | Rows promoted to core | Core | vs 300K trigger |
+|---|---:|---:|---|
+| Current rule — LOW (infrastructure + a few providers) | ~100 | **278K** | just under — no margin |
+| Current rule — HIGH (regional clinics + providers too) | ~250 | **334K** | **OVER** |
+| **Duplicate into slices instead** | 0 | **~241K** | **~20% headroom, and flat in geography** |
 
-Onboard **two or three adjacent regions in a scratch branch — Durham, Waterloo, Niagara are the natural
-candidates** — to *crosswalk + shared-regional-bodies depth only* (not full program depth; this is a
-measurement, not an onboarding). Then read the validator's size report and record:
-
-- the cross-area resource count (10 → ?), and which rows migrated;
-- core size as a % of compact, and in real tokens;
-- extrapolate to ~45 areas and compare against the ~300K-token trigger.
-
-### The decision it feeds
-
-If the extrapolation puts core anywhere near the trigger, **the sprint needs a design answer first**, not a
-bigger budget. Options to weigh at that point (not decided here): a per-region tier between core and slice;
-attaching multiple slices for shared bodies rather than promoting them to core; or accepting the agentic-
-retrieval reopen that §8 anticipates. **Do not start a 40-area sprint without this number.**
+Slice side of the fix: each area's slice gains the ~10 regional bodies that serve it, **+~3.7K tokens**.
+Deepest slice (Hamilton) **28.0K → 31.8K**, i.e. **64% of the ~50K/area trigger.**
 
 ---
 
-### One more sprint consequence: the full-context arm stops being runnable
+## 3. The required change — cross-area resources duplicate into slices, never promote to core
 
-The golden gate's control arm is the **whole** compact artifact. That is 358K tokens today. At ~45 areas it
-lands near the **~1.18M tokens** §1/§2 of `retrieval_design.md` already projected for all-Ontario full context
-— **over Sonnet's 1M window**. So somewhere during the sprint, "full vs sharded" stops being a runnable
-comparison, and with it the harness that has validated every context change to date. **That is an input to
-prereq §4 (gate design), and it has a deadline attached: the last chance to re-baseline against a full-context
-arm is before the corpus outgrows the window.**
+**Today** (`shard_classify.classify_resource`): `jurisdiction=provincial_on` → core; `local_on` spanning
+exactly one covered area → that slice; **spanning >1 covered area → core.** The last branch is documented as
+"recall-safe: everyone sees them," and at 6 areas it costs ~10 rows. It does not survive contact with 47.
 
----
+**Change to:** a `local_on` resource renders into **every** covered service area it serves. One area → one
+slice (unchanged). Several → several slices, duplicated.
 
-## 3. Prereq C — locale-collision policy at Ontario scale (decision needed)
+**Why this is right, not just cheaper:**
+- **Recall is unchanged or better.** A family sees every body that serves *their* area — which is the set they
+  could actually use. Nothing they can use disappears.
+- **It removes waste, not signal.** Under the current rule a Thunder Bay family carries Toronto's DSO office
+  and a Windsor family carries Simcoe's CTC. Duplication puts each row only where it applies.
+- **It obeys the cascade invariant.** Sharing still decreases outward; nothing per-user moves ahead of a
+  shared breakpoint.
+- **Duplication is cheap in exactly the place it lands.** A slice is read by one area's families. A core row is
+  read by all 47 areas' families, forever.
 
-Today: **406 tokens over 6 areas · 3 dropped as ambiguous (`clearview`, `sheridan`, `york`) · 43 dropped as
-risky bare forms.** The rule is *any token resolving to more than one area is dropped* — **symmetrically**, so
-both areas lose it (`landscape_onboarding_runbook.md` Phase A step 6, Phase F step 3).
-
-**At 6 areas, 3 collisions is a rounding error. At 45 areas covering an Ontario full of repeated township and
-settlement names, it may not be** — and every drop is a family whose own town's name no longer reaches their
-local data.
-
-**Decide before the sprint:** does "drop on ambiguity" remain right at scale, or does an ambiguous token need
-to **ask** ("Clearview — the township in Simcoe County, or the Oakville neighbourhood?") instead of silently
-routing to core-only? The asymmetry that justifies dropping — a miss is harmless, a false attach is not —
-still holds, but a *question* is strictly better than a miss and costs one turn. **Measure first:** build the
-matcher over the projected full-Ontario crosswalk and count the collisions before choosing.
-
----
-
-## 4. Prereq D — gate design for a 40-area sprint (decision needed)
-
-`§4A` already says an onboarding's gate can narrow to **a representative subset plus the new area's scenarios**
-as a **judgement about risk**, never a structural guarantee. That judgement was written for onboarding areas
-one at a time.
-
-**A sprint breaks the arithmetic**: 40 onboardings × a full-or-near-full gate each is neither affordable nor
-useful, and the suite cannot carry representative scenarios for 45 areas. **Decide before the sprint:** the
-batching unit (per area? per wave of 5? one gate at the end?), what the representative subset is, and what a
-new area must contribute to the suite (today: its scenarios + its locale fixtures — Phase G). Note that
-batching areas into one gate also batches the **cold core rewrites** into one deploy, which is the same
-discipline `layer1-census` and memory `warmer-cost-discipline` already apply.
+**What it touches:**
+1. `scripts/shard_classify.py` — `classify_resource()` returns a **set** of destinations, not one; the module's
+   docstring rule for `local resource` is rewritten.
+2. `scripts/build_alpha_context.py` — slice assembly emits a resource into each of its areas.
+3. `scripts/check_shard_reconstruction.py` — **the important one.** It proves core+slices reconstruct the
+   compact artifact with zero rows lost, invented or duplicated. Deliberate duplication must become
+   *expected and declared* rather than a failure, without weakening the "no row silently lost or misfiled"
+   guarantee that is the whole point of the check.
+4. `scripts/validate_data.py` — the cross-area report becomes "N resources duplicated across M slices"; the
+   totality check still requires every row to reach at least one destination.
+5. **Served-bytes change → full gate** (`landscape_onboarding_runbook.md` §4A). Rows move out of core into
+   slices, so both change. Run it as its own clean arm.
 
 ---
 
-## 5. Beyond the sprint — the SECOND PROVINCE needs a shard axis that doesn't exist yet
+## 4. Risks and thresholds, explicitly
 
-Not a prerequisite of the Ontario sprint. Recorded here because it is the thing that genuinely threatens the
-~300K core trigger, and because the sprint's outcome feeds it.
+| # | Risk | Threshold / today | Verdict |
+|---|---|---|---|
+| **R1** | **Cross-area resources flood core** as coverage grows | ~300K tokens reopens agentic retrieval; projected **278K–334K** under the current rule | **BLOCKING — fix §3 before the sprint.** Fixed: core flat at ~241K |
+| **R2** | **A single slice outgrows its budget** | ~50K tokens/area reopens per-query retrieval; deepest today **28.0K**, **31.8K** after §3 (64%) | **Watch.** ~1.6× depth headroom on our deepest-modelled area. A Toronto/Ottawa/Peel modelled deeper than Hamilton is the case to re-measure |
+| **R3** | **Both size warns are RATIOS and go blind at scale** | slice warn = 8% of the compact artifact. At 47 areas compact ≈ 1.18M tokens, so 8% ≈ 94K — **a slice could breach the 50K trigger and never warn** | **Small, real, fix with §3.** Convert `SIZE_WARN_CORE_PCT` / `SIZE_WARN_SLICE_PCT` to **absolute token budgets** (~300K core, ~50K slice) — the ratios stop meaning anything once the denominator is dominated by slices nobody reads together |
+| **R4** | **Locale-name collisions** across 444 municipalities | ambiguous tokens are dropped **symmetrically** — both areas lose the name. **3 collisions at 6 areas**; unknown at 47 | **Measure before the sprint** (§5.2). Decide whether "drop" becomes "ask which one" |
+| **R5** | **The golden control arm stops being runnable** | full-context artifact ≈ **1.18M tokens** at 47 areas — over Sonnet's 1M window | **Deadline attached.** Full-vs-sharded has validated every context change to date; re-baseline before the corpus outgrows the window (§5.3) |
+| **R6** | **Fed/prov depth growth** — the thing the 300K trigger was actually written for | census waves + deep-dives add to core directly; unaffected by §3 | **Unchanged by the sprint**, but it shares the same ~59K headroom. Budget core growth across both |
+| **R7** | **Data labour** — 41 more areas of six-test verification | Hamilton→Simcoe: ~1 area per working session; contact verification is the long pole in every onboarding record | **The actual binding constraint.** Not an architecture problem, and no architecture change relieves it |
 
-**Today the design has exactly one shard axis: service area.** Everything provincial is **core** — read by
-every user, by definition (`shard_classify`: `jurisdiction=provincial_on` → core). That is correct while we
-serve one province. It stops being correct at two: an Ontario family would carry British Columbia's entire
-provincial tier in their prefix, and vice versa.
-
-**And provincial Ontario is not a rounding error — it is the largest single thing in core:**
-**43 of the 70 fed/prov programs are `provincial_on`** (27 federal), plus 9 provincial local-resource rows,
-plus most of the requirements, joins and interaction rules, which are Ontario mechanisms (ODSP, Passport,
-ACSD, SSAH). A second province added the *current* way — straight into core — would push core through the
-~300K trigger quickly, and a third would not be arguable.
-
-**The fix is the cascade we already have, one tier deeper:** federal core (everyone) → **province slice** →
-service-area slice → profile → conversation. It obeys the existing invariant (sharing decreases outward,
-nothing per-user ahead of a shared breakpoint) and it **shrinks today's core substantially**, since Ontario's
-provincial tier would move out of everyone's shared block into an Ontario slice. **That buys back the headroom
-this spec is worried about rather than spending it.**
-
-**So the sequencing insight worth holding:** the province axis is not only a new-province problem. It is also
-the most direct answer to core-size pressure from the Ontario sprint, and `landscape_onboarding_runbook.md` §7
-already records the prerequisite that `service_area_of()` / `AREA_PREFIXES` are Ontario-specific and must be
-generalised first. **If prereq §2's measurement comes back tight, evaluate the province axis as the response —
-before considering the agentic-retrieval reopen in `retrieval_design.md` §8.**
+**Not a risk: per-turn cost.** Warm prefix at full coverage ≈ **261K tokens** vs **249K–264K today**. Coverage
+going from 6 areas to 47 does not move what an answer costs. That is the design working.
 
 ---
 
-## Sequencing summary
+## 5. The other prerequisites
 
-1. **§2 first** (measure core growth) — it is the only one that can say *don't run the sprint in this shape*.
-2. **§1** (counts out of core) — cheap to validate now, expensive to validate later, pays back across the
-   whole post-sprint workload. Owner-gated, ~$10–12, its own clean arm.
-3. **§3 and §4** (policy decisions) — settle before the first sprint area, not during.
-4. **Then the sprint**, running `landscape_onboarding_runbook.md` §4 per area with §4A governing gate scope.
+### 5.1 Take the derived row counts out of core (was the headline; now second to §3)
 
-§1 and §2 are independent and can run in either order or in parallel; §2 is listed first because it is the one
-that can change the plan.
+**Goal:** adding or removing a local row in an already-covered area leaves core byte-identical, so its gate
+narrows structurally to that area's scenarios (§4A row 1) instead of a core rewrite for everyone.
+
+**Important scope correction:** this makes **adding a row to an area we already cover** slice-only. It does
+**not** make **onboarding a new area** slice-only, and that cannot be fixed — the area list must stay in core
+so the model can answer "do you cover Ottawa?" for a family whose area has no slice. *(At full Ontario
+coverage that question's answer is always yes, so the index can eventually compress — a saving, not a
+constraint.)*
+
+**All three count sites must go, or nothing narrows** (measured by appending a dummy Hamilton row and diffing
+the built core):
+1. `build_alpha_context._schema_fragments()` — the per-table row counts. Keep them for wholly-core tables;
+   drop for `programs`, `local_resources`, `geography_crosswalk`, `program_interactions`.
+2. `build_alpha_context.coverage_index()` — drop `: N municipal programs, N local organizations`. **Keep the
+   area name, municipality list and separated-city clause.**
+3. `alpha_system_prompt.md` Scope prose — the three phrases `check_coverage_sync.py` enforces; then update the
+   guard to stop requiring counts (its **area-completeness** checks stay — that is the drift guard that caught
+   the York omission).
+
+**Prove it before spending anything:** append a throwaway local row, then
+`python3 scripts/build_alpha_context.py --mode=core | diff alpha_context_core.txt -`. **Empty = done.**
+
+**Gate:** two arms, counts-in vs counts-out, model constant, **its own clean arm** (never bundled with a data
+change — memory `feedback-clean-eval-loop`). Read first the scenarios where counts could plausibly be doing
+calibration work: the uncovered-locale negative path, "do you cover X", and local-depth answers. Attribution
+per memory `golden-suite-variance-floor`. **~$10–12**, owner-gated. **If the counts turn out to be
+load-bearing, keep them and record the measured negative** — that is a result, not a failure.
+
+**Why before the sprint:** cheap to validate against 6 areas and 44 scenarios, expensive against 47; it
+removes a recurring "fix three prose phrases or the build fails" step; and the payback lands post-sprint, when
+the workload becomes census/refresh/corrections across 47 areas.
+
+### 5.2 Locale-collision policy at 444 municipalities
+
+Today: **406 tokens over 6 areas · 3 dropped ambiguous (`clearview`, `sheridan`, `york`) · 43 dropped risky
+bare forms.** Build the matcher over a projected full-Ontario crosswalk and **count the collisions before
+choosing**. Then decide: does "drop on ambiguity" hold, or does an ambiguous token need to **ask**
+("Clearview — the township in Simcoe County, or the Oakville neighbourhood?")? The asymmetry that justifies
+dropping still holds — a miss is harmless, a false attach is not — but a question beats a miss and costs one
+turn.
+
+### 5.3 Gate design for a multi-area sprint
+
+47 onboardings × a near-full gate is neither affordable nor useful, and the suite cannot carry representative
+scenarios for 47 areas. Settle before the first sprint area: the batching unit (per area? per wave of 5? one
+gate per wave?), what the representative subset is, and what each new area must contribute (today: its
+scenarios + its locale fixtures — runbook Phase G). Batching areas also batches the cold core rewrites into
+one deploy — the same discipline `layer1-census` and memory `warmer-cost-discipline` already apply. **Fold in
+R5: decide what replaces full-vs-sharded once the control arm no longer fits the window.**
+
+---
+
+## 6. Multi-province — future plan, deliberately NOT designed here
+
+Owner direction (2026-08-11): **we design for Ontario.** Every user is in Ontario, so federal + provincial-ON
+apply to everyone and correctly live in core. Additional provinces remain a future plan with **no design work
+now**.
+
+Two facts worth carrying forward so the future decision starts informed, and nothing more:
+- Everything `provincial_on` is core today. That is correct for one province and would be wrong for two —
+  **43 of our 70 fed/prov programs are provincial** (27 federal), plus most requirements, joins and
+  interaction rules.
+- When that day comes, the natural move is the existing cascade one tier deeper (federal core → province →
+  service area → profile). `landscape_onboarding_runbook.md` §7 already records the prerequisite:
+  `service_area_of()` / `AREA_PREFIXES` encode Ontario's CMSM structure and would need generalising first.
+
+---
+
+## Sequencing
+
+1. **§3 — change the cross-area resource rule.** Blocking. Do it before the sprint; it is what makes Ontario
+   coverage feasible. Full gate, own clean arm. Fold in **R3** (absolute size budgets) — same change, same run.
+2. **§5.1 — counts out of core.** Cheap now, expensive later, pays back across the whole post-sprint workload.
+   Own clean arm, ~$10–12.
+3. **§5.2 and §5.3 — the two policy decisions.** Settle before the first sprint area, not during.
+4. **Then the sprint**, running `landscape_onboarding_runbook.md` §4 per area with §4A governing gate scope,
+   re-measuring core and the deepest slice every wave against **R1/R2**.
+
+§3 and §5.1 both touch served bytes and both need a gate; they are **independent changes and must not share an
+arm** — but they can run back-to-back in one approved session.
 
 ---
 
 ## Related
 
-- `landscape_onboarding_runbook.md` §4A — the gate-scope rule this spec would amend (row 2).
-- `notes/retrieval_design.md` §8 (revisit triggers), §10.5–§10.6 (the measurements behind §0).
-- `scripts/shard_classify.py` — the authoritative classification rules, incl. the cross-area resource rule in §2.
-- `notes/roadmap.md` parking lot — the shorter form of §1.
+- `notes/region_structure_audit.md` §6 — the 47 SSMs and the region-system unit counts §1 is built on.
+- `notes/retrieval_design.md` §8 (revisit triggers), §2.1 (per-section token composition), §10.2 (measured sizes).
+- `landscape_onboarding_runbook.md` §4A (gate scope), Phase B (the cross-area resource note §3 rewrites), §7.
+- `scripts/shard_classify.py` — the authoritative classification rules §3 changes.
 - Memories: `ontario-expansion-prereqs`, `retrieval-sharding-decision`, `store-only-vs-served-gate`,
-  `golden-suite-variance-floor`, `gated-opus-run-approval`, `feedback-clean-eval-loop`, `warmer-cost-discipline`.
+  `golden-suite-variance-floor`, `gated-opus-run-approval`, `feedback-clean-eval-loop`, `warmer-cost-discipline`,
+  `region-structure-audit`.

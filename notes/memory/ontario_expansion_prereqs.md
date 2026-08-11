@@ -1,59 +1,65 @@
 ---
 name: ontario-expansion-prereqs
-description: Before the Ontario-wide local-area sprint, four prerequisites must be settled — spec at notes/spec_ontario_expansion_prereqs.md. Core-growth measurement can block the sprint; counts-out-of-core is cheap now, expensive later.
+description: "VERDICT: full Ontario coverage (47 SSMs) IS achievable on the current architecture and per-turn cost stays flat — but the cross-area-resource rule must change first or core breaches its ~300K trigger. Spec: notes/spec_ontario_expansion_prereqs.md."
 metadata:
   node_type: memory
   type: project
 ---
 
-**Owner intent (2026-08-11): a future sprint takes the local tier from 6 Service System Managers to most or
-all of Ontario's ~45.** Not scheduled. Before it starts, read
-**`notes/spec_ontario_expansion_prereqs.md`** — the four prerequisites and the order to take them.
+**Design target (owner, 2026-08-11): every resident of Ontario.** Federal + provincial-ON apply to every user
+and stay in core; local content is sliced per service area. **Multi-province is a future plan with NO design
+work now** — don't spec it. Full analysis: **`notes/spec_ontario_expansion_prereqs.md`**.
 
-**The correction the spec exists to hold onto.** Removing the derived row counts from the shared core makes
-**adding a row to an area we already cover** slice-only. It does **NOT** make **onboarding a new area**
-slice-only, and that cannot be fixed: the area LIST and its municipalities must stay in core, because a family
-whose area has no slice sees only core and the model must be able to answer "do you cover Ottawa?" — without
-the list it can't tell "no local data for Ottawa" from "none for Markham either". **So every new-area
-onboarding rewrites core and carries a full gate, before and after this work.** Measured 2026-08-11 by
-appending a dummy Hamilton row and diffing the built core: a local row add moves exactly three counts (schema
-summary `programs (N rows)`, the COVERAGE INDEX per-area count, and three hand-written Scope phrases
-`check_coverage_sync.py` blocks the build over) — **all three must go, or nothing narrows.**
+## The verdict
 
-**The four prereqs, in order:**
+**YES — Ontario-wide coverage works on this architecture, and per-turn cost does NOT rise with coverage**
+(warm prefix ~261K tokens at 47 areas vs 249K–264K today). **But one rule must change first, and it is not the
+one we were worried about.**
 
-1. **§2 FIRST — measure core growth (the one that can block the sprint).** A local resource spanning >1
-   *covered* area renders into CORE, not a slice. **10 rows today**; at ~45 areas the DSO regions, CTCs,
-   Passport agencies and OH atHome regions each span many covered areas, so a large share of today's slice-local
-   data **migrates into core**. **Two thresholds, opposite directions — don't confuse them:** the validator's
-   **70% ratio warn** (core ÷ the whole rendered Layer 1, 67.2% today) is a *sharding-effectiveness* signal and
-   adding areas pushes it **DOWN**; the one the sprint threatens is the **absolute core size**, ~235,650 tokens
-   today against the **~300K** trigger that reopens agentic retrieval (`retrieval_design.md` §8) — **~64K
-   tokens, ~27% headroom.** Measure it by onboarding Durham/Waterloo/Niagara to crosswalk + shared-bodies depth
-   on a scratch branch and reading the validator's size report. **Do not start a 40-area sprint without this
-   number.** Related: at ~45 areas the full-context artifact exceeds Sonnet's 1M window, so the full-vs-sharded
-   golden arm stops being runnable — re-baseline before that point (spec §2, §4).
-2. **§1 — take the derived counts out of core.** Worth doing **before** the sprint, but for the right reasons:
-   it is cheap to validate against 6 areas and a 44-scenario suite and expensive against 45; it removes a
-   recurring "fix three prose phrases or the build fails" step; and the payback lands post-sprint, when the
-   workload becomes census/refresh/corrections across 45 areas — exactly the class it converts from full gate
-   to slice-only. Own clean arm, two arms, ~$10–12, owner-gated. **If the gate shows the counts were
-   calibrating the model's local promises, keep them and record the measured negative.**
-3. **§3 — locale-collision policy at scale.** Ambiguous tokens are dropped **symmetrically** (both areas lose
-   the name). 3 collisions at 6 areas; unknown at 45. Decide whether "drop" should become "ask which one".
-4. **§4 — gate design for a sprint.** 40 × a near-full gate is not affordable; the suite can't carry
-   representative scenarios for 45 areas. Settle the batching unit before the first area.
+**The blocker (R1):** a local resource serving >1 *covered* area is currently **promoted into core**. Written
+when 6 areas were covered and ~10 rows spanned them; it **inverts at scale**, because Ontario's region systems
+are all far coarser than the SSM partition — 9 DSO regions (~5.2 SSMs each), 14 OH atHome branches (~3.4), 21
+CTCs (~2.2), ~9 Passport agencies (~5.2) = **~53 infrastructure rows multi-SSM by construction**, plus regional
+legal clinics and providers. Projected core: **278K–334K tokens against the ~300K trigger** that reopens
+agentic retrieval — the sprint walking into the architecture decision sharding won.
 
-**Beyond the sprint — the second PROVINCE needs a shard axis that doesn't exist (spec §5).** There is exactly
-one shard axis today: service area. Everything `provincial_on` is **core**, read by every user — fine for one
-province, wrong for two. And provincial Ontario is the biggest thing in core: **43 of the 70 fed/prov programs**
-(27 federal), plus most requirements/joins/interactions. Adding a second province the current way would push
-core through ~300K fast. **The fix is the existing cascade one tier deeper — federal core → province slice →
-area slice → profile — and it SHRINKS today's core**, buying back headroom rather than spending it. So if the
-§2 measurement comes back tight, evaluate the province axis as the response *before* the agentic-retrieval
-reopen.
+**The fix:** render a cross-area resource into **each covered area's slice (duplicated)**, never promote to
+core. Then **core is flat in geography** (~241K; only fed/prov depth grows it, as designed), deepest slice
+28.0K → 31.8K (64% of the ~50K/area trigger). Recall is unchanged — a family sees every body serving *their*
+area — and it deletes real waste (today a Thunder Bay family carries Toronto's DSO office). Touches
+`shard_classify.classify_resource` (returns a SET), slice assembly, and **`check_shard_reconstruction.py`**,
+where declared duplication must become expected without weakening "no row silently lost or misfiled".
+Served-bytes change → full gate, own clean arm.
 
-**How to apply.** The `layer1-onboard-area` skill points here, so a request to add an area surfaces it. For a
-**single** area, run the runbook normally — these prereqs govern the **sprint**, not one-off onboardings.
-Related: [[landscape-onboarding-runbook-plan]], [[retrieval-sharding-decision]], [[store-only-vs-served-gate]],
-[[golden-suite-variance-floor]], [[gated-opus-run-approval]], [[warmer-cost-discipline]].
+## Sizing (measured vs projected)
+
+**Measured:** 47 SSMs = 37 CMSM + 10 DSSAB (`region_structure_audit` §6, MCCSS) — we have **6**. Core 235,650
+tok; slices 13.4K–28.0K; 10 cross-area resources today; ~372 real tokens/resource row, ~810/local program row.
+**Projected at 47 areas:** ~634 local programs, ~682 local resources; full-context artifact ~1.18M tokens.
+
+**Two thresholds, opposite directions — never confuse them.** The **70% ratio warn** (core ÷ the whole rendered
+Layer 1, 67.2% today) measures *sharding effectiveness* and adding areas pushes it **DOWN**. The one that binds
+is the **absolute core, ~300K tokens** (235,650 today, ~27% headroom). **R3: both warns are ratios and go blind
+at scale** — at 47 areas the 8% slice warn ≈ 94K, so a slice could breach its 50K trigger silently. Convert
+both to absolute token budgets.
+
+## The other prereqs, and the real constraint
+
+- **Counts out of core** — makes a row add to an *already-covered* area slice-only. **Does NOT make onboarding
+  a new area slice-only** (the area list must stay in core for "do you cover Ottawa?"). All three count sites
+  or nothing narrows. Cheap to validate at 6 areas, expensive at 47. ~$10–12, own clean arm.
+- **R4 locale collisions** at 444 municipalities — dropped **symmetrically** (both areas lose the name). 3 at 6
+  areas; unknown at 47. Measure, then decide if "drop" becomes "ask which one".
+- **R5 the golden control arm dies** — full context ~1.18M tokens exceeds the 1M window partway through the
+  sprint. Full-vs-sharded has validated every context change to date; re-baseline before that point.
+- **R7 — the actual binding constraint is DATA LABOUR**, not architecture: 41 more areas of six-test contact
+  verification, the long pole in every onboarding record since Hamilton. No architecture change relieves it.
+
+**Sequencing:** cross-area rule (+ absolute budgets) → counts out of core → the two policy decisions → sprint,
+re-measuring core and the deepest slice each wave. The first two both touch served bytes and **must not share
+a gate arm**.
+
+**How to apply.** `layer1-onboard-area` points here, so a request to add areas surfaces it. **One** area: run
+the runbook normally — this governs the sprint. Related: [[landscape-onboarding-runbook-plan]],
+[[retrieval-sharding-decision]], [[store-only-vs-served-gate]], [[golden-suite-variance-floor]],
+[[gated-opus-run-approval]], [[region-structure-audit]], [[warmer-cost-discipline]].
