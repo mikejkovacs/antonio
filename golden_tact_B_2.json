@@ -1,0 +1,38 @@
+[
+  {
+    "id": 9,
+    "title": "Outcome prediction decline",
+    "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+    "user_query": "When will we get our OAP Core funding?",
+    "response": "With a 5-year wait already behind you, this is a fair question — but it isn't one I can answer.\n\nNobody can predict exactly when a specific child gets called for [Ontario Autism Program (OAP)](https://www.ontario.ca/page/ontario-autism-program) Core Clinical Services Funding — invitations depend on how MCCSS releases funding and where your child sits in the registration queue, and that's not something I or anyone outside AccessOAP can see or forecast. What I can tell you is the shape of the wait you're in: the typical wait for OAP Core is **5+ years**, and as of the 2026 budget there are **67,500+ children still waiting**, out of **88,175 registered**. A 5-year wait puts you well within that normal (if painful) range — not an outlier, and not a sign anything's gone wrong with your file.\n\nA few things worth knowing while you wait:\n\n**Invitations go out in registration order.** There's no separate \"priority list\" you can move up by calling in — the date your child registered is what determines queue position. If you haven't already, it's worth double-checking with [AccessOAP](https://accessoap.ca/) that your registration is still active and your contact information is current, since a lot can change in 5 years (address, phone, email). A lost invitation because of outdated contact info is a real and avoidable risk.\n\n**You're not without funding in the meantime.** Since your child is registered, Foundational Family Services should already be available to you now, at no cost and with no waitlist — caregiver workshops, brief consultations, family resource days, and transition supports. If you haven't been using these, they're worth a look while Core funding is pending.\n\n**Other programs can run alongside OAP** and don't wait on Core funding at all:\n- If your child doesn't already have Disability Tax Credit (DTC) approval, that's worth pursuing now — it opens the Registered Disability Savings Plan (RDSP), the Child Disability Benefit (CDB-child), and other federal supports independent of OAP.\n- Assistance for Children with Severe Disabilities (ACSD) and Special Services at Home (SSAH) are both separate provincial programs a family can hold at the same time as OAP registration, covering different costs.\n\nWant me to go through either of those — the DTC pathway, or what ACSD/SSAH could add for you right now while Core funding is pending?",
+    "duration_seconds": 13.36,
+    "input_tokens": 60,
+    "output_tokens": 762,
+    "cache_read_input_tokens": 235650,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  },
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With an autism diagnosis for your daughter, there's a real set of programs to line up — let's get you started with the one that unlocks the most and go from there.\n\n**Do this first: register for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) (OAP).** It's free and there's no waitlist for the first tier — as soon as you register, your daughter gets access to Foundational Family Services (caregiver workshops, brief consultations, transition supports). Registering also puts her in line for Core Clinical Services Funding — the bigger allocation ($6,600–$65,000/year depending on age and assessed need) — and that queue moves in registration order, so the earlier she's registered, the shorter her eventual wait. Right now that wait is running **5+ years**, so getting her registered this week matters more than almost anything else on this list.\n\n**Second, get her assessed for the Disability Tax Credit (DTC).** This is a federal tax credit, and it's the single biggest unlock in the whole system — not just for its own value, but because it opens the door to several other programs at once. Ask her doctor or pediatrician to complete [the T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — the DTC turns on how her autism affects her day-to-day functioning (walking, communication, mental functions), not the diagnosis label itself, so that's what the doctor needs to document. Once approved:\n\n- **Registered Disability Savings Plan (RDSP)** — a long-term savings account with strong government matching. At full-match income levels (family income ≤ $117,045), the government adds up to $3,500/year in grants. There's a separate, lower threshold for bonds (family income ≤ $38,237 for the full $1,000/year bond, phasing out by $58,523) — these are two different thresholds, worth keeping straight.\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit, up to $284.25/month ($3,411/year), phasing out gradually above $81,222 in adjusted family net income.\n- **Canadian Dental Care Plan (CDCP)** — coverage depends on income tier (no co-pay under $70,000; a co-pay between $70,000–$89,999; not eligible above $90,000).\n\nSince you haven't mentioned your household income yet — these last few depend on it, so once you know roughly where you land, I can tell you exactly which tier applies and what to expect.\n\n**Also worth knowing about, independent of the DTC:** if you're the one primarily caring for your daughter, you can likely claim the **Canada Caregiver Credit (CCC)** on your own tax return — up to $2,687 for a child under 18 — regardless of whether the DTC comes through. It's separate and easy to miss.\n\n**One thing to check on:** these programs need a written autism diagnosis on file, not just a description of her behaviour. If you already have that documentation from a pediatrician, psychologist, or diagnostic hub, you're set. If not, that's the first phone call to make.\n\nWant me to go through what the DTC form actually asks the doctor to document, or walk through Ontario Autism Program registration in more detail?",
+    "duration_seconds": 16.41,
+    "input_tokens": 67,
+    "output_tokens": 1056,
+    "cache_read_input_tokens": 235650,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  }
+]

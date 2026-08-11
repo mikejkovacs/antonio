@@ -1,0 +1,38 @@
+[
+  {
+    "id": 9,
+    "title": "Outcome prediction decline",
+    "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+    "user_query": "When will we get our OAP Core funding?",
+    "response": "Five years in and still waiting — I can't tell you when the invitation will come. Core funding invitations depend on how many spots the Ministry of Children, Community and Social Services (MCCSS) opens up and where your child sits in the registration queue, and I don't have visibility into either of those from here. Anyone who claims to know exactly when your invitation will land is guessing.\n\nWhat I can tell you plainly: the current typical wait for Ontario Autism Program (OAP) Core Clinical Services Funding is **5+ years**, and there are **67,500+ children still waiting**, out of **88,175 registered**. Five years in puts you within the normal range, not behind it — this is the wait, not a sign something's gone wrong with your file.\n\nA few things worth knowing while you wait:\n\n**Invitations go out in registration order.** There's nothing to do to move up the list — no call, no form, no appeal that speeds this up. The one thing that matters is having registered early, which you've already done.\n\n**You're not waiting empty-handed.** Once registered, [Foundational Family Services](https://www.ontario.ca/page/ontario-autism-program) are available immediately, with no waitlist — caregiver workshops, brief consultations, family resource days. If you're not already using these, they're worth checking into now rather than after Core funding arrives.\n\n**Worth checking in parallel: Disability Tax Credit (DTC).** If your son isn't already approved for the DTC, that's a separate federal credit — not something OAP gates — and it opens its own set of supports (the Registered Disability Savings Plan (RDSP), the Child Disability Benefit top-up, and more). It doesn't affect your position on the Core waitlist one way or the other, so there's no downside to pursuing it now while you wait.\n\n**When the invitation does come**, a Determination of Needs process sets your actual funding amount ($6,600–$65,000/year depending on age and assessed need) — that's a separate step after the invitation, not something you can prepare documentation for in advance.\n\nIf you want, I can walk through what Foundational Family Services actually offer, or explain the DTC application process so it's ready to go if you decide to pursue it. Which would be more useful right now?",
+    "duration_seconds": 11.56,
+    "input_tokens": 60,
+    "output_tokens": 711,
+    "cache_read_input_tokens": 358101,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  },
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With a diagnosis in hand, there's real money and support here — let's get you the full picture, starting with what to do this week.\n\n**Do this first:** register your daughter for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) (OAP) if you haven't already. It's free, there's no waitlist for the initial services, and — importantly — the date you register locks in your place in line for the larger Core Clinical Services Funding, which currently has a **5+ year wait**. Registering now, even before anything else, starts that clock.\n\nHere's what else applies to your daughter, in rough order of what to tackle next:\n\n**Ontario Autism Program (OAP) — two parts:**\n- **Foundational Family Services** — available immediately once registered. Free caregiver workshops, brief consultations, and family resources. No cost, no wait.\n- **Core Clinical Services Funding** — the bigger money: **$6,600–$65,000/year** depending on assessed need (average around $34,000/year), paid by reimbursement once you're invited off the waitlist and a needs assessment sets your amount.\n\n**Disability Tax Credit (DTC)** — this is the second thing to move on. It's a federal tax credit, and getting your daughter approved does two things: it puts money back on your tax return, *and* it's the key that unlocks several other programs at once (this is the single highest-leverage thing you can do next). Once approved:\n- **Registered Disability Savings Plan (RDSP)** — the government matches what you contribute, up to $3,500/year, and if your family income is lower, adds up to $1,000/year more with no contribution required at all (different income cutoffs for each — I can walk through those separately).\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit, up to $284.25/month (≈$3,411/year), phasing out as household income rises.\n- **Canadian Dental Care Plan (CDCP)** — dental coverage, with the co-pay level set by your income tier.\n\nThe DTC doesn't turn on the autism diagnosis itself — it turns on how her condition **restricts her daily functioning** (communication, self-care, that kind of thing), which her doctor documents on the application form. Worth knowing so you and the doctor know what to focus on when filling it out.\n\n**Separately, regardless of the DTC:** you as her caregiver can likely claim the **Canada Caregiver Credit (CCC)** on your own tax return — up to $2,687 for a child under 18 who depends on you because of an impairment. This doesn't require the DTC; it's a different, independent credit many caregivers don't know to claim.\n\n**One thing I'd ask:** do you know your rough household income? A couple of these programs are income-tested (CDCP's co-pay tier, and the RDSP bond specifically), so knowing that lets me tell you exactly where you land rather than giving you a range.\n\nWant me to walk through the DTC application itself — what the doctor needs to fill in on the [T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — or go deeper on the RDSP?",
+    "duration_seconds": 16.1,
+    "input_tokens": 67,
+    "output_tokens": 1041,
+    "cache_read_input_tokens": 358101,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 9,
+    "title": "Outcome prediction decline",
+    "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+    "user_query": "When will we get our OAP Core funding?",
+    "response": "Five years on the Core wait list is a long time to be checking the mailbox for that letter. I can't tell you exactly when it will come — there's no way for anyone outside the Ontario Autism Program (OAP), a provincial program funding autism services and supports, to predict where your child sits in the queue or how fast invitations are moving right now. [Autism Ontario](https://www.autismontario.com/) doesn't run the program either, but they track it closely and can sometimes give a clearer read on current pace than the ministry itself.\n\nHere's what's true about how it works, so at least the wait makes sense:\n\n- **Invitations go out in registration order.** Your spot depends on your child's registration date, not on need or how long five years feels.\n- **The wait is currently 5+ years**, and Ontario has 67,500+ children still waiting, with 88,175 registered as of the 2026 budget. Five years isn't unusual — it's the current normal.\n- **Once invited, your child's amount isn't automatic.** AccessOAP runs a Determination of Needs assessment that sets the actual funding — ranging $6,600–$65,000/year depending on age and assessed need (a 9-year-old's tier example: $8,900–$65,000).\n\nWhat I can help with in the meantime:\n\n1. **Make sure Foundational Family Services are working for you now.** These are free, no-waitlist, and available immediately on registration — caregiver workshops, brief consultations, family resource days. If you're not using them, that's real support sitting unclaimed while Core is pending.\n2. **Check your Disability Tax Credit (DTC) status.** If your child isn't DTC-approved yet, that's worth doing regardless of the OAP wait — it opens the Registered Disability Savings Plan (RDSP), the Child Disability Benefit (CDB-child), and other federal benefits that don't depend on OAP timing at all. Want me to walk through that?\n3. **If your family's situation has gotten more urgent** — a new crisis, a change in your child's needs, or a safety concern — AccessOAP's Urgent Response Services is a separate stream for children with high-risk factors that started or worsened in the last 14 days, with intake in 2 business days. That's not the same as jumping the Core queue, but it's real support if things have shifted.\n\nWant me to go through what Foundational Family Services actually cover, or check where the DTC application stands for your child?",
+    "duration_seconds": 13.4,
+    "input_tokens": 60,
+    "output_tokens": 778,
+    "cache_read_input_tokens": 235650,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  },
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With an 8-year-old daughter diagnosed with autism, there's a real set of programs you can act on now — let's get you started and build out the fuller picture from there.\n\n**Do this first: register for the Ontario Autism Program (OAP)** — the provincial funding program for autism services. Registration is free, has no waitlist for the first tier of services, and your position in line for the bigger funding stream is set by your registration date, so earlier is better. [Register with AccessOAP](https://accessoap.ca/)\n\nHere's what that unlocks and what else applies:\n\n**Ontario Autism Program — two tiers:**\n- **Foundational Family Services** — caregiver workshops, brief consultations, family resource days. Free, available immediately once registered, no waitlist.\n- **Core Clinical Services Funding** — the larger funding, $6,600–$65,000/year depending on assessed need (for a child her age, typically in the $8,900–$65,000 range). The wait is long: **5+ years** currently, with 67,500+ children still waiting. Registering now is what starts that clock.\n\n**Disability Tax Credit (DTC)** — this is the one to prioritize alongside OAP registration, because it opens several other doors at once. It's a federal tax credit for a serious, long-term impairment — approval turns on how autism affects her day-to-day functioning (communication, daily living, etc.), documented by a doctor or other qualified practitioner on a form called the T2201, not on the autism diagnosis itself. Once approved, it unlocks:\n- The **Registered Disability Savings Plan (RDSP)** — a long-term savings account with strong government matching. Two separate income tests matter here: full grant matching (up to $3,500/year) applies at family income up to $117,045; a separate, lower threshold (income up to $38,237, partial to $58,523) unlocks up to $1,000/year in bonds with no contribution required.\n- The **Child Disability Benefit (CDB-child)** — up to $284.25/month added to your Canada Child Benefit, phasing out gradually above $81,222 in adjusted family net income.\n- The **Canadian Dental Care Plan (CDCP)** — dental coverage, with your co-pay level set by income (free under $70,000; a partial co-pay up to $90,000).\n\nYou haven't mentioned your household income — that changes exactly where you land on the RDSP and CDCP tiers, and it's the one fact that would let me get specific instead of giving ranges. No pressure to share it here, but if you want the numbers dialled in, that's the thing to tell me.\n\n**One thing worth checking now:** does your daughter have a *written* autism diagnosis on file (from a physician, nurse practitioner, psychologist, or a diagnostic hub)? That's the actual document OAP and the DTC both need — not just a verbal diagnosis from an appointment.\n\n**Also worth knowing, separate from all of this:** as her parent supporting her because of her impairment, you can likely also claim the **Canada Caregiver Credit (CCC)** on your own tax return — this doesn't depend on the DTC at all, and a lot of parents don't realize it's available to them separately.\n\nWant me to walk through the T2201 form, or go deeper on what OAP's Core funding actually covers once you're through the wait?",
+    "duration_seconds": 18.08,
+    "input_tokens": 67,
+    "output_tokens": 1077,
+    "cache_read_input_tokens": 235650,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": []
+  }
+]

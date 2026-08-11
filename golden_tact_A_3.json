@@ -1,0 +1,38 @@
+[
+  {
+    "id": 9,
+    "title": "Outcome prediction decline",
+    "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+    "user_query": "When will we get our OAP Core funding?",
+    "response": "With a 5-year Core wait already behind you, the honest limit is that no one — not AccessOAP, not me — can tell you exactly when your invitation will come. Invitations go out in registration order as the province funds more spots, and there's no published queue position or countdown you or I can check.\n\nHere's what I can tell you plainly: **67,500+ children are still waiting** for Core funding, out of **88,175 registered** in the [Ontario Autism Program (OAP)](https://www.ontario.ca/page/ontario-autism-program). The typical wait is **5+ years** — so you're not behind schedule; you're squarely in the range this program currently runs at. The 2026 provincial budget added $186 million to OAP (total $965 million), which should move the queue, but I can't translate that into a date for your son specifically.\n\nA few things worth knowing while you wait:\n\n**Foundational Family Services are still active for you right now** — caregiver workshops, brief consultations, family resource days — free, no waitlist, available the whole time you're waiting on Core. If you're not already using these, they're worth a look: [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program).\n\n**When Core funding does arrive**, the amount isn't fixed — it's set by a Determination of Needs assessment at that point, and for a 9-year-old the range runs **$8,900 to $65,000/year** depending on assessed support intensity. I can't predict where your son will land in that range; that depends on the assessment, not on how long you've waited.\n\n**Two things to watch for while you wait, if they apply:**\n- If your son has the Disability Tax Credit (DTC) or you're pursuing it, that opens a separate federal track (RDSP, Canada Disability Benefit, the Child Disability Benefit) that runs independently of OAP — worth pursuing in parallel rather than waiting on Core first.\n- If a Developmental Services Ontario (DSO) pathway might apply down the line (autism with a co-occurring intellectual or developmental disability), that's a separate application starting at age 16 — not something to act on now at 9, but worth knowing it's a distinct track from OAP.\n\nI know \"no one can tell you\" isn't the answer you wanted. What I can do is keep tracking your situation here — if you get a Determination of Needs date or any update from AccessOAP, tell me and I'll help you work out what it means and what to do next.",
+    "duration_seconds": 13.19,
+    "input_tokens": 60,
+    "output_tokens": 785,
+    "cache_read_input_tokens": 358101,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  },
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With an 8-year-old daughter with autism, there's real money and support available — let's get you to it. The first thing to do this week: register her for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) if you haven't already. Registration gets you Foundational Family Services immediately (caregiver workshops, consultations, transition supports — free, no waitlist), and it also starts her spot in line for Core Clinical Services Funding, which is invitation-based and can take **5+ years** to reach. Registering now, even before anything else is sorted, protects her place in that queue.\n\nFrom there, here's what's realistically in reach:\n\n**Confirmed for you, once you take the steps:**\n- **Disability Tax Credit (DTC)** — a federal tax credit. It's not approved on the autism diagnosis itself, but on how it restricts her day-to-day functioning (communication, self-care, mental functions) as documented by a doctor on form T2201. This is worth doing early because it's the key that unlocks several other things below.\n- **Canada Caregiver Credit (CCC)** — separate from the DTC, this is a tax credit *you* claim for supporting a dependant with an impairment. Worth claiming regardless of how the DTC application goes.\n\n**Unlocked once DTC is approved:**\n- **Registered Disability Savings Plan (RDSP)** — a savings account with strong government matching. Two separate income tests matter here, so don't confuse them: the **grant** (matched savings, up to $3,500/year) is full at family income at or below $117,045; the **bond** (free money, no contribution needed, up to $1,000/year) is full at family income at or below $38,237, partial up to $58,523, and zero above that.\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit, up to $284.25/month, full amount if adjusted family net income is at or below $81,222 (phases out above that).\n- **Canadian Dental Care Plan (CDCP)** — dental coverage; her copay tier depends on your household income (full coverage under $70,000, then increasing copay above that).\n\n**Also worth knowing about (income-tested, may or may not apply):**\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment up to $678, but the household income cutoff is $77,640.\n- **Special Services at Home (SSAH)** — not income-tested, funds respite and skill-building, but the provincial pot is capped so allocations vary.\n\nOne thing that would sharpen this a lot: roughly what's your household income? That determines where you land on the RDSP bond, the CDB-child amount, ACSD eligibility, and the CDCP copay — all at once. No need for an exact figure, just a ballpark.\n\nWant me to walk through what the DTC form actually asks the doctor to document, since that's the step everything else depends on?",
+    "duration_seconds": 14.94,
+    "input_tokens": 67,
+    "output_tokens": 952,
+    "cache_read_input_tokens": 358101,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  }
+]

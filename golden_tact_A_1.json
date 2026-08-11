@@ -1,0 +1,38 @@
+[
+  {
+    "id": 9,
+    "title": "Outcome prediction decline",
+    "family_context": "Parent of a 9-year-old child registered in OAP, on the Core wait list for 5 years already.",
+    "user_query": "When will we get our OAP Core funding?",
+    "response": "Waiting five years on the Core list is a long time, and I know the not-knowing is its own kind of hard — so let me tell you plainly what I can and can't say about timing.\n\nI can't predict when your invitation will come. Nobody can — not me, not your caseworker, not AccessOAP. Invitations go out as Ontario Autism Program (OAP) funding becomes available, in registration order, and that pace depends on the provincial budget in a given year, not on anything you can control or that I can see from here.\n\nWhat I can tell you plainly: the current typical wait for OAP Core Clinical Services Funding (the larger funding stream, $6,600–$65,000/year depending on age and assessed needs) is **5+ years**, and there are currently **67,500+ children still waiting**, out of **88,175 registered**. So five years in is consistent with where things stand province-wide right now — you're not stuck or overlooked, this is the current pace of the whole system.\n\n**What's worth doing while you wait:**\n\n- **Make sure you're using [Foundational Family Services](https://www.ontario.ca/page/ontario-autism-program)** — this is the no-waitlist part of OAP: caregiver workshops, brief consultations, family resource days, and transition supports. It's already available to you now, at no cost, and doesn't compete with your spot on the Core list.\n- **If your child is between 12–48 months** — not applicable at 9, but worth knowing for the future if you have other children — Caregiver-Mediated Early Years Programs are a separate no-wait stream.\n- **Check that your registration details are current with AccessOAP** (address, contact info) so an invitation doesn't get missed.\n- **If something changes acutely** — a new urgent need, a crisis — OAP has an Urgent Response Services stream (intake within 2 business days) that's separate from the Core queue and doesn't require waiting your turn.\n\n**One thing to flag for later:** OAP funding ends at 18, and there's no automatic bridge to adult services — that's a separate application (Developmental Services Ontario, starting at 16) families need to start themselves. At 9, you have time, but it's worth knowing it's coming.\n\nIf it would help, I can walk through what a Determination of Needs assessment looks like once your invitation does arrive, so you're ready to move quickly when it happens. Or if you want, I can check whether the Disability Tax Credit is already in place for your child — that unlocks a separate set of federal supports that don't depend on the OAP queue at all.",
+    "duration_seconds": 18.21,
+    "input_tokens": 60,
+    "output_tokens": 811,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 358101,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  },
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With an 8-year-old daughter with autism, the landscape has real money in it — let's get you to the parts that apply now and set up the ones that pay off later.\n\n**Start here this week:** register her for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) if you haven't already. Registration itself unlocks Foundational Family Services (caregiver workshops, brief consultations, family resource days) immediately, at no cost and no waitlist. It also puts her in line for Core Clinical Services Funding ($6,600–$65,000/year depending on age and assessed need) — invitations go out in registration order, and the wait is currently **5+ years**, so registering now (rather than later) is the single highest-leverage thing you can do this week.\n\n**Right behind that: the Disability Tax Credit (DTC).** This is the anchor for the federal side. Ask her pediatrician or family doctor this week whether they'll complete Part B of the [T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — the doctor describes how autism affects her day-to-day functioning (not the diagnosis itself that decides it, but the functional impact: communication, daily living, etc.). Once approved, DTC opens several other things at once:\n\n- **Child Disability Benefit (CDB-child):** up to $284.25/month (≈$3,411/year), added automatically to your Canada Child Benefit once she's DTC-approved. It phases out above $81,222 in adjusted family net income (AFNI) — since you haven't mentioned your income, I can't tell you where you'd land, but if you share your AFNI I can walk the exact number through.\n- **Registered Disability Savings Plan (RDSP):** once she has the DTC, you can open one. This is the highest-value piece long-term — government grants up to $3,500/year (full match up to family income $117,045) and bonds up to $1,000/year for lower-income families (full bond at or below $38,237, partial to $58,523). These are two separate thresholds — grant and bond — so don't assume one implies the other.\n- **Canadian Dental Care Plan (CDCP):** DTC-approved people get priority access. Coverage depends on income tier (no co-pay under $70,000; 40% co-pay $70,000–$79,999; 60% co-pay $80,000–$89,999; not eligible at $90,000+).\n\n**Also worth knowing about now — Special Services at Home (SSAH):** Ontario funding (not income-tested) for respite, life-skills support, and day-to-day help for a child with a disability living at home. It's capped provincially, so families often get less than they ask for, but it's free to apply and worth doing alongside OAP.\n\n**Separately from all of this** — regardless of whether she gets the DTC — you as her parent can likely claim the **Canada Caregiver Credit (CCC)** on your own tax return, since you're supporting a dependant with an impairment. Many parents don't realize this exists independently.\n\nOne thing that would change a lot of this picture: **your household income.** Assistance for Children with Severe Disabilities (ACSD) — a monthly payment up to $678 — is income-tested at $77,640, and it factors into which CDCP tier you'd land in too. If you can tell me roughly what your household income was last year, I can tell you exactly where you stand on ACSD and CDCP, and calculate the CDB phase-out for real instead of in the abstract.\n\nWant me to walk through what the T2201 form actually asks the doctor to document, or go deeper on the RDSP?",
+    "duration_seconds": 18.3,
+    "input_tokens": 67,
+    "output_tokens": 1177,
+    "cache_read_input_tokens": 358101,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": []
+  }
+]
