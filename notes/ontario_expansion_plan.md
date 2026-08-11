@@ -1,0 +1,318 @@
+# Ontario-wide expansion — execution plan
+
+**Written 2026-08-11.** Canonical execution plan for the arc briefed in `notes/spec_ontario_expansion_prereqs.md`.
+**End state:** (1) the cross-area architecture change SHIPPED, (2) **all 47 Ontario service-system areas live in
+Layer 1**, (3) the **refresh method DEFINED** in runbook §8 (documented, not executed).
+**Session sequence:** **E0 (architecture) → E0b (manifest + collision measurement + wave tooling) → E0c (blind
+protocol validation) → W1…W~7 (the waves) → E2 (refresh method; runs after wave 3).**
+Each `SESSION` block below is pasted VERBATIM into a fresh session and is self-contained. Sessions close out by
+updating this file (their block → DONE record; the wave tracker; anything later blocks must know).
+
+**Canonical references every session grounds in:** `notes/spec_ontario_expansion_prereqs.md` (feasibility + the
+architecture change), `landscape_onboarding_runbook.md` (§4 Phases A–H = the method; §4A = gate scope),
+`scripts/shard_classify.py` (authoritative classification rules), `notes/retrieval_design.md` §10 (shipped
+sharding record), memories `retrieval-sharding-decision` · `golden-suite-variance-floor` ·
+`model-and-runtime-config` · `proactivity-is-the-product`.
+
+---
+
+## Locked owner decisions (2026-08-11 — do not re-litigate)
+
+1. **Ordering: population-descending** across the remaining 41 areas (manifest derived in E0b, not recalled).
+2. **Wave size: 5–7 to start; may grow to 10–12 only after the first two waves prove out, with owner sign-off.**
+3. **Counts-out-of-core ships in Phase 0** (E0 Arm B), before any wave.
+4. **Thin-where-real + phone ledger:** rows missing phone-only facts ship thin with the gap tracked in
+   `notes/phone_ledger.md`; consolidated call batches on the owner's cadence. `low` confidence still ≠ ship.
+5. **Retro-completeness passes on the existing six:** Halton via E0c (free — the blind validation IS its
+   adversarial pass); the other five interleave one per wave in usage order **Toronto → Hamilton → Peel → York →
+   Simcoe**. Retro pass = critic + convergence + verified-absence grid backfill (~¼ of an onboarding), NOT a
+   freshness refresh (that's E2's method).
+
+## Standing constraints (from the briefing §7 — every session inherits these)
+
+- **Paid golden runs need explicit owner approval with a spend estimate.** Never launch one unprompted.
+- **One change per gate arm.** Bundled changes are unattributable.
+- **The attribution protocol (`golden-suite-variance-floor`):** never attribute a regression from one sample per
+  arm — `scripts/diff_golden_arms.py --resample` / `--b-resample`; read the failing item, then the answer;
+  program-mention diffs are diagnostic, never a gate. Both arms always `--thinking disabled`, confirmed from the
+  **stamped config inside the results files**, never the invocation.
+- **The renderer is the only reader of the store.** No hand-edited artifacts. `sh scripts/regenerate_artifacts.sh`
+  is the final step after any data edit; commit every generated artifact (root + `web/prompt/`).
+- **Six-test quality bar, non-negotiable:** independently verifiable entity · every typed URL live, parent AND
+  child · documented catchment · in-population service match · verifiable contact · evidence of current
+  operation. `low` confidence = does not ship.
+- **Disability-relevance scope:** generic low-income programs with no disability hook are routing knowledge, not rows.
+- **Multi-province is OUT OF SCOPE. Do not design for it.**
+- **Verify config and coverage by OBSERVATION, never by reading source** — wire bodies, Neon usage rows, rendered
+  diffs. Coldness is read from the row (`cw>0, cr=0`), never from deploy freshness.
+
+## Milestones and measurables
+
+| Milestone | Measurable definition of done |
+|---|---|
+| **M-E0** architecture shipped | Duplication + absolute budgets + counts-out-of-core live; two clean gate arms, zero content regressions each; post-deploy Neon rows show the new core size; runbook §4A + memories updated |
+| **M-E0b** pre-wave kit | Verified 47-area manifest with populations + wave partition committed; collision count MEASURED on projected full-Ontario names + owner policy decision recorded; grid/dossier/ledger templates + symmetry-audit + decline-by-area instruments committed; control arm redefined in harness |
+| **M-E0c** protocol validated | Blind Halton run scored: **≥95% row recovery AND 100% template cells dispositioned** → GO for W1. Below either bar → protocol fixed, re-validated on Peel before any wave |
+| **M-W1…W~7** coverage | Per wave: every area's grid 100% dispositioned (row or verified absence), convergence recorded (2 consecutive dry passes), critic report dispositioned, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 50K re-measured, dossiers committed, tracker row filled. Sprint ends at **47/47 areas** |
+| **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
+
+**Spend forecast (owner approvals in bold):** E0 ~**$12–15** (two arms + resample headroom) · E0c ~**$2–5**
+(narrow Halton gate, or batched into W1) · waves ~**$10 each** (~$70 total at 7 waves) · E2 $0. Grand total
+≈ **$90–100** across ~9 approvals. Each wave also batches its one cold core rewrite (~$0.59) into a single deploy.
+
+---
+
+## SESSION E0 — The architecture change: cross-area duplication + absolute budgets + counts-out-of-core
+
+*Paste from here.*
+
+**Operate autonomously end-to-end.** Stop points: (1) the paid gate — ONE approval covering BOTH arms, with the
+estimate (~$12–15); (2) the production push; (3) a genuine judgment fork. **Ground truth is the repo + project
+memory, not this prompt** — ground in `notes/spec_ontario_expansion_prereqs.md` §2 (the change, with measured
+projections), `scripts/shard_classify.py`, `scripts/check_shard_reconstruction.py`, runbook §4A, memory
+`retrieval-sharding-decision`; where the repo disagrees with this prompt, the repo wins.
+
+You're picking up **Antonio**. Job: ship the two architecture changes that must precede the Ontario sprint, as
+**two separately-gated arms in one session, one batched deploy**. Both are served-bytes changes.
+
+**Arm A — cross-area duplication + absolute size budgets.**
+1. `shard_classify.classify_resource()` returns a **set of destinations**: a local resource serving >1 covered
+   area renders into EACH of its areas' slices (duplicated), no longer promoted to core. Provincial resources
+   stay core. Rewrite the module docstring — it is the authoritative rule statement the runbook defers to.
+2. `build_alpha_context.py` slice assembly emits a resource into every area in its set.
+3. **`check_shard_reconstruction.py` — the delicate part; do not weaken it.** Deliberate duplication must become
+   *expected and declared*: derive the expected-duplication manifest from classification, then verify each
+   duplicated row appears in exactly its declared area set — and that NOTHING else is lost, invented, duplicated
+   beyond declaration, or misfiled per its own rendered fields. The no-silent-loss guarantee is the recall
+   argument for sharding; it must survive intact. Negative-test the reworked check (mis-filed, dropped,
+   over-duplicated, under-duplicated row — all four must fail it).
+4. `validate_data.py`: totality becomes "every row reaches at least one destination"; the cross-area report
+   becomes "N resources duplicated across M slices" (still printed every run).
+5. Size warnings: convert `SIZE_WARN_CORE_PCT` / `SIZE_WARN_SLICE_PCT` (corpus ratios — blind at scale) to
+   **absolute real-token budgets: core fail >300K / warn >280K; slice fail >50K / warn >45K**. Measure real
+   tokens, not chars/4 (the ~54% understatement is documented; use the measured chars→token factor or count).
+   EXPECTED (from the spec, ASSUMED until you measure): core shrinks (~10 multi-area rows leave it), affected
+   slices grow ~1–4K each; at 47 areas this is what keeps core ~241K flat vs 306K+.
+6. **Gate Arm A:** control = current production assembly, treatment = duplication build; full suite both arms,
+   `--thinking disabled` stamped-verified; attribution protocol on any diff.
+
+**Arm B — counts-out-of-core (stacked on A, its own arm).**
+1. Remove the three derived-count classes from core: the schema-summary `programs (N rows)`-style counts, the
+   COVERAGE INDEX per-area counts ("17 municipal programs, 24 local organizations"), and the three hand-written
+   Scope count phrases. **The area LIST (and its municipalities) stays — the model needs it for "do you cover
+   Ottawa?".** Update `check_coverage_sync.py` scope to match.
+2. **Gate Arm B:** control = Arm A build, treatment = A+B. Watch for subtle vagueness changes in coverage
+   answers — this is exactly why it ships at 6 areas, not 47.
+3. **Consequence to write into runbook §4A and memory `store-only-vs-served-gate` (measure it first: add a
+   dummy local row, regenerate, `git diff` core, revert):** after Arm B, a **local row add/remove to an
+   already-covered area is slice-only → narrow gate** (that area's scenarios). Onboarding a NEW area still
+   changes core (area list + crosswalk municipality enumeration) → wave gates stay full-arm. Fed/prov changes
+   unchanged (core, full gate).
+
+**Ship:** one deploy for both arms (batched cold rewrite). Post-deploy, observe: `npm run verify:turns` /
+Neon rows show the NEW core size as the cold write on a fresh conversation, slice attach still exact-sum,
+thinking ratio ≈1.34. **Close-out:** update runbook §4A, `shard_classify.py` docstring, memories
+(`retrieval-sharding-decision`, `store-only-vs-served-gate`, `prompt-coverage-sync`), and this plan (block →
+DONE record with measured core/slice sizes; note anything E0b/E0c must know).
+
+---
+
+## SESSION E0b — Wave manifest + collision measurement + wave tooling (no paid runs, no serving change)
+
+*Paste from here.*
+
+**Operate autonomously end-to-end.** No paid golden runs, no serving-path change. ONE stop point: the
+locale-collision **policy decision** (a genuine owner judgment call — bring the measurement, a recommendation,
+and wait). **Ground truth is the repo, not this prompt**; ground in `notes/spec_ontario_expansion_prereqs.md`
+§3–§5, `notes/region_structure_audit.md` §6, `scripts/build_locale_matcher.py`, `scripts/shard_classify.py`.
+
+You're picking up **Antonio**. Job: build everything the waves consume, so wave sessions execute instead of
+inventing. Five deliverables:
+
+1. **The wave manifest — `notes/ontario_wave_manifest.md` (committed).** Derive the official 47 (37 CMSM + 10
+   DSSAB) from the MCCSS list the audit cites — fetch the live source (Chrome MCP for gov hosts that block
+   fetches); do NOT recall the list from memory. Join StatCan 2021 census populations. Subtract the 6 covered.
+   Order the remaining 41 **population-descending** and partition into waves: **W1 = 5 areas, W2 = 6, then 7s**
+   (re-partition to 10–12 per wave only if the owner later approves after W1–W2). Assign each wave its retro
+   area in order **Toronto, Hamilton, Peel, York, Simcoe** (W1–W5; W6+ have none). Every area row carries:
+   official name · slug · CMSM/DSSAB type · constituent municipalities · separated cities (flag for
+   `SEPARATED_CITY_SERVICE_AREA`) · population · wave. Cite sources with dates on every column. **This file is
+   the sprint's single source of ordering** — the wave tracker table lives at its foot.
+2. **Collision measurement (risk #2 — currently UNMEASURED).** Build a projected full-Ontario name table (all
+   ~444 municipalities + former municipalities where obtainable) as a SIDE artifact (`notes/` or `scripts/`
+   fixture — **never rows in `data/`**, which would change served bytes). Run the matcher build against
+   projected coverage; report every token that becomes ambiguous, which covered areas lose it, and the
+   population affected. Then present the policy fork to the owner: keep **drop-on-ambiguity** vs implement
+   **ask-on-ambiguity** ("Clearview — the Simcoe township, or the Oakville neighbourhood?"). Recommendation
+   default: if collisions touch <5% of projected population's primary tokens, keep drop (a miss is harmless, a
+   false attach is not); above that, ask-on-ambiguity earns its build cost. STOP and get the decision.
+3. **Wave tooling, committed:** (a) the **coverage-grid template** derived from the six built areas — expected
+   program-type × cell, every cell to be dispositioned `row | verified-absence(source, date)`; (b) the
+   **evidence-dossier template** (sources swept w/ dates · candidates dispositioned · convergence record ·
+   critic report · phone-ledger refs); (c) `notes/phone_ledger.md` (columns: area · row · missing fact · number
+   to call · status); (d) a **symmetry-audit script** (flags any grid cell filled in ≥k comparable areas but
+   undispositioned in a new one); (e) **decline-by-area instrumentation** — a committed query/script over Neon
+   turn logs surfacing local-question declines per area (the standing post-launch gap detector).
+4. **Control-arm redefinition in the harness:** `--context-mode` gains the wave form — control arm = **core +
+   the areas under test** (not the whole corpus). Assert the harness stamps the arm's area set into results.
+5. **Runbook §4 deltas the validation will exercise:** fold the dry-pass stopping rule (finder passes per
+   modality until 2 consecutive passes surface zero new candidates), the adversarial-critic step (fresh agent,
+   scored on holes found), and the grid/dossier deliverables into the phase structure — so E0c validates the
+   *updated* method, not the old one.
+
+**Close-out:** commit everything; update this plan (block → DONE; record the collision decision and the manifest
+top-line: 41 areas, wave partition) and memory `ontario-expansion-prereqs`.
+
+---
+
+## SESSION E0c — Blind protocol validation on Halton (go/no-go for the waves)
+
+*Paste from here.*
+
+**Operate autonomously end-to-end.** Stop points: (1) a small paid gate ONLY if shipping found Halton gaps this
+session (estimate ~$2–5; alternatively batch them into W1's gate — say which in the close-out); (2) push if
+shipping; (3) judgment fork. **Ground truth is the repo, not this prompt.** Prereqs: E0 + E0b DONE.
+
+You're picking up **Antonio**. Job: prove the onboarding protocol finds what exists, against ground truth we
+already own — BEFORE 41 unknown areas inherit its blind spots.
+
+1. **Prepare the blind fixture.** In an isolated worktree, strip every Halton-classified row (programs,
+   resources, joins, single-area interactions, its scenarios/fixtures) from `data/` — mechanically, via
+   `shard_classify` (commit the stripping script; the diff is the answer key). The blind session must have no
+   access to the real Halton rows, the Halton slice artifact, or git history of them.
+2. **Run the full updated runbook §4 (Phases A–H incl. dry-pass rule + critic) for "Halton" as if new**, with
+   the wave-grade fan-out: multi-modal finder agents (CMSM program list · 211 · funding aggregators · CTC and
+   hospital family-resource guides · regional legal clinics · municipal sites), convergence to two dry passes,
+   then the adversarial critic. Chrome MCP for robot-blocked hosts. Produce the candidate set, the dispositioned
+   grid, and the dossier — the full wave deliverable, blind.
+3. **Score it against the answer key.** Report: row recovery % overall and by class (programs / resources /
+   interactions / crosswalk facts); template cells dispositioned %; which modality found each recovered row
+   (this calibrates which sources are load-bearing); every miss with a root cause (source not swept? swept but
+   not surfaced? surfaced but wrongly rejected?); and any **genuine finds the real data lacks** (the free
+   adversarial-pass payoff — these are real Halton gaps).
+4. **Go/no-go: ≥95% row recovery AND 100% template cells dispositioned → GO for W1.** Below either bar: fix the
+   protocol (not the output) in runbook §4, then re-validate blind on **Peel** before any wave. Record the
+   measured recovery rate in this plan and the runbook — it is the sprint's quality constant.
+5. **Ship Halton's found gaps** as slice-only adds (post-E0 they gate narrow) — this session or batched into W1;
+   log phone-only facts to the ledger; add any new Halton fixtures.
+
+**Close-out:** update this plan (block → DONE; recovery rate; GO/NO-GO; modality calibration notes the waves
+should weight), runbook §4 fixes committed, memory `layer1-comprehensiveness-model` updated with the measured
+recovery rate.
+
+---
+
+## SESSION W‹n› — Wave template (paste once per wave; fill the ‹parameters› from the manifest)
+
+*Paste from here, after filling: wave number ‹n›, this wave's areas from `notes/ontario_wave_manifest.md`, and
+its retro area (W1 Toronto · W2 Hamilton · W3 Peel · W4 York · W5 Simcoe · W6+ none).*
+
+**Operate autonomously end-to-end.** Stop points: (1) the paid wave gate (estimate ~$10; get go-ahead);
+(2) the production push (one batched deploy for the whole wave); (3) a judgment fork — including any
+recall/proactivity regression the attribution protocol sustains, and any cross-area interaction candidate that
+resists the allowlist decision. **Ground truth is the repo + project memory, not this prompt** — ground in
+`notes/ontario_wave_manifest.md` (this wave's rows), `landscape_onboarding_runbook.md` §4/§4A (the method —
+follow it, don't reinvent it), the E0c recovery report (modality weights), and the wave tracker's prior rows.
+Prereqs: E0, E0b, E0c GO, and all prior waves DONE.
+
+You're picking up **Antonio**. Job: onboard this wave's areas end-to-end to the six-test bar, run the retro
+pass on ‹retro area›, gate, ship. **The bar is the world's best understanding of these areas' disability
+benefits landscape — comprehensiveness is proven by receipts, not asserted.**
+
+**Per area (fan out the research — parallel agents/Workflow per the runbook; verification is never diluted):**
+1. **Geography first (Phase A):** crosswalk rows with correct `municipality_type`/`upper_tier`; CMSM sourced
+   per-municipality from the official list (never inferred from the region name); separated-cities map entry if
+   the manifest flags one; then regenerate the matcher and **read the exclusion-list diff** — every
+   newly-ambiguous token reviewed and dispositioned per the E0b policy decision.
+2. **Multi-modal finder passes** (each modality blind to the others): CMSM/DSSAB program pages · 211 Ontario ·
+   funding aggregators · CTC/hospital family-resource guides · regional legal clinic · municipal sites ·
+   anything E0c's calibration weighted up. **Continue until two consecutive passes surface zero new candidates**
+   — record the convergence curve in the dossier.
+3. **Adversarial critic pass:** a FRESH agent, different search angles, scored solely on holes found. Its
+   findings are dispositioned like any candidate. An empty critic report after a genuine hunt is itself
+   evidence; a lazy one is not — the critic must document where it hunted.
+4. **Verification to the six-test bar** per candidate: two independent sources, parent+child URLs live (Chrome
+   MCP for robot-blocked hosts), catchment documented, in-population match, verifiable contact, current
+   operation. Thin-where-real allowed; every phone-only fact → `notes/phone_ledger.md`. `low` confidence = row
+   does not ship. Disability-relevance rule applies.
+5. **Depth:** the deep-dive rubric on each shipped program (fund mechanics, payee rules, deadlines, appeals) or
+   an explicit thin-flag — never silently shallow.
+6. **The grid:** every template cell dispositioned — a row, or a **verified absence with source and date**
+   ("no municipal recreation subsidy; routes to Jumpstart per ‹source›"). No blank cells.
+7. **Golden scenarios (≥2 per area, `area` slug set, at least one local must-include) + locale fixtures** into
+   `scripts/locale_fixtures.json`.
+8. **Interactions:** model local gateway/auto-qualify/reuse edges (the ODSP-auto-qualifies-transit class);
+   any cross-area candidate goes through the allowlist decision consciously.
+
+**Per wave:**
+9. **Retro pass on ‹retro area›** (W1–W5): critic + convergence top-up + verified-absence grid backfill against
+   the existing rows. Found gaps ship as slice-only adds in this wave's deploy (narrow-gate class, but they ride
+   the wave's full gate anyway). NOT a freshness refresh.
+10. **Symmetry audit** across this wave + all covered areas; every flag resolved (row, verified absence, or
+    explained structural difference).
+11. **Regenerate + measure:** `sh scripts/regenerate_artifacts.sh`; validators green; **report core tokens and
+    the deepest slice vs the absolute budgets** (core warn 280K/fail 300K; slice warn 45K/fail 50K) in the
+    tracker row. A budget warn = flag to owner at the gate stop point; a fail = stop.
+12. **Gate (STOP POINT):** control = core + this wave's areas + the retro area (E0b's redefinition); treatment =
+    the wave build. Both arms `--thinking disabled`, verified from stamped results config. New areas' scenarios
+    + the standing suite subset per §4A. Attribution protocol strictly: resample before believing any
+    regression; canaries #3/#7/#28 hand-read. Zero sustained content regressions to ship.
+13. **Ship (STOP POINT):** one batched deploy (slices + core rewrite together). Post-deploy observation: one
+    real conversation in a NEW wave area — locale lands, slice attaches, Neon row shows the exact core+slice
+    sum; `npm run verify:turns` clean.
+14. **Close-out:** dossiers committed per area; phone ledger updated; tracker row in
+    `notes/ontario_wave_manifest.md` filled (areas · gate spend · core size · deepest slice · recovery/critic
+    notes · date); memories touched only if something structural changed; update THIS plan file with anything
+    the next wave must inherit. **After W2:** include a one-paragraph wave-size recommendation (stay 5–7 vs go
+    10–12) for the owner — with the evidence.
+
+---
+
+## SESSION E2 — The refresh method, DEFINED (docs-only; run after wave 3)
+
+*Paste from here.* **Prereq: ≥3 waves shipped** — the capacity model must be built from measured dossier
+timings, not guesses; that is why this session runs mid-sprint, not first or last.
+
+**Operate autonomously end-to-end.** No stop points (docs only; no data rows, no served bytes, no paid runs).
+**Ground truth is the repo** — the wave dossiers (measured per-row verification times and per-source
+fetchability), `notes/phone_ledger.md`, runbook §4A, memories `layer-one-freshness-commitment`,
+`url-freshness-bot-block-false-negatives`, `layer1-url-freshness-pass-2026-07`.
+
+You're picking up **Antonio**. Job: fill `landscape_onboarding_runbook.md` **§8** (currently a stub) so that
+keeping 47 areas current is a described, repeatable operation. Required content, at minimum:
+
+1. **Prioritization rule:** oldest `last_verified_date` first + event triggers (the data's
+   `re_verification_trigger` rows with dated changes; program-rename/rate-change news).
+2. **Per-field cadence:** action-source URLs (year-stamped PDFs, JS/Salesforce portals) rot fastest — tightest
+   cadence; explainer pages slowest. Derive cadences from the measured URL-failure history, not intuition.
+3. **The fetchability register:** per source, WebFetch vs curl+PDF vs in-browser (Chrome MCP) — seeded from the
+   wave dossiers' source registers, so refresh never rediscovers fetchability.
+4. **Gate consequence per refresh type, from §4A:** field-level corrections → narrow (that area); row
+   add/remove → slice-only post-E0-Arm-B but still gated; reclassifying edits → full. Include the mechanical
+   check (regenerate, diff core).
+5. **The capacity model for 47 areas:** from measured wave timings — rows/hour verified by class, the phone-tail
+   rate, the browser-verification rate — compute what quarterly re-verification of high-volatility fields +
+   6-month full passes actually costs, and name what must be automated (URL liveness sweeps, PDF year-stamp
+   detection, decline-by-area review) for it to be sustainable. **This is the piece most likely to be
+   under-planned; stale data destroys the trust the local tier exists to earn.**
+6. **Schedule the first cycle:** the original six areas' verification dates start aging out first — put dates
+   against the first refresh pass and its gate class.
+
+**Close-out:** runbook §8 filled; `layer1-refresh` skill pointed at it; memories
+(`layer-one-freshness-commitment`, `landscape-onboarding-runbook-plan`) updated; this plan updated.
+
+---
+
+## Wave tracker
+
+Maintained at the foot of `notes/ontario_wave_manifest.md` once E0b creates it (wave · areas · retro area ·
+gate spend · sustained regressions · core tokens · deepest slice · recovery notes · shipped date). This plan
+file tracks only session status:
+
+| Session | Status |
+|---|---|
+| E0 — architecture (duplication + budgets + counts) | PENDING |
+| E0b — manifest + collisions + tooling | PENDING |
+| E0c — blind Halton validation | PENDING |
+| W1 … W~7 — the waves | PENDING (partition set by E0b) |
+| E2 — refresh method (after wave 3) | PENDING |

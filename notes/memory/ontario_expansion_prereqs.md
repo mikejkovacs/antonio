@@ -124,3 +124,5 @@ a gate arm**.
 the runbook normally — this governs the sprint. Related: [[landscape-onboarding-runbook-plan]],
 [[retrieval-sharding-decision]], [[store-only-vs-served-gate]], [[golden-suite-variance-floor]],
 [[gated-opus-run-approval]], [[region-structure-audit]], [[warmer-cost-discipline]].
+
+**EXECUTION PLAN WRITTEN 2026-08-11: `notes/ontario_expansion_plan.md`** — E0 (duplication + absolute budgets + counts-out-of-core, two arms one deploy) → E0b (derived 47-area manifest + measured collision decision + wave tooling + control-arm redefinition) → E0c (blind Halton validation, ≥95% recovery = GO) → W1–W~7 (population-descending waves of 5–7, dry-pass convergence + adversarial critic + verified-absence grid + dossier per area; retro passes Toronto→Hamilton→Peel→York→Simcoe interleaved) → E2 (refresh method after wave 3, capacity model from measured dossier timings). Owner decisions locked in the plan header; ~$90–100 total gate spend, ~9 approvals.
