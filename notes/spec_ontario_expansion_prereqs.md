@@ -130,7 +130,7 @@ slice (unchanged). Several → several slices, duplicated.
 | **R2** | **A single slice outgrows its budget** | ~50K tokens/area reopens per-query retrieval; deepest today **28.0K**, **31.8K** after §3 (64%) | **Watch.** ~1.6× depth headroom on our deepest-modelled area. A Toronto/Ottawa/Peel modelled deeper than Hamilton is the case to re-measure |
 | **R3** | **Both size warns are RATIOS and go blind at scale** | slice warn = 8% of the compact artifact. At 47 areas compact ≈ 1.18M tokens, so 8% ≈ 94K — **a slice could breach the 50K trigger and never warn** | **Small, real, fix with §3.** Convert `SIZE_WARN_CORE_PCT` / `SIZE_WARN_SLICE_PCT` to **absolute token budgets** (~300K core, ~50K slice) — the ratios stop meaning anything once the denominator is dominated by slices nobody reads together |
 | **R4** | **Locale-name collisions** across 444 municipalities | ambiguous tokens are dropped **symmetrically** — both areas lose the name. **3 collisions at 6 areas**; unknown at 47 | **Measure before the sprint** (§5.2). Decide whether "drop" becomes "ask which one" |
-| **R5** | **The golden control arm stops being runnable** | full-context artifact ≈ **1.18M tokens** at 47 areas — over Sonnet's 1M window | **Deadline attached.** Full-vs-sharded has validated every context change to date; re-baseline before the corpus outgrows the window (§5.3) |
+| **R5** | **The golden control arm stops being runnable** | full-context artifact vs Sonnet's 1M window. **Conditional, not certain — see below** | **Downgraded 2026-08-11.** It may not bite at all, and it has a fix (§4.2). Was ranked #1 before both were worked out |
 | **R6** | **Fed/prov depth growth** — the thing the 300K trigger was actually written for | census waves + deep-dives add to core directly; unaffected by §3 | **Unchanged by the sprint**, but it shares the same ~59K headroom. Budget core growth across both |
 | **R7** | **Data labour** — 41 more areas of six-test verification | Hamilton→Simcoe: ~1 area per working session; contact verification is the long pole in every onboarding record | **The actual binding constraint.** Not an architecture problem, and no architecture change relieves it |
 
@@ -157,20 +157,65 @@ What genuinely does grow: **repo/artifact size on disk** and the aggregate bytes
 entries if every area is exercised. Neither is on the serving path, and in practice only areas with real users
 are ever written.
 
-### Risk ranking — probability × impact, AFTER the fixes we already know
+### 4.2 R5 re-assessed: conditional, not certain — and it has a fix
+
+**The 1.18M projection assumed the remaining 41 areas are as large as the 6 we have. They are not.** We
+onboarded the biggest first — Toronto, Peel, York, Halton, Hamilton, Simcoe — and the remaining 41 include the
+**10 northern DSSABs** and many small counties. Our 6 average **21,231 tokens/slice**. Total corpus at 47:
+
+| If the remaining 41 average… | Total corpus | Control arm |
+|---|---:|---|
+| 50% of ours | 803K | **survives** |
+| 60% | 890K | **survives** |
+| 70% | 977K | **survives** |
+| 80% | 1,064K | dies |
+| 100% (the old linear assumption) | 1,239K | dies |
+
+**So R5 straddles the threshold, and which side it lands on turns on how deep the small regions get modelled —
+a variable we control.** **Track total corpus size per wave**; it is one line of the validator output, and it
+converts a surprise into early warning.
+
+**The fix that makes it moot either way: the control arm never needed to be the WHOLE corpus.** What
+full-vs-sharded proves is *"does a sliced context answer as well as one holding everything the scenarios
+touch?"* — which does not require the other 40 areas to be present. **Redefine the control arm as `core + the
+areas under test in this wave`.** It stays under the window forever, because a wave is bounded, and it is
+arguably a *better* control: the comparison stops being padded with 40 regions no scenario references. The
+strong claim — a slice loses nothing against the entire corpus — was already proven once, at 6 areas, in the
+sharding gate.
+
+**Batching does NOT solve R5.** R5 is a threshold on total corpus size, not on how many gate runs we do: 41
+areas produce the same corpus whether gated one at a time or seven at a time. **Batching solves labour, cost
+and approval count (§4.3); redefining the control arm solves R5.** They are different problems.
+
+### 4.3 Batching the sprint — the arithmetic
+
+| Areas per wave | Waves | Gate spend (~$10/wave) | Owner approvals |
+|---:|---:|---:|---:|
+| 1 | 41 | ~$410 | 41 |
+| **5** | **9** | **~$90** | **9** |
+| **7** | **6** | **~$60** | **6** |
+
+**5–7 per wave is the right call.** It cuts the serial human loop by ~85% while keeping a wave small enough
+that a failure is still attributable — beyond ~7, a regression has too many candidate causes, and the variance
+floor already makes attribution the hard part. Waves also batch the **cold core rewrites** into one deploy
+each, the discipline `layer1-census` and memory `warmer-cost-discipline` already apply. **Pair each wave with
+the §4.2 control arm** (core + that wave's areas + a couple of incumbents) so the gate stays runnable and
+cheap as coverage grows.
+
+### Risk ranking — probability × impact, AFTER the fixes we know
 
 | Rank | Risk | Why it ranks here |
 |---|---|---|
-| **1** | **R5 — the golden control arm dies** | **Certain** (arithmetic: ~1.18M > 1M window) and **no designed replacement exists**. Every other risk here has a known fix; this one is an open problem. Losing full-vs-sharded means losing the harness that has caught every context regression to date, at exactly the moment we make 47 changes. |
-| **2** | **R7 — data labour** | **Certain**, and it sets the schedule. Not an architecture risk; see §4.1 for what actually parallelizes. |
-| **3** | **R4 — locale collisions** | **Unmeasured** at 47 areas and **fails silently** — a family's own town name stops reaching their slice and nothing errors. Cheap to measure, so the risk is mostly that we don't. |
-| **4** | **R3 — the size warns go blind** | **Certain** if unfixed, and its real impact is that it **hides R1 and R2**. Trivial fix; highest value-per-effort on this list. |
-| **5** | **R1 — cross-area flood** | **Highest raw** risk (near-certain, reopens the architecture) but **fully mitigated by a change we have specified**. Residual risk is execution: the `check_shard_reconstruction.py` rework is the delicate part. |
-| **6** | **R2 — slice outgrows budget** | Only bites if an area is modelled deeper than Hamilton. Detectable in advance, per area, by the validator. |
-| **7** | **R6 — fed/prov depth growth** | Slow-moving, visible every run, and orthogonal to the sprint. |
+| **1** | **R7 — data labour** | **Certain**, and it sets the schedule. Not an architecture risk. §4.1 says what actually parallelizes — and the piece most likely to be under-planned is the one that *outlasts* the sprint: a permanent ~8× freshness obligation. |
+| **2** | **R4 — locale collisions** | **Unmeasured** at 47 areas and **fails silently** — a family's own town name stops reaching their slice and nothing errors, so it degrades real answers with no signal. Cheap to measure; the risk is that we skip it. |
+| **3** | **R1 — cross-area flood** | Near-certain and reopens the architecture, but **the fix is specified**. Residual is execution: `check_shard_reconstruction.py` must admit *declared* duplication without weakening "no row silently lost or misfiled" — the delicate part of this whole plan. |
+| **4** | **R5 — control arm dies** | **Downgraded from #1.** Now **conditional** (§4.2 — may never bite) **and fixable** (redefine the arm as core + areas under test). Still decide it before the corpus grows, not after. |
+| **5** | **R3 — size warns go blind** | Certain if unfixed, and it **hides R1 and R2** — but the fix is two constants. **Do it inside the R1 change**; residual then ≈ 0. |
+| **6** | **R2 — slice outgrows budget** | Only bites if an area is modelled deeper than Hamilton. Detectable per area, in advance, by the validator. |
+| **7** | **R6 — fed/prov depth growth** | Slow, visible every run, orthogonal to the sprint. |
 
-**Read that as: the things to worry about are the ones with no fix in hand (R5), no measurement yet (R4), and
-no visibility (R3) — not the one with the scary number (R1).**
+**Read that as: worry about the human constraint (R7), the thing nobody has measured that fails silently (R4),
+and executing R1's delicate check correctly. The scary token numbers all have answers.**
 
 ### 4.1 What parallelizes, and what does not
 
@@ -238,9 +283,22 @@ calibration work: the uncovered-locale negative path, "do you cover X", and loca
 per memory `golden-suite-variance-floor`. **~$10–12**, owner-gated. **If the counts turn out to be
 load-bearing, keep them and record the measured negative** — that is a result, not a failure.
 
-**Why before the sprint:** cheap to validate against 6 areas and 44 scenarios, expensive against 47; it
-removes a recurring "fix three prose phrases or the build fails" step; and the payback lands post-sprint, when
-the workload becomes census/refresh/corrections across 47 areas.
+**Before or after the sprint? Honestly: the cost is the same either way, and the "before" case is weaker than
+it first looks.** (Corrected 2026-08-11 after the owner pushed on it.)
+
+- **It does NOT save money during the sprint.** The sprint's dominant activity is *new areas*, which rewrite
+  core regardless of the counts (§5.1 scope correction above). And a *field-level* correction to an
+  already-landed area is **already** slice-only today — field edits don't move counts. So the class this
+  change converts (row **adds/removals** in already-covered areas) is a minority of sprint-time work.
+- **The real payback is post-sprint**, when the workload shifts from building areas to maintaining 47 of them:
+  census waves, retiring dead programs, corrections. That payback arrives whenever the change lands.
+- **The one genuine "before" argument is validation quality, not cost.** The hypothesis being tested is subtle
+  — *does the model get vaguer about local depth without the counts?* Attributing that against 6 areas and 44
+  scenarios is materially easier than against 47 areas and a much larger suite, where the variance floor has
+  more surface to hide in.
+
+**So: do it before if the sprint isn't imminent; doing it after is defensible if you want to start sooner.**
+It is not a blocker. **§3 is the blocker.**
 
 ### 5.2 Locale-collision policy at 444 municipalities
 

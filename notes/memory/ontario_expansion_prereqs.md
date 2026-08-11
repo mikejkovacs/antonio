@@ -52,15 +52,36 @@ office, CTC and home-care branch. **Duplication never increases what one user re
 Latency follows the prefix, so it improves too. What grows is repo/artifact size and aggregate cold-write
 bytes across 47 cache entries — neither on the serving path, and only exercised areas are ever written.
 
-## Risk ranking (probability × impact, AFTER the fixes we know)
+## Risk ranking (probability × impact, AFTER the fixes we know) — REVISED 2026-08-11
 
-**1. R5 golden control arm dies** — certain, and the **only one with no designed replacement**; we lose the
-harness that caught every context regression, exactly when making 47 changes. **2. R7 data labour** — certain,
-sets the schedule. **3. R4 locale collisions** — unmeasured and **fails silently**. **4. R3 warns go blind** —
-certain if unfixed, and it **hides R1/R2**; trivial fix, best value-per-effort. **5. R1 cross-area flood** —
-highest raw, but **fixed by a specified change** (residual = executing the reconstruction-check rework).
-**6. R2 slice budget**, **7. R6 fed/prov growth** — watch items.
-**Worry about no-fix (R5), no-measurement (R4), no-visibility (R3) — not the scary number (R1).**
+**1. R7 data labour** — certain, sets the schedule; the under-planned piece is the permanent ~8× freshness
+obligation that *outlasts* the sprint. **2. R4 locale collisions** — unmeasured and **fails silently** (a
+family's town name stops reaching their slice, nothing errors). **3. R1 cross-area flood** — fix is specified;
+residual is **execution**: `check_shard_reconstruction.py` must admit *declared* duplication without weakening
+"no row silently lost or misfiled". **4. R5 control arm** — **downgraded from #1**: now conditional AND fixable
+(below). **5. R3 warns go blind** — hides R1/R2 but the fix is two constants; do it inside R1. **6. R2 slice
+budget**, **7. R6 fed/prov growth** — watch items.
+**Worry about the human constraint, the unmeasured silent failure, and executing R1's delicate check. The scary
+token numbers all have answers.**
+
+## R5 is conditional, and batching does NOT solve it
+
+**The 1.18M projection assumed the remaining 41 areas are as big as our 6. They aren't** — we did the biggest
+first, and the remainder includes the 10 northern DSSABs and many small counties. Our 6 average **21,231
+tok/slice**. Total corpus at 47: remaining at **50% → 803K · 60% → 890K · 70% → 977K (all survive the 1M
+window) · 80% → 1,064K · 100% → 1,239K (die)**. **It straddles, on a variable we control. Track corpus size per
+wave.**
+
+**Batching solves labour/cost/approvals, NOT R5** — 41 areas make the same corpus however they're gated.
+**R5's fix: redefine the control arm as `core + the areas under test in this wave`.** Full-vs-sharded proves a
+slice answers as well as a context holding everything the *scenarios* touch; the other 40 areas were never
+needed. Stays under the window forever, and is a better control (no padding with regions no scenario names).
+The strong all-areas claim was already proven once at 6 areas in the sharding gate.
+
+**Batching arithmetic:** 1/wave → 41 waves, ~$410, 41 approvals · **5/wave → 9 waves, ~$90, 9 approvals** ·
+**7/wave → 6 waves, ~$60, 6 approvals**. **5–7 is right**: ~85% less serial human loop, still small enough that
+a regression is attributable (beyond ~7 there are too many candidate causes, and the variance floor already
+makes attribution the hard part). Pair each wave with the redefined control arm.
 
 ## Fan-out works; four things don't compress
 
@@ -80,9 +101,14 @@ sprint, since it makes a field-level refresh slice-only and therefore cheap.
 
 ## The other prereqs, and the real constraint
 
-- **Counts out of core** — makes a row add to an *already-covered* area slice-only. **Does NOT make onboarding
-  a new area slice-only** (the area list must stay in core for "do you cover Ottawa?"). All three count sites
-  or nothing narrows. Cheap to validate at 6 areas, expensive at 47. ~$10–12, own clean arm.
+- **Counts out of core — NOT a blocker, and before-vs-after costs the same** (corrected after owner pushback).
+  It makes a row **add/remove** in an *already-covered* area slice-only; it does **NOT** make onboarding a new
+  area slice-only (the area list must stay in core for "do you cover Ottawa?"), and a *field* edit is already
+  slice-only today. So it saves little **during** a sprint whose dominant activity is new areas — the payback
+  is **post-sprint** maintenance across 47 areas, and it arrives whenever the change lands. **The only genuine
+  "before" argument is validation quality**: attributing "does the model get vaguer about local depth?" is much
+  easier against 6 areas / 44 scenarios than 47 areas and a bigger suite. All three count sites or nothing
+  narrows. ~$10–12, own clean arm. **§3 (cross-area rule) is the blocker; this one is not.**
 - **R4 locale collisions** at 444 municipalities — dropped **symmetrically** (both areas lose the name). 3 at 6
   areas; unknown at 47. Measure, then decide if "drop" becomes "ask which one".
 - **R5 the golden control arm dies** — full context ~1.18M tokens exceeds the 1M window partway through the
