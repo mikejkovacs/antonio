@@ -39,8 +39,15 @@ slice: the §Scope counts, the "six onboarded local areas" list, the `geography_
 municipality list, and the COVERAGE INDEX itself. What sharding did change: an onboarding can no longer alter
 another area's LOCAL data (reconstruction check proves slices are disjoint), so residual risk is confined to
 those four enumerations — a real argument for gating an onboarding on a representative subset + the new
-area's scenarios, but a JUDGEMENT about risk, not a structural guarantee. Record it as one. See
-notes/retrieval_design.md §10.5 and [[prompt-coverage-sync]].
+area's scenarios, but a JUDGEMENT about risk, not a structural guarantee. Record it as one.
+
+**A REFRESH is different, and this one IS structural (measured on the build, 2026-08-11).** The rule is
+ROW COUNT, not workflow: a field-level edit to an existing local row (e.g. bumping `last_verified_date`)
+leaves `alpha_context_core.txt` **byte-identical** and changes only that area's slice → its gate narrows to
+that area's scenarios on a guarantee. ADDING or REMOVING a local row changes core in exactly two derived
+lines (`programs (N rows)` + that area's COVERAGE INDEX count) → core rewrite for everyone, full gate. So
+"re-verify Hamilton" and "re-verify Hamilton and drop two dead programs" now cost differently — the refresh
+skill should say so. See notes/retrieval_design.md §10.5–§10.6 and [[prompt-coverage-sync]].
 
 ---
 

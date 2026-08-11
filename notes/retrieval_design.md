@@ -275,6 +275,28 @@ area's **local** data — `check_shard_reconstruction.py` proves the slices are 
 where its own fields put it. So the residual risk to an existing area is confined to those four enumerations,
 which is a real argument for gating an onboarding on a **representative subset plus the new area's scenarios**
 rather than the full suite. That is a judgement about risk, not a structural guarantee, and it should be
-recorded as a judgement. If the gate is ever to narrow structurally, the move is to get the coverage index and
-the counts out of the shared block — which cannot simply be done, because the model needs the index in core to
-answer "do you cover Ottawa?" at all.
+recorded as a judgement.
+
+### 10.6 But a REFRESH does narrow, structurally — measured on the build, not argued
+
+Onboarding is not the only Layer-1 workflow, and the other one gets a genuinely different answer. Two
+experiments against the real build (edit, `regenerate_artifacts.sh`, diff, revert):
+
+| change | core | slices | gate consequence |
+|---|---|---|---|
+| **field edit** on an existing local row (bump `last_verified_date` on `prog_hsr_fare_assist`) | **byte-identical** | `slice_hamilton.txt` only | slice-only. Every other area's users keep their cached prefix and cannot see a changed byte. |
+| **add/remove** a local row (one Hamilton program) | changes, in exactly **2 lines** | `slice_hamilton.txt` | core rewrite for everyone |
+
+The two core lines a row add touches are `programs (151 rows)` in the schema summary and
+`- Hamilton (single-tier): 17 municipal programs…` in the COVERAGE INDEX — both derived counts.
+
+**So the rule is row-count, not workflow.** A `layer1-refresh` pass that only re-verifies and corrects FIELDS
+on existing local rows changes one slice and nothing else: its gate can narrow to that area's scenarios on a
+structural guarantee, not a judgement call. The moment it adds or retires a row — or touches a fed/prov row,
+which is core by definition — it is back to a core rewrite and a full gate. That distinction is worth putting
+in the refresh skill, because "re-verify Hamilton" and "re-verify Hamilton and drop the two dead programs" now
+have genuinely different costs.
+
+If the *onboarding* gate is ever to narrow structurally too, the move is to get those derived counts out of
+the shared block — the area list itself cannot leave, because the model needs the COVERAGE INDEX in core to
+answer "do you cover Ottawa?" at all, but the per-area counts inside it are decoration and could go.
