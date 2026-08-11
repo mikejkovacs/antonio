@@ -35,10 +35,42 @@ The served prompt is no longer one monolithic block. It is:
 - **one slice per service area** — that area's municipal programs, local organizations, geography rows,
   single-area interaction rules.
 
-`web/lib/context.ts` assembles `core + slice(s)`; which slices attach is decided by a **deterministic,
-zero-LLM locale matcher** (`web/lib/locale.ts`) reading place names out of the conversation. Two prompt-cache
-breakpoints (core, and the last block). A harness mirror `scripts/locale_match.py` is held in lockstep by
-`scripts/check_locale_parity.py`, which compiles the **real** runtime matcher and fails rather than skips.
+`web/lib/context.ts` assembles `core + slice(s)`. Two prompt-cache breakpoints (core, and the last block). A
+harness mirror `scripts/locale_match.py` is held in lockstep by `scripts/check_locale_parity.py`, which
+compiles the **real** runtime matcher and fails rather than skips.
+
+**Which slices attach — read this carefully; it is more subtle than "a deterministic matcher".** The matching
+function (`web/lib/locale.ts`) is deterministic: a word-boundary match, longest-token-first, against a table
+generated from `geography_crosswalk`. No model call, no embedding, no stored state. **But the system is not
+matcher-only, by design:**
+
+1. **The matcher reads BOTH user and assistant turns, and the model's own sentence is the designed resolution
+   path for ambiguity.** Ambiguous bare tokens never auto-attach (`york` = the Region *and* a former Toronto
+   municipality; also `sheridan`, `clearview`). Instead the prompt has the model clarify and **bridge** the
+   locale — *"Mississauga — part of the Region of Peel"* — and **that bridging sentence is itself an
+   unambiguous match the matcher picks up on the next turn.** So the hard cases resolve through
+   LLM-generated text: the function is deterministic, but its input is a conversation the model co-authors.
+2. **Assistant turns count LESS — an asymmetric rule.** An assistant turn contributes **only when it names
+   exactly ONE area**. Core carries the COVERAGE INDEX listing every covered area, so an answer to "which
+   areas do you cover?" enumerates all of them and a clarifying question names two; counting those equally
+   would attach every slice on the model's own boilerplate. A bridge names one and counts; an enumeration
+   contributes nothing. **User turns carry no such cap** — a family naming two areas means it.
+3. **Stateless, monotone, and a SET not a single area.** Recomputed from the whole conversation each request,
+   never stored; the attached set only grows, so the slice is sticky without anything remembering it — a
+   *caching* decision (a set that could shrink would swap the cached prefix mid-conversation and pay a fresh
+   write for nothing). Multi-area families are real and supported.
+4. **No match ⇒ core-only, which is a designed state, not a failure.** Every federal/provincial answer is
+   complete from core alone, and the prompt asks for locale early, so core-only is brief in practice.
+5. **It is explicitly not the permanent mechanism.** At Layer 2, locale becomes a stored profile fact and the
+   matcher demotes to a first-session/anonymous fallback. The design names it the most heuristic part of the
+   system.
+6. **The gate deliberately does not bet on it.** Golden scenarios carry an `area` field: most **pin** the
+   correct slice, and only the seam scenarios use `"auto"` to exercise the real matcher — the gate measures
+   whether a correctly-sliced context answers well, separately from whether the matcher chose right.
+
+**Planning consequence:** the open decision on locale collisions (risk #2) is a dial on exactly this — whether
+an ambiguous token keeps being dropped silently, or starts routing through the model-in-the-loop path that
+already exists (have it **ask**). Do not plan as though slice selection were purely mechanical.
 
 **Measured in production (Neon turn logs record `cache_read_tokens` / `cache_write_tokens` / `areas` per turn):**
 
@@ -268,6 +300,9 @@ Update runbook §4A, `shard_classify.py`'s docstring, and the affected memories.
   collisions**, then decide whether "drop on ambiguity" holds or an ambiguous token should **ask** ("Clearview
   — the township in Simcoe County, or the Oakville neighbourhood?"). The asymmetry that justifies dropping
   still holds (a miss is harmless, a false attach is not) — but a question beats a miss and costs one turn.
+  **Note this is a dial, not a rewrite:** §1.1 point 1 means the model-in-the-loop path already exists and
+  already resolves ambiguity via its own bridging sentence. "Ask which one" makes that path explicit for
+  collisions rather than leaving the token silently dropped.
 - **Wave size and control-arm definition (§5).**
 - **Optional, not blocking — "counts out of core":** three derived row counts in core (the schema-summary
   `programs (N rows)`, the COVERAGE INDEX per-area counts, and three hand-written Scope phrases) are what make
