@@ -133,9 +133,16 @@ span more than one of them. With ~45 areas, **the 9 DSO regions, the Children's 
 agencies and the Ontario Health atHome regions each span many covered areas** — so a large share of what is
 today slice-local **migrates into core**. Core grows, slices shrink, and the per-area prefix stops being cheap.
 
-**Current headroom is not generous:** core is already **67.2% of the compact artifact (warn at >70%)**, and
-`retrieval_design.md` §8 says **core past ~300K tokens reopens agentic retrieval** — i.e. it would reverse the
-architecture decision sharding was chosen over.
+### Two thresholds, and only one of them is about this sprint
+
+They are easy to confuse. They measure different things and move in **opposite directions** as we add areas.
+
+| | What it is | Today | Adding local areas… |
+|---|---|---|---|
+| **Ratio warn — 70%** | core chars ÷ the **whole** rendered Layer 1 (`alpha_context_compact.txt` = core + every slice). A **sharding-effectiveness** signal: the higher it goes, the less sharding buys, because more of the corpus is in the block everyone reads. `SIZE_WARN_CORE_PCT` in `validate_data.py`; the warn text names the cause it watches for — *"fed/prov depth is growing faster than the local tier"*. | **67.2%** (so ~33% is dispersed across the six slices) | **pushes it DOWN.** Every new area adds slice content to the denominator. A 45-area landscape would put this well below 70%. **This threshold is not the sprint's problem.** |
+| **Absolute core — ~300K tokens** | the real size of the block every user reads. `retrieval_design.md` §8: core past **~300K tokens reopens agentic retrieval** — i.e. reverses the architecture decision sharding was chosen over. | **235,650 tokens** → **~64K tokens of headroom (~27%)** | **pushes it UP**, via the resource migration above. **This is the sprint's problem.** |
+
+So the sprint makes the *ratio* look better while eating the *absolute* headroom. Measure the absolute.
 
 ### The measurement (cheap, do it before committing to the sprint)
 
@@ -153,6 +160,17 @@ If the extrapolation puts core anywhere near the trigger, **the sprint needs a d
 bigger budget. Options to weigh at that point (not decided here): a per-region tier between core and slice;
 attaching multiple slices for shared bodies rather than promoting them to core; or accepting the agentic-
 retrieval reopen that §8 anticipates. **Do not start a 40-area sprint without this number.**
+
+---
+
+### One more sprint consequence: the full-context arm stops being runnable
+
+The golden gate's control arm is the **whole** compact artifact. That is 358K tokens today. At ~45 areas it
+lands near the **~1.18M tokens** §1/§2 of `retrieval_design.md` already projected for all-Ontario full context
+— **over Sonnet's 1M window**. So somewhere during the sprint, "full vs sharded" stops being a runnable
+comparison, and with it the harness that has validated every context change to date. **That is an input to
+prereq §4 (gate design), and it has a deadline attached: the last chance to re-baseline against a full-context
+arm is before the corpus outgrows the window.**
 
 ---
 
@@ -186,6 +204,36 @@ batching unit (per area? per wave of 5? one gate at the end?), what the represen
 new area must contribute to the suite (today: its scenarios + its locale fixtures — Phase G). Note that
 batching areas into one gate also batches the **cold core rewrites** into one deploy, which is the same
 discipline `layer1-census` and memory `warmer-cost-discipline` already apply.
+
+---
+
+## 5. Beyond the sprint — the SECOND PROVINCE needs a shard axis that doesn't exist yet
+
+Not a prerequisite of the Ontario sprint. Recorded here because it is the thing that genuinely threatens the
+~300K core trigger, and because the sprint's outcome feeds it.
+
+**Today the design has exactly one shard axis: service area.** Everything provincial is **core** — read by
+every user, by definition (`shard_classify`: `jurisdiction=provincial_on` → core). That is correct while we
+serve one province. It stops being correct at two: an Ontario family would carry British Columbia's entire
+provincial tier in their prefix, and vice versa.
+
+**And provincial Ontario is not a rounding error — it is the largest single thing in core:**
+**43 of the 70 fed/prov programs are `provincial_on`** (27 federal), plus 9 provincial local-resource rows,
+plus most of the requirements, joins and interaction rules, which are Ontario mechanisms (ODSP, Passport,
+ACSD, SSAH). A second province added the *current* way — straight into core — would push core through the
+~300K trigger quickly, and a third would not be arguable.
+
+**The fix is the cascade we already have, one tier deeper:** federal core (everyone) → **province slice** →
+service-area slice → profile → conversation. It obeys the existing invariant (sharing decreases outward,
+nothing per-user ahead of a shared breakpoint) and it **shrinks today's core substantially**, since Ontario's
+provincial tier would move out of everyone's shared block into an Ontario slice. **That buys back the headroom
+this spec is worried about rather than spending it.**
+
+**So the sequencing insight worth holding:** the province axis is not only a new-province problem. It is also
+the most direct answer to core-size pressure from the Ontario sprint, and `landscape_onboarding_runbook.md` §7
+already records the prerequisite that `service_area_of()` / `AREA_PREFIXES` are Ontario-specific and must be
+generalised first. **If prereq §2's measurement comes back tight, evaluate the province axis as the response —
+before considering the agentic-retrieval reopen in `retrieval_design.md` §8.**
 
 ---
 
