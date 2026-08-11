@@ -87,6 +87,8 @@ Fable end-to-end and the two waves are compared before deciding the remainder.
 
 *Paste from here.*
 
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+
 **Operate autonomously end-to-end.** Stop points: (1) the paid gate — ONE approval covering BOTH arms, with the
 estimate (~$12–15); (2) the production push; (3) a genuine judgment fork. **Ground truth is the repo + project
 memory, not this prompt** — ground in `notes/spec_ontario_expansion_prereqs.md` §2 (the change, with measured
@@ -142,6 +144,8 @@ DONE record with measured core/slice sizes; note anything E0b/E0c must know).
 
 *Paste from here.*
 
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+
 **Operate autonomously end-to-end.** No paid golden runs, no serving-path change. ONE stop point: the
 locale-collision **policy decision** (a genuine owner judgment call — bring the measurement, a recommendation,
 and wait). **Ground truth is the repo, not this prompt**; ground in `notes/spec_ontario_expansion_prereqs.md`
@@ -190,6 +194,8 @@ top-line: 41 areas, wave partition) and memory `ontario-expansion-prereqs`.
 
 *Paste from here.*
 
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+
 **Operate autonomously end-to-end.** Stop points: (1) a small paid gate ONLY if shipping found Halton gaps this
 session (estimate ~$2–5; alternatively batch them into W1's gate — say which in the close-out); (2) push if
 shipping; (3) judgment fork. **Ground truth is the repo, not this prompt.** Prereqs: E0 + E0b DONE.
@@ -219,7 +225,9 @@ already own — BEFORE 41 unknown areas inherit its blind spots.
 
 **Close-out:** update this plan (block → DONE; recovery rate; GO/NO-GO; modality calibration notes the waves
 should weight), runbook §4 fixes committed, memory `layer1-comprehensiveness-model` updated with the measured
-recovery rate.
+recovery rate. **On GO: write `## SESSION W1` into this plan as a concrete block — the W‹n› template with wave
+number, W1's areas, and retro area (Toronto) filled in from the manifest — so the owner pastes it verbatim,
+editing nothing.**
 
 ---
 
@@ -227,6 +235,8 @@ recovery rate.
 
 *Paste from here, after filling: wave number ‹n›, this wave's areas from `notes/ontario_wave_manifest.md`, and
 its retro area (W1 Toronto · W2 Hamilton · W3 Peel · W4 York · W5 Simcoe · W6+ none).*
+
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
 
 **Operate autonomously end-to-end.** Stop points: (1) the paid wave gate (estimate ~$10; get go-ahead);
 (2) the production push (one batched deploy for the whole wave); (3) a judgment fork — including any
@@ -286,8 +296,11 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
 14. **Close-out:** dossiers committed per area; phone ledger updated; tracker row in
     `notes/ontario_wave_manifest.md` filled (areas · gate spend · core size · deepest slice · recovery/critic
     notes · date); memories touched only if something structural changed; update THIS plan file with anything
-    the next wave must inherit. **After W2:** include a one-paragraph wave-size recommendation (stay 5–7 vs go
-    10–12) for the owner — with the evidence.
+    the next wave must inherit. **Finally, write the NEXT
+    wave's block into this plan** — the W‹n› template with that wave's number, areas, and retro area filled from
+    the manifest (after wave 3, the next block is E2, already written) — so the owner always pastes a ready
+    block, never edits a template. **After W2:** include a one-paragraph wave-size recommendation (stay 5–7 vs
+    go 10–12) for the owner — with the evidence.
 
 ---
 
@@ -295,6 +308,8 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
 
 *Paste from here.* **Prereq: ≥3 waves shipped** — the capacity model must be built from measured dossier
 timings, not guesses; that is why this session runs mid-sprint, not first or last.
+
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
 
 **Operate autonomously end-to-end.** No stop points (docs only; no data rows, no served bytes, no paid runs).
 **Ground truth is the repo** — the wave dossiers (measured per-row verification times and per-source
