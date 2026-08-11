@@ -37,9 +37,17 @@ node web/scripts/sync-prompt.mjs
 # renders — so the matcher and the classifier cannot disagree about what "Bramalea" means.
 python3 scripts/build_locale_matcher.py
 
-# Recall-by-construction proof: core + slices reconstruct the compact artifact exactly (zero
-# rows lost, invented or duplicated) AND every row sits in the area its own fields put it in.
+# Recall-by-construction proof: core + slices reconstruct the compact artifact exactly — zero
+# rows lost or invented, every row in the area its own fields put it in, and duplication
+# (a regional body rendering into each area it serves) EXACTLY as shard_classify declares it.
 python3 scripts/check_shard_reconstruction.py
+
+# …and the proof that the proof still bites. The duplication change (2026-08-11) made the
+# reconstruction check accept a row in several artifacts, which is the loosening that could
+# quietly become "at least one destination, close enough". This corrupts the live build six
+# ways — dropped, mis-filed, over-duplicated (two kinds), under-duplicated, promoted-to-core —
+# and fails if any of them slips through. ~0.6s; it runs every time for a reason.
+python3 scripts/test_shard_reconstruction_negatives.py
 
 # Prompt-version sidecar for the turn log. The version changelog lives ABOVE the
 # served sentinel in alpha_system_prompt.md, so it is deliberately not in the

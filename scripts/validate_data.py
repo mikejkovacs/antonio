@@ -100,17 +100,35 @@ def check_enum(name, rows, col, allowed, *, pipe=False):
 # ── sharding guards (notes/retrieval_design.md §4.1) ─────────────────────────
 # Sharding's failure mode is NOT "retrieval missed a row" — it is "a row was mis-filed", which
 # looks like working code. So classification is enforced here, on every commit, rather than
-# trusted: every shardable row must land in exactly one of {core, one area}. The one rule class
-# that legitimately spans areas (a province-wide rule naming one program per area) must be
-# named on shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST — so a NEW cross-area edge, which
-# would otherwise be a silent recall leak between slices, stops the build for a human look.
-SIZE_WARN_CORE_PCT = 70.0   # §2.1 puts core ≈ 66% of the served artifact
-SIZE_WARN_SLICE_PCT = 8.0   # …and each area slice ≈ 4–6%
+# trusted: every shardable row must reach AT LEAST ONE destination, and every destination it
+# reaches must be a real one. Only one class may reach several — a local resource serving
+# several covered areas, which renders into each of their slices (shard_classify's docstring
+# has the rule and why). The one INTERACTION class that spans areas is a province-wide rule and
+# must be named on shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST — so a NEW cross-area edge,
+# which would otherwise be a silent recall leak between slices, stops the build for a human look.
+#
+# SIZE BUDGETS ARE ABSOLUTE REAL TOKENS, NOT RATIOS (converted 2026-08-11).
+# The old warns were shares of the compact artifact — core >70%, slice >8% — and they go blind
+# exactly when they are needed. Ratios measure SHARDING EFFECTIVENESS, and adding areas pushes
+# both DOWN by enlarging the denominator: at 47 areas compact ≈ 1.18M tokens, so an 8% slice
+# warn sits at ~94K and a slice could sail past its 50K architecture trigger without a word
+# (`notes/spec_ontario_expansion_prereqs.md` §4, R3). What the architecture actually cares about
+# is absolute: core past ~300K reopens agentic index+fetch retrieval, and a slice past ~50K
+# reopens per-query retrieval within an area (retrieval_design.md §8). So the budgets are those
+# triggers, with a warn band below each.
+#
+# "Real tokens" is load-bearing: chars/4 understates these artifacts ~54%. The numbers below
+# come from build_alpha_context.real_tokens (measured chars→token factors; see its calibration
+# table, which reproduces the production Neon cache-write rows to within ~5 tokens). Run
+# `scripts/measure_context_tokens.py` for the exact API count when a number has to be exact.
+SIZE_FAIL_CORE_TOKENS = 300_000   # reopens agentic retrieval — the decision sharding won
+SIZE_WARN_CORE_TOKENS = 280_000
+SIZE_FAIL_SLICE_TOKENS = 50_000   # reopens per-query retrieval inside an area
+SIZE_WARN_SLICE_TOKENS = 45_000
 
 
 def check_shard_classification():
-    """Classification totality + a size report in RATIOS (chars, same units both sides — the
-    absolute token counts in retrieval_design.md are chars/4 and understate reality ~54%).
+    """Classification totality + the duplication report + the absolute-token size budgets.
     Appends to `errors` / `warnings`; returns report lines."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import shard_classify
@@ -122,16 +140,32 @@ def check_shard_classification():
                "program_interactions": "interaction_id", "geography_crosswalk": "municipality",
                "program_requirement_evidence": None}
 
+    # TOTALITY: every row reaches at least one destination, and every destination is real.
+    # Only local_resources may reach more than one.
     for table, rows in classified.items():
         if table == "_":
             continue
-        for i, (row, dest) in enumerate(rows):
-            if dest in valid:
-                continue
-            col = key_col[table]
-            ident = row[col] if col else f"{row['program_id']}/{row['requirement_id']}/{row['evidence_type_id']}"
-            err(f"{table}: row {ident!r} classifies to {dest!r} — every row must reach exactly one "
-                f"of core or a single service area (see scripts/shard_classify.py)")
+        col = key_col[table]
+        for row, dests in rows:
+            ident = row[col] if col else (f"{row['program_id']}/{row['requirement_id']}"
+                                          f"/{row['evidence_type_id']}")
+            bad = dests - valid
+            if bad:
+                err(f"{table}: row {ident!r} classifies to {sorted(bad)!r}, which is neither core "
+                    f"nor a covered service area (see scripts/shard_classify.py)")
+            elif not dests:
+                extra = ""
+                if table in ("programs", "local_resources"):
+                    spans = shard_classify.areas_of_serves(row.get("serves_municipalities", ""))
+                    extra = (f" — serves_municipalities spans {sorted(spans)}, which is not a single "
+                             f"service area" if spans else
+                             " — serves_municipalities reaches no covered service area")
+                err(f"{table}: row {ident!r} reaches NO destination{extra}. Every row must render "
+                    f"into at least one of core or a service-area slice, or it is invisible to "
+                    f"every user (see scripts/shard_classify.py)")
+            elif len(dests) > 1 and table != "local_resources":
+                err(f"{table}: row {ident!r} classifies to {sorted(dests)} — only local_resources "
+                    f"may render into more than one artifact")
 
     # A local-touching interaction spanning >1 area is a universal rule and must be declared.
     for iid, areas in classified["_"]["interaction_area_sets"].items():
@@ -145,34 +179,54 @@ def check_shard_classification():
             warnings.append(f"shard_classify.UNIVERSAL_INTERACTION_ALLOWLIST lists {iid!r}, which no "
                             f"longer spans >1 service area — drop it or confirm it is still universal")
 
-    # Size report, as a share of the served compact artifact.
-    compact = len(bac.build_compact())
-    core = len(bac.build_core())
-    core_pct = 100.0 * core / compact
-    lines = [f"SHARDING — core {core:,} chars = {core_pct:.1f}% of the compact artifact "
-             f"(warn >{SIZE_WARN_CORE_PCT:.0f}%)"]
-    if core_pct > SIZE_WARN_CORE_PCT:
-        warnings.append(f"core is {core_pct:.1f}% of the compact artifact (> {SIZE_WARN_CORE_PCT:.0f}%) — "
-                        f"fed/prov depth is growing faster than the local tier; re-read "
-                        f"retrieval_design.md §8 (core past ~300K tokens reopens agentic retrieval)")
+    # Size report against the ABSOLUTE real-token budgets.
+    core_text = bac.build_core()
+    core_tok = bac.real_tokens(core_text, "core")
+    lines = [f"SHARDING — core {core_tok:,} real tokens "
+             f"({100.0 * core_tok / SIZE_FAIL_CORE_TOKENS:.0f}% of the {SIZE_FAIL_CORE_TOKENS:,} "
+             f"trigger; warn >{SIZE_WARN_CORE_TOKENS:,})"]
+    if core_tok > SIZE_FAIL_CORE_TOKENS:
+        err(f"core is {core_tok:,} real tokens, past the {SIZE_FAIL_CORE_TOKENS:,} budget — this is "
+            f"the threshold that reopens agentic index+fetch retrieval, the architecture decision "
+            f"sharding won (retrieval_design.md §8). Stop and re-read it.")
+    elif core_tok > SIZE_WARN_CORE_TOKENS:
+        warnings.append(f"core is {core_tok:,} real tokens (warn >{SIZE_WARN_CORE_TOKENS:,}, fail "
+                        f">{SIZE_FAIL_CORE_TOKENS:,}) — core is flat in geography by construction, so "
+                        f"this is federal/provincial depth growing. Budget it deliberately.")
     for slug in shard_classify.area_slugs():
-        n = len(bac.build_slice(slug))
-        pct = 100.0 * n / compact
-        lines.append(f"SHARDING — slice {slug}: {n:,} chars = {pct:.1f}% "
-                     f"(served prefix core+slice = {core_pct + pct:.1f}% of today's)")
-        if pct > SIZE_WARN_SLICE_PCT:
-            warnings.append(f"slice {slug} is {pct:.1f}% of the compact artifact "
-                            f"(> {SIZE_WARN_SLICE_PCT:.0f}%) — slice growth past ~50K tokens/area "
-                            f"reopens per-query retrieval (retrieval_design.md §8)")
+        n = bac.real_tokens(bac.build_slice(slug), "slice")
+        lines.append(f"SHARDING — slice {slug}: {n:,} real tokens "
+                     f"({100.0 * n / SIZE_FAIL_SLICE_TOKENS:.0f}% of the {SIZE_FAIL_SLICE_TOKENS:,} "
+                     f"trigger) · served prefix core+slice = {core_tok + n:,}")
+        if n > SIZE_FAIL_SLICE_TOKENS:
+            err(f"slice {slug} is {n:,} real tokens, past the {SIZE_FAIL_SLICE_TOKENS:,} budget — "
+                f"past this an area needs per-query retrieval within its own slice "
+                f"(retrieval_design.md §8). Stop.")
+        elif n > SIZE_WARN_SLICE_TOKENS:
+            warnings.append(f"slice {slug} is {n:,} real tokens (warn >{SIZE_WARN_SLICE_TOKENS:,}, "
+                            f"fail >{SIZE_FAIL_SLICE_TOKENS:,}) — this area is modelled deeper than "
+                            f"the budget assumed; flag it at the next gate")
+    lines.append("SHARDING — token counts are the calibrated estimate (build_alpha_context."
+                 "TOKENS_PER_CHAR, +0/+6% vs exact); `scripts/measure_context_tokens.py` for the "
+                 "exact API count.")
+
     overrides = shard_classify.INTERACTION_CORE_OVERRIDES
     if overrides:
         lines.append(f"SHARDING — {len(overrides)} interaction(s) promoted to core by hand: "
                      + "; ".join(f"{k} ({v})" for k, v in overrides.items()))
-    cross_area = [r["resource_id"] for r, d in classified["local_resources"]
-                  if d == shard_classify.CORE and r.get("jurisdiction") != "provincial_on"]
-    if cross_area:
-        lines.append(f"SHARDING — {len(cross_area)} local resource(s) serve >1 area and render into "
-                     f"core: {', '.join(cross_area)}")
+
+    # The duplication report. Printed EVERY run, not only on change: cross-area bodies are the
+    # class the 2026-08-11 rule change is about, and the count is the early-warning signal that
+    # slices are absorbing what core used to. (Under the old rule this line read "N local
+    # resource(s) serve >1 area and render into core".)
+    dup = {r["resource_id"]: d for r, d in classified["local_resources"] if len(d) > 1}
+    if dup:
+        lines.append(f"SHARDING — {len(dup)} local resource(s) serve >1 covered area and are "
+                     f"DUPLICATED across {len({s for d in dup.values() for s in d})} slice(s), "
+                     f"{sum(len(d) for d in dup.values())} renderings: "
+                     + "; ".join(f"{rid} → {'+'.join(sorted(d))}" for rid, d in sorted(dup.items())))
+    else:
+        lines.append("SHARDING — no local resource serves >1 covered area (no duplication yet)")
     return lines
 
 

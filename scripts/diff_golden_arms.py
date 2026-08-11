@@ -103,13 +103,14 @@ def program_vocabulary() -> dict:
 
 
 def row_homes() -> dict:
-    """program_id / resource_id -> 'core' or the slug of the slice it renders into.
-    Straight from shard_classify, so "was this row even in front of the model?" is answered
-    by the same module that decided where it renders."""
+    """program_id / resource_id -> the SET of artifacts it renders into ('core' and/or slugs).
+    Straight from shard_classify, so "was this row even in front of the model?" is answered by
+    the same module that decided where it renders. A set because a regional body serving
+    several covered areas renders into each of their slices (shard_classify's docstring)."""
     cls = shard_classify.classify_all()
-    return {r[key]: dest
+    return {r[key]: dests
             for table, key in (("programs", "program_id"), ("local_resources", "resource_id"))
-            for r, dest in cls[table]}
+            for r, dests in cls[table]}
 
 
 def full_text(rec: dict) -> str:
@@ -218,7 +219,8 @@ def main():
         # A loss only counts against the ship bar if the row was IN FRONT of B — core, or a
         # slice B actually attached. A row from an unattached slice is the design working.
         attached = set(B[sid].get("areas") or [])
-        in_context = [p for p in lost if homes.get(p) in ({"core"} | attached)]
+        visible = {"core"} | attached
+        in_context = [p for p in lost if homes.get(p, set()) & visible]
         if lost:
             drops.append((sid, lost))
         if in_context:
@@ -234,8 +236,8 @@ def main():
             out.write(f"[{sid:>2}] A={ga:<10} B={gb:<10} {mark}  "
                       f"areas(B)={B[sid].get('areas') or 'core-only'}\n")
             if lost:
-                labelled = [f"{p} [{homes.get(p, '?')}"
-                            f"{'' if homes.get(p) in ({'core'} | attached) else ', NOT attached in B'}]"
+                labelled = [f"{p} [{'+'.join(sorted(homes.get(p, ['?'])))}"
+                            f"{'' if homes.get(p, set()) & visible else ', NOT attached in B'}]"
                             for p in lost]
                 out.write(c(f"      - only in A: {', '.join(labelled)}\n", RED))
             if gained:

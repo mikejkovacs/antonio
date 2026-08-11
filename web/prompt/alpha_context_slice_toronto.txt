@@ -569,7 +569,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (23 rows)
+# local_resources (24 rows)
 
 --- loc_dso_toronto (Developmental Services Ontario Toronto Region)
   resource_id: loc_dso_toronto
@@ -674,6 +674,23 @@ LOCAL RESOURCES
   phone: 416-322-7877
   overview_url: https://www.genevacentre.ca/
   contact_url: https://www.genevacentre.ca/
+  last_verified_date: 2026-06-03
+  confidence: high
+
+--- loc_kerrys_place (Kerry's Place Autism Services)
+  resource_id: loc_kerrys_place
+  name: Kerry's Place Autism Services
+  short_name: Kerry's Place
+  plain_language_summary: Kerry's Place is Canada's largest autism-services provider — supporting autistic children, youth, and adults with the Ontario Autism Program, ABA, employment help, respite, supported living, and camps. It has a Toronto office and serves families across the region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Toronto (Ontario-wide org)
+  address: 222 Lesmill Road, Toronto, ON M3B 2T5
+  phone: 1-833-775-3779
+  overview_url: https://www.kerrysplace.org/
+  contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-06-03
   confidence: high
 

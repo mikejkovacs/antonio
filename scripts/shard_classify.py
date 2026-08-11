@@ -3,10 +3,13 @@
 shard_classify.py — the CLASSIFICATION LAYER for the locale-sharded context
 (`notes/retrieval_design.md` §4.1).
 
-Every Layer 1 row belongs in exactly ONE place: the shared **core** (behavior +
-federal/provincial data + all reasoning tables, byte-identical for every user) or
-exactly ONE **area slice** (the local tier for one service area). This module is
-the single source of that decision, imported by:
+Every Layer 1 row has a DESTINATION SET: the artifacts it renders into. A destination
+is either the shared **core** (behavior + federal/provincial data + all reasoning
+tables, byte-identical for every user) or an **area slice** (the local tier for one
+service area). Every row's set is non-empty; almost every row's set has exactly one
+member. The ONE class that legitimately has several is a local resource serving
+several covered areas — see the rule below. This module is the single source of that
+decision, imported by:
 
   - `build_alpha_context.py`  — to emit `alpha_context_core.txt` + the slices
   - `validate_data.py`        — to enforce classification totality on every commit
@@ -25,10 +28,10 @@ THE RULES (mechanical):
                  Simcoe service area (see SEPARATED_CITY_SERVICE_AREA).
   program        jurisdiction=local_on -> the service area of serves_municipalities;
                  federal / provincial_on -> core.
-  local resource jurisdiction=provincial_on -> core; local_on -> its area, EXCEPT a
-                 resource serving more than one covered service area, which is
-                 core (the resource analogue of a universal rule — recall-safe,
-                 costs a little core size, and is reported so drift is visible).
+  local resource jurisdiction=provincial_on -> {core}. local_on -> EVERY covered
+                 service area its catchment serves: one area -> that one slice;
+                 SEVERAL areas -> all of them, DUPLICATED. A local body is NEVER
+                 promoted to core. (Changed 2026-08-11 — see below.)
   interaction    collect every `prog_` reference across ALL columns (description,
                  trigger, consequence and notes carry references the
                  programs_involved column does not). No local program referenced
@@ -39,6 +42,37 @@ THE RULES (mechanical):
   crosswalk row  its own service area.
   requirements / evidence_types / diagnoses / fund_spend_catalog -> core
                  (shared vocabulary + provincial funds).
+
+WHY A CROSS-AREA RESOURCE DUPLICATES INSTEAD OF BEING PROMOTED (2026-08-11; the
+rationale is `notes/spec_ontario_expansion_prereqs.md` §3, and the interaction rule
+above is deliberately NOT changed with it):
+
+  The old rule promoted a local resource spanning >1 covered area into core, on a
+  recall-safe argument that held at 6 areas and cost ~10 rows. It inverts at 47:
+  Ontario's regional infrastructure — 9 DSO regions, 14 Ontario Health atHome
+  branches, 21 CTCs, ~9 Passport agencies, ~72 legal clinics — spans several service
+  areas BY CONSTRUCTION, so the province's whole regional tier would migrate into the
+  block every user reads (projected core 278K–334K tokens against a ~300K trigger
+  that reopens agentic retrieval).
+
+  Duplicating into each served area's slice instead:
+    - keeps recall identical or better — a family still sees every body that serves
+      THEIR area, which is the set they could actually use;
+    - strictly REDUCES what any one user reads. Under promotion a Thunder Bay family
+      carried Toronto's DSO office; under duplication each body sits only in the
+      slices of the areas it serves. Projected per-turn prefix at 47 areas: 260K
+      duplicated vs 322K promoted;
+    - keeps core FLAT in geography (~241K projected at 47 areas), so the only thing
+      that grows core is federal/provincial depth — which is what the 300K trigger
+      was written for;
+    - obeys the cascade invariant: sharing still decreases outward.
+  The cost lands in STORED artifact bytes, which nobody reads in full, and it is
+  DECLARED — `check_shard_reconstruction.py` derives the expected duplication from
+  this module and fails on any row that is in one artifact too many or too few.
+
+  Interactions did NOT change. A cross-area interaction is a *rule*, not a body: it
+  is province-wide in substance and must reach families in areas we have not
+  onboarded, so it stays in core behind UNIVERSAL_INTERACTION_ALLOWLIST.
 
 Areas are keyed by SLUG (hamilton, toronto, peel, halton, york, simcoe) — the same
 token used in `alpha_context_slice_<slug>.txt` and, from Session 3, by the locale
@@ -190,18 +224,19 @@ def classify_program(row: dict, _map=None) -> str:
     return next(iter(areas)) if len(areas) == 1 else None
 
 
-def classify_resource(row: dict, _map=None) -> str:
-    """CORE for province-wide orgs AND for local orgs whose catchment spans more than one
-    covered service area (recall-safe: everyone sees them). Otherwise the area slug.
-    Returns None only if a local_on row resolves to no covered area at all."""
+def classify_resource(row: dict, _map=None) -> set:
+    """The SET of artifacts this local_resources row renders into.
+
+    {CORE} for province-wide orgs. For a local_on org, the set of COVERED service areas
+    its catchment spans — one area is one slice, several areas are several slices and the
+    row is DUPLICATED into each. A local body is never promoted to core (see the module
+    docstring for why: promotion is what floods core as Ontario coverage grows).
+
+    An EMPTY set means the row reaches no covered area at all — a classification failure
+    the validator reports."""
     if row.get("jurisdiction") == "provincial_on":
-        return CORE
-    areas = areas_of_serves(row.get("serves_municipalities", ""), _map)
-    if len(areas) == 1:
-        return next(iter(areas))
-    if len(areas) > 1:
-        return CORE
-    return None
+        return {CORE}
+    return areas_of_serves(row.get("serves_municipalities", ""), _map)
 
 
 def program_area_index(programs=None, _map=None) -> dict:
@@ -246,10 +281,22 @@ def classify_crosswalk(row: dict, _map=None) -> str:
 
 # ─────────────────────────── whole-dataset view ───────────────────────────
 
+def _one(dest) -> set:
+    """Normalize a single-destination classifier's answer to a destination SET, so
+    classify_all() has ONE shape for every table: an empty set is the uniform signal for
+    'this row reaches nothing' (was None), and a caller never has to know which tables can
+    duplicate. The single-destination invariant for these tables is still enforced by the
+    classifiers themselves — they return None rather than a multi-member set."""
+    return set() if dest is None else {dest}
+
+
 def classify_all() -> dict:
     """Classify every shardable table once. Returns
-    {table: [(row, destination_or_None), ...]} plus derived indexes under '_'.
-    Destination is CORE, an area slug, or None = UNCLASSIFIABLE (a validator failure)."""
+    {table: [(row, destination_set), ...]} plus derived indexes under '_'.
+
+    A destination set holds CORE and/or area slugs. EMPTY = UNCLASSIFIABLE (a validator
+    failure). More than one member is legitimate ONLY for local_resources, where a body
+    serving several covered areas renders into each of their slices."""
     m = municipality_area_map()
     programs = load("programs")
     prog_areas = program_area_index(programs, m)
@@ -261,15 +308,18 @@ def classify_all() -> dict:
     geo = load("geography_crosswalk")
 
     return {
-        "programs": [(r, classify_program(r, m)) for r in programs],
+        "programs": [(r, _one(classify_program(r, m))) for r in programs],
         "local_resources": [(r, classify_resource(r, m)) for r in resources],
-        "program_interactions": [(r, classify_interaction(r, prog_areas)) for r in interactions],
-        "program_requirement_evidence": [(r, classify_join(r, full_prog_areas)) for r in joins],
-        "geography_crosswalk": [(r, classify_crosswalk(r, m)) for r in geo],
+        "program_interactions": [(r, _one(classify_interaction(r, prog_areas))) for r in interactions],
+        "program_requirement_evidence": [(r, _one(classify_join(r, full_prog_areas))) for r in joins],
+        "geography_crosswalk": [(r, _one(classify_crosswalk(r, m))) for r in geo],
         "_": {
             "municipality_area_map": m,
             "local_program_areas": prog_areas,
             "interaction_area_sets": {r["interaction_id"]: interaction_areas(r, prog_areas)
                                       for r in interactions},
+            # resource_id -> declared destination set. This IS the expected-duplication
+            # manifest check_shard_reconstruction.py verifies the artifacts against.
+            "resource_destinations": {r["resource_id"]: classify_resource(r, m) for r in resources},
         },
     }

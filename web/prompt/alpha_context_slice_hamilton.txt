@@ -865,7 +865,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (24 rows)
+# local_resources (27 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -921,6 +921,22 @@ LOCAL RESOURCES
   overview_url: https://passporthn.ca/
   intake_url: https://passporthn.ca/
   contact_url: https://passporthn.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_oh_athome_hnhb (Ontario Health atHome (Hamilton Niagara Haldimand Brant))
+  resource_id: loc_oh_athome_hnhb
+  name: Ontario Health atHome (Hamilton Niagara Haldimand Brant)
+  short_name: OH atHome (HNHB)
+  plain_language_summary: Ontario Health atHome arranges government-funded home and community care — personal support, nursing, and therapy at home, plus help getting into long-term care. The HNHB office is the one that serves Hamilton.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
+  service_system_region: HNHB
+  phone: 1-866-790-4642
+  overview_url: https://ontariohealthathome.ca/
+  contact_url: https://ontariohealthathome.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -1036,6 +1052,21 @@ LOCAL RESOURCES
   last_verified_date: 2026-06-02
   confidence: medium
 
+--- loc_woodview (Woodview Mental Health and Autism Services)
+  resource_id: loc_woodview
+  name: Woodview Mental Health and Autism Services
+  short_name: Woodview (L.I.F.E. program)
+  plain_language_summary: Woodview runs the L.I.F.E. program, a day program for adults on the autism spectrum in Hamilton — the main local adult-autism day option, focused on life skills, community, and connection.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton|Burlington
+  service_system_region: Hamilton/Halton
+  overview_url: https://www.woodview.ca/
+  contact_url: https://www.woodview.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
 --- loc_stjoes_dual_diagnosis (St. Joseph's Healthcare Hamilton - Developmental Services / Dual Diagnosis Program)
   resource_id: loc_stjoes_dual_diagnosis
   name: St. Joseph's Healthcare Hamilton - Developmental Services / Dual Diagnosis Program
@@ -1116,6 +1147,24 @@ LOCAL RESOURCES
   phone: 905-521-2100
   overview_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
   contact_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_mch_autism_program (McMaster Children's Hospital Autism Program)
+  resource_id: loc_mch_autism_program
+  name: McMaster Children's Hospital Autism Program
+  short_name: MCH Autism Program (OAP)
+  plain_language_summary: McMaster Children's Hospital delivers Ontario Autism Program (OAP) services locally — free Foundational Family Services, Caregiver-Mediated Early Years, Entry to School, and school support, plus fee-based clinical therapy. Provincial OAP intake is through AccessOAP; this is who delivers it in the Hamilton region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: ctc_catchment
+  serves_municipalities: Hamilton|Burlington|Brant|Niagara|Haldimand|Norfolk
+  service_system_region: West Region
+  parent_org: Hamilton Health Sciences / McMaster Children's Hospital
+  address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
+  phone: 905-521-2100 ext. 78972
+  overview_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
+  contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
   last_verified_date: 2026-06-02
   confidence: high
 

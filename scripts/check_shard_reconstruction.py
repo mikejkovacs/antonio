@@ -4,25 +4,43 @@ check_shard_reconstruction.py — RECALL BY CONSTRUCTION, observed rather than a
 
 The sharding design's whole safety claim (`notes/retrieval_design.md` §4.4) is that a
 correctly-sliced context omits no fact any query from that user could need. That claim rests
-on classification being TOTAL and LOSSLESS: every row the served compact artifact renders must
-appear in exactly one of {core, one slice}, and every row those artifacts render must come
-from the compact one. Nothing about that is provable by reading the classifier — a mis-filed
-row looks like correct code. So this script proves it at the ARTIFACT level, by comparing the
-rendered row blocks themselves:
-
-    compact rows  ==  core rows  ⊎  slice rows        (set equality)
-    every row appears exactly ONCE across core + slices  (no duplication)
+on classification being TOTAL and EXACT: every row the served compact artifact renders must
+appear in precisely the set of artifacts `shard_classify` declares for it — no more, no
+fewer — and every row those artifacts render must come from the compact one. Nothing about
+that is provable by reading the classifier: a mis-filed row looks like correct code. So this
+script proves it at the ARTIFACT level, by comparing the rendered row blocks themselves.
 
 A row block is the renderer's own output for one CSV row — the `--- <label>` line plus its
 indented fields, byte-for-byte. Comparing rendered text (not CSV rows) also catches a field
 filter or truncation cap that diverges between modes, which a CSV-level check would miss.
 
-Set equality alone is NOT enough, and a negative test proved it: moving a Hamilton program
+DUPLICATION IS NOW DECLARED, NOT FORBIDDEN (2026-08-11). A local resource serving several
+covered service areas renders into EACH of their slices rather than being promoted to core
+(`shard_classify`'s docstring has the rule and the reason). That makes "this row appears
+twice" no longer a bug on its face — so the check does NOT loosen to "at least once", which
+would silently accept a row landing in an area it doesn't serve. Instead it gets STRICTER in
+the one way that matters: it derives the expected destination set per row and requires the
+artifacts to match it EXACTLY. Four distinct failures each have to fail it:
+
+    dropped            row missing from an artifact its fields put it in
+    mis-filed          row present in an artifact its fields do NOT put it in
+    over-duplicated    row in more artifacts than declared (e.g. an extra slice, or twice
+                       inside one artifact)
+    under-duplicated   row in fewer artifacts than declared
+
+The two derivations are kept INDEPENDENT on purpose and cross-checked against each other:
+
+  1. DECLARED — `shard_classify.classify_all()` reading `data/*.csv`. The manifest.
+  2. RENDERED — re-derived from each block's OWN rendered text: a program's
+     `serves_municipalities`, a crosswalk row's `municipality`, an interaction's `prog_`
+     references. This is what catches a renderer whose field filter drops the very column
+     the classification depends on — the artifact would look internally consistent and be
+     unroutable.
+
+Set equality alone was never enough, and a negative test proved it: moving a Hamilton program
 into the Peel slice keeps the totals perfect while hiding the program from every Hamilton
-family. So the script also re-derives each row's PLACEMENT from the rendered text itself —
-a program's own `serves_municipalities`, a crosswalk row's own `municipality`, an
-interaction's own `prog_` references — and fails if a row sits in a slice its own fields
-don't put it in. That is the check that actually guards recall.
+family. Hence the placement half. `scripts/test_shard_reconstruction_negatives.py` re-proves
+all four failure modes against the live build on every run.
 
 WHAT IS DELIBERATELY NOT COMPARED (whitelisted): the prose. The schema overview is reworked by
 design — the per-area two-tier narratives move from the core copy into their slices, and the
@@ -34,12 +52,12 @@ each area's routing prose must appear in that area's slice.
 Usage:
     python3 scripts/check_shard_reconstruction.py           # build in memory, compare, report
     python3 scripts/check_shard_reconstruction.py --quiet    # only print on failure
-Exit 0 = equivalent, 1 = a row was lost, duplicated, or invented.
+Exit 0 = equivalent, 1 = a row was lost, invented, mis-filed, or duplicated off its manifest.
 """
 import argparse
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -88,61 +106,49 @@ def field(block: str, name: str) -> str:
     return ""
 
 
-def placement_errors(table: str, block: str, expected: str, muni_map: dict,
-                     slice_program_ids: dict) -> list:
-    """Re-derive where this rendered row belongs, from its OWN fields, and compare with the
-    artifact it was found in. `expected` is an area slug or shard_classify.CORE."""
-    out = []
-    label = block.split("\n")[0][4:]
+def label_of(block: str) -> str:
+    return block.split("\n")[0][4:]
+
+
+def rendered_destinations(table: str, block: str, muni_map: dict, slice_program_ids: dict) -> set:
+    """The SET of artifacts this row belongs in, re-derived from its OWN rendered fields —
+    never from the classifier's answer. Returns area slugs and/or shard_classify.CORE. An
+    empty set means the row's own fields place it nowhere, which is itself a failure."""
     core = shard_classify.CORE
 
-    def bad(where):
-        out.append(f"MISFILED in {expected}: {table} {label} belongs in {where}")
-
     if table == "programs":
-        juris = field(block, "jurisdiction")
+        if field(block, "jurisdiction") != "local_on":
+            return {core}
         areas = shard_classify.areas_of_serves(field(block, "serves_municipalities"), muni_map)
-        if juris == "local_on":
-            if len(areas) != 1:
-                bad(f"no single area (serves {sorted(areas) or 'nothing covered'})")
-            elif next(iter(areas)) != expected:
-                bad(next(iter(areas)))
-        elif expected != core:
-            bad(core)
+        # A local program must resolve to exactly ONE area. Programs do not duplicate: a
+        # municipal program is delivered by one service system manager. Anything else is a
+        # data error, surfaced here as "belongs nowhere" so it can't pass silently.
+        return areas if len(areas) == 1 else set()
 
-    elif table == "local_resources":
-        juris = field(block, "jurisdiction")
-        areas = shard_classify.areas_of_serves(field(block, "serves_municipalities"), muni_map)
-        want = core if (juris == "provincial_on" or len(areas) != 1) else next(iter(areas))
-        if want != expected:
-            bad(want)
+    if table == "local_resources":
+        if field(block, "jurisdiction") == "provincial_on":
+            return {core}
+        # THE DUPLICATING CLASS: every covered area this body's own catchment names.
+        return shard_classify.areas_of_serves(field(block, "serves_municipalities"), muni_map)
 
-    elif table == "geography_crosswalk":
+    if table == "geography_crosswalk":
         want = shard_classify.service_area_of(field(block, "municipality"), muni_map)
-        if want != expected:
-            bad(want or "no covered area")
+        return {want} if want else set()
 
-    elif table == "joins":
+    if table == "joins":
         pid = field(block, "program_id")
-        want = next((s for s, ids in slice_program_ids.items() if pid in ids), core)
-        if want != expected:
-            bad(want)
+        return next(({s} for s, ids in slice_program_ids.items() if pid in ids), {core})
 
-    elif table == "interactions":
+    if table == "interactions":
+        if field(block, "interaction_id") in shard_classify.INTERACTION_CORE_OVERRIDES:
+            return {core}
         refs = set(re.findall(r"\bprog_[a-z0-9_]+", block))
         areas = {s for s, ids in slice_program_ids.items() if refs & ids}
-        if field(block, "interaction_id") in shard_classify.INTERACTION_CORE_OVERRIDES:
-            want = core
-        else:
-            want = next(iter(areas)) if len(areas) == 1 else core
-        if want != expected:
-            bad(want)
+        # >1 area = a province-wide rule (validator enforces the allowlist) -> core.
+        return areas if len(areas) == 1 else {core}
 
-    elif expected != core:
-        # requirements / evidence_types / diagnoses / fund_spend_catalog are shared vocabulary
-        bad(core)
-
-    return out
+    # requirements / evidence_types / diagnoses / fund_spend_catalog are shared vocabulary.
+    return {core}
 
 
 def section(text: str, title: str) -> str:
@@ -156,73 +162,125 @@ def section(text: str, title: str) -> str:
     return text[start: j if j >= 0 else len(text)].strip()
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Prove core+slices reconstruct the compact artifact.")
-    ap.add_argument("--quiet", action="store_true", help="only print on failure")
-    args = ap.parse_args()
+def declared_resource_destinations() -> dict:
+    """THE EXPECTED-DUPLICATION MANIFEST: resource_id -> the destination set
+    `shard_classify` declares for it. Derived from data/, independently of the artifacts."""
+    return shard_classify.classify_all()["_"]["resource_destinations"]
 
-    compact = bac.build_compact()
-    core = bac.build_core()
-    slices = {slug: bac.build_slice(slug) for slug in shard_classify.area_slugs()}
 
+def reconstruction_errors(compact: str, core: str, slices: dict) -> tuple:
+    """Compare the artifacts. Returns (errors, notes) — both lists of strings.
+
+    Split out of main() so `test_shard_reconstruction_negatives.py` can feed it deliberately
+    corrupted artifacts and prove each failure mode is actually caught."""
     compact_rows = row_blocks(compact)
     core_rows = row_blocks(core)
     slice_rows = {slug: row_blocks(text) for slug, text in slices.items()}
-
-    sharded_rows = Counter()
-    sharded_rows.update(core_rows)
-    for rows in slice_rows.values():
-        sharded_rows.update(rows)
+    sharded = {shard_classify.CORE: core_rows, **slice_rows}
 
     errors, notes = [], []
 
-    for (table, block), n in (compact_rows - sharded_rows).items():
-        errors.append(f"LOST ×{n}: {table} {block.splitlines()[0]}")
-    for (table, block), n in (sharded_rows - compact_rows).items():
-        errors.append(f"INVENTED ×{n}: {table} {block.splitlines()[0]}")
+    # WHERE each row block actually landed: key -> {artifact: multiplicity}.
+    where = defaultdict(dict)
+    for artifact, rows in sharded.items():
+        for key, n in rows.items():
+            where[key][artifact] = n
 
-    # Duplication: a row in more than one artifact means two cache entries can disagree and
-    # the model sees it twice. Compact itself may legitimately render the same block once per
-    # table, so compare against compact's own multiplicity rather than assuming 1.
-    for key, n in sharded_rows.items():
-        if key in compact_rows and n != compact_rows[key]:
-            where = [s for s, rows in slice_rows.items() if key in rows]
-            if key in core_rows:
-                where.append("core")
-            errors.append(f"DUPLICATED ×{n} (compact has {compact_rows[key]}) in "
-                          f"{'+'.join(where)}: {key[0]} {key[1].splitlines()[0]}")
+    # ── 1. Nothing lost, nothing invented ────────────────────────────────────────
+    for key, n in compact_rows.items():
+        if not where.get(key):
+            errors.append(f"LOST: {key[0]} {label_of(key[1])} renders in the compact artifact "
+                          f"but in neither core nor any slice")
+    for key in where:
+        if key not in compact_rows:
+            errors.append(f"INVENTED ×{sum(where[key].values())} in "
+                          f"{'+'.join(sorted(where[key]))}: {key[0]} {label_of(key[1])}")
 
-    # PLACEMENT — re-derive each row's destination from its own rendered fields.
+    # ── 2. Exactly the declared destination set — no more, no fewer ──────────────
+    # DECLARED comes from classification (the manifest); RENDERED is re-derived from each
+    # block's own text. Both are compared against WHERE the block actually landed, and
+    # against each other, so neither derivation can cover for the other.
     muni_map = shard_classify.municipality_area_map()
     slice_program_ids = {
         slug: {field(b, "program_id") for (t, b) in rows if t == "programs"}
         for slug, rows in slice_rows.items()
     }
-    for (table, block) in core_rows:
-        errors += placement_errors(table, block, shard_classify.CORE, muni_map, slice_program_ids)
-    for slug, rows in slice_rows.items():
-        for (table, block) in rows:
-            errors += placement_errors(table, block, slug, muni_map, slice_program_ids)
+    manifest = declared_resource_destinations()
 
-    # Behavior blocks must not diverge silently between the served artifact and the core.
+    for key in set(compact_rows) | set(where):
+        table, block = key
+        actual = where.get(key, {})
+        rendered = rendered_destinations(table, block, muni_map, slice_program_ids)
+
+        # 2a. A block must never appear twice INSIDE one artifact.
+        expect_each = compact_rows.get(key, 1)
+        for artifact, n in actual.items():
+            if n != expect_each:
+                errors.append(f"OVER-DUPLICATED ×{n} inside {artifact} (compact renders it "
+                              f"{expect_each}×): {table} {label_of(block)}")
+
+        # 2b. The set of artifacts must equal what the row's OWN fields say.
+        if set(actual) != rendered:
+            missing = sorted(rendered - set(actual))
+            extra = sorted(set(actual) - rendered)
+            bits = []
+            if extra:
+                bits.append(f"MIS-FILED in {'+'.join(extra)}")
+            if missing:
+                bits.append(f"MISSING from {'+'.join(missing)}")
+            errors.append(f"{' and '.join(bits)}: {table} {label_of(block)} — its own rendered "
+                          f"fields place it in {sorted(rendered) or ['nowhere']}, the artifacts "
+                          f"put it in {sorted(actual) or ['nowhere']}")
+
+        # 2c. The manifest and the rendered fields must agree. A disagreement means the
+        # renderer dropped or altered the very column classification reads — the artifact
+        # would look self-consistent and still be unroutable.
+        if table == "local_resources":
+            rid = field(block, "resource_id")
+            declared = manifest.get(rid)
+            if declared is None:
+                errors.append(f"UNDECLARED: local_resources {label_of(block)} has no row in the "
+                              f"classification manifest (resource_id {rid!r} not in data/)")
+            elif declared != rendered:
+                errors.append(f"MANIFEST DISAGREEMENT: local_resources {label_of(block)} — "
+                              f"classification declares {sorted(declared)}, the rendered block's "
+                              f"own fields say {sorted(rendered)}. The renderer is dropping or "
+                              f"changing a field classification depends on.")
+
+    # ── 3. Behavior blocks must not diverge silently between compact and core ────
     for title in ("SYSTEM PROMPT", "DECLINE LANGUAGE TEMPLATES"):
         if section(compact, title) != section(core, title):
             errors.append(f"PROSE DIVERGENCE: '{title}' differs between compact and core "
                           f"(this block is behavior — it must be byte-identical)")
 
-    # Each area's routing prose must actually reach its slice (the whitelisted schema-overview
-    # delta is a MOVE, not a deletion).
-    for slug in shard_classify.area_slugs():
-        prose = bac.area_routing_prose(slug)
-        for para in prose.split("\n\n"):
+    # ── 4. Each area's routing prose must actually reach its slice ───────────────
+    for slug in slices:
+        for para in bac.area_routing_prose(slug).split("\n\n"):
             if para.strip() and para.strip() not in slices[slug]:
                 errors.append(f"ROUTING PROSE MISSING from slice '{slug}': {para.strip()[:60]}…")
 
-    total_rows = sum(compact_rows.values())
-    notes.append(f"{total_rows:,} rendered rows in the compact artifact")
+    # ── notes ───────────────────────────────────────────────────────────────────
+    dup = {rid: d for rid, d in manifest.items() if len(d) > 1}
+    notes.append(f"{sum(compact_rows.values()):,} rendered rows in the compact artifact")
     notes.append(f"core carries {sum(core_rows.values()):,}")
-    for slug in shard_classify.area_slugs():
+    for slug in slices:
         notes.append(f"slice {slug} carries {sum(slice_rows[slug].values()):,}")
+    notes.append(f"declared duplication: {len(dup)} resource(s) across "
+                 f"{len({s for d in dup.values() for s in d})} slice(s), "
+                 f"{sum(len(d) for d in dup.values())} renderings")
+    return errors, notes
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Prove core+slices reconstruct the compact artifact.")
+    ap.add_argument("--quiet", action="store_true", help="only print on failure")
+    args = ap.parse_args()
+
+    errors, notes = reconstruction_errors(
+        bac.build_compact(),
+        bac.build_core(),
+        {slug: bac.build_slice(slug) for slug in shard_classify.area_slugs()},
+    )
 
     if errors:
         print(f"SHARD RECONSTRUCTION FAILED — {len(errors)} problem(s):", file=sys.stderr)
@@ -235,7 +293,7 @@ def main():
     if not args.quiet:
         print("SHARD RECONSTRUCTION OK — core + slices reconstruct the compact artifact exactly.")
         print("  " + " · ".join(notes))
-        print("  zero rows lost · zero invented · zero duplicated · behavior blocks identical")
+        print("  zero lost · zero invented · zero mis-filed · duplication exactly as declared")
     return 0
 
 

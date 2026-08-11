@@ -135,6 +135,42 @@ COMPACT_TRUNCATE_LOCAL = {
 }
 
 
+# ── REAL-TOKEN MEASUREMENT (the unit the size budgets are written in) ────────────────
+#
+# chars/4 understates these artifacts by ~54% and is the reason retrieval_design.md §2's
+# absolute numbers had to be retracted (memory: golden-run-cost-forecasting). The budgets in
+# validate_data.py are absolute REAL tokens, so we need a number that is actually comparable
+# to what Neon logs off the wire.
+#
+# CALIBRATION (2026-08-11, `scripts/measure_context_tokens.py` against the live
+# claude-sonnet-5 count_tokens endpoint, on the committed artifacts):
+#
+#     artifact      chars     tokens   tok/char      cross-check
+#     core        626,262    235,652    0.37628      Neon cold write 235,650  ✓
+#     peel         34,921     13,436    0.38475      Neon slice write 13,431  ✓
+#     halton       41,031     15,973    0.38929
+#     york         53,131     20,987    0.39500
+#     toronto      60,919     23,953    0.39319
+#     simcoe       61,021     24,884    0.40779      ← densest slice
+#     hamilton     70,562     28,041    0.39740      Neon slice write 28,036  ✓
+#     compact     932,014    358,103    0.38422      wire full prefix 358,101 ✓
+#
+# The API count reproduces the production wire/Neon numbers to within ~5 tokens, so it is
+# ground truth and `measure_context_tokens.py` is the way to get it. These factors are the
+# OFFLINE estimator for the pre-commit hook and CI, which have no network and no API key.
+# Slices use the densest measured factor (addresses, phone numbers and URLs tokenize worse
+# than prose) so a new area's estimate errs high, never low.
+TOKENS_PER_CHAR = {"core": 0.3763, "slice": 0.4078, "compact": 0.3843}
+
+
+def real_tokens(text: str, kind: str = "slice") -> int:
+    """Estimated REAL tokens for a rendered artifact — measured factor, not chars/4.
+    `kind` is 'core', 'slice' or 'compact'. Accurate to about +0/+6% against the exact
+    count (see TOKENS_PER_CHAR); `scripts/measure_context_tokens.py` gets the exact number
+    from the API when a run needs one."""
+    return int(round(len(text) * TOKENS_PER_CHAR[kind]))
+
+
 def header(title: str) -> str:
     return f"\n\n{'=' * 78}\n{title}\n{'=' * 78}\n\n"
 
@@ -509,9 +545,11 @@ Living Ontario — are jurisdiction=provincial_on and always applicable). Covere
 areas: {covered_breakdown}. """),
         ("core", """serves_municipalities is the locale filter. THE CORE
 carries only the province-wide orgs (ARCH, Autism Ontario, Community Living Ontario and the
-other jurisdiction=provincial_on rows) plus the handful of local orgs whose catchment spans
-more than one covered service area; the orgs for the family's own area arrive in that area's
-slice, whole. Covered areas are listed in the COVERAGE INDEX below. """),
+other jurisdiction=provincial_on rows); every local org arrives in the family's own area
+slice, whole. A regional body that serves several areas — a DSO office, an Ontario Health
+atHome branch, a Children's Treatment Centre, a Passport agency, a legal clinic — appears in
+the slice of EACH area it serves, so the slice in front of you is the complete set of local
+organizations available to this family. Covered areas are listed in the COVERAGE INDEX below. """),
         ("both", """confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
@@ -644,15 +682,17 @@ def coverage_index() -> str:
 
 
 def _area_row_counts() -> dict:
-    """Per-area program + local-resource counts, from the classification layer."""
+    """Per-area program + local-resource counts, from the classification layer. A resource
+    serving several covered areas is counted in EACH of them — which is what the family in
+    each of those areas actually has in front of them (shard_classify: duplication, not
+    promotion)."""
     classified = shard_classify.classify_all()
     counts = {g["slug"]: {"programs": 0, "resources": 0} for g in _area_groups()}
-    for row, dest in classified["programs"]:
-        if dest in counts:
-            counts[dest]["programs"] += 1
-    for row, dest in classified["local_resources"]:
-        if dest in counts:
-            counts[dest]["resources"] += 1
+    for table, key in (("programs", "programs"), ("local_resources", "resources")):
+        for row, dests in classified[table]:
+            for dest in dests:
+                if dest in counts:
+                    counts[dest][key] += 1
     return counts
 
 
@@ -817,15 +857,18 @@ def _classification():
         return _CLASSIFIED
 
 
-def _dest_map(table: str, key: str) -> dict:
+def _dests(table: str, key: str) -> dict:
+    """row key -> the SET of artifacts that row renders into (shard_classify.classify_all).
+    A set, not a scalar, because a local resource serving several covered areas renders into
+    each of their slices — see shard_classify's docstring."""
     return {row[key]: dest for row, dest in _classification()[table]}
 
 
 def build_core() -> str:
     """The shared core: byte-identical for every user, cached once for all traffic."""
-    prog_dest = _dest_map("programs", "program_id")
-    inter_dest = _dest_map("program_interactions", "interaction_id")
-    res_dest = _dest_map("local_resources", "resource_id")
+    prog_dest = _dests("programs", "program_id")
+    inter_dest = _dests("program_interactions", "interaction_id")
+    res_dest = _dests("local_resources", "resource_id")
 
     parts = []
     parts.append("# ALPHA RUNTIME CONTEXT — CORE\n")
@@ -850,7 +893,7 @@ def build_core() -> str:
         ROOT / "data" / "programs.csv",
         "programs",
         field_filter=COMPACT_FIELDS["programs"],
-        row_filter=lambda r: prog_dest.get(r["program_id"]) == CORE,
+        row_filter=lambda r: CORE in prog_dest.get(r["program_id"], ()),
         truncate_fields=COMPACT_TRUNCATE,
     ))
 
@@ -874,13 +917,13 @@ def build_core() -> str:
         "joins",
         field_filter=COMPACT_FIELDS["program_requirement_evidence"],
         row_filter=lambda r: (r.get("is_mandatory") == "true" and r.get("is_primary") == "true"
-                              and prog_dest.get(r["program_id"]) == CORE),
+                              and CORE in prog_dest.get(r["program_id"], ())),
     ))
 
     parts.append(header("MULTI-PROGRAM INTERACTION RULES (PROVINCE-WIDE)"))
     parts.append(csv_to_yaml_like(
         ROOT / "data" / "program_interactions.csv", "interactions",
-        row_filter=lambda r: inter_dest.get(r["interaction_id"]) == CORE,
+        row_filter=lambda r: CORE in inter_dest.get(r["interaction_id"], ()),
     ))
 
     parts.append(header("FUND SPEND CATALOG (eligible / excluded / conditional spend per fund)"))
@@ -893,12 +936,12 @@ def build_core() -> str:
     parts.append(header("DIAGNOSES LOOKUP"))
     parts.append(csv_to_yaml_like(ROOT / "data" / "diagnoses.csv", "diagnoses"))
 
-    parts.append(header("LOCAL RESOURCES — PROVINCE-WIDE + MULTI-AREA ORGS"))
+    parts.append(header("LOCAL RESOURCES — PROVINCE-WIDE ORGS"))
     parts.append(csv_to_yaml_like(
         ROOT / "data" / "local_resources.csv",
         "local_resources",
         field_filter=COMPACT_FIELDS["local_resources"],
-        row_filter=lambda r: res_dest.get(r["resource_id"]) == CORE,
+        row_filter=lambda r: CORE in res_dest.get(r["resource_id"], ()),
         truncate_fields=COMPACT_TRUNCATE_LOCAL,
     ))
 
@@ -909,10 +952,10 @@ def build_slice(slug: str) -> str:
     """One service area's local tier, whole — every local program for the area, not a
     query-matched subset. §4.4: that wholeness is why sharding can't lose local recall."""
     group = next(g for g in _area_groups() if g["slug"] == slug)
-    prog_dest = _dest_map("programs", "program_id")
-    inter_dest = _dest_map("program_interactions", "interaction_id")
-    res_dest = _dest_map("local_resources", "resource_id")
-    geo_dest = _dest_map("geography_crosswalk", "municipality")
+    prog_dest = _dests("programs", "program_id")
+    inter_dest = _dests("program_interactions", "interaction_id")
+    res_dest = _dests("local_resources", "resource_id")
+    geo_dest = _dests("geography_crosswalk", "municipality")
 
     where = (", ".join(group["municipalities"] + group["separated"]) if group["kind"] == "lower"
              else f"{group['full']} (single-tier)")
@@ -935,7 +978,7 @@ def build_slice(slug: str) -> str:
         ROOT / "data" / "geography_crosswalk.csv",
         "geography_crosswalk",
         field_filter=COMPACT_FIELDS["geography_crosswalk"],
-        row_filter=lambda r: geo_dest.get(r["municipality"]) == slug,
+        row_filter=lambda r: slug in geo_dest.get(r["municipality"], ()),
     ))
 
     parts.append(header(f"LOCAL PROGRAMS — {group['full'].upper()}"))
@@ -943,7 +986,7 @@ def build_slice(slug: str) -> str:
         ROOT / "data" / "programs.csv",
         "programs",
         field_filter=COMPACT_FIELDS["programs"],
-        row_filter=lambda r: prog_dest.get(r["program_id"]) == slug,
+        row_filter=lambda r: slug in prog_dest.get(r["program_id"], ()),
         truncate_fields=COMPACT_TRUNCATE,
     ))
 
@@ -953,13 +996,13 @@ def build_slice(slug: str) -> str:
         "joins",
         field_filter=COMPACT_FIELDS["program_requirement_evidence"],
         row_filter=lambda r: (r.get("is_mandatory") == "true" and r.get("is_primary") == "true"
-                              and prog_dest.get(r["program_id"]) == slug),
+                              and slug in prog_dest.get(r["program_id"], ())),
     ))
 
     parts.append(header("LOCAL MULTI-PROGRAM INTERACTION RULES"))
     parts.append(csv_to_yaml_like(
         ROOT / "data" / "program_interactions.csv", "interactions",
-        row_filter=lambda r: inter_dest.get(r["interaction_id"]) == slug,
+        row_filter=lambda r: slug in inter_dest.get(r["interaction_id"], ()),
     ))
 
     parts.append(header("LOCAL RESOURCES"))
@@ -967,7 +1010,7 @@ def build_slice(slug: str) -> str:
         ROOT / "data" / "local_resources.csv",
         "local_resources",
         field_filter=COMPACT_FIELDS["local_resources"],
-        row_filter=lambda r: res_dest.get(r["resource_id"]) == slug,
+        row_filter=lambda r: slug in res_dest.get(r["resource_id"], ()),
         truncate_fields=COMPACT_TRUNCATE_LOCAL,
     ))
 
@@ -975,13 +1018,13 @@ def build_slice(slug: str) -> str:
 
 
 def write_slices(outdir: Path) -> list:
-    """Emit every slice in canonical order. Returns [(slug, path, chars)]."""
+    """Emit every slice in canonical order. Returns [(slug, path, chars, real_tokens)]."""
     written = []
     for slug in shard_classify.area_slugs():
         text = build_slice(slug)
         path = outdir / SLICE_FILENAME.format(slug=slug)
         path.write_text(text, encoding="utf-8")
-        written.append((slug, path, len(text)))
+        written.append((slug, path, len(text), real_tokens(text, "slice")))
     return written
 
 
@@ -1003,8 +1046,9 @@ def main():
 
     if args.mode == "slices":
         written = write_slices(Path(args.outdir))
-        for slug, path, n in written:
-            sys.stderr.write(f"Wrote {path.name}: {n:,} chars (~{n//4:,} tokens estimated)\n")
+        for slug, path, n, tok in written:
+            sys.stderr.write(f"Wrote {path.name}: {n:,} chars "
+                             f"(~{tok:,} real tokens estimated)\n")
         return
 
     if args.mode == "full":
@@ -1015,9 +1059,10 @@ def main():
         output = build_compact()
 
     print(output)
+    kind = {"core": "core", "compact": "compact"}.get(args.mode, "compact")
     sys.stderr.write(
         f"\nAssembled alpha context ({args.mode} mode): "
-        f"{len(output):,} chars (~{len(output)//4:,} tokens estimated)\n"
+        f"{len(output):,} chars (~{real_tokens(output, kind):,} real tokens estimated)\n"
     )
 
     if args.mode in ("compact", "core"):

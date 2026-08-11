@@ -697,7 +697,59 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (12 rows)
+# local_resources (15 rows)
+
+--- loc_dso_central_east (Developmental Services Ontario Central East Region)
+  resource_id: loc_dso_central_east
+  name: Developmental Services Ontario Central East Region
+  short_name: DSO Central East (DSO CER)
+  plain_language_summary: DSO Central East is the front door to Ontario-funded adult developmental services for York Region. From age 18 you apply here to be found eligible — that eligibility is what unlocks Passport funding and adult supports. It's operated by Your Support Services Network (YSSN) and also covers Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland and Haliburton.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Central East (York, Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)
+  administers_programs: prog_dso
+  address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
+  phone: 1-855-277-2121
+  overview_url: https://yssn.ca/access-services/dso-cer/
+  intake_url: https://yssn.ca/access-services/dso-cer/
+  contact_url: https://yssn.ca/access-services/dso-cer/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_ctn_simcoe_york (Children's Treatment Network of Simcoe York (CTNSY))
+  resource_id: loc_ctn_simcoe_york
+  name: Children's Treatment Network of Simcoe York (CTNSY)
+  short_name: CTN Simcoe York
+  plain_language_summary: CTN is the children's treatment network for York Region and Simcoe County — rehab, diagnostic and autism-diagnosis services for kids and youth. Its SmartStart Hub is a single front door, and its Coordinated Service Planning builds one 'Single Plan of Care' for a child with complex needs — this is the children's service-navigation a York family is most likely pointed to. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: ctc_region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York Region + Simcoe County
+  address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
+  phone: 1-866-377-0286
+  overview_url: https://www.ctnsy.ca/
+  intake_url: https://www.ctnsy.ca/
+  contact_url: https://www.ctnsy.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
+
+--- loc_ysan (York Simcoe Autism Network (YSAN))
+  resource_id: loc_ysan
+  name: York Simcoe Autism Network (YSAN)
+  short_name: YSAN
+  plain_language_summary: YSAN is a network of York and Simcoe agencies that coordinate autism services — a way for families to find their way into ASD supports across the region. CTN leads its Ontario Autism Program centralized intake.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York Region + Simcoe County
+  overview_url: https://ysanetwork.ca/
+  contact_url: https://ysanetwork.ca/
+  last_verified_date: 2026-06-15
+  confidence: high
 
 --- loc_catulpa_passport (Catulpa Community Support Services — Passport Program (Simcoe County))
   resource_id: loc_catulpa_passport
