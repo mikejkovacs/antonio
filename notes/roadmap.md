@@ -230,18 +230,34 @@ bounds.
   A near-term stopgap that **F1 (RAG) makes obsolete** — retrieval sends full rows, so caps disappear as a
   concept. Source: `notes/user_feedback/2026-06-24_caregiver_SallyW_passport.md`; memory
   [[served-context-truncation]].
-- **Get the per-area COUNTS out of the COVERAGE INDEX — a candidate, logged not decided** *(2026-08-11,
-  Session 3A)* — Today the COVERAGE INDEX in the shared core reads
-  `- Hamilton (single-tier): 17 municipal programs, 24 local organizations.` **Those counts are the only
-  reason adding a local row rewrites the core** (with `programs (N rows)` in the schema summary). Drop them and
-  a local row add becomes **slice-only** — a *structural* narrowing of every future onboarding and census gate,
-  and one fewer ~$0.59 cold core rewrite per deploy for every user. **The area LIST cannot go**: the model needs
-  it in core to answer "do you cover Ottawa?" at all when no slice is attached. The counts are decoration by
-  comparison — but they are decoration the model may be using to calibrate how much local depth to promise, so
-  this is not free. **It is itself a served-bytes change needing its own one-time full gate**, which is the
-  trade: pay one gate now to make every future onboarding/refresh gate narrower. Not implemented in Session 3A
-  (docs-only). Rationale + measurements: `notes/retrieval_design.md` §10.5–§10.6; the gate-scope rule it would
-  change is `landscape_onboarding_runbook.md` §4A.
+- **Get the DERIVED ROW COUNTS out of the shared core — a candidate, logged not decided** *(2026-08-11,
+  Session 3A)* — Adding one local program row to an existing area is the cheapest possible data change, and it
+  still rewrites the core for everyone. **Measured, by appending a dummy Hamilton row and diffing the built
+  core — the change is exactly three counts, in three different places:**
+  1. `programs (151 rows)` — the schema-summary line in `build_alpha_context._schema_fragments()` (derived);
+  2. `- Hamilton (single-tier): 17 municipal programs, 24 local organizations.` — the COVERAGE INDEX (derived);
+  3. the **hand-written** Scope prose in `alpha_system_prompt.md` — `check_coverage_sync.py` fails the build
+     until a human updates all three of its phrases (`152 programs`, `70 federal/provincial + 82 municipal`,
+     `82 municipal programs and 96 local resources`).
+
+  **So the candidate is wider than "drop the coverage-index counts" — all three must go, or the narrowing
+  doesn't happen.** Remove them and a local row add becomes **slice-only**: a *structural* narrowing of every
+  future onboarding, census and refresh gate, and one fewer cold core rewrite (~$0.59 per prefix-changing
+  deploy — the cache entry is shared across users, so it is one rewrite, not one per user) plus one fewer
+  hand-edit-or-the-build-fails step.
+
+  **What cannot go: the area LIST and its municipalities.** The model needs those in core to answer "do you
+  cover Ottawa?" at all when no slice is attached. The counts are decoration by comparison — **but they may be
+  decoration the model reads to calibrate how much local depth to promise**, so this is not free.
+
+  **It is a served-bytes change needing its own one-time full gate**, and that is the trade: one gate now to
+  make every future local-data gate narrower. **Sequence it when a queue of local row adds is actually ahead**
+  (the next onboarding or census wave) — the payback is per-future-add, so running it during a quiet period
+  just spends the gate early. **Run it as its own clean arm** — bundling it with a data change confounds
+  attribution ([[feedback-clean-eval-loop]], [[golden-suite-variance-floor]]). Weight the scenarios toward
+  where counts could plausibly matter: "do you cover X", the uncovered-locale negative path, and local-depth
+  answers. Not implemented in Session 3A (docs-only). Measurements: `notes/retrieval_design.md` §10.5–§10.6;
+  the rule it would change is `landscape_onboarding_runbook.md` §4A.
 - **Drug formulary / device-list integration** — the one external-data category that could touch
   *answer-grounding* (ODB formulary, ADP device categories). (→ a candidate inside F5.)
 - **Zero-cost mock evals** — **promoted to F14** (eval harness upgrade — low-cost, regular evals).

@@ -70,7 +70,8 @@ with **`landscape_onboarding_runbook.md` §4A — the rule lives there and only 
 lands on the full-gate side, since census additions are either fed/prov rows (core by definition) or local row
 **adds** (core rewrite).
 
-**So BATCH them.** Every prefix-changing deploy costs one ~$0.59 cold core rewrite **for every user**, on top
-of the gate run itself. Ship a census wave as **one gate and one deploy**, not a program at a time — this
-compounds [[warmer-cost-discipline]]. The census *produces the list*; the deep-dive models each program; they
-land together.
+**So BATCH them.** Every prefix-changing deploy invalidates the shared prefix cache for **everyone** and costs
+a ~$0.59 cold core rewrite (one rewrite — the cache entry is shared across users, not per user), on top of the
+gate run itself, and forces a hand-edit of the coverage prose or the build fails. Ship a census wave as **one
+gate and one deploy**, not a program at a time — this compounds [[warmer-cost-discipline]]. The census
+*produces the list*; the deep-dive models each program; they land together.
