@@ -1,6 +1,6 @@
 # Handoff — Sonnet swap, then sharding build (5 sessions)
 
-*Execution handoffs for the decided plan in `notes/retrieval_design.md` (canonical; read it first in every session — **its CORRECTIONS banner first**). Order is fixed: **Session 1 = Sonnet swap ✅ DONE → Session 2 = sharded renderer, store-only ✅ DONE → Session 2A = SDK patch bump + wire guard (v4 refuted) ✅ DONE → Session 3 = seam + gate + ship → Session 3A = teach the onboarding runbook + skills about sharding (docs-only fast-follow).** Design is settled — these sessions execute, they do not re-litigate. **Model: Opus 4.8-class is sufficient** (well-specified execution); escalate only if a gate surfaces a genuine design fork.*
+*Execution handoffs for the decided plan in `notes/retrieval_design.md` (canonical; read it first in every session — **its CORRECTIONS banner first**). Order is fixed: **Session 1 = Sonnet swap ✅ DONE → Session 2 = sharded renderer, store-only ✅ DONE → Session 2A = SDK patch bump + wire guard (v4 refuted) ✅ DONE → Session 3 = seam + gate + ship ✅ DONE → Session 3A = onboarding runbook + skills ✅ DONE.** **PLAN COMPLETE 2026-08-11 — all five sessions shipped.** Next arc: Ontario-wide expansion (architecture change + 41 remaining areas + refresh method) — briefing in `notes/spec_ontario_expansion_prereqs.md`; plan to follow. Design is settled — these sessions execute, they do not re-litigate. **Model: Opus 4.8-class is sufficient** (well-specified execution); escalate only if a gate surfaces a genuine design fork.*
 
 **⚠️ STANDING LESSON FROM SESSION 1 (2026-08-10) — cost two paid runs and two broken production answers:**
 **Verify runtime config at the WIRE, not in the source.** Reading the code proved nothing, twice:
@@ -195,9 +195,9 @@ So: `@ai-sdk/anthropic ^3.0.107`, `ai ^6.0.196`, `@ai-sdk/groq ^3.0.39`. **Nothi
 
 ---
 
-## SESSION 3A — Teach the onboarding runbook + skills about sharding (docs-only fast-follow)
+## SESSION 3A — ✅ DONE (2026-08-11). Runbook v1.5 (§4A gate-scope rule + hazards folded into Phases A–G); four skills pointed at §4A; attribution protocol recorded; coverage-index-counts candidate logged to the spec (now a Phase-0b decision in the Ontario plan). Verified against the repo 2026-08-11.
 
-*Paste from here.* **Prereq: Session 3 shipped ✅ (live 2026-08-11).** Deliberately sequenced after it so this gets written ONCE, with the gate-scope questions answered by measurement rather than hope.
+*Kept as a record; do not re-run.* **Prereq: Session 3 shipped ✅ (live 2026-08-11).** Deliberately sequenced after it so this gets written ONCE, with the gate-scope questions answered by measurement rather than hope.
 
 **Operate autonomously end-to-end.** No stop points: docs, skills, and memory only — no data rows, no served bytes, no model calls, no push required beyond the usual commit. **Ground truth is the repo, not this prompt** — before writing a word, read: `scripts/shard_classify.py` (its docstring is the authoritative classification rules), `scripts/validate_data.py::check_shard_classification`, `scripts/build_locale_matcher.py` (run it; it prints the two exclusion lists), `notes/retrieval_design.md` **§10** (Session 3's shipped record — §10.5–§10.6 are the gate-scope verdicts), and memories `retrieval-sharding-decision` (the SHIPPED section) + `golden-suite-variance-floor`.
 
