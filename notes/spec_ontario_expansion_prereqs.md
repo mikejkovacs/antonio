@@ -137,6 +137,73 @@ slice (unchanged). Several → several slices, duplicated.
 **Not a risk: per-turn cost.** Warm prefix at full coverage ≈ **261K tokens** vs **249K–264K today**. Coverage
 going from 6 areas to 47 does not move what an answer costs. That is the design working.
 
+### "Isn't duplication expensive?" — no, and the intuition is inverted
+
+The duplication lands in the **stored** artifacts, which nobody reads in full. What a user reads is
+`core + their own slice`. Compared per turn, at 47 areas:
+
+| | core | + slice | **read per turn** |
+|---|---:|---:|---:|
+| Current rule (promote to core) | 306K | 16K | **322K** |
+| **Duplicate into slices** | 241K | 20K | **260K** |
+
+**The fix is ~61K tokens SMALLER per turn — 19% less, ~$0.064 → ~$0.052 per turn at the cached-read rate.**
+The reason is the whole point: today a Toronto family carries every region's DSO office, CTC and home-care
+branch in their prefix. Under the fix they carry only the ones that serve Toronto. **Duplication never
+increases what any single user reads — it strictly reduces it**, because a body is stored in the slices of the
+areas it serves and nowhere else. Latency follows the same direction (smaller prefix, not larger).
+
+What genuinely does grow: **repo/artifact size on disk** and the aggregate bytes written across all 47 cache
+entries if every area is exercised. Neither is on the serving path, and in practice only areas with real users
+are ever written.
+
+### Risk ranking — probability × impact, AFTER the fixes we already know
+
+| Rank | Risk | Why it ranks here |
+|---|---|---|
+| **1** | **R5 — the golden control arm dies** | **Certain** (arithmetic: ~1.18M > 1M window) and **no designed replacement exists**. Every other risk here has a known fix; this one is an open problem. Losing full-vs-sharded means losing the harness that has caught every context regression to date, at exactly the moment we make 47 changes. |
+| **2** | **R7 — data labour** | **Certain**, and it sets the schedule. Not an architecture risk; see §4.1 for what actually parallelizes. |
+| **3** | **R4 — locale collisions** | **Unmeasured** at 47 areas and **fails silently** — a family's own town name stops reaching their slice and nothing errors. Cheap to measure, so the risk is mostly that we don't. |
+| **4** | **R3 — the size warns go blind** | **Certain** if unfixed, and its real impact is that it **hides R1 and R2**. Trivial fix; highest value-per-effort on this list. |
+| **5** | **R1 — cross-area flood** | **Highest raw** risk (near-certain, reopens the architecture) but **fully mitigated by a change we have specified**. Residual risk is execution: the `check_shard_reconstruction.py` rework is the delicate part. |
+| **6** | **R2 — slice outgrows budget** | Only bites if an area is modelled deeper than Hamilton. Detectable in advance, per area, by the validator. |
+| **7** | **R6 — fed/prov depth growth** | Slow-moving, visible every run, and orthogonal to the sprint. |
+
+**Read that as: the things to worry about are the ones with no fix in hand (R5), no measurement yet (R4), and
+no visibility (R3) — not the one with the scary number (R1).**
+
+### 4.1 What parallelizes, and what does not
+
+**Fan-out works, and it is already proven here.** The Simcoe onboarding ran a regional-programs agent, a
+provider-landscape agent and two geography agents (north/south) and covered 16 municipalities without 16 serial
+passes (runbook v1.4 changelog). Discovery, the second index-wide sweep, URL harvesting and first-pass
+classification are all embarrassingly parallel. **Assume the research half compresses well.**
+
+Four things do not compress, and they are what sets the real schedule:
+
+1. **The gate loop is serial and human.** Every wave needs owner approval, a paid run, and an attribution read
+   (memory `golden-suite-variance-floor` — a regression is not attributable from one sample per arm). Waves of
+   5 ⇒ ~10 gates ⇒ ~10 owner decision points and ~$100. Agents cannot approve spend or exercise the judgement
+   the variance floor demands.
+2. **An irreducible phone-call tail.** Six-test #5 is *verifiable contact*, and some facts are published
+   nowhere — the roadmap already carries "Burlington/Milton support-person cards — **verify by phone**". Agents
+   cannot make calls.
+3. **Robot-blocked sources.** hamilton.ca, yssn.ca, vaughan.ca, ctnsy.ca, empowersimcoe.ca and townofbwg.com
+   all block automated fetches; those need in-browser verification, which is slower and less parallel.
+4. **Scrutiny does not scale with output.** The six-test bar exists *because* we kept shipping rows modelled
+   from landing pages. Fan-out multiplies candidate rows faster than it multiplies verification, and the
+   failure mode is not slowness — it is **silent quality drift** across 682 resources that each need two
+   independent sources and independently-checked child URLs. Design the sprint with adversarial verification
+   per wave (the `layer1-census` critic pattern), not just more finders.
+
+**And the part that outlasts the sprint: it creates a permanent ~8× freshness obligation.** The commitment is
+quarterly re-verification plus event triggers (memory `layer-one-freshness-commitment`), and it is
+non-negotiable because stale data is precisely what destroys the trust the local tier exists to earn
+(`reliability-over-polish`). Six areas is already a real refresh load; 47 is a standing operational cost.
+**Do not plan the sprint without planning the refresh capacity that follows it** — that is the strongest
+argument for §5.1 (which makes a field-level refresh slice-only and therefore cheap) landing *before* the
+sprint, not after.
+
 ---
 
 ## 5. The other prerequisites

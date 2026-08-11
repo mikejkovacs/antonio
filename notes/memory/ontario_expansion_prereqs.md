@@ -43,6 +43,41 @@ is the **absolute core, ~300K tokens** (235,650 today, ~27% headroom). **R3: bot
 at scale** — at 47 areas the 8% slice warn ≈ 94K, so a slice could breach its 50K trigger silently. Convert
 both to absolute token budgets.
 
+## Duplication is NOT a serving cost — the intuition is inverted
+
+Duplication lands in the **stored** artifacts; a user reads `core + their own slice`. At 47 areas, per turn:
+**current rule 306K core + 16K slice = 322K** vs **fix 241K + 20K = 260K** — the fix is **~61K tokens SMALLER
+per turn (19% less, ~$0.064 → ~$0.052)**, because a Toronto family stops carrying every other region's DSO
+office, CTC and home-care branch. **Duplication never increases what one user reads; it strictly reduces it.**
+Latency follows the prefix, so it improves too. What grows is repo/artifact size and aggregate cold-write
+bytes across 47 cache entries — neither on the serving path, and only exercised areas are ever written.
+
+## Risk ranking (probability × impact, AFTER the fixes we know)
+
+**1. R5 golden control arm dies** — certain, and the **only one with no designed replacement**; we lose the
+harness that caught every context regression, exactly when making 47 changes. **2. R7 data labour** — certain,
+sets the schedule. **3. R4 locale collisions** — unmeasured and **fails silently**. **4. R3 warns go blind** —
+certain if unfixed, and it **hides R1/R2**; trivial fix, best value-per-effort. **5. R1 cross-area flood** —
+highest raw, but **fixed by a specified change** (residual = executing the reconstruction-check rework).
+**6. R2 slice budget**, **7. R6 fed/prov growth** — watch items.
+**Worry about no-fix (R5), no-measurement (R4), no-visibility (R3) — not the scary number (R1).**
+
+## Fan-out works; four things don't compress
+
+Parallel research is **proven here** — Simcoe used 4 agents for 16 municipalities without serial passes
+(runbook v1.4). Discovery, the index-wide sweep, URL harvesting, first-pass classification all parallelize.
+What doesn't: (1) **the gate loop is serial and human** — per wave: owner approval + paid run + attribution
+read; waves of 5 ⇒ ~10 gates, ~$100, 10 decision points; (2) an **irreducible phone-call tail** (six-test #5
+verifiable contact; the roadmap already carries "verify by phone" items); (3) **robot-blocked sources** needing
+in-browser checks; (4) **scrutiny doesn't scale with output** — fan-out multiplies candidates faster than
+verification, and the failure mode is silent quality drift across ~682 resources, not slowness. Use adversarial
+verification per wave, not just more finders.
+
+**The part that outlasts the sprint: a permanent ~8× freshness obligation** (quarterly + event triggers,
+non-negotiable — stale data destroys the trust the local tier exists to earn). Don't plan the sprint without
+the refresh capacity behind it; this is the strongest argument for landing counts-out-of-core *before* the
+sprint, since it makes a field-level refresh slice-only and therefore cheap.
+
 ## The other prereqs, and the real constraint
 
 - **Counts out of core** — makes a row add to an *already-covered* area slice-only. **Does NOT make onboarding
