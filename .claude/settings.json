@@ -26,7 +26,17 @@
       "Bash(git show*)",
       "Bash(python3 scripts/validate_data.py*)",
       "Bash(python3 scripts/build_alpha_context.py*)",
+      "Bash(python3 scripts/build_views.py*)",
+      "Bash(python3 scripts/build_locale_matcher.py*)",
+      "Bash(python3 scripts/shard_classify.py*)",
+      "Bash(python3 scripts/check_shard_reconstruction.py*)",
+      "Bash(python3 scripts/check_locale_parity.py*)",
+      "Bash(python3 scripts/check_coverage_sync.py*)",
+      "Bash(python3 scripts/gen_scenarios_doc.py*)",
+      "Bash(python3 scripts/grade_golden_tests.py*)",
+      "Bash(python3 scripts/diff_golden_arms.py*)",
       "Bash(bash scripts/regenerate_artifacts.sh)",
+      "Bash(sh scripts/regenerate_artifacts.sh)",
       "Edit(//Users/michaelkovacs/Developer/Antonio/**)",
       "Write(//Users/michaelkovacs/Developer/Antonio/**)"
     ]
