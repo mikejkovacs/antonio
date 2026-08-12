@@ -192,8 +192,24 @@ def main():
     modes = ({r.get("context_mode") for r in a_recs if r.get("context_mode")},
              {r.get("context_mode") for r in b_recs if r.get("context_mode")})
     out.write(f"  config: {sorted(ca)}   context modes: A={sorted(modes[0]) or ['?']} B={sorted(modes[1]) or ['?']}\n")
-    if modes[0] == modes[1] and modes[0]:
-        problems.append(f"BOTH ARMS RAN THE SAME CONTEXT MODE ({sorted(modes[0])}) — nothing was compared.")
+
+    # DID THE ARMS ACTUALLY SEE DIFFERENT BYTES? The context MODE only ever approximated that
+    # question, and it answers it wrongly in both directions: E0's two arms were both `sharded`
+    # and differed by artifact (2026-08-11), while re-running one arm twice against unchanged
+    # artifacts — a real accident — would also show two identical modes. `context_digest` is a
+    # hash of the exact served bytes per call, so compare that when both arms carry it.
+    dig = ({r.get("context_digest") for r in a_recs if r.get("context_digest")},
+           {r.get("context_digest") for r in b_recs if r.get("context_digest")})
+    if dig[0] and dig[1]:
+        out.write(f"  context digests: A={len(dig[0])} distinct, B={len(dig[1])} distinct, "
+                  f"{len(dig[0] & dig[1])} shared\n")
+        if dig[0] == dig[1]:
+            problems.append("BOTH ARMS SERVED IDENTICAL CONTEXT BYTES (same context_digest set) "
+                            "— nothing was compared.")
+    elif modes[0] == modes[1] and modes[0]:
+        out.write(f"  ! both arms ran context-mode {sorted(modes[0])} and at least one predates "
+                  f"context_digest stamping — confirm OUT OF BAND that the served artifacts "
+                  f"differed, or the diff is not attributable.\n")
 
     missing = sorted(set(A) ^ set(B))
     if missing:

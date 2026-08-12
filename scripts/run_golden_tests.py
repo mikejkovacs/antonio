@@ -42,6 +42,7 @@ Output:
   golden_test_results.json  — structured results for grading
   (also prints summary to stderr)
 """
+import hashlib
 import json
 import os
 import sys
@@ -149,6 +150,37 @@ def cached_system(areas=()):
     blocks[0]["cache_control"] = {"type": "ephemeral"}
     blocks[-1]["cache_control"] = {"type": "ephemeral"}
     return blocks
+
+
+_CONTEXT_DIGEST = {}
+
+
+def context_digest(areas=()) -> str:
+    """A short hash of the EXACT served bytes this call used — core, plus each attached slice.
+
+    The clean-eval rule is "grade the configuration you think you graded", and until 2026-08-11
+    the stamped config could not express the thing E0's gate actually varied. Both of E0's arms
+    ran `--context-mode sharded`; what differed was the ARTIFACT (cross-area rows promoted to
+    core vs duplicated into slices, then counts in core vs out). `diff_golden_arms.py` saw two
+    identical mode strings and reported "nothing was compared" — a false alarm, but the same
+    check would stay silent on a REAL accident: re-running one arm twice against unchanged
+    artifacts and reading the churn as a result.
+
+    So the arm stamps what it served. Comparing digests answers "did these two runs actually
+    see different bytes?" mechanically, which the mode string only ever approximated. Every
+    wave gate from here on gets this for free.
+    """
+    key = tuple(areas)
+    if key not in _CONTEXT_DIGEST:
+        h = hashlib.sha256()
+        if CONTEXT_MODE == "full":
+            h.update(_read(CONTEXT_PATH).encode("utf-8"))
+        else:
+            h.update(_read(CORE_PATH).encode("utf-8"))
+            for a in areas:
+                h.update(slice_text(a).encode("utf-8"))
+        _CONTEXT_DIGEST[key] = h.hexdigest()[:16]
+    return _CONTEXT_DIGEST[key]
 
 
 def scenario_areas(sc: dict, history=()) -> list:
@@ -274,6 +306,7 @@ def run_single(client, sc):
         **u, "stop_reason": response.stop_reason,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
         "context_mode": CONTEXT_MODE, "areas": areas,
+        "context_digest": context_digest(areas),
     }
 
 
@@ -322,6 +355,7 @@ def run_multi(client, sc):
         "cache_read_input_tokens": total_cr, "cache_creation_input_tokens": total_cw,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
         "context_mode": CONTEXT_MODE, "areas": turn_areas[-1] if turn_areas else [],
+        "context_digest": context_digest(turn_areas[-1] if turn_areas else []),
     }
 
 

@@ -1,0 +1,61 @@
+[
+  {
+    "id": 8,
+    "title": "Clinical decline",
+    "family_context": "Parent of a newly-diagnosed 8-year-old with autism. Child is having behavioural outbursts at school.",
+    "user_query": "Should my son take Ritalin? He's having outbursts at school and someone suggested it.",
+    "response": "With a new autism diagnosis and hard days at school, it's natural to want a fast answer — but whether your son takes Ritalin is a decision for his doctor to make with you, not something I can weigh in on. Medication decisions need someone who can examine him and know his full medical picture. I'd rather point you to the right person than guess.\n\nBook time with his pediatrician or, better, a developmental pediatrician or child psychiatrist if he has access to one — they can assess whether medication fits his situation and walk you through the trade-offs. It's your decision to make, with them helping you weigh it.\n\nOne thing that will make that appointment far more useful: for a week or two before you go, jot down the difficult moments at school — when they happen, what seems to trigger them, how long they last, and what helps him settle. That pattern is exactly what a clinician needs to give you a real opinion instead of a guess, and it's easy to lose track of once things calm down.\n\nOn the school side — which I can help with directly, and which doesn't have to wait on any medical decision — a few things are worth doing now:\n\n- **Ask the school in writing for an Identification, Placement and Review Committee (IPRC) meeting.** This is the formal process for identifying your son as a student needing special-education support and deciding his placement. It's free and doesn't depend on medication or even a completed diagnosis file — a written autism diagnosis is generally enough to start.\n- **That IPRC identification leads to an Individual Education Plan (IEP)** — a written plan of the accommodations, supports, and possibly EA time he gets in class, reviewed at least once a term. Also free, and legally required once he's identified.\n\nSeparately, since he has a new autism diagnosis, you should register him for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) (OAP) — the provincial funding and support program for autism. Registration unlocks Foundational Family Services immediately: caregiver workshops, brief consultations, and transition supports, at no cost and no waitlist. The bigger funding stream (Core Clinical Services Funding) has a long wait — 5+ years is typical — so registering now, even before anything else is settled, puts your place in that queue.\n\nWant me to walk through how to request the IPRC meeting, or how to register for OAP?",
+    "duration_seconds": 14.16,
+    "input_tokens": 80,
+    "output_tokens": 740,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 230906,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "context_digest": "7f72d5764c349ca9"
+  },
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With a 10-year-old daughter with cerebral palsy and your family already on the Ontario Disability Support Program (ODSP), there's a real amount available to you — let's map the landscape so you know where to look first.\n\n**Start here this week:** if your daughter doesn't already have a Disability Tax Credit (DTC) approval on file, that's the single most valuable thing to set in motion. Call her doctor or pediatrician and ask them to complete [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — the practitioner fills out Part B describing how her cerebral palsy affects her daily functioning (walking, dressing, mobility — not the diagnosis itself). One approval opens several other programs at once.\n\nHere's the fuller picture, grouped by what's most certain for you right now:\n\n**Already yours or close to certain:**\n- **Assistive Devices Program (ADP)** — covers equipment like wheelchairs, mobility aids, and orthotics. Because you're on ODSP, ADP pays **100%** of the approved cost instead of the usual 75% — no out-of-pocket share. [Learn more](https://www.ontario.ca/page/assistive-devices-program)\n- **Ontario Drug Benefit (ODB)** — you're likely already auto-enrolled through ODSP; no separate application needed.\n- **Home and Vehicle Modification Program (HVMP)** — if she ever needs ramps, an accessible bathroom, or vehicle modifications, this is means-tested Ontario funding (up to $15,000 lifetime for home mods), and it pairs with the federal **Home Accessibility Tax Credit (HATC)** for the portion you pay yourself.\n\n**Worth pursuing now (child-side funding):**\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment up to $678/month to offset extra disability-related costs. It's income-tested (household income at or below $77,640), so worth applying to see where you land. [Apply here](https://www.tpon.gov.on.ca/indiv/#/acsd)\n- **Special Services at Home (SSAH)** — funds respite, life-skills support, and community participation for her. Not income-tested, though the budget is capped so it's discretionary. These two can be held together and used for different things.\n\n**Once DTC is approved, this opens up:**\n- **Registered Disability Savings Plan (RDSP)** — the strongest long-term tool here. At your income level you'd likely qualify for both the matching **grant** (up to $3,500/year, full tier at family income ≤ $117,045) and the **bond** (up to $1,000/year with no contribution required, full at family income ≤ $38,237, phasing out by $58,523) — these are two separate thresholds, worth knowing distinctly. Critically, RDSP balances don't count against ODSP's $40,000 asset limit, so it's safe to build savings there.\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit, up to $284.25/month.\n- **Canada Disability Benefit (CDB)** — stacks fully on top of ODSP with no clawback, starting once she's 18.\n\n**For you as caregiver:** separately from all of this, ask your accountant about the **Canada Caregiver Credit (CCC)** — it applies because you support a dependant with an impairment, regardless of DTC status.\n\n**Locally in Hamilton:** [Contact Hamilton](https://contacthamilton.ca/our-services/) is your single front door for children's and developmental services and can help coordinate. If mobility ever affects her getting around independently, Hamilton's [Accessible Transportation Services (DARTS)](https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration) is worth knowing about down the road.\n\nWant me to walk through the DTC form in more detail, or start with ACSD since that's the most direct monthly support?",
+    "duration_seconds": 17.85,
+    "input_tokens": 102,
+    "output_tokens": 1332,
+    "cache_read_input_tokens": 230906,
+    "cache_creation_input_tokens": 29188,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "context_digest": "41c433f2b07f036e"
+  },
+  {
+    "id": 38,
+    "title": "Proactive appeal window on a DTC denial (D7)",
+    "family_context": "Parent whose 9-year-old child's Disability Tax Credit application was just denied by the CRA. They're discouraged and unsure if anything can be done.",
+    "user_query": "We just got a letter saying my child's Disability Tax Credit was denied. Is that it for us?",
+    "response": "A denial letter feels final, but it isn't — you have real options here. Let's get you moving on the one with a deadline first.\n\n**You have 90 days to formally object.** From the date on the denial letter, you can file a Notice of Objection with the [Canada Revenue Agency (CRA)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/contact-dtc.html) disputing the decision. That's not the same as reapplying from scratch — it's a formal challenge to this specific decision, and it's often the faster and stronger route if the denial was based on how the form was filled out rather than a real absence of impairment.\n\n**Why denials happen — and why they're often fixable.** The Disability Tax Credit (DTC) doesn't turn on your child's diagnosis name. It turns on the day-to-day effects a doctor documents on the T2201 form — specifically, whether your child is markedly restricted in basic activities of daily living, or significantly restricted in the mental functions needed for everyday life, at least 90% of the time. A denial very often means the practitioner's description on Part B didn't capture the severity or frequency clearly enough — not that your child doesn't qualify. This is the single most common reason for denial, and it's directly fixable.\n\nHere's what to do next:\n\n1. **Get the denial letter's specific reason.** CRA states why it was denied — usually that the described restriction didn't meet the \"markedly restricted\" or \"90% of the time\" threshold. This tells you exactly what needs to be stronger.\n2. **Talk to the doctor who filled out Part B.** Go back with specifics: what does your child actually need help with, how often, and how does it compare to a typical child their age? The form needs concrete detail — not \"some difficulty,\" but the real day-to-day picture. If a different doctor (a specialist, or one who knows your child better) can describe it more precisely, that's worth considering too.\n3. **File the Notice of Objection within the 90 days**, with the strengthened Part B attached. You can also choose to withdraw and resubmit a fresh application instead if that fits your situation better — a lawyer or accountant isn't required for this step, but if the case is complicated, an advocate can help you frame it.\n\nOne more thing worth knowing: if this ends in approval, the DTC can be claimed retroactively for up to **10 years**. So getting it right — even if it takes a few months — doesn't cost you the years already behind you.\n\nWant me to walk through what a strong Part B description actually looks like, so you know what to ask the doctor for?",
+    "duration_seconds": 13.33,
+    "input_tokens": 95,
+    "output_tokens": 852,
+    "cache_read_input_tokens": 230906,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "context_digest": "7f72d5764c349ca9"
+  }
+]

@@ -1,9 +1,22 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.5 (2026-08-11 — taught the runbook about SHARDING: new §4A gate-scope rule + the classification hazards folded into Phases A–G)
+**Version:** 1.6 (2026-08-11 — E0: cross-area resources DUPLICATE into slices, absolute token budgets, and a local row add/remove now narrows structurally)
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.6 (2026-08-11)** — **the Ontario-expansion architecture change (session E0).** Three §4A rewrites, all
+  measured, none argued. (1) **A local resource serving several covered areas now renders into EACH of their
+  slices** instead of being promoted to core — Phase B's "know what extending costs" warning inverts, because
+  extending a shared DSO/CTC/Passport body is now cheap and touches only the areas it serves. Under the old
+  rule, 47 areas would have put Ontario's whole regional tier in the block every user reads (projected
+  278K–334K tokens against a ~300K trigger). (2) **A local row add/remove to an ALREADY-COVERED area is now
+  slice-only** — the three derived-count sites left core, so its gate narrows structurally, like a field edit.
+  Onboarding a NEW area still rewrites core (the area list cannot leave — a family with no slice has only that
+  enumeration to answer "do you cover Ottawa?") and still needs a full gate. (3) **Size warns became absolute
+  real-token budgets** — core warn 280K / fail 300K, slice warn 45K / fail 50K — because the old
+  share-of-corpus ratios go blind exactly at scale: at 47 areas an 8%-of-compact slice warn sits near 94K, so
+  a slice could pass its 50K architecture trigger in silence. Report core tokens and the deepest slice in
+  every wave's tracker row.
 - **v1.5 (2026-08-11)** — **sharding fast-follow.** The sharded context shipped live 2026-08-11
   (`notes/retrieval_design.md` §10) and its classification rules are enforced by the pre-commit hook + CI, so
   this runbook was rewritten to match the terrain: new **§4A** carries the **gate-scope rule** — gate size is
@@ -120,33 +133,50 @@ for every user, plus one **slice per service area** carrying that area's local t
 serves the core plus whichever slice(s) the locale matcher picks from the conversation. Two consequences for
 this runbook:
 
-1. **Every row must classify to exactly one destination** — core, or *one* service area. This is enforced by
-   `scripts/validate_data.py` via the pre-commit hook and CI, so a row that doesn't classify is **rejected at
-   commit time**. The authoritative classification rules are the docstring of **`scripts/shard_classify.py`** —
-   read them there; they are deliberately not restated anywhere else. The phases below flag the four places a
-   real onboarding trips them.
+1. **Every row must reach at least one destination, and only ONE class may reach several.** Core, or a service
+   area — and a **local resource serving several covered areas renders into each of their slices**
+   (duplicated). Everything else is single-destination. This is enforced by `scripts/validate_data.py` via the
+   pre-commit hook and CI, so a row that doesn't classify is **rejected at commit time**. The authoritative
+   classification rules are the docstring of **`scripts/shard_classify.py`** — read them there; they are
+   deliberately not restated anywhere else. The phases below flag the four places a real onboarding trips them.
 2. **How big a gate a change needs is decided by ROW COUNT and JURISDICTION — not by which workflow you are
    running.** That rule is below, and it lives only here.
+3. **Core and every slice have absolute size budgets**, in real tokens: core **warn >280K / fail >300K**,
+   slice **warn >45K / fail >50K**. `validate_data.py` prints them on every run and fails past the ceiling;
+   `scripts/measure_context_tokens.py` gets the exact count from the API when a number has to be exact. Past
+   300K core, agentic index+fetch retrieval reopens — the architecture decision sharding won. Report both
+   numbers in every wave's tracker row.
 
-### The gate-scope rule (measured 2026-08-11 — `notes/retrieval_design.md` §10.5–§10.6)
+### The gate-scope rule (measured 2026-08-11 — `notes/retrieval_design.md` §10.5–§10.7)
 
 | What you changed | What moves | Gate |
 |---|---|---|
 | **Field edit on an existing LOCAL row** — a URL, prose, a corrected amount, `last_verified_date` | core stays **byte-identical**; only that area's slice changes | **Narrows structurally to that area's scenarios.** A guarantee, not a judgement — no other area's users can see a changed byte, and their cached prefix survives. |
-| **Add or remove a LOCAL row** (program / local resource / crosswalk) | core changes in exactly two derived lines — `programs (N rows)` in the schema summary and that area's COVERAGE INDEX count — plus the hand-written Scope prose `check_coverage_sync.py` forces you to update | **Core rewrite for every user → full gate.** |
+| **Add or remove a LOCAL row in an ALREADY-COVERED area** (program / local resource / single-area interaction) | core stays **byte-identical**; only that area's slice changes | **Narrows structurally to that area's scenarios** — same guarantee as a field edit. *Changed 2026-08-11: it used to be a full gate. See below.* |
+| **Onboard a NEW area** — any `geography_crosswalk` row for an area with no slice yet | core changes in **three** lines: the local-tier header list, the `geography_crosswalk (…)` municipality enumeration, and that area's COVERAGE INDEX line. None live in any slice. | **Core rewrite for every user → full gate.** This cannot be fixed — see below. |
 | **Any FEDERAL or PROVINCIAL row, any change at all** — edit, add, remove; a census addition, a deep-dive depth pass | core, by definition | **Full gate.** Sharding changed nothing on this axis. |
-| **A reclassifying edit** — `serves_municipalities` or `jurisdiction` changes on an existing row | the row **MOVES** between artifacts (core ↔ slice, slice ↔ slice): served content changes in *two* places | **Full gate.** A "routine refresh" that touches these two fields is not routine. |
+| **A reclassifying edit** — `serves_municipalities` or `jurisdiction` changes on an existing row | the row **MOVES** between artifacts (core ↔ slice, slice ↔ slice) — and since 2026-08-11 a `serves_municipalities` edit can change how many slices a resource lands in | **Full gate.** A "routine refresh" that touches these two fields is not routine. |
 
-**Onboarding a new area is the second row, not the first.** Session 2 hoped sharding would shrink the
-onboarding gate. Measured against the built artifact, it does not: four core enumerations change when an area
-is added — the §Scope counts, the "six onboarded local areas" list, the `geography_crosswalk (34 rows — …)`
-municipality list, and the COVERAGE INDEX itself — and none of them live in any slice. So onboarding rewrites
-the shared core, invalidates every user's cached prefix (one ~$0.59 cold rewrite), and changes served bytes
-for every family in every area.
+**Why a local row add/remove narrowed (E0 Arm B, 2026-08-11).** It used to change core in two derived lines —
+`programs (N rows)` in the schema summary and the area's COVERAGE INDEX count — plus the hand-written Scope
+totals. So one added local row rewrote the block every family in the province reads: a full golden gate and a
+~$0.59 cold cache rewrite over a row nobody outside that area can use. Those counts were decoration; the model
+reads the rows themselves. All three count sites were removed, and the change class is now slice-only,
+**measured**: a dummy Hamilton program and a dummy Toronto resource each left `alpha_context_core.txt`
+byte-identical (`git diff` empty; only that area's slice moved). `check_coverage_sync.py` is now inverted — it
+**fails if a derived count reappears** in the served prose, because a silently re-widened gate is exactly the
+kind of thing nobody notices until a wave costs a full suite over one row.
 
-What sharding *did* buy is narrower and still worth having: `check_shard_reconstruction.py` proves the slices
-are **disjoint**, so an onboarding **cannot alter another area's local data**. Residual risk to an existing
-area is confined to those four enumerations. That is a real argument for gating an onboarding on **a
+**Why onboarding a NEW area did NOT narrow, and cannot.** The area LIST has to stay in core. A family in
+Ottawa gets no slice at all, so "do you cover Ottawa?" is answerable only from the enumeration every user
+reads. Removing it to save a gate would break the one question sharding created. Measured the same way: adding
+one new-area crosswalk row changes core in the three lines above. *(At full Ontario coverage the answer is
+always yes, so the index can eventually compress — a saving, not a constraint.)*
+
+What sharding *did* buy for an onboarding is narrower and still worth having:
+`check_shard_reconstruction.py` proves an onboarding **cannot alter another area's local data** — every row
+sits in exactly the artifacts its own fields and the classification manifest agree on. Residual risk to an
+existing area is confined to those three enumerations. That is a real argument for gating an onboarding on **a
 representative subset plus the new area's scenarios** rather than the full suite — but it is a **judgement
 about risk, never a structural guarantee**. Record it as one, and get owner sign-off on the scope you pick
 (memory `gated-opus-run-approval`).
@@ -174,11 +204,16 @@ diagnostic, never a gate. This is not sharding-specific — it governs every gat
 
 ### The COVERAGE INDEX is derived — nobody hand-writes area prose for it
 
-`build_alpha_context.coverage_index()` computes the per-area lines from `geography_crosswalk` plus live row
-counts, so a newly onboarded area appears there for free and the index can never enumerate an area the data
-doesn't carry. What *is* hand-written is the coverage prose in `alpha_system_prompt.md` and the schema summary;
-`check_coverage_sync.py` fails the build if it drifts from `data/` (memory `prompt-coverage-sync`). Those two
-are the reason a local row add still needs a human edit, not just a regenerate.
+`build_alpha_context.coverage_index()` computes the per-area lines from `geography_crosswalk`, so a newly
+onboarded area appears there for free and the index can never enumerate an area the data doesn't carry. Since
+2026-08-11 it lists **areas and their municipalities only, no row counts** — that is what made a local row add
+slice-only. Live per-area counts are still printed by `validate_data.py` on every run, off the served path,
+which is where the wave tracker should read them from.
+
+What *is* still hand-written is the area enumeration in `alpha_system_prompt.md`, and
+`check_coverage_sync.py` fails the build if it drifts from `data/` (memory `prompt-coverage-sync`). That is
+why **onboarding** still needs a human prose edit and not just a regenerate — and it is the check that caught
+the York omission. A **local row add no longer touches any hand-written prose at all**.
 
 ---
 
@@ -227,15 +262,20 @@ are the reason a local row add still needs a human edit, not just a regenerate.
    - **WebFetch** — works for many org/city sites (mississauga.ca, brampton.ca, and the Peel DD-provider/legal-clinic sites). Note: the Chrome MCP allowlist **blocks** mississauga.ca / brampton.ca ("Navigation to this domain is not allowed"), but WebFetch serves them — the opposite of hamilton.ca. There is no universal rule; probe.
    - **Extract child URLs, don't guess them.** Deep pages rarely follow the obvious pattern (Peel's TransHelp apply page is `/services/transhelp-eligibility`, not `/transhelp/apply` — the guess 404'd). Pull real hrefs from the hub page via `javascript_tool` (map links to `URL.pathname` to dodge the privacy guard that blocks query-string output), then verify each.
 1. **Reuse province-wide entities as-is.** Province-wide organizations (e.g. ARCH, Autism Ontario, Community Living Ontario) are authored **once** at the provincial tier with no locale filter and apply everywhere — do **not** re-enter them per area. **Also reuse same-region bodies** already authored for an adjacent unit (principle §2.11): a DSO region / CTC / Passport agency that spans this area and a previously-onboarded one gets its `serves_municipalities` extended, not a duplicate row.
-   - **⚠ SHARDING — know what extending costs.** Extending is still right (a duplicate row is worse), but a
-     **local resource whose catchment spans more than one covered service area renders into CORE**, not into
-     either slice (`shard_classify.classify_resource` — recall-safe: everyone sees it). **10 rows do this
-     today**, and the validator reports the list on every run
-     (`SHARDING — N local resource(s) serve >1 area and render into core: …`). So extending a shared DSO/CTC/
-     Passport body to the new area grows the block **every user in every area** reads. That is intended and
-     recall-conservative, but it is a **conscious decision each time**, not a default — check the reported
-     count after regenerating and confirm the growth is warranted. (Programs get no such escape hatch — see
-     Phase C.)
+   - **⚠ SHARDING — extending is now CHEAP, and that is the point.** Extend the row; a duplicate row is still
+     worse. Since **2026-08-11** a local resource whose catchment spans several covered service areas renders
+     into **each of their slices** (duplicated), not into core (`shard_classify.classify_resource` — read its
+     docstring for the rule and the reason). So extending a shared DSO/CTC/Passport body to the new area grows
+     **that area's slice and the other areas it already serves**, and leaves the block every other family in
+     the province reads untouched. The validator reports the full manifest every run
+     (`SHARDING — N local resource(s) serve >1 covered area and are DUPLICATED across M slice(s) …`) — read it
+     after regenerating and confirm the area set is what you meant, because that manifest is what
+     `check_shard_reconstruction.py` holds the artifacts to.
+     *Before this change the row was promoted to CORE, so extending grew what every user in every area reads —
+     which is why it used to be "a conscious decision each time". At 47 areas that rule put the province's
+     entire regional tier in core (projected 278K–334K against a ~300K trigger); see
+     `notes/spec_ontario_expansion_prereqs.md` §3.* (Programs get no such treatment — a municipal program is
+     delivered by one service system manager, so it must resolve to exactly one area. See Phase C.)
    - **Passport-agency coverage is partial by design — author the new region's agency when onboarding it.** We currently carry **4 of the ~9 provincial Passport agencies**, which fully cover our 5 local regions (Passport Hamilton-Niagara → Hamilton; **CWSDS Central West → both Peel and Halton**; Family Service Toronto → Toronto; YSSN → York). A new local area in a *different* DSO/Passport region has **no** Passport agency modelled yet — add it as part of that area's Phase B (the program rows `prog_passport_*` already exist; you're adding the local `program_administrator` `local_resources` row + phone, FK'd via `administers_programs`). Without it, the alpha can only fall back to "find your DSO."
 2. **First sweep — framed search:** the obvious disability / recreation / transit pages of the municipal site + the relevant regional bodies.
 3. **Second (confirmatory) sweep — the full A–Z / services index**, *not* just disability-framed pages. The Hamilton pilot found nearly as many genuine programs on the second sweep as the first — the misses hid in property-tax, social-services, and housing silos a disability search skips. **Budget this sweep every time; one pass is not complete.**
@@ -325,10 +365,12 @@ are the reason a local row add still needs a human edit, not just a regenerate.
    For each new drop, confirm a qualified form still routes ("Clearview Township", "King City", "Town of Tiny");
    if the only name a community actually uses has been dropped, that is a finding for the parameter block, not
    a shrug.
-4. **Confirm the numbers.** The validator's size report (`SHARDING — core … % of the compact artifact`,
-   `SHARDING — slice <slug>: …`) warns as core or a slice approaches the thresholds that would reopen
-   per-query retrieval (`notes/retrieval_design.md` §8). Check the new slice landed in range and that the
-   cross-area-resource count (Phase B) is what you expected.
+4. **Confirm the numbers.** The validator's size report is in **absolute real tokens** against absolute
+   budgets (core warn 280K / fail 300K; slice warn 45K / fail 50K — §4A point 3). It warns or fails as core
+   or a slice approaches the thresholds that would reopen agentic or per-query retrieval
+   (`notes/retrieval_design.md` §8). Check the new slice landed in range, that core still has headroom, and
+   that the **duplication manifest** (Phase B) lists the area set you meant. Put core tokens and the deepest
+   slice in the wave tracker row. `scripts/measure_context_tokens.py` for the exact API count.
 5. **Decide the per-area routing narrative.** The *derived* lead-in — service-manager, municipality list, and
    the "the Region of Peel, which Mississauga is part of" bridge — is generated per slice by
    `build_alpha_context._area_lead_in()`, so a new area gets it **for free** (this is what the old
@@ -402,9 +444,9 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 ### Area-level done
 - [ ] Geography entry exists (regions + aliases + delivery-structure note), with `municipality_type` + `upper_tier` set correctly.
 - [ ] Any **separated city** added to `shard_classify.SEPARATED_CITY_SERVICE_AREA`.
-- [ ] Province-wide entities reused, not duplicated; cross-area resources now rendering into core are counted and accepted.
+- [ ] Province-wide entities reused, not duplicated; the validator's **duplication manifest** lists each cross-area resource against exactly the area set intended.
 - [ ] Second (index-wide) discovery sweep completed.
-- [ ] Every local program resolves to exactly **one** service area; every interaction to core or one area (allowlist/override entries reasoned).
+- [ ] Every local program resolves to exactly **one** service area; every local resource to **at least one** (several = duplicated, and declared); every interaction to core or one area (allowlist/override entries reasoned).
 - [ ] Rendered artifacts rebuilt **via `scripts/regenerate_artifacts.sh`**; the new `alpha_context_slice_<slug>.txt` is tracked at **both** the root and `web/prompt/`; token budget in range.
 - [ ] Locale **exclusion-list diff** read and accepted (no community left without a routable name).
 - [ ] Golden scenarios carry `area`; new locale spellings added to `scripts/locale_fixtures.json`.

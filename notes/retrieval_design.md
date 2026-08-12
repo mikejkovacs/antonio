@@ -300,3 +300,74 @@ have genuinely different costs.
 If the *onboarding* gate is ever to narrow structurally too, the move is to get those derived counts out of
 the shared block — the area list itself cannot leave, because the model needs the COVERAGE INDEX in core to
 answer "do you cover Ottawa?" at all, but the per-area counts inside it are decoration and could go.
+
+### 10.7 The Ontario-expansion architecture change (session E0, 2026-08-11) — shipped as two arms
+
+§10.5 ended by naming the one move that would narrow the onboarding gate: "get those derived counts out of the
+shared block." §10.6 established the rule is row-count, not workflow. E0 shipped both that move and the change
+that turned out to matter more — and the second one was not on §10's radar at all, because at 6 areas it costs
+almost nothing and at 47 it reopens the architecture.
+
+**Arm A — a cross-area local resource duplicates into slices instead of promoting to core.**
+The old `classify_resource` promoted a `local_on` resource spanning >1 covered area into core, documented as
+"recall-safe: everyone sees them". At 6 areas that was 10 rows. Ontario's regional infrastructure — 9 DSO
+regions, 14 Ontario Health atHome branches, 21 CTCs, ~9 Passport agencies, ~72 legal clinics — spans several
+service areas *by construction*, so at 47 areas the rule migrates the province's entire regional tier into the
+block every user reads: projected **278K–334K** against the ~300K trigger in §8. The fix renders such a row
+into **each** area's slice. Core then does not grow with geography at all; only fed/prov depth grows it, which
+is what the 300K trigger was written for. Full reasoning: `notes/spec_ontario_expansion_prereqs.md` §3.
+
+Duplication never increases what one user reads — it strictly reduces it. Before, a Toronto family carried
+every region's DSO office, CTC and home-care branch; now they carry only the ones serving Toronto.
+
+**Arm B — the three derived-count sites left core.** The schema summary's `programs (N rows)`-style counts (for
+the four tables a local change can move), the COVERAGE INDEX's per-area `17 municipal programs, 24 local
+organizations` tail, and the hand-written Scope totals in `alpha_system_prompt.md`. The **area list stays** —
+see §10.5's constraint, unchanged: a family with no slice can only learn we cover Ottawa from core.
+
+**Measured sizes** (exact `count_tokens`, which reproduces the §10.1 Neon cache-write rows to within ~5 tokens
+— `scripts/measure_context_tokens.py`):
+
+| artifact | before | after Arm A | after Arm B | Δ total |
+|---|---:|---:|---:|---:|
+| **core** | 235,652 | 231,050 | **230,908** | **−4,744** |
+| slice hamilton | 28,041 | 29,193 | 29,193 | +1,152 |
+| slice toronto | 23,953 | 24,349 | 24,349 | +396 |
+| slice peel | 13,436 | 14,864 | 14,864 | +1,428 |
+| slice halton | 15,973 | 18,553 | 18,553 | +2,580 |
+| slice york | 20,987 | 23,066 | 23,066 | +2,079 |
+| slice simcoe | 24,884 | 26,567 | 26,567 | +1,683 |
+| compact (unserved) | 358,103 | 358,103 | 358,066 | −37 |
+
+Warm per-area prefix **245,772–260,101**, against 249K–264K before: coverage-flat and slightly cheaper. Core
+sits at **77% of the 300K trigger**; the deepest slice (hamilton) at **58% of 50K**. 10 resources duplicate,
+20 renderings.
+
+**Size warns became absolute.** `SIZE_WARN_CORE_PCT` / `SIZE_WARN_SLICE_PCT` were shares of the compact
+artifact, and they measure *sharding effectiveness*, which adding areas pushes DOWN by enlarging the
+denominator. At 47 areas compact ≈ 1.18M tokens, so the 8% slice warn sits near 94K — a slice could pass its
+50K trigger and never warn. They are now real-token budgets: **core warn 280K / fail 300K, slice warn 45K /
+fail 50K**, printed every validator run.
+
+**The gate consequence, measured the §10.6 way** (edit, regenerate, `git diff`, revert):
+
+| change | core | slices | gate |
+|---|---|---|---|
+| add a local **program** to a covered area (Hamilton) | **byte-identical** | that slice only | **narrow** — that area's scenarios |
+| add a local **resource** to a covered area (Toronto) | **byte-identical** | that slice only | **narrow** |
+| onboard a **new area** (a new crosswalk row) | changes, in **3** lines | new slice | **full** — unchanged, and unfixable |
+
+So §10.5's question finally has a yes and a no: a **row add/remove in an already-covered area** narrows
+structurally; **onboarding** does not, and cannot while the area list has to answer "do you cover Ottawa?".
+The three core lines an onboarding still moves are the local-tier header list, the `geography_crosswalk (…)`
+municipality enumeration, and that area's COVERAGE INDEX line.
+
+**The delicate part, and what guards it now.** `check_shard_reconstruction.py` had to start accepting a row in
+several artifacts — the exact loosening that could quietly become "at least one destination, close enough".
+It got stricter instead: the expected destination set is derived **twice**, independently — once from
+classification (the manifest) and once re-derived from each rendered block's own fields — and the artifacts
+must match both, exactly. Dropped, mis-filed, over-duplicated and under-duplicated each fail it.
+`scripts/test_shard_reconstruction_negatives.py` corrupts the live build six ways on every
+`regenerate_artifacts.sh` and fails if any slips through. Under-duplication is the mode the change *created*:
+a body present in only some of the areas it serves is indistinguishable from a correct single-area row unless
+the manifest is consulted.

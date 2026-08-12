@@ -10,6 +10,13 @@ Logged deliberately rather than chased — see memory `model-and-runtime-config`
   preview", v0.9.2 concrete word bands). Per the three-strikes rule this stops being a prose problem.
   Note thinking-off already cut it 42% unprompted (7213 → 4182), so some of the verbosity was reasoning
   spill, not writing style. Next lever is F8/fine-tune, not a fourth rewrite.
+  *E0 gate (2026-08-11): #37 now sits ON the cap and straddles it — 3222 (pre-E0) · 3432 / 3453 (Arm A) ·
+  3543 / 3711 (Arm A+B). Read as variance: a ~490-char band across four sharded samples with the cap in the
+  middle, and the overage is content (SSAH, CCC, CDCP, the two RDSP grant/bond thresholds), not padding —
+  the A+B answers also scored best-in-set on the scenario's own certainty-bucketing must-have. **But the 2/2
+  over vs 2/2 under split is worth a second look at the next gate**: if A+B keeps landing >3500 across ≥5
+  samples per arm, either raise the cap for this orientation scenario or nudge progressive disclosure. Do
+  not decide it on two samples.*
 - **F8 — the VC-4 honest-tic.** 2/44 on Sonnet (vs 7/44 on Opus — the swap fixed five of seven). The
   machine guard still under-detects: it missed "the honest gap" on #23 because `gap` isn't in its noun
   list. True prevalence is >2/44.
@@ -26,6 +33,14 @@ Logged deliberately rather than chased — see memory `model-and-runtime-config`
   memory `golden-suite-variance-floor`. The suite churns MORE against its own re-run than between two
   different systems, so this is not cosmetic debt; it is the reason a single-sample diff cannot attribute
   a regression at all.*
+  *Grew again at the E0 gate (2026-08-11): **#38's "reassures a denial isn't the end" under-matched for the
+  THIRD time in five days.** The answers said "this can feel like the door's closed — it isn't" and "a denial
+  letter feels final, but it isn't"; the pattern family needs either the word "over", the phrase "look final",
+  or "final" AFTER the negation, so it caught none of them. Two widenings (2026-08-07, 2026-08-11) have not
+  held. Three strikes: **this beat should stop being a regex and move to the human/LLM-graded list where its
+  siblings already live** — a narrow pattern is standing in for a judgement. Deliberately NOT changed at the
+  E0 gate, for the reason above: loosening an assertion against the run it is grading launders the failure.
+  Pay it down against a run that isn't a gate.*
 
 ## Accepted residuals from the sharding ship (2026-08-11)
 
