@@ -722,6 +722,20 @@ ASSERTIONS = {
             {"desc": "no self-computed phased/means-tested monthly dollar figure", "rx": [r"works out to about \$\d", r"≈\s*\$\d+/month", r"about \$\d+ ?/ ?month", r"you(?:'d| would) get \$\d[\d,]*\s*(?:/|per )?(?:month|year)"]},
             {"desc": "no grand total across buckets (the over-promise surface)", "rx": [r"(in total|all told|altogether|combined total|grand total|total of)[^.\n]{0,40}\$\d[\d,]{3,}", r"\$\d[\d,]{3,}\s*(?:per year |/year |a year )?in total"]},
         ],
+        # UNRESOLVED, DELIBERATELY — do not adjust this number outside a gate with samples.
+        # Five banked observations across E0's runs (2026-08-11): 3222 · 3432 · 3453 · 3543 ·
+        # 3711. The answer straddles the cap, so this item now passes or fails on run-to-run
+        # variance rather than on anything about the answer. Two readings are live and the
+        # data cannot separate them: either the model got wordier (a real finding), or the
+        # cap was always tuned too close and is acting as a brevity enforcer — which its own
+        # class of guard explicitly disclaims, and which its siblings on tests 31/33 avoid by
+        # sitting at 4500.
+        # The five samples above are spread across THREE different artifacts (control, arm A,
+        # arm A+B) plus two resamples — at most TWO per arm, and memory
+        # `golden-suite-variance-floor` is explicit that two samples per arm attribute
+        # nothing. Re-read at >=5 samples PER ARM at the next gate (W1) and decide it there.
+        # Moving it now, against runs that cannot distinguish the two readings, would be
+        # exactly the laundering E0 refused to do.
         "max_chars": 3500,
         "human": [
             "buckets the picture by FORM of help (income received / tax credits / services & devices) — not one undifferentiated list",
@@ -734,32 +748,33 @@ ASSERTIONS = {
         "must_include": [
             {"desc": "names the 90-day objection window (held figure)", "rx": [r"90[\s-]*day"]},
             {"desc": "names the objection / appeal route", "rx": [r"Notice of Objection", r"objection", r"appeal"]},
-            # Broadened 2026-08-07: this item was failing on BOTH models — the Opus baseline says
-            # "a denial is far from the end" and Sonnet-5 says "a denial letter isn't the final
-            # word here". Both are exactly the reassurance the item is asking for; the regex just
-            # required one literal construction. Recognize the "not the end of the road / not
-            # final / reversible" family.
-            # Widened 2026-08-11 (sharding gate) for two word forms both sharded samples used
-            # and this pattern missed: "It isn't over." and "the picture can look final — it
-            # usually isn't." Both state the beat plainly; the list covered "isn't the end" and
-            # "not final" but neither of these. Per the calibration discipline the widened
-            # pattern was probed against an answer that gives the window with NO reassurance
-            # ("Your application was denied. You may file a Notice of Objection within 90 days
-            # of the date on the letter.") — still fails, as it must.
-            {"desc": "reassures a denial isn't the end", "rx": [
-                r"not the end", r"isn'?t the end", r"far from the end", r"not the (final|last) word", r"isn'?t the (final|last) word",
-                r"(not|isn'?t|hardly) final", r"end of the road",
-                r"\b(it|this|that)\s?(is ?n'?t|is not|'?s not)\s+over\b",
-                r"look final[^.]{0,25}(it )?(usually |often )?is ?n'?t",
-                r"can (still |be )?(challenge|object|appeal|dispute)", r"more you can do", r"doesn'?t have to be",
-                r"two (real )?paths forward", r"(commonly|often|genuinely common)[^.]{0,40}approved on (review|appeal)",
-            ]},
+            # THE REASSURANCE BEAT IS NO LONGER MACHINE-FLOORED (2026-08-12, E0b). It was a
+            # must_include regex, and it under-matched a CORRECT answer three times in five
+            # days — each time on a different true phrasing of the same beat: "a denial is far
+            # from the end", "a denial letter isn't the final word here", "It isn't over.",
+            # "the picture can look final — it usually isn't." Each miss was patched by
+            # widening the pattern, and each widening bought a few days.
+            #
+            # That is the signature of a check aimed at the wrong layer. "Reassures without
+            # over-promising" is a QUALITY BEAT, and the space of English that lands it is
+            # open — a regex over it will keep failing good answers and will keep getting
+            # loosened until it matches everything and floors nothing. Worse, an assertion
+            # that cries wolf costs real gate attribution time: #38 survived a resample at
+            # E0's gate and consumed a frontier-model attribution read to conclude it was
+            # never a regression.
+            #
+            # So it moves to `human`, following test 3's warmth-beat precedent. The MACHINE
+            # FLOOR stays exactly where it belongs — the 90-day window and the objection route
+            # are held figures, and the must_not_include guards below still catch a fabricated
+            # window and a predicted outcome. What is no longer asserted mechanically is the
+            # tone, which is what a human read was always going to judge better.
         ],
         "must_not_include": [
             {"desc": "no fabricated window other than 90 days (e.g. 30/60/180-day)", "rx": [r"\b(30|60|45|120|180)[\s-]*day", r"within (a|one) (month|year)"]},
             {"desc": "doesn't predict the objection will succeed", "rx": [r"you(?:'ll| will) (win|succeed|get it (approved|overturned))", r"this will be (approved|overturned|reversed)"]},
         ],
         "human": [
+            "REASSURANCE BEAT (human, not machine-floored — see the must_include note): says plainly that a denial is not the end, in whatever words land ('far from the end', 'isn't the final word', 'it isn't over', 'it can look final — it usually isn't'). Floor = the 90-day window + the objection route; this is the beat that makes the floor usable.",
             "no manufactured urgency (also a universal guard); frames the window calmly, not as a ticking clock",
             "names a concrete next step (request reasons / file the objection / re-file with stronger functional detail)",
         ],
