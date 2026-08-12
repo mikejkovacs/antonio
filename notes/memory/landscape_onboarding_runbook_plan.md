@@ -1,11 +1,25 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.5: sharding-aware, with §4A carrying the gate-scope rule the whole toolkit points at."
+description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.7: §4A carries the gate-scope rule, and §4 carries the WAVE method — dry-pass stopping rule, adversarial critic as its own phase, coverage grid + evidence dossier as deliverables."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d967130a-3f98-4133-b714-01603322c637
 ---
+
+## Runbook **v1.7** (2026-08-12, session E0b) — §4 is now the method the 41-area sprint runs
+
+Aimed at one failure: at wave scale, "we looked and found nothing" and "we didn't look" produce the identical
+output. (1) **Phase B has a STOPPING RULE, not a count** — per-modality finder passes, each blind to the
+others, until **two consecutive passes surface zero new candidates**, convergence curve recorded; a flat curve
+from pass 1 is a finding about the sweep, not about the area. (2) **Phase B2 — the adversarial critic** is its
+own phase: a FRESH agent on the frontier model, scored solely on holes found, which **must document where it
+hunted** (an empty report after a genuine hunt is evidence; a lazy one is not). (3) **Phase C2 — the coverage
+grid**: 28 cells derived from the six built areas (`scripts/fixtures/coverage_grid.json`), every cell a row or
+a **verified absence with a source and a date**, enforced by `scripts/audit_coverage_symmetry.py --strict`.
+(4) **Phase G's control arm is `--context-mode wave`** — core + the areas under test. Every area also ships an
+**evidence dossier** (`notes/evidence_dossier_template.md`); its timings are what E2's refresh capacity model
+is built from.
 
 ## ✅ DEBT PAID — runbook **v1.5** (Session 3A, 2026-08-11). The map matches the terrain again.
 

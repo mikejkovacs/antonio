@@ -10,6 +10,15 @@ metadata:
 As of 2026-06-16 the Layer 1 data work is protected by an enforced integrity guard (owner asked to make this a permanent part of the working process):
 
 - **`scripts/validate_data.py`** — structural + referential integrity over `data/*.csv`: ragged-row / column-count (the unquoted-comma class of bug that silently *shifts* columns while keeping the right count), unique PKs, foreign keys, `is_mandatory` consistency, and the well-defined enum columns. Exits non-zero on failure. Pure stdlib.
+- **Geography authority check (added 2026-08-12, E0b)** — every `geography_crosswalk` municipality must be
+  **in** the committed MMAH snapshot (`scripts/fixtures/projected_ontario_crosswalk.csv`, all 444), **spelled**
+  as the province spells it (the locale matcher builds its tokens from that exact string, so a variant silently
+  costs the town its own name), and **classified into the area the province says serves it**. This exists
+  because onboarding reads two disagreeing sources: MCCSS is authoritative for who-serves-whom but its own
+  municipality lists are stale in 13 of the 47 entries (Haileybury, Michipicoten, Toronto's pre-1998 boroughs)
+  plus typos — and a copied-from-MCCSS name fails silently, since the row validates and the slice renders while
+  a family writing their real town name never reaches their local tier. Refresh the snapshot only for a real
+  restructuring: `python3 scripts/build_projected_ontario_names.py --refresh`.
 - **`.githooks/pre-commit`** runs the validator on every commit (local fast block). Enable once per clone: `git config core.hooksPath .githooks` (documented in `.githooks/README.md`). NOTE: the hook only checks *structure* — it does NOT regenerate or check artifact freshness.
 - **CI `.github/workflows/validate-data.yml`** ("Data integrity", 2 jobs, every push/PR): `validate` (re-runs the validator — backstop for `--no-verify` / an un-installed hook) + `artifacts-in-sync` (runs the regenerate script, then fails via `git diff --exit-code` if the committed generated copies drifted from source).
 - **`scripts/regenerate_artifacts.sh`** — the single command to rebuild every generated artifact: `views/*.csv`, `alpha_context_compact.txt` **and its `web/prompt/` copy** (the file the live app actually reads — easy to forget), and `alpha_context_full.txt`. Build scripts are deterministic (no timestamps/random), so no false drift. **The alpha-context build EMBEDS three source files besides the CSVs** — `alpha_system_prompt.md`, `decline_language_map.md`, and `schema.md` (`build_alpha_context.py` `read_file(...)`). So editing any of *those* drifts the artifacts exactly like a CSV edit does, even though they're not `data/*.csv`.

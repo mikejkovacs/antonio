@@ -8,6 +8,11 @@ metadata:
   modified: 2026-08-10T22:15:28.847Z
 ---
 
+**Gate harness, since 2026-08-12 (E0b):** the control arm is no longer the whole corpus. `run_golden_tests.py
+--context-mode wave --wave-areas <slugs>` serves **core + the areas under test** as one cached block — bounded
+by the wave, so it survives to 47 areas. Records stamp `wave_areas`; `diff_golden_arms.py` hard-fails when the
+control did not hold an area the treatment attached (a control thinner than the treatment inverts the gate).
+
 ## ✅ SHIPPED + LIVE 2026-08-11 (Session 3) — read this first; everything below is the road to it
 
 **Serving now:** `assembleSystemPrompt(areas)` in `web/lib/context.ts` returns core + slices in

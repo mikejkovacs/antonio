@@ -318,10 +318,23 @@ already own — BEFORE 41 unknown areas inherit its blind spots.
    test: `sh scripts/regenerate_artifacts.sh`, then diff `alpha_context_core.txt` and every slice —
    byte-identical, or stop and understand why before 41 areas depend on it.** Also make runbook Phase A
    require both columns, plus the area-name aliases the manifest lists per area.
-1. **Prepare the blind fixture.** In an isolated worktree, strip every Halton-classified row (programs,
-   resources, joins, single-area interactions, its scenarios/fixtures) from `data/` — mechanically, via
-   `shard_classify` (commit the stripping script; the diff is the answer key). The blind session must have no
-   access to the real Halton rows, the Halton slice artifact, or git history of them.
+1. **Prepare the blind fixture.** Do this AFTER item 0 is committed to main — item 0's acceptance test is
+   byte-identical artifacts, and a stripped Halton changes them, so the two cannot be in flight together.
+   In an isolated worktree, strip every Halton-classified row (programs, resources, joins, single-area
+   interactions, its scenarios/fixtures) from `data/` — mechanically, via `shard_classify` (commit the
+   stripping script; the diff is the answer key). The blind session must have no access to the real Halton
+   rows, the Halton slice artifact, or git history of them.
+   - **⚠ STRIP `scripts/fixtures/projected_ontario_crosswalk.csv` TOO — it leaks part of the answer key.**
+     E0b merged the six covered areas' hand-curated aliases into that fixture so the collision measurement's
+     "today" arm matched the live token set, which means Halton's Burlington row carries *Aldershot, Alton
+     Village, Brant Hills, Headon Forest, Roseland, Tyandaga* in plain sight. Blank the
+     `former_municipalities` cell for Halton's four municipalities in the worktree copy. Leave the rest of
+     the fixture: the municipality names, tiers and SSM assignment are public MMAH facts the blind session is
+     entitled to, and `validate_data.py`'s geography-authority check needs them to run at all.
+   - **Because of that check, Phase A geography is partly ASSISTED, not blind.** The validator will refuse a
+     wrong municipality spelling or a wrong service area. That is correct behaviour and worth keeping — but
+     **score crosswalk facts as their own class in item 3 and say they were assisted**, so the headline
+     recovery rate is not flattered by a check doing the work.
 2. **Run the full updated runbook §4 (Phases A–H incl. dry-pass rule + critic) for "Halton" as if new**, with
    the wave-grade fan-out: multi-modal finder agents (CMSM program list · 211 · funding aggregators · CTC and
    hospital family-resource guides · regional legal clinics · municipal sites), convergence to two dry passes,
@@ -340,7 +353,9 @@ already own — BEFORE 41 unknown areas inherit its blind spots.
 
 **Close-out:** update this plan (block → DONE; recovery rate; GO/NO-GO; modality calibration notes the waves
 should weight), runbook §4 fixes committed, memory `layer1-comprehensiveness-model` updated with the measured
-recovery rate. **On GO: write `## SESSION W1` into this plan as a concrete block — the W‹n› template with wave
+recovery rate. **Do the memory and plan updates from the MAIN checkout, not the blind worktree** — memory
+`multi-session-worktree-workflow` records that the memory store × worktree interaction is unverified, and the
+blind worktree is throwaway by design. **On GO: write `## SESSION W1` into this plan as a concrete block — the W‹n› template with wave
 number, W1's areas, and retro area (Toronto) filled in from the manifest — so the owner pastes it verbatim,
 editing nothing.**
 
