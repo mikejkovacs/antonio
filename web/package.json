@@ -16,7 +16,8 @@
     "warmer:init": "node --env-file=.env.local scripts/warmer.mjs init",
     "warmer:status": "node --env-file=.env.local scripts/warmer.mjs status",
     "warmer:on": "node --env-file=.env.local scripts/warmer.mjs on",
-    "warmer:off": "node --env-file=.env.local scripts/warmer.mjs off"
+    "warmer:off": "node --env-file=.env.local scripts/warmer.mjs off",
+    "gaps:areas": "node --env-file=.env.local scripts/gaps_by_area.mjs"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.107",
