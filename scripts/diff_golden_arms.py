@@ -3,9 +3,17 @@
 diff_golden_arms.py — the two-arm sharding gate's mechanical half
 (`notes/retrieval_design.md` §5).
 
-Arm A is the full compact context; Arm B is the core plus each scenario's slice. Same
-model, same scenarios, same assertions — the ONLY difference is which local rows the
-request could see. The ship bar is zero content regressions, B vs A.
+Arm A is the control context; Arm B is the core plus each scenario's slice. Same model,
+same scenarios, same assertions — the ONLY difference is which local rows the request could
+see. The ship bar is zero content regressions, B vs A.
+
+THE CONTROL ARM CHANGED SHAPE AT E0b (2026-08-12). It used to be `--context-mode full` —
+the whole compact artifact — which does not survive to 47 service areas (risk R5). A wave's
+control is now `--context-mode wave --wave-areas <this wave's slugs + the retro area>`:
+core plus the areas under test, in one undivided block. The arm stamps its area set into
+every record as `wave_areas`, and the check that matters is printed below: **a control that
+does not hold every area the treatment attached is thinner than the treatment**, so any
+"regression" is the control failing, backwards. That is a hard problem, not a warning.
 
 WHY A PASS/FAIL DIFF IS NOT ENOUGH. The machine grade is a floor, and a floor can be met
 by a thinner answer: B could stop naming a program A named, keep every assertion green,
@@ -211,6 +219,29 @@ def main():
                   f"context_digest stamping — confirm OUT OF BAND that the served artifacts "
                   f"differed, or the diff is not attributable.\n")
 
+    # WAVE CONTROL ARM (E0b): the control is core + the areas under test, in one block. The
+    # thing that can silently invert the gate is a control that is THINNER than the treatment
+    # — if a scenario's sharded arm attaches an area the control never held, the control was
+    # missing rows the treatment had, and any "regression" is the control failing, backwards.
+    wave_a = {a for r in a_recs for a in (r.get("wave_areas") or ())}
+    wave_b = {a for r in b_recs for a in (r.get("wave_areas") or ())}
+    if wave_a or wave_b:
+        control, treatment = ("A", "B") if wave_a else ("B", "A")
+        held = wave_a or wave_b
+        attached = {a for r in (b_recs if wave_a else a_recs) for a in (r.get("areas") or ())}
+        out.write(f"  wave control: arm {control} held {sorted(held)}; "
+                  f"arm {treatment} attached {sorted(attached) or ['core-only']}\n")
+        thin = sorted(attached - held)
+        if thin:
+            problems.append(
+                f"CONTROL ARM IS THINNER THAN THE TREATMENT — arm {treatment} attached "
+                f"{thin}, which arm {control}'s wave context never held. The control cannot "
+                f"be missing rows the treatment has; add those areas to --wave-areas and "
+                f"re-run the control.")
+        if wave_a and wave_b:
+            problems.append("BOTH ARMS RAN AS WAVE CONTROLS — there is no sharded treatment "
+                            "arm here, so nothing about slicing was measured.")
+
     missing = sorted(set(A) ^ set(B))
     if missing:
         problems.append(f"scenario ids present in only one arm: {missing}")
@@ -265,8 +296,12 @@ def main():
     # 3. Latency, per arm. TOTAL GENERATION on a non-streaming call — it answers "does this
     #    breach the route's 60s ceiling", NOT "what does a user feel". Never quote it as TTFT.
     out.write("\n" + c("latency (total generation per call, non-streaming — NOT TTFT)\n", BOLD))
-    out.write(latency_block("A (full)   ", a_recs) + "\n")
-    out.write(latency_block("B (sharded)", b_recs) + "\n")
+    def arm_label(letter, records):
+        m = sorted({r.get("context_mode") for r in records if r.get("context_mode")}) or ["?"]
+        return f"{letter} ({'/'.join(m)})".ljust(12)
+
+    out.write(latency_block(arm_label("A", a_recs), a_recs) + "\n")
+    out.write(latency_block(arm_label("B", b_recs), b_recs) + "\n")
 
     out.write("\n" + "=" * 78 + "\n")
     out.write(f"  machine: {len(regressions)} regression(s), {len(improvements)} improvement(s)\n")

@@ -1,9 +1,23 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.6 (2026-08-11 — E0: cross-area resources DUPLICATE into slices, absolute token budgets, and a local row add/remove now narrows structurally)
+**Version:** 1.7 (2026-08-12 — E0b: the dry-pass stopping rule, the adversarial critic as its own phase, the coverage grid + evidence dossier as deliverables, and the wave control arm)
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.7 (2026-08-12)** — **the method the 41-area sprint actually runs (session E0b).** Four changes, all
+  aimed at the same failure: at wave scale, "we looked and found nothing" and "we didn't look" produce the
+  identical output. (1) **Phase B gets a STOPPING RULE** — finder passes run per modality, each blind to the
+  others, and continue until **two consecutive passes surface zero new candidates**; the convergence curve is
+  recorded. A flat curve from pass 1 means the sweep was too narrow, not that the area is empty. (2)
+  **Phase B2 — the adversarial critic** becomes its own phase with its own exit condition: a *fresh* agent on
+  the frontier model, different search angles, **scored solely on holes found**, which must document where it
+  hunted (an empty report after a genuine hunt is evidence; a lazy one is not). (3) **Phase C2 — the coverage
+  grid**: 28 cells derived from the six built areas, every one dispositioned as a row or a **verified absence
+  with a source and a date**, enforced by `scripts/audit_coverage_symmetry.py --strict`. (4) **Phase G's
+  control arm is now `--context-mode wave`** — core plus the areas under test — because the full-corpus
+  control does not survive to 47 areas. Every area also ships an **evidence dossier**
+  (`notes/evidence_dossier_template.md`); its timings are what E2's refresh capacity model is built from, so
+  they are a deliverable, not a nicety.
 - **v1.6 (2026-08-11)** — **the Ontario-expansion architecture change (session E0).** Three §4A rewrites, all
   measured, none argued. (1) **A local resource serving several covered areas now renders into EACH of their
   slices** instead of being promoted to core — Phase B's "know what extending costs" warning inverts, because
@@ -122,6 +136,13 @@ Phases run in order. Each phase states its **goal**, **steps**, and **exit condi
 
 **Read §4A first.** Since the sharded context shipped, some steps below can fail at *commit* time, and the size
 of the validation run at the end is decided by what you changed, not by which workflow you ran.
+
+**Every area produces an evidence dossier** — `notes/evidence_dossier_template.md`, copied to
+`notes/dossiers/<slug>.md` and filled **as you go, not at the end**. It is what turns "comprehensive" into a
+claim with receipts: which sources were swept and how they were reachable, the convergence curve, every
+candidate *including the rejected ones and why*, the critic's report, the grid, the phone-only tail, and the
+timings. The timings are load-bearing beyond this area — E2 builds the 47-area refresh capacity model out of
+them, and it cannot be built from guesses.
 
 ---
 
@@ -254,8 +275,32 @@ the York omission. A **local row add no longer touches any hand-written prose at
    an accident.
 **Exit:** a geography entry exists for the area (one row single-tier; one per lower-tier city two-tier) that lets a downstream answer say "your developmental-services office is X" and "the Region of Peel, which Mississauga is part of" instead of guessing, and resolves an alias/lower-tier place name to the right area.
 
-### Phase B — Entity discovery (two sweeps, not one)
+### Phase B — Entity discovery (sweep until it goes dry, not twice)
 **Goal:** a category-comprehensive candidate list of the area's local content.
+
+**⚠ THE STOPPING RULE (v1.7). "Two sweeps" was a count, and a count is not a stopping rule** — it says when
+you may stop, never whether you are done. At wave scale that is the difference between an area that is empty
+and an area nobody looked at. So:
+
+> **Run finder passes per MODALITY, each blind to the others, and continue until TWO CONSECUTIVE passes
+> surface zero new candidates. Record the convergence curve in the dossier.**
+
+The modalities, each a genuinely different way of finding the same landscape — fan them out in parallel
+(§4.1 of `notes/spec_ontario_expansion_prereqs.md`: discovery is embarrassingly parallel, verification is not):
+
+| Modality | What it is |
+|---|---|
+| CMSM/DSSAB programme pages | the service system manager's own site, including the A–Z index, not just disability-framed pages |
+| Municipal sites | **every lower-tier municipality**, separately — recreation and transit live here and differ town by town |
+| 211 Ontario | the community index, searched by need rather than by name |
+| Funding aggregators | charity and grant directories (the source class that found the whole 2026-08 charity batch) |
+| CTC / hospital family-resource guides | what the providers hand parents, which is often a better index than any government page |
+| Regional community legal clinic | the ODSP/appeals view of what exists locally |
+| Whatever E0c's calibration weighted up | the blind validation measures which modality found which row — weight accordingly |
+
+**A flat curve from pass 1 is a finding about the sweep, not about the area.** Three passes that each surface
+nothing, in an area with 60,000 people and a recreation department, means the modality set was too narrow.
+
 **Steps:**
 0. **Probe each authoritative domain's access method FIRST, and record it in the §6 parameter block.** Before deep verification, spend one probe per domain to learn how to read it — this saves a dozen wasted round-trips later. Observed methods (Hamilton + Peel):
    - **Chrome MCP** (`navigate` + `get_page_text` + `javascript_tool`) — needed for sites that WAF-block robots (hamilton.ca) and works for peelregion.ca. **Caveat:** some sites (peelregion.ca) hold a long-poll connection so `find` / `read_page` never reach `document_idle` (45s timeout) — use `get_page_text` + `javascript_tool` instead, not `find`/`read_page`.
@@ -280,7 +325,33 @@ the York omission. A **local row add no longer touches any hand-written prose at
 2. **First sweep — framed search:** the obvious disability / recreation / transit pages of the municipal site + the relevant regional bodies.
 3. **Second (confirmatory) sweep — the full A–Z / services index**, *not* just disability-framed pages. The Hamilton pilot found nearly as many genuine programs on the second sweep as the first — the misses hid in property-tax, social-services, and housing silos a disability search skips. **Budget this sweep every time; one pass is not complete.**
 4. Record candidates with their source URL and a provisional kind (Phase C).
-**Exit:** a candidate list that has survived a *second* index-wide sweep, not just the first framed pass.
+**Exit:** the candidate list has **converged** — two consecutive passes surfaced nothing new — and the
+convergence curve, with the source register (URL · modality · fetchability · date read), is in the dossier.
+
+### Phase B2 — Adversarial critic (a fresh agent, scored on holes found)
+**Goal:** a second, hostile pass whose only job is to find what Phase B missed — before the area is declared
+complete, not after a family finds the gap.
+
+**Why it is its own phase.** Fan-out multiplies candidate rows faster than it multiplies verification, and the
+failure mode is not slowness — it is **silent quality drift**. The finder agents share a frame; that is what
+makes them fast, and it is also what makes them miss the same things. Only an actor with a different frame and
+a different incentive reliably breaks it. This is the `layer1-census` critic pattern, promoted to a phase
+because at 41 areas an optional step is an omitted one.
+
+**Steps:**
+1. Spawn a **FRESH** agent — no access to the finder passes' reasoning, so it cannot inherit their frame — on
+   the **frontier model** (`model: fable`; the plan's model-assignment rule puts frontier capability where
+   judgement concentrates, not where labour does).
+2. Brief it on the area and the six-test bar, and score it **solely on holes found**. Not on tidiness, not on
+   confirming the existing set.
+3. Require it to **document where it hunted** — sources, angles, queries. *An empty report after a genuine
+   hunt is itself evidence that the area is converged; a lazy one is not, and the only way to tell them apart
+   is the hunt record.*
+4. **Disposition every finding like any other candidate** — through Phase C's relevance gate and six-test bar.
+   A critic finding is a candidate, not a row.
+
+**Exit:** the critic report is in the dossier with its hunt record, and every finding is dispositioned
+(shipped / rejected with a reason / deferred to the phone ledger).
 
 ### Phase C — Classification & quality gate
 **Goal:** every candidate is correctly typed and clears the trust bar before any depth work.
@@ -304,6 +375,35 @@ the York omission. A **local row add no longer touches any hand-written prose at
    prevent. (Note the asymmetry with local *resources*, which may span areas and then render into core — a
    provider is a "who", a program is an entitlement whose locale decides who may claim it.)
 **Exit:** every surviving candidate has a kind, a confidence grade ≥ `medium`, a verified live org-owned URL, and — for local programs — a `serves_municipalities` that resolves to exactly one service area.
+
+### Phase C2 — The coverage grid: every cell a row or a verified absence
+**Goal:** no blank cells — the difference between "we looked and found nothing" and "we didn't look" is
+written down, per area, with a source and a date.
+
+**Steps:**
+1. Walk the grid — `scripts/fixtures/coverage_grid.json`, 28 cells derived from the six areas already built,
+   explained in `notes/coverage_grid_template.md`.
+2. **Mind `expected_tier`.** A cell marked `municipal` needs a disposition **per lower-tier municipality**,
+   not one for the region. Recreation fee assistance is a different programme in every town, and Peel and
+   Halton *invert* which services sit regional vs municipal — a single "the region has it" would have hidden
+   three of Halton's four towns.
+3. Record every cell you cannot fill in `notes/coverage_grid_dispositions.csv` as a **verified absence with
+   the source and the date**, and say where the need routes instead when you know: *"no municipal recreation
+   subsidy in Wellesley; the township routes residents to Jumpstart — township recreation page, 2026-09-02."*
+   That is an answer the model can give. A blank cell is not.
+4. **Run the symmetry audit across this area and every covered one**, and resolve every flag — a row, a
+   verified absence, or an explained structural difference:
+   ```
+   python3 scripts/audit_coverage_symmetry.py --areas <slug> --strict
+   ```
+5. **A cell the grid lacks is a finding.** If the area has a real class of support the 28 cells do not name,
+   add the cell to `scripts/fixtures/coverage_grid.json` **and disposition it across the incumbents**. The
+   audit flagging six areas at once is it working, not misfiring.
+6. Anything published nowhere goes to `notes/phone_ledger.md` — thin-where-real is the locked decision; a row
+   ships thin with the gap tracked, and `low` confidence still does not ship.
+
+**Exit:** every cell for this area is `row`, `verified-absence` (sourced and dated) or `not-applicable` (with
+a reason); `audit_coverage_symmetry.py --strict` exits clean; the grid is attached to the dossier.
 
 ### Phase D — Depth modeling (the relational layer — to the extent real)
 **Goal:** each surviving Kind-1 program carries the same relational depth as the federal/provincial tiers, *where that depth genuinely exists*.
@@ -403,6 +503,19 @@ the York omission. A **local row add no longer touches any hand-written prose at
      implementations — the real `web/lib/locale.ts` compiled with the repo's own tsc, and the harness mirror
      `scripts/locale_match.py` — and fails on any divergence. Add at minimum: one bare municipality name, one
      former-municipality alias, and one token you deliberately excluded in Phase F.
+   - **⚠ THE CONTROL ARM IS NOW `--context-mode wave` (v1.7).** The old control was `full` — the whole
+     compact artifact — and it does not survive to 47 areas (`notes/spec_ontario_expansion_prereqs.md` §4.2,
+     risk R5). A wave's control is **core plus the areas under test**, in one undivided block:
+     ```
+     python3 scripts/run_golden_tests.py --context-mode wave \
+         --wave-areas <this wave's slugs>,<the retro area> --thinking disabled --out arm_control.json
+     python3 scripts/run_golden_tests.py --context-mode sharded --thinking disabled --out arm_wave.json
+     python3 scripts/diff_golden_arms.py --a arm_control.json --b arm_wave.json
+     ```
+     The arm stamps `wave_areas` into every record, and the diff **fails hard if the control did not hold
+     every area the treatment attached** — a control thinner than the treatment inverts what the gate
+     measures, and a "regression" then means the control failed, backwards. Include the retro area: its
+     scenarios run in the same gate.
    - **Reading the result:** memory `golden-suite-variance-floor` and §4A — re-sample before attributing any
      regression.
 3. **Expected validation warning — `amount_url` missing (NOT an error):** `build_views.py` flags programs with a blank `amount_url`. This is **expected and acceptable** for local/provincial programs that have **no standalone amount page** — where the amount is discretionary / city-set (e.g. Snow Clearing Subsidy), formula-set (COHB), stated on the overview page itself (Fair Pass), or there is no subsidy at all (Wheel-Trans). For these, the amount lives in `typical_annual_value_notes`. **Do not fake-populate `amount_url`** with a placeholder or a duplicate of the overview URL. On the refresh path (§8), re-check whether a dedicated amount page has since been published and add it **only if a real one exists**. (Confirmed 2026-06-15 across all 36 such rows — every one has an `overview_url`, and 35/36 describe the amount in `value_notes`.)
@@ -445,7 +558,11 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 - [ ] Geography entry exists (regions + aliases + delivery-structure note), with `municipality_type` + `upper_tier` set correctly.
 - [ ] Any **separated city** added to `shard_classify.SEPARATED_CITY_SERVICE_AREA`.
 - [ ] Province-wide entities reused, not duplicated; the validator's **duplication manifest** lists each cross-area resource against exactly the area set intended.
-- [ ] Second (index-wide) discovery sweep completed.
+- [ ] Discovery **converged** — two consecutive dry passes — with the convergence curve and source register in the dossier.
+- [ ] **Adversarial critic** run (fresh agent, frontier model), its hunt record kept and every finding dispositioned.
+- [ ] **Coverage grid 100% dispositioned** — row, or verified absence with source and date; `audit_coverage_symmetry.py --strict` clean across this area and the incumbents.
+- [ ] **Evidence dossier committed** at `notes/dossiers/<slug>.md`, including the timings E2 needs.
+- [ ] Every phone-only fact logged in `notes/phone_ledger.md`.
 - [ ] Every local program resolves to exactly **one** service area; every local resource to **at least one** (several = duplicated, and declared); every interaction to core or one area (allowlist/override entries reasoned).
 - [ ] Rendered artifacts rebuilt **via `scripts/regenerate_artifacts.sh`**; the new `alpha_context_slice_<slug>.txt` is tracked at **both** the root and `web/prompt/`; token budget in range.
 - [ ] Locale **exclusion-list diff** read and accepted (no community left without a routable name).

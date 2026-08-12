@@ -10,12 +10,36 @@ golden_test_scenarios.md is generated from it by gen_scenarios_doc.py). For each
 4. Captures the response(s)
 5. Writes all results to golden_test_results.json for downstream grading
 
-CONTEXT MODES — the two arms of the sharding gate (notes/retrieval_design.md §5):
-  --context-mode=full     alpha_context_compact.txt as one cached block. Today's baseline,
-                          and the control arm.
+CONTEXT MODES — the arms of a context gate (notes/retrieval_design.md §5):
+  --context-mode=full     alpha_context_compact.txt as one cached block. The original
+                          control arm: everything, undivided.
   --context-mode=sharded  alpha_context_core.txt plus the scenario's area slice(s), as
                           separate system blocks with a cache breakpoint on the core and
                           on the last slice — the same shape web/lib/context.ts sends.
+  --context-mode=wave     core plus EVERY area named in --wave-areas, merged into ONE
+                          cached block, identically for every scenario. The WAVE CONTROL
+                          ARM. See below.
+
+THE WAVE CONTROL ARM (added 2026-08-12, E0b — `notes/spec_ontario_expansion_prereqs.md` §4.2)
+
+  `full` dies as coverage grows: the compact artifact at 47 service areas is projected at
+  0.8M–1.2M tokens and straddles the model's window (risk R5). But the control never needed
+  to be the WHOLE corpus. What full-vs-sharded proves is *"does a sliced context answer as
+  well as one holding everything the scenarios touch?"* — and that does not require the
+  other 40 areas to be present.
+
+  So a wave's control is **core + the areas under test**, in one undivided block. It stays
+  under the window forever, because a wave is bounded, and it is arguably the better
+  control: the comparison stops being padded with regions no scenario references.
+
+      python3 scripts/run_golden_tests.py --context-mode wave \
+          --wave-areas ottawa,durham,waterloo,london,niagara,toronto --out arm_control.json
+      python3 scripts/run_golden_tests.py --context-mode sharded --out arm_wave.json
+
+  The area set is STAMPED into every result record as `wave_areas`, and `context_digest`
+  hashes the exact bytes. `diff_golden_arms.py` reads both: a control that does not hold
+  every area the treatment attaches is thinner than the treatment, which inverts what the
+  gate is measuring, and it says so rather than quietly comparing them.
 
 The two arms must differ in NOTHING but the context. Same model, same max_tokens, same
 thinking mode, same scenarios, same assertions; the stamped config inside the results file
@@ -80,7 +104,9 @@ CONTEXT_PATH = ROOT / "alpha_context_compact.txt"
 CORE_PATH = ROOT / "alpha_context_core.txt"
 RESULTS_PATH = ROOT / "golden_test_results.json"
 
-CONTEXT_MODE = "full"  # "full" | "sharded" — see the module docstring
+CONTEXT_MODE = "full"     # "full" | "sharded" | "wave" — see the module docstring
+CONTEXT_MODES = ("full", "sharded", "wave")
+WAVE_AREAS = []           # the wave control arm's area set; empty in every other mode
 
 # Kept in lockstep with web/app/api/chat/route.ts (same model, same max tokens,
 # same thinking mode) — the clean-eval rule: grade the exact configuration that
@@ -128,10 +154,21 @@ def slice_text(area: str) -> str:
     return _slice_cache[area]
 
 
+def wave_context() -> str:
+    """The wave control arm's single block: core plus every area under test, concatenated in
+    canonical slice order. Built once and cached — it is identical for every scenario, which
+    is the point: the control holds everything the wave's scenarios could touch, so the only
+    thing the treatment varies is which of it a given family actually reads."""
+    if "_" not in _slice_cache:
+        _slice_cache["_"] = "\n".join([_read(CORE_PATH)] + [slice_text(a) for a in WAVE_AREAS])
+    return _slice_cache["_"]
+
+
 def cached_system(areas=()):
     """The system prefix for one call, as the API's block list.
 
     full mode    one block: the whole compact artifact.
+    wave mode    one block: core + every area under test (the wave control arm).
     sharded mode the core block plus one block per attached slice, in canonical order.
 
     A cache_control breakpoint goes on the FIRST block and on the LAST — the same two
@@ -143,6 +180,9 @@ def cached_system(areas=()):
     """
     if CONTEXT_MODE == "full":
         return [{"type": "text", "text": _read(CONTEXT_PATH),
+                 "cache_control": {"type": "ephemeral"}}]
+    if CONTEXT_MODE == "wave":
+        return [{"type": "text", "text": wave_context(),
                  "cache_control": {"type": "ephemeral"}}]
 
     blocks = [{"type": "text", "text": _read(CORE_PATH)}]
@@ -175,6 +215,8 @@ def context_digest(areas=()) -> str:
         h = hashlib.sha256()
         if CONTEXT_MODE == "full":
             h.update(_read(CONTEXT_PATH).encode("utf-8"))
+        elif CONTEXT_MODE == "wave":
+            h.update(wave_context().encode("utf-8"))
         else:
             h.update(_read(CORE_PATH).encode("utf-8"))
             for a in areas:
@@ -191,6 +233,10 @@ def scenario_areas(sc: dict, history=()) -> list:
     a live turn (recomputed from the whole history, never accumulated in a variable)."""
     if CONTEXT_MODE == "full":
         return []
+    if CONTEXT_MODE == "wave":
+        # Every call in the control arm serves the same bytes: core + the whole wave. The
+        # record says what was SERVED, not what a matcher would have picked.
+        return list(WAVE_AREAS)
     area = sc.get("area")
     if area == "auto":
         return locale_match.detect_areas(list(history))
@@ -225,13 +271,15 @@ def first_user_message(scenario: dict, query: str) -> str:
 
 def parse_args(argv):
     """Minimal flag parsing: --ids 3,16  --out path.json  --model ID  --max-tokens N
-    --thinking adaptive|disabled  --context-mode full|sharded  --observe-wire"""
+    --thinking adaptive|disabled  --context-mode full|sharded|wave
+    --wave-areas slug,slug,...  --observe-wire"""
     ids = None
     out = None
     model = None
     max_tokens = None
     thinking = None
     context_mode = None
+    wave_areas = None
     observe_wire = False
     i = 0
     while i < len(argv):
@@ -241,6 +289,12 @@ def parse_args(argv):
             i += 2
         elif a.startswith("--context-mode="):
             context_mode = a.split("=", 1)[1]
+            i += 1
+        elif a == "--wave-areas" and i + 1 < len(argv):
+            wave_areas = argv[i + 1]
+            i += 2
+        elif a.startswith("--wave-areas="):
+            wave_areas = a.split("=", 1)[1]
             i += 1
         elif a == "--observe-wire":
             observe_wire = True
@@ -278,7 +332,7 @@ def parse_args(argv):
         else:
             sys.stderr.write(f"WARNING: ignoring unrecognized arg: {a}\n")
             i += 1
-    return ids, out, model, max_tokens, thinking, context_mode, observe_wire
+    return ids, out, model, max_tokens, thinking, context_mode, wave_areas, observe_wire
 
 
 def run_single(client, sc):
@@ -306,6 +360,7 @@ def run_single(client, sc):
         **u, "stop_reason": response.stop_reason,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
         "context_mode": CONTEXT_MODE, "areas": areas,
+        "wave_areas": list(WAVE_AREAS),
         "context_digest": context_digest(areas),
     }
 
@@ -355,6 +410,7 @@ def run_multi(client, sc):
         "cache_read_input_tokens": total_cr, "cache_creation_input_tokens": total_cw,
         "model": MODEL, "thinking": THINKING, "max_tokens": MAX_TOKENS,
         "context_mode": CONTEXT_MODE, "areas": turn_areas[-1] if turn_areas else [],
+        "wave_areas": list(WAVE_AREAS),
         "context_digest": context_digest(turn_areas[-1] if turn_areas else []),
     }
 
@@ -410,8 +466,8 @@ def observe_wire_probe(scenarios):
 
 
 def main():
-    global MODEL, MAX_TOKENS, THINKING, CONTEXT_MODE
-    ids, out, model, max_tokens, thinking, context_mode, observe_wire = parse_args(sys.argv[1:])
+    global MODEL, MAX_TOKENS, THINKING, CONTEXT_MODE, WAVE_AREAS
+    ids, out, model, max_tokens, thinking, context_mode, wave_areas, observe_wire = parse_args(sys.argv[1:])
     if model is not None:
         MODEL = model
     if max_tokens is not None:
@@ -422,10 +478,30 @@ def main():
             sys.exit(1)
         THINKING = thinking
     if context_mode is not None:
-        if context_mode not in ("full", "sharded"):
-            sys.stderr.write(f"ERROR: --context-mode must be 'full' or 'sharded', got {context_mode!r}\n")
+        if context_mode not in CONTEXT_MODES:
+            sys.stderr.write(f"ERROR: --context-mode must be one of {CONTEXT_MODES}, "
+                             f"got {context_mode!r}\n")
             sys.exit(1)
         CONTEXT_MODE = context_mode
+    if wave_areas is not None:
+        WAVE_AREAS = [s.strip() for s in wave_areas.split(",") if s.strip()]
+    if CONTEXT_MODE == "wave":
+        # A wave control arm with no areas is just the core, which is not a control for
+        # anything — and an unbuilt slice must fail here, not halfway through a paid run.
+        if not WAVE_AREAS:
+            sys.stderr.write("ERROR: --context-mode wave needs --wave-areas slug,slug,... "
+                             "(the areas under test, plus this wave's retro area)\n")
+            sys.exit(1)
+        known = locale_match._load()["area_slugs"]
+        unknown = [a for a in WAVE_AREAS if a not in known]
+        if unknown:
+            sys.stderr.write(f"ERROR: unknown area slug(s) {unknown}. Built areas: {known}\n")
+            sys.exit(1)
+        WAVE_AREAS = [a for a in known if a in WAVE_AREAS]     # canonical slice order
+    elif WAVE_AREAS:
+        sys.stderr.write(f"ERROR: --wave-areas is only meaningful with --context-mode wave "
+                         f"(got mode {CONTEXT_MODE!r})\n")
+        sys.exit(1)
 
     scenarios = SCENARIOS
     results_path = RESULTS_PATH
@@ -460,6 +536,10 @@ def main():
     if CONTEXT_MODE == "full":
         sys.stderr.write(
             f"Context mode FULL — alpha_context_compact.txt, {len(_read(CONTEXT_PATH)):,} chars\n")
+    elif CONTEXT_MODE == "wave":
+        sys.stderr.write(
+            f"Context mode WAVE (control arm) — core + {len(WAVE_AREAS)} area(s) "
+            f"[{','.join(WAVE_AREAS)}] as ONE block, {len(wave_context()):,} chars\n")
     else:
         core_chars = len(_read(CORE_PATH))
         sys.stderr.write(
