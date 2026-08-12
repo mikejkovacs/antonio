@@ -361,9 +361,18 @@ gate anyway, so there is nothing to gain from a separate $2–5 run).
 **Freshness corrections the run produced against LIVE rows:** Burlington's rec fee assistance widened to
 LICO+25% with two-year approvals; `prog_milton_access_plus`'s explicit "re-verify the fare" is **resolved**
 (conventional fare, cash $4.25 from 2026-01-02, SPLIT covers 100% for eligible Milton residents);
-**CWSDS emptied five group homes in Oct 2025 and was struck Nov 2025 – Mar 2026**, with a broader Ontario
-community-services strike still running on 2026-08-10 — capacity behind several shipped rows cannot be
-assumed; **United Way Halton & Hamilton dissolved 2026-04-01**.
+**United Way Halton & Hamilton dissolved 2026-04-01** (permanent — the body no longer exists under that name).
+
+**OWNER RULING (2026-08-12) — labour disruption does NOT go into rows.** The run also surfaced real turmoil
+(CWSDS emptied five group homes Oct 2025 and was struck Nov 2025 – Mar 2026; a province-wide community-services
+strike was still running on 2026-08-10; Community Living Oakville was in a legal strike position in May).
+**Layer 1 records the persistent state of the landscape — the agency exists.** Do not withhold a row,
+downgrade confidence, or hedge prose because of a strike; a caregiver reading that row in 2027 would be told
+about a dispute that ended a year earlier. **The dividing line is permanence, not severity:** a dissolution,
+closure or rename is corrected now; a strike or a paused intake is not a row edit; an **ambiguous-but-dated**
+event like the group-home consolidation is carried as a **refresh trigger** for E2 to re-verify, and the rows
+change only if it has not reversed by then. Full statement: `notes/dossiers/halton.md` §7c-bis. **Every wave
+inherits this.**
 
 **Also fixed on main:** the shard-reconstruction negative tests could pass *vacuously* — the "stranger slice"
 was only required to be foreign to the multi-area fixture, so when it landed on the single-area row's own

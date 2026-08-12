@@ -282,6 +282,15 @@ the York omission. A **local row add no longer touches any hand-written prose at
 2. Identify the **overlapping service regions** the municipality belongs to (developmental-services office, home-care region, children's-treatment catchment, school boards, etc.). These are *not* derivable from the municipality name — look each up.
    - **⚠ A service geography can SUBDIVIDE between the lower-tier cities of one region.** Don't assume all of a two-tier region shares every overlapping boundary. In **Peel**, home care splits: Mississauga → Ontario Health atHome *Mississauga Halton*, while Brampton + Caledon → *Central West*. Capture the home-care (and any other split) region **per lower-tier city**, not once for the region.
 3. Capture **former-municipality / neighbourhood aliases** (names families still use — e.g. "Ancaster" → Hamilton; "Streetsville"/"Port Credit" → Mississauga; "Bolton" → Caledon). In a two-tier region, aliases resolve to the **lower-tier city**, which then resolves to the region (principle §2.10).
+   - **⚠ ALIASES ARE THE UNGUARDED PART OF PHASE A — source every set (E0c).** The validator checks the
+     municipality name, its designation and its service area against the MMAH snapshot, so those three
+     cannot be got wrong silently. **It checks nothing about aliases.** In the blind Halton run every alias
+     set came back correct, but one town's came back **unsourced** — the agent listed the neighbourhood names
+     and flagged, correctly, that it could not verify them against a municipal page. That flag is the
+     behaviour to want, and the gap it names is the one to close: **record a source per alias set in the
+     dossier** (town history page, amalgamation record, planning-community list), and treat an unsourced set
+     as a finding to chase, not a set to ship. An alias nobody can source is how a family's own neighbourhood
+     name silently fails to reach their slice.
 4. Create the geography entry/entries:
    - **Single-tier area → ONE crosswalk row** (Hamilton).
    - **Two-tier region → ONE crosswalk row PER LOWER-TIER MUNICIPALITY** (Peel = 3 rows: Mississauga, Brampton, Caledon). Each row shares the region-level fields (`upper_tier`/`cmsm` = the region; DSO, CTC, school boards) but carries that city's own `former_municipalities`, its conventional-transit/recreation reality, and any **per-city** subdivided geography (e.g. `oh_athome_region`). Put the **human-readable bridge** ("the Region of Peel, which Mississauga is part of") in each row — the *derived* bridge now renders per slice for free (Appendix A, compact-survival caveat).
@@ -472,6 +481,15 @@ because at 41 areas an optional step is an omitted one.
 2. **Apply the disability-relevance scope gate (do this first, before the quality bar).** Is the candidate disability-specific or clearly disability-relevant (principle §2.12)? A generic low-income program with no disability hook does not ship as a row — if it only matters for routing, capture it as interaction knowledge. This gate is about *relevance*; the six-test bar below is about *trustworthiness* — both must pass.
 3. **Apply the six-test quality bar** (all six; see §5 Definition of Done). Anything that can't clear it ships at `low` confidence — which means **it does not ship**.
 4. **Grade confidence** (`high` / `medium` / `low`) per §5.
+   - **⚠ Grade the ENTITY, not the news cycle (owner ruling 2026-08-12, session E0c).** Layer 1 records the
+     **persistent state of the landscape**. A strike, a staffing shortage, a paused intake or a closed
+     waitlist is a *temporary* impact on a body that still exists — **do not withhold the row, downgrade its
+     confidence, or hedge its prose because of one.** A caregiver reading that hedge two years later is being
+     told about a dispute that ended long ago. **The dividing line is permanence, not severity:** a
+     dissolution, closure, merger or rename is corrected in the data now; a temporary disruption is not a row
+     edit at all; and an **ambiguous-but-dated** event — one that may prove permanent or may reverse — is
+     recorded in the dossier with its date as a **refresh trigger** for §8 to re-verify, changing the rows
+     only if it has not reversed by then. E0c's worked example is in `notes/dossiers/halton.md` §7c-bis.
 5. **⚠ SHARDING — ONE service area per local program row.** A `local_on` program's `serves_municipalities`
    must resolve to **exactly one** covered service area. Zero (a municipality we haven't onboarded, or a
    separated city missing from the map in Phase A) and more than one (a genuinely bi-regional program) both

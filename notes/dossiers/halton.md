@@ -297,12 +297,37 @@ Centre** · the **ODSP Burlington office** — the only one for all four municip
 - `prog_milton_access_plus` — the live row says *"Fare not published on the program page — re-verify."*
   **Resolved:** the fare is the conventional Milton Transit fare, **cash $4.25 effective 2026-01-02**, and
   **SPLIT covers 100% for eligible Milton residents since 2025.**
-- `loc_cwsds_passport` — **CWSDS emptied five group homes in October 2025** and was struck 2025-11-19 →
-  2026-03-18 (a resident died; another was assaulted). A broader Ontario community-services strike was still
-  running on 2026-08-10, and **Community Living Oakville was in a legal strike position on 2026-05-23.**
-  Capacity behind several shipped rows cannot be assumed.
 - Any row citing **United Way Halton & Hamilton** is stale — it dissolved into United Way Golden Horseshoe
-  on 2026-04-01.
+  on 2026-04-01. This is a **permanent** change: the body no longer exists under that name.
+
+### 7c-bis. Labour disruption and service turmoil — DO NOT bake this into rows (owner ruling, 2026-08-12)
+
+The run surfaced real operational turmoil at Halton agencies: CWSDS emptied five group homes in October 2025
+with no announced return date as of March 2026, and was struck 2025-11-19 → 2026-03-18 (a resident died,
+another was assaulted); a broader Ontario community-services strike was still running on 2026-08-10; and
+Community Living Oakville was in a legal strike position on 2026-05-23.
+
+**None of this belongs in a row.** Layer 1 records the **persistent state of the landscape** — the agency
+exists, delivers this service, at this address, on this phone. A strike is a temporary impact on an
+organisation that still exists, and writing "capacity may be impaired" into a row means a caregiver reading
+it in 2027 is told about a dispute that ended a year earlier. **Do not withhold a row, downgrade its
+confidence, or hedge its prose because of a labour disruption.**
+
+**The dividing line is permanence, not severity:**
+- **Permanent → correct the data now.** United Way Halton & Hamilton dissolved (2026-04-01) · E-Z Taxi
+  closed (2026-06-30) · respiteservices.com ceased operating (2025-04-01) · Christian Horizons renamed to
+  Karis · Nelson Youth Centres merged into ROCK · Learning Disabilities Association of Halton is now the
+  Centre for Diverse Learners.
+- **Temporary → not a row edit.** Strikes, staffing shortages, a paused intake, a waitlist that closed
+  this quarter.
+- **Ambiguous-but-dated → a refresh trigger, not a row edit.** The CWSDS group-home consolidation is the
+  live example: it may prove permanent or may reverse. It is carried here, with its date, so **E2's refresh
+  method picks it up on the next pass and re-verifies** — which is the mechanism the freshness commitment
+  already exists for. If the homes have not reopened by then, *that* is when the rows change.
+
+**Why this matters beyond Halton:** at 47 areas, a run that hedges every row touched by a current dispute
+produces a landscape that reads as uncertain everywhere and is stale within months. The refresh path is the
+right instrument for time-varying facts; the onboarding path is for what is durably true.
 
 ### 7d. Verified whole-community absences (each a grid disposition, not a blank)
 No equipment loan cupboard anywhere in Halton (reached independently by two modalities; twelve commercial
