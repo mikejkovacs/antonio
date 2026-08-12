@@ -153,10 +153,13 @@ $0 with the call 401ing after. And Vercel **preview** URLs sit behind Vercel SSO
 
 ## Pricing
 
-Sonnet 5 **$2/$10 intro through 2026-08-31**, then **$3/$15**. Opus 4.8 was $5/$25. Per-turn served cost:
-warm **$0.083**, cold **$0.91** (Opus: $0.205 / $2.24). After intro pricing the advantage moves from
-~0.40× to ~0.60× — still a clear win. `scripts/run_golden_tests.py` holds a per-model `PRICING` table;
-it previously hardcoded Opus rates and overstated every Sonnet run ~2×.
+Sonnet 5 **$2/$10 — PERMANENT** (Anthropic announcement 2026-08-12: the introductory rate is now the
+standard rate; the $3/$15 step-up previously set for 2026-09-01 no longer applies). Opus 4.8 was $5/$25.
+Per-turn served cost: warm **$0.083**, cold **$0.91** (Opus: $0.205 / $2.24) — the ~0.40× advantage over
+Opus is now permanent, and **every dollar figure measured during the swap/sharding arcs stays valid as-is**
+(they were all captured at $2/$10). Retire any planning caveat of the form "×1.5 after 8/31" / "settles
+~0.75×". `scripts/run_golden_tests.py` holds a per-model `PRICING` table; it previously hardcoded Opus
+rates and overstated every Sonnet run ~2×.
 
 ## Historical comparability
 
