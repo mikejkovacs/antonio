@@ -111,16 +111,24 @@ currency here. Rationale, and it is evidence-based rather than cautious: **Halto
 three passes before E0c and still yielded ~40 gaps.** Depth is what produces the value; the measured false
 absences show what thinning it costs.
 
-**Free savings taken regardless** (no quality risk, none of them changes what gets looked at):
-1. **Fan-out bounded** — runbook v1.10. Unobserved agent-spawned sub-hunts were 25% of the run.
-2. **Orchestrator stops hoarding** — work from persisted findings files rather than holding every report in
-   context. The orchestrator's own quarter is mostly re-sent context.
-3. **Report caps** — the hunt records ran long and can lose a third without losing a fact.
-4. **The national/provincial funder register built ONCE**, province-wide, instead of per area (~10%; see the
-   E0c DONE record for why this is only the genuinely invariant slice and not the whole funding modality).
+**⚠ NOTHING ABOUT THE GO-FORWARD METHOD IS CHANGED ON THIS EVIDENCE.** The numbers above are a measurement,
+not a mandate. Four cost levers are **PROPOSED and UNVALIDATED** — they are listed here so E0d can test them,
+NOT so a wave can adopt them:
 
-**Open and being measured (session E0d):** whether the finder agents can run on a cheaper model without
-losing discovery. **Not assumed either way** — the block below says how it is decided.
+1. **Bound the agent fan-out.** Tempting (25% of the run, unobserved) — but the one thing it demonstrably did
+   was find a community foundation's disability endowment that nothing else reached. **Capping it is a
+   hypothesis, not a saving.** What E0c *does* justify unconditionally is **declaration** — a finder reports
+   what it spawned and what came back — because that costs nothing and is what lets a later wave decide the
+   cap on evidence instead of instinct. That, and only that, is in runbook v1.9.
+2. **Orchestrator works from persisted findings files** rather than holding every report in context.
+3. **Report caps** — the hunt records ran long.
+4. **The national/provincial funder register built ONCE**, province-wide, instead of per area (~10% — and
+   ONLY that genuinely invariant slice: the local-funder sweep must stay per-area, because local chapters,
+   their actual offers, and the *absences* are area-specific facts a province-wide pass cannot produce. See
+   the E0c DONE record; an earlier, broader version of this idea was wrong and was withdrawn).
+
+**Every one of those is a candidate for E0d to measure. W1 runs the E0c method until something is measured
+to be as good.** The one decision already taken is the owner's: **pace the cost, do not cut the depth.**
 
 ---
 
@@ -518,9 +526,13 @@ overlap with the gap finds.**
 4. **Critic stays on Fable** — it was **1.5%** of E0c's cost and produced 7 of the run's new findings. It is
    the last thing to downgrade and there is nothing to gain by testing it.
 5. **Orchestrator stays Opus**, so the honest claim is *cheap finders under an expensive orchestrator*.
-6. **Fan-out per runbook v1.10** — ≤2 sub-agents, one level deep, distinct source class, declared and
-   reported, **model named explicitly in the brief** (a sub-agent may inherit the *session* model rather than
-   its parent's, so unstated it would silently run Opus and invalidate the arm).
+6. **Fan-out — this arm is where the cap is TESTED, not assumed.** Brief the finders with ≤2 sub-agents, one
+   level deep, distinct source class, declared and reported. **Model named explicitly** (a sub-agent may
+   inherit the *session* model rather than its parent's, so unstated it would silently run Opus and
+   invalidate the arm). Note the confound this creates and report it honestly: **this arm changes the model
+   AND bounds the fan-out at once.** If it under-performs, the close-out must say which is the suspect and
+   propose how to separate them — the cheapest separation is a third arm with the current model and bounded
+   fan-out, run only if the result is ambiguous.
 7. Capture per-agent tokens and tool calls, and verify from the transcripts afterwards that every agent
    actually ran on the intended model.
 

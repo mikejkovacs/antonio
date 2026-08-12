@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.10 (2026-08-12 — E0c: the blind Halton validation. **Measured row recovery 100% (25/25).** Three modalities added to Phase B, the stopping rule tightened, the fetch-only false absence made a named failure mode, and **agent fan-out bounded after it was measured at a quarter of the run's cost**)
+**Version:** 1.9 (2026-08-12 — E0c: the blind Halton validation. **Measured row recovery 100% (25/25).** Three modalities added to Phase B, the stopping rule tightened, and the fetch-only false absence made a named failure mode)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -13,13 +13,6 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
-- **v1.10 (2026-08-12)** — **fan-out bounded (E0c cost analysis).** Reading the session transcripts showed
-  that **10 of the 25 agents were never launched by the executor** — finders spawned their own sub-hunts, two
-  of those spawned helpers in turn, and the tree ran three levels deep unobserved. That accounted for **25%
-  of the run's cost** with very uneven yield. Phase B now caps fan-out at **two sub-agents, one level deep**,
-  each covering a genuinely distinct source class, **declared and reported by the parent** so its yield can
-  be attributed, **with the model named explicitly** — a sub-agent may inherit the *session* model rather
-  than its parent's, so a cheap agent can silently spawn expensive helpers.
 - **v1.9 (2026-08-12)** — **what the blind Halton validation changed (session E0c).** Recovery was perfect;
   the *sweep* was not, and four fixes follow from that. (1) **Three modalities added to Phase B** —
   **agency snowball** (organisations list each other; the small ones appear only on a bigger one's resource
@@ -378,24 +371,23 @@ The modalities, each a genuinely different way of finding the same landscape —
 | **Provincial programme → local delivery agent** *(added by E0c)* | for each provincial/federal programme with a named local agent, ask *who runs this here, at what address, on what phone*. This produced an entire layer seven other modalities missed — lead-agency designations, the ODSP-Employment-Supports provider list from provincial open data, ADP authorizers. **Where the answer is "administered centrally, no local agent", that is a real answer and gets recorded** |
 | **Local news + council/staff reports** *(added by E0c)* | the only modality that sees what is **new, ending, or just changed** — and the only one that resolved whether a programme with a dead public page was still running. A staff report states a programme's rules and uptake more precisely than its public page. The service manager's **grant-recipient list is itself a programme index** |
 
-**⚠ BOUND THE FAN-OUT — finder agents spawn their own helpers, and unbounded that is a quarter of the bill
-(measured, E0c).** Of the 25 agents that ran in the Halton validation, **10 were never launched by the
-executor** — finders hired their own sub-hunts, and two of *those* hired helpers in turn, so the tree ran
-three levels deep with no visibility into the bottom two. That fan-out cost **25% of the session** and its
-yield was wildly uneven: one self-spawned sub-hunt found a community foundation's disability-earmarked
-housing endowment, while three others found roughly one row between them.
+**⚠ FAN-OUT IS REAL, LARGE AND CURRENTLY UNMEASURED — observe it before you bound it.** Of the 25 agents
+that ran in the E0c Halton validation, **10 were never launched by the executor**: finders hired their own
+sub-hunts, two of *those* hired helpers in turn, and the tree ran three levels deep with no visibility into
+the bottom two. That fan-out was **25% of the run's cost**, and its yield was uneven in both directions — one
+self-spawned sub-hunt found a community foundation's disability-earmarked housing endowment that nothing else
+reached, while three others found roughly one row between them.
 
-**So bound it, don't ban it** — banning would have cost real findings. Every finder brief carries:
-1. **Count** — at most **two** sub-agents.
-2. **Depth — one level only.** Your sub-agents may not spawn their own. This single rule removes the
-   uncontrolled part while keeping the value.
-3. **Distinctness** — a sub-agent must cover a genuinely different *source class* the parent cannot reach
-   itself, not simply more searching of the same kind.
-4. **Declaration** — the parent **reports what it spawned, with what brief, and what each returned.** This is
-   what makes fan-out yield measurable; in E0c the executor could price it but could not attribute it.
-5. **Model, stated explicitly** — never rely on inheritance. A sub-agent may inherit the *session* model
-   rather than its parent's, so an agent deliberately run on a cheaper tier can silently spawn helpers on the
-   expensive one. Name the model in the brief and verify afterwards from the transcripts.
+**Do NOT infer from that that fan-out should be capped.** It has not been measured against a bounded arm, and
+the one thing it demonstrably did was find something a narrower sweep would have missed. What is certain is
+only that it is currently **invisible** — cost attributable, findings not.
+
+**So the requirement here is DECLARATION, not restriction:** a finder that spawns helpers must report **what
+it spawned, with what brief, and what each returned**, and must **name the model explicitly** rather than
+relying on inheritance (a sub-agent may inherit the *session* model rather than its parent's, so an agent run
+on a cheaper tier can silently spawn helpers on the expensive one). Declaration costs nothing and loses
+nothing; it is what makes the next wave able to decide the cap on evidence. **Whether to cap, and at what
+depth, is open — session E0d carries it.**
 
 **A flat curve from pass 1 is a finding about the sweep, not about the area.** Three passes that each surface
 nothing, in an area with 60,000 people and a recreation department, means the modality set was too narrow.
