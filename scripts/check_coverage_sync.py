@@ -44,14 +44,14 @@ def rows(name): return list(csv.DictReader(open(p("data", name), encoding="utf-8
 _PREFIXES = ["Regional Municipality of ", "Region of ", "County of ",
              "District Municipality of ", "United Counties of ", "City of ", "Town of "]
 def _area_token(geo_row):
-    """Short, searchable area token: single-tier -> municipality; lower-tier -> upper_tier minus prefix."""
-    if geo_row["municipality_type"] == "single_tier":
-        return geo_row["municipality"]
-    ut = geo_row["upper_tier"]
+    """Short, searchable area token: the row's SERVICE AREA minus any prefix. Reads the
+    `service_area` column rather than inferring the area from the municipal tier — an
+    inference that misfiles 193 of Ontario's 444 municipalities (`shard_classify` docstring)."""
+    sa = geo_row["service_area"]
     for pre in _PREFIXES:
-        if ut.startswith(pre):
-            return ut[len(pre):].strip()
-    return ut.strip()
+        if sa.startswith(pre):
+            return sa[len(pre):].strip()
+    return sa.strip()
 
 def compute():
     geo = rows("geography_crosswalk.csv")

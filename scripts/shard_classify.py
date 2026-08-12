@@ -21,11 +21,11 @@ surface, so it lives in one place, is derived from the data (never hand-listed),
 and is enforced by the validator rather than by reading the renderer.
 
 THE RULES (mechanical):
-  service area   a municipality's SERVICE-SYSTEM area: upper_tier for a lower-tier
-                 municipality, itself for a single-tier one. The separated cities
-                 Barrie and Orillia are municipally single-tier but the County of
-                 Simcoe is their Service System Manager, so they group into the
-                 Simcoe service area (see SEPARATED_CITY_SERVICE_AREA).
+  service area   READ from the crosswalk's own `service_area` column. It is NOT derived
+                 from `upper_tier` — see WHY THE SERVICE AREA IS DATA below. The separated
+                 cities Barrie and Orillia are not crosswalk rows at all and reach the data
+                 only through programs.serves_municipalities, so they keep a hand map
+                 (SEPARATED_CITY_SERVICE_AREA).
   program        jurisdiction=local_on -> the service area of serves_municipalities;
                  federal / provincial_on -> core.
   local resource jurisdiction=provincial_on -> {core}. local_on -> EVERY covered
@@ -73,6 +73,27 @@ above is deliberately NOT changed with it):
   Interactions did NOT change. A cross-area interaction is a *rule*, not a body: it
   is province-wide in substance and must reach families in areas we have not
   onboarded, so it stays in core behind UNIVERSAL_INTERACTION_ALLOWLIST.
+
+WHY THE SERVICE AREA IS DATA, NOT A DERIVATION (2026-08-12, session E0c):
+
+  Until now a municipality's area was INFERRED — single-tier meant "its own area",
+  otherwise "whatever its upper tier is". That is right for all six areas covered at
+  the time and WRONG for 26 of Ontario's 47. Measured against the MMAH snapshot:
+
+    - 153 single-tier municipalities whose Service System Manager is NOT themselves.
+      Every municipality in the nine northern DSSABs is single-tier, so the inference
+      would have created 153 one-municipality "areas" instead of 9 district slices.
+    - 40 lower-tier municipalities whose upper tier is NOT the SSM. Middlesex County's
+      towns are served by the City of London; Essex by Windsor, Elgin by St. Thomas,
+      Perth by Stratford, Frontenac by Kingston, SD&G by Cornwall, Brant by Brantford,
+      Haliburton by Kawartha Lakes, Prince Edward by Lennox & Addington, Haldimand by
+      Norfolk.
+
+  193 municipalities in total. Wave 1 hits it immediately through London/Middlesex.
+  Nothing about the inference could have been patched into correctness: who serves whom
+  is a fact about Ontario's service system, not a fact about its municipal tiers, and
+  the two are only accidentally aligned. So it is now a column, seeded from the MMAH
+  snapshot and checked against it on every commit by `validate_data.py`.
 
 Areas are keyed by SLUG (hamilton, toronto, peel, halton, york, simcoe) — the same
 token used in `alpha_context_slice_<slug>.txt` and, from Session 3, by the locale
@@ -152,21 +173,33 @@ def area_groups() -> list:
     (the York-omission / Simcoe-sync class of bug). Returns ordered dicts:
       {'slug': 'peel', 'short': 'Peel', 'full': 'Region of Peel',
        'kind': 'single'|'lower', 'municipalities': [...]}
-    single-tier areas first (file order), then lower-tier regions (file order), each region
-    carrying its lower-tier municipalities in file order, plus any separated cities that group
-    into it for service delivery ('separated' — Barrie/Orillia under Simcoe)."""
-    singles, regions, idx = [], [], {}
+    single-municipality areas first (file order), then multi-municipality areas (file order),
+    each carrying its municipalities in file order, plus any separated cities that group into
+    it for service delivery ('separated' — Barrie/Orillia under Simcoe).
+
+    Grouping is by the `service_area` COLUMN, so an area whose members are not all the same
+    municipal tier holds together: the City of London serves itself (single-tier) AND
+    Middlesex County's lower-tier towns, and they are one slice because they are one service
+    system. `kind` is then a fact about the AREA rather than about any one row — 'single' only
+    when the area is exactly one single-tier municipality that manages itself, which is what
+    the renderer's "delivers both tiers itself" lead-in actually asserts."""
+    order, members = [], {}
     for r in load("geography_crosswalk"):
-        if r["municipality_type"] == "single_tier":
-            singles.append({"slug": slug_of(r["municipality"]), "short": r["municipality"],
-                            "full": r["municipality"], "kind": "single", "municipalities": []})
-        else:
-            full = r["upper_tier"]
-            if full not in idx:
-                idx[full] = len(regions)
-                regions.append({"slug": slug_of(full), "short": short_name(full), "full": full,
-                                "kind": "lower", "municipalities": []})
-            regions[idx[full]]["municipalities"].append(r["municipality"])
+        full = r["service_area"]
+        if full not in members:
+            order.append(full)
+            members[full] = []
+        members[full].append(r)
+
+    singles, regions = [], []
+    for full in order:
+        rows = members[full]
+        alone = (len(rows) == 1 and rows[0]["municipality_type"] == "single_tier"
+                 and rows[0]["municipality"] == full)
+        (singles if alone else regions).append({
+            "slug": slug_of(full), "short": short_name(full), "full": full,
+            "kind": "single" if alone else "lower",
+            "municipalities": [] if alone else [r["municipality"] for r in rows]})
     groups = singles + regions
     for g in groups:
         g["separated"] = [city for city, area in SEPARATED_CITY_SERVICE_AREA.items()
@@ -183,11 +216,12 @@ def area_slugs() -> list:
 
 def municipality_area_map() -> dict:
     """municipality name -> area slug, for every municipality the local tier covers.
-    Derived from geography_crosswalk plus the separated-city grouping."""
+    Read from geography_crosswalk's `service_area` column plus the separated-city grouping —
+    NOT inferred from the municipal tier (see the module docstring: the inference misfiles
+    193 of Ontario's 444 municipalities)."""
     m = {}
     for r in load("geography_crosswalk"):
-        full = r["municipality"] if r["municipality_type"] == "single_tier" else r["upper_tier"]
-        m[r["municipality"]] = slug_of(full)
+        m[r["municipality"]] = slug_of(r["service_area"])
     for city, area in SEPARATED_CITY_SERVICE_AREA.items():
         m.setdefault(city, slug_of(area))
     return m

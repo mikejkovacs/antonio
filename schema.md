@@ -804,7 +804,9 @@ Resolves a municipality to its **non-coincident** overlapping service regions (a
 |---|---|---|---|
 | `municipality` | string | yes | Canonical municipality name (the `serves_municipalities` value) |
 | `municipality_type` | enum | yes | `single_tier` / `lower_tier` / `upper_tier` |
-| `upper_tier` | string | no | Upper-tier municipality, if any |
+| `designation` | enum | yes | MMAH's official designation — `City` / `Town` / `Township` / `Municipality` / `Village`. Consumed by `build_locale_matcher.municipality_forms()`, which builds the ONE qualified form the place actually has ("Town of Milton"). Validated against the MMAH snapshot. **Added 2026-08-12 (E0c):** without it the matcher invented all designations, so a Township of Hamilton in Northumberland generated "City of Hamilton" and would have taken the token from the city that is one. |
+| `upper_tier` | string | no | Upper-tier municipality, if any. Descriptive: it is the MUNICIPAL parent, and it is **not** what decides the slice. |
+| `service_area` | string | yes | The **Service System Manager's area** — the service-system parent, which decides which slice every row of this municipality's local tier renders into (`shard_classify.service_area_of()`). Same string for every municipality of one area. Validated against the MMAH snapshot. **Added 2026-08-12 (E0c):** it used to be inferred from `municipality_type`/`upper_tier`, which is right for the first six areas and wrong for 193 of Ontario's 444 municipalities (Middlesex is served by the City of London; every northern-DSSAB municipality is single-tier but managed by its district board). Who serves whom is not derivable from municipal tiers. |
 | `former_municipalities` | string | no | Pipe-separated pre-amalgamation names to match as aliases (e.g. Hamilton ⊇ Dundas, Ancaster, Stoney Creek, Flamborough, Glanbrook) |
 | `cmsm` | string | yes | Consolidated Municipal Service Manager / Service System Manager |
 | `dso_region` | string | yes | Developmental Services Ontario region (adult DD access) |

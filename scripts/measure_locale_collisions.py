@@ -81,20 +81,26 @@ def area_table(rows):
     return areas
 
 
-def designated_forms(name, designation, status):
-    """The forms a municipality would generate if the crosswalk carried its DESIGNATION.
+def legacy_forms(name, status):
+    """The PRE-E0c form generator, kept here verbatim so this measurement's "before" arm
+    stays reproducible after the fix shipped.
 
-    `build_locale_matcher.municipality_forms()` cannot know whether a lower-tier place is a
-    town or a township, so it emits all of them — which is why a Township of Hamilton in
-    Northumberland would generate "City of Hamilton" and collide with the actual city. With
-    the designation in hand there is exactly one qualified form, and the collision is only
-    on the BARE name, which is a genuine ambiguity rather than a manufactured one."""
-    if status == "Single Tier" or designation == "City":
-        return [name, f"City of {name}"] if designation == "City" else [name, f"{designation} of {name}"]
-    forms = [name, f"{designation} of {name}"]
-    if designation == "Township":
-        forms.append(f"{name} Township")
-    return forms
+    Until 2026-08-12 the crosswalk carried no designation, so `municipality_forms()` could
+    not know whether a lower-tier place was a town or a township and emitted all of them —
+    which is why a Township of Hamilton in Northumberland generated "City of Hamilton" and
+    collided with the actual city. This function is what that looked like; the live builder
+    now takes the real designation and `designated_forms()` below is what it does."""
+    if status == "Single Tier":
+        return [name, f"City of {name}"]
+    return [name, f"City of {name}", f"Town of {name}", f"Township of {name}",
+            f"Municipality of {name}", f"{name} Township"]
+
+
+def designated_forms(name, designation, status):
+    """The forms the LIVE builder generates now that the crosswalk carries the designation.
+    Delegates to it rather than restating the rule (`status` is unused and kept for the
+    call-site symmetry with `legacy_forms`)."""
+    return blm.municipality_forms(name, designation)
 
 
 def build_tokens(rows, active, use_designations=False):
@@ -137,8 +143,7 @@ def build_tokens(rows, active, use_designations=False):
             if use_designations:
                 forms = designated_forms(r["municipality"], r["designation"], r["municipal_status"])
             else:
-                forms = blm.municipality_forms(
-                    r["municipality"], "single" if r["municipal_status"] == "Single Tier" else "lower")
+                forms = legacy_forms(r["municipality"], r["municipal_status"])
             for form in forms:
                 add(form, slug, bare_name=r["municipality"] if form == r["municipality"] else None)
             own(r["municipality"], pop, "current")
@@ -193,36 +198,42 @@ def main():
 
     live = json.loads(LIVE_MATCHER.read_text(encoding="utf-8"))
 
-    # 1. the six today, as the projection models them — the apples-to-apples base
+    # ── the two HISTORICAL arms: the pre-E0c form generator, kept so E0b's recorded numbers
+    #    stay reproducible after the designation column shipped (2026-08-12). They are the
+    #    "before" of a decision already taken, not a description of the live matcher.
+    legacy_base_tokens, legacy_base_amb, _, _, _ = report(
+        rows, list(COVERED), "TODAY (6 areas) — HISTORICAL: pre-E0c invented forms",
+        total_pop=total_pop)
+    _, legacy_full_amb, _, _, _ = report(
+        rows, all_slugs, "FULL ONTARIO (47 areas) — HISTORICAL: pre-E0c invented forms",
+        total_pop=total_pop)
+
+    # ── the two SHIPPED arms: what the live builder does now that the crosswalk carries
+    #    each municipality's designation. These are the numbers a wave should be read against.
     base_tokens, base_amb, _, _, _ = report(
-        rows, list(COVERED), "TODAY (6 areas, projected name table)", total_pop=total_pop)
-
-    # 2. full Ontario
+        rows, list(COVERED), "TODAY (6 areas) — SHIPPED: designation-aware",
+        total_pop=total_pop, use_designations=True)
     full_tokens, full_amb, full_risky, owners, full_lost = report(
-        rows, all_slugs, "FULL ONTARIO (47 areas)", total_pop=total_pop)
-
-    # 3. full Ontario, if the crosswalk carried each municipality's DESIGNATION
-    d_tokens, d_amb, _, d_owners, d_lost = report(
-        rows, all_slugs, "FULL ONTARIO (47 areas), designation-aware forms",
+        rows, all_slugs, "FULL ONTARIO (47 areas) — SHIPPED: designation-aware",
         total_pop=total_pop, use_designations=True)
 
-    # 4. what breaks
+    # what breaks, against the SHIPPED generator
     lost_live = sorted(k for k in full_amb if k in live["tokens"])
     lost_proj = sorted(k for k in full_amb if k not in base_amb)
+    killed = sorted(set(legacy_full_amb) - set(full_amb))
     print(f"\n  LIVE tokens (from web/prompt/locale_matcher.json) that go ambiguous at 47 areas: "
           f"{len(lost_live)} of {len(live['tokens'])}")
     for k in lost_live:
-        fix = "" if k in d_amb else "   [fixed by designation-aware forms]"
         print(f"     {k:<28} live→{live['tokens'][k]:<10} claimed by "
-              f"{', '.join(full_amb[k])}   pop {owners[k]['current']:,}{fix}")
+              f"{', '.join(full_amb[k])}   pop {owners[k]['current']:,}")
+    print(f"  ({len(killed)} further collisions the designation column removed outright: "
+          f"{', '.join(killed)})")
 
     print(f"\n  ALL newly-ambiguous tokens at 47 areas ({len(lost_proj)}); `own` is the population "
           f"whose CURRENT place name this is:")
     for k in sorted(lost_proj, key=lambda k: -owners[k]["current"]):
         kind = "own  " if owners[k]["current"] else "alias"
-        fix = "  [gone with designations]" if k not in d_amb else ""
-        print(f"     {kind} {k:<30} {owners[k]['current']:>9,}  "
-              f"{', '.join(full_amb[k])}{fix}")
+        print(f"     {kind} {k:<30} {owners[k]['current']:>9,}  {', '.join(full_amb[k])}")
 
     if args.by_wave:
         print("\n" + "=" * 78)
@@ -233,7 +244,8 @@ def main():
         for i, w in enumerate(WAVES, 1):
             active += w
             t, amb, _, own_i, _ = report(
-                rows, active, f"after W{i} ({', '.join(w)})", total_pop=total_pop)
+                rows, active, f"after W{i} ({', '.join(w)})", total_pop=total_pop,
+                use_designations=True)
             broke = sorted(k for k in amb if k in prev_tokens)
             for k in broke:
                 print(f"       breaks {k:<26} was→{prev_tokens[k]:<18} now {', '.join(amb[k])}"
@@ -245,13 +257,13 @@ def main():
     if args.json:
         (ROOT / "scripts" / "fixtures" / "collision_measurement.json").write_text(
             json.dumps({"total_population": total_pop,
+                        "generator": "designation-aware (shipped 2026-08-12, session E0c)",
                         "tokens_6": len(base_tokens), "tokens_47": len(full_tokens),
                         "ambiguous_47": full_amb,
                         "own_population": {k: owners[k]["current"] for k in full_amb},
                         "live_tokens_lost": lost_live,
                         "population_losing_own_name_47": full_lost,
-                        "population_losing_own_name_47_with_designations": d_lost,
-                        "ambiguous_47_with_designations": d_amb},
+                        "ambiguous_47_legacy_generator": legacy_full_amb},
                        indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print("\nwrote scripts/fixtures/collision_measurement.json")
 

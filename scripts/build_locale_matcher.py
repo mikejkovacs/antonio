@@ -31,6 +31,8 @@ WHAT IS EXCLUDED, AND WHY IT IS EXCLUDED MECHANICALLY
      township and an Oakville neighbourhood). The rule is the guard; the examples are
      just the rows it happens to hit today. A new area that collides with an existing
      token silently *loses* the token rather than silently mis-routing it.
+     A token may be rescued from this rule ONLY by a declared entry in
+     AMBIGUOUS_TOKEN_RESOLUTIONS below — one reasoned line per token, never a heuristic.
   2. RISKY BARE FORM — a one-word alias that is a common English word, a common personal
      name, or a better-known place elsewhere ("Maple", "Scott", "Tottenham"). These would
      fire on ordinary caregiver prose. Shorter than 5 characters is handled mechanically
@@ -107,6 +109,27 @@ RISKY_BARE_ALIASES = {
 }
 
 
+# Tokens that two covered areas both claim, and which we nonetheless keep — resolved to ONE
+# area by an explicit, reasoned decision. This is the owner-decided escape hatch on
+# drop-on-ambiguity (2026-08-12, session E0b): the default stays "drop", because a false
+# attach is worse than a miss, but a token whose two claimants are wildly unequal — a city of
+# 569,353 against a township of 11,059 that shares its name — should not cost the city its own
+# name. Rules:
+#   - one entry per token, each carrying the reason and the loser, in writing;
+#   - the losing area must still be reachable by another form the family would plausibly
+#     write, and the entry has to say which;
+#   - NEVER add an entry to make a validator quiet. It is a statement about which family is
+#     more likely to have typed the word.
+# Empty today. The first entry is Wave 4's, when Northumberland's Township of Hamilton
+# collides with the City of Hamilton (measured: the only 2 of 406 live tokens the whole
+# 41-area expansion breaks — `notes/ontario_wave_manifest.md`).
+AMBIGUOUS_TOKEN_RESOLUTIONS: dict = {
+    # "hamilton": ("hamilton", "City of Hamilton 569,353 vs Township of Hamilton 11,059; "
+    #              "the township stays reachable as 'Hamilton Township' and 'Township of "
+    #              "Hamilton', which is how Northumberland residents write it"),
+}
+
+
 def normalize(text: str) -> str:
     """Fold a token or a haystack into the matcher's comparison form: lowercase, no
     apostrophes ("Jackson's Point" == "Jacksons Point"), hyphens and dashes as spaces
@@ -118,16 +141,24 @@ def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
-def municipality_forms(name: str, kind: str) -> list:
-    """The written forms of a municipality name. Single-tier areas are cities, so they get
-    only the "City of" form — deliberately NOT "Hamilton Township", which is a real and
-    different place in Northumberland County. Lower-tier municipalities get the full set
-    because the designation (town vs township) is not in the crosswalk, and a form nobody
-    uses costs nothing while a missing one costs a locale."""
-    if kind == "single":
-        return [name, f"City of {name}"]
-    return [name, f"City of {name}", f"Town of {name}", f"Township of {name}",
-            f"Municipality of {name}", f"{name} Township"]
+def municipality_forms(name: str, designation: str) -> list:
+    """The written forms of a municipality name, from its REAL designation.
+
+    Until 2026-08-12 the crosswalk did not carry the designation, so a lower-tier place got
+    all six forms — "City of Milton", "Township of Milton", "Municipality of Milton" — on the
+    reasoning that a form nobody uses costs nothing. At 47 areas it costs plenty: a form
+    nobody uses still COLLIDES. Ontario has a Township of Hamilton in Northumberland, and
+    generating "City of Hamilton" for it would have taken that token away from the city of
+    569,353 people that actually is one. Measured province-wide, inventing designations
+    manufactured 6 of 26 collisions out of nothing (`notes/ontario_wave_manifest.md`).
+
+    So: the bare name, the one qualified form the place actually has, and — for townships —
+    the postfixed form ("Clearview Township") that people write as readily as the prefixed one.
+    """
+    forms = [name, f"{designation} of {name}"]
+    if designation == "Township":
+        forms.append(f"{name} Township")
+    return forms
 
 
 def area_forms(group: dict) -> list:
@@ -167,26 +198,39 @@ def build() -> dict:
         for city in g["separated"]:
             # Barrie / Orillia: municipally single-tier, but the County of Simcoe is their
             # Service System Manager, so they route to the Simcoe slice (shard_classify).
-            for form in municipality_forms(city, "single"):
+            # They are not crosswalk rows, so their designation is not data — both are
+            # cities, which is why the map is typed as {city: area} and not {place: area}.
+            for form in municipality_forms(city, "City"):
                 add(form, g["slug"], "separated city", bare_name=city if form == city else None)
 
     for r in sc.load("geography_crosswalk"):
         muni = r["municipality"]
-        kind = "single" if r["municipality_type"] == "single_tier" else "lower"
-        slug = slug_of_full[muni] if kind == "single" else slug_of_full[r["upper_tier"]]
-        for form in municipality_forms(muni, kind):
+        slug = slug_of_full[r["service_area"]]
+        for form in municipality_forms(muni, r["designation"]):
             add(form, slug, "municipality", bare_name=muni if form == muni else None)
         for alias in (r.get("former_municipalities") or "").split("|"):
             alias = alias.strip()
             if alias:
                 add(alias, slug, f"former municipality of {muni}", bare_name=alias)
 
-    tokens, ambiguous, risky = {}, {}, {}
+    tokens, ambiguous, risky, resolved = {}, {}, {}, {}
     for key, hits in sorted(candidates.items()):
         bare_name = hits.pop("_bare", None)  # type: ignore[arg-type]
         slugs = sorted(hits)
         if len(slugs) > 1:
-            ambiguous[key] = slugs
+            decision = AMBIGUOUS_TOKEN_RESOLUTIONS.get(key)
+            if not decision:
+                ambiguous[key] = slugs
+                continue
+            winner, reason = decision
+            if winner not in slugs:
+                raise SystemExit(
+                    f"AMBIGUOUS_TOKEN_RESOLUTIONS[{key!r}] resolves to {winner!r}, which is not "
+                    f"one of the areas claiming the token ({slugs}). Either the areas moved or "
+                    f"the entry is stale — a resolution nobody claims routes a family nowhere.")
+            resolved[key] = {"to": winner, "over": [s for s in slugs if s != winner],
+                             "reason": reason}
+            tokens[key] = winner
             continue
         if bare_name and " " not in key:
             if len(key) < MIN_BARE_ALIAS_CHARS:
@@ -214,6 +258,7 @@ def build() -> dict:
         "area_slugs": sc.area_slugs(),
         "tokens": tokens,
         "excluded_ambiguous": ambiguous,
+        "resolved_ambiguous": resolved,
         "excluded_risky_bare": risky,
         "_unused_risky_entries": unused,
     }
@@ -246,6 +291,8 @@ def main():
         f"{len(data['excluded_ambiguous'])} dropped as ambiguous "
         f"({', '.join(sorted(data['excluded_ambiguous'])[:6])}"
         f"{'…' if len(data['excluded_ambiguous']) > 6 else ''}) · "
+        f"{len(data['resolved_ambiguous'])} ambiguous but RESOLVED by declaration"
+        f"{' (' + ', '.join(sorted(data['resolved_ambiguous'])) + ')' if data['resolved_ambiguous'] else ''} · "
         f"{len(data['excluded_risky_bare'])} dropped as risky bare forms\n")
 
 

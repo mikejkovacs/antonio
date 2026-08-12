@@ -1,9 +1,22 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.7 (2026-08-12 — E0b: the dry-pass stopping rule, the adversarial critic as its own phase, the coverage grid + evidence dossier as deliverables, and the wave control arm)
+**Version:** 1.8 (2026-08-12 — E0c: the service area and the designation become crosswalk COLUMNS, checked against the province; area-name aliases required)
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.8 (2026-08-12)** — **Phase A stops inferring what the province already states (session E0c).** Two new
+  crosswalk columns, both required, both checked against the committed MMAH snapshot by `validate_data.py`.
+  (1) **`service_area`** — the Service System Manager's area, written down instead of inferred from
+  `municipality_type`/`upper_tier`. The inference is correct for the six areas it was written against and
+  **misfiles 193 of Ontario's 444 municipalities**; W1 hits it on London/Middlesex. (2) **`designation`** —
+  City/Town/Township/Municipality, so the locale matcher emits the one qualified form a place actually has
+  instead of inventing all six. Inventing them manufactured 6 of the 26 projected collisions out of nothing,
+  including handing a Northumberland township the token "City of Hamilton"; live tokens drop 406 → 288 with
+  **zero bare names lost**. Also: Phase A now requires the **area-name aliases** the wave manifest lists per
+  area (ten areas are named for a city but serve a county — a Strathroy family writes "Middlesex"), the
+  separated-city map is demoted to the case where the city is not a crosswalk row at all, and
+  `AMBIGUOUS_TOKEN_RESOLUTIONS` is the declared, one-entry-per-token escape hatch on drop-on-ambiguity.
+  **Store-only: core and every slice are byte-identical across the change.**
 - **v1.7 (2026-08-12)** — **the method the 41-area sprint actually runs (session E0b).** Four changes, all
   aimed at the same failure: at wave scale, "we looked and found nothing" and "we didn't look" produce the
   identical output. (1) **Phase B gets a STOPPING RULE** — finder passes run per modality, each blind to the
@@ -249,21 +262,42 @@ the York omission. A **local row add no longer touches any hand-written prose at
 4. Create the geography entry/entries:
    - **Single-tier area → ONE crosswalk row** (Hamilton).
    - **Two-tier region → ONE crosswalk row PER LOWER-TIER MUNICIPALITY** (Peel = 3 rows: Mississauga, Brampton, Caledon). Each row shares the region-level fields (`upper_tier`/`cmsm` = the region; DSO, CTC, school boards) but carries that city's own `former_municipalities`, its conventional-transit/recreation reality, and any **per-city** subdivided geography (e.g. `oh_athome_region`). Put the **human-readable bridge** ("the Region of Peel, which Mississauga is part of") in each row — the *derived* bridge now renders per slice for free (Appendix A, compact-survival caveat).
-   - **⚠ SHARDING — `municipality_type` and `upper_tier` are load-bearing, not descriptive.** The crosswalk is
-     what defines a service area at all: `shard_classify.service_area_of()` reads `municipality_type`
-     (`single_tier` → the municipality is its own area; otherwise → `upper_tier` is the area). Get either
-     wrong or blank and the row classifies to nothing and **the commit is blocked**:
-     `geography_crosswalk: row '<municipality>' classifies to None — every row must reach exactly one of core or a single service area (see scripts/shard_classify.py)`.
-     The area's **slug** — the filename token for its slice, and the value golden scenarios pin — is derived
-     from these same fields (`County of Simcoe` → `simcoe`), so they also decide what the new slice is called.
-5. **⚠ SHARDING — separated cities are a HAND-MAINTAINED map.** A city that is single-tier municipally but
-   whose social services another body delivers is **not** derivable from the crosswalk, because it is not a
-   crosswalk row at all — it reaches the data only through `programs.serves_municipalities`. Those cities live
-   in `shard_classify.SEPARATED_CITY_SERVICE_AREA`, which today holds exactly **Barrie → County of Simcoe** and
-   **Orillia → County of Simcoe**. **Any new county/region with separated cities needs its own entries** —
-   Brantford/Brant, Peterborough/Peterborough County, Smiths Falls/Lanark, Prince Edward, and so on. Without
-   the entry, a program serving that city resolves to **no** service area (the commit-blocking error above),
-   and a family writing their city's name reaches no slice.
+   - **⚠ EVERY crosswalk row needs `service_area` and `designation`. Both are DATA, neither is derived**
+     (added 2026-08-12, session E0c). Fill them from the committed MMAH snapshot
+     `scripts/fixtures/projected_ontario_crosswalk.csv`, and `validate_data.py` will hold you to it —
+     blank, misspelt or disagreeing with the province is a **commit-blocking error**, with the official
+     value quoted in the message.
+     - **`service_area`** — the Service System Manager's area name, written out, identical for every
+       municipality of the area. It decides which slice this municipality's whole local tier renders into,
+       and the area's **slug** (the slice filename, and the value golden scenarios pin) is derived from it:
+       `County of Simcoe` → `simcoe`. **Do not infer it from `upper_tier`.** That inference was the rule
+       until E0c and it misfiles **193 of Ontario's 444 municipalities**: Middlesex County's towns are
+       served by the City of London, Essex by Windsor, Elgin by St. Thomas, Perth by Stratford, Frontenac
+       by Kingston, SD&G by Cornwall, Brant by Brantford, Haliburton by Kawartha Lakes, Prince Edward by
+       Lennox & Addington, Haldimand by Norfolk — and every municipality in the nine northern DSSABs is
+       single-tier while its manager is the district board. **W1 hits this on its first area with a county:
+       London.** `municipality_type` and `upper_tier` stay, but they are now descriptive of the MUNICIPAL
+       tier only.
+     - **`designation`** — City / Town / Township / Municipality / Village, as MMAH designates it. The
+       locale matcher builds exactly one qualified form from it ("Town of Milton"). A wrong one is silent
+       twice: the family's own spelling stops matching, and the invented form can steal a token from a real
+       place that holds that designation — which is precisely how a Township of Hamilton in Northumberland
+       would have generated "City of Hamilton".
+   - **⚠ Carry the area-name ALIASES the manifest lists for this area.** `notes/ontario_wave_manifest.md`
+     gives an `area-name aliases to carry` line per area, because **ten areas are named for a city but serve
+     a county**: a Strathroy family writes **"Middlesex"**, never "London". Skipping them is a silent recall
+     loss for exactly the rural families the local tier exists to reach — they are not decoration, and the
+     wave is not done without them.
+5. **⚠ SHARDING — a separated city needs either a crosswalk row or a map entry.** A city that is single-tier
+   municipally but whose social services another body delivers is fine **as a crosswalk row** — since E0c you
+   just write its real `service_area` (that is the whole point of the column). The hand-maintained
+   `shard_classify.SEPARATED_CITY_SERVICE_AREA` remains only for cities that are **not crosswalk rows at all**
+   and reach the data solely through `programs.serves_municipalities`: today exactly **Barrie → County of
+   Simcoe** and **Orillia → County of Simcoe**. **Prefer the crosswalk row** — it is checked against the
+   province, it carries the overlapping regions a family needs, and it puts the city in the locale matcher.
+   Use the map only when you are deliberately not modelling the city's own geography. Either way the city
+   needs one of the two: without it, a program serving it resolves to **no** service area (the
+   commit-blocking error above), and a family writing their city's name reaches no slice.
 6. **⚠ SHARDING — check the new area's names for collisions with areas already onboarded.** Municipality and
    former-municipality names enter the locale matcher automatically, and **any token that resolves to more
    than one area is dropped as ambiguous — symmetrically**, so the *existing* area loses the token too. This is
@@ -272,7 +306,12 @@ the York omission. A **local row add no longer touches any hand-written prose at
    `web/prompt/locale_matcher.json` before you author, and expect to confirm the actual exclusion diff in
    Phase F. A dropped token is not fatal — compound forms still route ("Clearview Township", "King City") —
    but it means families in the *older* area need another name to land their slice, so it is a decision, not
-   an accident.
+   an accident. **Measured province-wide (E0b, re-measured E0c against the shipped designation-aware
+   generator): 20 tokens go ambiguous at 47 areas, 7 of them a place's own current name, and exactly ONE live
+   token breaks — `hamilton`, in W4.** Drop-on-ambiguity stays the default. The single escape hatch is
+   `build_locale_matcher.AMBIGUOUS_TOKEN_RESOLUTIONS`: one declared entry per token, naming the winner, the
+   loser, the reason, and the form by which the loser stays reachable. It is empty today; its first entry is
+   W4's. Never add one to quiet a diff.
 **Exit:** a geography entry exists for the area (one row single-tier; one per lower-tier city two-tier) that lets a downstream answer say "your developmental-services office is X" and "the Region of Peel, which Mississauga is part of" instead of guessing, and resolves an alias/lower-tier place name to the right area.
 
 ### Phase B — Entity discovery (sweep until it goes dry, not twice)
@@ -778,7 +817,7 @@ Strategy sign-off: owner, 2026-06-26 (scope = whole county).
 
 | Logical operation (from §4) | Current home | Key fields |
 |---|---|---|
-| Add a **geography entry** (Phase A) | `data/geography_crosswalk.csv` | municipality, overlapping region set, former-municipality aliases, delivery-structure note |
+| Add a **geography entry** (Phase A) | `data/geography_crosswalk.csv` | municipality, **`designation`**, **`service_area`** (both required, both checked against the MMAH snapshot), `municipality_type`/`upper_tier`, overlapping region set, former-municipality aliases, delivery-structure note |
 | Add a **Kind-1 program record** (Phase C/E) | `data/programs.csv` (`jurisdiction = local_on`) | `program_id` (prefix `prog_`), `serves_municipalities` = locale key, typed URLs, `acquisition_model`, `is_gateway`, `gateway_program_id`, `confidence`, `last_verified_date` |
 | Attach a **Kind-2 local delivery fact** (Phase C/E) | `data/local_resources.csv` (the provincial program row is **not** forked) | provider row with `administers_programs` FK → the provincial `program_id` |
 | Add a **Kind-3 provider record** (Phase C/E) | `data/local_resources.csv` | `loc_`-prefixed row; type ∈ service_provider / intake_routing / advocacy_legal / community_hub / program_administrator; `jurisdiction` = `local_on` (or `provincial_on` for province-wide orgs) |

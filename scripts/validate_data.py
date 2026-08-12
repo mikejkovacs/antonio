@@ -194,6 +194,11 @@ def check_geography_against_authority(geo):
             err(f"geography_crosswalk: {name!r} is spelled {candidates[0]['municipality']!r} by "
                 f"the province. Use the official spelling — the locale matcher builds its tokens "
                 f"from this string, so a variant costs the town its own name.")
+        if not row.get("service_area"):
+            err(f"geography_crosswalk: {name!r} has no `service_area`. It is a column, not a "
+                f"derivation — write the Service System Manager the province assigns "
+                f"({candidates[0]['service_system_manager']!r}); see scripts/shard_classify.py.")
+            continue
         ours = shard_classify.service_area_of(name, muni_map)
         theirs = {c["area_slug"] for c in candidates}
         if ours and ours not in theirs:
@@ -201,6 +206,24 @@ def check_geography_against_authority(geo):
             err(f"geography_crosswalk: {name!r} classifies into the {ours!r} slice, but its "
                 f"service system manager is {official!r} ({sorted(theirs)}). The row's local tier "
                 f"would render into an area that does not serve this family.")
+
+        # DESIGNATION. Its only consumer is the locale matcher, which builds exactly one
+        # qualified form from it ("Town of Milton"). A wrong one is silent twice over: the
+        # family's own spelling stops matching, and the invented form can collide with a real
+        # place that holds it. Matched within the row's own area, because two municipalities
+        # can share a name and NOT a designation — Hamilton is a City here and a Township in
+        # Northumberland.
+        mine = [c for c in candidates if c["area_slug"] == ours] or candidates
+        official_designation = mine[0]["designation"]
+        if not row.get("designation"):
+            err(f"geography_crosswalk: {name!r} has no `designation`. MMAH calls it a "
+                f"{official_designation!r}; the locale matcher needs it to generate the one "
+                f"qualified form the place actually has.")
+        elif row["designation"] != official_designation:
+            err(f"geography_crosswalk: {name!r} is designated {row['designation']!r} here but "
+                f"{official_designation!r} by the province. The matcher would generate "
+                f"'{row['designation']} of {name}' — a form nobody writes, and one that can "
+                f"collide with a real place that holds that designation.")
 
 
 def check_shard_classification():

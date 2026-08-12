@@ -16583,6 +16583,8 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Hamilton
   municipality: Hamilton
   municipality_type: single_tier
+  designation: City
+  service_area: Hamilton
   former_municipalities: Dundas|Ancaster|Stoney Creek|Flamborough|Glanbrook
   cmsm: City of Hamilton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Hamilton Niagara Region (DSOHNR)
@@ -16596,7 +16598,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Mississauga
   municipality: Mississauga
   municipality_type: lower_tier
+  designation: City
   upper_tier: Region of Peel
+  service_area: Region of Peel
   former_municipalities: Port Credit|Streetsville|Malton|Cooksville|Clarkson|Meadowvale|Erindale|Lakeview|Dixie|Lorne Park|Sheridan|Lisgar|Churchill Meadows
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16610,7 +16614,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Brampton
   municipality: Brampton
   municipality_type: lower_tier
+  designation: City
   upper_tier: Region of Peel
+  service_area: Region of Peel
   former_municipalities: Bramalea|Snelgrove|Heart Lake|Springdale|Mount Pleasant|Castlemore|Huttonville
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16624,7 +16630,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Caledon
   municipality: Caledon
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Region of Peel
+  service_area: Region of Peel
   former_municipalities: Bolton|Caledon East|Caledon Village|Inglewood|Alton|Palgrave|Cheltenham|Mayfield West|Mono Mills
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16638,6 +16646,8 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Toronto
   municipality: Toronto
   municipality_type: single_tier
+  designation: City
+  service_area: Toronto
   former_municipalities: North York|Scarborough|Etobicoke|York|East York|Old Toronto|Willowdale|Downsview|Don Mills|Agincourt|Malvern|Guildwood|Rexdale|Mimico|New Toronto|Long Branch|The Kingsway|Weston|Mount Dennis|Leaside|Thorncliffe Park|Parkdale|Cabbagetown|Riverdale|North York Centre|Scarborough Town Centre
   cmsm: City of Toronto (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Toronto Region (DSO Toronto Region, operated by Surrey Place)
@@ -16651,7 +16661,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Oakville
   municipality: Oakville
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Region of Halton
+  service_area: Region of Halton
   former_municipalities: Bronte|Kerr Village|Glen Abbey|Palermo|Sheridan|Clearview|Falgarwood
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16665,7 +16677,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Burlington
   municipality: Burlington
   municipality_type: lower_tier
+  designation: City
   upper_tier: Region of Halton
+  service_area: Region of Halton
   former_municipalities: Aldershot|Roseland|Tyandaga|Alton Village|Brant Hills|Headon Forest
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16679,7 +16693,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Milton
   municipality: Milton
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Region of Halton
+  service_area: Region of Halton
   former_municipalities: Old Milton|Bronte Meadows|Dempsey|Coates|Beaty|Scott|Harrison|Willmott
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16693,7 +16709,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Halton Hills
   municipality: Halton Hills
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Region of Halton
+  service_area: Region of Halton
   former_municipalities: Georgetown|Acton|Glen Williams|Stewarttown|Limehouse|Norval|Ballinafad
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
@@ -16707,7 +16725,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Vaughan
   municipality: Vaughan
   municipality_type: lower_tier
+  designation: City
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Woodbridge|Maple|Thornhill|Kleinburg|Concord
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16721,7 +16741,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Markham
   municipality: Markham
   municipality_type: lower_tier
+  designation: City
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Unionville|Thornhill|Milliken|Markham Village|Cornell|Berczy Village|Cathedraltown|Box Grove|Cachet|Buttonville
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16735,7 +16757,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Richmond Hill
   municipality: Richmond Hill
   municipality_type: lower_tier
+  designation: City
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Oak Ridges|Jefferson|Mill Pond|Bayview Hill
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16749,7 +16773,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Newmarket
   municipality: Newmarket
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16762,7 +16788,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Aurora
   municipality: Aurora
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16775,7 +16803,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- King
   municipality: King
   municipality_type: lower_tier
+  designation: Township
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: King City|Nobleton|Schomberg|Pottageville|Kettleby|Lloydtown|Ansnorveldt|Laskay|Snowball
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16789,7 +16819,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- East Gwillimbury
   municipality: East Gwillimbury
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Holland Landing|Sharon|Mount Albert|Queensville|River Drive Park|Brown Hill|Holt|Ravenshoe
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16803,7 +16835,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Georgina
   municipality: Georgina
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Keswick|Sutton|Sutton West|Pefferlaw|Jackson's Point|Belhaven|Baldwin|Virginia|Port Bolster|Udora|Willow Beach
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16817,7 +16851,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Whitchurch-Stouffville
   municipality: Whitchurch-Stouffville
   municipality_type: lower_tier
+  designation: Town
   upper_tier: Regional Municipality of York
+  service_area: Regional Municipality of York
   former_municipalities: Stouffville|Ballantrae|Musselman's Lake|Gormley
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16831,7 +16867,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Wasaga Beach
   municipality: Wasaga Beach
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Allenwood|Wasaga Sands|Beachwood
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16845,7 +16883,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Collingwood
   municipality: Collingwood
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Craigleith
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16859,7 +16899,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Clearview
   municipality: Clearview
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Stayner|Creemore|New Lowell|Nottawa|Duntroon|Glen Huron|Singhampton|Brentwood|Avening|Sunnidale|Dunedin|Maple Valley
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16873,7 +16915,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Midland
   municipality: Midland
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16886,7 +16930,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Penetanguishene
   municipality: Penetanguishene
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16899,7 +16945,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Tiny
   municipality: Tiny
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Lafontaine|Perkinsfield|Wyevale|Wyebridge|Toanche|Balm Beach
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16913,7 +16961,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Tay
   municipality: Tay
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Victoria Harbour|Port McNicoll|Waubaushene|Waverley
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16927,7 +16977,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Springwater
   municipality: Springwater
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Midhurst|Elmvale|Minesing|Phelpston|Anten Mills|Hillsdale
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16941,7 +16993,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Bradford West Gwillimbury
   municipality: Bradford West Gwillimbury
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Bradford|Bond Head|Coulson's Hill|Newton Robinson|Deerhurst|Green Valley
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16955,7 +17009,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- New Tecumseth
   municipality: New Tecumseth
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Alliston|Beeton|Tottenham|Tecumseth
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16969,7 +17025,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Innisfil
   municipality: Innisfil
   municipality_type: lower_tier
+  designation: Town
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Alcona|Lefroy|Stroud|Sandy Cove|Gilford|Belle Ewart|Churchill|Cookstown
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16983,7 +17041,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Essa
   municipality: Essa
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Angus|Thornton|Baxter|Utopia|Ivy|Egbert
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -16997,7 +17057,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Adjala-Tosorontio
   municipality: Adjala-Tosorontio
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Everett|Lisle|Loretto|Hockley|Rosemont|Colgan|Glencairn|Keenansville|Tioga
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -17011,7 +17073,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Oro-Medonte
   municipality: Oro-Medonte
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Oro|Medonte|Hawkestone|Shanty Bay|Craighurst|Horseshoe Valley|Warminster|Moonstone|Edgar|Crown Hill|Rugby
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -17025,7 +17089,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Ramara
   municipality: Ramara
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Brechin|Atherley|Uptergrove|Lagoon City|Longford Mills|Sebright|Udney|Washago|Bayshore Village
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
@@ -17039,7 +17105,9 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 --- Severn
   municipality: Severn
   municipality_type: lower_tier
+  designation: Township
   upper_tier: County of Simcoe
+  service_area: County of Simcoe
   former_municipalities: Coldwater|Washago|Westshore|Port Severn|Severn Bridge|Cumberland Beach|Marchmont|Fesserton|Ardtrea
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
