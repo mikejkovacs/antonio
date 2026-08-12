@@ -21,11 +21,14 @@ Deliberately NOT validated (known, intentional divergences from schema.md's stat
 """
 import argparse
 import csv
+import re
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
 
 # --- enum vocabularies (from schema.md; only the well-defined, data-clean ones) ---
 CONFIDENCE = {"high", "medium", "low"}
@@ -125,6 +128,79 @@ SIZE_FAIL_CORE_TOKENS = 300_000   # reopens agentic retrieval — the decision s
 SIZE_WARN_CORE_TOKENS = 280_000
 SIZE_FAIL_SLICE_TOKENS = 50_000   # reopens per-query retrieval inside an area
 SIZE_WARN_SLICE_TOKENS = 45_000
+
+
+GEO_AUTHORITY = ROOT / "scripts" / "fixtures" / "projected_ontario_crosswalk.csv"
+
+
+def check_geography_against_authority(geo):
+    """Every municipality we carry must be spelled as the province spells it, and must sit in
+    the service area the province puts it in.
+
+    WHY THIS IS MECHANICAL AND NOT A RUNBOOK SENTENCE. Onboarding an area reads two different
+    sources, and they disagree. The MCCSS service-system-manager page is authoritative for WHO
+    SERVES WHOM, but its own municipality lists are stale in 13 of the 47 entries — it still
+    names Haileybury, New Liskeard and Dymond (amalgamated into Temiskaming Shores in 2004),
+    Michipicoten (Wawa), North Himsworth (Callander) and Toronto's five pre-1998 boroughs — and
+    carries typos ("Smith Falls", "Fort Francis", "North Algona-Wilbeforce", "Township Essa").
+    A wave that copies a name off that page ships a municipality that does not exist, and
+    NOTHING ELSE CATCHES IT: the row validates, the slice renders, and the only symptom is that
+    a family writing their real town name never reaches their own local tier.
+
+    So the authoritative names live in a committed snapshot of MMAH's `municipalities` dataset
+    (all 444, with tier and service system manager), and this refuses anything that is not in
+    it. `scripts/build_projected_ontario_names.py --refresh` re-fetches it — do that when a
+    real amalgamation lands, which is roughly annual.
+
+    It also checks the ASSIGNMENT, which is the second half of the same guarantee: the area a
+    row classifies into must be the area the province says serves it. That catches the class
+    `shard_classify.service_area_of()` gets wrong province-wide — a lower-tier municipality
+    whose upper tier is not its service system manager (Middlesex is served by the City of
+    London), and a single-tier municipality whose manager is not itself (every municipality in
+    the nine northern DSSABs)."""
+    if not GEO_AUTHORITY.exists():
+        warnings.append(f"{GEO_AUTHORITY.relative_to(ROOT)} is missing — municipality names and "
+                        f"service-area assignments are UNCHECKED. Rebuild with "
+                        f"python3 scripts/build_projected_ontario_names.py")
+        return
+
+    def fold(s):
+        s = unicodedata.normalize("NFKD", s)
+        s = "".join(c for c in s if not unicodedata.combining(c))
+        s = s.replace("’", "'").replace("&", "and")
+        s = re.sub(r"[‐-―\-/]+", " ", s)
+        return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", "", s.lower())).strip()
+
+    authority = defaultdict(list)
+    with GEO_AUTHORITY.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            authority[fold(r["municipality"])].append(r)
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import shard_classify
+
+    muni_map = shard_classify.municipality_area_map()
+    for row in geo:
+        name = row["municipality"]
+        candidates = authority.get(fold(name))
+        if not candidates:
+            err(f"geography_crosswalk: {name!r} is not a municipality in "
+                f"{GEO_AUTHORITY.name}. Ontario has 444 and this is not one of them — check the "
+                f"spelling against MMAH, NOT against the MCCSS service-system-manager page, "
+                f"whose municipality lists are stale. If a real restructuring happened, refresh "
+                f"the snapshot: python3 scripts/build_projected_ontario_names.py --refresh")
+            continue
+        if not any(c["municipality"] == name for c in candidates):
+            err(f"geography_crosswalk: {name!r} is spelled {candidates[0]['municipality']!r} by "
+                f"the province. Use the official spelling — the locale matcher builds its tokens "
+                f"from this string, so a variant costs the town its own name.")
+        ours = shard_classify.service_area_of(name, muni_map)
+        theirs = {c["area_slug"] for c in candidates}
+        if ours and ours not in theirs:
+            official = candidates[0]["service_system_manager"]
+            err(f"geography_crosswalk: {name!r} classifies into the {ours!r} slice, but its "
+                f"service system manager is {official!r} ({sorted(theirs)}). The row's local tier "
+                f"would render into an area that does not serve this family.")
 
 
 def check_shard_classification():
@@ -260,6 +336,7 @@ def main():
     unique("diagnoses", diagnoses, "diagnosis_id")
     unique("local_resources", local, "resource_id")
     unique("geography_crosswalk", geo, "municipality")
+    check_geography_against_authority(geo)
     unique("means_test_rules", mtr, "rule_id")
     unique("fund_spend_catalog", catalog, "catalog_id")
 
