@@ -1,0 +1,227 @@
+{
+ "total_population": 14134681,
+ "tokens_6": 425,
+ "tokens_47": 2759,
+ "ambiguous_47": {
+  "algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "algoma county": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "algoma region": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "baldwin": [
+   "manitoulin_sudbury",
+   "york"
+  ],
+  "city of hamilton": [
+   "hamilton",
+   "northumberland"
+  ],
+  "city of perth": [
+   "lanark",
+   "stratford"
+  ],
+  "clearview": [
+   "halton",
+   "simcoe"
+  ],
+  "county of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "county of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "haldimand": [
+   "norfolk",
+   "northumberland"
+  ],
+  "hamilton": [
+   "hamilton",
+   "northumberland"
+  ],
+  "municipality of perth": [
+   "lanark",
+   "stratford"
+  ],
+  "nipissing": [
+   "nipissing",
+   "parry_sound"
+  ],
+  "perth": [
+   "lanark",
+   "stratford"
+  ],
+  "perth township": [
+   "lanark",
+   "stratford"
+  ],
+  "region of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "region of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "regional municipality of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "regional municipality of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sheridan": [
+   "halton",
+   "peel"
+  ],
+  "sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sudbury county": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sudbury region": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "town of perth": [
+   "lanark",
+   "stratford"
+  ],
+  "township of perth": [
+   "lanark",
+   "stratford"
+  ],
+  "york": [
+   "toronto",
+   "york"
+  ]
+ },
+ "own_population": {
+  "algoma": 73026,
+  "algoma county": 0,
+  "algoma region": 0,
+  "baldwin": 579,
+  "city of hamilton": 0,
+  "city of perth": 0,
+  "clearview": 14814,
+  "county of algoma": 0,
+  "county of sudbury": 0,
+  "haldimand": 116706,
+  "hamilton": 569353,
+  "municipality of perth": 0,
+  "nipissing": 81139,
+  "perth": 81565,
+  "perth township": 0,
+  "region of algoma": 0,
+  "region of sudbury": 0,
+  "regional municipality of algoma": 0,
+  "regional municipality of sudbury": 0,
+  "sheridan": 0,
+  "sudbury": 166004,
+  "sudbury county": 0,
+  "sudbury region": 0,
+  "town of perth": 0,
+  "township of perth": 0,
+  "york": 1173103
+ },
+ "live_tokens_lost": [
+  "city of hamilton",
+  "hamilton"
+ ],
+ "population_losing_own_name_47": 2276289,
+ "population_losing_own_name_47_with_designations": 2276289,
+ "ambiguous_47_with_designations": {
+  "algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "algoma county": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "algoma region": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "baldwin": [
+   "manitoulin_sudbury",
+   "york"
+  ],
+  "clearview": [
+   "halton",
+   "simcoe"
+  ],
+  "county of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "county of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "haldimand": [
+   "norfolk",
+   "northumberland"
+  ],
+  "hamilton": [
+   "hamilton",
+   "northumberland"
+  ],
+  "nipissing": [
+   "nipissing",
+   "parry_sound"
+  ],
+  "perth": [
+   "lanark",
+   "stratford"
+  ],
+  "region of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "region of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "regional municipality of algoma": [
+   "algoma",
+   "sault_ste_marie"
+  ],
+  "regional municipality of sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sheridan": [
+   "halton",
+   "peel"
+  ],
+  "sudbury": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sudbury county": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "sudbury region": [
+   "greater_sudbury",
+   "manitoulin_sudbury"
+  ],
+  "york": [
+   "toronto",
+   "york"
+  ]
+ }
+}

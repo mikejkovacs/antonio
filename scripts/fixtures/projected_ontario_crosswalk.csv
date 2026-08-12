@@ -1,0 +1,445 @@
+municipality,designation,municipal_status,geographic_area,service_system_manager,ssm_type,area_short,area_slug,population_2021,former_municipalities
+Blind River,Town,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,3422,
+Bruce Mines,Town,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,582,
+Dubreuilville,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,576,
+Elliot Lake,City,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,11372,
+Hilton,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,382,
+Hilton Beach,Village,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,198,
+Hornepayne,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,968,
+Huron Shores,Municipality,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,1860,day and bright additional twps|iron bridge|thompson
+Jocelyn,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,314,
+Johnson,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,749,
+Laird,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,1121,
+"Macdonald, Meredith and Aberdeen Additional",Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,1513,
+Plummer Additional,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,757,
+Spanish,Town,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,670,
+St. Joseph,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,1426,
+Tarbutt,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,573,
+The North Shore,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,531,
+Thessalon,Town,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,1260,
+Wawa,Municipality,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,2705,
+White River,Township,Single Tier,Algoma,Algoma District Services Administration Board,DSSAB,Algoma,algoma,557,
+Brant,County,Single Tier,Brant,City of Brantford,CMSM,Brantford,brantford,39474,burford|oakland|onondaga|paris|south dumfries
+Brantford,City,Single Tier,Brant,City of Brantford,CMSM,Brantford,brantford,104688,
+Arran-Elderslie,Municipality,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,6913,arran|chesley|elderslie|paisley|tara
+Brockton,Municipality,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,9784,greenock|walkerton
+Bruce,County,Upper Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,,tiverton
+Huron-Kinloss,Township,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,7723,kinloss|lucknow
+Kincardine,Municipality,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,12268,
+Northern Bruce Peninsula,Municipality,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,4404,eastnor|lions head|st edmunds
+Saugeen Shores,Town,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,15908,port elgin|saugeen|southampton
+South Bruce,Municipality,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,5880,carrick|culross|mildmay|mildmay carrick|teeswater|teeswater culross
+South Bruce Peninsula,Town,Lower Tier,Bruce,County of Bruce,CMSM,Bruce,bruce,9137,albemarle|amabel|hepworth|wiarton
+Chatham-Kent,Municipality,Single Tier,Chatham-Kent,Municipality of Chatham-Kent,CMSM,Chatham-Kent,chatham_kent,103988,chatham|kent
+Black River-Matheson,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,2572,
+Cochrane,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,5390,glackmeyer|lamarche
+Fauquier-Strickland,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,467,
+Hearst,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,4794,
+Iroquois Falls,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,4418,
+Kapuskasing,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,8057,
+Mattice-Val Côté,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,542,
+Moonbeam,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,1157,
+Moosonee,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,1512,moosonee development board
+Opasatika,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,200,
+Smooth Rock Falls,Town,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,1200,
+Timmins,City,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,41145,
+Val Rita-Harty,Township,Single Tier,Cochrane,District of Cochrane Social Services Administration Board,DSSAB,Cochrane,cochrane,757,
+Cornwall,City,Single Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,47845,
+North Dundas,Township,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,11304,chesterville|mountain|winchester
+North Glengarry,Township,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,10144,alexandria|kenyon|lochiel|maxville
+North Stormont,Township,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,7400,finch|roxborough
+South Dundas,Municipality,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,11044,iroquois|matilda|morrisburg|williamsburg
+South Glengarry,Township,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,13330,charlottenburgh|lancaster
+South Stormont,Township,Lower Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,13570,osnabruck
+"Stormont, Dundas and Glengarry",United Counties,Upper Tier,"Stormont, Dundas and Glengarry",City of Cornwall,CMSM,Cornwall,cornwall,,
+Amaranth,Township,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,4327,
+Dufferin,County,Upper Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,,
+East Garafraxa,Township,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,2794,
+Grand Valley,Town,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,3851,
+Melancthon,Township,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,3132,
+Mono,Town,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,9421,
+Mulmur,Township,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,3571,
+Orangeville,Town,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,30167,
+Shelburne,Town,Lower Tier,Dufferin,County of Dufferin,CMSM,Dufferin,dufferin,8994,
+Ajax,Town,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,126666,
+Brock,Township,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,12567,
+Clarington,Municipality,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,101427,
+Durham,Regional Municipality,Upper Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,,
+Oshawa,City,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,175383,
+Pickering,City,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,99186,
+Scugog,Township,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,21581,
+Uxbridge,Township,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,21556,
+Whitby,Town,Lower Tier,Durham,Regional Municipality of Durham,CMSM,Durham,durham,138501,
+Greater Sudbury,City,Single Tier,Sudbury,City of Greater Sudbury,CMSM,Greater Sudbury,greater_sudbury,166004,capreol|nickel centre|onaping falls|rayside balfour|sudbury|sudbury region|valley east|walden
+Chatsworth,Township,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,7080,holland|sullivan
+Georgian Bluffs,Township,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,11100,derby|keppel|sarawak|shallow lake
+Grey,County,Upper Tier,Grey,County of Grey,CMSM,Grey,grey,,
+Grey Highlands,Municipality,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,10424,artemesia|euphrasia|flesherton|markdale|osprey
+Hanover,Town,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,7967,
+Meaford,Municipality,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,11485,
+Owen Sound,City,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,21612,
+Southgate,Township,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,8716,dundalk|egremont|proton
+The Blue Mountains,Town,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,9390,thornbury
+West Grey,Municipality,Lower Tier,Grey,County of Grey,CMSM,Grey,grey,13131,bentinck|glenelg twp normanby|neustadt
+Burlington,City,Lower Tier,Halton,Regional Municipality of Halton,CMSM,Halton,halton,186948,Aldershot|Alton Village|Brant Hills|Headon Forest|Roseland|Tyandaga
+Halton,Regional Municipality,Upper Tier,Halton,Regional Municipality of Halton,CMSM,Halton,halton,,
+Halton Hills,Town,Lower Tier,Halton,Regional Municipality of Halton,CMSM,Halton,halton,62951,Acton|Ballinafad|Georgetown|Glen Williams|Limehouse|Norval|Stewarttown
+Milton,Town,Lower Tier,Halton,Regional Municipality of Halton,CMSM,Halton,halton,132979,Beaty|Bronte Meadows|Coates|Dempsey|Harrison|Old Milton|Scott|Willmott
+Oakville,Town,Lower Tier,Halton,Regional Municipality of Halton,CMSM,Halton,halton,213759,Bronte|Clearview|Falgarwood|Glen Abbey|Kerr Village|Palermo|Sheridan
+Hamilton,City,Single Tier,Hamilton,City of Hamilton,CMSM,Hamilton,hamilton,569353,Ancaster|Dundas|Flamborough|Glanbrook|Stoney Creek
+Bancroft,Town,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,4065,dungannon
+Belleville,City,Single Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,55071,thurlow
+Carlow/Mayo,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,953,carlow|mayo
+Centre Hastings,Municipality,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,4801,huntingdon
+Deseronto,Town,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,1747,
+Faraday,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,1612,
+Hastings,County,Upper Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,,campbellford|percy|seymour mun
+Hastings Highlands,Municipality,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,4385,bangor wicklow and mcclure|herschel|monteagle
+Limerick,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,436,
+Madoc,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,2233,
+Marmora and Lake,Municipality,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,4267,deloro
+Quinte West,City,Single Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,46560,frankford|murray|sidney|trenton
+Stirling-Rawdon,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,5015,rawdon|stirling
+Tudor and Cashel,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,740,
+Tweed,Municipality,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,6067,elzevir and grimsthorpe|hungerford
+Tyendinaga,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,4538,
+Wollaston,Township,Lower Tier,Hastings,County of Hastings,CMSM,Hastings,hastings,721,
+Ashfield-Colborne-Wawanosh,Township,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,5884,ashfield|west wawanosh
+Bluewater,Municipality,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,7540,bayfield|hay|hensall|stanley|zurich
+Central Huron,Municipality,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,7799,clinton|hullett
+Goderich,Town,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,7881,
+Howick,Township,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,4045,
+Huron,County,Upper Tier,Huron,County of Huron,CMSM,Huron,huron,,
+Huron East,Municipality,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,9512,brussels|mckillop|seaforth|tuckersmith
+Morris-Turnberry,Municipality,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,3590,morris|turnberry
+North Huron,Township,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,5052,blyth|east wawanosh|wingham
+South Huron,Municipality,Lower Tier,Huron,County of Huron,CMSM,Huron,huron,10063,exeter|stephen|usborne
+Algonquin Highlands,Township,Lower Tier,Haliburton,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,2588,
+Dysart et al,Municipality,Lower Tier,Haliburton,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,7182,
+Haliburton,County,Upper Tier,Haliburton,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,,
+Highlands East,Municipality,Lower Tier,Haliburton,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,3830,bicroft|cardiff|glamorgan|monmouth
+Kawartha Lakes,City,Single Tier,Kawartha Lakes,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,79247,bexley|bobcaygeon|bobcaygeon verulam|carden|carden dalton|dalton|eldon|emily|fenelon|fenelon falls|laxton digby and longford twp manvers|lindsay|mariposa|omemee|ops|somerville|sturgeon point|verulam|victoria|woodville
+Minden Hills,Township,Lower Tier,Haliburton,City of Kawartha Lakes,CMSM,Kawartha Lakes,kawartha_lakes,6971,anson hindon and minden|lutterworth|snowdon
+Dryden,City,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,7388,barclay
+Ear Falls,Township,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,924,
+Ignace,Township,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,1206,
+Kenora,City,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,14967,jaffray melick|keewatin
+Machin,Township,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,1012,
+Pickle Lake,Township,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,398,
+Red Lake,Municipality,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,4094,
+Sioux Lookout,Municipality,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,5839,
+Sioux Narrows-Nestor Falls,Township,Single Tier,Kenora,Kenora District Services Board,DSSAB,Kenora,kenora,727,
+Central Frontenac,Township,Lower Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,4892,hinchinbrooke|kennebec|olden|oso
+Frontenac,County,Upper Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,,
+Frontenac Islands,Township,Lower Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,1930,howe island|wolfe island
+Kingston,City,Single Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,132485,pittsburgh
+North Frontenac,Township,Lower Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,2285,barrie clarendon and miller|palmerston north and south canonto
+South Frontenac,Township,Lower Tier,Frontenac,City of Kingston,CMSM,Kingston,kingston,20188,bedford|loughborough|portland|storrington
+Brooke-Alvinston,Municipality,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,2359,alvinston|brooke
+Dawn-Euphemia,Township,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,1968,dawn|euphemia
+Enniskillen,Township,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,2825,
+Lambton,County,Upper Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,,
+Lambton Shores,Municipality,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,11876,arkona|bosanquet|forest|grand bend|thedford
+Oil Springs,Village,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,647,
+Petrolia,Town,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,6013,
+Plympton-Wyoming,Town,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,8308,plympton|wyoming
+Point Edward,Village,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,1930,
+Sarnia,City,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,72047,
+St. Clair,Township,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,14659,moore|sombra
+Warwick,Township,Lower Tier,Lambton,County of Lambton,CMSM,Lambton,lambton,3641,watford
+Beckwith,Township,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,9021,
+Carleton Place,Town,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,12517,
+Drummond/North Elmsley,Township,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,8183,drummond|north elmsley
+Lanark,County,Upper Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,,
+Lanark Highlands,Township,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,5737,darling|lavant dalhousie and north sherbrooke|north west lanark
+Mississippi Mills,Municipality,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,14740,almonte|packenham|ramsay
+Montague,Township,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,3914,
+Perth,Town,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,6469,
+Smiths Falls,Town,Single Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,9254,
+Tay Valley,Township,Lower Tier,Lanark,County of Lanark,CMSM,Lanark,lanark,5925,
+Athens,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,3042,rear of yonge and escott
+Augusta,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,7386,
+Brockville,City,Single Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,22116,
+Edwardsburgh/Cardinal,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,7505,cardinal|edwardsburgh
+Elizabethtown-Kitley,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,9545,elizabethtown|kitley
+Front of Yonge,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,2595,
+Gananoque,Town,Single Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,5383,
+Leeds and Grenville,United Counties,Upper Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,,
+Leeds and the Thousand Islands,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,9804,front of escott|front of leeds and lansdowne|rear of leeds and lansdowne
+Merrickville-Wolford,Village,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,3135,merrickville|wolford
+North Grenville,Municipality,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,17964,kemptville|oxford on rideau|south gower
+Prescott,Town,Single Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,4078,
+Rideau Lakes,Township,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,10883,bastard and south burgess|newboro|south elmsley
+Westport,Village,Lower Tier,Leeds and Grenville,United Counties of Leeds & Grenville,CMSM,Leeds and Grenville,leeds_grenville,634,
+Addington Highlands,Township,Lower Tier,Lennox and Addington,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,2534,denbigh abinger and ashby|kaladar anglesea and effingham
+Greater Napanee,Town,Lower Tier,Lennox and Addington,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,16879,adolphustown|napanee|north frederickburgh|richmond|south frederickburgh
+Lennox and Addington,County,Upper Tier,Lennox and Addington,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,,
+Loyalist,Township,Lower Tier,Lennox and Addington,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,17943,amherst island|and ernestown|bath
+Prince Edward,County,Single Tier,Prince Edward,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,25704,ameliasburgh|athol|bloomfield|hallowell|hillier|north marysburgh|picton|sophiasburgh|south marysburgh
+Stone Mills,Township,Lower Tier,Lennox and Addington,County of Lennox & Addington,CMSM,Lennox and Addington,lennox_addington,7826,camden east|newburgh|sheffield
+Adelaide-Metcalfe,Township,Lower Tier,Middlesex,City of London,CMSM,London,london,3011,adelaide|metcalfe
+London,City,Single Tier,Middlesex,City of London,CMSM,London,london,422324,
+Lucan Biddulph,Township,Lower Tier,Middlesex,City of London,CMSM,London,london,5680,biddulph|lucan
+Middlesex,County,Upper Tier,Middlesex,City of London,CMSM,London,london,,
+Middlesex Centre,Municipality,Lower Tier,Middlesex,City of London,CMSM,London,london,18928,delaware|lobo
+Newbury,Village,Lower Tier,Middlesex,City of London,CMSM,London,london,440,
+North Middlesex,Municipality,Lower Tier,Middlesex,City of London,CMSM,London,london,6307,ailsa craig|east williams|mcgillivray|parkhill|west williams
+Southwest Middlesex,Municipality,Lower Tier,Middlesex,City of London,CMSM,London,london,5893,ekfrid|glencoe|mosa|wardsville
+Strathroy-Caradoc,Municipality,Lower Tier,Middlesex,City of London,CMSM,London,london,23871,caradoc|strathroy
+Thames Centre,Municipality,Lower Tier,Middlesex,City of London,CMSM,London,london,13980,north dorchester|west nissouri
+Assiginack,Township,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,1008,
+Baldwin,Township,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,579,
+Billings,Township,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,753,
+Burpee and Mills,Township,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,382,
+Central Manitoulin,Municipality,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,2235,
+Chapleau,Township,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,1942,
+Cockburn Island,Township,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,16,
+Espanola,Town,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,5185,
+French River,Municipality,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,2828,
+Gordon/Barrie Island,Municipality,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,613,barrie island|gordon
+Gore Bay,Town,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,808,
+Killarney,Municipality,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,397,
+Markstay-Warren,Municipality,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,2708,hagar|ratter and dunnet|unorg
+Nairn and Hyman,Township,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,373,
+Northeastern Manitoulin and The Islands,Town,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,2641,
+Sables-Spanish Rivers,Township,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,3237,massey|the spanish river|webbwood
+St.-Charles,Municipality,Single Tier,Sudbury,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,1357,
+Tehkummah,Township,Single Tier,Manitoulin,Manitoulin-Sudbury District Services Board,DSSAB,Manitoulin-Sudbury,manitoulin_sudbury,450,
+Bracebridge,Town,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,17305,
+Georgian Bay,Township,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,3441,
+Gravenhurst,Town,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,13157,
+Huntsville,Town,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,21147,
+Lake of Bays,Township,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,3759,
+Muskoka,District Municipality,Upper Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,,
+Muskoka Lakes,Township,Lower Tier,Muskoka,District Municipality of Muskoka,CMSM,Muskoka,muskoka,7652,
+Fort Erie,Town,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,32901,
+Grimsby,Town,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,28883,
+Lincoln,Town,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,25719,
+Niagara,Regional Municipality,Upper Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,,
+Niagara Falls,City,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,94415,
+Niagara-on-the-Lake,Town,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,19088,
+Pelham,Town,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,18192,
+Port Colborne,City,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,20033,
+St. Catharines,City,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,136803,
+Thorold,City,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,23816,
+Wainfleet,Township,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,6887,
+Welland,City,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,55750,
+West Lincoln,Township,Lower Tier,Niagara,Regional Municipality of Niagara,CMSM,Niagara,niagara,15454,
+Bonfield,Township,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,2146,
+Calvin,Municipality,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,557,
+Chisholm,Township,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,1312,
+East Ferris,Municipality,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,4946,
+Mattawa,Town,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,1881,
+Mattawan,Municipality,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,153,
+North Bay,City,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,52662,
+Papineau-Cameron,Township,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,982,
+South Algonquin,Township,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,1055,
+Temagami,Municipality,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,862,
+West Nipissing,Municipality,Single Tier,Nipissing,District of Nipissing Social Services Administration Board,DSSAB,Nipissing,nipissing,14583,
+Haldimand County,,Single Tier,Haldimand,Norfolk County,CMSM,Norfolk,norfolk,49216,
+Norfolk County,,Single Tier,Norfolk,Norfolk County,CMSM,Norfolk,norfolk,67490,
+Alnwick/Haldimand,Township,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,7473,alnwick|dunnville|easterly half of nanticoke|haldimand
+Brighton,Municipality,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,12108,
+Cobourg,Town,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,20519,
+Cramahe,Township,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,6509,colborne
+Hamilton,Township,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,11059,
+Northumberland,County,Upper Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,,
+Port Hope,Municipality,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,17294,hope
+Trent Hills,Municipality,Lower Tier,Northumberland,County of Northumberland,CMSM,Northumberland,northumberland,13861,
+Ottawa,City,Single Tier,Ottawa,City of Ottawa,CMSM,Ottawa,ottawa,1017449,cumberland|gloucester|goulbourn|kanata|nepean|osgoode|ottawa carleton region|rideau|rockcliffe park|vanier|west carleton
+Blandford-Blenheim,Township,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,7565,
+East Zorra-Tavistock,Township,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,7841,
+Ingersoll,Town,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,13693,
+Norwich,Township,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,11151,
+Oxford,County,Upper Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,,
+South-West Oxford,Township,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,7583,
+Tillsonburg,Town,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,18615,
+Woodstock,City,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,46705,
+Zorra,Township,Lower Tier,Oxford,County of Oxford,CMSM,Oxford,oxford,8628,
+Armour,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1459,
+Burk’s Falls,Village,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,957,
+Callander,Municipality,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,3964,
+Carling,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1491,
+Joly,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,293,
+Kearney,Town,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,974,
+Machar,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,969,
+Magnetawan,Municipality,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1753,
+McDougall,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,2744,
+McKellar,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1419,
+McMurrich/Monteith,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,907,
+Nipissing,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1769,
+Parry Sound,Town,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,6879,
+Perry,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,2650,
+Powassan,Municipality,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,3346,himsworth south|trout creek
+Ryerson,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,745,
+Seguin,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,5280,
+South River,Village,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1101,
+Strong,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1566,
+Sundridge,Village,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,938,
+The Archipelago,Township,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,979,
+Whitestone,Municipality,Single Tier,Parry Sound,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1075,
+Brampton,City,Lower Tier,Peel,Regional Municipality of Peel,CMSM,Peel,peel,656480,Bramalea|Castlemore|Heart Lake|Huttonville|Mount Pleasant|Snelgrove|Springdale
+Caledon,Town,Lower Tier,Peel,Regional Municipality of Peel,CMSM,Peel,peel,76581,Alton|Bolton|Caledon East|Caledon Village|Cheltenham|Inglewood|Mayfield West|Mono Mills|Palgrave
+Mississauga,City,Lower Tier,Peel,Regional Municipality of Peel,CMSM,Peel,peel,717961,Churchill Meadows|Clarkson|Cooksville|Dixie|Erindale|Lakeview|Lisgar|Lorne Park|Malton|Meadowvale|Port Credit|Sheridan|Streetsville
+Peel,Regional Municipality,Upper Tier,Peel,Regional Municipality of Peel,CMSM,Peel,peel,,
+Asphodel-Norwood,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,4658,asphodel|norwood
+Cavan Monaghan,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,10016,
+Douro-Dummer,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,7632,douro|dummer
+Havelock-Belmont-Methuen,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,5083,belmont and methuen|havelock
+North Kawartha,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,2877,burleigh and anstruther|chandos
+Otonabee-South Monaghan,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,7087,otonabee|south monaghan
+Peterborough,County,Upper Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,,
+Peterborough,City,Single Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,83651,
+Selwyn,Township,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,18653,
+Trent Lakes,Municipality,Lower Tier,Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,6439,
+Alfred and Plantagenet,Township,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,9949,alfred|north plantagenet|plantagenet
+Casselman,Municipality,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,3960,
+Champlain,Township,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,8665,hawkesbury west|longueuil|lorignal|vankleek hill
+Clarence-Rockland,City,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,26505,clarence|rockland
+East Hawkesbury,Township,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,3418,
+Hawkesbury,Town,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,10194,
+Prescott and Russell,United Counties,Upper Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,,
+Russell,Township,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,19598,
+The Nation Municipality,,Lower Tier,Prescott and Russell,United Counties of Prescott & Russell,CMSM,Prescott and Russell,prescott_russell,13350,
+Alberton,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,954,
+Atikokan,Town,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,2642,
+Chapple,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,763,
+Dawson,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,399,atwood|blue|dilke|worthington
+Emo,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,1204,
+Fort Frances,Town,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,7466,
+La Vallee,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,788,
+Lake of the Woods,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,308,
+Morley,Township,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,493,
+Rainy River,Town,Single Tier,Rainy River,Rainy River District Social Services Administration Board,DSSAB,Rainy River,rainy_river,752,
+Admaston/Bromley,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,2995,admaston|bromley
+Arnprior,Town,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,9629,
+Bonnechere Valley,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,3898,eganville|grattan|sebastopol|south algona
+"Brudenell, Lyndoch and Raglan",Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,1552,brudenell and lyndoch|raglan
+Deep River,Town,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,4175,
+Greater Madawaska,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,2864,bagot and blythfield|bagot blythfield and brougham|brougham|griffith and matawatchan
+"Head, Clara and Maria",Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,267,
+Horton,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,3182,
+"Killaloe, Hagarty and Richards",Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,2410,hagarty and richards|killaloe
+Laurentian Hills,Town,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,2885,chalk river|rolph buchanan wylie and mckay
+Laurentian Valley,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,9450,alice and fraser|stafford and pembroke
+Madawaska Valley,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,3927,barrys bay|radcliffe|sherwood jones and burns
+McNab/Braeside,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,7591,braeside|mcnab
+North Algona Wilberforce,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,3111,north algona|wilberforce
+Pembroke,City,Single Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,14364,stafford
+Petawawa,Town,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,18160,
+Renfrew,County,Upper Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,,
+Renfrew,Town,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,8190,
+Whitewater Region,Township,Lower Tier,Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,7225,beachburg|cobden|ross|westmeath
+Prince,Township,Single Tier,Algoma,District of Sault Ste. Marie Social Services Administration Board,DSSAB,Sault Ste. Marie,sault_ste_marie,975,
+Sault Ste. Marie,City,Single Tier,Algoma,District of Sault Ste. Marie Social Services Administration Board,DSSAB,Sault Ste. Marie,sault_ste_marie,72051,
+Adjala-Tosorontio,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10989,Colgan|Everett|Glencairn|Hockley|Keenansville|Lisle|Loretto|Rosemont|Tioga
+Barrie,City,Single Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,147829,
+Bradford West Gwillimbury,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,42880,Bond Head|Bradford|Coulson's Hill|Deerhurst|Green Valley|Newton Robinson
+Clearview,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14814,Avening|Brentwood|Creemore|Dunedin|Duntroon|Glen Huron|Maple Valley|New Lowell|Nottawa|Singhampton|Stayner|Sunnidale
+Collingwood,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24811,Craigleith
+Essa,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,22970,Angus|Baxter|Egbert|Ivy|Thornton|Utopia
+Innisfil,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,43326,Alcona|Belle Ewart|Churchill|Cookstown|Gilford|Lefroy|Sandy Cove|Stroud
+Midland,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,17817,
+New Tecumseth,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,43948,Alliston|Beeton|Tecumseth|Tottenham
+Orillia,City,Single Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,33411,
+Oro-Medonte,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,23017,Craighurst|Crown Hill|Edgar|Hawkestone|Horseshoe Valley|Medonte|Moonstone|Oro|Rugby|Shanty Bay|Warminster
+Penetanguishene,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10077,
+Ramara,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10377,Atherley|Bayshore Village|Brechin|Lagoon City|Longford Mills|Sebright|Udney|Uptergrove|Washago
+Severn,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14576,Ardtrea|Coldwater|Cumberland Beach|Fesserton|Marchmont|Port Severn|Severn Bridge|Washago|Westshore
+Simcoe,County,Upper Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,,
+Springwater,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,21701,Anten Mills|Elmvale|Hillsdale|Midhurst|Minesing|Phelpston
+Tay,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,11091,Port McNicoll|Victoria Harbour|Waubaushene|Waverley
+Tiny,Township,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,12966,Balm Beach|Lafontaine|Perkinsfield|Toanche|Wyebridge|Wyevale
+Wasaga Beach,Town,Lower Tier,Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24862,Allenwood|Beachwood|Wasaga Sands
+Aylmer,Town,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,7699,
+Bayham,Municipality,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,7096,port burwell|vienna
+Central Elgin,Municipality,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,13746,belmont|port stanley|yarmouth
+Dutton/Dunwich,Municipality,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,4152,dunwich|dutton
+Elgin,County,Upper Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,,
+Malahide,Township,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,9308,south dorchester|springfield
+Southwold,Township,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,4851,
+St. Thomas,City,Single Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,42840,
+West Elgin,Municipality,Lower Tier,Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,5060,aldborough|west lorne
+North Perth,Municipality,Lower Tier,Perth,City of Stratford,CMSM,Stratford,stratford,15538,elma|listowel|wallace
+Perth,County,Upper Tier,Perth,City of Stratford,CMSM,Stratford,stratford,,
+Perth East,Township,Lower Tier,Perth,City of Stratford,CMSM,Stratford,stratford,12595,ellice|milverton|mornington|north easthope|south easthope
+Perth South,Township,Lower Tier,Perth,City of Stratford,CMSM,Stratford,stratford,3776,blanshard|downie
+St. Marys,Town,Single Tier,Perth,City of Stratford,CMSM,Stratford,stratford,7386,
+Stratford,City,Single Tier,Perth,City of Stratford,CMSM,Stratford,stratford,33232,
+West Perth,Municipality,Lower Tier,Perth,City of Stratford,CMSM,Stratford,stratford,9038,fullarton|hibbert|logan|mitchell
+Conmee,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,798,
+Dorion,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,375,
+Gillies,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,441,
+Greenstone,Municipality,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,4309,beardmore|geraldton|longlac|nakina
+Manitouwadge,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,1974,
+Marathon,Town,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,3138,
+Neebing,Municipality,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,2241,
+Nipigon,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,1473,
+Oliver Paipoonge,Municipality,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,6035,oliver|paipoonge
+O’Connor,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,689,
+Red Rock,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,895,
+Schreiber,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,1039,
+Shuniah,Municipality,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,3247,
+Terrace Bay,Township,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,1528,
+Thunder Bay,City,Single Tier,Thunder Bay,Thunder Bay District Social Services Administration Board,DSSAB,Thunder Bay,thunder_bay,108843,
+Armstrong,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,1199,
+Brethour,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,105,
+Casey,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,341,
+Chamberlain,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,311,
+Charlton and Dack,Municipality,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,686,charlton|dack
+Cobalt,Town,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,989,
+Coleman,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,517,
+Englehart,Town,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,1442,
+Evanturel,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,502,
+Gauthier,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,151,
+Harley,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,524,
+Harris,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,530,
+Hilliard,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,215,
+Hudson,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,530,
+James,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,348,
+Kerns,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,330,
+Kirkland Lake,Town,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,7750,
+Larder Lake,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,745,
+Latchford,Town,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,355,
+Matachewan,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,268,
+McGarry,Township,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,579,
+Temiskaming Shores,City,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,9634,dymond|haileybury|new liskeard
+Thornloe,Village,Single Tier,Timiskaming,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,92,
+Toronto,City,Single Tier,Toronto,City of Toronto,CMSM,Toronto,toronto,2794356,Agincourt|Cabbagetown|Don Mills|Downsview|East York|Etobicoke|Guildwood|Leaside|Long Branch|Malvern|Mimico|Mount Dennis|New Toronto|North York|North York Centre|Old Toronto|Parkdale|Rexdale|Riverdale|Scarborough|Scarborough Town Centre|The Kingsway|Thorncliffe Park|Weston|Willowdale|York|east york|etobicoke|north york|scarborough
+Cambridge,City,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,138479,
+Kitchener,City,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,256885,
+North Dumfries,Township,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,10619,
+Waterloo,Regional Municipality,Upper Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,,
+Waterloo,City,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,121436,
+Wellesley,Township,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,11318,
+Wilmot,Township,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,21429,
+Woolwich,Township,Lower Tier,Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,26999,
+Centre Wellington,Township,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,31093,elora|fergus|pt of pilkington|pt of west garafraxa
+Erin,Town,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,11981,
+Guelph,City,Single Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,143740,
+Guelph/Eramosa,Township,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,13904,pt of eramosa|pt of puslinch
+Mapleton,Township,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,10839,drayton|maryborough twp pt of pilkington|pt of nichol
+Minto,Town,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,9094,clifford|harriston|palmerston
+Puslinch,Township,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,7944,
+Wellington,County,Upper Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,,
+Wellington North,Township,Lower Tier,Wellington,County of Wellington,CMSM,Wellington,wellington,12431,arthur|mount forest|pt of mapleton|west luther
+Amherstburg,Town,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,23524,anderdon|malden
+Essex,County,Upper Tier,Essex,City of Windsor,CMSM,Windsor,windsor,,
+Essex,Town,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,21216,colchester north|colchester south|harrow
+Kingsville,Town,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,22119,gosfield north|gosfield south
+LaSalle,Town,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,32721,
+Lakeshore,Municipality,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,40410,belle river|maidstone|rochester|tilbury north|tilbury west
+Leamington,Municipality,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,29680,mersea
+Pelee,Township,Single Tier,Essex,City of Windsor,CMSM,Windsor,windsor,230,
+Tecumseh,Town,Lower Tier,Essex,City of Windsor,CMSM,Windsor,windsor,23300,sandwich south|st clair beach
+Windsor,City,Single Tier,Essex,City of Windsor,CMSM,Windsor,windsor,229660,
+Aurora,Town,Lower Tier,York,Regional Municipality of York,CMSM,York,york,62057,
+East Gwillimbury,Town,Lower Tier,York,Regional Municipality of York,CMSM,York,york,34637,Brown Hill|Holland Landing|Holt|Mount Albert|Queensville|Ravenshoe|River Drive Park|Sharon
+Georgina,Town,Lower Tier,York,Regional Municipality of York,CMSM,York,york,47642,Baldwin|Belhaven|Jackson's Point|Keswick|Pefferlaw|Port Bolster|Sutton|Sutton West|Udora|Virginia|Willow Beach
+King,Township,Lower Tier,York,Regional Municipality of York,CMSM,York,york,27333,Ansnorveldt|Kettleby|King City|Laskay|Lloydtown|Nobleton|Pottageville|Schomberg|Snowball
+Markham,City,Lower Tier,York,Regional Municipality of York,CMSM,York,york,338503,Berczy Village|Box Grove|Buttonville|Cachet|Cathedraltown|Cornell|Markham Village|Milliken|Thornhill|Unionville
+Newmarket,Town,Lower Tier,York,Regional Municipality of York,CMSM,York,york,87942,
+Richmond Hill,City,Lower Tier,York,Regional Municipality of York,CMSM,York,york,202022,Bayview Hill|Jefferson|Mill Pond|Oak Ridges
+Vaughan,City,Lower Tier,York,Regional Municipality of York,CMSM,York,york,323103,Concord|Kleinburg|Maple|Thornhill|Woodbridge
+Whitchurch-Stouffville,Town,Lower Tier,York,Regional Municipality of York,CMSM,York,york,49864,Ballantrae|Gormley|Musselman's Lake|Stouffville
+York,Regional Municipality,Upper Tier,York,Regional Municipality of York,CMSM,York,york,,

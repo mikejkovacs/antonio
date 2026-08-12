@@ -41,3 +41,7 @@ research/source_pdfs/*
 
 # Transient golden-test subset output (the full-run baseline golden_test_results.json IS tracked)
 golden_test_results_subset.json
+
+# Downloaded source snapshots for the projected-Ontario name fixture (re-fetchable;
+# scripts/build_projected_ontario_names.py --refresh)
+scripts/fixtures/.source_cache/
