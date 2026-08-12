@@ -295,9 +295,90 @@ exactly the rural families the local tier exists to reach.
 
 ---
 
-## SESSION E0c — Blind protocol validation on Halton (go/no-go for the waves)
+## SESSION E0c — Blind protocol validation on Halton ✅ DONE (2026-08-12) — **GO**
 
-*Paste from here.*
+**Milestone M-E0c met. Measured row recovery: 25/25 = 100%. Coverage grid: 28/28 dispositioned.
+Both bars cleared → GO for W1.** No paid run; no served byte moved. Canonical record:
+`notes/dossiers/halton.md`. Runbook is now **v1.9**.
+
+**The two crosswalk columns shipped first** (`6cce778`). `designation` and `service_area` are now data on
+`geography_crosswalk`, seeded from the committed MMAH snapshot and checked against it on every commit.
+`service_area_of()` and `area_groups()` read the column, so an area can hold municipalities of different
+tiers — which is exactly what London + Middlesex is. `municipality_forms()` emits only the real designation:
+**live tokens 406 → 288 with zero bare names lost**, province-wide ambiguities at 47 areas **26 → 20**, and
+the live tokens the whole expansion breaks **2 → 1** (`hamilton`, W4). `AMBIGUOUS_TOKEN_RESOLUTIONS` added,
+empty, with its rules written down. **Acceptance test passed: core and all six slices byte-identical**; only
+the unserved full-mode artifact gained the columns. Writing the seeder surfaced the hazard immediately — a
+name-keyed lookup handed the City of Hamilton the *Township* of Hamilton's designation.
+
+**Recovery, by class** (answer key = the strip diff, opened only after the candidate set was frozen):
+
+| Class | Key | Recovered | |
+|---|---:|---:|---|
+| Local programmes | 14 | 14 | 100% |
+| Local resources | 5 | 5 | 100% |
+| Single-area interactions | 2 | 2 | 100% |
+| Crosswalk rows | 4 | 4 | 100% — **geography spine ASSISTED** by the validator's MMAH check, declared |
+| Cross-area catchment extensions | 6 | 6 | 100%, and **no duplicate body was authored** |
+| Former-municipality alias tokens | 28 | 28 | 100% (Burlington's six came back **unsourced** — re-source them) |
+
+**⚠ THE SWEEP DID NOT CONVERGE, AND THAT IS THE FINDING.** Three passes, none dry; the frontier-model critic
+then found **20 holes, 7 genuinely new**. Pass 2's angles were not more of pass 1 — they produced whole
+categories pass 1 could not structurally reach. **The modality table was incomplete, not the diligence.**
+Runbook v1.9 adds three modalities and tightens the stopping rule to *two dry passes across the full table*.
+
+**Three FALSE ABSENCES were measured** — the most valuable output of the run:
+1. A competent fetch-only agent wrote *"the Town of Halton Hills has no recreation fee-assistance programme
+   of its own."* It has one, inside a **collapsed JavaScript accordion** on a different page, reachable only
+   by driving a browser. → **a fetch-only "not found" is no longer a verified absence** (runbook Phase B step 0).
+2. The community index reported **no Down syndrome association** for Halton; the school boards' SEAC lists
+   have one.
+3. The community index reported **no adult dual-diagnosis provider**; there is one — on the *neighbouring
+   region's* healthline (St. Joseph's Hamilton), invisible to a "Halton"-scoped sweep.
+
+**Modality calibration the waves should weight** (measured yield, not opinion):
+- **Agency snowball is the highest-yield modality** — organisations list each other, and the small ones exist
+  only on a bigger one's resource page. Its three richest artefacts were unreachable by directory search.
+- **Provincial programme → local delivery agent** produced an entire layer (lead-agency designations, the
+  ODSP-ES provider list from open data, ADP authorizers) that seven pass-1 modalities never touched.
+- **Local news + council/staff reports** is the only modality that sees *change* — and the only one that
+  could settle whether a programme with a dead public page was still running.
+- **School-board guides beat government pages** for naming small local agencies. Run both boards: Halton's
+  Catholic board publishes a transition guide naming agencies with addresses; the public board names none.
+- Low relative yield for effort: service clubs and fraternal orders (near-total verified absence), and
+  wish/dream charities (zero new area-specific rows).
+
+**Two hard operational limits found:** the **WebSearch 200-call session cap bound in six of thirteen agents**
+(this will bite hard at 5–7 areas per wave), and **direct PDF fetches return unparsed binary** —
+`r.jina.ai` clears both that and most 403s, **but only if the inner scheme stays `https`**.
+
+**Free finds — real Halton gaps, ~15 programme-class and ~25 provider-class**, listed in the dossier §7.
+They close **both** symmetry-audit flags for Halton (home-accessibility repair, adapted recreation) and add
+the elopement-safety, crisis-line, transition-internship and public-health-dental cells. **Not shipped this
+session — batched into W1** (see the W1 block; they are slice-only and gate narrow, but they ride W1's full
+gate anyway, so there is nothing to gain from a separate $2–5 run).
+
+**Freshness corrections the run produced against LIVE rows:** Burlington's rec fee assistance widened to
+LICO+25% with two-year approvals; `prog_milton_access_plus`'s explicit "re-verify the fare" is **resolved**
+(conventional fare, cash $4.25 from 2026-01-02, SPLIT covers 100% for eligible Milton residents);
+**CWSDS emptied five group homes in Oct 2025 and was struck Nov 2025 – Mar 2026**, with a broader Ontario
+community-services strike still running on 2026-08-10 — capacity behind several shipped rows cannot be
+assumed; **United Way Halton & Hamilton dissolved 2026-04-01**.
+
+**Also fixed on main:** the shard-reconstruction negative tests could pass *vacuously* — the "stranger slice"
+was only required to be foreign to the multi-area fixture, so when it landed on the single-area row's own
+area the corruption was a no-op. Removing Halton made them collide immediately; any wave that reorders
+`local_resources` could have done the same.
+
+**Instruments committed:** `scripts/strip_area_for_blind_validation.py` (mechanical, refuses to run anywhere
+with a `.git`), `notes/dossiers/halton.md`, 28 Halton rows in `notes/coverage_grid_dispositions.csv`,
+3 new locale fixtures, 3 new phone-ledger lines (HARP status · APSW delivery agent · the ActiVan cash fare).
+
+---
+
+## SESSION E0c — original block (superseded by the DONE record above)
+
+*Kept for provenance. Do not re-run.*
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
 
@@ -358,6 +439,97 @@ recovery rate. **Do the memory and plan updates from the MAIN checkout, not the 
 blind worktree is throwaway by design. **On GO: write `## SESSION W1` into this plan as a concrete block — the W‹n› template with wave
 number, W1's areas, and retro area (Toronto) filled in from the manifest — so the owner pastes it verbatim,
 editing nothing.**
+
+---
+
+## SESSION W1 — Ottawa · Durham · Waterloo · London · Niagara (retro: Toronto)
+
+*Paste from here. Nothing to edit — the parameters are already filled.*
+
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+
+**Operate autonomously end-to-end.** Stop points: (1) the paid wave gate (estimate ~$10; get go-ahead);
+(2) the production push (one batched deploy for the whole wave); (3) a judgment fork — including any
+recall/proactivity regression the attribution protocol sustains, and any cross-area interaction candidate
+that resists the allowlist decision. **Ground truth is the repo + project memory, not this prompt** — ground
+in `notes/ontario_wave_manifest.md` (this wave's rows), `landscape_onboarding_runbook.md` **v1.9** §4/§4A
+(the method — follow it, don't reinvent it), **`notes/dossiers/halton.md` (E0c's measured modality
+calibration — read §2, §3 and §5 before briefing a single finder agent)**, and the wave tracker's prior rows.
+Prereqs: E0, E0b, E0c GO. **This is the first wave; there are no prior waves to inherit from.**
+
+You're picking up **Antonio**. Job: onboard **Ottawa, Durham, Waterloo, London and Niagara** end-to-end to
+the six-test bar, run the retro pass on **Toronto**, ship **E0c's Halton gap batch**, gate, ship. **The bar is
+the world's best understanding of these areas' disability benefits landscape — comprehensiveness is proven by
+receipts, not asserted.**
+
+**W1-specific hazards, already known — do not rediscover them:**
+- **London is the first area where `service_area` earns its keep.** The City of London is single-tier and is
+  also the Service System Manager for **Middlesex County's** lower-tier municipalities. They are ONE service
+  area holding municipalities of two different tiers. E0c's `area_groups()` handles it; write the column
+  correctly and read the rendered lead-in, which will describe London as a two-tier area.
+- **Carry the area-name aliases.** A Strathroy family writes **"Middlesex"**, never "London". The manifest
+  gives the `area-name aliases to carry` line per area; W1 has several.
+- **Collisions: W1 breaks nothing** (measured, E0b + re-measured E0c). Confirm from the exclusion-list diff
+  anyway — that is the check, not the prediction.
+- **Ottawa and Durham are large single/two-tier areas with their own transit and recreation tiers;
+  Niagara has 12 lower-tier municipalities.** Budget the per-municipality symmetry work accordingly — E0c
+  showed the four-town recreation/tax/snow layer diverges *within* a region in ways no regional page states.
+
+**Per area (fan out the research — parallel agents per the runbook; verification is never diluted):**
+1. **Geography first (Phase A):** crosswalk rows with correct `municipality_type`, **`designation`** and
+   **`service_area`** (both required, both checked against the MMAH snapshot — the validator quotes the
+   official value at you); CMSM sourced per-municipality from the official list, never inferred from the
+   region name; separated-city handling per Phase A step 5; the manifest's area-name aliases; then regenerate
+   the matcher and **read the exclusion-list diff**, dispositioning every newly-ambiguous token per the E0b
+   policy (`AMBIGUOUS_TOKEN_RESOLUTIONS`, one reasoned entry, or drop).
+2. **Multi-modal finder passes, each modality blind to the others — run the FULL v1.9 table**, which now
+   includes **agency snowball**, **provincial programme → local delivery agent**, and **local news +
+   council/staff reports**. E0c measured those three as the highest-yield and they did not exist in v1.7.
+   **Continue until two consecutive passes across the full table surface zero new candidates** — record the
+   convergence curve. E0c's Halton run needed more than three passes and still had holes; plan for four.
+3. **Adversarial critic pass:** a FRESH agent on the **frontier model (`model: fable` via the Agent tool)**,
+   different search angles, scored solely on holes found, **and asked for structural criticisms as well as
+   rows** — E0c's critic found that one municipality sits on the neighbouring region's side of every health
+   boundary, which changed how every Burlington row had to be written.
+4. **Verification to the six-test bar** per candidate. **A fetch-only "not found" is NOT a verified absence**
+   — it must survive a browser check, and the disposition names the method. Use the Phase B step 0 toolkit
+   (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Budget the WebSearch
+   allowance — the 200-call cap bound six of thirteen agents in E0c and this wave has five areas.**
+   Thin-where-real allowed; every phone-only fact → `notes/phone_ledger.md`. `low` confidence = does not ship.
+5. **Depth:** the deep-dive rubric on each shipped programme, or an explicit thin-flag — never silently shallow.
+6. **The grid:** every template cell dispositioned — a row, or a **verified absence with source and date**.
+   Municipal-tier cells need a disposition **per lower-tier municipality**. No blank cells.
+7. **Golden scenarios (≥2 per area, `area` slug set, at least one local must-include) + locale fixtures.**
+8. **Interactions:** local gateway/auto-qualify/reuse edges; any cross-area candidate goes through the
+   allowlist decision consciously.
+
+**Per wave:**
+9. **Ship E0c's Halton gap batch** — `notes/dossiers/halton.md` §7 lists ~15 programme-class and ~25
+   provider-class finds, plus three corrections to live rows and three new phone-ledger lines. They close
+   both of Halton's symmetry-audit flags. Verify each to the six-test bar before shipping; **HARP and the
+   APSW question are phone-first, not web-first.**
+10. **Retro pass on Toronto** — critic + convergence top-up + verified-absence grid backfill against the
+    existing rows, using the v1.9 modality table. NOT a freshness refresh.
+11. **Symmetry audit** across this wave + all covered areas; every flag resolved.
+12. **Regenerate + measure:** `sh scripts/regenerate_artifacts.sh`; validators green; **report core tokens and
+    the deepest slice** vs the absolute budgets (core warn 280K/fail 300K; slice warn 45K/fail 50K) in the
+    tracker row. A budget warn = flag to the owner at the gate stop point; a fail = stop.
+13. **Gate (STOP POINT):** control = `--context-mode wave --wave-areas ottawa,durham,waterloo,london,niagara,toronto`;
+    treatment = the wave build. Both arms `--thinking disabled`, verified from the stamped results config.
+    New areas' scenarios + the standing suite subset per §4A. Attribution protocol strictly: resample before
+    believing any regression, and any regression surviving the first resample gets its attribution read done
+    by a frontier-model (Fable) subagent; canaries #3/#7/#28 hand-read. **Also settle test #37's 3500-char
+    cap here at ≥5 samples per arm** — E0b left it deliberately undecided with its five banked samples in the
+    file. Zero sustained content regressions to ship.
+14. **Ship (STOP POINT):** one batched deploy (five new slices + the Halton slice + the core rewrite).
+    Post-deploy: one real conversation in a NEW wave area — locale lands, slice attaches, the Neon row shows
+    the exact core+slice sum; `npm run verify:turns` clean.
+15. **Close-out:** dossiers committed per area (`notes/dossiers/<slug>.md`); phone ledger updated; tracker row
+    filled in `notes/ontario_wave_manifest.md`; **update this plan with anything W2 must inherit — especially
+    a measured per-area cost in wall-clock and agent count, since E2's capacity model is built from it.**
+    **Finally, write the `## SESSION W2` block into this plan** (W2's areas and retro area from the manifest)
+    so the owner pastes a ready block. **After W2:** include a one-paragraph wave-size recommendation
+    (stay 5–7 vs go 10–12) with the evidence.
 
 ---
 
@@ -481,6 +653,7 @@ file tracks only session status:
 |---|---|
 | E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
 | E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 |
-| E0c — blind Halton validation | PENDING — **plus the two crosswalk columns from E0b's structural findings** |
-| W1 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
+| E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9 adds 3 modalities + tightens the stopping rule. $0 |
+| W1 — Ottawa · Durham · Waterloo · London · Niagara (retro Toronto) | **READY — block written, paste verbatim.** Carries E0c's Halton gap batch |
+| W2 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
 | E2 — refresh method (after wave 3) | PENDING |

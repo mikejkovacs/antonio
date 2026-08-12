@@ -16,6 +16,31 @@ effort**: narrow task framing, modeling from landing pages instead of source doc
 completeness-critic. The fix is a reusable toolkit, not a persona prompt (a persona alone is persuasion and
 risks confident fabrication — [[pre-send-check-over-prose]], [[reliability-over-polish]]).
 
+**THE METHOD IS NOW MEASURED, NOT ASSERTED (2026-08-12, session E0c).** Halton — an area already built to the
+six-test bar — was deleted from a history-less copy of the repo (mechanically, via
+`scripts/strip_area_for_blind_validation.py`, so the answer key is the strip diff) and the onboarding method
+was re-run against it blind. **Row recovery: 25/25 = 100%** — 14 programmes, 5 local resources, 2 interactions,
+4 crosswalk rows — plus 6/6 cross-area catchment extensions and 28/28 alias tokens, with the coverage grid
+28/28 dispositioned. **This is the sprint's quality constant.** Caveat declared, not buried: the geography
+spine (municipality names, tier, designation, service area) was **assisted** by `validate_data.py`'s MMAH
+check, which cannot be removed without the validator failing to run.
+
+**But the sweep did NOT converge, and that is the more useful result.** Three passes, none dry; a
+frontier-model critic then found 20 holes, 7 genuinely new. Pass 2's angles were not more of pass 1 — they
+produced whole categories pass 1 could not structurally reach. **The modality table was what needed fixing,
+not the diligence.** Runbook **v1.9** therefore adds three modalities — **agency snowball** (organisations
+list each other; the small ones exist only on a bigger one's resource page — the highest-yield modality
+measured), **provincial programme → local delivery agent**, and **local news + council/staff reports** (the
+only modality that sees change) — and tightens the stopping rule to *two dry passes across the full table*.
+
+**Three FALSE ABSENCES were measured**, which is what a blind run is for. A competent fetch-only agent wrote
+that a town had no recreation subsidy; it had one, inside a collapsed JavaScript accordion. The community
+index reported no Down syndrome association (the school boards' SEAC lists have one) and no adult
+dual-diagnosis provider (there is one, on the *neighbouring region's* healthline). **So a fetch-only "not
+found" is no longer a verified absence** — it must survive a browser check and the disposition names the
+method. Full record: `notes/dossiers/halton.md`; see [[landscape-onboarding-runbook-plan]] and
+[[url-freshness-bot-block-false-negatives]].
+
 **STATUS (2026-06-23): ✅ PHASE 2.5b COMPLETE + the Phase-3 row-build DONE + DATA GATE PASSED.** The full
 conviction sweep ran: census → federal Tier-1 (DTC/CDB/RDSP) → provincial Tier-1 (DSO/Passport/ACSD/OAP/ADP) →
 Tier-2 (FMHC/Enhanced Respite/Trillium/HVMP/Residential) deep-dives → **local breadth census over all 5 regions**

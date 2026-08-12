@@ -1,9 +1,32 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.8 (2026-08-12 — E0c: the service area and the designation become crosswalk COLUMNS, checked against the province; area-name aliases required)
+**Version:** 1.9 (2026-08-12 — E0c: the blind Halton validation. **Measured row recovery 100% (25/25).** Three modalities added to Phase B, the stopping rule tightened, and the fetch-only false absence made a named failure mode)
+
+> **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
+> history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
+> (14 programmes · 5 local resources · 2 interactions · 4 crosswalk rows), plus 6/6 cross-area catchment
+> extensions and 28/28 alias tokens, with the coverage grid 28/28 dispositioned. The geography spine was
+> partly assisted by the validator's MMAH check and that is declared in the dossier.
+> **But the sweep did NOT converge**: three passes, none dry, and the critic still found seven new things.
+> The recovery number says the method finds what it looks for; the convergence result says **the modality
+> table was what needed fixing, not the diligence.** Full record: `notes/dossiers/halton.md`.
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.9 (2026-08-12)** — **what the blind Halton validation changed (session E0c).** Recovery was perfect;
+  the *sweep* was not, and four fixes follow from that. (1) **Three modalities added to Phase B** —
+  **agency snowball** (organisations list each other; the small ones appear only on a bigger one's resource
+  page — the highest-yield modality measured), **provincial programme → local delivery agent** (produced an
+  entire layer seven other modalities missed), and **local news + council/staff reports** (the only modality
+  that sees what is new, ending or just changed, and the one that resolved whether a programme with a dead
+  public page was still running). (2) **The stopping rule now requires two dry passes across the FULL
+  modality table** — Halton's seven-modality pass 1 did not converge and pass 2's *new* angles produced whole
+  categories, so "two dry passes" of whichever angles you started with proves nothing. (3) **A fetch-only
+  "not found" is no longer a verified absence** — a fetch-only agent wrote that a town had no recreation
+  subsidy when the programme was sitting in a collapsed JavaScript accordion; an absence must now survive a
+  browser check and the disposition must name the method. (4) **Phase B step 0 gains a fetchability toolkit**
+  — the `r.jina.ai` scheme rule, CIOC search-parameter recovery, and the search-budget warning that bit six
+  of thirteen agents. Also: the critic is now asked for **structural** criticisms, not only rows.
 - **v1.8 (2026-08-12)** — **Phase A stops inferring what the province already states (session E0c).** Two new
   crosswalk columns, both required, both checked against the committed MMAH snapshot by `validate_data.py`.
   (1) **`service_area`** — the Service System Manager's area, written down instead of inferred from
@@ -333,15 +356,54 @@ The modalities, each a genuinely different way of finding the same landscape —
 | Municipal sites | **every lower-tier municipality**, separately — recreation and transit live here and differ town by town |
 | 211 Ontario | the community index, searched by need rather than by name |
 | Funding aggregators | charity and grant directories (the source class that found the whole 2026-08 charity batch) |
-| CTC / hospital family-resource guides | what the providers hand parents, which is often a better index than any government page |
+| CTC / hospital / **school-board** family-resource guides | what the providers hand parents, which is often a better index than any government page. **Include both school boards** — E0c found the Catholic board's transition guide naming local agencies with addresses while the public board's named none |
 | Regional community legal clinic | the ODSP/appeals view of what exists locally |
-| Whatever E0c's calibration weighted up | the blind validation measures which modality found which row — weight accordingly |
+| **Agency snowball** *(added by E0c — the highest-yield modality it measured)* | directories list organisations; **organisations list each other**, and the small ones appear only on a bigger one's "community resources" page. Walk partner lists, referral pages, newsletters, annual reports and funder grantee lists, then repeat one level deeper on anything new. In Halton this produced the three richest artefacts of the whole sweep, none of them reachable by directory search |
+| **Provincial programme → local delivery agent** *(added by E0c)* | for each provincial/federal programme with a named local agent, ask *who runs this here, at what address, on what phone*. This produced an entire layer seven other modalities missed — lead-agency designations, the ODSP-Employment-Supports provider list from provincial open data, ADP authorizers. **Where the answer is "administered centrally, no local agent", that is a real answer and gets recorded** |
+| **Local news + council/staff reports** *(added by E0c)* | the only modality that sees what is **new, ending, or just changed** — and the only one that resolved whether a programme with a dead public page was still running. A staff report states a programme's rules and uptake more precisely than its public page. The service manager's **grant-recipient list is itself a programme index** |
 
 **A flat curve from pass 1 is a finding about the sweep, not about the area.** Three passes that each surface
 nothing, in an area with 60,000 people and a recreation department, means the modality set was too narrow.
 
+**⚠ AND THE CONVERSE, MEASURED IN E0c: two dry passes only mean something if the MODALITY SET IS COMPLETE.**
+Halton ran seven modalities in pass 1 and did not converge; pass 2's three *new* angles then produced whole
+categories pass 1 could not structurally reach, and the critic found seven more things after that. The
+stopping rule is therefore **two consecutive dry passes across the FULL table above**, not two dry passes of
+whichever modalities you happened to start with. A pass that only repeats earlier angles cannot count as dry.
+
 **Steps:**
-0. **Probe each authoritative domain's access method FIRST, and record it in the §6 parameter block.** Before deep verification, spend one probe per domain to learn how to read it — this saves a dozen wasted round-trips later. Observed methods (Hamilton + Peel):
+0. **Probe each authoritative domain's access method FIRST, and record it in the §6 parameter block.** Before deep verification, spend one probe per domain to learn how to read it — this saves a dozen wasted round-trips later.
+
+   **⚠ A FETCH-ONLY "NOT FOUND" IS NOT A VERIFIED ABSENCE (measured, E0c).** In Halton, a competent agent
+   working fetch-only wrote *"the Town of Halton Hills has no recreation fee-assistance programme of its
+   own."* It has one. The canonical page was dead, the Town's own camps page linked to a 404, its site
+   search returned an empty shell, and the surviving text sat inside a **collapsed JavaScript accordion** on
+   a different page — reachable only by driving a browser and clicking it open. **Before writing any cell as
+   a verified absence, the absence must survive a browser check of the responsible body's own site**, and
+   the disposition must say which method established it. Two more false absences from the same run: the
+   community index reported no Down syndrome association (the school boards' SEAC lists have one), and no
+   adult dual-diagnosis provider (there is one, on the *neighbouring region's* healthline).
+
+   **Techniques that paid for themselves in E0c — try these before concluding a source is unreachable:**
+   - **`https://r.jina.ai/<url>` extracts text from PDFs and clears most 403s.** Direct PDF fetches return
+     unparsed binary. **The inner scheme must stay `https` — `r.jina.ai/http://…` fails with 422 every
+     time.** That one detail opened two anchor-provider sites that had 403'd across three passes.
+   - **A CIOC community directory's keyword search** (`halton.cioc.ca`, `hipinfo.ca` and their kin) is
+     `results.asp?STerms=<terms>`, with a `CMID=<n>` community filter and `CMType=L` to switch *areas
+     served* → *located in*. Recover the parameters by fetching `<host>/pages/search-widgets` **and asking
+     for every embeddable snippet character-for-character, including form action URLs and input names** — a
+     summarising prompt, or the same page through a text proxy, silently drops them. `tresults.asp?TC=<code>`
+     returns a taxonomy node's full unpaginated list.
+   - **A 403 or a TLS error on a gov/agency host is usually bot-blocking, not death** (memory
+     `url-freshness-bot-block-false-negatives`). If two independent proxies also fail *at the origin*, the
+     host is blocking datacentre egress — say so rather than recording the body as defunct.
+   - **Municipal CMS origins survive site rebuilds**: when `town.ca/...pdf` 404s after a redesign, the same
+     path on the CMS origin host often still serves.
+   - **Budget the search allowance.** E0c hit a **200-call WebSearch session cap in six of thirteen agents**.
+     At wave scale this binds hard — brief agents to lead with direct URL probing and sitemap enumeration,
+     and to keep search for disambiguation.
+
+   Observed methods (Hamilton + Peel):
    - **Chrome MCP** (`navigate` + `get_page_text` + `javascript_tool`) — needed for sites that WAF-block robots (hamilton.ca) and works for peelregion.ca. **Caveat:** some sites (peelregion.ca) hold a long-poll connection so `find` / `read_page` never reach `document_idle` (45s timeout) — use `get_page_text` + `javascript_tool` instead, not `find`/`read_page`.
    - **WebFetch** — works for many org/city sites (mississauga.ca, brampton.ca, and the Peel DD-provider/legal-clinic sites). Note: the Chrome MCP allowlist **blocks** mississauga.ca / brampton.ca ("Navigation to this domain is not allowed"), but WebFetch serves them — the opposite of hamilton.ca. There is no universal rule; probe.
    - **Extract child URLs, don't guess them.** Deep pages rarely follow the obvious pattern (Peel's TransHelp apply page is `/services/transhelp-eligibility`, not `/transhelp/apply` — the guess 404'd). Pull real hrefs from the hub page via `javascript_tool` (map links to `URL.pathname` to dodge the privacy guard that blocks query-string output), then verify each.
@@ -386,6 +448,13 @@ because at 41 areas an optional step is an omitted one.
 3. Require it to **document where it hunted** — sources, angles, queries. *An empty report after a genuine
    hunt is itself evidence that the area is converged; a lazy one is not, and the only way to tell them apart
    is the hunt record.*
+   - **Ask it for STRUCTURAL criticisms as well as rows.** In E0c the critic's rows were useful and its
+     structural findings were worth more: that one municipality sits on the *neighbouring* region's side of
+     every health boundary (so a "Halton" sweep is systematically thin for it), that the flagship agencies
+     are not the area's own agencies, and that specialized transit is four municipal fiefdoms rather than a
+     regional system. None of those is a row; each one changes how every row must be written.
+   - Its standard for a grid: ***"An inventory that is silent where the landscape is empty cannot be
+     distinguished from one that didn't look."***
 4. **Disposition every finding like any other candidate** — through Phase C's relevance gate and six-test bar.
    A critic finding is a candidate, not a row.
 

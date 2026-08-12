@@ -1,11 +1,36 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.7: §4A carries the gate-scope rule, and §4 carries the WAVE method — dry-pass stopping rule, adversarial critic as its own phase, coverage grid + evidence dossier as deliverables."
+description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.9: MEASURED at 100% row recovery by a blind re-run, with 3 modalities added and a fetch-only 'not found' no longer accepted as a verified absence."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d967130a-3f98-4133-b714-01603322c637
 ---
+
+## Runbook **v1.9** (2026-08-12, session E0c) — the method is now MEASURED
+
+E0c deleted Halton from a history-less copy of the repo and re-ran §4 against it blind.
+**Row recovery 25/25 = 100%; coverage grid 28/28 dispositioned.** That number is the sprint's quality
+constant and it lives in the runbook header. Geography spine partly assisted by the validator's MMAH check —
+declared, not buried.
+
+**The sweep did NOT converge**, which mattered more. Three passes, none dry; the critic then found 20 holes,
+7 new. Pass 2's angles reached categories pass 1 structurally could not. Four changes follow:
+1. **Three modalities added to Phase B** — **agency snowball** (organisations list each other; the small ones
+   exist only on a bigger one's resource page — highest measured yield), **provincial programme → local
+   delivery agent** (an entire layer seven modalities missed), **local news + council/staff reports** (the
+   only modality that sees *change*, and the one that settled whether a programme with a dead public page
+   was still running).
+2. **The stopping rule now requires two dry passes across the FULL modality table** — not two dry passes of
+   whichever angles you started with.
+3. **A fetch-only "not found" is NOT a verified absence.** Measured: a competent agent wrote that a town had
+   no recreation subsidy while the programme sat in a collapsed JavaScript accordion. An absence must survive
+   a browser check and the disposition names the method.
+4. **Phase B step 0 gains a fetchability toolkit** — `r.jina.ai` (**the inner scheme must stay `https`**),
+   CIOC search-parameter recovery via `/pages/search-widgets` asked for character-for-character, and the
+   WebSearch 200-call cap that bound six of thirteen agents.
+Also: the critic is now asked for **structural** criticisms, not only rows — in E0c those were worth more.
+Full record `notes/dossiers/halton.md`; see [[layer1-comprehensiveness-model]].
 
 ## Runbook **v1.7** (2026-08-12, session E0b) — §4 is now the method the 41-area sprint runs
 
