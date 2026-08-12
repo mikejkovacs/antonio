@@ -83,9 +83,44 @@ Fable end-to-end and the two waves are compared before deciding the remainder.
 | **M-W1…W~7** coverage | Per wave: every area's grid 100% dispositioned (row or verified absence), convergence recorded (2 consecutive dry passes), critic report dispositioned, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 50K re-measured, dossiers committed, tracker row filled. Sprint ends at **47/47 areas** |
 | **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
 
-**Spend forecast (owner approvals in bold):** E0 ~**$12–15** (two arms + resample headroom) · E0c ~**$2–5**
-(narrow Halton gate, or batched into W1) · waves ~**$10 each** (~$70 total at 7 waves) · E2 $0. Grand total
-≈ **$90–100** across ~9 approvals. Each wave also batches its one cold core rewrite (~$0.59) into a single deploy.
+## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
+
+**The forecast below used to read ~$90–100 for the whole sprint. That number only ever counted PAID GOLDEN
+RUNS. It never counted the research — which is where almost all the money actually goes.**
+
+**Golden-gate API spend** (unchanged, and still the only thing needing per-run owner approval):
+E0 **$14.12** actual · E0b $0 · E0c $0 · waves ~**$10 each** (~$70 at 7 waves) · E2 $0 → **~$85 total**.
+
+**Research/usage spend — MEASURED on E0c, from the session transcripts:**
+
+| | |
+|---|---|
+| Effective tokens for one area, blind, to convergence-attempted depth | **71.1M** |
+| Agents | **25** (12 launched by the executor, **13 spawned by the agents themselves**) |
+| Tool calls | 2,715, of which **1,977 web fetches** |
+| Split | research agents **74%** · orchestrator **25%** · adversarial critic **1.5%** |
+| Mechanism | **~89% of agent cost is INPUT** — about half of everything is agents *re-reading* pages they already fetched. Only 9% is generation |
+
+**At that rate 41 areas is roughly 30× the written forecast.** Halton is on the expensive side (four
+municipalities, two tiers, a split home-care boundary); Ottawa is single-tier and simpler, Niagara's twelve
+municipalities and Durham's eight will be worse.
+
+**OWNER DECISION (2026-08-12): pace the cost, do not cut the depth.** Usage-plan upgrade plus overage off,
+letting sessions stop at the limit and resume — converting money into wall-clock, which is the cheaper
+currency here. Rationale, and it is evidence-based rather than cautious: **Halton had already been through
+three passes before E0c and still yielded ~40 gaps.** Depth is what produces the value; the measured false
+absences show what thinning it costs.
+
+**Free savings taken regardless** (no quality risk, none of them changes what gets looked at):
+1. **Fan-out bounded** — runbook v1.10. Unobserved agent-spawned sub-hunts were 25% of the run.
+2. **Orchestrator stops hoarding** — work from persisted findings files rather than holding every report in
+   context. The orchestrator's own quarter is mostly re-sent context.
+3. **Report caps** — the hunt records ran long and can lose a third without losing a fact.
+4. **The national/provincial funder register built ONCE**, province-wide, instead of per area (~10%; see the
+   E0c DONE record for why this is only the genuinely invariant slice and not the whole funding modality).
+
+**Open and being measured (session E0d):** whether the finder agents can run on a cheaper model without
+losing discovery. **Not assumed either way** — the block below says how it is decided.
 
 ---
 
@@ -451,6 +486,69 @@ editing nothing.**
 
 ---
 
+## SESSION E0d — Can the finder agents run on a cheaper model? (measured, not argued)
+
+*Paste from here. Runs BEFORE W1. No paid golden run, no data rows, no served bytes.*
+
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, and then
+**`notes/dossiers/halton.md` §0, §3, §4.1 and §7** — the E0c dossier is both the fixture's answer key and
+this experiment's benchmark.
+
+**Why this exists.** E0c cost ~71M effective tokens for one area, and 74% of that was the finder agents.
+If they run as well on a cheaper tier, the sprint costs a fraction. **The question is not answerable by
+argument** — and it is *not* answerable by the obvious experiment either, which is the trap this block exists
+to avoid.
+
+**⚠ THE TRAP: do NOT score this on the 25 answer-key rows.** They are saturated — roughly **four independent
+modalities found each one**, so nearly any configuration recovers them and the number has almost no
+discriminating power. The ~40 gap finds that made E0c worth running averaged **~1.1 modalities each**. A cheap
+configuration will very likely score 95%+ on the answer key and still miss most of what matters. **Score on
+overlap with the gap finds.**
+
+**Method — one variable, everything else held:**
+1. Rebuild the blind fixture: fresh history-less copy, `scripts/strip_area_for_blind_validation.py --area
+   halton`. Deterministic, so the fixture and answer key are identical to E0c's.
+2. Re-run **the same 12 executor-launched briefs, verbatim** (they are in the E0c session transcript). Same
+   modalities, same pass structure. Reusing the exact prompts is what makes the model the only variable and
+   removes hindsight steering.
+3. **Finders on Sonnet 5.** Not Haiku — Sonnet already beat Opus on this project's own golden suite at 0.40×
+   ([[sonnet5-solo-golden-eval]]), which makes it the highest-prior candidate; and if it passes, most of the
+   saving is captured anyway. That eval measured *answering from cached context*, not multi-step web
+   research, so it is a prior and not a result.
+4. **Critic stays on Fable** — it was **1.5%** of E0c's cost and produced 7 of the run's new findings. It is
+   the last thing to downgrade and there is nothing to gain by testing it.
+5. **Orchestrator stays Opus**, so the honest claim is *cheap finders under an expensive orchestrator*.
+6. **Fan-out per runbook v1.10** — ≤2 sub-agents, one level deep, distinct source class, declared and
+   reported, **model named explicitly in the brief** (a sub-agent may inherit the *session* model rather than
+   its parent's, so unstated it would silently run Opus and invalidate the arm).
+7. Capture per-agent tokens and tool calls, and verify from the transcripts afterwards that every agent
+   actually ran on the intended model.
+
+**The decision rule — fixed BEFORE the run, so neither party rationalises the result:**
+
+| Result | Reading | Action |
+|---|---|---|
+| **<95%** of the 25 known rows | clearly worse | stop; keep the current model |
+| ≥95% known rows but **<70%** of the ~40 gap finds | saturating on the easy layer, missing the valuable one — **the expected outcome** | keep the current model; pace the cost |
+| ≥95% and **≥85%** of gap finds | cheap finders viable | **run a second cheap sample to confirm before acting** — one sample cannot separate model from run-to-run variance ([[golden-suite-variance-floor]]) |
+| 70–85% of gap finds | ambiguous | split by modality: cheap for mechanical sweeps (walking four municipal sites against a checklist), current model for snowball, news/council and the critic |
+
+Run **one** cheap sample first. A second is only spent if the first looks good — a false "cheap works" is far
+more costly than a false "cheap doesn't."
+
+**What this can and cannot settle.** It answers *does cheaper find materially less?* It does **not** answer
+*is either configuration sufficient* — and the overlap evidence says neither is: gap finds averaging ~1.1
+modalities each means the true set is larger than what 25 agents found. **Halton probably still has gaps
+after four passes.** No fixture can measure what every configuration is blind to; that is what the
+adversarial critic exists for.
+
+**Close-out:** record the measured numbers in this block (recovery, gap-find overlap, effective tokens per
+arm, cost ratio), the decision taken, and the resulting model assignment. Update runbook §4 only if the
+result changes the method. If the answer is "keep the current model", say so plainly — a negative result here
+is worth as much as a positive one and must not be reported as a failure.
+
+---
+
 ## SESSION W1 — Ottawa · Durham · Waterloo · London · Niagara (retro: Toronto)
 
 *Paste from here. Nothing to edit — the parameters are already filled.*
@@ -661,8 +759,9 @@ file tracks only session status:
 | Session | Status |
 |---|---|
 | E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
-| E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 |
-| E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9 adds 3 modalities + tightens the stopping rule. $0 |
+| E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 golden |
+| E0d — cheap-finder test on the Halton fixture | **NEXT — block written.** Decides model assignment for the waves; decision rule fixed in advance |
+| E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara (retro Toronto) | **READY — block written, paste verbatim.** Carries E0c's Halton gap batch |
 | W2 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
 | E2 — refresh method (after wave 3) | PENDING |
