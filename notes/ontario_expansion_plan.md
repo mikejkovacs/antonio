@@ -23,7 +23,13 @@ sharding record), memories `retrieval-sharding-decision` · `golden-suite-varian
 3. **Counts-out-of-core ships in Phase 0** (E0 Arm B), before any wave.
 4. **Thin-where-real + phone ledger:** rows missing phone-only facts ship thin with the gap tracked in
    `notes/phone_ledger.md`; consolidated call batches on the owner's cadence. `low` confidence still ≠ ship.
-5. **Retro-completeness passes on the existing six:** Halton via E0c (free — the blind validation IS its
+5. **Locale collisions (decided 2026-08-12 on E0b's measurement): drop-on-ambiguity stays the
+   DEFAULT, plus two changes so it almost never fires** — a `designation` column on the crosswalk so
+   the matcher stops generating forms a place does not have (removes 6 of 26 collisions
+   mechanically), and a declared `AMBIGUOUS_TOKEN_RESOLUTIONS` map, one reasoned entry per token.
+   Ask-on-ambiguity was NOT built: measured, the irreducible set is 7 tokens province-wide.
+   Both changes are store-only. Full reasoning in `notes/ontario_wave_manifest.md`.
+6. **Retro-completeness passes on the existing six:** Halton via E0c (free — the blind validation IS its
    adversarial pass); the other five interleave one per wave in usage order **Toronto → Hamilton → Peel → York →
    Simcoe**. Retro pass = critic + convergence + verified-absence grid backfill (~¼ of an onboarding), NOT a
    freshness refresh (that's E2's method).
@@ -156,53 +162,136 @@ NOT-a-regression and independently re-verified.
 
 ---
 
-## SESSION E0b — Wave manifest + collision measurement + wave tooling (no paid runs, no serving change)
+## SESSION E0b — Wave manifest + collision measurement + wave tooling ✅ DONE (2026-08-12)
 
-*Paste from here.*
+**Milestone M-E0b met.** No paid runs, no served byte moved (regenerated and diffed after every
+change). Five deliverables landed; one owner decision taken; **two structural findings the waves
+must absorb, both scheduled into E0c**.
 
-**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+**1. The manifest — `notes/ontario_wave_manifest.md`.** The 47 derived live from the MCCSS page
+(2026-08-12; the parser asserts it yields exactly 47 and fails loudly if the layout changes), joined
+to the MMAH 444-municipality list and StatCan 2021 census populations. **The MCCSS municipality
+lists are stale in 13 of the 47 entries** — Haileybury, New Liskeard, Dymond, Michipicoten, Toronto's
+five pre-1998 boroughs — plus typos (*Smith Falls*, *Fort Francis*, *Township Essa*). So MCCSS is the
+ASSIGNMENT authority and MMAH is the NAME authority. **A wave must not copy municipality names off
+the MCCSS page.**
 
-**Operate autonomously end-to-end.** No paid golden runs, no serving-path change. ONE stop point: the
-locale-collision **policy decision** (a genuine owner judgment call — bring the measurement, a recommendation,
-and wait). **Ground truth is the repo, not this prompt**; ground in `notes/spec_ontario_expansion_prereqs.md`
-§3–§5, `notes/region_structure_audit.md` §6, `scripts/build_locale_matcher.py`, `scripts/shard_classify.py`.
+- **6 covered = 50.3% of Ontario's municipal population.** 41 remaining, population-descending,
+  **5 / 6 / 7 / 7 / 7 / 7 / 2** (the tail is short because the sequence runs out).
+- **W1** ottawa · durham · waterloo · london · niagara (3.28M) — retro **Toronto**
+- **W2** windsor · wellington · greater_sudbury · kingston · peterborough · brantford — retro **Hamilton**
+- **W3** hastings · thunder_bay · lambton · oxford · norfolk · cornwall · renfrew — retro **Peel**
+- **W4** leeds_grenville · chatham_kent · grey · kawartha_lakes · prescott_russell · st_thomas ·
+  northumberland — retro **York** · **the collision wave**
+- **W5** stratford · nipissing · lanark · sault_ste_marie · cochrane · bruce · lennox_addington — retro **Simcoe**
+- **W6** muskoka · dufferin · huron · parry_sound · kenora · algoma · timiskaming — no retro
+- **W7** manitoulin_sudbury · rainy_river — no retro
 
-You're picking up **Antonio**. Job: build everything the waves consume, so wave sessions execute instead of
-inventing. Five deliverables:
+**2. Collisions MEASURED — risk R4 is closed.** `scripts/build_projected_ontario_names.py` writes a
+projected province-wide name table (444 municipalities + 628 former names) as a **side fixture, never
+rows in `data/`**; `scripts/measure_locale_collisions.py` replays `build_locale_matcher.build()`'s own
+exclusion rules over it, importing the constants rather than restating them.
 
-1. **The wave manifest — `notes/ontario_wave_manifest.md` (committed).** Derive the official 47 (37 CMSM + 10
-   DSSAB) from the MCCSS list the audit cites — fetch the live source (Chrome MCP for gov hosts that block
-   fetches); do NOT recall the list from memory. Join StatCan 2021 census populations. Subtract the 6 covered.
-   Order the remaining 41 **population-descending** and partition into waves: **W1 = 5 areas, W2 = 6, then 7s**
-   (re-partition to 10–12 per wave only if the owner later approves after W1–W2). Assign each wave its retro
-   area in order **Toronto, Hamilton, Peel, York, Simcoe** (W1–W5; W6+ have none). Every area row carries:
-   official name · slug · CMSM/DSSAB type · constituent municipalities · separated cities (flag for
-   `SEPARATED_CITY_SERVICE_AREA`) · population · wave. Cite sources with dates on every column. **This file is
-   the sprint's single source of ordering** — the wave tracker table lives at its foot.
-2. **Collision measurement (risk #2 — currently UNMEASURED).** Build a projected full-Ontario name table (all
-   ~444 municipalities + former municipalities where obtainable) as a SIDE artifact (`notes/` or `scripts/`
-   fixture — **never rows in `data/`**, which would change served bytes). Run the matcher build against
-   projected coverage; report every token that becomes ambiguous, which covered areas lose it, and the
-   population affected. Then present the policy fork to the owner: keep **drop-on-ambiguity** vs implement
-   **ask-on-ambiguity** ("Clearview — the Simcoe township, or the Oakville neighbourhood?"). Recommendation
-   default: if collisions touch <5% of projected population's primary tokens, keep drop (a miss is harmless, a
-   false attach is not); above that, ask-on-ambiguity earns its build cost. STOP and get the decision.
-3. **Wave tooling, committed:** (a) the **coverage-grid template** derived from the six built areas — expected
-   program-type × cell, every cell to be dispositioned `row | verified-absence(source, date)`; (b) the
-   **evidence-dossier template** (sources swept w/ dates · candidates dispositioned · convergence record ·
-   critic report · phone-ledger refs); (c) `notes/phone_ledger.md` (columns: area · row · missing fact · number
-   to call · status); (d) a **symmetry-audit script** (flags any grid cell filled in ≥k comparable areas but
-   undispositioned in a new one); (e) **decline-by-area instrumentation** — a committed query/script over Neon
-   turn logs surfacing local-question declines per area (the standing post-launch gap detector).
-4. **Control-arm redefinition in the harness:** `--context-mode` gains the wave form — control arm = **core +
-   the areas under test** (not the whole corpus). Assert the harness stamps the arm's area set into results.
-5. **Runbook §4 deltas the validation will exercise:** fold the dry-pass stopping rule (finder passes per
-   modality until 2 consecutive passes surface zero new candidates), the adversarial-critic step (fresh agent,
-   scored on holes found), and the grid/dossier deliverables into the phase structure — so E0c validates the
-   *updated* method, not the old one.
+| | areas | tokens | ambiguous | population losing its own current place name |
+|---|---:|---:|---:|---|
+| Today | 6 | 425 | 3 | 1,187,917 (8.40%) — bare `york` |
+| Full Ontario | 47 | 2,759 | 26 | 2,276,289 (16.10%) |
+| Full Ontario, designation-aware | 47 | 1,787 | 20 | 2,276,289 (16.10%) |
 
-**Close-out:** commit everything; update this plan (block → DONE; record the collision decision and the manifest
-top-line: 41 areas, wave partition) and memory `ontario-expansion-prereqs`.
+**Only 2 of the 406 live tokens break, both Hamilton's** (`hamilton`, `city of hamilton`), because
+Northumberland contains a Township of Hamilton — 11,000 people against the City's 569,353.
+**W1, W2 and W3 break nothing.** W4 breaks `hamilton`, `city of hamilton`, `haldimand`; W6 breaks
+`algoma`, `nipissing`; W7 breaks `sudbury`. Of the 23 new ambiguities only 7 are a place's own
+current name, and 6 of those 7 are naming/curation choices rather than facts about Ontario.
+
+**OWNER DECISION (2026-08-12): keep drop-on-ambiguity as the default, plus (a) a `designation` column
+on the crosswalk so `municipality_forms()` stops emitting forms a place does not have, and (b) a
+declared `AMBIGUOUS_TOKEN_RESOLUTIONS` map, one reasoned entry per token.** Ask-on-ambiguity was NOT
+built — measured, it would have been a runtime conversational mechanism serving ~1 token. Both
+changes are **store-only** (`COMPACT_FIELDS["geography_crosswalk"]` is a render allowlist, so a column
+not added to it moves no served byte). **Nothing is needed before W1.**
+
+**3. Wave tooling, committed and exercised against live data.**
+- `scripts/fixtures/coverage_grid.json` — **28 cells derived from the six built areas**, machine-readable
+  so the doc and the audit cannot drift; `notes/coverage_grid_template.md` explains it;
+  `notes/coverage_grid_dispositions.csv` holds the decisions.
+- `scripts/audit_coverage_symmetry.py` — flags a cell filled in ≥k areas and undispositioned in
+  another. **Run today it flags 11 cells across the six built areas** (Toronto and Halton no
+  home-accessibility repair grant; York no discretionary health benefits, no public-health dental;
+  Simcoe no housing-stability fund, no property-tax relief, no low-income transit fare; Peel no
+  support-person transit card; Hamilton no 211 body; Halton and Simcoe no adapted recreation).
+  **That is the retro passes' seed work list** — each is a row or a verified absence nobody has
+  written down. `--strict` exits 1 so a wave cannot close with an open flag.
+- `notes/evidence_dossier_template.md` · `notes/phone_ledger.md` (seeded with the two standing
+  Burlington/Milton support-person-card lines).
+- `web/scripts/gaps_by_area.mjs` (`npm run gaps:areas`) — demand for un-onboarded areas read out of the
+  place names families use in the Neon turn log, plus an advisory in-area gap-language signal.
+  **Against the live log it finds a Mount Forest family — Wellington, W2.** Writing it re-taught the
+  matcher lesson: without longest-first consumption, "Mount Forest" also fired bare "Forest" and
+  invented a second area's demand out of one family.
+
+**4. The wave control arm.** `run_golden_tests.py --context-mode wave --wave-areas <slugs>` serves core
+plus the areas under test as ONE cached block. Every record stamps `wave_areas`; `context_digest`
+covers the exact bytes. `diff_golden_arms.py` now hard-fails when **the control did not hold an area
+the treatment attached** — a control thinner than the treatment inverts the gate, and the
+"regression" is then the control failing, backwards. Wire-probed (1 block, 1 breakpoint); the
+unknown-slug, empty-set and wrong-mode guards all fire.
+
+**5. Runbook v1.7.** "Two sweeps" (a count) becomes a **stopping rule**: per-modality finder passes,
+each blind to the others, until **two consecutive dry passes**, with the convergence curve recorded —
+a flat curve from pass 1 is a finding about the sweep, not about the area. The **adversarial critic
+becomes Phase B2** with its own exit condition and a mandatory hunt record. **Phase C2** is the
+coverage grid. Phase G's control arm is now `--context-mode wave`. Grid + dossier + ledger are
+Definition-of-Done items.
+
+**6. E0's two assertion residuals, paid down away from a gate** (as E0 scheduled). #38's "reassures a
+denial isn't the end" **stops being a regex** — it under-matched a correct answer three times in five
+days, each on a different true phrasing, and it cost E0 a frontier-model attribution read to conclude
+it was never a regression; it moves to `human` on test 3's warmth-beat precedent, with the machine
+floor keeping the 90-day window, the objection route and the fabricated-window guard. Re-graded
+against all five banked E0 runs: PASS on every one. **#37's 3500-char cap is deliberately NOT moved** —
+its five samples (3222·3432·3453·3543·3711) span three artifacts plus two resamples, at most two per
+arm, and two per arm attributes nothing; the samples and the reasoning are now in the file so W1
+decides it at ≥5 per arm.
+
+### TWO STRUCTURAL FINDINGS — both scheduled into E0c, both must land before W1
+
+**(a) The service-area derivation does not survive contact with the province.**
+`shard_classify.service_area_of()` infers a municipality's area from `upper_tier`, with a two-entry
+hand map for exceptions. That is right for all six covered areas and **wrong for 26 of the 47**:
+**153 single-tier municipalities whose SSM is not themselves** (every municipality in the nine
+northern DSSABs is single-tier, so the rule would create 153 one-municipality "areas" instead of 9
+district slices) and **40 lower-tier municipalities whose upper tier is not the SSM** (Middlesex →
+City of London, Essex → Windsor, Elgin → St. Thomas, Perth → Stratford, Frontenac → Kingston, SD&G →
+Cornwall, Brant → Brantford, Haliburton → Kawartha Lakes, Prince Edward → Lennox & Addington,
+Haldimand → Norfolk). **W1 hits it immediately, via London.** Fix: an explicit service-area column on
+the crosswalk that `service_area_of()` reads, collapsing `SEPARATED_CITY_SERVICE_AREA` into data.
+Store-only, and the acceptance test is that today's six areas render **byte-identical**.
+
+*Classified LOCAL, not STRUCTURAL, and here is the reasoning so the owner can overrule it: no later
+block's premise is refuted, no architecture trigger is crossed, and the plan's shape and sequence do
+not move. It adds one bounded, provably-no-op task to a session that already rebuilds the crosswalk
+mechanically. If that reads as too generous, the escalation is a replan brief — say so and it gets
+written.*
+
+**(b) An SSM's name is often not the name families use.** Ten areas are named for a city but serve a
+county: a Strathroy family says **"Middlesex"**, not "London". Every area's detail block in the
+manifest carries the `area-name aliases to carry` line. Skipping them is a silent recall loss for
+exactly the rural families the local tier exists to reach.
+
+### What E0c must now do, in addition to its own block
+
+1. **Add `designation` and an explicit service-area column to `data/geography_crosswalk.csv`**, teach
+   `service_area_of()` to read the latter and `municipality_forms()` the former, and add
+   `AMBIGUOUS_TOKEN_RESOLUTIONS` (empty at first — its first entry is W4's). **Prove byte-identical**:
+   `sh scripts/regenerate_artifacts.sh` then diff `alpha_context_core.txt` and every slice. Store-only
+   → no gate. If it is NOT byte-identical, stop: that means the derivation was doing something the
+   column does not reproduce, and that is worth understanding before 41 areas depend on it.
+2. **Make Phase A require `designation` and the service area for every new municipality**, and require
+   the area-name aliases from the manifest.
+3. The blind Halton run should exercise **runbook v1.7**, not v1.6 — the dry-pass stopping rule, Phase
+   B2's critic, and Phase C2's grid. The audit already flags **2 Halton cells** (no home-accessibility
+   repair grant, no adapted recreation): a blind run that finds them is evidence the protocol works.
 
 ---
 
@@ -219,6 +308,16 @@ shipping; (3) judgment fork. **Ground truth is the repo, not this prompt.** Prer
 You're picking up **Antonio**. Job: prove the onboarding protocol finds what exists, against ground truth we
 already own — BEFORE 41 unknown areas inherit its blind spots.
 
+0. **First, the two crosswalk columns E0b's measurement made necessary** (full statement in E0b's DONE
+   record above — read it): add `designation` and an explicit **service-area** column to
+   `data/geography_crosswalk.csv`; have `shard_classify.service_area_of()` read the service-area column
+   instead of inferring from `upper_tier` (the inference misfiles 193 municipalities across 26 of the 47
+   areas, and **W1 hits it via London/Middlesex**); have `build_locale_matcher.municipality_forms()` emit
+   only the real designation; add an empty `AMBIGUOUS_TOKEN_RESOLUTIONS` map per the collision decision.
+   **Both are store-only** — `COMPACT_FIELDS["geography_crosswalk"]` is a render allowlist. **Acceptance
+   test: `sh scripts/regenerate_artifacts.sh`, then diff `alpha_context_core.txt` and every slice —
+   byte-identical, or stop and understand why before 41 areas depend on it.** Also make runbook Phase A
+   require both columns, plus the area-name aliases the manifest lists per area.
 1. **Prepare the blind fixture.** In an isolated worktree, strip every Halton-classified row (programs,
    resources, joins, single-area interactions, its scenarios/fixtures) from `data/` — mechanically, via
    `shard_classify` (commit the stripping script; the diff is the answer key). The blind session must have no
@@ -359,14 +458,14 @@ keeping 47 areas current is a described, repeatable operation. Required content,
 
 ## Wave tracker
 
-Maintained at the foot of `notes/ontario_wave_manifest.md` once E0b creates it (wave · areas · retro area ·
+Lives at the foot of `notes/ontario_wave_manifest.md` (created by E0b) — wave · areas · retro area ·
 gate spend · sustained regressions · core tokens · deepest slice · recovery notes · shipped date). This plan
 file tracks only session status:
 
 | Session | Status |
 |---|---|
 | E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
-| E0b — manifest + collisions + tooling | PENDING |
-| E0c — blind Halton validation | PENDING |
-| W1 … W~7 — the waves | PENDING (partition set by E0b) |
+| E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 |
+| E0c — blind Halton validation | PENDING — **plus the two crosswalk columns from E0b's structural findings** |
+| W1 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
 | E2 — refresh method (after wave 3) | PENDING |

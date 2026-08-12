@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "VERDICT: full Ontario coverage (47 SSMs) IS achievable on the current architecture and per-turn cost stays flat — but the cross-area-resource rule must change first or core breaches its ~300K trigger. Spec: notes/spec_ontario_expansion_prereqs.md."
+description: "VERDICT: full Ontario coverage (47 SSMs) IS achievable and per-turn cost stays flat. E0 SHIPPED the cross-area fix; E0b DERIVED the 47-area manifest + wave partition and MEASURED the collision risk. Spec: notes/spec_ontario_expansion_prereqs.md; ordering: notes/ontario_wave_manifest.md."
 metadata:
   node_type: memory
   type: project
@@ -109,10 +109,20 @@ sprint, since it makes a field-level refresh slice-only and therefore cheap.
   "before" argument is validation quality**: attributing "does the model get vaguer about local depth?" is much
   easier against 6 areas / 44 scenarios than 47 areas and a bigger suite. All three count sites or nothing
   narrows. ~$10–12, own clean arm. **§3 (cross-area rule) is the blocker; this one is not.**
-- **R4 locale collisions** at 444 municipalities — dropped **symmetrically** (both areas lose the name). 3 at 6
-  areas; unknown at 47. Measure, then decide if "drop" becomes "ask which one".
-- **R5 the golden control arm dies** — full context ~1.18M tokens exceeds the 1M window partway through the
-  sprint. Full-vs-sharded has validated every context change to date; re-baseline before that point.
+- **R4 locale collisions — MEASURED AND CLOSED 2026-08-12 (E0b).** At 47 areas: 2,759 tokens, **26 ambiguous**,
+  and **only 2 of the 406 live tokens break — both Hamilton's** (`hamilton`, `city of hamilton`), because
+  Northumberland contains a Township of Hamilton (11K people vs the City's 569K). **W1–W3 break nothing**; the
+  first break is W4. Of 23 new ambiguities only 7 are a place's own current name, and 6 of those are naming or
+  curation choices, not facts about Ontario. **DECISION: keep drop-on-ambiguity as the default**, plus a
+  `designation` column so `municipality_forms()` stops emitting forms a place does not have (2,759 → 1,787
+  tokens, −6 collisions, no judgement calls) and a declared `AMBIGUOUS_TOKEN_RESOLUTIONS` map, one reasoned
+  entry per token. **Ask-on-ambiguity was NOT built** — it would be a runtime conversational mechanism serving
+  ~1 token. Both changes are store-only. Reproduce: `python3 scripts/measure_locale_collisions.py --by-wave`.
+- **R5 the golden control arm — FIXED IN THE HARNESS 2026-08-12 (E0b).**
+  `run_golden_tests.py --context-mode wave --wave-areas <slugs>` serves core + the areas under test as one
+  cached block, so the control is bounded by the wave and survives to 47 areas. Every record stamps
+  `wave_areas`; `diff_golden_arms.py` **hard-fails when the control did not hold an area the treatment
+  attached** — a control thinner than the treatment inverts the gate.
 - **R7 — the actual binding constraint is DATA LABOUR**, not architecture: 41 more areas of six-test contact
   verification, the long pole in every onboarding record since Hamilton. No architecture change relieves it.
 
@@ -125,4 +135,31 @@ the runbook normally — this governs the sprint. Related: [[landscape-onboardin
 [[retrieval-sharding-decision]], [[store-only-vs-served-gate]], [[golden-suite-variance-floor]],
 [[gated-opus-run-approval]], [[region-structure-audit]], [[warmer-cost-discipline]].
 
+## E0b's two structural findings (2026-08-12) — both land in E0c, before W1
+
+1. **`shard_classify.service_area_of()` misfiles 193 municipalities across 26 of the 47 areas.** It infers the
+   service area from `upper_tier`, which is right for all six covered areas and wrong province-wide: **153
+   single-tier municipalities whose SSM is not themselves** (every municipality in the nine northern DSSABs, so
+   the rule would make 153 one-municipality "areas" instead of 9 district slices) and **40 lower-tier
+   municipalities whose upper tier is not the SSM** (Middlesex → City of London, Essex → Windsor, Elgin → St.
+   Thomas, Perth → Stratford, Frontenac → Kingston, SD&G → Cornwall, Brant → Brantford, Haliburton → Kawartha
+   Lakes, Prince Edward → Lennox & Addington, Haldimand → Norfolk). **W1 hits it via London.** Fix: an explicit
+   service-area column the classifier reads, collapsing `SEPARATED_CITY_SERVICE_AREA` into data. Store-only;
+   acceptance test is byte-identical artifacts on today's six.
+2. **Ten areas are named for a city but serve a county** — a Strathroy family says "Middlesex", not "London".
+   Every area's block in the manifest lists the area-name aliases to carry. Skipping them is a silent recall
+   loss for exactly the rural families the local tier exists to reach.
+
+**Also from E0b: the MCCSS page's municipality lists are stale in 13 of 47 entries** (Haileybury, New Liskeard,
+Dymond, Michipicoten, Toronto's five pre-1998 boroughs) plus typos. **MCCSS is the ASSIGNMENT authority; MMAH's
+`municipalities` dataset is the NAME authority. Never copy municipality names off the MCCSS page.**
+
 **EXECUTION PLAN WRITTEN 2026-08-11: `notes/ontario_expansion_plan.md`** — E0 (duplication + absolute budgets + counts-out-of-core, two arms one deploy) → E0b (derived 47-area manifest + measured collision decision + wave tooling + control-arm redefinition) → E0c (blind Halton validation, ≥95% recovery = GO) → W1–W~7 (population-descending waves of 5–7, dry-pass convergence + adversarial critic + verified-absence grid + dossier per area; retro passes Toronto→Hamilton→Peel→York→Simcoe interleaved) → E2 (refresh method after wave 3, capacity model from measured dossier timings). Owner decisions locked in the plan header; ~$90–100 total gate spend, ~9 approvals.
+**E0 ✅ DONE 2026-08-11** (shipped + live; core 230,908 tok, deepest slice 29,193; $14.12).
+**E0b ✅ DONE 2026-08-12, $0** — **`notes/ontario_wave_manifest.md` is now the sprint's single source of
+ordering**: 47 SSMs derived live, 6 covered (50.3% of Ontario's municipal population), **41 remaining
+partitioned 5 / 6 / 7 / 7 / 7 / 7 / 2**, retro areas Toronto→Hamilton→Peel→York→Simcoe on W1–W5. Tooling
+committed: coverage grid (28 cells, machine-readable) + `audit_coverage_symmetry.py` (**flags 11 cells across
+the six built areas today — the retro passes' seed list**), evidence-dossier template, `notes/phone_ledger.md`,
+`npm run gaps:areas` (Neon demand-by-area; found a Mount Forest / Wellington family in the live log). Runbook
+**v1.7**: dry-pass stopping rule, adversarial critic as Phase B2, coverage grid as Phase C2.

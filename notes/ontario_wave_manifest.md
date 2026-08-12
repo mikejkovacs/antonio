@@ -440,9 +440,38 @@ forms). W7 breaks `sudbury` (+5 qualified forms).
   all**.
 - **Bare `hamilton` is the only irreducible one**, and it is worth 569,353 people, 4.03% of Ontario.
 
-### The decision
+### The decision (owner, 2026-08-12)
 
-Recorded in `notes/ontario_expansion_plan.md`. See that file for what the owner chose and why.
+**Drop-on-ambiguity stays the DEFAULT. Two things change so that it almost never fires.**
+
+1. **`geography_crosswalk` gains a `designation` column** (City / Town / Township / Village /
+   Municipality — MMAH publishes it, and the projected fixture already carries it), and
+   `build_locale_matcher.municipality_forms()` emits only the real form instead of all of them.
+   Mechanical, no judgement calls: token table 2,759 → 1,787, and 6 of the 26 collisions disappear
+   including `city of hamilton`.
+2. **A declared `AMBIGUOUS_TOKEN_RESOLUTIONS` map** — same shape as the existing
+   `RISKY_BARE_ALIASES`: one entry per token, each carrying the winning area **and its reason**.
+   Bare `hamilton` resolves to the City; the Northumberland township keeps only `Township of
+   Hamilton` and `Hamilton Township`. Anything not explicitly resolved still drops.
+
+**Why not ask-on-ambiguity.** It was the right instinct against an unmeasured risk. Measured, the
+irreducible set is **7 tokens province-wide**, six of which a naming decision removes — so a runtime
+conversational mechanism (matcher returns a set, the seam holds an unresolved state across turns, new
+scenarios) would be built to serve roughly one token. A per-token human decision at onboarding is
+cheaper, is reviewable, and fails safe.
+
+**Why a resolution list is not a betrayal of "a false attach is not harmless".** It is asymmetric by
+construction and reviewed one token at a time: City of Hamilton against Hamilton Township is 50:1.
+The precedent is already in `build_locale_matcher.py`'s own docstring — bare `Simcoe` resolves to the
+County even though Norfolk County has a Town of Simcoe, with the residual named and accepted because
+the answer bridges the locale out loud and the family can correct it. This makes that accepted
+practice explicit and sourced instead of implicit.
+
+**Both changes are STORE-ONLY.** `COMPACT_FIELDS["geography_crosswalk"]` is a render allowlist, so a
+new column that is not added to it changes no served byte and needs no gate — verify by regenerating
+and diffing the core. **Scheduled into E0c**, which already rebuilds the crosswalk mechanically.
+
+**Nothing is needed before W1.** W1–W3 break no token. The map's first real entry is W4's.
 
 ---
 
