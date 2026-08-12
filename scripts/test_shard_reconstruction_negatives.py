@@ -108,14 +108,23 @@ def pick_fixtures():
                    "Either the data changed or classify_resource regressed.")
     single = next(rid for rid, d in manifest.items()
                   if len(d) == 1 and shard_classify.CORE not in d)
-    stranger = next(s for s in slugs if s not in manifest[multi])
+    single_area = next(iter(manifest[single]))
+    # The stranger slice must be foreign to BOTH fixtures. Excluding only the multi-area
+    # one is not enough: if it lands on the single-area row's own area, test 2 "moves" that
+    # row into the slice it already belongs to — a no-op corruption that the check correctly
+    # does not flag, reported as "the check has a hole". Found 2026-08-12 running the E0c
+    # blind fixture, where removing Halton made the two collide.
+    stranger = next((s for s in slugs if s not in manifest[multi] and s != single_area), None)
+    assert stranger, ("no slice is foreign to both fixture rows — with this few areas the "
+                      "mis-filing corruption cannot be constructed, so the test would pass "
+                      "vacuously. Pick different fixtures rather than skipping.")
 
     def label(rid):
         return f"{rid} ({rows[rid]['name']})"
 
     return {
         "multi": multi, "multi_label": label(multi), "multi_areas": sorted(manifest[multi]),
-        "single": single, "single_label": label(single), "single_area": next(iter(manifest[single])),
+        "single": single, "single_label": label(single), "single_area": single_area,
         "stranger": stranger,
     }
 
