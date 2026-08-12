@@ -494,6 +494,11 @@ editing nothing.**
 
 ---
 
+> **⚠ AN INDEPENDENT REVIEW OF THIS PLAN IS IN FLIGHT (2026-08-12).** Brief:
+> `notes/e0c_learnings_for_review.md` — self-contained, measured-vs-assumed tagged, and it asks seven
+> questions including whether the E0c go/no-go bar was sound, whether E0d is worth running at all, and
+> whether 47 areas is still the right target. **Do not start E0d or W1 until that review lands.**
+
 ## SESSION E0d — Can the finder agents run on a cheaper model? (measured, not argued)
 
 *Paste from here. Runs BEFORE W1. No paid golden run, no data rows, no served bytes.*
