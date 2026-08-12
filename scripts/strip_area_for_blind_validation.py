@@ -166,6 +166,36 @@ def main():
     key["removed"]["local_resources"] = [r["resource_id"] for r in gone]
     write_csv(path, keep, cols, nl)
 
+    # ── 2b. surviving interactions that still POINT at a deleted program ───────
+    # A province-wide rule names one local program per area as its example — the AODA
+    # support-person entitlement names a transit program in each. Deleting the area leaves
+    # the reference dangling (the validator catches it) and, worse, the id itself spells out
+    # a program the blind run is supposed to find. So every deleted `prog_` token is removed
+    # from id lists and redacted in prose. Place names in prose are deliberately NOT touched:
+    # an adjacent onboarded area legitimately says "ErinoakKids serves Peel + Halton", and
+    # that is the real situation a wave meets, not a leak this fixture invented.
+    deleted_programs = set(key["removed"]["programs"])
+    path = ROOT / "data" / "program_interactions.csv"
+    rows, cols, nl = read_csv(path)
+    redactions = []
+    for r in rows:
+        for col, val in list(r.items()):
+            if not val:
+                continue
+            hits = [p for p in set(re.findall(r"\bprog_[a-z0-9_]+", val)) if p in deleted_programs]
+            if not hits:
+                continue
+            new = val
+            for p in hits:
+                new = re.sub(rf"\b{p}\b", "prog_REDACTED_FOR_BLIND", new)
+            new = re.sub(r"\|?\s*prog_REDACTED_FOR_BLIND\s*\|?", "|", new).strip("|") \
+                if col == "programs_involved" else new
+            r[col] = new
+            redactions.append({"interaction_id": r["interaction_id"], "column": col,
+                               "removed_program_ids": sorted(hits), "was": val})
+    write_csv(path, rows, cols, nl)
+    key["interaction_references_redacted"] = redactions
+
     # ── 3. the same trim on programs that name a stripped municipality but survive ──
     # (a program must resolve to exactly ONE area, so any program naming these
     # municipalities was deleted above; this is a belt-and-braces sweep that records
