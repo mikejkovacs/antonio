@@ -83,60 +83,76 @@ Fable end-to-end and the two waves are compared before deciding the remainder.
 
 ---
 
-## SESSION E0 — The architecture change: cross-area duplication + absolute budgets + counts-out-of-core
+## SESSION E0 — The architecture change ✅ DONE (2026-08-11) — SHIPPED + LIVE
 
-*Paste from here.*
+**Milestone M-E0 met.** Both changes shipped as separately-gated arms in one session, one batched deploy
+(`3c84a4a` Arm A · `b814ad8` Arm B · `dbd160f` the gate record). Canonical write-up:
+`notes/retrieval_design.md` §10.7. Runbook **v1.6** §4A carries the new gate-scope rule.
 
-**FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
+**Arm A — cross-area local resources duplicate into slices; never promoted to core.** `classify_resource()`
+returns a destination SET; `classify_all()` is set-shaped for every table; the module docstring is rewritten as
+the authoritative rule statement (with why duplication beats promotion, and why INTERACTIONS deliberately did
+not change — a cross-area rule is province-wide and must reach un-onboarded areas). Size warns converted from
+corpus ratios to **absolute real tokens**: core warn 280K / fail 300K, slice warn 45K / fail 50K.
 
-**Operate autonomously end-to-end.** Stop points: (1) the paid gate — ONE approval covering BOTH arms, with the
-estimate (~$12–15); (2) the production push; (3) a genuine judgment fork. **Ground truth is the repo + project
-memory, not this prompt** — ground in `notes/spec_ontario_expansion_prereqs.md` §2 (the change, with measured
-projections), `scripts/shard_classify.py`, `scripts/check_shard_reconstruction.py`, runbook §4A, memory
-`retrieval-sharding-decision`; where the repo disagrees with this prompt, the repo wins.
+**Arm B — the three derived-count sites left core.** Schema-summary counts (only for the four tables a local
+change can move), the COVERAGE INDEX per-area tail, the hand-written Scope totals. **The area list stayed.**
+`check_coverage_sync.py`'s count check was INVERTED — it now fails if a count reappears.
 
-You're picking up **Antonio**. Job: ship the two architecture changes that must precede the Ontario sprint, as
-**two separately-gated arms in one session, one batched deploy**. Both are served-bytes changes.
+**MEASURED sizes** (exact `count_tokens`; reproduces the Neon cache-write rows to ~5 tokens):
 
-**Arm A — cross-area duplication + absolute size budgets.**
-1. `shard_classify.classify_resource()` returns a **set of destinations**: a local resource serving >1 covered
-   area renders into EACH of its areas' slices (duplicated), no longer promoted to core. Provincial resources
-   stay core. Rewrite the module docstring — it is the authoritative rule statement the runbook defers to.
-2. `build_alpha_context.py` slice assembly emits a resource into every area in its set.
-3. **`check_shard_reconstruction.py` — the delicate part; do not weaken it.** Deliberate duplication must become
-   *expected and declared*: derive the expected-duplication manifest from classification, then verify each
-   duplicated row appears in exactly its declared area set — and that NOTHING else is lost, invented, duplicated
-   beyond declaration, or misfiled per its own rendered fields. The no-silent-loss guarantee is the recall
-   argument for sharding; it must survive intact. Negative-test the reworked check (mis-filed, dropped,
-   over-duplicated, under-duplicated row — all four must fail it).
-4. `validate_data.py`: totality becomes "every row reaches at least one destination"; the cross-area report
-   becomes "N resources duplicated across M slices" (still printed every run).
-5. Size warnings: convert `SIZE_WARN_CORE_PCT` / `SIZE_WARN_SLICE_PCT` (corpus ratios — blind at scale) to
-   **absolute real-token budgets: core fail >300K / warn >280K; slice fail >50K / warn >45K**. Measure real
-   tokens, not chars/4 (the ~54% understatement is documented; use the measured chars→token factor or count).
-   EXPECTED (from the spec, ASSUMED until you measure): core shrinks (~10 multi-area rows leave it), affected
-   slices grow ~1–4K each; at 47 areas this is what keeps core ~241K flat vs 306K+.
-6. **Gate Arm A:** control = current production assembly, treatment = duplication build; full suite both arms,
-   `--thinking disabled` stamped-verified; attribution protocol on any diff.
+| | before | after A | **after A+B (LIVE)** |
+|---|---:|---:|---:|
+| **core** | 235,652 | 231,050 | **230,908** |
+| hamilton | 28,041 | 29,193 | **29,193** |
+| simcoe | 24,884 | 26,567 | **26,567** |
+| toronto | 23,953 | 24,349 | **24,349** |
+| york | 20,987 | 23,066 | **23,066** |
+| halton | 15,973 | 18,553 | **18,553** |
+| peel | 13,436 | 14,864 | **14,864** |
 
-**Arm B — counts-out-of-core (stacked on A, its own arm).**
-1. Remove the three derived-count classes from core: the schema-summary `programs (N rows)`-style counts, the
-   COVERAGE INDEX per-area counts ("17 municipal programs, 24 local organizations"), and the three hand-written
-   Scope count phrases. **The area LIST (and its municipalities) stays — the model needs it for "do you cover
-   Ottawa?".** Update `check_coverage_sync.py` scope to match.
-2. **Gate Arm B:** control = Arm A build, treatment = A+B. Watch for subtle vagueness changes in coverage
-   answers — this is exactly why it ships at 6 areas, not 47.
-3. **Consequence to write into runbook §4A and memory `store-only-vs-served-gate` (measure it first: add a
-   dummy local row, regenerate, `git diff` core, revert):** after Arm B, a **local row add/remove to an
-   already-covered area is slice-only → narrow gate** (that area's scenarios). Onboarding a NEW area still
-   changes core (area list + crosswalk municipality enumeration) → wave gates stay full-arm. Fed/prov changes
-   unchanged (core, full gate).
+Warm per-area prefix **245,772–260,101** (was 249K–264K). **Core at 77% of the 300K trigger; deepest slice at
+58% of 50K.** 10 resources duplicate, 20 renderings. The spec's ASSUMED projection (core shrinks ~10 rows,
+slices +1–4K each) held.
 
-**Ship:** one deploy for both arms (batched cold rewrite). Post-deploy, observe: `npm run verify:turns` /
-Neon rows show the NEW core size as the cold write on a fresh conversation, slice attach still exact-sum,
-thinking ratio ≈1.34. **Close-out:** update runbook §4A, `shard_classify.py` docstring, memories
-(`retrieval-sharding-decision`, `store-only-vs-served-gate`, `prompt-coverage-sync`), and this plan (block →
-DONE record with measured core/slice sizes; note anything E0b/E0c must know).
+**Gate: zero sustained content regressions, both arms.** 3 full 49-scenario sharded runs + 3 resamples,
+`--thinking disabled` verified from the config stamped inside each results file. Runs banked in
+`notes/gate_runs/`. **Spend $14.12** against a $12.12 + ~$2 estimate (resamples each rewrite their arm's core
+from cold, ~$0.58). Gate A: 5 raw → #27/#29 fail the control's own re-run, #10/#16 pass the treatment's own
+re-run, #41 fails Arm A 2/2 but passes the shipping build. Gate B: 3 raw → #8 passes its own re-run; #37 and
+#38 survived and went to a **Fable attribution read** (per the model-assignment rule above), both adjudicated
+NOT-a-regression and independently re-verified.
+
+### What E0b and E0c must know
+
+1. **The gate-scope rule changed — E0b/E0c/waves inherit it.** A local row add/remove to an ALREADY-COVERED
+   area is **slice-only → narrow gate** (measured: dummy Hamilton program + dummy Toronto resource each left
+   core byte-identical). **Onboarding a NEW area still rewrites core → full gate, and cannot be fixed** — the
+   area list must stay in core to answer "do you cover Ottawa?". Three core lines move: the local-tier header
+   list, the `geography_crosswalk (…)` municipality enumeration, that area's COVERAGE INDEX line. **So wave
+   gates stay full-arm, but E0c's Halton gap-adds are genuinely narrow.**
+2. **Extending a shared regional body is now CHEAP** (runbook Phase B inverted). Extend
+   `serves_municipalities` on an existing DSO/CTC/Passport/legal-clinic row rather than duplicating the row —
+   it now grows only the slices of the areas it serves. Read the validator's **duplication manifest** after
+   regenerating and confirm the area set; that manifest is what `check_shard_reconstruction.py` holds the
+   artifacts to.
+3. **`scripts/measure_context_tokens.py` (new)** is how you get an exact size. `validate_data.py`'s numbers are
+   the calibrated offline estimate (+0/+6%, errs high) for the hook and CI. **Every wave tracker row wants core
+   tokens + deepest slice**, and per-area row counts now come from `validate_data.py`, not the served prompt.
+4. **`context_digest` is now stamped into golden results** — a hash of the exact served bytes per call. E0's
+   two arms were both `sharded` and differed by ARTIFACT, and `diff_golden_arms`' context-mode guard cried
+   "nothing was compared" on a valid gate while it would sit silent on the real accident (one arm run twice).
+   **E0b's control-arm redefinition (`core + areas under test`) should assert on digests, not on mode.**
+5. **`test_shard_reconstruction_negatives.py` (new)** runs inside `regenerate_artifacts.sh` (~0.6s). If a wave
+   ever needs to touch the reconstruction check, that file is the thing that proves it still bites.
+   **Under-duplication is the failure mode this change created** — a body in only some of the areas it serves
+   looks exactly like a correct single-area row unless the manifest is consulted.
+6. **Two assertion residuals logged to the roadmap, deliberately NOT fixed at the gate** (loosening an
+   assertion against the run it grades launders the failure): #38's "reassures a denial isn't the end" regex
+   under-matched for the **third time in five days** and should stop being a regex; #37 now straddles the 3500
+   cap (3222 · 3432 · 3453 · 3543 · 3711) — re-read at ≥5 samples per arm at the next gate, don't decide it on
+   two. **Pay both down against a run that is not a gate** — E0b is a no-paid-run session and is the natural
+   place.
 
 ---
 
@@ -349,7 +365,7 @@ file tracks only session status:
 
 | Session | Status |
 |---|---|
-| E0 — architecture (duplication + budgets + counts) | PENDING |
+| E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
 | E0b — manifest + collisions + tooling | PENDING |
 | E0c — blind Halton validation | PENDING |
 | W1 … W~7 — the waves | PENDING (partition set by E0b) |

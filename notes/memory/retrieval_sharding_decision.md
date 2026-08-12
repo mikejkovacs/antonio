@@ -44,10 +44,47 @@ area's scenarios, but a JUDGEMENT about risk, not a structural guarantee. Record
 **A REFRESH is different, and this one IS structural (measured on the build, 2026-08-11).** The rule is
 ROW COUNT, not workflow: a field-level edit to an existing local row (e.g. bumping `last_verified_date`)
 leaves `alpha_context_core.txt` **byte-identical** and changes only that area's slice → its gate narrows to
-that area's scenarios on a guarantee. ADDING or REMOVING a local row changes core in exactly two derived
-lines (`programs (N rows)` + that area's COVERAGE INDEX count) → core rewrite for everyone, full gate. So
-"re-verify Hamilton" and "re-verify Hamilton and drop two dead programs" now cost differently — the refresh
-skill should say so. See notes/retrieval_design.md §10.5–§10.6 and [[prompt-coverage-sync]].
+that area's scenarios on a guarantee. *(Superseded in part by E0 below: adding/removing a local row in an
+already-covered area is now ALSO byte-identical in core, so "re-verify Hamilton" and "re-verify Hamilton and
+drop two dead programs" cost the SAME again — both narrow.)* See notes/retrieval_design.md §10.5–§10.7 and
+[[prompt-coverage-sync]].
+
+## ⚠️ E0 (2026-08-11) — SHIPPED + LIVE. Two changes the Ontario sprint could not start without
+
+Both golden-gated as separate arms (sharded↔sharded, thinking disabled, stamped-verified), **zero sustained
+content regressions** under the resample protocol, $14.12. Full record: `notes/retrieval_design.md` §10.7.
+
+**1. A cross-area local resource DUPLICATES into every area's slice; it is never promoted to core.** The old
+rule promoted it, on a "recall-safe: everyone sees it" argument that held at 6 areas (10 rows) and inverts at
+47: Ontario's regional infrastructure — 9 DSO regions, 14 Ontario Health atHome branches, 21 CTCs, ~9 Passport
+agencies, ~72 legal clinics — spans several service areas BY CONSTRUCTION, so the whole regional tier would
+migrate into the block every user reads (projected 278K–334K against the ~300K trigger that reopens agentic
+retrieval). **Duplication never increases what one user reads — it strictly reduces it**: before, a Toronto
+family carried every region's DSO office. Core is now FLAT in geography; only fed/prov depth grows it.
+**Interactions did NOT change** — a cross-area interaction is a province-wide RULE that must reach families in
+areas we have not onboarded, so it stays in core behind `UNIVERSAL_INTERACTION_ALLOWLIST`.
+
+**2. Derived row counts left core** — see [[prompt-coverage-sync]] and [[store-only-vs-served-gate]] for the
+gate consequence (a local row add/remove in a covered area is now slice-only; onboarding a new area is not).
+
+**MEASURED, exact `count_tokens`** (which reproduces the Neon cache-write rows to ~5 tokens — the calibration
+is in `build_alpha_context.TOKENS_PER_CHAR`; `scripts/measure_context_tokens.py` gets the exact number):
+core **235,652 → 230,908**; slices +396 to +2,580 each (peel 13,436→14,864 · halton 15,973→18,553 · york
+20,987→23,066 · toronto 23,953→24,349 · simcoe 24,884→26,567 · hamilton 28,041→29,193). Warm per-area prefix
+**245,772–260,101**, was 249K–264K. Core at 77% of the 300K trigger; deepest slice at 58% of 50K.
+
+**Size warns are now ABSOLUTE real tokens, not corpus ratios** — core warn 280K / fail 300K, slice warn 45K /
+fail 50K. Ratios measure sharding EFFECTIVENESS and adding areas pushes them DOWN by enlarging the
+denominator: at 47 areas the old 8%-of-compact slice warn would sit near 94K, so a slice could pass its 50K
+architecture trigger in total silence.
+
+**The delicate part — `check_shard_reconstruction.py` got STRICTER, not looser.** It had to start accepting a
+row in several artifacts, which is exactly the loosening that could quietly become "at least one destination,
+close enough". Instead the expected destination set is derived TWICE, independently — from classification (the
+manifest) and re-derived from each rendered block's own fields — and the artifacts must match both exactly.
+`scripts/test_shard_reconstruction_negatives.py` corrupts the live build six ways on every regenerate.
+**Under-duplication is the failure mode this change CREATED**: a body present in only some of the areas it
+serves is indistinguishable from a correct single-area row unless the manifest is consulted.
 
 ---
 

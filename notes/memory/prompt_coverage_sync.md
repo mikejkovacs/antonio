@@ -74,20 +74,36 @@ manual and also drift. **Sync BOTH files when onboarding a tier.**
 
 **⚠️ Sharding did NOT retire this (checked against the built artifact, 2026-08-11).** The coverage prose and
 the derived COVERAGE INDEX both render into the shared **core** block, and none of it into any slice. Four
-enumerations in `alpha_context_core.txt` change when an area is onboarded: `:98` the §Scope counts, `:100` the
-"six onboarded local areas" list, `:1077` the `geography_crosswalk (34 rows — …)` municipality list, and
-`:1151-1156` the COVERAGE INDEX itself (one line per area with its municipal counts). Consequences worth
-holding: (a) onboarding still rewrites every user's cached prefix — one ~$0.59 cold core write — and still
-changes served bytes for every family in every area, so it stays golden-gated (this is the answer to the
-question Session 3A was waiting on, see [[retrieval-sharding-decision]]); (b) `check_coverage_sync.py` remains
-in scope and unchanged — it guards the two rung-2 hand-written spots in `alpha_system_prompt.md`, while the
-COVERAGE INDEX and the renderer's area lists are rung-1 (computed from `geography_crosswalk`, drift-proof by
-construction, no guard needed and none added). The rung-1/rung-2 split below is what sharding inherited, not
-something it changed.
+enumerations in `alpha_context_core.txt` changed when an area was onboarded: the §Scope counts, the "six
+onboarded local areas" list, the `geography_crosswalk (34 rows — …)` municipality list, and the COVERAGE INDEX
+itself (one line per area with its municipal counts).
+
+**🔻 THE COUNTS ARE GONE (2026-08-11, session E0 Arm B — golden-gated, zero sustained regressions).** All three
+derived-count classes left core: the schema-summary `programs (N rows)`-style counts (only for the four tables
+a local change can move — the wholly-core tables keep theirs), the COVERAGE INDEX's per-area
+`: 17 municipal programs, 24 local organizations` tail, and the hand-written Scope totals in
+`alpha_system_prompt.md`. They were decoration — the model reads the rows themselves — and they were the last
+thing making a local row add rewrite the shared core. Live per-area counts are now printed by
+`validate_data.py` on every run, off the served path, which is where the wave tracker should read them.
+
+**`check_coverage_sync.py` was INVERTED, not retired.** Its count check used to fail when a count went stale;
+it now fails when a **derived count reappears** in the served prose. Nothing else would notice a re-widened
+gate, and the failure would be silent — exactly this memory's failure mode, one rung up. Its
+**area-completeness** check (the thing that caught the York omission) is untouched and still load-bearing.
+
+**What this changed, and what it did not:** (a) **a local row add/remove in an already-covered area is now
+slice-only** — core stays byte-identical, measured with a dummy Hamilton program and a dummy Toronto resource
+— so its gate narrows structurally (see [[store-only-vs-served-gate]]); (b) **onboarding a new area still
+rewrites core** and stays golden-gated, in three lines: the local-tier header list, the crosswalk municipality
+enumeration, and that area's COVERAGE INDEX line. The AREA LIST cannot leave core — a family in an uncovered
+area gets no slice, so that enumeration is the only thing that can answer "do you cover Ottawa?". So the
+onboarding sync duty below still stands, minus the counts. The rung-1/rung-2 split below is what sharding
+inherited, not something it changed.
 
 **How to apply:** when onboarding a new local tier (or any data growth the prompt narrates), **also update the
-frozen prompt's coverage prose** — in BOTH `alpha_system_prompt.md` (§Scope counts + the Rule-6 in-the-local-tier
-list) AND the `build_alpha_context.py` schema-summary prose blocks — and re-run the golden harness (it's a frozen-prompt change → owner-gated full run, [[answer-design-thread]]).
+frozen prompt's coverage prose** — the AREA lists in `alpha_system_prompt.md` (the "onboarded local areas"
+enumeration + the Rule-6 in-the-local-tier list). **Do NOT add counts back** — `check_coverage_sync.py` now
+fails on them. Then re-run the golden harness (it's a frozen-prompt change → owner-gated full run, [[answer-design-thread]]).
 Better long-term: make the prose **defer to the served data** ("the local tier as listed in your context")
 instead of hardcoding a city list, so it can't go stale. Counts to source from data, not memory: `programs.csv`
 by `jurisdiction` (federal/provincial_on/local_on), `program_interactions.csv`, `local_resources.csv`,

@@ -21,14 +21,26 @@ that part is unchanged — but HOW BIG the gate is depends on **row count and ju
 
 - **Field edit on an existing LOCAL row** (URL, prose, `last_verified_date`) → core stays **byte-identical**,
   one slice changes → gate narrows **structurally** to that area's scenarios. A guarantee.
-- **Add/remove a LOCAL row** → core changes in exactly 2 derived lines (`programs (N rows)` + that area's
-  COVERAGE INDEX count), plus the hand-written coverage prose `check_coverage_sync.py` forces you to fix →
-  core rewrite for every user → **full gate**. **Onboarding a new area is this case** — sharding did NOT narrow
-  it (four core enumerations change). A representative subset + the new area's scenarios is a defensible
-  **judgement about risk**, never a structural guarantee, because slices are provably disjoint.
+- **Add/remove a LOCAL row in an ALREADY-COVERED area** → core stays **byte-identical**, one slice changes →
+  gate narrows **structurally** to that area's scenarios, exactly like a field edit. **Changed 2026-08-11
+  (session E0, MEASURED both ways):** it used to be a full gate, because core carried three classes of derived
+  count — `programs (N rows)`-style schema counts, the COVERAGE INDEX's per-area `17 municipal programs, 24
+  local organizations` tail, and the hand-written Scope totals. One added local row therefore rewrote the block
+  every family in the province reads. All three count sites were removed; a dummy Hamilton program and a dummy
+  Toronto resource each left `alpha_context_core.txt` byte-identical. `check_coverage_sync.py` is now
+  **inverted** — it FAILS if a derived count reappears in the served prose, because a silently re-widened gate
+  is the kind of thing nobody notices until a wave costs a full suite over one row.
+- **Onboard a NEW area** → core changes in **three** lines (the local-tier header list, the
+  `geography_crosswalk (…)` municipality enumeration, that area's COVERAGE INDEX line) → **full gate, and this
+  one cannot be fixed.** The area LIST has to stay in core: a family in Ottawa gets no slice, so that
+  enumeration is the only thing that can answer "do you cover Ottawa?". A representative subset + the new
+  area's scenarios is a defensible **judgement about risk**, never a structural guarantee, because slices are
+  provably disjoint.
 - **Any FEDERAL/PROVINCIAL row, any change** → core by definition → **full gate**. Sharding changed nothing here.
 - **A reclassifying edit** (`serves_municipalities` / `jurisdiction`) → the row **MOVES** between artifacts →
   served change in two places → **full gate**. A "routine refresh" touching these two fields is not routine.
+  Since E0 a `serves_municipalities` edit on a local RESOURCE can also change how many slices it lands in — a
+  cross-area body now duplicates into every area it serves instead of being promoted to core.
 
 **Check it in seconds, don't argue it:** regenerate, then `git diff --stat -- alpha_context_core.txt` —
 byte-identical core = the narrow gate applies.

@@ -33,11 +33,20 @@ if (!url || url.includes("placeholder")) {
 const sql = neon(url);
 const limit = Number(process.argv[2] ?? 6);
 
-// Real token counts, measured on the wire 2026-08-11 (NOT chars/4, which understates the
-// Sonnet-5 tokenizer by ~54%). The compact prefix billed 358,101 tokens; core is 67.2% of
-// its characters, and slices run 3.7-7.6%. Used only to label a row, so approximate is fine.
-const PREFIX_TOKENS = 358101;
-const CORE_TOKENS = Math.round(PREFIX_TOKENS * 0.672);
+// Real token counts, MEASURED — not chars/4, which understates the Sonnet-5 tokenizer by ~54%.
+// Used only to LABEL a row, so approximate is fine; but it has to track the artifact, or a
+// correct cold write gets labelled something else and the label becomes the thing that lies.
+//
+// Re-measure after ANY change to the served bytes and update CORE_TOKENS here:
+//     python3 scripts/measure_context_tokens.py --built
+//
+// 2026-08-11 (session E0): 230,908. Cross-area local resources stopped being promoted into core
+// and now duplicate into each area's slice, and the derived row counts left core — so core FELL
+// from 235,650 and every slice grew a little. Do not re-derive core from a share of the compact
+// prefix: since E0 the two move in opposite directions as areas are added, which is the whole
+// point of the change (notes/retrieval_design.md §10.7).
+const PREFIX_TOKENS = 358066;   // the unserved compact artifact, for reference only
+const CORE_TOKENS = 230908;
 const near = (a, b, tol = 0.12) => b > 0 && Math.abs(a - b) / b < tol;
 
 const rows = await sql`
@@ -92,6 +101,7 @@ for (const r of rows.reverse()) {
 }
 
 console.log(
-  `\nreference: prefix ${PREFIX_TOKENS.toLocaleString()} tok · core ~${CORE_TOKENS.toLocaleString()} tok · ` +
-  `slices ~13k-27k tok. A turn is COLD only if its own row shows cw>0 with cr=0.`,
+  `\nreference (measured 2026-08-11, post-E0): core ${CORE_TOKENS.toLocaleString()} tok · slices ` +
+  `14.9k-29.2k tok · unserved compact ${PREFIX_TOKENS.toLocaleString()} tok. A turn is COLD only if ` +
+  `its own row shows cw>0 with cr=0. Rows before 2026-08-11 read against the OLD core (235,650).`,
 );
