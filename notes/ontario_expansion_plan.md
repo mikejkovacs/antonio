@@ -540,14 +540,18 @@ an **upper bound** — but even if E0c's true shippable count were double what i
 the bar. NOT-REAL: E0c 2.6% · E0d 5.3%; all four judges independently found the failure mode is *"surfaced
 an intention or misfiled a place, not hallucinated programmes"*. Both arms lost HARP to the same ruling.
 
-**⚠ THE PER-MODALITY TABLE REVISES THE CALIBRATION W1 WAS ABOUT TO INHERIT** (full table in the results file):
-1. **Snowball is highest-VOLUME, not highest-YIELD** — 20 shippable but 32% precision. E0c called it the
-   highest-yield modality and W1's brief weights it accordingly. Run it; do not trust it without a scope filter.
-2. **Municipal sites are the cleanest source in the landscape — 18/18, zero losses.** Never thin this one.
-3. **Funding aggregators cost most for least — 4 shippable of 33**, the rest service clubs, fraternal orders
-   and hospital foundations with no family-facing fund. This **replicates E0c's own "low yield for effort"
-   finding** and puts a number on it. E0c weighted the modality up on the strength of one artifact.
-4. 211/community index is the single biggest shippable contributor (31).
+**⚠ THE PER-MODALITY TABLE — the first time any modality has been scored for PRECISION** (full table in the
+results file). **Read it alongside, not against, E0c's calibration: E0c ranked modalities by *unique
+contribution*, this ranks them by *adjudicated shippability*.** Both runs agree snowball contributes the most
+unique finds; what is new is how much of that is out of scope. No cross-arm modality claim is available —
+E0c's modalities were never adjudicated this way.
+1. **Municipal sites are the cleanest source measured — 18/18, zero losses.** Never skip or thin this one.
+2. **211/community index is the single biggest shippable contributor (31).**
+3. **Snowball: highest volume, 32% precision.** Keep it; don't treat its output as rows without a scope filter.
+4. **Funding aggregators are the worst precision measured — 4 shippable of 33**, the rest service clubs,
+   fraternal orders and hospital foundations with no family-facing fund. **Replicates E0c's own "low yield
+   for effort" finding** with a number. E0c weighted the modality up on one rich artifact (Holland Bloorview);
+   one rich document is not a reason to weight a whole sweep.
 
 **The one regression — alias tokens 11/28, and it is BRIEF-FIT, not capability.** The brief asks for
 "historic villages, hamlets and well-known **neighbourhoods**"; E0c served the neighbourhood reading

@@ -95,22 +95,32 @@ adjudication itself. Both arms independently concluded HARP needs a phone call, 
 | Pass 3 (closing doors) | 2 | 5 | 1 | 25% |
 | Geography | 1 | 2 | 0 | 33% |
 
-**Three corrections to the calibration the waves were about to inherit:**
+### ⚠ Read this against E0c's calibration carefully — they measure different things
 
-1. **Snowball is the highest-*volume* modality but not the highest-*yield* one.** E0c called it "the
-   highest-yield modality of the sweep" and W1's brief weights it accordingly. Under blind adjudication it
-   is 32% precision — it surfaces enormous numbers of adjacent organisations, most of which are real but
-   out of scope. It should still be run; it should not be trusted to produce shippable rows without a
-   scope filter behind it.
-2. **Municipal sites are the cleanest source in the landscape — 18 for 18, no losses.** Recreation and
-   transit live at that tier, they are unambiguously local, and they are exactly the divergences no
-   regional page states. This modality is the one that should never be skipped or thinned.
-3. **Funding aggregators cost the most for the least — 4 shippable out of 33.** The out-of-scope block is
-   dominated by service clubs, fraternal orders and hospital foundations that raise money institutionally
-   and have no family-facing disability fund. **This independently replicates E0c's own finding** ("low
-   relative yield for effort: service clubs and fraternal orders"), and now has a number on it. E0c
-   weighted this modality *up* because of one artifact (Holland Bloorview's guide); the artifact is real,
-   the modality is not.
+E0c's modality calibration ranked modalities by **unique contribution** ("rows nobody else found").
+This table ranks them by **adjudicated shippability**. Those are complementary, not competing, and
+treating this as a "correction" to E0c would repeat the apples-to-oranges error flagged in §3.
+**This is the first time any modality has been scored for precision at all.**
+
+With that stated, three things this adds:
+
+1. **Snowball is confirmed highest-volume AND newly shown to be low-precision.** E0c called it the
+   highest-yield modality; E0d's own extractor also scored it highest for unique contribution (46), so
+   **the two runs agree**. What is new is that only 32% of what it surfaces is shippable — it drags in
+   large numbers of real-but-adjacent organisations. Keep running it; do not treat its output as rows
+   without a scope filter behind it.
+2. **Municipal sites are the cleanest source measured — 18 for 18, no losses.** Recreation and transit live
+   at that tier, they are unambiguously local, and they are exactly the within-region divergences no
+   regional page states. Never skip or thin this modality.
+3. **Funding aggregators are the worst precision measured — 4 shippable out of 33**, the remainder service
+   clubs, fraternal orders and hospital foundations that raise money institutionally and have no
+   family-facing disability fund. **This independently replicates E0c's own "low relative yield for effort"
+   finding for service clubs** and now has a number on it. The caution: E0c weighted the modality up on the
+   strength of one artifact (Holland Bloorview's guide, 79 entries). That artifact is real and E0d
+   eventually got it too — but one rich document is not a reason to weight a whole sweep.
+
+**Caveat on all of the above: these are single-arm, single-area precisions.** E0c's modalities were never
+adjudicated this way, so no cross-arm modality claim is available.
 
 ## 5. The one real regression: alias tokens, 11/28
 
