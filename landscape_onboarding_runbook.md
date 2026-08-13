@@ -13,6 +13,18 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.11 (2026-08-13)** — **two silent-failure bugs in Phase B step 0, found by session E0d's critic.**
+  Both fail in the direction that *looks like completeness*, which is why they survived E0c. (1) **A CIOC
+  keyword search silently caps its result set — measured at 145 records.** Several different queries
+  returned exactly 145; alphabetically-late entries vanish with no warning or marker. A capped search is
+  **not** an enumeration: when a query returns the cap, split it by community, taxonomy node or narrower
+  terms until each slice is under the cap, and say so in the hunt record. (2) **Every web search must
+  disambiguate the area name — append `Ontario`.** A bare `"Halton"` collapses onto Halton, Cheshire, and
+  it poisons the **news/what-ended sweep** specifically, the one modality where a thin result reads as
+  "nothing changed" rather than as a failed search. Many Ontario areas have UK/US namesakes, so this is a
+  wave-wide hazard. Also records the easier CIOC parameter route (read them off OpenCIOC's public source).
+  **No other part of the method changed** — E0d was a configuration measurement, not a method revision, and
+  its cheap-finder result is one sample awaiting a second. Full record: `notes/e0d_results.md`.
 - **v1.9 (2026-08-12)** — **what the blind Halton validation changed (session E0c).** Recovery was perfect;
   the *sweep* was not, and four fixes follow from that. (1) **Three modalities added to Phase B** —
   **agency snowball** (organisations list each other; the small ones appear only on a bigger one's resource
@@ -420,7 +432,23 @@ whichever modalities you happened to start with. A pass that only repeats earlie
      served* → *located in*. Recover the parameters by fetching `<host>/pages/search-widgets` **and asking
      for every embeddable snippet character-for-character, including form action URLs and input names** — a
      summarising prompt, or the same page through a text proxy, silently drops them. `tresults.asp?TC=<code>`
-     returns a taxonomy node's full unpaginated list.
+     returns a taxonomy node's full unpaginated list. **E0d found a second, easier route: the OpenCIOC
+     platform is open source, and the parameter names can be read straight off its public GitHub source
+     when the widget page resists.**
+   - **⚠ A CIOC keyword search SILENTLY CAPS its result set — measured at 145 records (E0d, 2026-08-13).**
+     Several different `STerms=` queries returned *exactly* 145, which is a ceiling, not a coincidence:
+     alphabetically-late entries are truncated away with no warning, no count and no "more results" marker.
+     **A capped search is not an enumeration.** Whenever a CIOC query returns the cap number, say so in the
+     hunt record and re-run it split — by `CMID=<n>` community, by taxonomy node via `tresults.asp?TC=`, or
+     by narrower terms — until each slice comes back under the cap. Recording "the directory lists N
+     providers" off a capped query is a false enumeration, and it fails silently in the direction that
+     looks like completeness.
+   - **⚠ Disambiguate the area name in EVERY web search — always append `Ontario`.** A bare `"Halton"`
+     search collapses onto Halton in Cheshire, UK, and E0d measured that it poisons the **news / what-ended
+     sweep** specifically — the modality least able to self-correct, because a thin result there reads as
+     "nothing changed" rather than as a failed search. Many Ontario service areas have UK or US namesakes
+     (London, Windsor, Cambridge, Chatham, Norfolk, Middlesex, Perth, Oxford, Essex, Kingston, Hamilton…),
+     so this is a wave-wide hazard, not a Halton one.
    - **A 403 or a TLS error on a gov/agency host is usually bot-blocking, not death** (memory
      `url-freshness-bot-block-false-negatives`). If two independent proxies also fail *at the origin*, the
      host is blocking datacentre egress — say so rather than recording the body as defunct.

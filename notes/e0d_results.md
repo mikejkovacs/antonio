@@ -215,6 +215,44 @@ was written to stop. **Tool calls are comparable and are what is reported.**
    the comparison *conservative* — the cheap arm's 102 is measured against a control that had frontier
    critic help.
 
+## 8-bis. The critic (Opus substitute) — excluded from yield, but it found two METHOD bugs
+
+Fable 529'd four times, so this ran on Opus and **its finds are excluded from both arms' yield numbers**.
+Its rows were largely things E0d's finders already had (Camelot, Jigsaw, Adults in Motion, HRPS Vulnerable
+Person Registry, Bob Rumball Milton, Halton Down Syndrome Association, E.C. Drury), which is itself mild
+evidence the Sonnet finder set was not leaving obvious holes. Its **structural** criticisms are the payload,
+and two of them are method bugs that affect **every area**, not just Halton:
+
+1. **⚠ CIOC keyword search silently caps at 145 records.** Multiple `halton.cioc.ca` searches returned
+   *exactly* 145 — a ceiling, not a coincidence, meaning alphabetically-late entries are truncated away
+   with no warning. **Any claim to have "enumerated the community index" is false wherever a search hits
+   that cap.** E0c leaned on CIOC heavily and never detected this. Runbook fix required.
+2. **⚠ A web search for "Halton" without "Ontario" collapses onto Halton, Cheshire, UK** — and it poisons
+   specifically the news / what-ended sweep, the class of finding most likely to be missing and most
+   damaging when absent. Every area with a UK or US namesake (there are many in Ontario) inherits this.
+
+Other findings worth carrying into W1's Halton batch:
+
+- **The Region's recreation stream is children 0–18 only**, so an adult with a developmental disability is
+  excluded *at the regional tier entirely* — while the four municipal subsidies differ four ways. "One
+  Halton recreation subsidy" would be wrong four times over.
+- **A catchment shape neither arm modelled:** Milton access+ lets a rural rider travel *to and from* urban
+  Milton "but not within the rural region" — a doughnut hole a municipality list cannot express. Likewise
+  the HRPS registry admits non-residents who work or attend school in Halton, i.e. *wider* than residency.
+- **Disability-labelled ≠ serves severe DD.** GROW is badged "Developmental Disabilities Employment Skills"
+  but requires working "independently without support worker assistance"; Nucleus is "Independent Living"
+  but requires a permanent *physical* disability. **Eligibility prose, not the programme title, is the
+  filter** — which independently vindicates the adjudicators' scope rulings on exactly these two.
+- **Replicates E0c's sedation-dentistry absence** with a cleaner receipt: `STerms=sedation` returns zero
+  records region-wide.
+
+**One criticism to REJECT, and it must be rejected explicitly.** The critic's #8 asks for an
+operational-status field on provider rows because Community Living Oakville's day programs are closed under
+a strike begun 2026-05-25. **This is exactly what the owner ruled against on 2026-08-12** (dossier §7c-bis:
+Layer 1 records the persistent state of the landscape; a strike is temporary and does not change a row). The
+*new fact* — that CL Oakville's May strike position became an actual strike — is carried as an **E2 refresh
+trigger**, not a row edit. The critic could not know the ruling; the ruling stands.
+
 ## 9. Validity limits (carried from the block, unchanged)
 
 - Verbatim briefs = the **pre-v1.9 modality table**. This licenses only the relative claim, "this
