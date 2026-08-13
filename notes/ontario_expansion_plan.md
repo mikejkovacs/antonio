@@ -31,8 +31,12 @@ sharding record), memories `retrieval-sharding-decision` · `golden-suite-varian
    Both changes are store-only. Full reasoning in `notes/ontario_wave_manifest.md`.
 6. **Retro-completeness passes on the existing six:** Halton via E0c (free — the blind validation IS its
    adversarial pass); the other five interleave one per wave in usage order **Toronto → Hamilton → Peel → York →
-   Simcoe**. Retro pass = critic + convergence + verified-absence grid backfill (~¼ of an onboarding), NOT a
-   freshness refresh (that's E2's method).
+   Simcoe**. Retro pass = critic + convergence + verified-absence grid backfill, NOT a
+   freshness refresh (that's E2's method). **Cost corrected 2026-08-13: the old "~¼ of an onboarding"
+   figure is refuted by measurement — E0c effectively WAS a Halton retro at full-area cost.** Retro scope is
+   therefore the GAP-YIELDING modality subset (per the Halton dossier's modality-attribution table) + the
+   critic, SKIPPING the saturated enumerable layer — estimated (ASSUMED) 40–50% of an area; verify on the
+   Toronto retro in W1 and record it in the tracker.
 
 ## Standing constraints (from the briefing §7 — every session inherits these)
 
@@ -73,6 +77,18 @@ attribution read whenever a regression survives the first resample, (c) structur
 Escape hatch: if the owner judges W1's critic/verification quality insufficient from the dossier, W2 runs
 Fable end-to-end and the two waves are compared before deciding the remainder.
 
+## OPTION W0 — front-load the five remaining retro passes (OWNER DECISION PENDING, raised 2026-08-13)
+
+The independent review of E0c recommends running all five remaining retro passes (Toronto, Hamilton, Peel,
+York, Simcoe) as a **W0 before W1**, instead of interleaved one per wave. The argument: each covered area
+likely holds ~40 real gaps (E0c measured Halton's); the covered areas contain **all of today's actual
+families**; under [[proactivity-is-the-product]] every gap there is a live failure moment happening now —
+versus a new area serving zero current users. Cost at the corrected retro scope: ~2–2.5 area-equivalents
+total. Trade: launch regions reach the genuine bar first; expansion starts one wave later. **If activated:**
+W0 = five retro passes + one slice-only ship + narrow gates; W1 then drops its Toronto retro (keeps the
+Halton gap batch). If declined, the interleave stands. One word from the owner either way; a session should
+not start W1 while this is undecided.
+
 ## Milestones and measurables
 
 | Milestone | Measurable definition of done |
@@ -80,7 +96,7 @@ Fable end-to-end and the two waves are compared before deciding the remainder.
 | **M-E0** architecture shipped | Duplication + absolute budgets + counts-out-of-core live; two clean gate arms, zero content regressions each; post-deploy Neon rows show the new core size; runbook §4A + memories updated |
 | **M-E0b** pre-wave kit | Verified 47-area manifest with populations + wave partition committed; collision count MEASURED on projected full-Ontario names + owner policy decision recorded; grid/dossier/ledger templates + symmetry-audit + decline-by-area instruments committed; control arm redefined in harness |
 | **M-E0c** protocol validated | Blind Halton run scored: **≥95% row recovery AND 100% template cells dispositioned** → GO for W1. Below either bar → protocol fixed, re-validated on Peel before any wave |
-| **M-W1…W~7** coverage | Per wave: every area's grid 100% dispositioned (row or verified absence), convergence recorded (2 consecutive dry passes), critic report dispositioned, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 50K re-measured, dossiers committed, tracker row filled. Sprint ends at **47/47 areas** |
+| **M-W1…W~7** coverage | Per wave: every area's grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance: the critic pass surfaces ≤2 shippable finds, else disposition them, run another finder pass, and re-run a fresh critic** (recovery-% is retired as a bar — saturated, per E0c), gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 50K re-measured, dossiers committed, tracker row (incl. **areas/week**) filled. Sprint ends at **47/47 areas**, with a named **owner checkpoint after W3**: population share reached (from the manifest) + measured areas/week decide the tail's pace |
 | **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
 
 ## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
@@ -499,70 +515,88 @@ editing nothing.**
 > questions including whether the E0c go/no-go bar was sound, whether E0d is worth running at all, and
 > whether 47 areas is still the right target. **Do not start E0d or W1 until that review lands.**
 
-## SESSION E0d — Can the finder agents run on a cheaper model? (measured, not argued)
+## SESSION E0d — The candidate cheap configuration, scored on yield (measured, not argued)
 
 *Paste from here. Runs BEFORE W1. No paid golden run, no data rows, no served bytes.*
 
-**FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, and then
-**`notes/dossiers/halton.md` §0, §3, §4.1 and §7** — the E0c dossier is both the fixture's answer key and
-this experiment's benchmark.
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, then
+**`notes/dossiers/halton.md` §0, §3, §4.1 and §7** — the E0c dossier is the fixture's answer key and this
+experiment's benchmark. **PREREQUISITE: `notes/e0c_finder_briefs.md` must exist** (the 12 executor briefs,
+verbatim, exported from the E0c session — a fresh session cannot read another session's transcript). If it
+does not exist, STOP and tell the owner to have the E0c session commit it.
 
-**Why this exists.** E0c cost ~71M effective tokens for one area, and 74% of that was the finder agents.
-If they run as well on a cheaper tier, the sprint costs a fraction. **The question is not answerable by
-argument** — and it is *not* answerable by the obvious experiment either, which is the trap this block exists
-to avoid.
+**What this tests (reframed 2026-08-13 after independent review): not "is the model good enough" but
+"is the configuration we would actually run good enough."** One arm, three deliberate changes bundled:
+**Sonnet-5 finders + capped declared fan-out + fetch-persistence — scored on YIELD.** Bundling is
+intentional: if the combined configuration preserves yield, we adopt it and attribution between its parts
+does not matter; attribution only matters on failure, and the third-arm contingency below covers that.
+**Under the owner's pace-don't-cut decision the payoff is denominated in THROUGHPUT (areas per usage
+window), not dollars** — which is why token *count* reduction (hygiene) rides along with token *price*
+reduction (model): E0c measured that ~half of all cost was agents re-reading pages already fetched.
 
-**⚠ THE TRAP: do NOT score this on the 25 answer-key rows.** They are saturated — roughly **four independent
-modalities found each one**, so nearly any configuration recovers them and the number has almost no
-discriminating power. The ~40 gap finds that made E0c worth running averaged **~1.1 modalities each**. A cheap
-configuration will very likely score 95%+ on the answer key and still miss most of what matters. **Score on
-overlap with the gap finds.**
+**⚠ THE SCORING TRAP — TWO LAYERS, avoid both:**
+1. *Do not score on the 25 answer-key rows* (saturated, ~4 modalities each; no discriminating power).
+2. **Do not score on OVERLAP with E0c's ~40 gap finds either.** Those finds averaged ~1.1 modalities each —
+   near-singular events — which means a FRONTIER re-run of the same briefs would itself overlap poorly with
+   its own first draw. There is no measured same-model overlap baseline (too expensive to buy), so any
+   overlap threshold floats on an unknown denominator. This is [[golden-suite-variance-floor]] transposed to
+   research: one sample per arm, and here even the control is one sample. **Overlap is recorded as a
+   DIAGNOSTIC only.**
 
-**Method — one variable, everything else held:**
-1. Rebuild the blind fixture: fresh history-less copy, `scripts/strip_area_for_blind_validation.py --area
-   halton`. Deterministic, so the fixture and answer key are identical to E0c's.
-2. Re-run **the same 12 executor-launched briefs, verbatim** (they are in the E0c session transcript). Same
-   modalities, same pass structure. Reusing the exact prompts is what makes the model the only variable and
-   removes hindsight steering.
-3. **Finders on Sonnet 5.** Not Haiku — Sonnet already beat Opus on this project's own golden suite at 0.40×
-   ([[sonnet5-solo-golden-eval]]), which makes it the highest-prior candidate; and if it passes, most of the
-   saving is captured anyway. That eval measured *answering from cached context*, not multi-step web
-   research, so it is a prior and not a result.
-4. **Critic stays on Fable** — it was **1.5%** of E0c's cost and produced 7 of the run's new findings. It is
-   the last thing to downgrade and there is nothing to gain by testing it.
-5. **Orchestrator stays Opus**, so the honest claim is *cheap finders under an expensive orchestrator*.
-6. **Fan-out — this arm is where the cap is TESTED, not assumed.** Brief the finders with ≤2 sub-agents, one
-   level deep, distinct source class, declared and reported. **Model named explicitly** (a sub-agent may
-   inherit the *session* model rather than its parent's, so unstated it would silently run Opus and
-   invalidate the arm). Note the confound this creates and report it honestly: **this arm changes the model
-   AND bounds the fan-out at once.** If it under-performs, the close-out must say which is the suspect and
-   propose how to separate them — the cheapest separation is a third arm with the current model and bounded
-   fan-out, run only if the result is ambiguous.
-7. Capture per-agent tokens and tool calls, and verify from the transcripts afterwards that every agent
-   actually ran on the intended model.
+**Score on YIELD, via blind pooled adjudication:** pool this run's beyond-answer-key candidate finds with
+E0c's ~40, strip the arm labels, and have the frontier critic adjudicate every item (real-and-shippable /
+real-but-out-of-scope / not-real). The arms are compared on **count × adjudicated quality of novel finds**.
+Two runs can be equally good and overlap at 40%; yield measures discovery power, overlap measures agreement
+with one lucky draw.
 
-**The decision rule — fixed BEFORE the run, so neither party rationalises the result:**
+**Method:**
+1. Rebuild the blind fixture: `scripts/strip_area_for_blind_validation.py --area halton`. Deterministic —
+   identical fixture and answer key to E0c. (Web state has drifted a day or two; log fetch failures rather
+   than chasing them.)
+2. Re-run the **12 briefs from `notes/e0c_finder_briefs.md`**. **One mechanical brief-adaptation pass is
+   allowed** — clarifications only, no new content, diff committed — because the briefs were implicitly
+   tuned against frontier finder behaviour and Sonnet 5's documented trait on this project is more literal
+   instruction-following; without this, a "Sonnet finds less" result partly measures brief-fit, not
+   capability. Brief-fit is hereby the **third declared suspect** alongside model and fan-out cap.
+3. **Finders on Sonnet 5.** Not Haiku — Sonnet beat Opus on this project's own golden suite at 0.40×
+   ([[sonnet5-solo-golden-eval]]); that eval measured answering from cached context, not web research, so it
+   is a prior, not a result.
+4. **Fan-out capped AND declared:** ≤2 sub-agents per finder, one level deep, distinct source class, model
+   named explicitly on every spawn (a sub-agent may inherit the *session* model — unstated, it silently runs
+   Opus and invalidates the arm).
+5. **Fetch-persistence (the hygiene half of the candidate config):** finders persist fetched-page digests
+   and findings to files; the orchestrator works from the files, not from full reports held in context;
+   report caps apply. **This is itself under test, not assumed lossless** — persisted-file orchestration
+   could lose the cross-report connections in-context reading enabled. It shares the arm; the third-arm
+   rule covers it.
+6. **Critic stays on Fable** (1.5% of E0c's cost, 7 of its new findings — nothing to gain by testing it).
+   **Orchestrator stays Opus.** The honest claim is *cheap hygienic finders under an expensive orchestrator*.
+7. Capture per-agent tokens and tool calls; verify from transcripts that every agent ran on the intended
+   model; record effective tokens for the arm and the ratio vs E0c's 71.1M.
+
+**Decision rule — fixed BEFORE the run:**
 
 | Result | Reading | Action |
 |---|---|---|
-| **<95%** of the 25 known rows | clearly worse | stop; keep the current model |
-| ≥95% known rows but **<70%** of the ~40 gap finds | saturating on the easy layer, missing the valuable one — **the expected outcome** | keep the current model; pace the cost |
-| ≥95% and **≥85%** of gap finds | cheap finders viable | **run a second cheap sample to confirm before acting** — one sample cannot separate model from run-to-run variance ([[golden-suite-variance-floor]]) |
-| 70–85% of gap finds | ambiguous | split by modality: cheap for mechanical sweeps (walking four municipal sites against a checklist), current model for snowball, news/council and the critic |
+| **<95%** of the 25 known rows | clearly worse — even saturated rows are being missed | stop; keep the E0c configuration |
+| Known rows fine, **adjudicated yield <70%** of E0c's (count × quality) | cheap config saturates the easy layer, misses the valuable one — **the expected outcome** | keep the E0c configuration; pace the cost |
+| Yield **≥85%** of E0c's | candidate config viable | **run a second cheap sample before acting** — one sample cannot separate configuration from run-to-run variance; if the second holds, adopt, AND schedule a re-validation on the first sparse/DSSAB-class area (~W5) before trusting it on the tail, where the modality mix shifts toward exactly the judgment-heavy classes a cheap model would degrade on. Halton is the friendliest terrain in the province |
+| Yield **70–85%** | ambiguous | **split by modality** — the per-modality yield table (mandatory deliverable, every branch: finds are modality-attributable for free) decides which sweeps go cheap (mechanical: municipal-site walks, directory enumeration, alias harvesting) and which stay on the current model (snowball, news/council, anything judgment-heavy) |
+| Any failing/ambiguous result where the suspect matters | — | name the suspect (model vs fan-out cap vs brief-fit vs fetch-persistence) and, only if the answer would change the waves, run the third arm: current model + the same cap/hygiene |
 
-Run **one** cheap sample first. A second is only spent if the first looks good — a false "cheap works" is far
-more costly than a false "cheap doesn't."
+Run **one** sample first. A false "cheap works" is far more costly than a false "cheap doesn't."
 
-**What this can and cannot settle.** It answers *does cheaper find materially less?* It does **not** answer
-*is either configuration sufficient* — and the overlap evidence says neither is: gap finds averaging ~1.1
-modalities each means the true set is larger than what 25 agents found. **Halton probably still has gaps
-after four passes.** No fixture can measure what every configuration is blind to; that is what the
-adversarial critic exists for.
+**Validity limits, stated up front so the close-out can't oversell:** (a) verbatim briefs = the pre-v1.9
+modality table, so the result licenses only the relative claim ("this configuration vs E0c's on the same
+method"), never "X% of what a v1.9 wave would find"; (b) nothing here answers whether EITHER configuration
+is sufficient — gap finds at ~1.1 modalities each imply the true set is larger than anything measured; that
+is what the per-wave critic and convergence bar exist for.
 
-**Close-out:** record the measured numbers in this block (recovery, gap-find overlap, effective tokens per
-arm, cost ratio), the decision taken, and the resulting model assignment. Update runbook §4 only if the
-result changes the method. If the answer is "keep the current model", say so plainly — a negative result here
-is worth as much as a positive one and must not be reported as a failure.
+**Close-out:** record in this block — known-row recovery, adjudicated yield ratio, the per-modality yield
+table, overlap (diagnostic), effective tokens per arm and the cost/throughput ratio, the decision taken, and
+the resulting model/config assignment for the waves. Update runbook §4 only if the result changes the
+method. If the answer is "keep the E0c configuration", say so plainly — a negative result is worth as much
+as a positive one and must not be reported as a failure.
 
 ---
 
@@ -614,7 +648,9 @@ receipts, not asserted.**
 3. **Adversarial critic pass:** a FRESH agent on the **frontier model (`model: fable` via the Agent tool)**,
    different search angles, scored solely on holes found, **and asked for structural criticisms as well as
    rows** — E0c's critic found that one municipality sits on the neighbouring region's side of every health
-   boundary, which changed how every Burlington row had to be written.
+   boundary, which changed how every Burlington row had to be written. **Acceptance threshold: an area is not
+   done until a critic pass surfaces ≤2 shippable finds** — more means disposition them, run another finder
+   pass, and re-run a FRESH critic. (Recovery-style bars are retired: E0c measured them saturated.)
 4. **Verification to the six-test bar** per candidate. **A fetch-only "not found" is NOT a verified absence**
    — it must survive a browser check, and the disposition names the method. Use the Phase B step 0 toolkit
    (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Budget the WebSearch
@@ -633,7 +669,9 @@ receipts, not asserted.**
    both of Halton's symmetry-audit flags. Verify each to the six-test bar before shipping; **HARP and the
    APSW question are phone-first, not web-first.**
 10. **Retro pass on Toronto** — critic + convergence top-up + verified-absence grid backfill against the
-    existing rows, using the v1.9 modality table. NOT a freshness refresh.
+    existing rows. **Scope = the GAP-YIELDING modality subset per the Halton dossier's attribution table +
+    the critic; skip the saturated enumerable layer** (locked decision 6, corrected cost). Record Toronto's
+    measured retro cost in the tracker — it calibrates the remaining four. NOT a freshness refresh.
 11. **Symmetry audit** across this wave + all covered areas; every flag resolved.
 12. **Regenerate + measure:** `sh scripts/regenerate_artifacts.sh`; validators green; **report core tokens and
     the deepest slice** vs the absolute budgets (core warn 280K/fail 300K; slice warn 45K/fail 50K) in the
@@ -686,7 +724,9 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
    anything E0c's calibration weighted up. **Continue until two consecutive passes surface zero new candidates**
    — record the convergence curve in the dossier.
 3. **Adversarial critic pass:** a FRESH agent on the **frontier model (`model: fable` via the Agent tool — per
-   the plan's replanning-protocol section)**, different search angles, scored solely on holes found. Its
+   the plan's replanning-protocol section)**, different search angles, scored solely on holes found.
+   **Acceptance threshold: ≤2 shippable critic finds, else another finder pass + a fresh critic.** A
+   fetch-only "not found" is never a verified absence. Its
    findings are dispositioned like any candidate. An empty critic report after a genuine hunt is itself
    evidence; a lazy one is not — the critic must document where it hunted.
 4. **Verification to the six-test bar** per candidate: two independent sources, parent+child URLs live (Chrome
@@ -777,7 +817,7 @@ file tracks only session status:
 |---|---|
 | E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
 | E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 golden |
-| E0d — cheap-finder test on the Halton fixture | **NEXT — block written.** Decides model assignment for the waves; decision rule fixed in advance |
+| E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | **NEXT — block rewritten 2026-08-13 after independent review.** Prereq: `notes/e0c_finder_briefs.md` exported from the E0c session. Decides the waves' finder configuration |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara (retro Toronto) | **READY — block written, paste verbatim.** Carries E0c's Halton gap batch |
 | W2 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
