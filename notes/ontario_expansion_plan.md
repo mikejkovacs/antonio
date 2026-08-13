@@ -553,7 +553,11 @@ with one lucky draw.
 1. Rebuild the blind fixture: `scripts/strip_area_for_blind_validation.py --area halton`. Deterministic —
    identical fixture and answer key to E0c. (Web state has drifted a day or two; log fetch failures rather
    than chasing them.)
-2. Re-run the **12 briefs from `notes/e0c_finder_briefs.md`**. **One mechanical brief-adaptation pass is
+2. Re-run the **12 briefs from `notes/e0c_finder_briefs.md`** — and read that file's caveats first:
+   briefs 8–12 carry findings from the passes before them (the `r.jina.ai` note, snowball seeds), so they
+   are NOT independent of pass 1. That is fine for this A/B — both arms share the identical dependency —
+   but do not read pass-2+ results as evidence of unaided discovery, and note the 13 sub-agent briefs are
+   not in the file (finder-authored, never captured; the declaration requirement exists because of this). **One mechanical brief-adaptation pass is
    allowed** — clarifications only, no new content, diff committed — because the briefs were implicitly
    tuned against frontier finder behaviour and Sonnet 5's documented trait on this project is more literal
    instruction-following; without this, a "Sonnet finds less" result partly measures brief-fit, not
