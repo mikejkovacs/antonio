@@ -515,7 +515,89 @@ editing nothing.**
 > questions including whether the E0c go/no-go bar was sound, whether E0d is worth running at all, and
 > whether 47 areas is still the right target. **Do not start E0d or W1 until that review lands.**
 
-## SESSION E0d — The candidate cheap configuration, scored on yield (measured, not argued)
+## SESSION E0d — The candidate cheap configuration ✅ DONE (2026-08-13) — **VIABLE; SECOND SAMPLE REQUIRED**
+
+**Full record: `notes/e0d_results.md`. Brief-adaptation diff: `notes/e0d_brief_adaptation.md`.**
+No paid run; no served byte moved; no data rows.
+
+| Measure | E0c (control) | E0d (candidate) | |
+|---|---:|---:|---|
+| **Known-row recovery** (25-row answer key) | 25/25 | **25/25** | **gate 1 cleared** |
+| **Adjudicated shippable novel finds** | 36 | **102** | **2.83×** |
+| Research tool calls | 2,715 | **1,547** | 0.57× |
+| Shippable finds per 100 tool calls | 1.3 | **6.6** | **5.0×** |
+| Alias tokens | 28/28 | **11/28** | **the one regression** |
+| Overlap with E0c §7 (diagnostic only) | — | ~30/35 | ~86% |
+
+**Decision-rule branch: yield ≥85% → configuration VIABLE → run a second cheap sample before acting.**
+Not adopted on one sample. A false "cheap works" is still costlier than a false "cheap doesn't".
+
+**Yield method.** E0c pool = dossier §7a+§7b+§7c (39, curated). E0d pool = its 273 candidates minus the 25
+live rows (247, deliberately uncurated and tagged). All 286 shuffled under a fixed seed, blinded, split
+four ways, adjudicated by four judges blind to arm. **The shippable COUNTS are the apples-to-apples number;
+the precision rates (92.3% vs 41.3%) are a curation artifact and must not be read as noise.** The 2.83× is
+an **upper bound** — but even if E0c's true shippable count were double what it recorded, E0d still clears
+the bar. NOT-REAL: E0c 2.6% · E0d 5.3%; all four judges independently found the failure mode is *"surfaced
+an intention or misfiled a place, not hallucinated programmes"*. Both arms lost HARP to the same ruling.
+
+**⚠ THE PER-MODALITY TABLE REVISES THE CALIBRATION W1 WAS ABOUT TO INHERIT** (full table in the results file):
+1. **Snowball is highest-VOLUME, not highest-YIELD** — 20 shippable but 32% precision. E0c called it the
+   highest-yield modality and W1's brief weights it accordingly. Run it; do not trust it without a scope filter.
+2. **Municipal sites are the cleanest source in the landscape — 18/18, zero losses.** Never thin this one.
+3. **Funding aggregators cost most for least — 4 shippable of 33**, the rest service clubs, fraternal orders
+   and hospital foundations with no family-facing fund. This **replicates E0c's own "low yield for effort"
+   finding** and puts a number on it. E0c weighted the modality up on the strength of one artifact.
+4. 211/community index is the single biggest shippable contributor (31).
+
+**The one regression — alias tokens 11/28, and it is BRIEF-FIT, not capability.** The brief asks for
+"historic villages, hamlets and well-known **neighbourhoods**"; E0c served the neighbourhood reading
+(Glen Abbey, Tyandaga, Beaty), E0d the historic reading (Campbellville, Nelson, Nassagaweya) — correctly
+sourced and honestly self-flagged. Halton Hills scores 7/7 because there the readings coincide. The
+verbatim-brief rule forbade the one-word fix. **Fix the instruction before any wave runs this config** —
+an unmatched Glen Abbey family is E0b structural finding (b) happening for real.
+
+**Where the cheap arm BEAT the expensive one** (recorded so this is not read as a negative result):
+`insidehalton.com`, which E0c recorded as *"effectively unsearched"*, was cracked via DuckDuckGo-through-
+r.jina.ai → five finds E0c lacks · **HARP resolved out of the 331-page 2026 Budget PDF** via local PyMuPDF
+scanning, a technique in neither arm's briefs · the CIOC `STerms` parameter recovered from OpenCIOC's public
+GitHub source · the JS-accordion row and `oakcl.org` both recovered · **ActiVan companions ride free**,
+closing a phone-ledger line · novel finds incl. MagnusCards, SMILE Canada's Accessibility Fund, care-A-van
+free to all riders since 2025-05-01, and Halton Hills replacing physical-only ActiVan forms.
+
+**Cost levers, measured:** the **≤2 fan-out cap barely bound** (12 finders → 16 sub-agents; E0c's 12 → 13).
+Capping breadth saves almost nothing — **E0c's unobserved 25% came from THREE-LEVEL recursion, so the
+one-level rule is the clause doing the work**. Fetch-persistence did **not** lose cross-report connections
+(791 digests on disk), though finders needed nudging to read their own sub-agents' files back.
+**No token ratio is claimed against E0c's 71.1M** — the harness counts on a different basis and quoting
+across two metrics is the error the corrected spend section exists to prevent. Tool calls are comparable.
+
+**Confounds, all biasing AGAINST the candidate:** I over-parallelised (10 concurrent vs E0c's 7→3→2),
+producing a 20-concurrent-subagent spawn block, WebSearch exhaustion, and **Chrome tab contention two agents
+independently reported and correctly refused to work through**. My mid-run nudges are an intervention E0c
+lacked and slightly *raise* E0d's yield — twice I wrongly called a slow sub-agent dead (one finished at 16.7
+min / 169 tool calls) and both agents corrected me in writing. **The adversarial critic could not run on
+Fable — four launches died on immediate 529 — so it was re-run on Opus as a declared substitution and its
+finds are excluded from BOTH arms' yields. This run therefore has NO convergence evidence.** The
+adjudication also ran on Opus, blind and symmetric. E0d's pool is Sonnet-finders-only while E0c's 39
+includes its Fable critic's 7 finds — making the comparison conservative.
+
+**What W1 must do with this:** W1 still runs the **E0c configuration** — one sample does not change the
+waves. But W1 **should** adopt the corrected per-modality weighting above, and **must** carry the alias fix.
+
+### Next actions, in order
+1. **Fix the alias instruction** (one clause naming current neighbourhood/subdivision names as in scope).
+2. **Second sample on a DIFFERENT area** — Ottawa or Durham, not Halton; a same-area re-run cannot separate
+   configuration from area. **Run it sequentially, not 10-wide.**
+3. If it holds → adopt for the waves with corrected modality weights; **re-validate at the first
+   sparse/DSSAB-class area (~W5)** before trusting the tail.
+4. Keep the **one-level** sub-agent rule; the ≤2 cap is optional.
+5. Orchestrator stays Opus; critic stays frontier and **remains unmeasured on this fixture**.
+
+---
+
+## SESSION E0d — original block (superseded by the DONE record above)
+
+*Kept for provenance. Do not re-run.*
 
 *Paste from here. Runs BEFORE W1. No paid golden run, no data rows, no served bytes.*
 
@@ -821,7 +903,7 @@ file tracks only session status:
 |---|---|
 | E0 — architecture (duplication + budgets + counts) | ✅ DONE 2026-08-11 — shipped + live; core 230,908 tok, deepest slice 29,193; $14.12 |
 | E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 golden |
-| E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | **NEXT — block rewritten 2026-08-13 after independent review.** Prereq: `notes/e0c_finder_briefs.md` exported from the E0c session. Decides the waves' finder configuration |
+| E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | ✅ **DONE 2026-08-13 — VIABLE, second sample required before adoption.** Known rows **25/25**; adjudicated shippable novel finds **102 vs 36 = 2.83×** at **0.57× the tool calls** (5.0× per call). One regression: alias tokens 11/28, diagnosed as brief-fit. **Per-modality table revises E0c's calibration** — municipal sites 18/18, 211 index 31 shippable, snowball high-volume/32%-precision, funding aggregators 4-of-33. Critic could not run (Fable 529 ×4) → Opus substitute, excluded from both yields; **no convergence evidence this run.** $0 golden. Record: `notes/e0d_results.md` |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara (retro Toronto) | **READY — block written, paste verbatim.** Carries E0c's Halton gap batch |
 | W2 … W~7 — the waves | PENDING — partition set, see `notes/ontario_wave_manifest.md` |
