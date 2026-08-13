@@ -231,6 +231,15 @@ and two of them are method bugs that affect **every area**, not just Halton:
    specifically the news / what-ended sweep, the class of finding most likely to be missing and most
    damaging when absent. Every area with a UK or US namesake (there are many in Ontario) inherits this.
 
+**⚠ It corrected an E0c find that the blind judges had passed as shippable.** E0c §7a #13 carries the COAST
+Halton 24/7 crisis line as *"the actual 2am answer"*. The critic establishes that **COAST is explicitly not
+an emergency service** — its own material promises contact *within 24 hours* — that **Halton Safe Beds**
+(the real 24/7 crisis residence) is **police-referral only**, and that HRPS's own call-diversion desk runs
+**Mon–Fri 10:00–18:00 only**. So the row E0c wrote as the 2am answer is, at 2am, not reachable by the route
+described. This is worth more than a new row: it is the failure mode [[proactivity-is-the-product]] cares
+about most, and neither arm's *finders* caught it — the frontier critic did, in both runs. **It is direct
+evidence for the standing rule that frontier capability belongs on the critic, whatever the finders run on.**
+
 Other findings worth carrying into W1's Halton batch:
 
 - **The Region's recreation stream is children 0–18 only**, so an adult with a developmental disability is
@@ -244,7 +253,16 @@ Other findings worth carrying into W1's Halton batch:
   but requires a permanent *physical* disability. **Eligibility prose, not the programme title, is the
   filter** — which independently vindicates the adjudicators' scope rulings on exactly these two.
 - **Replicates E0c's sedation-dentistry absence** with a cleaner receipt: `STerms=sedation` returns zero
-  records region-wide.
+  records region-wide — and adds the out-of-region referral with the fact that matters most, that **Sinai's
+  special care dentistry is not covered by OHIP**.
+- **Caregiver ReCharge omits Burlington** from its catchment — the Burlington seam again, in a fourth layer.
+- **ErinoakKids' Transitions Consultant has no self-referral and a ceiling of 19, not 18**; **STATE has four
+  dual-diagnosis beds for five counties** and its own page 404s; **CMHA Halton's dual-diagnosis programme
+  posted a ~3-month wait** as of 2026-08-05.
+- **Halton LIFA pays the ADP co-pay** (beds to $3,600, bath aids $500) — an operational fact attaching to an
+  answer-key row.
+- **Two org-owned sources flatly contradict each other** on whether Safe Beds is reachable via Joseph Brant's
+  PES or police-only. Publishable neither way without a phone call → phone ledger, not a row.
 
 **One criticism to REJECT, and it must be rejected explicitly.** The critic's #8 asks for an
 operational-status field on provider rows because Community Living Oakville's day programs are closed under
