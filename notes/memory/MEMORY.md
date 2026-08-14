@@ -34,6 +34,7 @@
 - [Benefit-gap individual framing](benefit_gap_individual_framing.md) — Why-now at human scale: ~$40-50K/yr stack, ~1 in 8 claim, $30K+ left behind. Keep the don't-overstate caveats.
 - [Positioning doc](positioning_doc.md) — Living messaging at notes/positioning.md, anchored by "speak to one person." Precursor to GTM.
 - [Landscape coverage lens](landscape_coverage_lens.md) — Coverage described by one benefit-structure axis (guaranteed→allocated→waitlisted); taxonomy is a LENS not a filter — reason over ALL Layer 1.
+- [Plain-language SOP](plain_language_sop.md) — No invented jargon, plain words, brief, no needless caveats. Lead with the answer; describe the thing, don't coin a label for it.
 - [Tone & language habits](tone_language_habits.md) — Do-not-use list (no "double click"/"carry the weight"/product-y "calm"/"frontier"); plain over buzzy, internally too.
 - [Owner email voice](owner_email_voice.md) — Owner's outbound-email voice: action-first, lean, founder ("what I built"), flat appreciation, cut empathy-performance. Use when drafting his emails.
 - [Beta calls — first learnings](beta_calls_first_learnings.md) — M6 betas at notes/user_feedback/ (per-call docs + _themes.md rollup). Dominant pattern: "awareness precedes navigation."
