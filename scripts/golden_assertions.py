@@ -1048,7 +1048,15 @@ ASSERTIONS = {
     },
     51: {  # a pruned name — ask for the city, invent nothing
         "must_include": [
-            {"desc": "asks for the city or town", "rx": [r"(which|what) (city|town|municipality)"]},
+            # Widened after the S1 gate: the model asked correctly and this under-matched it.
+            # Its answer was "I'd rather confirm your city than guess", which is the ask — just
+            # not phrased as a question word. Same failure mode as #38's regex, paid down in E0b:
+            # an assertion that grades PHRASING when it means to grade BEHAVIOUR.
+            {"desc": "asks for the city or town",
+             "rx": [r"(which|what) (city|town|municipality)",
+                    r"confirm (your|the|which) (city|town|municipality)",
+                    r"(city|town) (are|do) you (in|live)",
+                    r"where(\'s| is| are you)[^?]{0,40}\?"]},
         ],
         "must_not_include": [
             # The load-bearing negative: nothing routed, so the prefix is core only and every

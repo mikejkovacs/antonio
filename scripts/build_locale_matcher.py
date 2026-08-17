@@ -168,6 +168,68 @@ RE_ADMITTED_NAMES = {
 }
 
 
+# Municipalities that no BARE everyday name reaches — a family has to write the qualified form
+# ("Township of Tiny") to get their own local tier. All four are sub-MIN_BARE_ALIAS_CHARS township
+# names that the length heuristic excludes for good reason: they are ordinary English words and
+# would fire on prose. This is the ACCEPTED baseline, and check_reachability() below fails the
+# build if the set ever grows — which is the point. It is the relief valve's stopping rule, and it
+# is a QUERY rather than a judgement: not "is this name well known?" (unfalsifiable, and the
+# question decision 4 exists to stop us asking) but "can a family reach this municipality at all?"
+#
+# ⚠ W1 WILL TRIP THIS ON AJAX. Bare "ajax" is four characters, so onboarding Durham makes 126,666
+# people reachable only as "Town of Ajax". The fix is a declared entry here or a re-admitted name
+# — NOT lowering MIN_BARE_ALIAS_CHARS, which would re-admit bare king/tiny/tay/essa as a side
+# effect and is a routing change needing its own gate.
+NO_BARE_NAME_ACCEPTED = {
+    "King": "4 chars; and 'King Street' is in every Ontario town. Reachable as King City "
+            "(re-admitted 2026-08-17), King Township, Township of King.",
+    "Tiny": "4 chars; an ordinary English word — 'a tiny chance he qualifies' must not fire.",
+    "Tay":  "3 chars; a fragment of countless words.",
+    "Essa": "4 chars; a fragment ('essay', names).",
+}
+
+
+def check_reachability(tokens: dict, groups: list) -> list:
+    """Every covered municipality must be reachable by SOME token, and the ones reachable only by
+    a qualified form must be declared. Returns report lines; raises if the accepted set grew.
+
+    This exists because the alias prune removed 187 names and the honest question afterwards is
+    not "did we drop a famous one" but "did we drop the last one". That question has an answer a
+    machine can compute, so a machine computes it on every build."""
+    covered = [r["municipality"] for r in sc.crosswalk()]
+    unreachable, bare_only_qualified = [], []
+    for muni in covered:
+        # Compare in the MATCHER's own comparison form. Getting this wrong once already produced
+        # a false "Adjala-Tosorontio is unreachable" — tokens fold hyphens to spaces and the raw
+        # name does not.
+        key = normalize(muni)
+        forms = [t for t in tokens if key in t or t in key]
+        if not forms:
+            unreachable.append(muni)
+        elif normalize(muni) not in tokens:
+            bare_only_qualified.append(muni)
+
+    if unreachable:
+        raise SystemExit(
+            f"UNREACHABLE MUNICIPALITIES: {unreachable}. No token of any form reaches them, so a "
+            f"family in one cannot get their own local tier by writing anything at all. This is "
+            f"never acceptable — fix the crosswalk or the exclusion rules.")
+    grew = sorted(set(bare_only_qualified) - set(NO_BARE_NAME_ACCEPTED))
+    if grew:
+        raise SystemExit(
+            f"NO BARE EVERYDAY NAME REACHES: {grew}. A family must write the qualified form "
+            f"('Town of X') to reach their own area, and that is not how people write where they "
+            f"live. Either re-admit a name they do write (RE_ADMITTED_NAMES) or add a declared "
+            f"entry to NO_BARE_NAME_ACCEPTED with the reason. Do NOT lower MIN_BARE_ALIAS_CHARS "
+            f"to make this pass — that changes routing for every short name at once.")
+    stale = sorted(set(NO_BARE_NAME_ACCEPTED) - set(bare_only_qualified))
+    return ([f"  LOCALE MATCHER — reachability OK: {len(covered)} covered municipalities, "
+             f"{len(bare_only_qualified)} reachable only by a qualified form "
+             f"({', '.join(sorted(bare_only_qualified))})"]
+            + ([f"  LOCALE MATCHER — NO_BARE_NAME_ACCEPTED entries no longer needed (stale?): "
+                f"{', '.join(stale)}"] if stale else []))
+
+
 def normalize(text: str) -> str:
     """Fold a token or a haystack into the matcher's comparison form: lowercase, no
     apostrophes ("Jackson's Point" == "Jacksons Point"), hyphens and dashes as spaces
@@ -410,6 +472,7 @@ def main():
     args = ap.parse_args()
 
     data = build()
+    reach = check_reachability(data["tokens"], data["area_slugs"])
     text = json.dumps(data, indent=2, ensure_ascii=False, sort_keys=False) + "\n"
 
     if args.check:
@@ -421,6 +484,8 @@ def main():
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(text, encoding="utf-8")
+    for line in reach:
+        sys.stderr.write(line + "\n")
     if data["_unused_risky_entries"]:
         sys.stderr.write(
             "  LOCALE MATCHER — RISKY_BARE_ALIASES entries that matched nothing (stale?): "
