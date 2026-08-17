@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "Registering is quick — getting to the big money is the part that takes time. Here's what actually happens between those two points.\n\n**Register this week.** [Registering with AccessOAP](https://www.ontario.ca/page/ontario-autism-program) starts your queue position for Core funding, and queue position is set by registration date — so every week you wait to register is a week added to the wait later. There's no cost and no downside to doing it now.\n\n**What you get immediately: Foundational Family Services.** The moment you're registered, you have access to caregiver workshops, brief consultations, family resource days, and transition supports — no waitlist, no cost. If your child is between 12 and 48 months, there's also Caregiver-Mediated Early Years Programs, but at 4 your child would be just past that specific window (it closes at 48 months). Worth asking AccessOAP directly whether any other early-years door is still open for his age.\n\n**What you're actually asking about — Core Clinical Services Funding — is the part with the long wait.** This is the bigger funding stream, ranging **$6,600 to $65,000 a year** depending on his age and assessed needs (a child aged 4–9 sits in an **$8,900–$65,000** range once he's in). Right now the typical wait is **5+ years**, and it isn't a small backlog — there are **67,500+ children still waiting** and **88,175 registered** as of the 2026 provincial budget. Invitations go out in registration order, which is exactly why registering now, even before you've done anything else, matters.\n\nOnce you're invited off the waitlist, funding isn't automatic at that dollar range — a care coordinator runs a **Determination of Needs** assessment scoring your child across ten domains (communication, social interaction, sensory, behaviour, and so on), and that score sets his actual funding tier within the range above.\n\n**One thing to line up in parallel, not after:** the [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) (DTC) is a separate federal credit — worth pursuing now rather than waiting on OAP, since it also opens the Registered Disability Savings Plan (RDSP) and the Child Disability Benefit, both of which run on their own timelines and don't touch your OAP queue position at all.\n\nSo to directly answer \"how soon\": Foundational support is available within days of registering. Core funding realistically means **years**, not months, and the amount depends on an assessment you won't get until you're invited. Want me to walk through what the AccessOAP registration itself requires, or go through the Disability Tax Credit next?",
+    "duration_seconds": 13.3,
+    "input_tokens": 95,
+    "output_tokens": 843,
+    "cache_read_input_tokens": 231469,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "b3d42e93413d3ed5"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "With a fresh autism diagnosis for your 4-year-old, you want a straight timeline, not a brochure — so here it is.\n\n**Register now — that's the one thing that starts the clock.** [Register with AccessOAP](https://accessoap.ca/) as soon as you have the written autism diagnosis in hand. The moment you register, your child gets immediate access to Foundational Family Services (caregiver workshops, brief consultations, family resource days) at no cost and no waitlist. That part is real and starts right away.\n\n**The bigger money — Core Clinical Services Funding — is the one with the long wait.** Core is the allocation that pays for ongoing clinical services like ABA, speech-language therapy, or occupational therapy, and it's currently a **5+ year wait**. As of the 2026 budget: 88,175 children are registered in the Ontario Autism Program (OAP), and 67,500+ of them are still waiting for a Core invitation. Invitations go out in **registration order** — so registering today, even before every other document is sorted, locks in your place in that queue. Waiting to \"get everything ready first\" just pushes your date back.\n\nOnce your child's invitation comes up, funding isn't instant either — there's a Determination of Needs process first (a care coordinator assesses your child across ten domains) that sets the actual dollar amount, typically **$8,900–$65,000/year** for a child in the 4–9 age range depending on assessed need. That assessment is what turns \"invited\" into \"funded.\"\n\n**While you wait for Core, two things are worth doing in parallel:**\n- **Disability Tax Credit (DTC):** file this now — [the T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) takes 3–6 months to process, and approval opens the Child Disability Benefit (CDB-child, up to $284.25/month) and a Registered Disability Savings Plan (RDSP) if you ever want one. None of this depends on the OAP timeline.\n- **School-side supports:** if your child is close to school age, ask the board in writing for an Identification, Placement and Review Committee (IPRC) meeting — this sets up an Individual Education Plan (IEP) and doesn't wait on OAP either.\n\nSo to directly answer \"how soon\": Foundational support — immediately. Core funding — plan for years, not months, and the only lever you control is registering as early as possible to hold your place in line.\n\nWant me to walk through what the Determination of Needs assessment actually looks like, or go through the DTC application next?",
+    "duration_seconds": 12.85,
+    "input_tokens": 95,
+    "output_tokens": 833,
+    "cache_read_input_tokens": 231469,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "b3d42e93413d3ed5"
+  }
+]

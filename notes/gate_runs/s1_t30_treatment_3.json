@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "Registering is the right first move — do it this week, before anything else. Once you register for the [Ontario Autism Program (OAP)](https://accessoap.ca/), your son gets access to **Foundational Family Services** immediately — caregiver workshops, brief consultations, family resource days — no waitlist, no cost. That part starts right away.\n\nThe bigger money — **Core Clinical Services Funding**, which pays for things like speech-language therapy, occupational therapy, and behavioural services — is a different story, and it's worth knowing the real number before you plan around it.\n\n**The wait for Core funding is currently 5+ years.** As of the 2026 budget, there are 67,500+ children still waiting, out of 88,175 registered in total. Invitations go out in registration order, so the date you register is what determines your place in line — registering now rather than later is the single biggest lever you have on when your son gets invited.\n\nOnce invited, the amount isn't a fixed number — it's set by a Determination of Needs assessment, and it scales with age and assessed need. For a child under 3, the range runs $10,900 to $65,000/year; for ages 4–9 (where your son will likely be when his invitation comes), it's $8,900 to $65,000/year. The average commitment across the program is about $34,000/year. It's a reimbursement model — you pay providers and submit receipts against the approved categories.\n\nA few things worth knowing while you wait:\n\n- **Register now, not later.** There's no benefit to waiting, and the wait clock only starts once you're in the system.\n- **Get the [Disability Tax Credit (DTC)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html) moving in parallel.** It's a separate federal process (3–6 months, not years) that unlocks its own set of things — the [Registered Disability Savings Plan (RDSP)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp.html), the Child Disability Benefit, and others — none of which depend on OAP at all. Worth starting now so it's not sitting idle during the OAP wait.\n- **Special Services at Home (SSAH)** is a separate Ontario program for respite and daily-living support while you wait — not income-tested, though it's capped and demand often exceeds what's available.\n\nWant me to walk through the DTC application next, or go deeper on what the Determination of Needs actually assesses?",
+    "duration_seconds": 12.66,
+    "input_tokens": 95,
+    "output_tokens": 833,
+    "cache_read_input_tokens": 231469,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "b3d42e93413d3ed5"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "Registering is the right move to make this week — that's what starts the clock. Here's what \"real help\" looks like and when it arrives.\n\n**What starts immediately.** The moment you register with the Ontario Autism Program (OAP), your son gets access to Foundational Family Services (caregiver workshops, brief consultations, family resource days, transition supports) — no waitlist, free, available right away. If he's between 12 and 48 months, ask about the Caregiver-Mediated Early Years Programs too — a structured coaching program for parents, also entitlement-based. At 4, he may be just past that window, but check when you [register](https://www.ontario.ca/page/ontario-autism-program).\n\n**What takes years.** The bigger funding — Core Clinical Services Funding, which pays for things like ABA, speech-language therapy, and occupational therapy — is not automatic. Invitations go out in registration order as the province's budget allows, and the typical wait is **5+ years**. This isn't a soft estimate: as of the 2026 budget, there are **67,500+ children still waiting**, out of **88,175 registered**. So registering now, even though the big funding is years off, is exactly the right move — your spot in that queue is locked in by registration date, and waiting longer to register only pushes you further back.\n\nWhen his turn comes, funding is set through a Determination of Needs assessment and depends on his age and assessed support intensity — for a 4-year-old, that range is roughly **$8,900 to $65,000/year**. It's reimbursement-based: you pay providers, then submit receipts.\n\n**What this means for you right now:**\n1. Register for OAP this week — [AccessOAP](https://accessoap.ca/) is where registration happens.\n2. Start using Foundational Family Services immediately — no reason to wait.\n3. In parallel, pursue the **Disability Tax Credit (DTC)** — a federal tax credit that, once approved, opens up the Registered Disability Savings Plan (RDSP), the Child Disability Benefit (CDB-child), and other federal support that doesn't depend on the OAP queue at all. That's a separate track worth starting now rather than waiting on OAP.\n4. While you wait for Core funding, some families use Special Services at Home (SSAH) — a separate, non-means-tested Ontario program for respite and daily-living support — to bridge the gap. Want me to walk through that, or the DTC application?",
+    "duration_seconds": 12.67,
+    "input_tokens": 95,
+    "output_tokens": 784,
+    "cache_read_input_tokens": 230906,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7f72d5764c349ca9"
+  }
+]

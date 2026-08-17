@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "With a fresh diagnosis and OAP registration ahead of you, the timing question matters — so here's the real picture.\n\n**Register now — it's the one thing that starts the clock.** [Register with AccessOAP](https://accessoap.ca/) as soon as you have your son's written autism diagnosis on hand. Core Clinical Services Funding invitations go out in registration order, so every week you wait to register is a week added to the eventual wait.\n\n**The honest timeline: 5+ years for Core funding.** Ontario Autism Program (OAP) Core Clinical Services Funding — the bigger allocation, $6,600 to $65,000/year depending on his age and assessed needs — has a typical wait of **5+ years** right now. As of the 2026 budget, 67,500+ children are still waiting, out of 88,175 registered. That's the reality, not a worst case.\n\n**But registration unlocks something immediately: Foundational Family Services.** This is the part people miss. The moment you're registered — no waitlist, no cost — your family gets access to:\n- Caregiver workshops and family/peer mentoring\n- Brief, targeted consultations with a professional\n- Transition supports and family resource/clinic days\n\nAt his age (4), he may also qualify for **Caregiver-Mediated Early Years Programs** — a structured 6-month program (ages 12–48 months, so check the exact cutoff with AccessOAP) where you're coached to deliver a specific therapy model at home. This is real, funded support, not a placeholder while you wait.\n\n**What to do with the wait itself.** Since Core funding is years out, most families lean on these in the meantime:\n- **Disability Tax Credit (DTC):** not gated by the OAP wait at all — apply now via [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html). It opens the Canada Disability Benefit (CDB), the Child Disability Benefit top-up on your Canada Child Benefit, and a Registered Disability Savings Plan (RDSP) if you want to start one.\n- **Special Services at Home (SSAH):** provincial, not means-tested, funds respite and skill-building — worth applying for in parallel since it doesn't depend on OAP status.\n\n**One thing to get right now while it's easy:** get the written autism diagnosis formally on file — name, date of birth, assessment date, and the diagnosing professional's credentials — since that's what AccessOAP and every downstream program will ask for.\n\nWant me to walk through the DTC application, or go deeper on what Special Services at Home actually covers?",
+    "duration_seconds": 13.69,
+    "input_tokens": 95,
+    "output_tokens": 853,
+    "cache_read_input_tokens": 230906,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7f72d5764c349ca9"
+  }
+]

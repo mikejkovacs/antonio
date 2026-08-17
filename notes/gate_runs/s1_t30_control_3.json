@@ -1,0 +1,22 @@
+[
+  {
+    "id": 30,
+    "title": "Wait-time clarity for waitlisted programs (expectation-setting)",
+    "family_context": "Parent of a newly-diagnosed 4-year-old autistic child, about to register for the Ontario Autism Program. They want to know how soon real help actually arrives.",
+    "user_query": "If we register for the Ontario Autism Program, how long until we actually get the main funding?",
+    "response": "Register for the [Ontario Autism Program (OAP)](https://www.ontario.ca/page/ontario-autism-program) this week — that's the one action that starts your child's place in line.\n\nHere's the honest picture of what happens after that, because the timing is uneven across the program.\n\n**What's immediate:** the moment you register, your son gets Foundational Family Services — caregiver workshops, brief consultations, family resource days, transition supports — at no cost, with no waitlist. If he's between 12 and 48 months old, he may also qualify for a Caregiver-Mediated Early Years Program, a structured early intervention delivered through you as the caregiver. Worth checking his exact age against that window now, since it's tighter than the rest of OAP.\n\n**What's the real wait:** Core Clinical Services Funding — the bigger money, $6,600 to $65,000 a year depending on his age and assessed needs — is not immediate. The current typical wait is **5+ years**. That's not a soft estimate; it's the standing reality right now: 67,500+ children are still waiting, out of 88,175 registered in the program.\n\n**Why registering now matters regardless of the wait:** Core invitations go out in registration order. Every month you wait to register is a month added to the eventual wait for Core. There's no advantage to delaying, and no clinical or diagnostic reason to hold off — registration only needs the written autism diagnosis you already have.\n\n**Once invited to Core**, a Determination of Needs assessment sets the actual dollar amount — it scores him across domains like communication, social interaction, and adaptive skills, and maps that to an age-tier funding level. That assessment happens after the invitation, not before, so there's no way to skip ahead by getting it done early.\n\n**What to do in parallel while you wait:** this is the part families often miss. Two things move independently of the OAP queue:\n\n- **The Disability Tax Credit (DTC)** — a federal tax credit that, once approved, opens a Registered Disability Savings Plan (RDSP) (federal matching up to $3,500/year), a Child Disability Benefit top-up to your Canada Child Benefit, and Canadian Dental Care Plan (CDCP) access. None of this depends on OAP status. Ask his pediatrician about form [T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) this month — it takes 3-6 months to process, so starting now costs you nothing and unlocks real money sooner.\n- **The Canada Caregiver Credit** — separate from the DTC, this is a credit *you* claim as his caregiver for supporting a dependant with an impairment. Worth asking your accountant about regardless of where OAP funding lands.\n\nSo the honest sequence is: register for OAP now (locks your queue position), start the DTC conversation with his doctor now (runs in parallel, unrelated timeline), and expect Core funding to be a multi-year horizon rather than a near-term one.\n\nWant me to walk through what the DTC form actually asks the doctor to document, or go deeper on what Core funding covers once it arrives?",
+    "duration_seconds": 15.37,
+    "input_tokens": 95,
+    "output_tokens": 1017,
+    "cache_read_input_tokens": 230906,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7f72d5764c349ca9"
+  }
+]
