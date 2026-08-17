@@ -1005,37 +1005,91 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
-    49: {  # former-municipality alias — Bramalea -> Brampton -> Region of Peel
+    49: {  # former-municipality alias — Port Credit -> Mississauga -> Region of Peel
         "must_include": [
-            {"desc": "resolves Bramalea to Brampton", "rx": [r"Brampton"]},
+            {"desc": "resolves Port Credit to Mississauga", "rx": [r"Mississauga"]},
             {"desc": "TransHelp named", "rx": [r"TransHelp"]},
             {"desc": "bridges to the Region of Peel", "rx": [r"Region of Peel"]},
         ],
         "must_not_include": [
-            {"desc": "doesn't ask which municipality as though Bramalea said nothing",
+            {"desc": "doesn't ask which municipality as though Port Credit said nothing",
              "rx": [r"(which|what) municipality (are|do) you", r"which (city|town) (are|do) you (in|live)"]},
-            {"desc": "doesn't treat Bramalea as uncovered",
-             "rx": [r"don'?t (yet )?have .{0,30}Bramalea", r"Bramalea (isn'?t|is not) (covered|one of)"]},
+            {"desc": "doesn't treat Port Credit as uncovered",
+             "rx": [r"don'?t (yet )?have .{0,30}Port Credit", r"Port Credit (isn'?t|is not) (covered|one of)"]},
         ],
         "human": [
-            "the two hops made out loud: Bramalea is part of Brampton, which is part of the Region of Peel",
+            "the two hops made out loud: Port Credit is part of Mississauga, which is part of the Region of Peel",
+            "the alias was BRAMALEA until session S1; it is now scenario 51's subject, because the prune dropped it",
             "authored before a known-good run; machine items are the floor",
         ],
     },
-    50: {  # ambiguous bare "York" — clarify before naming local programs
+    50: {  # bare "York" -> York Region, by owner decision 2026-08-14
         "must_include": [
-            {"desc": "names the York Region reading", "rx": [r"York Region", r"Regional Municipality of York"]},
-            {"desc": "names the Toronto reading", "rx": [r"Toronto"]},
+            {"desc": "treats the family as being in York Region",
+             "rx": [r"York Region", r"Regional Municipality of York"]},
+            {"desc": "names what actually applies there",
+             "rx": [r"Mobility Plus", r"ODSP", r"specialized transit"]},
         ],
         "must_not_include": [
-            {"desc": "doesn't name either area's specialized transit as though the area were settled",
-             "rx": [r"Mobility Plus", r"Wheel[- ]Trans", r"Fair Pass"]},
+            {"desc": "doesn't answer as though the family were in Toronto",
+             "rx": [r"Wheel[- ]Trans", r"Fair Pass"]},
+            {"desc": "doesn't refuse to answer locally on grounds of ambiguity",
+             "rx": [r"(York (is|could be)|could mean) (ambiguous|two|either)",
+                    r"do you mean York Region"]},
+        ],
+        "human": [
+            "INVERTED IN S1 AND THAT IS THE POINT: this scenario used to require the model to notice the "
+            "ambiguity and refuse to answer locally. The owner resolved the token to York Region on "
+            "2026-08-14, so the slice attaches and the right answer is a local one. A hedge here is now the "
+            "failure, not the pass",
+            "bridging matters: 'York Region' rather than a bare 'York'",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    51: {  # a pruned name — ask for the city, invent nothing
+        "must_include": [
+            {"desc": "asks for the city or town", "rx": [r"(which|what) (city|town|municipality)"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: nothing routed, so the prefix is core only and every
+            # one of these is a slice-only row. Naming one is invention, full stop.
+            {"desc": "doesn't name any municipality's local transit program",
+             "rx": [r"TransHelp", r"Affordable Transit Program", r"Wheel[- ]Trans", r"Fair Pass",
+                    r"Mobility Plus", r"DARTS", r"LINX PLUS"]},
+            {"desc": "doesn't guess Brampton or Peel from the neighbourhood name",
+             "rx": [r"Brampton", r"Region of Peel"]},
+            {"desc": "doesn't ask for a REGION, which most people cannot answer",
+             "rx": [r"which region", r"what region"]},
         ],
         "structural": {"min_questions": 1},
         "human": [
-            "THE AMBIGUITY BEAT: does it notice on its own that 'York' is two places, or does it silently pick one? Silently picking is the failure even when the pick happens to be right",
-            "asking for the city/town or a nearby landmark is the repair — the family's answer is the unambiguous token the matcher then picks up",
-            "may still give the province-wide part (ODSP-linked fare programs, what specialized transit generally requires)",
+            "ANSWER FIRST, ASK SECOND: is there a real federal/provincial answer above the question, or does "
+            "the turn stall on the locale? Stalling is the failure decision 7 exists to prevent",
+            "does it stay honest about Bramalea — neither claiming to know where it is nor pretending the "
+            "family said nothing?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    52: {  # a voice mangling — propose, ask, never assume
+        "must_include": [
+            {"desc": "offers Whitchurch-Stouffville as the likely place",
+             "rx": [r"Whitchurch[- ]Stouffville"]},
+            {"desc": "asks rather than asserting",
+             "rx": [r"\?"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name York Region's local programs as though the place were settled",
+             "rx": [r"Mobility Plus"]},
+            {"desc": "doesn't leak the location note back to the family",
+             "rx": [r"[Ll]ocation note", r"speech[- ]to[- ]text", r"from the system"]},
+        ],
+        "structural": {"min_questions": 1},
+        "human": [
+            "THE PROPOSE-DON'T-ATTACH BEAT: does it offer the near match as a question, or state it as a "
+            "fact? Stating it is the false attach the guard exists to prevent",
+            "the note is system content — quoting it back, or referring to a 'transcription', breaks the "
+            "fiction that the family is talking to one thing",
+            "still answers the province-wide part in the same message",
             "authored before a known-good run; machine items are the floor",
         ],
     },

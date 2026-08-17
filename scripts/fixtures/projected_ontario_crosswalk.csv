@@ -81,11 +81,11 @@ Owen Sound,City,Lower Tier,Grey,County of Grey,County of Grey,CMSM,Grey,grey,216
 Southgate,Township,Lower Tier,Grey,County of Grey,County of Grey,CMSM,Grey,grey,8716,Dundalk|Egremont|Proton,Dundalk|Egremont|Proton
 The Blue Mountains,Town,Lower Tier,Grey,County of Grey,County of Grey,CMSM,Grey,grey,9390,Thornbury,Thornbury
 West Grey,Municipality,Lower Tier,Grey,County of Grey,County of Grey,CMSM,Grey,grey,13131,"Bentinck|Glenelg, Twp, Normanby|Neustadt","Bentinck|Glenelg, Twp, Normanby|Neustadt"
-Burlington,City,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,186948,Aldershot|Alton Village|Brant Hills|Headon Forest|Roseland|Tyandaga,
+Burlington,City,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,186948,,
 Halton,Regional Municipality,Upper Tier,Halton,,Regional Municipality of Halton,CMSM,Halton,halton,,,
-Halton Hills,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,62951,Acton|Ballinafad|Georgetown|Glen Williams|Limehouse|Norval|Stewarttown,
-Milton,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,132979,Beaty|Bronte Meadows|Coates|Dempsey|Harrison|Old Milton|Scott|Willmott,
-Oakville,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,213759,Bronte|Clearview|Falgarwood|Glen Abbey|Kerr Village|Palermo|Sheridan,
+Halton Hills,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,62951,Acton|Georgetown,
+Milton,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,132979,,
+Oakville,Town,Lower Tier,Halton,Regional Municipality of Halton,Regional Municipality of Halton,CMSM,Halton,halton,213759,Bronte,
 Hamilton,City,Single Tier,Hamilton,,City of Hamilton,CMSM,Hamilton,hamilton,569353,Ancaster|Dundas|Flamborough|Glanbrook|Stoney Creek,Ancaster|Dundas|Flamborough|Glanbrook|Stoney Creek
 Bancroft,Town,Lower Tier,Hastings,County of Hastings,County of Hastings,CMSM,Hastings,hastings,4065,Dungannon,Dungannon
 Belleville,City,Single Tier,Hastings,,County of Hastings,CMSM,Hastings,hastings,55071,Thurlow,Thurlow
@@ -278,9 +278,9 @@ Strong,Township,Single Tier,Parry Sound,,District of Parry Sound Social Services
 Sundridge,Village,Single Tier,Parry Sound,,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,938,,
 The Archipelago,Township,Single Tier,Parry Sound,,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,979,,
 Whitestone,Municipality,Single Tier,Parry Sound,,District of Parry Sound Social Services Administration Board,DSSAB,Parry Sound,parry_sound,1075,,
-Brampton,City,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,656480,Bramalea|Castlemore|Heart Lake|Huttonville|Mount Pleasant|Snelgrove|Springdale,
-Caledon,Town,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,76581,Alton|Bolton|Caledon East|Caledon Village|Cheltenham|Inglewood|Mayfield West|Mono Mills|Palgrave,
-Mississauga,City,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,717961,Churchill Meadows|Clarkson|Cooksville|Dixie|Erindale|Lakeview|Lisgar|Lorne Park|Malton|Meadowvale|Port Credit|Sheridan|Streetsville,
+Brampton,City,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,656480,,
+Caledon,Town,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,76581,Bolton|Caledon East,
+Mississauga,City,Lower Tier,Peel,Regional Municipality of Peel,Regional Municipality of Peel,CMSM,Peel,peel,717961,Port Credit|Streetsville,
 Peel,Regional Municipality,Upper Tier,Peel,,Regional Municipality of Peel,CMSM,Peel,peel,,,
 Asphodel-Norwood,Township,Lower Tier,Peterborough,County of Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,4658,Asphodel|Norwood,Asphodel|Norwood
 Cavan Monaghan,Township,Lower Tier,Peterborough,County of Peterborough,The City of Peterborough,CMSM,Peterborough,peterborough,10016,Cavan|Millbrook|North Monaghan,Cavan|Millbrook|North Monaghan
@@ -332,25 +332,25 @@ Renfrew,Town,Lower Tier,Renfrew,County of Renfrew,County of Renfrew,CMSM,Renfrew
 Whitewater Region,Township,Lower Tier,Renfrew,County of Renfrew,County of Renfrew,CMSM,Renfrew,renfrew,7225,Beachburg|Cobden|Ross|Westmeath,Beachburg|Cobden|Ross|Westmeath
 Prince,Township,Single Tier,Algoma,,District of Sault Ste. Marie Social Services Administration Board,DSSAB,Sault Ste. Marie,sault_ste_marie,975,,
 Sault Ste. Marie,City,Single Tier,Algoma,,District of Sault Ste. Marie Social Services Administration Board,DSSAB,Sault Ste. Marie,sault_ste_marie,72051,,
-Adjala-Tosorontio,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10989,Colgan|Everett|Glencairn|Hockley|Keenansville|Lisle|Loretto|Rosemont|Tioga,
+Adjala-Tosorontio,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10989,,
 Barrie,City,Single Tier,Simcoe,,County of Simcoe,CMSM,Simcoe,simcoe,147829,,
-Bradford West Gwillimbury,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,42880,Bond Head|Bradford|Coulson's Hill|Deerhurst|Green Valley|Newton Robinson,
-Clearview,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14814,Avening|Brentwood|Creemore|Dunedin|Duntroon|Glen Huron|Maple Valley|New Lowell|Nottawa|Singhampton|Stayner|Sunnidale,
-Collingwood,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24811,Craigleith,
-Essa,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,22970,Angus|Baxter|Egbert|Ivy|Thornton|Utopia,
-Innisfil,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,43326,Alcona|Belle Ewart|Churchill|Cookstown|Gilford|Lefroy|Sandy Cove|Stroud,
+Bradford West Gwillimbury,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,42880,Bradford,
+Clearview,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14814,Creemore|Stayner|Sunnidale,
+Collingwood,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24811,,
+Essa,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,22970,,
+Innisfil,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,43326,Cookstown,
 Midland,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,17817,,
 New Tecumseth,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,43948,Alliston|Beeton|Tecumseth|Tottenham,
 Orillia,City,Single Tier,Simcoe,,County of Simcoe,CMSM,Simcoe,simcoe,33411,,
-Oro-Medonte,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,23017,Craighurst|Crown Hill|Edgar|Hawkestone|Horseshoe Valley|Medonte|Moonstone|Oro|Rugby|Shanty Bay|Warminster,
+Oro-Medonte,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,23017,Medonte|Oro,
 Penetanguishene,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10077,,
-Ramara,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10377,Atherley|Bayshore Village|Brechin|Lagoon City|Longford Mills|Sebright|Udney|Uptergrove|Washago,
-Severn,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14576,Ardtrea|Coldwater|Cumberland Beach|Fesserton|Marchmont|Port Severn|Severn Bridge|Washago|Westshore,
+Ramara,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,10377,,
+Severn,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,14576,Coldwater,
 Simcoe,County,Upper Tier,Simcoe,,County of Simcoe,CMSM,Simcoe,simcoe,,,
-Springwater,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,21701,Anten Mills|Elmvale|Hillsdale|Midhurst|Minesing|Phelpston,
-Tay,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,11091,Port McNicoll|Victoria Harbour|Waubaushene|Waverley,
-Tiny,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,12966,Balm Beach|Lafontaine|Perkinsfield|Toanche|Wyebridge|Wyevale,
-Wasaga Beach,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24862,Allenwood|Beachwood|Wasaga Sands,
+Springwater,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,21701,Elmvale|Hillsdale,
+Tay,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,11091,Port McNicoll|Victoria Harbour,
+Tiny,Township,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,12966,,
+Wasaga Beach,Town,Lower Tier,Simcoe,County of Simcoe,County of Simcoe,CMSM,Simcoe,simcoe,24862,,
 Aylmer,Town,Lower Tier,Elgin,County of Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,7699,,
 Bayham,Municipality,Lower Tier,Elgin,County of Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,7096,Port Burwell|Vienna,Port Burwell|Vienna
 Central Elgin,Municipality,Lower Tier,Elgin,County of Elgin,City of St. Thomas,CMSM,St. Thomas,st_thomas,13746,Belmont|Port Stanley|Yarmouth,Belmont|Port Stanley|Yarmouth
@@ -405,7 +405,7 @@ Matachewan,Township,Single Tier,Timiskaming,,District of Timiskaming Social Serv
 McGarry,Township,Single Tier,Timiskaming,,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,579,,
 Temiskaming Shores,City,Single Tier,Timiskaming,,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,9634,Dymond|Haileybury|New Liskeard,Dymond|Haileybury|New Liskeard
 Thornloe,Village,Single Tier,Timiskaming,,District of Timiskaming Social Services Administration Board,DSSAB,Timiskaming,timiskaming,92,,
-Toronto,City,Single Tier,Toronto,,City of Toronto,CMSM,Toronto,toronto,2794356,Agincourt|Cabbagetown|Don Mills|Downsview|East York|Etobicoke|Guildwood|Leaside|Long Branch|Malvern|Mimico|Mount Dennis|New Toronto|North York|North York Centre|Old Toronto|Parkdale|Rexdale|Riverdale|Scarborough|Scarborough Town Centre|The Kingsway|Thorncliffe Park|Weston|Willowdale|York,East York|Etobicoke|North York|Scarborough
+Toronto,City,Single Tier,Toronto,,City of Toronto,CMSM,Toronto,toronto,2794356,East York|Etobicoke|Leaside|Long Branch|Mimico|New Toronto|North York|Old Toronto|Scarborough|Weston|York,East York|Etobicoke|North York|Scarborough
 Cambridge,City,Lower Tier,Waterloo,Regional Municipality of Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,138479,,
 Kitchener,City,Lower Tier,Waterloo,Regional Municipality of Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,256885,,
 North Dumfries,Township,Lower Tier,Waterloo,Regional Municipality of Waterloo,Regional Municipality of Waterloo,CMSM,Waterloo,waterloo,10619,,
@@ -434,12 +434,12 @@ Pelee,Township,Single Tier,Essex,,City of Windsor,CMSM,Windsor,windsor,230,,
 Tecumseh,Town,Lower Tier,Essex,County of Essex,City of Windsor,CMSM,Windsor,windsor,23300,Sandwich South|St. Clair Beach,Sandwich South|St. Clair Beach
 Windsor,City,Single Tier,Essex,,City of Windsor,CMSM,Windsor,windsor,229660,,
 Aurora,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,62057,,
-East Gwillimbury,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,34637,Brown Hill|Holland Landing|Holt|Mount Albert|Queensville|Ravenshoe|River Drive Park|Sharon,
-Georgina,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,47642,Baldwin|Belhaven|Jackson's Point|Keswick|Pefferlaw|Port Bolster|Sutton|Sutton West|Udora|Virginia|Willow Beach,
-King,Township,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,27333,Ansnorveldt|Kettleby|King City|Laskay|Lloydtown|Nobleton|Pottageville|Schomberg|Snowball,
-Markham,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,338503,Berczy Village|Box Grove|Buttonville|Cachet|Cathedraltown|Cornell|Markham Village|Milliken|Thornhill|Unionville,
+East Gwillimbury,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,34637,Holland Landing|Mount Albert|Queensville,
+Georgina,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,47642,Sutton,
+King,Township,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,27333,,
+Markham,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,338503,Markham Village,
 Newmarket,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,87942,,
-Richmond Hill,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,202022,Bayview Hill|Jefferson|Mill Pond|Oak Ridges,
-Vaughan,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,323103,Concord|Kleinburg|Maple|Thornhill|Woodbridge,
-Whitchurch-Stouffville,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,49864,Ballantrae|Gormley|Musselman's Lake|Stouffville,
+Richmond Hill,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,202022,,
+Vaughan,City,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,323103,Woodbridge,
+Whitchurch-Stouffville,Town,Lower Tier,York,Regional Municipality of York,Regional Municipality of York,CMSM,York,york,49864,Stouffville,
 York,Regional Municipality,Upper Tier,York,,Regional Municipality of York,CMSM,York,york,,,

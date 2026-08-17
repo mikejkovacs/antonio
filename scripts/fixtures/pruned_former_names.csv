@@ -1,0 +1,188 @@
+dropped_name,municipality,area_slug
+Aldershot,Burlington,halton
+Alton Village,Burlington,halton
+Brant Hills,Burlington,halton
+Headon Forest,Burlington,halton
+Roseland,Burlington,halton
+Tyandaga,Burlington,halton
+Ballinafad,Halton Hills,halton
+Glen Williams,Halton Hills,halton
+Limehouse,Halton Hills,halton
+Norval,Halton Hills,halton
+Stewarttown,Halton Hills,halton
+Beaty,Milton,halton
+Bronte Meadows,Milton,halton
+Coates,Milton,halton
+Dempsey,Milton,halton
+Harrison,Milton,halton
+Old Milton,Milton,halton
+Scott,Milton,halton
+Willmott,Milton,halton
+Clearview,Oakville,halton
+Falgarwood,Oakville,halton
+Glen Abbey,Oakville,halton
+Kerr Village,Oakville,halton
+Palermo,Oakville,halton
+Sheridan,Oakville,halton
+Bramalea,Brampton,peel
+Castlemore,Brampton,peel
+Heart Lake,Brampton,peel
+Huttonville,Brampton,peel
+Mount Pleasant,Brampton,peel
+Snelgrove,Brampton,peel
+Springdale,Brampton,peel
+Alton,Caledon,peel
+Caledon Village,Caledon,peel
+Cheltenham,Caledon,peel
+Inglewood,Caledon,peel
+Mayfield West,Caledon,peel
+Mono Mills,Caledon,peel
+Palgrave,Caledon,peel
+Churchill Meadows,Mississauga,peel
+Clarkson,Mississauga,peel
+Cooksville,Mississauga,peel
+Dixie,Mississauga,peel
+Erindale,Mississauga,peel
+Lakeview,Mississauga,peel
+Lisgar,Mississauga,peel
+Lorne Park,Mississauga,peel
+Malton,Mississauga,peel
+Meadowvale,Mississauga,peel
+Sheridan,Mississauga,peel
+Colgan,Adjala-Tosorontio,simcoe
+Everett,Adjala-Tosorontio,simcoe
+Glencairn,Adjala-Tosorontio,simcoe
+Hockley,Adjala-Tosorontio,simcoe
+Keenansville,Adjala-Tosorontio,simcoe
+Lisle,Adjala-Tosorontio,simcoe
+Loretto,Adjala-Tosorontio,simcoe
+Rosemont,Adjala-Tosorontio,simcoe
+Tioga,Adjala-Tosorontio,simcoe
+Bond Head,Bradford West Gwillimbury,simcoe
+Coulson's Hill,Bradford West Gwillimbury,simcoe
+Deerhurst,Bradford West Gwillimbury,simcoe
+Green Valley,Bradford West Gwillimbury,simcoe
+Newton Robinson,Bradford West Gwillimbury,simcoe
+Avening,Clearview,simcoe
+Brentwood,Clearview,simcoe
+Dunedin,Clearview,simcoe
+Duntroon,Clearview,simcoe
+Glen Huron,Clearview,simcoe
+Maple Valley,Clearview,simcoe
+New Lowell,Clearview,simcoe
+Nottawa,Clearview,simcoe
+Singhampton,Clearview,simcoe
+Craigleith,Collingwood,simcoe
+Angus,Essa,simcoe
+Baxter,Essa,simcoe
+Egbert,Essa,simcoe
+Ivy,Essa,simcoe
+Thornton,Essa,simcoe
+Utopia,Essa,simcoe
+Alcona,Innisfil,simcoe
+Belle Ewart,Innisfil,simcoe
+Churchill,Innisfil,simcoe
+Gilford,Innisfil,simcoe
+Lefroy,Innisfil,simcoe
+Sandy Cove,Innisfil,simcoe
+Stroud,Innisfil,simcoe
+Craighurst,Oro-Medonte,simcoe
+Crown Hill,Oro-Medonte,simcoe
+Edgar,Oro-Medonte,simcoe
+Hawkestone,Oro-Medonte,simcoe
+Horseshoe Valley,Oro-Medonte,simcoe
+Moonstone,Oro-Medonte,simcoe
+Rugby,Oro-Medonte,simcoe
+Shanty Bay,Oro-Medonte,simcoe
+Warminster,Oro-Medonte,simcoe
+Atherley,Ramara,simcoe
+Bayshore Village,Ramara,simcoe
+Brechin,Ramara,simcoe
+Lagoon City,Ramara,simcoe
+Longford Mills,Ramara,simcoe
+Sebright,Ramara,simcoe
+Udney,Ramara,simcoe
+Uptergrove,Ramara,simcoe
+Washago,Ramara,simcoe
+Ardtrea,Severn,simcoe
+Cumberland Beach,Severn,simcoe
+Fesserton,Severn,simcoe
+Marchmont,Severn,simcoe
+Port Severn,Severn,simcoe
+Severn Bridge,Severn,simcoe
+Washago,Severn,simcoe
+Westshore,Severn,simcoe
+Anten Mills,Springwater,simcoe
+Midhurst,Springwater,simcoe
+Minesing,Springwater,simcoe
+Phelpston,Springwater,simcoe
+Waubaushene,Tay,simcoe
+Waverley,Tay,simcoe
+Balm Beach,Tiny,simcoe
+Lafontaine,Tiny,simcoe
+Perkinsfield,Tiny,simcoe
+Toanche,Tiny,simcoe
+Wyebridge,Tiny,simcoe
+Wyevale,Tiny,simcoe
+Allenwood,Wasaga Beach,simcoe
+Beachwood,Wasaga Beach,simcoe
+Wasaga Sands,Wasaga Beach,simcoe
+Agincourt,Toronto,toronto
+Cabbagetown,Toronto,toronto
+Don Mills,Toronto,toronto
+Downsview,Toronto,toronto
+Guildwood,Toronto,toronto
+Malvern,Toronto,toronto
+Mount Dennis,Toronto,toronto
+North York Centre,Toronto,toronto
+Parkdale,Toronto,toronto
+Rexdale,Toronto,toronto
+Riverdale,Toronto,toronto
+Scarborough Town Centre,Toronto,toronto
+The Kingsway,Toronto,toronto
+Thorncliffe Park,Toronto,toronto
+Willowdale,Toronto,toronto
+Brown Hill,East Gwillimbury,york
+Holt,East Gwillimbury,york
+Ravenshoe,East Gwillimbury,york
+River Drive Park,East Gwillimbury,york
+Sharon,East Gwillimbury,york
+Baldwin,Georgina,york
+Belhaven,Georgina,york
+Jackson's Point,Georgina,york
+Keswick,Georgina,york
+Pefferlaw,Georgina,york
+Port Bolster,Georgina,york
+Sutton West,Georgina,york
+Udora,Georgina,york
+Virginia,Georgina,york
+Willow Beach,Georgina,york
+Ansnorveldt,King,york
+Kettleby,King,york
+King City,King,york
+Laskay,King,york
+Lloydtown,King,york
+Nobleton,King,york
+Pottageville,King,york
+Schomberg,King,york
+Snowball,King,york
+Berczy Village,Markham,york
+Box Grove,Markham,york
+Buttonville,Markham,york
+Cachet,Markham,york
+Cathedraltown,Markham,york
+Cornell,Markham,york
+Milliken,Markham,york
+Thornhill,Markham,york
+Unionville,Markham,york
+Bayview Hill,Richmond Hill,york
+Jefferson,Richmond Hill,york
+Mill Pond,Richmond Hill,york
+Oak Ridges,Richmond Hill,york
+Concord,Vaughan,york
+Kleinburg,Vaughan,york
+Maple,Vaughan,york
+Thornhill,Vaughan,york
+Ballantrae,Whitchurch-Stouffville,york
+Gormley,Whitchurch-Stouffville,york
+Musselman's Lake,Whitchurch-Stouffville,york

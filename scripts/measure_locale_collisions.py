@@ -45,6 +45,12 @@ LIVE_MATCHER = ROOT / "web" / "prompt" / "locale_matcher.json"
 # The six areas Layer 1 covers today. Everything else is projected.
 COVERED = ("hamilton", "toronto", "peel", "halton", "york", "simcoe")
 
+# The 12 areas the arc actually ships (owner decision 1, 2026-08-14: scope cut from 47 to
+# 12 = 76.1% of Ontario). The 47-area arm below is kept because it is the worst case and
+# because the manifest still describes it, but it is no longer a forecast of anything we
+# intend to build — read the IN-SCOPE arm for what a wave will really cost.
+IN_SCOPE = COVERED + ("ottawa", "durham", "waterloo", "london", "niagara", "windsor")
+
 # The wave partition, from notes/ontario_wave_manifest.md (population-descending).
 WAVES = [
     ["ottawa", "durham", "waterloo", "london", "niagara"],
@@ -213,9 +219,29 @@ def main():
     base_tokens, base_amb, _, _, _ = report(
         rows, list(COVERED), "TODAY (6 areas) — SHIPPED: designation-aware",
         total_pop=total_pop, use_designations=True)
+    scope_tokens, scope_amb, _, scope_owners, _ = report(
+        rows, list(IN_SCOPE), "IN SCOPE (12 areas) — SHIPPED: designation-aware",
+        total_pop=total_pop, use_designations=True)
     full_tokens, full_amb, full_risky, owners, full_lost = report(
         rows, all_slugs, "FULL ONTARIO (47 areas) — SHIPPED: designation-aware",
         total_pop=total_pop, use_designations=True)
+
+    # What the arc we are ACTUALLY running breaks. Since S1 this is the number that decides
+    # anything: a token claimed by a covered area and an UNCOVERED one is settled by
+    # served-beats-unserved and never becomes ambiguous at all, so only two IN-SCOPE areas
+    # colliding still costs a token.
+    declared = live.get("resolved_ambiguous", {})
+    scope_collide = sorted(k for k in scope_amb if k in live["tokens"])
+    scope_broken = [k for k in scope_collide if k not in declared]
+    print(f"\n  LIVE tokens LOST across the 12 IN-SCOPE areas: "
+          f"{len(scope_broken)} of {len(live['tokens'])}"
+          f"{'' if scope_broken else '  ← nothing this arc onboards costs a live token'}")
+    for k in scope_broken:
+        print(f"     {k:<28} live→{live['tokens'][k]:<10} claimed by "
+              f"{', '.join(scope_amb[k])}   pop {scope_owners[k]['current']:,}")
+    for k in (k for k in scope_collide if k in declared):
+        print(f"     (collides but DECLARED-RESOLVED: {k} → {declared[k]['to']} over "
+              f"{', '.join(declared[k]['over'])})")
 
     # what breaks, against the SHIPPED generator
     lost_live = sorted(k for k in full_amb if k in live["tokens"])
