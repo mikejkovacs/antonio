@@ -1,0 +1,1432 @@
+[
+ {
+  "arm": "E0D",
+  "text": "Oakville Lions Club \u2014 Community donations incl. Special Olympics Oakville, ILC Foundation; no disability-equipment line item (kind: PROGRAM/PROVIDER; catchment: Oakville; url: e-clubhouse.org/sites/oakville/) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X001"
+ },
+ {
+  "arm": "E0D",
+  "text": "KidSport Halton \u2014 Cash grant up to $250/child/yr toward sport registration (kind: PROGRAM; catchment: Halton (chapter via Links2Care, Acton); url: kidsportcanada.ca/ontario/halton/) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X002"
+ },
+ {
+  "arm": "E0D",
+  "text": "Easter Seals Society (general, HDSB SEAC listing) \u2014 Programs for children/youth with physical disabilities (generic listing, distinct from the EFP/incontinence items #120/#121) (kind: PROVIDER; catchment: Listed as Halton SEAC community partner; url: easterseals.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X003"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Community Housing Corporation \u2014 Operates ~30 RGI housing communities Halton's waitlist allocates into (kind: PROVIDER; catchment: Halton Region; url: halton.ca/for-residents/housing-supports-and-services/halton-community-housing-corporation)",
+  "bid": "X004"
+ },
+ {
+  "arm": "E0C",
+  "text": "St. Joseph's Healthcare Hamilton Developmental Dual Diagnosis Program (catchment names Halton)",
+  "bid": "X005"
+ },
+ {
+  "arm": "E0D",
+  "text": "Community Foundation of Halton North (CFHN) \u2014 Cash grants via named funds; no disability-specific stream found (kind: PROGRAM; catchment: Halton Hills and Milton; url: cfhn.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X006"
+ },
+ {
+  "arm": "E0D",
+  "text": "SMILE Canada \u2014 Accessibility Fund \u2014 Therapies, adaptive equipment, respite for ages \u226430, household income \u2264$70K (kind: PROGRAM; catchment: GTA/Peel/Halton (per Halton CIOC listing); url: smilecan.org/accessibility-fund) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X007"
+ },
+ {
+  "arm": "E0D",
+  "text": "Dale Streiman Law LLP \u2014 Henson trust/ODSP-and-estates practice (kind: PROVIDER; catchment: Brampton HQ; appointments Milton/Oakville/Burlington; url: dalestreimanlaw.com/henson-trusts-wills/)",
+  "bid": "X008"
+ },
+ {
+  "arm": "E0D",
+  "text": "Embracing Ability (Burlington Soccer Club) \u2014 Adapted/inclusive soccer for children/youth/adults with developmental or physical disabilities (kind: PROGRAM; catchment: Burlington; url: burlingtontoday.com (news coverage))",
+  "bid": "X009"
+ },
+ {
+  "arm": "E0D",
+  "text": "Community Participation Supports (CPS) \u2014 Day-program-style community engagement supports (kind: PROGRAM; catchment: Burlington (CLB sites); region-wide (CWSDS); url: clburlington.ca; cwsds.ca)",
+  "bid": "X010"
+ },
+ {
+  "arm": "E0C",
+  "text": "Milton access+ fare resolved: conventional Milton Transit fare, cash $4.25 effective 2026-01-02; SPLIT covers 100% for eligible Milton residents since 2025",
+  "bid": "X011"
+ },
+ {
+  "arm": "E0D",
+  "text": "Enhanced Respite Program \u2014 No ontario.ca page or Halton agency found under this name (kind: UNRESOLVED; catchment: \u2014; url: \u2014) [source flags: [UNRESOLVED]]",
+  "bid": "X012"
+ },
+ {
+  "arm": "E0D",
+  "text": "Accessibility Advisory Committee (Halton Hills \u2014 HHAAC) \u2014 Citizen committee advising Council on barrier removal; approved $85K accessibility upgrade at Cultural Centre (Nov 2025) (kind: INTAKE (governance); catchment: Halton Hills; url: haltonhills.ca/en/your-government/accessibility-committee.aspx)",
+  "bid": "X013"
+ },
+ {
+  "arm": "E0C",
+  "text": "Four Special Olympics communities",
+  "bid": "X014"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington Public Library sensory kits \u2014 Free-to-borrow sensory kits developed with Autism Ontario/Canada (kind: PROGRAM; catchment: Burlington (6 of 7 branches); url: bpl.on.ca/news/sensory-kits) [source flags: different municipal body (Library) than B19 Recreation]",
+  "bid": "X015"
+ },
+ {
+  "arm": "E0D",
+  "text": "Child Care Fee Subsidy \u2014 Income-based child-care subsidy; \"medical/exceptional circumstances\" eligibility route (kind: PROGRAM; catchment: Halton Region, ages 0-12; url: halton.ca/for-residents/children-and-parenting/need-help-with-the-cost-of-child-care) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X016"
+ },
+ {
+  "arm": "E0D",
+  "text": "Our Kids Network \u2014 Protocol-partner network (CAS Halton, ErinoakKids, Region, school boards, ROCK); not disability-specific itself (kind: PROVIDER; catchment: Halton (seed agency, generic child/family); url: ourkidsnetwork.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X017"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Federation for Cerebral Palsy (OFCP) \u2014 ADFP \u2014 Up to $2,000/2yrs toward assistive devices (kind: PROGRAM; catchment: Ontario-wide (OFCP members w/ CP); url: ofcp.ca/funding) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X018"
+ },
+ {
+  "arm": "E0D",
+  "text": "Autism Job Club \u2014 Autism-specific employment support resource (kind: PROGRAM; catchment: Unverified (likely provincial/GTA); url: not fetched) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X019"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Works \u2014 Recreational Activity Subsidies \u2014 Sport/arts/music funding for children of OW recipients; income-gated not disability-gated (kind: PROGRAM; catchment: Halton Region; url: halton.ca/for-residents/employment-and-financial-assistance/ontario-works) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X020"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Autism Program (OAP), incl. Urgent Response Service \u2014 Provincial autism funding/coordination (kind: PROGRAM; catchment: Province-wide (Halton served via ErinoakKids/Woodview/ROCK); url: ontario.ca/page/ontario-autism-program) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X021"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rotary Club of Oakville (+3 chapters) \u2014 General community-charity fundraising; no disability-specific fund (kind: PROGRAM/PROVIDER; catchment: Oakville; url: rotaryoakville.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X022"
+ },
+ {
+  "arm": "E0D",
+  "text": "Danielle's Place \u2014 Eating-disorder prevention program housed at ROCK (#79, not itself in B) (kind: PROGRAM; catchment: Halton; url: via rockonline.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X023"
+ },
+ {
+  "arm": "E0C",
+  "text": "Project SEARCH Halton, two sites (Oakville Trafalgar Memorial; Milton District) \u2014 internship year for students 18\u201321 with an intellectual disability",
+  "bid": "X024"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rotary Club of Acton \u2014 Spring Gala proceeds to Townsend Smith Foundation/local causes (kind: PROGRAM/PROVIDER; catchment: Halton Hills (Acton); url: rotaryclubofacton.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X025"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rotary Club of Burlington (+4 chapters) \u2014 General community/international project funding (kind: PROGRAM/PROVIDER; catchment: Burlington; url: rotaryburlington.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X026"
+ },
+ {
+  "arm": "E0D",
+  "text": "United Way Halton & Hamilton \u2014 Feed/Root/Seed Grant \u2014 Agency funding streams (Feed up to $250K); funds CLB/CLNH/CLO, ROCK, Links2Care, Support House, LDAH, CDH (kind: PROGRAM; catchment: Halton & Hamilton; url: uwhh.ca)",
+  "bid": "X027"
+ },
+ {
+  "arm": "E0D",
+  "text": "OAP \u2014 Core Clinical Services \u2014 Roster-model ABA/core clinical services; no single agent (kind: PROGRAM; catchment: Central West OAP region; url: ontario.ca/page/ontario-autism-program-core-clinical-services) [source flags: [WIDER-THAN-LOCAL] same parent program as #101]",
+  "bid": "X028"
+ },
+ {
+  "arm": "E0D",
+  "text": "Medically Fragile Technology Dependent (MFTD) Program \u2014 No confirmed Halton assessing/administering body (kind: UNRESOLVED; catchment: \u2014; url: \u2014) [source flags: [UNRESOLVED]]",
+  "bid": "X029"
+ },
+ {
+  "arm": "E0C",
+  "text": "Halton Down Syndrome Association",
+  "bid": "X030"
+ },
+ {
+  "arm": "E0D",
+  "text": "COAST (Crisis Outreach and Support Team) \u2014 Community crisis-outreach resource listed for Halton clients (kind: PROVIDER; catchment: Halton (per DSO CWR resources list); url: dsontario.ca)",
+  "bid": "X031"
+ },
+ {
+  "arm": "E0D",
+  "text": "Adult Day Programs (Silver Creek Place, Milton Place, Friends Landing) \u2014 Day program incl. for \"physical disabilities... or related dementias\"; framed around older adults (kind: PROVIDER; catchment: Georgetown, Milton (not Burlington/Oakville); url: halton.ca/for-residents/older-adults/community-programs-older-adults) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X032"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington AAC \u2014 Accessible Art and Sport Fair \u2014 Ongoing AAC-run accessible community event (kind: PROGRAM; catchment: Burlington; url: Burlington AAC Apr 2025 minutes) [source flags: same body as #245/#247/#248]",
+  "bid": "X033"
+ },
+ {
+  "arm": "E0D",
+  "text": "Children's Mental Health Ontario (CMHO) \u2014 Provincial association for child/youth mental-health agencies (kind: umbrella; catchment: Ontario-wide; url: cmho.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X034"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Region Public Health \u2014 Regional public-health department; NOT split like Ontario Health atHome (kind: PROVIDER; catchment: Halton Region (one regional dept, coincident w/ regional boundary); url: halton.ca/for-residents/public-health)",
+  "bid": "X035"
+ },
+ {
+  "arm": "E0D",
+  "text": "HCDSB \u2014 Project SEARCH \u2014 School-to-work internship for grads with developmental/intellectual disabilities (kind: PROGRAM; catchment: HCDSB students, worksite Milton District Hospital; url: hcdsb.org/learning-resources/project-search/) [source flags: sub-programme of #171 (HCDSB), not itself an existing-B org]",
+  "bid": "X036"
+ },
+ {
+  "arm": "E0D",
+  "text": "Down Syndrome Ontario \u2014 Provincial Down syndrome advocacy/support org (kind: PROVIDER; catchment: Ontario; url: dsontario.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X037"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington AAC \u2014 AccessNow tool (proposed) \u2014 Potential future initiative to help local businesses assess accessibility (kind: PROGRAM (proposed); catchment: Burlington; url: Burlington AAC Apr 2025 minutes) [source flags: [proposed]]",
+  "bid": "X038"
+ },
+ {
+  "arm": "E0D",
+  "text": "One-Link \u2014 Coordinated addictions & mental-health intake/referral line (kind: INTAKE; catchment: Mississauga & Halton; url: one-link.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X039"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Autism Coalition \u2014 Advocacy org for autism community (kind: Advocacy; catchment: Province-wide; url: not independently verified) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X040"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rolling Horse Community Cycle Shop (\"Buddy Bike\" program) \u2014 Tandem bikes for riders with autism, Down syndrome, sight impairment (kind: PROGRAM; catchment: Halton-area (town unconfirmed); url: not located)",
+  "bid": "X041"
+ },
+ {
+  "arm": "E0D",
+  "text": "Camp Unity \u2014 FASD-informed day camp; run jointly by ROCK, Halton FASD, HCDSB (none of the three in B) (kind: PROGRAM; catchment: Oakville / Halton-wide; url: insidehalton.com (news coverage))",
+  "bid": "X042"
+ },
+ {
+  "arm": "E0D",
+  "text": "Host Family / LifeShare \u2014 Provincial LifeShare program, home-sharing for adults with developmental disabilities (kind: PROGRAM; catchment: Burlington (confirmed); other chapters unconfirmed; url: clburlington.ca/lifeshare.html)",
+  "bid": "X043"
+ },
+ {
+  "arm": "E0D",
+  "text": "CHAMPS Soccer (Halton Hills) \u2014 Recreation soccer program for adults with exceptionalities (15+) (kind: PROGRAM; catchment: Halton Hills; url: same as #53)",
+  "bid": "X044"
+ },
+ {
+  "arm": "E0C",
+  "text": "Project Lifesaver Halton (police radio-tracking bracelet, $400 + $60/yr, subsidies via Halton Region) + HRPS Vulnerable Person Registry",
+  "bid": "X045"
+ },
+ {
+  "arm": "E0D",
+  "text": "Accessible Parking Permit \u2014 Oakville (enforcement only) \u2014 Town does not issue permits, only enforces the provincial permit (kind: INTAKE; catchment: Oakville; url: oakville.ca/.../accessible-parking-permit/)",
+  "bid": "X046"
+ },
+ {
+  "arm": "E0D",
+  "text": "MagnusCards for Milton Transit \u2014 Custom card decks for autistic/cognitively-disabled riders (kind: PROGRAM; catchment: Milton; url: milton.ca/en/living-in-milton/accessibility.aspx)",
+  "bid": "X047"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Hills Universal Access Service (UAS) \u2014 Proposed subsidized taxi/TNC-style service; status UNCONFIRMED, may never have launched (kind: PROGRAM; catchment: Halton Hills; url: readkong mirror of Halton Hills planning doc) [source flags: [UNRESOLVED]]",
+  "bid": "X048"
+ },
+ {
+  "arm": "E0D",
+  "text": "Partners for Planning \u2014 Free future/life-planning resources, RDSP tutorials (kind: PROGRAM/PROVIDER; catchment: Province-wide (GTA-based); url: partnersforplanning.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X049"
+ },
+ {
+  "arm": "E0D",
+  "text": "Support House \u2014 Mental-health/community support org; richest single snowball source (18-org partner list) (kind: PROVIDER; catchment: Halton (Oakville); url: supporthouse.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X050"
+ },
+ {
+  "arm": "E0C",
+  "text": "Links2Care and its ten-agency Care Connections hub",
+  "bid": "X051"
+ },
+ {
+  "arm": "E0D",
+  "text": "Taxi Scrip Program (Halton Hills) \u2014 40% taxi-fare discount for registered ActiVan members (kind: PROGRAM; catchment: Halton Hills; url: haltonhills.ca/live/transportation/transit/taxi-programs)",
+  "bid": "X052"
+ },
+ {
+  "arm": "E0C",
+  "text": "Centre for Diverse Learners (formerly LDA Halton)",
+  "bid": "X053"
+ },
+ {
+  "arm": "E0D",
+  "text": "Special Olympics Ontario \u2014 Burlington/Oakville/Halton Hills/Milton chapters \u2014 Local sport-training chapters for people with intellectual disabilities (kind: PROVIDER; catchment: Per-town chapters; url: burlington/oakville/haltonhills.specialolympicsontario.ca) [source flags: [WIDER-THAN-LOCAL] parent province-wide]",
+  "bid": "X054"
+ },
+ {
+  "arm": "E0D",
+  "text": "Goodwill Industries Ontario Great Lakes \u2013 Career Centre, ODSP Employment Supports \u2014 Career consultation, job prep/placement/retention for ODSP-referred jobseekers (kind: PROVIDER; catchment: Halton Region (Burlington office); url: own-site not located)",
+  "bid": "X055"
+ },
+ {
+  "arm": "E0D",
+  "text": "Windrow Clearing Program for Persons with Disabilities (Burlington) \u2014 Paid windrow clearing, 50% fee reduction for disability/GIS/ODSP (kind: PROGRAM; catchment: Burlington; url: burlington.ca/.../windrow-clearing-for-persons-with-disabilities.aspx)",
+  "bid": "X056"
+ },
+ {
+  "arm": "E0D",
+  "text": "Inclusion Support Program \u2014 Summer Camps (Halton Hills) \u2014 1:1 camp support person, $100 initial payment (kind: PROGRAM; catchment: Halton Hills; url: haltonhills.ca/play/recreation/programs/camps)",
+  "bid": "X057"
+ },
+ {
+  "arm": "E0D",
+  "text": "The Willow Foundation (Halton) \u2014 Life-enrichment programming for Halton Services for Seniors clients; fit for under-65 developmental disability population unconfirmed (kind: PROVIDER; catchment: Halton Region; url: willowfoundation.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X058"
+ },
+ {
+  "arm": "E0D",
+  "text": "ROCK (Reach Out Centre for Kids) \u2014 Halton's designated child/youth mental-health lead agency; autism/ABA, 24/7 crisis line; runs Camp Unity (kind: PROVIDER; catchment: Halton Region; url: rockonline.ca)",
+  "bid": "X059"
+ },
+ {
+  "arm": "E0D",
+  "text": "Kerry's Place Autism Services \u2014 Autism residential & support services (kind: PROVIDER; catchment: Central Region incl. Halton (HQ Durham); url: kerrysplace.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X060"
+ },
+ {
+  "arm": "E0D",
+  "text": "Meals on Wheels \u2014 Home-delivered meals; explicitly \"seniors and adults with disabilities\" (kind: PROVIDER; catchment: Acton, Georgetown, Milton (not Oakville/Burlington on this page); url: halton.ca/for-residents/older-adults/meals-on-wheels)",
+  "bid": "X061"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Down Syndrome Association (incl. Financial Information page) \u2014 Peer groups, social events; financial-info aggregator page routing to CDB/RDSP/ADP/SSAH/ACSD/Easter Seals/PC Children's Charity (kind: PROVIDER; catchment: Halton Region; url: haltondownsyndrome.com)",
+  "bid": "X062"
+ },
+ {
+  "arm": "E0D",
+  "text": "Local Tax Rebate for Low-Income Older Adults and Low-Income Persons with Disabilities \u2014 Cost-shared property-tax rebate, $220,000/yr line item (kind: PROGRAM; catchment: Halton Region (4 municipalities); url: halton.ca/the-region/finance-and-transparency/property-taxes)",
+  "bid": "X063"
+ },
+ {
+  "arm": "E0C",
+  "text": "ODSP Burlington office \u2014 the only one for all four municipalities",
+  "bid": "X064"
+ },
+ {
+  "arm": "E0D",
+  "text": "HD Equestrian Rehab Centre \u2014 Therapeutic horseback-riding visits for CLNH participants (kind: PROVIDER; catchment: Millgrove (Halton Hills area); url: not located) [source flags: separate provider from CLNH, not run by it]",
+  "bid": "X065"
+ },
+ {
+  "arm": "E0D",
+  "text": "Accessibility / AODA accommodation request & feedback (Halton Region) \u2014 Multi-year accessibility plan 2024-2028; alternate-format/feedback channel (kind: INTAKE; catchment: Halton Region; url: halton.ca/the-region/accountability-and-transparency/accessibility)",
+  "bid": "X066"
+ },
+ {
+  "arm": "E0C",
+  "text": "CLNH Emergency Respite Home (emergency housing for adults with developmental disabilities; HRCIF-funded $264,117 in 2025)",
+  "bid": "X067"
+ },
+ {
+  "arm": "E0D",
+  "text": "Extensive Needs Service (ENS) \u2014 Wraparound coordinated care for highest-complexity neurodevelopmental needs; joint McMaster/CHEO/Holland Bloorview, expanded via ErinoakKids+ROCK (kind: PROGRAM; catchment: Halton Region (initial small cohort); url: hamiltonhealthsciences.ca)",
+  "bid": "X068"
+ },
+ {
+  "arm": "E0D",
+  "text": "Centre for ADHD Awareness Canada (CADDAC) \u2014 National ADHD non-profit umbrella (kind: PROVIDER; catchment: National; url: caddac.ca (unverified)) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X069"
+ },
+ {
+  "arm": "E0C",
+  "text": "The four ODSP Employment Supports providers in Halton",
+  "bid": "X070"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington Lions Club \u2014 Donations incl. Lions Foundation guide dogs, CNIB Camp, Lions Camp Dorset/Kirk/Huronda (kind: PROGRAM/PROVIDER; catchment: Burlington; url: burlingtonlionsclub.ca)",
+  "bid": "X071"
+ },
+ {
+  "arm": "E0D",
+  "text": "Connected Care Halton (Ontario Health Team / CCHOHT) \u2014 OHT coordinating home/virtual care, anchored by Halton Healthcare (kind: INTAKE/PROVIDER; catchment: Oakville, Milton, Halton Hills (NOT Burlington); url: connectedcarehalton.ca)",
+  "bid": "X072"
+ },
+ {
+  "arm": "E0D",
+  "text": "Community Development Halton (CDH) \u2014 \"Disability Data in Halton\" research brief; hosts the Impact Halton Coalition (no public member roster found) (kind: PROVIDER (research); catchment: Halton Region (research scope); url: cdhalton.ca)",
+  "bid": "X073"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rotary Club of Georgetown \u2014 Community events, int'l projects; no disability fund (kind: PROGRAM/PROVIDER; catchment: Halton Hills (Georgetown); url: rotarygeorgetown-on.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X074"
+ },
+ {
+  "arm": "E0D",
+  "text": "ODSP Action Coalition \u2014 Volunteer grassroots advocacy for ODSP policy reform (kind: PROGRAM (advocacy coalition); catchment: Province-wide (Halton co-chair quoted); url: odspaction.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X075"
+ },
+ {
+  "arm": "E0D",
+  "text": "Driveway Windrow Snow Clearing Program (Oakville) \u2014 Paid windrow clearing, priority registration for residents with disability/medical condition (kind: PROGRAM; catchment: Oakville; url: oakville.ca/.../driveway-windrow-snow-clearing/)",
+  "bid": "X076"
+ },
+ {
+  "arm": "E0D",
+  "text": "STRIDE (Supported Training & Rehabilitation in Diverse Environments) \u2014 Employment Support Program; possibly same org as Stride #91, possibly not \u2014 unresolved (kind: PROVIDER; catchment: Unclear \u2014 likely Hamilton; NOT confirmed to serve Halton; url: domain unverified) [source flags: [UNRESOLVED]]",
+  "bid": "X077"
+ },
+ {
+  "arm": "E0D",
+  "text": "Philae Shriners \u2014 Arranges transport to Shriners specialty hospitals for kids (kind: PROGRAM/PROVIDER (regional); catchment: Region (Hamilton-based; Halton coverage unconfirmed); url: philaeshriners.ca) [source flags: [RELEVANCE-ARGUABLE] [unconfirmed catchment]]",
+  "bid": "X078"
+ },
+ {
+  "arm": "E0D",
+  "text": "Summit Housing \u2014 Supportive housing org (seed agency; resource page mostly shelters) (kind: PROVIDER; catchment: Halton; url: summithousing.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X079"
+ },
+ {
+  "arm": "E0D",
+  "text": "O'Connor MacLeod Hanna LLP \u2014 Alexander J. Parr \u2014 Henson trusts, RDSP planning, POA, trust deed drafting (kind: PROVIDER; catchment: Burlington, Oakville, Milton, Halton; url: omh.ca/lawyer-profiles/alexander-parr.html)",
+  "bid": "X080"
+ },
+ {
+  "arm": "E0D",
+  "text": "Thomas Merton Adult and Continuing Education Centre \u2014 Continuing-education pathway for students with developmental disabilities (kind: PROGRAM; catchment: Halton (HCDSB), ages 21+; url: via HCDSB)",
+  "bid": "X081"
+ },
+ {
+  "arm": "E0D",
+  "text": "DSO Housing Toolkit \u2014 Housing-planning resource for adults with developmental disabilities (kind: PROGRAM; catchment: Ontario; url: dsontario.ca/resources/housing/welcome-to-the-dso-housing-toolkit) [source flags: [WIDER-THAN-LOCAL] same org as #189]",
+  "bid": "X082"
+ },
+ {
+  "arm": "E0D",
+  "text": "AM-HeLP (Autism Mental Health Literacy Project) \u2014 Autism + mental-health literacy training/resource project (kind: PROGRAM; catchment: Unverified (provincial); url: not fetched) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X083"
+ },
+ {
+  "arm": "E0D",
+  "text": "Association for Bright Children (ABC) Halton \u2014 Advocacy/support for parents of gifted (twice-exceptional) children (kind: PROVIDER; catchment: Oakville, Milton, Burlington, Halton Hills; url: abchalton.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X084"
+ },
+ {
+  "arm": "E0C",
+  "text": "HARP \u2014 Halton Accessibility Repair Program (grant \u2264$5,000 + forgivable loan \u2264$10,000; ramps, stair lifts, bathroom mods)",
+  "bid": "X085"
+ },
+ {
+  "arm": "E0D",
+  "text": "Easter Seals Ontario \u2014 Incontinence Grant \u2014 $400-900/yr toward incontinence supplies (kind: PROGRAM; catchment: Ontario-wide; url: via easterseals.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X086"
+ },
+ {
+  "arm": "E0D",
+  "text": "One Stop Talk \u2014 Same-day walk-in/call-in youth counselling, delivered by ROCK & Woodview (kind: PROGRAM/INTAKE; catchment: Halton (part of Ontario-wide network); url: onestoptalk.ca)",
+  "bid": "X087"
+ },
+ {
+  "arm": "E0D",
+  "text": "Bader Law \u2014 Estate planning; Henson trust content for ODSP-eligible beneficiaries (kind: PROVIDER; catchment: Oakville office, serves Mississauga/Oakville/Ontario; url: baderlaw.ca)",
+  "bid": "X088"
+ },
+ {
+  "arm": "E0D",
+  "text": "\"Bridging The Gap\" \u2014 Named as a Support House partner; domain now resolves to unrelated content (kind: UNVERIFIED; catchment: Halton (as named); url: bridgingthegaphalton.ca (unreliable)) [source flags: [unverified]]",
+  "bid": "X089"
+ },
+ {
+  "arm": "E0D",
+  "text": "Mobility Aids & Assistive Equipment (Halton) directory listing \u2014 Curated list of ~10 commercial mobility-equipment retailers/pharmacies (kind: INTAKE (resource list); catchment: All 4 Halton towns; url: halton.cioc.ca/record/BTN0113)",
+  "bid": "X090"
+ },
+ {
+  "arm": "E0D",
+  "text": "Social Benefits Tribunal \u2014 Adjudicates ODSP/OW appeals (kind: INTAKE; catchment: Province-wide; url: tribunalsontario.ca/sbt/) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X091"
+ },
+ {
+  "arm": "E0D",
+  "text": "FEDCAP Canada \u2014 Community/employment resource listed for Halton (kind: PROVIDER; catchment: Halton (per DSO CWR resources list); url: dsontario.ca)",
+  "bid": "X092"
+ },
+ {
+  "arm": "E0D",
+  "text": "Jigsaw Centre \u2014 Structured adult day program, ages 19-64 (kind: PROVIDER; catchment: Halton Region (Burlington-based); url: jigsawcentre.ca)",
+  "bid": "X093"
+ },
+ {
+  "arm": "E0D",
+  "text": "Central Registry / Caregiver RECHARGE \u2014 Multi-partner respite-advisor service connecting caregivers to community supports (kind: PROVIDER/INTAKE; catchment: Oakville, Milton, Halton Hills (Burlington via Links2Care); url: centralregistry.ca)",
+  "bid": "X094"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton FASD (FASD Parent/Caregiver Support Group / Collaborative) \u2014 Support/collaborative network for FASD families (kind: PROVIDER; catchment: Halton Region (Burlington-based); url: facebook.com/HaltonFASD; haltonfasd.ca (unreachable both runs)) [source flags: [unverified \u2014 site unreachable]]",
+  "bid": "X095"
+ },
+ {
+  "arm": "E0D",
+  "text": "Accessible Parking exemption (Halton Hills) \u2014 Accessible-permit holders exempt from the 6-hr on-street limit (except winter ban) (kind: PROGRAM; catchment: Halton Hills; url: haltonhills.ca/live/transportation/parking)",
+  "bid": "X096"
+ },
+ {
+  "arm": "E0D",
+  "text": "Children's Developmental Services \u2014 Inclusion Services \u2014 Classroom resource-consultant support in child care/school settings (kind: PROGRAM; catchment: Halton Region, ages 0-12; url: same as #8)",
+  "bid": "X097"
+ },
+ {
+  "arm": "E0D",
+  "text": "Joyce Scott Non-Profit Homes Inc. (incl. Deborah's Home) \u2014 Accessible housing for adults with physical disabilities; operates 5-bed Deborah's Home in Milton (kind: PROVIDER; catchment: Halton Region; url: mycharityfund.ca/charity/85727 (no independent site found))",
+  "bid": "X098"
+ },
+ {
+  "arm": "E0D",
+  "text": "Georgetown Lions Club \u2014 HS scholarships + community events; no disability line item (kind: PROGRAM/PROVIDER; catchment: Halton Hills (Georgetown); url: none confirmed) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X099"
+ },
+ {
+  "arm": "E0C",
+  "text": "Adapted / inclusive recreation, all four municipalities (Oakville Aquadapt + free PSW admission; Burlington Rec Connections 1:4; Milton ICAN + KidsCAN CAMP; Halton Hills Rec Partners + Friday Activity Night 20+)",
+  "bid": "X100"
+ },
+ {
+  "arm": "E0D",
+  "text": "Milton Lions Club \u2014 General community/international donations (kind: PROGRAM/PROVIDER; catchment: Milton; url: none confirmed) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X101"
+ },
+ {
+  "arm": "E0D",
+  "text": "Mobility Medical Transportation \u2014 Private accessible/medical transportation (kind: PROVIDER (private); catchment: Oakville-based, serves Halton; url: mobilitytransportation.ca)",
+  "bid": "X102"
+ },
+ {
+  "arm": "E0C",
+  "text": "United Way Halton & Hamilton dissolved into United Way Golden Horseshoe 2026-04-01 \u2014 any row citing it is stale",
+  "bid": "X103"
+ },
+ {
+  "arm": "E0D",
+  "text": "Milton Autism \u2014 Local autism-family support org; own page names ErinoakKids/HSS/DSO/OAP-URS (kind: PROVIDER; catchment: Milton; url: miltonautism.ca)",
+  "bid": "X104"
+ },
+ {
+  "arm": "E0D",
+  "text": "Special Olympics Canada \u2014 Sport org for people with intellectual disabilities (kind: PROVIDER; catchment: National; url: specialolympics.ca) [source flags: [WIDER-THAN-LOCAL] parent of #117's local chapters]",
+  "bid": "X105"
+ },
+ {
+  "arm": "E0D",
+  "text": "Darling Home for Kids \u2014 Respite Care \u2014 In-kind residential respite; gated to medically fragile/technology-dependent children (kind: PROVIDER; catchment: Peel/Halton/Waterloo/Wellington/Dufferin; url: darlinghomeforkids.ca)",
+  "bid": "X106"
+ },
+ {
+  "arm": "E0D",
+  "text": "Muscular Dystrophy Canada \u2014 Equipment Program \u2014 Equipment funding, $200-$2,440/item (kind: PROGRAM; catchment: Ontario & Nunavut; url: muscle.ca/support-services/how-we-help/equipment-program/) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X107"
+ },
+ {
+  "arm": "E0D",
+  "text": "Canadian Council on Rehabilitation and Work (CCRW) \u2014 Employment services/coaching for jobseekers with disabilities (kind: PROVIDER; catchment: Listed for Halton; national org; url: ccrw.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X108"
+ },
+ {
+  "arm": "E0D",
+  "text": "Bob Rumball Canadian Centre of Excellence for the Deaf \u2014 MCCSS-funded developmental-services agency (deaf/developmental-disability intersection) (kind: PROVIDER; catchment: Halton (per DSO CWR funded-services list); url: dsontario.ca/funded-services)",
+  "bid": "X109"
+ },
+ {
+  "arm": "E0D",
+  "text": "CNIB Free Transit Fare \u2014 Milton Transit \u2014 CNIB-card holders ride free (kind: PROGRAM; catchment: Milton; url: milton.ca/en/living-in-milton/fares-and-passes.aspx)",
+  "bid": "X110"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Federation for Cerebral Palsy (OFCP) \u2014 LEAF \u2014 Up to $300/application for \"life enriching activities\" (kind: PROGRAM; catchment: Ontario-wide (OFCP members); url: ofcp.ca/funding) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X111"
+ },
+ {
+  "arm": "E0D",
+  "text": "Easter Seals Ontario \u2014 Equipment Funding Program (EFP) \u2014 Equipment funding (wheelchairs, ramps, communication devices), max $3,000/child/yr (kind: PROGRAM; catchment: Ontario-wide; url: services.easterseals.org/equipment-funding/) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X112"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Youth Disability Advisory Council (HYDAC) \u2014 Youth/adult disability advocacy council, monthly virtual meetings (kind: PROGRAM; catchment: Halton Region; url: projectautismcanada.com/hydac) [source flags: run by Project Autism Canada (#237, not itself in B)]",
+  "bid": "X113"
+ },
+ {
+  "arm": "E0D",
+  "text": "Complex Special Needs / Coordinated Service Planning (CSP) \u2014 Delivered by ROCK for Halton (NOT ErinoakKids, which is Peel-only for this program) (kind: PROGRAM/INTAKE; catchment: Halton Region; url: rockonline.ca (CSP referral)) [source flags: run by ROCK (#79, not itself in B)]",
+  "bid": "X114"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Accessibility Repair Program (HARP) \u2014 Grant (up to $5K) + forgivable loan (up to $10K) for home accessibility mods; **status contested** \u2014 one source says ended, Region's own 2024-2028 plan lists it as ongoing (kind: PROGRAM; catchment: Halton Region (all 4 municipalities); url: budget doc only; no live halton.ca page) [source flags: [status contested \u2014 carry forward]]",
+  "bid": "X115"
+ },
+ {
+  "arm": "E0D",
+  "text": "Trillium School (Milton) \u2014 Severe-learning-disabilities demonstration school (kind: PROVIDER; catchment: Provincial demonstration school, in Milton; url: Ontario govt demonstration schools) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X116"
+ },
+ {
+  "arm": "E0D",
+  "text": "Kimberley Kovalchek Legacy Fund (Burlington Community Foundation) \u2014 Discretionary cash to programs \"enhancing quality of life for children with special needs\" (kind: PROGRAM (donor-advised fund); catchment: Burlington; url: burlingtonfoundation.org/giving-hub/)",
+  "bid": "X117"
+ },
+ {
+  "arm": "E0D",
+  "text": "Cares4U (Care Designed for You) \u2014 Private fee-based home care: respite, PSW, dementia support (kind: PROVIDER (for-profit); catchment: Burlington, Oakville, Milton, Halton Hills, Georgetown, Acton; url: cares4u.ca)",
+  "bid": "X118"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Intensive Treatment Pathway (OITP) \u2014 Referral pathway for intensive child/youth mental-health treatment (kind: PROGRAM/INTAKE; catchment: Ontario-wide, accessed via ROCK; url: not captured) [source flags: [WIDER-THAN-LOCAL] [RELEVANCE-ARGUABLE]]",
+  "bid": "X119"
+ },
+ {
+  "arm": "E0D",
+  "text": "The Lunchbox Caf\u00e9 (CLNH social enterprise) \u2014 Caf\u00e9/catering social enterprise run by CLNH (kind: PROGRAM; catchment: Milton; url: via clnh.on.ca)",
+  "bid": "X120"
+ },
+ {
+  "arm": "E0D",
+  "text": "#5toSurvive developmental-services funding campaign \u2014 Provincial advocacy campaign for 5% DS base-funding increase, run by/about CLB/CLNH/CLO collectively; outcome unconfirmed (kind: ADVOCACY; catchment: Oakville, Burlington, North Halton; url: insidehalton.com (news coverage))",
+  "bid": "X121"
+ },
+ {
+  "arm": "E0D",
+  "text": "Hope Place Centres \u2014 Addiction/mental-health treatment centre (kind: PROVIDER; catchment: Halton (Burlington); url: hopeplacecentres.org) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X122"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Respite Services (respiteservices.com/Halton) \u2014 Online respite-worker registry/booking, operated via CWSDS (kind: PROGRAM; catchment: Halton; url: respiteservices.com/Halton)",
+  "bid": "X123"
+ },
+ {
+  "arm": "E0D",
+  "text": "Housing with Related Supports \u2014 24-hr residential board/lodging care incl. for people with developmental disabilities (kind: PROGRAM/PROVIDER; catchment: Halton Region (Burlington, Acton +2); url: halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports)",
+  "bid": "X124"
+ },
+ {
+  "arm": "E0D",
+  "text": "T.I.M.E. Program (Together In Movement and Exercise, Halton Hills) \u2014 Physiotherapist-designed balance/mobility group exercise (kind: PROGRAM; catchment: Halton Hills; url: same as #53)",
+  "bid": "X125"
+ },
+ {
+  "arm": "E0C",
+  "text": "Oak Park Neighbourhood Centre",
+  "bid": "X126"
+ },
+ {
+  "arm": "E0D",
+  "text": "Microcomputer Science Centre \u2014 Adaptive technology provider, since 1980 (kind: PROVIDER; catchment: Burlington; url: not located)",
+  "bid": "X127"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Regional Police \u2014 Vulnerable Person Registry \u2014 Pre-filed caregiver info (Autism, ABI, Alzheimer's, wandering risk) for police emergency response; a 2014-dated \"Autism Online Registry\" news item may be an earlier/superseded version \u2014 status unclear (kind: PROGRAM; catchment: Halton Region (non-residents eligible if school/work/daycare in Halton); url: haltonpolice.ca/services/vulnerable-person-registry/)",
+  "bid": "X128"
+ },
+ {
+  "arm": "E0D",
+  "text": "Children's Developmental Services \u2014 Infant and Child Developmental Services \u2014 Early-intervention supports for developmental delay (kind: PROGRAM; catchment: Halton Region, ages 0-5; url: halton.ca/for-residents/children-and-parenting/children-with-special-needs)",
+  "bid": "X129"
+ },
+ {
+  "arm": "E0D",
+  "text": "Adults in Motion (Oakville location) \u2014 Adult day program: work-skills, community volunteerism (kind: PROGRAM; catchment: Halton Hills, Oakville; url: adultsinmotion.org/oakville/)",
+  "bid": "X130"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Parents of Visually Impaired Children (OPVIC) \u2014 Volunteer advocacy for parents of visually-impaired kids (kind: PROVIDER; catchment: Province-wide, Halton SEAC member; url: opvic.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X131"
+ },
+ {
+  "arm": "E0C",
+  "text": "Halton FASD Collaborative (31 agencies; diagnostic clinic ages 2\u201325)",
+  "bid": "X132"
+ },
+ {
+  "arm": "E0D",
+  "text": "Disability Tax Credit (DTC) / RDSP navigation help \u2014 No Halton-specific organisation confirmed; only province/national free navigators (RDSP.com, Inclusion Canada) surfaced (kind: UNRESOLVED; catchment: \u2014; url: \u2014) [source flags: [WIDER-THAN-LOCAL] [UNRESOLVED]]",
+  "bid": "X133"
+ },
+ {
+  "arm": "E0D",
+  "text": "Assisted and Supportive Housing Construction (capital program) \u2014 Region's capital pipeline for supportive/assisted rental housing (kind: PROGRAM/PROVIDER; catchment: Oakville, Halton Hills (current projects); url: halton.ca/.../assisted-and-supportive-housing-construction)",
+  "bid": "X134"
+ },
+ {
+  "arm": "E0C",
+  "text": "Ontario Works funeral and burial assistance via Halton Region (arrange before signing a funeral contract)",
+  "bid": "X135"
+ },
+ {
+  "arm": "E0D",
+  "text": "HAND \u2014 Housing Alternatives New Directions \u2014 Facebook group for families pursuing alternative/independent housing (kind: PROGRAM; catchment: Halton (implied); url: facebook.com/groups/HAND4housing/) [source flags: [unverified \u2014 Facebook group only]]",
+  "bid": "X136"
+ },
+ {
+  "arm": "E0D",
+  "text": "Oakville Community Foundation \u2014 GIVEOakville / general grants \u2014 Cash grants to local charities; up to $10K microloans; no disability-specific fund identified (kind: PROGRAM; catchment: Oakville/Halton; url: theocf.org) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X137"
+ },
+ {
+  "arm": "E0D",
+  "text": "Communication Boards at Halton playgrounds \u2014 Physical communication-board installations at regional playgrounds for nonverbal individuals (kind: PROGRAM; catchment: Region-wide; url: insidehalton.com (news coverage))",
+  "bid": "X138"
+ },
+ {
+  "arm": "E0D",
+  "text": "Optimist Club of Halton Hills \u2014 Scholarships, youth-sport sponsorship (kind: PROGRAM/PROVIDER; catchment: Halton Hills; url: haltonhillsoptimists.org) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X139"
+ },
+ {
+  "arm": "E0D",
+  "text": "Adult Protective Service Worker (APSW) \u2014 No named Halton sponsor confirmed; best unconfirmed lead is CWSDS's \"Halton Support Services\" (kind: UNRESOLVED; catchment: Halton (per DSO CWR org scope); url: cwsds.ca/program-and-services (unconfirmed)) [source flags: [UNRESOLVED / unconfirmed lead]]",
+  "bid": "X140"
+ },
+ {
+  "arm": "E0C",
+  "text": "KidSport Halton",
+  "bid": "X141"
+ },
+ {
+  "arm": "E0D",
+  "text": "Women's Centre of Halton \u2014 Legal Clinic and Advocacy \u2014 Free legal clinic (family/immigration/criminal only, NOT disability/ODSP/guardianship) + advocacy (kind: PROVIDER; catchment: Halton Region; url: halton.cioc.ca/record/OAK4282) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X142"
+ },
+ {
+  "arm": "E0D",
+  "text": "Office of the Public Guardian and Trustee (OPGT) \u2014 Hamilton Services \u2014 Guardianship investigations, financial/personal decision-making backstop; no Halton-specific PGT branch (kind: PROGRAM/PROVIDER; catchment: Province-wide; Halton served via Hamilton regional office; url: halton.cioc.ca/record/IMP0229) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X143"
+ },
+ {
+  "arm": "E0D",
+  "text": "EKO (Empowered Kids Ontario) \u2014 Provincial association of children's treatment centres (incl. ErinOakKids, B8) (kind: umbrella; catchment: Ontario-wide; url: empoweredkidsontario.ca) [source flags: [WIDER-THAN-LOCAL] parent umbrella of B8, not run by it]",
+  "bid": "X144"
+ },
+ {
+  "arm": "E0D",
+  "text": "Karis Disability Services \u2014 Supported independent living, LifeShare, Passport funding admin (kind: PROVIDER; catchment: Halton (Oakville, Milton, Acton, rural); url: karis.org)",
+  "bid": "X145"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ernest C. Drury School (Milton) \u2014 Provincial school for the Deaf (kind: PROVIDER; catchment: Provincial school, in Milton; url: Ontario govt provincial schools) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X146"
+ },
+ {
+  "arm": "E0D",
+  "text": "Alliance for Healthier Communities \u2014 Ontario-wide community health centre association (kind: PROVIDER; catchment: Ontario-wide; url: allianceon.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X147"
+ },
+ {
+  "arm": "E0C",
+  "text": "Housing with Related Supports (24-hour residential care naming developmental disabilities; Bethany Residence Burlington, Millhouse Resthome Acton)",
+  "bid": "X148"
+ },
+ {
+  "arm": "E0D",
+  "text": "Stride (Supported Employment) \u2014 Vocational assessment, employment planning; ODEN member; primary focus MH/addiction (kind: PROVIDER; catchment: Halton and Peel (HQ Milton, office Oakville); url: stride.on.ca) [source flags: [RELEVANCE-ARGUABLE] see also #198 (same org, dup ref)]",
+  "bid": "X149"
+ },
+ {
+  "arm": "E0C",
+  "text": "Halton Hills Taxi Scrip ($20 face for $12, ActiVan members only)",
+  "bid": "X150"
+ },
+ {
+  "arm": "E0D",
+  "text": "Reflet Salv\u00e9o \u2014 French-language health-services planning entity (advisory, not direct service) (kind: PROVIDER (planning body); catchment: Former Mississauga-Halton/Central Toronto/Central West LHIN area, incl. Halton; url: refletsalveo.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X151"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Healthcare \u2014 Regional hospital network; no dedicated developmental-disability program of its own (kind: PROVIDER; catchment: Halton (Oakville, Milton, Georgetown sites); url: haltonhealthcare.on.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X152"
+ },
+ {
+  "arm": "E0D",
+  "text": "McMaster Children's Hospital \u2014 Developmental Pediatrics and Rehabilitation \u2014 Developmental pediatrician assessment + CDRP (kind: PROVIDER; catchment: Hamilton, serves Halton referrals; url: hamiltonhealthsciences.ca/mcmaster-childrens-hospital) [source flags: close call \u2014 see note in summary]",
+  "bid": "X153"
+ },
+ {
+  "arm": "E0D",
+  "text": "Unity for Autism \u2014 Named autism-related community partner, nature/catchment unverified (kind: PROVIDER (unconfirmed); catchment: Unverified; url: domain lookup failed) [source flags: [unverified]]",
+  "bid": "X154"
+ },
+ {
+  "arm": "E0D",
+  "text": "Optimist Club of Milton \u2014 Food4Kids, community events (kind: PROGRAM/PROVIDER; catchment: Milton; url: optimistclubofmilton.org) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X155"
+ },
+ {
+  "arm": "E0D",
+  "text": "Kenneth C. Pope Law \u2014 Disability estate-planning, Henson trusts, ODSP-safe wills (kind: PROVIDER; catchment: Province-wide, NOT Halton-based (Ottawa); url: kpopelaw.com) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X156"
+ },
+ {
+  "arm": "E0D",
+  "text": "Oakville Inclusion & Support (Aquadapt, Healing Waters, Sensory Swims/Skates, CampOAK Inclusion, Teen Adventure Program) \u2014 1:1 adapted swim, sensory drop-ins, 1:4 inclusion camps, free PSW admission (kind: PROGRAM (suite); catchment: Oakville; url: oakville.ca/.../inclusion-support/)",
+  "bid": "X157"
+ },
+ {
+  "arm": "E0D",
+  "text": "AbleLiving Services \u2014 Independent living support (in-home + communal) for adults/seniors w/ disabilities (kind: PROVIDER; catchment: Burlington, Hamilton, Mississauga (Oakville/Milton/Halton Hills not on own catchment list); url: ableliving.org)",
+  "bid": "X158"
+ },
+ {
+  "arm": "E0D",
+  "text": "Oak Park Neighbourhood Centre (OPNC) \u2014 Community/family support centre, ~5,000 served/yr; no disability-specific hook found (kind: PROVIDER; catchment: Halton (seed agency); url: opnc.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X159"
+ },
+ {
+  "arm": "E0C",
+  "text": "Camelot (adult day programme)",
+  "bid": "X160"
+ },
+ {
+  "arm": "E0D",
+  "text": "Joseph Brant Hospital Foundation \u2014 Institutional equipment funding; no family-facing fund (kind: PROVIDER (institutional); catchment: Burlington; url: jbhfoundation.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X161"
+ },
+ {
+  "arm": "E0D",
+  "text": "March of Dimes Canada \u2014 Home and Vehicle Modification Program (HVMP) \u2014 Up to $15,000 lifetime for home mods, $15,000/10yrs per vehicle mod (kind: PROGRAM (govt-funded, charity-admin.); catchment: Ontario-wide; url: marchofdimes.ca/en-ca/programs/am/hvmp) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X162"
+ },
+ {
+  "arm": "E0D",
+  "text": "Healthy Smiles Ontario (Halton delivery) \u2014 Free dental for low-income children; auto-enrolled if family on OW/ODSP/ACSD (kind: PROGRAM; catchment: Halton Region, children \u226417; url: halton.ca/.../financial-assistance-for-dental-treatment) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X163"
+ },
+ {
+  "arm": "E0D",
+  "text": "Need Help in [Municipality] resource directories \u2014 Curated directory of community orgs (dementia care, home help, tele-reassurance) (kind: INTAKE; catchment: Per-municipality (Oakville, Halton Hills confirmed); url: halton.ca/for-residents/older-adults/need-help-in-oakville (+ variants))",
+  "bid": "X164"
+ },
+ {
+  "arm": "E0D",
+  "text": "Autism Ontario \u2013 Halton Chapter \u2014 Volunteer chapter connecting families to ASD supports; standalone Halton-Peel chapter page unconfirmed (kind: PROVIDER; catchment: Halton Region; url: autismontario.com) [source flags: [WIDER-THAN-LOCAL] parent org province-wide]",
+  "bid": "X165"
+ },
+ {
+  "arm": "E0D",
+  "text": "Emergency planning guidance for people with disabilities \u2014 Web guidance per disability type; not itself a benefit/registry (kind: (informational, not a program); catchment: Halton Region; url: halton.ca/for-residents/emergency-preparedness/preparing-for-emergencies)",
+  "bid": "X166"
+ },
+ {
+  "arm": "E0D",
+  "text": "Optimist Club of Oakville \u2014 Youth bursaries, contests; no disability fund (kind: PROGRAM/PROVIDER; catchment: Oakville; url: oakvilleoptimistclub.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X167"
+ },
+ {
+  "arm": "E0D",
+  "text": "ROCK \u2013 Halton Respite Funds \u2014 Up to $2,000/family for camps/respite worker; 04 flagged this as likely wrong population (MH vs. developmental disability) (kind: PROGRAM; catchment: Halton Region; url: respite.rockonline.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X168"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Region property-tax-rebate-for-charities (By-law 12-25) \u2014 40% property-tax rebate for registered charities (incl. disability-serving tenants), not a resident-facing accessibility rebate (kind: PROGRAM; catchment: Halton Region + Burlington + Oakville; url: halton.ca/burlington.ca property-tax pages) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X169"
+ },
+ {
+  "arm": "E0C",
+  "text": "Burlington free municipal parking for accessible-permit holders",
+  "bid": "X170"
+ },
+ {
+  "arm": "E0C",
+  "text": "Healthcare Bag Tags (40 free/yr, incontinence and medical waste) + Assisted Wheeled Cart Collection Service",
+  "bid": "X171"
+ },
+ {
+  "arm": "E0D",
+  "text": "ICAN Support (Milton) \u2014 Paid inclusion-support staff embedded in mainstream recreation programs, free (kind: PROGRAM; catchment: Milton; url: milton.ca/en/arts-and-recreation/inclusion.aspx)",
+  "bid": "X172"
+ },
+ {
+  "arm": "E0C",
+  "text": "CWSDS beyond Passport \u2014 dual-diagnosis service, 4-bed STATE unit, 11 supportive-living homes, Justice Coordinators, 10-bed respite house",
+  "bid": "X173"
+ },
+ {
+  "arm": "E0D",
+  "text": "Super Ability Crew \u2014 Grassroots group of youth/adults w/ intellectual/developmental disabilities; Sports+Art clubs (kind: PROGRAM; catchment: Halton; url: projectautismcanada.com/super-ability-crew) [source flags: run by Project Autism Canada (#237, not itself in B)]",
+  "bid": "X174"
+ },
+ {
+  "arm": "E0D",
+  "text": "Rotary Club of Milton \u2014 Scholarships, int'l projects; no local disability fund (kind: PROGRAM/PROVIDER; catchment: Milton; url: miltonrotaryclub.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X175"
+ },
+ {
+  "arm": "E0C",
+  "text": "Public-health dental, Halton delivery (Healthy Smiles Ontario with automatic enrolment via ODSP/ACSD; OW Adults dental 18\u201364)",
+  "bid": "X176"
+ },
+ {
+  "arm": "E0D",
+  "text": "Adapted Programs (Milton) \u2014 Smaller-group/higher-ratio recreation stream for people with disabilities (kind: PROGRAM; catchment: Milton; url: same as #63)",
+  "bid": "X177"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Housing Help \u2014 General housing-search case management; not disability-specific (kind: INTAKE; catchment: Halton Region; url: halton.ca/for-residents/housing-supports-and-services/housing/halton-housing-help) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X178"
+ },
+ {
+  "arm": "E0C",
+  "text": "Adults in Motion (adult day programme)",
+  "bid": "X179"
+ },
+ {
+  "arm": "E0D",
+  "text": "Holland Bloorview Funding & Financial Supports Guide \u2014 ~90 named funding sources; one Halton-specific item (\"Choose 2 Be Resilient\" $1,500 Halton Hills youth scholarships) (kind: PROVIDER-published resource list; catchment: Ontario-wide, Toronto-centred contacts; url: hollandbloorview.ca/fundingprogramsguide) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X180"
+ },
+ {
+  "arm": "E0D",
+  "text": "Conseil scolaire Viamonde \u2014 Halton campuses \u2014 French-language public school board's Halton campuses (kind: PROVIDER; catchment: Milton, Oakville (x2), Burlington; url: csviamonde.ca)",
+  "bid": "X181"
+ },
+ {
+  "arm": "E0D",
+  "text": "CHAMPS Multi-Sport (Halton Hills) \u2014 Group multi-sport program for adults with exceptionalities (kind: PROGRAM; catchment: Halton Hills; url: same as #53)",
+  "bid": "X182"
+ },
+ {
+  "arm": "E0D",
+  "text": "Conseil scolaire catholique MonAvenir \u2014 Halton campuses \u2014 French-language Catholic school board's Halton campuses; new $27.4M Milton school in development (kind: PROVIDER; catchment: Oakville, Milton (x2 + planned 7-12), Burlington; url: cscmonavenir.ca)",
+  "bid": "X183"
+ },
+ {
+  "arm": "E0D",
+  "text": "ARCH Disability Law Centre \u2014 Specialty disability-rights legal clinic; Summary Advice & Referral covers guardianship/PGT disputes (kind: PROVIDER/INTAKE; catchment: Province-wide; url: archdisabilitylaw.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X184"
+ },
+ {
+  "arm": "E0D",
+  "text": "Children's Aid Foundation of Halton \u2014 Cash for CAS-involved children/families; not disability-specific (kind: PROGRAM; catchment: Halton; url: cafh.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X185"
+ },
+ {
+  "arm": "E0D",
+  "text": "PCHS (Punjabi Community Health Services) \u2014 Multicultural health agency; Halton mental-health program + geriatric/BSO supports (kind: PROVIDER; catchment: Halton (MH program); Peel (main); url: pchs4u.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X186"
+ },
+ {
+  "arm": "E0D",
+  "text": "North Halton Mental Health Clinic (NHMHC) \u2014 Community mental-health clinic; Region provides $1.4M/yr operating grant (kind: PROVIDER; catchment: North Halton (Milton/Halton Hills area); url: no working page found)",
+  "bid": "X187"
+ },
+ {
+  "arm": "E0D",
+  "text": "VOICE for Deaf and Hard of Hearing Children \u2014 Family support/advocacy for parents of deaf/HoH children (kind: PROVIDER; catchment: Province-wide, Halton SEAC member; url: voicefordeafkids.com) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X188"
+ },
+ {
+  "arm": "E0D",
+  "text": "Hydrocephalus Canada \u2014 National Bursary Program \u2014 Student bursary for spina bifida/hydrocephalus (kind: PROGRAM; catchment: National; url: hydrocephalus.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X189"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Child and Youth Services Foundation \u2014 Charitable fundraising arm associated with ROCK (kind: PROVIDER; catchment: Halton; url: not found (DNS fails)) [source flags: [unverified]]",
+  "bid": "X190"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Catholic District School Board \u2014 Special Education Services \u2014 IEP/SERT/mandatory transition plan; publishes a Family Transition Guide (kind: PROGRAM/INTAKE; catchment: HCDSB catchment (all 4 towns); url: hcdsb.org/learning-resources/special-education/)",
+  "bid": "X191"
+ },
+ {
+  "arm": "E0D",
+  "text": "Canadian Tire Jumpstart \u2014 Halton Hills Chapter \u2014 Up to $300/child/yr toward sport registration/equipment/transportation (kind: PROGRAM; catchment: Halton Hills-centric chapter (national program); url: jumpstart.canadiantire.ca) [source flags: [WIDER-THAN-LOCAL] [RELEVANCE-ARGUABLE]]",
+  "bid": "X192"
+ },
+ {
+  "arm": "E0D",
+  "text": "Goodwill Industries Ontario Great Lakes \u2013 Integrated Employment Services (Oakville) \u2014 Employment support program (kind: PROVIDER; catchment: Oakville; url: not located)",
+  "bid": "X193"
+ },
+ {
+  "arm": "E0D",
+  "text": "Friday Activity Nights for Youth with Exceptionalities (Halton Hills) \u2014 Drop-in evening activity program, youth 12-24 (kind: PROGRAM; catchment: Halton Hills; url: haltonhills.ca/play/recreation/programs/youth-programs-services)",
+  "bid": "X194"
+ },
+ {
+  "arm": "E0D",
+  "text": "Links2Care \u2014 Bathing assistance, community navigation, home help, caregiver relief for seniors + adults with disabilities (kind: PROVIDER; catchment: Burlington, Halton Hills, Milton, Oakville, Mississauga, S. Etobicoke; url: links2care.ca)",
+  "bid": "X195"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Telehealth Network (OTN) \u2014 Virtual-care/telemedicine referral partner (kind: PROGRAM; catchment: Ontario-wide; url: otn.ca) [source flags: [WIDER-THAN-LOCAL] [RELEVANCE-ARGUABLE]]",
+  "bid": "X196"
+ },
+ {
+  "arm": "E0D",
+  "text": "Advocacy Centre for Tenants Ontario (ACTO) \u2014 Funds 30 legal clinics' Tenant Duty Counsel Programs incl. Halton's (kind: PROGRAM (funder); catchment: Province-wide; funds HCLS's TDCP; url: acto.ca) [source flags: [WIDER-THAN-LOCAL] funds B10, not run by it]",
+  "bid": "X197"
+ },
+ {
+  "arm": "E0D",
+  "text": "Assisted Living / Supports for Daily Living \u2014 On-site personal care so people can remain in supportive housing (kind: PROVIDER; catchment: Burlington, Milton, Oakville (not Halton Hills); url: halton.ca/.../assisted-living-and-supports-for-daily-living-prog)",
+  "bid": "X198"
+ },
+ {
+  "arm": "E0D",
+  "text": "Asperger's Society of Ontario \u2014 Org solely devoted to serving people with Asperger's/autism (kind: PROVIDER; catchment: Ontario; url: aspergers.ca (unverified)) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X199"
+ },
+ {
+  "arm": "E0D",
+  "text": "Camelot Centre \u2013 Adult Day Program \u2014 Continuing ed/life skills/fitness for adults 20+ w/ intellectual disability (kind: PROGRAM; catchment: Burlington, Oakville, Hamilton, Milton; url: camelotcentre.com)",
+  "bid": "X200"
+ },
+ {
+  "arm": "E0C",
+  "text": "ROCK / Reach Out Centre for Kids \u2014 Halton's Child & Youth Mental Health Lead Agency AND Lead Coordinating Agency for Coordinated Service Planning; seven sites, 24/7 crisis line, OAP Urgent Response Service, FASD clinic",
+  "bid": "X201"
+ },
+ {
+  "arm": "E0D",
+  "text": "ADAPT Halton \u2014 Outpatient addiction assessment/treatment agency (Concurrent Disorders) (kind: PROGRAM/PROVIDER; catchment: Halton Region; url: haltonadapt.org) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X202"
+ },
+ {
+  "arm": "E0D",
+  "text": "Mental Health + Addictions Alliance \u2014 Regional MH/addictions system-planning alliance (kind: PROVIDER; catchment: Mississauga Halton area; url: mha-alliance.org) [source flags: [RELEVANCE-ARGUABLE] planning body, not direct service]",
+  "bid": "X203"
+ },
+ {
+  "arm": "E0D",
+  "text": "Brain Injury Association of Peel and Halton (BIAPH) \u2014 Education, support groups, peer mentoring, caregiver relief for ABI survivors/families; $163,700 HRCIF grant 2026 (kind: PROVIDER; catchment: Peel and Halton; url: biaph.com)",
+  "bid": "X204"
+ },
+ {
+  "arm": "E0D",
+  "text": "Assistance for Children with Severe Disabilities (ACSD) \u2014 Central regional-office administered, same office as SSAH (kind: PROGRAM; catchment: MCCSS Central Region (covers Halton); url: ontario.ca/page/assistance-children-severe-disabilities-program)",
+  "bid": "X205"
+ },
+ {
+  "arm": "E0D",
+  "text": "Special Needs Planning Group \u2014 Trustee Support Program \u2014 Supports Henson Trust trustees with management/ODSP rules (kind: PROGRAM; catchment: Province-wide, NOT Halton-based (Stouffville); url: specialneedsplanning.ca/trustee-support-program/) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X206"
+ },
+ {
+  "arm": "E0D",
+  "text": "Autism Ontario French Language Services \u2014 French-language family support/events/resources for autism (kind: PROVIDER; catchment: Province-wide incl. Halton (explicitly not FLSA-restricted); url: autismontario.com/programs-services/french-language-services) [source flags: [WIDER-THAN-LOCAL] same parent org as #71]",
+  "bid": "X207"
+ },
+ {
+  "arm": "E0C",
+  "text": "Jigsaw (adult day programme)",
+  "bid": "X208"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington AAC \u2014 new Accessibility Award \u2014 New annual award in development, Fall 2025 target (kind: PROGRAM; catchment: Burlington; url: Burlington AAC Apr 2025 minutes) [source flags: [proposed]]",
+  "bid": "X209"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Region Paramedic Services \u2014 Regional paramedic service, parallel structure to Public Health (kind: PROVIDER; catchment: Halton Region (all 4 municipalities); url: via halton.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X210"
+ },
+ {
+  "arm": "E0D",
+  "text": "Georgetown Hospital Foundation \u2014 Institutional equipment funding across departments; no family-facing fund (kind: PROVIDER (institutional); catchment: Halton Hills (Georgetown); url: georgetownhospitalfoundation.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X211"
+ },
+ {
+  "arm": "E0D",
+  "text": "Oakville Trafalgar Memorial Hospital Foundation \u2014 Hospital equipment/capital funding only; no family-facing assistance fund (kind: PROVIDER (institutional); catchment: Oakville; url: oakvillehospitalfoundation.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X212"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington Accessible Recreation \u2014 Pool lifts, free support-person admission, hearing loop, equipment loans (kind: PROGRAM (suite); catchment: Burlington; url: burlington.ca/en/recreation/accessible-recreation.aspx)",
+  "bid": "X213"
+ },
+ {
+  "arm": "E0D",
+  "text": "Centre de services de sant\u00e9 Peel-Halton (CSSPH) \u2014 Historical francophone primary-health agency; no confirmed current activity (kind: PROVIDER; catchment: Peel + Halton \u2014 status likely defunct since ~2017; url: cliquezsante.ca/cssph) [source flags: [unconfirmed / likely defunct]]",
+  "bid": "X214"
+ },
+ {
+  "arm": "E0C",
+  "text": "Burlington $575 Low-Income Property Tax Reduction, gated on ODSP income support",
+  "bid": "X215"
+ },
+ {
+  "arm": "E0D",
+  "text": "MagnusCards (ActiVan / Library / Recreation decks) \u2014 Custom autism/cognitive-disability navigation-aid card decks (free app) (kind: PROVIDER (tool/partnership); catchment: Halton Hills; url: via haltonhills.ca ActiVan page)",
+  "bid": "X216"
+ },
+ {
+  "arm": "E0D",
+  "text": "Independent Living Halton (Deborah's Home & Attendant Outreach) \u2014 Supportive housing + attendant outreach for adults with physical disabilities (kind: PROVIDER; catchment: Oakville, Burlington, Halton Hills, Milton; url: independentlivinghalton.ca)",
+  "bid": "X217"
+ },
+ {
+  "arm": "E0C",
+  "text": "Karis Disability Services",
+  "bid": "X218"
+ },
+ {
+  "arm": "E0D",
+  "text": "Trillium Health Partners \u2014 Hospital network, regional referral partner (kind: PROVIDER; catchment: Peel/regional; url: thp.ca) [source flags: [WIDER-THAN-LOCAL] [RELEVANCE-ARGUABLE]]",
+  "bid": "X219"
+ },
+ {
+  "arm": "E0D",
+  "text": "CLEO / Steps to Justice \u2014 Publishes ODSP internal-review/appeal self-help guides (kind: PROVIDER; catchment: Province-wide; url: cleo.on.ca; stepstojustice.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X220"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Community Services Directory (hipinfo.ca) \u2014 Local 211-style directory; HCLS's own catch-all referral (kind: INTAKE; catchment: Halton; url: hipinfo.ca) [source flags: [operator not fully confirmed]]",
+  "bid": "X221"
+ },
+ {
+  "arm": "E0D",
+  "text": "Accessible Parking Permits \u2014 Burlington (enforcement only) \u2014 Town enforces provincial permit misuse only, does not issue (kind: INTAKE; catchment: Burlington; url: burlington.ca/.../accessible-parking-permits.aspx)",
+  "bid": "X222"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Renovates / home accessibility modification funding \u2014 No halton.ca page, PDF, or program found under this or an equivalent name (related to HARP, #25) (kind: UNRESOLVED / apparent absence; catchment: \u2014; url: \u2014) [source flags: [UNRESOLVED]]",
+  "bid": "X223"
+ },
+ {
+  "arm": "E0C",
+  "text": "Central Registry",
+  "bid": "X224"
+ },
+ {
+  "arm": "E0D",
+  "text": "Community Living Ontario (incl. Estate Planning Guide) \u2014 Provincial advocacy for intellectual disability; publishes a free estate-planning guide (kind: PROVIDER/ADVOCACY; catchment: Province-wide (umbrella of 128 local assoc's incl. Oakville/Burlington/North Halton); url: communitylivingontario.ca) [source flags: [WIDER-THAN-LOCAL] parent umbrella of B4/B5/B6, not itself one of those bodies]",
+  "bid": "X225"
+ },
+ {
+  "arm": "E0D",
+  "text": "Own-PSW accommodation (Milton recreation) \u2014 Participants may bring their own PSW at no extra cost (kind: PROGRAM; catchment: Milton; url: same as #63)",
+  "bid": "X226"
+ },
+ {
+  "arm": "E0C",
+  "text": "Windrow / snow clearing, all four (Oakville priority registration; Burlington 50% cut; Milton $69; Halton Hills \u2192 Links2Care)",
+  "bid": "X227"
+ },
+ {
+  "arm": "E0D",
+  "text": "Sensory Kits (Milton) \u2014 Free on-site loan of sensory equipment (kind: PROGRAM; catchment: Milton (3 facilities); url: same as #63)",
+  "bid": "X228"
+ },
+ {
+  "arm": "E0D",
+  "text": "Monarch House \u2014 Speech/language/communication clinic (autism-focused chain) (kind: PROVIDER; catchment: Multi-location incl. Halton-area; url: monarchhouse.ca (unverified)) [source flags: [unverified]]",
+  "bid": "X229"
+ },
+ {
+  "arm": "E0D",
+  "text": "Centre for Diverse Learners \u2013 Halton \u2014 LD advocacy, tutoring, assistive tech, IEP advice (kind: PROVIDER; catchment: Halton; url: diverselearners.ca)",
+  "bid": "X230"
+ },
+ {
+  "arm": "E0D",
+  "text": "ODSP application support (via Halton OW case managers) \u2014 Halton does not deliver ODSP itself; OW case managers hand out application packages (kind: INTAKE; catchment: Halton Region; url: halton.ca/.../ontario-works/odsp)",
+  "bid": "X231"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Caregiver Organization (OCO) \u2014 24/7 caregiver helpline, peer-support referrals (kind: INTAKE; catchment: Province-wide; url: ontariocaregiver.ca) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X232"
+ },
+ {
+  "arm": "E0D",
+  "text": "Connection In Action \u2014 Seniors social-isolation befriending program; 55+ gated, not disability-specific (kind: PROGRAM (borderline); catchment: Halton Region; url: connectioninaction.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X233"
+ },
+ {
+  "arm": "E0D",
+  "text": "CNIB free travel \u2014 Oakville Transit \u2014 Free conventional-bus travel for CNIB cardholders (kind: PROGRAM; catchment: Oakville; url: oakvilletransit.ca/fares/)",
+  "bid": "X234"
+ },
+ {
+  "arm": "E0D",
+  "text": "1:1 Inclusion Support for pre-registered programs (Halton Hills) \u2014 Accessibility/support-needs noting at registration for any program (kind: PROGRAM; catchment: Halton Hills; url: haltonhills.ca/.../inclusion-and-accessibility-in-recreation)",
+  "bid": "X235"
+ },
+ {
+  "arm": "E0D",
+  "text": "Canadian Cancer Society volunteer driving \u2014 Volunteer driver program (not disability-specific; medical-appointment transport) (kind: PROGRAM; catchment: Burlington/Milton/Oakville; url: via halton.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X236"
+ },
+ {
+  "arm": "E0C",
+  "text": "Milton Transit 100% SPLIT top-up (Milton matches the regional subsidy; eligible riders pay nothing)",
+  "bid": "X237"
+ },
+ {
+  "arm": "E0D",
+  "text": "Jennifer Ashleigh Children's Charity \u2014 Cash/reimbursement for children in medical crisis/permanent disability (kind: PROGRAM; catchment: Ontario-wide; url: jenash.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X238"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton District School Board \u2014 Special Education Services \u2014 IEPs, IPRC, SEAC, exceptionality identification; no standalone \"turning 18\" transition guide found (kind: PROGRAM/INTAKE; catchment: HDSB catchment (all 4 towns); url: hdsb.ca/our-board/departments/special-education-services/)",
+  "bid": "X239"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Region Community Investment Fund (HRCIF) \u2014 Multi-year grants to non-profits; 2026 disability grantees incl. Best Buddies Canada ($20K), BIAPH ($163,700), CLB+CLNH ($379,092), Kerry's Place ($134,098) (kind: PROVIDER (funding intake); catchment: Halton Region; url: halton.ca/for-business/halton-region-community-investment-fund-hrcif)",
+  "bid": "X240"
+ },
+ {
+  "arm": "E0D",
+  "text": "Short Stay Respite (Ontario Health\u2013funded) \u2014 Out-of-home overnight/multi-day respite at Oakville Senior Citizens Residence (kind: PROGRAM; catchment: S. Etobicoke, Mississauga, Oakville, Georgetown, Milton, Halton Hills; url: centralregistry.ca/short-stay-respite)",
+  "bid": "X241"
+ },
+ {
+  "arm": "E0D",
+  "text": "Milton Community Resource Centre (MCRC) \u2014 Early learning/child care, parent support, \"Inclusion for Special Needs\" (kind: PROVIDER; catchment: Milton and surrounding Halton; url: mcrc.on.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X242"
+ },
+ {
+  "arm": "E0C",
+  "text": "ErinoakKids SmartStart Hub and Family Support Fund (\u2264$3,000 equipment)",
+  "bid": "X243"
+ },
+ {
+  "arm": "E0D",
+  "text": "Project Autism Canada \u2014 Autism advocacy org; runs Super Ability Crew (#226) and HYDAC (#227) (kind: PROVIDER; catchment: Halton; url: projectautismcanada.com)",
+  "bid": "X244"
+ },
+ {
+  "arm": "E0D",
+  "text": "Legal Aid Ontario \u2014 Province-wide legal aid; does not itself list guardianship/POA/trusts among HCLS's services (kind: PROVIDER; catchment: Province-wide (designates/funds HCLS); url: legalaid.on.ca) [source flags: [WIDER-THAN-LOCAL] funds B10 but is not run by it]",
+  "bid": "X245"
+ },
+ {
+  "arm": "E0D",
+  "text": "President's Choice Children's Charity \u2014 Cash grants for equipment, home accessibility, respite, therapy, accessible vehicles (kind: PROGRAM; catchment: Canada-wide, age-capped 0-18; url: pc.ca/charity) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X246"
+ },
+ {
+  "arm": "E0D",
+  "text": "Landlord and Tenant Board (LTB) \u2014 Tenant/landlord dispute tribunal; HCLS duty counsel appears here but LTB itself is not run by HCLS (kind: PROGRAM; catchment: Province-wide (hearings currently virtual); url: tribunalsontario.ca/ltb/) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X247"
+ },
+ {
+  "arm": "E0D",
+  "text": "Aqua Fitness for People with Special Needs (Halton Hills) \u2014 Adapted aqua-fitness group program (kind: PROGRAM; catchment: Halton Hills; url: same as #53)",
+  "bid": "X248"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Works Adults (OWA) dental / adult ODSP dental \u2014 Urgent-only dental for OW recipients; adult-ODSP-specific naming not verbatim-confirmed (kind: PROGRAM; catchment: Halton Region, adults 18-64; url: same as #17)",
+  "bid": "X249"
+ },
+ {
+  "arm": "E0C",
+  "text": "COAST Halton 24/7 crisis line (1-877-825-9011) for 16+, and ROCK's 24/7 line (905-878-9785) for under-18s",
+  "bid": "X250"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Food Connect (OW Food Security Program) \u2014 Free food-package delivery for OW clients; not disability-specific (kind: PROGRAM; catchment: Halton Region; url: halton.ca/.../ontario-works-food-security-program) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X251"
+ },
+ {
+  "arm": "E0D",
+  "text": "Canadian ADHD Coaches Association \u2014 Online directory of Canadian ADHD coaches (kind: INTAKE (directory); catchment: National; url: adhdcoaches.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X252"
+ },
+ {
+  "arm": "E0D",
+  "text": "Kiwanis Club of Georgetown \u2014 Community/youth support; only Halton Kiwanis chapter found (kind: PROGRAM/PROVIDER; catchment: Halton Hills (Georgetown); url: kiwanisclubofgeorgetown.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X253"
+ },
+ {
+  "arm": "E0D",
+  "text": "Assistive Devices Program (ADP) authorizers/vendors \u2014 No single named delivery agent; named examples unconfirmed via direct site fetch (kind: PROVIDER (multi-vendor); catchment: Halton (Oakville/Burlington listings); url: mississaugahaltonhealthline.ca; hnhbhealthline.ca) [source flags: [unconfirmed]]",
+  "bid": "X254"
+ },
+ {
+  "arm": "E0C",
+  "text": "Burlington rec fee assistance widened to LICO+25% with two-year approvals (enhanced 2025, publicised March 2026)",
+  "bid": "X255"
+ },
+ {
+  "arm": "E0D",
+  "text": "Employment Halton / Employment Programs and Supports \u2014 Vocational/cognitive assessments, CBT, accessible Employment Resource Centre (adjustable workstations, ZoomText) (kind: PROGRAM; catchment: Halton Region; url: halton.ca/.../employment-programs-and-supports ; haltonjobs.ca)",
+  "bid": "X256"
+ },
+ {
+  "arm": "E0D",
+  "text": "Autistic Self Advocacy Network (ASAN) \u2014 Autistic self-advocacy org (kind: PROVIDER; catchment: International/national; url: autisticadvocacy.org) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X257"
+ },
+ {
+  "arm": "E0D",
+  "text": "Learning Disabilities Association of Halton (LDAH) \u2014 Advocacy/education/services for learning disabilities; richest snowball source (kind: PROVIDER/advocacy; catchment: Halton Region; url: ldahalton.ca)",
+  "bid": "X258"
+ },
+ {
+  "arm": "E0D",
+  "text": "Acclaim Health \u2014 Home care provider; hosts Connected Care Halton + Connection In Action links (kind: PROVIDER; catchment: Halton; url: acclaimhealth.ca)",
+  "bid": "X259"
+ },
+ {
+  "arm": "E0D",
+  "text": "Camp Kennebec \u2014 Non-competitive inclusive summer residence camp (kind: PROGRAM; catchment: Ontario (serves Halton families); url: campkennebec.com (unverified)) [source flags: [WIDER-THAN-LOCAL] [unverified]]",
+  "bid": "X260"
+ },
+ {
+  "arm": "E0D",
+  "text": "Supported Independent Living (SIL) \u2014 Community Living orgs' independent-living support programs (kind: PROGRAM; catchment: Burlington/Oakville/Halton Hills+Milton (per CL org); url: clburlington.ca; oakcl.org)",
+  "bid": "X261"
+ },
+ {
+  "arm": "E0D",
+  "text": "Ontario Health atHome \u2014 Mississauga Halton region \u2014 Home & community care coordination, LTC placement (kind: PROVIDER/INTAKE; catchment: Oakville, Milton, Halton Hills; url: ontariohealthathome.ca/region/mississauga-halton)",
+  "bid": "X262"
+ },
+ {
+  "arm": "E0D",
+  "text": "The Job Centre \u2014 Disability-related employment supports and devices funding (kind: PROVIDER; catchment: Burlington, Oakville, Mississauga, Brampton, Milton; url: thejob-centre.ca)",
+  "bid": "X263"
+ },
+ {
+  "arm": "E0D",
+  "text": "FeedHalton \u2014 Centralized food-bank distribution hub; general food security, not disability-targeted (kind: PROVIDER (backbone); catchment: Halton Region; url: feedhalton.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X264"
+ },
+ {
+  "arm": "E0D",
+  "text": "Emergency Shelters (Lighthouse Shelter, Wesley Urban Ministries) \u2014 Emergency shelter beds; disability accommodation not stated (kind: PROVIDER; catchment: Oakville / region-wide intake; url: halton.ca/.../shelters-(family-individual)) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X265"
+ },
+ {
+  "arm": "E0D",
+  "text": "Optimist Club of Burlington \u2014 Youth award, oratorical scholarships (kind: PROGRAM/PROVIDER; catchment: Burlington; url: optimistclubofburlington.com) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X266"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington Ontario Health Team (Burlington OHT) \u2014 OHT anchored by Joseph Brant Hospital, separate from CCHOHT (kind: PROVIDER; catchment: Burlington + surrounding; url: burlingtonoht.ca)",
+  "bid": "X267"
+ },
+ {
+  "arm": "E0C",
+  "text": "Bob Rumball Milton",
+  "bid": "X268"
+ },
+ {
+  "arm": "E0C",
+  "text": "Acclaim Health",
+  "bid": "X269"
+ },
+ {
+  "arm": "E0D",
+  "text": "Holland Bloorview Family Resource Centre \u2014 Info/referral/workshop centre for families of kids with disabilities (kind: PROVIDER; catchment: Province-wide, incl. Halton; url: hollandbloorview.ca/.../family-resource-centre) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X270"
+ },
+ {
+  "arm": "E0D",
+  "text": "Burlington AAC \u2014 2026 working groups (electronic resource repository, Accessible Trick-or-Treat) \u2014 New 2026 initiatives: disability resource repository, accessible trick-or-treat event (kind: PROGRAM; catchment: Burlington; url: Burlington AAC Jan 8 2026 minutes) [source flags: [proposed/in development]]",
+  "bid": "X271"
+ },
+ {
+  "arm": "E0D",
+  "text": "Geneva Centre for Autism \u2014 Autism resource/service org (kind: PROVIDER; catchment: GTA (Toronto); url: autism.net) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X272"
+ },
+ {
+  "arm": "E0D",
+  "text": "OAP \u2014 Caregiver-Mediated Early Years Program (CMEYP) \u2014 No single confirmed regional lead; delivered locally by Woodview + ROCK (kind: PROGRAM; catchment: Halton; url: via Woodview/ROCK)",
+  "bid": "X273"
+ },
+ {
+  "arm": "E0D",
+  "text": "Special Services at Home (SSAH) \u2014 Central regional-office administered; no dedicated Halton agency confirmed (kind: PROGRAM; catchment: MCCSS Central Region (covers Halton); url: ontario.ca/page/special-services-home)",
+  "bid": "X274"
+ },
+ {
+  "arm": "E0D",
+  "text": "ODSP Regional Office (MCCSS, Burlington) \u2014 Physical ODSP office serving Halton; province's own locator tool unreachable to confirm sole-office status (kind: INTAKE; catchment: Halton Region; url: ontario.ca/page/ontario-disability-support-program)",
+  "bid": "X275"
+ },
+ {
+  "arm": "E0D",
+  "text": "Stride (Support House partner listing) \u2014 Mental-health/community support agency \u2014 same org as #91 (kind: PROVIDER; catchment: Halton (Oakville-based); url: stride.on.ca) [source flags: duplicate reference to #91, do not double-count]",
+  "bid": "X276"
+ },
+ {
+  "arm": "E0D",
+  "text": "Milton Access+ \u2014 rural hamlet schedules \u2014 Specialized transit extends to rural hamlets even though conventional transit does not (kind: PROGRAM; catchment: Rural Milton (Campbellville, Brookville, Moffat); url: milton.ca PDF)",
+  "bid": "X277"
+ },
+ {
+  "arm": "E0D",
+  "text": "Canadian Red Cross volunteer driving pool \u2014 Volunteer driver program (kind: PROGRAM; catchment: Halton (general); url: via halton.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X278"
+ },
+ {
+  "arm": "E0D",
+  "text": "CMHA Halton Region (incl. Dual Diagnosis Case Management Program) \u2014 Case management for adults w/ developmental disorder + mental-health concerns; DSO application help (kind: PROVIDER; catchment: Halton Region (Oakville, Milton offices); url: halton.cmha.ca)",
+  "bid": "X279"
+ },
+ {
+  "arm": "E0D",
+  "text": "Milton District Hospital Foundation \u2014 Equipment fund + palliative renovation; no family-facing fund (kind: PROVIDER (institutional); catchment: Milton; url: mdhf.ca) [source flags: [RELEVANCE-ARGUABLE]]",
+  "bid": "X280"
+ },
+ {
+  "arm": "E0D",
+  "text": "Disability Justice Network of Ontario \u2014 \"Assistive Devices Library\" \u2014 Equipment lending program (kind: PROVIDER; catchment: Hamilton-based; nearest equipment-loan hit in every Halton search, NOT itself in Halton; url: not independently verified) [source flags: [RELEVANCE-ARGUABLE] [unverified]]",
+  "bid": "X281"
+ },
+ {
+  "arm": "E0C",
+  "text": "The Darling Home for Kids",
+  "bid": "X282"
+ },
+ {
+  "arm": "E0D",
+  "text": "Children's Developmental Services \u2014 Family and Community Behavioural Services \u2014 Behavioural support for developmental disability (excludes autism) (kind: PROGRAM; catchment: Halton Region, ages 2-21; url: same as #8)",
+  "bid": "X283"
+ },
+ {
+  "arm": "E0D",
+  "text": "Halton Resource Directory (PDF, hosted by CLB) \u2014 General 211-style Halton disability/community resource directory (kind: PROGRAM (directory doc); catchment: Halton; url: clburlington.ca/images/Halton-Resource-Directory.pdf)",
+  "bid": "X284"
+ },
+ {
+  "arm": "E0D",
+  "text": "Sweatman Law Professional Corporation \u2014 Henson trusts, guardianship applications, POA, dependant support (kind: PROVIDER; catchment: Oakville, Georgetown offices; url: sweatmanlaw.com/special-needs-planning/)",
+  "bid": "X285"
+ },
+ {
+  "arm": "E0D",
+  "text": "Noah's Clubhouse \u2014 Family Funding \u2014 $700 toward therapy only (kind: PROGRAM; catchment: Ontario-wide, CP diagnosis under 18; url: noahsclubhouse.org/funding) [source flags: [WIDER-THAN-LOCAL]]",
+  "bid": "X286"
+ }
+]
