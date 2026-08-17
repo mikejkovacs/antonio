@@ -10,9 +10,9 @@ spine** so the system can always tell where a family is, or ask, (3) **12 servic
 bar** — the six covered today plus Ottawa, Durham, Waterloo, London, Niagara and Windsor, **76.1% of
 Ontario's municipal population**, (4) the **refresh method DEFINED** in runbook §8.
 
-**Session sequence:** **E0 → E0b → E0c → E0d → S1 *(all done; S1's gate is pending owner go-ahead)*
-→ W0 (retro the six covered) → W1 (Ottawa · Durham · Waterloo · London · Niagara) → W2 (Windsor) →
-E2 (refresh method).**
+**Session sequence:** **E0 → E0b → E0c → E0d → S1 *(all done, shipped + live)* → W0 (retro the six
+covered) → W1 (Ottawa · Durham · Waterloo · London · Niagara) → W2 (Windsor) → E2 (refresh
+method).**
 
 **The 41-area sprint is retired.** `notes/ontario_wave_manifest.md` keeps the full 47-area partition as
 reference — the ordering work is sound and the areas beyond scope may be picked up later on measured demand
@@ -757,7 +757,7 @@ as a positive one and must not be reported as a failure.
 
 ---
 
-## SESSION S1 — The municipality spine ✅ DONE (2026-08-17) — **GATE PASSED, NOT YET PUSHED**
+## SESSION S1 — The municipality spine ✅ DONE (2026-08-17) — **SHIPPED + LIVE**
 
 ### The gate — two runs, $14.66 against a $10–13 estimate
 
@@ -971,7 +971,26 @@ back). Suite 49 → 51.
 4. **The ambiguous-ask branch is implemented but unexercised by a real token** — `excluded_ambiguous`
    is empty, and stays empty across all 12 in-scope areas. In practice the ask fires from a fuzzy
    tie, which the fixtures do cover. W1's first genuine collision is its first live test.
-5. **The projected fixture gained two columns** (`upper_tier`, `former_municipalities_mmah`) and its
+5. **A PLAN ASSUMPTION WAS REFUTED, and it is the most important thing S1 produced.** Decision 4
+   assumed dropping a subdivision name is safe because the model would then ask. **Measured, it
+   does not ask — it guesses from training knowledge.** Test 51 named TransHelp with no Peel slice
+   attached. Fixed at the GROUNDING layer (prompt v0.9.4: both enumerations lead with `program`,
+   plus a fifth pre-send scan), **not** by re-admitting names — the failure is identical for names
+   that were never aliases and for all 380 uncovered municipalities, so the alias list cannot bound
+   it. ⚠ **The fix is measured on ONE scenario.** W0 should treat "does the grounding scan hold
+   across covered and uncovered areas?" as an open question, not a settled one.
+6. **The relief valve's stopping rule is mechanical now** — `check_reachability()` in
+   `build_locale_matcher.py` fails the build if any covered municipality is unreachable, or is
+   reachable only by a qualified form without a declared reason. Today: {King, Tiny, Tay, Essa}.
+   **It will trip on Ajax in W1** — that is a decision W1 must make, not a bug.
+7. **Two test-51 assertions are deliberately RED** (a regex under-match, and one that now
+   contradicts prompt v0.9.4). Pay them down in a session that is not grading itself — E0b's
+   precedent. Same author wrote the prompt and the assertion; a reviewer should check the
+   goalposts did not move.
+8. **Gate spend ran 13% over** ($14.66 vs $10–13) — the overrun was discovery, not estimation
+   error. **The plan's ~$10/wave figure assumes a wave finds nothing real.** S1 found one thing
+   and it cost $5.60 to fix and re-gate.
+9. **The projected fixture gained two columns** (`upper_tier`, `former_municipalities_mmah`) and its
    former-name derivation was fixed in four ways — the 2001 Hamilton amalgamation resolved to
    nothing, renamed survivors dead-ended, containment was tested one way only, and dissolved
    regions were being emitted as place names. 26 names were being dropped on the floor.

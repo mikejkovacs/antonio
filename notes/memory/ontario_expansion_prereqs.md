@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 all DONE; S1 shipped the province-wide municipality spine and MEASURED zero live locale tokens lost across the whole remaining arc. Next: W0 (retro the six covered) then W1. Plan: notes/ontario_expansion_plan.md."
+description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 all DONE and LIVE; S1 shipped the province-wide municipality spine and MEASURED zero live locale tokens lost across the whole remaining arc. Next: W0 (retro the six covered) then W1. Plan: notes/ontario_expansion_plan.md."
 metadata:
   node_type: memory
   type: project
@@ -216,3 +216,26 @@ the difference is grammatical position, not spelling.
 Durham is covered (126,666 people reachable only as "Town of Ajax"). Fix it with a declared
 exemption at onboarding — **not** by changing the constant, which would re-admit bare
 king/tiny/tay/essa as a side effect and needs its own gate.
+
+
+## The S1 gate refuted a plan assumption — read this before dropping any place name again
+
+**Decision 4 assumed a dropped name yields a clean "I don't know, which city?". It does not.**
+Golden test 51 put a family in Bramalea with no slice attached; the model named **TransHelp**, a
+Peel slice-only row it could not see, from its own training knowledge. It was RIGHT — which is the
+problem, because nothing separates the times recall is right from the times it is not.
+
+**The fix is at the GROUNDING layer, never the alias list.** The first instinct — re-admit the
+well-known dropped names — has no stopping rule: "the model knows this name" is most of the 187,
+and it is the judgement call decision 4 exists to eliminate. The failure is identical for names
+that were never aliases ("the Beaches") and for all 380 uncovered municipalities. Prompt **v0.9.4**:
+grounding rule 7's two enumerations now lead with `program` (a program was on neither list — the
+model went through the hole, not around the rule), plus a **fifth pre-send scan** in the proven
+scan-and-delete shape. ⚠ **Measured on ONE scenario** — treat as unsettled.
+
+**Relief-valve stopping rule = a query, not a judgement.** `check_reachability()` fails the matcher
+build if a covered municipality is unreachable, or reachable only by a qualified form without a
+declared reason. Today {King, Tiny, Tay, Essa}. **Trips on Ajax at W1.**
+
+**Gate spend $14.66 vs a $10–13 estimate** — the overrun was discovery. The plan's ~$10/wave
+assumes a wave finds nothing real.
