@@ -301,6 +301,11 @@ function joinPlaces(parts: string[]): string {
 }
 
 const PREAMBLE = "[Location note — from the system, not from the family. ";
+const NO_LOCAL_NAMING =
+  "No slice is attached for that place, so you hold NO local data for it: name no local " +
+  "program, organization, office, phone number or address for it, including one you recall " +
+  "from general knowledge. Naming the place to ASK about it is right; naming its programs is not. ";
+
 const ANSWER_FIRST =
   "Answer the federal and provincial question fully FIRST, then ask this in the same message.]";
 
@@ -329,6 +334,7 @@ export function detectLocale(turns: ConversationTurn[]): LocaleResult {
           `"${ambiguous[0]}" names more than one place in Ontario: ` +
           `${joinPlaces(placeList([ambiguous[0]]))}. Ask which one they mean by NAMING the places, ` +
           `never by asking which region they are in. ` +
+          NO_LOCAL_NAMING +
           ANSWER_FIRST,
       };
     }
@@ -366,6 +372,7 @@ export function detectLocale(turns: ConversationTurn[]): LocaleResult {
         `"${hit.wrote}" is not a place name we recognise, but it is close to ` +
         `${named}. This may be a speech-to-text mangling. ASK whether that is what they ` +
         `meant — do not assume it. ` +
+        NO_LOCAL_NAMING +
         ANSWER_FIRST,
     };
   }

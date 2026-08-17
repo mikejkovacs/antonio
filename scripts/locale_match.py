@@ -171,6 +171,11 @@ def _best_fuzzy(text: str):
 # ── the signal ──────────────────────────────────────────────────────────────────────
 
 PREAMBLE = "[Location note — from the system, not from the family. "
+NO_LOCAL_NAMING = ("No slice is attached for that place, so you hold NO local data for it: "
+                   "name no local program, organization, office, phone number or address for "
+                   "it, including one you recall from general knowledge. Naming the place to "
+                   "ASK about it is right; naming its programs is not. ")
+
 ANSWER_FIRST = ("Answer the federal and provincial question fully FIRST, then ask this in "
                 "the same message.]")
 
@@ -209,6 +214,7 @@ def detect_locale(turns: list) -> dict:
                 + f'"{ambiguous[0]}" names more than one place in Ontario: '
                 + f'{_join(_place_list([ambiguous[0]]))}. Ask which one they mean by NAMING '
                 + "the places, never by asking which region they are in. "
+                + NO_LOCAL_NAMING
                 + ANSWER_FIRST)}
 
         unserved = [t for t in named if t not in a["tokens"]]
@@ -236,6 +242,7 @@ def detect_locale(turns: list) -> dict:
             + f'"{hit["wrote"]}" is not a place name we recognise, but it is close to '
             + f"{named}. This may be a speech-to-text mangling. ASK whether that is what "
             + "they meant — do not assume it. "
+            + NO_LOCAL_NAMING
             + ANSWER_FIRST)}
 
     return {"areas": areas, "signal": None}
