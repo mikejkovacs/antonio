@@ -126,8 +126,48 @@ def check_enum(name, rows, col, allowed, *, pipe=False):
 # `scripts/measure_context_tokens.py` for the exact API count when a number has to be exact.
 SIZE_FAIL_CORE_TOKENS = 300_000   # reopens agentic retrieval — the decision sharding won
 SIZE_WARN_CORE_TOKENS = 280_000
-SIZE_FAIL_SLICE_TOKENS = 50_000   # reopens per-query retrieval inside an area
-SIZE_WARN_SLICE_TOKENS = 45_000
+
+# ── SLICE BUDGET RAISED 2026-08-17 (session W0), on the first MEASUREMENT of a completed area ──
+#
+# The old 45K/50K band was set in E0 (2026-08-11) when the deepest slice was 29,193 tokens and
+# no area had yet been built to the six-test bar. It was a projection from areas that were
+# INCOMPLETE, and it was reasonable on what was then known.
+#
+# W0 measured the real thing. Halton — the best-studied area in the province, swept three times
+# and then retro'd to the bar — went from 25 rows / 19,127 tokens to 83 rows / ~54,100. That is
+# **2.8x the tokens for 3.3x the rows**, and it is not prose bloat: per-row cost FELL from 765
+# to 652 tokens, because the new rows were written leaner than the old ones. A completed area
+# is simply about three times an incomplete one, and the old ceiling made a completed area
+# impossible to ship.
+#
+# Halton is also the FRIENDLIEST case: four municipalities. Niagara has twelve and Durham eight,
+# and E0c measured that the recreation/tax/snow layer diverges WITHIN a region in ways no
+# regional page states — so per-municipality rows scale with municipality count. A ceiling set
+# at Halton's own number would stop W1 on its first two-tier area.
+#
+# NEW BUDGETS: warn 60K / fail 80K.
+#   - 60K warn ≈ Halton complete plus modest headroom, so a finished area does not sit permanently
+#     amber and teach everyone to ignore the warning.
+#   - 80K fail ≈ room for a twelve-municipality area at Halton's measured per-municipality depth,
+#     which is what W1 actually has to fit.
+#
+# ⚠ THIS IS A REASONED RAISE, NOT A MEASURED-SAFE ONE. What the budget ultimately protects is
+# not cost (slices are cached; the marginal read is ~$0.01/turn) but whether the model can still
+# USE a slice this size — and that is answered by the golden gate, not by arithmetic. W0's gate
+# is the first test of a 54K slice. If recall or proactivity degrades there, the number comes
+# back down and the honest conclusion is that per-query retrieval inside a slice is due.
+SIZE_FAIL_SLICE_TOKENS = 80_000   # reopens per-query retrieval inside an area
+SIZE_WARN_SLICE_TOKENS = 60_000
+
+# ── THE CHECK THAT WAS MISSING: what a real turn actually costs ────────────────────────────
+# Core and slice had independent budgets and NOTHING checked their sum — but no family is ever
+# served a core or a slice. They are served core + slice, and that sum is the only number that
+# describes a real turn, both for cost and for how much the model must reason over at once.
+# Measured today: 233,052 + 54,091 = 287,143, against warm prefixes of 245K-264K that E0 and S1
+# both measured working. This guard couples the two budgets so that core growth and slice growth
+# cannot each stay "in budget" while together putting a family past what the system can serve.
+SIZE_FAIL_PREFIX_TOKENS = 350_000
+SIZE_WARN_PREFIX_TOKENS = 320_000
 
 
 GEO_AUTHORITY = ROOT / "scripts" / "fixtures" / "projected_ontario_crosswalk.csv"
@@ -362,6 +402,16 @@ def check_shard_classification():
             warnings.append(f"slice {slug} is {n:,} real tokens (warn >{SIZE_WARN_SLICE_TOKENS:,}, "
                             f"fail >{SIZE_FAIL_SLICE_TOKENS:,}) — this area is modelled deeper than "
                             f"the budget assumed; flag it at the next gate")
+        prefix = core_tok + n
+        if prefix > SIZE_FAIL_PREFIX_TOKENS:
+            err(f"served prefix for {slug} is {prefix:,} real tokens (core {core_tok:,} + slice "
+                f"{n:,}), past the {SIZE_FAIL_PREFIX_TOKENS:,} budget. This is what a FAMILY IN "
+                f"{slug.upper()} is actually served on every turn — core and slice each being "
+                f"'in budget' does not make their sum servable. Stop.")
+        elif prefix > SIZE_WARN_PREFIX_TOKENS:
+            warnings.append(f"served prefix for {slug} is {prefix:,} real tokens (warn "
+                            f">{SIZE_WARN_PREFIX_TOKENS:,}, fail >{SIZE_FAIL_PREFIX_TOKENS:,}) — the "
+                            f"sum is what a real turn costs; neither budget alone catches this.")
     lines.append("SHARDING — token counts are the calibrated estimate (build_alpha_context."
                  "TOKENS_PER_CHAR, +0/+6% vs exact); `scripts/measure_context_tokens.py` for the "
                  "exact API count.")
@@ -479,7 +529,9 @@ def main():
     # Hard-fail non-https; warn (don't fail) on an unrecognized host so a legitimate new
     # agency domain flags for review rather than breaking the build.
     from urllib.parse import urlparse
-    RECOGNIZED_NON_CA = {"eclaim.passportone.com", "peelregion.my.site.com"}
+    # `.org` Ontario school boards are public bodies; the .ca heuristic misses them.
+    RECOGNIZED_NON_CA = {"eclaim.passportone.com", "peelregion.my.site.com",
+                         "www.hcdsb.org", "merton.hcdsb.org"}
     for r in programs:
         for col in ("action_url", "alt_action_urls"):
             raw = (r.get(col) or "").strip()

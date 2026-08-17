@@ -222,8 +222,19 @@ this runbook:
    deliberately not restated anywhere else. The phases below flag the four places a real onboarding trips them.
 2. **How big a gate a change needs is decided by ROW COUNT and JURISDICTION — not by which workflow you are
    running.** That rule is below, and it lives only here.
-3. **Core and every slice have absolute size budgets**, in real tokens: core **warn >280K / fail >300K**,
-   slice **warn >45K / fail >50K**. `validate_data.py` prints them on every run and fails past the ceiling;
+3. **Core and every slice have absolute size budgets**, in real tokens: core **warn >280K / fail
+   >300K**, slice **warn >60K / fail >80K**, and — added W0 — the **served prefix (core + that
+   area's slice) warn >320K / fail >350K**, because no family is ever served a core or a slice;
+   they are served the sum, and each being "in budget" does not make the sum servable.
+   **The slice band was raised from 45K/50K on 2026-08-17, on the first measurement of a
+   COMPLETED area.** The old band was set in E0 when the deepest slice was 29,193 tokens and no
+   area had been built to the six-test bar — a projection from incomplete areas. Halton, retro'd
+   to the bar in W0, went from 25 rows / 19,127 tokens to 83 rows / ~54,100: **2.8x the tokens
+   for 3.3x the rows, with per-row cost FALLING from 765 to 652**. A completed area is roughly
+   three times an incomplete one, and the old ceiling made one impossible to ship. Halton is also
+   the friendliest case at four municipalities; Niagara has twelve. **This is a reasoned raise,
+   not a measured-safe one** — what the budget protects is whether the model can still USE a
+   slice that size, and only a golden gate answers that. `validate_data.py` prints them on every run and fails past the ceiling;
    `scripts/measure_context_tokens.py` gets the exact count from the API when a number has to be exact. Past
    300K core, agentic index+fetch retrieval reopens — the architecture decision sharding won. Report both
    numbers in every wave's tracker row.

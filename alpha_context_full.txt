@@ -1422,7 +1422,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (176 rows)
+# programs (184 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -6459,6 +6459,216 @@ PROGRAMS
   last_verified_date: 2026-08-17
   confidence: medium
   notes: Oakville: Coronation Park, 1426 Lakeshore Rd W, completed mid-June 2025. Burlington: Nelson Park and Millcroft Park, per the city's Accessibility Progress Report Update 2024. These are two independent municipal installations, NOT a Halton-wide programme — each municipality adds boards during playground renewal. Milton and Halton Hills are UNRESOLVED, not absent: the W0 verifier's WebSearch quota was exhausted before they got equal depth, and haltonhills.ca needs a JS-capable browser, so a fetch-only recheck there risks a false absence. Verified 2026-08-17 (W0).
+
+--- prog_halton_conventional_transit_disability_fares (Disability fare concessions on conventional transit (Milton and Oakville))
+  program_id: prog_halton_conventional_transit_disability_fares
+  name: Disability fare concessions on conventional transit (Milton and Oakville)
+  short_name: Halton Transit Disability Fares
+  plain_language_summary: Two of Halton's four municipalities let people with certain disabilities ride the regular bus free, and they are not the same offer. Milton Transit: anyone with a CNIB card and ID rides free — no application, just show the card. Oakville Transit: the same CNIB rule, PLUS a support person travels free with someone who has an identified medical need for support, on regular buses as well as care-A-van. Burlington's current fares page carries no disability concession at all, and Halton Hills has no conventional transit of its own — its answer is ActiVan, which is a different kind of service.
+  jurisdiction: local_on
+  serves_municipalities: Milton|Oakville
+  administering_tier: city
+  administering_body: Milton Transit / Oakville Transit
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|any
+  diagnosis_gate_notes: Milton: a CNIB card and ID, no means test, no application. Oakville: the CNIB rule, plus a support person free where there is an identified medical requirement for support — the bar for what counts as that requirement is not published.
+  typical_annual_value_notes: Free fare; no cap, no renewal.
+  application_lifecycle: one_time
+  overview_url: https://www.milton.ca/en/living-in-milton/fares-and-passes.aspx
+  eligibility_url: https://www.oakvilletransit.ca/fares/
+  contact_url: https://www.oakvilletransit.ca/fares/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: W0 2026-08-17. Deliberately scoped to Milton and Oakville because the other two are genuine negatives, checked: Burlington's 2026-01-01 fares page and its Transit Fare Study FAQ list only child/senior/youth/U-Pass/SPLIT concessions with no CNIB or support-person line (a 2015 by-law PDF could not be parsed, so that is inconclusive rather than proof); Halton Hills runs no independent conventional transit, only a Milton Transit partnership along the Steeles corridor. Verified live 2026-08-17.
+
+--- prog_halton_hills_camp_inclusion (Inclusion Support — Summer Camps (Town of Halton Hills))
+  program_id: prog_halton_hills_camp_inclusion
+  name: Inclusion Support — Summer Camps (Town of Halton Hills)
+  short_name: Halton Hills Camp Inclusion
+  plain_language_summary: One-to-one support so a child with a disability can go to a Town of Halton Hills summer camp. You register for 'Inclusion Support — Full Day' or 'Half Day' rather than into the regular camp stream, pay $100 up front (it counts toward the camp fee), and a Recreation Coordinator then calls you to work out what your child needs. The deadline is the thing to watch: inclusion registration closes two weeks before the camp starts, which is earlier than regular camp registration.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills
+  administering_tier: city
+  administering_body: Town of Halton Hills (Recreation Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For children with special needs, disabilities or exceptionalities who would benefit from extra support to take part. An intake conversation follows registration.
+  typical_annual_value_notes: $100 initial payment at registration, applied toward the total camp fee; the balance is due after intake.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.haltonhills.ca/play/recreation
+  eligibility_url: https://www.haltonhills.ca/play/recreation/programs/camps
+  apply_url: https://www.haltonhills.ca/play/recreation/programs/camps
+  contact_url: https://www.haltonhills.ca/play/recreation/programs/camps
+  last_verified_date: 2026-08-17
+  confidence: high
+  notes: Recreation Services 905-873-2600 ext. 2263; forms can be emailed or left in the Town Hall drop box, 1 Halton Hills Drive. 2026 season ran June 29 - September 4. Verified live 2026-08-17 (W0).
+  action_url: https://www.haltonhills.ca/play/recreation/programs/camps
+  funding_period_rules: Registration for inclusion support closes TWO WEEKS before the programme's start date — earlier than regular camp registration.
+
+--- prog_milton_adapted_programs (Adapted Programs (Town of Milton))
+  program_id: prog_milton_adapted_programs
+  name: Adapted Programs (Town of Milton)
+  short_name: Milton Adapted Programs
+  plain_language_summary: Milton's separate recreation stream for people with disabilities — small specialised groups at staff ratios from 1:3 down to 1:1. This is a different thing from Milton's ICAN inclusion support, and the Town says so directly: ICAN support is not required for adapted programs. ICAN puts a worker alongside your family member in a regular class of 15 to 30; Adapted Programs is its own smaller, disability-specific class. If the pace and size of a mainstream programme is the barrier, this is the one to ask about.
+  jurisdiction: local_on
+  serves_municipalities: Milton
+  administering_tier: city
+  administering_body: Town of Milton (Recreation Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A registration stream designed specifically for individuals with disabilities. Staff-to-participant ratios run 1:3 to 1:1. ICAN support is explicitly NOT required to join.
+  typical_annual_value_notes: Standard programme fees; no separately published price. Milton's Financial Assistance programme (up to $300/year/person, income-based) applies to recreation fees generally.
+  application_lifecycle: periodic
+  overview_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  eligibility_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  apply_url: https://townofmilton.perfectmind.com
+  contact_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: Register through townofmilton.perfectmind.com under Inclusion/Special Needs; an 'All About Me' form follows. THIN: no price point published for Adapted Programs specifically and no direct phone on the page. W0 verified the distinction from ICAN against Milton's own wording — an earlier reading risked shipping one row for two genuinely different things. Verified live 2026-08-17 (W0).
+
+--- prog_halton_hills_champs (CHAMPS Multi-Sport (Town of Halton Hills))
+  program_id: prog_halton_hills_champs
+  name: CHAMPS Multi-Sport (Town of Halton Hills)
+  short_name: Halton Hills CHAMPS
+  plain_language_summary: A group multi-sport programme for adults with exceptionalities in Halton Hills, with a CHAMPS Soccer variant. Running for the 2026 season.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills
+  administering_tier: city
+  administering_body: Town of Halton Hills (Recreation and Parks)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Adults with exceptionalities.
+  typical_annual_value_notes: Fee not published.
+  application_lifecycle: periodic
+  overview_url: https://www.haltonhills.ca/play/recreation
+  eligibility_url: https://www.haltonhills.ca/play/recreation
+  contact_url: https://www.haltonhills.ca/play/recreation
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: THIN: fee, schedule and the exact age band are unpublished. A 20-35 band appeared once in a search synthesis and is deliberately NOT carried — it was never confirmed against a Town page. Phone 905-873-2600. Verified 2026-08-17 (W0).
+
+--- prog_clb_lifeshare (LifeShare / Host Family (Community Living Burlington))
+  program_id: prog_clb_lifeshare
+  name: LifeShare / Host Family (Community Living Burlington)
+  short_name: CL Burlington LifeShare
+  plain_language_summary: An adult with a developmental disability lives with a host family rather than in a group home or alone. The host is paid a per-diem. Adult residential options are the scarcest thing in this whole landscape, so this is worth asking about early — waiting until a placement is urgent is how families end up with no options at all.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: Community Living Burlington
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Adults with a developmental disability. Adult residential supports are reached through Developmental Services Ontario, so a DSO eligibility confirmation is the practical gate.
+  typical_annual_value_notes: Host families are paid a per-diem.
+  application_lifecycle: one_time
+  overview_url: https://www.clburlington.ca/
+  eligibility_url: https://www.clburlington.ca/
+  contact_url: https://www.clburlington.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: THIN: whether the catchment is Burlington-only or wider across Halton was not resolved, nor the per-diem amount. DSO Central West 1-888-941-1121. Verified 2026-08-17 (W0).
+
+--- prog_halton_community_participation_supports (Community Participation Supports (Halton delivery))
+  program_id: prog_halton_community_participation_supports
+  name: Community Participation Supports (Halton delivery)
+  short_name: Halton Community Participation Supports
+  plain_language_summary: Ministry-funded day supports that get an adult with a developmental disability out into the community — the alternative to sitting at home after school ends. You reach it through Developmental Services Ontario, not by calling a provider directly. In Halton it is delivered by Community Living Burlington across five sites and by CWSDS out of Oakville.
+  jurisdiction: local_on
+  serves_municipalities: Burlington|Oakville
+  administering_tier: region
+  administering_body: Community Living Burlington / Central West Specialized Developmental Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Adults with a developmental disability, confirmed eligible by Developmental Services Ontario. DSO is the gate — a provider cannot admit you without it.
+  typical_annual_value_notes: MCCSS-funded; no fee to the participant.
+  application_lifecycle: one_time
+  overview_url: https://www.clburlington.ca/
+  eligibility_url: https://www.dsocwr.ca/
+  contact_url: https://www.dsocwr.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: DSO Central West 1-888-941-1121. THIN: delivery in Milton and Halton Hills was not confirmed, so the row is scoped to the two municipalities where it was. Verified 2026-08-17 (W0).
+
+--- prog_woodview_project_impact (Caregiver-Mediated Early Years Program — Project ImPACT (Woodview, Halton))
+  program_id: prog_woodview_project_impact
+  name: Caregiver-Mediated Early Years Program — Project ImPACT (Woodview, Halton)
+  short_name: Project ImPACT (Halton)
+  plain_language_summary: A free 12-week Ontario Autism Program stream for children four and under, delivered in Halton by Woodview with ROCK as partner — alternating group sessions and one-to-one coaching in your own home, teaching you the techniques rather than only working with your child. The catch nobody explains: you cannot simply call and join. You have to receive an invitation through the AccessOAP portal. If you think you should have had one, check your spam folder before assuming you were passed over.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Woodview Mental Health and Autism Services (with ROCK)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 4
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: OAP-registered children four and under (the provincial definition is 12-48 months). Entry requires a Caregiver-Mediated Early Years invitation via AccessOAP. A child already receiving core clinical services, or with an active behaviour plan, is not eligible in the same year.
+  typical_annual_value_notes: Free. 12 weeks, with follow-up; the provincial rule allows up to 6 months per child.
+  application_lifecycle: one_time
+  overview_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
+  eligibility_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
+  apply_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
+  contact_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: Register 289-527-5306 / projectimpact@woodview.ca. Delivered in Halton homes and at Woodview's centres. THIN: the 'invitation required' mechanic is cross-checked against the provincial page but that page was not independently refetched. Families without an invitation are directed to the MCCSS Central Intake and Registration Team. Verified live 2026-08-17 (W0).
+
+--- prog_clnh_lunchbox_cafe (The Lunchbox Café — training placements (Community Living North Halton))
+  program_id: prog_clnh_lunchbox_cafe
+  name: The Lunchbox Café — training placements (Community Living North Halton)
+  short_name: Lunchbox Café (CLNH)
+  plain_language_summary: A working café in Milton that doubles as a job-training placement for teens and adults with developmental disabilities — food prep, safe handling, customer service, teamwork, with tasks matched to ability. You do not have to be a Community Living client to use it: adults in North Halton who are not in school and not already with CLNH can come in this way too, which is unusual and worth knowing.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills|Milton
+  administering_tier: city
+  administering_body: Community Living North Halton
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 14
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Two entry paths: high-school co-op placements for teens in Life Skills/Special Education programmes, and adults in North Halton who are not in school and not already CLNH clients. Halton Hills and Milton only — Burlington and Oakville are served by different Community Living chapters.
+  typical_annual_value_notes: No cost to the trainee. This is training, not paid employment.
+  application_lifecycle: one_time
+  overview_url: https://clnh.on.ca/cafe-catering-restaurant/
+  eligibility_url: https://clnh.on.ca/cafe-catering-restaurant/
+  contact_url: https://clnh.on.ca/cafe-catering-restaurant/
+  last_verified_date: 2026-08-17
+  confidence: high
+  notes: Cheryl Miller 905-878-3644 / 416-884-3274, lunchboxcafe@clnh.on.ca; 917-B Nipissing Rd, Milton L9T 5E3. Café open to the public Mon-Fri 08:00-17:00; catering and meeting-room rental support the social enterprise. Independently corroborated by MiltonToday, January 2026. Verified live 2026-08-17 (W0).
 
 
 ==============================================================================
@@ -17864,7 +18074,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 LOCAL RESOURCES (LOCAL TIER)
 ==============================================================================
 
-# local_resources (117 rows)
+# local_resources (121 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -19998,4 +20208,76 @@ LOCAL RESOURCES (LOCAL TIER)
   last_verified_date: 2026-08-17
   confidence: high
   notes: Mirrors hipinfo.ca. Keyword search is results.asp?STerms=<term>. ⚠ THE SEARCH SILENTLY CAPS AT 145 RECORDS with no marker — a search returning exactly 145 is a ceiling, not an enumeration, and any claim to have enumerated the index from such a search is false. Split queries until each slice is under the cap (runbook v1.11). Verified live 2026-08-17 (W0).
+
+--- loc_one_stop_talk (One Stop Talk (Halton delivery: ROCK and Woodview))
+  resource_id: loc_one_stop_talk
+  name: One Stop Talk (Halton delivery: ROCK and Woodview)
+  short_name: One Stop Talk
+  plain_language_summary: Free same-day therapy for anyone under 18 — no referral, no appointment, no waitlist. Phone, video or chat, Monday to Friday 12:00-20:00 and Saturday 12:00-16:00. In Halton it is delivered and promoted by ROCK and Woodview. When a child is struggling and every other door has a months-long wait, this is the one that opens today.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  phone: 1-855-416-8255
+  overview_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
+  intake_url: https://onestoptalk.ca/
+  contact_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: Ages 0-17, free, no referral. onestoptalk.ca returned a TLS error on the verification pass; the service was corroborated instead through woodview.ca and rockonline.ca, both live and both naming it. ⚠ MODELLING NOTE FOR W1: this is genuinely a PROVINCE-WIDE service, scoped here to Halton only to keep W0's batch slice-only and narrow-gate. It should be promoted to core so families in every area can see it — that is a jurisdiction change and a full gate under §4A, so it belongs in a wave that already needs one. Verified 2026-08-17 (W0).
+
+--- loc_project_autism_canada (Project Autism Canada (Super Ability Crew · HYDAC))
+  resource_id: loc_project_autism_canada
+  name: Project Autism Canada (Super Ability Crew · HYDAC)
+  short_name: Project Autism Canada
+  plain_language_summary: A Halton grassroots non-profit, running since 2013, whose Super Ability Crew puts on free sport and art clubs for young people and adults with intellectual and developmental disabilities. It also runs HYDAC, a youth disability advisory council that meets monthly online. Free, and one of very few things in the region that is peer-led rather than service-delivered.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Milton|Halton Hills
+  service_system_region: Region of Halton
+  overview_url: https://www.projectautismcanada.com/
+  intake_url: https://www.projectautismcanada.com/super-ability-crew
+  contact_url: https://www.projectautismcanada.com/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: info@projectautism.ca · superabilitycrew@gmail.com · haltonydac@gmail.com; no public phone. Free per two independent directories. THIN on mechanics: no schedule, location or joining route is published for the clubs, and HYDAC's age range is contradictory (the org's own page says all ages, third parties say 14-29) — unresolved, so neither is carried. Burlington is not named in either independent directory listing, hence the three-municipality scope. Verified live 2026-08-17 (W0).
+
+--- loc_monarch_house_oakville (Monarch House — Oakville)
+  resource_id: loc_monarch_house_oakville
+  name: Monarch House — Oakville
+  short_name: Monarch House Oakville
+  plain_language_summary: A private autism clinic in Oakville offering speech-language, occupational therapy, ABA and assessment across the lifespan. Be clear-eyed about the money before you book: this is fee-for-service, it publishes no prices anywhere, and while it accepts Ontario Autism Program funding, Special Services at Home and insurance, an OAP allocation does not usually stretch to the hours an intensive programme needs. Expect a gap, and ask what it is at the free initial consultation.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Oakville
+  service_system_region: Region of Halton
+  parent_org: Monarch House
+  address: 1405 North Service Road East, Unit 103, Oakville, ON L6H 1A7
+  phone: 905-849-7993
+  overview_url: https://monarchhouse.ca/oakville/
+  intake_url: https://monarchhouse.ca/funding-assistance/
+  contact_url: https://monarchhouse.ca/oakville/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: info@monarchhouse.ca; free initial consultation. Shipped WITH the private-pay warning rather than dropped: a family will find this clinic anyway, and the useful thing we can add is that no price list exists on any page and OAP rarely covers a full programme. A Burlington location appears in search but was not independently refetched and is deliberately not carried. Verified live 2026-08-17 (W0).
+
+--- loc_red_cross_transport_burlington (Canadian Red Cross Transportation (Burlington))
+  resource_id: loc_red_cross_transport_burlington
+  name: Canadian Red Cross Transportation (Burlington)
+  short_name: Red Cross Transportation (Burlington)
+  plain_language_summary: Volunteer drivers for people who cannot drive themselves — medical appointments and essential trips. Within Halton this operates in Burlington only; no equivalent volunteer-driver service was found for Oakville, Milton or Halton Hills.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Burlington
+  service_system_region: Region of Halton
+  parent_org: Canadian Red Cross
+  overview_url: https://www.redcross.ca/
+  contact_url: https://www.redcross.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+  notes: An earlier adjudication could not confirm this still ran in Halton and flagged it for rechecking; W0 settled it — two community directories updated April and May 2026 both carry it, the freshest evidence in the batch. The Burlington-only catchment is the load-bearing fact, and the absence of any equivalent in the other three municipalities is recorded rather than left blank. Verified 2026-08-17 (W0).
 
