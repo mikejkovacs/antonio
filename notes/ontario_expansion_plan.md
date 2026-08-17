@@ -54,6 +54,10 @@ Every decision below depends on keeping them apart:**
    Milton.** This kills the per-area alias research problem, kills most collisions, and removes the class
    of name speech-to-text mangles worst.
 5. **Prune the 233 live aliases to that rule.** Routing change, not a served-byte change.
+   **`york` resolves to York Region, not Toronto (owner decision 2026-08-14).** It is dropped today, costing
+   1,187,917 people their own region's name. York Region is a current place name; the City of York has not
+   existed since 1998 and its residents write "Toronto" or their neighbourhood. Reasoning and the exact
+   `AMBIGUOUS_TOKEN_RESOLUTIONS` entry are in the S1 block, step 4.
 6. **The province-wide spine covers every Ontario municipality, with a `covered` flag.** Uncovered ones
    exist so the system recognises the name and can say plainly that we don't serve there yet — and so
    `npm run gaps:areas` can measure demand. Only covered areas get slices and local rows.
@@ -783,9 +787,31 @@ catchments stay per-area, done during onboarding).
    and every slice — byte-identical apart from the deliberate alias pruning. If anything else moved, stop and
    understand why before continuing.**
 4. **Rebuild the matcher and read the exclusion diff.** Disposition every newly-ambiguous token per the E0b
-   policy. **`york` needs a reasoned `AMBIGUOUS_TOKEN_RESOLUTIONS` entry, not a drop** — it is Toronto's
-   former borough and York Region's own name, and dropping it costs **1,187,917 people** their own place name.
-   That is the single largest live recall loss in the system today.
+   policy.
+
+   **⚠ `york` → `york` (York Region). OWNER DECISION 2026-08-14. Write this entry first; it is the single
+   largest live recall loss in the system today.** Today `york` is dropped as ambiguous between `toronto`
+   and `york`, so **1,187,917 people cannot type their own region's name and reach their own data.**
+
+   The reasoning, as `AMBIGUOUS_TOKEN_RESOLUTIONS` requires — a statement about which family is more likely
+   to have typed the word, never a move to quiet a validator:
+   - **York Region is a current place name for 1.17M people.** The City of York has not existed since the
+     1998 amalgamation; it is a historical name for a part of Toronto with roughly an eighth the population.
+   - **A Toronto resident in the former City of York does not lose reachability.** They write "Toronto",
+     their neighbourhood name, or "Weston"/"Mount Dennis" — all of which still resolve to `toronto`.
+   - Under decision 4 the token would in any case be reviewed as a former municipality of Toronto, and it is
+     the one former-municipality name that collides with a live area's *current* name. It is the exception
+     the resolution map exists for.
+
+   Entry to write:
+   ```python
+   "york": ("york", "York Region 1,173,334 is a CURRENT place name; the City of York was "
+                    "amalgamated into Toronto in 1998 and its residents write 'Toronto' or "
+                    "their neighbourhood. Owner decision 2026-08-14."),
+   ```
+   **This is a routing change and it is gate-relevant** — a family writing "York" starts getting the York
+   slice where they previously got core only. Include it in step 8's gate and hand-read any scenario whose
+   text contains the bare word.
 5. **Add the served-beats-unserved rule.** A token claimed by one covered area and one uncovered area
    resolves to the covered one. Drop only when two COVERED areas collide. Rationale: the uncovered area has
    no slice to lose, so dropping protects nothing and costs a served family everything.
