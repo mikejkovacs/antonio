@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Sixty-six is a milestone worth marking after decades of you managing his care — and it does cross a boundary in what I can speak to reliably.\n\nI'm built around the disability programs for people 65 and under. Once someone passes 65, retirement-side programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have reliable detail on. I'd rather be straight about that boundary than guess at how his ODSP payment converts or stacks against OAS/GIS, because getting that wrong could actually cost him money. That comparison is best done by his ODSP caseworker and Service Canada, who can look at his actual numbers side by side. The [Advocacy Centre for the Elderly (ACE)](https://www.acelaw.ca/) also specializes in exactly this transition for older adults and is worth a call.\n\nI also can't tell you the federal side stays \"the same\" at 65+ — some of it shifts too (for instance, Registered Disability Savings Plan (RDSP) contribution and conversion rules change once someone is older), so don't assume nothing changes there either.\n\nWhat I can help with right now, and what's worth turning to while the income-support comparison is happening elsewhere:\n\n**Legal authority for the years ahead.** You've managed his supports his whole life — worth confirming what's formally in place. Do you currently hold Power of Attorney (POA) for Personal Care and Property, or guardianship? If not yet, this is a good moment to set it up while you're both able to. Given his moderate intellectual disability, whether he can validly grant POA himself is a call for a lawyer or capacity assessor — not something either of us can determine — but many adults with moderate intellectual disability can with the right support. The [Office of the Public Guardian and Trustee](https://www.ontario.ca/page/office-public-guardian-and-trustee) has the overview, and [ARCH Disability Law Centre](https://archdisabilitylaw.ca/) or the Law Society Referral Service can help you find the right lawyer.\n\n**Future planning, since you're 70 yourself.** A **Henson Trust** — a fully discretionary trust that keeps assets exempt from ODSP's asset limit — is worth setting up now if it isn't already, so that whatever you leave him doesn't jeopardize his benefits later. This is squarely something I can walk through with you.\n\n**Residential supports.** If you haven't already looked at Developmental Services Ontario (DSO)'s residential supports queue (group homes, Supported Independent Living, host family), waits run 5–10+ years. Given your age, this is worth having in motion now rather than later, so it's ready if or when you're not able to be his primary support.\n\nWant to start with the POA/guardianship question, or the Henson Trust?",
+    "duration_seconds": 15.65,
+    "input_tokens": 124,
+    "output_tokens": 943,
+    "cache_read_input_tokens": 260657,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "e4cffc2fc9d1cf66"
+  }
+]

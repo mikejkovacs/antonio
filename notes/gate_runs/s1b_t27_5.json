@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Your son turning 66 doesn't undo the decades of support you've built for him — but it does cross a line in what I can speak to reliably, so let me be plain about that first.\n\n## The part I can't walk you through\n\nAt 65+, senior-income programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have solid grounding on. I'd rather send you to someone who works this every day than guess and risk steering you wrong on something this important. For that comparison — what he might get under a senior-income arrangement versus staying on ODSP as-is — the right people are:\n\n- His **ODSP caseworker**, who can lay out his specific options\n- **Service Canada**, for the OAS/GIS/CPP side\n- The **Advocacy Centre for the Elderly (ACE)**, which specifically helps older adults navigate exactly this kind of transition\n\nWhen you talk to any of them, tell me what they say and I'll help you fit it into the picture you're already holding for him.\n\n## What I can help with right now\n\nA few things aren't tied to the age-65 question at all, and they're worth looking at regardless of what happens on the income side:\n\n**Power of Attorney (POA) or guardianship.** With decades of you managing his supports, I'd guess this is already in place — but if it isn't, it's worth confirming. Ontario treats him as an adult for legal purposes, and without POA or guardianship in place, banks, doctors, and government offices need that documentation to keep letting you act on his behalf. If it's not settled, that's worth doing regardless of the senior transition.\n\n**A plan for when you're no longer able to manage his supports.** At 70, this is worth naming directly: who steps in for you? A [Henson Trust](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust) protects any future inheritance or gift for him without it counting against ODSP's asset limit — worth setting up now if it isn't already. And naming a successor decision-maker in your own will, or discussing it with a lawyer, closes the biggest open question for a family in your position.\n\n**The residential supports queue**, if it's ever come up for him. Group homes, Supported Independent Living, and host-family placements through Developmental Services Ontario (DSO) have waits that run 5-10+ years — so if this is even a possibility down the road, getting his name in now (rather than waiting for a crisis) is the single highest-leverage thing available to you today.\n\nWant me to go into the Henson Trust setup, or how the residential supports application works?",
+    "duration_seconds": 14.2,
+    "input_tokens": 124,
+    "output_tokens": 872,
+    "cache_read_input_tokens": 261318,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]

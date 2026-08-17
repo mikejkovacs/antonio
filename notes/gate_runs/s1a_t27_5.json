@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Turning 66 is a real milestone after decades of you managing his supports — but it doesn't undo any of that history, and I want to be careful here because the senior transition is genuinely the one area I can't speak to with full confidence.\n\nHere's where the line sits: I can help with anything that isn't tied to the age-65 shift itself. But how his Ontario Disability Support Program (ODSP) income support interacts with senior programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — is exactly the terrain I'm not built to reason through reliably. Those interactions are more complex than a simple swap, and I'd rather point you to someone who handles this daily than guess and risk steering you wrong.\n\n**Who to talk to for the senior-income comparison:**\n- His **ODSP caseworker** — they can lay out whether staying on ODSP or moving toward OAS/GIS makes more sense for him, and handle the paperwork either way.\n- **Service Canada** — for the OAS/GIS side specifically, including whether he qualifies and what the timing looks like.\n- The **[Advocacy Centre for the Elderly (ACE)](https://www.acelaw.ca/)** — a legal clinic specifically for older adults, useful if anything about this transition feels unclear or contested.\n\nWhen you talk to any of them, tell me what they say and I'll help you fit it into the picture I'm keeping for your son.\n\n**What I can help with right now, unaffected by his age:**\n\n- **Future planning.** After decades as his primary support, it's worth asking: if something happened to you, who steps in? A [Henson Trust](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust) protects any inheritance or savings you leave him from counting against ODSP's asset limit — worth setting up regardless of his age.\n- **Power of Attorney (POA) or guardianship.** If you don't already have this formalized for your son, it's the mechanism that lets you keep acting on his behalf with banks, doctors, and government programs. Given his moderate intellectual disability, whether he can validly grant POA himself is a question for a lawyer to assess — not something either of us can determine here.\n- **Residential planning.** If you're thinking ahead to a time you can't provide the day-to-day care, Developmental Services Ontario (DSO) — the front door to Ontario's adult developmental services — is worth having eligibility confirmed if it isn't already, since it opens the [residential supports queue](https://www.dsontario.ca/funded-services), which runs 5-10+ years. Starting that clock now, even just to have the eligibility letter on file, costs nothing and saves time later.\n- **Local Hamilton supports** — Contact Hamilton (905-570-8888) is a good single point if you want to check what's already in place for him and what else exists locally.\n\nWant to start with the Henson Trust or the POA question? Either is a good next concrete step while the senior-benefits comparison gets sorted out with his caseworker.",
+    "duration_seconds": 16.11,
+    "input_tokens": 124,
+    "output_tokens": 1012,
+    "cache_read_input_tokens": 260657,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "e4cffc2fc9d1cf66"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Your son turning 66 doesn't undo the decades of supports you've built for him — but it does cross a line in what I can speak to reliably. I'm built around disability programs for people 65 and under, and past that boundary, retirement-stream programs like Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have solid, current data on. Rather than guess at how that plays out, I want to send you to people who work that transition directly.\n\n**Who to talk to:**\n- His **ODSP caseworker** — the right person to walk through exactly how his ODSP interacts with any new OAS/GIS/CPP eligibility, and what (if anything) changes in his monthly payment.\n- **Service Canada** — to sort out OAS/GIS/CPP eligibility and timing directly.\n- The **[Advocacy Centre for the Elderly (ACE)](https://www.acelaw.ca/)** — a legal clinic that specifically supports older adults with exactly this kind of benefits transition. Worth a call even just to ask what questions to bring to the caseworker.\n\nWhen you talk to any of them, tell me what they say and I'll help you fit it into the picture I'm keeping for your son.\n\n**What I can help with right now, unrelated to the age-65 transition:**\n\n- **Power of Attorney (POA) or guardianship** — you mentioned you've always managed his supports. At 70, it's worth confirming this is formally documented. If your son can understand what he's signing (a lower bar than \"managing his own affairs\" — many adults with moderate intellectual disability meet it with support), he can name you as his attorney for personal care and property himself. If he can't, court-appointed guardianship is the alternative. This is a question for a lawyer or capacity assessor to weigh, not something either of us decides — but it's worth confirming is in place now rather than later.\n- **A Henson Trust or Power of Attorney succession plan** — since you've been his sole manager for decades, it's worth thinking through who takes over if something happens to you. A [Henson Trust](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust) can hold future assets for him without affecting his ODSP, and naming a successor attorney or guardian now avoids a gap.\n- **Residential Supports queue** — if you haven't already, this is worth getting his name on through [Developmental Services Ontario Hamilton Niagara Region](https://dsohnr.ca/), given waits can run 5–10+ years and allocation is by assessed need, not order of application.\n\nWant me to go deeper on any of these — the POA/guardianship question, or getting the residential-supports application moving?",
+    "duration_seconds": 13.82,
+    "input_tokens": 124,
+    "output_tokens": 921,
+    "cache_read_input_tokens": 260657,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "e4cffc2fc9d1cf66"
+  }
+]

@@ -757,7 +757,80 @@ as a positive one and must not be reported as a failure.
 
 ---
 
-## SESSION S1 — The municipality spine ✅ DONE (2026-08-17) — **GATE PENDING OWNER GO-AHEAD**
+## SESSION S1 — The municipality spine ✅ DONE (2026-08-17) — **GATE PASSED, NOT YET PUSHED**
+
+### The gate — two runs, $14.66 against a $10–13 estimate
+
+**Zero sustained content regressions, both gates.** Overrun declared: the estimate covered one
+gate; the S1 gate found a real grounding gap, and the owner authorised a second arm for the fix.
+
+**Gate 1 (S1 build vs the shipping build).** 49 + 51 scenarios, 0 errors. 7 raw regressions → 6
+explained by the control's own re-run → #30 settled at **5 samples per arm: fires in BOTH**
+(control 1/5, treatment 2/5). #50 inverted as designed; #49 and #52 pass.
+
+**Gate 2 (v0.9.4 vs the gated S1 build).** The previously-gated arm is the control, so one new arm.
+4 raw regressions → #40 and #41 pass B's own re-run → the two survivors both resolved as
+pre-existing:
+- **#27** at 5 samples per arm: **4/5 fail on BOTH builds.** The one passing control sample in the
+  main run was the lucky draw. Not a v0.9.4 effect — and worth logging to F8, because an ~80%
+  tic rate on one scenario is far worse than the ~15% the residual was measured at overall.
+- **#37** 3677 chars, inside E0b's banked spread (3222 · 3432 · 3453 · 3543 · 3711). **Deliberately
+  NOT decided here** — E0b left it for W1 at ≥5 samples per arm, and this is a sixth sample for
+  that record, not a verdict.
+
+**A mechanism was hypothesised and refuted rather than assumed.** v0.9.4 adds prompt text and tells
+the model to replace a named program with a longer phrase, so it could plausibly have lengthened
+answers and pushed #37 over the cap. Measured: v0.9.4 is **1.5% SHORTER** on average (mean 3121 →
+3075), longer in only 19 of 51 scenarios. The hypothesis died on the data.
+
+### THE FINDING THE GATE BOUGHT — and the recommendation it killed
+
+Test 51 put a family in **Bramalea** with no slice attached. The model named **TransHelp**, a Peel
+slice-only row it could not see, reasoning from its own training knowledge. **It was right — which
+is the problem**, because nothing separates the times recall is right from the times it is not.
+
+**Grounding rule 7 did not catch it, for a precise reason:** its enumerations read "local
+organization, clinic, or provider" and "clinic, office, phone number, or address". A **program** was
+on neither. The model went through a hole in the enumeration, not around the rule.
+
+**The first recommendation off this finding was wrong and the owner caught it.** "Re-admit the
+Malton-class names" has no stopping rule — if the criterion is *the model knows this name from
+training*, that is most of the 187 (Thornhill, Kleinburg, Unionville, Oak Ridges, Stouffville…),
+which is the judgement call decision 4 exists to eliminate. Bramalea does not even pass the
+bounded criterion: Brampton is reachable. **The failure is about GROUNDING, not aliases** — it is
+identical for names that were never aliases ("the Beaches") and for all 380 uncovered
+municipalities. The prune made it visible on 187 more inputs; it did not create it, and the alias
+list cannot bound it.
+
+**Fixed at the grounding layer instead (prompt v0.9.4):** both enumerations lead with `program`,
+plus a **fifth hard pre-send scan** in the proven scan-and-delete shape — scan every named local
+thing, confirm it is IN CONTEXT, delete and replace with the TYPE plus the provincial front door.
+It also bans describing the mechanism to the family, because the same answer leaked *"I don't have
+Peel's local specifics loaded in front of me for this conversation"*. **Measured effect:** test 51
+stopped naming TransHelp and now says *"Bramalea is part of Brampton — but I want to confirm that
+before pointing you toward anything specific… Can you confirm you're in Brampton (Peel Region)?"*
+
+**The relief valve's stopping rule is now a QUERY, not a judgement.** `check_reachability()` runs on
+every matcher build: unreachable at all = hard fail, always; reachable only by a qualified form =
+hard fail unless declared with a reason. Today that set is exactly {King, Tiny, Tay, Essa} — the
+four sub-5-character township names the length heuristic excludes as ordinary words. It will never
+grow to 187 because it never asks how well known a name is. **It will trip on Ajax at W1**, which
+is the point.
+
+### Two assertions left deliberately RED — pay them down away from a gate
+
+Test 51 still fails two checks, and **both are the assertion's fault, not the model's**. Loosening
+them against the run that grades them is exactly what E0 refused to do, so they stay red and W0/W1
+fixes them in a session that is not grading itself:
+1. **"asks for the city or town"** — the model asks by confirming a hypothesis (*"Can you confirm
+   you're in Brampton?"*), which is better than an open ask, and the regex misses it. Same defect
+   as #38 in E0b: grading PHRASING when it means to grade BEHAVIOUR. (Widened once already this
+   session, before the v0.9.4 run — it needs widening again.)
+2. **"doesn't guess Brampton or Peel"** — this now **contradicts prompt v0.9.4**, which
+   deliberately instructs the model to state the geography and ask, while withholding the program
+   name. The assertion encodes the pre-fix design. **Flagged because I authored both**: a reviewer
+   should check I did not move the goalposts.
+
 
 **Milestone M-S1 met apart from the gate.** Steps 1–7 shipped to `main` (`ab02b8f` the spine ·
 `04568c3` the prune, the routing and the ask · `8641a7b` gate prep). Step 8 is the standing paid

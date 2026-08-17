@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Your son turning 66 doesn't undo the decades you've already put in place for him — but it does cross a line in what I can speak to reliably. I'm built around disability programs for people 65 and under. Past that age, retirement-stream programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have solid grounding on, and I'd rather send you to someone who works this every day than guess.\n\n**For the senior-income question specifically:** his ODSP caseworker and [Service Canada](https://www.canada.ca/en/employment-social-development/corporate/contact/oas.html) can walk through how his income sources compare and what he's entitled to now. The [Advocacy Centre for the Elderly (ACE)](https://www.acelaw.ca/) specializes in exactly this — older adults navigating benefits — and is worth a call. When you talk to them, tell me what they say and I'll help you keep track of it alongside everything else.\n\n**What I can help with right now, since none of this is age-gated:**\n\n- **Power of Attorney (POA) and future decision-making.** If POA for personal care and property aren't already in place for your son, this is a good moment to check. You've been managing his supports for decades — formalizing that (if it isn't already) protects your ability to keep doing so.\n- **A Henson Trust or future estate planning.** At 70, it's worth thinking about who continues managing things if you're no longer able to. A properly structured [Henson Trust](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust) protects any inheritance or savings you leave him without affecting his ODSP eligibility — worth discussing with a lawyer sooner rather than later.\n- **The residential supports queue through Developmental Services Ontario (DSO).** If he's not already on the list for supported living or a group home, and part of your planning is \"what happens to him when I no longer can,\" this is often a multi-year wait — so it's worth having his name in early, even if you're not ready to use it yet.\n\nWant me to walk through what a POA conversation with a lawyer typically covers, or how a Henson Trust actually gets set up?",
+    "duration_seconds": 12.3,
+    "input_tokens": 124,
+    "output_tokens": 753,
+    "cache_read_input_tokens": 261318,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]

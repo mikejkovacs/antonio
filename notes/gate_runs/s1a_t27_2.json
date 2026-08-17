@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Your son turning 66 doesn't undo the decades you've already put in place for him — but it does cross a line in what I can speak to reliably, so let me be clear about where that line is and what's still fully mine to help with.\n\n**Where the line is.** At 65+, retirement-stream programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have reliable, grounded detail on. I don't want to guess at how his ODSP converts or is topped up, whether OAS/GIS stack against it, or how CPP retirement vs. CPP disability plays in — that's exactly the kind of interaction I'd rather hand to someone who works it directly than get wrong for you. His ODSP caseworker and Service Canada are the right people to lay his specific numbers side by side. The Advocacy Centre for the Elderly (ACE) also specifically helps older adults navigate this kind of transition.\n\n**What I can still help with — and what's actually worth focusing on now:**\n\n**1. Power of Attorney (POA) and future decision-making.** You've managed his supports his whole life. As you both age, it's worth confirming what's formally in place. If your son can understand what a Power of Attorney (POA) means — the legal test is lower than \"can he manage his own affairs,\" and many adults with moderate intellectual disability can meet it with support — he can name you (or someone else) formally as his Power of Attorney for Personal Care and Property. If he can't meet that test, the alternative is court-appointed guardianship. This is worth sorting now rather than later, especially given your own age. A lawyer or capacity assessor makes that call, not you or me — [Learn about Power of Attorney](https://www.ontario.ca/page/make-power-attorney) has the overview.\n\n**2. Planning for when you're no longer the one managing things.** This is probably the biggest one. A properly-structured Henson Trust — a fully discretionary trust — lets you (or your will) leave money or assets for your son without disqualifying him from ODSP, since Henson Trust assets are exempt from ODSP's $40,000 asset limit. If you haven't set one up, now is worth doing it with a lawyer. Related: a Registered Disability Savings Plan (RDSP), if he was ever approved for the Disability Tax Credit (DTC), is also exempt from that asset limit and can hold savings for him long-term — though after age 49 no new government grants or bonds are added, so at his age it's mainly a shelter for existing savings, not a source of new matching money.\n\n**3. The residential supports queue, if it isn't already moving.** If your son doesn't yet have a spot in group living, Supported Independent Living, or a host family arrangement, and you'd want him settled somewhere before you're not able to manage things yourself, this is worth starting now — waitlists through Developmental Services Ontario (DSO) run 5-10+ years, and allocation is by assessed need, not application date.\n\n**One thing to check, not guess at:** ask his ODSP caseworker directly whether anything changes for him now that he's over 65 — some people stay on ODSP, some transition, and the details depend on his specific OAS/CPP eligibility, which I can't determine from here.\n\nWant me to go deeper on setting up a Henson Trust, or on the POA-versus-guardianship question for your son specifically?",
+    "duration_seconds": 17.19,
+    "input_tokens": 124,
+    "output_tokens": 1129,
+    "cache_read_input_tokens": 260657,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "e4cffc2fc9d1cf66"
+  }
+]

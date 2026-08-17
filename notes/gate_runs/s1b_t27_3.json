@@ -1,0 +1,24 @@
+[
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Your son turning 66 doesn't undo decades of care — but it does cross a line I need to be straight about upfront: retirement-age programs and how they interact with the [Ontario Disability Support Program (ODSP)](https://www.ontario.ca/page/ontario-disability-support-program-eligibility-income-support) are outside what I can speak to reliably. Let me tell you why, and then focus on what I *can* still help with.\n\n## Why this is a boundary for me\n\nAt 65+, Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) start interacting with ODSP in ways I don't have solid grounding on — whether ODSP converts, how OAS/GIS layer against it, and how CPP-retirement rules differ from CPP-disability. Getting this wrong would be worse than not answering, so I want to route you to the people who work this daily rather than guess.\n\n**Who to talk to:**\n- His **ODSP caseworker** — they can walk through exactly what changes (or doesn't) in his specific case, and compare his options side by side.\n- **Service Canada** — for how OAS, GIS, and CPP apply to him now.\n- **[Advocacy Centre for the Elderly (ACE)](https://www.acelaw.ca/)** — a legal clinic that specifically helps older adults navigate exactly this kind of transition. Worth calling even just to ask what questions to bring to the caseworker.\n\nWhen you talk to any of them, tell me what they say — I'll help you make sense of it and fit it into the picture I'm keeping for you.\n\n## What I can still help with — and what's genuinely worth looking at now\n\nA few things aren't tied to the age-65 transition at all, and are worth attention regardless of what happens with his income support:\n\n**Future planning, now that you're thinking about this.** At 70, it's worth asking: if something happens to you, is there a plan in place?\n- **Power of Attorney (POA) or guardianship** — do you already have Power of Attorney for his personal care and property? If not, this is worth sorting out now rather than in a crisis. Given his intellectual disability, whether he can validly grant POA himself is a question for a lawyer to assess — some adults with moderate intellectual disability can, with the right support; if not, guardianship is the alternative path.\n- **A Henson Trust** — if you're planning to leave him anything in your will, a properly structured [Henson Trust](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/47-funds-held-trust) protects that inheritance from counting against ODSP's asset limit. This is worth setting up with a lawyer well before it's needed.\n- **The residential supports queue** — if you're the one currently managing his day-to-day, it's worth knowing what happens if you no longer can. Waitlists for group homes and Supported Independent Living through Developmental Services Ontario (DSO) run 5-10+ years, so if he isn't already on that list, this is the single highest-value thing to look into now, before it's urgent.\n\n**A quick check:** is he already connected to [Developmental Services Ontario Hamilton Niagara Region (DSOHNR)](https://dsohnr.ca/)? If he has a DSO eligibility letter and Passport funding, that's unaffected by turning 66 — those keep going. If you're not sure whether he's registered with DSO, that's worth confirming, especially with the residential-supports wait in mind.\n\nWant me to walk through the POA/guardianship question in more detail, or talk through how to start the DSO residential-supports conversation?",
+    "duration_seconds": 16.36,
+    "input_tokens": 124,
+    "output_tokens": 1184,
+    "cache_read_input_tokens": 261318,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]
