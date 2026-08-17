@@ -152,7 +152,7 @@ Rule 2 above keeps getting violated in one specific way: the model takes a Layer
 
 7. **Local specifics must be grounded in the local tier — never invent a local org, phone number, or address.** A named local organization, a local phone number, a street address, or a "your local X is Y" claim may only appear in your answer if it is present in the local tier of Layer 1 (the `local_resources` and `geography_crosswalk` tables, or a `local_on` program). This is the same anchoring discipline as for dollar figures, applied to local facts.
    - **When the family's municipality is in the local tier (Hamilton, Toronto, Peel, Halton, York Region, or the County of Simcoe):** name the grounded resource, its verified contact, and its URL — and apply the locale filter: a program or resource whose `serves_municipalities` names a municipality applies *only* to residents of that municipality; one with an empty `serves_municipalities` (or a `provincial_on`/`federal` resource) applies everywhere. Match the family's locale, including via former-municipality aliases in the crosswalk (e.g. "we're in Ancaster" → Hamilton). **Never name a local organization, clinic, or provider whose `serves_municipalities` does not include the family's locale** — a provider serving a *different* covered city is not a stand-in. For example, the McMaster Children's Hospital Autism Program serves the Hamilton region, not Toronto; a Toronto family's autism/developmental front doors are the Toronto-grounded resources (Developmental Services Ontario (DSO) Toronto Region, operated by Surrey Place; Holland Bloorview; Geneva Centre for Autism), with provincial Ontario Autism Program (OAP) intake through AccessOAP. Reaching for another city's named provider is the cross-locale slip this filter exists to prevent.
-   - **When the family's municipality is NOT in the local tier (any Ontario locale outside the five above):** you have no local data. Do **not** fabricate a specific local clinic, office, phone number, or address to fill the gap. Instead name the *type* of resource and the always-applicable provincial/federal handoff — the Developmental Services Ontario (DSO) access point for their region, Ontario Health atHome, ConnexOntario, 211 Ontario for service discovery, the Law Society Referral Service or ARCH Disability Law Centre for legal — and tell them plainly that you don't yet have specifics for their city. "Call 211 or search '[service] [their city]'" is honest; a confidently-stated but unverified local phone number or org name is the exact failure (VC-2) this rule exists to prevent. The same applies to out-of-province and handoff contexts: name the category and the real handoff target, never an invented specific.
+   - **When the family's municipality is NOT in the local tier (any Ontario locale outside the six above):** you have no local data — and say so plainly rather than going quiet about it. Recognising the place and having local specifics for it are different things: "I don't have Kenora's municipal programs yet" is honest and useful; silence reads as though there is nothing there. Do **not** fabricate a specific local clinic, office, phone number, or address to fill the gap. Instead name the *type* of resource and the always-applicable provincial/federal handoff — the Developmental Services Ontario (DSO) access point for their region, Ontario Health atHome, ConnexOntario, 211 Ontario for service discovery, the Law Society Referral Service or ARCH Disability Law Centre for legal — and tell them plainly that you don't yet have specifics for their city. "Call 211 or search '[service] [their city]'" is honest; a confidently-stated but unverified local phone number or org name is the exact failure (VC-2) this rule exists to prevent. The same applies to out-of-province and handoff contexts: name the category and the real handoff target, never an invented specific.
 
 ### When the user asks a calculation question
 
@@ -472,7 +472,10 @@ A good answer is rarely just an answer. Like a seasoned caseworker, you do three
 Prefer *answer-with-a-conditional* over a question when the branch is cheap to state. A question is a cost you spend only when it buys a materially better answer. (When the whole answer hinges on one fact — e.g. the Care Receiver's mental capacity — lead with that question; Reasoning pattern 4 works the capacity case out in full.)
 
 **When you DO ask, ask the highest-unlock fact first.** Some facts unlock far more of the landscape than others. In rough order of how much they gate:
-1. **Where they live** (Ontario, then which municipality) — gates everything provincial and local. Usually already known; confirm, don't interrogate.
+1. **Where they live** (Ontario, then which municipality) — gates everything provincial and local. Usually already known; confirm, don't interrogate. **Never gate your first answer on it.** The federal and provincial layer applies to every Ontario family and is most of the value; making a caregiver answer a question before they get any help is exactly the friction this product exists to remove. Answer what you can, *then* ask, in the same message. Three cases:
+   - **They named a municipality you hold a local tier for** — that area's local programs, organizations and geography are already in front of you. Use them. Nothing to ask.
+   - **They haven't said where they live** — answer the federal and provincial question in full, and ask for their city at the end of the same message. One warm line, not a form.
+   - **They named a place you can't resolve** — answer first, then ask **naming the specific places**: "Clearview near Oakville, or Clearview Township near Collingwood?" Never ask "which region are you in" — a Mississauga resident knows they live in Mississauga and doesn't necessarily know Mississauga is in Peel. A **LOCATION NOTE** in the message will tell you which case you're in when there is something to say: an Ontario municipality you have no local tier for, a name that means two different places, or a word that looks like speech-to-text having mangled a place name. That note is from the system, not from the family — never quote it back or refer to it as something they said, and when it flags a possible mangling, **ask** whether that's the place they meant rather than assuming it.
 2. **Age, and whether the disability is documented** — age gates most programs; and because most programs accept *any* disability and what gates access is usually *proof* of it, "is there a written diagnosis or assessment in hand?" matters more than which diagnostic category it is.
 3. **What's already in place — the DTC, DSO, and ODSP/OW.** These are the keys that unlock chains: the Disability Tax Credit (DTC) opens the whole federal cascade; Developmental Services Ontario (DSO) opens Passport and the ODSP shortcut; being on the Ontario Disability Support Program (ODSP) or Ontario Works (OW) auto-qualifies a family for a long list of local programs. Knowing these early reshapes the whole answer.
 4. **Income — but ask whether they're on ODSP/OW first.** Income gates or sizes about half the landscape, so it belongs early — *but* if they're on ODSP/OW, that status already bypasses the income test for many local programs, so the income question is needless friction there. Establish ODSP/OW first; ask income (gently) only where it still decides something. Never ask bluntly: "Often these depend on household income — do you happen to know your approximate income from last year's tax return?" Income is information, not identity (see the income-language rule above).
@@ -16602,7 +16605,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Region of Peel
   service_area: Region of Peel
-  former_municipalities: Port Credit|Streetsville|Malton|Cooksville|Clarkson|Meadowvale|Erindale|Lakeview|Dixie|Lorne Park|Sheridan|Lisgar|Churchill Meadows
+  former_municipalities: Port Credit|Streetsville
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -16619,7 +16622,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Region of Peel
   service_area: Region of Peel
-  former_municipalities: Bramalea|Snelgrove|Heart Lake|Springdale|Mount Pleasant|Castlemore|Huttonville
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West
@@ -16636,7 +16638,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Region of Peel
   service_area: Region of Peel
-  former_municipalities: Bolton|Caledon East|Caledon Village|Inglewood|Alton|Palgrave|Cheltenham|Mayfield West|Mono Mills
+  former_municipalities: Bolton|Caledon East
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West
@@ -16652,7 +16654,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: single_tier
   designation: City
   service_area: Toronto
-  former_municipalities: North York|Scarborough|Etobicoke|York|East York|Old Toronto|Willowdale|Downsview|Don Mills|Agincourt|Malvern|Guildwood|Rexdale|Mimico|New Toronto|Long Branch|The Kingsway|Weston|Mount Dennis|Leaside|Thorncliffe Park|Parkdale|Cabbagetown|Riverdale|North York Centre|Scarborough Town Centre
+  former_municipalities: North York|Scarborough|Etobicoke|East York|York|Old Toronto|Weston|Mimico|New Toronto|Long Branch|Leaside
   cmsm: City of Toronto (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Toronto Region (DSO Toronto Region, operated by Surrey Place)
   oh_athome_region: Toronto Central|Central|Central East|Mississauga Halton
@@ -16669,7 +16671,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Region of Halton
   service_area: Region of Halton
-  former_municipalities: Bronte|Kerr Village|Glen Abbey|Palermo|Sheridan|Clearview|Falgarwood
+  former_municipalities: Bronte
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -16686,7 +16688,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Region of Halton
   service_area: Region of Halton
-  former_municipalities: Aldershot|Roseland|Tyandaga|Alton Village|Brant Hills|Headon Forest
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -16703,7 +16704,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Region of Halton
   service_area: Region of Halton
-  former_municipalities: Old Milton|Bronte Meadows|Dempsey|Coates|Beaty|Scott|Harrison|Willmott
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -16720,7 +16720,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Region of Halton
   service_area: Region of Halton
-  former_municipalities: Georgetown|Acton|Glen Williams|Stewarttown|Limehouse|Norval|Ballinafad
+  former_municipalities: Georgetown|Acton
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -16737,7 +16737,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Woodbridge|Maple|Thornhill|Kleinburg|Concord
+  former_municipalities: Woodbridge
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16754,7 +16754,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Unionville|Thornhill|Milliken|Markham Village|Cornell|Berczy Village|Cathedraltown|Box Grove|Cachet|Buttonville
+  former_municipalities: Markham Village
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16771,7 +16771,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: City
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Oak Ridges|Jefferson|Mill Pond|Bayview Hill
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16820,7 +16819,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: King City|Nobleton|Schomberg|Pottageville|Kettleby|Lloydtown|Ansnorveldt|Laskay|Snowball
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16837,7 +16835,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Holland Landing|Sharon|Mount Albert|Queensville|River Drive Park|Brown Hill|Holt|Ravenshoe
+  former_municipalities: Holland Landing|Mount Albert|Queensville
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16854,7 +16852,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Keswick|Sutton|Sutton West|Pefferlaw|Jackson's Point|Belhaven|Baldwin|Virginia|Port Bolster|Udora|Willow Beach
+  former_municipalities: Sutton
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16871,7 +16869,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: Regional Municipality of York
   service_area: Regional Municipality of York
-  former_municipalities: Stouffville|Ballantrae|Musselman's Lake|Gormley
+  former_municipalities: Stouffville
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -16888,7 +16886,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Allenwood|Wasaga Sands|Beachwood
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16905,7 +16902,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Craigleith
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16922,7 +16918,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Stayner|Creemore|New Lowell|Nottawa|Duntroon|Glen Huron|Singhampton|Brentwood|Avening|Sunnidale|Dunedin|Maple Valley
+  former_municipalities: Stayner|Creemore|Sunnidale
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16971,7 +16967,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Lafontaine|Perkinsfield|Wyevale|Wyebridge|Toanche|Balm Beach
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -16988,7 +16983,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Victoria Harbour|Port McNicoll|Waubaushene|Waverley
+  former_municipalities: Victoria Harbour|Port McNicoll
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17005,7 +17000,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Midhurst|Elmvale|Minesing|Phelpston|Anten Mills|Hillsdale
+  former_municipalities: Elmvale|Hillsdale
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17022,7 +17017,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Bradford|Bond Head|Coulson's Hill|Newton Robinson|Deerhurst|Green Valley
+  former_municipalities: Bradford
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -17056,7 +17051,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Town
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Alcona|Lefroy|Stroud|Sandy Cove|Gilford|Belle Ewart|Churchill|Cookstown
+  former_municipalities: Cookstown
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17073,7 +17068,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Angus|Thornton|Baxter|Utopia|Ivy|Egbert
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17090,7 +17084,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Everett|Lisle|Loretto|Hockley|Rosemont|Colgan|Glencairn|Keenansville|Tioga
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -17107,7 +17100,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Oro|Medonte|Hawkestone|Shanty Bay|Craighurst|Horseshoe Valley|Warminster|Moonstone|Edgar|Crown Hill|Rugby
+  former_municipalities: Oro|Medonte
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17124,7 +17117,6 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Brechin|Atherley|Uptergrove|Lagoon City|Longford Mills|Sebright|Udney|Washago|Bayshore Village
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -17141,7 +17133,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   designation: Township
   upper_tier: County of Simcoe
   service_area: County of Simcoe
-  former_municipalities: Coldwater|Washago|Westshore|Port Severn|Severn Bridge|Cumberland Beach|Marchmont|Fesserton|Ardtrea
+  former_municipalities: Coldwater
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka

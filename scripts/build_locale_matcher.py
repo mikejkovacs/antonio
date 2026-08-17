@@ -63,49 +63,60 @@ OUT = ROOT / "web" / "prompt" / "locale_matcher.json"
 # an ordinary word. Catches King, Tiny, Tay, Essa, Oro, Ivy, Holt without a hand list.
 MIN_BARE_ALIAS_CHARS = 5
 
+# ── FUZZY MATCHING FOR VOICE (S1) ────────────────────────────────────────────────────
+# Speech-to-text mangles proper nouns: "Penetanguishene" comes back as "Penny Tang wishing",
+# "Oro-Medonte" as "Oro Medanti". Voice is a first-class MVP requirement, so a mangled
+# municipality name must not be silently indistinguishable from no location at all.
+#
+# FUZZY PROPOSES; IT NEVER ATTACHES ON ITS OWN JUDGEMENT. A false attach serves a family
+# another region's municipal layer and invites a confident local answer for the wrong town —
+# strictly worse than asking. So a near miss routes to the clarifying ask by default, and
+# attaches only when ONE candidate clears the high bar AND the runner-up is well behind it.
+# Both numbers live here and are copied into the artifact, so the TypeScript and Python
+# implementations cannot drift apart on a threshold (check_locale_parity.py runs both).
+FUZZY_MIN_TOKEN_CHARS = 6     # below this, an edit or two is a different word, not a mangling
+FUZZY_PROPOSE = 0.78          # similarity worth asking about
+FUZZY_ATTACH = 0.92           # similarity worth acting on without asking
+FUZZY_RUNNER_UP_GAP = 0.08    # …and only if the next-best candidate is at least this far back
+FUZZY_MAX_WORDS = 7           # longest token, in words, so the runtime knows its window
+
 # One-word aliases whose bare form would fire on ordinary prose. Bare form only: the
 # qualified forms generated below ("Town of X", "X Township") are unaffected, and so is
 # any multi-word alias that contains the token ("Alton Village", "Churchill Meadows").
 RISKY_BARE_ALIASES = {
     # common English words
-    "Cachet": "common English word",
-    "Concord": "common English word",
-    "Dixie": "common English word / region name",
-    "Lisle": "common English word (fabric)",
-    "Maple": "common English word",
-    "Rugby": "common English word (the sport)",
-    "Snowball": "common English word",
-    "Utopia": "common English word",
     # common personal names
-    "Angus": "common personal name",
     "Baldwin": "common personal name",
-    "Baxter": "common personal name",
-    "Beaty": "common personal name",
     "Bronte": "common personal name (the Brontë sisters)",
-    "Churchill": "common personal name",
-    "Clarkson": "common personal name",
-    "Coates": "common personal name",
-    "Colgan": "common personal name",
-    "Cornell": "common personal name / university",
-    "Dempsey": "common personal name",
-    "Edgar": "common personal name",
-    "Egbert": "common personal name",
-    "Everett": "common personal name",
-    "Harrison": "common personal name",
-    "Jefferson": "common personal name",
-    "Loretto": "common personal name",
-    "Scott": "common personal name",
-    "Sharon": "common personal name",
-    "Thornton": "common personal name",
-    "Virginia": "common personal name / US state",
-    "Willmott": "common personal name",
     # better known as a place elsewhere
-    "Brentwood": "better known elsewhere (US/UK)",
-    "Cheltenham": "better known elsewhere (UK)",
-    "Dunedin": "better known elsewhere (NZ)",
-    "Palermo": "better known elsewhere (Italy)",
-    "Stroud": "better known elsewhere (UK)",
     "Tottenham": "better known elsewhere (London)",
+    # ── added with the province-wide spine (S1, 2026-08-17) ──────────────────────
+    # Small uncovered townships and former municipalities whose bare name is an ordinary
+    # word or a very common surname. A false fire here attaches no wrong slice — there is
+    # no slice — but it does tell the turn the family named a place we do not serve, when
+    # what they wrote was a doctor's surname or a figure of speech. That is worse than
+    # silence. Deliberately NOT listed: London, Windsor, Kingston, Chatham, Cambridge,
+    # Perth, Essex, Woodstock, Norwich, Warwick. Those are better known elsewhere too, but
+    # for a municipality the bare name is usually the ONLY form a family writes, and four of
+    # them are areas this arc is about to onboard.
+    "Alfred": "common personal name",
+    "Armour": "common English word",
+    "Arthur": "common personal name",
+    "Athol": "common personal name",
+    "Carling": "common personal name / a beer",
+    "Casey": "common personal name",
+    "Gordon": "common personal name",
+    "Harris": "common personal name",
+    "Hilton": "common personal name / hotel chain",
+    "Hudson": "common personal name",
+    "Laird": "common English word (a Scottish landowner)",
+    "Machin": "common personal name",
+    "Marathon": "common English word (the race)",
+    "Morris": "common personal name",
+    "Prince": "common English word / personal name",
+    "Russell": "common personal name",
+    "Ryerson": "common personal name / university",
+    "Strong": "common English word",
 }
 
 
@@ -120,13 +131,14 @@ RISKY_BARE_ALIASES = {
 #     write, and the entry has to say which;
 #   - NEVER add an entry to make a validator quiet. It is a statement about which family is
 #     more likely to have typed the word.
-# Empty today. The first entry is Wave 4's, when Northumberland's Township of Hamilton
-# collides with the City of Hamilton (measured: the only 2 of 406 live tokens the whole
-# 41-area expansion breaks — `notes/ontario_wave_manifest.md`).
+# Note this map now fires ONLY on a covered-vs-covered collision. A token claimed by a
+# covered area and an uncovered one is settled mechanically by served-beats-unserved (see
+# build()), so the Hamilton case this map was originally written for — the City against
+# Northumberland's township — never reaches it.
 AMBIGUOUS_TOKEN_RESOLUTIONS: dict = {
-    # "hamilton": ("hamilton", "City of Hamilton 569,353 vs Township of Hamilton 11,059; "
-    #              "the township stays reachable as 'Hamilton Township' and 'Township of "
-    #              "Hamilton', which is how Northumberland residents write it"),
+    "york": ("york", "York Region 1,173,334 is a CURRENT place name; the City of York was "
+                     "amalgamated into Toronto in 1998 and its residents write 'Toronto' or "
+                     "their neighbourhood. Owner decision 2026-08-14."),
 }
 
 
@@ -174,18 +186,52 @@ def area_forms(group: dict) -> list:
             f"Regional Municipality of {short}", f"County of {short}", f"{short} County"]
 
 
+def describe(kind: str, name: str, row: dict = None, group: dict = None) -> str:
+    """A phrase a family would recognise, for the clarifying ask.
+
+    Decision 7 is explicit that an ambiguous locale is resolved by naming the PLACES —
+    "Clearview near Oakville, or Clearview Township near Collingwood?" — never by asking
+    which region someone is in. Most people cannot answer the second question; a Mississauga
+    resident knows they live in Mississauga and does not necessarily know Mississauga is in
+    Peel. So every token carries the wording of the place that claimed it, built here where
+    the designation and the upper tier are in hand, rather than reconstructed at request
+    time from a slug."""
+    if kind == "area":
+        return f"the {group['full']}"
+    if kind == "separated city":
+        return f"the City of {name}"
+    where = f", in the {row['upper_tier']}" if row.get("upper_tier") else ""
+    designation = row.get("designation") or ""
+    formal = f"{designation} of {row['municipality']}" if designation else row["municipality"]
+    if kind == "municipality":
+        return f"the {formal}{where}"
+    return f"{name}, a former municipality of the {formal}{where}"
+
+
 def build() -> dict:
     groups = sc.area_groups()
     slug_of_full = {g["full"]: g["slug"] for g in groups}
 
-    # candidate token -> {slug: [source label, ...]}
-    candidates = defaultdict(lambda: defaultdict(list))
+    # token -> {"covered": {slug: [source, ...]}, "uncovered": [description, ...],
+    #           "bare": name-or-None, "places": [description, ...]}
+    def blank():
+        return {"covered": defaultdict(list), "uncovered": [], "bare": None, "places": []}
 
-    def add(form: str, slug: str, source: str, bare_name: str = None):
+    candidates = defaultdict(blank)
+
+    def add(form: str, slug: str, source: str, description: str, bare_name: str = None):
         key = normalize(form)
-        if key:
-            candidates[key][slug].append(source)
-            candidates[key]["_bare"] = bare_name  # type: ignore[index]
+        if not key:
+            return
+        c = candidates[key]
+        if slug:
+            c["covered"][slug].append(source)
+        else:
+            c["uncovered"].append(description)
+        if description not in c["places"]:
+            c["places"].append(description)
+        if bare_name:
+            c["bare"] = bare_name
 
     for g in groups:
         for form in area_forms(g):
@@ -193,38 +239,47 @@ def build() -> dict:
             # bare_name=None). That heuristic exists for obscure settlement aliases, not
             # for the six words the prompt itself teaches the model to use — dropping bare
             # "Peel" (4 chars) would gut the most-used locale token in the vocabulary.
-            # They are still subject to the ambiguity rule, which is what keeps bare "York"
-            # out. Residual risk accepted and named: "Simcoe" is also a town in Norfolk
-            # County, which we do not cover, so a Norfolk family writing it gets the
-            # County of Simcoe slice; the answer still bridges the locale, and they can
-            # correct it.
-            add(form, g["slug"], "area name")
+            # They are still subject to the ambiguity rule. Bare "York" used to be dropped
+            # by it; since 2026-08-14 it is RESOLVED to York Region by declaration instead
+            # (AMBIGUOUS_TOKEN_RESOLUTIONS), which is the single largest recall repair in
+            # the table — 1,173,334 people getting their own region's name back.
+            add(form, g["slug"], "area name", describe("area", form, group=g))
         for city in g["separated"]:
             # Barrie / Orillia: municipally single-tier, but the County of Simcoe is their
             # Service System Manager, so they route to the Simcoe slice (shard_classify).
             # They are not crosswalk rows, so their designation is not data — both are
             # cities, which is why the map is typed as {city: area} and not {place: area}.
             for form in municipality_forms(city, "City"):
-                add(form, g["slug"], "separated city", bare_name=city if form == city else None)
+                add(form, g["slug"], "separated city", describe("separated city", city),
+                    bare_name=city if form == city else None)
 
-    for r in sc.load("geography_crosswalk"):
+    for r in sc.spine():
         muni = r["municipality"]
-        slug = slug_of_full[r["service_area"]]
+        # A SPINE row (covered=false) contributes tokens with NO area. That is the whole
+        # point of the spine: the name is recognised, so the turn can say plainly that we
+        # have no local specifics for it, instead of behaving as though the family named
+        # nowhere. It attaches no slice, because there is none to attach.
+        slug = slug_of_full[r["service_area"]] if r.get("covered") != "false" else None
         for form in municipality_forms(muni, r["designation"]):
-            add(form, slug, "municipality", bare_name=muni if form == muni else None)
+            add(form, slug, "municipality", describe("municipality", muni, row=r),
+                bare_name=muni if form == muni else None)
         for alias in (r.get("former_municipalities") or "").split("|"):
             alias = alias.strip()
             if alias:
-                add(alias, slug, f"former municipality of {muni}", bare_name=alias)
+                add(alias, slug, f"former municipality of {muni}",
+                    describe("former", alias, row=r), bare_name=alias)
 
-    tokens, ambiguous, risky, resolved = {}, {}, {}, {}
-    for key, hits in sorted(candidates.items()):
-        bare_name = hits.pop("_bare", None)  # type: ignore[arg-type]
-        slugs = sorted(hits)
+    tokens, uncovered, ambiguous, places = {}, {}, {}, {}
+    risky, resolved, served_over_unserved = {}, {}, {}
+    for key, c in sorted(candidates.items()):
+        slugs = sorted(c["covered"])
+        bare_name = c["bare"]
+
         if len(slugs) > 1:
             decision = AMBIGUOUS_TOKEN_RESOLUTIONS.get(key)
             if not decision:
                 ambiguous[key] = slugs
+                places[key] = c["places"]
                 continue
             winner, reason = decision
             if winner not in slugs:
@@ -236,6 +291,17 @@ def build() -> dict:
                              "reason": reason}
             tokens[key] = winner
             continue
+
+        # SERVED BEATS UNSERVED (S1, 2026-08-14). A token claimed by one covered area and one
+        # or more uncovered ones goes to the covered area. Drop-on-ambiguity exists to stop a
+        # false attach, and there is no false attach available here: the uncovered claimant
+        # has no slice, so dropping the token protects nothing and costs the served family
+        # everything. It is what keeps the City of Hamilton its own name against
+        # Northumberland's Township of Hamilton — measured in E0b as the ONLY live token the
+        # whole 41-area expansion would have broken.
+        if slugs and c["uncovered"]:
+            served_over_unserved[key] = {"to": slugs[0], "over": c["uncovered"]}
+
         if bare_name and " " not in key:
             if len(key) < MIN_BARE_ALIAS_CHARS:
                 risky[key] = f"bare alias shorter than {MIN_BARE_ALIAS_CHARS} characters"
@@ -243,7 +309,12 @@ def build() -> dict:
             if bare_name in RISKY_BARE_ALIASES:
                 risky[key] = RISKY_BARE_ALIASES[bare_name]
                 continue
-        tokens[key] = slugs[0]
+
+        places[key] = c["places"]
+        if slugs:
+            tokens[key] = slugs[0]
+        else:
+            uncovered[key] = c["places"]
 
     unused = sorted(set(RISKY_BARE_ALIASES) - {n for n in RISKY_BARE_ALIASES
                                                if normalize(n) in risky})
@@ -257,12 +328,32 @@ def build() -> dict:
             "'Churchill' token. Per turn: a user turn contributes every area it names; an "
             "assistant turn contributes only when it names exactly ONE area (a locale "
             "bridge names one — an enumeration or a clarifying question names several). "
-            "Union across the whole history, so the attached set only ever grows."
+            "Union across the whole history, so the attached set only ever grows. "
+            "`tokens` attach a slice. `uncovered_tokens` and `excluded_ambiguous` attach "
+            "nothing and instead raise a per-request SIGNAL in the message stream — never "
+            "in the cached prefix (web/lib/locale.ts localeSignal)."
         ),
         "area_slugs": sc.area_slugs(),
         "tokens": tokens,
+        # Ontario municipalities we RECOGNISE but do not serve. Value = the phrasings of the
+        # place(s) claiming the token, for a clarifying question that names places.
+        "uncovered_tokens": sorted(uncovered),
         "excluded_ambiguous": ambiguous,
+        # token -> the phrasing(s) of the place(s) that claimed it, for a clarifying question
+        # that names PLACES rather than asking which region someone is in (decision 7).
+        # Covers every matchable token, ambiguous ones included.
+        "places": places,
+        # Shared thresholds for the fuzzy pass, in the artifact so the two implementations
+        # (web/lib/locale.ts, scripts/locale_match.py) cannot drift apart on a number.
+        "fuzzy": {
+            "min_token_chars": FUZZY_MIN_TOKEN_CHARS,
+            "propose": FUZZY_PROPOSE,
+            "attach": FUZZY_ATTACH,
+            "runner_up_gap": FUZZY_RUNNER_UP_GAP,
+            "max_words": FUZZY_MAX_WORDS,
+        },
         "resolved_ambiguous": resolved,
+        "served_over_unserved": served_over_unserved,
         "excluded_risky_bare": risky,
         "_unused_risky_entries": unused,
     }
@@ -292,11 +383,13 @@ def main():
             + ", ".join(data["_unused_risky_entries"]) + "\n")
     sys.stderr.write(
         f"  LOCALE MATCHER — {len(data['tokens'])} tokens over {len(data['area_slugs'])} areas · "
+        f"{len(data['uncovered_tokens'])} recognised-but-unserved · "
         f"{len(data['excluded_ambiguous'])} dropped as ambiguous "
         f"({', '.join(sorted(data['excluded_ambiguous'])[:6])}"
         f"{'…' if len(data['excluded_ambiguous']) > 6 else ''}) · "
         f"{len(data['resolved_ambiguous'])} ambiguous but RESOLVED by declaration"
         f"{' (' + ', '.join(sorted(data['resolved_ambiguous'])) + ')' if data['resolved_ambiguous'] else ''} · "
+        f"{len(data['served_over_unserved'])} kept by served-beats-unserved · "
         f"{len(data['excluded_risky_bare'])} dropped as risky bare forms\n")
 
 

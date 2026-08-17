@@ -27,7 +27,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Oakville
   municipality_type: lower_tier
   upper_tier: Region of Halton
-  former_municipalities: Bronte|Kerr Village|Glen Abbey|Palermo|Sheridan|Clearview|Falgarwood
+  former_municipalities: Bronte
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -40,7 +40,6 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Burlington
   municipality_type: lower_tier
   upper_tier: Region of Halton
-  former_municipalities: Aldershot|Roseland|Tyandaga|Alton Village|Brant Hills|Headon Forest
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -53,7 +52,6 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Milton
   municipality_type: lower_tier
   upper_tier: Region of Halton
-  former_municipalities: Old Milton|Bronte Meadows|Dempsey|Coates|Beaty|Scott|Harrison|Willmott
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -66,7 +64,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Halton Hills
   municipality_type: lower_tier
   upper_tier: Region of Halton
-  former_municipalities: Georgetown|Acton|Glen Williams|Stewarttown|Limehouse|Norval|Ballinafad
+  former_municipalities: Georgetown|Acton
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton

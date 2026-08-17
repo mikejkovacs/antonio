@@ -335,15 +335,38 @@ def parse_args(argv):
     return ids, out, model, max_tokens, thinking, context_mode, wave_areas, observe_wire
 
 
+def with_locale_signal(messages: list, areas: list) -> list:
+    """Production's per-request LOCATION NOTE, reproduced for the gate.
+
+    Since session S1 the chat route appends a one-line note to the last user message when no
+    slice could be attached and the family nonetheless named a place — an Ontario
+    municipality we do not serve, an ambiguous name, or something a speech-to-text pass
+    appears to have mangled (web/lib/locale.ts detectLocale, app/api/chat/route.ts).
+
+    It is reproduced here on the SAME condition production uses — only when the arm attaches
+    no slice — because a gate that graded turns production never sends is a gate on a system
+    nobody ships. It rides in the message stream, after the cached blocks, so it costs the
+    prefix nothing and the cache cascade is untouched."""
+    if areas:
+        return messages
+    signal = locale_match.detect_locale(list(messages))["signal"]
+    if not signal:
+        return messages
+    out = [dict(m) for m in messages]
+    out[-1]["content"] = out[-1]["content"] + "\n\n" + signal
+    return out
+
+
 def run_single(client, sc):
     """One-shot scenario. Returns a flat result record (backward-compatible shape)."""
     user_message = first_user_message(sc, sc["user_query"])
-    areas = scenario_areas(sc, [{"role": "user", "content": user_message}])
+    messages = [{"role": "user", "content": user_message}]
+    areas = scenario_areas(sc, messages)
     t0 = time.time()
     response = client.messages.create(
         model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(areas),
         thinking=thinking_param(),
-        messages=[{"role": "user", "content": user_message}],
+        messages=with_locale_signal(messages, areas),
     )
     duration = time.time() - t0
     text = "".join(b.text for b in response.content if b.type == "text")
@@ -385,7 +408,7 @@ def run_multi(client, sc):
         t0 = time.time()
         response = client.messages.create(
             model=MODEL, max_tokens=MAX_TOKENS, system=cached_system(areas),
-            thinking=thinking_param(), messages=messages,
+            thinking=thinking_param(), messages=with_locale_signal(messages, areas),
         )
         duration = time.time() - t0
         text = "".join(b.text for b in response.content if b.type == "text")

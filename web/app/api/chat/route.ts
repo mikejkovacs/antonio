@@ -6,7 +6,7 @@ import {
   THINKING_OFF,
 } from "@/lib/anthropic";
 import { assembleSystemPrompt, getPromptVersion } from "@/lib/context";
-import { detectAreas } from "@/lib/locale";
+import { detectLocale } from "@/lib/locale";
 import { logTurn } from "@/lib/db";
 
 export const runtime = "nodejs";
@@ -47,11 +47,31 @@ export async function POST(req: Request) {
     return new Response("Bad request", { status: 400 });
   }
 
-  const areas = detectAreas(messages);
+  const { areas, signal } = detectLocale(messages);
   const system = assembleSystemPrompt(areas);
   const userTurns = messages.filter((m) => m.role === "user");
   const lastUser = userTurns.at(-1)?.content ?? "";
   const turnIndex = userTurns.length - 1;
+
+  // THE LOCATION NOTE RIDES IN THE MESSAGE STREAM, NOT THE PREFIX.
+  //
+  // When no slice could be attached and the family nonetheless named a place — an Ontario
+  // municipality we do not serve, a name that means two places, or something the
+  // speech-to-text pass appears to have mangled — lib/locale.ts produces one line saying so.
+  // Before this the model was told nothing in any of those cases, so a dropped token was
+  // indistinguishable from a family who had not mentioned where they live.
+  //
+  // It is appended to the LAST USER MESSAGE and never to the system blocks. Those blocks
+  // carry the two cache breakpoints, and they are shared: the core is byte-identical for
+  // every user in the province. One per-request byte ahead of a breakpoint would turn that
+  // shared entry into a per-user entry and reintroduce cold-write economics for everyone
+  // (lib/context.ts, retrieval_design.md §9). `lastUser` is captured above, so the turn log
+  // still records what the family actually wrote.
+  const outbound: ClientMessage[] = signal
+    ? messages.map((m, i) =>
+        i === messages.length - 1 ? { ...m, content: `${m.content}\n\n${signal}` } : m,
+      )
+    : messages;
 
   const result = streamText({
     model: anthropic(MODEL),
@@ -61,7 +81,7 @@ export async function POST(req: Request) {
     // cache_control (see lib/context.ts for the cascade, lib/anthropic.ts for the
     // cacheControl value both this route and /api/warm share).
     system,
-    messages: messages as ModelMessage[],
+    messages: outbound as ModelMessage[],
     onFinish: async ({ text, usage, providerMetadata }) => {
       const cacheWrite = providerMetadata?.anthropic?.cacheCreationInputTokens;
       await logTurn({

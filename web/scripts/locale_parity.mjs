@@ -27,7 +27,7 @@ try {
     { cwd: web, stdio: ["ignore", "inherit", "inherit"] },
   );
 
-  const { detectAreas, areasInText } = await import(
+  const { detectAreas, areasInText, detectLocale } = await import(
     pathToFileURL(join(out, "locale.js")).href
   );
   const fixtures = JSON.parse(readFileSync(fixturesPath, "utf8"));
@@ -35,6 +35,9 @@ try {
   console.log(JSON.stringify({
     text_cases: fixtures.text_cases.map((c) => areasInText(c.text)),
     conversation_cases: fixtures.conversation_cases.map((c) => detectAreas(c.turns)),
+    // The signal is per-request content the harness must reproduce exactly: it rides in
+    // the message stream, so a divergence would grade a turn production never sends.
+    locale_cases: fixtures.locale_cases.map((c) => detectLocale(c.turns)),
   }));
 } finally {
   rmSync(out, { recursive: true, force: true });

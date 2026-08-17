@@ -467,12 +467,14 @@ INDEX below lists which areas have a slice. Two tables describe the municipal la
         # ── geography_crosswalk: general framing in core, per-area routing in the slices ──
         ("both", f"""geography_crosswalk ({geo_breakdown}): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
-school_boards) plus former_municipalities aliases (e.g. Dundas/Ancaster -> Hamilton;
-Streetsville/Port Credit/Malton -> Mississauga; Bramalea -> Brampton; Bolton/Caledon East
--> Caledon; Woodbridge/Maple/Kleinburg -> Vaughan; Unionville -> Markham; Keswick/Sutton ->
-Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham -> New Tecumseth;
-Stayner/Creemore -> Clearview; Bond Head -> Bradford West Gwillimbury; Coldwater -> Severn).
-Use it to (a) recognize a locale from a former-municipality or neighbourhood
+school_boards) plus former_municipalities aliases — places that were their OWN municipality
+before amalgamation (e.g. Dundas/Ancaster -> Hamilton; Streetsville/Port Credit ->
+Mississauga; Bolton/Caledon East -> Caledon; Georgetown/Acton -> Halton Hills; Woodbridge ->
+Vaughan; Sutton -> Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham
+-> New Tecumseth; Stayner/Creemore -> Clearview; Coldwater -> Severn). Neighbourhood and
+subdivision names are deliberately NOT aliases — Malton, Bramalea, Aldershot, Glen Abbey and
+their kind were never municipalities. If a family writes one, ASK which city; do not guess
+which municipality it sits in. Use it to (a) recognize a locale from a former-municipality
 name, and (b) name the correct regional body. """),
         # The core keeps the two-tier CONCEPT (it needs it to bridge a locale and to know the
         # detail exists); the per-region specifics travel with their slice.

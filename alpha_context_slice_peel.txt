@@ -36,7 +36,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
   municipality: Mississauga
   municipality_type: lower_tier
   upper_tier: Region of Peel
-  former_municipalities: Port Credit|Streetsville|Malton|Cooksville|Clarkson|Meadowvale|Erindale|Lakeview|Dixie|Lorne Park|Sheridan|Lisgar|Churchill Meadows
+  former_municipalities: Port Credit|Streetsville
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -49,7 +49,6 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
   municipality: Brampton
   municipality_type: lower_tier
   upper_tier: Region of Peel
-  former_municipalities: Bramalea|Snelgrove|Heart Lake|Springdale|Mount Pleasant|Castlemore|Huttonville
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West
@@ -62,7 +61,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
   municipality: Caledon
   municipality_type: lower_tier
   upper_tier: Region of Peel
-  former_municipalities: Bolton|Caledon East|Caledon Village|Inglewood|Alton|Palgrave|Cheltenham|Mayfield West|Mono Mills
+  former_municipalities: Bolton|Caledon East
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West

@@ -59,6 +59,27 @@ def main():
 
     failures = []
     checked = 0
+
+    # The signal cases compare the WHOLE result (areas + the exact signal text) between the
+    # two implementations, and the fixture's own expectation against a distinguishing
+    # substring. Full-text equality is what makes this a drift guard; substring
+    # expectations are what keep the fixture file readable when the wording is tuned.
+    for case, ts in zip(fixtures.get("locale_cases", []), node.get("locale_cases", [])):
+        checked += 1
+        py = locale_match.detect_locale(case["turns"])
+        if py != ts:
+            failures.append(f"[DRIFT]  {case['name']}: python {py} vs runtime {ts}")
+        if py["areas"] != case["expect_areas"]:
+            failures.append(f"[python] {case['name']}: expected areas "
+                            f"{case['expect_areas']}, got {py['areas']}")
+        want = case["expect_signal"]
+        if want is None:
+            if py["signal"] is not None:
+                failures.append(f"[python] {case['name']}: expected no signal, got {py['signal']!r}")
+        elif py["signal"] is None or want not in py["signal"]:
+            failures.append(f"[python] {case['name']}: signal should contain {want!r}, "
+                            f"got {py['signal']!r}")
+
     for kind, runner in (
         ("text_cases", lambda c: locale_match.areas_in_text(c["text"])),
         ("conversation_cases", lambda c: locale_match.detect_areas(c["turns"])),

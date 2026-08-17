@@ -1,7 +1,7 @@
 {
   "_generated_by": "scripts/build_locale_matcher.py — do not hand-edit",
   "_source": "data/geography_crosswalk.csv via scripts/shard_classify.py",
-  "_matching_rules": "Normalize text and tokens identically (lowercase; drop apostrophes; hyphens and slashes to spaces; collapse whitespace), then match tokens on word boundaries, LONGEST TOKEN FIRST so 'Churchill Meadows' cannot also fire the 'Churchill' token. Per turn: a user turn contributes every area it names; an assistant turn contributes only when it names exactly ONE area (a locale bridge names one — an enumeration or a clarifying question names several). Union across the whole history, so the attached set only ever grows.",
+  "_matching_rules": "Normalize text and tokens identically (lowercase; drop apostrophes; hyphens and slashes to spaces; collapse whitespace), then match tokens on word boundaries, LONGEST TOKEN FIRST so 'Churchill Meadows' cannot also fire the 'Churchill' token. Per turn: a user turn contributes every area it names; an assistant turn contributes only when it names exactly ONE area (a locale bridge names one — an enumeration or a clarifying question names several). Union across the whole history, so the attached set only ever grows. `tokens` attach a slice. `uncovered_tokens` and `excluded_ambiguous` attach nothing and instead raise a per-request SIGNAL in the message stream — never in the cached prefix (web/lib/locale.ts localeSignal).",
   "area_slugs": [
     "hamilton",
     "toronto",
@@ -14,51 +14,18 @@
     "acton": "halton",
     "adjala tosorontio": "simcoe",
     "adjala tosorontio township": "simcoe",
-    "agincourt": "toronto",
-    "alcona": "simcoe",
-    "aldershot": "halton",
-    "allenwood": "simcoe",
     "alliston": "simcoe",
-    "alton": "peel",
-    "alton village": "halton",
     "ancaster": "hamilton",
-    "ansnorveldt": "york",
-    "anten mills": "simcoe",
-    "ardtrea": "simcoe",
-    "atherley": "simcoe",
     "aurora": "york",
-    "avening": "simcoe",
-    "ballantrae": "york",
-    "ballinafad": "halton",
-    "balm beach": "simcoe",
     "barrie": "simcoe",
-    "bayshore village": "simcoe",
-    "bayview hill": "york",
-    "beachwood": "simcoe",
     "beeton": "simcoe",
-    "belhaven": "york",
-    "belle ewart": "simcoe",
-    "berczy village": "york",
     "bolton": "peel",
-    "bond head": "simcoe",
-    "box grove": "york",
     "bradford": "simcoe",
     "bradford west gwillimbury": "simcoe",
-    "bramalea": "peel",
     "brampton": "peel",
-    "brant hills": "halton",
-    "brechin": "simcoe",
-    "bronte meadows": "halton",
-    "brown hill": "york",
     "burlington": "halton",
-    "buttonville": "york",
-    "cabbagetown": "toronto",
     "caledon": "peel",
     "caledon east": "peel",
-    "caledon village": "peel",
-    "castlemore": "peel",
-    "cathedraltown": "york",
-    "churchill meadows": "peel",
     "city of barrie": "simcoe",
     "city of brampton": "peel",
     "city of burlington": "halton",
@@ -69,139 +36,63 @@
     "city of richmond hill": "york",
     "city of toronto": "toronto",
     "city of vaughan": "york",
+    "clearview": "simcoe",
     "clearview township": "simcoe",
     "coldwater": "simcoe",
     "collingwood": "simcoe",
     "cookstown": "simcoe",
-    "cooksville": "peel",
-    "coulsons hill": "simcoe",
     "county of halton": "halton",
     "county of peel": "peel",
     "county of simcoe": "simcoe",
     "county of york": "york",
-    "craighurst": "simcoe",
-    "craigleith": "simcoe",
     "creemore": "simcoe",
-    "crown hill": "simcoe",
-    "cumberland beach": "simcoe",
-    "deerhurst": "simcoe",
-    "don mills": "toronto",
-    "downsview": "toronto",
     "dundas": "hamilton",
-    "duntroon": "simcoe",
     "east gwillimbury": "york",
     "east york": "toronto",
     "elmvale": "simcoe",
-    "erindale": "peel",
     "essa township": "simcoe",
     "etobicoke": "toronto",
-    "falgarwood": "halton",
-    "fesserton": "simcoe",
     "flamborough": "hamilton",
     "georgetown": "halton",
     "georgina": "york",
-    "gilford": "simcoe",
     "glanbrook": "hamilton",
-    "glen abbey": "halton",
-    "glen huron": "simcoe",
-    "glen williams": "halton",
-    "glencairn": "simcoe",
-    "gormley": "york",
-    "green valley": "simcoe",
-    "guildwood": "toronto",
     "halton": "halton",
     "halton county": "halton",
     "halton hills": "halton",
     "halton region": "halton",
     "hamilton": "hamilton",
-    "hawkestone": "simcoe",
-    "headon forest": "halton",
-    "heart lake": "peel",
     "hillsdale": "simcoe",
-    "hockley": "simcoe",
     "holland landing": "york",
-    "horseshoe valley": "simcoe",
-    "huttonville": "peel",
-    "inglewood": "peel",
     "innisfil": "simcoe",
-    "jacksons point": "york",
-    "keenansville": "simcoe",
-    "kerr village": "halton",
-    "keswick": "york",
-    "kettleby": "york",
-    "king city": "york",
     "king township": "york",
-    "kleinburg": "york",
-    "lafontaine": "simcoe",
-    "lagoon city": "simcoe",
-    "lakeview": "peel",
-    "laskay": "york",
     "leaside": "toronto",
-    "lefroy": "simcoe",
-    "limehouse": "halton",
-    "lisgar": "peel",
-    "lloydtown": "york",
     "long branch": "toronto",
-    "longford mills": "simcoe",
-    "lorne park": "peel",
-    "malton": "peel",
-    "malvern": "toronto",
-    "maple valley": "simcoe",
-    "marchmont": "simcoe",
     "markham": "york",
     "markham village": "york",
-    "mayfield west": "peel",
-    "meadowvale": "peel",
     "medonte": "simcoe",
-    "midhurst": "simcoe",
     "midland": "simcoe",
-    "mill pond": "york",
-    "milliken": "york",
     "milton": "halton",
     "mimico": "toronto",
-    "minesing": "simcoe",
     "mississauga": "peel",
-    "mono mills": "peel",
-    "moonstone": "simcoe",
     "mount albert": "york",
-    "mount dennis": "toronto",
-    "mount pleasant": "peel",
-    "musselmans lake": "york",
-    "new lowell": "simcoe",
     "new tecumseth": "simcoe",
     "new toronto": "toronto",
     "newmarket": "york",
-    "newton robinson": "simcoe",
-    "nobleton": "york",
     "north york": "toronto",
-    "north york centre": "toronto",
-    "norval": "halton",
-    "nottawa": "simcoe",
-    "oak ridges": "york",
     "oakville": "halton",
-    "old milton": "halton",
     "old toronto": "toronto",
     "orillia": "simcoe",
     "oro medonte": "simcoe",
     "oro medonte township": "simcoe",
-    "palgrave": "peel",
-    "parkdale": "toronto",
     "peel": "peel",
     "peel county": "peel",
     "peel region": "peel",
-    "pefferlaw": "york",
     "penetanguishene": "simcoe",
-    "perkinsfield": "simcoe",
-    "phelpston": "simcoe",
-    "port bolster": "york",
     "port credit": "peel",
     "port mcnicoll": "simcoe",
-    "port severn": "simcoe",
-    "pottageville": "york",
     "queensville": "york",
     "ramara": "simcoe",
     "ramara township": "simcoe",
-    "ravenshoe": "york",
     "region of halton": "halton",
     "region of peel": "peel",
     "region of simcoe": "simcoe",
@@ -210,45 +101,24 @@
     "regional municipality of peel": "peel",
     "regional municipality of simcoe": "simcoe",
     "regional municipality of york": "york",
-    "rexdale": "toronto",
     "richmond hill": "york",
-    "river drive park": "york",
-    "riverdale": "toronto",
-    "roseland": "halton",
-    "rosemont": "simcoe",
-    "sandy cove": "simcoe",
     "scarborough": "toronto",
-    "scarborough town centre": "toronto",
-    "schomberg": "york",
-    "sebright": "simcoe",
     "severn": "simcoe",
-    "severn bridge": "simcoe",
     "severn township": "simcoe",
-    "shanty bay": "simcoe",
     "simcoe": "simcoe",
     "simcoe county": "simcoe",
     "simcoe region": "simcoe",
-    "singhampton": "simcoe",
-    "snelgrove": "peel",
-    "springdale": "peel",
     "springwater": "simcoe",
     "springwater township": "simcoe",
     "stayner": "simcoe",
-    "stewarttown": "halton",
     "stoney creek": "hamilton",
     "stouffville": "york",
     "streetsville": "peel",
     "sunnidale": "simcoe",
     "sutton": "york",
-    "sutton west": "york",
     "tay township": "simcoe",
     "tecumseth": "simcoe",
-    "the kingsway": "toronto",
-    "thorncliffe park": "toronto",
-    "thornhill": "york",
     "tiny township": "simcoe",
-    "tioga": "simcoe",
-    "toanche": "simcoe",
     "toronto": "toronto",
     "town of aurora": "york",
     "town of bradford west gwillimbury": "simcoe",
@@ -276,89 +146,5767 @@
     "township of springwater": "simcoe",
     "township of tay": "simcoe",
     "township of tiny": "simcoe",
-    "tyandaga": "halton",
-    "udney": "simcoe",
-    "udora": "york",
-    "unionville": "york",
-    "uptergrove": "simcoe",
     "vaughan": "york",
     "victoria harbour": "simcoe",
-    "warminster": "simcoe",
     "wasaga beach": "simcoe",
-    "wasaga sands": "simcoe",
-    "washago": "simcoe",
-    "waubaushene": "simcoe",
-    "waverley": "simcoe",
     "weston": "toronto",
-    "westshore": "simcoe",
     "whitchurch stouffville": "york",
-    "willow beach": "york",
-    "willowdale": "toronto",
     "woodbridge": "york",
-    "wyebridge": "simcoe",
-    "wyevale": "simcoe",
+    "york": "york",
     "york county": "york",
     "york region": "york"
   },
-  "excluded_ambiguous": {
+  "uncovered_tokens": [
+    "addington highlands",
+    "addington highlands township",
+    "adelaide",
+    "adelaide metcalfe",
+    "adelaide metcalfe township",
+    "admaston",
+    "admaston bromley",
+    "admaston bromley township",
+    "adolphustown",
+    "ailsa craig",
+    "albemarle",
+    "alberton",
+    "alberton township",
+    "aldborough",
+    "alexandria",
+    "alfred and plantagenet",
+    "alfred and plantagenet township",
+    "algonquin highlands",
+    "algonquin highlands township",
+    "alice and fraser",
+    "almonte",
+    "alnwick",
+    "alnwick haldimand",
+    "alnwick haldimand township",
+    "alvinston",
+    "amabel",
+    "amaranth",
+    "amaranth township",
+    "ameliasburgh",
+    "amherst island",
+    "amherstburg",
+    "and ernestown",
+    "anderdon",
+    "anson, hindon and minden",
+    "arkona",
+    "armour township",
+    "armstrong",
+    "armstrong township",
+    "arnprior",
+    "arran",
+    "arran elderslie",
+    "artemesia",
+    "ashfield",
+    "ashfield colborne wawanosh",
+    "ashfield colborne wawanosh township",
+    "asphodel",
+    "asphodel norwood",
+    "asphodel norwood township",
+    "assiginack",
+    "assiginack township",
+    "athens",
+    "athens township",
+    "atikokan",
+    "atwood",
+    "augusta",
+    "augusta township",
+    "aylmer",
+    "bagot and blythfield",
+    "bagot, blythfield and brougham",
+    "baldwin township",
+    "bancroft",
+    "bangor, wicklow and mcclure",
+    "barclay",
+    "barrie island",
+    "barrie, clarendon and miller",
+    "barrys bay",
+    "bastard and south burgess",
+    "bathurst",
+    "bayfield",
+    "bayham",
+    "beachburg",
+    "beardmore",
+    "beckwith",
+    "beckwith township",
+    "bedford",
+    "belle river",
+    "belleville",
+    "belmont",
+    "belmont and methuen",
+    "bentinck",
+    "bexley",
+    "bicroft",
+    "biddulph",
+    "billings",
+    "billings township",
+    "black river matheson",
+    "black river matheson township",
+    "blandford blenheim",
+    "blandford blenheim township",
+    "blanshard",
+    "blind river",
+    "bloomfield",
+    "bluewater",
+    "blyth",
+    "bobcaygeon",
+    "bobcaygeon verulam",
+    "bonfield",
+    "bonfield township",
+    "bonnechere valley",
+    "bonnechere valley township",
+    "bosanquet",
+    "bracebridge",
+    "braeside",
+    "brant",
+    "brantford",
+    "brethour",
+    "brethour township",
+    "brighton",
+    "brock",
+    "brock township",
+    "brockton",
+    "brockville",
+    "bromley",
+    "brooke",
+    "brooke alvinston",
+    "brougham",
+    "bruce mines",
+    "brudenell and lyndoch",
+    "brudenell, lyndoch and raglan",
+    "brudenell, lyndoch and raglan township",
+    "brussels",
+    "burford",
+    "burks falls",
+    "burleigh and anstruther",
+    "burpee and mills",
+    "burpee and mills township",
+    "caledonia",
+    "callander",
+    "calvin",
+    "cambridge",
+    "camden east",
+    "campbellford",
+    "capreol",
+    "caradoc",
+    "carden",
+    "carden dalton",
+    "cardiff",
+    "cardinal",
+    "carleton place",
+    "carling township",
+    "carlow",
+    "carlow mayo",
+    "carlow mayo township",
+    "carrick",
+    "casey township",
+    "casselman",
+    "cavan",
+    "cavan monaghan",
+    "cavan monaghan township",
+    "central elgin",
+    "central frontenac",
+    "central frontenac township",
+    "central huron",
+    "central manitoulin",
+    "centre hastings",
+    "centre wellington",
+    "centre wellington township",
+    "chalk river",
+    "chamberlain",
+    "chamberlain township",
+    "champlain",
+    "champlain township",
+    "chandos",
+    "chapleau",
+    "chapleau township",
+    "chapple",
+    "chapple township",
+    "charlottenburgh",
+    "charlton",
+    "charlton and dack",
+    "chatham",
+    "chatham kent",
+    "chatsworth",
+    "chatsworth township",
+    "chesley",
+    "chesterville",
+    "chisholm",
+    "chisholm township",
+    "city of belleville",
+    "city of brantford",
+    "city of brockville",
+    "city of cambridge",
+    "city of clarence rockland",
+    "city of cornwall",
+    "city of dryden",
+    "city of elliot lake",
+    "city of greater sudbury",
+    "city of guelph",
+    "city of kawartha lakes",
+    "city of kenora",
+    "city of kingston",
+    "city of kitchener",
+    "city of london",
+    "city of niagara falls",
+    "city of north bay",
+    "city of oshawa",
+    "city of ottawa",
+    "city of owen sound",
+    "city of pembroke",
+    "city of peterborough",
+    "city of pickering",
+    "city of port colborne",
+    "city of quinte west",
+    "city of sarnia",
+    "city of sault ste. marie",
+    "city of st. catharines",
+    "city of st. thomas",
+    "city of stratford",
+    "city of temiskaming shores",
+    "city of thorold",
+    "city of thunder bay",
+    "city of timmins",
+    "city of waterloo",
+    "city of welland",
+    "city of windsor",
+    "city of woodstock",
+    "clarence",
+    "clarence rockland",
+    "clarington",
+    "clifford",
+    "clinton",
+    "cobalt",
+    "cobden",
+    "cobourg",
+    "cochrane",
+    "cockburn island",
+    "cockburn island township",
+    "colborne",
+    "colchester north",
+    "colchester south",
+    "coleman",
+    "coleman township",
+    "conmee",
+    "conmee township",
+    "cornwall",
+    "county of brant",
+    "county of prince edward",
+    "cramahe",
+    "cramahe township",
+    "culross",
+    "cumberland",
+    "dalton",
+    "darling",
+    "dawn euphemia",
+    "dawn euphemia township",
+    "dawson",
+    "dawson township",
+    "day and bright additional, twps",
+    "deep river",
+    "delaware",
+    "delhi",
+    "deloro",
+    "denbigh, abinger and ashby",
+    "derby",
+    "deseronto",
+    "dilke",
+    "dorion",
+    "dorion township",
+    "douro",
+    "douro dummer",
+    "douro dummer township",
+    "downie",
+    "drayton",
+    "drummond",
+    "drummond north elmsley",
+    "drummond north elmsley township",
+    "dryden",
+    "dubreuilville",
+    "dubreuilville township",
+    "dummer",
+    "dundalk",
+    "dungannon",
+    "dunnville",
+    "dunwich",
+    "dutton",
+    "dutton dunwich",
+    "dymond",
+    "dysart et al",
+    "ear falls",
+    "ear falls township",
+    "east ferris",
+    "east garafraxa",
+    "east garafraxa township",
+    "east hawkesbury",
+    "east hawkesbury township",
+    "east wawanosh",
+    "east williams",
+    "east zorra tavistock",
+    "east zorra tavistock township",
+    "eastnor",
+    "edwardsburgh",
+    "edwardsburgh cardinal",
+    "edwardsburgh cardinal township",
+    "eganville",
+    "egremont",
+    "ekfrid",
+    "elderslie",
+    "eldon",
+    "elizabethtown",
+    "elizabethtown kitley",
+    "elizabethtown kitley township",
+    "ellice",
+    "elliot lake",
+    "elora",
+    "elzevir and grimsthorpe",
+    "emily",
+    "emo township",
+    "englehart",
+    "enniskillen",
+    "enniskillen township",
+    "ennismore",
+    "espanola",
+    "essex",
+    "euphemia",
+    "euphrasia",
+    "evanturel",
+    "evanturel township",
+    "exeter",
+    "faraday",
+    "faraday township",
+    "fauquier strickland",
+    "fauquier strickland township",
+    "fenelon",
+    "fenelon falls",
+    "fergus",
+    "finch",
+    "flesherton",
+    "forest",
+    "fort erie",
+    "fort frances",
+    "frankford",
+    "french river",
+    "front of escott",
+    "front of leeds and lansdowne",
+    "front of yonge",
+    "front of yonge township",
+    "frontenac islands",
+    "frontenac islands township",
+    "fullarton",
+    "galway and cavandish",
+    "gananoque",
+    "gauthier",
+    "gauthier township",
+    "georgian bay",
+    "georgian bay township",
+    "georgian bluffs",
+    "georgian bluffs township",
+    "geraldton",
+    "gillies",
+    "gillies township",
+    "glackmeyer",
+    "glamorgan",
+    "glencoe",
+    "glenelg, twp, normanby",
+    "gloucester",
+    "goderich",
+    "gordon barrie island",
+    "gore bay",
+    "gosfield north",
+    "gosfield south",
+    "goulbourn",
+    "grand bend",
+    "grand valley",
+    "grattan",
+    "gravenhurst",
+    "greater madawaska",
+    "greater madawaska township",
+    "greater napanee",
+    "greater sudbury",
+    "greenock",
+    "greenstone",
+    "grey highlands",
+    "griffith and matawatchan",
+    "grimsby",
+    "guelph",
+    "guelph eramosa",
+    "guelph eramosa township",
+    "hagar",
+    "hagarty and richards",
+    "haileybury",
+    "haldimand",
+    "haldimand county",
+    "hallowell",
+    "hamilton township",
+    "hanover",
+    "harley",
+    "harley township",
+    "harris township",
+    "harriston",
+    "harrow",
+    "harvey",
+    "hastings highlands",
+    "havelock",
+    "havelock belmont methuen",
+    "havelock belmont methuen township",
+    "hawkesbury",
+    "hawkesbury west",
+    "head, clara and maria",
+    "head, clara and maria township",
+    "hearst",
+    "hensall",
+    "hepworth",
+    "herschel",
+    "hibbert",
+    "highlands east",
+    "hilliard",
+    "hilliard township",
+    "hillier",
+    "hilton beach",
+    "hilton township",
+    "himsworth south",
+    "hinchinbrooke",
+    "holland",
+    "hornepayne",
+    "hornepayne township",
+    "horton",
+    "horton township",
+    "howe island",
+    "howick",
+    "howick township",
+    "hudson township",
+    "hullett",
+    "hungerford",
+    "huntingdon",
+    "huntsville",
+    "huron east",
+    "huron kinloss",
+    "huron kinloss township",
+    "huron shores",
+    "ignace",
+    "ignace township",
+    "ingersoll",
+    "iron bridge",
+    "iroquois",
+    "iroquois falls",
+    "jaffray melick",
+    "james",
+    "james township",
+    "jocelyn",
+    "jocelyn township",
+    "johnson",
+    "johnson township",
+    "joly township",
+    "kaladar, anglesea and effingham",
+    "kanata",
+    "kapuskasing",
+    "kawartha lakes",
+    "kearney",
+    "keewatin",
+    "kemptville",
+    "kennebec",
+    "kenora",
+    "kenyon",
+    "keppel",
+    "kerns",
+    "kerns township",
+    "killaloe",
+    "killaloe, hagarty and richards",
+    "killaloe, hagarty and richards township",
+    "killarney",
+    "kincardine",
+    "kingston",
+    "kingsville",
+    "kinloss",
+    "kirkland lake",
+    "kitchener",
+    "kitley",
+    "la vallee",
+    "la vallee township",
+    "laird township",
+    "lake of bays",
+    "lake of bays township",
+    "lake of the woods",
+    "lake of the woods township",
+    "lakeshore",
+    "lamarche",
+    "lambton shores",
+    "lanark highlands",
+    "lanark highlands township",
+    "lancaster",
+    "larder lake",
+    "larder lake township",
+    "lasalle",
+    "latchford",
+    "laurentian hills",
+    "laurentian valley",
+    "laurentian valley township",
+    "lavant, dalhousie and north sherbrooke",
+    "laxton, digby and longford twp, manvers",
+    "leamington",
+    "leeds and the thousand islands",
+    "leeds and the thousand islands township",
+    "limerick",
+    "limerick township",
+    "lincoln",
+    "lindsay",
+    "lions head",
+    "listowel",
+    "lochiel",
+    "logan",
+    "london",
+    "longlac",
+    "longueuil",
+    "lorignal",
+    "loughborough",
+    "loyalist",
+    "loyalist township",
+    "lucan",
+    "lucan biddulph",
+    "lucan biddulph township",
+    "lucknow",
+    "lutterworth",
+    "macdonald, meredith and aberdeen additional",
+    "macdonald, meredith and aberdeen additional township",
+    "machar",
+    "machar township",
+    "machin township",
+    "madawaska valley",
+    "madawaska valley township",
+    "madoc",
+    "madoc township",
+    "magnetawan",
+    "maidstone",
+    "malahide",
+    "malahide township",
+    "malden",
+    "manitouwadge",
+    "manitouwadge township",
+    "mapleton",
+    "mapleton township",
+    "mariposa",
+    "markdale",
+    "markstay warren",
+    "marmora and lake",
+    "maryborough, twp, pt of pilkington",
+    "massey",
+    "matachewan",
+    "matachewan township",
+    "matilda",
+    "mattawa",
+    "mattawan",
+    "mattice val côté",
+    "mattice val côté township",
+    "maxville",
+    "mcdougall",
+    "mcdougall township",
+    "mcgarry",
+    "mcgarry township",
+    "mcgillivray",
+    "mckellar",
+    "mckellar township",
+    "mckillop",
+    "mcmurrich monteith",
+    "mcmurrich monteith township",
+    "mcnab",
+    "mcnab braeside",
+    "mcnab braeside township",
+    "meaford",
+    "melancthon",
+    "melancthon township",
+    "merrickville",
+    "merrickville wolford",
+    "mersea",
+    "metcalfe",
+    "middlesex centre",
+    "mildmay",
+    "mildmay carrick",
+    "millbrook",
+    "milverton",
+    "minden hills",
+    "minden hills township",
+    "minto",
+    "mississippi mills",
+    "mitchell",
+    "monmouth",
+    "montague",
+    "montague township",
+    "monteagle",
+    "moonbeam",
+    "moonbeam township",
+    "moore",
+    "moosonee",
+    "moosonee development board",
+    "morley",
+    "morley township",
+    "mornington",
+    "morris turnberry",
+    "morrisburg",
+    "mount forest",
+    "mountain",
+    "mulmur",
+    "mulmur township",
+    "municipality of arran elderslie",
+    "municipality of bayham",
+    "municipality of bluewater",
+    "municipality of brighton",
+    "municipality of brockton",
+    "municipality of brooke alvinston",
+    "municipality of callander",
+    "municipality of calvin",
+    "municipality of casselman",
+    "municipality of central elgin",
+    "municipality of central huron",
+    "municipality of central manitoulin",
+    "municipality of centre hastings",
+    "municipality of charlton and dack",
+    "municipality of chatham kent",
+    "municipality of clarington",
+    "municipality of dutton dunwich",
+    "municipality of dysart et al",
+    "municipality of east ferris",
+    "municipality of french river",
+    "municipality of gordon barrie island",
+    "municipality of greenstone",
+    "municipality of grey highlands",
+    "municipality of hastings highlands",
+    "municipality of highlands east",
+    "municipality of huron east",
+    "municipality of huron shores",
+    "municipality of killarney",
+    "municipality of kincardine",
+    "municipality of lakeshore",
+    "municipality of lambton shores",
+    "municipality of leamington",
+    "municipality of magnetawan",
+    "municipality of markstay warren",
+    "municipality of marmora and lake",
+    "municipality of mattawan",
+    "municipality of meaford",
+    "municipality of middlesex centre",
+    "municipality of mississippi mills",
+    "municipality of morris turnberry",
+    "municipality of neebing",
+    "municipality of north grenville",
+    "municipality of north middlesex",
+    "municipality of north perth",
+    "municipality of northern bruce peninsula",
+    "municipality of oliver paipoonge",
+    "municipality of port hope",
+    "municipality of powassan",
+    "municipality of red lake",
+    "municipality of shuniah",
+    "municipality of sioux lookout",
+    "municipality of south bruce",
+    "municipality of south dundas",
+    "municipality of south huron",
+    "municipality of southwest middlesex",
+    "municipality of st. charles",
+    "municipality of strathroy caradoc",
+    "municipality of temagami",
+    "municipality of thames centre",
+    "municipality of trent hills",
+    "municipality of trent lakes",
+    "municipality of tweed",
+    "municipality of wawa",
+    "municipality of west elgin",
+    "municipality of west grey",
+    "municipality of west nipissing",
+    "municipality of west perth",
+    "municipality of whitestone",
+    "murray",
+    "muskoka lakes",
+    "muskoka lakes township",
+    "nairn and hyman",
+    "nairn and hyman township",
+    "nakina",
+    "napanee",
+    "neebing",
+    "nepean",
+    "neustadt",
+    "new liskeard",
+    "newboro",
+    "newburgh",
+    "newbury",
+    "niagara falls",
+    "niagara on the lake",
+    "nickel centre",
+    "nipigon",
+    "nipigon township",
+    "nipissing",
+    "nipissing township",
+    "norfolk county",
+    "north algona",
+    "north algona wilberforce",
+    "north algona wilberforce township",
+    "north bay",
+    "north burgess",
+    "north dorchester",
+    "north dumfries",
+    "north dumfries township",
+    "north dundas",
+    "north dundas township",
+    "north easthope",
+    "north elmsley",
+    "north frederickburgh",
+    "north frontenac",
+    "north frontenac township",
+    "north glengarry",
+    "north glengarry township",
+    "north grenville",
+    "north huron",
+    "north huron township",
+    "north kawartha",
+    "north kawartha township",
+    "north marysburgh",
+    "north middlesex",
+    "north monaghan",
+    "north perth",
+    "north plantagenet",
+    "north stormont",
+    "north stormont township",
+    "north west lanark",
+    "northeastern manitoulin and the islands",
+    "northern bruce peninsula",
+    "norwich",
+    "norwich township",
+    "norwood",
+    "oakland",
+    "oconnor",
+    "oconnor township",
+    "oil springs",
+    "olden",
+    "oliver",
+    "oliver paipoonge",
+    "omemee",
+    "onaping falls",
+    "onondaga",
+    "opasatika",
+    "opasatika township",
+    "orangeville",
+    "osgoode",
+    "oshawa",
+    "osnabruck",
+    "osprey",
+    "otonabee",
+    "otonabee south monaghan",
+    "otonabee south monaghan township",
+    "ottawa",
+    "owen sound",
+    "oxford on rideau",
+    "packenham",
+    "paipoonge",
+    "paisley",
+    "palmerston",
+    "palmerston, north and south canonto",
+    "papineau cameron",
+    "papineau cameron township",
+    "paris",
+    "parkhill",
+    "parry sound",
+    "pelee",
+    "pelee township",
+    "pelham",
+    "pembroke",
+    "percy",
+    "perry",
+    "perry township",
+    "perth",
+    "perth east",
+    "perth east township",
+    "perth south",
+    "perth south township",
+    "petawawa",
+    "peterborough",
+    "petrolia",
+    "pickering",
+    "pickle lake",
+    "pickle lake township",
+    "picton",
+    "pittsburgh",
+    "plantagenet",
+    "plummer additional",
+    "plummer additional township",
+    "plympton",
+    "plympton wyoming",
+    "point edward",
+    "port burwell",
+    "port colborne",
+    "port elgin",
+    "port hope",
+    "port stanley",
+    "portland",
+    "powassan",
+    "prescott",
+    "prince edward",
+    "prince township",
+    "proton",
+    "pt of eramosa",
+    "pt of mapleton",
+    "pt of nichol",
+    "pt of pilkington",
+    "pt of puslinch",
+    "pt of west garafraxa",
+    "puslinch",
+    "puslinch township",
+    "quinte west",
+    "radcliffe",
+    "raglan",
+    "rainy river",
+    "ramsay",
+    "ratter and dunnet",
+    "rawdon",
+    "rayside balfour",
+    "rear of leeds and lansdowne",
+    "rear of yonge and escott",
+    "red lake",
+    "red rock",
+    "red rock township",
+    "renfrew",
+    "richmond",
+    "rideau",
+    "rideau lakes",
+    "rideau lakes township",
+    "rochester",
+    "rockcliffe park",
+    "rockland",
+    "rolph, buchanan, wylie and mckay",
+    "roxborough",
+    "russell township",
+    "ryerson township",
+    "sables spanish rivers",
+    "sables spanish rivers township",
+    "sandwich south",
+    "sarawak",
+    "sarnia",
+    "saugeen",
+    "saugeen shores",
+    "sault ste. marie",
+    "schreiber",
+    "schreiber township",
+    "scugog",
+    "scugog township",
+    "seaforth",
+    "sebastopol",
+    "seguin",
+    "seguin township",
+    "selwyn",
+    "selwyn township",
+    "seymour",
+    "seymour, mun",
+    "shallow lake",
+    "sheffield",
+    "shelburne",
+    "sherborne et al",
+    "sherwood, jones and burns",
+    "shuniah",
+    "sidney",
+    "sioux lookout",
+    "sioux narrows nestor falls",
+    "sioux narrows nestor falls township",
+    "smith",
+    "smiths falls",
+    "smooth rock falls",
+    "snowdon",
+    "sombra",
+    "somerville",
+    "sophiasburgh",
+    "south algona",
+    "south algonquin",
+    "south algonquin township",
+    "south bruce",
+    "south bruce peninsula",
+    "south dorchester",
+    "south dumfries",
+    "south dundas",
+    "south easthope",
+    "south elmsley",
+    "south frederickburgh",
+    "south frontenac",
+    "south frontenac township",
+    "south glengarry",
+    "south glengarry township",
+    "south gower",
+    "south huron",
+    "south marysburgh",
+    "south monaghan",
+    "south plantagenet",
+    "south river",
+    "south sherbrooke",
+    "south stormont",
+    "south stormont township",
+    "south west oxford",
+    "south west oxford township",
+    "southampton",
+    "southgate",
+    "southgate township",
+    "southwest middlesex",
+    "southwold",
+    "southwold township",
+    "spanish",
+    "springfield",
+    "st. catharines",
+    "st. charles",
+    "st. clair",
+    "st. clair beach",
+    "st. clair township",
+    "st. edmunds",
+    "st. isidore",
+    "st. joseph",
+    "st. joseph township",
+    "st. marys",
+    "st. thomas",
+    "st. vincent",
+    "stafford",
+    "stafford and pembroke",
+    "stanhope",
+    "stanley",
+    "stephen",
+    "stirling",
+    "stirling rawdon",
+    "stirling rawdon township",
+    "stone mills",
+    "stone mills township",
+    "storrington",
+    "stratford",
+    "strathroy",
+    "strathroy caradoc",
+    "strong township",
+    "sturgeon point",
+    "sudbury",
+    "sullivan",
+    "sundridge",
+    "sydenham",
+    "tarbutt",
+    "tarbutt township",
+    "tay valley",
+    "tay valley township",
+    "tecumseh",
+    "teeswater",
+    "teeswater culross",
+    "tehkummah",
+    "tehkummah township",
+    "temagami",
+    "temiskaming shores",
+    "terrace bay",
+    "terrace bay township",
+    "thames centre",
+    "the archipelago",
+    "the archipelago township",
+    "the blue mountains",
+    "the nation municipality",
+    "the north shore",
+    "the north shore township",
+    "the spanish river",
+    "thedford",
+    "thessalon",
+    "thompson",
+    "thornbury",
+    "thornloe",
+    "thorold",
+    "thunder bay",
+    "thurlow",
+    "tilbury north",
+    "tilbury west",
+    "tillsonburg",
+    "timmins",
+    "town of ajax",
+    "town of amherstburg",
+    "town of arnprior",
+    "town of atikokan",
+    "town of aylmer",
+    "town of bancroft",
+    "town of blind river",
+    "town of bracebridge",
+    "town of bruce mines",
+    "town of carleton place",
+    "town of cobalt",
+    "town of cobourg",
+    "town of cochrane",
+    "town of deep river",
+    "town of deseronto",
+    "town of englehart",
+    "town of erin",
+    "town of espanola",
+    "town of essex",
+    "town of fort erie",
+    "town of fort frances",
+    "town of gananoque",
+    "town of goderich",
+    "town of gore bay",
+    "town of grand valley",
+    "town of gravenhurst",
+    "town of greater napanee",
+    "town of grimsby",
+    "town of hanover",
+    "town of hawkesbury",
+    "town of hearst",
+    "town of huntsville",
+    "town of ingersoll",
+    "town of iroquois falls",
+    "town of kapuskasing",
+    "town of kearney",
+    "town of kingsville",
+    "town of kirkland lake",
+    "town of lasalle",
+    "town of latchford",
+    "town of laurentian hills",
+    "town of lincoln",
+    "town of marathon",
+    "town of mattawa",
+    "town of minto",
+    "town of mono",
+    "town of moosonee",
+    "town of niagara on the lake",
+    "town of northeastern manitoulin and the islands",
+    "town of orangeville",
+    "town of parry sound",
+    "town of pelham",
+    "town of perth",
+    "town of petawawa",
+    "town of petrolia",
+    "town of plympton wyoming",
+    "town of prescott",
+    "town of rainy river",
+    "town of renfrew",
+    "town of saugeen shores",
+    "town of shelburne",
+    "town of smiths falls",
+    "town of smooth rock falls",
+    "town of south bruce peninsula",
+    "town of spanish",
+    "town of st. marys",
+    "town of tecumseh",
+    "town of the blue mountains",
+    "town of thessalon",
+    "town of tillsonburg",
+    "town of whitby",
+    "township of addington highlands",
+    "township of adelaide metcalfe",
+    "township of admaston bromley",
+    "township of alberton",
+    "township of alfred and plantagenet",
+    "township of algonquin highlands",
+    "township of alnwick haldimand",
+    "township of amaranth",
+    "township of armour",
+    "township of armstrong",
+    "township of ashfield colborne wawanosh",
+    "township of asphodel norwood",
+    "township of assiginack",
+    "township of athens",
+    "township of augusta",
+    "township of baldwin",
+    "township of beckwith",
+    "township of billings",
+    "township of black river matheson",
+    "township of blandford blenheim",
+    "township of bonfield",
+    "township of bonnechere valley",
+    "township of brethour",
+    "township of brock",
+    "township of brudenell, lyndoch and raglan",
+    "township of burpee and mills",
+    "township of carling",
+    "township of carlow mayo",
+    "township of casey",
+    "township of cavan monaghan",
+    "township of central frontenac",
+    "township of centre wellington",
+    "township of chamberlain",
+    "township of champlain",
+    "township of chapleau",
+    "township of chapple",
+    "township of chatsworth",
+    "township of chisholm",
+    "township of cockburn island",
+    "township of coleman",
+    "township of conmee",
+    "township of cramahe",
+    "township of dawn euphemia",
+    "township of dawson",
+    "township of dorion",
+    "township of douro dummer",
+    "township of drummond north elmsley",
+    "township of dubreuilville",
+    "township of ear falls",
+    "township of east garafraxa",
+    "township of east hawkesbury",
+    "township of east zorra tavistock",
+    "township of edwardsburgh cardinal",
+    "township of elizabethtown kitley",
+    "township of emo",
+    "township of enniskillen",
+    "township of evanturel",
+    "township of faraday",
+    "township of fauquier strickland",
+    "township of front of yonge",
+    "township of frontenac islands",
+    "township of gauthier",
+    "township of georgian bay",
+    "township of georgian bluffs",
+    "township of gillies",
+    "township of greater madawaska",
+    "township of guelph eramosa",
+    "township of hamilton",
+    "township of harley",
+    "township of harris",
+    "township of havelock belmont methuen",
+    "township of head, clara and maria",
+    "township of hilliard",
+    "township of hilton",
+    "township of hornepayne",
+    "township of horton",
+    "township of howick",
+    "township of hudson",
+    "township of huron kinloss",
+    "township of ignace",
+    "township of james",
+    "township of jocelyn",
+    "township of johnson",
+    "township of joly",
+    "township of kerns",
+    "township of killaloe, hagarty and richards",
+    "township of la vallee",
+    "township of laird",
+    "township of lake of bays",
+    "township of lake of the woods",
+    "township of lanark highlands",
+    "township of larder lake",
+    "township of laurentian valley",
+    "township of leeds and the thousand islands",
+    "township of limerick",
+    "township of loyalist",
+    "township of lucan biddulph",
+    "township of macdonald, meredith and aberdeen additional",
+    "township of machar",
+    "township of machin",
+    "township of madawaska valley",
+    "township of madoc",
+    "township of malahide",
+    "township of manitouwadge",
+    "township of mapleton",
+    "township of matachewan",
+    "township of mattice val côté",
+    "township of mcdougall",
+    "township of mcgarry",
+    "township of mckellar",
+    "township of mcmurrich monteith",
+    "township of mcnab braeside",
+    "township of melancthon",
+    "township of minden hills",
+    "township of montague",
+    "township of moonbeam",
+    "township of morley",
+    "township of mulmur",
+    "township of muskoka lakes",
+    "township of nairn and hyman",
+    "township of nipigon",
+    "township of nipissing",
+    "township of north algona wilberforce",
+    "township of north dumfries",
+    "township of north dundas",
+    "township of north frontenac",
+    "township of north glengarry",
+    "township of north huron",
+    "township of north kawartha",
+    "township of north stormont",
+    "township of norwich",
+    "township of oconnor",
+    "township of opasatika",
+    "township of otonabee south monaghan",
+    "township of papineau cameron",
+    "township of pelee",
+    "township of perry",
+    "township of perth east",
+    "township of perth south",
+    "township of pickle lake",
+    "township of plummer additional",
+    "township of prince",
+    "township of puslinch",
+    "township of red rock",
+    "township of rideau lakes",
+    "township of russell",
+    "township of ryerson",
+    "township of sables spanish rivers",
+    "township of schreiber",
+    "township of scugog",
+    "township of seguin",
+    "township of selwyn",
+    "township of sioux narrows nestor falls",
+    "township of south algonquin",
+    "township of south frontenac",
+    "township of south glengarry",
+    "township of south stormont",
+    "township of south west oxford",
+    "township of southgate",
+    "township of southwold",
+    "township of st. clair",
+    "township of st. joseph",
+    "township of stirling rawdon",
+    "township of stone mills",
+    "township of strong",
+    "township of tarbutt",
+    "township of tay valley",
+    "township of tehkummah",
+    "township of terrace bay",
+    "township of the archipelago",
+    "township of the north shore",
+    "township of tudor and cashel",
+    "township of tyendinaga",
+    "township of uxbridge",
+    "township of val rita harty",
+    "township of wainfleet",
+    "township of warwick",
+    "township of wellesley",
+    "township of wellington north",
+    "township of west lincoln",
+    "township of white river",
+    "township of whitewater region",
+    "township of wilmot",
+    "township of wollaston",
+    "township of woolwich",
+    "township of zorra",
+    "trent hills",
+    "trent lakes",
+    "trenton",
+    "trout creek",
+    "tuckersmith",
+    "tudor and cashel",
+    "tudor and cashel township",
+    "turnberry",
+    "tweed",
+    "tyendinaga",
+    "tyendinaga township",
+    "unorg",
+    "usborne",
+    "uxbridge",
+    "uxbridge township",
+    "val rita harty",
+    "val rita harty township",
+    "valley east",
+    "vanier",
+    "vankleek hill",
+    "verulam",
+    "victoria",
+    "vienna",
+    "village of burks falls",
+    "village of hilton beach",
+    "village of merrickville wolford",
+    "village of newbury",
+    "village of oil springs",
+    "village of point edward",
+    "village of south river",
+    "village of sundridge",
+    "village of thornloe",
+    "village of westport",
+    "wainfleet",
+    "wainfleet township",
+    "walden",
+    "walkerton",
+    "wallace",
+    "wardsville",
+    "warwick",
+    "warwick township",
+    "waterloo",
+    "watford",
+    "webbwood",
+    "welland",
+    "wellesley",
+    "wellesley township",
+    "wellington north",
+    "wellington north township",
+    "west carleton",
+    "west elgin",
+    "west grey",
+    "west lincoln",
+    "west lincoln township",
+    "west lorne",
+    "west luther",
+    "west nipissing",
+    "west nissouri",
+    "west perth",
+    "west wawanosh",
+    "west williams",
+    "westmeath",
+    "westport",
+    "whitby",
+    "white river",
+    "white river township",
+    "whitestone",
+    "whitewater region",
+    "whitewater region township",
+    "wiarton",
+    "wilberforce",
+    "williamsburg",
+    "wilmot",
+    "wilmot township",
+    "winchester",
+    "windsor",
+    "wingham",
+    "wolfe island",
+    "wolford",
+    "wollaston",
+    "wollaston township",
+    "woodstock",
+    "woodville",
+    "woolwich",
+    "woolwich township",
+    "worthington",
+    "wyoming",
+    "yarmouth",
+    "zorra",
+    "zorra township",
+    "zurich"
+  ],
+  "excluded_ambiguous": {},
+  "places": {
+    "acton": [
+      "Acton, a former municipality of the Town of Halton Hills, in the Region of Halton"
+    ],
+    "addington highlands": [
+      "the Township of Addington Highlands, in the County of Lennox and Addington"
+    ],
+    "addington highlands township": [
+      "the Township of Addington Highlands, in the County of Lennox and Addington"
+    ],
+    "adelaide": [
+      "Adelaide, a former municipality of the Township of Adelaide-Metcalfe, in the County of Middlesex"
+    ],
+    "adelaide metcalfe": [
+      "the Township of Adelaide-Metcalfe, in the County of Middlesex"
+    ],
+    "adelaide metcalfe township": [
+      "the Township of Adelaide-Metcalfe, in the County of Middlesex"
+    ],
+    "adjala tosorontio": [
+      "the Township of Adjala-Tosorontio, in the County of Simcoe"
+    ],
+    "adjala tosorontio township": [
+      "the Township of Adjala-Tosorontio, in the County of Simcoe"
+    ],
+    "admaston": [
+      "Admaston, a former municipality of the Township of Admaston/Bromley, in the County of Renfrew"
+    ],
+    "admaston bromley": [
+      "the Township of Admaston/Bromley, in the County of Renfrew"
+    ],
+    "admaston bromley township": [
+      "the Township of Admaston/Bromley, in the County of Renfrew"
+    ],
+    "adolphustown": [
+      "Adolphustown, a former municipality of the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "ailsa craig": [
+      "Ailsa Craig, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "albemarle": [
+      "Albemarle, a former municipality of the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "alberton": [
+      "the Township of Alberton"
+    ],
+    "alberton township": [
+      "the Township of Alberton"
+    ],
+    "aldborough": [
+      "Aldborough, a former municipality of the Municipality of West Elgin, in the County of Elgin"
+    ],
+    "alexandria": [
+      "Alexandria, a former municipality of the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "alfred and plantagenet": [
+      "the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
+    "alfred and plantagenet township": [
+      "the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
+    "algonquin highlands": [
+      "the Township of Algonquin Highlands, in the County of Haliburton"
+    ],
+    "algonquin highlands township": [
+      "the Township of Algonquin Highlands, in the County of Haliburton"
+    ],
+    "alice and fraser": [
+      "Alice and Fraser, a former municipality of the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "alliston": [
+      "Alliston, a former municipality of the Town of New Tecumseth, in the County of Simcoe"
+    ],
+    "almonte": [
+      "Almonte, a former municipality of the Municipality of Mississippi Mills, in the County of Lanark"
+    ],
+    "alnwick": [
+      "Alnwick, a former municipality of the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "alnwick haldimand": [
+      "the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "alnwick haldimand township": [
+      "the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "alvinston": [
+      "Alvinston, a former municipality of the Municipality of Brooke-Alvinston, in the County of Lambton"
+    ],
+    "amabel": [
+      "Amabel, a former municipality of the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "amaranth": [
+      "the Township of Amaranth, in the County of Dufferin"
+    ],
+    "amaranth township": [
+      "the Township of Amaranth, in the County of Dufferin"
+    ],
+    "ameliasburgh": [
+      "Ameliasburgh, a former municipality of the County of Prince Edward"
+    ],
+    "amherst island": [
+      "Amherst Island, a former municipality of the Township of Loyalist, in the County of Lennox and Addington"
+    ],
+    "amherstburg": [
+      "the Town of Amherstburg, in the County of Essex"
+    ],
+    "ancaster": [
+      "Ancaster, a former municipality of the City of Hamilton"
+    ],
+    "and ernestown": [
+      "and Ernestown, a former municipality of the Township of Loyalist, in the County of Lennox and Addington"
+    ],
+    "anderdon": [
+      "Anderdon, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
+    "anson, hindon and minden": [
+      "Anson, Hindon and Minden, a former municipality of the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "arkona": [
+      "Arkona, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "armour township": [
+      "the Township of Armour"
+    ],
+    "armstrong": [
+      "the Township of Armstrong"
+    ],
+    "armstrong township": [
+      "the Township of Armstrong"
+    ],
+    "arnprior": [
+      "the Town of Arnprior, in the County of Renfrew"
+    ],
+    "arran": [
+      "Arran, a former municipality of the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "arran elderslie": [
+      "the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "artemesia": [
+      "Artemesia, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "ashfield": [
+      "Ashfield, a former municipality of the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
+    ],
+    "ashfield colborne wawanosh": [
+      "the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
+    ],
+    "ashfield colborne wawanosh township": [
+      "the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
+    ],
+    "asphodel": [
+      "Asphodel, a former municipality of the Township of Asphodel-Norwood, in the County of Peterborough"
+    ],
+    "asphodel norwood": [
+      "the Township of Asphodel-Norwood, in the County of Peterborough"
+    ],
+    "asphodel norwood township": [
+      "the Township of Asphodel-Norwood, in the County of Peterborough"
+    ],
+    "assiginack": [
+      "the Township of Assiginack"
+    ],
+    "assiginack township": [
+      "the Township of Assiginack"
+    ],
+    "athens": [
+      "the Township of Athens, in the United Counties of Leeds and Grenville"
+    ],
+    "athens township": [
+      "the Township of Athens, in the United Counties of Leeds and Grenville"
+    ],
+    "atikokan": [
+      "the Town of Atikokan"
+    ],
+    "atwood": [
+      "Atwood, a former municipality of the Township of Dawson"
+    ],
+    "augusta": [
+      "the Township of Augusta, in the United Counties of Leeds and Grenville"
+    ],
+    "augusta township": [
+      "the Township of Augusta, in the United Counties of Leeds and Grenville"
+    ],
+    "aurora": [
+      "the Town of Aurora, in the Regional Municipality of York"
+    ],
+    "aylmer": [
+      "the Town of Aylmer, in the County of Elgin"
+    ],
+    "bagot and blythfield": [
+      "Bagot and Blythfield, a former municipality of the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "bagot, blythfield and brougham": [
+      "Bagot, Blythfield and Brougham, a former municipality of the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "baldwin township": [
+      "the Township of Baldwin"
+    ],
+    "bancroft": [
+      "the Town of Bancroft, in the County of Hastings"
+    ],
+    "bangor, wicklow and mcclure": [
+      "Bangor, Wicklow and McClure, a former municipality of the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "barclay": [
+      "Barclay, a former municipality of the City of Dryden"
+    ],
+    "barrie": [
+      "the City of Barrie"
+    ],
+    "barrie island": [
+      "Barrie Island, a former municipality of the Municipality of Gordon/Barrie Island"
+    ],
+    "barrie, clarendon and miller": [
+      "Barrie, Clarendon and Miller, a former municipality of the Township of North Frontenac, in the County of Frontenac"
+    ],
+    "barrys bay": [
+      "Barry's Bay, a former municipality of the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "bastard and south burgess": [
+      "Bastard and South Burgess, a former municipality of the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "bathurst": [
+      "Bathurst, a former municipality of the Township of Tay Valley, in the County of Lanark"
+    ],
+    "bayfield": [
+      "Bayfield, a former municipality of the Municipality of Bluewater, in the County of Huron"
+    ],
+    "bayham": [
+      "the Municipality of Bayham, in the County of Elgin"
+    ],
+    "beachburg": [
+      "Beachburg, a former municipality of the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "beardmore": [
+      "Beardmore, a former municipality of the Municipality of Greenstone"
+    ],
+    "beckwith": [
+      "the Township of Beckwith, in the County of Lanark"
+    ],
+    "beckwith township": [
+      "the Township of Beckwith, in the County of Lanark"
+    ],
+    "bedford": [
+      "Bedford, a former municipality of the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "beeton": [
+      "Beeton, a former municipality of the Town of New Tecumseth, in the County of Simcoe"
+    ],
+    "belle river": [
+      "Belle River, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "belleville": [
+      "the City of Belleville"
+    ],
+    "belmont": [
+      "Belmont, a former municipality of the Municipality of Central Elgin, in the County of Elgin"
+    ],
+    "belmont and methuen": [
+      "Belmont and Methuen, a former municipality of the Township of Havelock-Belmont-Methuen, in the County of Peterborough"
+    ],
+    "bentinck": [
+      "Bentinck, a former municipality of the Municipality of West Grey, in the County of Grey"
+    ],
+    "bexley": [
+      "Bexley, a former municipality of the City of Kawartha Lakes"
+    ],
+    "bicroft": [
+      "Bicroft, a former municipality of the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "biddulph": [
+      "Biddulph, a former municipality of the Township of Lucan Biddulph, in the County of Middlesex"
+    ],
+    "billings": [
+      "the Township of Billings"
+    ],
+    "billings township": [
+      "the Township of Billings"
+    ],
+    "black river matheson": [
+      "the Township of Black River-Matheson"
+    ],
+    "black river matheson township": [
+      "the Township of Black River-Matheson"
+    ],
+    "blandford blenheim": [
+      "the Township of Blandford-Blenheim, in the County of Oxford"
+    ],
+    "blandford blenheim township": [
+      "the Township of Blandford-Blenheim, in the County of Oxford"
+    ],
+    "blanshard": [
+      "Blanshard, a former municipality of the Township of Perth South, in the County of Perth"
+    ],
+    "blind river": [
+      "the Town of Blind River"
+    ],
+    "bloomfield": [
+      "Bloomfield, a former municipality of the County of Prince Edward"
+    ],
+    "bluewater": [
+      "the Municipality of Bluewater, in the County of Huron"
+    ],
+    "blyth": [
+      "Blyth, a former municipality of the Township of North Huron, in the County of Huron"
+    ],
+    "bobcaygeon": [
+      "Bobcaygeon, a former municipality of the City of Kawartha Lakes"
+    ],
+    "bobcaygeon verulam": [
+      "Bobcaygeon/Verulam, a former municipality of the City of Kawartha Lakes"
+    ],
+    "bolton": [
+      "Bolton, a former municipality of the Town of Caledon, in the Region of Peel"
+    ],
+    "bonfield": [
+      "the Township of Bonfield"
+    ],
+    "bonfield township": [
+      "the Township of Bonfield"
+    ],
+    "bonnechere valley": [
+      "the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "bonnechere valley township": [
+      "the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "bosanquet": [
+      "Bosanquet, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "bracebridge": [
+      "the Town of Bracebridge, in the District Municipality of Muskoka"
+    ],
+    "bradford": [
+      "Bradford, a former municipality of the Town of Bradford West Gwillimbury, in the County of Simcoe"
+    ],
+    "bradford west gwillimbury": [
+      "the Town of Bradford West Gwillimbury, in the County of Simcoe"
+    ],
+    "braeside": [
+      "Braeside, a former municipality of the Township of McNab/Braeside, in the County of Renfrew"
+    ],
+    "brampton": [
+      "the City of Brampton, in the Region of Peel"
+    ],
+    "brant": [
+      "the County of Brant"
+    ],
+    "brantford": [
+      "the City of Brantford"
+    ],
+    "brethour": [
+      "the Township of Brethour"
+    ],
+    "brethour township": [
+      "the Township of Brethour"
+    ],
+    "brighton": [
+      "the Municipality of Brighton, in the County of Northumberland"
+    ],
+    "brock": [
+      "the Township of Brock, in the Regional Municipality of Durham"
+    ],
+    "brock township": [
+      "the Township of Brock, in the Regional Municipality of Durham"
+    ],
+    "brockton": [
+      "the Municipality of Brockton, in the County of Bruce"
+    ],
+    "brockville": [
+      "the City of Brockville"
+    ],
+    "bromley": [
+      "Bromley, a former municipality of the Township of Admaston/Bromley, in the County of Renfrew"
+    ],
+    "brooke": [
+      "Brooke, a former municipality of the Municipality of Brooke-Alvinston, in the County of Lambton"
+    ],
+    "brooke alvinston": [
+      "the Municipality of Brooke-Alvinston, in the County of Lambton"
+    ],
+    "brougham": [
+      "Brougham, a former municipality of the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "bruce mines": [
+      "the Town of Bruce Mines"
+    ],
+    "brudenell and lyndoch": [
+      "Brudenell and Lyndoch, a former municipality of the Township of Brudenell, Lyndoch and Raglan, in the County of Renfrew"
+    ],
+    "brudenell, lyndoch and raglan": [
+      "the Township of Brudenell, Lyndoch and Raglan, in the County of Renfrew"
+    ],
+    "brudenell, lyndoch and raglan township": [
+      "the Township of Brudenell, Lyndoch and Raglan, in the County of Renfrew"
+    ],
+    "brussels": [
+      "Brussels, a former municipality of the Municipality of Huron East, in the County of Huron"
+    ],
+    "burford": [
+      "Burford, a former municipality of the County of Brant"
+    ],
+    "burks falls": [
+      "the Village of Burk’s Falls"
+    ],
+    "burleigh and anstruther": [
+      "Burleigh and Anstruther, a former municipality of the Township of North Kawartha, in the County of Peterborough"
+    ],
+    "burlington": [
+      "the City of Burlington, in the Region of Halton"
+    ],
+    "burpee and mills": [
+      "the Township of Burpee and Mills"
+    ],
+    "burpee and mills township": [
+      "the Township of Burpee and Mills"
+    ],
+    "caledon": [
+      "the Town of Caledon, in the Region of Peel"
+    ],
+    "caledon east": [
+      "Caledon East, a former municipality of the Town of Caledon, in the Region of Peel"
+    ],
+    "caledonia": [
+      "Caledonia, a former municipality of the The Nation Municipality, in the United Counties of Prescott and Russell"
+    ],
+    "callander": [
+      "the Municipality of Callander"
+    ],
+    "calvin": [
+      "the Municipality of Calvin"
+    ],
+    "cambridge": [
+      "the City of Cambridge, in the Regional Municipality of Waterloo"
+    ],
+    "camden east": [
+      "Camden East, a former municipality of the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "campbellford": [
+      "Campbellford, a former municipality of the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "capreol": [
+      "Capreol, a former municipality of the City of Greater Sudbury"
+    ],
+    "caradoc": [
+      "Caradoc, a former municipality of the Municipality of Strathroy-Caradoc, in the County of Middlesex"
+    ],
+    "carden": [
+      "Carden, a former municipality of the City of Kawartha Lakes"
+    ],
+    "carden dalton": [
+      "Carden/Dalton, a former municipality of the City of Kawartha Lakes"
+    ],
+    "cardiff": [
+      "Cardiff, a former municipality of the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "cardinal": [
+      "Cardinal, a former municipality of the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
+    ],
+    "carleton place": [
+      "the Town of Carleton Place, in the County of Lanark"
+    ],
+    "carling township": [
+      "the Township of Carling"
+    ],
+    "carlow": [
+      "Carlow, a former municipality of the Township of Carlow/Mayo, in the County of Hastings"
+    ],
+    "carlow mayo": [
+      "the Township of Carlow/Mayo, in the County of Hastings"
+    ],
+    "carlow mayo township": [
+      "the Township of Carlow/Mayo, in the County of Hastings"
+    ],
+    "carrick": [
+      "Carrick, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "casey township": [
+      "the Township of Casey"
+    ],
+    "casselman": [
+      "the Municipality of Casselman, in the United Counties of Prescott and Russell"
+    ],
+    "cavan": [
+      "Cavan, a former municipality of the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "cavan monaghan": [
+      "the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "cavan monaghan township": [
+      "the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "central elgin": [
+      "the Municipality of Central Elgin, in the County of Elgin"
+    ],
+    "central frontenac": [
+      "the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "central frontenac township": [
+      "the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "central huron": [
+      "the Municipality of Central Huron, in the County of Huron"
+    ],
+    "central manitoulin": [
+      "the Municipality of Central Manitoulin"
+    ],
+    "centre hastings": [
+      "the Municipality of Centre Hastings, in the County of Hastings"
+    ],
+    "centre wellington": [
+      "the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "centre wellington township": [
+      "the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "chalk river": [
+      "Chalk River, a former municipality of the Town of Laurentian Hills, in the County of Renfrew"
+    ],
+    "chamberlain": [
+      "the Township of Chamberlain"
+    ],
+    "chamberlain township": [
+      "the Township of Chamberlain"
+    ],
+    "champlain": [
+      "the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "champlain township": [
+      "the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "chandos": [
+      "Chandos, a former municipality of the Township of North Kawartha, in the County of Peterborough"
+    ],
+    "chapleau": [
+      "the Township of Chapleau"
+    ],
+    "chapleau township": [
+      "the Township of Chapleau"
+    ],
+    "chapple": [
+      "the Township of Chapple"
+    ],
+    "chapple township": [
+      "the Township of Chapple"
+    ],
+    "charlottenburgh": [
+      "Charlottenburgh, a former municipality of the Township of South Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "charlton": [
+      "Charlton, a former municipality of the Municipality of Charlton and Dack"
+    ],
+    "charlton and dack": [
+      "the Municipality of Charlton and Dack"
+    ],
+    "chatham": [
+      "Chatham, a former municipality of the Municipality of Chatham-Kent"
+    ],
+    "chatham kent": [
+      "the Municipality of Chatham-Kent"
+    ],
+    "chatsworth": [
+      "the Township of Chatsworth, in the County of Grey"
+    ],
+    "chatsworth township": [
+      "the Township of Chatsworth, in the County of Grey"
+    ],
+    "chesley": [
+      "Chesley, a former municipality of the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "chesterville": [
+      "Chesterville, a former municipality of the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "chisholm": [
+      "the Township of Chisholm"
+    ],
+    "chisholm township": [
+      "the Township of Chisholm"
+    ],
+    "city of barrie": [
+      "the City of Barrie"
+    ],
+    "city of belleville": [
+      "the City of Belleville"
+    ],
+    "city of brampton": [
+      "the City of Brampton, in the Region of Peel"
+    ],
+    "city of brantford": [
+      "the City of Brantford"
+    ],
+    "city of brockville": [
+      "the City of Brockville"
+    ],
+    "city of burlington": [
+      "the City of Burlington, in the Region of Halton"
+    ],
+    "city of cambridge": [
+      "the City of Cambridge, in the Regional Municipality of Waterloo"
+    ],
+    "city of clarence rockland": [
+      "the City of Clarence-Rockland, in the United Counties of Prescott and Russell"
+    ],
+    "city of cornwall": [
+      "the City of Cornwall"
+    ],
+    "city of dryden": [
+      "the City of Dryden"
+    ],
+    "city of elliot lake": [
+      "the City of Elliot Lake"
+    ],
+    "city of greater sudbury": [
+      "the City of Greater Sudbury"
+    ],
+    "city of guelph": [
+      "the City of Guelph"
+    ],
+    "city of hamilton": [
+      "the Hamilton",
+      "the City of Hamilton"
+    ],
+    "city of kawartha lakes": [
+      "the City of Kawartha Lakes"
+    ],
+    "city of kenora": [
+      "the City of Kenora"
+    ],
+    "city of kingston": [
+      "the City of Kingston"
+    ],
+    "city of kitchener": [
+      "the City of Kitchener, in the Regional Municipality of Waterloo"
+    ],
+    "city of london": [
+      "the City of London"
+    ],
+    "city of markham": [
+      "the City of Markham, in the Regional Municipality of York"
+    ],
+    "city of mississauga": [
+      "the City of Mississauga, in the Region of Peel"
+    ],
+    "city of niagara falls": [
+      "the City of Niagara Falls, in the Regional Municipality of Niagara"
+    ],
+    "city of north bay": [
+      "the City of North Bay"
+    ],
+    "city of orillia": [
+      "the City of Orillia"
+    ],
+    "city of oshawa": [
+      "the City of Oshawa, in the Regional Municipality of Durham"
+    ],
+    "city of ottawa": [
+      "the City of Ottawa"
+    ],
+    "city of owen sound": [
+      "the City of Owen Sound, in the County of Grey"
+    ],
+    "city of pembroke": [
+      "the City of Pembroke"
+    ],
+    "city of peterborough": [
+      "the City of Peterborough"
+    ],
+    "city of pickering": [
+      "the City of Pickering, in the Regional Municipality of Durham"
+    ],
+    "city of port colborne": [
+      "the City of Port Colborne, in the Regional Municipality of Niagara"
+    ],
+    "city of quinte west": [
+      "the City of Quinte West"
+    ],
+    "city of richmond hill": [
+      "the City of Richmond Hill, in the Regional Municipality of York"
+    ],
+    "city of sarnia": [
+      "the City of Sarnia, in the County of Lambton"
+    ],
+    "city of sault ste. marie": [
+      "the City of Sault Ste. Marie"
+    ],
+    "city of st. catharines": [
+      "the City of St. Catharines, in the Regional Municipality of Niagara"
+    ],
+    "city of st. thomas": [
+      "the City of St. Thomas"
+    ],
+    "city of stratford": [
+      "the City of Stratford"
+    ],
+    "city of temiskaming shores": [
+      "the City of Temiskaming Shores"
+    ],
+    "city of thorold": [
+      "the City of Thorold, in the Regional Municipality of Niagara"
+    ],
+    "city of thunder bay": [
+      "the City of Thunder Bay"
+    ],
+    "city of timmins": [
+      "the City of Timmins"
+    ],
+    "city of toronto": [
+      "the Toronto",
+      "the City of Toronto"
+    ],
+    "city of vaughan": [
+      "the City of Vaughan, in the Regional Municipality of York"
+    ],
+    "city of waterloo": [
+      "the City of Waterloo, in the Regional Municipality of Waterloo"
+    ],
+    "city of welland": [
+      "the City of Welland, in the Regional Municipality of Niagara"
+    ],
+    "city of windsor": [
+      "the City of Windsor"
+    ],
+    "city of woodstock": [
+      "the City of Woodstock, in the County of Oxford"
+    ],
+    "clarence": [
+      "Clarence, a former municipality of the City of Clarence-Rockland, in the United Counties of Prescott and Russell"
+    ],
+    "clarence rockland": [
+      "the City of Clarence-Rockland, in the United Counties of Prescott and Russell"
+    ],
+    "clarington": [
+      "the Municipality of Clarington, in the Regional Municipality of Durham"
+    ],
     "clearview": [
-      "halton",
-      "simcoe"
+      "the Township of Clearview, in the County of Simcoe"
     ],
-    "sheridan": [
-      "halton",
-      "peel"
+    "clearview township": [
+      "the Township of Clearview, in the County of Simcoe"
     ],
-    "york": [
-      "toronto",
-      "york"
+    "clifford": [
+      "Clifford, a former municipality of the Town of Minto, in the County of Wellington"
+    ],
+    "clinton": [
+      "Clinton, a former municipality of the Municipality of Central Huron, in the County of Huron"
+    ],
+    "cobalt": [
+      "the Town of Cobalt"
+    ],
+    "cobden": [
+      "Cobden, a former municipality of the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "cobourg": [
+      "the Town of Cobourg, in the County of Northumberland"
+    ],
+    "cochrane": [
+      "the Town of Cochrane"
+    ],
+    "cockburn island": [
+      "the Township of Cockburn Island"
+    ],
+    "cockburn island township": [
+      "the Township of Cockburn Island"
+    ],
+    "colborne": [
+      "Colborne, a former municipality of the Township of Cramahe, in the County of Northumberland"
+    ],
+    "colchester north": [
+      "Colchester North, a former municipality of the Town of Essex, in the County of Essex"
+    ],
+    "colchester south": [
+      "Colchester South, a former municipality of the Town of Essex, in the County of Essex"
+    ],
+    "coldwater": [
+      "Coldwater, a former municipality of the Township of Severn, in the County of Simcoe"
+    ],
+    "coleman": [
+      "the Township of Coleman"
+    ],
+    "coleman township": [
+      "the Township of Coleman"
+    ],
+    "collingwood": [
+      "the Town of Collingwood, in the County of Simcoe"
+    ],
+    "conmee": [
+      "the Township of Conmee"
+    ],
+    "conmee township": [
+      "the Township of Conmee"
+    ],
+    "cookstown": [
+      "Cookstown, a former municipality of the Town of Innisfil, in the County of Simcoe"
+    ],
+    "cornwall": [
+      "the City of Cornwall"
+    ],
+    "county of brant": [
+      "the County of Brant"
+    ],
+    "county of halton": [
+      "the Region of Halton"
+    ],
+    "county of peel": [
+      "the Region of Peel"
+    ],
+    "county of prince edward": [
+      "the County of Prince Edward"
+    ],
+    "county of simcoe": [
+      "the County of Simcoe"
+    ],
+    "county of york": [
+      "the Regional Municipality of York"
+    ],
+    "cramahe": [
+      "the Township of Cramahe, in the County of Northumberland"
+    ],
+    "cramahe township": [
+      "the Township of Cramahe, in the County of Northumberland"
+    ],
+    "creemore": [
+      "Creemore, a former municipality of the Township of Clearview, in the County of Simcoe"
+    ],
+    "culross": [
+      "Culross, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "cumberland": [
+      "Cumberland, a former municipality of the City of Ottawa"
+    ],
+    "dalton": [
+      "Dalton, a former municipality of the City of Kawartha Lakes"
+    ],
+    "darling": [
+      "Darling, a former municipality of the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "dawn euphemia": [
+      "the Township of Dawn-Euphemia, in the County of Lambton"
+    ],
+    "dawn euphemia township": [
+      "the Township of Dawn-Euphemia, in the County of Lambton"
+    ],
+    "dawson": [
+      "the Township of Dawson"
+    ],
+    "dawson township": [
+      "the Township of Dawson"
+    ],
+    "day and bright additional, twps": [
+      "Day and Bright Additional, Twps, a former municipality of the Municipality of Huron Shores"
+    ],
+    "deep river": [
+      "the Town of Deep River, in the County of Renfrew"
+    ],
+    "delaware": [
+      "Delaware, a former municipality of the Municipality of Middlesex Centre, in the County of Middlesex"
+    ],
+    "delhi": [
+      "Delhi, a former municipality of the Norfolk County"
+    ],
+    "deloro": [
+      "Deloro, a former municipality of the Municipality of Marmora and Lake, in the County of Hastings"
+    ],
+    "denbigh, abinger and ashby": [
+      "Denbigh, Abinger and Ashby, a former municipality of the Township of Addington Highlands, in the County of Lennox and Addington"
+    ],
+    "derby": [
+      "Derby, a former municipality of the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "deseronto": [
+      "the Town of Deseronto, in the County of Hastings"
+    ],
+    "dilke": [
+      "Dilke, a former municipality of the Township of Dawson"
+    ],
+    "dorion": [
+      "the Township of Dorion"
+    ],
+    "dorion township": [
+      "the Township of Dorion"
+    ],
+    "douro": [
+      "Douro, a former municipality of the Township of Douro-Dummer, in the County of Peterborough"
+    ],
+    "douro dummer": [
+      "the Township of Douro-Dummer, in the County of Peterborough"
+    ],
+    "douro dummer township": [
+      "the Township of Douro-Dummer, in the County of Peterborough"
+    ],
+    "downie": [
+      "Downie, a former municipality of the Township of Perth South, in the County of Perth"
+    ],
+    "drayton": [
+      "Drayton, a former municipality of the Township of Mapleton, in the County of Wellington"
+    ],
+    "drummond": [
+      "Drummond, a former municipality of the Township of Drummond/North Elmsley, in the County of Lanark"
+    ],
+    "drummond north elmsley": [
+      "the Township of Drummond/North Elmsley, in the County of Lanark"
+    ],
+    "drummond north elmsley township": [
+      "the Township of Drummond/North Elmsley, in the County of Lanark"
+    ],
+    "dryden": [
+      "the City of Dryden"
+    ],
+    "dubreuilville": [
+      "the Township of Dubreuilville"
+    ],
+    "dubreuilville township": [
+      "the Township of Dubreuilville"
+    ],
+    "dummer": [
+      "Dummer, a former municipality of the Township of Douro-Dummer, in the County of Peterborough"
+    ],
+    "dundalk": [
+      "Dundalk, a former municipality of the Township of Southgate, in the County of Grey"
+    ],
+    "dundas": [
+      "Dundas, a former municipality of the City of Hamilton"
+    ],
+    "dungannon": [
+      "Dungannon, a former municipality of the Town of Bancroft, in the County of Hastings"
+    ],
+    "dunnville": [
+      "Dunnville, a former municipality of the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "dunwich": [
+      "Dunwich, a former municipality of the Municipality of Dutton/Dunwich, in the County of Elgin"
+    ],
+    "dutton": [
+      "Dutton, a former municipality of the Municipality of Dutton/Dunwich, in the County of Elgin"
+    ],
+    "dutton dunwich": [
+      "the Municipality of Dutton/Dunwich, in the County of Elgin"
+    ],
+    "dymond": [
+      "Dymond, a former municipality of the City of Temiskaming Shores"
+    ],
+    "dysart et al": [
+      "the Municipality of Dysart et al, in the County of Haliburton"
+    ],
+    "ear falls": [
+      "the Township of Ear Falls"
+    ],
+    "ear falls township": [
+      "the Township of Ear Falls"
+    ],
+    "east ferris": [
+      "the Municipality of East Ferris"
+    ],
+    "east garafraxa": [
+      "the Township of East Garafraxa, in the County of Dufferin"
+    ],
+    "east garafraxa township": [
+      "the Township of East Garafraxa, in the County of Dufferin"
+    ],
+    "east gwillimbury": [
+      "the Town of East Gwillimbury, in the Regional Municipality of York"
+    ],
+    "east hawkesbury": [
+      "the Township of East Hawkesbury, in the United Counties of Prescott and Russell"
+    ],
+    "east hawkesbury township": [
+      "the Township of East Hawkesbury, in the United Counties of Prescott and Russell"
+    ],
+    "east wawanosh": [
+      "East Wawanosh, a former municipality of the Township of North Huron, in the County of Huron"
+    ],
+    "east williams": [
+      "East Williams, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "east york": [
+      "East York, a former municipality of the City of Toronto"
+    ],
+    "east zorra tavistock": [
+      "the Township of East Zorra-Tavistock, in the County of Oxford"
+    ],
+    "east zorra tavistock township": [
+      "the Township of East Zorra-Tavistock, in the County of Oxford"
+    ],
+    "eastnor": [
+      "Eastnor, a former municipality of the Municipality of Northern Bruce Peninsula, in the County of Bruce"
+    ],
+    "edwardsburgh": [
+      "Edwardsburgh, a former municipality of the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
+    ],
+    "edwardsburgh cardinal": [
+      "the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
+    ],
+    "edwardsburgh cardinal township": [
+      "the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
+    ],
+    "eganville": [
+      "Eganville, a former municipality of the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "egremont": [
+      "Egremont, a former municipality of the Township of Southgate, in the County of Grey"
+    ],
+    "ekfrid": [
+      "Ekfrid, a former municipality of the Municipality of Southwest Middlesex, in the County of Middlesex"
+    ],
+    "elderslie": [
+      "Elderslie, a former municipality of the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "eldon": [
+      "Eldon, a former municipality of the City of Kawartha Lakes"
+    ],
+    "elizabethtown": [
+      "Elizabethtown, a former municipality of the Township of Elizabethtown-Kitley, in the United Counties of Leeds and Grenville"
+    ],
+    "elizabethtown kitley": [
+      "the Township of Elizabethtown-Kitley, in the United Counties of Leeds and Grenville"
+    ],
+    "elizabethtown kitley township": [
+      "the Township of Elizabethtown-Kitley, in the United Counties of Leeds and Grenville"
+    ],
+    "ellice": [
+      "Ellice, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "elliot lake": [
+      "the City of Elliot Lake"
+    ],
+    "elmvale": [
+      "Elmvale, a former municipality of the Township of Springwater, in the County of Simcoe"
+    ],
+    "elora": [
+      "Elora, a former municipality of the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "elzevir and grimsthorpe": [
+      "Elzevir and Grimsthorpe, a former municipality of the Municipality of Tweed, in the County of Hastings"
+    ],
+    "emily": [
+      "Emily, a former municipality of the City of Kawartha Lakes"
+    ],
+    "emo township": [
+      "the Township of Emo"
+    ],
+    "englehart": [
+      "the Town of Englehart"
+    ],
+    "enniskillen": [
+      "the Township of Enniskillen, in the County of Lambton"
+    ],
+    "enniskillen township": [
+      "the Township of Enniskillen, in the County of Lambton"
+    ],
+    "ennismore": [
+      "Ennismore, a former municipality of the Township of Selwyn, in the County of Peterborough"
+    ],
+    "espanola": [
+      "the Town of Espanola"
+    ],
+    "essa township": [
+      "the Township of Essa, in the County of Simcoe"
+    ],
+    "essex": [
+      "the Town of Essex, in the County of Essex"
+    ],
+    "etobicoke": [
+      "Etobicoke, a former municipality of the City of Toronto"
+    ],
+    "euphemia": [
+      "Euphemia, a former municipality of the Township of Dawn-Euphemia, in the County of Lambton"
+    ],
+    "euphrasia": [
+      "Euphrasia, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "evanturel": [
+      "the Township of Evanturel"
+    ],
+    "evanturel township": [
+      "the Township of Evanturel"
+    ],
+    "exeter": [
+      "Exeter, a former municipality of the Municipality of South Huron, in the County of Huron"
+    ],
+    "faraday": [
+      "the Township of Faraday, in the County of Hastings"
+    ],
+    "faraday township": [
+      "the Township of Faraday, in the County of Hastings"
+    ],
+    "fauquier strickland": [
+      "the Township of Fauquier-Strickland"
+    ],
+    "fauquier strickland township": [
+      "the Township of Fauquier-Strickland"
+    ],
+    "fenelon": [
+      "Fenelon, a former municipality of the City of Kawartha Lakes"
+    ],
+    "fenelon falls": [
+      "Fenelon Falls, a former municipality of the City of Kawartha Lakes"
+    ],
+    "fergus": [
+      "Fergus, a former municipality of the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "finch": [
+      "Finch, a former municipality of the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "flamborough": [
+      "Flamborough, a former municipality of the City of Hamilton"
+    ],
+    "flesherton": [
+      "Flesherton, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "forest": [
+      "Forest, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "fort erie": [
+      "the Town of Fort Erie, in the Regional Municipality of Niagara"
+    ],
+    "fort frances": [
+      "the Town of Fort Frances"
+    ],
+    "frankford": [
+      "Frankford, a former municipality of the City of Quinte West"
+    ],
+    "french river": [
+      "the Municipality of French River"
+    ],
+    "front of escott": [
+      "Front of Escott, a former municipality of the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "front of leeds and lansdowne": [
+      "Front of Leeds and Lansdowne, a former municipality of the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "front of yonge": [
+      "the Township of Front of Yonge, in the United Counties of Leeds and Grenville"
+    ],
+    "front of yonge township": [
+      "the Township of Front of Yonge, in the United Counties of Leeds and Grenville"
+    ],
+    "frontenac islands": [
+      "the Township of Frontenac Islands, in the County of Frontenac"
+    ],
+    "frontenac islands township": [
+      "the Township of Frontenac Islands, in the County of Frontenac"
+    ],
+    "fullarton": [
+      "Fullarton, a former municipality of the Municipality of West Perth, in the County of Perth"
+    ],
+    "galway and cavandish": [
+      "Galway and Cavandish, a former municipality of the Municipality of Trent Lakes, in the County of Peterborough"
+    ],
+    "gananoque": [
+      "the Town of Gananoque"
+    ],
+    "gauthier": [
+      "the Township of Gauthier"
+    ],
+    "gauthier township": [
+      "the Township of Gauthier"
+    ],
+    "georgetown": [
+      "Georgetown, a former municipality of the Town of Halton Hills, in the Region of Halton"
+    ],
+    "georgian bay": [
+      "the Township of Georgian Bay, in the District Municipality of Muskoka"
+    ],
+    "georgian bay township": [
+      "the Township of Georgian Bay, in the District Municipality of Muskoka"
+    ],
+    "georgian bluffs": [
+      "the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "georgian bluffs township": [
+      "the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "georgina": [
+      "the Town of Georgina, in the Regional Municipality of York"
+    ],
+    "geraldton": [
+      "Geraldton, a former municipality of the Municipality of Greenstone"
+    ],
+    "gillies": [
+      "the Township of Gillies"
+    ],
+    "gillies township": [
+      "the Township of Gillies"
+    ],
+    "glackmeyer": [
+      "Glackmeyer, a former municipality of the Town of Cochrane"
+    ],
+    "glamorgan": [
+      "Glamorgan, a former municipality of the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "glanbrook": [
+      "Glanbrook, a former municipality of the City of Hamilton"
+    ],
+    "glencoe": [
+      "Glencoe, a former municipality of the Municipality of Southwest Middlesex, in the County of Middlesex"
+    ],
+    "glenelg, twp, normanby": [
+      "Glenelg, Twp, Normanby, a former municipality of the Municipality of West Grey, in the County of Grey"
+    ],
+    "gloucester": [
+      "Gloucester, a former municipality of the City of Ottawa"
+    ],
+    "goderich": [
+      "the Town of Goderich, in the County of Huron"
+    ],
+    "gordon barrie island": [
+      "the Municipality of Gordon/Barrie Island"
+    ],
+    "gore bay": [
+      "the Town of Gore Bay"
+    ],
+    "gosfield north": [
+      "Gosfield North, a former municipality of the Town of Kingsville, in the County of Essex"
+    ],
+    "gosfield south": [
+      "Gosfield South, a former municipality of the Town of Kingsville, in the County of Essex"
+    ],
+    "goulbourn": [
+      "Goulbourn, a former municipality of the City of Ottawa"
+    ],
+    "grand bend": [
+      "Grand Bend, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "grand valley": [
+      "the Town of Grand Valley, in the County of Dufferin"
+    ],
+    "grattan": [
+      "Grattan, a former municipality of the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "gravenhurst": [
+      "the Town of Gravenhurst, in the District Municipality of Muskoka"
+    ],
+    "greater madawaska": [
+      "the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "greater madawaska township": [
+      "the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "greater napanee": [
+      "the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "greater sudbury": [
+      "the City of Greater Sudbury"
+    ],
+    "greenock": [
+      "Greenock, a former municipality of the Municipality of Brockton, in the County of Bruce"
+    ],
+    "greenstone": [
+      "the Municipality of Greenstone"
+    ],
+    "grey highlands": [
+      "the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "griffith and matawatchan": [
+      "Griffith and Matawatchan, a former municipality of the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "grimsby": [
+      "the Town of Grimsby, in the Regional Municipality of Niagara"
+    ],
+    "guelph": [
+      "the City of Guelph"
+    ],
+    "guelph eramosa": [
+      "the Township of Guelph/Eramosa, in the County of Wellington"
+    ],
+    "guelph eramosa township": [
+      "the Township of Guelph/Eramosa, in the County of Wellington"
+    ],
+    "hagar": [
+      "Hagar, a former municipality of the Municipality of Markstay-Warren"
+    ],
+    "hagarty and richards": [
+      "Hagarty and Richards, a former municipality of the Township of Killaloe, Hagarty and Richards, in the County of Renfrew"
+    ],
+    "haileybury": [
+      "Haileybury, a former municipality of the City of Temiskaming Shores"
+    ],
+    "haldimand": [
+      "Haldimand, a former municipality of the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "haldimand county": [
+      "the Haldimand County"
+    ],
+    "hallowell": [
+      "Hallowell, a former municipality of the County of Prince Edward"
+    ],
+    "halton": [
+      "the Region of Halton"
+    ],
+    "halton county": [
+      "the Region of Halton"
+    ],
+    "halton hills": [
+      "the Town of Halton Hills, in the Region of Halton"
+    ],
+    "halton region": [
+      "the Region of Halton"
+    ],
+    "hamilton": [
+      "the Hamilton",
+      "the City of Hamilton",
+      "the Township of Hamilton, in the County of Northumberland"
+    ],
+    "hamilton township": [
+      "the Township of Hamilton, in the County of Northumberland"
+    ],
+    "hanover": [
+      "the Town of Hanover, in the County of Grey"
+    ],
+    "harley": [
+      "the Township of Harley"
+    ],
+    "harley township": [
+      "the Township of Harley"
+    ],
+    "harris township": [
+      "the Township of Harris"
+    ],
+    "harriston": [
+      "Harriston, a former municipality of the Town of Minto, in the County of Wellington"
+    ],
+    "harrow": [
+      "Harrow, a former municipality of the Town of Essex, in the County of Essex"
+    ],
+    "harvey": [
+      "Harvey, a former municipality of the Municipality of Trent Lakes, in the County of Peterborough"
+    ],
+    "hastings highlands": [
+      "the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "havelock": [
+      "Havelock, a former municipality of the Township of Havelock-Belmont-Methuen, in the County of Peterborough"
+    ],
+    "havelock belmont methuen": [
+      "the Township of Havelock-Belmont-Methuen, in the County of Peterborough"
+    ],
+    "havelock belmont methuen township": [
+      "the Township of Havelock-Belmont-Methuen, in the County of Peterborough"
+    ],
+    "hawkesbury": [
+      "the Town of Hawkesbury, in the United Counties of Prescott and Russell"
+    ],
+    "hawkesbury west": [
+      "Hawkesbury West, a former municipality of the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "head, clara and maria": [
+      "the Township of Head, Clara and Maria, in the County of Renfrew"
+    ],
+    "head, clara and maria township": [
+      "the Township of Head, Clara and Maria, in the County of Renfrew"
+    ],
+    "hearst": [
+      "the Town of Hearst"
+    ],
+    "hensall": [
+      "Hensall, a former municipality of the Municipality of Bluewater, in the County of Huron"
+    ],
+    "hepworth": [
+      "Hepworth, a former municipality of the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "herschel": [
+      "Herschel, a former municipality of the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "hibbert": [
+      "Hibbert, a former municipality of the Municipality of West Perth, in the County of Perth"
+    ],
+    "highlands east": [
+      "the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "hilliard": [
+      "the Township of Hilliard"
+    ],
+    "hilliard township": [
+      "the Township of Hilliard"
+    ],
+    "hillier": [
+      "Hillier, a former municipality of the County of Prince Edward"
+    ],
+    "hillsdale": [
+      "Hillsdale, a former municipality of the Township of Springwater, in the County of Simcoe"
+    ],
+    "hilton beach": [
+      "the Village of Hilton Beach"
+    ],
+    "hilton township": [
+      "the Township of Hilton"
+    ],
+    "himsworth south": [
+      "Himsworth South, a former municipality of the Municipality of Powassan"
+    ],
+    "hinchinbrooke": [
+      "Hinchinbrooke, a former municipality of the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "holland": [
+      "Holland, a former municipality of the Township of Chatsworth, in the County of Grey"
+    ],
+    "holland landing": [
+      "Holland Landing, a former municipality of the Town of East Gwillimbury, in the Regional Municipality of York"
+    ],
+    "hornepayne": [
+      "the Township of Hornepayne"
+    ],
+    "hornepayne township": [
+      "the Township of Hornepayne"
+    ],
+    "horton": [
+      "the Township of Horton, in the County of Renfrew"
+    ],
+    "horton township": [
+      "the Township of Horton, in the County of Renfrew"
+    ],
+    "howe island": [
+      "Howe Island, a former municipality of the Township of Frontenac Islands, in the County of Frontenac"
+    ],
+    "howick": [
+      "the Township of Howick, in the County of Huron"
+    ],
+    "howick township": [
+      "the Township of Howick, in the County of Huron"
+    ],
+    "hudson township": [
+      "the Township of Hudson"
+    ],
+    "hullett": [
+      "Hullett, a former municipality of the Municipality of Central Huron, in the County of Huron"
+    ],
+    "hungerford": [
+      "Hungerford, a former municipality of the Municipality of Tweed, in the County of Hastings"
+    ],
+    "huntingdon": [
+      "Huntingdon, a former municipality of the Municipality of Centre Hastings, in the County of Hastings"
+    ],
+    "huntsville": [
+      "the Town of Huntsville, in the District Municipality of Muskoka"
+    ],
+    "huron east": [
+      "the Municipality of Huron East, in the County of Huron"
+    ],
+    "huron kinloss": [
+      "the Township of Huron-Kinloss, in the County of Bruce"
+    ],
+    "huron kinloss township": [
+      "the Township of Huron-Kinloss, in the County of Bruce"
+    ],
+    "huron shores": [
+      "the Municipality of Huron Shores"
+    ],
+    "ignace": [
+      "the Township of Ignace"
+    ],
+    "ignace township": [
+      "the Township of Ignace"
+    ],
+    "ingersoll": [
+      "the Town of Ingersoll, in the County of Oxford"
+    ],
+    "innisfil": [
+      "the Town of Innisfil, in the County of Simcoe"
+    ],
+    "iron bridge": [
+      "Iron Bridge, a former municipality of the Municipality of Huron Shores"
+    ],
+    "iroquois": [
+      "Iroquois, a former municipality of the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "iroquois falls": [
+      "the Town of Iroquois Falls"
+    ],
+    "jaffray melick": [
+      "Jaffray Melick, a former municipality of the City of Kenora"
+    ],
+    "james": [
+      "the Township of James"
+    ],
+    "james township": [
+      "the Township of James"
+    ],
+    "jocelyn": [
+      "the Township of Jocelyn"
+    ],
+    "jocelyn township": [
+      "the Township of Jocelyn"
+    ],
+    "johnson": [
+      "the Township of Johnson"
+    ],
+    "johnson township": [
+      "the Township of Johnson"
+    ],
+    "joly township": [
+      "the Township of Joly"
+    ],
+    "kaladar, anglesea and effingham": [
+      "Kaladar, - Anglesea and Effingham, a former municipality of the Township of Addington Highlands, in the County of Lennox and Addington"
+    ],
+    "kanata": [
+      "Kanata, a former municipality of the City of Ottawa"
+    ],
+    "kapuskasing": [
+      "the Town of Kapuskasing"
+    ],
+    "kawartha lakes": [
+      "the City of Kawartha Lakes"
+    ],
+    "kearney": [
+      "the Town of Kearney"
+    ],
+    "keewatin": [
+      "Keewatin, a former municipality of the City of Kenora"
+    ],
+    "kemptville": [
+      "Kemptville, a former municipality of the Municipality of North Grenville, in the United Counties of Leeds and Grenville"
+    ],
+    "kennebec": [
+      "Kennebec, a former municipality of the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "kenora": [
+      "the City of Kenora"
+    ],
+    "kenyon": [
+      "Kenyon, a former municipality of the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "keppel": [
+      "Keppel, a former municipality of the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "kerns": [
+      "the Township of Kerns"
+    ],
+    "kerns township": [
+      "the Township of Kerns"
+    ],
+    "killaloe": [
+      "Killaloe, a former municipality of the Township of Killaloe, Hagarty and Richards, in the County of Renfrew"
+    ],
+    "killaloe, hagarty and richards": [
+      "the Township of Killaloe, Hagarty and Richards, in the County of Renfrew"
+    ],
+    "killaloe, hagarty and richards township": [
+      "the Township of Killaloe, Hagarty and Richards, in the County of Renfrew"
+    ],
+    "killarney": [
+      "the Municipality of Killarney"
+    ],
+    "kincardine": [
+      "the Municipality of Kincardine, in the County of Bruce"
+    ],
+    "king township": [
+      "the Township of King, in the Regional Municipality of York"
+    ],
+    "kingston": [
+      "the City of Kingston"
+    ],
+    "kingsville": [
+      "the Town of Kingsville, in the County of Essex"
+    ],
+    "kinloss": [
+      "Kinloss, a former municipality of the Township of Huron-Kinloss, in the County of Bruce"
+    ],
+    "kirkland lake": [
+      "the Town of Kirkland Lake"
+    ],
+    "kitchener": [
+      "the City of Kitchener, in the Regional Municipality of Waterloo"
+    ],
+    "kitley": [
+      "Kitley, a former municipality of the Township of Elizabethtown-Kitley, in the United Counties of Leeds and Grenville"
+    ],
+    "la vallee": [
+      "the Township of La Vallee"
+    ],
+    "la vallee township": [
+      "the Township of La Vallee"
+    ],
+    "laird township": [
+      "the Township of Laird"
+    ],
+    "lake of bays": [
+      "the Township of Lake of Bays, in the District Municipality of Muskoka"
+    ],
+    "lake of bays township": [
+      "the Township of Lake of Bays, in the District Municipality of Muskoka"
+    ],
+    "lake of the woods": [
+      "the Township of Lake of the Woods"
+    ],
+    "lake of the woods township": [
+      "the Township of Lake of the Woods"
+    ],
+    "lakeshore": [
+      "the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "lamarche": [
+      "Lamarche, a former municipality of the Town of Cochrane"
+    ],
+    "lambton shores": [
+      "the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "lanark highlands": [
+      "the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "lanark highlands township": [
+      "the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "lancaster": [
+      "Lancaster, a former municipality of the Township of South Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "larder lake": [
+      "the Township of Larder Lake"
+    ],
+    "larder lake township": [
+      "the Township of Larder Lake"
+    ],
+    "lasalle": [
+      "the Town of LaSalle, in the County of Essex"
+    ],
+    "latchford": [
+      "the Town of Latchford"
+    ],
+    "laurentian hills": [
+      "the Town of Laurentian Hills, in the County of Renfrew"
+    ],
+    "laurentian valley": [
+      "the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "laurentian valley township": [
+      "the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "lavant, dalhousie and north sherbrooke": [
+      "Lavant, Dalhousie and North Sherbrooke, a former municipality of the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "laxton, digby and longford twp, manvers": [
+      "Laxton, Digby and Longford Twp, Manvers, a former municipality of the City of Kawartha Lakes"
+    ],
+    "leamington": [
+      "the Municipality of Leamington, in the County of Essex"
+    ],
+    "leaside": [
+      "Leaside, a former municipality of the City of Toronto"
+    ],
+    "leeds and the thousand islands": [
+      "the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "leeds and the thousand islands township": [
+      "the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "limerick": [
+      "the Township of Limerick, in the County of Hastings"
+    ],
+    "limerick township": [
+      "the Township of Limerick, in the County of Hastings"
+    ],
+    "lincoln": [
+      "the Town of Lincoln, in the Regional Municipality of Niagara"
+    ],
+    "lindsay": [
+      "Lindsay, a former municipality of the City of Kawartha Lakes"
+    ],
+    "lions head": [
+      "Lion's Head, a former municipality of the Municipality of Northern Bruce Peninsula, in the County of Bruce"
+    ],
+    "listowel": [
+      "Listowel, a former municipality of the Municipality of North Perth, in the County of Perth"
+    ],
+    "lochiel": [
+      "Lochiel, a former municipality of the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "logan": [
+      "Logan, a former municipality of the Municipality of West Perth, in the County of Perth"
+    ],
+    "london": [
+      "the City of London"
+    ],
+    "long branch": [
+      "Long Branch, a former municipality of the City of Toronto"
+    ],
+    "longlac": [
+      "Longlac, a former municipality of the Municipality of Greenstone"
+    ],
+    "longueuil": [
+      "Longueuil, a former municipality of the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "lorignal": [
+      "L'Orignal, a former municipality of the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "loughborough": [
+      "Loughborough, a former municipality of the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "loyalist": [
+      "the Township of Loyalist, in the County of Lennox and Addington"
+    ],
+    "loyalist township": [
+      "the Township of Loyalist, in the County of Lennox and Addington"
+    ],
+    "lucan": [
+      "Lucan, a former municipality of the Township of Lucan Biddulph, in the County of Middlesex"
+    ],
+    "lucan biddulph": [
+      "the Township of Lucan Biddulph, in the County of Middlesex"
+    ],
+    "lucan biddulph township": [
+      "the Township of Lucan Biddulph, in the County of Middlesex"
+    ],
+    "lucknow": [
+      "Lucknow, a former municipality of the Township of Huron-Kinloss, in the County of Bruce"
+    ],
+    "lutterworth": [
+      "Lutterworth, a former municipality of the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "macdonald, meredith and aberdeen additional": [
+      "the Township of Macdonald, Meredith and Aberdeen Additional"
+    ],
+    "macdonald, meredith and aberdeen additional township": [
+      "the Township of Macdonald, Meredith and Aberdeen Additional"
+    ],
+    "machar": [
+      "the Township of Machar"
+    ],
+    "machar township": [
+      "the Township of Machar"
+    ],
+    "machin township": [
+      "the Township of Machin"
+    ],
+    "madawaska valley": [
+      "the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "madawaska valley township": [
+      "the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "madoc": [
+      "the Township of Madoc, in the County of Hastings"
+    ],
+    "madoc township": [
+      "the Township of Madoc, in the County of Hastings"
+    ],
+    "magnetawan": [
+      "the Municipality of Magnetawan"
+    ],
+    "maidstone": [
+      "Maidstone, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "malahide": [
+      "the Township of Malahide, in the County of Elgin"
+    ],
+    "malahide township": [
+      "the Township of Malahide, in the County of Elgin"
+    ],
+    "malden": [
+      "Malden, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
+    "manitouwadge": [
+      "the Township of Manitouwadge"
+    ],
+    "manitouwadge township": [
+      "the Township of Manitouwadge"
+    ],
+    "mapleton": [
+      "the Township of Mapleton, in the County of Wellington"
+    ],
+    "mapleton township": [
+      "the Township of Mapleton, in the County of Wellington"
+    ],
+    "mariposa": [
+      "Mariposa, a former municipality of the City of Kawartha Lakes"
+    ],
+    "markdale": [
+      "Markdale, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "markham": [
+      "the City of Markham, in the Regional Municipality of York"
+    ],
+    "markham village": [
+      "Markham Village, a former municipality of the City of Markham, in the Regional Municipality of York"
+    ],
+    "markstay warren": [
+      "the Municipality of Markstay-Warren"
+    ],
+    "marmora and lake": [
+      "the Municipality of Marmora and Lake, in the County of Hastings"
+    ],
+    "maryborough, twp, pt of pilkington": [
+      "Maryborough, Twp, Pt of Pilkington, a former municipality of the Township of Mapleton, in the County of Wellington"
+    ],
+    "massey": [
+      "Massey, a former municipality of the Township of Sables-Spanish Rivers"
+    ],
+    "matachewan": [
+      "the Township of Matachewan"
+    ],
+    "matachewan township": [
+      "the Township of Matachewan"
+    ],
+    "matilda": [
+      "Matilda, a former municipality of the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "mattawa": [
+      "the Town of Mattawa"
+    ],
+    "mattawan": [
+      "the Municipality of Mattawan"
+    ],
+    "mattice val côté": [
+      "the Township of Mattice-Val Côté"
+    ],
+    "mattice val côté township": [
+      "the Township of Mattice-Val Côté"
+    ],
+    "maxville": [
+      "Maxville, a former municipality of the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "mcdougall": [
+      "the Township of McDougall"
+    ],
+    "mcdougall township": [
+      "the Township of McDougall"
+    ],
+    "mcgarry": [
+      "the Township of McGarry"
+    ],
+    "mcgarry township": [
+      "the Township of McGarry"
+    ],
+    "mcgillivray": [
+      "McGillivray, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "mckellar": [
+      "the Township of McKellar"
+    ],
+    "mckellar township": [
+      "the Township of McKellar"
+    ],
+    "mckillop": [
+      "McKillop, a former municipality of the Municipality of Huron East, in the County of Huron"
+    ],
+    "mcmurrich monteith": [
+      "the Township of McMurrich/Monteith"
+    ],
+    "mcmurrich monteith township": [
+      "the Township of McMurrich/Monteith"
+    ],
+    "mcnab": [
+      "McNab, a former municipality of the Township of McNab/Braeside, in the County of Renfrew"
+    ],
+    "mcnab braeside": [
+      "the Township of McNab/Braeside, in the County of Renfrew"
+    ],
+    "mcnab braeside township": [
+      "the Township of McNab/Braeside, in the County of Renfrew"
+    ],
+    "meaford": [
+      "the Municipality of Meaford, in the County of Grey"
+    ],
+    "medonte": [
+      "Medonte, a former municipality of the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "melancthon": [
+      "the Township of Melancthon, in the County of Dufferin"
+    ],
+    "melancthon township": [
+      "the Township of Melancthon, in the County of Dufferin"
+    ],
+    "merrickville": [
+      "Merrickville, a former municipality of the Village of Merrickville-Wolford, in the United Counties of Leeds and Grenville"
+    ],
+    "merrickville wolford": [
+      "the Village of Merrickville-Wolford, in the United Counties of Leeds and Grenville"
+    ],
+    "mersea": [
+      "Mersea, a former municipality of the Municipality of Leamington, in the County of Essex"
+    ],
+    "metcalfe": [
+      "Metcalfe, a former municipality of the Township of Adelaide-Metcalfe, in the County of Middlesex"
+    ],
+    "middlesex centre": [
+      "the Municipality of Middlesex Centre, in the County of Middlesex"
+    ],
+    "midland": [
+      "the Town of Midland, in the County of Simcoe"
+    ],
+    "mildmay": [
+      "Mildmay, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "mildmay carrick": [
+      "Mildmay-Carrick, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "millbrook": [
+      "Millbrook, a former municipality of the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "milton": [
+      "the Town of Milton, in the Region of Halton"
+    ],
+    "milverton": [
+      "Milverton, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "mimico": [
+      "Mimico, a former municipality of the City of Toronto"
+    ],
+    "minden hills": [
+      "the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "minden hills township": [
+      "the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "minto": [
+      "the Town of Minto, in the County of Wellington"
+    ],
+    "mississauga": [
+      "the City of Mississauga, in the Region of Peel"
+    ],
+    "mississippi mills": [
+      "the Municipality of Mississippi Mills, in the County of Lanark"
+    ],
+    "mitchell": [
+      "Mitchell, a former municipality of the Municipality of West Perth, in the County of Perth"
+    ],
+    "monmouth": [
+      "Monmouth, a former municipality of the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "montague": [
+      "the Township of Montague, in the County of Lanark"
+    ],
+    "montague township": [
+      "the Township of Montague, in the County of Lanark"
+    ],
+    "monteagle": [
+      "Monteagle, a former municipality of the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "moonbeam": [
+      "the Township of Moonbeam"
+    ],
+    "moonbeam township": [
+      "the Township of Moonbeam"
+    ],
+    "moore": [
+      "Moore, a former municipality of the Township of St. Clair, in the County of Lambton"
+    ],
+    "moosonee": [
+      "the Town of Moosonee"
+    ],
+    "moosonee development board": [
+      "Moosonee Development Board, a former municipality of the Town of Moosonee"
+    ],
+    "morley": [
+      "the Township of Morley"
+    ],
+    "morley township": [
+      "the Township of Morley"
+    ],
+    "mornington": [
+      "Mornington, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "morris turnberry": [
+      "the Municipality of Morris-Turnberry, in the County of Huron"
+    ],
+    "morrisburg": [
+      "Morrisburg, a former municipality of the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "mount albert": [
+      "Mount Albert, a former municipality of the Town of East Gwillimbury, in the Regional Municipality of York"
+    ],
+    "mount forest": [
+      "Mount Forest, a former municipality of the Township of Wellington North, in the County of Wellington"
+    ],
+    "mountain": [
+      "Mountain, a former municipality of the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "mulmur": [
+      "the Township of Mulmur, in the County of Dufferin"
+    ],
+    "mulmur township": [
+      "the Township of Mulmur, in the County of Dufferin"
+    ],
+    "municipality of arran elderslie": [
+      "the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "municipality of bayham": [
+      "the Municipality of Bayham, in the County of Elgin"
+    ],
+    "municipality of bluewater": [
+      "the Municipality of Bluewater, in the County of Huron"
+    ],
+    "municipality of brighton": [
+      "the Municipality of Brighton, in the County of Northumberland"
+    ],
+    "municipality of brockton": [
+      "the Municipality of Brockton, in the County of Bruce"
+    ],
+    "municipality of brooke alvinston": [
+      "the Municipality of Brooke-Alvinston, in the County of Lambton"
+    ],
+    "municipality of callander": [
+      "the Municipality of Callander"
+    ],
+    "municipality of calvin": [
+      "the Municipality of Calvin"
+    ],
+    "municipality of casselman": [
+      "the Municipality of Casselman, in the United Counties of Prescott and Russell"
+    ],
+    "municipality of central elgin": [
+      "the Municipality of Central Elgin, in the County of Elgin"
+    ],
+    "municipality of central huron": [
+      "the Municipality of Central Huron, in the County of Huron"
+    ],
+    "municipality of central manitoulin": [
+      "the Municipality of Central Manitoulin"
+    ],
+    "municipality of centre hastings": [
+      "the Municipality of Centre Hastings, in the County of Hastings"
+    ],
+    "municipality of charlton and dack": [
+      "the Municipality of Charlton and Dack"
+    ],
+    "municipality of chatham kent": [
+      "the Municipality of Chatham-Kent"
+    ],
+    "municipality of clarington": [
+      "the Municipality of Clarington, in the Regional Municipality of Durham"
+    ],
+    "municipality of dutton dunwich": [
+      "the Municipality of Dutton/Dunwich, in the County of Elgin"
+    ],
+    "municipality of dysart et al": [
+      "the Municipality of Dysart et al, in the County of Haliburton"
+    ],
+    "municipality of east ferris": [
+      "the Municipality of East Ferris"
+    ],
+    "municipality of french river": [
+      "the Municipality of French River"
+    ],
+    "municipality of gordon barrie island": [
+      "the Municipality of Gordon/Barrie Island"
+    ],
+    "municipality of greenstone": [
+      "the Municipality of Greenstone"
+    ],
+    "municipality of grey highlands": [
+      "the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "municipality of hastings highlands": [
+      "the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "municipality of highlands east": [
+      "the Municipality of Highlands East, in the County of Haliburton"
+    ],
+    "municipality of huron east": [
+      "the Municipality of Huron East, in the County of Huron"
+    ],
+    "municipality of huron shores": [
+      "the Municipality of Huron Shores"
+    ],
+    "municipality of killarney": [
+      "the Municipality of Killarney"
+    ],
+    "municipality of kincardine": [
+      "the Municipality of Kincardine, in the County of Bruce"
+    ],
+    "municipality of lakeshore": [
+      "the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "municipality of lambton shores": [
+      "the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "municipality of leamington": [
+      "the Municipality of Leamington, in the County of Essex"
+    ],
+    "municipality of magnetawan": [
+      "the Municipality of Magnetawan"
+    ],
+    "municipality of markstay warren": [
+      "the Municipality of Markstay-Warren"
+    ],
+    "municipality of marmora and lake": [
+      "the Municipality of Marmora and Lake, in the County of Hastings"
+    ],
+    "municipality of mattawan": [
+      "the Municipality of Mattawan"
+    ],
+    "municipality of meaford": [
+      "the Municipality of Meaford, in the County of Grey"
+    ],
+    "municipality of middlesex centre": [
+      "the Municipality of Middlesex Centre, in the County of Middlesex"
+    ],
+    "municipality of mississippi mills": [
+      "the Municipality of Mississippi Mills, in the County of Lanark"
+    ],
+    "municipality of morris turnberry": [
+      "the Municipality of Morris-Turnberry, in the County of Huron"
+    ],
+    "municipality of neebing": [
+      "the Municipality of Neebing"
+    ],
+    "municipality of north grenville": [
+      "the Municipality of North Grenville, in the United Counties of Leeds and Grenville"
+    ],
+    "municipality of north middlesex": [
+      "the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "municipality of north perth": [
+      "the Municipality of North Perth, in the County of Perth"
+    ],
+    "municipality of northern bruce peninsula": [
+      "the Municipality of Northern Bruce Peninsula, in the County of Bruce"
+    ],
+    "municipality of oliver paipoonge": [
+      "the Municipality of Oliver Paipoonge"
+    ],
+    "municipality of port hope": [
+      "the Municipality of Port Hope, in the County of Northumberland"
+    ],
+    "municipality of powassan": [
+      "the Municipality of Powassan"
+    ],
+    "municipality of red lake": [
+      "the Municipality of Red Lake"
+    ],
+    "municipality of shuniah": [
+      "the Municipality of Shuniah"
+    ],
+    "municipality of sioux lookout": [
+      "the Municipality of Sioux Lookout"
+    ],
+    "municipality of south bruce": [
+      "the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "municipality of south dundas": [
+      "the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "municipality of south huron": [
+      "the Municipality of South Huron, in the County of Huron"
+    ],
+    "municipality of southwest middlesex": [
+      "the Municipality of Southwest Middlesex, in the County of Middlesex"
+    ],
+    "municipality of st. charles": [
+      "the Municipality of St.-Charles"
+    ],
+    "municipality of strathroy caradoc": [
+      "the Municipality of Strathroy-Caradoc, in the County of Middlesex"
+    ],
+    "municipality of temagami": [
+      "the Municipality of Temagami"
+    ],
+    "municipality of thames centre": [
+      "the Municipality of Thames Centre, in the County of Middlesex"
+    ],
+    "municipality of trent hills": [
+      "the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "municipality of trent lakes": [
+      "the Municipality of Trent Lakes, in the County of Peterborough"
+    ],
+    "municipality of tweed": [
+      "the Municipality of Tweed, in the County of Hastings"
+    ],
+    "municipality of wawa": [
+      "the Municipality of Wawa"
+    ],
+    "municipality of west elgin": [
+      "the Municipality of West Elgin, in the County of Elgin"
+    ],
+    "municipality of west grey": [
+      "the Municipality of West Grey, in the County of Grey"
+    ],
+    "municipality of west nipissing": [
+      "the Municipality of West Nipissing"
+    ],
+    "municipality of west perth": [
+      "the Municipality of West Perth, in the County of Perth"
+    ],
+    "municipality of whitestone": [
+      "the Municipality of Whitestone"
+    ],
+    "murray": [
+      "Murray, a former municipality of the City of Quinte West"
+    ],
+    "muskoka lakes": [
+      "the Township of Muskoka Lakes, in the District Municipality of Muskoka"
+    ],
+    "muskoka lakes township": [
+      "the Township of Muskoka Lakes, in the District Municipality of Muskoka"
+    ],
+    "nairn and hyman": [
+      "the Township of Nairn and Hyman"
+    ],
+    "nairn and hyman township": [
+      "the Township of Nairn and Hyman"
+    ],
+    "nakina": [
+      "Nakina, a former municipality of the Municipality of Greenstone"
+    ],
+    "napanee": [
+      "Napanee, a former municipality of the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "neebing": [
+      "the Municipality of Neebing"
+    ],
+    "nepean": [
+      "Nepean, a former municipality of the City of Ottawa"
+    ],
+    "neustadt": [
+      "Neustadt, a former municipality of the Municipality of West Grey, in the County of Grey"
+    ],
+    "new liskeard": [
+      "New Liskeard, a former municipality of the City of Temiskaming Shores"
+    ],
+    "new tecumseth": [
+      "the Town of New Tecumseth, in the County of Simcoe"
+    ],
+    "new toronto": [
+      "New Toronto, a former municipality of the City of Toronto"
+    ],
+    "newboro": [
+      "Newboro, a former municipality of the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "newburgh": [
+      "Newburgh, a former municipality of the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "newbury": [
+      "the Village of Newbury, in the County of Middlesex"
+    ],
+    "newmarket": [
+      "the Town of Newmarket, in the Regional Municipality of York"
+    ],
+    "niagara falls": [
+      "the City of Niagara Falls, in the Regional Municipality of Niagara"
+    ],
+    "niagara on the lake": [
+      "the Town of Niagara-on-the-Lake, in the Regional Municipality of Niagara"
+    ],
+    "nickel centre": [
+      "Nickel Centre, a former municipality of the City of Greater Sudbury"
+    ],
+    "nipigon": [
+      "the Township of Nipigon"
+    ],
+    "nipigon township": [
+      "the Township of Nipigon"
+    ],
+    "nipissing": [
+      "the Township of Nipissing"
+    ],
+    "nipissing township": [
+      "the Township of Nipissing"
+    ],
+    "norfolk county": [
+      "the Norfolk County"
+    ],
+    "north algona": [
+      "North Algona, a former municipality of the Township of North Algona Wilberforce, in the County of Renfrew"
+    ],
+    "north algona wilberforce": [
+      "the Township of North Algona Wilberforce, in the County of Renfrew"
+    ],
+    "north algona wilberforce township": [
+      "the Township of North Algona Wilberforce, in the County of Renfrew"
+    ],
+    "north bay": [
+      "the City of North Bay"
+    ],
+    "north burgess": [
+      "North Burgess, a former municipality of the Township of Tay Valley, in the County of Lanark"
+    ],
+    "north dorchester": [
+      "North Dorchester, a former municipality of the Municipality of Thames Centre, in the County of Middlesex"
+    ],
+    "north dumfries": [
+      "the Township of North Dumfries, in the Regional Municipality of Waterloo"
+    ],
+    "north dumfries township": [
+      "the Township of North Dumfries, in the Regional Municipality of Waterloo"
+    ],
+    "north dundas": [
+      "the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north dundas township": [
+      "the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north easthope": [
+      "North Easthope, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "north elmsley": [
+      "North Elmsley, a former municipality of the Township of Drummond/North Elmsley, in the County of Lanark"
+    ],
+    "north frederickburgh": [
+      "North Frederickburgh, a former municipality of the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "north frontenac": [
+      "the Township of North Frontenac, in the County of Frontenac"
+    ],
+    "north frontenac township": [
+      "the Township of North Frontenac, in the County of Frontenac"
+    ],
+    "north glengarry": [
+      "the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north glengarry township": [
+      "the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north grenville": [
+      "the Municipality of North Grenville, in the United Counties of Leeds and Grenville"
+    ],
+    "north huron": [
+      "the Township of North Huron, in the County of Huron"
+    ],
+    "north huron township": [
+      "the Township of North Huron, in the County of Huron"
+    ],
+    "north kawartha": [
+      "the Township of North Kawartha, in the County of Peterborough"
+    ],
+    "north kawartha township": [
+      "the Township of North Kawartha, in the County of Peterborough"
+    ],
+    "north marysburgh": [
+      "North Marysburgh, a former municipality of the County of Prince Edward"
+    ],
+    "north middlesex": [
+      "the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "north monaghan": [
+      "North Monaghan, a former municipality of the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "north perth": [
+      "the Municipality of North Perth, in the County of Perth"
+    ],
+    "north plantagenet": [
+      "North Plantagenet, a former municipality of the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
+    "north stormont": [
+      "the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north stormont township": [
+      "the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "north west lanark": [
+      "North West Lanark, a former municipality of the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "north york": [
+      "North York, a former municipality of the City of Toronto"
+    ],
+    "northeastern manitoulin and the islands": [
+      "the Town of Northeastern Manitoulin and The Islands"
+    ],
+    "northern bruce peninsula": [
+      "the Municipality of Northern Bruce Peninsula, in the County of Bruce"
+    ],
+    "norwich": [
+      "the Township of Norwich, in the County of Oxford"
+    ],
+    "norwich township": [
+      "the Township of Norwich, in the County of Oxford"
+    ],
+    "norwood": [
+      "Norwood, a former municipality of the Township of Asphodel-Norwood, in the County of Peterborough"
+    ],
+    "oakland": [
+      "Oakland, a former municipality of the County of Brant"
+    ],
+    "oakville": [
+      "the Town of Oakville, in the Region of Halton"
+    ],
+    "oconnor": [
+      "the Township of O’Connor"
+    ],
+    "oconnor township": [
+      "the Township of O’Connor"
+    ],
+    "oil springs": [
+      "the Village of Oil Springs, in the County of Lambton"
+    ],
+    "old toronto": [
+      "Old Toronto, a former municipality of the City of Toronto"
+    ],
+    "olden": [
+      "Olden, a former municipality of the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "oliver": [
+      "Oliver, a former municipality of the Municipality of Oliver Paipoonge"
+    ],
+    "oliver paipoonge": [
+      "the Municipality of Oliver Paipoonge"
+    ],
+    "omemee": [
+      "Omemee, a former municipality of the City of Kawartha Lakes"
+    ],
+    "onaping falls": [
+      "Onaping Falls, a former municipality of the City of Greater Sudbury"
+    ],
+    "onondaga": [
+      "Onondaga, a former municipality of the County of Brant"
+    ],
+    "opasatika": [
+      "the Township of Opasatika"
+    ],
+    "opasatika township": [
+      "the Township of Opasatika"
+    ],
+    "orangeville": [
+      "the Town of Orangeville, in the County of Dufferin"
+    ],
+    "orillia": [
+      "the City of Orillia"
+    ],
+    "oro medonte": [
+      "the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "oro medonte township": [
+      "the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "osgoode": [
+      "Osgoode, a former municipality of the City of Ottawa"
+    ],
+    "oshawa": [
+      "the City of Oshawa, in the Regional Municipality of Durham"
+    ],
+    "osnabruck": [
+      "Osnabruck, a former municipality of the Township of South Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "osprey": [
+      "Osprey, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "otonabee": [
+      "Otonabee, a former municipality of the Township of Otonabee-South Monaghan, in the County of Peterborough"
+    ],
+    "otonabee south monaghan": [
+      "the Township of Otonabee-South Monaghan, in the County of Peterborough"
+    ],
+    "otonabee south monaghan township": [
+      "the Township of Otonabee-South Monaghan, in the County of Peterborough"
+    ],
+    "ottawa": [
+      "the City of Ottawa"
+    ],
+    "owen sound": [
+      "the City of Owen Sound, in the County of Grey"
+    ],
+    "oxford on rideau": [
+      "Oxford-on-Rideau, a former municipality of the Municipality of North Grenville, in the United Counties of Leeds and Grenville"
+    ],
+    "packenham": [
+      "Packenham, a former municipality of the Municipality of Mississippi Mills, in the County of Lanark"
+    ],
+    "paipoonge": [
+      "Paipoonge, a former municipality of the Municipality of Oliver Paipoonge"
+    ],
+    "paisley": [
+      "Paisley, a former municipality of the Municipality of Arran-Elderslie, in the County of Bruce"
+    ],
+    "palmerston": [
+      "Palmerston, a former municipality of the Town of Minto, in the County of Wellington"
+    ],
+    "palmerston, north and south canonto": [
+      "Palmerston, North and South Canonto, a former municipality of the Township of North Frontenac, in the County of Frontenac"
+    ],
+    "papineau cameron": [
+      "the Township of Papineau-Cameron"
+    ],
+    "papineau cameron township": [
+      "the Township of Papineau-Cameron"
+    ],
+    "paris": [
+      "Paris, a former municipality of the County of Brant"
+    ],
+    "parkhill": [
+      "Parkhill, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "parry sound": [
+      "the Town of Parry Sound"
+    ],
+    "peel": [
+      "the Region of Peel"
+    ],
+    "peel county": [
+      "the Region of Peel"
+    ],
+    "peel region": [
+      "the Region of Peel"
+    ],
+    "pelee": [
+      "the Township of Pelee"
+    ],
+    "pelee township": [
+      "the Township of Pelee"
+    ],
+    "pelham": [
+      "the Town of Pelham, in the Regional Municipality of Niagara"
+    ],
+    "pembroke": [
+      "the City of Pembroke"
+    ],
+    "penetanguishene": [
+      "the Town of Penetanguishene, in the County of Simcoe"
+    ],
+    "percy": [
+      "Percy, a former municipality of the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "perry": [
+      "the Township of Perry"
+    ],
+    "perry township": [
+      "the Township of Perry"
+    ],
+    "perth": [
+      "the Town of Perth, in the County of Lanark"
+    ],
+    "perth east": [
+      "the Township of Perth East, in the County of Perth"
+    ],
+    "perth east township": [
+      "the Township of Perth East, in the County of Perth"
+    ],
+    "perth south": [
+      "the Township of Perth South, in the County of Perth"
+    ],
+    "perth south township": [
+      "the Township of Perth South, in the County of Perth"
+    ],
+    "petawawa": [
+      "the Town of Petawawa, in the County of Renfrew"
+    ],
+    "peterborough": [
+      "the City of Peterborough"
+    ],
+    "petrolia": [
+      "the Town of Petrolia, in the County of Lambton"
+    ],
+    "pickering": [
+      "the City of Pickering, in the Regional Municipality of Durham"
+    ],
+    "pickle lake": [
+      "the Township of Pickle Lake"
+    ],
+    "pickle lake township": [
+      "the Township of Pickle Lake"
+    ],
+    "picton": [
+      "Picton, a former municipality of the County of Prince Edward"
+    ],
+    "pittsburgh": [
+      "Pittsburgh, a former municipality of the City of Kingston"
+    ],
+    "plantagenet": [
+      "Plantagenet, a former municipality of the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
+    "plummer additional": [
+      "the Township of Plummer Additional"
+    ],
+    "plummer additional township": [
+      "the Township of Plummer Additional"
+    ],
+    "plympton": [
+      "Plympton, a former municipality of the Town of Plympton-Wyoming, in the County of Lambton"
+    ],
+    "plympton wyoming": [
+      "the Town of Plympton-Wyoming, in the County of Lambton"
+    ],
+    "point edward": [
+      "the Village of Point Edward, in the County of Lambton"
+    ],
+    "port burwell": [
+      "Port Burwell, a former municipality of the Municipality of Bayham, in the County of Elgin"
+    ],
+    "port colborne": [
+      "the City of Port Colborne, in the Regional Municipality of Niagara"
+    ],
+    "port credit": [
+      "Port Credit, a former municipality of the City of Mississauga, in the Region of Peel"
+    ],
+    "port elgin": [
+      "Port Elgin, a former municipality of the Town of Saugeen Shores, in the County of Bruce"
+    ],
+    "port hope": [
+      "the Municipality of Port Hope, in the County of Northumberland"
+    ],
+    "port mcnicoll": [
+      "Port McNicoll, a former municipality of the Township of Tay, in the County of Simcoe"
+    ],
+    "port stanley": [
+      "Port Stanley, a former municipality of the Municipality of Central Elgin, in the County of Elgin"
+    ],
+    "portland": [
+      "Portland, a former municipality of the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "powassan": [
+      "the Municipality of Powassan"
+    ],
+    "prescott": [
+      "the Town of Prescott"
+    ],
+    "prince edward": [
+      "the County of Prince Edward"
+    ],
+    "prince township": [
+      "the Township of Prince"
+    ],
+    "proton": [
+      "Proton, a former municipality of the Township of Southgate, in the County of Grey"
+    ],
+    "pt of eramosa": [
+      "Pt of Eramosa, a former municipality of the Township of Guelph/Eramosa, in the County of Wellington"
+    ],
+    "pt of mapleton": [
+      "Pt of Mapleton, a former municipality of the Township of Wellington North, in the County of Wellington"
+    ],
+    "pt of nichol": [
+      "Pt of Nichol, a former municipality of the Township of Mapleton, in the County of Wellington"
+    ],
+    "pt of pilkington": [
+      "Pt of Pilkington, a former municipality of the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "pt of puslinch": [
+      "Pt of Puslinch, a former municipality of the Township of Guelph/Eramosa, in the County of Wellington"
+    ],
+    "pt of west garafraxa": [
+      "Pt of West Garafraxa, a former municipality of the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "puslinch": [
+      "the Township of Puslinch, in the County of Wellington"
+    ],
+    "puslinch township": [
+      "the Township of Puslinch, in the County of Wellington"
+    ],
+    "queensville": [
+      "Queensville, a former municipality of the Town of East Gwillimbury, in the Regional Municipality of York"
+    ],
+    "quinte west": [
+      "the City of Quinte West"
+    ],
+    "radcliffe": [
+      "Radcliffe, a former municipality of the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "raglan": [
+      "Raglan, a former municipality of the Township of Brudenell, Lyndoch and Raglan, in the County of Renfrew"
+    ],
+    "rainy river": [
+      "the Town of Rainy River"
+    ],
+    "ramara": [
+      "the Township of Ramara, in the County of Simcoe"
+    ],
+    "ramara township": [
+      "the Township of Ramara, in the County of Simcoe"
+    ],
+    "ramsay": [
+      "Ramsay, a former municipality of the Municipality of Mississippi Mills, in the County of Lanark"
+    ],
+    "ratter and dunnet": [
+      "Ratter and Dunnet, a former municipality of the Municipality of Markstay-Warren"
+    ],
+    "rawdon": [
+      "Rawdon, a former municipality of the Township of Stirling-Rawdon, in the County of Hastings"
+    ],
+    "rayside balfour": [
+      "Rayside-Balfour, a former municipality of the City of Greater Sudbury"
+    ],
+    "rear of leeds and lansdowne": [
+      "Rear of Leeds and Lansdowne, a former municipality of the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "rear of yonge and escott": [
+      "Rear of Yonge and Escott, a former municipality of the Township of Athens, in the United Counties of Leeds and Grenville"
+    ],
+    "red lake": [
+      "the Municipality of Red Lake"
+    ],
+    "red rock": [
+      "the Township of Red Rock"
+    ],
+    "red rock township": [
+      "the Township of Red Rock"
+    ],
+    "region of halton": [
+      "the Region of Halton"
+    ],
+    "region of peel": [
+      "the Region of Peel"
+    ],
+    "region of simcoe": [
+      "the County of Simcoe"
+    ],
+    "region of york": [
+      "the Regional Municipality of York"
+    ],
+    "regional municipality of halton": [
+      "the Region of Halton"
+    ],
+    "regional municipality of peel": [
+      "the Region of Peel"
+    ],
+    "regional municipality of simcoe": [
+      "the County of Simcoe"
+    ],
+    "regional municipality of york": [
+      "the Regional Municipality of York"
+    ],
+    "renfrew": [
+      "the Town of Renfrew, in the County of Renfrew"
+    ],
+    "richmond": [
+      "Richmond, a former municipality of the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "richmond hill": [
+      "the City of Richmond Hill, in the Regional Municipality of York"
+    ],
+    "rideau": [
+      "Rideau, a former municipality of the City of Ottawa"
+    ],
+    "rideau lakes": [
+      "the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "rideau lakes township": [
+      "the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "rochester": [
+      "Rochester, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "rockcliffe park": [
+      "Rockcliffe Park, a former municipality of the City of Ottawa"
+    ],
+    "rockland": [
+      "Rockland, a former municipality of the City of Clarence-Rockland, in the United Counties of Prescott and Russell"
+    ],
+    "rolph, buchanan, wylie and mckay": [
+      "Rolph, Buchanan, Wylie and McKay, a former municipality of the Town of Laurentian Hills, in the County of Renfrew"
+    ],
+    "roxborough": [
+      "Roxborough, a former municipality of the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "russell township": [
+      "the Township of Russell, in the United Counties of Prescott and Russell"
+    ],
+    "ryerson township": [
+      "the Township of Ryerson"
+    ],
+    "sables spanish rivers": [
+      "the Township of Sables-Spanish Rivers"
+    ],
+    "sables spanish rivers township": [
+      "the Township of Sables-Spanish Rivers"
+    ],
+    "sandwich south": [
+      "Sandwich South, a former municipality of the Town of Tecumseh, in the County of Essex"
+    ],
+    "sarawak": [
+      "Sarawak, a former municipality of the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "sarnia": [
+      "the City of Sarnia, in the County of Lambton"
+    ],
+    "saugeen": [
+      "Saugeen, a former municipality of the Town of Saugeen Shores, in the County of Bruce"
+    ],
+    "saugeen shores": [
+      "the Town of Saugeen Shores, in the County of Bruce"
+    ],
+    "sault ste. marie": [
+      "the City of Sault Ste. Marie"
+    ],
+    "scarborough": [
+      "Scarborough, a former municipality of the City of Toronto"
+    ],
+    "schreiber": [
+      "the Township of Schreiber"
+    ],
+    "schreiber township": [
+      "the Township of Schreiber"
+    ],
+    "scugog": [
+      "the Township of Scugog, in the Regional Municipality of Durham"
+    ],
+    "scugog township": [
+      "the Township of Scugog, in the Regional Municipality of Durham"
+    ],
+    "seaforth": [
+      "Seaforth, a former municipality of the Municipality of Huron East, in the County of Huron"
+    ],
+    "sebastopol": [
+      "Sebastopol, a former municipality of the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "seguin": [
+      "the Township of Seguin"
+    ],
+    "seguin township": [
+      "the Township of Seguin"
+    ],
+    "selwyn": [
+      "the Township of Selwyn, in the County of Peterborough"
+    ],
+    "selwyn township": [
+      "the Township of Selwyn, in the County of Peterborough"
+    ],
+    "severn": [
+      "the Township of Severn, in the County of Simcoe"
+    ],
+    "severn township": [
+      "the Township of Severn, in the County of Simcoe"
+    ],
+    "seymour": [
+      "Seymour, a former municipality of the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "seymour, mun": [
+      "Seymour, Mun, a former municipality of the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "shallow lake": [
+      "Shallow Lake, a former municipality of the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "sheffield": [
+      "Sheffield, a former municipality of the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "shelburne": [
+      "the Town of Shelburne, in the County of Dufferin"
+    ],
+    "sherborne et al": [
+      "Sherborne et al, a former municipality of the Township of Algonquin Highlands, in the County of Haliburton"
+    ],
+    "sherwood, jones and burns": [
+      "Sherwood, Jones and Burns, a former municipality of the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "shuniah": [
+      "the Municipality of Shuniah"
+    ],
+    "sidney": [
+      "Sidney, a former municipality of the City of Quinte West"
+    ],
+    "simcoe": [
+      "the County of Simcoe"
+    ],
+    "simcoe county": [
+      "the County of Simcoe"
+    ],
+    "simcoe region": [
+      "the County of Simcoe"
+    ],
+    "sioux lookout": [
+      "the Municipality of Sioux Lookout"
+    ],
+    "sioux narrows nestor falls": [
+      "the Township of Sioux Narrows-Nestor Falls"
+    ],
+    "sioux narrows nestor falls township": [
+      "the Township of Sioux Narrows-Nestor Falls"
+    ],
+    "smith": [
+      "Smith, a former municipality of the Township of Selwyn, in the County of Peterborough"
+    ],
+    "smiths falls": [
+      "the Town of Smiths Falls"
+    ],
+    "smooth rock falls": [
+      "the Town of Smooth Rock Falls"
+    ],
+    "snowdon": [
+      "Snowdon, a former municipality of the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "sombra": [
+      "Sombra, a former municipality of the Township of St. Clair, in the County of Lambton"
+    ],
+    "somerville": [
+      "Somerville, a former municipality of the City of Kawartha Lakes"
+    ],
+    "sophiasburgh": [
+      "Sophiasburgh, a former municipality of the County of Prince Edward"
+    ],
+    "south algona": [
+      "South Algona, a former municipality of the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "south algonquin": [
+      "the Township of South Algonquin"
+    ],
+    "south algonquin township": [
+      "the Township of South Algonquin"
+    ],
+    "south bruce": [
+      "the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "south bruce peninsula": [
+      "the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "south dorchester": [
+      "South Dorchester, a former municipality of the Township of Malahide, in the County of Elgin"
+    ],
+    "south dumfries": [
+      "South Dumfries, a former municipality of the County of Brant"
+    ],
+    "south dundas": [
+      "the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "south easthope": [
+      "South Easthope, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "south elmsley": [
+      "South Elmsley, a former municipality of the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "south frederickburgh": [
+      "South Frederickburgh, a former municipality of the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "south frontenac": [
+      "the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "south frontenac township": [
+      "the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "south glengarry": [
+      "the Township of South Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "south glengarry township": [
+      "the Township of South Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "south gower": [
+      "South Gower, a former municipality of the Municipality of North Grenville, in the United Counties of Leeds and Grenville"
+    ],
+    "south huron": [
+      "the Municipality of South Huron, in the County of Huron"
+    ],
+    "south marysburgh": [
+      "South Marysburgh, a former municipality of the County of Prince Edward"
+    ],
+    "south monaghan": [
+      "South Monaghan, a former municipality of the Township of Otonabee-South Monaghan, in the County of Peterborough"
+    ],
+    "south plantagenet": [
+      "South Plantagenet, a former municipality of the The Nation Municipality, in the United Counties of Prescott and Russell"
+    ],
+    "south river": [
+      "the Village of South River"
+    ],
+    "south sherbrooke": [
+      "South Sherbrooke, a former municipality of the Township of Tay Valley, in the County of Lanark"
+    ],
+    "south stormont": [
+      "the Township of South Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "south stormont township": [
+      "the Township of South Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "south west oxford": [
+      "the Township of South-West Oxford, in the County of Oxford"
+    ],
+    "south west oxford township": [
+      "the Township of South-West Oxford, in the County of Oxford"
+    ],
+    "southampton": [
+      "Southampton, a former municipality of the Town of Saugeen Shores, in the County of Bruce"
+    ],
+    "southgate": [
+      "the Township of Southgate, in the County of Grey"
+    ],
+    "southgate township": [
+      "the Township of Southgate, in the County of Grey"
+    ],
+    "southwest middlesex": [
+      "the Municipality of Southwest Middlesex, in the County of Middlesex"
+    ],
+    "southwold": [
+      "the Township of Southwold, in the County of Elgin"
+    ],
+    "southwold township": [
+      "the Township of Southwold, in the County of Elgin"
+    ],
+    "spanish": [
+      "the Town of Spanish"
+    ],
+    "springfield": [
+      "Springfield, a former municipality of the Township of Malahide, in the County of Elgin"
+    ],
+    "springwater": [
+      "the Township of Springwater, in the County of Simcoe"
+    ],
+    "springwater township": [
+      "the Township of Springwater, in the County of Simcoe"
+    ],
+    "st. catharines": [
+      "the City of St. Catharines, in the Regional Municipality of Niagara"
+    ],
+    "st. charles": [
+      "the Municipality of St.-Charles"
+    ],
+    "st. clair": [
+      "the Township of St. Clair, in the County of Lambton"
+    ],
+    "st. clair beach": [
+      "St. Clair Beach, a former municipality of the Town of Tecumseh, in the County of Essex"
+    ],
+    "st. clair township": [
+      "the Township of St. Clair, in the County of Lambton"
+    ],
+    "st. edmunds": [
+      "St. Edmunds, a former municipality of the Municipality of Northern Bruce Peninsula, in the County of Bruce"
+    ],
+    "st. isidore": [
+      "St. Isidore, a former municipality of the The Nation Municipality, in the United Counties of Prescott and Russell"
+    ],
+    "st. joseph": [
+      "the Township of St. Joseph"
+    ],
+    "st. joseph township": [
+      "the Township of St. Joseph"
+    ],
+    "st. marys": [
+      "the Town of St. Marys"
+    ],
+    "st. thomas": [
+      "the City of St. Thomas"
+    ],
+    "st. vincent": [
+      "St. Vincent, a former municipality of the Municipality of Meaford, in the County of Grey"
+    ],
+    "stafford": [
+      "Stafford, a former municipality of the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "stafford and pembroke": [
+      "Stafford and Pembroke, a former municipality of the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "stanhope": [
+      "Stanhope, a former municipality of the Township of Algonquin Highlands, in the County of Haliburton"
+    ],
+    "stanley": [
+      "Stanley, a former municipality of the Municipality of Bluewater, in the County of Huron"
+    ],
+    "stayner": [
+      "Stayner, a former municipality of the Township of Clearview, in the County of Simcoe"
+    ],
+    "stephen": [
+      "Stephen, a former municipality of the Municipality of South Huron, in the County of Huron"
+    ],
+    "stirling": [
+      "Stirling, a former municipality of the Township of Stirling-Rawdon, in the County of Hastings"
+    ],
+    "stirling rawdon": [
+      "the Township of Stirling-Rawdon, in the County of Hastings"
+    ],
+    "stirling rawdon township": [
+      "the Township of Stirling-Rawdon, in the County of Hastings"
+    ],
+    "stone mills": [
+      "the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "stone mills township": [
+      "the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "stoney creek": [
+      "Stoney Creek, a former municipality of the City of Hamilton"
+    ],
+    "storrington": [
+      "Storrington, a former municipality of the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "stouffville": [
+      "Stouffville, a former municipality of the Town of Whitchurch-Stouffville, in the Regional Municipality of York"
+    ],
+    "stratford": [
+      "the City of Stratford"
+    ],
+    "strathroy": [
+      "Strathroy, a former municipality of the Municipality of Strathroy-Caradoc, in the County of Middlesex"
+    ],
+    "strathroy caradoc": [
+      "the Municipality of Strathroy-Caradoc, in the County of Middlesex"
+    ],
+    "streetsville": [
+      "Streetsville, a former municipality of the City of Mississauga, in the Region of Peel"
+    ],
+    "strong township": [
+      "the Township of Strong"
+    ],
+    "sturgeon point": [
+      "Sturgeon Point, a former municipality of the City of Kawartha Lakes"
+    ],
+    "sudbury": [
+      "Sudbury, a former municipality of the City of Greater Sudbury"
+    ],
+    "sullivan": [
+      "Sullivan, a former municipality of the Township of Chatsworth, in the County of Grey"
+    ],
+    "sundridge": [
+      "the Village of Sundridge"
+    ],
+    "sunnidale": [
+      "Sunnidale, a former municipality of the Township of Clearview, in the County of Simcoe"
+    ],
+    "sutton": [
+      "Sutton, a former municipality of the Town of Georgina, in the Regional Municipality of York"
+    ],
+    "sydenham": [
+      "Sydenham, a former municipality of the Municipality of Meaford, in the County of Grey"
+    ],
+    "tarbutt": [
+      "the Township of Tarbutt"
+    ],
+    "tarbutt township": [
+      "the Township of Tarbutt"
+    ],
+    "tay township": [
+      "the Township of Tay, in the County of Simcoe"
+    ],
+    "tay valley": [
+      "the Township of Tay Valley, in the County of Lanark"
+    ],
+    "tay valley township": [
+      "the Township of Tay Valley, in the County of Lanark"
+    ],
+    "tecumseh": [
+      "the Town of Tecumseh, in the County of Essex"
+    ],
+    "tecumseth": [
+      "Tecumseth, a former municipality of the Town of New Tecumseth, in the County of Simcoe"
+    ],
+    "teeswater": [
+      "Teeswater, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "teeswater culross": [
+      "Teeswater-Culross, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "tehkummah": [
+      "the Township of Tehkummah"
+    ],
+    "tehkummah township": [
+      "the Township of Tehkummah"
+    ],
+    "temagami": [
+      "the Municipality of Temagami"
+    ],
+    "temiskaming shores": [
+      "the City of Temiskaming Shores"
+    ],
+    "terrace bay": [
+      "the Township of Terrace Bay"
+    ],
+    "terrace bay township": [
+      "the Township of Terrace Bay"
+    ],
+    "thames centre": [
+      "the Municipality of Thames Centre, in the County of Middlesex"
+    ],
+    "the archipelago": [
+      "the Township of The Archipelago"
+    ],
+    "the archipelago township": [
+      "the Township of The Archipelago"
+    ],
+    "the blue mountains": [
+      "the Town of The Blue Mountains, in the County of Grey"
+    ],
+    "the nation municipality": [
+      "the The Nation Municipality, in the United Counties of Prescott and Russell"
+    ],
+    "the north shore": [
+      "the Township of The North Shore"
+    ],
+    "the north shore township": [
+      "the Township of The North Shore"
+    ],
+    "the spanish river": [
+      "The Spanish River, a former municipality of the Township of Sables-Spanish Rivers"
+    ],
+    "thedford": [
+      "Thedford, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "thessalon": [
+      "the Town of Thessalon"
+    ],
+    "thompson": [
+      "Thompson, a former municipality of the Municipality of Huron Shores"
+    ],
+    "thornbury": [
+      "Thornbury, a former municipality of the Town of The Blue Mountains, in the County of Grey"
+    ],
+    "thornloe": [
+      "the Village of Thornloe"
+    ],
+    "thorold": [
+      "the City of Thorold, in the Regional Municipality of Niagara"
+    ],
+    "thunder bay": [
+      "the City of Thunder Bay"
+    ],
+    "thurlow": [
+      "Thurlow, a former municipality of the City of Belleville"
+    ],
+    "tilbury north": [
+      "Tilbury North, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "tilbury west": [
+      "Tilbury West, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "tillsonburg": [
+      "the Town of Tillsonburg, in the County of Oxford"
+    ],
+    "timmins": [
+      "the City of Timmins"
+    ],
+    "tiny township": [
+      "the Township of Tiny, in the County of Simcoe"
+    ],
+    "toronto": [
+      "the Toronto",
+      "the City of Toronto"
+    ],
+    "town of ajax": [
+      "the Town of Ajax, in the Regional Municipality of Durham"
+    ],
+    "town of amherstburg": [
+      "the Town of Amherstburg, in the County of Essex"
+    ],
+    "town of arnprior": [
+      "the Town of Arnprior, in the County of Renfrew"
+    ],
+    "town of atikokan": [
+      "the Town of Atikokan"
+    ],
+    "town of aurora": [
+      "the Town of Aurora, in the Regional Municipality of York"
+    ],
+    "town of aylmer": [
+      "the Town of Aylmer, in the County of Elgin"
+    ],
+    "town of bancroft": [
+      "the Town of Bancroft, in the County of Hastings"
+    ],
+    "town of blind river": [
+      "the Town of Blind River"
+    ],
+    "town of bracebridge": [
+      "the Town of Bracebridge, in the District Municipality of Muskoka"
+    ],
+    "town of bradford west gwillimbury": [
+      "the Town of Bradford West Gwillimbury, in the County of Simcoe"
+    ],
+    "town of bruce mines": [
+      "the Town of Bruce Mines"
+    ],
+    "town of caledon": [
+      "the Town of Caledon, in the Region of Peel"
+    ],
+    "town of carleton place": [
+      "the Town of Carleton Place, in the County of Lanark"
+    ],
+    "town of cobalt": [
+      "the Town of Cobalt"
+    ],
+    "town of cobourg": [
+      "the Town of Cobourg, in the County of Northumberland"
+    ],
+    "town of cochrane": [
+      "the Town of Cochrane"
+    ],
+    "town of collingwood": [
+      "the Town of Collingwood, in the County of Simcoe"
+    ],
+    "town of deep river": [
+      "the Town of Deep River, in the County of Renfrew"
+    ],
+    "town of deseronto": [
+      "the Town of Deseronto, in the County of Hastings"
+    ],
+    "town of east gwillimbury": [
+      "the Town of East Gwillimbury, in the Regional Municipality of York"
+    ],
+    "town of englehart": [
+      "the Town of Englehart"
+    ],
+    "town of erin": [
+      "the Town of Erin, in the County of Wellington"
+    ],
+    "town of espanola": [
+      "the Town of Espanola"
+    ],
+    "town of essex": [
+      "the Town of Essex, in the County of Essex"
+    ],
+    "town of fort erie": [
+      "the Town of Fort Erie, in the Regional Municipality of Niagara"
+    ],
+    "town of fort frances": [
+      "the Town of Fort Frances"
+    ],
+    "town of gananoque": [
+      "the Town of Gananoque"
+    ],
+    "town of georgina": [
+      "the Town of Georgina, in the Regional Municipality of York"
+    ],
+    "town of goderich": [
+      "the Town of Goderich, in the County of Huron"
+    ],
+    "town of gore bay": [
+      "the Town of Gore Bay"
+    ],
+    "town of grand valley": [
+      "the Town of Grand Valley, in the County of Dufferin"
+    ],
+    "town of gravenhurst": [
+      "the Town of Gravenhurst, in the District Municipality of Muskoka"
+    ],
+    "town of greater napanee": [
+      "the Town of Greater Napanee, in the County of Lennox and Addington"
+    ],
+    "town of grimsby": [
+      "the Town of Grimsby, in the Regional Municipality of Niagara"
+    ],
+    "town of halton hills": [
+      "the Town of Halton Hills, in the Region of Halton"
+    ],
+    "town of hanover": [
+      "the Town of Hanover, in the County of Grey"
+    ],
+    "town of hawkesbury": [
+      "the Town of Hawkesbury, in the United Counties of Prescott and Russell"
+    ],
+    "town of hearst": [
+      "the Town of Hearst"
+    ],
+    "town of huntsville": [
+      "the Town of Huntsville, in the District Municipality of Muskoka"
+    ],
+    "town of ingersoll": [
+      "the Town of Ingersoll, in the County of Oxford"
+    ],
+    "town of innisfil": [
+      "the Town of Innisfil, in the County of Simcoe"
+    ],
+    "town of iroquois falls": [
+      "the Town of Iroquois Falls"
+    ],
+    "town of kapuskasing": [
+      "the Town of Kapuskasing"
+    ],
+    "town of kearney": [
+      "the Town of Kearney"
+    ],
+    "town of kingsville": [
+      "the Town of Kingsville, in the County of Essex"
+    ],
+    "town of kirkland lake": [
+      "the Town of Kirkland Lake"
+    ],
+    "town of lasalle": [
+      "the Town of LaSalle, in the County of Essex"
+    ],
+    "town of latchford": [
+      "the Town of Latchford"
+    ],
+    "town of laurentian hills": [
+      "the Town of Laurentian Hills, in the County of Renfrew"
+    ],
+    "town of lincoln": [
+      "the Town of Lincoln, in the Regional Municipality of Niagara"
+    ],
+    "town of marathon": [
+      "the Town of Marathon"
+    ],
+    "town of mattawa": [
+      "the Town of Mattawa"
+    ],
+    "town of midland": [
+      "the Town of Midland, in the County of Simcoe"
+    ],
+    "town of milton": [
+      "the Town of Milton, in the Region of Halton"
+    ],
+    "town of minto": [
+      "the Town of Minto, in the County of Wellington"
+    ],
+    "town of mono": [
+      "the Town of Mono, in the County of Dufferin"
+    ],
+    "town of moosonee": [
+      "the Town of Moosonee"
+    ],
+    "town of new tecumseth": [
+      "the Town of New Tecumseth, in the County of Simcoe"
+    ],
+    "town of newmarket": [
+      "the Town of Newmarket, in the Regional Municipality of York"
+    ],
+    "town of niagara on the lake": [
+      "the Town of Niagara-on-the-Lake, in the Regional Municipality of Niagara"
+    ],
+    "town of northeastern manitoulin and the islands": [
+      "the Town of Northeastern Manitoulin and The Islands"
+    ],
+    "town of oakville": [
+      "the Town of Oakville, in the Region of Halton"
+    ],
+    "town of orangeville": [
+      "the Town of Orangeville, in the County of Dufferin"
+    ],
+    "town of parry sound": [
+      "the Town of Parry Sound"
+    ],
+    "town of pelham": [
+      "the Town of Pelham, in the Regional Municipality of Niagara"
+    ],
+    "town of penetanguishene": [
+      "the Town of Penetanguishene, in the County of Simcoe"
+    ],
+    "town of perth": [
+      "the Town of Perth, in the County of Lanark"
+    ],
+    "town of petawawa": [
+      "the Town of Petawawa, in the County of Renfrew"
+    ],
+    "town of petrolia": [
+      "the Town of Petrolia, in the County of Lambton"
+    ],
+    "town of plympton wyoming": [
+      "the Town of Plympton-Wyoming, in the County of Lambton"
+    ],
+    "town of prescott": [
+      "the Town of Prescott"
+    ],
+    "town of rainy river": [
+      "the Town of Rainy River"
+    ],
+    "town of renfrew": [
+      "the Town of Renfrew, in the County of Renfrew"
+    ],
+    "town of saugeen shores": [
+      "the Town of Saugeen Shores, in the County of Bruce"
+    ],
+    "town of shelburne": [
+      "the Town of Shelburne, in the County of Dufferin"
+    ],
+    "town of smiths falls": [
+      "the Town of Smiths Falls"
+    ],
+    "town of smooth rock falls": [
+      "the Town of Smooth Rock Falls"
+    ],
+    "town of south bruce peninsula": [
+      "the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "town of spanish": [
+      "the Town of Spanish"
+    ],
+    "town of st. marys": [
+      "the Town of St. Marys"
+    ],
+    "town of tecumseh": [
+      "the Town of Tecumseh, in the County of Essex"
+    ],
+    "town of the blue mountains": [
+      "the Town of The Blue Mountains, in the County of Grey"
+    ],
+    "town of thessalon": [
+      "the Town of Thessalon"
+    ],
+    "town of tillsonburg": [
+      "the Town of Tillsonburg, in the County of Oxford"
+    ],
+    "town of wasaga beach": [
+      "the Town of Wasaga Beach, in the County of Simcoe"
+    ],
+    "town of whitby": [
+      "the Town of Whitby, in the Regional Municipality of Durham"
+    ],
+    "town of whitchurch stouffville": [
+      "the Town of Whitchurch-Stouffville, in the Regional Municipality of York"
+    ],
+    "township of addington highlands": [
+      "the Township of Addington Highlands, in the County of Lennox and Addington"
+    ],
+    "township of adelaide metcalfe": [
+      "the Township of Adelaide-Metcalfe, in the County of Middlesex"
+    ],
+    "township of adjala tosorontio": [
+      "the Township of Adjala-Tosorontio, in the County of Simcoe"
+    ],
+    "township of admaston bromley": [
+      "the Township of Admaston/Bromley, in the County of Renfrew"
+    ],
+    "township of alberton": [
+      "the Township of Alberton"
+    ],
+    "township of alfred and plantagenet": [
+      "the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
+    "township of algonquin highlands": [
+      "the Township of Algonquin Highlands, in the County of Haliburton"
+    ],
+    "township of alnwick haldimand": [
+      "the Township of Alnwick/Haldimand, in the County of Northumberland"
+    ],
+    "township of amaranth": [
+      "the Township of Amaranth, in the County of Dufferin"
+    ],
+    "township of armour": [
+      "the Township of Armour"
+    ],
+    "township of armstrong": [
+      "the Township of Armstrong"
+    ],
+    "township of ashfield colborne wawanosh": [
+      "the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
+    ],
+    "township of asphodel norwood": [
+      "the Township of Asphodel-Norwood, in the County of Peterborough"
+    ],
+    "township of assiginack": [
+      "the Township of Assiginack"
+    ],
+    "township of athens": [
+      "the Township of Athens, in the United Counties of Leeds and Grenville"
+    ],
+    "township of augusta": [
+      "the Township of Augusta, in the United Counties of Leeds and Grenville"
+    ],
+    "township of baldwin": [
+      "the Township of Baldwin"
+    ],
+    "township of beckwith": [
+      "the Township of Beckwith, in the County of Lanark"
+    ],
+    "township of billings": [
+      "the Township of Billings"
+    ],
+    "township of black river matheson": [
+      "the Township of Black River-Matheson"
+    ],
+    "township of blandford blenheim": [
+      "the Township of Blandford-Blenheim, in the County of Oxford"
+    ],
+    "township of bonfield": [
+      "the Township of Bonfield"
+    ],
+    "township of bonnechere valley": [
+      "the Township of Bonnechere Valley, in the County of Renfrew"
+    ],
+    "township of brethour": [
+      "the Township of Brethour"
+    ],
+    "township of brock": [
+      "the Township of Brock, in the Regional Municipality of Durham"
+    ],
+    "township of brudenell, lyndoch and raglan": [
+      "the Township of Brudenell, Lyndoch and Raglan, in the County of Renfrew"
+    ],
+    "township of burpee and mills": [
+      "the Township of Burpee and Mills"
+    ],
+    "township of carling": [
+      "the Township of Carling"
+    ],
+    "township of carlow mayo": [
+      "the Township of Carlow/Mayo, in the County of Hastings"
+    ],
+    "township of casey": [
+      "the Township of Casey"
+    ],
+    "township of cavan monaghan": [
+      "the Township of Cavan Monaghan, in the County of Peterborough"
+    ],
+    "township of central frontenac": [
+      "the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "township of centre wellington": [
+      "the Township of Centre Wellington, in the County of Wellington"
+    ],
+    "township of chamberlain": [
+      "the Township of Chamberlain"
+    ],
+    "township of champlain": [
+      "the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "township of chapleau": [
+      "the Township of Chapleau"
+    ],
+    "township of chapple": [
+      "the Township of Chapple"
+    ],
+    "township of chatsworth": [
+      "the Township of Chatsworth, in the County of Grey"
+    ],
+    "township of chisholm": [
+      "the Township of Chisholm"
+    ],
+    "township of clearview": [
+      "the Township of Clearview, in the County of Simcoe"
+    ],
+    "township of cockburn island": [
+      "the Township of Cockburn Island"
+    ],
+    "township of coleman": [
+      "the Township of Coleman"
+    ],
+    "township of conmee": [
+      "the Township of Conmee"
+    ],
+    "township of cramahe": [
+      "the Township of Cramahe, in the County of Northumberland"
+    ],
+    "township of dawn euphemia": [
+      "the Township of Dawn-Euphemia, in the County of Lambton"
+    ],
+    "township of dawson": [
+      "the Township of Dawson"
+    ],
+    "township of dorion": [
+      "the Township of Dorion"
+    ],
+    "township of douro dummer": [
+      "the Township of Douro-Dummer, in the County of Peterborough"
+    ],
+    "township of drummond north elmsley": [
+      "the Township of Drummond/North Elmsley, in the County of Lanark"
+    ],
+    "township of dubreuilville": [
+      "the Township of Dubreuilville"
+    ],
+    "township of ear falls": [
+      "the Township of Ear Falls"
+    ],
+    "township of east garafraxa": [
+      "the Township of East Garafraxa, in the County of Dufferin"
+    ],
+    "township of east hawkesbury": [
+      "the Township of East Hawkesbury, in the United Counties of Prescott and Russell"
+    ],
+    "township of east zorra tavistock": [
+      "the Township of East Zorra-Tavistock, in the County of Oxford"
+    ],
+    "township of edwardsburgh cardinal": [
+      "the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
+    ],
+    "township of elizabethtown kitley": [
+      "the Township of Elizabethtown-Kitley, in the United Counties of Leeds and Grenville"
+    ],
+    "township of emo": [
+      "the Township of Emo"
+    ],
+    "township of enniskillen": [
+      "the Township of Enniskillen, in the County of Lambton"
+    ],
+    "township of essa": [
+      "the Township of Essa, in the County of Simcoe"
+    ],
+    "township of evanturel": [
+      "the Township of Evanturel"
+    ],
+    "township of faraday": [
+      "the Township of Faraday, in the County of Hastings"
+    ],
+    "township of fauquier strickland": [
+      "the Township of Fauquier-Strickland"
+    ],
+    "township of front of yonge": [
+      "the Township of Front of Yonge, in the United Counties of Leeds and Grenville"
+    ],
+    "township of frontenac islands": [
+      "the Township of Frontenac Islands, in the County of Frontenac"
+    ],
+    "township of gauthier": [
+      "the Township of Gauthier"
+    ],
+    "township of georgian bay": [
+      "the Township of Georgian Bay, in the District Municipality of Muskoka"
+    ],
+    "township of georgian bluffs": [
+      "the Township of Georgian Bluffs, in the County of Grey"
+    ],
+    "township of gillies": [
+      "the Township of Gillies"
+    ],
+    "township of greater madawaska": [
+      "the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "township of guelph eramosa": [
+      "the Township of Guelph/Eramosa, in the County of Wellington"
+    ],
+    "township of hamilton": [
+      "the Township of Hamilton, in the County of Northumberland"
+    ],
+    "township of harley": [
+      "the Township of Harley"
+    ],
+    "township of harris": [
+      "the Township of Harris"
+    ],
+    "township of havelock belmont methuen": [
+      "the Township of Havelock-Belmont-Methuen, in the County of Peterborough"
+    ],
+    "township of head, clara and maria": [
+      "the Township of Head, Clara and Maria, in the County of Renfrew"
+    ],
+    "township of hilliard": [
+      "the Township of Hilliard"
+    ],
+    "township of hilton": [
+      "the Township of Hilton"
+    ],
+    "township of hornepayne": [
+      "the Township of Hornepayne"
+    ],
+    "township of horton": [
+      "the Township of Horton, in the County of Renfrew"
+    ],
+    "township of howick": [
+      "the Township of Howick, in the County of Huron"
+    ],
+    "township of hudson": [
+      "the Township of Hudson"
+    ],
+    "township of huron kinloss": [
+      "the Township of Huron-Kinloss, in the County of Bruce"
+    ],
+    "township of ignace": [
+      "the Township of Ignace"
+    ],
+    "township of james": [
+      "the Township of James"
+    ],
+    "township of jocelyn": [
+      "the Township of Jocelyn"
+    ],
+    "township of johnson": [
+      "the Township of Johnson"
+    ],
+    "township of joly": [
+      "the Township of Joly"
+    ],
+    "township of kerns": [
+      "the Township of Kerns"
+    ],
+    "township of killaloe, hagarty and richards": [
+      "the Township of Killaloe, Hagarty and Richards, in the County of Renfrew"
+    ],
+    "township of king": [
+      "the Township of King, in the Regional Municipality of York"
+    ],
+    "township of la vallee": [
+      "the Township of La Vallee"
+    ],
+    "township of laird": [
+      "the Township of Laird"
+    ],
+    "township of lake of bays": [
+      "the Township of Lake of Bays, in the District Municipality of Muskoka"
+    ],
+    "township of lake of the woods": [
+      "the Township of Lake of the Woods"
+    ],
+    "township of lanark highlands": [
+      "the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "township of larder lake": [
+      "the Township of Larder Lake"
+    ],
+    "township of laurentian valley": [
+      "the Township of Laurentian Valley, in the County of Renfrew"
+    ],
+    "township of leeds and the thousand islands": [
+      "the Township of Leeds and the Thousand Islands, in the United Counties of Leeds and Grenville"
+    ],
+    "township of limerick": [
+      "the Township of Limerick, in the County of Hastings"
+    ],
+    "township of loyalist": [
+      "the Township of Loyalist, in the County of Lennox and Addington"
+    ],
+    "township of lucan biddulph": [
+      "the Township of Lucan Biddulph, in the County of Middlesex"
+    ],
+    "township of macdonald, meredith and aberdeen additional": [
+      "the Township of Macdonald, Meredith and Aberdeen Additional"
+    ],
+    "township of machar": [
+      "the Township of Machar"
+    ],
+    "township of machin": [
+      "the Township of Machin"
+    ],
+    "township of madawaska valley": [
+      "the Township of Madawaska Valley, in the County of Renfrew"
+    ],
+    "township of madoc": [
+      "the Township of Madoc, in the County of Hastings"
+    ],
+    "township of malahide": [
+      "the Township of Malahide, in the County of Elgin"
+    ],
+    "township of manitouwadge": [
+      "the Township of Manitouwadge"
+    ],
+    "township of mapleton": [
+      "the Township of Mapleton, in the County of Wellington"
+    ],
+    "township of matachewan": [
+      "the Township of Matachewan"
+    ],
+    "township of mattice val côté": [
+      "the Township of Mattice-Val Côté"
+    ],
+    "township of mcdougall": [
+      "the Township of McDougall"
+    ],
+    "township of mcgarry": [
+      "the Township of McGarry"
+    ],
+    "township of mckellar": [
+      "the Township of McKellar"
+    ],
+    "township of mcmurrich monteith": [
+      "the Township of McMurrich/Monteith"
+    ],
+    "township of mcnab braeside": [
+      "the Township of McNab/Braeside, in the County of Renfrew"
+    ],
+    "township of melancthon": [
+      "the Township of Melancthon, in the County of Dufferin"
+    ],
+    "township of minden hills": [
+      "the Township of Minden Hills, in the County of Haliburton"
+    ],
+    "township of montague": [
+      "the Township of Montague, in the County of Lanark"
+    ],
+    "township of moonbeam": [
+      "the Township of Moonbeam"
+    ],
+    "township of morley": [
+      "the Township of Morley"
+    ],
+    "township of mulmur": [
+      "the Township of Mulmur, in the County of Dufferin"
+    ],
+    "township of muskoka lakes": [
+      "the Township of Muskoka Lakes, in the District Municipality of Muskoka"
+    ],
+    "township of nairn and hyman": [
+      "the Township of Nairn and Hyman"
+    ],
+    "township of nipigon": [
+      "the Township of Nipigon"
+    ],
+    "township of nipissing": [
+      "the Township of Nipissing"
+    ],
+    "township of north algona wilberforce": [
+      "the Township of North Algona Wilberforce, in the County of Renfrew"
+    ],
+    "township of north dumfries": [
+      "the Township of North Dumfries, in the Regional Municipality of Waterloo"
+    ],
+    "township of north dundas": [
+      "the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "township of north frontenac": [
+      "the Township of North Frontenac, in the County of Frontenac"
+    ],
+    "township of north glengarry": [
+      "the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "township of north huron": [
+      "the Township of North Huron, in the County of Huron"
+    ],
+    "township of north kawartha": [
+      "the Township of North Kawartha, in the County of Peterborough"
+    ],
+    "township of north stormont": [
+      "the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "township of norwich": [
+      "the Township of Norwich, in the County of Oxford"
+    ],
+    "township of oconnor": [
+      "the Township of O’Connor"
+    ],
+    "township of opasatika": [
+      "the Township of Opasatika"
+    ],
+    "township of oro medonte": [
+      "the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "township of otonabee south monaghan": [
+      "the Township of Otonabee-South Monaghan, in the County of Peterborough"
+    ],
+    "township of papineau cameron": [
+      "the Township of Papineau-Cameron"
+    ],
+    "township of pelee": [
+      "the Township of Pelee"
+    ],
+    "township of perry": [
+      "the Township of Perry"
+    ],
+    "township of perth east": [
+      "the Township of Perth East, in the County of Perth"
+    ],
+    "township of perth south": [
+      "the Township of Perth South, in the County of Perth"
+    ],
+    "township of pickle lake": [
+      "the Township of Pickle Lake"
+    ],
+    "township of plummer additional": [
+      "the Township of Plummer Additional"
+    ],
+    "township of prince": [
+      "the Township of Prince"
+    ],
+    "township of puslinch": [
+      "the Township of Puslinch, in the County of Wellington"
+    ],
+    "township of ramara": [
+      "the Township of Ramara, in the County of Simcoe"
+    ],
+    "township of red rock": [
+      "the Township of Red Rock"
+    ],
+    "township of rideau lakes": [
+      "the Township of Rideau Lakes, in the United Counties of Leeds and Grenville"
+    ],
+    "township of russell": [
+      "the Township of Russell, in the United Counties of Prescott and Russell"
+    ],
+    "township of ryerson": [
+      "the Township of Ryerson"
+    ],
+    "township of sables spanish rivers": [
+      "the Township of Sables-Spanish Rivers"
+    ],
+    "township of schreiber": [
+      "the Township of Schreiber"
+    ],
+    "township of scugog": [
+      "the Township of Scugog, in the Regional Municipality of Durham"
+    ],
+    "township of seguin": [
+      "the Township of Seguin"
+    ],
+    "township of selwyn": [
+      "the Township of Selwyn, in the County of Peterborough"
+    ],
+    "township of severn": [
+      "the Township of Severn, in the County of Simcoe"
+    ],
+    "township of sioux narrows nestor falls": [
+      "the Township of Sioux Narrows-Nestor Falls"
+    ],
+    "township of south algonquin": [
+      "the Township of South Algonquin"
+    ],
+    "township of south frontenac": [
+      "the Township of South Frontenac, in the County of Frontenac"
+    ],
+    "township of south glengarry": [
+      "the Township of South Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "township of south stormont": [
+      "the Township of South Stormont, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "township of south west oxford": [
+      "the Township of South-West Oxford, in the County of Oxford"
+    ],
+    "township of southgate": [
+      "the Township of Southgate, in the County of Grey"
+    ],
+    "township of southwold": [
+      "the Township of Southwold, in the County of Elgin"
+    ],
+    "township of springwater": [
+      "the Township of Springwater, in the County of Simcoe"
+    ],
+    "township of st. clair": [
+      "the Township of St. Clair, in the County of Lambton"
+    ],
+    "township of st. joseph": [
+      "the Township of St. Joseph"
+    ],
+    "township of stirling rawdon": [
+      "the Township of Stirling-Rawdon, in the County of Hastings"
+    ],
+    "township of stone mills": [
+      "the Township of Stone Mills, in the County of Lennox and Addington"
+    ],
+    "township of strong": [
+      "the Township of Strong"
+    ],
+    "township of tarbutt": [
+      "the Township of Tarbutt"
+    ],
+    "township of tay": [
+      "the Township of Tay, in the County of Simcoe"
+    ],
+    "township of tay valley": [
+      "the Township of Tay Valley, in the County of Lanark"
+    ],
+    "township of tehkummah": [
+      "the Township of Tehkummah"
+    ],
+    "township of terrace bay": [
+      "the Township of Terrace Bay"
+    ],
+    "township of the archipelago": [
+      "the Township of The Archipelago"
+    ],
+    "township of the north shore": [
+      "the Township of The North Shore"
+    ],
+    "township of tiny": [
+      "the Township of Tiny, in the County of Simcoe"
+    ],
+    "township of tudor and cashel": [
+      "the Township of Tudor and Cashel, in the County of Hastings"
+    ],
+    "township of tyendinaga": [
+      "the Township of Tyendinaga, in the County of Hastings"
+    ],
+    "township of uxbridge": [
+      "the Township of Uxbridge, in the Regional Municipality of Durham"
+    ],
+    "township of val rita harty": [
+      "the Township of Val Rita-Harty"
+    ],
+    "township of wainfleet": [
+      "the Township of Wainfleet, in the Regional Municipality of Niagara"
+    ],
+    "township of warwick": [
+      "the Township of Warwick, in the County of Lambton"
+    ],
+    "township of wellesley": [
+      "the Township of Wellesley, in the Regional Municipality of Waterloo"
+    ],
+    "township of wellington north": [
+      "the Township of Wellington North, in the County of Wellington"
+    ],
+    "township of west lincoln": [
+      "the Township of West Lincoln, in the Regional Municipality of Niagara"
+    ],
+    "township of white river": [
+      "the Township of White River"
+    ],
+    "township of whitewater region": [
+      "the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "township of wilmot": [
+      "the Township of Wilmot, in the Regional Municipality of Waterloo"
+    ],
+    "township of wollaston": [
+      "the Township of Wollaston, in the County of Hastings"
+    ],
+    "township of woolwich": [
+      "the Township of Woolwich, in the Regional Municipality of Waterloo"
+    ],
+    "township of zorra": [
+      "the Township of Zorra, in the County of Oxford"
+    ],
+    "trent hills": [
+      "the Municipality of Trent Hills, in the County of Northumberland"
+    ],
+    "trent lakes": [
+      "the Municipality of Trent Lakes, in the County of Peterborough"
+    ],
+    "trenton": [
+      "Trenton, a former municipality of the City of Quinte West"
+    ],
+    "trout creek": [
+      "Trout Creek, a former municipality of the Municipality of Powassan"
+    ],
+    "tuckersmith": [
+      "Tuckersmith, a former municipality of the Municipality of Huron East, in the County of Huron"
+    ],
+    "tudor and cashel": [
+      "the Township of Tudor and Cashel, in the County of Hastings"
+    ],
+    "tudor and cashel township": [
+      "the Township of Tudor and Cashel, in the County of Hastings"
+    ],
+    "turnberry": [
+      "Turnberry, a former municipality of the Municipality of Morris-Turnberry, in the County of Huron"
+    ],
+    "tweed": [
+      "the Municipality of Tweed, in the County of Hastings"
+    ],
+    "tyendinaga": [
+      "the Township of Tyendinaga, in the County of Hastings"
+    ],
+    "tyendinaga township": [
+      "the Township of Tyendinaga, in the County of Hastings"
+    ],
+    "unorg": [
+      "Unorg, a former municipality of the Municipality of Markstay-Warren"
+    ],
+    "usborne": [
+      "Usborne, a former municipality of the Municipality of South Huron, in the County of Huron"
+    ],
+    "uxbridge": [
+      "the Township of Uxbridge, in the Regional Municipality of Durham"
+    ],
+    "uxbridge township": [
+      "the Township of Uxbridge, in the Regional Municipality of Durham"
+    ],
+    "val rita harty": [
+      "the Township of Val Rita-Harty"
+    ],
+    "val rita harty township": [
+      "the Township of Val Rita-Harty"
+    ],
+    "valley east": [
+      "Valley East, a former municipality of the City of Greater Sudbury"
+    ],
+    "vanier": [
+      "Vanier, a former municipality of the City of Ottawa"
+    ],
+    "vankleek hill": [
+      "Vankleek Hill, a former municipality of the Township of Champlain, in the United Counties of Prescott and Russell"
+    ],
+    "vaughan": [
+      "the City of Vaughan, in the Regional Municipality of York"
+    ],
+    "verulam": [
+      "Verulam, a former municipality of the City of Kawartha Lakes"
+    ],
+    "victoria": [
+      "Victoria, a former municipality of the City of Kawartha Lakes"
+    ],
+    "victoria harbour": [
+      "Victoria Harbour, a former municipality of the Township of Tay, in the County of Simcoe"
+    ],
+    "vienna": [
+      "Vienna, a former municipality of the Municipality of Bayham, in the County of Elgin"
+    ],
+    "village of burks falls": [
+      "the Village of Burk’s Falls"
+    ],
+    "village of hilton beach": [
+      "the Village of Hilton Beach"
+    ],
+    "village of merrickville wolford": [
+      "the Village of Merrickville-Wolford, in the United Counties of Leeds and Grenville"
+    ],
+    "village of newbury": [
+      "the Village of Newbury, in the County of Middlesex"
+    ],
+    "village of oil springs": [
+      "the Village of Oil Springs, in the County of Lambton"
+    ],
+    "village of point edward": [
+      "the Village of Point Edward, in the County of Lambton"
+    ],
+    "village of south river": [
+      "the Village of South River"
+    ],
+    "village of sundridge": [
+      "the Village of Sundridge"
+    ],
+    "village of thornloe": [
+      "the Village of Thornloe"
+    ],
+    "village of westport": [
+      "the Village of Westport, in the United Counties of Leeds and Grenville"
+    ],
+    "wainfleet": [
+      "the Township of Wainfleet, in the Regional Municipality of Niagara"
+    ],
+    "wainfleet township": [
+      "the Township of Wainfleet, in the Regional Municipality of Niagara"
+    ],
+    "walden": [
+      "Walden, a former municipality of the City of Greater Sudbury"
+    ],
+    "walkerton": [
+      "Walkerton, a former municipality of the Municipality of Brockton, in the County of Bruce"
+    ],
+    "wallace": [
+      "Wallace, a former municipality of the Municipality of North Perth, in the County of Perth"
+    ],
+    "wardsville": [
+      "Wardsville, a former municipality of the Municipality of Southwest Middlesex, in the County of Middlesex"
+    ],
+    "warwick": [
+      "the Township of Warwick, in the County of Lambton"
+    ],
+    "warwick township": [
+      "the Township of Warwick, in the County of Lambton"
+    ],
+    "wasaga beach": [
+      "the Town of Wasaga Beach, in the County of Simcoe"
+    ],
+    "waterloo": [
+      "the City of Waterloo, in the Regional Municipality of Waterloo"
+    ],
+    "watford": [
+      "Watford, a former municipality of the Township of Warwick, in the County of Lambton"
+    ],
+    "webbwood": [
+      "Webbwood, a former municipality of the Township of Sables-Spanish Rivers"
+    ],
+    "welland": [
+      "the City of Welland, in the Regional Municipality of Niagara"
+    ],
+    "wellesley": [
+      "the Township of Wellesley, in the Regional Municipality of Waterloo"
+    ],
+    "wellesley township": [
+      "the Township of Wellesley, in the Regional Municipality of Waterloo"
+    ],
+    "wellington north": [
+      "the Township of Wellington North, in the County of Wellington"
+    ],
+    "wellington north township": [
+      "the Township of Wellington North, in the County of Wellington"
+    ],
+    "west carleton": [
+      "West Carleton, a former municipality of the City of Ottawa"
+    ],
+    "west elgin": [
+      "the Municipality of West Elgin, in the County of Elgin"
+    ],
+    "west grey": [
+      "the Municipality of West Grey, in the County of Grey"
+    ],
+    "west lincoln": [
+      "the Township of West Lincoln, in the Regional Municipality of Niagara"
+    ],
+    "west lincoln township": [
+      "the Township of West Lincoln, in the Regional Municipality of Niagara"
+    ],
+    "west lorne": [
+      "West Lorne, a former municipality of the Municipality of West Elgin, in the County of Elgin"
+    ],
+    "west luther": [
+      "West Luther, a former municipality of the Township of Wellington North, in the County of Wellington"
+    ],
+    "west nipissing": [
+      "the Municipality of West Nipissing"
+    ],
+    "west nissouri": [
+      "West Nissouri, a former municipality of the Municipality of Thames Centre, in the County of Middlesex"
+    ],
+    "west perth": [
+      "the Municipality of West Perth, in the County of Perth"
+    ],
+    "west wawanosh": [
+      "West Wawanosh, a former municipality of the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
+    ],
+    "west williams": [
+      "West Williams, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "westmeath": [
+      "Westmeath, a former municipality of the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "weston": [
+      "Weston, a former municipality of the City of Toronto"
+    ],
+    "westport": [
+      "the Village of Westport, in the United Counties of Leeds and Grenville"
+    ],
+    "whitby": [
+      "the Town of Whitby, in the Regional Municipality of Durham"
+    ],
+    "whitchurch stouffville": [
+      "the Town of Whitchurch-Stouffville, in the Regional Municipality of York"
+    ],
+    "white river": [
+      "the Township of White River"
+    ],
+    "white river township": [
+      "the Township of White River"
+    ],
+    "whitestone": [
+      "the Municipality of Whitestone"
+    ],
+    "whitewater region": [
+      "the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "whitewater region township": [
+      "the Township of Whitewater Region, in the County of Renfrew"
+    ],
+    "wiarton": [
+      "Wiarton, a former municipality of the Town of South Bruce Peninsula, in the County of Bruce"
+    ],
+    "wilberforce": [
+      "Wilberforce, a former municipality of the Township of North Algona Wilberforce, in the County of Renfrew"
+    ],
+    "williamsburg": [
+      "Williamsburg, a former municipality of the Municipality of South Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "wilmot": [
+      "the Township of Wilmot, in the Regional Municipality of Waterloo"
+    ],
+    "wilmot township": [
+      "the Township of Wilmot, in the Regional Municipality of Waterloo"
+    ],
+    "winchester": [
+      "Winchester, a former municipality of the Township of North Dundas, in the United Counties of Stormont, Dundas and Glengarry"
+    ],
+    "windsor": [
+      "the City of Windsor"
+    ],
+    "wingham": [
+      "Wingham, a former municipality of the Township of North Huron, in the County of Huron"
+    ],
+    "wolfe island": [
+      "Wolfe Island, a former municipality of the Township of Frontenac Islands, in the County of Frontenac"
+    ],
+    "wolford": [
+      "Wolford, a former municipality of the Village of Merrickville-Wolford, in the United Counties of Leeds and Grenville"
+    ],
+    "wollaston": [
+      "the Township of Wollaston, in the County of Hastings"
+    ],
+    "wollaston township": [
+      "the Township of Wollaston, in the County of Hastings"
+    ],
+    "woodbridge": [
+      "Woodbridge, a former municipality of the City of Vaughan, in the Regional Municipality of York"
+    ],
+    "woodstock": [
+      "the City of Woodstock, in the County of Oxford"
+    ],
+    "woodville": [
+      "Woodville, a former municipality of the City of Kawartha Lakes"
+    ],
+    "woolwich": [
+      "the Township of Woolwich, in the Regional Municipality of Waterloo"
+    ],
+    "woolwich township": [
+      "the Township of Woolwich, in the Regional Municipality of Waterloo"
+    ],
+    "worthington": [
+      "Worthington, a former municipality of the Township of Dawson"
+    ],
+    "wyoming": [
+      "Wyoming, a former municipality of the Town of Plympton-Wyoming, in the County of Lambton"
+    ],
+    "yarmouth": [
+      "Yarmouth, a former municipality of the Municipality of Central Elgin, in the County of Elgin"
+    ],
+    "york county": [
+      "the Regional Municipality of York"
+    ],
+    "york region": [
+      "the Regional Municipality of York"
+    ],
+    "zorra": [
+      "the Township of Zorra, in the County of Oxford"
+    ],
+    "zorra township": [
+      "the Township of Zorra, in the County of Oxford"
+    ],
+    "zurich": [
+      "Zurich, a former municipality of the Municipality of Bluewater, in the County of Huron"
     ]
   },
-  "resolved_ambiguous": {},
+  "fuzzy": {
+    "min_token_chars": 6,
+    "propose": 0.78,
+    "attach": 0.92,
+    "runner_up_gap": 0.08,
+    "max_words": 7
+  },
+  "resolved_ambiguous": {
+    "york": {
+      "to": "york",
+      "over": [
+        "toronto"
+      ],
+      "reason": "York Region 1,173,334 is a CURRENT place name; the City of York was amalgamated into Toronto in 1998 and its residents write 'Toronto' or their neighbourhood. Owner decision 2026-08-14."
+    }
+  },
+  "served_over_unserved": {
+    "barrie": {
+      "to": "simcoe",
+      "over": [
+        "the City of Barrie"
+      ]
+    },
+    "city of barrie": {
+      "to": "simcoe",
+      "over": [
+        "the City of Barrie"
+      ]
+    },
+    "city of orillia": {
+      "to": "simcoe",
+      "over": [
+        "the City of Orillia"
+      ]
+    },
+    "hamilton": {
+      "to": "hamilton",
+      "over": [
+        "the Township of Hamilton, in the County of Northumberland"
+      ]
+    },
+    "orillia": {
+      "to": "simcoe",
+      "over": [
+        "the City of Orillia"
+      ]
+    }
+  },
   "excluded_risky_bare": {
-    "angus": "common personal name",
+    "ajax": "bare alias shorter than 5 characters",
+    "alfred": "common personal name",
+    "armour": "common English word",
+    "arthur": "common personal name",
+    "athol": "common personal name",
     "baldwin": "common personal name",
-    "baxter": "common personal name",
-    "beaty": "common personal name",
-    "brentwood": "better known elsewhere (US/UK)",
+    "bath": "bare alias shorter than 5 characters",
+    "blue": "bare alias shorter than 5 characters",
     "bronte": "common personal name (the Brontë sisters)",
-    "cachet": "common English word",
-    "cheltenham": "better known elsewhere (UK)",
-    "churchill": "common personal name",
-    "clarkson": "common personal name",
-    "coates": "common personal name",
-    "colgan": "common personal name",
-    "concord": "common English word",
-    "cornell": "common personal name / university",
-    "dempsey": "common personal name",
-    "dixie": "common English word / region name",
-    "dunedin": "better known elsewhere (NZ)",
-    "edgar": "common personal name",
-    "egbert": "common personal name",
+    "carling": "common personal name / a beer",
+    "casey": "common personal name",
+    "dack": "bare alias shorter than 5 characters",
+    "dawn": "bare alias shorter than 5 characters",
+    "elma": "bare alias shorter than 5 characters",
+    "emo": "bare alias shorter than 5 characters",
+    "erin": "bare alias shorter than 5 characters",
     "essa": "bare alias shorter than 5 characters",
-    "everett": "common personal name",
-    "harrison": "common personal name",
-    "holt": "bare alias shorter than 5 characters",
-    "ivy": "bare alias shorter than 5 characters",
-    "jefferson": "common personal name",
+    "gordon": "common personal name",
+    "harris": "common personal name",
+    "hay": "bare alias shorter than 5 characters",
+    "hilton": "common personal name / hotel chain",
+    "hope": "bare alias shorter than 5 characters",
+    "hudson": "common personal name",
+    "joly": "bare alias shorter than 5 characters",
+    "kent": "bare alias shorter than 5 characters",
     "king": "bare alias shorter than 5 characters",
-    "lisle": "common English word (fabric)",
-    "loretto": "common personal name",
-    "maple": "common English word",
+    "laird": "common English word (a Scottish landowner)",
+    "lobo": "bare alias shorter than 5 characters",
+    "machin": "common personal name",
+    "marathon": "common English word (the race)",
+    "mayo": "bare alias shorter than 5 characters",
+    "mono": "bare alias shorter than 5 characters",
+    "morris": "common personal name",
+    "mosa": "bare alias shorter than 5 characters",
+    "ops": "bare alias shorter than 5 characters",
     "oro": "bare alias shorter than 5 characters",
-    "palermo": "better known elsewhere (Italy)",
-    "rugby": "common English word (the sport)",
-    "scott": "common personal name",
-    "sharon": "common personal name",
-    "snowball": "common English word",
-    "stroud": "better known elsewhere (UK)",
+    "oso": "bare alias shorter than 5 characters",
+    "prince": "common English word / personal name",
+    "ross": "bare alias shorter than 5 characters",
+    "russell": "common personal name",
+    "ryerson": "common personal name / university",
+    "strong": "common English word",
+    "tara": "bare alias shorter than 5 characters",
     "tay": "bare alias shorter than 5 characters",
-    "thornton": "common personal name",
     "tiny": "bare alias shorter than 5 characters",
     "tottenham": "better known elsewhere (London)",
-    "utopia": "common English word",
-    "virginia": "common personal name / US state",
-    "willmott": "common personal name"
+    "wawa": "bare alias shorter than 5 characters"
   },
   "_unused_risky_entries": []
 }
