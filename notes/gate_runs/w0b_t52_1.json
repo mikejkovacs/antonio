@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific — did you mean the Town of Whitchurch-Stouffville, in York Region? I want to get the right municipality before naming any local program.\n\nWhile we sort that out, here's what applies to your son regardless of which town it turns out to be.\n\n**The first concrete step:** apply for a provincial Accessible Parking Permit if he doesn't have one already — it's free, no doctor's visit fee, and it's the credential that opens several other doors (more on that below). [Apply for an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit) — a regulated health practitioner (family doctor, nurse practitioner, physiotherapist, occupational therapist, chiropractor, or optometrist) fills in the certification section. A permanent permit is valid for 5 years and renews automatically by mail.\n\n**For getting around without driving, two provincial-level pieces apply everywhere in Ontario:**\n\n- **A support person travels free with him on GO Transit.** Ontario's accessibility law (AODA) requires every transit provider in the province to let one support person ride free alongside a person with a disability — your son pays his own fare, the support person doesn't. On GO Transit specifically, you set this up at any staffed GO station by showing an Access 2 card, a CNIB card, or another transit agency's support-person card, and staff add a Support Person sticker to his PRESTO card. [GO Transit Support Person policy](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy)\n\n- **Local specialized transit (door-to-door service for people who can't use regular buses) exists in every municipality in Ontario**, but who runs it and how you register varies by area — some regions run it centrally, some leave it to the individual town. I don't yet have the specific program name, phone number, or application process for Whitchurch-Stouffville (or wherever you confirm), so I'd rather not guess at a name that might be wrong. Once you confirm the town, I can tell you exactly who to call — or in the meantime, **211 Ontario** (dial 211) can connect you directly to the right specialized transit intake for your address.\n\n**Worth getting at the same time as the parking permit — the Access 2 Card**, from Easter Seals Canada: it gets a support person free or discounted admission alongside your son at over 800 movie theatres and attractions across Canada. A regulated health professional certifies the need for a support person (not a diagnosis letter). It costs $25 for 3 years or $35 for 5 years. [Access 2 Card application](https://access2card.ca/future-card-holders/) — and having either the Accessible Parking Permit or the Access 2 Card also gets him 50% off Ontario Parks day-use and camping fees, and lets him fish in Ontario without buying a licence.\n\nOnce you confirm the town, I'll give you the actual local specialized transit contact and application steps.",
+    "duration_seconds": 14.99,
+    "input_tokens": 296,
+    "output_tokens": 966,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

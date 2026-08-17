@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to make sure I point you the right way — did you mean **Whitchurch-Stouffville**, in York Region? Want to confirm before I get specific about local transit there.\n\nIn the meantime, here's what applies regardless of exactly which town this is:\n\n**The federal and provincial pieces that don't depend on your city**\n\nFor an adult who can't use regular buses because of a disability, the standard path is a **specialized (door-to-door) transit service** — nearly every Ontario municipality runs one, usually requiring an application with a health professional confirming the mobility or functional need. Once your son's town or region confirms which one covers Whitchurch-Stouffville, I can walk you through that application.\n\nA few things worth putting in place alongside that, since he's 30:\n\n- **Ontario Disability Support Program (ODSP)** — if he's not already on it, ODSP income support ($1,436/month as of July 2026) often comes with transit-related discounts locally, since many municipal transit programs treat ODSP status as automatic proof of eligibility. Worth confirming with his caseworker or applying if he isn't enrolled. [Apply for ODSP](https://www.sada.mcss.gov.on.ca/)\n- **Accessible Parking Permit** — if anyone drives him anywhere, this is province-wide, free, no cost to apply, and lasts 5 years for a permanent condition. A regulated health professional certifies the mobility limitation on the form. [Apply for an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)\n- **A support-person credential** — if he needs someone to travel with him, the **Access 2 Card** (national, from Easter Seals Canada) gets a support person in free or discounted at over 800 attractions and theatres, and under Ontario's accessibility law every transit provider in the province — including GO Transit — must let a support person ride free once you're set up with the right credential. An Accessible Parking Permit or CNIB card can be used to get that Access 2 Card without a separate medical form. [Access 2 Card eligibility](https://access2card.ca/eligibility/)\n\n**One thing to check with me next:** does your son have a Developmental Services Ontario (DSO) eligibility letter yet? If he does, or if he's on ODSP already, that often simplifies proving disability status for the local transit application, since the town won't need to run its own assessment. Let me know once you confirm the town and whether he has either of those, and I'll get you the specific local transit program and how to apply.",
+    "duration_seconds": 13.57,
+    "input_tokens": 296,
+    "output_tokens": 828,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

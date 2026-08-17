@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Whitchurch-Stouffville, in York Region — is that the town you meant? Want to confirm before I point you anywhere specific.\n\nFor your son, getting around without driving comes down to two levels: the provincial supports that apply no matter where you live, and a municipal accessible transit service that I'll confirm once I know your town for sure.\n\n**Provincially, here's what's likely already available:**\n\n- **Accessible Parking Permit** — if your son travels by car with someone else driving, a regulated health practitioner can certify him for an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) through ServiceOntario. No fee, no income test, valid 5 years and renews automatically. This is also the credential that unlocks a few other things worth knowing about (see below).\n\n- **A support person travels free with him.** Under Ontario's accessibility law (AODA), every conventional and specialized transit system in the province has to let one support person ride free while your son pays his own fare. On GO Transit specifically, you set this up at any staffed station by showing an Access 2 card or a CNIB card — staff add a Support Person sticker to his PRESTO card.\n\n- **Access 2 Card** — a national card (run by Easter Seals Canada) that gets a support person in free or discounted at movies and attractions across Canada. A regulated health professional certifies the need on the application; costs $25 (3-year) or $35 (5-year). Worth having regardless of which municipal transit program applies, since it also feeds into the GO Transit benefit above.\n\n**Municipally** — every region in Ontario runs some form of specialized, door-to-door transit for people who can't use conventional buses (in York Region this would be YRT's Mobility Plus, but I want to confirm your town before I state that as fact, since I don't have York Region's local program details loaded to double check). Once I know it's Whitchurch-Stouffville, I can tell you exactly how to register and what the eligibility process looks like.\n\nCan you confirm the town, and also — does your son already have a diagnosis or assessment on file that documents his disability? That's usually the first thing these applications ask for, and it's easy to have on hand before you start.",
+    "duration_seconds": 12.58,
+    "input_tokens": 296,
+    "output_tokens": 710,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

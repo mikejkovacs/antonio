@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "Bramalea is a neighbourhood within Brampton — but let me confirm before I point you to anything specific, since I don't want to name the wrong municipality's program. Can you confirm you're in Brampton, in the Region of Peel?\n\nIn the meantime, here's the general landscape so you're not waiting on me to get moving.\n\n**The main option for someone who can't use regular transit is specialized (door-to-door) transit service.** Across Ontario, cities and regions run these as accessible, shared-ride, book-ahead services for people whose disability prevents them from using conventional buses — you register once with proof of your daughter's disability, then book trips like a cab. In a two-tier area like Peel, this kind of service is sometimes run by the region and sometimes by the city, so I want to confirm your municipality before I tell you which office to call and what the wait time looks like.\n\n**A few things likely apply regardless of which office runs it:**\n\n- **Registration usually needs a functional assessment**, not just a diagnosis — a health professional confirms she can't safely or reliably use conventional transit. If she has a recent assessment on file (from a psychologist, OT, or her doctor), that can often be reused for this.\n- **If she's on the Ontario Disability Support Program (ODSP)** (Ontario's monthly income support for adults with disabilities) **or has a Developmental Services Ontario (DSO) eligibility letter** (the provincial gateway confirming developmental-disability status), that status is often accepted directly as disability proof for specialized transit — worth mentioning when you apply, since it can save you a separate assessment.\n- **A support person** — if she needs someone to travel with her for safety or communication — usually rides free once that's noted on her registration; conventional transit systems in Ontario are required to offer this too, under provincial accessibility law.\n\nOnce you confirm the city, I can give you the actual registration process, the office to contact, and typical wait times for that system. If it turns out you're in Brampton specifically, tell me — and also let me know if your daughter has DSO or ODSP status already, since that changes how much paperwork this needs.",
+    "duration_seconds": 11.64,
+    "input_tokens": 93,
+    "output_tokens": 681,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

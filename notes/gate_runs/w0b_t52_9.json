@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific — do you mean **Whitchurch-Stouffville**, in York Region? I want to get the town right before naming any local service.\n\nIn the meantime, here's what applies to your son regardless of which town it turns out to be.\n\n## The core tool: an Accessible Parking Permit — if he's ever driven anywhere\n\nIf your son travels by car sometimes (someone else driving), a regulated health practitioner can certify a mobility/health condition on an [Accessible Parking Permit application](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit) through ServiceOntario. It's free, no income test, and a permanent permit lasts 5 years with automatic renewal by mail. On its own it doesn't get him anywhere, but it opens several other things at no extra cost — see below.\n\n## Specialized transit is the real answer for \"getting around without driving\"\n\nEvery municipality and region in Ontario is required to run **specialized (door-to-door) transit** — a bus or van service for people who can't use regular conventional transit, usually booked a day or more ahead. Since I don't yet have York Region's or Whitchurch-Stouffville's specific service confirmed, I won't name it — but you can call **[211 Ontario](https://211ontario.ca/)** or your town's accessibility office and ask for \"specialized transit application\" to get the local intake started. It typically requires a short functional-eligibility form, sometimes with a health professional's input.\n\n## A support person can travel with him for free\n\nOnce your son has an Accessible Parking Permit, or a card from Easter Seals' [Access 2 program](https://access2card.ca/eligibility/), several other things follow automatically:\n- On **GO Transit**, showing either card at a staffed station gets him a **Support Person designation** on his PRESTO card — one companion rides free with him, permanently. [More on Metrolinx's policy](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy).\n- Under Ontario's accessibility law (AODA), **every conventional and specialized transit system in Ontario** — not just GO — must let a support person ride free with someone who needs one to travel. Systems administer this differently (some issue their own card, some just take you at your word at the door), so once we know your town for sure I can tell you exactly how York Region's transit handles it.\n- The **Access 2 Card** itself (Easter Seals, $25 for 3 years) also gets a support person free or discounted admission at 800+ attractions across Canada, and doesn't affect ODSP or any other benefit — it's not counted as income or an asset.\n\n## For getting the application done\n\nA regulated health professional — doctor, nurse practitioner, OT, or physiotherapist — needs to certify the functional need on whichever form is used (the parking permit form, or the transit agency's own eligibility form). If your son already has a psychoeducational assessment or is DTC-approved, that documentation is often useful supporting context even though the forms have their own certification section.\n\nOnce you confirm the town, I can give you the actual local transit service to apply to, and tell you exactly how the support-person rule works there. Is Whitchurch-Stouffville, York Region the one?",
+    "duration_seconds": 16.16,
+    "input_tokens": 296,
+    "output_tokens": 1050,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

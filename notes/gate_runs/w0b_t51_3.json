@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "Getting your daughter reliable transportation is workable — let's find the right door for it. Quick thing first: Bramalea is a neighbourhood within Brampton, but I want to confirm before I point you to anything specific, since I don't want to name the wrong municipality's program. Can you confirm you're in Brampton (Region of Peel)?\n\nIn the meantime, here's what generally applies, and what to ask for once we've confirmed your city:\n\n**Specialized transit (the main answer).** Ontario municipalities and regions are required to run a door-to-door or accessible transit service for people who can't use conventional buses because of a disability — often called something like \"TransHelp,\" \"Wheel-Trans,\" or similar depending on the area. You apply directly with the transit authority; a health-care professional confirms the functional need (not a specific diagnosis — the test is whether your daughter can independently navigate conventional transit). Since Peel Region runs specialized transit regionally rather than city-by-city, if you're in Brampton, your registration would go through the region, not the city — I can give you the exact name and application link once your city's confirmed.\n\n**While we sort out the local piece, two province-wide credentials are worth getting started regardless of city:**\n\n- **[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)** — if your daughter (or the person driving her) needs one, ServiceOntario issues this for anyone whose regulated health practitioner confirms a qualifying mobility/health condition. Free, no fee to renew, valid 5 years. It also happens to unlock a few small extras (Ontario Parks discounts, an easier path to an [Access 2 Card](https://access2card.ca/future-card-holders/) for a free companion admission at attractions).\n- **[Access 2 Card](https://access2card.ca/future-card-holders/)** — if your daughter needs a support person with her when you go out (movies, attractions), this card gets that support person in free or discounted at over 800 venues across Canada. A regulated health professional certifies the need on the application; no diagnosis letter required, and it doesn't affect ODSP or any other benefit.\n\nOnce you confirm Brampton (or wherever you actually are), I can give you the exact specialized-transit program name, its application form, and how support-person companion travel works on regular transit too — under Ontario's accessibility rules, a support person rides free with her on conventional transit as well, once registered.\n\nWhat's the city?",
+    "duration_seconds": 13.94,
+    "input_tokens": 93,
+    "output_tokens": 797,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

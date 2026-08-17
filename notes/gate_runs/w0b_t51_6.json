@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "Getting your daughter access to reliable transportation matters a lot for her independence — let's get you to the right program and application.\n\nBramalea is a neighbourhood within Brampton, but I want to double check before I point you toward anything specific: are you in the City of Brampton? Bramalea itself was never its own municipality, so I don't want to guess wrong and send you to the wrong city's program.\n\nHere's what applies regardless of exactly which part of Brampton you're in:\n\n**Specialized transit (door-to-door accessible service)** is the main answer here. Ontario municipalities and regions are required to run a specialized transit service — separate from the regular bus system — for people whose disability prevents them from using conventional transit safely and independently. It's typically a shared-ride, book-ahead service (think accessible van or taxi), priced the same as a regular transit fare. Since Brampton is part of the Region of Peel, this kind of service is usually delivered at the regional level in Peel — but I'd rather confirm your city with you than name the specific service and risk pointing you at the wrong one.\n\n**How you'd get her registered, once we confirm the city:**\n- You (or your daughter, or a support worker) apply for the service with a functional assessment — this documents *why* she can't reliably use conventional transit (not a diagnosis in itself, but the functional impact of her disability on things like navigating stops, transfers, reading schedules, or safety awareness while riding).\n- If she has a Developmental Services Ontario (DSO) eligibility letter or an existing psychoeducational assessment, that's often useful supporting documentation for the application, though the transit service will usually have its own registration form regardless.\n- Approval is typically decided within a couple of weeks, and registration doesn't expire quickly once granted — you don't have to reapply every year.\n\n**Also worth knowing about, once you're set up:** many of these services accept a support person riding free alongside the registered rider — worth asking about specifically when you register, since it means you or another caregiver can travel with her at no extra cost.\n\nCan you confirm — is your daughter's address in Brampton itself, or a different Peel Region municipality (Mississauga or Caledon)? Once I know that, I can give you the exact service name, how to apply, and the direct link to start.",
+    "duration_seconds": 13.91,
+    "input_tokens": 93,
+    "output_tokens": 731,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

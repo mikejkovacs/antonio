@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific: did you mean **Whitchurch-Stouffville**, in York Region? I want to get the town right before naming anything local.\n\nWhile we sort that out — here's what applies to your son regardless of which town it turns out to be.\n\n## Getting around without driving\n\nFor an adult who can't use regular (conventional) buses because of a developmental disability, the standard path is **specialized transit** — door-to-door or accessible shared-ride service run by the municipality or region. Every municipality in Ontario has some version of this, usually with its own registration and eligibility process (typically a functional assessment confirming the person can't use conventional transit independently). I don't have Whitchurch-Stouffville's (or York Region's) specific program name, contact, or application process loaded yet, so I don't want to hand you the wrong one — but [211 Ontario](https://211ontario.ca/) can tell you exactly which service covers that address and how to register, right now.\n\n**A related benefit worth setting up alongside it:** if your son doesn't already have one, an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) from ServiceOntario is worth getting regardless of who drives him — it's free, a regulated health practitioner certifies the application, and a permanent permit lasts 5 years with automatic renewal. It also happens to be the credential that unlocks a few other things with no extra paperwork: a 50% discount at Ontario Parks, an Ontario fishing licence exemption, and — since he can't drive — a **support person designation** on transit, which by provincial law (AODA) every Ontario transit system must offer: one companion travels free while he pays his own fare. Some systems issue their own card; GO Transit adds it directly to a PRESTO card if you show an Accessible Parking Permit or a CNIB card at a staffed station.\n\n**Also worth knowing:** if your son is registered with Developmental Services Ontario (DSO) — the provincial gateway that confirms developmental-disability status and unlocks adult supports — and has a Passport funding allocation (reimbursement funding for community participation and daily living, $5,500/year baseline once DSO confirms eligibility), **transportation to admissible activities is an eligible Passport expense** — local transit, mileage, and taxis (though not personal appointments or errands). If he's not yet connected to DSO, that's worth doing regardless of the transit question, since it opens up a lot more than transportation.\n\nOnce you confirm the town, I can point you to the actual specialized transit program, its application, and any other local supports that apply. And if your son already holds ODSP or has a DTC approval on file, tell me — that can shortcut some of these applications.",
+    "duration_seconds": 14.69,
+    "input_tokens": 296,
+    "output_tokens": 885,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

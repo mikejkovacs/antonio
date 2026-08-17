@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific — did you mean Whitchurch-Stouffville, in York Region? I want to make sure I've got the right town before naming any local services.\n\nWhile that's easy to check, here's what applies to your son regardless of which town it turns out to be:\n\n**The provincial credential that unlocks transportation help.** Since your son can't use regular buses, the first thing to get in place is an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) — a regulated health practitioner certifies the mobility limitation on the application, there's no fee, and a permanent permit is valid for 5 years with automatic renewal by mail. This one credential does more than parking: it's also commonly accepted as proof of disability for things like the Ontario Parks discount and fishing-licence exemption, and it can help unlock a support-person designation on transit.\n\n**Specialized (door-to-door) transit is the main answer for someone who can't use regular buses.** Nearly every municipality and region in Ontario runs one — sometimes at the regional level, sometimes at the town level, depending on how that area organizes transit. Your son would apply directly to whichever body delivers it in his town, with a functional assessment (often from an occupational therapist or physician) confirming he needs this level of service rather than conventional transit. I don't have the specific program name, application process, or contact for his town loaded yet — once we've confirmed the municipality, I can tell you if I have it, and if not, [211 Ontario](https://211ontario.ca/) or the town's own accessibility office can get you the right intake point immediately.\n\n**A support person can often ride free with him.** Under Ontario's accessibility law (AODA), transit providers across the province must let one support person travel free when accompanying someone who needs that help — your son would just pay his own fare. How you set this up varies (some places issue a card you apply for, some just tell the driver), so this is another thing I can nail down precisely once we know the town.\n\n**If driving modifications are ever relevant** — say your son uses a wheelchair and a vehicle needs adapting for someone else to drive him — the [Home and Vehicle Modification Program](https://www.marchofdimes.ca/en-ca/programs/am/hvmp/Pages/HVMP-Eligibility.aspx) (run by March of Dimes Canada) funds vehicle modifications up to $15,000 every 10 years, income-tested.\n\nOne more thing worth knowing, since he's 30: if he has a Developmental Services Ontario (DSO) eligibility letter or is on the Ontario Disability Support Program (ODSP), those often serve as accepted proof of disability for local transportation programs too — so if either is already in place, it can speed up the application. Is one of those already set up for him?",
+    "duration_seconds": 14.97,
+    "input_tokens": 296,
+    "output_tokens": 906,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

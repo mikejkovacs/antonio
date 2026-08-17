@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "With your daughter unable to reliably use regular buses, the good news is there's a real system built for exactly this — let's get her set up with it.\n\n**Bramalea is a neighbourhood in Brampton**, but before I point you to Brampton's specific transit program, I want to confirm that with you rather than assume — Bramalea has never been its own municipality, so I don't want to name a city's program and have it be the wrong one. Can you confirm you're in the City of Brampton (Region of Peel)?\n\nIf so, here's the shape of what's available, and it applies regardless of the exact confirmation:\n\n**Specialized transit (door-to-door).** Every municipality and region in Ontario runs some form of specialized transit — accessible, door-to-door service for people who can't use conventional buses. Since your daughter is 24 with a developmental disability that affects her ability to ride regular transit, she'd very likely qualify. The application typically needs a health-care professional to confirm the functional limitation — this is separate from any diagnosis paperwork you may already have, so it's worth checking whether her existing documentation (a support letter, a psychoeducational assessment, or her Developmental Services Ontario (DSO) file, if she has one) already covers it, or whether the transit application needs its own form filled out fresh.\n\n**A support person, free, on the ride itself.** Separately — once you know which system serves you — Ontario law (the Accessibility for Ontarians with Disabilities Act) requires every specialized *and* conventional transit provider to let a support person travel free alongside a rider who needs one. Your daughter pays her fare; whoever goes with her doesn't. Some systems (Peel's MiWay and Brampton Transit among them) apply this automatically — you just tell the driver — while others issue a card you apply for ahead of time.\n\n**One credential that unlocks more than transit.** If your daughter ends up applying for specialized transit, that process often overlaps with getting an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) from ServiceOntario — free, no fee to renew, valid 5 years, and certified by a regulated health professional the same way. Once she has that permit, it also unlocks a small cluster of other things worth knowing about: 50% off Ontario Parks admission and camping, a fishing licence exemption, and it can substitute for part of the [Access 2 Card](https://access2card.ca/eligibility/) application (a free-support-person card usable at 800+ Canadian venues, not just transit).\n\nOnce you confirm you're in Brampton, I can give you the exact specialized-transit program name, its application form, and whether the support-person policy there is automatic or card-based. If it turns out you're somewhere else in Peel — Mississauga or Caledon — the transit system and application process differ slightly, so worth pinning that down first.",
+    "duration_seconds": 15.83,
+    "input_tokens": 93,
+    "output_tokens": 926,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

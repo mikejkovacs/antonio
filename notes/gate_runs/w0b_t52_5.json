@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm — did you mean **Whitchurch-Stouffville**, in York Region? Want to make sure I point you at the right municipality before naming anything specific.\n\nWhile that's clear, here's what applies to your son no matter which town it turns out to be — since transportation for someone who can't use regular buses is really a two-layer question: a provincial credential, plus your local specialized transit service.\n\n**Start here: the Accessible Parking Permit.** Even if your son doesn't drive, this is worth having — it's the credential that unlocks several other things (see below). A regulated health practitioner certifies his condition on a no-fee ServiceOntario form; a permanent permit lasts 5 years and renews automatically by mail. [Apply for an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)\n\n**The main answer to \"how does he get around\": specialized transit.** Every Ontario municipality and region is required to run a door-to-door accessible transit service for residents who can't use conventional buses — it's typically a shared ride, booked in advance, at roughly regular transit fares. York Region's version is called YRT Mobility Plus, but I'd rather confirm your town before sending you to register, since a wrong regional name is worse than no name. Once we've confirmed, I can give you the actual registration process — it usually needs a functional assessment from a health professional confirming he can't use conventional transit.\n\n**Two other pieces worth knowing about, both riding on that Accessible Parking Permit or a similar credential:**\n- **Support Person on transit.** Under Ontario's accessibility law (AODA), every transit system — conventional and specialized — must let one support person travel free alongside someone who needs one; your son pays his own fare. Some systems register this automatically, others issue a card. GO Transit specifically will add a \"Support Person\" sticker to a PRESTO card if you show an Accessible Parking Permit or a similar credential at a staffed station. [GO Transit Support Person Policy](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy)\n- **The Access 2 Card**, from Easter Seals Canada — a support person gets in free or discounted at 800+ theatres and attractions across Canada. Costs $25 (3-year) or $35 (5-year) to the family; a regulated health professional certifies the need for a support person. [Access 2 Card](https://access2card.ca/eligibility/)\n\nOnce you confirm the town, I can also tell you whether York Region's specialized transit has an application form online, what documentation it wants, and whether there's a taxi-scrip or similar backup option for trips outside the service's usual hours or area. Want me to hold off until you confirm, or would it help to talk through what a typical specialized-transit application asks for in general first?",
+    "duration_seconds": 14.89,
+    "input_tokens": 296,
+    "output_tokens": 924,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

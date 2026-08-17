@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "For your daughter's day-to-day travel, most Ontario cities run a specialized door-to-door transit service for people who can't use conventional buses — usually requiring a separate application with a functional assessment. That's the first thing to look into.\n\nQuick thing first: Bramalea is a neighbourhood, not its own municipality — it's part of the City of Brampton. Can you confirm that's where you are? I want to point you to the right transit service and application, and Brampton and its neighbouring cities each run their own, so I don't want to name the wrong one.\n\nOnce I know that, I can tell you:\n- **What the specialized transit service is called there and how to apply** — usually a combination of an application form and a health-professional assessment confirming she can't use conventional transit independently.\n- **What proof they'll accept.** If she already has a Developmental Services Ontario (DSO) eligibility letter (the confirmation that she meets Ontario's criteria for developmental-disability services) or is on the Ontario Disability Support Program (ODSP), that's often accepted as part of her application, which can speed things up.\n- **Whether a support person can travel with her for free.** Many Ontario transit systems — including conventional ones — let a support person ride at no cost once she's registered, under provincial accessibility rules. Some systems use an [Access 2 Card](https://access2card.ca/eligibility/) (a national card confirming she needs a support person) to set this up quickly across multiple services, including at movie theatres and attractions, not just transit.\n\nIn the meantime, two things apply no matter which city this turns out to be:\n- If she doesn't have a **[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)** yet, it's worth getting — a doctor or nurse practitioner certifies it, no fee, valid 5 years, and it's useful for family/caregiver driving her around in the meantime.\n- The Access 2 Card is worth applying for regardless of city — it's national, not tied to a municipality, and gets you a free support-person admission at over 800 venues, plus it satisfies the credential most transit systems ask for when setting up their support-person policy.\n\nOnce you confirm Brampton (or tell me the actual city), I'll give you the specific service name, application link, and what the wait typically looks like.",
+    "duration_seconds": 14.19,
+    "input_tokens": 93,
+    "output_tokens": 745,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

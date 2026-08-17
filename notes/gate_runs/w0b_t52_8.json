@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific: do you mean the Town of Whitchurch-Stouffville, in York Region? I want to get the right municipality before naming any local service, since a neighbouring town's program won't necessarily apply to you.\n\nWhile we sort that out — here's what's true no matter which town you're in.\n\n**The first concrete thing to check:** does your son have a **Developmental Services Ontario (DSO)** eligibility letter (Developmental Services Ontario is the provincial front door for adult developmental-disability supports)? If yes, that status is often accepted by local specialized transit programs as proof of disability, which speeds up their intake. If he doesn't have one yet, it's worth starting — [Developmental Services Ontario](https://www.dsontario.ca/how-to-access-services) is the place to begin, and DSO confirmation also unlocks Passport funding (Ontario reimbursement funding for community participation and daily living support, $5,500/year automatic once DSO confirms) — which can be used to pay for transportation to activities.\n\n**The universal piece, wherever you live in Ontario:** every municipality with a transit system is required (under the Accessibility for Ontarians with Disabilities Act) to run a specialized, door-to-door transit service for people who can't use conventional buses — usually called something like \"accessible transit\" or \"para transit.\" Since your son can't use regular buses, this is almost certainly the main thing to register him for. Registration typically needs a health professional to confirm the functional disability. Two useful province-wide tools regardless of your exact town:\n\n- **[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)** — free, no fee, valid 5 years, certified by a regulated health practitioner. Worth getting regardless of transit access, since it also unlocks things like the Ontario Parks discount and fishing licence exemption.\n- **A support-person designation** — under the AODA, every Ontario transit system (conventional and specialized) must let one support person ride free with your son if he needs one to travel; how you register for it varies by system, but it applies everywhere.\n\n**Where the region matters:** the type of specialized transit door and how you apply for it *does* differ by municipality — I don't have Whitchurch-Stouffville's specific service listed yet, so once you confirm the town I can tell you exactly who runs it and how to register, rather than guessing.\n\nOnce you confirm, I can also check whether your son might already qualify for a fare discount or automatic eligibility if he's on the Ontario Disability Support Program (ODSP) — is he receiving that currently?",
+    "duration_seconds": 14.74,
+    "input_tokens": 296,
+    "output_tokens": 852,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

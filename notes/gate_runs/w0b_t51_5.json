@@ -1,0 +1,22 @@
+[
+  {
+    "id": 51,
+    "title": "A pruned neighbourhood name — ask which city, don't guess",
+    "family_context": "Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.",
+    "user_query": "My daughter can't take the regular bus — how does she get around?",
+    "response": "Getting your daughter access to reliable transportation matters a lot for her independence — let's get you to the right program.\n\nBramalea is part of Brampton — but let me confirm before I point you at a specific transit program, because I don't want to name the wrong city's service. Can you confirm Brampton is where you're located?\n\nHere's what applies regardless of the exact office:\n\n**The starting point is almost always specialized (door-to-door) transit.** Ontario municipalities and regions run these for people who can't use conventional buses — typically shared, accessible, pre-booked rides. Brampton's transit falls under the Region of Peel, and in Peel, specialized transit is delivered regionally rather than by the city itself. Once I have your city confirmed, I can point you to the actual registration process, since I don't want to name an office or phone number I haven't verified for your exact location.\n\n**What the application generally needs:**\n- A functional assessment showing your daughter can't safely or reliably use conventional transit — often completed with input from a doctor, occupational therapist, or another regulated health professional\n- Basic identification and proof of residency in the municipality\n\n**While you're setting that up, two other things are worth knowing:**\n\n1. **A support person can often ride free with her**, on specialized transit and on regular transit too, once she's registered — under an Ontario accessibility rule ([the AODA transportation standard](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy)) that requires transit systems across the province to let one companion travel free alongside a person who needs support. She pays her own fare; the support person doesn't.\n\n2. **The Accessible Parking Permit** is worth having in hand regardless of transit — it's a separate, free, provincial credential ([apply through ServiceOntario](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)), and a regulated health professional certifies the same kind of mobility/functional limitation. It doesn't replace transit, but many families end up needing both.\n\nSince your daughter is 24, it's also worth checking: is she already connected with **Developmental Services Ontario (DSO)** — the provincial gateway that confirms developmental-disability eligibility and unlocks adult supports like Passport funding? If she has a DSO eligibility letter already, that same functional documentation may help speed up a specialized transit application, since it's already established that she needs a documented level of support.\n\nOnce you confirm the city, I can give you the actual registration point and what the application form looks like there.",
+    "duration_seconds": 13.72,
+    "input_tokens": 93,
+    "output_tokens": 811,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

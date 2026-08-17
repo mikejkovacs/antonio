@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to make sure I point you the right way — do you mean the Town of Whitchurch-Stouffville, in York Region? Want to confirm before I name anything specific to your area.\n\nIn the meantime, here's what applies no matter which town this turns out to be.\n\n**The first concrete step:** if your son doesn't already have one, apply for an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) through ServiceOntario. A regulated health practitioner certifies the mobility condition on the form, there's no fee, and a permanent permit is valid for 5 years with automatic renewal by mail. It's also the credential that unlocks several other things worth knowing about (below).\n\n**For getting around without driving**, a few things apply everywhere in Ontario regardless of municipality:\n\n- **Specialized transit.** Every Ontario municipality or region runs a door-to-door accessible transit service for people who can't use conventional buses — usually with its own application and an eligibility assessment. This is almost certainly your first call once we've confirmed the town, since it directly answers \"how does my son get around.\"\n- **A support person travels free on transit.** Under Ontario's accessibility law (AODA), every conventional and specialized transit provider in the province must let one support person accompany someone with a disability for free — the rider pays their own fare, the companion doesn't. How you set this up (a card, a sticker on a fare card, or just telling the driver) varies by transit system, so that detail will depend on confirming your town.\n- **Access 2 Card.** This is a national card, not tied to any municipality, so I can name it now: [Access 2](https://access2card.ca/future-card-holders/) gets a support person free or discounted admission at 800+ participating theatres and attractions across Canada — the cardholder pays their own way. A regulated health professional certifies the need for a support person on the application. Costs $25 (3-year) or $35 (5-year) card. It doesn't affect ODSP or any other benefit — it's not counted as income or an asset.\n- **GO Transit, if your son ever travels that way:** showing an Access 2 card (or a CNIB card) at any staffed GO station gets a Support Person sticker added to his PRESTO card, so a companion rides free on GO too — no separate medical form needed once he has Access 2.\n\nOnce you confirm the town, I can tell you exactly which door to knock on for specialized transit registration and how that municipality handles the free-companion-fare setup — those details do vary by system, so I want to get that right rather than guess.\n\nOne more thing worth asking, since you mentioned he has a developmental disability: does your son have a Developmental Services Ontario (DSO) eligibility letter yet? If not, that's worth pursuing separately — it opens up Passport funding and other adult supports — and I'm happy to walk through it if useful.",
+    "duration_seconds": 14.99,
+    "input_tokens": 296,
+    "output_tokens": 926,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

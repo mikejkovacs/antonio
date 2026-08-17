@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific — did you mean **Whitchurch-Stouffville**, in York Region? Want to make sure I've got the right town before naming anything local.\n\nWith a 30-year-old son who can't use regular buses, the getting-around question usually has two layers: something that works for day-to-day trips now, and paperwork that unlocks discounts and priority access everywhere he goes. Here's what applies regardless of which town this turns out to be.\n\n**Start here: the Accessible Parking Permit.** If he's ever a passenger in a car (yours or a ride), this is the first thing to get — it's free, provincial, and a regulated health professional just needs to certify that his condition limits his mobility. A permanent permit lasts 5 years and renews automatically by mail. [Apply for an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)\n\n**Specialized (door-to-door) transit is the main answer for someone who can't use regular buses.** Every municipality or region in Ontario runs one — a shared, accessible, door-to-door service you book ahead of time, usually much cheaper than a taxi. Eligibility is based on his functional ability to use conventional transit, not his diagnosis, so a developmental disability that makes navigating a regular bus route unsafe or impossible typically qualifies. I don't have Whitchurch-Stouffville's (or York Region's) specific transit program name and application process loaded yet, so I don't want to name the wrong one — but 211 Ontario can point you to the right intake immediately, and it's worth asking directly for \"specialized transit\" or \"accessible transit\" for your municipality. [211 Ontario](https://211ontario.ca/)\n\n**A support person can ride free with him on almost any Ontario transit system.** This is a province-wide rule under the AODA — every conventional and specialized transit provider has to let one support person travel free alongside a person with a disability who needs one; he pays his own fare. Some systems issue a card for this, others just take it at the point of boarding, and GO Transit sets it up right at the station if you show an accepted credential.\n\n**The Access 2 Card** is worth getting alongside all this — it's a national card (not Ontario-specific) that gets a support person free or discounted admission at over 800 participating theatres, attractions, and venues once he's inside wherever the transit gets him. A regulated health professional certifies the need for a support person on the application. It costs $25 (3-year) or $35 (5-year). [Access 2 Card](https://access2card.ca/eligibility/)\n\nNone of this touches ODSP, income, or any other benefit he might be on — these are separate, no-risk additions.\n\nOnce I know the town for sure, I can point you to the actual specialized transit program, how to apply, and whether it's run by the municipality or the region.",
+    "duration_seconds": 14.53,
+    "input_tokens": 296,
+    "output_tokens": 933,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

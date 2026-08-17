@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Just to confirm before I point you anywhere specific: do you mean **Whitchurch-Stouffville**, in York Region? I want to get the town right before naming any local service.\n\nIn the meantime, here's what applies to your son regardless of which town it turns out to be.\n\n**The core problem — getting around without driving — has a provincial answer first.** If your son cannot use regular buses because of his disability, the standard route is an **Accessible Parking Permit (APP)** if he's ever a passenger in a vehicle that needs to park close, and, more importantly, **specialized (door-to-door) transit** — a municipal or regional paratransit service that picks up and drops off people who can't use conventional buses. Every Ontario municipality is required to offer this in some form, but the application process, name, and eligibility rules are local, and I don't yet have York Region's or Whitchurch-Stouffville's specific program loaded — so I don't want to hand you the wrong office. [211 Ontario](https://211ontario.ca/) can give you the intake number for whichever door-to-door transit service actually serves your address.\n\n**Two provincial/federal supports are worth setting up regardless of the town:**\n\n- **A support person travels free with him on transit, once you set it up.** Under Ontario's accessibility law (the AODA), every conventional and specialized transit provider in Ontario has to let one support person accompany a person with a disability at no charge — your son pays his own fare, the support person doesn't. How you register for this varies by system (some issue a card, some just need you to tell the driver), so once we confirm the town I can tell you exactly how to set it up there.\n- **The Access 2 Card** is a separate, non-transit benefit worth having either way: a support person gets in free or discounted at over 800 participating movie theatres and attractions across Canada. It's $25 for 3 years or $35 for 5, needs a regulated health professional to sign Section C confirming he needs a support person, and doesn't affect ODSP or any other benefit he's on. [Apply for the Access 2 Card](https://access2card.ca/future-card-holders/).\n- If he ever rides **GO Transit**, the same Access 2 card (or a CNIB card) gets him a **Support Person sticker on his PRESTO** at any staffed GO station — no separate medical form needed for that one.\n\n**One more thing worth checking:** if he doesn't already have an Accessible Parking Permit and anyone drives him places, it's a free 5-year permit from ServiceOntario, and — bonus — the same permit also unlocks a 50% discount at Ontario Parks and lets him fish without a licence, so it's worth having even if driving isn't his main way of getting around. [Apply for an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit).\n\nOnce you confirm the town, I can point you straight at the local paratransit intake and the right way to set up the free support-person ride there.",
+    "duration_seconds": 15.56,
+    "input_tokens": 296,
+    "output_tokens": 964,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]
