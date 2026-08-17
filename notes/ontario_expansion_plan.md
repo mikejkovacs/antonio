@@ -54,6 +54,11 @@ Every decision below depends on keeping them apart:**
    Coates, Willmott, Falgarwood, Cabbagetown. **Nobody tells a stranger they live in Willmott; they say
    Milton.** This kills the per-area alias research problem, kills most collisions, and removes the class
    of name speech-to-text mangles worst.
+   **⚠ One premise of this decision was REFUTED by measurement (S1, test 51): "dropping is safe because the
+   model will ask" — it doesn't ask, it answers from training knowledge (named TransHelp on a core-only
+   prefix, correctly, which is the danger). The prune STANDS; the fix is at the grounding layer (prompt
+   v0.9.4 + the fifth pre-send scan), because the failure is identical for names that were never aliases and
+   for all 380 uncovered municipalities — the alias list cannot bound it. See the S1 DONE record.**
 5. **Prune the 233 live aliases to that rule.** Routing change, not a served-byte change.
    **`york` resolves to York Region, not Toronto (owner decision 2026-08-14).** It is dropped today, costing
    1,187,917 people their own region's name. York Region is a current place name; the City of York has not
@@ -170,8 +175,13 @@ the retired wave template no longer carry retro passes.
 **The forecast below used to read ~$90–100 for the whole sprint. That number only ever counted PAID GOLDEN
 RUNS. It never counted the research — which is where almost all the money actually goes.**
 
-**Golden-gate API spend** (unchanged, and still the only thing needing per-run owner approval):
-E0 **$14.12** actual · E0b $0 · E0c $0 · waves ~**$10 each** (~$70 at 7 waves) · E2 $0 → **~$85 total**.
+**Golden-gate API spend** (still the only thing needing per-run owner approval) — **updated 2026-08-17
+after four real gates: budget $10–15 per gate, and treat a FIX RE-GATE as an expected outcome, not an
+overrun.** Every discovery-bearing gate so far cost ~$15 (E0 $14.12 · Session 3 $9.86 · S1 $14.66 — S1's
+"overrun" was the gate finding a real grounding bug and re-gating the fix, i.e. the gate working). An
+estimate that assumes a gate finds nothing systematically under-forecasts and teaches sessions to avoid
+second arms. Remaining: W0 ~**$20–30** (two gates by design: the Halton batch, then the research batch) ·
+W1 ~**$10–15** · W2 ~**$10–15** · E2 $0.
 
 **Research/usage spend — MEASURED on E0c, from the session transcripts:**
 
@@ -1095,6 +1105,22 @@ You're picking up **Antonio**. Job: bring the six already-covered areas up to th
 where every current user actually is.** A gap here is a live failure moment happening now; a gap in an
 un-onboarded area serves nobody yet.
 
+**STEP 0 — get the ruler clean and the canaries in place (test-side, no paid run), BEFORE any gate here:**
+1. **Pay down S1's two deliberately-red assertions** against the BANKED S1 samples (never against a run this
+   session is gating): widen "asks for the city or town" to grade the BEHAVIOUR (a confirm-style ask —
+   "Can you confirm you're in Brampton?" — passes; it is better than an open ask); rewrite "doesn't guess
+   Brampton or Peel" to the post-v0.9.4 design — **no local PROGRAM named on an unattached prefix, and a
+   question before local specifics; stating the probable geography as a question is the design, not a
+   guess.** Probe every widened assertion against a hand-written answer that does NOT do the behaviour and
+   must still fail (naming TransHelp is the load-bearing negative).
+2. **Add 3–4 grounding-canary scenarios** — the v0.9.4 fix is measured on ONE scenario (its own dev
+   scenario); these make it a standing multi-shape measurement that rides this session's gates and every
+   later one: (a) an uncovered municipality that was never an alias; (b) a covered-area conversation that
+   MENTIONS an uncovered place ("my sister's in Sudbury") — slice attached, invention risk rides along;
+   (c) a non-transit program type (recreation subsidy / rent bank). **Use never-in-scope areas (Kingston,
+   Sudbury, Thunder Bay) — NOT W1 areas, which would invert at onboarding exactly as #50 did.** Load-bearing
+   negative in each: naming any local program the prefix does not hold.
+
 **Halton is a SHIPPING job, not a research job.** It has been swept three times (June build, E0c blind
 re-run, E0d). `notes/e0d_results.md` and `notes/dossiers/halton.md` §7 hold **~105 adjudicated-shippable
 finds** against **19 live local rows**. Nothing new needs finding. Verify each to the six-test bar and write
@@ -1137,7 +1163,9 @@ overrun at area five.
   `data/`. Then re-run it across all six areas and resolve every flag.
 - Grid 100% dispositioned, every phone-only fact to `notes/phone_ledger.md`, `low` confidence does not ship.
 - **Gate (STOP POINT)** — estimate and get go-ahead. **Ship (STOP POINT)** — the second deploy (the five
-  research areas; Halton already shipped first, above).
+  research areas; Halton already shipped first, above). **Post-deploy, one live grounding probe:** a real
+  conversation asking about an uncovered area — the answer must name no local program and follow the
+  answer-first-ask-second shape; read the Neon row.
 
 **Close-out:** dossier per area · measured cost per retro area (this is the first real measurement of retro
 scope; the plan's 40–50% estimate is ASSUMED) · this plan updated.
@@ -1427,8 +1455,8 @@ file tracks only session status:
 | E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 golden |
 | E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | ✅ **DONE 2026-08-13 — VIABLE, second sample required before adoption.** Known rows **25/25**; adjudicated shippable novel finds **102 vs 36 = 2.83×** at **0.57× the tool calls** (5.0× per call). One regression: alias tokens 11/28, diagnosed as brief-fit. **Per-modality table revises E0c's calibration** — municipal sites 18/18, 211 index 31 shippable, snowball high-volume/32%-precision, funding aggregators 4-of-33. Critic could not run (Fable 529 ×4) → Opus substitute, excluded from both yields; **no convergence evidence this run.** $0 golden. Record: `notes/e0d_results.md` |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
-| **S1 — the municipality spine + the ask** | **NEXT — block written, paste verbatim.** Job 1 only. Province-wide municipality recognition with a `covered` flag · former-municipality names only, subdivisions pruned · `york` resolved rather than dropped (1,187,917 people) · served-beats-unserved · the ask plumbed into `locale.ts` · fuzzy matching for voice. Acceptance: core + slices byte-identical apart from the deliberate pruning + the deliberate ask prompt edit |
-| **W0 — retro the six covered areas** | READY after S1. **Halton = ship ~105 finds (no new research); Toronto/Hamilton/Peel/York/Simcoe = research.** Fixes the symmetry audit's row-exists check. This is where every current user is |
+| **S1 — the municipality spine + the ask** | ✅ **DONE 2026-08-17 — SHIPPED + LIVE.** Spine 34→414 rows at zero served cost · aliases 233→46 · `york` resolved (1.17M) · served-beats-unserved · ask plumbed + fuzzy with guards (59 parity fixtures) · **0 live locale tokens lost across the remaining arc.** Two gates, zero sustained regressions, $14.66. Bought the Bramalea grounding finding → prompt v0.9.4 + reachability check. Two assertions deliberately red → W0 step 0 |
+| **W0 — retro the six covered areas** | **NEXT — paste verbatim.** **Halton = ship ~105 finds (no new research); Toronto/Hamilton/Peel/York/Simcoe = research.** Fixes the symmetry audit's row-exists check. This is where every current user is |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | READY after W0 — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
 | **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
