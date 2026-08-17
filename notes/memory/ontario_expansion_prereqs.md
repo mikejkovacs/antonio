@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "VERDICT: full Ontario coverage (47 SSMs) IS achievable and per-turn cost stays flat. E0 SHIPPED the cross-area fix; E0b DERIVED the 47-area manifest + wave partition and MEASURED the collision risk. Spec: notes/spec_ontario_expansion_prereqs.md; ordering: notes/ontario_wave_manifest.md."
+description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 all DONE; S1 shipped the province-wide municipality spine and MEASURED zero live locale tokens lost across the whole remaining arc. Next: W0 (retro the six covered) then W1. Plan: notes/ontario_expansion_plan.md."
 metadata:
   node_type: memory
   type: project
@@ -163,3 +163,50 @@ committed: coverage grid (28 cells, machine-readable) + `audit_coverage_symmetry
 the six built areas today — the retro passes' seed list**), evidence-dossier template, `notes/phone_ledger.md`,
 `npm run gaps:areas` (Neon demand-by-area; found a Mount Forest / Wellington family in the live log). Runbook
 **v1.7**: dry-pass stopping rule, adversarial critic as Phase B2, coverage grid as Phase C2.
+
+
+## SESSION S1 ✅ DONE 2026-08-17 — the municipality spine (gate pending owner go-ahead)
+
+**Scope changed first: 47 areas → 12** (owner, 2026-08-14) = the six covered + Ottawa, Durham,
+Waterloo, London, Niagara, Windsor = **76.1% of Ontario**. Population per area falls off a cliff
+after W1. The north is out, which also removes the unorganized-territory problem structurally.
+
+**The spine: `data/geography_crosswalk.csv` 34 rows → 414 — every Ontario municipality — at ZERO
+served cost** (core and all six slices byte-identical when it landed). 380 rows carry
+`covered=false` and nothing but a name, designation, tier and upper tier. `covered` reads true only
+where a local tier exists TODAY; onboarding flips it. `service_area` stays EMPTY on a spine row —
+populating it would create phantom areas in `area_groups()`. Names are never typed:
+`scripts/build_municipality_spine.py` reads the committed MMAH snapshot and `validate_data.py`
+checks completeness in BOTH directions.
+
+**The alias prune: 233 → 46.** Keep a name only if the place was its own incorporated municipality.
+The rule turns on one distinction the research surfaced repeatedly: **a POLICE VILLAGE was not a
+municipality** — which is what drops Malton, Unionville, Oak Ridges, Hawkestone and Thornton
+despite their names. Per-name evidence: **`notes/former_municipality_prune.md`**. Measured cost is
+not zero — five Malton-class names go (Bramalea, Keswick, Malton, Aldershot, **King City**, the
+last flagged to the owner because bare "King" is 4 chars and excluded, so King City was that
+municipality's only everyday name). Relief valve empty at ship by design; the dropped names stay
+MEASURABLE via `scripts/fixtures/pruned_former_names.csv` + a DROPPED NAMES section in
+`npm run gaps:areas`, which is the only evidence base a re-admission decision can use.
+
+**R4 is now fully closed, better than E0b left it.** `york` → **York Region** by declared
+resolution (owner 2026-08-14) — 1,173,334 people getting their own region's name back — and
+**served-beats-unserved** (a token claimed by one covered and one uncovered area goes to the
+covered one) closes E0b's Hamilton collision before W4 could reach it. **MEASURED: 0 of 144 live
+tokens are lost across the entire remaining arc** (`measure_locale_collisions.py` gained a 12-area
+IN-SCOPE arm and now separates declared-resolved from actually-lost). Exclusion diff: covered
+tokens 288 → 144, 146 removed, 2 added (`york`, `clearview`), 0 moved, ambiguous 3 → 0, **zero
+newly-ambiguous tokens to disposition**.
+
+**The ask shipped.** `web/lib/locale.ts` returns `{areas, signal}`: recognised-but-unserved,
+ambiguous-between-named-places, or a probable speech-to-text mangling. The signal rides in the
+MESSAGE STREAM (appended to the last user message), never the cached prefix — cascade invariant.
+Fuzzy matching PROPOSES and only attaches at 0.92 with the runner-up 0.08 behind, **plus a
+place-position guard the negative fixtures forced**: "the waiting list is the barrier" scores 0.86
+against Barrie, a better near-miss than "Missisaga" at 0.82 — no threshold separates them, because
+the difference is grammatical position, not spelling.
+
+**W1 must know: AJAX IS FOUR CHARACTERS.** `MIN_BARE_ALIAS_CHARS` drops bare "ajax" even once
+Durham is covered (126,666 people reachable only as "Town of Ajax"). Fix it with a declared
+exemption at onboarding — **not** by changing the constant, which would re-admit bare
+king/tiny/tay/essa as a side effect and needs its own gate.
