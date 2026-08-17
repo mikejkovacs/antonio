@@ -49,6 +49,14 @@ python3 scripts/check_shard_reconstruction.py
 # and fails if any of them slips through. ~0.6s; it runs every time for a reason.
 python3 scripts/test_shard_reconstruction_negatives.py
 
+# The same argument, one layer up: the grounding ASSERTIONS have to keep biting too. W0
+# widened one of scenario 51's checks and replaced another, and added four grounding
+# canaries (53-56). Widening is how a failure gets laundered into a pass, so every widened
+# or new check is probed against a hand-written answer that does not do the behaviour and
+# must still fail — plus the pre-v0.9.4 banked answer that named TransHelp, which is the
+# load-bearing real negative. Also proves each canary is SATISFIABLE by a correct answer.
+python3 scripts/test_grounding_assertion_negatives.py
+
 # Prompt-version sidecar for the turn log. The version changelog lives ABOVE the
 # served sentinel in alpha_system_prompt.md, so it is deliberately not in the
 # artifact the model sees — which meant web/lib/context.ts had nothing real to

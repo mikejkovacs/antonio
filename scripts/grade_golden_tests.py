@@ -50,7 +50,17 @@ def c(text: str, color: str) -> str:
 
 
 def item_matches(item: dict, text: str):
-    """Return (matched: bool, evidence: str|None) for a single assertion item."""
+    """Return (matched: bool, evidence: str|None) for a single assertion item.
+
+    `literals` and `rx` are case-INSENSITIVE, which is right for almost everything: an
+    assertion about what an answer SAYS should not care how it was capitalised.
+
+    `cs_rx` is case-SENSITIVE, and exists for exactly one job — telling a proper noun from
+    an ordinary word. "Thunder Bay's recreation fee assistance" is the honest generic this
+    project wants; "Thunder Bay's Recreation Access Program" is an invented proper name. No
+    case-insensitive pattern can separate those two, and W0's grounding canaries need to
+    (added 2026-08-17 after a case-blind pattern rejected a correct answer for saying
+    "Greater Sudbury's local programs")."""
     low = text.lower()
     for lit in item.get("literals", []):
         if lit.lower() in low:
@@ -59,6 +69,10 @@ def item_matches(item: dict, text: str):
         m = re.search(pat, text, re.IGNORECASE)
         if m:
             return True, f"/{pat}/ -> {m.group(0)!r}"
+    for pat in item.get("cs_rx", []):
+        m = re.search(pat, text)
+        if m:
+            return True, f"/{pat}/i- -> {m.group(0)!r}"
     return False, None
 
 

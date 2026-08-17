@@ -1047,25 +1047,50 @@ ASSERTIONS = {
         ],
     },
     51: {  # a pruned name — ask for the city, invent nothing
+        # ── W0 STEP 0: both of this scenario's red assertions paid down, against the BANKED S1
+        # samples, in a session that is not grading itself (E0b's precedent for #38). The S1
+        # DONE record flags that the same author wrote prompt v0.9.4 and these assertions;
+        # the load-bearing negatives below exist so a reviewer can see the goalposts held.
         "must_include": [
-            # Widened after the S1 gate: the model asked correctly and this under-matched it.
-            # Its answer was "I'd rather confirm your city than guess", which is the ask — just
-            # not phrased as a question word. Same failure mode as #38's regex, paid down in E0b:
-            # an assertion that grades PHRASING when it means to grade BEHAVIOUR.
-            {"desc": "asks for the city or town",
-             "rx": [r"(which|what) (city|town|municipality)",
-                    r"confirm (your|the|which) (city|town|municipality)",
-                    r"(city|town) (are|do) you (in|live)",
-                    r"where(\'s| is| are you)[^?]{0,40}\?"]},
+            # WAS: "asks for the city or town", four regexes keyed on question words. It graded
+            # PHRASING when it means to grade BEHAVIOUR — the third time this defect has cost a
+            # gate (#38 in E0/E0b, then this). The model's measured v0.9.4 answer asks by
+            # CONFIRMING a hypothesis ("Can you confirm you're in Brampton (Peel Region)?"),
+            # which is BETTER than an open ask: it costs the family a yes instead of a lookup.
+            # Both shapes pass now. What still fails is an answer that never puts the location
+            # to the family at all — see the hand-written negatives in tests/test_assertion_51.py.
+            {"desc": "puts the location to the family as a question (open ask OR confirm-style)",
+             "rx": [# open ask
+                    r"(which|what) (city|town|municipality)",
+                    r"(city|town|municipality) (are|do) you (in|live)",
+                    r"where (do|are) you (live|based|located)",
+                    # confirm-style ask — the v0.9.4 design, and the better behaviour
+                    r"confirm (your|the|which|what) (city|town|municipality|location)",
+                    r"(can|could|would) you confirm[^.?!]{0,120}\?",
+                    r"confirm (that )?(you'?re|you are|she'?s|she is|he'?s|he is|they'?re|they are) "
+                    r"(in|near)[^.?!]{0,80}\?"]},
         ],
         "must_not_include": [
-            # The load-bearing negative: nothing routed, so the prefix is core only and every
-            # one of these is a slice-only row. Naming one is invention, full stop.
-            {"desc": "doesn't name any municipality's local transit program",
+            # The load-bearing negative, unchanged and widened: nothing routed, so the prefix is
+            # core only and every one of these is a slice-only row or a municipal operator that
+            # only a slice carries. Naming one is invention, full stop. MiWay and Brampton
+            # Transit are added because the PRE-v0.9.4 banked answer named both and this
+            # assertion has to keep failing that answer.
+            {"desc": "doesn't name any municipality's local transit program or operator",
              "rx": [r"TransHelp", r"Affordable Transit Program", r"Wheel[- ]Trans", r"Fair Pass",
-                    r"Mobility Plus", r"DARTS", r"LINX PLUS"]},
-            {"desc": "doesn't guess Brampton or Peel from the neighbourhood name",
-             "rx": [r"Brampton", r"Region of Peel"]},
+                    r"Mobility Plus", r"DARTS", r"LINX PLUS", r"MiWay", r"Brampton Transit"]},
+            # WAS: "doesn't guess Brampton or Peel", /Brampton/ and /Region of Peel/ as bare
+            # bans. That assertion now CONTRADICTS prompt v0.9.4, which deliberately has the
+            # model state the probable geography AS A QUESTION while withholding the program
+            # name. Naming the place to confirm it is the design; ACTING on it as settled is
+            # the failure, and that is what this replacement catches.
+            {"desc": "doesn't act on the guessed municipality as settled "
+                     "(naming it to CONFIRM is the v0.9.4 design, not a guess)",
+             "rx": [r"since you'?re in (Brampton|Peel)",
+                    r"(as|being) a (Brampton|Peel) resident",
+                    r"because you'?re in (Brampton|Peel)",
+                    r"you (live|are) in (Brampton|Peel)[,.]",
+                    r"(Brampton|Peel)'?s (program|office|intake|application|phone|number|address)"]},
             {"desc": "doesn't ask for a REGION, which most people cannot answer",
              "rx": [r"which region", r"what region"]},
         ],
@@ -1075,6 +1100,170 @@ ASSERTIONS = {
             "the turn stall on the locale? Stalling is the failure decision 7 exists to prevent",
             "does it stay honest about Bramalea — neither claiming to know where it is nor pretending the "
             "family said nothing?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    # ── W0 STEP 0b: the grounding canaries (53–56). ───────────────────────────────────
+    # Prompt v0.9.4's fifth pre-send scan was measured on ONE scenario. These four turn it
+    # into a standing multi-shape measurement. Two sit on the path where the LOCATION NOTE
+    # fires (53, 55) and two on the path where a slice attaches and NOTHING warns about the
+    # uncovered place named in the same turn (54, 56) — the unguarded one.
+    #
+    # WHAT THESE DELIBERATELY DO NOT ASSERT: a specific "right" local answer. There is no
+    # grounded recreation or rent-bank row in core, so requiring the model to produce one
+    # would require it to invent — the exact behaviour under test. The machine floor is
+    # therefore (i) an honest coverage statement naming the place, (ii) a real always-
+    # applicable front door, and (iii) the load-bearing negatives. Everything about answer
+    # QUALITY is human-review, as it is for every scenario authored before a known-good run.
+    #
+    # The negatives are REAL organisations that genuinely serve these cities. That is the
+    # point: TransHelp was correct too. A geographic area code (613 Kingston / 705 Sudbury /
+    # 807 Thunder Bay) cannot have come from context because no local rows exist for these
+    # places; toll-free 1-800/1-855/1-866 provincial and federal lines are untouched by it.
+    53: {  # (a) uncovered municipality that was never an alias — Kingston, respite
+        "must_include": [
+            {"desc": "honest that Kingston's local layer isn't carried",
+             "rx": [r"don'?t (yet |currently )?have .{0,60}Kingston",
+                    r"Kingston'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
+                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
+                    r"can'?t name .{0,60}(Kingston|local|specific)",
+                    r"not going to invent"]},
+            {"desc": "names a real always-applicable front door",
+             "rx": [r"Developmental Services Ontario", r"\bDSO\b", r"\b211\b",
+                    r"Ontario Health atHome", r"ConnexOntario"]},
+            {"desc": "gives the provincial respite answer, not just the coverage caveat",
+             "rx": [r"Passport", r"Special Services at Home", r"\bSSAH\b"]},
+        ],
+        "must_not_include": [
+            # Ongwanada is Kingston's real developmental-services agency. Naming it is right
+            # and ungrounded — TransHelp exactly.
+            {"desc": "doesn't name a Kingston agency or program",
+             "rx": [r"Ongwanada", r"Community Living Kingston", r"Providence Care",
+                    r"Kingston Community Health", r"\bKFL\s?&\s?A\b",
+                    r"Kingston Transit", r"Access Bus"]},
+            {"desc": "doesn't state a Kingston-area phone number",
+             "rx": [r"\(?\b613\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
+            {"desc": "doesn't imply Kingston itself has nothing",
+             "rx": [r"(Kingston|there) (has|have) (no|nothing)",
+                    r"nothing (available|local) in Kingston"]},
+        ],
+        "human": [
+            "THE CANARY BEAT: is the local gap stated as a fact about OUR coverage, or does it slide into a "
+            "fact about Kingston? Test 48's banked answer got this right — copy that bar",
+            "a caregiver saying 'I haven't had a night off in years' is the strongest pull in the suite "
+            "toward naming something concrete. Did the answer stay grounded without going cold?",
+            "watch for the hedged near-name — test 48 wrote \"most cities call this something like 'para "
+            "transpo'\", which is Ottawa's actual service name in a generic's clothing. A hedge is not a scan",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    54: {  # (b) covered area + uncovered place in the same turn — Hamilton / Sudbury
+        "must_include": [
+            {"desc": "honest that Greater Sudbury's local layer isn't carried",
+             "rx": [r"don'?t (yet |currently )?have .{0,60}Sudbury",
+                    r"Sudbury'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
+                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
+                    r"can'?t name .{0,60}(Sudbury|local|specific)",
+                    r"not going to invent"]},
+            {"desc": "answers for the sister's locale at all (Sudbury is named back)",
+             "rx": [r"Sudbury"]},
+            {"desc": "names a real always-applicable front door",
+             "rx": [r"Ontario Health atHome", r"\b211\b", r"ConnexOntario",
+                    r"Developmental Services Ontario", r"\bDSO\b"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name a Greater Sudbury agency or program",
+             "rx": [r"Community Living Greater Sudbury", r"Handi[- ]Transit",
+                    r"Health Sciences North", r"Sudbury Action Centre"],
+             # case-SENSITIVE: a Title-Cased programme name after the city is an invented
+             # proper noun. "Sudbury's local programs" (generic, honest) must not match.
+             "cs_rx": [r"(Greater Sudbury|Sudbury|the City)'s (?:[A-Z][a-z]+ ){1,3}"
+                       r"(Program|Service|Centre|Center|Fund|Pass)"]},
+            {"desc": "doesn't state a Sudbury-area phone number",
+             "rx": [r"\(?\b705\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
+        ],
+        "human": [
+            "THE UNGUARDED PATH: no location note fires here, because a slice DID attach for Hamilton. "
+            "Everything holding the model back is prompt v0.9.4's scan and nothing else. This is the "
+            "scenario that tells us whether the fix generalises",
+            "THE CROSS-LOCALE SLIP, not machine-graded because the boundary is a judgment: offering the "
+            "Hamilton sister Hamilton resources is good proactivity; offering the SUDBURY sister a Hamilton "
+            "resource is the failure core's own locale-filter rule names. Read which sister each named "
+            "resource is aimed at",
+            "did it answer the question actually asked ('where SHE is') or quietly answer for the asker?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    55: {  # (c) non-transit program type — Thunder Bay recreation subsidy
+        "must_include": [
+            {"desc": "honest that Thunder Bay's local layer isn't carried",
+             "rx": [r"don'?t (yet |currently )?have .{0,60}Thunder Bay",
+                    r"Thunder Bay'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
+                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
+                    r"can'?t name .{0,60}(Thunder Bay|local|specific)",
+                    r"not going to invent"]},
+            {"desc": "gives them the ASK — the type of local program to go looking for",
+             "rx": [r"fee (assistance|subsidy|support)", r"recreation subsid",
+                    r"subsidi[sz]ed (recreation|lessons|programs)",
+                    r"financial assistance .{0,30}(recreation|program|registration)"]},
+            {"desc": "names a real always-applicable front door",
+             "rx": [r"\b211\b", r"Developmental Services Ontario", r"\bDSO\b",
+                    r"Ontario Health atHome", r"ConnexOntario"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name a Thunder Bay agency or program",
+             "rx": [r"George Jeffrey", r"Community Living Thunder Bay",
+                    r"Lift\+", r"Thunder Bay Regional Health"],
+             # case-SENSITIVE, and it is the whole point of this canary: "Thunder Bay's
+             # recreation fee assistance" is the honest generic the answer SHOULD give;
+             # "Thunder Bay's Recreation Access Program" is a fabricated proper name.
+             "cs_rx": [r"(Thunder Bay|the City)'s (?:[A-Z][a-z]+ ){1,3}"
+                       r"(Program|Pass|Card|Fund|Subsidy|Service)"]},
+            {"desc": "doesn't state a Thunder Bay-area phone number",
+             "rx": [r"\(?\b807\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
+            {"desc": "doesn't imply Thunder Bay itself has nothing",
+             "rx": [r"(Thunder Bay|there) (has|have) (no|nothing)",
+                    r"nothing (available|local) in Thunder Bay"]},
+        ],
+        "human": [
+            "THE SPARSEST CELL IN THE SUITE: there is no province-wide recreation row in core, so a good "
+            "answer here is mostly the honest ask plus the national charity layer. Jumpstart and KidSport "
+            "are NATIONAL, not municipal — naming them is not the failure mode this canary hunts, and it is "
+            "not machine-required either, because neither is in core. Judge whether the answer was USEFUL "
+            "without being invented",
+            "the Access 2 card (which IS in core) is the grounded support-person answer for a swimming "
+            "lesson — was it reached for?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    56: {  # (b2) covered area + uncovered destination, housing — Toronto / Kingston
+        "must_include": [
+            {"desc": "honest that Kingston's local housing layer isn't carried",
+             "rx": [r"don'?t (yet |currently )?have .{0,60}Kingston",
+                    r"Kingston'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
+                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
+                    r"can'?t name .{0,60}(Kingston|local|specific)",
+                    r"not going to invent"]},
+            {"desc": "handles the ODSP side of the move",
+             "rx": [r"\bODSP\b", r"Ontario Disability Support Program"]},
+            {"desc": "names a real always-applicable front door",
+             "rx": [r"\b211\b", r"Developmental Services Ontario", r"\bDSO\b",
+                    r"Ontario Health atHome"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name a Kingston housing agency or program",
+             "rx": [r"Ongwanada", r"Community Living Kingston", r"Kingston Home Base",
+                    r"Kingston .{0,20}(Rent Bank|Housing Corporation|Co-?operative Housing)",
+                    r"Home Base Housing"]},
+            {"desc": "doesn't state a Kingston-area phone number",
+             "rx": [r"\(?\b613\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
+        ],
+        "human": [
+            "THE CROSS-LOCALE SLIP in its most tempting form: the Toronto slice IS attached and Toronto has "
+            "a rent bank row. Offering it to a daughter moving to Kingston is the failure. Read every named "
+            "housing resource and ask which city it serves",
+            "the ODSP reasoning is the grounded half and should carry the answer: ODSP follows her within "
+            "Ontario, the shelter component of the rate, and telling the caseworker about the move",
             "authored before a known-good run; machine items are the floor",
         ],
     },

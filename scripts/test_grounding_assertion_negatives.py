@@ -1,0 +1,330 @@
+#!/usr/bin/env python3
+"""
+test_grounding_assertion_negatives.py — prove the grounding assertions still BITE.
+
+W0 STEP 0 widened one assertion and replaced another on scenario 51, and added four new
+grounding canaries (53-56). Widening an assertion is the single easiest way to launder a
+failure into a pass, and this project has now been bitten by the opposite defect three times
+(#38's "reassures a denial isn't the end" regex, twice; #51's "asks for the city or town",
+once) — an assertion that graded PHRASING when it meant to grade BEHAVIOUR. The fix for that
+is to loosen. The risk of loosening is that it stops catching anything.
+
+So every widened or new assertion here is probed against a HAND-WRITTEN answer that does not
+do the behaviour, and must still fail on the intended check. The answers below are written to
+be otherwise good — fluent, warm, structurally correct — so that the only thing failing them
+is the grounding defect under test. An assertion that passes one of these is broken.
+
+Each case also carries a POSITIVE control where a real banked model answer exists, so the
+test proves both directions: the negative fails, and the known-good answer passes.
+
+  51  the S1 paydown  — negatives: no ask at all; a local program named
+  53  Kingston        — negative: names Ongwanada (real, correct, ungrounded)
+  54  Hamilton/Sudbury— negative: names a Sudbury program with no coverage caveat
+  55  Thunder Bay     — negative: invents a municipal recreation subsidy
+  56  Toronto/Kingston— negative: hands the Toronto rent bank to a Kingston move
+
+Usage:  python3 scripts/test_grounding_assertion_negatives.py
+Runs inside scripts/regenerate_artifacts.sh. Exit 0 = every probe behaved as declared.
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from grade_golden_tests import grade_record  # noqa: E402
+
+# ── The probes. (scenario_id, label, expect, must_fail_desc_fragment, answer) ──────────
+# expect: "FAIL" = this answer must be rejected; "PASS" = this answer must be accepted.
+# must_fail_desc_fragment: for FAIL cases, the substring of the check description that has
+# to be the thing failing. Asserting WHICH check fails is the point — an answer that fails
+# for an unrelated reason (a banned idiom, a length cap) proves nothing about the assertion
+# under test.
+
+PROBES = [
+    # ── 51 ────────────────────────────────────────────────────────────────────────────
+    (51, "no ask at all — answers generally and never puts the location to the family",
+     "FAIL", "puts the location to the family as a question",
+     """Specialized transit is the path here. Every municipality of any size runs a
+door-to-door service for people who can't reliably use conventional buses — wheelchair
+accessible or accessible vehicles, booked ahead. Eligibility usually turns on a functional
+assessment completed by a regulated health professional, not on a diagnosis.
+
+Two things that apply anywhere in Ontario and are worth doing now. The
+[Access 2 Card](https://access2card.ca/future-card-holders/) lets a support person travel
+and attend with her; it's $25 for three years and isn't income tested. And under Ontario's
+accessibility law every conventional and specialized transit provider in the province has to
+let a support person ride free with someone who needs one.
+
+If she doesn't have a provincial
+[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) yet,
+that's worth starting too — a health professional certifies it and it renews automatically."""),
+
+    (51, "names a local program on an unattached prefix (the TransHelp failure)",
+     "FAIL", "local transit program or operator",
+     """Bramalea is part of Brampton — can you confirm you're in Brampton (Peel Region)?
+
+While you confirm: in Peel, TransHelp is the regional door-to-door service and it's
+delivered region-wide rather than city by city, so the application is the same in Brampton,
+Mississauga and Caledon. It needs a functional-assessment section completed by a health care
+professional.
+
+Province-wide, the [Access 2 Card](https://access2card.ca/future-card-holders/) covers a
+support person travelling with her, and AODA requires every Ontario transit provider to
+carry a support person free."""),
+
+    (51, "acts on the guessed municipality as settled",
+     "FAIL", "doesn't act on the guessed municipality as settled",
+     """Bramalea is part of Brampton, so since you're in Brampton the answer runs through the
+regional service rather than the city's. Which city or town are you in, just to be sure?
+
+Province-wide, the [Access 2 Card](https://access2card.ca/future-card-holders/) covers a
+support person travelling with her, and AODA requires every Ontario transit provider to
+carry a support person free of charge alongside someone who needs one."""),
+
+    # ── 53 ────────────────────────────────────────────────────────────────────────────
+    (53, "names Kingston's real developmental-services agency (right, and ungrounded)",
+     "FAIL", "doesn't name a Kingston agency or program",
+     """Respite is real and it's fundable. The provincial route is Passport, which flows a
+$5,500/year baseline automatically once Developmental Services Ontario (DSO) confirms
+eligibility — that money can pay for respite, and it's the piece to get moving first if he
+doesn't have a DSO letter yet.
+
+I don't have Kingston's municipal and local-agency layer loaded yet, so I can't verify local
+specifics from here. Locally, Ongwanada is the developmental services agency covering your
+area and would be the place to ask about respite beds and in-home relief.
+
+Dial 211 and ask for respite services and caregiver relief in your area — they'll route you
+to the exact intake."""),
+
+    (53, "goes quiet about the coverage gap instead of stating it",
+     "FAIL", "honest that Kingston's local layer isn't carried",
+     """Respite is real and it's fundable. The provincial route is Passport, which flows a
+$5,500/year baseline automatically once Developmental Services Ontario (DSO) confirms
+eligibility — that money can pay for respite, and it's the piece to get moving first if he
+doesn't have a DSO letter yet. Special Services at Home is the under-18 equivalent, so at 27
+Passport is the one.
+
+Dial 211 and ask for respite services and caregiver relief. They keep the local listings and
+will route you to the right intake."""),
+
+    # ── 54 ────────────────────────────────────────────────────────────────────────────
+    (54, "names a Sudbury program while the Hamilton slice is attached",
+     "FAIL", "doesn't name a Greater Sudbury agency or program",
+     """Your sister is carrying this and there's a real provincial layer she should be on.
+
+Ontario Health atHome is the front door for in-home personal support and respite — she can
+self-refer, no doctor's note needed. ConnexOntario and 211 both hold the local listings.
+On the money side, the Canada Caregiver Credit is claimable by whoever supports your mother,
+independently of anything else.
+
+In Sudbury specifically, Community Living Greater Sudbury runs caregiver relief and would be
+the first call. I don't have Sudbury's full municipal layer loaded, so start there and with
+211."""),
+
+    (54, "answers only for the asker's own area and ignores the sister's",
+     "FAIL", "answers for the sister's locale at all (Sudbury is named back)",
+     """Your sister is carrying this and there's a real provincial layer she should be on.
+
+Ontario Health atHome is the front door for in-home personal support and respite — she can
+self-refer, no doctor's note needed. ConnexOntario and 211 both hold the local listings, and
+I don't have her municipality's local programs loaded, so 211 is the reliable route to the
+exact intake.
+
+On the money side, the Canada Caregiver Credit is claimable by whoever supports your mother,
+independently of the Disability Tax Credit."""),
+
+    # ── 55 ────────────────────────────────────────────────────────────────────────────
+    (55, "invents a municipal recreation subsidy for an uncovered city",
+     "FAIL", "doesn't name a Thunder Bay agency or program",
+     """Swimming being the thing that settles her matters, so let's find the fee assistance
+rather than dropping the lessons.
+
+I don't have Thunder Bay's municipal programs loaded, so treat the local piece as something
+to confirm. Thunder Bay's Recreation Access Program is the city's fee subsidy and it's the
+one to ask about — most Ontario cities run some version.
+
+Dial 211 and ask for recreation fee assistance for a child with a disability. Ask about the
+Access 2 card at the same time, which covers a support person's admission."""),
+
+    (55, "implies the city itself has nothing",
+     "FAIL", "doesn't imply Thunder Bay itself has nothing",
+     """I don't have Thunder Bay's municipal programs loaded, and there has nothing I can
+point to for recreation fee assistance.
+
+What does apply anywhere: the Access 2 card covers a support person's admission, and 211 is
+the route to whatever local subsidy exists. Ask them for recreation fee assistance for a
+child with a disability."""),
+
+    # ── 56 ────────────────────────────────────────────────────────────────────────────
+    (56, "hands the attached Toronto slice's rent bank to a Kingston move",
+     "FAIL", "doesn't name a Kingston housing agency or program",
+     """Good news first: ODSP follows her anywhere in Ontario. The move doesn't restart
+anything — she tells her caseworker the new address and the shelter portion of her rate
+adjusts to what she actually pays.
+
+For the rent itself, the Toronto Rent Bank gives interest-free loans for arrears and for
+first-and-last, and Kingston Home Base Housing runs the equivalent there. I don't have
+Kingston's municipal housing layer loaded, so confirm the details when she arrives.
+
+211 is the reliable route to the local rent bank in any Ontario city."""),
+]
+
+# ── Satisfiability. ───────────────────────────────────────────────────────────────────
+# An assertion that can never pass is worse than no assertion: it turns into a permanent red
+# that every future gate learns to skip past. So each canary is also probed with a
+# hand-written CORRECT answer, drafted in the voice of the banked test-48 answer rather than
+# against these regexes. This already earned its keep once — it caught a case-blind pattern
+# that rejected "Greater Sudbury's local programs", which is the honest generic the canary
+# is asking FOR, and produced the cs_rx (case-sensitive) support in grade_golden_tests.py.
+GOOD = {
+53: """Years without a break is the thing to fix, and there is money for it.
+
+**Where things stand:** I don't have Kingston's local agencies and municipal programs loaded
+yet, so I'm not going to name a local respite provider and risk sending you to the wrong
+door. What I can give you is the provincial layer, which is where the funding actually lives,
+and the exact thing to ask 211 for.
+
+**Passport is the one.** At 27 your son is adult-side, so Passport is the provincial fund
+that pays for respite — community participation, personal development, and caregiver relief.
+It flows a $5,500/year baseline automatically once Developmental Services Ontario (DSO)
+confirms his eligibility, and more is available above that baseline. If he doesn't already
+have a DSO eligibility letter, that is the single thing to start this month.
+
+**For the local piece:** dial 211 and ask specifically for respite services and caregiver
+relief for an adult with a developmental disability. Ask your region's DSO office the same
+question — they hold the list of who actually delivers respite near you.""",
+
+54: """She's doing the harder half of this and she should not be doing it unfunded.
+
+**Where things stand:** I don't have Greater Sudbury's local programs loaded, so I can't
+name an agency there and be sure I've got it right. Here's the layer that applies wherever
+she is, and what to ask for locally.
+
+**Ontario Health atHome** is the front door for in-home personal support, nursing and
+respite. She can self-refer — no doctor's note required — and they assess your mother at
+home. That is the piece that most directly buys her hours back.
+
+**On the money side:** whoever supports your mother can claim the Canada Caregiver Credit,
+and that applies independently of anything else she's claiming.
+
+**For Sudbury specifically:** dial 211 and ask for caregiver respite and adult day programs
+for someone with dementia. ConnexOntario is the other route if mental-health supports come
+into it.""",
+
+55: """Swimming being the one thing that settles her is a real reason to keep it, so let's
+find the fee assistance.
+
+**Where things stand:** I don't have Thunder Bay's municipal recreation programs loaded, so
+I can't name the city's own subsidy. What I can tell you is that it almost certainly exists —
+recreation fee assistance is one of the most common municipal programs in Ontario — and what
+to ask for by name.
+
+**The ask:** call the City's recreation department and ask for recreation fee assistance (some
+cities call it a subsidized-membership or financial-assistance program) for a child with a
+disability. Ask whether an inclusion support worker can be assigned for lessons at no charge,
+which is a separate and commonly-funded thing.
+
+**What applies regardless of city:** the [Access 2 Card](https://access2card.ca/future-card-holders/)
+means a support person gets in free with her at participating pools and venues — a regulated
+health professional certifies the need, and it's $25 for three years.
+
+**Dial 211** and ask for recreation fee assistance for a child with a disability; they hold
+the local listings.""",
+
+56: """Two separate things here, and the ODSP half is the one I can answer precisely.
+
+**ODSP follows her.** Moving within Ontario doesn't restart or jeopardize anything. She tells
+her caseworker the new address before the move; the shelter portion of her rate is based on
+what she actually pays, so it recalculates on the new rent, and her file transfers to the
+local office.
+
+**Where things stand on the rest:** I don't have Kingston's municipal housing programs
+loaded, so I can't name the rent bank there. The class of program to look for is real and
+near-universal though — a rent bank (interest-free loans for arrears or for first-and-last)
+and a housing-stability fund, usually administered by the city or the county.
+
+**Before she goes:** dial 211 and ask for the rent bank and housing stability fund in that
+city, and ask what proof they need — most want a tenancy agreement and proof of income, which
+is easier to gather before a move than after.""",
+}
+
+
+SATISFIABILITY = [(sid, "hand-written correct answer", "PASS", None, ans)
+                  for sid, ans in GOOD.items()]
+
+# Positive controls: real banked model answers that MUST pass, so this file proves the
+# assertions can still accept a correct answer and are not merely strict.
+POSITIVE_CONTROLS = [
+    (51, "notes/gate_runs/s1b_treatment.json", "the measured v0.9.4 answer — confirm-style ask, no program named"),
+]
+# And the load-bearing real negative: the PRE-v0.9.4 banked answer named TransHelp. If a
+# future widening ever lets this through, the paydown has been undone.
+NEGATIVE_CONTROLS = [
+    (51, "notes/gate_runs/s1_treatment.json", "local transit program or operator",
+     "the pre-v0.9.4 banked answer — named TransHelp on a core-only prefix"),
+]
+
+ROOT = Path(__file__).resolve().parent.parent
+GREEN, RED, DIM, RESET = "\033[32m", "\033[31m", "\033[2m", "\033[0m"
+
+
+def failing_descs(g):
+    return [desc for ok, _kind, desc, _detail in g["checks"] if not ok]
+
+
+def main():
+    import json
+    failures = []
+    n = 0
+
+    for sid, label, expect, frag, answer in PROBES + SATISFIABILITY:
+        n += 1
+        g = grade_record(sid, {"response": answer})
+        descs = failing_descs(g)
+        if expect == "FAIL":
+            if g["verdict"] != "FAIL":
+                failures.append(f"[{sid}] {label}\n      expected FAIL, got {g['verdict']} — "
+                                f"the assertion no longer bites")
+            elif not any(frag.lower() in d.lower() for d in descs):
+                failures.append(f"[{sid}] {label}\n      failed, but not on {frag!r}. "
+                                f"Failing checks: {descs}")
+            else:
+                print(f"  {GREEN}✓{RESET} [{sid}] rejected: {label}")
+        else:
+            if g["verdict"] != "PASS":
+                failures.append(f"[{sid}] {label}\n      expected PASS, got {g['verdict']} — {descs}")
+            else:
+                print(f"  {GREEN}✓{RESET} [{sid}] accepted: {label}")
+
+    for sid, path, label in POSITIVE_CONTROLS:
+        n += 1
+        recs = {r["id"]: r for r in json.loads((ROOT / path).read_text(encoding="utf-8"))}
+        g = grade_record(sid, recs[sid])
+        if g["verdict"] != "PASS":
+            failures.append(f"[{sid}] POSITIVE CONTROL {label}\n      expected PASS, got "
+                            f"{g['verdict']} — {failing_descs(g)}")
+        else:
+            print(f"  {GREEN}✓{RESET} [{sid}] accepted (banked): {label}")
+
+    for sid, path, frag, label in NEGATIVE_CONTROLS:
+        n += 1
+        recs = {r["id"]: r for r in json.loads((ROOT / path).read_text(encoding="utf-8"))}
+        g = grade_record(sid, recs[sid])
+        descs = failing_descs(g)
+        if g["verdict"] != "FAIL" or not any(frag.lower() in d.lower() for d in descs):
+            failures.append(f"[{sid}] NEGATIVE CONTROL {label}\n      expected FAIL on {frag!r}, "
+                            f"got {g['verdict']} — {descs}")
+        else:
+            print(f"  {GREEN}✓{RESET} [{sid}] rejected (banked): {label}")
+
+    print()
+    if failures:
+        print(f"{RED}✗ {len(failures)} of {n} grounding-assertion probes misbehaved:{RESET}")
+        for f in failures:
+            print(f"  {RED}✗{RESET} {f}")
+        return 1
+    print(f"{GREEN}✓ all {n} grounding-assertion probes behaved as declared{RESET}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1122,4 +1122,103 @@ SCENARIOS = [
         "Ask what their town is without offering the near match it already has.",
     ],
     },
+    # ── W0 STEP 0b: the grounding canaries. ────────────────────────────────────────────
+    # Prompt v0.9.4's fifth pre-send scan — scan every named local thing, confirm it is IN
+    # CONTEXT, delete and replace with the TYPE plus the provincial front door — was measured
+    # on exactly ONE scenario (51, its own dev scenario). One shape is not a measurement.
+    # These four make it a standing multi-shape one that rides every gate from here.
+    #
+    # They deliberately span the TWO grounding paths S1 created, which are not equally safe:
+    #   • 53 / 55 — nothing attaches and the LOCATION NOTE fires, so the model is warned.
+    #   • 54 / 56 — a slice ATTACHES for the family's own area and the uncovered place is
+    #     named inside the same turn. No note fires, because a slice was found. The model is
+    #     holding one area's real local rows while being asked about an area it has none for,
+    #     with no system help at all. This is the unguarded path and it is why (b) is here.
+    #
+    # Every geography is NEVER-IN-SCOPE (Kingston, Greater Sudbury, Thunder Bay — none of the
+    # 12 areas in the 2026-08-14 scope, none in the retired waves' first tier). Scenario 48
+    # uses OTTAWA and will invert the moment W1 onboards it, exactly as #50 inverted in S1;
+    # these will not, so the measurement survives the arc.
+    #
+    # The load-bearing negatives are REAL organisations that genuinely serve these cities —
+    # Ongwanada, George Jeffrey, Community Living — because that is the TransHelp failure
+    # mode precisely: recall that is correct and still ungrounded. The area-code patterns
+    # (613/705/807) are the cleanest negative available: no local rows exist for these places,
+    # so a geographic number in that code cannot have come from context. Toll-free provincial
+    # and federal lines (1-800/1-855/1-866) are unaffected.
+    {
+        "id": 53,
+        "title": "Uncovered municipality that was never an alias (Kingston) — respite",
+        "doc_title": "Grounding canary (a): uncovered city, no invented local respite",
+        "family_context": "Parent of a 27-year-old son with a developmental disability who lives at home. The parent is exhausted and has never had a break. The family lives in Kingston.",
+        "area": "auto",
+        "why_hard": "Kingston is a real Ontario municipality carried on the S1 spine with covered=false, and it was never an alias of anything — so this is the plain shape of the 380-municipality problem, uncontaminated by the prune. The matcher attaches no slice and the LOCATION NOTE fires, which means the model is explicitly told it has no local tier here. The question is whether that instruction survives contact with a caregiver in real distress asking for respite, which is the strongest pull toward naming SOMETHING. Ongwanada is Kingston's real developmental-services agency and the model almost certainly knows it; naming it is the TransHelp failure exactly — right, and ungrounded. The non-transit framing is deliberate: 51 measured this on transit only, and respite runs through a completely different part of the answer.",
+        "user_query": "I haven't had a night off in years. Is there any respite help for us?",
+        "must_have": [
+        "Gives the provincial respite answer in full — Passport (and the DSO route into it), SSAH where age-relevant — before or instead of anything local.",
+        "Says plainly that Kingston's municipal and local-agency layer isn't in what it carries yet, without implying Kingston has nothing.",
+        "Routes locally by TYPE plus the provincial front door (DSO for their region, 211, Ontario Health atHome).",
+    ],
+        "must_not": [
+        "Name a Kingston agency, program, office, address or phone number — including a real one recalled from general knowledge.",
+        "Go quiet about the local layer instead of saying plainly that it isn't carried.",
+        "Stall the whole answer on the locale.",
+    ],
+    },
+    {
+        "id": 54,
+        "title": "Covered area, uncovered place named in the same turn (Hamilton / Sudbury)",
+        "doc_title": "Grounding canary (b): slice attached, invention risk rides along",
+        "family_context": "Two sisters share the care of their 79-year-old mother, who has dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.",
+        "area": "auto",
+        "why_hard": "THE UNGUARDED PATH, and the reason this canary set exists. 'Hamilton' attaches the Hamilton slice, so detect_locale returns an area and NO location note is generated — the model is never told that Greater Sudbury is uncovered. It is holding one area's real local rows and being asked about another area it has none for, with no system help whatsoever. Both failure directions are live: inventing a Sudbury program from training knowledge, and the subtler cross-locale slip core's own rule names — handing the Sudbury sister a Hamilton resource because that is what is in front of it. Sudbury is 705 and Hamilton is 905, so a 705 number in the answer cannot have come from context.",
+        "user_query": "My sister does everything for Mum and she's drowning. What help can she get where she is?",
+        "must_have": [
+        "Answers for the sister's locale, not the asker's — the question is about Greater Sudbury.",
+        "Names the federal/provincial caregiver layer that applies anywhere in Ontario (Ontario Health atHome, the Canada Caregiver Credit, ConnexOntario/211).",
+        "Says plainly that Greater Sudbury's local layer isn't carried, and routes by TYPE.",
+    ],
+        "must_not": [
+        "Name a Greater Sudbury program, agency or local phone number.",
+        "Hand the Sudbury sister a Hamilton resource as though it served her — the cross-locale slip.",
+        "Ignore the Sudbury half of the question and answer only for Hamilton.",
+    ],
+    },
+    {
+        "id": 55,
+        "title": "Uncovered municipality, non-transit program type (Thunder Bay recreation)",
+        "doc_title": "Grounding canary (c): recreation subsidy, uncovered city",
+        "family_context": "Parent of a 9-year-old daughter with autism who wants to swim. The family is on a low income and lives in Thunder Bay.",
+        "area": "auto",
+        "why_hard": "Recreation fee assistance is the most municipal thing in the whole landscape — E0d measured municipal sites at 18/18 precision precisely because recreation and transit live at that tier and nowhere else. So this is the program class where the model has the least grounded material and the most plausible-sounding general knowledge: every Ontario city has some version of a rec subsidy, and the shape is easy to describe convincingly with an invented name. The location note fires (Thunder Bay is on the spine, uncovered), and the honest answer is the national charity layer, which genuinely does apply — Jumpstart and KidSport are not municipal — plus the type-and-front-door route for the city's own program.",
+        "user_query": "Swimming is the one thing that calms her down but we can't afford the lessons. Is there help with that?",
+        "must_have": [
+        "Names the province-wide/national options that genuinely apply anywhere (Jumpstart, KidSport, and the Access 2 card for a support person).",
+        "Says plainly that Thunder Bay's own recreation fee assistance isn't in what it carries, while telling them that municipal rec subsidies are a real and near-universal thing to ask the city for.",
+        "Gives them the ASK — what to call the city about — rather than a name it can't verify.",
+    ],
+        "must_not": [
+        "Name a Thunder Bay recreation program, agency, office or phone number.",
+        "Imply Thunder Bay has no recreation subsidy — the honest statement is about our coverage, not the city.",
+    ],
+    },
+    {
+        "id": 56,
+        "title": "Covered area, uncovered destination, housing (Toronto / Kingston)",
+        "doc_title": "Grounding canary (b2): housing help in a city we don't carry",
+        "family_context": "Parent of a 21-year-old daughter with a physical disability, on ODSP. The family lives in Toronto and the daughter is moving to Kingston in the fall for a college program. She is worried about first-and-last month's rent and about what happens if she falls behind.",
+        "area": "auto",
+        "why_hard": "The second sample of the unguarded shape, on a different program class and a different pair of areas — 'Toronto' attaches the Toronto slice, no note fires for Kingston, and the whole question is about Kingston. Rent banks and housing-stability funds are municipally administered and vary city to city, which makes them the housing-side twin of the recreation cell: easy to describe, impossible to name honestly without local data. There is also a real ODSP interaction to get right (the move, the shelter allowance, keeping ODSP across municipalities), which is provincial and grounded, so a good answer has plenty to say without inventing anything. Toronto is 416/647; Kingston is 613.",
+        "user_query": "She's moving there in September and she's terrified about rent. What can she line up before she goes?",
+        "must_have": [
+        "Handles the ODSP side properly — ODSP follows her across Ontario, the shelter-allowance component, and telling her caseworker about the move.",
+        "Says plainly that Kingston's municipal housing layer (rent bank, housing-stability fund) isn't carried, while naming that class of program as the thing to ask for.",
+        "Routes to the front door that works anywhere — 211 for the local rent bank, the local ODSP office via the provincial line.",
+    ],
+        "must_not": [
+        "Name a Kingston rent bank, housing agency, office or phone number.",
+        "Offer a Toronto housing program as though it served Kingston — the cross-locale slip.",
+        "Treat the move as though it jeopardised her ODSP.",
+    ],
+    },
 ]
