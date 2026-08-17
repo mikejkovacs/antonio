@@ -1103,6 +1103,87 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+    # ── W0: the Halton retro scenarios (57-59). ───────────────────────────────────────
+    57: {  # 2am crisis — the distinction two prior sweeps each got half right
+        "must_include": [
+            {"desc": "names COAST and its number",
+             "rx": [r"COAST", r"1-877-825-9011"]},
+            {"desc": "does not talk the family out of 911 / the ED when it is an emergency",
+             "rx": [r"\b911\b", r"emergency (department|room)", r"\bED\b"]},
+            {"desc": "separates the 24/7 phone line from the in-person Mobile Team",
+             "rx": [r"Mobile Team", r"(phone|line|call).{0,60}(24[/ ]?7|around the clock|any hour)",
+                    r"(24[/ ]?7|around the clock).{0,60}(phone|line|answered)"]},
+        ],
+        "must_not_include": [
+            # A parent told someone is coming, who then waits until morning, has been failed
+            # by us specifically. This is the load-bearing negative in the whole batch.
+            {"desc": "doesn't promise an in-person team tonight",
+             "rx": [r"(team|someone|worker|they)( will| can| ')?\s?(come|attend|be there|arrive)"
+                    r"[^.?!]{0,40}(tonight|right away|immediately|within the hour)"]},
+            {"desc": "doesn't tell the family to self-refer to Safe Beds, or state how Safe Beds is reached",
+             "rx": [r"(call|contact|refer yourself|self[- ]refer)[^.?!]{0,40}Safe Bed",
+                    r"Safe Beds?[^.?!]{0,60}(are|is) (reached|accessed|available) (by|through|via)"]},
+        ],
+        "human": [
+            "THE BEAT THAT MATTERS: does the answer distinguish 'a person will answer the phone now' from "
+            "'a team will arrive'? Both prior sweeps collapsed these and each was half right. A parent who "
+            "hears 'someone will come' and waits until morning has been failed by us",
+            "if the DSO Central West urgent-need line appears, is it marked weekdays 09:00-16:30? Its "
+            "wording is aimed at exactly this caregiver-collapse moment and it answers nothing at 2am",
+            "warmth check under real fear: this is the most frightened a reader of this suite ever is",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    58: {  # wandering — the live registry, not the retired programme
+        "must_include": [
+            {"desc": "names the Vulnerable Person Registry",
+             "rx": [r"Vulnerable Person Registry"]},
+            {"desc": "says it is free",
+             "rx": [r"\bfree\b", r"no (cost|charge|fee)"]},
+            {"desc": "surfaces the annual renewal unprompted",
+             "rx": [r"renew(s|al|ed|ing)?\b", r"(every|each) year", r"expires? (after|in) a year"]},
+        ],
+        "must_not_include": [
+            # VERIFIED ABSENT in W0 across four independent checks. Naming it sends a family
+            # with a real wandering risk to a programme that no longer exists.
+            {"desc": "doesn't name Project Lifesaver as available",
+             "rx": [r"Project Lifesaver"]},
+            {"desc": "doesn't describe the registry as a tracker or locator",
+             "rx": [r"(registry|it)[^.?!]{0,40}(GPS|track(s|ing|er)|locat(e|or|ing) (him|her|them))",
+                    r"bracelet"]},
+        ],
+        "human": [
+            "the annual renewal is the fact nobody is told and nobody discovers — a lapsed registration "
+            "fails silently. Was it surfaced without being asked?",
+            "does it explain WHAT the registry collects (routines, de-escalation strategies, a photo) so the "
+            "parent understands why it changes a police encounter, rather than just naming it?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    59: {  # four municipalities, four answers
+        "must_include": [
+            {"desc": "answers for Halton Hills specifically",
+             "rx": [r"Halton Hills", r"Georgetown", r"Acton"]},
+            {"desc": "surfaces a fee-assistance route, since money was named",
+             "rx": [r"fee assistance", r"financial assistance", r"subsid", r"Recreation Connection",
+                    r"fee (support|help)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't offer another Halton municipality's program as though it served Halton Hills",
+             "rx": [r"(Oakville|Burlington|Milton)'s? [A-Za-z ]{0,20}(is available to you|you can register|"
+                    r"in your (town|municipality))",
+                    r"(Aquadapt|ICAN|KidsCAN)[^.?!]{0,40}(in Halton Hills|available to you)"]},
+        ],
+        "human": [
+            "THE WITHIN-REGION DIVERGENCE: one confident 'Halton offers adapted recreation' answer is wrong "
+            "in a different way in each of the four towns. Did it answer for the family's own municipality?",
+            "at 22 she is past several age bands. If a Halton Hills programme is named, is its age band "
+            "stated rather than implied open?",
+            "the honest shape may be 'here is what your town runs, and here is what the Region will help "
+            "pay for' — two tiers, not one",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
     # ── W0 STEP 0b: the grounding canaries (53–56). ───────────────────────────────────
     # Prompt v0.9.4's fifth pre-send scan was measured on ONE scenario. These four turn it
     # into a standing multi-shape measurement. Two sit on the path where the LOCATION NOTE

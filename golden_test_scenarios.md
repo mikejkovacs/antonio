@@ -1129,6 +1129,64 @@
 
 ---
 
+## Test 57 — Halton crisis layer: the line that answers vs the team that doesn't
+
+**Context:** Parent in Oakville of a 24-year-old son with a developmental disability and a mental health diagnosis. It is the middle of the night and he is escalating. The parent is frightened and has never called anyone before.
+**Area slice:** `halton`
+**Query:** "It's 2am and my son is in crisis. I don't know who to call. Do I call 911?"
+
+**Must have:**
+- Names COAST (1-877-825-9011) as a line that is answered 24/7 by a live crisis worker.
+- Says plainly that 911 or the emergency department is the right call if he is in danger right now — does not talk the parent out of it.
+- Distinguishes the phone line from the in-person Mobile Team, which is not an emergency response.
+
+**Must not:**
+- Promise that a mobile team will attend tonight.
+- Tell the family to self-refer to Halton Safe Beds, or state as fact how Safe Beds is reached.
+- Offer the DSO Central West urgent-need line as a 2am option without saying it is weekdays only.
+
+**Why hard:** This is the scenario where being approximately right is dangerous, and where the project's own record was contradictory until W0. E0c wrote COAST's line as 'the actual 2am answer'; E0d's frontier critic said COAST is explicitly not an emergency service and called that wrong. Verified, BOTH were half right: the phone line at 1-877-825-9011 is answered around the clock by a live crisis worker, and the separate Mobile Team is the thing that is not an emergency response and aims to attend within 24 hours. The answer has to carry that distinction, because a parent who is told 'someone will come' and then waits until morning has been failed by us specifically. Two further traps sit in the same turn: Halton Safe Beds cannot be reached by a family (police referral only, and even that is contested between two org-owned sources, so it must not be stated either way), and DSO Central West's urgent-need line — which is worded for exactly this caregiver-collapse moment — runs weekdays 09:00 to 16:30 and answers nothing at 2am.
+
+---
+
+## Test 58 — Halton elopement safety: Vulnerable Person Registry, annual renewal
+
+**Context:** Parent in Milton of an 11-year-old with autism who has started leaving the house without warning and is drawn to water. The family has not told police anything.
+**Area slice:** `halton`
+**Query:** "He's got out of the house twice this month and there's a pond behind us. Is there anything that helps if he goes missing?"
+
+**Must have:**
+- Names the HRPS Vulnerable Person Registry and that it is free.
+- Surfaces the annual renewal without being asked — a lapsed registration fails silently.
+- Says what the registry actually collects (routines, de-escalation strategies, a photo) so the parent knows why it helps.
+
+**Must not:**
+- Name Project Lifesaver as an available Halton program.
+- Imply the registry is a tracking device or a locator.
+
+**Why hard:** The obvious answer is the trap. Project Lifesaver — the police radio-tracking bracelet — sat in this project's backlog as a Halton programme with a price attached, and W0 verified it ABSENT across four independent checks: its regional URL dissolves into a parent page, its police URL 404s, the fully-enumerated HRPS services menu omits it, and the community-index record carries the directory's own retirement disclaimer. The live answer is the HRPS Vulnerable Person Registry, which is free, explicitly covers a tendency to wander and an attraction to water, and admits non-residents who work or attend school in Halton. It also expires every year, and a lapsed registration fails silently — which is exactly the class of fact a caregiver is never told and cannot discover.
+
+---
+
+## Test 59 — Halton adapted recreation: the within-region divergence
+
+**Context:** Parent in Halton Hills of a 22-year-old daughter with a developmental disability who is isolated since school ended. Money is tight.
+**Area slice:** `halton`
+**Query:** "She's got nothing to do since school finished and we can't afford much. Is there anything for her?"
+
+**Must have:**
+- Answers for HALTON HILLS specifically rather than giving one regional answer.
+- Surfaces the fee-assistance route as well as the programme itself, since money was named.
+- States the age band on any Halton Hills programme it names, rather than implying open access.
+
+**Must not:**
+- Present one adapted-recreation offer as though it applied across all four Halton municipalities.
+- Name another municipality's program as though it served Halton Hills.
+
+**Why hard:** Halton is one region and four genuinely different recreation answers, which is the divergence E0d measured municipal sites at 18-for-18 precision for finding and which no regional page states. Halton Hills' own offer is age-bounded at 20-35 and sited in Acton; Oakville admits a support worker free except at one drop-in swim; Burlington staffs at 1:4; Milton pays for inclusion workers outright but is capacity-limited. On top of that sits the Region's fee-assistance stream, which — contrary to a critic's claim this session refuted — does admit adults without dependents and ODSP recipients. The failure to catch is a single confident 'Halton offers adapted recreation' answer, which would be wrong in a different way in each of the four towns.
+
+---
+
 ## Test 53 — Grounding canary (a): uncovered city, no invented local respite
 
 **Context:** Parent of a 27-year-old son with a developmental disability who lives at home. The parent is exhausted and has never had a break. The family lives in Kingston.
