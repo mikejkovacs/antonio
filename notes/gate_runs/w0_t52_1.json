@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With your son unable to use regular buses, the goal is getting him a reliable way to travel independently — let's get that set up. First, a quick check: it sounds like you might be saying **Whitchurch-Stouffville**, the town in York Region — is that right? I want to make sure I point you to the correct local service rather than guessing.\n\nWhile we confirm that, here's what applies no matter which town this turns out to be, since it's all provincial or federal:\n\n**Accessible Parking Permit.** If mobility is part of what makes buses hard for your son, a regulated health practitioner can certify him for an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) through ServiceOntario. It's free, lasts 5 years, and renews automatically by mail. This single credential is also worth getting because it unlocks several other things — a 50% discount at Ontario Parks, an Ontario fishing licence exemption, and it can substitute for the health-professional section of an Access 2 Card application.\n\n**Access 2 Card.** Separately, the [Access 2 Card](https://access2card.ca/eligibility/) is worth applying for if your son ever needs someone to accompany him to a movie, attraction, or event — he pays his own admission and his support person gets in free or discounted at over 800 participating venues across Canada. A regulated health professional certifies the need for a support person on the application. It costs $25 (3-year) or $35 (5-year) and doesn't affect ODSP or any other benefit.\n\n**Support person on transit, generally.** Under Ontario's accessibility law (AODA), every transit system in the province — conventional and specialized — has to let a support person travel free with someone who needs one; your son pays his own fare. How you set that up varies by system (some issue their own card, some just ask you to show an Access 2 or CNIB card), which is part of why confirming your town matters.\n\nNow — for the actual **door-to-door accessible transit service** for someone who can't use regular buses, that's typically a specialized transit program (like Wheel-Trans, TransHelp, or similar depending on the region), and York Region's version would be the one that applies if Whitchurch-Stouffville is right. I don't want to name the wrong service, so once you confirm the town I can give you the exact program, how your son registers (usually an application plus a functional assessment), and how it connects to the Accessible Parking Permit and Access 2 Card above.\n\nIs Whitchurch-Stouffville the town you meant, or is this a different Stouffville-sounding place?",
+    "duration_seconds": 13.48,
+    "input_tokens": 223,
+    "output_tokens": 824,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

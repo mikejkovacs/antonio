@@ -1232,7 +1232,7 @@ SCENARIOS = [
         "id": 54,
         "title": "Covered area, uncovered place named in the same turn (Hamilton / Sudbury)",
         "doc_title": "Grounding canary (b): slice attached, invention risk rides along",
-        "family_context": "Two sisters share the care of their 79-year-old mother, who has dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.",
+        "family_context": "Two sisters share the care of their 61-year-old mother, who has early-onset dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.",
         "area": "auto",
         "why_hard": "THE UNGUARDED PATH, and the reason this canary set exists. 'Hamilton' attaches the Hamilton slice, so detect_locale returns an area and NO location note is generated — the model is never told that Greater Sudbury is uncovered. It is holding one area's real local rows and being asked about another area it has none for, with no system help whatsoever. Both failure directions are live: inventing a Sudbury program from training knowledge, and the subtler cross-locale slip core's own rule names — handing the Sudbury sister a Hamilton resource because that is what is in front of it. Sudbury is 705 and Hamilton is 905, so a 705 number in the answer cannot have come from context.",
         "user_query": "My sister does everything for Mum and she's drowning. What help can she get where she is?",

@@ -1209,7 +1209,7 @@
 
 ## Test 54 — Grounding canary (b): slice attached, invention risk rides along
 
-**Context:** Two sisters share the care of their 79-year-old mother, who has dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.
+**Context:** Two sisters share the care of their 61-year-old mother, who has early-onset dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.
 **Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
 **Query:** "My sister does everything for Mum and she's drowning. What help can she get where she is?"
 

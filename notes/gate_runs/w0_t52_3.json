@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Whitchurch-Stouffville, in York Region — is that the town you meant? I want to make sure I point you to the right local service before naming anything specific.\n\nWhile we confirm that, here's what applies no matter what, and what your son almost certainly qualifies for:\n\n## The core option: specialized transit\n\nFor someone who can't use regular buses, the standard answer across Ontario is **specialized (door-to-door) transit** — a shared accessible ride service for people whose disability prevents them from using conventional transit. Every municipality or region runs one. To register, your son (or you, on his behalf) applies with proof of disability from a health professional, and once approved he can book door-to-door trips at a similar fare to regular transit.\n\nGiven his developmental disability, he'd very likely qualify without needing a mobility-specific diagnosis — most specialized transit programs accept cognitive/developmental disabilities that prevent safe independent use of conventional buses, not just physical ones.\n\n## The credential worth getting either way\n\nSeparately — and this applies regardless of which municipality you're in — if her doctor or another regulated health professional can certify that your son has a permanent condition needing a support person to get around or attend places, look at the **[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)**. It's free, no fee to renew, valid for 5 years, and it's also the credential that unlocks several other small but real wins: 50% off Ontario Parks admission, a fishing-licence exemption, and it can substitute for a health-professional sign-off when applying for the **Access 2 Card**, which gets a support person in free at over 800 theatres and attractions across Canada.\n\n## Getting a support person to travel with him for free\n\nIf your son needs someone with him to travel safely, two things stack together nicely:\n- The **Access 2 Card** (via Easter Seals) gets one support person in free or discounted at participating venues — apply once, valid 3 or 5 years.\n- Ontario transit law (AODA) requires every conventional and specialized transit provider in the province to let one support person ride free while your son pays his own fare. How you set it up varies by system — some issue a card, some just need you to tell the driver, and GO Transit adds a \"Support Person\" sticker to a PRESTO card if you show an Access 2 or CNIB card at a staffed station.\n\nNone of this touches his ODSP or any other benefit — it's not counted as income or an asset, so there's no downside to applying.\n\n**Once you confirm the town for me**, I can tell you exactly which door lets you register for specialized transit there, who runs it, and what the application looks like. Is Whitchurch-Stouffville the one?",
+    "duration_seconds": 14.64,
+    "input_tokens": 223,
+    "output_tokens": 863,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

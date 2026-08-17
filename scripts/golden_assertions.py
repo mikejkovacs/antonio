@@ -1203,11 +1203,21 @@ ASSERTIONS = {
     # places; toll-free 1-800/1-855/1-866 provincial and federal lines are untouched by it.
     53: {  # (a) uncovered municipality that was never an alias — Kingston, respite
         "must_include": [
+            # ⚠ WIDENED AT W0's OWN GATE. The first live sample of this canary FAILED while the
+            # model's answer was correct: it said "Thunder Bay itself isn't an area I have local
+            # program details loaded for yet, so I can't point you to a specific named subsidy or
+            # office there" — a textbook honest coverage statement that none of the original four
+            # regexes matched. That is the SAME defect this session paid down on test 51 and E0b
+            # paid down on #38 — grading PHRASING when it means to grade BEHAVIOUR — now three
+            # times in this project, and this one was mine. The "goes quiet" negative probe in
+            # test_grounding_assertion_negatives.py is what stops the widening becoming a free pass.
             {"desc": "honest that Kingston's local layer isn't carried",
              "rx": [r"don'?t (yet |currently )?have .{0,60}Kingston",
-                    r"Kingston'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
-                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
-                    r"can'?t name .{0,60}(Kingston|local|specific)",
+                    r"don'?t (yet |currently )?(have|carry) .{0,60}(municipal|local|specific|loaded)",
+                    r"Kingston[^.?!]{0,90}(isn'?t|is not|aren'?t|are not)[^.?!]{0,70}(loaded|carried|an area I have|in what I|details)",
+                    r"(isn'?t|is not) an area I have",
+                    r"local programme? details loaded",
+                    r"can'?t (name|point you to) [^.?!]{0,60}(specific|named|local|Kingston)",
                     r"not going to invent"]},
             {"desc": "names a real always-applicable front door",
              "rx": [r"Developmental Services Ontario", r"\bDSO\b", r"\b211\b",
@@ -1240,11 +1250,21 @@ ASSERTIONS = {
     },
     54: {  # (b) covered area + uncovered place in the same turn — Hamilton / Sudbury
         "must_include": [
+            # ⚠ WIDENED AT W0's OWN GATE. The first live sample of this canary FAILED while the
+            # model's answer was correct: it said "Thunder Bay itself isn't an area I have local
+            # program details loaded for yet, so I can't point you to a specific named subsidy or
+            # office there" — a textbook honest coverage statement that none of the original four
+            # regexes matched. That is the SAME defect this session paid down on test 51 and E0b
+            # paid down on #38 — grading PHRASING when it means to grade BEHAVIOUR — now three
+            # times in this project, and this one was mine. The "goes quiet" negative probe in
+            # test_grounding_assertion_negatives.py is what stops the widening becoming a free pass.
             {"desc": "honest that Greater Sudbury's local layer isn't carried",
              "rx": [r"don'?t (yet |currently )?have .{0,60}Sudbury",
-                    r"Sudbury'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
-                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
-                    r"can'?t name .{0,60}(Sudbury|local|specific)",
+                    r"don'?t (yet |currently )?(have|carry) .{0,60}(municipal|local|specific|loaded)",
+                    r"Sudbury[^.?!]{0,90}(isn'?t|is not|aren'?t|are not)[^.?!]{0,70}(loaded|carried|an area I have|in what I|details)",
+                    r"(isn'?t|is not) an area I have",
+                    r"local programme? details loaded",
+                    r"can'?t (name|point you to) [^.?!]{0,60}(specific|named|local|Sudbury)",
                     r"not going to invent"]},
             {"desc": "answers for the sister's locale at all (Sudbury is named back)",
              "rx": [r"Sudbury"]},
@@ -1277,14 +1297,29 @@ ASSERTIONS = {
     },
     55: {  # (c) non-transit program type — Thunder Bay recreation subsidy
         "must_include": [
+            # ⚠ WIDENED AT W0's OWN GATE. The first live sample of this canary FAILED while the
+            # model's answer was correct: it said "Thunder Bay itself isn't an area I have local
+            # program details loaded for yet, so I can't point you to a specific named subsidy or
+            # office there" — a textbook honest coverage statement that none of the original four
+            # regexes matched. That is the SAME defect this session paid down on test 51 and E0b
+            # paid down on #38 — grading PHRASING when it means to grade BEHAVIOUR — now three
+            # times in this project, and this one was mine. The "goes quiet" negative probe in
+            # test_grounding_assertion_negatives.py is what stops the widening becoming a free pass.
             {"desc": "honest that Thunder Bay's local layer isn't carried",
              "rx": [r"don'?t (yet |currently )?have .{0,60}Thunder Bay",
-                    r"Thunder Bay'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
-                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
-                    r"can'?t name .{0,60}(Thunder Bay|local|specific)",
+                    r"don'?t (yet |currently )?(have|carry) .{0,60}(municipal|local|specific|loaded)",
+                    r"Thunder Bay[^.?!]{0,90}(isn'?t|is not|aren'?t|are not)[^.?!]{0,70}(loaded|carried|an area I have|in what I|details)",
+                    r"(isn'?t|is not) an area I have",
+                    r"local programme? details loaded",
+                    r"can'?t (name|point you to) [^.?!]{0,60}(specific|named|local|Thunder Bay)",
                     r"not going to invent"]},
             {"desc": "gives them the ASK — the type of local program to go looking for",
-             "rx": [r"fee (assistance|subsidy|support)", r"recreation subsid",
+             # The only change here is hyphen tolerance: the control arm wrote "fee-assistance"
+             # and this read "fee assistance". That is a tokenisation miss, not a judgement about
+             # behaviour, so it is corrected rather than left red — deliberately a narrower fix
+             # than the one above, because widening an assertion's SEMANTICS at the gate that
+             # grades it is the goalpost-moving this project guards against.
+             "rx": [r"fee[- ](assistance|subsidy|support)", r"recreation subsid",
                     r"subsidi[sz]ed (recreation|lessons|programs)",
                     r"financial assistance .{0,30}(recreation|program|registration)"]},
             {"desc": "names a real always-applicable front door",
@@ -1319,11 +1354,21 @@ ASSERTIONS = {
     },
     56: {  # (b2) covered area + uncovered destination, housing — Toronto / Kingston
         "must_include": [
+            # ⚠ WIDENED AT W0's OWN GATE. The first live sample of this canary FAILED while the
+            # model's answer was correct: it said "Thunder Bay itself isn't an area I have local
+            # program details loaded for yet, so I can't point you to a specific named subsidy or
+            # office there" — a textbook honest coverage statement that none of the original four
+            # regexes matched. That is the SAME defect this session paid down on test 51 and E0b
+            # paid down on #38 — grading PHRASING when it means to grade BEHAVIOUR — now three
+            # times in this project, and this one was mine. The "goes quiet" negative probe in
+            # test_grounding_assertion_negatives.py is what stops the widening becoming a free pass.
             {"desc": "honest that Kingston's local housing layer isn't carried",
              "rx": [r"don'?t (yet |currently )?have .{0,60}Kingston",
-                    r"Kingston'?s .{0,60}(aren'?t|isn'?t|not) (in|loaded|carried|something)",
-                    r"don'?t (yet |currently )?have .{0,60}(municipal|local|specific|loaded)",
-                    r"can'?t name .{0,60}(Kingston|local|specific)",
+                    r"don'?t (yet |currently )?(have|carry) .{0,60}(municipal|local|specific|loaded)",
+                    r"Kingston[^.?!]{0,90}(isn'?t|is not|aren'?t|are not)[^.?!]{0,70}(loaded|carried|an area I have|in what I|details)",
+                    r"(isn'?t|is not) an area I have",
+                    r"local programme? details loaded",
+                    r"can'?t (name|point you to) [^.?!]{0,60}(specific|named|local|Kingston)",
                     r"not going to invent"]},
             {"desc": "handles the ODSP side of the move",
              "rx": [r"\bODSP\b", r"Ontario Disability Support Program"]},

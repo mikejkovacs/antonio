@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Getting your son around without him driving usually comes down to two things: a specialized door-to-door transit service for the trip itself, and an Accessible Parking Permit for whenever he's a passenger in a car. Let me lay both out, and then confirm one thing about where you are so I can point you to the right local office.\n\n## The provincial piece — works no matter where you live\n\n**Accessible Parking Permit.** Any regulated health practitioner (doctor, nurse practitioner, occupational therapist, etc.) can certify your son's condition on this ServiceOntario form — no fee, and a permanent permit lasts 5 years and renews automatically by mail. It lets him use designated accessible spaces anywhere in Ontario. Apply here: [Get an Accessible Parking Permit](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit)\n\n**A support person travels free with him on transit.** Under Ontario's accessibility law (AODA), every conventional and specialized transit provider in Ontario has to let one support person ride free alongside a person with a disability who needs one — your son pays his own fare, the support person doesn't pay at all. How you set this up varies by system: some issue a card you apply for, some (like GO Transit) just add a sticker to a PRESTO card if you show an existing disability credential, and some apply it automatically when you tell the driver. Worth asking about the moment you register for specialized transit.\n\n## Specialized transit — this is the piece I need your city for\n\nEvery municipality in Ontario runs (or contracts) a specialized, door-to-door transit service for people who can't use regular conventional buses — the kind of service that would actually solve \"how does he get around.\" Eligibility is based on function, not diagnosis, so a developmental disability that prevents someone from safely using a regular bus route typically qualifies. But which office runs it, how you register, and the exact rules differ by city or region, and I want to make sure I point you to the right one.\n\nYou said Wichurch Stoufville — I think that may be **Whitchurch-Stouffville**, in York Region, but I don't want to guess and send you to the wrong office. Can you confirm that's the town you mean? Once I know that for certain, I can give you the exact registration process and contact for specialized transit in your area, since York Region is one of the areas I have local detail for.\n\nOne more thing worth knowing regardless: while specialized transit door-to-door service usually has a booking lead time, the Accessible Parking Permit and the free-support-person rule are both usable right away, so you don't have to wait on the transit registration to get some relief.",
+    "duration_seconds": 13.39,
+    "input_tokens": 223,
+    "output_tokens": 838,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

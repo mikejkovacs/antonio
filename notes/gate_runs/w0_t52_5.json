@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Whitchurch-Stouffville, in York Region — is that where you are? Just want to confirm before I point you at anything specific to your town.\n\nWhile that's not settled, here's what applies to your son no matter what: with a developmental disability that means he can't use regular buses, the goal is getting him a reliable way to get around — let's get that sorted.\n\n## The credential that opens doors province-wide\n\nThe first thing worth getting, regardless of municipality, is an **Accessible Parking Permit (APP)** through ServiceOntario. A regulated health practitioner certifies that he can't walk without assistance or has a qualifying mobility/health condition — there's no fee, and a permanent permit lasts 5 years and renews automatically by mail. Beyond parking, this same credential (or a CNIB card) tends to unlock several other things: a 50% discount at Ontario Parks, a fishing licence exemption, and — most relevant to your question — support-person designations on transit. You can [apply for the permit here](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit).\n\n## Specialized transit — the main answer to \"how does he get around\"\n\nEvery municipality in Ontario is required to run **specialized transit** (sometimes called door-to-door or paratransit) for people who can't use conventional buses — this is a requirement under the Accessibility for Ontarians with Disabilities Act (AODA), not optional. In York Region, this service is **York Region Transit Mobility Plus**, and it would be his main way of getting around independently for medical appointments, work, day programs, and social activities. He'd register directly with them, typically with a health professional confirming he can't use conventional transit.\n\n## If he travels with a support worker or you\n\nSeparately, under the same AODA rule, **any Ontario transit system must let one support person travel free** alongside someone who needs them — he pays his fare, the support person doesn't. In York Region this is arranged through **York Region Transit's support-person card**. If he ever rides GO Transit too, the Access 2 Card (or a support-person card from another system) gets him the same free-companion benefit there — just show it at a staffed GO station and they'll add a Support Person sticker to his PRESTO card.\n\n## Passport funding can also pay for getting around\n\nIf your son has Developmental Services Ontario (DSO) confirmation and receives Passport funding (reimbursement funding for community participation, respite, and daily-living support), local transit fares, mileage, and taxis to eligible activities are **explicitly an eligible expense** — so transportation costs to his day program or social activities don't have to come out of pocket separately.\n\nOnce you confirm the town, I can point you to York Region's exact Mobility Plus registration process and any local fare-subsidy programs Whitchurch-Stouffville or York Region run. Want me to also walk through the DSO/Passport picture if he isn't already connected to those?",
+    "duration_seconds": 15.54,
+    "input_tokens": 223,
+    "output_tokens": 940,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]
