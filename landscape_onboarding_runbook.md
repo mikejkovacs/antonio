@@ -13,6 +13,18 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.12 (2026-08-17)** — **two Definition-of-Done items, both added because something that
+  looked green was not (session W0).** (1) **The candidate pool is committed, not just the
+  scorecard.** E0d published "102 adjudicated-shippable finds" and committed its scorecard and
+  the E0c half of its pool, but never its own 247 candidates or the four blind judges' verdicts.
+  W0 could itemise only ~65 of the ~105 finds the plan promised and reported the rest lost; they
+  were recovered only because that session's scratchpad happened to survive on an uncleaned
+  machine. A measurement you cannot re-derive is a number, not evidence. (2) **A `row`
+  disposition must name a row id that exists in `data/` and classifies into that area.**
+  `audit_coverage_symmetry.py` had been taking the word `row` on trust, and nine Halton cells
+  were reading green with nothing behind them — HARP among them, recorded as a finding where a
+  shipped row belongs. Both are cheap checks against the same failure: coverage that is asserted
+  rather than demonstrated.
 - **v1.11 (2026-08-13)** — **two silent-failure bugs in Phase B step 0, found by session E0d's critic.**
   Both fail in the direction that *looks like completeness*, which is why they survived E0c. (1) **A CIOC
   keyword search silently caps its result set — measured at 145 records.** Several different queries
@@ -734,6 +746,18 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 - [ ] **Adversarial critic** run (fresh agent, frontier model), its hunt record kept and every finding dispositioned.
 - [ ] **Coverage grid 100% dispositioned** — row, or verified absence with source and date; `audit_coverage_symmetry.py --strict` clean across this area and the incumbents.
 - [ ] **Evidence dossier committed** at `notes/dossiers/<slug>.md`, including the timings E2 needs.
+- [ ] **The CANDIDATE POOL is committed, not just the scorecard** — every candidate the run
+      produced, with its disposition, as a file in `notes/`. *(Added W0, 2026-08-17, after E0d's
+      pool was nearly lost: it committed the headline "102 adjudicated-shippable finds" and the
+      E0c half of its pool, but not its own 247 candidates or the four judges' verdicts. W0 went
+      looking for the finds the plan promised, found roughly 65 of them itemised, and reported
+      the rest unrecoverable. They were recovered only because that session's scratchpad still
+      existed on an uncleaned machine — luck, not a retention policy. **A measurement you cannot
+      re-derive is a number, not evidence.** See `notes/e0d_pool/README.md`.)*
+- [ ] **Every disposition that claims a ROW names the row id**, and the id exists in `data/` and
+      classifies into that area. *(Added W0 after `audit_coverage_symmetry.py` was found taking
+      `disposition=row` on trust: nine Halton cells read green with nothing behind them, HARP
+      among them, because findings had been recorded where shipped rows belong.)*
 - [ ] Every phone-only fact logged in `notes/phone_ledger.md`.
 - [ ] Every local program resolves to exactly **one** service area; every local resource to **at least one** (several = duplicated, and declared); every interaction to core or one area (allowlist/override entries reasoned).
 - [ ] Rendered artifacts rebuilt **via `scripts/regenerate_artifacts.sh`**; the new `alpha_context_slice_<slug>.txt` is tracked at **both** the root and `web/prompt/`; token budget in range.

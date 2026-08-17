@@ -380,3 +380,45 @@ direct URL probing, which worked but cost depth.
 ## 10. Sizes
 
 Unchanged — this run shipped no rows. Core 231,534 tokens; Halton slice 19,251; deepest slice hamilton 29,882.
+
+### 11b. The 23 E0d candidates W0 did NOT ship — the remaining Halton backlog
+
+Recovered 2026-08-17 from `notes/e0d_pool/` (see its README for how, and why the pool nearly
+went missing). Of E0d's 102 adjudicated-shippable candidates, ~79 are covered by the 46 rows
+W0 shipped. These 23 are not. **Fourteen are worth building; nine are not, and saying which is
+which is the point of this list** — an unfiltered backlog is how Project Lifesaver survived
+three sweeps.
+
+| id | candidate | W0 disposition |
+|---|---|---|
+| X010 | Community Participation Supports (CPS) — Day-program-style community engagement supports | SHIP |
+| X041 | Rolling Horse Community Cycle Shop ("Buddy Bike" program) — Tandem bikes for riders with autism, Down syndrome | SHIP |
+| X043 | Host Family / LifeShare — Provincial LifeShare program, home-sharing for adults with developmental disabilitie | SHIP |
+| X057 | Inclusion Support Program — Summer Camps (Halton Hills) — 1:1 camp support person, $100 initial payment | SHIP |
+| X087 | One Stop Talk — Same-day walk-in/call-in youth counselling, delivered by ROCK & Woodview | SHIP |
+| X110 | CNIB Free Transit Fare — Milton Transit — CNIB-card holders ride free | SHIP |
+| X120 | The Lunchbox Café (CLNH social enterprise) — Café/catering social enterprise run by CLNH | SHIP |
+| X125 | T.I.M.E. Program (Together In Movement and Exercise, Halton Hills) — Physiotherapist-designed balance/mobility | SHIP |
+| X174 | Super Ability Crew — Grassroots group of youth/adults w/ intellectual/developmental disabilities; Sports+Art c | SHIP |
+| X177 | Adapted Programs (Milton) — Smaller-group/higher-ratio recreation stream for people with disabilities | SHIP |
+| X182 | CHAMPS Multi-Sport (Halton Hills) — Group multi-sport program for adults with exceptionalities | SHIP |
+| X229 | Monarch House — Speech/language/communication clinic (autism-focused chain) | SHIP |
+| X244 | Project Autism Canada — Autism advocacy org; runs Super Ability Crew (#226) and HYDAC (#227) | SHIP |
+| X273 | OAP — Caregiver-Mediated Early Years Program (CMEYP) — No single confirmed regional lead; delivered locally by | SHIP |
+| X007 | SMILE Canada — Accessibility Fund — Therapies, adaptive equipment, respite for ages ≤30, household income ≤$70 | PHONE — SMILE Canada's Halton catchment could not be confirmed; already on the ledger |
+| X019 | Autism Job Club — Autism-specific employment support resource | THIN — catchment unverified even by the judge |
+| X060 | Kerry's Place Autism Services — Autism residential & support services | DEFERRED — Kerry's Place already has a row for toronto+york; adding Halton is a reclassifying edit (full gate, §4A) |
+| X080 | O'Connor MacLeod Hanna LLP — Alexander J. Parr — Henson trusts, RDSP planning, POA, trust deed drafting | OUT OF SCOPE — a private law firm is routing knowledge, not a row |
+| X090 | Mobility Aids & Assistive Equipment (Halton) directory listing — Curated list of ~10 commercial mobility-equip | OUT OF SCOPE — a directory of ~10 commercial retailers; E0c already recorded 'no charitable lending cupboard in Halton' as a verified absence |
+| X123 | Halton Respite Services (respiteservices.com/Halton) — Online respite-worker registry/booking, operated via CW | DEFUNCT — respiteservices.com ceased 2025-04-01; the judge could not know |
+| X130 | Adults in Motion (Oakville location) — Adult day program: work-skills, community volunteerism | ALREADY SHIPPED — the name-matcher missed it (our row is 'Adults in Motion — Oakville') |
+| X136 | HAND — Housing Alternatives New Directions — Facebook group for families pursuing alternative/independent hous | OUT OF SCOPE — a Facebook group |
+| X278 | Canadian Red Cross volunteer driving pool — Volunteer driver program | UNCONFIRMED — the judge could not confirm Red Cross still runs it in Halton |
+
+**The fourteen SHIP items are deferred to W0's SECOND deploy, not dropped.** Halton's slice is
+already at 46,660 tokens against a 50,000 hard fail; +14 rows would break the build. The owner's
+2026-08-17 decision is to re-measure the ceiling on Toronto's retro first, so these ship once the
+budget is re-set on evidence. Highest value among them: LifeShare/Host Family home-sharing at CL
+Burlington, Milton's Adapted Programs (a separate 1:3-to-1:1 disability stream, distinct from the
+ICAN inclusion supports W0 shipped), the Halton Hills camp inclusion support, CNIB free fare on
+Milton Transit, and One Stop Talk's same-day youth counselling.
