@@ -161,9 +161,11 @@
       "expect": []
     },
     {
-      "name": "PRUNED — King City was never a municipality; King is reachable only as a township (S1, flagged)",
+      "name": "RELIEF VALVE — King City was re-admitted by decision (owner 2026-08-17)",
       "text": "We're in King City.",
-      "expect": []
+      "expect": [
+        "york"
+      ]
     },
     {
       "name": "qualified form rescues the risky bare name King",
@@ -239,6 +241,11 @@
         "york",
         "simcoe"
       ]
+    },
+    {
+      "name": "the relief valve is one name, not the class — Nobleton stays dropped",
+      "text": "We're in Nobleton.",
+      "expect": []
     }
   ],
   "conversation_cases": [

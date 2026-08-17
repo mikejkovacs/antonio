@@ -185,9 +185,15 @@ municipality** — which is what drops Malton, Unionville, Oak Ridges, Hawkeston
 despite their names. Per-name evidence: **`notes/former_municipality_prune.md`**. Measured cost is
 not zero — five Malton-class names go (Bramalea, Keswick, Malton, Aldershot, **King City**, the
 last flagged to the owner because bare "King" is 4 chars and excluded, so King City was that
-municipality's only everyday name). Relief valve empty at ship by design; the dropped names stay
-MEASURABLE via `scripts/fixtures/pruned_former_names.csv` + a DROPPED NAMES section in
-`npm run gaps:areas`, which is the only evidence base a re-admission decision can use.
+municipality's only everyday name). **The relief valve is `RE_ADMITTED_NAMES` in `build_locale_matcher.py` — never the
+crosswalk's `former_municipalities` column**, which means "was its own incorporated municipality";
+writing a non-municipality there corrupts the rule and gets the name re-pruned by whoever applies
+it next. **King City was re-admitted 2026-08-17**, the other four were not: the bar is not fame but
+whether the rule's safety net exists — a dropped name almost always sits inside a municipality
+whose current name families also write, and King City had none, because bare "King" is 4 chars and
+excluded. Otherwise re-admission needs MEASURED demand: dropped names stay countable via
+`scripts/fixtures/pruned_former_names.csv` + the DROPPED NAMES section of `npm run gaps:areas`
+(which skips any name the valve has since put back, so it self-corrects).
 
 **R4 is now fully closed, better than E0b left it.** `york` → **York Region** by declared
 resolution (owner 2026-08-14) — 1,173,334 people getting their own region's name back — and

@@ -64,6 +64,7 @@
     "hillsdale": "simcoe",
     "holland landing": "york",
     "innisfil": "simcoe",
+    "king city": "york",
     "king township": "york",
     "leaside": "toronto",
     "long branch": "toronto",
@@ -3010,6 +3011,9 @@
     "kincardine": [
       "the Municipality of Kincardine, in the County of Bruce"
     ],
+    "king city": [
+      "King City, a former municipality of the Township of King, in the Regional Municipality of York"
+    ],
     "king township": [
       "the Township of King, in the Regional Municipality of York"
     ],
@@ -5857,6 +5861,12 @@
       "over": [
         "the City of Orillia"
       ]
+    }
+  },
+  "re_admitted": {
+    "king city": {
+      "to": "King",
+      "reason": "The rule drops it correctly — King City was never its own municipality, just the largest settlement in King Township. It is re-admitted under bar 2: bare 'King' is four characters and excluded as a risky bare alias, so the prune left the Township of King with NO everyday name at all — a family had to write 'King Township' or 'Township of King' to reach their own area. That is the one case the fallback argument does not cover. Owner decision 2026-08-17."
     }
   },
   "excluded_risky_bare": {

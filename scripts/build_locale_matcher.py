@@ -142,6 +142,32 @@ AMBIGUOUS_TOKEN_RESOLUTIONS: dict = {
 }
 
 
+# THE RELIEF VALVE (owner decision 2026-08-17). Names decision 4's rule DROPS, re-admitted one
+# at a time by explicit decision. It is deliberately NOT the `former_municipalities` column: that
+# column means "this place was its own incorporated municipality", and writing a name into it that
+# was not one would corrupt the rule and get the name re-pruned by the next person who applies it.
+# So the exception lives here, in the open, where it can be read and reversed.
+#
+# The bar for an entry, in order:
+#   1. MEASURED DEMAND in the no-match log (`npm run gaps:areas`, DROPPED NAMES) — never an
+#      argument about how well known a name is. Everyone thinks their example is the famous one.
+#   2. …OR the rule's own safety net is missing for this name. The prune is survivable because a
+#      dropped name almost always sits inside a municipality whose CURRENT name families also
+#      write: a Keswick family says "Georgina", a Malton family says "Mississauga". Where that
+#      fallback does not exist, the drop costs the municipality every everyday form it had, and
+#      waiting for the log means waiting while nobody can reach it.
+#   3. One entry, one reason, in writing, naming the municipality it routes to.
+RE_ADMITTED_NAMES = {
+    "King City": ("King", "The rule drops it correctly — King City was never its own municipality, "
+                          "just the largest settlement in King Township. It is re-admitted under "
+                          "bar 2: bare 'King' is four characters and excluded as a risky bare "
+                          "alias, so the prune left the Township of King with NO everyday name at "
+                          "all — a family had to write 'King Township' or 'Township of King' to "
+                          "reach their own area. That is the one case the fallback argument does "
+                          "not cover. Owner decision 2026-08-17."),
+}
+
+
 def normalize(text: str) -> str:
     """Fold a token or a haystack into the matcher's comparison form: lowercase, no
     apostrophes ("Jackson's Point" == "Jacksons Point"), hyphens and dashes as spaces
@@ -269,6 +295,19 @@ def build() -> dict:
                 add(alias, slug, f"former municipality of {muni}",
                     describe("former", alias, row=r), bare_name=alias)
 
+    # The relief valve, applied after the rule has had its say — so the diff between what the rule
+    # produced and what is served is always one readable list.
+    covered_rows = {r["municipality"]: r for r in sc.spine() if r.get("covered") != "false"}
+    for name, (muni, reason) in RE_ADMITTED_NAMES.items():
+        row = covered_rows.get(muni)
+        if row is None:
+            raise SystemExit(
+                f"RE_ADMITTED_NAMES[{name!r}] routes to {muni!r}, which is not a COVERED "
+                f"municipality. Either the area was never onboarded or the row moved — a "
+                f"re-admitted name that routes nowhere is worse than the drop it was undoing.")
+        add(name, slug_of_full[row["service_area"]], f"re-admitted name for {muni}",
+            describe("former", name, row=row), bare_name=name)
+
     tokens, uncovered, ambiguous, places = {}, {}, {}, {}
     risky, resolved, served_over_unserved = {}, {}, {}
     for key, c in sorted(candidates.items()):
@@ -354,6 +393,11 @@ def build() -> dict:
         },
         "resolved_ambiguous": resolved,
         "served_over_unserved": served_over_unserved,
+        # Names the former-municipality rule drops and an explicit decision put back. Read this
+        # next to notes/former_municipality_prune.md — together they are the whole story of what
+        # the prune cost and what was bought back.
+        "re_admitted": {normalize(n): {"to": m, "reason": r}
+                        for n, (m, r) in RE_ADMITTED_NAMES.items()},
         "excluded_risky_bare": risky,
         "_unused_risky_entries": unused,
     }
@@ -390,6 +434,8 @@ def main():
         f"{len(data['resolved_ambiguous'])} ambiguous but RESOLVED by declaration"
         f"{' (' + ', '.join(sorted(data['resolved_ambiguous'])) + ')' if data['resolved_ambiguous'] else ''} · "
         f"{len(data['served_over_unserved'])} kept by served-beats-unserved · "
+        f"{len(data['re_admitted'])} re-admitted by the relief valve"
+        f"{' (' + ', '.join(sorted(data['re_admitted'])) + ')' if data['re_admitted'] else ''} · "
         f"{len(data['excluded_risky_bare'])} dropped as risky bare forms\n")
 
 

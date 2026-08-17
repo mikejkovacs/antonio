@@ -786,10 +786,19 @@ and are declared there: `York` (a real former municipality, resolved to York Reg
 `Old Toronto` (a retronym for a real one).
 
 **MEASURED COST OF THE PRUNE, and it is not zero.** Five dropped names are the Malton class:
-Bramalea, Keswick, Malton, Aldershot, and **King City — flagged for the owner rather than left to
-the log**, because bare "King" is four characters and excluded as a risky bare alias, so King City
-was the only everyday name that reached that municipality at all. The relief valve stays EMPTY at
-ship, as the plan requires — and to make it operable, the prune writes
+Bramalea, Keswick, Malton, Aldershot and King City. **King City was RE-ADMITTED before the gate
+(owner decision 2026-08-17)**; the other four were not. The distinction is not fame, it is whether
+the rule's own safety net exists: a dropped name almost always sits inside a municipality whose
+CURRENT name families also write (a Keswick family says "Georgina"), and King City had no such
+fallback — bare "King" is four characters and excluded, so the prune left the Township of King with
+no everyday name at all. Measured, not assumed: `detect_locale("I live in King City")` returned
+`{areas: [], signal: None}` — no slice AND no location note, because the fuzzy length gate rejects
+`kingcity`(8) against `kingtownship`(12) before similarity is computed. The family would have been
+asked for a city they had just named. The relief valve is `RE_ADMITTED_NAMES` in
+`build_locale_matcher.py`, deliberately NOT the crosswalk's `former_municipalities` column (that
+column means "was its own incorporated municipality", and King City was not — writing it there
+would corrupt the rule and get it re-pruned by the next person who applies it). Otherwise the valve
+stays empty, as the plan requires — and to make it operable, the prune writes
 `scripts/fixtures/pruned_former_names.csv` (187 names with the area each used to reach) and
 `npm run gaps:areas` gained a DROPPED NAMES section. Without that the drop would have been
 invisible: nothing matches, the turn looks fine, and nothing anywhere records that the family
@@ -805,7 +814,8 @@ COVERED areas colliding still drops. Longest-token-first still wins over it, so 
 "Hamilton Township" gets the township recognised and no slice — the rule is about one token claimed
 twice, not a licence for a short covered name to swallow a longer unserved one.
 
-**THE EXCLUSION DIFF, read in full.** Covered tokens 288 → 144. **146 removed** (all pruned
+**THE EXCLUSION DIFF, read in full.** Covered tokens 288 → **145** (144 from the rule, plus
+`king city` from the relief valve). **146 removed** (all pruned
 aliases: simcoe 61, york 33, peel 21, halton 16, toronto 15). **2 added** — `york` (resolved) and
 `clearview` (unblocked: it was dropped as ambiguous between the Simcoe township and an Oakville
 neighbourhood, and the neighbourhood is gone). **0 moved.** Ambiguous 3 → **0**. Newly-ambiguous

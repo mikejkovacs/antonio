@@ -40,6 +40,7 @@ import { dirname, resolve } from "node:path";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FIXTURE = resolve(HERE, "../../scripts/fixtures/projected_ontario_crosswalk.csv");
 const PRUNED = resolve(HERE, "../../scripts/fixtures/pruned_former_names.csv");
+const MATCHER = resolve(HERE, "../prompt/locale_matcher.json");
 
 const url = process.env.DATABASE_URL;
 if (!url || url.includes("placeholder")) {
@@ -144,8 +145,13 @@ const droppedNames = (() => {
   const rows = parseCsv(readFileSync(PRUNED, "utf-8"));
   const head = rows.shift();
   const col = Object.fromEntries(head.map((h, i) => [h, i]));
+  // A name the relief valve has since put back is no longer dropped — reporting it as demand
+  // for a name we already serve would make the valve look like it had never been pulled. Read
+  // from the live matcher rather than from a second list, so this self-corrects on every
+  // re-admission without anyone remembering to edit the fixture.
+  const live = new Set(Object.keys(JSON.parse(readFileSync(MATCHER, "utf-8")).tokens));
   return rows
-    .filter((r) => r[col.dropped_name])
+    .filter((r) => r[col.dropped_name] && !live.has(norm(r[col.dropped_name])))
     .map((r) => ({
       token: norm(r[col.dropped_name]),
       name: r[col.dropped_name],

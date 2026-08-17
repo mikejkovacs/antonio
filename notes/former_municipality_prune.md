@@ -91,12 +91,24 @@ the relief valve was written for (a large community that was never its own munic
 | **Aldershot** | Burlington | a named GO station and everyday Burlington place name |
 | **King City** | King | the largest settlement in King Township — and King's ONLY reachable form today, because bare "King" is 4 characters and excluded as a risky bare alias. After the prune a King family reaches the York slice only by writing "King Township" or "Township of King" |
 
-**These are NOT re-admitted now.** The relief valve is empty at ship by design (plan step 2):
+**King City WAS re-admitted (owner decision 2026-08-17), before the gate ran.** The other four were
+not. The distinction is not how well known the name is — it is whether the rule's own safety net
+exists. The prune is survivable because a dropped name almost always sits inside a municipality
+whose CURRENT name families also write: a Keswick family says "Georgina", a Malton family says
+"Mississauga", an Aldershot family says "Burlington". **King City had no such fallback** — bare
+"King" is four characters and excluded as a risky bare alias, so the prune left the Township of
+King with no everyday name at all, and a family had to write "King Township" to reach their own
+area. Waiting for the log there means waiting while nobody can reach the municipality.
+
+The re-admission lives in `RE_ADMITTED_NAMES` in `scripts/build_locale_matcher.py`, deliberately
+NOT in the crosswalk's `former_municipalities` column — that column means "this place was its own
+incorporated municipality", and King City was not one. Writing it there would corrupt the rule and
+get the name re-pruned by the next person who applies it.
+
+**The other four are NOT re-admitted.** The relief valve is empty at ship by design (plan step 2):
 re-admission comes from measured frequency in the no-match log, never from argument — and
 the no-match signal shipped in this same session is what makes them measurable. E2's demand
-review reads the log. **King City is the one flagged for the owner** rather than left to the
-log, because it is not merely a lost alias — it is the only everyday name that reached that
-municipality at all.
+review reads the log.
 
 ## What was NOT added
 
