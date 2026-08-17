@@ -422,3 +422,49 @@ budget is re-set on evidence. Highest value among them: LifeShare/Host Family ho
 Burlington, Milton's Adapted Programs (a separate 1:3-to-1:1 disability stream, distinct from the
 ICAN inclusion supports W0 shipped), the Halton Hills camp inclusion support, CNIB free fare on
 Milton Transit, and One Stop Talk's same-day youth counselling.
+
+## 11. W0 — the shipping pass (2026-08-17)
+
+Halton's local tier: **25 rows -> 83**. Slice 19,127 -> 54,091 real tokens. Core byte-identical
+throughout, so the whole batch ships slice-only on a narrow gate.
+
+### 11a. What verification changed — the finding that matters more than the rows
+
+The W0 block called Halton "a shipping job, not a research job — nothing new needs finding."
+That is true of the FINDING and false of the FACTS. Roughly a quarter of the backlog's claims
+were wrong, and **two of them would have sent families to programmes that no longer exist**:
+
+| Claim, as the backlog carried it | What verification found |
+|---|---|
+| Project Lifesaver Halton, $400 + $60/yr, subsidies via the Region | **ABSENT.** Four independent checks converge: the halton.ca URL dissolves into its parent, the HRPS URL 404s, the fully-enumerated HRPS services menu omits it, and the community-index record carries the directory's own retirement disclaimer. The live answer is the Vulnerable Person Registry |
+| Rolling Horse "Buddy Bike" free tandem loan | **ABSENT.** Nothing on the shop's own site, its FAQ, or a directory record updated March 2026; the only support was a dead link on a non-canonical domain |
+| COAST "is explicitly not an emergency service" (E0d's critic, correcting E0c) | **Half right, and the half matters.** That disclaimer belongs to the Mobile Team. The phone line IS answered 24/7 by a live crisis worker. E0c and E0d were each half right and neither row was safe |
+| care-A-van "free to all riders since 2025-05-01" | **Refuted.** The existing row ("free for registered adult users with PRESTO") was already correct; "all" meant all registered customers |
+| Halton Region's recreation stream is "children 0-18 only" | **Refuted.** Recreation Connection admits childless adults and ODSP recipients |
+| Burlington's "Rec Connections", 1:4, "1:1 explicitly not available" | **The name does not exist.** The programme is "Accessible Recreation"; "Recreation Connection" is the REGION's fee-assistance stream. No source says 1:1 is unavailable — they are silent, which is a different claim |
+| "Rec Partners" (Halton Hills) | **Does not exist** in any Halton Hills source |
+| The four ODSP Employment Supports providers | **Retired model.** Employment Services Transformation replaced it; Fedcap Canada is sole SSM |
+| St. Joseph's Developmental Dual Diagnosis serves "Halton" | **City of Burlington only.** The wrong label sends three municipalities to a service that will not take them |
+| KidSport Halton | **No disability hook** (LICO+30%). Routing knowledge, not a row |
+| Friday Activity Night "20+" | **20-35, 1:10 ratio, sited in Acton** |
+| LIFA hospital bed cap "$3,600" | **$3,000 standard; $3,600 is the BARIATRIC tier** |
+| OW funeral and burial assistance | **A LIFA benefit, not OW-recipient-only** |
+| CLNH "Emergency Respite Home", HRCIF $264,117 | Operating name is **SafeBed**; catchment is **Halton Hills + Milton only**; the dollar figure could not be confirmed and is not carried |
+| CHAMPS "ages 20-35" | Traced to a search synthesis, never a Town page. **Not carried** |
+| Milton "Adapted Programs" = ICAN under another name | **Genuinely separate.** Milton's own page: "ICAN Support is not required for adapted programs." Both ship |
+
+**The lesson for W1 and W2, stated plainly: an adjudicated backlog is a list of LEADS, not rows.**
+E0d's judges ruled mostly from each candidate's own description — their own last column reads
+`no-judged-from-description`. The refutation rate above was measured against the BETTER-curated
+half of the pool (E0c's, at 92.3% adjudicated precision). Budget verification time accordingly;
+it is not a formality and it is where the defunct programmes get caught.
+
+### 11c. Deferred, declared, not forgotten
+
+- **Karis Disability Services' Halton catchment** and **Darling Home for Kids' province-wide
+  reach** — both are `serves_municipalities` edits, which is a RECLASSIFYING edit and a full gate
+  under §4A. This batch stayed slice-only deliberately.
+- **One Stop Talk should be promoted to CORE.** It is genuinely province-wide (free, same-day,
+  0-17, no referral) and is scoped to Halton here only to keep this batch narrow. Every area's
+  families should see it. Jurisdiction change = full gate.
+- **The Centre for Diverse Learners serves Hamilton too**; only the Halton half is carried.
