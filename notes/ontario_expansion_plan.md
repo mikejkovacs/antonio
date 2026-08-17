@@ -758,7 +758,7 @@ as a positive one and must not be reported as a failure.
 
 ## SESSION S1 — The municipality spine, and the ask (runs FIRST, before W0)
 
-*Paste from here. No paid golden run expected. Store-only + routing; no new benefit rows.*
+*Paste from here. Routing + ONE deliberate prompt edit (the ask cases); no new benefit rows. Gate-relevant — step 8 is a paid stop point.*
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL** — especially the **2026-08-14 locked
 decisions**, which changed the scope from 47 areas to 12 and split "geography" into Job 1 and Job 2.
@@ -779,13 +779,18 @@ catchments stay per-area, done during onboarding).
 2. **Former municipality names, by the decision-4 rule**: include a name only if the place was its own
    incorporated municipality before amalgamation. Source from the MMAH historical record. **Prune the 233
    live aliases to the same rule** — Tyandaga, Glen Abbey, Headon Forest, Brant Hills, Beaty, Coates,
-   Willmott, Falgarwood and their kind come out.
+   Willmott, Falgarwood and their kind come out. **Relief valve for names the rule drops but families say**
+   (Malton-class — a large community that was never its own municipality): the no-match signal (step 6) makes
+   these measurable in the turn log; a small curated exception list with the same reasoned-entry discipline
+   as `AMBIGUOUS_TOKEN_RESOLUTIONS` may re-admit a name on measured frequency — never on argument. Empty at
+   ship; E2's demand review reads the log.
 3. **Keep core flat.** Crosswalk ROWS render into slices, not core; core carries only a one-line municipality
    enumeration (`alpha_context_core.txt`, the `geography_crosswalk (…)` line). **Filter that line to covered
    areas only**, so adding several hundred uncovered municipalities costs zero core tokens.
    **Acceptance test, same as E0c's: `sh scripts/regenerate_artifacts.sh`, then diff `alpha_context_core.txt`
-   and every slice — byte-identical apart from the deliberate alias pruning. If anything else moved, stop and
-   understand why before continuing.**
+   and every slice — byte-identical apart from exactly TWO deliberate changes: the alias pruning (this step)
+   and the ask-behaviour prompt edit (step 6). If anything else moved, stop and understand why before
+   continuing.**
 4. **Rebuild the matcher and read the exclusion diff.** Disposition every newly-ambiguous token per the E0b
    policy.
 
@@ -820,10 +825,17 @@ catchments stay per-area, done during onboarding).
    the two cases (**no area matched** · **token ambiguous between these areas**). `locale_matcher.json`
    already carries `excluded_ambiguous` with the claiming areas; the serving code simply never reads it.
    Then implement decision 7's three cases in the prompt. **Answer first, ask second — never gate the first
-   answer on location.**
+   answer on location.** **Placement rule (cascade invariant): the no-match/ambiguous signal is per-request
+   content and rides in the MESSAGE STREAM, after the shared blocks — never in or ahead of the cached
+   core/slice prefix.** One per-request byte ahead of a breakpoint turns a shared cache entry per-user.
 7. **Fuzzy matching for voice.** Speech-to-text mangles proper nouns — "Tyandaga" arrives as "Ty and Daga".
    Voice is a first-class MVP requirement. Add phonetic/fuzzy matching over the token set. Municipality names
    are the easy case and are now most of the set, which is a second reason decision 4 helps.
+   **False-attach guard: fuzzy PROPOSES, it never attaches.** A fuzzy hit above threshold routes to the
+   ambiguous ask ("did you mean Milton?"), or attaches only when exactly one candidate clears a conservative
+   threshold AND no other candidate is close — a false attach serves a family the wrong region's data, which
+   is strictly worse than asking. Ship with negative fixtures (near-miss names that must NOT attach) in
+   `scripts/locale_fixtures.json`, both matcher implementations.
 8. **Golden gate (STOP POINT).** Routing changes can change which slice attaches, so this is gate-relevant
    even though no served byte moves. Run the standing suite subset per §4A; the attribution protocol applies.
    Estimate first and get owner go-ahead.
@@ -868,13 +880,26 @@ labour disruption** — owner ruling, dossier §7c-bis.
   a capped search is not an enumeration), and **every web search must append "Ontario"** or it collapses onto
   the UK namesake and poisons the news/what-ended sweep specifically.
 
+**Order and shipping — Halton FIRST, as its own deploy.** Halton's ~105 finds are verified-adjudicated,
+slice-only, narrow-gate, and serve real families TODAY — the argument that activated W0. Gate and ship the
+Halton batch (STOP POINTS: estimate + go-ahead, then push) BEFORE starting the five research retros; do not
+hold shipped value hostage to unfinished research. (Halton's shipping does not technically depend on S1 —
+covered-area matching already works — so if S1 stalls, Halton still ships.) The five research areas then
+gate and ship as a second batched deploy.
+
+**Circuit breaker on the unmeasured retro cost:** the 40–50%-of-an-area estimate is ASSUMED. After the FIRST
+research retro (Toronto), compare measured cost against it; if it is running >2× the assumption, PAUSE and
+report to the owner with the measured number before starting the remaining four — do not discover a 5×
+overrun at area five.
+
 **Per wave:**
 - **Fix the symmetry audit before trusting it.** It reads green for Halton today while HARP appears in
   `data/programs.csv` **zero times**, because a *finding* was recorded where a *shipped row* belongs. Make
   `scripts/audit_coverage_symmetry.py` verify that a `disposition=row` cell points at a row that exists in
   `data/`. Then re-run it across all six areas and resolve every flag.
 - Grid 100% dispositioned, every phone-only fact to `notes/phone_ledger.md`, `low` confidence does not ship.
-- **Gate (STOP POINT)** — estimate and get go-ahead. **Ship (STOP POINT)** — one batched deploy.
+- **Gate (STOP POINT)** — estimate and get go-ahead. **Ship (STOP POINT)** — the second deploy (the five
+  research areas; Halton already shipped first, above).
 
 **Close-out:** dossier per area · measured cost per retro area (this is the first real measurement of retro
 scope; the plan's 40–50% estimate is ASSUMED) · this plan updated.
@@ -890,9 +915,15 @@ scope; the plan's 40–50% estimate is ASSUMED) · this plan updated.
 2. **Finder-model decision:** run **the first area (Ottawa) with Sonnet-5 finders**, Opus orchestrator,
    Fable critic. E0d measured this configuration at **25/25 known-row recovery and 2.83× adjudicated
    shippable yield at 0.57× the tool calls** — but on one sample, so the wave gate is the second sample.
-   **If Ottawa's critic returns more than 2 shippable finds, give Ottawa another pass and run the remaining
-   four areas on Opus finders.** Do not spend a separate experiment on this; with 5 new areas instead of 41
-   the savings shrank about eightfold and the question is no longer worth its own session.
+   **Judge the model question WITHIN-WAVE, not against the universal acceptance bar** — the ≤2-critic-finds
+   threshold is every area's acceptance loop regardless of model (E0c's *frontier* critic found 7), so
+   "Ottawa's critic found >2" alone damns nothing. At close-out, compare Ottawa's dossier against the four
+   Opus areas on: adjudicated-shippable yield per tool call, first-pass critic-find count, and passes to
+   convergence. Ottawa materially worse on two of three → the remaining question is settled for Opus and
+   Windsor runs Opus finders; comparable or better → Windsor runs the cheap config. Ottawa still clears the
+   same acceptance bar as everyone (extra passes if needed) either way — the model verdict comes from the
+   comparison, never from whether extra passes were needed. Do not spend a separate experiment on this; with
+   5 new areas instead of 41 the savings shrank about eightfold.
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` — this block's own plan — in FULL** (locked owner decisions, standing constraints, the replanning protocol, milestones, and every DONE record above this block). This block is one session of that plan and inherits all of it.
 
@@ -900,10 +931,12 @@ scope; the plan's 40–50% estimate is ASSUMED) · this plan updated.
 (2) the production push (one batched deploy for the whole wave); (3) a judgment fork — including any
 recall/proactivity regression the attribution protocol sustains, and any cross-area interaction candidate
 that resists the allowlist decision. **Ground truth is the repo + project memory, not this prompt** — ground
-in `notes/ontario_wave_manifest.md` (this wave's rows), `landscape_onboarding_runbook.md` **v1.9** §4/§4A
-(the method — follow it, don't reinvent it), **`notes/dossiers/halton.md` (E0c's measured modality
-calibration — read §2, §3 and §5 before briefing a single finder agent)**, and the wave tracker's prior rows.
-Prereqs: E0, E0b, E0c GO. **This is the first wave; there are no prior waves to inherit from.**
+in `notes/ontario_wave_manifest.md` (this wave's rows), `landscape_onboarding_runbook.md` **v1.11** §4/§4A
+(the method — follow it, don't reinvent it; v1.11 carries the two silent-failure fixes from E0d's critic),
+**`notes/dossiers/halton.md`** and **`notes/e0d_results.md`** (the measured modality calibration — read both
+before briefing a single finder agent), and the wave tracker's prior rows.
+Prereqs: **S1 and W0 shipped.** Inherit from W0: the FIXED symmetry audit (row-exists check), the measured
+per-area retro costs, and the national/provincial funder register it built — reuse it, don't rebuild it.
 
 You're picking up **Antonio**. Job: onboard **Ottawa, Durham, Waterloo, London and Niagara** end-to-end to
 the six-test bar, gate, ship. **The bar is the world's best understanding of these areas' disability benefits
@@ -930,10 +963,13 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
    region name; separated-city handling per Phase A step 5; the manifest's area-name aliases; then regenerate
    the matcher and **read the exclusion-list diff**, dispositioning every newly-ambiguous token per the E0b
    policy (`AMBIGUOUS_TOKEN_RESOLUTIONS`, one reasoned entry, or drop).
-2. **Multi-modal finder passes, each modality blind to the others — run the FULL v1.9 table**, which now
-   includes **agency snowball**, **provincial programme → local delivery agent**, and **local news +
-   council/staff reports**. E0c measured those three as the highest-yield and they did not exist in v1.7.
-   **Continue until two consecutive passes across the full table surface zero new candidates** — record the
+2. **Multi-modal finder passes, each modality blind to the others — run the SIX modalities E0d measured as
+   producing shippable rows** (same set as W0): municipal sites (18/18 — never thin this one) · 211/community
+   index · the region's own site · provincial programme → local delivery agent · local news + council/staff
+   reports · agency snowball (high volume, 32% precision — filter its output, don't trust it as rows).
+   **Skip funding aggregators** (4 shippable of 33, measured) — reuse W0's province-wide funder register; run
+   a local-funder sweep only where a chapter is genuinely area-specific.
+   **Continue until two consecutive passes across the set surface zero new candidates** — record the
    convergence curve. E0c's Halton run needed more than three passes and still had holes; plan for four.
 3. **Adversarial critic pass:** a FRESH agent on the **frontier model (`model: fable` via the Agent tool)**,
    different search angles, scored solely on holes found, **and asked for structural criticisms as well as
@@ -943,8 +979,11 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
    pass, and re-run a FRESH critic. (Recovery-style bars are retired: E0c measured them saturated.)
 4. **Verification to the six-test bar** per candidate. **A fetch-only "not found" is NOT a verified absence**
    — it must survive a browser check, and the disposition names the method. Use the Phase B step 0 toolkit
-   (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Budget the WebSearch
-   allowance — the 200-call cap bound six of thirteen agents in E0c and this wave has five areas.**
+   (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Apply runbook v1.11's
+   two silent-failure rules: a CIOC keyword search caps at 145 records with NO marker — split the query until
+   every slice is under the cap; and every web search appends "Ontario" or it collapses onto UK namesakes.**
+   **Budget the WebSearch allowance — the 200-call cap bound six of thirteen agents in E0c and this wave has
+   five areas.**
    Thin-where-real allowed; every phone-only fact → `notes/phone_ledger.md`. `low` confidence = does not ship.
 5. **Depth:** the deep-dive rubric on each shipped programme, or an explicit thin-flag — never silently shallow.
 6. **The grid:** every template cell dispositioned — a row, or a **verified absence with source and date**.
@@ -961,22 +1000,24 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
 12. **Regenerate + measure:** `sh scripts/regenerate_artifacts.sh`; validators green; **report core tokens and
     the deepest slice** vs the absolute budgets (core warn 280K/fail 300K; slice warn 45K/fail 50K) in the
     tracker row. A budget warn = flag to the owner at the gate stop point; a fail = stop.
-13. **Gate (STOP POINT):** control = `--context-mode wave --wave-areas ottawa,durham,waterloo,london,niagara,toronto`;
+13. **Gate (STOP POINT):** control = `--context-mode wave` with `--wave-areas` **re-derived at run time: the
+    five new areas + every covered area whose scenarios run in the §4A subset** (the old hardcoded list
+    included `toronto` for the retro that moved to W0 — do not copy it; `diff_golden_arms.py` hard-fails on a
+    control thinner than the treatment, but derive the list right rather than paying a run to find out);
     treatment = the wave build. Both arms `--thinking disabled`, verified from the stamped results config.
     New areas' scenarios + the standing suite subset per §4A. Attribution protocol strictly: resample before
     believing any regression, and any regression surviving the first resample gets its attribution read done
     by a frontier-model (Fable) subagent; canaries #3/#7/#28 hand-read. **Also settle test #37's 3500-char
     cap here at ≥5 samples per arm** — E0b left it deliberately undecided with its five banked samples in the
     file. Zero sustained content regressions to ship.
-14. **Ship (STOP POINT):** one batched deploy (five new slices + the Halton slice + the core rewrite).
+14. **Ship (STOP POINT):** one batched deploy (five new slices + the core rewrite).
     Post-deploy: one real conversation in a NEW wave area — locale lands, slice attaches, the Neon row shows
     the exact core+slice sum; `npm run verify:turns` clean.
 15. **Close-out:** dossiers committed per area (`notes/dossiers/<slug>.md`); phone ledger updated; tracker row
     filled in `notes/ontario_wave_manifest.md`; **update this plan with anything W2 must inherit — especially
-    a measured per-area cost in wall-clock and agent count, since E2's capacity model is built from it.**
-    **Finally, write the `## SESSION W2` block into this plan** (W2's areas and retro area from the manifest)
-    so the owner pastes a ready block. **After W2:** include a one-paragraph wave-size recommendation
-    (stay 5–7 vs go 10–12) with the evidence.
+    a measured per-area cost in wall-clock and agent count (E2's capacity model is built from it) and the
+    within-wave Ottawa-vs-Opus comparison that settles W2's finder model** (the W2 block is already written;
+    update it, don't create it).
 
 ---
 
@@ -1106,7 +1147,7 @@ fetchability), `notes/phone_ledger.md`, runbook §4A, memories `layer-one-freshn
 `url-freshness-bot-block-false-negatives`, `layer1-url-freshness-pass-2026-07`.
 
 You're picking up **Antonio**. Job: fill `landscape_onboarding_runbook.md` **§8** (currently a stub) so that
-keeping 47 areas current is a described, repeatable operation. Required content, at minimum:
+keeping the **12 covered areas** current is a described, repeatable operation. Required content, at minimum:
 
 1. **Prioritization rule:** oldest `last_verified_date` first + event triggers (the data's
    `re_verification_trigger` rows with dated changes; program-rename/rate-change news).
@@ -1124,6 +1165,12 @@ keeping 47 areas current is a described, repeatable operation. Required content,
    under-planned; stale data destroys the trust the local tier exists to earn.**
 6. **Schedule the first cycle:** the original six areas' verification dates start aging out first — put dates
    against the first refresh pass and its gate class.
+7. **The demand review (replaces the retired W3 scope checkpoint):** each refresh cycle also reads
+   `npm run gaps:areas` and the S1 no-match log — measured demand from real families in uncovered areas
+   (the Wellington family is the standing example) and dropped-name frequency (the Malton-class exception
+   list). Set a threshold at which an uncovered area or a dropped name gets PROPOSED to the owner with its
+   numbers. Re-entering the retired waves is always an owner decision; this item exists so it is made on
+   measured demand, not anecdote.
 
 **Close-out:** runbook §8 filled; `layer1-refresh` skill pointed at it; memories
 (`layer-one-freshness-commitment`, `landscape-onboarding-runbook-plan`) updated; this plan updated.
@@ -1142,7 +1189,7 @@ file tracks only session status:
 | E0b — manifest + collisions + tooling | ✅ DONE 2026-08-12 — 41 areas partitioned 5/6/7/7/7/7/2; collisions measured (2 of 406 live tokens lost, W4) + policy decided; tooling + wave control arm committed; $0 golden |
 | E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | ✅ **DONE 2026-08-13 — VIABLE, second sample required before adoption.** Known rows **25/25**; adjudicated shippable novel finds **102 vs 36 = 2.83×** at **0.57× the tool calls** (5.0× per call). One regression: alias tokens 11/28, diagnosed as brief-fit. **Per-modality table revises E0c's calibration** — municipal sites 18/18, 211 index 31 shippable, snowball high-volume/32%-precision, funding aggregators 4-of-33. Critic could not run (Fable 529 ×4) → Opus substitute, excluded from both yields; **no convergence evidence this run.** $0 golden. Record: `notes/e0d_results.md` |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
-| **S1 — the municipality spine + the ask** | **NEXT — block written, paste verbatim.** Job 1 only. Province-wide municipality recognition with a `covered` flag · former-municipality names only, subdivisions pruned · `york` resolved rather than dropped (1,187,917 people) · served-beats-unserved · the ask plumbed into `locale.ts` · fuzzy matching for voice. Acceptance: core + slices byte-identical apart from the deliberate pruning |
+| **S1 — the municipality spine + the ask** | **NEXT — block written, paste verbatim.** Job 1 only. Province-wide municipality recognition with a `covered` flag · former-municipality names only, subdivisions pruned · `york` resolved rather than dropped (1,187,917 people) · served-beats-unserved · the ask plumbed into `locale.ts` · fuzzy matching for voice. Acceptance: core + slices byte-identical apart from the deliberate pruning + the deliberate ask prompt edit |
 | **W0 — retro the six covered areas** | READY after S1. **Halton = ship ~105 finds (no new research); Toronto/Hamilton/Peel/York/Simcoe = research.** Fixes the symmetry audit's row-exists check. This is where every current user is |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | READY after W0 — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
 | **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
