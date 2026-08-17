@@ -10,8 +10,9 @@ spine** so the system can always tell where a family is, or ask, (3) **12 servic
 bar** — the six covered today plus Ottawa, Durham, Waterloo, London, Niagara and Windsor, **76.1% of
 Ontario's municipal population**, (4) the **refresh method DEFINED** in runbook §8.
 
-**Session sequence:** **E0 → E0b → E0c → E0d *(all done)* → S1 (the spine) → W0 (retro the six covered) →
-W1 (Ottawa · Durham · Waterloo · London · Niagara) → W2 (Windsor) → E2 (refresh method).**
+**Session sequence:** **E0 → E0b → E0c → E0d → S1 *(all done; S1's gate is pending owner go-ahead)*
+→ W0 (retro the six covered) → W1 (Ottawa · Durham · Waterloo · London · Niagara) → W2 (Windsor) →
+E2 (refresh method).**
 
 **The 41-area sprint is retired.** `notes/ontario_wave_manifest.md` keeps the full 47-area partition as
 reference — the ordering work is sound and the areas beyond scope may be picked up later on measured demand
@@ -756,7 +757,142 @@ as a positive one and must not be reported as a failure.
 
 ---
 
-## SESSION S1 — The municipality spine, and the ask (runs FIRST, before W0)
+## SESSION S1 — The municipality spine ✅ DONE (2026-08-17) — **GATE PENDING OWNER GO-AHEAD**
+
+**Milestone M-S1 met apart from the gate.** Steps 1–7 shipped to `main` (`ab02b8f` the spine ·
+`04568c3` the prune, the routing and the ask · `8641a7b` gate prep). Step 8 is the standing paid
+stop point and is waiting on the owner. Job 1 only — no Job 2 column was touched.
+
+**The spine: 34 crosswalk rows → 414, at ZERO served cost.** Every Ontario municipality now has a
+row; 380 carry `covered=false` and nothing but a name, a designation, a tier and an upper tier.
+Names are never typed — `scripts/build_municipality_spine.py` reads the committed MMAH snapshot,
+and `validate_data.py` now checks COMPLETENESS in both directions, so a municipality missing from
+the spine fails the commit instead of costing one family their locale in silence.
+
+**MEASURED: core, all six slices and the compact artifact were byte-identical after the spine
+landed.** Three seams had to be closed to make that true, and the reconstruction check caught each
+one: the renderer filters uncovered rows out of compact and full mode; the slice geography filter
+also tests `covered`, because `geo_dest` is keyed by municipality NAME and Northumberland's
+Township of Hamilton would otherwise have ridden into the Hamilton slice on the City's
+destination; and the crosswalk's key becomes (municipality, tier, upper tier), since those two
+Hamiltons are the first rows in the file to share a name.
+
+**The prune: 233 aliases → 46, and the rule turned on one distinction.** A POLICE VILLAGE was not
+a municipality — it was a service district inside a township with no corporate existence — which is
+what drops Malton, Unionville, Oak Ridges, Hawkestone and Thornton despite their names. Sourced per
+municipality, with the evidence and the per-name decisions in
+**`notes/former_municipality_prune.md`**. Two names are kept on a reading rather than a bare fact
+and are declared there: `York` (a real former municipality, resolved to York Region) and
+`Old Toronto` (a retronym for a real one).
+
+**MEASURED COST OF THE PRUNE, and it is not zero.** Five dropped names are the Malton class:
+Bramalea, Keswick, Malton, Aldershot, and **King City — flagged for the owner rather than left to
+the log**, because bare "King" is four characters and excluded as a risky bare alias, so King City
+was the only everyday name that reached that municipality at all. The relief valve stays EMPTY at
+ship, as the plan requires — and to make it operable, the prune writes
+`scripts/fixtures/pruned_former_names.csv` (187 names with the area each used to reach) and
+`npm run gaps:areas` gained a DROPPED NAMES section. Without that the drop would have been
+invisible: nothing matches, the turn looks fine, and nothing anywhere records that the family
+already answered. E2's demand review reads it.
+
+**`york` resolves to York Region** — the single largest live recall repair in the table, 1,173,334
+people getting their own region's name back — written as a reasoned `AMBIGUOUS_TOKEN_RESOLUTIONS`
+entry with the owner decision dated in it.
+
+**Served-beats-unserved shipped, and it closes E0b's one predicted breakage before W4 could reach
+it.** A token claimed by one covered and one uncovered area goes to the covered one; only two
+COVERED areas colliding still drops. Longest-token-first still wins over it, so a family writing
+"Hamilton Township" gets the township recognised and no slice — the rule is about one token claimed
+twice, not a licence for a short covered name to swallow a longer unserved one.
+
+**THE EXCLUSION DIFF, read in full.** Covered tokens 288 → 144. **146 removed** (all pruned
+aliases: simcoe 61, york 33, peel 21, halton 16, toronto 15). **2 added** — `york` (resolved) and
+`clearview` (unblocked: it was dropped as ambiguous between the Simcoe township and an Oakville
+neighbourhood, and the neighbourhood is gone). **0 moved.** Ambiguous 3 → **0**. Newly-ambiguous
+tokens to disposition: **none** — served-beats-unserved absorbs every covered/uncovered collision,
+and there is only one. 1,304 tokens are now recognised-but-unserved. 18 new `RISKY_BARE_ALIASES`
+entries cover uncovered townships whose bare name is an ordinary word or a common surname
+(Marathon, Prince, Gordon…); London, Windsor, Kingston, Chatham, Cambridge and Perth are
+deliberately NOT listed, because for a municipality the bare name is usually the only form a
+family writes and four of them are areas this arc onboards.
+
+**Collisions re-measured, with a new arm that matters.** `measure_locale_collisions.py` had a
+6-area arm and a 47-area arm; the 47 is no longer a forecast of anything we intend to build. The
+12-area IN-SCOPE arm is new, and declared-resolved tokens are now separated from tokens actually
+lost. **MEASURED: 0 of 144 live tokens are lost across the entire remaining arc.**
+
+**The ask is plumbed.** `web/lib/locale.ts` returned an empty array and told the model nothing, so a
+dropped token and a family who mentioned no location were indistinguishable. It now returns
+`{areas, signal}` and names three cases: recognised-but-unserved, ambiguous between named places,
+and a probable speech-to-text mangling. **Cascade invariant honoured** — the signal is appended to
+the last user message, never to the system blocks; `lastUser` is captured before, so the turn log
+still records what the family wrote. The golden harness reproduces it on production's own condition
+(only when no slice attaches), so the gate grades the turns production sends.
+
+**Fuzzy matching ships with the guard that makes it safe.** Similarity on space- and
+punctuation-stripped forms — the trick for speech-to-text, which splits and rejoins proper nouns
+more often than it gets letters wrong. Fuzzy PROPOSES; it attaches only when one candidate clears
+0.92 AND the runner-up is 0.08 behind. **The negative fixtures earned their keep immediately:**
+"the waiting list is the barrier" scores 0.86 against Barrie — a better near-miss than "Missisaga"
+at 0.82. No threshold separates those, because the difference is not spelling; it is that one sits
+in a place-name position and the other is a noun in a sentence. Hence `PLACE_CUES`: a near-miss is
+only considered after "in", "near", "we live in" and their kind, or as a short bare answer. Parity
+now compares the WHOLE decision — areas and the exact signal text — across both implementations:
+**59 fixtures, python == runtime == expected.**
+
+**ACCEPTANCE TEST (step 3), classified line by line.** Everything that moved in core and the six
+slices: 45 alias-pruning rows, 12 lines of the core prose that DESCRIBES those aliases (it named
+Malton and Bramalea as aliases and would otherwise have been left contradicting the data — same
+change, declared), and 7 lines of the deliberate prompt edit. **Nothing else moved.**
+
+**MEASURED TOKENS (exact `count_tokens`), before → after:**
+
+| | before | after | |
+|---|---:|---:|---:|
+| **core** | 230,908 | **231,471** | +563 |
+| hamilton | 29,193 | 29,193 | 0 |
+| toronto | 24,349 | 24,247 | −102 |
+| peel | 14,864 | 14,699 | −165 |
+| halton | 18,553 | 18,386 | −167 |
+| york | 23,066 | 22,780 | −286 |
+| simcoe | 26,567 | 26,046 | −521 |
+| compact | 358,066 | 357,388 | −678 |
+
+Core at 77% of the 300K trigger; deepest slice at 58% of 50K. Prompt **v0.9.3**, DRAFTED.
+
+**Gate scenarios changed, and two of them had to be.** #50 required the model to NOTICE that "York"
+is ambiguous and refuse to answer locally — the owner decision inverts that, so a hedge is now the
+failure. #49 tested alias resolution through Bramalea, which the prune dropped; it moves to Port
+Credit, same two-hop shape. Both also carried a self-defeating context line — *'The words "Brampton"
+and "Peel" never appear'* contains both words, so the matcher attached Peel off the sentence
+claiming it wouldn't. Two scenarios added: **#51** a pruned name (must answer federal/provincial in
+full, then ask for the CITY, and name no municipality's transit program — the relief valve's canary)
+and **#52** a voice mangling (must OFFER the match as a question and never quote the location note
+back). Suite 49 → 51.
+
+### What W0 and W1 must know
+
+1. **`covered` is the flag onboarding flips.** It reads true only where a local tier exists today —
+   six areas, not the twelve in scope. Marking an area covered before its rows exist would tell
+   families we serve it. W1's Phase A flips Ottawa's rows as it fills `service_area` and the
+   regional-body columns.
+2. **`service_area` stays EMPTY on a spine row** and the validator now enforces it. That is a
+   deviation from the block as written (which called the column "unused" for uncovered rows) —
+   populating it would have created phantom areas in `area_groups()` and put un-onboarded areas
+   into the core enumeration.
+3. **Ajax is four characters.** `MIN_BARE_ALIAS_CHARS` will drop bare "ajax" even once Durham is
+   covered, leaving 126,666 people reachable only as "Town of Ajax". The heuristic exists for
+   township names that are ordinary words (King, Tiny, Tay, Essa) and is right for those; Ajax needs
+   a declared exemption when W1 onboards Durham. **Do not change the constant** — that would
+   re-admit those four bare tokens as a side effect and is a routing change needing its own gate.
+4. **The ambiguous-ask branch is implemented but unexercised by a real token** — `excluded_ambiguous`
+   is empty, and stays empty across all 12 in-scope areas. In practice the ask fires from a fuzzy
+   tie, which the fixtures do cover. W1's first genuine collision is its first live test.
+5. **The projected fixture gained two columns** (`upper_tier`, `former_municipalities_mmah`) and its
+   former-name derivation was fixed in four ways — the 2001 Hamilton amalgamation resolved to
+   nothing, renamed survivors dead-ended, containment was tested one way only, and dissolved
+   regions were being emitted as place names. 26 names were being dropped on the floor.
+
 
 *Paste from here. Routing + ONE deliberate prompt edit (the ask cases); no new benefit rows. Gate-relevant — step 8 is a paid stop point.*
 
