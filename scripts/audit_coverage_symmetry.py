@@ -53,7 +53,14 @@ import shard_classify as sc  # noqa: E402
 
 GRID = ROOT / "scripts" / "fixtures" / "coverage_grid.json"
 DISPOSITIONS = ROOT / "notes" / "coverage_grid_dispositions.csv"
-VALID_DISPOSITIONS = ("row", "verified-absence", "not-applicable")
+VALID_DISPOSITIONS = ("row", "verified-absence", "not-applicable", "phone-pending")
+
+# `phone-pending` (added W0, 2026-08-17) is the honest state for a cell whose answer is
+# genuinely not on the web — HARP is the standing example: three sweeps have now concluded it
+# needs a call, not more searching. It counts as UNSATISFIED and keeps flagging, because a
+# queued question is not coverage; what it buys is the distinction between "known, asked, and
+# waiting on a phone call" and "nobody has looked". It must name its notes/phone_ledger.md
+# line in `source`, so the flag and the ledger cannot drift apart.
 
 
 def load_grid():
@@ -195,7 +202,7 @@ def main():
         print(f"  BAD DISPOSITION  {a}/{c}: {v.get('disposition')!r} "
               f"(must be one of {VALID_DISPOSITIONS})")
     missing_source = [(a, c) for (a, c), v in dispositions.items()
-                      if v.get("disposition") in ("verified-absence", "row")
+                      if v.get("disposition") in ("verified-absence", "row", "phone-pending")
                       and not (v.get("source") or "").strip()]
     for a, c in missing_source:
         print(f"  UNSOURCED        {a}/{c}: a verified absence without a source is an assertion")
@@ -217,6 +224,10 @@ def main():
             if has_row or disp == "row":
                 if args.show_filled:
                     lines.append(f"    row              {cid:<34} {', '.join(found[area].get(cid, []))[:70]}")
+                continue
+            if disp == "phone-pending":
+                flags += 1
+                lines.append(f"    ** PHONE-PENDING   {cid:<32} {(d.get('source') or 'NO LEDGER REF')[:60]}")
                 continue
             if disp in ("verified-absence", "not-applicable"):
                 if args.show_filled:

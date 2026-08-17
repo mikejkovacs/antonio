@@ -78,7 +78,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
 LOCAL PROGRAMS — REGION OF HALTON
 ==============================================================================
 
-# programs (14 rows)
+# programs (39 rows)
 
 --- prog_halton_split (Subsidized Passes for Low Income Transit (SPLIT))
   program_id: prog_halton_split
@@ -286,13 +286,14 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No diagnostic gate. Income below the Low-Income Cut-Off + 25%; proof of residency + income. ODSP/OW documentation is accepted directly as income proof.
   typical_annual_value_notes: A percentage discount on program fees, scaled by income and household size (online calculator).
   application_lifecycle: periodic
-  renewal_interval_years: 1
+  renewal_interval_years: 2
   overview_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
   eligibility_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
   apply_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
   contact_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
   action_url: https://webforms.burlington.ca/Parks-and-Recreation/Recreation-Fee-Assistance
-  last_verified_date: 2026-06-03
+  program_mechanics: Approvals remain valid for two years, but you must still submit program-specific requests seasonally within that window.
+  last_verified_date: 2026-08-17
   confidence: medium
 
 --- prog_milton_financial_assistance (Recreation Financial Assistance (Milton))
@@ -467,6 +468,668 @@ LOCAL PROGRAMS — REGION OF HALTON
   last_verified_date: 2026-08-06
   confidence: high
 
+--- prog_oakville_inclusion_support (Inclusion and Support Services (Town of Oakville Recreation))
+  program_id: prog_oakville_inclusion_support
+  name: Inclusion and Support Services (Town of Oakville Recreation)
+  short_name: Oakville Inclusion & Support
+  plain_language_summary: Oakville's recreation department will put support in place so your family member can actually take part in a regular Town program — including one-on-one Aquadapt swimming lessons for participants with disabilities. The part most families don't know: a personal support worker who comes along is admitted free and does not need to register. The one exception is the Healing Waters non-instructional drop-in swim, where both the therapist and the client pay admission. A support worker attending a child or youth program needs a vulnerable-sector police check and valid First Aid/CPR-C.
+  jurisdiction: local_on
+  serves_municipalities: Oakville
+  administering_tier: city
+  administering_body: Town of Oakville (Recreation and Culture)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No income test and no diagnosis gate. Support is arranged to match the participant's need; 1:1 Aquadapt swim lessons are specifically for participants with disabilities.
+  typical_annual_value_notes: Regular program fees apply to the participant. The support person / PSW is free — except at the Healing Waters drop-in swim, where both pay.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  eligibility_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  apply_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  contact_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  action_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_burlington_accessible_recreation (Accessible Recreation (City of Burlington))
+  program_id: prog_burlington_accessible_recreation
+  name: Accessible Recreation (City of Burlington)
+  short_name: Burlington Accessible Recreation
+  plain_language_summary: Burlington runs two different kinds of support so someone with a disability can take part in city recreation: specialized programming staffed at one worker to four participants, and integrated programs where extra staff are added to a regular class. It is open to ages 4 and up with no disability-type restriction. If cost is the barrier as well, the City's separate Recreation Fee Assistance program is the one to apply for alongside this.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: City of Burlington (Recreation, Community and Culture)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 4
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Stated as for all ages and abilities, with no disability-type gate — unlike the physical-disability-only gates on several charitable equipment programs.
+  typical_annual_value_notes: Regular program fees apply; fee assistance is a separate application.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
+  eligibility_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
+  apply_url: https://www.burlington.ca/en/live-and-play/Registration-Information.asp
+  contact_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
+  action_url: https://www.burlington.ca/en/live-and-play/Registration-Information.asp
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_milton_ican (ICAN Inclusion Supports (Town of Milton))
+  program_id: prog_milton_ican
+  name: ICAN Inclusion Supports (Town of Milton)
+  short_name: Milton ICAN
+  plain_language_summary: Milton pays for the inclusion worker — ICAN support costs nothing on top of the regular program fee. You register for 'ICAN Seasonal Program Support' at $0, fill in an 'All About Me' form once, and staff confirm the placement. Workers help with diapering, bathroom prompting and feeding, but do not provide g-tube feeding or other specialized medical care. ICAN support also covers KidsCAN CAMP, Milton's shorter-day summer camp. Free sensory kits — noise-cancelling ear covers, fidget toys, weighted lap pads, textured seat cushions — can be borrowed at Milton Sports Centre, Milton Leisure Centre and Sherwood Community Centre. Spaces are limited, so register early: this is free but it is not guaranteed.
+  jurisdiction: local_on
+  serves_municipalities: Milton
+  administering_tier: city
+  administering_body: Town of Milton (Recreation Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate, but there is a real functioning-level expectation: ICAN serves participants who can manage in larger group settings of 15-30 people with staff assistance and can handle transitions in a faster-paced environment. Milton does not publish a staffing ratio. It is not a 1:1 programme.
+  typical_annual_value_notes: Inclusion support is provided by paid Town staff at no extra cost; regular program fees still apply.
+  application_lifecycle: periodic
+  overview_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  eligibility_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  apply_url: https://www.milton.ca/en/arts-and-recreation/town-of-milton-summer-camp-inclusion-supports.aspx
+  contact_url: https://forms.milton.ca/ContactUs/Recreation
+  action_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_hills_friday_activity_night (Friday Activity Night (Town of Halton Hills))
+  program_id: prog_halton_hills_friday_activity_night
+  name: Friday Activity Night (Town of Halton Hills)
+  short_name: Halton Hills Friday Activity Night
+  plain_language_summary: A 12-week Friday evening social program for adults aged 20 to 35 with an intellectual or developmental disability, run at the Acton Youth Centre from 19:30 to 21:00. The participant needs to be able to toilet independently and to work in a group at one staff to ten participants. A support worker may attend at no additional charge. There is a free TRY IT! preview session before registration opens, which is the low-risk way to find out whether it fits.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills
+  administering_tier: city
+  administering_body: Town of Halton Hills (Recreation and Parks)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 20
+  age_max: 35
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Participant must have an intellectual/developmental disability, be able to toilet independently, and be able to work with a 1:10 group ratio. The age band is 20-35 — there is an upper bound, so this is not an answer for someone older.
+  typical_annual_value_notes: 12-week registered session. Fall 2026: residents $152.28, non-residents $182.73. Support workers attend at no additional charge.
+  application_lifecycle: periodic
+  overview_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  eligibility_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  apply_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  contact_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  action_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_burlington_low_income_property_tax (Low-Income Property Tax Reduction for Persons with Disabilities (City of Burlington))
+  program_id: prog_burlington_low_income_property_tax
+  name: Low-Income Property Tax Reduction for Persons with Disabilities (City of Burlington)
+  short_name: Burlington $575 Tax Reduction
+  plain_language_summary: A $575 reduction on your Burlington property taxes if you receive ODSP income support. Read that gate carefully, because it is narrower than people expect: receiving the Canada Pension Plan disability benefit or holding the Disability Tax Credit does NOT qualify you on its own — it has to be ODSP monthly payments. Apply by December 31 of the tax year, with your most recent T5007 Statement of Benefits showing payments in Box 11. The reduction is applied to the tax account after the September instalment.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: City of Burlington (Finance — Tax Section)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 18
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: odsp_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Must be a low-income person with a disability receiving ODSP INCOME SUPPORT (monthly payments). Burlington states explicitly that CPP-D or the DTC alone do not qualify. Note the divergence from the REGIONAL deferral, whose gate is broader and does accept CPP-D — a family reading 'Halton disability property tax help' can easily assume one gate applies to both.
+  typical_annual_value_low: 575
+  typical_annual_value_high: 575
+  typical_annual_value_notes: $575 reduction on the current year's property taxes.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
+  amount_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
+  eligibility_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
+  apply_url: https://webforms.burlington.ca/Finance/Low-Income-Property-Tax-Program
+  contact_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
+  action_url: https://webforms.burlington.ca/Finance/Low-Income-Property-Tax-Program
+  funding_period_rules: Deadline: December 31 of the current tax year.
+  program_mechanics: Documentation: most recent (one year prior) T5007 Statement of Benefits with payments in Box 11, plus confirmation from the Ministry of Children, Community and Social Services of ODSP income support.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_burlington_accessible_parking_free (Free Municipal Parking for Accessible Permit Holders (City of Burlington))
+  program_id: prog_burlington_accessible_parking_free
+  name: Free Municipal Parking for Accessible Permit Holders (City of Burlington)
+  short_name: Burlington Free Accessible Parking
+  plain_language_summary: In Burlington's municipal lots and garages, a valid accessible parking permit gets you free parking for the maximum time allowed. This is worth knowing precisely because the neighbouring town does the opposite — in Oakville, accessible permit holders still have to pay in paid areas, including at Oakville Trafalgar Memorial Hospital.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: City of Burlington
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Gated only on holding a valid Ontario Accessible Parking Permit (free to obtain, renew or replace from ServiceOntario) or a City-issued veteran permit.
+  typical_annual_value_notes: Free parking for the maximum time allowed, in municipal lots and garages.
+  application_lifecycle: one_time
+  overview_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
+  eligibility_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
+  contact_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_oakville_windrow (Driveway Windrow Snow Clearing (Town of Oakville))
+  program_id: prog_oakville_windrow
+  name: Driveway Windrow Snow Clearing (Town of Oakville)
+  short_name: Oakville Windrow Clearing
+  plain_language_summary: The Town clears the ridge of snow the plough leaves across your driveway. Registration is capped at 1,100 driveways and is first-come-first-served, but there is a priority window that opens first for residents who are 65+, have a physical disability or medical condition, or have no able-bodied person under 65 living at the address. Missing the priority window is how eligible people end up without it.
+  jurisdiction: local_on
+  serves_municipalities: Oakville
+  administering_tier: city
+  administering_body: Town of Oakville
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Priority (Phase 1) registration for residents 65+, with a physical disability or medical condition, or with no able-bodied person under 65 at the address. Everyone else registers in Phase 2 if space remains.
+  typical_annual_value_notes: 2025-26 season fee $184 + HST ($207.92). Capped at 1,100 driveways.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  eligibility_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  apply_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  contact_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  action_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  funding_period_rules: Season runs Dec 1 - Mar 31. Priority registration opens in early October, before general registration.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_burlington_windrow (Windrow Clearing Program (City of Burlington))
+  program_id: prog_burlington_windrow
+  name: Windrow Clearing Program (City of Burlington)
+  short_name: Burlington Windrow Clearing
+  plain_language_summary: Burlington clears the plough ridge from your driveway, at half price if you qualify. The reduced rate reaches further than most people assume: you qualify if you are 65+, or have a disability or physical limitation with no able-bodied person aged 16-65 at the property, or receive GIS or ODSP, or are already enrolled in the City's Recreation Fee Assistance or Transit Low Income Pass. If you are on any of those, you are already eligible and do not need a new assessment.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: City of Burlington
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: gis_odsp_or_city_program_enrolment
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Reduced rate for residents 65+, OR with a disability/physical limitation and no able-bodied person aged 16-65 at the property, OR receiving GIS or ODSP, OR enrolled in Burlington's Recreation Fee Assistance or Transit Low Income Pass.
+  typical_annual_value_notes: $150 + HST regular; approximately $75 + HST for eligible residents — a 50% reduction approved by Council in June 2026, alongside a response-time improvement from 12 hours to 8.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  eligibility_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  apply_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  contact_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  action_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  funding_period_rules: Season Dec 1 - Mar 31; registration dates for the coming season are announced each September.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_milton_windrow (Windrow Removal Program (Town of Milton))
+  program_id: prog_milton_windrow
+  name: Windrow Removal Program (Town of Milton)
+  short_name: Milton Windrow Removal
+  plain_language_summary: Milton clears the plough ridge from the end of your driveway for $69 a season if you are 65+ or a person with a disability living within Milton's boundaries. It triggers only when snowfall passes 10cm and only after the Town has finished plouging the roads, so expect it within about 36 hours of the plough, not immediately.
+  jurisdiction: local_on
+  serves_municipalities: Milton
+  administering_tier: city
+  administering_body: Town of Milton
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Residents 65+ and persons with disabilities living within Milton's boundaries.
+  typical_annual_value_notes: $69 for the season.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  eligibility_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  apply_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  contact_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  action_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  funding_period_rules: Season Dec 1 - Mar 31. Registration windows close ahead of the season; a mid-winter applicant waits for the next one.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_hills_taxi_scrip (Taxi Scrip Program (Town of Halton Hills))
+  program_id: prog_halton_hills_taxi_scrip
+  name: Taxi Scrip Program (Town of Halton Hills)
+  short_name: Halton Hills Taxi Scrip
+  plain_language_summary: Registered ActiVan users can buy a book of taxi coupons worth $20 for $12 — a 40% discount on regular taxi fare with a participating company. If you are on Ontario Works or ODSP you can buy the books at half price again through the Region's SPLIT subsidy, so the two stack. One thing to plan around: only one taxi company still participates, so book further ahead than the price alone would suggest.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills
+  administering_tier: city
+  administering_body: Town of Halton Hills (Transportation and Public Works)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Registered ActiVan members only, so it inherits ActiVan's eligibility (persons with a disability, and seniors 65+).
+  typical_annual_value_notes: Each book: $20 face value (20 x $1 coupons) for $12. Low-income residents, including those on OW or ODSP, buy at 50% of that cost through SPLIT.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  eligibility_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  apply_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  contact_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  action_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_healthcare_bag_tags (Healthcare Bag Tags (Halton Region))
+  program_id: prog_halton_healthcare_bag_tags
+  name: Healthcare Bag Tags (Halton Region)
+  short_name: Halton Healthcare Bag Tags
+  plain_language_summary: If someone in the household has a medical condition that produces extra waste — incontinence supplies, ostomy or other medical waste — Halton gives you up to 40 free tags a year so that waste is collected with your regular garbage instead of counting against your bag limit. Order online; tags arrive within 10 business days. If you would rather not wait, three Halton depots take the waste directly with no tag and no order.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Region (Waste Management)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For households where a person is experiencing a medical condition. No diagnosis list and no income test; you must be on residential curbside collection. In Halton Hills the service reaches collection areas A and B only.
+  typical_annual_value_notes: Up to 40 tags per 12-month period, free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
+  eligibility_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
+  apply_url: https://apps.halton.ca/SelfServiceWebE/Request.mvc/DiaperDisposal
+  contact_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
+  action_url: https://apps.halton.ca/SelfServiceWebE/Request.mvc/DiaperDisposal
+  program_mechanics: Waste goes in black garbage bags with the tag visible and is collected every other week with regular garbage. Drop-off alternative, no tag or order needed: Halton Waste Management Site, 5400 Regional Rd 25, Milton (Mon-Sat 8:00-16:30); Leferink Transfer Station, 57 Armstrong Ave, Georgetown (Mon-Fri 8:00-16:30, Sat 9:00-15:00); Norjohn Transfer Station, 5030 Mainway Rd, Burlington (Sat 9:00-13:00).
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_assisted_cart_collection (Assisted Wheeled Cart Collection Service (Halton Region))
+  program_id: prog_halton_assisted_cart_collection
+  name: Assisted Wheeled Cart Collection Service (Halton Region)
+  short_name: Halton Assisted Cart Collection
+  plain_language_summary: If a disability or physical limitation means you cannot get your waste carts to the curb and nobody at home can help, Halton's collection contractor will come onto the property, take the carts from an agreed spot and bring them back. It is free, and a medical professional signs a confirmation form. The catch is timing rather than eligibility: it is tied to the region's wheeled-cart rollout, so you can only request it once your own household has been notified that its carts are coming.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Region (Waste Management)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Residents living with a disability or physical limitation and no one available to help. A medical professional must sign a confirmation form. The designated cart location has to be at the front or side of the house, accessible and free of obstacles.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
+  eligibility_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
+  contact_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
+  funding_period_rules: Availability is gated by the wheeled-cart rollout phase for your address, not by a date the Region publishes centrally. Requests are made after your household is notified.
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_halton_owa_dental (Ontario Works Adults Emergency Dental and Denture Program (Halton Region))
+  program_id: prog_halton_owa_dental
+  name: Ontario Works Adults Emergency Dental and Denture Program (Halton Region)
+  short_name: Halton OWA Dental
+  plain_language_summary: Halton Region funds urgent dental care for adults 18-64 who receive Ontario Works — pain, infection or trauma, plus some non-emergency work in special circumstances, all pre-approved. Call 311 BEFORE you go to the dentist to confirm coverage; going first and claiming after does not work. One thing that catches families out: if you are on ODSP rather than Ontario Works, this is not your programme. ODSP adult dental is a provincial benefit administered by Accerta and used directly at any participating dentist, with no call to Halton needed.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Region (Public Health — Oral Health)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 64
+  gateway_program_id: prog_ow
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: ontario_works_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Ontario Works recipients aged 18-64. ODSP recipients are NOT eligible for this programme and should use the provincial ODSP dental benefit (Accerta-administered) instead. It is for urgent need, not ongoing routine dental care, and it is not an insurance plan.
+  typical_annual_value_notes: Covers emergency care for pain, infection or trauma, and non-emergency services in special circumstances. Denture coverage requires predetermination; limits and maximums apply. All fee-guide-bound and pre-approved.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  eligibility_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  apply_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  contact_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  action_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  program_mechanics: Eligible adults must contact Halton Region by calling 311 BEFORE visiting the dentist, to confirm Ontario Works coverage. Nothing is reimbursed after the fact without that pre-approval. The Canada Dental Care Plan can be coordinated with these benefits if the dentist agrees.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_housing_related_supports (Housing with Related Supports (Halton Region))
+  program_id: prog_halton_housing_related_supports
+  name: Housing with Related Supports (Halton Region)
+  short_name: Halton Housing with Related Supports
+  plain_language_summary: Halton Region holds agreements with three providers at four locations offering 24-hour residential care — accommodation, meals and help with daily living — for adults who need supervision but not long-term care. The Region's own description of who it serves includes people with developmental disabilities alongside people with severe and chronic mental illness or cognitive impairments and frail older adults. Placement is coordinated centrally through 311, so start there rather than approaching a residence directly.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Region (Housing Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: developmental_disability|mental_health|any
+  diagnosis_gate_notes: The programme as a whole names three populations: people with severe and chronic mental illness and/or cognitive difficulties or impairments; frail older adults not eligible for long-term care; and people with developmental disabilities. That is a blended list across four sites, not a per-site promise — the two publicly named residences describe their own eligibility in psychiatric and cognitive-impairment terms. An adult with a developmental disability and no psychiatric comorbidity should confirm fit at intake rather than assume a placement.
+  typical_annual_value_notes: No rates published. Fee assistance is available at one named site; billing at the other routes through the Office of the Public Guardian and Trustee.
+  application_lifecycle: one_time
+  overview_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
+  eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
+  contact_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_halton_funeral_burial (Funeral and Burial Assistance (Halton Region Low-Income Financial Assistance))
+  program_id: prog_halton_funeral_burial
+  name: Funeral and Burial Assistance (Halton Region Low-Income Financial Assistance)
+  short_name: Halton Funeral and Burial Assistance
+  plain_language_summary: Halton Region will help pay for a funeral where the estate cannot cover it. The single most important thing to know is the order of operations: do not order or pay for anything before Halton approves it, because nothing purchased beforehand is reimbursed. Two levels exist — basic support covers a simple burial or cremation with a graveside service only, and traditional support adds visitation and a service. This is not limited to people who were on Ontario Works; it runs through the Region's low-income assistance programme and turns on whether the estate can pay.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Region (Social and Community Services)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: estate_and_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For deceased Halton residents whose estates cannot cover the cost of a funeral. NOT restricted to Ontario Works or ODSP recipients — it sits under Halton's Low-Income Financial Assistance umbrella, not the Ontario Works programme.
+  typical_annual_value_notes: Two tiers, neither with a published dollar figure: basic support (simple burial or cremation, graveside service only, no visitation) and traditional support (burial or cremation, visitation and service).
+  application_lifecycle: one_time
+  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  eligibility_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  apply_url: https://one.halton.ca/311/s/lifa-funeral-home-page
+  contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  action_url: https://one.halton.ca/311/s/lifa-funeral-home-page
+  program_mechanics: Do not order or pay for any service or item before getting approval from Halton Region staff — anything purchased before approval is not reimbursed. This applies to the funeral contract itself.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_hrps_vulnerable_person_registry (Vulnerable Person Registry (Halton Regional Police Service))
+  program_id: prog_hrps_vulnerable_person_registry
+  name: Vulnerable Person Registry (Halton Regional Police Service)
+  short_name: HRPS Vulnerable Person Registry
+  plain_language_summary: A free, voluntary police registry for someone who may wander, has difficulty communicating, or is drawn to water or construction sites. You record their routines, the strategies that calm them, their medical conditions and optionally a photo, so that if police are ever involved the encounter goes differently. Two things worth knowing: it covers people who work, go to school or daycare, or regularly spend time in Halton even if they live elsewhere; and it expires every year. You get a reminder a month ahead, but renewing is on you, and a lapsed registration fails silently.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton Regional Police Service (Victim Services Unit)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For people who may wander, have issues communicating, or have an obsession or attraction to things such as water or construction sites. No disability-type exclusion. CATCHMENT IS WIDER THAN RESIDENCY: it admits people who attend school, daycare or work in Halton, or regularly attend the region, without living there.
+  typical_annual_value_notes: Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  eligibility_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  apply_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  contact_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  action_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  funding_period_rules: Registration expires annually. A reminder goes out one month before expiry, but renewing is the registrant's responsibility.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_project_search (Project SEARCH Halton)
+  program_id: prog_halton_project_search
+  name: Project SEARCH Halton
+  short_name: Project SEARCH Halton
+  plain_language_summary: A full school-year, unpaid internship inside a hospital for students aged 18-21 with an intellectual or developmental disability, in their final year of school eligibility. Two sites: Oakville Trafalgar Memorial Hospital with the public board and Community Living Oakville, and Milton District Hospital with the Catholic board and Community Living North Halton. Students rotate through real hospital jobs with a teacher and job coach on site. Applications go through the school board's transition or Community Pathways program in winter or early spring for the following September — so the year to ask is the year before you want the placement.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Milton
+  administering_tier: city
+  administering_body: Halton District School Board / Halton Catholic District School Board with Halton Healthcare and Community Living
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Students 18-21 with a developmental or intellectual disability who are registered at an HDSB school (Oakville site) or an HCDSB school (Milton site). Referral comes through the school board's transition/Community Pathways programme, not by open application.
+  typical_annual_value_notes: Unpaid internship, no fee. One school year (nine months at the Oakville site).
+  application_lifecycle: one_time
+  overview_url: https://projectsearchhalton.ca/about1.html
+  eligibility_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
+  apply_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
+  contact_url: https://projectsearchhalton.ca/about1.html
+  action_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
+  funding_period_rules: Annual intake. Apply in winter or early spring for a September start; pre-placement medical clearances and police checks are due in mid-August before the cohort begins.
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_hcdsb_grow (GROW — Developmental Disabilities Employment Skills Program (Thomas Merton Centre, Oakville))
+  program_id: prog_hcdsb_grow
+  name: GROW — Developmental Disabilities Employment Skills Program (Thomas Merton Centre, Oakville)
+  short_name: GROW (Thomas Merton)
+  plain_language_summary: A free adult employment-skills programme at the Catholic board's Thomas Merton Centre in Oakville, for adults 18+ who are out of school. Read the eligibility before you get your hopes up, because the title is misleading: despite being badged for developmental disabilities, applicants must be able to work independently WITHOUT the aid of a support worker, and must meet Canadian Language Benchmark Level 6. If the person you care for needs support-worker assistance on the job, this is not the programme for them — and it is one of the most commonly mis-recommended in Halton for exactly that reason.
+  jurisdiction: local_on
+  serves_municipalities: Oakville
+  administering_tier: city
+  administering_body: Halton Catholic District School Board (Thomas Merton Centre for Adult and Continuing Education)
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Aged 18 or over and not in school; must be able to work independently, WITHOUT the aid of a support worker; must meet Canadian Language Benchmark Level 6. Those two requirements exclude a person with a more significant developmental disability, despite the programme's name. Assessment and registration required; space is limited.
+  typical_annual_value_notes: No cost stated.
+  application_lifecycle: periodic
+  overview_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  eligibility_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  apply_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  contact_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  action_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_clnh_safebed_respite (Developmental Emergency Safe Bed Respite (Community Living North Halton))
+  program_id: prog_clnh_safebed_respite
+  name: Developmental Emergency Safe Bed Respite (Community Living North Halton)
+  short_name: CLNH SafeBed Respite
+  plain_language_summary: Emergency respite beds for adults with a developmental disability in North Halton when a placement breaks down or a caregiver can no longer cope. Access is through Developmental Services Ontario Central West rather than by calling the agency directly. Two limits to know before you rely on it: it serves Halton Hills and Milton only, not Burlington or Oakville, and DSO's own urgent-need line runs weekdays 09:00-16:30, so it is not a middle-of-the-night route.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills|Milton
+  administering_tier: city
+  administering_body: Community Living North Halton
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Adults with a developmental disability in crisis or complex-needs situations. DSO confirmation is the route in. Catchment is North Halton — Halton Hills and Milton — not the whole region.
+  application_lifecycle: one_time
+  overview_url: https://clnh.on.ca/
+  eligibility_url: https://clnh.on.ca/
+  contact_url: https://clnh.on.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_erinoak_family_support_fund (Family Support Fund (ErinoakKids))
+  program_id: prog_erinoak_family_support_fund
+  name: Family Support Fund (ErinoakKids)
+  short_name: ErinoakKids Family Support Fund
+  plain_language_summary: ErinoakKids holds a fund of up to $3,000 for equipment and supports families cannot otherwise afford, for children and youth already connected to the centre. Ask your ErinoakKids team about it — it is not something families are routinely told about, and it can cover the gap the Assistive Devices Program leaves.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 21
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family_need
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For children and youth receiving ErinoakKids services. ErinoakKids' catchment is Peel, Halton and Dufferin.
+  typical_annual_value_high: 3000
+  typical_annual_value_notes: Up to $3,000, for equipment and related supports.
+  application_lifecycle: one_time
+  overview_url: https://www.erinoakkids.ca/
+  eligibility_url: https://www.erinoakkids.ca/
+  contact_url: https://www.erinoakkids.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_halton_library_sensory_kits (Library Sensory Kits (Burlington, Milton and Halton Hills public libraries))
+  program_id: prog_halton_library_sensory_kits
+  name: Library Sensory Kits (Burlington, Milton and Halton Hills public libraries)
+  short_name: Halton Library Sensory Kits
+  plain_language_summary: Three of Halton's four library systems lend free sensory kits — fidget items, noise-cancelling headphones, weighted lap pads, wobble or wiggle seats. Burlington's are borrowed at an information desk with a library card for up to three hours and stay IN the branch; Milton's Sensory Solutions Kit is at the second-floor Reference Desk; Halton Hills circulates sensory items through its Library of Things at the Georgetown and Acton branches. Oakville is the exception: it has no lending kit, but it does have a bookable Multisensory Room at the Woodside branch, which is a different and in some ways better thing.
+  jurisdiction: local_on
+  serves_municipalities: Burlington|Milton|Halton Hills
+  administering_tier: city
+  administering_body: Burlington Public Library / Milton Public Library / Halton Hills Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis or age gate — Burlington's are for customers of any age. A library card is needed to borrow.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.bpl.on.ca/news/sensory-kits
+  eligibility_url: https://www.bpl.on.ca/resources/kits
+  contact_url: https://www.bpl.on.ca/news/sensory-kits
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- prog_halton_hills_magnuscards (MagnusCards — Halton Hills decks (ActiVan, Library, Recreation))
+  program_id: prog_halton_hills_magnuscards
+  name: MagnusCards — Halton Hills decks (ActiVan, Library, Recreation)
+  short_name: MagnusCards Halton Hills
+  plain_language_summary: Free step-by-step visual card decks, designed using ABA principles, built specifically for Halton Hills' own services — riding ActiVan, using the library, going to a recreation programme. They walk a person through the actual local routine rather than a generic one, which is what makes them worth more than a general life-skills app.
+  jurisdiction: local_on
+  serves_municipalities: Halton Hills
+  administering_tier: city
+  administering_body: Town of Halton Hills
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate — free to download and use.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.haltonhills.ca/
+  contact_url: https://www.haltonhills.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_burlington_embracing_ability (Embracing Ability (Burlington Soccer Club))
+  program_id: prog_burlington_embracing_ability
+  name: Embracing Ability (Burlington Soccer Club)
+  short_name: Embracing Ability
+  plain_language_summary: An adapted soccer programme in Burlington for players with disabilities, running for ages 5 to 15 and, since 2026, with a stream for adults 18 and over. Adult programmes of any kind are scarce once school sport ends, which is what makes the adult stream worth asking about.
+  jurisdiction: local_on
+  serves_municipalities: Burlington
+  administering_tier: city
+  administering_body: Burlington Soccer Club
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 5
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Players with disabilities; ages 5-15 plus an 18+ stream.
+  typical_annual_value_notes: Registration fee applies; the adult stream's pricing is not published.
+  application_lifecycle: periodic
+  overview_url: https://www.burlingtonsoccer.com/
+  contact_url: https://www.burlingtonsoccer.com/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_halton_camp_unity (Camp Unity (FASD-informed day camp))
+  program_id: prog_halton_camp_unity
+  name: Camp Unity (FASD-informed day camp)
+  short_name: Camp Unity
+  plain_language_summary: A day camp in Halton run with fetal alcohol spectrum disorder in mind — staff who understand FASD rather than a mainstream camp trying to accommodate it. Very few camps in Ontario are built this way, so it is worth asking about early.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  administering_tier: region
+  administering_body: Halton FASD Collaborative / ROCK
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|any
+  diagnosis_gate_notes: FASD-informed; ask about fit for a child with a related diagnosis.
+  typical_annual_value_notes: Current-year fee not published.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://rockonline.ca/
+  contact_url: https://rockonline.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- prog_halton_playground_aac_boards (Playground AAC communication boards (Oakville and Burlington))
+  program_id: prog_halton_playground_aac_boards
+  name: Playground AAC communication boards (Oakville and Burlington)
+  short_name: Playground AAC Boards
+  plain_language_summary: Permanent picture-symbol communication boards installed at playgrounds so a non-speaking child can join in — point to say what they want to play. Confirmed at Coronation Park in Oakville, and at Nelson Park and Millcroft Park in Burlington. Free, always there, nothing to arrange.
+  jurisdiction: local_on
+  serves_municipalities: Oakville|Burlington
+  administering_tier: city
+  administering_body: Town of Oakville / City of Burlington
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Public park amenity — no eligibility, no registration.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.oakville.ca/
+  contact_url: https://www.oakville.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
 
 ==============================================================================
 LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
@@ -601,7 +1264,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (11 rows)
+# local_resources (32 rows)
 
 --- loc_oh_athome_hnhb (Ontario Health atHome (Hamilton Niagara Haldimand Brant))
   resource_id: loc_oh_athome_hnhb
@@ -797,3 +1460,360 @@ LOCAL RESOURCES
   contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance
   last_verified_date: 2026-06-03
   confidence: medium
+
+--- loc_rock (ROCK (Reach Out Centre for Kids))
+  resource_id: loc_rock
+  name: ROCK (Reach Out Centre for Kids)
+  short_name: ROCK
+  plain_language_summary: Halton's designated Child and Youth Mental Health Lead Agency and Lead Coordinating Agency for Coordinated Service Planning — the body that is supposed to organise services around a child rather than leave a family to do it. Runs a 24/7 crisis line for under-18s at 905-878-9785, the Ontario Autism Program Urgent Response Service, and an FASD clinic, across seven sites.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  address: 471 Pearl St, Burlington, ON
+  phone: 905-878-9785
+  overview_url: https://rockonline.ca/
+  intake_url: https://rockonline.ca/rocks-24-7-crisis-line/
+  contact_url: https://rockonline.ca/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_coast_halton (COAST Halton (Crisis Outreach and Support Team))
+  resource_id: loc_coast_halton
+  name: COAST Halton (Crisis Outreach and Support Team)
+  short_name: COAST Halton
+  plain_language_summary: The crisis line a Halton family can actually reach at 2am: 1-877-825-9011, answered around the clock by a trained mental health crisis worker, for people 16 and over. What it does immediately is triage by phone. The in-person Mobile Team is a separate thing and is explicitly not an emergency response — it aims to attend within 24 hours. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  parent_org: Canadian Mental Health Association Halton Region Branch / Halton Regional Police Service
+  phone: 1-877-825-9011
+  overview_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
+  intake_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
+  contact_url: https://halton.cmha.ca/our-programs-and-services/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_cmha_halton (Canadian Mental Health Association — Halton Region Branch)
+  resource_id: loc_cmha_halton
+  name: Canadian Mental Health Association — Halton Region Branch
+  short_name: CMHA Halton
+  plain_language_summary: Runs Halton's Dual Diagnosis Case Management Program for people who have both a developmental disability and mental health concerns — a six-to-nine month engagement that includes the family where appropriate and helps navigate Developmental Services Ontario. Self-referral is accepted. As of 5 August 2026 the programme posted a wait of about three months. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  phone: 905-693-4270
+  overview_url: https://halton.cmha.ca/our-programs-and-services/
+  intake_url: https://halton.cmha.ca/our-programs-and-services/
+  contact_url: https://halton.cmha.ca/our-programs-and-services/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_jbh_pes (Joseph Brant Hospital — Psychiatric Emergency Service)
+  resource_id: loc_jbh_pes
+  name: Joseph Brant Hospital — Psychiatric Emergency Service
+  short_name: Joseph Brant PES
+  plain_language_summary: Halton's psychiatric emergency service, reached through Joseph Brant Hospital's emergency department in Burlington, which is open around the clock. This is the walk-in route when a phone line is not enough — for a person in psychiatric crisis, at any age.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Burlington
+  service_system_region: Region of Halton
+  parent_org: Joseph Brant Hospital
+  address: 1245 Lakeshore Rd, Burlington, ON
+  phone: 905-632-3737 ext. 2023
+  overview_url: https://www.josephbranthospital.ca/areas-of-care/mental-health-services/psychiatric-emergency-service
+  contact_url: https://www.josephbranthospital.ca/areas-of-care/mental-health-services/psychiatric-emergency-service
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_north_halton_mental_health (North Halton Mental Health Clinic)
+  resource_id: loc_north_halton_mental_health
+  name: North Halton Mental Health Clinic
+  short_name: North Halton MH Clinic
+  plain_language_summary: A free community mental health clinic in Milton, Georgetown and Acton for people of all ages — psychiatric assessment and treatment, counselling, case management, medication management, concurrent-disorder groups, first-episode psychosis, and psychiatric consultation to family doctors for children and youth. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Milton|Halton Hills
+  service_system_region: Region of Halton
+  parent_org: Halton Healthcare
+  address: 217 Main St E, Milton, ON L9T 1N9
+  phone: 905-693-4240
+  overview_url: https://www.mississaugahaltonhealthline.ca/displayservice.aspx?id=111236
+  contact_url: https://www.mississaugahaltonhealthline.ca/displayservice.aspx?id=111236
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_halton_fasd_collaborative (Halton FASD Collaborative)
+  resource_id: loc_halton_fasd_collaborative
+  name: Halton FASD Collaborative
+  short_name: Halton FASD Collaborative
+  plain_language_summary: A partnership of around 31 Halton agencies for fetal alcohol spectrum disorder, hosted and funded by ROCK, with a diagnostic clinic for ages 2 to 25. FASD is one of the hardest things to get assessed in Ontario, and a local diagnostic route is worth knowing about.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  parent_org: ROCK (Reach Out Centre for Kids)
+  phone: 905-878-9785
+  overview_url: https://rockonline.ca/
+  contact_url: https://rockonline.ca/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_camelot_centre (Camelot Centre)
+  resource_id: loc_camelot_centre
+  name: Camelot Centre
+  short_name: Camelot Centre
+  plain_language_summary: An independent registered-charity day programme in Burlington for adults over 20 with an intellectual disability — continuing education, life skills, fitness, crafts and social time in a structured setting. It is not a Community Living or Region service, which is exactly why families miss it at the post-21 cliff.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Burlington|Oakville|Milton
+  service_system_region: Region of Halton
+  address: 370 Shoreacres Rd, Burlington, ON L7L 2H5
+  phone: 905-633-7700
+  overview_url: https://camelotcentre.com/
+  contact_url: https://camelotcentre.com/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_jigsaw_centre (The Jigsaw Centre)
+  resource_id: loc_jigsaw_centre
+  name: The Jigsaw Centre
+  short_name: Jigsaw Centre
+  plain_language_summary: A creative, inclusive day programme in Burlington for adults with developmental disabilities aged 19 to 64, running out of Burlington Baptist Church. It can be paid for by the day, which is what makes it useful for topping up Passport funding rather than committing to a full week.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Burlington
+  service_system_region: Region of Halton
+  address: 2225 New St, Burlington, ON L7R 1J2
+  phone: 289-981-9048
+  overview_url: https://jigsawcentre.ca
+  contact_url: https://jigsawcentre.ca
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_adults_in_motion_oakville (Adults in Motion — Oakville)
+  resource_id: loc_adults_in_motion_oakville
+  name: Adults in Motion — Oakville
+  short_name: Adults in Motion Oakville
+  plain_language_summary: An independent adult day programme in Oakville, weekdays 08:15 to 15:45, that will help you set up Passport funding to pay for it and offers a free trial day before you commit. It is deliberately linked to Oakville Transit's care-A-van, so getting there is part of the plan rather than an afterthought. Respite can be arranged.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Oakville
+  service_system_region: Region of Halton
+  parent_org: Adults in Motion
+  address: 141 Bronte Rd, Oakville, ON
+  phone: 289-400-3723
+  overview_url: https://adultsinmotion.org/locations/oakville
+  contact_url: https://adultsinmotion.org/locations/oakville
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_links2care (Links2Care — Care Connections of Halton Hills)
+  resource_id: loc_links2care
+  name: Links2Care — Care Connections of Halton Hills
+  short_name: Links2Care
+  plain_language_summary: A hub in Georgetown where around ten agencies are co-located, free and with no referral needed — the single door worth trying first in Halton Hills. Links2Care also runs home-help and snow-clearing services, though those are paid services matched to providers rather than a subsidy.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Halton Hills
+  service_system_region: Region of Halton
+  parent_org: Links2Care
+  address: 360 Guelph St, Unit 33, Georgetown, ON
+  overview_url: https://www.links2care.ca/
+  contact_url: https://www.links2care.ca/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_bob_rumball_milton (Bob Rumball Canadian Centre of Excellence for the Deaf — Milton)
+  resource_id: loc_bob_rumball_milton
+  name: Bob Rumball Canadian Centre of Excellence for the Deaf — Milton
+  short_name: Bob Rumball Milton
+  plain_language_summary: Residential, day and respite programmes in Old Milton for Deaf and hard-of-hearing adults 18 to 65 who also have a developmental disability or dual diagnosis, in a communication-rich environment. An exact match for a population almost nothing else serves, and easy to miss because the organisation is headquartered in North York with Toronto phone numbers.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Milton
+  service_system_region: Region of Halton
+  parent_org: Bob Rumball Canadian Centre of Excellence for the Deaf
+  address: Milton, ON
+  phone: 416-993-7008
+  overview_url: https://www.bobrumball.org/contact-us/
+  contact_url: https://www.bobrumball.org/contact-us/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_acclaim_health (Acclaim Health)
+  resource_id: loc_acclaim_health
+  name: Acclaim Health
+  short_name: Acclaim Health
+  plain_language_summary: Home and community care across Halton, including caregiver support. One catchment trap worth knowing before you build a plan around it: the Caregiver ReCharge respite service excludes Burlington, even though Acclaim's other home-care services cover it.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  overview_url: https://www.acclaimhealth.ca/
+  contact_url: https://www.acclaimhealth.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_darling_home_for_kids (The Darling Home for Kids)
+  resource_id: loc_darling_home_for_kids
+  name: The Darling Home for Kids
+  short_name: Darling Home for Kids
+  plain_language_summary: Paediatric respite, hospice and residential care for children aged 0 to 18 with complex medical needs, located in the Milton and Halton Hills area. One of very few places in Ontario doing this, and it accepts referrals from well beyond Halton.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Milton|Halton Hills
+  service_system_region: Region of Halton
+  address: Milton area, ON
+  phone: 905-878-7673
+  overview_url: https://www.thedarlinghomeforkids.ca/
+  contact_url: https://www.thedarlinghomeforkids.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_halton_down_syndrome (Halton Down Syndrome Association)
+  resource_id: loc_halton_down_syndrome
+  name: Halton Down Syndrome Association
+  short_name: Halton Down Syndrome Assoc.
+  plain_language_summary: A parent-led Halton association for people with Down syndrome at every stage of life. It runs a Graduate Peer Group for people over 21 — the age at which most other supports stop — plus bursaries for camps and conferences, and a private parents' group.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  address: PO Box 80059 Appleby Line, Burlington, ON L7L 6B1
+  phone: 289-878-2165
+  overview_url: https://haltondownsyndrome.com/
+  contact_url: https://haltondownsyndrome.com/
+  last_verified_date: 2026-08-17
+  confidence: high
+
+--- loc_centre_diverse_learners (Centre for Diverse Learners)
+  resource_id: loc_centre_diverse_learners
+  name: Centre for Diverse Learners
+  short_name: Centre for Diverse Learners
+  plain_language_summary: Formerly the Learning Disabilities Association of Halton-Hamilton — assessment support, tutoring and advocacy for learning disabilities and ADHD across Halton and Hamilton.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  overview_url: https://diverselearners.ca/
+  contact_url: https://diverselearners.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_sjhh_dual_diagnosis (St. Joseph's Healthcare Hamilton — Developmental Dual Diagnosis Program)
+  resource_id: loc_sjhh_dual_diagnosis
+  name: St. Joseph's Healthcare Hamilton — Developmental Dual Diagnosis Program
+  short_name: St. Joseph's DDD Program
+  plain_language_summary: Specialist assessment and treatment for adults who have both a developmental disability and a mental illness. It sits in Hamilton but its published catchment names the City of Burlington, so a Burlington family is entitled to it — which a Halton-only search would never reveal.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Burlington
+  service_system_region: Region of Halton
+  parent_org: St. Joseph's Healthcare Hamilton
+  address: Hamilton, ON
+  overview_url: https://www.stjoes.ca/
+  contact_url: https://www.stjoes.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_fedcap_halton (Fedcap Canada — Halton Employment Services)
+  resource_id: loc_fedcap_halton
+  name: Fedcap Canada — Halton Employment Services
+  short_name: Fedcap Halton
+  plain_language_summary: The single body now responsible for employment services across Halton, including for people with disabilities, under Ontario's Employment Services Transformation. Community Living Burlington and Community Living Oakville are the disability-specific access points inside its network, so either is a reasonable first call.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  parent_org: Fedcap Canada
+  address: Oakville, ON
+  phone: 289-815-5944
+  overview_url: https://fedcapcanada.ca/
+  contact_url: https://fedcapcanada.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_odsp_burlington_office (ODSP Office — Burlington (serving all of Halton))
+  resource_id: loc_odsp_burlington_office
+  name: ODSP Office — Burlington (serving all of Halton)
+  short_name: ODSP Burlington Office
+  plain_language_summary: The Ontario Disability Support Program office for Halton is in Burlington, and it is the only one — an Oakville, Milton or Halton Hills family travels there or deals with their caseworker by phone. Worth knowing before planning a trip to a local office that does not exist.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  administers_programs: prog_odsp
+  parent_org: Ministry of Children, Community and Social Services
+  address: Burlington, ON
+  overview_url: https://www.ontario.ca/page/ontario-disability-support-program
+  contact_url: https://www.ontario.ca/page/ontario-disability-support-program
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_special_olympics_halton (Special Olympics Ontario — Halton communities)
+  resource_id: loc_special_olympics_halton
+  name: Special Olympics Ontario — Halton communities
+  short_name: Special Olympics Halton
+  plain_language_summary: Year-round sport for children, youth and adults with an intellectual disability, with active local communities in all four Halton municipalities. Registration is by community rather than centrally, so the contact depends on which town you are in.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  parent_org: Special Olympics Ontario
+  overview_url: https://www1.specialolympicsontario.com/
+  contact_url: https://www1.specialolympicsontario.com/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_joyce_scott_homes (Joyce Scott Non-Profit Homes (Independent Living Halton))
+  resource_id: loc_joyce_scott_homes
+  name: Joyce Scott Non-Profit Homes (Independent Living Halton)
+  short_name: Joyce Scott Homes
+  plain_language_summary: Accessible non-profit housing in Halton for adults with a physical disability who can live independently. Read that gate carefully: it is a physical-disability programme, so it is not the answer for an adult whose disability is developmental.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  overview_url: https://www.independentlivinghalton.ca/
+  contact_url: https://www.independentlivinghalton.ca/
+  last_verified_date: 2026-08-17
+  confidence: medium
+
+--- loc_halton_information_providers (Halton Information Providers (halton.cioc.ca / hipinfo.ca))
+  resource_id: loc_halton_information_providers
+  name: Halton Information Providers (halton.cioc.ca / hipinfo.ca)
+  short_name: Halton Information Providers
+  plain_language_summary: Halton's community services directory — the searchable index behind 211 for this region, covering disability services, newcomer, parent, senior and youth listings. It is the fastest way to find a small local agency that has no web presence of its own.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  service_system_region: Region of Halton
+  phone: 211
+  overview_url: https://halton.cioc.ca/
+  contact_url: https://halton.cioc.ca/
+  last_verified_date: 2026-08-17
+  confidence: high
