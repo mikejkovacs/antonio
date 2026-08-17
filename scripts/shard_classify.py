@@ -149,9 +149,43 @@ _PROG_REF = re.compile(r"\bprog_[a-z0-9_]+")
 # ─────────────────────────── data access ───────────────────────────
 
 def load(name: str) -> list:
-    """Read data/<name>.csv as a list of dict rows."""
+    """Read data/<name>.csv as a list of dict rows.
+
+    For `geography_crosswalk` this returns the COVERED rows only — the municipalities we
+    actually hold a local tier for. See crosswalk() for why, and spine() for the rest."""
+    rows = load_raw(name)
+    return [r for r in rows if r.get("covered") != "false"] if name == "geography_crosswalk" else rows
+
+
+def load_raw(name: str) -> list:
+    """Read data/<name>.csv verbatim — no covered filter."""
     with (DATA / f"{name}.csv").open(encoding="utf-8") as f:
         return list(csv.DictReader(f))
+
+
+def crosswalk(covered_only: bool = True) -> list:
+    """The geography crosswalk. `covered_only` (the default) is the LOCAL TIER: the
+    municipalities that have a slice, local programs and a filled-in set of regional bodies.
+
+    THE SPINE IS NOT THE LOCAL TIER (session S1, 2026-08-14). Since S1 the crosswalk carries
+    a row for every one of Ontario's 414 municipalities, most of them flagged
+    `covered=false`. Those rows exist for ONE job — recognising a place name the family
+    writes, so the system can say plainly that it has no local specifics for Kenora instead
+    of behaving as though no location was mentioned at all. They carry no service area, no
+    regional bodies and no local rows, and they must never render into a served artifact:
+    380 municipalities of empty columns in the block every user reads would cost real tokens
+    to say nothing.
+
+    So everything that RENDERS or CLASSIFIES reads the covered rows, and only the locale
+    matcher reads the whole spine. That is why the default is True and why load() applies the
+    same filter — a new consumer gets the safe answer without having to know this rule."""
+    return [r for r in load_raw("geography_crosswalk")
+            if not covered_only or r.get("covered") != "false"]
+
+
+def spine() -> list:
+    """Every Ontario municipality, covered or not — the place-name layer (Job 1)."""
+    return load_raw("geography_crosswalk")
 
 
 def short_name(full: str) -> str:

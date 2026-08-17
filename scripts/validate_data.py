@@ -174,7 +174,25 @@ def check_geography_against_authority(geo):
     authority = defaultdict(list)
     with GEO_AUTHORITY.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
+            if r["municipal_status"] == "Upper Tier":
+                continue     # a container, not a place anybody lives in
             authority[fold(r["municipality"])].append(r)
+
+    # COMPLETENESS. Since session S1 the crosswalk is a province-wide spine, so the check runs
+    # both ways: no municipality we carry may be absent from the snapshot (below), and no
+    # municipality in the snapshot may be absent from the crosswalk (here). A missing spine row
+    # is silent in exactly the way the spine exists to prevent — the family writes their real
+    # town name and the system behaves as though they said nothing.
+    ours = {(fold(r["municipality"]), r.get("municipality_type", "")) for r in geo}
+    absent = sorted(a["municipality"] for names in authority.values() for a in names
+                    if (fold(a["municipality"]),
+                        {"Single Tier": "single_tier", "Lower Tier": "lower_tier"}[a["municipal_status"]])
+                    not in ours)
+    if absent:
+        err(f"geography_crosswalk: {len(absent)} Ontario municipalities are missing from the "
+            f"spine ({', '.join(absent[:6])}{'…' if len(absent) > 6 else ''}). A family in one of "
+            f"them writes their own town name and the matcher sees nothing. Rebuild: "
+            f"python3 scripts/build_municipality_spine.py")
 
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import shard_classify
@@ -194,6 +212,18 @@ def check_geography_against_authority(geo):
             err(f"geography_crosswalk: {name!r} is spelled {candidates[0]['municipality']!r} by "
                 f"the province. Use the official spelling — the locale matcher builds its tokens "
                 f"from this string, so a variant costs the town its own name.")
+        covered = row.get("covered") != "false"
+        if not covered:
+            # A SPINE row: a name the matcher must recognise, nothing more. It deliberately
+            # carries no service area and no regional bodies — that is Job 2, done at
+            # onboarding. Its name, designation and tier are still held to the snapshot below.
+            if row.get("service_area"):
+                err(f"geography_crosswalk: {name!r} is covered=false but carries a "
+                    f"service_area. An uncovered municipality has no slice to route into; "
+                    f"either flip `covered` to true and onboard the area properly, or clear "
+                    f"the column.")
+            _check_designation(row, name, candidates, None)
+            continue
         if not row.get("service_area"):
             err(f"geography_crosswalk: {name!r} has no `service_area`. It is a column, not a "
                 f"derivation — write the Service System Manager the province assigns "
@@ -207,23 +237,45 @@ def check_geography_against_authority(geo):
                 f"service system manager is {official!r} ({sorted(theirs)}). The row's local tier "
                 f"would render into an area that does not serve this family.")
 
-        # DESIGNATION. Its only consumer is the locale matcher, which builds exactly one
-        # qualified form from it ("Town of Milton"). A wrong one is silent twice over: the
-        # family's own spelling stops matching, and the invented form can collide with a real
-        # place that holds it. Matched within the row's own area, because two municipalities
-        # can share a name and NOT a designation — Hamilton is a City here and a Township in
-        # Northumberland.
-        mine = [c for c in candidates if c["area_slug"] == ours] or candidates
-        official_designation = mine[0]["designation"]
-        if not row.get("designation"):
-            err(f"geography_crosswalk: {name!r} has no `designation`. MMAH calls it a "
-                f"{official_designation!r}; the locale matcher needs it to generate the one "
-                f"qualified form the place actually has.")
-        elif row["designation"] != official_designation:
-            err(f"geography_crosswalk: {name!r} is designated {row['designation']!r} here but "
-                f"{official_designation!r} by the province. The matcher would generate "
-                f"'{row['designation']} of {name}' — a form nobody writes, and one that can "
-                f"collide with a real place that holds that designation.")
+        _check_designation(row, name, candidates, ours)
+
+
+def _check_designation(row, name, candidates, area_slug):
+    """DESIGNATION and TIER against the snapshot. The designation's only consumer is the
+    locale matcher, which builds exactly one qualified form from it ("Town of Milton"). A
+    wrong one is silent twice over: the family's own spelling stops matching, and the
+    invented form can collide with a real place that holds it. Matched within the row's own
+    area where we know it, because two municipalities can share a name and NOT a
+    designation — Hamilton is a City here and a Township in Northumberland; a spine row
+    disambiguates on the tier instead, which is the only thing that separates those two."""
+    tier_of = {"Single Tier": "single_tier", "Lower Tier": "lower_tier"}
+    mine = [c for c in candidates if c["area_slug"] == area_slug] if area_slug else []
+    if not mine:
+        mine = [c for c in candidates
+                if tier_of.get(c["municipal_status"]) == row.get("municipality_type")]
+    mine = mine or candidates
+    official = mine[0]
+    official_designation = official["designation"]
+    if not official_designation:
+        # Three municipalities carry their designation INSIDE the official name — Haldimand
+        # County, Norfolk County, The Nation Municipality — so MMAH publishes no separate
+        # designation and there is no qualified form to generate. An empty column is correct.
+        if row.get("designation"):
+            err(f"geography_crosswalk: {name!r} carries designation {row['designation']!r}, but "
+                f"the province publishes none — the name already contains it. Leave it empty.")
+    elif not row.get("designation"):
+        err(f"geography_crosswalk: {name!r} has no `designation`. MMAH calls it a "
+            f"{official_designation!r}; the locale matcher needs it to generate the one "
+            f"qualified form the place actually has.")
+    elif row["designation"] != official_designation:
+        err(f"geography_crosswalk: {name!r} is designated {row['designation']!r} here but "
+            f"{official_designation!r} by the province. The matcher would generate "
+            f"'{row['designation']} of {name}' — a form nobody writes, and one that can "
+            f"collide with a real place that holds that designation.")
+    official_tier = tier_of.get(official["municipal_status"])
+    if row.get("municipality_type") != official_tier:
+        err(f"geography_crosswalk: {name!r} is {row.get('municipality_type')!r} here but "
+            f"{official_tier!r} by the province.")
 
 
 def check_shard_classification():
@@ -358,7 +410,11 @@ def main():
     unique("program_interactions", interactions, "interaction_id")
     unique("diagnoses", diagnoses, "diagnosis_id")
     unique("local_resources", local, "resource_id")
-    unique("geography_crosswalk", geo, "municipality")
+    # The crosswalk's key is (municipality, tier, upper tier), not the name alone: the City of
+    # Hamilton and the Township of Hamilton in County of Northumberland are two municipalities
+    # that share a name, and since session S1 the spine carries both.
+    unique("geography_crosswalk", [dict(r, _key=f"{r['municipality']}|{r['municipality_type']}"
+                                        f"|{r['upper_tier']}") for r in geo], "_key")
     check_geography_against_authority(geo)
     unique("means_test_rules", mtr, "rule_id")
     unique("fund_spend_catalog", catalog, "catalog_id")

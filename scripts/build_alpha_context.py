@@ -311,6 +311,23 @@ _AREA_PREFIXES = shard_classify.AREA_PREFIXES
 _area_groups = shard_classify.area_groups
 
 
+def IS_COVERED(row: dict) -> bool:
+    """Render a crosswalk row only if we actually hold a local tier for it.
+
+    Since session S1 the crosswalk is a province-wide SPINE: a row for each of Ontario's 414
+    municipalities, 380 of them flagged `covered=false` and carrying nothing but a name, a
+    designation and a tier. Those exist so the locale matcher recognises the place — a
+    routing fact, not context. Rendering them would put 380 rows of empty regional-body
+    columns into the block every user in the province reads, to tell the model nothing it
+    can act on. The COVERAGE INDEX already states which areas have a slice, in six lines.
+
+    The SLICES get this for free (a spine row classifies to no destination, so the slice
+    row_filter never sees it); compact and full mode read the CSV directly and need the
+    filter stated. Keeping the two in step is what makes core + slices still reconstruct the
+    compact artifact exactly (`check_shard_reconstruction.py`)."""
+    return row.get("covered") != "false"
+
+
 def _local_area_list() -> str:
     """Short area names — e.g. 'Hamilton, Toronto, Peel, Halton, York, Simcoe' (singles first).
     Used by the runtime header + the LOCAL TIER summary line."""
@@ -754,7 +771,8 @@ def build_full() -> str:
 
     parts.append(header("GEOGRAPHY CROSSWALK (LOCAL TIER)"))
     parts.append(csv_to_yaml_like(
-        ROOT / "data" / "geography_crosswalk.csv", "geography_crosswalk"
+        ROOT / "data" / "geography_crosswalk.csv", "geography_crosswalk",
+        row_filter=IS_COVERED,
     ))
 
     parts.append(header("LOCAL RESOURCES (LOCAL TIER)"))
@@ -830,6 +848,7 @@ def build_compact() -> str:
         ROOT / "data" / "geography_crosswalk.csv",
         "geography_crosswalk",
         field_filter=COMPACT_FIELDS["geography_crosswalk"],
+        row_filter=IS_COVERED,
     ))
 
     parts.append(header("LOCAL RESOURCES (LOCAL TIER)"))
@@ -992,7 +1011,11 @@ def build_slice(slug: str) -> str:
         ROOT / "data" / "geography_crosswalk.csv",
         "geography_crosswalk",
         field_filter=COMPACT_FIELDS["geography_crosswalk"],
-        row_filter=lambda r: slug in geo_dest.get(r["municipality"], ()),
+        # IS_COVERED as well as the destination: `geo_dest` is keyed by municipality NAME,
+        # and since S1 two municipalities share one — the City of Hamilton, which is a covered
+        # area, and the Township of Hamilton in Northumberland, which is a spine row. Without
+        # this the township rides into the Hamilton slice on the city's destination.
+        row_filter=lambda r: IS_COVERED(r) and slug in geo_dest.get(r["municipality"], ()),
     ))
 
     parts.append(header(f"LOCAL PROGRAMS — {group['full'].upper()}"))

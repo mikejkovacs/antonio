@@ -155,6 +155,10 @@ def municipality_forms(name: str, designation: str) -> list:
     So: the bare name, the one qualified form the place actually has, and — for townships —
     the postfixed form ("Clearview Township") that people write as readily as the prefixed one.
     """
+    if not designation:
+        # Haldimand County, Norfolk County, The Nation Municipality: the official name already
+        # contains the designation, so MMAH publishes none and there is no second form to make.
+        return [name]
     forms = [name, f"{designation} of {name}"]
     if designation == "Township":
         forms.append(f"{name} Township")

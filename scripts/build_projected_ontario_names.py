@@ -144,6 +144,35 @@ AREA_NAMES = {
 
 DSSAB_TOKENS = ("Services Administration Board", "Services Board")
 
+# The restructuring record's Party Municipalities column is not exclusively place names: it
+# also names the upper-tier bodies that were dissolved ("Hamilton-Wentworth, Region") and
+# describes partial transfers ("westerly half of Nanticoke"). Neither is something a family
+# writes as where they live, so neither becomes a locale token.
+def IS_A_PLACE_NAME(name: str) -> bool:
+    low = fold(name)   # folded, so quoting ("Westerly 'half' of Nanticoke") can't hide a token
+    if re.search(r"\b(region|regional municipality|county|united counties|district)\b", low):
+        return False
+    return not re.search(r"\b(half|part|portion|remainder|balance)\s+of\b", low)
+
+
+# Amalgamation survivors that were LATER RENAMED. The restructuring table records
+# amalgamations and annexations but not name changes, so a chain like
+# "Smith, Twp; Ennismore, Twp" -> "Smith-Ennismore" dead-ends at a name no municipality
+# holds today, and every former name hanging off it is silently lost. One declared entry
+# per survivor, each verified against the MMAH municipality list — folded keys on both sides.
+RENAMED_AFTER_AMALGAMATION = {
+    "bathurst burgess sherbrooke": "tay valley",
+    "campbellford seymour": "trent hills",
+    "campbellford seymour percy hastings": "trent hills",
+    "cavan millbrook north monaghan": "cavan monaghan",
+    "galway cavendish and harvey": "trent lakes",
+    "georgian highlands": "meaford",
+    "sherborne stanhope mcclintock livingstone lawrence and nightingale": "algonquin highlands",
+    "smith ennismore": "selwyn",
+    "townships of stafford and pembroke": "laurentian valley",
+}
+
+
 # The six service areas Layer 1 already covers.
 COVERED_SLUGS = ("hamilton", "toronto", "peel", "halton", "york", "simcoe")
 
@@ -248,12 +277,20 @@ def load_csd_populations():
     return by_name
 
 
-def load_former_names(current_folded, area_of_folded):
+def load_former_names(current_folded, area_of_folded, status_of_folded=None):
     """(current municipality folded, geographic area) -> sorted former names, from the
     amalgamation record. The geographic area is part of the key because two current
     municipalities share the folded name "hamilton" — the single-tier City and a township
     in Northumberland — and attaching the City's former names (Ancaster, Dundas, Stoney
-    Creek…) to BOTH would manufacture collisions that do not exist."""
+    Creek…) to BOTH would manufacture collisions that do not exist.
+
+    `status_of_folded` (folded name -> {municipal status}) is what breaks that same tie
+    when the restructuring row's own Geographic Area is a name the province has since
+    retired — "Hamilton-Wentworth (former)" matches neither surviving Hamilton. The
+    amalgamation row states the survivor's NEW MUNICIPAL STATUS, and the City is single-tier
+    while the township is lower-tier, so the status settles it. Without this the 2001
+    Hamilton amalgamation resolved to nothing and Ancaster, Dundas, Stoney Creek,
+    Flamborough and Glanbrook were silently dropped — five names families actually write."""
     text = fetch(MMAH_RESTRUCTURING_URL, "on_restructuring.csv")
     suffix = re.compile(r",?\s*(City|Town|Township|Twp|Village|Vlg|Municipality|Muni|County|"
                         r"United Counties|Regional Municipality|District Municipality|Borough)\.?$", re.I)
@@ -265,7 +302,7 @@ def load_former_names(current_folded, area_of_folded):
         return suffix.sub("", prefix.sub("", s).strip()).strip()
 
     rows = sorted(csv.DictReader(io.StringIO(text)), key=lambda r: r["Effective Date"])
-    edges, edge_area = {}, {}
+    edges, edge_area, edge_status, display = {}, {}, {}, {}
     for r in rows:
         kind = r["Type of Restructuring"]
         if "malgam" not in kind and "Incorporation" not in kind:
@@ -287,17 +324,29 @@ def load_former_names(current_folded, area_of_folded):
             if pk and pk != nk:
                 edges[pk] = nk
                 edge_area[pk] = r["Geographic Area"].strip()
+                edge_status[pk] = r["New Municipal Status"].strip()
+                # Keep the province's own capitalisation. The matcher folds case anyway, but
+                # this column is also read by humans and rendered into the served slice, and
+                # "ancaster" in a file of proper nouns reads as a data error.
+                display.setdefault(pk, strip_designation(p).strip())
 
     def resolve(k):
         seen = set()
-        while k in edges and k not in current_folded and k not in seen:
+        while k not in current_folded and k not in seen:
             seen.add(k)
-            k = edges[k]
+            if k in RENAMED_AFTER_AMALGAMATION:
+                k = RENAMED_AFTER_AMALGAMATION[k]
+            elif k in edges:
+                k = edges[k]
+            else:
+                break
         if k in current_folded:
             return k
         # a multi-party name that never became a municipality on its own ("west perth
-        # municipality of west perth") still usually CONTAINS the survivor's name
-        hits = [c for c in current_folded if c in k and len(c) > 5]
+        # municipality of west perth") still usually CONTAINS the survivor's name — and the
+        # containment runs the other way just as often ("the nation" -> "the nation
+        # municipality", "norfolk" -> "norfolk county"), so test both directions.
+        hits = [c for c in current_folded if (c in k or k in c) and len(c) > 5]
         return max(hits, key=len) if hits else None
 
     aliases, dropped = defaultdict(set), []
@@ -312,12 +361,23 @@ def load_former_names(current_folded, area_of_folded):
         # areas that folded name exists in; otherwise the only one.
         candidate_areas = area_of_folded.get(t, set())
         area = edge_area.get(former, "")
+        if area not in candidate_areas and len(candidate_areas) > 1 and status_of_folded:
+            # The row's own geographic area is retired ("Hamilton-Wentworth (former)"), so
+            # fall back to the survivor's declared new status — see the docstring.
+            want = edge_status.get(former, "").lower().replace("-", " ")
+            by_status = {a for a in candidate_areas
+                         if want and want in status_of_folded.get((t, a), "").lower()}
+            if len(by_status) == 1:
+                area = next(iter(by_status))
         if area not in candidate_areas:
             area = next(iter(candidate_areas)) if len(candidate_areas) == 1 else None
         if area is None:
             dropped.append(former)
             continue
-        aliases[(t, area)].add(former)
+        if not IS_A_PLACE_NAME(display.get(former, former)):
+            dropped.append(former)
+            continue
+        aliases[(t, area)].add(display.get(former, former))
     return aliases, dropped
 
 
@@ -385,14 +445,21 @@ def build():
     # 3. former names
     current = {fold(m["name"]) for m in munis}
     area_of_folded = defaultdict(set)
+    status_of_folded = {}
     by_key = {}
     for m in munis:
         area_of_folded[fold(m["name"])].add(m["geo_area"])
+        status_of_folded[(fold(m["name"]), m["geo_area"])] = m["status"]
         by_key[(fold(m["name"]), m["geo_area"])] = m
-    aliases, dropped = load_former_names(current, area_of_folded)
+    aliases, dropped = load_former_names(current, area_of_folded, status_of_folded)
     for key, names in aliases.items():
         if key in by_key:
             by_key[key]["former_municipalities"] = sorted(names)
+            # The UNMERGED amalgamation-record names, kept separately because the live
+            # merge below folds in hand-curated aliases for the six covered areas. The
+            # spine (data/geography_crosswalk.csv) is built from THIS column: it is the
+            # published record, and nothing in it was typed by hand.
+            by_key[key]["former_municipalities_mmah"] = sorted(names)
         else:
             dropped.extend(names)
 
@@ -416,6 +483,14 @@ def build():
     sys.stderr.write(f"  former names resolved: {sum(len(v) for v in aliases.values())} "
                      f"onto {len(aliases)} municipalities; {len(dropped)} unresolved and dropped\n")
 
+    # The formal upper-tier NAME for each lower-tier municipality ("County of Northumberland"),
+    # built from the upper-tier rows in the same snapshot rather than from the bare geographic
+    # area — the crosswalk's `upper_tier` column carries the legal name, not the county label.
+    upper = {m["geo_area"]: m for m in munis if m["status"] == "Upper Tier"}
+    for m in munis:
+        u = upper.get(m["geo_area"]) if m["status"] == "Lower Tier" else None
+        m["upper_tier"] = f"{u['designation']} of {u['name']}" if u else ""
+
     return mccss, munis
 
 
@@ -432,14 +507,17 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["municipality", "designation", "municipal_status", "geographic_area",
-                    "service_system_manager", "ssm_type", "area_short", "area_slug",
-                    "population_2021", "former_municipalities"])
+                    "upper_tier", "service_system_manager", "ssm_type", "area_short",
+                    "area_slug", "population_2021", "former_municipalities",
+                    "former_municipalities_mmah"])
         types = {s["ssm"]: s["type"] for s in mccss}
         for m in sorted(munis, key=lambda m: (m["area_slug"], m["name"])):
-            w.writerow([m["name"], m["designation"], m["status"], m["geo_area"], m["ssm"],
+            w.writerow([m["name"], m["designation"], m["status"], m["geo_area"],
+                        m["upper_tier"], m["ssm"],
                         types[m["ssm"]], m["area_short"], m["area_slug"],
                         m["population_2021"] if m["population_2021"] is not None else "",
-                        "|".join(m.get("former_municipalities", []))])
+                        "|".join(m.get("former_municipalities", [])),
+                        "|".join(m.get("former_municipalities_mmah", []))])
 
     areas = defaultdict(int)
     for m in munis:

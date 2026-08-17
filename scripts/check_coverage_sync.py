@@ -54,7 +54,11 @@ def _area_token(geo_row):
     return sa.strip()
 
 def compute():
-    geo = rows("geography_crosswalk.csv")
+    # COVERED rows only. Since session S1 the crosswalk is a province-wide spine — a row for
+    # every Ontario municipality, most of them flagged covered=false and carrying nothing but
+    # a name. Those have no slice and no local tier, so the prose is not supposed to enumerate
+    # them; counting them here would demand the served prompt list all 47 service areas.
+    geo = [g for g in rows("geography_crosswalk.csv") if g.get("covered") != "false"]
     areas = []
     for g in geo:
         t = _area_token(g)
