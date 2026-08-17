@@ -24,6 +24,21 @@ A cell is SATISFIED when it has a row, or a `verified-absence` disposition with 
 a date. `row` dispositions are for the case the detector cannot see (a cell filled by a row
 whose wording the keywords miss) — they are a human override, and they still need a source.
 The audit never writes; it prints what needs a decision.
+
+⚠ THE HOLE THIS AUDIT HAD, AND WHY IT MATTERED (fixed in W0, 2026-08-17).
+`disposition=row` was a human override on the word alone. It asserted "a row fills this" and
+nothing checked whether one did. Measured: Halton's `home_accessibility_repair` cell read
+GREEN for two months while HARP appeared in `data/programs.csv` ZERO times — the E0c blind
+run had recorded its FINDING in the cell where a SHIPPED ROW belongs, and the audit dutifully
+counted it as coverage. That is the audit's own failure mode turned inward: an area silently
+thinner than it reports, with nothing erroring.
+
+So `row` now requires `row_ids` — semicolon-separated ids that must (a) exist in `data/`, and
+(b) classify into THAT AREA, because a row that exists but serves a different region satisfies
+nothing for this family. A `row` disposition without ids, or with an id that does not resolve,
+is reported as UNVERIFIED and counts as UNSATISFIED — it flags rather than passing quietly.
+The whole point of an override is that someone stood behind it; this is what standing behind
+it looks like.
 """
 import argparse
 import csv
@@ -56,6 +71,49 @@ def load_dispositions():
                 continue
             out[(r["area"].strip(), r["cell"].strip())] = r
     return out
+
+
+def row_index():
+    """id -> set of areas it renders into. The (b) half of the row_ids check: existence is
+    not enough, because a row serving another region satisfies nothing for this one."""
+    m = sc.municipality_area_map()
+    idx = {}
+    for r in sc.load("programs"):
+        if r.get("jurisdiction") != "local_on":
+            idx[r["program_id"]] = {"__nonlocal__"}
+            continue
+        area = sc.classify_program(r, m)
+        idx[r["program_id"]] = {area} if area else set()
+    for r in sc.load("local_resources"):
+        idx[r["resource_id"]] = {a for a in sc.classify_resource(r, m) if a != sc.CORE} or {sc.CORE}
+    return idx
+
+
+def verify_row_ids(dispositions, idx):
+    """(area, cell) -> problem string, for every `row` disposition that does not check out.
+    A cell in here is treated as UNSATISFIED: it flags instead of passing quietly."""
+    problems = {}
+    for (area, cell), d in dispositions.items():
+        if d.get("disposition") != "row":
+            continue
+        ids = [i.strip() for i in (d.get("row_ids") or "").split(";") if i.strip()]
+        if not ids:
+            problems[(area, cell)] = ("no row_ids — a `row` disposition that names no row is "
+                                      "an assertion, and this is exactly how HARP read green "
+                                      "for two months with no row in data/")
+            continue
+        missing = [i for i in ids if i not in idx]
+        if missing:
+            problems[(area, cell)] = f"row_ids not present in data/: {', '.join(missing)}"
+            continue
+        # CORE and non-local rows legitimately satisfy a local cell (a provincial body that
+        # IS the area's front door); a row filed to a DIFFERENT area does not.
+        wrong = [i for i in ids
+                 if area not in idx[i] and not ({sc.CORE, "__nonlocal__"} & idx[i])]
+        if wrong:
+            detail = "; ".join(f"{i} -> {sorted(idx[i]) or 'nowhere'}" for i in wrong)
+            problems[(area, cell)] = f"row_ids exist but do not serve {area}: {detail}"
+    return problems
 
 
 def haystack(row, table):
@@ -106,6 +164,7 @@ def main():
     by_id = {c["id"]: c for c in cells}
     dispositions = load_dispositions()
     found = detect(cells)
+    row_problems = verify_row_ids(dispositions, row_index())
 
     all_areas = sc.area_slugs()
     audit_areas = ([a.strip() for a in args.areas.split(",")] if args.areas else all_areas)
@@ -117,9 +176,14 @@ def main():
     k = args.threshold or max(3, len(all_areas) // 2 + 1)
 
     # how many areas fill each cell, counting a `row` disposition as filling it
+    def claims_row(a, cid):
+        """A `row` disposition only counts once its row_ids resolve — otherwise an unbacked
+        override would keep inflating the expectation threshold for every OTHER area too."""
+        return (dispositions.get((a, cid), {}).get("disposition") == "row"
+                and (a, cid) not in row_problems)
+
     fill_count = {c["id"]: sum(1 for a in all_areas
-                               if found[a].get(c["id"])
-                               or dispositions.get((a, c["id"]), {}).get("disposition") == "row")
+                               if found[a].get(c["id"]) or claims_row(a, c["id"]))
                   for c in cells}
 
     print(f"Coverage-symmetry audit — {len(cells)} cells, {len(all_areas)} covered areas, "
@@ -135,6 +199,8 @@ def main():
                       and not (v.get("source") or "").strip()]
     for a, c in missing_source:
         print(f"  UNSOURCED        {a}/{c}: a verified absence without a source is an assertion")
+    for (a, c), why in sorted(row_problems.items()):
+        print(f"  UNVERIFIED ROW   {a}/{c}: {why}")
 
     flags = 0
     for area in audit_areas:
@@ -144,6 +210,10 @@ def main():
             has_row = bool(found[area].get(cid))
             d = dispositions.get((area, cid))
             disp = (d or {}).get("disposition")
+            if (area, cid) in row_problems:
+                flags += 1
+                lines.append(f"    ** UNVERIFIED ROW  {cid:<32} {row_problems[(area, cid)][:80]}")
+                continue
             if has_row or disp == "row":
                 if args.show_filled:
                     lines.append(f"    row              {cid:<34} {', '.join(found[area].get(cid, []))[:70]}")
@@ -162,7 +232,7 @@ def main():
 
     print(f"{flags} cell(s) need a disposition — add a row, or record a verified absence with a "
           f"source and date in {DISPOSITIONS.relative_to(ROOT)}.")
-    if args.strict and (flags or bad or missing_source):
+    if args.strict and (flags or bad or missing_source or row_problems):
         sys.exit(1)
 
 
