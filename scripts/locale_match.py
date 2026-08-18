@@ -59,9 +59,34 @@ def _token_pattern():
     return _pattern
 
 
+def _in_place_position(norm: str, start: int) -> bool:
+    """Is the token at `start` where a place name goes? Either it follows a place cue
+    ("in", "near", "we live in"…) or it opens a short bare answer — the same test
+    `_best_fuzzy` has always applied, now shared with the exact path."""
+    before = norm[:start].split()
+    if not before:
+        return len(norm.split()) <= BARE_ANSWER_MAX_WORDS
+    return _bare(before[-1]) in PLACE_CUES
+
+
 def tokens_in_text(text: str) -> list:
-    """Every token this text names, longest-first, in order of appearance."""
-    return [m.group(0) for m in _token_pattern().finditer(normalize(text or ""))]
+    """Every token this text names, longest-first, in order of appearance.
+
+    CUE-GATED TOKENS are the exception: a bare name that is also an ordinary word or a common
+    personal name ("Maple", "Scott", "Rugby") counts only in a place position. Without this the
+    exact path fires on prose — "we tapped the maple trees" was attaching York's slice — and the
+    old answer was to delete the name, which cost a Maple family their own local tier to stop
+    somebody else's maple syrup. The distinction is easy; we just were not making it."""
+    art = _load()
+    cue_required = art.get("cue_required", {})
+    norm = normalize(text or "")
+    out = []
+    for m in _token_pattern().finditer(norm):
+        tok = m.group(0)
+        if tok in cue_required and not _in_place_position(norm, m.start()):
+            continue
+        out.append(tok)
+    return out
 
 
 def areas_in_text(text: str) -> list:

@@ -46,6 +46,7 @@ import { join as joinPath } from "node:path";
  */
 
 type MatcherArtifact = {
+  cue_required?: Record<string, string>;
   area_slugs: string[];
   tokens: Record<string, string>;
   uncovered_tokens: string[];
@@ -130,48 +131,6 @@ export function canonicalAreaOrder(): string[] {
 }
 
 /** Every token this text names, longest-first, in order of appearance. */
-function tokensInText(text: string): string[] {
-  const rx = pattern();
-  rx.lastIndex = 0;
-  return [...normalize(text).matchAll(rx)].map((m) => m[0]);
-}
-
-/** Every covered area named in one piece of text, in canonical slice order. */
-export function areasInText(text: string): string[] {
-  const { tokens, area_slugs } = load();
-  const found = new Set<string>();
-  for (const t of tokensInText(text)) {
-    const slug = tokens[t];
-    if (slug) found.add(slug);
-  }
-  return area_slugs.filter((s) => found.has(s));
-}
-
-/**
- * The slices to attach for a conversation. Canonical order — the same order
- * shard_classify.area_slugs() emits, which is the order the seam concatenates in. Two
- * conversations that resolve to the same set therefore produce byte-identical prefixes
- * and share one cache entry; a different order would fragment them.
- */
-export function detectAreas(turns: ConversationTurn[]): string[] {
-  const { area_slugs } = load();
-  const found = new Set<string>();
-  for (const turn of turns) {
-    const areas = areasInText(turn.content ?? "");
-    if (turn.role === "assistant" && areas.length !== 1) continue; // enumeration, not a bridge
-    for (const a of areas) found.add(a);
-  }
-  return area_slugs.filter((s) => found.has(s));
-}
-
-// ── fuzzy matching for voice ────────────────────────────────────────────────────────
-
-/**
- * The fuzzy comparison form: letters and digits only. Exact matching uses word boundaries,
- * so punctuation never reaches it; fuzzy compares raw spans of what the family wrote, where
- * a trailing full stop is three percentage points of similarity and the difference between
- * asking a useful question and saying nothing.
- */
 function bare(s: string): string {
   return s.replace(/[^a-z0-9]/g, "");
 }
@@ -240,6 +199,81 @@ const PLACE_CUES = new Set([
   "of",
 ]);
 const BARE_ANSWER_MAX_WORDS = 3;
+
+/**
+ * Is the token at `start` where a place name goes? Either it follows a place cue
+ * ("in", "near", "we live in"…) or it opens a short bare answer. This is the test the fuzzy
+ * path has always applied; since 2026-08-17 the exact path shares it.
+ */
+function inPlacePosition(norm: string, start: number): boolean {
+  const before = norm.slice(0, start).split(/\s+/).filter(Boolean);
+  if (before.length === 0) {
+    return norm.split(/\s+/).filter(Boolean).length <= BARE_ANSWER_MAX_WORDS;
+  }
+  return PLACE_CUES.has(bare(before[before.length - 1]));
+}
+
+/**
+ * Every token this text names, longest-first, in order of appearance.
+ *
+ * CUE-GATED TOKENS are the exception: a bare name that is also an ordinary word or a common
+ * personal name ("Maple", "Scott", "Rugby") counts only in a place position. Without this the
+ * exact path fires on prose — "we tapped the maple trees" attached York's slice — and the old
+ * answer was to delete the name outright, which cost a Maple family their own local tier in
+ * order to stop somebody else's maple syrup. "I live in Maple" and "we tapped the maple trees"
+ * are trivially different; we simply were not making the distinction.
+ */
+function tokensInText(text: string): string[] {
+  const rx = pattern();
+  rx.lastIndex = 0;
+  const cueRequired = load().cue_required ?? {};
+  const norm = normalize(text);
+  const out: string[] = [];
+  for (const m of norm.matchAll(rx)) {
+    const tok = m[0];
+    if (tok in cueRequired && !inPlacePosition(norm, m.index ?? 0)) continue;
+    out.push(tok);
+  }
+  return out;
+}
+
+/** Every covered area named in one piece of text, in canonical slice order. */
+export function areasInText(text: string): string[] {
+  const { tokens, area_slugs } = load();
+  const found = new Set<string>();
+  for (const t of tokensInText(text)) {
+    const slug = tokens[t];
+    if (slug) found.add(slug);
+  }
+  return area_slugs.filter((s) => found.has(s));
+}
+
+/**
+ * The slices to attach for a conversation. Canonical order — the same order
+ * shard_classify.area_slugs() emits, which is the order the seam concatenates in. Two
+ * conversations that resolve to the same set therefore produce byte-identical prefixes
+ * and share one cache entry; a different order would fragment them.
+ */
+export function detectAreas(turns: ConversationTurn[]): string[] {
+  const { area_slugs } = load();
+  const found = new Set<string>();
+  for (const turn of turns) {
+    const areas = areasInText(turn.content ?? "");
+    if (turn.role === "assistant" && areas.length !== 1) continue; // enumeration, not a bridge
+    for (const a of areas) found.add(a);
+  }
+  return area_slugs.filter((s) => found.has(s));
+}
+
+// ── fuzzy matching for voice ────────────────────────────────────────────────────────
+
+/**
+ * The fuzzy comparison form: letters and digits only. Exact matching uses word boundaries,
+ * so punctuation never reaches it; fuzzy compares raw spans of what the family wrote, where
+ * a trailing full stop is three percentage points of similarity and the difference between
+ * asking a useful question and saying nothing.
+ */
+
 
 /**
  * The best near-miss in one piece of text, or null. Only ever called when EXACT matching

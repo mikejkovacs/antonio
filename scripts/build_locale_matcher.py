@@ -108,13 +108,14 @@ RISKY_BARE_ALIASES = {
     # better known as a place elsewhere
     "Tottenham": "better known elsewhere (London)",
     # ── added with the EVERYDAY NAMES re-admission (2026-08-17) ──────────────────
-    # Re-admitting 180 community names brought back a class the prune had removed by accident:
-    # names that are ordinary English words or very common personal names. Unlike a municipality,
-    # a COMMUNITY name always has a fallback — a Maple family also writes "Vaughan" — so
-    # excluding the bare form costs a second-best route, while admitting it attaches York's
-    # slice to "we tapped the maple trees". Caught by the parity fixtures, not by inspection:
-    # the re-admit measurement checked against this list as it then stood, so it could not see
-    # the risks the re-admit itself introduced.
+    # Ordinary English words and very common personal names. Listing one here no longer DROPS
+    # it — since the cue gate landed the same day, it means "this bare name only counts in a
+    # place position". "I live in Maple" reaches York; "we tapped the maple trees" reaches
+    # nothing. The first draft of this list did drop them, which was the wrong trade: it cost a
+    # Maple family their own local tier in order to stop somebody else's maple syrup, and the
+    # owner rejected it on sight. Caught by the parity fixtures rather than by inspection —
+    # the re-admit measurement checked against this list as it then stood, so it was blind to
+    # the risks the re-admission itself created.
     "Angus": "common personal name, and a cattle breed",
     "Baxter": "common surname",
     "Churchill": "famous surname",
@@ -424,6 +425,7 @@ def build() -> dict:
 
     tokens, uncovered, ambiguous, places = {}, {}, {}, {}
     risky, resolved, served_over_unserved = {}, {}, {}
+    cue_required = {}
     for key, c in sorted(candidates.items()):
         slugs = sorted(c["covered"])
         bare_name = c["bare"]
@@ -455,13 +457,19 @@ def build() -> dict:
         if slugs and c["uncovered"]:
             served_over_unserved[key] = {"to": slugs[0], "over": c["uncovered"]}
 
+        # ── CUE-GATED RATHER THAN DROPPED (2026-08-17) ──────────────────────────────────
+        # These used to be deleted outright, which threw away a real name to avoid a false
+        # fire. But "I live in Maple" and "we tapped the maple trees" are trivially different,
+        # and the mechanism that tells them apart already existed — S1 built PLACE_CUES for
+        # the fuzzy path and the exact path simply never used it. So a risky bare name is now
+        # KEPT as a token that only counts in a place position. A Maple family reaches York by
+        # writing what they actually write, and nobody's maple syrup attaches a slice.
         if bare_name and " " not in key:
             if len(key) < MIN_BARE_ALIAS_CHARS:
                 risky[key] = f"bare alias shorter than {MIN_BARE_ALIAS_CHARS} characters"
                 continue
             if bare_name in RISKY_BARE_ALIASES:
-                risky[key] = RISKY_BARE_ALIASES[bare_name]
-                continue
+                cue_required[key] = RISKY_BARE_ALIASES[bare_name]
 
         places[key] = c["places"]
         if slugs:
@@ -470,7 +478,7 @@ def build() -> dict:
             uncovered[key] = c["places"]
 
     unused = sorted(set(RISKY_BARE_ALIASES) - {n for n in RISKY_BARE_ALIASES
-                                               if normalize(n) in risky})
+                                               if normalize(n) in risky or normalize(n) in cue_required})
     return {
         "_generated_by": "scripts/build_locale_matcher.py — do not hand-edit",
         "_source": "data/geography_crosswalk.csv via scripts/shard_classify.py",
@@ -513,6 +521,7 @@ def build() -> dict:
         "re_admitted": {normalize(n): {"to": m, "reason": r}
                         for n, (m, r) in RE_ADMITTED_NAMES.items()},
         "excluded_risky_bare": risky,
+        "cue_required": cue_required,
         "_unused_risky_entries": unused,
     }
 
@@ -553,7 +562,8 @@ def main():
         f"{len(data['served_over_unserved'])} kept by served-beats-unserved · "
         f"{len(data['re_admitted'])} re-admitted by the relief valve"
         f"{' (' + ', '.join(sorted(data['re_admitted'])) + ')' if data['re_admitted'] else ''} · "
-        f"{len(data['excluded_risky_bare'])} dropped as risky bare forms\n")
+        f"{len(data['excluded_risky_bare'])} dropped as risky bare forms · "
+        f"{len(data['cue_required'])} cue-gated (only count after 'in', 'near', 'we live in'…)\n")
 
 
 if __name__ == "__main__":

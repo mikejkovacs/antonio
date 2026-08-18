@@ -256,21 +256,6 @@
    ]
   },
   {
-   "name": "ordinary word — 'maple' does not fire on prose (Maple is a Vaughan community)",
-   "text": "We tapped the maple trees this spring.",
-   "expect": []
-  },
-  {
-   "name": "common personal name — 'Scott' does not fire (Scott is a Milton community)",
-   "text": "His name is Dr. Scott and he signed the form.",
-   "expect": []
-  },
-  {
-   "name": "ordinary word — 'rugby' does not fire (Rugby is a Simcoe community)",
-   "text": "He plays rugby on Saturdays.",
-   "expect": []
-  },
-  {
    "name": "two covered areas claim it — Sheridan (Halton and Peel) attaches neither",
    "text": "We are near Sheridan.",
    "expect": []
@@ -287,6 +272,61 @@
    "text": "We live in Huttonville.",
    "expect": [
     "peel"
+   ]
+  },
+  {
+   "name": "CUE GATE — 'I live in Maple' reaches York (Maple is a Vaughan community)",
+   "text": "I live in Maple.",
+   "expect": [
+    "york"
+   ]
+  },
+  {
+   "name": "CUE GATE — 'we tapped the maple trees' reaches nothing",
+   "text": "We tapped the maple trees this spring.",
+   "expect": []
+  },
+  {
+   "name": "CUE GATE — 'We live in Scott' reaches Halton (Scott is a Milton community)",
+   "text": "We live in Scott.",
+   "expect": [
+    "halton"
+   ]
+  },
+  {
+   "name": "CUE GATE — 'Dr. Scott signed the form' reaches nothing",
+   "text": "His name is Dr. Scott and he signed the form.",
+   "expect": []
+  },
+  {
+   "name": "CUE GATE — 'We are in Rugby' reaches Simcoe; the sport does not",
+   "text": "We are in Rugby.",
+   "expect": [
+    "simcoe"
+   ]
+  },
+  {
+   "name": "CUE GATE — 'he plays rugby on Saturdays' reaches nothing",
+   "text": "He plays rugby on Saturdays.",
+   "expect": []
+  },
+  {
+   "name": "CUE GATE — a bare one-word answer to 'which city?' still counts",
+   "text": "Maple",
+   "expect": [
+    "york"
+   ]
+  },
+  {
+   "name": "CUE GATE — 'Sharon called about the appointment' reaches nothing",
+   "text": "Sharon called about the appointment.",
+   "expect": []
+  },
+  {
+   "name": "CUE GATE — 'we moved to Sharon last year' reaches York",
+   "text": "We moved to Sharon last year.",
+   "expect": [
+    "york"
    ]
   }
  ],

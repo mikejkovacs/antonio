@@ -22,6 +22,7 @@
     "alton": "peel",
     "alton village": "halton",
     "ancaster": "hamilton",
+    "angus": "simcoe",
     "ansnorveldt": "york",
     "anten mills": "simcoe",
     "ardtrea": "simcoe",
@@ -32,6 +33,7 @@
     "ballinafad": "halton",
     "balm beach": "simcoe",
     "barrie": "simcoe",
+    "baxter": "simcoe",
     "bayshore village": "simcoe",
     "bayview hill": "york",
     "beachwood": "simcoe",
@@ -50,6 +52,7 @@
     "brant hills": "halton",
     "brechin": "simcoe",
     "brentwood": "simcoe",
+    "bronte": "halton",
     "bronte meadows": "halton",
     "brown hill": "york",
     "burlington": "halton",
@@ -62,6 +65,7 @@
     "castlemore": "peel",
     "cathedraltown": "york",
     "cheltenham": "peel",
+    "churchill": "simcoe",
     "churchill meadows": "peel",
     "city of barrie": "simcoe",
     "city of brampton": "peel",
@@ -80,8 +84,10 @@
     "coldwater": "simcoe",
     "colgan": "simcoe",
     "collingwood": "simcoe",
+    "concord": "york",
     "cookstown": "simcoe",
     "cooksville": "peel",
+    "cornell": "york",
     "coulsons hill": "simcoe",
     "county of halton": "halton",
     "county of peel": "peel",
@@ -102,11 +108,13 @@
     "duntroon": "simcoe",
     "east gwillimbury": "york",
     "east york": "toronto",
+    "edgar": "simcoe",
     "egbert": "simcoe",
     "elmvale": "simcoe",
     "erindale": "peel",
     "essa township": "simcoe",
     "etobicoke": "toronto",
+    "everett": "simcoe",
     "falgarwood": "halton",
     "fesserton": "simcoe",
     "flamborough": "hamilton",
@@ -126,6 +134,7 @@
     "halton hills": "halton",
     "halton region": "halton",
     "hamilton": "hamilton",
+    "harrison": "halton",
     "hawkestone": "simcoe",
     "headon forest": "halton",
     "heart lake": "peel",
@@ -137,6 +146,7 @@
     "inglewood": "peel",
     "innisfil": "simcoe",
     "jacksons point": "york",
+    "jefferson": "york",
     "keenansville": "simcoe",
     "kerr village": "halton",
     "keswick": "york",
@@ -146,6 +156,7 @@
     "kleinburg": "york",
     "lafontaine": "simcoe",
     "lagoon city": "simcoe",
+    "lakeview": "peel",
     "laskay": "york",
     "leaside": "toronto",
     "lefroy": "simcoe",
@@ -159,6 +170,7 @@
     "lorne park": "peel",
     "malton": "peel",
     "malvern": "toronto",
+    "maple": "york",
     "maple valley": "simcoe",
     "marchmont": "simcoe",
     "markham": "york",
@@ -230,20 +242,24 @@
     "riverdale": "toronto",
     "roseland": "halton",
     "rosemont": "simcoe",
+    "rugby": "simcoe",
     "sandy cove": "simcoe",
     "scarborough": "toronto",
     "scarborough town centre": "toronto",
     "schomberg": "york",
+    "scott": "halton",
     "sebright": "simcoe",
     "severn": "simcoe",
     "severn bridge": "simcoe",
     "severn township": "simcoe",
     "shanty bay": "simcoe",
+    "sharon": "york",
     "simcoe": "simcoe",
     "simcoe county": "simcoe",
     "simcoe region": "simcoe",
     "singhampton": "simcoe",
     "snelgrove": "peel",
+    "snowball": "york",
     "springdale": "peel",
     "springwater": "simcoe",
     "springwater township": "simcoe",
@@ -266,6 +282,7 @@
     "tioga": "simcoe",
     "toanche": "simcoe",
     "toronto": "toronto",
+    "tottenham": "simcoe",
     "town of aurora": "york",
     "town of bradford west gwillimbury": "simcoe",
     "town of caledon": "peel",
@@ -297,8 +314,10 @@
     "udora": "york",
     "unionville": "york",
     "uptergrove": "simcoe",
+    "utopia": "simcoe",
     "vaughan": "york",
     "victoria harbour": "simcoe",
+    "virginia": "york",
     "warminster": "simcoe",
     "wasaga beach": "simcoe",
     "wasaga sands": "simcoe",
@@ -334,6 +353,7 @@
     "alberton township",
     "aldborough",
     "alexandria",
+    "alfred",
     "alfred and plantagenet",
     "alfred and plantagenet township",
     "algonquin highlands",
@@ -354,6 +374,7 @@
     "anderdon",
     "anson, hindon and minden",
     "arkona",
+    "armour",
     "armour township",
     "armstrong",
     "armstrong township",
@@ -361,6 +382,7 @@
     "arran",
     "arran elderslie",
     "artemesia",
+    "arthur",
     "ashfield",
     "ashfield colborne wawanosh",
     "ashfield colborne wawanosh township",
@@ -371,6 +393,7 @@
     "assiginack township",
     "athens",
     "athens township",
+    "athol",
     "atikokan",
     "atwood",
     "augusta",
@@ -378,6 +401,7 @@
     "aylmer",
     "bagot and blythfield",
     "bagot, blythfield and brougham",
+    "baldwin",
     "baldwin township",
     "bancroft",
     "bangor, wicklow and mcclure",
@@ -458,11 +482,13 @@
     "cardiff",
     "cardinal",
     "carleton place",
+    "carling",
     "carling township",
     "carlow",
     "carlow mayo",
     "carlow mayo township",
     "carrick",
+    "casey",
     "casey township",
     "casselman",
     "cavan",
@@ -675,6 +701,7 @@
     "glenelg, twp, normanby",
     "gloucester",
     "goderich",
+    "gordon",
     "gordon barrie island",
     "gore bay",
     "gosfield north",
@@ -706,6 +733,7 @@
     "hanover",
     "harley",
     "harley township",
+    "harris",
     "harris township",
     "harriston",
     "harrow",
@@ -727,6 +755,7 @@
     "hilliard",
     "hilliard township",
     "hillier",
+    "hilton",
     "hilton beach",
     "hilton township",
     "himsworth south",
@@ -739,6 +768,7 @@
     "howe island",
     "howick",
     "howick township",
+    "hudson",
     "hudson township",
     "hullett",
     "hungerford",
@@ -788,6 +818,7 @@
     "kitley",
     "la vallee",
     "la vallee township",
+    "laird",
     "laird township",
     "lake of bays",
     "lake of bays township",
@@ -835,6 +866,7 @@
     "macdonald, meredith and aberdeen additional township",
     "machar",
     "machar township",
+    "machin",
     "machin township",
     "madawaska valley",
     "madawaska valley township",
@@ -849,6 +881,7 @@
     "manitouwadge township",
     "mapleton",
     "mapleton township",
+    "marathon",
     "mariposa",
     "markdale",
     "markstay warren",
@@ -905,6 +938,7 @@
     "morley",
     "morley township",
     "mornington",
+    "morris",
     "morris turnberry",
     "morrisburg",
     "mount forest",
@@ -1103,6 +1137,7 @@
     "portland",
     "powassan",
     "prescott",
+    "prince",
     "prince edward",
     "prince township",
     "proton",
@@ -1137,7 +1172,9 @@
     "rockland",
     "rolph, buchanan, wylie and mckay",
     "roxborough",
+    "russell",
     "russell township",
+    "ryerson",
     "ryerson township",
     "sables spanish rivers",
     "sables spanish rivers township",
@@ -1236,6 +1273,7 @@
     "stratford",
     "strathroy",
     "strathroy caradoc",
+    "strong",
     "strong township",
     "sturgeon point",
     "sudbury",
@@ -1689,6 +1727,9 @@
     "alexandria": [
       "Alexandria, a former municipality of the Township of North Glengarry, in the United Counties of Stormont, Dundas and Glengarry"
     ],
+    "alfred": [
+      "Alfred, a former municipality of the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
+    ],
     "alfred and plantagenet": [
       "the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
     ],
@@ -1758,6 +1799,9 @@
     "anderdon": [
       "Anderdon, a former municipality of the Town of Amherstburg, in the County of Essex"
     ],
+    "angus": [
+      "Angus, a former municipality of the Township of Essa, in the County of Simcoe"
+    ],
     "ansnorveldt": [
       "Ansnorveldt, a former municipality of the Township of King, in the Regional Municipality of York"
     ],
@@ -1772,6 +1816,9 @@
     ],
     "arkona": [
       "Arkona, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "armour": [
+      "the Township of Armour"
     ],
     "armour township": [
       "the Township of Armour"
@@ -1793,6 +1840,9 @@
     ],
     "artemesia": [
       "Artemesia, a former municipality of the Municipality of Grey Highlands, in the County of Grey"
+    ],
+    "arthur": [
+      "Arthur, a former municipality of the Township of Wellington North, in the County of Wellington"
     ],
     "ashfield": [
       "Ashfield, a former municipality of the Township of Ashfield-Colborne-Wawanosh, in the County of Huron"
@@ -1827,6 +1877,9 @@
     "atherley": [
       "Atherley, a former municipality of the Township of Ramara, in the County of Simcoe"
     ],
+    "athol": [
+      "Athol, a former municipality of the County of Prince Edward"
+    ],
     "atikokan": [
       "the Town of Atikokan"
     ],
@@ -1853,6 +1906,9 @@
     ],
     "bagot, blythfield and brougham": [
       "Bagot, Blythfield and Brougham, a former municipality of the Township of Greater Madawaska, in the County of Renfrew"
+    ],
+    "baldwin": [
+      "the Township of Baldwin"
     ],
     "baldwin township": [
       "the Township of Baldwin"
@@ -1892,6 +1948,9 @@
     ],
     "bathurst": [
       "Bathurst, a former municipality of the Township of Tay Valley, in the County of Lanark"
+    ],
+    "baxter": [
+      "Baxter, a former municipality of the Township of Essa, in the County of Simcoe"
     ],
     "bayfield": [
       "Bayfield, a former municipality of the Municipality of Bluewater, in the County of Huron"
@@ -2082,6 +2141,9 @@
     "bromley": [
       "Bromley, a former municipality of the Township of Admaston/Bromley, in the County of Renfrew"
     ],
+    "bronte": [
+      "Bronte, a former municipality of the Town of Oakville, in the Region of Halton"
+    ],
     "bronte meadows": [
       "Bronte Meadows, a former municipality of the Town of Milton, in the Region of Halton"
     ],
@@ -2187,6 +2249,9 @@
     "carleton place": [
       "the Town of Carleton Place, in the County of Lanark"
     ],
+    "carling": [
+      "the Township of Carling"
+    ],
     "carling township": [
       "the Township of Carling"
     ],
@@ -2201,6 +2266,9 @@
     ],
     "carrick": [
       "Carrick, a former municipality of the Municipality of South Bruce, in the County of Bruce"
+    ],
+    "casey": [
+      "the Township of Casey"
     ],
     "casey township": [
       "the Township of Casey"
@@ -2312,6 +2380,9 @@
     ],
     "chisholm township": [
       "the Township of Chisholm"
+    ],
+    "churchill": [
+      "Churchill, a former municipality of the Town of Innisfil, in the County of Simcoe"
     ],
     "churchill meadows": [
       "Churchill Meadows, a former municipality of the City of Mississauga, in the Region of Peel"
@@ -2531,6 +2602,9 @@
     "collingwood": [
       "the Town of Collingwood, in the County of Simcoe"
     ],
+    "concord": [
+      "Concord, a former municipality of the City of Vaughan, in the Regional Municipality of York"
+    ],
     "conmee": [
       "the Township of Conmee"
     ],
@@ -2542,6 +2616,9 @@
     ],
     "cooksville": [
       "Cooksville, a former municipality of the City of Mississauga, in the Region of Peel"
+    ],
+    "cornell": [
+      "Cornell, a former municipality of the City of Markham, in the Regional Municipality of York"
     ],
     "cornwall": [
       "the City of Cornwall"
@@ -2771,6 +2848,9 @@
     "eastnor": [
       "Eastnor, a former municipality of the Municipality of Northern Bruce Peninsula, in the County of Bruce"
     ],
+    "edgar": [
+      "Edgar, a former municipality of the Township of Oro-Medonte, in the County of Simcoe"
+    ],
     "edwardsburgh": [
       "Edwardsburgh, a former municipality of the Township of Edwardsburgh/Cardinal, in the United Counties of Leeds and Grenville"
     ],
@@ -2866,6 +2946,9 @@
     ],
     "evanturel township": [
       "the Township of Evanturel"
+    ],
+    "everett": [
+      "Everett, a former municipality of the Township of Adjala-Tosorontio, in the County of Simcoe"
     ],
     "exeter": [
       "Exeter, a former municipality of the Municipality of South Huron, in the County of Huron"
@@ -3017,6 +3100,9 @@
     "goderich": [
       "the Town of Goderich, in the County of Huron"
     ],
+    "gordon": [
+      "Gordon, a former municipality of the Municipality of Gordon/Barrie Island"
+    ],
     "gordon barrie island": [
       "the Municipality of Gordon/Barrie Island"
     ],
@@ -3136,8 +3222,14 @@
     "harley township": [
       "the Township of Harley"
     ],
+    "harris": [
+      "the Township of Harris"
+    ],
     "harris township": [
       "the Township of Harris"
+    ],
+    "harrison": [
+      "Harrison, a former municipality of the Town of Milton, in the Region of Halton"
     ],
     "harriston": [
       "Harriston, a former municipality of the Town of Minto, in the County of Wellington"
@@ -3211,6 +3303,9 @@
     "hillsdale": [
       "Hillsdale, a former municipality of the Township of Springwater, in the County of Simcoe"
     ],
+    "hilton": [
+      "the Township of Hilton"
+    ],
     "hilton beach": [
       "the Village of Hilton Beach"
     ],
@@ -3255,6 +3350,9 @@
     ],
     "howick township": [
       "the Township of Howick, in the County of Huron"
+    ],
+    "hudson": [
+      "the Township of Hudson"
     ],
     "hudson township": [
       "the Township of Hudson"
@@ -3321,6 +3419,9 @@
     ],
     "james township": [
       "the Township of James"
+    ],
+    "jefferson": [
+      "Jefferson, a former municipality of the City of Richmond Hill, in the Regional Municipality of York"
     ],
     "jocelyn": [
       "the Township of Jocelyn"
@@ -3442,6 +3543,9 @@
     "lagoon city": [
       "Lagoon City, a former municipality of the Township of Ramara, in the County of Simcoe"
     ],
+    "laird": [
+      "the Township of Laird"
+    ],
     "laird township": [
       "the Township of Laird"
     ],
@@ -3459,6 +3563,9 @@
     ],
     "lakeshore": [
       "the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "lakeview": [
+      "Lakeview, a former municipality of the City of Mississauga, in the Region of Peel"
     ],
     "lamarche": [
       "Lamarche, a former municipality of the Town of Cochrane"
@@ -3616,6 +3723,9 @@
     "machar township": [
       "the Township of Machar"
     ],
+    "machin": [
+      "the Township of Machin"
+    ],
     "machin township": [
       "the Township of Machin"
     ],
@@ -3658,6 +3768,9 @@
     "manitouwadge township": [
       "the Township of Manitouwadge"
     ],
+    "maple": [
+      "Maple, a former municipality of the City of Vaughan, in the Regional Municipality of York"
+    ],
     "maple valley": [
       "Maple Valley, a former municipality of the Township of Clearview, in the County of Simcoe"
     ],
@@ -3666,6 +3779,9 @@
     ],
     "mapleton township": [
       "the Township of Mapleton, in the County of Wellington"
+    ],
+    "marathon": [
+      "the Town of Marathon"
     ],
     "marchmont": [
       "Marchmont, a former municipality of the Township of Severn, in the County of Simcoe"
@@ -3882,6 +3998,9 @@
     ],
     "mornington": [
       "Mornington, a former municipality of the Township of Perth East, in the County of Perth"
+    ],
+    "morris": [
+      "Morris, a former municipality of the Municipality of Morris-Turnberry, in the County of Huron"
     ],
     "morris turnberry": [
       "the Municipality of Morris-Turnberry, in the County of Huron"
@@ -4585,6 +4704,9 @@
     "prescott": [
       "the Town of Prescott"
     ],
+    "prince": [
+      "the Township of Prince"
+    ],
     "prince edward": [
       "the County of Prince Edward"
     ],
@@ -4741,8 +4863,17 @@
     "roxborough": [
       "Roxborough, a former municipality of the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
     ],
+    "rugby": [
+      "Rugby, a former municipality of the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "russell": [
+      "the Township of Russell, in the United Counties of Prescott and Russell"
+    ],
     "russell township": [
       "the Township of Russell, in the United Counties of Prescott and Russell"
+    ],
+    "ryerson": [
+      "the Township of Ryerson"
     ],
     "ryerson township": [
       "the Township of Ryerson"
@@ -4788,6 +4919,9 @@
     ],
     "schreiber township": [
       "the Township of Schreiber"
+    ],
+    "scott": [
+      "Scott, a former municipality of the Town of Milton, in the Region of Halton"
     ],
     "scugog": [
       "the Township of Scugog, in the Regional Municipality of Durham"
@@ -4836,6 +4970,9 @@
     ],
     "shanty bay": [
       "Shanty Bay, a former municipality of the Township of Oro-Medonte, in the County of Simcoe"
+    ],
+    "sharon": [
+      "Sharon, a former municipality of the Town of East Gwillimbury, in the Regional Municipality of York"
     ],
     "sheffield": [
       "Sheffield, a former municipality of the Township of Stone Mills, in the County of Lennox and Addington"
@@ -4887,6 +5024,9 @@
     ],
     "snelgrove": [
       "Snelgrove, a former municipality of the City of Brampton, in the Region of Peel"
+    ],
+    "snowball": [
+      "Snowball, a former municipality of the Township of King, in the Regional Municipality of York"
     ],
     "snowdon": [
       "Snowdon, a former municipality of the Township of Minden Hills, in the County of Haliburton"
@@ -5104,6 +5244,9 @@
     "streetsville": [
       "Streetsville, a former municipality of the City of Mississauga, in the Region of Peel"
     ],
+    "strong": [
+      "the Township of Strong"
+    ],
     "strong township": [
       "the Township of Strong"
     ],
@@ -5264,6 +5407,9 @@
     "toronto": [
       "the Toronto",
       "the City of Toronto"
+    ],
+    "tottenham": [
+      "Tottenham, a former municipality of the Town of New Tecumseth, in the County of Simcoe"
     ],
     "town of ajax": [
       "the Town of Ajax, in the Regional Municipality of Durham"
@@ -6168,6 +6314,9 @@
     "usborne": [
       "Usborne, a former municipality of the Municipality of South Huron, in the County of Huron"
     ],
+    "utopia": [
+      "Utopia, a former municipality of the Township of Essa, in the County of Simcoe"
+    ],
     "uxbridge": [
       "the Township of Uxbridge, in the Regional Municipality of Durham"
     ],
@@ -6233,6 +6382,9 @@
     ],
     "village of westport": [
       "the Village of Westport, in the United Counties of Leeds and Grenville"
+    ],
+    "virginia": [
+      "Virginia, a former municipality of the Town of Georgina, in the Regional Municipality of York"
     ],
     "wainfleet": [
       "the Township of Wainfleet, in the Regional Municipality of Niagara"
@@ -6517,55 +6669,61 @@
   },
   "excluded_risky_bare": {
     "ajax": "bare alias shorter than 5 characters",
+    "bath": "bare alias shorter than 5 characters",
+    "blue": "bare alias shorter than 5 characters",
+    "dack": "bare alias shorter than 5 characters",
+    "dawn": "bare alias shorter than 5 characters",
+    "elma": "bare alias shorter than 5 characters",
+    "emo": "bare alias shorter than 5 characters",
+    "erin": "bare alias shorter than 5 characters",
+    "essa": "bare alias shorter than 5 characters",
+    "hay": "bare alias shorter than 5 characters",
+    "hope": "bare alias shorter than 5 characters",
+    "joly": "bare alias shorter than 5 characters",
+    "kent": "bare alias shorter than 5 characters",
+    "king": "bare alias shorter than 5 characters",
+    "lobo": "bare alias shorter than 5 characters",
+    "mayo": "bare alias shorter than 5 characters",
+    "mono": "bare alias shorter than 5 characters",
+    "mosa": "bare alias shorter than 5 characters",
+    "ops": "bare alias shorter than 5 characters",
+    "oro": "bare alias shorter than 5 characters",
+    "oso": "bare alias shorter than 5 characters",
+    "ross": "bare alias shorter than 5 characters",
+    "tara": "bare alias shorter than 5 characters",
+    "tay": "bare alias shorter than 5 characters",
+    "tiny": "bare alias shorter than 5 characters",
+    "wawa": "bare alias shorter than 5 characters"
+  },
+  "cue_required": {
     "alfred": "common personal name",
     "angus": "common personal name, and a cattle breed",
     "armour": "common English word",
     "arthur": "common personal name",
     "athol": "common personal name",
     "baldwin": "common personal name",
-    "bath": "bare alias shorter than 5 characters",
     "baxter": "common surname",
-    "blue": "bare alias shorter than 5 characters",
     "bronte": "common personal name (the Brontë sisters)",
     "carling": "common personal name / a beer",
     "casey": "common personal name",
     "churchill": "famous surname",
     "concord": "ordinary word",
     "cornell": "better known as the university",
-    "dack": "bare alias shorter than 5 characters",
-    "dawn": "bare alias shorter than 5 characters",
     "edgar": "common personal name",
-    "elma": "bare alias shorter than 5 characters",
-    "emo": "bare alias shorter than 5 characters",
-    "erin": "bare alias shorter than 5 characters",
-    "essa": "bare alias shorter than 5 characters",
     "everett": "common personal name",
     "gordon": "common personal name",
     "harris": "common personal name",
     "harrison": "common surname",
-    "hay": "bare alias shorter than 5 characters",
     "hilton": "common personal name / hotel chain",
-    "hope": "bare alias shorter than 5 characters",
     "hudson": "common personal name",
     "jefferson": "common surname",
-    "joly": "bare alias shorter than 5 characters",
-    "kent": "bare alias shorter than 5 characters",
-    "king": "bare alias shorter than 5 characters",
     "laird": "common English word (a Scottish landowner)",
     "lakeview": "generic — fires on facility and building names",
-    "lobo": "bare alias shorter than 5 characters",
     "machin": "common personal name",
     "maple": "ordinary word (maple syrup, maple trees)",
     "marathon": "common English word (the race)",
-    "mayo": "bare alias shorter than 5 characters",
-    "mono": "bare alias shorter than 5 characters",
     "morris": "common personal name",
-    "mosa": "bare alias shorter than 5 characters",
-    "ops": "bare alias shorter than 5 characters",
-    "oro": "bare alias shorter than 5 characters",
-    "oso": "bare alias shorter than 5 characters",
     "prince": "common English word / personal name",
-    "ross": "bare alias shorter than 5 characters",
     "rugby": "ordinary word — the sport",
     "russell": "common personal name",
     "ryerson": "common personal name / university",
@@ -6573,13 +6731,9 @@
     "sharon": "very common personal name",
     "snowball": "ordinary word",
     "strong": "common English word",
-    "tara": "bare alias shorter than 5 characters",
-    "tay": "bare alias shorter than 5 characters",
-    "tiny": "bare alias shorter than 5 characters",
     "tottenham": "better known elsewhere (London)",
     "utopia": "ordinary word",
-    "virginia": "common personal name",
-    "wawa": "bare alias shorter than 5 characters"
+    "virginia": "common personal name"
   },
   "_unused_risky_entries": []
 }
