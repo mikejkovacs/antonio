@@ -86,3 +86,38 @@ was inverted, and two evidentiary claims needed re-labelling before any row coul
 **One structural criticism in `08_critic.md` §3.1 is itself stale**: it says finder 07 "delivered a
 4-line stub with zero candidates". 07 was still writing when the critic read it and its final file
 is 30 KB, including the recovered DSO Toronto Region agency list. The rest of §3 stands.
+
+---
+
+## The two scope questions that were blocking whole clusters — ANSWERED from our own schema
+
+The 211 extract flagged that two unresolved scope questions each gated a whole cluster of
+candidates, and that no finder or verifier had ruled on either. Both are answerable from
+`data/diagnoses.csv` rather than by judgment, which is the same discipline the six-test bar
+applies to a programme's eligibility prose — read the model, don't guess at the label.
+
+**1. Is SERIOUS MENTAL ILLNESS a disability hook for us? YES, with the functional-impairment
+qualifier our own model already carries.** `dx_severe_mental_illness` is one of the 26 diagnoses,
+defined as *"Psychiatric conditions reaching the level of substantial functional impairment in work
+and self-care. Distinct from common mental health conditions in functional severity."* So the test
+for this cluster — Habitat Services, Neighbours, LOFT, A-Way, Fresh Start, and four Broadview
+streams — is **not "is mental health in scope"** but **"does this programme's own eligibility
+require functional impairment at that level?"** Habitat and the Broadview streams quote it
+(Broadview: a diagnosis from a medical practitioner or clinical psychologist, plus, for its
+residential/SIL/respite/CEPE lines, *"over 18 and receiving ODSP"*). A general counselling or
+wellness service does not, and stays out.
+Note also `dx_abi` maps to BOTH `physical_disability` and `mental_health`, so the ABI supportive
+housing in this cluster (PACE's Edwards Manor) is unambiguously in scope.
+
+**2. Is CHRONIC or LIFE-THREATENING CHILDHOOD ILLNESS a disability hook? NO, not on its own —
+and the nearest thing in our model says why.** There is no diagnosis for serious childhood illness;
+the closest is `dx_mfdt_general`, and it is deliberately not a diagnosis at all but a *status* —
+*"requires 24/7 care + dependence on medical technology (ventilator / tracheostomy / feeding tubes
+/ continuous IV)… May overlay any other diagnosis."* That is the line: a child who is
+medically-fragile or technology-dependent is in population; a child with a serious illness who is
+not disabled by it is not. So the **Chai Lifeline cluster is OUT unless a specific programme's own
+eligibility names disability or medical fragility** — the standing rule that a generic programme
+with no disability hook is routing knowledge, not a row. ⚠ Flagged for the owner as a check rather
+than closed silently: this excludes a real and well-run set of services, and it excludes them on
+scope, not on quality.
+

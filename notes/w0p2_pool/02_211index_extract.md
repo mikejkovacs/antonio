@@ -2624,3 +2624,735 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: DEPTH
 RATIONALE: Directly answers the retro's question about whether this modality earns a standing slot.
 SOURCE_SECTION: 02_211index.md "### 🔎 Negative result that proves this modality's value"
+
+### 165. University of Toronto Faculty of Dentistry
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; the finder states "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation dentistry` / `dental sedation` OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: An ordinary community dental clinic with no disability hook and no sedation offering — generic low-income service, fails the disability-relevance inclusion rule.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 166. George Brown WAVE Clinic (dental)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community dental clinic, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 167. Regent Park Community Health Centre — Dental
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community dental clinic, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 168. Unison Health and Community Services (dental)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community dental clinic, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 169. Rexdale Community Health Centre (dental)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community dental clinic, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 170. Yonge Street Mission — Evergreen (dental)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: youth
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community/youth dental service, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 171. Canadian Centre for Refugee and Immigrant Health Care — Urban Dental
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as an OR-match in the dental slices; "None is described as offering sedation or general-anaesthetic dentistry."
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the dental OR-matched slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing during the absence cross-check
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic community dental clinic, no disability hook — same rule as record 165.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 172. SickKids — hospital dental (sedation lead)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as a hospital that "plausibly provide[s] it without the index saying so"
+AGES: children
+COST: —
+ROUTE: —
+URLS: (appears in the dental slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: explicitly a hypothesis, not a finding
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: The named lead for closing the sedation-dentistry gap in the world rather than in the index — settling fact: whether SickKids runs a dental-under-GA program and how a family is referred. (SMILE Canada's Hospital Support Program also serves families here.)
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 173. Mount Sinai Hospital — hospital dental (sedation lead)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as a hospital that "plausibly provide[s] it without the index saying so"
+AGES: —
+COST: —
+ROUTE: —
+URLS: (appears in the dental slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: explicitly a hypothesis, not a finding
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Named lead for the sedation-dentistry gap; settling fact — whether an adult dental-under-GA pathway exists and how to reach it.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 174. Holland Bloorview — hospital dental (sedation lead)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as a hospital that "plausibly provide[s] it without the index saying so"
+AGES: children and youth
+COST: —
+ROUTE: —
+URLS: (appears in the dental slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: explicitly a hypothesis, not a finding
+ALREADY_CARRIED: yes (Holland Bloorview Kids Rehabilitation Hospital is carried as an organisation)
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Would be a DEPTH addition to a carried row if confirmed — settling fact: whether Holland Bloorview offers dental under sedation/GA.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 175. Sunnybrook — hospital dental (sedation lead)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as a hospital that "plausibly provide[s] it without the index saying so"
+AGES: adults
+COST: —
+ROUTE: —
+URLS: (appears in the dental slices; no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: explicitly a hypothesis, not a finding
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Named lead for an adult dental-under-GA pathway; settling fact — whether the program exists and its referral route.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 176. CAMH Medical Withdrawal Service
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — surfaced only because the word "sedation" matches detox contexts; not a disability service
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation` single-word slice, 12 Toronto rows)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: recorded as a false-positive of the query, not a candidate
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Addiction withdrawal management with no disability hook — a query artefact recorded so the next sweep does not re-chase it.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 177. St Michael's Hospital — Withdrawal Management
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a "sedation" query artefact, not a disability service
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation` single-word slice)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: recorded as a false-positive of the query
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Addiction withdrawal management, no disability hook — same rule as record 176.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 178. St Joseph's Health Centre — Withdrawal Management
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a "sedation" query artefact, not a disability service
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation` single-word slice)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: recorded as a false-positive of the query
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Addiction withdrawal management, no disability hook — same rule as record 176.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 179. Michael Garron Hospital — Withdrawal Management
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a "sedation" query artefact, not a disability service
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation` single-word slice)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: recorded as a false-positive of the query
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Addiction withdrawal management, no disability hook — same rule as record 176.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 180. Women's College Hospital — Substance Use Service
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a "sedation" query artefact, not a disability service
+AGES: —
+COST: —
+ROUTE: —
+URLS: (returned in the `sedation` single-word slice)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: recorded as a false-positive of the query
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Substance use service, no disability hook — same rule as record 176.
+SOURCE_SECTION: 02_211index_hunt.md "✅ VERIFIED ABSENCE — sedation dentistry"
+
+### 181. York-Fairbank Centre for Seniors
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — returned in the snow/yard slice, seniors-framed only
+AGES: seniors (65+)
+COST: —
+ROUTE: —
+URLS: (returned in the `snow removal` 16 / `yard maintenance` 9 slices)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: finder: "the index returns only seniors-framed services… seniors-framing may be hiding a disability stream"
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Seniors-only (65+) is an explicit exclusion; flagged here because the finder declined to rule out a hidden disability stream.
+SOURCE_SECTION: 02_211index_hunt.md "Cells I touched but did NOT settle"
+
+### 182. Warden Woods Community Centre
+KIND: provider
+CATCHMENT: Toronto (Scarborough)
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — returned in the snow/yard slice, seniors-framed only
+AGES: seniors (65+)
+COST: —
+ROUTE: —
+URLS: (returned in the `snow removal` / `yard maintenance` slices)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: same as record 181
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Seniors-framed snow/yard service; excluded under the seniors-only rule, recorded because a disability stream was not ruled out.
+SOURCE_SECTION: 02_211index_hunt.md "Cells I touched but did NOT settle"
+
+### 183. Better Living Health and Community Services
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — returned in the snow/yard slice, seniors-framed only
+AGES: seniors (65+)
+COST: —
+ROUTE: —
+URLS: (returned in the `snow removal` / `yard maintenance` slices)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: same as record 181
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Seniors-framed; excluded under the seniors-only rule, recorded because a disability stream was not ruled out.
+SOURCE_SECTION: 02_211index_hunt.md "Cells I touched but did NOT settle"
+
+### 184. Toronto, City of — Municipal Services (211 record)
+KIND: provider
+CATCHMENT: City of Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — returned in the snow/yard slice as a generic municipal-services record
+AGES: —
+COST: —
+ROUTE: 311
+URLS: (returned in the `snow removal` / `yard maintenance` slices; no record URL captured)
+CONTACT: 311
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named in passing
+ALREADY_CARRIED: partial (the City is carried as a service system; this generic record is not a program)
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: A generic municipal-services listing with no disability hook and no specific program — routing knowledge (311), not a row.
+SOURCE_SECTION: 02_211index_hunt.md "Cells I touched but did NOT settle"
+
+### 185. YWCA Camp Tapawingo
+KIND: provider
+CATCHMENT: Toronto (the sole Toronto hit in the `camp subsidy` slice)
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the finder states plainly "the sole Toronto hit is YWCA Camp Tapawingo (not disability)"
+AGES: children/youth
+COST: camp subsidy
+ROUTE: —
+URLS: (returned in the `camp subsidy` slice, 5 records region-wide)
+CONTACT: —
+CURRENCY_EVIDENCE: 2026 index sweep
+FINDER_CONFIDENCE: named and explicitly excluded by the finder
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Generic camp subsidy with no disability hook — fails the disability-relevance inclusion rule.
+SOURCE_SECTION: 02_211index_hunt.md "Cells I touched but did NOT settle"
+
+### 186. UHN Toronto Rehab (clinical ABI services)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as context for BIST: "the missing counterpart to the clinical ABI services at PACE, UHN Toronto Rehab and West Park"
+AGES: —
+COST: —
+ROUTE: —
+URLS: (no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: named during the 2026 late-pass brain-injury queries
+FINDER_CONFIDENCE: named in passing as existing clinical ABI capacity
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A named Toronto ABI clinical provider never modelled — settling fact: whether it has an outpatient/community ABI program a family can be referred to, and by whom.
+SOURCE_SECTION: 02_211index.md "### Brain Injury Society of Toronto (BIST)"
+
+### 187. West Park Healthcare Centre (clinical ABI services)
+KIND: provider
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as context for BIST alongside PACE and UHN Toronto Rehab
+AGES: —
+COST: —
+ROUTE: —
+URLS: (no record URL captured)
+CONTACT: —
+CURRENCY_EVIDENCE: named during the 2026 late-pass brain-injury queries
+FINDER_CONFIDENCE: named in passing as existing clinical ABI capacity
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Second named Toronto ABI clinical provider never modelled — same settling fact as record 186.
+SOURCE_SECTION: 02_211index.md "### Brain Injury Society of Toronto (BIST)"
+
+### 188. Autism Ontario (Variety Village camp partner)
+KIND: provider
+CATCHMENT: Ontario; named here as a delivery partner at Variety Village in Toronto
+DISABILITY_HOOK: "In partnership with Autism Ontario, we offer a dedicated camp experience for children and youth with autism. This program is tailored to meet the unique needs of each camper, with trained staff, thoughtful programming, and a strong focus on inclusion and success."
+AGES: children and youth
+COST: camp fees as per Variety Village
+ROUTE: via Variety Village camp registration; programs@varietyontario.ca
+URLS: https://www.varietyvillage.ca/ LOADED-OK
+CONTACT: programs@varietyontario.ca · 416-699-7167
+CURRENCY_EVIDENCE: on the live 2026 camp pages
+FINDER_CONFIDENCE: verifier-quoted from Variety Village's own site
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: A named autism-specific camp delivered in Toronto via a provincial partner — attach to the Variety Village camp record.
+SOURCE_SECTION: 02_211index_verify_A.md "## 3 (e)"
+
+### 189. Vita Community Living Services (as Cota's Dual Possibilities partner)
+KIND: depth
+CATCHMENT: Toronto
+DISABILITY_HOOK: "Dual Possibilities is a 24/7 supportive housing program for 10 individuals with a dual diagnosis (a developmental disability and co-occurring mental illness). The program, which is offered in partnership with Vita Community Living Services…"
+AGES: adults
+COST: rent-subsidized
+ROUTE: DSO Toronto Region 1-855-372-3858
+URLS: https://cotainspires.ca/developmental-services/ LOADED-OK
+CONTACT: 416 785 9230
+CURRENCY_EVIDENCE: on Cota's live page
+FINDER_CONFIDENCE: verifier-sourced
+ALREADY_CARRIED: yes (Vita Community Living Services, incl. Mens Sana, is carried)
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Adds a named joint supportive-housing program to an already-carried provider row.
+SOURCE_SECTION: 02_211index_verify_A.md "## 1 (b)"
+
+### 190. Variety – the Children's Charity of Ontario (Foundation)
+KIND: provider
+CATCHMENT: Ontario; administers the Variety Village membership subsidy
+DISABILITY_HOOK: "Membership subsidies are available for individuals and families who may need financial assistance, through Variety – the Children's Charity of Ontario (Foundation)."
+AGES: —
+COST: administers an income-tested subsidy
+ROUTE: membership@varietyontario.ca · 416-699-7167
+URLS: https://www.varietyvillage.ca/membership/ LOADED-OK
+CONTACT: membership@varietyontario.ca · charity 12362 5618 RR0001
+CURRENCY_EVIDENCE: on the live 2026 membership page
+FINDER_CONFIDENCE: verifier-quoted
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: The legal entity that actually awards the subsidy behind Variety Village — carry as the funder-of-record on that row rather than a separate row (the province-wide funder register already exists).
+SOURCE_SECTION: 02_211index_verify_A.md "## 3 (g)"
+
+### 191. Islamic Relief Canada (SMILE Accessibility Fund funder)
+KIND: provider
+CATCHMENT: —
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as a funder: "SMILE Canada gratefully recognizes the generous support of Islamic Relief Canada for helping make our 2025/26 Accessibility Fund possible."
+AGES: —
+COST: —
+ROUTE: —
+URLS: https://www.smilecan.org/accessibility-fund LOADED-OK
+CONTACT: —
+CURRENCY_EVIDENCE: 2025/26 funder credit on the live page
+FINDER_CONFIDENCE: verifier-quoted, as currency evidence rather than as a candidate
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: A funding aggregator/funder, and the province-wide funder register is already built — the brief says do not sweep funders; useful only as the dated currency signal on the SMILE row.
+SOURCE_SECTION: 02_211index_verify_A.md "## 6 (c)"
+
+### 192. Ontario Health Toronto Region (PACE's funder)
+KIND: depth
+CATCHMENT: Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named as the funding body: "Funding for PACE is provided by Ontario Health Toronto Region"
+AGES: —
+COST: —
+ROUTE: —
+URLS: https://www.pace-il.ca/ LOADED-OK
+CONTACT: —
+CURRENCY_EVIDENCE: on the 2026-stamped PACE site
+FINDER_CONFIDENCE: finder cites it as proof PACE "is a funded, not self-declared, service"
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Establishes that PACE's attendant services are publicly funded (hence no fee) — attach to the PACE row rather than creating a system-body row.
+SOURCE_SECTION: 02_211index.md "INDEPENDENT WEBSITE CONFIRMATION"; 02_211index_verify_A.md "## 2 (d)"
+
+### 193. MLSE and YMCA (Variety Village partner delivery facilities)
+KIND: provider
+CATCHMENT: "across Ontario" via partner facilities
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only as delivery partners: "We work with community leaders like MLSE, regional municipalities, and the YMCA to offer our programming through partner facilities across Ontario."
+AGES: —
+COST: —
+ROUTE: via Variety Village programming
+URLS: https://www.varietyvillage.ca/ LOADED-OK
+CONTACT: 416-699-7167
+CURRENCY_EVIDENCE: on the live 2026 site
+FINDER_CONFIDENCE: verifier-quoted in passing
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Host venues, not programs or providers of a disability benefit — no eligibility, no intake, nothing a caregiver applies to.
+SOURCE_SECTION: 02_211index_verify_A.md "## 3 (d)"
+
+### 194. London Children's Hospital (SMILE Hospital Support expansion target)
+KIND: provider
+CATCHMENT: London, Ontario — outside Toronto
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — named only in SMILE's expansion statement: "We currently serve families at SickKids, Holland Bloorview, and are working to expand our support to London Children's Hospital."
+AGES: children
+COST: —
+ROUTE: —
+URLS: https://www.smilecan.org/hospital-support LOADED-OK
+CONTACT: —
+CURRENCY_EVIDENCE: on the live 2026 page
+FINDER_CONFIDENCE: verifier-quoted in passing; expansion is prospective
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Outside Toronto and outside the V1 area list; recorded because it bounds where SMILE's Hospital Support Program currently operates (SickKids and Holland Bloorview only).
+SOURCE_SECTION: 02_211index_verify_A.md "## 6 (d)"
+
+### 195. 211 Central "Accessibility" taxonomy branch (topic id 1148) — 11 child nodes enumerated to exhaustion
+KIND: depth
+CATCHMENT: Toronto + 25 km
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — an enumeration record for the runbook, listing the only slices the finder would call complete
+AGES: —
+COST: —
+ROUTE: POST /wp-content/plugins/dataportal/ajax-topics.php body id=1148&dpid=0&lang=en
+URLS: https://211central.ca/results/?topicPath=<id> — 1217 Assistive devices 119 · 1212 Disabilities employment programs 94 · 1218 Disability associations 37 · 1211 Financial assistance for disabilities 44 · 1213 Home support programs 183 · 1214 People with developmental disabilities 146 · 1219 People with learning disabilities 10 · 1220 People with physical disabilities 204 · 1221 Sport for people with disabilities 17 · 1215 Supportive housing for people with disabilities 85 · 1216 Transportation for people with disabilities 23 — none capped
+CONTACT: —
+CURRENCY_EVIDENCE: measured 2026-08 in this sweep; corpus 2,213 distinct records pulled, 1,101 with a Toronto-area service address; high-precision slices 1,307 records → 668 Toronto → 353 distinct Toronto organisations
+FINDER_CONFIDENCE: "The taxonomy-node enumerations (topicPath) are the only slices I would call complete, and even those depend on Findhelp having tagged the record."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Records the exact node ids and counts so a future sweep can diff rather than re-enumerate; top-level ids also captured (470 Food · 500 Homelessness · 484 Housing · 459 Mental Health/Addictions · 1156 Serving Black Communities · 1208 2SLGBTQQIA+ · 442 Abuse/Assault · 1148 Accessibility · 563 Child/Family Services · 505 Community Programs · 450 Emergency/Crisis · 527 Employment/Training · 545 Government/Legal · 515 Health Care · 494 Income Support · 962 Indigenous Peoples · 553 Newcomers · 561 Older adults · 570 Transportation · 579 Youth · 1209 Francophones).
+SOURCE_SECTION: 02_211index_hunt.md "Taxonomy enumeration — the 'Accessibility' branch (topic id 1148)"; "Corpus assembled"
+
+### 196. Sweep artefacts left on disk (scraper, caches, aggregates)
+KIND: depth
+CATCHMENT: —
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a provenance record, not a candidate
+AGES: —
+COST: —
+ROUTE: —
+URLS: …/scratchpad/w0p2/toronto/cioc/ — q.py (paginating scraper), detail.py (record fetcher), run.sh/batt.sh/topics.sh (query drivers), agg.py/agg2.py (aggregators), out_*.tsv and topic_*.tsv (per-query TSVs), agg_hi.txt (353 Toronto orgs grouped by agency), det1-3.txt (record bodies), cache/ and rec/ (HTTP cache); raw site captures cota.txt, pace.txt, variety.txt, dani.txt, saaac.txt, smile.txt, calc.txt, chkc.txt, stars.txt, broadview_raw.html
+CONTACT: —
+CURRENCY_EVIDENCE: captured 2026-08-18
+FINDER_CONFIDENCE: stated as complete and re-usable — "so nothing needs re-fetching"
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: The 353-organisation aggregate at agg_hi.txt is the recall reservoir behind this file; anything the parent wants to re-check is already on disk.
+SOURCE_SECTION: 02_211index_hunt.md "Artefacts left on disk"; 02_211index.md "INDEPENDENT WEBSITE CONFIRMATION"
+
+## CONTRADICTIONS
+
+1. CALC day-program fee — 02_211index.md says the 211 record publishes "Service: $120 per day" and calls it "a hard published figure, rare in this space"; 02_211index_verify_A.md says CALC's own site publishes no price at all ("The only match across the entire site was the string `-9999`") and that the identical $120/day figure is published by SAAAC for its own adult day program, so the CALC figure is "unverified and possibly transposed".
+2. CALC address, three ways — the 211 record's mailing address says "4301 Steeles Ave W"; the same record's street-address block says "4301 Weston Road" (both M9L 2Y3); CALC's own website publishes no street address at all (zero hits for "4301", "Weston", "M9L" across all seven pages).
+3. CALC phone — 02_211index.md gives "905-265-9633" as the main number plus Kim Harris at 647-248-8973; 02_211index_verify_A.md gives "Office: (416) 745-9633 · Cell: (905) 265-9633".
+4. CALC catchment — the 211 record says "Residency Requirements: Greater Toronto and surrounding area" with Service Area(s) North York, York Region; the verifier says "NOT PUBLISHED. No geography, no municipality, no catchment statement anywhere on the site."
+5. CALC respite streams — 02_211index.md says "after-school, weekend and summer respite"; the verifier confirms weekend respite but says it is FASD-specific, could not confirm after-school ("The Services page lists 'Weekday respite'… It does not say after-school"), and found a March Break program instead of a summer one.
+6. CALC eligibility age — the 211 record says "Individuals 16 years and older with special needs"; the site says "children, youth and adults with special needs/ exceptional challenges" with no age floor published.
+7. Broadview Village group-home count — 02_211index.md (from the 211 record) says "17 group homes"; 02_211index_verify_A.md quotes the org's own site as "With 14 Homes (and growing!)".
+8. Broadview Village eligibility — the 211 record says "Adults 18 years and older with developmental disabilities; must attend school, day program or work placement"; the org's own admission page says "Have a developmental disability ◾ Are over 18 years old and receiving ODSP" — two different gates.
+9. Broadview Village OPSEU strike — the 211 records say "Services may be affected by OPSEU strike action as of May 23, 2026"; the organisation's own website says nothing about a strike across nine pages searched for strike/OPSEU/labour/labor disput/job action/disruption/picket/work stoppage/union (zero matches).
+10. Broadview Village site currency — the footer says "Copyright © 2026" while the site's own service-status channel ("Update Notices") has a "Latest Update" dated March 1, 2023 and the residential page still carries COVID-era framing.
+11. Broadview Village site reachability — the verifier's load table says "LOADED-OK but TLS certificate has EXPIRED" (content only via `curl -k`); 02_211index.md's confirmation table lists Broadview Village simply as "LOADED-OK".
+12. Broadview Village campuses vs catchment — the residential page says supports are "within the Greater Toronto Area", but a published campus is at "998614 Mulmur – Tosorontio Town Line, Glencairn, ON L0M 1K0", well outside the GTA; and the Executive Director's title is "Executive Director, The Salvation Army – Broadview Village and London Village".
+13. Cota currency — 02_211index.md's confirmation table records Cota as "LOADED-OK … 'COTA Health © 2025'; charitable no. 12196-9661-RR0001" as dated evidence of current operation; 02_211index_verify_A.md rates the same evidence "WEAK / MIXED" and concludes "I could not confirm a 2026 date on Cota's site."
+14. Cota catchment — the 211 record says "Residency Requirements: City of Toronto; some programs southern Ontario"; the org site says "across the City of Toronto and the GTA/Southern Ontario", and the Dual Diagnosis and APSW programs are Toronto-borders-only.
+15. PACE participating agencies — PACE's own Attendant Outreach page says "nine service providers that work together to assess applicants" and, on the same page, "the five participating agencies".
+16. PACE catchment — the 211 record's Service Area(s) is "Greater Toronto Area; York Region"; PACE's own site scopes attendant outreach to "the city of Toronto" and lists nine Toronto supportive-housing addresses.
+17. DANI location — the 211 record is Toronto-scoped with an operating site at 401 Magnetic Dr, Toronto and a mailing address at 141 York Hill Blvd, Markham; the org's own site publishes three campuses of which two (501 Clark Ave W and 174 Crestwood Rd) are in Vaughan and none is in Markham.
+18. DANI eligibility — the 211 record quotes "Neurodiverse adults including but not limited to adults with developmental and intellectual disabilities, autism, cognitive challenges and the greater spectrum"; the verifier reports "No formal eligibility criteria list (age floor, diagnosis requirement, funding requirement, DSO route) is published anywhere I fetched."
+19. SAAAC adult day program age — 02_211index.md says the adult day program is "18+"; the verifier quotes Living'N'Learning eligibility as "21 years of age or older, or have completed high school".
+20. SAAAC site labelling — 02_211index.md lists 1870 Birchmount Rd first (as "Birchmount campus") and 705 Progress Ave as "Progress Ave head office"; the verifier confirms the same split but notes the site labels 705 Progress as Head Office and 1870 Birchmount as Birchmount Campus.
+21. SAAAC program catalogue — 02_211index.md names "JASPER, mobile developmental clinic" and "early-years intervention"; the verifier's list of the fourteen live program pages contains neither JASPER nor a mobile developmental clinic (it does list "Entry to School" and "Project ImPACT" in a news post).
+22. SMILE Canada fund year — the funder credit says "2025/26 Accessibility Fund"; the covered-items FAQ on the same site says "eligible to be covered by the 2024 SMILE Accessibility Fund".
+23. SMILE Canada eligibility detail — 02_211index.md quotes only "Child has a disability and/or long-term health condition (formal diagnosis not required) and under the age of 30"; the verifier adds a hard financial test absent from the 211 record — "In financial need - as determined by a total combined annual household income of $70,000 or under".
+24. CHKC housing identity — the 211 index carries "Rotary Cheshire Apartments" as a distinct record; CHKC's own site treats it as a retained legacy name for the 422 Willowdale Ave building ("RCA"), not a separate current program brand.
+25. CHKC 150 Eighth Street status — 02_211index.md reports "In 2026 we will open another 56-unit apartment building" and recommends it as a priority follow-up; the verifier reports the same page says "due to open in Spring 2026", that it is now August 2026, and "I cannot confirm whether 150 Eighth Street is open… do not record it as operating".
+26. CHKC currency — the site publishes monthly training-centre calendars through September 2026 while its footer reads "Copyright © 2019 Canadian Helen Keller Centre".
+27. CADS Ontario membership fee — the 211 record's fee field says "$50/year" while the description on the same record says $47.
+28. Best Buddies Canada address — the 211 record gives 2 Sheppard Ave E, 20th Fl, M2N 5Y7 but a cross-street of "Islington Ave and Bloor St W", which is a different part of the city.
+29. Catching Stars age floor — the 211 record says "Youth and adults with special needs, ages 13+"; the org's own site publishes no age floor, no diagnosis requirement and no support-level ceiling.
+30. Catching Stars address publication — the 211 record gives 454 Guildwood Pkwy M1E 1R5; the site's visible prose gives only "Guildwood, Scarborough, ON" and the street address is recoverable only from a Google Maps link in the page markup.
+31. Catching Stars cost — the 211 record says "Program fees - sliding scale available"; the site publishes no price at all, only that "Many families use Passport funding".
+32. Variety Village address/domain split — the 211 record gives info@varietyvillage.ca; the org's own site gives info@varietyontario.ca (and membership@ / dayprograms@ / programs@varietyontario.ca).
+33. Result-cap assumption — the onboarding brief assumed a CIOC cap of 145; the measured cap on this instance is 500, and taxonomy node 1214 returned 146 (a natural termination that mimics the 145 cap signature).
+34. Search interface assumption — the brief assumed a CIOC `STerms=` keyword search; on 211central.ca `STerms` is silently ignored and the real interface is a WordPress `dataportal` plugin at `/results/` with `searchTerms`.
+35. Recall claims vs enumeration — the hunt file reports `brain injury` (25) and `acquired brain injury` (25) Toronto result sets as run to exhaustion, yet BIST — a Toronto brain-injury organisation — appears in neither and surfaces only under `exct=1` exact-phrase search.
+36. Strides Toronto verification status — 02_211index.md rates Strides "medium-high" and notes the org site was never loaded (TLS error), yet 02_211index_hunt.md nominates Strides as the first-choice row to settle `respite_provider`.
+37. Against inventory.md — inventory.md lists Toronto's carried local organisations without ARCH Disability Law Centre while listing six general community legal clinics; 02_211index.md states ARCH is "the single biggest gap in the carried set" and that general clinics refer disability matters out to ARCH.
+38. Against inventory.md — inventory.md names `home_accessibility_repair` as Toronto's one undispositioned cell to be established "either way"; 02_211index_hunt.md disposes it as "no City program" at medium-high confidence with a named residual (no search-engine leg), i.e. not a hard closure.
+39. Against inventory.md — inventory.md says Surrey Place is already carried as an organisation; 02_211index.md reports seven separately-addressable Surrey Place programs (OAP Single Point of Access, TRE-ADD, ASD School Support, Blind-Low Vision Early Intervention, Infancy and Early Childhood, FASD Clinic, Parents Helping Parents FASD Ontario) that "Antonio may not carry at program level".
+40. Against inventory.md — inventory.md instructs "do NOT sweep funding aggregators, service clubs, fraternal orders or hospital foundations", while this sweep surfaces Variety – the Children's Charity of Ontario (Foundation) and Islamic Relief Canada as the funders standing behind two shippable subsidies.
+
+## NEEDS BROWSER / UNSETTLED
+
+- `https://stridestorontoautismservices.ca/programs-services/` — TLS failure via WebFetch ("unable to verify the first certificate"), described as an incomplete certificate chain, not a block. Unknown: whether Strides' own site corroborates the three respite streams, their ages, and their cost. Marked NEEDS BROWSER by the finder.
+- `https://stridestoronto.ca/` — never loaded. Unknown: the parent agency's own description, catchment and intake. Marked NEEDS BROWSER by the finder.
+- `https://www.broadviewvillage.ca/` — TLS certificate EXPIRED; content reachable only with `curl -k`. Unknown to a normal user: anything at all, because a browser shows a full-page security interstitial first.
+- OPSEU strike, Toronto developmental services — unknown: whether the May 23, 2026 disruption is still active. The finder could not resolve it (web-search budget exhausted); the verifier could not corroborate or refute it from Broadview's own site. Both say the same thing: "one call settles it" — 416-425-1052, and Surrey Place OAP 1-833-575-5437 before routing any family to OAP intake.
+- `home_accessibility_repair` residual — unknown: whether a City of Toronto program exists on a page linked from neither 211 nor the homeowner-support page. The finder: "one browser pass over `toronto.ca` housing + one over the Housing Secretariat's page would finish it."
+- `https://www.toronto.ca/community-people/employment-social-support/housing-support/home-repair-programs/` — 404. Live equivalent found via a 301 on the parent path.
+- `https://www.toronto.ca/?s=home+repair+program` — 302; the City's site search is not usable headlessly.
+- `https://211central.ca/search/?STerms=respite` — loads but silently ignores `STerms` and renders the empty form; `https://211central.ca/search?STerms=…` without the trailing slash 301s.
+- CHKC 150 Eighth Street — unknown: whether the 56-unit building opened (site still says "due to open in Spring 2026" in August 2026), and whether the waitlist is taking names. One email or call settles it (cgregorio@chkc.org / lmorales@chkc.org / 416-730-9501).
+- CALC — unknown: street address, catchment, ages served, and the day rate. One call to (416) 745-9633 settles all four.
+- CALC email — unknown: the address is obfuscated as "[email protected]" by Weebly and is not readable from the served HTML.
+- DANI — unknown: how a family qualifies and applies (no age floor, diagnosis requirement, funding requirement or DSO route published anywhere), and who operates the "unique triage system operated by a third party" for residential.
+- PACE — unknown: whether ASAC allocates across five agencies or nine (PACE's own page says both).
+- Variety Village subsidy terms — unknown: the income threshold, the award amount or percentage, the duration/renewal, whether it extends beyond membership to camp or programs, and the turnaround time. The verifier: "do not guess".
+- Variety Village Adult Day Program fee — unknown: not published.
+- SMILE Canada — unknown: the maximum award per family per year for either program, and whether the 2025/26 fund uses the 2024 covered-items list.
+- CHKC — unknown: rent figure, income test, and intervenor-service fee (housing described as "affordable" with no numbers; everything else "call for quote").
+- Catching Stars — unknown: the program rate, whether it is a non-profit service or a private business, and whether personal care / 1:1 support can be accommodated.
+- Broadview Village — unknown: the fee-for-service rate (named as a mechanism, no dollar amount published) and the current number of group homes (14 vs 17).
+- `snow_or_yard_assistance` — unknown: whether any of the seniors-framed Toronto snow/yard services admits a person under 65 with a disability. The finder explicitly declined to assert absence on query sets of 16 and 9.
+- `camp_subsidy` — unknown: whether a disability-specific camp subsidy exists in Toronto distinct from the Welcome Policy and the Variety Village membership subsidy.
+- Toronto Preschool Speech and Language Services — unknown: the system's own eligibility, ages, cost and full provider network; surfaced only via Hanen's intake line 416-921-1073.
+- Sedation/GA dentistry in the world (as opposed to the index) — unknown: whether SickKids, Mount Sinai, Holland Bloorview or Sunnybrook run such a program and how a family is referred.
+- Serious mental illness as a disability hook — unknown, and it gates five records (Habitat Services, Neighbours Community Homes, LOFT Community Services, A-Way Express, Fresh Start, plus Broadview's TEP/BSS/CDSH/P.L.U.S.). The finder flagged rather than asserted and asked for a verifier's call; the verifier never ruled.
+- Chronic/life-threatening childhood illness as a disability hook — unknown, and it gates the Chai Lifeline cluster. Same pattern: the finder deferred to a verifier who did not cover the record.
+- WebSearch budget exhausted at ~200/200 roughly two-thirds through the session — everything after that point is index + direct HTTP + WebFetch only. Named by the finder as the main constraint on independent-verification coverage.
+
+## VERIFIED ABSENCES
+
+1. **Sedation / general-anaesthetic dentistry for people with disabilities — absence IN THE 211 CENTRAL INDEX, Toronto.** Method legs: (a) `searchTerms=sedation dentistry` with `exct=1` exact-phrase mode, Toronto anchored by lat+lng (43.6534/-79.3841) at 25 km → 0 records, with exact-phrase mode confirmed working as the site's own `exct` parameter; (b) OR-matched cross-check on `sedation` alone (12 Toronto rows) returning only withdrawal-management and addiction-medicine services; (c) OR-matched cross-check on `sedation dentistry` (31) and `dental sedation` (42) returning only ordinary community dental clinics, none described as offering sedation or GA. All queries run to exhaustion, none capped. The finder states the claim precisely and refuses to over-extend it: "I am not claiming no such service exists in Toronto — hospital dental programs (SickKids, Mount Sinai, Holland Bloorview, Sunnybrook all appear in the dental slices) plausibly provide it without the index saying so."
+2. **No City of Toronto home-repair or accessibility-modification grant or loan (`home_accessibility_repair`).** Method legs: (a) the index — `home repair` (142), `Ontario Renovates` (302), `Renovates`, `home modification` (138), `accessibility renovation` (7), `ramp installation` (1), `homeowner repair loan`, all run to exhaustion and none capped; filtered to Toronto addresses the only accessibility-modification funder returned is March of Dimes Canada's HVMP, and there is no City of Toronto home-repair or Ontario-Renovates record at all; (b) the City's own current page (reached via a 301 after the assumed URL 404'd) lists exactly four programs — Emergency Energy Fund, Property Tax and Water Relief, OW Home Energy Conservation Costs, OW Home Safety Costs — with "nothing in a collapsed accordion". Residual the finder names against itself: no search-engine leg was possible (web-search budget exhausted), so "Confidence: medium-high, not certain."
+3. **NOT claimed as absences, recorded here because they might be mistaken for absences:** `snow_or_yard_assistance` (only seniors-framed hits; query sets of 16 and 9 judged too small — "Not asserting absence") and `camp_subsidy` (integrated camps exist, a disability-specific subsidy was not found — "unsettled").
+4. **Broadview Village strike — an explicit NON-absence finding.** The verifier searched nine pages of the org's own site for strike/OPSEU/labour/labor disput/job action/disruption/picket/work stoppage/union and got zero matches, then refused to treat that as evidence: "this is an absence of evidence, not evidence of absence… The org's own service-status channel ('Update Notices') has not been touched since March 2023, so it would not carry a May 2026 notice even if a strike were live."
+
+## NO-ELIGIBILITY-PROSE QUEUE
+
+Every record whose DISABILITY_HOOK field is NO-ELIGIBILITY-PROSE (112 records), by record number and NAME:
+
+- 6. Cota — Transitional Aged Youth (TAY) Program
+- 7. Cota — Specialized Care Program
+- 9. Cota — Integrated Service Teams aligned to Ontario Health Teams
+- 10. The Access Point
+- 11. ABI Network / ABI Client Community Profile (abinetwork.ca)
+- 16. Attendant Service Application Centre (ASAC) at the Centre for Independent Living in Toronto (CILT)
+- 19. Variety Village — published membership fee schedule
+- 25. Strides Toronto — AAIMS adult day program
+- 26. Strides Toronto — AYCES youth life-skills
+- 27. Strides Toronto — Galloway After School Program
+- 37. Broadview Village — SPARC (Spiritual and Religious Care)
+- 49. SAAAC — full live program catalogue (14 named programs)
+- 56. CALC — March Break Respite Program
+- 61. DANI — STEP (Skills Training Employment Program)
+- 64. LDATD — Youth H.I.R.E (Help in Reaching Employment)
+- 65. LDATD — Y.I.E.L.D
+- 67. LDATD — Adult Programs; Children and Youth Programs
+- 74. March of Dimes Canada — Attendant Care Services (Toronto)
+- 75. March of Dimes Canada — Non-Profit Housing (Toronto)
+- 76. March of Dimes Canada — Brain Injury Services
+- 77. March of Dimes Canada — Aphasia and Communication Disabilities Program
+- 79. March of Dimes Canada — Employment Services and SkillingUp
+- 80. March of Dimes Canada — After Stroke
+- 81. Post-Polio Canada (March of Dimes Canada)
+- 82. March of Dimes Canada — children/youth programs (Toronto)
+- 92. Toronto Preschool Speech and Language Services (TPSLS)
+- 98. LOFT Community Services
+- 100. Canadian Hearing Services — Toronto Regional Office
+- 101. Canadian Council on Rehabilitation and Work (CCRW)
+- 102. Spinal Cord Injury Ontario (employment arm)
+- 103. A-Way Express
+- 104. Fresh Start Cleaning and Maintenance
+- 105. Parkdale Activity-Recreation Centre (PARC)
+- 106. Ontario Caregiver Organization — "Supporting Someone With a Developmental Disability"
+- 107. Ontario Federation for Cerebral Palsy
+- 108. ACSA Community Services (Agincourt)
+- 112. BIST — Brain Injury and Justice program (abijustice.org)
+- 113. Surrey Place — Ontario Autism Program Single Point of Access (Toronto)
+- 114. Surrey Place — TRE-ADD (Treatment, Research and Education for Autism and Developmental Disorders)
+- 115. Surrey Place — ASD School Support Program
+- 117. Surrey Place — Infancy and Early Childhood Program
+- 119. Parents Helping Parents FASD Ontario (hosted by Surrey Place)
+- 120. OPSEU strike advisory — Toronto developmental services (May 23, 2026)
+- 121. Mothercraft — Early Intervention Programs
+- 123. Welcome Policy — required documents and the no-documents route
+- 124. Findhelp Information Services / 211 Central
+- 125. Toronto. Children's Services — EarlyON Child and Family Centres Locator
+- 127. East York East Toronto Family Resources Organization (EarlyON, 3 sites)
+- 128. College-Montrose Children's Place (EarlyON, 4 sites)
+- 129. River Oak Parent-Child Centre (EarlyON, 2 sites)
+- 130. ENAGB Indigenous Youth Agency (EarlyON, 3 sites)
+- 131. Native Child and Family Services of Toronto (EarlyON)
+- 132. BGC East Scarborough (EarlyON)
+- 133. Toronto Metropolitan University (EarlyON)
+- 134. SPRINT Senior Care
+- 135. WoodGreen Community Services
+- 136. CANES Community Care
+- 137. City of Toronto — Emergency Energy Fund
+- 138. Ontario Works — Home Energy Conservation Costs (up to $50)
+- 139. Ontario Works — Home Safety Costs (smoke and CO detectors, up to $25/$50)
+- 141. VERIFIED ABSENCE — sedation / general-anaesthetic dentistry for people with disabilities (in the 211 Central index, Toronto)
+- 142. DISPOSITION — `home_accessibility_repair`: no City of Toronto home-repair or accessibility-modification program
+- 143. UNSETTLED CELL — `snow_or_yard_assistance` (Toronto)
+- 144. UNSETTLED CELL — `camp_subsidy` (Toronto)
+- 145. NO CHANGE — `childrens_treatment_centre` (Toronto)
+- 146. SETTLED CELL — `developmental_services_agency`: six uncarried Toronto agencies enumerated
+- 147. CORRECTION — CALC address conflict (211 record internally inconsistent; own site publishes none)
+- 148. CORRECTION — CALC "$120 per day" fee unverified and possibly transposed from SAAAC
+- 149. CORRECTION — Best Buddies Canada 211 record cross-street inconsistency
+- 150. CORRECTION — CADS Ontario membership fee internally inconsistent ($50 vs $47)
+- 151. CORRECTION — DANI is substantially a Vaughan organisation, not a Toronto one
+- 152. CORRECTION — Salvation Army Broadview Village TLS certificate has EXPIRED
+- 153. CORRECTION — Broadview Village home count: 211 says 17 group homes, own site says 14
+- 155. CORRECTION — "Rotary Cheshire Apartments" is a retained legacy name, not a separate entity
+- 156. CORRECTION — PACE's own copy contradicts itself on the number of participating agencies
+- 157. CORRECTION — SMILE Canada covered-items list may be a year out of date
+- 158. CORRECTION — Cota's currency evidence is 2025, not 2026
+- 159. CORRECTION (METHOD) — 211central.ca is not a stock OpenCIOC front end; `STerms=` is silently ignored
+- 160. CORRECTION (METHOD) — the result cap on this instance is 500, not 145
+- 161. CORRECTION (METHOD) — `searchLocation` alone silently degrades to province-wide results
+- 162. CORRECTION (METHOD) — OR-matched keyword enumeration under-recalls, and the shortfall is invisible
+- 163. CORRECTION (CURRENCY) — some 211 records still name a dissolved data steward (Central LHIN / Toronto Central LHIN)
+- 164. CORRECTION (METHOD) — the community index catches what organisations' own sites do not publish
+- 165. University of Toronto Faculty of Dentistry
+- 166. George Brown WAVE Clinic (dental)
+- 167. Regent Park Community Health Centre — Dental
+- 168. Unison Health and Community Services (dental)
+- 169. Rexdale Community Health Centre (dental)
+- 170. Yonge Street Mission — Evergreen (dental)
+- 171. Canadian Centre for Refugee and Immigrant Health Care — Urban Dental
+- 172. SickKids — hospital dental (sedation lead)
+- 173. Mount Sinai Hospital — hospital dental (sedation lead)
+- 174. Holland Bloorview — hospital dental (sedation lead)
+- 175. Sunnybrook — hospital dental (sedation lead)
+- 176. CAMH Medical Withdrawal Service
+- 177. St Michael's Hospital — Withdrawal Management
+- 178. St Joseph's Health Centre — Withdrawal Management
+- 179. Michael Garron Hospital — Withdrawal Management
+- 180. Women's College Hospital — Substance Use Service
+- 181. York-Fairbank Centre for Seniors
+- 182. Warden Woods Community Centre
+- 183. Better Living Health and Community Services
+- 184. Toronto, City of — Municipal Services (211 record)
+- 185. YWCA Camp Tapawingo
+- 186. UHN Toronto Rehab (clinical ABI services)
+- 187. West Park Healthcare Centre (clinical ABI services)
+- 191. Islamic Relief Canada (SMILE Accessibility Fund funder)
+- 192. Ontario Health Toronto Region (PACE's funder)
+- 193. MLSE and YMCA (Variety Village partner delivery facilities)
+- 194. London Children's Hospital (SMILE Hospital Support expansion target)
+- 195. 211 Central "Accessibility" taxonomy branch (topic id 1148) — 11 child nodes enumerated to exhaustion
+- 196. Sweep artefacts left on disk (scraper, caches, aggregates)
+
+## SELF-COUNT
+
+Total records: **196** (numbered 1–196, sequential, no gaps).
+
+Counts by SUGGESTED_DISPOSITION (machine-counted from the file):
+- DEPTH — 58
+- SHIP — 53
+- NEEDS-VERIFICATION — 45
+- OUT-OF-SCOPE — 33
+- PHONE — 4
+- ABSENCE — 2
+- ALREADY-SHIPPED — 1
+- TOTAL — 196
+
+Note on the ABSENCE count: only two records assert an absence (141 sedation dentistry in the index; 142 no City of Toronto home-accessibility-repair program). The two cells the finder touched but explicitly refused to call absences — `snow_or_yard_assistance` (143) and `camp_subsidy` (144) — are filed NEEDS-VERIFICATION so they are not read as settled; `childrens_treatment_centre` (145) is filed ALREADY-SHIPPED because Holland Bloorview and Surrey Place already fill it.
+
+Other section counts:
+- CONTRADICTIONS logged: **40**
+- NEEDS BROWSER / UNSETTLED items: **26**
+- VERIFIED ABSENCES: **2 asserted**, plus 2 explicitly-not-asserted (snow/yard, camp subsidy) and 1 explicit non-absence (the Broadview strike silence, which the verifier refused to read as evidence in either direction)
+- NO-ELIGIBILITY-PROSE QUEUE: **112 records**
+
+I read lines 1-651 of `findings/02_211index.md`, lines 1-314 of `findings/02_211index_hunt.md`, and lines 1-568 of `findings/02_211index_verify_A.md` — every line of all three files. I also read lines 1-53 of `inventory.md` for context only (no candidates extracted from it).
