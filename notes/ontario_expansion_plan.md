@@ -1240,7 +1240,73 @@ to three re-gates — which is why this stays an exception, not a softening of t
 
 ---
 
-## SESSION W0 — the block, for the five research retros (PART 2, unrun)
+## SESSION W0 PART 2 — ⏸ **TORONTO DONE (swept, converged, corrections shipped); HAMILTON · PEEL · YORK · SIMCOE NOT STARTED (2026-08-18)**
+
+**Stopped by the account's MONTHLY API SPEND LIMIT, mid-build.** Not by a finding, not by the
+circuit breaker — which did not trip. Everything below is committed to `main` and **nothing is
+deployed**, because the gate is a paid stop point.
+
+### What shipped to `main`
+| | |
+|---|---|
+| `f01f2cd` | Step 0 addition — scenario **61**, the PERMANENT out-of-province canary (Vancouver), 4 paired negative probes + a satisfiability answer; plus Part 1's finding-4 guard made real: **every scenario must now produce a machine verdict** |
+| `46bc77a` | A stale "what is left" corrected — the 14 Halton candidates were already shipped by `6f7d3bc` |
+| `9717b93` | **Toronto corrections — 5 verified row edits, core byte-identical (narrow gate)** |
+| `1253d9b` | The Toronto sweep's raw pool, 1.1 MB, uncurated (runbook v1.12 DoD) |
+| `70d1a31` | `notes/dossiers/toronto.md`, 5 phone-ledger lines, `notes/w0p2_runbook_items.md` |
+
+### MEASURED: the retro cost, and the circuit breaker did not trip
+**~800 tool calls for a full Toronto retro = ~29% of E0c's full-area 2,715**, against the plan's
+**ASSUMED 40–50%**. The estimate was pessimistic, not optimistic — the first real measurement of
+retro scope comes in UNDER it.
+**⚠ Read with its caveat:** partly a BOUND, not an efficiency. Four finders hit the WebSearch
+200-call ceiling and named work they never reached; a gap-filler on a fresh budget recovered most
+of it. The load-bearing evidence that the sweep was complete on breadth is the **critic's
+convergence verdict (0 evidence-complete new shippable rows against a ≤2 bar)**, not the count.
+
+**Settled, which E0d could not:** the **WebSearch 200 ceiling is per AGENT-TREE, not session-wide.**
+An agent shares its budget with its own sub-agents; a freshly-launched agent gets a fresh one. A
+finder spawning two sub-agents is splitting one budget three ways.
+
+### What W1, W2 and the next W0 session inherit
+1. **⏰ A fare change lands 2026-08-31 and the Fair Pass fix is already committed but NOT DEPLOYED.**
+   The monthly pass is discontinued that day; capping at 47 paid trips replaces it. **If the gate
+   does not run before then, the live system is wrong about it.** This is the one item with a
+   deadline.
+2. **Our own row predicted it and nothing acted on the prediction** — its notes read "Sept 2026 TTC
+   fare-capping change" while the served prose kept describing the pass. **E2 should treat this as
+   the worked example for scheduled refresh triggers: a note in a field nobody serves is not a plan.**
+3. **A correction can be a correction to the WORLD, not to us.** Three of Toronto's flagged
+   corrections did not apply — our rows were already right — and applying them blind would have
+   damaged them. Part 1's finding 2 (expect ~25% of a backlog to be refuted) has a mirror image.
+4. **The critic reversed a finder twice**, and both reversals matter cross-area:
+   **(a)** the ODSP-ES dispute is settled — the MCCSS directives are scoped *"only for First Nations
+   sites"*, so **Halton's row stands and must not be re-opened**; the precise encoding is deferred
+   because `prog_odsp_employment` is provincial and renders into CORE, which would convert a narrow
+   gate into a full one. **(b)** a "these 2018 figures are stale" warning was INVERTED — the figures
+   are current because OW rates are frozen; **expect confirmation, not correction.**
+5. **Four categories have ZERO coverage across every file**: Indigenous-specific services, the
+   francophone axis, EarlyON specialized developmental streams, and the fee-for-service agency
+   layer. **A sweep can converge on breadth and still be systematically blind.** W1/W2 must assign
+   these explicitly rather than trusting a dry-pass count.
+6. **Give ONE agent a browser during the sweep.** No finder had one; ~19 items were deferred as
+   "JS-only". The critic's browser pass showed one was a **deleted** article and another a
+   **mislabelled** id. A "needs browser" claim must distinguish "renders elsewhere" from "gone".
+7. **`notes/w0p2_runbook_items.md`** holds 10 measured method findings for ONE versioned runbook
+   edit — including that **v1.11's "CIOC caps at 145" is stated too generally** (Toronto's index is
+   not CIOC at all; its cap is 500), and that **OR-matched keyword enumeration under-recalls
+   invisibly**.
+
+### What is left in Part 2
+- **Toronto's rows are NOT built.** The dossier §5 lists the candidate layers with evidence so the
+  build starts from evidence rather than from a search.
+- **Hamilton · Peel · York · Simcoe are NOT swept.** Inventories and area-specific briefs were
+  written and are ready to paste; they were never launched.
+- **No gate has been run**, so none of this is live.
+
+---
+
+## SESSION W0 — the block, for the five research retros (PART 2 — Toronto done, four remain)
 
 *Paste from the ⚠ line below through the final "Close-out" line of this block (stop at the `---`
 separator before SESSION W1). The ⚠ blockquote is PART of the paste — it is what tells the session
