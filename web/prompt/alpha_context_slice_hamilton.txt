@@ -987,7 +987,7 @@ LOCAL RESOURCES
   service_system_region: Hamilton
   overview_url: https://rygiel.ca/
   contact_url: https://rygiel.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- loc_lawson_ministries (The Salvation Army Lawson Ministries Hamilton)

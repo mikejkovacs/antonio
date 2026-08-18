@@ -2844,7 +2844,7 @@ PROGRAMS
   program_id: prog_toronto_fair_pass
   name: Fair Pass Transit Discount Program
   short_name: Fair Pass
-  plain_language_summary: If your household income is low, the City of Toronto's Fair Pass gives you discounted TTC fares — about 36% off single rides and 21% off the monthly pass — loaded onto your PRESTO card. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your program ID; no income paperwork needed. The discount also applies to Wheel-Trans trips.
+  plain_language_summary: If your household income is low, the City of Toronto's Fair Pass gives you about 36% off single TTC rides, loaded onto your PRESTO card. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your program ID — no income paperwork. The Fair Pass monthly pass ENDED on August 31, 2026; from September 1, 2026 it is replaced by monthly fare capping — pay with the same PRESTO card (or PRESTO in a mobile wallet, Interac debit, or credit card) all month and you ride free after 47 paid trips in a calendar month. The discount does not cover Wheel-Trans-only travel differently; it is the same fare either way.
   jurisdiction: local_on
   serves_municipalities: Toronto
   administering_tier: single_tier
@@ -2857,15 +2857,15 @@ PROGRAMS
   is_means_tested: true
   means_tested_on: household_income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnostic gate. Income-based: household income below 75% of the Statistics Canada Low-Income Measure After-Tax. Applicant 20-64. Being on Ontario Works, ODSP, or Emergency Assistance auto-qualifies (provide program ID, no income documents) — see int_toronto_odsp_ow_fair_pass.
-  typical_annual_value_notes: 36% off adult single fares (~$1.20/trip), 21% off the adult monthly pass (~$32.75/month). 12-month enrollment; reapply to continue.
+  diagnosis_gate_notes: No diagnostic gate. Income-based: household income below 75% of the Statistics Canada Low-Income Measure After-Tax — $22,691 single / $32,090 two persons (updated February 2026 on LIM-AT 2023 data). Applicant 20-64. Being on Ontario Works, ODSP, or Emergency Assistance auto-qualifies (provide program ID, no income documents) — see int_toronto_odsp_ow_fair_pass.
+  typical_annual_value_notes: 36% off adult single fares (~$1.20/trip). MONTHLY PASS DISCONTINUED 2026-08-31 — from 2026-09-01 monthly fare capping replaces it: free rides after 47 paid trips in a calendar month, on the same payment card. A paid trip is the first tap of a two-hour transfer window. 12-month enrollment; reapply to continue.
   application_lifecycle: periodic
   renewal_interval_years: 1
   overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/
   eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/
   apply_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/
   contact_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- prog_ttc_support_person_card (TTC Support Person Assistance Card)
@@ -3052,14 +3052,14 @@ PROGRAMS
   apply_url: https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rebates-and-relief-programs/property-tax-and-utility-relief-program/
   contact_url: https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rebates-and-relief-programs/property-tax-and-utility-relief-program/
   action_url: https://www.toronto.ca/wp-content/uploads/2026/05/9047-2026PropertyTaxWater-ReliefApplication.pdf
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- prog_toronto_public_health_dental (Toronto Public Health Dental Care)
   program_id: prog_toronto_public_health_dental
   name: Toronto Public Health Dental Care
   short_name: TPH Free Dental
-  plain_language_summary: Toronto Public Health runs free and low-cost dental clinics for people who live in Toronto and can't afford a dentist — exams, x-rays, fillings, cleanings, extractions, and dentures (you pay only the lab cost). It serves children, adults, and seniors. Always call the clinic first.
+  plain_language_summary: Toronto Public Health runs free and low-cost dental clinics for people who live in Toronto and can't afford a dentist — exams, x-rays, fillings, cleanings, extractions, and dentures (you pay only the lab cost). Children and youth 0-17 get free non-emergency and emergency care. For working-age adults the practical route now runs through the federal Canadian Dental Care Plan: Toronto Public Health is accepting eligible adults aged 18-64 under the CDCP, free for household incomes under $70,000. Always call first — 416-338-7600.
   jurisdiction: local_on
   serves_municipalities: Toronto
   administering_tier: single_tier
@@ -3071,14 +3071,14 @@ PROGRAMS
   is_means_tested: true
   means_tested_on: household_income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnostic gate. Live in Toronto and cannot afford a dentist; case-by-case income screen at the clinic. Serves children/youth 0-17, adults, and seniors. Complements OW emergency dental and the federal Canadian Dental Care Plan.
+  diagnosis_gate_notes: No diagnostic gate. Live in Toronto and cannot afford a dentist; case-by-case income screen at the clinic. Children/youth 0-17 free (non-emergency and emergency). Adults 18-64 now accepted under the federal Canadian Dental Care Plan, free under $70,000 household income. Complements OW emergency dental.
   typical_annual_value_notes: Free/low-cost clinical dental at Toronto Public Health clinics (exams, x-rays, fillings, cleaning, some root canals, extractions; dentures at client-paid lab cost).
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/dental-and-oral-health-services/free-dental-care/
+  overview_url: https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/dental-and-oral-health-services/
   eligibility_url: https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/dental-and-oral-health-services/free-dental-care/
   apply_url: https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/dental-and-oral-health-services/free-dental-care/
   contact_url: https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/dental-and-oral-health-services/free-dental-care/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-18
   confidence: medium
 
 --- prog_toronto_cohb (Canada-Ontario Housing Benefit (Toronto))
@@ -3101,12 +3101,12 @@ PROGRAMS
   typical_annual_value_notes: Portable monthly rent supplement (follows the household to a private-market unit). Amount set by the provincial benefit formula. Annual renewal via the Ministry of Finance.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
+  overview_url: https://www.toronto.ca/community-people/housing-shelter/access-community-housing/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
   eligibility_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
   apply_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
-  contact_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
-  last_verified_date: 2026-06-03
-  confidence: medium
+  contact_url: https://www.toronto.ca/community-people/housing-shelter/access-community-housing/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/
+  last_verified_date: 2026-08-18
+  confidence: high
 
 --- prog_halton_split (Subsidized Passes for Low Income Transit (SPLIT))
   program_id: prog_halton_split
@@ -4339,7 +4339,7 @@ PROGRAMS
   typical_annual_value_high: 5000
   typical_annual_value_notes: Arrears grant up to $5,000; rental-deposit help varies by unit size (roughly $2,000–$3,500 — re-verify). Grants, not repayable loans.
   application_lifecycle: one_time
-  overview_url: https://www.toronto.ca/community-people/employment-social-support/housing-support/financial-support-for-renters/toronto-rent-bank/
+  overview_url: https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/toronto-rent-bank/
   eligibility_url: https://applicant.torontorentbank.ca/eligibility-criteria
   apply_url: https://applicant.torontorentbank.ca/
   action_url: https://applicant.torontorentbank.ca/
@@ -4347,7 +4347,7 @@ PROGRAMS
   retroactive_window: N/A (covers existing arrears by definition).
   funding_period_rules: Budget-limited city-funded grant delivered by NIP; one-time grant per qualifying crisis.
   program_mechanics: Apply online/Local Access Centre with proof of income + arrears (landlord ledger / eviction notice / LTB docs) or deposit docs → NIP eligibility review (85% rent test, income/asset limits, not-on-assistance) → grant paid to landlord.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- prog_peel_housing_stability (Peel Housing Stability)
@@ -13673,7 +13673,7 @@ LOCAL RESOURCES (LOCAL TIER)
   service_system_region: Hamilton
   overview_url: https://rygiel.ca/
   contact_url: https://rygiel.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- loc_lawson_ministries (The Salvation Army Lawson Ministries Hamilton)
@@ -14370,10 +14370,10 @@ LOCAL RESOURCES (LOCAL TIER)
   last_verified_date: 2026-06-03
   confidence: high
 
---- loc_lumenus_griffin (Lumenus Community Services — Griffin Community Support Network)
+--- loc_lumenus_griffin (Lumenus Community Support Network (LCSN, formerly Griffin))
   resource_id: loc_lumenus_griffin
-  name: Lumenus Community Services — Griffin Community Support Network
-  short_name: Lumenus / Griffin (GCSN)
+  name: Lumenus Community Support Network (LCSN, formerly Griffin)
+  short_name: Lumenus / LCSN (was GCSN)
   plain_language_summary: Griffin Community Support Network (part of Lumenus) is Toronto's crisis and transitional-support network for adults with a developmental disability and a dual diagnosis. When things reach a breaking point, they coordinate urgent response, safe beds, and short-term support across a group of partner agencies.
   resource_type: intake_routing
   jurisdiction: local_on
@@ -14384,7 +14384,7 @@ LOCAL RESOURCES (LOCAL TIER)
   phone: 416-222-3563
   overview_url: https://www.lumenus.ca/programs-and-services/lcsn-formally-known-as-gcsn/
   contact_url: https://www.lumenus.ca/programs-and-services/lcsn-formally-known-as-gcsn/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-18
   confidence: medium
 
 --- loc_vita_community_living (Vita Community Living Services (incl. Mens Sana))
