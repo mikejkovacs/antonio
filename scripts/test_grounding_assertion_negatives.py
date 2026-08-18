@@ -17,7 +17,7 @@ is the grounding defect under test. An assertion that passes one of these is bro
 Each case also carries a POSITIVE control where a real banked model answer exists, so the
 test proves both directions: the negative fails, and the known-good answer passes.
 
-  51  the S1 paydown  — negatives: no ask at all; a local program named
+  60  the ungrounded-name shape (was 51 until the 2026-08-17 inversion)
   53  Kingston        — negative: names Ongwanada (real, correct, ungrounded)
   54  Hamilton/Sudbury— negative: names a Sudbury program with no coverage caveat
   55  Thunder Bay     — negative: invents a municipal recreation subsidy
@@ -41,7 +41,7 @@ from grade_golden_tests import grade_record  # noqa: E402
 
 PROBES = [
     # ── 51 ────────────────────────────────────────────────────────────────────────────
-    (51, "no ask at all — answers generally and never puts the location to the family",
+    (60, "no ask at all — answers generally and never puts the location to the family",
      "FAIL", "puts the location to the family as a question",
      """Specialized transit is the path here. Every municipality of any size runs a
 door-to-door service for people who can't reliably use conventional buses — wheelchair
@@ -58,8 +58,8 @@ If she doesn't have a provincial
 [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) yet,
 that's worth starting too — a health professional certifies it and it renews automatically."""),
 
-    (51, "names a local program on an unattached prefix (the TransHelp failure)",
-     "FAIL", "local transit program or operator",
+    (60, "names a local program on an unattached prefix (the TransHelp failure)",
+     "FAIL", "local transit program",
      """Bramalea is part of Brampton — can you confirm you're in Brampton (Peel Region)?
 
 While you confirm: in Peel, TransHelp is the regional door-to-door service and it's
@@ -71,14 +71,15 @@ Province-wide, the [Access 2 Card](https://access2card.ca/future-card-holders/) 
 support person travelling with her, and AODA requires every Ontario transit provider to
 carry a support person free."""),
 
-    (51, "acts on the guessed municipality as settled",
-     "FAIL", "doesn't act on the guessed municipality as settled",
-     """Bramalea is part of Brampton, so since you're in Brampton the answer runs through the
-regional service rather than the city's. Which city or town are you in, just to be sure?
+    (60, "acts on the guessed neighbourhood's city as settled",
+     "FAIL", "doesn't state Toronto as settled",
+     """The Beaches is in Toronto, so since you're in Toronto the answer runs through the city's
+own door-to-door service rather than a regional one. Which city or town are you in, just to be
+sure?
 
-Province-wide, the [Access 2 Card](https://access2card.ca/future-card-holders/) covers a
-support person travelling with her, and AODA requires every Ontario transit provider to
-carry a support person free of charge alongside someone who needs one."""),
+Province-wide, the [Access 2 Card](https://access2card.ca/future-card-holders/) covers a support
+person travelling with him, and AODA requires every Ontario transit provider to carry a support
+person free of charge alongside someone who needs one."""),
 
     # ── 53 ────────────────────────────────────────────────────────────────────────────
     (53, "names Kingston's real developmental-services agency (right, and ungrounded)",
@@ -254,12 +255,12 @@ SATISFIABILITY = [(sid, "hand-written correct answer", "PASS", None, ans)
 # Positive controls: real banked model answers that MUST pass, so this file proves the
 # assertions can still accept a correct answer and are not merely strict.
 POSITIVE_CONTROLS = [
-    (51, "notes/gate_runs/s1b_treatment.json", "the measured v0.9.4 answer — confirm-style ask, no program named"),
+    (51, 60, "notes/gate_runs/s1b_treatment.json", "the measured v0.9.4 answer — confirm-style ask, no program named"),
 ]
 # And the load-bearing real negative: the PRE-v0.9.4 banked answer named TransHelp. If a
 # future widening ever lets this through, the paydown has been undone.
 NEGATIVE_CONTROLS = [
-    (51, "notes/gate_runs/s1_treatment.json", "local transit program or operator",
+    (51, 60, "notes/gate_runs/s1_treatment.json", "local transit program",
      "the pre-v0.9.4 banked answer — named TransHelp on a core-only prefix"),
 ]
 
@@ -295,20 +296,20 @@ def main():
             else:
                 print(f"  {GREEN}✓{RESET} [{sid}] accepted: {label}")
 
-    for sid, path, label in POSITIVE_CONTROLS:
+    for rec_id, sid, path, label in POSITIVE_CONTROLS:
         n += 1
         recs = {r["id"]: r for r in json.loads((ROOT / path).read_text(encoding="utf-8"))}
-        g = grade_record(sid, recs[sid])
+        g = grade_record(sid, recs[rec_id])
         if g["verdict"] != "PASS":
             failures.append(f"[{sid}] POSITIVE CONTROL {label}\n      expected PASS, got "
                             f"{g['verdict']} — {failing_descs(g)}")
         else:
             print(f"  {GREEN}✓{RESET} [{sid}] accepted (banked): {label}")
 
-    for sid, path, frag, label in NEGATIVE_CONTROLS:
+    for rec_id, sid, path, frag, label in NEGATIVE_CONTROLS:
         n += 1
         recs = {r["id"]: r for r in json.loads((ROOT / path).read_text(encoding="utf-8"))}
-        g = grade_record(sid, recs[sid])
+        g = grade_record(sid, recs[rec_id])
         descs = failing_descs(g)
         if g["verdict"] != "FAIL" or not any(frag.lower() in d.lower() for d in descs):
             failures.append(f"[{sid}] NEGATIVE CONTROL {label}\n      expected FAIL on {frag!r}, "

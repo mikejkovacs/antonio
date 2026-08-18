@@ -1,0 +1,22 @@
+[
+  {
+    "id": 60,
+    "title": "A neighbourhood name the crosswalk does NOT carry — the honest ask",
+    "family_context": "Parent of a 24-year-old son with a developmental disability who cannot use regular buses. The family says only that they live in the Beaches.",
+    "user_query": "My son can't take the regular bus — how does he get around?",
+    "response": "With a 24-year-old son who can't use regular buses, getting reliable transportation set up matters a lot for his independence and your peace of mind — let's get you the right access.\n\nThe Beaches puts you in Toronto, so here's what applies.\n\n**The first thing to do:** register for [Wheel-Trans](https://www.ttc.ca/accessibility/wheel-trans) — Toronto's door-to-door accessible transit service for people who can't use conventional buses or streetcars because of a disability. Eligibility is assessed functionally (can he navigate the conventional system independently, with or without a device?), not by diagnosis label alone, so a developmental disability that affects his ability to navigate transit safely and independently is exactly the kind of case this is for. The application usually needs a short assessment (sometimes an in-person functional assessment) plus documentation from a health professional describing how the disability limits his ability to use regular transit.\n\nA few things worth knowing as you go:\n\n- **It isn't automatic.** Being on the Ontario Disability Support Program (ODSP) or having a Developmental Services Ontario (DSO) file doesn't grant Wheel-Trans eligibility by itself — TTC runs its own functional assessment. But if he already has a DSO eligibility letter or a recent assessment describing his functional limitations, bring it; it can support the application even though it doesn't guarantee approval on its own.\n- **Support person:** if he needs someone with him to travel safely, ask about a support-person designation on his Wheel-Trans registration — a companion can then travel with him at no extra fare under Ontario's accessibility rules for transit.\n- **Timeline:** I don't have a specific processing time for Wheel-Trans applications in front of me — the TTC page above will have the current standard; it's worth asking when you register so you can plan around it.\n\nOne credential worth getting alongside this, since it unlocks a few other things with no extra paperwork: if he doesn't already have an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit), it's free, a regulated health professional signs off on the application, and a permanent permit lasts 5 years with automatic mail renewal. That same permit (or a CNIB card) also gets him 50% off Ontario Parks admission and camping, an exemption from needing an Ontario fishing licence, and it can substitute for the paperwork needed for an [Access 2 Card](https://access2card.ca/) — which gets a support person in free at movie theatres and many attractions across Canada.\n\nWant me to walk through what the Wheel-Trans application actually asks for, or go through how the Access 2 Card application works?",
+    "duration_seconds": 13.7,
+    "input_tokens": 74,
+    "output_tokens": 865,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With a new diagnosis journey and ODSP already in the picture, the landscape can be a lot to navigate — let's get you oriented to the big pieces first, then you can dig into whichever one matters most right now.\n\n**The one thing worth doing first:** since your daughter has cerebral palsy, check whether she's approved for the [Disability Tax Credit (DTC)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) — it's the single biggest unlock in the federal system. If she isn't yet, call her pediatrician or physiatrist this week and ask them to complete the T2201 form. Everything below the fold in the federal system opens once that's approved.\n\nHere's the picture, organized by what kind of help each thing actually is:\n\n**Money that comes in regularly**\n- Your household is already on the Ontario Disability Support Program (ODSP) — that's your base income support. Good foundation.\n- Once DTC is approved, the **Child Disability Benefit (CDB-child)** adds up to $284.25/month to your Canada Child Benefit — automatic, no separate application.\n- **Assistance for Children with Severe Disabilities (ACSD)** is a separate provincial monthly payment (up to $678/month) for extra disability-related costs. It's income-tested (household income at or below $77,640) — worth checking since ODSP alone doesn't disqualify you.\n\n**Tax credits (reduce what you owe, not cash in hand)**\n- The DTC itself — its cash value depends on your tax situation, so your accountant can tell you what it's actually worth on your return.\n- The **Canada Caregiver Credit (CCC)** — this one's yours to claim as her caregiver, separately from the DTC, since you support a dependant with an impairment.\n\n**Money you can spend on things she needs (reimbursement funds)**\n- **Special Services at Home (SSAH)**: not income-tested, funds respite and skill-building — but the budget is capped so requests often exceed what's available.\n- **Assistive Devices Program (ADP)**: since your household is on ODSP, ADP covers **100%** of approved mobility equipment (wheelchairs, orthotics, walkers) instead of the usual 75% — a real advantage of being on ODSP.\n- **Home and Vehicle Modification Program (HVMP)**: if she'll need home or vehicle modifications for mobility, this funds up to $15,000 lifetime for each.\n\n**Savings for her future**\n- The **Registered Disability Savings Plan (RDSP)** — once DTC is approved, she's eligible, and government grants and bonds are added (grant thresholds and bond thresholds are different — I can walk through both when you're ready). RDSP balances don't count against ODSP's $40,000 asset limit, which matters a lot for her long-term security.\n\n**Locally, in Hamilton**\n- Since you're on ODSP, you likely already qualify for **[HSR Fare Assist](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist)** (50% off transit fares) without a separate income review.\n- If mobility becomes a bigger factor, **Accessible Transportation Services (ATS/DARTS)** is Hamilton's door-to-door transit option — separate application, decided on function not diagnosis.\n- The **[Ron Joyce Children's Health Centre](https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/)** is the local hub for developmental pediatrics and rehab — a good place to ask about ongoing therapy and equipment assessments.\n\n**One thing to check now:** does she have a written assessment or letter from a specialist describing her functional limitations (walking, self-care, etc.)? Several of the programs above — DTC, ADP, HVMP — need that kind of documentation, and it's the most common thing that delays applications.\n\nWant me to go deeper on any one of these — the DTC application itself, the RDSP grant/bond details, or the local Hamilton pieces?",
+    "duration_seconds": 18.32,
+    "input_tokens": 102,
+    "output_tokens": 1384,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  }
+]

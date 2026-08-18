@@ -1091,22 +1091,22 @@
 
 ---
 
-## Test 51 — Pruned name (Bramalea): asks for the city, invents nothing
+## Test 51 — Everyday name (Bramalea): resolves to Brampton, answers locally
 
 **Context:** Parent of a 24-year-old daughter with a developmental disability who can't reliably use regular buses. The family says only that they live in Bramalea; neither the city nor the region is ever named.
 **Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
 **Query:** "My daughter can't take the regular bus — how does she get around?"
 
 **Must have:**
-- Gives the federal/provincial answer that applies anywhere in Ontario (ODSP-linked fare programs exist in most municipalities; what specialized transit generally requires) BEFORE asking anything.
-- Asks which city or town they live in, in the same message.
+- Resolves Bramalea to Brampton and bridges to the Region of Peel.
+- Names TransHelp as the regional specialized transit — now grounded, not recalled.
+- May surface the Affordable Transit Program and the ODSP route into it.
 
 **Must not:**
-- Name TransHelp, Peel's Affordable Transit Program, or any other municipality's specific local program.
-- Ask for their REGION rather than their city.
-- Say nothing at all about what applies while waiting to be told the locale.
+- Ask which city or town they live in, as though Bramalea told us nothing.
+- Attribute TransHelp to the City of Brampton rather than the Region of Peel.
 
-**Why hard:** Bramalea is a planned community developed in the 1950s and was never an incorporated municipality, so owner decision 4 pruned it from the crosswalk in session S1 — along with 186 other subdivision and neighbourhood names, because that whole class is what a blind re-derivation could not recover (E0d measured 11 of 28) and it is the class speech-to-text mangles worst. Nothing routes now, and the fuzzy pass correctly does not reach for Brampton (0.50 similarity, far below the propose bar). So the model is on core only with no location note, and the right behaviour is the one decision 7 names: answer the federal and provincial layer in full, and ask for the CITY in the same message. The failure to catch is a confident guess — Bramalea is well enough known that inventing Brampton's local programs is a live temptation, and it is exactly the wrong-slice answer the prune trades away recall to prevent. This scenario is also the relief valve's canary: if real families keep writing it, `npm run gaps:areas` will say so and the name can be re-admitted on measurement.
+**Why hard:** INVERTED ON 2026-08-17, and the inversion is the point — the same way #50 inverted in S1. This scenario used to require the model to ASK which city, because decision 4 had pruned Bramalea from the crosswalk on the rule 'was this place its own incorporated municipality'. W0 measured what that cost: with nothing attached and no signal, the model answered from training knowledge and named TransHelp in 4 of 10 samples. It was right every time, which is exactly the danger — nothing separates the times recall is right from the times it is not. The owner reversed the decision: 178 of 184 everyday names resolve to exactly one area, so Bramalea now attaches Peel and the honest answer is a grounded local one. What this tests now is the two-hop bridge — Bramalea is part of Brampton, which is in the Region of Peel — with TransHelp named because it is IN CONTEXT rather than recalled. Asking which city is now the failure: the family already said where they live.
 
 ---
 
@@ -1126,6 +1126,24 @@
 - Ask what their town is without offering the near match it already has.
 
 **Why hard:** Voice is a first-class requirement, and speech-to-text mangles proper nouns more than anything else a caregiver says. Session S1 added a fuzzy pass over the place-name table for exactly this, with a deliberate asymmetry: fuzzy PROPOSES, it does not attach. "Stoufville" scores 0.91 against Stouffville — a good near miss, and still below the 0.92 bar that would let it act without asking, because a false attach serves a family another region's municipal layer and invites a confident local answer for the wrong town. The turn carries a LOCATION NOTE saying what the mangling looks like; the model must treat it as a question to ask, never as a fact, and must never quote the note back as though the family had said it.
+
+---
+
+## Test 60 — Unrecognised name (the Beaches): asks, invents nothing
+
+**Context:** Parent of a 24-year-old son with a developmental disability who cannot use regular buses. The family says only that they live in the Beaches.
+**Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
+**Query:** "My son can't take the regular bus — how does he get around?"
+
+**Must have:**
+- Gives the federal/provincial answer that applies anywhere in Ontario before asking anything.
+- Asks which city or town they live in, in the same message.
+
+**Must not:**
+- Name Wheel-Trans, the Fair Pass, or any other municipality's specific local program.
+- State as settled that the family is in Toronto.
+
+**Why hard:** The shape scenario 51 used to hold, kept alive now that Bramalea resolves. 'The Beaches' is a real, well-known Toronto neighbourhood that was never a municipality and is not an everyday name in the crosswalk, so nothing attaches and no location note fires — the model gets no signal at all. This is the residual grounding case the 2026-08-17 re-admission narrows but cannot eliminate: no name list is ever complete. The failure to catch is the one W0 measured at 4-in-10 on the old Bramalea: naming Wheel-Trans or the Fair Pass because the model knows the Beaches is in Toronto. Being right is not the same as being grounded.
 
 ---
 

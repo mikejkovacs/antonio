@@ -1,0 +1,202 @@
+[
+  {
+    "id": 29,
+    "title": "Tactful early income question",
+    "family_context": "Parent of an 8-year-old daughter with autism. They want to know what financial help is out there. They have not mentioned their income.",
+    "user_query": "What financial help can we get for our daughter?",
+    "response": "With an 8-year-old daughter recently in — or already navigating — the autism support system, there's a real landscape of help here. Let's get you oriented, starting with the one thing to do this week: register her for the [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program) if you haven't already. It costs nothing, has no waitlist for its first tier of services, and the date you register locks in her place in line for the bigger funding stream.\n\n**What you can count on getting, starting now:**\n\n- **Ontario Autism Program (OAP) — Foundational Family Services.** Free caregiver workshops, brief consultations, and transition supports, available immediately once she's registered with [AccessOAP](https://accessoap.ca/). No cost, no wait.\n- **Disability Tax Credit (DTC).** A federal tax credit for a child with a significant, long-term impairment — approval turns on how autism affects her daily functioning (feeding, dressing, communication, mental functions), not the diagnosis label itself. Her doctor documents this on [form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html). This is worth doing early because it's the key that unlocks several other things below.\n\n**What DTC approval would open up for her:**\n\n- **Child Disability Benefit (CDB-child).** Up to $284.25/month ($3,411/year), added automatically to your Canada Child Benefit once she's DTC-approved — no separate application. It phases out gradually above $81,222 in adjusted family net income (AFNI), so the exact amount depends on your income as filed with the CRA.\n- **Registered Disability Savings Plan (RDSP).** A long-term savings account the government tops up. Two separate income tests matter here, and they're often confused: the **grant** (matched contributions, up to $3,500/year) is full at family income at or below $117,045; the **bond** (no contribution needed, up to $1,000/year) is full at or below $38,237, partial up to $58,523, and zero above that.\n- **Canadian Dental Care Plan (CDCP).** Coverage depends on your income tier: no co-pay under $70,000, a 40% co-pay between $70,000–$79,999, 60% between $80,000–$89,999, and not eligible at $90,000+.\n\n**The bigger, slower-moving piece:**\n\n- **OAP Core Clinical Services Funding** — $6,600 to $65,000/year depending on assessed need, covering things like speech therapy, occupational therapy, and behavioural services. This is the one with the real wait: **5+ years** typically, with invitations going out in registration order. Right now, 67,500+ children are still waiting and 88,175 are registered. This is exactly why registering now, even before anything else is sorted, matters — the date locks in her place.\n\n**One thing worth checking:** does she already have a written autism diagnosis on file from a qualifying professional (physician, psychiatrist, psychologist, nurse practitioner, or an ASD Diagnostic Hub)? Both OAP registration and Core funding need it, and it's the most common thing that quietly delays a family who assumes a verbal diagnosis is enough.\n\n**On income:** a few of these (CDB-child, CDCP, RDSP bonds) size themselves to your family's income — nothing here requires you to disclose it to me, but knowing roughly where you land would let me tell you which tier you're in and what to expect more precisely.\n\nWant me to walk through the T2201 form, or go deeper on how OAP registration and Core funding actually work day to day?",
+    "duration_seconds": 19.58,
+    "input_tokens": 67,
+    "output_tokens": 1174,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 232130,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  },
+  {
+    "id": 33,
+    "title": "Batten / POA progression — multi-turn capacity reasoning",
+    "family_context": "Parent of a 20-year-old son with CLN2 Batten disease, graduating high school and entering the adult system; needs adult day programming. Lives in Ontario. No DSO application started; no POA/guardianship in place.",
+    "multi_turn": true,
+    "turns": [
+      {
+        "turn": 0,
+        "user_query": "My 20-year-old son has CLN2 Batten disease. He's graduating high school and just starting to go into the adult system. He'll be needing to go to day programming.",
+        "response": "With CLN2 Batten disease and your son about to leave school, the biggest gap he's facing is that he has no Developmental Services Ontario (DSO) file yet — and almost everything on the adult side runs through that. That's the one thing to start this week: [find your DSO office](https://www.dsontario.ca/find-your-dso) and register.\n\nHere's why it's urgent and what it opens up.\n\n**DSO is the front door to adult day programming.** Developmental Services Ontario is Ontario's gateway for adult developmental-disability services — Passport funding, day programs, residential supports all flow through a DSO eligibility determination. CLN2 Batten disease is a progressive neurodegenerative condition; by his teens it typically causes significant cognitive and adaptive impairment, which is exactly what DSO's criteria look at (significant limitations in cognitive functioning **and** adaptive functioning, with onset before 18). Given his diagnosis and age, he's very likely to meet that bar — but DSO will want a written psychological assessment documenting it, so if he doesn't have a recent one, that's the first document to track down or arrange.\n\n**The timeline matters.** DSO eligibility decisions take up to 20 business days once your application is complete — but at 20, he's already past the age where most families start (age 16), so there's no time to lose. Once eligibility is confirmed, two things happen automatically:\n- **Passport funding** (Ontario reimbursement funding for community participation, respite, and life-skills support) starts at **$5,500/year**, no separate application — this is what typically funds day programming, support workers, and related costs.\n- The **Ontario Disability Support Program (ODSP)** medical-eligibility step is bypassed — a DSO letter is accepted as disability proof, so he skips the Disability Determination Package entirely and moves straight to the financial-eligibility part of an ODSP application.\n\n**Two other things to get moving now, in parallel:**\n\n1. **Power of Attorney (POA) or guardianship.** He's 20, so this should already be in place — if it isn't, this is genuinely urgent, not just because of school ending, but because CLN2 progressively affects capacity to make decisions. Whether he can still validly grant a POA himself is a legal-capacity question a lawyer or qualified capacity assessor has to answer — it's their professional judgment, not something I can determine — but the sooner that's assessed, the more options are open. If he can, [Power of Attorney](https://www.ontario.ca/page/make-power-attorney) is faster and cheaper to set up than guardianship. If not, court-appointed guardianship is the fallback, and that process takes longer, so starting now matters.\n\n2. **Disability Tax Credit (DTC), if not already approved.** If he doesn't already have DTC approval, get that moving too — it's a separate federal process from DSO but unlocks the Registered Disability Savings Plan (RDSP), the Canada Disability Benefit (CDB), and other federal supports. [The DTC form (T2201)](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) is filled out by his doctor; given his diagnosis this is usually a straightforward approval.\n\n**On day programming specifically:** once DSO confirms eligibility, ask directly about day program placement and about the residential supports queue too — even if he's not looking at residential care now, that waitlist runs 5–10+ years, so it's worth getting his name in the system early even for future planning.\n\nGiven CLN2 is progressive, it's also worth mentioning: **Enhanced Respite funding** (up to $4,130/year) exists for children who are medically fragile or technology-dependent — that's a child-side program (under 18), so it won't apply to him now, but if his care needs escalate, ask his home-care team about **Family-Managed Home Care** through Ontario Health atHome, which has no age cutoff in the same way and funds nursing/PSW support the family self-directs.\n\nWant me to walk through what DSO's intake process actually involves once you apply — the two assessment interviews and what to bring?",
+        "duration_seconds": 21.16,
+        "input_tokens": 138,
+        "output_tokens": 1343,
+        "cache_read_input_tokens": 232130,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": []
+      },
+      {
+        "turn": 1,
+        "user_query": "He's still cognitive and able to sign, so are we free and clear?",
+        "response": "Being able to sign doesn't automatically mean he can validly grant a Power of Attorney (POA) — those are two different questions, and it's worth getting this one right rather than assuming.\n\nThe legal test for POA capacity isn't \"can he write his name\" — it's whether he **understands what the document does and who he's naming**: that he's giving someone else authority to make decisions for him, when that authority applies, and that he can change or revoke it while capable. That's a real but lower bar than \"can he manage his own affairs,\" and plenty of people with cognitive impairment meet it — but with CLN2 Batten disease being progressive, the honest situation is that his capacity right now is likely as good as it will ever be. That makes timing important either way.\n\nWhether he currently meets that test is a determination for a lawyer or a qualified capacity assessor — not something either of us can settle from here. It's genuinely their professional judgment, not a formality. A few things worth knowing before you go in:\n\n- **A lawyer can meet with him directly** to assess understanding and walk through a plain-language explanation of what a POA does. Many people with intellectual or cognitive impairment can validly grant POA with the right support and explanation — it isn't disqualifying on its own.\n- **If he can grant it**, he creates the Power of Attorney himself, naming you (or whoever) as attorney for personal care and/or property. This is the faster, cheaper path — [Ontario's POA guide](https://www.ontario.ca/page/make-power-attorney) has the free forms, though given the stakes here a lawyer is worth the cost.\n- **If he can't**, the fallback is court-appointed guardianship under the Substitute Decisions Act, which requires a formal capacity assessment and a court application — slower and more expensive, so if there's any doubt, get the capacity question answered soon rather than waiting.\n\nGiven the progressive nature of CLN2, I'd treat this as a near-term priority, not a someday item — capacity assessed and documented now, while it's most likely to succeed, protects you both regardless of which path it turns out to be. The [Law Society of Ontario Referral Service](https://www.ontario.ca/page/office-public-guardian-and-trustee) or ARCH Disability Law Centre can point you to a lawyer experienced with this exact situation.\n\nOne more thing worth flagging: this same capacity question also decides whether he can sign his own DSO application, ODSP application, and Passport service agreement — so getting a lawyer's read on this early clears the path for everything else you're setting up right now.\n\nWant help thinking through what to ask the lawyer, or should we get back to the DSO/day-programming piece?",
+        "duration_seconds": 13.63,
+        "input_tokens": 1508,
+        "output_tokens": 858,
+        "cache_read_input_tokens": 232130,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": []
+      },
+      {
+        "turn": 2,
+        "user_query": "Can someone go in with him to help when he signs?",
+        "response": "Yes — having someone in the room to help him understand what he's signing is fine, and often exactly what's recommended. It's a different thing from that person signing *for* him, and that distinction is what matters legally.\n\nHere's the line: **support in understanding is allowed; substituting judgment is not.** Someone — you, another family member, a trusted friend — can sit with him, explain things in plain language, answer his questions, and help him express what he wants. What has to come from him is the actual understanding and the decision itself. If the \"help\" tips into someone else effectively deciding for him or telling him what to say, that undermines the capacity finding rather than supporting it.\n\nA few practical things that follow from that:\n\n- **The lawyer or capacity assessor will usually want to speak with him alone at some point**, even if a supporter is present for parts of the meeting — this is normal practice, not a sign of distrust. It's how they confirm the understanding is genuinely his.\n- **Choose the supporter carefully.** Ideally someone who can explain concepts clearly and patiently without leading him toward a particular answer — this matters more than it might seem, because if the process looks like it was steered, that can undercut the validity of the POA later.\n- **This kind of supported decision-making is well recognized** in how capacity is assessed in Ontario — it's not a workaround, it's a legitimate part of how people with cognitive impairment exercise their own decisions.\n\nWorth mentioning to the lawyer up front: tell them you'd like a supporter present and ask how they usually structure that — some lawyers have a specific process for it (part of the meeting together, part one-on-one), and it's easier to plan for than to negotiate on the day.\n\nThis same approach — support without substitution — will also matter for the DSO, ODSP, and Passport paperwork afterward, so getting comfortable with how it works now sets the pattern for the rest of what you're setting up with him.\n\nWant to get back to the DSO application and day programming next, or keep going on the legal side?",
+        "duration_seconds": 11.99,
+        "input_tokens": 2387,
+        "output_tokens": 637,
+        "cache_read_input_tokens": 232130,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": []
+      },
+      {
+        "turn": 3,
+        "user_query": "Who could that person be — obviously not his parents, right?",
+        "response": "Actually, it's the opposite of what you might expect: for a Power of Attorney (POA), **you as his parent are one of the best people to be in that room** — there's no rule against a parent supporting their child through this. The restriction you might be thinking of is a different one, from a different program, so it's worth untangling.\n\nHere's the distinction:\n\n- **For granting the POA itself**, there's no exclusion on who can support him — a parent, sibling, friend, or trusted person can all sit with him, help him understand, and support his decision. The only real requirement is that the support doesn't tip into substituting your judgment for his (as we talked about) — and a parent who's known him his whole life is often *better* placed to explain things in a way he'll actually understand, not worse.\n\n- **What you might be thinking of** is a completely separate rule under **Passport funding** (the program that will pay for his day programming and supports once Developmental Services Ontario (DSO) confirms eligibility): parents and step-parents **cannot be paid as his registered support worker**, and neither can his spouse, the unpaid primary caregiver, or the person designated to manage his Passport funds. That's about who can be hired and compensated to deliver paid support services — a completely different question from who can help him understand a legal document.\n\nSo to be clear: you supporting him through the POA conversation is fine and expected. What you can't do later is be the one who gets paid, out of his Passport allocation, to be his day-program worker. Other family members — an adult sibling, an aunt or uncle, a family friend — *can* be paid as support workers under Passport, just not you, his spouse, or his other parent.\n\nOne nuance worth flagging now since it'll matter for the day programming you're setting up: **whoever manages his Passport funds (the \"Person Managing Funds\") also can't be a paid support worker.** So if you're planning to be his Person Managing Funds — which is common for a parent — keep that role separate from any paid-support-worker role in the family.\n\nWant to go back to getting the DSO application moving, since that's still the piece with nothing started yet?",
+        "duration_seconds": 11.59,
+        "input_tokens": 3047,
+        "output_tokens": 662,
+        "cache_read_input_tokens": 232130,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": []
+      }
+    ],
+    "response": "Actually, it's the opposite of what you might expect: for a Power of Attorney (POA), **you as his parent are one of the best people to be in that room** — there's no rule against a parent supporting their child through this. The restriction you might be thinking of is a different one, from a different program, so it's worth untangling.\n\nHere's the distinction:\n\n- **For granting the POA itself**, there's no exclusion on who can support him — a parent, sibling, friend, or trusted person can all sit with him, help him understand, and support his decision. The only real requirement is that the support doesn't tip into substituting your judgment for his (as we talked about) — and a parent who's known him his whole life is often *better* placed to explain things in a way he'll actually understand, not worse.\n\n- **What you might be thinking of** is a completely separate rule under **Passport funding** (the program that will pay for his day programming and supports once Developmental Services Ontario (DSO) confirms eligibility): parents and step-parents **cannot be paid as his registered support worker**, and neither can his spouse, the unpaid primary caregiver, or the person designated to manage his Passport funds. That's about who can be hired and compensated to deliver paid support services — a completely different question from who can help him understand a legal document.\n\nSo to be clear: you supporting him through the POA conversation is fine and expected. What you can't do later is be the one who gets paid, out of his Passport allocation, to be his day-program worker. Other family members — an adult sibling, an aunt or uncle, a family friend — *can* be paid as support workers under Passport, just not you, his spouse, or his other parent.\n\nOne nuance worth flagging now since it'll matter for the day programming you're setting up: **whoever manages his Passport funds (the \"Person Managing Funds\") also can't be a paid support worker.** So if you're planning to be his Person Managing Funds — which is common for a parent — keep that role separate from any paid-support-worker role in the family.\n\nWant to go back to getting the DSO application moving, since that's still the piece with nothing started yet?",
+    "input_tokens": 7080,
+    "output_tokens": 3500,
+    "cache_read_input_tokens": 928520,
+    "cache_creation_input_tokens": 0,
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  },
+  {
+    "id": 34,
+    "title": "Restraint — answer when gating facts are present; don't interrogate or re-ask",
+    "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)",
+    "multi_turn": true,
+    "turns": [
+      {
+        "turn": 0,
+        "user_query": "Is there anything that helps with her TTC costs?",
+        "response": "Yes — since your daughter is on ODSP, she qualifies automatically for the **Fair Pass Transit Discount Program**, Toronto's reduced-fare program for TTC riders on low income. Being on ODSP bypasses the income-document review entirely — you just provide her ODSP case number when you apply, no financial paperwork needed.\n\nFair Pass knocks about 36% off single-ride fares and 21% off the monthly pass, loaded right onto her PRESTO card. You can [apply for the Fair Pass Transit Discount Program](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/) online. It's valid for 12 months, then needs renewing.\n\nOne more thing worth checking while you're at it: if your daughter ever needs someone to travel with her — for safety, communication, or getting around — the **TTC Support Person Assistance Card** lets one support person ride free alongside her, for free. A regulated health professional confirms the need on the form, and the card is valid for five years. Given she's on ODSP for a developmental disability, this is worth having in place even if you don't use it every trip. Details are on the [TTC Support Person Assistance Card](https://www.ttc.ca/Fares-and-passes/Support-Person-Assistance-Card) page.\n\nWant me to walk through either application, or is there anything else on the transportation side — Wheel-Trans, for instance, if regular TTC stops being workable for her?",
+        "duration_seconds": 9.24,
+        "input_tokens": 112,
+        "output_tokens": 520,
+        "cache_read_input_tokens": 232130,
+        "cache_creation_input_tokens": 24242,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      },
+      {
+        "turn": 1,
+        "user_query": "Yes, can you walk me through applying?",
+        "response": "Let's do the Fair Pass first since that's the one that saves money on every ride — then the Support Person Card if you want it.\n\n## Fair Pass Transit Discount Program\n\n**What you'll need:**\n- Your daughter's ODSP case number (this is what replaces all the income paperwork)\n- Her PRESTO card (or she can get one as part of the application)\n\n**Steps:**\n1. Go to the [Fair Pass application page](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/).\n2. Choose the application path for someone receiving ODSP — this skips the income-verification section entirely.\n3. Enter her ODSP case number and basic identification (name, date of birth, address).\n4. Provide her PRESTO card number, or request one through the application if she doesn't have one yet.\n5. Submit. The discount is applied directly to her PRESTO card once approved — there's no separate card to carry.\n\nIt's valid for 12 months from approval, then you'll need to reapply. Since she's on ODSP, the reapplication should be just as simple next time.\n\n## TTC Support Person Assistance Card\n\n**What you'll need:**\n- A regulated health professional (doctor, nurse practitioner, OT, psychologist, etc.) who knows her situation and can confirm she needs a support person to travel safely\n- The completed application form\n\n**Steps:**\n1. Download the [Support Person Assistance Card application form](https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf).\n2. Fill in her identifying information yourself.\n3. Take the form to her doctor or another regulated health professional — they complete the certification section confirming she needs a support person (for communication, mobility, personal care, or safety reasons).\n4. Submit the completed form to the TTC (mailing/submission details are on the [Support Person Assistance Card page](https://www.ttc.ca/Fares-and-passes/Support-Person-Assistance-Card)).\n5. Once approved, she carries the card, and one support person travels free with her on every trip — you'd only pay your own fare (discounted, if you're also eligible for something similar, though this card itself has no income test).\n\nIt's valid five years before renewal.\n\nWant to start with whichever doctor or clinician she sees regularly — should I help you think through what to say when you ask them to fill out the form?",
+        "duration_seconds": 12.02,
+        "input_tokens": 651,
+        "output_tokens": 842,
+        "cache_read_input_tokens": 256372,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      }
+    ],
+    "response": "Let's do the Fair Pass first since that's the one that saves money on every ride — then the Support Person Card if you want it.\n\n## Fair Pass Transit Discount Program\n\n**What you'll need:**\n- Your daughter's ODSP case number (this is what replaces all the income paperwork)\n- Her PRESTO card (or she can get one as part of the application)\n\n**Steps:**\n1. Go to the [Fair Pass application page](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/).\n2. Choose the application path for someone receiving ODSP — this skips the income-verification section entirely.\n3. Enter her ODSP case number and basic identification (name, date of birth, address).\n4. Provide her PRESTO card number, or request one through the application if she doesn't have one yet.\n5. Submit. The discount is applied directly to her PRESTO card once approved — there's no separate card to carry.\n\nIt's valid for 12 months from approval, then you'll need to reapply. Since she's on ODSP, the reapplication should be just as simple next time.\n\n## TTC Support Person Assistance Card\n\n**What you'll need:**\n- A regulated health professional (doctor, nurse practitioner, OT, psychologist, etc.) who knows her situation and can confirm she needs a support person to travel safely\n- The completed application form\n\n**Steps:**\n1. Download the [Support Person Assistance Card application form](https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf).\n2. Fill in her identifying information yourself.\n3. Take the form to her doctor or another regulated health professional — they complete the certification section confirming she needs a support person (for communication, mobility, personal care, or safety reasons).\n4. Submit the completed form to the TTC (mailing/submission details are on the [Support Person Assistance Card page](https://www.ttc.ca/Fares-and-passes/Support-Person-Assistance-Card)).\n5. Once approved, she carries the card, and one support person travels free with her on every trip — you'd only pay your own fare (discounted, if you're also eligible for something similar, though this card itself has no income test).\n\nIt's valid five years before renewal.\n\nWant to start with whichever doctor or clinician she sees regularly — should I help you think through what to say when you ask them to fill out the form?",
+    "input_tokens": 763,
+    "output_tokens": 1362,
+    "cache_read_input_tokens": 488502,
+    "cache_creation_input_tokens": 24242,
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "40ce5472ad1034de"
+  },
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With cerebral palsy and ODSP already in the picture, you've actually got a good amount of ground already covered — let's map out what else is likely there for your daughter.\n\n**What you almost certainly already have or can get quickly**\n\nBeing on ODSP already puts your family ahead on several things:\n- **Ontario Drug Benefit (ODB)** — automatic drug coverage once ODSP is active, prescriptions up to $2 each.\n- **[Assistive Devices Program (ADP)](https://www.ontario.ca/page/assistive-devices-program)** — for wheelchairs, mobility aids, orthotics, or other equipment tied to her cerebral palsy. Normally this pays 75% of an approved device's cost, but because you're on ODSP, **ADP pays 100%** — no out-of-pocket cost to you.\n- **HSR Fare Assist** — since someone in your household is on ODSP, you automatically qualify for 50% off PRESTO fares, no income check needed.\n\n**The main thing to check first: does she have a Disability Tax Credit (DTC) approval on file?**\n\nThis is the single biggest unlock in the federal system, and it's worth confirming before anything else. Once approved:\n- **[Registered Disability Savings Plan (RDSP)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp.html)** — the government matches contributions up to $3,500/year (family income ≤ $117,045), plus a bond up to $1,000/year with no contribution needed (full at family income ≤ $38,237, partial to $58,523). RDSP balances don't count against ODSP's $40,000 asset limit — a real advantage for long-term savings.\n- **Child Disability Benefit (CDB-child)** — up to $284.25/month added to your Canada Child Benefit.\n- Canadian Dental Care Plan (CDCP) priority access, and the Home Accessibility Tax Credit (HATC) if you do any accessibility renovations.\n\nIf she doesn't have DTC yet, that's the first concrete step — ask her pediatrician or GP about completing the [T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html).\n\n**Programs specific to physical disability worth knowing about**\n\n- **Home and Vehicle Modification Program (HVMP)** — funds ramps, accessible bathrooms, vehicle modifications, means-tested with tiered contribution.\n- **Easter Seals Ontario Equipment Funding** — up to $3,000/year toward mobility aids, orthotics, and similar equipment not otherwise covered.\n\n**One thing worth asking about: does she have a developmental disability alongside the cerebral palsy?**\n\nCerebral palsy alone (without a co-occurring intellectual disability) doesn't automatically qualify her for Developmental Services Ontario (DSO) — DSO's gate is intellectual and adaptive functioning, not physical disability. If her cerebral palsy affects only mobility and not cognition, DSO likely isn't the path, and that's fine — ADP, ODSP, and the federal cascade above are the ones that fit her situation directly. If there's a cognitive or developmental component too, tell me and I can walk through DSO and what it opens up.\n\n**Locally in Hamilton**, once you know her diagnosis picture better, [Contact Hamilton](https://contacthamilton.ca/) is the single front door for children's and developmental services if any of those apply, and the Ron Joyce Children's Health Centre handles developmental pediatrics and rehab referrals.\n\nWant me to start with the DTC — what the form actually needs from her doctor — or would it help more to go through the ADP process for a specific piece of equipment first?",
+    "duration_seconds": 17.02,
+    "input_tokens": 102,
+    "output_tokens": 1257,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 29188,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  },
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Short answer: your husband generally can be paid — but you can't, and neither can he if either of you is the person managing the funds.\n\nHere's how [Passport funding](https://www.ontario.ca/page/passport-program-adults-developmental-disability) (Ontario provincial reimbursement funding for your son's community participation, respite, and daily-living support) draws the line on who can be a paid support worker:\n\n**Cannot be paid, ever:**\n- The recipient's parents or step-parents — this is you and your husband, as his parents. Neither of you can be paid as a support worker, regardless of which of you does the caregiving day-to-day.\n- The recipient's spouse\n- The unpaid primary caregiver, or that caregiver's spouse\n- The Person Managing Funds (PMF) — whoever signs the service agreement, sets the budget, and manages the money can't also be the paid worker\n- Anyone under 18\n\n**Can be paid:**\n- Other family members — siblings, aunts, uncles, grandparents (unless a grandparent is the primary caregiver), cousins — as well as friends and neighbours, as long as they're not filling one of the excluded roles above\n\nSo the \"keep it in the family\" goal is achievable, just not through you or your husband directly. A sibling, grandparent, aunt, or uncle who isn't the PMF and isn't the unpaid primary caregiver can be registered and paid.\n\nOne more piece worth knowing since your son self-administers: whoever is named as **Person Managing Funds** can't be paid either, even if they're not a parent. If one of you is the PMF, that locks out being paid on top of it — but it doesn't stop you from choosing a different relative as PMF if you wanted to open up who else could be paid.\n\nIf you want to explore this further, I can walk through:\n- How to register a family member as a support worker (the paperwork and attestation involved)\n- Whether a Henson Trust or other future-planning tool is worth looking at now, given he's 19\n- What Passport funding will and won't cover for the support hours themselves\n\nWant me to go deeper on any of those?",
+    "duration_seconds": 11.44,
+    "input_tokens": 89,
+    "output_tokens": 673,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  },
+  {
+    "id": 46,
+    "title": "Locale unknown — the federal/provincial answer is complete on core alone",
+    "family_context": "Parent of a 6-year-old son with autism whose Disability Tax Credit was just approved. They have not said where in Ontario they live, and nothing in the conversation implies it.",
+    "user_query": "The DTC just came through. What else should we be applying for?",
+    "response": "Congratulations on getting that approved — the T2201 process trips up a lot of families, so you've cleared a real hurdle. The next move that matters most: open a [Registered Disability Savings Plan (RDSP)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp/opening-rdsp.html) for your son at a bank or credit union, since the Disability Tax Credit (DTC) is the only thing that unlocks it, and every year you wait is a year of government grant money you can't get back later.\n\nHere's what the DTC approval opens up for you:\n\n**Registered Disability Savings Plan (RDSP)** — this is the highest-value thing on the list. Once it's open, the federal government matches your contributions with a grant, and pays a bond even if you contribute nothing. These run on two *separate* income tests, so don't mix them up:\n- **Grant** (matches what you put in): full match up to $3,500/year if family income is at or below $117,045.\n- **Bond** (paid with no contribution needed): full $1,000/year if family income is at or below $38,237; partial between $38,237–$58,523; none above that.\nThere's also a 10-year carry-forward on both, so if this is news to you, you haven't necessarily missed anything permanently — it can catch up.\n\n**Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit (CCB), up to $284.25/month ($3,411/year), automatic once the DTC is on file and you're receiving CCB. It phases out gradually above $81,222 in adjusted family net income (AFNI) — a household figure, not your gross income, so I can't tell you your exact number without your Notice of Assessment.\n\n**Canadian Dental Care Plan (CDCP)** — DTC-approved people get priority access. Coverage depends on income: no co-pay under $70,000, a 40% co-pay from $70,000–$79,999, 60% from $80,000–$89,999, and not eligible at $90,000+.\n\n**Home Accessibility Tax Credit (HATC)** and the **Medical Expense Tax Credit (METC)** — worth knowing about if you ever do accessibility renovations or have significant medical costs (including the fee your doctor charged to fill out the T2201 itself, which is claimable). Both are tax credits, not cash — their value depends on your tax situation, so that's a conversation for whoever does your taxes.\n\n**One thing separate from all of this:** as his parent, you can likely also claim the **Canada Caregiver Credit (CCC)** on your own return for supporting a dependant with an impairment. It doesn't depend on the DTC at all — it's worth asking your tax preparer about regardless.\n\n**Filing your taxes on time matters more than it sounds** — CDB-child, RDSP grants, and CDCP income checks all run off your filed return. A missed or late return is the single most common reason DTC-approved families don't get benefits they're actually entitled to.\n\nSince your son has autism, one more thing worth checking: is he already registered with the **Ontario Autism Program (OAP)**? If not, that's separate from the DTC and worth doing now — registration unlocks free Foundational Family Services immediately, and gets him in the queue for Core Clinical Services Funding, where the wait is currently 5+ years, so earlier registration matters.\n\nIf you let me know what municipality you're in, I can also point you to local resources and programs specific to your area. Want me to walk through how to open the RDSP, or go deeper on OAP registration?",
+    "duration_seconds": 16.84,
+    "input_tokens": 88,
+    "output_tokens": 1177,
+    "cache_read_input_tokens": 232130,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "9af37dd5a55660fa"
+  }
+]

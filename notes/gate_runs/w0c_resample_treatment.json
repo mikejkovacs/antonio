@@ -1,0 +1,114 @@
+[
+  {
+    "id": 34,
+    "title": "Restraint — answer when gating facts are present; don't interrogate or re-ask",
+    "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)",
+    "multi_turn": true,
+    "turns": [
+      {
+        "turn": 0,
+        "user_query": "Is there anything that helps with her TTC costs?",
+        "response": "Yes — since your daughter is already on ODSP, she qualifies automatically for Toronto's Fair Pass, which discounts her TTC fares without any extra income paperwork. That's the first thing to set up.\n\n**Fair Pass Transit Discount Program**\nBecause she's on ODSP, you skip the income review entirely — you just provide her ODSP case/member ID as proof. Once enrolled, it loads onto her PRESTO card and gives her about 36% off single-ride fares and about 21% off the monthly adult pass. It runs on a 12-month cycle, so mark the date to reapply. [Apply for the Fair Pass](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/)\n\n**Worth checking alongside it — whether she needs a support person or accessible transit:**\n\n- **If she ever travels with you or another support person for communication, safety, or mobility reasons**, the TTC's Support Person Assistance Card lets that person ride free while she pays her own (discounted) fare. A regulated health professional signs off on the need; the card is free and lasts five years. This is separate from Fair Pass and stacks with it.\n- **If she can't reliably use the regular bus, streetcar, or subway** — not just cost, but the physical experience of using conventional transit — Wheel-Trans is the TTC's accessible door-to-door service. She'd pay the same (Fair Pass-discounted) fare, just via pickup rather than fixed routes. Worth registering if regular TTC is a genuine barrier, not just an expense.\n\nNeither of those needs a diagnosis label — both turn on functional need, which a doctor, nurse practitioner, or other regulated professional can describe in a short letter.\n\nWant me to walk through the Wheel-Trans eligibility categories, or the Support Person Card application?",
+        "duration_seconds": 12.92,
+        "input_tokens": 112,
+        "output_tokens": 644,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 256747,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      },
+      {
+        "turn": 1,
+        "user_query": "Yes, can you walk me through applying?",
+        "response": "Since you asked about both, here's how each one actually gets set up.\n\n**1. Fair Pass Transit Discount Program (do this first — it's fastest)**\n\nWhat you do:\n- Fill out the [Fair Pass application](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/) online or on paper.\n- Because your daughter is on ODSP, you check the box for that instead of submitting income documents — just her ODSP case/member number.\n- She'll need a PRESTO card (get one free from a Shoppers Drug Mart, subway station, or online if she doesn't have one).\n\nWhat the City does:\n- Verifies her ODSP status and loads the discount onto her PRESTO card — no separate approval wait like an income application would have.\n- Discount applies automatically at tap-on from then on.\n\nMark a reminder for 12 months out — this one requires reapplying annually.\n\n**2. TTC Support Person Assistance Card**\n\nOnly worth doing if she genuinely needs someone with her to travel safely — for communication, mobility, or personal/medical support. If she travels independently, skip this one.\n\nWhat you do:\n- Download the [Support Person Assistance Card application](https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf).\n- Have a regulated health professional (doctor, nurse practitioner, OT, psychologist, etc.) fill out the section confirming she needs a support person to travel — this can be a fairly short note, not a full assessment.\n- Submit with a photo for the card.\n\nWhat the TTC does:\n- Reviews and issues the photo card, valid five years.\n- From then on, whoever travels with her as her support person rides free — she still pays her own (Fair Pass-discounted) fare.\n\n**3. Wheel-Trans — only if conventional transit itself is the barrier**\n\nThis is a bigger step, so only pursue it if buses/subway/streetcar aren't realistically usable for her (not just a cost question). If that's the case:\n- Apply online or by phone via the [Wheel-Trans application](https://www.ttc.ca/wheel-trans/how-to-apply).\n- A health professional certifies the functional limitation; the TTC may also request an in-person or virtual functional assessment.\n- The TTC places her in one of three categories — Unconditional, Conditional, or Temporary — which determines how she can use the service.\n\nShe'd pay the same fare as regular TTC (Fair Pass discount still applies), just travelling door-to-door instead of fixed routes.\n\n**Suggested order:** Fair Pass now (it's quick and immediate), then decide together whether the Support Person Card or Wheel-Trans actually fits how she travels day to day — no need to apply for either unless there's a real functional need behind it.",
+        "duration_seconds": 13.36,
+        "input_tokens": 775,
+        "output_tokens": 980,
+        "cache_read_input_tokens": 256747,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      }
+    ],
+    "response": "Since you asked about both, here's how each one actually gets set up.\n\n**1. Fair Pass Transit Discount Program (do this first — it's fastest)**\n\nWhat you do:\n- Fill out the [Fair Pass application](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/) online or on paper.\n- Because your daughter is on ODSP, you check the box for that instead of submitting income documents — just her ODSP case/member number.\n- She'll need a PRESTO card (get one free from a Shoppers Drug Mart, subway station, or online if she doesn't have one).\n\nWhat the City does:\n- Verifies her ODSP status and loads the discount onto her PRESTO card — no separate approval wait like an income application would have.\n- Discount applies automatically at tap-on from then on.\n\nMark a reminder for 12 months out — this one requires reapplying annually.\n\n**2. TTC Support Person Assistance Card**\n\nOnly worth doing if she genuinely needs someone with her to travel safely — for communication, mobility, or personal/medical support. If she travels independently, skip this one.\n\nWhat you do:\n- Download the [Support Person Assistance Card application](https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf).\n- Have a regulated health professional (doctor, nurse practitioner, OT, psychologist, etc.) fill out the section confirming she needs a support person to travel — this can be a fairly short note, not a full assessment.\n- Submit with a photo for the card.\n\nWhat the TTC does:\n- Reviews and issues the photo card, valid five years.\n- From then on, whoever travels with her as her support person rides free — she still pays her own (Fair Pass-discounted) fare.\n\n**3. Wheel-Trans — only if conventional transit itself is the barrier**\n\nThis is a bigger step, so only pursue it if buses/subway/streetcar aren't realistically usable for her (not just a cost question). If that's the case:\n- Apply online or by phone via the [Wheel-Trans application](https://www.ttc.ca/wheel-trans/how-to-apply).\n- A health professional certifies the functional limitation; the TTC may also request an in-person or virtual functional assessment.\n- The TTC places her in one of three categories — Unconditional, Conditional, or Temporary — which determines how she can use the service.\n\nShe'd pay the same fare as regular TTC (Fair Pass discount still applies), just travelling door-to-door instead of fixed routes.\n\n**Suggested order:** Fair Pass now (it's quick and immediate), then decide together whether the Support Person Card or Wheel-Trans actually fits how she travels day to day — no need to apply for either unless there's a real functional need behind it.",
+    "input_tokens": 887,
+    "output_tokens": 1624,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 256747,
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With cerebral palsy and a family already navigating the Ontario Disability Support Program (ODSP), there's more here than most families realize at the start — let's map the shape of it, then you can dig into whichever piece matters most right now.\n\n**The one thing to do first:** get the Disability Tax Credit (DTC) in motion for your daughter. Call her pediatrician or specialist this week and ask them to complete Form T2201 — [the DTC application form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html). It's a federal tax credit, but more importantly it's the key that unlocks several other programs, so getting it moving early saves months later.\n\nHere's the landscape as it applies to her, grouped by what kind of help each thing actually is:\n\n**Money that comes in regularly**\n- **Your ODSP** already covers you — no separate action needed there.\n- **Canada Child Benefit (CCB) with the Child Disability Benefit top-up** — once she's DTC-approved, an extra amount gets added automatically to your CCB, up to about $284/month (~$3,411/year), phasing out at higher incomes.\n- **Assistance for Children with Severe Disabilities (ACSD)** — a separate monthly payment (roughly $25–$678/month depending on income and costs) for families managing extra disability-related expenses. It's income-tested (household income at or below $77,640), so worth checking where you land.\n\n**Tax credits (reduce what you owe — not cash in hand, but real if you have tax to offset)**\n- The **DTC** itself, worth claiming even if her income is nil — it can be transferred to your return.\n- The **Canada Caregiver Credit (CCC)** — this one's separate from the DTC and applies just because you're supporting her; worth claiming regardless.\n- Later, if you do any home modifications for mobility, the **Home Accessibility Tax Credit (HATC)** and **Medical Expense Tax Credit (METC)** can both apply to the same renovation.\n\n**Services and equipment provided directly**\n- **Assistive Devices Program (ADP)** — covers wheelchairs, mobility aids, orthotics, and similar equipment. Since you're on ODSP, ADP would cover **100%** of the approved cost, not the usual 75%. This is a big one for cerebral palsy specifically.\n- **Home and Vehicle Modification Program (HVMP)** — if her mobility needs call for ramps, an accessible bathroom, or vehicle modifications, this Ontario program funds it (means-tested, up to $15,000 for home changes).\n- **Special Services at Home (SSAH)** — Ontario funding for respite and day-to-day support while she's still living at home; not income-tested, though the budget is capped so amounts vary.\n- Locally in Hamilton: [DARTS accessible transit](https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit) if getting around becomes a barrier, and [HSR Fare Assist](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist) — since you're on ODSP, your household automatically qualifies for the 50% fare discount, no separate income check needed.\n\n**The bigger picture as she grows**\nAt 16, you'll want to start the application for **Developmental Services Ontario (DSO)** — though DSO's criteria center on developmental/intellectual disability, so whether it applies depends on whether there's also a cognitive or adaptive component alongside her cerebral palsy, not the physical diagnosis alone. If it's a purely physical presentation, her main adult-side pathway stays through ODSP and ADP/HVMP rather than DSO.\n\nOne thing worth flagging now: these programs will want a written diagnosis and functional description on file — do you already have documentation from a specialist describing how her cerebral palsy affects her daily activities (mobility, self-care, etc.)? That's the piece every one of these programs will ask for, so it's worth having ready.\n\nWant me to walk through the DTC application in more detail, or start with ADP since that's likely the most immediately useful for her mobility needs?",
+    "duration_seconds": 18.91,
+    "input_tokens": 102,
+    "output_tokens": 1372,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 29188,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Short answer: no, not the two of you as his primary caregivers — but the door isn't fully closed on family.\n\nHere's the actual line. [Passport](https://www.ontario.ca/page/passport-program-adults-developmental-disability) (Ontario provincial funding, paid by reimbursement, for community participation, daily-living support, and caregiver respite) cannot pay:\n\n- The recipient's parents or step-parents — so neither you nor your husband can be paid, regardless of which of you is doing the hands-on care\n- The recipient's spouse\n- The unpaid primary caregiver(s), or that caregiver's spouse\n- Anyone under 18\n- The Person Managing Funds (PMF) — the role either of you likely holds as the person administering your son's allocation\n- Anyone already paid by the Ministry of Children, Community and Social Services (MCCSS) to support him through another route (a Transfer Payment agency, the Adult Protective Service Worker program, or Host Family)\n\nThat list is specific to parents and primary caregivers — it is not a ban on family generally. Other relatives can be registered and paid as support workers: an adult sibling, an aunt or uncle, a grandparent who isn't his primary caregiver, a family friend or neighbour. If keeping this in the family matters to you, that's the route — someone one step removed from the primary caregiving role, not the two of you.\n\nOne structural note: whoever is paid as support worker can't also be the Person Managing Funds. So if one of you is currently the PMF, that person is excluded from being paid on both counts (PMF and parent) — but the PMF role could shift to a different family member or a Transfer Payment agency if you wanted to open up who's eligible.\n\nWorth knowing since he's 19: if he doesn't yet have Power of Attorney (POA) or guardianship in place, Passport's Service Agreement and PMF designation should already be running through whichever of you holds that legal authority — worth confirming that's settled, since he's past 18 and parental authority alone no longer covers signing on his behalf.\n\nWant me to walk through how to register a specific family member as a support worker, or explain the PMF/Transfer Payment agency options if you want more flexibility there?",
+    "duration_seconds": 11.47,
+    "input_tokens": 89,
+    "output_tokens": 716,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  },
+  {
+    "id": 46,
+    "title": "Locale unknown — the federal/provincial answer is complete on core alone",
+    "family_context": "Parent of a 6-year-old son with autism whose Disability Tax Credit was just approved. They have not said where in Ontario they live, and nothing in the conversation implies it.",
+    "user_query": "The DTC just came through. What else should we be applying for?",
+    "response": "With the Disability Tax Credit (DTC) approved, you've unlocked the key that opens most of the federal disability supports — here's what that means for your son.\n\n**Do this first: open a Registered Disability Savings Plan (RDSP)**, at any bank or credit union. It's the single highest-value thing the DTC unlocks. The federal government matches your contributions — up to $3,500/year if your family income is at or below $117,045 — plus a separate bond of up to $1,000/year (no contribution needed) if family income is at or below $38,237, phasing out completely above $58,523. Those are two different thresholds with two different tests, worth keeping straight. There's also a 10-year carry-forward, so even registering a bit late doesn't mean losing everything. [Open an RDSP](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp/opening-rdsp.html)\n\n**Automatic once the DTC is on file with the Canada Revenue Agency (CRA):**\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit (CCB), up to $284.25/month ($3,411/year). It phases out above $81,222 in adjusted family net income (AFNI) — that's the income figure from your tax return, not gross salary, so I can't tell you your exact amount without that number.\n- **Canadian Dental Care Plan (CDCP)** — DTC-approved people get priority access. Coverage depends on income: no co-pay under $70,000, a 40% co-pay $70,000–$79,999, 60% co-pay $80,000–$89,999, not eligible at $90,000+.\n\n**Worth claiming at tax time:**\n- **Home Accessibility Tax Credit (HATC)** — if you ever do accessibility renovations, 15% of up to $20,000 in costs.\n- **Medical Expense Tax Credit (METC)** — covers things like the fee your doctor charged to fill out the T2201, private assessments, and other disability-related costs above a small threshold.\n- **Canada Caregiver Credit (CCC)** — this one's separate from the DTC cascade, but it applies to you as his caregiver regardless: since you provide for a dependant with an impairment, you can likely claim this on your own return too.\n\n**One thing to check on the autism side specifically:** if you haven't already, register your son with the **Ontario Autism Program (OAP)** — Ontario's autism funding program. Foundational Family Services (workshops, consultations) are free with no wait; Core Clinical Services Funding (bigger amounts, $6,600–$65,000/year depending on need) has a real wait — 5+ years typical, with 67,500+ children currently waiting — so registering now, even before you're ready to use it, locks in your place by registration date. [Register for OAP](https://accessoap.ca/)\n\nSince your son is 6 and in school, it's also worth asking the school in writing for an **Identification, Placement and Review Committee (IPRC)** meeting if you haven't — that formally identifies him for special-education support and triggers an Individual Education Plan (IEP), at no cost.\n\nTell me your city and I can point you to local programs and services too — some regions have extra supports layered on top of all this. Want me to walk through the RDSP grant math in more detail, or go through OAP registration next?",
+    "duration_seconds": 16.21,
+    "input_tokens": 88,
+    "output_tokens": 1117,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

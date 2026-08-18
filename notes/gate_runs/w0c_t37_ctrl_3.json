@@ -1,0 +1,24 @@
+[
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "Getting the whole picture before diving into paperwork is the right instinct — let's map out what's realistically available for your daughter, then you can decide where to start.\n\n## Where you likely stand already\n\nBeing on the Ontario Disability Support Program (ODSP) as a family already unlocks a few things worth knowing about right away:\n\n- **Ontario Drug Benefit (ODB)** — your household should already have automatic drug coverage with low co-pays. If your daughter isn't showing up on your drug card yet, that's worth a quick check with your ODSP caseworker.\n- **Assistive Devices Program (ADP)** — if she ever needs a wheelchair, walker, orthotics, or communication device, ADP normally pays 75% of the approved cost — but because you're on ODSP, **it pays 100%**. This is a big one for cerebral palsy specifically, since mobility equipment is often part of the picture.\n- **HSR Fare Assist** — 50% off Hamilton transit fares, automatic for ODSP households, no separate income check needed.\n\n## The big one to get moving: the Disability Tax Credit (DTC)\n\nIf she doesn't already have this, it's the single most useful thing to pursue first. The [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) is a federal approval — her doctor fills out part of a form (called the T2201) describing how her condition affects daily activities like walking, dressing, or feeding. It's not about the cerebral palsy diagnosis itself; it's about the day-to-day effects the doctor documents.\n\nOnce approved, it opens several other things:\n- **Registered Disability Savings Plan (RDSP)** — a long-term savings account where the government adds up to $3,500/year in matching grants (family income threshold $117,045) and up to $1,000/year in bonds for lower-income families (threshold $38,237, phasing out at $58,523) — and RDSP balances **don't count against ODSP's $40,000 asset limit**. This is one of the strongest tools available for a family in your situation.\n- **Child Disability Benefit (CDB-child)** — up to $284.25/month added to your Canada Child Benefit.\n- **Home Accessibility Tax Credit (HATC)** — if you ever renovate for accessibility (ramps, widened doorways, accessible bathroom), 15% of up to $20,000 in expenses back as a credit.\n\n## For the physical-disability side specifically\n\n- **Home and Vehicle Modification Program (HVMP)** — funds home modifications (ramps, accessible bathrooms) and vehicle modifications, means-tested, administered by [March of Dimes Canada](https://www.marchofdimes.ca/hvmp).\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment (roughly $25–$678, depending on income and costs) to help with extra disability-related costs, if household income is at or under $77,640.\n\n## Worth checking on the school side\n\nIf she hasn't already been through it, ask her school about an **IPRC (Identification, Placement and Review Committee)** — the formal process that identifies her support needs and leads to a legally-required **Individual Education Plan (IEP)**. No cost, and it doesn't wait on any of the above.\n\n## What I don't know yet that would sharpen this\n\nTwo things would help me point you more precisely:\n1. **Does she have a written diagnosis and any functional assessment on file** (from her pediatrician, physiatrist, or an occupational therapist)? That's what several of these programs actually need.\n2. **Roughly what does her day-to-day support look like** — does she use a wheelchair or walker, need help with daily tasks, or have any respite needs? That tells me whether Special Services at Home or other funding streams are worth walking through too.\n\nWant me to start with the DTC application — what the doctor will actually need to describe on that form?",
+    "duration_seconds": 17.98,
+    "input_tokens": 102,
+    "output_tokens": 1319,
+    "cache_read_input_tokens": 261318,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]

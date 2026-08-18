@@ -1,0 +1,24 @@
+[
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With a 10-year-old daughter with cerebral palsy, and your family already on the Ontario Disability Support Program (ODSP), there's a real system here to work with — let's map the shape of it so you know where to focus first.\n\n**Start here:** get her assessed for the [Assistive Devices Program (ADP)](https://www.ontario.ca/page/assistive-devices-program) if she uses (or could use) any mobility, positioning, or communication equipment. Because your family is on ODSP, ADP covers **100%** of the approved cost instead of the usual 75% — no out-of-pocket cost to you. An occupational therapist or physiotherapist (registered as an ADP \"authorizer\") does the assessment and submits it; you never pay full price and claim back later.\n\nHere's the broader picture, grouped by what kind of help each thing is:\n\n**Money that comes to you directly**\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment (roughly $25–$678, depending on income and costs) for extra disability-related expenses. It's income-tested (household income at or below about $77,640) — worth checking your number against that.\n- **Canada Disability Benefit / Child Disability Benefit** — if she's approved for the **Disability Tax Credit (DTC)** (see below), a monthly top-up to your Canada Child Benefit follows automatically, up to about $284/month.\n\n**Tax credits (reduce what you owe, not cash in hand)**\n- The **Disability Tax Credit (DTC)** is the anchor. It's approved based on how her cerebral palsy **functionally restricts** her — walking, mobility, dressing, self-care — not the diagnosis name itself, so her doctor documents the day-to-day effects on the T2201 form. Once approved, it opens:\n  - A **Registered Disability Savings Plan (RDSP)** — the government matches savings up to $3,500/year (grant, family income ≤ $117,045) and can add up to $1,000/year with no contribution needed (bond, family income ≤ $38,237 full, phasing out to zero at $58,523). These are two separate thresholds — worth keeping straight.\n  - The **Canada Caregiver Credit** — this one applies to *you* as her caregiver, separately from the DTC, if you're supporting her because of her impairment. Worth claiming regardless.\n\n**Services and funding you spend on her behalf**\n- **Special Services at Home (SSAH)** — Ontario funding for respite, life-skills support, and things that help the whole family manage. Not income-tested, but the budget is capped, so ask early.\n- **Home and Vehicle Modification Program (HVMP)** — if mobility is a factor at home (ramps, bathroom changes) or in a vehicle, up to $15,000 lifetime for the home and the same for the vehicle every 10 years, income-tested with sliding contribution tiers.\n- **Individual Education Plan (IEP)** through her school, via an **Identification, Placement and Review Committee (IPRC)** — formal recognition of her needs at school, with accommodations and support legally required once identified. No cost, and worth starting a conversation with the school now if it isn't in place.\n\n**One thing to flag:** since you're already on ODSP, you're auto-enrolled in the **Ontario Drug Benefit**, and several Hamilton municipal supports (like [HSR Fare Assist](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist), 50% off transit fares) become automatic too — no separate income test needed.\n\nDoes she have a written diagnosis or functional assessment on file already? That's the document most of these programs will ask for, and it's worth knowing where that stands before you start applying.\n\nWant me to go deeper on any of these — the DTC application itself, HVMP, or the school IEP process?",
+    "duration_seconds": 21.43,
+    "input_tokens": 102,
+    "output_tokens": 1270,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 261584,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  }
+]

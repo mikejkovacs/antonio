@@ -1,0 +1,24 @@
+[
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With cerebral palsy and your family already on ODSP, quite a lot applies to your daughter — let's map out the picture so you know where to focus first.\n\n## Start here\n\nSince you're on the Ontario Disability Support Program (ODSP), several things are likely already flowing or ready to claim with little extra work. The single best first move: if your daughter doesn't already have Disability Tax Credit (DTC) approval, call her doctor or specialist this week and ask them to complete [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — the DTC is the key that opens most of the federal support below.\n\n## What you're very likely already getting, or can claim now\n\n- **Assistive Devices Program (ADP)** — because you're on ODSP, ADP covers **100%** (not the usual 75%) of approved mobility equipment, orthotics, or other devices your daughter needs, once a physiotherapist or occupational therapist assesses and prescribes them. [Assistive Devices Program](https://www.ontario.ca/page/assistive-devices-program)\n- **Ontario Drug Benefit (ODB)** — ODSP enrollment auto-enrolls her in drug coverage (up to $2/prescription, $0 if she's 24 or younger).\n- **Canada Child Benefit (CCB)** top-up — once DTC is approved, the **Child Disability Benefit (CDB-child)** adds up to $284.25/month ($3,411/year) automatically, phasing down above $81,222 in adjusted family net income (AFNI).\n\n## What cerebral palsy specifically opens up\n\n- **Disability Tax Credit (DTC)** — approved on *functional impact* (how CP affects walking, dressing, mobility), not the diagnosis label itself. This is the anchor for most of what follows.\n- **Home and Vehicle Modification Program (HVMP)** — funds ramps, accessible bathrooms, or vehicle modifications, means-tested, up to $15,000 lifetime for home and $15,000 per 10 years for vehicle. Pairs with the **Home Accessibility Tax Credit (HATC)** (a federal 15% credit on up to $20,000 in the same renovation) — they compound.\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment (roughly $25–$678, income-tested at or below $77,640 household income) to help with extra disability-related costs.\n- **Special Services at Home (SSAH)** — not income-tested, funds respite and skill-building support; capped provincial budget so amounts vary.\n\n## At school\n\nAsk the school in writing for an **Identification, Placement and Review Committee (IPRC)** meeting — this formally identifies her needs and triggers a legally required **Individual Education Plan (IEP)**, covering accommodations and EA support. In Hamilton this runs through [HWDSB](https://www.hwdsb.on.ca/special-education) or [HWCDSB](https://www.hwcdsb.ca/school_life/programs_curriculum/special_education) depending on your board. The **Special Equipment Amount (SEA)** can fund school-specific equipment the board owns.\n\n## Locally in Hamilton\n\n- **HSR Fare Assist** — your ODSP status automatically qualifies your household for 50% off transit fares, no separate income check.\n- If getting around by conventional bus is hard for her, **Accessible Transportation Services (ATS/DARTS)** offers door-to-door transit — functional, not income-based.\n- **[Contact Hamilton](https://contacthamilton.ca/)** (905-570-8888) is the city's front door for children's and developmental services — good for a warm-up call to see what's locally available.\n\n## What's still worth knowing about her diagnosis\n\nCerebral palsy alone doesn't automatically qualify her for **Developmental Services Ontario (DSO)** — that requires documented intellectual *and* adaptive impairment alongside a physical one. If she has any cognitive or adaptive delays alongside the CP, a psychoeducational assessment would clarify that path for her adult years. Not urgent at 10, but worth knowing exists.\n\nWant me to walk through the DTC form, or go deeper on any one of these — ADP, ACSD, or the school IEP process?",
+    "duration_seconds": 22.03,
+    "input_tokens": 102,
+    "output_tokens": 1429,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 261318,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]

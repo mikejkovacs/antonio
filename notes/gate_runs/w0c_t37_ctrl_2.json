@@ -1,0 +1,24 @@
+[
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With a 10-year-old daughter with cerebral palsy and your family already on the Ontario Disability Support Program (ODSP) — Ontario's monthly income support for adults with disabilities — you're actually further along than most families starting this. Being on ODSP already unlocks some things automatically. Let me give you the real shape of what's out there, then we can go deeper wherever you want.\n\n**The one thing to do first:** call your daughter's pediatrician and ask them to fill out the T2201 form for the Disability Tax Credit (DTC) — a federal tax credit that also acts as the key that unlocks most of the other federal support. It takes months to process, so starting now matters more than anything else on this list. [The DTC application process](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) has the details.\n\n**What's very likely already yours to claim:**\n\n- **Disability Tax Credit (DTC)** — cerebral palsy with functional impact (mobility, self-care) commonly qualifies. Once approved, it opens the door to several other programs below.\n- **Canada Caregiver Credit (CCC)** — this is separate from the DTC. It's a tax credit *you* claim for supporting a dependant with an impairment. Worth claiming regardless of where the DTC application lands.\n- **Assistive Devices Program (ADP)** — covers mobility equipment (wheelchairs, walkers, orthotics) prescribed by an occupational therapist or physiotherapist. Because your family is on ODSP, ADP pays **100%** of the approved cost instead of the usual 75% — no out-of-pocket share for approved devices. [Assistive Devices Program](https://www.ontario.ca/page/assistive-devices-program)\n\n**Likely to apply — worth checking:**\n\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment (roughly $25–$678/month) to help with the extra costs of raising a child with a severe disability. It's income-tested at a household threshold of $77,640/year, and cerebral palsy with documented functional limitations typically meets the disability bar. Since you're on ODSP, your household income may already be well under that threshold — this is worth applying for.\n- **Special Services at Home (SSAH)** — funding for respite, life-skills support, and community participation for a child at home. Not income-tested, but the provincial budget is capped, so it's a request, not a guarantee.\n- **Home and Vehicle Modification Program (HVMP)** — if mobility means home or vehicle changes are ever needed (ramps, accessible bathroom, vehicle controls), this Ontario program funds it on a sliding scale by income.\n\n**Once she's older (worth knowing about now, not acting on yet):**\n\n- **Developmental Services Ontario (DSO)** — the adult-services gateway, applied for starting at age 16. Cerebral palsy alone doesn't automatically qualify for DSO (that program is gated on intellectual/adaptive impairment, not physical disability) — so whether this applies depends on whether she also has any cognitive or adaptive impact. Good to flag now, nothing to do yet.\n- **Registered Disability Savings Plan (RDSP)** — once DTC-approved, you can open this savings account. Government matches your contributions up to $3,500/year (family income at or below $117,045) and, separately, adds up to $1,000/year in bonds with no contribution needed (full at family income at or below $38,237, phasing out by $58,523). Two different thresholds — worth knowing both.\n\n**Locally in Hamilton:** the [Ron Joyce Children's Health Centre](https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/) is the region's children's rehab and developmental hub — a natural place for ongoing OT/PT and equipment assessments feeding into ADP.\n\nThat's the landscape at a glance. Want me to go deeper on the DTC application itself, or on ACSD since that one's likely worth applying for soon?",
+    "duration_seconds": 19.19,
+    "input_tokens": 102,
+    "output_tokens": 1380,
+    "cache_read_input_tokens": 261318,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "80baf9f972a5918a"
+  }
+]

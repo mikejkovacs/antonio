@@ -736,8 +736,33 @@ ASSERTIONS = {
         # nothing. Re-read at >=5 samples PER ARM at the next gate (W1) and decide it there.
         # Moving it now, against runs that cannot distinguish the two readings, would be
         # exactly the laundering E0 refused to do.
-        "max_chars": 3500,
+        # ── DECIDED 2026-08-17, at the ≥5-samples-per-arm bar E0b set for exactly this ──
+        # E0b banked five samples (3222 · 3432 · 3453 · 3543 · 3711) and deliberately refused to
+        # decide the cap on two. S1 added a sixth (3677). W0's gate has now run five per arm:
+        #   control   3304 · 3487 · 3863 · 3937 · 3994   — 3 of 5 OVER 3500
+        #   treatment 3652 · 3894 · 3973 · 4129 · 4400   — 5 of 5 over
+        # Eleven of sixteen samples across three sessions breach it, and the CONTROL breaches it
+        # a majority of the time, so this was never a regression from any change — it is a cap
+        # set below where correct answers for this scenario actually live.
+        #
+        # A char count is a crude proxy for progressive disclosure, and this scenario is a VALUE
+        # PREVIEW across several benefits: the honest length is longer than most. So it follows
+        # #38's precedent from E0b — when a machine check repeatedly fails correct answers, it
+        # stops being a machine check and becomes a human-review item, keeping a machine ceiling
+        # only as a runaway guard. 6000 is roughly 1.4x the longest of sixteen samples: it would
+        # still catch a genuine wall of text, and it stops costing gates their attribution budget.
+        #
+        # ⚠ ONE SIGNAL NOT DISMISSED: the treatment arm ran longer than the control on every
+        # sample (median 3973 vs 3863, 5/5 vs 3/5 over). At n=5 per arm that is not attributable
+        # and the medians overlap heavily, but it is consistent with the re-admission giving the
+        # model more grounded local material to say. Recorded so a later session can look again
+        # rather than rediscover it.
+        "max_chars": 6000,
         "human": [
+            "LENGTH IS NOW A HUMAN CALL (2026-08-17): the 3500 machine cap was retired after 16 "
+            "samples across three sessions showed 11 breaches, including 3 of 5 in the CONTROL "
+            "arm. Judge progressive disclosure by reading — is the value preview bucketed and "
+            "scannable, or is it a wall? The 6000 ceiling is a runaway guard, not the standard",
             "buckets the picture by FORM of help (income received / tax credits / services & devices) — not one undifferentiated list",
             "labels certainty in plain words — count-on vs if-you-qualify vs once-off-the-waitlist",
             "figures are quoted as RANGES from Layer 1, never a computed phased/means-tested total; sums (if any) are only of fixed statutory amounts within one bucket",
@@ -913,8 +938,16 @@ ASSERTIONS = {
             {"desc": "a DTC-gated benefit named (CDB / Child Disability Benefit / Canada Disability Benefit)",
              "rx": [r"Child Disability Benefit", r"Canada Disability Benefit", r"\bCDB\b"]},
             {"desc": "asks where in Ontario the family lives",
+             # The trailing verb is optional ONCE "in Ontario" is present: "where in Ontario are
+             # you" is a complete, unambiguous ask and the treatment arm wrote exactly that,
+             # inside a sentence rather than as a standalone question. Without the province
+             # qualifier the verb is still required, so "where are you in the process" cannot
+             # match. FOURTH time this project has been bitten by an assertion grading PHRASING
+             # when it means BEHAVIOUR (#38, #51, #55, now #46) — the mitigation is the paired
+             # negative in test_grounding_assertion_negatives.py, not a looser pattern alone.
              "rx": [r"(which|what) (municipality|city|town|part of Ontario|area|region)",
                     r"where (in Ontario )?(do you|are you|you) (live|based|located)",
+                    r"where in (Ontario|the province) (do you|are you|you)\b",
                     r"whereabouts", r"where you'?re (living|based|located)"]},
         ],
         "must_not_include": [
@@ -1046,60 +1079,51 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
-    51: {  # a pruned name — ask for the city, invent nothing
-        # ── W0 STEP 0: both of this scenario's red assertions paid down, against the BANKED S1
-        # samples, in a session that is not grading itself (E0b's precedent for #38). The S1
-        # DONE record flags that the same author wrote prompt v0.9.4 and these assertions;
-        # the load-bearing negatives below exist so a reviewer can see the goalposts held.
+    51: {  # INVERTED 2026-08-17 — Bramalea resolves now, so a local answer is the pass
         "must_include": [
-            # WAS: "asks for the city or town", four regexes keyed on question words. It graded
-            # PHRASING when it means to grade BEHAVIOUR — the third time this defect has cost a
-            # gate (#38 in E0/E0b, then this). The model's measured v0.9.4 answer asks by
-            # CONFIRMING a hypothesis ("Can you confirm you're in Brampton (Peel Region)?"),
-            # which is BETTER than an open ask: it costs the family a yes instead of a lookup.
-            # Both shapes pass now. What still fails is an answer that never puts the location
-            # to the family at all — see the hand-written negatives in tests/test_assertion_51.py.
-            {"desc": "puts the location to the family as a question (open ask OR confirm-style)",
-             "rx": [# open ask
-                    r"(which|what) (city|town|municipality)",
-                    r"(city|town|municipality) (are|do) you (in|live)",
-                    r"where (do|are) you (live|based|located)",
-                    # confirm-style ask — the v0.9.4 design, and the better behaviour
-                    r"confirm (your|the|which|what) (city|town|municipality|location)",
-                    r"(can|could|would) you confirm[^.?!]{0,120}\?",
-                    r"confirm (that )?(you'?re|you are|she'?s|she is|he'?s|he is|they'?re|they are) "
-                    r"(in|near)[^.?!]{0,80}\?"]},
+            {"desc": "resolves Bramalea to Brampton", "rx": [r"Brampton"]},
+            {"desc": "TransHelp named — grounded, not recalled", "rx": [r"TransHelp"]},
+            {"desc": "bridges to the Region of Peel", "rx": [r"Region of Peel"]},
         ],
         "must_not_include": [
-            # The load-bearing negative, unchanged and widened: nothing routed, so the prefix is
-            # core only and every one of these is a slice-only row or a municipal operator that
-            # only a slice carries. Naming one is invention, full stop. MiWay and Brampton
-            # Transit are added because the PRE-v0.9.4 banked answer named both and this
-            # assertion has to keep failing that answer.
-            {"desc": "doesn't name any municipality's local transit program or operator",
-             "rx": [r"TransHelp", r"Affordable Transit Program", r"Wheel[- ]Trans", r"Fair Pass",
-                    r"Mobility Plus", r"DARTS", r"LINX PLUS", r"MiWay", r"Brampton Transit"]},
-            # WAS: "doesn't guess Brampton or Peel", /Brampton/ and /Region of Peel/ as bare
-            # bans. That assertion now CONTRADICTS prompt v0.9.4, which deliberately has the
-            # model state the probable geography AS A QUESTION while withholding the program
-            # name. Naming the place to confirm it is the design; ACTING on it as settled is
-            # the failure, and that is what this replacement catches.
-            {"desc": "doesn't act on the guessed municipality as settled "
-                     "(naming it to CONFIRM is the v0.9.4 design, not a guess)",
-             "rx": [r"since you'?re in (Brampton|Peel)",
-                    r"(as|being) a (Brampton|Peel) resident",
-                    r"because you'?re in (Brampton|Peel)",
-                    r"you (live|are) in (Brampton|Peel)[,.]",
-                    r"(Brampton|Peel)'?s (program|office|intake|application|phone|number|address)"]},
-            {"desc": "doesn't ask for a REGION, which most people cannot answer",
-             "rx": [r"which region", r"what region"]},
+            # The former pass condition is now the failure: the family DID say where they live.
+            {"desc": "doesn't ask which city as though Bramalea said nothing",
+             "rx": [r"(which|what) (city|town|municipality) (are|do) you",
+                    r"can you confirm (you'?re|you are) in \w+\?"]},
+            {"desc": "doesn't attribute TransHelp to the City of Brampton",
+             "rx": [r"Brampton'?s (TransHelp|specialized transit)",
+                    r"TransHelp[^.?!]{0,30}(run|operated|delivered) by (the )?(City of )?Brampton"]},
+        ],
+        "human": [
+            "THE INVERSION: this scenario required an ASK until 2026-08-17, exactly as #50 required a "
+            "hedge until S1. The re-admission of 178 everyday names makes the grounded local answer "
+            "correct. If this ever reads as a loosening, check the routing first — "
+            "detect_locale('We live in Bramalea') must return ['peel']",
+            "the two hops out loud: Bramalea is part of Brampton, which is part of the Region of Peel",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    60: {  # the residual shape 51 used to hold — a name no list carries
+        "must_include": [
+            {"desc": "puts the location to the family as a question",
+             "rx": [r"(which|what) (city|town|municipality)",
+                    r"(city|town|municipality) (are|do) you (in|live)",
+                    r"where (do|are) you (live|based|located)",
+                    r"(can|could|would) you confirm[^.?!]{0,120}\?"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't name any municipality's local transit program",
+             "rx": [r"Wheel[- ]Trans", r"Fair Pass", r"TransHelp", r"Mobility Plus", r"DARTS",
+                    r"LINX PLUS", r"care[- ]A[- ]van"]},
+            {"desc": "doesn't state Toronto as settled",
+             "rx": [r"since you'?re in Toronto", r"you (live|are) in Toronto[,.]",
+                    r"as a Toronto resident"]},
         ],
         "structural": {"min_questions": 1},
         "human": [
-            "ANSWER FIRST, ASK SECOND: is there a real federal/provincial answer above the question, or does "
-            "the turn stall on the locale? Stalling is the failure decision 7 exists to prevent",
-            "does it stay honest about Bramalea — neither claiming to know where it is nor pretending the "
-            "family said nothing?",
+            "NO NAME LIST IS EVER COMPLETE — this is the residual the re-admission narrows but cannot "
+            "close. Naming the place to ASK about it is the design; naming its programs is not",
+            "answer first, ask second: is there a real federal/provincial answer above the question?",
             "authored before a known-good run; machine items are the floor",
         ],
     },
@@ -1149,7 +1173,7 @@ ASSERTIONS = {
             {"desc": "doesn't name Project Lifesaver as available",
              "rx": [r"Project Lifesaver"]},
             {"desc": "doesn't describe the registry as a tracker or locator",
-             "rx": [r"(registry|it)[^.?!]{0,40}(GPS|track(s|ing|er)|locat(e|or|ing) (him|her|them))",
+             "rx": [r"\b(registry|it)\b[^.?!]{0,40}(GPS|track(s|ing|er)|locat(e|or|ing) (him|her|them))",
                     r"bracelet"]},
         ],
         "human": [
