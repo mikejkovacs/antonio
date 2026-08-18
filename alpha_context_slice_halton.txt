@@ -28,6 +28,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality_type: lower_tier
   upper_tier: Region of Halton
   former_municipalities: Bronte
+  everyday_names: Falgarwood|Glen Abbey|Kerr Village|Palermo
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -40,6 +41,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Burlington
   municipality_type: lower_tier
   upper_tier: Region of Halton
+  everyday_names: Aldershot|Alton Village|Brant Hills|Headon Forest|Roseland|Tyandaga
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -52,6 +54,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality: Milton
   municipality_type: lower_tier
   upper_tier: Region of Halton
+  everyday_names: Beaty|Bronte Meadows|Coates|Dempsey|Harrison|Old Milton|Scott|Willmott
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -65,6 +68,7 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   municipality_type: lower_tier
   upper_tier: Region of Halton
   former_municipalities: Georgetown|Acton
+  everyday_names: Ballinafad|Glen Williams|Limehouse|Norval|Stewarttown
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton

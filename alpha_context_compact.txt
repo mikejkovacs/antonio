@@ -134,9 +134,15 @@ confident-but-unverified local claim (VC-2) the grounding rule exists to prevent
 when it happens to be right, because nothing distinguishes the times it is right from the times it
 is not. **The test is not "am I confident?" — it is "is it in front of me?"**
 
-Say what you do know about the geography, plainly and without a named program attached: *"Bramalea
-is part of Brampton — but let me confirm the city before I point you at anything specific, because
-I don't want to name the wrong municipality's program."* Then ask.
+Say what you do know about the geography, plainly and without a named program attached: *"That
+sounds like it may be in Brampton — but let me confirm the city before I point you at anything
+specific, because I don't want to name the wrong municipality's program."* Then ask.
+
+*(The worked example here used to be Bramalea. It no longer applies to that name: on 2026-08-17
+the everyday-name column re-admitted Bramalea, Clarkson, Keswick, Malton, Aldershot and 175
+others, so a family writing one of those now gets their real local tier and a grounded answer
+instead of this careful non-answer. The rule above is unchanged and still governs every name the
+crosswalk does NOT hold.)*
 
 **Never describe the mechanism.** Phrases like "I don't have Peel's specifics loaded for this
 conversation" or "that isn't in my context" expose plumbing the family did not ask about and cannot
@@ -1102,10 +1108,14 @@ before amalgamation (e.g. Dundas/Ancaster -> Hamilton; Streetsville/Port Credit 
 Mississauga; Bolton/Caledon East -> Caledon; Georgetown/Acton -> Halton Hills; Woodbridge ->
 Vaughan; Sutton -> Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham
 -> New Tecumseth; Stayner/Creemore -> Clearview; Coldwater -> Severn). Neighbourhood and
-subdivision names are deliberately NOT aliases — Malton, Bramalea, Aldershot, Glen Abbey and
-their kind were never municipalities. If a family writes one, ASK which city; do not guess
-which municipality it sits in. Use it to (a) recognize a locale from a former-municipality
-name, and (b) name the correct regional body. TWO-TIER REGIONS: Mississauga, Brampton, and
+`former_municipalities` holds places that were their own municipality before amalgamation;
+`everyday_names` holds the names families actually write for a place whether or not it was ever
+incorporated — Bramalea, Clarkson, Keswick, Malton, Aldershot and their kind. Both resolve to
+the same municipality, so a family writing either reaches their own local tier. Use the
+crosswalk to (a) recognize a locale from any of these names, and (b) name the correct regional
+body — and bridge the hop out loud ("Bramalea is part of Brampton, which is in the Region of
+Peel"). Where a name genuinely belongs to two areas it is absent from the table on purpose;
+ASK which city rather than guessing. TWO-TIER REGIONS: Mississauga, Brampton, and
 Caledon are lower-tier municipalities whose upper_tier/cmsm is the Region of Peel. In Peel,
 social services (Ontario Works, child care, social housing) AND the region-wide transit
 programs (TransHelp, Affordable Transit) are delivered by the Region of Peel; only
@@ -13100,6 +13110,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Region of Peel
   former_municipalities: Port Credit|Streetsville
+  everyday_names: Churchill Meadows|Clarkson|Cooksville|Dixie|Erindale|Lakeview|Lisgar|Lorne Park|Malton|Meadowvale
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -13112,6 +13123,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Brampton
   municipality_type: lower_tier
   upper_tier: Region of Peel
+  everyday_names: Bramalea|Castlemore|Heart Lake|Huttonville|Mount Pleasant|Snelgrove|Springdale
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West
@@ -13125,6 +13137,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Region of Peel
   former_municipalities: Bolton|Caledon East
+  everyday_names: Alton|Caledon Village|Cheltenham|Inglewood|Mayfield West|Mono Mills|Palgrave
   cmsm: Region of Peel (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Central West
@@ -13137,6 +13150,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Toronto
   municipality_type: single_tier
   former_municipalities: North York|Scarborough|Etobicoke|East York|York|Old Toronto|Weston|Mimico|New Toronto|Long Branch|Leaside
+  everyday_names: Agincourt|Cabbagetown|Don Mills|Downsview|Guildwood|Malvern|Mount Dennis|North York Centre|Parkdale|Rexdale|Riverdale|Scarborough Town Centre|The Kingsway|Thorncliffe Park|Willowdale
   cmsm: City of Toronto (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Toronto Region (DSO Toronto Region, operated by Surrey Place)
   oh_athome_region: Toronto Central|Central|Central East|Mississauga Halton
@@ -13150,6 +13164,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Region of Halton
   former_municipalities: Bronte
+  everyday_names: Falgarwood|Glen Abbey|Kerr Village|Palermo
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -13162,6 +13177,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Burlington
   municipality_type: lower_tier
   upper_tier: Region of Halton
+  everyday_names: Aldershot|Alton Village|Brant Hills|Headon Forest|Roseland|Tyandaga
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -13174,6 +13190,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Milton
   municipality_type: lower_tier
   upper_tier: Region of Halton
+  everyday_names: Beaty|Bronte Meadows|Coates|Dempsey|Harrison|Old Milton|Scott|Willmott
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -13187,6 +13204,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Region of Halton
   former_municipalities: Georgetown|Acton
+  everyday_names: Ballinafad|Glen Williams|Limehouse|Norval|Stewarttown
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
   oh_athome_region: Mississauga Halton
@@ -13200,6 +13218,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Woodbridge
+  everyday_names: Concord|Kleinburg|Maple|Thornhill
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13213,6 +13232,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Markham Village
+  everyday_names: Berczy Village|Box Grove|Buttonville|Cachet|Cathedraltown|Cornell|Milliken|Thornhill|Unionville
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13225,6 +13245,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Richmond Hill
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
+  everyday_names: Bayview Hill|Jefferson|Mill Pond|Oak Ridges
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13261,6 +13282,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: King
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
+  everyday_names: Ansnorveldt|Kettleby|Laskay|Lloydtown|Nobleton|Pottageville|Schomberg|Snowball
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13274,6 +13296,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Holland Landing|Mount Albert|Queensville
+  everyday_names: Brown Hill|Ravenshoe|River Drive Park|Sharon
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13287,6 +13310,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Sutton
+  everyday_names: Belhaven|Jackson's Point|Keswick|Pefferlaw|Port Bolster|Sutton West|Udora|Virginia|Willow Beach
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13300,6 +13324,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Stouffville
+  everyday_names: Ballantrae|Gormley|Musselman's Lake
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13312,6 +13337,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Wasaga Beach
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Allenwood|Beachwood|Wasaga Sands
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13324,6 +13350,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Collingwood
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Craigleith
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13337,6 +13364,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Stayner|Creemore|Sunnidale
+  everyday_names: Avening|Brentwood|Dunedin|Duntroon|Glen Huron|Maple Valley|New Lowell|Nottawa|Singhampton
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13373,6 +13401,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Tiny
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Balm Beach|Lafontaine|Perkinsfield|Toanche|Wyebridge|Wyevale
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13386,6 +13415,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Victoria Harbour|Port McNicoll
+  everyday_names: Waubaushene|Waverley
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13399,6 +13429,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Elmvale|Hillsdale
+  everyday_names: Anten Mills|Midhurst|Minesing|Phelpston
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13412,6 +13443,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Bradford
+  everyday_names: Bond Head|Coulson's Hill|Deerhurst|Green Valley|Newton Robinson
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13438,6 +13470,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Cookstown
+  everyday_names: Alcona|Belle Ewart|Churchill|Gilford|Lefroy|Sandy Cove|Stroud
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13450,6 +13483,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Essa
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Angus|Baxter|Egbert|Thornton|Utopia
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13462,6 +13496,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Adjala-Tosorontio
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Colgan|Everett|Glencairn|Hockley|Keenansville|Lisle|Loretto|Rosemont|Tioga
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -13475,6 +13510,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Oro|Medonte
+  everyday_names: Craighurst|Crown Hill|Edgar|Hawkestone|Horseshoe Valley|Moonstone|Rugby|Shanty Bay|Warminster
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13487,6 +13523,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality: Ramara
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Atherley|Bayshore Village|Brechin|Lagoon City|Longford Mills|Sebright|Udney|Uptergrove|Washago
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -13500,6 +13537,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Coldwater
+  everyday_names: Ardtrea|Cumberland Beach|Fesserton|Marchmont|Port Severn|Severn Bridge|Washago|Westshore
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka

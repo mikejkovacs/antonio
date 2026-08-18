@@ -38,6 +38,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Wasaga Beach
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Allenwood|Beachwood|Wasaga Sands
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -50,6 +51,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Collingwood
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Craigleith
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -63,6 +65,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Stayner|Creemore|Sunnidale
+  everyday_names: Avening|Brentwood|Dunedin|Duntroon|Glen Huron|Maple Valley|New Lowell|Nottawa|Singhampton
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -99,6 +102,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Tiny
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Balm Beach|Lafontaine|Perkinsfield|Toanche|Wyebridge|Wyevale
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -112,6 +116,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Victoria Harbour|Port McNicoll
+  everyday_names: Waubaushene|Waverley
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -125,6 +130,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Elmvale|Hillsdale
+  everyday_names: Anten Mills|Midhurst|Minesing|Phelpston
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -138,6 +144,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Bradford
+  everyday_names: Bond Head|Coulson's Hill|Deerhurst|Green Valley|Newton Robinson
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -164,6 +171,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Cookstown
+  everyday_names: Alcona|Belle Ewart|Churchill|Gilford|Lefroy|Sandy Cove|Stroud
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -176,6 +184,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Essa
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Angus|Baxter|Egbert|Thornton|Utopia
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -188,6 +197,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Adjala-Tosorontio
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Colgan|Everett|Glencairn|Hockley|Keenansville|Lisle|Loretto|Rosemont|Tioga
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -201,6 +211,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Oro|Medonte
+  everyday_names: Craighurst|Crown Hill|Edgar|Hawkestone|Horseshoe Valley|Moonstone|Rugby|Shanty Bay|Warminster
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -213,6 +224,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality: Ramara
   municipality_type: lower_tier
   upper_tier: County of Simcoe
+  everyday_names: Atherley|Bayshore Village|Brechin|Lagoon City|Longford Mills|Sebright|Udney|Uptergrove|Washago
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka
@@ -226,6 +238,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   municipality_type: lower_tier
   upper_tier: County of Simcoe
   former_municipalities: Coldwater
+  everyday_names: Ardtrea|Cumberland Beach|Fesserton|Marchmont|Port Severn|Severn Bridge|Washago|Westshore
   cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: North Simcoe Muskoka

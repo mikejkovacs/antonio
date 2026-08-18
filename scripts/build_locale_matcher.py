@@ -15,7 +15,8 @@ WHAT GOES IN THE TABLE
   - every municipality in the crosswalk, plus qualified forms ("Town of Milton",
     "Clearview Township") so a municipality whose bare name is ambiguous or risky is
     still reachable when the family writes it out;
-  - every `former_municipalities` alias (Bramalea, Stayner, Scarborough, Woodbridge …) —
+  - every `former_municipalities` alias (Stayner, Scarborough, Woodbridge …) and every
+    `everyday_names` alias (Bramalea, Clarkson, Keswick, Malton, Aldershot …) —
     these live in the crosswalk CSV, NOT in shard_classify.municipality_area_map(), so
     they are folded in here;
   - every area name and its natural variants ("Peel", "Region of Peel", "Peel Region",
@@ -76,8 +77,24 @@ MIN_BARE_ALIAS_CHARS = 5
 # implementations cannot drift apart on a threshold (check_locale_parity.py runs both).
 FUZZY_MIN_TOKEN_CHARS = 6     # below this, an edit or two is a different word, not a mangling
 FUZZY_PROPOSE = 0.78          # similarity worth asking about
-FUZZY_ATTACH = 0.92           # similarity worth acting on without asking
-FUZZY_RUNNER_UP_GAP = 0.08    # …and only if the next-best candidate is at least this far back
+#
+# ── THE ATTACH RULE CHANGED 2026-08-17, and the change is "the GAP decides, not the score" ──
+# It used to need 0.92 absolute. Measured cost of that: "Wichurch Stoufville" scores 0.857
+# against Whitchurch-Stouffville with the runner-up at 0.40 — nothing else is remotely close,
+# a human reads it instantly — and we refused to attach, told the model the family probably
+# means "the Regional Municipality of York", and withheld York's slice. The model then named
+# Mobility Plus from training knowledge in 4 of 6 samples. That was never the model inventing;
+# it was us naming the place and hiding the data.
+#
+# The owner's rule (2026-08-17): "reference it against a list we have. If there's no conflict,
+# then we know. If there is a conflict, we just ask." A GAP is what "no conflict" means, and an
+# absolute threshold cannot express it — 0.857 with nothing behind it is certain, while 0.909
+# with a rival at 0.909 is a coin toss. Re-admitting the everyday names makes this sharper, not
+# looser: it introduces Buttonville/Huttonville at 0.909 (Markham vs Brampton) and Brown
+# Hill/Crown Hill at 0.889. A LOWER absolute bar would start guessing between those pairs. The
+# gap rule sends them to the ask, which is exactly right, while letting Whitchurch through.
+FUZZY_ATTACH = 0.80           # a mangling this close is worth acting on…
+FUZZY_RUNNER_UP_GAP = 0.15    # …only when the next-best candidate is decisively behind
 FUZZY_MAX_WORDS = 7           # longest token, in words, so the runtime knows its window
 
 # One-word aliases whose bare form would fire on ordinary prose. Bare form only: the
@@ -90,6 +107,31 @@ RISKY_BARE_ALIASES = {
     "Bronte": "common personal name (the Brontë sisters)",
     # better known as a place elsewhere
     "Tottenham": "better known elsewhere (London)",
+    # ── added with the EVERYDAY NAMES re-admission (2026-08-17) ──────────────────
+    # Re-admitting 180 community names brought back a class the prune had removed by accident:
+    # names that are ordinary English words or very common personal names. Unlike a municipality,
+    # a COMMUNITY name always has a fallback — a Maple family also writes "Vaughan" — so
+    # excluding the bare form costs a second-best route, while admitting it attaches York's
+    # slice to "we tapped the maple trees". Caught by the parity fixtures, not by inspection:
+    # the re-admit measurement checked against this list as it then stood, so it could not see
+    # the risks the re-admit itself introduced.
+    "Angus": "common personal name, and a cattle breed",
+    "Baxter": "common surname",
+    "Churchill": "famous surname",
+    "Concord": "ordinary word",
+    "Cornell": "better known as the university",
+    "Edgar": "common personal name",
+    "Everett": "common personal name",
+    "Harrison": "common surname",
+    "Jefferson": "common surname",
+    "Lakeview": "generic — fires on facility and building names",
+    "Maple": "ordinary word (maple syrup, maple trees)",
+    "Rugby": "ordinary word — the sport",
+    "Scott": "very common personal name",
+    "Sharon": "very common personal name",
+    "Snowball": "ordinary word",
+    "Utopia": "ordinary word",
+    "Virginia": "common personal name",
     # ── added with the province-wide spine (S1, 2026-08-17) ──────────────────────
     # Small uncovered townships and former municipalities whose bare name is an ordinary
     # word or a very common surname. A false fire here attaches no wrong slice — there is
@@ -355,6 +397,16 @@ def build() -> dict:
             alias = alias.strip()
             if alias:
                 add(alias, slug, f"former municipality of {muni}",
+                    describe("former", alias, row=r), bare_name=alias)
+        # EVERYDAY NAMES (2026-08-17) — the names families actually write, whether or not the
+        # place was ever incorporated. `former_municipalities` answers a question about municipal
+        # history; this column answers the only question that matters at a keyboard: "if someone
+        # types this, where do they live?" They are separate columns on purpose, because
+        # collapsing them is what got Bramalea deleted.
+        for alias in (r.get("everyday_names") or "").split("|"):
+            alias = alias.strip()
+            if alias:
+                add(alias, slug, f"everyday name for {muni}",
                     describe("former", alias, row=r), bare_name=alias)
 
     # The relief valve, applied after the rule has had its say — so the diff between what the rule

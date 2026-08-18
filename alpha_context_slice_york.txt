@@ -37,6 +37,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Woodbridge
+  everyday_names: Concord|Kleinburg|Maple|Thornhill
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -50,6 +51,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Markham Village
+  everyday_names: Berczy Village|Box Grove|Buttonville|Cachet|Cathedraltown|Cornell|Milliken|Thornhill|Unionville
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -62,6 +64,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality: Richmond Hill
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
+  everyday_names: Bayview Hill|Jefferson|Mill Pond|Oak Ridges
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -98,6 +101,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality: King
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
+  everyday_names: Ansnorveldt|Kettleby|Laskay|Lloydtown|Nobleton|Pottageville|Schomberg|Snowball
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -111,6 +115,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Holland Landing|Mount Albert|Queensville
+  everyday_names: Brown Hill|Ravenshoe|River Drive Park|Sharon
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -124,6 +129,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Sutton
+  everyday_names: Belhaven|Jackson's Point|Keswick|Pefferlaw|Port Bolster|Sutton West|Udora|Virginia|Willow Beach
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central
@@ -137,6 +143,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
   municipality_type: lower_tier
   upper_tier: Regional Municipality of York
   former_municipalities: Stouffville
+  everyday_names: Ballantrae|Gormley|Musselman's Lake
   cmsm: Regional Municipality of York (Community and Health Services / Consolidated Municipal Service Manager)
   dso_region: Central East Region (DSO CER, operated by YSSN)
   oh_athome_region: Central

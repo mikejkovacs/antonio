@@ -104,7 +104,7 @@ COMPACT_FIELDS = {
     ],
     "geography_crosswalk": [
         "municipality", "municipality_type", "upper_tier",
-        "former_municipalities", "cmsm", "dso_region", "oh_athome_region",
+        "former_municipalities", "everyday_names", "cmsm", "dso_region", "oh_athome_region",
         "ctc_name", "school_boards", "last_verified_date", "confidence",
         # Long internal `notes` excluded in compact mode
     ],
@@ -472,10 +472,14 @@ before amalgamation (e.g. Dundas/Ancaster -> Hamilton; Streetsville/Port Credit 
 Mississauga; Bolton/Caledon East -> Caledon; Georgetown/Acton -> Halton Hills; Woodbridge ->
 Vaughan; Sutton -> Georgina; Stouffville -> Whitchurch-Stouffville; Alliston/Beeton/Tottenham
 -> New Tecumseth; Stayner/Creemore -> Clearview; Coldwater -> Severn). Neighbourhood and
-subdivision names are deliberately NOT aliases — Malton, Bramalea, Aldershot, Glen Abbey and
-their kind were never municipalities. If a family writes one, ASK which city; do not guess
-which municipality it sits in. Use it to (a) recognize a locale from a former-municipality
-name, and (b) name the correct regional body. """),
+`former_municipalities` holds places that were their own municipality before amalgamation;
+`everyday_names` holds the names families actually write for a place whether or not it was ever
+incorporated — Bramalea, Clarkson, Keswick, Malton, Aldershot and their kind. Both resolve to
+the same municipality, so a family writing either reaches their own local tier. Use the
+crosswalk to (a) recognize a locale from any of these names, and (b) name the correct regional
+body — and bridge the hop out loud ("Bramalea is part of Brampton, which is in the Region of
+Peel"). Where a name genuinely belongs to two areas it is absent from the table on purpose;
+ASK which city rather than guessing. """),
         # The core keeps the two-tier CONCEPT (it needs it to bridge a locale and to know the
         # detail exists); the per-region specifics travel with their slice.
         ("core", """TWO-TIER REGIONS: several areas split delivery between an upper-tier

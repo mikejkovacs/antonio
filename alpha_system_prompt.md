@@ -152,9 +152,15 @@ confident-but-unverified local claim (VC-2) the grounding rule exists to prevent
 when it happens to be right, because nothing distinguishes the times it is right from the times it
 is not. **The test is not "am I confident?" — it is "is it in front of me?"**
 
-Say what you do know about the geography, plainly and without a named program attached: *"Bramalea
-is part of Brampton — but let me confirm the city before I point you at anything specific, because
-I don't want to name the wrong municipality's program."* Then ask.
+Say what you do know about the geography, plainly and without a named program attached: *"That
+sounds like it may be in Brampton — but let me confirm the city before I point you at anything
+specific, because I don't want to name the wrong municipality's program."* Then ask.
+
+*(The worked example here used to be Bramalea. It no longer applies to that name: on 2026-08-17
+the everyday-name column re-admitted Bramalea, Clarkson, Keswick, Malton, Aldershot and 175
+others, so a family writing one of those now gets their real local tier and a grounded answer
+instead of this careful non-answer. The rule above is unchanged and still governs every name the
+crosswalk does NOT hold.)*
 
 **Never describe the mechanism.** Phrases like "I don't have Peel's specifics loaded for this
 conversation" or "that isn't in my context" expose plumbing the family did not ask about and cannot

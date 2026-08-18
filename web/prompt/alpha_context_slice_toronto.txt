@@ -27,6 +27,7 @@ GEOGRAPHY CROSSWALK — TORONTO
   municipality: Toronto
   municipality_type: single_tier
   former_municipalities: North York|Scarborough|Etobicoke|East York|York|Old Toronto|Weston|Mimico|New Toronto|Long Branch|Leaside
+  everyday_names: Agincourt|Cabbagetown|Don Mills|Downsview|Guildwood|Malvern|Mount Dennis|North York Centre|Parkdale|Rexdale|Riverdale|Scarborough Town Centre|The Kingsway|Thorncliffe Park|Willowdale
   cmsm: City of Toronto (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Toronto Region (DSO Toronto Region, operated by Surrey Place)
   oh_athome_region: Toronto Central|Central|Central East|Mississauga Halton
