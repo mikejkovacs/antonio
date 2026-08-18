@@ -1226,8 +1226,14 @@ to three re-gates — which is why this stays an exception, not a softening of t
   from 60's — state that we serve Ontario, answer federal content, no ask-which-city — pin that as
   its own scenario in Part 2 step 0. Keep 60 as the shrinking-residual measurement of real inputs.
 - **Scenario 54 fails in both arms** on the performative-honest tic. Known F8 residual.
-- **14 recovered Halton candidates are verified and unbuilt** (dossier §11b), deferred to the
-  second deploy.
+- ~~**14 recovered Halton candidates are verified and unbuilt** (dossier §11b), deferred to the
+  second deploy.~~ **WRONG — corrected 2026-08-18 (W0 Part 2) against `data/`.** `6f7d3bc`
+  shipped them the same session the note was written: **12 became rows** (all 12 verified
+  present in the Halton slice today) and **2 were stopped by verification** — Rolling Horse's
+  Buddy Bike as an absence, T.I.M.E. to the phone ledger. Nothing is outstanding. The note was
+  written from §11b, which had been superseded hours earlier by the budget raise; §11b now says
+  so. **A stale "what is left" line is how a session does the same work twice** — Part 2 caught
+  it only by checking the data before starting.
 - **Test 37's char cap decided** at 16 samples: retired to human review with a 6000 runaway guard.
 - **The live grounding probe on a real conversation was not run.** It belongs with the second
   deploy.

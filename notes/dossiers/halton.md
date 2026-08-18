@@ -415,10 +415,17 @@ three sweeps.
 | X136 | HAND — Housing Alternatives New Directions — Facebook group for families pursuing alternative/independent hous | OUT OF SCOPE — a Facebook group |
 | X278 | Canadian Red Cross volunteer driving pool — Volunteer driver program | UNCONFIRMED — the judge could not confirm Red Cross still runs it in Halton |
 
-**The fourteen SHIP items are deferred to W0's SECOND deploy, not dropped.** Halton's slice is
-already at 46,660 tokens against a 50,000 hard fail; +14 rows would break the build. The owner's
-2026-08-17 decision is to re-measure the ceiling on Toronto's retro first, so these ship once the
-budget is re-set on evidence. Highest value among them: LifeShare/Host Family home-sharing at CL
+**⚠ SUPERSEDED THE SAME DAY — the fourteen are RESOLVED, not deferred.** This paragraph was
+written before the budget was raised, and it said the items would wait for W0's second deploy
+because Halton's slice was at 46,660 against a 50,000 hard fail. The band was then raised to
+60K/80K on the first measurement of a completed area, and `6f7d3bc` shipped the batch the same
+session: **12 of the 14 became rows; the other 2 were stopped by verification** — Rolling Horse's
+Buddy Bike as an ABSENCE (see §11a) and T.I.M.E. to the phone ledger on two counts (it is for
+balance/mobility conditions, not developmental disability, and it is missing from the Town's live
+catalogue). W0 Part 2 re-checked `data/` directly: all 12 are present in the Halton slice.
+**The Part 1 DONE record's "14 recovered Halton candidates are verified and unbuilt" line is
+therefore stale, and Part 2 corrects it in the plan.** Recorded rather than quietly fixed because
+a stale "what is left" note is how a session does the same work twice. Highest value among them: LifeShare/Host Family home-sharing at CL
 Burlington, Milton's Adapted Programs (a separate 1:3-to-1:1 disability stream, distinct from the
 ICAN inclusion supports W0 shipped), the Halton Hills camp inclusion support, CNIB free fare on
 Milton Transit, and One Stop Talk's same-day youth counselling.
