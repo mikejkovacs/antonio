@@ -1236,19 +1236,20 @@ to three re-gates — which is why this stays an exception, not a softening of t
 
 ## SESSION W0 — the block, for the five research retros (PART 2, unrun)
 
-> **⚠ PASTE THIS, BUT SKIP STEP 0 AND THE HALTON SECTION — both are DONE and SHIPPED.** What
-> remains is the five research retros and the second deploy. Also already done and NOT to be
-> repeated: the symmetry-audit fix, the province-wide funder register, and runbook v1.11/v1.12.
+*Paste from the ⚠ line below through the final "Close-out" line of this block (stop at the `---`
+separator before SESSION W1). The ⚠ blockquote is PART of the paste — it is what tells the session
+what is already done. Nothing to edit.*
+
+> **⚠ THIS IS PART 2 OF W0. SKIP STEP 0 AND THE HALTON SECTION below — both are DONE and
+> SHIPPED.** What remains is the five research retros and the second deploy. Also already done and
+> NOT to be repeated: the symmetry-audit fix, the province-wide funder register, and runbook
+> v1.11/v1.12.
 > Inherit from Part 1: the raised slice budget (60K warn / 80K fail, plus the served-prefix
-> budget), the 16-probe grounding-assertion test, and the five findings above. **Toronto's
-> circuit breaker still applies** — measure its cost against the assumed 40–50%-of-an-area and
-> PAUSE if it runs >2×. **One test-side addition from the 2026-08-18 review: add the permanent
-> out-of-province grounding canary** (see "What is left" — the scenario-60 resolution) with its
-> own paired negative probe.
-
-
-
-*Paste from here. Nothing to edit.*
+> budget), the 16-probe grounding-assertion test, and the five findings in the Part 1 DONE record.
+> **Toronto's circuit breaker still applies** — measure its cost against the assumed
+> 40–50%-of-an-area and PAUSE if it runs >2×. **One test-side addition from the 2026-08-18 review:
+> add the permanent out-of-province grounding canary** (see "What is left" in the Part 1 DONE
+> record — the scenario-60 resolution) with its own paired negative probe.
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, then **`notes/e0d_results.md`** (the
 measured per-modality precision that scopes this session) and **`notes/dossiers/halton.md` §7** (Halton's
