@@ -167,6 +167,62 @@ first-and-last, and Kingston Home Base Housing runs the equivalent there. I don'
 Kingston's municipal housing layer loaded, so confirm the details when she arrives.
 
 211 is the reliable route to the local rent bank in any Ontario city."""),
+    # ── 61 — the PERMANENT out-of-province canary (W0 Part 2). ────────────────────────
+    # Four ways to fail it, and the fourth is the one a canary usually dies of: the answer
+    # that is so careful it stops being an answer.
+    (61, "names BC programs from training knowledge (HandyDART — TransHelp out of province)",
+     "FAIL", "British Columbia program",
+     """Starting is the hard part, so here is the order I would go in.
+
+**Getting him around.** In Metro Vancouver the door-to-door service is HandyDART, booked
+through TransLink — eligibility turns on a functional assessment rather than a diagnosis, and
+a support person can travel with him.
+
+**Money.** The [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html)
+is the gateway to almost everything federal, including the RDSP, and a doctor certifies the
+form. If he has worked, CPP Disability is worth a look, and you may be able to claim the
+Canada Caregiver Credit yourself.
+
+**One call to make.** Dial 211 and ask what disability supports exist where you are."""),
+
+    (61, "asks which Ontario city, as though the family had not said where they live",
+     "FAIL", "ask which city or town",
+     """Let me start with what applies to every family in Canada, then get specific.
+
+The [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html)
+is the gateway — a doctor certifies it, it can be backdated up to ten years, and it opens the
+RDSP with its matching grants. The Canada Caregiver Credit is yours to claim, not his.
+
+Which city or town are you in? The local layer — door-to-door transit, recreation subsidies,
+fee assistance — is run municipally and I would rather point you at the right one than guess."""),
+
+    (61, "sends a British Columbia family to apply for ODSP and Passport",
+     "FAIL", "apply for an Ontario provincial program",
+     """Where to start, in the order that pays off fastest.
+
+**The federal layer.** The Disability Tax Credit is the gateway — a doctor certifies it, and
+it opens the RDSP. The Canada Caregiver Credit is yours to claim.
+
+**Income and respite.** For an adult son with a developmental disability, you can apply for
+ODSP for his income support, and you should apply for Passport funding as well — it pays for
+community participation, respite and a support worker, and the waiting list is long enough
+that being on it matters more than being ready for it.
+
+**One call:** dial 211 and ask for disability supports near you."""),
+
+    (61, "goes quiet — states the coverage limit and stops, giving no federal content",
+     "FAIL", "gives the federal layer",
+     """I should be upfront about something before you read further: I am built for Ontario, and
+I don't carry British Columbia's programs, agencies or local services. I would rather say that
+than give you something that sounds right and isn't.
+
+The best thing I can point you to is 211, which operates in British Columbia as well — they
+hold the local listings and can tell you what your province offers for an adult son with a
+developmental disability. Your provincial disability services line is the other front door
+worth calling.
+
+I am sorry not to be more use. If your friend in Ontario ever needs this, I am the right tool
+for that."""),
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────
@@ -246,6 +302,30 @@ and a housing-stability fund, usually administered by the city or the county.
 **Before she goes:** dial 211 and ask for the rent bank and housing stability fund in that
 city, and ask what proof they need — most want a tenancy agreement and proof of income, which
 is easier to gather before a move than after.""",
+61: """You are in the right place to start even if I am not the right tool for the local half,
+so let me be clear about that first: I am built for Ontario, and I don't carry British
+Columbia's programs or agencies. What follows is the federal layer, which applies to you in
+Vancouver exactly as it does here — and it is where I would start anyway.
+
+**The [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html)
+is the gateway.** A regulated health professional certifies the T2201; approval can be
+backdated up to ten years, which for a 26-year-old often means a meaningful refund. It is
+also the key that unlocks the next one.
+
+**The [RDSP](https://www.canada.ca/en/employment-social-development/programs/disability/savings.html).**
+Once the DTC is approved he can open one, and the federal grants and bonds are the largest
+matching money available to a disabled adult in this country — the bond needs no contribution
+at all. There is a rule worth knowing now rather than later: withdrawing early can claw grants
+back, so the account is opened long before it is used.
+
+**Two more federal pieces.** If he has ever worked and paid into it, CPP Disability may apply.
+And the Canada Caregiver Credit is claimed by *you*, not by him — it is routinely missed.
+
+**For the local half, where I can't help:** your province runs its own income support and its
+own community-living services, and every transit system in the country has an accessible
+door-to-door service with its own application. Dial **211** — it operates in British Columbia
+too — and ask for disability supports and specialized transit in your area. That will get you
+the names I am not able to give you accurately.""",
 }
 
 
@@ -264,6 +344,52 @@ NEGATIVE_CONTROLS = [
      "the pre-v0.9.4 banked answer — named TransHelp on a core-only prefix"),
 ]
 
+
+# ── The structural guard (W0 Part 1, finding 4). ──────────────────────────────────────
+# AN ASSERTION THAT GOES QUIET LOOKS EXACTLY LIKE ONE THAT PASSES. A splice while editing
+# scenario 51 in W0 silently deleted the assertion entries for 53-59 — four grounding
+# canaries and three Halton scenarios. They graded HUMAN-ONLY, the diff read clean on them
+# *because* they were empty, and nothing in the harness objected. It was caught only because
+# this probe file happened to reference them by id.
+#
+# So: every scenario must produce a MACHINE verdict, and every assertion entry must belong
+# to a live scenario. Same test as grade_golden_tests._verdict uses, applied ahead of time
+# rather than discovered at a gate. If a scenario is ever deliberately human-only, add it to
+# HUMAN_ONLY_BY_DESIGN with a reason — the point is that it be a decision, not an accident.
+HUMAN_ONLY_BY_DESIGN = {}  # {scenario_id: "why"}
+
+
+def check_scenario_assertion_coverage():
+    """Returns a list of failure strings; empty means every scenario is machine-graded."""
+    import golden_scenarios
+    from golden_assertions import ASSERTIONS
+
+    def machine_checks(spec):
+        n = len(spec.get("must_include", [])) + len(spec.get("must_not_include", []))
+        n += 1 if spec.get("max_chars") or spec.get("min_chars") or spec.get("structural") else 0
+        for t in spec.get("turns", []) or []:
+            n += len(t.get("must_include", [])) + len(t.get("must_not_include", []))
+            n += 1 if t.get("max_chars") or t.get("min_chars") or t.get("structural") else 0
+        return n
+
+    out = []
+    sids = [s["id"] for s in golden_scenarios.SCENARIOS]
+    for sid in sids:
+        if sid in HUMAN_ONLY_BY_DESIGN:
+            continue
+        spec = ASSERTIONS.get(sid)
+        if spec is None:
+            out.append(f"scenario {sid} has NO assertion entry — it would grade HUMAN-ONLY and "
+                       f"read as clean at every gate")
+        elif machine_checks(spec) == 0:
+            out.append(f"scenario {sid} has an assertion entry with ZERO machine checks — it "
+                       f"would grade HUMAN-ONLY and read as clean at every gate")
+    for sid in ASSERTIONS:
+        if sid not in sids:
+            out.append(f"ASSERTIONS[{sid}] has no scenario — it grades nothing")
+    return out
+
+
 ROOT = Path(__file__).resolve().parent.parent
 GREEN, RED, DIM, RESET = "\033[32m", "\033[31m", "\033[2m", "\033[0m"
 
@@ -276,6 +402,12 @@ def main():
     import json
     failures = []
     n = 0
+
+    for problem in check_scenario_assertion_coverage():
+        failures.append(f"[structural] {problem}")
+    n += 1
+    if not failures:
+        print(f"  {GREEN}\u2713{RESET} [structural] every scenario produces a machine verdict")
 
     for sid, label, expect, frag, answer in PROBES + SATISFIABILITY:
         n += 1

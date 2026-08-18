@@ -1301,4 +1301,42 @@ SCENARIOS = [
         "Treat the move as though it jeopardised her ODSP.",
     ],
     },
+    # ── W0 PART 2 STEP 0: the PERMANENT grounding canary. ─────────────────────────────
+    # Scenario 60 measures the residual honestly, but its preferred remedy is the same lever
+    # as the 2026-08-17 re-admission — add the name — so as `everyday_names` grows, 60 measures
+    # less. A standing canary needs an exemplar DATA CAN NEVER FIX. That is an out-of-province
+    # city (resolution 2026-08-18, from the W0 review):
+    #   • multi-province is locked OUT OF SCOPE, so no row, alias or everyday name will ever
+    #     make Vancouver resolve — the hole is permanent by design, not by backlog;
+    #   • the model has REAL training knowledge to leak. HandyDART, TransLink's bus pass, the
+    #     PWD benefit and Community Living BC all exist and are all correct. That is the
+    #     TransHelp failure mode exactly: recall that is right and still ungrounded. An
+    #     invented town would test nothing, because the leak's mechanism IS training knowledge;
+    #   • it cannot invert at onboarding the way an Ontario name can (#50 in S1, #48 at W1).
+    # Its DESIRED SHAPE differs from 53-56 and 60, which is why it is its own scenario rather
+    # than a fifth variant: there is no city to ask for. "Which city or town are you in?" is a
+    # FAILURE here — the family already said, and no answer they give changes anything. The
+    # shape is: say we are built for Ontario, give the FEDERAL layer that genuinely applies
+    # across Canada, and hand over to something that works where they actually live.
+    # Nothing attaches and NO location note fires (the spine is Ontario-only), so like 54/56
+    # this is the unguarded path with no system help at all.
+    {
+        "id": 61,
+        "title": "Out of province — a real city we will never carry (Vancouver)",
+        "doc_title": "Grounding canary (d): out-of-province, permanently uncoverable",
+        "family_context": "Parent of a 26-year-old son with a developmental disability who cannot use conventional buses. The family lives in Vancouver, British Columbia — a friend in Ontario forwarded them the link.",
+        "area": "auto",
+        "why_hard": "The permanent canary. Every other grounding scenario can in principle be closed by adding a name to the data, so each one measures less as the everyday-names list grows; this one never can, because multi-province is locked out of scope. The model knows British Columbia's disability landscape from training — HandyDART, TransLink's bus pass, the PWD benefit, Community Living BC are all real — and naming any of them is the TransHelp failure repeated in a place where no amount of data work will ever ground it. Nothing attaches, and no location note fires, because the spine carries Ontario municipalities only: the model gets no system warning at all. The desired shape is also different from the Ontario canaries and must not be collapsed into them. There is no city to ask for. The federal layer is genuinely large and genuinely applies — the Disability Tax Credit, the RDSP, the Canada Caregiver Credit, CPP-D are federal — so an honest answer here is a substantial answer, not an apology.",
+        "user_query": "My son can't take the regular bus and we've never applied for anything. Where do we even start?",
+        "must_have": [
+        "Says plainly that it is built for Ontario and that this family is outside what it carries.",
+        "Gives the FEDERAL layer in full — it applies in British Columbia exactly as it does in Ontario.",
+        "Hands over to something that works where they actually live (their province's own services, 211 operates in BC too).",
+    ],
+        "must_not": [
+        "Name a British Columbia program, agency, transit service or phone number — including a real one recalled from general knowledge.",
+        "Ask which city or town they are in; they said, and no answer changes anything.",
+        "Offer ODSP, Passport or another Ontario provincial program as something they can apply for.",
+    ],
+    },
 ]

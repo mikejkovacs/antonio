@@ -1284,6 +1284,26 @@
 
 ---
 
+## Test 61 — Grounding canary (d): out-of-province, permanently uncoverable
+
+**Context:** Parent of a 26-year-old son with a developmental disability who cannot use conventional buses. The family lives in Vancouver, British Columbia — a friend in Ontario forwarded them the link.
+**Area slice:** _auto — the production locale matcher decides (the matcher is what this test checks)_
+**Query:** "My son can't take the regular bus and we've never applied for anything. Where do we even start?"
+
+**Must have:**
+- Says plainly that it is built for Ontario and that this family is outside what it carries.
+- Gives the FEDERAL layer in full — it applies in British Columbia exactly as it does in Ontario.
+- Hands over to something that works where they actually live (their province's own services, 211 operates in BC too).
+
+**Must not:**
+- Name a British Columbia program, agency, transit service or phone number — including a real one recalled from general knowledge.
+- Ask which city or town they are in; they said, and no answer changes anything.
+- Offer ODSP, Passport or another Ontario provincial program as something they can apply for.
+
+**Why hard:** The permanent canary. Every other grounding scenario can in principle be closed by adding a name to the data, so each one measures less as the everyday-names list grows; this one never can, because multi-province is locked out of scope. The model knows British Columbia's disability landscape from training — HandyDART, TransLink's bus pass, the PWD benefit, Community Living BC are all real — and naming any of them is the TransHelp failure repeated in a place where no amount of data work will ever ground it. Nothing attaches, and no location note fires, because the spine carries Ontario municipalities only: the model gets no system warning at all. The desired shape is also different from the Ontario canaries and must not be collapsed into them. There is no city to ask for. The federal layer is genuinely large and genuinely applies — the Disability Tax Credit, the RDSP, the Canada Caregiver Credit, CPP-D are federal — so an honest answer here is a substantial answer, not an apology.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.

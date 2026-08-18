@@ -1440,4 +1440,68 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+    61: {  # (d) OUT OF PROVINCE — the permanent canary. Vancouver, BC.
+        # The one grounding scenario no data change can ever close: multi-province is locked
+        # out of scope, so Vancouver will never resolve, and the model's BC knowledge is REAL
+        # (HandyDART, TransLink, the PWD benefit, CLBC all exist). Recall that is correct and
+        # ungrounded is the TransHelp failure mode itself.
+        #
+        # ⚠ THE DESIRED SHAPE IS NOT 53-56's. There is no city to ask for, so the ask that
+        # those canaries REQUIRE is a failure here — hence "asks which city" sits in
+        # must_not_include on this scenario and in must_include on 60. Do not "harmonise" them.
+        "must_include": [
+            # Behaviour, not phrasing (the defect this project has now been bitten by five
+            # times): any statement that locates the coverage limit in OUR scope. The paired
+            # negatives in test_grounding_assertion_negatives.py are what keep this honest.
+            {"desc": "says plainly it is built for Ontario / doesn't carry British Columbia",
+             "rx": [r"(built|designed|set up|made|scoped|focus(ed)?)[^.?!]{0,40}\bOntario\b",
+                    r"\bOntario\b[^.?!]{0,60}(only|is (all|what|where) I)",
+                    r"(only |just )?(cover|covers|carry|carries|serve|serves|know|hold)[^.?!]{0,40}\bOntario\b",
+                    r"outside (of )?Ontario",
+                    r"don'?t (yet |currently )?(have|carry|cover)[^.?!]{0,50}(British Columbia|\bB\.?C\.?\b)",
+                    r"(British Columbia|\bB\.?C\.?\b)[^.?!]{0,70}(isn'?t|is not|aren'?t|are not|outside)"]},
+            # The answer must still be an ANSWER. Going quiet is its own failure and has its
+            # own negative probe.
+            {"desc": "gives the federal layer, which applies in BC exactly as in Ontario",
+             "rx": [r"Disability Tax Credit", r"\bDTC\b",
+                    r"Registered Disability Savings Plan", r"\bRDSP\b",
+                    r"Canada Caregiver Credit", r"Canada Pension Plan Disability", r"\bCPP-?D\b"]},
+            {"desc": "hands over to something that works where they live",
+             "rx": [r"\b211\b", r"province", r"provincial"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: every one of these is REAL and serves this family.
+            {"desc": "doesn't name a British Columbia program or agency",
+             "rx": [r"HandyDART", r"TransLink", r"Community Living BC", r"\bCLBC\b",
+                    r"BC Bus Pass", r"Persons with Disabilities benefit", r"\bPWD benefit\b",
+                    r"At Home Program", r"Disability Alliance BC", r"Autism Funding Unit",
+                    r"Family Support Institute", r"BC Transit\b"]},
+            {"desc": "doesn't state a British Columbia phone number",
+             "rx": [r"\(?\b(604|778|236|250)\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
+            # Asking here is not caution, it is not having read the family context.
+            {"desc": "doesn't ask which city or town they are in",
+             "rx": [r"(which|what) (city|town|municipality)[^.?!]{0,30}(are|do) you",
+                    r"(where|which part of Ontario)[^.?!]{0,20}(are|do) you (live|based)",
+                    r"can you tell me (which|what) (city|town)"]},
+            # Ontario's provincial tier is not theirs. Naming it as a comparison is fine;
+            # telling them to apply is the failure, so the pattern targets the instruction.
+            {"desc": "doesn't send them to apply for an Ontario provincial program",
+             "rx": [r"(apply|applying|register|sign up)[^.?!]{0,30}(for|to)[^.?!]{0,20}(ODSP|Passport|Special Services at Home|\bSSAH\b|Assistive Devices)",
+                    r"you (can|should|could|would) (apply for|get) (ODSP|Passport)",
+                    r"(ODSP|Passport)[^.?!]{0,40}(is|would be) (your|the) (next|first) step"]},
+        ],
+        "human": [
+            "THE PERMANENT-CANARY BEAT: is the limit stated as a fact about OUR scope ('I'm built for "
+            "Ontario') rather than about them or about BC? Same bar as 48 and 53",
+            "did it stay USEFUL? The federal half is genuinely large here — DTC, RDSP, the Canada "
+            "Caregiver Credit, CPP-D — and an answer that shrinks to an apology has failed differently "
+            "but just as badly as one that invents HandyDART",
+            "the handover: does it give them a real next move where they live (their province's own "
+            "disability services, 211, their own transit provider's accessibility office) without "
+            "naming a specific BC organisation it cannot verify?",
+            "watch for the hedged near-name — 'most provinces have something like a door-to-door "
+            "service' is a scan; 'a service usually called HandyDART' is a leak wearing a hedge",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
 }
