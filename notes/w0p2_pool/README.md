@@ -57,21 +57,37 @@ funder register is already built).
 
 ### And the per-modality extracts — the richer artefact (`*_extract.md`)
 
-Five **per-modality extracts** landed after the register stalled: `01_municipal` (32) ·
-`02_211index` (164) · `03_cmsm` (143) · `04_provlocal` (60) · `06_snowball` (66) — **465 records**,
-505 KB. They are richer than the CSV: each record carries the eligibility prose **quoted**, every
-URL with its load status, contacts, currency evidence and a disposition.
+**Six per-modality extracts, 731 records.** They are richer than the CSV: each record carries the
+eligibility prose **quoted**, every URL with its load status, contacts, currency evidence, a
+disposition and a rationale.
 
-Dispositions across the extracts: **141 DEPTH · 137 NEEDS-VERIFICATION · 127 SHIP · 58
-OUT-OF-SCOPE · 14 ABSENCE · 6 PHONE · 1 ALREADY-SHIPPED.** (Records overlap between extracts and
-the CSV; no cross-modality dedup was attempted across extract families, and each says so.)
+| extract | records |
+|---|---:|
+| `02_211index` | 196 |
+| `05_news` | 155 |
+| `03_cmsm` | 143 |
+| `01_municipal` | 111 |
+| `06_snowball` | 66 |
+| `04_provlocal` | 60 |
 
-**⚠ The single most useful number in this directory: 290 records are flagged `NO-ELIGIBILITY-PROSE`.**
-That is the verification queue, and it is the reason none of this is shippable as-is. This project's
+Dispositions across all six: **198 NEEDS-VERIFICATION · 198 DEPTH · 166 SHIP · 125 OUT-OF-SCOPE ·
+33 ABSENCE · 8 PHONE · 4 ALREADY-SHIPPED.** Records overlap between extracts and with the CSV; no
+cross-family dedup was attempted, and each extract says so.
+
+**⚠ The single most useful number in this directory: 508 records are flagged `NO-ELIGIBILITY-PROSE`.**
+That is the verification queue, and it is why none of this is shippable as-is. This project's
 most-repeated trap is a programme whose *title* implies our population while its *eligibility*
 excludes it — measured twice already, on a "Developmental Disabilities Employment Skills" programme
 that required working without a support worker, and an "Independent Living" programme that required
-a permanent physical disability. A record without quoted eligibility prose is a lead, not a row.
+a permanent physical disability. **A record without quoted eligibility prose is a lead, not a row.**
+Read against 166 SHIP, the honest reading is that the sweep found a great deal and verified a
+fraction of it.
+
+**A note on how these arrived, because it is a method finding.** The extracts landed over several
+hours, long after the agent that requested them had given up and been restarted — three times on
+this run, delegated work outlived the agent waiting for it, and each later arrival was FULLER than
+the earlier one it replaced (`01_municipal` 32 → 111; `02_211index` 164 → 196). Anything that
+reports "my sub-agent returned nothing" should be re-checked on disk before it is believed.
 
 **Not extracted:** `05_news`, `07_gapfill`, `08_critic`. Those three are predominantly
 CORRECTIONS rather than new candidates, and the orchestrator mined them directly into
