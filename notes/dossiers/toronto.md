@@ -187,9 +187,12 @@ Not rows yet. Listed so the build session starts from evidence, not from a searc
 ## 6. What is NOT done, and why
 
 - **No new rows were built.** The session hit its monthly API spend limit during the build.
-- **The consolidated candidate register was not produced.** The assembling agent was interrupted
-  twice, then the spend limit ended it. **The full pool is committed instead**, so the register is
-  re-derivable — which is the property runbook v1.12 was written to guarantee.
+- **The consolidated candidate register is PARTIAL** — `notes/w0p2_pool/toronto_pool_PARTIAL.csv`,
+  **198 candidates** with proposed dispositions (60 SHIP · 53 NEEDS-VERIFICATION · 42 DEPTH ·
+  24 OUT-OF-SCOPE · 16 ABSENCE · 3 PHONE), of which **36 were found independently by two or more
+  modalities**. It covers modalities 01–04 only; **05 news, 06 snowball, 07 gapfill and 08 critic
+  are not folded in yet.** The full pool is committed alongside it, so the remainder is
+  re-derivable — which is the property runbook v1.12 exists to guarantee.
 - **No golden gate was run** — it is a paid stop point and needs owner approval and budget.
 - **Four categories have zero coverage across every file** and W1/W2 should assign them explicitly
   (critic §3.5): **Indigenous-specific services** (nothing on Native Child and Family Services,

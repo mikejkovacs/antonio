@@ -32,10 +32,26 @@ funder register is already built).
 
 - The `*_hunt.md` files are the hunt records — **every query and URL including the empty ones**.
   They are what makes an absence in this sweep different from a silence.
-- The candidates are inside the main files, structured per the shared brief. **The consolidated
-  register was NOT produced**: the assembling agent was interrupted twice and then the session hit
-  its monthly spend limit. That is a gap, and it is recorded rather than hidden — the pool is here
-  in full, so the register is re-derivable, which is the whole point of committing it.
+- The candidates are inside the main files, structured per the shared brief. A **PARTIAL
+  consolidated register** is committed as `toronto_pool_PARTIAL.csv` — **198 candidates** with
+  proposed dispositions. It is partial in a specific, checkable way: the assembling agent was
+  interrupted three times (twice by API limits, once by its own delegation) and got through
+  modalities **01 municipal · 02 211index · 03 cmsm · 04 provlocal** before stopping at the start
+  of 06 snowball. **05 news, 06 snowball, 07 gapfill and 08 critic are NOT represented in it** —
+  their candidates are in their own files and still need folding in.
+
+  | proposed disposition | n |
+  |---|---:|
+  | SHIP | 60 |
+  | NEEDS-VERIFICATION | 53 |
+  | DEPTH (enriches a row we already have) | 42 |
+  | OUT-OF-SCOPE (recorded with a reason, never silently dropped) | 24 |
+  | ABSENCE | 16 |
+  | PHONE | 3 |
+
+  **36 of the 198 were found independently by two or more modalities** — the `modality` column
+  keeps every finder that surfaced a candidate, because independent rediscovery is a confidence
+  signal and dedup is where it usually gets destroyed.
 - Nothing here has been curated for scope. Read `08_critic.md` first: it corrects several finder
   claims, including two that reverse a finder's own correction.
 
