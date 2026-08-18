@@ -55,6 +55,28 @@ funder register is already built).
 - Nothing here has been curated for scope. Read `08_critic.md` first: it corrects several finder
   claims, including two that reverse a finder's own correction.
 
+### And the per-modality extracts — the richer artefact (`*_extract.md`)
+
+Five **per-modality extracts** landed after the register stalled: `01_municipal` (32) ·
+`02_211index` (164) · `03_cmsm` (143) · `04_provlocal` (60) · `06_snowball` (66) — **465 records**,
+505 KB. They are richer than the CSV: each record carries the eligibility prose **quoted**, every
+URL with its load status, contacts, currency evidence and a disposition.
+
+Dispositions across the extracts: **141 DEPTH · 137 NEEDS-VERIFICATION · 127 SHIP · 58
+OUT-OF-SCOPE · 14 ABSENCE · 6 PHONE · 1 ALREADY-SHIPPED.** (Records overlap between extracts and
+the CSV; no cross-modality dedup was attempted across extract families, and each says so.)
+
+**⚠ The single most useful number in this directory: 290 records are flagged `NO-ELIGIBILITY-PROSE`.**
+That is the verification queue, and it is the reason none of this is shippable as-is. This project's
+most-repeated trap is a programme whose *title* implies our population while its *eligibility*
+excludes it — measured twice already, on a "Developmental Disabilities Employment Skills" programme
+that required working without a support worker, and an "Independent Living" programme that required
+a permanent physical disability. A record without quoted eligibility prose is a lead, not a row.
+
+**Not extracted:** `05_news`, `07_gapfill`, `08_critic`. Those three are predominantly
+CORRECTIONS rather than new candidates, and the orchestrator mined them directly into
+`00_orchestrator_corrections.md` and `notes/dossiers/toronto.md` §2.
+
 ## The critic's verdict
 
 **Converged on breadth: 0 evidence-complete new shippable rows, against a ≤2 threshold.** What the
