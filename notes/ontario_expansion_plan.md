@@ -1093,7 +1093,126 @@ this plan updated · **do NOT update the runbook yet** (decision 8 — it happen
 
 ---
 
-## SESSION W0 — Retro the six covered areas (runs after S1, before W1)
+## SESSION W0 — Retro the six covered areas ⏸ **PART 1 DONE + SHIPPED; PART 2 NOT STARTED (2026-08-17)**
+
+**Halton is COMPLETE and LIVE. The five research retros have NOT been run** — the owner stopped
+them so a measured grounding failure could be fixed first. W0 is therefore half-closed on purpose,
+and the second half is a clean paste of the block kept below.
+
+### What shipped (three deploys)
+
+| | |
+|---|---|
+| `d8a4e5c` | Step 0 — S1's two red assertions paid down; 4 grounding canaries (53–56); the 16-probe test that keeps them honest |
+| `2444039` | The symmetry audit stops taking `disposition=row` on trust |
+| `668dcf7` `e1be78d` | The Halton batch — 46 rows + 3 Halton scenarios |
+| `8a69029` `e510392` | E0d's pool recovered; runbook v1.12 |
+| `91ceb8e` | The province-wide funder register |
+| `6f7d3bc` `9b6291c` | The 12 recovered rows; slice budget raised; dossier §11 |
+| `0afd840` | **Halton gate PASSED — 0 regressions, 3 improvements. Shipped.** |
+| `10fce86` … `1e207a9` | The grounding arc: location-note clause · the measurement · the re-admission · the cue gate · **gate PASSED, 0 sustained regressions, 4 improvements. Shipped.** |
+
+**Halton: 25 local rows → 83.** Grid: 9 unbacked cells → 1 honest `phone-pending` (HARP).
+**Gate spend: $14.66 + $11.50 ≈ $26** across two gates, against a $20–30 forecast.
+
+### The five findings W1 and W2 inherit
+
+1. **⚠ A COMPLETED AREA IS ~3× AN INCOMPLETE ONE.** Halton went 19,127 → 54,216 tokens for
+   25 → 83 rows — 2.8× the tokens at a LOWER per-row cost (765 → 652). The 45K/50K slice band was
+   set in E0 when the deepest slice was 29,193 and **no area had been built to the bar**; it made
+   a finished area unshippable. Raised to **60K warn / 80K fail**, plus a new **served-prefix**
+   budget (core + that area's slice, warn 320K / fail 350K) because nothing had ever checked the
+   sum a family is actually served. Declared a REASONED raise: what it protects is whether the
+   model can still USE a slice that size, and only a gate answers that. Halton's gate is the
+   first evidence and it was clean.
+2. **⚠ VERIFICATION IS NOT A FORMALITY — it refuted about a quarter of a curated backlog.** The
+   block said Halton was "a shipping job, nothing new needs finding". True of the finding, false
+   of the facts. Eight claims would have shipped as errors, including **Project Lifesaver**
+   (verified ABSENT across four independent checks — it would have sent wandering-risk families
+   to a dead programme) and **Rolling Horse's Buddy Bike** (same pattern). Two prior sweeps'
+   corrections were themselves wrong: E0d's critic said COAST "is not an emergency service" — that
+   disclaimer belongs to the Mobile Team; the phone line IS answered 24/7. **Budget verification
+   as work, not as a checkbox, and expect ~25% of any backlog to move.**
+3. **⚠ COMMIT THE POOL, NOT THE SCORECARD.** E0d published "102 adjudicated-shippable finds" and
+   committed its scorecard but not its 247 candidates or the four judges' verdicts. W0 could
+   itemise ~65 and reported the rest lost. They were recovered ONLY because that session's
+   scratchpad survived on an uncleaned machine. Now committed at `notes/e0d_pool/`; runbook v1.12
+   makes it a Definition-of-Done item. **A measurement you cannot re-derive is a number, not
+   evidence.** Also: a REAL-AND-SHIPPABLE adjudication is not a shipping decision — the judges'
+   own column reads `no-judged-from-description`, and of the 23 uncovered finds only 14 were worth
+   building and only 12 survived verification.
+4. **⚠ AN ASSERTION THAT GOES QUIET LOOKS EXACTLY LIKE ONE THAT PASSES.** A splice while editing
+   scenario 51 silently deleted assertions 53–59 — four canaries and three Halton scenarios. They
+   graded HUMAN-ONLY and the first diff read clean on them *because* they were empty. Caught only
+   by a probe file that happened to reference them. **Recommend a harness guard before W1: assert
+   that every scenario carrying a `must_include` still produces a machine verdict.**
+5. **⚠ FOUR TIMES NOW, an assertion has graded PHRASING when it meant BEHAVIOUR** (#38 in E0/E0b,
+   #51 in S1, then #55 and #46 in W0 — the last two mine). The mitigation that works is the paired
+   negative probe, not a looser pattern: every widening in W0 is paired with a hand-written answer
+   that must still fail. `scripts/test_grounding_assertion_negatives.py`, 16 probes, runs inside
+   `regenerate_artifacts.sh`.
+
+### The grounding arc — what was actually wrong, and it was not the model
+
+W0 measured the leak S1 flagged as an open question. **Prompt v0.9.4 was never the fix S1 believed
+it was**: on test 51's own scenario, measured at n=10, the model named a Peel local programme in
+**4 of 10** samples. The mechanism was legible — the leak tracked whether a prohibition reached
+that turn — and the first two fixes attacked the symptom:
+
+- the fuzzy/ambiguous **location notes named a place and never forbade naming its programmes**
+  (fixed, measured 4/6 → 2/12 on test 52);
+- the remaining case had **no note at all**.
+
+**The owner rejected the framing and was right.** Identifying where someone lives is not a hard
+problem: reference the name against a list; no conflict means we know; a conflict means we ask.
+The actual bug was that **S1's prune deleted 187 names on a rule about 1970s municipal
+incorporation**, and then we told the model the place and hid the data. `Bramalea → Brampton →
+peel` had been sitting in a committed fixture the whole time, and "Wichurch Stoufville" scored
+0.857 against Whitchurch-Stouffville with the runner-up at 0.40 — certain to any human — while a
+0.92 absolute bar refused to attach.
+
+**LOCKED DECISION 4 (2026-08-14) IS REVERSED (owner, 2026-08-17).** Measured price of the
+reversal: of 184 unique tokens, **178 resolve to exactly one area**; two clash and route to the
+ask; three are ordinary words; one was already reachable. New `everyday_names` column, kept
+separate from `former_municipalities` because collapsing them is what deleted Bramalea. The attach
+rule is now **the GAP, not the score** — an absolute threshold cannot express "no conflict".
+
+**And the second correction matters as much as the first.** My first pass DELETED the 17 names
+that are ordinary words (Maple, Rugby, Scott, Sharon…). The owner rejected that on sight: a person
+does not say "maple" about a place by accident. The real bug was older and wider — `tokensInText`
+scanned the whole string with **no positional check at all**, while S1's `PLACE_CUES` had existed
+for the fuzzy path since day one. Risky bare names are now **cue-gated, not dropped**: "I live in
+Maple" reaches York, "we tapped the maple trees" reaches nothing. 38 names recovered, including
+the uncovered-township names S1 had dropped for the same wrong reason.
+
+### What is left, honestly
+
+- **The five research retros (Toronto · Hamilton · Peel · York · Simcoe) are NOT started.** The
+  block below is unchanged and pastes clean. The circuit breaker on Toronto still applies.
+- **Scenario 60 is RED on its first sample** — "The Beaches puts you in Toronto" then names
+  Wheel-Trans. Its preferred remedy is the same lever as the re-admission (add the name), which
+  means the residual shrinks as the list grows — and a true grounding canary needs an exemplar
+  **data cannot fix**. Find one before trusting the canary.
+- **Scenario 54 fails in both arms** on the performative-honest tic. Known F8 residual.
+- **14 recovered Halton candidates are verified and unbuilt** (dossier §11b), deferred to the
+  second deploy.
+- **Test 37's char cap decided** at 16 samples: retired to human review with a 6000 runaway guard.
+- **The live grounding probe on a real conversation was not run.** It belongs with the second
+  deploy.
+
+---
+
+## SESSION W0 — the block, for the five research retros (PART 2, unrun)
+
+> **⚠ PASTE THIS, BUT SKIP STEP 0 AND THE HALTON SECTION — both are DONE and SHIPPED.** What
+> remains is the five research retros and the second deploy. Also already done and NOT to be
+> repeated: the symmetry-audit fix, the province-wide funder register, and runbook v1.11/v1.12.
+> Inherit from Part 1: the raised slice budget (60K warn / 80K fail, plus the served-prefix
+> budget), the 16-probe grounding-assertion test, and the five findings above. **Toronto's
+> circuit breaker still applies** — measure its cost against the assumed 40–50%-of-an-area and
+> PAUSE if it runs >2×.
+
+
 
 *Paste from here. Nothing to edit.*
 
@@ -1456,7 +1575,7 @@ file tracks only session status:
 | E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | ✅ **DONE 2026-08-13 — VIABLE, second sample required before adoption.** Known rows **25/25**; adjudicated shippable novel finds **102 vs 36 = 2.83×** at **0.57× the tool calls** (5.0× per call). One regression: alias tokens 11/28, diagnosed as brief-fit. **Per-modality table revises E0c's calibration** — municipal sites 18/18, 211 index 31 shippable, snowball high-volume/32%-precision, funding aggregators 4-of-33. Critic could not run (Fable 529 ×4) → Opus substitute, excluded from both yields; **no convergence evidence this run.** $0 golden. Record: `notes/e0d_results.md` |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | **S1 — the municipality spine + the ask** | ✅ **DONE 2026-08-17 — SHIPPED + LIVE.** Spine 34→414 rows at zero served cost · aliases 233→46 · `york` resolved (1.17M) · served-beats-unserved · ask plumbed + fuzzy with guards (59 parity fixtures) · **0 live locale tokens lost across the remaining arc.** Two gates, zero sustained regressions, $14.66. Bought the Bramalea grounding finding → prompt v0.9.4 + reachability check. Two assertions deliberately red → W0 step 0 |
-| **W0 — retro the six covered areas** | **NEXT — paste verbatim.** **Halton = ship ~105 finds (no new research); Toronto/Hamilton/Peel/York/Simcoe = research.** Fixes the symmetry audit's row-exists check. This is where every current user is |
+| **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$26. Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 (Toronto · Hamilton · Peel · York · Simcoe) NOT STARTED** |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | READY after W0 — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
 | **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
