@@ -67,3 +67,12 @@ family could be hurt by us guessing at, and it is deliberately unpublished in ei
 
 | Area | Row | Missing fact | Answer | Answered | Commit |
 |---|---|---|---|---|---|
+
+## Toronto — W0 Part 2 (2026-08-18)
+| # | Fact needed | Why phone, not search | Number |
+|---|---|---|---|
+| T1 | Front or Side Door Garbage Collection — the published eligibility wording and the physician-signed form route | The City's own KB id that every finder carried renders a DIFFERENT article ("Report Missed Waste Collection", mod. 2026-07-13); the physician-signature wording exists only on a dead third-party site and a 2012-era PDF. The programme is real — the City's disability index lists it — but its eligibility block is below the six-test bar | 311 (416-392-CITY from outside Toronto) |
+| T2 | Adult Day Programs (City-run, in three long-term care homes) — is there a minimum age? Can an under-65 adult with an acquired brain injury or early-onset dementia be admitted? | The page publishes no minimum age and is written in seniors framing, while the City lists it under services for people with disabilities. This decides whether it is a row for our population at all | Bendale Acres 416-397-7020 · Cummer Lodge 416-392-9502 · Kipling Acres 416-392-2299 |
+| T3 | Salvation Army Broadview Village — is the OPSEU strike still on, and what is actually running? | The org's own service-status channel last published 2023-03-01, so its silence proves nothing in either direction. A family relying on residential or day supports cannot act on a web check | 416-425-1052 |
+| T4 | Community Access Learning Centre — the real address, catchment, and whether the $120/day adult-day-programme fee is theirs at all | CALC's own site publishes no price, no street address and no catchment; the identical $120/day figure IS published by SAAAC for a comparable Scarborough programme. Not shippable on a directory record alone | 416-745-9633 / 905-265-9633 |
+| T5 | Community Living Toronto — where did the Lawson (1710-1712 Ellesmere Rd) programmes relocate to? | The site says "Lawson was vacated in October 2025" and that a relocation plan was "communicated" to affected families — never published. Any stored Ellesmere address is dead | 416-968-0650 |
