@@ -3,10 +3,12 @@
 measure_context_tokens.py — the EXACT size of the served artifacts, in real tokens.
 
 The size budgets in `validate_data.py` are absolute real-token numbers (core warn 280K /
-fail 300K; slice warn 45K / fail 50K) because ratios go blind at scale: at 47 areas the
-compact artifact is ~1.18M tokens, so the old 8%-of-compact slice warn would sit at ~94K —
-a slice could breach its 50K architecture trigger and never warn
-(`notes/spec_ontario_expansion_prereqs.md` §4, R3).
+fail 300K; slice warn 60K / fail 80K — raised from 45K/50K in W0, 2026-08-17, on the first
+measurement of a completed area; served prefix core+slice warn 320K / fail 350K) because
+ratios go blind at scale: at 47 areas the compact artifact is ~1.18M tokens, so the old
+8%-of-compact slice warn would sit at ~94K — a slice could breach its architecture trigger
+and never warn (`notes/spec_ontario_expansion_prereqs.md` §4, R3). `validate_data.py` is
+canonical for the budget numbers; keep this file's constants in sync with it.
 
 That only works if "tokens" means real tokens. chars/4 understates these artifacts by ~54%
 (memory `golden-run-cost-forecasting`), so this script asks the model's own tokenizer via the
@@ -87,21 +89,37 @@ def main():
         sys.stderr.write("No ANTHROPIC_API_KEY — falling back to the calibrated estimate.\n")
     mode = "EXACT (count_tokens)" if count else "ESTIMATED (calibrated factors)"
 
+    def verdict_for(n, warn, fail):
+        if warn is None:
+            return "— (not budgeted; it is the golden suite's full-context arm)"
+        if n > fail:
+            return f"FAIL (>{fail:,})"
+        if n > warn:
+            return f"WARN (>{warn:,})"
+        return f"ok ({100.0 * n / fail:.0f}% of the {fail:,} trigger)"
+
     print(f"CONTEXT SIZE — {mode}, {'built artifacts' if args.built else 'rebuilt from data/'}")
     print(f"{'artifact':<22}{'chars':>10}{'tokens':>10}{'tok/char':>10}  budget")
+    core_tokens = None
+    slice_tokens = {}
+    # Budgets mirror validate_data.py (canonical): slice band raised 45K/50K → 60K/80K in W0.
     for label, kind, text in artifacts(args.built):
         n = count(text) if count else bac.real_tokens(text, kind)
         warn, fail = ((280_000, 300_000) if kind == "core"
-                      else (45_000, 50_000) if kind == "slice" else (None, None))
-        if warn is None:
-            verdict = "— (not budgeted; it is the golden suite's full-context arm)"
-        elif n > fail:
-            verdict = f"FAIL (>{fail:,})"
-        elif n > warn:
-            verdict = f"WARN (>{warn:,})"
-        else:
-            verdict = f"ok ({100.0 * n / fail:.0f}% of the {fail:,} trigger)"
-        print(f"{label:<22}{len(text):>10,}{n:>10,}{n / len(text):>10.5f}  {verdict}")
+                      else (60_000, 80_000) if kind == "slice" else (None, None))
+        if kind == "core":
+            core_tokens = n
+        elif kind == "slice":
+            slice_tokens[label.removeprefix("slice ")] = n
+        print(f"{label:<22}{len(text):>10,}{n:>10,}{n / len(text):>10.5f}  {verdict_for(n, warn, fail)}")
+
+    # The served prefix (core + that area's slice) is what a family is actually served; nothing
+    # checked the sum until W0 added this budget alongside the slice raise.
+    if core_tokens is not None and slice_tokens:
+        print(f"\nSERVED PREFIX (core + slice) — warn 320,000 / fail 350,000")
+        for slug, n in sorted(slice_tokens.items(), key=lambda kv: -kv[1]):
+            total = core_tokens + n
+            print(f"{'prefix ' + slug:<22}{'':>10}{total:>10,}{'':>10}  {verdict_for(total, 320_000, 350_000)}")
     return 0
 
 

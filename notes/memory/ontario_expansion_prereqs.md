@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 all DONE and LIVE; S1 shipped the province-wide municipality spine and MEASURED zero live locale tokens lost across the whole remaining arc. Next: W0 (retro the six covered) then W1. Plan: notes/ontario_expansion_plan.md."
+description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 DONE; W0 Part 1 DONE + SHIPPED 2026-08-17 (Halton 25→83 rows; locked decision 4 REVERSED — everyday names re-admitted, cue-gated, gap-based attach; slice budget 60K/80K + served-prefix 320K/350K). Next: W0 Part 2 (five research retros) then W1. Plan: notes/ontario_expansion_plan.md."
 metadata:
   node_type: memory
   type: project
@@ -232,6 +232,10 @@ that were never aliases ("the Beaches") and for all 380 uncovered municipalities
 grounding rule 7's two enumerations now lead with `program` (a program was on neither list — the
 model went through the hole, not around the rule), plus a **fifth pre-send scan** in the proven
 scan-and-delete shape. ⚠ **Measured on ONE scenario** — treat as unsettled.
+**⚠ SUPERSEDED BY W0 (2026-08-17): the "unsettled" flag was right.** W0 measured v0.9.4 leaking
+4/10 on the same scenario; the owner reversed decision 4 and the names came back as DATA (see the
+W0 section below). The grounding scans stay, but the durable fix was giving the model the data,
+not prohibiting recall of what we hid.
 
 **Relief-valve stopping rule = a query, not a judgement.** `check_reachability()` fails the matcher
 build if a covered municipality is unreachable, or reachable only by a qualified form without a
@@ -239,3 +243,35 @@ declared reason. Today {King, Tiny, Tay, Essa}. **Trips on Ajax at W1.**
 
 **Gate spend $14.66 vs a $10–13 estimate** — the overrun was discovery. The plan's ~$10/wave
 assumes a wave finds nothing real.
+
+
+## SESSION W0 Part 1 ✅ DONE + SHIPPED 2026-08-17 (Part 2 — five research retros — NOT started)
+
+**Halton complete and live: 25 → 83 local rows; grid 9 unbacked cells → 1 honest phone-pending
+(HARP). Two gates, 0 sustained regressions, ≈$19–20** (corrected 2026-08-18 from banked token
+stamps; an earlier "$26" record transposed S1's gate total).
+
+**LOCKED DECISION 4 IS REVERSED (owner, 2026-08-17).** W0 measured that prompt v0.9.4 never closed
+the Bramalea leak (4/10 on its own scenario). The real bug: S1 pruned 187 names on a fact about
+municipal incorporation, then told the model the place and hid the data. Fix is DATA: a new
+`everyday_names` crosswalk column (180 names; 178/184 tokens resolve to exactly one area), fuzzy
+attach decided by the GAP not an absolute score, risky bare names (Maple, Rugby, Scott…)
+**cue-gated, not dropped** — `tokensInText` had no positional check while `PLACE_CUES` existed for
+fuzzy since day one. `former_municipalities` keeps the incorporation rule; the columns stay
+separate so the rule is not corrupted.
+
+**Slice budget raised 45K/50K → 60K/80K + a new served-prefix (core+slice) budget 320K/350K** — a
+completed area is ~3× an incomplete one (Halton 19,127 → 54,216 tok at LOWER per-row cost). A
+REASONED raise, not measured-safe; Niagara (12 municipalities) is the real test. Constants in
+`validate_data.py` (canonical) and `measure_context_tokens.py` (now also prints the served prefix).
+
+**W1/W2 inherit:** budget verification as work (~25% of a curated backlog moved; two defunct
+programmes caught incl. Project Lifesaver) · commit the POOL not the scorecard (`notes/e0d_pool/`,
+runbook v1.12) · a quiet assertion looks like a passing one (splice deleted 7 scenarios; gate diff
+read clean — harness guard still TODO) · phrasing-vs-behaviour assertions ×4 → paired negative
+probes (`scripts/test_grounding_assertion_negatives.py`, 16 probes) · the province-wide funder
+register (`notes/provincial_funder_register.md`) — reuse, never re-sweep aggregators · the
+re-admission gate bundled THREE changes as a declared one-time exception to one-change-per-arm
+(ruling in the plan's W0 DONE record; not precedent) · the permanent grounding canary must be an
+OUT-OF-PROVINCE real city (data can never fix it; an invented town has no training knowledge to
+leak) — add in Part 2 alongside scenario 60.

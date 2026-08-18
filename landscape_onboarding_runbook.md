@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.9 (2026-08-12 — E0c: the blind Halton validation. **Measured row recovery 100% (25/25).** Three modalities added to Phase B, the stopping rule tightened, and the fetch-only false absence made a named failure mode)
+**Version:** 1.12 (2026-08-17 — W0: two Definition-of-Done items added — the candidate pool is committed, not just the scorecard, and a `row` disposition must name row ids that exist and classify into that area. Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -87,9 +87,10 @@
   slice-only** — the three derived-count sites left core, so its gate narrows structurally, like a field edit.
   Onboarding a NEW area still rewrites core (the area list cannot leave — a family with no slice has only that
   enumeration to answer "do you cover Ottawa?") and still needs a full gate. (3) **Size warns became absolute
-  real-token budgets** — core warn 280K / fail 300K, slice warn 45K / fail 50K — because the old
+  real-token budgets** — core warn 280K / fail 300K, slice warn 45K / fail 50K *(the slice band was later
+  raised to 60K/80K in W0 — §4A point 3 is current)* — because the old
   share-of-corpus ratios go blind exactly at scale: at 47 areas an 8%-of-compact slice warn sits near 94K, so
-  a slice could pass its 50K architecture trigger in silence. Report core tokens and the deepest slice in
+  a slice could pass its architecture trigger in silence. Report core tokens and the deepest slice in
   every wave's tracker row.
 - **v1.5 (2026-08-11)** — **sharding fast-follow.** The sharded context shipped live 2026-08-11
   (`notes/retrieval_design.md` §10) and its classification rules are enforced by the pre-commit hook + CI, so
@@ -661,11 +662,13 @@ a reason); `audit_coverage_symmetry.py --strict` exits clean; the grid is attach
    if the only name a community actually uses has been dropped, that is a finding for the parameter block, not
    a shrug.
 4. **Confirm the numbers.** The validator's size report is in **absolute real tokens** against absolute
-   budgets (core warn 280K / fail 300K; slice warn 45K / fail 50K — §4A point 3). It warns or fails as core
+   budgets (core warn 280K / fail 300K; slice warn 60K / fail 80K; served prefix core+slice warn 320K /
+   fail 350K — §4A point 3). It warns or fails as core
    or a slice approaches the thresholds that would reopen agentic or per-query retrieval
    (`notes/retrieval_design.md` §8). Check the new slice landed in range, that core still has headroom, and
-   that the **duplication manifest** (Phase B) lists the area set you meant. Put core tokens and the deepest
-   slice in the wave tracker row. `scripts/measure_context_tokens.py` for the exact API count.
+   that the **duplication manifest** (Phase B) lists the area set you meant. Put core tokens, the deepest
+   slice AND the deepest served prefix in the wave tracker row. `scripts/measure_context_tokens.py` for the
+   exact API count (it now reports the served prefix per area too).
 5. **Decide the per-area routing narrative.** The *derived* lead-in — service-manager, municipality list, and
    the "the Region of Peel, which Mississauga is part of" bridge — is generated per slice by
    `build_alpha_context._area_lead_in()`, so a new area gets it **for free** (this is what the old

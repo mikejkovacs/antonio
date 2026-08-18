@@ -18,6 +18,9 @@ could be fixed first — and fixing it properly turned into the most consequenti
 session, including the reversal of a locked owner decision.
 
 **Spend:** ~$26 across two paid gates, against a $20–30 forecast.
+*(CORRECTED on review, 2026-08-18: the banked token stamps support ≈ $19–20 — ≈$3.50 Halton narrow
+gate + ≈$1.95 leak-measurement runs + ≈$13.70 re-admission full gate. The "$14.66" first-gate figure
+transposed S1's total and inverted the split. The plan's W0 record carries the corrected numbers.)*
 
 ---
 
@@ -136,6 +139,8 @@ the same wrong reason.
    re-admission, against the one-change-per-arm rule. Reasoning: the clause already had its own
    measurement (4/6 → 2/12), and the two interact because the clause only fires when no slice
    attaches. A reviewer should decide whether that was a legitimate exception.
+   *(REVIEWED 2026-08-18: the bundle was actually THREE changes — the cue gate rode too. Ruled a
+   legitimate one-time exception, not precedent; ruling and reasoning in the plan's W0 DONE record.)*
 4. **A signal not dismissed:** the treatment arm ran longer than control on all 5 samples of
    test 37 (median 3973 vs 3863). Consistent with the re-admission giving the model more grounded
    local material — but n=5 per arm is not attributable.
