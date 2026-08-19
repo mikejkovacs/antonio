@@ -1,5 +1,51 @@
 # Hamilton — corrections to EXISTING carried rows (evidence attached; data/ NOT edited)
 
+> # ⚠⚠ READ THIS BEFORE ACTING ON ANYTHING BELOW
+>
+> **This file was written without reading the rows it claims to correct**, and the adversarial
+> critic caught it. `data/programs.csv` was on disk the whole time; I characterised our rows from
+> the area inventory's one-line summaries instead of from the rows themselves. I then opened the
+> file by quoting the Toronto rule that a third of flagged corrections are wrong, and committed
+> exactly that failure. **I have since verified the critic's findings against `data/programs.csv`
+> directly, and the critic is right on every disputed point.**
+>
+> **Five headline claims below are REFUTED — do not act on them: C1 · C2 · C3 · C4 · C6 · C8.**
+> Each now carries an inline `⚠ REFUTED` block with what the row actually says. **C11 and C12 were
+> already self-declared as DEPTH, not corrections.** So 6–8 of 15 do not stand as corrections —
+> the Toronto base rate, reproduced almost exactly, in a file that warned about it.
+>
+> **The one that would have done real damage is C6.** It says our dental row is "single-clinic" and
+> incomplete. The row actually reads *"3 clinics (Downtown / Mountain / East End)"*, and the City's
+> live page lists **two** — Mountain and Downtown, no East End. A builder acting on C6 as written
+> would have added sites to a row that needs one **removed**, and left a family being sent to a
+> clinic that is not there. **The correction ran in the opposite direction to the truth.**
+>
+> ### The rule this produces, and it should go in the runbook
+> **A correction may not be filed against a carried row without quoting that row's current value.**
+> This file already required quoting the *source*; it must equally require quoting *us*. A
+> correction is a claim about a difference, and you cannot evidence a difference from one side.
+>
+> ### What survived, and it is worth more than what did not
+> - **C14 (Ontario Health atHome phone) — CONFIRMED by the critic against the data.** The carried
+>   `1-866-790-4642` is the patient-relations line; intake is `1-833-515-1234`. Still the
+>   highest-severity single-field error in the sweep, precisely because the wrong number is live and
+>   no automated check will ever flag it.
+> - **C13 (United Way merged, did not dissolve) — stands**, and is wave-wide.
+> - **C15 (ASCY's three programmes have three different catchments) — stands.**
+> - The **new** material in C3 is real even though its framing was wrong: Hamilton Housing Help
+>   Centre and Hamilton Regional Indian Centre are absent from `local_resources.csv` and are two
+>   genuine new org rows, and the $3,000–$7,000 per-24-month maxima are new (our row currently says
+>   the figure is "not a stable public figure", which is now wrong).
+> - Two **new** corrections the critic surfaced that nobody had: the City publishes **two different
+>   live LIM tables** (Special Supports $31,317 vs Fare Assist $30,255 for a 1-person household),
+>   and our property-tax row carries a **$200 application fee** that the browser pass never saw —
+>   so either the fee is gone and OUR row is wrong, or the browser read missed an accordion.
+>   **Do not ship either figure until it is settled.**
+>
+> Full detail: `09_critic.md` §1 (K1–K9) and §S1.
+
+---
+
 Rule from the Toronto run: **expect roughly a third of flagged "corrections" to be wrong** — a
 finder's correction can be a correction to the world, not to us. Each item below therefore states
 what we appear to carry, what the source says, and **how confident I am that it applies to US**.
@@ -8,11 +54,23 @@ Nothing here has been applied to `data/`.
 Standing facts that pre-empt several likely false corrections:
 - OW rates are frozen; old dated directives are current until a figure is shown otherwise.
 - Labour disruption / strikes never hedge a row. Dissolutions and renames do get recorded.
-- United Way Halton & Hamilton dissolved 2026-04-01.
+- ⚠ **"United Way Halton & Hamilton dissolved 2026-04-01" is FALSE — see C13. It MERGED into
+  United Way Golden Horseshoe.** Left in place, struck through, because the false version was
+  pasted into every finder's task in every area of this wave.
 
 ---
 
 ## C1. `prog_hamilton_special_supports` — the row is almost certainly ONE programme where the source has THREE streams
+
+> **⚠ REFUTED as a correction (critic K3), verified by me against `data/programs.csv`.** The row
+> already carries all three doors — *"OW/ODSP recipients auto-qualify; otherwise income below the
+> LIM"* — plus 18+ and the exclusions. The three-stream structure is **our current state**, not a
+> gap. **The real, unnoticed issue is a figure conflict**: our row reads a 1-person LIM of
+> **~$30,255** (site, 2026-06-02) and the Special Supports page now reads **$31,317** (2026-08-12),
+> while the Fare Assist page **still** reads $30,255 today. **Two live hamilton.ca pages publish
+> different LIM tables.** Ship instruction: store each programme's table against its own page and
+> date; **never synchronise a single "Hamilton LIM".** The itemised benefit menu below remains
+> genuine DEPTH.
 **Source:** hamilton.ca Special Supports Program, **date modified 2026-08-12**, read in a browser
 (the item lists sit in collapsed accordions: `article.innerText` 2,199 chars vs `innerHTML` 32,246).
 **What the source says:** three eligibility routes — OW recipients · ODSP recipients · **low-income
@@ -29,6 +87,13 @@ self-employed · residents of homes for special care, hospital, chronic or long-
 lists are DEPTH, not a correction. Full detail in `00_browser_orchestrator.md` §B2.
 
 ## C2. `prog_hamilton_property_tax_deferral` — TWO programmes, not one
+
+> **⚠ REFUTED as a correction (critic K2), verified against `data/programs.csv`.** The row already
+> says *"Two deferral streams (annual increase, no interest; or full tax, with interest + $200 fee
+> + annual renewal)"* and already carries **$44,568** and **4.45% in 2026**. **Reverse finding: the
+> row carries a $200 application fee and an annual renewal fee that my browser read never
+> surfaced.** Either the fee was dropped — in which case **our** row needs the edit — or the browser
+> pass missed an accordion. **Do not ship either version until the fee is settled.**
 **Source:** hamilton.ca Tax Assistance Programs, read in a browser.
 **Deferral of tax INCREASE** — interest-free while eligible. **FULL deferral of tax** — subject to
 interest, **2026 rate 4.45%**. Both: 65+ **OR** ODSP / GIS-disability / CPP-Disability; combined
@@ -42,6 +107,18 @@ deadline. **MEDIUM** that our row is currently wrong rather than merely thin —
 should diff before editing.
 
 ## C3. `prog_hamilton_housing_emergency_fund` — ⚠ the ODSP route is NOT the City, and the Indigenous route is HRIC
+
+> **⚠ REFUTED as a routing correction (critic K1), verified against `data/programs.csv`.** I called
+> this "the single most consequential correction found so far". It is not a correction at all: the
+> row's notes already read *"Intake: low-income & ODSP → Hamilton Housing Help Centre (119 Main St
+> E, 905-526-8100); OW → OW office; Indigenous applicants → Hamilton Regional Indian Centre."*
+> **The three-door split, the address and the phone are all already carried.** My severity framing
+> would have misallocated build attention — invert it before the build reads it.
+> **What IS genuinely new and does stand:** (i) Hamilton Housing Help Centre and Hamilton Regional
+> Indian Centre as standalone `loc_` rows — both absent from `local_resources.csv`; (ii) the
+> published per-household maxima **$3,000–$7,000 per 24 months**, against a row that currently says
+> the figure is "not a stable public figure"; (iii) HRIC's own programmes. That is **two new org
+> rows plus depth**, not a mis-routing fix.
 **Source:** hamilton.ca Housing Emergency Fund page, read in a browser.
 Verbatim: "**The Housing Emergency Fund has replaced the Housing Stability Benefit and Rent Ready
 programs.**" Three published intake channels:
@@ -60,6 +137,17 @@ just a correction.
 Do not publish a year we cannot pin.
 
 ## C4. `prog_hamilton_home_management` — likely mis-slotted as `homemaking_support`
+
+> **⚠ REFUTED (critic K6), verified against `data/programs.csv`.** The row is **not** mis-slotted —
+> it already says *"Short-term in-home life-skills coaching… The capacity-to-perform-independently
+> requirement limits fit for severe DD (kept in scope for milder cases / independent-living
+> transitions, with the limitation flagged in `diagnosis_gate_notes`)."* The distinction I "found"
+> was already modelled, and modelled more carefully than I stated it.
+> **And my suggestion that `homemaking_support` may therefore be an absence is contradicted by this
+> sweep's own pool:** `02_211index_extract.md` #11 carries **AbleLiving Services Hamilton —
+> Homemaking Program**, and VON's home-support lines sit beside it. The cell has a positive answer;
+> I looked at one programme instead of sideways at the pool. The lower income table below is still
+> genuine DEPTH.
 **Source:** hamilton.ca Home Management Program, **date modified 2026-03-18**.
 Verbatim: "It is a **short-term life skills program that works with people who have the capacity and
 ability to perform the tasks independently**." It teaches budgeting, routines, system navigation,
@@ -88,6 +176,14 @@ disability alone is not obviously covered, and the "no other adult physically ab
 most two-adult households.
 
 ## C6. `prog_hamilton_adult_dental_clinic` — TWO clinic sites, and the eligibility is defined by exclusion from Special Supports
+
+> **⚠ REFUTED, AND IT POINTED THE WRONG WAY (critic K4) — the most damaging item in this file.**
+> I wrote "MEDIUM-HIGH that our **single-clinic** row is incomplete". The row is not single-clinic:
+> it reads **"3 clinics (Downtown / Mountain / East End)"**. The City's live page lists **two** —
+> Mountain and Downtown. **So the edit is to REMOVE the East End site, not to add sites.** A builder
+> acting on C6 as written would have left a family being sent to a clinic that is not there.
+> This is also a live instance of the `uwhh` failure shape: the third-party records our row cites
+> (Red Book / healthline) still carry a site the responsible body's own current page has dropped.
 **Source:** hamilton.ca Adult & Senior's Dental Health + Emergency Dental Services (mod 2026-04-23).
 Verbatim: "For low-income adults **who do not receive coverage through Special Supports** and who do
 not have dental insurance, the Public Health Services Dental Clinics provide free dental services…"
@@ -114,6 +210,12 @@ Both via the Housing Loans Officer, **905-546-2424 ext. 2758**.
 property-value ceilings ($300K vs $330K) are the kind of detail that decides an application.
 
 ## C8. `prog_hamilton_ats_darts` and `prog_hamilton_taxi_scrip` — DEPTH, and one likely misconception to correct
+
+> **⚠ REFUTED as a correction (critic K5), verified against `data/programs.csv`.** The row already
+> carries the case-by-case, not-diagnosis-not-income rule, the 14-calendar-day decision window, the
+> professional list and the ATS-determines / DARTS-operates split. **DEPTH only.** Note the row also
+> carries a phone this sweep never surfaced — **905-529-1212, press 1 for ATS Customer Service** —
+> which is a small argument for reading the row before hunting the source.
 **Source:** hamilton.ca ATS Eligibility & Registration + Taxi Scrip Program.
 Verbatim: "**Eligibility for ATS is considered on a case-by-case basis. It is not based on a
 particular disability or income level.**" ATS (the City) determines eligibility; **DARTS is the
