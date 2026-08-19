@@ -4,7 +4,7 @@
 This dossier is written to be read cold. Where it stops, it says so.
 
 Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
-Register: `notes/w0p2_pool/peel/peel_pool.csv` — **250 candidates**, built by
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **250 candidates** (header byte-identical to `toronto_pool_PARTIAL.csv`; ids sequential P001–P250), built by
 `notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
 rule is a judgement, not a detail.
 
@@ -17,7 +17,7 @@ rule is a judgement, not a detail.
 | Modalities run | **6 measured + gap-fill + adversarial critic** |
 | Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
 | Candidates surfaced | **250 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
-| Proposed dispositions | 121 SHIP · 58 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 18 DEPTH · 7 PHONE · 2 ALREADY-SHIPPED |
+| Proposed dispositions | 121 SHIP · 57 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 17 DEPTH · 9 PHONE · 2 ALREADY-SHIPPED |
 | ⚠ Verification queue | **79 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
 | Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
 | New rows built | **0** — this was a sweep, not a build |
