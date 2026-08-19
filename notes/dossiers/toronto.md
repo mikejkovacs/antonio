@@ -263,7 +263,10 @@ monthly spend limit; its partial file is committed):
 - The provider cluster: ARCH, Cota, WoodGreen, JVS, SAAAC, Strides, Bob Rumball, CILT (+ the
   Direct Funding program question), Canadian Helen Keller Centre, Variety Village, PACE.
 - The DSO 2021 list's 23-agency liveness triage and the 4 uncarried DSO respite agencies.
-- The three Every Child Belongs delivering agencies not carried.
+- The three specialized child-care settings not carried (Centennial · Silver Creek · Yes I Can —
+  CORRECTED 2026-08-19: they are Specialized Child Care Programs, not ECB deliverers; the City
+  publishes no ECB deliverer list, and the per-centre registry page names each centre's assigned
+  ECB consultant with a direct phone).
 - The SickKids and CAMH family-resource guides (3-for-3 shippable rate on Bloorview's guide makes
   these the highest-yield remaining Toronto surface).
 
