@@ -15,7 +15,16 @@ Written on tool call 3 and re-saved throughout. **LIVE — updated as the run pr
   CORE behavioural program only**. Extend, do not duplicate. See §A3.
   ⚠ **Both are at "full capacity and temporarily pausing new referrals"** — an allocated-benefit fact
   that belongs in the row, not a reason to drop it.
-- **axis 4 (local DTC / RDSP application help with a disability hook): IN PROGRESS**
+- **axis 4 (local DTC / RDSP application help with a disability hook): SPOT-CHECKED — finder 09's
+  local-layer VERIFIED ABSENCE is REFUTED IN PART, by one find.** **Deaf Services Canada (formerly
+  Silent Voice Canada Inc)** runs a *"free Tax Clinic every spring for low income families"* inside its
+  **Deaf Adult Services** stream, in an **ASL environment**, with *"Greater Toronto Area - including
+  Peel Region ; Peel Region"* as its stated catchment. 09's line was *"no Peel CVITP host, legal clinic
+  or **DS agency** advertises a disability stream"* — **a Deaf-serving agency running a tax clinic in
+  ASL is a disability stream**; the accommodation IS the hook, even though the clinic's own means test
+  is generic low-income. The **remainder of 09's absence HOLDS**: no DTC application clinic, no RDSP
+  navigation session and no disability-streamed CVITP host is indexed anywhere in Peel. Method §MA4.
+  **Bonus correction: the agency has RENAMED** — see §A4.
 - **axis 5 (food security with a disability hook): SWEPT — 5 evidence-complete new finds
   + 2 corrections + 1 bounded verified absence.**
   New: **Brampton Meals on Wheels** · **Central Registry – Food Support Programs** (the Mississauga-side
