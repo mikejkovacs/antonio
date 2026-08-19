@@ -1,0 +1,163 @@
+# York W0P2 — CORRECTIONS proposed by finder 04 (provincial program → local delivery agent)
+
+**Scope note:** I have edited NOTHING under `data/`. These are proposals with the evidence attached,
+for the orchestrator/verifier to apply. Each names the row, what is wrong or thin, the corrected
+statement, and the source that settles it.
+
+---
+
+## C1 — `loc_ctn_simcoe_york` is carried as an intake body; it holds at least SIX provincial designations for York
+**Severity: HIGH (under-modelling, not error).** The row types CTNSY as `intake_routing`. That is
+true and radically incomplete. Established this run, each first-party:
+
+1. **York's SmartStart Hub.** *"a one-stop point of entry to help families in Simcoe and York find
+   the help their child or youth may require"*; birth–19; *"There is no cost for SmartStart Hub
+   services"*; *"No diagnosis is needed"*; 1-866-377-0286.
+   → `https://www.ctnsy.ca/Program-Services/SmartStart-Hub.aspx` — LOADED-OK
+2. **ADP-accredited General Level One AAC Clinic** — the ADP authorizer for communication aids:
+   *"An AAC user must be assessed and prescribed a high tech communication system through an ADP
+   Accredited AAC Clinic in order to access government funding."*
+   → `https://www.ctnsy.ca/Program-Services/Augmentative-Communication-Consultation-Services.aspx` — LOADED-OK
+3. **OAP Urgent Response Service for York** — 1-866-377-0286 **ext. 215**, `urs@ctnsy.ca`, response
+   within two business days.
+   → `https://www.ctnsy.ca/Program-Services/URS.aspx` — LOADED-OK
+4. **OAP centralized regional intake for YSAN** — `OAPintake@ctnsy.ca`, 1-866-377-0286 **ext. 200**.
+   ⚠ **This is a genuine caregiver trap and belongs in the row:** AccessOAP registers you in the OAP
+   province-wide; **CTN registers you into York/Simcoe's delivered services**. Two intakes, two
+   numbers.
+5. **Ontario Autism Diagnostic Hub — Central Region lead** (with ErinoakKids and KidsAbility);
+   physician referral required; serves those *"up to their 18th birthday"*.
+6. **Funder of record for the birth-to-school-entry OT/PT stream** that York Region EIS staff
+   deliver — york.ca: therapy services *"are funded by York Region and by the Children's Treatment
+   Network (CTN)"*.
+7. Plus an uncarried service list enumerated from the site's own link graph: Equipment Loan Program ·
+   ASD Diagnostic Hub · School-Based Rehabilitation Services · Feeding Assessment and Consultation
+   Services · Developmental Medical Clinic · Medical Behavioural Clinic · Neuromotor Clinic ·
+   Spasticity Management Clinic · Community and Family Participation Program · Psychology Services ·
+   **Brief Resource Service** (a waitlist-bridging service: *"may be used to assist children or
+   youth with special needs and their families access funding, camps, respite and other services"*).
+
+**Proposed:** expand the row's service list and add the SmartStart + ADP-AAC designations. **And add
+the negative, because it is what stops a wrong inference: CTNSY does NOT hold ICDS, YRPSLP,
+Blind-Low Vision, Infant Hearing, HBHC or Inclusion Support in York.** In most Ontario CTC areas it
+would.
+
+---
+
+## C2 — the YSSN rows carry ONE intake line; York has at least three, for different populations
+**Severity: HIGH (a family sent to the wrong line is a failure moment).**
+The orchestrator's browser pass recorded DS Access **905-953-8354**. Two further, distinct York
+intakes were established this run:
+
+| Line | Population | Source |
+|---|---|---|
+| DS Access **905-953-8354** / `DSAccess@yssn.ca` | developmental services, respite eligibility | orchestrator browser pass B1/B2 |
+| **Children's Case Coordination / Intensive Service Coordination — 905-898-1171 or 1-866-257-9776, `ccc@yssn.ca`** | *"children and youth (between birth and 19 years of age) and families who live in York Region… The child or youth has complex social, emotional, developmental and/or physical service needs"* | **Catulpa's Regional Service Resolution page publishes York's route in a per-region contact table** (`https://www.catulpa.on.ca/programs/regional-service-resolution-process` — LOADED-OK); independently corroborated by York Region's own Early Years registry |
+| Streamlined Access **289-340-0348** / 1-844-660-6602 | mental health, addiction, dual diagnosis, supportive housing, 16+ | orchestrator browser pass B5 |
+
+**Proposed:** split the YSSN routing prose by population, and add **Children's Case Coordination** as
+a named service. A caregiver of a disabled child who calls DS Access is in the wrong queue.
+
+---
+
+## C3 — the inventory header "OH atHome: Central" is too simple to be safe
+**Severity: MEDIUM-HIGH.** Ontario Health atHome's **own** Ontario Health Teams page
+(`https://ontariohealthathome.ca/ontario-health-teams/` — LOADED-OK) names **Woodbridge** — which is
+in Vaughan, York Region — under the **Central West OHT**, while the rest of York sits in
+Central-family OHTs (Western York Region; Northern York South Simcoe; Eastern York Region and North
+Durham; North York Toronto Health Partners).
+
+**Proposed:** keep "Central" as the primary, and add the caveat that **part of Vaughan (Woodbridge)
+may route to Central West**. **Carry the 1-833-515-1234 line and its published rule —
+"seven days a week, 365 days a year", automatically directed to the nearest office from the calling
+location — rather than a municipality→branch table**, because the OHT map and the atHome office map
+are related but NOT proven identical. Phone-ledger line opened to settle it.
+
+⚠ Two honesty flags for whoever writes the row: (a) Ontario Health atHome publishes **no catchment
+prose at all** for any area — verified by loading `/region/central/`, `/region/central-west/` and
+`/find-my-local-office/`; (b) the site's "Eastern York Region and North Durham OHT — *providers in
+East York and North Durham*" wording is almost certainly eastern York **Region**, not the Toronto
+neighbourhood. **Do not copy that phrase verbatim into a row.**
+
+---
+
+## C4 — do NOT attribute the Preschool Speech and Language Program to York Region
+**Severity: MEDIUM — this is a trap the project would have walked into.**
+`york.ca/support/childrens-services/children-special-needs` lists "Preschool Speech and Language
+Program" among York Region's own services, which reads as Region-held. **The lead agency is Oak
+Valley Health**, via its Child Development Programs portfolio — stated on Oak Valley Health's own
+site and on `childdevelopmentprograms.ca`, both LOADED-OK.
+
+The confusion has a physical cause worth carrying: **YRPSLP's six service sites are co-located
+inside York Region's own EIS offices**, and **one phone number (1-888-703-KIDS) fronts both
+corporations**. So the Region and the hospital share buildings and a phone line while being separate
+bodies. Related rename: **Markham Stouffville Hospital → Oak Valley Health** is a rename, not a
+closure; york.ca's registry still uses both names on different pages.
+
+---
+
+## C5 — `loc_ysan` (York Simcoe Autism Network): the delivery roles are not carried, and one contact is misleading
+**Severity: MEDIUM.** YSAN is carried as a `community_hub`. Established this run: it is the delivery
+vehicle for **Caregiver-Mediated Early Years (CMEY)**, **Entry to School (ETS)**, **Foundational
+Family Services**, **OAP Core Clinical Services** and **Urgent Response**.
+
+⚠ **The contact trap:** YSAN's published CMEY phone **1-800-283-3377 is Kinark Child and Family
+Services' number** — so CMEY registration lands at Kinark, an agency the inventory does not carry at
+all. A row that prints the number without naming Kinark will confuse a caller.
+
+⚠ **Do NOT ship the Entry to School partner roster yet** — two sources disagree on the six names.
+Phone-ledger line opened.
+
+---
+
+## C6 — Catulpa is carried as Simcoe's Passport agency; it holds three York-catchment designations
+**Severity: MEDIUM (geography crosswalk).** Catulpa Community Support Services delivers into York
+Region for **FASD Key Services and Support**, **Regional Complex Care Services** and the **Regional
+Service Resolution Process** — all three catchments naming York explicitly, all three pages
+LOADED-OK, site build-stamped 05 Aug 2026.
+
+**And the matching negative, which is what prevents an over-extension:** Catulpa does **NOT** serve
+York for **Coordinated Service Planning**, **Intensive Service Coordination**, or **OAP Urgent
+Response** — each of those pages states Simcoe County only, and the OAP URS page says *"Designated
+service areas: Simcoe County"*. **The York equivalents are CTNSY and YSSN.** Per-program catchment,
+not per-agency.
+
+---
+
+## C7 — freshness caveat on york.ca as a source: it carries two-renames-stale provider names
+**Severity: LOW, but it is a method fact worth recording.** York Region's own Early Years Support
+Services Registry — a live, professional-facing referral index — still names **"LHIN Home and
+Community Care"** and **"The Central Local Health Integration Network (LHIN)"** as the provider of
+paediatric nursing. LHIN → HCCSS → **Ontario Health atHome** is two renames old. The service is
+live; the label is not.
+
+**Proposed:** treat york.ca registry *provider attributions* as leads, not designations. **This is
+exactly what went wrong once already in this run** — the registry implies York Region holds YRPSLP;
+Oak Valley Health actually does (C4).
+
+---
+
+## C8 — cross-area note for the Toronto dossier §3.2 (flag only; do not edit the Toronto row from here)
+Catulpa's news item (`https://www.catulpa.on.ca/news/important-update-on-respiteservices-com-supportyourway-ca-website`
+— LOADED-OK, dated **2 July 2025**) adds two facts Toronto does not record: (a) the closed service
+ran under a **second domain, `supportyourway.ca`**, which a family may still be searching for; (b) as
+of that notice *"efforts are underway to identify an alternative solution"* with **no successor
+named**. This does not contradict the orchestrator's browser finding (B2) that Respite Now is live
+and YSSN uses it for York — **it dates the gap** between closure and successor.
+
+---
+
+## C9 — a York-shaped fact the coverage checklist cannot currently express
+Three York-serving bodies have catchments that **cross the CMSM boundary**, and a municipality list
+cannot represent any of them:
+- **Streamlined Access (YSSN)** — *"York Region or South Simcoe"* (orchestrator B5)
+- **Ontario Structured Psychotherapy (CMHA York Region and South Simcoe)** — *"York Region, South
+  Simcoe, North York, North Etobicoke, and Malton"* — crosses into **Toronto and Peel**
+- **Oak Valley Health's two Tri-Regional programs** — *"York and Durham Regions, Peterborough,
+  Northumberland, Haliburton Counties and City of Kawartha Lakes"*
+- and the reverse direction: **Surrey Place** (a Toronto agency) supplies the Early Childhood Vision
+  Consultants who deliver Blind-Low Vision **into York**.
+
+**Proposed:** flag to whoever owns the geography crosswalk (region-structure audit R6 was deferred).
+This is not a York-only quirk — it is the same shape as Simcoe's NSM/Central split, and it will
+recur in W1/W2.

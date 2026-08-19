@@ -420,3 +420,97 @@ is itself an ODSP-ES delivery site is NOT established here and must not be assum
 - **York Region Community Paramedicine is itself not in the inventory.** Handed to finder 03 as a
   regional-tier candidate; its disability hook is chronic-condition management, which needs the
   eligibility prose read before it can ship.
+
+---
+
+## B10. ⭐ THE DENTAL HANDBOOK — the document that settles `public_health_dental`, and it inverts Toronto's rule
+
+**Source: "YORK REGION ONTARIO WORKS ADULT DENTAL PROGRAM HANDBOOK, December 2025", 15 pages.**
+`https://www.york.ca/media/83246/download?attachment=` — **HTTP 200, `application/pdf`, 478,390 bytes.**
+**Method (the local-PDF recipe, and it was needed):** `curl` with a browser UA to disk, then extracted
+with `pypdf`. This is a practitioner handbook, not a resident page — no benefits-shaped crawl of
+york.ca reaches it, and its dollar caps and deadlines appear nowhere on the public pages.
+
+### ⭐ The headline: York's door is OPEN where Toronto's is CLOSED
+Quoted, p.3:
+> *"Low-income residents not receiving social assistance who are ineligible or waiting to be deemed
+> eligible for CDCP may apply for coverage through the York Region Ontario Works Adult Dental Program."*
+
+**In Toronto the equivalent governing sentence was a closed door** — the Toronto row build established
+that discretionary benefits *"can only be granted to persons in receipt of OW or ODSP"*, with
+non-recipients routed to the Hardship Fund. **York admits non-recipients directly.** That is a real
+cross-jurisdiction asymmetry and "you must be on OW or ODSP to get municipal dental help" is **wrong
+in York**. Carry it explicitly.
+
+### Who is covered (quoted, p.3)
+> *"The York Region Ontario Works (OW) Adult Dental Program provides dental benefits for the following
+> clients: • Ontario Works adult participants (18 and over) • **Ontario Disability Support Program
+> (ODSP) dependent adults (18 and over)** • Eligible non-Social Assistance recipients (Non-SARS)"*
+
+- **Children 17 and under → Healthy Smiles Ontario**, quoted: *"provides free dental care for children
+  and youth 17 years of age or under."* ⚠ But note p.5: *"Denture treatment for OW and ODSP dependent
+  children and non-SARS children may not [be] covered by Healthy Smiles Ontario (HSO). Requests for
+  dentures for children may be considered through York Region's OW Adult Dental Program."* — a real
+  gap-filling route for a child, filed inside an *adult* program.
+- **65+ → Ontario Seniors Dental Care Program** (outside our 0–65 band).
+- **CDCP interacts** — see the coordination rules below.
+
+### The operational layer — deadlines and caps that exist nowhere on the public site
+- **⏰ *"treatment must begin within 60 days of the date of the approval letter"*** (p.5, stated twice —
+  for ODSP recipients and for Non-SARS). A missed 60-day window means starting the approval again.
+- **Denture replacement: once every five years.** *"York Region Ontario Works will not reimburse for
+  dentures replaced within the five-year period without prior approval."* Early replacement needs an
+  **OW Denture Replacement Form** submitted *before* treatment.
+- **Laboratory fee caps:** *"a maximum allowable fee of $250.00 per new denture for both in-house and
+  commercial laboratory costs combined"* · *"Maximum fee for denture repairs, relines, and rebase is
+  $150.00"* · *"Maximum fee for denture polishing is $30.00"*.
+- **Cast partial dentures are not covered** — *"Dental practitioners who choose to provide cast partial
+  dentures to clients eligible for denture services may only bill at the cost of acrylic partials."*
+- **Named exclusions (Appendix 1):** polishing (11107); plastic resin restorations in permanent molars
+  and premolars are paid only at the cost of silver amalgams; posterior endodontic treatment approved
+  only for anterior and premolar teeth; **general anaesthetic, deep sedation and IV sedation
+  (92232–92238…) are on the not-covered list.** ⚠ That last one matters directly to our population —
+  sedation is often the only way a person with a developmental disability can receive dental care.
+  The Toronto sweep recorded "sedation dentistry" as an absence *in the index*; here it is an explicit
+  **exclusion in the fee schedule**, which is a stronger and more useful fact.
+- **⚠ *"Balance billing is not permitted for services covered under York Region's fee schedules
+  including when coordinating benefits."*** — a client-protective rule a caregiver can cite.
+
+### Coordination with the Canadian Dental Care Plan (quoted, p.8)
+> *"If a client has dental benefits under the Canadian Dental Care Plan (CDCP), claims must always be
+> submitted to that plan (the primary payor) first. The York Region OW Adult Dental Program is always
+> the secondary payor to the CDCP."* … *"providers may seek additional reimbursement for the portion
+> of their fees that is not covered by the CDCP, up to the maximum allowable amount listed in this
+> schedule."* … *"Benefits will not be coordinated with other dental insurance plans."* … *"To
+> coordinate benefits with CDCP, the procedure code must be covered under the York Region OW Adult
+> Dental Program. If a claim is submitted for a procedure code not listed in this schedule, no payment
+> will be made, regardless of coverage under the CDCP."*
+
+**This is a genuine program_interaction row**: CDCP primary → York OW Adult Dental secondary, top-up
+only, only on codes York covers.
+
+### Route and contacts (all from the handbook)
+- **Plan administrator: AccertaClaim ServiCorp Inc. ("Accerta").** Portal `https://accertaworx.accerta.ca`
+  (eligibility verification mandatory for providers **effective October 1, 2024**). Policy/plan code
+  **YOR**; carrier BIN **311140** on the TELUS Health Network.
+- **The family-facing route is York Region Access York, 1-877-464-9675** — this is the number for an
+  ODSP recipient or a non-recipient to get the approval letter, and the number to obtain a denture
+  authorization number. Accerta customer relations: 416-922-6565 / 1-800-505-7430 (that is the
+  *provider* line, not the family line — do not publish it as a client contact).
+- Mail: Accerta Claims, Station "P", P.O. Box 310, Toronto, ON M5S 2S8.
+- Public landing page: **york.ca/dental** (also hosts the OW Dental Claim Form).
+- **Currency evidence:** handbook dated **December 2025**; fees *"established by the Ministry of
+  Children, Community and Social Services"* per the **October 2024** schedule; portal requirement
+  effective **2024-10-01**.
+
+### How this should land on the grid — a caution for finder 03 and the row build
+The grid cell is `public_health_dental`, described as a *"Public-health dental clinic (adult and/or
+child)"*. **What this handbook establishes is a Region-administered dental BENEFIT delivered through a
+third-party claims administrator and a private practitioner network — not a clinic.** Those are
+different shapes of answer for a caregiver ("go to this clinic" vs "call Access York for a letter,
+then take it to any participating dentist"). **Finder 03 must still establish separately whether York
+Region Public Health operates actual dental clinic sites**, and the disposition should say which of
+the two the cell is being filled with. Do not close the cell on this document alone.
+
+**Local copy retained** at the session scratchpad as `york_ow_dental.pdf` (not committed — it is a
+478 KB third-party PDF; the URL plus this extract is the durable record).

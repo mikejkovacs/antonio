@@ -106,3 +106,150 @@ Title page: *"YORK REGION ONTARIO WORKS ADULT DENTAL PROGRAM HANDBOOK — Decemb
 - 65+ only. Outside the project's 0–65 frame. Recorded so the `public_health_dental` cell is not mistakenly read as covered by it.
 - URL: `https://www.york.ca/health/dental/seniors-dental-program` — in sitemap.
 
+
+---
+
+## ⭐ THE BIGGEST GAP THIS FINDER FOUND — York Region EARLY INTERVENTION SERVICES (EIS)
+York Region **runs its own children's disability service directly**, with its own staff and six offices.
+Antonio carries CTNSY (the treatment network) and YSAN (the autism network) for York — but **not the
+Region's own EIS family**, which is the front door for a 0–6 York family worried about development.
+All quotes below from `https://www.york.ca/support/childrens-services/children-special-needs` — **LOADED-OK** (curl 200, 299KB).
+
+### York Region Early Intervention Services (EIS) — the umbrella
+- **What it is:** the Region's directly-delivered early-intervention service for children with special needs.
+- **Who runs it:** The Regional Municipality of York, Community and Health Services — Children's Services. **Regional / CMSM.**
+- **Catchment, quoted:** *"York Region Early Intervention Services (EIS) delivers programs that support families who
+  have children with special needs in their homes or licensed child care settings."*
+- **Cost, quoted:** *"All early intervention services are provided at no cost. Minimal cost for materials may apply."*
+- **Six office locations, as published:** Georgina — 24262 Woodbine Avenue, L4P 3E9 · Markham — 9275 Markham Road,
+  Unit 15, L6E 1A2 · Newmarket — 17150 Yonge Street, L3Y 8V3 · Richmond Hill — 50 High Tech Road, 4th Floor, L4B 4N7 ·
+  Richmond Hill — 13175 Yonge Street, L4E 0G6 · Vaughan — 9060 Jane Street, 2nd floor, L4K 0G5.
+- **Service model, quoted:** *"York Region Early Intervention Services programs use a Routines-Based Model of service
+  delivery for infants and children in their natural environments (at home and licensed early learning and child care
+  settings). This model is considered best practice in the field of early intervention."*
+- **How to apply:** **KIDS Line 1-888-703-KIDS (5437)**; professionals refer by ERIK screen + referral form to
+  fax **905-762-2115**.
+- **Confidence:** HIGH. **New?** YES.
+
+### 1. Infant and Child Development Services (ICDS) — York Region
+- **What it is:** in-home developmental support for infants/preschoolers with or at risk of developmental delay.
+- **Funding, quoted:** *"It is primarily funded by York Region, and in part by the Ontario Ministry of Children,
+  Community and Social Services."* — i.e. **a genuinely municipal/regional program, not a provincial one delivered locally.**
+- **Disability hook — eligibility quoted in full:**
+  > *"The Infant and Child Development Services program supports families who have children from birth to school entry
+  > who live in York Region and have one or more of the following: **An established risk:** A diagnosed developmental
+  > disability, disorder or medical condition; **A biological risk:** Events that occurred prior to, during, or soon
+  > after a child's birth that may impact a child's development; **Delays in development:** Child demonstrates delays
+  > in developmental functioning including signs/red flags for Autism Spectrum Disorder (ASD)"* … *"For children under
+  > 12 months, delays in development in one or more areas listed above. For children 12 months and older, delays in
+  > development in two or more areas listed above."*
+- **Ages:** birth to school entry.
+- **Services, quoted:** home visits and video visits · parent coaching · routines-based interviews · *"Child development
+  screening and assessment"* · *"Development of Family Service Plans"* · *"Neonatal follow-up clinics for children at
+  higher risk of developmental delay (doctor's referral required)"* · *"Autism Spectrum Disorder (ASD) monitoring for
+  siblings of children who have a diagnosis of ASD"* · play groups · parent workshops · *"Transition to school support"*.
+- **Exit rule, quoted:** *"Participation in the program ends when the child's development is no longer a concern, the
+  child transitions to school, the family leaves York Region, or at any time parents/caregivers choose."*
+- **Cost:** no cost. **How to apply:** KIDS Line 1-888-703-KIDS (5437).
+- **Confidence:** HIGH. **New?** YES.
+
+### 2. Inclusion Support Services (ISS) — York Region
+- **What it is:** York's special-needs resourcing in licensed child care — the answer to "will the daycare take my
+  disabled child?" **This is the York analogue of Toronto's Every Child Belongs, which the Toronto sweep shipped.**
+- **Funder, quoted:** *"The program is funded by the Ontario Ministry of Education."*
+- **Disability hook, quoted:** *"The Inclusion Support Services program supports early learning and child care programs
+  who care for **children with special needs from birth to age 13** in licensed child care, home care and after-school
+  programs in York Region."* And: *"The Inclusion Support Services program supports the active and meaningful
+  participation of children with special needs in licensed child care programs. In partnership with the early learning
+  and child care program, an Inclusion Support Services Early Interventionist will help implement inclusive practices
+  so that all children have equal access to programming."*
+- **Ages:** birth to 13.
+- **Cost:** free (attached to the child care program, not billed to the family).
+- **How to apply — and the trap a family needs told, quoted:** *"If your child is attending a licensed child care
+  program, please discuss your concerns with your childcare team to determine if a referral to Inclusion Support
+  Services is appropriate."* **The referral is made BY THE CHILD CARE PROGRAM, not by the parent** — via the
+  Consultation Request Form at `https://www.york.ca/form/online-referral-iss`. Families needing help call the KIDS Line.
+- **Currency evidence (dated, on-page):** *"Beginning early 2025, Inclusion Support Services (ISS) is enhancing our
+  existing Consultation Request Form! The form will allow online referrals from all licensed early learning and child
+  care programs supporting children with special needs, from birth to age 13."*
+- **Confidence:** HIGH. **New?** YES.
+
+### 3. Neonatal Follow-up Program — York Region ICDS + three hospitals
+- **What it is:** developmental monitoring clinic for NICU graduates and infants at high risk of delay.
+- **Who runs it, quoted:** *"The program is offered in partnership with Mackenzie Richmond Hill Hospital, Oak Valley
+  Health and Southlake Regional Health Centre."*
+- **Disability hook, quoted:** *"infants/children who were cared for in the NICU or are at high risk of developmental
+  delays because of complications experienced during birth, will be referred to the neonatal follow up program by the
+  hospital team."*
+- **Ages:** to 36 months corrected age. Schedule, quoted: *"The first appointment is four-to-six weeks after discharge
+  from the hospital. The next appointments are at four, eight, 12, 18, 24, 30 and 36 months corrected age."*
+- **Team:** *"a physician (neonatologist or pediatrician), an early interventionist (child development specialist), and
+  an occupational therapist or physiotherapist."* Boundary, quoted: *"The clinic is not intended for primary medical care."*
+- **Clinic sites + booking phones (as published):** Mackenzie Richmond Hill Hospital, 10 Trench Street, Richmond Hill
+  L4C 4Z3 — **905-883-1212 ext. 7576** · Oak Valley Health, 381 Church Street, Markham L3P 7P3 — **905-472-7534** ·
+  Southlake Regional Health Centre, 596 Davis Drive, Newmarket L3Y 2P9 — **905-895-4521 ext. 2288**.
+- **How to apply:** referral by the hospital NICU team (not self-referral).
+- **Confidence:** HIGH. **New?** YES.
+
+### 4. Autism Sibling Monitoring — York Region ICDS
+- **What it is:** scheduled developmental monitoring for the younger siblings of autistic children.
+- **Disability hook — eligibility quoted:** *"Children who: Are between birth and 36 months of age; Live in York Region;
+  **Have a sibling with a suspicion of or diagnosis of Autism**."*
+- **Ages:** 0–36 months. Appointments *"at six, 12, 18, 24, 30 and 36 months of age"*, ~1–1.5 hours, in person at a
+  designated York Region office.
+- **How to apply:** *"Parents may call the KIDS Line at 1-888-703-KIDS (5437) for more information and will be directed
+  to an intake worker who will confirm eligibility."* Professional referral by ERIK + referral form, fax 905-762-2115.
+- **Why it matters:** this is a *sibling-of* eligibility gate — a shape our data has almost nowhere, and exactly the kind
+  of thing a family never learns exists.
+- **Confidence:** HIGH. **New?** YES.
+
+### 5. KIDS Line — 1-888-703-KIDS (5437)
+- **What it is:** York Region's single intake line for children's developmental services — the front door to ICDS, ISS,
+  Autism Sibling Monitoring, CTN Therapy Services and the Preschool Speech and Language Program.
+- **Quoted role:** *"Parents may call the KIDS Line at 1-888-703-KIDS (5437) for more information and to be directed to
+  an intake worker who will: Explain programs and services; Ask questions about the child's development; Suggest
+  resources for the child and family to access; Refer to other services in the community for additional support."*
+- **URL:** `https://www.york.ca/support/childrens-services/kids-line` — in sitemap.
+- **Suggested kind:** `intake_routing`. **This is the York equivalent of a SmartStart Hub number and we do not carry it.**
+- **Confidence:** HIGH. **New?** YES.
+
+### 6. Therapy Services (OT/PT) — two streams, one of which is York-funded
+- **Quoted:** *"Therapy services are funded by York Region and by the Children's Treatment Network (CTN). There are two
+  streams of services: Early Intervention Services (EIS) Collaborative Consultation; CTN-funded occupational therapy and
+  physiotherapy or CTN Therapy Services."*
+- **CTN stream eligibility, quoted:** *"Children from birth to school entry who have functional limitations resulting
+  from neuromotor, neuromuscular, degenerative, or chronic musculoskeletal conditions. In the absence of a diagnosis,
+  eligibility is determined following a therapy screen appointment with a therapist (OT or PT)."*
+- **What the OT/PT actually authorise (operationally the valuable bit), quoted:** PT *"Prescribe equipment (such as
+  walkers and standing frames) and specialized positioning devices (such as braces and garments)"*; OT *"Prescribe
+  seating and materials (such as hand splints, wheelchairs and bath seats)"* and *"Recommend changes to the environment
+  (such as home, vehicle and classrooms) to promote accessibility and function"*. **This is the prescriber route into ADP
+  funding for a preschool child in York** — a link our CTNSY row does not currently make.
+- **Exit rule, quoted:** *"The child enters school or turns five years and 11 months of age."*
+- **Access:** KIDS Line 1-888-703-KIDS, or **CTN ACCESS 1-866-377-0286**, or fax referral to 905-762-2115.
+- **Disposition:** DEPTH on `loc_ctn_simcoe_york` + a York-Region-funded stream we do not name.
+
+### 7. Social ABCs — delivered by York Region ICDS in all nine municipalities
+- **Quoted:** *"York Region Infant and Child Development Services (ICDS) is proud to continue to support the delivery of
+  Social ABCs (one of the CMEY programs offered by the OAP). **York Region is now delivering Social ABCs across all nine
+  municipalities.**"*
+- **Eligibility, quoted:** *"Children who have a diagnosis of autism, have registered with the OAP and are ages 12 to 48
+  months (four years) at the start of intervention may be eligible for the CMEY program. To access CMEY services,
+  families must be invited by the Ministry of Children, Community and Social Services to participate."*
+  Target group per Social ABCs: *"toddlers between the ages of 12 months and 42 months, who are displaying social and/or
+  communication challenges."* Free, *"available for up to six months per child."*
+- **CMEY registration route in York, quoted:** *"please contact YSAN by email … or phone at 1-800-283-3377."*
+- **Disposition:** DEPTH on the OAP row + on `loc_ysan` (adds YSAN's phone **1-800-283-3377** and names York Region as a
+  CMEY delivery agent). **New?** the York-as-deliverer fact is new.
+
+### 8. York Region Preschool Speech and Language Program (YRPSLP)
+- **What it is:** the preschool speech-language program for York, referenced repeatedly as a destination of EIS referrals.
+- **URL:** `https://www.childdevelopmentprograms.ca/speech-and-language/` — linked from york.ca; **not fetched by this
+  finder** (see hunt record). **NEEDS-VERIFICATION** — the host org (childdevelopmentprograms.ca) is not in the inventory
+  and needs its own six-test pass.
+- **Referral route, quoted from york.ca:** *"If there are speech and language concerns, families are referred to the York
+  Region Preschool Speech and Language Program (YRPSLP) to meet with a speech language pathologist (SLP) for an assessment."*
+
+### 9. Positive Early Childhood Education Program (PECE) — OUT OF SCOPE (provider training, not a family benefit)
+- Educator training program, *"Early learning and child care programs must already be enrolled with Inclusion Support
+  Services to participate."* Recorded so a later sweep does not re-open it.
