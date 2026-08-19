@@ -258,3 +258,52 @@ artefact and the programmes are in the recreation tree.** Both are true; the ins
 survives is *check the AODA index first because it is cheap, then never stop there.*
 
 **→ Runbook items, filed.**
+
+---
+
+## ADJ-10 — Breaking Down Barriers is a real find, but "local delivery agent" OVERSTATES its own quoted evidence
+
+**The find stands and is excellent.** Breaking Down Barriers — Independent Living Resource Centre,
+234 Ste. Marie St., Collingwood ON L9Y 3K5, (705) 445-1543 ext 301, toll free 1-800-843-6943,
+charity #11881 7246 RR 0001 — is an accredited Independent Living Canada member serving *"across
+Simcoe, Grey and Bruce Counties"*, corroborated independently by the Town of Wasaga Beach's own
+accessibility page with matching numbers. Six tests passed. **It is a genuine uncarried
+independent-living hub for South Georgian Bay and it ships.**
+
+**The label needs fixing before a build session writes a row from it.** Finder 01's rationale calls
+it *"the local delivery agent for Ontario's Direct Funding self-managed attendant services."* Its
+own quoted source says something narrower:
+
+> *"**BDB supports the Direct Funding Program** for Simcoe, Grey and Bruce Counties. **We work with
+> individuals through the qualifying process.**"*
+
+**Diffed against the carried row, per the binding diff rule.** `prog_direct_funding` states:
+administering body *"Ontario Ministry of Health — administered by the **Centre for Independent
+Living in Toronto (CILT), Inc.** with the Ontario Network of Independent Living Centres (ONILC)"*;
+route *"a written self-assessment application completed BY THE APPLICANT in their own words, then an
+eligibility interview with a Selection Panel"*; and the waitlist, verbatim, *"Complete applications
+will be added to the **province-wide** waiting list."*
+
+**So the encoding is: support and navigation through the qualifying process — NOT administration,
+NOT an alternate application route, and NOT a separate local queue.** BDB is an ONILC member helping
+applicants build a self-assessment application that still goes to CILT's provincial Selection Panel
+and onto one province-wide list.
+
+**Why the distinction is load-bearing rather than pedantic.** Direct Funding's gate is that the
+applicant must demonstrate self-management, in their own words, to a panel. **Help writing that
+application is plausibly the difference between qualifying and not** — which makes BDB genuinely
+valuable to a Simcoe family, and makes it valuable *for the right reason*. Telling a family "your
+local Direct Funding agent is in Collingwood" invites them to expect a local decision and a local
+queue; both are wrong, and the disappointment lands after they have waited.
+
+**DISPOSITION: SHIP as a `service_provider` / independent-living resource centre, with a Direct
+Funding *support* relationship to `prog_direct_funding`, not an administering one.** Keep the
+finder's quoted sentence in the row so the distinction survives whoever edits it next. The
+scope-rule justification still holds — a provincial programme's local body is exactly the candidate
+class modality 04 exists for — it is just a support body rather than a delivery agent.
+
+**Method note, and this is the second time on this sweep:** the finder's *evidence* was right and
+its *summary of its own evidence* drifted one notch stronger. Toronto's critic caught the identical
+pattern (a finder recommending Halton re-open a row on a directives page whose scope banner it had
+not captured). **Read the quote, not the rationale** — including when both were written by the same
+competent agent in the same record.

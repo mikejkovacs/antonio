@@ -22,7 +22,39 @@ The axis is 100% uncovered before this sweep, which matches the Toronto critic's
   childcare centres off-reserve"** — an explicit Indigenous catchment clause on a service we do not carry.
 Both are documented under (c) below with their URLs.
 
-*(sub-agent A results pending — merge on return)*
+### SUB-AGENT A RESULT — the axis is RICH, exactly as the brief predicted
+**Full record: `07_sub_indigenous.md` (593 lines). 32 candidates · HIGH 10 · MEDIUM-HIGH 3 · MEDIUM 14 ·
+LOW-MEDIUM 1 · LOW 4 · plus 9 verified negatives and 8 open items. 55 tool calls. ZERO WebSearch calls —
+none of the shared ceiling consumed.** Every candidate is net-new; the sub-agent independently re-ran the
+`data/` baseline and confirmed no Indigenous entity is carried anywhere in Layer 1.
+
+Organisations found, none of them carried: **Beausoleil First Nation / Beausoleil Family Health Centre ·
+Chippewas of Rama First Nation / Rama Health Centre · Barrie Native Friendship Centre · Enaahtig Healing
+Lodge and Learning Centre · Mamaway Wiidokdaadwin (BANAC) · Dnaagdawenmag Binnoojiiyag Child & Family
+Services · Métis Nation of Ontario (Midland site) · Georgian Bay Métis Council.**
+
+**The five strongest, all with verbatim disability-eligibility prose:**
+
+1. **Barrie Native Friendship Centre — Life Long Care.** The cleanest eligibility sentence on the whole axis: *"The Life Long Care program provides care and services to all ages with physical disabilities, health issues, developmental disabilities, and who are frail and/or elderly."* **"all ages"** — squarely inside the 0–65 bound. Evelyn Schleihauf, (249) 288-9012, evelyn@bnfc.ca; 175 Bayfield Street, Barrie.
+2. **Dnaagdawenmag Binnoojiiyag — Education Liaison.** Verbatim special-education advocacy: *"We advocate in specialized classroom placements… increasing or decreasing modified days… understanding an Individual Education Plan (IEP)… transition planning, attending school meetings."* **The brief asked whether Simcoe is in catchment — emphatically yes:** five in-geography offices (Barrie, Midland, Christian Island ×2, Rama), Beausoleil and Rama are member communities, and Simcoe Muskoka Family Connexions is its named CAS partner. Site edited 2026-08-17, two days before the sweep.
+3. **Dnaagdawenmag Binnoojiiyag — Jordan's Principle & Post-Majority Care.** Specialists act as **authorized representatives** and *"Submit appeals when requests are denied"* — an appeals function nothing in our data covers. **This is the SECOND independent Jordan's Principle route into Simcoe**; Beausoleil FN runs its own in-house Navigator (Rebecca Monague, rebecca.monague@bfhc.ca, 705-247-2955). Model as two front doors, not one.
+4. **Métis Nation of Ontario — Community Support Services, MIDLAND site.** Lands directly on this product's wedge: *"CSS Coordinators can also provide support with filling out forms, applying for Old Age Security, the Guarantee Income Supplement, **ODSP Forms**, and other such needs."* Plus caregiver support with **respite referrals** and medical transport. Catchment is *"available to all Indigenous people who wish to access our services"* — **not Métis-only.** Caitlyn Morris, 437-449-3112.
+5. **Mamaway Wiidokdaadwin (BANAC).** Indigenous primary care with clinics in **both Barrie and Orillia**, **free** culturally based CBT for *"Indigenous adults experiencing depression, anxiety, and the effects of trauma"*, chronic-conditions support, and partnership primary care reaching **both** Simcoe First Nations. Intake page modified 2026-08-07 carrying a live *"wait time of 2-3 months"* — a stale site does not maintain a current waitlist figure.
+
+**Also found with quoted prose:** Rama's **Independent Living Support Worker Program** (*"Assists vulnerable clients with life skills to enable them to live in the community"*) and **Home & Community Care** (5 band-employed PSWs); Beausoleil's **Circle of Care** (*"Home Care Nursing (all ages)"*); Enaahtig's **Community Mental Health and Addictions Outreach** (*"Persons affected by Concurrent Disorders"*, mobile — *"Service providers will travel to the individual"*) and its **Gladue/Indigenous Peoples' Court** stream with an unusually explicit catchment: *"All self-identified Indigenous youth and adults with matters in Simcoe County courts… available in Midland, Orillia, Collingwood and Barrie."*
+
+**⚠ THE MEASURED TRAP FIRED, exactly as the brief warned.** Dnaagdawenmag Binnoojiiyag's **Mental Health & Wellness** program looks in-catchment on title and office list, but its own prose refutes it: *"This program is currently funded by the United Way Greater Toronto and only available to families living within York Region."* **A Simcoe family routed there would be turned away.** Record the exclusion, not the service.
+
+**Corrected hypothesis (a genuine negative, worth keeping so the axis is not re-hunted):** the brief predicted BNFC's **Akwe:Go (7–12) and Wasa-Nabin (13–18)** would carry a disability/special-needs stream. Both programme pages were loaded in full and **neither names disability, special needs, developmental delay or accommodation.** They belong in the landscape as urban Indigenous 1:1 child/youth support, but they are not disability rows on this evidence.
+
+**Out of scope, settled:** Ontario Aboriginal Housing Services' **ISHP is a provider-facing capital RFP**, not a family-facing service (*"an opportunity to be selected as a recipient of the Capital component"*). Excluded, so the axis is not re-hunted on it.
+
+**Biggest unfinished lead:** **Orillia Native Women's Group** — cited with a phone number in Rama's own July-2023 resource-list PDF, but five domain guesses failed and no service prose was recovered. **A fetch-only absence, NOT a verified one.**
+
+**Three method findings the sub-agent measured that belong in the runbook, not just this file:**
+- **A WordPress `/wp-json/wp/v2/pages` list is NOT an inventory — measured twice this run.** BNFC returned 16 pages and hid ~14 programmes in a `program` custom post type that `/types` also did not list; Binnoojiiyag returned 36 pages and hid ~14 services in a `service` CPT. Both were recoverable **only** by harvesting hrefs from the rendered nav. This qualifies method finding 10: REST beats site search, but REST `/pages` silently under-reports exactly the pages a sweep is looking for.
+- **REST `search` is unreliable on large sites.** On metisnation.org every query returned staff bios and missed the page that actually carried the ODSP prose. Section-index href harvesting worked.
+- **Two "dead" hosts were alive.** `bfhc.ca` fails HTTPS with a cipher mismatch but **serves a full seven-page site over plain HTTP**; `ramafirstnation.ca` is Cloudflare-gated, not 403-dead (jina returned real body text, verified by finding accordion content that appears in no nav). **An HTTPS-only fetcher would wrongly report Beausoleil's health centre as having no web presence.**
 
 ---
 
