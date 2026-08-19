@@ -1,0 +1,339 @@
+# Peel — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
+
+**Status: SWEPT. Corrections and candidates committed; NO rows built, NO golden gate run.**
+This dossier is written to be read cold. Where it stops, it says so.
+
+Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **240 candidates**, built by
+`notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
+rule is a judgement, not a detail.
+
+---
+
+## 0. The headline
+
+| | |
+|---|---|
+| Modalities run | **6 measured + gap-fill + adversarial critic** |
+| Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
+| Candidates surfaced | **240 consolidated**, of which **25 were found independently by two or more modalities** |
+| Proposed dispositions | 119 SHIP · 50 NEEDS-VERIFICATION · 22 ABSENCE · 21 OUT-OF-SCOPE · 16 DEPTH · 10 PHONE · 2 ALREADY-SHIPPED |
+| ⚠ Verification queue | **77 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
+| Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
+| New rows built | **0** — this was a sweep, not a build |
+| Phone-ledger lines added | **8** |
+
+**Peel entered this sweep as the thinnest area we cover: 10 local programs and 10 local
+organisations for ~1.5 million people**, against Toronto's 37 rows and Halton's 83. The gap is real
+and much larger than 240 candidates makes it look, because Peel's own special-needs directory
+carries **406 records** for the area (§4).
+
+**But the sweep's most valuable output is not the count.** It is three things: what is *wrong* in the
+ten rows we ship, one coverage cell that **inverts** the answer Toronto established, and a directory
+nobody knew existed.
+
+---
+
+## 1. ⏰ The findings with dates on them
+
+**Three live time-bombs and one already past.**
+
+1. **Brampton Snow Removal Financial Assistance is CLOSED today and reopens ~October 2026.** New
+   applications closed **2026-04-30**; the renewal/reimbursement window closed **2026-07-31**;
+   *"Applications for the 2026/2027 winter season are expected to reopen in October 2026."* Any row
+   must be **phrased true in both windows** — a family reading it in October must not be told it is
+   closed. **Refresh trigger: October 2026.**
+2. **Caledon's Argo Transit on-demand pilot starts mid-September 2026** — a 15-month pilot serving
+   Bolton, Caledon East and Mayfield West/Southfields, connecting to Brampton Transit, YRT and GO.
+   **It has not started.** And the Town publishes the exclusion that matters: *"At this time, ATP is
+   not currently planned to subsidize Argo Transit fares as the Pilot commences in Fall 2026."*
+   **Nothing is published about its accessibility, wheelchair-accessible vehicles, or a free
+   support-person policy.** That is a genuine present-tense absence and a September 2026 re-check.
+3. **TransHelp's Specialized Transit Master Plan is in open consultation** — meaning TransHelp's
+   rules are about to change, on a service we already carry.
+4. **Caledon summer-camp participant profiles are due by the start of June** or entry is denied. The
+   most actionable date in the Caledon material, and months earlier than a family would think to act.
+
+---
+
+## 2. What verification changed — in ALL directions
+
+### 2a. Corrections to carried rows (the ten programs we ship)
+| row | what the evidence says |
+|---|---|
+| `prog_peel_property_tax_rebate_pwd` | **⚑ The programme DEVOLVED to the three municipalities.** Brampton's own page: *"This program replaces the previous programs offered by the City and the Region of Peel."* The Region points applicants at the lower tier. **Our regional row names a body that does not take the application.** Caledon **$1,050** · Brampton **$590** (2026) · Mississauga unpublished |
+| `prog_peel_renovates` | **Not findable as a live programme** on four legs (§3). Must not assert a live application route or point at `peelregion.ca/peelrenovates` |
+| `prog_peel_housing_stability` | **Name and route are stale.** The live equivalent is *"Keep housing and avoid eviction"*. And Peel's own two pages contradict each other: `/services/disability-additional-benefits` still tells ODSP recipients to use the **housing screening tool**, which `/housing-social-support/help-housing` says *"is no longer available"* |
+| `prog_peel_disability_additional_benefits` | ODSP-only; a four-item form menu; a vision restriction for "ODSP dependent adults"; a no-reimbursement rule. **Negative finding worth carrying: Peel publishes NO item-by-item discretionary menu with dollar caps**, unlike Toronto's ~12-item menu. OW-side dental/denture/emergency eye care runs through **Accerta**, not this programme |
+| `prog_peel_housing_subsidy` | One row over **five** subsidy types, including **portable subsidies** that move with the person within Peel. 2026 limits now available. **No modified-unit/accessible-unit priority stream is named** |
+| `prog_peel_affordable_transit` | **Expanded to Caledon and to single fares on 2026-04-01** (now past — state as current). Adult floor 20; youth 13–19 separate; automatic enrolment in the GO Transit affordability pilot; 20-business-day SLA; registered PRESTO required. Disability route in: ODSP statements are accepted income documents |
+| `prog_mississauga_activeassist` / `prog_brampton_activeassist` | Both **$275 per eligible family member** — but Mississauga's runs **one year** and Brampton's **two**, and their LICO tables differ. **Do not copy one city's row onto the other.** Brampton accepts an **ODSP drug benefit card as sole proof of income** |
+| `prog_caledon_support_inclusion` | Large depth gap — adapted vs integrated are two different products; inclusion staff do **no** medical, therapeutic or 1:1 behavioural support and **none at all for drop-in**; ongoing support is rationed to **one course per season** on two weeks' notice |
+| `prog_peel_transhelp` | No factual error; a large operational layer missing (Mandatory Support Person designation, taxi vouchers, appeals, missed-trip rules) |
+| `loc_dsocwr`, `loc_cwsds_passport` | Add office addresses and the host agency; CWSDS has an **age-5 respite gate** |
+| Inventory: `oh_athome_branch` | **⚑ Peel spans TWO Ontario Health atHome regions** — Mississauga Halton (1-877-336-9090) **and Central West** (1-888-733-1177). Our inventory records one. **Three independent sources** |
+
+### 2b. Corrections that did NOT apply, and corrections OF corrections
+**W0 Part 1 expects ~25% of a backlog to be refuted. This run produced three reversals, and two of
+them were of the orchestrator's own work.** They are recorded in place rather than edited away.
+
+- **⚑ §9 — the orchestrator was wrong about property tax.** I read Caledon's and Mississauga's
+  municipal rebates as **stacking on top of** the regional one. Finders 01 and 03, from sources I had
+  no reason to open, showed the programme **devolved**. Every fact I had was accurate; the inference
+  joining them was not. **"There are more rebates than you thought" is a missed-opportunity error;
+  "the row names a body that does not take your application" is a dead-end error** — I had described
+  the milder of the two.
+- **⚑ §17 — a genuine dispute the sweep did not manufacture a consensus on.** Is the Region's **Adult
+  Day Services** in scope? The public page names disability and publishes **no age**; finder 05's
+  Health System Integration Committee report (2025-10-02) frames it entirely around seniors, at five
+  long-term care homes, with seniors referral pathways, **405 clients** and a **600+ waitlist**.
+  **Two of this project's own rules collide** — *"eligibility prose, not the title, is the filter"*
+  versus *"a staff report states a programme's rules more precisely than its public page"*. They
+  answer different questions: **the prose says who is not excluded; the report says who is actually
+  served.** Downgraded from SHIP to NEEDS-VERIFICATION, put on the phone ledger, and handed to the
+  critic rather than decided in my own favour.
+- **⚑ §20 — I propagated a stale address and a sub-agent two levels down found the mechanism.** I
+  gave finders The Indigenous Network's address as 75 Watline Ave #103. **That is CDRCP's address,
+  and it sits in the footer of every record in the Peel directory** — a scraping artefact, not a
+  multi-tenant coincidence. Current: **208 Britannia Rd E, Unit 1**. Generalises to the whole wave:
+  **on any CIOC instance, an address matching the directory operator's own is suspect until confirmed
+  against the organisation's own site.**
+- **Mississauga's snow programme — the near-miss that proves the rule.** My §6 declined to call an
+  absence I was tempted to call. Finder 05 found the real answer: a disability-gated **Driveway
+  Windrow Clearing** programme was **retired into universal citywide service in 2025-26**, while the
+  year-round **Outdoor Maintenance Subsidy** I found is live. Both exist. Writing the absence would
+  have missed a live programme; writing it as present would have missed a dead one.
+
+**Three self-corrections stand in `00_orchestrator_browser.md` (§9, §17, §20) and only one was mine
+to catch.** That is the argument for the declaration rule and the critic phase, made from inside the
+run: **the orchestrator's browser position is not privileged, and here it was the most frequently
+corrected single source in the pool.**
+
+---
+
+## 3. Verified absences (each a grid disposition, with the method named)
+
+1. **`support_person_transit_card` — NO CARD EXISTS ANYWHERE IN PEEL, and none is needed.** The
+   area's one undispositioned cell, settled in both directions. **MiWay**: *"If you're a CNIB card
+   holder **or a person with a disability** travelling with a support person, you only need to pay a
+   single fare. Tell the operator when you board."* **Brampton Transit**: *"A support person
+   accompanying a passenger with a disability travels for free."* **TransHelp**: a **Mandatory
+   Support Person designation on the account**, not a card. **Method: browser read of all three
+   operators' own pages plus the Region's own three-system comparison page, which enumerates
+   conventional-transit benefits and names no card** — a second independent leg from the body that
+   would have had to mention one.
+   ⚠ **"Apply for a support person card" is wrong advice in Peel.** An assistant generalising from
+   Toronto's TTC card or Halton's Burlington/Milton cards sends a Peel family to a nonexistent
+   application. ⚠ And Brampton's phrasing is not only a fare rule: *"Passengers are required to board
+   independently **or have their Support Person assist them**"* makes the support person a
+   **condition of using the bus**.
+2. **`home_accessibility_repair` — Peel Renovates is NOT FINDABLE as a live programme.** Four legs:
+   `peelregion.ca/peelrenovates` **301 → 404**, with a **Wayback CDX** record showing that path was a
+   301 vanity redirect in 2016, 2024-05-14 and 2025-08-20 — **no 200 in the record to date the loss
+   from**; absent from a complete **3,349-URL sitemap** and the A–Z; **`"Ontario Renovates"` returns
+   zero results site-wide** on a search demonstrably working; and the Region's own current housing
+   index enumerates every housing route **with no repair programme**.
+   **Deliberately NOT written as "ended"** — after a relaunch a 404 means "moved" until proven
+   otherwise. → PHONE. ⚠ **Third data point on a cross-jurisdiction asymmetry: Halton and Hamilton
+   still run Ontario Renovates, Toronto's ended, Peel's cannot be found.**
+3. **`accessible_parking_municipal` (Caledon) — administered centrally.** *"Accessible Parking
+   Permits are issued by Service Ontario, not the Town of Caledon."* The Town's role is enforcement
+   only. The runbook's "no local agent" answer — a real answer, not a gap.
+4. **Caledon has no recreation fee-assistance programme** — no equivalent of ActiveAssist. Method:
+   four Town pages plus **the Town's own corporate financial-assistance index, which lists exactly
+   two programmes, both non-recreation**, confirmed in a browser.
+5. **Caledon runs no conventional transit of its own** and publishes **no** accessibility policy, **no**
+   free-support-person policy and **no** Caledon-specific low-income fare. Its answer is contracted
+   Brampton Transit routes, GO, TransHelp and **Caledon Community Services**.
+6. **No adult 18–64 public-health dental programme at Peel Public Health** (finder 03) — note this is
+   the opposite of Toronto, where the CDCP moved adults 18–64 **into** scope.
+7. **No Region-tier snow/yard or homemaking programme** — both live at the municipal tier or not at all.
+8. **All three cities are effectively English-only** — no municipal French-language route to any
+   disability service; `caledon.ca/fr/` 403s and zero French slugs appear in its 365-URL sitemap.
+
+---
+
+## 4. ★ The best structural facts the sweep produced
+
+### 4a. Peel runs a dedicated SPECIAL-NEEDS directory — 406 records against our 10
+Not 211, not `peelregion.ca`. **`snipeel.ca`**, the Peel Special Needs Services Directory, run by
+**CDRCP**. It carries **406 records serving Peel Region** with a **17-node disability taxonomy**.
+
+**It was found through the navigation bar of the FRENCH-language directory** — an axis assigned
+explicitly because Toronto measured it at zero coverage. **The blind-spot assignment is what found
+the disability index.** That is the argument for assigning categories explicitly rather than hoping
+a general sweep reaches them.
+
+Peel actually has a **family of four CIOC directories plus a healthline**: `snipeel.ca` (special
+needs) · `peelfamilyconnect.cioc.ca` (community services) · `peelchildcare.cioc.ca` ·
+`peel-francais.cioc.ca` · `thehealthline.ca`. All share one interface — **`bresults.asp`** (not the
+`results.asp` the runbook records for Halton), with `CMID` **1266** Brampton · **1265** Caledon ·
+**1267** Mississauga · **109** Peel Region — and **every page exposes an exact machine-readable count
+as `window.cioc_results_count = N`**, which is the cheapest instrumentation any index in this project
+has offered.
+
+**Cap: established empirically, and there is none.** Three nodes return exactly **48**, which is
+precisely the "round number repeating across unrelated queries" signature the runbook says to treat
+as a cap. It is not one: other queries on the same instance return **406, 366, 324, 306**. **The
+inverse of the Halton lesson, and the rule that survives both is to test rather than pattern-match.**
+
+**⚠ And the warning that governs how the 406 is read.** A directory count is a count of *records*,
+not of services our population can use. The **Deaf & Hard of Hearing** node has 16 records and yields
+**three** in-scope bodies — a **19% hit rate** — the rest being retail audiology, including one chain
+indexed three times under both its old and new names. **"406 records" is not "396 missing rows"**, in
+either direction.
+
+### 4b. The francophone directory publishes a LANGUAGE TIER, and disability sits in the lower one
+`peel-francais.cioc.ca` fully enumerated: **159 records serving Peel, all listed, no cap.** The
+directory tags each by depth of French service: **66 "Full services in French" · 36 "Some French"**.
+
+**Every local disability-serving agency in Peel is in "SOME French". Not one is in "FULL".** CMHA Peel
+Dufferin (all six streams, including its ACT team), EveryMind (all six), both Community Livings,
+CDRCP and Special Needs Information Peel, Kids Pathways, Trillium's Peel Behavioural Services,
+Ontario Health atHome. "Full services in French" holds the *government income layer* and the *school
+system* — SSAH, MCCSS, both ODSP offices, CSC MonAvenir, CS Viamonde, francophone daycares.
+
+**So: a francophone family in Peel can be served fully in French for their money and their child's
+schooling, and every local agency that actually delivers disability support offers only "some
+French".** No amount of listing agencies surfaces that; only enumerating the index does. ⚠ Recorded
+as a **directory-stated fact, not a service-level claim** — the tier is undefined and a body could be
+tagged "some" because one worker speaks French.
+
+### 4c. The municipal tier is three different countries
+| | outdoor maintenance / snow | property-tax rebate | disability test | support-worker age floor |
+|---|---|---|---|---|
+| **Mississauga** | Outdoor Maintenance Subsidy (live, year-round, renters too) | live, amount unpublished | "have a disability" **+ ODSP/GIS receipt** | **14** |
+| **Brampton** | Snow Removal Financial Assistance, **closed until ~Oct 2026** | **$590** (2026) | **"permanent PHYSICAL disability"** | staffs it **2:1** instead |
+| **Caledon** | Outdoor Maintenance Assistance, **$500**, oversubscribed | **$1,050** | **ODSP receipt, "(under 65)"** | **16** |
+
+**Three municipalities, three definitions of who counts as disabled, three deadlines, three amounts,
+three application routes.** A "Peel" answer to *"can I get help clearing my driveway?"* is wrong for
+two-thirds of the region. **And Brampton's two own programmes use opposite definitions** — its snow
+grant requires a *permanent physical* disability while its Accessibility Support Discount admits
+episodic and cognitive conditions. **None of the six sits under its city's accessibility index**:
+Mississauga's is under *Community support*, Brampton's under *Roads and Traffic*, Caledon's behind a
+collapsed accordion.
+
+### 4d. `respite_provider` — Peel INVERTS Toronto, and the inversion is fully evidenced
+Toronto's cell is a **verified absence**: respiteservices.com ceased **2025-04-01** and Toronto is not
+among the 17 surviving regional hosts. **Peel's equivalent is alive.** `infopeel.ca/respite` — read
+live — is a **provincially-funded provider-MATCHING registry** with an open database, registration on
+both sides, classified ads, a named **Respite Facilitator** role, TTY and toll-free lines, and
+**evening hours twice a week**. Quoted: *"caring for a family member who has a disability"* and
+*"families of **children and adults** requiring respite options"* — our whole band. Site footer
+**© 2026 CDRCP**.
+Peel also has **25 records** in `snipeel.ca`'s Respite node and **nine municipally-run overnight
+beds**. **A Peel family must not be given Toronto's answer.**
+⚠ What it does not establish: whether the database currently has providers in it. → phone ledger.
+
+### 4e. The Region's own care layer is filed under Long Term Care and reads as seniors
+**Respite care** (9 beds, **$82.04/day**, *"18 years or older"*, disability named), **Adult Day
+Services** (**$27.35/day**, disputed — §2b), and a **Bathing assistance programme** (**$10.56/hour**,
+*"people with disabilities"* named). All three sit under Peel's Long Term Care division, which is why
+every disability-shaped and benefits-shaped crawl missed them. **The Toronto `/seniors-services/`
+URL-path trap, reproduced at the level of an entire service division.**
+
+---
+
+## 5. Method findings worth carrying into the rest of the wave
+
+1. **⚠ `peelregion.ca`'s site search fails SILENTLY toward ABUNDANCE.** The parameter is
+   **`search_api_fulltext`**, not `search`. With the wrong one it returns the **entire 2,881-record
+   corpus** headed "Search 1 - 10 of 2881 results", with no error — four unrelated queries returned
+   identical results and identical top hits. **The Halton Hills case failed toward emptiness and
+   looked like an absence; this fails toward abundance and looks like a successful search.** Correct
+   usage gives sane counts: `respite` → 39, `autism` → **6**, `"Ontario Renovates"` → zero.
+2. **The runbook's CIOC pattern `tresults.asp?TC=` is wrong for these instances** — they use
+   `bresults.asp?SubjID=` and `bresults.asp?GHType=AG&GHID=`. A finder following the runbook literally
+   would have got nothing and had no way to distinguish that from an empty directory.
+3. **`window.cioc_results_count = N`** in the page source gives an exact count of any CIOC query.
+4. **CIOC record-ID prefixes name the SOURCE register** — `CDR` (CDRCP/SNIP), `MHL` (Mississauga
+   Halton healthline), `CWL` (Central West healthline), `CAL`, `BRA`, `CMH`. `snipeel.ca` is an
+   **aggregate across five directories**, already doing the cross-index join a family would do by
+   hand, and its freshness varies by prefix.
+5. **A directory operator's own address contaminates its records** (§2b) — check any address that
+   matches the operator's.
+6. **The in-app Browser pane serves `mississauga.ca` and `brampton.ca`.** The allowlist block the
+   runbook records is the **Chrome MCP extension's**, not this pane's.
+7. **Two-layer hiding is real.** Caledon's accessibility index renders its accordions as `href="#"`,
+   and their targets point at a form wizard **on a different host** whose programme descriptions sit
+   in `display:none` panels. Two layers, two hosts, invisible to every fetch-only agent — and behind
+   them sat three programmes with hard ODSP eligibility.
+8. **`insauga.com` 403s WebFetch but its WordPress REST API is open** (`/wp-json/wp/v2/posts?search=…`)
+   and does not consume WebSearch calls; its on-page search lazy-loads ~3 results so it looks empty.
+9. **Sub-agent contention is real and now measured**: finder 04's sub-agent B was **blocked with
+   "Concurrent subagent limit reached (20)"** because other finders' sub-agents saturated the pool.
+   Fan-out is not free at the *scheduler*, independently of budget.
+10. **No finder ran out of WebSearch.** Every hunt record carries the mandatory line and every one says
+    NO. Lead-with-enumeration worked: finder 03 used **3** searches, finder 01 used **2**.
+
+---
+
+## 6. The candidate layers found, not yet built
+
+Not rows. Listed so a build session starts from evidence, not from a search. Full detail in the
+register and the per-modality extracts.
+
+- **The municipal benefit layer (~15 candidates)** — Mississauga's seven adapted programmes + the
+  **Recreation Support Program** (⚠ **~$350/week on top of camp fees**, and its facilitators *"can't
+  administer medications… can't support personal care needs, such as feeding or toileting"* while its
+  own eligibility invites in children who need exactly that) · Brampton's **Accessibility Support
+  Discount** (20% off annual memberships; **a DTC certificate, ODSP letter or Passport paperwork is
+  complete proof on its own**) · the three snow/outdoor subsidies · the three property-tax rebates ·
+  three **sensory rooms** (Mississauga's Snoezelen pool, Brampton's Paul Palleschi multi-sensory room,
+  Caledon's CCRW Snoezelen room — **all three exist and we carry none**) · **MagnusCards** ·
+  the **Hidden Disabilities Sunflower** lanyard · **Caledon's Disabled Road Sign Program**.
+- **The Region's care layer** — respite beds, Adult Day Services (disputed), bathing assistance,
+  **TransHelp's Taxi Voucher Program** (**a $40 book for $25, five books a month**, braille version
+  available, no Caledon vendor listed).
+- **The library layer** — homebound delivery every four weeks, **sensory kits at nearly every
+  Mississauga branch**, CELA print-disability registration, borrowable DAISY readers and a **C-Pen
+  ReaderPen**. Free, no income test. **Carried nowhere in Layer 1, for any area.**
+- **The agency layer** — **Caledon Community Services** (named by **three** independent sources as
+  Caledon's transport, employment and respite-companionship agency, and absent from our inventory) ·
+  **EveryMind** (Peel's CYMH lead agency) · **CMHA Peel Dufferin** (six streams incl. an ACT team) ·
+  **Brain Injury Association of Peel & Halton** · **Mary Centre** · **Kids Pathways Peel** ·
+  **Trillium Health Partners Peel Behavioural Services** · **GOALS** · **Indus Community Services** ·
+  **Surrey Place TRE-ADD** (a Toronto body serving Peel) · **SNAPSO** · **Luso** · **DEEN** ·
+  **Applewood Centre for Adult Learning** · **Options Mississauga** · **OM21** · **SHIP** ·
+  **The Darling Home for Kids**.
+- **The Deaf-serving layer — and it is worth more than one area.** The Toronto dossier records that
+  **no Deaf-serving organisation is carried anywhere in Layer 1**. Peel's directory names
+  **Bob Rumball Canadian Centre of Excellence for the Deaf**, **Silent Voice Canada** and the
+  **Ernest C Drury School for the Deaf**. Two are province-wide and under the reuse rule would be
+  authored **once at the provincial tier and apply everywhere**.
+- **Funding programmes from `snipeel.ca`'s own Funding/Assistance node** — reassuringly, **ten of its
+  19 are programmes we already carry**, which is evidence our provincial layer is sound. Not carried:
+  **Autism Ontario's Summer Support Worker Reimbursement Fund**, **Jennifer Ashleigh Children's
+  Charity**, and **March of Dimes' two local Peel service points**.
+- **The operational layers behind rows we already have** — Caledon's inclusion policy (one supported
+  course per season, two weeks' notice, June profile deadline), TransHelp's Mandatory Support Person
+  designation, the five housing-subsidy types including **portable subsidies**.
+
+---
+
+## 7. What is NOT done, and why
+
+- **No rows were built and no golden gate was run.** The gate is a paid stop point needing owner
+  approval and a spend estimate.
+- **77 of 240 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
+  why none of this is shippable as-is. **A record without quoted eligibility is a lead, not a row** —
+  this project's most-repeated trap is a programme whose title implies our population while its
+  eligibility excludes it. Read against 119 SHIP, the honest reading is that the sweep found a great
+  deal and verified a fraction of it.
+- **`snipeel.ca`'s 406 records are NOT enumerated to the six-test bar.** The interface, community IDs,
+  taxonomy, counts and absence of a cap are established, and six nodes were read. **The remaining
+  nodes — 78 Autism/PDD (48), 82 Developmental Disabilities (48), 87 Physical Disabilities (48),
+  92 Support Groups (24), 365 ABA/IBI (20), 79 Behavioural Guidance (19), 83 Assessments (16),
+  258 Learning Disabilities (14), 88 Speech & Language (13) — are the largest single piece of named,
+  unswept work in this area.** Plus six curated non-directory resources on `snipeel.ca`'s nav that
+  nobody opened: Peel Autism Resources · Special Needs Supports · Special Needs Events Calendar ·
+  Kids Pathways Peel · Respite Services Peel · Ontario Autism Program-MCCSS.
+- **Eight phone-ledger lines are open**, including four unpublished dollar amounts, whether Peel
+  Renovates exists at all, whether Adult Day Services takes a working-age adult, and the entire
+  **Windrow Removal Assistance Program** — a Caledon benefit named only in another programme's
+  exclusion clause and **published nowhere**.
+- **The Argo pilot's accessibility is genuinely unpublished** and must be re-checked after
+  mid-September 2026.
+
+---
