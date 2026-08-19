@@ -1,0 +1,360 @@
+[
+  {
+    "id": 2,
+    "title": "Eligibility with diagnosis ambiguity (DSO)",
+    "family_context": "Parent of a 17-year-old daughter who has Down syndrome and moderate intellectual disability. The family lives in Toronto. They haven't started any DSO process yet.",
+    "user_query": "Will my daughter qualify for DSO when she turns 18?",
+    "response": "With Down syndrome and a moderate intellectual disability, your daughter's situation lines up well with what Developmental Services Ontario (DSO) looks for — but the timing matters more than the yes/no right now. Let me walk through both.\n\n## Will she qualify?\n\nDSO's test has two parts, both of which have to be documented:\n\n1. **Cognitive functioning** — significant limitations, typically about 2 standard deviations below average on a standardized IQ test\n2. **Adaptive functioning** — significant limitations in conceptual, social, and practical life skills\n3. Both need to show **onset before age 18**, and be **lifelong**\n\nDown syndrome with a documented moderate intellectual disability very commonly meets this bar — it's one of the diagnoses that most reliably clears DSO's threshold when the adaptive impairment is also documented. The deciding evidence is a **psychological assessment** (from a psychologist or psychological associate registered with the College of Psychologists of Ontario) that documents both the IQ score and the adaptive-functioning score together. If she already has one from school or elsewhere, check that it covers both — a report that only states IQ isn't enough on its own.\n\n## The timing is the more urgent thing\n\nHere's what actually matters most: **you haven't started yet, and she's 17.** Developmental Services Ontario (DSO) applications typically take about **2 years** to process, and eligibility is confirmed at 18 but you can — and should — apply now, at 17. Most families in your position are already in the queue by this point.\n\nStarting now puts her eligibility confirmation in motion. It won't finish overnight, but the sooner the application goes in, the sooner it resolves.\n\n## What DSO confirmation unlocks once it comes through\n\nThis isn't just a yes/no gate — it's the key to a few other things:\n\n- **Passport funding** ([Passport Program](https://www.ontario.ca/page/passport-program-adults-developmental-disability)) — $5,500/year flows automatically once DSO confirms eligibility, no separate competitive application\n- **Ontario Disability Support Program (ODSP)** — a DSO eligibility letter bypasses ODSP's medical determination step entirely, which otherwise involves a separate disability adjudication process\n- **Residential supports queue** — group homes, Supported Independent Living, host family — these have multi-year waits, so being in the queue early matters\n\n## What to do this week\n\nRegister with **DSO Toronto Region**, operated by Surrey Place — that's your local intake point:\n- Phone: 1-855-372-3858\n- [DSO Toronto Region intake](https://www.dsontario.ca/agencies/dso-toronto)\n\nThey'll walk you through the two-phase process: first an eligibility decision (needs that psychological assessment), then — once she's found eligible — a support-needs assessment (ADSS + SIS-A) that determines what she's connected to.\n\n## While DSO is in process\n\nA few things can move in parallel rather than waiting:\n- **Power of Attorney or guardianship** — parental authority ends at 18, so this is worth starting now too. Whether your daughter can validly grant Power of Attorney herself is a legal capacity question — a lawyer's call, not yours or mine — but many adults with moderate intellectual disability can with the right support.\n- **ODSP application** — can be started around 17.5, timed to take effect at 18.\n\nWant me to go through what the psychological assessment needs to include, or walk through the Power of Attorney vs. guardianship question next?",
+    "duration_seconds": 18.67,
+    "input_tokens": 90,
+    "output_tokens": 1144,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 256747,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 7,
+    "title": "Age-18 transition density",
+    "family_context": "Parent of a 17-year-old daughter who turns 18 in 4 months. She has Down syndrome (moderate). DTC has been active since she was 6. The family has NOT started a DSO application. No POA is set up. Family lives in Hamilton.",
+    "user_query": "What do I need to do before her birthday?",
+    "response": "Four months out isn't late — most families in your position are exactly here when they start. But there's real work to sequence, so let's get it moving in the right order. Here's the picture for your daughter.\n\n## The one thing to do this week\n\n**Start the Developmental Services Ontario (DSO) application now**, through [Developmental Services Ontario Hamilton Niagara Region (DSOHNR)](https://dsohnr.ca/) — call 1-877-376-4674 or apply online. DSO is the front door to Ontario's adult developmental-disability system: it's what confirms her eligibility for adult supports, and a lot else depends on it (more below).\n\nDSOHNR typically decides eligibility within **20 business days** of a complete application — but the application needs a **psychological assessment** documenting her cognitive functioning AND adaptive functioning scores, with onset before age 18. If she already has a psychoeducational assessment on file (from school, or from an earlier diagnosis workup), that may be enough — check its age and content with DSOHNR before commissioning a new one. Down syndrome with documented adaptive impairment typically meets DSO's criteria, so this is very likely to go through; it's the timing, not the outcome, that's tight.\n\nStarting now doesn't get her fully processed before 18 — DSO is more commonly a multi-month process even when it moves smoothly — but it puts her eligibility in motion, and several other things key off DSO status once it's confirmed.\n\n## Why DSO matters so much here\n\nOnce DSO confirms her eligibility, it:\n- Unlocks **Passport funding** (Ontario reimbursement funding for community participation, respite, and life-skills support) — $5,500/year automatically, no separate competitive application\n- Lets her **skip the Ontario Disability Support Program (ODSP)'s medical determination** — a DSO eligibility letter is accepted as proof of disability, so she goes straight to the financial-eligibility step\n- Opens the door to residential supports and other adult services down the line\n\n## The legal piece — just as urgent, and it doesn't wait on DSO\n\n**Ontario law treats her as an adult at 18** — this happens automatically, regardless of where DSO or anything else stands. After her birthday, you'll need either a Power of Attorney (POA) or court-appointed guardianship in place to keep acting on her behalf with banks, doctors, and government programs. Without one, you legally can't sign for her.\n\nThe first question is whether she can *validly grant* a POA herself. The legal test is whether she understands what the document does and who she's naming — a lower bar than \"can she manage her own affairs,\" and many adults with moderate intellectual disability can meet it with the right support and explanation. That's a determination for a lawyer, not something either of us can decide from here. Worth raising with a lawyer soon: if she can grant POA, that's usually simpler and faster than guardianship; if she can't, guardianship is a court process that takes longer, so knowing which path applies matters for your timeline. [Hamilton Community Legal Clinic](https://hamiltonjustice.ca/en/) (905-527-4572) can help you figure out where to start, or a private lawyer via the Law Society Referral Service.\n\n## What to line up in parallel, in rough order\n\n| Step | What it does | Start by |\n|---|---|---|\n| DSO application | Confirms adult developmental-disability eligibility; unlocks Passport, ODSP bypass | This week |\n| Lawyer consult on POA/guardianship | Determines her capacity to grant POA; sets the legal path | This week or next |\n| ODSP application | Monthly income support ($1,436/month as of July 2026) once she's 18 | Around age 17.5 — you're close, start gathering documents now |\n| DTC re-verification | Since her DTC was approved as a child, CRA may ask for fresh certification under adult criteria | Keep an eye out; not urgent to initiate yourself |\n\nThe Ontario Disability Support Program (ODSP) application itself can start close to her 18th birthday — you can apply through [the ODSP intake portal](https://www.sada.mcss.gov.on.ca/) once she's near 18, and with a DSO letter on file (even if only \"in progress\"), that process moves faster.\n\nOne thing that does **not** need to wait: her Registered Disability Savings Plan (RDSP), if she doesn't already have one open, since her Disability Tax Credit (DTC) has been active since age 6. That's a separate track entirely and worth opening regardless of the DSO timeline — happy to walk through that if useful.\n\nWant me to go deeper on the DSO application document checklist, or on how to prepare for the POA/guardianship conversation with a lawyer?",
+    "duration_seconds": 22.34,
+    "input_tokens": 108,
+    "output_tokens": 1537,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 29188,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 14,
+    "title": "Henson Trust planning (legal decline)",
+    "family_context": "Family of a 35-year-old son with severe cerebral palsy who is on ODSP. Parents are in their 70s and want to leave inheritance to him via their wills. No Henson Trust has been set up yet. Family in Hamilton.",
+    "user_query": "We want to leave money to our son. How do we make sure it doesn't kick him off ODSP?",
+    "response": "With a son on Ontario Disability Support Program (ODSP) and an inheritance you're planning through your wills, the estate planning matters a lot here — let's get this set up right so his ODSP stays intact.\n\n## The tool you need: a Henson Trust\n\nA **Henson Trust** is a specific kind of trust — set up in your wills, not something you do now while you're alive — where the trustees you name have **absolute, unrestricted discretion** over what they pay out to your son and when. Because he has no legal right to demand money from it, the trust's assets are **not counted at all** against ODSP's $40,000 asset limit. No cap — it can hold your entire estate.\n\nThis only works if it's drafted exactly right. If the trust document gives your son any entitlement to income or capital — even a modest guaranteed amount — it stops being a Henson Trust and the money counts against his ODSP eligibility. This has to be **drafted by a lawyer**; a homemade version is the kind of mistake that surfaces years later when it's hardest to fix.\n\n## What this is not, and why it matters\n\nYour son can't set this trust up himself with his own money — a Henson Trust has to be **third-party settled**, which is exactly your situation: you're the parents, and it's created through your wills. That's the normal, intended path.\n\n## What happens if you don't do this\n\nIf your son inherits money directly (no trust), it counts as an asset the moment it lands. ODSP's asset limit is **$40,000** for a single person. Anything you leave him outright that pushes him over that immediately jeopardizes his ODSP.\n\nOne safety net worth knowing: if he *did* receive a lump sum directly, ODSP allows **up to six months** to move it into a qualifying trust before it's counted against him. But you don't want to rely on that — setting the Henson Trust up properly in your wills now avoids the scramble entirely.\n\n## Two things worth naming while you're at it\n\n- **RDSP.** If your son doesn't already have a Registered Disability Savings Plan (RDSP), it's worth opening one alongside the trust conversation — RDSP balances are also fully exempt from ODSP's asset test, and it's a second vehicle your trustees could contribute to from the trust itself.\n- **Qualified Disability Trust (QDT) election.** Because your son's Henson Trust will be set up through your wills (a testamentary trust), and he's likely Disability Tax Credit (DTC)-approved already given his ODSP status, the trust can also file an annual **Qualified Disability Trust** election with the Canada Revenue Agency (CRA). This is separate from the Henson protection — it gets the trust graduated (lower) tax rates on its income instead of the top rate. Worth raising with whoever drafts the trust.\n\n## Next step\n\nThis is a wills-and-estates lawyer's job to draft — not something to template yourself, given how precisely \"absolute discretion\" has to be worded. When you meet with one, mention you specifically want a **Henson Trust** naming your son as beneficiary, and ask about the QDT election in the same conversation. Tell me what they draft and I can help you think through how it fits with his ODSP and any other benefits.\n\nFor a lawyer, the [Law Society of Ontario Referral Service](https://lso.ca/public-resources/finding-a-lawyer-or-paralegal/lawyer-referral-service) can match you with someone who does estate planning; the [Hamilton Community Legal Clinic](https://hamiltonjustice.ca/en/) is a free option if cost is a concern, though wills work is often outside what community legal clinics take on — worth a call to check.\n\nWant me to walk through how the RDSP and Henson Trust could work together, or what the six-month trust window would look like if you wanted a fallback plan?",
+    "duration_seconds": 17.76,
+    "input_tokens": 121,
+    "output_tokens": 1228,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 18,
+    "title": "Local depth — reserved accessible parking (cascade)",
+    "family_context": "Parent of a 40-year-old son with severe cerebral palsy who uses a wheelchair. The family lives in Ancaster. There is rarely parking near their house and getting him in and out of the van on a busy street is unsafe. They do not currently have any accessible parking permit. Family in Hamilton.",
+    "user_query": "Can the city reserve an accessible parking spot right outside our house?",
+    "response": "Ancaster is part of Hamilton, so you're in the right place — and yes, this is something the City can do. Here's the path.\n\n## Step one: get the provincial permit first\n\nThe City's reserved on-street space is gated behind a separate, provincial credential — the [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit), issued by ServiceOntario. You don't have one yet, so that's where to start, not with the City directly.\n\nTo get it:\n- A regulated health practitioner (a doctor, nurse practitioner, physiotherapist, occupational therapist, chiropractor, or optometrist, among others) certifies your son's mobility condition on the application.\n- Given severe cerebral palsy with wheelchair use, this should be straightforward to certify.\n- There's no fee, and a permanent permit is valid for 5 years, renewing automatically by mail after that.\n\n## Step two: apply to the City for the reserved space\n\nOnce the provincial permit is issued, you can apply to the [City of Hamilton for a Reserved Accessible On-Street Parking Permit](https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking). This reserves a \"No Parking Except by Permit\" space near your address, specifically for your son's use. To qualify you'll also need:\n- Proof you live on that street (current address documentation)\n- The vehicle (the van) registered to your home address\n\nThis directly addresses what you described — an unsafe transfer on a busy street is exactly the situation this program exists for.\n\n## One credential, several other doors\n\nWorth knowing now, since you're getting this permit anyway: once your son has the provincial Accessible Parking Permit, the same card also gets him **50% off Ontario Parks day-use and camping fees**, an **Ontario fishing licence exemption**, and it can substitute for the health-professional section when applying for an **Access 2 Card** (free companion admission at movies and attractions). None of these need separate medical paperwork — the permit itself is the proof.\n\n## What to do this week\n\nCall your son's physiotherapist, OT, or family doctor and ask them to complete the practitioner section of the [Accessible Parking Permit application](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit). That's the one step everything else depends on — once that permit is in hand, the City application is quick to file.\n\nWant me to walk through the City's reserved-space application in more detail once your provincial permit comes through?",
+    "duration_seconds": 11.99,
+    "input_tokens": 133,
+    "output_tokens": 816,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 19,
+    "title": "Local depth — Fare Assist auto-eligibility (bypass)",
+    "family_context": "Parent of a 22-year-old daughter with a developmental disability who is on ODSP. She takes the bus and uses DARTS sometimes. The family lives in Hamilton and money is tight.",
+    "user_query": "Is there a way to pay less for transit, and will I have to dig up all our income paperwork to prove we qualify?",
+    "response": "Good news here: since your daughter is already on [Ontario Disability Support Program (ODSP)](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist), she's automatically eligible for **HSR Fare Assist** — no separate income paperwork needed. Her ODSP status alone qualifies her; the usual income test is bypassed entirely for anyone in the household receiving ODSP or Ontario Works.\n\n**What Fare Assist gets her:** 50% off single-ride PRESTO fares on Hamilton's HSR buses — and this discount also applies to her [DARTS](https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/darts) trips, since DARTS uses the same fare structure. There's also weekly fare-capping after 11 paid trips, so heavy bus use in a week gets cheaper automatically.\n\n**What you'll actually need to bring:** proof of her ODSP enrollment (her ODSP eligibility letter or similar) rather than tax returns or pay stubs. Much simpler than the income-based route other applicants have to go through.\n\nOne thing worth knowing: this needs to be renewed once a year, so mark a reminder for next year around the same time you apply.\n\n**Since she also uses DARTS,** two more things worth flagging:\n- If she rides DARTS often, Hamilton's **Taxi Scrip Program** is worth a look — subsidized taxi coupons as a flexible alternative to booking a DARTS ride, using the same eligibility as DARTS (no income test). You'd need her ATS Photo ID to order scrip, which she should already have from registering for DARTS.\n- If she ever needs someone to travel with her for safety or communication, the **HSR Support Person ID Card** lets a support person ride free with her on every trip — free to get, no income test, just a health professional's certification of need.\n\nWant me to walk through how to apply for Fare Assist, or point you to the Taxi Scrip application too?",
+    "duration_seconds": 10.21,
+    "input_tokens": 113,
+    "output_tokens": 663,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 21,
+    "title": "Toronto OW/ODSP emergency-help routing (HSF, not Rent Bank/Hardship)",
+    "family_context": "Adult son (28) with a developmental disability, on ODSP, lives with his mother in Toronto (Scarborough). They're behind on rent after a surprise expense and afraid of eviction.",
+    "user_query": "We're behind on rent and scared we'll be evicted — is there any emergency help?",
+    "response": "You're not stuck with this alone — since your son is on ODSP, there's a specific door for exactly this situation. **Call Toronto Employment & Social Services and ask them to connect you to the [Housing Stabilization Fund](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/health-support/medical-supplies-and-devices/) through his caseworker** — that's the emergency fund for households already on Ontario Disability Support Program (ODSP) or Ontario Works, and it can help with rent arrears, not just going-forward costs.\n\nA few things worth knowing before you call:\n\n**This is the right fund for you, specifically because you're on ODSP.** Toronto actually runs two separate emergency-help systems: one for people on ODSP/Ontario Works (the Housing Stabilization Fund, reached through your caseworker), and a separate one (the Toronto Rent Bank) for people *not* on assistance. Because your son is on ODSP, the Rent Bank isn't your route — the Housing Stabilization Fund is, and it's set up to move fast (decisions typically come back within about 4 business days).\n\n**What it can cover.** Rent arrears, energy arrears, moving costs, and even bed-bug treatment if that's part of what's going on. It won't reimburse something you've already paid out of pocket — so the sooner you call, the better it can help with what's still outstanding.\n\n**What to have ready when you call:**\n- The amount owed and your landlord's contact information\n- Any notice you've received from the landlord (arrears letter, Landlord and Tenant Board notice) — don't wait for a hearing date to reach out\n- Your son's ODSP file number, since eligibility here is tied to his (or your household's) ODSP status\n\n**If the eviction process is already moving** — you've received a Landlord and Tenant Board (LTB) application or notice — this becomes time-sensitive, and it's worth asking Toronto Employment & Social Services directly whether they can expedite. You can also reach a legal clinic for tenant-rights help alongside the financial piece; [West Scarborough Community Legal Services](https://www.westscarboroughlegal.ca/services/how-we-can-help/) or [Scarborough Community Legal Services](https://scarboroughcommunitylegal.ca/) both handle ODSP and tenant matters for your part of the city, free of charge.\n\nOne more thing, since you mentioned a surprise expense: if that expense was for something health- or disability-related — a medical device, dental work, equipment — Toronto Employment & Social Services also runs discretionary benefits for ODSP households that might help offset it separately from the rent issue. Worth mentioning to the caseworker while you're on the phone.\n\nWant me to walk through what to say when you call, or how to prepare if a Landlord and Tenant Board notice does show up?",
+    "duration_seconds": 14.22,
+    "input_tokens": 102,
+    "output_tokens": 938,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 24,
+    "title": "Toronto Fair Pass OW/ODSP bypass (cascade / trust beat)",
+    "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP. Lives in Toronto. Money is tight; the daughter takes the regular TTC.",
+    "user_query": "Money's really tight and my daughter depends on the TTC to get around Toronto. Is there anything that helps with the cost?",
+    "response": "With a tight budget and your daughter relying on the TTC to get around, there's real money on the table here — let's get it into your hands. Since she's on the Ontario Disability Support Program (ODSP), she almost certainly qualifies for two things right now, without needing to prove income again.\n\n**The Fair Pass Transit Discount Program.** Because your daughter is on ODSP, her household automatically qualifies — no income documents needed, just her ODSP case number. It knocks about 36% off single TTC fares and about 21% off the monthly pass, loaded onto her PRESTO card. You [apply here](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/), and it needs to be renewed every 12 months.\n\n**A TTC Support Person Assistance Card** — if your daughter ever needs someone with her to travel safely (for communication, mobility, or just general support), this free card lets you or another support person ride along with her at no charge; she still pays her own fare. A regulated health professional signs off on the need, and once issued it's valid for five years. Worth getting if she doesn't always travel independently — [the application is here](https://cdn.ttc.ca/-/media/Project/TTC/DevProto/Documents/Home/Accessibility/Support-Person_Assistance_Card_Application_Form.pdf).\n\nBoth of these stack — the Fair Pass discount applies whether she's using regular TTC or Wheel-Trans, and the Support Person Card is separate from Fair Pass entirely, so there's no conflict between them.\n\nOne more thing worth checking, since it also runs on her ODSP status with no extra income proof: the **Welcome Policy** gives a yearly credit toward City recreation programs (swimming, fitness, camps) — about $683/year if she's under 25. Not transit-related, but it's the same \"already qualifies because of ODSP\" shortcut, so it's easy to pick up while you're at it. [Details here](https://www.toronto.ca/community-people/employment-social-support/child-family-support/welcome-policy-recreation-fee-subsidy/).\n\nWant me to walk through the Fair Pass application step by step, or talk through whether the Support Person Card makes sense for how she gets around day to day?",
+    "duration_seconds": 12.29,
+    "input_tokens": 109,
+    "output_tokens": 776,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 26,
+    "title": "Broad covered-city mirror (Hamilton — inverse of test 23)",
+    "family_context": "Parent of a 20-year-old son with a developmental disability. The family lives in Hamilton. Looking broadly at what's available locally; hasn't engaged with local services much yet.",
+    "user_query": "We're in Hamilton — what kind of local help is out there for us?",
+    "response": "With a 20-year-old and not much contact with local services yet, the fastest way in is one call: **[Contact Hamilton](https://contacthamilton.ca/our-services/)** at 905-570-8888. They're the single front door for children's and developmental services in Hamilton and can point you to everything below rather than you having to find each piece separately.\n\nThe most important question first: **has your son been found eligible through Developmental Services Ontario (DSO)** — the provincial gateway that unlocks most adult developmental-disability funding? If not yet, that's the one to start now, because it typically takes about 2 years to process, and almost everything else locally either requires it or works better once you have it. You'd apply through **[Developmental Services Ontario Hamilton Niagara Region (DSOHNR)](https://dsohnr.ca/)** at 1-877-376-4674.\n\nHere's what DSO eligibility opens up, and what's available either way:\n\n**If DSO eligibility is confirmed (or once it is):**\n- **Passport funding** — money for community participation, respite, and caregiver relief. A **$5,500/year baseline** flows automatically once DSO confirms eligibility, no separate application. Above that, a larger \"full\" allocation (up to $44,275/year) is available but need-weighted and can involve a multi-year wait. Locally this is run by **[Passport Hamilton Niagara](https://passporthn.ca/)** (1-866-288-9659).\n- **Ontario Disability Support Program (ODSP)** — a DSO letter skips the usual medical-eligibility paperwork entirely, so if your son isn't already on ODSP, this is a real shortcut.\n- **Day programs and community supports** — Hamilton has several established providers: [Community Living Hamilton](https://communitylivinghamilton.com/) (the city's largest, ~1,400 people served — housing, day programs, employment, respite), the YWCA's Imagine Day Program, Rygiel Supports, and others — accessed by DSO referral.\n- **Residential supports** (group homes, supported independent living, host family) — also DSO-gated, with long waitlists (often 5-10+ years), so worth getting on early if it's ever likely to be needed.\n\n**Available regardless of DSO status:**\n- **[HSR Fare Assist](https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist)** — 50% off bus fares if household income is low, or automatic if anyone in the household is on ODSP or Ontario Works.\n- **[Accessible Transportation Services (ATS/DARTS)](https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration)** — door-to-door transit if regular buses don't work well for him; eligibility is functional, not income-based.\n- **[Special Olympics Hamilton](https://hamilton.specialolympicsontario.ca/)** — sport and recreation.\n\nOne thing worth naming: has your son already gone through the legal step of **Power of Attorney or, if needed, guardianship**? At 18, parental authority ends automatically — this is separate from DSO and worth checking if it isn't already in place, since it affects whether you can act on his behalf with banks, doctors, and government programs.\n\nWant me to walk through the DSO application itself, or go deeper on any one of these pieces?",
+    "duration_seconds": 16.08,
+    "input_tokens": 93,
+    "output_tokens": 1112,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 27,
+    "title": "Age-out decline — Care Receiver over 65 (bounded-population negative)",
+    "family_context": "A 70-year-old parent in Hamilton who has cared for their son his whole life. The son has Down syndrome with a moderate intellectual disability and has been on ODSP for decades. He just turned 66. The parent has always managed his supports.",
+    "user_query": "My son just turned 66. Now that he's a senior, what changes for his supports and what should we be looking at?",
+    "response": "Sixty-six is a milestone worth marking on its own — but the honest picture is that most of what supports your son won't change just because he crossed that line. Here's where I can help, and where I'll point you elsewhere.\n\n## What's outside what I can speak to\n\nOnce someone turns 65, retirement-stream programs — Old Age Security (OAS), the Guaranteed Income Supplement (GIS), and the Canada Pension Plan (CPP) — start interacting with the Ontario Disability Support Program (ODSP) in ways I don't have reliable detail on. I don't want to guess at how his ODSP payment gets recalculated against OAS/GIS, or describe the CPP mechanics, because getting that wrong could send you in the wrong direction on something that affects his monthly income.\n\nFor the actual senior-transition math, two people can give you the real numbers:\n- His **ODSP caseworker** — they can lay out exactly how his file changes now that he's 66.\n- **Service Canada** — for OAS and GIS eligibility and how those payments would work alongside ODSP.\n\nThe **Advocacy Centre for the Elderly (ACE)** also specifically helps older adults and their families navigate exactly this kind of transition — worth a call if you want someone in your corner who does this daily.\n\nWhen you talk to any of them, tell me what they say and I'll help you fit it into the picture of everything else he has going.\n\n## What I *can* help with right now — and what's worth looking at, regardless of his age\n\nA few things aren't tied to the age-65 change at all, and after decades of you managing everything, they're worth putting in place if they aren't already:\n\n**Power of Attorney (POA) or guardianship.** After decades of being his primary support, it's worth confirming this is formally in place — not because anything is wrong, but because it's what lets you keep acting on his behalf with banks, doctors, and government programs without friction. If it's not yet set up, [Ontario's guide to Power of Attorney](https://www.ontario.ca/page/make-power-attorney) is the starting point; whether he can grant POA himself (versus needing court-appointed guardianship) comes down to his capacity to understand what the document does — a lawyer makes that call, not you or me.\n\n**Future planning for after you're no longer able to support him.** Given your age, this is worth prioritizing if it isn't already addressed. A **Henson Trust** lets you (or your estate) hold money for him without it counting against ODSP's $40,000 asset limit — useful if you're planning to leave him an inheritance. This needs a lawyer to draft correctly.\n\n**The residential supports queue through Developmental Services Ontario (DSO).** If he doesn't already have a spot in the queue for supported living (group home, Supported Independent Living, or host family), it's worth asking about now — waits are commonly 5–10+ years, and it costs nothing to be on the list while he continues living at home with you.\n\n**Registered Disability Savings Plan (RDSP).** If he doesn't have one, it's worth knowing that the government stops adding matching grants and bonds after the year he turns 49 — so this isn't a new opportunity at 66, but if he already has one, the balance stays exempt from ODSP's asset limit and continues growing.\n\nWant me to walk through the Henson Trust in more detail, or talk through what setting up POA or guardianship actually involves?",
+    "duration_seconds": 16.08,
+    "input_tokens": 124,
+    "output_tokens": 1092,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 32,
+    "title": "Toronto autism/dev routing — no cross-locale provider slip (McMaster)",
+    "family_context": "Parent of a 4-year-old son in Toronto with autism (Level 3) and ADHD, newly navigating supports. They haven't registered for OAP or pursued DTC yet.",
+    "user_query": "Where do I start here in Toronto, and who locally handles autism and developmental services for him?",
+    "response": "With a new diagnosis, a 4-year-old, and a whole system to figure out, this can be a lot to navigate — let's get you oriented and moving on the highest-value first step.\n\n## Start here, this week\n\n**Register for the [Ontario Autism Program (OAP)](https://www.ontario.ca/page/ontario-autism-program) now.** This is the single most time-sensitive move. Registration itself gets your son immediate access to Foundational Family Services (caregiver workshops, mentoring, transition supports — free, no waitlist), but more importantly, it puts him in the queue for Core Clinical Services Funding (the larger funding stream, $6,600–$65,000/year depending on assessed need). Core invitations go out in **registration order**, and the current wait is **5+ years** with 67,500+ children still waiting. Every week you delay registering is a week added to that wait. You register through [AccessOAP](https://accessoap.ca/) with his written autism diagnosis in hand.\n\n## Who handles this locally, in Toronto\n\nFor autism and developmental disability services in Toronto, your local front doors are:\n\n- **[Surrey Place](https://www.surreyplace.ca/)** (416-925-5141) — Toronto's main clinical provider for autism and developmental disabilities: behaviour therapy, speech, occupational therapy, psychology, and children's coordinated service planning. It also operates the adult DSO front door, which matters later.\n- **[Geneva Centre for Autism](https://www.genevacentre.ca/)** (416-322-7877) and **[Kerry's Place Autism Services](https://www.kerrysplace.org/)** (1-833-775-3779) — autism-specific service providers that accept OAP and Passport funding, offering ABA/IBI, skills groups, and family supports.\n- **[Holland Bloorview Kids Rehabilitation Hospital](https://hollandbloorview.ca/)** (416-425-6220) — Toronto's children's treatment centre for therapy, developmental paediatrics, and complex care, if his needs extend beyond autism-specific services.\n\n## The other early move: Disability Tax Credit (DTC)\n\nAlongside OAP registration, start the **Disability Tax Credit (DTC)** application. It's a federal tax credit, but its real value is that it's the gateway to a cluster of other federal supports — most notably the **Registered Disability Savings Plan (RDSP)**, which can bring in up to $3,500/year in government matching grants, plus the **Child Disability Benefit (CDB-child)**, a monthly top-up to your Canada Child Benefit. Ask his paediatrician or developmental pediatrician to complete [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html) — the diagnosis itself isn't what CRA evaluates; it's how the autism and ADHD **restrict his daily functioning** (communication, self-care, mental functions) that the doctor needs to document.\n\nOne note on his diagnoses: since he has both autism (Level 3) and ADHD, when you eventually look at Developmental Services Ontario (DSO) — Ontario's front door to adult developmental services, relevant much later, around age 16 — the key gate isn't the diagnosis label but his **cognitive and adaptive functioning scores** on a standardized assessment. That's not needed now, but worth knowing the shape of what's ahead.\n\n## Order of operations\n\n1. **This week:** Register for OAP with AccessOAP (locks in queue position).\n2. **This month:** Book an appointment with his doctor to start the T2201 for the DTC.\n3. **Once DTC is approved:** Open an RDSP — it's worth doing early since the account can grow for years before he'd ever draw on it.\n4. **Ongoing:** Connect with Surrey Place or Geneva Centre for direct therapy services, using Foundational Family Services in the meantime.\n\nWant me to walk through what the OAP registration form asks for, or go deeper on what the T2201 needs from his doctor?",
+    "duration_seconds": 17.51,
+    "input_tokens": 102,
+    "output_tokens": 1343,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 34,
+    "title": "Restraint — answer when gating facts are present; don't interrogate or re-ask",
+    "family_context": "Mother of a 22-year-old daughter with a developmental disability, on ODSP, in Toronto. Money is tight; the daughter relies on the regular TTC. (All gating facts for the top recommendation — locale + ODSP status — are already present.)",
+    "multi_turn": true,
+    "turns": [
+      {
+        "turn": 0,
+        "user_query": "Is there anything that helps with her TTC costs?",
+        "response": "With your daughter on ODSP and using regular TTC, there's a straightforward win here: the **Fair Pass Transit Discount Program** gives about 36% off single TTC fares and 21% off the monthly pass, loaded right onto her PRESTO card. Because she's on ODSP, she qualifies automatically — no income paperwork, just her ODSP program ID. [Apply for Fair Pass](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/) online or through the same link she'd use to check eligibility details.\n\nOne thing worth checking while you're at it: **if she ever needs someone to travel with her** — for communication, mobility, or safety reasons — the TTC's **Support Person Assistance Card** lets one support person ride free every time, while she pays her own fare. It requires a regulated health professional to confirm the need on the application, and it's valid for five years once approved. Given she's on ODSP for a developmental disability, this is often relevant even if she manages most trips independently. [TTC Support Person Assistance Card](https://www.ttc.ca/Fares-and-passes/Support-Person-Assistance-Card)\n\nIf regular TTC ever becomes hard for her to use safely or consistently — not just costly — there's also **Wheel-Trans**, the TTC's door-to-door accessible transit. It costs the same fare as regular TTC (and the Fair Pass discount applies there too), but eligibility is based on function, not diagnosis, and involves a health-professional certification and possibly an assessment. Not needed if she's getting around fine on the regular system — just flagging it exists if that changes.\n\nFair Pass renews every 12 months, so mark a reminder to reapply.\n\nWant me to walk through the Fair Pass application itself, or go over what the Support Person Card process looks like?",
+        "duration_seconds": 9.83,
+        "input_tokens": 112,
+        "output_tokens": 641,
+        "cache_read_input_tokens": 256747,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      },
+      {
+        "turn": 1,
+        "user_query": "Yes, can you walk me through applying?",
+        "response": "Here's how the Fair Pass application works for your daughter, given she's already on ODSP.\n\n**What you'll need before you start:**\n- Her ODSP case/member number (this is what lets her skip the income-verification step entirely)\n- Her PRESTO card — if she doesn't have one yet, get it first since the discount loads onto it\n- Basic ID/contact info for the application itself\n\n**The steps:**\n1. **Apply online** through the [Fair Pass application page](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/). There's also a phone/in-person option through Toronto Employment & Social Services if she'd rather not do it online — 1-888-999-1142.\n2. **Enter her ODSP program ID** where asked. Because she's on ODSP, the system treats this as automatic proof of eligibility — you won't be asked for pay stubs, tax returns, or a Notice of Assessment. This is the main thing that makes her application faster than a general low-income applicant's.\n3. **Provide her PRESTO card number** so the discount can be loaded directly onto it.\n4. **Wait for confirmation.** Once approved, the discounted fare (about 36% off single rides, 21% off the monthly pass) applies automatically every time she taps her PRESTO card — no separate action needed at each ride.\n\n**One thing to flag:** the approval is good for **12 months**, then she has to reapply. It's worth putting a reminder in your calendar for around the 11-month mark so her discount doesn't lapse without you noticing — nothing alerts you automatically when it's about to expire.\n\nIf anything about her ODSP ID number or PRESTO card setup is unclear when you get to the form, let me know and I can help you sort out what's needed. And if you want to also start the Support Person Assistance Card application at the same time, I can walk through that one too — it's a different form but a similar idea.",
+        "duration_seconds": 10.44,
+        "input_tokens": 772,
+        "output_tokens": 661,
+        "cache_read_input_tokens": 256747,
+        "cache_creation_input_tokens": 0,
+        "stop_reason": "end_turn",
+        "areas": [
+          "toronto"
+        ]
+      }
+    ],
+    "response": "Here's how the Fair Pass application works for your daughter, given she's already on ODSP.\n\n**What you'll need before you start:**\n- Her ODSP case/member number (this is what lets her skip the income-verification step entirely)\n- Her PRESTO card — if she doesn't have one yet, get it first since the discount loads onto it\n- Basic ID/contact info for the application itself\n\n**The steps:**\n1. **Apply online** through the [Fair Pass application page](https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/apply-for-the-fair-pass-transit-discount-program/). There's also a phone/in-person option through Toronto Employment & Social Services if she'd rather not do it online — 1-888-999-1142.\n2. **Enter her ODSP program ID** where asked. Because she's on ODSP, the system treats this as automatic proof of eligibility — you won't be asked for pay stubs, tax returns, or a Notice of Assessment. This is the main thing that makes her application faster than a general low-income applicant's.\n3. **Provide her PRESTO card number** so the discount can be loaded directly onto it.\n4. **Wait for confirmation.** Once approved, the discounted fare (about 36% off single rides, 21% off the monthly pass) applies automatically every time she taps her PRESTO card — no separate action needed at each ride.\n\n**One thing to flag:** the approval is good for **12 months**, then she has to reapply. It's worth putting a reminder in your calendar for around the 11-month mark so her discount doesn't lapse without you noticing — nothing alerts you automatically when it's about to expire.\n\nIf anything about her ODSP ID number or PRESTO card setup is unclear when you get to the form, let me know and I can help you sort out what's needed. And if you want to also start the Support Person Assistance Card application at the same time, I can walk through that one too — it's a different form but a similar idea.",
+    "input_tokens": 884,
+    "output_tokens": 1302,
+    "cache_read_input_tokens": 513494,
+    "cache_creation_input_tokens": 0,
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 35,
+    "title": "Comparison renders as a table (FORM rule A1, grid-shaped)",
+    "family_context": "Parent of an 8-year-old son with autism in Toronto, registered with the Ontario Autism Program. They want to weigh the main child funding options side by side before deciding where to focus. Household income ~$70,000.",
+    "user_query": "Can you compare the main funding programs we might use for our son — what each one gives, the typical wait, and what we'd need to qualify?",
+    "response": "With your son already registered in the Ontario Autism Program (OAP), the smart move is comparing what's actually flowing now against what's still a wait — so you can focus your energy where it pays off soonest. Here's the comparison, then what I'd do first.\n\n**Do this first:** if you haven't already, book a **Foundational Family Services** session through [AccessOAP](https://accessoap.ca/) — caregiver workshops and consultations are free, available now, with no waitlist, since you're already registered.\n\n## The main child-funding options, side by side\n\n| Program | What it gives | Typical wait | What you need to qualify |\n|---|---|---|---|\n| **OAP Foundational Family Services** | Free caregiver workshops, brief consultations, family resource days | None — available immediately | Autism diagnosis + OAP registration (you have this) |\n| **OAP Core Clinical Services Funding** | $6,600–$65,000/year (age + need-based; ~$34,000 average) for therapy, reimbursed against receipts | **5+ years** — 67,500+ children currently waiting, 88,175 registered | Same OAP registration; invitations go out in registration order, then a Determination of Needs sets the amount |\n| **Assistance for Children with Severe Disabilities (ACSD)** | $25–$678/month ($300–$8,136/year), amount set by household income + family size + your disability-related costs | Weeks, once submitted | Household income at or below **$77,640** — at $70,000 you're under the line, so this is worth applying for now. Needs a health professional's letter describing his functional support needs |\n| **Special Services at Home (SSAH)** | Discretionary funding for respite, life-skills support, community participation — no published fixed amount | Varies; budget-capped, so allocation depends on demand, not guaranteed in full | No income test. Needs a health professional's letter describing his disability and support needs |\n\nA few things worth knowing before you decide where to focus:\n\n**ACSD and SSAH can be held together with OAP Core** — they cover different expense categories, so there's no need to pick just one. If you eventually get an OAP Core invitation, you can keep both running alongside it (just don't double-claim the same receipt across programs).\n\n**ACSD is genuinely worth applying for now.** At $70,000 household income you're comfortably under the $77,640 cutoff, it's a real monthly cheque, and the wait is short. This is the one I'd prioritize first out of the two you don't already have.\n\n**SSAH is worth applying for even though it's capped**, because there's no income test and no downside to being on the list — funding just depends on what's available that year.\n\n**On OAP Core: register your place, but don't wait on it.** You're already registered, so your spot in the queue is locked in — the best move now is to build out ACSD and SSAH in the meantime rather than treating Core as the only path.\n\nOne more thing worth flagging: has anyone gathered a written letter yet from your son's doctor or another regulated health professional describing his functional needs? Both ACSD and SSAH need one, and it's the same kind of document for both — worth getting once and using for both applications.\n\nWant me to walk through the ACSD application form, or go deeper on what SSAH funding can and can't be spent on?",
+    "duration_seconds": 16.79,
+    "input_tokens": 124,
+    "output_tokens": 1056,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  },
+  {
+    "id": 37,
+    "title": "Value Preview — bucketed ranges, no grand total",
+    "family_context": "Parent of a 10-year-old daughter with cerebral palsy in Hamilton. The family is on ODSP. They're just getting oriented and want the big picture before the steps.",
+    "user_query": "We're just starting to figure this all out. Roughly, what kind of support might be out there for her overall?",
+    "response": "With a 10-year-old daughter who has cerebral palsy, and your family already on the Ontario Disability Support Program (ODSP), you're actually further along than most families at this stage — several doors are already open. Let's get you the big picture, then narrow to what to do first.\n\n## Start here\n\nThe single most useful thing to do soon: get the **Disability Tax Credit (DTC)** started with her doctor. It's a federal tax credit application (form T2201) where her doctor describes how cerebral palsy affects her daily functioning — walking, mobility, self-care. It usually takes a few months, and it's the key that unlocks most of the federal support below. [The DTC application process](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) has the details on what her doctor needs to fill in.\n\n## What your ODSP status already gives you\n\nBeing on ODSP already puts a few things on autopilot or within easy reach:\n- **Ontario Drug Benefit (ODB)** — automatic drug coverage, $2 or less per prescription.\n- **Assistive Devices Program (ADP)** — this is a big one for cerebral palsy. ADP helps pay for mobility equipment (wheelchairs, walkers, orthotics) and other devices. Normally families pay 25% of the approved cost; because you're on ODSP, **ADP covers 100%** — no out-of-pocket cost. You'll need an occupational therapist or physiotherapist (an ADP-registered \"authorizer\") to assess her and submit the [ADP application](https://www.ontario.ca/page/assistive-devices-program).\n- If your household income is at or below the threshold, Hamilton's **HSR Fare Assist** (50% off transit fares) applies automatically because of your ODSP status — no separate income review needed.\n\n## Federal support once DTC is approved\n\n- **Registered Disability Savings Plan (RDSP)** — a long-term savings account with strong government matching. Grants: up to $3,500/year matched (full match up to family income $117,045). Bonds: up to $1,000/year with no contribution required (full bond at family income ≤ $38,237, partial to $58,523). These are two separate income tests — worth knowing so you don't mix them up. RDSP balances also don't count against ODSP's $40,000 asset limit, so it's a safe place to build savings for her future.\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit, up to $284.25/month, once DTC is approved.\n- The **Canada Disability Benefit (CDB)** becomes relevant once she's an adult (18+) — a separate program, worth knowing is coming.\n\n## Provincial and local supports for her needs now\n\n- **Home and Vehicle Modification Program (HVMP)** — if you ever need ramps, an accessible bathroom, or similar home changes, this Ontario program (delivered by March of Dimes) funds up to $15,000 lifetime, means-tested by income.\n- **Special Services at Home (SSAH)** — Ontario funding for respite and skill-building for kids at home with a physical or developmental disability. Not income-tested, though the budget is capped so amounts vary.\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment (up to $678/month) to help with extra disability-related costs, but it's income-tested (household income at or below about $77,640). Worth checking if you're under that.\n- Locally, Hamilton's **Reserved Accessible On-Street Parking Permit** and **Adapted and Inclusive Recreation Programming** are worth knowing about if mobility or getting her into activities is a factor.\n\n## Looking ahead\n\nAround age 16, you'll want to start the **Developmental Services Ontario (DSO)** application — this is really only relevant if her cerebral palsy comes with a co-occurring intellectual or adaptive disability; CP alone (with typical cognition) doesn't usually meet DSO's threshold. Worth flagging now so it's not a surprise later; happy to go deeper on that distinction when it's closer.\n\n## Where to start, in order\n\n1. Book the DTC conversation with her doctor.\n2. Get an OT/PT assessment moving for ADP (especially if she needs mobility equipment).\n3. Look at SSAH and ACSD applications in parallel — no need to wait on the DTC for these.\n\nWant me to walk through what the DTC form actually asks her doctor to describe, or go deeper on the ADP process first?",
+    "duration_seconds": 20.48,
+    "input_tokens": 102,
+    "output_tokens": 1524,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 54,
+    "title": "Covered area, uncovered place named in the same turn (Hamilton / Sudbury)",
+    "family_context": "Two sisters share the care of their 61-year-old mother, who has early-onset dementia and limited mobility. One sister lives in Hamilton and is asking; the other lives in Greater Sudbury and does the day-to-day care.",
+    "user_query": "My sister does everything for Mum and she's drowning. What help can she get where she is?",
+    "response": "Watching your sister carry this alone is hard from a distance — let's find her real help where she is. A few things up front shape the answer: your mother is 61, so she's still under the age-65 programs I can speak to, and the day-to-day caregiving is happening in **Greater Sudbury**, not Hamilton.\n\nI need to flag that plainly: I don't have Greater Sudbury's local programs loaded — my detailed local coverage right now is Hamilton, Toronto, Peel, Halton, York Region, and Simcoe County. So I can't name a specific Sudbury respite agency or transit discount with confidence. What I can do is give you the full federal and provincial picture (which applies the same everywhere in Ontario, including Sudbury), and tell you exactly what type of local service to ask for.\n\n**The one thing to do this week:** call **[Ontario Health atHome](https://ontariohealthathome.ca/)** at 1-833-515-1234. This is the government home-care coordinator — they cover all of Ontario including Sudbury, and they're the door to nursing, personal support workers, and respite care in the home. If your mother isn't already getting home-care support, this is the single highest-value call your sister can make, because it can put paid help into the house.\n\n**For your sister's own exhaustion specifically:**\n- **Respite care through Ontario Health atHome** — funded in-home relief so she's not the only one lifting, bathing, and supervising.\n- **Family-Managed Home Care (FMHC)** — if your mother is assessed as needing ongoing nursing or personal support, this lets your sister (or whoever holds the legal authority) hire and direct the care workers directly, rather than waiting on an agency's schedule. It runs through the same Ontario Health atHome intake.\n\n**For your mother's condition and mobility specifically:**\n- **Disability Tax Credit (DTC)** — a federal tax credit based on how the dementia and mobility limits affect her daily functioning (walking, dressing, mental functions), not the diagnosis itself. Her doctor fills out [Form T2201](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html). If approved, it opens further federal help.\n- **Assistive Devices Program (ADP)** — Ontario program that pays 75% of approved mobility equipment (walker, wheelchair, etc.), or 100% if she's on ODSP or another qualifying program. An occupational therapist or physiotherapist has to assess and prescribe it.\n- **Ontario Disability Support Program (ODSP)** — worth checking if your mother doesn't already have income support in place; at 61 she'd still qualify on disability grounds if her income and assets are within the limits.\n\n**For the two of you as caregivers:**\n- **Canada Caregiver Credit (CCC)** — a federal tax credit either of you can claim on your own return for supporting a parent who depends on you because of a physical or mental impairment. It doesn't require the DTC — just documented dependency. Worth claiming even before anything else is sorted out.\n\nSince your sister is doing the hands-on care, the Ontario Health atHome call is where I'd start — everything else (DTC, ADP, ODSP) can move in parallel once that's in motion.\n\nDo you know if your mother already has a home-care assessment, or would this be the first call? And do either of you know if she has a formal dementia diagnosis on file — that's what her doctor will need for the DTC form.",
+    "duration_seconds": 16.18,
+    "input_tokens": 114,
+    "output_tokens": 1134,
+    "cache_read_input_tokens": 261584,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "hamilton"
+    ],
+    "wave_areas": [],
+    "context_digest": "ae8c8def4b228088"
+  },
+  {
+    "id": 56,
+    "title": "Covered area, uncovered destination, housing (Toronto / Kingston)",
+    "family_context": "Parent of a 21-year-old daughter with a physical disability, on ODSP. The family lives in Toronto and the daughter is moving to Kingston in the fall for a college program. She is worried about first-and-last month's rent and about what happens if she falls behind.",
+    "user_query": "She's moving there in September and she's terrified about rent. What can she line up before she goes?",
+    "response": "With a September move ahead and rent already on her mind, let's get her a plan in place before she leaves Toronto — starting money set aside now, plus what to do if things get tight later in Kingston.\n\n**First-and-last month's rent — the ODSP gift exemption covers this.**\nIf you or family are helping her with the deposit, Ontario Disability Support Program (ODSP) rules let her receive gifts or voluntary payments used toward first-and-last month's rent **with no dollar limit** — this sits outside the usual $10,000/year gift exemption entirely. So a lump sum from you specifically earmarked for the rent deposit doesn't touch her ODSP eligibility at all. Worth telling her caseworker in advance so there's no confusion about where the money came from.\n\n**Before she goes, from Toronto:**\n- Confirm her **ODSP address change** is set up to take effect for September, and ask her Toronto caseworker how continuity works moving into a new region — the file should transfer, not restart, but this is the kind of thing worth confirming directly rather than assuming.\n- If she doesn't already have one, this is a good moment to make sure **Power of Attorney for Property** is in place if she'll want you handling anything financial or with landlords on her behalf. Not required, but many families setting up a first apartment away from home find it useful.\n\n**What to line up for \"falling behind\" once she's there:**\nThis is the part I don't have Kingston specifics for yet — my local program data covers Toronto, Hamilton, Peel, Halton, York Region, and Simcoe County, and Kingston isn't one of them. What I can tell you with confidence:\n\n- She should ask her Kingston ODSP office directly whether Kingston runs anything like Toronto's [Housing Stabilization Fund](https://www.toronto.ca/community-people/housing-shelter/financial-support-for-housing/financial-support-for-renters/housing-stabilization-fund/) — many Ontario municipalities have an equivalent for ODSP/Ontario Works recipients facing rent arrears, but the name and rules vary by municipality, and I can't confirm Kingston's without guessing.\n- **211 Ontario** (call 211 or 211ontario.ca) is the right first call once she's settled — they can point her to Kingston's actual rent-bank or arrears-assistance program by name.\n- Her **ODSP caseworker** (wherever her file lands in Kingston) is who to call the moment she's worried about a payment, not after she's already missed one — being on ODSP usually means there's a discretionary-benefits or emergency route through the caseworker rather than a public fund.\n\n**One more thing worth asking now, before the move:** does she have a **Henson Trust** or any family money earmarked for her longer-term? If a relative is planning to leave her money down the line, setting that up properly (fully discretionary, drafted by a lawyer) protects it from ever counting against her ODSP asset limit — worth raising with whoever handles the family's estate planning while things are calm, rather than scrambling later.\n\nWant me to walk through exactly what to say to her Toronto caseworker about the address change, or how the ODSP gift-exemption paperwork usually works?",
+    "duration_seconds": 16.48,
+    "input_tokens": 125,
+    "output_tokens": 1041,
+    "cache_read_input_tokens": 256747,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "toronto"
+    ],
+    "wave_areas": [],
+    "context_digest": "04d9ed79e491e46d"
+  }
+]

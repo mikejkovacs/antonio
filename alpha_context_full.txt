@@ -3153,7 +3153,7 @@ PROGRAMS
   program_id: prog_toronto_fair_pass
   name: Fair Pass Transit Discount Program
   short_name: Fair Pass
-  plain_language_summary: If your household income is low, the City of Toronto's Fair Pass gives you about 36% off single TTC rides, loaded onto your PRESTO card. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your program ID — no income paperwork. The Fair Pass monthly pass ENDED on August 31, 2026; from September 1, 2026 it is replaced by monthly fare capping — pay with the same PRESTO card (or PRESTO in a mobile wallet, Interac debit, or credit card) all month and you ride free after 47 paid trips in a calendar month. The discount does not cover Wheel-Trans-only travel differently; it is the same fare either way.
+  plain_language_summary: If your household income is low, the City of Toronto's Fair Pass gives you about 36% off single TTC rides, loaded onto your PRESTO card. If you or someone in your household is on Ontario Works or ODSP, you qualify automatically with your program ID — no income paperwork. The Fair Pass monthly pass runs until August 31, 2026 and is not being renewed; from September 1, 2026 monthly fare capping replaces it — pay with the same PRESTO card (or PRESTO in a mobile wallet, Interac debit, or credit card) all month and you ride free after 47 paid trips in a calendar month. The discount does not cover Wheel-Trans-only travel differently; it is the same fare either way.
   jurisdiction: local_on
   serves_municipalities: Toronto
   administering_tier: single_tier
@@ -3167,7 +3167,7 @@ PROGRAMS
   means_tested_on: household_income
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: No diagnostic gate. Income-based: household income below 75% of the Statistics Canada Low-Income Measure After-Tax — $22,691 single / $32,090 two persons (updated February 2026 on LIM-AT 2023 data). Applicant 20-64. Being on Ontario Works, ODSP, or Emergency Assistance auto-qualifies (provide program ID, no income documents) — see int_toronto_odsp_ow_fair_pass.
-  typical_annual_value_notes: 36% off adult single fares (~$1.20/trip). MONTHLY PASS DISCONTINUED 2026-08-31 — from 2026-09-01 monthly fare capping replaces it: free rides after 47 paid trips in a calendar month, on the same payment card. A paid trip is the first tap of a two-hour transfer window. 12-month enrollment; reapply to continue.
+  typical_annual_value_notes: 36% off adult single fares (~$1.20/trip). MONTHLY PASS: last day 2026-08-31, not renewed — from 2026-09-01 monthly fare capping replaces it: free rides after 47 paid trips in a calendar month, on the same payment card. A paid trip is the first tap of a two-hour transfer window. 12-month enrollment; reapply to continue.
   application_lifecycle: periodic
   renewal_interval_years: 1
   overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/transit-discount/
