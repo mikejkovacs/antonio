@@ -428,3 +428,114 @@ we set** — E0d could not observe this because it did not run enough agents con
 a wave plan that assumes N parallel finders each with 2 sub-agents will silently serialise above 20.
 
 ---
+
+## 9. The adversarial critic — VERDICT: NOT CONVERGED
+
+Fresh Fable agent, no access to the finders' reasoning. Full report: `notes/w0p2_pool/peel/08_critic.md`
+(§1 findings ×13 · §2 candidates · §3 structural · §4 zero-coverage axes · §5 hunt record).
+**49 tool calls, 8 web searches, 0 of its 2 permitted sub-agents. It did not run out of search.**
+
+| | |
+|---|---|
+| Evidence-complete new shippable finds | **3** |
+| Acceptance bar | **≤2** |
+| **Verdict** | **NOT CONVERGED** |
+| Category axes with zero coverage | **5 named** (§10) |
+
+**Its three finds all sit on ONE axis nobody looked at**, which is the most useful shape a critic
+result can have — it means the miss was structural, not random:
+1. **Peel Regional Police Vulnerable Persons Registry** — verbatim eligibility *"Autistic, on the
+   Autism Spectrum… Wander or get lost and cannot communicate"*; catchment **Brampton and
+   Mississauga only**; published renewal cycles; Project Lantern currency.
+2. **Town of Caledon Vulnerable Persons Registry** — run by **Fire**, not police, because Caledon is
+   policed by the **OPP**, which has no equivalent. *"Renewals are your responsibility. We do not
+   send out notifications for renewal."*
+3. **Epilepsy South Central Ontario** — free, *"early childhood through older adulthood"*,
+   headquartered **in Mississauga** at 250-A Lakeshore Rd E, serving ~40,000 people with epilepsy
+   across Halton/Peel/Hamilton and beyond. **The sweep saw it exactly once, as a name on a school-board
+   committee roster.**
+
+### 9a. What the critic did to the pool's own claims
+**Refuted 2 · ratified 3 with new independent legs · ruled 1 dispute · found 2 pipeline defects.**
+
+- **⚑ REFUTED — my Windrow "highest-value artefact" (§25).** Not unpublished and not unfindable: one
+  exact-phrase search reaches a full record on `centralwesthealthline.ca` (updated 2025-12-02).
+  **All occupants must be 65+; the resident pays $200 a season; it is a paid pilot, not a benefit.**
+  Flipped PHONE → OUT-OF-SCOPE. **And the method error is the bigger half: all four of my "cannot be
+  found" legs were SAME-HOST legs. Four legs on one host is one leg.**
+- **⚑ REFUTED — "Caledon's A–Z read in full".** The Town runs a **Vulnerable Persons Registry** that
+  both my browser pass and a sitemap-spine sub-agent missed. Pool grep for "vulnerable person": **zero
+  hits.** Third Caledon programme that `caledon.ca`'s own indexes fail to surface.
+- **⚖ RULED — the Adult Day Services dispute (§2b) in the orchestrator's favour, on a principle worth
+  keeping:** *a staff report may narrow a row only by a **stated rule**; demographic framing is not an
+  eligibility rule.* Finder 05's OUT-OF-SCOPE is wrong; NEEDS-VERIFICATION with the seniors framing
+  and working-age alternatives stands. It added two legs of its own — a Caredove intake record saying
+  *"Be over 18 years of age"*, and that `peelregion.ca` files ADS under `/services/seniors/`.
+- **⚑ CORRECTED MY CORRECTION (§26)** — the Oliver House **519 phone numbers are RIGHT**; it sits at
+  18186 Heart Lake Rd, **Caledon**, which is in the 519 area code. **Acting on my flag would have
+  broken a working contact.** The cell settlement holds and improves: SHIP-operated, rent-geared-to-income,
+  **CHO 47 beds + Housing With Supports 7 beds**, and HWS is the modern domiciliary-hostel instrument.
+- **✓ RATIFIED** the property-tax devolution, the Peel Renovates absence (adding that **stale
+  third-party aggregators still advertise it as live in 2026, so the row must actively contradict
+  them**), and the respite reversal — by fetching `infopeel.ca` independently.
+- **Two pipeline defects, both real:** the gap-filler's output was **lost** (0 register rows from
+  modality 07), and the school-board sub-agent's **SEAC rosters were collected and never consumed** —
+  six named Peel-serving organisations, including the ESCO it then found itself. *"A modality that
+  collects an enumeration another modality never consumes is a pipeline defect, not a coverage
+  defect — but the effect is identical."*
+- **✓ On flag discipline it cleared us:** 11 of 119 SHIPs carried `NO-ELIGIBILITY-PROSE`, and **3 of 3
+  sampled were verified**.
+
+### 9b. Its structural criticisms — the part worth more than the rows
+1. **The sweep identified SIX indexes and swept FOUR.** `mississaugahaltonhealthline.ca` was
+   *"confirmed alive… not swept"*; **`centralwesthealthline.ca` was never even named as a target**,
+   despite the pool's own repeated discovery that Peel spans two OH regions. **Two unswept indexes,
+   two material finds, by the first agent to look.** For a two-OH-region area the healthline pass is
+   **two** passes, and neither had happened.
+2. **The emergency-services layer was invisible to the sweep's frame.** "Municipal" was framed as
+   parks/recreation/library/tax/transit; **police and fire never appeared as a service layer.** So
+   nobody found that Peel has two police services (Peel Regional Police for the cities, **OPP for
+   Caledon**) and that the disability-registry answer differs **by municipality and by responder**.
+   Toronto (TPS) and York (YRP) publish analogues → **a cross-area blind spot, not a Peel quirk.**
+   It recommends a standing `emergency_services_registry` grid cell **retroactive to Toronto, Halton
+   and Hamilton**.
+3. **The register could not represent disagreement, so it represented it twice** — now fixed, with a
+   collision report in `build_peel_register.py`.
+4. **Caledon's municipal web presence is structurally unenumerable** — stop treating `caledon.ca` as
+   self-describing.
+5. **It endorses the vocabulary-absence problem (§3b) as wave-wide** and drafts a two-vocabulary +
+   off-host-index absence protocol.
+
+---
+
+## 10. Convergence status — NOT CONVERGED, and what remains
+
+**The runbook's rule is that any axis the critic names gets swept before an area is declared
+converged.** Five were named; a dedicated sweep (finder 09) is running against all five plus the two
+unswept healthlines.
+
+| axis | status |
+|---|---|
+| 1. **Emergency-services disability registration** (police/fire VPRs, wandering/elopement) | partially closed by the critic's own two finds; Mississauga Fire, Brampton Fire, the OPP-side answer and the Rovicon/Rubicon portal assigned |
+| 2. **Justice-system involvement** (DD/dual-diagnosis court support, HSJCC Peel) | assigned, unswept |
+| 3. **Sexuality, relationships and abuse-prevention education for people with DD** | assigned, unswept — zero hits pool-wide |
+| 4. **DTC / RDSP / tax-filing help with a disability hook** | assigned as a bounded lookup; expected yield LOW |
+| 5. **Food security with a disability hook** | assigned as a bounded lookup; two providers already found (Caledon Meals on Wheels, Langar Seva) |
+| 6. **The two healthlines** (`centralwesthealthline.ca`, `mississaugahaltonhealthline.ca`) | assigned — the highest-yield item on the list |
+
+**Axes the critic checked and confirmed NOT zero before naming any:** deafblind · guardianship/OPGT ·
+newcomer and culturally-specific disability services · medically-fragile children · autism adult
+services · assistive technology · post-secondary transition · and all four of the original blind
+spots (Indigenous, francophone, EarlyON specialized, fee-for-service DS).
+
+### 10a. The honest state of this area
+- **NOT converged.** Three finds against a ≤2 bar, five axes named, six index-passes outstanding.
+- **247 candidates** in the register; **79 still lack quoted eligibility.**
+- **The `snipeel.ca` tail is UNVERIFIED, not dispositioned** — a 20-record audit of my own name-triage
+  (§27 in the browser file) measured a **5–15% error rate** and recovered a non-profit adult day and
+  vocational programme I would have dropped. **213 records remain triaged by a method the bar
+  forbids.**
+- **Five self-corrections stand against the orchestrator's own work**, and **I caught one of the
+  five.** Three were cases of inferring from a pattern — that rebates stack, that a programme was
+  unfindable, that an area code was wrong — rather than checking a source. **That is the durable
+  finding of this run and it belongs in the runbook, not just in this dossier.**
