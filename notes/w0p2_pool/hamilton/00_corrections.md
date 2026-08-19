@@ -199,3 +199,67 @@ on its own** — no Notice of Assessment needed. Tax-software output is not acce
   **16–29** on the Xperience Annex page. One call to 905-973-5636 settles it. → phone ledger.
 - **A municipal vulnerable-person registry** — not found on hamilton.ca; the usual host is the police
   service (Hamilton Police), which was not swept by the browser pass. **Not asserted as an absence.**
+
+---
+
+## C13. ⚠⚠ A **BINDING STANDING FACT** OF THIS WHOLE SWEEP IS WRONG — and it is wave-wide, not Hamilton-only
+
+**The standing fact, as briefed to every finder in every area:**
+> "United Way Halton & Hamilton dissolved 2026-04-01 — do not cite it as a live body."
+
+**What actually happened: it MERGED. The entity survives, larger, under a new name.**
+
+Finder 02 refused to accept the standing fact against three live sources and flagged it
+NEEDS-VERIFICATION rather than deciding — which is the correct behaviour and is why this was caught.
+The orchestrator then settled it.
+
+**The evidence, in order of strength:**
+1. **`https://www.hipinfo.ca/record/BTN1902` — LOADED-OK, record Last Updated 2026-03-31.** This is
+   Halton's own CIOC community-index record, i.e. a professional information-and-referral body's
+   curated entry, and it carries an explicit FORMER-NAME field reading verbatim:
+   > "**As of April 1, 2026 United Way Halton and Hamilton have merged with Brant United Way, United
+   > Way of Haldimand and Norfolk, and United Way Niagara to become United Way Golden Horseshoe**"
+   Organisation name now: **United Way Golden Horseshoe**. Website **https://www.uwgh.ca/**.
+   Address unchanged: **4210 South Service Rd, Unit 101, Burlington ON L7L 4X5**. Phone unchanged:
+   **905-635-3138 / 1-844-392-7639**.
+   **Areas served: Brant County · Haldimand County · Halton Region · Hamilton (City of) · Niagara
+   Region · Norfolk County.**
+2. Local news (BurlingtonToday, "Four United Way chapters, including Hamilton Halton to merge") —
+   the four chapters "officially came together as United Way Golden Horseshoe on April 1, 2026";
+   **Brad Park**, former president and CEO of United Way Halton and Hamilton, became the merged
+   organisation's **interim president and CEO**. (Article body itself 403s to WebFetch; recorded as a
+   corroborating search-index result, not as a loaded page.)
+3. The legacy site **`https://uwhh.ca/` is still live** with pre-merger branding, "© 2024 United Way
+   of Halton & Hamilton", **no closure or merger notice anywhere on it**, and a **future-dated event,
+   "Mayor's Golf Tournament for United Way in Milton", 2026-09-11**.
+4. `https://redbook.hpl.ca/node/34576` — a live Red Book record "United Way Halton and Hamilton
+   Office", **Last Updated 2026-07-15**, with no closure note. `211ontario.ca` agency profiles for
+   United Way Halton & Hamilton are also still live.
+
+**Confidence it applies to us: HIGH.** Two independent professional directories, a news report and
+the org's own surviving site all agree on the merger; nothing anywhere says "dissolved".
+
+**Why the distinction is not pedantry.** "Dissolved — do not cite it as a live body" tells a family
+that a funder and its funded programmes are gone. The truth is that the same office, the same phone
+number and the same CEO now operate across a **six-county catchment that explicitly includes Hamilton**.
+Under this project's own standing rule — *dissolutions and renames DO get recorded* — this is a rename
+plus a catchment expansion, and the correct instruction is the opposite of the one briefed:
+**cite United Way Golden Horseshoe (uwgh.ca), catchment Halton · Hamilton · Brant · Haldimand ·
+Norfolk · Niagara.**
+
+**⚠ Scope of the damage — this is a WAVE-LEVEL flag, not a Hamilton one.** The false standing fact was
+pasted verbatim into the inventory of every W0 Part 2 area and into every finder's task. Any finder in
+any area that hit a United Way reference was instructed to treat it as dead. **Halton is the area most
+exposed** (it is the other half of the former name, and E0c swept it against the same funder layer).
+The coordinating session should re-check:
+- the shared standing-facts block in `notes/w0p2_pool/00_inventory_*.md` for every area,
+- `notes/provincial_funder_register.md`, which may carry the old entity or the false dissolution,
+- any Halton or Hamilton row or note citing United Way Halton & Hamilton,
+- and whether legacy `uwhh.ca` URLs are stored anywhere — the site is live but is now a legacy brand,
+  so a stored `uwhh.ca` URL will keep returning 200 while pointing at the wrong organisation. That is
+  the worst failure shape: a link that never breaks and is quietly wrong.
+
+**Method note worth keeping.** The live legacy site is the trap here: it returns 200, carries no
+notice, and advertises a *future* event — every signal a freshness check reads as "healthy". Only a
+curated directory record with an explicit former-name field caught it. **A surviving website is not
+evidence that the organisation behind it still exists under that name.**
