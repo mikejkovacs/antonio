@@ -445,3 +445,249 @@ families' fees "decreased by 50% as of December 31, 2022"; 25% rebates backdated
 The page then enumerates **every licensed CWELCC-participating site in Hamilton** (a long list,
 several hundred). Useful as a provider index, **not** a disability row — no disability hook on the
 page itself. The special-needs resourcing route is NOT on this page; chase it separately.
+
+---
+
+### B13. `/people-programs/housing-shelter/housing-supports/canada-ontario-housing-benefit` — LOADED-OK · **settles `cohb_local_admin`** · ⚠ CORRECTION-SHAPED
+**The door is not open, and a generic answer would be wrong in Hamilton exactly as it was in Toronto.**
+> "**In Hamilton, the application process is not open to the public.** Persons experiencing chronic
+> homelessness, victims of abuse and households whose housing allowances are ending have been
+> identified as a priority group to receive this benefit."
+> "COHB applicants must reside permanently in Ontario and be **on, or eligible to be on, the Access
+> to Housing Centralized Waiting List** for Social Housing."
+> "To receive the COHB, applicants must **agree to be removed from the Centralized Waiting List** for
+> social housing. Households cannot receive COHB and Rent-Geared-to-Income (RGI) housing or any
+> other form of housing benefit at the same time."
+Operational: administered by the province (Ministry of Finance); eligibility assessed annually;
+**renewal applications issued each May, must be returned by September 1** — "Clients who do not
+return their annual renewal by the deadline will no longer be eligible… **Reinstatement into the
+program is not permitted.**" (⚠ that deadline is ~2 weeks from this sweep.)
+> "All payments under the COHB program are **exempt as income for the purposes of social assistance**
+> and will not affect benefits from Ontario Works or Ontario Disability Support Program."
+No disability-specific stream — the disability hook is the OW/ODSP income-exemption clause and the
+RGI/ATH waitlist interaction. Disposition: SHIP as a local-administration fact + refresh trigger 1 Sep.
+
+---
+
+### B14. `/people-programs/housing-shelter/housing-supports/emergency-repair-program` — LOADED-OK · **NEW**
+Housing Loans Officer **905-546-2424 ext. 2758**; Housing Services Division, 350 King Street East,
+Suite 110, Hamilton ON L8N 3Y3, ATTENTION: Loans Officer.
+> "The Emergency Repair Program (ERP) is open to **Ontario Works (OW) and Ontario Disability Support
+> Program (ODSP) homeowners** to fund serious and urgent repairs… provided in the form of a **grant
+> up to the amount of $5,000**. Funding for the program is limited and applications will be reviewed
+> on a 'first come, first serve basis' until funding is exhausted."
+Eligibility: current OW or ODSP recipient · own a Hamilton home as sole and principal residence with
+**MPAC assessment at or below $330,000** · confirmed home insurance and proof all insurance and
+funding sources are exhausted · property registered in your name · mortgage, taxes and utilities
+up to date. Two written quotes from licensed, unrelated contractors; all work by a City-licensed
+contractor.
+⚠ **The accessibility line is the whole point and it cuts both ways** — eligible repairs include
+"**accessibility (repairs to existing accessibility modifications only)**", while ineligible repairs
+explicitly include "**accessibility modifications**". So ERP fixes a ramp or lift you already have
+and will not build you one; new modifications are Person with Disabilities Ontario Renovates. Two
+programmes, two officers' worth of confusion, one phone number. This distinction is worth a row.
+
+---
+
+### B15. `/people-programs/housing-shelter/housing-supports/housing-allowances` — LOADED-OK · **NEW** (mod 2024-02-21)
+> "This benefit is **not available to the general public**. The Housing Allowance benefit is
+> reserved for people experiencing chronic homelessness. Applications are identified by **Intensive
+> Case Management teams** among residents currently experiencing homelessness."
+Monthly flat-rate subsidy, "up to **eight years** of affordability", paid **directly to the
+landlord**, unit rent must not exceed **125% of Average Market Rent** (CMHC). Must hold an active
+Access to Housing waitlist application; ends when an RGI offer is made or the applicant leaves the
+waitlist; annual review.
+Amounts by household size: 1–2 adults 0 dependents → room/bach/1-bed → **$350** · +1 dependent →
+2-bed → **$400** · +2 → 3-bed → **$450** · +3–5 → 4-bed → **$500** · +6 → 5+ bed → **$550**.
+> "Allowances have been designed with the intention that there will be no impact to social
+> assistance benefits (Ontario Works, Ontario Disability Support Program)."
+NO-DISABILITY-ELIGIBILITY-PROSE — in scope only via the OW/ODSP interaction and the homelessness
+overlap. Disposition: NEEDS-VERIFICATION, and the "not open to the public" line is the load-bearing
+fact for an honest answer.
+
+---
+
+### B16. `/people-programs/housing-shelter/housing-services/priority-applications` — LOADED-OK · ⚠ **a shippable NEGATIVE fact** (mod 2024-02-21)
+Hamilton's Access to Housing centralized waiting list has **six priority categories**: Special
+Priority Status · Urgent Status · Homeless Status · Newcomer Status · Youth Status · Chronological
+(plus a Terminal Illness stream described inside the same page).
+
+⚠ **There is NO disability or medical-need priority category.** And the one health-based route says
+so in terms that directly exclude our population:
+> "**Terminal Illness** — For people who are terminally ill and the wait list may prevent someone
+> from getting housing. **This is not meant for people who may be suffering from a serious chronic
+> condition, illness or disease.**"
+That is the title-vs-eligibility trap in its purest form and it is the answer to a question families
+actually ask ("does my son's disability move us up the list?"). In Hamilton: **no.**
+
+Quotas as published: "One out of every **five** offers of housing will be made to applicants with
+Homeless status"; "one out of every **10**" for Newcomer; "one out of every **10**" for Youth.
+Youth Status = "a youth must be **16 or 17 years old** at time of housing application."
+Special Priority (abuse, co-resident within six months) and Urgent (abuse, never co-resident or >6
+months ago and legal interventions exhausted) each need a Verification Form plus a professional's
+letter; the eligible professionals are enumerated (doctor, clergy, lawyer, guidance counsellor,
+registered social worker/SSW, teacher, victim services worker, shelter worker, settlement worker,
+law enforcement officer, community health care worker, a housing-provider manager).
+
+---
+
+### B17. `/people-programs/financial-stability-supports/support-programs/dental-denture-services` — LOADED-OK · **NEW**
+Three named routes, and the third is the one families fall through:
+- **ODSP adults and spouses 18+** → "Call the ODSP office at **905-521-7280**" (health card at the dentist).
+- **Children 17 and under on ODSP, ACSD or Ontario Works** → automatically enrolled in **Healthy
+  Smiles Ontario**, card mailed. Questions: **Hamilton Public Health 905-546-2424 ext. 4725**.
+  ServiceOntario INFO line 1-844-296-6306 (TTY 1-800-387-5559).
+- ⚠ **"For ODSP Dependent Adults 18 years of age and older: ODSP dependent adults are **not covered
+  under the 'ODSP dental card'**. ODSP dependent adults are to call Special Supports at
+  **905-546-2590**."**
+  That is precisely our population — an adult child with a disability living in the family home, on
+  the parent's ODSP as a dependent adult — and the default answer ("you're covered by ODSP dental")
+  is **wrong** for them.
+Governing line: "Mandatory and discretionary dental services are available to those receiving
+Ontario Works, Ontario Disability Support Program (ODSP), **Assistance for Children with Severe
+Disabilities (ACSD)**."
+
+---
+
+### B18. `/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations` — LOADED-OK · **NEW** (Halton ships the equivalent — a straight symmetry gap)
+Administered by **Special Supports**, Mon–Fri 08:30–16:30, **905-546-2590**.
+> "The City of Hamilton provides financial assistance on behalf of deceased Hamilton residents who
+> do not have sufficient funds in their estate to fully cover the cost of a basic funeral, burial
+> and/or cremation."
+⚠ **The two traps, both quoted:**
+> "City of Hamilton, Special Supports **must authorize services before a contract is signed**… Special
+> Supports **will not reimburse** the cost of a funeral, burial or cremation **after a contract is
+> signed**."
+> "Special Supports will **not** accept an application to pre-approve arrangements for a person which
+> is not deceased."
+Applicant may be next of kin, any relative, or a "bona fide friend who has assumed responsibility";
+if no family or friends, a professional (nursing-home administrator, hospital representative).
+Unclaimed bodies: the Regional Supervising Coroner issues a written order to Special Supports
+**under the Anatomy Act**. Eligibility is on the deceased's assets/life insurance/property (family
+unit's assets if not single; parent/guardian's eligibility if a minor child). **No application is
+required for people in receipt of OW or ODSP at time of death** — "however, eligibility must be
+reviewed."
+
+---
+
+### B19. `/people-programs/housing-shelter/housing-supports/ontario-renovates-programs` — LOADED-OK · DEPTH on `prog_hamilton_ontario_renovates_pwd`
+Contact **905-546-2424 ext. 2758**. Two streams on one page:
+> "The **Person with Disabilities Ontario Renovates** offers financial assistance to low income
+> households occupied by persons with disabilities who require special modifications to improve
+> accessibility to their residence."
+> "The **Homeowner Ontario Renovates** offers financial assistance to low-income households who own
+> and occupy substandard housing to enable them to repair their dwellings to a minimum level of
+> health and safety."
+Mechanics: a **10-year forgivable loan up to $25,000**, interest-free and payment-free, fully
+forgiven after 10 years if the home stays the sole and principal residence and all requirements are
+met. **If the homeowner ceases to occupy, 10% is forgiven per year and the pro-rated balance is
+repayable.** Full repayment if false information was given or funds misused.
+Eligibility: **maximum total household gross annual income at or below $60,000** · **assessed value
+of the home must not exceed $300,000** · mortgage, property taxes and home insurance paid up with no
+arrears · repair categories Structural, Electrical, Plumbing, Heating, Fire Safety. Approved
+applicants sign a Loan Agreement **registered on title**; legal and registration costs may be an
+eligible cost.
+⚠ Note the two housing programmes use **different property-value ceilings** — Ontario Renovates
+**$300,000** (assessed value) vs Emergency Repair **$330,000** (MPAC). Same officer, same phone.
+
+---
+
+### B20. `/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration` — LOADED-OK · major DEPTH on `prog_hamilton_ats_darts`
+⚠ **The single most-misstated fact about specialized transit, stated plainly by the source:**
+> "ATS is available to people with physical or functional limitations or health conditions that are
+> unable to use the regular HSR bus. **Eligibility for ATS is considered on a case-by-case basis. It
+> is not based on a particular disability or income level.**"
+ATS determines eligibility and registers passengers; **DARTS is the contractor**, not the eligibility
+body. ATS office hours 08:30–16:30 Mon–Fri.
+Process: **up to fourteen (14) calendar days** to determine eligibility. **Two different forms** —
+"ATS Application Form - General" (PDF 711.56 KB) and "ATS Application Form - **Residents of
+Long-Term Care**" (PDF 621.5 KB); "Please ensure the most up-to-date form is being used. Outdated
+forms may not be accepted."
+Part 1A–1G by the applicant; **Part 2A–2B must be completed by one of: Physician, Nurse Practitioner,
+Registered Nurse (RN), Chiropractor, Physiotherapist, Occupational Therapist, or regulated/licensed
+MSW (Master of Social Work)** — a notably wide list, which matters when a family cannot get a
+doctor's appointment. Part 3 optional (reciprocity with other transit properties).
+> "You may have to go for a **third party functional assessment** to determine eligibility."
+**Categories of eligibility: Unconditional · Conditional ("able to use HSR buses under certain
+conditions") · Seasonal.** There is a published **appeals** route ("How to Appeal your Eligibility").
+Service model: door-to-door, shared ride, accessible entrance to accessible entrance; drivers assist
+in and out of the vehicle and between the vehicle and the exterior accessible doors; at non-private
+addresses also to/from a lobby or designated waiting area; at some private properties (e.g. malls)
+service is to designated entrances only.
+
+---
+
+### B21. `/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program` — LOADED-OK · DEPTH on `prog_hamilton_taxi_scrip`
+> "Eligibility for Taxi Scrip is determined using the **same eligibility criteria as DARTS**, and is
+> offered in conjunction with DARTS service… providing subsidized taxi fares to eligible City of
+> Hamilton residents." Same 14-day determination; same ATS application form.
+**The mechanics families need:** coupon books cost **$24 and contain $40 of coupons** (a 40%
+subsidy); **maximum three books per month**; each book mixes $1, $2 and $5 coupons and **the holes
+punched in a coupon give its value — 1 hole $1, 2 holes $2, 3 holes $5**; write your ATS passenger
+number on the back of every coupon.
+An **ATS Photo ID card is mandatory** to buy or spend scrip; a replacement costs **$16.67 + HST =
+$18.84** from HSR Customer Service. Friends or family buying on your behalf must carry your ATS
+Photo ID or an image of it — "the City is not responsible for purchases you have not authorized."
+Sold at **HSR Customer Service Centre, 36 Hunter Street E** and at **Municipal Service Centres**;
+mail order via the form inside the back cover of each book.
+Applications by mail to **Accessible Transportation Services, c/o 71 Main St. West, Hamilton ON L8P 4Y5**.
+
+---
+
+### B22. `/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy` — LOADED-OK · DEPTH + a scope correction
+Contact Special Supports **905-546-2590**.
+> "Applicants must meet **ALL** of the following criteria: Be a resident of Hamilton · **Own your
+> home AND must live in the home during the winter season** · Be **unable to remove your own snow
+> and have no other adult living in the home who is physically able to remove snow** · Be 65 years
+> of age or older **and/or have a physical disability** · Have a total household income below the
+> current Statistics Canada Low-Income Measurement for your family size."
+⚠ **"a physical disability"** — the under-65 route is explicitly physical. A developmental or
+psychiatric disability alone does not obviously qualify; and the "no other adult physically able"
+clause knocks out most two-parent households. Both are answer-changing and neither is in the title.
+**Amount: two installments of $225, total $450.** The second requires a completed **City of Hamilton
+Snow Removal Expense log** proving the first was spent on snow removal.
+**Intake window: November 1 – March 31 each snow season, "or until program capacity is reached."**
+(Closed today; reopens 2026-11-01 — refresh trigger.)
+Purpose is by-law compliance: it "assists Hamilton seniors and disabled residents… to help them meet
+the requirements of the City of Hamilton **Sidewalk Snow Clearing By-law**… to clear the sidewalk and
+to provide safe walking access to the front door and **through the snow-plow windrow**. This subsidy
+is **not** to be used for whole driveway snow clearing."
+Proof of disability if under 65: **CPP Disability benefit statement, CRA Disability Tax Credit, or
+ODSP recipient.** Same LIM table as Special Supports and RAP.
+
+---
+
+### B23. `/people-programs/financial-stability-supports/support-programs/home-management-program` — LOADED-OK · ⚠ DEPTH + a likely CORRECTION (mod 2026-03-18)
+`homemanagement@hamilton.ca` · **905-546-2424 ext. 4804**.
+⚠ **This programme uses a DIFFERENT and much lower income table than every other City programme** —
+after-tax, not the LIM used by Special Supports / RAP / Snow Clearing:
+1 → $24,600 · 2 → $30,625 · 3 → $37,650 · 4 → $45,712 · 5 → $51,846 · 6 → $58,473 · 7+ → $65,101.
+⚠ **And the eligibility contains a capability gate that is easy to miss and excludes much of our
+population:**
+> "It is a **short-term life skills program that works with people who have the capacity and ability
+> to perform the tasks independently**."
+So Home Management is **teaching**, not doing — it is not homemaking or personal support. If our row
+presents it as `homemaking_support`, that is wrong: the homemaking cell for Hamilton is not filled by
+this programme. (Toronto's Homemakers and Nurses Services is a genuinely different thing.)
+Content: budgeting and bill planning · routines and schedules to maintain household function ·
+accessing information and resources · **navigating systems and connecting to services** · time
+management, problem solving, goal setting, stress management.
+Route: referrals accepted from community agencies **or individuals**; complete the Home Management
+Referral Form (PDF 173.71 KB), download it and email it as an attachment; or call ext. 4804 to have
+the application taken over the phone.
+
+---
+
+### B24. `/people-programs/youth-services` — LOADED-OK · an index worth mining
+City Youth Strategy covers **ages 14–29**. Named on this page and not in the inventory:
+- **Xperience Annex Youth Navigator** — "Supports youth ages 14-29 in the areas of employment,
+  housing, education, training, **mental health, addictions**, leadership, and community engagement."
+- **The Centre: Youth Recreation**
+- **Child & Adolescent Services** (see B10)
+- **Hamilton's Child and Youth Network** — a collaborative of community organisations
+- **Youth Serving Agencies Network (YSAN)** — an agency index, i.e. a snowball seed
+- **Hamilton Public Library Teen Services**
+- Advanced Leadership Programs · Public Health Services in Schools (Health Action Teams, **dental and
+  vision screening**, immunizations) · LEAP (young parents)
+None carries disability eligibility prose on this index page — **NO-ELIGIBILITY-PROSE**, all
+NEEDS-VERIFICATION, but YSAN and the Child and Youth Network are high-value snowball seeds.

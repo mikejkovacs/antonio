@@ -164,3 +164,99 @@ Host for all streams: McMaster Children's Hospital, Ron Joyce Children's Health 
 - **Contact:** **140 King Street East, Suite 4, Hamilton ON L8N 1B2** · 1-866-288-9659 · Contact Hamilton 905-529-5100
 - **Confidence:** HIGH
 - **New?** DEPTH — address + host + First Nations catchment on a carried row.
+
+## F. MENTAL HEALTH — provincial designations and their Hamilton agents
+
+### Lynwood Charlton Centre — MCCSS-designated LEAD AGENCY for Child and Youth Mental Health, Hamilton
+- **Who runs it:** Lynwood Charlton Centre (ALREADY CARRIED as an org; the Lead Agency designation is the new layer)
+- **Catchment:** Hamilton, Ontario. "We are a multi-service organization accredited by the Canadian Centre for Accreditation and a publicly funded charitable organization in the City of Hamilton."
+- **Designating ministry:** Ministry of Child and Youth Services (MCYS), under Moving on Mental Health (2012); licensed by MoH and MCCSS
+- **URLs:** https://www.lynwoodcharlton.ca/lead-agency LOADED-OK · https://www.lynwoodcharlton.ca/ LOADED-OK
+- **Confidence:** HIGH · **New?** DEPTH (designation on a carried org)
+- **HIGH-VALUE BYPRODUCT — the SEVEN named CORE SERVICE PROVIDERS for Hamilton child/youth mental health.** This is an authoritative, ministry-adjacent enumeration, not a keyword search:
+  1. **Alternatives for Youth** — NOT CARRIED
+  2. **CSCHN — Centre de santé communautaire Hamilton/Niagara** — NOT CARRIED (also the francophone health-centre gap)
+  3. **City of Hamilton Public Health, Child and Adolescent Services** — NOT CARRIED
+  4. **St. Joseph's Healthcare Hamilton, COAST** — St. Joseph's is carried for Developmental Services/Dual Diagnosis only; COAST NOT CARRIED
+  5. **Good Shepherd, Youth Services Mental Health Program** — NOT CARRIED
+  6. **Lynwood Charlton Centre** — CARRIED
+  7. **McMaster Children's Hospital, Child and Youth Mental Health Program (CYMHP)** — the MCH Autism Program is carried; CYMHP is NOT
+
+### Ontario Structured Psychotherapy (OSP) — West Region, co-led by St. Joseph's Healthcare Hamilton
+- **What it is:** Free publicly funded structured psychotherapy (CBT-based) for anxiety and depression.
+- **Who runs it:** "managed through a partnership between St. Joseph's Health Care London and St. Joseph's Healthcare Hamilton, along with a number of community organizations who provide local therapy to clients" — i.e. Hamilton's own hospital is a co-lead, not merely a delivery site.
+- **Catchment:** Ontario's West Region, which includes Hamilton-Haldimand and Niagara
+- **Disability hook (QUOTED):** "individuals 18+ with depression, anxiety and anxiety-related concerns" — FLAG: a mental-health eligibility, not a broader disability hook; no disability-accommodation statement found on the page.
+- **Ages:** 18+ (NOTE: this excludes the under-18 part of our population)
+- **Cost (QUOTED):** "Free, evidence-based psychotherapy"
+- **How to apply:** SELF-REFERRAL accepted — "OSP West accepts referrals from health care providers and self-referrals from potential clients." Online form at OSPWest.ca; 1-833-944-9966; OSPWest@stjoes.ca; providers may use the Ocean eReferral Network.
+- **URLs:** https://www.stjoes.ca/hospital-services/mental-health-addiction-services/ontario-structured-psychotherapy-program LOADED-OK · https://www.ospwest.ca/ + /refer-yourself-now + /locations indexed, TO PROBE
+- **Contact:** 905-522-1155 (St. Joe's) · 1-833-944-9966 (OSP West intake)
+- **Confidence:** HIGH · **New?** YES
+
+## G. ADULT PROTECTIVE SERVICE WORKER (APSW) — Hamilton
+
+### Banyan Community Services — APSW program provider, Hamilton-Niagara
+- **What it is:** The MCCSS Adult Protective Service Worker program — voluntary case support for adults with a developmental disability living independently. (Historically significant: the program grew out of the 1974 "Hamilton Guardian Project".)
+- **Who runs it:** Banyan Community Services (ALREADY CARRIED as an org; the APSW designation is the new layer). The provincial policy guidelines page confirms the programme.
+- **Catchment:** Hamilton-Niagara Region
+- **Disability hook (QUOTED):** "adults with developmental disabilities living with their families or in the community with little or no support"
+- **Ages:** adults 18+ · **Cost:** not stated on the page — NEEDS CONFIRMATION (MCCSS-funded, expected free)
+- **How to apply:** NOT direct to Banyan — "Developmental Services Ontario (DSO) determines eligibility and makes referrals to Banyan." DSO HNR 1-877-376-4674, info@dsohnr.ca
+- **URLs:** https://banyancommunityservices.org/what-we-do/helping-adults/developmental-services/ LOADED-OK · https://www.ontario.ca/page/policy-guidelines-adult-protective-service-worker-program indexed, TO PROBE
+- **Confidence:** HIGH on the provider; MEDIUM on whether Banyan is the SOLE Hamilton APSW holder (source says "one agency providing APSW services in the Hamilton-Niagara region")
+- **New?** DEPTH — but the APSW programme itself and its DSO-gated route look absent from Layer 1.
+
+## H. MCCSS WEST REGION — HAMILTON OFFICE (the local intake body for SSAH and ACSD)
+
+### Ontario Ministry of Children, Community and Social Services — West Region, Hamilton Office
+- **What it is:** The provincial ministry's own regional office; it is the local intake and administration point for Special Services at Home (SSAH) and Assistance for Children with Severe Disabilities (ACSD). This is the answer to "who runs SSAH/ACSD in Hamilton" — NOT administered centrally, there is a real local office with a street address.
+- **Catchment (source's words):** "Brantford, Hamilton, and Niagara Region"
+- **Contact:** **119 King St W, Hamilton ON L8P 4Y7** · **905-521-7318** · toll-free 1-866-221-2229 · TTY 519-907-0205
+- **Access:** "Call or visit". Wheelchair accessible. English and French (French interpretation on request).
+- **URLs:** https://www.hnhbhealthline.ca/displayservice.aspx?id=180825 LOADED-OK (SSAH) · https://www.hnhbhealthline.ca/displayservice.aspx?id=180837 LOADED-OK (ACSD) · https://www.hnhbhealthline.ca/displayservice.aspx?id=180821 indexed (parent office record, TO PROBE)
+- **Currency evidence:** both records "Last Updated: November 4, 2025"
+- **Confidence:** HIGH
+- **New?** YES — high-value. Layer 1 carries SSAH and ACSD as provincial programs; the Hamilton office address/phone is the local delivery agent.
+
+#### SSAH — Hamilton eligibility prose (QUOTED)
+"Families caring for a child 18 years and younger who has a physical and/or developmental disability * child must be an Ontario resident, need more support than the family can provide, and must live with family, or if not living at home must not be receiving help from other residential services"
+Ages: 18 and younger.
+
+#### ACSD — Hamilton eligibility prose (QUOTED)
+"Low-to-moderate income families with a child 17 years and younger who lives at home and has a severe disability"
+Ages: 17 and younger. Value (QUOTED): "Between $25 and $665 a month to help with disability-related costs".
+
+## I. CRISIS AND RESIDENTIAL — St. Joseph's Healthcare Hamilton
+
+### COAST — Crisis Outreach and Support Team, Hamilton
+- **Who runs it:** St. Joseph's Healthcare Hamilton, in partnership with Hamilton Police Service
+- **Disability hook (QUOTED):** "COAST serves all ages from seniors, adults, youth, and children who are in crisis and have a mental health and addiction concern."
+- **Ages:** all ages (explicitly includes children) · **Cost:** not stated
+- **Crisis line (QUOTED):** "24-hour / 7 days a week COAST Crisis Line 905-972-8338"
+- **Mobile dispatch (QUOTED):** "The COAST mobile team will respond to crisis calls in a priority manner" — at residences, workplaces, schools or other safe locations; either an unmarked vehicle with an officer and a mental health worker, or a two-COAST-staff co-response model.
+- **CRITICAL OPERATIONAL CAVEAT (QUOTED):** "COAST is not a rapid-response unit. If your situation is a life threatening emergency, please call 911." — this is exactly the kind of caveat that must ride with the row.
+- **Related:** Mobile Crisis Rapid Response Team (MCRRT) — mental health professionals + uniformed police in a marked cruiser responding to 911 calls for persons in crisis. Distinct from COAST; SEPARATE CANDIDATE.
+- **URLs:** https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast LOADED-OK · https://www.stjoes.ca/hospital-services/mental-health-addiction-services/mental-health-services/coast-crisis-outreach-and-support-team 404 (old path — site reorganised "hospital-services"→"health-services"; NOT a dead program)
+- **Contact:** 905-972-8338; Clinical Manager Jenn Sansalone
+- **Confidence:** HIGH · **New?** YES
+
+### Homes for Special Care (HSC) — Hamilton local administrator
+- **Who runs it:** St Joseph's Healthcare Hamilton, West 5th Campus, Mental Health and Addiction Services, **Schizophrenia and Community Integration Service (SCIS)**. NOT administered centrally — SCIS holds it locally.
+- **Disability hook (QUOTED):** "Adults with a serious mental illness"
+- **Catchment (source's words):** "Vineland and Hamilton"
+- **What it provides:** "owns and operates nine residential homes in urban and rural areas" and "operates day programs in two Skills Centres" (Hamilton & Vineland)
+- **Cost:** not stated · **Route (QUOTED):** "Call * referral required"
+- **Contact:** **100 West 5th St, Level 2, Block D, Hamilton ON L8N 3K7** · **905-522-1155 ext 36328** · Manager Mark Fellin ext 36624
+- **URLs:** https://hnhb.rehabcareontario.ca/Services/Display/179561/Homes_for_Special_Care_HSC LOADED-OK · https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/schizophrenia-community-integration-service-scis- TO PROBE
+- **Currency evidence:** record "Last Updated: 8/3/2026"
+- **Confidence:** HIGH · **New?** YES
+
+### Alternatives for Youth (AY) — Hamilton, a designated CYMH core service provider
+- **Disability hook (QUOTED):** "substance use and mental health services for 12 to 25 year olds and their families" — FLAG: addiction/mental-health eligibility; disability relevance is INDIRECT. Verifier must decide against the disability-relevance rule.
+- **Ages:** 12-25 (note: extends past 18, within our 0-65 bound) · **Cost:** "There are no fees for services."
+- **Route:** self-referral accepted, plus agency referrals. Intake worker Mon-Fri 9-5.
+- **Contact:** 304-460 Main Street East, Hamilton ON L8N 1K4 · 905-527-4469 · Mon/Thu/Fri 8:30-17:00, Tue/Wed 8:30-20:00
+- **URLs:** https://ay.on.ca/ indexed · https://ementalhealth.ca/index.php?ID=10906&m=record indexed
+- **Confidence:** MEDIUM (contact from index records, not yet from the org's own page)
+- **New?** YES · **Disposition leaning:** NEEDS-VERIFICATION on disability relevance
