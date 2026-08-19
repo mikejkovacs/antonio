@@ -148,5 +148,84 @@ STATUS: IN PROGRESS (re-saved as work proceeds)
 - **Modality + provenance:** Named-lead sitemap probe, depth 1–2.
 - **Ruling:** NOT a Peel row on its own. Ship the routing fact (deafblind Peel residents go through AIS; the nearest DBOS community-service site is Burlington) rather than a DBOS location row.
 
+### Deaf Services Canada — Infant Hearing Program ASL Services (province-wide, Peel reached via ErinoakKids)
+- **What it is:** The province-wide Early ASL program that puts a **Deaf** ASL Consultant into the home of a family with a Deaf/HoH infant — ASL instruction for the whole family, milestone guidance, language-acquisition coaching, play-based ASL, and connection to the local Deaf community.
+- **Who runs it:** **Deaf Services Canada** — the agency formerly named **Silent Voice Canada** (charity, Charitable Registration 107980625 RR0001; "a Catholic Charities agency supported by ShareLife"). Funded by the Ministry of Children, Community and Social Services. Provincially-funded charity, delivered locally.
+- **Catchment:** "We offer a **province-wide** Early American Sign Language (ASL) Program". Eligibility: "families with Deaf or Hard of Hearing infants and children from birth to school entry and/or 6 years old **living in Ontario** who meet the Ontario Infant Hearing Program's eligibility requirements." Peel families enter via the Central West IHP, whose own page on this site reads: "**Central West Infant Hearing Program — Areas Served: Dufferin, Halton, Peel, Waterloo and Wellington — ErinoakKids Centre for Treatment and Development, 1230 Central Pkwy W., Mississauga, Ontario, (905) 855-3557 or 1-877-374-6625**".
+- **Disability hook:** Deaf/Hard of Hearing infants meeting Ontario Infant Hearing Program eligibility.
+- **Ages:** "birth to school entry and/or 6 years old".
+- **Cost / value:** No fee published; MCCSS-funded. Not a Passport/SSAH/OAP route.
+- **How to apply:** "Step 1: Reach out to your local IHP office and/or your IHP team member (i.e. IHP audiologist, IHP Speech & Language Pathologist – SLP, or Family Support Worker – FSW) and let them know that you are interested in IHP ASL Services for your child. Step 2: Your IHP team member will send in a referral with us." For Peel the local IHP office is ErinoakKids. There is also a direct referral form at /ihp-asl-services-referral-form/.
+- **URLs:**
+  - https://www.deafservices.ca/support/ihp-asl/ — LOADED-OK
+  - https://www.deafservices.ca/support/ihp-asl/infant-hearing-program-locations/ — LOADED-OK (names Peel explicitly)
+  - https://www.deafservices.ca/wp-sitemap.xml → wp-sitemap-posts-page-1.xml — LOADED-OK (full page enumeration)
+  - https://silentvoice.ca/sitemap_index.xml — 404-equivalent: served the Deaf Services Canada "Page not found" template at www.deafservices.ca (i.e. **the domain now redirects to the renamed agency**, it has not shut down)
+- **Contact:** Head Office, 60 St. Clair Ave. E, Suite 400, Toronto ON M4T 1N5; Phone 416‑463‑1104; TTY 416‑463‑3928; Fax 416‑778‑1876. (Site footer.)
+- **Currency evidence:** "© Copyright 2026 Deaf Services Canada"; the site carries an active 2026 summer-camp schedule with concrete dates (see next candidate).
+- **Confidence:** high.
+- **Modality + provenance:** Named lead "Silent Voice Canada" → domain probe silentvoice.ca (redirect revealed the rename) → deafservices.ca sitemap (depth 1) → /support/ihp-asl/ (depth 2) → IHP locations page (depth 3).
+- **NAME-CHANGE FACT worth shipping:** Silent Voice Canada is now **Deaf Services Canada** (deafservices.ca). Any Layer 1 row or referral note using "Silent Voice" is stale.
+
+### Deaf Services Canada — Sign Language Summer Program (Milton site, reachable from Peel)
+- **What it is:** An ASL-immersion summer day camp for Deaf/HoH children, their hearing siblings, and CODAs.
+- **Who runs it:** Deaf Services Canada (charity), paid programme — **private-pay with a published fee schedule and payment plans**, which is precisely the (c) fee-for-service layer.
+- **Catchment:** "Camp runs in **Toronto, Milton, and Oshawa**". NO EXPLICIT PEEL CATCHMENT — the Milton site (200 Main St E, Milton) is the nearest to Mississauga/Brampton. Peel-reachable, not Peel-stated.
+- **Disability hook:** "Must be Deaf, Hard of Hearing, a sibling of DHH or CODA between 4 years old – 12 years old."
+- **Ages:** 4–12.
+- **Cost / value:** "$125 per week, per child / $100 per week for each additional child. $40 deposit required and we offer payment plans. Transportation cost is not included." Funding route: private pay; plausibly SSAH/Passport-purchasable as a recreation/respite purchase, but **the site does not say so** — do not assert it.
+- **How to apply:** Register via the camp page; "The registration deadline for this has passed. Check back again next year!"
+- **URLs:** https://www.deafservices.ca/recreation/camps/summer-day-camp/ — LOADED-OK; https://www.deafservices.ca/recreation/camps/spring-break-camp/ — enumerated from sitemap, not loaded.
+- **Contact:** 416‑463‑1104 / TTY 416‑463‑3928; camp sites Toronto 78 Clifton Rd; Milton 200 Main St E; Oshawa 900 King St. E.
+- **Currency evidence:** Dated 2026 sessions on the page — "Toronto & Milton: July 6 to 31, 2026. Oshawa: August 10 to 14, 2026."
+- **Confidence:** high for the programme; medium for calling it a *Peel* row (Milton is Halton).
+- **Modality + provenance:** deafservices.ca sitemap enumeration, depth 2.
+
+### Deaf Services Canada — PDSB Tutoring (free ASL tutoring for Provincial/Demonstration School students)
+- **What it is:** Free 1:1 tutoring in an ASL-friendly environment for children attending a Provincial and Demonstration Schools Branch school — including **E.C. Drury in Milton**, the school most Peel Deaf students attend.
+- **Who runs it:** Deaf Services Canada (charity), grant-funded.
+- **Catchment:** "This applies to students who attend **E.C. Drury (Milton)**, Sir James Whitney (Belleville), or Robarts (London)." Delivered by Zoom, so geography is not a barrier. Peel residents attending E.C. Drury qualify.
+- **Disability hook:** "Requirement: Must attend a PDSB school" — i.e. a provincial school for the Deaf, which is itself the disability gate.
+- **Ages:** school-age (not further specified).
+- **Cost / value:** "Cost: FREE"; "* This is grant-dependent and is based on first come, first serve."
+- **How to apply:** Via the tutoring page / Contact Us.
+- **URLs:** https://www.deafservices.ca/learn/tutoring/pdsb-tutoring/ — LOADED-OK; https://www.deafservices.ca/learn/tutoring/private-tutoring/ — enumerated from sitemap, not loaded.
+- **Contact:** 416‑463‑1104 / TTY 416‑463‑3928.
+- **Currency evidence:** "© Copyright 2026 Deaf Services Canada" on a live page with a current first-come first-served caveat.
+- **Confidence:** medium-high.
+- **DISAMBIGUATION TRAP — flag for the row builder:** on this page **"PDSB" means Provincial and Demonstration Schools Branch, NOT Peel District School Board.** A keyword sweep for "PDSB" in a Peel context will mis-file this.
+- **Modality + provenance:** deafservices.ca sitemap enumeration, depth 2.
+
+### Deaf Services Canada — Community Support & Navigation (1:1 Deaf navigation)
+- **What it is:** 1:1 direct community support: help communicating, navigating services/programs/supports, and connecting to the Deaf community.
+- **Who runs it:** Deaf Services Canada (charity). "Funded By: City of Toronto."
+- **Catchment:** Published as "Where does it take place? In-person / Virtual — **Alberta and Ontario**". BUT the funder is named as the City of Toronto, which is in tension with an Ontario-wide claim. **UNSETTLED** — do not ship a Peel catchment for this one without confirmation.
+- **Disability hook:** "Any Requirements? Must be Deaf, Hard of Hearing."
+- **Ages:** not published.
+- **Cost / value:** no fee published.
+- **How to apply:** contact form; "we will be in touch with you within 3 to 5 business days."
+- **URLs:** https://www.deafservices.ca/support/community-and-navigation/ — LOADED-OK
+- **Contact:** 416‑463‑1104 / TTY 416‑463‑3928.
+- **Currency evidence:** "© Copyright 2026".
+- **Confidence:** low for Peel — the geography claim and the funder contradict each other on the same page.
+- **Modality + provenance:** deafservices.ca sitemap enumeration, depth 2.
+
+### BALANCE for Blind Adults — Ontario-wide virtual services
+- **What it is:** Rehabilitation and community agency for blind/partially sighted adults: orientation & mobility, adaptive daily living skills, assistive technology training and workshops, an AT apprenticeship, a Pre-Employment Program, WorkingBlind.ca, mental-health support and community groups.
+- **Who runs it:** BALANCE for Blind Adults (charity, Charitable Number 132784851 RR0001).
+- **Catchment:** The site publishes a dedicated "**Ontario-Wide Virtual Services**" programme page (/programs-and-services/ontario-wide-virtual-services/), and states "**BALANCE is operating virtually while we work on our new office space. Locations for in‑person programs are on our Groups and Events Calendar.**" So there is currently **no fixed office anywhere**, and virtual delivery is province-wide. In-person locations vary event by event.
+- **Disability hook:** "People who are blind or partially sighted navigate a world that was not designed with their needs in mind… BALANCE for Blind Adults works alongside people who are blind or partially sighted…". Note the agency name bounds it to **adults**.
+- **Ages:** adults (per the organisation's name and framing; no numeric floor published on the pages loaded).
+- **Cost / value:** no fee published (charity-funded). Not Passport/SSAH/OAP.
+- **How to apply:** https://www.balancefba.org/request-services/ (enumerated from sitemap, not loaded).
+- **URLs:**
+  - https://www.balancefba.org/about-balance/organization/who-we-serve/ — LOADED-OK
+  - https://www.balancefba.org/programs-and-services/ontario-wide-virtual-services/ — LOADED (page returned nav chrome only in my text extraction; the programme's existence is confirmed by the sitemap + the menu, the body text is NOT captured — see BROWSER-NEEDED)
+  - https://balancefba.org/sitemap_index.xml → page-sitemap.xml + mc-locations-sitemap.xml — LOADED-OK
+- **Contact:** Mailing address 2340 Dundas Street West, Unit G-06, Toronto ON M6P 4A9; info@balancefba.org; Phone (416) 236‑1796; Fax (416) 236‑4280.
+- **Currency evidence:** page-sitemap.xml lastmod 2026‑08‑10; the who-we-serve page cites "national research published in **2026** by Vision Health Canada".
+- **Confidence:** medium — Ontario-wide virtual delivery is stated plainly, but there is no Peel-specific statement and no physical location at all right now.
+- **Modality + provenance:** Named-lead sitemap probe, depth 1–2.
+
 ## HUNT RECORD
 (in progress — see end of file)
