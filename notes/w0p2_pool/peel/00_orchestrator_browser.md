@@ -1451,3 +1451,78 @@ catch.** §9 I found myself; §17 came from finder 05; §20 from a sub-agent two
 argument for the declaration rule and for the critic phase, made from inside the run rather than
 asserted: **the orchestrator's browser position is not privileged, and on this run it was the most
 frequently corrected single source in the pool.**
+
+---
+
+## 21. `residential_care_subsidy` — SETTLED. Peel's answer is a supportive-housing programme, not a domiciliary hostel
+
+The gap-filler's sub-agent reported this settled but **stalled before writing its file**, so the
+evidence was not on disk. Re-established and extended here in the browser, per the standing rule that
+delegated work must be re-checked rather than believed.
+
+**URL LOADED-OK (browser, accordions expanded):**
+`https://peelregion.ca/housing-social-support/homeless-support/transitional-housing`
+Found via the corrected search parameter (§10): `"Housing With Supports"` → **26** results,
+`"Oliver House"` → **1**, **`domiciliary` → 2 (both by-laws only)**, `"residential care"` → **0**.
+**That last pair is the finding about the name:** Peel does not use the classic "domiciliary hostel"
+or "residential care facility" vocabulary at all, which is why a search shaped by every other service
+manager's terminology returns nothing and the cell looked empty.
+
+### 21a. Oliver House — Peel's residential-care answer
+- **Quoted:** *"Offers **permanent housing, room and board, personal support, and assistance with
+  activities of daily living for vulnerable adults with limited financial resources**. This support is
+  crucial, as without it, these individuals risk facing significant health issues and potential loss
+  of their housing."*
+- **Quoted, the eligibility gate — and it is unusually clear:** *"**Specifically designed for those
+  who do not qualify for long-term care**, Oliver House serves as a safe and affordable home for
+  tenants **requiring supervision and assistance**."*
+- **Quoted, the disability hook and the programme it belongs to:** *"**Peel Region's supportive
+  housing program aims to help individuals with serious mental illness achieve and maintain
+  stability** by offering appropriate housing and support services. We collaborate with community
+  agencies, including Oliver House, to provide vital services to individuals experiencing **serious
+  mental health challenges** or may be experiencing homelessness."* And: *"ensuring that those in need
+  of **24-hour supportive care** receive essential housing, meals, and services."*
+  **This clears our own SMI scope test.** The project's ruling is that serious mental illness is a
+  hook where the programme's own eligibility requires functional impairment at the level of
+  *"substantial functional impairment in work and self-care"*. "Requiring supervision and assistance",
+  "assistance with activities of daily living", "24-hour supportive care" and "do not qualify for
+  long-term care" is that standard, stated four ways.
+- **Route, quoted:** *"Email **oliverhousecorbett@gmail** to request a residential home referral
+  application. Once complete, you will send the form back by email or **fax: 519-927-5677**. If you
+  need help completing the referral form, call **519-927-5285** for support. If after the initial
+  screening you meet the criteria, you will be scheduled for an **intake appointment**… the home
+  operator will be in contact to schedule a **tour** and finalize the application."*
+- **⚠ TWO DEFECTS ON THE REGION'S OWN LIVE PAGE, and both break the only route in:**
+  1. **The email address is malformed — `oliverhousecorbett@gmail` has no top-level domain.** It
+     cannot receive mail as printed. This is the *sole published application route* for the
+     programme, on the Region's own current page.
+  2. **Both phone numbers are 519 area codes** (Dufferin/Orangeville), not Peel's 905/289. Not
+     necessarily an error — the operator may be based outside Peel — but a Peel family will read it
+     as a wrong number, and nothing on the page explains it.
+  → **phone ledger.** ⚠ **Do not ship the email as printed.** If we publish it we reproduce a broken
+  route; the honest row gives the phone and says the published email is incomplete.
+- **Cost:** no per-diem or fee is published anywhere — unlike every other service manager's
+  domiciliary-hostel programme, which publishes one. → phone ledger.
+- **Disposition: SHIP** as the `residential_care_subsidy` disposition, thin, with the route caveat.
+
+### 21b. The transitional-housing layer the same page enumerates — six more, none carried
+Read in full; **this is a whole housing tier nobody had reached**:
+- **St. Leonard's Place** — *"residential support for **men 18 years or older who have significant
+  mental health or substance abuse problems**, as well as those who've been involved in the justice
+  system. St. Leonard's Place offers **3 streams** of housing programs."* **In scope on the SMI test,
+  and it is the only justice-involved disability housing found anywhere in this sweep.**
+- **Genesis Lodge** (Brampton) — publishes an actual programme schedule: *"Wellness and life skills
+  program every 2 weeks · **Medication symptoms management program twice monthly** · Weight management
+  and smoking cessation monthly · Activities and outings weekly · Bible study weekly."* Mon–Sat
+  10 a.m.–4 p.m., **"no drop-ins currently available"**.
+- **Peel Youth Village** and **Birch Place** — transitional housing for youth **16 to 24**, maximum
+  18 months. Directly relevant to the 18-transition cohort.
+- **Armagh House** — transitional supportive housing for abused women and their children.
+- **Supportive Housing for Human Sex Trafficking survivors** — 1 emergency house (to 6 months),
+  1 transitional house (6 months–2 years).
+- **Services and Housing In the Province (SHIP)** — *"Provides access to other housing options"*,
+  **905-795-8742**. Already in the pool from two modalities; this is a third citation, from the Region.
+
+**Grid consequence:** `residential_care_subsidy` moves from **unsettled** to **PRESENT (thin)**, and
+a housing tier of six further programmes is added to the candidate list. **The cell looked empty
+because Peel names the thing differently** — not because Peel lacks it.
