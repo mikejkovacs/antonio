@@ -4,7 +4,7 @@
 This dossier is written to be read cold. Where it stops, it says so.
 
 Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
-Register: `notes/w0p2_pool/peel/peel_pool.csv` — **263 candidates** (header byte-identical to `toronto_pool_PARTIAL.csv`; ids sequential P001–P250), built by
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **288 candidates** (header byte-identical to `toronto_pool_PARTIAL.csv`; ids sequential P001–P250), built by
 `notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
 rule is a judgement, not a detail.
 
@@ -16,16 +16,16 @@ rule is a judgement, not a detail.
 |---|---|
 | Modalities run | **6 measured + gap-fill + adversarial critic + a post-critic axis sweep** |
 | Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
-| Candidates surfaced | **263 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
-| Proposed dispositions | 127 SHIP · 62 NEEDS-VERIFICATION · 24 ABSENCE · 21 OUT-OF-SCOPE · 18 DEPTH · 9 PHONE · 2 ALREADY-SHIPPED |
-| ⚠ Verification queue | **80 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
+| Candidates surfaced | **288 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
+| Proposed dispositions | 142 SHIP · 65 NEEDS-VERIFICATION · 31 ABSENCE · 21 OUT-OF-SCOPE · 18 DEPTH · 9 PHONE · 2 ALREADY-SHIPPED |
+| ⚠ Verification queue | **89 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
 | Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
 | New rows built | **0** — this was a sweep, not a build |
 | Phone-ledger lines added | **15** (orchestrator + finders) |
 
 **Peel entered this sweep as the thinnest area we cover: 10 local programs and 10 local
 organisations for ~1.5 million people**, against Toronto's 37 rows and Halton's 83. The gap is real
-and much larger than 263 candidates makes it look, because Peel's own special-needs directory
+and much larger than 288 candidates makes it look, because Peel's own special-needs directory
 carries **406 records** for the area (§4).
 
 **But the sweep's most valuable output is not the count.** It is three things: what is *wrong* in the
@@ -373,10 +373,10 @@ register and the per-modality extracts.
 
 - **No rows were built and no golden gate was run.** The gate is a paid stop point needing owner
   approval and a spend estimate.
-- **80 of 263 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
+- **89 of 288 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
   why none of this is shippable as-is. **A record without quoted eligibility is a lead, not a row** —
   this project's most-repeated trap is a programme whose title implies our population while its
-  eligibility excludes it. Read against 127 SHIP, the honest reading is that the sweep found a great
+  eligibility excludes it. Read against 142 SHIP, the honest reading is that the sweep found a great
   deal and verified a fraction of it.
 - **`snipeel.ca`'s 406 records are NOT enumerated to the six-test bar.** The interface, community IDs,
   taxonomy, counts and absence of a cap are established, and six nodes were read. **The remaining
@@ -549,7 +549,7 @@ spots (Indigenous, francophone, EarlyON specialized, fee-for-service DS).
 
 ### 10a. The honest state of this area
 - **NOT converged.** Three finds against a ≤2 bar, five axes named, six index-passes outstanding.
-- **263 candidates** in the register; **80 still lack quoted eligibility.**
+- **288 candidates** in the register; **89 still lack quoted eligibility.**
 - **The `snipeel.ca` tail is UNVERIFIED, not dispositioned** — a 20-record audit of my own name-triage
   (§27 in the browser file) measured a **5–15% error rate** and recovered a non-profit adult day and
   vocational programme I would have dropped. **213 records remain triaged by a method the bar
@@ -702,3 +702,76 @@ here two agents had good off-host legs *and* thorough on-host legs and were stil
 **And the honest consequence for convergence:** three programmes that two thorough sweeps missed sat
 one sitemap away. That should **reduce** confidence that this area is complete, not raise it, because
 there is no reason to think the provider-enumeration gap is unique to axis 3.
+
+---
+
+## 14. The SECOND critic pass, and the final convergence call
+
+A second fresh Fable critic ran over the updated pool. **Its report `08_critic2.md` is a ROUGH SAVE —
+it stalled before finalising §0 and says so on its face.** What it did produce is decisive, and I am
+recording its provisional verdict as provisional rather than dressing it up.
+
+### 14a. Verdict: **NOT CONVERGED**
+| limb | result |
+|---|---|
+| **1. ≤2 evidence-complete new shippable finds** | **0 confirmed by the critic**, 1–2 leads under test (Special Olympics community programmes). **Limb 1 PASSES.** |
+| **2. No category axis with zero coverage** | **FAILED — on structural grounds, not a missing axis.** |
+| **Overall** | **NOT CONVERGED** |
+
+**Limb 2 failed for a better reason than a missed category, and the reason is the finding.** The
+critic's charge, verbatim: *"the area is being closed on IN-FLIGHT work"* and *"convergence is being
+assembled from status messages, not from disk."* **That is true and it is about me.** I wrote "all
+five axes swept" into §13 of this dossier while `10_axes345.md` was a 92-byte stub and its own hunt
+file still read `axis 4: IN PROGRESS`. **Convergence must be read from files, not from agent reports.**
+
+*(One re-grade: the critic's §1.1 read axis 4 as open. It was swept — by finder 09, with a find and a
+method-named absence; finder 10's "IN PROGRESS" line referred to a spot-check of that absence. **The
+underlying criticism stands even though the specific axis did not**, because two files on disk
+disagreed and I asserted from the wrong one.)*
+
+### 14b. ⚑ The provider-enumeration gap, caught repeating INSIDE the fix
+§33b inferred the rule from axis 3: *an absence over a category is only as wide as the provider set
+you enumerated.* §33c predicted it would repeat. **It repeated within hours, and the critic caught it
+in the very file meant to close the axis:**
+- **Kerry's Place exposes a `location` taxonomy — 46 of its 98 programmes are Peel-tagged.** Finder
+  10's sub-agent had already pulled that enumeration. **The register carried three.** All 46 are now
+  committed by name (`00_orchestrator_browser.md` §34a) and the flagship is worked to the bar:
+  **PEERS for Young Adults** — *"Autistic Adults 18+"*, teaching *"dating skills"* and *"developing
+  and maintaining both friendships and dating relationships"*, with **separate coach sessions for
+  parents and caregivers**, 16 weeks, **$2,000** (its 13–17 sibling is $1,325; two OAP-funded
+  sexuality workshops are **free**).
+- **Peel Behavioural Services publishes five programmes; the pool accounted for three.**
+
+**Three times this sweep pulled an enumeration and failed to consume it** — the SEAC rosters (§1.11),
+the Kerry's Place sitemap (§33b), and this taxonomy (§34). **The fix is procedural, not
+investigative: any agent that pulls an enumeration must write it to the extract in the same turn, and
+the register build should fail loudly when a findings file names entities the extract does not carry.**
+
+### 14c. The finding that outranks every row in this dossier
+Finder 10's own words: **none of axis 3's eleven programmes appears in ANY of the four indexes this
+sweep uses.** A fully-executed off-host absence protocol — 15 vocabularies across three off-host index
+families — **would have returned a confident verified absence and been wrong.**
+
+> **The off-host protocol is necessary but NOT SUFFICIENT for a stigmatised service class. An
+> agency-site read is required.** Sexuality, relationships and abuse-prevention education for people
+> with developmental disabilities is delivered in Peel by at least two agencies and indexed by none
+> of them.
+
+**That is the single most transferable thing this area produced**, and it should go to W1/W2 ahead of
+any row.
+
+### 14d. Where Peel finally stands
+- **NOT CONVERGED** — limb 1 passes, limb 2 fails on the in-flight/enumeration grounds above.
+- **288 candidates · 142 SHIP · 89 without quoted eligibility.**
+- **All 28 grid cells dispositioned; all five critic-named axes swept** — axis 3 turning out to be
+  **one of the better-served axes in Peel** after being twice declared an absence.
+- **Open, and named rather than suspected:** the 46-programme Kerry's Place queue · Peel Behavioural
+  Services' two unnamed programmes · the 213-record `snipeel.ca` name-triaged tail (declared bound,
+  5–15% measured error) · Christian Horizons (**zero pool hits**) · whether the ASL tax clinic runs in
+  Peel · Karis and BCCL programme layers (BCCL is **fetch-blocked by Cloudflare, which is not an
+  absence**) · and **no third critic pass**.
+- **Six self-corrections stand against the orchestrator's own work, and I caught one of the six.**
+
+**The honest summary of this area is not its row count. It is that Peel was the thinnest area we
+cover, that almost everything of value was invisible to the sweep's own frame, and that every time an
+absence was asserted here it was eventually refuted — five times.**
