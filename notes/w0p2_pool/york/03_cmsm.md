@@ -253,3 +253,142 @@ All quotes below from `https://www.york.ca/support/childrens-services/children-s
 ### 9. Positive Early Childhood Education Program (PECE) — OUT OF SCOPE (provider training, not a family benefit)
 - Educator training program, *"Early learning and child care programs must already be enrolled with Inclusion Support
   Services to participate."* Recorded so a later sweep does not re-open it.
+
+---
+
+## ⭐ THE HIDDEN INDEX — York Region's EARLY YEARS SUPPORT SERVICES REGISTRY (51 records, JS-only)
+- **URL:** `https://www.york.ca/support/childrens-services/early-years-support-services-registry` — **JS-only.**
+  The rendered HTML contains the heading and a filter widget and **NO records at all** (2 `views-row` shells, zero
+  titles). A fetch-only agent reads this page as empty. **This is the exact failure mode the brief warns about.**
+- **How I got it (method, for the runbook):** the page is a Drupal `simple_sitemap`/Views block. Read
+  `drupalSettings` out of the raw HTML for `view_name=early_years_support_services_registry`,
+  `view_display_id=block_1`, `view_path=/node/58081`, `view_dom_id=…`, then POST those to
+  `https://www.york.ca/views/ajax?page=N` with `X-Requested-With: XMLHttpRequest`. **The `page` parameter must be in
+  the URL QUERY STRING — putting it in the POST body is silently ignored and every page returns page 0.** 11 pages
+  × 5 = **51 records recovered.** No login, no browser needed.
+- **What it is:** the Region's own curated index of early-years supports, with themes *Child Care Supports · Child
+  Development · Child Mental Health · Family Support and Training · **Funding Supports** · Screening Tools*.
+- **Why it matters:** it is a SERVICE MANAGER'S OWN PROGRAM INDEX for children — the brief's "grant-recipient list"
+  pattern. It names local agencies and it names funding programs with deadlines.
+
+### Full record list (51)
+R.I.S.E. · Red Flags Guide · Mental Health Crisis Supports · Early Referral · Early Years Program Finder · School
+Boards · Child Care Consultation · Children's Services · Positive Early Childhood Education · Children's Charity ·
+Brief Resource Service · Financial Assistance · York Region on a Budget · Disability Tax Credit · Housing and Shelters ·
+Respite Funding · Incontinence Supplies Grant Program · Easter Seals · Special Services at Home · ACSD · Child Care Fee
+Subsidy · Learning Disabilities advocacy · EarlyON Child and Family Centre · Breastfeeding Clinics · Nurse-Family
+Partnership · Healthy Babies Healthy Children · Transition to Parenting · Bounce Back & Thrive · Watch, Wait, Wonder ·
+Positive Parenting Program · Trauma Therapy · Child and Family Counselling/Therapy · Mental Health Services · Dental ·
+Behaviour Intervention · Case Coordination · Blind-Low Vision Program · Infant Hearing · Nursing · Autism Ontario ·
+Ontario Autism Program · Physical Therapy · Diagnostic and Medical Consultation Service · Feeding Assessment and
+Consultation Services · Audiology · Occupational Therapy · Speech-Language Pathologists and Audiologists · Preschool
+Speech and Language · Neonatal Follow-up Services · Inclusion Support Services · Infant/Child Development Services
+
+### LOCAL AGENCIES NAMED IN THE REGISTRY THAT ARE **NOT** IN THE YORK INVENTORY
+Each is a NEEDS-VERIFICATION lead for finder 06 (agency snowball) — the Region naming them is test 1 (independently
+verifiable) but not the whole six-test bar. Quoted service prose attached so the disability hook is on record.
+
+1. **York Hills Centre for Children, Youth and Families** — named as a provider of *"Child Care Consultation"*,
+   *"Child and Family Counselling/Therapy"* and *"Mental Health Services"*. **York's lead children's mental health
+   agency and we carry nothing for it.** Registry prose: *"Specialized mental health services are available to families
+   who have children under seven years old with moderate to severe emotional or behavioural problems…"*
+2. **Kinark Child and Family Services** — same three entries. Registry prose as above.
+3. **Family Services York Region** — *"Child and Family Counselling/Therapy"*, *"Mental Health Services"*.
+4. **Jewish Child and Family Services (JF&CS)** — named under *"Mental Health Crisis Supports"* (a 24/7 crisis line)
+   and counselling. URL given by the Region: `http://www.jfandcs.com`.
+5. **Cedar Centre — Child, Youth and Family Program** — trauma therapy. Quoted: *"a family-centered, strength-based
+   service for children ages three to 18 and their caregivers … Using a variety of modalities such as Trauma
+   Focused-CBT, Somatic Experiencing, and EMDR."*
+6. **Learning Disabilities Association of York Region (LDAYR)** — quoted: *"Provides leadership in Learning Disabilities
+   advocacy, research, education and services and strives to advance the full participation of children, youth and
+   adults with Learning Disabilities (LD) in society."* **An LD-specific body for York; we carry none.**
+7. ⭐ **Mackenzie Health — Centre for Behaviour Health Science** — the behaviour-intervention service, and its catchment
+   and eligibility are quoted by the Region: *"Provides care for individuals living in **York Region or Simcoe County**
+   who have a developmental disability with a significant cognitive delay, autism or are living with the effects of an
+   **acquired brain injury**. … Behaviour intervention is provided to **children and adults** through a comprehensive
+   assessment followed by positive-based teaching and programming. A full range of challenging needs are addressed and
+   include general management issues, aggression, self injury, skill promotion, and social problem solving."*
+   **This is an ADULT-and-child specialised behaviour service covering the whole 0–65 frame, with an ABI hook —
+   the single most valuable agency lead in the registry.**
+8. **Tri-Regional Blind or Low Vision Program** — quoted catchment: *"supports children residing in the **York and Durham
+   Regions, Peterborough, Northumberland, Haliburton Counties and City of Kawartha Lakes**"*, *"children from birth to
+   school entry who are blind or have vision loss."* (An out-of-area host serving York — explicitly in scope per brief.)
+9. **Tri-Regional Infant Hearing Program** — same catchment; *"monitoring babies who are at risk for hearing loss,
+   audiology services, family support services with social workers and communication development services."*
+10. **Jennifer Ashley Children's Charity (JACC)** — a **diagnosis-gated family fund**, quoted: *"has helped almost
+    14,000 seriously ill children and their families with funding for hospital and household costs, specialized care,
+    medical treatments and therapies. They only provide funding for children who have one or more of the following
+    diagnosis: Physical disability; Severe medical issue that cannot be controlled by medication and disrupts the life
+    of the child and family; Mental health disorders."* ⚠ Check against `notes/provincial_funder_register.md` before
+    treating as new — but the Region naming it is a strong signal.
+11. **Counselling Services for York Region** — named as a counselling provider; no prose beyond the shared entry.
+12. **Salvation Army Housing and Shelters** — quoted: *"help men, women, families and children experiencing or at risk
+    of homelessness; they are especially concerned with supporting those experiencing long-term homelessness and facing
+    housing exclusion."* NO disability hook stated → likely OUT-OF-SCOPE as a row; recorded for routing.
+
+### PROGRAM-LEVEL finds inside the registry
+- ⭐ **Children's Respite Flexible Funding (delivered in York by Kerry's Place)** — DEPTH on `loc_kerrys_place`, and it
+  carries **a hard annual deadline we do not carry anywhere**. Quoted: *"The Children's Respite Flexible Funding is from
+  the Ministry of Children, Community and Social Services to serve as an enhancement for families to access respite
+  services in their community. **Families can only apply for these funds once a year (between January and mid-February)**
+  and there is no guarantee of the availability of these funds in future years."* A caregiver who misses that window
+  waits twelve months. **SHIP as depth.**
+- **Children's Treatment Network Brief Resource Service (BRS)** — DEPTH on `loc_ctn_simcoe_york`. Quoted: *"can identify
+  an initial action plan and help CTN families who are **waiting for service coordination**, or are preparing for a
+  transition. BRS may be used to assist children or youth with special needs and their families access **funding, camps,
+  respite and other services**."* This is the "what do I do while I'm on the CTN waitlist" answer.
+- **YSSN Children's Case Coordination** — DEPTH on the YSSN rows; quoted eligibility: *"Providing services for children
+  and youth (**between birth and 19 years of age**) and families who live in York Region and are currently involved with
+  service providers in York Region. The child or youth has complex social, emotional, developmental and/or physical
+  service needs."*
+- **CTN specialist clinics named:** *Diagnostic and Medical Consultation Service* — *"diagnostic assessments for children
+  a query of Autism Spectrum Disorder and medical follow up and consultation for children with cerebral palsy or complex
+  developmental, medical and/or physical needs"*; *Feeding Assessment and Consultation Service (FACS)*; **Audiology —
+  *"offered at the Children's Treatment Network Richmond Hill site"***. DEPTH on `loc_ctn_simcoe_york`.
+- **R.I.S.E. (Resources for Inclusion Support in Early Learning Settings)** — the wrapper around Inclusion Support
+  Services. Quoted: *"a series of wraparound supports available to early learning and child care programs to support the
+  inclusion of all children with varying abilities"*, including *"funding for classroom assistants"*. Provider-facing,
+  but the funded-classroom-assistant line is what makes a placement possible for a disabled child. Parent page:
+  `https://www.york.ca/support/childrens-services/funding-child-care-operators`.
+
+### ⚠ STALENESS FOUND IN THE REGION'S OWN REGISTRY — a correction candidate for york.ca, and a caveat for us
+The **"Nursing"** record still reads: *"The **Central Local Health Integration Network (LHIN)** provides nursing services
+to children with complex health conditions and disabilities… **LHIN care coordinators**…"* and the **"Physical Therapy"**
+record still lists *"LHIN Home and Community Care"* as a provider. **Ontario's LHINs were dissolved and home care moved
+to Ontario Health atHome.** So: (a) treat the registry's currency as MIXED — it is maintained unevenly; (b) this is
+direct evidence bearing on the `oh_athome_branch` cell — **york.ca does NOT state the Ontario Health atHome routing; it
+still names the dissolved LHIN.** Handing that to finder 04, which owns the cell.
+
+---
+
+### York Region Child Care Fee Subsidy — HAS A SPECIAL-NEEDS STREAM (we carry no York child care subsidy row at all)
+- **What it is:** the Region's licensed-child-care fee subsidy for children under 13.
+- **Who runs it:** York Region Children's Services (regional / CMSM). First-come-first-served, waitlisted.
+- **Catchment:** *"Live in York Region"*.
+- **⭐ Disability hook — the need test, quoted:** *"Parents/caregivers must have a need during child care hours due to:
+  Being employed; Attending an educational or training program; **Having an exceptional circumstance (in child or parent)
+  such as a physical or social/emotional need that requires the child to be in child care**."*
+  **This is the disability door: a non-working parent qualifies on the CHILD's or the PARENT's disability.** It is
+  corroborated by the Region's own form, published on the same page: **"Form CCS 6: Verification for Need for Child Care
+  – Special Needs, Significant Risk or Exceptional Circumstances"** (`/media/100431/download`).
+- **Priority, quoted:** *"Priority is given to: Families who meet priority consideration criteria such as **when the
+  health and well-being of a child is at risk**"*.
+- **Ages:** under 13. School-age stream *"ages 3.8 to 12"* for before/after school.
+- **Cost / value, as published (income limits table):** 2 persons $43,000 · 3 $53,000 · 4 $61,000 · 5 $68,000 ·
+  6 $74,500 · 7 $80,500. Daily parent fee under the provincial income test: net family income $20,000 → **$0.00/day**;
+  $30,000 → $4.00; $40,000 → $8.00; $50,000 → $19.00; $60,000 → $31.00; $70,000 → $42.00.
+- **Appeal right, quoted (mandatory to carry — it has a clock):** *"You have the right to appeal decisions related to
+  Child Care Fee Subsidy. Submit the review appeal request form **within 15 business days** of receiving the decision."*
+  (Form CCS 24, `/media/73621/download`.)
+- **Document deadline, quoted:** *"upload your most recent Notice of Assessment or Canada Child Benefit Notice to the
+  portal **within 60 days** or the application will be declined."*
+- **How to apply:** Children's Services Portal `https://www.missioninc.com/cso/york/en-ca/`; or **KIDS Line
+  1-888-703-KIDS (5437)**; OW recipients go through their caseworker or **Access York 1-877-464-9675**.
+  Eligibility meeting takes 1–1.5 hours; *"A translator is available if needed."*
+- **Waitlist reality, quoted:** *"Wait times for Child Care Fee Subsidy vary and are based on the date the application was
+  received, next available appointment for eligibility meeting, priority status and funding availability."*
+- **URL:** `https://www.york.ca/support/financial-assistance/child-care-fee-subsidy` — **LOADED-OK**.
+- **Contact:** Access York 1-877-464-9675, TTY 711, Mon–Fri 8:30–4:30; KIDS Line 1-888-703-KIDS.
+- **Currency evidence:** live calculator + live portal, a published current income-limit table and fee table, current
+  numbered form set (CCS 6/15B/17/18/21/24).
+- **Confidence:** HIGH. **New?** YES — no York child-care-subsidy row exists.
