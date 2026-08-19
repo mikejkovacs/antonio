@@ -82,3 +82,44 @@ Approximately **32 tool calls** (1 WebSearch · ~20 Bash batches covering ~45 in
 - **`accessible_parking_municipal` needs TWO rows, not one.** Barrie's exemption covers ANY paid space citywide; Orillia's covers only MARKED accessible spaces. A single "Simcoe" row would be wrong in one of the two cities.
 - Barrie and Orillia each carry a **CNIB free-fare** provision with near-identical wording. Worth checking whether the remaining transit-operating towns (Midland/Penetanguishene, Collingwood, BWG, Wasaga, New Tecumseth) share it — that would be a pattern, not three coincidences.
 - Flagged per the brief: I saw nothing bearing on the NSM-vs-Central **Ontario Health atHome** split in the municipal modality.
+
+---
+
+## SUB-AGENT RETURNS (both completed; both files read back by the lead, per the brief)
+
+### SUB-NORTH — `01_sub_north.md`, 383 lines, `ran out of search: no`
+- **Reported:** ~40 tool calls · **6 WebSearch of ~25 allowed** · 5,358 sitemap URLs enumerated at zero search cost.
+- **Counts:** HIGH 5 · MEDIUM 3 · LOW 3 · 3 reported-but-failing-the-scope-bar · 2 corrections to carried rows.
+- **Best finds:** Midland s.319 property tax relief (ODSP-any-age hook, extracted from a live 3-page PDF with pypdf) · Tay Accessibility and Functional Needs Registry · Snow Angels Canada.
+- **Two operational flags worth carrying to the next area:**
+  1. **No WordPress anywhere in North Simcoe** — all 8 domains 404'd on `/wp-json`. Brief finding 10 is not universally available; sitemaps carried the load instead.
+  2. **The shared scratchpad ROOT is not safe for concurrent agents.** SUB-NORTH's fetch script was overwritten mid-run by another process and it moved to a private subdirectory. This extends brief finding 9 — it is not enough to avoid `/tmp`; **sibling agents must each use a private subdirectory** of the session scratchpad. I hit a milder version of the same thing (a helper script in the scratchpad root).
+- **Disconfirmation reported rather than padded:** the brief's prior that waterfront adaptive equipment "exists in this county" **did not hold for the eight North towns** — one partially-verified Mobi-mat at Balm Beach (Tiny) across every beach page, every sitemap and two dedicated searches. SUB-NORTH reported the null. (It DOES hold for Wasaga Beach — see SUB-SOUTHWEST.)
+
+### SUB-SOUTHWEST — `01_sub_southwest.md`, 387 lines, `ran out of search: no`
+- **Reported:** ~40 tool calls · **0 WebSearch calls** — the entire 8-town sweep ran on sitemaps, an HTML site index, and WordPress REST.
+- **Counts:** 16 candidate blocks — HIGH 11 · MEDIUM 4 · 3 corrections.
+- **Best finds:** Breaking Down Barriers (Collingwood ILRC, charity #11881 7246 RR 0001, and the **Direct Funding delivery agent for Simcoe/Grey/Bruce**) · BWG's entire disability layer · Wasaga Beach Mobi-Chairs.
+- **Method note that unlocked a whole town:** townofbwg.com has **no sitemap.xml and no WordPress REST** (both 404). Recovered via the **HTML site index at `/sitemap`** → 365 paths extracted → path grep. **Add this to the runbook: when both sitemap.xml and /wp-json 404, try `/sitemap` as an HTML page before concluding a site is unenumerable.**
+- **Structural finding, independently reproduced three times:** every town's own `/accessibility/` page except Wasaga Beach's was **pure AODA policy**; the actual programs sat under `/recreation/`. Innisfil's A.I.R. and New Tecumseth's Inclusion Services are both absent from their towns' accessibility index pages. **This corroborates the lead's Orillia finding and the brief's Toronto warning: the accessibility-titled page is where the policy lives, not the programs.**
+
+## HOW THE TWO SUB-AGENT RETURNS CHANGED THE LEAD'S OWN CONCLUSIONS
+
+1. **The income-only recreation subsidy precedent.** SUB-NORTH escalated it rather than deciding it (correctly). I adjudicated it against `data/programs.csv`: all four carried Simcoe rec fee-assistance rows are equally income-only and each is justified as "Disability hook via recreation/camp affordability". **I therefore reversed my own OUT-OF-SCOPE call on Orillia's program.** Full reasoning in the extract's "ORCHESTRATOR DECISION ITEM".
+2. **"Snow Angels" is two unrelated things.** SUB-NORTH found townships promoting **Snow Angels Canada** (a national platform where a resident CAN request help). SUB-SOUTHWEST found **BWG's "Snow Angels"**, a recognition scheme with **no way to request help**, which explicitly disclaims the national one. Either alone would have produced a wrong row. Recorded as extract record 50.
+3. **`accessible_parking_municipal` cannot be generalised.** Six municipalities gave five different answers — Barrie free in ANY paid space · Collingwood free in ALL municipal paid lots · Innisfil free · Orillia free ONLY in marked accessible spaces · Oro-Medonte no exemption from the resident permit · BWG no exemption at all. **Any single "Simcoe accessible parking" row would be wrong in at least two municipalities.**
+4. **The s.319 property-tax picture resolved structurally.** SUB-NORTH's Midland find + my Barrie find fit together: the 16 member municipalities are covered by an upper-tier County by-law with lower-tier intake (the shape Antonio already uses for Peel, Halton and York), while **Barrie and Orillia are separated cities that need their own by-laws**. Barrie has one. **This makes Orillia's unfound by-law LESS likely to be a true absence, not more** — which is why it stays on the phone ledger rather than being written up as a verified absence.
+5. **The diff rule cost me two claims.** Diffing against `data/` before writing refuted most of my LINX PLUS+ "depth additions" (our row already carried the 1 km corridor, the Mon–Fri span and the booking line — and names which townships fall outside the corridor, which the County's own page does not) and most of SUB-NORTH's Tiny enrichment. Both are recorded as refutations in `00_corrections.md` rather than quietly dropped.
+
+## FILES WRITTEN BY THIS FINDER
+- `notes/w0p2_pool/simcoe/01_municipal.md` — findings, PART A block shape
+- `notes/w0p2_pool/simcoe/01_municipal_hunt.md` — this file
+- `notes/w0p2_pool/simcoe/01_municipal_extract.md` — 51 structured records + 2 decision items
+- `notes/w0p2_pool/simcoe/00_corrections.md` — appended 8 entries (01-M-A … 01-M-H), each diffed against a named row id
+- `notes/phone_ledger.md` — appended 2 `area: simcoe` items (Orillia s.319 by-law; Orillia Buddy Program fee)
+- `notes/w0p2_pool/simcoe/01_sub_north.md` and `01_sub_southwest.md` — written by the sub-agents, read back by the lead
+
+## TOTALS FOR THE MODALITY
+- **WebSearch calls: 7 total across the whole agent tree** (lead 1 · SUB-NORTH 6 · SUB-SOUTHWEST 0) against a ~200 shared ceiling. Sitemap/REST/HTML-index enumeration did essentially all the work.
+- **Tool calls: ~112** (lead ~32 · SUB-NORTH ~40 · SUB-SOUTHWEST ~40).
+- **ran out of search: no** — for the lead and for both sub-agents.

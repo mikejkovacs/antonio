@@ -1,200 +1,304 @@
 # FINDER 07 — SIMCOE BLIND-SPOT CATEGORIES
 (a) Indigenous · (b) Francophone · (c) EarlyON specialized streams · (d) Fee-for-service DS agencies
 
-STATUS: IN PROGRESS — written early per brief, re-saved as work proceeds.
-
-Sub-agents: A = Indigenous axis (07_sub_indigenous.md), B = Francophone axis (07_sub_francophone.md). Both `model: opus`, one level deep, no grandchildren. Their findings are merged into sections (a) and (b) below when they return.
+Sub-agents: A = Indigenous axis → `07_sub_indigenous.md`. B = Francophone axis → `07_sub_francophone.md`.
+Both `model: opus`, one level deep, no grandchildren, sharing this tree's WebSearch budget.
+Their findings merge into sections (a) and (b) below.
 
 ---
 
 ## (a) INDIGENOUS-SPECIFIC SERVICES
 
-PRE-CHECK (finder, not sub-agent): `grep -i "beausoleil|chippewas|rama|native friendship|enaahtig|métis|metis|jordan" data/local_resources.csv data/programs.csv` returns ZERO Indigenous entities anywhere in the project's data. The axis is 100% uncovered before this sweep.
+**PRE-CHECK (finder's own, per method finding 6 — check `data/` before claiming anything is new):**
+`grep -i "beausoleil|chippewas|rama|native friendship|enaahtig|métis|metis|jordan" data/local_resources.csv data/programs.csv`
+returns **ZERO Indigenous entities anywhere in the project's data** — not for Simcoe, not for any area.
+The axis is 100% uncovered before this sweep, which matches the Toronto critic's finding.
 
-*(sub-agent A results pending)*
+**CROSS-AXIS EVIDENCE I FOUND ON MY OWN AXES (hand these to whoever verifies (a)):**
+- **EarlyON Simcoe North runs an Indigenous EarlyON stream "through partner Empower Simcoe"** — stated on
+  earlyonsimcoenorth.ca. So there is an Indigenous-specific early-years programme in Midland/Orillia that
+  is delivered under a partnership, and neither the stream nor the partnership is carried.
+- **SCRCS (Simcoe County Resource Consultation Services, run by CLH) states it supports "Indigenous/Métis
+  childcare centres off-reserve"** — an explicit Indigenous catchment clause on a service we do not carry.
+Both are documented under (c) below with their URLs.
+
+*(sub-agent A results pending — merge on return)*
 
 ---
 
 ## (b) THE FRANCOPHONE AXIS
 
-PRE-CHECK (finder): the only French-language rows in `data/` are the two school boards, and BOTH are scoped to Hamilton only:
-- `loc_csviamonde_specialed` — Conseil scolaire Viamonde, `serves_municipalities = Hamilton`, `service_system_region = Region-wide (Ontario peninsula / Greater Golden Horseshoe)`
-- `loc_cscmonavenir_specialed` — Conseil scolaire catholique MonAvenir, `serves_municipalities = Hamilton`, `service_system_region = Region-wide (Niagara to Peterborough)`
-Both rows' own notes say "REGION-WIDE (Hamilton is within territory, not Hamilton-specific)" — so if either board's territory covers Simcoe, `serves_municipalities` is a catchment UNDER-STATEMENT and a correction. Sub-agent B was briefed to settle this with evidence. No other francophone entity is carried.
+**PRE-CHECK (finder's own):** the only French-language rows in `data/` are the two school boards, and
+**both are scoped to Hamilton only**:
+- `loc_csviamonde_specialed` — Conseil scolaire Viamonde · `serves_municipalities = Hamilton` ·
+  `service_system_region = Region-wide (Ontario peninsula / Greater Golden Horseshoe)` ·
+  notes: *"REGION-WIDE (Hamilton is within territory, not Hamilton-specific)"*
+- `loc_cscmonavenir_specialed` — Conseil scolaire catholique MonAvenir · `serves_municipalities = Hamilton` ·
+  `service_system_region = Region-wide (Niagara to Peterborough)` ·
+  notes: *"REGION-WIDE (Hamilton within territory)"*
 
-*(sub-agent B results pending)*
+Both rows' own notes concede they are region-wide, so if either board's territory covers Simcoe,
+`serves_municipalities` is an **under-statement, not an error** — a catchment correction.
+Sub-agent B was briefed to settle this with evidence either way.
+**No other francophone entity is carried anywhere in `data/`.**
+
+**CROSS-AXIS EVIDENCE I FOUND ON MY OWN AXES:**
+- **EarlyON Simcoe North runs Francophone services "through partner La Clé"** — stated on
+  earlyonsimcoenorth.ca. That is La Clé delivering an early-years stream in Midland/Orillia under a
+  named partnership, and it is the concrete francophone service hook this axis needs.
+- **SCRCS states it supports "Francophone programs"** alongside its Indigenous/Métis clause.
+
+*(sub-agent B results pending — merge on return)*
 
 ---
 
 ## (c) EarlyON SPECIALIZED STREAMS + EARLY-INTERVENTION DELIVERY AGENCIES
 
-### Special Needs Resourcing Collaborative (SNRC) — Simcoe County
-- **What it is:** the County-convened collaborative that puts Resource Consultants, Speech-Language Pathologists and Occupational Therapists into licensed child care, EarlyON and recreation programs across Simcoe so children with special needs can take part.
-- **Who runs it:** convened by County of Simcoe Children's Services (CMSM); delivered by member agencies (CLH Developmental Support Services is the named Resource Consultation deliverer, operating as SCRCS).
-- **Catchment:** "collaborates with ELCC programs across Simcoe County"
-- **Disability hook:** "foster inclusive environments, promote safe participation and ensure equitable access to programming for all children" — this is the County's framing; the OPERATIONAL eligibility prose sits on the delivery agency (SCRCS, below), which is the stronger row.
-- **Ages:** early learning and child care age band (0 to school entry, plus before/after-school and camp)
-- **Cost / value:** no fee published to families
-- **How to apply:** through the child's licensed child care / EarlyON program, or directly to SCRCS
-- **URLs:** https://simcoe.ca/childcare/ — LOADED-OK (names SNRC and its staffing) · https://simcoe.ca/residents/children-services/early-intervention/ — LOADED-OK · https://simcoe.ca/childcare/special-needs-resourcing/ — 404 (guessed path, does not exist)
-- **Contact:** via SCRCS (below); County of Simcoe Children's Services 705-722-3132 / 1-800-263-3199
-- **Currency evidence:** page live in the current simcoe.ca `page-sitemap.xml` with `lastmod` 2026-08-19; the childcare landing page currently names all three EarlyON operators and the SNRC staffing model
-- **Confidence:** medium — the collaborative is real and current, but its own eligibility prose is thin; the substantive row is SCRCS
-- **Modality + provenance:** simcoe.ca/childcare/ → "Special Needs Resourcing" block; then sitemap enumeration of simcoe.ca/page-sitemap.xml
-- **New?** YES — nothing comparable in the inventory. Fills a gap the inventory's `smartstart_or_child_access` cell only partly touches.
+The generic EarlyON drop-in has no disability hook and is out of scope on its own. Everything below is
+either a specialized stream attached to those sites, or the delivery agency behind a stream.
 
-### Simcoe County Resource Consultation Services (SCRCS) — delivered by CLH Developmental Support Services
-- **What it is:** the county-wide Resource Consultation service — child development specialists who work alongside educators so children with special needs can be included in licensed child care, home child care, before/after-school programs, camps and approved recreation programs.
-- **Who runs it:** CLH Developmental Support Services (local DS agency, already carried as an ORGANISATION — this SERVICE is not carried), operating under the SCRCS brand with its own domain and its own intake.
-- **Catchment:** serves Simcoe County, with offices in Midland, Alliston, Barrie, Bradford, Collingwood and Orillia; the page states it also supports "Indigenous/Métis childcare centres off-reserve and Francophone programs" — a direct intersection with axes (a) and (b).
-- **Disability hook:** Resource Consultants are "child developmental specialists who work alongside educators to support the inclusion of children with special needs in licensed child care settings."
+### 1. Children's Therapy Services — Orillia Soldiers' Memorial Hospital (OSMH)  ★ biggest (c) gap
+- **What it is:** the hospital-based children's therapy service for north-east Simcoe — occupational therapy, physiotherapy, psychology and social work for young children with functional limitations.
+- **Who runs it:** Orillia Soldiers' Memorial Hospital (hospital tier)
+- **Catchment:** **"Simcoe North"** (the directory record's own words)
+- **Disability hook:** **"Children from birth to school entry or 6 years of age who have functional limitations"**; service is "Assessment, treatment and consultation for children with symptoms of developmental, neurological and/or orthopedic conditions"
+- **Ages:** birth to school entry / 6 years
+- **Cost / value:** **"Covered by OHIP"**
+- **How to apply:** **"For all Intakes, contact Children's Treatment Network 1-866-377-0286"** — i.e. intake runs through CTNSY, which we DO carry, but the delivery arm does not exist in our data
+- **URLs:** https://www.nsmhealthline.ca/displayService.aspx?id=206467 — LOADED-OK (the settling source) · https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK · https://simcoe.ca/residents/children-services/early-intervention/services/ — LOADED-OK · https://centraleastontario.cioc.ca/record/ORI1502?UseCICVw=331 — LOADED-OK but **record access "restricted from this area"** (a CIOC per-instance permission block, not a dead record)
+- **Contact:** 705-325-2201 ext 6753 · 170 Colbourne St W, Orillia, ON L3V 2Z3 · Mon–Fri 8am–4pm — from nsmhealthline.ca; the County separately publishes 705-558-2260 for the same service
+- **Currency evidence:** nsmhealthline record **Last Updated June 2, 2026**; independently named on the County of Simcoe's current Early Intervention contacts page
+- **Confidence:** **high** — two independent sources (a CMSM referral table and a health-line directory record dated this year) agree on the service, the phone and the intake route
+- **Modality + provenance:** simcoe.ca Early Intervention contacts table → targeted search → nsmhealthline record
+- **New?** **YES.** The inventory carries RVH Children's Development Services (Barrie) but not OSMH. **Simcoe has TWO children's therapy hospital services and we carry one** — a family in Orillia/Midland routed to the Barrie row is being sent to the wrong hospital.
+
+### 2. Simcoe County Resource Consultation Services (SCRCS) — delivered by CLH Developmental Support Services
+- **What it is:** the county-wide resource-consultation service — child development specialists who work alongside educators so a child with special needs can be included in licensed child care, home child care, before/after-school programs, camps and approved recreation programs.
+- **Who runs it:** CLH Developmental Support Services (carried as an ORG, `loc_clh_dss`; this SERVICE is not carried), operating under the SCRCS brand with its own intake and its own phone
+- **Catchment:** Simcoe County, with offices in **Midland, Alliston, Barrie, Bradford, Collingwood and Orillia**; the page states it also supports **"Indigenous/Métis childcare centres off-reserve and Francophone programs"** — a documented intersection with axes (a) and (b)
+- **Disability hook:** Resource Consultants are **"child developmental specialists who work alongside educators to support the inclusion of children with special needs in licensed child care settings"**; supports listed include program adaptation strategies, individual program plans, **developmental screening**, community agency referrals, and specialized equipment access
 - **Ages:** children in Early Learning and Childcare Programs, Home Childcare, Before and After School Programs, camps, and approved children's recreation programs
 - **Cost / value:** no fee published to families
-- **How to apply:** service request form at clhmidlandonca.formstack.com, or phone/email SCRCS directly
-- **URLs:** https://www.clhmidland.on.ca/lcc/ — LOADED-OK · https://www.scrcs.ca/ — CONNECTION REFUSED (ECONNREFUSED 64.98.135.79:443) — the brand domain does not currently serve; the service itself is live on the CLH domain. **NOT a program closure** — the CLH page is current and carries the intake.
-- **Contact:** 705-302-0078 / 1-888-399-8394 · info@scrcs.ca · 230 Aberdeen Blvd, Unit 9, Midland, ON L4R 5N4 — all from https://www.clhmidland.on.ca/lcc/
-- **Currency evidence:** live Formstack intake form linked from the page; six named current office locations; named as the County's Resource Consultation deliverer on simcoe.ca's current Early Intervention contact list (705-302-0078 / 1-888-399-8394)
-- **Confidence:** high — two independent sources (County contact list + agency's own page) name the same service and the same phone
-- **Modality + provenance:** simcoe.ca/childcare/ named CLH as the Inclusion Support deliverer → followed to clhmidland.on.ca/lcc/
-- **New?** YES as a service. CLH DSS is carried as an org (`loc_clh_dss`) but this child-care inclusion service, its separate SCRCS intake, its phone and its six offices are not.
+- **How to apply:** service-request form at clhmidlandonca.formstack.com, or phone/email SCRCS
+- **URLs:** https://www.clhmidland.on.ca/lcc/ — LOADED-OK · https://www.scrcs.ca/ — **CONNECTION REFUSED** (`ECONNREFUSED 64.98.135.79:443`). Per the brief's rule this is **not** evidence of closure: the service is live on the CLH domain with a working intake form, so the brand domain is simply not serving.
+- **Contact:** 705-302-0078 · 1-888-399-8394 · info@scrcs.ca · 230 Aberdeen Blvd, Unit 9, Midland, ON L4R 5N4 — all from https://www.clhmidland.on.ca/lcc/
+- **Currency evidence:** live Formstack intake linked from the page; six named current offices; the same 1-888-399-8394 number is published as the County's Resource Consultation contact on simcoe.ca
+- **Confidence:** **high** — agency page and CMSM contact table agree on service and phone
+- **Modality + provenance:** simcoe.ca/childcare/ named CLH as Inclusion Support deliverer → followed to clhmidland.on.ca/lcc/
+- **New?** **YES as a service.** CLH is carried as an org; this child-care inclusion service, its separate SCRCS intake, its phone and its six offices are not.
 
-### Quality Inclusive Support Services (QISS) — CLH Developmental Support Services
+### 3. Quality Inclusive Support Services (QISS) — CLH Developmental Support Services
 - **What it is:** supplemental-staffing funding paid to a licensed child care, camp or recreation program so a child with additional support needs can attend.
-- **Who runs it:** CLH Developmental Support Services (the Inclusion Support Funding deliverer for the County of Simcoe)
-- **Catchment:** Simcoe County licensed child care and accredited camp/recreation programs (same catchment as SCRCS)
-- **Disability hook:** provides "funding to enhance their inclusive practices" through supplemental staffing for eligible licensed childcare and accredited camp/recreation programs — this is program-side funding, so the family-facing hook is indirect. FLAGGED: needs the published eligibility criteria before this can ship as a family-facing row.
+- **Who runs it:** CLH DSS (the Inclusion Support Funding deliverer for the County of Simcoe)
+- **Catchment:** Simcoe County licensed child care and accredited camp/recreation programs
+- **Disability hook:** provides **"funding to enhance their inclusive practices"** through supplemental staffing for eligible licensed childcare and accredited camp/recreation programs. **FLAG: this is program-side funding — the family-facing eligibility prose is not published.** That is the settling fact needed before it ships as a family-facing row.
 - **Ages:** child care / camp / recreation age band
-- **Cost / value:** funding to the PROGRAM, not to the family
-- **How to apply:** the PROGRAM applies, not the family — application required
+- **Cost / value:** funding flows to the PROGRAM, not the family
+- **How to apply:** the program applies, not the family
 - **URLs:** https://www.clhmidland.on.ca/lcc/ — LOADED-OK
 - **Contact:** 705-302-0078 / 1-888-399-8394 · info@scrcs.ca
-- **Currency evidence:** current CLH child care page; named on simcoe.ca/childcare/ as Inclusion Support Funding
-- **Confidence:** medium — real and current, but the family-facing eligibility prose is not published
-- **Modality + provenance:** as SCRCS above
+- **Currency evidence:** current CLH child-care page; named on simcoe.ca/childcare/ as Inclusion Support Funding
+- **Confidence:** medium — real and current, but family-facing eligibility unpublished
 - **New?** YES
 
-### Children's Therapy Services — Orillia Soldiers' Memorial Hospital (OSMH)
-- **What it is:** the hospital-based children's therapy service for the Orillia/north-east Simcoe part of the county — occupational therapy, physiotherapy, speech, feeding, social work and psychological assessment for children.
-- **Who runs it:** Orillia Soldiers' Memorial Hospital (hospital tier)
-- **Catchment:** named by the County of Simcoe as the Early Intervention provider for these services alongside RVH (Barrie) — a NORTH-EAST SIMCOE / ORILLIA counterpart to RVH's Barrie service. Exact stated catchment NOT yet transcribed from OSMH's own page — flagged.
-- **Disability hook:** NOT YET QUOTED from the source — the County's contact table names the services but not the eligibility. FLAGGED as the settling fact.
-- **Ages:** children; "Psychological Assessment — up to school entry or age 5" per the County's services page
-- **Cost / value:** not published on the County page
-- **How to apply:** 705-325-2201 ext. 6753 (the County's published number for every OSMH Children's Therapy service); the County also publishes 705-558-2260 for "Children's Therapy Services, OSMH" at-a-glance
-- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK · https://simcoe.ca/residents/children-services/early-intervention/services/ — LOADED-OK · OSMH's own service page — NOT YET LOADED
-- **Contact:** 705-325-2201 ext. 6753 and 705-558-2260, both from the County's Early Intervention contacts page
-- **Currency evidence:** page live in simcoe.ca's current page-sitemap (`lastmod` 2026-08-19)
-- **Confidence:** medium-high that the service exists and is current (a CMSM publishes it as its referral route); LOW on catchment and eligibility until OSMH's own page is read
-- **Modality + provenance:** simcoe.ca Early Intervention contacts table
-- **New?** YES — the inventory carries RVH Children's Development Services (Barrie) but NOT OSMH. Simcoe has TWO children's therapy hospital services, and only one is carried. This is the single biggest (c)-axis gap.
+### 4. EarlyON Simcoe North — an independent agency we do not carry, with THREE specialized streams
+- **What it is:** the EarlyON operator for the Midland & Orillia area, and — unlike the other two operators — a standalone charity, not a division of an agency we already hold.
+- **Who runs it:** **"a non-profit, charitable organization that is governed by a volunteer Board of Directors"** (its own words). No parent entity is named; I could not settle a legal parent, and its own site does not claim one. **UNSETTLED: legal name / charitable registration number.**
+- **Catchment:** "Northern area of Simcoe County"
+- **Disability hook:** the drop-in itself has none, but the site names three in-scope streams:
+  - **developmental screening** for children
+  - **Indigenous EarlyON programming "through partner Empower Simcoe"** → axis (a)
+  - **Francophone services "through partner La Clé"** → axis (b)
+  plus an Early Literacy Specialist and an Emergency Baby Needs Depot.
+- **Ages:** **"Parents and caregivers with children prenatal to 6 years of age"**
+- **Cost / value:** **"There is no cost to attend any of our programs or activities."**
+- **How to apply:** drop in; pre-registration site for specialist visits
+- **URLs:** https://www.earlyonsimcoenorth.ca/ — LOADED-OK (HubSpot-hosted; `/wp-json/` returns the site shell — **NOT WordPress**, so the REST modality is unavailable here) · https://simcoe.ca/childcare/ — LOADED-OK (names it as the Midland & Orillia operator)
+- **Contact:** Midland (705) 526-2456 · Orillia (705) 325-1299 — from its own site. **No street addresses published on the page.**
+- **Currency evidence:** named as a current operator on the County's live childcare landing page; live pre-registration system
+- **Confidence:** high on existence, catchment, ages, cost and the three streams; **low on legal identity and addresses**
+- **New?** **YES — not carried at all.** Empower Simcoe and E3 (the other two EarlyON operators) are carried as orgs; this third one is missing entirely.
 
-### Centre for Behaviour Health Sciences — Mackenzie Health (behaviour management for Simcoe children)
-- **What it is:** the specialised behaviour-management service the County of Simcoe refers children to.
-- **Who runs it:** Mackenzie Health (York Region hospital) — a body based OUTSIDE Simcoe whose catchment the County says includes Simcoe. IN SCOPE per the shared brief.
-- **Catchment:** named by the County of Simcoe as its Behaviour Management referral for Simcoe children; the Simcoe-specific phone published is 705-728-9143 (a 705/Barrie number, i.e. a local Simcoe presence, not a York number)
-- **Disability hook:** NOT YET QUOTED — flagged as the settling fact.
-- **Ages:** not stated on the County page
-- **Cost / value:** not stated
-- **How to apply:** 705-728-9143
-- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK · Mackenzie Health CBHS page — NOT YET LOADED
-- **Contact:** 705-728-9143 (County of Simcoe Early Intervention contacts page)
-- **Currency evidence:** current County page
-- **Confidence:** medium — existence and Simcoe referral route are solid; eligibility unread
-- **Modality + provenance:** simcoe.ca Early Intervention contacts table
-- **New?** YES — not in the inventory.
+### 5. The three-operator EarlyON structure for Simcoe (context, not a row)
+County of Simcoe (CMSM) contracts EarlyON delivery to three agencies, "independently operated and governed by their respective Board of Directors":
+| Area | Operator | Carried? |
+|---|---|---|
+| Barrie & Bradford | Empower Simcoe | org carried |
+| Midland & Orillia | EarlyON Simcoe North | **NO** |
+| Collingwood & Alliston | E3 Community Services | org carried |
+- **URLs:** https://simcoe.ca/childcare/ — LOADED-OK · https://www.empowersimcoe.ca/earlyon-child-family-centres/ — **403 Cloudflare managed challenge**; the WordPress REST route was challenged too. Per method finding 1 this is a **BLOCKED fetch, not a thin page** — I later got the same host's content through a real browser. · https://e3.ca/earlyon/ — not loaded (out of time)
+- **New?** the structure is not recorded anywhere in our data.
 
-### Infant and Child Development Program (Simcoe) — delivered by EMPOWER SIMCOE
-- **What it is:** the local delivery of the provincial Infant and Child Development Program for Simcoe County.
-- **Who runs it:** Empower Simcoe (carried as an org; this delivery role is not recorded)
-- **Catchment:** Simcoe County (County of Simcoe's own Early Intervention list)
-- **Disability hook:** the provincial program's own hook (children who have or are at risk of developmental delay) — the project already carries `prog_icdp` as a PROVINCIAL program with no local delivery agent named for Simcoe.
-- **Ages:** birth to school entry
-- **Cost / value:** free
-- **How to apply:** 705-726-9082 ext. 2281
-- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK
-- **Contact:** 705-726-9082 ext. 2281
-- **Currency evidence:** current County page
-- **Confidence:** high (that Empower Simcoe is the Simcoe ICDP deliverer)
-- **Modality + provenance:** simcoe.ca Early Intervention contacts table
-- **New?** The PROGRAM is carried provincially (`prog_icdp`); the SIMCOE DELIVERY AGENT + phone is not. → CORRECTION / enrichment, not a new row.
+### 6. Simcoe's early-intervention delivery map (from the CMSM's own contacts table)
+The County publishes who actually delivers each provincial early-intervention program in Simcoe. **We carry several of these programs provincially with no Simcoe delivery agent attached.** Full transcription:
 
-### Preschool Speech and Language + Blind-Low Vision + Infant Hearing + AAC (Simcoe) — delivered by RVH Children's Development Services
-- **What it is:** the four provincial early-childhood screening/therapy programs, all delivered in Simcoe by RVH.
-- **Who runs it:** Royal Victoria Regional Health Centre, Children's Development Services (carried as `loc_rvh_childrens`)
-- **Catchment:** Simcoe County per the County's Early Intervention list; Infant Hearing is published as "Simcoe Muskoka Parry Sound" (a WIDER catchment than the county)
-- **Disability hook:** the provincial programs' own hooks; `prog_preschool_speech_language` is already carried provincially.
-- **Ages:** infants and preschool
-- **Cost / value:** free
-- **How to apply:** 705-739-5696 / 1-800-675-1979 (one number for all four)
-- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK
-- **Contact:** 705-739-5696 / 1-800-675-1979
-- **Currency evidence:** current County page
-- **Confidence:** high
-- **Modality + provenance:** simcoe.ca Early Intervention contacts table
-- **New?** RVH is carried; the FOUR named program roles + the toll-free intake are enrichment. Note Infant Hearing's catchment is Simcoe **Muskoka Parry Sound**, not Simcoe alone.
+| Service | Delivery agency | Phone | Carried? |
+|---|---|---|---|
+| Infant and Child Development | **Empower Simcoe** | 705-726-9082 ext. 2281 | `prog_icdp` carried provincially, **no local agent** |
+| Resource Consultation | CLH DSS (SCRCS) | 1-888-399-8394 | no |
+| Autism Consultation | Kerry's Place Autism Services | 705-713-6808 ext. 350 | org carried, **Simcoe role + phone not** |
+| Behaviour Management | **Centre for Behaviour Health Sciences, Mackenzie Health** | 705-728-9143 | **NO** |
+| Blind Low Vision | RVH Children's Development Services | 705-739-5696 / 1-800-675-1979 | org carried, role not |
+| Feeding Assessment | RVH Children's Development Services | as above | org carried, role not |
+| Feeding / OT / PT / Social Work / Psych Assessment | **Children's Therapy Services, OSMH** | 705-325-2201 ext. 6753 | **NO** (see item 1) |
+| Infant Hearing (Simcoe **Muskoka Parry Sound**) | RVH Children's Development Services | as above | org carried, role not; **catchment is wider than the county** |
+| Speech and Language | RVH Children's Development Services | as above | `prog_preschool_speech_language` carried provincially, no local agent |
+| AAC Services | RVH Children's Development Services | as above | no |
+| **FASD Initiative** | **Catulpa Community Support Services** | 705-733-3227 ext. 2515 | **NO — Catulpa is carried ONLY as the Passport agency** |
+| **Respite Care (South)** | **Catulpa Community Support Services** | 705-733-3227 ext. 2282 | **NO** |
+| **Respite Care (North)** | **Empower Simcoe** | 705-726-9082 ext. 2259 | **NO** |
+| Nursing | NSM LHIN *(defunct body name — now Ontario Health atHome NSM)* | 705-721-8010 ext. 6006 | see note |
+| Feeding / FASD / Recreation / Spasticity / Seating and Mobility | Children's Treatment Network | 1-866-377-0286 | org carried, roles not |
+| At-a-glance | Children's Therapy Services, OSMH | 705-558-2260 | — |
 
-### FASD Initiative (Simcoe) — delivered by CATULPA
-- **What it is:** the fetal-alcohol-spectrum-disorder initiative for Simcoe County.
-- **Who runs it:** Catulpa Community Support Services (carried, but only in its Passport role)
-- **Catchment:** Simcoe County
-- **Disability hook:** FASD-specific by definition; eligibility prose NOT yet quoted from Catulpa's own page — flagged.
-- **Ages:** not stated on the County page
-- **Cost / value:** not stated
-- **How to apply:** 705-733-3227 ext. 2515
-- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK
-- **Contact:** 705-733-3227 ext. 2515
-- **Currency evidence:** current County page
-- **Confidence:** medium
-- **Modality + provenance:** simcoe.ca Early Intervention contacts table
-- **New?** YES — Catulpa is carried ONLY as the Passport agency (`loc_catulpa_passport`). Its FASD, respite-south and CHAP roles are all unrecorded. That row understates the agency materially.
+- **URLs:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK · https://simcoe.ca/residents/children-services/early-intervention/services/ — LOADED-OK
+- **Currency evidence:** both pages present in simcoe.ca's live `page-sitemap.xml` (`lastmod` 2026-08-19)
+- **NOTE — a stale name on a live County page:** the County still lists **"NSM LHIN"** as the nursing contact. LHINs were dissolved and the body is now **Ontario Health atHome — North Simcoe Muskoka**, which we carry as `loc_oh_athome_nsm`. The phone may still route. Flagged, not a correction to us.
 
-### EarlyON operators for Simcoe County — the three delivery agencies
-- **What it is:** the County of Simcoe (CMSM) contracts EarlyON Child and Family Centre delivery to three independent agencies, each with a geographic slice.
-- **Who runs it:** (1) **Empower Simcoe** — Barrie & Bradford Area; (2) **EarlyON Simcoe North** — Midland & Orillia Area; (3) **E3 Community Services** — Collingwood & Alliston Area.
-- **Catchment:** as above; the County states the three are "independently operated and governed by their respective Board of Directors"
-- **Disability hook:** the generic EarlyON drop-in has NO disability hook and is OUT of scope on its own. The IN-SCOPE layer is the specialized resourcing attached to these sites — i.e. SCRCS/QISS above, which the County says covers "ELCC programs across Simcoe County."
-- **Ages:** children up to six and their parents/caregivers
-- **Cost / value:** free drop-in
-- **How to apply:** drop in
-- **URLs:** https://simcoe.ca/childcare/ — LOADED-OK · https://www.empowersimcoe.ca/earlyon-child-family-centres/ — 403 (Cloudflare managed challenge; WordPress REST also challenged — a BLOCKED fetch, not a thin page) · https://www.earlyonsimcoenorth.ca/ — HubSpot-hosted, `/wp-json/` returns the site shell (NOT WordPress) · https://e3.ca/earlyon/ — not yet loaded
-- **Contact:** —
-- **Currency evidence:** all three named on the County's current childcare landing page
-- **Confidence:** high on the three-operator structure
-- **Modality + provenance:** simcoe.ca/childcare/
-- **New?** Empower Simcoe and E3 are carried as orgs; **EarlyON Simcoe North is NOT carried at all** and is a distinct incorporated agency serving Midland & Orillia. Its parent organisation is still unsettled.
-
-### Caregiver Rest & Renewal Program — County of Simcoe long-term care homes
+### 7. Caregiver Rest & Renewal Program — County of Simcoe long-term care homes
 - **What it is:** short-stay respite beds in the County's four long-term care homes so a family caregiver can get a break.
 - **Who runs it:** County of Simcoe (LTC division); admission administered through Ontario Health atHome
-- **Catchment:** four County homes — Simcoe Manor (Beeton), Georgian Manor (Penetanguishene), Sunset Manor (Collingwood), Trillium Manor (Orillia)
-- **Disability hook:** "The person in your care must require 24-hour on-site care, assistance with daily living, and monitoring to ensure their safety and well-being." Eligibility is determined by assessment by a doctor, nurse practitioner or primary care provider.
-- **Ages:** not published; LTC short-stay in Ontario is adult. **SCOPE FLAG:** the practical population skews 65+, which is out of the project's V1 bound. The eligibility prose itself is functional, not age-based, so an under-65 adult meeting it is not excluded on the page.
-- **Cost / value:** "The current daily fee is $44.38", payable in full at check-in
-- **How to apply:** via Ontario Health atHome — Central or North Simcoe Muskoka Short-Stay Placement Coordinator
+- **Catchment:** Simcoe Manor (Beeton) · Georgian Manor (Penetanguishene) · Sunset Manor (Collingwood) · Trillium Manor (Orillia)
+- **Disability hook:** **"The person in your care must require 24-hour on-site care, assistance with daily living, and monitoring to ensure their safety and well-being."** Eligibility determined by assessment by a doctor, nurse practitioner or primary care provider.
+- **Ages:** not published. **SCOPE FLAG:** the practical LTC short-stay population skews 65+, outside V1's bound. The prose itself is functional, not age-based, so an under-65 adult meeting it is not excluded on the page.
+- **Cost / value:** **"The current daily fee is $44.38"**, payable in full at check-in. Minimum stay 2 days (7 at Simcoe Manor); up to 60 days per stay, max 90 days annually.
+- **How to apply:** local Ontario Health atHome office / Short-Stay Placement Coordinator — Central or North Simcoe Muskoka
 - **URLs:** https://simcoe.ca/respite/ — LOADED-OK · https://ontariohealthathome.ca/region/north-simcoe-muskoka/ — linked, not loaded · https://ontariohealthathome.ca/region/central/ — linked, not loaded
-- **Contact:** County of Simcoe (705) 735-6901 / 1-800-263-3199, from https://simcoe.ca/respite/
-- **Currency evidence:** a CURRENT dated fee figure ($44.38/day) — a live fee schedule is the strongest currency evidence in the six tests
+- **Contact:** (705) 735-6901 / 1-800-263-3199, from https://simcoe.ca/respite/
+- **Currency evidence:** a **current dated fee figure ($44.38/day)** — a live fee schedule is the strongest of the six currency tests
 - **Confidence:** high on facts; medium on in-scope-ness because of the age skew
-- **Modality + provenance:** search → simcoe.ca/respite/
-- **New?** YES. **COORDINATION NOTE: this sits on simcoe.ca and the CMSM finder may also return it — dedupe at the orchestrator.**
+- **New?** YES. **COORDINATION: this lives on simcoe.ca and the CMSM finder may return it too — dedupe at the orchestrator.**
 
 ---
 
 ## (d) FEE-FOR-SERVICE DEVELOPMENTAL SERVICES AGENCIES SERVING SIMCOE
 
-### Support Your Way (supportyourway.ca/Simcoe) — the live successor to respiteservices.com for Simcoe
-- **What it is:** the live respite / direct-support-provider matching registry for Simcoe County — where a family with Passport funding finds someone to buy services from.
-- **Who runs it:** hosted for Simcoe by Catulpa Community Support Services (the Passport agency) — with Empower Simcoe named as the other Simcoe host on the respiteservices.com closure page (per the orchestrator's standing cross-area fact). **The brief asked me to verify what the live service is TODAY: it is supportyourway.ca/Simcoe, and the Simcoe coordinator is named.**
-- **Catchment:** Simcoe County
-- **Disability hook:** the CHAP (Community Helpers for Active Participation) Program "facilitates the connection of adults with disabilities with registered Direct Support Providers" — quoted at second hand via search result summary, NOT yet from the page itself. FLAGGED.
-- **Ages:** adults (CHAP); respite listings broader
-- **Cost / value:** the registry is free; the PROVIDERS are fee-for-service, paid from Passport funding
-- **How to apply:** "Passport recipients interested in this service may contact the Coordinator, Angie Bridekirk, Catulpa Community Support Services directly at 705-733-3227 ext. 2235 or abridekirk@catulpa.on.ca"
-- **URLs:** https://www.supportyourway.ca/Simcoe/index.aspx?ArticleID=3778&lang=en-CA — **TLS FAILURE** (`SSL routines: TLSV1_ALERT_INTERNAL_ERROR` via WebFetch; `net::ERR_SSL_PROTOCOL_ERROR` via r.jina.ai; empty body via curl --tlsv1.2). Three independent transports failed on TLS, so this is a TRANSPORT block, not a dead page — a real browser is the required method. · https://www.supportyourway.ca/Simcoe/respiteservices — same TLS failure
-- **Contact:** Angie Bridekirk, Catulpa, 705-733-3227 ext. 2235, abridekirk@catulpa.on.ca
-- **Currency evidence:** pending — must come from the page itself
-- **Confidence:** medium pending a browser load
-- **Modality + provenance:** targeted search for the Simcoe Passport purchase-of-service route
-- **New?** YES — no respite-matching registry is carried for Simcoe.
+### 8. VERIFIED ABSENCE + LIVE SUCCESSORS — respiteservices.com / supportyourway.ca is DEAD  ★
+The brief asked me to verify what the live local respite-matching service is TODAY. **Answer: there isn't one. The registry shut down on 1 April 2025 and the successor is agency-by-agency.**
 
-*(work continuing)*
+- **The absence, in the source's own words:** *"Unfortunately, effective April 1, 2025, this site no longer operational. The Geneva Centre in Toronto, which has hosted the site since its launch, has made the difficult decision to end their role as owner and host of this site. Please contact your local host agency for further information regarding supports in your community."* It adds that *"alternative solutions are being explored."*
+- **Method (this is a verified absence, not a fetch-only 404):** `https://www.supportyourway.ca/...` fails TLS on **three independent transports** — WebFetch (`SSL routines: TLSV1_ALERT_INTERNAL_ERROR`), r.jina.ai (`net::ERR_SSL_PROTOCOL_ERROR`), and curl `--tlsv1.2` (empty body) — **and a real Chrome browser also renders an error page.** But `http://www.supportyourway.ca/...` **302-redirects to `https://www.respiteservices.com/index.html`, which returns 200 and serves the closure notice above.** So the absence is stated by the source, not merely inferred from a failed fetch.
+- **The Simcoe host agencies the closure page names:** **Empower Simcoe — Family Relief Program** (`familyreliefadmin@empowersimcoe.ca`) and **Catulpa Community Support Services** (`catulparespite@catulpa.on.ca`). This **confirms the orchestrator's standing cross-area fact** (Empower Simcoe + Catulpa are the named Simcoe hosts) and dates its end.
+- **URLs:** https://respiteservices.com/index.html — **LOADED-OK, 200** · http://www.supportyourway.ca/Simcoe/respiteservices — **302 → respiteservices.com** · https://www.supportyourway.ca/Simcoe/respiteservices — TLS failure on 3 transports + real browser
+- **Currency evidence:** the notice is itself dated (1 April 2025) and the host-agency contact list is described as "the list of host sites that have been involved this past year"
+- **Confidence:** **high**
+- **New?** YES — and it is **actively harmful that Empower Simcoe's own live Family Services page still tells families to "Visit supportyourway.ca to connect with a screened respite provider."** A family following that instruction today hits a TLS error. See item 9.
+
+### 9. Empower Simcoe — Family Relief Program (respite funding + residential respite + Respitality)
+- **What it is:** the respite arm for Simcoe families — reimbursement funding for approved respite, plus Empower Simcoe's own overnight residential respite, plus a caregiver-hospitality scheme.
+- **Who runs it:** Empower Simcoe (carried as an org, `loc_empower_simcoe`; **none of these programs are carried**)
+- **Catchment:** a precisely drawn sub-county boundary in the source's own words — **"The area bounded by Elmvale with Horseshoe Valley Road to the north, 9th line of Oro to the east, Simcoe County boundary to the south, Highway 27 up to Thornton and Base Borden from Highway 27 to 90 on the west."**
+- **Disability hook:** **"Children (under 18 years old) diagnosed with an Intellectual Disability and Adults who are deemed eligible and referred through Developmental Services Ontario and are living at home with their parent/guardian."**
+- **Ages:** children under 18 (direct application) and adults 18+ (via DSO)
+- **Cost / value:** Family Relief funding reimburses "services of screened respite providers, residential respite, registered camps, community recreational programs, memberships and lessons". Constraints, quoted: **"This funding only reimburses services for the person being supported, not for the entire family. It covers activities outside of school and work hours and cannot be used for daycare expenses during work hours."**
+- **Sub-programs:**
+  - **Residential Respite** — "short-term, overnight care for individuals with intellectual disabilities" from "fully accessible homes". Contact 705-726-9082 ext. 2259.
+  - **Respitality** — a rare programme type: caregiver respite delivered as **"overnight stays at Hotels and Resorts, dinners out, memberships, and attractions"**, on the reasoning that "investing in the Caregiver bolsters resilience".
+- **How to apply:** children — online application form + diagnostic documentation; adults — DSO Central East 1-855-277-2121 / dsocentraleast@yssn.ca; residential respite — 705-726-9082 ext. 2259
+- **URLs:** https://www.empowersimcoe.ca/family-services/ — **LOADED-OK via a real Chrome browser.** WebFetch and curl both got Cloudflare 403/managed-challenge on this host, and the WordPress REST route was challenged too — per method finding 1, a blocked fetch, not a thin page.
+- **Contact:** 705-726-9082 ext. 2259 (respite coordinator) · familyreliefadmin@empowersimcoe.ca · familyservicesintake@empowersimcoe.ca · fax 705-720-1083
+- **Currency evidence:** live application forms; funder/legislation block naming the Social Inclusion Act and the Child and Family Services Act
+- **Confidence:** **high**
+- **New?** YES — all of it.
+- **⚠ BROKEN REFERRAL ON A LIVE PAGE:** the page instructs families to *"Visit supportyourway.ca to connect with a screened respite provider (Community Helper for Active Participation)."* That site has been dead since 1 April 2025 (item 8). This is a real dead end for a Simcoe family today and worth carrying as routing knowledge.
+
+### 10. Empower Simcoe — Family Support Program (with Sibshops and a youth Let's Socialize)
+- **What it is:** family-centred case management for families raising a child with an intellectual disability, plus two group programmes.
+- **Who runs it:** Empower Simcoe
+- **Catchment:** **"Barrie, Bradford, Innisfil, Angus, and Base Borden"** — a sub-county catchment, NOT all of Simcoe
+- **Disability hook:** **"Children (under 18 years old) diagnosed with an Intellectual Disability who are living within the family home."** The programme description adds it serves "families who have children under the age of 18 living at home with a diagnosed intellectual disability".
+- **Ages:** under 18
+- **Cost / value:** not published (funded under the Social Inclusion Act / Child and Family Services Act)
+- **Sub-programs:**
+  - **Sibshops** — **"designed just for siblings of kids/youth with disabilities or developmental needs"**, ages 8–13 (Barrie). A sibling-support programme is a rare row type and nothing comparable is carried for Simcoe.
+  - **Let's Socialize (youth)** — "A social skills program for neurodiverse youth aged 12-16, offering sessions on social skills and healthy sexuality, with parallel support for parents." **NOTE: distinct from the adult fee-for-service "Let's Socialize" in item 12 — two different programmes sharing a name. Do not merge them.**
+- **How to apply:** referral form → familyservicesintake@empowersimcoe.ca or fax 705-720-1083 (Attn: Family Services Intake); questions 705-726-9082 ext. 2281
+- **URLs:** https://www.empowersimcoe.ca/family-services/ — LOADED-OK (real browser)
+- **Contact:** 705-726-9082 ext. 2281 · familyservicesintake@empowersimcoe.ca · fax 705-720-1083
+- **Currency evidence:** live referral form; current funder/legislation block
+- **Confidence:** **high**
+- **New?** YES
+
+### 11. Empower Simcoe — Family Home Program, Infant and Child Development, Youth Programs
+- **Family Home Program** — **"an alternative living option for children and adults with intellectual disabilities who cannot or choose not to live with their family"**, in an approved Family Home Provider's household, monitored by a social worker. Criteria, quoted: **"Children and Youth: Must be under 18 years old, have a primary diagnosis of an intellectual disability, and reside in Simcoe County. Adults: Must be 18 years or older with a primary diagnosis of an intellectual disability."** Route: children via Children's Case Coordination; adults via DSO. Catchment for children is **all of Simcoe County** — wider than the Family Support Program above.
+- **Infant and Child Development (Simcoe)** — settles the local delivery agent for a program we carry provincially (`prog_icdp`). Eligibility, quoted: **"Families with infants or young children who have a developmental delay or are at high risk of experiencing a development delay · Ages zero to school-entry · Resident of Simcoe County."** In-home, family-centred, with a Family Service Plan; the worker also "assist[s] with accessing funding resources that your child may be eligible for" and provides transition-to-school support. Contact 705-726-9082 ext. 2281.
+- **Youth Programs** — Youth Link (after-school/evening, Barrie & Orillia, "youth of all abilities in Simcoe County"), **Optimist Bowling** (*"offered free thanks to the Optimist Club of Barrie"* — a free recreation programme), Summer Adventures (8 themed weeks, high-school aged), Be YOUnique Advisory Council. Eligibility, quoted: **"The Youth Program is available to all high school aged youth."** Contact the Youth Engagement Facilitator at 705-795-5653. **NOTE:** the eligibility prose is "all high school aged youth" with no disability requirement — the disability hook is contextual (an intellectual-disability agency's youth arm), so this is weaker than the others. Flagged.
+- **URLs:** https://www.empowersimcoe.ca/family-services/ — LOADED-OK (real browser)
+- **Confidence:** high on Family Home and ICDP; **medium on Youth Programs** because of the open eligibility prose
+- **New?** YES for all three.
+
+### 12. Empower Simcoe — Purchased Services marketplace (the fee-for-service catalogue)  ★
+- **What it is:** Empower Simcoe's own catalogue of programmes a family **buys**, with published prices — the exact "buy it with Passport funding" layer this axis was assigned to find.
+- **Who runs it:** Empower Simcoe. Dedicated intake address **feeforservice@empowersimcoe.ca**.
+- **Catchment:** Barrie, Orillia, Innisfil (per-programme locations)
+- **Disability hook:** the catalogue's framing is **"promoting their social inclusion, independence, and access to various services and opportunities"**; individual listings do not each restate eligibility. **FLAG: the strongest per-programme eligibility prose on this axis belongs to Aspire (item 13), not to this catalogue.**
+- **Cost / value — published prices**, which is the currency evidence:
+  | Programme | Location | Cost | Ratio | Ages/notes |
+  |---|---|---|---|---|
+  | Cooking Up Capability | Barrie | **$600** | 1:3 | 9:30–11:30 |
+  | Skills to Thrive (8 wks) | Barrie | **$400** | 1:3 | Mondays 10–12 |
+  | Grow Your Own Way (gardening, 8 days) | Barrie, 40 Fraser Court | **$400** | 1:3 | Tuesdays 10–12 |
+  | Ex-Press Yourself (dance/music) | Barrie | **$300** | 1:5 | — |
+  | Let's Socialize (6 wks, adult) | Barrie | **$150** | 1:3 | Tuesdays 4–6pm |
+  | Snoezelen Rooms | Barrie / Orillia | bookable online | — | **all ages**, year-round |
+  | Sibshops | Barrie | — | — | ages 8–13 |
+  | Connect to Adventure | Orillia | — | — | 18+ |
+  | Social & Connections (6 wks) | Orillia | — | — | 18+ |
+  | Journey to Independence | Orillia | — | — | life skills |
+  | Creative Movement | Orillia | — | — | 18+ |
+  | Circles Program (6 wks, boundaries/relationships) | — | — | — | youth |
+  | March Break Bash | Barrie | — | — | 14–18 |
+  | Youth Link | Barrie / Orillia | — | — | 14–18, Sept–June |
+  | Taste Makers (6 wks) | Barrie | — | — | 14–18 |
+  | Summer Adventures Camp | Orillia, Barrie, Innisfil | — | — | 9:30am–4pm weekly Jul–Aug |
+- **How to apply:** feeforservice@empowersimcoe.ca, or the online marketplace linked from the Purchased Services page
+- **URLs:** https://www.empowersimcoe.ca/purchased-services/ — LOADED-OK (real browser; `/fee-for-service/` redirects here) · https://connectability.ca/directory/listing/cooking-up-capability-1 · `/skills-to-thrive-2` · `/grow-your-own-way` · `/lets-socialize` · `/ex-press-yourself` — all LOADED-OK (real browser; the list pages render server-side but the detail pages are JS-only)
+- **Contact:** feeforservice@empowersimcoe.ca · 40 Fraser Court, Barrie (the Grow Your Own Way venue)
+- **Currency evidence:** published current prices; "Upcoming Dates: October, 2025" and "Dates: TBA" on the live catalogue. **⚠ One staleness flag:** the ConnectABILITY listing for Grow Your Own Way gives "May 21st–July 23rd" with **no year**; 21 May was a Tuesday in 2024, so that third-party listing may be two seasons old even though the programme is current on Empower Simcoe's own page.
+- **Confidence:** **high** that the catalogue and prices are current; medium on any individual date
+- **New?** YES — no fee-for-service programme is carried for Simcoe.
+
+### 13. Aspire Community & Developmental Services (Barrie)  ★ a fee-for-service agency we do not carry at all
+- **What it is:** a Barrie fee-for-service provider selling 1:1 life-skills coaching and small-group transition programmes to neurodivergent teens and young adults.
+- **Who runs it:** Aspire Community & Developmental Services — an independent agency, not a funded DS agency
+- **Catchment:** **"Barrie, Ontario"** (the directory listing's location field). Its own site names no catchment — an honest weakness.
+- **Disability hook (the strongest eligibility prose on this axis):** the org states it **"aims to empower youth and young adults with disabilities and autism to gain independence, connect with their community and rise to their fullest potential"**, and its Life Skills 1 listing publishes a functional screen: **"This program is suitable for you if: You are motivated to attend · Independent toileting skills · Can learn in a group setting with minimal redirection."** Individual coaching adds **"Participants must be motivated to attend and learn skills."** This is exactly the eligibility-prose-not-title filter the brief's MEASURED trap warns about — and here the prose is *narrower* than the name suggests.
+- **Ages:** youth and young adults in transition to adulthood
+- **Cost / value:** fee-for-service; prices not published. Free 30-minute consultation bookable via Calendly.
+- **How to apply:** 705-790-2169 · info@aspireservices.ca · contact Becky Kurtz; or book the free consultation
+- **URLs:** https://connectability.ca/directory/listing/individual-life-skills-coaching — LOADED-OK (real browser) · https://connectability.ca/directory/listing/life-skills-1 — LOADED-OK (real browser) · http://www.aspireservices.ca/ — LOADED-OK (thin on catchment/eligibility; the third-party listing is the better source)
+- **Contact:** 705-790-2169 · info@aspireservices.ca · Becky Kurtz — from the ConnectABILITY listings
+- **Currency evidence:** live Calendly booking and newsletter signup; two current listings in a provincial fee-for-service directory. **Weakness: no dated item on its own site.** Medium-confidence on currency.
+- **Confidence:** **medium-high** — entity and eligibility prose are solid from an independent source; catchment beyond "Barrie" and currency are the soft spots
+- **New?** **YES — the only genuinely new fee-for-service AGENCY found on this axis.**
+
+### 14. ConnectABILITY Fee for Service Program Directory — the surface itself, COMPLETELY enumerated
+- **What it is:** the provincial-facing directory of "Community Participation Support, Caregiver Respite and Person-Directed Planning" services purchasable **"through Passport funding or personal payment"**. This is the "fee-for-service DS agency" surface the Toronto critic named by name.
+- **Who runs it:** ConnectABILITY (a Community Living Toronto product)
+- **ENUMERATION IS COMPLETE, NOT CAPPED:** I scraped all 10 result pages and the footer reads "Showing 181 - 182 of **182** results". I extracted **183 unique listing URLs**. Per method finding 3 (caps are per-instance and sometimes absent), **this instance has no cap** — so the Simcoe result below is a real enumeration, not a truncated sample.
+- **Simcoe-area yield from the full 182:** exactly **two** organisations — **Empower Simcoe** (5 listings) and **Aspire Community & Developmental Services** (2 listings, 705 area code, Barrie). Grep counts across the full scrape: Barrie 0 / Orillia 0 / Midland 0 / Collingwood 0 / Innisfil 0 / Wasaga 0 / Penetang 0 / Alliston 0 / Bradford 0 in the *list* view (the city fields render only on the detail pages), "705-" 4, "Simcoe" 21.
+- **Finding:** the directory is **overwhelmingly GTA-weighted**. There is no Simcoe-specific fee-for-service directory. **The real Simcoe route is a coordinator-held list, not a public one** — see item 15.
+- **URLs:** https://connectability.ca/directory — LOADED-OK · `?p=1..10&category=0&view=list` — all LOADED-OK · REST probes `/wp-json/wp/v2/{wpbdp_listing,at_biz_dir,directory,listing,gd_place,job_listing}` — **all 404**, so method finding 10's REST shortcut does NOT apply to this site (it is WordPress, but the directory is not a REST-exposed post type; page-scraping was required)
+- **Confidence:** high
+- **New?** the directory is a SOURCE, not a row.
+
+### 15. Catulpa — the Passport route, the Direct Support Provider registry, and the FASD initiative
+- **What it is:** Catulpa administers Passport for Simcoe **and** holds the county's Direct Support Provider registry — the actual answer to "who can I buy services from with my Passport money" now that the public registry is dead.
+- **Who runs it:** Catulpa Community Support Services (carried as `loc_catulpa_passport`, **Passport role only**)
+- **Catchment:** Simcoe County and Port Severn (per passportfunding.ca)
+- **Disability hook:** **"Passport Program support through Catulpa Community Support Services is available to Simcoe County adults (18 years of age and older) who have been successfully referred through Developmental Services Ontario (DSO), Central East Region."**
+- **Ages:** 18+
+- **Cost / value:** Passport itself is free. **Operational detail worth carrying:** recipients may use brokers who charge **"up to 10 per cent of the amount spent"**.
+- **How to apply / the registry route:** *"Direct Support Providers register with Catulpa Community Support Services and a Coordinator will provide their profiles to people seeking support"* — i.e. the list is **coordinator-held, not published**. Route: **Angie Bridekirk, 705-733-3227 ext. 2235, abridekirk@catulpa.on.ca**. Respite: catulparespite@catulpa.on.ca.
+- **Named Direct Funding Workers (by recipient surname):** A–F Christina Beaudin-Burdick (cburdick@catulpa.on.ca) · G–M Melina McKay (mmckay@catulpa.on.ca) · N–Z Breanna Lucas (blucas@catulpa.on.ca)
+- **Catulpa's OTHER unrecorded Simcoe roles:** **FASD Initiative** (705-733-3227 ext. 2515) and **Respite Care — South** (705-733-3227 ext. 2282), both from the County's Early Intervention contacts table.
+- **URLs:** https://www.catulpa.on.ca/programs/passport-program — LOADED-OK · https://passportfunding.ca/agencies/dso-central-east-region — LOADED-OK · `catulpa.on.ca/sitemap.xml` — empty; `/wp-json/` returns the 404 shell (**Webflow, not WordPress** — REST modality unavailable)
+- **Currency evidence:** three named current staff with individual emails and a live surname-based allocation; Webflow "Last Published: Wed Aug 05 2026"
+- **Confidence:** **high**
+- **New?** The Passport role is carried. **The DSP registry route, the named coordinator, the surname allocation, the 10% broker cap, the FASD initiative and the respite-south role are all missing** — `loc_catulpa_passport` materially understates the agency. → correction/enrichment.
+
+---
+
+## SUMMARY OF WHAT I OWE THE ORCHESTRATOR
+- Axes (c) and (d): **15 numbered items**, of which 8 are new SHIP-grade candidates with quoted eligibility prose, 1 is a verified ABSENCE with a dated source, 2 are corrections/enrichments to carried rows, 1 is a source, and the rest need one settling fact each.
+- Axes (a) and (b): sub-agent output pending; my own axes independently produced **four documented Indigenous/francophone service hooks** (EarlyON Simcoe North × Empower Simcoe Indigenous stream; EarlyON Simcoe North × La Clé francophone stream; SCRCS's Indigenous/Métis clause; SCRCS's Francophone clause) that (a) and (b) verification should build on.

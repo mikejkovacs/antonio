@@ -55,3 +55,25 @@
     `wp-json` → browser DOM `textContent`.** Corollary from the same host: guessed paths fail where
     the API gives real ones (`/services/family-relief/` 404s; the page is
     `/family-services/family-relief-funding-2/`). Extends items 1 and 10.
+13. **`curl --compressed` is mandatory on some municipal/CMSM hosts** (measured, Simcoe: simcoe.ca
+    returns raw gzip without it, and the binary reads exactly like a blocked fetch — it cost a finder
+    the Ontario Renovates page until fixed). Add it to the default probe.
+14. **A site's A–Z index is NOT a subset of its sitemap** (measured, Simcoe: simcoe.ca's A–Z linked a
+    page absent from `page-sitemap.xml` entirely). Sweep both; the sitemap is not an enumeration of
+    the site any more than a capped search is an enumeration of an index. Related, same run: Orillia's
+    `sitemap.xml` returns 200/43 KB but only **183 URLs** — a navigation index, not a site map — while
+    Barrie's Drupal `sitemap.xml` returns a genuine **2,457**. Probe the size before trusting it.
+15. **A coverage-grid cell carries a TIER, and the tier is a hypothesis, not an answer** (measured,
+    Simcoe `homemaking_support`: the grid lists it at tier `cmsm` because Toronto delivers it as a City
+    programme; the County of Simcoe does not deliver it at all, and the real provider is a community
+    agency scoped to one municipality). Two finders reached opposite dispositions and BOTH were right.
+    **The symmetry audit generates questions, never expected answers** — brief the tier as advisory, and
+    give a cell answered at an unexpected tier its own disposition rather than forcing it to
+    "filled" or "absent".
+16. **Sub-agent spawning can be refused by a session-wide concurrency limiter shared across parallel
+    orchestrators** (measured, Simcoe: 4 of 4 sub-agent requests refused across two finders; the finders
+    correctly reported the refusal and named what went unswept). **"Unswept because I could not spawn"
+    is a different fact from "swept and empty"** and the critic cannot tell them apart unless the hunt
+    record says so — so make the refusal a mandatory hunt-record line. Consequence for the cost model:
+    an area swept under a delegation cap has a BOUNDED tool-call count, not an efficient one, and must
+    not be compared to E0c's 2,715 without that caveat attached.

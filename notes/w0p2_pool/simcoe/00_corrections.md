@@ -369,3 +369,63 @@ family in Alliston will recognise which side of the line they are on, which a li
 municipality names does not do.
 
 **Worth carrying in the row's prose, not just its `serves_municipalities` field.**
+
+---
+
+## FINDER-01-MUNICIPAL (lead + 2 sub-agents) — 6 entries, EVERY ONE DIFFED AGAINST `data/programs.csv` FIRST
+
+**Applying the diff rule literally cost me two claims and downgraded a third.** Recorded below with what survived and what did not, because the refutations are as useful as the corrections.
+
+### 01-M-A — `prog_simcoe_linx_plus` — **MOSTLY REFUTED BY OUR OWN ROW. Only 3 facts are actually new.**
+- **Row diffed:** `prog_simcoe_linx_plus`. **What it currently says:** "coverage is within ~1 km of LINX routes, so rural townships off the LINX network — Ramara, Adjala-Tosorontio, parts of Tiny — have limited reach… Booking 1-800-263-3199 (Mon-Fri 8-4:30), trips Mon-Fri 5:30a-7p."
+- **What I was about to write as "depth not previously captured":** the 1 km corridor limit, the Mon–Fri-only span, the 5:30a–7p window, the booking line and its hours.
+- **REFUTED — we already carry all of it,** and our row additionally names *which* townships fall outside the corridor, which the County's own page does not. **Our row is better than the source on this point.**
+- **What genuinely IS new (3 facts, from https://simcoe.ca/residents/linx-transit/accessible-transit/ — LOADED-OK):**
+  1. Wheelchair/scooter limit **42″ × 30″, combined passenger + device max 600 lbs**.
+  2. Shared-ride exposure — "you can expect to be on our vehicles **up to 80 minutes** before you arrive to your destination".
+  3. Fee structure for missed trips — late cancellation **$3.00**, no-show **$5.00**, "**A LINX Smartcard cannot be used to pay the no show/late cancellation fee**", and 4 in a calendar month = 5-day suspension.
+- **Why fact 1 matters beyond LINX:** Barrie's own specialized service (a NEW row, see the extract) allows **800 lbs** combined. A wheelchair user between 600 and 800 lbs combined qualifies for one service and not the other, in the same service area. That is a real, checkable difference and neither page mentions the other.
+
+### 01-M-B — `prog_simcoe_linx_support_person` — CONFIRMED LIVE + 2 genuinely new barrier facts
+- **Row diffed:** `prog_simcoe_linx_support_person`. **What it currently says:** "Legal basis: AODA Integrated Accessibility Standards (O. Reg. 191/11, Transportation Standards)… Applies to both LINX conventional and specialized service. Submit to the County Transit Department (1110 Highway 26, Midhurst) or call 705-735-6901."
+- **Confirmed:** catchment, submission address and phone all still correct. Eligibility prose now captured verbatim: "The program is open to anyone who, **due to a disability, cannot travel independently** on conventional or specialized transit service."
+- **NEW fact 1 — a gate our row does not mention:** the application "**should be completed by a health care professional**" from a fixed list of 11 designations (physician · NP · RN · psychologist/psychiatrist · physiotherapist · OT · optometrist/ophthalmologist · Registered Social Worker (OCSWSSW) · Developmental Services Resource Centre Service Coordinator · CCAC Care Coordinator · Certified Orientation and Mobility Specialist).
+- **NEW fact 2 — the cost behind the "free" card:** "There is no fee for your first card" BUT "**Simcoe County LINX Transit will not reimburse any fees charged by a health care professional.**" A family may pay out of pocket for the assessment that unlocks a free card. That belongs in the row.
+- **PHRASING TRAP ON THE COUNTY'S PAGE (not an error in our data):** the signatory list still names "**CCAC Care Coordinator**". CCACs were dissolved in 2017 (→ LHINs → Ontario Health atHome). **Do not copy "CCAC" into our row** — a caregiver will go looking for a body that has not existed for nine years. Method: full page load, https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/ — LOADED-OK.
+
+### 01-M-C — `prog_sgb_transitplus` — **CLOSES AN OPEN ITEM IN OUR OWN ROW, and opens a source conflict**
+- **Row diffed:** `prog_sgb_transitplus`. **What it currently says:** "operated by Landmark Bus Lines… Disability hook = functional eligibility with health-professional sign-off. Do NOT extend the catchment beyond the three SGB municipalities. **Confirm the standalone application URL/phone at refresh** (overview points at the Wasaga Beach transit hub…)."
+- **THE OPEN ITEM IS NOW CLOSED.** Application submission: **reserve.st@landmarkbus.com**, by mail, or in person at Landmark's Office. Out-of-area trips **705-721-3313**. TransitPLUS fax **705-443-4077**. Our row's own instruction to confirm these at refresh can be discharged.
+- **Confirmed unchanged:** the three-municipality catchment and the health-professional sign-off both hold ("you must complete section A and have a **health care professional complete section B**").
+- **New operational facts:** runs **7 days a week, 7:00 a.m.–9:00 p.m.**; fares Adults $2.25 / Seniors 60+ and Students $1.75; "**fares are currently cash only** and exact change is required"; and a grandfathering clause that matters to existing clients — "**Active Red Cross clients who are currently using accessible services within Collingwood will not be required to reapply for TransitPLUS.**" The service is actively **replacing** the Red Cross specialized service and Collingwood's subsidised accessible taxi.
+- **⚠ SOURCE CONFLICT — DO NOT SHIP EITHER FIGURE.** Two partner municipalities publish contradictory companion-fare rules for the *same service*: **Collingwood** — "**Companions and Service Animals ride free with registered clients.**" **Wasaga Beach** — "A support person can travel for free with confirmed eligibility… **All companions must each pay the same one way fare as the customer.**" Both LOADED-OK. These cannot both be true and the difference is money on every trip. **Resolve with Landmark (reserve.st@landmarkbus.com), not by preferring a page.**
+
+### 01-M-D — `prog_oro_medonte_rec_assist` — **THE INTAKE ROUTE MAY BE WRONG IN OUR ROW**
+- **Row diffed:** `prog_oro_medonte_rec_assist`. **What it currently says:** "administered via We Are The Villagers (Policy POL-PR-014). Amounts/covered-programs not published on the township page (medium). Township admin 705-487-2171."
+- **PARTLY REFUTED:** we already know about We Are The Villagers, so that is not new. **What needs checking is the ROUTE field, not the notes.** The Township now states twice, verbatim: "**We Are The Villagers will manage and distribute the recreation fee assistance funds on behalf of the Township**" and "**How to Apply — Residents can apply directly through the We Are The Villagers website.**" If our row's how-to-apply sends a family to the Township or to 705-487-2171 as the application route, that is a live wrong turn.
+- **CONFIRMED as still accurate:** "Amounts/covered-programs not published on the township page" — still true, no dollar figure is published. Our medium confidence is correctly calibrated.
+- Method: full page load, https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/ — LOADED-OK. Found by SUB-NORTH.
+
+### 01-M-E — `prog_tiny_affordable_rec` — one genuinely new limb; the rest we already carry
+- **Row diffed:** `prog_tiny_affordable_rec`. **What it currently says:** "$500/family/yr tiered, first-come-first-served; financial info submitted to the partner We Are The Villagers (also Jumpstart + Youth Reach). Allocation-limited (annual pool)."
+- **REFUTED as new:** the $500/family/year cap, the tiering, first-come-first-served, We Are The Villagers, Jumpstart and Youth Reach — **all already in our row.** Our row is accurate.
+- **GENUINELY NEW — a second, separate limb we do not carry:** "**Through the Affordable Recreation Program, you can delay payment of registration fees until three weeks before your program starts.**" This is a **fee deferral**, operationally distinct from a discount: it lets a family hold a camp or program spot before the money exists. For a family on ODSP waiting on a payment date, that is often the binding constraint rather than the subsidy itself.
+- **Also new:** apply "**at least 2 weeks before your program's start date**"; approval arrives as "a credit on your Play Portal account" and "**the credit must be used before December 31 of the current year**"; the tier schedule is 100% / 75% / 50% / 25% for the 1st through 4th registrant, one activity each, "allocated first to the program with the highest value".
+- Method: full page load (Drupal, captured from source HTML), https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program — LOADED-OK. Found by SUB-NORTH.
+
+### 01-M-F — `prog_collingwood_affordable_rec` — **URL REPOINT, discharging our row's own refresh instruction**
+- **Row diffed:** `prog_collingwood_affordable_rec`. **What it currently says:** "$150/person/12mo, 100% subsidy, financial-need verified via a partner health/social agency. **Medium pending an exact program-page URL** (overview points at the town site root; a recreation-assistance overview PDF exists at collingwood.ca/sites/default/files/…/recreation_assistance_overview.pdf — **capture the stable page at refresh**)."
+- **THE STABLE PAGE IS `https://www.collingwood.ca/recreation` — LOADED-OK.** That discharges the refresh instruction and should let the row move off medium.
+- **CONFIRMED still live.** Newly captured scope of eligible uses: "**swim or public skate passes, swimming lessons, and Museum day-camps as well as community recreation or minor sports delivered in Collingwood recreation facilities**".
+- **NOT confirmed:** the "$150/person/12mo, 100% subsidy" figures do not appear in the web text — the page says only "eligible households can access financial credit". The two figures may come from the older PDF. **Two linked PDFs were NOT loaded** ("Affordable Recreation Policy Overview [PDF/131KB]", "Affordable Recreation Application Form [PDF/136KB]") and are the remaining place both the dollar figures and any disability hook could live. **One follow-up fetch would settle both.** Found by SUB-SOUTHWEST.
+
+### 01-M-G — `prog_innisfil_fair` — **NO CORRECTION NEEDED; our row is accurate**
+- **Row diffed:** `prog_innisfil_fair`. **What it currently says:** "25% / $200-per-participant cap; need-based, no-refusal-for-inability-to-pay."
+- **Every element confirmed verbatim** against https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program — LOADED-OK: "up to 25% toward Town program registration fees, with a total of **$200 per year, per participant**" and "**we do not turn down any applicants due to an inability to pay**".
+- **Minor additions only:** apply "at least **two weeks** before the beginning of your activity or program"; response "within approximately **10 business days**". Recorded for completeness, not as a correction.
+
+### 01-M-H — `prog_barrie_attendant_card` — **OUR ROW'S OPEN QUESTION IS STILL OPEN. I did NOT resolve it.**
+- **Row diffed:** `prog_barrie_attendant_card`. **What it currently says:** "The city page does not state a card fee, validity period, or whether a health-professional certification is required — **verify on the application form on the next refresh pass.** Attendant must be 12+."
+- **Still unresolved.** I loaded the attendant-card page and the specialized-transit page (both LOADED-OK) and neither states a card fee, a validity period, or a certification requirement. **I did not load the application form itself**, which is where our row correctly says the answer lives. Recording this so the open item is not mistaken for closed by the volume of Barrie material in this sweep.
+- **Confirmed:** "Attendant must be 12+" is right — the specialized-transit page states "An Attendant must be 12 years of age or older and capable to meeting all your needs."
+- **New context worth attaching to the row:** on Barrie's specialized service an attendant can be **compelled**, not merely permitted — "If it is determined in your application that you require an Attendant, an Attendant must accompany you on all trips. **You must provide your own Attendant.**" A family that cannot supply one may be unable to use the service at all. That is a materially different picture from "an attendant may ride free".
