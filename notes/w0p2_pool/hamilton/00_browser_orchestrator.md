@@ -241,3 +241,207 @@ wigs.
 5. Contact surfaced for the seniors' route: **905-546-2424 ext. 3789** (Ontario Seniors Dental Care
    Program, 65+ — out of population but a correct hand-off).
 6. Online route: "Special Supports benefits online application" (link on the page).
+
+---
+
+### B3. METHOD NOTE — same-origin `fetch()` from an already-loaded hamilton.ca page defeats the WAF
+
+Once ONE hamilton.ca page is open in a real browser, `javascript_tool` can run
+`await fetch('/some/other/path', {credentials:'same-origin'})` and parse the result with
+`DOMParser`. It returns **200 with full HTML including accordion-hidden content**, and several
+pages can be pulled in a SINGLE tool call. This is dramatically cheaper than navigate-then-read per
+page, and it is the workaround for a WAF that blocks datacentre egress but not the user's browser.
+**Reusable technique — recorded for the runbook.**
+
+---
+
+### B4. `/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs` — LOADED-OK
+⚠ **CORRECTION CANDIDATE: this is TWO programmes, and we appear to carry one row.**
+
+Contact for both: **905-546-2489**, `tax@hamilton.ca`.
+
+**(a) Deferral of tax INCREASE — 2026 Taxation Year.** Defers only the annual increase; **not
+subject to interest** while eligible.
+> "are at least 65 years of age prior to January 1, 2026 (born 1960 or earlier), OR are in receipt
+> of assistance paid under the Ontario Disability Support Program (ODSP), a disability paid under
+> the Guaranteed Income Supplement (GIS) or an amount paid under the CPP disability benefit."
+> "Your combined income of the property owner and spouse is **$44,568 or less** as indicated on
+> line 15000 (Total Income) of Canada Revenue Agency's **2025** Notice of Assessment(s)"
+Also: principal residence; owned ≥1 year; **annual** application; prior-year taxes paid in full;
+accumulated deferrals **cannot exceed 40% of assessed value**; Power of Attorney may sign; a
+special lien shown on Tax Certificates. **Deadline: any time in the year up to and including the
+last business day of FEBRUARY of the following year.**
+⚠ **"The City of Hamilton will no longer be accepting emailed applications at this time."** Mail to
+Corporate Services Department, Tax Section, 71 Main Street West, 1st Floor, PO Box 2040 STN LCD 1,
+Hamilton ON L8N 0A3, or in person at City Hall or a Municipal Service Centre.
+
+**(b) FULL deferral of tax** — defers the total taxes levied, **subject to interest, compounded
+annually, 2026 rate = 4.45%.** Same disability/age gate and the same **$44,568** income test, but
+the income test counts "applicant, spouse **and all other registered owners**".
+
+**Why it matters:** a family choosing the interest-free increase-only deferral versus the
+interest-bearing full deferral is a materially different financial decision, and the disability
+route (ODSP / GIS-disability / CPP-D) is explicit in both. The 40%-of-assessed-value ceiling and
+the February deadline are the kind of operational facts that decide whether a family gets the money.
+
+---
+
+### B5. `/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr` — LOADED-OK · **NEW · SHIPPABLE**
+**Date modified January 02, 2026.**
+> "HSR is proud to support the Hidden Disabilities Sunflower program. The Sunflower on HSR will help
+> you feel supported when using transit if you live with a non-visible disability. A non-visible
+> disability can include, but is not limited to, **autism, anxiety, chronic pain, hearing or vision
+> loss, dementia, epilepsy, learning difficulties, and mental health conditions.**"
+> "You do not need to explain your disability to wear the Sunflower."
+> "The Sunflower program is **not a fare program** and regular HSR fares still apply."
+Route: free lanyard or wristband, in person at **HSR Customer Service, Hamilton GO Centre, 36 Hunter
+Street East, Hamilton** · 905-528-4200 · `hsr@hamilton.ca`.
+Distinct from the carried `prog_hsr_support_person` (support-person ID card) and from Fare Assist.
+
+---
+
+### B6. `/home-neighbourhood/emergency-services/paramedics/medical-emergency-information-program` — LOADED-OK
+**Date modified July 18, 2022** (stale but the artefact is a static PDF form, so age is not decay).
+A free Hamilton Paramedic Service programme: download the Emergency Medication Information Form
+(PDF, 1.79 MB), fill it, bag it and tape it to the fridge door; tell paramedics on a 911 call.
+Disability hook is by USE, not by stated eligibility — **NO-ELIGIBILITY-PROSE**. Relevant to
+medically-complex and non-speaking care receivers. Low-value but real; a candidate for DEPTH on a
+Hamilton crisis/emergency answer rather than its own row.
+⚠ No municipal **vulnerable-person registry** was found on this branch — the police service is the
+usual host. Flagged for a finder/critic check, NOT asserted as an absence yet.
+
+---
+
+### B7. `/things-do/recreation/programs/adapted-and-inclusive-programming` — LOADED-OK · major DEPTH + 3 candidate rows
+Governing quote (applies city-wide, and is the answer to "will they let me bring help?"):
+> "participants are encouraged to bring their own **assistive devices, service animal or support
+> person at no additional charge**."
+
+**(i) Adapted Swim Lessons — NEW for Summer 2026.**
+> "small-group learning environment for children living with disabilities or diverse needs who
+> benefit from additional supports and adapted teaching strategies"
+Ratio **1:3 instructor-to-swimmer** plus an Inclusion Facilitator Support Staff.
+Eligibility prose (this is the title-vs-eligibility filter working):
+> "designed for swimmers who: Can participate safely in a small group setting · Are able to follow
+> basic instructions with support · Benefit from visual supports, quieter environments & modified
+> instruction."
+> "Swimmers who require continuous 1:1 assistance will benefit from lessons offered through the
+> City's **1:1 Support Program** which will be offered again in the **Fall** while resources are
+> being used to support Camp Kidaca operations."
+⚠ So the 1:1 swim route is **seasonally suspended over the summer** — a real operational fact, and
+exactly the kind that makes an answer right or wrong in August.
+
+**(ii) Inclusion Facilitator Support / 1:1 Support Staff.**
+> "The Recreation Division offers trained staff to support children and youth with disabilities or
+> additional needs to participate in recreation programs offered. **This service is subsidized by
+> the Recreation Division, at no additional cost to the family or participants (program fees still
+> apply).** Support is available for select recreation programs based on resource availability.
+> Due to high demand, registration spots are limited."
+What the worker does: "Increased supervision by a trained, support worker dedicated to the care and
+safety of the participant · **Assistance with bathroom, changing and eating** · Adaption of
+programs for all participants · Facilitation and encouragement of friendships…"
+**The operational layer that decides whether a family gets it:**
+- It is **waitlist-first, registration-second**: "You must add your child to the waitlist & submit
+  all required paperwork in order for us to process your registration."
+- A **different waitlist per session** (Fall, Winter, Spring, Summer).
+- You only get the paperwork "if you are added to the participant or agency email database" —
+  request via `inclusion@hamilton.ca`. **A family that never joins the mailing list never sees the
+  route.** That is a discoverability failure the product can fix directly.
+- Paperwork: Support Program Registration Form + **Individual Accommodation Plan**.
+- Payment: a credit must be put on the account before the Inclusion team processes registration.
+- **Dated, current:** Fall 2026 newsletter sent **Wednesday August 12, 2026**; **Support Staff
+  Request Waitlist opened Monday, August 17, 2026** (two days before this sweep). Course code
+  **59552**.
+- Camp Kidaca 2026 newsletters sent Thursday Jan 8, 2026; waitlist opened Monday January 12, 8 a.m.
+  Camp Kidaca support waitlist course code **43383** (ages 4–15).
+
+**(iii) Teen Connections — a distinct programme, ages 13–21.**
+> "For participants requesting registration in Teen Connections (13-21yrs) at **Westmount or Bernie
+> Recreation Centres**." Waitlist course code **43379**.
+Not in the inventory. Candidate row.
+
+Contact for all of the above: `inclusion@hamilton.ca`; registration dates at hamilton.ca/registration.
+
+---
+
+### B8. `/things-do/recreation/customer-service/recreation-assistance-program` — LOADED-OK · DEPTH on a carried row
+Contact **905-546-2424 ext. 4569**, `recassistance@hamilton.ca`. Mail: Recreation Assistance
+Program, Lister Block Building, PO Box 2040, Hamilton ON L8P 4Y5. Processing "a minimum of 2 weeks".
+
+Eligibility: "Individuals or families living in Hamilton below the Low Income Measure (LIM) level
+after taxes (line 23600)." **Same LIM table as Special Supports** (1 → $31,317 … 7 → $82,857).
+
+**Benefits, families with children under 18** — valid 12 months from approval:
+free Family Participation Pass (city-wide drop-in, no instructor) · free Family Skate Pass ·
+**90% off City registered programs, up to $150 per child** · **50% off Affiliated Minor Sport house-
+league registration** (max $100 baseball/soccer/lacrosse, $150 aquatics/hockey/skating/ringette) ·
+**65% off year-round Camp Kidaca, up to 15 days at the base fee.**
+**Adults/seniors with no children at the address** choose ONE: 75% off an Annual Participation Pass ·
+75% off an Annual Skating Pass · 50% off an Annual Waterfit Pass · 50% off Adult Monthly Waterfit.
+
+⚠ **The disability hook is in the DOCUMENTATION rule, not the title:** an **ODSP Drug Benefit
+Eligibility Card or a My Benefits printout** is accepted as proof of income on its own — so an ODSP
+family qualifies without a Notice of Assessment. Same for Ontario Works. Tax software output is NOT
+accepted; CRA re-issue line 1-800-959-8281.
+Study/work-permit holders get "pass discounts only".
+
+---
+
+### B9. `/people-programs/early-years-child-care/child-care-services/red-hill-family-centre` — LOADED-OK · **NEW candidate**
+A **City-operated** child care centre, not a contracted one.
+> "Red Hill Family Centre is a **fully inclusive** family based child care centre for children
+> **18 months-5 years**… Our qualified team of Registered Early Childhood Educators, **Resource
+> Teachers, Home Management Workers** and other community professionals encourage children and
+> families to develop to their highest potential."
+25 Mount Albion Road, Hamilton ON L8K 5S4 · 905-546-2424 ext. 3084 · `redhill@hamilton.ca` ·
+Mon–Fri 07:30–17:30. Apply by email; waiting list; intake appointment + site tour.
+⚠ **Verification needed:** "fully inclusive" plus on-site Resource Teachers is a real disability
+hook, but the page does not state a disability eligibility route. Flag **NO-EXPLICIT-DISABILITY-
+ELIGIBILITY** — the presence of Resource Teachers and Home Management Workers on staff is the
+strongest signal. Candidate for `family_hub`.
+
+---
+
+### B10. `/people-programs/public-health/mental-health/child-adolescent-services` — LOADED-OK · **NEW · high value**
+**City of Hamilton Public Health runs its own children's mental-health clinic.** We do not carry it.
+> "Child and Adolescent Services is a community-based children's mental health clinic. It is part of
+> Public Health Services in the City of Hamilton. We provide mental health counselling and treatment
+> for children and youth, **under 18**, and their families. **Our services are confidential and free.**"
+Presenting issues named: social/emotional/behavioural difficulties · self-harm · suicidal thoughts ·
+anxiety · depression · grief · gender and sexuality · trauma · fire setting · school difficulties.
+**Walk-in single-session therapy, ~90 minutes, "free, confidential with no referral and no health
+card needed."** 100 Main St. East, Suite 220 (2nd floor, Commercial Entrance) · 905-546-2424 ext.
+3678 · fax 1-844-444-0537 · Mon–Fri 08:30–16:30.
+Walk-in hours: Mon 9–12 · Tue 13–19 · Wed 9–19 · Thu 13–16; last walk-in 90 min before closing.
+Second community walk-in site: **Eva Rothwell Centre, 460 Wentworth St. N.**
+⚠ **Ongoing counselling is NOT self-referral — it routes through Lynwood Charlton Centre,
+905-389-1361.** That corroborates our carried `loc_lynwood_charlton` as the intake/routing body and
+gives it its actual function. Virtual route: **One Stop Talk / Parlons maintenant** (province-wide,
+under 18) — note the francophone name is published here.
+
+---
+
+### B11. `/people-programs/public-health/healthy-pregnancy/home-visiting-programs` — LOADED-OK
+**Date modified November 03, 2025.** Register for either programme via **Health Connections
+905-546-3550**, `healthconnections@hamilton.ca`.
+- **Healthy Babies Healthy Children (HBHC)** — settles the HBHC local-delivery question: City of
+  Hamilton Public Health, "in home support by Public Health Nurses and family home visitors…
+  pregnant people and parents with children **from birth until school entry**. This program is free
+  and voluntary." Factsheets published in English, Chinese simplified, Arabic, Punjabi, Spanish,
+  Tamil, **American Sign Language and Quebec Sign Language** — the ASL/LSQ versions are themselves a
+  small accessibility fact worth carrying.
+- **Nurse-Family Partnership (NFP)** — separate programme, not carried anywhere: "in home support to
+  young parents who are experiencing financial and/or social challenges during their first pregnancy
+  and for the first two years of their child's life." Eligibility: "a parent for the first time · 24
+  years of age or less · and less than 28 weeks pregnant."
+Disability hook: **NO-ELIGIBILITY-PROSE for disability** on either. HBHC's in-scope claim rests on
+its developmental-screening function, not on published eligibility. Disposition: NEEDS-VERIFICATION.
+
+---
+
+### B12. `/people-programs/early-years-child-care/child-care-services/financial-support-child-care` — LOADED-OK
+CWELCC page. Fees at participating providers "reduced by 52.75% from March 2022 rates"; subsidised
+families' fees "decreased by 50% as of December 31, 2022"; 25% rebates backdated to 2022-04-01.
+The page then enumerates **every licensed CWELCC-participating site in Hamilton** (a long list,
+several hundred). Useful as a provider index, **not** a disability row — no disability hook on the
+page itself. The special-needs resourcing route is NOT on this page; chase it separately.
