@@ -2108,3 +2108,25 @@ level and should be written as "not established" rather than as a verified absen
 **Ledger note:** this is the **sixth** correction to a claim made inside this sweep, and the second
 where an absence was asserted from a listing rather than from the records. **Both healthlines'
 record bodies are cheap to fetch; the listings are not a substitute.**
+
+## 32. Method finding — `snipeel.ca` answers only on `www.`, and the failure looks like a dead site
+
+Finder 10 reported `snipeel.ca` as unreachable: `https://snipeel.ca/` and
+`https://snipeel.ca/bresults.asp?...` both returned **exit code 000, 0 bytes** — a connection
+failure, not a 403 and not a 404 — while every other member of the CIOC family answered the identical
+query shape first try. It raised this as BROWSER-NEEDED, correctly.
+
+**Answer: the apex host does not answer; the `www.` host does.**
+`http://www.snipeel.ca/bresults.asp?STerms=&SType=A&GHID=92` loads, self-upgrades to
+`https://www.snipeel.ca`, and returned `window.cioc_results_count = 24` on the spot. Everything in
+§13/§14/§24 applies unchanged with the prefix added. (My own session had used the `www.` form
+throughout without noticing it mattered — which is why the defect only surfaced when a second agent
+tried the obvious apex form.)
+
+**Why it is worth a line in the runbook:** a missing subdomain fails in a way that is
+**indistinguishable from a dead host** — no status code, no body, no redirect — and the natural
+inference is "the site is down, record the absence and move on." On this run that host is the area's
+**single richest index (406 disability-specific records)**, so the wrong inference would have cost
+more than any other single misread in the sweep. **Sibling hosts answering on their apex is what makes
+it misleading: consistency across a family is exactly what stops you testing the one member that
+differs.** Try `www.` before recording any host as unreachable.
