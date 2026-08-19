@@ -202,8 +202,189 @@ Notice of Motion, Councillor M. Russo, considered **2024-09-10**, DocumentId **4
 
 ---
 
+### B5. Brampton Snow Removal Financial Assistance Program — dollar caps, uptake, contact and a SECOND deadline
+The already-found list has this row as "permanent PHYSICAL disability only; new applications closed 2026-04-30, expected to reopen ~October 2026". All of that holds. Adding, from a dated staff report plus the live page:
+- **Dollar caps (from the staff report, then confirmed live):** "Eligible applicants can receive up to **$300 for non-corner lot** properties or up to **$400 for corner lots** with sidewalks on two sides, where neither sidewalk is cleared by City services."
+- **Uptake and cost (dated 2024-11-04):** "Currently, **3,251 residents are enrolled** in the program at an annual estimated cost of **$1.08 million**." — Staff Report **Public Works & Engineering-2024-872**, Committee of Council 2024-11-13, DocumentId **130776** (LOADED-OK).
+- **Full eligibility, QUOTED live:** applicants must "**Be 65 years of age or older at the date of application or be an applicant with a permanent physical disability**"; "The **owner or primary renter** must occupy the property"; "Not have claimed a credit on any other property for the same winter season"; "Not live in a condominium dwelling whereby all snow removal is the direct responsibility of the condominium corporation"; one application per address.
+- **RENTERS QUALIFY** — worth flagging, since most municipal home-maintenance subsidies are owner-only (Caledon OMAP and both Mississauga programs are owner/occupier-based).
+- **⚠ SECOND DEADLINE the carried row is missing:** new applications closed 2026-04-30, **but** "**Renewal and Reimbursement forms for existing approved applicants: Due by July 31, 2026**". An already-approved family that has not yet claimed still has a live deadline. Next season "Applications for 2026/2027 expected to open in **October 2026**."
+- **Contact (published, not previously carried):** **srfap@brampton.ca** · City of Brampton, Public Works, **1975 Williams Parkway, Brampton ON L6S 6E5** · fax 905-874-2599 · drop-off at Public Works or Service Brampton — City Hall Kiosk, 2 Wellington Street West · 311.
+- **URLs:**
+  - `https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx` — **LOADED-OK** (this is the real path)
+  - `https://www.brampton.ca/EN/residents/Roads/snow-removal/Pages/Financial-Assistance.aspx` — **404** (guessed; do not cite)
+  - `https://www.brampton.ca/EN/residents/Snow-Removal/Pages/Snow-Removal-Financial-Assistance.aspx` — **404** (guessed; do not cite)
+  - short link `brampton.ca/snowgrant`; application portal `https://cwportal.brampton.ca/SRFAP` (not fetched)
+- **Confidence: HIGH.**
+
+### B6. Brampton did NOT adopt citywide windrow clearing — and the reason matters for the disability row
+Two dated staff reports (Committee of Council **2024-11-13**, DocumentId **130776**; and **2025-05-21** "Spring 2025 Update", Public Works & Engineering-2025-407, DocumentId **142561** — both LOADED-OK) put citywide residential driveway windrow clearing to public engagement. Results: minority support (Tele Town Hall 863 responses, **33% in favour**; text survey 423 responses, **39% in favour**), against "an estimated annual cost of **$19.6 million**". Both reports were **received for information only** — no recommendation to implement. Staff explicitly noted the interaction with the disability program: "**Adding services will not reduce this cost, as applicants may continue to apply for assistance.**"
+**Consequence:** Brampton has **no** universal windrow-clearing service. For a Brampton family, the Snow Removal Financial Assistance Program is the only route. Do not let a future sweep report Brampton windrow clearing as an available service.
+
+### B7. Mississauga Tax Rebate for Residents with Low Income — dollar value, budget, uptake and deadline
+Carried row exists; adding hard numbers from Staff Report "**Update on Tax Relief for Seniors**" (**0083-2026**, report date **2026-01-30**, General Committee **2026-03-25**, DocumentId **84230** — LOADED-OK):
+- **Value: the 2025 rate was $571.** It is **not a fixed amount** — "indexed annually by the blended tax rate impact ... this is the tax impact for both the City and Region of Peel's budget increases." "**The amount for 2026 will be set once the 2026 tax rates are finalized.**" ⚠ Any Layer 1 row must not hard-code a dollar figure without a year label.
+- **Uptake / budget:** "For the 2025 tax year, the City received **2,383 eligible applications** for a total expenditure of **$1,360,693** (City $499,504; Region $659,822; Education $201,367)." "The **2026 budget** for the Property Tax Rebate Program is **$400,000**."
+- **Disability eligibility (QUOTED, staff report):** "If either the applicant or their spouse is **at least 65 years of age or has a disability**"; "in receipt of ... an allowance, benefits or income support under the **Ontario Disability Support Program (ODSP)**"; "Currently own and live in their residence and have **owned it for at least one year** and the property is assessed in the residential or farm class."
+- **Deadline: December 31 of each year**, and "You must submit an application **every year**."
+- **Legal basis:** "Section 365 of the Municipal Act, 2001" — Council may pass a by-law for tax relief "considered to be unduly burdensome". Eligibility "is established through the City's by-law and can be amended".
+- **Peer context the report itself supplies** (useful for cross-municipality answers, 2025 rebate rates): **Caledon $1,050** (215 recipients) · **Pickering $600** · **Brampton $580** (1,800) · **Burlington $575** · **Mississauga $571** (2,383) · Oshawa $535 · Halton Hills/Oakville $500 · Richmond Hill/Sudbury $445 · Vaughan $406 · Thunder Bay $400 · Newmarket $370 · Hamilton $236 · Kingston $100. "The annual rebates vary from a low of $100 to as much as $1,050 with an average of $487."
+- **Contact:** 311 / 905-615-4311 / **tax@mississauga.ca**.
+
+### B8. Mississauga Outdoor Maintenance Subsidy — cap, budget, a DIFFERENT deadline, and a household-composition exclusion
+Carried row exists ("Mississauga Outdoor Maintenance Subsidy for Residents with Low Income"). Corrections:
+- **Cap: "provides support up to $400 based on receipts submitted"** — it is a **receipts-based reimbursement**, not a flat grant (Staff Report 0083-2026, DocumentId 84230).
+- **Budget and uptake (dated):** "The **2026 budget** for the Outdoor Maintenance Subsidy is **$45,000**. For 2025, the City received **90 eligible applications** for a total expenditure of **$33,004**." (Note how small this is versus Caledon's 476 approved applicants — Mississauga's version is very lightly used.)
+- **Covered services (QUOTED):** "Outdoor maintenance means garden work, including the care of lawns, plants and trees, yard clean-up and **snow removal**." Live page: "yard work, tree and garden maintenance and snow removal".
+- **⚠ DEADLINE IS DIFFERENT FROM THE TAX REBATE — this is the correction most likely to matter.** The Tax Rebate deadline is **December 31**. The Outdoor Maintenance Subsidy deadline is **March 31 of the FOLLOWING year**: "The subsidy covers the entire year, from January 1 to December 31" with a deadline of "**March 31 of the following year** for services you paid for between January and December." The two programs share an income test and a contact but **not** a deadline.
+- **⚠ HOUSEHOLD-COMPOSITION EXCLUSION (QUOTED):** you are ineligible if "**Someone over the age of 16 lives at the property and can perform outdoor maintenance services**." This will disqualify many of our target households (a disabled parent with a teenager at home). It must be carried on the row.
+- **Also excluded:** you cannot apply if you "live in an apartment building or condominium where outdoor maintenance is handled by building management."
+- **Disability hook (QUOTED, live page):** "**Are at least 65 years old, or have a disability**" and "Receive benefits under the Guaranteed Income Supplement (GIS) program or **Ontario Disability Support Program (ODSP)** during the year you're claiming the subsidy."
+- **URL:** `https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/` — **LOADED-OK**. Two other paths (`/services-and-programs/home-and-yard/...` and `/property-taxes/apply-for-a-tax-rebate/...`) returned **404** — do not cite. A third path `https://www.mississauga.ca/services-and-programs/property-taxes/rebates-reduction-assistance/subsidy-for-outdoor-maintenance/` appears in the site's own sitemap and is likely a redirect — untested.
+- **Contact:** 311 / 905-615-4311 / **tax@mississauga.ca** / Mississauga Taxes, 300 City Centre Drive, Floor 11.
+
+### B9. Mississauga tax DEFERRAL and the old City Tax Credit Program — **ENDED, replaced** (dated)
+From Staff Report 0083-2026 (DocumentId 84230): Section 319 of the *Municipal Act, 2001* allows tax deferrals "for low-income seniors and low-income persons with disabilities", and Bill PR37, the *City of Mississauga Act, 1995*, allowed an annual tax credit for low-income owners. **Both are gone:** "The **Regional Tax Deferral Program and the City's Tax Credit Program were reviewed in 2010 and replaced** by the current local tax rebate programs offered in the Region of Peel." Staff also note deferrals "create a lien on title which deters property owners from applying."
+**Consequence:** if a Mississauga family is told about a "tax deferral for people with disabilities", that is stale. The live instrument is the Property Tax Rebate (B7).
+
+### B10. Mississauga MiWay Hidden Disabilities Sunflower Program — dated scale + a stated expansion
+Carried row exists. Adding, from the **2025 Accessibility Annual Status Update** (Appendix 2 to "Multi-Year Accessibility Plan — 2025 Accessibility Annual Status Update", General Committee, DocumentId **88281** — LOADED-OK): the City "Distributed approximately **4,000 Hidden Disabilities Sunflower lanyards** to customers" in 2025, and lists "**Expanding MiWay's participation in the Hidden Disabilities Sunflower Program**" as a forward action. Mississauga's governing plan remains the **Multi-Year Accessibility Plan 2023–2028** (Appendix 1, DocumentId 88280).
+
+### B11. Brampton's Multi-Year Accessibility Plan 2022–2026 **EXPIRES at the end of 2026**; 2027–2031 consultation is live now
+Staff Report **Legislative Services-2026-187**, "2027-2031 Multi-Year Accessibility Plan Development", report date **2026-02-09**, Accessibility Advisory Committee **2026-02-24**, DocumentId **171900** — **LOADED-OK**. Verbatim: "the City's current Multi-Year Accessibility Plan 2022-2026 **expires at the end of this year**."
+- **Consultation mechanics (this is the material the brief asked me to find):** "Proposed public consultation initiatives include: Survey · Community consultation · Accessibility Advisory Committee consultation." "A public survey will seek feedback on information and communications, employment at the City, transportation (including parking and transit), the built environment (design of public spaces), and customer service. The survey will be available on **brampton.ca/accessibility** and **alternate formats will be made available upon request, including hard copies at service/information desks at various City facilities**."
+- **Timeline:** "Staff will conclude the public consultations by **Q2 2026**" with an update "at the **May** AAC meeting"; the plan "will be presented at a future meeting of the AAC for members to review and endorse."
+- **Governing principle quoted:** "Public engagement will be guided by the approach '**nothing about us without us**'."
+- **Assessment:** consistent with the other finder's result — **the consultation material contains no new resident-facing program.** It is a process report. Recorded so nobody re-reads it.
+- **Status check as of this sweep:** consultation should now be closed (Q2 2026 has passed) and the 2027–2031 plan not yet published. **This is a freshness trigger: Brampton's accessibility plan changes on 2027-01-01.**
+
+### B12. Brampton 2025 accessibility delivery — one resident-facing item worth carrying, and one compliance failure
+From the **2025 Accessibility Annual Report** (Legislative Services-2026-452, report date **2026-05-04**, AAC **2026-05-26**, DocumentId **171905** — LOADED-OK):
+- **Hearing loops, now live and citywide-ish:** "The City was successful in receiving funding from the Province of Ontario's **Inclusive Community Grant Program (ICG)**, which allowed staff to install **29 hearing loops at service desks/counters at 26 locations across the City**. Training was provided to frontline staff ... and the hearing loops were promoted through a communications campaign and a **new webpage on brampton.ca/accessibility with frequently asked questions**." This is a real, delivered, resident-facing accommodation at 26 named-by-the-City service counters — worth carrying as an attribute of Brampton service counters even though it is not an applyable program. (Contrast Caledon, where the equivalent build is only starting — §A5.)
+- **Compliance gap, stated by the City about itself:** "The City filed **non-compliance in Information and Communications Standards** due to ongoing improvements related to **PDF documents on brampton.ca**." Useful context for why Brampton program information is often hard to read with a screen reader.
+- 2025 was an AODA reporting year; the City filed compliance in Employment, Transportation, Design of Public Spaces and Customer Service standards.
+
+### B13. Brampton Accessibility Awards — a civic recognition program (not a benefit), still running into 2026
+"The Accessibility Awards is a **civic recognition program** that identifies individuals, businesses, programs and organizations in Brampton that demonstrate a commitment to accessibility and inclusion of people with disabilities" (DocumentId 171905). Recipients presented at the **2025-12-10 City Council Meeting**; a "**Accessibility Awards Program 2026 Update**" (DocumentId 171899) is on the 2026 AAC agenda. **No money to residents — do not create a benefit row.** Recorded because "Accessibility Awards" reads like a grant in a search result and is not one.
+
+### B14. Watch item — a possible SECOND Brampton sensory room (Howden), not yet committed
+Brampton AAC minutes for **2024-12-10** (DocumentId 136579) and **2026-05-26** (DocumentId 171892) both record, in the discussion of the **150 Howden Blvd — Howden Recreation Centre and Library** redevelopment, the line "**Consideration of a sensory room within the facility**." It is committee *discussion*, not an approved feature. The already-found list carries the "Brampton Multi-Sensory Room at Paul Palleschi Recreation Centre" as the existing one. **Do not add a Howden sensory room row** — but re-check when Howden opens.
+
+---
+
 ## (c) HUNT RECORD
-_(completed at end of run — see below)_
+
+### C1. Access findings (what worked, what was blocked)
+- **eScribe tenants — all three CONFIRMED LIVE** with a desktop User-Agent via `curl`:
+  - `pub-mississauga.escribemeetings.com` → **200** (guess in the brief was correct)
+  - `pub-brampton.escribemeetings.com` → **200** (**Brampton uses eScribe too — the brief's "may use a different vendor" is resolved: it does not**)
+  - `pub-caledon.escribemeetings.com` → **200**
+  - Bare `mississauga|brampton|caledon.escribemeetings.com` all → 302 (redirects; use the `pub-` prefix).
+- **Meeting-type discovery, cheaper than the brief's method:** the tenant root page embeds every meeting type as `<option>` elements. `curl` the root and grep `<option ...>Name</option>` — no need to parse `MeetingType=` attributes (that pattern yields nothing usable). Mississauga root = 1.33 MB, Brampton 618 KB, Caledon 250 KB.
+- **The `PastMeetings` JSON API works exactly as documented**, with one correction: **meetings carry no `StartDate` field.** The date lives inside `MeetingLinks[i].MeetingName` (e.g. `"Accessibility Advisory Committee 12/1/2025 2:00:00 PM"`). Any script keying on `StartDate` will `KeyError`.
+- **The biggest efficiency win, and the thing worth reusing:** the HTML agenda pages embed **every attachment's DocumentId together with its human title** in the pattern `DocumentId=(\d+)"...data-original-title='<Title>'`. Regexing that across all fetched agendas produced a **9,182-row title↔DocumentId index** in seconds, which made staff-report targeting exact instead of speculative. **This is the single highest-leverage trick from this run — recommend it be written into the onboarding runbook.**
+- **Blocked / degraded:**
+  - `mississauga.ca` PDF assets under `/wp-content/uploads/...` → **403** to WebFetch (the "Senior-Financial-Assistance-Digital-Flyer.pdf" could not be read). HTML pages on the same host serve fine.
+  - `mississauga.ca` site search (`/?s=...`) returns **200** but renders results client-side — WebFetch sees navigation chrome only. **JS-only.** Worked around via a `mississauga.ca` URL list already present in the shared scratchpad.
+  - Several **scanned/image-only PDFs** yielded ~0 characters from `pypdf`: Mississauga DocumentId **86680** ("City of Mississauga Letter Accessible Taxi Concern", 1.75 MB → 4 chars extracted) and **88287** (1.24 MB → 1,599 chars). Needs OCR or a browser — see §(d).
+  - **Caledon Public Library Board agendas are content-free in eScribe.** All 15 pulled PDFs are ~2.4–3.1 KB skeleton agendas that say, verbatim: "The full agenda including all open session reports can be found on the **Library's website**." Keyword hits across all 15: **zero** for accessibility/disability terms (one incidental hit on the word "Inclusion" in a 2025 agenda item title about including Library Board minutes on Town agendas). **This vein is exhausted via eScribe** — the library's own site is the only route, which is how §A9 was obtained.
+  - **Caledon publishes no PostMinutes for 2026 meetings** in eScribe (agendas/addenda/merged only). The disposition of a 2026 Caledon report must be recovered from the *next* Council meeting's agenda, which attaches the prior General Committee's minutes as a PDF. That is how the OMAP disposition was confirmed (March 30 2026 Council agenda → attachment "March 3, 2026 General Committee Meeting Minutes.pdf" = **DocumentId 55922**).
+  - `r.jina.ai` was **not needed** — not used once.
+
+### C2. Every meeting type × year enumerated, INCLUDING EMPTIES
+Format: tenant | meeting type | year | TotalCount returned by the API.
+
+**pub-mississauga**
+| Type | 2026 | 2025 | 2024 |
+|---|---|---|---|
+| Accessibility Advisory Committee | 2 | 5 | 4 |
+| **Accessible Transportation Subcommittee** | **0** | **0** | **0** ← EMPTY: the type exists in the dropdown but has no meetings in any of the three years. Treat as **defunct**. |
+| Facility Accessibility Design Subcommittee | 4 | 5 | 6 |
+| General Committee | 12 | 19 | 19 |
+| Budget Committee | 5 | 2 | 5 |
+| General Committee - Corporate Grants | 1 | 1 | 1 |
+| Council | 13 | 20 | 20 |
+
+**pub-brampton**
+| Type | 2026 | 2025 | 2024 |
+|---|---|---|---|
+| Accessibility Advisory Committee | 2 | 4 | 4 |
+| Committee of Council | 10 | 16 | 16 |
+| City Council | 12 | 17 | 18 |
+| **Budget Committee** | **0** | **0** | **0** ← EMPTY. Brampton's budget business runs through **Committee of Council**, not a standalone Budget Committee. |
+| **Brampton Transit Advisory Committee** | **0** | **0** | **0** ← EMPTY (type listed, no meetings). Transit accessibility is reported into the **AAC** instead (recurring "Brampton Transit Update" items, e.g. DocumentIds 104723, 115763, 115764, 153970). |
+| **Age-Friendly Brampton Advisory Committee** | **0** | **0** | **0** ← EMPTY. |
+
+**pub-caledon**
+| Type | 2026 | 2025 | 2024 |
+|---|---|---|---|
+| Accessibility Advisory Committee | 4 | 6 | 5 |
+| General Committee Meeting | 7 | 10 | 33 |
+| Council Meeting | 7 | 10 | 12 |
+| **General Committee - Budget** | **0** | 3 | 4 ← empty in 2026 only |
+| Caledon Public Library Board | 5 | 10 | 10 (all content-free — see C1) |
+| Age-Friendly Advisory Committee | 4 | 5 | 3 |
+
+**Totals: 18 type×tenant combinations across 3 years = 54 enumerations; 344 meetings with a usable HTML document; 344/344 fetched at HTTP 200; 0 fetch failures.**
+
+### C3. Documents actually pulled and read (all HTTP 200 unless noted)
+**Caledon** (`pub-caledon.escribemeetings.com/FileStream.ashx?DocumentId=`): 55340 (Staff Report 2026-0098 OMAP) · 55922 (March 3 2026 GC Minutes — the disposition) · 50106 (Memo 2025-0346 OMAP Update) · 45479 (Memo 2025-0039 OMAP launch) · 46419 (Notice of Motion, Mayor Groves, +$50K) · 40199 (Motion — Creation of Accessibility Fund) · 40056 (Wawa correspondence) · 42037 (AAC Terms of Reference amendment) · 40357 (Beautification Plan — **empty for my purposes**, a false positive on the word "Fund") · 43532 (Memo — Sledge Recreation Program) · 44980 (Motion — Waiving of Recreation Fees for Seniors Month) · 51160 (Accessible Taxi presentation) · 51159 (Motion — Dedicated Accessibility Coordinator) · 42525/42526/42527 (Accessibility Grant Application Updates 2024-0494 + schedules) · 50736 (Enabling Accessibility Grant Project Update) · plus **15 Caledon Public Library Board agendas**: 58426, 57796, 56300, 55525, 54082, 53521, 52422, 51579, 50193, 49777, 48822, 47945, 47395, 46713, 45137 — **all empty of disability content**.
+**Brampton** (`pub-brampton...`): 109191 (Supported Employment / Enhancing Accessibility & Inclusion) · 171900 (2027-2031 MYAP Development) · 171905 (2025 Accessibility Annual Report) · 143567 (2024 Accessibility Annual Report) · 130776 (Snow Survey Results, PW&E-2024-872) · 142561 + 142562 (Spring 2025 Snow Survey Update, PW&E-2025-407) · 159986 (AAC 2025-09-23 Post-Meeting Minutes) · 153975 (Ellen Mitchell / SNAPSO renovation presentation).
+**Mississauga** (`pub-mississauga...`): 84230 (Update on Tax Relief for Seniors, 0083-2026) · 88281 (2025 Accessibility Annual Status Update) · 88287 (**image-only, ~0 text**) · 86680 (**image-only, 4 chars**) · 61804 (Appendix 4 — Grants and Subsidies: **EMPTY — zero disability/accessibility keyword hits; it is a general corporate-grants appendix, not a disability instrument**) · 88428 (ScootClear: **NOT a City program** — a Technovation Girls 2026 project by a Grade 11 student presented as a delegation; explicitly excluded).
+
+### C4. Keyword triage results across the 344 agendas (including the zero-yield terms)
+Files containing each term (of 344): `windrow` **15** · `snow removal` **13** · `Sunflower` **15** · `autism` **11** · `subsidy` **11** · `financial assistance` **10** · `outdoor maintenance` **9** · `tax rebate` **6** · `sensory` **4** · `tax assistance` **1** · `inclusion services` **1** · `respite` **1**.
+**Zero-hit terms — these are verified absences in three years of Mississauga/Brampton/Caledon council and committee agendas:** `ActiveAssist` **0** · `recreation support` **0** · `accessible parking permit` **0** · `support person` **0** · `MagnusCards` **0** · `adapted` **0** · `fee assistance` **0**.
+**What that zero-block means, and it is a useful finding in itself:** the carried recreation-side rows (ActiveAssist in both cities, Mississauga's Recreation Support Program and seven adapted programs, Brampton's Inclusion and Integration Programs, support-person free admission, MagnusCards, the accessible parking permit) are **administratively delegated and never surface at council**. They will not appear in any agenda sweep. **Council/staff-report mining is the right instrument for tax, snow/yard and budget-line programs, and the wrong instrument for recreation-desk programs** — those must be swept from the recreation registration system and program guides instead. I recommend that be recorded as a method finding for the runbook.
+
+### C5. Queries run
+**WebSearch — 4 calls total** (all with "Ontario" appended per the mandate):
+1. `SNAPSO Special Needs Adult Program Services Organization Brampton Ontario Ellen Mitchell Recreation Centre` → productive (address, phone, email, age floor, catchment).
+2. `Mississauga stormwater charge subsidy low income seniors persons with disabilities ODSP Ontario` → productive (100% subsidy, automatic qualification, Dec 31 deadline, and the correct live URL).
+3. `Brampton snow removal financial assistance program disability $300 corner lot application Ontario` → productive (confirmed caps still live, surfaced the July 31 2026 reimbursement deadline and the correct page path).
+4. *(the SNAPSO query above doubled as the provider verification)* — one further search was budgeted but not needed.
+**WebFetch — 11 calls:** caledon.ca age-friendly page (LOADED-OK, highest-yield single fetch of the run) · caledon.ca/en/living-here/outdoor-maintenance-assistance-program.aspx (404) · snapso.ca (LOADED-OK) · brampton.ca snow removal, correct path (LOADED-OK) · brampton.ca snow removal, two guessed paths (404, 404) · mississauga.ca tax-assistance index (LOADED-OK, no detail) · mississauga.ca tax-rebate-for-residents-with-low-income (LOADED-OK) · mississauga.ca outdoor-maintenance, guessed path (404) · mississauga.ca outdoor-maintenance, correct path (LOADED-OK) · mississauga.ca site search (JS-only) · mississauga.ca flyer PDF (403) · caledon.library.on.ca/accessibility (LOADED-OK).
+**curl probes:** 6 eScribe host probes · 54 API enumerations · 344 agenda fetches · ~55 PDF fetches · 3 caledon.ca and 3 mississauga.ca URL-status probes.
+
+**I ran out of search: no**
+
+### C6. Verified absences, with method
+1. **No accessible taxis are licensed in Caledon** — method: the Town's own licensing staff said so in a presentation to its Accessibility Advisory Committee on 2025-09-29 (DocumentId 51160). Not an inference.
+2. **Brampton has no citywide windrow clearing** — method: two staff reports (2024-11-13, 2025-05-21) put it to public consultation, found minority support against a $19.6M/yr cost, and were received for information with no implementing recommendation.
+3. **Mississauga's tax deferral and City tax credit programs no longer exist** — method: stated as replaced in 2010 in a 2026 Treasurer's report (DocumentId 84230).
+4. **Mississauga's Accessible Transportation Subcommittee held no meetings 2024–2026** — method: API returned TotalCount=0 for all three years while the type remains listed. (Not the same as "abolished" — see §(d).)
+5. **Brampton has no standalone Budget Committee, Transit Advisory Committee or Age-Friendly Advisory Committee activity 2024–2026** — method: API TotalCount=0 across all three years for each.
+6. **Caledon's eScribe library-board record contains no disability-service content** — method: all 15 board agendas 2024–2026 pulled and keyword-scanned; zero hits; the agendas themselves state the substantive reports live on the Library's website.
+7. **The recreation-desk program family never appears in council records** — method: the zero-hit keyword block in §C4 across all 344 documents.
+
+### C7. Method note / correction to the brief
+The brief instructed "APPEND 'Ontario' TO EVERY SINGLE WEB SEARCH" — complied with on all 4 searches. Worth noting that the namesake risk was real and did surface: the Brampton snow-removal search returned a Crested Butte, Colorado snow-removal assistance program and an Edmonton pilot in the same result set, either of which would have been a plausible-looking false positive without the Ontario anchor.
+
+---
 
 ## (d) BROWSER-NEEDED
-_(completed at end of run — see below)_
+
+1. **URL:** `https://pub-mississauga.escribemeetings.com/FileStream.ashx?DocumentId=86680`
+   **Question:** This is "City of Mississauga Letter Accessible Taxi Concern (1).pdf", tabled at the Mississauga Accessibility Advisory Committee in 2026. It is a scanned image (1.75 MB, ~0 extractable characters). **What does the letter say about accessible taxi availability in Mississauga — is it reporting a shortage, a service withdrawal, or a licensing change?** Caledon's parallel document (§A3) proved that no accessible taxis are licensed there at all; if Mississauga is reporting a similar problem, that is a significant routing fact for a large city.
+
+2. **URL:** `https://pub-mississauga.escribemeetings.com/FileStream.ashx?DocumentId=88287`
+   **Question:** Mississauga's "2025 Accessibility Annual Status Update" — the standalone copy is image-based (1.24 MB, 1,599 chars extracted). **Does it name any resident-facing program, subsidy or service that is new, changed or ending in 2025–2026?** (I read the Appendix-2 version, DocumentId 88281, which extracted cleanly and yielded only the Sunflower expansion — this is a completeness double-check, low expected yield.)
+
+3. **URL:** `https://www.mississauga.ca/wp-content/uploads/2026/04/01105259/Senior-Financial-Assistance-Digital-Flyer.pdf`
+   **Question:** WebFetch gets **403** on mississauga.ca `/wp-content/uploads/` assets. The document is titled "FINANCIAL ASSISTANCE FOR OLDER ADULTS **As of August 2025**". **Which programs does this flyer enumerate, and does any of them carry a disability stream that is not on our list?** It is a City-published, dated, one-page enumeration of Mississauga's whole assistance stack — the single most efficient completeness check available for that municipality.
+
+4. **URL:** `https://www.snapso.ca/` (and its Programs / Registration pages, plus `https://www.facebook.com/snapsoatellenmitchell/`)
+   **Question:** SNAPSO's day program is described as "fee-based" but **no fee is published anywhere I could reach. What does the adult day program cost, what are the intake steps, is there a waitlist, and is Passport funding accepted as payment?** The Passport question is the decisive one — it determines whether this is reachable for a family, and SNAPSO is exactly the kind of provider Passport money is meant to buy.
+
+5. **URL:** `https://hopeendoors.ca/` and `https://www.concordinthecity.ca/` (exact domains unverified — find them)
+   **Question:** Both were named by City of Brampton staff after a formal consultation (DocumentId 109191) — **Hope Endoors** as a "day program ... for families with loved ones transitioning out of youth services/high school to adult services", and **Concord in the City** as serving "people with intellectual disabilities in Etobicoke and Brampton". **For each: exact catchment, age range, eligibility wording, cost, intake process, and published contact.** Hope Endoors sits precisely on the 18-transition job-to-be-done and neither appears in our carried list.
+
+6. **URL:** `https://pub-mississauga.escribemeetings.com/` → Accessibility Advisory Committee / **Accessible Transportation Subcommittee**
+   **Question:** The Accessible Transportation Subcommittee is still listed as a meeting type but returned **TotalCount=0 for 2024, 2025 and 2026**. **Was it formally dissolved, merged into the AAC, or is it simply dormant?** Worth 5 minutes because if it was dissolved, accessible-transit consultation in Mississauga now runs through a different body and any contact we carry for it is dead. Check pre-2024 years and the AAC's terms of reference.
+
+7. **URL:** `https://www.caledon.ca/en/town-services/age-friendly-caledon.aspx` (re-check, seasonally)
+   **Question:** **Is the 2026 OMAP intake still open, or has it closed at the raised $250,000 cap?** Per §B1 the program committed 98% of its original budget in six weeks and reopened 2026-03-31 with $50,000 more; staff expect to seek a higher base in the 2027 budget. **This page needs re-checking every quarter and every January** — it is the most volatile fact in this whole report.
+
+8. **URL:** Brampton `brampton.ca/accessibility`
+   **Question:** **Has the 2027–2031 Multi-Year Accessibility Plan been published yet, and does the consultation that closed in Q2 2026 appear to have produced any new resident-facing commitment?** The 2022–2026 plan expires 2026-12-31, so this is a hard-dated freshness trigger for every Brampton accessibility row we carry.
+

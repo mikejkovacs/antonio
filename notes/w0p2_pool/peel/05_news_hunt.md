@@ -215,7 +215,16 @@ agendas and finds nothing has NOT checked the council record.
    council or committee item about it in three years of agendas (searched `screening tool`, `screening`).
    The two Peel pages that contradict each other are a web-content problem, not a council decision.
    **Verified absence from the council record; the change is undated and stays undated by this route.**
-5. **A Regional Council letter worth a look that I did not open:** Kevin Klingenberg, Municipal Clerk,
+5. **OUT-OF-SCOPE, recorded once so nobody re-finds it:** Sonia Kandola, Director of Government
+   Relations, **Lime Canada**, delegated to the Region of Peel Accessibility Advisory Committee on
+   **2025-06-19** (request dated 2025-02-28) "Bringing awareness to a new accessibility program
+   launching in **Mississauga** and Vaughan in 2025", presenting "with vehicles" (DocumentId 39680 —
+   LOADED-OK, but the file is only the delegation request form; no program description is attached).
+   Lime is a **private micromobility business**, so this is out of scope under the standing rule —
+   but it is a genuine new Mississauga accessibility offering, and if the private-business exclusion
+   is ever revisited (e.g. for adaptive-vehicle share) this is where it starts.
+
+6. **A Regional Council letter worth a look that I did not open:** Kevin Klingenberg, Municipal Clerk,
    Town of Caledon, **letter dated 2026-07-02, "Regarding Innovative Models of Housing and Support for
    Adults with Developmental Disabilities"** — a Caledon council resolution forwarded to Peel. It is a
    resolution rather than a programme, but it is the most recent developmental-disability item on the
@@ -235,7 +244,63 @@ Two, one level deep, both `opus`, both declared and both writing their own files
   Budget 30 WebSearch calls.
   → `notes/w0p2_pool/peel/05_news_sub_B_municipal_council.md`
 
-Both were told not to spawn sub-agents of their own.
+Both were told not to spawn sub-agents of their own. **Both files read back by me.**
+
+### What they returned (read back, not taken on trust)
+
+**Sub-agent A — the single most valuable finding of the whole modality: a REAL ENDING.**
+**Mississauga's Driveway Windrow Snow Clearing Program for older adults and people with physical
+disabilities was RETIRED and replaced by a universal citywide service, effective winter 2025-26.**
+Council approved the citywide plan in November 2024, funded by $21/household on the 2025 tax bill.
+Dated on both sides — INsauga 2025-10-31 ("The new citywide program replaces the previous
+windrow-clearing service that was available for older adults and those with mobility challenges") and
+the City newsroom 2025-11-06 ("No application or registration is required") — plus three URL probes
+showing the old program page 404s and both the old vanity URL and the application form now 301 to the
+generic snow-clearing page. **The benefit got broader, not narrower** — but any answer telling a
+Mississauga caregiver to *apply* on disability grounds is now wrong. This is exactly the Toronto
+pattern the brief warned about, caught before it reached a family.
+A also returned: **Peel digitised its disability-benefit and TransHelp transactions (Jan 2025)** —
+"applying for additional disability benefits", Apply/appeal/book/cancel TransHelp, appeal housing
+subsidy decision, Apply for Adult Day Services, community bathing program, discounted bus pass — so
+the how-to-apply field on several carried rows should now name an online channel; the **CWSDS October
+2025 group-home relocation** (service-continuity event, unresolved — and per the standing rule a
+strike NEVER hedges a row); **Project Lifesaver (Caledon & Dufferin)**; **Paws to Pages (LDAPR)**,
+which independently corroborates my LDAPR candidate; **DEEN Muneeba Centre**, corroborating mine;
+**Peel Region Community Bathing Program**; and Caledon Enterprise headlines showing the Caledon
+outdoor-maintenance fund is repeatedly topped up — i.e. capped and exhaustible.
+
+**Sub-agent B — the eScribe unlock propagated cleanly to the lower-tier tenants**
+(`pub-mississauga`, `pub-brampton`, `pub-caledon`), which is the strongest confirmation that the
+method generalises. Two genuinely new entities:
+- **Mississauga Stormwater Charge Subsidy for residents with low income** — pays 100% of the
+  stormwater charge, **granted automatically** to anyone who qualifies for the City's low-income tax
+  rebate, whose test is disjunctive: "Are at least 65 years old, **or have a disability**" + receiving
+  ODSP. No age floor on the disability stream. Confirmed by live City page + Staff Report 0083-2026.
+- **SNAPSO (Special Needs Adult Program Services Organization)** — a charity adult day program for
+  "developmentally disabled adults", **21 and older**, in the Brampton and Caledon area, housed inside
+  Brampton's Ellen Mitchell Recreation Centre. Currency evidence is unusually strong: the City
+  remodelled a racquetball area for it in 2025 because "SNAPSO has outgrown its current space".
+B also **resolved the orchestrator's open Caledon Windrow question — it IS published, and it is 65+
+only with no disability hook (scope-out)** — and returned a major correction to the carried Caledon
+OMAP row: the ODSP stream is expressly **under 65**, the grant is **$500/calendar year**, and funding
+is **"first-come, first-served until the annual funding allocation has been fully committed"**,
+hitting its cap in ~2 months in 2025 and ~6 weeks in 2026. That rationing rule is the material fact.
+
+### Where their work and mine intersect (no conflicts found)
+- **Specialized Transit Master Plan.** I have the primary source at high confidence (Regional Council
+  **2025-09-25**, DocumentId 41287, proposed direction (d), following Resolution 2025-237); A
+  independently surfaced that recommendations are **due to Regional Council in 2027**, at medium
+  confidence. Consistent, and A's date is the useful addition — it sets the re-verification trigger.
+  A also has **PRESTO rollout across the TransHelp fleet** and a **TransHelp Passenger Guide dated
+  2025-11**, neither of which appears in the council reports I read.
+- **Caledon Community Services.** A found CCS from the news side as an accessible-transportation
+  provider; I found it from the council side as TransHelp's contracted eligibility-screening, booking
+  and first-contact agent for Caledon. Two independent modalities, same organisation, and my source
+  supplies the operationally load-bearing detail. CCS also appears in the Region's 2025 Community
+  Investment Program roster, a third confirmation.
+- **LDAPR and DEEN.** A reached both from local news; I reached both from the Region's grant roster,
+  with three-year funding continuity. Independent corroboration on both.
+- No contradiction was found between any of the three lanes.
 
 ---
 

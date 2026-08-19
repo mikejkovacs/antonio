@@ -1207,3 +1207,72 @@ it is months ahead of when a family would think to act, and missing it denies en
 — a multi-sensory room, Caledon's counterpart to Mississauga's Snoezelen pool (§4a) and Brampton's
 Paul Palleschi multi-sensory room (§5c). **All three municipalities run a sensory space and we carry
 none of them.**
+
+---
+
+## 17. ⚑ A GENUINE DISPUTE WITH FINDER 05 — and the two runbook rules point OPPOSITE ways
+
+Finder 05 (correction C5) says the Region's **Adult Day Services is a SENIORS service** and
+recommends **OUT-OF-SCOPE** for our 0–65 population. My §12b says it is in scope. **Both readings are
+correctly sourced and they disagree. I am recording the dispute rather than resolving it by fiat**,
+because which way it resolves decides three of my own candidate records.
+
+**My evidence (§12b):** the Region's own public service page,
+`https://www.peelregion.ca/services/adult-day-services` — LOADED-OK — states the eligibility as
+*"Adult Day Services is for **adults who are frail, living with dementia, have a disability**, chronic
+illness, or other condition"*, requires only a valid Ontario Health Card, and **publishes no age floor
+and no age ceiling anywhere on the page.**
+
+**Finder 05's evidence:** the *"2024 Virtual Adult Day Services Program Update"*, **Health System
+Integration Committee 2025-10-02**, item 5.3 (`DocumentId=41361`, LOADED-OK), from the Commissioner of
+**Health** Services — which frames the whole programme around seniors (*"Seniors in Peel are the
+fastest growing age group…"*), notes the five in-person programmes are **co-located at Peel's five
+Long Term Care centres**, and gives referral pathways of Ontario Health atHome, Central Registry and
+Community Paramedicine. Uptake: **405 unique individuals, 32,661 visits in 2024**, and **waitlists
+exceeding 600 people across the five centres as of April 2025**. Virtual ADS served **101 clients over
+10,521 visits**, with mailed activity kits and a free **Technology Lending Library**.
+
+### Why this is a method finding and not just a disagreement
+**Two of this project's own rules collide here, and the collision is the useful part:**
+- *"Eligibility prose, not the title, is the filter"* — measured twice, and it says **IN SCOPE**: the
+  published eligibility names disability and sets no age.
+- *"A staff report states a programme's rules and uptake more precisely than its public page"* — the
+  reason modality 05 exists at all, and it says **SENIORS**.
+
+The honest reading is that they are answering different questions. **The eligibility prose says who is
+not excluded; the staff report says who is actually served.** A working-age disabled adult in Peel is
+probably not *ineligible* — they are competing for a place in a service designed around seniors, at
+five long-term care homes, reached through referral pathways built for seniors, behind a **600-person
+waitlist**. Telling a 40-year-old with an acquired brain injury "you qualify" would be technically
+defensible and practically misleading.
+
+**Route to resolution — the phone, not more reading.** Both documents are correct on their own terms
+and neither answers "will you take a 40-year-old?". → **phone-ledger line added.** Until it is
+answered, **the honest disposition is NEEDS-VERIFICATION with the seniors framing carried in the
+row**, not a silent choice between the two. **I have downgraded my own record 22 accordingly.**
+
+### What this does and does not touch
+- **Adult Day Services (record 22) — DISPUTED, downgraded to NEEDS-VERIFICATION.**
+- **Respite care (record 21) — UNAFFECTED and still in scope.** Its eligibility is not silent on age;
+  it states *"They are required to be **18 years or older**"*, which is an explicit floor with no
+  ceiling. That is a different kind of evidence from an absent age statement.
+  ⚠ **But the same seniors-framing caution applies to how it is written**, since the Peel Manor beds
+  sit inside the "Seniors Health and Wellness Village", and the Davis Centre bed is **reserved for
+  Adult Day Services clients** — so if ADS is de facto seniors, that one bed inherits the constraint.
+- **Bathing assistance (record 23) — mildly exposed.** Its prose names *"people with disabilities"*
+  explicitly alongside seniors, and it is booked through the ADS coordinator. Left at SHIP, flagged.
+
+**Handed to the critic explicitly.** This is precisely the sort of thing an adversarial reader should
+rule on, and I would rather it arrive as an open question with both sources attached than as a
+decision I made in my own favour.
+
+### Finder 05 also corrects a gap I was careful not to fill — recorded because the near-miss matters
+My §6c said Mississauga "was not found to run" a snow programme on my pass and explicitly declined to
+call it an absence. Finder 05 found the answer: **Mississauga's Driveway Windrow Clearing programme
+for older adults and people with physical disabilities was RETIRED and replaced by universal citywide
+service in winter 2025-26** (dated on both sides; the old page 404s, and both the vanity URL and the
+application form 301 to a generic page). **So Mississauga has both**: the year-round Outdoor
+Maintenance Subsidy I found (§6a, live) *and* a retired disability-gated windrow programme.
+**"Apply on disability grounds for windrow clearing" is now wrong in Mississauga** — the benefit got
+broader and the route disappeared. Had I written the absence I was tempted to write, I would have
+missed a live programme; had I written it as present, I would have missed a dead one.

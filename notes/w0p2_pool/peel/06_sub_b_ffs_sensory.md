@@ -227,5 +227,72 @@ STATUS: IN PROGRESS (re-saved as work proceeds)
 - **Confidence:** medium — Ontario-wide virtual delivery is stated plainly, but there is no Peel-specific statement and no physical location at all right now.
 - **Modality + provenance:** Named-lead sitemap probe, depth 1–2.
 
+### MyCommunityHub — the province-wide registration index for Passport/SSAH-purchasable programs (INDEX, not a program)
+- **What it is:** A registration marketplace "created to help people with developmental disabilities or Autism, their families, and caregivers, discover and register for programs and services in their community." Families browse service providers, add programs to a cart, and pay — the site links directly to the Passport and SSAH guidelines and integrates with **MyDirectPlan** (`window.mdpLoginUrl = 'https://mydirectplan.com/web/'` in the app config), which is the Passport/SSAH expense-claim tool. This is the single best index of the (c) layer.
+- **Who runs it:** "MyCommunityHub is a product of" Community Living Toronto (CLT logo in the footer assets). Private/charity-run index.
+- **Catchment:** Province-wide (Ontario logo in footer; `window.countryId = 1; window.provinceId = 1`).
+- **Disability hook:** "people with developmental disabilities or Autism, their families, and caregivers".
+- **Ages:** all; "if the participant is under 18 years old – … enter information of a parent first then add the child to the account."
+- **Cost / value:** Programs are individually priced; **the funding route is Passport and SSAH** — the homepage links "Learn more about the updates for Passport funding and SSAH funding" straight to ontario.ca/page/passport-program-guidelines and ontario.ca/page/special-services-home.
+- **How to apply:** Create an account at https://v2.mycommunityhub.ca/ then browse/register.
+- **Peel-relevant service providers listed on the public homepage** (verbatim from the "Service Providers — Click on the Service Provider to view what they are offering" block): **Community Living Mississauga**, **Community Living Brampton Caledon**, Community Living Toronto, Community Living Oshawa Clarington, Community Living Burlington, The Learning Place, Parents for Community Living KW Inc., **Reena**, Community Living Huntsville, Pegasus Community Project, **DramaWay**, Epilepsy Toronto, **Meta Centre**, E3 Community Services (E3) – South Georgian Bay, Community Living Wallaceburg, **Corbrook Awakening Abilities**, Live Work Play, Inclusion West Niagara (formerly Community Living Grimsby Lincoln West Lincoln), Ottawa Foyers Partage, Community Living Haldimand, Ottawa Independent Living Resource Centre, **Microboards Ontario**, Community Living Essex County, Elmira District Community Living, **Karis Disability Services (formerly Christian Horizons)**, Community Living Central York, Community Living York South, Community Living Cambridge, Extend-A-Family Waterloo Region, Grandview Children's Centre, **L'Arche Toronto**, **Kerry's Place Autism Services**, **Springboard**, Sunbeam, Community Living North Bay, OCAPDD - Silver Spring Studio.
+- **URLs:**
+  - https://mycommunityhub.ca/ — LOADED-OK (note: `www.mycommunityhub.ca` does NOT resolve — HTTP 000. Use the bare domain.)
+  - https://mycommunityhub.ca/sitemap_index.xml → page-sitemap.xml — LOADED-OK (only 7 marketing pages; the directory is NOT in the sitemap)
+  - https://mycommunityhub.ca/frequently-asked-questions/ — LOADED-OK
+  - https://v2.mycommunityhub.ca/ — LOADED-OK but **JS-only** (Angular SPA, hash routing `#/`); every path returns the SPA shell
+  - https://v2.mycommunityhub.ca/assets/config/config.js — LOADED-OK (revealed API base `https://api.v2.mycommunityhub.ca/api/`)
+  - https://api.v2.mycommunityhub.ca/api/{Organization,Organizations,organization/getall,Program,Client/Organizations,Lookup/Organizations} — all **404**; the real route names are not guessable
+- **Contact:** support@mycommunityhub.ca
+- **Currency evidence:** Homepage carries a live announcement — "Are you managing Passport funding? We want to hear from you! … The survey will remain open until **October 2026**"; the linked terms PDF is `wp-content/uploads/**2026/08**/MCH-Terms-Of-Use-and-Privacy-Policy-2026.pdf`.
+- **Confidence:** high for the index itself and the provider roster; **the per-program Peel listings were NOT enumerated** — that needs a browser.
+- **Modality + provenance:** Direct probe of the named lead → homepage HTML link extraction (found v2 app) → config.js (found API) → API probing (dead end). Depth 3.
+- **VERIFIED LIMIT (method named):** MyCommunityHub's program catalogue is behind an Angular SPA with a non-public API route set; **direct URL probing and sitemap enumeration cannot reach it.** This is a fetch-only limitation, NOT a verified absence of Peel programs. See BROWSER-NEEDED.
+
+### Autism Ontario — Central West Region (Peel named in catchment)
+- **What it is:** The regional arm of Autism Ontario covering Peel — community engagement, family supports, funding programs (Building Brighter Futures Fund, March Break Funding, Summer Support Funding, the One-to-One Summer Support Worker Reimbursement Fund, scholarships), OAP information sessions, and the OAP Provider List / CommunityConnect directories.
+- **Who runs it:** Autism Ontario (charity, Charitable # 119248789RR0001), province-wide charity delivered regionally.
+- **Catchment:** "As part of this process, we have regionalized the communities of: **Peel**, Halton, Waterloo, Wellington, Hamilton-Wentworth, and surrounding areas. The regional model is focused on increasing community engagement in each local area…"
+- **Disability hook:** the whole organisation is autism-specific — "individuals with ASD and their families in Central West".
+- **Ages:** children, youth and adults (the Programs & Services menu splits Adults / Children & Youth).
+- **Cost / value:** The funding programmes are reimbursement grants (amounts not captured on the pages loaded). Not Passport/SSAH — Autism Ontario's own charitable funds, plus federal/PHAC money.
+- **How to apply:** Per-fund application pages, e.g. /one-one-summer-support-worker-reimbursement-fund-printed-application-form, /news/building-brighter-futures-fund-open-applications, /united-way-summer-funding.
+- **URLs:**
+  - https://www.autismontario.com/central-west-region — LOADED-OK
+  - https://www.autismontario.com/sitemap.xml — LOADED-OK (Drupal simple_sitemap, full enumeration)
+  - https://www.autismontario.com/find-provider — LOADED-OK
+  - https://www.autismontario.com/find-provider/communityconnect — LOADED-OK
+  - https://www.autismontario.com/chapters/central-west-region — enumerated from sitemap, not loaded
+- **Contact:** not captured on the region page (BROWSER-NEEDED / follow-up).
+- **Currency evidence:** the sitemap carries 2025 election-advocacy pages and a 2024-dated CommunityConnect construction notice; the site is a live Drupal 9 install.
+- **Confidence:** medium-high — the Peel catchment sentence is explicit; the per-fund detail is not yet pulled.
+- **Modality + provenance:** autismontario.com sitemap enumeration, depth 1–2.
+
+### OAP Provider List / CommunityConnect (Autism Ontario) — the (c)-layer index for OAP fee-for-service clinicians
+- **What it is:** Two distinct directories. "The Ontario Autism Program (OAP) Provider List is an online listing of Occupational Therapists, Speech-Language Pathologists and Clinical Supervisors of behavioural services for children and youth with autism. It is a resource that Ontario families can use to search for, select, and confirm the qualifications of those providing OAP services." CommunityConnect is the broader, lower-bar directory: "only requires that the service provider has expressed a desire to work with people on the autism spectrum."
+- **Who runs it:** Autism Ontario (charity) on behalf of the OAP.
+- **Catchment:** Ontario-wide, searchable — Peel entries exist but were not enumerable without a browser.
+- **Disability hook:** autism diagnosis; OAP funding.
+- **Cost / value:** Providers are **fee-for-service, purchased with OAP funding** (Core Clinical Services / Childhood Budget). This is exactly the (c) target layer.
+- **How to apply:** "Search for an OAP Provider" link on /find-provider.
+- **URLs:** https://www.autismontario.com/find-provider — LOADED-OK. The actual search app was not reached.
+- **Currency evidence:** dated notice on the CommunityConnect page — "**Due to the upcoming regulation of behaviour analysts in Ontario (July 1, 2024), Community Connect will be under construction until further notice.**"
+- **Confidence:** high that the OAP Provider List exists and is the right index; **zero Peel provider names extracted.**
+- **CORRECTION-GRADE FACT:** **CommunityConnect is NOT operational** — it has been "under construction until further notice" since the July 1 2024 behaviour-analyst regulation. Do not route a Peel family to CommunityConnect.
+- **Modality + provenance:** autismontario.com sitemap → /find-provider, depth 2.
+
+### Community Living Mississauga — the fee-for-service / purchase-of-service arm (DEPTH on a carried org)
+- **What it is:** CLM's purchasable and family-facing program set, enumerated exhaustively from its sitemap: **Residential Support – Purchase of Service**, Weekend Respite Programs, Children's Summer Support Program, Summer Teen Activity Program, Social/Recreational, Community Engagement Teen Initiative, Community Engagement Resource Initiative, Child and Youth Programs, Early Childhood Education Resource Services, Futures, Community Base Sites, Career Connection, Job Path, HIRE Program, Community on Campus, Supported Independent Living, Choices for Inclusive Living, Family Home, Service Coordination, Planning Services, Parent/Family Groups, Sibling Workshop, Information Sessions, Summer Work Experience Program.
+- **Who runs it:** Community Living Mississauga (charity; the org itself is already carried — these are the program children).
+- **Catchment:** Mississauga (the org's own).
+- **Disability hook:** NO-ELIGIBILITY-PROSE captured — see the blocker below.
+- **Cost / value:** The site names "Purchase of Service" as a residential support model; no fee schedule and no Passport/SSAH statement was recoverable.
+- **URLs:** https://www.clmiss.ca/wp-sitemap.xml → wp-sitemap-posts-page-1.xml — LOADED-OK (full 60-page enumeration). Individual program pages LOADED-OK **but are content-empty**: /weekend-respite-programs/, /social-recreational/, /summer-teen-activity-program/, /summer-support/, /residential-support-purchase-of-service/ each return ~147KB of nav/theme with **no body copy at all** (the Weekend Respite page's only unique content is the byline "Brett 2018-12-21T19:51:52+00:00"). Only /child-and-youth-programs/ (274KB) carries extra content.
+- **Contact:** 905‑542‑2694; fax 905‑542‑0987; info@clmiss.ca; 6695 Millcreek Drive Unit #1, Mississauga, Ontario L5N 5R8 (site-wide footer).
+- **Currency evidence:** the sitemap includes /2026_agm_attendees_information/ — a 2026 AGM page.
+- **Confidence:** low **for the individual programs** (names only, no eligibility, no cost, no ages); high for the program *inventory* and the contact block.
+- **Modality + provenance:** clmiss.ca sitemap enumeration, depth 1–2.
+- **BLOCKER:** CLM's program pages render their body through the Avada/Fusion builder in a way that is not present in the served HTML. **Fetch-only cannot read them — this is not evidence the programs do not run.** See BROWSER-NEEDED.
+
 ## HUNT RECORD
 (in progress — see end of file)

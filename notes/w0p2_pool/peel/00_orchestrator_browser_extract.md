@@ -1,0 +1,386 @@
+# ORCHESTRATOR BROWSER PASS (Peel) — STRUCTURED EXTRACT
+Source file: `00_orchestrator_browser.md` (§1–§16). Read in a rendering browser, so every absence
+here survives the browser check the runbook requires.
+Judged ALREADY_CARRIED against the Peel inventory. No cross-family dedup attempted.
+Records: 24. Quoted eligibility prose mandatory; `NO-ELIGIBILITY-PROSE` where genuinely absent.
+
+---
+
+### 1. MiWay support-person single fare — City of Mississauga
+KIND: program
+CATCHMENT: MiWay riders, City of Mississauga
+DISABILITY_HOOK: "If you're a CNIB card holder or a person with a disability travelling with a support person, you only need to pay a single fare. Tell the operator when you board the bus if you're travelling with a support person."
+AGES: none published
+COST: free for the support person; one fare covers both
+ROUTE: verbal declaration to the operator at boarding. No card, no application, no assessment, no medical proof.
+URLS: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/ — LOADED-OK (browser)
+CONTACT: miwayhelps@mississauga.ca; 311 / 905-615-4311
+CURRENCY_EVIDENCE: page carries a "2025 Accessibility Report" related link and the Hidden Disabilities Sunflower Program, a 2024–25 addition
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles half of the open grid cell `support_person_transit_card`. The "**or** a person with a disability" disjunction is load-bearing — CNIB membership is one route, not the only one.
+SOURCE_SECTION: 00_orchestrator_browser.md §1a
+
+### 2. Brampton Transit support-person free travel — City of Brampton
+KIND: program
+CATCHMENT: Brampton Transit and Züm riders, City of Brampton
+DISABILITY_HOOK: "A support person accompanying a passenger with a disability travels for free." And, in the boarding procedure: "Passengers are required to board independently or have their Support Person assist them."
+AGES: none published
+COST: free
+ROUTE: no published process at all — no card, no form, no registration
+URLS: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx — LOADED-OK (browser)
+CONTACT: via the Accessible Service section; City 311
+CURRENCY_EVIDENCE: live in the site's current Accessible Service section alongside MagnusCards and Priority/Courtesy Seating
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Second half of the `support_person_transit_card` cell. ⚠ The second quote converts the benefit into a CONDITION — a rider who cannot board independently must bring someone — and that must be written into the row, not just the fare rule.
+SOURCE_SECTION: 00_orchestrator_browser.md §1b
+
+### 3. `support_person_transit_card` — NO CARD EXISTS ANYWHERE IN PEEL
+KIND: absence
+CATCHMENT: Region of Peel — all three conventional systems and the specialized system
+DISABILITY_HOOK: n/a — the entitlement exists everywhere; the CARD does not
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/ — LOADED-OK · https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx — LOADED-OK · https://www.peelregion.ca/transhelp/travelling/travelling-support-persons-companions-others — LOADED-OK · https://www.peelregion.ca/transhelp/eligibility-categories-application-guidelines/accessible-public-transit-peel — LOADED-OK
+CONTACT: n/a
+CURRENCY_EVIDENCE: all four pages read live in a browser 2026-08-19
+FINDER_CONFIDENCE: high — method: browser read of both conventional operators' own accessibility pages, the specialized operator's support-person page, and the Region's own three-system comparison page, which enumerates conventional-transit benefits and names no card
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Settles the area's one undispositioned grid cell. **"Apply for a support person card" is wrong advice in Peel** — there is nothing to apply for. An assistant generalising from Toronto's TTC Support Person Assistance Card or Halton's Burlington/Milton cards will send a Peel family to a nonexistent application.
+SOURCE_SECTION: 00_orchestrator_browser.md §1
+
+### 4. Hidden Disabilities Sunflower Program — MiWay
+KIND: program
+CATCHMENT: MiWay riders, City of Mississauga
+DISABILITY_HOOK: "MiWay is joining the Sunflower Program to improve the customer experience for individuals with hidden disabilities… The Hidden Disabilities Sunflower lets us know that you may need some additional support… You or your carer can use your Sunflower to tell us about the additional help you may need"
+AGES: none published
+COST: free
+ROUTE: "Lanyards are available at the Information Booth inside the City Centre Transit Terminal, or via Customer Service at miwayhelps@mississauga.ca."
+URLS: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/ — LOADED-OK (browser)
+CONTACT: miwayhelps@mississauga.ca; City Centre Transit Terminal Information Booth
+CURRENCY_EVIDENCE: present on the current accessibility page; a 2024–25 programme addition
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Explicitly names the carer, free, with a physical pickup point. Serves the invisible-disability population (autism, ABI, chronic pain, mental health) that our transit rows currently reach only through mobility framing.
+SOURCE_SECTION: 00_orchestrator_browser.md §2
+
+### 5. MagnusCards® — Brampton Transit and TransHelp
+KIND: program
+CATCHMENT: Brampton Transit riders; TransHelp passengers across Peel
+DISABILITY_HOOK: "a free mobile app designed for those with autism or other cognitive special needs. It provides structured, step-by-step guidance with a game design to help teach a variety of life skills through free downloadable card decks." Peel's own transit-comparison page: "supports new transit riders and passengers with autism and other cognitive special needs."
+AGES: none published
+COST: free (App Store / Google Play)
+ROUTE: download the app; Brampton Transit and TransHelp each publish their own card decks
+URLS: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx — LOADED-OK · https://www.peelregion.ca/transhelp/eligibility-categories-application-guidelines/accessible-public-transit-peel — LOADED-OK
+CONTACT: via Brampton Transit customer service; TransHelp 905-791-1015
+CURRENCY_EVIDENCE: live in both bodies' current accessible-service sections; TransHelp's deck list includes "Buy and use taxi vouchers", matching the live voucher programme
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Peel's travel-training equivalent — the functional analogue of the Wheel-Trans Travel Training the Toronto sweep flagged. Brampton decks: Fares and PRESTO · Planning Your Trip · How to Ride the Bus · How to Transfer Buses · Riding the Bus with Your Accessibility Device · Riding Safely · Staying Up To Date. TransHelp decks: Book a trip · Get ready on trip day · Ride TransHelp · Make a payment · Travel beyond Peel's borders · Buy and use taxi vouchers.
+SOURCE_SECTION: 00_orchestrator_browser.md §2, §8a
+
+### 6. Older Adults (65+) or Persons with Disabilities Tax Assistance — Town of Caledon
+KIND: program
+CATCHMENT: Town of Caledon homeowners
+DISABILITY_HOOK: "For persons with disabilities to qualify, you must: Receive benefits under the Ontario Disability Support Program Act; and Own and live in the home for at least a year prior to the application date"
+AGES: the disability route has NO age floor and NO ceiling — the 65+/GIS route is separate and parallel
+COST: $1,050 property tax rebate, "an outright grant made by the Town and will not entail repayment of any kind"
+ROUTE: annual application via the shared Financial Assistance Programs form wizard; "You must apply each year by December 31 in the year being applied for. However, we encourage you to apply by April 30"
+URLS: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx — LOADED-OK · https://www.caledon.ca/en/town-services/tax-rebates.aspx — LOADED-OK · https://forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm&lang=en&AppName=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm — LOADED-OK
+CONTACT: 311 in Caledon / 905-584-2272 x. 7750 from outside / info@caledon.ca; Finance, 6311 Old Church Road, Caledon ON L7C 1J6
+CURRENCY_EVIDENCE: live application wizard currently accepting applications; cites the Age-Friendly Caledon Action Plan
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Textbook title-vs-eligibility trap — the page name, the URL slug and the A–Z entry all lead with seniors, and the disability route has no age gate. ⚠ Read with §9: this does NOT stack on the regional row; it is Caledon's delivery of a devolved programme. Caledon pays $1,050 against Brampton's $590 on substantially the same ODSP test.
+SOURCE_SECTION: 00_orchestrator_browser.md §3a, §9
+
+### 7. Outdoor Maintenance Assistance Program (formerly the Snow Removal Assistance Program) — Town of Caledon
+KIND: program
+CATCHMENT: Town of Caledon property occupiers responsible for their own maintenance
+DISABILITY_HOOK: "be a low-income person with a disability (under 65) and receiving support from the Ontario Disability Support Program (ODSP)" — one of three parallel routes, the others being 65+/GIS and 75+
+AGES: the disability route is explicitly "(under 65)" — the only programme found in this sweep capped at exactly our population ceiling
+COST: "a maximum grant of $500 per calendar year (January to December)"
+ROUTE: the shared Financial Assistance Programs form wizard; annual documentation required of new AND returning applicants; a programme waiver must be signed
+URLS: https://forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm&lang=en&AppName=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm — LOADED-OK (description recovered from a display:none panel) · https://www.caledon.ca/en/government/accessibility.aspx — LOADED-OK (the only index that links it) · https://forms.caledon.ca/resources/do.aspx?file=SnowRemovalFinancialAssistanceProgramApplication.pdf — legacy pre-rename form, an archive not a source URL
+CONTACT: 311 / 905-584-2272 x. 7750 / info@caledon.ca
+CURRENCY_EVIDENCE: live banner on the form — "We have received an overwhelming response to the program and are in the process of reviewing the applications… While our funding is limited, we continue to remain committed to supporting older adults and persons with disabilities"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles `snow_or_yard_assistance` for Caledon as PRESENT. ⚠ Two exclusions that will bite: no able-bodied person under 65 capable of maintaining the property may live at the address, and condos/apartments are excluded. ⚠ Live, open, oversubscribed and explicitly funding-limited — an allocated benefit, not a guaranteed one. ⚠ The rename retired the name every stored reference uses, and the Town's own snow-removal page mentions neither name.
+SOURCE_SECTION: 00_orchestrator_browser.md §3b
+
+### 8. Windrow Removal Assistance Program — Town of Caledon
+KIND: program
+CATCHMENT: Town of Caledon (presumed)
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the programme is named ONLY in another programme's exclusion clause: "This program is not eligible to be combined with the Windrow Removal Assistance Program. Please only apply to the program that suits your needs best."
+AGES: unpublished
+COST: unpublished
+ROUTE: unpublished
+URLS: https://forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm&lang=en&AppName=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm — LOADED-OK (the only mention) · https://www.caledon.ca/Modules/AtoZ/Index.aspx — LOADED-OK, no entry · https://www.caledon.ca/Common/Sitemap.aspx — LOADED-OK, no entry · https://www.caledon.ca/en/town-services/snow-removal.aspx — LOADED-OK, no mention
+CONTACT: 311 / 905-584-2272 x. 7750
+CURRENCY_EVIDENCE: referenced as a live alternative in a currently-open application form
+FINDER_CONFIDENCE: medium — that it EXISTS is high (a municipality does not write a mutual-exclusion clause against a programme that does not exist); everything else is unknown
+SUGGESTED_DISPOSITION: PHONE
+RATIONALE: A benefit our population is eligible for that cannot be found by any amount of searching — only by reading the fine print of a different programme's application form. Absent from the A–Z, the sitemap, the snow-removal page and the accessibility Resource Centre; the Town's site search returns an empty shell. Phone-ledger line added.
+SOURCE_SECTION: 00_orchestrator_browser.md §3c
+
+### 9. Municipal accessible parking permit (Caledon) — VERIFIED ABSENCE, administered centrally
+KIND: absence
+CATCHMENT: Town of Caledon
+DISABILITY_HOOK: n/a
+AGES: n/a
+COST: n/a
+ROUTE: ServiceOntario, not the Town. Municipal role is enforcement only.
+URLS: https://www.caledon.ca/en/living-here/accessible-parking.aspx — LOADED-OK (browser)
+CONTACT: 311 / info@caledon.ca; Regulatory Services 905-584-2272 x. 3462
+CURRENCY_EVIDENCE: current page; penalty figure "up to $533.33" published
+FINDER_CONFIDENCE: high — method: browser read of the Town's own accessible-parking page
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: "Accessible Parking Permits are issued by Service Ontario, not the Town of Caledon." The runbook's "administered centrally, no local agent" answer — a real answer, not a gap. The enforcement and misuse-reporting route is worth carrying as routing knowledge.
+SOURCE_SECTION: 00_orchestrator_browser.md §3d
+
+### 10. Mississauga's seven adapted recreation programmes — City of Mississauga
+KIND: program
+CATCHMENT: City of Mississauga recreation participants
+DISABILITY_HOOK: per programme, quoted — Adult multi-sport: "for adults with a learning, intellectual or physical disability" · Adapted ice skating: "designed for individuals with disabilities" · Adapted Swim for Life: "an adapted swimming program for swimmers with disabilities" · Adapted Fine Arts Studio Fundamentals: "for participants from ages 13 to 18 with a learning, intellectual or physical disability" · Children in Motion: "an adapted program for participants with a learning, intellectual or physical disability" · Snoezelen Pool: "perfect for individuals with disabilities, ASD, dementia, or acquired brain injuries — no diagnosis required" · Sensory Friendly Swim: "designed to support individuals with Autism Spectrum Disorder, Sensory Processing Disorder, or medical needs. No diagnosis required."
+AGES: Adult multi-sport 18+ · Fine Arts 13–18 · Children in Motion 6–13 · Sensory Friendly Swim "all ages" · others unstated
+COST: standard programme fees; ActiveAssist applies; support person free
+ROUTE: register at activemississauga.ca; staff contact the family after registration to review expectations
+URLS: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/ — LOADED-OK (all descriptions in display:none panels) · https://www.mississauga.ca/our-organization/accessibility-at-the-city/ — LOADED-OK
+CONTACT: 905-615-3200 ext. 8147; recreation.support@mississauga.ca
+CURRENCY_EVIDENCE: live registration through activemississauga.ca; the City's current curated accessibility index links the page
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚠ The pattern across all seven is the finding: FIVE of the seven require the family to supply the support person, and two make it a hard condition ("must bring their own support person"). "Mississauga has adapted programs" is true and, alone, misleading — the City adapts the activity and the family still staffs it. Ratios published: skating 1:6, Swim for Life 1:3. Governing rule: "Participants in all recreation programs may bring their own support person at no additional cost."
+SOURCE_SECTION: 00_orchestrator_browser.md §4a
+
+### 11. Recreation Support Program — City of Mississauga
+KIND: program
+CATCHMENT: participants registered in City of Mississauga camps only
+DISABILITY_HOOK: "Your child may need to attend camp with one-to-one support if they: Receive one-to-one support at school, such as help from an Educational Assistant; Have a physical, visual, hearing, development or intellectual disability; Have attention or behaviour challenges; Need support to participate safely in a group setting; Need extra support at home for personal care, such as eating or using the bathroom"
+AGES: camp ages — junior 4.5–6, senior 6–14
+COST: "Although the Recreation Support Program is subsidized, the cost of registration is approximately $350 per week. This amount does not include the cost of camp."
+ROUTE: email recreation.support@mississauga.ca or call 905-615-3200 ext. 8147 to discuss support needs, then register through activemississauga.ca
+URLS: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/ — LOADED-OK (detail in display:none panels)
+CONTACT: 905-615-3200 ext. 8147; recreation.support@mississauga.ca
+CURRENCY_EVIDENCE: current camp ratios and registration process published; live intake line
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚠ The eligibility criteria and the service scope CONTRADICT each other and both must ship together. A child qualifies because they "need extra support… for personal care, such as eating or using the bathroom", and the programme then states its facilitators "Can't assist in the operation of personal mobility devices, such as lifts, transfers and wheelchairs; Can't administer medications; Can't support personal care needs, such a[s] feeding or toileting" and "are often students with limited behaviour management train[ing]". Naming the programme without that sentence sends a family into a $350/week service that cannot do the thing they need. Free alternative: bring your own support person, any individual over 14, with a published code of conduct.
+SOURCE_SECTION: 00_orchestrator_browser.md §4b
+
+### 12. Accessibility Support Discount — City of Brampton
+KIND: program
+CATCHMENT: Brampton residents
+DISABILITY_HOOK: "Individuals with a permanent, temporary episodic disability or medical condition lasting 12 months or longer may qualify… Those who have disabilities or medical conditions that are not fully corrected by technical/assistive aids (e.g. glasses, hearing devices, etc.), and significantly affect daily activities (e.g. mobility, communication, learning, self-care, etc.) may be eligible."
+AGES: none published
+COST: "a 20% discount off the current rates for an annual City of Brampton Fitness or Swim/Skate Membership"
+ROUTE: download the fillable Accessibility Support Discount Application Form (PDF), email to activeassist@brampton.ca. Permanent route needs proof of identity, proof of Brampton residency, and "one approved government-issued document (i.e. Disability Tax Credit certificate, Ontario Disability Support Program (ODSP) documentation, or Passport Program documentation)". Temporary route needs a Declaration Form plus a "Physician's Reference Form completed by a qualified healthcare professional".
+URLS: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx — LOADED-OK (documentation detail in a collapsed FAQ) · https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx — LOADED-OK
+CONTACT: activeassist@brampton.ca
+CURRENCY_EVIDENCE: live application form; annual memberships "must be renewed annually to maintain access and eligibility"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: NOT ActiveAssist, though it sits under ActiveAssist's URL path and shares its mailbox — which is exactly why it reads as the same programme and is not. No income test is published, so it is a disability discount rather than a low-income one and stacks conceptually with ActiveAssist (whether they combine in practice is unpublished → phone ledger). **A DTC certificate, ODSP letter or Passport paperwork is complete proof on its own** — three documents our families already hold, with no doctor's appointment on the permanent route.
+SOURCE_SECTION: 00_orchestrator_browser.md §5a
+
+### 13. Snow Removal Financial Assistance — City of Brampton
+KIND: program
+CATCHMENT: City of Brampton property owners and primary renters, one application per municipal address
+DISABILITY_HOOK: "Be 65 years of age or older at the date of application or be an applicant with a permanent physical disability."
+AGES: no floor on the disability route
+COST: "up to $300 for non-corner lot properties or up to $400 for corner lot properties with sidewalks on two sides of the property and where both sidewalks are not cleared by City forces"
+ROUTE: reimbursement — the family pays a contractor and claims back with receipts. "2025/2026 Reimbursement Form – Must be signed, dated, and submitted with all receipts… Reimbursement cannot be processed without it."
+URLS: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx — LOADED-OK (browser)
+CONTACT: srfap@brampton.ca · fax 905-874-2599 · Public Works, 1975 Williams Parkway, Brampton ON L6S 6E5 · Service Brampton City Hall Kiosk, 2 Wellington Street West, L6Y 4R2
+CURRENCY_EVIDENCE: dated seasonal notice — "Now Closed for 2025/2026! The deadline for new applications was April 30, 2026"; renewals/reimbursements to July 31, 2026; "Applications for the 2026/2027 winter season are expected to reopen in October 2026."
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚠ "Permanent PHYSICAL disability" is a hard narrowing — the same clause class that burned an earlier sweep. A Brampton household whose disabled member has a developmental disability, autism, a mental-health disability or an episodic condition does NOT qualify, while Brampton's own Accessibility Support Discount WOULD accept them. **Two programmes of the same City, opposite definitions of disability.** ⚠ Must be phrased true in both windows: closed today, reopening ~October 2026. Refresh trigger October 2026.
+SOURCE_SECTION: 00_orchestrator_browser.md §5b
+
+### 14. Brampton recreation inclusion layer — Integrated Support, Multi-Sensory Room, Participant Profile
+KIND: program
+CATCHMENT: City of Brampton recreation participants
+DISABILITY_HOOK: "Our integrated program encourages participants who have a disability to take part in registered programs with additional support at a 2:1 ratio." Multi-sensory room: "Sensory needs are met with calming light features, sounds, and objects in our new, comfortable, and relaxing sensory space."
+AGES: none published
+COST: not published for the support; the multi-sensory room offers drop-ins and rentals
+ROUTE: complete the Inclusion and Integration Participant Profile; contact inclusionprograms@brampton.ca
+URLS: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx — LOADED-OK · https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Documents/Inclusion_Integration_Participant_Profile.pdf — linked · https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusive-Registered-and-Drop-in-Programs.aspx — not yet read
+CONTACT: inclusionprograms@brampton.ca
+CURRENCY_EVIDENCE: live section carrying a 2027–2031 Multi-Year Accessibility Plan consultation and an August 24 fall registration date
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Brampton STAFFS inclusion at 2:1 where Mississauga mostly asks the family to bring their own support person — a real service-level difference between two neighbouring cities that any answer must reflect. The Paul Palleschi multi-sensory room is Brampton's counterpart to Mississauga's Snoezelen pool and Caledon's CCRW Snoezelen room; all three exist and we carry none.
+SOURCE_SECTION: 00_orchestrator_browser.md §5c
+
+### 15. Outdoor maintenance subsidy for residents with low income — City of Mississauga
+KIND: program
+CATCHMENT: City of Mississauga; primary residence; owners AND renters
+DISABILITY_HOOK: "Are at least 65 years old, or have a disability… Receive benefits under the Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP) during the year you're claiming the subsidy"
+AGES: no floor or ceiling on the disability route
+COST: amount NOT PUBLISHED → phone ledger. Covers "yard work, tree and garden maintenance and snow removal" — year-round, not winter-only
+ROUTE: Outdoor Maintenance Subsidy Application Form + Payment receipt form → tax@mississauga.ca / Mississauga Taxes, 300 City Centre Drive Floor 11, L5B 3C1 / two Civic Centre drop boxes. Deadline "March 31 of the following year"
+URLS: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/ — LOADED-OK · https://www.mississauga.ca/services-and-programs/community-support-programs/ — LOADED-OK
+CONTACT: 311 / 905-615-4311 from outside the city / tax@mississauga.ca
+CURRENCY_EVIDENCE: current deadline and payment-timing rules published; 2026 claim window open to 2027-03-31
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚠ "the City will mail you the subsidy cheque… after June 15 of the year following the subsidy claim year" — the family pays out of pocket and waits up to ~18 months, which decides whether the programme is usable on an ODSP budget and is the fact the page buries last. ⚠ Household test is "someone over the age of 16… can perform outdoor maintenance", harsher than Caledon's under-65 able-bodied test. Renters qualify — the only one of the three that says so. Receipts must carry the provider's signature and the City may audit.
+SOURCE_SECTION: 00_orchestrator_browser.md §6a
+
+### 16. Tax rebate for residents with low income — City of Mississauga
+KIND: program
+CATCHMENT: City of Mississauga homeowners
+DISABILITY_HOOK: "you or your spouse… Are at least 65 years old, or have a disability; Qualify as having low income; Own and live in your own home for at least one year; Receive benefits under income-tested federal programs like the Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP)"
+AGES: no floor or ceiling on the disability route
+COST: amount NOT PUBLISHED → phone ledger
+ROUTE: annual application, "The deadline to apply is December 31 of each year. The City will not accept applications for previous years, as per the tax rebate by-law." → tax@mississauga.ca / Mississauga Taxes, 300 City Centre Drive Floor 11 / Civic Centre drop boxes
+URLS: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/ — LOADED-OK (browser)
+CONTACT: 311 / 905-615-4311 / tax@mississauga.ca
+CURRENCY_EVIDENCE: current by-law-backed deadline published; 2026 window open until 2026-12-31
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no — but see §9: this is Mississauga's delivery of the DEVOLVED regional programme, not a second rebate stacked on it
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚠ Co-ownership rule disqualifies a common family arrangement: "If you co-own a property with someone other than your spouse, both and/or all of you must be receiving GIS or ODSP benefits." A disabled adult who co-owns with a working sibling or parent is out. Hard December 31 bar with no retroactivity.
+SOURCE_SECTION: 00_orchestrator_browser.md §6b, §9
+
+### 17. `prog_peel_property_tax_rebate_pwd` — the regional row names a body that does not take the application
+KIND: correction
+CATCHMENT: Region of Peel → devolved to Mississauga, Brampton and Caledon
+DISABILITY_HOOK: Brampton's own page: "The City of Brampton offers a tax rebate on annual property taxes for low income seniors and low income persons with disabilities who own and occupy their own home… This program replaces the previous programs offered by the City and the Region of Peel."
+AGES: n/a
+COST: Caledon $1,050 · Brampton $590 for the 2026 tax year · Mississauga unpublished
+ROUTE: apply to your lower-tier municipality, never to the Region
+URLS: https://www.brampton.ca/EN/residents/Taxes-Assessment/taxation/Pages/tax-adjustments-rebates.aspx — LOADED-OK (finder 01) · https://www.peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes — LOADED-OK (finder 03) · https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/ — LOADED-OK
+CONTACT: Brampton Tax Office 905-874-2000 · Mississauga tax@mississauga.ca · Caledon 311 / 905-584-2272 x. 7750
+CURRENCY_EVIDENCE: Brampton's 2026 figure of $590.00 published with by-laws 057-2010 as amended by 254-2017 and 68-2022
+FINDER_CONFIDENCE: high — three independent sources (two finders and the orchestrator), from three different municipalities
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚑ This CORRECTS the orchestrator's own §6 reading. The programme DEVOLVED; it does not stack. Our single regional row therefore names a body a resident cannot apply to — a dead-end error, worse than the missed-opportunity error first described. Caledon pays nearly twice Brampton's rebate to substantially the same applicant, and that is invisible from the regional row.
+SOURCE_SECTION: 00_orchestrator_browser.md §9; 00_corrections_01_municipal.md §4b; 00_corrections_03_cmsm.md C5
+
+### 18. TransHelp Mandatory Support Person designation — Region of Peel
+KIND: program
+CATCHMENT: TransHelp passengers, Brampton, Caledon and Mississauga
+DISABILITY_HOOK: "If you are unable to travel on your own – some, or all of the time – you may be approved for travel with a support person… A support person travels for free, so your account will not be charged." Companion contrast: "If you are able to travel on your own, your account will be charged for each friend or family member travelling with you as a companion, up to 2."
+AGES: TransHelp eligibility applies; children 12 and under must be accompanied
+COST: free for the support person; companions are charged
+ROUTE: granted at eligibility assessment as a designation on the TransHelp account. "If you have a Mandatory Support Person designation on your file, you must always travel with a support person." / "If you are eligible to travel alone, you can request to remove the Mandatory Support Person designation on your file."
+URLS: https://www.peelregion.ca/transhelp/travelling/travelling-support-persons-companions-others — LOADED-OK (accordions expanded)
+CONTACT: TransHelp 905-791-1015
+CURRENCY_EVIDENCE: current TransHelp policy pages; Printable Passenger Guide dated 2026-06
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no — TransHelp is carried, this operational layer is not
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: A flag on the account, not a card. ⚠ It cuts both ways: it makes the support person free AND makes travelling alone impossible, and a passenger whose independence has improved must actively ask for it to be lifted — a sentence buried at the end of a collapsed accordion. Maximum combination of 2 people may travel with the passenger.
+SOURCE_SECTION: 00_orchestrator_browser.md §8a
+
+### 19. TransHelp Taxi Voucher Program — Region of Peel
+KIND: program
+CATCHMENT: TransHelp passengers in Peel; participating vendors published for Mississauga and Brampton only
+DISABILITY_HOOK: "As a TransHelp passenger, you are eligible to use taxi vouchers." / "only TransHelp passengers can use taxi vouchers. Your TransHelp account must be in good standing" — the hook is inherited from TransHelp eligibility
+AGES: TransHelp eligibility applies
+COST: "You purchase a $40 book of taxi vouchers for only $25" — a 37.5% discount, "a maximum of 5 books per month", i.e. up to $200 of travel for $125/month
+ROUTE: "You need a Client ID to buy taxi vouchers and a Taxi Voucher ID to use it. Call 905-791-1015 to get a Taxi Voucher ID." Pay by VISA/Mastercard by phone or in person; "Payments cannot be made through online banking"; delivered by mail; must be bought in advance; non-refundable and non-transferable. Show the Taxi Voucher ID plus government photo ID (passport, Citizenship card, Ontario driver's licence, OHIP card, Ontario Photo Card) every time.
+URLS: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers — LOADED-OK (browser)
+CONTACT: 905-791-1015. In-person: Service Peel – 10 Peel Centre Drive Suite B, Brampton (Mon–Fri 8:30–4:30) · Service Peel – 7120 Hurontario St., Mississauga (Mon–Fri 8:30–4:30) · Peel Museum and Art Gallery – 9 Wellington St. East, Brampton
+CURRENCY_EVIDENCE: current vendor list with phone numbers; braille version described as newly offered
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A distinct, quantified transport subsidy attached to TransHelp, absent from our 10 carried programmes, and the mechanism that covers same-day and after-hours travel TransHelp booking cannot. Vouchers in $1/$2/$5, combinable with cash. "All participating taxi vendors have accessible vehicles." Braille version available on request. ⚠ No Caledon vendor is listed — flagged, not asserted. The OHIP-card ID route matters: it is the one most of our population holds.
+SOURCE_SECTION: 00_orchestrator_browser.md §8b
+
+### 20. Peel Renovates — NOT FINDABLE AS A LIVE PROGRAM
+KIND: correction
+CATCHMENT: Region of Peel
+DISABILITY_HOOK: n/a — the carried row asserts a live application route that cannot be substantiated
+AGES: n/a
+COST: n/a
+ROUTE: none findable
+URLS: https://www.peelregion.ca/peelrenovates — 301 → http://peelregion.ca/peelrenovates — 404 · https://www.peelregion.ca/housing-social-support/help-housing — LOADED-OK, enumerates every housing route with no repair programme · Wayback CDX shows the path as a 301 vanity redirect in 2016, 2024-05-14 and 2025-08-20 — no 200 in the record
+CONTACT: 905-793-9200 / 905-791-7800
+CURRENCY_EVIDENCE: `"Ontario Renovates"` returns ZERO results site-wide via the CORRECT `search_api_fulltext` parameter, on a search demonstrably working (`renovates` → 23, `"home repair"` → 41)
+FINDER_CONFIDENCE: high that it is not findable; deliberately NOT asserting that it ended
+SUGGESTED_DISPOSITION: PHONE
+RATIONALE: Four legs: 301→404; absent from a complete 3,349-URL sitemap and the A–Z (finder 03); zero site-wide hits for "Ontario Renovates"; and the Region's own current housing index names no repair, renovation or accessibility-modification programme. Per the runbook a 404 after a relaunch means "moved" until proven otherwise, so this ships as "not findable", not "ended". The row must not assert a live application route or point at `peelregion.ca/peelrenovates`. ⚠ Third data point on a cross-jurisdiction asymmetry: Halton and Hamilton still run Ontario Renovates, Toronto's ended, Peel's cannot be found.
+SOURCE_SECTION: 00_orchestrator_browser.md §11; 00_corrections_03_cmsm.md C1
+
+### 21. Respite care (overnight) — Region of Peel
+KIND: program
+CATCHMENT: Region of Peel; 8 beds at the Seniors Health and Wellness Village at Peel Manor, Brampton; 1 bed at the Vera M. Davis Centre, Caledon
+DISABILITY_HOOK: "Respite care is appropriate for adults who are frail, living with dementia, a disability, chronic illness, or other conditions. They are required to be 18 years or older and have a valid Ontario health card."
+AGES: 18+, no upper bound
+COST: "a daily fee of $82.04 for short-term respite. A subsidized fee based on income may be available for those who qualify."
+ROUTE: "Contact the Integrated Care Coordinator at 905-791-6905 ext. 7663 or by email." Bookings accepted on 10 days' notice or less, 6–8 weeks preferred. Peel Manor: minimum 7-day, maximum 2-week stay; first stay for new clients limited to 2 nights. Davis Centre: minimum 13 nights, reserved for in-person Adult Day Services clients.
+URLS: https://www.peelregion.ca/services/respite-care — LOADED-OK (browser, accordions expanded)
+CONTACT: 905-791-6905 ext. 7663
+CURRENCY_EVIDENCE: current published fee; "Fees are reviewed and updated annually"; live booking guidance
+FINDER_CONFIDENCE: high — found independently by the orchestrator and by finder 03 (its extract record 2)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Filed under Long Term Care, which is why every disability-shaped crawl missed it, and named for seniors while its own eligibility names disability with no upper age. **Nine beds for 1.5 million people.** ⚠ The 2-night first-stay rule is the opposite of what the 7-day minimum implies and a family reading only the minimum would think a trial impossible. Carry the Region's own framing: "Respite care is not only for crisis situations… It is designed to prevent crisis, not respond to one."
+SOURCE_SECTION: 00_orchestrator_browser.md §12a
+
+### 22. Adult Day Services — Region of Peel
+KIND: program
+CATCHMENT: all 5 Peel Long Term Care centres — Peel Manor and Tall Pines (Brampton), Davis Centre (Bolton), Sheridan Villa and Malton Village (Mississauga)
+DISABILITY_HOOK: "Adult Day Services is for adults who are frail, living with dementia, have a disability, chronic illness, or other condition."
+AGES: no floor or ceiling published
+COST: "$27.35 per day. You may be able to apply for a subsidy to help with the cost."
+ROUTE: "Call your local Ontario Health atHome to complete the application process. Mississauga Halton — Call 310-2222 or 1-877-336-9090. Central West — Call 310-2222 or 1-888-733-1177."
+URLS: https://www.peelregion.ca/services/adult-day-services — LOADED-OK (browser)
+CONTACT: named coordinators — Bhawan Sandhu 437-224-8759 (Peel Manor) · Mabel Oppong-Agyei 437-236-5843 (Tall Pines, Davis Centre) · Kelsey Schiller 437-224-8932 (Sheridan Villa, Malton Village) · Micaela Mennaman 905-791-7800 ext. 1125 (virtual only)
+CURRENCY_EVIDENCE: current published fee reviewed annually; named staff with direct numbers
+FINDER_CONFIDENCE: DISPUTED — the public eligibility prose (mine) says in-scope; finder 05's council report (Health System Integration Committee 2025-10-02, DocumentId=41361) frames it as a seniors service with LTC co-location and seniors referral pathways
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: ⚑ DOWNGRADED BY THE ORCHESTRATOR FROM SHIP. Two of this project's own rules collide: "eligibility prose, not the title, is the filter" says IN SCOPE (disability named, no age published), while "a staff report states a programme's rules more precisely than its public page" says SENIORS. They answer different questions — the prose says who is not excluded, the report says who is actually served (405 individuals in 2024, waitlist >600 as of April 2025). Resolution is a phone call, not more reading; ledger line added. Includes "Personal care services · Thrive program for clients living with dementia · Physiotherapy · Foot care · Hair salon and barber services · Bathing · Dental and eye care" — a day programme that includes dental and eye care is a benefit route in its own right. A separate Virtual Adult Day Services stream exists and was not read.
+SOURCE_SECTION: 00_orchestrator_browser.md §12b
+
+### 23. Bathing assistance program — Region of Peel
+KIND: program
+CATCHMENT: Sheridan Villa, 2460 Truscott Dr., Mississauga
+DISABILITY_HOOK: "Adults who are having trouble with at-home facilities are eligible. This could include seniors, people with disabilities or individuals recovering from an illness, accident, or surgical procedure."
+AGES: adults; no ceiling published
+COST: "$10.56 for a one-hour appointment. You may be able to apply for a subsidy to help with the cost."
+ROUTE: "Contact Kelsey Schiller at 437-224-8932… Appointments need to be made at least 24-hours in advance."
+URLS: https://www.peelregion.ca/services/bathing-assistance-program — LOADED-OK (browser)
+CONTACT: 437-224-8932
+CURRENCY_EVIDENCE: current published fee reviewed annually
+FINDER_CONFIDENCE: high — found independently by the orchestrator and by finder 03 (its extract record 4)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The one concrete answer in Peel to a caregiver who physically cannot bathe the person they care for — the Region's own words: "supports caregivers who can't help their loved ones to bathe at home because of their own physical or health limitations, their loved ones physical limitations, or inadequate bathroom facilities." Also provides hair washing, nail care, shaving, minor wound dressing changes, weight monitoring and referral. ⚠ "You will need to arrange your own transportation" is the binding constraint for this population and must travel with the row (route: TransHelp, or the Taxi Voucher Program). Partial cover for `homemaking_support` — flag, do not conflate.
+SOURCE_SECTION: 00_orchestrator_browser.md §12c
+
+### 24. Peel Respite Services (CDRCP) — the respite registry
+KIND: administrator
+CATCHMENT: Region of Peel
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the directory record carries the contact and operating facts; the eligibility statement is on infopeel.ca/respite and was not read on this pass
+AGES: not read
+COST: not read
+ROUTE: Respite Facilitator, peelrespiteservices@cdrcp.com, https://infopeel.ca/respite/
+URLS: https://snipeel.ca/record/CDR0095 — LOADED-OK (browser) · https://infopeel.ca/respite/ — not fetched on this pass
+CONTACT: 905-890-9432 · TTY 905-890-8089 · toll-free 1-888-836-5550 · peelrespiteservices@cdrcp.com · 75 Watline Ave Unit 103, Mississauga ON L4Z 3E5; directory field "Accessibility: Fully Accessible"
+CURRENCY_EVIDENCE: directory record "Last Full Update: 07 Apr 2025" — maintained AFTER the respiteservices.com wind-down of 2025-04-01
+FINDER_CONFIDENCE: high — found independently by the orchestrator and by finder 04 (its extract record 17)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ★ Settles `respite_provider` and INVERTS Toronto's verified absence. A staffed registry with a named facilitator role, a TTY line and a toll-free number is not a leftover page. Peel also has 25 records in snipeel.ca's Respite node and nine municipally-run overnight beds. "There is no respite registry for your area" is Toronto's answer and is wrong for Peel. ⚠ Needs the eligibility prose from infopeel.ca/respite before it ships — hence NO-ELIGIBILITY-PROSE. ⚠ 75 Watline Ave Unit 103 also hosts The Indigenous Network; finder 04's C5 flags a possible directory conflation — it is a multi-tenant building, so confirm rather than "fix".
+SOURCE_SECTION: 00_orchestrator_browser.md §15
