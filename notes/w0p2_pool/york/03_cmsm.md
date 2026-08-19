@@ -32,6 +32,55 @@ Source surface: york.ca (Regional Municipality of York, the CMSM). Written incre
 - **Modality + provenance:** york.ca sitemap enumeration → `/health/dental` parent → its "Information for Dental and Other Health Professionals" child. **Found on the PROFESSIONALS page, not on any client-facing page** — this is exactly the Hamilton-pilot pattern (the program is filed where a family would never look).
 - **New?** YES. Not in the York inventory. Settles a slice of both `public_health_dental` and `discretionary_health_benefits`.
 
+#### DEPTH — the operational layer, from the Region's own handbook (PDF extracted locally)
+**Source:** `https://www.york.ca/media/83246/download?attachment` → HTTP **200**, `content-type: application/pdf`,
+`content-disposition: filename=**CHS-SS-SD-York-Region-Dental-Handbook-December-2025.pdf**`,
+HTTP header `last-modified: **Wed, 03 Dec 2025 14:02:42 GMT**`, 15 pages, extracted with `pypdf`.
+Title page: *"YORK REGION ONTARIO WORKS ADULT DENTAL PROGRAM HANDBOOK — December 2025"*.
+**This is the strongest currency evidence on this finder: a December 2025 policy document.**
+
+- **Who is covered, verbatim:** *"The York Region Ontario Works (OW) Adult Dental Program provides dental
+  benefits for the following clients: • Ontario Works adult participants (18 and over) • Ontario Disability
+  Support Program (ODSP) dependent adults (18 and over) • Eligible non-Social Assistance recipients (Non-SARS)"*
+- **The open door repeated in the policy document:** *"Low-income residents not receiving social assistance who
+  are ineligible or waiting to be deemed eligible for CDCP may apply for coverage through the York Region
+  Ontario Works Adult Dental Program."*
+- **DENTURE coverage is WIDER than dental coverage** — it reaches children and spouses:
+  *"The York Region Ontario Works Adult Dental Program provides denture treatment for the following clients:
+  • OW adults (18 and over) and dependent children • ODSP recipients (including spouse, dependent adults (18
+  and over) and dependent children) • Eligible Non-SARS and dependent children"* and
+  *"Denture treatment for OW and ODSP dependent children and non-SARS children may not [be] covered by Healthy
+  Smiles Ontario (HSO). Requests for dentures for children may be considered through York Region's OW Adult
+  Dental Program."* ⚠ **So an ODSP family's CHILD who needs dentures has a York route that HSO does not give
+  them.** That is a real, findable-nowhere-else answer.
+- **Item-level caps and limits, verbatim:**
+  - *"Laboratory fees may be claimed for dentures provided to eligible clients to a maximum allowable fee of
+    **$250.00 per new denture** for both in-house and commercial laboratory costs combined."*
+  - *"Maximum fee for denture repairs, relines, and rebase is **$150.00**"* · *"Maximum fee for denture polishing is **$30.00**"*
+  - *"The replacement of dentures is authorized through this program **once every five years**, if required."*
+    *"York Region Ontario Works will not reimburse for dentures replaced within the five-year period without prior approval."*
+  - *"Cast partial dentures are not specifically covered by York Region … may only bill at the cost of acrylic partials."*
+  - **Exclusions (Appendix 1):** *"Polishing (11107) is not covered"* · *"**Anaesthesia services (General
+    Anaesthetics, Deep Sedation or IV Sedation) … are not covered**"* · *"Only four units of scaling are covered"* ·
+    plastic resin in permanent molars/premolars paid only at the cost of silver amalgams · posterior endodontic
+    treatment approved only for anterior and premolar teeth.
+    ⚠ **The anaesthesia exclusion is disability-material** — adults with developmental disability or severe anxiety
+    who can only be treated under GA are NOT covered by this program for the anaesthesia. A caregiver needs to know that.
+  - *"Reline or repair of a denture which had been provided through the York Region OW Program **does not require
+    prior approval**."*
+- **Deadline that will burn a family, verbatim:** *"Prior to starting treatment, the dental office must receive the
+  client's approval letter from York Region. Please note **treatment must begin within 60 days of the date of the
+  approval letter**."*
+- **The route for the two disability-relevant classes, verbatim:** *"ODSP Dependent Adults and Non-SARS clients
+  require an approval letter to obtain dental services. Clients can request services through their ODSP caseworker
+  or call York Region Access York (1-877-464-9675) and an approval letter will be sent to the dental office once
+  authorized."* · Non-SARS: *"Non-SARS are required to contact York Region Access York at 1-877-464-9675 to arrange
+  for an appointment to determine eligibility prior to receiving denture treatment."*
+- **Fee source, verbatim:** *"Dental services are allowed for eligible OW, ODSP adults and Non-SARS according to the
+  MCCSS Schedule of Dental Services and Fees and the MCCSS Schedule of Dental Hygienist Services and Fees unless
+  listed as one of the services not covered under the York Region Ontario Works program."*
+- **Client-facing short URL published in the handbook:** `york.ca/dental`.
+
 ---
 
 ### York Region Public Health Dental Clinics (children 0–17)

@@ -328,3 +328,95 @@ The francophone claim is refuted, but **the agency itself is a genuine find** an
 - **New?** NOT in the York inventory.
 - **Proposed disposition:** SHIP as a `service_provider` local resource for York; the fee-for-service
   terms → NEEDS-VERIFICATION (and probably the phone ledger).
+
+---
+
+## B9. ⭐ THE INDIGENOUS AXIS — Chippewas of Georgina Island First Nation is INSIDE York Region and delivers its own Ontario Works
+
+Indigenous-specific services were one of four categories the Toronto sweep measured at **zero
+coverage**. York has an unambiguous, in-boundary case and Antonio carries nothing for it.
+
+### The structural fact that changes how York must be answered
+**Georgina Island is a reserve inside the Town of Georgina, and its Ontario Works is administered by
+the First Nation, not by York Region's CMSM.** From the Nation's own Social Services page:
+
+| Role | Person | Contact |
+|---|---|---|
+| **Ontario Works Administrator** | Amanda McCue | **(705) 437-1581** · fax (705) 437-4597 · `amanda.mccue@georginaisland.com` |
+| Band Representative / Family Support | Julie Virgoe | (905) 955-9568 |
+| Band Representative | Meghan Milson | (705) 930-4622 |
+| Child and Family Service Program Manager | Shannon Crate | (905) 960-9133 |
+| Prevention Program Coordinator | Sydney Erwood | `sydney.erwood@georginaisland.com` |
+
+**Why this is load-bearing for us, and not just colour:** the inventory's Standing facts record that
+the **MCCSS ODSP Employment Supports directives are scoped to First Nations delivery sites ONLY**
+(everyone else routes to Employment Ontario). That settled fact was written as a *closing* of a
+question in Toronto. **In York it re-opens as a live one**, because York contains a First Nation with
+its own OW administration. A York answer that says "social assistance in York Region is administered
+by York Region Community and Health Services" is wrong for Georgina Island residents. ⚠ **Handed to
+the critic and to the row build as a scope question, not asserted as a row:** whether Georgina Island
+is itself an ODSP-ES delivery site is NOT established here and must not be assumed from the general rule.
+
+- **URL:** `https://georginaisland.com/cgifn-services/health-wellness/social-services` — **LOADED-OK**
+  (browser). Site link graph enumerated from the DOM, so the service list below is complete, not a sample.
+- **Services published, quoted:**
+  - *Band Representative* — *"The role of the First Nation Band Representative is to act on behalf of
+    our children and our community with regards to child welfare matters… The Band Representative is
+    the point of contact that any Child and Family Well-Being Agency within Canada must notify with
+    concerns or involvement with any Georgina Island community member."*
+  - *Family Support* — *"works directly with children, youth, parents, families, and community…
+    home visits, one-on-one work, group work, community programs, workshops, advocacy, or connecting
+    community members with additional resources."*
+  - *Prevention Program* — *"provides children, youth, and adults with community based programs to
+    enhance the physical, emotional, mental, and spiritual well-being of our community members."*
+- **Currency evidence:** the page carries the 2022 Devon Freeman inquest verdict and its 75 jury
+  recommendations; the site's news index runs to **2026-08-18**.
+
+### Biindigen Wellness Centre (Chippewas of Georgina Island First Nation)
+- **URL:** `https://georginaisland.com/cgifn-services/health-wellness/biindigen-wellness-centre` — **LOADED-OK**.
+- **What it is, quoted:** *"a welcoming space where community members can access a range of programs
+  and services to help navigate and bridge the gaps between health, wellness, healing and recovery…
+  delivered through a holistic and cultural approach."*
+- **Currency evidence, quoted:** *"The Biindigen Wellness Centre opened in 2024 with the support of
+  many community members as well as external funding. The building is open daily."*
+- **Address:** Root Road (beside the Health Centre), Sutton West, Ontario L0E 1R0 ·
+  **(905) 657-6510** · fax (705) 481-2237 · `biindigenwellnesscenter@georginaisland.com`.
+- **Staff roster as published** — three of these are directly relevant to us:
+  Program Manager / **Mental Health and Addictions Worker** (Pamela Johnston) · Community Wellness
+  Worker (Tammy Charles) · **Nurse Practitioner** Connie Foster *"(Specializes in addiction/mental
+  wellness, virtual and in-person)"* · **Mental Wellness Nurse** Rebecca Bozzer (two days a week) ·
+  Traditional Knowledge/Healer Robert Keshane (twice a month) · Truth and Reconciliation Engagement
+  Support · **HBHC — Healthy Babies, Healthy Children Worker (Leanne Charles)** · Resource
+  Administrative Peer Support Worker · Circle of Care Worker · nutrition support.
+- ⚠ **The HBHC worker is a direct hit on finder 04's assignment**: Healthy Babies Healthy Children is
+  delivered ON-RESERVE by the Nation's own worker, not only by York Region Public Health.
+- **Disability hook — state it honestly:** the Centre's published prose is health-and-wellness
+  framing, and **it does not name disability**. The in-population hooks that ARE stated are mental
+  health and addictions (which clears our bar only at the functional-impairment level our own model
+  requires) and HBHC (a developmental-screening pathway). **Disposition: NEEDS-VERIFICATION, not
+  SHIP.** The OW Administrator contact is the high-confidence part.
+
+### York Region Community Paramedicine Program — expanded to Georgina Island (June 2025)
+- **URL:** `https://www.york.ca/newsroom/media-release/york-region-strengthening-health-care-support-chippewas-georgina-island`
+  — **LOADED-OK**, dated **October 29, 2025**. ⚠ The page banner reads *"You are viewing archived
+  content"* — cite it as a dated release, not as a current service page.
+- **Quoted:** *"In June 2025, York Region's Community Paramedicine Program expanded services to
+  Georgina Island First Nation."* The program *"operates a weekly, community-based clinic that supports
+  residents in managing chronic health conditions and works to establish referral pathways to community
+  health care providers"* and *"provid[es] clinical support to patients in their homes, long-term care
+  homes and community-based clinics, transitional housing locations and underserved rural areas."*
+- **A catchment barrier worth carrying in prose, quoted:** *"The island is serviced by a ferry that
+  operates from 6:30 a.m. to 11:30 p.m… In the winter, the ferry often cannot operate due to ice
+  buildup on Lake Simcoe, further restricting travel options and limiting access to health care and
+  emergency services."* Population *"231 year-round residents. The population triples during the
+  summer months."* **Any answer that hands a Georgina Island family an appointment on the mainland
+  without naming the ferry is not a usable answer.**
+- **Named local contact:** Connie Foster, Health and Wellness Director / Nurse Practitioner Lead,
+  Chippewas of Georgina Island First Nation (same person on the Biindigen roster — two independent
+  sources agree).
+- ⚠ **Future-dated, phrased to stay true in both windows:** as of that release York Region *"submitted
+  a funding proposal to Ontario Health"* for an ambulance, on-island staffing, ice-water rescue
+  equipment and satellite technology — **proposed, not approved**. Do not write it as delivered.
+- **York Region Community Paramedicine is itself not in the inventory.** Handed to finder 03 as a
+  regional-tier candidate; its disability hook is chronic-condition management, which needs the
+  eligibility prose read before it can ship.
