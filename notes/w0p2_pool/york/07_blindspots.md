@@ -240,3 +240,221 @@ brief prizes, and it is a live failure moment for a York family today.**
   cell on this.** → carried as ABSENCE-PROVISIONAL.
 
 ---
+
+# AXIS 2 — HOME-DELIVERED MEALS WITH DISABILITY ELIGIBILITY PROSE
+
+## ⚠ THE HAMILTON FINDING REPLICATES IN YORK, EXACTLY, AND FOR THE SAME REASON
+
+A grep of the **entire** York finder pool (`notes/w0p2_pool/york/`) for
+`meals on wheels|meal delivery|home-delivered meal|congregate din|frozen meal` returns
+**ZERO matches**. Nobody on this sweep looked.
+
+**And the reason the trap works is now demonstrated on the page, not assumed:**
+**CHATS's own website never mentions disability.** Its `/getting-started/` page says its mission is
+*"to advocate for and deliver high-quality person-centred home and community services to **older
+adults and their caregivers**"*; its Meals on Wheels page publishes **no eligibility section at
+all**. The organisation is literally named *"Community and Home Assistance to **Seniors**."*
+**The disability eligibility exists only in the Ontario Health atHome registry record** — which is
+maintained by the funder, not by the operator. **A finder who reads the operator's own site
+concludes "seniors service" and is wrong.** That is the title-vs-eligibility trap in its purest form.
+
+**Method used (per the brief's taxonomy rule, not keyword search):** `centralhealthline.ca` is
+Ontario Health atHome's own directory and it publishes an explicit **"Eligibility / Target
+Population"** field per service. It has a **region filter as a query parameter**
+(`&region=YorkRegion`) and a browsable taxonomy under *Home Health and Community Supports*
+(`listCategories.aspx?id=10012`, 70 service categories enumerated). I drove **`Meal Delivery
+Services` (id 10107)** and **`Congregate Dining` (id 10887)** with `region=YorkRegion`. **These are
+taxonomy enumerations, not keyword searches, and neither returned a round number** (6 and 1
+respectively) — so **no cap was hit**.
+
+---
+
+## ⭐⭐ SHIP — CHATS Meals on Wheels (Community and Home Assistance to Seniors)
+
+- **What it is:** weekly frozen-meal delivery to the home across all of York Region, with a
+  doorstep security check, ordered as needed.
+- **Who runs it:** CHATS — Community and Home Assistance to Seniors. Charity / Ontario Health
+  atHome-funded community support service agency.
+- **Catchment, in the source's own words:** *"Area Served: **York Region and South Simcoe**"*
+  (centralhealthline record 142456). ⚠ Note this is the **same cross-CMSM catchment shape** the
+  orchestrator recorded for YSSN Streamlined Access (B5) — York Region **plus South Simcoe**. A
+  second independent body drawing the same non-standard boundary is worth carrying.
+- **⭐ DISABILITY HOOK — the eligibility prose, quoted VERBATIM:**
+  > **"Eligibility / Target Population: Older adults 55 years and older **and adults with
+  > disabilities**"**
+  **This is the sentence every finder walked past in Hamilton.** It is a disjunction: *55+* **OR**
+  *adults with disabilities*. Read literally there is **no age floor on the disability limb**.
+- **Ages:** 55+ on the seniors limb; **no age stated on the disability limb** — this is exactly the
+  point on which the record must be confirmed by phone before it is written as "any adult".
+- **Cost / value, quoted:** *"**$7.10 per entree, $3.50 each for soup, snack or dessert** ·
+  **Subsidies may be available based on a fee assessment and availability of funds**"*.
+  From CHATS's own page: *"Order as needed. No subscription required. **Free Delivery.** More than
+  100 frozen entrees, soups, and desserts. Special dietary menu items are available, ie: diabetic,
+  low fat, low salt, vegetarian, pureed, minced, **halal**."*
+  ⚠ **The subsidy has NO published criteria** — "based on a fee assessment and availability of
+  funds" is the whole of it. → phone ledger.
+- **Named limitations, quoted (the operational layer, and it decides real cases):**
+  > *"must be at home to receive meals on delivery day"* · *"upon delivery, the volunteer's route
+  > sheet must be signed or initialed"* · *"clients must have access to a **working freezer** for
+  > safe food storage"* · *"must be able to collect deliveries from the exterior doorway; clients in
+  > need of assistance will notify the office and alternate arrangements made for delivery"* ·
+  > *"CHATS cannot guarantee availability of meals in an emergency… same-day delivery cannot be
+  > guaranteed"*.
+  **A working freezer and the ability to reach an exterior door are hard functional gates** that a
+  caregiver needs to know before applying.
+- **How to apply:** *"Call * pre-registration required"*. CHATS's own page: complete the Client
+  Registration Form → *"a service coordinator will contact you to complete the process. **You must
+  speak to a service coordinator to proceed with registration.** Applicable fees will be quoted
+  during client registration process."* Ordering: MOW order form, `mealsonwheels@chats.on.ca`, or
+  voicemail **905-713-3373 ext 7021**. ⏰ *"Orders placed by 12:00 noon Monday will be delivered
+  Tuesday or Wednesday of **the following week**. Orders received after 12:00 noon Monday will be
+  delivered **2 weeks** following"* — a two-week lead time is a real fact for a family in crisis.
+- **URLs:**
+  - `https://www.centralhealthline.ca/displayService.aspx?id=142456` — **LOADED-OK** (the record
+    carrying the disability eligibility)
+  - `https://www.centralhealthline.ca/listServices.aspx?id=10107&region=YorkRegion` — **LOADED-OK**
+    (the taxonomy enumeration)
+  - `https://chats.on.ca/in-home-services/meals-on-wheels/` — **LOADED-OK**
+  - `https://chats.on.ca/getting-started/` — **LOADED-OK**
+  - `https://www.chats.on.ca/` — **LOADED-OK** (301→`chats.on.ca`)
+  - `https://www.chats.on.ca/sitemap_index.xml` — **301, no sitemap served**
+- **Contact:** **905-713-6596** · toll-free **1-877-452-4287** · fax 905-713-1705 ·
+  `seniorshelp@chats.on.ca` · **240 Edward St, Suite 1, Aurora, ON L4G 3S9** · Mon–Fri 8:30am–4:30pm.
+  ⚠ **240 Edward St, Aurora is the SAME BUILDING as YSSN** (Unit 3 — see orchestrator B3/B5). Two
+  major York agencies at one address; worth noting for a caregiver making one trip.
+- **Currency evidence:** centralhealthline record *"last completely updated on **April 6, 2026**"*;
+  CHATS org record updated **April 14, 2026**; live order forms and a current fee schedule on the
+  operator's own site.
+- **⚠ SOURCE CONFLICT, stated honestly:** the **funder's registry** says *"and adults with
+  disabilities"*; the **operator's own site** says only *"older adults and their caregivers"* and
+  publishes no eligibility on the MOW page. The registry is the more authoritative and the more
+  recent, but **the under-65 door is not confirmed by CHATS itself**.
+- **Confidence:** **HIGH** that the program exists, its catchment, fees, route and contact.
+  **MEDIUM** on the under-65 disability door (one source, contradicted by the operator's silence).
+- **New?** **NOT in the York inventory.** Finder 02 saw CHATS (21 York records) and dispositioned
+  the agency *"mostly out of scope"* as a seniors body, flagging only its **Vaughan Adult Day
+  Program**. **Meals on Wheels was not among the records it surfaced.**
+- **Proposed disposition: SHIP, with the under-65 limb → PHONE.**
+
+---
+
+## ⭐⭐ SHIP — Langar Seva Meal and Support Services — **free, no age gate at all, and it serves Markham, Unionville and Woodbridge**
+
+**The strongest find on this axis.** Its eligibility names a health gate and **no age whatsoever** —
+so it is unambiguously in the 0–65 band, unlike every other operator here.
+
+- **What it is:** a volunteer-run programme delivering **five hot North-Indian vegetarian meals once
+  a week** to people who cannot cook, plus friendly visiting, telephone reassurance and grocery
+  delivery.
+- **Who runs it:** Langar Seva (charity / volunteer-based; `langarseva.ca`).
+- **Catchment, in the source's own words:** *"Area Served: Brampton, Mississauga, Oakville, North
+  York, Toronto, Etobicoke, Scarborough, Woodbridge, **Markham**, **Union Ville**"*.
+  ⇒ **Woodbridge = Vaughan; Markham and Unionville = Markham.** In scope for York under the brief's
+  "serving it from outside it" rule — **say so explicitly: this is a GTA body whose named catchment
+  reaches into two York municipalities and no further.**
+- **⭐ DISABILITY / HEALTH HOOK — quoted VERBATIM, and note there is NO age criterion:**
+  > *"Services are available to **all individuals** who are: • **unable to cook due to a serious
+  > health issue** and • are living at home • **have no support from family**, and • are able to
+  > direct their own dietary needs"*
+  The four conditions are conjunctive. *"Unable to cook due to a serious health issue"* is a
+  functional-impairment gate; *"have no support from family"* is a **hard exclusion that will
+  disqualify most of the caregiving families Antonio serves** — carry it, do not soften it.
+- **Ages:** **none published.** No floor, no ceiling.
+- **Cost: "Fees: Free."**
+- **How to apply, quoted:** *"To refer a client, use the online client application form available at
+  www.langarseva.ca/index.html **A referral from a registered health practitioner is required**; our
+  staff will also conduct a final assessment"*. ⚠ **Practitioner referral required — not
+  self-referral.**
+- **Also delivers:** *"Friendly visits"*, *"Telephone reassurance"*, *"Grocery Services: delivery of
+  groceries"* — a small multi-service package, all free.
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=166572` — **LOADED-OK**.
+  ⚠ `https://langarseva.ca/` — **NOT LOADED BY ME** (cited by the record only). → verify.
+- **Contact:** ⚠ **NOT CAPTURED** — the record's phone block was not extracted in my pass. → the
+  verifier must pull it from the same record.
+- **Currency evidence:** record *"last completely updated on **June 30, 2026**"* — the freshest
+  meal record in the York set.
+- **Confidence:** **MEDIUM-HIGH.** Eligibility, catchment, cost, route and currency are all from the
+  funder's registry; the org's own domain and its phone are unverified.
+- **New?** **NOT in the inventory and in no York finder file.**
+- **Proposed disposition: SHIP** (contact + own-domain verification first → NEEDS-VERIFICATION on
+  those two fields only).
+
+---
+
+## SHIP-WITH-CAVEAT — Circle of Care, Meals on Wheels and Kosher Meals on Wheels
+
+- **What it is:** weekly frozen meal delivery, Kosher and kosher-style, with medical/therapeutic diets.
+- **Who runs it:** Circle of Care (Sinai Health) — charity. President & CEO **Carey Lucki**.
+- **Catchment, quoted:** *"Area Served: **King City**, Toronto downtown and North York, **Aurora,
+  Newmarket, Richmond Hill, and Vaughan**"* — **five York municipalities named** (King, Aurora,
+  Newmarket, Richmond Hill, Vaughan). Not Markham, not Georgina, not East Gwillimbury, not
+  Whitchurch-Stouffville.
+- **⭐ DISABILITY HOOK — quoted VERBATIM, and note it is CONJUNCTIVE:**
+  > *"Clients must meet **all** of the following conditions: **be 55 or older with nutritional
+  > concerns; have a physical, emotional, cognitive, or developmental disability; have difficulty
+  > shopping/cooking for themselves**"*
+  **Disability is named explicitly and is REQUIRED, not optional** — this is not a seniors service
+  that tolerates disability, it is a service that *requires* it. But the **55+ floor is also
+  required**, so the in-scope window for Antonio's 0–65 population is **55–65 only**.
+- **Ages:** **55+** (hard floor, conjunctive).
+- **Cost:** *"**Call Circle of Care for list of pricing**"* — ⚠ **no published price.** → phone.
+- **What is offered, quoted:** *"frozen entrées · soup packs (3 frozen soups) · egg and tuna
+  sandwiches · Kosher and Kosher-style options available · Ensure meals replacement offered ·
+  special diets available * lactose-restricted, gluten-free, dairy-free, **renal**, minced and
+  pureed"*. Kosher meals *"prepared in certified Kosher kitchens under the Kashruth Council of
+  Canada (COR)"*; the non-Kosher line is *"'kosher-style' and do not include pork or shellfish, and
+  do not contain both meat and milk together."*
+- **How to apply:** *"Call * pre-registration required"*.
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=142441` — **LOADED-OK** ·
+  `www.circleofcare.com/meals-on-wheels` — cited by the record, **not loaded by me**.
+- **Contact:** **416-635-2860** · fax 416-635-1692 · `info@circleofcare.com` · 4211 Yonge St, Suite
+  401, Toronto, ON M2P 2A9. Admin Mon–Fri 8:30am–4:30pm; **delivery Tue–Fri 9am–4pm only**.
+- **Currency evidence:** record *"last completely updated on **May 7, 2026**"*.
+- **Confidence:** **HIGH** on eligibility and catchment; **not established** on price.
+- **New?** NOT in the inventory; not in any York finder file.
+- **Proposed disposition: SHIP** for the 55–65 band, with the **55+ floor stated plainly** so an
+  answer never sends a 40-year-old there. Price → PHONE.
+
+---
+
+## OUT-OF-SCOPE — recorded with the excluding quote so the next sweep does not re-litigate
+
+| Operator | York coverage claimed | The EXCLUDING quote, verbatim | URL |
+|---|---|---|---|
+| **Bernard Betel Centre for Creative Living — Meals on Wheels** | *"Toronto (North York) and York Region"* | **"Eligibility / Target Population: Older adults"** — no disability limb, no age floor given, seniors framing only. $14 per meal. Service area described as *"from Centre St to Wilson Ave, and from Dufferin St to Yonge St"* — **that corridor is in North York, not York Region**, so the "York Region" claim in the Area Served field is not supported by the record's own geographic description. | `centralhealthline.ca/displayService.aspx?id=142408` — LOADED-OK (updated **September 10, 2025**) |
+| **Heart to Home Meals — York Region, Bradford, Caledon and Orangeville** | *"…and York Region"* | **NO ELIGIBILITY FIELD AT ALL** — the record publishes none. *"Fees: $40 minimum order * Free delivery"*, *"Application: Order online or by phone"*. This is a **commercial frozen-meal retailer**, which the brief puts OUT of scope ("private businesses"). Worth one line in routing knowledge — it delivers to all nine municipalities with no eligibility gate and no referral — **but it is not a row.** | `centralhealthline.ca/displayService.aspx?id=225151` — LOADED-OK (updated **January 27, 2026**) |
+| **Muslim Welfare Canada — Halal Meals on Wheels** | filed under Meal Delivery in the York Region result set | **"Area Served: Toronto (Malvern, Scarborough)"** — the record's own catchment field **excludes York entirely**; the service is *"distribution of bagged lunch in downtown Toronto area each Saturday for individuals who are homeless or in need."* Appears in the York result set as a **false positive of the index's region filter**. | `centralhealthline.ca/displayService.aspx?id=143509` — LOADED-OK (updated **September 30, 2025**) |
+| **Carefirst Seniors and Community Services Association** | *"Toronto, York Region and Peel Region"* | Carefirst is a real York-serving CSS agency, but **its published service list contains no meal programme**: the record enumerates 17 named services (Assisted Living, Lifeline, Chronic Disease Management Centre, Diabetes Education, Elder Abuse Helpline, GAIN Clinic, Home Care, Adult Day Programs, Supportive Housing, Transitional Care, Transportation, Vocational Training, Youth Leadership…) and **not one is a meal service**. Eligibility field reads simply *"Adults"*. **Recorded so nobody sweeps it again for meals.** | `centralhealthline.ca/displayService.aspx?id=50230` — LOADED-OK (updated **March 31, 2026**) |
+| **Social Services Network / SSN Seniors Program** | York Region | **"Eligibility / Target Population: Seniors"**; *"Fees: None"*. No meal service in its two-item programme list (*"Information and Referral"*, *"Seniors Program"*). | `centralhealthline.ca/displayService.aspx?id=131660` — LOADED-OK |
+
+---
+
+## VERIFIED ABSENCE — congregate dining in York Region
+
+- **Method named:** taxonomy enumeration, not keyword search. `centralhealthline.ca`'s **Congregate
+  Dining** category (`listServices.aspx?id=10887`) filtered to `region=YorkRegion` — **LOADED-OK**,
+  and it returns **exactly one record**, *"CHATS — Virtual Social and Wellness Programs"*, which is
+  a **virtual** programme, not a dining room.
+- **The honest statement: there is no in-person congregate dining programme listed for York Region
+  in Ontario Health atHome's own directory.** ⚠ Municipal seniors-centre lunch programmes may exist
+  outside this directory and would be seniors-scoped anyway. Recorded as an absence **in this
+  source**, with the source named — not as a claim that no lunch is served anywhere in York.
+
+## COVERAGE MAP — meal delivery with an under-65 disability door, by municipality
+
+| Municipality | CHATS MOW (55+ **or** disability) | Langar Seva (no age gate) | Circle of Care (55+ **and** disability) |
+|---|---|---|---|
+| Aurora | ✅ (York Region-wide) | — | ✅ |
+| East Gwillimbury | ✅ | — | — |
+| Georgina | ✅ | — | — |
+| King | ✅ | — | ✅ (King City) |
+| Markham | ✅ | ✅ **(Markham + Unionville)** | — |
+| Newmarket | ✅ | — | ✅ |
+| Richmond Hill | ✅ | — | ✅ |
+| Vaughan | ✅ | ✅ **(Woodbridge)** | ✅ |
+| Whitchurch-Stouffville | ✅ | — | — |
+
+**⇒ Every one of the nine municipalities has at least one meal-delivery route whose published
+eligibility names disability. Antonio carries none of them.**
+
+---

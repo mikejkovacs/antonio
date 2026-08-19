@@ -137,6 +137,69 @@ finding that Karis does **not** deliver respite in Toronto. Do not re-report eit
 ### ✅ CONFIRMS — `loc_dso_central_east` (finder 02, C6) and "OH atHome: Central" (finder 04, C3)
 Both corroborated with no defect found. Record the verification date; change nothing.
 
+### ⭐ APPLY — `prog_york_home_repair_program` is an UNVERIFIABLE ROW (finder 05)
+
+**The most serious defect this sweep found in a carried row.** All four stored URLs — `overview_url`,
+`eligibility_url`, `apply_url` — point at the same generic landing page, `https://www.york.ca/support/housing/`.
+Finder 05 enumerated that page: **16 programs are named on it and none of them is home repair.** Four
+guessed deep paths 404, and Wayback shows `york.ca/homerepair` 404 since at least 2024-05.
+
+Meanwhile the row asserts specifics — *"Council-set grants up to $5,000 for accessibility modifications
+or critical home repairs"*, a home-value cap and an income threshold — that **no live URL on the row
+supports**. The row's own notes already concede it: *"Current indexed figures not published — confirm
+with Housing Services."*
+
+**Verdict: APPLY, as a confidence downgrade plus a phone item — NOT as an ending.** Finder 05 was right
+not to call the program dead: every 404 was a *guessed* URL, and Council delegated eligibility changes to
+the Commissioner, so no report trail would exist even if it were running. What is established is that
+**we cannot currently point a York homeowner at a page that describes this program.** That is a
+different and more honest defect than "it ended", and it is exactly the shape the runbook warns about —
+a landing page standing in for a program page.
+- Corroborating and worth keeping: the 2014 Council report finder 05 recovered **ratifies two of the
+  row's notes** — York declined Ontario Renovates for homeowners, and the $50,000 forgivable loan is the
+  housing-*provider* stream, not a homeowner benefit. So the row's hardest-won distinction is sound.
+- → phone ledger: Access York 1-877-464-9675 / Housing Services — does the Home Repair Program still run,
+  what are the current indexed thresholds, and what is its live URL?
+
+### ⚠ PARTLY REFUTED — `prog_york_property_tax_deferral_pwd` "attributed to the wrong tier" (finder 05)
+
+**On the tier: REFUTED.** The row already carries local administration in all three places a reader
+would look. `administering_body` = *"York Region (lower-tier municipal tax offices administer)"*;
+`plain_language_summary` = *"You apply through your local city or town tax office"*; notes =
+*"Administered by the LOWER-TIER municipality (apply at your city/town tax office)."*
+
+**On the deadline: APPLY, and this is a real defect the tier framing obscured.** The row states a
+single York-wide *"annual deadline Sept 30"* twice. Finder 05 established that **the Region publishes no
+deadline at all** and that the date it found is Richmond Hill's. A region-wide deadline asserted from one
+municipality's page is the "one regional answer that is wrong nine times" trap — and a deadline is
+precisely the fact a family cannot recover from if it is wrong. **Fix: scope the date to the
+municipalities where it is verified, or drop the date and route to the local tax office.**
+
+**Also new, and a freshness trigger:** Council approved a **review of the program on 2024-03-27** with
+findings still pending. Record it; do not restate the thresholds as settled without a re-check.
+
+### ⭐ APPLY — the PLAY "sits above" stacking claim is false in at least one municipality, and its municipal list is wrong (finder 05 sub-agent A + orchestrator)
+
+`prog_york_play`'s notes make a blanket claim across five municipal programs: *"Sits ABOVE the optional
+municipal recreation programs (Vaughan RecAssist, Richmond Hill Fee Assistance, Newmarket CARE, Aurora
+F.A.I.R. Access, King CAP)."* Finder 05's sub-agent read the municipalities' own forms: **Vaughan's form
+contradicts stacking while Richmond Hill's page permits it.** A single sentence asserted across five
+programs is provably false on at least one. **Fix: state stackability per municipality, or not at all.**
+
+**⚠ And a contradiction inside our own data, which no finder flagged because it needs two rows read
+together.** The same notes field says: *"Markham, East Gwillimbury, Georgina and Whitchurch-Stouffville
+have no own-municipal program and route here."* But:
+- **East Gwillimbury has one and we already carry it** — `prog_east_gwillimbury_fair_eg`, right there in
+  the York inventory. The PLAY row denies the existence of a program in our own dataset.
+- **Markham has one too** — an unpublished discretionary recreation fee-assistance line, 905.477.7000
+  ext. 6258 (finder 01; orchestrator §B11 disposition note). "No own-municipal program" is wrong there as
+  well, though "unpublished" is a fair caveat.
+- Georgina and Whitchurch-Stouffville **are** correct — both verified absences in a browser (Y012, Y015).
+
+So the sentence is right on two of four and wrong on two. **Verdict: APPLY.** This is the strongest
+argument in the batch for the standing rule below: the defect was invisible to every finder because each
+was looking at one row, and visible immediately from the inventory.
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,
@@ -165,3 +228,15 @@ than the last commit as unverified. `git log --oneline -- data/` is the cheap ch
 **3. Separate dormant defects from live ones.** A wrong sentence inside a row whose catchment does not
 yet include this area harms nobody today. Label those **MUST-FIX-AT-BUILD** and bind the fix to the edit
 that arms it, rather than reporting them as families currently being misrouted.
+
+**4. Diff rows against EACH OTHER, not only against the world.** The PLAY row denies the existence of
+`prog_east_gwillimbury_fair_eg`, a row we already ship. No finder could see it: each was checking one row
+against live sources, and the contradiction only exists between two of our own rows. **Any row that
+enumerates "the municipalities with no program of their own" must be re-read against the inventory
+whenever the inventory changes** — that sentence shape goes stale silently every time an area is
+onboarded. Worth a validator check, not just a habit.
+
+**5. A blanket sentence across N municipalities is a claim about N things.** "Sits above the municipal
+programs" and "these four have no program" were each asserted once and are each wrong somewhere.
+Within-region divergence is the norm; if a note names several municipalities in one breath, verify it
+several times or scope it to the ones actually checked.
