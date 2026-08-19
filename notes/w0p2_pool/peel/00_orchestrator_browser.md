@@ -1575,3 +1575,39 @@ offer **French services and Indigenous led programs**. The goal of each centre i
 needs of families who attend programs at their location."* Which locations is not published →
 verification item, and a good one, because "some locations" is exactly the kind of claim a family
 cannot act on.
+
+---
+
+## 23. Caledon Fee By-law — the link is broken, and the recreation absence stands without it
+
+Finder 01's Caledon sub-agent listed the **Fee By-law** as BROWSER-NEEDED item 4, to firm up its
+verified absence of any Caledon recreation fee-assistance programme from "four pages plus the
+corporate index" to airtight. **The link does not reach the by-law.**
+
+`https://www.caledon.ca/en/living-here/drop-in-activities.aspx` — LOADED-OK — publishes a **"Fee
+By-law"** link pointing at
+`https://www.caledon.ca/modules/document/document.aspx?param=lE51zSXnfjLHs6D5Ktlo7geQuAleQuAl`.
+That URL **does not serve the by-law**: `curl` returns `200 text/html` (138 KB of HTML, not a PDF —
+`pypdf` correctly rejects it as having an invalid header), and in a browser it renders the Town's
+**generic by-law search page**, which contains no fee, subsidy, low-income, hardship, inclusion,
+disability or waiver text at all (all eight keywords scored zero on the rendered page). The document
+module's own search is an **ASP.NET postback form** (`__VIEWSTATE`/`__EVENTVALIDATION`,
+`ctl00$cphContent$txtSearch`), so it cannot be driven by a GET.
+
+**This is the Toronto Renovates pattern in miniature** — a live-looking link on a current page that
+resolves to a generic fallback rather than the document it names. Worth recording as a link defect,
+not chased further.
+
+**The absence does not need it.** As it stands the Caledon recreation-fee-assistance absence rests on
+five legs, four of them browser-verified by the orchestrator: the Town's memberships, camps, drop-in
+and inclusive-recreation pages all grepped for subsidy/assistance/bursary/Jumpstart/KidSport terms,
+**plus the Town's own corporate "Financial Assistance and Support Programs" index, read in a browser
+(§3), which lists exactly TWO programmes and neither is recreation.** A municipality's own
+enumeration of its financial-assistance programmes is a stronger leg than a fee schedule would be.
+
+**Remaining BROWSER-NEEDED items I judged NOT load-bearing and deliberately did not run**, so the next
+session does not assume they were missed: the Caledon **Accessibility Advisory Committee** agendas on
+`pub-caledon.escribemeetings.com` (finder 05 owns council agendas and swept them); Brampton's
+French-language news page (expected to be news-release PDFs, and the francophone axis is settled by
+the full directory enumeration in §18); and the `peel-francais.cioc.ca` Caledon community filter,
+which §18 closed by enumerating the whole directory instead.
