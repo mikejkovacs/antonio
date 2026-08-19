@@ -1335,8 +1335,11 @@ finder spawning two sub-agents is splitting one budget three ways.
 ### What is left in Part 2
 - **Toronto's rows are NOT built.** The dossier §5 lists the candidate layers with evidence so the
   build starts from evidence rather than from a search.
-- **Hamilton · Peel · York · Simcoe are NOT swept.** Inventories and area-specific briefs were
-  written and are ready to paste; they were never launched.
+- **Hamilton · Peel · York · Simcoe are NOT swept.** ~~Inventories and area-specific briefs were
+  written and are ready to paste~~ **CORRECTED 2026-08-19: not in the repo.** Only the shared
+  area-generic finder brief (`notes/w0p2_pool/00_finder_brief.md`) and Toronto's inventory were
+  committed; the per-area prep died with the stopped session. Regenerate each inventory from
+  `data/` (minutes of mechanical work; same shape as `00_inventory_at_sweep.md`).
 - **The gate ran and passed and the corrections are LIVE.** What is not live is anything from the
   row build, because there is no row build yet.
 - **The post-deploy live grounding probe was NOT run** (a real conversation about an uncovered
@@ -1364,6 +1367,13 @@ what is already done. Nothing to edit.*
 > (11 items). **In every remaining area: assign the four blind-spot categories explicitly
 > (Indigenous-specific · francophone · EarlyON specialized streams · fee-for-service agencies) and
 > give ONE finder a browser.**
+> **⚠ CORRECTED 2026-08-19 against the repo: the four areas' per-area briefs/inventories were NOT
+> committed** — the review brief's "written and ready to paste" is unbacked; only the SHARED
+> area-generic finder brief (`notes/w0p2_pool/00_finder_brief.md`) and Toronto's inventory
+> survive. **Regenerate each area's already-carried inventory mechanically from `data/`** the way
+> `00_inventory_at_sweep.md` was built (it is derivable in minutes) — do not hunt for files that
+> do not exist. This is Part 1 finding 3 ("commit the pool") in miniature: work product left in a
+> stopped session's context is gone.
 > Inherit from Part 1: the raised slice budget (60K warn / 80K fail, plus the served-prefix
 > budget), the 16-probe grounding-assertion test, and the five findings in the Part 1 DONE record.
 > Inherit from the Toronto retro: retro cost MEASURED at ~29% of a full area — **a FLOOR, not an
