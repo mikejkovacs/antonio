@@ -156,3 +156,94 @@ One incidental fact from the same page, worth carrying because it shapes what ca
 9. `https://ay.on.ca/` — Alternatives for Youth
 10. `https://goodshepherdcentres.ca/services/youth-services-mental-health-program/`
 Items 8–10 overlap finder 06's snowball brief; item 7 is genuinely unswept. → gap-filler.
+
+---
+
+# Part 3 — the vulnerable-person-registry question, closed (and it produced a two-programme chain)
+
+Flagged in `00_browser_orchestrator.md` §B6 as "not asserted as an absence" because the police service
+had not been swept. Now swept.
+
+## Hamilton Police Service runs **NO** vulnerable person registry of its own — it uses MedicAlert
+**Method (three legs, so this is a verified absence and not a fetch-only null):**
+1. `https://hamiltonpolice.on.ca/` LOADED-OK — full navigation and community-programs list read: Crime
+   Stoppers, Mounted Patrol, Youth in Policing Initiative, Military Veteran Wellness Program, Victim
+   Services. **No registry of any kind.**
+2. A targeted search naming the alternatives ("vulnerable person registry" OR "special needs
+   registry", autism, dementia, with "Ontario" appended) returned **Halton's** registry
+   (`haltonpolice.ca/services/vulnerable-person-registry/`) and Peterborough's, **not Hamilton's**.
+3. `https://www.vulnerablepersonsregistry.ca/` — the third-party registry used by several Ontario
+   services — states its coverage as **Waterloo Region, City of Guelph, Stratford, Brantford and South
+   Simcoe. Hamilton is not in it.**
+
+## What Hamilton has instead: **MedicAlert Connect Protect** — NEW, and it meets the bar
+`https://hamiltonpolice.on.ca/how-to/file-missing-person-report` — LOADED-OK.
+> "This partnership provides Hamilton police officers with direct access to personal and caregiver
+> information relating to some of Hamilton's most vulnerable citizens through their MedicAlert ID
+> bracelets."
+> **Disability hook, quoted:** "citizens who are **prone to wandering** away from their environment
+> **regardless of age** – **children and adults living with autism, seniors affected by dementia, and
+> others living with cognitive disorders**."
+> "In an emergency, MedicAlert Connect Protect gives police officers **direct 24-hour access to a
+> registered MedicAlert member's photo, identity and medical information** through their MedicAlert ID."
+Ages: explicitly all ages ("regardless of age") — so it is in population, not a seniors programme.
+Currency: the same page carries the **Missing Persons Act 2024 Annual Report** and the Missing Persons
+Act, 2018 (in force July 2019). Also named on the page: **Senior Support Officers** at three stations.
+Cost/registration: **not on the police page** — it runs through a MedicAlert membership, which is paid.
+That gap is the one thing keeping this at NEEDS-VERIFICATION rather than SHIP.
+
+## ⚠ THE CHAIN — two carried-adjacent programmes that connect, and no directory says so
+The City's **Special Supports Program** item list (browser pass §B2) includes, verbatim under Medical
+Devices for Ontario Works clients: **"Medicalert bracelet"**.
+So in Hamilton: **Special Supports can fund the MedicAlert bracelet, and the MedicAlert bracelet is
+what gives Hamilton Police 24-hour access to a wandering person's identity and caregiver contacts.**
+A Hamilton family on OW with an autistic child who wanders can get the safety mechanism paid for by the
+City and activated by the police — and neither programme's page mentions the other.
+**This is exactly the cross-programme reasoning the product exists to do**, and it is the strongest
+single argument in this sweep for carrying operational item-lists rather than programme summaries.
+
+**Cross-area asymmetry to encode:** Halton runs a police Vulnerable Person Registry; **Hamilton does
+not**, and its equivalent is a paid third-party membership the City may fund. "Register with your
+police service" is right in Halton and wrong in Hamilton.
+
+---
+
+# Part 4 — RCF FAQ accordions (closing a named gap from §B37e)
+
+`/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program`, all
+FAQ accordions read in a browser.
+
+- **Rights:** "To live in a safe and respectful environment · To be treated with dignity · To
+  participate in community life · To have a voice in your care and goals."
+- **Responsibilities — these are real obligations a family must know:** "**File your income taxes
+  annually** · **Pursue all income sources that you may be eligible for** · Notify the Operator and
+  your Case Worker of any changes to your income, assets and living arrangements."
+- **Tenure:** "There is **no defined timeline**, as long as your needs do not exceed the level of
+  service provided by the RCF." (So the exit trigger is *increasing need*, not time.)
+- **What living there includes:** communal living; freedom from harassment or threat of violence;
+  common areas accessible to all residents; communal dining/recreation space; "**accessible staffing
+  presence**"; "the provision of meal services, **support for medication management** and
+  cleaning/laundry services."
+- **Eviction and tenancy:** "As a tenant of an RCF, you have rights under the **Residential Tenancies
+  Act**." Route: **Tenant Support Program, tenantsupport@hamilton.ca or 905-526-2424 ext 1340**
+  ⚠ that number is almost certainly a typo for the City's 905-**546**-2424 switchboard — do not ship it
+  unverified. Alternative given: **Hamilton Community Legal Clinic, 905-527-4572**.
+- **Governing rules:** **Schedule 20 of By-Law 07-170**; operators need a municipal licence under it;
+  Business Licensing 905-546-2782 Option 2, licences@hamilton.ca, City Hall 71 Main St E 1st floor or
+  330 Wentworth St N 1st floor. Public Health Inspectors check every RCF for environmental and food
+  safety.
+
+## The page's own curated resource list — six categories, and one stale name
+The RCF page ends with "Residential Care Facilities Additional Resources" under **Legal · Housing ·
+Health & Well-Being · Getting Around · Financial Support · Other Services**. Notables:
+- **Hamilton Community Legal Clinic, 905-527-4572, hamiltonjustice.ca** — and the City enumerates its
+  scope, which is DEPTH on a carried row: "Ontario Works · Human Rights · Tenants' Rights ·
+  **Disability Benefits** · Government Pensions · Employment Insurance and Employment Standards."
+- **"Hamilton's Tenant Helpline … Call 905-526-8100, www.housinghelpcentre.ca"** — the **Hamilton
+  Housing Help Centre under a third name**, independently confirming Part 1 above. Three City pages now
+  name this body; we carry it nowhere.
+- ⚠ **A stale organisation name on the City's page:** "Home & Community Care Support Services -
+  Hamilton, Niagara, Haldimand, Brant". That body was renamed **Ontario Health atHome**. This is a
+  correction to the *world*, not to us — we carry `loc_oh_athome_hnhb` under the current name — but it
+  is worth recording that the City is publishing the old name, because a family searching the City's
+  own page for "Home & Community Care Support Services" will land on a redirect at best.
