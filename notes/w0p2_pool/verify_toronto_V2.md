@@ -1,0 +1,454 @@
+# Toronto W0 Part 2 — VERIFIER V2: PROVIDERS / ORGANISATIONS cluster
+**Verification date: 2026-08-19.** All URL statuses in this file were obtained TODAY unless a line
+says otherwise. Prior evidence (the 2026-08-18 sweep, `07_sub_a.md` / `07_sub_b.md` / `07_gapfill.md`)
+is the *starting point*, not the verdict — every item was re-checked live.
+
+Scope: (A) 11 named providers · (B) the 23 not-carried agencies on the DSO Toronto Region 2021
+agency list · (C) the 4 uncarried agencies in the DSO Respite/Caregiver Support category.
+
+**Bar (six tests):** independently verifiable entity · every URL live parent AND child TODAY ·
+documented catchment · in-population (0–65) service match via QUOTED eligibility/service prose ·
+verifiable contact · dated evidence of current operation. **Confidence low does not ship.**
+
+---
+
+## 0. Liveness sweep run TODAY (2026-08-19) — the raw signal
+
+`curl -sL -o /dev/null -w "%{http_code}"`, 20s timeout, follow redirects:
+
+| domain | 2026-08-19 | 2026-08-18 (sweep) | moved? |
+|---|---|---|---|
+| archdisabilitylaw.ca | 200 | — | — |
+| cotainspires.ca | 406 (bot-block; renders in browser / r.jina.ai) | LOADED-OK | no |
+| woodgreen.org | 200 | 200 | no |
+| jvstoronto.org | 200 | 200 | no |
+| saaac.org | 200 | 200 | no |
+| stridestoronto.ca | 200 | TLS ERROR via WebFetch | **YES — now resolves** |
+| bobrumball.org | 200 | 200 | no |
+| cilt.ca | 403 (bot-block) | blocked | no |
+| chkc.org | 200 | 200 | no |
+| varietyvillage.ca | 200 | 200 | no |
+| pace-il.ca | 200 | 200 | no |
+| addus.org | 200 | 200 | no |
+| aptustc.com | 200 | 200 | no |
+| card.ca | 200 | 200 | no |
+| karis.org | 200 | 200 | no |
+| commongroundco-op.ca | 200 | 200 | no |
+| core-toronto.ca | 200 | 200 | no |
+| unitedforliteracy.ca | 200 | 200 | no |
+| harmonyplace.on.ca | 200 | 200 | no |
+| metacentre.ca | 200 | 200 | no |
+| montagesupport.ca | 200 | 200 | no |
+| **mukibaum.com** | **200** | **TLS `SSL_ERROR_SYSCALL` / HTTP 410** | **YES — see §B** |
+| mukibaum.ca | DNS FAIL | NXDOMAIN | no |
+| newleaf.ca | 200 | 200 | no |
+| participationhousetoronto.org | DNS FAIL | NXDOMAIN | no |
+| broadviewvillage.ca | TLS FAIL (expired cert; 200 with `-k`) | expired cert | no |
+| ssvptoronto.ca | 200 | not probed | — |
+| **surexcare.com** | **200** | 200 (found in 02_211index, not connected to Surex) | **see §B** |
+| surexcs.com | 200 → HugeDomains for-sale page | for-sale page | no |
+| unisonhcs.org | 403 (bot-block) | 200 | no |
+| goodwill.on.ca | DNS FAIL | DNS FAIL | no |
+
+**Two domains changed status in 24 hours — and they changed in OPPOSITE directions once read
+properly. That contrast is the methodological finding of this pass:**
+- `stridestorontoautismservices.ca` **genuinely resolves** — the 08-18 "TLS ERROR" was a strict-client
+  failure against a server that omits its intermediate certificate, not a dead site (see `_v2_partA2.md`).
+- `mukibaum.com` **does NOT** — its 200 carries a **zero-byte body** (§B1). A status code is not a page.
+
+So one "dead" domain was wrongly buried and one "revived" domain is still dead. **Neither a
+fetch-only failure nor a bare 200 is evidence about an organisation** — which is runbook v1.9's rule
+firing in both directions on the same day.
+
+---
+
+*(Sections A, B and C are appended below as each verification completes.)*
+
+---
+
+# §B — THE DSO TORONTO REGION LIST: the items that were OPEN or that MOVED
+*(Verified by this agent directly, 2026-08-19. The other 12 already-triaged agencies are in
+`_v2_partB2.md`; the six named providers in `_v2_partA1.md` and `_v2_partA2.md`.)*
+
+## B0. First, the list's own status — RE-CONFIRMED, and now confirmed ACROSS a relaunch
+
+The 2021 Wayback capture is still the only surviving enumeration. I re-checked the live site today:
+`https://www.surreyplace.ca/services/dso-toronto-region/dso-service-navigation/residential-services-and-supports/`
+returns **404** with an explicit banner — *"We recently launched an updated Surrey Place website, so
+some older saved links now have a new location."* I then pulled the new sitemap
+(`https://www.surreyplace.ca/sitemap.xml`, **200**, **220 URLs**) and searched it: **there is no
+agency-list page anywhere on the new site.** The nav has an "Eligibility & Who We Serve → DSO Toronto
+Region" entry but no per-category agency roster.
+
+**So the dossier's §5 claim holds, and is now stronger than when it was written:** the DSO Toronto
+Region agency roster did not merely fall off an old site — it was **not carried forward into the
+relaunch**. It is gone, deliberately or otherwise. That is routing knowledge for the `dso_office` row.
+
+**Two live facts recovered from the relaunched site, both dated and both consequential:**
+1. **Surrey Place is on strike and still is.** Site-wide banner today: *"Surrey Place OPSEU members
+   began strike action on **May 25, 2026**. For updates on impacted services and more, visit our
+   Strike Information page."* Surrey Place holds DSO Toronto Region, SmartStart Hub and the OAP
+   provider role — so this is a live intake-availability fact for Toronto families, not trivia.
+2. **⚑ The dead-respite-referral failure SURVIVED the relaunch.** Surrey Place's current
+   `resources/resources-programs-and-community-services-list` (**200 today**) still tells families:
+   *"Respiteservices.com – or calling 416-322-6317"* — a service that **ceased 2025-04-01**. The
+   dossier found this on the old site; it is still being published on the NEW site as of 2026-08-19.
+   This is now a twice-verified live failure moment, not a stale-page artifact.
+
+---
+
+## B1. Muki Baum → **MukiBaum Accessibility Centre** — ⚠ THE "IT CAME BACK" SIGNAL IS FALSE
+
+**VERDICT: PHONE.** Confidence **LOW** for a row today — *low does not ship*. Do not reject it either:
+the entity is real and the evidence points to an org that lost its web presence, not one that closed.
+
+**The trap, stated precisely.** `https://www.mukibaum.com/` returns **HTTP 200 today** where it
+returned TLS failure / 410 yesterday. It is **not back**: the 200 carries a **zero-byte body**
+(`code=200 size=0`, `content-type: text/html`, Cloudflare, `last-modified: Tue, 18 Aug 2026 20:09:18
+GMT`). Verified on all three of `https://www.mukibaum.com/`, `https://mukibaum.com/` and
+`http://www.mukibaum.com/` — every one 200 with size 0. **A status code is not a page.** And the
+domain's Wayback history shows it was taken over for SEO spam years ago (captures for
+`/wondrous-leather-contemporary-sofa/…`, `/xuy-viagra-uk-buy/`, `/zel-viagra-free-samples/`), so
+`mukibaum.com` has not been the organisation's domain for a long time.
+
+**Six tests**
+1. **Entity — YES, independently verifiable.** *MukiBaum Accessibility Centre*, **charitable
+   registration 846039683RR0001** (CanadaHelps charity profile, loaded today, 200; the same BN
+   appears in the Benevity causes listing). Lineage: Muki Baum Association (founded **1979** by
+   Dr. Nehama Baum) → operating as *Muki Baum Treatment Centres* → *MukiBaum Accessibility
+   Foundation* (**2011**) → renamed **MukiBaum Accessibility Centre (2016)**. So the DSO list's
+   "Muki Baum" is a **two-step rename**, which is why every domain probe failed.
+2. **URLs — this is where it fails.**
+   | URL | status 2026-08-19 |
+   |---|---|
+   | `https://www.mukibaum.com/` | **200 but ZERO-BYTE BODY** — not a site |
+   | `https://mukibaum.ca/` | **DNS FAIL** |
+   | `https://www.mukibaumaccessibilitycentre.com/` | **DNS FAIL** (the org's real former domain) |
+   | `https://mukibaumaccessibilitycentre.com/` | **DNS FAIL** |
+   | `https://www.mukibaum.org/`, `https://mukibaumcentre.com/` | **DNS FAIL** |
+   | `https://www.canadahelps.org/en/charities/mukibaum-accessibility-centre/` | 200 |
+   | `https://www.ementalhealth.ca/index.php?m=record&ID=22119` | 403 to WebFetch; **200 via r.jina.ai** |
+   **Wayback CDX dates the death of the real site:** `mukibaumaccessibilitycentre.com` returns 200
+   captures continuously through **2024-11-14**, and that is the **last capture**. So the web
+   presence went dark **after November 2024** — recent enough that the organisation may well still
+   operate, and old enough that it is not a transient outage.
+3. **Catchment — documented, from the directory record:** *"Area Served: Toronto"*.
+4. **In-population match — QUOTED, and it is a good fit:** *"We are a Toronto non-governmental
+   organization which provides inclusive, community-focused support to children and adults with
+   autism and other complex disabilities and their families."* · *"We encourage family – including
+   parents, caregivers and siblings – to participate in our Community Programs."* · *"We do not
+   require a formal diagnosis in order to register for our low-cost programs, allowing for
+   important early intervention."* Ages served: **All ages**. Fees: *"Yes (Fee according to
+   services)"*. Intake: *"Clients/families may self refer"*. Scale (secondary source): 170+
+   individuals, three adult day programs, two children's day programs, eight high-support
+   residential group homes.
+   **⚑ The no-diagnosis-required clause is unusually valuable** — nearly every other door in this
+   landscape is gated on a formal diagnosis or DSO eligibility. If MukiBaum is still running, it is
+   the rare Toronto door a family can walk through before diagnosis. That is exactly why this
+   deserves a phone call rather than a quiet reject.
+5. **Contact — published, but only in stale sources:** **25-401 Magnetic Drive, Toronto, ON M3J 3H9**
+   · **416-661-8222** · fax 416-661-8777.
+6. **Dated evidence of current operation — ABSENT. This is the disqualifier.** The one directory
+   record carries **"Last modified Apr 8, 2017"**. CanadaHelps notes the charity *"is currently not
+   accepting donations through CanadaHelps"* — a weak negative signal. No 2025 or 2026 dated artifact
+   of any kind was found. **Test 6 fails.**
+
+**→ PHONE. The exact question:** call **416-661-8222** and ask whether MukiBaum Accessibility Centre
+is still operating its Toronto day and residential programs, and where families should now apply.
+One call converts this from LOW to shippable, or produces a dated closure. Nothing on the open web
+will settle it — the org's own site has been gone since late 2024.
+
+---
+
+## B2. Surex Community Services → **SurexCARE** — ⚑ THE "LIKELY DEFUNCT" CALL IS **REFUTED**
+
+**VERDICT: BUILD-RESOURCE.** Confidence **HIGH**.
+
+The 2026-08-18 pass saw `surexcs.com` serving a HugeDomains "for sale" page and inferred *"a DS
+provider whose domain went to a squatter is almost certainly wound up."* That inference was wrong.
+**Surex did not wind up — it rebranded to SurexCARE and moved domain.** The squatter holds the
+*abandoned* domain. This is the exact failure mode the runbook warns about, in its purest form:
+**a dead domain is evidence about a domain, not about an organisation.**
+
+Corroborating detail already sitting in our own pool and never connected: `02_211index.md` carries a
+record for "SurexCARE" at `surexcare.com` with *"11 homes, 'East of Don Valley Parkway'"* — which
+matches the live site's own claim exactly. The sweep had both halves and did not join them.
+
+**Six tests**
+1. **Entity — YES.** A named, self-describing non-profit with two staffed offices, a governance page,
+   a careers pipeline and a French-language surface (`Accueil`, bilingual footer address).
+2. **URLs, all loaded 2026-08-19:**
+   | URL | status |
+   |---|---|
+   | `https://www.surexcare.com/` | **200** |
+   | `https://www.surexcare.com/contact/` | **200** |
+   | `https://www.surexcare.com/about-us/how-we-help/` | **200** |
+   | `https://www.surexcare.com/programs/community-support-program/` | **200** |
+   | `https://www.surexcare.com/about-us/governance/` | **200** |
+   | `https://www.surexcare.com/careers/` | **200** |
+   | `https://www.surexcare.com/sitemap_index.xml` | **200**, `lastmod` **2026-08-11** |
+   | `https://www.surexcare.com/programs/group-living-support-program/` | **404** — the nav links it; the working path differs. Flag for the builder: do not store this child URL as-is. |
+   | `https://surexcs.com/` | 200 → **HugeDomains for-sale page** (abandoned; do not store) |
+3. **Catchment — documented:** *"eleven adult group homes in the **east end of Toronto and
+   Scarborough**"*; head office North York, community program site Scarborough.
+4. **In-population match — QUOTED:** *"We are a community-based non-profit organization providing
+   support through housing and community supports programs to **adults with developmental and
+   intellectual disabilities**. We promote social inclusion, active participation in our communities,
+   offer choice, and facilitate independence for those we support."* · Group Living: *"SurexCARE
+   operates eleven adult group homes in the east end of Toronto and Scarborough with **twenty-four
+   hour seven days a week staffing**."* · Community Support: *"John Carbone Centre (JCC) is a vibrant
+   hub fostering learning, growth and inclusion. **We serve our group living clients and other
+   individuals from the community.**"*
+   **⚠ HONEST GAP:** no numeric age band and no formal eligibility screen are published. "Adults" is
+   the only age signal. Funded DS residential in Toronto routes through the DSO, but SurexCARE does
+   not say so on its own pages — do not assert a DSO route we have not read.
+   **Worth noting for the builder:** the JCC line *"and other individuals from the community"* means
+   the day program is **not closed to its own residents** — a family whose relative lives elsewhere
+   can still ask about JCC. That is the actionable sentence on this site.
+5. **Contact — published, two sites:**
+   - Head office: **40 Wynford Drive, Suite 311, North York, ON M3C 1J5** · **416-469-4109** ·
+     fax 416-469-4184 · **info@surexcare.com** · Mon–Fri 08:30–16:00
+   - Community Supports Program: **2265 Midland Avenue, Unit 1, Scarborough, ON M1P 4S2** ·
+     **416-299-0202** · fax 416-299-1980 · Mon–Fri 08:30–16:00
+6. **Dated evidence — YES:** the Yoast sitemap's `lastmod` is **2026-08-11T19:43:07+00:00**, eight
+   days before verification; the careers page is live and actively recruiting.
+   ⚠ Counter-signal to record honestly: the site **footer reads "© 2024 SurexCARE"**. A stale footer
+   against a fresh `lastmod` — the `lastmod` is the better evidence, and this is the same
+   footer-vs-content pattern already logged for Canadian Helen Keller Centre. Do not read a footer
+   year as a currency signal in either direction.
+
+**Field-ready**
+- **name:** SurexCARE *(formerly Surex Community Services)*
+- **resource_type:** `service_provider`
+- **plain-language summary draft:** *"SurexCARE runs eleven staffed group homes in Toronto's east end
+  and Scarborough for adults with developmental disabilities, with support available around the clock.
+  Its John Carbone Centre in Scarborough runs day programs — and those are open to people from the
+  community, not only to residents of its homes."*
+- **catchment:** East end of Toronto and Scarborough; head office North York.
+- **confidence:** HIGH on existence, operation, services, catchment and contact. Named gaps: no age
+  band, no eligibility screen, no fee or funding statement, no published intake route.
+
+---
+
+## B3. Participation House Toronto — ⚑ THE "DOMAIN DEAD" CALL IS **REFUTED**
+
+**VERDICT: BUILD-RESOURCE.** Confidence **MEDIUM-HIGH**.
+
+`participationhousetoronto.org` is **NXDOMAIN today**, as it was on 08-18. But the Wayback CDX for
+that domain returns **ZERO captures, ever** — which is the tell. A domain that a real organisation
+used for years leaves an archive trail; a domain with no trail at all was **never the organisation's
+domain**. It was a guess, and the guess was wrong. The organisation's actual name is
+**Participation House Toronto Parent Association** (email domain `phtpa.ca`), and it is operating.
+
+**Six tests**
+1. **Entity — YES.** *Participation House Toronto Parent Association* — a registered Canadian charity
+   (listed on CanadaHelps and Charitable Impact under that exact legal name), with multiple staffed
+   Scarborough addresses.
+2. **URLs, 2026-08-19:**
+   | URL | status |
+   |---|---|
+   | `https://www.torontocentralhealthline.ca/displayservice.aspx?id=51148` | **200** (Burnview Crescent / main record) |
+   | `https://www.torontocentralhealthline.ca/displayservice.aspx?id=51149` | 200 (Burnview Crescent Group Home) |
+   | `https://www.torontocentralhealthline.ca/displayservice.aspx?id=51151` | 200 (Eaglewing Court Group Home) |
+   | `https://participationhousetoronto.org/` | **DNS FAIL** — never theirs; do not store |
+   | `https://phtpa.ca/`, `https://www.phtpa.ca/`, `https://participationhousetoronto.ca/` | **DNS FAIL** |
+   **⚠ This org has NO live website of its own that I could find** — only the email domain `phtpa.ca`,
+   which does not serve a site. Its public presence is the Ontario Health atHome healthline records.
+   That is a real weakness and it caps confidence below HIGH.
+3. **Catchment — documented:** *"Scarborough and surrounding areas."*
+4. **In-population match — QUOTED, and it is a strong fit:** *"Designated supportive housing with
+   24-hour on-site personal care and support services to assist **adults 18 years and over who have
+   moderate to severe physical and developmental disabilities**."*
+   **⚠ HIDDEN GATE, and it is the same one Broadview Village has:** eligibility requires the person
+   to be **18+ AND in receipt of ODSP**. "Has a developmental disability" is not sufficient. Record it.
+   **Intake:** *"Referrals are made through Developmental Services Ontario."* **Fees:** vary by program.
+   **This is a dual physical+developmental disability provider** — a combination that is genuinely
+   scarce in Toronto and worth surfacing for exactly that reason.
+5. **Contact — published:** **1 Burnview Crescent, Toronto, ON M1H 1B4** · **416-439-3226** ·
+   **information@phtpa.ca**. Second site: **11753 Sheppard Ave E, Scarborough, ON M1B 5M3** ·
+   **416-282-9354**. Named homes: Burnview Crescent, Eaglewing Court, Sheppard Avenue East.
+6. **Dated evidence of current operation — YES:** the Ontario Health atHome healthline record is
+   stamped **"Last Updated: January 14, 2026"**. That is a third-party maintained record refreshed
+   seven months ago, not the org's own claim — acceptable, and the best available given there is no
+   own-site.
+
+**Field-ready**
+- **name:** Participation House Toronto *(legal: Participation House Toronto Parent Association)*
+- **resource_type:** `service_provider`
+- **plain-language summary draft:** *"Participation House Toronto runs staffed homes in Scarborough
+  for adults 18 and over who live with both physical and developmental disabilities and need help
+  around the clock. Places are limited and referrals go through Developmental Services Ontario — and
+  you need to be receiving ODSP to qualify."*
+- **confidence:** MEDIUM-HIGH. Capped by the absence of any own-site: every fact here rests on a
+  third-party record plus directory listings. **A phone call to 416-439-3226 would take it to HIGH**
+  and is worth adding to the phone ledger, but it is not required to ship.
+
+---
+
+## B4. The Salvation Army Broadview Village — **RE-CONFIRMED, and the cert is still expired**
+
+**VERDICT: BUILD-RESOURCE.** Confidence **HIGH**. (Full spec is in `07_sub_b.md` §5 and stands;
+what follows is what I re-verified today and what changed.)
+
+**The TLS failure is now DATED and it is worse than "expired".** I pulled the certificate directly:
+```
+notBefore = Mar 20 11:01:14 2026 GMT
+notAfter  = Jun 18 11:01:13 2026 GMT
+subject   = /CN=broadviewvillage.ca
+```
+The certificate **expired 2026-06-18 — two months ago — and has not been renewed.** Plain
+`https://broadviewvillage.ca/` still fails; `curl -k` returns **200** and the site is fully live.
+
+**⚑ Build instruction, and it matters more than it looks.** Every browser shows a full-page security
+interstitial before this site. A caregiver who follows our link sees a red warning screen telling
+them the site is unsafe. **If we ship this URL bare we will look wrong to the family and they will
+not click through.** Either annotate the row so the served answer leads with the phone number
+(**416-425-1052**), or route to the org by phone and address rather than URL. This is a rare case
+where the correct product decision is to de-emphasise a working URL.
+
+It is also a standing false-positive generator for our own freshness checker: `broadviewvillage.ca`
+will report as dead on every automated pass until Salvation Army renews. Note it so a future refresh
+does not "discover" a closure that is not there.
+
+**Everything else re-confirms.** The eligibility gate stands and is the load-bearing fact: DS streams
+require *"◾ Have a developmental disability ◾ Are over 18 years old and **receiving ODSP**"* — the
+ODSP-receipt requirement is a genuine screen-out beyond having a developmental disability, and it
+now appears at **three** independent Toronto providers (Broadview Village, Participation House
+Toronto, and Bob Rumball's community programs). **That is no longer a quirk of one agency — it is a
+pattern in Toronto adult DS residential, and the answer layer should say so plainly.**
+
+---
+
+## B5. Salvation Army Booth Centre — **REJECT** (as a developmental-services entity)
+
+**VERDICT: REJECT — absorbed and re-scoped; not a developmental-services door.** Confidence **HIGH**.
+
+The Toronto "Booth" name now exists as **Booth Supportive Services, operated under Broadview
+Village** — it is a page in Broadview Village's own menu, staffed by the same Sr. Day Program
+Manager. There is no separate Booth entity to carry, and no developmental-disability route into it.
+Its published eligibility is squarely mental health plus homelessness: *"Have a mental health
+diagnosis provided by a medical practitioner or a clinical psychologist… Have experienced
+homelessness and have recently been housed, or you are in the process of being housed… Are 18 years
+of age or older."*
+
+**On the harder question — should it be a row on a mental-health basis instead?** No. Our population
+includes people with mental health disability, but Booth's gate is **conjunctive**: mental health
+diagnosis **AND** a homelessness history **AND** recently housed or being housed. It is a
+housing-stabilisation case-management program for people leaving homelessness, not a mental-health
+service a caregiver can route to. It fails the in-population test on the homelessness conjunct.
+
+Carry it, if at all, as one line of routing knowledge on the Broadview Village row: the historical
+"Booth Centre" listing resolves to Broadview Village, **416-425-1052** (Booth/TEP/PLUS intake
+416-693-2116 ext. 214). Do not author a row.
+
+---
+
+## B6. Society of St. Vincent de Paul, Toronto Central Council — **REJECT for a row** (real, but not actionable)
+
+**VERDICT: REJECT — no intake, closed permanent-resident population, and the served ages sit largely
+outside our band.** Confidence **HIGH** on the facts; the verdict is a judgement call, reasoned below.
+
+This one is genuinely interesting because the first two tests pass cleanly and it still should not
+ship. **The DS arm is real and I found it** — the sweep never did, because it probed
+`ssvptoronto.ca` and the developmental-services content lives on `svdptoronto.org`.
+
+1. **Entity — YES.** Society of Saint Vincent de Paul, Toronto Central Council, **charitable
+   registration 11915 5133 RR0002**, 240 Church Street, Toronto ON M5B 1Z2 · 416-364-5577 ·
+   info@ssvptoronto.ca · footer "© 2026".
+2. **URLs, 2026-08-19:** `https://www.ssvptoronto.ca/` **200** ·
+   `https://svdptoronto.org/wp/what-we-do/special-works/residential-housing/community-housing-for-adults-with-developmental-disabilities`
+   **200** · `https://www.ssvptoronto.ca/how-we-can-help/residential-emergency-housing/` **404**
+   (the guessed path; the working path is the `svdptoronto.org` one above) ·
+   `https://www.ssvptoronto.ca/sitemap.xml` **301, no sitemap served**.
+3. **Catchment:** Scarborough (the three homes); the Society's general outreach is "the Greater
+   Toronto Area".
+4. **In-population match — QUOTED, and here is the problem:** *"We operate **3 homes in Scarborough
+   for 18 men and women with developmental disabilities**, funded by the Ministry of Community,
+   Children's and Social Services."* · *"To provide **permanent homes** with 24 hour care for people
+   with developmental and physical challenges."* · **"Characteristics of our Residents: The residents
+   are men and women ranging in age from **45 to 85 years**. The majority of the residents are
+   **seniors** and several of the residents have physical challenges."**
+5. **Contact — published:** DePaul House 416-265-2605 · Martineau House 416-431-4147 · Vincent House
+   416-724-2455 · Director Jim Isadas 416-364-5577 ext. 225, vphomes@ssvptoronto.ca.
+6. **Dated evidence:** a 2024-dated press booklet at `/wp-content/uploads/2024/07/`, "© 2026" footer.
+   Adequate but thin.
+
+**Why REJECT despite passing tests 1, 2, 3, 5.** Three reasons, and the third is decisive.
+**(a)** 18 permanent beds across three homes, described as *permanent homes* — there is effectively
+no throughput, so no caregiver acts on this.
+**(b)** **No eligibility criteria, no vacancy process and no intake route are published anywhere** —
+there is nothing to tell a family to do.
+**(c)** The organisation's own description of its residents — **45 to 85, majority seniors** — puts
+the served population largely **outside our 0–65 care-receiver band**, and the V1 scope defers 65+.
+A row here would show a family a door that is closed, in a service whose residents are mostly older
+than the person they care for.
+**Disposition:** carry as one line of routing knowledge under DSO residential (MCCSS-funded
+residential vacancies are allocated through the DSO), not as a resource row. **This is a "real but
+not useful" case — the six tests are necessary, not sufficient, and this is the item in the batch
+that demonstrates why.**
+
+---
+
+## B7. Unison Health and Community Services — **REJECT as a DS agency; SPLIT OUT the legal clinic**
+
+**VERDICT: REJECT for the developmental-services listing.** Confidence **MEDIUM-HIGH**.
+**Separately: FLAG the Unison legal clinic to the legal-clinic cluster** — a seventh Toronto legal
+route we do not carry.
+
+1. **Fetch note first:** `unisonhcs.org` returns **403 to plain curl** and **200 with a browser
+   User-Agent**. It is bot-blocking, not death. Recorded so nobody re-derives it.
+2. **URLs, 2026-08-19:** `https://unisonhcs.org/` **200 (browser UA)** ·
+   `https://unisonhcs.org/sitemap_index.xml` **200 but EMPTY `<urlset>`** — *generated
+   "Wed, 19 Aug 2026 08:21:20 UTC"*, i.e. the sitemap is regenerated daily and is simply empty; a
+   live-server signal, not a content signal · `https://unisonhcs.org/programs-and-services/other-programs-services/` **404**.
+3. **Why REJECT.** Unison is a live, healthy Community Health Centre — news items dated **June 25,
+   2026** and **May 15, 2026**, six staffed sites, actively intaking health clients. But its
+   published programme nav is: Health Services · Diabetes Education · Bathurst-Finch Hub · Jane
+   Street Hub · Youth Clinic · Pathways to Education · Legal Services. **The word "developmental"
+   does not appear on the home page at all**, and no developmental-services or DS-residential stream
+   is published anywhere I could reach. The 2021 DSO listing (Family Support + Residential Services)
+   is **not corroborated by anything Unison publishes in 2026**. Test 4 fails: no in-population
+   eligibility or service prose exists to quote.
+   **Stated honestly:** this is an *un-corroborated* listing, not a *proven* discontinuation. I did
+   not find a closure notice. Per runbook v1.9 a fetch-only absence is not a verified absence — so
+   the correct disposition is REJECT-for-want-of-evidence, and if anyone wants it upgraded to a
+   dated absence, that is a phone call to 416-787-1661.
+4. **The genuinely useful by-product — six confirmed site addresses:** Lawrence Heights head office,
+   12 Flemington Rd, M6A 2N4, 416-787-1661 · Bathurst-Finch, 540 Finch Ave W, M2R 1N7, 647-436-0385 ·
+   Jane-Trethewey, 1541 Jane St, M9N 2R3, 416-645-7575 · **Keele-Rogers, 1651 Keele St, M6M 3W2,
+   416-653-5400** · Pathways to Education, 700 Lawrence Ave W Ste 440B, M6A 3B4, 416-787-6800 x5245 ·
+   Oakwood-Vaughan, 501 Oakwood Ave, M6E 2W8, 647-798-0441.
+   **⚑ Keele-Rogers (1651 Keele St) is the legal clinic site.** We carry six Toronto community legal
+   clinics; a legal clinic hosted *inside a community health centre* is exactly the entity a
+   "clinics" sweep misses, because it has no "legal" in the organisation's name. **Hand this to the
+   legal cluster as a candidate, not to the DS cluster.**
+
+---
+
+## B8. New Leaf: Living and Learning Together — **REJECT for Toronto** (York Region catchment)
+
+**VERDICT: REJECT for a Toronto row — catchment is York Region.** Confidence **HIGH**.
+**But it produced the single best francophone-axis lead in this batch — see below.**
+
+- **Catchment, quoted from the live home page (200, 2026-08-19):** *"New Leaf maintains many homes
+  across **York Region** and is located on the traditional territory of many First Nations peoples."*
+  Primary site: **19601 Leslie Street, P.O. Box 230, Queensville, ON L0G 1R0** · **(905) 478-1418** ·
+  fax (905) 478-8102 · contactus@newleaf.ca. Based around *"a 112-acre working farm"* (the site says
+  both 112 and "over 200 acres" in different places — a minor internal inconsistency, noted).
+- **Service prose, quoted:** *"We support **adults with developmental disabilities**, who enjoy the
+  benefits of rural living while being recognized as valuable members of their community."*
+  **NO ELIGIBILITY PROSE PUBLISHED** — no numeric age band, no formal criteria.
+- **Currency:** footer "© 2026"; active Direct Support Professional recruitment.
+- **Why the Toronto listing appeared, now settled.** The only "Toronto" string on New Leaf's site is
+  a **French-language notice**: *"Pour obtenir des renseignements sur les services en français
+  offerts aux adultes ayant une déficience intellectuelle à Toronto, veuillez communiquer avec:
+  Services de l'Ontario pour les personnes ayant une déficience intellectuelle — Sans Frais:
+  1-855-372-3858, Appel local: 416-925-4930."* **That is New Leaf pointing Toronto francophones AT
+  the DSO — not New Leaf serving Toronto.** Our rule (outside-Toronto body with a Toronto-inclusive
+  catchment is IN) is not triggered: there is no Toronto-inclusive catchment statement.
+- **⚑ The valuable residue.** New Leaf is a **designated French-language developmental-services
+  provider**. The critic's §3.5 named **the francophone axis** as one of four categories with *zero*
+  coverage across every file in this sweep. This is a concrete, verified francophone DS lead — and
+  **York Region is itself a W0 Part 2 area still to be built**. Hand it to the York build, where it
+  is in-catchment, rather than discarding it. Also carry the French DSO line **416-925-4930** as the
+  francophone entry point to DSO Toronto Region.
