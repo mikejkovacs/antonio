@@ -1332,18 +1332,32 @@ finder spawning two sub-agents is splitting one budget three ways.
    not CIOC at all; its cap is 500), and that **OR-matched keyword enumeration under-recalls
    invisibly**.
 
-### What is left in Part 2
-- **Toronto's rows are NOT built.** The dossier §5 lists the candidate layers with evidence so the
-  build starts from evidence rather than from a search.
-- **Hamilton · Peel · York · Simcoe are NOT swept.** ~~Inventories and area-specific briefs were
-  written and are ready to paste~~ **CORRECTED 2026-08-19: not in the repo.** Only the shared
-  area-generic finder brief (`notes/w0p2_pool/00_finder_brief.md`) and Toronto's inventory were
-  committed; the per-area prep died with the stopped session. Regenerate each inventory from
-  `data/` (minutes of mechanical work; same shape as `00_inventory_at_sweep.md`).
-- **The gate ran and passed and the corrections are LIVE.** What is not live is anything from the
-  row build, because there is no row build yet.
-- **The post-deploy live grounding probe was NOT run** (a real conversation about an uncovered
-  area, read back from the Neon row). It belongs with the next deploy.
+### What is left in Part 2 — UPDATED 2026-08-19 (the resume session)
+- ✅ **The Toronto ROW BUILD is COMMITTED (`291dae1`), not yet gated.** 37 → 58 local rows
+  (13 slice programs + SMILE core + 7 resources + 9 depth edits), Toronto's grid written
+  1/28 → 28/28, scenarios 62–63, dossier §8. Verified to the six-test bar 2026-08-19 by two
+  verifier agents + live re-checks; verification moved facts again (the governing quote was
+  not on the page; the AC item was two programmes; Snoezelen closed a year ago). **The batch
+  contains CORE edits (ODSP-ES encoding `1498e4e` + the SMILE row) → FULL gate.**
+- ✅ **Runbook v1.13** (`43df5d4`) — the 11 method items, one versioned edit. The four areas'
+  inventories regenerated mechanically from `data/` (same commit).
+- ⏸ **Hamilton and Peel are HALF-SWEPT; York and Simcoe not started — STOPPED BY THE MONTHLY
+  SPEND LIMIT (2026-08-19, ~11:00).** Hamilton modalities 01–04 and Peel 01–04 (+ two browser
+  passes each, orchestrator corrections files, phone-ledger lines) are committed under
+  `notes/w0p2_pool/hamilton/` and `peel/`. Still to run per area: 05 news · 06 snowball ·
+  extracts for 02 (stubs only) · gap-fill · the Fable critic (≤2 bar + category-coverage
+  check) · register CSV · dossier. The four blind-spot categories were assigned in the
+  orchestrator briefs and must survive the resume.
+- ⏸ **The Toronto V2 providers cluster** (ARCH, CILT/Direct Funding, Bob Rumball, the DSO-list
+  triage, the respite agencies, SickKids/CAMH guides) — verifier cut off mid-run; partial file
+  committed (`verify_toronto_V2.md`). Ships in a follow-on batch, not half-verified.
+- ⏳ **The gate (STOP POINT — waiting on the owner):** FULL gate, treatment = `291dae1` build
+  vs control = shipping build, 63 scenarios × 2 arms, `--thinking disabled` both. **Estimate
+  $12–18** (the re-admission full gate cost ≈$13.70 on a 61-scenario suite; a fix re-gate is
+  an expected outcome, not an overrun). Hand read MUST include every scenario surfacing a
+  dated fact (Fair Pass, cooling window, medical-transportation cap, HB fund cycle) per the
+  v1.13 tense rule.
+- **The post-deploy live grounding probe** still belongs with the deploy that follows the gate.
 
 ---
 
