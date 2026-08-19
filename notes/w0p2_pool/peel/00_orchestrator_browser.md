@@ -613,3 +613,105 @@ CELA is a national service the libraries merely *register you for*; the sensory 
 delivery, workstations and lending devices are the municipality's own. The shippable unit is
 probably **one local resource row per library system, with the services enumerated**, not a row per
 device. Flagged for the build session rather than decided here.
+
+---
+
+## 8. TRANSHELP — the support-person designation, and the Taxi Voucher subsidy we do not carry
+
+Read in the browser after clicking every accordion open; TransHelp's operational detail is collapsed
+by default, so a fetch returns section headings and nothing under them.
+
+### 8a. Closing `support_person_transit_card` on the specialized side (§1d completed)
+**URL LOADED-OK (browser):** `https://www.peelregion.ca/transhelp/travelling/travelling-support-persons-companions-others`
+- **Quoted:** "A **maximum combination of 2 people** can travel with you on TransHelp. Let us know at
+  the time of booking if you will be travelling with companions or support persons."
+- **Companion vs support person — the distinction is the money, quoted:**
+  > "**Companion** — If you are able to travel on your own, your account will be **charged** for each
+  > friend or family member travelling with you as a companion, up to 2."
+  > "**Support person** — If you are unable to travel on your own – some, or all of the time – you may
+  > be **approved** for travel with a support person… **A support person travels for free, so your
+  > account will not be charged.**"
+- **⚠ The Mandatory Support Person designation, quoted — this is the fact families need and it cuts
+  both ways:**
+  > "If you have a **Mandatory Support Person designation** on your file, you **must always travel
+  > with a support person**."
+  > "If you are eligible to travel alone, you can **request to remove** the Mandatory Support Person
+  > designation on your file."
+  So the designation is a **flag on the TransHelp account, not a card** — it is granted at
+  eligibility assessment, it makes the support person free, **and it simultaneously makes travelling
+  alone impossible**. A passenger whose independence has improved has to actively ask for it to be
+  lifted, and nothing prompts them to. That "you can request to remove it" sentence is the actionable
+  half and it is the last line of a collapsed accordion.
+
+**So the cell is settled across all three Peel systems, and NONE of them issues a card:**
+| system | mechanism | support person pays |
+|---|---|---|
+| MiWay | verbal declaration to the operator | free (single fare covers both) |
+| Brampton Transit | published policy, no process | free |
+| TransHelp | **Mandatory Support Person designation on the account** | free; *companions* are charged |
+
+**Independently corroborated by the Region's own enumeration.** `https://www.peelregion.ca/transhelp/eligibility-categories-application-guidelines/accessible-public-transit-peel`
+— LOADED-OK — is Peel's own page comparing all three systems, and its "Benefits of conventional
+public transit" list is: "You can ride **without calling ahead** to book your trip. You do **not need
+to cancel** your trip if your plans change. **Seniors who are 65 and older can get a discount.**"
+**No support-person card is named anywhere on it** — which is a second, independent leg for the
+absence, from the body that would have had to mention one.
+
+That page also confirms two things found separately: **MagnusCards® has a TransHelp deck as well as
+Brampton Transit's** ("Book a trip. Get ready on trip day. Ride TransHelp. Make a payment. Travel
+beyond Peel's borders. Buy and use taxi vouchers." — and it names the population: "passengers with
+**autism and other cognitive special needs**"), and **Caledon's conventional-transit answer is
+Caledon Community Services**, stated by the Region in its own list: "Brampton Transit (Brampton
+residents) · **Caledon Community services (Caledon residents)** · MiWay (Mississauga residents)."
+That is now the *second* independent source naming CCS as Caledon's transit body (the first was the
+Town's own accessibility Resource Centre, §3e). **CCS is not in our inventory and it is the answer to
+"how does a disabled Caledon resident get around."**
+
+### 8b. TransHelp Taxi Voucher Program — SHIP, a real subsidy we do not carry
+**URL LOADED-OK (browser):** `https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers`
+- **What, quoted:** "The Taxi Voucher program provides a discount on regular taxi fares through
+  participating taxi vendors. **You purchase a $40 book of taxi vouchers for only $25. We pay the
+  taxi company the difference.**" That is a **37.5% discount**, capped at "a maximum of **5 books per
+  month**" — so up to **$200 of taxi travel for $125 a month**.
+- **Eligibility, quoted:** "As a TransHelp passenger, you are eligible to use taxi vouchers." The
+  disability hook is inherited from TransHelp eligibility; "**only TransHelp passengers can use taxi
+  vouchers. Your TransHelp account must be in good standing.**"
+- **How, quoted:** "You need a **Client ID** to buy taxi vouchers and a **Taxi Voucher ID** to use
+  it. Call **905-791-1015** to get a Taxi Voucher ID." Pay by VISA/Mastercard by phone or in person;
+  "**Payments cannot be made through online banking.**" Delivered **by mail**. Must be bought **in
+  advance**. "Taxi vouchers are **non-refundable and non-transferable**."
+- **Accessibility detail worth carrying:** "TransHelp is now offering a **braille version** for
+  passengers with a visual impairment. To receive a braille version, please let your CSR know when
+  purchasing taxi vouchers."
+- **In-person payment locations (published addresses and hours):** Service Peel – 10 Peel Centre
+  Drive Suite B, Brampton (Mon–Fri 8:30–4:30) · Service Peel – 7120 Hurontario St., Mississauga
+  (Mon–Fri 8:30–4:30) · Peel Museum and Art Gallery – 9 Wellington St. East, Brampton (Mon/Tue/Fri
+  10–4:30, Thu 10–9, Sat 10–5, Sun 1–5). Cheque/money order must say "taxi vouchers" in the memo.
+  **These are also the physical Service Peel counter addresses** — useful for the
+  `cmsm_social_services_office` cell.
+- **Participating vendors, published with phone numbers.** Mississauga: A Black Cab 905-822-4000 ·
+  All Star Taxi 905-602-0000 · Blue and White Taxi 905-274-4444. Brampton: A1 Taxi 905-453-6666 ·
+  A Seven Eleven Taxi 905-454-9999 · Bram City Taxi 905-455-1000 · Brampton Bramalea Kwik Kab
+  905-450-1111. "**All participating taxi vendors have accessible vehicles.**" **⚠ No Caledon
+  vendor is listed** — a Caledon TransHelp passenger appears to have no participating vendor, which
+  matches the pattern of Caledon being served differently from the two cities. Flagged, not asserted.
+- **⚠ Denominations and the ID requirement, quoted:** vouchers come in **$1, $2 and $5**; you may
+  combine vouchers and cash; and "You must show the taxi driver your **Taxi Voucher ID along with a
+  government-issued photo ID every time**" (Canadian passport, Citizenship card with photo, Ontario
+  driver's licence, **OHIP card**, or Ontario Photo Card). The OHIP-card route matters: it is the one
+  most of our population actually holds.
+- **Disposition: SHIP.** This is a distinct, quantified transport subsidy attached to TransHelp and
+  it is not in the 10 programs we carry. It is also the mechanism that covers same-day and
+  after-hours travel that TransHelp booking cannot.
+
+### 8c. TransHelp structure captured for the build (not separately dispositioned here)
+The TransHelp section's own IA names the operational layer we do not carry: **eligibility categories
+and application guidelines** (`/transhelp/eligibility-categories-application-guidelines/transhelp-eligibility-application-guidelines`),
+**Apply** (`/services/transhelp-eligibility` — note again that this is NOT `/transhelp/apply`),
+**Appealing eligibility decisions** (`/services/transhelp-decision-appeals`), Policies, **Passenger
+Charter**, **missed trips**, wheelchairs and scooters, monthly pass, and the **Printable Passenger
+Guide** (`/sites/default/files/2026-06/transhelp-passenger-guide.pdf` — dated **2026-06**, current).
+There is also a **TransHelp Specialized Transit Master Plan update** in progress
+(`/transhelp/about-transhelp/transhelps-specialized-transit-master-plan-update`) with an open
+consultation — handed to finder 05, because a master plan under consultation means these rules are
+about to change and anything we write needs a refresh trigger.
