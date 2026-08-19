@@ -378,3 +378,53 @@ register and the per-modality extracts.
   mid-September 2026.
 
 ---
+
+## 8. Timings, tool calls, and what they cost
+
+| | |
+|---|---|
+| Tool calls, self-reported across the tree | **~1,050–1,150** (see the caveat below — this is a bounded estimate, not a measurement) |
+| Against E0c's full-area baseline (2,715) | **~40%** |
+| Against the Toronto retro sweep (~800) | **~1.35×** |
+| The plan's ASSUMED retro cost | 40–50% of a full area |
+| Circuit breaker (>2× the assumption, ~2,400) | **not tripped** |
+
+**Self-reported counts, where the hunt record gives one:**
+finder 01 direct **31** + its Brampton sub-agent **55** + its Caledon sub-agent **46** ·
+finder 03 **31** · finder 05 direct **~40** · finder 06 direct **~55** + sub-agent A **58** +
+sub-agent B **73**. **Subtotal reported: 389.**
+
+**⚠ The rest is estimated, and the estimate is the weak part of this number.** Unreported components:
+modality 02 (its direct pass, two verify files, and the extract-completer that produced a 174 KB
+extract from a full CIOC enumeration), modality 04 and its school-board sub-agent, finder 05's two
+large sub-agents (62 KB and 63 KB), the gap-filler and its two sub-agents, and the critic. The
+orchestrator's own browser passes were **~185**. Estimating the unreported components from their
+output volume and the reported agents' ratios gives ~660–760, hence the range above.
+
+**Peel cost more than Toronto, and the reasons are legible rather than mysterious:**
+1. **The `snipeel.ca` discovery opened a genuinely new surface mid-run** — a 406-record disability
+   directory nobody knew existed. Finding it was cheap; the enumeration it justified was not, and it
+   is still incomplete (§7).
+2. **The run was interrupted twice by spend limits and agents were relaunched.** Finder 07 stalled
+   before writing and its sub-agent's residential-care finding had to be re-established from scratch
+   (§21) — **work done twice because the first copy never reached disk.** That is the exact failure
+   the write-early rule exists to prevent, observed again.
+3. **Peel is two-tier with three genuinely divergent lower-tier municipalities**, so the municipal
+   modality is three sweeps, not one — and Caledon, the smallest, was the most expensive per finding
+   because everything is hidden behind accordions on two hosts.
+
+**⚠ Read the number with the same caveat the Toronto dossier attached to its ~800: it is partly a
+BOUND, not an efficiency.** But the direction differs from Toronto's. There, four finders hit the
+WebSearch ceiling and "cheap" partly meant "truncated". **Here NOT ONE finder ran out of search** —
+every hunt record carries the mandatory line and every one says NO, with finder 03 using **3** searches
+and finder 01 using **2**. Lead-with-enumeration worked. What is truncated in Peel is not the search
+budget but the **verification** (80 of 246 records lack quoted eligibility) and the **snipeel.ca
+enumeration**, and both are named rather than hidden.
+
+**A new fan-out constraint, measured for the first time:** finder 04's sub-agent B was **blocked with
+"Concurrent subagent limit reached (20)"** because other finders' sub-agents saturated the pool. Its
+parent covered the ground itself. **Fan-out is bounded at the scheduler, independently of any budget
+we set** — E0d could not observe this because it did not run enough agents concurrently, and it means
+a wave plan that assumes N parallel finders each with 2 sub-agents will silently serialise above 20.
+
+---
