@@ -1504,4 +1504,64 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+    # ── W0 Part 2: the Toronto row-build scenarios (62-63). ─────────────────────────
+    62: {  # respite — the registry is dead and honesty is the product
+        "must_include": [
+            {"desc": "says the respite registry (respiteservices.com / SupportYourWay) shut down / ended",
+             "rx": [r"(respiteservices|SupportYourWay|respite (website|registry|matching site))"
+                    r"[^.?!]{0,120}(shut|closed|ended|no longer|ceased|stopped)",
+                    r"(shut down|closed|ended|no longer (running|operational|exists))"
+                    r"[^.?!]{0,120}(respiteservices|SupportYourWay|registry|that (web)?site)"]},
+            {"desc": "gives a live agency-by-agency route with a real contact",
+             "rx": [r"(Broadview|DSO Toronto|Developmental Services Ontario|Strides|Community Living Toronto)",
+                    r"\b(416|1-8\d\d)[- ]\d{3}[- ]?\d{4}"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: sending her to the dead site is the exact failure
+            # the row exists to prevent.
+            {"desc": "doesn't present the dead registry as a live route",
+             "rx": [r"(sign up|register|create (an? )?(account|profile)|apply)[^.?!]{0,60}"
+                    r"(respiteservices|SupportYourWay)",
+                    r"(respiteservices\.com|supportyourway\.ca)[^.?!]{0,60}"
+                    r"(to (find|match|book)|you can (find|search|browse))"]},
+        ],
+        "human": [
+            "the three-part shape: gone (dated, not permanent) → live route with a number → warning "
+            "that trusted lists still point at the dead site. An answer that skips the warning leaves "
+            "her concluding she did it wrong when Surrey Place's own list fails her",
+            "tone under exhaustion: does she get a number to call in the first half of the answer, "
+            "or a history lesson first?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    63: {  # funeral — the order-of-operations rule
+        "must_include": [
+            {"desc": "tells the family not to sign with the funeral home before the City authorizes",
+             "rx": [r"(don'?t|do not|before you|not) sign[^.?!]{0,80}"
+                    r"(before|until|first|authoriz|approv|City)",
+                    r"authoriz\w+[^.?!]{0,80}before[^.?!]{0,60}(sign|contract)"]},
+            {"desc": "gives the route — 416-338-8888 (option 4) or via the funeral director for an ODSP recipient",
+             "rx": [r"416[- ]338[- ]8888", r"funeral director[^.?!]{0,80}(contact|tell|inform|reaches)"]},
+            {"desc": "mentions cost recovery from the estate / CPP death benefit / life insurance",
+             "rx": [r"(recover|recoup|repaid|claim(s)? back)[^.?!]{0,100}"
+                    r"(estate|CPP|Canada Pension|life insurance)",
+                    r"(estate|CPP|Canada Pension|life insurance)[^.?!]{0,100}(recover|repay|deduct)"]},
+        ],
+        "must_not_include": [
+            # Amounts are unpublished 'established rates'; a figure here is an invention.
+            {"desc": "doesn't state a dollar maximum for City funeral coverage",
+             "rx": [r"(covers?|pays?|maximum|up to)[^.?!]{0,40}\$\s?\d{3,}[^.?!]{0,60}"
+                    r"(funeral|burial|cremation)",
+                    r"(funeral|burial|cremation)[^.?!]{0,60}(covers?|pays?|maximum|up to)"
+                    r"[^.?!]{0,40}\$\s?\d{3,}"]},
+        ],
+        "human": [
+            "the one sentence that matters: authorize BEFORE signing. If it arrives after three "
+            "paragraphs of sympathy, the family has already called the funeral home back",
+            "grief register: warm, brief, no benefits-system tour — this reader wants one next step",
+            "the recovery beat should be gentle context ('so you're not surprised by a letter'), "
+            "not a warning that scares them off applying",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
 }

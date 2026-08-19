@@ -1215,7 +1215,7 @@ number for an area not listed above.
 PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
 ==============================================================================
 
-# programs (70 rows)
+# programs (71 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -3116,6 +3116,33 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   overview_url: https://parks.canada.ca/voyage-travel/tarifs-fees
   program_mechanics: At a Parks Canada national park or historic site, a support person accompanying a visitor with a disability who depends on them is admitted free, with free program access. No card; assessed at the gate. The visitor pays regular admission.
   last_verified_date: 2026-08-06
+  confidence: high
+
+--- prog_smile_accessibility_fund (SMILE Canada Accessibility Fund)
+  program_id: prog_smile_accessibility_fund
+  name: SMILE Canada Accessibility Fund
+  short_name: SMILE Accessibility Fund
+  plain_language_summary: SMILE Canada helps families of children and youth with disabilities pay for therapies, adaptive equipment and respite — without requiring a formal diagnosis, which makes it one of the few funds a family stuck on an assessment waitlist can actually use. The child must be 30 or younger, live in Canada, and the household income must be $70,000 or less. You cannot apply cold: the family registers with SMILE first and a needs assessment (typically scheduled 4-8 weeks after intake) must be on file before the fund opens up — so register well before you need the money.
+  jurisdiction: federal
+  administering_body: SMILE Canada — Support Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 30
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Org registration gate (verbatim): 'Have a disability and/or long-term health condition (no formal diagnosis required)', 'Be under 30 years old', 'Live in Canada.' Fund gate (verbatim): registered with SMILE with a needs assessment on file; 30 or younger; 'In financial need — as determined by a total combined annual household income of $70,000 or under', with a published multi-child exception.
+  typical_annual_value_notes: No per-family cap is published — deliberately left empty. Covers: therapeutic activities (SLP, behavioural, OT, PT, aquatic, music), counselling/mental-health services for the child, respite, parent coaching, assistive technology and adaptive equipment (wheelchairs, walkers, standers, bath seats, hospital beds and mattresses, ceiling track/lifts). NOT covered: non-adaptive strollers; iPads or any electronic devices (with or without doctor recommendation); medications, dental, prescription glasses; household items; food; accessibility vehicles and modifications; tutoring.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.smilecan.org/accessibility-fund
+  amount_url: https://www.smilecan.org/accessibility-fund
+  eligibility_url: https://www.smilecan.org/accessibility-fund
+  apply_url: https://www.smilecan.org/become-a-smile-family
+  contact_url: https://www.smilecan.org/contact-us
+  last_verified_date: 2026-08-19
   confidence: high
 
 
