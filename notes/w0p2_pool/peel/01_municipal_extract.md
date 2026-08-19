@@ -239,3 +239,69 @@ SOURCE_SECTION: Mississauga recreation subsite → assistance-programs index
 
 ## NOTE FOR THE 211 / COMMUNITY-INDEX FINDER (found in passing, not swept by me)
 The Peel community index is **CIOC**: `http://peel.cioc.ca/`, named as "Peel Database" on the City's own older-adults page. Peel records are **also mirrored on the Halton CIOC instance** with a `PEL` record prefix — e.g. `halton.cioc.ca/record/PEL0002` (MiWay) and `halton.cioc.ca/record/PEL0572` (NSTAL). Per v1.13 the per-instance result cap must be established empirically before any enumeration claim is made from it.
+
+---
+
+### 15. Adapted swimming — preschool and multi-site delivery (catalogue-only, not on the City page)
+KIND: correction
+CATCHMENT: 11 City of Mississauga community centres — Carmen Corbasson, Huron Park, Malton, Mississauga Valley, Clarkson, Churchill Meadows, Burnhamthorpe, Frank McKechnie, River Grove.
+DISABILITY_HOOK: "swimmers with disabilities" (City page); the catalogue streams it as Swim For Life 1-3 Adapted, Swim For Life 4-8 Adapted and **Swim for Life Preschool A-B Adapted**.
+AGES: Swim For Life Adapted — "At least 4y 9m but less than 18". **Preschool A-B Adapted — "At least 3 but less than 6".** The City's adapted-programs page names no preschool stream at all.
+COST: NOT PUBLISHED anywhere I could reach.
+ROUTE: register at activemississauga.ca. Capacity is 4–5 per session, so it fills.
+URLS: ActiveNet REST list API (see 01_municipal_hunt.md for the exact call) — LOADED-OK · https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/ — LOADED-OK
+CONTACT: recreation.support@mississauga.ca · 905-615-3200 ext. 8147
+CURRENCY_EVIDENCE: Live Fall 2026 sessions dated September 26 – December 15, 2026, with per-site capacities and open-spot counts.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A parent of a 3-year-old reading the City's adapted-programs page would conclude there is nothing for their child. There is. The site count matters too — adapted swim at 11 centres is a very different fact from adapted swim as a single listed program.
+SOURCE_SECTION: ActiveNet REST API, keyword "Adapted"
+
+### 16. Fun Swim For Women and Girls — Therapeutic Pool
+KIND: program
+CATCHMENT: Carmen Corbasson Community Centre, Mississauga.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the catalogue record carries no eligibility text. It is in the **therapeutic pool** (warm-water, accessible-entry) and is women-and-girls-only, which is the combination that makes a therapeutic-pool session usable for a disabled woman or girl who cannot attend a mixed swim.
+AGES: "6 and up"
+COST: NOT PUBLISHED.
+ROUTE: activemississauga.ca.
+URLS: ActiveNet REST list API — LOADED-OK. Not named on any mississauga.ca page I loaded.
+CONTACT: Carmen Corbasson Community Centre via https://www.mississauga.ca/recreation-and-sports/locations/
+CURRENCY_EVIDENCE: Live session September 6, 2026 – January 3, 2027, Sundays 3:15–4:40 PM, capacity 100.
+FINDER_CONFIDENCE: medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Exists in the live catalogue and nowhere on the website, which is exactly the kind of thing a family never finds. But it carries no disability eligibility prose, so whether it belongs in Layer 1 or is simply a gender-segregated swim needs one check.
+SOURCE_SECTION: ActiveNet REST API, keyword "Therapeutic"
+
+### 17. Next Step to Active Living — Zumba® Therapeutic, streams "(CR)" and "(I)"
+KIND: program
+CATCHMENT: as NSTAL (record 1) — Mississauga or Halton residents.
+DISABILITY_HOOK: inherits NSTAL's — "An adult day program for persons with an acquired physical disability", "Age 21 or older with a primary diagnosis of an acquired physical disability".
+AGES: "21 and up" in the live catalogue, matching NSTAL.
+COST: NOT PUBLISHED.
+ROUTE: via NSTAL intake (Central Registry + physician referral), then activemississauga.ca.
+URLS: ActiveNet REST list API — LOADED-OK
+CONTACT: Dawn Pech — dawn.pech@mississauga.ca · 905-615-4820 ext. 2294
+CURRENCY_EVIDENCE: Two parallel live sessions, Wednesdays 2:30–3:30 PM, July 8 – September 23, 2026.
+FINDER_CONFIDENCE: medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Not a separate program — it is NSTAL programming visible in the catalogue, and useful as corroboration that NSTAL is actively running. The `(CR)` and `(I)` suffixes are unexplained by any source and read as a supported stream versus an independent stream; worth folding into the NSTAL row's description only if someone confirms what they mean. Do not invent the expansion.
+SOURCE_SECTION: ActiveNet REST API, keyword "Therapeutic"
+
+### 18. Fine Art Studio Fundamentals Adapted — age band discrepancy
+KIND: correction
+CATCHMENT: Living Arts Centre, Mississauga.
+DISABILITY_HOOK: City page — "learning, intellectual or physical disability". Catalogue description — "…perhaps you enjoy the sensory aspect of drawing, painting, sculpting and mixed media… **Caregiver participation may be required to assist within the program.**"
+AGES: **Live catalogue says 13–17** ("At least 13 yrs but less than 18"); the City's adapted-programs page says 13–18.
+COST: NOT PUBLISHED. Payment term is "Fall 50% now+50% Oct 5".
+ROUTE: activemississauga.ca, activity id 139911.
+URLS: ActiveNet REST detail `rest/activity/detail/139911` — LOADED-OK · https://ca.apm.activecommunities.com/activemississauga/Activity_Search/fine-art-studio-fundamentals-adapted-13-17/139911 — NOT LOADED (JS)
+CONTACT: recreation.support@mississauga.ca · 905-615-3200 ext. 8147
+CURRENCY_EVIDENCE: Live Fall 2026 session, Mondays 5:00–6:30 PM, September 28 – November 23, 2026, 8 spots open.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Take the catalogue's 13–17 over the page's 13–18 — the catalogue is the system a family actually registers in, and its slug literally reads `fine-art-studio-fundamentals-adapted-13-17`. Also note the caregiver-participation condition, which the City page does not state.
+SOURCE_SECTION: ActiveNet REST API, keyword "Adapted"

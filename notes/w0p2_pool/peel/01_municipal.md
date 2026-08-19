@@ -253,3 +253,32 @@ Confirmed from the Mississauga root sitemap that the City publishes at least one
 - **Confidence:** high
 - **New?** Yes (as a governance/plan reference, low family-facing value).
 - **⚠ The 2024 Annual Accessibility Status Update PDF is a SCANNED IMAGE** — 10.2 MB, 21 pages, and `pypdf` extracted only 770 characters of junk. It needs OCR or a browser read. Listed in BROWSER-NEEDED.
+
+---
+
+# MISSISSAUGA — LIVE CATALOGUE EVIDENCE (ActiveNet REST API, read directly)
+
+The registration catalogue `anc.ca.apm.activecommunities.com/activemississauga` is a JavaScript app that WebFetch cannot read, **but its REST API answers unauthenticated `curl` POSTs**. I queried it for `Adapted`, `Snoezelen`, `Sensory`, `Children in Motion`, `Multi-Sport` and `Therapeutic` and de-duplicated **71 live session records**. This is dated, first-party currency evidence for the Adapted and Therapeutic records — not a page that merely exists.
+
+**Endpoint that works:** `POST https://anc.ca.apm.activecommunities.com/activemississauga/rest/activities/list?locale=en-US` with header `page_info: {"order_by":"","page_number":N,"total_records_per_page":20}` and body `{"activity_search_pattern":{"activity_select_param":2,"activity_keyword":"<kw>"},"activity_transfer_pattern":{}}`.
+
+**What the live catalogue shows (Fall 2026 season, seasons labelled "2026 Fall" / "2026 Summer"):**
+- **Swim For Life 1-3 Adapted** — "At least 4y 9m but less than 18", running at **11 community centres** (Carmen Corbasson, Huron Park, Malton, Mississauga Valley, Clarkson, Churchill Meadows, Burnhamthorpe, Frank McKechnie, River Grove), Sept 26 – Dec 15 2026, capacity 5 per session.
+- **Swim For Life 4-8 Adapted** — same age band, Carmen Corbasson.
+- **Swim for Life Preschool A-B Adapted** — "At least 3 but less than 6", Burnhamthorpe and Malton, Sept 28 – Dec 15 2026, capacity 4. **The City page did not mention a preschool adapted stream at all.**
+- **Ice Skating Adapted (6-12)** and **Ice Skating Adapted (13 +)** — Erin Mills Twin Arena, Sept 26 – Dec 12 2026. Description confirms the support-person rule: "This program is designed for individuals with disabilities that require accommodations… Each participant is required to provide their own support person to be on the ice with them. The support person must wear skates and be a strong en[ough skater]…"
+- **Fine Art Studio Fundamentals Adapted (13-17)** — Living Arts Centre, Mon 5:00–6:30 PM, **Sept 28 – Nov 23 2026**, 8 spots open. Note: the catalogue says **13–17**, the City page says 13–18. Description: "…perhaps you enjoy the sensory aspect of drawing, painting, sculpting and mixed media… Caregiver participation may be required to assist within the program."
+- **Snoezelen Pool Program** and **Drop In Snoezelen Pool Program** — Malton Community Centre, ages "1 and up", Sun, Sept 13 – Dec 20 2026.
+- **Sensory Friendly Swim** — ages "Any", at Churchill Meadows, Frank McKechnie and Mississauga Valley, Sept 14 – Dec 31 2026, capacities 25–74.
+- **Therapeutic Time** (and Drop In) — ages "6 and up" or "Any", at Carmen Corbasson, Mississauga Valley, Huron Park and Malton.
+- **Aqua Cycle-Therapeutic** (and Drop In) — ages "15 and up", at Clarkson, Meadowvale and Mississauga Valley, Sept 28 – Dec 18 2026.
+- **Drop In Stretch & Tone Therapeutic** — "14 and up", Malton, to Dec 31 2026.
+- **Drop In Yoga Therapeutic H2O** — "15 and up", Burnhamthorpe, Sept 24 – Dec 17 2026.
+- **Fun Swim For Women and Girls – Therapeutic Pool** — "6 and up", Carmen Corbasson, Sept 6 2026 – Jan 3 2027, capacity 100. **Not named on any City page I loaded** — a women-and-girls-only session in the therapeutic pool.
+- **Next Step to Active Living – Zumba® Therapeutic (CR)** and **(I)** — ages **21 and up**, Wed 2:30–3:30 PM. Two parallel streams; the `(CR)` / `(I)` suffixes are unexplained in the catalogue and are worth one question — they read as a care-receiver-with-support stream versus an independent stream.
+
+**What the API does NOT give:** prices. The list response returns fees only as a "View fee details" link, and the detail endpoint (`rest/activity/detail/<id>`) carries season and payment-term fields ("Fall 50% now+50% Oct 5") but no dollar figure. **No Adapted or Therapeutic price appears anywhere in my output.** Fees remain BROWSER-NEEDED.
+
+**Two small corrections this produced:**
+- Fine Art Studio Fundamentals Adapted is **13–17** in the live catalogue, not 13–18 as the City page states.
+- Adapted swimming has a **preschool (3–6) stream** the City's adapted-programs page omits, and runs at far more sites than the page implies.

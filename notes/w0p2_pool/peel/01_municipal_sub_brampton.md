@@ -266,3 +266,150 @@ Method note: brampton.ca served fine to `curl -sL` with a normal browser UA. Sha
 - **Accessibility Advisory Committee** — https://www.brampton.ca/EN/City-Hall/Council-Committees/Pages/Accessibility-Advisory-Committee.aspx — **LOADED-OK (200) but the page body is essentially EMPTY over curl**: it renders only the City Clerk's Office contact block (2 Wellington Street West, 311 / 905-874-2000, TTY 905-874-2130, cityclerksoffice@brampton.ca). Membership, meeting schedule, agendas and minutes did not appear in the served HTML. **JS-only — see BROWSER-NEEDED.** The MYAP confirms the committee is real and active ("Review membership of the AAC to ensure that there are a minimum number of members who have lived experience with a disability"). Agendas/minutes are on pub-brampton.escribemeetings.com.
 - **Accessibility Office contact (canonical)**: City Clerk's Office, 2 Wellington Street West, Brampton, ON L6Y 4R2; Tel 905-874-2101 | TTY 905-874-2101; accessibility@brampton.ca. Feedback form: https://forms.office.com/r/VrC2DGaYQE
 
+---
+
+## BRAMPTON LIBRARY (Brampton Public Library)
+
+Note on URLs: the library site is on a different platform (Sandbox Software) at www.bramptonlibrary.ca. Its paths are inconsistent — `/programs-and-services/services/accessibility` and `/services/accessibility/services-for-people-with-disabilities` both resolve, but guessed variants (`/your-library/accessibility`, `/sitemap`) return 404. Crawl the nav, do not guess.
+
+### Visiting Library Service (VLS) — Brampton Library home delivery
+- **What it is**: Free home delivery of library materials to homebound Brampton residents, by volunteers.
+- **Who runs it**: Brampton Library, Volunteer Services.
+- **Catchment**: "homebound Brampton Residents".
+- **Disability hook — eligibility QUOTED VERBATIM**:
+  > "If you want to borrow library materials but are unable to visit a branch, our Visiting Library Service may be able to help. The Visiting Library Service delivers library materials to homebound Brampton Residents through the help of volunteers. **This free service is available to residents who cannot visit the library because of age, a physical or visual disability, or temporary immobilization due to illness or injury.** Library staff select materials based on your preferences and requests, including large print and standard print books, audiobook discs, movies, and materials from our multicultural collections."
+  >> FILTER NOTE: the qualifying grounds are **age, physical disability, visual disability, or temporary immobilization from illness/injury**. As published this does NOT name intellectual, developmental, psychiatric or hearing disability. Same shape of narrowing as the snow-removal program — quote it, don't broaden it.
+- **Ages**: none published; open to anyone meeting a ground above (age is one route, not a requirement).
+- **Cost**: free — "This free service is available to…"
+- **How to apply**: online "Apply for Visiting Library Service" application, or a paper form — "Print copies are available at your nearest neighbourhood library branch. To submit a paper application, email a pdf copy to vls@bramptonlibrary.ca or drop it off at any Brampton Library branch to the attention of the Supervisor, Volunteer Services."
+- **URLs**:
+  - Parent: https://www.bramptonlibrary.ca/programs-and-services/services/accessibility — LOADED-OK (200)
+  - Child: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities — LOADED-OK (200)
+- **Contact**: 905-793-4636 ext. 74228; TTY 1-866-959-9994; vls@bramptonlibrary.ca
+- **Currency evidence**: site footer "©2026 Brampton Public Library"; page live and application link active as of 2026-08-19.
+- **Confidence**: **high**. **New?**: YES.
+
+### CELA accessible collection via Brampton Library (print disability)
+- **What it is**: Access to the Centre for Equitable Library Access collection through a Brampton Library membership. "More than 1 million titles in accessible formats, including DAISY audio, DAISY text, Braille, PrintBraille, eBraille, ePub, Word, and HTML" — with "Materials available for download (online) **or home delivery by mail**."
+- **Disability hook — eligibility QUOTED VERBATIM**:
+  > "The CELA collection is available to library customers with a print disability. A print disability is a learning, physical, or visual disability that prevents a person from reading conventional print. Print disabilities include, but are not limited to: **Learning disability**: An impairment relating to comprehension. **Physical disability**: The inability to hold or manipulate a book. **Visual disability**: Severe or total impairment of sight or the inability to focus or move one's eyes."
+  > "The CELA collection is also available to educators and professionals who work with people with print disabilities."
+  >> Note this one DOES cover learning disability — broader than VLS. A dyslexia diagnosis qualifies.
+- **Ages**: none; collection includes "favourites for kids and teens".
+- **Cost**: free with a library card.
+- **How to apply (VERBATIM)**: "Self-register on the CELA website. If you have any further questions about CELA services, email them directly at help@celalibrary.ca or call 1-855-655-2273 for support. Alternatively, you can contact Brampton Library staff." Educators/professionals: CELA Educator Access Program (https://celalibrary.ca/educators) or Client Access Support Program (https://celalibrary.ca/client-access-support-program).
+- **URL**: https://www.bramptonlibrary.ca/books-and-more/accessible-collections — LOADED-OK (200). Note https://www.bramptonlibrary.ca/index.php/library-services/accessibility (the URL the City's own accessibility Resources page links to) **redirects** here — the City's link text is stale but the destination is live.
+- **Confidence**: high. **New?**: YES (CELA itself is national; the Brampton Library route into it is the local delivery agent, which is what the brief asks us to capture).
+
+### Brampton Library accessible collections and reading aids (in-branch, no application)
+All free with a library card; no eligibility test published except where noted. From https://www.bramptonlibrary.ca/books-and-more/accessible-collections — LOADED-OK (200):
+- **DAISY audiobooks on CD** — "Brampton Library has a deposit collection of DAISY audiobooks on CD available **for exclusive use by customers with a print disability**." (the one collection with a stated disability gate)
+- **Victor Reader Stratus DAISY reader** — "Two different models… are available to borrow from Brampton Library."
+- **C-Pen ReaderPen** — "a portable, text-to-speech scanning tool… designed to assist those with a learning disability such as dyslexia or dyspraxia, and can aid individuals with low vision."
+- **Envoy Connect** — "a simple, easy-to-use audio player designed for people with print disabilities… compatible with DAISY-format audiobooks and magazines from CELA."
+- **Children's Braille books** (search "Junior Braille"); **Large Print Books** ("at least 13-point font… available at all Library branches"); **Decodable Books** ("phonics-based approach to help new or struggling readers"); **VOX Books** (picture books with attached audio readers); **Closed-captioned Films**; **Described Videos**; **Audiobooks on CD**.
+- **Deposit Collections** — "Brampton Library provides recreational reading and listening collections to retirement homes and other long-term care facilities for use by residents. The collections are changed up to four times per year." Contact 905-793-4636 ext. 74228 / TTY 1-866-959-9994. (Institutional; mostly 65+ but not exclusively.)
+- Confidence: high. New?: YES.
+
+### Assistive technology and equipment in Brampton Library branches
+From https://www.bramptonlibrary.ca/programs-and-services/services/accessibility/assistive-technology-and-equipment — LOADED-OK (200). Free, in-branch, no application. Branch availability is published per item — useful, because it is NOT uniform:
+- **Adjustable Workstations** — Chinguacousy, Four Corners, South Fletcher's.
+- **Large Trackball Mouse** ("requires less fine motor control") — Chinguacousy, Cyril Clark, Four Corners, Gore Meadows, Mount Pleasant Village, South Fletcher's, Springdale.
+- **Large Print Keyboards** — "Available at all Brampton Library branch locations."
+- **Magnifying Sheet Lens** — Chinguacousy, Cyril Clark, Four Corners, Gore Meadows, Mount Pleasant Village, Springdale.
+- **Walkers** — "A walker is a tool designed for persons with disabilities or older adults who need support to maintain balance or stability while walking." Available at Chinguacousy, Cyril Clark, Four Corners, Gore Meadows, Mount Pleasant Village, South Fletcher's.
+- **ZoomText** (magnification/screen reading) — all branches. **BrowseAloud Plus** (text-to-speech) — on branch computers.
+- **TTY**: "Brampton Library provides better communication for customers with a hearing or speech disability by enabling them to use their own TTY devices from home to contact the library directly. Talk to the Brampton Library using TTY and call **1-866-959-9994**."
+- Confidence: high. New?: YES.
+
+### Memory Care Kits — Brampton Library
+- **What it is (VERBATIM)**: "Memory care kits are now available in our catalogue for those experiencing dementia and memory loss to enjoy with loved ones and caregivers. Each kit contains a variety of items that exercise the brain and encourage social connection, including puzzles, games, conversation cards, books, sensory activities, and more. There are kits for early, mid, and late stage memory loss, as indicated on each title."
+- **Disability hook**: dementia/memory loss. Explicitly framed for the person AND their caregivers — directly relevant to our caregiver user.
+- **Ages**: none published. NB dementia skews 65+, but the kits are not age-gated and young-onset dementia is in scope.
+- **Cost**: free with a library card. **Loan terms (VERBATIM)**: "Each Brampton Library cardholder may borrow five (5) kits for up to 21 days… Returns must be made in person to a Library staff member during open hours… please do not attempt to return a kit through a book return/dropbox." Available at all branches, first-come first-served, holds via the catalogue.
+- **How to apply**: no application — place a hold with a library card.
+- **URL**: https://www.bramptonlibrary.ca/memory-care-kits — LOADED-OK (200). (Guessed path /books-and-more/library-of-things/memory-care-kits → 404; the real path is the short one.)
+- **Contact**: 905-793-4636.
+- **Confidence**: high. **New?**: YES.
+- Also on this page, the library's own referral list (third-party, routing knowledge only): Alzheimer Society of Peel, Alzheimer Society of Canada, Forward with Dementia, Schlegel-UW Research Institute for Aging, Canadian Dementia Learning and Resource Network, Dementia Friendly Canada, City of Brampton Adult 55+ Community Groups, Age Friendly Brampton.
+
+### Brampton Library — accessibility governance
+- Statement (VERBATIM): "Brampton Library is committed to making its resources and facilities accessible to everyone: **people with disabilities, their families, and/or caregivers**. We provide equitable library services to all Brampton residents."
+- "Brampton Library is a dedicated member of the City of Brampton's Accessibility Advisory Committee."
+- Library has its **own** Multi-Year Accessibility Plan (its second) plus 2020 and 2023 Accessibility Compliance Reports, all published as PDFs from the accessibility page.
+- Feedback routes: in person; comment cards at all branch desks; **905-793-4636 ext. 74311** or **TTY 1-866-959-9994**; chieflib@bramptonlibrary.ca; by mail to Chief Librarian, Brampton Library, Corporate Services, 65 Queen Street East, Brampton, ON L6W 3L6.
+- **Sensory kits / sensory space at the library**: NOT FOUND as a distinct library service. The library's "Library of Things" carries Memory Care Kits, Seasonal Activity Kits, ROM Passes, GoPro kits, telescopes, radon detectors and board games — no sensory kit. The only sensory space found in Brampton is the City's Multi-Sensory Room at Paul Palleschi Recreation Centre (above), not a library one. The library's accessibility page links out to the third-party "Autism Resource Hub: list of sensory-friendly venues and businesses" (https://autismresourcehub.org/places) rather than offering its own. Treat as a soft absence — see hunt log.
+
+---
+
+## CORRECTION CHECK — ActiveAssist (already carried; current figures captured verbatim)
+
+### ActiveAssist (City of Brampton) — CURRENT amounts and eligibility, verbatim
+- **What it is (VERBATIM)**: "ActiveAssist is a fee subsidy program offered by the City of Brampton, designed to help low-income families and individuals in Brampton participate in Recreation programs. Confidentiality is always maintained. This assistance is given in the form of a credit to your account."
+- **What the credit buys (VERBATIM)**: "Subsidy credits can be used towards: Most registered programs / Drop-in programs / Memberships / *some exclusions apply"
+- **DOLLAR AMOUNT — CURRENT, VERBATIM**:
+  > "Once your application is received and approved, your account will be activated. Staff will apply the subsidy amount to the primary account holder as a single lump sum payment in the amount of **$275 for each eligible member of the family** (e.g. An approved family of four (4) would receive **$1,100.00**)."
+  > "Once approved, you qualify for the program for **2 years**."
+  > "Please Note: Expired ActiveAssist subsidy allocation will not be automatically renewed for you. If your ActiveAssist subsidy has expired and you would like to renew, please re-apply…"
+- **INCOME THRESHOLDS — CURRENT, VERBATIM** (from the "Confirm if you Qualify" page; "Note: This chart is based on Statistics Canada's Low Income Cut-Offs (LICO)"):
+  | Family Size | Maximum Income |
+  |---|---|
+  | 1 Person | $25,909 |
+  | 2 Persons | $31,533 |
+  | 3 Persons | $39,265 |
+  | 4 Persons | $48,986 |
+  | 5 Persons | $55,781 |
+  | 6 Persons | $61,862 |
+  | 7 Persons or more | $67,944 |
+- **Other eligibility (VERBATIM)**: "1. Resident of Brampton. 2. Dependents over the age of 18 enrolled in full-time school and living in the same household as the applicant, must include proof of Full Time Enrollment with the application (e.g. transcript, timetable or letter from education institution). A dependent over the age of 18 who is working and living in the same household as the applicant, must apply on their own and provide a copy of their own Notice of Assessment."
+- **DISABILITY ROUTE IN (VERBATIM)**: under "Proof of Income → Net Family Income", the accepted documents include "**Ontario Works and Ontario Disability Program Drug Benefit Eligibility Card**". So an ODSP drug benefit card alone proves income — no Notice of Assessment needed. Also accepted: Canada Child Tax Benefit Notice; GST/HST Credit Notice; (individual) CRA Notice of Assessment (T451), GST/HST Credit Notice, Trillium Benefit Notice.
+- **Newcomers (VERBATIM)**: "Newcomers/refugees who have landed within the last 12 months, MUST provide BOTH of the following documents: Government of Canada Confirmation of Permanent Residence; OR Refugee Protection Claimant Document; and Proof of Residency."
+- **Credit rules (VERBATIM)**: "Please note: The credit has no real cash value. Any refunds from cancelled or withdrawn programs will be returned to your account as a credit. Any unused credits remaining at the end of your enrolment period cannot be carried over, transferred to another individual family member, or redeemed for cash."
+- **How to apply (VERBATIM)**: "There are three easy ways to apply for ActiveAssist: Online (must attach required documentation with application) / Pick up or drop off an application form at any Brampton Recreation Centre / By mail to: ActiveAssist Brampton, 2 Wellington St. W., Brampton, ON L6Y 4R2"
+  - Online form: https://workflow.brampton.ca/appbuilder/forms?code=8109000D3AF35E5711EEC9C441BF4CB1&Process=ActiveAssist
+  - Fillable PDF: https://www.brampton.ca/EN/residents/Recreation/Connections/Documents/ActiveAssist%20-Program-Application-Form.pdf
+- **LIVE SERVICE NOTICE (VERBATIM) — dated currency evidence and an operationally useful caveat**:
+  > "Please note that we are experiencing an influx of Active Assist applications resulting in longer wait times for approvals. Staff are working diligently to process applications as quickly as possible. We appreciate your patience during this time. Please email recreation@brampton.ca should you have any questions."
+  Present on the page as of 2026-08-19. Worth surfacing to a caregiver — apply early, expect a delay.
+- **URLs**: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/welcome.aspx — LOADED-OK (200); https://www.brampton.ca/EN/Residents/Recreation/Active-Assist/Pages/Confirm-If-You-Qualify.aspx — LOADED-OK (200); FAQ https://www.brampton.ca/EN/residents/Recreation/Customer-Care/Pages/Active-Assist-FAQs.aspx
+- **Contact**: recreation@brampton.ca; activeassist@brampton.ca; 311 / 905-874-2000.
+- **Confidence**: high.
+- **>> CORRECTION FLAGS**: check the carried row against (a) **$275 per eligible family member**, lump sum; (b) **2-year** approval term with NO auto-renewal; (c) the **LICO table above**; (d) the ODSP drug benefit card as sufficient income proof; (e) credits are non-transferable, non-cashable, non-carry-over; (f) the current application backlog notice.
+- **NOT a disability program**: ActiveAssist is purely income-tested — no disability hook in its own eligibility. Its disability relevance is (i) the ODSP-card proof route and (ii) that it **stacks conceptually with** the separate Accessibility Support Discount. The site does not say whether the two can be combined — **UNSETTLED, worth a call to activeassist@brampton.ca.**
+
+---
+
+## PROPERTY TAX
+
+### Property Tax Assistance Program for Eligible Low Income Seniors and Disabled Taxpayers (City of Brampton)
+- **What it is (VERBATIM)**: "The City of Brampton offers a tax rebate on annual property taxes for low income seniors and low income persons with disabilities who own and occupy their own home. The rebate is applied to your account to offset property taxes. **This program replaces the previous programs offered by the City and the Region of Peel.**"
+  >> **CORRECTION FLAG — READ THIS.** We carry "Peel Property Tax Rebate for Persons with Disabilities" as a Region of Peel row. The City of Brampton's own tax page states the Region's program has been **replaced** by this City-administered one. For a Brampton resident, the correct program to route to is the CITY's, applied for through the City Tax Office — not the Region. Our carried Peel row needs verifying and probably re-scoping (it may still be right for Mississauga/Caledon — out of my scope, flag to those agents).
+- **Who runs it**: City of Brampton, Tax Services / Treasurer.
+- **Catchment**: Brampton — "The taxpayer has been assessed as an owner of the residential property located in the municipality for at least one year."
+- **Disability hook — eligibility QUOTED VERBATIM**:
+  > "Eligibility requirements are a combination of both taxpayer and property status. For the taxpayer to be eligible: Low-income seniors or disabled taxpayers are eligible to apply if: they are 65 years of age and in receipt of the Guaranteed Income Supplement (GIS) under Part II of the Old Age Security Act, **or the person is disabled and in receipt of benefits under the Ontario Disability Support Program Act**. The taxpayer has been assessed as an owner of the residential property located in the municipality for at least one year."
+  > "For a property to be eligible: It must be in either Residential or Farm Class / It is the principal residence of the owner or the spouse of the owner / Every owner of the property is either an eligible owner or the spouse of an eligible owner."
+  >> The disability route is a **hard ODSP gate** — "in receipt of benefits under the Ontario Disability Support Program Act". Not DTC, not a doctor's note. ODSP receipt or nothing. There is no separate income test on the disability route: being on ODSP IS the test. **This makes it a clean, high-value cross-reference from a program we already carry** — any Brampton homeowner on ODSP should be told about this.
+  >> The 65+/GIS route is out of our population scope; the ODSP route is squarely in it (under-65 ODSP homeowners).
+- **Ages**: no age requirement on the ODSP route.
+- **Cost/value QUOTED VERBATIM**: "Effective 2023, the rebate amount includes an annual adjustment to the property tax rebate amount equal to the Toronto CPI level. **The amount of the rebate for the 2026 tax year is $590.00.**"
+  >> Note the amount is CPI-indexed annually — a standing freshness trigger. Capture 2026 = $590.00 and re-verify each tax year.
+- **How to apply (VERBATIM)**: "Eligible seniors or disabled taxpayers must **apply annually**. Applications must be made by **December 31st of the current taxation year**."
+  > "How to get an Application: Download a copy of the Property Tax Assistance Program Application / Call the Tax Office at 905.874.2000"
+  - Application PDF: https://www.brampton.ca/EN/residents/Taxes-Assessment/Documents/eForms/eldapp.pdf
+  >> ANNUAL re-application with a **December 31 deadline** — a strong proactive-reminder candidate. Missing the date forfeits the year.
+- **Authorising by-laws (all linked from the page)**: By-law 057-2010 (https://www.brampton.ca/EN/City-Hall/Bylaws/Archive/057-2010.pdf), as amended by By-Law 254-2017 (.../254-2017.pdf) and By-Law 68-2022 (.../068-2022.pdf).
+- **URLs**:
+  - Parent: https://www.brampton.ca/EN/residents/Taxes-Assessment/Pages/Welcome.aspx — LOADED-OK (200)
+  - Child: https://www.brampton.ca/EN/residents/Taxes-Assessment/taxation/Pages/tax-adjustments-rebates.aspx — LOADED-OK (200)
+- **Contact**: Tax Services, 905-874-2000, or 311 within city limits.
+- **Currency evidence**: page states the rebate amount **for the 2026 tax year** — current-year figure, refreshed for the live taxation year.
+- **Confidence**: **high**.
+- **How found**: Taxes & Assessment index → "Tax Adjustments, Appeals & Rebates". NOT linked from the accessibility section — a second reason the corporate tree had to be crawled independently of the accessibility tree.
+- **New?**: YES as a City of Brampton row; and it **supersedes/corrects** the carried Peel row for Brampton residents.
+
+### Not disability-relevant (checked and excluded, same page)
+- **Charities Rebate Program** — Municipal Act s.361, 40% rebate, for "eligible registered charities occupying commercial or industrial property". Organisation-facing, no disability hook. Out of scope per the brief.
+- **Section 357/358 tax appeals and adjustments** — general assessment-error relief, $30 per application per year, no disability hook. Out of scope.
+- **No property tax DEFERRAL program** for people with disabilities was found on the City's tax pages — only the rebate above.
+

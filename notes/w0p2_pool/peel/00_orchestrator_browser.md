@@ -337,3 +337,133 @@ misleading: for most of them the City adapts the *activity*, and the family stil
   the child can follow directions with limited prompting, interact in a group, and follow the Camper
   Code of Conduct.
 - **Disposition: SHIP** (program) **+ DEPTH** (the caveats attach to any Mississauga camp answer).
+
+---
+
+## 5. BRAMPTON — a second recreation benefit, a closed-today seasonal grant, and an inclusion layer
+
+Reached from the City's own accessibility index
+(`https://www.brampton.ca/EN/City-Hall/accessibility/Pages/Welcome.aspx` — LOADED-OK) and its
+**Resources** page (`.../Pages/Resources.aspx` — LOADED-OK), which is the curated human-built list
+v1.13 tells us to open first. That Resources page is the only place on brampton.ca that links the
+Snow Removal Assistance Program and the recreation inclusion tree from the same index.
+
+We carry **ActiveAssist (Brampton)** and nothing else municipal for Brampton.
+
+### 5a. Accessibility Support Discount — City of Brampton — SHIP
+**A second, disability-specific Brampton recreation benefit that is NOT ActiveAssist**, though it
+lives under the ActiveAssist URL path and shares its mailbox — which is exactly why it reads as the
+same program and is not.
+- **URL LOADED-OK (browser):** `https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx`
+- **Value, quoted:** "Eligible applicants can obtain a Accessibility Support Discount (**20% discount
+  off the current rates**) for an **annual City of Brampton Fitness or Swim/Skate Membership**.
+  Discounts are applied in accordance with the City of Brampton User Fee By-law."
+- **Eligibility, quoted:** "Individuals with a permanent, temporary episodic disability or medical
+  condition **lasting 12 months or longer** may qualify… Those who have disabilities or medical
+  conditions that are **not fully corrected by technical/assistive aids** (e.g. glasses, hearing
+  devices, etc.), and **significantly affect daily activities** (e.g. mobility, communication,
+  learning, self-care, etc.) may be eligible."
+  And, from the collapsed FAQ panel: "You may qualify for the discount if you have a permanent,
+  temporary, or episodic disability or medical condition that is expected to last 12 months or
+  longer."
+- **⚠ Documentation, quoted from the hidden FAQ — this is the operational tail and it is the useful
+  part:**
+  > "Applicants with a **permanent** disability or medical condition must provide: Proof of identity;
+  > Proof of Brampton residency; **one approved government-issued document (i.e. Disability Tax
+  > Credit certificate, Ontario Disability Support Program (ODSP) documentation, or Passport Program
+  > documentation)**."
+  > "Applicants with a **temporary** disability or medical condition must provide: Proof of identity;
+  > Proof of Brampton residency; A completed Eligibility for Accessibility Support Discount
+  > Declaration Form; **Physician's Reference Form completed by a qualified healthcare
+  > professional**."
+  **A DTC certificate, ODSP letter or Passport paperwork is a complete proof on its own** — three
+  documents our families already hold, and no doctor's appointment needed on the permanent route.
+  That is a genuinely actionable sentence.
+- **No income test is published** — this is a disability discount, not a low-income one, and it
+  therefore **stacks conceptually with ActiveAssist rather than replacing it**. Whether they combine
+  in practice is not published → verification item.
+- **Renewal:** "Annual memberships are valid for one year and must be renewed annually to maintain
+  access and eligibility."
+- **Apply:** download the fillable Accessibility Support Discount Application Form (PDF); email to
+  **activeassist@brampton.ca**.
+- **Contact:** activeassist@brampton.ca.
+
+### 5b. Snow Removal Financial Assistance — City of Brampton — SHIP, and it is CLOSED TODAY
+- **URL LOADED-OK (browser):** `https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx`
+- **What, quoted:** "City Council has authorized a Financial Assistance Program to help senior
+  citizens and people with disabilities with costs incurred from hiring a service provider to remove
+  snow from their sidewalks and driveways. Qualifying applicants can receive a grant of **up to $300
+  for non-corner lot properties or up to $400 for corner lot properties** with sidewalks on two sides
+  of the property and where both sidewalks are not cleared by City forces."
+- **⚠ Eligibility, quoted — and this is the measured trap, live:**
+  > "Be 65 years of age or older at the date of application **or be an applicant with a permanent
+  > physical disability**."
+  Plus: owner or primary renter must occupy the property; not have claimed a credit on another
+  property the same season; **not live in a condominium** where the corporation handles snow removal;
+  one application per municipal address.
+  **"Permanent PHYSICAL disability" is a hard narrowing.** This is the same clause that burned an
+  earlier sweep on an "Independent Living" program. A Brampton household whose disabled member has a
+  developmental disability, autism, a mental-health disability or an episodic condition **does not
+  qualify**, and Brampton's own Accessibility Support Discount (5a) would accept them. **The two
+  Brampton programs use opposite definitions of disability, and any answer naming both must say so.**
+- **⚠ SEASONAL WINDOW — phrase true in both windows, per the standing rule.** Quoted verbatim:
+  > "**Now Closed for 2025/2026!** The deadline for new applications was **April 30, 2026**."
+  > "…we are still accepting **Renewal and Reimbursement Forms** for existing approved applicants for
+  > the 2025/2026 winter season… must be submitted by **July 31, 2026**."
+  > "Applications for the **2026/2027** winter season are **expected to reopen in October 2026**."
+  So as of 2026-08-19: **new applications closed; the renewal/reimbursement window has also passed
+  (July 31); reopening is expected in about two months.** The correct phrasing carries the reopening
+  date, because a family reading this in October must not be told the program is closed.
+  **Refresh trigger: October 2026.**
+- **Contact / routes:** srfap@brampton.ca · fax 905-874-2599 · mail or drop-off at City of Brampton
+  Public Works, 1975 Williams Parkway, Brampton ON L6S 6E5 · Service Brampton — City Hall Kiosk,
+  2 Wellington Street West, Brampton ON L6Y 4R2 · EFT form to Accounts Payable Supervisor,
+  2 Wellington Street West 2nd Floor, L6Y 4R2, accountspayable@brampton.ca.
+- **Reimbursement mechanics (families miss this and lose the grant):** "2025/2026 Reimbursement Form
+  – Must be signed, dated, and submitted with all receipts. If receipts are not available, record
+  each snow clearing service with the date, cost, and service provider's signature. This form is
+  required for all applications, including online. **Reimbursement cannot be processed without it.**"
+  It is a reimbursement, not a service — the family pays a contractor first and claims back.
+
+**Cross-Peel structural note on `snow_or_yard_assistance`:** Brampton runs a reimbursement grant
+(§5b, permanent PHYSICAL disability only), Caledon runs a $500 grant (§3b, ODSP under-65),
+Mississauga was not found to run one on this pass (left to finder 01 — **not** asserted as an absence
+here). **Three municipalities, three different answers, in one region.** A single "Peel" row for this
+cell would be wrong for at least two-thirds of the region.
+
+### 5c. Brampton's recreation inclusion layer — SHIP / NEEDS-VERIFICATION
+- **URL LOADED-OK (browser):** `https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx`
+- **Integrated Support in Programs, quoted:** "The City of Brampton is committed to providing
+  recreational experiences to all individuals with various abilities. Our integrated program
+  encourages participants who have a disability to take part in registered programs with additional
+  support at a **2:1 ratio**." (Contrast Mississauga, which mostly asks the family to bring their own
+  support person — §4a. Brampton staffs it, at 2:1.)
+- **Multi-sensory Room at Paul Palleschi Recreation Centre**, quoted: "Sensory needs are met with
+  calming light features, sounds, and objects in our new, comfortable, and relaxing sensory space.
+  For information about drop-ins and rentals email **inclusionprograms@brampton.ca**." A named,
+  bookable sensory room — the Brampton counterpart to Mississauga's Snoezelen pool.
+- **Inclusion and Integration Participant Profile** — a required intake form:
+  `https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Documents/Inclusion_Integration_Participant_Profile.pdf`
+- **Inclusive registered and drop-in programs** (the program list itself):
+  `.../Pages/Inclusive-Registered-and-Drop-in-Programs.aspx` — not yet read; left to finder 01.
+- **Contact:** inclusionprograms@brampton.ca.
+- **Currency:** the same section carries a live call for feedback on the **2027–2031 Multi-Year
+  Accessibility Plan** and a fall registration date of **August 24** — both current.
+
+### 5d. Leads handed to the finders rather than worked here (avoid duplicate spend)
+- **Jerry Love Children's Fund** — named on Mississauga's Assistance programs index
+  (`https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/` —
+  LOADED-OK) alongside ActiveAssist: "This program helps hundreds of children enjoy the benefits of
+  recreation programs." Visible text, so finder 01's fetch reaches it. Needs its disability hook
+  tested — it may be a generic low-income fund.
+- **Brampton Library accessibility** (`bramptonlibrary.ca/index.php/library-services/accessibility`)
+  and **Mississauga Library accessibility** (`/library/using-the-library/accessibility`).
+- **Region of Peel Accessibility** (`https://www.peelregion.ca/accessibility` — LOADED-OK in browser
+  despite the long-poll caveat) names, as the Region's OWN accessibility resources, two agencies we
+  do not carry: **Canadian Mental Health Association – Peel Dufferin** and **EveryMind (for young
+  people and their families)**, alongside CHS and CNIB. Also published there: the **2026-2030
+  Municipal Accessibility Plan** (PDF, `/sites/default/files/2026-04/…`, plus an HTML text version
+  at `/about/accessibility/municipal-accessibility-plan-2026-2030`) and the **2025 Annual
+  Accessibility Status Report** (`/sites/default/files/2026-07/2025-Accessibility-Report.pdf`, text
+  version `/about/peel-region-2025-accessibility-status-report`). Those two documents are program
+  enumerations and are handed to finder 03.
