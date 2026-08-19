@@ -209,3 +209,122 @@ six-test bar; do not assume they ship on this mention alone.**
 
 **Proposed disposition:** SHIP (Streamlined Access as an `intake_routing` row for York) + a
 correction to `loc_loft_community_services` + three NEEDS-VERIFICATION agency leads.
+
+---
+
+## B6. ⛔ THE FRANCOPHONE LEAD IS REFUTED — New Leaf is NOT a designated French-language provider
+
+**This is a correction to a correction.** The W0 Part 2 York task brief carried, as a *"VERIFIED
+LEAD"*, that *"New Leaf: Living and Learning Together (Queensville, 905-478-1418) is a DESIGNATED
+French-language developmental-services provider serving York Region (found + verified by the Toronto
+V2 pass 2026-08-19)."* **It is not.** The claim fails on two independent legs.
+
+**Leg 1 — New Leaf's own site says the opposite of what the lead says it says.** newleaf.ca carries a
+header button reading *"Parlez-vous français ?"*. It is not a language toggle and not a service
+claim: it opens a hidden popup (`#mfn-popup-template-579` — a JS popup template, invisible to
+`get_page_text` and to every fetch-only agent; recovered by reading the node's `textContent`). Its
+complete text, verbatim:
+
+> *"Bonjour, bienvenue a New Leaf. Pour obtenir des renseignements sur les services en francais
+> offerts aux adultes ayant une deficience intellectuelle **a Toronto**, veuillez communiquer avec:
+> Services de l'Ontario pour les personnes ayant une deficience intellectuelle — Sans Frais:
+> 1-855-372-3858 · Appel local: 416-925-4930 · ATS: 416-925-0295 · Telecopieur: 416-925-3402 ·
+> Courriel: dsotr@surreyplace.on.ca · Site Web: www.dsotoronto.ca · Addresse postale: 2 Surrey Place,
+> Toronto, Ontario M5S 2C2"*
+
+That is a **referral away from New Leaf**, to **DSO Toronto Region**, and it is scoped to **Toronto**,
+not York. Reading it as evidence that New Leaf provides French-language services in York inverts it.
+(⚠ The block is also probably stale on its own terms: per the Toronto dossier, `dsotoronto.ca` 303s
+into a Surrey Place 404 and Surrey Place relaunched onto `surreyplace.ca`. Not our row, but flag it.)
+
+**Leg 2 — the independent directory record says English.** `centralhealthline.ca/displayservice.aspx?id=131216`
+— LOADED-OK, record **last updated 2025-12-16** — lists **"Languages: English"** for New Leaf, and
+"Area Served: East Gwillimbury and surrounding area".
+
+**Method note for the runbook:** this is the third instance in this project of a prior pass's
+*correction* being wrong, and it has a shape worth naming — **a French-language REFERRAL NOTICE on an
+agency's site reads, to a keyword sweep, exactly like a French-language SERVICE claim.** Designation
+is a legal status; check it against the regulation, never against the presence of French on the page.
+
+---
+
+## B7. ⭐ WHAT THE FRANCOPHONE AXIS FOR YORK ACTUALLY IS — read off the regulation
+
+**Source: O. Reg. 272/25 (Designation of Areas), made under the French Language Services Act.
+Made 2025-11-27 · Filed 2025-11-28 · Published on e-Laws 2025-11-28 · published in The Ontario
+Gazette 2025-12-13.** URL `https://www.ontario.ca/laws/regulation/r25272` — **LOADED-OK in the
+browser** (e-Laws is a JS app; WebFetch on `ontario.ca/laws/regulation/900398` returned a bare
+"e-Laws | Ontario.ca" shell with none of the schedule — a fetch-only agent gets nothing here).
+
+**The Table, item 6, verbatim:**
+
+| Item | Column 1 — Municipality or district | Column 2 — Area |
+|---|---|---|
+| **6.** | **Regional Municipality of York** | **City of Markham** |
+
+**So: the ONLY designated area in York Region under the French Language Services Act is the City of
+Markham.** Provincial services must be available in French in Markham; the other eight York
+municipalities are not designated areas. (For comparison, the same Table gives item 3 "City of
+Toronto — All", item 5 "Regional Municipality of Peel — Cities of: Brampton and Mississauga", and
+item 16 "County of Simcoe — Town of Penetanguishene, Townships of: Essa and Tiny".)
+
+**Two more facts off the same regulation, both dated and both phrased to stay true in either window:**
+- **O. Reg. 407/94 (Designation of Additional Areas) is REVOKED** by s. 3 of this regulation. Any
+  source still citing 407/94 for designated areas is out of date. Separately, the FLSA's own
+  **Schedule was repealed by 2021, c. 40, Sched. 13, s. 16, in force 2026-01-01** — read directly off
+  `ontario.ca/laws/statute/90f32`.
+- Section 2 of O. Reg. 272/25 makes a further round of amendments that **come into force on the later
+  of January 1, 2029 and the day the regulation was filed** — i.e. 2029-01-01. **Item 6 (York /
+  Markham) is neither amended nor revoked by section 2**, so the statement "Markham is York Region's
+  only FLSA-designated area" is true today and remains true after 2029-01-01.
+
+**Why this matters to us, concretely:** a francophone caregiver in Vaughan or Newmarket has no
+statutory French-service right from provincial offices, and one in Markham does. That is a real,
+checkable asymmetry inside a single region and exactly the kind of thing our answers should not
+flatten. **It also redirects finder 06's francophone sweep**: the productive question is not "which
+York agency is designated" — the designated-agency list is the separate O. Reg. 398/93 instrument —
+but "what serves francophone families in Markham, and where does everyone else in York get sent."
+
+---
+
+## B8. New Leaf: Living and Learning Together — a real, uncarried York DS agency (fee-for-service axis)
+
+The francophone claim is refuted, but **the agency itself is a genuine find** and it lands on the
+"fee-for-service developmental-services agencies" axis that the Toronto sweep measured at ZERO coverage.
+
+- **What it is:** a rural residential and day-support agency for adults with developmental
+  disabilities and dual diagnosis, on a 112-acre working farm.
+- **Who runs it:** New Leaf: Living and Learning Together Inc. — charity / DS transfer-payment agency.
+- **Catchment, quoted from newleaf.ca:** *"We own 11 properties across the northeast part of York
+  Region that span over 200 acres of land."* It names its partners as *"the Lake Simcoe Conservation
+  Authority and the Town of East Gwillimbury and Town of Georgina."* Healthline record: *"Area Served:
+  East Gwillimbury and surrounding area."* **In-catchment for York** — and it sits in the two
+  northern municipalities most likely to be thin in any York sweep.
+- **Disability hook — the eligibility prose, quoted from the healthline record (2025-12-16):**
+  *"Adults aged 18 and older with a dual diagnosis of developmental disability and emotional/behavioral
+  problems. Applicants must contact Developmental Services Ontario (DSO) for evaluation of medical and
+  psychological history."* And from newleaf.ca: *"individuals with developmental disabilities and/or
+  other complex needs"*, *"Typically, people in supported living require some level of support at all
+  times. New Leaf's homes are staffed on a 24-hour, 7-days-a-week basis."*
+- **Ages:** 18+. In our 0–65 band for the adult population.
+- **Services published on its own site:** Our Environment · Supported Living · Community Participation
+  Supports · **Fee For Service** · Service Enquiries. Named settings: woodshop, recreation and
+  expressive arts centre, greenhouses, cafe/industrial kitchen, indoor pool. Healthline adds
+  *"a supported living program offering 24-hour support across 13 homes."*
+  ⚠ **The "Fee For Service" line is the one to work up** — that is the Passport/OAP spend route and
+  it is the axis with zero coverage. Its terms are not published on the About page.
+- **How to apply:** through **DSO Central East Region** (adult DS is DSO-gated), plus a direct
+  "Service Enquiries" route on the site.
+- **URLs:** `https://newleaf.ca/about/` — **LOADED-OK** (browser; note `newleaf-livinglearning.com`
+  is NOT the domain — that guess was denied/failed, the live domain is `newleaf.ca`) ·
+  `https://www.centralhealthline.ca/displayservice.aspx?id=131216` — LOADED-OK (WebFetch).
+- **Contact (from newleaf.ca's own contact block):** 19601 Leslie Street, P.O. Box 230, Queensville,
+  ON L0G 1R0 · **(905) 478-1418** · fax (905) 478-8102 · `contactus@newleaf.ca`.
+- **Currency evidence:** healthline record updated **2025-12-16**; the site publishes a current
+  Strategic Plan, Executive Team, Board of Directors, Annual Reports and Broader Public Sector
+  Accountability pages — a live transfer-payment agency's reporting furniture.
+- **Confidence:** HIGH on the entity, catchment, eligibility and contact. Unsettled: the fee-for-service
+  terms and rates.
+- **New?** NOT in the York inventory.
+- **Proposed disposition:** SHIP as a `service_provider` local resource for York; the fee-for-service
+  terms → NEEDS-VERIFICATION (and probably the phone ledger).
