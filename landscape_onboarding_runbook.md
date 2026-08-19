@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.12 (2026-08-17 — W0: two Definition-of-Done items added — the candidate pool is committed, not just the scorecard, and a `row` disposition must name row ids that exist and classify into that area. Full history in the changelog below.)
+**Version:** 1.13 (2026-08-19 — W0 Part 2: eleven measured method findings from the Toronto retro folded in as one versioned edit; see the changelog. Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -13,6 +13,29 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.13 (2026-08-19)** — **the Toronto retro's eleven measured method findings
+  (`notes/w0p2_runbook_items.md`), one versioned edit.** The load-bearing ones: (1) the
+  v1.11 "CIOC caps at 145" rule was stated too generally — Toronto's index is not CIOC at all
+  and its cap is 500; the rule becomes *identify the platform first, then establish ITS cap
+  empirically* (a round number repeating across unrelated queries). (2) OR-matched keyword
+  enumeration under-recalls invisibly — drive the TAXONOMY for coverage, exact-phrase for
+  names, keywords as supplement. (3) The WebSearch 200 ceiling is **per agent-tree, not
+  session-wide** — a finder shares its budget with its own sub-agents; "I ran out of search"
+  is now a MANDATORY hunt-record line. (4) The municipal modality starts at the municipality's
+  own **accessibility/AODA services index** — Toronto's most productive page hangs off the
+  corporate AODA tree where a benefits-shaped crawl never goes. (5–6) The title-vs-eligibility
+  trap generalises to the URL PATH (three in-scope Toronto programs live under
+  `/seniors-services/`) and to the municipality's own disability TAG (Toronto's picker: 41
+  programs, its disability filter returns 6). (7) After a site relaunch a 404 means "URL
+  moved" until proven otherwise, and every stored URL for that org must be re-verified —
+  staging hosts are archives, never source URLs. (8) The PDF recipe: WebFetch writes the real
+  file to disk even when it reports corrupted binary — extract locally with `pypdf`. (9) `curl`
+  against the Wayback CDX API dates a program's disappearance — added to the verified-absence
+  method. (10) Finders write output files EARLY and re-save — a host sleep killed six finders
+  and only the one that had written survived intact. (11) A row edit carrying a FUTURE
+  effective date is written so it reads true in both windows ("runs until X and is not being
+  renewed", never "ended on X"), and the gate's hand read covers every scenario surfacing the
+  dated fact.
 - **v1.12 (2026-08-17)** — **two Definition-of-Done items, both added because something that
   looked green was not (session W0).** (1) **The candidate pool is committed, not just the
   scorecard.** E0d published "102 adjudicated-shippable finds" and committed its scorecard and
@@ -398,7 +421,7 @@ The modalities, each a genuinely different way of finding the same landscape —
 | Modality | What it is |
 |---|---|
 | CMSM/DSSAB programme pages | the service system manager's own site, including the A–Z index, not just disability-framed pages |
-| Municipal sites | **every lower-tier municipality**, separately — recreation and transit live here and differ town by town |
+| Municipal sites | **every lower-tier municipality**, separately — recreation and transit live here and differ town by town. **First step (v1.13): find the municipality's own accessibility / "services for people with disabilities" index** — Toronto's most productive page hangs off the corporate AODA section, not the social-services or recreation tree, so a benefits-shaped crawl never reaches it. It is a curated list a human already built. **But never use the municipality's own disability TAG as a scope filter** — Toronto's benefits picker enumerates 41 programs and its "People with a Disability" filter returns 6, excluding Fair Pass, the Hardship Fund and the Welcome Policy. And **the title-vs-eligibility trap applies to the URL PATH too**: three in-scope 18+ Toronto programs sit under `/seniors-services/` URLs. Read eligibility, never the label, the tag, or the path |
 | 211 Ontario | the community index, searched by need rather than by name |
 | Funding aggregators | charity and grant directories (the source class that found the whole 2026-08 charity batch) |
 | CTC / hospital / **school-board** family-resource guides | what the providers hand parents, which is often a better index than any government page. **Include both school boards** — E0c found the Catholic board's transition guide naming local agencies with addresses while the public board's named none |
@@ -424,6 +447,13 @@ relying on inheritance (a sub-agent may inherit the *session* model rather than 
 on a cheaper tier can silently spawn helpers on the expensive one). Declaration costs nothing and loses
 nothing; it is what makes the next wave able to decide the cap on evidence. **Whether to cap, and at what
 depth, is open — session E0d carries it.**
+
+**Finders WRITE OUTPUT FILES EARLY and re-save as they go (v1.13).** A host sleep killed six Toronto
+finders and a sub-agent mid-run; only the one that had already written its files kept its work product.
+A finder that holds everything in context until the end is one interruption away from losing all of it.
+Corollary, same run: delegated work OUTLIVES the agent waiting for it — extracts landed hours after the
+requesting agent was restarted, each fuller than the version it replaced. **Anything that reports "my
+sub-agent returned nothing" is re-checked on disk before it is believed.**
 
 **A flat curve from pass 1 is a finding about the sweep, not about the area.** Three passes that each surface
 nothing, in an area with 60,000 people and a recreation department, means the modality set was too narrow.
@@ -451,6 +481,20 @@ whichever modalities you happened to start with. A pass that only repeats earlie
    - **`https://r.jina.ai/<url>` extracts text from PDFs and clears most 403s.** Direct PDF fetches return
      unparsed binary. **The inner scheme must stay `https` — `r.jina.ai/http://…` fails with 422 every
      time.** That one detail opened two anchor-provider sites that had 403'd across three passes.
+   - **The local-PDF recipe (confirmed twice independently, Toronto):** WebFetch reports a large gov PDF
+     as corrupted binary **but writes the real file to disk and prints the path** — extract it locally
+     (`pypdf` is present on this machine; `pdftotext` is not). This turned four unreadable fetches into
+     three of one finder's five best findings.
+   - **`curl` against the Wayback CDX API dates a program's disappearance** (WebFetch is blocked for
+     web.archive.org; curl is not). It converts "the page is gone" into "the page went from live to
+     redirect between these two dates" — the strongest single leg of the Toronto Renovates absence.
+     Part of the verified-absence method.
+   - **A website RELAUNCH requires re-verifying EVERY stored URL for that org (measured, Toronto).**
+     Surrey Place and Community Living Toronto both relaunched inside one sweep window and both broke URLs
+     *partially* — a one-URL spot-check falsely clears the org. **After a relaunch, a 404 means "URL
+     moved" until proven otherwise — never "program ended"** (`cltoronto.ca/myjobmatch/` 404s; MyJobMatch
+     is live at myjobmatch.ca). Retired staging hosts may still serve old article bodies: useful as an
+     archive, never stored as a source URL.
    - **A CIOC community directory's keyword search** (`halton.cioc.ca`, `hipinfo.ca` and their kin) is
      `results.asp?STerms=<terms>`, with a `CMID=<n>` community filter and `CMType=L` to switch *areas
      served* → *located in*. Recover the parameters by fetching `<host>/pages/search-widgets` **and asking
@@ -459,14 +503,20 @@ whichever modalities you happened to start with. A pass that only repeats earlie
      returns a taxonomy node's full unpaginated list. **E0d found a second, easier route: the OpenCIOC
      platform is open source, and the parameter names can be read straight off its public GitHub source
      when the widget page resists.**
-   - **⚠ A CIOC keyword search SILENTLY CAPS its result set — measured at 145 records (E0d, 2026-08-13).**
-     Several different `STerms=` queries returned *exactly* 145, which is a ceiling, not a coincidence:
-     alphabetically-late entries are truncated away with no warning, no count and no "more results" marker.
-     **A capped search is not an enumeration.** Whenever a CIOC query returns the cap number, say so in the
-     hunt record and re-run it split — by `CMID=<n>` community, by taxonomy node via `tresults.asp?TC=`, or
-     by narrower terms — until each slice comes back under the cap. Recording "the directory lists N
-     providers" off a capped query is a false enumeration, and it fails silently in the direction that
-     looks like completeness.
+   - **⚠ A community-index keyword search SILENTLY CAPS its result set — and the cap is
+     INSTANCE-SPECIFIC (v1.13, correcting v1.11's "the cap is 145").** E0d measured 145 on Halton's CIOC
+     instance; Toronto's index (`211toronto.ca` → `211central.ca`) is **not stock CIOC at all** — it is
+     WordPress over Findhelp data, `?STerms=` is ignored, the real interface is `GET /results/` with
+     `searchTerms` + `searchLocation` + **mandatory `latitude`/`longitude`** (without lat/lng it silently
+     degrades to province-wide), paginated 20/page via `ajax-results.php?…&p=N` — and ITS cap is **500**.
+     A node returning 146 there was a coincidence, which is exactly how a hard-coded number misleads.
+     **The rule: identify the platform first, then establish ITS cap empirically — look for a round number
+     that repeats across unrelated queries.** A capped search is not an enumeration: say so in the hunt
+     record and re-run it split — by community, taxonomy node, or narrower terms — until each slice comes
+     back under the cap. It fails silently in the direction that looks like completeness.
+   - **⚠ OR-matched keyword enumeration UNDER-RECALLS invisibly (measured, Toronto).** The Brain Injury
+     Society of Toronto appears in no OR-matched `brain injury` result set — only under exact-phrase.
+     **Drive the TAXONOMY for coverage, use exact-phrase for names, treat keywords as a supplement.**
    - **⚠ Disambiguate the area name in EVERY web search — always append `Ontario`.** A bare `"Halton"`
      search collapses onto Halton in Cheshire, UK, and E0d measured that it poisons the **news / what-ended
      sweep** specifically — the modality least able to self-correct, because a thin result there reads as
@@ -478,9 +528,12 @@ whichever modalities you happened to start with. A pass that only repeats earlie
      host is blocking datacentre egress — say so rather than recording the body as defunct.
    - **Municipal CMS origins survive site rebuilds**: when `town.ca/...pdf` 404s after a redesign, the same
      path on the CMS origin host often still serves.
-   - **Budget the search allowance.** E0c hit a **200-call WebSearch session cap in six of thirteen agents**.
-     At wave scale this binds hard — brief agents to lead with direct URL probing and sitemap enumeration,
-     and to keep search for disambiguation.
+   - **Budget the search allowance — the 200-call WebSearch ceiling is PER AGENT-TREE, not session-wide
+     (measured, Toronto; E0d could not settle it).** An agent shares its budget with its own sub-agents,
+     so a finder spawning two sub-agents splits one budget three ways — the sub-agents' searches are what
+     exhaust the parent. Brief agents to lead with direct URL probing and sitemap enumeration and keep
+     search for disambiguation, and **"I ran out of search" is a MANDATORY line in the hunt record** —
+     without it a truncated sweep is indistinguishable from a converged one.
 
    Observed methods (Hamilton + Peel):
    - **Chrome MCP** (`navigate` + `get_page_text` + `javascript_tool`) — needed for sites that WAF-block robots (hamilton.ca) and works for peelregion.ca. **Caveat:** some sites (peelregion.ca) hold a long-poll connection so `find` / `read_page` never reach `document_idle` (45s timeout) — use `get_page_text` + `javascript_tool` instead, not `find`/`read_page`.
@@ -751,6 +804,11 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 - [ ] One join per acceptable (program, requirement, evidence-type) combination.
 - [ ] Any upstream target backfilled *only* as far as referenced.
 - [ ] Thin-where-real is deliberate and noted, not an omission.
+- [ ] **Any row fact carrying a FUTURE effective date reads true in BOTH windows** — "runs until X
+      and is not being renewed", never "ended on X". *(Added v1.13: a Fair Pass row saying the pass
+      "ENDED on August 31, 2026" made the model tell a family in August that a still-existing pass
+      had ended. The machine layer graded both versions PASS; only the gate's hand read caught it —
+      so the hand read must include every scenario that surfaces a dated fact.)*
 
 ### Area-level done
 - [ ] Geography entry exists (regions + aliases + delivery-structure note), with `municipality_type` + `upper_tier` set correctly.
