@@ -372,8 +372,314 @@ Every web search in this file had "Ontario" appended (see HUNT RECORD).
   service a caregiver can be referred to**. Do **not** create a live row for it.
 - **Already carried by us?** No.
 
+### ⭐⭐ Passport Program (Hamilton-Niagara) — **funding increase effective 2026-08-17: base $5,500 → $5,665**
+- **What changed:** FUNDING AMOUNT INCREASED. This is two days old and **the open web has not caught
+  up** — general sources still state $5,500 as the current base.
+- **Effective date:** **2026-08-17**. Posted by the administering agency **2026-08-18**.
+- **What it is:** "**Passport Funding Program provides funding to adults with a confirmed
+  developmental disability for community participation supports, respite and skill
+  development.**"
+- **Disability hook:** QUOTED above — "**adults with a confirmed developmental disability**".
+- **The change, verbatim:** "**All Passport recipients will be receiving a funding increase on
+  August 17, 2026.**" Accompanying figures on the same page: **current funding of $5,500
+  increases to $5,665** (≈ **3%**).
+- **Catchment:** Hamilton-Niagara Region.
+- **Administered by:** "**Contact Hamilton for Children's and Developmental Services administers
+  3 programs**" including the Passport Funding Program, Hamilton-Niagara. Funder: **MCCSS**.
+- **Contact / URL as published:** Hamilton Niagara Passport Funding Program, **140 King Street
+  East, Suite 4, Hamilton, ON L8N 1B2 · 1-866-288-9659**.
+  `https://passporthn.ca/` **LOADED-OK** (also LOADED-OK via r.jina.ai) ·
+  `https://passporthn.ca/latest-news/` **LOADED-OK** (also LOADED-OK via r.jina.ai) ·
+  `https://passporthn.ca/about-us/` **LOADED-OK** · `https://passporthn.ca/news/` **404**.
+- **Source:** the administering agency's own site — **not** a news outlet. Reached from a
+  news-sweep search; recorded because it is the single most shippable fact I found.
+- **Corroborated?** **YES — read twice by two independent fetch paths** (plain WebFetch and
+  `r.jina.ai`), which agreed on the date and both dollar figures. A general web search
+  **contradicts** it only in the sense of being stale: it returned "minimum of **$5,500**/year …
+  maximum of **$44,275**/year … unchanged from the April 1, 2023 guidelines and remain current as
+  of mid-2026." **Our stored $5,500 is now wrong.**
+- **Confidence:** **HIGH** on the $5,500 → $5,665 base change and the 2026-08-17 date. **UNKNOWN**
+  whether the $44,275 ceiling moved by the same ~3% — the page does not say, and I did not
+  confirm it. **Do not scale the maximum by inference.**
+- **Already carried by us?** YES — Passport Hamilton Niagara is on the 27-org list, and the
+  Passport dollar figures are certainly in Layer 1.
+- **Other dated operational facts from the same page, worth carrying:**
+  - **2026-06-01:** "**The standard processing time for claim reimbursement is 15 business days,
+    however, at times processing may take longer.**" — advises against duplicate claims.
+  - **2026-07-02:** Quarterly Round Up Passport Newsletter (EN + FR).
+  - **2026-06-22:** open survey for **persons managing funds (PMF)**; "**Your participation in the
+    survey is voluntary, and it won't have any impact on the recipient's funding or relationship
+    with the program.**"
+  - **2023-03-06 (still the governing guidance):** "**New Passport Funding Guidelines come into
+    effect April 1, 2023.**"
+- ⚠ **UNCORROBORATED — do NOT carry.** A search snippet asserted a claims-deadline rule ("All past
+  eligible claims, up to and including the **2025–2026** fiscal year, must be submitted by
+  **March 31, 2027**, after which recipients will have **12 months** when each fiscal year ends to
+  send in eligible claims") and a Canada-Post-strike mailing suspension from **2024-11-15**. **I
+  could not find either sentence on any page I actually fetched.** They are plausible and useful
+  if true — flagging them as a lead for a targeted re-check, not as a finding.
+
+### Disability Justice Network of Ontario (DJNO) — **formal affiliation, Summer 2025**
+- **What changed:** AFFILIATED (not merged, not renamed). DJNO and the **Disability Justice
+  Network of British Columbia** formally affiliated as the **Disability Justice Networks'
+  Alliance**.
+- **Effective date:** "**In Summer 2025**" — no sharper date published.
+- **What it is:** a disabled-led advocacy and community-organising body based in Hamilton.
+- **Disability hook:** QUOTED from its own site — mission "**Creating a world where disabled
+  people are free to be**", aiming to build "a just and accessible Ontario, wherein disabled
+  people: Have personal and political agency; Can thrive and foster community; Build the power,
+  capacity, and skills needed to hold people, communities, and institutions responsible".
+  ⚠ Note its stated **"Open Door"** value: it welcomes "**all people who support DJNO's vision,
+  mission, and values regardless of ability, race, religion, age, sexual orientation, gender or
+  economic status**" — i.e. **membership is not gated on having a disability**. It is an advocacy
+  org, not a benefits provider.
+- **Catchment:** Ontario; Youth Advisory Council members from "**Hamilton and the Greater Toronto
+  Area (GTA)**".
+- **Contact / URL as published:** `https://www.djno.ca/about` **LOADED-OK** ·
+  `https://www.djno.ca/media` **LOADED-OK** · `https://www.djno.ca/contact` (not fetched) ·
+  info@djno.ca (from a directory, not from the site itself).
+- **Source:** **no news outlet carried this.** Found via search, then read on DJNO's own About page.
+- **Corroborated on the org's own site?** **YES — the affiliation sentence is DJNO's own text.**
+- **Confidence:** **HIGH** that the affiliation is stated; **MEDIUM** on what it changes
+  operationally (nothing observable for a Hamilton caregiver).
+- **Already carried by us?** YES — on the 27-org list. The affiliation is a name-adjacent fact
+  ("Disability Justice Networks' Alliance") worth storing as an alias only.
+- ⚠ **DJNO's own MEDIA page has nothing newer than 2019-12-28** — so its press page is NOT a
+  usable freshness signal for this org.
+
+### Hamilton Community Legal Clinic — governance crisis, no programme change
+- **What changed:** GOVERNANCE / STAFFING, **not** services. Internal investigation into
+  allegations of "discrimination and harm against **Indigenous women and two-spirit people**" on
+  its Indigenous justice committee.
+- **Effective date:** reported **2025-07-04**; a public rally in June 2025; the clinic had
+  "stopped consulting its Indigenous justice advisory committee approximately one year" earlier.
+- **Changes reported:** at least one board member stepped down; calls for the executive director's
+  removal from supervisory roles over Indigenous staff; Indigenous justice coordinator **Lyndon
+  George** on leave; committee members' names removed from the website.
+- **Disability hook:** the clinic "**offers free legal aid to low-income people in the Hamilton
+  area. It also provides services relating to human rights, tenant rights, social assistance and
+  workers' compensation.**" Its own site carries a dedicated **ODSP** service page
+  (`https://hamiltonjustice.ca/en/services/ontario-disability-support-program/`) — **that ODSP
+  page is the disability hook**, and it is what makes the clinic a Layer 1 row for us.
+- **Catchment:** "low-income people in the **Hamilton area**"; provincially funded through **Legal
+  Aid Ontario**.
+- **Contact / URL as published:**
+  `https://www.cbc.ca/news/canada/hamilton/hclc-indigenous-community-hamilton-1.7553568`
+  — **LOADED-OK via `https://r.jina.ai/…`** · `https://hamiltonjustice.ca/` and
+  `https://www.legalaid.on.ca/legal-clinics/hamilton-community-legal-clinic/` surfaced, not fetched.
+- **Source:** CBC Hamilton, "**Internal investigation underway at Hamilton Community Legal Clinic
+  after rupture with Indigenous committee**", **2025-07-04**.
+- **Corroborated on the org's own site?** **No.**
+- **Confidence:** **HIGH** on the events; **HIGH** that **no service line changed** — nothing in
+  the piece says the clinic stopped taking ODSP or social-assistance matters.
+- **Already carried by us?** YES. **No data change needed.** Recorded so it is not mistaken for a
+  closure signal if it resurfaces.
+
+### HSR **Hidden Disabilities Sunflower Program** — NEW (City programme, launch date not pinned)
+- **What changed:** LAUNCHED.
+- **Effective date:** **NOT ESTABLISHED.** The news release exists but I could not extract a date
+  from it (see below).
+- **What it is:** "a globally recognized initiative that provides people with **non-visible
+  disabilities** a way to discreetly signal that they may need **extra time, support or
+  understanding** while using public transit or other services."
+- **Disability hook:** QUOTED above — explicitly non-visible/hidden disabilities.
+- **How it works:** "**voluntary**"; participants "wear a **Sunflower-branded lanyard or
+  wristband**"; items are "available **free of charge** at the **HSR Customer Service counter
+  inside the Hamilton GO Centre** or can be **mailed upon request**."
+- **Catchment:** HSR riders, City of Hamilton.
+- **Contact / URL as published:**
+  `https://www.hamilton.ca/city-council/news-notices/news-releases/hsr-launches-hidden-disabilities-sunflower-program-promote`
+  — **loaded but returned NAVIGATION ONLY, no article body** ·
+  `https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr`
+  — **loaded but returned NAVIGATION ONLY, no article body, both plain and via r.jina.ai**.
+- **Source:** the description above is from the **search engine's own snippet** of the two
+  hamilton.ca pages, not from a page body I successfully rendered.
+- **Corroborated on the org's own site?** The pages **exist** and are the org's own; their
+  **bodies did not render to me** through three attempts.
+- **Confidence:** **MEDIUM** on the programme's existence and mechanics (consistent snippet across
+  two URLs, and the Sunflower scheme is a real international programme). **NONE** on the launch
+  date.
+- **Already carried by us?** Almost certainly not.
+- ⚠ **HANDOFF TO PARENT:** hamilton.ca body text did not render for me. **You have the working
+  hamilton.ca route** (your Fare Assist work rendered hamilton.ca fine) — please pull these two
+  pages and pin the launch date. This is a clean, cheap, shippable new row.
+
+### City of Hamilton **Adapted Swim Lessons** — NEW, Summer 2026
+- **What changed:** NEW PROGRAMME.
+- **Effective date:** **Summer 2026**.
+- **Disability hook:** quoted from the snippet — a "small-group learning environment for
+  **children living with disabilities or diverse needs** who benefit from **additional supports
+  and adapted teaching strategies**."
+- **Contact / URL as published:**
+  `https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming`
+  — **loaded but returned NAVIGATION ONLY, no body**.
+- **Source:** search-engine snippet of the hamilton.ca page. **No news outlet carried it.**
+- **Confidence:** **LOW-MEDIUM** — snippet only, body never rendered.
+- **Already carried by us?** Unknown. **Same handoff to parent as the Sunflower item.**
+
+### Salvation Army Lawson Ministries Hamilton — alive, named programmes worth checking
+- **What changed:** NOTHING STRUCTURAL FOUND.
+- **Programmes named in the search return:** "**CPS Adult Day Services, Residential Supports and
+  Supported Independent Living, DARE and other educational services, art programming, spiritual
+  care, and programs such as Let's Ride, Commuting Confidently, and the SAFE Hub**". Planned 2025
+  programming was to "focus on **human trafficking, parenting and sexual health**" — ⚠ that last
+  clause has **no disability hook** and should not be attached to our row.
+- **URL as published:** `https://lawsonministries.org/` and `https://lawsonministries.org/home/`
+  — surfaced, **not fetched**.
+- **Source:** search snippets + `https://salvationarmy.ca/ontario/tag/lawson-ministries/`.
+- **Confidence:** **LOW** (snippet only). The named programmes — **Let's Ride**, **Commuting
+  Confidently**, **SAFE Hub**, **CPS Adult Day Services** — are the actionable part and are worth
+  a direct check against our row.
+- **Already carried by us?** YES (the org).
+
+---
+
+## NEGATIVE RESULTS — organisations I looked for and found NO change for
+These are **searched-and-clear**, not **not-searched**. Each was queried with "Ontario" appended
+and, where an outlet search existed, run against that outlet too.
+
+| Organisation | What I found | Verdict |
+|---|---|---|
+| Community Living Hamilton | own news feed 2024→2026-08, six items, all awards/strategy | **no structural change** |
+| L'Arche Hamilton | CHCH search returns **"No results"**; only a **2016** art-display item | **no change found** |
+| Special Olympics Hamilton | CHCH search returns **"No results"**; only undated fundraiser/polar-plunge items | **no change found** |
+| PATH Employment Services | CHCH **"No results"**; site live, "over 50 years in Hamilton" | **no change found** |
+| March of Dimes Canada (Hamilton) | CHCH **"No results"** | **no change found** |
+| Rygiel Supports | only a Canada Summer Jobs 2025 grant | **no change found** |
+| Hamilton & District Extend-A-Family | directory listings only | **no change found** |
+| Karis Disability Services | directory listings only; note the **historic** rename from **Christian Horizons** (pre-window) — West district office **26 Peppler St, Waterloo**, covering "Halton-Peel, Hamilton-Niagara, and Waterloo-Wellington" | **no change in window** |
+| Bethesda Services | nothing returned at all | **not settled — thin** |
+| Contact Hamilton | live; **140 King Street East, Suite 4, Hamilton, ON L8N 1B2**, 905-570-8888, info@contacthamilton.ca; administers **3 programs** incl. Passport HN | **no change found** |
+| DSO Hamilton-Niagara Region | live; adult DS intake **1-877-376-4674 ext 340 / intake@dsohnr.ca**; one of **nine** DSOs | **no consolidation found** |
+| Ron Joyce Children's Health Centre / McMaster Children's Hospital Autism Program | live; "The Autism Program provides **assessment, treatment, and consultation services for children and youth who have a diagnosis of Autism Spectrum Disorder**, and sees children **at the centre, in the home, or in the community**" | **no relocation/closure found** |
+| Woodview Mental Health and Autism Services | live; catchment "**Brant, Halton and Hamilton**" | **no change found** |
+| Banyan Community Services | live; OTF roof grant 2026-01-16 | **no change found** |
+| St. Joseph's Healthcare Hamilton Dual Diagnosis | only an unrelated union/online-sign-in story | **not settled — thin** |
+| HWDSB / HWCDSB Special Education | nothing in the press sweep | **not settled — not reached** |
+| YWCA Hamilton Developmental Services | the org had a closure, but of a **different** programme (Safer Use Space) | **developmental services unchanged** |
+
 ---
 
 ## HUNT RECORD
 
-(in progress)
+### Outlets, in the order I was told to work them
+
+**1. The Public Record — thepublicrecord.ca — WORKS, no blocking.**
+Its `?s=` search is fetchable and returns headline+date+URL cleanly. **But it is a civic-affairs
+outlet: it covers council, not the disability agency sector.** Searching "developmental services"
+returned exactly **one** article, from 2016. "Community Living" and "autism" returned nothing in
+window. It was worth doing and it produced the DARTS cancellation-policy find; do not expect it to
+cover agencies.
+- `https://www.thepublicrecord.ca/?s=disability` LOADED-OK — 10 results, only 3 in window
+- `https://www.thepublicrecord.ca/?s=DARTS` LOADED-OK — **produced a finding**
+- `https://www.thepublicrecord.ca/?s=United+Way` LOADED-OK — **nothing on the merger**
+- `https://www.thepublicrecord.ca/?s=Community+Living` LOADED-OK — **empty in window**
+- `https://www.thepublicrecord.ca/?s=developmental+services` LOADED-OK — **1 result, 2016**
+- `https://www.thepublicrecord.ca/?s=autism` LOADED-OK — **4 results, all 2016**
+- `https://thepublicrecord.ca/2025/07/hamilton-implements-new-progressive-darts-cancellation-consequence-policy/` LOADED-OK
+
+**2. thespec.com (Hamilton Spectator) — EFFECTIVELY BLOCKED. This is the biggest hole in the sweep.**
+- **WebSearch refuses the domain outright**: `API Error: 400 The following domains are not
+  accessible to our user agent: ['thespec.com']` — twice, on two different queries. So
+  `allowed_domains: ["thespec.com"]` is **unusable**; do not retry it, it just burns calls.
+- `https://r.jina.ai/https://www.thespec.com/search/?q=disability` → **loaded the search UI but zero
+  results** — the search is client-side rendered.
+- `https://r.jina.ai/https://www.thespec.com/news/hamilton-region/` → **LOADED-OK**, real headlines,
+  but the section front is a one-day snapshot: crime, weather, back-to-school. **No disability
+  content on the day I looked.** No way to reach the archive.
+- **Net: the Spectator archive 2024–2026 was NOT swept.** If Hamilton's paper of record carried an
+  agency closure, I would not have seen it. **This is the one gap I would spend more budget on**,
+  and the route that might work is a real browser (Chrome MCP) rather than fetch.
+
+**3. CBC Hamilton — 403 to plain WebFetch, 100% reliable through `r.jina.ai`.**
+Every single CBC URL 403'd directly and every single one loaded through the jina prefix. This is a
+reliable, repeatable workaround — worth recording as a method fact.
+- `https://www.cbc.ca/news/canada/hamilton/residential-care-facility-funding-9.7049099` **403** →
+  `https://r.jina.ai/…` **LOADED-OK**
+- `https://www.cbc.ca/news/canada/hamilton` (index) → via jina **LOADED-OK**, 15 current headlines
+- `…/support-workers-speak-out-after-hamilton-strike-over-9.7310170` → via jina **LOADED-OK**
+- `…/hclc-indigenous-community-hamilton-1.7553568` → via jina **LOADED-OK**
+- Surfaced, **not fetched**: `…/support-workers-strike-9.7211658`
+
+**4. inthehammer.com — DEAD BRAND. It 301-redirects to `hamilton.insauga.com`.**
+- `https://www.inthehammer.com/?s=disability` → **301** → `https://hamilton.insauga.com/?s=disability`
+- `https://hamilton.insauga.com/?s=disability` → **403** direct; **LOADED-OK via r.jina.ai**
+- Result: **154 hits for "disability", and every one on page 1 was national benefit-cheque
+  SEO filler** ("Benefit cheques coming in September and October 2026 in Canada"). insauga is an
+  aggregator farm, **not a local-agency reporter**. **Low value — I would not sweep it again.**
+
+**5. CHCH — chch.com — WORKS, no blocking, and it was the single most productive outlet.**
+Its `?s=` search is fetchable. **Caveat that matters: when CHCH has no match it prints "No results"
+and then shows unrelated filler articles anyway** — so a naive reader records phantom hits. I
+checked for that string every time and it is recorded honestly above.
+- `?s=disability+Hamilton` LOADED-OK · `?s=autism` LOADED-OK (20 results) ·
+  `?s=Community+Living+Hamilton` LOADED-OK (26, mostly filler) · `?s=Ontario+Health+atHome`
+  LOADED-OK — **produced findings** · `?s=Hamilton+accessible+transit+DARTS` "No results" but the
+  filler **contained the AG story** — **produced a finding** · `?s=PATH+Employment+OR+March+of+Dimes+Hamilton`
+  **"No results"** · `?s=L'Arche+Hamilton` **"No results"** · `?s=Special+Olympics+Hamilton`
+  **"No results"** · `?s=group+home+Hamilton+closing` **"No results"**
+- Articles fetched OK: ywca-supervised-consumption closure · lack-of-planning-oversight (ombudsman)
+  · ontario-health-athome-ceo-fired · auditor-general-darts-overpaid · darts-one-third-vehicles ·
+  teen-shootings-youth-wellness-hub
+- **Fetched but body EMPTY (video stubs):** `…/hamilton-day-care-for-adults-with-autism-featured-during-world-autism-month/`
+  (**tried twice, incl. r.jina.ai — the org's NAME is unrecoverable**; this is a real lost lead: a
+  Hamilton **adult** autism day programme, published 2026-04-09, reporter **Emily Hwang**) ·
+  `…/watch-ontario-to-make-announcement-at-community-living-hamilton-at-2-p-m/`
+- **Out of area, correctly discarded:** `…/focused-learning-in-a-friendly-space-for-kids-with-autism/`
+  = **Momentum Autism Services, St. Catharines**, 2025-11-07. Not Hamilton.
+
+**6. Hamilton Community News / flamboroughreview — GONE.**
+- `https://www.hamiltonnews.com/` → **302 → thespec.com**
+- `https://www.flamboroughreview.com/` → **302 → thespec.com**
+- **Finding about the media landscape itself:** the Metroland Hamilton-area community papers no
+  longer exist as separate sites; they fold into thespec.com, which is the outlet I could not
+  search. **Outlet #6 collapses into outlet #2's blockage.** Do not budget calls for it again.
+
+### Every WebSearch I ran (all had "Ontario" appended, per the rule)
+1. `"United Way Halton" Hamilton Ontario dissolution wind down 2026 funding` → **★ the merger**
+2. `DARTS Hamilton Ontario paratransit contract award City of Hamilton 2025` → no contract award
+3. `Hamilton Ontario disability agency closes merges 2025 developmental services` → nothing in window
+4. `"Community Living Hamilton" Ontario 2026 news closure funding program` → led to CHCH/YWCA + CBC RCF
+5. `"L'Arche Hamilton" OR "Rygiel Supports" OR "Karis Disability Services" Hamilton Ontario 2025 2026 news` → directories only
+6. `"Contact Hamilton" children's developmental services Ontario 2025 merger transfer intake` → no change
+7. `site:cbc.ca Hamilton Ontario disability services program closing 2025 2026` → **the `site:` operator was silently dropped by the tool** ("that specific search operator format may not work"). Noted so the parent does not rely on it.
+8. `Hamilton Ontario youth mental health workers strike 2026 agency Lynwood Charlton Banyan` → **★ Lynwood Charlton**
+9. `"Woodview…" OR "Lynwood Charlton" OR "Banyan Community Services" Ontario 2025 2026 new program funding` → ★ lead-agency + Banyan grant
+10. `"Ron Joyce Children's Health Centre" OR "McMaster Children's Hospital" autism program Hamilton Ontario 2025 2026 relocation closure` → **empty (good news)**
+11. `"Disability Justice Network of Ontario" Hamilton 2025 2026 news closed funding` → **★ the BC affiliation**
+12. `"PATH Employment Services" OR "Hamilton and District Extend-A-Family" OR "Rygiel Supports" Ontario news 2025 2026 closure merger` → **empty**
+13. `Hamilton Ontario disability services agency closing merger rename 2025 2026` **[allowed_domains: thespec.com]** → **API ERROR 400, domain blocked**
+14. `Hamilton Ontario developmental disability group home program news 2026` **[allowed_domains: thespec.com]** → **API ERROR 400, domain blocked**
+15. `Hamilton Ontario nonprofit disability charity closes doors 2026 after years` → only the **2023** Catholic Family Services closure (pre-window)
+16. `"Bethesda" OR "Salvation Army Lawson Ministries" OR "Special Olympics Hamilton" Ontario 2025 2026 program change news` → Lawson programme names only
+17. `"Hamilton Community Legal Clinic" Ontario 2025 2026 ODSP funding Legal Aid news change` → **★ the CBC governance story**
+18. `Hamilton Ontario new disability program launch 2026 opens accessible services announcement` → **★ Sunflower + Adapted Swim**
+19. `Developmental Services Ontario region consolidation 2025 2026 nine regions Passport program administration change Ontario` → **no consolidation** (useful negative)
+20. `Passport funding program Hamilton Niagara Ontario 2025 2026 administrator change waitlist news` → **★ led to passporthn.ca**
+21. `Passport program Ontario funding increase August 17 2026 amount adults developmental disability` → **stale web ($5,500), which is itself the proof the increase is new**
+
+### Blocks encountered and how I got round them
+| Block | Where | Workaround | Worked? |
+|---|---|---|---|
+| **403 Forbidden** | every cbc.ca article + index | `https://r.jina.ai/<url>` | **YES, 4/4** |
+| **403 Forbidden** | burlingtontoday.com | `r.jina.ai` | **YES** |
+| **403 Forbidden** | uwgh.ca | `r.jina.ai` | **YES** |
+| **403 Forbidden** | hamilton.insauga.com | `r.jina.ai` | **YES** |
+| **Domain blocked at the API** | thespec.com in WebSearch | none exists — `allowed_domains` errors out | **NO** |
+| **Client-side-rendered search** | thespec.com `/search/` | `r.jina.ai` | **NO** — UI only, zero results |
+| **301 redirect** | inthehammer.com, hamiltonnews.com, flamboroughreview.com | followed manually | YES (all dead ends) |
+| **Body renders as navigation only** | 2× hamilton.ca pages | `r.jina.ai` | **NO** — handed to parent |
+| **Video stub, no article text** | 2× chch.com | `r.jina.ai` | **NO** — one real lead lost |
+| **404** | `passporthn.ca/news/` | used `/latest-news/` instead | **YES** |
+
+### Counts
+- **Total tool calls: 84** (57 WebFetch · 21 WebSearch · 2 Write · 2 Edit · 1 Bash · 1 ToolSearch)
+- **WebSearch calls: 21** — of which **2 returned an API error** (thespec.com blocked) and **19
+  returned results**. I am counting all 21 against the shared budget.
+- **Sub-agents spawned: 0** (not permitted, and none used).
+
+### ⚠ MANDATORY CAP LINE
+**I did NOT hit the 45-WebSearch cap. I used 21 of 45, leaving 24 for the rest of your agent tree.**
+I stopped searching by choice, not by exhaustion: returns had gone flat and the one remaining gap
+(thespec.com) is blocked at the API and cannot be closed with more WebSearch calls.
+

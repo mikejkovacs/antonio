@@ -236,26 +236,69 @@ only with Special Olympics Hamilton and the City's own Adapted and Inclusive Rec
   search to find the live domain → the org's own subsidies page.
 - **New?** **Yes — not in the inventory.**
 
-### Royal Hamilton Yacht Club — RHYC Able Sail
-- **What it is:** an adaptive sailing programme run by the Royal Hamilton Yacht Club.
+### Royal Hamilton Yacht Club — RHYC Able Sail  ✅ VERIFIED after this block was first written
+- **What it is:** an adaptive sailing programme, running at RHYC since 2001.
 - **Who runs it:** The Royal Hamilton Yacht Club (Established 1888) Inc. (charity / club).
-- **Disability hook:** **NOT YET VERIFIED IN THE SOURCE'S OWN PROSE.** "Able Sail" is the
-  recognised Canadian name for sailing for people with disabilities, and the City placed it in
-  the CEF **Accessibility** stream — but per the brief's test 4 I must not infer the hook from
-  the name. **NEEDS-VERIFICATION.**
+- **Catchment:** Hamilton area; the club is at 555 Bay Street North, Hamilton.
+- **Disability hook (quoted, from Parasport Ontario — i.e. a source that is not the club
+  itself, satisfying test 1):** "**Royal Hamilton Able Sail is a sailing program for individuals
+  with a physical or developmental disability, age 8 and up.**"
+- **Ages (quoted):** "**age 8 and up**".
+- **Access detail:** the facility is wheelchair accessible with **lifts for transferring
+  participants to and from the boats**; adapted boats named as Access 2.3, Access 303, Dinghies
+  and Martin 16s. Participation ranges from recreational sailing to racing; instruction is
+  informal or formal-with-certification, to **Sail Canada** standards.
+- **Cost:** **not published** on the pages loaded — a gap before this can be described.
+- **URLs:** `https://www.rhyc.ca/able-sail-` LOADED-OK (contact block and "© 2026 Royal Hamilton
+  Yacht Club" footer confirmed; the programme body was truncated in the fetch) ·
+  `https://parasportontario.ca/clubs/the-royal-hamilton-yacht-club` LOADED-OK (source of the
+  eligibility prose).
+- **Contact:** **905-528-8464 · sail@rhyc.ca · 555 Bay Street North, Hamilton, Ontario,
+  L8L 1H1** — from rhyc.ca/able-sail-.
 - **Currency evidence:** "SAL - E2 · Royal Hamilton Yacht Club · RHYC Able Sail · rating A ·
-  2025 CEF funding $5,753 · request $6,000 · **2026 recommended $5,753**" (2026-05-20).
-- **Confidence:** MEDIUM — funded two years running in the City's Accessibility stream, but no
-  eligibility prose loaded.
-- **New?** Yes.
+  2025 CEF funding $5,753 · request $6,000 · **2026 recommended $5,753**" (2026-05-20), plus the
+  "© 2026" site footer.
+- **Confidence: HIGH** — explicit disability eligibility prose on an independent source, a
+  verifiable phone/email/address, and two consecutive years of City funding in the
+  Accessibility stream.
+- **New?** **Yes — not in the inventory.**
 
-### Hamilton Aquatic Club — HAC Para Ready Program
-- **What it is:** a para-swimming pathway programme.
-- **Disability hook:** **NOT YET VERIFIED IN THE SOURCE'S OWN PROSE** — same caution as above.
+### Hamilton Aquatic Club — HAC Para Ready Program  ⚠ CHECKED AND NOT CONFIRMED
+- **What it is:** described by the City's grant register as a para-swimming programme.
+- **Disability hook:** **NO ELIGIBILITY PROSE FOUND, AND THE CLUB'S OWN MATERIAL DOES NOT
+  MENTION IT.** A targeted search of Hamilton Aquatic Club's public description returns a
+  1932-founded non-profit **competitive** club running "HAC Swim School for ages 4-11 and Junior
+  Competitive for ages 7-14" — no para stream surfaced. The City placed the grant in its
+  Accessibility stream; that is the only disability signal.
 - **Currency evidence:** "SAL - E3 · Hamilton Aquatic Club · HAC Para Ready Program · rating B ·
   2025 CEF funding $4,200 · request $7,500 · **2026 recommended $4,200**" (2026-05-20).
-- **Confidence:** MEDIUM. **NEEDS-VERIFICATION.**
+- **Confidence: LOW-MEDIUM. Deliberately NOT upgraded** — this is exactly the measured trap
+  where a title does not survive its eligibility prose. **NEEDS-VERIFICATION.**
 - **New?** Yes.
+
+### S.W.A.M. Hamilton — 1-on-1 swimming lessons for children with disabilities  ⭐ SURFACED WHILE CHECKING THE ABOVE
+- **What it is:** one-to-one adapted swimming instruction for disabled children.
+- **Who runs it:** S.W.A.M. Canada (charity), Hamilton chapter; the programme is associated with
+  McMaster University students.
+- **Catchment:** delivered in Hamilton — "**Boys and Girls Club Hamilton-Halton Pool, located at
+  45 Ellis Avenue, Hamilton, ON**". (Note: the same Ellis Avenue site the disposed Dental Health
+  Bus used to serve — a useful cross-check that the venue is a live community hub.)
+- **Disability hook (quoted):** "**Affordable and inclusive 1-on-1 swimming lessons for children
+  with disabilities**."
+- **Ages:** "children" — **no numeric band published. Unverified.**
+- **Cost:** **not published**; the programme describes itself as "affordable".
+- **How to apply (quoted):** "**Registration is done on a first come, first serve basis**" via
+  the "**S.W.A.M. Hamilton Winter 2026 Registration Link**" (a Google Form on the page).
+- **URLs:** `https://www.swamcanada.ca/swam-hamilton` LOADED-OK.
+- **Contact:** hamilton@swamcanada.ca · Instagram @swamhamilton · Facebook "SWAM Hamilton".
+  No phone published.
+- **Currency evidence:** **Winter 2026 registration is open on the page as at 2026-08-19.**
+- **Confidence: MEDIUM-HIGH** — explicit disability eligibility, a named venue, and an open
+  current-season intake; but no fee, no age band and no phone. **NEEDS-VERIFICATION.**
+- **Modality + provenance:** found while trying to verify the Hamilton Aquatic Club lead — i.e.
+  a failed verification produced a better candidate than the thing being verified.
+- **New?** **Yes — not in the inventory.** 1-on-1 adapted swim instruction is a high-demand,
+  thinly-supplied service we carry nothing like for Hamilton.
 
 ### Saltfleet Stoney Creek Soccer Club — "SSC - Special Needs & All Abilities Program"
 - **What it is:** a disability/all-abilities stream inside a community soccer club in Stoney
@@ -546,3 +589,100 @@ only with Special Olympics Hamilton and the City's own Adapted and Inclusive Rec
 
 ### Whether ATS no-show enforcement actually began in Q3 2025
 - PW25049 states a target, not a commencement. No later confirming report found. **Unsettled.**
+
+---
+
+## ⭐ LATE ADDITION — the strongest correction in this file, found by fixing a gap in my own sweep
+
+*(Method note, recorded honestly: my first pass fetched agendas for only 8 of the 12 committees
+I had listed — Public Works, General Issues, Council and Planning were enumerated but never
+fetched. The sub-agent's press finding about residential care pointed at a General Issues
+Committee report I therefore did not have. I fetched the missing 101 agendas, rebuilt the
+attachment index from 1,811 to **7,380** entries, and found the reports below. The four
+verified absences in the hunt record were re-run against the complete set.)*
+
+### `prog_hamilton_rcf_subsidy` — Council approved a REPLACEMENT model in Dec 2025; the current programme runs until **April 2028**
+- **What we appear to carry:** `prog_hamilton_rcf_subsidy`, with correction C10 describing the
+  order of operations (find a facility → operator refers → City income-tests) and "over 40" of
+  70+ facilities in the subsidy programme.
+- **What the sources say** — two numbered staff reports to General Issues Committee:
+  **HSC25022(a)** (**2025-12-03**, 8pp, DocumentId=477310 LOADED-OK) and **HSC25022(b)**
+  (**2026-07-29**, 12pp, DocumentId=503340 LOADED-OK).
+
+  **The decision:** "That the **Housing with Related Supports Funding Care Model**, a tiered
+  service funding model with staffing and supports aligned to resident needs, **BE APPROVED in
+  principle**". Developed by **KPMG**. Council approved it in **December 2025**.
+
+  **⚠ THE FACT THAT MUST BE PHRASED TRUE IN BOTH WINDOWS** — recommendation (c) of HSC25022(a):
+  "That staff BE DIRECTED to **continue the current Residential Care Facility Subsidy Program
+  until Council approves its replacement** with the Housing with Related Supports and Care
+  Model." And HSC25022(b), three weeks ago: "the official launch for early onboarded operators
+  is **targeted for April 2028**"; "a multi-year, multi-phased process, with the new model
+  taking effect for early adopters in **April 2028**."
+  **So: the programme a family applies to today is the CURRENT one, and it is expected to run
+  in its current form until at least April 2028. A replacement is approved but not in force.**
+  Saying "Hamilton has replaced its RCF subsidy" would be wrong for the next eighteen months.
+
+- **The disability hook — explicit, and better than anything on the public page (quoted):**
+  "Current residents include people with **mental health and addiction challenges,
+  developmental disabilities, acquired brain injuries**, histories of homelessness and senior
+  adults." This is the first source in this sweep to state the RCF population in disability
+  terms, and it squarely covers our population.
+
+- **Hard numbers that correct or sharpen correction C10:**
+  - "The City of Hamilton pays the contracted Owner/Operator … on a per diem basis of **$65 a
+    day**."
+  - Residents "are able to keep a **personal use allowance of $150 per month** (to help with
+    items not covered by their stay), and their remaining income is paid to the
+    Owner/Operator." ← **This is the single most consequential fact for a family**: a resident
+    on ODSP keeps $150/month and nothing else. C10 does not carry it.
+  - "the City of Hamilton has contractual agreements with **45 Residential Care Facilities,
+    with a total of 803 contracted beds**." (C10 says "over 40 … part of the subsidy program"
+    and the City publishes 44 — this dates the figure precisely at 2025-12-03.)
+  - "The **Provincial Homelessness Prevention Program funds 100%** of the Residential Care
+    Facility Subsidy Program. The funding allocation to support Residential Care Facilities is
+    **$8.7M**." ← the programme is provincially funded, not municipally, and its continued
+    funding is explicitly conditional: "program alignment with the Provincial Homelessness
+    Prevention Program criteria is **necessary to ensure continued funding**."
+  - "**Only two facilities in the subsidy program are non-profit**" — the rest are private
+    businesses.
+
+- **The change most likely to alter the front door:** intake is to be integrated into
+  Hamilton's **Coordinated Access** system using **VI-SPDAT / SPDAT** acuity assessment and
+  By-Name Data. Quoted on why: "The current intake assessment form offers **limited insight**
+  into residents' needs or available supports, relying mainly on **yes/no questions focused on
+  flight risk, personal hygiene, emergency transfer ability, and incontinence**."
+  **If this lands, correction C10's order of operations changes** — referral would come through
+  Coordinated Access rather than operator-first. **Not yet in force. Do not pre-empt it.**
+
+- **Other named context:** the **2024 Coroner's Inquest** recommendations are an input
+  (Appendix B to HSC25022(a), DocumentId=477311); so is the **Juravinski Research Institute —
+  Integrated Residential Care Initiative** report "Reframing Housing with Related Supports — A
+  Current Status on Hamilton's Residential Care Facilities and a Roadmap for Change".
+  Stakeholders named **Schedule 20** compliance as a difficulty — the same Schedule 20
+  assessment C10 identifies as the admission gate.
+
+- **How confident I am that it applies to US: HIGH.** Two numbered City reports, the second
+  dated three weeks before this sweep. **The correction is not "the programme changed" — it is
+  that a change is COMING and has a date, while the current rules stand.** That distinction is
+  the whole value here, and it is exactly the shape that a page-only sweep cannot see.
+- **Confidence:** HIGH.
+- **Modality + provenance:** my sub-agent's press sweep found a CBC Hamilton piece (2026-01-20)
+  reporting a tiered funding model; that pointed me at the General Issues Committee, which my
+  first pass had not fetched. The press gave the lead; the staff reports gave the evidence.
+  Recorded because it is a clean argument for running the press and the council record together.
+
+### Implementation phases as published (HSC25022(b), 2026-07-29)
+- **Phase 1 — completed December 2025:** KPMG model developed and approved by Council.
+- **Phase 2 — underway:** implementation planning; consultations with Housing Services,
+  Licensing and Bylaw Services, Planning, Hamilton Public Health Services, Public Engagement,
+  Procurement and IT.
+- **Phase 3 — July to December 2026:** "detailed program design, including **referral
+  pathways**, case management expectations, service standards, funding administration
+  processes, performance measures, transition processes, and operator working group
+  engagement," plus targeted public engagement.
+- **Launch for early-adopter operators: April 2028.**
+- Participation is **operator-elective**: the model "will transform the funding model for
+  subsidized Residential Care Facilities **that choose to participate**", with operators
+  "having the ability to **select their Tier of focus**". So even after April 2028 the landscape
+  may be mixed.
