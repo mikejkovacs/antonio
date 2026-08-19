@@ -557,3 +557,59 @@ one region.
 - `property_tax_relief_disability` — we carry the Region's row; **Mississauga and Caledon each run a
   SEPARATE municipal rebate on top of it**, and Brampton's status is not established on this pass.
   The cell is "covered" in our grid and is materially incomplete in the world.
+
+---
+
+## 7. THE LIBRARY LAYER — free, disability-specific, and carried nowhere in Layer 1
+
+Peel's libraries are municipal (Mississauga Library, Brampton Library, Caledon Public Library) and
+each runs a real accessible-services programme. **We carry no library service for any covered area.**
+Both cities' pages sit behind the accessibility index, which is why a benefits-shaped crawl misses
+them entirely. Free, no income test, no diagnosis paperwork beyond a print-disability attestation —
+which makes this an unusually low-friction thing to be able to tell a family about.
+
+### 7a. Mississauga Library — accessible services
+**URL LOADED-OK (browser):** `https://www.mississauga.ca/library/using-the-library/accessibility/`
+- **Homebound service, quoted:** "If you're unable to visit the library in person, you can register
+  for our homebound service. **We'll deliver library materials to your home every four weeks.**"
+- **Sensory Kits, quoted:** "Individuals **on the autism spectrum, as well as people with anxiety**,
+  can find certain environments stressful. Providing items such as **noise cancelling headphones,
+  sunglasses to reduce light sensitivity, and tactile items to self-soothe** can help provide a more
+  pleasant experience. **Available at all locations (exception: South Common Library).**"
+- **CELA, quoted:** "The Centre for Equitable Library Access (CELA) collection is designed for people
+  who have **difficulty reading print due to a visual, physical or learning disability**."
+- **Accessible workstations at ALL locations**, quoted spec: "Height-Adjustable; ZoomText keyboard
+  (large print); Trackball Mouse (upon request); Scanner; **NVDA Screen reading software**; Zoom text
+  magnifier software; **Kurzweil 3000 learning software**; All public workstation software."
+  Handheld magnifiers at all locations. **Victor Reader Stratus DAISY players** borrowable from the
+  Hazel McCallion Central Library (Children, Youth & Popular Collections).
+- **Sign language interpretation:** "You can have an interpreter booked for library programs and
+  meetings." **TTY: 905-896-5151.**
+
+### 7b. Brampton Library — accessible services
+**URL LOADED-OK (WebFetch):** `https://www.bramptonlibrary.ca/index.php/library-services/accessibility`
+- **CELA eligibility, quoted:** "A **print disability** is a learning, physical, or visual disability
+  that prevents a person from reading conventional print." Self-register at `signup.celalibrary.ca`
+  or through staff; CELA support **help@celalibrary.ca / 1-855-655-2273**. Collection: "More than
+  1 million titles in accessible formats, including DAISY audio, DAISY text, Braille, PrintBraille,
+  eBraille, ePub, Word, and HTML", "available for download (online) **or home delivery by mail**."
+- **Borrowable assistive technology:** Victor Reader Stratus DAISY reader · Envoy Connect audio
+  player · **C-Pen ReaderPen** (text-to-speech scanning pen — a genuinely useful device for a
+  student with a reading disability, lent free).
+- Large print ("at least 13-point font"), Braille including children's titles, closed-captioned film,
+  audiobooks on CD.
+- **Deposit collections** for long-term care facilities: 905.793.4636 ext. 74228, **TTY
+  1.866.959.9994**.
+- **Not established:** whether Brampton Library runs a homebound/home-delivery service to private
+  residences (as distinct from CELA mail and LTC deposit collections). → verification item.
+
+### 7c. Caledon Public Library — NOT SWEPT on this pass
+`caledon.library.on.ca` is linked from Caledon's A–Z. Handed to finder 01. **Do not record the
+library layer as complete for Peel until Caledon is read** — Caledon is the municipality this sweep
+has repeatedly found to be under-covered rather than genuinely thin.
+
+### 7d. Why this is one candidate cluster and not eight rows
+CELA is a national service the libraries merely *register you for*; the sensory kits, homebound
+delivery, workstations and lending devices are the municipality's own. The shippable unit is
+probably **one local resource row per library system, with the services enumerated**, not a row per
+device. Flagged for the build session rather than decided here.

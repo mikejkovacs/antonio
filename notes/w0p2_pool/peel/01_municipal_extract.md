@@ -305,3 +305,179 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: Take the catalogue's 13–17 over the page's 13–18 — the catalogue is the system a family actually registers in, and its slug literally reads `fine-art-studio-fundamentals-adapted-13-17`. Also note the caregiver-participation condition, which the City page does not state.
 SOURCE_SECTION: ActiveNet REST API, keyword "Adapted"
+
+---
+# BRAMPTON — records folded in from `01_municipal_sub_brampton.md` (sub-agent 1, read back by me)
+Full evidence blocks with every URL and status live in that file; these are the extract records.
+
+### 19. Support Person fare — Brampton Transit (conventional bus / Züm)
+KIND: program
+CATCHMENT: all conventional Brampton Transit service; no residency requirement — it is a fare rule.
+DISABILITY_HOOK: User Fee By-law, Transit Division Fees & Charges: "Support Person (with a fare paying passenger)   Free   Free   As per Accessibility for Ontarians with Disabilities Act (AODA)". Customer page: "A support person accompanying a passenger with a disability travels for free." · "Passengers are required to board independently or have their Support Person assist them."
+AGES: none published.
+COST: $0 for the support person. Value = the avoided adult fare, $4.75 cash / $3.55 PRESTO (effective February 9, 2026).
+ROUTE: **No application, no card, no registration.** Board with the support person. Unsettled: "Riders may be asked to present identification at the Operators discretion."
+URLS: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx — LOADED-OK · https://www.brampton.ca/EN/residents/transit/Fares/Pages/TransitFares.aspx — LOADED-OK (does NOT mention support persons) · https://pub-brampton.escribemeetings.com/filestream.ashx?DocumentId=157331 — LOADED-OK (PDF) · ...DocumentId=157339 — LOADED-OK · ...DocumentId=22517 — LOADED-OK (2021, same line) · https://www.brampton.ca/EN/residents/transit/Pages/Accessibility.aspx — 404
+CONTACT: Brampton Transit Customer Service 905-874-2999 · 311 / 905-874-2000
+CURRENCY_EVIDENCE: Q1 2026 fee schedule carrying the February 9, 2026 fare increase; Support Person = Free in both Current and Proposed columns; the identical line appears in the 2021 by-law amendment.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Closes the Brampton half of the open grid cell `support_person_transit_card`, on by-law evidence rather than a web page. The finding is that there is nothing to apply for — and the contrast proves it is deliberate: the adjacent free-fare lines name their documents ("with CNIB Card", "with Brampton Senior ID") and this one names none.
+SOURCE_SECTION: brampton.ca transit tree + Council fee-schedule PDFs
+
+### 20. Accessibility Support Discount (City of Brampton Recreation)
+KIND: program
+CATCHMENT: Brampton residents — "Proof of Brampton residency" required.
+DISABILITY_HOOK: "Individuals with a permanent, temporary episodic disability or medical condition lasting 12 months or longer may qualify… Those who have disabilities or medical conditions that are not fully corrected by technical/ assistive aids (e.g. glasses, hearing devices. etc.), and significantly affect daily activities (e.g. mobility, communication, learning, self-care, etc.) may be eligible for the discount."
+AGES: no age limit published.
+COST: "a 20% discount off the current rates" for an annual City of Brampton Fitness Membership or annual Swim/Skate Membership. Annual, must be renewed.
+ROUTE: "submit a completed Eligibility for Accessibility Support Discount Declaration Form along with all required supporting documentation… by email to activeassist@brampton.ca." Permanent-disability proof: "one approved government-issued document (i.e. Disability Tax Credit certificate, Ontario Disability Support Program (ODSP) documentation, or Passport Program documentation)". Temporary: a Physician's Reference Form.
+URLS: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx — LOADED-OK · https://www.brampton.ca/EN/residents/Recreation/Active-Assist/ — LOADED-OK
+CONTACT: activeassist@brampton.ca
+CURRENCY_EVIDENCE: live page tied to the current User Fee By-law; reached from the Fall 2026 recreation tree.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **Disability-tested, not income-tested** — genuinely distinct from ActiveAssist, which we already carry and which is purely income-based. And the proof route is a clean cross-reference from three programs we already hold: a DTC certificate, ODSP documentation or Passport documentation each suffices on its own. Whether it stacks with ActiveAssist is unpublished.
+SOURCE_SECTION: brampton.ca Recreation → Inclusive & Integration Programs
+
+### 21. Inclusion and Integration Programs (City of Brampton Recreation) — program family
+KIND: program
+CATCHMENT: Brampton; non-residents may register at a non-resident fee — "A non-resident fee is applicable for residents that live outside of Brampton."
+DISABILITY_HOOK: "Our integrated program encourages participants who have a disability to take part in registered programs with additional support at a 2:1 ratio." Camps: "To request additional support for your child while they take part in a City of Brampton registered camp program, you must register your child into a camp of their choice and then register for Integration Support Request. Each week of camp has an Integration Support Request registration option. One to one support is available in integration and inclusion camp settings for an additional fee." No diagnosis list and no documentation requirement is published — the filter is self-declared disability plus an "Inclusion and Integration Participant Profile" form.
+AGES: 6 months through adult. Named programs: A.D.A.P.T. (21+) · Early Learning, Parent and Child (4–6) · Life Skills (14+) · Out and About (14+) · Swim and Explore (6–13) · Multi-Sensory Drop-In (6 months–4 years, and 14+) · Inclusion Public Swim Drop-In, Inclusion Sensory Skate Drop-In, Inclusion Skating Small Group, Inclusion Swimming Small Group (all ages) · Weekly Drop-In Dance (teens and adults) · Inclusion Camps for ages 6–13, 14–20 and 21+.
+COST: camps "range from $145 to $425 per week"; 2:1 Integration Support appears to carry no extra fee; **1:1 support carries an additional fee that is NOT published**.
+ROUTE: register on PerfectMind (https://cityofbrampton.perfectmind.com/Menu/MemberRegistration/MemberSignIn) or via 311; for integration support, register into the program first, then separately register the "Integration Support Request" for that week; complete the Inclusion and Integration Participant Profile (https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Documents/Inclusion_Integration_Participant_Profile.pdf).
+URLS: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx — LOADED-OK · .../Inclusive-Registered-and-Drop-in-Programs.aspx — LOADED-OK · .../Camp-Information.aspx — LOADED-OK · .../Camp-Programming-FAQ-.aspx — LOADED-OK. The live schedule/fee widget on two of these is a JS/API embed that failed server-side ("We are having a difficulty to load your requested events") — session dates and per-program fees are JS-only.
+CONTACT: inclusionprograms@brampton.ca · 905-846-2370 · recreation@brampton.ca · 311 / 905-874-2000
+CURRENCY_EVIDENCE: live banner fetched 2026-08-19 — "Get Ready for Fall Program Registration — Register for Fall Programs and Winter Camps on August 24. Swimming and Skating lessons on September 9." Four programs flagged "NEW!".
+FINDER_CONFIDENCE: high on existence, eligibility and ages; medium on fees and schedule (JS-blocked)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The largest single gap this sweep found. Brampton runs both segregated inclusion programming AND integration staffing into ordinary programs, across the whole 0–65 span, and we carried none of it. **A.D.A.P.T. (21+) is a second municipal adult day program** — pair it with Mississauga's NSTAL. **Early Learning, Parent and Child is explicitly for the newly diagnosed**, which matches our dominant beta-user pattern exactly.
+SOURCE_SECTION: brampton.ca Recreation → Programs & Activities
+
+### 22. Support Person free admission — City of Brampton recreation facilities
+KIND: program
+CATCHMENT: City of Brampton recreation facilities and programs.
+DISABILITY_HOOK: Program Guidelines and Admission Standard: "The Community Services Department encourages and welcomes participants with disabilities. **Admission fees may be waived for Support Persons** accompanying a person with a disability, as long as the support person is not participating in the program/service (some restrictions may apply)." Program-level and unconditional: "Support workers are required and enter for free" (Inclusion Public Swim Drop-In); "Support workers enter for free" (Inclusion Sensory Skate Drop-In).
+AGES: not age-limited.
+COST: the support person's admission fee is waived.
+ROUTE: no application or card published; contact Inclusive Programs staff.
+URLS: https://www.brampton.ca/EN/residents/Recreation/Customer-Care/Pages/Program-Guidelines-and-Admission-Standard.aspx — LOADED-OK · .../Inclusive-Registered-and-Drop-in-Programs.aspx — LOADED-OK
+CONTACT: 905-846-2370 · inclusionprograms@brampton.ca
+CURRENCY_EVIDENCE: the page carries the 2026 admission standard including recently-added e-scooter and swimwear clauses; fetched 2026-08-19.
+FINDER_CONFIDENCE: high that the text exists as quoted; medium on how it operates
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: **Do not overstate this.** The corporate wording is "may be waived" with "(some restrictions may apply)" — discretionary, not an entitlement, and no card is named. Only the two inclusion drop-ins state it unconditionally. Ship the program-level fact as certain and the general policy as discretionary, or confirm by phone first. Compare Mississauga, whose equivalent sentence is unconditional ("can attend… for free").
+SOURCE_SECTION: brampton.ca Recreation → Customer Care
+
+### 23. Snow Removal Financial Assistance Program (City of Brampton)
+KIND: program
+CATCHMENT: Brampton properties; "Only one application per municipal address may be approved."
+DISABILITY_HOOK: "Be 65 years of age or older at the date of application **or be an applicant with a permanent physical disability**." Also: owner or primary renter must occupy the property; no claim on another property the same season; not a condominium where snow removal is the corporation's responsibility.
+  ⚠ **NARROW.** The marketing sentence says "people with disabilities" but the binding criterion says "a permanent **physical** disability." Intellectual, developmental, psychiatric, sensory and episodic disabilities do not plainly qualify on the published text. Do NOT model this as an open disability program.
+  Note also: **no income test at all** is published.
+AGES: no lower bound; applicant must be the owner or primary renter.
+COST: "a grant of up to **$300** for non-corner lot properties or up to **$400** for corner lot properties with sidewalks on two sides of the property and where both sidewalks are not cleared by City forces."
+ROUTE: application + a Reimbursement Form with receipts — "If receipts are not available, record each snow clearing service with the date, cost, and service provider's signature. This form is required for all applications, including online. Reimbursement cannot be processed without it." Portal https://cwportal.brampton.ca/SRFAP; or mail City of Brampton Public Works, 1975 Williams Parkway, Brampton ON L6S 6E5; fax 905-874-2599; srfap@brampton.ca.
+URLS: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx — LOADED-OK · https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Resources.aspx — LOADED-OK (where it is indexed)
+CONTACT: srfap@brampton.ca · roads@brampton.ca · 311 / 905-874-2000
+CURRENCY_EVIDENCE: the page carries live season deadlines — "Now Closed for 2025/2026! The deadline for new applications was April 30, 2026… Renewal and Reimbursement Forms… must be submitted by July 31, 2026. Applications for the 2026/2027 winter season are expected to reopen in **October 2026**."
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Fills `snow_or_yard_assistance` for Brampton, with a hard dollar value. **As of today the window is shut** — new applications closed April 30 2026 and even reimbursements closed July 31 2026, reopening October 2026. A row that says "apply now" would be wrong; a row that says "the window opens in October" is exactly the proactive nudge we exist for. Also found only via the corporate accessibility Resources page, not the recreation tree.
+SOURCE_SECTION: brampton.ca City Hall → Accessibility → Resources
+
+### 24. Property Tax Assistance Program for Low Income Seniors and Disabled Taxpayers (City of Brampton)
+KIND: program
+CATCHMENT: Brampton — "assessed as an owner of the residential property located in the municipality for at least one year." Property must be Residential or Farm class and the principal residence.
+DISABILITY_HOOK: "they are 65 years of age and in receipt of the Guaranteed Income Supplement (GIS)… **or the person is disabled and in receipt of benefits under the Ontario Disability Support Program Act**." A hard ODSP-receipt gate — not DTC, not a physician's note — and **no separate income test on that route**.
+AGES: no age requirement on the ODSP route.
+COST: "**The amount of the rebate for the 2026 tax year is $590.00.**" "Effective 2023, the rebate amount includes an annual adjustment… equal to the Toronto CPI level."
+ROUTE: "must apply annually. Applications must be made by **December 31st of the current taxation year**." Form https://www.brampton.ca/EN/residents/Taxes-Assessment/Documents/eForms/eldapp.pdf; Tax Office 905-874-2000.
+URLS: https://www.brampton.ca/EN/residents/Taxes-Assessment/taxation/Pages/tax-adjustments-rebates.aspx — LOADED-OK · https://www.brampton.ca/EN/residents/Taxes-Assessment/Pages/Welcome.aspx — LOADED-OK. By-laws 057-2010, 254-2017, 68-2022 all linked.
+CONTACT: Tax Services 905-874-2000 · 311
+CURRENCY_EVIDENCE: a current-taxation-year figure ("for the 2026 tax year is $590.00").
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: partly — and **it CONTRADICTS the carried regional row**: "This program replaces the previous programs offered by the City and the Region of Peel."
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: High value and a material correction at once. Any Brampton homeowner already on ODSP qualifies with no further income test for $590/year and forfeits it if they miss December 31. The CPI indexation is a standing annual freshness trigger. See `00_corrections_01_municipal.md` §4b — administration is city-by-city, not region-wide.
+SOURCE_SECTION: brampton.ca Taxes & Assessment — NOT linked from the accessibility section
+
+### 25. Multi-Sensory Room, Paul Palleschi Recreation Centre (Brampton)
+KIND: provider
+CATCHMENT: Brampton; Paul Palleschi Recreation Centre.
+DISABILITY_HOOK: "Sensory needs are met with calming light features, sounds, and objects in our new, comfortable, and relaxing sensory space." Programmed use: "Multi-Sensory Drop-In (6 months to 4 years, age 14+) — This therapeutic space will provide individuals living with a disability a personalized sensory input experience."
+AGES: drop-in published as "6 months to 4 years, age 14+".
+COST: not published (neither drop-in nor rental rates).
+ROUTE: "For information about drop-ins and rentals email inclusionprograms@brampton.ca."
+URLS: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx — LOADED-OK
+CONTACT: inclusionprograms@brampton.ca
+CURRENCY_EVIDENCE: described as "our new… sensory space" on a page refreshed for Fall 2026 registration.
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A bookable municipal sensory room is a concrete, scarce resource for a family with a sensory-sensitive child, and it is rentable as well as drop-in. Pair with Mississauga's Snoezelen pool at Malton and Caledon's CCRW Snoezelen room — Peel has three sensory facilities and we carried none.
+
+### 26. Accessible parking in Brampton — municipal PRIVILEGES, and a verified absence on issuance
+KIND: absence
+CATCHMENT: Brampton streets.
+DISABILITY_HOOK: "Accessible Parking Permits are issued free of charge to qualified individuals. **The City of Brampton does not issue these permits, the Province of Ontario assumes this responsibility.**" What IS municipal: "With a valid and properly displayed Accessible Parking Permit, vehicles can park in a metered on-street parking space and do not have to pay for parking during regular hours." And: permit holders "may also park on the street: between 2 am - 6 am, for a maximum of three hours; with the driver side tires against the curb (facing oncoming traffic); and in 'no parking' zones however are NOT permitted to park in other prohibited areas (e.g. fire routes, no stopping zones, boulevards etc.)."
+AGES: n/a
+COST: free; the privilege rides on the provincial permit.
+ROUTE: no municipal application — obtain the provincial permit from ServiceOntario. Enforcement: Traffic By-Law 93-93, max fine $5,000, line 905-458-3424, "available 24 hours a day 7 days a week."
+URLS: https://www.brampton.ca/EN/residents/Parking/Pages/Accessible-Parking-Permits.aspx — LOADED-OK · Accessible Parking Manual PDF — LOADED-OK (1.78 MB; a facility design standard, not a benefit)
+CONTACT: 905-458-3424 · 311
+CURRENCY_EVIDENCE: live by-law reference and enforcement contact.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **Note the contrast with Mississauga (record 9), which DOES issue its own City permit.** Brampton does not — so the municipal fact here is the on-street privilege set, and Brampton otherwise bans overnight on-street parking, which makes the 2am–6am allowance a real Brampton-specific concession. Do not create a Brampton issuance row; the provincial APP is already carried.
+
+### 27. Brampton Library — Visiting Library Service, CELA, assistive tech and Memory Care Kits
+KIND: program
+CATCHMENT: "homebound Brampton Residents"; assistive equipment is branch-specific.
+DISABILITY_HOOK: VLS — "This free service is available to residents who cannot visit the library because of **age, a physical or visual disability, or temporary immobilization due to illness or injury**." ⚠ As published this does NOT name intellectual, developmental, psychiatric or hearing disability — quote it, do not broaden it. CELA — "available to library customers with a print disability. A print disability is a learning, physical, or visual disability that prevents a person from reading conventional print" (this one DOES cover learning disability; dyslexia qualifies). Memory Care Kits — "for those experiencing dementia and memory loss to enjoy with loved ones and caregivers."
+AGES: none published on any of them.
+COST: all free with a library card.
+ROUTE: VLS — online application or a paper form to vls@bramptonlibrary.ca or any branch. CELA — "Self-register on the CELA website"; help@celalibrary.ca / 1-855-655-2273. Memory Care Kits — place a hold; "five (5) kits for up to 21 days"; must be returned in person to staff, not a dropbox.
+URLS: https://www.bramptonlibrary.ca/programs-and-services/services/accessibility — LOADED-OK · .../services/accessibility/services-for-people-with-disabilities — LOADED-OK · https://www.bramptonlibrary.ca/books-and-more/accessible-collections — LOADED-OK · .../accessibility/assistive-technology-and-equipment — LOADED-OK · https://www.bramptonlibrary.ca/memory-care-kits — LOADED-OK (the guessed path /books-and-more/library-of-things/memory-care-kits → 404)
+CONTACT: 905-793-4636 ext. 74228 · TTY 1-866-959-9994 · vls@bramptonlibrary.ca · chieflib@bramptonlibrary.ca
+CURRENCY_EVIDENCE: site footer "©2026 Brampton Public Library"; live application links as of 2026-08-19; per-branch equipment availability is published and is NOT uniform, which is a maintained detail.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Mirrors the Mississauga library record (10) and confirms the pattern: every Peel library runs a home-delivery service and a CELA route, and we carried none. Branch-specific lending is the operational half — walkers, large trackball mice, C-Pen ReaderPen (dyslexia/dyspraxia), Envoy Connect, Victor Reader Stratus, adjustable workstations, magnifying lenses — each with a named branch list.
+NOTE — soft absence: Brampton Library has **no sensory kits**, unlike Mississauga Library which has them at every branch but South Common. Its Library of Things carries Memory Care Kits, Seasonal Activity Kits, ROM passes, GoPros, telescopes, radon detectors and board games, and it refers residents out to the third-party Autism Resource Hub instead.
+
+### 28. Alternate Format Request + Assistive Listening Devices (City of Brampton Accessibility Office)
+KIND: administrator
+CATCHMENT: City of Brampton published and online content; City service counters.
+DISABILITY_HOOK: "The City of Brampton is committed to providing accessible formats for all online and published content. **If you have a disability and would like to receive this material in a format that is more accessible for you**, please use the form below to submit a request." Hearing loops: "The City of Brampton recently installed hearing loops at some of its service counters at facilities across the City."
+AGES: n/a
+COST: free.
+ROUTE: online form (CAPTCHA-gated, ASP.NET `__doPostBack`) — "If you require assistance or are unable to fill the form please contact us at accessibility@brampton.ca or 905.874.2101."
+URLS: https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Alternate-Format-Request.aspx — LOADED-OK · .../Assistive-Listening-Devices.aspx — LOADED-OK
+CONTACT: Accessibility Office, City Clerk's Office, 2 Wellington Street West, Brampton ON L6Y 4R2 · 905-874-2101 · TTY 905-874-2101 · accessibility@brampton.ca
+CURRENCY_EVIDENCE: live form and a current survey invitation on the hearing-loop page.
+FINDER_CONFIDENCE: high on the request route; medium on the hearing loops — **which counters have them is not enumerated anywhere**.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The Brampton twin of record 11. Low value alone, useful attached to every other Brampton row.
+
+### 29. Brampton Multi-Year Accessibility Plan — read in full, yielded NO new programs
+KIND: absence
+CATCHMENT: City of Brampton.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a compliance workplan, not a program.
+AGES: n/a · COST: n/a · ROUTE: n/a
+URLS: https://www.brampton.ca/EN/City-Hall/Accessibility/Documents/2022-2026%20Multi-Year%20Accessibility%20Plan.pdf — LOADED-OK, 17 pages, read in full · https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Multi-Year-Accessibility-Plan.aspx — **404, and a site-wide banner links to it** · https://www.brampton.ca/EN/City-Hall/Council-Committees/Pages/Accessibility-Advisory-Committee.aspx — 200 but the body renders empty over curl (JS-only)
+CONTACT: accessibility@brampton.ca · 905-874-2101
+CURRENCY_EVIDENCE: a live banner reads "Help Shape the City of Brampton's **2027–2031 Multi-Year Accessibility Plan**… The survey is open until June 30."
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: **Two municipal accessibility plans were read in full this sweep — Mississauga's and Brampton's — and NEITHER enumerates resident-facing programs.** Both are AODA compliance workplans. The brief expected plans to enumerate programs; for Peel that expectation is false, and recording it saves the next area a wasted pass. The only benefit-adjacent lines are "Recreation Inclusive Programming", "Accessible Recreation Week" and a "Health, Wellness and Accessibility Fair" — all already found from the website. **One real follow-up: the 2027–2031 plan is in consultation and is a freshness trigger for re-checking Peel when it publishes.**

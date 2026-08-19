@@ -448,3 +448,145 @@ https://www.brampton.ca/EN/residents/Recreation/Connections/Pages/Free-Programs.
 ### Youth supports
 https://www.brampton.ca/EN/residents/youth/Pages/Welcome.aspx — LOADED-OK (200). General youth hub; no disability-specific program beyond the inclusion stream already captured.
 
+### Snow Removal Financial Assistance — additional operational detail (from the FAQ page)
+https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance-FAQs.aspx — LOADED-OK (200). VERBATIM:
+- "Qualifying homeowners or primary renters who are senior citizens and/or **people with physical disabilities** can apply…" — the FAQ independently confirms the physical-disability restriction. Two separate City pages say the same thing, so this is not a drafting slip.
+- **The City funds the cost, it does not do the work**: "The City of Brampton only provides the financial assistance for clearing snow from sidewalk(s) and driveways, not the service. Residents are responsible for finding their own service provider." (Important — a caregiver expecting a City crew will be disappointed.)
+- Proof of service: "A cash receipt for each occurrence of service is preferred; however, the City will accept a cash receipt for a one-time seasonal fee. If your snow-clearing service provider does not provide receipts, ensure that each occurrence of service is recorded on the reimbursement form including the date of service, the cost incurred and the service provider's signature."
+- Cash-flow note: "If you hired a snow-clearing service provider and you need to pay for the service in advance, you may submit your reimbursement form immediately; however, **the City will not process the reimbursement forms until January**."
+- Hard cutoff: "The City of Brampton will not process reimbursement forms received after July 31, 2026."
+- Inquiries: 311 Brampton, "TTY for hearing impaired 905.874.2130".
+- **No medical documentation requirement is published anywhere** for the disability route — neither the main page nor the FAQ names a physician form or proof. Only the application PDF would settle it. UNSETTLED.
+
+---
+
+# HUNT LOG
+
+## Method
+brampton.ca is SharePoint. Per the brief I led with **direct URL probing plus crawling the site's own navigation**, not search. `curl -sL` with a normal desktop browser User-Agent worked on the first try — **no 403s, no bot-blocking, no need for r.jina.ai at any point**. Extracted content by cutting each page at its `Page Content` marker (SharePoint's content-start token) to strip the ~200-line global nav that otherwise swamps every page.
+
+**Important positive finding about the JS risk the brief warned of**: brampton.ca's collapsible accordions (`[#]` toggles on the Accessibility Support Discount, camp FAQ, snow FAQ, PRESTO FAQ pages) are **server-rendered** — the answer text is in the served HTML even though the UI shows it collapsed. So the "collapsed accordion hid a program" failure mode did NOT recur here. Where content genuinely did not render, I have listed it under BROWSER-NEEDED rather than calling it an absence.
+
+## Every URL loaded (status as marked)
+City of Brampton — recreation:
+- /EN/residents/Recreation/Pages/Welcome.aspx — 200
+- /EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx — 200
+- /EN/residents/Recreation/Programs-Activities/Pages/Inclusive-Registered-and-Drop-in-Programs.aspx — 200 (live event/fee widget failed: "We are having a difficulty to load your requested events")
+- /EN/residents/Recreation/Active-Assist/ — 200
+- /EN/residents/Recreation/Active-Assist/Pages/welcome.aspx — 200
+- /EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx — 200
+- /EN/Residents/Recreation/Active-Assist/Pages/Confirm-If-You-Qualify.aspx — 200
+- /EN/residents/Recreation/Customer-Care/Pages/Program-Guidelines-and-Admission-Standard.aspx — 200
+- /EN/residents/Recreation/Customer-Care/Pages/Recreation-Centre-Amenities.aspx — 200
+- /EN/residents/Recreation/Programs-Activities/Pages/Camps.aspx — 200
+- /EN/residents/Recreation/Programs-Activities/Pages/Camp-Information.aspx — 200 (event widget failed)
+- /EN/residents/Recreation/Customer-Care/Pages/Camp-Programming-FAQ-.aspx — 200
+- /EN/residents/Recreation/Connections/Pages/Free-Programs.aspx — 200
+- /EN/residents/Recreation/Programs-Activities/Swimming/Pages/Swimming-Lessons.aspx — 200 (no disability content; adapted swimming lives on the Inclusion pages instead)
+- /EN/residents/youth/Pages/Welcome.aspx — 200
+
+City of Brampton — city hall / accessibility:
+- /EN/City-Hall/Accessibility/Pages/Welcome.aspx — 200
+- /EN/City-Hall/accessibility/ — 200
+- /EN/City-Hall/Accessibility/Pages/Resources.aspx — 200 ← **the single most valuable index page; it is the City's real list of "Accessible Services, Programs & Facilities" and it links out of the accessibility silo into Roads, Parking, Parks, Library and Transit**
+- /EN/City-Hall/Accessibility/Pages/Alternate-Format-Request.aspx — 200
+- /EN/City-Hall/Accessibility/Pages/Assistive-Listening-Devices.aspx — 200
+- /EN/City-Hall/Council-Committees/Pages/Accessibility-Advisory-Committee.aspx — 200 but body empty (JS-only)
+- /EN/City-Hall/Accessibility/Documents/2022-2026 Multi-Year Accessibility Plan.pdf — 200, PDF, 17pp, READ IN FULL
+- /EN/City-Hall/Accessibility/Documents/COB Accessible Parking Manual.pdf — 200, PDF, 1.78 MB (technical design manual)
+- /EN/City-Hall/Accessibility/Pages/Multi-Year-Accessibility-Plan.aspx — **404** (dead link from the site-wide 2027–2031 consultation banner)
+- /EN/City-Hall/News/Pages/French.aspx — 200 (year/type selectors are JS)
+- /EN/residents/Accessibility/Pages/Welcome.aspx — **404** (guessed; accessibility lives under /EN/City-Hall/, not /EN/residents/)
+
+City of Brampton — transit:
+- /EN/residents/transit/Pages/Welcome.aspx — 200
+- /EN/residents/transit/Accessible-Service/Pages/welcome.aspx — 200
+- /EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx — 200 ← carries the support-person sentence
+- /EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx — 200
+- /EN/residents/transit/Fares/Pages/Welcome.aspx — 200
+- /EN/residents/transit/Fares/Pages/TransitFares.aspx — 200
+- /EN/residents/transit/Fares/Pages/PRESTO.aspx — 200
+- /EN/residents/transit/Fares/Pages/AffordableTransitProgram.aspx — 200
+- /EN/residents/transit/riding-with-us/Pages/The-Transit-Code.aspx — 200 (no support-person content)
+- /EN/residents/transit/Fares/Lists/FaresNew — 200 but renders "We are Sorry / The content you are looking for is not available." (**broken link on the live fares page**)
+- /EN/residents/transit/Fares/Lists/Fares — 200, same broken-list page
+- /EN/residents/transit/Pages/Accessibility.aspx — **404** (guessed)
+
+City of Brampton — tax, parking, roads, 311:
+- /EN/residents/Taxes-Assessment/Pages/Welcome.aspx — 200
+- /EN/residents/Taxes-Assessment/taxation/Pages/tax-adjustments-rebates.aspx — 200
+- /EN/residents/Parking/Pages/Accessible-Parking-Permits.aspx — 200
+- /EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx — 200
+- /EN/residents/Roads-and-Traffic/.../Snow-Removal-Financial-Assistance-FAQs.aspx — 200
+- /en/online-services/pages/311-brampton.aspx — 200
+- /EN/residents/Pages/Welcome.aspx — 200 (thin/redirect shell)
+- /EN/City-Hall/Pages/A-Z-Services.aspx — **404** (no A-Z index exists at that path; I used the site-wide nav tree instead, which is fully server-rendered on every page and enumerates the whole IA)
+- /EN/Search/Pages/results.aspx?k=francophone — 200 but **results are JS-only** (SharePoint search client controls); same for k=french+language
+- /EN/City-Hall/Corporate-Initiatives/Equity-Office/Pages/Welcome.aspx — **404** (guessed)
+- /FR/residents/Pages/Welcome.aspx — **404** (no French site tree)
+
+Council / by-law documents (pub-brampton.escribemeetings.com) — all 200, application/pdf, text extracted:
+- filestream.ashx?DocumentId=157331 — Appendix 6, Transit Division Fees & Charges, Current/Proposed Q1 2026
+- filestream.ashx?DocumentId=157339 — Schedule F, Transit Division Fees & Charges, Current/Proposed Q1 2026
+- filestream.ashx?DocumentId=79132 — Appendix B, 2023 Proposed Fare Change
+- filestream.ashx?DocumentId=22517 — Appendix A, DRAFT User Fee By-law 380-2003 Amendment (2021)
+
+Brampton Library (www.bramptonlibrary.ca):
+- / — 200
+- /index.php/library-services/accessibility — 200, **redirects** to /books-and-more/accessible-collections (the City's accessibility Resources page still links the old path; the redirect works)
+- /books-and-more/accessible-collections — 200
+- /programs-and-services/services/accessibility — 200
+- /programs-and-services/services/accessibility/assistive-technology-and-equipment — 200
+- /services/accessibility/services-for-people-with-disabilities — 200 ← Visiting Library Service
+- /memory-care-kits — 200
+- /your-library/accessibility — **404** (guessed)
+- /books-and-more/library-of-things/memory-care-kits — **404** (guessed; the real path is the short /memory-care-kits)
+- /sitemap — **404** (guessed; the footer "Sitemap" link is not at that path)
+- /books-and-more/world-languages/french-books-and-movies — **404** (guessed)
+
+## Searches run (all with "Ontario" appended, per the brief)
+1. `Brampton Transit "support person" travels free disability card Ontario` — useful; surfaced the escribe fee-schedule PDFs and confirmed TTC/Metrolinx contrast.
+2. `"Brampton Transit" accessibility support person free fare PRESTO Ontario` — useful; surfaced DocumentId=79132 and 22517.
+3. `Brampton Transit fare change 2026 "Support Person" user fee by-law schedule Ontario` — **the decisive one**; surfaced the Q1 2026 schedules (157331, 157339).
+4. `"City of Brampton" francophone French language services francophone affairs Ontario municipal` — largely empty for City services; confirmed the FLSA-binds-provincial-not-municipal position.
+5. `brampton.ca French language services Brampton municipal francophone community Ontario` (domain-restricted to brampton.ca + bramptonlibrary.ca) — surfaced only the translated-news page and library French collections. Effectively an empty result for programming.
+6. `Brampton Ontario city services French "en français" recreation programs francophone residents` — mostly private language schools; no City programming. Empty for our purposes.
+
+The "append Ontario" rule mattered: without it, "Brampton" collapses onto Brampton, Cumbria/UK namesakes. No UK contamination appeared in any of the six searches.
+
+## Blocks hit, and how I got round them
+- **brampton.ca robots.txt declares no sitemap** (per the brief) — worked around by crawling the site-wide navigation tree, which SharePoint renders server-side into EVERY page. One page fetch yields the complete information architecture. This is the reliable index on this site.
+- **No A-Z services index exists** (/EN/City-Hall/Pages/A-Z-Services.aspx → 404) — same workaround.
+- **SharePoint site search is JS-only** — could not query the site directly. Worked around with domain-restricted external search plus exhaustive nav crawling.
+- **Accessibility is NOT under /EN/residents/** — it is under /EN/City-Hall/Accessibility/. The first guess 404'd. Found the real path from a link on the Recreation page.
+- **The recreation tree and the corporate accessibility tree do not cross-link symmetrically.** Snow Removal Financial Assistance and the accessible-parking privileges are reachable ONLY from /EN/City-Hall/Accessibility/Pages/Resources.aspx; the Property Tax Assistance Program is reachable from NEITHER and only from the Taxes tree. **Three separate trees had to be crawled.** This is the main lesson for the next municipal sweep.
+- **PDF text extraction** — used pypdf; all four escribe PDFs and the MYAP extracted cleanly, no OCR needed.
+
+## VERIFIED ABSENCES (with method)
+1. **No support-person CARD/permit on Brampton Transit.** Method: loaded the fares index, the full fare table incl. its "Fare Category Details" block, the PRESTO page, the Accessible Service index and all four children, and the authoritative Q1-2026 fee schedules. Every documented free-fare category names its document ("with CNIB Card", "with Brampton Senior ID"); the Support Person line names none, and no application/form/card page exists. **The BENEFIT exists and is free — there is simply nothing to apply for.**
+2. **The City of Brampton does not issue accessible parking permits.** Method: the City's own page answers it under the heading "Who Issues Accessible Parking Permits?" — "The City of Brampton does not issue these permits, the Province of Ontario assumes this responsibility." Corroborated by the accessibility Resources page linking out to ontario.ca. Provincial APP already carried.
+3. **No City of Brampton water/utility rebate with a disability route.** Method: full read of the Taxes & Assessment index and its rebates child (the only City rebates published are the Property Tax Assistance Program and the Charities Rebate), plus the complete Home-and-Property nav tree, which contains no water utility — water/wastewater is billed by Peel Region, not the City.
+4. **No City of Brampton French-language recreation or community programming, and no municipal French-language service commitment.** Method: /FR/ tree 404s; the only French content is translated news releases (one of eleven languages) plus a 150-language 311 interpretation line; three searches (two domain-restricted) returned no City programming. Caveat: the JS-only site search could not be queried directly, so this is a strong but not airtight absence.
+5. **No library sensory kit or sensory space.** Method: read the library's full Library-of-Things nav (ROM Passes, GoPro kits, telescopes, radon detectors, Memory Care Kits, Seasonal Activity Kits, board games) and its accessibility + accessible-collections pages. The library links out to a third-party sensory-friendly-venues list instead of offering its own. The only sensory space in Brampton is the City's Multi-Sensory Room at Paul Palleschi Recreation Centre.
+6. **No property tax DEFERRAL for people with disabilities** — only the rebate. Method: full read of the tax adjustments/rebates page, which enumerates every City tax relief measure.
+
+## BROWSER-NEEDED (exact URL + exact question)
+1. https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusive-Registered-and-Drop-in-Programs.aspx — the live program widget failed server-side ("We are having a difficulty to load your requested events"). **Q: What are the current session dates, locations and per-program FEES for A.D.A.P.T., Life Skills, Out and About, Swim and Explore, the Inclusion swim/skate drop-ins and small groups, Weekly Drop-In Dance, and the Multi-Sensory Drop-In?**
+2. https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Camp-Information.aspx — same widget failure. **Q: What does the "Integration Support Request" registration item cost (is 2:1 support free?), and what is the published fee for 1:1 support at camp?** The page says only "for an additional fee".
+3. https://cityofbrampton.perfectmind.com/Menu/MemberRegistration/MemberSignIn — the PerfectMind registration portal. **Q: Confirm the fees above and whether ActiveAssist credit can be applied to the Accessibility Support Discount membership price (i.e. do the two stack?).**
+4. https://www.brampton.ca/EN/City-Hall/Council-Committees/Pages/Accessibility-Advisory-Committee.aspx — body renders empty over curl. **Q: AAC membership, meeting schedule, and links to its published plans/reports.** (Agendas/minutes are on pub-brampton.escribemeetings.com as a fallback.)
+5. https://www.brampton.ca/EN/Search/Pages/results.aspx?k=francophone (and `k=french`, `k=disability`, `k=inclusion`) — SharePoint search is JS-only. **Q: Does the site search surface any City page I did not reach by nav crawling — particularly any French-language service?** This is the one gap that keeps absence #4 from being airtight.
+6. https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Assistive-Listening-Devices.aspx — **Q: WHICH service counters actually have hearing loops?** The page describes the installation but the index text does not enumerate locations.
+7. https://www.brampton.ca/EN/City-Hall/News/Pages/French.aspx — year and news-type selectors are `href="#"` JS toggles. **Q: low priority — press releases only, no programs expected.**
+8. https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Documents/Accessibility-Support-Discount-Form.pdf and .../eForms/eldapp.pdf (Property Tax Assistance application) and the Snow Removal application — **Q: what documentation does each form actually demand?** In particular, the snow-removal program publishes NO medical-proof requirement anywhere in its web pages despite requiring a "permanent physical disability"; only the form will say.
+
+## OPEN QUESTIONS / UNSETTLED
+- Do ActiveAssist and the Accessibility Support Discount **stack**? Nothing published says. Worth one email to activeassist@brampton.ca.
+- The **"Special Purpose Tickets for special education students"** free-transit line references "program guidelines" that are not published anywhere on brampton.ca. Real benefit, unknown mechanics — likely administered through the school boards.
+- Whether a Brampton Transit operator may in practice **ask a support person for proof**. Published text says only "Riders may be asked to present identification at the Operators discretion."
+- Whether the snow-removal program requires **medical documentation** for the permanent-physical-disability route.
+- The **2027–2031 Multi-Year Accessibility Plan** is in consultation and its page 404s. Standing freshness trigger — re-sweep Brampton when it publishes.
+- The **Property Tax Assistance rebate is CPI-indexed annually** ($590.00 for 2026) — standing freshness trigger each tax year.
+
+## Approximate tool-call count
+~55 tool calls (≈40 Bash fetch/extract batches covering ~60 distinct URLs, 6 web searches, ~9 file writes). No sub-agents were spawned.
