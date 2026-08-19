@@ -77,3 +77,14 @@ A host sleep killed six finders and a sub-agent mid-run. Only the one that had a
 its files kept its work product; the rest were recoverable only because the harness could resume
 them from transcript. **A finder that holds everything in context until the end is one
 interruption away from losing all of it.** Make early-write a standing instruction in the brief.
+
+## 11. A CORRECTION WRITTEN AHEAD OF ITS EFFECTIVE DATE NEEDS TENSE TRUE IN BOTH WINDOWS
+*(Added 2026-08-19 on review — this is a row-authoring + gate rule, not a sweep finding, but it
+belongs in the same versioned edit.)* MEASURED at the Part 2 gate, by hand: a row saying the Fair
+Pass monthly pass "ENDED on August 31, 2026" made the model tell a family *in August* that a
+still-existing pass had ended — correct from September 1, wrong for the 13 days before. The
+machine layer graded both versions PASS; only the hand read caught it. Rewritten to "runs until
+August 31, 2026 and is not being renewed".
+**Runbook fix:** any row edit carrying a FUTURE effective date is written so it reads true both
+before and after the date ("runs until X and is not being renewed", never "ended on X"), and the
+gate's hand read includes every scenario that surfaces the dated fact.

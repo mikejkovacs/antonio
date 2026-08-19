@@ -177,8 +177,8 @@ the retired wave template no longer carry retro passes.
 | **M-E0b** pre-wave kit | Verified 47-area manifest with populations + wave partition committed; collision count MEASURED on projected full-Ontario names + owner policy decision recorded; grid/dossier/ledger templates + symmetry-audit + decline-by-area instruments committed; control arm redefined in harness |
 | **M-E0c** protocol validated | Blind Halton run scored: **≥95% row recovery AND 100% template cells dispositioned** → GO for W1. Below either bar → protocol fixed, re-validated on Peel before any wave |
 | **M-S1** the spine | Every Ontario municipality in the crosswalk with a `covered` flag; former-municipality names only (subdivisions pruned); **core + all slices byte-identical apart from the deliberate pruning**; exclusion diff read and every newly-ambiguous token dispositioned, with **`york` resolved rather than dropped**; served-beats-unserved implemented; the no-match and ambiguous signals plumbed into `locale.ts` and the three ask cases live; fuzzy matching handles a speech-to-text mangling of a municipality name |
-| **M-W0** the covered six at the bar | Halton's ~105 finds verified to the six-test bar and shipped; the other five swept on the six E0d-measured modalities; **critic-yield acceptance ≤2 shippable finds** per area; grid 100% dispositioned; **the symmetry audit fixed to check `data/` rather than the disposition note**, then green across all six; gate clean; measured retro cost per area recorded |
-| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds**, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 80K re-measured (band raised in W0; served prefix ≤ 350K), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario**, measured and recorded — not asserted. W1 additionally settles the finder-model question on its Ottawa gate |
+| **M-W0** the covered six at the bar | Halton's ~105 finds verified to the six-test bar and shipped; the other five swept on the six E0d-measured modalities; **critic-yield acceptance ≤2 shippable finds per area AND the critic names any category axis with zero finder coverage — such an axis is swept before the area counts done** (amended 2026-08-19: Toronto converged under the ≤2 bar with four axes never swept); grid 100% dispositioned; **the symmetry audit fixed to check `data/` rather than the disposition note**, then green across all six; gate clean; measured retro cost per area recorded |
+| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds + the category-coverage check (see M-W0, amended 2026-08-19)**, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 80K re-measured (band raised in W0; served prefix ≤ 350K), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario**, measured and recorded — not asserted. W1 additionally settles the finder-model question on its Ottawa gate |
 | **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
 
 ## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
@@ -1249,12 +1249,24 @@ not on a finding and not on the circuit breaker — which never came close to tr
 **Gate PASSED and pushed** (`de831ed`, `b8e0c5b..de831ed`): 0 regressions, 0 improvements,
 15 scenarios, **$3.34**. Vercel deploys from `main`, so this is live.
 
+**The sequencing deviation is RATIFIED as a standing rule (owner, on review, 2026-08-19): a
+CORRECTIONS pass — verified edits to EXISTING rows that fix live wrongness, core byte-identical,
+narrow-gated — may ship ahead of an area's row build.** The bound: this licenses correction
+passes only; row builds still ship as area-complete batches.
+
+**Also settled on that review, from the repo:** the brief's §7.3 concern that no grounding canary
+rode this gate is REFUTED — canaries **54** (Hamilton/Sudbury) and **56** (Toronto/Kingston)
+attach the affected slices by design and were in both arms. No canary-per-gate rule is needed:
+the matcher-computed scenario set automatically carries every canary that attaches an affected
+area, and the core-only canaries (53, 55, 60, 61) serve prefixes a slice-only change cannot
+alter, so forcing them onto narrow gates would measure nothing.
+
 ### What shipped to `main` — and is now LIVE
 | | |
 |---|---|
 | `f01f2cd` | Step 0 addition — scenario **61**, the PERMANENT out-of-province canary (Vancouver), 4 paired negative probes + a satisfiability answer; plus Part 1's finding-4 guard made real: **every scenario must now produce a machine verdict** |
 | `46bc77a` | A stale "what is left" corrected — the 14 Halton candidates were already shipped by `6f7d3bc` |
-| `9717b93` | **Toronto corrections — 5 verified row edits, core byte-identical (narrow gate)** |
+| `9717b93` | **Toronto corrections — 7 verified row edits (5 programs + 2 resources; the commit message's "five" undercounts — corrected 2026-08-19 from the rendered-slice diff), core byte-identical (narrow gate)** |
 | `1253d9b` `71e8258` `ba700f4` | The Toronto sweep's raw pool — **1.8 MB, uncurated: 731 extract records + a 198-row register + hunt records** (runbook v1.12 DoD) |
 | `70d1a31` | `notes/dossiers/toronto.md`, 5 phone-ledger lines, `notes/w0p2_runbook_items.md` |
 | `8647001` | A correction of my own report — the register was on disk under another name, not lost |
@@ -1292,10 +1304,10 @@ An agent shares its budget with its own sub-agents; a freshly-launched agent get
 finder spawning two sub-agents is splitting one budget three ways.
 
 ### What W1, W2 and the next W0 session inherit
-1. **⏰ A fare change lands 2026-08-31 and the Fair Pass fix is already committed but NOT DEPLOYED.**
-   The monthly pass is discontinued that day; capping at 47 paid trips replaces it. **If the gate
-   does not run before then, the live system is wrong about it.** This is the one item with a
-   deadline.
+1. **⏰ RESOLVED — the Fair Pass deadline is MET.** (Corrected 2026-08-19 on review: this item was
+   written before the gate ran and briefly contradicted the record's own header.) The fix gated
+   and deployed 2026-08-18, ahead of the 2026-08-31 change. What outlives it is item 2's worked
+   example.
 2. **Our own row predicted it and nothing acted on the prediction** — its notes read "Sept 2026 TTC
    fare-capping change" while the served prose kept describing the pass. **E2 should treat this as
    the worked example for scheduled refresh triggers: a note in a field nobody serves is not a plan.**
@@ -1315,8 +1327,8 @@ finder spawning two sub-agents is splitting one budget three ways.
 6. **Give ONE agent a browser during the sweep.** No finder had one; ~19 items were deferred as
    "JS-only". The critic's browser pass showed one was a **deleted** article and another a
    **mislabelled** id. A "needs browser" claim must distinguish "renders elsewhere" from "gone".
-7. **`notes/w0p2_runbook_items.md`** holds 10 measured method findings for ONE versioned runbook
-   edit — including that **v1.11's "CIOC caps at 145" is stated too generally** (Toronto's index is
+7. **`notes/w0p2_runbook_items.md`** holds 11 measured method findings for ONE versioned runbook
+   edit (the tense rule added on review 2026-08-19) — including that **v1.11's "CIOC caps at 145" is stated too generally** (Toronto's index is
    not CIOC at all; its cap is 500), and that **OR-matched keyword enumeration under-recalls
    invisibly**.
 
@@ -1338,16 +1350,25 @@ finder spawning two sub-agents is splitting one budget three ways.
 separator before SESSION W1). The ⚠ blockquote is PART of the paste — it is what tells the session
 what is already done. Nothing to edit.*
 
-> **⚠ THIS IS PART 2 OF W0. SKIP STEP 0 AND THE HALTON SECTION below — both are DONE and
-> SHIPPED.** What remains is the five research retros and the second deploy. Also already done and
-> NOT to be repeated: the symmetry-audit fix, the province-wide funder register, and runbook
-> v1.11/v1.12.
+> **⚠ THIS IS PART 2 OF W0, RESUMED (blockquote updated 2026-08-19 on review). SKIP STEP 0 AND
+> THE HALTON SECTION below — both are DONE and SHIPPED. ALSO DONE (2026-08-18), do not re-run any
+> of it: the TORONTO SWEEP (converged; pool + dossier committed), the Toronto CORRECTIONS deploy
+> (gated $3.34, live), and the out-of-province canary (scenario 61 + paired probes + the
+> machine-verdict guard).** Also already done and NOT to be repeated: the symmetry-audit fix, the
+> province-wide funder register, and runbook v1.11/v1.12.
+> **What remains:** (1) the TORONTO ROW BUILD — start from `notes/dossiers/toronto.md` §5 and
+> `notes/w0p2_pool/` (166 SHIP candidates; 508 records lack eligibility prose; expect verification
+> to move ~25% of any backlog); (2) the four research retros (Hamilton · Peel · York · Simcoe —
+> their area briefs are written, see the dossier/pool); (3) the second deploy + the post-deploy
+> live grounding probe; (4) the ONE versioned runbook edit from `notes/w0p2_runbook_items.md`
+> (11 items). **In every remaining area: assign the four blind-spot categories explicitly
+> (Indigenous-specific · francophone · EarlyON specialized streams · fee-for-service agencies) and
+> give ONE finder a browser.**
 > Inherit from Part 1: the raised slice budget (60K warn / 80K fail, plus the served-prefix
 > budget), the 16-probe grounding-assertion test, and the five findings in the Part 1 DONE record.
-> **Toronto's circuit breaker still applies** — measure its cost against the assumed
-> 40–50%-of-an-area and PAUSE if it runs >2×. **One test-side addition from the 2026-08-18 review:
-> add the permanent out-of-province grounding canary** (see "What is left" in the Part 1 DONE
-> record — the scenario-60 resolution) with its own paired negative probe.
+> Inherit from the Toronto retro: retro cost MEASURED at ~29% of a full area — **a FLOOR, not an
+> estimate** (four finders hit the per-agent-tree WebSearch ceiling), so the circuit breaker
+> stays: measure each area against the 40–50% planning figure and PAUSE if one runs >2×.
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, then **`notes/e0d_results.md`** (the
 measured per-modality precision that scopes this session) and **`notes/dossiers/halton.md` §7** (Halton's
@@ -1391,7 +1412,9 @@ labour disruption** — owner ruling, dossier §7c-bis.
 - **Skip funding aggregators** — 4 shippable out of 33. The province-wide funder register is **BUILT**
   (`notes/provincial_funder_register.md`, Part 1, 2026-08-17) — reuse it, don't rebuild it. The local-funder
   sweep stays only where a local chapter is genuinely area-specific.
-- **Adversarial critic on Fable.** Not done until a fresh critic surfaces **≤2 shippable finds**.
+- **Adversarial critic on Fable.** Not done until a fresh critic surfaces **≤2 shippable finds** AND its
+  hunt record names any category axis with zero finder coverage — such an axis is swept first (amended
+  2026-08-19; Toronto's four blind axes are the worked example).
 - **Two tooling bugs found by E0d's critic, both silent-failure — runbook v1.11, apply them here:** a CIOC
   keyword search **caps at 145 records** with no marker (split the query until each slice is under the cap;
   a capped search is not an enumeration), and **every web search must append "Ontario"** or it collapses onto
@@ -1473,6 +1496,11 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
   gives the `area-name aliases to carry` line per area; W1 has several.
 - **Collisions: W1 breaks nothing** (measured, E0b + re-measured E0c). Confirm from the exclusion-list diff
   anyway — that is the check, not the prediction.
+- **Carry the deferred ODSP-ES core encoding on this wave's full gate.** W0 Part 2 settled the dispute (the
+  MCCSS ODSP-ES directives are scoped *"only for First Nations sites"*; everyone else routes to Employment
+  Ontario — Halton's row stands) but deferred the edit because `prog_odsp_employment` renders into CORE,
+  which would have turned Toronto's narrow gate full. W1's gate is full anyway — encode it here, so it stops
+  living only in a review brief.
 - **Ottawa and Durham are large single/two-tier areas with their own transit and recreation tiers;
   Niagara has 12 lower-tier municipalities.** Budget the per-municipality symmetry work accordingly — E0c
   showed the four-town recreation/tax/snow layer diverges *within* a region in ways no regional page states.
@@ -1488,6 +1516,10 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
    producing shippable rows** (same set as W0): municipal sites (18/18 — never thin this one) · 211/community
    index · the region's own site · provincial programme → local delivery agent · local news + council/staff
    reports · agency snowball (high volume, 32% precision — filter its output, don't trust it as rows).
+   **PLUS the four categories W0 measured at ZERO coverage across every Toronto finder file — Indigenous-
+   specific services, the francophone axis, EarlyON specialized developmental streams, and the
+   fee-for-service agency layer — assigned as explicit sweeps, never left to the dry-pass count. Give ONE
+   finder a browser** (W0: ~19 "JS-only" deferrals included a deleted page and a mislabelled id).
    **Skip funding aggregators** (4 shippable of 33, measured) — reuse W0's province-wide funder register; run
    a local-funder sweep only where a chapter is genuinely area-specific.
    **Continue until two consecutive passes across the set surface zero new candidates** — record the
@@ -1496,15 +1528,22 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
    different search angles, scored solely on holes found, **and asked for structural criticisms as well as
    rows** — E0c's critic found that one municipality sits on the neighbouring region's side of every health
    boundary, which changed how every Burlington row had to be written. **Acceptance threshold: an area is not
-   done until a critic pass surfaces ≤2 shippable finds** — more means disposition them, run another finder
+   done until a critic pass surfaces ≤2 shippable finds AND its hunt record enumerates the category axes with
+   zero finder coverage — any such axis gets an assigned sweep and a fresh critic before the area counts
+   done** (amended 2026-08-19: Toronto converged on breadth with four axes never swept — convergence on the
+   modalities run is not completeness). More finds means disposition them, run another finder
    pass, and re-run a FRESH critic. (Recovery-style bars are retired: E0c measured them saturated.)
 4. **Verification to the six-test bar** per candidate. **A fetch-only "not found" is NOT a verified absence**
    — it must survive a browser check, and the disposition names the method. Use the Phase B step 0 toolkit
-   (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Apply runbook v1.11's
-   two silent-failure rules: a CIOC keyword search caps at 145 records with NO marker — split the query until
-   every slice is under the cap; and every web search appends "Ontario" or it collapses onto UK namesakes.**
-   **Budget the WebSearch allowance — the 200-call cap bound six of thirteen agents in E0c and this wave has
-   five areas.**
+   (`r.jina.ai` with the inner scheme kept as `https`; CIOC `results.asp?STerms=`). **Apply the
+   silent-failure rules: identify the directory PLATFORM first, then establish ITS record cap empirically —
+   a round number repeating across unrelated queries (Halton's CIOC: 145; Toronto's non-CIOC portal: 500 —
+   v1.11's "145" is instance-specific, per `notes/w0p2_runbook_items.md` §1); a capped search is not an
+   enumeration; and every web search appends "Ontario" or it collapses onto UK namesakes.**
+   **Budget the WebSearch allowance — the 200-call cap is per AGENT-TREE (W0 measured: sub-agents drain
+   their parent finder's budget, so fan-out is not free search capacity), it bound six of thirteen agents in
+   E0c and four Toronto finders in W0, and this wave has five areas. "Ran out of search" is a mandatory
+   hunt-record line — a truncated sweep must not read as a converged one.**
    Thin-where-real allowed; every phone-only fact → `notes/phone_ledger.md`. `low` confidence = does not ship.
 5. **Depth:** the deep-dive rubric on each shipped programme, or an explicit thin-flag — never silently shallow.
 6. **The grid:** every template cell dispositioned — a row, or a **verified absence with source and date**.
@@ -1569,8 +1608,8 @@ last only because W1's block was already written and scoped, and widening it add
 - **Carry the area-name aliases** — an Amherstburg or Leamington family writes "Essex", never "Windsor".
 - **Collisions: measured, Windsor breaks nothing.** Confirm from the exclusion diff anyway.
 
-Follow the W1 per-area steps (Phase A geography → the six E0d-measured modalities → Fable critic at ≤2
-shippable finds → six-test verification → depth rubric → grid → golden scenarios + locale fixtures →
+Follow the W1 per-area steps (Phase A geography → the six E0d-measured modalities plus the four assigned
+blind-spot categories → Fable critic at ≤2 shippable finds + the category-coverage check → six-test verification → depth rubric → grid → golden scenarios + locale fixtures →
 interactions), then the per-wave steps (symmetry audit, regenerate + measure, gate, ship, close-out).
 
 **Finder model:** whatever W1's gate settled. If Ottawa cleared on Sonnet finders, run Windsor the same way.
@@ -1716,7 +1755,7 @@ file tracks only session status:
 | E0d — candidate cheap configuration (Sonnet finders + capped fan-out + fetch-persistence), scored on YIELD via blind pooled adjudication | ✅ **DONE 2026-08-13 — VIABLE, second sample required before adoption.** Known rows **25/25**; adjudicated shippable novel finds **102 vs 36 = 2.83×** at **0.57× the tool calls** (5.0× per call). One regression: alias tokens 11/28, diagnosed as brief-fit. **Per-modality table revises E0c's calibration** — municipal sites 18/18, 211 index 31 shippable, snowball high-volume/32%-precision, funding aggregators 4-of-33. Critic could not run (Fable 529 ×4) → Opus substitute, excluded from both yields; **no convergence evidence this run.** $0 golden. Record: `notes/e0d_results.md` |
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | **S1 — the municipality spine + the ask** | ✅ **DONE 2026-08-17 — SHIPPED + LIVE.** Spine 34→414 rows at zero served cost · aliases 233→46 · `york` resolved (1.17M) · served-beats-unserved · ask plumbed + fuzzy with guards (59 parity fixtures) · **0 live locale tokens lost across the remaining arc.** Two gates, zero sustained regressions, $14.66. Bought the Bramalea grounding finding → prompt v0.9.4 + reachability check. Two assertions deliberately red → W0 step 0 |
-| **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$19–20 (corrected 2026-08-18; was misrecorded ~$26). Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 (Toronto · Hamilton · Peel · York · Simcoe) NOT STARTED** |
+| **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$19–20 (corrected 2026-08-18; was misrecorded ~$26). Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 (2026-08-18): Toronto swept + converged; 7 verified corrections SHIPPED + LIVE (narrow gate $3.34, 0 regressions); retro cost MEASURED ~29% of a full area — a FLOOR, the run was search-capped. Toronto ROW BUILD not started; Hamilton · Peel · York · Simcoe NOT STARTED (stopped by the monthly spend limit, not a finding). W0 total ≈$23** |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | READY after W0 — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
 | **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
