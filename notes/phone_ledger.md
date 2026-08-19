@@ -189,6 +189,10 @@ the program, and future areas should go straight to the phone rather than spendi
 | york | York Region EIS / ICDS (new row) | The EIS intake email. `EISintake@york.ca` is widely cited and plausible, but **york.ca masks every email address as "@email"**, so it was never read off a rendered page | "What is the correct email address for Early Intervention Services intake, and can a parent email a referral directly or must it come by phone or fax?" | KIDS Line 1-888-703-KIDS (5437) · fax 905-762-2115 | 2026-08-19 | open |
 | york | `loc_ysan` (Entry to School depth) | **The exact list of Entry to School delivery partners for York.** ysanetwork.ca and a search synthesis returned partly different rosters, so the names must not be shipped from either | "Which agencies actually deliver Entry to School for children enrolling in York Region schools this intake cycle?" | CTN OAP intake 1-866-377-0286 ext. 200 · OAPintake@ctnsy.ca | 2026-08-19 | open |
 | york | Ontario Health atHome (new row, cell `oh_athome_branch`) | **Which office serves Woodbridge.** Ontario Health atHome's own OHT page places Woodbridge (in Vaughan, York Region) under the **Central West** OHT while the rest of York is Central-family — but the OHT map and the home-care office map are not proven identical, and the site's postal-code lookup is a JS widget with no scrapeable endpoint | "A family living in Woodbridge needs home care — is that served by your Central office (Newmarket/Markham) or by Central West in Brampton? Is any other part of York Region served from outside Central?" | 1-833-515-1234 | 2026-08-19 | open |
+| york | York Region Public Health Dental Clinics (new row, cell `public_health_dental`) | **Whether a FIFTH clinic exists.** The Region's own page says "call 1-877-464-9675 x74388 to book an appointment in one of our **five** dental clinics" but lists **four** locations (Newmarket, Richmond Hill, Markham, Vaughan), its own map widget is labelled "4", and the site facility directory holds exactly four records. Georgina/northern York has no listed clinic. Two Region sources contradict each other and neither can be resolved from the web | "Your dental page says five clinics but lists four — is there a fifth site, and if so where? Is there anywhere in Georgina or the north end, or do those families travel to Newmarket?" | York Region Public Health Dental Program 1-877-464-9675 ext. 74388 | 2026-08-19 | open |
+| york | Housing with Supports (new row, cell `residential_care_subsidy`) | **The subsidy amount and the personal-needs allowance.** The page says assistance covers "the cost to stay at the home", "a monthly allowance to cover personal needs expenses" and "the cost of special services" — with **no figure for any of the three**. Verified unpublished, not missed: checked the live page, the 21-page Lodging Bylaw 2014-71, the 32-page 10-Year Housing Plan, the June 2024 Housing Solutions Progress Report, a March 2020 COHB report, a Dec 2025 H&H Committee memo and two eScribe searches — zero hits | "For Housing with Supports, what is the current per diem York Region pays the home, and what is the monthly personal needs allowance a resident keeps? Is there a co-payment the resident pays out of ODSP?" | Access York 1-877-464-9675 | 2026-08-19 | open |
+| york | York Region Adult Day Programs (new row) | **The daily fee.** The page says "Each program has a daily fee for service. Subsidies are available for qualified participants upon intake" and publishes no amount and no subsidy test. Also unresolved: the program locations, which are not listed on the page | "What is the daily fee for the Adult Day Programs, and how is the subsidy assessed? Where are the programs actually located, and is a person under 65 with an acquired brain injury routinely accepted?" | Christina Burns, York Region, 1-877-464-9675 ext. 76079 | 2026-08-19 | open |
+| york | Community Housing Family Support Worker (new row) | **The catchment — two Region sources contradict each other.** The web page says the program serves people "who live in **community housing** across York Region"; the Region's own intake form 23-2056 states eligibility as only "Live in York Region · **Not receive Ontario Works** · Have financial or program navigation concerns · Consent to service", with no housing condition. The difference decides whether a private-market York family with a disabled member can use it at all | "Does the Family Support Worker program require the household to live in community housing, or is it open to anyone in York Region who is not on Ontario Works? Your web page and your intake form say different things." | CISS Intake 1-877-464-9675 ext. 73433 · CISS.Intake@york.ca · fax 905-830-5023 | 2026-08-19 | open |
 
 ## simcoe — W0P2 sweep (2026-08-19)
 - **area: simcoe · City of Barrie Inclusion Services · 705-739-4220 ext. 4773 · inclusion.services@barrie.ca**
@@ -201,3 +205,30 @@ the program, and future areas should go straight to the phone rather than spendi
   SOURCE: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services (browser, .node__content, 2026-08-19)
   STATUS: unresolved. **Never hedge a row on this — omit the subsidy or state only the quoted
   sentence, do not write "may be available".**
+
+- **area: simcoe · City of Orillia · 705-325-1311 · service@orillia.ca**
+  QUESTION: does the City of Orillia have a property-tax deferral or cancellation by-law under
+  Municipal Act s.319 for low-income persons with disabilities, and if so what is the eligibility
+  test and how does a resident apply? Orillia's Property Taxes page publishes payment methods,
+  pre-authorised payment, interest, supplementary taxes, MPAC, tax sales and a CHARITY rebate only
+  — no low-income or disability relief of any kind. But Barrie, the other single-tier city in this
+  same service area, does have one and it qualifies on ODSP receipt alone, so an Orillia by-law
+  that simply is not surfaced on the web is materially likely.
+  METHOD ALREADY TRIED (do not repeat): loaded the taxes page in full; confirmed the two
+  occurrences of "disabled" in the page source are HTML nav comments, not content, so this is not
+  an accordion miss; orillia.ca site search is JS-rendered and returns nothing to a fetch;
+  orillia.civicweb.net /filepro/documents/ and /Portal/ both return 200 but their document search
+  is JS-driven; one WebSearch returned only other municipalities' by-laws.
+  SOURCE: https://www.orillia.ca/living-here/my-property/property-taxes/ (2026-08-19)
+  STATUS: unresolved. **Do not hedge this in a row** — either confirm the by-law and carry it, or
+  record the cell as a verified absence. Never write "may be available".
+
+- **area: simcoe · City of Orillia Parks & Recreation · 705-325-4386 (4FUN) · camps@orillia.ca**
+  QUESTION: is there any fee for the Day Camp Buddy Program (one-to-one camp support), and is
+  Buddy capacity limited? The camps page publishes the full eligibility test for a Buddy but no
+  price, while the sponsorship block on the same page says "Every $400 given directly sponsors one
+  child at camp" — which implies the family cost is zero but the number of Buddies is donation-
+  capped. Contrast Barrie, which charges families extra for one-to-one support. The difference
+  decides what a caregiver is told about cost.
+  SOURCE: https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/ (2026-08-19)
+  STATUS: unresolved. Do not infer "free" from the sponsorship line.

@@ -146,3 +146,30 @@ URL: https://www.enrichking.ca/cap (WebFetch LOADED-OK)
 - Contact: inclusion@georgina.ca / 905-476-4301.
 - URL: https://www.georgina.ca/things-do/recreation/inclusion-and-support — **LOADED-OK**. Confidence: HIGH.
 - **NAMED LOCAL DISABILITY ORGANISATIONS harvested from this page (Town's own partner list): York Support Services Network; Children's Treatment Network; Canadian Tire Jumpstart Charities.**
+
+### **HIGH-VALUE CORRECTION — Vaughan RecAssist: Antonio's stacking claim is REFUTED, and the amount IS published**
+Method note: vaughan.ca is Akamai-403 to curl/WebFetch AND its content sits in collapsed "Show More" accordions that `r.jina.ai` returns as navigation-only. Retrieved with **Chrome MCP** (navigate → find → click the "Expand to show content about RecAssist" button → read the expanded list), plus the application PDF via `r.jina.ai`. This is the exact JS-accordion trap the runbook warns about.
+
+- Program name **UNCHANGED**: "RecAssist" is still the City of Vaughan's fee assistance program (page LOADED-OK in Chrome, title "Fee Assistance Programs | City of Vaughan").
+- Eligibility bullets read from the expanded accordion (verbatim):
+  1. *"You must be a resident of Vaughan and provide proof of City of Vaughan residency via a copy of a pro[perty tax bill/…]"*
+  2. *"Have a combined total family income less than the Low Income Cut-offs (LICO)."*
+  3. *"Submit a completed [application] with the previous year's income tax return (Notice of Assessment) attached…"*
+- Funding note (verbatim): *"RecAssist is exclusively supported through fundraisers and generous donations"* — confirms Antonio's donor-funded characterisation.
+- **CORRECTION 1 — the subsidy amount IS published.** The RecAssist application form (https://r.jina.ai/https://www.vaughan.ca/media/file/recassist-application-2 — LOADED-OK as text) sets a three-tier co-payment: **Basic Level Programs — no payment required unless fees exceed $200; *"Value Added Programs: 25% payment required"*; *"Premium Programs: 50% payment required."*** Antonio currently says "amount variable (donor-funded), **not published**" — that is wrong.
+- **CORRECTION 2 — Antonio carries NO income threshold for Vaughan; the form publishes a 2024 LICO table**: 1p $26,926 / 2p $33,519 / 3p $41,208 / 4p $50,032 / 5p $56,744 / 6p $64,000 / 7+ $71,254.
+- **CORRECTION 3 (the most important) — RecAssist does NOT stack with York Region PLAY.** Form, verbatim: *"Individual applications for RecAssist will not be considered for clients who are currently receiving subsidy funding through other organizations, such as York Region Recreation Subsidies."* Antonio's `plain_language_summary` for `prog_vaughan_recassist` states *"York Region's PLAY subsidy sits on top of this for families on OW/ODSP/ACSD"* — **this is contradicted by the City's own form.**
+  - Contrast: Richmond Hill's page EXPLICITLY permits the combination ("are receiving funding from York Region PLAY and require assistance with top-up"). So the stacking rule is **municipality-specific**, and Antonio applies a blanket "PLAY sits on top" sentence across Vaughan / Newmarket / Aurora / King. **That blanket sentence must be re-verified per municipality — it is already proven false for Vaughan.**
+- **CORRECTION 4 — missing `action_url`.** The application form is at https://www.vaughan.ca/media/file/recassist-application-2 ; Antonio has all four Vaughan URLs pointing at the same overview page.
+- Contact discrepancy: the overview page footer gives rec@vaughan.ca / (905) 832-2281 (matches Antonio); the **form** gives **RecAccount@vaughan.ca / 905.832.8500**. Both should be carried.
+- Confidence: HIGH.
+
+### **NEW ROW CANDIDATE — Whitchurch-Stouffville Windrow Clearing Program**
+- **DISABILITY HOOK — QUOTED ELIGIBILITY PROSE**: *"The Town provides a windrow snow clearing service to seniors and physically challenged residents where there is no able-bodied person living in the household at no cost."*
+- Cost: **free** ("at no cost").
+- Service (quoted): *"the center portion (one car width) of the windrow will be cleared at the end of the driveway"*; up to 12 hours after road clearing ends. Excludes *"the clearing of the remainder of the snow from private approaches to residence or driveways or the windrow left by the sidewalk plow."*
+- Conditions: house numbers must be *"visible and illuminated"*; obstructions on municipal property removed; Town assumes no responsibility for damage.
+- Currency: *"The application deadline for the Windrow Program for the 2025–2026 season has now closed."* → dated, current; reapply each fall.
+- Contact: customer.service@townofws.ca / (905) 640-1900.
+- URL: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/ — **LOADED-OK**
+- Confidence: HIGH. How found: townofws.ca sitemap → snow-plowing page → its link to the windrow sub-page (the snow-plowing page itself carries NO eligibility; the sub-page does).

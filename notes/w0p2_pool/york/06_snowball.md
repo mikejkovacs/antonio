@@ -261,3 +261,194 @@ finder depth, not sub-agent depth, and I say so honestly per axis at the end.
 ---
 
 _(more candidates appended as established — see 06_snowball_hunt.md for the live hunt record)_
+
+## 7. ⭐ INDIGENOUS (axis a) — Dnaagdawenmag Binnoojiiyag Child & Family Services (DBCFS) has an office INSIDE York Region and York is in its catchment
+- **What it is:** the designated **Indigenous Child and Family Well-Being Agency** for a large
+  central-Ontario territory that includes York Region — child welfare plus a wide non-welfare
+  service set including **Jordan's Principle**, **Coordinated Service Planning / Urgent Response**,
+  **Nursing**, and **Mental Health & Wellness**.
+- **Who runs it:** Dnaagdawenmag Binnoojiiyag Child & Family Services — an ANCFSAO member agency,
+  designated under the Child, Youth and Family Services Act.
+- **Catchment, in the source's words (centraleasthealthline.ca record 173521, LOADED-OK):**
+  Area Served — *"Northumberland, Prince Edward, Hastings, Peterborough, Haliburton, Victoria,
+  **Durham, York**, Simcoe County and Muskoka"*. Independently corroborated by the Canadian Human
+  Trafficking Hotline registry entry for its Sutton office: *"Simcoe and Northumberland Counties;
+  **York and Durham Regions**; … First Nations of Alderville, Beausoleil, **Georgina Island**,
+  Hiawatha, Moose Deer Point, Rama, Scugog, and Wata"*.
+- **Eligibility prose, QUOTED (healthline record):** *"Self-identified Indigenous children and
+  families **both on and off reserve** within the DBCFS catchment area"*. The on-AND-off-reserve
+  clause is the load-bearing part — it reaches Indigenous families living in Vaughan, Markham,
+  Newmarket etc., not only Georgina Island.
+- **Member communities, VERBATIM from binnoojiiyag.ca/about/communities/:** Beausoleil First
+  Nation · **Georgina Island** · Hiawatha First Nation · Alderville First Nation · Chippewas of
+  Rama First Nation · Scugog Island · Moose Deer Point · Wahta Mohawks · **Tungasuvvingat Inuit**.
+- **Disability hook:** **Jordan's Principle** is a named service — the child-first federal
+  initiative that funds health, social and education supports for First Nations children,
+  explicitly including children *with a disability or a short-term critical condition*. Its sibling
+  service **Coordinated Service Planning / Urgent Response** is the MCCSS complex-special-needs
+  program that CTN delivers for the general population — **so York has an Indigenous CSP/UR
+  provider parallel to the CTC we already carry, and Antonio names only the CTC.** ⚠ The CSP/UR
+  page itself carries **NO-ELIGIBILITY-PROSE** — it names no ages, no catchment, no disability
+  wording, and no referral route (see the honest caveat below).
+- **Ages:** children, youth and families; no numeric range published. Post-Majority Care is a named
+  service (so the young-adult end is covered).
+- **Cost, quoted:** **"Free"**. Application: **"Call * no referral required"**.
+- **How to apply:** call **1-844-523-2237** (or 705-295-7135). Mon–Fri 8:30–4:30.
+- **York-Region office (this is the fact that makes it local, not just in-catchment):**
+  **Sutton West office — 3856 Baseline Rd., PO Box 998, Sutton West, Ontario L0E 1R0** (Sutton West
+  is in the **Town of Georgina, York Region**). A **Georgina Island** office is also published in
+  the agency's office list. Head office 517 Hiawatha Line, Hiawatha ON K9J 0E6.
+- **Full published service list:** Coordinated Service Planning/Urgent Response · Education Liaison
+  · Circle Facilitation · **Nursing** · Family Connections · Anti-Human Trafficking · Family Service
+  · Youth Justice · **Mental Health & Wellness** · Youth Readiness · Alternative Care ·
+  **Jordan's Principle and Post-Majority Care** · Cultural Services · Volunteer Services.
+- **URLs:** `https://www.binnoojiiyag.ca/` — LOADED-OK · `/about/communities/` — LOADED-OK ·
+  `/service/coordinated-service-planning-urgent-response/` — LOADED-OK (but thin, see above) ·
+  `https://www.centraleasthealthline.ca/displayservice.aspx?id=173521` — **LOADED-OK** ·
+  `https://canadianhumantraffickinghotline.ca/account/…-sutton-location/` — LOADED-OK ·
+  `https://www.binnoojiiyag.ca/member-first-nations-communities/` — **404 (guessed slug; the real
+  path is `/about/communities/`)** · `https://ancfsao.ca/home/find-an-indigenous-child-and-family-well-being-agency/`
+  — **403 to WebFetch, cleared via `https://r.jina.ai/https://…`** (lists all 13 Ontario agencies
+  but publishes **no catchments** — that is why the agency-to-York mapping had to come from a
+  healthline record, not from the association).
+- **Currency evidence:** site footer **"© 2026"**; **healthline record last updated 2026-04-20**;
+  a **2023/2024 Impact Report**; a **2026-02** community planning-session PDF.
+- **Confidence:** **HIGH** on the entity, the York catchment, the free/no-referral access, the
+  Sutton West office and the contact. **MEDIUM** on the disability-specific service depth — the
+  Jordan's Principle and CSP/UR pages publish no eligibility prose of their own.
+- **Modality + provenance:** AXIS (a) — ANCFSAO agency list → per-agency check → the catchment came
+  from the **healthline registry**, not from the agency site (the registry rule paid off here).
+- **New?** NOT in the inventory, and **not surfaced by any other York finder.**
+- **Why it matters:** the orchestrator's §B9 established the on-reserve half of the Indigenous axis
+  (Georgina Island's own OW, Biindigen). **This is the off-reserve half**, and it reaches all nine
+  municipalities. It also gives York a second, Indigenous route into complex-needs service
+  coordination and into Jordan's Principle funding.
+
+## 8. Southlake Health — child, youth and adult mental health (a Streamlined Access partner hospital)
+- **What it is:** the regional hospital for northern York Region / southern Simcoe, and the sixth
+  named Streamlined Access partner (§B5). Its mental-health program is a large, distinct,
+  age-banded service set that Antonio names nowhere.
+- **Catchment / eligibility, QUOTED per stream (southlake.ca/patient-care-program/mental-health/):**
+  - **Child and Family Clinic** — *"children up to 18 years of age"*, catchment *"northern York
+    Region and southern Simcoe County"*, *"fully covered under OHIP"*, *"10 to 12 sessions"*.
+  - **Child and Adolescent Inpatient Unit** · **Child and Adolescent Eating Disorders Program**
+    (Central East regional) · **Day Hospital Program for Youth** — *"14 to 18 years"*, *"approximately
+    24 weeks"* · **Young Adult Eating Disorders Program** — *"18 and 25 years"*.
+  - **RAPT Clinic** — *"between 18–65 years of age"* with mood disorders, anxiety, schizophrenia or
+    schizoaffective disorder; referral *"by a family physician with admitting privileges at Southlake"*.
+  - **Adult Schizophrenia Program** · **ACTT** · **Community Treatment Order (CTO)** — the
+    serious-mental-illness end, and CTO is a legal instrument families ask about.
+  - **PACTT** — *"55 years of age or older"* with *"severe and persistent mental health illness with
+    psychosis"*; **referral "Through Streamlined Access portal"** — an independent confirmation of
+    §B5's routing claim from the *hospital's* side.
+  - **Kuumba Program with York Hills** — *"Black youth ages 25 years old or younger"*. A
+    culturally-specific stream, jointly run with York Hills; **zero coverage in York today**.
+  - **Adult Crisis Program** — *"18 years of age or older"*, 24-hour, via the Emergency Department.
+- **Cost:** OHIP-covered where stated.
+- **URLs:** `https://southlake.ca/` — LOADED-OK (**footer "© 2026 Southlake Health"**) ·
+  `https://southlake.ca/patient-care-program/mental-health/` — **LOADED-OK** ·
+  `https://southlake.ca/programs-and-services/` — **404 (guessed slug)** ·
+  `http://www.southlakeregional.org/Default.aspx?cid=1901&lang=1` (the old "Patient & Family
+  Resources in the Local Community" page — the hospital-resource-guide surface that was the
+  highest-yield remaining artefact in Toronto) — **UNREACHABLE: WebFetch "Socket is closed" ×2,
+  `curl` "Recv failure: Connection reset by peer", `r.jina.ai` 422.** The org has **rebranded to
+  Southlake Health on `southlake.ca`** and no equivalent community-resources page exists in the new
+  nav. Per the brief's relaunch rule I record this as **URL MOVED / not-yet-located**, NOT as
+  "the resource guide ended". ⚠ **Unsettled — flagged, not asserted.**
+- **Contact:** 596 Davis Drive, Newmarket ON L3Y 2P9 · 905-895-4521 · Adult Crisis ext. 2666 ·
+  Child and Adolescent Crisis 905-853-2227 (the crisis numbers are from a search result, **not read
+  off a page I loaded — verify before shipping**).
+- **Currency evidence:** site footer **"© 2026 Southlake Health"**; a dated news item on the site.
+- **Confidence:** HIGH on the program list, ages and the OHIP/Streamlined-Access routing. MEDIUM on
+  the crisis phone numbers.
+- **New?** NOT in the inventory.
+- **Disposition note:** most of this is hospital clinical care rather than a benefit. The rows that
+  earn their place are the **Child and Family Clinic** (a named, free, catchment-bounded child
+  mental-health service), the **Kuumba** culturally-specific stream, and Southlake as the
+  **Streamlined Access partner hospital**. The rest is DEPTH/context.
+
+## 9. Kinark Child and Family Services — York Region is an explicitly named catchment
+- **What it is:** one of the busiest child-and-youth doors in York — autism services, child and
+  youth mental health, forensic mental health and youth justice.
+- **Catchment, QUOTED (kinark.on.ca/autism/):** *"Greater Toronto Area, primarily in **York
+  Region**, Durham Region, and Simcoe County"*. (⚠ The **home page names no catchment at all** —
+  a fetch-only agent that stopped at kinark.on.ca/ would have concluded York is not served.)
+- **Disability hook, QUOTED:** *"high quality, evidence-based services to children and youth
+  (ages 2-18) with **autism** and their families"*; mental health for *"children and youth with
+  **complex needs**"*; forensic for *"youth experiencing significant mental health issues"*.
+- **Ages, quoted:** *"children and youth aged two to 18, and their families"*.
+- **Cost:** not published. NEEDS-VERIFICATION.
+- **How to apply:** **CYMH Central Intake 1-888-454-6275** (Mon–Thu 9–8, Fri 9–5); autism line
+  **1-800-283-3377** (Mon–Fri 9–5).
+- **URLs:** `https://www.kinark.on.ca/` — LOADED-OK · `/autism/` — **LOADED-OK** ·
+  `/child-youth-mental-health/`, `/forensic-mental-health-youth-justice/`, `/kinark-outdoor-centre/`
+  — enumerated from the nav, not individually fetched.
+- **Contact:** ⚠ **no York-area street address published on either page read.** Phone only.
+  → **PHONE / NEEDS-VERIFICATION for a York address.**
+- **Currency evidence:** footer copyright with a **2025** year indicator; image assets dated 2024-03.
+- **Confidence:** HIGH on catchment, ages and disability hook. MEDIUM on currency; LOW on a York address.
+- **New?** NOT in the inventory. Finder 04's sub-agent A independently flagged it as *"one of the
+  busiest doors in the region"* and as the named York delivery agency for **OAP CMEY/ETS, PECE and
+  Child Care Consultation** — **that is the join: Kinark is already inside two York service
+  structures we model, without being named.**
+
+## 10. York Hills Centre for Children, Youth and Families
+- **What it is:** York Region's lead child-and-youth **mental health** agency (the counterpart to
+  CTN on the mental-health side), in Aurora.
+- **Ages, quoted:** *"Children, youth (to age 18) and their families"*.
+- **Programs (own nav):** Intake · **Family Navigation** · Workshops & Webinars · Play Therapy ·
+  CBT · Trauma-Focused CBT · Brief Therapy · Goal Focused Counselling · **PATH Program** ·
+  **PRIDE (2SLGBTQI+)** · **KUUMBA** · **Day Treatment** · **COMPASS (school-based)**.
+- **Disability hook:** ⚠ **NO-ELIGIBILITY-PROSE on the home page or the Intake page** — neither
+  names developmental disability, autism, special needs, nor even a catchment. **This is exactly
+  the MEASURED trap in reverse: the org is obviously York's child mental-health lead, and its own
+  site will not say who it serves.** Its in-scope hook comes from OUTSIDE: finder 04's registry read
+  names it as a co-provider of York Region's **Child Care Consultation** (with Kinark), and
+  Southlake names it as the joint operator of **KUUMBA**. → **NEEDS-VERIFICATION on eligibility.**
+- **How to apply:** three self-serve referral routes (professional / parent-caregiver / youth
+  self-referral) plus **Intake 905-503-5406**; *"You will be responded to within five business days
+  by one of our Intake Workers."*
+- **URLs:** `https://www.yorkhills.ca/` — LOADED-OK · `/services/intake/` — LOADED-OK.
+- **Contact:** **402 Bloomington Road, Aurora ON L4G 0L9 · 905.503.9560 · toll-free
+  1.866.536.7608 · fax 905.773.8133 · yorkhills@yorkhills.ca** — from its own site.
+- **Currency evidence:** ⚠ **site footer reads "© 2022"** — the weakest currency evidence of
+  anything in this file. Offsetting it: Southlake's **2026** page names the live joint KUUMBA
+  program, and York Region's registry names it as a current Child Care Consultation provider.
+  **Two independent 2026 sources confirm it is operating; its own site does not.**
+- **Confidence:** HIGH on the entity, contact and intake route. MEDIUM-LOW on eligibility and on
+  self-published currency.
+- **New?** NOT in the inventory. Surfaced as a handoff lead by finder 04; **worked up here.**
+
+## 11. ⚠ A YORK NAVIGATOR THAT QUIETLY DIED — "Up Hub" (`uphub.ca`), and a live agency still links to it
+**This is the "quietly ended but still linked" pattern the brief asks for, and it is a correction,
+not a row.** Superseding candidate 1 above, which I wrote before the registry check landed.
+- **What it was:** *"York Region's resource navigator"* — a personalised-assessment tool routing
+  people to **"400+ local services in mental health, addictions, and developmental disabilities"**,
+  with a companion directory at `findhelp.uphub.ca` and a story-upload form at `forms.uphub.ca`.
+- **Who ran it — established from the Wayback capture of the site's own structure images:**
+  `https://www.uphub.ca/en/images/structure/**yssn-logo.jpg**` and `**otf-logo.jpg**` →
+  **Your Support Services Network (YSSN), funded by the Ontario Trillium Foundation.** (YSSN is
+  already carried; this was a YSSN product.)
+- **Status: DEAD.** `uphub.ca` and `www.uphub.ca` both return **NXDOMAIN — "Could not resolve
+  host"** from `curl` and `ENOTFOUND` from WebFetch, and `dig` returns **no A record at all** for
+  either name. The domain is not merely unreachable; it no longer resolves.
+- **When it died — Wayback CDX (`web.archive.org/cdx/search/cdx?url=uphub.ca&matchType=domain`):**
+  last content captures **2021-10-27** (`findhelp.uphub.ca` service records), a form capture
+  **2022-01-19**, and by **2022-08-04** the only things left responding on the domain were the
+  hosting control-panel subdomains (`mail.` 200, `webmail.` 401, `webdisk.` 502). **So: alive
+  through late 2021, gone by/around 2022.**
+- **The live-looking link:** **Addiction Services Central Ontario still lists Up Hub as a current
+  referral destination** on `https://helpwithaddictions.ca/i-need-help-with/get-help/community-support-directory/`
+  (LOADED-OK, site **©2026**) — a dead navigator recommended by a funded York agency in 2026.
+- **Two entities recovered from the dead directory's URL slugs** (archived record pages, `200`):
+  **`youthdale-treatment-centre---york-region-auro`** → **Youthdale Treatment Centres, York Region
+  (Aurora)** — children's mental-health treatment, **not in the inventory, not surfaced by any
+  other York finder** → NEEDS-VERIFICATION (is the Aurora site still open?); and
+  **`yorkworks-employment-services`** → **YorkWorks Employment Services** (York Region's own
+  employment service) → cross-check against finder 03's regional-tier sweep.
+- **Disposition: ABSENCE + CORRECTION.** Do not create an Up Hub row. Do record (i) that York's
+  region-wide navigator is gone, which is part of why families are lost, and (ii) that ASCO's
+  directory is stale — useful when we judge ASCO's other published facts.
+- **Method note for the runbook:** the failed domain probe went straight to **Wayback CDX** per the
+  brief's rule, and CDX did three things a domain probe could not — dated the death, named the
+  owner from an image path, and yielded two live entity leads from archived URL slugs.
