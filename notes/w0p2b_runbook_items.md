@@ -85,3 +85,12 @@
 16. **Healthline hosts: `northsimcoemuskokahealthline.ca` is dead; the live host is
     `nsmhealthline.ca`** — and plain curl succeeds on healthline hosts where WebFetch gets
     ECONNREFUSED. Repoint any stored NSM healthline URLs at refresh.
+17. **The disability door may exist ONLY in the funder's registry record, never on the operator's
+    own site** (measured, York: the funder's record for CHATS Meals on Wheels reads "and adults
+    with disabilities"; chats.on.ca never mentions disability anywhere). Sweeping operator sites
+    alone structurally misses this class — read the funder-side record for every home/community
+    support operator.
+18. **MyCommunityHub's REST API: the endpoint caps at 500 and silently ignores skip/offset/cursor
+    — only `pageNumber` paginates** (measured, York: 42 agencies, all 1,132 programmes enumerated,
+    with published support-ratio pricing). Standing source for the fee-for-service axis in every
+    area.
