@@ -243,3 +243,97 @@ Support" → `https://ccs4u.org/`** and **"Social Assistance" → `https://www.p
 **Caledon Community Services is the Town's designated local agency across at least transportation
 and employment, and it is absent from our inventory.** Flagged to finders 05/06 for the full agency
 work-up; recorded here because the Town's own accessibility page is the citation.
+
+---
+
+## 4. MISSISSAUGA — the adapted-recreation layer, all of it inside `display:none` panels
+
+**URL LOADED-OK (browser):** `https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/`
+Reached from the City's own curated accessibility index
+(`https://www.mississauga.ca/our-organization/accessibility-at-the-city/` — LOADED-OK), which is the
+v1.13 "first step" page and hangs off `/our-organization/`, not the recreation tree. Its nine tiles
+are: accessible public transportation · accessible parking · **library accessibility** · **adapted
+programs** · information for older adults · accessibility concerns · AAC · plans and reports ·
+facility design standards.
+
+**Every program description below is in a collapsed panel that `innerText` does not return.** The
+visible page shows only a list of seven program NAMES. All the eligibility prose, every age range,
+every ratio and every support-person rule is in the hidden DOM. A fetch-only agent reads seven names
+and no eligibility — which, under our own six-test bar, is seven leads and zero finds.
+
+We carry **ActiveAssist (Mississauga)** — a fee subsidy — and nothing of what follows.
+
+### 4a. Mississauga's seven named adapted programs (quoted, with the operational tail)
+Contact for all: **905-615-3200 ext. 8147**, **recreation.support@mississauga.ca**. Registration for
+all: **activemississauga.ca**.
+
+Governing rule on the visible page, and it matters for the transit cell's sibling question:
+> "Participants in all recreation programs may bring their own support person at no additional cost."
+
+1. **Adult multi-sport program** — "for adults with a learning, intellectual or physical
+   disability… **The City does not offer a one-to-one ratio in this program. Caregiver support may
+   be required.**" Ages **18+**.
+2. **Adapted ice skating** — "designed for individuals with disabilities… ratio of **1:6**…
+   **Each participant must bring their own support person who is able to skate and join the
+   participant on the ice.**"
+3. **Adapted Swim for Life** — "an adapted swimming program for swimmers with disabilities… ratio of
+   **1:3**… **Each participant must bring their own support person who is willing and able to go
+   into the water with them.**" Staff "may contact you to discuss possible triggers and sensory needs".
+4. **Adapted Fine Arts Studio Fundamentals** — "for participants from **ages 13 to 18** with a
+   learning, intellectual or physical disability."
+5. **Children in Motion** — "an adapted program for participants with a learning, intellectual or
+   physical disability." Ages **6 to 13**.
+6. **Snoezelen Pool Program** — "a calming, multisensory experience… dimmed lights, soft water
+   sprays, and soothing visuals… **perfect for individuals with disabilities, ASD, dementia, or
+   acquired brain injuries — no diagnosis required.** … Swimmers must be accompanied in the water by
+   a **caregiver who is at least 14 years of age**." Drop-in or registered.
+7. **Sensory Friendly Swim** — "a relaxing, unstructured swim for **all ages**, designed to support
+   individuals with **Autism Spectrum Disorder, Sensory Processing Disorder, or medical needs. No
+   diagnosis required.** We provide a calm environment with **no music, minimal noise (whistles only
+   if necessary), and quiet changerooms.**" Drop-in.
+
+**⚠ The pattern across all seven is the finding, not any one program.** Five of the seven require the
+family to supply the support person, and two of those make it a hard condition of participation
+("must bring their own support person"). "Mississauga has adapted programs" is true and, on its own,
+misleading: for most of them the City adapts the *activity*, and the family still has to staff it.
+
+### 4b. Recreation Support Program (Mississauga) — the one-to-one camp support, with its real price
+- **What:** City-staffed one-to-one support, **camps only**. "One-on-one support from City staff is
+  offered to camp program participants through the Recreation Support Program. This program is only
+  available for participants registered in City of Mississauga camps."
+- **Who it is for, quoted** — "Your child may need to attend camp with one-to-one support if they:
+  Receive one-to-one support at school, such as help from an Educational Assistant; Have a physical,
+  visual, hearing, development or intellectual disability; Have attention or behaviour challenges;
+  Need support to participate safely in a group setting; Need extra support at home for personal
+  care, such as eating or using the bathroom."
+- **⚠ COST, and this is the fact families need most:**
+  > "Although the Recreation Support Program is subsidized, the cost of registration is
+  > **approximately $350 per week. This amount does not include the cost of camp.**"
+- **⚠ AND THE LIMITS OF THE SUPPORT, quoted in full — this is the operational layer we habitually
+  miss, and here it directly contradicts the eligibility criteria above:**
+  > "Recreation support facilitators are often students with limited behaviour management train[ing]
+  > and they: Don't offer the same level of support as educational assistants or behaviour
+  > therapists; Can only provide verbal prompts for going to the washroom and changing; **Can't
+  > assist in the operation of personal mobility devices, such as lifts, transfers and wheelchairs;
+  > Can't administer medications; Can't support personal care needs, such a[s] feeding or
+  > toileting**; Learn basic behaviour management, such as redirection techniques; Do not physically
+  > stop or restrain participants."
+  **A child is told they qualify because they "need extra support… for personal care, such as
+  eating or using the bathroom" — and the program then states it cannot provide personal care,
+  feeding or toileting.** Any answer that says "Mississauga offers one-to-one camp support" without
+  that sentence sends a family into a $350/week program that cannot do the thing they need.
+- **Escalation clause:** "If your child engages in behaviours at camp that may pose a safety risk to
+  themselves or others, City staff will contact you to discuss support options… This may include
+  providing your own qualified support person to attend camp with your child."
+- **Alternative route — bring your own, free:** "If your child requires support, you can have their
+  support person attend with them at no extra cost. The support person can be any individual **over
+  the age of 14**, who is familiar with your child's needs." A full published code of conduct
+  applies (stay with the child at all times; accompany to the washroom and inform staff; never take
+  another camper to the washroom; follow sign-in/sign-out; no photos; "**Only use physical
+  interventions when a child is at imminent risk of hurting themselves or others**"). Notify in
+  advance by email or 905-615-3200 ext. 8147 with the child's name, camp location and dates.
+- **"Group ready" gate:** camp ratios are 1:10 (junior 4.5–6y) and ~1:12 (senior 6–14y), "groups
+  ranging from 20-30 campers in one program space", and the City asks families to self-assess whether
+  the child can follow directions with limited prompting, interact in a group, and follow the Camper
+  Code of Conduct.
+- **Disposition: SHIP** (program) **+ DEPTH** (the caveats attach to any Mississauga camp answer).

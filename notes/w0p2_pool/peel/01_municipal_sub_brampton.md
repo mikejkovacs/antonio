@@ -191,3 +191,78 @@ Method note: brampton.ca served fine to `curl -sL` with a normal browser UA. Sha
 - Conclusion: the benefit EXISTS and is free, but there is **no card to apply for**. That is the finding — not an absence of the benefit.
 - Note this is unlike the TTC, which does issue a "Support Person Assistance Card". Brampton does not.
 
+---
+
+## CITY HALL / CORPORATE ACCESSIBILITY
+
+### Snow Removal Financial Assistance Program (City of Brampton)
+- **What it is**: A City grant reimbursing the cost of hiring someone to clear snow from your own sidewalk and driveway. Reimbursement model — you pay a provider, then claim.
+- **Who runs it**: City of Brampton, Public Works and Engineering, authorized by City Council.
+- **Catchment**: Brampton properties. "Only one application per municipal address may be approved."
+- **Disability hook — eligibility QUOTED VERBATIM** (read this carefully, it is narrow):
+  > "City Council has authorized a Financial Assistance Program to help senior citizens and people with disabilities with costs incurred from hiring a service provider to remove snow from their sidewalks and driveways."
+  > "To qualify for the program, the applicant must meet the following criteria:
+  > • Be 65 years of age or older at the date of application **or be an applicant with a permanent physical disability**.
+  > • The owner or primary renter must occupy the property on which the application is made.
+  > • Not have claimed a credit on any other property for the same winter season.
+  > • Not live in a condominium dwelling whereby all snow removal is the direct responsibility of the condominium corporation.
+  > • Only one application per municipal address may be approved."
+  >> **CRITICAL FILTER — this is exactly the trap the brief warned about.** The marketing sentence says "people with disabilities", but the binding criterion says **"a permanent physical disability."** A person with an intellectual, developmental, psychiatric, sensory or episodic disability does NOT plainly qualify on the published text. Do NOT model this as an open disability program. Under-65 applicants qualify only via the permanent-physical-disability route — which keeps it in scope for our 0–65 population, but only for that subset.
+  > Also note it is **not** income-tested — no income criterion is published at all.
+- **Ages**: no lower age bound published; the applicant must be the property owner or primary renter. Effectively adults.
+- **Cost/value QUOTED VERBATIM**: "Qualifying applicants can receive a grant of up to $300 for non-corner lot properties or up to $400 for corner lot properties with sidewalks on two sides of the property and where both sidewalks are not cleared by City forces."
+- **How to apply**: Application + a **Reimbursement Form** with receipts. VERBATIM: "Must be signed, dated, and submitted with all receipts. If receipts are not available, record each snow clearing service with the date, cost, and service provider's signature. This form is required for all applications, including online. Reimbursement cannot be processed without it."
+  - Online portal: https://cwportal.brampton.ca/SRFAP
+  - By mail/drop-off: City of Brampton, Public Works, 1975 Williams Parkway, Brampton ON L6S 6E5; or Service Brampton — City Hall Kiosk, 2 Wellington Street West, Brampton ON L6Y 4R2
+  - Fax 905-874-2599; email srfap@brampton.ca
+  - Optional direct deposit via an EFT form to accountspayable@brampton.ca
+- **DEADLINES / CURRENT STATUS (VERBATIM, this is the dated currency evidence)**:
+  > "Now Closed for 2025/2026! The deadline for new applications was April 30, 2026. Please note that we are still accepting Renewal and Reimbursement Forms for existing approved applicants for the 2025/2026 winter season. Completed forms can be submitted here and must be submitted by July 31, 2026. Applications for the 2026/2027 winter season are expected to reopen in October 2026. Please check back at that time for updated program information and application forms."
+  >> As of today (2026-08-19) **new applications are CLOSED and reimbursement submissions have also passed (July 31, 2026). Next intake expected October 2026.** This is a seasonal, deadline-driven program — a strong candidate for a proactive "the window opens in October" nudge.
+- **URLs**:
+  - Parent: https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Resources.aspx — LOADED-OK (200) (this is where it is indexed under "Accessible Services, Programs & Facilities")
+  - Child: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance.aspx — LOADED-OK (200)
+  - FAQs: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Maintenance-Programs/Snow-Clearing-Operations/Pages/Snow-Removal-Financial-Assistance-FAQs.aspx — see hunt log
+  - Portal: https://cwportal.brampton.ca/SRFAP
+- **Contact**: srfap@brampton.ca; roads@brampton.ca; Public Works and Engineering, Williams Parkway Operations Centre, 1975 Williams Parkway, Brampton ON L6S 6E5; 311 / 905-874-2000.
+- **Currency evidence**: page carries live 2025/2026-season deadlines and an explicit "expected to reopen in October 2026" — refreshed within the current program year.
+- **Confidence**: **high**.
+- **How found**: City Hall > Accessibility > Resources page, "Accessible Services, Programs & Facilities" list. NOT discoverable from the Recreation tree — this is why the corporate accessibility index had to be crawled separately.
+- **New?**: YES.
+
+### Accessible parking — municipal privileges in Brampton (and a VERIFIED ABSENCE on issuance)
+- **VERIFIED ABSENCE — the City of Brampton does NOT issue accessible parking permits.** VERBATIM: "Accessible Parking Permits are issued free of charge to qualified individuals. **The City of Brampton does not issue these permits, the Province of Ontario assumes this responsibility.** For more information please visit Service Ontario."
+  - Method: loaded https://www.brampton.ca/EN/residents/Parking/Pages/Accessible-Parking-Permits.aspx (LOADED-OK 200) in full; the page's own "Who Issues Accessible Parking Permits?" heading answers the question directly. The corporate accessibility Resources page likewise links out to ontario.ca ("Get An Accessible Parking Permit") rather than to any City form. Per the brief, ServiceOntario's APP is provincial and already carried — do not create a Brampton row for issuance.
+- **What IS municipal and worth carrying**: Brampton grants extra on-street parking privileges to a valid provincial permit holder. VERBATIM:
+  > "With a valid and properly displayed Accessible Parking Permit, vehicles can park in a metered on-street parking space and do not have to pay for parking during regular hours. This does not apply when specific restrictions are posted such as no parking during rush hour and for overnight parking."
+  > "Vehicles with drivers or passengers who have a valid accessible parking permit clearly displayed may also park on the street: between 2 am - 6 am, for a maximum of three hours; with the driver side tires against the curb (facing oncoming traffic); and in 'no parking' zones however are NOT permitted to park in other prohibited areas (e.g. fire routes, no stopping zones, boulevards etc.)."
+  Note Brampton otherwise bans overnight on-street parking, so the 2am–6am allowance is a real, Brampton-specific concession.
+- **Enforcement**: Traffic By-Law 93-93; maximum fine $5,000; enforcement line **905-458-3424**; "Parking enforcement is available 24 hours a day 7 days a week."
+- **Ages / cost**: n/a; the privilege is free and rides on the provincial permit.
+- **URLs**: https://www.brampton.ca/EN/residents/Parking/Pages/Accessible-Parking-Permits.aspx — LOADED-OK (200); Accessible Parking Manual PDF https://www.brampton.ca/EN/City-Hall/Accessibility/Documents/COB%20Accessible%20Parking%20Manual.pdf — LOADED-OK (200, application/pdf, 1.78 MB; a design/technical standards manual for parking facility layout, not a benefit).
+- **Confidence**: high. **New?**: the privileges are new; issuance is correctly already covered provincially.
+
+### Alternate Format Request (City of Brampton Accessibility Office)
+- **What it is**: On request, the City will re-issue any of its published or online content in an accessible format.
+- **Disability hook (VERBATIM)**: "The City of Brampton is committed to providing accessible formats for all online and published content. **If you have a disability and would like to receive this material in a format that is more accessible for you**, please use the form below to submit a request."
+- **Cost**: free (no fee published). **Ages**: none.
+- **How to apply**: online form (name, phone, email, document name, document URL, desired format, optional attachment) — note the form is CAPTCHA-gated and posts via ASP.NET `__doPostBack`. Or: "If you require assistance or are unable to fill the form please contact us at accessibility@brampton.ca or 905.874.2101."
+- **URL**: https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Alternate-Format-Request.aspx — LOADED-OK (200)
+- **Contact**: Accessibility Office, City Clerk's Office, 2 Wellington Street West, Brampton ON; Tel 905-874-2101 | TTY 905-874-2101; accessibility@brampton.ca
+- **Confidence**: high. **New?**: YES (a service, not a money benefit — low row-value but a real accommodation route).
+
+### Assistive Listening Devices — hearing loops at City service counters
+- **VERBATIM**: "The City of Brampton recently installed hearing loops at some of its service counters at facilities across the City. If you used a hearing loop at one of the City's facilities we'd like to hear from you and learn about your experience by taking part in a survey."
+- Free; no application. **Which counters have loops is not enumerated on the index page** — see hunt log for the detail page.
+- URL: https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Assistive-Listening-Devices.aspx — LOADED-OK (200)
+- Confidence: medium-high. **New?**: YES (service, not a benefit).
+
+### Multi-Year Accessibility Plan + Accessibility Advisory Committee
+- **2022-2026 Multi-Year Accessibility Plan** — https://www.brampton.ca/EN/City-Hall/Accessibility/Documents/2022-2026%20Multi-Year%20Accessibility%20Plan.pdf — **LOADED-OK (200, PDF, 17 pages, read in full).**
+  >> **FINDING: the MYAP does NOT enumerate benefit programs.** It is an AODA compliance workplan — barrier removal, staff training, procurement, snowplow pilots, bus shelter/pad programs, AAC governance, signage, EV charging design. The only benefit-adjacent line items are: "Recreation Inclusive Programming — Offering a variety of accessible and inclusive recreation programs for all ages. Ongoing (Q1-Q4 2023)"; "Accessible Recreation Week — Partner with the Recreation division and participate in Accessible Recreation Week"; and "Health, Wellness and Accessibility Fair — Partner with the Recreation division… Q4 2023". Nothing in the plan surfaced a program I had not already found from the website. Reading it was worth doing to close the question, but it yielded no new rows.
+  - Named community partners the City points residents to (third-party, out of our scope but useful routing knowledge): Treat Accessibly (https://www.treataccessibly.com/), AccessNow (https://accessnow.com/), StopGap (https://stopgap.ca/).
+- **A NEW PLAN IS IN CONSULTATION**: a banner across brampton.ca reads "Help Shape the City of Brampton's **2027–2031 Multi-Year Accessibility Plan** — Provide your feedback by completing a survey or meeting with Accessibility staff. The survey is open until June 30." The linked page https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Multi-Year-Accessibility-Plan.aspx returns **404** — the banner links to a dead page. The 2027–2031 plan is a **freshness trigger**: re-check this area when it is published.
+- **Other corporate reports (all linked from the Resources page, worth a refresh pass)**: "2025 Compliance Report" (/EN/City-Hall/Accessibility/Documents/Compliance Report.pdf); "2024 Accessibility Annual Report" (/EN/City-Hall/Accessibility/Documents/2024 Accessibility Annual Report.pdf); Accessibility Policy ANI-100; five Accessibility SOPs (Customer Service, Design of Public Spaces, Employment, General Matters, Information and Communication, Transportation).
+- **Accessibility Advisory Committee** — https://www.brampton.ca/EN/City-Hall/Council-Committees/Pages/Accessibility-Advisory-Committee.aspx — **LOADED-OK (200) but the page body is essentially EMPTY over curl**: it renders only the City Clerk's Office contact block (2 Wellington Street West, 311 / 905-874-2000, TTY 905-874-2130, cityclerksoffice@brampton.ca). Membership, meeting schedule, agendas and minutes did not appear in the served HTML. **JS-only — see BROWSER-NEEDED.** The MYAP confirms the committee is real and active ("Review membership of the AAC to ensure that there are a minimum number of members who have lived experience with a disability"). Agendas/minutes are on pub-brampton.escribemeetings.com.
+- **Accessibility Office contact (canonical)**: City Clerk's Office, 2 Wellington Street West, Brampton, ON L6Y 4R2; Tel 905-874-2101 | TTY 905-874-2101; accessibility@brampton.ca. Feedback form: https://forms.office.com/r/VrC2DGaYQE
+
