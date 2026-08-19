@@ -646,3 +646,59 @@ Toronto's answer (`respite_provider`), a disability directory of 406 records nob
 whole emergency-services layer that was invisible to the sweep's own frame, a courthouse office a
 family can walk into, and **five corrections to the orchestrator's own work of which the orchestrator
 caught one.**
+
+---
+
+## 13. The five critic-named axes — ALL NOW SWEPT
+
+The first critic named five zero-coverage axes. Under the amended M-W0 bar an area cannot close while
+any named axis is unswept. **All five are now swept**, across finders 09 and 10 and the orchestrator's
+own browser passes.
+
+| axis | verdict | headline |
+|---|---|---|
+| **1. Emergency-services disability registration** | **SWEPT** — 5 new + 1 correction + 1 verified absence | **Peel has FIVE vulnerable-persons registries run by FOUR responder organisations**, plus two wandering-technology programmes |
+| **2. Justice-system involvement** | **SWEPT** — 5 new + 1 verified route | A therapeutic court, **a staffed CMHA office inside the Brampton courthouse (Room 321)**, the Peel HSJCC, a youth court clinic, an FASD diagnostic clinic, and the DSO-gated DDJCM route |
+| **3. Sexuality / relationships / abuse prevention for people with DD** | **SWEPT — 5 finds. NOT an absence** | Two independent answers found independently: **Kerry's Place** (3 programmes, one free) and **Peel Behavioural Services** (a DSO-gated Preventative Sexual Health Education Program + "Take Charge") |
+| **4. DTC / RDSP / tax-filing help** | **SWEPT** — 1 new + a verified absence for the local layer | **Inclusion Canada "Barrier-Free Benefits"** — a free DTC/RDSP/CDB navigator, eligibility *"People with intellectual disabilities and their families"*. No Peel CVITP host, legal clinic or DS agency advertises a disability stream |
+| **5. Food security with a disability hook** | **SWEPT** — 6 finds + 2 corrections | **Four to six food programmes with disability hooks**, against an initial claim of one |
+| **(6. The two unswept healthlines)** | **SWEPT** — 42 node reads across both instances | The critic's §3.1 was *under*-stated, not over-stated |
+
+### 13a. The three findings from the axis sweep that change what we can tell a family
+1. **Five registries, four responders, and no two alike.** A Mississauga or Brampton family should
+   register with **two** bodies — police *and* their city's fire service. **A Caledon family has no
+   police registry at all** (OPP runs none — a verified absence by the off-host protocol) and their
+   only tracking option, **Project Lifesaver, is the one paid entry on the axis: $400 up front plus
+   $10/month.** Three registries carry a **silent one-year expiry**; the police one emails a reminder.
+   **Brampton Fire's form names autism twice, split verbal/non-verbal. Mississauga Fire's names no
+   cognitive disability at all.**
+2. **"A DD adult in a Peel courthouse" is now answerable.** CMHA Peel Dufferin staffs **A Grenville
+   and William Davis Courthouse, 7765 Hurontario Street, Room 321, Mon–Fri 8:30–4:30, 416-735-2965**,
+   with a **Family Support stream for "loved ones"** — our exact user. **And its FASD Diagnostic
+   Clinic is filed under justice, not developmental services**, so a family seeking an FASD
+   assessment would never look at the page that has it.
+3. **Axis 3 flipped from a doubly-verified absence to five finds** — see §13b, which is the most
+   important method finding of the whole sweep.
+
+### 13b. ⚑ THE PROVIDER-ENUMERATION GAP — the method finding that should govern W1/W2
+Axis 3 was declared a verified absence **twice, on genuinely excellent evidence**: 563 healthline
+record bodies fetched and full-text grepped across 20 taxonomy nodes on both instances, and every
+`wp-json` page and post of the three biggest Peel DS agencies grepped across 19 vocabularies. It was
+further established that **no taxonomy node for the concept exists in either tree.**
+
+**Both absences were correct about their sources and wrong about the world.** Five programmes existed
+— at two *other* agencies — and Kerry's Place files its three on `/product/` URLs discoverable only
+from a **sitemap**, not a service page, not a directory, not a search.
+
+**§25 of the browser file had already established that an absence claim needs an OFF-HOST leg** (I had
+written one with four legs all on `caledon.ca` and been refuted). **Axis 3 shows that is not enough:**
+here two agents had good off-host legs *and* thorough on-host legs and were still wrong.
+
+> **The rule that survives: an absence over a CATEGORY is only ever as wide as the PROVIDER SET you
+> enumerated — and provider enumeration is the step both agents skipped.** Neither asked *"which
+> agencies could plausibly run this?"* and then went to each. **On any category axis: enumerate the
+> provider set first, and sweep sitemaps, not just service pages.**
+
+**And the honest consequence for convergence:** three programmes that two thorough sweeps missed sat
+one sitemap away. That should **reduce** confidence that this area is complete, not raise it, because
+there is no reason to think the provider-enumeration gap is unique to axis 3.
