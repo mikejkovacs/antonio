@@ -511,3 +511,19 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: DEPTH
 RATIONALE: Finder 04 (extract record 25) records "NO published ADP authorizer registry" for Peel. True of the province's own publishing, but the directory tags authorizer status on individual records, so a Peel ADP authorizer list is DERIVABLE from snipeel.ca. Amends a negative finding without contradicting it.
 SOURCE_SECTION: 00_orchestrator_browser.md §27a
+
+### 33. Stormwater Charge Subsidy — City of Mississauga (automatic with the property tax rebate)
+KIND: program
+CATCHMENT: City of Mississauga homeowners who qualify for the low-income/disability property tax rebate
+DISABILITY_HOOK: inherited from the rebate — "Adults 65 years and older with low incomes and people with disabilities with low incomes * own and live in own home for at least one year * receive benefits under income-tested federal programs like the Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP)"
+AGES: no floor or ceiling on the disability route
+COST: a subsidy covering "100 per cent of the stormwater charge"
+ROUTE: none — "When qualified for the tax rebate automatic qualification for Stormwater Subsidy Program … a separate application is not required"
+URLS: https://www.mississaugahaltonhealthline.ca/displayService.aspx?id=225833 — LOADED-OK · https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/ — LOADED-OK (names it under "Other rebate programs" without stating it is automatic)
+CONTACT: 311 / 905-615-4311 · TTY 905-896-5151 · tax@mississauga.ca · 300 City Centre Dr Floor 11, Mississauga L5B 3C1
+CURRENCY_EVIDENCE: healthline record "last completely updated on April 21, 2026"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A second benefit that arrives with the first and requires no application — so a row naming only the rebate understates what the applicant gets. Also settles the §6b lead. ⚠ Found on mississaugahaltonhealthline.ca, one of the two indexes nobody swept; the City's own page names the programme but does not say it is automatic, and publishes no rebate amount at all.
+SOURCE_SECTION: 00_orchestrator_browser.md §28b

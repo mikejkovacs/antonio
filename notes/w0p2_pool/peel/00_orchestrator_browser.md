@@ -1883,3 +1883,65 @@ name **only** when the record itself states a disqualifying fact — the directo
 tag is **in the record, one fetch away**, on every one of these. **There was never a reason to infer.**
 The 213 records not sampled here remain triaged-by-name and should be treated as **unverified**, not
 as dispositioned.
+
+---
+
+## 28. THE CRITIC'S BROWSER-NEEDED LIST — items 1, 3 and 4 answered
+
+### 28a. Item 1 — the Windrow wizard: a definite answer, and it is not the expected one
+`https://forms.caledon.ca/do.aspx?interviewID=E000019_WindrowRemovalAssistanceProgram&AppName=…&lang=en`
+— **LOADED-OK (browser), all `display:none` panels read.** The wizard is in its **closed state** and
+carries no eligibility text at all. Its entire content, verbatim:
+> "**The Windrow Removal Assistance Pilot Program Application is not available until 2026-09-03
+> 12:00 AM.** For assistance with the application process, please contact us at 905.584.2272."
+
+**So the wizard can neither confirm nor deny a disability route today.** The critic's OUT-OF-SCOPE
+disposition for P008 therefore **stands on the healthline evidence alone** — which is sufficient
+(`centralwesthealthline.ca` id=220754, *"All occupants of the residence must be 65+ years of age"*,
+updated 2025-12-02) — **but it should be recorded as resting on one source, not two.**
+**New dated fact: the application reopens 2026-09-03**, i.e. about two weeks from today. **Re-read the
+wizard's eligibility panels then**; that is the cheapest possible confirmation and it closes the
+last doubt. Refresh trigger: **2026-09-03**.
+
+### 28b. Item 3 — the Mississauga rebate amount is CONFIRMED, and it comes with a second benefit
+`https://www.mississaugahaltonhealthline.ca/displayService.aspx?id=225833` — LOADED-OK.
+**"This information was last completely updated on April 21, 2026."**
+> "An annual property tax rebate of **$571 (2025 max rate)** for low-income seniors and disabled
+> homeowners. **When qualified for the tax rebate automatic qualification for Stormwater Subsidy
+> Program (subsidy that covers 100 per cent of the stormwater charge) * a separate application is
+> not required.**"
+Eligibility restated by the healthline: *"Adults 65 years and older with low incomes **and people
+with disabilities with low incomes** * own and live in own home for at least one year * receive
+benefits under income-tested federal programs like the Guaranteed Income Supplement (GIS) program
+**or Ontario Disability Support Program (ODSP)**."* Apply annually by **Dec 31**.
+Contact: **311 / 905-615-4311 · TTY 905-896-5151 · after-hours 905-615-3000 · fax 905-615-4081 ·
+tax@mississauga.ca · 300 City Centre Dr, Floor 11, Mississauga L5B 3C1**, Mon–Fri 8:30–4:30,
+wheelchair accessible.
+
+**Two things this settles.** The **$571** figure closes a phone-ledger line **and** completes the
+three-municipality picture — **Caledon $1,050 · Brampton $590 · Mississauga $571** — so the spread is
+now fully visible and **Caledon pays nearly double either city**. And **the Stormwater Charge Subsidy
+is automatic**, which resolves the §6b lead I handed to finder 01: it is not a separate programme to
+apply for, it is a second benefit that arrives with the first. **A row that mentions only the rebate
+understates what the applicant gets.**
+
+**⚠ And note where it was found.** This is on `mississaugahaltonhealthline.ca` — **one of the two
+indexes nobody swept** (critic §3.1). The City's own page publishes no amount at all. That is the
+second time in this dossier that an unswept healthline held the fact the responsible body's own site
+omits (the first was Windrow, §25).
+
+### 28c. Item 4 — ESCO's contact confirmed first-party, with an access caveat worth carrying
+`https://epilepsysco.org/about/contact-us/` — LOADED-OK. **Phone 905-450-1900 (Main)** and
+**519-745-2112 (K-W / Guelph)**; **info@epilepsysco.org**. That completes six-test #5 for the
+critic's §2.3 find.
+**⚠ An operational caveat that should travel with the row:** the contact page explicitly gates its
+own channels — phone and email are for *"General questions… Public event information, Scheduling an
+appointment at our office, Media, partnership, or website-related questions"*, and it states that
+emails or calls about **client support services will NOT be responded to**, directing those
+elsewhere. **Telling a family "call ESCO" without that is setting them up to be ignored.** The
+correct route into client services still needs capturing → verification item.
+
+### 28d. Items 2 and 5 — deliberately not run here
+Item 2 (the Rubicon VPR registration portal, a JS app) and item 5 (whether Caledon OPP participates
+in any vulnerable-persons registry) are **assigned to finder 09**, whose brief covers the whole
+emergency-services axis. Recorded so the next session does not assume they were missed.
