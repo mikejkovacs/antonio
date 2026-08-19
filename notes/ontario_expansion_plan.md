@@ -191,7 +191,7 @@ after four real gates: budget $10–15 per gate, and treat a FIX RE-GATE as an e
 overrun.** Every discovery-bearing gate so far cost ~$15 (E0 $14.12 · Session 3 $9.86 · S1 $14.66 — S1's
 "overrun" was the gate finding a real grounding bug and re-gating the fix, i.e. the gate working). An
 estimate that assumes a gate finds nothing systematically under-forecasts and teaches sessions to avoid
-second arms. Remaining: W0 ~**$20–30** (two gates by design: the Halton batch, then the research batch) ·
+second arms. **W0 CAME IN AT ~$23 against the $20–30 forecast — Part 1's gates ≈$19–20, Part 2's Toronto gate $3.34.** A narrow gate on a completed area is CHEAP: 15 scenarios × 2 arms with a byte-identical core cache-reads at 93–99%. Remaining:
 W1 ~**$10–15** · W2 ~**$10–15** · E2 $0.
 
 **Research/usage spend — MEASURED on E0c, from the session transcripts:**
@@ -1240,20 +1240,43 @@ to three re-gates — which is why this stays an exception, not a softening of t
 
 ---
 
-## SESSION W0 PART 2 — ⏸ **TORONTO DONE (swept, converged, corrections shipped); HAMILTON · PEEL · YORK · SIMCOE NOT STARTED (2026-08-18)**
+## SESSION W0 PART 2 — ⏸ **TORONTO SHIPPED + LIVE; HAMILTON · PEEL · YORK · SIMCOE NOT STARTED (2026-08-18)**
 
-**Stopped by the account's MONTHLY API SPEND LIMIT, mid-build.** Not by a finding, not by the
-circuit breaker — which did not trip. Everything below is committed to `main` and **nothing is
-deployed**, because the gate is a paid stop point.
+**The Toronto CORRECTIONS pass is complete and deployed. The Toronto ROW BUILD is not, and the
+other four areas were never started.** Work stopped on the account's monthly agent spend limit,
+not on a finding and not on the circuit breaker — which never came close to tripping.
 
-### What shipped to `main`
+**Gate PASSED and pushed** (`de831ed`, `b8e0c5b..de831ed`): 0 regressions, 0 improvements,
+15 scenarios, **$3.34**. Vercel deploys from `main`, so this is live.
+
+### What shipped to `main` — and is now LIVE
 | | |
 |---|---|
 | `f01f2cd` | Step 0 addition — scenario **61**, the PERMANENT out-of-province canary (Vancouver), 4 paired negative probes + a satisfiability answer; plus Part 1's finding-4 guard made real: **every scenario must now produce a machine verdict** |
 | `46bc77a` | A stale "what is left" corrected — the 14 Halton candidates were already shipped by `6f7d3bc` |
 | `9717b93` | **Toronto corrections — 5 verified row edits, core byte-identical (narrow gate)** |
-| `1253d9b` | The Toronto sweep's raw pool, 1.1 MB, uncurated (runbook v1.12 DoD) |
+| `1253d9b` `71e8258` `ba700f4` | The Toronto sweep's raw pool — **1.8 MB, uncurated: 731 extract records + a 198-row register + hunt records** (runbook v1.12 DoD) |
 | `70d1a31` | `notes/dossiers/toronto.md`, 5 phone-ledger lines, `notes/w0p2_runbook_items.md` |
+| `8647001` | A correction of my own report — the register was on disk under another name, not lost |
+| `3a26277` | Two cluster-blocking scope questions answered **from `data/diagnoses.csv`**, not by judgment |
+| `28589a2` | Toronto's `home_accessibility_repair` dispositioned as a verified absence — **symmetry audit 10 flags → 9, and Toronto now reads "(nothing to disposition)"** |
+| `de831ed` | **THE GATE — passed, and the hand read caught a bug the machine could not** |
+
+### The gate, and what the hand read bought
+Arms were `sharded` vs `sharded`, differing only by ARTIFACT (core byte-identical), both
+`--thinking disabled` verified from the config stamped inside each results file. **The scenario
+set was computed, not guessed**: the production matcher was run over every scenario and the 15
+that actually attach `toronto` or `hamilton` were taken. Test 27 fails in BOTH arms (pre-existing).
+Program-mention diffs read as diagnostic, never as a gate.
+
+**The hand read earned its keep twice.** It confirmed the fix reached the ANSWER and not just the
+row — the control answer quoted "21% off the monthly pass", the treatment answer dropped that
+figure and explained fare capping. And it **caught the executor's own wording bug**: the row said
+the monthly pass "ENDED on August 31, 2026", so the model told a family *in August* that a pass
+which still exists had ended — correct on September 1, wrong for the 13 days before it. Rewritten
+to "runs until August 31, 2026 and is not being renewed" (true in both windows) and re-gated on the
+7 affected scenarios: still 0 regressions. **A row can be factually right and still be wrong on the
+day someone reads it.**
 
 ### MEASURED: the retro cost, and the circuit breaker did not trip
 **~800 tool calls for a full Toronto retro = ~29% of E0c's full-area 2,715**, against the plan's
@@ -1302,7 +1325,10 @@ finder spawning two sub-agents is splitting one budget three ways.
   build starts from evidence rather than from a search.
 - **Hamilton · Peel · York · Simcoe are NOT swept.** Inventories and area-specific briefs were
   written and are ready to paste; they were never launched.
-- **No gate has been run**, so none of this is live.
+- **The gate ran and passed and the corrections are LIVE.** What is not live is anything from the
+  row build, because there is no row build yet.
+- **The post-deploy live grounding probe was NOT run** (a real conversation about an uncovered
+  area, read back from the Neon row). It belongs with the next deploy.
 
 ---
 
