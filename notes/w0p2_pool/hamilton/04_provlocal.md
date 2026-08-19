@@ -260,3 +260,64 @@ Ages: 17 and younger. Value (QUOTED): "Between $25 and $665 a month to help with
 - **URLs:** https://ay.on.ca/ indexed · https://ementalhealth.ca/index.php?ID=10906&m=record indexed
 - **Confidence:** MEDIUM (contact from index records, not yet from the org's own page)
 - **New?** YES · **Disposition leaning:** NEEDS-VERIFICATION on disability relevance
+
+## J. LEGAL — ODSP appeals and the Social Benefits Tribunal
+
+### Hamilton Community Legal Clinic — ODSP / Social Benefits Tribunal service (DEPTH on a carried org)
+- **Disability hook (QUOTED):** "In order to qualify for Income Support you have to be 18 years of age or older. You must live in Ontario and demonstrate a financial need." The clinic's ODSP page describes serving people with disabilities expected to last a year or longer that significantly affect self-care, community participation or employment.
+- **What they do:** appeals after ODSP denial; challenges to reduced/cancelled/suspended benefits; denied special-benefit applications (Employment Startup, Community Startup); eligibility questions.
+- **Guided Self-Help Program:** resources for SELF-representation at Social Benefits Tribunal hearings — a video guide plus written guides in **Arabic, Bengali, Czech, English, French, Hindi, Hungarian, Kurdish, Polish, Somali, Spanish, Vietnamese**. This multilingual asset is a genuinely useful thing to hand a caregiver.
+- **Deadlines (QUOTED) — high-value operational facts:** Internal Review request — "30 days from the date ODSP has issued their decision". SBT appeal — "30 days from the date of the Internal Review decision".
+- **Contact:** Landmark Place, **100 Main St E, Suite 203, Hamilton ON L8N 3W4** · (905) 527-4572; (905) 521-7280 to apply · Mon/Tue/Thu/Fri 8:30-12:00 & 13:00-16:00; Wed 8:30-12:00
+- **URLs:** https://hamiltonjustice.ca/en/services/ontario-disability-support-program/ LOADED-OK · https://hamiltonjustice.ca/en/services/ontario-works/ indexed · https://www.legalaid.on.ca/legal-clinics/hamilton-community-legal-clinic/ indexed
+- **Cost:** not stated on the page (clinics are free for advice) — NEEDS CONFIRMATION
+- **Confidence:** HIGH · **New?** DEPTH (org carried; the ODSP/SBT service layer + deadlines + self-help guides are new)
+
+## K. FURTHER HAMILTON CYMH CORE PROVIDERS (from the Lead Agency enumeration)
+
+### City of Hamilton Public Health — Child and Adolescent Services (WALK-IN mental health)
+- **Disability hook (QUOTED):** "walk-in mental health support for children and youth under the age of 18, along with their families and/or supportive people"
+- **Ages:** under 18 · **Cost (QUOTED):** "free, confidential with no referral and no health card needed" — an exceptionally low-barrier access point
+- **What it is:** "single session therapy with a qualified therapist, typically lasting 90 minutes"; last walk-in accepted 90 minutes before closing. Additional walk-in clinics delivered in partnership with community agencies.
+- **Contact:** **100 Main St. East, Suite 220 (2nd floor), Commercial Entrance, Hamilton** · **905-546-2424 ext. 3678**
+- **URLs:** https://www.hamilton.ca/people-programs/public-health/mental-health-services/child-adolescent-services JS-ONLY via WebFetch and via r.jina.ai (accordion content did not render) — details recovered from the search index and a live event notice on the page · https://www.hnhbhealthline.ca/displayservice.aspx?id=179798 indexed, TO PROBE
+- **Currency evidence:** the live page carries an open-house notice dated **May 6, 2026** at 100 Main St. East, Suite 220
+- **Confidence:** MEDIUM-HIGH (address + phone corroborated twice; needs a browser pass on the city page)
+- **New?** YES — NEEDS-BROWSER
+
+### Centre de santé communautaire Hamilton/Niagara (CSCHN) — Hamilton site
+- **Disability hook (QUOTED):** "Varies per program", services targeted to "the French-speaking community of the Hamilton and Niagara regions" — FLAG: NO DISABILITY-SPECIFIC ELIGIBILITY PROSE. It qualifies here only as a named CYMH core service provider and as the francophone health access route.
+- **Catchment:** "Hamilton, Burlington and area" · **Cost:** Free
+- **Route (QUOTED):** "Call or visit * no referral required * appointments required for some programs"
+- **Contact:** **1320 Barton St E, Hamilton ON L8H 2W1** · **905-528-0163** · toll-free 1-866-437-7606 · Mon-Thu 8:30-17:00, Fri 8:30-16:30
+- **Languages:** "French reception, programs, publications, and website"
+- **URLs:** https://www.hnhbhealthline.ca/displayservice.aspx?id=179879 LOADED-OK · https://www.cschn.ca/ indexed
+- **Currency evidence:** record "Last Updated: June 9, 2026"
+- **Confidence:** HIGH on the entity; LOW on disability relevance · **New?** YES · **Disposition leaning:** NEEDS-VERIFICATION
+
+### Good Shepherd Centres — Youth Services Mental Health Program
+- **Disability hook (QUOTED):** eligibility is "between the ages of 16-21, living in Hamilton or the surrounding area, and experiencing homelessness or precarious housing" — FLAG: the hook is homelessness + mental health, NOT disability. Classic title-vs-prose case.
+- **Ages:** 16-21 · **Route:** referrals from Good Shepherd Youth Services programs, the Street Youth Planning Collaborative (SYPC), and direct self-referral
+- **URLs:** https://goodshepherdcentres.ca/services/youth-services-mental-health-program/ indexed
+- **Confidence:** MEDIUM · **New?** YES · **Disposition leaning:** NEEDS-VERIFICATION
+
+### McMaster Children's Hospital — Child and Youth Mental Health Program (CYMHP)
+- Six named services: Child and Youth Mental Health Assessment Unit · Day Treatment · Inpatient Unit · Outpatient Clinic · Community Education Service · Mental Health Consultation Services
+- **Disability hook:** the landing page gives only "provides a range of intensive and time-sensitive services for children, youth and families" — FLAG: NO-ELIGIBILITY-PROSE at the parent level; each sub-page must be opened.
+- **URLs:** https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/mental-health/ LOADED-OK (no eligibility/ages/catchment/cost on the parent)
+- **Contact:** 905.521.2100 · **Confidence:** MEDIUM · **New?** YES · **Disposition leaning:** DEPTH / NEEDS-VERIFICATION
+
+## L. OSP WEST — the three Hamilton delivery sites
+Source: https://www.ospwest.ca/locations LOADED-OK
+1. **CMHA Hamilton branch** — 131 John Street South, Hamilton ON L8N 2C3 — "This location is fully accessible"
+2. **Hamilton Family Health Team, Queensdale hub** — 688 Queensdale Avenue East, Suite 3, Hamilton ON L8V 1M1
+3. **OSP West Hamilton office** — 1 King Street West, Unit 400, Hamilton ON L8P 1A4 — "fully accessible" and a "scent-free environment"
+**CRITICAL ROUTE FACT (QUOTED):** "OSP West does not offer walk-in service" — clients must "go through our main intake process first" rather than contacting locations directly. Phones are NOT published per-site.
+NOTE: **CMHA Hamilton is not in the carried inventory** — it surfaces here as an OSP delivery partner and is a strong separate candidate.
+
+## M. EARLY YEARS — Special Needs Resourcing / EarlyON specialized streams (PARTIAL)
+- The **City of Hamilton manages Special Needs Resourcing** for the early-years system (the city is the CMSM).
+- A **Resource Consultant is available monthly at select EarlyON Centres**; free "Ask a Professional" sessions for children **ages 0 to 6** also bring in Speech-Language Pathologists, Mental Health Counsellors and other specialists.
+- **BLOCKED:** the City of Hamilton early-years pages render their substance in JS accordions — WebFetch returned navigation only, and `r.jina.ai` also returned nav-only for the Early Years Programs & Services page. WHICH EarlyON sites host the Resource Consultant, and who holds the Special Needs Resourcing contract, are UNRESOLVED. → NEEDS-BROWSER (named list below).
+- Candidate SNR contract holder surfaced but NOT verified: Community Living Hamilton (a "Resource Consultant" job posting) — LEAD ONLY, not a find.
+- **URLs:** https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/early-years-programs-services JS-ONLY · .../earlyon-child-and-family-centres JS-ONLY (assumed, same CMS) · https://www.hamilton.ca/build-invest-grow/operating-business/earlyon-child-and-family-centre-service-providers indexed, TO PROBE

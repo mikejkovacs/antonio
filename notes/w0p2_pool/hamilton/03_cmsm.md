@@ -309,3 +309,57 @@ Collected from the pages above, each with its source page:
 - **Non-City intake partners the City routes to:** Hamilton Housing Help Centre, 119 Main St. E, 905-526-8100, housinghelpcentre.ca — **the ODSP/low-income intake point for the Housing Emergency Fund**. Hamilton Regional Indian Centre, 34 Ottawa St. N, 905-548-9593, hric.ca — the Indigenous intake point.
 
 **Hamilton Housing Help Centre and Hamilton Regional Indian Centre are NOT in our carried organisation list and both are named by the City as official intake agents for a municipal fund.** Recommend both as SHIP candidates pending the verifier loading their sites.
+
+---
+
+### Affiliated Services for Children and Youth (ASCY) — the missing local delivery agent for THREE provincial programs
+- **What it is:** A Hamilton-headquartered agency that is the **lead local delivery agent** for three Ontario-funded early-childhood disability programs, plus the resource-consultation service behind the City's EarlyON "Ask a Professional" sessions.
+- **Who runs it:** ASCY, a non-profit; all three programs "Funded by the Government of Ontario."
+- **Catchment (source's words):** Infant Hearing — "The **Central South Infant Hearing Program (CSIHP)** serves the **Brant, Haldimand-Norfolk, Hamilton and Niagara** communities. The Regional Infant Hearing Program Office is located in Hamilton. The Central South IHP is part of a provincial system of **12 Infant Hearing Programs**." Early Words / BLV — Hamilton (ASCY also serves Haldimand-Norfolk with separate educator services).
+- **Disability hook (QUOTED):**
+  - **Blind Low Vision Early Intervention Program:** "When children are **diagnosed with blindness or low vision**, a referral can be made by a physician, ophthalmologist, optometrist, **parent or caregiver**." Three service types: Family Support (a Family Support Worker "who has special training in the impact of a visual impairment on child development"), Intervention Services (Early Childhood Blind Low Vision Consultants, in the family's home or community, covering orientation and mobility, motor skills, daily living skills, concept development, social/emotional, language, use of residual vision), and Consultation Services to the child's child-care or early-learning centre's Early Childhood Educators.
+  - **Infant Hearing Program:** "provides hearing screening for **all newborns** in hospital or community settings and: Identifies newborns with **permanent hearing loss**; Supports language development so they will be ready to start school."
+  - **Early Words Preschool Speech and Language:** "ASCY is the **lead agency** for the Early Words Preschool Speech and Language Program… an integrated partnership between ASCY and Hamilton Health Sciences – **Ron Joyce Children's Health Centre (HHS-RJCHC)**."
+- **⚠ THE ROUTING RULE THAT DECIDES WHERE A FAMILY GOES (quoted):** "**Children with speech and language only needs are seen at Early Words.** … **Children with additional rehabilitation needs, including behavioural, developmental, or those with a suspected or confirmed diagnosis of autism, cerebral palsy or other diagnosis are seen at RJCHC. Please contact 905-521-7950.**" — this is the single most operationally useful sentence found in this modality. We carry Ron Joyce Children's Health Centre but not this split.
+- **Ages:** Early Words — "Child must be under 5 years of age" (stated on the intake form). Infant Hearing — newborns. BLV — early intervention, birth to school entry.
+- **Cost / value:** Free (provincially funded). Assessment and intervention "also available in **French**".
+- **How to apply:** **Parent/caregiver can self-refer.** Early Words online intake `https://ascy.ca/intake/` LOADED-OK (a live multi-step form: Child Information / Family Information / Medical Information / General Information). BLV referral form PDF `https://ascy.ca/wp-content/uploads/2024/05/BLV-Referral-Form-Fillable.pdf`.
+- **Discharge rule (quoted):** "Children are discharged from Early Words when they have reached age-appropriate skills, **transitioned to school**, moved to another community or at the family's request. Preschool Speech and Language services and those offered by your School Board are coordinated to make the transition from preschool to school-based services as easy as possible."
+- **URLs:** `https://ascy.ca/` LOADED-OK 200 · `https://ascy.ca/families/blind-low-vision/blind-low-vision-early-intervention-program/` LOADED-OK · `https://ascy.ca/families/infant-hearing-program/` LOADED-OK · `https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/` LOADED-OK · `https://ascy.ca/intake/` LOADED-OK · `https://ascy.ca/contact/` LOADED-OK · `https://ascy.ca/special-needs-resourcing/` **404** (guessed URL, no such page — the resource-consultation service is not published under that name)
+- **Contact (from `https://ascy.ca/contact/`):**
+  - Administrative Offices: **526 Upper Paradise Road, Unit A, Hamilton ON L9C 5E3**, 905-574-6876, info@ascy.ca, Mon–Fri 8:30 am–4:30 pm, closed statutory holidays.
+  - Early Words PSL / Blind-Low Vision / Central-South Infant Hearing: **1425 Cormorant Road, Suite 101, Ancaster ON L9G 4V5**, phone **905-381-2828**, fax 905-385-2778, earlywrd@earlywords.ca. Waitlist status line: **905-381-2828 ext. 245**.
+  - A further site at 26 Arrowsmith Road, Unit 1, Hamilton ON L8E 4H8, 905-385-7927 ext. 221.
+  - Professional Resource Library (Hamilton): 526 Upper Paradise Rd Unit A, 905-574-6017, library@ascy.ca.
+- **Currency evidence:** Infant Hearing page carries a **2025 Client Satisfaction Survey** (March–April 2025) feedback summary uploaded 2025-09; site lists a **Fall 2026** Reggio conference in its events; BLV referral form is a 2024-05 upload.
+- **Confidence:** HIGH.
+- **Modality + provenance:** 03 CMSM — reached from the City's early-years page, which links `https://ascy.ca/infant-mental-health/`; then ASCY's own site link enumeration.
+- **New?** **YES — ASCY is not in our 27 carried Hamilton organisations.** Recommend SHIP as an organisation plus up to three program rows (Early Words, Central South Infant Hearing, Blind Low Vision Early Intervention). **Caution for the verifier: these are the LOCAL DELIVERY AGENT of provincial programs, which the shared brief puts IN scope — but check we are not already carrying the provincial parents under different names.**
+
+---
+
+### EarlyON "Ask a Professional" drop-in sessions
+- **What it is:** Free monthly drop-in sessions at rotating EarlyON Child and Family Centres where a parent can talk to a **Speech-Language Pathologist, Early Childhood Resource Consultant, Mental Health Counsellor, Home Management Worker, Subsidy Eligibility Worker and/or Newcomer Vaccine Ambassador**.
+- **Who runs it:** City of Hamilton Early Years Services, with ASCY supplying the SLP and Resource Consultant.
+- **Catchment:** City of Hamilton EarlyON centres.
+- **Disability hook (QUOTED):** "What can a **Resource Consultant** help with? Do you have questions about **your child's development**? Do you have questions about building routines for your child, such as sleep or toileting routines? Are you looking for **strategies to address behaviour**? Do you need tips on preparing your child for school?" And: "What can a **Mental Health Counsellor** help with? Do you have questions about your child's **social, emotional and/or behavioural concerns**? … Are you looking for a **referral to community services for assessment and treatment options**?"
+- **Ages:** "Bring your child (**ages 0 to 6**)".
+- **Cost / value:** "**for free. No pre-registration required.**"
+- **How to apply:** Just attend. Published schedule names venue, date/time and which professionals attend, e.g. Valley Park 970 Paramount Dr (289-237-1297) · Beasley EarlyON 145 Wilson St (905-546-2424 ext. 5251) · Westmount EarlyON 35 Lynbrook Dr (289-659-9400) · St. David's EarlyON 33 Cromwell Cres (905-573-7905 ext. 1) · Waterdown EarlyON 315 Dundas St. E (905-574-9344 ext. 1162) · ON y va du CSCHN 1320 Barton St. Est · Niwasa Kendaaswin Teg 24 Smith Ave (905-549-4884) · Dominic Agostino Riverdale EarlyON 150 Violet Dr (905-560-1111) · 1900 Main West EarlyON 1900 Main St W (905-521-0926) · Ellis EarlyON 45 Ellis Ave (905-549-2814 ext. 230). **Queen St. EarlyON, 155 Queen St. N — listed as "PROGRAM CANCELLED".**
+- **URLs:** `https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/early-years-programs-services` LOADED-OK (anchor `#specialized-services`)
+- **Currency evidence:** Page **Date modified June 10, 2026**; the published schedule runs May 21 – June 25 (year not printed on the rows, but consistent with a June 2026 page edit).
+- **Confidence:** HIGH that the service runs; **MEDIUM on the specific dates** — the schedule is a rolling one and the printed rows will be stale by the time a family reads them. Carry the service and the phone numbers, not the dates.
+- **New?** **YES.** Nothing in our Hamilton set covers a free, no-referral, no-cost developmental consultation point for 0–6.
+
+---
+
+### City Enrichment Fund — Community Services stream ("Everyone can age in place")
+- **What it is:** The City's grant program. Per the brief this is a **program index**, not a row.
+- **Disability hook (QUOTED), the relevant stream:** "Programs operating from an Inclusion, Diversity, Equity and Accessibility (IDEA) framework targeted to **seniors or persons with disabilities that allows them to delay entering a residential/long term care facility by remaining at the home of their choice in the community**."
+- Other streams that will catch disability agencies: "No youth is left behind" (at-risk youth: housing, mental health, addictions, conflict with the law), "Every child and family thrives", "Everyone has someone to talk to" (community counselling).
+- **Status:** "**2026 CEF intake period is now closed.**" Capacity Building stream max funding **$15,000**.
+- **Contact:** Carmen Bian, Community Services Program Manager, 905-546-2424 ext. 2187, cell 905-973-4861.
+- **URLs:** `https://www.hamilton.ca/people-programs/community-funding-grant-programs/city-enrichment-fund/cef-community-services` LOADED-OK · grant portal `https://cityofhamilton.smapply.io/` NOT loaded
+- **Currency evidence:** Date modified December 05, 2025; handbooks are 2025-09/2025-11 uploads named `2026`.
+- **⚠ GAP:** **The recipient list is NOT on this page.** The brief expects the grant-recipient list to be a program index naming local disability agencies. It is not published in the CEF web section — it lives in the **Emergency & Community Services Committee** approval reports. See the NEEDS-BROWSER / council list below.
+- **Disposition:** DEPTH / index-source, not a row.

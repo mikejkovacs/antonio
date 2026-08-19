@@ -59,3 +59,80 @@ fetched that way and the body text extracted locally. Sitemap: 5,024 URLs, 3 chi
 - **Confidence:** medium-high. Live on a current page, but it is a discretionary ARB outcome with no published value, and the forms are 4 years old.
 - **Modality + provenance:** 01 MUNICIPAL — same tax-assistance page, further down the accordion.
 - **New?** NOT in the inventory.
+
+---
+
+### ⚠ TWO HSR DISABILITY/OW FARE PROGRAMS SUSPENDED effective 2026-01-01 (DISCONTINUATION — highest-value find)
+- **What it is:** Hamilton ended two fare programs when Fare Assist was made permanent. One of them was **explicitly a disability program**.
+- **Who runs it:** City of Hamilton — HSR, with the Special Supports Program as administrator.
+- **Catchment:** City of Hamilton.
+- **Disability hook / the discontinuation prose:** QUOTED verbatim from the HSR Fare Assist page — "The Fare Assist program will be **permanent effective January 1, 2026**, and **two other programs will be suspended: the Affordable Transit Pass for Ontario Works recipients and the Temporary Transit Fare Special Program for persons who use a personal mobility device (PMD), such as a wheelchair, scooter, walker, and CNIB cardholders**."
+- **Ages:** n/a.
+- **Cost / value:** the PMD/CNIB program and the OW Affordable Transit Pass are gone; the replacement is the 50% Fare Assist single-ride discount, which is **income-tested** — so a wheelchair/scooter/walker user or CNIB cardholder **above** the Low-Income Measure who previously qualified on disability grounds alone **now qualifies for nothing**. This is a real loss of entitlement, not a rename.
+- **How to apply:** n/a — route people to Fare Assist instead (below).
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist — LOADED-OK
+- **Contact:** Special Supports Program 905-546-2590; HSR 905-528-4200.
+- **Currency evidence:** the suspension is stated on the current live Fare Assist page; "Effective January 1, 2026, save 50% on your transit fare with Fare Assist."
+- **Confidence:** high that both programs are suspended (the City states it in its own words on the live page). Medium on whether "suspended" ever becomes "reinstated" — the word used is *suspended*, not *cancelled*.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap `home-neighbourhood/hsr/fares/*`.
+- **New?** Neither suspended program is in the inventory (so no stale row to delete) — but this is load-bearing NEGATIVE knowledge: a caregiver or a 211 record may still be pointing families at the PMD/CNIB fare program.
+
+---
+
+### HSR Fare Assist — MATERIALLY CHANGED 2026-01-01 (CORRECTION to a carried row)
+- **What it is:** A 50% discount on single-ride PRESTO fares for Hamilton residents at or below the Low-Income Measure, including everyone on ODSP or CPP-Disability.
+- **Who runs it:** City of Hamilton HSR; applications processed by the **Special Supports Program**.
+- **Catchment:** "Hamilton residents."
+- **Disability hook:** QUOTED — "This includes individuals and families with employment income, as well as those receiving support payments such as Ontario Works (OW), the **Ontario Disability Support Program (ODSP), the Canada Pension Plan disability benefit (CPP Disability)**, Employment Insurance (EI), or the payments from Workplace Safety and Insurance Board (WSIB)." Also: "Hamilton residents who are recipients of Ontario Works, the Ontario Disability Support Program (ODSP) OR whose Total Household Net Income Amount is less than the amounts below, can apply for themselves and their family." **OW/ODSP recipients skip the income documentation entirely** — "OW/ODSP Applicants: No income documentation needed" on renewal; "OW/ODSP Applicants: Provide Member ID" on first application.
+- **Ages:** household-wide. "The discount applies to all eligible members of the household, including a spouse and children ages 13-17. Children 12-and-under ride free with PRESTO."
+- **Cost / value (current, effective 2026-01-01):**
+  - **50%** off single-ride PRESTO fares (permanent as of 2026-01-01).
+  - **Does NOT apply to monthly or annual passes** — single-ride only.
+  - **Does apply to DARTS**: "The discount applies to both conventional and accessible transit. This means it also applies to trips taken on DARTS vehicles." (materially important — it stacks with specialized transit)
+  - Fare capping: "riders will not be charged an additional fare after 11 paid PRESTO trips in the same week (Monday 12:01 AM to Sunday 11:59 PM)."
+  - Approval lasts **one year**; re-apply annually.
+  - LIM thresholds (after-tax): 1 person $30,255 · 2 $42,787 · 3 $52,403 · 4 $60,510 · 5 $67,652 · 6 $74,109 · 7 $80,047 · 8 $85,574 · 9 $90,765 · 10 $95,675. (NB the page prints "$74.109" for 6 persons — an obvious typo for $74,109.)
+  - Estimated reach: "approximately 88,000 Hamiltonians."
+- **How to apply:** Online through the **Hamilton Special Supports Program application portal** — create an account, "Submit a New Application," attach photo ID showing current address; OW/ODSP give a Member ID, everyone else attaches a current Notice of Assessment for every family member. Approval arrives as a **voucher code by email** that must be redeemed against a PRESTO card at prestocard.ca or in the PRESTO app. **Each approved family member needs their own PRESTO card.** Paper route: Fare Assist PDF application, or call 905-546-2590 to be mailed one.
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist — LOADED-OK · https://www.hamilton.ca/sites/default/files/…/Fare Assist PDF Application — linked, not fetched · www.hamilton.ca/PRESTO and Hamilton.ca/HSRFares — vanity paths cited on the page
+- **Contact:** Special Supports Program 905-546-2590; HSR 905-528-4200. Sender address for approvals must be safelisted (address is Cloudflare-obfuscated on the page).
+- **Currency evidence:** "Effective January 1, 2026"; "permanent effective January 1, 2026"; current LIM table.
+- **Confidence:** high.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap.
+- **New?** Carried as "HSR Fare Assist" — but the discount rate, the permanence, the single-ride-only limit, the DARTS applicability, the PRESTO-voucher mechanic and the Special Supports Program administration are all likely to be stale or absent. **CORRECTION / DEPTH.**
+
+---
+
+### Trans-Cab (shared-ride taxi extension of HSR into Glanbrook and Stoney Creek)
+- **What it is:** A shared-ride taxi leg, run with Blue Line Taxi, that extends HSR bus routes into parts of Glanbrook and Stoney Creek where no bus runs — you ride the bus as far as it goes and transfer to a cab on the same fare.
+- **Who runs it:** City of Hamilton HSR, operated with Blue Line Taxi.
+- **Catchment:** QUOTED — "This service is offered in parts of **Glanbrook and Stoney Creek** where buses do not currently provide service." The West Glanbrook Service Zone is defined by a published street-by-street table with address ranges; two transfer points — Mountain Transit Centre (2200 Upper James Street) for Routes 20 A Line and 27 Upper James, and Garth Street at Rymal Road West (southeast corner) for Routes 35 College and 44 Rymal. "If your street name does not appear in the table below, you are not within the HSR West Glanbrook Trans-Cab Service Zone."
+- **Disability hook:** QUOTED — "**Trans-Cab service is fully accessible to customers who use wheelchairs, scooters or other mobility devices.** Tell the bus driver that you need a regular sedan taxi if you cannot climb into a minivan taxi. The bus driver will pass this message to the taxi operator. When you call Blue Line Taxi to request a Trans-Cab pick-up, tell them that you need wheelchair accessible taxi service. **Call 24 hours before, if possible.**"
+- **Ages:** none published.
+- **Cost / value:** regular HSR fare (or PRESTO) **plus a 50¢ premium**. No separate registration.
+- **How to apply:** No application. Outbound from the zone: call Blue Line Taxi **905-525-2583** and ask for a Trans-Cab pick-up, pay fare + 50¢, get a Trans-Cab coupon, insert it in the farebox on the bus. Inbound: tell the HSR Operator you need Trans-Cab, pay fare + 50¢, ask for a transfer, and a cab meets the bus at the transfer point.
+- **Hours:** Mon–Fri 4:30 am–2 am (except statutory holidays); Sat 4:30 am–1 am; Sun/holidays 4:30 am–12 am.
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/trans-cab — LOADED-OK
+- **Contact:** Blue Line Taxi 905-525-2583; HSR 905-528-4200.
+- **Currency evidence:** current route numbers and named transfer points; live street-zone table rendered in the page HTML.
+- **Confidence:** high.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap `home-neighbourhood/hsr/schedule-route-tools/*`. Directly answers the brief's "rural transit into Flamborough and Glanbrook" question for Glanbrook.
+- **New?** NOT in the inventory.
+
+---
+
+### HSR myRide On-Demand (Waterdown / Flamborough)
+- **What it is:** App- or phone-booked on-demand stop-to-stop transit serving Waterdown, in the former Town of Flamborough, where there is no fixed route.
+- **Who runs it:** City of Hamilton HSR.
+- **Catchment:** Waterdown (former Flamborough); connects to Route 18 Waterdown Mountaineer, which runs to **Aldershot GO and Burlington Transit** every 30 minutes, seven days a week.
+- **Disability hook:** **WEAK — no disability eligibility prose.** The only disability-adjacent text is in the phone-booking instructions: you must state "if any of the passengers will be travelling using a wheeled mobility device (wheelchair or scooter)." It is a general-population service, not a disability program.
+- **Ages:** none published.
+- **Cost / value:** regular HSR fare (so Fare Assist's 50% applies).
+- **How to apply:** No registration. Book in the HSR myRide On-Demand app, or **call 905-546-2489**; a customer care rep calls back within one business day, Mon–Fri 8 am–4 pm. Trips bookable in real time and up to 48 hours ahead, with a guaranteed 15-minute window.
+- **Hours:** 5 am–1 am weekdays, 6 am–1 am Saturdays, 6 am–midnight Sundays.
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/hsr-myride-demand — LOADED-OK
+- **Contact:** 905-546-2489 (booking); 905-528-4200 option 2 (feedback); Transit Division, 2200 Upper James, Mount Hope ON L0R 1W0.
+- **Currency evidence:** page carries a "Map effective until August 30, 2025 / New map effective August 31, 2025" notice and a current stop list — i.e. maintained, but the newest dated content is 2024–2025, not 2026.
+- **Confidence:** high that it runs; **low** that it belongs as a disability row.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap. Included because the brief asked specifically about rural transit into Flamborough.
+- **New?** NOT in the inventory. Suggest as routing knowledge, not a row.

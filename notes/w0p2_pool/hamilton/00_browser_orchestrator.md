@@ -691,3 +691,99 @@ City Youth Strategy covers **ages 14–29**. Named on this page and not in the i
   vision screening**, immunizations) · LEAP (young parents)
 None carries disability eligibility prose on this index page — **NO-ELIGIBILITY-PROSE**, all
 NEEDS-VERIFICATION, but YSAN and the Child and Youth Network are high-value snowball seeds.
+
+---
+
+### B25. `/people-programs/housing-shelter/housing-supports/rent-secure` — LOADED-OK · **NEW**
+`rentsecure@hamilton.ca`.
+> "Rent Secure provides a **time-limited (up to 2 years) portable benefit**… aligned with the
+> requirements of the Canada/Ontario Housing Benefit (COHB). The program is designed to progress
+> people from the temporary municipal benefit to the more permanent COHB within this time."
+> "Rent Secure is **not available to the general public**. Instead, it is reserved for households
+> experiencing chronic homelessness. Applications are identified by City funded Case Management
+> teams… These programs take clients from **by-name data referrals that prioritize Indigenous
+> clients, people living unsheltered, and people that are chronically homeless**."
+Benefit is tied to the household, not the unit — portable while the household stays in Hamilton;
+paid directly to the landlord; flexible rate modelled on COHB (percentages of AMR + utilities,
+adjusted household income); annual review; participants must pursue COHB if referred; must report
+income changes >20% and household/school-status changes.
+Eligibility: Canadian citizen, permanent resident or refugee claimant · renter household · annual
+CRA tax return · not already receiving RGI or another housing benefit unless approved by the Service
+Manager · on or eligible for the Access to Housing waitlist · no arrears to any Ontario social
+housing provider.
+NO-DISABILITY-ELIGIBILITY-PROSE. In scope only through the homelessness/OW/ODSP overlap.
+
+---
+
+### B26. `/people-programs/housing-shelter/housing-supports/eviction-prevention` — LOADED-OK (mod 2024-02-21)
+**Not a family-facing benefit** — it is a provider toolkit. Recorded so nobody re-hunts it.
+Contact 905-546-2424 ext. 3727, `housingservices@hamilton.ca`. Related links the City itself gives a
+tenant: **Hamilton Community Legal Clinic** (we carry it), Landlord and Tenant Board, Housing Help
+Centre (we do NOT carry a Hamilton Housing Help Centre — candidate).
+One structural number worth carrying: **"In Hamilton, there are 43 social housing providers who are
+responsible for 14,600 social housing units, most of which are rent-geared-to-income."**
+Disposition: OUT-OF-SCOPE as a row; the 43-provider / 14,600-unit figure is useful context.
+
+---
+
+### B27. EarlyON — `/people-programs/early-years-child-care/early-years-services/early-years-programs-services` and `/…/earlyon-child-and-family-centres` — LOADED-OK
+**This settles the assigned axis (c) "EarlyON specialized developmental streams" AND contributes to
+axes (a) Indigenous and (b) francophone.** (Page mod **June 10, 2026**.)
+
+#### (i) "Ask A Professional" — the specialized developmental stream, and it is free and walk-in
+> "As part of the new initiative to provide additional community supports to families, a
+> **Speech-Language Pathologist, Resource Consultant, Mental Health Counsellor, Home Management
+> Worker, Subsidy Eligibility Worker, and Newcomer Vaccine Ambassador** are available **monthly at
+> select EarlyONs** to answer questions about child development and well-being."
+> "Bring your child (**ages 0 to 6**) to an Ask a Professional session and talk to a
+> Speech-Language Pathologist, Resource Consultant, Mental Health Counsellor… **for free. No
+> pre-registration required.**"
+What each professional covers, in the City's own words — this is the eligibility-by-function prose
+that makes it in-scope:
+- **Speech-Language Pathologist:** "Do you wonder if your child should be using more words or
+  talking more clearly at this point in their preschool development? … Do you have questions about
+  your child's play skills or social development? Would you like more information about the **Early
+  Words Preschool Speech/Language Program**?" → **Early Words is named as Hamilton's Preschool
+  Speech and Language programme. Chase it as a separate entity.**
+- **Resource Consultant:** "Do you have questions about your child's development? … Are you looking
+  for strategies to address behaviour? Do you need tips on preparing your child for school?"
+- **Mental Health Counsellor:** "Do you have questions about your child's social, emotional and/or
+  behavioural concerns? … Are you looking for a **referral to community services for assessment and
+  treatment options**?"
+- **Home Management Worker / Subsidy Eligibility Worker / Newcomer Vaccine Ambassador** as described.
+⚠ **The published session schedule is stale** — the sessions listed are dated Thursday June 18 /
+June 25 against a page modified 2026-06-10. The *programme* is current; the *calendar* is two months
+old. Phone the host EarlyON rather than trusting the table. Also note `Queen St. EarlyON … PROGRAM
+CANCELLED` appears in the schedule while the locations page says Queen Street is "Now open Monday to
+Friday" — the cancellation is of the Ask-a-Professional session, not the centre.
+
+Also on the same page: **Early Years mental health** routes through **Healthy Babies Healthy
+Children public health nurses — Health Connections 905-546-3550** for social/emotional development
+concerns "from the time your baby is born until they start school", with a printable **Theraplay**
+brochure. That is the pre-school developmental-concern front door in Hamilton and it is a public
+health line, not a children's-mental-health agency.
+
+#### (ii) ~35 EarlyON sites, each with a written physical-accessibility description
+The locations page (35.6 KB) gives every site an address, phone, email and an access note — several
+of which are genuine accessibility facts, e.g. `N2N Athens Street EarlyON, 28 Athens St., 289-775-7971
+— "Second Floor, Lending Library Hallway, Main Room 1, **not fully accessible**"`; Bernie Morelli
+"second floor… staircase on the left or the **elevator** beside the reception desk, Room #213";
+Binbrook, St. David, St. Patrick, St. Thomas, Holy Name of Jesus each stated "**Fully accessible**";
+Queen Street "accessible ramp to right of stairs"; Niwasa "**fully accessible ramp entrance … around
+back of the building, far side of playground**"; Dundas Lions "second floor… accessible with
+elevator access".
+
+**Axis (a) — Indigenous:** `Niwasa EarlyON, 24 Smith Ave., Hamilton, 905-549-4884 ext. 0` (Niwasa
+Kendaaswin Teg, which also hosts Ask-a-Professional with an SLP and Resource Consultant) and
+`Kanétskare EarlyON, 251 Duke Street, 905-574-9344 ext. 1162`.
+**Axis (b) — francophone:** the "ON y va" network, run from the **Centre de Santé Communautaire
+Hamilton/Niagara**: `ON y va du CSCHN rue Barton Est, 1320 Barton Street East, 905-528-0163 x3228 or
+x3297` · `ON y va Gage Park, 1000 Main Street East, 905-528-0163` · `ON y va de Notre-Dame Hamilton
+— **TEMPORARILY CLOSED**, Notre Dame Catholic Elementary School, 400 Cumberland Avenue, 905-549-3383`.
+**Operators worth carrying as providers:** BGC Hamilton-Halton (Ellis 45 Ellis Ave 905-549-2814
+ext. 230; Sanford 735 King St E ext. 303), Niwasa, CSCHN.
+**Currency/closure facts:** Churchill Park EarlyON "Temporarily Closed — families can attend the
+nearby 1900 Main West site"; Valley Park "Temporarily closed after June 24 for the summer. Families
+can visit St. James school at 29 John Murray St. for EarlyON programming starting July 2."
+Sign-in is via **KEyON** (`keyon.ca`), where all virtual programming is listed under "City of
+Hamilton → Virtual Programming"; all adults attending must have a KEyON account (since 2022-05-02).
