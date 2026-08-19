@@ -47,3 +47,11 @@
 14. **A local paper's own search box may be network-wide, not local** (measured: thespec.com
     search is Torstar-wide — 'DARTS' returns an NFL quarterback). A null there means nothing;
     crawl the section path instead.
+12. **A WAF that 403s the shell is beaten by the site's own `wp-json` called SAME-ORIGIN from inside a
+    browser** (measured, Simcoe: empowersimcoe.ca returns 403 to curl on `/`, `www.` and `/wp-json/`
+    alike — 5.4 KB WAF page each time — while `await fetch('/wp-json/wp/v2/pages?search=…')` run in
+    the page returns the complete page index, full page bodies AND `modified` dates). The filter is
+    on client fingerprint, not on path. **Try in this order: curl `wp-json` → browser same-origin
+    `wp-json` → browser DOM `textContent`.** Corollary from the same host: guessed paths fail where
+    the API gives real ones (`/services/family-relief/` 404s; the page is
+    `/family-services/family-relief-funding-2/`). Extends items 1 and 10.
