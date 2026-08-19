@@ -2264,9 +2264,9 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   program_id: prog_odsp_employment
   name: ODSP Employment Supports
   short_name: ODSP-ES
-  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. In some regions Employment Ontario handles this instead.
+  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. Everywhere except First Nations delivery sites, Employment Ontario now handles this — call Employment Ontario or your local Employment Ontario provider rather than an ODSP office.
   jurisdiction: provincial_on
-  administering_body: MCCSS (delivered via local service providers or Employment Ontario in some regions)
+  administering_body: MCCSS (First Nations delivery sites only); Employment Ontario everywhere else
   program_type: direct_service
   acquisition_model: entitlement
   age_min: 16
@@ -2282,7 +2282,7 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   eligibility_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   apply_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   contact_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- prog_accessible_parking_permit (Accessible Parking Permit)

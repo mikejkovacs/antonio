@@ -48,11 +48,30 @@ OUT of scope (do not spend time; note in one line if you tripped over it):
 - **Append "Ontario" to EVERY web search.** A bare area name collapses onto a UK or US
   namesake and it poisons the news / what-ended sweep specifically — the modality where a
   thin result reads as "nothing changed" rather than as a failed search.
-- **A CIOC / community-index keyword search silently CAPS at 145 records.** If a search
-  returns exactly 145 (or a suspiciously round ceiling), it is TRUNCATED with no marker.
-  Split the query — by community, by taxonomy node, by narrower terms — until every slice is
-  under the cap, and say in your report which queries hit it. **A capped search is not an
+- **A community-index keyword search silently CAPS its results, and the cap is
+  INSTANCE-SPECIFIC (v1.13).** Halton's CIOC instance caps at 145; Toronto's index is not
+  CIOC at all and caps at 500. **Identify the platform first, then establish ITS cap
+  empirically** — a round number repeating across unrelated queries. When a query hits the
+  cap, split it — by community, by taxonomy node, by narrower terms — until every slice is
+  under it, and say in your report which queries hit it. **A capped search is not an
   enumeration.** Never write "the index has no X" off a capped query.
+- **OR-matched keyword enumeration UNDER-RECALLS invisibly (measured).** Drive the index's
+  TAXONOMY for coverage, use exact-phrase search for names, treat keyword search as a
+  supplement only.
+- **The WebSearch ~200-call ceiling is PER AGENT-TREE (measured).** You share your budget
+  with your own sub-agents. Lead with direct URL probing and sitemap enumeration; keep search
+  for disambiguation. **If you run out of search, that line is MANDATORY in your hunt
+  record** — a truncated sweep must be distinguishable from a converged one.
+- **Write your output files EARLY and re-save as you go (v1.13).** A host sleep killed six
+  finders on the Toronto run; only the one that had already written survived. Never hold
+  everything in context until the end.
+- **After a site RELAUNCH, a 404 means "URL moved" until proven otherwise — never "program
+  ended."** Re-verify every stored URL for a relaunched org; staging hosts are archives,
+  never source URLs.
+- **Big gov PDFs:** WebFetch may report corrupted binary but it writes the real file to disk
+  and prints the path — extract locally with `pypdf`. And `curl` against the Wayback CDX API
+  (`web.archive.org/cdx/search/cdx?url=…`) dates a page's disappearance — part of the
+  verified-absence method.
 - **A fetch-only "not found" is NOT a verified absence.** MEASURED: a competent fetch-only
   agent wrote that a town had no recreation fee-assistance program while the program sat in a
   collapsed JavaScript accordion on another page. If you want to assert an absence, drive a

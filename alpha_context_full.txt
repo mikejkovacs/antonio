@@ -2546,9 +2546,9 @@ PROGRAMS
   program_id: prog_odsp_employment
   name: ODSP Employment Supports
   short_name: ODSP-ES
-  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. In some regions Employment Ontario handles this instead.
+  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. Everywhere except First Nations delivery sites, Employment Ontario now handles this — call Employment Ontario or your local Employment Ontario provider rather than an ODSP office.
   jurisdiction: provincial_on
-  administering_body: MCCSS (delivered via local service providers or Employment Ontario in some regions)
+  administering_body: MCCSS (First Nations delivery sites only); Employment Ontario everywhere else
   program_type: direct_service
   acquisition_model: entitlement
   age_min: 16
@@ -2565,9 +2565,9 @@ PROGRAMS
   eligibility_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   apply_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   contact_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-18
   confidence: high
-  notes: Added in schema v0.11 (May 2026). Distinct from prog_odsp (ODSP Income Support) — same act but separate eligibility and benefit. A person CAN be on ODSP Employment Supports WITHOUT being on ODSP Income Support, and vice versa, though many are on both. Mutually exclusive with Ontario Works employment services. In regions where Employment Ontario handles this instead (Belleville, Cornwall, Halton, Hamilton-Niagara, Kingston-Pembroke, Muskoka-Kawarthas, Peel Region, Stratford-Bruce Peninsula, Timmins, York), the same services are delivered through Employment Ontario's disability stream.
+  notes: Added in schema v0.11 (May 2026). Distinct from prog_odsp (ODSP Income Support) — same act but separate eligibility and benefit. A person CAN be on ODSP Employment Supports WITHOUT being on ODSP Income Support, and vice versa. Mutually exclusive with Ontario Works employment services. DELIVERY SETTLED 2026-08-18 (W0 Part 2 critic, verified against the MCCSS directives collection updated 2026-03-10): the stand-alone ODSP-ES stream continues ONLY at First Nations delivery sites — the directives page carries the scope banner 'These directives are only for First Nations sites providing ODSP employment supports. If you are a person with a disability looking for a job or to develop new skills, contact Employment Ontario.' All other job seekers route through Employment Ontario employment services (delivered by regional Service System Managers — in Toronto, WCG Services, 1-888-353-8140). The old phased region list is superseded: this is province-wide, not regional.
 
 --- prog_hsr_fare_assist (HSR Fare Assist)
   program_id: prog_hsr_fare_assist
