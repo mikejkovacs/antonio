@@ -469,3 +469,90 @@ verified against a live Catulpa page.** Handed to finder 06.
 
 ## Running tool-call total for the orchestrator's own passes
 ~40.
+
+---
+
+# COUNTY LINX — the third complete fare table, and the cell closes
+
+## 13. `low_income_transit_fare` — ABSENCE across ALL THREE transit systems in the service area
+
+Read via `simcoe.ca`'s WordPress REST API (`?slug=fare-information`, full body text). **Note the
+access detail that cost a sibling finder a page: `curl --compressed` is mandatory on simcoe.ca** —
+without it the host returns raw gzip that reads exactly like a blocked fetch.
+
+**Simcoe County LINX — complete fare structure** (page `modified` **2024-10-15**):
+> *"Linx fare is calculated based on two different factors. First, **the demographic you belong to
+> (Adult, Child, Student, or Senior)**. Second, the distance you are travelling… The County is
+> divided into 3 fare zones."*
+
+Cash fare **$2.00 / $4.00 / $6.00** by zone, identical for all riders. The LINX Card discounts
+**Adult 10%**, **Seniors / Students 15%**. *"Children can ride for free and must be 5 years of age
+and younger."* *"Seniors using the LINX card are individuals 65 years of age or older."*
+
+**Four demographic categories, and disability is not one of them.** No income-tested product, and —
+unlike Barrie and Orillia — **no CNIB or vision exemption either.** The disability provision on LINX
+is the Support Person Pass (carried) and LINX PLUS+ (carried), both of which price at the *same*
+fare, not a reduced one: *"LINX PLUS+ offers the same fare structure as Linx the conventional
+Transit Services."*
+
+### The cell, settled — three systems, three complete tables, one answer
+
+| system | complete fare table read | income-tested product? | disability fare? |
+|---|---|---|---|
+| **Barrie Transit** | yes, browser, 11,120 chars (§2) | **no** | CNIB free · attendant card |
+| **Orillia Transit / OWLS** | yes, browser, 5,060 chars (§6) | **no** (the "affordable transit initiative" is a *universal* reduction, expiring 2027-03-31) | CNIB free · support person free |
+| **County LINX / LINX PLUS+** | yes, WP REST full body | **no** | support person free; no fare reduction |
+
+**`low_income_transit_fare` = VERIFIED ABSENCE for the County of Simcoe service area**, established
+on three independent complete enumerations by the operators themselves, plus finder 01's municipal
+sweep of the smaller systems. **Method named: complete published fare schedules, not keyword
+searches.**
+
+**⚠ Why this must be WRITTEN and not left silent.** The cell is filled in 5 of our 6 areas. A model
+reasoning by analogy from Toronto's Fair Pass or Hamilton's affordable pass **will invent one here**,
+and a family will go looking for a discount that does not exist. This is the critic's standard
+quoted exactly: *"An inventory that is silent where the landscape is empty cannot be distinguished
+from one that didn't look."*
+
+**The honest answer for a low-income Simcoe family with a disability** routes to: the CNIB exemption
+(Barrie, Orillia), the support-person pass (all three systems, free), LINX PLUS+ / OWLS / Barrie
+Specialized for door-to-door, and the County's discretionary health-related benefits for
+medical-transportation costs — not to a fare subsidy.
+
+## 14. DEPTH on the two carried LINX rows, from their own pages
+
+**`prog_simcoe_linx_plus`** — *"Eligibility for this service is considered on a case-by-case basis
+and is **not based on a particular disability**. LINX PLUS+ is available on an unconditional
+(permanent), temporary or conditional basis."* Operating limits worth carrying: **within 1 km of the
+six intercity routes only**; **Mon–Fri, first pick-up 5:30 a.m., last 7:00 p.m., no weekends or
+statutory holidays**; a **30-minute scheduling window** (15 early / 15 late); *"you can expect to be
+on our vehicles **up to 80 minutes**"*; booking up to 7 days ahead, 8:00 a.m.–4:30 p.m. weekdays,
+**Service Simcoe 1-800-263-3199**. Page `modified` 2025-07-18.
+*(⚠ Finder 01 reports our carried row ALREADY holds most of this, and names which townships fall
+outside the corridor — better than the County's own page. Diff before editing; this is depth to
+CHECK, not to add.)*
+
+**`prog_simcoe_linx_support_person`** — the operational layer, page `modified` 2024-02-29:
+- Eligibility quoted: *"The program is open to anyone who, **due to a disability, cannot travel
+  independently** on conventional or specialized transit service. The support person can be a family
+  member, friend, paid attendant or volunteer."*
+- *"There is **no fee** for your first card, or if you need to replace a damaged card."*
+- **⚑ The gate nobody would guess, and it is the reason applications stall:** the form *"should be
+  completed by a health care professional with one of the following designations"* — **licensed
+  physician · registered nurse practitioner · registered nurse · certified psychologist/psychiatrist
+  · licensed physiotherapist · registered occupational therapist · licensed optometrist/ophthalmologist
+  · Registered Social Worker (OCSWSSW) · Developmental Services Resource Centre Service Coordinator ·
+  CCAC Care Coordinator · Certified Orientation and Mobility Specialist.** That list is unusually
+  broad — a DS service coordinator or an OT qualifies, so a family does not need a physician's
+  appointment — and **that is exactly the kind of fact that changes whether someone applies.**
+- **And the cost warning:** *"Simcoe County LINX Transit will not reimburse any fees charged by a
+  health care professional."*
+- Submit to County of Simcoe, Attn. Transit Department, 1110 Highway 26, Midhurst ON L9X 1N6 ·
+  **1-866-893-9300 ext. 1210** · fax 705-726-9832 · `transit@simcoe.ca` · forms also by calling
+  **705-735-6901**.
+- The card *"is an ID card of the person who requires assistance"*, not of the support person.
+
+**Disposition: DEPTH on both carried rows — diff against the rows before writing anything.**
+
+## Running tool-call total for the orchestrator's own passes
+~48.
