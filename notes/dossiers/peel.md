@@ -4,7 +4,7 @@
 This dossier is written to be read cold. Where it stops, it says so.
 
 Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
-Register: `notes/w0p2_pool/peel/peel_pool.csv` — **240 candidates**, built by
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **246 candidates**, built by
 `notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
 rule is a judgement, not a detail.
 
@@ -16,16 +16,16 @@ rule is a judgement, not a detail.
 |---|---|
 | Modalities run | **6 measured + gap-fill + adversarial critic** |
 | Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
-| Candidates surfaced | **240 consolidated**, of which **25 were found independently by two or more modalities** |
-| Proposed dispositions | 119 SHIP · 50 NEEDS-VERIFICATION · 22 ABSENCE · 21 OUT-OF-SCOPE · 16 DEPTH · 10 PHONE · 2 ALREADY-SHIPPED |
-| ⚠ Verification queue | **77 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
+| Candidates surfaced | **246 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
+| Proposed dispositions | 120 SHIP · 54 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 16 DEPTH · 10 PHONE · 2 ALREADY-SHIPPED |
+| ⚠ Verification queue | **80 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
 | Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
 | New rows built | **0** — this was a sweep, not a build |
-| Phone-ledger lines added | **8** |
+| Phone-ledger lines added | **15** (orchestrator + finders) |
 
 **Peel entered this sweep as the thinnest area we cover: 10 local programs and 10 local
 organisations for ~1.5 million people**, against Toronto's 37 rows and Halton's 83. The gap is real
-and much larger than 240 candidates makes it look, because Peel's own special-needs directory
+and much larger than 246 candidates makes it look, because Peel's own special-needs directory
 carries **406 records** for the area (§4).
 
 **But the sweep's most valuable output is not the count.** It is three things: what is *wrong* in the
@@ -357,10 +357,10 @@ register and the per-modality extracts.
 
 - **No rows were built and no golden gate was run.** The gate is a paid stop point needing owner
   approval and a spend estimate.
-- **77 of 240 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
+- **80 of 246 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
   why none of this is shippable as-is. **A record without quoted eligibility is a lead, not a row** —
   this project's most-repeated trap is a programme whose title implies our population while its
-  eligibility excludes it. Read against 119 SHIP, the honest reading is that the sweep found a great
+  eligibility excludes it. Read against 120 SHIP, the honest reading is that the sweep found a great
   deal and verified a fraction of it.
 - **`snipeel.ca`'s 406 records are NOT enumerated to the six-test bar.** The interface, community IDs,
   taxonomy, counts and absence of a cap are established, and six nodes were read. **The remaining
@@ -370,7 +370,7 @@ register and the per-modality extracts.
   unswept work in this area.** Plus six curated non-directory resources on `snipeel.ca`'s nav that
   nobody opened: Peel Autism Resources · Special Needs Supports · Special Needs Events Calendar ·
   Kids Pathways Peel · Respite Services Peel · Ontario Autism Program-MCCSS.
-- **Eight phone-ledger lines are open**, including four unpublished dollar amounts, whether Peel
+- **Fifteen phone-ledger lines are open**, including four unpublished dollar amounts, whether Peel
   Renovates exists at all, whether Adult Day Services takes a working-age adult, and the entire
   **Windrow Removal Assistance Program** — a Caledon benefit named only in another programme's
   exclusion clause and **published nowhere**.
