@@ -346,3 +346,26 @@ bbyrne@communityconnection.ca
 - **Orillia Wheelchair Limousine Service (OWLS)** — "for those who are **unable to board public
   transit or ride in a taxi and need the assistance of a wheelchair-accessible vehicle**."
   We carry no Orillia specialized transit at all. https://www.orillia.ca/living-here/community/older-adults/
+
+## ORCHESTRATOR-05 — the "north of Hwy 89" line INDEPENDENTLY CORROBORATES the OH atHome split
+**Found by:** finder 02 (community index), corroborated by the orchestrator, 2026-08-19.
+**Confidence: HIGH.** **Disposition: NO EDIT — a second leg under ORCHESTRATOR-02.**
+
+Finder 02 surfaced a Canadian Red Cross record on `cc.search211.ca` whose catchment prose says a
+client *"must live north of Hwy 89 … consistent with the Ontario Health atHome boundary."* The
+finder logged it at MEDIUM and deliberately did not upgrade it, on the correct ground that it is
+the Red Cross citing the boundary rather than Ontario Health atHome stating it.
+
+**That caution was right, and the fact is nonetheless confirmed — from the other direction.**
+Highway 89 runs east–west across southern Simcoe, along the northern edge of Adjala-Tosorontio and
+New Tecumseth. "North of Hwy 89" therefore describes **exactly** the set the orchestrator measured
+independently against Ontario Health atHome's own postal-code lookup API in ORCHESTRATOR-02: the 13
+northern municipalities plus Barrie and Orillia are North Simcoe Muskoka, and Bradford West
+Gwillimbury, New Tecumseth and Adjala-Tosorontio are Central.
+
+**Two independent methods, two independent sources, same line.** The split is settled as firmly as
+anything in this sweep, and it also gives the answer a *human* form — "north of Highway 89" is how a
+family in Alliston will recognise which side of the line they are on, which a list of 16
+municipality names does not do.
+
+**Worth carrying in the row's prose, not just its `serves_municipalities` field.**
