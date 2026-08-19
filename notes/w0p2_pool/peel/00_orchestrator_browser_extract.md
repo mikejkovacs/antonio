@@ -384,3 +384,98 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: ★ Settles `respite_provider` and INVERTS Toronto's verified absence. Not a maintained record for a wound-down service — a live provider-MATCHING registry with an open database, open registration on both sides, and classified ads, i.e. the exact function respiteservices.com performed for Toronto and lost on 2025-04-01. Also delivers in-home and community one-to-one support and helps families implement SLP/OT recommendations. Peel also has 25 records in snipeel.ca's Respite node and nine municipally-run overnight beds. "There is no respite registry for your area" is Toronto's answer and is wrong for Peel. ⚠ Needs the eligibility prose from infopeel.ca/respite before it ships — hence NO-ELIGIBILITY-PROSE. ⚠ 75 Watline Ave Unit 103 also hosts The Indigenous Network; finder 04's C5 flags a possible directory conflation — it is a multi-tenant building, so confirm rather than "fix".
 SOURCE_SECTION: 00_orchestrator_browser.md §15
+
+### 25. Oliver House — Peel Region supportive housing
+KIND: program
+CATCHMENT: Region of Peel — the Region's supportive housing programme, delivered with Oliver House as a partner agency
+DISABILITY_HOOK: "Specifically designed for those who do not qualify for long-term care, Oliver House serves as a safe and affordable home for tenants requiring supervision and assistance. Peel Region's supportive housing program aims to help individuals with serious mental illness achieve and maintain stability by offering appropriate housing and support services… ensuring that those in need of 24-hour supportive care receive essential housing, meals, and services."
+AGES: "vulnerable adults"; no ceiling published
+COST: NOT PUBLISHED — no per-diem, rent or room-and-board figure anywhere → phone ledger
+ROUTE: "Email oliverhousecorbett@gmail to request a residential home referral application… send the form back by email or fax: 519-927-5677. If you need help completing the referral form, call 519-927-5285… initial screening → intake appointment → tour → finalize"
+URLS: https://peelregion.ca/housing-social-support/homeless-support/transitional-housing — LOADED-OK (browser, accordions expanded)
+CONTACT: 519-927-5285 · fax 519-927-5677 · the published email is malformed (see rationale)
+CURRENCY_EVIDENCE: live on the Region's current transitional-housing page; "Housing With Supports" returns 26 results site-wide on the corrected search parameter
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles `residential_care_subsidy`, which looked empty only because Peel does not use the vocabulary — `domiciliary` returns two by-laws and `"residential care"` returns ZERO site-wide. Clears our SMI functional-impairment test four ways ("requiring supervision and assistance", "activities of daily living", "24-hour supportive care", "do not qualify for long-term care"). ⚠ TWO DEFECTS ON THE REGION'S OWN PAGE break the only route in: the application email `oliverhousecorbett@gmail` has NO top-level domain and cannot receive mail, and both phones are 519 (Dufferin) not Peel 905/289. DO NOT SHIP THE EMAIL AS PRINTED.
+SOURCE_SECTION: 00_orchestrator_browser.md §21a
+
+### 26. St. Leonard's Place — transitional residential support, Peel
+KIND: provider
+CATCHMENT: Region of Peel (listed on the Region's own transitional-housing page)
+DISABILITY_HOOK: "Provides residential support for men 18 years or older who have significant mental health or substance abuse problems, as well as those who've been involved in the justice system. St. Leonard's Place offers 3 streams of housing programs."
+AGES: men 18+
+COST: not published
+ROUTE: via the Region's transitional-housing page; the three streams are not enumerated there
+URLS: https://peelregion.ca/housing-social-support/homeless-support/transitional-housing — LOADED-OK
+CONTACT: not published on the Region's page
+CURRENCY_EVIDENCE: listed on the Region's current transitional-housing page
+FINDER_CONFIDENCE: medium — the disability hook is quoted and clear; contact and stream detail are missing
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Clears the SMI test on "significant mental health… problems" plus residential support. **The only justice-involved disability housing found anywhere in this sweep** — a population our landscape does not currently reach at all. Needs its own site, contact and the three streams before it ships.
+SOURCE_SECTION: 00_orchestrator_browser.md §21b
+
+### 27. Genesis Lodge — transitional housing with a published programme schedule, Brampton
+KIND: provider
+CATCHMENT: downtown Brampton — "close to medical clinics, Peel Memorial Urgent Care, public transit, the YMCA, and shopping"
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the Region lists it under transitional housing ("structure, supervision, support, and life skills to help people go from homelessness to permanent housing") and its programme list implies a clinical population ("Medication symptoms management program twice monthly") but no disability eligibility is quoted
+AGES: not published
+COST: not published
+ROUTE: "The programs are clients residing at Genesis Lodge… There are no drop-ins currently available."
+URLS: https://peelregion.ca/housing-social-support/homeless-support/transitional-housing — LOADED-OK
+CONTACT: not published on the Region's page
+CURRENCY_EVIDENCE: current schedule published — Monday to Saturday 10 a.m. to 4 p.m.; "no drop-ins currently available" is a dated operational statement
+FINDER_CONFIDENCE: low-medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A residents-only programme with a medication-symptoms-management stream is very likely in population, but that is inference from a programme title — exactly what the six-test bar forbids. Needs eligibility prose.
+SOURCE_SECTION: 00_orchestrator_browser.md §21b
+
+### 28. Peel Youth Village and Birch Place — youth transitional housing 16–24
+KIND: provider
+CATCHMENT: Region of Peel
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — "stable transitional housing and support services for youth between 16 and 24 years for a maximum of 18 months" (Peel Youth Village); "transitional housing for youth ages 16 to 24, with targeted services and support for a maximum of 18 months" (Birch Place). No disability criterion is stated for either.
+AGES: 16–24
+COST: not published
+ROUTE: "Find out how to apply" (Peel Youth Village)
+URLS: https://peelregion.ca/housing-social-support/homeless-support/transitional-housing — LOADED-OK
+CONTACT: not published on the Region's page
+CURRENCY_EVIDENCE: listed on the Region's current transitional-housing page
+FINDER_CONFIDENCE: low — age band and duration are clear; disability relevance is not established
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Directly overlaps the 18-transition cohort, which is one of this project's highest-value moments, so worth testing — but with no disability hook quoted these are routing knowledge unless one exists. Recorded rather than dropped.
+SOURCE_SECTION: 00_orchestrator_browser.md §21b
+
+### 29. Fem'aide — French-language crisis and support line serving Peel
+KIND: provider
+CATCHMENT: serves Peel Region; tagged "Full services in French" in the Peel French Language Services Directory
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a francophone crisis line for women experiencing violence; no disability eligibility read on this pass
+AGES: not read
+COST: not read
+ROUTE: not read
+URLS: https://peel-francais.cioc.ca/record/CDR0982 — listed in the enumeration (record page not opened)
+CONTACT: not read
+CURRENCY_EVIDENCE: present in the live 159-record enumeration of the Peel francophone directory, 2026-08-19
+FINDER_CONFIDENCE: low
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: The ONLY entity in the full 159-record francophone enumeration absent from every other file in the pool. In scope only if its own eligibility reaches our population — recorded as a candidate, not asserted as a row.
+SOURCE_SECTION: 00_orchestrator_browser.md §18b
+
+### 30. The francophone LANGUAGE TIER — every Peel disability agency offers only "some French"
+KIND: absence
+CATCHMENT: Region of Peel
+DISABILITY_HOOK: n/a — a service-depth finding about the agencies that serve our population
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: https://peel-francais.cioc.ca/bresults.asp?STerms=&SType=A&CMType=S&CMID=109 — LOADED-OK, 159 records, all listed, no cap · GHID 296 "Full services in French" = 66 · GHID 298 "Some French language services available" = 36
+CONTACT: n/a
+CURRENCY_EVIDENCE: counts read live 2026-08-19 from `window.cioc_results_count`
+FINDER_CONFIDENCE: high for the directory-stated fact; explicitly NOT a service-level claim
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Not one local disability-serving agency in Peel is tagged "Full services in French" — CMHA Peel Dufferin's six streams, EveryMind's six, both Community Livings, CDRCP/SNIP, Kids Pathways, Trillium Peel Behavioural and Ontario Health atHome are all "some French". "Full" holds the government income layer and the school system. So a francophone family can be served fully in French for their money and their child's schooling and only partially by every agency that delivers disability support. ⚠ The directory does not define the tier, so this ships as a directory-stated fact with a verification flag, never as a service-quality claim.
+SOURCE_SECTION: 00_orchestrator_browser.md §18a
