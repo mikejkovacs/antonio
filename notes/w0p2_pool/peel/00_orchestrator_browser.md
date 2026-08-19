@@ -1738,3 +1738,43 @@ fee-for-service clinical practice**, with the in-scope public bodies already car
 (ErinoakKids, PIRS, Trillium Peel Behavioural Services, DSO, Kerry's Place, AYSP, ICDSP). Two public
 bodies worth noting: **Region of Peel, Vision Health `CDR1727`** and **William Osler Women's and
 Children's Services `CDR0061`**.
+
+---
+
+## 25. ⚑ FOURTH SELF-CORRECTION — the critic REFUTED my Windrow finding, and the method claim was worse than the fact
+
+§3c called the **Windrow Removal Assistance Program** *"the highest-value single artefact of the
+browser pass"* — a benefit our population is eligible for that *"cannot be found by any amount of
+searching"*. **Both halves are wrong.** The critic found it with **one exact-phrase web search**.
+
+**What it actually is** (`centralwesthealthline.ca/displayService.aspx?id=220754`, Last Updated
+2025-12-02): *"All occupants of the residence must be **65+ years of age**"*, driveways on Town local
+urban roads only, a **pilot for 200 residences**, first-come first-served, and — decisively —
+**the resident pays $200 annually, non-refundable. It is a subsidised paid service, not a grant.**
+Dated council paper: Staff Report 2023-0630, meeting 2023-11-14, a **$60,000** pilot.
+
+**Three things change:**
+1. **The candidate flips PHONE → OUT-OF-SCOPE.** Seniors-only on every published leg, **no disability
+   route at all**, and a paid service rather than a benefit. **The phone-ledger line is closed as
+   answered-by-source, not asked.**
+2. **§3b's mutual-exclusion sentence reads the other way round.** I presented it as a choice facing an
+   ODSP applicant. It never was: an under-65 ODSP recipient cannot choose Windrow anyway, so the
+   exclusion only ever bound 65+ households picking between the two.
+3. **⚠ The method claim is the bigger error, and it generalises.** All four of my "cannot be found"
+   legs — the A–Z, the sitemap, the site search, the form wizard's DOM — were **SAME-HOST legs**.
+   I enumerated `caledon.ca` four ways and concluded the world did not contain the answer.
+   **The program was fully indexed on `centralwesthealthline.ca` the entire time, carrying the exact
+   eligibility prose I said did not exist.** Four legs on one host is one leg. **An absence claim
+   needs an OFF-HOST leg**, and mine had none.
+
+**And that is the same defect the critic's §3.1 names structurally: the sweep identified six indexes
+and swept four.** `centralwesthealthline.ca` and `mississaugahaltonhealthline.ca` were never swept —
+which is *itself* a consequence of the two-region split this dossier kept re-discovering (§12d, §18b):
+**Peel's services are indexed across two healthlines because Peel spans two Ontario Health regions.**
+I found that split three times and never drew the inference that it doubles the index layer.
+→ Both healthlines are now assigned to finder 09.
+
+**Four self-corrections now stand — §9, §17, §20, §25 — and I caught exactly one of them.** The
+others came from a finder, a sub-agent two levels down, and the adversarial critic. Recorded plainly
+because the pattern is the finding: **on this run the orchestrator's own browser passes were the most
+frequently corrected source in the pool**, and every correction arrived from a frame I did not have.

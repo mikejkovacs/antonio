@@ -116,6 +116,9 @@ ruled (§1.3), and two of the orchestrator's key reversals are RATIFIED with new
   itself. (Minor: the WebFetch summarizer expanded CDRCP wrongly as "Community Development and
   Resource Centre for Peel" — it is Child Development Resource Connection Peel; do not let that
   paraphrase leak into a row.)
+- *Mid-run note:* the orchestrator's §19 (committed while this run was in flight) read the same
+  page in a browser and reached the same verdict independently. Two independent live reads, same
+  answer — this cell is closed.
 
 ### 1.5 ✓ RATIFIED WITH A NEW LEG + THE GAP FILLED: the property-tax devolution reversal (§9) is RIGHT, and Mississauga's "unpublished" amount is recoverable
 
@@ -208,9 +211,42 @@ ruled (§1.3), and two of the orchestrator's key reversals are RATIFIED with new
   B's ground is partially covered by finder 06 (P210, P220–P226, P232); **A's is not: P165
   (residential care subsidy / domiciliary hostel) remains "NOT PUBLISHED, unsettled" — an open
   grid cell whose dedicated hunt evaporated.**
-- **What should change:** re-run gap-filler task 2 (or accept P165's PHONE with the cell marked
-  UNSETTLED, not absent), and record the interruption in the area's log — this is the third lost
+- **What should change:** record the interruption in the area's log — this is the third lost
   write this run, and the first that silently deleted a grid-cell hunt.
+- *Mid-run update:* the orchestrator's §21 (committed while this run was in flight) settled the
+  cell via Oliver House. My scrutiny of that settlement is §1.13 — the cell is genuinely closed,
+  and one of the two "defects" the orchestrator reported on the Region's page is not a defect.
+  The process finding stands unchanged: the gap-filler's output vanished and nothing in the
+  pipeline noticed.
+
+### 1.13 ⚖ SCRUTINY OF §21 (Oliver House, requested by the orchestrator mid-run): the cell settlement HOLDS — and the "two defects on the Region's page" are ONE defect
+
+- **The claim to test** (orchestrator §21): `residential_care_subsidy` settled via Oliver House;
+  and two defects on the Region's transitional-housing page — the application email
+  `oliverhousecorbett@gmail` lacks a top-level domain, and "both phones are 519 area codes"
+  (implying wrong numbers for a Peel facility).
+- **What I found** (`mississaugahaltonhealthline.ca/displayservice.aspx?id=60280` — LOADED-OK,
+  record **Last Updated February 25, 2026**; corroborated by the same record on
+  centralwesthealthline and `peel.cioc.ca/record/CAL1229`):
+  - Oliver House is at **18186 Heart Lake Rd, Caledon L7K 1Z6** — rural Caledon, NOT Brampton
+    (one search-result description says "downtown Brampton"; the address and the record's `CAL`
+    prefix say Caledon). **Northwest Caledon sits in the 519 area code — 519-927 is the
+    Caledon/Belfountain exchange.** The healthline states the numbers belong to Oliver House
+    itself. **The 519 phones are correct, not a defect.** Reporting them as a defect and
+    "fixing" them would break the row — this is exactly the corrections-of-corrections case the
+    brief warned about.
+  - The email defect is REAL but is only a truncation: the working address is
+    **oliverhousecorbett@gmail.com** (healthline, verbatim). The Region's page dropped the `.com`.
+  - Substance for the row, verbatim: eligibility "Men and women with mental health disorders who
+    require a supportive housing environment"; **rent-geared-to-income**; operator **SHIP**
+    (Community Homes for Opportunity) "in partnership with Region of Peel"; **two streams with
+    two routes** — CHO **47 beds** (apply via SHIP's website) and Housing With Supports **7 beds**
+    (application by email to the gmail address / fax 519-927-5677). HWS is the modern
+    domiciliary-hostel instrument, so the cell is PRESENT, not absent.
+  - Scope check: serious mental illness requiring "a supportive housing environment" with
+    "24-hour supportive care" meets the SMI-with-substantial-functional-impairment hook. In scope.
+  - Fragility worth carrying: a 54-bed facility whose only published HWS application route is a
+    **gmail address** is a findability/fragility fact in its own right (§3.6 pattern).
 
 ### 1.11 The school-board sub-agent's SEAC rosters were collected and then dropped — six named Peel-serving disability organisations never entered the register
 
@@ -363,6 +399,20 @@ missing programs; it is shipping directory-shaped rows without own-site verifica
 correction files (02 C2/C3, 04 C3, 06 C1) show every unverified class producing at least one error.
 Own-site pass before build, not after.
 
+### 3.6b Vocabulary-driven false absences are a WAVE-WIDE defect — the orchestrator asked for a view on §22, and the view is yes, and here is the protocol fix
+Three Peel cells read as absences purely because Peel does not use the grid's vocabulary
+(`residential_care_subsidy` → Peel says "transitional housing"/"Housing with Supports";
+`family_hub` → Peel says EarlyON; `camp_subsidy` → folded into ActiveAssist/recreation subsidy),
+and my Windrow find (§1.1) is the same defect inverted — the ORCHESTRATOR's vocabulary
+("windrow", correct) was absent from caledon.ca but present on an off-host index. **The grid cell
+names are one service manager's dialect, and every area speaks its own.** Protocol fix, concrete:
+a cell may be recorded as a verified absence only after (a) the CONCEPT has been queried in at
+least two vocabularies — the grid's term plus the area's own (harvest the area's dialect from its
+A–Z index and budget documents first), and (b) at least one OFF-HOST index (healthline or CIOC
+family) has been queried for the concept. Peel produced four measured instances in one area;
+Toronto/Halton/Hamilton absences recorded on single-vocabulary, same-host evidence should be
+re-screened against exactly this pattern before W0 closes.
+
 ### 3.6 Findability itself is Peel's landscape property — carry it
 Recurring shape across this area: the benefit exists and the road to it is broken (rebate row
 naming a body that takes no applications; ODSP discretionary page pointing at a retired screening
@@ -419,7 +469,12 @@ police, guardian, PCHS, Punjabi, deafblind, sexual, spina bifida, cerebral palsy
 MedicAlert, food bank, tax clinic, CVITP, FASworld, Fragile X, Abilities to Work, Sawubona, OPVIC,
 Windrow, 273/unaccounted, cioc_results_count).
 
-**Web searches run (7, all with "Ontario"):**
+*Register note: my §1 counts were computed against the 240-candidate register (11:00–15:37 build).
+The orchestrator rebuilt to 246 candidates (120 SHIP · 80 NO-ELIG) mid-run; the six additions are
+the orchestrator's own §19–§22 records, all of which §1.4, §1.10, §1.13 and §3.6b address
+directly, so no §1 finding is invalidated by the rebuild.*
+
+**Web searches run (8, all with "Ontario"):**
 1. `Peel Regional Police vulnerable persons registry autism Ontario` → HIT (peelpolice.ca + coverage)
 2. `Epilepsy South Central Ontario Peel Brampton Mississauga services catchment Ontario` → HIT
 3. `Caledon OPP vulnerable persons registry Ontario` → HIT (Town fire registry; **no OPP registry
@@ -431,13 +486,15 @@ Windrow, 273/unaccounted, cioc_results_count).
    stormwater auto-qualification)
 7. `"Windrow Removal Assistance" Caledon Ontario` → HIT (centralwesthealthline record + staff
    report + forms host)
+8. `"Oliver House" Peel Brampton Mississauga transitional housing residential care Ontario` → HIT
+   (SHIP/CHO records on both healthlines + CAL1229)
 No search came back empty; every one materially advanced a finding.
 
-**Pages loaded (WebFetch, 8):** infopeel.ca/respite (live registry — leg for §1.4) ·
+**Pages loaded (WebFetch, 9):** infopeel.ca/respite (live registry — leg for §1.4) ·
 peelpolice.ca VPR (verbatim eligibility) · caledon.ca VPR (verbatim) · epilepsysco.org + 
 /programs-services/ (catchment, programs, 2026 currency) · centralwesthealthline id=220754
 (Windrow verbatim eligibility) · caredove sid/14 (ADS 18+ floor, stale-record caution) ·
-marycentre.com (P075 verification).
+marycentre.com (P075 verification) · mississaugahaltonhealthline id=60280 (Oliver House, §1.13).
 
 **Other probes (Bash):** DNS `mississaugalegal.ca` (SERVFAIL) vs `mississaugalegalclinic.ca`
 (resolves) — corroborates 06 C1 · `bccl.ca` HTTP 200 (content untested) · curl of the Windrow PDF
@@ -451,10 +508,10 @@ search-negative only and is listed as a BROWSER/phone item, per the fetch-only r
 **Sub-agents:** NONE spawned (allowance was 2; direct checks were cheaper than context transfer
 on every item).
 
-**Tool-call count:** 41 total for this run (14 Bash · 6 Read · 1 ToolSearch · 8 WebFetch ·
-7 WebSearch · 2 Write, plus 3 pool-file greps bundled in Bash counts above).
+**Tool-call count:** 49 total for this run (14 Bash · 6 Read · 1 ToolSearch · 9 WebFetch ·
+8 WebSearch · 2 Write · 9 Edit/Write updates after the orchestrator's mid-run message).
 
-**I ran out of search: NO.** 7 of the per-agent-tree WebSearch budget used; ceiling not approached.
+**I ran out of search: NO.** 8 of the per-agent-tree WebSearch budget used; ceiling not approached.
 
 ---
 

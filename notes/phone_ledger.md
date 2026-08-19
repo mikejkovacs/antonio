@@ -28,7 +28,7 @@ make them; that is the point of the ledger.
 |---|---|---|---|---|---|---|
 | halton | prog_burlington_specialized_transit | support-person card issuance: who signs off, what proof | "Does the Handi-Van support-person card need a physician signature, and is there a form?" | *to fill* | 2026-08-12 | open |
 | halton | prog_milton_access_plus | same, for Milton access+ | as above | *to fill* | 2026-08-12 | open |
-| peel | (new) Windrow Removal Assistance Program — Town of Caledon | the entire program: does it exist as an open program, its eligibility, grant/service value, and whether an ODSP recipient under 65 qualifies | "Your Outdoor Maintenance Assistance Program application says it can't be combined with the Windrow Removal Assistance Program. What is the Windrow program, who is eligible, is it open, and what does it provide?" | 311 in Caledon / 905-584-2272 x. 7750 | 2026-08-19 | open |
+| peel | (new) Windrow Removal Assistance Program — Town of Caledon | the entire program: does it exist as an open program, its eligibility, grant/service value, and whether an ODSP recipient under 65 qualifies | "Your Outdoor Maintenance Assistance Program application says it can't be combined with the Windrow Removal Assistance Program. What is the Windrow program, who is eligible, is it open, and what does it provide?" | 311 in Caledon / 905-584-2272 x. 7750 | 2026-08-19 | **closed — answered by source, never asked**: the Peel critic found it on centralwesthealthline.ca (id=220754, upd. 2025-12-02). ALL occupants must be 65+; resident pays $200/yr non-refundable; a 200-residence pilot. NO disability route → OUT-OF-SCOPE. |
 | peel | prog_mississauga_property_tax_rebate *(not yet a row)* | the rebate AMOUNT — Mississauga publishes eligibility and deadline but no dollar figure, and Caledon (\$1,050) and Brampton (\$590) both publish theirs | "What is the dollar amount of the City of Mississauga low-income/disability property tax rebate for the 2026 tax year?" | 311 / 905-615-4311, tax@mississauga.ca | 2026-08-19 | open |
 | peel | prog_mississauga_outdoor_maintenance_subsidy *(not yet a row)* | the maximum subsidy amount per year — the page states the rules, the deadline and the payment date but never the cap | "What is the maximum Outdoor Maintenance Subsidy a person can claim for one year?" | 311 / 905-615-4311, tax@mississauga.ca | 2026-08-19 | open |
 | peel | prog_brampton_accessibility_support_discount *(not yet a row)* | whether the Accessibility Support Discount can be COMBINED with ActiveAssist — neither page says, and they share a mailbox | "Can a resident receive both ActiveAssist and the Accessibility Support Discount on the same membership?" | activeassist@brampton.ca | 2026-08-19 | open |
@@ -232,3 +232,65 @@ the program, and future areas should go straight to the phone rather than spendi
   decides what a caregiver is told about cost.
   SOURCE: https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/ (2026-08-19)
   STATUS: unresolved. Do not infer "free" from the sponsorship line.
+
+## york — W0P2 sweep, finder 05 (local news + council/staff reports), 2026-08-19
+
+- **area: york · York Region Housing Services / Access York · 1-877-464-9675 (TTY 711)**
+  QUESTION: **Does the York Region Home Repair Program still exist and still take applications?**
+  If yes: what are the CURRENT indexed figures — the maximum grant, the home-value cap (Regional
+  Official Plan affordable-ownership threshold + 5%) and the household income limit (40th
+  percentile) — and where does a homeowner apply?
+  WHY IT MATTERS: we carry `prog_york_home_repair_program` as a live $5,000 accessibility/critical-
+  repair GRANT, and **all four of its stored URLs point at `york.ca/support/housing/`, a page that
+  does not mention the program at all.** A family following our link gets nothing.
+  METHOD ALREADY TRIED (do not repeat): loaded `york.ca/support/housing/` and enumerated all 16
+  programs it names — no home-repair content; `curl -L` + browser UA on four candidate paths
+  (`/support/housing/home-repair`, `/support/housing/home-repair-and-accessibility`,
+  `/support/financial-assistance/home-repair`, `/homerepair`) — all **404**; Wayback CDX on
+  `york.ca/homerepair` — only two captures exist, both 2024-05-18, both already 404; the
+  `york.ca/support/financial-assistance` hub names Ontario Works, Homemakers Services, Recreation
+  Subsidies, Child Care Fee Subsidy and Rent and Utility Assistance, and **no** repair program.
+  NOTE FOR THE CALLER: Council **delegated authority to the Commissioner to adjust delivery and
+  eligibility "from time to time"** (Clause 1, Report 2, adopted 2014-11-13), so later changes
+  leave **no council-report trail**. Documents cannot settle this; only the phone can.
+  SOURCE: https://www.york.ca/support/housing/ (2026-08-19) · https://www.york.ca/media/67956/download
+  STATUS: unresolved. **Do not hedge the row** — either confirm the program and repoint the URLs,
+  or record it as ended. Never write "may be available".
+
+- **area: york · York Region Transit / Access York · 1-877-464-9675 ext. 75581 (Mon–Fri 8:30–4:30)**
+  QUESTION: **The Transit Assistance Program (TAP) page says "The program will run until December 31,
+  2026." Is it being extended into 2027, and has Regional Council decided?** Second question: the
+  page says applicants "must not currently receive transit assistance through Ontario Works or the
+  Ontario Disability Support Program" — **does an ODSP recipient whose ODSP does NOT include a
+  transit benefit qualify for TAP?**
+  WHY IT MATTERS: both halves change the answer we give an ODSP family in York. The sunset is four
+  months out; the exclusion clause is the difference between routing a family to TAP and routing
+  them to their ODSP caseworker.
+  SOURCE: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx (2026-08-19)
+  STATUS: unresolved. Carry the published end date verbatim; do not assert an extension.
+
+- **area: york · Town of Newmarket · 905-895-5193 · info@newmarket.ca**
+  QUESTION: **Will the Residential Windrow Opening Pilot Program run in winter 2026/27, and does the
+  September application window still apply?** Staff published an information report on 2026-05-15
+  saying they hope to run it another year before a fuller report to council in 2027, but the news
+  coverage states **no definitive council approval**.
+  WHY IT MATTERS: the application window is **September 1–30** — it opens within days of this ledger
+  entry, and the program is capped at 100 households first-come-first-served. A family told "apply
+  in September" when the pilot was not renewed is harmed; a family not told is harmed more.
+  SOURCE: https://www.heynewmarket.ca/windrows (page updated 2026-01-05) ·
+  https://www.newmarkettoday.ca/local-news/newmarket-may-pilot-windrow-clearing-for-another-winter-12305104
+  STATUS: unresolved — time-critical.
+
+- **area: york · York Region Access York (denture authorizations) · 1-877-464-9675**
+  QUESTION: beyond the **Ontario Works Adult Dental Program** (confirmed, and it expressly extends
+  denture assistance to ODSP clients), **what else is on York Region's discretionary health benefits
+  menu — vision/eyeglasses, prosthetics, hearing aids, medical transportation, funeral and burial —
+  and what are the current dollar limits?**
+  WHY IT MATTERS: `discretionary_health_benefits` is a coverage-checklist cell. The dental half is now
+  settled from the Region's own page; **the rest of the menu is not published on any York Region page
+  I could find**, only in generic province-wide legal-clinic summaries, which are not a York source.
+  METHOD ALREADY TRIED: `york.ca/support/financial-assistance` and `york.ca/support/ontario-works`
+  both load and name no health-benefit menu; the eligibility prose that DOES exist sits on the
+  dental-PROFESSIONALS page, not a family-facing one.
+  SOURCE: https://www.york.ca/health/dental/information-dental-and-other-health-professionals-and-educators (2026-08-19)
+  STATUS: unresolved for the non-dental items. Do not generalise from other regions' menus.

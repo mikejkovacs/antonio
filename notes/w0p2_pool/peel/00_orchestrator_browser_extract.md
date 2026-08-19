@@ -128,8 +128,8 @@ URLS: https://forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancia
 CONTACT: 311 / 905-584-2272 x. 7750
 CURRENCY_EVIDENCE: referenced as a live alternative in a currently-open application form
 FINDER_CONFIDENCE: medium — that it EXISTS is high (a municipality does not write a mutual-exclusion clause against a programme that does not exist); everything else is unknown
-SUGGESTED_DISPOSITION: PHONE
-RATIONALE: A benefit our population is eligible for that cannot be found by any amount of searching — only by reading the fine print of a different programme's application form. Absent from the A–Z, the sitemap, the snow-removal page and the accessibility Resource Centre; the Town's site search returns an empty shell. Phone-ledger line added.
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: ⚑ REFUTED BY THE CRITIC — see §25. Fully indexed on centralwesthealthline.ca (displayService.aspx?id=220754, upd. 2025-12-02): "All occupants of the residence must be 65+ years of age", a 200-residence pilot, and the RESIDENT PAYS $200 annually non-refundable — a subsidised paid service with NO disability route. Out of scope on age and on kind. My original rationale, retained so the error is legible: "A benefit our population is eligible for that cannot be found by any amount of searching — only by reading the fine print of a different programme's application form. Absent from the A–Z, the sitemap, the snow-removal page and the accessibility Resource Centre; the Town's site search returns an empty shell. Phone-ledger line added.
 SOURCE_SECTION: 00_orchestrator_browser.md §3c
 
 ### 9. Municipal accessible parking permit (Caledon) — VERIFIED ABSENCE, administered centrally
