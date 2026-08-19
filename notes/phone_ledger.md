@@ -189,3 +189,15 @@ the program, and future areas should go straight to the phone rather than spendi
 | york | York Region EIS / ICDS (new row) | The EIS intake email. `EISintake@york.ca` is widely cited and plausible, but **york.ca masks every email address as "@email"**, so it was never read off a rendered page | "What is the correct email address for Early Intervention Services intake, and can a parent email a referral directly or must it come by phone or fax?" | KIDS Line 1-888-703-KIDS (5437) · fax 905-762-2115 | 2026-08-19 | open |
 | york | `loc_ysan` (Entry to School depth) | **The exact list of Entry to School delivery partners for York.** ysanetwork.ca and a search synthesis returned partly different rosters, so the names must not be shipped from either | "Which agencies actually deliver Entry to School for children enrolling in York Region schools this intake cycle?" | CTN OAP intake 1-866-377-0286 ext. 200 · OAPintake@ctnsy.ca | 2026-08-19 | open |
 | york | Ontario Health atHome (new row, cell `oh_athome_branch`) | **Which office serves Woodbridge.** Ontario Health atHome's own OHT page places Woodbridge (in Vaughan, York Region) under the **Central West** OHT while the rest of York is Central-family — but the OHT map and the home-care office map are not proven identical, and the site's postal-code lookup is a JS widget with no scrapeable endpoint | "A family living in Woodbridge needs home care — is that served by your Central office (Newmarket/Markham) or by Central West in Brampton? Is any other part of York Region served from outside Central?" | 1-833-515-1234 | 2026-08-19 | open |
+
+## simcoe — W0P2 sweep (2026-08-19)
+- **area: simcoe · City of Barrie Inclusion Services · 705-739-4220 ext. 4773 · inclusion.services@barrie.ca**
+  QUESTION: the "Summer camp one-to-one support subsidy" is named in a bulleted list of what
+  Inclusion Services provides ("Financial help for one-to-one support at camp") and has no page,
+  no amount, no eligibility and no application route published anywhere on barrie.ca. Ask: what is
+  the subsidy worth, who qualifies, when do applications open, and is it separate from the
+  one-to-one support fee. Matters because one-to-one support otherwise costs extra, so this
+  subsidy is what makes camp reachable for a Barrie family.
+  SOURCE: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services (browser, .node__content, 2026-08-19)
+  STATUS: unresolved. **Never hedge a row on this — omit the subsidy or state only the quoted
+  sentence, do not write "may be available".**

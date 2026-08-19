@@ -100,3 +100,90 @@ Site is Drupal (not WordPress — `/wp-json/` 404s). `sitemap.xml` = 2,457 URLs,
 - Barrie's **Camp Access Program** is likewise pure-LICO with no disability hook, and was **closed for the 2026 season** at time of sweep: "Applications for the Camp Access Program are no longer being accepted for the 2026 summer camp season. Please check back in 2027."
 - URLS: https://www.barrie.ca/services-payments/permits-licences-applications/recaccess-program — LOADED-OK (see hunt record: this URL returned a TRANSIENT 404 on first curl and 200 on retry — it is live) · https://www.barrie.ca/services-payments/permits-licences-applications/camp-access-program — LOADED-OK
 - Leads named ON the recACCESS page for follow-up by other modalities: **YouthReach** (Simcoe County non-profit funding recreation access) · Simcoe County Child Care Fee Subsidy · Barrie Low-Income Household Water/Wastewater Relief.
+
+---
+
+## ORILLIA (separated city; single-tier; in the Simcoe service area)
+
+**STRUCTURAL FINDING — read this before any future Orillia sweep.** Orillia's corporate site (orillia.ca) has **NO recreation-programs section at all**. Recreation lives on a **separate domain, `orilliarec.ca`**, reachable only via a single "Recreation" link in the orillia.ca footer/nav. Both orillia.ca's XML sitemap (183 URLs) and its HTML `/sitemap/` page omit it. A fetch-only sweep of orillia.ca would have concluded Orillia has no recreation fee assistance, no inclusion support and no camp support — all three exist, on the other domain. Provenance: link extraction from `https://www.orillia.ca/explore-and-play/` raw HTML → `href="https://www.orilliarec.ca/"`.
+
+### OWLS — Orillia Wheelchair Limousine Service
+- **What it is:** Orillia's application-based, curb-to-curb specialized accessible transit service, operated under contract by TOK Transit.
+- **Who runs it:** City of Orillia, Transit Division (operator: TOK Transit) — municipal
+- **Catchment:** City of Orillia
+- **Disability hook:** "Residents can apply for this application-based, curb-to-curb service if they are **unable to use conventional public transit and need the assistance of a wheelchair-accessible vehicle**." Support-person test: "People who need assistance from a support person when travelling must demonstrate this need. People travelling with support person(s) need assistance with mobility, communication, accessibility, personal or medical care during trips."
+- **Ages:** no upper/lower bound stated; "Children under 13 travelling without an attendant must be met by an adult at their destination"
+- **Cost / value:** Single ride (adult and senior) $2.00 · 7-day unlimited pass $10.00 · 30-day unlimited pass $30.00 · Teen cOnnect pass FREE (ages 13–19). "Through the affordable transit initiative, **reduced fares are currently in place until March 31, 2027**." Support persons ride free. Companions pay conventional-transit fare.
+- **How to apply:** ridership application ("Apply for accessible transportation"); a support person is added via **"Section E: Support Person Application" of the ridership application**. Book by calling 705-327-0411, at least 24 hours ahead, up to one month in advance, first-come first-served.
+- **URLS:** https://www.orillia.ca/roads-and-environment/getting-around/transit/accessible-transportation/ — LOADED-OK (82,101 bytes) · https://www.orillia.ca/roads-and-environment/getting-around/transit/transit-schedule-and-fares/ — LOADED-OK (76,310 bytes)
+- **Contact:** booking 705-327-0411; City of Orillia Transit Division, Development Services and Engineering Department, 50 Andrew St. S., Orillia ON L3V 7T5; fax 705-329-2670; general 705-325-1311; service@orillia.ca — from the accessible-transportation page
+- **Currency evidence:** fare reduction dated to a live end-date of **March 31, 2027**; current operating hours published by day; named current contract operator (TOK Transit)
+- **Confidence:** high
+- **Modality + provenance:** orillia.ca sitemap.xml → transit subtree
+- **New?** YES — Antonio carries LINX PLUS+ (county) and SGB TransitPLUS but NOT Orillia's own city specialized service.
+- **Operational detail:** appeal of a service suspension goes in writing to the Transit Division (mail/in person/email/fax) — a real appeal route worth carrying. No-show/late-cancel: 4 in a 30-day period = 5-day suspension, further violations up to 90 days.
+
+### Orillia Transit — support person rides free (conventional + specialized)
+- **What it is:** A standing fare exemption: a support person accompanying an eligible rider travels free on both conventional Orillia Transit and OWLS.
+- **Who runs it:** City of Orillia, Transit Division — municipal
+- **Catchment:** City of Orillia transit system; "Support Persons apply to both conventional and specialized transportation services."
+- **Disability hook:** "Support persons ride free of charge. Riders who require a support person must show a need for assistance with mobility, communication, accessibility, or personal or medical care. A support person may be a personal support worker, volunteer, family member, or friend." And: "**Neither service can charge fares to support persons.**" Constraint: "A registered OWLS client cannot act as an attendant."
+- **Ages:** none stated
+- **Cost / value:** free for the support person
+- **How to apply:** complete "Section E: Support Person Application" of the transit ridership application
+- **URLS:** https://www.orillia.ca/roads-and-environment/getting-around/transit/transit-schedule-and-fares/ — LOADED-OK · https://www.orillia.ca/roads-and-environment/getting-around/transit/accessible-transportation/ — LOADED-OK
+- **Contact:** 705-325-1311; service@orillia.ca; Transit Division 50 Andrew St. S.
+- **Currency evidence:** on the current fare page carrying the affordable-transit-initiative end date of March 31, 2027
+- **Confidence:** high
+- **New?** YES — we carry the Barrie Transit Attendant Card and the Simcoe County LINX Support Person Card, but nothing for Orillia. This completes the third of the three transit systems in the service area.
+
+### Orillia Transit — free fare for CNIB cardholders
+- **Disability hook:** "Those with a valid CNIB card may ride Orillia Transit for free."
+- **Cost / value:** free (vs $2.00 single ride)
+- **How to apply:** present a valid CNIB card
+- **URLS:** https://www.orillia.ca/roads-and-environment/getting-around/transit/transit-schedule-and-fares/ — LOADED-OK
+- **Confidence:** high · **New?** YES
+- **Note:** Barrie Transit carries the identical provision. Both cities have a CNIB free fare; this looks like a standing pattern worth checking in the remaining towns with transit.
+
+### Orillia Day Camp Buddy Program
+- **What it is:** One-to-one support staff ("Buddies") assigned to children who need extra assistance to take part in City of Orillia day camps.
+- **Who runs it:** City of Orillia, Parks and Recreation Division — municipal
+- **Catchment:** City of Orillia day camps
+- **Disability hook:** "The Day Camp Buddy Program provides one-on-one support to children who may need extra assistance in our day camps, enabling and aiding them in the participation of our day camp program." Published benefit test — "A child may benefit from a Buddy if they: **Have physical, visual, hearing, developmental, or intellectual challenges** · Require extra support to participate in group activities · **Receive assistance at school or from a community agency** · Experience anxiety or social challenges in new environments · Need help staying engaged, following instructions, or managing emotions in a group setting · Have never attended a structured program and need extra guidance."
+- **Ages:** day-camp ages; standard supervision 1:10, Kiddie Camp 1:8
+- **Cost / value:** no separate Buddy fee published on the page (contrast Barrie, which charges for 1:1). Sponsorship tier states "**Every $400 given directly sponsors one child at camp**" — i.e. the Buddy capacity is donation-subsidised.
+- **How to apply:** complete the **Participant Intake Form**; staff follow up with confirmation. See the "Buddy Program Information Package."
+- **URLS:** https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/ — LOADED-OK (73,124 bytes) · https://www.orilliarec.ca/ — LOADED-OK · https://www.orilliarec.ca/sitemap.xml — LOADED-OK
+- **Contact:** camps@orillia.ca; 705-325-4386 (4FUN); Orillia Recreation Centre, 255 West Street South, Orillia ON L3V 5G9; recreation@orillia.ca — from the camps and rec-centre pages
+- **Currency evidence:** "Parent Handbook - Camp **2026**" linked and sign-off required on day one; live Participant Intake Form
+- **Confidence:** high
+- **Modality + provenance:** orilliarec.ca sitemap.xml → camps page. Would NOT have been found from orillia.ca.
+- **New?** YES
+- **Settles grid cells:** `adapted_inclusive_recreation` (Orillia) and the inclusion half of `camp_subsidy` (Orillia) — POSITIVE.
+
+### Orillia — External Support Persons attend any program or facility free
+- **What it is:** A standing City of Orillia recreation policy admitting a participant's own support person free to any program or facility.
+- **Who runs it:** City of Orillia, Parks and Recreation Division — municipal
+- **Catchment:** "any of our programs or facilities"
+- **Disability hook:** "Individuals may attend any of our programs or facilities with their own external support person or personal mediator that is arranged by the participant. The City of Orillia does not arrange external support workers. **The support person/facilitator will not be charged any additional fees.**"
+- **Ages:** none stated
+- **Cost / value:** free admission for the support person
+- **How to apply:** the **Mediator Support Form must be completed prior to the participant starting the program**; the support person must provide "A recent Police Record Check with Vulnerable Sector Screening (within 12 months of attending the program) if they are directly working with vulnerable populations other than the person they are there to support."
+- **URLS:** https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/ — LOADED-OK
+- **Contact:** 705-325-4386; recreation@orillia.ca
+- **Currency evidence:** published alongside the Camp 2026 handbook
+- **Confidence:** high · **New?** YES
+- **Note the asymmetry worth carrying:** the City will NOT arrange the support worker (unlike Barrie, which employs 1:1 staff for a fee). Orillia's free-admission policy only helps a family who already has a worker; the Buddy Program is the route for a family who does not.
+
+### Orillia Recreation Financial Assistance Program (income-tested — NO disability hook)
+- **What it is:** 70% discount on monthly FUN Pass memberships at the Orillia Recreation Centre for low-income residents, plus subsidised All-Access Day Passes for social service agencies.
+- **Catchment:** "Eligible Orillia residents"; resident rate = "individuals who pay property taxes to the City of Orillia"
+- **Disability hook:** **NO-ELIGIBILITY-PROSE** — "eligibility is based on Statistics Canada low-income thresholds", no disability stream, no ODSP route, no support-person clause. Generic low-income ⇒ routing knowledge, not a row, per the inclusion rule.
+- **Cost / value:** "Eligible Orillia residents receive a **70% discount on monthly FUN Pass Memberships**"; agencies may buy max 50 subsidised day passes per request with ≥14 business days between requests. Family FUN Pass $157.50 (resident, incl HST) / $236.30 non-resident.
+- **How to apply:** online, or printable application delivered/mailed to Orillia Recreation Centre, 255 West Street South. "Applications are accepted year-round, with one submission per household." If approved the remaining balance must be paid to activate, with monthly payments to maintain access.
+- **URLS:** https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/ — LOADED-OK (140,058 bytes)
+- **Currency evidence:** "Rates listed below are effective as of **May 1, 2026**"
+- **Confidence:** high (that it exists and has no disability hook)
+- **Modality + provenance:** **found inside a COLLAPSED ACCORDION** — the heading survived in the raw HTML as the concatenated string `SubsidizedFUNPassMembershipsforIndividualsandFamilies`, which is what surfaced it. Fetching rendered text alone would likely have missed it. This is the measured accordion trap, reproduced.
+- **Settles grid cell:** `recreation_fee_subsidy` (Orillia) — POSITIVE but income-only.
+- **New?** Not carried. Recommend routing-knowledge treatment, not a row, unless the orchestrator wants income-tested rec subsidies as rows generally.
