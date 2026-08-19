@@ -28,6 +28,7 @@ make them; that is the point of the ledger.
 |---|---|---|---|---|---|---|
 | halton | prog_burlington_specialized_transit | support-person card issuance: who signs off, what proof | "Does the Handi-Van support-person card need a physician signature, and is there a form?" | *to fill* | 2026-08-12 | open |
 | halton | prog_milton_access_plus | same, for Milton access+ | as above | *to fill* | 2026-08-12 | open |
+| peel | (new) Windrow Removal Assistance Program — Town of Caledon | the entire program: does it exist as an open program, its eligibility, grant/service value, and whether an ODSP recipient under 65 qualifies | "Your Outdoor Maintenance Assistance Program application says it can't be combined with the Windrow Removal Assistance Program. What is the Windrow program, who is eligible, is it open, and what does it provide?" | 311 in Caledon / 905-584-2272 x. 7750 | 2026-08-19 | open |
 
 | halton | prog_halton_harp *(not yet a row)* | Is the Halton Accessibility Repair Program accepting applications in 2026-27, and on what terms? | "Is HARP still open? Grant $5,000 + forgivable loan $10,000 — are those still the amounts, and what are the current income and property-value caps?" | 311 / 905-825-6000, ask Housing Services | 2026-08-12 | open |
 | halton | *(geography — no row yet)* | Which agency delivers the Adult Protective Service Worker program in Halton? | "Do you have an APSW for Halton, or is it delivered under another title such as service coordinator?" | DSO Central West 1-888-941-1121 | 2026-08-12 | open |
