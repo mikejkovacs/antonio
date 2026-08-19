@@ -87,6 +87,16 @@ Led with **provincial ministry designation tables on ontario.ca** and with **str
 - **Fedcap's 2026 currency** as EO SSM — the designation source is dated 2020.
 - Disability relevance of three CYMH core providers (Alternatives for Youth, Good Shepherd Youth Services, CSCHN) — their eligibility prose is addiction / homelessness / language, NOT disability. Flagged, not resolved.
 
+## METHOD WIN INHERITED FROM SUB-AGENT A — the ADP registries are machine-readable open data
+The Ontario open-data catalogue (data.ontario.ca CKAN API) publishes the **ADP vendor/authorizer registries as dated CSVs, all refreshed 2026-03-25**, filenames carrying the month (`*_march_2026.csv`). Schema: `Vendor, Device, Address, City, Postal Code, Telephone, E-mail`. This is the authoritative, downloadable answer to "who is the ADP delivery agent in Hamilton" — **no search required, and it is a whole-file ENUMERATION rather than a capped keyword query.**
+- `https://data.ontario.ca/api/3/action/package_search?q=assistive+devices&rows=20` → 12 datasets, LOADED-OK
+- `https://data.ontario.ca/api/3/action/package_show?id=<dataset-id>` → resource download URLs, LOADED-OK
+Hamilton row counts after filtering City ∈ the post-2001-amalgamation set {Hamilton, Dundas, Ancaster, Stoney Creek, Flamborough, Glanbrook, Waterdown, Binbrook, Mount Hope, Carlisle, Freelton, Lynden, Copetown, Greensville, Troy, Hannon}: mobility 53 · hearing aids 45 · hearing implants **0** · telecommunication devices 2 · respiratory 49 · home oxygen 5 · communication aids 2 · visual aids 5.
+**RECOMMENDATION TO THE ORCHESTRATOR:** these 12 datasets should become standing `layer1-refresh` sources. They are versioned by month in the filename, so drift is detectable simply by re-running `package_show`.
+
+## LIVE CORRECTION FOUND (not just an addition)
+`loc_oh_athome_hnhb` in Layer 1 carries **1-866-790-4642** as the phone number. On the current Ontario Health atHome site that number is the **patient relations** line (`patientrelations@ontariohealthathome.ca` / 1-866-790-4642 ext. 3883). The intake number is **1-833-515-1234** — "To contact Ontario Health atHome, seven (7) days a week, 365 days a year call 1-833-515-1234. This service will automatically direct your call to the nearest office from your calling location." A caregiver given the carried number reaches complaints, not care.
+
 ## SUB-AGENTS DECLARED
 - **Sub-agent A (opus)** — ADP authorizers and vendors by device category; Home Oxygen and respiratory; Ontario Health atHome HNHB Hamilton office; School Health Professional Services; CNIB/Canadian Hearing Services/Deaf-serving bodies. Output: `/Users/michaelkovacs/Developer/Antonio/notes/w0p2_pool/hamilton/04_sub_adp_sensory.md`.
 - **Sub-agent B — NOT SPAWNED.** Two attempts were refused by the harness with "Concurrent subagent limit reached. You can run 20 subagents at once." (the sweep's other finders held the slots). **Its entire brief was executed by me directly**: EO SSM, OSP, CYMH Lead Agency, COAST, APSW, Homes for Special Care are all covered above. No coverage was lost; only parallelism.

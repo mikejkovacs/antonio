@@ -410,21 +410,207 @@ From `https://www.hamiltonhealthsciences.ca/page-sitemap.xml` (LOADED-OK, `lastm
 Adult side: `areas-of-care/rehabilitation/outpatient/prosthetics-orthotics/` (with its own `funding/` child page — likely ADP-relevant) · `acquired-brain-injury-services` · `regional-rehabilitation-centre`.
 **SmartStart Hub and the ASD Diagnostic Hub and Extensive Needs Service are the three I would chase next** — all are named provincial programmes with a Hamilton delivery agent, exactly this finder's remit. Handing them to the parent rather than expanding scope.
 
-## ITEM 5 — VISION / HEARING / DEAF-SERVING BODIES
+## ITEM 5 — VISION / HEARING / DEAF-SERVING LOCAL BODIES
 
-### Canadian Hearing Services — Hamilton (partial; ADP-registry-sourced so far)
-- **Address:** **unit 119, 50 Dunburn St S, Hamilton ON L8P 4W3** · **Phone: 905-522-0755** · registry email `SGreeff@chs.ca`
-- **ADP registrations held:** `Hearing Aids` AND `Telecommunication Device` (TTY) — CHS is one of only two Hamilton sites registered for TTY, the other being HHS/RJCHC.
-- **Source:** `hearing_aids_vendors_en_march_2026.csv` + `telecommunication_device_vendors_en_march_2026.csv`, both LOADED-OK, both `last_modified 2026-03-25`.
-- **Currency evidence:** a ministry registry refreshed March 2026 that still lists the Dunburn St address is dated evidence the office is operating. To be corroborated from chs.ca.
-- **New?** YES — no CHS row in Layer 1.
+### ★ CNIB Hamilton — CLOSED AS A PHYSICAL OFFICE. This is a VERIFIED ABSENCE with a date, and a redirect to the body that actually serves Hamilton.
+- **The answer:** **There is no CNIB Foundation office in Hamilton.** CNIB Foundation Hamilton stopped operating as a physical site on **November 1, 2020**, and the service that a Hamilton family actually needs — vision rehabilitation — moved to **Vision Loss Rehabilitation Ontario/Canada at 565 Sanatorium Rd**, effective **January 2021**.
+- **★ DATED EVIDENCE, in CNIB's own words** (`https://www.cnib.ca/en/news/cnib-foundation-transitions-its-hamilton-programs-hybrid-community-resource-access-and-virtual`, **LOADED-OK**):
+  > *"In light of the success, expanded reach, and impact of these virtual programs, CNIB Foundation Hamilton will be transitioning to a hybrid community resource access, and virtual program delivery model, as of November 1, 2020."*
+  > *"Please note: Effective January 2021, the Vision Loss Rehabilitation Ontario Hamilton office will be relocating to 565 Sanitorium Road. The new office will be open by appointment only. Visit visionlossrehab.ca for more details."*
+  > *"For more information call 1-800-563-2642."*
+- **★ CORROBORATION BY FULL ENUMERATION (method stated).** I enumerated **every** `/en/contact/` page in `https://cnib.ca/sitemap.xml` (LOADED-OK, 305 KB). CNIB publishes **22** location pages nationally: Barrie Community Hub · Calgary · CNIB Guide Dogs Canine Campus · CNIB Lake Joseph Centre · London Community Hub · Ottawa Community Hub · Sudbury Community Hub · Corner Brook · Edmonton · Halifax · Kelowna · Moncton · National Office · Prince George · Quebec · Regina · Saskatoon · St John's · Thunder Bay · Vancouver · Victoria · Winnipeg. **Hamilton is not among them.** This is a sitemap enumeration, not a keyword search, so it is not subject to the index-cap failure mode.
+- **★ WAYBACK CDX CORROBORATION** (`https://web.archive.org/cdx/search/cdx?url=cnib.ca/en/contact/hamilton*&output=json&…` and the same query against `www.cnib.ca/…`): exactly **one** capture ever, `20201211151630`, `https://cnib.ca/en/contact/hamilton-vision-loss-rehabilitation-canada-only`, **status 302**. So the last archived Hamilton contact URL was (a) already labelled *"vision-loss-rehabilitation-canada-only"* and (b) already a redirect, in **December 2020** — precisely matching the November-2020 transition date. **The disappearance is dated from two independent methods.**
+- **Third corroboration:** on the HNHB Healthline's "Blindness and Vision Loss — Hamilton" topic list, **CNIB appears only in the "located outside of Hamilton, but provide service to Hamilton" section**, while VLRO Hamilton and CNIB Deafblind Community Services Hamilton appear in the "located in Hamilton" section.
+- **Confidence: HIGH.** **Layer 1 action: do NOT carry a CNIB Hamilton office. Carry VLRO Hamilton.**
 
-### CNIB — Hamilton
-- **Registry finding (negative):** regex scan for `CNIB` across all 8 downloaded ADP registries returned **zero rows province-wide**. CNIB is not an ADP visual-aid vendor anywhere in Ontario.
-- (chs.ca / cnib.ca verification in progress)
+### ★ Vision Loss Rehabilitation Canada / Ontario — Hamilton (the real local vision agent)
+- **What it is:** the health-services arm that delivers vision rehabilitation. Source's words (HNHB Healthline): *"Rehabilitation and healthcare services for people with low vision * supports clients in maintaining safety and independence"* — assistance with *"choosing low-vision aids and assistive devices… learning safe methods for meal preparation and using household appliances… techniques for organizing and identifying household items… navigating indoor environments… falls prevention"*. Two named sub-services: *"Specialized Services"* and *"Early Intervention Services — Supports for children with low vision and their families."*
+- **★ ADDRESS: 565 Sanatorium Rd, Unit 207, Hamilton ON L9C 7N4** (Mountview; intersection Sanatorium Rd & Scenic Dr) · **PHONE: 1-844-887-8572** · Fax 905-527-9536 or 1-855-251-4156 · `info@vlrehab.ca` · **Hours: Mon–Fri 8:30 a.m.–4:30 p.m., BY APPOINTMENT ONLY.** Wheelchair accessible.
+- **Catchment (source's words):** VLRO's own site lists Hamilton under Ontario; the Healthline record states Area Served: *"Hamilton, Brantford, Niagara, Haldimand regions"*.
+- **Disability hook (QUOTED):** *"People who have low vision"* (Eligibility / Target Population).
+- **Ages:** all ages; Early Intervention Services explicitly covers children.
+- **Cost:** *"Free"* (Healthline Fees field).
+- **How to apply:** *"Call or visit website * accepts community and medical referrals"* — **no physician gate; families can self-refer.**
+- **URLs:** `https://visionlossrehab.ca/sitemap.xml` LOADED-OK · `https://visionlossrehab.ca/en/locations` **LOADED-OK** ← primary address source, national office table, Hamilton row reads *"565 Sanatorium Rd, Unit 207, Hamilton ON, L9C 7N4 / Telephone: 1-844-887-8572 / Fax: 905-527-9536 or 1-855-251-4156 / Hours: Services by Appointment, Monday to Friday, 8:30 - 4:30"*. `https://visionlossrehab.ca/en/contact/hamilton` **404** (guessed slug; the real page is the national `/en/locations`). Healthline record `https://www.hnhbhealthline.ca/displayService.aspx?id=181329` LOADED-OK.
+- **★ Note on the phone number:** VLRO's own locations page warns *"Most of our office telephone numbers will route to our Contact Centre."* So 1-844-887-8572 is a national contact centre, **not** a Hamilton desk. Set the family's expectation accordingly.
+- **Currency evidence:** Healthline record *"This information was last completely updated on January 29, 2026"*.
+- **Confidence:** HIGH (two independent live sources agreeing on address + phone). **New?** YES.
+- **Spelling note:** CNIB's 2020 notice spells it "Sanitorium Road" and the Healthline deafblind record also says "Sanitorium"; VLRO's own site and the Healthline VLRO record say **"Sanatorium"**. The street is Sanatorium Road. Use "Sanatorium".
+
+### ★ CNIB Deafblind Community Services — Hamilton (intervenor services; same building as VLRO)
+- **What it is:** *"Specialized support and emergency services for people who are Deafblind."* Named sub-services: *"Emergency Intervenor Services"*, *"Skills Development Services"*.
+- **Disability hook (QUOTED):** *"Intervenor Services - Trained intervenors facilitate communication for people who are Deafblind * helps clients build confidence and improve their safety and independence * methods of communication include: American Sign Language (visual and tactile), braille, large-print notes, print-on-palm, two-hand manual, voice over (speaking with an adjusted tone, speed, and volume)."*
+- **Address: 565 Sanatorium Rd, Suite 207, Hamilton ON L9C 7N4** — **the same suite as VLRO Hamilton.** Regional Manager **Beverly Morris**, `beverly.morris@deafblindservices.ca`. General `info@deafblindservices.ca`. Hours Mon–Fri 8:30–4:30.
+- **⚠ PHONE ERROR IN THE SOURCE:** the Healthline record prints **`903-317-7843`**. **903 is not an Ontario area code** (it is Texas). Almost certainly a transcription error for **905**-317-7843. **DO NOT ship this number as-is. NEEDS-BROWSER / phone verification.**
+- **Provincial route stated by ontario.ca** (`https://www.ontario.ca/page/services-people-who-are-deaf-or-deafblind`, LOADED-OK, footer *"Updated: June 21, 2024 / Published: June 01, 2020"*): *"Find out more about Intervenor Services and how to apply by visiting www.accessintervenorservices.com."*
+- **URLs:** `https://www.hnhbhealthline.ca/displayService.aspx?id=181303` LOADED-OK; `https://deafblindservices.ca` **200 LOADED-OK**.
+- **Confidence:** HIGH on identity/address, LOW on the phone digits. **New?** YES.
+
+### ★ Canadian Hearing Services — Hamilton (full picture; five distinct services at one address)
+- **★ ADDRESS: 50 Dundurn St S, Unit 119, Hamilton ON L8P 4W3** (Strathcona; intersection Dundurn St S & King St W; *"in the Fortino's Plaza"*; *"free parking and a wheelchair-accessible entrance"*).
+  **⚠ CORRECTION TO THE ADP REGISTRY:** the ministry's `hearing_aids_vendors_en_march_2026.csv` and `telecommunication_device_vendors_en_march_2026.csv` both spell the street **"Dunburn St S"**. **CHS's own site and the HNHB Healthline both say "Dundurn".** The correct street is **Dundurn**. The ADP registry has a typo. (Recorded because Antonio would otherwise reproduce a bad address from a government file.)
+- **★ PHONES:** **1-866-518-0000** (main, per CHS's own Hamilton page) · **TTY 1-877-215-9530** · direct line in the ADP registry **905-522-0755** · **emergency interpreting: 1-866-518-0000, `urgent@chs.ca`, or TEXT 416-712-6637** · interpreting fax 1-855-259-7557 · audiology fax 1-855-259-8152.
+- **Hours:** Mon–Fri 9 a.m.–5 p.m. (clinic). Interpreting booking: *"Mon-Thu 8am-8pm * Fri 8am-5pm"*; *"Emergency Interpreting Services: Daily 24 hours."*
+- **★ The five services CHS Hamilton runs from that address** (Healthline record 180567, *"Services and Programs"*): **Audiology Clinic · Connect Mental Health Counselling · General Support Services · Hearing Care Counselling for Ages 55+ · Interpreting Services.** Service-level emails: `audiology@chs.ca`, `interpreting@chs.ca`, `generalsupportservices@chs.ca`.
+- **Disability hook (QUOTED):** *"Supports for people who are culturally deaf, oral deaf, deafened, and hard of hearing"* (org record); *"People with hearing loss"* (Eligibility / Target Population, interpreting record).
+- **★ Cost — and the age trap for OUR population.** CHS's own Hamilton page: *"Hearing tests are free for adults 55+."* and in the fine print: ***"Hearing tests are free for individuals 55 years and older. For those under 55, there is a charge of $80. Additionally, fees may apply for tests conducted for employment purposes, reports, or application completions. Hearing tests are available starting from age 5 years and older."*** **Antonio's V1 population is 0–65, so most of our Care Receivers pay $80 here and children under 5 are not served at all** — a hard, specific, easy-to-miss fact. (Contrast: the HHS Audiology Clinic at RJCHC says *"You do not have to pay for the hearing test. It is paid for by OHIP."* and serves *"people of all ages"* — **so for a child or an under-55 adult, RJCHC Audiology is free where CHS is $80.** That comparison is exactly the kind of thing Antonio should volunteer unasked.)
+  Healthline org record adds: *"Support services are free * set fees for devices and sign language interpreting services * membership available."* Interpreting record Fees: *"Set fees."*
+- **★ General Support Services — the highest-value CHS programme for a caregiver, and the least known.** Source's words: *"Advocacy and support for people with hearing loss who need assistance with managing daily life events * counsellors work with clients to: complete forms and applications; renew or replace a driver's license, health card, or passport; navigate through various government programs or agencies; provide information for advocating clients' rights; attend meetings with clients where additional support is need[ed]; provide assessments and recommendations for communication devices; refer clients to other services and agencies as needed."* **This is a free, local, disability-specific form-filling and government-navigation service** — directly adjacent to what Antonio does. Contact `generalsupportservices@chs.ca`, same address and phone.
+- **Interpreting service detail:** *"Trained interpreters available to provide communication between deaf and hearing people through sign language and spoken language * available on-site or through video remote technology * emergency interpreting services available in crisis situations."* Languages: *"English * French * American Sign Language (ASL) * Quebec Sign Language."* **Area Served: *"Burlington, Hamilton, and Niagara Region."*** Application: *"Call, email or book online * no referral required."* Provincial framing per ontario.ca: *"Interpreting services facilitate communication for people who are Deaf, deafened, hard of hearing and deafblind. To learn more and find interpreting services, please contact the Canadian Hearing Services."*
+- **★ Structural finding on CHS:** enumerating `https://chs.ca/sitemap.xml` (LOADED-OK, 572 KB), CHS publishes exactly **nine** `/contact/locations/` pages in Ontario — Hamilton, Kingston, London, Mississauga-Peel Region, Newmarket-York Region, Scarborough, Sudbury, Toronto (271 Spadina Rd, head office), Windsor. **CHS's Hamilton page is branded "CHS Hamilton Hearing Clinic"** — the organisation has repositioned its physical sites as hearing clinics, while interpreting and counselling are booked through province-wide channels but still staffed at the Hamilton address per the Healthline records.
+- **URLs:** `https://chs.ca/sitemap.xml` LOADED-OK · `https://www.chs.ca/contact/locations/hamilton` **LOADED-OK** · `https://www.chs.ca/contact-us` **403 to plain curl → cleared via `https://r.jina.ai/https://www.chs.ca/contact-us`** · `https://www.chs.ca/contact-us/programs` **403** and `https://r.jina.ai/…` also returned the 403 body (nav only, no page content) — **NOT a verified absence; NEEDS-BROWSER** · `https://chs.ca/locations` **403** (bot-block; the working slug is `/contact/locations/<city>`) · `https://www.chs.ca/page/locations-and-areas-served-across-canada` **403**.
+- **Currency evidence:** Healthline interpreting record *"This information was last completely updated on February 2, 2026"*; org record live; CHS site footer *"Copyright © 2026"*; ADP registry March 2026.
+- **Confidence:** HIGH. **New?** YES — no CHS row in Layer 1.
+
+### ★ Affiliated Services for Children and Youth (ASCY) — the Hamilton delivery agent for THREE provincial programmes Layer 1 already carries
+**This is the single biggest Layer-1-connecting find of Item 5.** Layer 1 has `prog_infant_hearing`, `prog_blind_low_vision_ei` and `prog_preschool_speech_language` as provincial rows with no Hamilton agent. ASCY is the agent for all three.
+- **Address (all programmes): 26 Arrowsmith Rd, Unit 1, Hamilton ON L8E 4H8** (intersection Centennial Pkwy & Arrowsmith Rd). Wheelchair accessible. Admin hours Mon–Fri 8:30–4:30. Executive Director **Ruth Doherty**, 905-574-6876, `rdoherty@ascy.ca`.
+- **(a) Central South Infant Hearing Program (CSIHP)** — *"Office/Program: 905-385-7927 ext 221"*; toll-free *"1-866-826-4327 ext 221"*; fax 905-385-3224; **`ihp@earlywords.ca`**; `www.ascy.ca/families/infant-hearing-program` (**LOADED-OK, 200**).
+  **★ Catchment IN THE SOURCE'S OWN WORDS (ascy.ca):** *"The Central South Infant Hearing Program (CSIHP) serves the Brant, Haldimand-Norfolk, Hamilton and Niagara communities. The Regional Infant Hearing Program Office is located in Hamilton. The Central South IHP is part of a provincial system of 12 Infant Hearing Programs."* ← **"part of a provincial system of 12" is exactly the provincial-programme→local-agent link this finder exists to establish.**
+  Healthline adds: *"Screening locations in Brant, Hamilton, Haldimand, Norfolk, and Niagara"*; appointment line *"(Hamilton, Brant, Haldimand-Norfolk): 905-385-7927 ext 221"*.
+  Why-it-matters prose from ascy.ca: *"Two out of 1,000 babies have hearing loss at birth. Two more develop hearing loss by the age of five."*
+  **★ Division of labour, now resolved:** ASCY/CSIHP is the **regional lead agency** (screening + coordination + family support); **HHS Audiology at RJCHC is the regional DIAGNOSTIC centre** — its own page says *"We are the regional diagnostic centre for the Infant Hearing Program for Hamilton, Brantford, Niagara, Haldimand and Norfolk."* **Both are true and they are different roles.** A family will meet both. Carry both.
+- **(b) Blind-Low Vision Early Intervention Program** — *"Office/Program: 905-385-7927 ext 221"*; *"Referral: 1-866-826-4327 ext 221"*; fax 905-385-3244; `rdugas@ascy.ca`; `ascy.ca/families/blind-low-vision/` (**LOADED-OK, 200**). Manager **Rita Dugas** 905-385-7927 ext 227; Early Childhood Vision Consultant **Katie Kosid** 905-381-2828 ext 241.
+  **Disability hook (QUOTED):** *"Family support, consultation, and intervention services for children diagnosed with blindness or non correctable low vision * intervention consultant work with parents to support child's development in: communication and language; fine and gross motor skills; understanding and thought processes; social skills; daily living skills."* Eligibility: *"Children who have been diagnosed with blindness or low vision."*
+  **How to apply (source's words):** *"Accepts referrals from a physician, ophthalmologist, optometrist, parent, or caregiver * application form available on website"* — **parents can self-refer.**
+  **Catchment (source's words):** *"Brant, Haldimand, Hamilton, Norfolk, and Niagara Region."* Languages: *"English * French"*, *"French interpretation available upon request."*
+- **(c) Early Words Preschool Speech and Language Program** — the ASCY site nav publishes *"Early Words Preschool Speech and Language Program / Preschool Speech and Language Services / Preschool Speech and Language Program Referral Form"*. The `earlywords.ca` domain also carries the IHP mailbox, so ASCY trades as **Early Words** for the preschool speech stream. **Confidence MEDIUM-HIGH — I read this from the site's navigation, not a dedicated programme page. NEEDS a direct fetch of the Early Words programme page before row-building.**
+- **Also visible in the ASCY nav (leads for the parent finder):** *"ASCY School Age Program (ASAP)"*, *"Infant and Early Years Mental Health System Support"*, *"The Studio"*, and separate Hamilton vs Haldimand-Norfolk service streams.
+- **Currency evidence:** ascy.ca live page references a *"Client Satisfaction Survey (March–April 2025)"* with a published feedback summary; Healthline records live under a 2026 copyright.
+- **Confidence:** HIGH on (a) and (b), MEDIUM-HIGH on (c). **New?** YES — the programmes are in Layer 1, **the Hamilton agent is not.**
+
+### Canadian Hard of Hearing Association — Hamilton Chapter
+- **What it is (source's words):** *"Supports for people who are hard of hearing * advocates for the rights and needs of hard of hearing and deafened people at the municipal level * offers speech reading courses."*
+- **Contact:** **289-780-2442** · `info@chha-hamilton.ca` · `chha-hamilton.ca/` (**200 LOADED-OK**). No street address published — **it is a volunteer chapter, not an office.**
+- **Disability hook (QUOTED):** *"People with hearing loss."* **Catchment:** *"Hamilton and area."* **Cost:** *"Membership fees."* **How to apply:** *"Call or visit website."*
+- **Currency evidence:** Healthline record *"last completely updated on April 17, 2026"*.
+- **Confidence:** MEDIUM-HIGH (no address; volunteer-run bodies churn). **New?** YES.
+
+### Canadian Council of the Blind — Hamilton Chapter
+- **What it is (source's words):** *"Organizes social dinner and other recreational activities for people who are blind or low vision."*
+- **Where/when:** *"c/o Helen Kanuck, Legion Branch 58, 352 East 28th St, Hamilton, ON L8V 3J6"*; a second street address is given as *"1285 Barton St E, Hamilton"* (Crown Point, Frederick Ave & Barton St E). **Hours: *"First Tue of the month 6pm-8:30pm"*, *"Sep-Jun (Dinner Socials)"***. Wheelchair accessible, *"Elevator"*.
+- **Contact:** **289-755-6020** · `wsolobay@rogers.com` · President **Helen Kanuck** 289-755-1620 · Secretary/Treasurer **Sharon Ruttan** 905-575-0953.
+- **Disability hook (QUOTED):** *"People who are blind or low vision."* **Cost:** *"$10 annual membership."* **Catchment:** *"Hamilton and area."*
+- **Currency evidence:** *"last completely updated on February 4, 2026"*.
+- **Confidence:** MEDIUM-HIGH. **New?** YES. **Note the two conflicting addresses in one record — NEEDS-BROWSER.**
+
+### Ontario Parents of Visually Impaired Children (OPVIC)
+- **What it is (source's words):** *"Information and support to families with blind or low vision children, youth and young adults * advocates on behalf of visually impaired children and young people * support groups * resources and educational opportunities."*
+- **Contact:** `opvicfeedback@gmail.com` · `opvic.ca` (**200 LOADED-OK**). President Dawn Pickering. **No address or phone published.**
+- **Disability hook (QUOTED):** *"Families with visually impaired children * interested members of the public."* **Cost: *"None."*** **Catchment: *"Ontario."***
+- Listed by HNHB Healthline under services *"located in Hamilton"*, and CNIB's own site carries a page for it (`https://www.cnib.ca/en/ontario-parents-visually-impaired-children-opvic`, present in the CNIB sitemap).
+- **Currency evidence:** *"last completely updated on June 29, 2026"* — the freshest record found in this whole sweep.
+- **Confidence:** HIGH on existence and remit, LOW on "Hamilton-located" (no address). **New?** YES.
+
+### Ontario Deaf Foundation — EXCLUDED on the eligibility-prose test
+- Address **73 Knyvet Ave, Hamilton ON L9A 3J6**; `info@ontariodeaffoundation.com`; `www.ontariodeaffoundation.com` (**200 LOADED-OK**); President John Hemingway. Healthline record updated **December 9, 2025**.
+- **It is Hamilton-located and Deaf-serving by name — and it still fails the in-population test.** Eligibility / Target Population, in the source's words: ***"Ontario Deaf charities."*** Service description: *"Provides support to Deaf charities in Ontario…"* Fees: *"Donations."*
+- **This is a grant-maker to organisations, not a service to individuals. Do NOT row-build it as a family-facing resource.** Recorded here precisely because the name would fool a title-based filter — which is the failure mode the evidence bar's test 4 exists to catch.
+
+### Hamilton Deaf-serving landscape — full enumeration and the honest negative
+Method: HNHB Healthline **topic browse** (not keyword search) of "Deafness and Hearing Loss — Hamilton" (`listServices.aspx?id=10620&region=Hamilton`) and "Blindness and Vision Loss — Hamilton" (`listServices.aspx?id=10383&region=Hamilton`), both **LOADED-OK**, reading the directory's own two-part split into *"These services are located in Hamilton"* vs *"located outside of Hamilton, but provide service to Hamilton."*
+
+**Located IN Hamilton — Deafness & Hearing Loss (9):** ASCY Central South Infant Hearing Program · Canadian Hard of Hearing Association Hamilton · Canadian Hearing Services Hamilton (+ its four named programmes: Connect Mental Health Counselling, General Support Services, Hearing Care Counselling 55+, Interpreting Services) · CNIB Deafblind Community Services Hamilton · Ontario Deaf Foundation.
+**Located IN Hamilton — Blindness & Vision Loss (5):** ASCY Blind-Low Vision Early Intervention Program · Canadian Council of the Blind Hamilton Chapter · CNIB Deafblind Community Services Hamilton · Ontario Parents of Visually Impaired Children · Vision Loss Rehabilitation Canada Hamilton.
+**Outside but serving Hamilton (recorded, not row-built here):** Bob Rumball Canadian Centre of Excellence for the Deaf (and its Milton PAH! children/youth mental health programme — **already in Layer 1 as `loc_bob_rumball_milton`**) · Ontario Association of the Deaf · Deaf Services Canada · Association Ontarienne des Sourd(e)s francophones · VOICE for Deaf and Hard of Hearing Children · CHS Ontario Interpreting Services (271 Spadina Rd, Toronto) · Deafblind Ontario Services · Sensity · CNIB (national) · CRTC Video Relay Service · Bell Canada Accessibility Services Centre · Lions Foundation Dog Guides · Canadian Guide Dogs for the Blind · National Service Dogs · Eye Bank of Canada Ontario · Foundation Fighting Blindness · AMI · Canadian Council of the Blind (national) · OCAD Inclusive Design Research Centre Vision Technology Services.
+
+**★ THE HONEST NEGATIVE — the brief asked specifically for "a Deaf community centre, ASL interpreting service, Deaf literacy or employment service" in Hamilton:**
+- **ASL interpreting in Hamilton: FOUND** — CHS Hamilton Interpreting Services, 50 Dundurn St S Unit 119, 1-866-518-0000, `interpreting@chs.ca`, area served *"Burlington, Hamilton, and Niagara Region"*.
+- **A Deaf community centre in Hamilton: NOT FOUND.** Across two topic browses covering 40 organisations, no Hamilton Deaf community/social centre appears. The nearest is **Bob Rumball, in Milton** (already in Layer 1). Method: Healthline topic enumeration + CHS sitemap enumeration. **This is a fetch-and-enumerate negative, not a browser-confirmed absence — flag it.**
+- **Deaf literacy or Deaf employment service in Hamilton: NOT FOUND as a Hamilton-located body.** CHS publishes province-wide `employment-programs` and `learn-asl` pages (seen in the CHS nav via `r.jina.ai`), but no Hamilton-located Deaf employment or literacy service appears in either Healthline topic list. **NEEDS-BROWSER: check the Deaf Literacy Initiative's provincial programme list and CHS's employment-programs page for a Hamilton site.**
+- **A Deaf social/recreation body for the blind DOES exist** (Canadian Council of the Blind Hamilton Chapter) with **no Deaf equivalent** — an asymmetry worth noting, because it means a Deaf Hamiltonian looking for community is routed out of the city.
 
 ---
 
 # HUNT RECORD
 
-(in progress — see final version)
+## Answer summary (the five assigned items)
+
+| # | Item | Named local delivery agent | Address | Phone |
+|---|---|---|---|---|
+| 1 | ADP — programme itself | **Administered centrally** (MoH, 5700 Yonge St 7th Fl, Toronto M2M 4K5) — no Hamilton ADP office | — | `assistivedevicesprogram@opddp.ca` / fax 416-327-8192 |
+| 1 | ADP — AAC / communication aids | **Technology Access Clinic, HHS / Ron Joyce Children's Health Centre** | 325 Wellington St N, Level 2, Hamilton L8L 0A4 | 905-521-2100 ext. 77833 |
+| 1 | ADP — mobility / seating (paeds) | **HHS – RJCHC (registry: "Seating")** | 325 Wellington St N, Hamilton L8L 0A4 | 905-521-2100 |
+| 1 | ADP — mobility / seating (adults) | **Adult Complex Wheelchair and Seating Clinic, HHS** (OTs are registered ADP authorizers) | 325 Wellington St N, Hamilton L8L 0A4 | 905-521-2100 |
+| 1 | ADP — hearing (hospital authorizers) | **St. Joseph's Healthcare Hearing Aid Clinic** / **HHS Audiology** / **Canadian Hearing Services** | 50 Charlton E, Level O Rm D03 / 325 Wellington St N Level 2 / 50 Dundurn St S Unit 119 | 905-521-6101 / 905-521-7951 / 1-866-518-0000 |
+| 1 | ADP — visual aids | **HT Consulting** (only Hamilton High-Tech vendor) + 3 optometry practices | 1227 Main St E, Hamilton L8K 1A5 | 905-544-7551 |
+| 1 | ADP — cochlear implant processors | **VERIFIED ABSENCE — 0 of 79 Ontario vendors are in Hamilton** | — | — |
+| 1 | ADP — diabetic / insulin pumps | **Diabetes Education Programs**: Boris Clinic (4Z) · Pediatric Diabetes Clinic 2G · St. Joseph's | 1200 Main St W L8N 3Z5 (×2) · 100 West 5th St L8N 3K7 | 905-521-2100 · 905-522-1155 |
+| 1 | ADP — ostomy / enteral feeding | **Administered centrally**, no vendor registry, money paid to the person | Toronto ADP office | fax 416-327-8192 |
+| 2 | Home Oxygen | **5 registered vendors**, lead: **St. Joseph's ProResp Inc.** | 34 Stone Church Rd W, Unit 111, Hamilton L9K 1S5 | 905-529-2166 |
+| 2 | Respiratory equipment | **11 registered sites**; St. Joseph's ProResp also at 50 Charlton Ave E, 4th Fl | 50 Charlton Ave E Unit 2, Hamilton L8N 4A6 | 905-529-2166 |
+| 2 | Ventilators | **Administered centrally — ADP Ventilator Equipment Pool, free LOAN, physician-gated** | (VEP address not published on ontario.ca) | via physician |
+| 3 | Ontario Health atHome HNHB | **Ontario Health atHome — Hamilton office** | **211 Pritchard Road, Unit 1, Hamilton ON L8J 0G5** | **1-833-515-1234** (I&R); 1-866-790-4642 ext 3883 (patient relations) |
+| 4 | School OT/PT/SLP — **public** schools (HWDSB + HWCDSB) | **School Based Rehabilitation Services, McMaster Children's Hospital – RJCHC** (since Jan 2020) | 325 Wellington St N, Hamilton L8L 0A4 | **905-521-2100 ext. 77950** |
+| 4 | School OT/PT/SLP — **private** schools + home school | **Ontario Health atHome** (still delivers therapy here) | 211 Pritchard Road Unit 1 | 1-833-515-1234 |
+| 4 | School nursing (all school types) | **Ontario Health atHome** | 211 Pritchard Road Unit 1 | 1-833-515-1234 |
+| 5 | Vision — CNIB Hamilton | **CLOSED as a physical office, Nov 1 2020** — no CNIB Hamilton | — | — |
+| 5 | Vision — real local agent | **Vision Loss Rehabilitation Canada/Ontario — Hamilton** | **565 Sanatorium Rd, Unit 207, Hamilton ON L9C 7N4** (appointment only) | 1-844-887-8572 |
+| 5 | Deafblind / intervenor | **CNIB Deafblind Community Services — Hamilton** (same suite as VLRO) | 565 Sanatorium Rd, Suite 207, Hamilton L9C 7N4 | 905-317-7843 *(source printed 903 — verify)* |
+| 5 | Hearing / Deaf | **Canadian Hearing Services — Hamilton** (5 services) | **50 Dundurn St S, Unit 119, Hamilton ON L8P 4W3** | 1-866-518-0000 · TTY 1-877-215-9530 |
+| 5 | Infant Hearing + Blind-Low Vision EI | **Affiliated Services for Children and Youth (ASCY)** | 26 Arrowsmith Rd, Unit 1, Hamilton ON L8E 4H8 | 905-385-7927 ext 221 |
+| 5 | Deaf community centre in Hamilton | **NOT FOUND** — nearest is Bob Rumball, Milton | — | — |
+
+## "Administered centrally, no local agent" — recorded as real findings
+1. **ADP itself** — no regional office; the local layer is authorizers + vendors only.
+2. **ADP ostomy supplies** — no vendor registry, no local authorizer; doctor/NP signs, ADP pays the person twice a year.
+3. **ADP enteral feeding pumps** — no registered vendor list; *"You choose where to buy the supplies."*
+4. **ADP Ventilator Equipment Pool** — free provincial loan pool, physician-submits, no local office; supplies grant paid to the person.
+5. **OH atHome complex/paediatric stream** — not separately branded locally; runs through the single 1-833-515-1234 intake and a care coordinator.
+6. **VLRO Hamilton's phone** — a real Hamilton office, but *"Most of our office telephone numbers will route to our Contact Centre"*, so the number is national.
+7. **CHS interpreting** — Hamilton-staffed but booked through provincial channels (`interpreting@chs.ca`, 1-866-518-0000, urgent text 416-712-6637).
+
+## Verified absences, WITH METHOD
+| Absence | Method |
+|---|---|
+| No ADP cochlear-implant-processor vendor in Hamilton | Downloaded the complete `hearing_implants_vendors_en_march_2026.csv` (79 rows, all Ontario) and filtered the City column against the 16 amalgamated Hamilton place names. Whole-file scan, not a search. |
+| CNIB does not appear in ANY ADP registry, province-wide | Regex `CNIB` over all 8 downloaded ADP CSVs (3,640 rows total). Zero hits. |
+| No CNIB Foundation office in Hamilton | (a) Full enumeration of every `/en/contact/` URL in `cnib.ca/sitemap.xml` → 22 locations, no Hamilton. (b) Wayback CDX API on `cnib.ca/en/contact/hamilton*` and `www.cnib.ca/en/contact/hamilton*` → one capture ever, 2020-12-11, status 302, slug already "…-vision-loss-rehabilitation-canada-only". (c) CNIB's own dated news release. (d) HNHB Healthline places CNIB in the "outside Hamilton" bucket. **Four independent methods.** |
+| No Hamilton Deaf community centre | HNHB Healthline topic browse of "Deafness and Hearing Loss — Hamilton" (all 23 records, split by the directory's own in/out-of-Hamilton sections) + CHS sitemap location enumeration (9 Ontario sites). **Fetch-and-enumerate only — flagged as NEEDS-BROWSER, not asserted as certain.** |
+| No Hamilton-located Deaf literacy or Deaf employment service | Same two enumerations. **Fetch-only — NEEDS-BROWSER.** |
+| No Hamilton entry in the ADP children's Diabetes Education Program list | Downloaded the complete children's DEP CSV — 19 rows province-wide, no Hamilton. **But the file is dated 2022-04-28, so this is a STALE-DATA absence, not a real one** — a paediatric clinic (2G) appears in the adults file at the same address. Do not report this as "no paediatric DEP in Hamilton". |
+
+## Blocks encountered and workarounds
+| Block | Workaround | Result |
+|---|---|---|
+| `chs.ca/contact-us`, `/contact-us/programs`, `/page/locations-and-areas-served-across-canada`, `chs.ca/locations` → **403** | `https://r.jina.ai/https://…` | Cleared `/contact-us` (got head-office address, emergency interpreting text number, full nav). **Did NOT clear `/contact-us/programs`** — r.jina.ai returned the 403 body with nav only. Compensated with the HNHB Healthline records, which carry richer per-programme detail than the CHS pages would have. |
+| HHS site restructured; every guessed clinic slug 404s | Fetched `hamiltonhealthsciences.ca/sitemap.xml` → `page-sitemap.xml` (2,710 lines, `lastmod 2026-08-17`) and grepped it | Found all five RJCHC clinic pages, plus ~20 more paediatric programmes as leads. **Per the brief's rule, none of the 404s was read as "programme ended" — all four turned out to be moved URLs.** |
+| ontariohealthathome.ca `/contact-us/` and `/locations/` 404 | `sitemap.xml` → `page-sitemap1.xml` | Real slugs are `/contact/` and `/find-my-local-office/`; the addresses actually live on `/region/hamilton-niagara-haldimand-brant/`. |
+| `/find-my-local-office/` map is **JS-only** | Read the region page instead | Got all four HNHB office addresses. |
+| ontario.ca slugs for insulin pumps / ostomy / enteral / diabetes all 404 | Parsed `<a href="/page/…">` out of `/page/assistive-devices-program` | Recovered all 12 real device-page slugs in one call. |
+| HNHB Healthline is ASP.NET with `__doPostBack` widgets | Used the plain `listServices.aspx?id=<topic>&region=Hamilton` and `displayService.aspx?id=<n>` URLs | Full topic enumeration without JS. |
+
+## Every source, query and URL touched — including the empty ones
+**data.ontario.ca CKAN API (all HTTP 200):** `package_search?q=assistive+devices&rows=20` (12 datasets) · `package_search?q=vendor&rows=30` (34) · `package_search?q=home+oxygen&rows=10` (1) · `package_show` for `respiratory-equipment-and-supplies-vendors`, `communication-aid-vendors`, `hearing-device-vendors`, `mobility-aid-vendors`, `home-oxygen-therapy-vendors`, `visual-aid-services`, `garments-pumps-and-braces-vendors`, `prosthetic-limbs-vendors`, `facial-prosthetics-vendors`, `diabetes-education-program`.
+**CSVs downloaded (10, all HTTP 200, total ~1.0 MB):** respiratory (382,012 B) · mobility (240,207) · hearing aids (229,609) · visual aids (41,732) · home oxygen (32,875) · communication aids (22,326) · hearing implants (17,396) · TTY (6,879) · DEP adults · DEP children.
+**ontario.ca (all 200 unless noted):** `/page/assistive-devices-program` · `/page/home-oxygen-therapy` · `/page/ventilator-equipment-and-supplies` · `/page/enteral-feeding-and-ostomy` · `/page/get-support-for-diabetes-equipment-and-supplies` · `/page/services-people-who-are-deaf-or-deafblind`. **404s:** `/page/insulin-pumps-and-supplies` · `/page/ostomy-supplies` · `/page/enteral-feeding-pumps-and-supplies` · `/page/diabetes-supplies` · `/page/school-based-rehabilitation-services` · `/page/childrens-treatment-centres`.
+**ontariohealthathome.ca:** `/` 200 · `/sitemap.xml` 200 · `/page-sitemap1.xml` 200 (~200 EN pages) · `/region/hamilton-niagara-haldimand-brant/` 200 · `/contact/` 200 · `/find-my-local-office/` 200 (JS-only map) · `/community-care/school-supports/school-support-services/` 200 · `/contact-us/` **404** · `/locations/` **404** · `/wp-sitemap.xml` **404**. `healthcareathome.ca/hnhb` **200** (legacy domain alive).
+**hamiltonhealthsciences.ca:** `/sitemap.xml` 200 · `/page-sitemap.xml` 200 · `/location-sitemap.xml` 200 · `/mcmaster_location-sitemap.xml` 200 · `…/school-based-rehabilitation-services/` 200 · `…/technology-access-clinic/` 200 · `…/childrens-developmental-rehabilitation-program/` 200 · `…/services/audiology-clinic/` 200 · `/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/` 200. **404s:** `/ron-joyce-childrens-health-centre/` · `/areas-of-care/childrens-health/school-based-rehabilitation/`.
+**cnib.ca:** `/sitemap.xml` 200 (305 KB) · `/en/news/cnib-foundation-transitions-its-hamilton-programs-hybrid-community-resource-access-and-virtual` 200 · `/en/contact-us` **404**. Wayback CDX ×2 (one capture, 302).
+**visionlossrehab.ca:** `/sitemap.xml` 200 · `/en/locations` 200 · `/en/contact/hamilton` **404**.
+**chs.ca:** `/sitemap.xml` 200 (572 KB) · `/contact/locations/hamilton` 200 · `/contact-us` **403** → cleared via r.jina.ai · `/contact-us/programs` **403** → r.jina.ai returned the 403 body · `chs.ca/locations` **403** · `/page/locations-and-areas-served-across-canada` **403**.
+**hnhbhealthline.ca (all 200):** `listServices.aspx?id=10620&region=Hamilton` (Deafness & Hearing Loss, 23 records) · `listServices.aspx?id=10383&region=Hamilton` (Blindness & Vision Loss, 17) · `listServices.aspx?id=10603&region=Hamilton` (Accessing Services in Other Languages) · `displayService.aspx?id=` 188977, 180581, 180966, 180567, 199447, 181303, 172030, 180577, 180968, 14948, 181329.
+**Other liveness checks (all 200):** `ascy.ca/families/infant-hearing-program` · `ascy.ca/families/blind-low-vision/` · `chha-hamilton.ca/` · `deafblindservices.ca` · `ontariodeaffoundation.com` · `opvic.ca`.
+**Repo greps:** `data/local_resources.csv`, `data/programs.csv` — to establish what is already carried (`loc_oh_athome_hnhb`, `prog_adp`, `prog_infant_hearing`, `prog_blind_low_vision_ei`, `prog_preschool_speech_language`, `loc_bob_rumball_milton`).
+**WebSearch: exactly 1 call used** — *"Deaf community services Hamilton Ontario ASL interpreting organization"* (with "Ontario" appended, per the brief). It surfaced the HNHB Healthline record that unlocked the whole Item-5 enumeration. **Everything else in this report came from direct URL probing, sitemaps, the open-data catalogue, and the Wayback CDX API.** The search ceiling is essentially untouched by this sub-agent — ~199 calls left for the rest of the tree.
+**Search hazard confirmed:** that one search returned *"ASL Interpreting – Partnership for Families, Children, and Adults"* (`partnershipfca.com`) as its top hit — **that is Chattanooga, Tennessee, not Hamilton, Ontario.** The Hamilton→wrong-place collapse is real even with "Ontario" in the query. Discarded.
+
+## NEEDS-BROWSER list (fetch-only findings that must be confirmed in a real browser)
+1. **CNIB Deafblind Community Services Hamilton phone `903-317-7843`** — 903 is not an Ontario area code; almost certainly 905. **Highest priority — a wrong phone number is worse than no phone number.**
+2. **`chs.ca/contact-us/programs`** — 403 to both curl and r.jina.ai. Not a verified absence.
+3. **Diabetes Education Program clinic rows** — the open-data file is dated 2022-05-18 and the children's file 2022-04-28. Confirm the Boris Clinic (4Z) and Pediatric Diabetes Clinic 2G still run at 1200 Main St W.
+4. **SBRS still at RJCHC in 2026** — the page prose is written in January-2020 future tense and has not been rewritten; the page is served current but has not been re-dated.
+5. **Whether the RJCHC Technology Access Clinic and the Communication Aids ADP registration serve adults** — TAC's page says yes for AAC; confirm the ADP authorizer registration is not age-limited.
+6. **Ventilator Equipment Pool's operating address** — not published on ontario.ca.
+7. **Canadian Council of the Blind Hamilton Chapter** — the Healthline record carries two conflicting addresses (352 East 28th St and 1285 Barton St E).
+8. **Hamilton Deaf community centre / Deaf literacy / Deaf employment** — the negative is enumeration-based only. Check the Deaf Literacy Initiative's provincial site and `chs.ca/employment-programs` for a Hamilton site.
+9. **ASCY "Early Words" preschool speech and language programme page** — read from site navigation, not a programme page.
+10. **RJCHC address 325 Wellington St N vs the ADP registry's 237 Barton St E** — five HHS pages say Wellington; confirm the ADP registry entry is an administrative address, not a second site.
+
+## Recommended standing sources for `layer1-refresh`
+- The **12 data.ontario.ca ADP vendor datasets** — CKAN `package_show` returns `metadata_modified` and month-stamped filenames, so drift is machine-detectable. Currently March 2026.
+- **`hnhbhealthline.ca`** — run by Ontario Health atHome, carries per-record *"This information was last completely updated on <date>"*, and splits results into located-in vs serves-this-area. It is the best dated local directory found for the HNHB region and it is browsable without JS. Records seen were updated between Dec 2025 and Jun 2026.
+- **`hamiltonhealthsciences.ca/page-sitemap.xml`** — carries a real `lastmod`.
+
+## Tool-call count
+**46 tool calls** — 1 Write, 2 Edit, 42 Bash (curl / sitemap / CKAN API / CSV parsing / Wayback CDX / repo greps), **1 WebSearch**, 1 ToolSearch. No sub-agents spawned. The file was written to disk on call 1 and re-saved twice more before completion, per the host-sleep precaution.

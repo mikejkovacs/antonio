@@ -305,8 +305,22 @@ entries eoworks.ca files under disability services with a Peel address:
 - **URLs:** `https://ontariohealthathome.ca/region/mississauga-halton/` — LOADED-OK · `https://211central.ca/record/69800360/agency/` — LOADED-OK · `https://www.mississaugahaltonhealthline.ca/listServices.aspx?id=10121` — LOADED-OK (only office records; no programme detail)
 - **Contact:** **Mississauga office 2655 North Sheridan Way, Suite 140, Mississauga L5K 2P8** · Etobicoke (head office) 401 The West Mall, Suite 900, Etobicoke M9C 5J5 · Milton 611 Holly Avenue, Unit 203, Milton L9T 0K4 · Information & Referral 1-833-515-1234 · 905-855-9090 · toll-free 1-877-336-9090 · fax 905-855-8989 · TTY 711
 - **Currency evidence:** live branch page and live 211 agency profile.
-- **Confidence:** HIGH on addresses/phones; **MEDIUM on which parts of Peel it covers.**
-- **New?** YES — the inventory names "Mississauga Halton" as Peel's branch but carries no office, phone or programme detail, and the Brampton/Caledon question is open.
+- **Confidence:** HIGH on addresses/phones; **MEDIUM on which parts of Peel it covers** — but see the next block, which largely resolves it.
+- **New?** YES — the inventory names "Mississauga Halton" as Peel's branch but carries no office, phone or programme detail.
+
+### Ontario Health atHome — CENTRAL WEST branch, Brampton  ▸ **Peel is split across TWO branches**
+- **What it is:** the Ontario Health atHome branch that covers northern Peel — Brampton and Caledon — which Mississauga Halton does **not**.
+- **Why this matters:** the Peel inventory records a single branch ("Mississauga Halton"). That is right for Mississauga and **wrong for Brampton and Caledon**. A Brampton family given the Mississauga Halton number is being misrouted. Peel mirrors the Toronto finding that a single area can span multiple OH atHome branches.
+- **Catchment:** the branch page does **not** name municipalities in prose — the same publishing gap as Mississauga Halton. **But its School Health Support Services application form is scoped to a named board list that includes "PDSB, DPCDSB, UGDSB, YRDSB, YRCDSB, TDSB, TCDSB, and other school boards"** — PDSB (Peel District School Board) and DPCDSB (Dufferin-Peel Catholic District School Board) are precisely the Brampton/Caledon boards. Combined with the Brampton office address, that is strong evidence Central West is northern Peel's branch.
+- **Disability hook:** the branch lists **"School Health Support Services"** and a **"Mental Health and Addictions Nurses in School (MHAN)"** programme — the latter is a named provincial school-based programme the inventory carries nowhere. `NO-ELIGIBILITY-PROSE` published at branch level.
+- **Ages:** all ages; the school programmes are school-aged.
+- **Cost / value:** publicly funded.
+- **How to apply:** Information and Referral 1-833-515-1234; the school-health application form for the named boards.
+- **URLs:** `https://ontariohealthathome.ca/region/central-west/` — LOADED-OK
+- **Contact:** **199 County Court Blvd., Brampton, ON L6W 4P3** · Information & Referral 1-833-515-1234 · toll-free 1-888-733-1177 · fax 1-866-465-9662 · TTY 711 · Patient Relations 905-796-0040 ext. 7107
+- **Currency evidence:** live branch page with a current school-health application form.
+- **Confidence:** MEDIUM-HIGH — the Brampton office and the PDSB/DPCDSB scoping are both first-party; only the explicit municipality sentence is missing (no branch page publishes one). **Phone-ledger P04-2 is largely resolved by this and should be downgraded to a confirmation call, not an open unknown.**
+- **New?** YES — and it changes the shape of the `oh_athome_branch` cell for Peel from one branch to two.
 
 ---
 ## G. ASSISTIVE DEVICES PROGRAM — the Peel vendor layer, from provincial open data

@@ -451,3 +451,131 @@ ALREADY_CARRIED: ADP itself is carried; the absence of a local office is not rec
 SUGGESTED_DISPOSITION: ABSENCE
 RATIONALE: Recorded per the modality rule that "administered centrally, no local agent" is a real answer. There is NO Hamilton ADP office — the entire local layer is authorizers and vendors. This is a source-stated absence (the only address published anywhere is in Toronto), not a fetch-only null.
 SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 1
+
+### 29. Ontario Health atHome (HNHB) — Hamilton office address, and a PHONE CORRECTION to a carried row
+KIND: correction + depth on a carried row (`loc_oh_athome_hnhb`)
+CATCHMENT: "Hamilton Niagara Haldimand Brant area". Four local offices, which confirm Layer 1's catchment string: Hamilton — 211 Pritchard Road, Unit 1, Hamilton ON L8J 0G5 · Niagara — 149 Hartzel Road, St. Catharines ON L2P 1N6 · Haldimand-Norfolk/Brant — 195 Henry Street, Unit 4, Building 4, Brantford ON N3S 5C9 · Burlington — 440 Elizabeth Street, 4th Floor, Burlington ON L7R 2M1
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE on the region page (it is a contact page). Self-description: "We are Ontario Health atHome, a single organization coordinating local home and community care, long-term care placement and help finding services in the community."
+AGES: all ages
+COST: publicly funded
+ROUTE: "To contact Ontario Health atHome, seven (7) days a week, 365 days a year call 1-833-515-1234. This service will automatically direct your call to the nearest office from your calling location."
+URLS: https://www.ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/ LOADED-OK (the address source) · https://www.ontariohealthathome.ca/contact/ LOADED-OK · https://ontariohealthathome.ca/sitemap.xml LOADED-OK · https://www.ontariohealthathome.ca/find-my-local-office/ LOADED-OK but the office map is JS-ONLY (bare region list, no addresses) · https://healthcareathome.ca/hnhb 200 (legacy domain still alive) · guessed slugs /contact-us/ 404, /locations/ 404, /wp-sitemap.xml 404
+CONTACT: Hamilton office 211 Pritchard Road, Unit 1, Hamilton ON L8J 0G5. Information and Referral 1-833-515-1234 · toll-free 1-800-810-0000 · fax 1-866-655-6402 · TTY 711 · patient relations patientrelations@ontariohealthathome.ca / 1-866-790-4642 ext. 3883
+CURRENCY_EVIDENCE: the HNHB page serves "Annual Accessibility Status Report 2025", "Multi-Year Accessibility Plan - 2025" and "AODA 2025 Compliance Report Submission" as current downloads; sitemap served today
+FINDER_CONFIDENCE: HIGH
+ALREADY_CARRIED: yes — and CARRIED INCORRECTLY
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **This is a correction, not just an addition.** Layer 1's `loc_oh_athome_hnhb` carries 1-866-790-4642 as THE phone number; that number is now the PATIENT RELATIONS line. Intake is 1-833-515-1234. A caregiver given the carried number reaches complaints, not care. The Hamilton street address is also new. No office consolidation is visible — four offices still listed under the Ontario Health atHome rebrand.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 3
+
+### 30. Ontario Health atHome — School Health Support Services (the non-therapy school stream)
+KIND: program
+CATCHMENT: HNHB, delivered through the Hamilton office
+DISABILITY_HOOK: identical prose for public, private and home school — "Has a valid Ontario health card; Is registered as a student at a school as defined under the Education Act; Would experience a significant disruption in school attendance, instruction or participation without the support of this program." Home schooling adds "Has a valid letter of satisfactory instruction from their local school or local school board." Priority rule: "These supports are provided on a priority-needs basis and children with complex needs requiring assistance in order to safely attend school are the top priority."
+AGES: school-aged
+COST: publicly funded
+ROUTE: public/private — "A referral from the student's school principal or special education representative is required. Parents may contact either the school or Ontario Health atHome to begin the process. Eligible services will not be initiated until a referral is received from the school and an assessment and care plan have been completed by a care coordinator." Home school — parents may refer directly; 1-833-515-1234.
+URLS: https://www.ontariohealthathome.ca/community-care/school-supports/school-support-services/ LOADED-OK
+CONTACT: 1-833-515-1234
+CURRENCY_EVIDENCE: live page on the current Ontario Health atHome site
+FINDER_CONFIDENCE: HIGH
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The necessary companion to record 3. Together they let Antonio answer "who gives my child OT at school?" correctly for every school type — which no single source does. The priority-needs rule and the school-gated referral are the operational facts families most often get wrong.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 4
+
+### 31. Adult Complex Wheelchair and Seating Clinic (Hamilton Health Sciences) — ADP mobility AUTHORIZER for Hamilton adults
+KIND: program / ADP authorizer
+CATCHMENT: not stated on the page; located in Hamilton — INFERRED-BY-LOCATION, flag for the critic
+DISABILITY_HOOK: "This service focuses on the prescription of power wheelchairs, manual wheelchairs, and postural seating supports (modular and custom), including facilitating access to funding through the Assistive Device Program." Care list includes "Assistive Device Program application authorization".
+AGES: adults
+COST: "ADP covers a percentage of the cost and you are responsible for the balance... Clients who are ODSP recipients are fully covered for most equipment." — a direct ADP x ODSP program_interactions candidate.
+ROUTE: "The OTs in the seating clinic are registered authorizers for ADP and will complete the funding forms for you." CONSTRAINT TO CARRY: "you will be asked to identify a vendor with whom you wish to work. The only exception to this choice is if you require a power chair with powered seating options (tilt, recline, power legs) in which case you are limited to the vendor selected by the Ministry of Health."
+URLS: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/ LOADED-OK
+CONTACT: 325 Wellington St N, Hamilton ON L8L 0A4 · 905-521-2100. RELOCATION stated on the page: "Please note, the Adult Complex Wheelchair and Seating Clinic has moved across Wellington Street to the Ron Joyce Children's Health Centre." — the ADULT clinic now sits inside the CHILDREN'S centre.
+CURRENCY_EVIDENCE: live page carrying a current relocation notice; HHS sitemap lastmod 2026-08-17
+FINDER_CONFIDENCE: HIGH
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The ADP registries publish VENDORS but not mobility AUTHORIZERS, so this page is the only route to the answer for adults. The ODSP-full-coverage line and the powered-seating vendor restriction are both high-value facts a family will not otherwise be told.
+SOURCE_SECTION: 04_sub_adp_sensory.md · BONUS FINDS
+
+### 32. Hamilton Health Sciences Audiology Clinic (RJCHC) — REGIONAL DIAGNOSTIC CENTRE for the Infant Hearing Program
+KIND: program / ADP hearing site
+CATCHMENT: "We are the regional diagnostic centre for the Infant Hearing Program for Hamilton, Brantford, Niagara, Haldimand and Norfolk." General audiology referral catchment is wider — "We serve anyone in Ontario."
+DISABILITY_HOOK: hearing loss. Service scope: "a full service clinic that provides testing and dispensing, for people of all ages... hearing tests; hearing aid sales; repairs and services"
+AGES: all ages — explicitly not paediatric-only
+COST: "You do not have to pay for the hearing test. It is paid for by OHIP." Hearing aids are purchased, with payment options "including help from the government" discussed at the evaluation; 40-day trial.
+ROUTE: physician-gated — "Please ask your family doctor to call our department or fax in a referral."
+URLS: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/services/audiology-clinic/ LOADED-OK
+CONTACT: RJCHC, 325 Wellington St N, Hamilton ON L8L 0A4, Level 2 · 905-521-7951 · fax 905-521-4994 · Mon-Fri 8:00-16:30, "Closed between 12:00 noon and 1:00 p.m."
+CURRENCY_EVIDENCE: live page; HHS sitemap lastmod 2026-08-17; corroborated by the March 2026 ADP hearing-aid registry listing Hamilton Health Sciences Corp
+FINDER_CONFIDENCE: HIGH
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Directly extends Layer 1's existing Infant Hearing Program row with its Hamilton delivery agent, and pairs with record 1 (ASCY holds the IHP lead-agency designation; HHS Audiology is the regional DIAGNOSTIC centre — two different roles in the same programme, which is exactly the distinction families and Layer 1 both blur).
+SOURCE_SECTION: 04_sub_adp_sensory.md · BONUS FINDS
+
+### 33. Hamilton Health Sciences Corp — the ADP-registered site for FOUR device categories
+KIND: ADP authorizer/vendor registration
+CATCHMENT: the ministry registry publishes NO catchment field — it is a province-wide list located by address. Catchment is INFERRED-BY-LOCATION, not stated. Flag for the critic.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the registry is a directory, not an eligibility document. The hook lives on the ADP device pages: e.g. "have a physical disability requiring enteral feeding to maintain nutrition"; "have a disability requiring a ventilator and/or related equipment for 6 months or longer"; and on every device page "We do not consider your income."
+AGES: registry states none
+COST: ADP pays a share; co-payments common
+ROUTE: via the clinic (see records 4, 31, 32)
+URLS: data.ontario.ca CKAN API — https://data.ontario.ca/api/3/action/package_search?q=assistive+devices&rows=20 LOADED-OK · package_show per dataset LOADED-OK · communication_aids_vendors_en_march_2026.csv and mobility_devices_vendors_en_march_2026.csv and hearing_aids_vendors_en_march_2026.csv and telecommunication_device_vendors_en_march_2026.csv all LOADED-OK
+CONTACT: registry address "237 Barton St E, Ron Joyce Children's Health Centre, Hamilton ON L8L 2X2" · 905-521-2100. ADDRESS DISCREPANCY TO FLAG: RJCHC's own pages give 325 Wellington St N; 237 Barton St E is the Hamilton General campus. Both are real HHS addresses — a verifier must not silently merge them.
+CURRENCY_EVIDENCE: every ADP registry resource carries last_modified 2026-03-25
+FINDER_CONFIDENCE: HIGH on identity/categories; MEDIUM on catchment and ages (registry silent)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: HHS holds ADP registrations for Communication Aids (Clinics), Communication Aids (Individual Authorizers), Seating, Hearing Aids and Telecommunication Device (TTY) — four device categories at one organisation. Notably HHS appears under Seating ONLY within the mobility file, not Ambulation Aids, Manual Wheelchairs or Power Wheelchairs, which are commercial vendors. METHOD NOTE: this is a whole-file enumeration from a dated ministry open-data registry, not a capped keyword search.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 1
+
+### 34. St. Joseph's Healthcare Hearing Aid Clinic — ADP hearing authorizer, Hamilton
+KIND: ADP authorizer/vendor registration
+CATCHMENT: not published in the registry — INFERRED-BY-LOCATION
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE in the registry; the ADP hearing-devices page carries it
+AGES: not stated
+COST: ADP share plus co-payment
+ROUTE: hospital audiology department
+URLS: hearing_aids_vendors_en_march_2026.csv LOADED-OK (data.ontario.ca)
+CONTACT: 50 Charlton Ave E, Audiology Dept, Level O, Rm D03, Hamilton ON L8N 4A6 · 905-521-6101
+CURRENCY_EVIDENCE: registry resource last_modified 2026-03-25
+FINDER_CONFIDENCE: HIGH
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The second hospital-based ADP hearing authorizer in Hamilton. Hospital sites matter because they are the route for people without a private audiologist relationship.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 1
+
+### 35. Canadian Hearing Services — Hamilton
+KIND: organisation
+CATCHMENT: not published in the registry — INFERRED-BY-LOCATION
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE captured yet — registry-sourced only; CHS's own service pages not yet fetched
+AGES: not stated
+COST: not stated
+ROUTE: not yet captured
+URLS: hearing_aids_vendors_en_march_2026.csv + telecommunication_device_vendors_en_march_2026.csv LOADED-OK; chs.ca NOT yet fetched
+CONTACT: unit 119, 50 Dunburn St S, Hamilton ON L8P 4W3 · 905-522-0755 · registry email SGreeff@chs.ca
+CURRENCY_EVIDENCE: a ministry registry refreshed 2026-03-25 still lists the Dunburn St address — dated evidence the office operates
+FINDER_CONFIDENCE: MEDIUM — location and operation are well evidenced; the service description and eligibility are not
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: CHS is the province's principal Deaf-serving agency and holds one of only two Hamilton TTY registrations (the other being HHS/RJCHC). Strong candidate, but shipping it needs its own service and eligibility prose from chs.ca, which was not reached.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 5
+
+### 36. CNIB — Hamilton
+KIND: absence (partial)
+CATCHMENT: n/a
+DISABILITY_HOOK: n/a
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: all 8 ADP registries scanned; cnib.ca NOT yet fetched
+CONTACT: none found
+CURRENCY_EVIDENCE: ADP registries dated 2026-03-25
+FINDER_CONFIDENCE: LOW — this is a NEGATIVE from ONE source only
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A regex scan for "CNIB" across all eight downloaded ADP registries returned ZERO rows province-wide — so CNIB is not an ADP visual-aid vendor anywhere in Ontario. That is a clean finding about ADP, but it is NOT evidence about whether a CNIB Hamilton office exists, since CNIB's services are not ADP-dispensing. Per the brief, a single-source negative is not a verified absence. On the NEEDS-BROWSER list; CNIB has closed and consolidated offices in recent years, so any conclusion needs a dated source and a Wayback CDX check.
+SOURCE_SECTION: 04_sub_adp_sensory.md · ITEM 5
