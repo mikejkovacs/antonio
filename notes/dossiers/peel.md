@@ -514,7 +514,10 @@ result can have — it means the miss was structural, not random:
    Caledon**) and that the disability-registry answer differs **by municipality and by responder**.
    Toronto (TPS) and York (YRP) publish analogues → **a cross-area blind spot, not a Peel quirk.**
    It recommends a standing `emergency_services_registry` grid cell **retroactive to Toronto, Halton
-   and Hamilton**.
+   and Hamilton**. **⚑ COORDINATING-SESSION ITEM — not actioned here.** Adding a grid cell is a
+   schema change touching scripts and fixtures across every area, which is outside an area
+   orchestrator's remit; it is recorded as a recommendation with its evidence and deliberately left
+   for the coordinating session to rule on.
 3. **The register could not represent disagreement, so it represented it twice** — now fixed, with a
    collision report in `build_peel_register.py`.
 4. **Caledon's municipal web presence is structurally unenumerable** — stop treating `caledon.ca` as
@@ -625,8 +628,14 @@ it is two passes, and it holds whole axes the community index does not.
 - **Three of the critic's five axes are still unswept** (sexuality/relationships, DTC/RDSP, food
   security), and **no second critic pass has run** — so convergence has not been re-tested since the
   axis sweep added 13 records.
-- **The `snipeel.ca` tail (213 records) remains triaged by a method the bar forbids**, with a measured
-  5–15% error rate.
+- **⚠ DECLARED BOUND — the `snipeel.ca` tail.** 213 of the directory's 406 records remain **triaged by
+  name**, which is the title-vs-eligibility inference our own bar forbids. A **20-record random audit**
+  (§27 in the browser file) measured the error rate at **5–15%**: one clear refutation (a non-profit
+  running an adult day and vocational programme, which the triage would have dropped), two misfiled
+  OAP-approved providers, and one incidental find. **This is published as an honest bound, not left as
+  a silent cap** — the tail is *unverified*, not *dispositioned*, and a build session must treat it as
+  a queue rather than as settled. The disqualifying fact the triage should have used — the directory's
+  own `Service Level (60) Commercial` tag — is in every record, one fetch away.
 - **No systematic taxonomy sweep of either healthline has been done**, and both have now produced
   material finds for every agent that has looked at them.
 - **80 of 263 candidates still lack quoted eligibility.**
