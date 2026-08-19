@@ -73,3 +73,86 @@ shape is the modality-04 pattern (provincial/municipal programme → local deliv
 snowball work had not surfaced by the time this was written. **When a government page names an
 organisation as a route, verify the organisation — the naming is itself the evidence of catchment and
 population that a directory record usually lacks.**
+
+---
+
+# Part 2 — serving finder 04's NEEDS-BROWSER list
+
+Finder 04 named a 10-item list of things it could not fetch. Items 3, 5 and 6 were already answered by
+the browser pass (`00_browser_orchestrator.md` §B27, §B10, §B11). The orchestrator closed items 1, 2
+and 4 here. Items 7–10 remain open and are listed at the end.
+
+## NB#1 — ASCY's address and phone: RESOLVED, and it is **four** sites, not one
+`https://www.ascy.ca/` LOADED-OK · `https://ascy.ca/contact/` LOADED-OK (finder 04's guessed slug
+`/contact-us/` 404'd; the real slug is `/contact/`).
+
+| ASCY site | address | phone | email |
+|---|---|---|---|
+| **Administrative Offices** | 526 Upper Paradise Road, Unit A, Hamilton ON L9C 5E3 | **905-574-6876** | info@ascy.ca |
+| **Early Words Preschool Speech & Language** | 1425 Cormorant Road, Suite 101, Ancaster ON L9G 4V5 | **905-381-2828** · **waitlist ext. 245** · fax 905-385-2778 | earlywrd@earlywords.ca |
+| **Blind-Low Vision Programs** | 26 Arrowsmith Road, Unit 1, Hamilton ON L8E 4H8 | **905-385-7927 ext. 221** · fax 905-385-3244 | — |
+| **Professional Resource Library – Hamilton** | 526 Upper Paradise Rd, Unit A, Hamilton ON L9C 5E3 | 905-574-6017 | library@ascy.ca |
+
+Administrative hours: "Monday to Friday – 8:30 a.m. to 4:30 p.m. Closed all Statutory Holidays".
+There is also a **Professional Resource Centre – Haldimand Norfolk** (Tue and Wed 9:00–18:30).
+
+⚠ **A catchment correction to finder 04's own summary.** Finder 04 recorded ASCY as "the sole lead
+agency for all three early-intervention programmes in Hamilton", which is right — but the three
+programmes **do not share a catchment**, and ASCY's own site says so:
+- **Blind Low Vision Early Intervention Program** — "supports children born blind or with low vision
+  from birth to school entry" · **Hamilton, Niagara, Brant, and Haldimand Norfolk**
+- **Early Words Preschool Speech and Language Program** — "provides support to **Hamilton** families
+  with children from birth to school entry" · **Hamilton only**
+- **Infant Hearing Program** — "offers hearing screenings for all newborns, in the hospital or
+  community settings" · **Hamilton, Brant, Haldimand-Norfolk, Niagara**
+A row that gives all three the same service area would be wrong on one of them.
+
+## NB#2 — earlywords.ca: the SITE is unreachable, the PROGRAMME is live. Do not confuse the two.
+`https://www.earlywords.ca/` fails with **"Socket is closed"** to WebFetch (finder 04 got the same),
+and **navigation to it was denied in the browser pane**. Two independent transport-level failures, no
+HTTP status at all.
+**This is NOT evidence the programme ended** — per the standing rule, a fetch failure on an agency host
+is bot-blocking or a misconfiguration until proven otherwise. And here it is positively contradicted:
+**ASCY's own live contact page publishes Early Words' address, two phone numbers, a fax and an email**,
+and ASCY's programme page describes it in the present tense. The programme is live; only its standalone
+domain is unreachable from this environment.
+**Consequence for the build: do not store `earlywords.ca` as a source URL.** Store the ASCY pages,
+which load, and the 905-381-2828 intake line. → refresh trigger on the domain.
+
+## NB#4 — who holds the Special Needs Resourcing contract for Hamilton: **NOT PUBLISHED. Method named.**
+Pages read in a browser, all LOADED-OK:
+- `/build-invest-grow/operating-business/earlyon-child-and-family-centre-service-providers` (mod **2026-03-06**)
+- `/build-invest-grow/operating-business/earlyon-child-and-family-centre-service-providers/earlyon` (Services & Responsibilities — Objectives · Guiding Principles · **Core Services** · Policies & Procedures · Programming Guidelines, all accordion panels read)
+- `/build-invest-grow/operating-business/earlyon-child-and-family-centre-service-providers/funding` (mod **2025-10-14**)
+- plus, earlier, `/…/child-care-services/financial-support-child-care`, `/…/child-care-licensees/child-care-fee-assistance`, `/…/child-care-licensees/early-years-system`
+
+**Across all six pages the City names no special-needs-resourcing programme and no contracted resource-
+consultation agency.** The City's EarlyON objectives do commit to the adjacent things in its own words:
+> "Francophone children and families have access to French language programs and gain enhanced
+> knowledge about language and identity acquisition."
+> "Indigenous children and families have access to culturally responsive programming."
+> "Parents and caregivers are provided with timely, relevant and up to date information about community
+> and **specialized services**."
+> "**Inclusive** - programs and services are accessible and responsive to children, parents and
+> caregivers with **varying abilities**…"
+…but "specialized services" is never enumerated and no delivery agency is named.
+
+**Disposition: NOT an absence — a publishing gap.** Toronto's equivalent (Every Child Belongs) is a
+named programme with five contracted agencies; Hamilton's equivalent is either unnamed on the web or
+delivered under another banner. The only trace anywhere is the **Resource Consultant** who appears at
+EarlyON "Ask a Professional" sessions (§B27). Asserting an absence here would fail the project's own
+standard: I drove a browser over the responsible body's whole child-care tree and found nothing, which
+is strong, but the service demonstrably exists in some form (the Resource Consultant), so "not
+published" is the honest finding, not "not there".
+**Named contact to close it:** **Antonella Giancarlo, Manager, Early Years, 905-546-2424 ext. 5293**
+(published on the Funding Agreements page). → phone ledger H3.
+
+One incidental fact from the same page, worth carrying because it shapes what can change:
+> "At this time, the City of Hamilton is **not entering into new funding agreements**." (mod 2025-10-14)
+
+## Still open from finder 04's NEEDS-BROWSER list (not reached)
+7. `hamiltonhealthsciences.ca/.../specialized-developmental-and-behavioural-services/` — real slug + eligibility prose
+8. `hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/mental-health/` — its six sub-pages
+9. `https://ay.on.ca/` — Alternatives for Youth
+10. `https://goodshepherdcentres.ca/services/youth-services-mental-health-program/`
+Items 8–10 overlap finder 06's snowball brief; item 7 is genuinely unswept. → gap-filler.

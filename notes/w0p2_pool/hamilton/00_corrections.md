@@ -263,3 +263,23 @@ The coordinating session should re-check:
 notice, and advertises a *future* event — every signal a freshness check reads as "healthy". Only a
 curated directory record with an explicit former-name field caught it. **A surviving website is not
 evidence that the organisation behind it still exists under that name.**
+
+---
+
+## C14. `loc_oh_athome_hnhb` — ⚠ the carried phone number reaches COMPLAINTS, not care
+**Found by finder 04; recorded here because it is a live correction to a carried row, not a candidate.**
+Our row carries **1-866-790-4642**. On the current Ontario Health atHome site that is the **patient
+relations** line (`patientrelations@ontariohealthathome.ca`, 1-866-790-4642 ext. 3883).
+The intake number is **1-833-515-1234**:
+> "To contact Ontario Health atHome, seven (7) days a week, 365 days a year call 1-833-515-1234. This
+> service will automatically direct your call to the nearest office from your calling location."
+**Confidence it applies to us: HIGH** — the number in the row is real and live, which is exactly why
+no link-rot or freshness check would ever flag it. A caregiver dialling it reaches the complaints desk.
+**This is the highest-severity single-field error found in the sweep**: wrong in a way that is
+invisible to every automated check and costs a family a phone call at the worst moment.
+
+## C15. ASCY's three lead-agency programmes have THREE DIFFERENT catchments
+See `00_orchestrator_verifications.md` NB#1. Blind Low Vision EIP → Hamilton, Niagara, Brant,
+Haldimand-Norfolk · **Early Words Preschool Speech and Language → Hamilton only** · Infant Hearing
+Program → Hamilton, Brant, Haldimand-Norfolk, Niagara. Any row giving all three one service area is
+wrong on at least one. **Confidence: HIGH** (ASCY's own programme page).
