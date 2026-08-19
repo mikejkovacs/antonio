@@ -885,3 +885,80 @@ should be stated as such in the dossier rather than quietly dropped.
 
 ⚠ **Not added to `york_pool.csv` by me:** the pool consolidator is appending from Y025 right now and
 concurrent writes would collide. These records fold in after it finishes.
+
+---
+
+## B15. ⭐⭐ MACKENZIE HEALTH — the hospital surface pays off exactly as Toronto predicted
+
+The Toronto dossier named hospital family-resource surfaces as *"the highest-yield remaining surface"*
+after a single hospital guide produced three shippable rows. **York's second hospital confirms it.**
+Everything below is NEW against the inventory, from two pages.
+
+- **URLs:** `https://www.mackenziehealth.ca/programs-services/mental-health/mackenzie-health-autism-services` — **LOADED-OK** · `.../mackenzie-health-foundational-family-services` — **LOADED-OK** · site index `/programs-services/a-to-z-listing` present.
+  ⚠ `mackenziehealth.ca/en/services/community-based-services.aspx` **404s** — the `/en/…aspx` pattern is retired; the live paths carry no extension. Another site-relaunch trap.
+
+### ⭐ Mackenzie Health delivers FIVE named Ontario Autism Program streams
+Quoted: *"Mackenzie Health has been delivering autism services in Ontario for **more than 40 years**. We work
+directly with children and youth who have been diagnosed with autism spectrum disorder (ASD) and their
+families… Using the principles of Applied Behaviour Analysis (ABA), each of our service options is
+designed to meet the strengths and goals of children and youth with ASD and their families."*
+
+The five streams, each with its own page: **Caregiver-Mediated Early Years (CMEY) · Core Behaviour
+Clinical Services (CCS) · Entry to School (ETS) · Foundational Family Services (FFS) · Urgent Response
+Services (URS)**.
+
+- **The gate, quoted:** *"To access autism services at Mackenzie Health, please register with the Ontario
+  Autism Program (OAP)… contact the program directly at 1-888-444-4530 (toll-free) or oap@ontario.ca."*
+- **Cost, quoted:** *"YSAN services are available to all children and youth registered in the Ontario
+  Autism Program (OAP) **at no cost**."*
+- **Team, quoted:** *"Registered Behaviour Analysts, program coordinators, consultants/senior therapists,
+  and instructor therapists"*, working *"in homes, clinics, and community settings"*.
+
+**This is the OAP delivery-agent layer for York** — the "who actually provides the service I have OAP
+funding for" answer, which is a live failure moment we currently cannot answer.
+
+### Foundational Family Services — the workshop catalogue, and it is unusually good
+`.../mackenzie-health-foundational-family-services` — LOADED-OK. Quoted: *"The Foundational Family
+Services program is designed to provide caregivers and their support teams with knowledge about Autism
+Spectrum Disorder (ASD)… delivered through a series of workshops and short term consultations."*
+
+**Ten workshops, named** — several of them address exactly the questions caregivers ask us and almost
+nobody publishes: *The relationship between ASD and mental health · Assessing and treating challenges with
+sleep · Factors that influence my child's behaviour · **Supporting individuals through the criminal
+justice system** · Measuring success · **Grief** · Understanding and identifying functions and prevention
+strategies for problem behaviours · **Importance of teaching healthy sexuality and boundaries** ·
+Trauma-informed supports · Applied Behaviour Analysis (ABA) Overview.*
+Plus two consultation formats: **Behaviour Resource Day** and **Brief Targeted Consultation**.
+- **Route:** *"call **1-888-557-5550 ext. 2221** or register online."*
+- ⚠ The workshop descriptions sit in collapsed accordions (rendered as `^`) — the titles above are
+  complete but the per-workshop eligibility and age bands were not opened. **NO-ELIGIBILITY-PROSE at the
+  workshop level**; the program-level gate is OAP registration.
+
+### The Centre for Behaviour Health Sciences tree — a whole uncarried service family
+Enumerated from the site's own section navigation, so this is a complete list rather than a sample:
+**Acquired Brain Injury (ABI) · Adult Day Program · Behavioural Services · Behavioural Supports Ontario
+(BSO) · Fetal Alcohol Spectrum Disorder (FASD) Assessment and Diagnostic Collaborative · Program for
+Assessment and Treatment for Healthy Sexuality (PATHS) · Tools for the Assessment of Levels of Knowledge
+(TALK) · York-Simcoe Brain Injury Services · Mental Health Outpatient Services for Adults · Mental Health
+Inpatient Unit for Adults · Mental Health Services for Children and Families.**
+
+Three of these are rare enough to be worth naming individually: an **adult day program**, a **FASD
+assessment and diagnostic collaborative**, and **PATHS** — a healthy-sexuality assessment and treatment
+program for this population, which almost no jurisdiction publishes.
+✅ **This corroborates finder 06's correction C4**: *York-Simcoe Brain Injury Services* is a **stream inside
+CBHS**, not a separate agency. Two independent sources now agree — de-duplicate at row build.
+
+### ⚑ CORRECTION to a carried row — `loc_ysan` says 10 agencies; Mackenzie Health says 11
+Our `loc_ysan` notes read: *"10-agency ASD coordinated-access network (Catulpa, CTN, CLH Developmental
+Support, Empower Simcoe, Kerry's Place, Kinark, Mackenzie Health, Oak Valley Health, Royal Victoria RHC,
+YSSN)."* Mackenzie Health's own page, as a member, states: *"the York Simcoe Autism Network (YSAN), a
+group of **11 organizations** providing autism services within York Region and Simcoe County."*
+
+**Verdict: APPLY (verify the eleventh).** One member's count against another's is not decisive on its own,
+but the discrepancy is exactly the kind that quietly ages a network row. The missing eleventh should be
+identified from YSAN's own membership page before the count is edited. Note the row's substantive claim —
+that CTN is the OAP centralized-intake lead — is **not** in question.
+
+**Still unswept on this surface and worth saying so:** the five OAP stream pages individually, the CBHS
+programme pages, `/programs-services/family-health-navigation-clinic`, and `/programs-services/a-to-z-listing`.
+Together with Southlake (§B14) this remains **the strongest known remaining lead in York**.
