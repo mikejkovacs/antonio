@@ -1,11 +1,11 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1/W0-Part-1 DONE. W0 Part 2 HALF-DONE 2026-08-18: Toronto swept + converged, 7 corrections SHIPPED ($3.34 gate); Toronto ROW BUILD + Hamilton/Peel/York/Simcoe sweeps remain (stopped by monthly spend limit). Review 2026-08-19: ≤2-critic bar gained a category-coverage check; corrections-pass shipping RATIFIED. Next: resume W0 Part 2 (paste block updated, pastes clean). Plan: notes/ontario_expansion_plan.md."
+description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1/W0-Part-1 DONE. W0 Part 2 resumed 2026-08-19: TORONTO ROW BUILD COMMITTED 291dae1 (37→58 local rows + SMILE core row; FULL gate $12-18 awaiting owner) + runbook v1.13 + ODSP-ES core encoding applied; Hamilton/Peel HALF-SWEPT (01-04 committed), York/Simcoe not started — monthly spend limit is the blocker again. Plan: notes/ontario_expansion_plan.md."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 8d91929e-400b-4587-b88f-6d21a5a59441
-  modified: 2026-08-19T14:20:05.511Z
+  modified: 2026-08-19T18:50:06.250Z
 ---
 
 **Design target (owner, 2026-08-11): every resident of Ontario.** Federal + provincial-ON apply to every user
@@ -310,3 +310,29 @@ both arms; no canary-per-gate rule needed) · the deferred **ODSP-ES core encodi
 First Nations sites"; Halton's row stands) is assigned to ride W1's full gate ·
 `notes/w0p2_runbook_items.md` holds **11** findings awaiting ONE versioned runbook edit. **The
 Part 2 paste block in the plan was updated and now pastes clean.**
+
+## W0 Part 2 RESUMED 2026-08-19 — Toronto row build DONE (ungated); four areas blocked on the limit
+
+**Shipped to main (not deployed):** runbook **v1.13** (the 11 items, one edit) · the four areas'
+inventories regenerated mechanically from `data/` · the **ODSP-ES core encoding applied**
+(`1498e4e`) · **the TORONTO ROW BUILD (`291dae1`): 37 → 58 local rows** — 13 slice programs
+(Guide Dog · Medical Transportation · OW Dental/Accerta · Extended Health · Funeral & Burial ·
+Cooling Device · Homemakers · Every Child Belongs · Travel Training · TCCS · Habitat subsidy ·
+HB Family Support Fund · accessible parking) + **SMILE Canada as a CORE/federal row** + 7
+resources (Habitat, Broadview, The Access Point, Neighbours/Houselink, LOFT, Findhelp/211
+Central, OH atHome Toronto) + 9 depth edits + **Toronto grid 1/28 → 28/28** + scenarios 62–63.
+Toronto slice 24,692 → **39,384 tok** (49% of budget); core 233,376 (78%).
+
+**Verification kept moving facts:** the governing TESS quote is a CLOSED DOOR not an extension;
+Guide Dog + Medical Transportation are MANDATORY (appealable, 416-397-0292); the AC item was TWO
+programmes (one in scope, one 65+/pregnancy out); Snoezelen closed since Aug 2025; A-Way + Fresh
+Start REJECTED on scope with quotes (owner check flagged); camp_subsidy closed INSIDE carried
+rows (Welcome Policy explicitly covers camps). Surrey Place RELAUNCHED its site — old deep links
+404; DSO Toronto URL repointed; SmartStart-Hub-is-Surrey-Place now confirmed on a loaded page.
+
+**Waiting on the owner:** (1) the FULL gate for the batch (~$12–18; treatment `291dae1` vs
+shipping build; hand read must cover every dated-fact scenario per the v1.13 tense rule);
+(2) **raise/reset the monthly agent spend limit** — Hamilton and Peel died mid-sweep (01–04
+committed under `notes/w0p2_pool/hamilton/` + `peel/`), York/Simcoe never started, and the
+Toronto V2 providers cluster (ARCH, CILT/Direct Funding, DSO-list triage, SickKids/CAMH guides)
+is deferred to a follow-on batch. Post-deploy live grounding probe still owed with the deploy.
