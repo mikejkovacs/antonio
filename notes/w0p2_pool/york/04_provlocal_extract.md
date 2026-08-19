@@ -501,6 +501,38 @@ SUGGESTED_DISPOSITION: SHIP
 RATIONALE: **Acquired brain injury is a coverage category with ZERO York content.** Services are "comprehensive assessment, case management and rehabilitation support". Also ties March of Dimes Canada — a provincial body the project already carries — to a named York delivery partnership, which is exactly this modality's target.
 SOURCE_SECTION: 04_provlocal.md — "York-Simcoe Brain Injury Services"
 
+### 30. Employment Ontario Service System Manager for York Region — WCG Services
+KIND: designation (provincial program, local system manager)
+CATCHMENT: "WCG serves the Peel, York, Ottawa and Toronto catchment areas."
+DISABILITY_HOOK: ⚠ **NO-ELIGIBILITY-PROSE at the SSM level.** The SSM page names priority groups only — "People with Disabilities, Indigenous Peoples, Newcomers, Youth and Francophones" — with no formal criteria. The concrete hook is one level down: EOWorks tags providers "Disability support" and publishes a "Disability Jobseeker Support" service-type filter
+AGES: working age
+COST: free (Employment Ontario)
+ROUTE: eoworks.ca → "Begin your journey"; 1-888-353-8140; ServiceCentre@eoworks.ca
+URLS: https://wcgservices.com/our-programs/employment-ontario-service-system-manager/ — LOADED-OK · https://eoworks.ca/about-us/service-providers/ — LOADED-OK · https://eoworks.ca/jobseekers/locations/ — LOADED-OK but the location finder is a **JS dropdown widget: organisation names only, NO addresses or phones. NOT DEFEATED** · https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=36897 — **403 → DEFEATED via r.jina.ai**
+CONTACT: 1-888-353-8140; ServiceCentre@eoworks.ca
+CURRENCY_EVIDENCE: ⭐ a **York Region council staff report dated 2022-09-16** giving the contract term, plus live sites. ⚠ **The quoted term is "April 2022 – March 2024 + 2 years extension period" — base plus full extension runs to March 2026, which is now PAST. The contract's current status is a genuine open question and must not be papered over**
+FINDER_CONFIDENCE: high on the SSM identity and the roster; medium on whether the contract term as published is still current
+ALREADY_CARRIED: no — nothing about Employment Ontario's York structure is in the inventory
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Answers an assigned deliverable, and the council report is exactly the artefact class the brief prizes. Two further quoted facts of value: the transformation folded **"5 separately run contracts - ES, ODSP, OEAS, YJC, YJCS"** into one Integrated Employment Service contract — **"ODSP" named explicitly, independently corroborating the inventory's settled standing fact that ODSP employment support routes to Employment Ontario** — and there is a **dedicated People with Disabilities working group** involving March of Dimes, Corbrook, JVS and RNC, with the Canadian Mental Health Association and the Autism Alliance of Canada as stakeholders.
+SOURCE_SECTION: 04_provlocal.md — "Employment Ontario Service System Manager for York Region"
+
+### 31. The York Employment Ontario provider roster — 5 of 12 carry a disability designation
+KIND: provider list (designated by the SSM)
+CATCHMENT: the York Region catchment
+DISABILITY_HOOK: per-provider designations quoted from EOWorks' own service-provider page — **Achēv** "General & Disability support" · **Corbrook** "Disability support — developmental disabilities" · **Deaf Services** "Disability support — American Sign Language (ASL)" (listed for Toronto, Ottawa, Peel and York) · **March of Dimes Canada** "General & Disability support" · **RNC Employment Services** listed as General in York (Aurora) but "General & Disability support" in the Peel listing
+AGES: working age
+COST: free
+ROUTE: via eoworks.ca or directly to the provider
+URLS: https://eoworks.ca/about-us/service-providers/ — LOADED-OK · https://eoworks.ca/jobseekers/locations/ — LOADED-OK, addresses NOT recoverable (JS dropdown)
+CONTACT: ⚠ **NONE — I have no address or phone for any individual provider.** Test 5 (verifiable contact) is NOT met
+CURRENCY_EVIDENCE: live SSM roster; corroborated by the 2022-09-16 council report naming "March of Dimes, Corbrook, JVS, RNC, Access, Job Skills, Costi, YMCA, TDSB, VPI, Thornhill"
+FINDER_CONFIDENCE: high that these are the designated York providers; medium-low on anything operational
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: The five disability-designated providers clear the project's disability-relevance rule; the general/newcomer/Francophone providers (ACCES, AFRY, CICS, Centre Francophone, COSTI, Job Skills, JVS Toronto) are routing knowledge, not rows. ⚠ **A per-catchment designation difference to respect: RNC carries a disability stream in Peel but is listed General in York — do not assume the stream is available in York without checking.** The settling step is one browser pass on the EOWorks location finder, or loading each org's own site, to get addresses and phones.
+SOURCE_SECTION: 04_provlocal.md — "The YORK catchment provider roster"
+
 ---
 
 ## RECORDS PENDING SUB-AGENT B
