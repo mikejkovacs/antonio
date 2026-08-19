@@ -149,12 +149,34 @@ or critical home repairs"*, a home-value cap and an income threshold — that **
 supports**. The row's own notes already concede it: *"Current indexed figures not published — confirm
 with Housing Services."*
 
-**Verdict: APPLY, as a confidence downgrade plus a phone item — NOT as an ending.** Finder 05 was right
-not to call the program dead: every 404 was a *guessed* URL, and Council delegated eligibility changes to
-the Commissioner, so no report trail would exist even if it were running. What is established is that
-**we cannot currently point a York homeowner at a page that describes this program.** That is a
-different and more honest defect than "it ended", and it is exactly the shape the runbook warns about —
-a landing page standing in for a program page.
+**⬆ UPGRADED 2026-08-19 by the gap-filler and the critic, independently — this is now the highest-severity
+row defect in the sweep.** The original verdict below ("downgrade + phone, NOT an ending") was correct on
+the evidence then available. Three further enumerations, **none of them a guessed URL**, have since made
+the absence positive rather than merely unevidenced:
+
+1. **The Region's own sitemap** (`york.ca/sitemap.xml` → `?page=1`/`?page=2`, **3,292 URLs, `lastmod`
+   2026-08-19T10:00**) does not contain it.
+2. **The Region's 582-document `/resource/` policy library** does not contain it.
+3. **Council's own Subject Index under "H", for the entire November 2022 – June 2026 term**, does not
+   contain it. An exact-phrase eSCRIBE search finds the program in **one** document — the Committee of
+   the Whole package of **2023-04-13** — and nothing after.
+4. Independently, the critic drove york.ca's Solr search (`?search="Home Repair Program"`) and got **5
+   results, all council/committee records dated April 2016 and November 2014, and zero live pages.**
+
+**Verdict: the program is gone, and we present it as live.** Our row tells a York homeowner there are
+**$5,000 accessibility grants with year-round intake**. ⚠ **No termination date was found**, and the
+delegated-authority clause explains why — *"the Commissioner… approves all projects and allocations"* —
+so a quiet wind-down leaves no paper. **The phone item therefore stands, but it is now a confirm-the-date
+call, not an open question.**
+
+**Required edit, and it is not just a confidence downgrade: empty the `overview_url`, `eligibility_url`
+and `apply_url` or repoint them at Access York.** Every URL the row carries actively misdescribes what a
+family will find — they resolve to a hub page naming 16 programs, none of them this one. A wrong URL on a
+dead program is worse than no URL, because it looks like verification.
+
+**What still stands from the original assessment**, and is worth keeping: the 2014 Council report
+ratifies two of the row's hardest-won notes — York **declined** Ontario Renovates for homeowners, and the
+$50,000 forgivable loan is the housing-**provider** stream, not a homeowner benefit.
 - Corroborating and worth keeping: the 2014 Council report finder 05 recovered **ratifies two of the
   row's notes** — York declined Ontario Renovates for homeowners, and the $50,000 forgivable loan is the
   housing-*provider* stream, not a homeowner benefit. So the row's hardest-won distinction is sound.

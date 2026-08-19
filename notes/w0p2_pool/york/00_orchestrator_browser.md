@@ -508,9 +508,31 @@ The grid cell is `public_health_dental`, described as a *"Public-health dental c
 child)"*. **What this handbook establishes is a Region-administered dental BENEFIT delivered through a
 third-party claims administrator and a private practitioner network — not a clinic.** Those are
 different shapes of answer for a caregiver ("go to this clinic" vs "call Access York for a letter,
-then take it to any participating dentist"). **Finder 03 must still establish separately whether York
-Region Public Health operates actual dental clinic sites**, and the disposition should say which of
-the two the cell is being filled with. Do not close the cell on this document alone.
+then take it to any participating dentist").
+
+### ✅ RESOLVED 2026-08-19 — York has BOTH, and there are FIVE clinics, not four
+The open question above ("does York Region Public Health operate actual clinic sites?") is now closed
+from two directions:
+- **The gap-filler established that it does** — York Region Public Health operates dental clinics, with
+  four addresses published on york.ca while the page's own prose says **five**. Finder 03 had flagged
+  exactly that contradiction and left it for a phone call.
+- **The critic resolved the contradiction without a call**: the fifth clinic is real and sits in a
+  registry rather than on the Region's Locations block — `211central.ca/record/92990103/`, **"Dental
+  Clinics - Sutton", 20849 Dalton Rd, Georgina**, operated by York Region Community & Health Services
+  (Public Health), Children and Youth Dental 0–17 plus a seniors stream, **Fees: None**, Health
+  Connection 1-800-361-5653, **record last updated 2025-11-24**.
+
+**So "five" is the correct count and the defect is york.ca's own Locations block, not its prose** — the
+opposite of the tentative reading. And it inverts finder 03's provisional conclusion that *"Georgina /
+northern York has no listed clinic"*: **northern York does have one.** The residual phone item survives
+but is now a confirm-a-known-site call, not an open hunt.
+
+⚠ Note 20849 Dalton Rd is a **shared community building** — Community Living Georgina and Routes
+Connecting Communities publish the same street address. Do not treat co-located addresses as a data error.
+
+**Cell disposition: `public_health_dental` is filled on BOTH shapes** — a Region-administered benefit
+(this handbook) *and* five public-health clinic sites. The row must carry both, because they answer
+different questions.
 
 **Local copy retained** at the session scratchpad as `york_ow_dental.pdf` (not committed — it is a
 478 KB third-party PDF; the URL plus this extract is the durable record).

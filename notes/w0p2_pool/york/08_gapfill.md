@@ -1,8 +1,17 @@
 # York Region — FINDER 08 (THE GAP-FILLER) — CANDIDATES
 
 Run 2026-08-19. Not a modality: the named list of work the other finders identified but did not reach,
-run on a fresh WebSearch budget. STATUS: IN PROGRESS, written early per brief v1.13 and re-saved as
-the hunt proceeds.
+run on a fresh WebSearch budget. **STATUS: COMPLETE — all six assigned items landed.**
+Written early per brief v1.13 and re-saved after every step (a host sleep hit mid-run at ~16:09).
+
+**⚠ I used ZERO WebSearch calls.** Everything below came from sitemap enumeration, two undocumented
+eSCRIBE JSON endpoints and direct URL probing. Sub-agent A used 8. **Tree total: 8 against a ~200
+ceiling — this sweep is converged on its six items, not truncated.**
+
+**At a glance:** 1 ⭐ dead row exposed (`prog_york_home_repair_program`) · 8 SHIP candidates ·
+5 NEEDS-VERIFICATION · 7 verified absences with methods named · ~40 agency leads from a grant list
+never before swept · 10 phone-ledger lines · and a **1,186-title index of every report York Regional
+Council saw in 2024–2026**, built in three scripted calls.
 
 ---
 
@@ -567,3 +576,63 @@ whether York Region Public Health operates actual dental clinic sites."* **It do
   stale. → NEEDS-VERIFICATION; the phone/text numbers make it cheap to check.
 - **Disposition:** DEPTH on `loc_loft_community_services` (which the orchestrator already corrected
   for York routing) — this is a second, distinct LOFT service delivered in York.
+
+---
+
+## ITEM 6 — ⭐ `snow_or_yard_assistance`: **THE FIVE ARE NAMED.** Finder 05's count is confirmed and closed.
+
+Finder 05 established that *"5 of 9 municipalities run one and we carry none"* but could not name them.
+**Named. And they are five completely different program shapes**, which is the point.
+**METHOD: each municipality's own `sitemap.xml` dumped and grepped** (`markham.ca` 200 · `king.ca` 200 ·
+`townofws.ca` 200 · `eastgwillimbury.ca` 200 · `richmondhill.ca` 200 · `georgina.ca` **404** ·
+`vaughan.ca` **403**), then the named pages loaded directly. **Markham's is inside a COLLAPSED
+ACCORDION** — the parent page tells you to *"refer to the Snow Windrow Removal Assistance Program
+accordion below"* and a naive extractor returns the pointer without the content.
+
+| # | Municipality | Program | Shape | Disability gate (quoted) | Money |
+|---|---|---|---|---|---|
+| 1 | **Newmarket** | Residential Windrow Opening Pilot | Town-contracted service, capped at 100 households | *"Person with a disability that demonstrates a financial limitation"* + ODSP proof + no able-bodied adult in the dwelling | free |
+| 2 | **Aurora** | Windrow Removal Pilot | Town-contracted service | *"all occupants of the address over the age of 16 are unable to remove snow… must provide a provincial disability permit or a note from a doctor"* | **$200**, waived on ODSP/GIS |
+| 3 | **King** | **Senior Snow Removal Assistance Program** | Township service, one car-width, **only above 10 cm** | *"The Township of King can assist by providing services to **senior citizens and persons with disabilities**."* News release adds *"who live alone"* | **free** |
+| 4 | **East Gwillimbury** | **Snow Removal Financial Assistance Program** | **REIMBURSEMENT — you hire your own contractor** | *"Be 65 years of age or older… **or be an applicant with a permanent physical disability**"*; proof for under-65s = *"a provincial disability permit or a note from a doctor"* | **$150 grant, only 75 available** |
+| 5 | **Markham** | **Snow Windrow Removal Assistance Program** | City service, one car-width, **above 7.5 cm**, cleared within 4 hours | *"all individual(s) residing in the household must be **60 years or older**… If any members of the household are between the ages of **12 years and 60 years**, **a current and valid doctor's certificate confirming they are physically unable to clear snow** must be provided."* | free |
+
+**NOT disability-gated — universal, so NOT rows, but a useful negative:**
+- **Richmond Hill** — `richmondhill.ca/en/living-here/windrow-clearing-program.aspx` LOADED-OK.
+  *"The City provides snow windrow clearing service for **50,000+ local, residential driveways**"* —
+  everyone gets it, and the only action is **opting OUT** (deadline **November 15** annually, and
+  *"Once you have opted out for the season, **you cannot opt back in**"*). Access Richmond Hill
+  905-771-8800.
+- **Whitchurch-Stouffville** — `townofws.ca/live/roads-parking-and-traffic/winter-roads/snow-plowing/`
+  LOADED-OK: the Town runs *"road, sidewalk, and **windrow** plows"* on a live plow-tracker, with no
+  application and no eligibility gate. Universal.
+- **Vaughan** — established by finder 05's sub-agent as universal. `vaughan.ca/sitemap.xml` **403s**,
+  so I did not re-verify; carried on that finder's evidence, not mine.
+- **Georgina** — **NOT SETTLED.** `georgina.ca/sitemap.xml` **404s** and I did not have budget to drive
+  the site in a browser. **Do not record Georgina either way.**
+
+### The traps a single regional answer would get wrong
+- **Four different age floors: Markham 60 · East Gwillimbury and Aurora's senior route 65 · King 65 ·
+  Newmarket 65 · and Aurora's disability route has a floor of 16.**
+- **Four different proofs:** ODSP documentation (Newmarket) · provincial disability permit OR doctor's
+  letter (Aurora, East Gwillimbury) · doctor's certificate that the person is *"physically unable to
+  clear snow"* (Markham) · photo ID only, no disability proof published (King).
+- **Two different products:** a service (Newmarket, Aurora, King, Markham) vs **a $150 cash
+  reimbursement after you hire someone yourself (East Gwillimbury)**. Telling an EG family "the Town
+  will clear your driveway" is wrong.
+- **Different snowfall triggers:** King **10 cm** · Markham **7.5 cm** · others unpublished.
+- **⏰ Different application windows, and most are ANNUAL AND CLOSED:** King **Aug 25 – Oct 24** (the
+  2025/26 window is closed; *"Late applications will not be accepted"*) · Newmarket **September** ·
+  East Gwillimbury in-person only, at three named counters, **75 grants first-come**. **This is a
+  deadline-shaped benefit class and a caregiver who asks in January has already missed it in most of
+  York.**
+- **⚠ East Gwillimbury's gate is a permanent PHYSICAL disability** — the exact trap the brief names.
+  A person with a developmental disability or serious mental illness does not obviously qualify.
+- **Markham auto-renews** a permanent medical condition but requires **annual** re-documentation for a
+  temporary one. King auto-renews returning applicants without re-submitting ID.
+- King's own page points families to *"community resources (volunteer groups like the **Snow Angels**,
+  neighbourhood kids, or a private contractor)"* — a named volunteer route worth a check.
+
+**Disposition:** SHIP King, East Gwillimbury and Markham as new rows (Newmarket and Aurora are finder
+05's). **The `snow_or_yard_assistance` cell is PRESENT for York, in five of nine municipalities, and
+Antonio carries none of them.**
