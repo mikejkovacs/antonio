@@ -1,9 +1,11 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1 DONE; W0 Part 1 DONE + SHIPPED 2026-08-17 (Halton 25→83 rows; locked decision 4 REVERSED — everyday names re-admitted, cue-gated, gap-based attach; slice budget 60K/80K + served-prefix 320K/350K). Next: W0 Part 2 (five research retros) then W1. Plan: notes/ontario_expansion_plan.md."
-metadata:
+description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1/W0-Part-1 DONE. W0 Part 2 HALF-DONE 2026-08-18: Toronto swept + converged, 7 corrections SHIPPED ($3.34 gate); Toronto ROW BUILD + Hamilton/Peel/York/Simcoe sweeps remain (stopped by monthly spend limit). Review 2026-08-19: ≤2-critic bar gained a category-coverage check; corrections-pass shipping RATIFIED. Next: resume W0 Part 2 (paste block updated, pastes clean). Plan: notes/ontario_expansion_plan.md."
+metadata: 
   node_type: memory
   type: project
+  originSessionId: 8d91929e-400b-4587-b88f-6d21a5a59441
+  modified: 2026-08-19T14:20:05.511Z
 ---
 
 **Design target (owner, 2026-08-11): every resident of Ontario.** Federal + provincial-ON apply to every user
@@ -268,10 +270,43 @@ REASONED raise, not measured-safe; Niagara (12 municipalities) is the real test.
 **W1/W2 inherit:** budget verification as work (~25% of a curated backlog moved; two defunct
 programmes caught incl. Project Lifesaver) · commit the POOL not the scorecard (`notes/e0d_pool/`,
 runbook v1.12) · a quiet assertion looks like a passing one (splice deleted 7 scenarios; gate diff
-read clean — harness guard still TODO) · phrasing-vs-behaviour assertions ×4 → paired negative
+read clean — harness guard SHIPPED in Part 2: every scenario must produce a machine verdict, runs
+inside `regenerate_artifacts.sh`) · phrasing-vs-behaviour assertions ×4 → paired negative
 probes (`scripts/test_grounding_assertion_negatives.py`, 16 probes) · the province-wide funder
 register (`notes/provincial_funder_register.md`) — reuse, never re-sweep aggregators · the
 re-admission gate bundled THREE changes as a declared one-time exception to one-change-per-arm
 (ruling in the plan's W0 DONE record; not precedent) · the permanent grounding canary must be an
 OUT-OF-PROVINCE real city (data can never fix it; an invented town has no training knowledge to
-leak) — add in Part 2 alongside scenario 60.
+leak) — SHIPPED in Part 2 as scenario 61 (Vancouver) with paired negative probes.
+
+
+## SESSION W0 Part 2 ⏸ HALF-DONE 2026-08-18 — Toronto corrections LIVE; row build + four areas remain
+
+**Toronto swept to convergence; 7 verified corrections SHIPPED + LIVE** (5 programs + 2 resources;
+narrow gate $3.34, 15 matcher-computed scenarios, 0 regressions, core byte-identical) — led by
+Fair Pass (monthly pass ends 2026-08-31, fare capping at 47 trips replaces it), COHB (allocation
+cut ~80%, referral-only), TPH dental (adults 18–64 under CDCP — the City's own two pages
+contradict each other). **Stopped by the monthly agent spend limit**, not a finding: the Toronto
+ROW BUILD (166 SHIP candidates, 508 records lacking eligibility prose in `notes/w0p2_pool/`) and
+the Hamilton · Peel · York · Simcoe sweeps were never started.
+
+**Measured, inherit everywhere:** retro cost ~29% of a full area — **a FLOOR, not an estimate**
+(four finders hit the search ceiling) · **the WebSearch 200 cap is per AGENT-TREE** — sub-agents
+drain their parent finder's budget, inverting how E0c/E0d costed fan-out · a source's own
+disability tag is not a scope filter (Toronto's picker: 41 programs, its disability filter
+returns 6) · a correction can be a correction to the WORLD, not to us (3 of the flagged fixes
+would have damaged already-correct rows) · **a row can be right and wrong on the day it's read** —
+"ENDED Aug 31" told an August family the pass was gone; both versions graded PASS, only the hand
+read caught it (future-dated edits must read true in both windows — runbook item 11).
+
+**Frontier review 2026-08-19 (applied + committed `c20052f`):** the **≤2-critic-finds bar now
+also requires the critic to name category axes with ZERO finder coverage** — Toronto converged
+with four axes never swept (Indigenous-specific · francophone · EarlyON specialized ·
+fee-for-service); such an axis is swept before an area counts done · **corrections-pass shipping
+RATIFIED as a standing rule** (verified edits to existing rows, core byte-identical, narrow gate —
+may ship ahead of a row build; row builds still ship area-complete) · the brief's "no canary rode
+the gate" was REFUTED from the repo (canaries 54/56 attach hamilton/toronto by design and rode
+both arms; no canary-per-gate rule needed) · the deferred **ODSP-ES core encoding** ("only for
+First Nations sites"; Halton's row stands) is assigned to ride W1's full gate ·
+`notes/w0p2_runbook_items.md` holds **11** findings awaiting ONE versioned runbook edit. **The
+Part 2 paste block in the plan was updated and now pastes clean.**
