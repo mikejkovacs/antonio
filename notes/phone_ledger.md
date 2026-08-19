@@ -358,3 +358,10 @@ the program, and future areas should go straight to the phone rather than spendi
   not be shipped on that alone.
   SOURCE: Wayback CDX `web.archive.org/cdx/search/cdx?url=uphub.ca&matchType=domain`
   STATUS: open — finder 06.
+
+**Added later the same day, after the spend limit was raised and finder 04 completed its sub-agent's unfinished items:**
+
+| Area | Row | Missing fact | Question to ask | Number | Added | Status |
+|---|---|---|---|---|---|---|
+| york | `prog_york_home_repair_program` ⚠ **CARRIED ROW, LIVE TODAY** | **Is the program still open, and what is the current maximum grant?** The row says $5,000. Descriptions in circulation say $7,500/yr with a $15,000 lifetime max, but nothing first-party could be found: the program is absent from all 15 of york.ca's housing child pages, `york.ca/homerepair` has 404'd since at least 2024-05-18 (Wayback CDX), and york.ca's site search is a Solr/AJAX widget a fetch-only agent cannot drive. **Council legislated indexing in 2014, so a never-updated figure is stale by construction.** ⚠ The Toronto sweep MEASURED the same shape once already — Toronto Renovates had a live-looking page for a discontinued program | "Is the Home Repair Program still accepting applications in 2026? What is the maximum grant per year and the lifetime maximum, and what are the current income and home-value thresholds?" | Access York 1-877-464-9675, TTY 905-895-4293 | 2026-08-19 | open |
+| york | ADP rows (interaction) | Whether York has any **hospital-based ADP clinic** for seating/mobility or audiology. Southlake, Mackenzie Health and Oak Valley were probed and none advertises one publicly, but the hospital sites were **not exhausted** and `southlake.ca/programs-and-services/` simply 404'd — a fetch-only miss, **explicitly NOT recorded as an absence** | "Do you run an ADP-registered clinic for seating and mobility, or for hearing aids? If not, where do you send York patients who need an ADP authorizer?" | Southlake 905-895-4521 · Mackenzie Health 905-883-1212 · Oak Valley Health rehab 905-472-7525 | 2026-08-19 | open |
