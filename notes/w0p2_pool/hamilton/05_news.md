@@ -175,3 +175,192 @@ candidates, then softer leads.
 ---
 
 *(more to follow — file re-saved as findings land)*
+
+---
+
+## NEW CANDIDATES — surfaced by the City Enrichment Fund grant register
+
+The service manager's grant-recipient list is itself a programme index, and the 2026 round is
+the freshest dated evidence of current operation available for a small charity. Source for all
+of these: **REVISED Appendix "A" to GRA26003, 2026 City Enrichment Fund Recommendations**,
+Grants Sub-Committee **2026-05-20**, 47pp
+(`https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=492572` LOADED-OK), read
+alongside **REVISED Appendix "F" to GRA26003, 2026 CEF Program Area Details** (DocumentId=492576
+LOADED-OK).
+
+**Structural find worth carrying on its own:** the CEF's Sport & Active Living program area has a
+dedicated **"SAL - E Accessibility"** stream — 2026 budget **$28,500**, 4 applications, all 4
+funded, **$19,497** recommended. There is also a **"SAL - D Sport Development/Inclusion"** stream
+(2026 budget $281,175, 40 applications, $153,181 recommended). The Community Services program
+area (2026 budget **$3,032,564**, 167 applications) states its adjudicators "bring lived
+experience and subject matter expertise in the areas of homelessness, children, youth, seniors,
+community capacity building, intimate partner violence, and **persons with disabilities**
+sectors." **This is how Hamilton funds adapted recreation, and the four SAL-E grantees are the
+answer to "what adapted sport exists in Hamilton" — a question our inventory currently answers
+only with Special Olympics Hamilton and the City's own Adapted and Inclusive Recreation.**
+
+### TEAD Therapeutic Riding Centre — including a participant SUBSIDY
+- **What it is:** a therapeutic riding centre on a 98-acre farm in Mount Hope (Hamilton) that
+  also delivers regulated clinical services, and which runs its own fee subsidy.
+- **Who runs it:** TEAD Therapeutic Riding Centre, a registered charity founded 1978 (charity).
+- **Catchment:** not stated on the programs page — **this is a gap in the evidence, not a
+  finding**. Mount Hope is within the City of Hamilton.
+- **Disability hook (quoted):** "Therapeutic riding lessons are offered morning, afternoons and
+  evenings, 6 days a week to support more than **120 riders with a disability**." Summer camp is
+  "fully integrated" for "children with or without disabilities."
+- **Programmes:** Therapeutic Riding Lessons · Summer Camp · **Equine-Assisted Psychotherapy** ·
+  **Occupational Therapy Services** · **Hippotherapy** · Equine Assisted Learning ·
+  **Speech Language Pathology Services** · unmounted grooming.
+- **Ages:** not published on the programs page.
+- **Cost / value — the subsidy (quoted):** "Occasionally, TEAD is able to offer subsidies to
+  participants in need. **Our ability to do this depends on any grants given to us, therefore
+  subsidies are not always available.**" And: "TEAD does not keep subsidy submissions on file;
+  **new forms must be submitted before each session** to be considered."
+- **How to apply:** submit the TEAD Subsidy Request Form + TEAD Subsidy Policy (both PDFs on
+  the page) to **troton@tead.on.ca** *before registration begins*. New riders start with a
+  "New Rider Application".
+- **URLs:** `https://www.tead.on.ca/subsidies` LOADED-OK · `https://tead.on.ca/programs`
+  LOADED-OK · `https://tead.ca/` **does not resolve (curl exit 6, DNS)** — the live domain is
+  **tead.on.ca**, not tead.ca.
+- **Contact:** troton@tead.on.ca (programs, EAL, camp, subsidies) · clinical@tead.on.ca
+  (clinical services) — both from tead.on.ca/programs. No phone or address published on the
+  pages I loaded.
+- **Currency evidence:** CEF 2026 award — "SAL - E4 · TEAD Therapeutic Riding Centre ·
+  Subsidies · rating B · 2025 CEF funding $3,750 · request $7,500 · **2026 recommended
+  $3,750**", in a report dated **2026-05-20**. Site footer "Copyright © 2026".
+- **Confidence:** **HIGH** that the organisation and its clinical/riding programmes are running
+  — the City funded its *subsidy line specifically* in both 2025 and 2026. **MEDIUM** on the
+  subsidy as a dependable benefit, because TEAD itself says it is not always available. That
+  caveat must be carried if this ships.
+- **Modality + provenance:** CEF 2026 grantee register (SAL-E Accessibility stream) → web
+  search to find the live domain → the org's own subsidies page.
+- **New?** **Yes — not in the inventory.**
+
+### Royal Hamilton Yacht Club — RHYC Able Sail
+- **What it is:** an adaptive sailing programme run by the Royal Hamilton Yacht Club.
+- **Who runs it:** The Royal Hamilton Yacht Club (Established 1888) Inc. (charity / club).
+- **Disability hook:** **NOT YET VERIFIED IN THE SOURCE'S OWN PROSE.** "Able Sail" is the
+  recognised Canadian name for sailing for people with disabilities, and the City placed it in
+  the CEF **Accessibility** stream — but per the brief's test 4 I must not infer the hook from
+  the name. **NEEDS-VERIFICATION.**
+- **Currency evidence:** "SAL - E2 · Royal Hamilton Yacht Club · RHYC Able Sail · rating A ·
+  2025 CEF funding $5,753 · request $6,000 · **2026 recommended $5,753**" (2026-05-20).
+- **Confidence:** MEDIUM — funded two years running in the City's Accessibility stream, but no
+  eligibility prose loaded.
+- **New?** Yes.
+
+### Hamilton Aquatic Club — HAC Para Ready Program
+- **What it is:** a para-swimming pathway programme.
+- **Disability hook:** **NOT YET VERIFIED IN THE SOURCE'S OWN PROSE** — same caution as above.
+- **Currency evidence:** "SAL - E3 · Hamilton Aquatic Club · HAC Para Ready Program · rating B ·
+  2025 CEF funding $4,200 · request $7,500 · **2026 recommended $4,200**" (2026-05-20).
+- **Confidence:** MEDIUM. **NEEDS-VERIFICATION.**
+- **New?** Yes.
+
+### Saltfleet Stoney Creek Soccer Club — "SSC - Special Needs & All Abilities Program"
+- **What it is:** a disability/all-abilities stream inside a community soccer club in Stoney
+  Creek (a former municipality now within Hamilton).
+- **Disability hook:** the programme's own registered title names special needs; **eligibility
+  prose not loaded. NEEDS-VERIFICATION.**
+- **Currency evidence:** "SAL - D27 · Saltfleet Stoney Creek Soccer Club Inc · rating A · 2025
+  CEF funding $5,794 · request $7,500 · **2026 recommended $5,794**" (2026-05-20).
+- **Confidence:** MEDIUM.
+- **New?** Yes.
+
+### Flamborough Dundas Soccer Club — "Sport & Active Lifestyles"
+- Funded in the CEF **Accessibility** stream: "SAL - E1 · rating A · 2025 $5,794 · request
+  $27,900 · **2026 recommended $5,794**" (2026-05-20). The application title is generic and
+  gives no disability prose at all. **Confidence: LOW that this is in-scope** — the stream
+  placement is the only disability signal. **NEEDS-VERIFICATION.** Flagged rather than claimed.
+
+### Hamilton Brain Injury Association (HBIA)
+- **What it is:** a community non-profit providing free peer support, drop-in groups and
+  education for adults living with an acquired brain injury, and for their families.
+- **Who runs it:** Hamilton Brain Injury Association, founded 1986 (charity).
+- **Catchment:** "persons with acquired brain injuries **in Hamilton**"; 211 records it as
+  serving the Hamilton area.
+- **Disability hook (quoted):** "Dedicated to improving the lives of **persons with acquired
+  brain injuries** in Hamilton." Services are open to people in Hamilton "who have an acquired
+  brain injury, and their friends and families."
+- **Ages:** adults. Not published as a numeric band on the site — **unverified**.
+- **Cost:** "free drop-in groups and clubs".
+- **Programmes:** Support Groups · Groups/Clubs (free drop-in) · **Peer Support Program**
+  (telephone-based mentoring) · Family Support · Spouse Support · Bikes, Blades & Boards
+  (helmet/injury prevention education).
+- **How to apply:** a **Participant Referral Form** on the site; programme calendar published.
+- **URLs:** `https://www.hbia.ca/` LOADED-OK · `https://www.hamiltonbraininjury.org/` **does not
+  resolve (curl exit 6, DNS)** — hbia.ca is the live domain.
+- **Contact:** **B-20 King St W, Stoney Creek · 289-442-4023** — ⚠ this address and phone come
+  from search-result summaries of 211/Red Book, **not** from a page I loaded myself. Must be
+  confirmed on hbia.ca before it ships.
+- **Currency evidence:** CEF **multi-year** grantee — "MYF - CS - F4 · Hamilton Brain Injury
+  Association · Community Services - Community Capacity Grows · rating A · 2025 CEF funding
+  $18,800 · **2026 recommended $18,800**" (2026-05-20). Multi-year status is stronger evidence
+  of a going concern than a single-year award.
+- **Confidence:** **HIGH** on existence and current operation; **MEDIUM** on the published
+  contact details for the reason given.
+- **New?** **Yes — not in the inventory.** Acquired brain injury is a population our 27 carried
+  organisations do not cover at all.
+
+### Down Syndrome Association of Hamilton (DSAH) — including O.W.L.S. and Owlets
+- **What it is:** a family association for people with Down syndrome running free literacy and
+  speech groups, plus adult programming.
+- **Who runs it:** Down Syndrome Association of Hamilton (charity).
+- **Catchment:** serves individuals with Down syndrome "and their families in the Hamilton and
+  surrounding areas."
+- **Disability hook (quoted):** O.W.L.S. is "a literacy and SLP led speech program for
+  **individuals with Down syndrome of all ages**."
+- **Ages (quoted):** **Owlets "Ages 0-8 are welcome"; O.W.L.S. "ages 8 and older"** — squarely
+  in our 0–65 band.
+- **Cost (quoted):** "Thanks to our generous donors, we provide this program **free to our
+  members**." Membership: free for adults with Down syndrome; **$25/year for families**.
+- **How to apply:** waitlist registration on the OWLS page; "We encourage you to email
+  **contactus@dsah.ca** if you haven't attended before."
+- **⚠ Current state (quoted):** O.W.L.S. groups meet "Thursday evenings" and are "**Currently
+  Waitlisted**." Carry the waitlist, not just the programme.
+- **URLs:** `https://dsah.ca/owls/` LOADED-OK · `https://dsah.ca/` LOADED-OK ·
+  `https://dsahamilton.ca/` **does not resolve (curl exit 6, DNS)**.
+- **Contact:** contactus@dsah.ca (from the OWLS page). No phone or address on the pages loaded.
+- **Currency evidence:** two-sided, and the second half matters. **The 2026 CEF application was
+  NOT funded**: "CS - H26 · The Down Syndrome Association of Hamilton · O.W.L.S. (Opportunities
+  with Literacy and Speech) · **rating D** · 2025 CEF funding **$0** · request $11,000 ·
+  **2026 recommended $0**" (2026-05-20). The programme page is live and the association plainly
+  operates, but it is running OWLS **without** City money and with a waitlist.
+- **Confidence:** **HIGH** that the association and OWLS exist and are family-facing;
+  **MEDIUM** on capacity, given rating D, $0 in both years, and an open waitlist.
+- **New?** **Yes — not in the inventory.**
+
+### Canada Disability Benefit Outreach in Hamilton — Hamilton Roundtable for Poverty Reduction, delivered through the Hamilton Community Legal Clinic
+- **What it is:** a City-funded local outreach project to help Hamilton residents access the
+  **Canada Disability Benefit** — i.e. navigation help for a federal benefit, delivered locally.
+- **Who runs it:** Hamilton Roundtable for Poverty Reduction; the CEF register gives its legal
+  name as **(Hamilton Community Legal Clinic)** — the clinic is the legal entity, and the
+  clinic **is** already in our inventory as `loc_hamilton_legal_clinic`. So this is a **new
+  programme attaching to a carried organisation**, not a new organisation.
+- **Disability hook:** the Canada Disability Benefit is by definition disability-scoped; the
+  application title is "Canada Disability Benefit Outreach in Hamilton". **No eligibility prose
+  from the deliverer loaded — NEEDS-VERIFICATION** before it can be described to a family.
+- **Cost / value:** free to residents (it is outreach). City award: request $14,500,
+  **2026 recommended $5,408**, rating A, 2025 CEF funding **$0** (i.e. **new in 2026**).
+- **Corroborating item:** an ACPD agenda item records "**Tom Cooper, Hamilton Roundtable for
+  Poverty Reduction, respecting a potential partnership with ACPD to develop outreach and
+  education material to inform about the upcoming Canada Disability Benefit**".
+- **Currency evidence:** funded in the 2026 round, report dated **2026-05-20**; the ACPD
+  delegation is independent corroboration from a different committee.
+- **Confidence:** **HIGH** that the project is funded and new in 2026; **MEDIUM** on what a
+  family can actually walk in and get, and through which door.
+- **New?** The **programme** is new to us; its host organisation is already carried.
+- **Why this is worth chasing:** the Canada Disability Benefit is the single newest thing our
+  whole population is trying to navigate, and this is a funded Hamilton-specific helper for it.
+
+### Lower-priority CEF leads (recorded so a later pass need not re-find them)
+- **Sai Dham Food Bank — "Seniors & Disabled Grocery Delivery Program"** — rating C, **2026
+  recommended $0**, 2025 $0. Named for our population but unfunded by the City two years
+  running; national organisation. **NEEDS-VERIFICATION / likely OUT-OF-SCOPE.**
+- **Best Buddies Canada — "The Friendship Program"** — rating C, **2026 recommended $0**. A
+  national programme, not Hamilton-specific. Noted, not pursued.
+- **Lynwood Charlton Centre** (already carried) appears twice, including "2026 OASIS
+  Application", rating A, **2026 recommended $22,666** — useful dated confirmation that a
+  carried organisation is a going concern.
+- **Banyan Community Services** and **Salvation Army Lawson Ministries** (both already carried)
+  also appear in the 2026 register — same value: currency confirmation, not new rows.
