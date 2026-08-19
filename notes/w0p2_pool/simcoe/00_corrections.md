@@ -1169,3 +1169,37 @@ acronym in the relaunch, the row's `name` needs the same treatment as its URLs.
 **Note this row now carries two independent reasons to be re-verified** — this naming flag, and
 FINDER-05-B (the 2026-07-06 recreation user-fee review that closed 2026-07-31). Worth doing once,
 together.
+
+## ORCHESTRATOR-06 — supportyourway.ca is DEAD, and Empower Simcoe is pointing families at it
+**Source:** Toronto V3 verifier, measured live 2026-08-19; passed cross-area and adopted here.
+**Confidence: HIGH.** **Disposition: CORRECTION TARGET FOR THE BUILD — not a phone question.**
+
+**Settles finder 06's escalation.** The contradiction was: Catulpa's material treats the respite
+registry as gone, Empower Simcoe's Family Relief page still points at it.
+
+**Measured, and it resolves cleanly in Catulpa's favour:**
+- `https://supportyourway.ca` — **FAILS the TLS handshake.**
+- `http://supportyourway.ca` — **200, and redirects to respiteservices.com's CLOSURE NOTICE.**
+- That notice is the one already read directly by the orchestrator (`00_orchestrator_browser.md` §9):
+  *"effective April 1, 2025, this site no longer operational… alternative solutions are being
+  explored."*
+
+**So Catulpa is right and Empower Simcoe's page is stale.** A Simcoe caregiver following Empower
+Simcoe's own link lands on a notice telling them the service ended sixteen months ago — **the same
+live failure moment Surrey Place has in Toronto**, where its current referral list (dated
+2025-10-01) still sends families to CHAP via a number dead since April 2025.
+
+**What this changes for the build.** Not our row's facts — Empower Simcoe's Family Relief Program
+is live and shippable (`00_orchestrator_browser.md` §10, with its psych-assessment gate quoted). It
+changes what our answer must NOT do: **never route a Simcoe family to supportyourway.ca or
+respiteservices.com, even though a carried agency's own live page still does.** The working route is
+the Family Relief Program directly — `familyreliefadmin@empowersimcoe.ca`, **705-726-9082 x 2261**,
+39 Fraser Court, Barrie — and Catulpa's `catulparespite@catulpa.on.ca`.
+
+**⚑ The pattern, now measured in two areas, and it deserves a name in the runbook: a carried
+agency's own website can be the stale source.** We check *our* URLs for rot; we do not check whether
+a live agency page is sending families somewhere dead. Both instances were caught only because a
+verifier followed the link rather than confirming the page loaded. **A 200 on a partner's page is
+not evidence the route behind it works.**
+
+**Not a phone question. Do not add it to the ledger.** It is a verified, dated, two-source fact.

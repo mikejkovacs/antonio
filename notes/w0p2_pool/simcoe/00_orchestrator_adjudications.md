@@ -357,3 +357,76 @@ correction if so.
 the method rather than about Simcoe: **the critic step is functioning as a shared, accumulating
 checklist across areas, not just as a per-area gate.** Worth stating in the plan — it is the
 strongest argument yet for running the critic on every area rather than treating it as optional.
+
+---
+
+## ADJ-12 — the Barrie/Orillia defect, stated PRECISELY: matching works, row CONTENT under-claims. And the count is not 10 — it is 17, of which not all should be edited.
+
+**Mechanism, corrected and verified in the code.** Finder 06's SNOWBALL-06-A framed this as a
+matching failure. It is not. Measured:
+
+```
+scripts/locale_match.py → areas_in_text("I live in Barrie")  → ['simcoe']
+                          areas_in_text("I live in Orillia") → ['simcoe']
+scripts/build_locale_matcher.py, lines 24-25, in its own words:
+  "the separated cities Barrie and Orillia, which reach the data only through
+   shard_classify.SEPARATED_CITY_SERVICE_AREA and group into the Simcoe slice."
+```
+
+**A Barrie caregiver reaches the Simcoe slice today.** The routing is carried by
+`SEPARATED_CITY_SERVICE_AREA`, a mapping that deliberately bypasses the crosswalk — which is
+precisely why the empty crosswalk rows in ORCHESTRATOR-03 have gone unnoticed: **nothing routes
+through them, so nothing breaks when they are blank.** The defect is what the family then *reads*.
+
+### The measured count, and why "10" understates it
+
+Rows whose `serves_municipalities` names Simcoe members but omits both separated cities:
+
+**16 rows carry the complete 16-member list and omit Barrie and Orillia:**
+`loc_karis` · `loc_dso_central_east` · `loc_ctn_simcoe_york` · `loc_ysan` · `loc_catulpa_passport` ·
+`loc_empower_simcoe` · `loc_simcoe_legal_clinic` · `loc_county_simcoe_social` ·
+`loc_cnsc_central_east` · `loc_kinark_central_east` · `loc_rvh_childrens` · `prog_simcoe_linx_plus` ·
+`prog_simcoe_subsidized_housing` · `prog_simcoe_ontario_renovates` ·
+`prog_simcoe_discretionary_benefits` · `prog_simcoe_linx_support_person`
+
+**Plus `loc_oh_athome_nsm`** (13 members — correctly excluding the three Central-side ones, and
+still wrongly omitting Barrie and Orillia; ORCHESTRATOR-01). **= 17.**
+
+**⚠ AND FIVE MORE ROWS THAT MUST NOT BE TOUCHED.** `loc_class_south_simcoe` (5) ·
+`loc_clh_dss` (7) · `loc_e3_community` (3) · `loc_community_reach` (4) · `prog_sgb_transitplus` (3)
+are genuinely sub-county agencies. Their omission of Barrie and Orillia is **correct**, and a
+blanket "add the separated cities to every Simcoe row" pass would corrupt all five.
+
+### The per-row rule, because this is not one edit
+
+**Finder 05 independently reached the same caution and it is the right one:** *"Do not blanket-edit
+all five — the two LINX rows may be correctly excluded."* That is a live question, not a formality:
+**Barrie and Orillia both run their own specialized transit** (Barrie Specialized; Orillia's OWLS,
+`00_orchestrator_browser.md` §5), so LINX PLUS+ may deliberately not serve door-to-door *within*
+those cities even though LINX conventional routes 1, 2, 3 and 6 terminate in them. **Ship the wrong
+answer here and a family in Barrie books a service that will not come.**
+
+**So the disposition is: 17 candidate rows, each verified against its own body's published catchment
+before editing — not one sweep.** Three tiers:
+- **Settled already:** `loc_oh_athome_nsm` — evidence in ORCHESTRATOR-01 (the body's own postal-code
+  API returns North Simcoe Muskoka for L4M, L4N, L3V).
+- **Near-certain, still worth one source each:** the County-delivered rows, because the County *is*
+  the CMSM for both separated cities — `loc_county_simcoe_social`,
+  `prog_simcoe_discretionary_benefits`, `prog_simcoe_subsidized_housing`,
+  `prog_simcoe_ontario_renovates`. ⚠ Finder 05 flagged that **simcoe.ca states no catchment on these
+  pages**, and correctly declined to assert it unsourced. The slice prose already says it —
+  *"the County of Simcoe still delivers their social services"* — so the fact is carried; what is
+  missing is a citable source. → one call to Service Simcoe settles all four.
+- **Genuinely open:** the two LINX rows, and the regional bodies (DSO, CTNSY, Catulpa, Kinark, CNSC,
+  RVH, YSAN, Karis, the legal clinic) — each of which publishes its own catchment and should be read.
+
+**This is the Karis lesson running in reverse.** Runbook item 6 says area-by-area onboarding creates
+catchment errors on rows we already carry — Karis was scoped Hamilton-only while serving eleven
+in-scope areas. Here the same mechanism produced the opposite error class: **rows scoped to the
+county's member list when the service area is the county PLUS two cities.** Same cause — a catchment
+written from the area being onboarded rather than from the body's own published reach — and it is
+**~18% of one provider sample there, 17 of ~22 Simcoe-scoped rows here.**
+
+**→ The per-row diff is build-batch gold and is kept in full.** The dossier states the mechanism as:
+*matching works; the served prose under-claims; and the fix is 17 individually-sourced edits, not
+one.*
