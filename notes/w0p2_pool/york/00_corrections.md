@@ -281,6 +281,83 @@ Hall's address as *"2141 Major Mackenzie Dr, **Newmarket**"* — right street, w
 **The lesson is the sharpest in this file: "no program keyed to disability" and "no help available" are
 different findings, and only one of them is an answer.** A universal service is not an absence.
 
+### ⛔⛔ BUILD-BLOCKING — KINARK: three services discontinued agency-wide, and the closed site is IN YORK
+
+**This is the single most dangerous fact in the York pool, because finder 02 named Kinark "the single
+largest miss" (four York offices, MCCSS Lead Agency for child and youth mental health) and the build will
+almost certainly add it. A row written from any Kinark page dated before 2026-02-18 would ship three dead
+services.**
+
+Source: Kinark's own post, *"Kinark Autism Services Update"*, `kinarkautismservices.ca/news/kinark-autism-services-update/`,
+dated **2026-02-18**, recovered by the Simcoe sweep's agency-news finder
+(`notes/w0p2_pool/simcoe/05_news_sub_agency.md` §(a)). Quoted:
+
+> *"Kinark Child and Family Services is announcing changes to our service delivery model, including the
+> **discontinuation of several clinical services** and the **closure of our Thornhill ABA Centre**.
+> **Effective immediately, we are closing our Speech-Language Pathology (SLP), Occupational Therapy (OT),
+> or Psychological Assessment services.** … In addition, **Thornhill ABA Centre will close by the end of
+> March 2026.** … Individuals and partners seeking SLP, OT, or assessment services are encouraged to
+> connect with community-based providers offering these supports. … **All other Kinark sites and programs
+> remain operational.**"*
+
+**⚠ The York-specific point the cross-area note understates: Thornhill is IN YORK REGION** (it straddles
+Markham and Vaughan). So this is **not** a Simcoe fact that happens to touch York — **it is a York site
+closure**, and it lands directly on one of the four York offices our candidate record is built from. Any
+Kinark candidate that lists four York locations must be re-checked against this before it ships.
+
+**Three consequences for the build:**
+1. **The discontinuation is AGENCY-WIDE, not site-specific** — *"effective immediately"*, not "at
+   Thornhill". So SLP, OT and Psychological Assessment are gone from **every** Kinark location, York's
+   included.
+2. **Psychological Assessment is the one that hurts most.** It is directly adjacent to the
+   psychoeducational-assessment area this project treats as its most-leveraged clinical paperwork.
+   **Anything in our data or answers that routes a family to Kinark for an assessment is now wrong.**
+3. **Carry Kinark's own redirection advice**, because it is the honest answer to "then who?" —
+   *"connect with community-based providers offering these supports"*, `autisminfo@kinark.on.ca`,
+   **1-800-283-3377**.
+
+**Method note: this is a VERIFIED PROGRAMME ENDING of the strongest kind** — an absence *stated by the
+provider*, dated, in the provider's own words, with its own redirection advice. It needs no registry leg.
+
+#### ⚠⚠ AND IT HAS ALREADY CONTAMINATED THE POOL — candidate **Y080**, disposition SHIP
+
+`york_pool.csv` Y080, *"Kinark Child and Family Services — York Region"*, is proposed **SHIP**, and its
+`currency_evidence` reads:
+
+> *"the OAP Provider List carries 32 Markham + 32 Oak Ridges + **30 Thornhill** clinician listings plus
+> Concord and Richmond Hill sites — roughly **95 currently-listed clinicians**, which is live-operation
+> evidence of an unusually strong kind"*
+
+**The single strongest piece of currency evidence in that record is partly evidence for a site that shut
+five months ago.** Thornhill ABA Centre closed end of March 2026; the OAP Provider List still lists 30
+clinicians there. Nearly **a third of the "unusually strong" evidence is stale**, and the record's
+confidence was built on the total.
+
+This is worth naming as a method finding, because it is a new shape for this project:
+**⚑ A PROVIDER REGISTRY IS NOT CURRENCY EVIDENCE.** We have long treated "a live intake page" or "a
+current fee schedule" as proof a programme runs. A *third-party provider list* fails that test in a way a
+first-party page does not — **it is updated on the registry's schedule, not the provider's**, so it
+outlives closures by months and reads as freshest exactly when it is most wrong. The same caution applies
+to the healthline and 211 records this sweep leaned on elsewhere: they are excellent for **existence** and
+**catchment**, and weak for **currency**.
+
+**Required before Y080 ships:** drop Thornhill from the site list, remove the clinician count as a
+currency leg (or re-derive it excluding Thornhill), delete SLP / OT / Psychological Assessment from any
+service list, and re-verify the remaining four York sites against Kinark's own pages rather than the
+provider list. **Its disposition should move SHIP → NEEDS-VERIFICATION until that is done.**
+
+**⚠ And what NOT to carry.** Kinark's OPSEU Local 355 strike (Simcoe CYMH, 2026-05-25 → **ended
+2026-08-07**) is **not a row fact** under the standing owner ruling: Layer 1 records the persistent state
+of the landscape, and a strike is not a row edit while a discontinuation is. Do not let the two travel
+together into the build — the strike is resolved and was never in York anyway.
+
+**Also worth capturing while this record is open, and it is province-wide rather than York-specific:**
+Kinark reports that **Registered Behaviour Analysts were added to the CRA's list of eligible medical
+practitioners in July 2025, retroactive to services rendered from 2024-07-01** — claimable as a medical
+expense **only for private out-of-pocket payments, not for services paid with OAP funding**, and only
+with proof-of-payment invoices. That is a federal-tier fact affecting every OAP family in the province,
+not a York row. → flag to the owner for the federal/core tier, not this batch.
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,
