@@ -247,3 +247,70 @@ Health & Well-Being · Getting Around · Financial Support · Other Services**. 
   correction to the *world*, not to us — we carry `loc_oh_athome_hnhb` under the current name — but it
   is worth recording that the City is publishing the old name, because a family searching the City's
   own page for "Home & Community Care Support Services" will land on a redirect at best.
+
+---
+
+# Part 5 — the four blind-spot axes, audited; and the ONE real gap, swept
+
+Toronto measured **zero** coverage on all four axes. Hamilton assigned them explicitly. Audited here
+by grepping every pool file for each axis's marker entities, then sweeping what was thin.
+
+| axis | verdict | where it is covered |
+|---|---|---|
+| **(a) Indigenous-specific** | **COVERED, and at municipal-delivery level** | Hamilton Regional Indian Centre (named by the City as the Housing Emergency Fund's Indigenous door — verified in Part 1) · De dwa da dehs nye>s Aboriginal Health Centre + HRIC FASD and Indigenous Community Mental Health programmes (02) · Niwasa and Kanétskare EarlyON sites (browser §B27) · Native Women's Centre (02) · Ontario Aboriginal Housing Services (Red Book lead) |
+| **(b) Francophone** | **PARTLY covered — the gap was real and is swept below** | CSCHN and the "ON y va" EarlyON network well covered (browser §B27, 02, 03, 04). ⚠ **Conseil scolaire MonAvenir and Conseil scolaire Viamonde special education returned ZERO mentions across the entire pool** — both are already carried, so this is a re-verification gap rather than a discovery gap, but no finder touched them. And the francophone *coordinating* layer had no coverage at all. |
+| **(c) EarlyON specialized developmental** | **COVERED** | "Ask a Professional" — SLP, Resource Consultant, Mental Health Counsellor, Home Management Worker, Subsidy Eligibility Worker — free, walk-in, ages 0–6 (browser §B27); ASCY's three lead-agency programmes with per-programme catchments (04 + Part 2 here); Early Words named as Hamilton's Preschool Speech and Language programme |
+| **(d) Fee-for-service DS agency layer** | **COVERED, and settled as a VERIFIED ABSENCE** | Finder 06 enumerated MyCommunityHub's full API (38 agencies, 1,135 programmes, uncapped): exactly one Hamilton agency (Rygiel) with **zero live programmes**; `cityIds=99` returns `totalCount: 0`. Sub-agent `06_sub_facilitation_oap.md` covered independent facilitation / person-directed planning and the OAP provider layer separately |
+
+## The francophone sweep — what it found
+
+**1. `Centre francophone Hamilton` — verified and ruled OUT-OF-SCOPE, which is itself the finding.**
+`https://cfhamilton.ca/nos-services/` LOADED-OK. 2-140 King St East, Suite 309, Hamilton ON L8N 1B2 ·
+**905.547.5702** · info@cfhamilton.ca. Describes itself as *"la référence socio-culturelle de la région
+Centre Sud-Ouest de l'Ontario"*. Its five service areas are support for francophone organisations,
+social and community activities (conversation circles, mentorship, tutoring, film and reading clubs,
+an LGBTQIA+ club, art workshops), arts and culture (FrancoFEST), socio-economic training for youth
+volunteers, and family/early-childhood day camps.
+**No disability hook anywhere** — the only special populations named are seniors ("Activités pour les
+ainé.e.s"), youth, and LGBTQIA+. Per the standing scope rule, a generic community organisation with no
+disability hook is **routing knowledge, not a row**. Recorded so nobody sweeps it again.
+**So Hamilton's francophone coordinating layer is socio-cultural, not disability-serving** — the
+francophone disability route runs through CSCHN, the ON y va EarlyON sites, and the two school boards.
+
+**2. ⚠ A live REPLACEMENT nobody in the pool had: the French Language Health Planning Entity is gone.**
+> "**The Centre replaces the six regional French Language Health Planning Entities (FLHPE) which has
+> served in their respective roles since 2010.**" — `https://www.entitesante2.ca/en/`, LOADED-OK
+
+- **Entité² de planification des services de santé en français** covered *"Waterloo, Wellington,
+  Hamilton, Niagara, Haldimand, Brant"* and was the body that identified and designated French-language
+  health service providers for Hamilton. It also published a **directory / Locator Map of
+  French-language health providers** for those regions.
+- It has been replaced by the **French Language Health Services Planning Centre / Centre de
+  planification des services de santé en français (CPSSF)**, operational **2025-09-01**, now
+  province-wide. `https://cpssf.ca/en/` — LOADED-OK in a real browser: *"The Centre ensures that the
+  needs of Ontario's Francophone communities are proactively taken into account in the planning and
+  delivery of French-language health services."* Regional contact published: **Annie Boucher, Regional
+  Director, annieboucher@cpssf.ca**.
+- Access notes, recorded rather than worked around: `www.cpssf.ca` presents a **TLS certificate
+  mismatch** (a default Pantheon wildcard cert), and the apex `cpssf.ca` returns a **Cloudflare
+  "Just a moment…" JS challenge** to curl. **No bot check was defeated** — the page was read by loading
+  it normally in a real browser, which passed without any interactive challenge.
+
+**Why this one matters and the United Way one matters differently.** Both are 2025–26 replacements of a
+body our sector points families and providers at. But `entitesante2.ca` **carries its own replacement
+notice on the front page**, while `uwhh.ca` carries none and advertises a future-dated event. That
+contrast is the useful part: *some* superseded organisations signpost themselves and some do not, so
+"the site is live and says nothing unusual" is worthless as evidence either way. **Only a dated
+third-party record settles it.**
+
+**Disposition:** CPSSF is a provincial planning body, not a local service — **not a row** under the
+standing rule that only a provincial programme's *local delivery agent* is a candidate. It is recorded
+because (i) the Entité² → CPSSF replacement is a dated fact of the landscape, and (ii) the Entité²
+**Locator Map of French-language health providers covering Hamilton is an unmined directory** — a named
+lead for the build, not a find.
+
+**3. Still not swept: Conseil scolaire MonAvenir and Conseil scolaire Viamonde special education.**
+Both rows are already carried, and zero finders touched them. `csviamonde.ca/nos-services/education-speciale/`
+301-redirects to an `http://` URL, which the fetch tool will not follow automatically. **Recorded as a
+re-verification gap, not a discovery gap** — and handed to the critic to judge, since a carried row
+nobody re-checked in a completeness sweep is exactly the kind of hole a critic is scored on.
