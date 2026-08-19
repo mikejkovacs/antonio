@@ -852,3 +852,39 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: ABSENCE
 RATIONALE: Method — FULLTEXT (curl → tag-strip → full text including server-rendered collapsed accordions). **Fifth distinct municipal answer on accessible parking. The tally is now: Barrie = free in ANY paid space · Collingwood = free in ALL municipal paid lots · Innisfil = free · Orillia = free ONLY in marked accessible spaces · Oro-Medonte = NO exemption from the resident permit · BWG = NO exemption at all.** `accessible_parking_municipal` cannot be generalised across this service area under any wording; it needs per-municipality rows.
 SOURCE_SECTION: 01_sub_southwest.md — SECTION 2 (BWG)
+
+---
+# GRID CELLS — SETTLEMENT TABLE (the modality's required deliverable)
+
+18 sites: 16 county members + separated cities Barrie and Orillia. "—" = not swept by this modality.
+
+| Municipality | recreation_fee_subsidy | adapted_inclusive_recreation | camp_subsidy | accessible_parking_municipal | snow_or_yard_assistance | low_income_transit_fare |
+|---|---|---|---|---|---|---|
+| **Barrie** | ✅ recACCESS (income-only) | ✅ Inclusion Services + Partners in Recreation | ✅ Camp Access (income) + 1:1 camp subsidy (phone) | ✅ free in ANY paid space | ❌ ABSENCE (source-stated ×2 + Dec 2025 council memo) | ❌ ABSENCE (full fare table read); CNIB free fare exists |
+| **Orillia** | ✅ Rec Financial Assistance, 70% off (income-only) | ✅ Buddy Program + External Support Persons | ✅ Buddy Program (fee → phone) | ✅ free in MARKED accessible spaces only | ❌ ABSENCE (source-stated) | — (universal fare cut to Mar 31 2027; no income fare) |
+| **Midland** | — | — | — | — | — | ❌ no low-income/disability fare on Mid-Pen |
+| **Penetanguishene** | ✅ Access to Affordable Recreation (income-only) | — | ✅ BGC day camp subsidy (income-only) | — | — | ❌ (same Mid-Pen fare table) |
+| **Tiny** | ✅ CARRIED + fee-deferral limb NEW | — | — | — | ⚠ Snow Angels Canada promoted (not a municipal service) | — |
+| **Oro-Medonte** | ✅ CARRIED — intake route changed | — | — | ❌ APP does NOT exempt from resident permit | — | — |
+| **Springwater** | — | ✅ Camp & Rec Inclusion Services (family supplies worker) | ✅ inclusion, family-supplied | — | — | — |
+| **Tay** | — | — | — | — | — | — |
+| **Severn / Ramara** | — | — | — | — | ⚠ Snow Angels Canada named (third-party claim) | — |
+| **Bradford West Gwillimbury** | ✅ Fee Assistance (LICO, income-only) | ✅ Inclusion Services + adapted swim | ✅ 1:1 inclusion, max 1 week/child | ❌ ABSENCE — enforcement only, $350 fine | ❌ ABSENCE — "Snow Angels" is a RECOGNITION scheme, no way to request help | ❌ ABSENCE; support-person pass exists instead |
+| **Innisfil** | ✅ CARRIED — F.A.I.R. confirmed accurate | ✅ A.I.R. inclusion counsellors | ✅ A.I.R. at camps | ✅ free | — | ⚠ Fair Transit Program — hook UNVERIFIED |
+| **New Tecumseth** | — | ✅ Inclusion Support Services 1:1 / 1:2 | ✅ facilitator, max 2 weeks | — | — | — |
+| **Collingwood** | ✅ CARRIED — confirmed live, URL repointed | ✅ Centennial Aquatic Centre adapted aquatics | — | ✅ free in ALL municipal paid lots (incl. waterfront) | ⚠ could NOT settle — no snow page in a 1,207-URL sitemap | — |
+| **Wasaga Beach** | — | ✅ Mobi-mats / Mobi-decks / **4 Mobi-chairs** (borrow route → phone) | — | — | — | — |
+| **Clearview / Essa / Adjala-Tosorontio** | — | — | — | — | — | — |
+| **COUNTY-WIDE** | — | — | — | — | ❌ no municipality provides it; all point at a volunteer platform | ❌ ABSENCE on LINX — "The Cash fare is the same for all transit riders" |
+| **property_tax_relief_disability** | **✅ SETTLED** — one County of Simcoe s.319 row (ODSP any age, up to $250) covers the 16 members with lower-tier intake · **Barrie has its own** (ODSP, no age floor) · **Orillia UNSETTLED → PHONE** |
+
+## WHAT THIS MODALITY DID NOT SETTLE (handing forward honestly)
+- **Orillia s.319 property-tax by-law** — phone ledger. Absence is NOT the safe default (Barrie and the County both have one).
+- **Collingwood snow/yard assistance** — no snow page in a 1,207-URL sitemap; genuinely unsettled, not an absence.
+- **Innisfil property-tax relief**, and the **Innisfil Fair Transit Program's** disability hook (inside an unloaded PDF).
+- **Collingwood Affordable Recreation** — the two linked PDFs were not loaded; they hold both the dollar figures our row carries and any disability hook.
+- **Wasaga Beach Mobi-chair borrowing route** — exists, unpublished; the Town itself says it is fixing the signage gap.
+- **We Are The Villagers** — the intake body for two rows we already ship, never verified against its own site.
+- **`prog_barrie_attendant_card`** — our row's own open question (card fee / validity / certification) is still open; the application form was not loaded.
+- **Adjala-Tosorontio, Essa, Clearview, Severn, Ramara, Tay** returned little; SUB-NORTH and SUB-SOUTHWEST both report these as genuinely thin rather than under-swept, but a second pass on Essa and Adjala-Tosorontio would be cheap insurance.
+- **Seven BWG fitness/accessibility pages fetched but not mined** — SUB-SOUTHWEST flags `time-together-in-movement-and-exercise` and `rehabilitation-programs` as likely further finds.

@@ -1,6 +1,6 @@
 # FINDER 07 — SUB-AGENT A: INDIGENOUS AXIS — County of Simcoe (+ Barrie, Orillia)
 
-STATUS: IN PROGRESS (written early per host-sleep protocol; re-saved as the hunt proceeds)
+STATUS: COMPLETE — 2026-08-19
 
 ## BASELINE
 `grep -oih "indigenous|first nation|métis|metis|beausoleil|friendship centre|aboriginal|anishina|native " data/*.csv`
@@ -351,7 +351,243 @@ STATUS: IN PROGRESS (written early per host-sleep protocol; re-saved as the hunt
 - **Confidence:** LOW — a phone extension is not a documented programme.
 - **Modality + provenance:** Rama directory PDF.
 
+### Dnaagdawenmag Binnoojiiyag Child & Family Services — Education Liaison  ★ TOP FIND
+- **What it is:** An Indigenous child-and-family agency worker who advocates for Indigenous students inside the school system — specifically on special-education placements, IEPs and modified days.
+- **Who runs it:** Dnaagdawenmag Binnoojiiyag Child & Family Services (Indigenous Child Well-Being Agency; Registered Charity 830618088RR0001). Head office Hiawatha First Nation; **five offices inside the target geography** (see catchment).
+- **Catchment:** DB's published "Communities" list includes **Beausoleil First Nation** and **Chippewas of Rama First Nation** — both Simcoe First Nations — plus Georgina Island, Hiawatha, Alderville, Scugog Island, Moose Deer Point, Wahta Mohawks and Tungasuvvingat Inuit. Its "Local Offices" page publishes **five in-geography addresses**: **Barrie — 64 Cedar Pointe Drive, Unit 1405, Barrie ON L4N 5R7**; **Midland — 175 Yonge St, Midland ON L4R 2A7**; **Beausoleil First Nation — 9 Zhingwak Miikan, Christian Island ON L9M 0A9**; **Cedar Point — 3 Dock Lane, Christian Island (Cedar Point) ON L9M 0W5**; **Rama First Nation — 6036 Rama Road, Suite 300, Rama First Nation ON L3V 6H6**. Service-area confirmation: DB names **"Simcoe Muskoka Family Connexions 1-800-461-4236"** as one of its five after-hours CAS partners "in our service area."
+- **Disability hook:** VERBATIM, and it is explicit special-education advocacy — **"We advocate in specialized classroom placements, alternative learning opportunities, increasing or decreasing modified days, visuals, data tracking, modifications, understanding an Individual Education Plan (IEP), relationship building, educating the school on the barriers our youth may be facing, transition planning, attending school meetings, and ensuring the youth and family understand the information given by school board professionals."** Also: "We connect youth to an Indigenous Consultant within the School Board... We also support school-related transportation and funding opportunities."
+- **Ages:** children and youth in the education system; not numerically bounded.
+- **Cost / value:** not published (a funded child-well-being agency service; no fee named).
+- **How to apply:** main line 1-844-523-2237 or info@binnoojiiyag.ca; office hours Monday–Friday 8:30am–4:30pm.
+- **URLs:** parent https://www.binnoojiiyag.ca/ LOADED-OK (200; `dnaagdawenmag.ca` and `dbcfs.ca` both curl 000 — the live domain is `binnoojiiyag.ca`) · child https://www.binnoojiiyag.ca/service/education-liason/ LOADED-OK (200, note the misspelled slug "liason") · https://www.binnoojiiyag.ca/about/communities/ LOADED-OK · https://www.binnoojiiyag.ca/contact/local-offices/ LOADED-OK · https://www.binnoojiiyag.ca/contact/ LOADED-OK
+- **Contact:** 1-844-523-2237 · info@binnoojiiyag.ca · main office 517 Hiawatha Line, Hiawatha ON K9J 0E6 — from /contact/. Per-office street addresses from /contact/local-offices/.
+- **Currency evidence:** STRONG. WP REST `modified`: `/careers/` **2026-08-17** (two days before this sweep), `/child-rights/` 2026-07-16, `/` 2026-07-08, `/contact/` 2026-03-11, `/contact/local-offices/` 2025-08-06. Footer reads "© 2026". A dated open-house notice names "each of our regional offices, Peterborough, Oshawa and Rama First Nation."
+- **Confidence:** HIGH — verbatim IEP/special-education prose, five published in-geography addresses, a site edited two days ago.
+- **Modality + provenance:** hypothesised in the brief as "check whether Simcoe is in catchment" — **answer: yes, emphatically.** Found by domain probing (two of the three guessed domains were dead), then WP REST `/wp-json/wp/v2/pages` enumeration, then href harvest of `/services/` to reach an unlisted `service` custom post type. Zero WebSearch.
+
+### Dnaagdawenmag Binnoojiiyag — Jordan's Principle and Post-Majority Care (Opportunities & Funding Specialists)  ★ TOP FIND
+- **What it is:** Named specialists who act as a family's **authorized representative** to research, prepare, submit — and **appeal** — Jordan's Principle and other Indigenous funding requests.
+- **Who runs it:** Dnaagdawenmag Binnoojiiyag Child & Family Services.
+- **Catchment:** as above — member communities include Beausoleil FN and Rama FN; offices in Barrie, Midland, Christian Island (×2) and Rama.
+- **Disability hook:** VERBATIM — the page's own framing is a disability story: "Jordan River Anderson was born in 1999 with **multiple disabilities** and stayed in the hospital from birth... the federal and provincial governments could not agree on who should pay for his home-based care." Service: **"Our Opportunities & Funding Specialists can act as authorized representatives to help in the following ways: Research applicable funding for First nations, Inuit and Métis children, youth and families; Prepare and submit requests; Access approved products, services and supports; and **Submit appeals when requests are denied**."** Scope line: "Helping First Nations, Inuit and Métis children, youth and families get access to and secure funding to meet their needs."
+- **Ages:** children and youth; Post-Majority Care extends past 18 (the age band is not numerically published here).
+- **Cost / value:** no fee; the value is the ISC funding secured.
+- **How to apply:** 1-844-523-2237 / info@binnoojiiyag.ca.
+- **URLs:** https://www.binnoojiiyag.ca/service/jordans-principle-and-post-majority-care/ LOADED-OK (200)
+- **Contact:** 1-844-523-2237 · info@binnoojiiyag.ca.
+- **Currency evidence:** site-wide as above (`/careers/` modified 2026-08-17; "© 2026" footer).
+- **Confidence:** HIGH — quoted service description, explicit appeals function, in-geography offices.
+- **Modality + provenance:** `/services/` href harvest. **This is the second, independent Jordan's Principle route into Simcoe** — Beausoleil FN has its own in-house Navigator (above) AND is a DB member community. Worth modelling as two distinct front doors, not one.
+
+### Dnaagdawenmag Binnoojiiyag — Coordinated Service Planning / Urgent Response
+- **What it is:** An Indigenous version of Ontario's coordinated service planning — one planner who builds a single cross-sector plan for a family and holds the connections to health, education, rehabilitation and community services.
+- **Who runs it:** Dnaagdawenmag Binnoojiiyag Child & Family Services.
+- **Catchment:** as above (Barrie, Midland, Beausoleil, Cedar Point, Rama offices).
+- **Disability hook:** VERBATIM — **"A Coordinated Service Planner will meet with you and your family to better understand your current physical, emotional, spiritual, and mental needs. Together, you will create a roadmap connecting your family to critical support services in health, education, **rehabilitation**, and community."** Also: "Service Coordination ensures services are not only accessible but also integrated in a way that reflects family values and preferences." **CAVEAT:** the page never says "complex special needs" or "multiple service providers" — the wording of the provincial CSP eligibility test is NOT reproduced here. The disability relevance is carried by "rehabilitation" and the multi-provider coordination function, not by a quoted eligibility rule.
+- **Ages:** not published on this page.
+- **Cost / value:** not published.
+- **How to apply:** 1-844-523-2237 / info@binnoojiiyag.ca.
+- **URLs:** https://www.binnoojiiyag.ca/service/coordinated-service-planning-urgent-response/ LOADED-OK (200)
+- **Contact:** 1-844-523-2237 · info@binnoojiiyag.ca.
+- **Currency evidence:** site-wide as above.
+- **Confidence:** MEDIUM-HIGH — the service is real and in-geography, but the eligibility prose is softer than the programme name implies. Confirm by phone whether this is the funded provincial CSP stream before mapping it onto CTNSY's role.
+- **Modality + provenance:** `/services/` href harvest.
+
+### Dnaagdawenmag Binnoojiiyag — Nursing (pre- and post-natal home visiting)
+- **What it is:** Agency nurses working 1:1 with Indigenous families through pregnancy and the first months, including home visits.
+- **Who runs it:** Dnaagdawenmag Binnoojiiyag Child & Family Services.
+- **Catchment:** as above.
+- **Disability hook:** WEAK / NO-ELIGIBILITY-PROSE. The closest lines are "**Substance Use**: Raising awareness of the effects of substance use and exposure during pregnancy" (an FASD-prevention framing, not an FASD service) and "Home Visits: Regular visits by our nursing staff to ensure the health and well-being of both mother and baby." No disability eligibility test. **Lead, not a find.**
+- **Ages:** prenatal and infant.
+- **Cost / value:** not published.
+- **How to apply:** 1-844-523-2237. Printed "Information Postcards" (Bundle / Medicine / Tikinagan) are offered for download.
+- **URLs:** https://www.binnoojiiyag.ca/service/nursing/ LOADED-OK (200)
+- **Contact:** 1-844-523-2237 · info@binnoojiiyag.ca.
+- **Currency evidence:** site-wide as above.
+- **Confidence:** LOW as a disability row.
+- **Modality + provenance:** `/services/` href harvest.
+
+### Métis Nation of Ontario — Community Support Services Program (Midland site)  ★ TOP FIND
+- **What it is:** A Métis-delivered community support programme that keeps chronically ill people in their own homes, backs up their unpaid family caregivers, drives them to appointments — and **helps fill out ODSP forms**. It runs from a **Midland** site, inside County of Simcoe.
+- **Who runs it:** Métis Nation of Ontario, Healing and Wellness Branch. "The Program is funded by the province of Ontario." Locally anchored by the **Georgian Bay Métis Council**, 845 King Street, Unit 10, Midland ON L4R 0B7.
+- **Catchment:** VERBATIM — "The CSS Program is **available to all Indigenous people who wish to access our services**" (i.e. not Métis-only), and "The Community Support Services Program is available in the following Métis Communities across Ontario: Fort Frances, Kenora, Dryden, Thunder Bay, Sault Ste. Marie, Sudbury, Timmins, North Bay, Ottawa, Bancroft, **Midland**, Toronto, Thorold, Windsor, Kingston, Kitchener." Midland is the in-scope site.
+- **Disability hook:** VERBATIM, and it lands directly on this product's wedge —
+  - **"CSS Coordinators can also provide support with filling out forms, applying for Old Age Security, the Guarantee Income Supplement, ODSP Forms, and other such needs. CSS Coordinators are there to advocate on their client's behalf to help get them the services they need."**
+  - "It provides information, advocacy, and practical support that allows individuals to remain in their homes for as long as possible. It also helps to ease the weight of care provided by informal caregivers such as extended family."
+  - "The Program's primary focus is to help people who are **elderly and/or chronically ill** and who may be experiencing isolation or are having difficulty managing their disease or dealing with a terminal illness."
+  - Caregiver Support Services: "the CSS Program provides advocacy services and information to assist caregivers in their role. Through this service we provide **referrals for respite care** and friendly visits to help reduce isolation for both clients and caregivers."
+  - Medical Transportation: "available to help transport clients to and from medical appointments... Available transportation options include mobility bus services, regional bus services, Via Rail, Hope Air."
+  - Assessment: "The CSS team uses the Common Assessment Tool that is used by all Community Support Services in the Province of Ontario... The majority of our sites use the **InterRAI Screener Tool**."
+- **Ages:** not age-gated in the eligibility prose. The stated focus is "elderly **and/or** chronically ill" — the chronically-ill limb carries the under-65 population. (MNO's separate *Aging at Home Program* is the 65+ stream and is out of V1 scope.)
+- **Cost / value:** no fee published. Medical transport requires "proof of appointment and attendance in the form of a prescription copy, stamped appointment card, doctor's note, discharge papers, or admittance bracelet."
+- **How to apply:** VERBATIM — "To access these services or if you need more information, please contact our Community Support Services Supervisor **Caitlyn Morris at 437-449-3112** or email **caitlynm@metisnation.org**." Provincial line 1-800-263-4889.
+- **URLs:** parent https://www.metisnation.org/programs-and-services/healing-wellness/ LOADED-OK (200) · child https://www.metisnation.org/programs-and-services/healing-wellness/community-support-services-program/ LOADED-OK (200) · https://www.metisnation.org/community-councils/council-contacts/ LOADED-OK (200). **404:** https://www.metisnation.org/community-councils/community-council-contacts/ returned a themed 404 page — the working slug is `/council-contacts/`. Per the runbook rule, a 404 after a relaunch means the URL moved, and here it demonstrably did.
+- **Contact:** Caitlyn Morris, CSS Supervisor, 437-449-3112, caitlynm@metisnation.org · Christian Young, Manager of Senior Supports, 807-276-6993, christiany@metisnation.org · MNO 1-800-263-4889 · **Georgian Bay Métis Council: Ron Lepage, President, 845 King Street Unit 10, Midland ON L4R 0B7, gbmc.ronald.lepage@gmail.com.**
+- **Currency evidence:** MNO site footer "© 2026"; the same site publishes an AGA 2026 page and a "Housing & Homelessness Action Plan Report **2025–2026**." Named incumbents with direct-dial numbers on the programme page.
+- **Confidence:** HIGH — quoted eligibility, a named in-scope delivery site, a named supervisor with a phone number, and an explicit ODSP-form-help service.
+- **Modality + provenance:** WP REST page enumeration on metisnation.org (100 pages) → the REST `search` parameter proved USELESS here (full-text matching returned "Spotlight Q&A" staff bios for every query, including `disability` and `long term care`) → recovered instead by href-harvesting the Healing & Wellness index page. Zero WebSearch.
+
+### Métis Nation of Ontario — Métis Family Wellbeing Program (Midland site)
+- **What it is:** A prevention programme for Métis families working to heal from violence, or whose children are in care or whose youth are justice-involved, delivered by coordinators who build individual and family wellness plans. Runs from a **Midland** site.
+- **Who runs it:** Métis Nation of Ontario, Healing and Wellness Branch; "funded by the Ministry of Children, Community and Social Services."
+- **Catchment:** VERBATIM — "The Métis Family Wellbeing Program is offered in the following Métis communities across Ontario: Thunder Bay, Geraldton, Gravenhurst, Kitchener, Sault Ste. Marie, Blind River, Sudbury, Timmins, North Bay, Haileybury, Chapleau, Cochrane, **Midland**, Mattawa, Ottawa, Northbrook, Peterborough, Owen Sound, Windsor, Toronto, Oshawa, Thorold, Brantford, Brampton."
+- **Disability hook:** NO-ELIGIBILITY-PROSE for disability. The stated target is violence, child-welfare involvement and youth justice: "aims to prevent and disrupt the cycle of violence in Métis families though supportive, preventative, and educational activities for children and youth ages 0 – 18 and their families." The navigation function is real — "MFWB Coordinators can facilitate access to peer counselling, provide advocacy and referral services, **help clients navigate the system**" — but disability is not named. In-geography and worth carrying as routing knowledge; **not a disability row on this evidence.**
+- **Ages:** PUBLISHED — "children and youth ages 0 – 18 and their families."
+- **Cost / value:** not published.
+- **How to apply:** "contact the MNO's Manager of Healing and Wellness **Sam Cressman at samc@metisnation.org**."
+- **URLs:** https://www.metisnation.org/programs-and-services/healing-wellness/metis-family-wellbeing-program/ LOADED-OK (200)
+- **Contact:** samc@metisnation.org; MNO 1-800-263-4889; Georgian Bay Métis Council (Midland) as above.
+- **Currency evidence:** WEAK on the page itself — it carries "Posted: September 7, 2021" and no later revision. Site-wide currency is 2026.
+- **Confidence:** MEDIUM on existence and the Midland site; LOW as a disability row.
+- **Modality + provenance:** Healing & Wellness index href harvest.
+
+### Georgian Bay Métis Council (Midland)
+- **What it is:** The MNO chartered community council for the Georgian Bay area — the local governance body and the front door to MNO programmes for Métis citizens in north Simcoe.
+- **Who runs it:** Métis Nation of Ontario (chartered community council).
+- **Catchment:** the Georgian Bay Métis community; the council's registered address is in Midland, County of Simcoe.
+- **Disability hook:** NO-ELIGIBILITY-PROSE. A council is a governance body, not a service. It is in this report because it is the **local anchor for the two MNO programmes above that DO have eligibility prose and a Midland delivery site**, and because the project carries no Métis entity at all.
+- **Ages:** n/a.
+- **Cost / value:** n/a.
+- **How to apply:** n/a — contact for routing.
+- **URLs:** https://www.metisnation.org/community-councils/council-contacts/ LOADED-OK (200). **Its own domain does not resolve:** `https://www.georgianbaymetis.com`, `https://georgianbaymetis.ca`, `https://www.georgianbaymetis.ca` and `https://gbmc.ca` all failed — `gbmc.ca` in fact redirects (200) to `https://elnamedical.com/`, an unrelated commercial site. **Do not link the council to any of those domains.** The council's published presence is a Facebook page (out of scope per the brief) plus the MNO council-contacts entry.
+- **Contact:** Ron Lepage, President · 845 King Street, Unit 10, Midland ON L4R 0B7 · gbmc.ronald.lepage@gmail.com — from the MNO council-contacts page. (Note the president's published contact is a personal Gmail address.)
+- **Currency evidence:** listed as a current council on an MNO page whose site footer reads "© 2026"; the same MNO site links a "Community Council Elections" page.
+- **Confidence:** MEDIUM for existence and address; not a service row.
+- **Modality + provenance:** MNO council-contacts page, reached after the obvious slug 404'd.
+
+### Ontario Aboriginal Housing Services — Indigenous Supportive Housing Program (ISHP)
+- **What it is:** A provincially funded capital programme through which OAHS funds Indigenous service providers to build long-term supportive and transitional housing.
+- **Who runs it:** Ontario Aboriginal Housing Services (OAHS / OAHSSC), province-wide.
+- **Catchment:** all of Ontario. **No Simcoe delivery site is named on the ISHP page.**
+- **Disability hook:** NO-ELIGIBILITY-PROSE for individuals. This is a **funder-to-provider RFP, not a service a family applies to** — VERBATIM: "The purpose of this Request for Proposal (RFP) issued by Ontario Aboriginal Housing Services (OAHS) is to provide **Service Providers** with an opportunity to be selected as a recipient of the Capital component..." Homelessness priorities named are "chronic homelessness, youth homelessness, and homelessness following transitions from provincially-funded institutions" — disability is not among them. **OUT OF SCOPE as a row** under the brief's rule that only a local delivery agent counts. Recorded so the axis is not re-hunted.
+- **Ages:** n/a.
+- **Cost / value:** "ISHP Capital Funding of up to $1,187,507.28 plus 5% administration funding will be available to Service Providers after April 1, 2026."
+- **How to apply:** provider RFP; "The deadline to submit a proposal for this RFP is Friday, September 4, 2026, at 2:00 PM EST." Questions to ISHP@oahssc.ca.
+- **URLs:** parent https://www.ontarioaboriginalhousing.ca/ LOADED-OK (200) · child https://www.ontarioaboriginalhousing.ca/programs/ishp LOADED-OK (200) · https://www.ontarioaboriginalhousing.ca/rental-housing/all-properties **JS-only** — the fetched HTML strips to 1,651 characters with no property names; the property list is client-rendered. **Whether OAHS owns rental stock in Barrie/Orillia/Simcoe is UNRESOLVED — see hunt record.**
+- **Contact:** ISHP@oahssc.ca.
+- **Currency evidence:** STRONG but irrelevant to scope — the ISHP page is stamped "Indigenous Supportive Housing Program 2026-07-23T14:10:04-04:00" and carries a live September 2026 deadline; WP REST shows `/programs/ishp` modified 2026-07-23 and `/about/newsletter` 2026-08-06.
+- **Confidence:** HIGH that this is correctly EXCLUDED as a row; the open question is OAHS's Simcoe rental stock, not ISHP.
+- **Modality + provenance:** WP REST page enumeration (39 pages) on ontarioaboriginalhousing.ca. Zero WebSearch.
+
+---
+
+## VERIFIED NEGATIVES AND CORRECTED HYPOTHESES
+
+These are stated so the axis is not re-hunted on the same wrong assumptions. Each names its method.
+
+1. **BNFC's Akwe:Go and Wasa-Nabin do NOT carry a published disability/special-needs stream.** The brief hypothesised they "often" do. Method: loaded both programme pages in full (`/program/akwego/`, `/program/wasa-nabin/`, both HTTP 200) and read the complete body text. Neither page names disability, special needs, developmental delay, or accommodation. This is a *fetch-verified absence on the operator's own programme pages* — the strongest form available short of phoning — but it is not proof the programmes exclude such children in practice.
+2. **Dnaagdawenmag Binnoojiiyag's Mental Health & Wellness program does NOT serve Simcoe.** This is the brief's MEASURED TRAP landing exactly as warned: the title and the agency's five Simcoe offices both imply coverage, and the eligibility prose refutes it. VERBATIM: **"This program is currently funded by the United Way Greater Toronto and only available to families living within York Region. We continue to advocate and pursue funding to expand this critical service."** Method: loaded `/service/child-youth-mental-health-addictions/` (HTTP 200) and read the full body. **A Simcoe family routed here for mental health would be turned away** — record the exclusion, not the service.
+3. **Ontario Aboriginal Housing Services' ISHP is a provider-facing RFP, not a family-facing service.** Method: loaded `/programs/ishp` (HTTP 200) and read the RFP text in full.
+4. **The Georgian Bay Métis Council has no working website.** Method: probed four plausible domains (`georgianbaymetis.com`, `georgianbaymetis.ca`, `www.georgianbaymetis.ca`, `gbmc.ca`); three returned curl 000 and `gbmc.ca` redirects to an unrelated commercial medical site. The council's only authoritative published record I located is the MNO council-contacts entry. **This is a fetch-only absence for the *website*, not evidence the council is inactive** — its president and Midland address are current on MNO's own site.
+5. **`bfhc.ca` is not dead — its TLS is broken.** Method: `https://` returns curl 000 and jina reports `net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH`; DNS resolves to 69.156.240.29; **plain `http://` returns 200 with a full site.** Anyone re-running this axis with an HTTPS-only fetcher will wrongly conclude the Beausoleil Family Health Centre has no web presence. It has seven live pages.
+6. **`ramafirstnation.ca` is not 403-dead — it is Cloudflare-gated.** Method: curl gets the "Just a moment..." interstitial on every path including `/sitemap_index.xml` and `/wp-json/...`; `https://r.jina.ai/https://...` returns the full rendered body. The jina returns here were **real content, not navigation chrome** — I verified by finding the Health department's accordion body text (programme list, staff roles, director's name and extensions), which does not appear in any nav.
+7. **A WordPress `/wp-json/wp/v2/pages` listing is NOT an inventory.** Measured twice this run. BNFC: `/pages` returned 16 items and `/types` listed only post/page, yet the centre runs ~14 programmes at `/program/<slug>/`. Binnoojiiyag: `/pages` returned 36 items, none of which were services, yet ~14 services live at `/service/<slug>/`. **Both custom post types were invisible to REST and recoverable only by harvesting `href`s from the rendered nav.** This belongs in the runbook — the REST shortcut silently under-reports exactly the pages the sweep is looking for.
+8. **The WordPress REST `search` parameter is unreliable on large sites.** On metisnation.org, `?search=disability`, `?search=long%20term%20care` and `?search=georgian%20bay` all returned mostly "MNO Spotlight Q&A" staff-bio pages and missed the Community Support Services page that contains the word "disability"-adjacent ODSP prose. Href-harvesting the section index page worked; REST search did not.
+9. **No Aboriginal Health Access Centre exists in Simcoe under that label** — the equivalent body is Mamaway Wiidokdaadwin, an **Indigenous Interprofessional Primary Care Team** under BANAC, which is a different funding stream from an AHAC. Method: I did NOT load iphcc.ca's member list (it returned 200 on the root but I did not enumerate it) — **this is an inference from Mamaway's own self-description, not a verified absence.** Flagged as open below.
+
 ---
 
 ## HUNT RECORD
-(in progress — see final version)
+
+### Method summary
+Search-free hunt. **I made ZERO WebSearch calls.** Every entity was reached by direct URL probing, sitemap/WP-REST enumeration, rendered-nav href harvesting, a linked PDF, and snowballing from one organisation's resource list to another's. The brief's instruction to lead with direct probing over search was the right call for this axis: Indigenous organisations in this county are well-served by guessable domains, and the two highest-value finds (Mamaway, Dnaagdawenmag Binnoojiiyag) came from a First Nation's own PDF directory and a domain guess respectively.
+
+### Sources probed, INCLUDING the empty ones
+| URL / endpoint | Result |
+|---|---|
+| https://www.chimnissing.ca/ | 200 — Beausoleil FN. No sitemap.xml, no sitemap_index.xml (both 404, plain Apache). Nav href harvest yielded jp.html, famserv.html, socialservices.html, housing.html, education/, ecdev.html, recreation.html, humanr.html, council.html, governance.html, lands/*, cpw.html, cicam.html, cpcam.html, broadband.html, postoffice.html |
+| https://www.chimnissing.ca/jp.html | 200 — Jordan's Principle Navigator. FIND |
+| https://www.chimnissing.ca/famserv.html | 200 — Child & Family Services. Thin on eligibility |
+| https://www.chimnissing.ca/socialservices.html | 200 — **genuinely thin**: "More information about the Social Services program in Beausoleil First Nation will be coming soon!" plus an address and phone. Not a blocked fetch — the page loaded fully and says this |
+| https://www.beausoleilfn.ca/ | curl 000 — not the FN's domain |
+| https://www.bfhc.ca/ (https) | curl 000; jina 422 `ERR_SSL_VERSION_OR_CIPHER_MISMATCH`; legacy-cipher retry (`--ciphers DEFAULT@SECLEVEL=0 --tlsv1.0`) also 000 |
+| http://www.bfhc.ca/ (plain http) | **200** — full site recovered. index, chr, circle, medtrans, serviceprov, addictions, telemed, oralhealth, staff, admin |
+| https://ramafirstnation.ca/ | **403 Cloudflare interstitial** to curl, on every path incl. /wp-json/ and /sitemap_index.xml |
+| https://r.jina.ai/https://ramafirstnation.ca/ | 200 — real body content, nav + page text |
+| https://www.ramafirstnation.ca/rama-health/ (via jina) | 200 — full accordion body (Services / Programs / Staff / Contact). FIND |
+| https://www.ramafirstnation.ca/rama-community-and-family-services/ (via jina) | 200 — community profile |
+| .../wp-content/uploads/2023/07/Rama-resource-list-updated-July-2023.pdf (via jina) | 200, 3 pages, Published-Time header Thu 27 Jul 2023. **Highest-yield single artefact of the run** — snowballed Mamaway, Orillia Native Women's Group, Enaahtig, and Rama's own extension numbers |
+| https://mnjikaning.ca/ | 301 (Cloudflare) — Rama's alternate name, redirects |
+| https://www.barrienfc.ca/ | 200 |
+| https://www.barrienfc.ca/wp-json/wp/v2/pages?per_page=100 | 200, **16 pages, ZERO programme pages** |
+| https://www.barrienfc.ca/wp-json/wp/v2/types | 200 — post, page, attachment, nav_menu_item, wp_block, wp_template, wp_template_part, wp_navigation. **The `program` CPT is absent from this list** |
+| https://www.barrienfc.ca/wp-json/wp/v2/posts?per_page=100 | 200, **3 posts**, newest 2022-09-12 |
+| https://www.barrienfc.ca/about/ + href harvest | 200 — recovered 14 `/program/<slug>/` URLs |
+| /program/{life-long-care, akwego, wasa-nabin, indigenous-healthy-babies-healthy-children, indigenous-health-outreach, indigenous-healing-wellness, indigenous-family-support, urban-indigenous-healthy-living} | all 200 |
+| /program/{apatisiwin-employment-training, cultural-resource, hunger-to-hope-indigenous-barrie, kizhaay-anishinaabe-niin, indigenous-bail-verification, indigenous-criminal-court, restorative-justice} | **NOT LOADED** — deprioritised as employment/justice/food/culture. Kizhaay and the justice trio are likely out of scope; Hunger to Hope and Apatisiwin are unexamined. Open |
+| https://enaahtig.ca/ → https://www.enaahtig.ca/ | 200 (Wix) |
+| https://www.enaahtig.ca/wp-json/ | 301 — not WordPress |
+| https://www.enaahtig.ca/sitemap.xml | 200 — Wix sitemapindex. pages-sitemap lastmod **2026-08-18**, event-pages 2025-03-07, blog-posts 2024-11-26 |
+| https://www.enaahtig.ca/pages-sitemap.xml | 200 — 11 pages: services, gallery, about, updates, copy-of-careers-1, aoda-statement, root, locations, volunteer, donate, membership |
+| https://www.enaahtig.ca/services | 200 — ~15K chars, all programmes. FIND |
+| https://www.enaahtig.ca/locations | 200 — every office address, phone, fax and intake email. Confirms a **Simcoe County** mental-health office in Orillia |
+| https://www.enaahtig.ca/about, /updates, /membership | **NOT LOADED** — open |
+| https://mamaway.ca/ (via www.mamaway.ca 301) | 200 |
+| https://mamaway.ca/wp-json/wp/v2/pages?per_page=100 | 200, 20 pages with `modified` timestamps. `/clinic-information/` **2026-08-07** |
+| https://mamaway.ca/sitemap_index.xml | 200 — Yoast; tribe_venue/tribe_organizer sitemaps lastmod 2026-08-18 |
+| https://mamaway.ca/{clinic-information, services-overview, mental-health-services, contact-us}/ | all 200. FIND |
+| https://mamaway.ca/{red-road-to-recovery, addictions-services, indigenous-healing, wiijinokiiwag, health-nutrition-promotion, our-team-new}/ | **NOT LOADED** — open |
+| https://mamawaywiidokdaadwin.ca / .com | curl 000 both — not the org's domains |
+| https://www.metisnation.org/ | 200 |
+| .../wp-json/wp/v2/pages?per_page=100 | 200, 100 pages (paginated; I did not page past 1) |
+| .../wp-json/wp/v2/types | 200 — reveals CPTs `events`, `news`, `careers`, `mno_business`, `elementor_library`, `elementskit_*` |
+| .../wp-json/wp/v2/pages?search={disability, long term care, georgian bay, Midland} | 3 returned junk (staff bios); `search=Midland` returned **invalid JSON** (parse error). REST search unusable here |
+| .../programs-and-services/healing-wellness/ | 200 — index; href harvest yielded 11 sub-pages |
+| .../healing-wellness/community-support-services-program/ | 200. **TOP FIND** — Midland site + ODSP form help |
+| .../healing-wellness/metis-family-wellbeing-program/ | 200 — Midland site, no disability hook |
+| .../community-councils/community-council-contacts/ | **404** (themed 404 page, not a server 404) |
+| .../community-councils/council-contacts/ | 200 — Georgian Bay Métis Council, Midland. The 404 above was a moved URL, as the runbook rule predicts |
+| .../programs-and-services/offices-staff/ and /offices-staff/ | both returned nothing on a Simcoe keyword grep — wrong slugs, not verified absences |
+| .../healing-wellness/{aging-at-home-program, cancer-care, diabetes-awareness-strategy, health-promotion, health-resource-project-virtual-care-program, health-research-initiatives-projects} | **NOT LOADED**. Aging at Home is 65+ (out of V1 scope); the Virtual Care Program and Health Promotion are open |
+| https://www.ontarioaboriginalhousing.ca/ | 200 |
+| .../wp-json/wp/v2/pages?per_page=100 | 200, 39 pages with `modified` |
+| .../programs/ishp | 200 — provider RFP, excluded |
+| .../rental-housing/all-properties | 200 but **JS-only** — strips to 1,651 chars, no property data. Simcoe stock UNRESOLVED |
+| https://binnoojiiyag.ca → https://www.binnoojiiyag.ca/ | 200 |
+| .../wp-json/wp/v2/pages?per_page=100 | 200, 36 pages, **zero service pages**; `/careers/` modified **2026-08-17** |
+| .../services/ + href harvest | 200 — recovered 14 `/service/<slug>/` URLs (another invisible CPT) |
+| .../service/{coordinated-service-planning-urgent-response, jordans-principle-and-post-majority-care, nursing, child-youth-mental-health-addictions, education-liason} | all 200. TWO TOP FINDS + one verified exclusion |
+| .../about/communities/ , /contact/local-offices/ , /contact/ | all 200 — member communities + five in-geography offices + CAS partners |
+| .../service/{alternative-care, anti-human-trafficking, circle-facilitation, cultural-services, family-connections, family-service, volunteer-services, youth-in-transition, youth-justice} | **NOT LOADED** — `youth-in-transition` is the likely 18-transition service and is the biggest single gap. Open |
+| https://dnaagdawenmag.ca | curl 000 |
+| https://www.dbcfs.ca | curl 000 |
+| https://onwg.org | curl 000 |
+| https://orillianativewomen.ca | curl 000 |
+| https://orillianativewomensgroup.ca | curl 000 |
+| https://www.onwg.ca | curl 000 |
+| https://www.georgianbaymetis.com | curl 000 |
+| https://georgianbaymetis.ca / https://www.georgianbaymetis.ca | curl 000 |
+| https://gbmc.ca | 200 but redirects to https://elnamedical.com/ — unrelated commercial site |
+| https://ofifc.org | **403** — not retried via jina. Open |
+| https://iphcc.ca | 200 root only — **member list NOT enumerated.** Open |
+
+### URLs that blocked me
+- `https://ramafirstnation.ca/*` — Cloudflare "Just a moment..." on every path. **Worked around** via `https://r.jina.ai/https://...`, and I confirmed the returns were real body content (health-programme prose, staff roles, director's name and extensions) rather than navigation chrome.
+- `https://www.bfhc.ca/` — TLS cipher mismatch on HTTPS for both curl and jina. **Worked around** via plain HTTP.
+- `https://ofifc.org/` — 403 to curl. **NOT worked around.** The brief asked me to check the OFIFC programme list against what BNFC should be running; I did not. Instead I read BNFC's own programme pages directly, which is better evidence for what BNFC actually runs but does not surface programmes BNFC has and does not publish.
+- `https://www.ontarioaboriginalhousing.ca/rental-housing/all-properties` — JS-rendered. Not worked around; Chrome MCP would resolve it.
+
+### Verified absences, with method and source
+- **Beausoleil FN Social Services has no published programme detail.** Method: loaded `https://www.chimnissing.ca/socialservices.html` (HTTP 200, full page) — the page's own text is "More information about the Social Services program in Beausoleil First Nation will be coming soon!" This is the operator saying so, not a fetch failure.
+- **Dnaagdawenmag Binnoojiiyag's Mental Health & Wellness does not cover Simcoe.** Method: loaded `/service/child-youth-mental-health-addictions/` (HTTP 200) and read the funding restriction verbatim.
+- **BNFC's Akwe:Go and Wasa-Nabin pages contain no disability eligibility.** Method: loaded both pages (HTTP 200) and read complete body text.
+- **Chimnissing.ca publishes no sitemap.** Method: `/sitemap.xml` and `/sitemap_index.xml` both returned a plain Apache 404 HTML document (not a themed 404). Nav href harvest used instead.
+- **Enaahtig is not WordPress.** Method: `/wp-json/` returned 301; `/sitemap.xml` returned a Wix-generated `sitemapindex` with `generatedBy="WIX"`.
+- **Not verified absences (fetch-only, flagged as such):** the Georgian Bay Métis Council website; any Orillia Native Women's Group website; any Aboriginal Health Access Centre in Simcoe. All three rest on failed domain guesses or an un-enumerated member list, and per the runbook a fetch-only "not found" is not a verified absence.
+
+### Open items — what I would do next
+1. **Orillia Native Women's Group** — appears in Rama First Nation's own July 2023 directory as a "Mental Health & Addiction Support Service Provider" at **705-329-7755**. Five domain guesses all failed. It is an in-geography Indigenous organisation cited by an independent source (test 1 passed) with a published phone (test 5 passed) — but no service or eligibility prose (test 4 failed). **Highest-value unfinished lead on this axis.** Needs one WebSearch or a Chrome MCP look.
+2. **Dnaagdawenmag Binnoojiiyag `/service/youth-in-transition/`** — almost certainly the 18-transition / post-majority stream, which is squarely the product's Get→Keep territory. One fetch away.
+3. **Mamaway `/red-road-to-recovery/` and `/addictions-services/`** — two named workers and a withdrawal-management service already confirmed by phone number on `/contact-us/`; the eligibility prose is unread. Two fetches away.
+4. **OAHS Simcoe rental stock** — `/rental-housing/all-properties` is JS-only. Chrome MCP would settle whether OAHS owns Indigenous rental housing in Barrie/Orillia, which would be a genuine housing row.
+5. **IPHCC member list** (`iphcc.ca`) — to confirm or refute my inference that Simcoe has no AHAC and that Mamaway is the functional equivalent.
+6. **OFIFC programme list** (403 to curl; try jina) — to check whether BNFC runs OFIFC programmes it does not publish, particularly any children's special-needs stream.
+7. **Phone re-verification before shipping** — the Beausoleil Family Health Centre pages are 2023-stamped over 2010-era programme copy, and Rama's health pages carry no 2026 date. Both organisations are demonstrably live; their *service lists* are what need a call.
+8. **Enaahtig `/about` and `/updates`** — unloaded; `/updates` would firm up the currency picture behind a sitemap date that sits over visibly COVID-era copy.
+
+### Counters
+- **Ran out of search: NO — I never used WebSearch at all. 0 of the ~200-call shared ceiling consumed by this sub-agent.**
+- **Tool calls: 31.** 1 × ToolSearch, 29 × Bash (each running 1–8 curl fetches; ~85 HTTP requests total), 1 × Write. No WebSearch, no WebFetch, no Chrome MCP.
+- **Runtime:** single continuous session, no interruption.
+- **Candidates recorded: 25.** By confidence — **HIGH 8**, MEDIUM 11, LOW 6. Plus 9 verified negatives / corrected hypotheses and 8 open items.
+- **Net-new to the project: 25 of 25.** The project carried no Indigenous entity before this sweep.
