@@ -1,0 +1,253 @@
+# York Region — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
+
+**Status: SWEPT. Critic and final consolidation pending — see §7 for exactly what is and is not done.**
+Nothing under `data/` was edited by this sweep. This is a research + evidence deliverable; the row
+build is a separate, gated session.
+
+Pool: `notes/w0p2_pool/york/` (committed, uncurated, with hunt records).
+
+---
+
+## 0. The headline
+
+| | |
+|---|---|
+| Modalities run | 6 measured + a named-blind-spot pass + a gap-filler + adversarial critic |
+| Agents | 8 finders + declared sub-agents + 1 pool consolidator + 1 Fable critic |
+| Municipalities swept | **9 of 9** (six of them by the orchestrator in the browser after finder 01 was killed) |
+| Candidate register | `notes/w0p2_pool/york/york_pool.csv` (`cand_id` Y001…), with `york_pool_summary.md` |
+| Undispositioned coverage cells at sweep start | **4** — `discretionary_health_benefits` · `public_health_dental` · `residential_care_subsidy` · `oh_athome_branch` |
+| Cells now evidenced | see §3 |
+| Correction claims adjudicated against the carried rows | see §2 — **the refutation rate matched Hamilton's** |
+
+**York had 25 local entries at sweep start** (15 programs, 10 organisations). The sweep's most valuable
+output is not the new rows. It is (a) what was **wrong or unverifiable** in the rows we already ship, and
+(b) two whole categories — **respite** and **the Indigenous axis** — where York's answer turns out to be
+structurally different from Toronto's.
+
+---
+
+## 1. ⭐ The findings that change an answer
+
+### 1.1 York has a respite route. Toronto does not. And the successor Toronto could not name exists.
+The Toronto dossier (§3.2) recorded respiteservices.com's closure on 2025-04-01 with the notice's own
+hedge — *"alternative solutions are being explored"* — and could name no successor host.
+
+Read in a browser, the closure page's host table **names York: Your Support Services Network**,
+Developmental Services Access, `DSAccess@yssn.ca`. And YSSN's own respite page names the successor:
+**Respite Now** (`respite-now.com`), a free matching app operated by **Community Living Trent Highlands**,
+whose partner logos include several former respiteservices.com hosts. YSSN staffs it with a named
+facilitator (905-898-6455 ext. 2265).
+
+Two consequences. **`respite_provider` is FILLED for York, not absent.** And the province-wide phrasing
+needs correcting: *"no successor host as of 2026-08"* is now too strong — a successor platform exists and
+is in use in several regions, **and Toronto is still not one of them**, which is the sharper and sadder
+fact. ⚠ Flagged for the Toronto row, not edited from here.
+
+### 1.2 Social assistance in York is not all administered by York Region
+**The Chippewas of Georgina Island First Nation administers its own Ontario Works** (Administrator Amanda
+McCue, 705-437-1581). A general answer that "York Region Community and Health Services administers social
+assistance in York" is **wrong for Georgina Island residents**.
+
+This also **re-opens, as a question**, a fact the Toronto critic closed: the MCCSS ODSP Employment Supports
+directives are scoped to First Nations delivery sites only. In Toronto that settled the matter. **York
+contains a First Nation**, so whether Georgina Island is itself an ODSP-ES delivery site is a live
+question — recorded as a question, not asserted as a row.
+
+⚠ **And a catchment barrier that must appear in prose, not just in a geography field:** the island is
+served by a ferry running 6:30 a.m.–11:30 p.m., and *"in the winter, the ferry often cannot operate due to
+ice buildup on Lake Simcoe."* An answer that books a mainland appointment without naming the ferry is not
+a usable answer.
+
+### 1.3 York's dental door is OPEN where Toronto's is CLOSED
+From the **York Region Ontario Works Adult Dental Program Handbook, December 2025** (a 15-page
+practitioner handbook, reachable only by `curl` + `pypdf`; no family-facing page carries its content):
+
+> *"Low-income residents not receiving social assistance who are ineligible or waiting to be deemed
+> eligible for CDCP may apply for coverage through the York Region Ontario Works Adult Dental Program."*
+
+Toronto's equivalent sentence is a closed door — *"can only be granted to persons in receipt of OW or
+ODSP"*. **"You must be on OW or ODSP to get municipal dental help" is wrong in York.** ODSP dependent
+adults 18+ are covered explicitly.
+
+The handbook also carries the operational layer no public page does: a **60-day deadline** to begin
+treatment after the approval letter; **five-year denture replacement** with prior approval to replace
+early; lab caps of $250 / $150 / $30; a **no-balance-billing** rule; **CDCP primary, York secondary,
+top-up only on codes York covers**; and — directly relevant to our population — **general anaesthetic,
+deep sedation and IV sedation are on the not-covered list**, which is often the only way a person with a
+developmental disability can receive dental care.
+
+### 1.4 One regional answer would be wrong in at least six of nine municipalities
+All nine now have an inclusion/adapted-recreation answer, and they diverge on every axis that matters:
+- **Who pays for 1:1 support** — King and Newmarket free; **Vaughan charges the family** (rate unpublished).
+- **Notice period** — Aurora two weeks; Georgina May 1 for camps; Markham May 19; King "before you register".
+- **Intake renewal** — King annual; Aurora biennial.
+- **Membership required** — King **since 2026-01-05** (a genuinely new program), Richmond Hill yes, others no.
+- **What the free companion is called** — Aurora **"Mediator Pass"**, Vaughan "Support Person Access",
+  Markham and King "external support person", Georgina "caregiver or volunteer". *No caregiver searching
+  "support person" finds the word "Mediator."*
+- **Recreation fee subsidy** — six municipalities run one; **Whitchurch-Stouffville and Georgina verifiably
+  do not** (browser method named), and **Markham's exists but publishes no criteria at all**.
+
+### 1.5 An ordering trap that costs money
+King Township, quoted: ***"Do not register for the camp that you requested support for until support has
+been confirmed by the Township."*** A family that books first can lose the fee. Georgina's B.A.S.E. Camp
+has a **five-day application window** (May 27–31). Both are the operational layer that decides whether a
+family actually gets the service.
+
+---
+
+## 2. What verification changed — and the refutation rate
+
+Adjudicated in `notes/w0p2_pool/york/00_corrections.md`, **every claim diffed against the row as it
+actually stands**. Hamilton measured 5 of 15 correction claims refuted by the carried row itself; York
+reproduced that rate.
+
+### 2a. REFUTED — the row already said it, or said it better
+- **`prog_york_tap` "inverted eligibility gate"** (finder 05's two-star headline). Our row already carries
+  it, **more carefully than the correction states it**: the row says being on OW/ODSP does *not* by itself
+  exclude you — it is an anti-double-dip rule. A reader of the finder's framing could get that wrong.
+- **`prog_york_tap` sunset date.** Already carried: *"authorized through 2026-12-31"*, with a tracked
+  interaction. ⚠ But the sunset is now **~4 months out**, and Toronto's lesson was that *a note in a field
+  nobody serves is not a plan*.
+- **`prog_york_property_tax_deferral_pwd` "wrong tier".** Already correct in all three places a reader
+  would look.
+- **`loc_karis` catchment "not landed".** ⚠ **My own error**: I read `data/` at ~15:13 and the fix
+  committed at 15:23 (`b9f55f0`). It covers all 33 municipalities. **A row diff is only as current as the
+  moment you read it** — see the standing rules.
+
+### 2b. REAL, and the most serious is an unverifiable row
+- **⭐ `prog_york_home_repair_program` cannot be pointed at.** All four stored URLs resolve to
+  `york.ca/support/housing/`, which names **16 programs, none of them home repair**. The row asserts
+  $5,000 accessibility grants that no live URL supports. Finder 05 was right **not** to call it ended —
+  every 404 was a *guessed* URL, and Council delegates eligibility changes to the Commissioner, so no
+  report trail would exist either way. → confidence downgrade + phone.
+- **⭐ The PLAY row contradicts our own dataset.** Its notes say *"Markham, East Gwillimbury, Georgina and
+  Whitchurch-Stouffville have no own-municipal program and route here."* **East Gwillimbury has one and we
+  ship it** (`prog_east_gwillimbury_fair_eg`); Markham has an unpublished one. Right on two of four.
+  Invisible to every finder, because each was checking one row against the world and the contradiction
+  lives between two of our rows.
+- **The PLAY "sits above" stacking claim** is asserted across five municipal programs and is contradicted
+  by Vaughan's own form while Richmond Hill's permits it.
+- **A region-wide property-tax deadline** ("Sept 30") is asserted twice but the Region publishes none —
+  the date is Richmond Hill's. A deadline is the fact a family cannot recover from if it is wrong.
+- **`loc_loft_community_services` routing** says York applications go via The Access Point; LOFT's own site
+  sends York to YSSN. ⚠ **Dormant, not live** — the row is Toronto-only today, so the defect arms itself
+  only when the catchment is extended. Bind the fix to that edit.
+- **`snow_or_yard_assistance` is not absent** — 5 of 9 municipalities run one and we carry none.
+
+### 2c. A correction to a correction
+**The francophone lead was refuted.** The task brief carried, from Toronto's V2 pass, that New Leaf is a
+*designated French-language developmental-services provider serving York*. It fails on two legs: New
+Leaf's *"Parlez-vous français ?"* button opens a hidden popup that **refers French speakers to DSO
+Toronto** and is scoped to Toronto; and the independent healthline record (updated 2025-12-16) lists
+**Languages: English**.
+
+**Method finding worth carrying to the runbook: a French-language REFERRAL NOTICE on an agency's site
+reads, to a keyword sweep, exactly like a French-language SERVICE claim.** Designation is a legal status —
+check it against the regulation, never against the presence of French on the page. (New Leaf still ships
+on its own merits as an uncarried York DS agency.)
+
+---
+
+## 3. The francophone axis, settled from the regulations
+
+Both instruments read directly in the browser — **e-Laws is a JavaScript application and a fetch of any
+regulation returns a shell that looks like a thin page rather than a block.** Finder 06 correctly refused
+to call its blocked read an absence.
+
+1. **O. Reg. 272/25 (Designation of Areas)**, Table item 6: **"Regional Municipality of York — City of
+   Markham."** Markham is York's **only** FLSA-designated area. Made 2025-11-27, filed 2025-11-28,
+   Gazette 2025-12-13. Also established: **O. Reg. 407/94 is revoked** by s. 3, and the FLSA's own Schedule
+   was repealed 2026-01-01. Section 2's further amendments come into force **2029-01-01 and do not touch
+   item 6** — so this statement is true today and after 2029.
+2. **O. Reg. 398/93 (Designation of Public Service Agencies)**, consolidation current to the **e-Laws
+   currency date of 2026-08-14**: a full-text scan returns **three "York" hits and none is in York
+   Region** — two *North York* garderies (Toronto) and *York University*. `Markham`, `Vaughan` and
+   `Regional Municipality of York` return zero. **VERIFIED ABSENCE: no York Region agency is designated.**
+
+**Together: a francophone caregiver in York has an area right in Markham and no designated agency anywhere
+in the region.** The practical routes are non-designated bodies (AFRY; the Centre francophone du Grand
+Toronto's "On y va") plus DSO Central East.
+
+⚠ **Namesake rule, adopted from finder 06 and confirmed twice more here:** for York Region work, **an `M`
+postal code disqualifies the address** (York Region is `L`, Toronto is `M`). It fired on NCFST's "York,
+ON" sites and sits in O. Reg. 398/93 twice.
+
+---
+
+## 4. Method findings this sweep produced
+
+1. **The binding constraint was the CONCURRENCY ceiling, not the WebSearch ceiling.** This inverts
+   Toronto, where four finders exhausted search. Here **finders 05 and 06 both reported search budget
+   NOT exhausted** (~16 searches tree-wide against ~200 for 05) while **five sub-agent spawns were refused**
+   with `Concurrent subagent limit reached`, and finder 01 was killed outright. Every gap those finders
+   named is a *scope* limit, not truncation. **The wave-scale lesson: at 20 concurrent agents shared across
+   several areas, parallelism — not search — is what rations a sweep.**
+2. **e-Laws, and JS apps generally, are a browser-lane job.** 68,382 characters in the browser against
+   1,681 to a fetch. A fetch-only agent sees a thin page, not an error.
+3. **There is no single right text-extraction route.** `townofws.ca` needed `document.body.textContent`
+   because its `main` renders a waste-collection promo; `southlake.ca` needed the article-targeting
+   extractor because `body.textContent` is all navigation. **Try both before calling a page empty.**
+4. **York's eSCRIBE portal 403s WebFetch but returns 200 to `curl` with a browser UA** —
+   `yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=<N>`, and the same for
+   `york.ca/media/<id>/download`. That is how the dental handbook was recovered.
+5. **A dead link inside a live site is a finding.** East Gwillimbury's camps page links to an Inclusion
+   Services page that 302s to a 404. **Disposition PHONE, not ABSENCE** — after a site change a 404 means
+   "URL moved" until proven otherwise. ⚠ The Wayback CDX leg was **unavailable** (the Internet Archive
+   returned "temporarily offline"), so that absence cannot be dated yet.
+6. **Diff rows against each other, not only against the world** — the PLAY contradiction was structurally
+   invisible to per-row verification.
+
+---
+
+## 5. Coverage cells
+
+The four cells York carried undispositioned at sweep start, and the evidence now attached. **Dispositions
+are written by the row build, not here** — this records what the sweep established.
+
+| cell | what the sweep established |
+|---|---|
+| `discretionary_health_benefits` | **PRESENT.** The OW Adult Dental Program is the anchor, with quoted eligibility, caps and deadlines (§1.3). ⚠ The **non-dental** menu — vision, hearing aids, prosthetics and orthotics, medical transportation, special diet, guide dog, funerals and burials, a "Breast Pump Discretionary Benefit" — had **no York source found** and went to the gap-filler. The MANDATORY-vs-DISCRETIONARY split that decided Toronto's answer is **not yet settled for York**. |
+| `public_health_dental` | **PRESENT**, with a shape caveat that changes the answer: what is established is a Region-administered **benefit** delivered through Accerta and private practitioners, **not a public-health clinic**. Whether York Region Public Health operates clinic *sites* is a separate question. Healthy Smiles Ontario covers ≤17 with **ACSD auto-enrolment**. |
+| `residential_care_subsidy` | **PRESENT** — **"Housing with Supports", 22 homes, all northern**. The Peel sweep's local naming transferred exactly, which is itself a reusable finding: search the local *name*, not the grid cell's name. |
+| `oh_athome_branch` | Owned by finder 04; the inventory header "OH atHome: Central" was **CONFIRMED CORRECT** with one edge flag. |
+
+Also moved: **`respite_provider` filled** (§1.1) · **`snow_or_yard_assistance` is NOT absent** — 5 of 9
+municipalities run one and we carry none · **`camp_subsidy` filled** · **`adapted_inclusive_recreation`
+filled for all nine municipalities** · **`recreation_fee_subsidy`** settled for the three that lacked a row
+(Markham present-but-unpublished; Whitchurch-Stouffville and Georgina verified absences).
+
+---
+
+## 6. The best remaining leads, named rather than dropped
+
+1. **The York hospitals' family-resource guides.** In Toronto a single hospital guide produced three
+   shippable benefit rows and was named the highest-yield remaining surface. **Southlake's site is alive**
+   (its "unreachable" was a fetch block, not a dead site) and its resource guide, mental-health and
+   accessibility trees are unswept; **Mackenzie Health** likewise.
+2. **York Region's grant-recipient lists** — a service manager's grant list is itself a program index, and
+   this surface was **never swept at all**.
+3. **The eSCRIBE agenda calendar**, sampled but not enumerated — named by finder 05 as the highest-yield
+   remaining step in its modality.
+4. **The non-dental discretionary benefits** (§5).
+5. **The fee-for-service agency check list** — Vita, Christian Horizons, Bethesda, Corbrook, ABLE Network,
+   Boomerang Health, Friendship Circle — untouched when a sub-agent spawn was refused.
+6. **"Up Hub" (uphub.ca) is dead** — Wayback dated it (content to 2021-10-27) and named the owner from an
+   archived image path: **YSSN's own OTF-funded navigator**. A funded York agency's ©2026 directory still
+   recommends it. **York has no region-wide navigator today**, which is a product-relevant absence.
+
+---
+
+## 7. What is NOT done
+
+- **No rows were built and nothing under `data/` was edited.** That is the next, separately-gated session.
+- **No golden gate was run** — a paid stop point requiring owner approval.
+- The critic verdict, final pool counts, tool-call totals against the **2,715** E0c baseline, and the
+  convergence curve are appended below as they land.
+
+---
+
+## 8. Timings, cost and the circuit breaker
+
+*(Filled on completion — see §7.)*
