@@ -16,7 +16,7 @@ two-headed.**
 | **Record URL form** | `https://redbook.hpl.ca/node/<id>` — and the legacy `…/redbook/record/HAM####` form still resolves on the new host |
 | **Search interface** | `GET /search?search=<terms>` (Drupal views exposed form, single input `search`) |
 | **Published contact route** | *"You can call **211** or email **redbook@hpl.ca** for Community Information"* (HPL support article) |
-| **The phone route** | **211 Ontario** — HPL itself points callers there |
+| **The phone route** | **211 Central South, operated by INCommunities** (see below) — HPL itself points callers to 211 |
 | **Currency** | Open-data mirror last modified **2026-08-17**, two days before this sweep. 1,005 records carry a 2026 `LAST_UPDATED`, 544 carry 2025, 14 carry 2020. |
 
 ### Lineage — a dissolution that already happened here, recorded
@@ -39,10 +39,27 @@ The Red Book carries records maintained by other Ontario information-and-referra
 Red Book by HPL 1,501 · Findhelp Information Services 39 · Community Navigation of Eastern Ontario 16 ·
 ON211 3 · Contact Brant 2 · Findhelp/FindHelp 2.
 
-⚠ **Cross-area fact worth carrying:** `211central.ca` serves **Toronto, Durham, Peel and York** —
-**not Hamilton**. (Toronto's build shipped `loc_findhelp_211_central` on that catchment.) Hamilton's
-local index is a different body on a different platform with a different operator. A single "call 211"
-answer is fine; a single *directory* answer is not.
+### The second head of the cell — the 211 body that actually answers a Hamilton call
+**211 Central South, operated by INCommunities.**
+> Catchment, verbatim: *"Niagara, Hamilton, Haldimand-Norfolk, Brantford-Brant, Guelph-Wellington,
+> Halton and Waterloo Regions"*
+Route: dial **2-1-1**; if you cannot dial 211, **905-682-6611** or **1-800-263-3695**. Free,
+confidential, **24 hours a day, 365 days a year, 150+ languages**. Office: 235 Martindale Rd Unit 10,
+St Catharines ON L2W 1A5.
+URLs: `https://211centralsouth.ca/` LOADED-OK · `https://niagara.211centralsouth.ca/` LOADED-OK (an
+**OpenCIOC** instance) · `https://211ontario.ca/` LOADED-OK · `hamilton.211centralsouth.ca` **DNS
+NXDOMAIN — there is no Hamilton subsite, verified by DNS resolution failure**, which is why the HPL
+Red Book is the local directory rather than a 211 Central South subsite.
+Currency: 211centralsouth.ca names *"RedBook – Hamilton Public Library"* as a current data partner —
+the two heads of this cell name each other. Site copyright stamps 2023–2024 (soft evidence only).
+INCommunities also runs **"Interpreters Niagara/Hamilton"**, an access service worth a separate look.
+
+⚠ **Cross-area fact worth carrying:** `211central.ca` — the Findhelp instance Toronto's build shipped
+as `loc_findhelp_211_central` — serves **Toronto, Durham, Peel and York**, and **not Hamilton**.
+Hamilton is 211 Central South. So the province has at least three distinct 211 regional operators in
+our covered areas, on at least two different platforms, plus a local library-run directory that is not
+211 at all. **A single "call 211" answer is fine; a single *directory* answer is wrong**, and naming
+the wrong regional operator would send a Hamilton family to a body that does not hold their records.
 
 ---
 
@@ -105,8 +122,9 @@ community index. → phone ledger.
 1. **The Red Book of Community Information, operated by Hamilton Public Library** (`redbook.hpl.ca`,
    `redbook@hpl.ca`) is Hamilton's local community-information directory, successor to Information
    Hamilton since 2019, current to 2026-08-17.
-2. **211 Ontario** is the phone route, and HPL itself directs callers to it. Hamilton is **not** served
-   by 211 Central.
+2. **211 Central South, operated by INCommunities**, is the 211 body that answers a Hamilton call —
+   2-1-1, or 905-682-6611 / 1-800-263-3695, 24/7/365, 150+ languages. HPL directs callers to 211.
+   Hamilton is **not** served by 211 Central (Toronto/Durham/Peel/York).
 
 Refresh triggers: the 4,000-vs-1,564 question (a call to `redbook@hpl.ca` or 211 closes it); any change
 in HPL's operation of the Red Book.
