@@ -525,21 +525,68 @@ AGES: working age
 COST: free
 ROUTE: via eoworks.ca or directly to the provider
 URLS: https://eoworks.ca/about-us/service-providers/ — LOADED-OK · https://eoworks.ca/jobseekers/locations/ — LOADED-OK, addresses NOT recoverable (JS dropdown)
-CONTACT: ⚠ **NONE — I have no address or phone for any individual provider.** Test 5 (verifiable contact) is NOT met
+CONTACT: ⭐ **GAP CLOSED BY SUB-AGENT B**, which defeated the JS location finder via `r.jina.ai` and rendered nine York addresses: ACCES Employment 8500 Leslie St Suite 470, Markham L3T 7M8 · Achēv 420 Hwy 7 East #204B, Richmond Hill L4B 3K2 · AFRY 9131 Keele St, Vaughan L4K 2N1 · Job Skills 4961 Hwy 7 Unit 100/101, Markham L3R 1N1 (905-948-9996) · Job Skills 155 Riverglen Dr Unit 7, Keswick L4P 3M3 (905-476-8088) · Job Skills 70 Innovator Ave Unit 5, Stouffville L4A 0Y2 (905-640-3909) · **March of Dimes Canada 13311 Yonge St Suite 202, Richmond Hill L4E 3L6** · Thornhill Employment Hub 8199 Yonge St Unit 101B, Thornhill L3T 2C6 · YMCA of Greater Toronto 10610 Bayview Ave Unit 12, Richmond Hill L4C 3N8. Job Skills head office: 14-130 Davis Drive, Newmarket L3Y 2N1, 905-898-5138. ⚠ Phones are NOT published per-location on eoworks.ca; the Job Skills numbers came from that org's own contact page
 CURRENCY_EVIDENCE: live SSM roster; corroborated by the 2022-09-16 council report naming "March of Dimes, Corbrook, JVS, RNC, Access, Job Skills, Costi, YMCA, TDSB, VPI, Thornhill"
-FINDER_CONFIDENCE: high that these are the designated York providers; medium-low on anything operational
+FINDER_CONFIDENCE: high that these are the designated York providers and (via sub-agent B) on the nine addresses; medium on roster COMPLETENESS — I count 12 providers from the service-provider page, B rendered 9 rows from the location finder, so neither list is provably the whole roster; low on per-location phones
 ALREADY_CARRIED: no
-SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+SUGGESTED_DISPOSITION: SHIP (the four clearly disability-designated providers) / NEEDS-VERIFICATION (roster completeness)
 RATIONALE: The five disability-designated providers clear the project's disability-relevance rule; the general/newcomer/Francophone providers (ACCES, AFRY, CICS, Centre Francophone, COSTI, Job Skills, JVS Toronto) are routing knowledge, not rows. ⚠ **A per-catchment designation difference to respect: RNC carries a disability stream in Peel but is listed General in York — do not assume the stream is available in York without checking.** The settling step is one browser pass on the EOWorks location finder, or loading each org's own site, to get addresses and phones.
 SOURCE_SECTION: 04_provlocal.md — "The YORK catchment provider roster"
 
+### 32. ODSP office serving York Region — ONE office, in Newmarket
+KIND: provider (local delivery footprint of a provincial program)
+CATCHMENT: **"York Region"** — quoted from the office record's own Areas Served field
+DISABILITY_HOOK: "Adults 18 years and older with a verified physical or mental disability expected to last a year or more, must live in Ontario" plus financial criteria; employment supports available to Ontario residents 16+ with qualifying disabilities
+AGES: income support 18+; employment supports 16+
+COST: n/a (income support)
+ROUTE: "Call to arrange a meeting or apply online" at ontario.ca. **Application Line 1-888-999-1142**, TTY 1-800-387-5559. Office direct 905-868-8900 for an existing York caseload
+URLS: https://211central.ca/record/69796449/ — LOADED-OK, Last Updated 2025-12-04 · https://www.centralhealthline.ca/displayService.aspx?id=131338 — LOADED-OK, Last Updated 2026-05-15 · https://www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services — LOADED-OK, updated 2026-03-30 · https://www.ontario.ca/page/social-assistance-office-locations — **307 → the ministry locator** · http://www.officelocator.mcss.gov.on.ca/ — **TLS FAILURE, "unable to verify the first certificate"** (a transport failure, NOT evidence the locator is gone) · https://www.ontario.ca/page/ontario-disability-support-program-odsp-offices — 404
+CONTACT: **17215 Leslie Street, Unit 101, Newmarket, ON L3Y 8E4** · 905-868-8900 · toll-free 1-877-669-6658 · fax 905-715-7662 · TTY 905-715-7759 · Mon–Fri 8:30 a.m.–5:00 p.m.
+CURRENCY_EVIDENCE: three dated sources — 211 Central record 2025-12-04, centralhealthline record 2026-05-15, ministry regional-office page 2026-03-30
+FINDER_CONFIDENCE: high on the office's existence, address, phones, hours and eligibility prose; **medium on "Newmarket is the ONLY ODSP office serving York"** — well-evidenced by the Areas Served field but unconfirmed against the ministry locator, which failed on TLS
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⭐ **A street-number discrepancy RESOLVED in-run.** Sub-agent B recorded 17125 Leslie (from the 211 record); the healthline record says 17215. **The ministry's own regional-office page, updated 2026-03-30, gives 17215 Leslie Street Unit #101 with the same phone — so 17215 is correct, "17125" is a transposition typo, and the ODSP office and the MCCSS Central Region office are the SAME BUILDING. Ship 17215.** ⚠ **CONFLATION TO AVOID, flagged by sub-agent B:** search results surface "Access York … Richmond Hill, Markham, Vaughan … 1-877-464-9675" in ODSP-flavoured contexts. **Access York is the Region's own contact centre for Ontario Works and regional social services — it is NOT an ODSP office.** ODSP is provincial (MCCSS); Ontario Works in York is delivered by the upper-tier Region. Anyone building rows from search snippets will get this wrong, and the project's CMSM/city-split note makes the distinction load-bearing.
+SOURCE_SECTION: 04_sub_b_adp_eo_athome.md — ITEM 4; 04_provlocal.md — ITEM 6
+
+### 33. Special Services at Home (SSAH) local administration in York — VERIFIED ABSENCE
+KIND: absence (a real answer: administered centrally, no local agent)
+CATCHMENT: MCCSS **Central Region** serves "Dufferin, Halton, Peel, Simcoe, Waterloo, Wellington, York"
+DISABILITY_HOOK: n/a — this is about who administers, not who qualifies
+AGES: n/a
+COST: n/a
+ROUTE: applications go to the MCCSS regional office. For York: **MCCSS Central Region, Newmarket — 17215 Leslie Street, Unit #101, Newmarket L3Y 8E4 · 905-868-8900 · fax 905-895-4330** (second Central office: Mississauga, 6733 Mississauga Road Suite 200, L5N 6J5 · 905-567-7177)
+URLS: https://www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services — **LOADED-OK, last updated 2026-03-30**
+CONTACT: as above
+CURRENCY_EVIDENCE: ministry page last updated **2026-03-30** — the freshest first-party date in this whole finder
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: n/a
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Sub-agent B ran out of budget here and correctly refused to record its expectation as a verified absence ("a hypothesis, not a verified absence"). I completed it and the hypothesis is confirmed from the ministry's own dated page. **Confirms that YSSN is York's Passport agency and a service provider/broker but does NOT administer SSAH — no local agency does.** ⚠ **And it demonstrates a third distinct geography:** MCCSS Central Region is neither Ontario Health atHome's Central area nor the Employment Ontario York catchment — it bundles York with Halton, Peel, Waterloo, Wellington, Dufferin and Simcoe. Sub-agent B's warning not to assume these align was right, and this is the proof.
+SOURCE_SECTION: 04_provlocal.md — ITEM 6
+
+### 34. York Region Home Repair Program / Ontario Renovates — CONFIRM-ONLY: framing confirmed, figure likely stale, live page not findable
+KIND: correction / open question against the CARRIED row `prog_york_home_repair_program` (NOT a new find)
+CATCHMENT: York Region homeowners
+DISABILITY_HOOK: the carried row's own prose; the 2014 Council report adds the program's origin — it replaced "the Canada Mortgage and Housing Corporation's (CMHC) Residential Rehabilitation Assistance Program and **the repair funding component of the Ontario Disability Support Program**"
+AGES: as carried
+COST: ⚠ **the carried row says $5,000. Descriptions in circulation say "grants of up to $7,500 per year, with a lifetime maximum of $15,000" — I could NOT source those to a first-party york.ca page. Do not ship them on my say-so.** But the 2014 report legislated indexing ("maximum grant amounts are indexed over time"; home-value cap tied to the Regional Official Plan affordable-ownership threshold plus a 5% buffer), so **a never-updated indexed figure is stale by construction**
+ROUTE: application package via **Access York 1-877-464-9675 (TTY 905-895-4293)**; submissions to the Home Repair Program Coordinator, Housing Services Branch, 17250 Yonge Street, 3rd floor, Newmarket L3Y 6Z1; decision "within about six weeks" (all unsourced to a first-party page)
+URLS: https://www.york.ca/media/67956/download — **LOADED-OK, extracted locally with pypdf** (2014 Council report) · https://www.york.ca/media/77936/download — **LOADED-OK, extracted locally with pypdf** (OPHI Ontario Renovates, Housing Providers) · https://www.york.ca/support/housing/housing-supports — LOADED-OK, **no Home Repair Program** · https://www.york.ca/support/housing/housing-affordability — LOADED-OK, **no mention** · https://www.york.ca/support/housing-services (link enumeration) — LOADED-OK, **15 housing child pages, none is home repair** · https://www.york.ca/support/housing/home-repair-program — 404 · https://www.york.ca/homerepair — **404, and Wayback CDX shows it already 404ing on 2024-05-18** · https://www.york.ca/search?keys=home+repair+program — LOADED-OK but the site search is a **Solr/AJAX widget; a static fetch returns no results. NOT DEFEATED**
+CONTACT: Access York 1-877-464-9675
+CURRENCY_EVIDENCE: ⚠ the only first-party documents I could read are **2014** and **2020**
+FINDER_CONFIDENCE: HIGH that York declined provincial Ontario Renovates for homeowners; HIGH that an "Ontario Renovates" housing-PROVIDER stream does exist in York; **LOW on the current status and current dollar figures of the homeowner program**
+ALREADY_CARRIED: yes — `prog_york_home_repair_program`, at `medium` confidence against a generic landing URL
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION (browser lane or phone)
+RATIONALE: ✅ **The row's framing is now corroborated from a primary source** — York Regional Council, 13 Nov 2014: "The Region informed Council in June 2012 that the Ontario Renovates program would be administratively complex and onerous for the Region to implement, and **declined to participate**." ✅ And the row's warning about the forgivable-loan figures online is confirmed: York's "Ontario Renovates" is an **OPHI capital-repair stream for Housing Providers** ("York Region has allocated approximately $3.9 million from 2020 to 2022 to support Housing Provider capital repair needs"), for which a family is not eligible. ⚠ **BUT: the homeowner program is not on york.ca's live housing navigation, its short URL has 404'd since at least May 2024, and york.ca's search is JS-only so the fetch-only lane is structurally incapable of settling it. I am NOT recording an absence** — the brief's MEASURED failure was a program hiding in a collapsed JS accordion. **The parallel to the Toronto sweep's Toronto Renovates finding (a live-looking page for a discontinued program) is too close to ignore, and this row is carried today.** Settle it in one browser page load (`york.ca/search?keys=home repair`) or one call to Access York. Phone-ledger line added.
+SOURCE_SECTION: 04_provlocal.md — ITEM 5
+
 ---
 
-## RECORDS PENDING SUB-AGENT B
-Sub-agent B owns: ADP authorizers for mobility devices / hearing aids / home oxygen in York;
-Employment Ontario Service System Manager for York and its local providers; Ontario Health atHome
-service detail for ages 0–65 (School Health Support Services, nursing, PSW, therapy, care
-coordination) and the branch-split confirmation; ODSP local office addresses serving York; Ontario
-Renovates CONFIRM-ONLY against the carried `prog_york_home_repair_program`; SSAH local
-administration beyond YSSN. **Its records are appended below when its file lands; see
-`york/04_sub_b_adp_eo_athome.md` and the STATUS section of `04_provlocal_hunt.md`.**
+## SUB-AGENT B — RECORDS INTEGRATED
+Sub-agent B's file (`york/04_sub_b_adp_eo_athome.md`, 658 lines) is **complete for Items 1–4** and was
+read off disk by me. Its Items 5 and 6 were **never started** — it terminated on the account's monthly
+spend limit — and **I completed both myself** after the limit was raised (records 33 and 34).
+Its content is integrated at records **8, 8b, 8c** (Ontario Health atHome, School Health Support
+Services, ADP), **30–31** (Employment Ontario, where it independently corroborated my own work and
+**added the nine York provider street addresses I could not recover**), and **32** (ODSP).
