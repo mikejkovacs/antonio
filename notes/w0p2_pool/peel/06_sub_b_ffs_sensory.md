@@ -3,7 +3,30 @@
 STATUS: IN PROGRESS (re-saved as work proceeds)
 
 ## BROWSER-NEEDED
-(pending — see end)
+
+1. **URL:** `https://v2.mycommunityhub.ca/#/`
+   **Question:** Enumerate every Service Provider and every program listing with a Peel (Mississauga / Brampton / Caledon) location or catchment. For each: program name, provider, ages, price, session dates, and whether the listing says Passport/SSAH funds may be used. Specifically open **Community Living Mississauga**, **Community Living Brampton Caledon**, **Reena**, **DramaWay**, **Meta Centre**, **Corbrook Awakening Abilities**, **Springboard**, **Karis Disability Services**, **Kerry's Place**, **L'Arche Toronto** and **Microboards Ontario** and record which of their listed programs are delivered in Peel.
+   **Why fetch failed:** Angular SPA behind hash routing; every path returns the shell. API base is `https://api.v2.mycommunityhub.ca/api/` but all six guessed routes 404. An account may be required to browse.
+
+2. **URL:** `https://www.autismontario.com/find-provider` → the "**Search for an OAP Provider**" link (the OAP Provider List search app)
+   **Question:** Filter the OAP Provider List to **Peel Region / Mississauga / Brampton / Caledon** and list every provider entry: name, discipline (OT / SLP / Clinical Supervisor of behavioural services), address, and registration number. This is the authoritative version of the fee-for-service autism layer; the vendor sites (OBSS, Kick Start, Nexus, Developing Minds, PrimeCare) only self-assert OAP approval.
+
+3. **URL:** `https://www.clmiss.ca/weekend-respite-programs/`, `https://www.clmiss.ca/social-recreational/`, `https://www.clmiss.ca/summer-teen-activity-program/`, `https://www.clmiss.ca/summer-support/`, `https://www.clmiss.ca/residential-support-purchase-of-service/`, `https://www.clmiss.ca/child-and-youth-programs/`
+   **Question:** For each page, what is the body copy — specifically ages served, eligibility, cost, session dates, and whether **Passport or SSAH** funding is accepted?
+   **Why fetch failed:** the Avada/Fusion builder body is not present in the served HTML; the pages return ~147KB of nav/theme and no content. A 404 was NOT returned — the pages exist.
+
+4. **URL:** `https://www.balancefba.org/programs-and-services/ontario-wide-virtual-services/` and `https://www.balancefba.org/request-services/`
+   **Question:** What exactly is offered under Ontario-Wide Virtual Services, what is the age floor, and does the intake form accept Peel-resident self-referrals? Also, on `https://www.balancefba.org/programs-and-services/calendar/` — are any current in-person events held in Mississauga, Brampton or Caledon?
+   **Why fetch failed:** the programme page returned nav chrome only in text extraction.
+
+5. **URL:** the **Access Intervenor Services (AIS)** site, linked from `https://deafblindontario.com/apply-for-service/`
+   **Question:** What is the live AIS URL, who administers it, what is the application route, and does it publish ages/eligibility? I quoted AIS from DBOS's page but never loaded AIS itself.
+
+6. **URL:** `http://www.rosascentre.com/`
+   **Question:** Is Rosa's Centre (221 Deerhurst Dr Unit 10, Brampton, 905‑791‑7444) **still operating in 2026**? Check the News page, the downloadable Day Program flyer PDF, and any social feed for a 2025/2026 date. This is my strongest (c) find and its only weak leg is currency.
+
+7. **URL:** `https://www.chs.ca/service/chs-interpreting-services`, `https://www.chs.ca/book-sign-language-interpreter`, `https://www.chs.ca/chs-interpreting-services-terms-and-conditions-service`
+   **Question:** What is the published fee schedule / who pays for CHS sign-language interpreting for a private individual in Peel, and is there a subsidy? (WebFetch 403s on chs.ca; curl with a browser UA works, but I did not spend calls on these three.)
 
 ## CANDIDATES
 
@@ -293,6 +316,94 @@ STATUS: IN PROGRESS (re-saved as work proceeds)
 - **Confidence:** low **for the individual programs** (names only, no eligibility, no cost, no ages); high for the program *inventory* and the contact block.
 - **Modality + provenance:** clmiss.ca sitemap enumeration, depth 1–2.
 - **BLOCKER:** CLM's program pages render their body through the Avada/Fusion builder in a way that is not present in the served HTML. **Fetch-only cannot read them — this is not evidence the programs do not run.** See BROWSER-NEEDED.
+
+### Rosa's Centre — private-pay / Passport-and-SSAH-funded adult day program, Brampton
+- **What it is:** A small family-run adult day program in Brampton with an individualised skills curriculum (reading & spelling, communication skills, basic computer training, exercise/light cardio, food preparation, personal hygiene) plus community outings, arts & crafts, games and parties. **This is the clearest single (c)-layer find for Peel: a Peel-based provider families reach with Passport and SSAH money, listed by no government index I probed.**
+- **Who runs it:** Rosa's Centre, a family-run registered charity (#843268004RR0001). Tier: charity / purchased-service provider.
+- **Catchment:** "The dedicated, compassionate and qualified staff of Rosa's Centre **serve anyone living in Brampton, Mississauga and Caledon** with a physical, intellectual, or developmental disability." — i.e. all three Peel municipalities, stated verbatim.
+- **Disability hook:** "…serve anyone living in Brampton, Mississauga and Caledon **with a physical, intellectual, or developmental disability**"; "Rosa's Centre provides a safe and loving environment for **adults with disabilities**".
+- **Ages:** Adults. The funding advice implies transition-age entry: "we suggest families apply for funding 1-1/2 to 2 years before their child's school graduation."
+- **Cost / value:** "Two types of funding are available for clients – **Passport Funding and Special Services at Home Funding**. Eligibility is determined by the Ministry of Community & Social Services." Funding route: **Passport (adults) and SSAH (under 18)**. No private fee schedule published.
+- **How to apply:** Rosa's Centre Registration Form (downloadable from the site); phone 905‑791‑7444. The site also hosts an "Application for Transportation" and a Day Program/Special Needs flyer (PDF).
+- **URLs:** http://www.rosascentre.com/ — LOADED-OK (note: **http only**, no HTTPS on the apex I loaded). Linked child PDFs (program flyer, registration form, transportation application) were NOT individually loaded.
+- **Contact:** 221 Deerhurst Drive Unit 10, Brampton, Ontario L6T 5L7; **905‑791‑7444** (the phone is in the page title, so it is the published primary contact).
+- **Currency evidence:** WEAK. The site's dated content is old (a 2013 First-Time Donor's Super Credit item, a Panoram Italia feature). The page itself loads and carries a current address/phone and a live registration form, but **I found no 2025/2026 date stamp.** Verify the program is still running before shipping.
+- **Confidence:** medium — catchment, disability hook, funding route and contact are all explicit and quotable; **currency is the weak leg**.
+- **Modality + provenance:** WebSearch disambiguation ("Passport funding" + respite + Mississauga/Brampton) surfaced it; then direct fetch of rosascentre.com, depth 1.
+
+### OBSS (Ontario Behaviour Support Services) — OAP-approved ABA provider, Mississauga head office
+- **What it is:** A private multidisciplinary autism clinic — ABA, IBI, speech-language therapy, occupational therapy, parent training, social/school-readiness groups — delivered in-home across Peel, at its Mississauga centre, and virtually.
+- **Who runs it:** OBSS — **private-pay clinic, reached with government OAP funding** (in scope per the brief's private-business rule).
+- **Catchment:** "📍 OBSS Head Office — Mississauga, ON… **Based in Mississauga — This is Our Home** — 39 Dundas St E, Suite 206, Mississauga — near Cooksville. We are not a distant provider — we live and work here…" Services are "available in-home across all neighbourhoods, at our Mississauga centre, and virtually province-wide." A sibling page covers Brampton (obss.ca/aba-therapy-ontario/ names Mississauga, Toronto, Brampton, Hamilton, Oakville and Burlington).
+- **Disability hook:** autism diagnosis — the whole service line is autism therapy; "ABA Therapy … OAP Core Clinical Services eligible", "IBI Therapy … OAP Core Clinical Services eligible".
+- **Ages:** children/youth (OAP-bounded, under 18); flexible intensity "6–20 hrs/week".
+- **Cost / value:** Fee-for-service, purchased with **OAP Core Clinical Services funding**. "OAP-Approved — We Handle the Paperwork… We manage all clinical documentation, OAP reporting, and programme compliance on your behalf." Claim: "**No Waitlist in Mississauga**".
+- **How to apply:** Direct intake via obss.ca; the family must first be registered in OAP through AccessOAP.
+- **URLs:** https://obss.ca/autism-services-mississauga/ — LOADED-OK; https://obss.ca/ and https://obss.ca/aba-therapy-ontario/ — surfaced in search, not individually loaded.
+- **Contact:** 39 Dundas St E, Suite 206, Mississauga (address from the page; phone not captured in my extraction).
+- **Currency evidence:** The page markets active OAP compliance and a current no-waitlist claim; no explicit date stamp captured. MEDIUM.
+- **Confidence:** medium — address, OAP-approved status and service list are explicit; the "OAP-approved" claim is **self-asserted by the vendor** and should be cross-checked against the OAP Provider List (which I could not enumerate).
+- **Modality + provenance:** WebSearch disambiguation → direct fetch, depth 1.
+
+### Kick Start Therapy — OAP-registered paediatric therapy clinics, Brampton + Mississauga
+- **What it is:** A private paediatric multidisciplinary clinic (Speech-Language Pathologists, Behavioural Consultants, ABA therapists, Occupational Therapists) that is a registered OAP provider delivering Core Clinical Services, plus private speech/OT/psychological assessment/physiotherapy.
+- **Who runs it:** Kick Start Therapy — **private-pay clinic reached with OAP funding**.
+- **Catchment:** "**Kick Start Therapy serves families across Peel and Halton from two clinics in Brampton and Mississauga.**"
+- **Disability hook:** "Your child is eligible for the OAP if they: Are under the age of 18… Currently live in Ontario… **Have a written diagnosis of autism spectrum disorder (ASD) provided by a qualified professional**, such as a pediatrician, psychologist, or physician." (Autism diagnosis is the gate for the OAP line; the clinic's other lines are open private-pay.)
+- **Ages:** under 18 for OAP ("services are available until a child's 18th birthday").
+- **Cost / value:** "All services under the OAP are funded by the government, meaning families do not pay out-of-pocket for approved interventions." Funding route: **OAP** (Core Clinical Services); other services are private pay / insurance. The site has a dedicated "Therapy Funding & Financial Help" page.
+- **How to apply:** "Visit accessoap.ca to register for the Ontario Autism Program, or contact Kick Start Therapy"; "📞 Call 905-792-1626 to schedule".
+- **URLs:** https://www.kickstarttherapy.com/ontario-autism-program — LOADED-OK; https://www.kickstarttherapy.com/locations — LOADED-OK.
+- **Contact:** Brampton (head office) — 50 Sunny Meadow Blvd., Unit 213, Brampton ON, 905‑792‑1626. Mississauga — 3530 Derry Rd E, Unit 212, Mississauga, **by appointment only**, 905‑293‑9994. (Both from /locations.)
+- **Currency evidence:** The OAP page reflects the current post-2021 OAP structure (references the April 2021 childhood-budget transition as historic) and the live AccessOAP registration route; no hard date stamp captured. MEDIUM.
+- **Confidence:** medium-high — two concrete Peel addresses, an explicit Peel catchment sentence, and an explicit OAP-registered claim.
+- **Modality + provenance:** WebSearch disambiguation → direct fetch of two pages, depth 1–2.
+- **Other OAP-provider leads surfaced in the same search, NOT verified by me:** Nexus ABA Therapy (nexusabatherapy.com — Mississauga/Brampton claimed), Developing Minds ABA Therapy (developingminds.ca — Mississauga/Brampton claimed), PrimeCare ABA Services Inc. (primecareaba.ca), and endthewaitontario.com/provider-directory (a community-built OAP provider map). These are **leads, not finds**.
+
+### CCB Mississauga VIPs Chapter (Canadian Council of the Blind)
+- **What it is:** A peer-support chapter for people with vision loss — weekly Zoom meetings for conversation, peer support, guest speakers and technology learning, plus annual in-person Christmas dinners and summer barbecues.
+- **Who runs it:** Canadian Council of the Blind (national charity), volunteer-run local chapter.
+- **Catchment:** "Because we meet virtually, members join us from **across Mississauga, Peel, Hamilton, and throughout Ontario**."
+- **Disability hook:** CCB chapters are membership bodies for blind, deafblind and partially sighted people ("VIPs" = visually impaired persons); the chapter describes "a circle of 'unseen friends,' connected by shared experience". NOTE: the chapter page itself does not print a formal eligibility clause — the hook is organisational, not a quoted eligibility test. Treat as NO-ELIGIBILITY-PROSE at the programme level.
+- **Ages:** not published.
+- **Cost / value:** CCB membership (national fee schedule, not captured). Not Passport/SSAH/OAP.
+- **How to apply:** "If you or someone you know is interested in joining our community as a Member, kindly email us at **ccb.mvip@gmail.com** with your name and contact information."
+- **URLs:** https://ccbnational.net/shaggy/ccb-mississauga-vips-chapter/ — LOADED-OK; https://ccbnational.net/shaggy/our-chapters/ — surfaced in search, not loaded.
+- **Contact:** ccb.mvip@gmail.com (from the chapter page).
+- **Currency evidence:** "Founded in 2018"; the page describes current weekly meetings and current annual events. MEDIUM — no explicit 2026 date.
+- **Confidence:** medium — a real, named, Peel-serving body with a working contact route; light on published eligibility and cost.
+- **Modality + provenance:** WebSearch disambiguation → direct fetch, depth 1.
+- **Value note:** This is the only *peer-community* body for blind Peel residents found in this sweep — CNIB has no Peel office and BALANCE has no office at all.
+
+### Ernest C. Drury School for the Deaf (Milton) — Peel students eligible
+- **What it is:** The provincial residential-and-day school for Deaf and hard-of-hearing students that serves Peel, with ASL-bilingual/bicultural instruction, elementary and secondary programs, a Specialist High Skills Major, credit recovery, and student lodging.
+- **Who runs it:** Ontario Ministry of Education, Provincial and Demonstration Schools Branch (provincial, delivered locally at Milton).
+- **Catchment:** "**Students living in the following areas are eligible to apply for admission to the Ernest C. Drury School for the Deaf, Milton: All boards in Central Ontario Region except those served by the Sir James Whitney School and the Robarts School.**" (Peel District School Board and Dufferin-Peel Catholic DSB are Central Ontario Region boards; Sir James Whitney serves the east, Robarts the southwest.)
+- **Disability hook:** "For a student to be eligible for a placement at the Provincial School for the Deaf, the student must: Meet the admissions requirements outlined in **O. Reg 296**… **Have an audiogram indicating type and level of hearing** (e.g., mild, moderate, severe, profound, etc.); **Have a recommendation from an Identification, Placement, and Review Committee (IPRC)** at the school board that the student be placed at a School for the Deaf. The board must provide a copy of the IPRC statement to our admissions committee."
+- **Ages:** "Be **under the age of 21 years** on the first day of the school year"; must "Qualify as a resident pupil of a school board (Education Act: Section 32) and be registered in their home school".
+- **Cost / value:** Provincially funded public education — no tuition; residential lodging provided (Student Lodging page).
+- **How to apply:** "To place a referral for admission to a Provincial School for the Deaf, complete a referral package." The route runs through the home board's IPRC, not direct family application. "Our resource team will consult with the student, family and school-based team to provide information and support the application process."
+- **URLs:**
+  - https://ecd.pdsbnet.ca/about_us — LOADED-OK (carries the catchment sentence)
+  - https://ecd.pdsbnet.ca/admissions_-_original — LOADED-OK (carries the eligibility list)
+  - https://www.ontario.ca/page/provincial-and-demonstration-schools-ontario — **404**
+  - https://www.ontario.ca/page/provincial-and-demonstration-schools — **404**
+  - https://www.psbnet.ca/eng/index.html — **HTTP 000, domain does not resolve** (the live domain is **pdsbnet.ca**, not psbnet.ca)
+- **Contact:** 255 Ontario Street South, Milton, ON L9T 2M5; Phone (905) 878‑2851; TTY (905) 878‑7195.
+- **Currency evidence:** Site footer "© **2026** SchoolMessenger Corporation"; live News/Events/Calendar sections.
+- **Confidence:** high.
+- **Modality + provenance:** ontario.ca direct probe (404) → WebSearch disambiguation for the moved URL → ecd.pdsbnet.ca direct fetch, depth 2.
+- **Sibling, same branch, NOT verified in this run:** **W. Ross Macdonald School for the Blind and Deafblind**, Brantford (wrms.pdsbnet.ca is the expected pattern) — same Ministry of Education branch, same IPRC route, province-wide catchment. Named as a lead only.
+
+### RespiteServices.com / SupportYourWay.ca — CLOSED (correction-grade, not a candidate)
+- **What it was:** The province-wide respite-worker matching and respite-registry site families and agencies used for years.
+- **Status:** **DEAD.** Verbatim: "Thank you for your involvement with RespiteServices.com / SupportYourWay.ca… Unfortunately, **effective April 1, 2025, this site no longer operational**. The Geneva Centre in Toronto, which has hosted the site since its launch, has made the difficult decision to end their role as owner and host of this site. Please contact your local host agency for further information regarding supports in your community… Recognizing the importance of this service to families across the province, alternative solutions are being explored."
+- **Peel routing that replaces it (verbatim from the residual host-agency table):** "Community: **Peel** — Host Agency: **Child Development Resource Connection Peel** — Contact: Peel Respite Services at Child Development Resource Connection Peel — Email: peelrespiteservices@cdrcp.com — Website: https://infopeel.ca/respite". (Halton's host is **Central West Specialized Developmental Services (CWSDS)**, intake@cwsds.ca.)
+- **URLs:** https://www.respiteservices.com/ — LOADED-OK (serves the closure notice + host list). https://www.supportyourway.ca/ and https://www.supportyourway.ca/Peel/index.aspx — **HTTP 000, domain no longer resolves.**
+- **Currency evidence:** "Copyright © 2025 respiteservices.com."
+- **Confidence:** high.
+- **Action for Layer 1:** if any Peel (or other) row links to respiteservices.com or supportyourway.ca, **repoint it** to infopeel.ca/respite + peelrespiteservices@cdrcp.com. This is a live broken-route in the landscape.
+- **Modality + provenance:** WebSearch result surfaced supportyourway.ca → domain probe failed → apex probe of respiteservices.com returned the closure notice, depth 2.
 
 ## HUNT RECORD
 (in progress — see end of file)
