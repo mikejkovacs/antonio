@@ -546,3 +546,309 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: ABSENCE
 RATIONALE: **Directly contradicts the pattern in Barrie (record 6) and Orillia (record 21).** Confirms that `accessible_parking_municipal` cannot be generalised across the service area — Barrie exempts APP holders in any paid space, Orillia only in marked accessible spaces, and Oro-Medonte not at all. Three municipalities, three different answers. Any single "Simcoe accessible parking" row would be wrong in two of them.
 SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+---
+# RECORDS 33+ — SUB-AGENT SOUTH/WEST (BWG · Innisfil · New Tecumseth · Adjala-Tosorontio · Essa · Clearview · Collingwood · Wasaga Beach)
+Source: `01_sub_southwest.md`. **Zero WebSearch calls** — everything via sitemaps, HTML site indexes and WordPress REST.
+
+### 33. Breaking Down Barriers — Independent Living Resource Centre (Collingwood) ★ BEST FIND OF THE MODALITY
+KIND: provider
+CATCHMENT: its own words — "Located in Collingwood, ON, we are an accredited member of Independent Living Canada and provide a wide range of independent living skills programs, peer support activities, services and supports, resources and referrals **across Simcoe, Grey and Bruce Counties**." Independently, the Town of Wasaga Beach: "We are located in Collingwood but serve **South Georgian Bay including Wasaga Beach, Clearview and the Town of the Blue Mountains** and Simcoe, Bruce and Grey Counties."
+DISABILITY_HOOK: "Breaking Down Barriers is a registered charity and **inclusive agency serving individuals with visible and invisible disabilities. These diverse disabilities include physical, sensory, emotional and intellectual.**" Direct Funding: "This innovative government program enables **adults with physical disabilities** to become employers of their own attendants, **assisting with routine activities of living such as dressing, grooming and bathing**. **BDB supports the Direct Funding Program for Simcoe, Grey and Bruce Counties.** We work with individuals **through the qualifying process**."
+AGES: core IL / peer / Direct Funding not age-capped (Direct Funding is adults). A separate "Connecting With Seniors" stream is 55–105 and skews out of population; the rest do not.
+COST: membership-based, free to participate; Direct Funding is the provincial self-managed attendant funding
+ROUTE: Become a Member / contact the office; for Direct Funding, BDB "work[s] with individuals through the qualifying process"
+URLS: https://breakingdownbarriers.ca/ — LOADED-OK · /programs-and-services/ — LOADED-OK · /programs-and-services/direct-funding/ — LOADED-OK · /programs-and-services/independent-living-skills/ — LOADED-OK · /programs-and-services/resources-and-supports/ — LOADED-OK · https://www.wasagabeach.com/our-organization/accessibility/ — LOADED-OK (the independent corroborating source)
+CONTACT: 234 Ste. Marie St., Collingwood ON L9Y 3K5 · (705) 445-1543 ext 301 · fax (705) 445-1656 · toll free 1-800-843-6943 — **verified twice, from its own footer AND the Town of Wasaga Beach accessibility page, with matching numbers.** Charitable Registration # 11881 7246 RR 0001
+CURRENCY_EVIDENCE: advertises a 2026-2031 Strategic Plan and a 2025-2026 Annual General Report; live calendar with dated events (Aug 25/26/28 2026); "In 2025, we proudly expanded [the Diabetes Information Group] through a partnership with the South Georgian Bay Community Health Centre"; latest news dated Mar 10, 2026
+FINDER_CONFIDENCE: high — **meets all six evidence tests explicitly**
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The single most valuable find in the modality. It is (a) the South Georgian Bay **independent-living hub**, and (b) the **local delivery agent for Ontario's Direct Funding self-managed attendant services across Simcoe, Grey and Bruce** — which the scope rule explicitly names as the one kind of provincial-program candidate that ships ("only a LOCAL DELIVERY AGENT is a candidate"). Antonio carries `prog_direct_funding` as a provincial row administered by CILT; **the Simcoe delivery agent was missing**, so a Simcoe family had no local route to it. It also covers Clearview and Wasaga Beach, two towns that otherwise returned almost nothing. Programs: Independent Living Skills · Peer Support · Direct Funding · Diabetes Information Group · Connecting With Seniors · Resources & Supports · a published Disability Resource Guide.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1F
+
+### 34. BWG Leisure Centre — Inclusion and Support Services (1:1 camp and program support)
+KIND: program
+CATCHMENT: Town of Bradford West Gwillimbury programs and camps at the BWG Leisure Centre
+DISABILITY_HOOK: "The Town of Bradford West Gwillimbury promotes and encourages participants with **any exceptionalities and/or disabilities** to participate… **Do You or Your Child Need Support to Participate** — Extra support is required in the classroom. **A physical, medical, developmental, and/or learning disability exists** that could affect the safety of the participant or that of other participants. Extra support is needed at home for basic care such as dressing and toileting. The participant is currently associated with a support agency or program. The participant has a safety plan with their education institution."
+AGES: children/youth (school-aged framing); camps
+COST: free, but **rationed** — "The inclusion one-to-one support is a **limited resource and is available on a first come, first served basis**", and on the sibling page "**available for a maximum of one week per child**"
+ROUTE: contact the Inclusion Coordinator
+URLS: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/accessibility-inclusion-and-adapted-programs/ — LOADED-OK · https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/recreation-programs-and-camps/inclusion-and-support-services/ — LOADED-OK
+CONTACT: **Natalie Coutts, Inclusion Coordinator, 905-775-7529 ext. 8307** — named on the Inclusion and Support Services page
+CURRENCY_EVIDENCE: site references "Administrative Penalty By-law 2026-047" so the build is current; page describes the active Winter Break / March Break / Summer cycle with a named serving coordinator
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP — **with both gates quoted**
+RATIONALE: Settles `adapted_inclusive_recreation` for BWG. **Two hard gates must travel with the row, or we mislead:** (1) "To be program ready, participants must: Be able to take direction and instruction from a staff member… it is asked that participants **show the ability to participate in 50% of the programs**… If school-Aged: Attend school successfully"; and "Should behaviour occur that presents potential harm to self, others, or property, **the participant may be denied access to the program.**" (2) "Town of Bradford West Gwillimbury staff **do not provide any ongoing medical interventions or support therapies** (i.e. injections, g-tube feeding, administering medication etc.)." Plus the one-week-per-child cap. **Provenance note:** townofbwg.com has NO sitemap.xml and NO WordPress REST (both 404); recovered via the **HTML site index at `/sitemap`** → 365 paths. That route unlocked BWG entirely and should be tried on any site that 404s both.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1A
+
+### 35. BWG Leisure Centre — Support Person Pass (free admission)
+KIND: program
+CATCHMENT: BWG Leisure Centre drop-in programs
+DISABILITY_HOOK: "**Support Person Pass** — Individuals in need of support to participate in a drop in program may attend with a support person to assist him/her. **If the support person's sole purpose for attending is to support and integrate an individual with special needs, access for the support person is free.** For regular customers attending with a support person, a **support person pass can be obtained free of charge**. Present the card upon arrival and the support person will enter at no charge. Forms are available at the customer service desk."
+AGES: not restricted
+COST: free admission for the support person
+ROUTE: forms at the BWG Leisure Centre customer service desk
+URLS: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/accessibility-inclusion-and-adapted-programs/ — LOADED-OK
+CONTACT: BWG Leisure Centre, 905-775-7529 ext 8100
+CURRENCY_EVIDENCE: live on the current (2026-build) Town site
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1A
+
+### 36. BWG — Adapted / Special Needs Swimming Lessons (Bradford Lions Aquatic Centre)
+KIND: program
+CATCHMENT: Bradford Lions Aquatic Centre, BWG Leisure Centre
+DISABILITY_HOOK: "**Swimming Adapted Programs** — Specialized instructional programs are available in Aquatics that promote the dignity, independence and potential of **persons with disabilities**. The **special needs swim lessons** strive to meet the swimming goals of individuals with identified special needs. All participants are required to complete a **Participants with Special Needs form** prior to his/her first lesson."
+AGES: not restricted
+COST: lesson fees apply (the Town's income-tested Fee Assistance Program may apply)
+ROUTE: email the Aquatic Programmer; complete the Participants with Special Needs form
+URLS: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/accessibility-inclusion-and-adapted-programs/ — LOADED-OK
+CONTACT: BWG Leisure Centre 905-775-7529 ext 8100
+CURRENCY_EVIDENCE: current site build
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **The strongest adapted-aquatics evidence in the sweep**, and the adapted infrastructure is worth carrying verbatim because it answers questions caregivers actually ask: "The leisure pool is heated to approximately 86°F and the relaxation pool to approximately 90°F, which can **accommodate those with muscular, circulatory or neurological impairment**… **ramp entry** into the leisure pool and **chair lift entry** to both the lap pool and the relaxation pool. A **water wheelchair** is available for clients to use between the change room and the pool itself. The family change room also includes a **Hoyer lift and an adult change table** to assist persons requiring transfer." Fitness centre equipment "modifiable… for clients who use a wheelchair **or who have a support worker providing assistance**."
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1A
+
+### 37. BWG Transit — Support Person Pass
+KIND: program
+CATCHMENT: BWG Transit service area (municipal on-demand transit operated through Argo)
+DISABILITY_HOOK: "**Support Person Program** — If you require a support person to accompany you on BWG Transit, complete a Support Person Pass application. **Support Persons travel for free to assist you throughout your journey.**" Also: "Argo buses include both a **Priority Seating area for people with disabilities** and a Courtesy Seating area…"
+AGES: not restricted
+COST: support person rides free
+ROUTE: "Support Person Pass Application … The document is a **fillable PDF**… The address and e-mail to return it to are included on the form." (PDF itself NOT loaded)
+URLS: https://www.townofbwg.com/living-in-bwg/roads-and-transit/transit/accessibility/ — LOADED-OK · https://www.townofbwg.com/living-in-bwg/roads-and-transit/transit/ — in the `/sitemap` HTML index
+CONTACT: Town of BWG; return address/email on the fillable PDF
+CURRENCY_EVIDENCE: page describes the current Argo on-demand operator and cites IASR O. Reg. 191/11 s.37 obligations; site build current (2026 by-law numbering)
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The **fifth** support-person transit provision found in this service area. Also publishes an "Accessible Transit Services Handbook" and an emergency-preparedness procedure. Note this is a support-person provision, NOT a low-income fare.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1A
+
+### 38. Accessible Inclusive Recreation (A.I.R.) — Inclusion Counsellors at Town of Innisfil Camps
+KIND: program
+CATCHMENT: Town of Innisfil municipal camps
+DISABILITY_HOOK: "Town of Innisfil camps provide an integrated and inclusive space for all participants. **If your child requires assistance, we have inclusion counsellors available to offer support.** Please make sure to register early, as we have limited space. **In the event that there is not an Inclusion Facilitator available to support a camper, then the camper does have the option to provide their own qualified mediator or support worker.**"
+AGES: camps span 4–5 (Discovery), 6–12 (Adventure / Camp Innisfil / Cookstown), 13–15 (LIT), 14–17 (CIT)
+COST: inclusion support not separately priced; camp fees apply
+ROUTE: "Submit an inclusion support request"; activeinnisfil@innisfil.ca. Families also receive an "**Accessible Inclusive Recreation (AIR) Information Package**" — "If you attended camp in the past, you will receive the AIR Information Package in the mail."
+URLS: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/camps — LOADED-OK · https://www.innisfil.ca/community-recreation/recreation-wellness-programs — in sitemap
+CONTACT: activeinnisfil@innisfil.ca · 705-436-3710
+CURRENCY_EVIDENCE: "Explore our **2026** summer camp options"; dated partner sessions "July 27, 2026 to July 30, 2026"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles `adapted_inclusive_recreation` + camp inclusion for Innisfil. **Provenance is itself the lesson: NOT linked from the Town's own `/accessibility-inclusion` index page, which is policy-only** — found by sitemap grep for "camp". Third independent instance in this sweep of the real program sitting outside the accessibility-titled page.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1B
+
+### 39. Innisfil Transit — Personal Support Worker rides free
+KIND: program
+CATCHMENT: "trips anywhere within Innisfil's geographic borders and trips between an Innisfil location … and Barrie South GO Station or Bradford GO Station"
+DISABILITY_HOOK: "**Riding with a Personal Support Worker** — Personal Support Workers (PSW) **are not counted as additional passengers while working**. If you require a PSW to accompany you, please contact our Customer Service department at 705-436-3710 or inquiry@innisfil.ca to ensure your Innisfil Transit fare is being charged accordingly."
+AGES: not restricted
+COST: the PSW does not trigger the multi-passenger fare — single-passenger flat fee **$3.25** rather than the UberX multi-passenger **$6.50**; Town subsidy up to **$10/trip**, up to **50 subsidized trips/month**
+ROUTE: phone/email Customer Service 705-436-3710 / inquiry@innisfil.ca
+URLS: https://www.innisfil.ca/resident-services/transportation-parking/transit — LOADED-OK · https://www.innisfil.ca/resident-services/transportation-parking — in sitemap
+CONTACT: 705-436-3710 · inquiry@innisfil.ca
+CURRENCY_EVIDENCE: documents a fare change effective **July 1, 2026** (distance-based pricing; monthly trip cap raised 30→50) and a Teen Transit Pilot running "until December 31, 2026"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Innisfil runs an Uber-delivered transit system and is NOT on LINX (already noted in our `prog_innisfil_fair` crosswalk note). The PSW provision is the **sixth** support-person transit fact in the area. Pairs with record 40 (the WAV route), which is how a wheelchair user actually accesses this system.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1B
+
+### 40. Innisfil Transit — Wheelchair Accessible Vehicle service (via Barrie-Innisfil Taxi)
+KIND: program
+CATCHMENT: Innisfil Transit service area
+DISABILITY_HOOK: "**Wheelchair accessible vehicles** — If you need a wheelchair accessible vehicle, you can call Barrie-Innisfil Taxi at 705-721-7777 or use the Barrie-Innisfil taxi mobile app. Please give a **minimum of 24 hours of notice**—additional notice if possible—and **indicate you are booking for 'Innisfil Transit' to get the same Innisfil Transit services and fares**."
+AGES: not restricted
+COST: same Innisfil Transit fares and subsidy as the Uber-delivered service, but only if the rider says the magic words at booking
+ROUTE: call Barrie-Innisfil Taxi 705-721-7777 or use its app, ≥24 hours notice, **and state you are booking for "Innisfil Transit"**
+URLS: https://www.innisfil.ca/resident-services/transportation-parking/transit — LOADED-OK
+CONTACT: Barrie-Innisfil Taxi 705-721-7777; Town Customer Service 705-436-3710
+CURRENCY_EVIDENCE: same page as record 39, carrying the July 1, 2026 fare change
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **A high-value operational detail of exactly the kind this project exists to surface.** A wheelchair user in Innisfil who books a taxi normally pays taxi rates; the same trip is subsidised transit only if they know to say "Innisfil Transit" and book 24 hours ahead. That is a conditional a caregiver cannot guess and will not find unless told.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1B
+
+### 41. Free parking with an Accessible Parking Permit — Town of Innisfil
+KIND: program
+CATCHMENT: Town of Innisfil municipal parking
+DISABILITY_HOOK: see `01_sub_southwest.md` SECTION 1B for the verbatim prose
+AGES: none (tied to the provincial APP)
+COST: free
+ROUTE: display the provincial permit
+URLS: see `01_sub_southwest.md` SECTION 1B — LOADED-OK
+CONTACT: 705-436-3710 · inquiry@innisfil.ca
+CURRENCY_EVIDENCE: current 2026 site build
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Fourth distinct municipal answer on accessible parking — see the divergence note at record 45.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1B
+
+### 42. Colltrans — Support Person free fare (Town of Collingwood)
+KIND: program
+CATCHMENT: "Within Collingwood, three transit routes operate, including a connection to the Town of The Blue Mountains." Terminal at 28 Second Street
+DISABILITY_HOOK: "**A support person will not be charged while assisting a rider\***" … "**\*A support person is defined as a person who assists the rider with communication, mobility or medical needs.**"
+AGES: not restricted
+COST: conventional single fares Adults $2.25, Seniors (60+)/Students $1.75, Children 5 & under free; support person free on top. Monthly passes Adult $41.00, Seniors $31.00, Students $15.00, BLINK $41.00. New/replacement transit card $5.00
+ROUTE: no application described — at-the-farebox
+URLS: https://www.collingwood.ca/community-access-mobility/public-transit — LOADED-OK · https://www.collingwood.ca/community-access-mobility — in sitemap
+CONTACT: Service Collingwood 705-445-1030 · service@collingwood.ca · P.O. Box 157, 97 Hurontario Street, Collingwood ON L9Y 3Z5
+CURRENCY_EVIDENCE: the page documents TransitPLUS **replacing** the Red Cross specialized service and the Town-subsidized accessible taxi — an active transition, with current fares
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
+
+### 43. CORRECTION / ENRICHMENT — South Georgian Bay TransitPLUS (already carried) + A SOURCE CONFLICT
+KIND: correction
+CATCHMENT: South Georgian Bay — Collingwood, Wasaga Beach and Clearview, "in partnership with the Town of Collingwood and the Town of Wasaga Beach"
+DISABILITY_HOOK: "TransitPLUS is a specialized, door-to-door transit service for **individuals who are unable to use conventional transit due to medical, physical, or cognitive disabilities**." Clearview: "available by application, serving residents of our accessible communities who have a disability that prevents them, on a regular basis, [from using conventional transit]"
+AGES: not stated
+COST: "**TransitPLUS operates 7 days a week from 7:00 a.m. to 9:00 p.m.** Fares Adults: **$2.25** Seniors (60 and over)/Students: **$1.75**." "TransitPlus fares are currently **cash only** and exact change is required."
+ROUTE: "you must complete section A and have a **health care professional complete section B**"; submissions via email (**reserve.st@landmarkbus.com**), by mail, or in person at Landmark's Office. Out-of-area trips 705-721-3313; TransitPLUS fax 705-443-4077. **"Active Red Cross clients who are currently using accessible services within Collingwood will not be required to reapply for TransitPLUS."**
+URLS: https://www.collingwood.ca/community-access-mobility/public-transit — LOADED-OK · https://www.wasagabeach.com/programs-services/transit/ — LOADED-OK · https://www.clearview.ca/municipal-services/public-transit — LOADED-OK
+CONTACT: reserve.st@landmarkbus.com · 705-721-3313 · fax 705-443-4077
+CURRENCY_EVIDENCE: documents the live Red Cross → TransitPLUS transition and current fares
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: yes (`prog_sgb_transitplus`)
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION (on the conflict) + DEPTH (on the rest)
+RATIONALE: **TWO PARTNER MUNICIPALITIES PUBLISH CONTRADICTORY COMPANION-FARE RULES FOR THE SAME SERVICE.** Collingwood: "**Companions and Service Animals ride free with registered clients.**" Wasaga Beach: "**A support person can travel for free with confirmed eligibility**… **All companions must each pay the same one way fare as the customer.**" These cannot both be right, and the difference is money on every trip. Do not ship either figure until resolved — resolve with Landmark (reserve.st@landmarkbus.com), not by picking a page. Everything else here is clean enrichment: the 7-day 7am–9pm span, cash-only fares, the health-professional-completed section B, and the **Red Cross clients need not reapply** grandfathering, which is exactly what an existing client needs to know.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
+
+### 44. New Tecumseth — Inclusion Support Services (1:1 / 1:2 Inclusion Facilitators)
+KIND: program
+CATCHMENT: Town of New Tecumseth recreation programs and day camps; the 1:1/1:2 camp facilitator is for "residents"
+DISABILITY_HOOK: "**Inclusion Support Services provides: 1:1 and 1:2 Inclusion Facilitator's in our Summer Day Camps, consultation, planning, accommodation strategies, community development and outreach, and support for participants attending with their own support person.**" · "**During the summer months, the Town provides residents who require Inclusion Support with a dedicated 1:1 or 1:2 Inclusion Facilitator for a maximum of two weeks. This service fills quickly.**" · "**External Support Persons – Camps and Registered Programs** — When an Inclusion Facilitator cannot be provided, families may choose to bring their own dedicated External Support Person." · Camps page: "Campers of all abilities and/or **special needs** are welcome… we recognize that **some individuals require additional support in order to successfully participate.**"
+AGES: "Inclusion Intake – Interest List" published as **4-17yrs**
+COST: camp fees apply; the facilitator is capped at **a maximum of two weeks** per resident per summer
+ROUTE: "Resident families requiring 1:1 or 1:2 support are encouraged to express their interest through the '**Inclusion Camp Care – 1:1 Support Request**' form, which opens alongside camp registration." Also an "Inclusion Intake – Interest List". Or contact the Inclusion Coordinator.
+URLS: https://www.newtecumseth.ca/live-here/recreation/registered-programs/inclusion-services/ — LOADED-OK · https://www.newtecumseth.ca/live-here/recreation/registered-programs/camps/ — LOADED-OK · https://www.newtecumseth.ca/live-here/recreation/registered-programs — via WP REST
+CONTACT: **inclusionsupportservices@newtecumseth.ca** (Inclusion Coordinator) · recreation@newtecumseth.ca · Town Administration Centre, 24 Tupper St. W., Alliston ON L9R 1H2 · 705-435-3900 / 905-729-0057
+CURRENCY_EVIDENCE: Camps page publishes dated 2026 registration windows — "Take a Sneak Peek on **February 3 at 7AM** or Register **March 3 at 7AM**"; "Inclusion Facilitators – work directly with a camper who may need additional support" listed as a current camp staff role
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles `adapted_inclusive_recreation` + camp inclusion for New Tecumseth. **The two-week cap and "This service fills quickly" are the operative facts** — a family that registers late gets nothing, and the row should say so. Found via WordPress REST (`/wp-json/wp/v2/pages?per_page=100`, 96 pages, zero search spend); the page sits under `/registered-programs/` and would be missed by anyone browsing `/about/accessibility/`, which is AODA policy only.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1D
+
+### 45. Beachfront Mobi-Mats, Mobi-Decks and Mobi-Chairs — Town of Wasaga Beach
+KIND: program
+CATCHMENT: Town of Wasaga Beach — **Beach Area 2, Beach Area 4 and Beach Area 5** each named as having an accessible Mobi-Mat
+DISABILITY_HOOK: Accessibility page, under "Accessibility Accomplishments": "**Beachfront Mobi-Mats & Mobi-Chairs**" · "Select beach areas include mobi-mats, accessible washrooms, and nearby parking to make it easier to experience the sand, water, and scenic views of Georgian Bay." Beach Area 4: "You'll also find washrooms, parking, a playground, picnic areas, and **an accessible Mobi-Mat** for a comfortable family day by the water."
+AGES: not restricted
+COST: free to use
+ROUTE: **NOT PUBLISHED.** No borrowing or booking route for the four Mobi-chairs appears anywhere on the site. The Town acknowledges the gap: "In 2025, **funds have also been set aside to improve signage and communications at Ontario Parks, to better inform and educate people on how to access the Town's Mobi-mats** during their visits."
+URLS: https://www.wasagabeach.com/our-organization/accessibility/ — LOADED-OK · https://www.wasagabeach.com/programs-services/beaches/ — LOADED-OK · https://www.wasagabeach.com/news/posts/town-of-wasaga-beach-rallies-to-make-the-worldslongestfreshwaterbeach-more-accessible/ — LOADED-OK
+CONTACT: Town of Wasaga Beach, 30 Lewis Street, Wasaga Beach ON L9Z 1A1, **705.429.3844**; Accessibility Advisory Committee chair named as Fred Heyduk
+CURRENCY_EVIDENCE: news release **dated Feb 27, 2025** with 2024 and 2025 Council funding approvals; Beaches page carries live beach-water-testing status and the 2026 site build
+FINDER_CONFIDENCE: medium-high on existence; **low on the operational layer**
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP (existence) + PHONE (the borrowing route)
+RATIONALE: Quantified and Council-approved: "**Since 2015, the Town, in collaboration with Ontario Parks, has purchased and installed 14 Mobi-mats, two Mobi-decks and four Mobi-chairs.**" 2024: $7,500 approved for two Mobi-Wings and two Mobi-Decks so visitors can "**maneuver mobility devices off Mobi-Mats and onto Mobi-Decks, to allow for extended periods of stay**". 2025: $10,000 for another 25-foot Mobi-Mat and six Mobi-Decks. **We can tell a caregiver the beach wheelchairs exist and where, but not how to book one — ship the existence, phone the route, and do not invent a borrowing process.** The brief predicted Wasaga Beach as "a very likely beach-wheelchair site"; confirmed. **NB SUB-NORTH found the same prior did NOT hold for its eight towns** — one partially-verified Mobi-mat at Balm Beach (Tiny) and nothing else, which SUB-NORTH correctly reported rather than padding.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1E
+
+### 46. Free parking with an Accessible Parking Permit — Town of Collingwood (incl. waterfront)
+KIND: program
+CATCHMENT: "all municipal paid parking locations"; the source is the waterfront-parking page, so it covers the paid waterfront lots
+DISABILITY_HOOK: "**Am I permitted to park for free if I have an Accessible Parking Permit?** — Individuals displaying a valid Accessible Parking Permit are **permitted to park for free in all municipal paid parking locations** but are **required to abide by any time limits or restrictions** that may apply to that location."
+AGES: none (tied to the provincial APP)
+COST: free in all municipal paid lots; the exemption is from PAYMENT, not from time limits
+ROUTE: display the provincial permit
+URLS: https://www.collingwood.ca/parking/waterfront-parking — LOADED-OK · https://www.collingwood.ca/parking — in sitemap
+CONTACT: Service Collingwood 705-445-1030 · service@collingwood.ca
+CURRENCY_EVIDENCE: "This … permit is valid for the current calendar year only (**May to October**) when paid parking is in effect" — a live seasonal schedule
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Settles `accessible_parking_municipal` for Collingwood and answers the brief's specific question about paid beach/waterfront parking. Wording is near-identical to Barrie's.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
+
+### 47. Centennial Aquatic Centre — accessible/adapted aquatics (Collingwood)
+KIND: program
+CATCHMENT: Centennial Aquatic Centre, Town of Collingwood
+DISABILITY_HOOK: "**Accessible Collingwood** — The Town of Collingwood provides accessible and inclusive aquatic facilities. Features include accessible change rooms, showers, pool access supports such as ramp entry and lift equipment, and **low sensory swim times when possible**. **Lesson accommodations are available upon request to support participation for all.**" Support-person provision: "**Family/Accessible Change Room** - Intended for the following uses: … **Individuals with special needs accompanied by an opposite gender support worker.**"
+AGES: not restricted
+COST: 2026 Swim Admission Prices — Resident Adult single $5.50; Child 3-17 $4.00; Senior 55+ $4.52; Toddlers under 3 free
+ROUTE: "If you have a question about an accessibility option please call **705-445-1030 ext. 3382** or email **prc@collingwood.ca** in advance of your visit to make any additional arrangements."
+URLS: https://www.collingwood.ca/recreation/aquatics — LOADED-OK · https://www.collingwood.ca/recreation — in sitemap
+CONTACT: 705-445-1030 ext. 3382 · prc@collingwood.ca
+CURRENCY_EVIDENCE: page carries the 2026 Swim Admission Prices schedule
+FINDER_CONFIDENCE: high on the facility/accommodation layer; **medium on "low sensory swim times"** because the page hedges with "when possible" and publishes no schedule
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP — **but do NOT state a low-sensory swim schedule**
+RATIONALE: Settles `adapted_inclusive_recreation` for Collingwood. Adapted infrastructure worth carrying: main pool 81°F, **warm water pool 91°F with ramp access**, "**lift chair**" for deck-to-pool transfer, "**Aquatic waterproof chair available to transfer patrons from changerooms to the pool area**", "**Universal changeroom with hydraulic adult bench**", power doors, accessible parking and drop-off, a covered bus stop ~15 m from the entrance, service animals welcome. **The "when possible" hedge on low-sensory swims must be preserved** — telling a caregiver there are low-sensory swim times when none are scheduled is exactly the failure this project exists to prevent.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
+
+### 48. CORRECTION — Fee Assistance in Recreation (F.A.I.R.), Town of Innisfil — CONFIRMED LIVE
+KIND: correction
+CATCHMENT: "**Applicants must be a resident of Innisfil** to apply for the F.A.I.R. program."
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. Nearest adjacency is in the accepted proofs of financial eligibility: "Letter from a supporting agency, such as a **respite worker**, social services, etc."
+AGES: not stated
+COST: "Successful applicants may receive a discount of **up to 25% toward Town program registration fees, with a total of $200 per year, per participant**." Plus: "**we do not turn down any applicants due to an inability to pay**."
+ROUTE: F.A.I.R. Application Form + one proof of Innisfil residency + one proof of financial eligibility + Recreation Program Registration Form & Disclaimer; to activeInnisfil@innisfil.ca, in person at Town Hall, or by mail marked CONFIDENTIAL. **Deadline "at least two weeks before the beginning of your activity or program"; response "within approximately 10 business days."**
+URLS: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program — LOADED-OK · parent in sitemap
+CONTACT: activeInnisfil@innisfil.ca · 2101 Innisfil Beach Rd., Innisfil ON L9S 1A1 · 705-436-3710 / 1-888-436-3710
+CURRENCY_EVIDENCE: live in the 2026 site build; URL present in the 2026-08 Drupal sitemap
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: yes (`prog_innisfil_fair`)
+SUGGESTED_DISPOSITION: ALREADY-SHIPPED (confirmed live; figures match our carried note of "25% / $200-per-participant cap; need-based, no-refusal-for-inability-to-pay")
+RATIONALE: **No correction needed — our row is accurate.** Newly available detail worth adding: the two-week deadline and the ~10-business-day response time.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1B
+
+### 49. CORRECTION — Affordable Recreation Program (Collingwood) — CONFIRMED LIVE AT A NEW URL
+KIND: correction
+CATCHMENT: "Collingwood residents"
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE in the web text. Two linked PDFs hold the detail and were NOT loaded — "Affordable Recreation Policy Overview [PDF/131KB]" and "Affordable Recreation Application Form [PDF/136KB]"
+AGES: not stated
+COST: "**Eligible households can access financial credit** which may be directed at subsidizing programs delivered by the Parks, Recreation & Culture Department **including swim or public skate passes, swimming lessons, and Museum day-camps as well as community recreation or minor sports delivered in Collingwood recreation facilities.**"
+ROUTE: via Service Collingwood
+URLS: **https://www.collingwood.ca/recreation — LOADED-OK (NEW URL).** Our carried note says the overview "points at the town site root" and flags an unstable path — **this repoints it.**
+CONTACT: Service Collingwood 705-445-1030
+CURRENCY_EVIDENCE: live 2026 site build
+FINDER_CONFIDENCE: high on currency
+ALREADY_CARRIED: yes (`prog_collingwood_affordable_rec`)
+SUGGESTED_DISPOSITION: SHIP (as a URL repoint + scope-of-use enrichment)
+RATIONALE: Our row carries a known-unstable URL and a note to "capture the stable page at refresh". **This is that capture.** Also newly captured: the full scope of eligible uses (swim/skate passes, swimming lessons, Museum day-camps, community recreation, minor sports). The two unloaded PDFs are the remaining place a disability hook could hide — worth one follow-up fetch before the category question is called finally settled.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
+
+### 50. CORRECTION TO RECORD 31 — "Snow Angels" is TWO different things, and BWG's is not a service
+KIND: absence
+CATCHMENT: Town of Bradford West Gwillimbury
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — and the point is that there is no way to *request* help
+AGES: n/a
+COST: n/a
+ROUTE: **none exists.** "BWG's Snow Angels program encourages community members to volunteer their time shoveling snow for neighbours who have difficulty shoveling. **There is no formal registration process** but you can thank a Snow Angel…" and "Their actions are voluntary and **there is no formal registration or organization process**."
+URLS: https://www.townofbwg.com/living-in-bwg/roads-and-transit/snow-clearing/snow-angels/ — LOADED-OK
+CONTACT: Town of BWG
+CURRENCY_EVIDENCE: live page on the current 2026 site build
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: **This materially corrects record 31 and must be read with it.** There are TWO unrelated things called "Snow Angels" in this service area: (1) **Snow Angels Canada** (snowangelscanada.ca), a national volunteer-matching platform where a resident CAN post a request — pointed to by Barrie and Township of Tiny; and (2) **BWG's "Snow Angels"**, a **recognition scheme with no service delivery** where a resident can only nominate a helper for a thank-you package. BWG disclaims the other explicitly: "There is an unrelated national program called **Snow Angels Canada** … **The Town of BWG is not affiliated with this program**." **Shipping BWG's as a service would mislead a caregiver into thinking they can request snow clearing when they cannot.** Any "Snow Angels" row must name which one it is and which municipality points to which.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 2 (BWG)
+
+### 51. VERIFIED ABSENCE — BWG has no accessible-parking fee exemption (enforcement only)
+KIND: absence
+CATCHMENT: Town of Bradford West Gwillimbury municipal parking
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the page is enforcement-only: "Accessible Parking Spaces are only for individuals with valid permits. **Non-permit holders: The set fine for parking in an Accessible Parking space without a valid permit displayed is $350.**"
+AGES: n/a
+COST: no fee exemption, no time-limit exemption, no municipal permit help beyond a link to the provincial permit
+ROUTE: n/a
+URLS: https://www.townofbwg.com/living-in-bwg/parking/accessible-parking/ — LOADED-OK
+CONTACT: Town of BWG
+CURRENCY_EVIDENCE: current 2026 site build
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Method — FULLTEXT (curl → tag-strip → full text including server-rendered collapsed accordions). **Fifth distinct municipal answer on accessible parking. The tally is now: Barrie = free in ANY paid space · Collingwood = free in ALL municipal paid lots · Innisfil = free · Orillia = free ONLY in marked accessible spaces · Oro-Medonte = NO exemption from the resident permit · BWG = NO exemption at all.** `accessible_parking_municipal` cannot be generalised across this service area under any wording; it needs per-municipality rows.
+SOURCE_SECTION: 01_sub_southwest.md — SECTION 2 (BWG)
