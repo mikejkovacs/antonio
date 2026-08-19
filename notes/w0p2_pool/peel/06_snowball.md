@@ -248,3 +248,194 @@ Status: IN PROGRESS — re-saved as the sweep runs.
 - **Confidence:** low — org confirmed, in-scope program not yet confirmed.
 - **Modality + provenance:** PCCN → /network-partners/ (d1) → induscs.ca (d2).
 - **New?** yes, as a lead. Worth finishing: a PCCN member is by definition holding developmental-services crisis capacity, so an in-scope stream almost certainly exists behind one of those seven category pages.
+
+---
+
+### Options Mississauga  ★ HIGH VALUE
+- **What it is:** A Mississauga charity running hands-on vocational day programs — retail, culinary, horticulture, visual arts and a print/courier social enterprise — for adults with intellectual disabilities and autism.
+- **Who runs it:** Options Mississauga (federally registered charity, **Charitable Registration #13842 0567 RR0001**), operating since 1993.
+- **Catchment:** Mississauga-based storefront/workshop at 113 Lakeshore Rd W; catchment not stated in the site's own words (this is its one weak test).
+- **Disability hook:** verbatim — serves "**Adults with intellectual disabilities, developmental delays, and individuals on the autism spectrum**", to "Build their employment readiness through hands-on training and real workplace experience."
+- **Ages:** adults; specific range not published.
+- **Cost / value:** not published for the training programs; the print/courier arm publishes commercial pricing (Purolator quoted rates). Funding route not stated — this is a likely Passport-purchasable day program but the site does not say so.
+- **How to apply:** not published on the site.
+- **URLs:** http://www.optionsmississauga.com/ — **302 redirect** to http://www.optionsmississauga.org/ (note the .com/.org switch — a stale .com link is still what Community Living Mississauga publishes) · http://www.optionsmississauga.org/ — LOADED-OK · child pages enumerated: /Retail-Training-Program, /Culinaryprogram, /Horticulture-Program, /Visual-Arts-Program, /Microgreens, /Socialprograms, /Print-and-Courier, /Options-Memberships, /Annual-Reports--Financial-Statements, /Partners-of-Options, /Contact-Us — NOT individually loaded
+- **Contact:** **113 Lakeshore Rd W, Mississauga ON L5H 1E9 · (905) 274-8663**; hours Mon/Wed/Fri 9am–6pm, Tue/Thu 9am–7pm, closed weekends (from the site's contact block).
+- **Currency evidence:** published current operating hours, a live commercial pricing arm, and a published annual-reports/financial-statements page — a body that files and posts financials is operating.
+- **Confidence:** high on existence, population and contact; medium on route and funding (unpublished).
+- **Modality + provenance:** Anchor = Community Living Mississauga (carried org) → /links-resources/ (d1) → optionsmississauga.com (d2, redirected d3). Exactly the predicted pattern: a small local org reachable ONLY from a bigger org's resources page.
+- **New?** yes — not in the inventory, not found by any other modality. Fills a real hole: Peel carries no adult vocational/day-program provider.
+
+---
+
+### Friends & Advocates Peel (FAP)
+- **What it is:** A free social-rehabilitation and recreation membership program for adults living with mental health challenges — peer support, 70+ monthly activities, WRAP, leagues and clubs.
+- **Who runs it:** Friends & Advocates Peel (charity), "Est. 1986".
+- **Catchment:** "4 Regions Served In GTA" — imprecise; Peel is in the name and it is published by Community Living Mississauga as a local resource, but the four regions are not enumerated on the page.
+- **Disability hook:** "adults with mental health challenges"; the model is social/psychosocial **rehabilitation**, and membership is "Age 16+". ⚠ Under this project's ruling this prose does NOT by itself reach "substantial functional impairment in work and self-care" — the clubhouse/psychosocial-rehab model strongly implies serious mental illness but the page does not state it. **Verifier must resolve.**
+- **Ages:** "Age 16+" for full membership ("Age 18+" for volunteering).
+- **Cost / value:** "**Services are at no cost**".
+- **How to apply:** call or online form → an intake chat → begin participating. Explicitly: "**No doctor's referral. No waitlist. Just reach out**" — an unusually low-barrier route worth carrying verbatim.
+- **URLs:** https://fapeel.org/ — truncated on direct WebFetch, LOADED-OK via r.jina.ai. Child pages NOT enumerated.
+- **Contact:** web form only on the loaded page — **no phone or street address captured**. Fails test 5 as loaded.
+- **Currency evidence:** "Est. 1986" and "40 Years Of Community Support" — a self-claim, not a dated artefact. Weak on test 6.
+- **Confidence:** medium — real, free, in-population-adjacent and low-barrier, but the hook prose, the catchment and the contact all need one more page.
+- **Modality + provenance:** Anchor = Community Living Mississauga → /links-resources/ (d1) → fapeel.org (d2).
+- **New?** yes.
+
+---
+
+### Opportunities Mississauga for 21 Plus (OM21)
+- **What it is:** A grassroots family network of Mississauga families of adults with intellectual disabilities that co-operates day activity sites with Community Living Mississauga and advocates for adult services.
+- **Who runs it:** OM21 (volunteer family network), founded 1998 as the "925421+ Family Network"; "represents over 200 families".
+- **Catchment:** Mississauga.
+- **Disability hook:** "Building Opportunities in Mississauga for **adults with intellectual disabilities**".
+- **Ages:** adults 21+ (per the organisation's name and purpose); no formal criteria published.
+- **Cost / value:** not published.
+- **How to apply:** not a direct-service intake — it is a family network. Its **Community Base Sites** are the service, and those are "Four day activity centers operated with Community Living Mississauga, offering horseback riding, swimming, music, computers, and community walks" — which maps onto Community Living Mississauga's own /community-base-sites/ page.
+- **URLs:** http://www.om21.ca/ — frameset only · https://www.mybest.ca/om/index.html — LOADED-OK (the real content host) · /mpp.html, /programs.html, /links.html enumerated, not loaded
+- **Contact:** om21@mybest.ca; Facebook OM21plus, Twitter @OM21plus. No phone or address published.
+- **Currency evidence:** "As of **January 2026**, OM21 remains actively operating and recently transitioned to more affordable Canadian hosting" — a dated self-report, and the strongest currency signal available for a volunteer body.
+- **Confidence:** medium — real and dated, but a family/advocacy network rather than a program. Its VALUE to us is the pointer to **Community Living Mississauga's four Community Base Sites**, which is a carried org's uncarried day-program service.
+- **Modality + provenance:** Community Living Mississauga → /links-resources/ (d1) → om21.ca (d2) → mybest.ca frame (d3).
+- **New?** yes. Note: a "Step By Step Initiative" residential/respite home for 12 people was PROPOSED and "the proposal not accepted by ministry" — do NOT carry it as a service.
+
+---
+
+### Kids Pathways Peel (KPP)
+- **What it is:** A planning and coordination service for families of children and youth with special needs in Peel — the local service-planning front door, distinct from a directory.
+- **Who runs it:** delivered under **InfoPeel / Community Information Partners Peel**. (InfoPeel is already carried via CDRCP; KPP as a named service is not.)
+- **Catchment:** Peel (implied by name and host); not stated verbatim on the page — weak on test 3.
+- **Disability hook:** "Planning and coordination services for families with **children and youth who have special needs**."
+- **Ages:** children and youth; no range published.
+- **Cost / value:** not stated (host is a free public information service).
+- **How to apply:** direct contact; a dedicated referral page exists at infopeel.ca/KPPref.
+- **URLs:** https://www.kidspathwayspeel.com/ — **301 permanent redirect** to https://infopeel.ca/kpp (the standalone domain has been folded into InfoPeel — record the redirect, the old domain is still what Community Living Mississauga publishes) · https://infopeel.ca/kpp — LOADED-OK · siblings /kppwhattoexpect, /KPPaboutus, /KPPref, /KPPcontact, /KPPlinks enumerated
+- **Contact:** **905-890-9432 · contact@infopeel.ca · 75 Watline Avenue Unit #103, Mississauga ON L4Z 3E5**; hours Mon/Wed/Fri 8:30am–5pm, Tue/Thu 8:30am–7:30pm.
+- **Currency evidence:** published current opening hours; a live 301 showing active site maintenance.
+- **Confidence:** medium-high on existence and route; medium on scope detail.
+- **Modality + provenance:** Community Living Mississauga → /links-resources/ (d1) → kidspathwayspeel.com (d2, redirected d3).
+- **New?** yes as a named service. ⚠ TWO cross-cutting facts worth flagging: (1) 905-890-9432 is the SAME number modality 04 recorded for the Peel French Language Services Directory — so InfoPeel is the shared front desk for both; (2) **75 Watline Avenue Unit #103, Mississauga L4Z 3E5 is the same address as The Indigenous Network** in the finder brief — a shared community-services building, not a coincidence to be double-carried.
+
+---
+
+### Community Living Mississauga — the uncarried service layer beneath a carried org
+- **What it is:** Community Living Mississauga is carried as an ORGANISATION, but its site publishes ~25 distinct named services, none of which we carry as programs.
+- **Who runs it:** Community Living Mississauga (charity), 6695 Millcreek Drive Unit #1, Mississauga ON L5N 5R8.
+- **Catchment:** Mississauga.
+- **Disability hook:** developmental disability (agency-level); program-level prose NOT captured — see below.
+- **Ages / Cost / Route:** not captured; **/residential-support-purchase-of-service/ loaded but is CONTENT-EMPTY** (navigation and contact only, no program description) — a real, recorded empty.
+- **URLs (all enumerated from wp-sitemap-posts-page-1.xml, LOADED-OK):** /residential-supports/ · /day-supports/ · /social-recreational/ · /child-and-youth-programs/ · /community-supports/ · /supported-independent-living/ · /family-home/ · **/residential-support-purchase-of-service/** (loaded, empty) · **/community-base-sites/** (the four day activity centres OM21 names) · /links-program/ · /job-path/ · /community-on-campus/ · /community-engagement-resource-initiative/ · /community-engagement-teen-initiative/ · /early-childhood-education-resource-services/ · /summer-teen-activity-program/ · /summer-work-experience-program/ · /summer-support/ · **/weekend-respite-programs/** · /service-coordination/ · /planning-services/ · /parent-groups/ · /sibling-workshop/ · /information-sessions/ · /srv/
+- **Contact:** 905-542-2694 / 905-542-0987 · info@clmiss.ca · 6695 Millcreek Drive Unit #1, Mississauga ON L5N 5R8.
+- **Currency evidence:** the sitemap contains **/2026_agm_attendees_information/** — a current-year AGM page, dating the site to 2026.
+- **Confidence:** high that the service layer exists and is enumerable; low on each individual service's eligibility prose (not loaded).
+- **Modality + provenance:** Anchor = Community Living Mississauga (carried) → wp-sitemap-posts-page-1.xml (d1).
+- **New?** ORG carried; the ~25 named services are not. Highest-priority unloaded pages for a verifier: **/weekend-respite-programs/**, **/community-base-sites/**, **/supported-independent-living/**, **/family-home/**, **/summer-teen-activity-program/**, **/job-path/**, **/early-childhood-education-resource-services/**.
+
+---
+
+### Peel Respite Services — the respite worker REGISTRY (resolves the orchestrator's open question)  ★
+- **What it is:** A free searchable database matching Peel families to screened respite providers — the local successor instance of respiteservices.com, which itself shut down.
+- **Who runs it:** **Child Development Resource Connection Peel (CDRCP)**, "funded by the Government of Ontario". Hosted on infopeel.ca.
+- **Catchment:** "**Region of Peel**" — explicitly "(Brampton, Mississauga, Caledon)".
+- **Disability hook:** verbatim — the service "promotes active living and provides temporary relief from the physical and emotional demands involved in **caring for a family member who has a disability**"; it assists "families of children and adults requiring respite options."
+- **Ages:** children AND adults (no range published).
+- **Cost / value:** "**There is no charge for the use of the database.**"
+- **How to apply:** two separate registration routes — **families: https://infopeel.ca/caregivereg** · **providers: https://infopeel.ca/providers**. It is "a database of qualified, experienced Providers and families seeking support."
+- **URLs:** https://infopeel.ca/respite — LOADED-OK · https://respiteservices.com/ — LOADED-OK (carries the closure notice) · https://respiteservices.com/about-us/ — LOADED-OK
+- **Contact:** **905-890-9432 · peelrespiteservices@cdrcp.com**.
+- **Currency evidence:** Peel's instance is live and independently named as a surviving regional host on the respiteservices.com wind-down notice.
+- **Confidence:** high.
+- **ANSWERS THE ORCHESTRATOR'S OPEN QUESTION — verbatim closure notice: "effective April 1, 2025, this site no longer operational"**, because "The Geneva Centre in Toronto end[ed] its role as owner and host". The notice names 16 surviving regional host arrangements, and **Peel IS among them: "Peel – Child Development Resource Connection Peel"**. So Peel's respite registry did NOT die with respiteservices.com — it moved to CDRCP/InfoPeel. ⚠ Note also from the same list: "**Halton – Central West Specialized Developmental Services (CWSDS)**" — so CWSDS hosts Halton's registry but NOT Peel's. That is a real asymmetry against the standing "CWSDS serves both Peel and Halton" fact: true for Passport, NOT true for the respite registry.
+- **Modality + provenance:** Anchor = DSO Central West Region → /community-resources/ (d1) → respiteservices.com (d2) → /about-us/ closure notice (d3) → infopeel.ca/respite (d3).
+- **New?** partly — "Peel Respite Services (CDRCP)" is already recorded by another modality; what is NEW here is that it is a **free two-sided worker REGISTRY** with two named registration URLs, plus the dated proof that the province-wide respiteservices.com front door is dead.
+
+---
+
+### Private accessible-transport operators named by Peel Respite Services
+- **What it is:** Three named private accessible-transport operators that Peel's own respite service publishes as the options families use alongside TransHelp.
+- **Who runs it:** private operators — **Kids Limo**, **Let's Buggy Inc.**, **Wheel Chair Accessible Transit Inc.**
+- **Catchment / hook / ages / cost / route:** NOT captured — named only as links on infopeel.ca/respite.
+- **URLs:** named on https://infopeel.ca/respite — LOADED-OK; the operators' own sites NOT loaded.
+- **Confidence:** low — leads.
+- **Modality + provenance:** CDRCP/InfoPeel respite page (d3).
+- **New?** yes. Ordinarily private businesses are OUT of scope — recorded because a **government-funded Peel service publishes them as the accessible-transport answer**, which is the same reason the project ships private ADP vendors. Verifier's call.
+
+---
+
+### Caledon Community Services — Specialized Transportation  ★ HIGH VALUE
+- **What it is:** Caledon's door-to-door accessible transportation service — wheelchair buses, vans and cars — for people with disabilities and seniors, running seven days a week for medical, social, recreational and shopping trips.
+- **Who runs it:** Caledon Community Services (charity; Caledon's local service agency), operating out of Evolve Caledon.
+- **Catchment:** "**Caledon residents only**."
+- **Disability hook:** verbatim — the service is for "Caledon seniors 60+" **and "Persons with a disability 16+"**, and additionally for those "unable to drive because of a short or long-term medical disability or are experiencing mobility issues", dialysis patients, people with temporary medical needs, **TransHelp clients**, and York Region/Wheel-Trans transfer riders. The site's own eligibility quiz screens on: "**Are you ages 8-59 without a short term or long term disability and able to travel without a mobility aid?**" — i.e. having a short- or long-term disability is what routes you INTO eligibility, and the quiz's branch structure reaches down to **age 8** with a parent/guardian.
+- **Ages:** disability stream **16+** on the main page; the eligibility quiz carries a "parent-guardian-or-ages-13-59" branch and screens from age 8 — the two are not perfectly consistent, flagged for the verifier.
+- **Cost / value:** fares NOT published on the loaded page — the one gap. See BROWSER-NEEDED.
+- **How to apply:** new clients complete the online "SPECIALIZED TRANSPORTATION APPLICATION"; then "a transportation specialist will contact you to review your account details prior to you booking your rides"; registered clients book at **bookyourride.ccs4u.org**.
+- **URLs:** https://ccs4u.org/sitemap.xml — 403 direct, LOADED-OK via r.jina.ai (60 URLs, full tree) · https://ccs4u.org/health/transportation — LOADED-OK via r.jina.ai · .../eligibility-quiz/age-and-qualifications — LOADED-OK via r.jina.ai · siblings /transportation-faq, /eligibility-quiz/.../you-are-eligible, /you-are-eligible-specialization enumerated
+- **Contact:** **(905) 584-2300 or 1-833-552-2748 ext. 218 · bookings@ccs4u.org · Evolve Caledon, 4 Industrial Rd, Bolton ON**; office hours Mon–Fri 8:30am–4:30pm.
+- **Currency evidence:** a live booking portal (bookyourride.ccs4u.org), a live multi-step application funnel, and published current office hours.
+- **Confidence:** high on everything except fares.
+- **Modality + provenance:** Anchor = Caledon Community Services (flagged as pre-validated by the orchestrator; NOT in our inventory) → /sitemap.xml (d1) → /health/transportation (d2) → eligibility quiz (d3).
+- **New?** yes — and this is a genuine hole. Caledon has no municipal conventional transit; we carry TransHelp (Region-wide) but nothing for the Caledon-specific accessible-transport layer. This fills the `specialized_transit` cell for Caledon, and it explicitly accepts TransHelp and Wheel-Trans clients as transfer riders, which is exactly the cross-boundary fact a caregiver cannot find.
+
+---
+
+### Caledon Community Services — Respite Companionship
+- **What it is:** A paid respite-worker matching service in Caledon that connects a family to a specific respite worker and lets them build an ongoing relationship and schedule.
+- **Who runs it:** Caledon Community Services (charity).
+- **Catchment:** Caledon (the agency's stated focus is "Caledon children, families and seniors"); not stated more precisely on the page.
+- **Disability hook:** verbatim — available for "**seniors and adults with disabilities**".
+- **Ages:** adults; no minimum published.
+- **Cost / value:** "**This is a paid service program**" — rates not published. (Relevant funding route: Passport / SSAH would be the obvious payer; the page does not say so.)
+- **How to apply:** contact the agency to "access the registry". Workers available "**24/7/365**", subject to availability.
+- **URLs:** https://ccs4u.org/health/respite-companionship — 403 direct, LOADED-OK via r.jina.ai
+- **Contact:** **kshadlock@ccs4u.org · (905) 584-2300 Ext. 225** (named staff extension, from the service page).
+- **Currency evidence:** a named live staff contact and a 24/7/365 availability claim; no date on the page. Medium.
+- **Confidence:** medium-high — clear hook and route, missing rates.
+- **Modality + provenance:** CCS anchor → /sitemap.xml (d1) → /health/respite-companionship (d2).
+- **New?** yes. Note this is a SECOND Peel respite registry, distinct from CDRCP's free Peel-wide database — CCS's is paid and Caledon-specific.
+
+---
+
+### Caledon Community Services — the wider program set
+- **What it is:** CCS is Caledon's multi-service agency; its full published tree (60 URLs from sitemap) is the Caledon service map.
+- **Who runs it:** Caledon Community Services (charity).
+- **Catchment:** Caledon.
+- **Programs enumerated:** Health — /health/transportation, /health/wellness-programs (Seniors Health & Wellness), /health/assisted-living, /health/respite-companionship, /health/transitional-care (+ /tcc-eligibility-criteria), /health/seniors-helping-seniors, **/health/caledon-specialist-clinic**. Employment — /jobs/job-seekers-looking-for-work, /jobs/employers-looking-to-hire, /jobs/youth-opportunities, jobs.ccs4u.org. Life — /life/the-exchange (Food Support+), **/life/the-exchange/community-care-coordination**, /life/newcomer-and-settlement-services, /life/evolve-retail (Evolve Caledon thrift stores).
+- **URLs:** https://ccs4u.org/sitemap.xml — LOADED-OK via r.jina.ai; https://ccs4u.org/ — LOADED-OK via r.jina.ai. Individual child pages beyond the three below NOT loaded.
+- **Contact:** (905) 584-2300; Evolve Caledon, 4 Industrial Rd, Bolton ON.
+- **Confidence:** high that the tree is complete and current (a 60-URL live sitemap); low on each unloaded program.
+- **Modality + provenance:** CCS anchor, d1.
+- **New?** yes — **the ORGANISATION itself is absent from our inventory**, which is the single biggest structural gap this modality found. Caledon is one of Peel's three municipalities and its local service agency is not carried at all. Highest-priority unloaded pages: **/health/caledon-specialist-clinic**, **/health/transitional-care/tcc-eligibility-criteria**, **/jobs/job-seekers-looking-for-work** (does it carry an ODSP/disability employment stream?), **/life/the-exchange/community-care-coordination**.
+
+---
+
+### Caledon Community Services — Assisted Living (recorded as OUT on age)
+- **What it is:** Non-medical in-home support — care coordination, reassurance and safety checks, help with personal hygiene and activities of daily living — in Peel Living buildings.
+- **Who runs it:** Caledon Community Services; referral gated through Ontario Health atHome.
+- **Catchment:** "**Peel Living buildings throughout Caledon or within designated areas of Bolton and Caledon East**".
+- **Disability hook:** NONE that clears the bar — the page says only "eligible **seniors**". No disability criterion published.
+- **Ages:** seniors.
+- **Cost / value:** "offered at **no charge** for eligible seniors".
+- **How to apply:** "Call Ontario Health atHome at **310-2222** (no area code needed) to obtain a referral. Anyone can make a referral on your behalf, with your consent: a doctor, family member or friend."
+- **URLs:** https://ccs4u.org/health/assisted-living — LOADED-OK via r.jina.ai
+- **Contact:** seniors@ccs4u.org · (905) 584-2300 ext. 225.
+- **Confidence:** high on the facts.
+- **New?** yes, but my reading is **OUT-OF-SCOPE (seniors-only)**. Recorded so it is not re-hunted. ⚠ Two genuinely useful facts survive regardless: **310-2222 is the no-area-code Ontario Health atHome number**, and the service is tied to **Peel Living** buildings — a link between the housing corporation and in-home support we do not otherwise carry.
+
+---
+
+### Family Services of Peel — Adult Protective Services (APS) and Supported Independent Living (SIL)
+- **What it is:** Two named adult developmental-services programs — APS gives case-management/advocacy support to adults living independently; SIL provides a set number of weekly support hours to maintain independent living.
+- **Who runs it:** Family Services of Peel (carried org — but these two named programs and their eligibility prose are not carried).
+- **Catchment:** "Region of Peel (Brampton, Mississauga, Caledon, Bolton)"; both programs require the person "Resides in Region of Peel".
+- **Disability hook:** APS — "Assists individuals **18+ with developmental disabilities or mental health diagnoses** to live independently in the community"; eligibility requires "Diagnosed with **developmental disability or dual diagnosis**" and "**Capable of residing independently with available supports**" and voluntary participation in service planning. SIL — serves "developmentally disabled adults requiring **a set amount of support hours each week** to maintain their independent living skills"; eligibility requires "**Deemed eligible/assessed by Developmental Services of Ontario (DSO)**" and currently living independently.
+- **Ages:** both **18+**.
+- **Cost / value:** not published. Funders named: United Way, Peel Region, Canada, Ontario, Trillium Foundation.
+- **How to apply:** APS is self/any referral — "Call our **Intake Department at 905-453-5775**" or complete the online form. SIL is **DSO-gated**: you must be assessed eligible by DSO Central West first (DSO 1-888-941-1121).
+- **URLs:** https://fspeel.org/sitemap.xml → wp-sitemap-posts-page-1.xml — LOADED-OK (19 URLs) · https://fspeel.org/developmental-services/ — LOADED-OK · siblings /counselling-services/, /employment-services/, /family-life-education/, /mens-program/, /trauma-specific-services/, /financial-wellness-program/, /training/, /par_intake/ enumerated, NOT loaded
+- **Contact:** Intake 905-453-5775; DSO 1-888-941-1121.
+- **Currency evidence:** a live intake number plus a live online intake form and a current funder list.
+- **Confidence:** high — full quoted eligibility for both programs, both routes named.
+- **Modality + provenance:** Anchor = Family Services of Peel (carried) → sitemap (d1) → /developmental-services/ (d2).
+- **New?** ORG carried; these two PROGRAMS and the crucial APS-vs-SIL route distinction (self-referral vs DSO-gated) are not. That distinction is directly actionable for a caregiver. FSP's other six program pages are unloaded — **/employment-services/** and **/financial-wellness-program/** are the two most likely to carry further in-scope rows.

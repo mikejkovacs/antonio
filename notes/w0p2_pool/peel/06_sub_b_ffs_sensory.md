@@ -85,5 +85,68 @@ STATUS: IN PROGRESS (re-saved as work proceeds)
 - **Modality + provenance:** cnib.ca sitemap enumeration (depth 1) → Brampton transition news item (depth 2).
 - **NB — a correction-grade fact for the landscape:** CNIB has **no physical office in Peel Region**. Any Layer 1 row that carries a CNIB Brampton address is stale as of 2025-02-01.
 
+### PAH! Children and Youth Mental Health (Bob Rumball Canadian Centre of Excellence for the Deaf)
+- **What it is:** A specialised children's mental health program for Deaf and hard-of-hearing children/youth and their families (and hearing children of Deaf adults), delivered in ASL by Deaf counsellors — the only such service in Ontario.
+- **Who runs it:** Bob Rumball Canadian Centre of Excellence for the Deaf (charity), based at the Bob Rumball Centre, North York; PAH! itself sits on the campus of the Ernest C. Drury School for the Deaf, Milton.
+- **Catchment:** "**We provide services to all children and youth and their families residing in Ontario.**" (verbatim, under the heading "Service area we cover"). Peel is therefore explicitly in catchment, and the delivery site (E.C. Drury, Milton) is adjacent to Mississauga/Brampton.
+- **Disability hook:** "We welcome all Deaf and hard of hearing children, youth, and families as well as hearing children of Deaf adults. We support any level of hearing loss, the use of any type of assistive device, and respect any choice of communication." Services are delivered "by/in: American Sign Language / Deaf counsellors / Professional ASL/English interpreters / Spoken Language Interpreters / Deaf Interpreters."
+- **Ages:** "Deaf and hard of hearing children and youth (**up to the age of 17**) and their families; Hearing children and youth (up to the age of 17) of Deaf adults (CODAs)."
+- **Cost / value:** No fee published — a ministry-funded children's mental health program. Not Passport/SSAH/OAP.
+- **How to apply:** "**ANYONE** can refer to PAH! Please contact pah@bobrumball.org" — self-referral accepted, no physician gate.
+- **URLs:**
+  - https://www.bobrumball.org/youth-family-services/pah-children-and-youth-mental-health/ — LOADED-OK
+  - https://www.bobrumball.org/youth-family-services/ — enumerated from sitemap
+  - https://www.bobrumball.org/sitemap.xml → page-sitemap.xml — LOADED-OK (full page enumeration)
+- **Contact:** pah@bobrumball.org. Org address: Bob Rumball Centre, 2395 Bayview Ave., North York ON M2L 1A2; Tel 416‑449‑9651, Fax 416‑449‑8881, TTY 416‑449‑2728, reception Mon–Fri 8:30am–5:30pm (site footer). PAH! office: campus of the Ernest C. Drury School for the Deaf, Milton.
+- **Currency evidence:** page-sitemap.xml lastmod 2026‑08‑06; post-sitemap 2026‑07‑31; event-sitemap 2026‑07‑23 — the site is actively maintained in the last month.
+- **Confidence:** high.
+- **Modality + provenance:** Named-lead probe of bobrumball.org → sitemap.xml → page-sitemap.xml (depth 1) → PAH page (depth 2).
+
+### Bob Rumball — Respite and Parent Relief (Passport-purchasable, Deaf-specific)
+- **What it is:** Respite / parent-relief for Deaf individuals with special needs living at home — day, overnight and weekend respite plus activity-based camps and workshops, all in a signing environment.
+- **Who runs it:** Bob Rumball Canadian Centre of Excellence for the Deaf (charity) — this is a **fee-for-service / purchase-of-service arm**, which is exactly the (c) layer.
+- **Catchment:** "respite options can also be **purchased in Toronto or Milton**". NO EXPLICIT PEEL CATCHMENT PROSE — the purchase locations named are Toronto (North York centre) and Milton (E.C. Drury campus), both bordering Peel. Treat catchment as "reachable by Peel families", not "stated for Peel".
+- **Disability hook:** "The Parent Relief program provides **Deaf individuals with special needs** who live at home the opportunity to meet new friends and become involved in new activities in a signing environment while offering parents a break from the challenges of daily care."
+- **Ages:** not published on this page.
+- **Cost / value:** "**Subsidized by an Individual's Passport funding**, respite options can also be purchased…". Funding route: **Passport** (and by implication SSAH for minors, though SSAH is not named). This is the single clearest published example in this sweep of a Deaf-specific Passport-purchasable respite provider.
+- **How to apply:** Contact the org — https://www.bobrumball.org/contact-us/ ; 416‑449‑9651 / TTY 416‑449‑2728.
+- **URLs:**
+  - https://www.bobrumball.org/adult-developmental-services/respite-and-parent-relief/ — LOADED-OK
+  - https://www.bobrumball.org/adult-developmental-services/ — LOADED-OK (thin landing page: Community Participation Supports (Day Program), Residential Services, Butterfly Cafe)
+  - https://www.bobrumball.org/adult-developmental-services/community-participation-supports/ — LOADED (rendered as the parent landing page content; no distinct catchment prose captured)
+- **Contact:** 2395 Bayview Ave., North York ON M2L 1A2; Tel 416‑449‑9651; TTY 416‑449‑2728.
+- **Currency evidence:** page-sitemap.xml lastmod 2026‑08‑06.
+- **Confidence:** medium — the programme and the Passport route are stated plainly; what is missing is any Peel-specific catchment sentence. It is a Peel-*reachable* provider, not a Peel-*based* one.
+- **Modality + provenance:** bobrumball.org page-sitemap enumeration, depth 2.
+
+### Access Intervenor Services (AIS) — provincial single point of access for intervenor services (deafblind)
+- **What it is:** The province-wide digital single door for ministry-funded Intervenor Services — the route a deafblind Peel resident must use, since no intervenor agency has a Peel office.
+- **Who runs it:** Ontario's Intervenor Services program (MCCSS-funded), described by DeafBlind Ontario Services.
+- **Catchment:** "AIS is a digital, single point of access for the Intervenor Services program **in Ontario** intended to connect people who are deafblind and their families with available services and supports through a common access mechanism."
+- **Disability hook:** "People who are deafblind or their families who wish to apply for new or enhanced ministry-funded services must apply through the Access Intervenor Services (AIS)."
+- **Ages:** not published on the referring page.
+- **Cost / value:** Ministry-funded; no fee. Not Passport/SSAH/OAP — a separate provincial envelope.
+- **How to apply:** Via the AIS website (linked from deafblindontario.com/apply-for-service/).
+- **URLs:** https://deafblindontario.com/apply-for-service/ — LOADED-OK (this is the source; the AIS site itself was NOT loaded in this run — see BROWSER-NEEDED / follow-up).
+- **Contact:** Via DBOS for guidance — Michelle James, Manager of Client Innovation & Development, m.james@deafblindontario.com, 1‑855‑340‑3267 ext. 278.
+- **Currency evidence:** Site footer "Copyright © 2026 DeafBlind Ontario Services"; page-sitemap.xml lastmod 2026‑08‑18 (yesterday).
+- **Confidence:** medium-high — the routing fact is quoted from a live 2026 page; the AIS URL itself is unverified by me.
+- **Modality + provenance:** deafblindontario.com sitemap → /apply-for-service/, depth 2.
+
+### DeafBlind Ontario Services — province-wide, but NO Peel location (recorded as a verified absence + a routing fact)
+- **What it is:** One of Ontario's largest deafblind/sensory-loss providers — supported living homes, supported independent living, Tremplin (francophone), plus community services.
+- **Who runs it:** DeafBlind Ontario Services (charity, Charitable Registration # 79691-4679-RR0001).
+- **Catchment:** Enumerated location list — Supported Living Homes: Ayr, Barrie, Embrun, Georgina (3), Innisfil, Kitchener, London (3), Oshawa, Ottawa, Peterborough (5), Sudbury (3), Vars, Waterloo. Community Services: Belleville, Burlington, Casselman, Hawkesbury, Iroquois Falls (2), Kitchener, Lakeshore, Newmarket, Ottawa (3), Pic River, Timmins. **No Mississauga / Brampton / Caledon / Peel entry.** The apply-for-service form's "Service Areas" checkbox list is likewise London / Waterloo-Kitchener-Cambridge / Georgina / Barrie-Innisfil / Sudbury / Oshawa-Durham / Peterborough / Ottawa / Other.
+- **Disability hook:** Services are for people "who are deafblind" or "with a developmental disability who are Deaf, hard of hearing or use non-traditional forms of communication".
+- **Ages:** not published.
+- **Cost / value:** Ministry-funded via AIS (deafblind) or DSO (developmental disability + Deaf/HoH).
+- **How to apply:** AIS for deafblind; DSO (Central West for Peel) for developmental disability + Deaf/HoH.
+- **URLs:** https://deafblindontario.com/deafblind-service-locations/ — LOADED-OK; https://deafblindontario.com/apply-for-service/ — LOADED-OK; https://deafblindontario.com/wp-sitemap.xml → sitemap_index.xml → page-sitemap.xml — LOADED-OK.
+- **Contact:** T (905) 853‑2862; T 1‑855‑340‑DBOS (3267); info@deafblindontario.com.
+- **Currency evidence:** page-sitemap.xml lastmod 2026‑08‑18.
+- **Confidence:** high (for the absence and the routing).
+- **Modality + provenance:** Named-lead sitemap probe, depth 1–2.
+- **Ruling:** NOT a Peel row on its own. Ship the routing fact (deafblind Peel residents go through AIS; the nearest DBOS community-service site is Burlington) rather than a DBOS location row.
+
 ## HUNT RECORD
 (in progress — see end of file)

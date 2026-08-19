@@ -914,3 +914,97 @@ inventory entry is incomplete as written"), reached from a different source. **T
 sources, same defect — this one is safe to act on.** The practical consequence is that a Peel family
 told to call "Mississauga Halton" may be calling the wrong branch for their address, and 310-2222
 reaches either.
+
+---
+
+## 13. ★ PEEL RUNS A DEDICATED SPECIAL-NEEDS DIRECTORY — 406 RECORDS AGAINST OUR 10
+
+**The single most important structural finding of this sweep.** Peel does not have "a 211"; it has a
+**family of four CIOC directories plus a healthline**, one of which is built specifically for our
+population. We carry **10 local organisations for Peel**. Its own special-needs directory carries
+**406 records serving Peel Region.**
+
+**How it was found, because it is not findable by the route anyone would take.** Not from 211, not
+from peelregion.ca, and not from a search. It came out of the **navigation bar of the FRENCH-language
+directory** (`peel-francais.cioc.ca`), which finder 01's Caledon sub-agent had surfaced while working
+the francophone axis — a category Toronto measured at zero coverage. **The francophone blind-spot
+assignment is what found the disability index.** That is the argument for assigning blind-spot
+categories explicitly rather than hoping a general sweep reaches them.
+
+### 13a. The Peel directory family (all LOADED-OK in browser)
+| directory | host | what it is |
+|---|---|---|
+| **Special Needs Services Directory (SNIP)** | **`snipeel.ca`** | **disability-specific, 17-node taxonomy — the one that matters** |
+| Community Services Directory | `peelfamilyconnect.cioc.ca` | Peel's general community index |
+| Early Learning and Child Care Directory | `peelchildcare.cioc.ca` | licensed care + EarlyON |
+| French Language Services Directory | `peel-francais.cioc.ca` | run by **Comité francophone familles de Peel**, part of the **Central West Francophone Portal** (`portailfranco.ca`) |
+| thehealthline.ca | `thehealthline.ca` | the health-system index (Mississauga Halton / Central West) |
+
+All four CIOC instances share one interface, recovered by reading the search form's own `action` and
+input names off the DOM: **`bresults.asp`** (note: **`bresults`**, not the `results.asp` the runbook
+records for Halton) with `STerms`, `SType` (`A`=Keywords / `O`=Organization Name / `S`=Subjects),
+`CMType` (`L`=Located in / `S`=Serving), `CMID`, and `GHID` for the taxonomy node.
+**Community IDs, identical across the family: `1266` Brampton · `1265` Caledon · `1267` Mississauga ·
+`109` Peel Region.**
+
+**⚠ And a gift the runbook should record: these instances expose an exact machine-readable count as
+`window.cioc_results_count = N` in the page source.** No scraping of a results header, no pagination
+arithmetic — one regex gives the true count of any query. That makes cap-testing trivial and
+enumeration verifiable, and it is the cheapest instrumentation any index in this project has offered.
+
+### 13b. Cap established EMPIRICALLY — there is none at these sizes
+The brief requires an empirical cap, and this instance nearly produced a false positive worth
+recording. **Three unrelated taxonomy nodes return exactly 48** — Autism/PDD, Developmental
+Disabilities and Physical Disabilities — which is precisely the "round number repeating across
+unrelated queries" signature the runbook says to treat as a cap.
+
+**It is not a cap.** Two independent checks: (1) other queries on the same instance return **406, 366,
+324 and 306** — far above 48, so nothing is truncating at 48; (2) splitting each 48-node by community
+returns 41/41/40, 43/41/41 and 46/45/46 — all *under* the node total, consistent with a genuine count
+plus heavy multi-community tagging. The three 48s are a coincidence of a small directory in which the
+large agencies are tagged into all three disability categories.
+**Recorded because it is the inverse of the Halton lesson**: there, a repeating number *was* a cap;
+here it is real. The rule that survives both is the one the runbook already states — **establish it
+empirically, never by pattern-matching the number.**
+
+### 13c. The full taxonomy with live counts (`GHID`, `snipeel.ca`, read 2026-08-19)
+| GHID | node | records | GHID | node | records |
+|---:|---|---:|---:|---|---:|
+| 78 | Autism / PDD | **48** | 258 | Learning Disabilities | 14 |
+| 82 | Developmental Disabilities | **48** | 84 | Dual Diagnosis | 17 |
+| 87 | Physical Disabilities | **48** | 83 | Assessments/Screening | 16 |
+| 89 | **Respite** | **25** | 81 | Deaf & Hard of Hearing | 16 |
+| 92 | Support Groups | 24 | 88 | Speech & Language | 13 |
+| 365 | ABA/IBI Therapy | 20 | 95 | Crisis Response / Support | 6 |
+| 79 | Behavioural Guidance | 19 | 364 | FASD | 3 |
+| 339 | **Funding/Assistance Programs** | **19** | 376 | Ontario Autism Program (OAP) | 3 |
+
+Coverage by community (`CMType=S`): **Peel Region 406 · Mississauga 366 · Brampton 324 · Caledon 306**;
+**Caledon `CMType=L` (located in) 47** — so Caledon is served by 306 bodies of which 47 are physically
+in Caledon. That single pair of numbers is the honest shape of rural service access in Peel, and it is
+the kind of fact our answers should be able to state.
+
+### 13d. Why these two nodes are the sweep's highest-value unmined surface
+- **`GHID=89` Respite — 25 records.** Toronto's `respite_provider` cell was a *verified absence*.
+  Peel has nine municipally-run beds (§12a) **plus a 25-record respite directory**. Whatever else is
+  true, "there is no respite registry for your area" is the wrong answer in Peel.
+- **`GHID=339` Funding/Assistance Programs — 19 records.** A curated list of *disability funding
+  programs serving Peel*, assembled by a Peel body. That is this project's own subject matter,
+  enumerated by someone else, and nobody has read it.
+- **`GHID=81` Deaf & Hard of Hearing — 16 records.** The Toronto dossier flagged that **no
+  Deaf-serving organisation is carried at all**. Peel's directory names sixteen.
+
+**Not mined here — deliberately.** Enumerating 406 records to the six-test bar is finder work on a
+fresh budget, not an orchestrator browser pass, and doing it inline would have burned the interface
+discovery that makes it cheap. Handed to the 211-index completer and to finder 06 with the parameters
+above. **What is settled is the interface, the community IDs, the taxonomy, the counts and the
+absence of a cap — the four things that make the enumeration verifiable rather than a search.**
+
+### 13e. The francophone axis, partially settled
+`peel-francais.cioc.ca` (run by **Comité francophone familles de Peel**, `portailfranco.ca`), counts
+read live: **159 records serving Peel Region · 139 Mississauga · 118 Brampton · 114 Caledon · 17
+located in Caledon.** So the francophone service layer in Peel is real and enumerable, and finder
+01's municipal-layer absence finding stands alongside it without contradiction: **the three CITIES
+publish nothing in French, and the francophone service system exists anyway, run by a non-profit
+committee and indexed in its own directory.** Those are different claims and both are true. The
+records themselves still need the six-test bar applied — handed on, not asserted.
