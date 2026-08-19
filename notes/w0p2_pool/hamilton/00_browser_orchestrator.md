@@ -113,4 +113,131 @@ as a scope filter.
 
 ## B. Page reads
 
-(appended below as they are done)
+### B1. `/people-programs/inclusion-diversity-equity-accessibility/accessibility-services` — LOADED-OK (browser)
+**Date modified June 14, 2023.**
+
+⚠ **VERIFIED ABSENCE, browser method: the City of Hamilton has NO municipal "services for people
+with disabilities" index.** Hamilton's accessibility tree is corporate AODA compliance only. Its
+entire contents: Multi-Year Accessibility Plan · Accessibility Guidelines & Policies · Accessibility
+Feedback/Complaint Form · Barrier Free Guidelines · a related link to the Advisory Committee for
+Persons with Disabilities · a link to `idpwd.org` for Dec 3 · a 2022 ACPD Accessibility Fair.
+**Not one service, benefit or program is listed on it.**
+
+**Structural consequence — this is a cross-area ASYMMETRY the build must encode.** Toronto's
+equivalent page is a curated program index (its single most productive page). Hamilton's is a
+compliance page a caregiver gains nothing from. So in Hamilton the programs are reachable ONLY
+through the silos they live in — Financial & Stability Supports, Housing & Shelter, HSR,
+Recreation, Public Health. **"Check your city's accessibility page" is good advice in Toronto and
+useless advice in Hamilton.** It also means a disability-shaped crawl of hamilton.ca structurally
+under-recalls, and the runbook v1.13 "find the City's own accessibility index first" step returns
+a real but EMPTY answer here — which is itself the finding, not a failed search.
+
+---
+
+### B2. `/people-programs/financial-stability-supports/support-programs/special-supports-program` — LOADED-OK (browser)
+**Date modified August 12, 2026** (7 days before this sweep).
+
+⚠ **This page's `article.innerText` is 2,199 characters; its `innerHTML` is 32,246. Three
+accordion panels holding the entire benefit menu are invisible to every fetch-only agent.**
+This is the collapsed-accordion trap, measured again, on the single most operationally important
+municipal row Hamilton has.
+
+**A. The eligibility prose (quoted).** Three streams, not one:
+
+> "The Special Supports Program provides a wide range of health related benefits to City residents
+> living independently in the community to improve their quality of life, health, wellness, safety
+> and self-sufficiency."
+
+> "Please note Special Supports Program does not fund equipment, devices or services that have
+> already been ordered or purchased. Do not order or purchase equipment prior to receiving funding
+> approval."
+
+Stream 1 — "Ontario Works (OW) or Ontario Disability Support Program (ODSP) recipients":
+> "Discuss your needs with your case manager. if you have any questions about the type of benefits
+> that may be covered. A note from your doctor or registered health professional may be required."
+
+Stream 2 — ⚠ **the one we are most likely missing: NON-recipients.**
+> "Low income families, individuals or seniors who: Are 18 years of age and older · Are a City of
+> Hamilton resident · Do not receive Ontario Works (OW) or Ontario Disability Support Program
+> (ODSP) · Have a total family income below the current Statistics Canada Low-Income Measurement
+> (LIM) for your family size"
+
+**LIM income table AS PUBLISHED 2026-08-12** (family size → income):
+1 → $31,317 · 2 → $44,289 · 3 → $54,243 · 4 → $62,634 · 5 → $70,027 · 6 → $76,711 ·
+7 → $82,857 · 8 → $88,578 · 9 → $93,951 · 10 → $99,033
+
+**Named exclusions (quoted):**
+> "The following individuals are not eligible for Special Supports Funding: Sponsored immigrants ·
+> Those who have refugee status and covered under other programs · Those who are self-employed ·
+> Those who reside in homes for special care, hospital or in a chronic or long-term care facilities"
+
+**B. The itemised menu — three separate lists, all accordion-hidden.**
+
+**Ontario Works clients** ("A prescription or note from a doctor or medical professional will be
+required when you apply"): Adult Day Program · **Air Conditioner (applications accepted June 01 –
+September 30 only)** · Assessment Fees (wheeled mobility devices; low vision) · Bath and Toilet
+Aids (bath/shower chairs, transfer bench, transfer board, handheld shower kit, grab bars, commodes,
+raised toilet seats, superpole, versa frame) · Bed & Furniture Accessories (allergy covers, bed
+rails, furniture risers, seat lumbar supports, mattress overlays, superpole, orthopaedic pillows) ·
+Breast Pumps · Compression Stockings · **Dental — "available without application by presenting your
+OW Eligibility Card to your dentist"** · Diabetic Supplies · Emergency Response System · Telephone
+Service for Victims of Domestic Violence · Eye Glasses and repairs · Glucometers · Hearing Aids
+(aids, batteries, repairs) · Hospital Beds and Mattresses + repairs · Incontinence Supplies ·
+Infant/Child Care (car seats and boosters, crib/mattress; "Layettes and Baby Supplies are available
+but do not require an application") · Mastectomy Bras · Medical Devices (aero chamber, audio visual
+alert system, BIPAP apnea monitor repairs, blood pressure monitor, CPAP supplies and repairs, pulse
+oximeter, SAD lights, TENS machine and supplies, MedicAlert bracelet) · Medical Supplies (braces,
+splints, supports; colostomy, ileostomy, urostomy supplies) · **Medical Travel (taxi to/from
+medical appointments · senior bus pass for medical travel · overnight medical travel)** · Mobility
+Aids (canes, crutches, standard walkers no-wheels only, wheelchair & wheeled-walker RENTALS,
+batteries, repairs) · Orthopaedic Custom Footwear ("for person with severe foot deformity") ·
+Orthotics · Prosthesis (artificial eyes, mastectomy bras, **prosthesis limb — "ADP top up only"**,
+supplies, repairs) · Respiratory Supplies & Equipment Repairs (supplies, CPAP repairs, apnea
+monitor repairs, vaporizers — "not cannabis vaporizers") · Wigs
+
+**ODSP clients** — split into two sub-lists, and the split is the operational point:
+*Via the ODSP case worker directly*: AlertMaster (visual alert for hearing impaired) · assessment
+fees for wheeled mobility device · bath and toilet aids · ostomy supplies · dental for dependants
+("ODSP clients can use their health card to get dental service from their dentist") · diabetic
+supplies · eyeglasses and repairs · prosthesis limbs and supplies.
+*Via an application to Special Supports*: Adult Day Program · Air Conditioner · bed & furniture
+accessories · **dentures and repairs/additions** · **dental services for ODSP Dependant Adults only
+(age 18 years and over)** · Emergency Response System · **eyeglasses for ODSP Dependant Adults only
+(18+)** · **hearing aids "dependent adults only – not the primary"** · hospital beds and repairs ·
+infant/child care (breast pumps, car seats and boosters, crib/mattress, layettes) · mastectomy bras ·
+medical devices (aero chamber, BIPAP repairs, pulse oximeter, SAD lights) · **mobility aids —
+scooters / walkers / wheelchairs "ADP top up only"** · orthopaedic custom footwear · orthotics ·
+prosthesis (breast prosthesis, mastectomy bras, limb repairs) · respiratory supplies and repairs ·
+wigs.
+
+**Low income residents (no OW/ODSP)**:
+> "Hamilton low income residents may be eligible to receive medical benefits under this program if
+> their household income falls below the Statistics Canada Low Income Measure."
+
+Adult Day Program · bath and toilet aids · bed & furniture accessories · compression stockings ·
+**Dentures and denture repairs/additions** · **"Dental Services for persons under age 65. (Residents
+over age 65 and over can apply to the Ontario Seniors Dental Care Program at 905-546-2424 ext.
+3789)"** · diabetic supplies · Emergency Response System · eyeglasses and repairs · incontinence
+supplies · mastectomy bras · medical devices (aero chamber, audio visual alert system, blood
+pressure monitor, pulse oximeter, SAD lights, TENS) · medical supplies (braces/splints/supports,
+catheters, condoms, drainage bags, dressings) · **Medical Travel (taxi, senior bus pass, overnight
+travel, AND medical travel meals)** · mobility aids (canes, crutches, standard walker, temporary
+wheelchair/wheeled-walker rental, repairs) · surgical supplies · prosthesis repair and supplies ·
+wigs.
+
+**C. Why this matters to the build**
+1. Our Hamilton row for `prog_hamilton_special_supports` almost certainly presents ONE program.
+   It is three eligibility routes with three different item lists and two different application
+   channels (ODSP case worker vs. Special Supports application). Getting a family to the wrong
+   channel wastes weeks.
+2. **The non-recipient low-income stream is the most under-served route in the province and it is
+   open in Hamilton at LIM.** This is the "income-based WITH a disability hook" case in its purest
+   form and it is a genuine Hamilton/Toronto asymmetry.
+3. **The air-conditioner window is OPEN as of this sweep** (June 1 – September 30; today is
+   2026-08-19). Toronto's equivalent (May 1 – July 31) is closed. A refresh trigger belongs on
+   2026-10-01 and 2027-06-01.
+4. **`Adult Day Program` is a funded Special Supports item** — that touches the `respite_provider`
+   and adult-day-program surface directly.
+5. Contact surfaced for the seniors' route: **905-546-2424 ext. 3789** (Ontario Seniors Dental Care
+   Program, 65+ — out of population but a correct hand-off).
+6. Online route: "Special Supports benefits online application" (link on the page).
