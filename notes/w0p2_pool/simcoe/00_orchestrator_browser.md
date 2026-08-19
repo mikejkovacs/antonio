@@ -203,3 +203,139 @@ curl.
 
 ## Tool calls, this file
 ~16 (1 preview_start · 4 navigate · 6 javascript_tool · 1 get_page_text · 2 curl · 2 repo reads).
+
+---
+
+# ORILLIA — the second separated city, browser pass
+
+**Access method for orillia.ca, for the §6 parameter block:** `https://www.orillia.ca/sitemap.xml`
+returns 200 / 43 KB but only **183 URLs** — a shallow, top-level-only sitemap, unlike Barrie's
+2,457. `orillia.ca` (no www) 308s to `www.`. **Do not treat this sitemap as an enumeration of the
+site**; it is a navigation index. Content read in the browser from `main` `textContent`, skipping
+the section-menu prefix.
+
+---
+
+## 5. ⚑ Orillia Wheelchair Limousine Service (OWLS) — a whole specialized-transit system we do not carry
+
+The service area's **second-largest city runs its own specialized transit and it is absent from
+Layer 1.** We carry LINX PLUS+ (county), South Georgian Bay TransitPLUS, Community Reach (north
+Simcoe) and New Tecumseth's community transport — and nothing for Orillia.
+
+- **What it is:** application-based, curb-to-curb wheelchair-accessible transit for Orillia.
+- **Who runs it:** City of Orillia; vehicles operated by **TOK Transit** (named in the conduct
+  policy on the same page).
+- **Catchment:** City of Orillia.
+- **Disability hook — QUOTED:** *"Residents can apply for this application-based, curb-to-curb
+  service if they are **unable to use conventional public transit and need the assistance of a
+  wheelchair-accessible vehicle**. If you are not eligible for OWLS, all Orillia public transit
+  buses are fully accessible…"*
+- **Ages:** not gated; *"Children under 13 travelling without an attendant must be met by an adult
+  at their destination."*
+- **Cost:** the same fare table as conventional — **$2.00 single ride (adult and senior)**, $10.00
+  7-day unlimited, $30.00 30-day unlimited, **teens 13–19 free with a cOnnect pass**. ⏰ *"Through
+  the **affordable transit initiative**, reduced fares are currently in place **until March 31,
+  2027**."*
+- **How to apply / book:** apply via the ridership application; registered riders book by calling
+  **705-327-0411**, *"at least 24 hours ahead"*, up to one month in advance, first-come first-served.
+- **Hours:** Mon–Fri 6:30 a.m.–10:30 p.m. (last booking 10:00) · Sat 9:00 a.m.–7:30 p.m. (last
+  booking 7:00) · Sun 9:00 a.m.–4:00 p.m. (last booking 3:30). No service on 11 named holidays.
+- **⚑ The support-person rule, quoted, and it is stronger than a courtesy:** *"Support Persons apply
+  to both conventional and specialized transportation services. **Neither service can charge fares
+  to support persons.** People who need assistance from a support person when travelling must
+  demonstrate this need. People travelling with support person(s) need assistance with mobility,
+  communication, accessibility, personal or medical care during trips. Some examples of a support
+  person are personal support worker, a volunteer, a family member, or a friend. **A registered OWLS
+  client cannot act as an attendant.**"* Registration is via *"Section E: Support Person
+  Application"* of the ridership application.
+- **The COMPANION distinction — a different thing, and it costs money:** *"Companions apply to
+  specialized transportation providers. The option to travel with a companion ensures that people
+  are not required to travel alone. A companion can come with them as long as another person with a
+  disability does not need the seat that the companion would occupy. **Companions must pay the fares
+  they would pay if they were travelling on conventional transit.**"* Support person free, companion
+  paid — one page, two words, opposite answers. Exactly the Barrie one-to-one-vs-support-person trap
+  again, and worth carrying explicitly.
+- **Operational limits families trip on:** *"OWLS vehicles cannot pull into private driveways.
+  Please make sure there is a clear path to your door, especially during winter. **If the path is
+  not accessible, service may be refused.**"* Plus no-show/cancellation charges.
+- **URLs:** `https://www.orillia.ca/roads-and-environment/getting-around/transit/accessible-transportation/` — **LOADED-OK**
+- **Contact:** booking **705-327-0411**; City of Orillia, 50 Andrew Street South, Orillia, ON
+  L3V 7T5, **705-325-1311**.
+- **Currency evidence:** the fare note carries a live forward date (2027-03-31); current booking
+  line and published hours.
+- **Confidence:** HIGH. **Disposition: SHIP.** **New?** YES.
+
+**Settles `specialized_transit` for Orillia**, and adds a second `support_person_transit_card`
+holder for the area (we carry the Barrie attendant card and the county LINX support-person card;
+Orillia's is a third, and its rule is the broadest of the three).
+
+---
+
+## 6. Orillia Transit — conventional fares, the CNIB exemption, and the same absence as Barrie
+
+`https://www.orillia.ca/roads-and-environment/getting-around/transit/transit-schedule-and-fares/`
+— **LOADED-OK** (5,060 chars, `main` `textContent`). Six routes, every 30 minutes.
+
+**Complete published fare table:** Single ride (adult and senior) **$2.00** · 7-day unlimited
+**$10.00** · 30-day unlimited **$30.00** · **Teen cOnnect pass FREE (ages 13–19)** · group passes
+$10/day (up to 30 children 12 and under + five adults) · up to two elementary-aged children and/or
+preschoolers ride free with a paying guardian · transfers valid 45 minutes.
+
+- **⏰ Time-limited, and this is a refresh trigger:** *"Through the affordable transit initiative,
+  reduced fares are currently in place **until March 31, 2027**."* This is a **universal** reduction,
+  not an income-tested one — so it does NOT fill `low_income_transit_fare`, and a row must not
+  present it as a low-income programme. But it will expire, and a fare figure with a published end
+  date should never be shipped without one.
+- **QUOTED — CNIB:** *"Riders with CNIB cards — Those with a valid CNIB card may ride Orillia
+  Transit for free."* Same provision as Barrie's; **neither is carried.**
+- **QUOTED — support persons on conventional transit:** *"Support persons ride free of charge.
+  Riders who require a support person must show a need for assistance with mobility, communication,
+  accessibility, or personal or medical care. A support person may be a personal support worker,
+  volunteer, family member, or friend."*
+- **Depth worth carrying — the AODA service-animal line, stated by the City:** *"Service animals are
+  welcome on all Orillia Transit vehicles… Emotional support animals provide comfort and security.
+  However, they do not have training for specific tasks. **Therefore, emotional support animals do
+  not qualify as service animals under the Accessibility for Ontarians with Disabilities Act
+  (AODA)**."* A family will meet this rule at the door; it is better answered before the trip.
+- **E-mobility policy:** non-foldable e-scooters and e-bikes are **not permitted**; *"Electric
+  wheelchairs and mobility scooters used for accessibility purposes are permitted on board."*
+- **Where to load a pass:** City Centre, 50 Andrew Street South (cash/debit) · Orillia Public
+  Library, 36 Mississaga St W (cash/debit/credit).
+
+**`low_income_transit_fare` — ABSENCE in Orillia as well as Barrie.** Two of two cities in this
+service area publish complete fare tables with **no income-tested product**. Combined with §2, the
+cell is looking like a genuine area-wide absence rather than a gap in our data — but the 16 member
+municipalities are finder 01's to finish before it is written that way.
+
+---
+
+## 7. ⚠ Orillia property tax — a LEAD, deliberately NOT written as an absence
+
+`https://www.orillia.ca/living-here/my-property/property-taxes/` — **LOADED-OK** (5,093 chars).
+The **only** relief instrument on the page is a **charity rebate**. No low-income senior or
+low-income-disability deferral is mentioned anywhere on it.
+
+**This is NOT an absence, and it must not be recorded as one.** Two reasons:
+1. **A single-tier municipality in Ontario is required to have one.** Municipal Act s.319 obliges
+   upper-tier and single-tier municipalities to pass a by-law providing tax relief — deferral or
+   cancellation — for **low-income seniors and low-income persons with disabilities**. Orillia is
+   single-tier. Barrie, also single-tier, publishes exactly such a programme (§1 above). The
+   overwhelmingly likely state is that Orillia's exists in a by-law and is simply not surfaced on
+   the tax page.
+2. A fetch of one page is not the absence method. The programme would live in the by-law register or
+   a forms page, and Orillia's sitemap is a 183-URL navigation index that does not enumerate either.
+
+**Handed to finder 01** (municipal) as a named target: find Orillia's s.319 tax-relief by-law, quote
+its disability eligibility clause and its deadline. **If it cannot be found online, it is a phone
+call, not an absence** — and the answer we give an Orillia family must be "the City runs one, ask
+for it", never "Orillia has none".
+
+**Generalise this to the whole area:** s.319 binds the **County of Simcoe** as the upper tier for
+its 16 members, and **Barrie** and **Orillia** separately as single tiers. So
+`property_tax_relief_disability` should resolve to **three** instruments, not one, and Barrie's is
+already in hand.
+
+---
+
+## Running tool-call total for the orchestrator's own passes
+~30.

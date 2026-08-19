@@ -187,3 +187,86 @@ Site is Drupal (not WordPress — `/wp-json/` 404s). `sitemap.xml` = 2,457 URLs,
 - **Modality + provenance:** **found inside a COLLAPSED ACCORDION** — the heading survived in the raw HTML as the concatenated string `SubsidizedFUNPassMembershipsforIndividualsandFamilies`, which is what surfaced it. Fetching rendered text alone would likely have missed it. This is the measured accordion trap, reproduced.
 - **Settles grid cell:** `recreation_fee_subsidy` (Orillia) — POSITIVE but income-only.
 - **New?** Not carried. Recommend routing-knowledge treatment, not a row, unless the orchestrator wants income-tested rec subsidies as rows generally.
+
+### Barrie — free municipal parking for accessible parking permit holders
+- **What it is:** A valid provincial accessible parking permit gives free parking in every City of Barrie paid parking location, not only in designated accessible spaces.
+- **Who runs it:** City of Barrie, Parking Services — municipal
+- **Catchment:** "all municipal paid parking locations" in the City of Barrie
+- **Disability hook:** "Individuals displaying a valid provincially-issued accessible parking permit can park for free in **all municipal paid parking locations (in any of the parking spots, not just the designated accessible parking spots)**, but are required to abide by any time limits that may apply to that location. A waterfront parking permit is required to park in waterfront spillover areas."
+- **Ages:** none stated (tied to the provincial APP)
+- **Cost / value:** free vs $1.25/hour downtown lots to $7/day max; waterfront/marina areas otherwise $15/hour or $60/day
+- **How to apply:** no municipal application — display the provincial permit. **Two limits a caregiver must know: time limits still apply (most on-street downtown is 2 hours), and the waterfront spillover areas still require a separate waterfront parking permit.**
+- **URLS:** https://www.barrie.ca/services-payments/transportation-parking/parking — LOADED-OK (273,556 bytes)
+- **Contact:** ServiceBarrie@barrie.ca, 705-726-4242
+- **Currency evidence:** current 2026 rate schedule on the same page; HotSpot app the current payment method
+- **Confidence:** high
+- **Modality + provenance:** **found in a collapsed FAQ block** ("I have an accessible parking permit. Do I have to pay for parking?") on the parking page — not in any accessibility-titled page, and NOT on `/disabled-parking-authorization` (which is the unrelated commercial form above).
+- **New?** YES
+- **Settles grid cell:** `accessible_parking_municipal` (Barrie) — POSITIVE.
+
+### Orillia — free parking in marked accessible spaces
+- **What it is:** Marked accessible parking spaces in downtown Orillia are free to vehicles displaying a valid accessible parking permit.
+- **Who runs it:** City of Orillia — municipal
+- **Catchment:** downtown Orillia on-street and municipal lots; parking enforced Monday–Saturday 9:00 a.m.–5:30 p.m.
+- **Disability hook:** "**Marked accessible spaces are free for vehicles displaying a valid accessible parking permit.**"
+- **Cost / value:** free vs $3.00/hr (Mississaga St. E., West St. N./S.), $1.75/hr (Mississaga St. W., Albert, Peter, Matchedash), $1.00–$1.25/hr in lots
+- **How to apply:** no municipal application — display the provincial permit
+- **URLS:** https://www.orillia.ca/roads-and-environment/parking/ — LOADED-OK · https://www.orillia.ca/roads-and-environment/parking/parking-permits/ — LOADED-OK (permits page covers downtown/overnight/boat-trailer only; NO accessible provision there)
+- **Contact:** 705-325-1311; service@orillia.ca; 705-325-2313 (lot-full line)
+- **Currency evidence:** current posted hourly rates; Passport Parking named as the current payment app
+- **Confidence:** high
+- **Modality + provenance:** orillia.ca sitemap → /roads-and-environment/parking/
+- **New?** YES
+- **Settles grid cell:** `accessible_parking_municipal` (Orillia) — POSITIVE. **Narrower than Barrie**: Orillia's exemption applies only in MARKED ACCESSIBLE SPACES; Barrie's applies in ANY paid space. Worth carrying as two distinct rows, not one — a caregiver told "APP parks free in Simcoe" would be wrong in Orillia.
+- Also on the page: waterfront/beach parking at Couchiching Beach Park, Centennial Park and Veterans' Memorial Park is "free for everyone" (so no accessible-parking barrier at the beaches).
+
+---
+
+## COUNTY-WIDE TRANSIT PICTURE (my assigned slice; simcoe.ca is WordPress — WP REST used, no search budget spent)
+
+**Both carried LINX rows CONFIRMED LIVE — no corrections needed.** Verified against the live pages, but three operational details are worth adding as DEPTH:
+
+**`prog_simcoe_linx_plus` (LINX PLUS+) — confirmed.** Quoted: "Our LINX PLUS+ specialized transit is a pre-arranged door-to-door public service and/or service to and from conventional transit (LINX) for registered users. **Eligibility for this service is considered on a case-by-case basis and is not based on a particular disability.**" Depth not previously captured: service runs **only within 1 km of the six LINX routes**; **Mon–Fri only, 5:30 a.m. first pickup / 7:00 p.m. last pickup, no Saturday, Sunday or statutory holiday service**; up to 80 minutes on-vehicle; book up to 7 days ahead 8 a.m.–4:30 p.m. weekdays via Service Simcoe **1-800-263-3199**; late-cancel fee $3.00, no-show fee $5.00, neither payable with a LINX Smartcard; 4 no-shows/late cancels in a calendar month = 5-day suspension. Wheelchair/scooter limit **42″ × 30″, combined passenger+device max 600 lbs** (note: Barrie's own service allows 800 lbs — a real difference between the two services). One Attendant travels free, must be 12+. URL: https://simcoe.ca/residents/linx-transit/accessible-transit/ — LOADED-OK (172,103 bytes)
+
+**`prog_simcoe_linx_support_person` (LINX Support Person Card) — confirmed.** Quoted eligibility: "The program is open to anyone who, **due to a disability, cannot travel independently** on conventional or specialized transit service. The support person can be a family member, friend, paid attendant or volunteer." "There is no fee for your first card, or if you need to replace a damaged card." Depth not previously captured — **the application must be completed by a health care professional** from a fixed list (licensed physician · registered nurse practitioner · registered nurse · certified psychologist/psychiatrist · licensed physiotherapist · registered occupational therapist · licensed optometrist/ophthalmologist · Registered Social Worker with the OCSWSSW · Developmental Services Resource Centre Service Coordinator · CCAC Care Coordinator · Certified Orientation and Mobility Specialist), and "**Simcoe County LINX Transit will not reimburse any fees charged by a health care professional.**" That out-of-pocket assessment cost is a real barrier worth surfacing to a caregiver. Submit to County of Simcoe, Attn. Transit Department, 1110 Highway 26, Midhurst ON L9X 1N6 · 1-866-893-9300 ext. 1210 · fax 705-726-9832 · transit@simcoe.ca · Customer Service 705-735-6901. URL: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/ — LOADED-OK (168,346 bytes)
+
+**MINOR STALENESS ON THE COUNTY'S OWN PAGE (not our data):** the authorised-signatory list still names "**CCAC Care Coordinator**". CCACs were dissolved in 2017 (→ LHINs → Ontario Health atHome). A caregiver will not find a "CCAC" to sign the form. Do not copy this term into our row; the live equivalent is an Ontario Health atHome care coordinator. Flagged for the orchestrator as a phrasing trap, not a correction to us.
+
+### VERIFIED ABSENCE — no low-income / disability fare on county LINX transit
+- **Looked for:** an income-tested fare, an ODSP fare, or a disability fare on Simcoe County LINX conventional transit.
+- **Method:** loaded the County's own Fare Information page in full and read the complete fare rules; cross-checked the LINX Card page and the accessible-transit page via the simcoe.ca WordPress REST search API (`/wp-json/wp/v2/search?search=`), which enumerates without a keyword cap.
+- **Result:** the ONLY fare categories are Adult, Child, Student, Senior, by 3 distance zones. "The Cash fare is the same for all transit riders… the cash fare ranges from $2.00, $4.00 and $6.00." LINX Card discounts are **10% adult, 15% seniors/students**. "Seniors using the LINX card are individuals 65 years of age or older." "Children can ride for free and must be 5 years of age and younger." **There is no low-income fare, no ODSP fare and no disability fare.** The only disability-linked provision on LINX is the Support Person Card (carried).
+- **URL:** https://simcoe.ca/residents/linx-transit/fare-information/ — LOADED-OK (168,013 bytes)
+- **Confidence:** high
+
+### VERIFIED ABSENCE — Barrie has no windrow / snow-clearing assistance for people with disabilities
+- **Looked for:** a windrow-clearing, driveway or yard assistance program for residents with disabilities in Barrie.
+- **Method:** sitemap enumeration of every snow/winter URL on barrie.ca, then loaded the Winter Maintenance page in full including its FAQ blocks.
+- **Result:** stated by the source, twice and unambiguously — "**The City does not remove driveway snow windrows; this must be done by residents.**" and "**All residents in Barrie are responsible for the removal of driveway windrows as the City does not provide this service.** A private contractor may be a suitable option." **No disability or senior exemption is offered.** The City costs the option out and declines it: "Early estimates outlined in a **December 2025 memo to Council** show it would cost more than $12 million every year, plus $8.5 million in new equipment, and would require about 45 additional machines and more than 90 contracted personnel dedicated solely to windrow clearing."
+- **The only route offered is a volunteer platform the City does not run:** "Snow Angels Canada is an online platform where residents who require assistance with snow shoveling can post a request for service and volunteers in their area can reach out to help. Visit snowangelscanada.ca… **The City does not own or operate the online platform.**" Worth carrying as routing knowledge for both cities, with that caveat attached — it is a volunteer matching site, not a service guarantee.
+- **URL:** https://www.barrie.ca/services-payments/road-sidewalk-maintenance/winter-maintenance — LOADED-OK
+- **Currency evidence:** page carries dated photos "Snow pile at the Operations Centre (February 5, 2026)" and "(February 20, 2026)", and cites a December 2025 council memo
+- **Confidence:** high — a dated council decision against the program is the strongest form of this absence.
+
+### VERIFIED ABSENCE — Orillia has no windrow / snow assistance
+- **Looked for:** the same, for Orillia.
+- **Method:** loaded Orillia's Snow Clearing page in full; the absence is stated by the source.
+- **Result:** "**The City does not clear windrows or provide assistance to remove snow pushed onto private property.**" and "Snow buildup along driveways and boulevards is unavoidable, residents are able to remove snowbanks or hire a company to perform this service if they wish." No disability or senior exemption.
+- **URL:** https://www.orillia.ca/roads-and-environment/roads-and-sidewalks/snow-clearing/ — LOADED-OK (72,709 bytes)
+- **Currency evidence:** page describes the current Council-approved Winter Control Policy and a live plow tracker; a "special council meeting re: review of Winter Control Policy" appears in the current news index
+- **Confidence:** high
+- **Cell `snow_or_yard_assistance` is therefore NEGATIVE in both cities.** The 16 member municipalities are covered by the two sub-agents.
+
+### VERIFIED ABSENCE — Barrie has no income-tested transit fare
+- **Looked for:** a low-income / ODSP / equity transit pass on Barrie Transit.
+- **Method:** loaded the full Fares & Passes page including every fare, pass, ride-card and special-pass table.
+- **Result:** the complete fare set is Adult/student/13+ $3.50 · children ≤12 FREE · seniors 65+ $3.00 · **seniors 65+ free Tuesdays & Thursdays** · **visually impaired with valid CNIB card FREE** · GO/One Fare transfers free. Passes: day $8.50, family day $10, adult monthly $94, student monthly $72, senior monthly $54.50. Special passes are Georgian College U-Pass, Lakehead STEM Hub pass (from Fall 2026), Licence 2 Ride (free transit + free rec for youth 12–17), and a Transit Field Trip Pass for schools. **There is no income-tested fare and no ODSP fare.** The disability provisions are the CNIB free fare and the Attendant Card (carried).
+- **URL:** https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes — LOADED-OK
+- **Confidence:** high
+
+### OPEN — Orillia municipal property-tax relief for low-income people with disabilities (PHONE)
+- **What I established:** Orillia's Property Taxes page lists payment methods, pre-authorised payment, late-payment interest (1.25%), supplementary taxes, MPAC, tax sales, and **a charity rebate only**. It contains **no** low-income/disability deferral or rebate, and no reference to any s.319 relief by-law. The word "disabled" appears twice in the page source but both are HTML comment artifacts in the nav (`<!-- disabled -->`), not content — checked in the raw HTML, so this is not an accordion miss.
+- **Why it is not a clean absence:** Ontario's Municipal Act s.319 is the relief-for-hardship provision under which single-tier municipalities pass a deferral/cancellation by-law for low-income seniors and low-income persons with disabilities. Barrie — the other single-tier city in this service area — **does** have one and publishes it (see the Barrie Property Tax Deferral row above, ODSP-qualifying). It is materially likely Orillia has a by-law that is simply not surfaced on the taxes page.
+- **How I tried to settle it:** orillia.ca site search is JS-rendered and returns nothing in raw HTML; `orillia.civicweb.net/filepro/documents/` and `/Portal/` both return HTTP 200 but their document search is also JS-driven and returned no extractable results to a fetch. One WebSearch for the by-law returned other municipalities' by-laws (Kawartha Lakes, Guelph, Ottawa, Oakville, Mississauga) and the provincial application form, but nothing for Orillia.
+- **Disposition:** logged to `notes/phone_ledger.md` with `area: simcoe`. **Do not hedge this in a row** — either the by-law is confirmed and carried, or it is absent. Ask City of Orillia at 705-325-1311 / service@orillia.ca.
+- **URLS:** https://www.orillia.ca/living-here/my-property/property-taxes/ — LOADED-OK (70,918 bytes) · https://orillia.civicweb.net/filepro/documents/ — LOADED-OK but JS-only search · https://www.orillia.ca/search/?q=... — JS-only
