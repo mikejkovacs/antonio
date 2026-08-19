@@ -20,7 +20,34 @@ Status: IN PROGRESS — written early per v1.13, re-saved as work proceeds.
 - **Confidence:** high for the provision; **medium** for the negative claim that no card exists — see BROWSER-NEEDED in the hunt file.
 - **New?** Yes. Not in the carried inventory.
 
-## Brampton Transit — delegated to sub-agent (see `01_municipal_sub_brampton.md`)
+## Brampton Transit — SETTLED: **free** support-person fare, **NO CARD** (sub-agent, verified in the User Fee By-law)
+- **What it is:** The support person accompanying a fare-paying passenger with a disability rides **free** on all conventional Brampton Transit service (regular bus and Züm). Not TransHelp — that is Peel's specialized service and a separate carried row.
+- **Exact name as published:** **"Support Person (with a fare paying passenger)"** — a named fare category in the City of Brampton User Fee By-law, Transit Division Fees & Charges schedule.
+- **Eligibility prose (quoted, by-law fee schedule):** "Support Person (with a fare paying passenger)   Free   Free   As per Accessibility for Ontarians with Disabilities Act (AODA)"
+- **Eligibility prose (quoted, customer-facing Accessible Service page):** "Passengers are responsible for the safe manoeuvring of their mobility device. **A support person accompanying a passenger with a disability travels for free.**" · "Passengers are required to board independently or have their Support Person assist them."
+- **How to apply:** **No application, no card, no registration, no eligibility assessment** anywhere on brampton.ca. The by-law defers qualification to the AODA rather than defining a Brampton test.
+  - **The deliberate contrast that makes this a finding rather than a gap:** the neighbouring free-fare categories DO name a document — "Person with Vision Loss (with CNIB Card)" and "Brampton Senior Resident (with Brampton Senior ID)". The Support Person line names none.
+  - **Unsettled:** whether an operator may ask for proof in practice. The fares page says only "Riders may be asked to present identification at the Operators discretion."
+- **Does the attendant ride free?** **Yes — $0**, in both the Current and the Proposed Q1 2026 columns. The only condition is "(with a fare paying passenger)" — the person with the disability pays their own fare.
+- **Value:** the avoided adult fare, **$4.75 cash / $3.55 PRESTO** (effective February 9, 2026).
+- **URLs:** https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx — LOADED-OK · https://www.brampton.ca/EN/residents/transit/Fares/Pages/TransitFares.aspx — LOADED-OK (**and note: the fares page does NOT mention support persons at all** — anyone checking only the fare table would wrongly conclude no such fare exists) · Q1-2026 Transit Division Fees & Charges: https://pub-brampton.escribemeetings.com/filestream.ashx?DocumentId=157331 and ...DocumentId=157339 — both LOADED-OK (PDF) · 2021 by-law amendment carrying the same line: ...DocumentId=22517 — LOADED-OK
+- **Contact:** Brampton Transit Customer Service 905-874-2999 · 311 / 905-874-2000
+- **Currency evidence:** the Q1 2026 fee schedule carries the fare increase effective **February 9, 2026**, matching the live fares page; the Support Person line reads Free in both columns. The same line appears in the 2021 by-law amendment, so the category has stood since at least 2021.
+- **Confidence:** **high** — this is by-law-level evidence, not a web page.
+- **New?** Yes.
+
+### Also on Brampton Transit (same sweep)
+- **Person with Vision Loss — free fare.** Quoted: "Person with Vision Loss — FREE - Must have CNIB Card." Unlimited free conventional travel; the CNIB card is the gate and CNIB is the issuer, not the City.
+- **Special Purpose Tickets for special education students — FREE.** Quoted from the Q1 2026 fee schedule: "Dufferin-Peel Catholic District School Board and Peel District School Board / Special Purpose Tickets for special education students as per program guidelines   Free   Free." The same schedule prices Special Purpose Tickets at $27.00→$28.50 per strip of 10 for everyone else, so this is a genuine waiver, not a discount. **The referenced "program guidelines" are not published on brampton.ca** — route via the school board's special education department. Medium-high on existence, low on mechanics.
+- **MagnusCards travel training** — a free app with seven Brampton Transit card decks ("Fares and PRESTO / Planning Your Trip / How to Ride the Bus / How to Transfer Buses / Riding the Bus with Your Accessibility Device / Riding Safely / Staying Up To Date"), "designed for those with autism or other cognitive special needs." Origin is the 2019 Customer Charter and the page carries no recent date — currency medium.
+
+## The grid cell `support_person_transit_card` — CLOSED for Peel
+| Operator | Support-person benefit? | Card / application? | Evidence |
+|---|---|---|---|
+| **MiWay** (Mississauga) | Yes — rider + support person travel on **one fare** | **No card.** Tell the operator on boarding | accessible-services + fare-prices pages; full 40-URL subsite sitemap enumeration |
+| **Brampton Transit** | Yes — support person is **free** | **No card.** Named fare category, AODA-deferred | User Fee By-law Transit fee schedule, Q1 2026, plus the customer-facing page |
+| **Caledon** | No conventional transit of its own | n/a | see `01_municipal_sub_caledon.md` |
+**The answer for Peel is that the benefit exists on both conventional systems and there is nothing to apply for.** That is the actionable fact — and it is the opposite of the TTC, which does issue a Support Person Assistance Card. Neither Peel operator does.
 
 ## Caledon — no conventional transit of its own; delegated to sub-agent (see `01_municipal_sub_caledon.md`)
 

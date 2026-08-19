@@ -9,7 +9,10 @@ Sweep date: 2026-08-19. Care Receiver age 0–65; seniors-only (65+) excluded.
 **Method note that mattered:** `https://www.caledon.ca/sitemap.xml` returns a real 365-URL sitemap (robots.txt declares none but the file exists). That, not search, was the spine of this sweep. The site's own A-Z directory (`/Modules/AtoZ/Index.aspx`) is JS-only and returned no program links to a plain fetch — do not rely on it.
 
 ---
-## STATUS: IN PROGRESS
+## STATUS: COMPLETE
+**Counts:** 5 high-confidence candidates · 3 medium · 2 low/borderline (recorded so they are not re-hunted) · 8 verified absences · 8 browser-needed items.
+**Genuinely NEW rows recommended:** Disabled Road Sign Program · CPL Visiting Library Service · CPL Accessible Formats/CELA/assistive-tech (incl. sensory kits) · Snoezelen Room at CCRW · Town of Caledon $1,050 tax rebate (pending overlap check) · Outdoor Maintenance Assistance Program (pending browser verification) · Peel French Language Services Directory (routing).
+**Corrections to an existing row:** "Caledon Recreation Support & Inclusion Services" — page rewritten; ages 4–21 and a four-item eligibility checklist live on the *camps* page, not the inclusion page; internal staff explicitly do NOT provide medical/therapeutic/1:1 behavioural support; support capped at one course per season; a live 16-vs-18 contradiction on external support worker age.
 ---
 
 # PART A — TOWN OF CALEDON
@@ -242,18 +245,228 @@ Sweep date: 2026-08-19. Care Receiver age 0–65; seniors-only (65+) excluded.
 
 ---
 
-## PART A — VERIFIED ABSENCES AND CORRECTIONS (Caledon)
-
-*(see the HUNT LOG at the end for method on each)*
+### Caledon Camps — Inclusion Support (a SECOND, richer statement of the same program; correction material)
+**This is the accordion-hidden content the brief warned about. The camps page carries eligibility prose and an AGE RANGE that the Support and Inclusion page does not, and it CONTRADICTS the Support and Inclusion page on one point.**
+- **Ages — published here and nowhere else:** > "We provide two models of support for participants **ages 4 to 21** needing assistance to integrate into camps." (Seasonal/PA Day/Winter/March Break camps themselves are "for ages 4 to 12.")
+- **Disability hook — VERBATIM, a four-item eligibility checklist:**
+  > "A participant may require inclusion support if they: Have a physical, visual, hearing, developmental, or intellectual disability. Experience attention or behaviour difficulties. Receive support or special education services at school or from a community agency. Need assistance with personal and medical care (ex. toileting, changing or medication administration)."
+- **Internal support scope — VERBATIM (blunter than the other page; carry this, families need the expectation set):**
+  > "Inclusion support is provided by Town staff who receive general training in program adaptations, behaviour management, and verbal assistance techniques. These staff are usually students and do not provide the same level of support as educational assistants or behaviour therapists."
+  Recommended for participants who require: > "Monitoring and verbal prompting with daily tasks (ex. verbal prompting for dressing, toileting and eating). Hand over hand guidance or support. Benefits from reminders and redirection when participating in a group setting or completing daily tasks. Receives additional support at school, home or in the community."
+- **External support worker at camp — VERBATIM, and note the exclusions:**
+  > "Participants are able to bring their own external support worker to help assist in any camps and are admitted at no charge and are not required to register."
+  > "Must be at least 16 years of age and know the participant."
+  > "Can assist participants with personal and medical care (e.g., toileting needs or administration of medication) as arranged by the parent/guardian."
+  > "Shall not supervise and/or support other participants in the camp."
+  > "Parents and guardians are not eligible to serve as support workers. If a grandparent has custody of the child, they cannot act as the external worker either. **BCCL requires all external support workers to be 18 years of age**"
+  **⚠️ CONTRADICTION ON THE LIVE SITE:** the Town's minimum is **16**, but where the worker comes through **Brampton Caledon Community Living (BCCL)** the minimum is **18**. Both statements sit on the same page. Our row should carry both, not pick one.
+- **Deadlines (differ slightly from the Support and Inclusion page):** > "For Summer camps: Participant Profiles must be submitted in June. For Seasonal and PA day camps: Participant Profiles must be submitted at least one (1) week before camp start dates. If the profile is not submitted on time or is incomplete, entry into camp may be delayed or denied until it is fully completed."
+- **Medical forms named on the page:** "Administration of Medication & Waiver", "Anaphylaxis Waiver", "Allergy Alert", "External Support Worker Form", "Town of Caledon – Participant Profile", "Climbing Wall Waiver". > "If a participant needs to use medication (ex. inhaler or EpiPen), additional medical forms must be completed and brought to the first day of camp."
+- **Contact:** the camps page routes to the **"Specialty Programs team"** at recreation.inclusion@caledon.ca — a different team name from the "Support and Inclusion team" used on the other page; same mailbox.
+- **URLs:** parent https://www.caledon.ca/en/living-here/programs-and-activities-landing-page.aspx — LOADED-OK; child https://www.caledon.ca/en/living-here/camps.aspx — LOADED-OK
+- **Currency evidence:** page describes the current summer/seasonal camp cycle and the June profile deadline; sits on a site publishing a Sept 1 2026 fee change.
+- **Confidence:** high
+- **How found:** sitemap → camps.aspx. **It does NOT surface from the Support and Inclusion page.** This is the exact failure mode the brief warned about — the richest eligibility prose was on a sibling page.
+- **New?** Correction/enrichment. **Ages 4–21 and the four-item checklist should go into our existing row.**
 
 ---
 
-# PART B — FRANCOPHONE AXIS (municipal layer)
+## PART A — VERIFIED ABSENCES AND CORRECTIONS (Caledon)
 
-*(populated below)*
+**1. Caledon has NO transit system of its own, and publishes NO accessibility policy, NO free-support-person policy and NO Caledon-specific low-income fare for transit.**
+- Method: loaded https://www.caledon.ca/en/town-services/transit.aspx (LOADED-OK) in full and grepped the rendered text for access/wheel/support/attend/companion/disab/fare/free. Also loaded https://www.caledon.ca/en/town-services/programs-and-services.aspx (LOADED-OK), which is the Town's own transportation resource guide.
+- **What the Town actually has, in its own words:**
+  - Contracted **Brampton Transit** routes running into Caledon: **Bolton – Route #41; Mayfield West (Southfields) – Route #81; Dixie Road – Route #18; Tullamore – Route #30.** (A route-30 schedule "effective June 29, 2026" is published on the page — dated currency.)
+  - **GO Transit:** "#37 Brampton - Orangeville (peak-only); #38 Bolton - Malton (peak-only)."
+  - **NEW and not yet running — the on-demand service:** > "The Town of Caledon is taking another step toward offering residents sustainable transit options through a new partnership with Argo Transit. Through this pilot partnership, an on-demand ride service will be available within select communities." > "Starting mid-September 2026, the 15-month pilot program will introduce Argo's on-demand transit service in Caledon, enabling riders to pre-book trips or request rides in real time through a mobile app or by phone." > "The pilot will serve Bolton, Caledon East, and Mayfield West/Southfields, enabling the Town to evaluate the performance of an on-demand transit model within the local context. The service will also provide connections to Brampton Transit, York Region Transit, and GO Transit." External site: www.rideargo.com.
+  - **The service is called "Caledon Argo Transit Pilot Program," not "Caledon Transit On-Demand."** As of 2026-08-19 it has **not started** (starts mid-September 2026).
+  - **The low-income fare is the already-carried Affordable Transit Program** — and the Town publishes a Caledon-specific exclusion worth carrying: > "At this time, ATP is not currently planned to subsidize Argo Transit fares as the Pilot commences in Fall 2026." ATP Caledon figures published: Adult monthly pass $74.25 / single fare $1.78; Youth single $1.48; Senior single $0.93, effective April 1, 2026. > "Caledon residents with incomes below the Low-Income Measure thresholds are eligible to apply for the subsidy through Peel Region. Applicants can apply online and will require their most recent Notice of Assessment and a registered PRESTO card."
+  - The Town's own answer for disability transport is to point elsewhere: > "TransHelp: Transit service for people with disabilities across Peel Region." and > "Caledon Community Services (CCS): Transportation service is available seven days a week for Caledon seniors and residents with short/long term disabilities…"
+- **VERIFIED ABSENCE:** nothing on caledon.ca states that a support person or attendant rides free on any Caledon-area transit. Nothing states an accessibility standard for the Argo pilot. **Both are genuinely unpublished as of 2026-08-19 — this is not a fetch failure.** The Argo accessibility question should be re-checked after the September 2026 launch.
+
+**2. Caledon does NOT administer accessible parking permits, and does not run its own permit scheme.**
+- Method: loaded https://www.caledon.ca/en/living-here/accessible-parking.aspx (LOADED-OK).
+- VERBATIM: > "Accessible Parking Permits are issued by Service Ontario, not the Town of Caledon." The Town's role is enforcement only: > "Violations may result in a penalty of up to $533.33." Report misuse: call 311, email info@caledon.ca, or the online Report a Problem form.
+- **VERIFIED ABSENCE** of a municipal permit program. Enforcement + reporting route is the only municipal content and is worth carrying as routing knowledge.
+
+**3. Caledon publishes NO recreation fee-assistance / camp-subsidy / low-income recreation subsidy program.**
+- Method: loaded and grepped https://www.caledon.ca/en/living-here/memberships.aspx, https://www.caledon.ca/en/living-here/camps.aspx, https://www.caledon.ca/en/living-here/drop-in-activities.aspx, https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx (all LOADED-OK) for subsid/assist/jumpstart/kidsport/financial/afford/bursar/discount, and cross-checked the Town's own corporate "Financial Assistance and Support Programs" index on the Accessibility page — which lists **exactly two** programs, both non-recreation (Outdoor Maintenance Assistance Program; Older Adult (65+) and Low-Income Persons with Disability Tax Subsidy Program).
+- The only free/discounted recreation the Town publishes: **free admission for an external support worker** (disability-gated, captured above), **free drop-in for goalies**, a **"Free Resident 65+ Membership"** program (65+, out of scope), and free 55+ walking-track hours (out of scope).
+- **VERIFIED ABSENCE.** Caledon has no equivalent of Mississauga's Active Assist or Brampton's fee-assistance. This is a real service gap for low-income Caledon families and worth stating positively in an answer rather than leaving the user hunting.
+- ⚠️ Caveat per the runbook: this is a *fetch-based* absence across four pages plus the Town's own financial-assistance index. It is stronger than a single fetch, but a browser pass on the Fee By-law would make it airtight. Listed under BROWSER-NEEDED.
+
+**4. Caledon publishes NO snow-clearing / windrow assistance on its Snow Removal page — the assistance program lives ONLY on the Accessibility page.**
+- Method: loaded https://www.caledon.ca/en/town-services/snow-removal.aspx (LOADED-OK). VERBATIM: > "Windrows, or the snow left at the bottom of the driveway after road crews have cleared the travelled portion of the road, are unavoidable. The homeowner is responsible for clearing the windrow." No exception, no disability route, no seniors route on that page.
+- **This is NOT a verified absence of the program** — the "Outdoor Maintenance Assistance Program" is linked from the corporate Accessibility page (see its own block above). It is a verified absence *of any published description*, and a genuine findability failure by the Town. Anyone searching "Caledon snow clearing help disability" will hit the Snow Removal page and be told no.
+
+**5. Caledon has NO French-language version of its website.** `https://www.caledon.ca/fr/` → **403**; `https://www.caledon.ca/fr/index.aspx` → **404**; zero `/fr/` or French-slug URLs among the 365 URLs in caledon.ca's sitemap.xml.
+
+---
+
+# PART B — FRANCOPHONE AXIS (municipal layer, Mississauga / Brampton / Caledon)
+
+## Headline finding
+**At the municipal layer, all three cities are effectively English-only, and none of them publishes a French-language route to any disability service.** The francophone × disability intersection in Peel is real, but it lives in a *directory* run by a non-profit and in provincially-designated *court* services — not in city programs. Below is what does exist, with the absences named precisely so nobody re-hunts this.
+
+---
+
+### Peel French Language Services Directory (`peel-francais.cioc.ca`) — the one genuinely useful francophone artifact
+- **What it is / who runs it:** A searchable directory of French-language services in Peel. **Run by Child Development Resource Connection Peel (CDRCP)** on the OpenCIOC platform — *not* by Peel Region and *not* by any of the three cities. Presented in association with the **Comité francophone familles de Peel** and the **Central West Francophone Portal (portailfranco.ca)**.
+- **Catchment (source's words):** search filters by community: **"Brampton (City of) / Caledon (Town of) / Mississauga (City of) / Peel Region"** — Caledon is explicitly covered.
+- **What it does — VERBATIM:**
+  > "This directory provides access to information on French language services available in Peel, including detailed information about each service and contact information as some services may be dependent on the availability of staff. In addition, it provides links to resources outside Peel. Some of the organizations listed provide all services in French, and some may offer limited services through a French speaking staff member or French interpreter."
+  > "Use the quick lists to view by grouping: Full services in French; Some French language services available; French reference documents; Interpretive services only."
+  **That last sentence is the operationally important one** — "French" in this directory ranges from a fully francophone agency to "we can find an interpreter." A caregiver needs to be told that.
+- **Disability coverage — I actually ran the subject queries. Counts and the agencies returned:**
+  - **Disabilities (9 records)** → Brampton Caledon Community Living (34 Church St W, Brampton, 905.453.8841); CNIB Halton/Peel Office (Sussex Centre, 50 Burnhamthorpe Rd W Ste 421, Mississauga, 905-275-5332); ErinoakKids Mississauga (1230 Central Pkwy W); + others.
+  - **Developmental disabilities (15)** → BCCL; CDRCP / **Special Needs Information Peel (SNIP)** (75 Watline Ave Ste 103, Mississauga, 905-890-9432); Community Living Mississauga (6695 Millcreek Dr Unit 1, 905-542-2694); Dufferin-Peel CDSB; + others.
+  - **Autism (11)** → Autism Ontario; BCCL; CDRCP/SNIP; Community Living Mississauga; ErinoakKids; + others.
+  - **Dual diagnosis disabilities (9)** → BCCL; Community Living Mississauga; EveryMind Crisis Response Service (905-795-3500 / intake 905-451-4655); EveryMind Peel Wraparound; + others.
+  - **Disability benefits (4)** → Mississauga Community Legal Services (1270 Central Parkway W, Suite 104, 905-896-2050); **ODSP Employment Supports, Brampton Office (370 Main Street N, Unit 2, Brampton, 905-460-5025)**; + others.
+  - **Deafness (1)** → Canadian Hearing Society, Mississauga Regional Office (2227 South Millway Ste 300, 1-866-518-0000).
+  - Cross-cuts published by the directory: Disabilities × Adults (3), × Children (15), × Youth (4).
+- **Ages:** the directory itself indexes by Adults / Children / Youth; no age gate on use.
+- **Cost:** free to use.
+- **How to apply / access:** browse or search at peel-francais.cioc.ca; French UI at `?Ln=fr-CA`. Directory operator contact: **Child Development Resource Connection Peel, 75 Watline Avenue Unit #103, Mississauga ON L4Z 3E5, 905-890-9432, info@cdrcp.com**. (Third-party sources also cite a Caledon toll-free line 1-888-836-5550 and TTY 905-890-8089 for the Peel information-and-referral service — **not confirmed on the directory page itself; treat as unverified**.)
+- **URLs:** https://peel-francais.cioc.ca/ — LOADED-OK; subject results e.g. https://peel-francais.cioc.ca/bresults.asp?SubjID=601 (Disabilities), 587 (Developmental disabilities), 152 (Autism), 602 (Disability benefits), 561 (Deafness), 654 (Dual diagnosis) — all LOADED-OK; subject index https://peel-francais.cioc.ca/browsebysubj.asp?Let=D — LOADED-OK. Related directories it links: https://peelfamilyconnect.cioc.ca, http://www.snipeel.ca, https://peelchildcare.cioc.ca.
+- **Currency evidence:** live, functioning search returning current addresses and phone numbers; the "Active records" quick list exists; the site carries CDRCP's current contact block. **No published last-updated date** — that is a real weakness, note it.
+- **Confidence:** high on existence and content; **medium** on the freshness of individual records.
+- **How found:** search (with "Ontario" appended) after establishing that none of the three city sites publishes French services.
+- **New?** **YES — new, and the single best francophone find.** It is routing knowledge rather than a benefit, but it answers a question we currently cannot answer at all: *"my parent only speaks French — who in Peel can actually serve us?"*
+
+---
+
+### City of Mississauga — French-language provincial-offences court services (the only French pages on mississauga.ca)
+- **What it is / who runs it:** The City of Mississauga operates the Provincial Offences Court and publishes a small set of pages **in French** for it. This is the FLSA/*Courts of Justice Act* French-language obligation showing through a municipal service, not a general municipal French offer.
+- **The complete list of French pages on mississauga.ca** (verified by pulling all **743** URLs from https://www.mississauga.ca/wp-sitemap-posts-page-1.xml and filtering):
+  1. `/services-and-programs/tickets-fines-and-penalties/contester-une-contravention-de-stationnement/`
+  2. `/services-and-programs/tickets-fines-and-penalties/contester-une-contravention-pour-infraction-provinciale/`
+  3. `/services-and-programs/tickets-fines-and-penalties/payer-une-contravention-de-stationnement/`
+  4. `/services-and-programs/tickets-fines-and-penalties/payer-une-contravention-pour-infraction-provinciale/`
+  5. `/services-and-programs/tickets-fines-and-penalties/dispute-a-provincial-offence-ticket/assister-a-des-procedures-judiciaires-a-distance/`
+  6. `/services-and-programs/tickets-fines-and-penalties/dispute-a-provincial-offence-ticket/manquement-a-repondre-a-une-contravention/`
+  7. `/services-and-programs/tickets-fines-and-penalties/dispute-a-provincial-offence-ticket/request-a-trial/commander-des-transcriptions-des-debats-judiciaires/`
+  **That is all seven. There are no others.**
+- **Disability hook:** **NONE.** These are court-process pages. No accommodation, accessibility or disability content.
+- **URLs:** https://www.mississauga.ca/services-and-programs/tickets-fines-and-penalties/dispute-a-provincial-offence-ticket/assister-a-des-procedures-judiciaires-a-distance/ — **LOADED-OK**, content confirmed in French.
+- **Currency evidence — genuinely dated:** the page publishes virtual-courtroom Zoom details headed **"Juillet à Décembre 2026"** (Courtroom M1, meeting ID 659 9878 8897). Actively maintained in 2026. Support phone published on the page: **905 615-4500**.
+- **Confidence:** high
+- **New?** **No — do not carry as a Layer 1 row.** No disability hook. Record it as the ceiling of what Mississauga publishes in French so nobody hunts it again.
+
+---
+
+### VERIFIED ABSENCES — francophone axis (method stated for each)
+
+**B1. Mississauga's former French-services page is GONE.**
+`https://mississauga.ca/portal/residents/frenchservices` returns **HTTP 200 but silently redirects to the Mississauga Library homepage** — no French content whatsoever. This is exactly the kind of stale link that reads as a live French service and is not one. **Do not cite it.**
+
+**B2. Mississauga's recreation fee-assistance program (Active Assist) has NO French route.**
+Loaded https://www7.mississauga.ca/Departments/Rec/active-assist/translation.html (LOADED-OK). Its complete "Language Interpretation" list, VERBATIM:
+> "This brochure offers information on applying for financial assistance to register in city recreation activities. Please have it translated. Catholic Cross-Cultural Services 905-273-4140; India Rainbow Community Service of Peel 905-275-2369 — Urdu, Hindi, Tamil, Punjabi, Gujarati; Malton Neighbourhood Services 905-677-6270; Dixie Bloor Neighbourhood Centre 905-629-1873."
+**No francophone agency is named, and French is not listed among the languages.** Verified absence.
+
+**B3. Brampton has no French site and no French-language service page.**
+`https://www.brampton.ca/fr/` → **404**; `https://www.brampton.ca/FR/Pages/Welcome.aspx` → **404**; `https://www.brampton.ca/sitemap.xml` → **404** (no sitemap published; robots.txt declares none). The only French surface is `https://www.brampton.ca/EN/City-Hall/News/Pages/French.aspx` ("Translated Media") — **LOADED-OK by WebFetch, JS-only to plain fetch** — which is a language-picker for translated **news releases** across 11 languages (Français, Punjabi, Gujarati, Urdu, Hindi, Tamil, Spanish, Tagalog, Portuguese, Vietnamese, Italian) with year filters 2018–2026. **No French-language service commitment is stated on it, and no disability content.**
+
+**B4. Brampton's accessibility office offers alternate formats but says nothing about French.**
+https://www.brampton.ca/EN/City-Hall/Accessibility/Pages/Welcome.aspx — LOADED-OK (via WebFetch). It publishes an "Alternate Format Request" online form and the contact **City Clerk's Office, 2 Wellington Street West, Brampton, ON; Tel 905.874.2101; TTY 905.874.2101; accessibility@brampton.ca**. **Language is not mentioned.** The alternate-format route is real and worth carrying as routing knowledge; the French angle is absent.
+
+**B5. Caledon publishes exactly ONE French-language document, and it is out of our age scope.**
+The **Age-Friendly Caledon Directory** is published in Italian, **French** and Punjabi:
+- French PDF: `https://www.caledon.ca/en/resourcesGeneral/Documents/TOC-AgeFriendly-Directory-DP-FR-Dec1523.pdf` (filename dates it **2023-12-15**)
+- Source page: https://www.caledon.ca/en/town-services/programs-and-services.aspx — LOADED-OK, VERBATIM: > "View or print our Age-Friendly Caledon Directory - also available in Italian, French and Punjabi."
+It is an **older-adult (55+/65+) directory**, so out of our 0–65 Care Receiver scope, and it is not disability-gated. Recorded to close the question, not to carry.
+
+**B6. Neither Mississauga nor Brampton nor Caledon names a francophone community partner in a disability context.**
+Checked: Caledon's Support and Inclusion "Additional external resources" list (Partners for Planning, BCCL, Caledon Community Services, Kids Pathways Peel, infoPeel, SNIP, Respite Services Peel, Kerry's Place, BrightStart Caledon Family Centre) — **no francophone organisation**. Caledon's DEI page (https://www.caledon.ca/en/living-here/diversity-equity-and-inclusion.aspx — LOADED-OK) names the Diversity and Inclusion Charter of Peel and the Canadian Centre for Diversity and Inclusion — **no francophone partner**. Mississauga's translation-agency list (B2) — **no francophone partner**. **CEREFRAC** (Centre culturel de ressources francophone pour les communautés ethniques, 2 County Court Blvd Suite 335, Brampton L6W 3W8, (905) 488-9181 / (905) 595-6804) is the Peel francophone community organisation, and it appears in the CDRCP directory (`https://peel-francais.cioc.ca/record/CDR0329`) — **but no city names it, and its own mandate is francophone-immigrant settlement, not disability.** Do not carry as a disability row.
+
+**B7. Legal/designation context, so nobody re-derives it.**
+Mississauga and Brampton are **designated areas under Ontario's French Language Services Act**; **Caledon is not**. Critically, the FLSA obliges **provincial** government services, **not** municipal ones — which is precisely why the only French pages on mississauga.ca are the provincial-offences-court pages the City runs on the province's behalf. **Practical upshot for an answer:** a francophone family in Peel gets French from ODSP, ServiceOntario and the courts; they should not expect it from City recreation, City transit or the Town of Caledon.
 
 ---
 
 ## HUNT LOG
 
-*(populated below)*
+### Discovery spine (what actually worked)
+1. **caledon.ca/sitemap.xml → 365 URLs.** robots.txt (LOADED-OK, 57 bytes) declares no sitemap, but `/sitemap.xml` returns a full urlset anyway. Everything in Part A came from keyword-filtering that list. **This is the single most useful fact for the next Caledon agent.**
+2. **Link-href extraction, not text reading, on the corporate Accessibility page.** The "Resource Centre" block renders as bare link labels; the *targets* are what revealed the Outdoor Maintenance Assistance Program and the shared eSolutions application form. A text-only read of that page misses both.
+3. **Downloading the Multi-Year Accessibility Plan PDF and reading it locally.** 15 pages, 29,344 characters extracted with `pypdf`. The **Disabled Road Sign Program** exists nowhere on the website — only in this PDF. Confirms the brief's instruction: read the MYAP.
+4. **Sibling-page sweep for the same program.** camps.aspx carries eligibility prose (ages 4–21, four-item checklist, the BCCL 18-vs-16 contradiction) that the dedicated Support and Inclusion page does not.
+5. **caledon.library.on.ca robots.txt → sitemap_index.xml → page/post sitemaps → 113 URLs.** Yoast/WordPress. Clean.
+6. **mississauga.ca robots.txt → wp-sitemap.xml → wp-sitemap-posts-page-1.xml → 743 URLs.** This is how the *complete* French-page list was established rather than guessed.
+
+### Every URL loaded (result marked)
+**caledon.ca**
+- /robots.txt — 200 · /sitemap.xml — 200 (365 URLs) · /en/sitemap.aspx — 200 (HTML page, not a sitemap)
+- /Modules/AtoZ/Index.aspx — 200 but **JS-only**; yielded exactly one program link ("Accessibility"). Useless to a plain fetch.
+- /en/government/accessibility.aspx — 200 · /en/living-here/inclusive-recreation-services.aspx — 200 · /en/living-here/drop-in-activities.aspx — 200 · /en/living-here/camps.aspx — 200 · /en/living-here/memberships.aspx — 200 · /en/living-here/community-support-resources.aspx — 200 · /en/living-here/diversity-equity-and-inclusion.aspx — 200 · /en/living-here/accessible-parking.aspx — 200
+- /en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx — 200 · /en/town-services/tax-rebates.aspx — 200 · /en/town-services/transit.aspx — 200 · /en/town-services/snow-removal.aspx — 200 · /en/town-services/programs-and-services.aspx — 200 · /en/town-services/housing-and-living.aspx — 200
+- PDFs: 2023-2027-Multi-Year-Accessibility-Plan.pdf — 200, 630,576 bytes, 15 pages, extracted OK
+- **404s (all deliberate probes for the Outdoor Maintenance Assistance Program):** /en/town-services/outdoor-maintenance-assistance-program.aspx · /en/town-services/outdoor-maintenance-assistance.aspx · /en/living-here/outdoor-maintenance-assistance-program.aspx · /en/town-services/financial-assistance-programs.aspx · /en/town-services/financial-assistance.aspx
+- **403:** https://www.caledon.ca/fr/ · **404:** https://www.caledon.ca/fr/index.aspx
+- forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm… — **JS-only** (eSolutions interview engine), not read
+
+**pub-caledon.escribemeetings.com**
+- filestream.ashx?DocumentId=7916 (Disabled Road Sign Application, Schedule B to Staff Report 2019-0191) — 200, 183,448 bytes, 2 pages, extracted OK
+- filestream.ashx?DocumentId=42446 (AAC Terms of Reference) — **not fetched** (BROWSER-NEEDED)
+
+**caledon.library.on.ca** — all 200 / LOADED-OK
+- /robots.txt · /sitemap.xml · /page-sitemap.xml · /post-sitemap.xml · /visiting-library-service/ · /accessibility-accommodation/ · /access/ · /dyslexia/ · /borrow-download-stream/library-of-things/ · /borrow-download-stream/community-connection-kits/ · /inclusivity/ · /community-librarian/ · /caledon-community-services-and-caledon-public-library-partner-to-improve-access-to-life-changing-services/
+
+**mississauga.ca**
+- /robots.txt — 200 · /wp-sitemap.xml — 200 · /wp-sitemap-posts-page-1.xml — 200 (743 URLs)
+- /services-and-programs/…/assister-a-des-procedures-judiciaires-a-distance/ — 200, French confirmed
+- www7.mississauga.ca/Departments/Rec/active-assist/translation.html — 200
+- mississauga.ca/portal/residents/frenchservices — 200 **but silently serves the Library homepage** (dead French page)
+- https://www.mississauga.ca/fr/ — **404**
+
+**brampton.ca**
+- /robots.txt — 200 · /sitemap.xml — **404** · /EN/Pages/sitemap.aspx — **404**
+- /fr/ — **404** · /FR/Pages/Welcome.aspx — **404**
+- /EN/City-Hall/News/Pages/French.aspx — 200 to curl but **JS/SharePoint-rendered** (0 links extractable); read successfully via WebFetch
+- /EN/City-Hall/Accessibility/Pages/Welcome.aspx — read via WebFetch
+- /EN/Online-Services/Contact-The-City — 200 (not read in depth)
+
+**peel-francais.cioc.ca** — all 200 / LOADED-OK
+- / · /browsebysubj.asp?Let=A · =D · =H · =S · /bresults.asp?SubjID=601, 587, 152, 602, 561, 654
+- /results.asp?Location=Caledon and =Brampton — 200 but returned "You did not enter any search values" (**wrong query parameter**; the community filter is a POST/form field, not `Location=`). See BROWSER-NEEDED.
+
+### Blocks hit and how I got round them
+- **`r.jina.ai` is Cloudflare-challenged.** Fetching `https://r.jina.ai/https://www.brampton.ca/...` returned a Cloudflare "Just a moment…" interstitial, not content. **The fallback in the brief does not currently work for brampton.ca.** Worked around with WebFetch instead — which handled the SharePoint page fine. *Recommend the next agent try WebFetch before r.jina.ai.*
+- **caledon.ca A-Z directory is JS-only.** Worked around with sitemap.xml.
+- **brampton.ca publishes no sitemap at all.** Worked around with site-restricted search plus WebFetch.
+- **Accessibility page's program list is href-only.** Worked around by regex-extracting `<a href>` pairs rather than reading rendered text.
+- **caledon.ca pages carry ~100KB of duplicated nav.** Worked around with a local extractor that cuts everything from the first "Toggle Section" marker onward.
+
+### Searches run (every one had "Ontario" appended, per the brief)
+1. `Caledon Ontario "Accessible Road Signs" policy person with a disability residence` → **hit** (found the application PDF).
+2. `Brampton Ontario city "services en français" OR "French language services" municipal francophone` → useful context (FLSA designation; Peel French directory exists).
+3. `Peel Region Brampton Mississauga designated area French Language Services Act Ontario municipality` → confirmed Mississauga + Brampton designated, Caledon not; FLSA binds provincial not municipal services.
+4. `mississauga.ca "French" language services city translation interpretation accessible formats communication supports Ontario` (domain-restricted) → surfaced the dead `/portal/residents/frenchservices` and the Active Assist translation page.
+5. `Peel Region French Services Directory francophone répertoire services en français Ontario` → **hit** (peel-francais.cioc.ca).
+6. `"Brampton Library" French storytime "heure du conte" francophone Ontario` → **empty for our purposes**: French storytime/French Club exist at Brampton Library but have **no disability hook**; not carried.
+7. `CEREFRAC Centre de ressources francophone Brampton Peel Ontario services` → context only; settlement mandate, no disability hook, not city-named.
+8. `brampton.ca français services city of Brampton French language page Ontario` (domain-restricted) → confirmed the Translated Media page is the ceiling.
+
+### BROWSER-NEEDED (exact URL + exact question)
+1. **https://forms.caledon.ca/do.aspx?interviewID=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm&lang=en&AppName=E000019_TownofCaledonFinancialAssistanceProgramsApplicationForm**
+   → *What are the published eligibility criteria, income test, dollar value and service description for the **Outdoor Maintenance Assistance Program**?* This is the only place the Town publishes them. **Also confirm the 2026 tax-subsidy amount is still $1,050.** **This is the single highest-value browser task on the list** — it is blocking a probably-new row.
+2. **https://www.caledon.ca/Modules/AtoZ/Index.aspx**
+   → *Expand the JS-rendered A-Z list and read every entry.* Confirm nothing disability-relevant exists outside the 365-URL sitemap.
+3. **https://www.caledon.ca/en/living-here/camps.aspx** and **/en/living-here/inclusive-recreation-services.aspx**
+   → *Open every collapsed accordion and confirm nothing further is hidden.* Both pages are accordion-driven; I read them via full-HTML extraction (which does capture collapsed panel content on this CMS), but a visual confirm would close it.
+4. **Caledon Fee By-law / recreation fee schedule** (linked from drop-in-activities.aspx as "Fee By-law", exact URL not captured)
+   → *Does the Fee By-law contain any low-income, subsidy or hardship provision for recreation?* This would firm up VERIFIED ABSENCE #3 from "four pages plus the corporate index" to airtight.
+5. **https://pub-caledon.escribemeetings.com/** (Council and Committee Calendar)
+   → *Pull the Accessibility Advisory Committee's 2025–2026 agendas and minutes.* Two questions: (a) is the **Disabled Road Sign Program** still being administered, and is the 2019 Schedule B still the live application form? (b) any new Caledon disability program approved in 2025–2026 not yet on the website.
+6. **https://peel-francais.cioc.ca/** → *Use the on-page "Community" filter (Located in / Serving) set to "Caledon (Town of)" and read the result set.* My `?Location=` query parameter was rejected — the filter is a form POST. Question: **are there ANY French-language services actually located in or serving Caledon?**
+7. **https://www.brampton.ca/EN/City-Hall/News/Pages/French.aspx** → *Select "Français" in the dropdown and list the actual French items.* Low value — expected to be news-release PDFs only. Do this last, if at all.
+8. **https://www.caledon.ca/en/town-services/transit.aspx** and **www.rideargo.com** → **re-check after mid-September 2026**: *does the Argo on-demand pilot publish an accessibility policy, a wheelchair-accessible-vehicle commitment, a free support-person/attendant policy, or a fare subsidy?* Today the answer is genuinely "nothing published."
+
+### Follow-ups outside this agent's remit (hand to the right agent)
+- **ccs4u.org — Caledon Community Services transportation.** The Town names CCS as Caledon's local accessible-transport delivery agent, and publishes an **ages 8–59** stream that is squarely inside our Care Receiver band and distinct from TransHelp. Not a municipal page, so I did not sweep it. **Recommend a deep-dive.** Bookings 905-584-2300 ext. 217/218/221/264, bookings@ccs4u.org.
+- **CDRCP / Special Needs Information Peel (SNIP), snipeel.ca** — named by both the Town of Caledon's inclusion page and the francophone directory. Peel agent's ground.
+- **Possible double-carry:** confirm the Town of Caledon $1,050 rebate is not already represented by our "Peel Property Tax Rebate for Persons with Disabilities" row.
+
+### Approximate tool-call count
+~46 (≈33 Bash/curl-and-extract, 6 WebSearch, 2 WebFetch, 5 file writes/edits).

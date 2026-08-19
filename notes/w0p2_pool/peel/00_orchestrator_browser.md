@@ -467,3 +467,93 @@ cell would be wrong for at least two-thirds of the region.
   Accessibility Status Report** (`/sites/default/files/2026-07/2025-Accessibility-Report.pdf`, text
   version `/about/peel-region-2025-accessibility-status-report`). Those two documents are program
   enumerations and are handed to finder 03.
+
+---
+
+## 6. THE OUTDOOR-MAINTENANCE / PROPERTY-TAX GRID — all three municipalities run their own, and no two agree
+
+This is the strongest structural finding of the browser pass. **Every one of Peel's three lower-tier
+municipalities runs BOTH an outdoor-maintenance/snow subsidy AND a low-income property-tax rebate
+with a disability route, and all six are independent of each other and of the Region's.** We carry
+one of the six — and the one we carry (`prog_peel_property_tax_rebate_pwd`) is the REGION's, which is
+a seventh thing again.
+
+| | outdoor maintenance / snow | property-tax rebate | disability test used |
+|---|---|---|---|
+| **Mississauga** | Outdoor maintenance subsidy (§6a) | Tax rebate for residents with low income (§6b) | "have a disability" **+ ODSP receipt** |
+| **Brampton** | Snow Removal Financial Assistance (§5b) | *not established on this pass* | "**permanent physical** disability" |
+| **Caledon** | Outdoor Maintenance Assistance Program (§3b) | Older Adults (65+) or Persons with Disabilities Tax Assistance (§3a) | **ODSP receipt**, "(under 65)" on the snow one |
+
+**Three municipalities, three different definitions of who counts as disabled, three different
+deadlines, three different amounts, three different application routes.** A "Peel" answer to "can I
+get help clearing my driveway?" is wrong for two municipalities no matter which one it describes.
+And note where these pages live: **not one of the three sits under its city's accessibility index.**
+Mississauga's is under *Community support*, Brampton's under *Roads and Traffic*, Caledon's is only
+reachable through a collapsed accordion. This is the runbook's silo warning, measured three times in
+one region.
+
+### 6a. Outdoor maintenance subsidy for residents with low income — City of Mississauga — SHIP
+- **URL LOADED-OK (browser):** `https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/`
+  (parent `…/community-support-programs/` — LOADED-OK)
+- **What, quoted:** "The City offers a subsidy to help recoup the cost of outdoor maintenance service
+  fees for eligible seniors with low incomes and people with disabilities with low incomes. You can
+  claim a subsidy for services you've paid for including (but not limited to) **yard work, tree and
+  garden maintenance and snow removal**." **Year-round, not winter-only** — broader than Brampton's.
+- **Eligibility, quoted in full:** "Are at least 65 years old, **or have a disability**; Qualify as
+  having low income; You own **or rent** the property, or you're married to the property owner; The
+  property you're claiming expenses for must be your primary residence; **Receive benefits under the
+  Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP) during the
+  year you're claiming the subsidy**; Have proof of payment or a receipt for maintenance services
+  you're claiming."
+  **Renters qualify** — the only one of the three that says so.
+- **⚠ Exclusions, quoted:** "You are not eligible… if: **Someone over the age of 16 lives at the
+  property and can perform outdoor maintenance services at the property**; You live in an apartment
+  building or condominium where outdoor maintenance is handled by building management."
+  Note the household test is **age 16** here and **under 65 / able-bodied** in Caledon — same idea,
+  different line, and 16 is a much harsher one for a family with teenagers.
+- **Amount:** not published on the page → verification item (or phone ledger).
+- **Deadline, quoted:** "The subsidy covers the entire year, from January 1 to December 31… your
+  deadline to apply is **March 31 of the following year** for services you paid for between January
+  and December." **Currently OPEN for 2026 expenses** (claimable to 2027-03-31), and the 2025 window
+  closed 2026-03-31 — phrase for both.
+- **Payment timing, quoted:** "the City will mail you the subsidy cheque to the property location.
+  The cheque will arrive **after June 15 of the year following the subsidy claim year**."
+  **So a family pays out of pocket and waits up to ~18 months.** That is decisive for whether the
+  program is usable by someone on ODSP, and it is the fact the page buries last.
+- **Proof required, quoted:** payment receipts carrying "Name, telephone number and signature of the
+  person providing the service; Name of the payer, payment date(s) and amount(s) paid; Address where
+  the service was provided; A description of the service including the date the service was
+  provided." And: "**The City may audit payment receipts and contact service providers.**" A cash
+  payment to a neighbour with no signature will not clear.
+- **Apply:** Outdoor Maintenance Subsidy Application Form + Payment receipt form → **tax@mississauga.ca**
+  · Mississauga Taxes, 300 City Centre Drive, Floor 11, Mississauga ON L5B 3C1 · two Civic Centre
+  drop boxes. **Contact:** 311 / 905-615-4311 from outside the city / tax@mississauga.ca.
+
+### 6b. Tax rebate for residents with low income — City of Mississauga — SHIP
+- **URL LOADED-OK (browser):** `https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/`
+- **What, quoted:** "The City offers property tax rebates for eligible seniors (65 years and older)
+  with low incomes and **people with disabilities with low incomes**."
+- **Eligibility, quoted:** "you or your spouse… Are at least 65 years old, **or have a disability**;
+  Qualify as having low income; **Own and live in your own home for at least one year**; Receive
+  benefits under income-tested federal programs like the Guaranteed Income Supplement (GIS) program
+  **or Ontario Disability Support Program (ODSP)**."
+- **⚠ Co-ownership rule, quoted — easy to miss and it disqualifies a common family arrangement:**
+  "If you co-own a property with someone other than your spouse, **both and/or all of you must be
+  receiving GIS or ODSP benefits** to qualify." A disabled adult who co-owns with a working sibling
+  or parent is out.
+- **Deadline, quoted:** "You must submit an application **every year**. The deadline to apply is
+  **December 31** of each year. The City **will not accept applications for previous years**, as per
+  the tax rebate by-law." (Caledon's equivalent is also December 31 — but Caledon's *encourages*
+  April 30 and Mississauga's is a hard bar with no retroactivity.)
+- **Amount:** not published → verification item.
+- **Apply:** tax rebate application form → tax@mississauga.ca / Mississauga Taxes, 300 City Centre
+  Drive Floor 11, L5B 3C1 / Civic Centre drop boxes. **Contact:** 311, tax@mississauga.ca.
+- **Lead, not worked here:** the same page names a **Stormwater charge subsidy** under "Other rebate
+  programs" — disability hook untested, handed to finder 01.
+
+### 6c. What this does to the coverage grid
+- `snow_or_yard_assistance` — **PRESENT in all three municipalities**, three separate rows, none
+  carried. Not an absence anywhere in Peel.
+- `property_tax_relief_disability` — we carry the Region's row; **Mississauga and Caledon each run a
+  SEPARATE municipal rebate on top of it**, and Brampton's status is not established on this pass.
+  The cell is "covered" in our grid and is materially incomplete in the world.

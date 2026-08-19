@@ -413,3 +413,38 @@ From https://www.bramptonlibrary.ca/programs-and-services/services/accessibility
 - **Section 357/358 tax appeals and adjustments** — general assessment-error relief, $30 per application per year, no disability hook. Out of scope.
 - **No property tax DEFERRAL program** for people with disabilities was found on the City's tax pages — only the rebate above.
 
+---
+
+## FRANCOPHONE SERVICES — largely a NEGATIVE finding
+
+**Summary: the City of Brampton publishes NO French-language recreation or community programming, and no designated French-language service commitment. What exists is translated news releases and a multilingual phone line. Do not build a Brampton francophone-services row on this.**
+
+- **Translated Media (news only)** — https://www.brampton.ca/EN/City-Hall/News/Pages/French.aspx — LOADED-OK (200). The City republishes news releases and Service Information Updates in eleven languages: "Français (French), ਪੰਜਾਬੀ (Punjabi), ગુજરાતી (Gujarati), اردو (Urdu), हिंदी (Hindi), தமிழ் (Tamil), Español (Spanish), Tagalog (Filipino), Português (Portuguese), Tiếng Việt (Vietnamese), Italiano (Italian)", archived by year 2018–2026. French is one of eleven, with no special status — this is translation of press material, not service delivery.
+  >> NB the year and news-type selectors on this page are `href="#"` JS toggles; the actual release lists did not render over curl. **JS-only — see BROWSER-NEEDED**, though the content behind them is press releases, not programs.
+- **311 multilingual line (VERBATIM)**: "311 provides residents, businesses and visitors with easy access to non-emergency City services, programs and information 24 hours a day, seven days a week. You can speak with an agent between 7 am to 12 am, **with support available in more than 150 languages**." — https://www.brampton.ca/en/online-services/pages/311-brampton.aspx — LOADED-OK (200). Interpretation, not a French service per se, but it IS the practical route for a francophone caregiver. Also note the City is mid-change here: "Modernizing 311 and Brampton Transit Call Centre Services."
+- **No French site**: https://www.brampton.ca/FR/residents/Pages/Welcome.aspx — **404**. There is no `/FR/` site tree; brampton.ca is English-only with per-item translations.
+- **Legal position**: Brampton sits inside a French Language Services Act designated area (Peel), but the FLSA binds **provincial** government services, not municipalities. Nothing on brampton.ca claims a municipal French-language service obligation. Consistent with the City publishing none.
+- **Library**: Brampton Library does carry French collections — "French Books and Movies" and "French eResources" appear in its Books-and-More nav, and Mango Languages offers French instruction. These are collections, not disability services, and not francophone *service delivery*. (Guessed URL /books-and-more/world-languages/french-books-and-movies → 404; the working path is under /books-and-more/books/french-language.)
+- **Third-party lead, NOT a City program**: search surfaced "Centre culturel de ressources francophone (CEREFRAC)" as a francophone cultural resource associated with Brampton, and Peel Region was reported to run an online French Services Directory. **Neither is a City of Brampton service — both are outside my scope.** Flag the Peel French Services Directory to the Region-of-Peel agent; flag CEREFRAC as an unverified community-org lead (I did not load or verify it, and it does not meet the evidence bar).
+- **Confidence**: high that the City publishes no French-language programming; medium that nothing exists behind the JS-only site search (see BROWSER-NEEDED).
+
+---
+
+## OTHER ITEMS CHECKED
+
+### Free recreation programs (City of Brampton) — no disability hook, but useful context
+https://www.brampton.ca/EN/residents/Recreation/Connections/Pages/Free-Programs.aspx — LOADED-OK (200). Free programming with no fee and no eligibility test: Ontario Afterschool Program (grant-funded, "Registration for this program is for specific schools only"); **Canadian Tire Jumpstart** Community Development Grant programs ("This grant will go a long way towards helping us offer free, accessible programs for our community! Registration is open." — note the City links Jumpstart from within its Active-Assist section); Alectra Sponsored Sport Sessions; Capital Power Skates (holiday); Tim's Swims (summer); youth basketball drop-in; plus free seasonal events (Buzz into Spring, Fright Night, Movies Under the Stars, International Yoga Day — "All ages and abilities are welcome"). Also live on the recreation home page: "Splash into Summer for FREE — Cool off this summer and enjoy FREE public swim drop-ins for all ages from June 29 to September 6 at select recreation centres!" (https://www.brampton.ca/freeswims).
+**None of these has a disability eligibility hook** — per the brief's exclusion of generic low-income/no-hook programs, they are routing knowledge, not rows. Jumpstart itself is a national charity with a disability-inclusive remit; the City is only a delivery site.
+
+### Accessible Recreation Amenities / Accessible Playgrounds
+- https://www.brampton.ca/EN/residents/Recreation/Customer-Care/Pages/Recreation-Centre-Amenities.aspx — LOADED-OK (200) — "View accessible fitness equipment and amenities at select Recreation Centres."
+- https://www.brampton.ca/en/residents/parks/pages/parks-playgrounds.aspx — accessible playgrounds, linked from the City's accessibility Resources page.
+- Facility information, not benefits. No eligibility, no cost, no application. Not rows.
+
+### Water / utility rebates — VERIFIED ABSENCE at the City level
+- **Water and wastewater in Brampton are billed by Peel Region, not the City.** The City's own Home-and-Property tree covers Building Permits, Enforcement and By-law, Garbage and Recycling, New Subdivisions, Planning and Development, Renting, Storm Water, Tax and Assessment — with no water utility and no water-bill rebate. Method: read the full site navigation tree served on every brampton.ca page (captured from the Recreation and Inclusion pages) plus the Taxes & Assessment index and its "Tax Adjustments, Appeals & Rebates" child in full; the only City rebates published are the Property Tax Assistance Program (above) and the Charities Rebate.
+- Conclusion: **no City of Brampton water or utility rebate with a disability route exists.** Any Peel water/wastewater assistance belongs to the Region-of-Peel agent, not to me.
+
+### Youth supports
+https://www.brampton.ca/EN/residents/youth/Pages/Welcome.aspx — LOADED-OK (200). General youth hub; no disability-specific program beyond the inclusion stream already captured.
+
