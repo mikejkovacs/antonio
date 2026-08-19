@@ -60,6 +60,12 @@ ALIASES = [
     # "private respite transport operators..." is deliberately NOT in this group: it is a
     # list of operators the registry names, not the registry.
     {"registry respite", "respite", "registry respite worker"},
+    # Region of Peel Adult Day Services — the orchestrator's programme record and finder 05's
+    # SENIORS scope-flag are the SAME programme under contradictory dispositions. Found by the
+    # adversarial critic (08_critic.md §1.3). They must merge so the disagreement is visible in
+    # one row rather than silently duplicated. NB "Next Step to Active Living", "Luso" and
+    # "Applewood" are DIFFERENT adult day programmes and are deliberately not in this group.
+    {"adult day", "ads adult day including is s seniors virtual"},
 ]
 
 
@@ -148,6 +154,17 @@ def main():
             if h in ("cand_id", "name", "modality"):
                 continue
             row[h] = re.sub(r"\s+", " ", r.get(h, "") or "").strip()
+        # Some extracts write a disposition with a qualifier appended ("SHIP (as a correction
+        # to the carried row)"). Keep the column a clean enum so it can be counted and filtered,
+        # and push the qualifier into the rationale rather than discarding it.
+        disp = row["proposed_disposition"]
+        m = re.match(r"^\s*(SHIP|NEEDS-VERIFICATION|DEPTH|OUT-OF-SCOPE|ABSENCE|PHONE|ALREADY-SHIPPED)\b(.*)$",
+                     disp, re.I)
+        if m:
+            row["proposed_disposition"] = m.group(1).upper()
+            tail = m.group(2).strip(" -—:;")
+            if tail:
+                row["rationale"] = (tail + " || " + row["rationale"]).strip(" |")
         rows.append(row)
 
     with open(OUT, "w", newline="", encoding="utf-8") as fh:
@@ -165,6 +182,28 @@ def main():
     print("NO-ELIGIBILITY-PROSE:", noelig)
     for k, v in disp.most_common():
         print("  %-22s %d" % (k, v))
+    # Collision report: near-identical names that did NOT merge but carry different
+    # dispositions. The critic found one of these (P022/P213) by reading; the script
+    # should surface them rather than leave them to be read.
+    print("possible unmerged duplicates (shared distinctive token, differing disposition):")
+    from itertools import combinations
+    STOP = {"peel", "region", "regional", "ontario", "services", "service", "program",
+            "programme", "city", "town", "the", "of", "and", "a", "an", "for", "with"}
+    flagged = 0
+    for a, b in combinations(rows, 2):
+        ta = {t for t in norm(a["name"]).split()} - STOP
+        tb = {t for t in norm(b["name"]).split()} - STOP
+        shared = ta & tb
+        if len(shared) >= 3 and a["proposed_disposition"] != b["proposed_disposition"]:
+            small = min(len(ta), len(tb))
+            if small and len(shared) / small >= 0.8:
+                print("  %s(%s) ~ %s(%s): %s" % (a["cand_id"], a["proposed_disposition"],
+                                                 b["cand_id"], b["proposed_disposition"],
+                                                 " ".join(sorted(shared))))
+                flagged += 1
+    if not flagged:
+        print("  none")
+
     per = Counter()
     for r in rows:
         for m in r["modality"].split(" | "):
