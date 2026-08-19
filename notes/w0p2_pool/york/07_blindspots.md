@@ -458,3 +458,172 @@ so it is unambiguously in the 0–65 band, unlike every other operator here.
 eligibility names disability. Antonio carries none of them.**
 
 ---
+
+# AXIS 3 — MYCOMMUNITYHUB AND THE DSO CENTRAL EAST AGENCY LIST
+
+## PART A — MYCOMMUNITYHUB: swept, via its REST API, completely
+
+Finder 02 recorded MyCommunityHub as **unswept** and noted a dead sub-agent had claimed "37
+agencies" but saved nothing. **It is now swept, and the number is 42, not 37.**
+
+### How it was done (the method matters — a fetch-only agent gets nothing here)
+1. `https://www.mycommunityhub.ca` — **connection failure (000)**; `https://mycommunityhub.ca` —
+   **LOADED-OK**. (The `www` host does not resolve. A finder probing only `www.` would call this
+   site dead.)
+2. `mycommunityhub.ca/sitemap.xml` and `/robots.txt` — **both empty**. Marketing site is WordPress;
+   **the actual product is an Angular SPA at `https://v2.mycommunityhub.ca/`** whose routes are
+   hash-fragment filters (`#/list?f={"agencyIds":[41]…}`) — **invisible to any crawler and to
+   WebFetch.**
+3. The SPA's own config file gave up the backend:
+   `https://v2.mycommunityhub.ca/assets/config/config.js` — **LOADED-OK**, containing
+   `window.apiUrl = 'https://api.v2.mycommunityhub.ca/api/'` and
+   **`window.mdpLoginUrl = 'https://mydirectplan.com/web/'`**.
+4. **`https://api.v2.mycommunityhub.ca/api/agencies?pageSize=100` — HTTP 200, `totalCount: 42`,
+   all 42 returned.** `https://api.v2.mycommunityhub.ca/api/programs?pageSize=500&pageNumber=N` —
+   HTTP 200, `totalCount: 1132`, **all 1132 retrieved over 3 pages.**
+   ⚠ **CAP ESTABLISHED EMPIRICALLY, per the brief:** the programs endpoint **caps at 500 records
+   per request** regardless of `pageSize`. `skip` / `offset` / `cursor` / `start` / `pageIndex` are
+   all **silently ignored** (each returned the identical first record, id 55925); **only
+   `pageNumber` paginates.** A finder using `skip=` would have reported 500 programs and believed
+   it had them all. **Recorded for the runbook.**
+5. Endpoints probed and **404**: `/api/agency`, `/api/Agency`, `/api/agency/list`, `/api/agency/all`,
+   `/api/organization(s)`, `/api/lookup/agency`, `/api/public/agency`, `/api/event(s)`,
+   `/api/program`, `/api/offerings`, `/api/courses`, `/api/classes`, `/api/items`, `/api/catalog`.
+   `/api/activities` — **401** (authenticated).
+
+### ⭐ Structural fact: MyCommunityHub is wired to MyDirectPlan
+`window.mdpLoginUrl = 'https://mydirectplan.com/web/'` — the platform carries a **MyDirectPlan
+login integration**. MyDirectPlan is the Passport/SSAH claim-submission service. **So the spend
+loop is: find the program on MyCommunityHub → pay → claim through MyDirectPlan.** The site's own
+banner confirms the funding frame: *"Are you managing **Passport funding**? … Learn more about the
+updates for **Passport funding** and **SSAH funding**."* (survey *"will remain open until October
+2026"*). Neither platform is in Antonio.
+
+### What it is, in its own words
+> *"MyCommunityHub is a registration service created to help **people with developmental
+> disabilities or Autism, their families, and caregivers**, discover and register for programs and
+> services in their community."*
+
+That sentence is the platform-level disability hook. Individual programs carry their own age gates.
+
+### ⚠ WHAT THE PROVIDER SWEEP ACTUALLY YIELDS: almost nothing NEW — and that is the finding
+Of 42 agencies, **five have a York-Region registered address**, and **four of those are already
+known**:
+
+| Agency | MCH address (from the API) | Status |
+|---|---|---|
+| Community Living Central York (id 7102) | 575 Penrose St, **Newmarket** L3Y 5L5 | **ALREADY CARRIED** (`loc_community_living_central_york`) |
+| Community Living York South (id 41) | 101 Edward Avenue, **Richmond Hill** L4C 5E5 | **ALREADY CARRIED** (`loc_community_living_york_south`) |
+| Kerry's Place Autism Services (id 60) | 34 Berczy Street, **Aurora** L4G 1W9 | **ALREADY CARRIED** (`loc_kerrys_place`) |
+| **Reena (id 48927)** | **927 Clark Ave West, Thornhill L4J 8G6** | **NOT CARRIED** — finder 02 named it once in `02_211index.md` as *"Reena (York presence)"* but **it has no record in `02_211index_extract.md`.** Worked up below. |
+| DramaWay (id 40619) | 11 Emmett Ave, **"York"** E6M2E3 | **⚠ FALSE POSITIVE — see below** |
+
+**⚠ THE YORK COLLISION, CAUGHT IN THE DATA.** DramaWay's MyCommunityHub city field reads literally
+**"York"**. **It is not York Region.** Emmett Avenue is in the **former City of York, Toronto**
+(Mount Dennis), and the record's postal code `E6M2E3` is not even an Ontario code (`E` = New
+Brunswick) — i.e. the field is junk. **This is precisely the collision the task warned about, and
+it is sitting inside a provincial platform's database.** Any automated York filter over
+MyCommunityHub picks DramaWay up as a York agency. It is Toronto. Recorded so nobody re-derives it.
+
+Also captured for **other W0P2 areas** (flagged, not York rows): **Rygiel Supports — Hamilton**
+(id 46272) · **Community Living Association [South Simcoe] — Alliston** (id 2863) · **E3 Community
+Services — Collingwood** (36259) · **Brampton Caledon Community Living** (3067) · **Community Living
+Mississauga** (48584).
+
+---
+
+## ⭐⭐ THE REAL PRIZE: PUBLISHED FEE-FOR-SERVICE PRICES, WITH SUPPORT RATIOS
+
+**This is the axis the Toronto sweep measured at ZERO and that finder 02's dead sub-agent was
+chasing.** The `/api/programs` payload carries `price`, `minAge`, `maxAge`, `startDate`, `endDate`,
+`spacesRemaining`, `waitlistCount` and `status` per program. **205 of the 1132 programs are linked
+to York agencies.** All statuses read `Open`. Fall 2026 sessions are live.
+
+### Reena — Outreach Fall 2026 — **the same program priced three ways by SUPPORT RATIO**
+**This is the single most useful thing on this axis.** A family budgeting Passport dollars needs the
+ratio price, and it is published nowhere a caregiver would look.
+
+| Program (Fall 2026, 8 weeks) | 1 : 3 | 1 : 1 | 1 : 1½ | Ages |
+|---|---|---|---|---|
+| **ATHLETIC CLUB** (Wednesday evenings, from 2026-10-21) | **$484.50** | **$816.00** | **$1,224.00** | 7+ |
+| **COOKING CLUB** (Thursday evenings, from 2026-10-22) | **$484.50** | **$816.00** | **$1,224.00** | 10+ |
+| **SUNDAY FRIENDS CLUB** (Sundays, from 2026-10-18) | **$816.00** | **$1,326.00** | **$1,606.50** | 6+ |
+| **BEST BUDDIES CLUB** (Tuesday evenings, from 2026-10-20) | — | **$816.00** | **$1,204.00** | 6+ |
+| **CAFÉ LUNDI** (Monday evenings, 8 separate weekly bookings from 2026-10-19) | **$46.00 per week**, ratio **1:5+** | — | — | 17+ |
+| Outreach Summer Camp Reena 2026 (three ratios) | **$0.00** listed | | | 0+ |
+
+**⇒ A 1:1½ place costs roughly 2.5× a 1:3 place in the same club.** Nothing in Antonio lets a
+family see that. **⏰ And CAFÉ LUNDI is sold week-by-week at $46** — an unusually low-commitment
+entry point, and the only 1:5+ ratio offered.
+
+### Community Living Central York — 11 programs, Fall 2026, **ages 16/18+**
+Eight-week blocks: **8 Week Cooking Program — $500** (four variants: *Build-A-Bowl Dinner Club*,
+*Fresh & Fast: Healthy Cooking Made Simple*, *Pasta Night*, *Taco Tuesday*) · **8 Week Art
+Program — $400** (two intakes). Single-day outings at **$100 each**: *Toronto Zoo* (2026-09-05),
+*Apple Picking at Brooks Farm* (09-12), *Pottery and Painting Day* (09-19), *Fall Craft & Café*
+(09-26), *Round the Bend Farm — Pumpkin Picking* (10-03). Spaces remaining 9–15 per program at time
+of read.
+
+### Community Living York South — 20 programs, **ages 19+**, the cheapest in York
+**$25** *Seniors Sensory Art Workshop* / *Country Hoedown* · **$35** *Longo's Cooking Class* ×4 ·
+**$40** *Halloween Party*, *Seniors Sensory Art Session* · **$50** *First Aid Basics* · **$60**
+*Chunky Blanket Making* · **$75** *Basic Literacy Skills*, *Holiday Wreath Arrangement Workshop* ·
+**$80/$140** *Scrapbooking* · **$120** *Creativity and Horse Play*, *Discovery Pathways* · **$150**
+*Connect & Explore*, *Drama* · **$200** *Floral Arrangement Lessons* · **$0** *C4B August 2026*.
+
+### Kerry's Place Autism Services — 152 programs, **half of them free**
+Price range **$0 – $2,000**, **75 of 152 free**, median **$40**. Ages 0–18. ⚠ **The named
+locations are overwhelmingly OUTSIDE York** — Guelph, Mississauga, Brampton, Milton, Peel, Oshawa
+appear in the program titles (*"PA Day Camp - Peel - Ages 6-12"*, *"FUNdamentals - Guelph - Ages
+5-9"*, *"Saturday Day Respite Group - Oshawa"*). **Kerry's Place is registered at an Aurora address
+but its MyCommunityHub programme catalogue is largely served elsewhere.** That is a real and
+non-obvious fact for a York family and should not be flattened into "Kerry's Place runs programs
+near you."
+
+- **Disability hook (platform level), quoted:** *"…created to help **people with developmental
+  disabilities or Autism**, their families, and caregivers…"*
+- **URLs:** `https://mycommunityhub.ca/` — **LOADED-OK** · `https://www.mycommunityhub.ca` —
+  **000 / DNS failure** · `https://v2.mycommunityhub.ca/` — **LOADED-OK (SPA shell only)** ·
+  `https://v2.mycommunityhub.ca/assets/config/config.js` — **LOADED-OK** ·
+  `https://api.v2.mycommunityhub.ca/api/agencies?pageSize=100` — **LOADED-OK, JSON, 42 records** ·
+  `https://api.v2.mycommunityhub.ca/api/programs?pageSize=500&pageNumber=1..3` — **LOADED-OK, JSON,
+  1132 records** · `https://mycommunityhub.ca/partner/` and `/frequently-asked-questions/` — not
+  loaded.
+- **Currency evidence:** Fall 2026 sessions with 2026-09 to 2027-03 dates, live
+  `spacesRemaining` counts, a Passport survey *"open until October 2026"*, and a
+  `wp-content/uploads/**2026/08**/MCH-Terms-Of-Use-and-Privacy-Policy-2026.pdf`.
+- **Confidence: HIGH** on the platform, the 42-agency enumeration, the 1132-program catalogue and
+  every price above — read from the operator's own API. **MEDIUM** on Reena as an entity (address
+  and description from the API; I did not load `reena.org`).
+- **Proposed disposition:**
+  - **SHIP — MyCommunityHub** as a `community_hub` / registration-and-spend route for York, with
+    the MyDirectPlan link.
+  - **SHIP — Reena** as a York (Vaughan/Thornhill) `service_provider`, after loading its own site.
+  - **DEPTH** on `loc_community_living_central_york`, `loc_community_living_york_south` and
+    `loc_kerrys_place` — the price lists and the Kerry's-Place-programs-are-elsewhere caveat.
+  - **OUT-OF-SCOPE — DramaWay** (Toronto, false positive), recorded with its reason.
+
+### Reena — the description, quoted (URL-decoded from the API's `description` field)
+> *"Reena is a non-profit organization that promotes dignity, individuality, independence, personal
+> growth and community inclusion for **people with diverse abilities** within a framework of Jewish
+> culture and values."*
+> *"Welcome to Reena's thriving social programs, where we are dedicated to fostering inclusivity and
+> celebrating diversity. Our social initiatives serve as the heartbeat of a warm and supportive
+> community, offering a diverse range of engaging activities throughout the year."*
+- **Address (from the API): 927 Clark Ave West, Thornhill, ON L4J 8G6** — **L4J is Vaughan.** In York.
+- ⚠ **NO PHONE, NO EMAIL, NO WEBSITE in the API record** (all blank). → the verifier must take
+  contact from Reena's own site.
+- **New?** **NOT in the inventory; no record in `02_211index_extract.md`.**
+
+### Corrections handed to the row build (DEPTH, from the API's own description fields)
+- **Community Living Central York — a catchment in its OWN words, which we do not carry:**
+  > *"We provide essential daily living supports to people who have a developmental disability. Our
+  > programs currently serve over **450 individuals** who reside in **Aurora, East Gwillimbury,
+  > Newmarket, Township of King, and Whitchurch Stouffville**."* Founded **1954**.
+  **Five named municipalities — not all nine.** A York family in Markham or Vaughan is not in CLCY's
+  catchment. → `notes/w0p2_pool/york/00_corrections_07_blindspots.md`.
+- **Community Living York South:** *"supports people with **intellectual disabilities**… provides
+  residential and community participation supports to over **300 people** who have an intellectual
+  disability."*
+
+---
