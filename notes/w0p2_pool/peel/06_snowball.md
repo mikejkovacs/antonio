@@ -439,3 +439,59 @@ Status: IN PROGRESS — re-saved as the sweep runs.
 - **Confidence:** high — full quoted eligibility for both programs, both routes named.
 - **Modality + provenance:** Anchor = Family Services of Peel (carried) → sitemap (d1) → /developmental-services/ (d2).
 - **New?** ORG carried; these two PROGRAMS and the crucial APS-vs-SIL route distinction (self-referral vs DSO-gated) are not. That distinction is directly actionable for a caregiver. FSP's other six program pages are unloaded — **/employment-services/** and **/financial-wellness-program/** are the two most likely to carry further in-scope rows.
+
+---
+
+### Applewood Centre for Adult Learning  ★ HIGH VALUE
+- **What it is:** A non-profit weekday day program in Mississauga for adults with developmental disabilities — social development, fitness, life skills and recreation, full-day or half-day.
+- **Who runs it:** Applewood Centre for Adult Learning (non-profit).
+- **Catchment:** verbatim — "adults with developmental disabilities in the **Peel Region** aged 21+".
+- **Disability hook:** a clean published eligibility list — the applicant "**Is 21 years of age or older**", "**Has a developmental disability**", "**Can participate safely within group settings**", "**Can transition between rooms, activities, and routines with available staff support**", and "**Does not require continuous one-to-one supervision**". ⚠ That last criterion is the measured-trap pattern in reverse — it is an EXCLUSION inside a developmental-disability program, and a caregiver of someone who does need 1:1 must know it up front. Carry it verbatim.
+- **Ages:** 21+, "no maximum age limit". Explicit transition on-ramp: "Transition opportunities available for students approaching high school graduation."
+- **Cost / value:** NOT published — no fee schedule and no mention of Passport or any funding route. This is its one weak test. (A Passport-purchasable day program is the obvious model but the site does not say so.)
+- **How to apply:** submit a completed **Student Application package** → individual review for fit → a **free half-day trial visit** before enrolment.
+- **URLs:** http://applewoodcentre.com/ — LOADED-OK
+- **Contact:** **info@applewoodcentre.com · (905) 826-6260 · 3566 South Common Court, Mississauga ON L5L 2B1**.
+- **Currency evidence:** published current operating hours (Monday–Friday, 9 AM–4 PM) and a live application-and-trial process.
+- **Confidence:** high on population, catchment, eligibility, ages and contact; medium overall only because cost/funding is unpublished.
+- **Modality + provenance:** Anchor = Community Living Mississauga (carried) → /links-resources/ (d1) → applewoodcentre.com (d2). Another org reachable only from a bigger org's links page.
+- **New?** yes — not in the inventory, not found by any other modality. With Options Mississauga this gives Peel two real adult day/vocational programs where we currently carry none.
+
+---
+
+### Para-IT
+- **What it is:** A GTA training and certification program building business soft skills and business IT skills for adults with learning disabilities, aimed at para-professional employment.
+- **Who runs it:** Para-IT (non-profit).
+- **Catchment:** "Greater Toronto Area (GTA)" — includes Peel by definition but Peel is not named.
+- **Disability hook:** verbatim and unusually specific — "**Adults with learning challenges that may stem from a Mild Intellectual Disability, Pervasive Developmental Disorder, Asperger's Syndrome, or in some cases collectively referred to as the Autism Spectrum, and adults with dyslexia**". Also serves Indigenous adults in the GTA, senior workers, returning spouses and war veterans.
+- **Ages:** post-secondary adults; no range published.
+- **Cost / value:** not published. Certification is tiered Bronze / Silver / Gold.
+- **How to apply:** "Click on the Register button above to book an appointment for a **free assessment**".
+- **URLs:** http://www.para-it.com/ — LOADED-OK but is a redirect stub only ("Redirects traffic to www.Para-IT.org") · http://www.para-it.org/ — LOADED-OK (the real site)
+- **Contact:** **NONE published on the loaded pages** — fails test 5.
+- **Currency evidence:** none — no date, no fee schedule, no news item. **Fails test 6.**
+- **Confidence:** low — strong hook prose, but no contact and no currency evidence, and the catchment is GTA-wide rather than Peel-local.
+- **Modality + provenance:** Community Living Mississauga → /links-resources/ (d1) → para-it.com (d2) → para-it.org (d3).
+- **New?** yes, as a LEAD only. Also note the Indigenous-adults stream — relevant to the Indigenous category if it verifies.
+
+---
+
+### i Belong (L'Arche Canada) — recorded as OUT
+- **What it is:** A national website and handbook about friendship for young adults with intellectual disabilities.
+- **Who runs it:** **L'Arche Canada**, "funded in part by the Government of Canada's Social Development Partnerships Program – Disability component."
+- **Catchment:** none — "No geographic restrictions". It is a national web resource, not a local service.
+- **Disability hook:** "If you are a **young adult with an intellectual disability** who wants friends, this website is for you!"
+- **Currency evidence:** "Copyright **2020** L'Arche Canada", no recent update — six years stale.
+- **Confidence:** high on the facts.
+- **Modality + provenance:** Community Living Mississauga → /links-resources/ (d1) → ibelong.ca (d2).
+- **New?** yes, but my reading is **OUT-OF-SCOPE** — not local, not a service, and stale. Recorded so it is not re-hunted.
+
+---
+
+### Malton Neighbourhood Services — UNRESOLVED
+- **What it is:** A Malton (north Mississauga) neighbourhood agency that reportedly hosts a **satellite clinic of Mississauga Community Legal Services** at 3540 Morning Star Dr, Thursdays 3pm–6pm.
+- **Catchment / hook / ages / cost:** NOT established.
+- **URLs:** `maltonneighbourhoodservices.com` — **DNS ENOTFOUND**. Not a 404; the host does not resolve. Correct domain unknown.
+- **Confidence:** low — the satellite-clinic fact came from a search snippet and was NOT on the legal clinic's own page that I loaded.
+- **Modality + provenance:** Mississauga Community Legal Services (carried) → search disambiguation (d1).
+- **New?** yes, as an unresolved lead. See BROWSER-NEEDED. If the satellite clinic verifies it is genuinely useful — Malton is a distinct underserved Mississauga community and a walk-in ODSP-appeal clinic there is exactly the kind of fact a caregiver cannot find.

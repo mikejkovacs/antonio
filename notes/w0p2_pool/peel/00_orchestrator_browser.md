@@ -1008,3 +1008,60 @@ located in Caledon.** So the francophone service layer in Peel is real and enume
 publish nothing in French, and the francophone service system exists anyway, run by a non-profit
 committee and indexed in its own directory.** Those are different claims and both are true. The
 records themselves still need the six-test bar applied — handed on, not asserted.
+
+---
+
+## 14. TWO snipeel.ca NODES READ DIRECTLY — and a warning about reading its counts as coverage
+
+I read the two highest-value nodes myself rather than only handing over the interface, because the
+result changes how the other 404 records should be read. **Record IDs are given so the enumerating
+agent can go straight to `snipeel.ca/record/<ID>` and does not repeat the listing step.**
+
+### 14a. `GHID=339` Funding/Assistance Programs — 19 records, and 10 of them are things we already carry
+**We already carry:** ACSD (`CDR1532`) · Child Disability Benefit (`CDR1537`) · ActiveAssist Brampton
+(`CDR1612`) and Mississauga (`CDR1540`) · ODSP Mississauga (`CDR1535`) and the ODSP offices
+(`CDR0360`, `BRA0138`) · OAP (`CDR1723`) · SSAH (`CDR1678`) · MCCSS Central West (`CDR0057`) ·
+March of Dimes **Home and Vehicle Modification Program** (`CDR1538`) · RDSP (`CDR1536`).
+**That is a genuinely reassuring result** — the curated Peel list of disability funding programmes is
+mostly programmes we hold, which is evidence our provincial/federal layer is sound.
+
+**Not carried, and each is a real candidate:**
+- **Autism Ontario — Summer Support Worker Reimbursement Fund** (`CDR1542`). A named reimbursement
+  fund for summer support workers. Directly relevant to every family facing the summer-camp problem
+  this dossier keeps running into (§4b Mississauga's $350/week, §5c Brampton's 2:1).
+- **Jennifer Ashleigh Children's Charity** (`CDR1469`). A children's disability charity fund —
+  the class of body that produced two shippable rows from one Toronto hospital guide.
+- **March of Dimes Canada — Brampton Outreach** (`CWL0095`) and **Ontario March of Dimes — West
+  Central Regional Office** (`MHL0139`). We carry March of Dimes provincially; these are its **local
+  Peel service points**, which is exactly the "provincial programme → local delivery agent" unit.
+- **Easter Seals Ontario, Provincial Office** (`CDR0078`) — check against what we already hold.
+- **Region of Peel Children's Services — Child Care Fee Subsidy** (`CDR1264`) and **Region of Peel
+  Public Health — Healthy Smiles Ontario** (`CDR0197`) — the Peel delivery points for two programmes
+  whose local administration we do not model.
+
+### 14b. `GHID=81` Deaf & Hard of Hearing — 16 records, and the count is misleading
+**⚠ Most of this node is retail audiology, which our scope rules exclude as private businesses.**
+Out by scope: Alpha Hearing and Speech Rehab · Bovaird Hearing Clinic · Brampton Audiology ·
+Brampton Hearing Aid Services · Bravo Hearing Centre · Clear Sound Hearing Instruments · Connect
+Hearing Clarkson · HearingLife Bolton / Mississauga / Brampton North (three records, all the former
+ListenUp Canada — **a rename the directory has only half-applied**, so the same chain appears under
+both names) · Orangeville Hearing Clinic · Rickbi Hearing Clinic.
+
+**In scope, and none is carried:** **Bob Rumball Canadian Centre of Excellence for the Deaf**
+(`CDR0103`) · **Silent Voice Canada Inc** (`CDR0072`) · **Ernest C Drury School for the Deaf**
+(`CDR0070`, the provincial school at Milton — outside Peel, serving Peel, which the brief says is in
+scope and must be said explicitly).
+
+**The lesson generalises to the whole 406 and must be carried into the enumeration:** a directory
+count is a count of *records*, not of *services our population can use*. Sixteen "Deaf & Hard of
+Hearing" records yield **three** in-scope bodies — a **19% hit rate on this node**. Anyone reading
+"406 records serving Peel" as "396 things we are missing" will be badly wrong, and anyone reading the
+private-clinic density as evidence the node is well served will be wrong in the other direction.
+**The honest headline is that Peel's index is far richer than our 10 rows AND that most of the gap
+needs the six-test bar applied one record at a time.**
+
+**It also settles a Toronto blind spot in Peel's favour, with a caveat.** The Toronto dossier records
+that **no Deaf-serving organisation is carried at all, anywhere in Layer 1**. Peel's directory names
+three real ones, two of them province-wide bodies (Bob Rumball, Silent Voice) that under the
+runbook's reuse rule would be authored **once at the provincial tier and apply everywhere** — so this
+find is worth materially more than one area's coverage.
