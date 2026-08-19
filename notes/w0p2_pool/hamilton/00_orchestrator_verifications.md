@@ -314,3 +314,45 @@ Both rows are already carried, and zero finders touched them. `csviamonde.ca/nos
 301-redirects to an `http://` URL, which the fetch tool will not follow automatically. **Recorded as a
 re-verification gap, not a discovery gap** — and handed to the critic to judge, since a carried row
 nobody re-checked in a completeness sweep is exactly the kind of hole a critic is scored on.
+
+---
+
+# Part 6 — ⚠ CORRECTING MY OWN NB#4 FINDING: the Special Needs Resourcing provider IS known
+
+In Part 2 (NB#4) I recorded, after reading six City pages in a browser, that Hamilton's special-needs-
+resourcing contract holder is **"NOT PUBLISHED — a publishing gap, not an absence"**, and sent it to
+the phone ledger.
+
+**Finder 06 then found the answer by snowball, on the agency's own site, not the City's.**
+
+> "**Community Living Hamilton is proud to have been selected as the provider of Special Needs
+> Resourcing in the City of Hamilton.** Alongside our partners, including Ron Joyce Children's Health
+> Centre, Early Words and Affiliated Services for Children & Youth…"
+> — `https://communitylivinghamilton.com/services-supports/for-children-youth/child-care-supports/` LOADED-OK
+
+Programme name: **Children's Inclusion Services**. Contact **905-528-0281**. Free to families
+(CMSM-funded). It also supports transition into the school system.
+
+⚠ **And the mechanic corrects a near-universal family assumption:**
+> "a childcare provider or Resource Consultant can request enhanced classroom support… the
+> **time-limited assignment of an Inclusion Facilitator to assist the entire classroom—not just one
+> child**"
+Special Needs Resourcing is **not a 1:1 aide**. That single sentence is worth more to a Hamilton parent
+than the contract holder's name.
+
+**What this changes, and what it does not.**
+- The **answer** is settled, at high confidence, and it independently corroborates finder 04's
+  lead-agency map (RJCHC, Early Words, ASCY are named as CLH's partners — exactly the bodies finder 04
+  established separately from ministry tables). Two modalities converging on the same partner list is a
+  strong signal.
+- The **publishing gap stands**: six City pages, read in a browser, name neither the programme nor the
+  provider. A Hamilton parent using the City's own child-care pages cannot find this. That remains a
+  real finding about the City, and it is the reason the browser pass could not settle it.
+- **Phone-ledger item H3 is downgraded**, not closed — the remaining question is narrower and no longer
+  blocking: whether the City has a public-facing name for the programme at all.
+
+**The method lesson, which is the reusable part.** I concluded "not published" from an exhaustive read
+of *the responsible body's* site — which is the right standard for an absence and was still the wrong
+place to look. **The CMSM does not always publish who holds its contracts; the contract holder
+advertises it.** Agency snowball reached in one hop what a complete municipal crawl could not, which is
+the clearest demonstration in this sweep of why the snowball modality exists.
