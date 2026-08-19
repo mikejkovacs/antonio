@@ -200,6 +200,19 @@ So the sentence is right on two of four and wrong on two. **Verdict: APPLY.** Th
 argument in the batch for the standing rule below: the defect was invisible to every finder because each
 was looking at one row, and visible immediately from the inventory.
 
+### ⚑ APPLY (verify first) — `loc_ysan` says the network has 10 agencies; a member says 11 (orchestrator §B15)
+
+Our row's notes: *"10-agency ASD coordinated-access network (Catulpa, CTN, CLH Developmental Support,
+Empower Simcoe, Kerry's Place, Kinark, Mackenzie Health, Oak Valley Health, Royal Victoria RHC, YSSN)."*
+Mackenzie Health, itself a member, publishes: *"the York Simcoe Autism Network (YSAN), a group of **11
+organizations** providing autism services within York Region and Simcoe County."*
+
+**Verdict: APPLY, but identify the eleventh from YSAN's own membership page before editing the count** —
+one member's number against another's is not decisive, and this project has been burned by applying a
+correction that was itself wrong. The row's substantive claim (CTN is the OAP centralized-intake lead) is
+not in question. A membership count is a quietly-ageing field: it is right when written and nobody
+re-checks it.
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,
