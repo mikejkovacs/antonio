@@ -1276,3 +1276,76 @@ Maintenance Subsidy I found (§6a, live) *and* a retired disability-gated windro
 **"Apply on disability grounds for windrow clearing" is now wrong in Mississauga** — the benefit got
 broader and the route disappeared. Had I written the absence I was tempted to write, I would have
 missed a live programme; had I written it as present, I would have missed a dead one.
+
+---
+
+## 18. ★ THE FRANCOPHONE AXIS — CLOSED BY FULL ENUMERATION, AND IT PRODUCES A STRUCTURAL FINDING
+
+`peel-francais.cioc.ca` was flagged as a live gap: 159 records serving Peel, never swept. **It is now
+swept completely.** `bresults.asp?STerms=&SType=A&CMType=S&CMID=109` returns
+`window.cioc_results_count = 159` and **all 159 records list on one page — enumerated, not sampled,
+and no cap was hit.**
+
+Finder 06's sub-agent (`06_sub_a_indigenous_franco.md`) and finder 04's school-board sub-agent had
+already worked much of the *content* of this axis. What was missing was the enumeration and, with it,
+the thing the enumeration alone can show.
+
+### 18a. The finding: the directory publishes a LANGUAGE TIER, and disability sits in the lower one
+The directory tags each record by depth of French service. Counts read live for Peel Region:
+**"Full services in French" — 66 · "Some French language services available" — 36** (of 159).
+
+**Every local disability-serving agency in Peel sits in "SOME French", not one is in "FULL".**
+"Some French" holds: **CMHA Peel Dufferin — all six streams** (Mental Health and Justice, McEvenue
+Home Works, Housing Outreach, Supported Housing, **Assertive Community Treatment Team**, Recovery
+West) · **EveryMind — all six** (incl. Crisis Response, Peel Wraparound, and **Peel Wraparound
+Process–Developmental Services**) · **Community Living Mississauga** · **Brampton Caledon Community
+Living** · **CDRCP**, including **Special Needs Information Peel** · **Kids Pathways Peel** ·
+**Trillium Health Partners — Peel Behavioural Services** · **Ontario Health atHome, Brampton** ·
+**Mississauga Community Legal Services** · both English school boards.
+
+"Full services in French" holds the *government income and schooling* layer plus francophone
+community life: SSAH · MCCSS Central West · both ODSP offices · Autism Ontario · Infant and Child
+Development Services Peel · CAMH · **Centre Francophone de Toronto — Services d'Aide Juridique** ·
+**Fem'aide** · **Oasis Centre des Femmes, Brampton** · **CSC MonAvenir** and **CS Viamonde** Peel
+schools · Collège Boréal Employment Services · four francophone daycares · scouts, parish, newspaper.
+
+**So the honest sentence for a francophone family in Peel is:** *you can be served fully in French by
+the province for your money and by the school system for your child's education — and every local
+agency that actually delivers disability support offers only "some French".* That is a service-quality
+fact about the intersection our product exists to serve, it is stated by the francophone community's
+own directory, and no amount of listing agencies would have surfaced it. **It is the strongest
+argument in this sweep for enumerating an index rather than sampling it.**
+
+⚠ **Do not over-read "some French".** The directory does not define the tier, and a body could be
+tagged "some" because one worker speaks French. Whether that is enough for an intake assessment is
+exactly the kind of thing a caregiver needs told plainly and that we cannot state from a tag alone.
+**Recorded as a directory-stated fact, not as a service-level claim** → verification item.
+
+### 18b. What the enumeration adds that the other finders did not have
+Cross-checked against the pool before claiming novelty. Already covered elsewhere: MonAvenir and
+Viamonde (finder 04's school-board sub-agent + finder 06's), Canadian Hearing Society, CNIB, Oasis
+Centre des Femmes, Le Cercle de l'Amitié, Centre Francophone de Toronto, Collège Boréal, CEREFRAC,
+the CMHA ACT team.
+
+**Genuinely absent from every file in the pool: `Fem'aide` (`CDR0982`)** — the province-wide
+French-language crisis and support line for women experiencing violence, tagged **"Full services in
+French"** and serving Peel. In scope only where a programme's own eligibility reaches our population,
+so it lands as a candidate requiring its eligibility prose, not as a row.
+
+**Also worth recording from the enumeration itself:** the directory lists **Ontario Health atHome,
+Brampton** (`CWL0017`) as a distinct record from the Mississauga Halton branch — a **third**
+independent corroboration of §12d, that Peel spans two OH atHome regions while our inventory records
+one.
+
+### 18c. Blind-spot coverage, checked rather than assumed
+| axis | swept by | status |
+|---|---|---|
+| Indigenous-specific | finder 06 sub-agent A (`06_sub_a_indigenous_franco.md`, 42 KB); orchestrator supplied The Indigenous Network's rename, OFIFC status and address | **COVERED** |
+| Francophone | finder 06 sub-agent A + finder 04's school-board sub-agent + **this full 159-record enumeration** | **COVERED — and it was the francophone directory's nav bar that led to `snipeel.ca` (§13)** |
+| EarlyON specialized developmental | finder 03 (extract record 11, EarlyON + Resource Consultants) + finder 04; four EarlyON records also appear in the francophone directory | **COVERED** |
+| Fee-for-service DS agency layer | finder 06 sub-agent B (`06_sub_b_ffs_sensory.md`, 79 KB) + finder 04 (OAP FFS providers, Kerry's Place) | **COVERED** |
+
+All four categories Toronto measured at **zero** have explicit, named coverage in Peel. The
+francophone one is the one that repaid the assignment most, and not in the way expected: its value
+was not the francophone rows, it was that walking into a directory nobody would have opened revealed
+the disability directory the whole area sweep turned on.
