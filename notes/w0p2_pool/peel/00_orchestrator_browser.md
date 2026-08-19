@@ -715,3 +715,50 @@ There is also a **TransHelp Specialized Transit Master Plan update** in progress
 (`/transhelp/about-transhelp/transhelps-specialized-transit-master-plan-update`) with an open
 consultation — handed to finder 05, because a master plan under consultation means these rules are
 about to change and anything we write needs a refresh trigger.
+
+---
+
+## 9. ⚑ CORRECTING MY OWN §6 — the property-tax rebate does NOT stack; it DEVOLVED
+
+**§6c above is wrong and I am leaving it in place with this correction attached, not editing it out.**
+I wrote that Mississauga and Caledon "each run a SEPARATE municipal rebate **on top of**" the Region's,
+and that a Caledon homeowner on ODSP "appears to be eligible for both" (§3a). Finders 01 and 03,
+working independently and from sources I had not read, refute it.
+
+**The evidence that refutes me:**
+- **Brampton says so outright.** `https://www.brampton.ca/EN/residents/Taxes-Assessment/taxation/Pages/tax-adjustments-rebates.aspx`
+  — LOADED-OK, found by finder 01: *"The City of Brampton offers a tax rebate on annual property
+  taxes for low income seniors and low income persons with disabilities who own and occupy their own
+  home… **This program replaces the previous programs offered by the City and the Region of Peel.**"*
+- **The Region says the same thing from its own side.** Finder 03's C5, from
+  `/housing-social-support/financial-social-support/apply-rebate-your-property-taxes`: the applicant
+  **does not apply to the Region at all** — the Region points at the three lower-tier municipalities.
+- **Mississauga's own page** says "City of Mississauga administers the program" (finder 01's
+  correction 2), which reads as delivery of one program, not a second one.
+
+**So the true shape is devolution, not stacking: ONE rebate per municipality, administered by that
+municipality, replacing the regional program — and our single regional row
+`prog_peel_property_tax_rebate_pwd` is a row for a program a resident cannot apply to.** That is a
+worse defect than the one I described, because "there are more rebates than you thought" is a
+missed-opportunity error and "the row names a body that does not take your application" is a
+dead-end error.
+
+**What survives from §3a/§6b unchanged:** the amounts and terms, which are per-municipality and now
+matter more, not less, because each is the *only* rebate its residents can get.
+**Caledon $1,050** (ODSP receipt + own and live in the home ≥1 year; apply by December 31, encouraged
+by April 30) · **Brampton $590 for the 2026 tax year** (finder 01, quoted: *"Effective 2023, the
+rebate amount includes an annual adjustment… equal to the Toronto CPI level. The amount of the rebate
+for the 2026 tax year is $590.00"*; apply annually by December 31; by-laws 057-2010 as amended by
+254-2017 and 68-2022; Tax Office 905-874-2000) · **Mississauga amount still unpublished** (§6b) —
+which is now a real gap rather than a detail, and belongs on the phone ledger.
+
+**⚠ Caledon pays nearly twice Brampton's rebate to the same person.** $1,050 against $590, on
+substantially the same ODSP-receipt test. That is not a rounding difference and it is invisible from
+the regional row we currently carry.
+
+**Method note, because this is the finding about the sweep rather than about Peel.** I reached the
+wrong conclusion from *complete, correctly-read municipal pages*: every fact in §3a and §6b is
+accurate, and the inference joining them was not. The refutation needed a source I had no reason to
+open — a *tax-adjustments* page on a *third* municipality. This is the Toronto dossier's §2c pattern
+running in the orchestrator's own work: **the browser pass is not a privileged position, and an
+orchestrator's finding needs the critic exactly as much as a finder's does.**
