@@ -315,6 +315,7 @@ confidence, or hedge its prose because of a labour disruption.**
 
 **The dividing line is permanence, not severity:**
 - **Permanent → correct the data now.** United Way Halton & Hamilton dissolved (2026-04-01) · E-Z Taxi
+  *(Precision correction 2026-08-19, W0 Part 2 Hamilton sweep: "dissolved" was the wrong verb — UWHH MERGED into United Way Golden Horseshoe; the local presence survives at uwhh.ca under the UWGH umbrella, same office/phones/CEO, catchment explicitly including Hamilton and Halton. The operative rule stands — do not cite the old corporate name as a standalone body — but the successor is live and referrable.)*
   closed (2026-06-30) · respiteservices.com ceased operating (2025-04-01) · Christian Horizons renamed to
   Karis · Nelson Youth Centres merged into ROCK · Learning Disabilities Association of Halton is now the
   Centre for Diverse Learners.

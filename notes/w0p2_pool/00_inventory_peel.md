@@ -44,7 +44,7 @@ discretionary_health_benefits · housing_stability_fund · property_tax_relief_d
 - The province-wide funder register is already built (`notes/provincial_funder_register.md`); do NOT sweep funding aggregators, service
   clubs, fraternal orders or hospital foundations. Sweep a local funder only where a
   local chapter is genuinely area-specific.
-- United Way Halton & Hamilton dissolved 2026-04-01 — do not cite it as a live body.
+- United Way Halton & Hamilton MERGED 2026-04-01 into United Way Golden Horseshoe (uwgh.ca) — CORRECTED 2026-08-19 (Hamilton finder 02, three live sources + uwgh.ca read directly): the local United Way presence SURVIVES under the UWGH umbrella (uwhh.ca still live; catchment pins for Hamilton, Halton, Haldimand-Norfolk, Niagara, Brant). Cite UWGH / the local page, never the old corporate name alone; do not describe the body as defunct.
 - ODSP Employment Supports: the MCCSS directives are scoped to First Nations delivery
   sites ONLY; everyone else routes to Employment Ontario. Settled by the Toronto critic;
   do not re-open.

@@ -261,6 +261,116 @@ Every web search in this file had "Ontario" appended (see HUNT RECORD).
 - **Loose end worth chasing:** a search snippet asserted "Community Living Hamilton notes that
   **all funding will be renewed on April 1, 2026**". I could **not** locate that sentence on a
   page I fetched. **Do not carry it.**
+- **Second loose end:** CHCH ran "**WATCH: Ontario to make announcement at Community Living
+  Hamilton at 2 p.m.**" —  the page names **Dr. Merrilee Fullerton, Minister of Children,
+  Community and Social Services** as the announcer but the article body is a video stub with no
+  text, so **the substance of the announcement is unrecoverable from CHCH**. Fullerton held MCCSS
+  from 2021 to 2023, so this is **pre-window (≤2023) and out of my 2024→2026 range** — recording
+  it only so the parent does not re-chase it.
+  `https://www.chch.com/chch-news/watch-ontario-to-make-announcement-at-community-living-hamilton-at-2-p-m/` LOADED-OK (no body text).
+
+### ⭐ DARTS — Auditor General audit → **new Master Operating Agreement + booking-software change**
+- **What changed:** CONTRACT / OVERSIGHT CHANGE. Hamilton's Office of the Auditor General found
+  DARTS had been **overpaid** on the Special Events subsidy for twelve years, and the City
+  committed to **four remedial measures including a new Master Operating Agreement**.
+- **Effective dates, as committed:**
+  - **New Master Operating Agreement with stronger oversight — Q4 2025**
+  - **In-house booking software, cloud-based — Q1 2026**
+  - **Standardized ride codes for special events, set annually by HSR — Q1 2025**
+  - **Monthly invoicing and verification procedures — began January 2025**
+- **What it is:** DARTS is "a **nonprofit door-to-door transit service for people with
+  disabilities**", operating "**under contract with Accessible Transportation Services, a
+  Hamilton Street Railway department, using wheelchair-accessible vehicles and vans**."
+- **Disability hook:** QUOTED above — "for people with disabilities"; wheelchair-accessible.
+- **Money:** estimated overpayments **2012–2023 of $230,000–$263,000**, extrapolated from the
+  2018–2023 period.
+- **Quote:** the transit director said the city is "**committed to working closely with DARTS to
+  strengthen measures to deliver more accountable and transparent Special Events subsidy**."
+- **Catchment:** City of Hamilton.
+- **Contact / URL as published:**
+  `https://www.chch.com/chch-news/auditor-general-reports-hamilton-darts-overpaid-lacking-communications/`
+  **LOADED-OK**.
+- **Source:** CHCH News, "**Auditor general reports Hamilton DARTS was overpaid, lacking
+  communications**", **2025-01-16**.
+- **Corroborated on the org's own site?** **No.** The underlying AG report is a council document —
+  **parent's lane**, and worth pulling, because the **Q1-2026 in-house booking software** is the
+  item most likely to have changed *how a user books a DARTS trip*, which is exactly the kind of
+  operational fact our row should carry.
+- **Confidence:** **HIGH** on the audit and the four commitments as *committed*. **UNVERIFIED**
+  whether the Master Operating Agreement was actually signed in Q4 2025 or the booking software
+  actually went live in Q1 2026 — these are forward-looking commitments in a Jan-2025 story.
+- **Already carried by us?** The service yes; none of this oversight/booking change, almost certainly not.
+- ⚠ **Also surfaced but OUT OF WINDOW:** "DARTS anticipates major service impacts as one-third of
+  vehicles taken off roads" — CHCH, **published 2022-05-19** (page shows a 2024-04-04 modified
+  stamp, which is a CMS touch, **not** a 2024 event). City ordered a service pause after an
+  auditor's inspection found problems with "**lights, suspensions and exhausts**". **Pre-window —
+  do not date this to 2024.** URL LOADED-OK.
+
+### ⭐ Ontario Health atHome — home-care medical-supply failure, CEO terminated (provincial, hits HNHB)
+- **What changed:** SERVICE FAILURE + LEADERSHIP CHANGE at the agency that runs home care —
+  including **Ontario Health atHome HNHB**, which is on our 27-org list.
+- **Effective dates:** new supply contracts went live **2024-09-24**; shortages ran from **late
+  September 2024**; supply access "**stabilized by early 2025**"; **CEO fired, reported
+  2025-01-22**; **Patient Ombudsman report 2025-09-24**.
+- **What it is:** "**Ontario Health atHome manages medical supply distribution for home care and
+  palliative patients across the province.**"
+- **Disability hook:** the affected population is home-care patients dependent on medical
+  supplies — "**catheters, IV antibiotics, wound dressings, and symptom-relief kits**", plus
+  "**needles and pain pumps**". Quality failures included "**leaking catheter bags and inadequate
+  wound dressing absorbency**." This is squarely our population (home care is not age-gated).
+- **Who was fired:** **Cynthia Martineau**, CEO of Ontario Health atHome, reported **2025-01-22**.
+- **Ombudsman findings, quoted:** Patient Ombudsman **Craig Thompson** found "**a lack of planning
+  and oversight by Ontario Health atHome was also at play**", citing an "**attitude of
+  complacency**" and an "**active decision against patient engagement**." Also: "**various
+  witnesses reported and documents confirmed that concerns about the accuracy of the … forecast
+  data had been communicated to Ontario Health and Ontario Health atHome well before the go-live
+  date.**" The triggering vendor is **not named** in the report.
+- **Redress, as published:** "By **February 11**, **932 reimbursement claims totaling $590,125**
+  had been paid." ⚠ **This is an operationally useful fact for us** — there was a reimbursement
+  route for families who bought their own supplies. I did not find how to claim it, or whether
+  it is still open.
+- **Catchment:** province-wide; HNHB is one of Ontario Health atHome's regions.
+- **Contact / URL as published:**
+  `https://www.chch.com/chch-news/lack-of-planning-oversight-led-to-ontario-home-care-supply-shortages-ombudsman/` **LOADED-OK** ·
+  `https://www.chch.com/chch-news/ontario-health-athome-ceo-fired-amid-home-care-supply-shortage/` **LOADED-OK** ·
+  also surfaced, not fetched: "Ontario investigating alleged **data breach of 200,000 home care
+  patients' info**" `https://www.chch.com/chch-news/ontario-investigating-alleged-data-breach-of-200000-home-care-patients-info/`
+  and "Ontario MPP demands accountability after health-care data breach".
+- **Source:** CHCH News (Canadian Press wire), dates above.
+- **Corroborated on the org's own site?** **No** — not checked. The Patient Ombudsman's report is
+  the primary document and was not fetched.
+- **Confidence:** **HIGH** on the events and dates. **MEDIUM** on how much of it is still live —
+  supply access reportedly stabilised in early 2025.
+- **Already carried by us?** The ORG yes (Ontario Health atHome HNHB). None of this, presumably.
+- ⚠ **Not a Hamilton-local fact** — provincial. Include as context on a carried org, not as a
+  Hamilton row.
+
+### Hamilton Youth Wellness Hub — APPROVED (new programme, not yet built)
+- **What changed:** NEW PROGRAMME APPROVED — Hamilton City Council **unanimously** passed Mayor
+  Andrea Horwath's motion to establish a **Youth Wellness Hub** in Hamilton.
+- **Effective date:** council vote **2026-05-13**. **Not yet operating** — "Staff will develop
+  Hamilton's hub"; the motion "**calls on the province to provide financial support**."
+- **What it is:** a site in the provincial **Youth Wellness Hubs Ontario** network — integrated
+  youth mental-health/substance-use/social services. The article says the initiative "**aligns
+  with 32 existing provincial wellness hubs**."
+- **Disability hook:** mental health and wellness services for youth — the article's own framing
+  is "comprehensive support tailored to young people **aged 12–25**". ⚠ **No disability
+  eligibility test is quoted.** Whether a YWHO hub clears our disability-relevance bar is a
+  judgement call for the parent; mental-health service is the hook if anything is.
+- **Catchment:** City of Hamilton; ages **12–25** (⚠ **the 25 ceiling is inside our 0–65 band**).
+- **Provincial context quoted:** "**Since 2019, nearly 80,000 youth have made over 423,000 visits
+  to Youth Wellness Hubs**"; Ontario announced "**$8.3 million into the program to expand the
+  number of Youth Wellness Hubs to 32**."
+- **Contact / URL as published:**
+  `https://www.chch.com/chch-news/teen-shootings-prompt-hamilton-mayor-to-propose-creation-of-youth-wellness-hub/`
+  **LOADED-OK** (note the slug says "propose", the headline says council voted in favour).
+- **Source:** CHCH News, "**Hamilton City Council votes in favour of creating Youth Wellness
+  Hub**", published **2026-05-13**, modified 2026-05-14.
+- **Corroborated on the org's own site?** **No.** ⚠ **OVERLAP:** the motion is a council item —
+  parent's lane. I record it as the press date-stamp only.
+- **Confidence:** **HIGH** that it was approved; **HIGH** that it does **not yet exist as a
+  service a caregiver can be referred to**. Do **not** create a live row for it.
+- **Already carried by us?** No.
 
 ---
 

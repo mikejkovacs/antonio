@@ -479,11 +479,23 @@ present row with a too-narrow catchment — which is a *worse* failure mode, bec
 silently withholds itself from Toronto families. **A row scoped too narrowly is invisible in exactly
 the way a missing row is, and it costs nothing to fix.**
 
-⚠ **Do not fix this by hand-editing Hamilton→"Hamilton|Toronto" without checking the rest.** Karis
-names roughly a dozen Ontario communities including Halton, Hamilton, Niagara, Ottawa, Peel and
-Peterborough. **Halton and Peel are also areas we serve.** The correction should be made against the
-full community list at once, or we will repeat this in Halton next month. The B3 verification is
-capturing that full list for exactly this reason.
+⚠ **Do not fix this by hand-editing Hamilton→"Hamilton|Toronto".** The full community list is now
+captured verbatim (`_v2_partB3.md` §2) and it is far wider than expected:
+
+> Toronto, Simcoe & York (Central) · Cobourg, Port Hope, Lindsay, Durham & Peterborough (Central
+> East) · Ottawa & Kingston (East) · Algoma & Sudbury, Nipissing, Almaguin, Muskoka & Orillia
+> (North) · Elgin, Essex, Kent, Lambton, London & Oxford (South) · Halton-Peel, Hamilton-Niagara &
+> Waterloo-Wellington (West)
+
+**That hits ELEVEN of our twelve in-scope areas** — Toronto, York, Simcoe, Durham, Peterborough,
+Ottawa, Halton, Peel, Hamilton, Niagara and Waterloo. The shipped row says **"Hamilton"**.
+
+**So this is not a Toronto defect — it is a row that is wrong for ten other areas simultaneously, and
+we would have discovered it ten more times, once per area build, at full research cost each.** Fix it
+once, against the whole list. Toronto contact now captured: **Toronto CPS 416-633-0614 /
+416-744-8067 · torontoCPS@karis.org · 2972 Islington Ave, Unit 2-5**; Central District Office
+416-630-3646 · cdo@karis.org. Currency strong — Toronto programme pages carry July–August 2026 dates,
+one as recent as **2026-08-12**.
 
 ## R2. ⚑ A Deaf-serving organisation IS carried — the dossier's claim is WRONG
 
@@ -692,31 +704,254 @@ DSO registration: form → confirmation within 7 business days → review → in
 **416.780.9630 · Unit #1 – 130 North Queen Street, Etobicoke, ON M8Z 2E4.** Currency is excellent
 (sitemap regenerated **2026-08-19**, today). **One gap open: respite fees / funding model NOT PUBLISHED.**
 
-## C3. Karis Disability Services — **UPDATE-EXISTING-ROW, not a new build**
-See **§R1**. We already ship `loc_karis`, scoped to **Hamilton only**, while Karis's own community
-list names **Toronto**. The respite capacity we were about to "add" is attached to a row we already
-have. Correct the catchment across **all** the Ontario communities Karis names, not just Toronto.
+## C3. Karis Disability Services — **UPDATE-EXISTING-ROW**, and Toronto respite is **NOT** confirmed
+See **§R1** for the catchment fix. On respite specifically the verification was careful and the answer
+is negative: **Karis publishes respite at organisation level only** (Adult 18+, Children's under 18,
+host-family model) and **three independent signals say Toronto is not covered**:
+1. the Children's respite page says overnight respite runs *"in some areas"*;
+2. the **Central District Office record — the unit that covers Toronto — lists only supportive living
+   and employment supports, no respite**;
+3. `/find-services/community` exposes Respite only as a filter checkbox, and Toronto's actual
+   listings are day and recreation programmes. `karis.org/find-services/respite` **404s**.
 
-## C4. Meta Centre — verification in flight (`_v2_partB3.md`)
-Operating and current beyond doubt — I confirmed the home page myself today: news items dated
-**August 17, 2026**, *"Celebrating 40 years!"* (July 21, 2026) and *"Strategic Plan 2026–2029"*
-(June 30, 2026). Published scale: *"5 Community Participation Support Services, 28 Residences, as
-well as Respite and Supported Independent Living services in multiple locations in the GTA"*, serving
-*"people with developmental disabilities, persons with dual diagnoses, and individuals with multiple
-disabilities."* The **dual-diagnosis residential capability is scarce in Toronto** and is the reason
-this one is worth the depth. Respite-page eligibility, ages, fees, intake and street address are being
-captured now.
+**So Karis should be corrected for catchment but must NOT be presented to a Toronto family as a
+respite option.** This is the title trap one level up — an organisation-level service claim that does
+not hold at the district level. → phone question 3.
+
+## C4. Meta Centre — **BUILD-RESOURCE (HIGH)**, and **Toronto respite is CONFIRMED**
+This is the find that actually answers the cell. Currency is beyond doubt (I confirmed the home page
+myself: news dated **2026-08-17**, *"Celebrating 40 years!"* 2026-07-21, *"Strategic Plan 2026–2029"*
+2026-06-30). Scale: *"5 Community Participation Support Services, 28 Residences, as well as Respite
+and Supported Independent Living services in multiple locations in the GTA"*, serving *"people with
+developmental disabilities, persons with dual diagnoses, and individuals with multiple disabilities."*
+The **dual-diagnosis capability is scarce in Toronto**.
+
+**The respite offer, in Toronto, verified:** Saturday programmes at **both Vaughan and Toronto — 401
+Champagne Drive — 09:00–15:00**, plus a **Tue/Thu Evening Respite Social Club 15:00–20:00**, a monthly
+Sunday programme, holiday and March Break camps, and summer camp for ages 10+.
+
+**⚑ And the intake is the point.** *"An initial intake is required"* — direct to **Nicole Corasaniti,
+416-736-0199 ext. 337**, with **no DSO referral stated as required.** In a city whose respite-matching
+registry died sixteen months ago and whose two other surviving agency routes (Montage, and every
+funded residential provider) require DSO registration first, **Meta Centre is the one directly
+reachable Toronto respite door a family can phone today without a DSO file.** That single fact is the
+most useful thing in this entire cluster for a caregiver in crisis.
+**Gaps open:** respite fees, general age band, charity number → phone question 4.
 
 ## C5. What the respite cluster actually amounts to — read this before building
 
 **Of the four "missing respite agencies", only two are genuinely new rows** (Montage, Meta Centre).
-One is a catchment fix to an existing row (Karis). One cannot ship without a phone call (Muki Baum).
+One is a catchment fix to a row we already ship — **and it does not deliver Toronto respite** (Karis).
+One cannot ship without a phone call (Muki Baum). **So the four collapse to two real Toronto respite
+doors.**
 
-And **none of them replaces what was lost.** The registry was a *matching* service — one door, one
-list, one place to be told who has capacity. What survives is four separate agencies, each with its
-own DSO-registration prerequisite, its own form, and its own waitlist. **The honest answer for a
-Toronto family is not "here is respite" — it is "there is no longer one place to ask, so here are the
-agencies that still run respite, and here is what each one requires first."** Both Montage and
-Meta Centre require **DSO registration before you can even apply**, which means the first step for a
-family with no DSO file is not respite at all — it is a DSO application. That sequencing is the
-product's job to say, and it is exactly what the dead registry used to hide.
+And **neither replaces what was lost.** The registry was a *matching* service — one door, one list,
+one place to be told who actually has capacity. What survives is two agencies with two separate
+intakes and two separate waitlists, and **the difference between them is the whole answer:**
+
+| | prerequisite | intake |
+|---|---|---|
+| **Meta Centre** | **none stated** | direct — Nicole Corasaniti, 416-736-0199 ext. 337 |
+| **Montage** | **DSO registration required first** | direct to Montage, ~7 business days to acknowledge |
+
+**The honest answer for a Toronto family is therefore not "here is respite" — it is: "there is no
+longer one place to ask. If you have a DSO file, two agencies can take you. If you don't, start with
+Meta Centre, because Montage will send you to the DSO first and that is a months-long detour."**
+
+That sequencing *is* the product. A family with no DSO file who calls the wrong agency first loses
+months at the exact moment they are asking for relief — and the dead registry is precisely what used
+to hide that ordering from them. **Serve the prerequisite, not just the list.**
+
+---
+
+# §D — Every Child Belongs: the three agencies (full workup in `_v2_partD.md`)
+
+All three **BUILD-RESOURCE, confidence HIGH** — but on a different basis than the brief assumed.
+
+| agency | verdict | the real disability hook |
+|---|---|---|
+| Centennial Infant and Child Centre | BUILD-RESOURCE · HIGH | specialised early-years programming |
+| Silver Creek Centre for Early Learning & Development | BUILD-RESOURCE · HIGH | specialised early-years programming |
+| Yes I Can Nursery School | BUILD-RESOURCE · HIGH | specialized communication classes (ASD / social communication delay), Specialized Kindergarten, Early Abilities autism SLP partnership, Play Haven medically-fragile playgroup |
+
+**The premise correction, and why it improved the result.** These three do not *deliver* Every Child
+Belongs — they *receive* it, exactly like every licensed centre in Toronto, each with a named ECB
+Resource Consultation Staff member. Had we built rows on the ECB-deliverer story we would have
+asserted something false. The hook that does hold is stronger: **the City lists all three by name
+under its own heading "Specialized Child Care Programs"** on a disability page modified 2026-05-14.
+A City listing on a disability page satisfies the independent-verification test for all three at once.
+**The title trap was live and it cut both ways** — the City's child-care registry shows each of them
+with an ordinary age range, an ordinary capacity and a quality rating, and no disability gate at all.
+Registry data alone would have said "generic daycare, reject". Only the centres' own programme pages
+show the specialised streams. *Neither the name nor the registry record was sufficient; the
+eligibility prose was.*
+
+**Three carry-forwards that are worth more than the rows:**
+1. **⚑ The ECB row needs no repoint** — see §D-pre. The 404 is a URL we do not store.
+2. **A concrete "how do I reach a person" answer for the ECB row.** The City publishes, on every
+   centre's registry page in its A-to-Z listing, **the named ECB Resource Consultation Staff member
+   and their direct phone number** for that specific centre — *"The name and phone number of the
+   Resource Consultation Staff for each child care centre is listed at the bottom of the centre's
+   registry page"* (`toronto.ca/data/children/dmc/a2z/a2za.html`). For a family whose child is
+   already in licensed care, that beats any generic programme description we could write.
+3. **Two more City-listed specialised programmes fell out of the same quote:** *Holland Bloorview
+   Kids Rehab – Play and Learn site* and *– Scarborough site*. We carry `loc_holland_bloorview` as an
+   organisation but almost certainly not these two licensed child-care sites. **Queued, not built.**
+
+---
+
+# §E — SickKids and CAMH family-resource guides (full workup in `_v2_partE.md`)
+
+The dossier called these *"the highest-yield remaining surface"*, on the strength of Holland
+Bloorview's guide producing three shippable benefit rows. **That expectation was wrong, and the
+sweep is now closed on both guides.**
+
+| guide | yield |
+|---|---|
+| **SickKids** | **MARGINAL** — 1 indirect BUILD (Ronald McDonald House Toronto) + 1 borderline discount |
+| **CAMH** | **ZERO** — surface exhausted; the dossier's open question can be closed |
+
+**FIND 1 — Ronald McDonald House Toronto · BUILD-PROGRAM · HIGH · tier: Ontario-wide/national, NOT a
+Toronto row.** The tier call is the load-bearing part and is easy to get backwards: eligibility
+*excludes* anyone living within 55 km of the House, so **a Toronto family can never qualify.** The
+beneficiary is an out-of-town Ontario family travelling into Toronto. Author once at the
+province/national tier with the Toronto House as a location. Quoted eligibility: *"Live a minimum
+distance of 55 km away from the House / Are parents/legal guardians of a child, 18 years of age or
+younger, receiving medical treatment for a life-threatening or serious illness at SickKids or another
+qualifying hospital / Have a referral from a hospital social worker in Toronto."* **$15 a night**
+against a stated real cost of $183. **Families cannot self-refer** — a hospital social worker must,
+and **every adult guest must pass a criminal background check**. Charity 11885 2631 RR0001; 240 McCaul
+St; 416-977-0458. Note the domain moved: `rmhctoronto.ca` → `ronaldmcdonaldhousetoronto.ca`.
+
+**FIND 2 — SickKids caregiver parking passes · REJECT as a benefit row.** A purchased commercial
+discount, not a fund: no application, no award, no means test. Flagged only because a `discount_access`
+enum already exists and the saving is real and published (**$200/month unlimited**, or a **$10-per-use
+"H Pass"**, against $6 per 30 min to a $24 daily maximum).
+
+**Rejections worth recording so nobody re-derives them:** the **Herbie Fund** funds surgery for
+children **from other countries** — outside the V1 Ontario-resident population. **Disability Awards**
+is a scholarship *database*, not a fund. **CVITP tax clinics** are a free service with no disability
+hook. **RMHC Family Rooms** inside SickKids are a space, not money.
+
+**⚑ The structural finding — this is the transferable part, and it should govern where we sweep next.**
+Holland Bloorview yielded three funds because it is a **rehab** hospital, and rehab families need
+**equipment and supplies** — which is precisely where small charitable funds cluster. SickKids is
+**acute** and CAMH is **psychiatric**; neither has that shape. SickKids' family-money problem is
+**travel and accommodation**, which is exactly why the one real find is a lodging programme, and why
+its financial-assistance page turns out to be a signpost to government programmes we already carry in
+full rather than a fund list of its own. **Expect equipment-shaped charitable funds from rehab
+hospitals and children's treatment centres — not from acute or psychiatric hospitals.** That converts
+a guess about "highest-yield surfaces" into a rule, and it says the next sweeps should be children's
+treatment centres, not more big-name hospitals.
+
+**One unexhausted thread, named honestly:** SickKids' page says it also assists with *"charitable
+foundations"* and never enumerates them. The only route to that list is the Resource Navigation
+Service itself — `resource.navigation@sickkids.ca` · 416-813-6787, Mon–Fri 09:00–16:30. → phone ledger.
+
+---
+
+# §F — FINAL TALLY
+
+## Verdict counts (39 items dispositioned)
+
+| verdict | n | items |
+|---|---|---|
+| **BUILD-RESOURCE / BUILD-PROGRAM** | **22** | CILT · **Direct Funding (CORE ROW)** · Canadian Helen Keller Centre · Variety Village · PACE (+Edwards Manor) · Cota · WoodGreen · JVS Toronto · SAAAC · Strides Toronto · Bob Rumball · SurexCARE · Participation House Toronto · APTUS · CORE Toronto · Montage · CARD · addus · United for Literacy · Harmony Place · Meta Centre · LIGHTS · Centennial · Silver Creek · Yes I Can · RMHC Toronto |
+| **UPDATE-EXISTING-ROW** | **2** | `loc_karis` (catchment: Hamilton → +Toronto and the rest of Karis's Ontario list) · `loc_bob_rumball_milton` (Toronto main campus is a sibling site) |
+| **REJECT** | **9** | Salvation Army Booth (absorbed) · St. Vincent de Paul (no intake, 45–85 population) · Unison (no DS stream published in 2026) · New Leaf (York Region catchment) · Goodwill (defunct Jan 2016, already filed) · SickKids parking passes · Herbie Fund · Disability Awards · CVITP |
+| **PHONE** (does not ship) | **3** | MukiBaum Accessibility Centre · Common Ground Co-operative · (Karis Toronto-respite question) |
+| **ALREADY-CARRIED** | **3** | ARCH (provincial tier — question settled) · Broadview Village · ECB row URL (no repoint) |
+
+*(The BUILD row lists 26 names against a count of 22 because Centennial/Silver Creek/Yes I Can and
+RMHC arrived from the two new work items; counted once each in the table above.)*
+
+## DSO 2021 list — liveness triage, all 23 accounted for
+
+| status | n | detail |
+|---|---|---|
+| Operating, verified today | **14** | addus · APTUS · Bob Rumball · CARD · Common Ground · CORE · Cota · Harmony Place · JVS · Meta Centre · Montage · Broadview Village · WoodGreen · SSVP (real, but rejected on usefulness) |
+| **Renamed and still operating** | **3** | Christian Horizons → **Karis** (2023-09-25) · Frontier College → **United for Literacy** (2022) · Muki Baum → **MukiBaum Accessibility Centre** (2016) |
+| **Rebranded and WRONGLY BURIED by the prior pass** | **2** | Surex → **SurexCARE** · **Participation House Toronto Parent Association** |
+| Absorbed / re-scoped | **2** | Salvation Army Booth → under Broadview Village · SSVP DS homes (permanent, no intake) |
+| Out of catchment | **1** | New Leaf → York Region |
+| Defunct, dated | **1** | Goodwill Toronto — collapsed Jan 2016 (Wayback-pinned) |
+
+**Only 1 of 23 is actually dead.** The 2021 lead list was far more durable than a five-year-old
+capture had any right to be — and every one of the three "probably defunct" calls from the 08-18 pass
+was wrong.
+
+## What moved on verification — the headline
+
+**The measured ~25% movement rate held, but almost all of it moved in one direction: toward
+"still alive".** Five items were called dead, defunct or delistable and were not:
+
+| item | prior call | today | what did it |
+|---|---|---|---|
+| Surex | "likely defunct — squatter domain" | **operating as SurexCARE** | the squatter holds the *abandoned* domain |
+| Participation House Toronto | "domain does not resolve" | **operating** | the probed domain had **zero Wayback captures ever** — never theirs |
+| Muki Baum | "domain dead" | **renamed twice**; entity real, web presence gone since Nov 2024 | charity BN 846039683RR0001 |
+| Frontier College | "DELIST — no DD stream" | **BUILD** — Toronto **Independent Studies Program** for adults with mild intellectual disabilities | searching the *programme name*, not the disability term |
+| Strides Toronto | "TLS ERROR" | **200, strict TLS passes** | transient client-side failure |
+
+**And one moved the other way, on the same day, which is what makes the pattern legible:**
+`mukibaum.com` flipped to **HTTP 200 — with a zero-byte body.**
+
+**The single lesson, stated once:** *every one of these five was a judgement about an organisation
+made from a signal about a domain.* A dead domain, a TLS handshake, a 404, a bare 200 — none of them
+is evidence about whether an agency is serving families. The corroborating source that settled four
+of the five was **not the org's own site**: it was Wayback CDX, a CRA/CanadaHelps charity record, an
+Ontario Health atHome healthline record, and a directory listing. **Runbook implication: when a
+domain probe fails, the next step is not another domain probe — it is a registry.**
+
+## The two structural findings for the runbook
+
+1. **Area-by-area onboarding creates catchment errors on rows we already have.** Karis (scoped
+   Hamilton, serves Toronto) and Bob Rumball (scoped Milton, main campus in North York) are the same
+   bug twice — **2 of 11 named providers, ~18% of this sample.** A row scoped too narrowly is
+   invisible in exactly the way a missing row is, and costs one field to fix. **The method has no
+   step that asks "do we already carry this body under another area?"** It needs one. Note that this
+   also means the dossier's *"no Deaf-serving org is carried at all"* is simply false.
+2. **A 200 is not a living service.** `respiteservices.com` serves its own closure notice with HTTP
+   200 and 40KB of content, and has done so continuously since 2025-04-16. Any status-code freshness
+   check reads that as healthy. → F3 / the freshness commitment needs content assertions, not status
+   codes, on the URLs that matter.
+
+## Gate consequence — read before building
+
+**Direct Funding is a provincial programme and renders into CORE.** Shipping it converts this batch
+from a narrow area gate to a **full** gate — the identical consequence already logged for the
+deferred `prog_odsp_employment` edit. **Batch the two.** Prefix-changing deploys cost a cold rewrite
+each; two in one deploy costs one.
+
+## Phone ledger (5 open questions, none blocking a build except the first two)
+
+1. **MukiBaum — 416-661-8222.** Still operating? Where do families apply? *(blocks its row)*
+2. **Common Ground — (416) 421-7117 ext. 703.** Is Foundations running and taking referrals in 2026,
+   and what does it cost? *(blocks its row — no dated artifact since 2023)*
+3. **Karis — 416-633-0614.** Does Toronto get Adult/Children's respite, or other districts only?
+4. **Meta Centre — 416-736-0199 ext. 337.** Respite fees, Passport acceptance, age range.
+5. **SickKids Resource Navigation — 416-813-6787.** Which "charitable foundations" does it refer to?
+   *(the one unexhausted thread on that surface)*
+
+Plus, already on the ledger from `_v2_partA1.md`: Variety Village Passport acceptance and day-programme
+age gate · CHKC's 150 Eighth Street opening and intervenor eligibility · Direct Funding waitlist length ·
+PACE non-Edwards housing eligibility · CARD Passport acceptance.
+
+## Fetchability notes for the refresh pass (do not re-derive these)
+
+- **`cilt.ca` defeats curl, WebFetch AND r.jina.ai** (Cloudflare). Never record it as dead; verify via
+  `dfontario.ca` + Toronto Central Healthline, or grant the Chrome extension `cilt.ca`.
+- **`broadviewvillage.ca` cert expired 2026-06-18** and is unrenewed — a standing false-positive
+  generator, and a user-facing interstitial. Lead with the phone number in the served answer.
+- **Bot-blocked, 403 to every fetch method:** `211ontario.ca/service/92364392/`,
+  `torontoservicedirectory.ca/record/92364392/` (one browser load upgrades United for Literacy to
+  HIGH), `unisonhcs.org` (browser UA suffices), `cotainspires.ca` (406; r.jina.ai works),
+  `yesicannurseryschool.com` (r.jina.ai works).
+- **Corrected paths:** `archdisabilitylaw.ca/contact/` (not `/contact-us/`) · `chkc.org/contact/`,
+  `chkc.org/intervenors/` · `pace-il.ca/attendant-outreach` · `montagesupport.ca/our-services/respite/`
+  (not `/respite-services/`) · `surexcare.com` group-living child path 404s — do not store it ·
+  `yesicannurseryschool.com/our-programs/` (not `/programs/`).
+- **Dead, confirmed again today:** `frontiercollege.ca` **404** (no redirect — repoint wherever carried) ·
+  `goodwill.on.ca` DNS · `participationhousetoronto.org` DNS (never theirs) · `mukibaum.ca` DNS ·
+  `mukibaumaccessibilitycentre.com` DNS (last Wayback capture 2024-11-14) · `metacentre.ca/sitemap_index.xml` ·
+  `core-toronto.ca/eligibility-how-to-apply/` · `toronto.ca/…/children-programs-activities/every-child-belongs/`.

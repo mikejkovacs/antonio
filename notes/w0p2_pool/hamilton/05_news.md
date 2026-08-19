@@ -364,3 +364,185 @@ only with Special Olympics Hamilton and the City's own Adapted and Inclusive Rec
   carried organisation is a going concern.
 - **Banyan Community Services** and **Salvation Army Lawson Ministries** (both already carried)
   also appear in the 2026 register — same value: currency confirmation, not new rows.
+
+---
+
+## DEPTH / OPERATING CHANGES on carried rows — from staff reports, not public pages
+
+### `prog_hamilton_ats_darts` — a NEW Late Cancellation and No-Show policy replaced the 2005 one, and it can suspend service
+- **What we appear to carry:** an ATS/DARTS row. Correction C8 already captures eligibility
+  mechanics. **Nothing in C8 covers the no-show regime**, which is the rule most likely to cost
+  a family its transport.
+- **What the source says** — memo **PW25049**, Accessibility Committee for Persons with
+  Disabilities, **2025-07-08**:
+  - "The policy was written to address customer late cancellations and trip no shows and was
+    **first posted in 2005**." Its origin: "a **2004 Human Rights Tribunal of Ontario
+    settlement eliminated financial penalties** for this type of policy."
+  - Purpose: "to remind customers of their responsibility to cancel trips in a timely manner
+    and to address patterns of misuse through **escalating consequences up to and including
+    suspension of service**."
+  - The change: "to move to a **points-based system from a frequency-based system**, and to
+    remove any penalty for excessive cancellations (i.e., frequent cancellations even if the
+    trips were cancelled **on time**)." The points system is now "embedded in [the software's]
+    functionality".
+  - Discretion: "The software also provides ATS staff flexibility to manage **extenuating
+    circumstances, such as customer illness, contractor issues like late service, and inclement
+    weather events**."
+  - Timing: "Accessible Transportation Services staff are now targeting the **beginning of Q3
+    2025** to begin policy enforcement."
+  - Appeals: "Our next steps will include drafting a **terms of reference document for the
+    appeal panel** to apply the appeal process in the event of a suspension from service."
+  - Attached as appendices: the 2005 policy (Appendix A) and the **2025** policy (Appendix B).
+- **⚠ Phrased true in both windows:** the memo states a *target* of Q3 2025 for enforcement. I
+  did **not** find a later report confirming enforcement actually began. Say: *a points-based
+  no-show policy replacing the 2005 frequency-based one was approved in 2025 with enforcement
+  targeted from Q3 2025, and repeated infractions can lead to suspension of service, with an
+  appeal panel.* Do not assert a live enforcement date.
+- **How confident I am that it applies to US: HIGH** that the policy exists and is a genuine
+  gap in what we carry. The two facts a family needs are (1) cancelling **on time**, however
+  often, is no longer penalised, and (2) no-shows can end in suspension.
+- **URLs:** `https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=457898`
+  LOADED-OK.
+- **Contact / owner:** Michelle Martin, Manager, Public Works, Transit / Accessible
+  Transportation Services (named as author and submitter).
+
+### `prog_hamilton_ats_darts` — the ATS Eligibility **Appeal** policy has formal document numbers
+- ACPD **2024-04-09** carried two numbered City policy documents as attachments:
+  **"ATS Eligibility Appeal Policy (PW-TR-ATS-Y-002-006)"** (DocumentId=403074 LOADED-OK, 2pp)
+  and **"ATS Eligibility Appeal Procedure (PW-TR-ATS-P-006-006)"** (DocumentId=403075).
+- Correction C8 already notes "a published appeals route"; the **policy and procedure numbers**
+  are the citable handle for it. Useful when a family is told there is no appeal.
+- **Confidence: HIGH** (the documents are the source).
+
+### `prog_hamilton_snow_clearing_subsidy` — the $450 figure CONFIRMED at 2026-05-07
+- Citizen Committee Report **CCR SAC 26-001**, Seniors Advisory Committee to Emergency &
+  Community Services Committee, **2026-05-07**: "the City offers a **$450 Snow Clearing
+  Subsidy** for low-income seniors and residents with disabilities to hire help with snow
+  removal, but demand after storms makes meeting the **24-hour by-law requirement** difficult."
+- This **confirms** correction C5's amount from an independent, more recent City document.
+  Per the standing fact about frozen figures, expect confirmation — and this is it.
+- Also useful, quoted: Snow Removal **By-law 03-296** requires "every occupant or owner shall,
+  **within 24 hours** of the cessation of a Winter Storm Event … remove and clear all snow and
+  ice from sidewalks abutting the highways". The by-law number is the citable handle for the
+  duty the subsidy exists to help discharge (C5 names the by-law but not its number).
+- Population figures the City itself uses, worth knowing: "the City of Hamilton is home to
+  104,290 seniors aged 65 and older and approximately **155,850 people aged 15 and over
+  identify as living with disabilities**."
+- **Confidence: HIGH.** This is a **confirmation, not a correction.**
+- **URL:** DocumentId=491140 LOADED-OK (6pp).
+
+### `prog_hamilton_taxi_scrip` — the City is actively researching a replacement/complement
+- Memo **PW25093**, ACPD **2025-11-11**: in March 2025 ATS "issued a **request for information
+  ("RFI")** … to gather information from possible transportation network companies regarding
+  their interest in and ability to provide **door-to-door transportation options for persons
+  with disabilities**. The City received **eighteen submissions**." Explicitly: "**It is
+  important to note that the RFI process is a market research exercise and not a competitive
+  procurement process.**"
+- Purpose, quoted: to "complement services currently provided, namely, **the shared-ride
+  door-to-door service and the Taxi Scrip program**", and to "explore opportunities to align
+  specialized transit with the **expansion of HSR's MyRide on-demand service**."
+- **Confidence: HIGH** on the facts; **this changes nothing a family can use today.** Record as
+  a forward-looking caveat on Taxi Scrip and ATS, not as a programme.
+- **URL:** DocumentId=473058 LOADED-OK.
+
+### HSR **myRide** on-demand transit — expansion, and a voluntary co-mingled option for disabled riders
+- **What it is:** HSR's on-demand (book-a-ride) transit service, already running in Waterdown.
+- **What the source says** — "Expanding MyRide: Pathway to an Integrated Transit Pilot Project",
+  HSR presentation to ACPD, **2026-05-12** (DocumentId=491526 LOADED-OK, 14pp):
+  - RFI results: "18 submissions · 100% currently providing paratransit services · 89% …
+    on-demand transit · 61% identified ability to integrate with current software (**Trapeze**)".
+  - **New myRide zones — 2027: Mount Hope · Stoney Creek.**
+  - The recommendation, quoted: "A **voluntary co-mingled option** for the duration of HSR Next
+    implementation · Start with one zone and gradually expand as appropriate · Customers with
+    disabilities are invited to try the service and provide feedback · **NO trips will be
+    mandatory during this period**."
+  - Next steps: "Consultation on on-demand service design (**Summer 2026**) · **Recommendation
+    Report to Public Works Committee (July 2026)** · … Operator training · Travel Training ·
+    Partnership with **McMaster University** to support this work and evaluation."
+- **⚠ Future-dated — phrase true in both windows:** *as of 2026-05-12 the City had committed to
+  a voluntary, non-mandatory co-mingled option and a recommendation report to Public Works in
+  July 2026, with new myRide zones planned for Mount Hope and Stoney Creek in 2027.* I did not
+  locate the July 2026 recommendation report.
+- **Why it matters to us:** the reassurance "NO trips will be mandatory" is the answer to the
+  fear a DARTS-dependent family will have when they hear "integration".
+- **Existing myRide pages found via the sitemap (not yet loaded by me):**
+  `https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/hsr-myride-demand` ·
+  two news releases about myRide arriving in Waterdown. **NEEDS-VERIFICATION** for whether
+  myRide itself belongs in Layer 1 as a transit option.
+- **Confidence:** HIGH on the report contents; LOW that anything is usable by a family today.
+
+### Discretionary Benefits System Replacement — a contract extension on the system behind Special Supports
+- Agenda item, Emergency and Community Services Committee: "**Purchase Order Increase and
+  Service Contract Extension: Discretionary Benefits System Replacement (City Wide)**".
+- **Confidence:** HIGH that the item exists; I did **not** read the report. Recorded because it
+  is the administrative plumbing under `prog_hamilton_special_supports`, and a system
+  replacement is a plausible future cause of intake changes. **Lead only — no claim made.**
+
+---
+
+## GOVERNANCE — context that changes where to look, not what a family gets
+
+### Hamilton is dissolving its citizen advisory committees into "Community Liaison Groups" — and ACPD has NOT been dissolved
+- Reports found: "**Transforming Civic Engagement - Community Liaison Groups**"; and specific
+  transitions for the **Seniors Advisory Committee** (HSC26017), the **Hamilton Veterans
+  Committee** (PED25215), the **Committee Against Racism** → Anti-Racism Community Liaison
+  Group, the **LGBTQ Advisory Committee** → 2SLGBTQIA+ Community Liaison Group, and the **Food
+  Advisory Committee** (BOH26011).
+- **The Accessibility Committee for Persons with Disabilities does not appear on that list**,
+  and it met **8 times in 2026**, most recently **2026-08-11** (eScribe API). So as of today the
+  disability advisory route into Hamilton council **survives** while several peer committees
+  did not.
+- **Confidence: HIGH** on the meeting counts and on ACPD's absence from the transition reports
+  I found; **MEDIUM** that ACPD is not slated for a future transition — I did not read the
+  "Transforming Civic Engagement" report itself.
+- **Why record it:** ACPD is the single most useful public venue in Hamilton for disability
+  service facts — nearly every finding in this file came through it. If it goes, so does the
+  route.
+
+### Community Paramedicine Long-Term Care programme — made PERMANENT effective 2026-04-01
+- Report **HSC26057**, Emergency and Community Services Committee, **2026-07-09**
+  (DocumentId=499769 LOADED-OK, 7pp): "the community paramedic long term care program,
+  delivered continuously by Hamilton Paramedic Service since January 2020, has **transitioned
+  from a series of time-limited provincial grants to a permanent provincial program effective
+  April 1, 2026**." Ontario announced "**$89 million in ongoing annual funding**" on
+  2025-08-05, "making community care long term care program a permanent service across **all 56
+  municipal paramedic services** and seven Indigenous communities in Ontario." Hamilton's
+  permanent annual allocation: **$1,994,350**, 100% Ministry of Health, **12 FTEs** (1 Program
+  Manager, 1 Operational Supervisor, **9 Community Paramedics**, 1 admin). Funding moved from
+  the Ministry of Long-Term Care to the **Ministry of Health** in Q1 2026.
+- **⚠ DISABILITY HOOK: NO-ELIGIBILITY-PROSE.** The report is a funding-and-staffing report; it
+  states no resident-facing eligibility criteria at all, and the only population wording is
+  "Hamilton **seniors** and vulnerable populations". The programme's name scopes it to
+  long-term care. **I am NOT claiming this is in-scope** — per the brief's test 4 the title is
+  not the filter. Likely **OUT-OF-SCOPE (65+)**; recorded so a later pass does not re-find it
+  and so the "is it in scope?" question is asked from evidence rather than from the name.
+
+---
+
+## LEADS I COULD NOT SETTLE (recorded honestly, not as findings)
+
+### CNIB Hamilton Mobile Hub — funded by the City in 2025, ABSENT from the 2026 register
+- 2025 CEF: "CS - G10 · **Canadian National Institute for the Blind** · **CNIB Hamilton Mobile
+  Hub** · rating C · request $10,000 · **2025 recommended $7,883**."
+- 2026 CEF: I searched the full 47-page 2026 register for "CNIB" and "National Institute for
+  the Blind" — **no match**.
+- **⚠ WHY THIS IS A LEAD AND NOT A FINDING:** absence from a grant register means the
+  organisation did not apply, or applied under another name, or was not listed — it does **not**
+  mean the programme ended. This is exactly the false-correction shape the Toronto run measured.
+  **Do not record the Mobile Hub as ended on this evidence.** CNIB Hamilton is already carried
+  (`04_provlocal` #36); the Mobile Hub as a distinct programme needs a direct check with CNIB.
+- **Disposition: NEEDS-VERIFICATION / PHONE.**
+
+### The Schedule 25 accessible-taxi review promised for Q2 2026
+- ACPD was told in Q4 2025 that Licensing and By-law staff would "report back with the full
+  **City Licensing Code, Schedule 25 review in Q2 2026**". Q2 2026 has passed. I found **no
+  Schedule 25 report** in any 2024–2026 agenda across the 12 committees I pulled, including
+  Planning Committee (26 meetings) and General Issues Committee (26 meetings). Either it slipped,
+  or it went to a committee/venue I did not sweep. **Unsettled. Disposition: NEEDS-VERIFICATION.**
+
+### The July 2026 myRide recommendation report to Public Works Committee
+- Promised in the 2026-05-12 ACPD presentation. Not located in the Public Works Committee
+  agendas I pulled (10 meetings in 2026). **Unsettled.**
+
+### Whether ATS no-show enforcement actually began in Q3 2025
+- PW25049 states a target, not a commencement. No later confirming report found. **Unsettled.**
