@@ -14,8 +14,28 @@ mega-menu. This is Hamilton's analogue of Toronto's benefits picker, and it is *
 it is not a curated "benefits" list with a disability tag, it is the whole site.
 
 **Consequence for the method:** on a Drupal-style municipal site with a full mega-menu, one browser
-call enumerates the URL space more completely than a sitemap crawl or any number of searches.
-Recorded as a reusable technique.
+call enumerates the *navigable* URL space in a single round-trip.
+
+> ⚠ **CORRECTED IN-RUN, and the correction matters more than the finding.** Finders 01 and 03 both
+> established independently, within the hour, that **hamilton.ca's block is USER-AGENT based, not a
+> real WAF**: `curl -A "<a normal desktop Chrome UA>" https://www.hamilton.ca/…` returns 200 with
+> full server-rendered Drupal 10 HTML, **accordion bodies included**. And `https://www.hamilton.ca/sitemap.xml`
+> resolves to a `simple_sitemap` index of three pages holding **5,024 URLs** — 3.4× what the
+> mega-menu exposes. So:
+> 1. **This modality did not need a browser at all.** The task's premise ("hamilton.ca WAF-blocks
+>    fetch-only agents; this is the browser-assigned modality") was true of a bare fetch and false of
+>    a fetch with a UA header. The generalisable rule is the one already in the runbook —
+>    *a 403 on a gov host is usually bot-blocking, not death* — extended one step: **before assigning
+>    a browser, spend one probe on a normal User-Agent.**
+> 2. **The mega-menu is NOT the complete enumeration I claimed.** 1,487 navigable paths against 5,024
+>    published URLs. It remains the fastest route to the *citizen-facing* IA and it is what a person
+>    can actually reach by clicking — but the sitemap is the enumeration, and the two answer different
+>    questions. Corrected rather than deleted, because the error is the instructive part.
+>
+> The browser pass below is still the record of what those pages SAY, and several of its findings
+> (the Special Supports accordions, the 44-facility RCF accessibility table, the Housing Emergency
+> Fund's three doors) stand on their own. But it cost ~50 orchestrator tool calls to obtain content
+> a UA header would have served, and that is the honest accounting.
 
 A keyword filter over those 1,487 paths returned **345 potentially relevant paths**. The
 disability/benefit-bearing subset, deduplicated against the carried inventory, is below.

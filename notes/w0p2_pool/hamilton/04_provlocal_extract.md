@@ -42,9 +42,10 @@ AGES: school-aged children and youth
 COST: not stated — NEEDS CONFIRMATION
 ROUTE: NOT self-referable — "All new referrals for School Based Rehabilitation Services will continue to be done by the child's home school through the Intake team at RJCHC." Parents go via the teacher or principal.
 URLS: .../developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/ LOADED-OK
-CONTACT: 905-521-2100 ext. 77950
-CURRENCY_EVIDENCE: live page on the current roster; the wording "will continue to be done" reflects the post-transfer arrangement
-FINDER_CONFIDENCE: HIGH
+CONTACT: SBRS Intake Team 905-521-2100 ext. 77950 · fax 905-577-8029 · RJCHC, 325 Wellington St N, Hamilton ON L8L 0A4 · Mon & Fri 8:00-18:00, Tue-Thu 8:00-19:30
+CURRENCY_EVIDENCE: DATED HANDOVER, quoted from the HHS page: "Beginning in January 2020, McMaster Children's Hospital - Ron Joyce Children's Health Centre staff will commence delivery of School-Based Rehabilitation Services (SBRS) in publically funded schools (Hamilton-Wentworth District School Board, Hamilton-Wentworth Catholic District School Board, Conseil Scolaire De District and the Conseil Scolaire De District Catholique Centre-Sud.)" [sic]. Predecessor: the then-LHIN/CCAC school health support services. The HHS sitemap serves the page with lastmod 2026-08-17, but the page PROSE is still written in the future tense of January 2020 and has not been rewritten — served-current, prose six years old.
+DECISION-CHANGING SPLIT (sub-agent A): therapy in schools is SPLIT BY SCHOOL TYPE. Ontario Health atHome states on its School Support Services page: "Please note: Therapy services are not offered through Ontario Health atHome. If you are looking for school-based therapy services in public schools, you can find the information through the provincial Children's Treatment Centres." In PUBLIC schools OH atHome delivers only "Nursing; Diet and nutrition counseling; Information and referral services; Coordination of services." In PRIVATE schools and HOME SCHOOLING, OH atHome DOES still deliver "Occupational therapy; Physiotherapy; Speech and language therapy" — and there "Parents and families can refer directly to Ontario Health atHome." So the route for the same child's OT depends on whether the school is publicly funded.
+FINDER_CONFIDENCE: HIGH on who/where/how; MEDIUM-HIGH on "still true in 2026" (page prose is 2020-vintage) — NEEDS-BROWSER re-confirmation flagged
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: Answers "who delivers rehab in Hamilton schools" — a question families ask constantly and Layer 1 could not answer. The school-gated referral route is itself the operationally important fact.
@@ -53,17 +54,18 @@ SOURCE_SECTION: 04_provlocal.md · B
 ### 4. Technology Access Clinic (RJCHC) — ADP authorizer for communication aids (AAC), Hamilton
 KIND: program / ADP authorizer
 CATCHMENT: "residents of the Greater Hamilton Area, Brant and Haldimand-Norfolk Counties as well as adults who live in Burlington"
-DISABILITY_HOOK: "Current (not future) unmet home or community communication needs" plus one of: non-speaking/limited speech with 10+ symbols across 3 topics with 2 people; speech rarely understood but good language comprehension; or physical/visual impairments limiting communication aid use
-AGES: paediatric and adult
+DISABILITY_HOOK: scope — "provides augmentative and alternative communication (AAC) services for children and adults whose speech does not meet their face-to-face communication needs. TAC also serves children and adults whose handwriting does not meet their written communication needs due to a physical disability." Readiness criteria — "Non-speaking or limited speech but independently communicates using at least 10 symbols (e.g. pictures, signs) across 3 topics... with 2 people" / "Speaking but speech is rarely understood due to a speech sound disorder" / "Physical or visual impairment(s) that limit their ability to use a communication aid". HARD GATE: "Current (not future) unmet home or community communication needs (not only school)" — a school-only communication need does NOT qualify.
+AGES: children AND adults — explicitly not paediatric-only despite sitting inside a children's hospital
 COST: "The Ontario Assistive Devices Program (ADP) partially funds communication systems, though client co-payment is often required." Other routes named: ACSD, ODSP, extended benefits, disease-specific organisations.
-ROUTE: referral form to the clinic; 905-521-2100 ext. 77833, Mon-Fri 7:30-17:30. TRAP TO CARRY: "ADP requires that an individualized assessment is completed" — devices bought before assessment are ineligible.
+ROUTE: "TAC accepts referrals from parents or caregivers, clinicians and physicians" — parents CAN self-refer (unlike SBRS). 905-521-2100 ext. 77833, Mon-Fri 7:30-17:30.
+THE MONEY TRAP, stated twice on the page: "If you purchase a communication device (including an iPad with a communication app) before your TAC assessment, you will not be able to receive reimbursement for it through the Assistive Devices Program (ADP). ADP requires that an individualized assessment is completed to determine the most appropriate technology and vocabulary layout in order to access funding for a communication aid." And: "TAC can only recommend funding for communication systems approved by ADP."
 URLS: .../developmental-pediatrics-and-rehabilitation/technology-access-clinic/ LOADED-OK
-CONTACT: 905-521-2100 ext. 77833
+CONTACT: RJCHC, 325 Wellington St N, Hamilton ON L8L 0A4, Level 2 · 905-521-2100 ext. 77833 · fax 905-521-4964 · tacinfo@hhsc.ca · Mon-Fri 7:30-17:30 · appointment changes 905-521-2100 ext. 44446
 CURRENCY_EVIDENCE: live page; corroborated independently by the March 2026 ADP communication-aids vendor registry, which lists Hamilton Health Sciences Corp under "Communication Aids (Clinics)"
 FINDER_CONFIDENCE: HIGH
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
-RATIONALE: Two independent sources (the clinic's own page and the ministry registry) agree. It is the named local ADP delivery agent for AAC, with real eligibility prose and a costly, common failure mode (buy-before-assess) attached.
+RATIONALE: Two independent sources (the clinic's own page and the March 2026 ministry registry) agree. It is the named local ADP delivery agent for AAC, with real eligibility prose and a costly, common failure mode attached — a family that buys an iPad with a communication app before assessment forfeits ADP reimbursement entirely. Surfacing that unasked is precisely the product's value.
 SOURCE_SECTION: 04_provlocal.md · B; 04_sub_adp_sensory.md · ITEM 1
 
 ### 5. Children's Developmental Rehabilitation Program (RJCHC)
