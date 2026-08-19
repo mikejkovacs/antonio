@@ -148,3 +148,113 @@ the Halton run's cost and that its yield was uneven but real. This sweep is the 
 delegation cap the earlier areas did not have**, and a low number here means "bounded", not
 "efficient" — the same caveat the Toronto dossier attaches to its ~800, for a different reason.
 **Do not compare Simcoe's cost to Halton's 2,715 without this line attached.**
+
+---
+
+## ADJ-06 — ⚑ Do income-only municipal recreation subsidies ship? **YES. Settled from our own rows, not from judgement — and finder 01's self-reversal was right.**
+
+**The question, as finder 01 raised it.** It first dispositioned Orillia's recreation subsidy
+OUT-OF-SCOPE under the standing rule *"generic low-income programs with no disability hook — that
+is routing knowledge, not a row."* Then it checked `data/` and reversed itself, on the ground that
+**all four carried Simcoe recreation-subsidy rows are equally income-only.** It flagged that either
+the category ships or four carried rows become removal candidates, and asked for one explicit
+decision. That was exactly the right way to raise it.
+
+**Settled by reading the rows, which is this project's standing discipline for a scope question
+(the Toronto README settled two whole clusters the same way — read the model, don't guess at the
+label).** All four carried rows state the reasoning verbatim in `diagnosis_gate_notes`:
+
+| row | its own words |
+|---|---|
+| `prog_collingwood_affordable_rec` | *"No diagnosis gate; income/financial-need based… **Disability relevance is the recreation-affordability lever for families of children/adults with disabilities.**"* |
+| `prog_tiny_affordable_rec` | *"No diagnosis gate; income/financial-need based… Disability relevance = recreation-affordability lever…"* |
+| `prog_innisfil_fair` | *"No diagnosis gate; Innisfil resident with demonstrated financial need… Disability relevance = recreation-affordability lever…"* |
+| `prog_oro_medonte_rec_assist` | *"No diagnosis gate; income/financial-need based… Disability relevance = recreation-affordability lever."* |
+
+**This is not an inconsistency that crept in. It is a documented, deliberate, four-times-applied
+precedent**, and it holds outside Simcoe too: Toronto's Welcome Policy is income-tested with no
+disability gate, is carried, and its camp provision is what closed Toronto's `camp_subsidy` cell.
+
+**DECISION: the category SHIPS. The four carried rows are the precedent, not removal candidates.
+Municipal recreation fee assistance is in scope for this project whether or not it has a disability
+stream.** Build sessions should apply this to Orillia's and to any other town's.
+
+**The reasoning, stated once so it does not have to be re-litigated:** recreation is the specific
+place where a family raising a disabled child hits a cost wall — adapted programmes, one-to-one
+support, camps — and the fee-assistance programme is the instrument that unlocks the adapted
+programming we DO carry as disability-specific. Barrie makes the dependency literal: its inclusion
+one-to-one support carries *"an additional cost"*, so the fee-assistance question and the
+disability question are the same question there.
+
+**⚠ What actually needs fixing is the BRIEF, not the data.** The shared finder brief and the
+`disability-relevance-inclusion-rule` memory both state the general rule without naming this
+exception, which is why a competent finder spent budget on it and nearly dropped a valid candidate.
+**→ Flagged to the owner: add municipal recreation fee assistance to the inclusion rule as a named
+in-scope class.** Cheap, and it stops the next five areas re-deriving it.
+
+---
+
+## ADJ-07 — `accessible_parking_municipal` cannot be one row: six municipalities, five answers
+
+Finder 01's finding, accepted. The municipal accessible-parking answer is **not uniform across the
+service area**, and a single row would be wrong for most families reading it:
+
+| municipality | the rule |
+|---|---|
+| Barrie | permit holders may park in **any paid space** |
+| Collingwood | free |
+| Innisfil | free |
+| Orillia | **marked accessible spaces only** |
+| Oro-Medonte | **no exemption** |
+| Bradford West Gwillimbury | **no exemption** |
+
+**DISPOSITION: this cell needs per-municipality encoding, or one row whose body states the
+variation explicitly.** It must not be flattened. "You can park free with a permit" is true in
+Collingwood and false in Oro-Medonte, and a family gets ticketed on the difference.
+
+**This is the Halton lesson repeating** — specialized transit there turned out to be four municipal
+fiefdoms rather than a regional system. **In a two-tier county, assume municipal variation until
+shown otherwise**; the county tier is not the answering tier for anything the towns run.
+
+---
+
+## ADJ-08 — three source conflicts NOT resolved, and deliberately not shipped either way
+
+Finder 01 surfaced these and correctly declined to pick a side. Recorded so a build session does not
+quietly choose one.
+
+1. **South Georgian Bay TransitPLUS companion fares — the two partner municipalities contradict each
+   other.** Collingwood says companions ride free; Wasaga Beach says they pay. We carry
+   `prog_sgb_transitplus`. **Do not ship either.** → resolve with the operator (Landmark), phone
+   ledger. Note this is the same free-support-person / paying-companion distinction that Orillia
+   publishes cleanly (`00_orchestrator_browser.md` §5) — so the likeliest truth is that the two towns
+   are describing two different roles with one word. **That hypothesis is not evidence; the call
+   settles it.**
+2. **"Snow Angels" is two unrelated things** — a national volunteer-matching platform where a
+   resident **can request help**, and Bradford West Gwillimbury's **recognition scheme**, where they
+   cannot. Either finding alone produces a misleading row: one promises a service that the local
+   programme does not provide. `snow_or_yard_assistance` must name which one it means.
+3. **The County and Orillia s.319 by-laws** — see ADJ-04. Finder 01 resolved the *structure*
+   (one County row, ODSP-qualifying, any age, up to $250, with lower-tier intake, covering the 16
+   members; Barrie separate as a single tier) — which is a real advance on where this started — but
+   Orillia's own instrument is still unlocated.
+
+---
+
+## ADJ-09 — a false-absence trap that generalises: recreation on a SEPARATE DOMAIN
+
+Finder 01's best structural finding, and it belongs in the runbook rather than in a row.
+
+**Orillia's recreation service lives on `orilliarec.ca` — a different domain, absent from BOTH of
+orillia.ca's sitemaps.** A fetch-only sweep of the municipal site would have recorded **three false
+absences**. This is a new shape of the Halton collapsed-accordion failure: not hidden on the page,
+hidden on another *host*.
+
+Second, independent, and just as useful: **every town's `/accessibility/` page except one was AODA
+policy only** — the actual programmes sat under `/recreation/`. Runbook v1.13 makes the accessibility
+index the **first** municipal step because Toronto's most productive page hung off the corporate AODA
+section. **Simcoe measures the opposite: in small municipalities the AODA page is a compliance
+artefact and the programmes are in the recreation tree.** Both are true; the instruction that
+survives is *check the AODA index first because it is cheap, then never stop there.*
+
+**→ Runbook items, filed.**
