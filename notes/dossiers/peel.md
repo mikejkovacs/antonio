@@ -4,7 +4,7 @@
 This dossier is written to be read cold. Where it stops, it says so.
 
 Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
-Register: `notes/w0p2_pool/peel/peel_pool.csv` — **246 candidates**, built by
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **250 candidates**, built by
 `notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
 rule is a judgement, not a detail.
 
@@ -16,16 +16,16 @@ rule is a judgement, not a detail.
 |---|---|
 | Modalities run | **6 measured + gap-fill + adversarial critic** |
 | Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
-| Candidates surfaced | **246 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
-| Proposed dispositions | 120 SHIP · 54 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 16 DEPTH · 10 PHONE · 2 ALREADY-SHIPPED |
-| ⚠ Verification queue | **80 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
+| Candidates surfaced | **250 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
+| Proposed dispositions | 121 SHIP · 58 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 18 DEPTH · 7 PHONE · 2 ALREADY-SHIPPED |
+| ⚠ Verification queue | **79 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
 | Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
 | New rows built | **0** — this was a sweep, not a build |
 | Phone-ledger lines added | **15** (orchestrator + finders) |
 
 **Peel entered this sweep as the thinnest area we cover: 10 local programs and 10 local
 organisations for ~1.5 million people**, against Toronto's 37 rows and Halton's 83. The gap is real
-and much larger than 246 candidates makes it look, because Peel's own special-needs directory
+and much larger than 250 candidates makes it look, because Peel's own special-needs directory
 carries **406 records** for the area (§4).
 
 **But the sweep's most valuable output is not the count.** It is three things: what is *wrong* in the
@@ -305,7 +305,23 @@ URL-path trap, reproduced at the level of an entire service division.**
 9. **Sub-agent contention is real and now measured**: finder 04's sub-agent B was **blocked with
    "Concurrent subagent limit reached (20)"** because other finders' sub-agents saturated the pool.
    Fan-out is not free at the *scheduler*, independently of budget.
-10. **No finder ran out of WebSearch.** Every hunt record carries the mandatory line and every one says
+10. **⚑ AN ABSENCE CLAIM NEEDS AN OFF-HOST LEG.** My Windrow "cannot be found by any amount of
+    searching" rested on four legs — the A–Z, the sitemap, the site search and the form wizard's DOM
+    — **all four on the same host.** The programme was fully indexed elsewhere with the eligibility
+    prose I said did not exist. **Four legs on one host is one leg.**
+11. **A two-OH-region area has TWO healthlines, so the healthline pass is TWO passes.** The sweep
+    identified six indexes and swept four; both unswept ones held material finds for the first agent
+    to look at them (§9b).
+12. **A record may be excluded on its name ONLY when the record states a disqualifying fact.** These
+    directories carry a **`Service Level (60) Commercial`** tag in the record itself — one fetch away
+    on every one of the ~233 I triaged by name. **There was never a reason to infer** (§10a).
+13. **SEAC rosters should be a standing source, not a school-board footnote.** A board's Special
+    Education Advisory Committee roster is a curated list of the organisations it treats as its
+    community's representatives. Peel's held **FASD Connection Peel**, which the area's own
+    disability directory does not carry at all.
+14. **On any CIOC instance, an address matching the directory OPERATOR's is suspect** — it appears in
+    every record's footer and gets scraped as the organisation's own (§2b).
+15. **No finder ran out of WebSearch.** Every hunt record carries the mandatory line and every one says
     NO. Lead-with-enumeration worked: finder 03 used **3** searches, finder 01 used **2**.
 
 ---
@@ -357,10 +373,10 @@ register and the per-modality extracts.
 
 - **No rows were built and no golden gate was run.** The gate is a paid stop point needing owner
   approval and a spend estimate.
-- **80 of 246 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
+- **79 of 250 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
   why none of this is shippable as-is. **A record without quoted eligibility is a lead, not a row** —
   this project's most-repeated trap is a programme whose title implies our population while its
-  eligibility excludes it. Read against 120 SHIP, the honest reading is that the sweep found a great
+  eligibility excludes it. Read against 121 SHIP, the honest reading is that the sweep found a great
   deal and verified a fraction of it.
 - **`snipeel.ca`'s 406 records are NOT enumerated to the six-test bar.** The interface, community IDs,
   taxonomy, counts and absence of a cap are established, and six nodes were read. **The remaining
@@ -530,7 +546,7 @@ spots (Indigenous, francophone, EarlyON specialized, fee-for-service DS).
 
 ### 10a. The honest state of this area
 - **NOT converged.** Three finds against a ≤2 bar, five axes named, six index-passes outstanding.
-- **247 candidates** in the register; **79 still lack quoted eligibility.**
+- **250 candidates** in the register; **79 still lack quoted eligibility.**
 - **The `snipeel.ca` tail is UNVERIFIED, not dispositioned** — a 20-record audit of my own name-triage
   (§27 in the browser file) measured a **5–15% error rate** and recovered a non-profit adult day and
   vocational programme I would have dropped. **213 records remain triaged by a method the bar
