@@ -1526,3 +1526,52 @@ Read in full; **this is a whole housing tier nobody had reached**:
 **Grid consequence:** `residential_care_subsidy` moves from **unsettled** to **PRESENT (thin)**, and
 a housing tier of six further programmes is added to the candidate list. **The cell looked empty
 because Peel names the thing differently** — not because Peel lacks it.
+
+---
+
+## 22. THE LAST TWO GRID CELLS — `family_hub` and `camp_subsidy` — plus the EarlyON axis confirmed
+
+The stalled gap-filler was to close these. Done here, with the corrected search parameter (§10) so
+the counts mean something.
+
+### 22a. `family_hub` — the NAME does not exist in Peel; the SERVICE does, as EarlyON
+- **`"family hub"` returns ZERO results across peelregion.ca. So does `"family resource"`.** On a
+  search demonstrably working (`EarlyON` → **41**, `"summer camp"` → 5).
+- **Peel's family-hub equivalent is the EarlyON Child and Family Centres network**, which has its own
+  section (`https://peelregion.ca/children-parenting/earlyon-child-family-centres` — LOADED-OK) and a
+  published access guide.
+- **Quoted:** *"**Free**, high-quality registered programs for families with children **6 years and
+  younger**… Talk to qualified staff and ask questions to meet your family's needs… **Join inclusive
+  high-quality programs with your child.**"* Open to *"Parents, grandparents and caregivers"*.
+- **Disposition: PRESENT, named differently.** Same shape as `residential_care_subsidy` (§21): the
+  cell looked empty because Peel does not use the vocabulary. **That is now twice in one area**, and
+  it is a general warning for the wave — **a grid cell named after another service manager's
+  terminology will read as an absence.** Search the function, not the label.
+
+### 22b. `camp_subsidy` — VERIFIED ABSENCE at the Region; it is a municipal matter
+- **`"camp subsidy"` returns ZERO results across peelregion.ca**, and `"summer camp"` returns 5, all
+  of them PAMA museum camps or unrelated. **The Region runs no camp fee subsidy.**
+- The municipal answer is already established: **ActiveAssist is the fee route** in Mississauga
+  ($275/person/year) and Brampton ($275/person, two-year term), **inclusion support is a separate
+  thing entirely** (Mississauga's Recreation Support Program at ~$350/week, Brampton's 2:1 integrated
+  support, Caledon's one-course-per-season rationing), and **Caledon has no recreation fee assistance
+  at all** — a verified absence established on four Town pages plus the Town's own corporate
+  financial-assistance index.
+- ⚠ **The distinction families conflate, and we must not:** ActiveAssist reduces the *camp fee*; it
+  does nothing about the *support worker*. In Mississauga the support is a separate ~$350/week charge.
+  **A Mississauga family can be granted the fee subsidy and still be unable to afford the camp.**
+
+### 22c. EarlyON specialized developmental stream — CONFIRMED, with the prose
+The axis was assigned explicitly because Toronto measured it at zero. Finder 03 (extract record 11)
+covered it; this is the eligibility prose, from the Region's own page:
+> "**If you have questions about your child's development, you can connect privately with an EarlyON
+> Resource Consultant to discuss your child's needs and be referred to needed resources.**"
+A free, private, no-diagnosis-required developmental consultation for any child under 6, at a
+walk-in-style centre — **the lowest-threshold entry point into the whole developmental-services
+system in Peel**, and it is one sentence on a page about playgroups.
+
+**And two blind-spot axes intersect here, stated by the Region itself:** *"Some EarlyON locations
+offer **French services and Indigenous led programs**. The goal of each centre is to meet the unique
+needs of families who attend programs at their location."* Which locations is not published →
+verification item, and a good one, because "some locations" is exactly the kind of claim a family
+cannot act on.
