@@ -93,3 +93,366 @@ worked candidates** — each needs the report pulled before it can ship.
 ---
 
 *(ITEMS 2–6 appended below as the hunt proceeds)*
+
+---
+
+## ITEM 2 — ⭐ THE GRANT-RECIPIENT LISTS (sub-agent A, read back off disk by me)
+
+Full tables in `notes/w0p2_pool/york/08_sub_a_grants.md`. **York Region publishes a complete,
+itemised, per-agency, per-project, per-dollar recipient table every year** for the Community
+Investment Fund, at `https://www.york.ca/business/assistance-non-profits/community-investment-fund`:
+2025 = `york.ca/media/129011/download?attachment=` · 2024 = `.../124291/...` · 2023 = `.../122031/...`.
+Sub-agent A was killed by the same host sleep that killed this session; its file stops after the
+2024 table and its sections 3+ were never written. **What it did deliver is first-class.**
+
+**~40 disability-serving agencies named across three years.** The ones that matter most:
+
+| Agency | Funded to do (source's words) | $ |
+|---|---|---|
+| **Lance Krasman Memorial Centre for Community Mental Health** | *"**Application Support Worker: Case management to guide residents through Ontario Disability Support Program application process.**"* | **$139,620 (2024)** |
+| **VHA Home HealthCare** | *"Rebound and Reclaim: Comprehensive cleaning services and ongoing support to individuals with **serious mental illness and/or physical disabilities**, at-risk of eviction."* | $314,738 (2025) |
+| **LOFT Community Services** | *"Crosslinks Supported Eviction Prevention Pilot … tenants in social housing experiencing **complex mental health and addiction challenges**"* | $383,696 (2025) |
+| **Learning Disabilities Association of York-Simcoe** | *"Strategies for Life: Counselling program for young people **aged 19 to 29** … with **diagnosed learning disabilities and/or ADHD**."* | $64,159 (2025) |
+| **CHATS** | *"Hoarding/Tenancy Risk Reduction: Support to low-income adults living with **mental illness, specifically hoarding disorder**"* | $94,060 (2025) |
+| **YSSN** | *"Outreach Mobile Support Team: **Mental health crisis worker** … follow-up support to individuals and families who have contacted police services for a non-urgent mental health reason."* | $70,434 (2025) |
+| **CMHA York Region and South Simcoe** | *"Gender Affirming Health Clinic"* | $59,570 (2025) |
+| **Chippewas of Georgina Island First Nation** | *"Circle of Care Team: A mobile, **Indigenous led wellness team** will provide holistic **mental health, addictions, and aftercare support across York Region**"* | $100,000 (2025) |
+| **Community Legal Clinic of York Region** | *"**Eviction Prevention Project: Legal supports for tenants with mental health challenges** who were at risk of eviction."* | $378,464 (2024) |
+
+⚠ **The ODSP Application Support Worker at Lance Krasman is the single most on-topic item in the whole
+sweep** — a Region-funded caseworker whose entire job is walking York residents through an ODSP
+application. It appears in the 2023 and 2024 reports and **NOT in the 2025 report.** → NEEDS-VERIFICATION.
+
+**Agency names that surface nowhere else** (2023 Community Needs stream, 66 agencies): DeafBlind
+Ontario Foundation · Shining Through Centre for Children with Autism · S.E.A.S. Centre · Cornerstone
+to Recovery · Stamp out Stigma · Live and Let Live Foundation · Community Living Georgina · Cherish
+Integrated Services · Home Now.
+
+**Transit Assistance Support Program** — a 34-agency list (2025) of who York gives YRT fares to, i.e.
+a de-facto index of the Region's front-line agencies. Disability-serving: CMHA-YRSS · Community Living
+Central York · Community Living York South · Hong Fook / HF Care · YSSN · (2024 also) Lance Krasman ·
+Cornerstone to Recovery · Cherish Integrated Services · Live & Let Live Foundation.
+
+**Sub-agent A's verified absences (methods in its file):** no per-agency HPP allocation exists — HPP
+is a direct-to-resident benefit; york.ca names no contracted Special Needs Resourcing agency roster
+because **York delivers child-care inclusion support IN-HOUSE via Early Intervention Services /
+Inclusion Support Services** (that is itself a structural fact worth carrying — it differs from
+Toronto's five-agency Every Child Belongs model).
+
+⚠ **Sub-agent A reported "eSCRIBE has no public search endpoint". That is WRONG and I refuted it** —
+see hunt record §0(b). Its document discovery ran through WebSearch and is therefore not exhaustive.
+
+---
+
+## ITEM 3 — THE NON-DENTAL DISCRETIONARY BENEFITS. **SETTLED, and two of them have real documents.**
+
+The prior finder searched for these and found no York source. **The reason is that they are not on any
+benefits-shaped page — they are on `york.ca/support/ontario-works/ontario-works-resources`, a
+filtered Drupal resource view, and in the `/resource/` namespace.**
+
+### ⭐ 3A. The menu itself — York names only FOUR, and one of them is the mystery item
+
+**URL:** `https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits` — **LOADED-OK**.
+Complete published list, quoted:
+> *"You may get financial assistance for some special items and services in addition to your monthly
+> allowance. Speak to your Ontario Works team to see if you qualify for financial assistance for:
+> **Dental care · Vision care · Special diet allowance · Breast Pump Discretionary Benefit Program**"*
+
+⚠ **NO-ELIGIBILITY-PROSE on the page itself** — *"Speak to your Ontario Works team to see if you
+qualify"* is the whole test as published.
+✅ **The "Breast Pump Discretionary Benefit" is REAL and this is its source.** It surfaced in a search
+snippet on a prior finder's run and was never run down. It is York Region's own OW page, and the
+program's full published name is *"Breast Pump Discretionary Benefit Program"*. **No eligibility
+prose, no cap, no separate page anywhere on york.ca** (checked against the full 3,292-URL sitemap).
+→ PHONE.
+
+### ⭐ 3B. MANDATORY vs DISCRETIONARY — settled in York's own words
+
+**URL:** `https://www.york.ca/support/ontario-works/appealing-decisions` — **LOADED-OK**. Quoted:
+> *"If you disagree with the internal review decision you may file an appeal with the Social Benefits
+> Tribunal. **You cannot appeal an eligibility decision for a benefit that is discretionary.**"*
+> … *"**You have 30 days** from the day the eligibility decision was made to file a request for an
+> internal review. A Notice of Decision letter will be mailed to you within 30 days."*
+
+**This is the rule that decided the Toronto answer, stated by York on its own site**, with the 30-day
+internal-review clock. Contact for an internal review: Access York **1-877-464-9675**, TTY 711,
+Mon–Fri 8:30–4:30.
+
+### ⭐ 3C. FUNERALS, BURIALS AND CREMATIONS — a full 11-page handbook, **dated MAY 2025**
+
+**Source: "YORK REGION FUNERALS, BURIALS AND CREMATIONS HANDBOOK, MAY 2025", 11 pages.**
+`https://www.york.ca/resource/funerals-burials-and-cremations-policy` → redirects to
+`https://www.york.ca/media/96421/download` — **HTTP 200, application/pdf, 376,916 bytes**, extracted
+with `pypdf`. **This is a practitioner handbook** — *"It has been written for funeral directors and
+cemetery and crematorium administrators"* — which is exactly the pattern that hid the dental rules.
+
+- **It is DISCRETIONARY, and the handbook says so, quoted:** *"The provision of **this discretionary
+  benefit** for financial assistance for a funeral, burial and cremation to a person in need is
+  regulated by the Ontario Works Act, in accordance with policy guidelines established by the Ministry
+  of Children, Community and Social Services and York Region."* → **therefore NOT appealable to the
+  Social Benefits Tribunal** per §3B.
+- **⭐ THE DISABILITY HOOK, quoted:** *"This benefit is available for those who pass away while
+  receiving assistance from Ontario Works (OW), **Ontario Disability Support Program (ODSP) or/and
+  Assistance for Children with Severe Disabilities (ACSD)**, as well as for **deceased York Region
+  residents who do not have enough money in their estate to cover funeral expenses** and are
+  determined eligible for assistance."*
+  ⚠ **ACSD again.** This is the FOURTH York program in this sweep where Assistance for Children with
+  Severe Disabilities is a named direct key (dental/HSO, PLAY+camp, and now funerals). **In York, ACSD
+  is a master key** — that pattern belongs in the area prose.
+  ⚠ And, as with dental, **non-recipients are admitted** — the estate test, not a caseload test.
+- **⏰ THE TRAP THAT COSTS A FAMILY THE WHOLE BENEFIT, quoted twice:** *"The service provider should
+  not agree to a contract or provide service before advising the next of kin to contact York Region.
+  **York Region will not assist with the cost if a contract has been signed or service has been
+  provided prior to approval.**"* Exceptional circumstances: *"York Region may consider assisting with
+  the cost of the funeral **up to 15 days after the service** (i.e., the deceased passed away and
+  required a weekend burial for religious observances)."*
+- **⚠ A second trap that is genuinely counter-intuitive, quoted:** *"If the Proof of Death certificate
+  is given to the next of kin, they may submit the death certificate to apply for the **Canada Pension
+  Plan (CPP) death benefit** and may have withdrawn any assets… As a result, the eligibility decision
+  will be withheld until the amount of monies that may have been recovered by the next of kin is
+  known."* And: *"**York Region is entitled to recover any money paid for funeral services from
+  assets/income of the deceased person.** For example, bank accounts, Canada Pension Death Benefit or
+  Life Insurance."* — claiming the CPP death benefit reduces or delays this benefit.
+- **MAID is named, quoted:** *"York Region may also assist with the cost of **pre-arranged funeral
+  services for Medical Assistance in Dying (MAID) customers** if they meet the eligibility requirements."*
+- **Rates (plus applicable taxes):** Basic/direct-disposition funeral **up to $1,770** · Traditional
+  funeral **up to $4,270** · **Burial up to $1,300** · **Cremation up to $620**.
+  **Child rates, published:** 5–10 yrs **$2,120** · 3–4 yrs **$1,505** · 1–2 yrs **$1,095** ·
+  1–11 months **$720** · **stillborn $170**.
+  **Additional charges:** death registration at actual cost · clergy honorarium up to $100 ·
+  coroner's cremation authorization at actual cost · **transportation $1.20/km beyond 40 km** ·
+  oversize casket up to $100 · **Bereavement Authority of Ontario Consumer Protection Fee $30**
+  (BAO raised it to $30 per interment/scattering/cremation on **July 1, 2023**).
+- **Named exclusions (upgrades that VOID the contract, quoted):** *"If the next of kin wishes to
+  upgrade… **York Region will not pay for the cost of funeral, burial, and cremation services and the
+  contract with York Region will be null and void.**"* — plot purchased at time of death, concrete
+  liners/crypts, headstones, disinterment, extra storage, shipping out of province, police escort.
+  Items the family may pay for itself without voiding: prayer cards, organist, flowers, obituary
+  notices, use of a cemetery/crematorium chapel, extra multicultural/religious service charges.
+- **Transportation rule, quoted:** York pays if burial is *"outside York Region and within a
+  neighbouring municipality (Peel, Durham, Simcoe, and City of Toronto)"*; the family pays for a
+  non-neighbouring municipality or another province/country.
+- **Route:** next of kin calls **Access York 1-877-464-9675** BEFORE signing anything → assessed
+  *"within 24 business hours"* → caseworker sends a **Funeral Vendor Approval Form** direct to the
+  funeral home/cemetery.
+- **Statutory basis, quoted:** *"regulated by the Funeral, Burial and Cremation Services Act, Anatomy
+  Act and the Public Hospitals Act"*, and *"upon receiving a written direction from a delivery agent,
+  as defined in the Ontario Works Act, a cemetery operator who has an available lot **shall** provide
+  a lot"*.
+- **Confidence:** HIGH. **Disposition: SHIP.**
+
+### ⭐ 3D. VISION CARE — the fee schedule, with caps
+
+**Source: "Vision Care Fee Schedule Information and Authorization Form Change"**, 3 pages.
+`https://www.york.ca/resource/vision-care-fee-schedule-0` → `https://www.york.ca/media/108786/download`
+— **HTTP 200, application/pdf, 352,659 bytes**, extracted with `pypdf`.
+
+- **Quoted:** *"The **Ontario Works (OW) Vision Care Benefit** provides assistance to eligible
+  individuals with the purchase of optical goods and services from eye care professionals. **Coverage
+  of vision care benefits is limited to basic eyewear and replacements.**"*
+- **The cap rule, quoted:** *"Payments provided by York Region will not exceed the amounts shown in
+  the MCSS Vision Care Fee Schedule and **requests submitted for items not included in the MCSS Vision
+  Care Fee Schedule will not be authorized.**"*
+- **Caps (MCSS 2014 schedule, still the operative one):** **Frame $42.20** (code 017) · **Case $2.00** ·
+  single-vision CR39 $68.50 · polycarbonate $76.50 · bifocal $94.50 / $123.00 · PALs $205.50 / $243.00 ·
+  trifocal $132.00 / $171.00 · prism $27.50 · photochromic $105.00 · re-edging own lenses into a new
+  frame $20.00. **High-index (≥8 dioptres): single vision 1.67 $300.50 · bifocal $388.50 · PALs $461.00.**
+- **⏰ Frequency, quoted:** *"All eligible beneficiaries may receive new lenses and frames **every 3
+  years**, when necessary."* **BUT:** *"**Children may receive new lenses anytime there is a change in
+  prescription.**"* — a real and useful asymmetry for a family with a child.
+- **The adult early-replacement test, quoted verbatim** (this is a checkable number a caregiver can
+  take to an optometrist): *"A significant change in prescription is defined as a change in refractive
+  error of **not less than 0.5 diopter** to the sphere or cylinder power, or a change in axis equal to
+  or greater than: 20 degrees for a cylinder power of 0.50 diopters or less; 10 degrees for a cylinder
+  power of more than 0.50 diopters but not more than 1.0 diopter; 5 degrees for a cylinder power of
+  more than 1.0 diopter."* Prescriber must attest, or the beneficiary files a **Significant Change
+  Vision Care Form**.
+- **Top-up rule, quoted:** *"A client may choose a more expensive frame and **pay the difference in
+  cost directly to the supplier**."* — the opposite of the dental program's balance-billing ban;
+  the two York benefits diverge on this and a caregiver would not guess it.
+- **Tints, quoted:** *"Lens tints will only be covered when they are prescribed by an Optometrist or
+  Ophthalmologist for **medically necessary** eye or vision conditions."*
+- ⚠ **MANDATORY-vs-DISCRETIONARY: NOT STATED in this document.** Under O. Reg. 134/98 vision care for
+  OW recipients is a mandatory benefit, but **I did not find York saying so** and I am not asserting it
+  from the regulation. → the classification is NEEDS-VERIFICATION; the schedule and caps are HIGH.
+- **Confidence:** HIGH on the caps, frequency and rules. **Disposition: SHIP.**
+
+### 3E. THE REST OF THE MENU — a VERIFIED ABSENCE by enumeration, with the method named
+
+**Hearing aids · prosthetics and orthotics · ADP co-pay · medical transportation · guide dog benefit ·
+employment-related expenses: York Region publishes NO page and NO document for any of them.**
+
+**METHOD (this is an enumeration, not a fetch-only miss):**
+1. **The Region's own `sitemap.xml`, `lastmod 2026-08-19T10:00:11-04:00`, dumped in full — 3,292 URLs**
+   (`https://www.york.ca/sitemap.xml` → `?page=1` and `?page=2`). Grepped for
+   `hearing|prosthe|orthot|guide dog|transport|diet|repair|renovat`. The only hits are a garbage
+   `bindicator/hearing-aid` sorting page, Vision Zero road safety, and a `repair-cafe` campaign.
+2. **The Region's `/resource/` document index — 582 resources, enumerated from the same sitemap.**
+   It contains **`funerals-burials-and-cremations-policy`** and **`vision-care-fee-schedule-0`** and
+   **nothing else** in this class. There is no hearing-aid, prosthetics, transportation, guide-dog,
+   special-diet or breast-pump resource.
+3. The OW benefits page (§3A) names four benefits and stops.
+
+**Special diet allowance** — named on the York page (§3A) but with no York prose, no form and no
+amounts; it is a **provincially-set MANDATORY benefit** under O. Reg. 134/98 administered by the
+caseworker. **York publishes nothing of its own.** → the York-specific administration is PHONE.
+
+**→ PHONE LEDGER**, Access York 1-877-464-9675: does York fund hearing aids / the ADP 25% consumer
+share / prosthetics / medical transportation / a guide-dog benefit as discretionary benefits, what are
+the caps, and what is the Breast Pump Discretionary Benefit Program's eligibility and cap?
+
+---
+
+## ITEM 4 — ⭐ `prog_york_home_repair_program`: **SETTLED AS A VERIFIED ABSENCE ON THREE INDEPENDENT LEGS**
+
+The task said: find the real page, or establish from a Region source that it no longer runs — and do
+NOT conclude "ended" from 404s on guessed URLs. **I did not use a single guessed URL.** Three
+enumerations, each of a complete Region-published index, and all three come back empty.
+
+**LEG 1 — the Region's own sitemap, dumped in full.** `https://www.york.ca/sitemap.xml` →
+`?page=1` + `?page=2`, **`lastmod 2026-08-19T10:00:11-04:00`** (i.e. today), **3,292 URLs**.
+Grepped for `repair|renovat|home.?modif|accessib`. The **only** matches are
+`/environment/garbage-and-recycling/bindicator/home-office-equipment`,
+`/newsroom/campaigns-projects/repair-cafe` (a waste-diversion event) and accessibility-committee
+pages. **The entire `/support/housing/` tree is enumerable from the sitemap and contains 16 program
+pages plus 92 individual housing-location pages — none of them is home repair.** The entire
+`/support/financial-assistance/` tree has four children: child-care fee subsidy, food access,
+homemakers services, recreation subsidies.
+
+**LEG 2 — the Region's `/resource/` document index, 582 documents, enumerated from the same sitemap.**
+No home-repair application form, guideline, policy or fact sheet exists in it.
+
+**LEG 3 — ⭐ York Regional Council's OWN SUBJECT INDEX for the whole 2022–2026 term.**
+*"York Region Council and Committee Subject Index Nov. 17, 2022 to Jun. 25, 2026"*, published
+per-letter on eSCRIBE. The **"H" volume** (DocumentId 51290, 29 pages, curl+UA → `pypdf`) is Council's
+own alphabetical index of every matter it considered in the term. **It has no "Home Repair Program"
+entry.** What it *does* have under H: *Home Now* · *Housing Accelerator Fund* · *Housing Affordability
+Resource Program* · *Housing Provider Loan Program* · *Housing Solutions: A place for everyone* ·
+*Housing York Inc.* — the Region's real, current housing program set. Separately, a keyword pass over
+all 1,186 report titles in the enumerated 2024–2026 agendas returns nothing.
+
+**CONCLUSION.** **The York Region Home Repair Program is not a live program.** It is absent from the
+Region's website (complete sitemap, dated today), absent from the Region's document library, and
+absent from Council's own subject index for the entire 2022–2026 term. Finder 05's Wayback CDX
+showed the only two captures of `york.ca/homerepair` (both 2024-05-18) were **already 404**.
+
+⚠ **What I did NOT establish, and will not assert:** a Region source that says the words "this program
+has ended", and a termination date. The last Council document that names it is the **2014-11-13**
+report *"Updating the York Region Home Repair Program"* (`york.ca/media/67956/download`), found by
+finder 05, and the eSCRIBE full-text search for the exact phrase `"Home Repair Program"` across the
+entire portal returns **exactly one record — the Committee of the Whole agenda package of April 13,
+2023.** So the program was still being referred to in a Council package in **April 2023** and has left
+no trace since. → **The row must not present it as live.** Disposition: **ABSENCE (row correction) +
+one PHONE call to date the ending.**
+
+---
+
+## ITEM 5 — ⭐ GEORGINA ISLAND COMMUNITY PARAMEDICINE: the council memo FOUND, the $1M figure recovered,
+and the Community Paramedicine Program's own service prose obtained
+
+**I found the council document finder 05 could not locate.**
+
+**Source: "Provision of Healthcare Supports to Chippewas of Georgina Island First Nation",
+Memorandum dated September 25, 2025 from Lisa Gonsalves, Commissioner of Community and Health
+Services, to Committee of the Whole October 9, 2025, item H.1.1 — Recommendation: Receive.**
+`https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=48012` — **HTTP 200,
+235,663 bytes, 7 pages**, curl + browser UA → `pypdf`.
+Found by enumerating the Oct 9 2025 COW agenda, cross-checked against Council's own **"C" Subject
+Index**, which carries exactly one entry: *"community paramedicine … and Chippewas of Georgina Island
+First Nation, **Memo 2025 Oct: H.1.1**"*.
+
+### ⭐ THE FUNDING FIGURE — it is **$1 MILLION**, and finder 05's confounder warning is confirmed
+> *"York Region Paramedic Services has submitted a funding proposal to Ontario Health for **$1
+> million** to fund expansion of services on the Island. If approved, this funding would cover
+> expansion of services, including the purchase of an ambulance, staffing for on-Island coverage, ice
+> water rescue equipment, satellite technology, training, Indigenous cultural supports and medical
+> supplies. **If the application is unsuccessful, municipal property taxes will not be affected, while
+> current services will remain status quo** under existing Community Paramedicine Program funding."*
+
+**The $60,181,585 land-ambulance total and the $2,779,840 Dedicated Offload Nurses figure are a
+DIFFERENT envelope. Confirmed: this proposal is $1M. Never conflate them.**
+
+### ⭐ THE OUTCOME — still not decided, and I can now say so from a Region source with a date
+> *"**As of September 19, 2025, there has been no official response to the Region's funding proposal
+> to Ontario Health.** While the Region awaits a decision, the program will be sustained through
+> existing provincial funding allocated to York Region's Community Paramedicine Programs."*
+
+And **no later Council item exists**: the Subject Index covering **Nov. 17 2022 → Jun. 25 2026** lists
+this memo and nothing else on the subject. **So through 2026-06-25 there is no published outcome.**
+Write it as *"proposed September 2025; no decision published as of the Council record to June 2026"* —
+not as "pending" (unbounded) and not as "delivered".
+
+### ⭐ THE COMMUNITY PARAMEDICINE PROGRAM'S OWN SERVICE PROSE — Appendix A, quoted in full
+*"York Region Paramedic Services operates the following Community Paramedic initiatives:"*
+- **CP@Clinic / Paramedic Referral Program (PRP)** — *"an evidence-based collaborative program where
+  Community Paramedics provide programs in seniors' housing buildings and in clients' homes"*
+- **Emergency and Transitional Housing Program** — *"regular clinic hours at emergency housing
+  (homeless shelter) locations and/or homeless drop-in centers across York Region where paramedics
+  provide clients with primary health assessments, health coaching and education, **health care system
+  navigation**, influenza vaccination and human service referrals"*
+- **Community Paramedicine for Long-Term Care** — *"Supports people who are currently on the long-term
+  care waitlist, as well as individuals who are **eligible or soon to be eligible for placement on the
+  long-term care waitlist**, to remain safe and stable in their own homes"*
+- **Community Paramedicine for Long-Term Care Plus** — *"Extends community paramedicine services into
+  long-term care homes… 24/7 diagnostic services, such as point-of-care bloodwork, urinalysis, and
+  ultrasound"*
+- **Community Paramedicine Program for Georgina Island First Nations** — *"Provides community-based
+  clinic to support Georgina Island residents managing chronic health [conditions]… clients can access
+  primary health assessments, health coaching and education and health care system navigation"*
+
+⚠ **HONEST SCOPE READING — this is service prose, not an eligibility gate, and there is no age or
+disability test published for any stream.** Two of the five streams are seniors-shaped
+(CP@Clinic in seniors' housing; both LTC streams). **The two that are age-neutral and in-population
+are the Emergency and Transitional Housing stream and the Georgina Island stream.** Do not ship this
+as a disability program on the LTC streams' strength.
+
+### Funding status — a dated distinction that matters
+> *"These programs are currently supported through **time-limited funding agreements, except for the
+> Community Paramedicine for Long-Term Care program which the Province made permanent in August 2025**."*
+
+### The Georgina Island clinic, with real operating numbers
+- Launched **June 2025**; *"The clinic currently operates **one day a week for eight hours**"*;
+  *"there have been **22 service visits supporting 14 unique clients**"* (to Sept 2025).
+  *"The team intends to offer home healthcare visits in the future."*
+- Cost: **$50,000 for June–December 2025**; **~$168,000 estimated annual** (staffing, ambulance,
+  supplies), *"managed within the Council-approved 2025 budget"*.
+- **⚠ FERRY HOURS — A CORRECTION TO THE MEDIA RELEASE.** This memo says *"The ferry is operational
+  daily between **6:00 a.m. and 11:30 p.m.**"*; the Oct 29 2025 media release (orchestrator §B9) says
+  6:30 a.m. **Prefer the council memo.** *"In winter, the ferry often cannot operate due to ice buildup
+  on Lake Simcoe… During winter months, travel is limited to airboats and vehicles, depending on ice
+  conditions."*
+- **The on-Island health baseline, quoted — this is the fact that makes any York answer wrong if it is
+  flattened:** *"The Georgina Island Health Centre runs **clinics only on Thursdays** staffed by a
+  nurse practitioner and three nurses due to low federal and provincial funding. The Health Centre is
+  working to recruit a new doctor to expand clinic hours after the previous physician left."*
+  Paramedic mobile clinics run **Mondays**. *"There are no grocery stores, gas stations or public
+  transit on the Island."*
+- **Emergency reality, quoted:** *"patients are transported off the Island by ambulance and ferry, a
+  process that can take **over an hour during the day** when the ferry is operational and **several
+  hours overnight**. … **The absence of a helipad** further limits emergency access."*
+  *"Between 2022 and August 2025, there were **179 emergency calls** on the Island."*
+- **Standing money:** *"ongoing **annual funding of $16,320** provided to York Region Paramedic
+  Services through the **Land Ambulance Service Grant** to support emergency response on Georgina
+  Island"*, plus a decommissioned ambulance donated in September 2014 to the Nation's *"volunteer
+  Emergency First Response Team"*.
+- **Contact:** Chris Spearen, Chief, Paramedic Services, **1-877-464-9675 ext. 74709**.
+
+### ⭐ NEW ENTITY off the same memo — the **Bridging Gaps** program
+> *"Since 2023, York Region's Community Safety and Well-being Plan has funded the **community led
+> Bridging Gaps program delivered through Georgina Island's Biindigen Wellness Centre**. Funds are
+> leveraged through the **Building Safer Communities Fund**. … The Bridging Gaps program, **a
+> culturally grounded and trauma-informed wellness initiative integrating traditional healing
+> practices with Western approaches**, continues to expand… Between April and July 2025, **over 75
+> individuals on Georgina Island have been engaged.**"*
+⚠ *"Discussions about ongoing funding for this and other Community Safety and Well-being initiatives
+are underway"* — i.e. not secured. This gives the orchestrator's §B9 Biindigen block the named,
+funded program it was missing, and moves Biindigen from bare-health-framing toward a nameable service.
+Disposition: NEEDS-VERIFICATION (no published disability eligibility prose), but a real named program.
+
+### ⚠ VERIFIED ABSENCE — York Region publishes NO public page for Community Paramedicine at all
+**METHOD:** the complete 3,292-URL sitemap (lastmod today). The `/health/paramedic-services/` tree has
+exactly five children — ambulance record release, CPR and AEDs, personal medical information kits,
+request paramedics for your event, when to call 911. **No community-paramedicine page exists**, and no
+URL anywhere on york.ca contains "community paramedic". **A family cannot find this program on the
+Region's website.** The only public description is Appendix A of a council memo. → the program's
+eligibility, referral route and phone number are **PHONE**.

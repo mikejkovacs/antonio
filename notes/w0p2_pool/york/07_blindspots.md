@@ -627,3 +627,281 @@ near you."
   disability."*
 
 ---
+
+## PART B — THE DSO CENTRAL EAST AGENCY LIST: **VERIFIED ABSENCE. There is no such list.**
+
+- **Method named** (not a fetch-only miss — three independent paths, all loaded):
+  1. `https://www.dsontario.ca/` — **LOADED-OK**; full anchor graph extracted. `sitemap.xml`,
+     `sitemap_index.xml`, `wp-sitemap.xml` — **all 404**.
+  2. `https://www.dsontario.ca/agencies/dso-central-east` — **LOADED-OK**. The page for York's own
+     DSO carries **catchment, offices, phone and compliance status — and no agency list of any kind.**
+  3. `https://www.dsontario.ca/resources/community-resources` — **LOADED-OK**. This is the closest
+     thing DSO publishes to a directory, and **it is a list of ~13 PROVINCIAL organisations, not a
+     regional agency list**: 211 Ontario · Autism Ontario · Community Living Ontario ·
+     **ConnectABILITY** · Health811 · **IF Library** · Karis Disability Services ·
+     **MyCommunityHub** · Ontario Caregiver Organization · ODSP · March of Dimes Strategic
+     Employment Solutions · Microboards Ontario.
+  4. `https://www.dsontario.ca/find-your-area-dso` — **LOADED-OK**, *"Revised June 17, 2026"*. It
+     lists the nine DSO regions and the counties each covers. **It is a geography index, not an
+     agency index.**
+- **The honest statement:** **DSO Ontario publishes no per-region service-provider directory.**
+  Finder 04 reached the same conclusion by a different route and recorded it at
+  `04_provlocal_extract.md:418` — *"high that no agency list is published"*. **Two finders,
+  independent methods, same answer. Treat the cell as closed.**
+- ⚠ **DSO's own answer to "who provides what" is to send families to ConnectABILITY and
+  MyCommunityHub** — which is why Axis 3's real yield is the MyCommunityHub API above, not a list.
+
+### What the DSO CER page DID yield — catchment and contacts we do not carry at this precision
+- **Catchment, quoted verbatim:** *"DSO Central East Region — **We serve Port Severn · York ·
+  Kawartha Lakes · Simcoe · Peterborough · Northumberland · Haliburton · Durham**"*.
+  ⭐ **Eight areas across four W0P2 sweep areas (York AND Simcoe).** Confirmed a second time on
+  `/find-your-area-dso`.
+- **Office:** *"Main Office — 240 Edward St., Unit 3, Aurora, ON L4G 3S9"*.
+  ⭐ **This is the THIRD major York body at 240 Edward Street, Aurora** — with YSSN (orchestrator
+  B3/B5) and CHATS (Suite 1, Axis 2 above). One building holds York's DSO, its Passport agency, its
+  Streamlined Access intake and its Meals on Wheels operator.
+- **Contacts:** **Phone 1-855-277-2121 · 905-953-0796 · Fax 905-952-2077 · TTY 905-898-1609 ·
+  `dsocentraleast@yssn.ca`** · Mon–Fri 8:30am–4:30pm.
+  ⚠ **The TTY number is not in the inventory** and TTY is a real accessibility fact for our population.
+- **Governance, quoted:** *"DSO CER is funded by the Ministry of Children, Community and Social
+  Services, and is administered by **Your Support Services Network**."* Mission: *"Communicate.
+  Connect. Collaborate."*
+- **⭐ Currency evidence of an unusual and useful kind, quoted:** *"MCCSS conducts compliance
+  inspections of all ministry-funded Developmental Services Ontario agencies under [SIPDDA]. **DSO
+  CER was found to be in compliance with Ontario Regulation 299/10 of SIPDDA (Quality Assurance
+  Measures)** and/or policy directives…"* with a linked compliance letter. Page *"Revised May 28,
+  2025"*; site footer "©2026 dsontario.ca".
+- **Disposition: DEPTH** on `loc_dso_central_east` (TTY, fax, the eight-area catchment in DSO's own
+  words, the compliance status, the shared Aurora address).
+
+### Two uncarried provincial directories the DSO itself names — flagged to the census, not York rows
+- **ConnectABILITY** — *"Helps you find **fee-for-service resources** in your community.
+  connectability.ca"*. **The DSO's own named answer to the fee-for-service question**, and the axis
+  a prior area measured at zero. ⚠ URL not loaded by me. → NEEDS-VERIFICATION.
+- **IF Library** — *"The **Individualized Funding Library** is a website to help you learn how to
+  find and use your Individualized Funding. https://iflibrary.ca/"*. Directly on the
+  Passport/SSAH spend axis. ⚠ Not loaded by me. → NEEDS-VERIFICATION.
+
+⚠ **Cross-area flag, not mine to act on:** dsontario.ca's front page carries a live banner
+*"Important **DSO Toronto Service Interruption Notice**"* linking to `/agencies/dso-toronto`. **The
+Toronto dossier should check this.** I did not load it.
+
+---
+
+# AXIS 4 — `residential_care_subsidy` FROM THE OPERATOR SIDE
+
+## First: independent rediscovery, recorded rather than deduplicated
+My task framed this cell as open (*"providers visible, the subsidy instrument isn't"*). **It is not
+open.** Finder 03's housing sub-pass found **"Housing with Supports" (formerly domiciliary
+hostels)** on `york.ca/support/housing/housing-supports` with 24 named homes, and **finder 05
+independently established the same programme with 22 homes, all northern.** **My operator-side pass
+agrees with both**, by a fourth route (the funder's own service directory) and a fifth (the Region's
+governing Standards of Care PDF). **Four independent confirmations. The cell is FILLED, and the
+northern geographic skew is real.** ⚠ The **24 vs 22** home-count difference between finders 03 and
+05 is a live discrepancy neither of them can settle from my evidence — the Region's page is the
+authority and it should be re-counted once.
+
+**So I scoped to what was genuinely open: (a) what the OPERATORS say about who pays, and (b) the
+per-diem rate, which finder 03 recorded as NOT ESTABLISHED (`03_cmsm_hunt.md:109`).**
+
+---
+
+## ⭐⭐ THE OPERATOR-SIDE FIND: **Community Homes for Opportunity (CHO)** — a second, contradicting intake route
+
+**York Region's own page says the route is "contact the home you are interested in." Four separate
+operator records in the funder's directory say something different: apply to CHO first.** A
+caregiver following the Region's instruction alone will be sent back out.
+
+- **What it is, quoted:** *"Community Homes for Opportunity (CHO) provides tenants with **recovery
+  oriented supportive housing that can offer up to 24/7 supports services** to maintain housing
+  stability. CHO is based on a recovery model which focuses on a holistic, person-centred approach
+  to mental health care."*
+- **Who runs it:** **Canadian Mental Health Association York Region & South Simcoe** (CMHA YR-SS).
+- **⭐ INTAKE STATUS, quoted, and it is the single most perishable fact here:**
+  > **"We ARE accepting referrals at this time."**
+- **Catchment:** York Region and South Simcoe (the branch's own name). ⚠ The CHO page itself states
+  only *"be a resident of Ontario"* — the geographic gate comes from the branch, not the page.
+- **⭐ DISABILITY HOOK — the full published eligibility, quoted verbatim:**
+  > *"**Who is This Program Intended For?** Those **16 years of age or above who are experiencing
+  > serious mental illness and who may require daily care**. Be a recipient of OHIP at the time of
+  > application and be a resident of Ontario · Have the ability to manage self-care and activities
+  > of daily living **with some supervision** · Be willing to live in a **congregate residential
+  > setting including shared bedrooms** · Provide **medical documentation that includes diagnostic
+  > information** · **Ambulate independently; homes are not fully accessible and cannot support
+  > wheelchairs. Use of walkers will be assessed on a case-by-case basis** · Understand that
+  > **medication compliance will be requested by Home Operators**. Individuals with diabetes need to
+  > be able to monitor their own blood sugar levels and/or administer self-injections of insulin ·
+  > Be able to understand the rights of others, to integrate into the community within the home, and
+  > not pose a threat to themselves or others · **Disclose history of and potential for physical
+  > aggression or violence**; will be assessed on a case-by-case basis · **Have a qualifying source
+  > of income and be able to provide proof**"*
+  ⚠ **"Homes are not fully accessible and cannot support wheelchairs" is a hard exclusion** that
+  appears nowhere on York Region's Housing with Supports page. A family placing a wheelchair user is
+  being pointed at housing that cannot take them. **This is the most useful single sentence on the
+  axis.**
+- **⚠ The two-stage acceptance, quoted:** *"If a person is found eligible after an assessment with
+  CMHA YR-SS, **the CHO Home Operator will make the final determination of the Client's suitability
+  and acceptance into the home.**"* — eligibility and admission are separate decisions by separate
+  bodies. Being found eligible is not being housed.
+- **Ages:** **16+** (lower than the Region's 18+ gate for Housing with Supports — **the two
+  instruments do not align, and a 16- or 17-year-old is inside CHO and outside the Region's
+  subsidy**).
+- **What it offers, quoted:** *"One-on-one support from a CHO housing support worker to achieve and
+  maintain housing stability · An opportunity to improve and/or stabilize an individual's physical
+  and mental health · A chance to foster independence and learn new skills · An ability to
+  participate and integrate into community services and activities."*
+- **How to apply:** **CHO Referral Form** on the page, or **905-686-0159**, or
+  `choadministrator@cmha-yr.on.ca`. Corroborated verbatim in **four independent operator records**:
+  *"Application submitted with Community Homes for Opportunity (CHO) either calling **905-686-0159**
+  or complete Intake Assessment at cmha-yr.on.ca/get-support/community-homes-for-opportunity-16"*.
+- **URLs:** `https://cmha-yr.on.ca/get-support/community-homes-for-opportunity-16` — **LOADED-OK**.
+- **Contact (CMHA YR-SS, from the same page):** **905-841-3977** · toll-free **1-866-345-0183** ·
+  **Central Intake 1-866-345-0183 ext. 3321** · `yorkregion@cmha-yr.on.ca` · donations 289-879-2450.
+  Crisis boundary quoted: *"If you are in a crisis, please call the Community Crisis Response
+  Service at **1-855-310-COPE (2673)**, Suicide Crisis Helpline at **9-8-8** or call 9-1-1."*
+- **Currency evidence:** the *"We ARE accepting referrals at this time"* status statement; a live
+  referral form; a *"Mental Health in Motion 2026"* event in the site nav.
+- **Confidence: HIGH.** Six tests met — the programme is named independently by four operator
+  records in Ontario Health atHome's directory *and* by CMHA's own page.
+- **New?** **`Community Homes for Opportunity` returns ZERO hits across all of `data/`.** And
+  **CMHA York Region & South Simcoe is not carried** — `data/local_resources.csv` holds
+  `loc_cmha_halton` but no York branch. (This confirms orchestrator B5's lead and works it up to
+  the six-test bar, which B5 explicitly asked for.)
+- **Proposed disposition: SHIP** — CHO as a `residential_care_subsidy` / supportive-housing intake
+  route for York, and **CMHA York Region & South Simcoe as a new `service_provider` /
+  `intake_routing` row.**
+
+---
+
+## THE OPERATORS THEMSELVES — read from the funder's directory, with their own eligibility and fee prose
+
+**Method:** `centralhealthline.ca` taxonomy → *Residential Care* (`listCategories.aspx?id=10054`) →
+**"Housing and Residential Care for People with Mental Illness" (`listServices.aspx?id=10664`)**
+filtered `&region=YorkRegion` — **LOADED-OK, 26 records** (16 York, 10 out-of-area false positives).
+
+### ⚠ FOUR OPERATORS IN THE FUNDER'S DIRECTORY ARE **NOT** ON YORK REGION'S PUBLISHED HOME LIST
+Cross-checked name-by-name against the 24 homes finder 03 transcribed from york.ca:
+
+| Operator | Eligibility, quoted verbatim | Fees, quoted | Area served | Record updated |
+|---|---|---|---|---|
+| **Brown's Residential Home** ⚠ NOT ON YORK'S LIST | *"Adults 18 years and older * **Must be a female with a mental illness**"* — *"Home for women with mental health issues * meals, snacks, laundry service, assistance with appointments and social activities are all provided"* | *"Please call for fee information"* | *"Newmarket and surrounding area"* | **2026-02-18** |
+| **Gordon's Residential Home** ⚠ NOT ON YORK'S LIST | *"**Women aged 18 and older living with a mental health condition**"* — *"Supportive assisted living home for women providing a safe structured environment"* | *"call 905-686-0159 for more info"* (i.e. **the CHO line is the fee line**) | ***"Holland Landing"*** (East Gwillimbury) | **2026-02-26** |
+| **Jay-Kare Lodge** ⚠ NOT ON YORK'S LIST | *"**Persons discharged from provincial psychiatric hospitals and those with developmental challenges**"* | *"Call for further details"* | ***"York Region and area"*** | **2026-02-06** |
+| **Palmer Home Community Support Housing** ⚠ NOT ON YORK'S LIST — and a different instrument | *"**Young adults 17-21 years old that have a dual diagnosis of a developmental disability and emotional/behavioral problems**"* | **"DSO eligible"** | *"Richmond Hill and area"*; **6 homes** — Richmond Hill, Markham, Tottenham, Mono, Orangeville, Wasaga Beach | **2026-03-30** |
+
+**Palmer Home is the most interesting of the four**: it is a **DSO-funded** dual-diagnosis group home
+for **17–21-year-olds**, i.e. it sits exactly on the youth-to-adult transition cliff, and its fee
+line is **"DSO eligible"** — a *different funding instrument* from the Region's Housing with
+Supports. Its record publishes an unusually complete care matrix: *"There are 6 homes, each with a
+maximum capacity of 8 people"*; supports **Mental/Emotional Disturbance Y · Cognitively Impaired Y ·
+Acquired Brain Injury Y**; **Paraplegic N · Quadriplegic N**; **Bathing / Dressing / Toileting /
+Feeding Assistance all Y**; *"Medication Monitoring — **Yes, there is an in house Psychiatrist**"*;
+*"All houses have 24-hour support and supervision"*; *"Average Waiting Period: Depends on bed
+availability"*.
+
+### What the homes ALREADY on York's list say about who pays — the answer to my axis question
+- **Halsey Lodge Adult Care Facility** (Georgina) — *"Adult Care Facility for people **ages 18 years
+  and over with mental health problems** * accommodation also provided for anyone who needs
+  assistance with day-to-day living skills **on a private pay basis** * provides **short-term stay
+  or long-term stay** as required"*. Eligibility: *"**Psychiatric diagnosis and requires assistance
+  with daily living activities**"*. **Fees: *"Call for further details. Subsidies may be available
+  to eligible individuals"*.** Area: *"Georgina and area"*. Updated **2025-10-09**.
+  ⭐ Confirms finder 03's note that Halsey Lodge offers **short-term respite** — from a second source.
+- **Heritage Lodge** (Newmarket) — *"**Home for special care and domiciliary home** for people 18
+  and over with mental health problems"*. Eligibility: *"**Must have mental/physical illness and
+  require assistance for daily living activities**"*. **Fees: *"Call for fee information. **Fee
+  Reduction: Depends on income — call to enquire**"*.** Updated **2026-06-10**.
+  ⚠ *"Home for special care"* is a **third, distinct provincial instrument** (Homes for Special Care
+  Act) sitting alongside domiciliary hostel/Housing with Supports. Flagged, not resolved.
+
+**⇒ THE OPERATOR-SIDE ANSWER TO "WHO PAYS", STATED PLAINLY:** every one of these homes runs a **dual
+model — a subsidised bed and a private-pay bed in the same house.** The phrase *"accommodation also
+provided for anyone who needs assistance with day-to-day living skills **on a private pay basis**"*
+recurs verbatim across Halsey, Heritage, Brown's and Jay-Kare. **No operator publishes a price.**
+Every fee line is *"call"*. This is a category where **no price exists in public anywhere**, and an
+answer should say so rather than imply a family can find out online.
+
+### Also surfaced in the same enumeration, and not in the inventory
+- **YSSN — Streamlined Access — Short-Term Crisis Bed Program, Aurora** (`id=218934`) and
+  **Short-Term Crisis Beds, Newmarket** (`id=207506`) — **two separate records**. The orchestrator
+  (B3) listed "Crisis Beds" as a YSSN stream we do not name; **these are the actual service records
+  behind it.** ⚠ Their eligibility prose was **not extracted** by me. → NEEDS-VERIFICATION.
+- **CMHA York Region Branch — Support Within Housing, Aurora** (`id=195539`) — a second CMHA York
+  housing programme, distinct from CHO. ⚠ Prose not extracted. → NEEDS-VERIFICATION.
+- **LOFT Community Services — York Region And South Simcoe Supportive Housing — Residential Program
+  — Crosslinks** (`id=199829`) — ⭐ **an independent third confirmation of orchestrator B4's finding
+  that LOFT serves York**, and it names the York programme (**Crosslinks**), which B4 did not.
+  → DEPTH on `loc_loft_community_services`.
+
+---
+
+## ⭐ THE GOVERNING DOCUMENT NOBODY HAD: "YORK REGION STANDARDS OF CARE FOR HOUSING WITH SUPPORTS"
+
+**51 pages, December 2021.** `https://york.ca/media/107186/download?attachment=` — **HTTP 200,
+`application/pdf`, 1,062,886 bytes.** Method: `curl` with a browser UA to disk, extracted locally
+with `pypdf` (the brief's big-PDF recipe). **Finder 03 read the *Lodging Bylaw* (107191); this is a
+different document (107186) and it carries the money rules the bylaw does not.**
+
+### ⭐ The eligibility test, in the Region's OWN governing language — **stricter than the web page**
+> *"Applicants must meet the following eligibility criteria, as determined by the Region: • Be at
+> least 18 years of age • Require supervision in activities of daily living • Not be eligible for
+> long-term care • **Not have assets valued at greater than TEN THOUSAND DOLLARS ($10,000.00)** or
+> exceed allowable asset limits under the Ontario Works Act or the Ontario Disability Support
+> Program Act for Ontario Works and Ontario Disability Support Program recipients • **Not have an
+> income that is greater than the amount determined in accordance with the following formula:
+> Per Diem Rate x Number of Days in Month + Personal Allowance = Resident Monthly Income Limit**"*
+> … *"They also must either: • **Have a physical, and/or developmental disability, and/or mental
+> health diagnosis, documented by a medical doctor using the Medical Report (Appendix B-10)** or a
+> form otherwise acceptable to the Region • Be a frail and/or elderly person"*
+
+**⭐ THE $10,000 ASSET LIMIT AND THE INCOME FORMULA APPEAR NOWHERE ON york.ca's PUBLIC PAGE.**
+Finder 03's transcription of the public page has the 18+/supervision/not-LTC/"require financial
+help*" test with the footnote *"This will be assessed by York Region staff"* — **this document is
+what that footnote actually means.** A family with $10,001 in savings is ineligible, and nothing
+public says so.
+Note also the medical-documentation requirement is **a named form, Appendix B-10**, and the
+disability limb is *"documented by a medical doctor"* — a harder gate than the web page's wording.
+
+### Operational rules a caregiver can use
+- **Intake is operator-first and time-boxed, quoted:** *"All completed Intake Assessment Forms,
+  signed by the Operator and the Applicant, will be provided to the Region, **within forty-eight
+  (48) hours**. The Region will determine eligibility for funding."* ⏰ A 48-hour operator obligation.
+- **Operators keep a veto, quoted:** *"Operators may determine whether an individual, **deemed by
+  the Region as eligible** for the Housing with Supports Program, is a **suitable Resident** for
+  their facility, in part based on level of care required."* — **the same two-stage structure as
+  CHO. Eligible ≠ admitted, in both instruments.**
+- **Move-in protections, quoted:** *"Every Resident will have a **Tenancy Agreement**"*; orientation
+  *"within **seventy-two (72) hours** of moving into the Home"*, including *"Reviewing and signing
+  the **Resident's Bill of Rights**, attached as Appendix B-8"* and the House Rules and complaints
+  procedure.
+- **⭐ The Personal Allowance Agreement (Appendix B-1) — quoted, and it is client-protective:**
+  > *"I agree to have my monthly Personal Allowance (PA) paid in trust directly to the operator of
+  > my home. **I understand that this is my money, and it is still available to me, in whole or in
+  > part, at any time, at my request.** … I understand and recognize that **I am not required to
+  > enter into this agreement.** I am entering into this agreement voluntarily. I also understand
+  > that **I can cancel or revoke this agreement at any time with 30 days written notice** to the
+  > operator. **I am not entering into this agreement as a result of any undue influence, or any
+  > duress** … I understand that I have the right to obtain legal counsel before signing."*
+  *(Appendix revised December 2018.)* **A resident cannot be required to sign this, and can revoke
+  it on 30 days' notice — exactly the kind of right a family would never otherwise learn.**
+- **What the Region pays operators for, quoted:** *"Review, approve and issue payments to Housing
+  with Supports Operators for **Per Diem, Quality of Life, Personal Allowance and Sundry
+  Billings**"* — four separate payment streams, matching the 10-Year Plan language finder 03 quoted.
+- Dietary: *"Operators will work with Residents to develop dietary plans … including … **applying
+  for special diet allowances**"* — a link to the OW/ODSP Special Diet Allowance we already carry.
+- In-house equipment: *"items over **$200** must be pre-approved by the Region"*.
+
+### ⛔ VERIFIED ABSENCE — the per-diem dollar rate is genuinely unpublished
+- **Method named:** I read the **51-page governing Standards of Care document in full text** (the
+  document that defines the rate's role) plus one targeted web search. **The document uses "Per Diem
+  Rate" as a variable in a formula and never states its value.** A regex for every dollar figure in
+  all 51 pages returns exactly **three**: the **$10,000 asset limit** and two instances of the
+  **$200 equipment pre-approval threshold**. **There is no per-diem figure and no Personal Allowance
+  figure in the Region's own standards document.**
+- Combined with finder 03's independent negative (budget documents, annual reports, targeted
+  searches — `03_cmsm_hunt.md:109`), **this is now a two-source, two-method verified absence.**
+  **The per-diem rate and the Personal Allowance amount are not public. Stop looking; phone.**
+- ⚠ **Note the document is dated December 2021** with an appendix revised December 2018. It is the
+  current linked standards document but it is **not recent**, and any rate would have moved since.
+
+---
