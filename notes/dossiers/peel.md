@@ -151,6 +151,47 @@ corrected single source in the pool.**
 8. **All three cities are effectively English-only** — no municipal French-language route to any
    disability service; `caledon.ca/fr/` 403s and zero French slugs appear in its 365-URL sitemap.
 
+## 3b. The coverage grid — all 28 cells dispositioned
+
+| cell | disposition | evidence |
+|---|---|---|
+| `discretionary_health_benefits` | PRESENT (carried, corrected) | ODSP-only, four-item form menu; **Peel publishes no item-level dollar caps**, unlike Toronto |
+| `housing_stability_fund` | PRESENT (carried, **renamed**) | now "Keep housing and avoid eviction"; the screening-tool route is dead |
+| `property_tax_relief_disability` | PRESENT — **but DEVOLVED to 3 municipalities** | Caledon $1,050 · Brampton $590 · Mississauga unpublished |
+| `cohb_local_admin` | PRESENT | finder 03 |
+| `residential_care_subsidy` | **PRESENT (thin)** — settled this run | Oliver House; "domiciliary" → 2 by-laws, "residential care" → 0 site-wide |
+| `rgi_housing_registry` | PRESENT (carried) | **five** subsidy types incl. portable subsidies |
+| `home_accessibility_repair` | **NOT FINDABLE** → PHONE | Peel Renovates, four legs |
+| `snow_or_yard_assistance` | PRESENT ×3, **absent at the Region** | three municipal programmes, three different disability tests |
+| `specialized_transit` | PRESENT (carried) | TransHelp + Taxi Voucher Program (new) |
+| `support_person_transit_card` | **ABSENCE of a card; entitlement PRESENT on all 3 systems** | the area's one open cell, settled both ways |
+| `low_income_transit_fare` | PRESENT (carried, corrected) | ATP expanded to Caledon + single fares 2026-04-01 |
+| `recreation_fee_subsidy` | PRESENT ×2, **verified absence in Caledon** | ActiveAssist Mississauga + Brampton |
+| `adapted_inclusive_recreation` | PRESENT ×3 | 7 Mississauga programmes · Brampton 2:1 · Caledon adapted/integrated |
+| `camp_subsidy` | **ABSENCE at the Region**; municipal via ActiveAssist | "camp subsidy" → 0 site-wide |
+| `public_health_dental` | PRESENT (children); **ABSENCE for adults 18–64** | opposite of Toronto's CDCP position |
+| `homemaking_support` | **ABSENCE at the Region**; bathing programme partially covers | $10.56/hour at Sheridan Villa |
+| `accessible_parking_municipal` | **ABSENCE (administered centrally)** in Caledon; Brampton has privileges only | ServiceOntario issues |
+| `dso_office` | PRESENT (carried) + address | DSOCWR |
+| `passport_agency` | PRESENT (carried) + Peel office, age-5 respite gate | CWSDS |
+| `childrens_treatment_centre` | PRESENT (carried) | ErinoakKids |
+| `oh_athome_branch` | PRESENT — **but TWO regions, not one** | Mississauga Halton **and** Central West; three sources |
+| `smartstart_or_child_access` | PRESENT | ErinoakKids SmartStart Hub (Peel/Halton/Dufferin) |
+| `community_info_211` | PRESENT — **and it is a family of four directories, not "211"** | extend `loc_findhelp_211_central`; `snipeel.ca` is the disability one |
+| `cmsm_social_services_office` | PRESENT | Service Peel counters, addresses and hours published |
+| `community_legal_clinic` | PRESENT (carried) — **catchment CONFIRMED complete**, Caledon included | finder 04 C6 |
+| `developmental_services_agency` | PRESENT (carried) + large uncarried layer | see §6 |
+| `respite_provider` | **PRESENT — inverts Toronto's verified absence** | registry + 25 directory records + 9 municipal beds |
+| `family_hub` | **PRESENT, named differently** | "family hub" → 0 site-wide; the service is EarlyON |
+
+**26 of 28 are settled either way. One (`home_accessibility_repair`) is a phone question rather than a
+disposition, and one (`property_tax_relief_disability`) is settled but needs three rows where we have one.**
+
+⚠ **Two cells in one area — `residential_care_subsidy` and `family_hub` — looked empty only because
+Peel uses different vocabulary from other service managers.** That is a wave-wide warning:
+**a grid cell named after another area's terminology will read as an absence. Search the function,
+not the label.**
+
 ---
 
 ## 4. ★ The best structural facts the sweep produced
