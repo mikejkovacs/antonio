@@ -1,6 +1,6 @@
 # Peel — Finder 02 (211 / community index) — STRUCTURED EXTRACT
 
-**Modality:** 02 — 211 / community-information index (`211central.ca`, Findhelp Information Services; plus `hipinfo.ca` and `mississaugahaltonhealthline.ca` cross-index checks).
+**Modality:** 02 — 211 / community-information index. Surfaces used: **`peel.cioc.ca`** (Peel Community Services Directory — the broad index, OpenCIOC, operated by Community Information Partners Peel / CDRCP) · **`snipeel.ca`** (Special Needs Services Directory, same operator) · `211central.ca` (211 Central, Findhelp Information Services) · plus `hipinfo.ca`, `ofifc.org`, `ancfsao.ca` and `mississaugahaltonhealthline.ca` cross-index checks.
 
 **Source files (all four read completely, plus this completer's own new hunting):**
 - `notes/w0p2_pool/peel/02_211index.md` — finder 02's candidate findings (batch 1, 8 candidates, marked IN PROGRESS)
@@ -8,15 +8,16 @@
 - `notes/w0p2_pool/peel/02_211index_verify_A.md` — verifier A, own-website corroboration, 12 organisations
 - `notes/w0p2_pool/peel/02_211index_verify_B.md` — verifier B, Indigenous axis + Francophone axis
 
-**Record count:** (see tally below — regenerated at each revision)
+**RECORD COUNT: 88.** Records 1–36 are finder 02's raw work product, structured. Records 37–88 come from
+the extract completer's own taxonomy-driven enumeration of the OpenCIOC directory family that finder 02
+never found. Method, parameters, the empirical cap measurement and category coverage are in
+`02_211index_hunt.md` under "=== EXTRACT-COMPLETER PASS ===".
+
+**DISPOSITION TALLY:** SHIP 37 · NEEDS-VERIFICATION 25 · OUT-OF-SCOPE 11 · ABSENCE 5 · PHONE 5 · DEPTH 4 ·
+ALREADY-SHIPPED 1. **`NO-ELIGIBILITY-PROSE`: 30 records carry the token, of which 10 are genuine
+verification gaps on real candidate services.** Full breakdown at the END OF FILE.
 
 **"Judged ALREADY_CARRIED against the Peel inventory. No cross-family dedup attempted."**
-
----
-
-## DISPOSITION TALLY
-
-*(regenerated at final revision — see END OF FILE for the authoritative tally)*
 
 ---
 
@@ -1462,19 +1463,32 @@ SOURCE_SECTION: EXTRACT-COMPLETER PASS — SubjID 1827
 
 **RECORD COUNT: 88** (records 1–36 structured from finder 02's raw work product; records 37–88 from the extract-completer's own enumeration).
 
-**DISPOSITION TALLY**
+**DISPOSITION TALLY** (counted mechanically from the `SUGGESTED_DISPOSITION` lines, not by hand)
 | disposition | count |
 |---|---|
-| SHIP | 28 |
-| NEEDS-VERIFICATION | 26 |
-| OUT-OF-SCOPE | 13 |
-| PHONE | 5 |
+| SHIP | 37 |
+| NEEDS-VERIFICATION | 25 |
+| OUT-OF-SCOPE | 11 |
 | ABSENCE | 5 |
-| DEPTH | 5 |
-| CORRECTION (recorded under NEEDS-VERIFICATION dispositions) | 2 |
+| PHONE | 5 |
+| DEPTH | 4 |
 | ALREADY-SHIPPED | 1 |
 | **TOTAL** | **88** |
 
-**`NO-ELIGIBILITY-PROSE` COUNT: 23** — records 11, 16, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 40, 41, 42, 44, 45, 51, 63, 78, 80, 81, 82, 84, 85, 86, 87 carry the token in whole or in part; **23 of them are cases where a real service's eligibility is genuinely unrecovered** (the remainder are absence, administrator or bulk-rejection records where no eligibility prose can exist). **That is the verification queue and it is the most useful number in this file.** The 65 records that DO carry quoted eligibility prose are the ones that can be reasoned over safely.
+By KIND: provider 40 · program 32 · administrator 8 · absence 5 · correction 3.
+Three records are corrections (32, 45, 47) and carry the disposition of the action they imply.
+**Four OUT-OF-SCOPE records are bulk rejections covering roughly 75 further directory records**
+(80: 13 hearing-aid retailers · 81: ~25 private home-care agencies · 82: ~35 seniors residences and LTC
+homes · 84: 2 income-gated programmes). Nothing was dropped for being out of scope; every rejection is
+recorded with a reason.
+
+**`NO-ELIGIBILITY-PROSE` COUNT: 30 records carry the token.** They break down as:
+- **10 are genuine verification gaps on real candidate services** — records **11** (Mary Centre), **17** (four unreached CCS pages), **20** (Akwe:go), **21** (Wasa-Nabin), **29** (MNO Brampton), **30** (CFGT Peel sites), **31** (Centre de services de santé Peel-Halton), **51** (Karis Disability Services), **63** (Ernest C Drury School), **78** (Autism Ontario Peel Chapter). **This is the verification queue.** Each needs one fetch.
+- **6 are OUT-OF-SCOPE records where the absence of a disability gate IS the rejection reason** (16, 22, 23, 24, 25, 26) — there the token is evidence, not a gap.
+- **5 are absence records** (27, 28, 40, 41, 42) — no eligibility prose can exist for a thing that is not there.
+- **9 are administrator, bulk-rejection or scope-boundary records** (44, 45, 80, 81, 82, 84, 85, 86, 87) where eligibility is not the relevant field.
+
+**58 of 88 records carry quoted eligibility prose from the source.** Those are the ones that can be
+reasoned over safely. **Read that ratio, not the raw directory counts, as the measure of this pass.**
 
 **Judged ALREADY_CARRIED against the Peel inventory. No cross-family dedup attempted.**
