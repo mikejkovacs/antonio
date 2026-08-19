@@ -1611,3 +1611,130 @@ session does not assume they were missed: the Caledon **Accessibility Advisory C
 French-language news page (expected to be news-release PDFs, and the francophone axis is settled by
 the full directory enumeration in §18); and the `peel-francais.cioc.ca` Caledon community filter,
 which §18 closed by enumerating the whole directory instead.
+
+---
+
+## 24. ★ THE snipeel.ca ENUMERATION — ALL 16 NODES LISTED, plus the two axes a cross-area alert flagged
+
+**Listing-level enumeration is now COMPLETE: all 16 taxonomy nodes read, every record name and ID
+captured.** What is NOT done is the six-test bar applied record by record — that remains the largest
+named piece of unswept work in this area (dossier §7). The IDs below let a verifier go straight to
+`https://snipeel.ca/record/<ID>`.
+
+### 24a. Two axes flagged by Hamilton's critic as ZERO-coverage — BOTH ARE LIVE IN PEEL, BOTH FOUND
+The cross-area alert was right that no Peel finder had swept either. Both produced real finds with
+quoted eligibility on the first pass.
+
+**(1) EPILEPSY — the agency is `Epilepsy South Central Ontario` (ESCO), and Peel's directory does not
+name it.** `snipeel.ca` returns exactly **one** epilepsy record — **Epilepsy Ontario `CDR1269`**, the
+provincial body. But its own record enumerates the local agency network and lists
+**"Halton Peel Hamilton"** as one agency. Resolved by search: that agency is **Epilepsy South Central
+Ontario**, `epilepsysco.org`, listed by Epilepsy Ontario at
+`epilepsyontario.org/agency/epilepsysco-halton-peel-hamilton/`. It serves *"Mississauga, Brampton,
+Hamilton, Halton, Peel, Waterloo, Wellington, Dufferin"* — approximately **40,000 people with
+epilepsy** — and its programmes are **free**: educational workshops and seizure first aid, the
+**Clinic to Community (C2C)** programme, **HOBSCOTCH** (an 8-week home-based self-management and
+cognitive training course), adult individual support and counselling, child and youth support, and a
+seniors programme. Contact published: Trevor Gordon, **905-450-1900 ext 206**.
+**⚠ Two things worth flagging.** First, **this is the SAME body Hamilton's critic found**, under a
+different name — Hamilton knew it as "Epilepsy South Central Ontario", Peel's directory calls it
+"Halton Peel Hamilton". Under the reuse rule it is **one row extended across areas, not two**, and
+its catchment already spans at least four of our covered areas. Second, **Peel's own special-needs
+directory does not carry it at all** — a 40,000-person population served by an agency the area's
+disability index omits. Also note the Epilepsy Ontario record's *"Eligibility Ages: 0 year(s) and
+under"*, which is plainly a directory data error and a good example of why record fields need reading
+against the description rather than trusted.
+
+**(2) HOME-DELIVERED MEALS — two providers with explicit disability eligibility, neither carried.**
+- **Caledon Meals on Wheels `CWL0724`** — **eligibility quoted: *"Older Adults and adults with
+  disabilities * recovering from a short or long term illness"***. *"Volunteer driven meal delivery
+  service to residents living in the Town of Caledon and Orangeville area… hot meals prepared fresh
+  daily and can be ordered 1 to 5 times a week on a long-term or temporary basis… **hot meals are
+  available in minced form** … special meal options are available for those with dietary needs or
+  restrictions… **weekly grocery essential pack program**"*. Also a **senior's wellness programme,
+  security check, friendly visiting and Lifesaver**. **Fees: Hot Meal $8, Frozen Meal $5–$8; health
+  and wellness programmes FREE.** Delivery Mon/Wed/Fri 11:30 a.m.–1 p.m.; orders or cancellations by
+  9 a.m. Self-referral, agency, hospital discharge or physician. Frozen meals **Caledon only**.
+  **Minced-form meals are a dysphagia accommodation** — a genuine disability service detail, and the
+  kind of thing that decides whether the programme is usable at all.
+- **Langar Seva Meal & Support Services `CDR1679`** — **FREE**, *"Deliver free hot meals to the homes
+  of those who **cannot cook due to complex medical issues**. South Asian (Punjabi) vegetarian hot
+  meals for those who are **very weak and chronically ill** or elderly and unable to cook."* Up to
+  **5 cooked meals once a week**, delivered **every Sunday 10:30–2**. Also **friendly visits** and a
+  **telephone reassurance** line. **Serves Durham, Peel, Toronto, York and parts of Halton.**
+  Languages: English, Hindi, Punjabi, Urdu. Registration by phone or Google Form.
+  **In one of Canada's most South-Asian-dense regions this is a culturally-matched, free, home-delivered
+  meal service, and no modality in this sweep reached it.** ⚠ Scope test needed: *"cannot cook due to
+  complex medical issues"* is a functional-impairment framing, but chronic illness alone is not a hook
+  under our own rules → **NEEDS-VERIFICATION**, not SHIP.
+- Also surfaced on the same query and worth the axis: **Peel Senior Link `MHL0083`**, **Indus
+  Community Services Adult Day Services `MHL0059`**, **Rosa's Centre `CWL0214`**.
+
+### 24b. ★ Peel Cheshire Homes — the attendant-care answer, found on the same pass
+**`CWL0036`** — *"Supportive housing and outreach program for people with physical disabilities.
+**12-unit supportive housing** — helps adults with physical disabilities with **food preparation,
+personal care and other services** which support independent living. **Outreach program** is for
+Brampton residents with physical disabilities **living in their own homes** — personal support workers
+assist with daily living needs such as **bathing, meal preparation, grocery shopping**, and with some
+**light housekeeping** as required."*
+**Hours: residential 24 hours daily; outreach attendant care daily 6 a.m.–midnight. FEES: NONE.**
+**Eligibility quoted:** *"Ages: 16 year(s) and up… Must have valid Ontario Health Card. **Must have
+permanent physical disability. Must clearly direct own services.**"* Waitlist application.
+**This is the strongest single find of the enumeration.** It substantially answers
+`homemaking_support` for Brampton, free, at 16+, and it is exactly the service our landscape has
+nothing for. ⚠ **And it carries BOTH measured trap clauses at once**: *"permanent physical
+disability"* excludes the developmental and mental-health population, and *"must clearly direct own
+services"* excludes anyone who needs substitute decision-making. **A row that says "Peel has free
+attendant care" without those two clauses is the exact failure this project has measured twice.**
+
+### 24c. The remaining node listings — record IDs for the verifier
+**`GHID=82` Developmental Disabilities (48).** Not carried, and notable: **Down Syndrome Association
+of Peel `CDR1318`** (a local diagnosis-specific association — the class of body a SEAC list surfaced
+in Halton) · **Special Olympics Ontario, Brampton `CDR0288`** and **Mississauga `CDR0289`** ·
+**SMILE Canada `CDR1682`** · **Johnson Adult Foster Care Inc. `CDR1548`** (adult foster care — a
+residential model nothing in Layer 1 covers) · **Connect4Life `CDR1325`** · **Community Living
+Ontario Student Links `CDR1674`** · **Neurodevelopmental and Educational Assessment Centre
+`MHL0137`** · **Special Needs Adult Program Services Organization `CDR0283`** (SNAPSO, also found by
+finder 05) · **Fragile X Research Foundation of Canada `CDR0242`** · **The Birch Centre `CDR1800`** ·
+**Trillium Health Partners Kid'z Klinic `MHL0412`** · **Community Living Mississauga Early Childhood
+Education Resource Services `CDR0015`** · **Region of Peel Early Years & Child Care Services
+`CDR0055`**.
+
+**`GHID=87` Physical Disabilities (48).** **Peel Cheshire Homes `CWL0036`** (§24b) · **Nucleus
+Independent Living `MHL0066`** · **AbleLiving Services / Thrive Group, Respite Services–Peel Region
+`BRA2388`** · **Cruisers Sports for the Physically Disabled of Halton-Peel `MHL0156`** · **Ontario
+Track 3 Adaptive Sports `CDR0080`** · **ParaSport Ontario `BRA0904`** · **Spinal Cord Injury Ontario
+`BRA0294`** · **Epilepsy Ontario `CDR1269`** · **JDRF Peel Chapter `CDR1272`** · **Cystic Fibrosis
+Canada Halton-Peel `CWL0014`** · **Arthritis Society Halton East and Peel `CWL0005`** · **Myasthenia
+Gravis Society of Canada `CDR1605`** · **Sunshine Foundation of Canada `MHL0127`** · **Jennifer
+Ashleigh Children's Charity `CDR1469`** · **Wheelchair Accessible Transit Inc. `MHL0040`** and
+**Wheelchair Taxi Ontario `CWL0053`** · **PAL-Reading Services audio transcription `BRA0395`** ·
+**War Amputations of Canada `BRA2551`** · **VIA Rail Seniors and Special Needs `CWL0101`**.
+
+**`GHID=78` Autism/PDD (48).** **Autism Ontario, Peel Chapter `CDR1725`** (a LOCAL chapter, not
+carried) and **Autism Ontario Service Navigation OAP `CDR1724`** · **Shining Through Centre for
+Children With Autism `CDR1437`** · **Sky Autism Foundation `CDR1742`** · **Shining Stars Support
+Services `CDR1544`** · **Geneva Centre for Autism `CDR0141`** · **Camp Kodiak `CDR0108`** ·
+**Oakwood Academy `CDR0252`** · **Monarch House `CDR1579`** · **Hope Autism Services `CDR1644`** ·
+**AlphaBee `CDR0598`** · **Exceptional Minds `CDR1687`** · **New Haven Learning Centre `CDR1708`** ·
+**Streetsville Children's Centre `CDR0043`/`CDR0526`**. ⚠ A large share of this node is
+**fee-for-service clinical practice** — apply the private-business rule case by case.
+
+**`GHID=92` Support Groups (24).** **Ability Online `CDR0961`** · **Association for Bright Children
+of Ontario, Peel Chapter `CDR0090`** · **Tourette Canada `CDR1550`** · **Parkinson Canada Brampton
+Support Group `CWL0105`** · **Wellspring Chinguacousy `CWL0001`** · **Lighthouse for Grieving
+Children `CDR0131`** · **Project 321 Peel `CDR1452`** · **Moyo Health and Community Services
+`BRA0175`** · **Fathers Resources, Peel Region Chapter `CDR0354`** · **Opportunities Mississauga for
+21 Plus `CDR0274`** · **Options Mississauga `CDR0290`**.
+
+**`GHID=258` Learning Disabilities (14).** **Learning Disabilities Association of Peel Region
+`CDR0160`** and its **Psycho-Educational Assessments `CDR1572`** — ⚠ **directly relevant to this
+project's own psychoeducational-assessment wedge** · **Lumenus Community Services `CWL0168`** (a
+Toronto body serving Peel) · **Speech and Stuttering Institute `CDR0082`**.
+
+**`GHID=365` ABA/IBI (20) · `GHID=79` Behavioural Guidance (19) · `GHID=83` Assessments (16) ·
+`GHID=88` Speech & Language (13) · `GHID=376` OAP (3)** — read and listed; **predominantly
+fee-for-service clinical practice**, with the in-scope public bodies already carried or already found
+(ErinoakKids, PIRS, Trillium Peel Behavioural Services, DSO, Kerry's Place, AYSP, ICDSP). Two public
+bodies worth noting: **Region of Peel, Vision Health `CDR1727`** and **William Osler Women's and
+Children's Services `CDR0061`**.
