@@ -94,3 +94,15 @@
     — only `pageNumber` paginates** (measured, York: 42 agencies, all 1,132 programmes enumerated,
     with published support-ratio pricing). Standing source for the fee-for-service axis in every
     area.
+19. **When a register lists ENTITIES and you need COVERAGE, a place-name grep cannot answer the
+    coverage question** (measured, York: O. Reg. 398/93 place-name scan found no York agency;
+    the critic's full 216-item enumeration found THREE designated agencies delivering into York,
+    one with no scoping clause at all). Enumerate the register; never grep it for the area name.
+20. **Compressed memory notes invert cleanly when retrieved without their geography** (measured,
+    York: a finder asserted "York's Passport agency is Catulpa, not YSSN" — the true fact about
+    SIMCOE, misapplied to York, contradicting the carried row). A cross-area fact recalled from
+    memory must be re-scoped against the crosswalk before it is used as a check.
+21. **A universal service is not an absence** (measured, York: two finders recorded Vaughan as
+    having no windrow assistance; Vaughan clears EVERY residential windrow free within ~4 hours —
+    "no program keyed to disability" and "no help available" are different findings, and the
+    second is what the family needs).
