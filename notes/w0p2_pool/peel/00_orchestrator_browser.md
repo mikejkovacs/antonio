@@ -1142,3 +1142,68 @@ prefix. An enumerator should record the prefix with each candidate; it is a prov
 Its nav also exposes six curated resources beyond the directory itself, none yet read: **Peel Autism
 Resources · Special Needs Supports · Special Needs Events Calendar · Kids Pathways Peel · Respite
 Services Peel · Ontario Autism Program-MCCSS.**
+
+---
+
+## 16. CALEDON RECREATION SUPPORT & INCLUSION — the operational layer behind a row we already carry
+
+`prog_caledon_support_inclusion` is one of only ten Peel programmes we hold, and this is a **DEPTH**
+finding, not a new row: the page has been rewritten into a full operational policy and none of it is
+in our row. Read in a browser with every accordion expanded —
+`https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx` — LOADED-OK. (Closes
+finder 01's BROWSER-NEEDED item 3.)
+
+**Who it is for, quoted:** "Some participants may need extra support to take part in recreation
+activities. This may include participants with **physical, developmental, intellectual, visual, or
+hearing disabilities, as well as those who need help with attention, behaviour, or personal care.**"
+A broad, explicitly-enumerated disability hook — notably broader than Brampton's snow-grant
+"permanent physical disability" (§5b), inside the same region.
+
+**The distinction the Town draws, and families will not know to ask about — two different products:**
+- **Adapted activities** — "created specifically for participants with disabilities or diverse
+  needs… smaller, more flexible… **Inclusion Facilitators are present** to support participants
+  throughout the program. Participants can **register directly**; an Inclusion Support Request is
+  **not required**."
+- **Integrated activities** — "allow participants… to join **regular programs**… with added support
+  when needed. Integrated programs are best for participants who are **'group ready'**."
+  The Town publishes its own group-ready test and its own exit clause: "If a participant has
+  difficulty following directions, shows unsafe behaviour, or disrupts the group, staff may decide
+  that the program is not the right fit. In these situations, **the participant may be withdrawn**."
+
+**⚠ What the inclusion staff will NOT do, quoted — the same gap as Mississauga's §4b:**
+> "Our trained inclusion staff assist with general participation needs including verbal reminders,
+> redirection, and basic guidance during activities. **Inclusion staff do not provide medical,
+> therapeutic, or one-to-one behavioural support.** If our inclusion staff are unable to meet your
+> participant's needs, an external support worker will be required."
+And, flatly: **"We do not provide internal support for drop-in or single-day courses. Participants
+who need support for these programs must attend with their own external support worker."**
+
+**⚠ Rationing rules that decide whether a family can actually use this, quoted:**
+> "Requests for support must be submitted **at least two weeks before the program start date** and
+> are based on support and inclusion staff availability. If a participant needs ongoing support,
+> inclusion support may be requested for **one course per season** (i.e., spring, summer, fall,
+> winter), based on staff availability."
+**One supported course per season, two weeks' notice, subject to staffing.** This is precisely the
+"AIS operational layer" the Toronto dossier listed as a candidate layer, and Caledon publishes it.
+
+**Bring your own support worker — free, with a published bar, quoted:**
+> "Participants are welcome to attend programs with their own external support worker **at no cost**…
+> To be eligible, external support workers must be **at least 16 years old**, know the participant
+> well, take part in activities alongside the participant, and support program rules and behaviour
+> expectations. **Personal and medical care must be arranged by the parent or guardian.**"
+(Compare: Mississauga's minimum is **14** (§4b). Three municipalities, three support-worker age
+floors — 14 Mississauga, 16 Caledon, and Brampton staffs it at 2:1 instead.)
+
+**⚠ Deadlines that forfeit a place, quoted:** a **Participant Profile** is required and "**updated
+each season**"; "If the profile is not submitted on time or is incomplete, **entry into activities
+may be delayed or denied** until it is fully completed: For courses (if required), profiles are due
+**at least two weeks** before the program start date; For Seasonal Camps, profiles are due **one
+week** before the first day of camp; **For Summer Camps, participant profiles are due by the start of
+June.**" Also: "Completing the profile **does not guarantee support or a space** in an activity."
+**The June deadline for summer camp is the single most actionable date in the Caledon material** —
+it is months ahead of when a family would think to act, and missing it denies entry.
+
+**Also on the page:** the **Snoezelen Room at the Caledon Centre for Recreation and Wellness (CCRW)**
+— a multi-sensory room, Caledon's counterpart to Mississauga's Snoezelen pool (§4a) and Brampton's
+Paul Palleschi multi-sensory room (§5c). **All three municipalities run a sensory space and we carry
+none of them.**

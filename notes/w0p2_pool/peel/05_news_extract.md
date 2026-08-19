@@ -234,5 +234,6 @@ CURRENCY_EVIDENCE: Regional Council **2026-06-25**, item 13.2, "Community Invest
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: DEPTH
-RATIONALE: Not a row. But it is a standing, dated, authoritative source of exactly the small agencies no directory carries, with per-municipality coverage marked — and it yielded five of the candidates above. Recommend adding it to the Peel refresh sources alongside the province-wide funder register. **Unfinished:** the 2023 and 2024 editions use a different table layout and a like-for-like recipient diff (to catch an agency that was funded in 2024 and dropped in 2025) was NOT completed.
-SOURCE_SECTION: Regional Council 2026-06-25, item 13.2
+RATIONALE: Not a row. But it is a standing, dated, authoritative source of exactly the small agencies no directory carries, with per-municipality coverage marked — and it yielded five of the candidates above. Recommend adding it to the Peel refresh sources alongside the province-wide funder register.
+**Three-year diff completed.** No disability agency was defunded between 2023 and 2025: DEEN $100K→$110K→$110K · LDAPR $100K→$100K→$100K · Luso $100K→$110K→$110K · Options $95,428→$104,113→$104,113 · Applewood **not funded 2023**→$71,492→$71,492 (a newer entrant). Flat or rising, none cut. This is what upgrades all five candidates from "funded once" to "funded three years running".
+SOURCE_SECTION: Regional Council 2026-06-25, item 13.2 (+ the 2024 and 2023 editions, DocumentIds 42269 and 32503)

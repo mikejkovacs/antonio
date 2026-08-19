@@ -107,6 +107,59 @@ Brampton / Caledon council + accessibility plans) write their own files; read th
 
 ---
 
+### Mary Centre — Peel Region: day programs, respite, supported independent living (Brampton)
+- **What it is:** A Catholic-founded developmental-services agency running day programs, respite, supported independent living apartments and group living, with a Peel Region office in Brampton.
+- **Who runs it:** Mary Centre (charity). Also a member of the **Peel Crisis Capacity Network**, which we already carry.
+- **Catchment:** "residential and community connection support services in **Toronto, Peel and York Region**". Apartments in Brampton and Bramalea; a group home in Brampton.
+- **Disability hook:** serves "adults with a developmental disability [who] want social contact, recreation and leisure activities, friendships and involvement with their community". Its Passport note: *"Each person with a developmental disability who has been involved with the local DSO and has been accepted for services is eligible for Passport Program Funding."*
+- **Ages:** *"The people we currently support range in age from late teens onwards."* (It adds that ~70% of those it supports are over 50 — but the stated range starts in the late teens, so it is in scope.)
+- **Cost / value:** *"Some of our services, such as respite, do require an additional fee…will be discussed with you prior to beginning our services."* Passport funding can be applied to it.
+- **How to apply:** support@marycentre.com. **Residential placements are coordinated through Developmental Services Ontario** (DSO Central West for Peel), not directly with the agency.
+- **URLs:** `https://www.marycentre.com/how-we-help/` — LOADED-OK · `https://www.marycentre.com/` — LOADED-OK · `https://pub-peelregion.escribemeetings.com/FileStream.ashx?DocumentId=42211` — LOADED-OK (the Peel report naming it as a CASP-funded agency)
+- **Contact:** Peel Region Office — 1 Bartley Bull Parkway, Suite 18, Brampton L6W 3T7 · **905-866-6300** · support@marycentre.com — from marycentre.com
+- **Currency evidence:** marycentre.com page **last modified 2025-10-16**; named in Peel's 2024 Housing Services Annual Report (tabled 2025-11-13) as a CASP-funded agency.
+- **Confidence:** **high**
+- **Modality + provenance:** the council record — Peel's 2024 Housing Services Annual Report names it as a CASP partner. Not found via any directory.
+- **New?** **NOT in the inventory.**
+
+---
+
+### Community Agency Subsidy Program (CASP) — Region of Peel
+- **What it is:** A Peel-funded **portable rent subsidy** that is issued to you **by your community agency**, not by the Region.
+- **Who runs it:** Region of Peel Housing Services (CMSM), delivered through contracted community agencies.
+- **Catchment:** Peel Region.
+- **Disability hook:** the program is need-based, but Peel's own annual report names its disability partners: *"Kerry's Place and Mary Centre, not-for-profit organizations supporting individuals with autism and developmental disabilities were funded by Peel's Community Agency Subsidy Program (CASP) in 2024."* Eligibility, verbatim from Appendix I: *"Existing client to the community agency and must meet program eligibility guidelines that are similar to those in the HSA."*
+- **Ages:** not stated.
+- **Cost / value:** a portable rent subsidy. 2025 budget **$2,050,000** across **128** subsidies; **260** of the 553 net new portable subsidies issued in 2024 were CASP — more than eight times the COHB count.
+- **How to apply:** **⚑ not to the Region.** You must already be a client of a participating agency; the agency issues it. Explicitly **not** administered through the centralized waiting list.
+- **URLs:** `…FileStream.ashx?DocumentId=42207` (Overview of Peel Housing Subsidies) — LOADED-OK · `…?DocumentId=42208` (Appendix I, Subsidy Administration Subtypes) — LOADED-OK · `…?DocumentId=42211` (2024 Housing Services Annual Report) — LOADED-OK
+- **Contact:** Peel Housing Services 905-453-1300 (Peel's general housing line); no CASP-specific number is published.
+- **Currency evidence:** launched 2023 under Council Resolution **2023-777**; 2025 budget and 2024 volumes reported to Regional Council **2025-11-13**.
+- **Confidence:** **high** on mechanics and volumes; **low** on whether any public page exists (Finder 03's sitemap sweep of peelregion.ca found no CASP entry).
+- **Modality + provenance:** council staff reports.
+- **New?** **NOT in the inventory.** If it genuinely has no public page, that absence is itself the thing worth carrying — a family already working with Kerry's Place or Mary Centre has a $2M rent-subsidy door that nothing on the internet tells them about.
+
+---
+
+## ⚑ CURRENCY NOTE COVERING THE FIVE GRANT-ROSTER CANDIDATES
+
+Applewood, DEEN, LDAPR, Luso and Options were each checked against the Region's **2023, 2024 and
+2025** Community Investment Program allocation appendices. **None was cut**:
+
+| Agency | 2023 | 2024 | 2025 |
+|---|---|---|---|
+| DEEN Support Services | $100,000 | $110,000 | $110,000 |
+| Learning Disabilities Association of Peel Region | $100,000 | $100,000 | $100,000 |
+| Luso Canadian Charitable Society | $100,000 | $110,000 | $110,000 |
+| Options Mississauga | $95,428 | $104,113 | $104,113 |
+| Applewood Centre for Adult Learning | not funded | $71,492 | $71,492 |
+
+Four have been continuously funded since at least 2023; Applewood first appears in 2024. This is
+stronger currency evidence than any of their websites carry — LDAPR's site footer still reads 2023.
+
+---
+
 ## CHANGES, ENDINGS AND CORRECTIONS
 See `00_corrections_05_news.md` — TransHelp's forward path, the Community Investment Program's scale,
-and the Peel Renovates question are recorded there.
+the centralized-waiting-list and COHB figures, the Adult Day Services scope flag, and the Peel
+Renovates question are all recorded there.

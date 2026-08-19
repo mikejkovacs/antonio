@@ -495,3 +495,108 @@ Status: IN PROGRESS — re-saved as the sweep runs.
 - **Confidence:** low — the satellite-clinic fact came from a search snippet and was NOT on the legal clinic's own page that I loaded.
 - **Modality + provenance:** Mississauga Community Legal Services (carried) → search disambiguation (d1).
 - **New?** yes, as an unresolved lead. See BROWSER-NEEDED. If the satellite clinic verifies it is genuinely useful — Malton is a distinct underserved Mississauga community and a walk-in ODSP-appeal clinic there is exactly the kind of fact a caregiver cannot find.
+
+---
+
+### Community Living Mississauga — Child and Youth Programs (five fully-specified programs)  ★ HIGH VALUE
+- **What it is:** Five named, separately-run child/youth programs — inclusion support in licensed child care, two summer programs, a summer job-readiness program, and a weekend respite/social program.
+- **Who runs it:** Community Living Mississauga (carried org; these five programs are not carried).
+- **Catchment:** program-specific and strict — the ECE service requires the child attend "a licensed care facility in **Brampton, Caledon, or Mississauga**"; the other four all require the participant "**reside in Mississauga**".
+- **Disability hook + full specs, verbatim:**
+  1. **Early Childhood Education Resource Services** — "support to facilitate the successful inclusion of **children who have a developmental disability** into licensed community child care programs". Ages infants–preschool. Contact **905-791-7800 or PIRS@peelregion.ca**. ⚠ That contact is **Peel Inclusion Resource Services**, which we already carry — so CLM is a DELIVERY ARM of PIRS. That linkage is not in our data.
+  2. **Summer Teen Activity Program** — ages **13-21**; groups of ~four doing "sports, art, shopping, movies, sight-seeing, special events". Mon–Fri 8:30am–4:30pm. Eligibility: complete intake, be enrolled in school, reside in Mississauga, provide own transportation.
+  3. **Children's Summer Support Program** — ages **4-12**; staff provide "**one-to-one support to a child while they participate in a community based summer camp**". Partners named: **City of Mississauga, University of Toronto at Mississauga Sports Camps, Magnitude Summer Camp**. 8:30am–4:30pm or 9:00am–5:00pm.
+  4. **Weekend Respite Programs** — ages **13-17**. Two components: "Girls/Guys Friday Nights Out: **6:30–9 pm alternating Fridays**" and "Saturday Teen Activity Program: **One Saturday monthly, 10:00 am–4:30 pm at Square One**". Registration in **6-month sessions; priority given to new participants**.
+  5. **Futures Summer Program** — ages **16-21**; two-week sessions combining "job-readiness workshops", volunteering and recreation; pickup/drop-off at Square One. ⚠ Exclusion to carry verbatim: "**Support is offered in a small group setting, individualized support is not provided**."
+- **Cost / value:** NOT published for any of the five. No Passport/SSAH mention. This is the consistent gap.
+- **How to apply:** all five go through a CLM intake process; four of them name one contact — **Manager of Respite and Leisure Services, 905-542-2694 ext. 2246**.
+- **URLs:** https://www.clmiss.ca/child-and-youth-programs/ — LOADED-OK (this one page carries all five) · https://www.clmiss.ca/weekend-respite-programs/ and /community-base-sites/ — LOADED but **CONTENT-EMPTY** (they are accordion anchors, real content lives at /day-supports/#collapse-1-396 and on the child-and-youth page). Recorded as a site-structure trap.
+- **Contact:** 905-542-2694 ext. 2246 · 905-542-0987 · info@clmiss.ca · 6695 Millcreek Drive Unit #1, Mississauga ON L5N 5R8.
+- **Currency evidence:** published current session structures, hours and a named staff extension; the site carries a **/2026_agm_attendees_information/** page dating it to the current year.
+- **Confidence:** high on all five programs' specs; medium on the disability hook for programs 2–5, which state residency/school/transport criteria but do not restate a diagnosis requirement (the agency is a developmental-services agency and intake is agency-gated).
+- **Modality + provenance:** Anchor = Community Living Mississauga (carried) → wp-sitemap-posts-page-1.xml (d1) → /child-and-youth-programs/ (d2).
+- **New?** yes — five new program rows under a carried org, including a **1:1 camp support** service and a **weekend teen respite** service, both of which fill checklist cells (`camp_subsidy`/inclusion, `respite_provider`, `adapted_inclusive_recreation`) Peel is thin on.
+
+---
+
+### Caledon Specialist Clinic  ★
+- **What it is:** A shared specialist clinic in downtown Bolton where six different bodies run clinics under one roof — the only concentration of specialist care in Caledon.
+- **Who runs it:** a partnership between **Caledon Community Services and Headwaters Health Care Centre**.
+- **Catchment:** Caledon; located "18 King Street East, Unit L9 in the Royal Courtyards", Bolton.
+- **Disability hook:** the clinic is a venue, but three of its resident clinics are in-scope: **"Hear Well Be Well (free hearing clinic)"** — ages **9+**; **"CMHA Peel Dufferin addiction medicine clinic"**; and **"Region of Peel dental program for children"** — covers children **up to 17**. Also Headwaters obstetrics/gynecology and paediatrics, Dufferin Area Family Health Team diabetes education, Peel Public Health sexual health.
+- **Ages:** varies by clinic — hearing 9+, dental up to 17.
+- **Cost / value:** "Several programs explicitly offer free or reduced-cost care"; the hearing clinic is stated as **free**.
+- **How to apply:** "Most services require physician or nurse practitioner referral" — contact your primary care physician or NP.
+- **URLs:** https://ccs4u.org/health/caledon-specialist-clinic — 403 direct, LOADED-OK via r.jina.ai
+- **Contact:** **905-584-2300 ext. 920 or 905-857-4327 · caledonspecialistclinic@ccs4u.org**.
+- **Currency evidence:** a named current clinic roster with a dedicated phone extension and email.
+- **Confidence:** high on the roster and contact; medium on each resident clinic's own eligibility.
+- **Modality + provenance:** CCS anchor → /sitemap.xml (d1) → /health/caledon-specialist-clinic (d2).
+- **New?** yes. Two things make it valuable: it is where **Peel Public Health's children's dental program physically lands in Caledon** (we carry `public_health_dental` but not the Caledon site), and **Hear Well Be Well is a free hearing clinic in Peel** — directly relevant to the Deaf/hard-of-hearing gap.
+
+---
+
+### Caledon Community Services — Community Caseworkers (The Exchange)
+- **What it is:** Caledon's community caseworker service — food support, referrals to community resources, and help with utility/internet costs.
+- **Who runs it:** Caledon Community Services, from The Exchange.
+- **Catchment:** Caledon (Mobile Food Pantry serves the whole Caledon area; drop-in at Caledon East and Southfields library branches).
+- **Disability hook:** NONE published — general low-income/community support. **My reading is OUT-OF-SCOPE on the hook**, recorded so it is not re-hunted. Its value is as the referral desk that routes Caledon residents onward.
+- **Ages:** not specified.
+- **Cost / value:** not specified; "Registration and eligibility apply".
+- **How to apply:** book time with a community caseworker; **by appointment only**.
+- **URLs:** https://ccs4u.org/life/the-exchange/community-care-coordination — LOADED-OK via r.jina.ai
+- **Contact:** **55 Healey Road, Unit 10, Bolton ON L7E 5A2 · 905-584-2300 Ext. 201**; Mon–Fri 9:00am–4:30pm.
+- **Currency evidence:** published hours and named funders (Region of Peel, Amazon Canada, Zonta Club of Brampton-Caledon).
+- **Confidence:** high on facts, OUT on scope.
+
+---
+
+### The Darling Home for Kids — Family Support Program (second row under the same charity)
+- **What it is:** Specialised family mental-health and navigation supports wrapped around the respite service — sibling groups, parent groups, transition planning, bereavement counselling and healthcare navigation.
+- **Who runs it:** The Darling Home for Kids (charity, Milton; Peel in catchment — see the respite entry).
+- **Catchment:** "families...accessing our services" — i.e. gated behind Darling Home client status, which carries the Peel/Halton/Waterloo/Wellington/Dufferin catchment.
+- **Disability hook:** inherited from client status (medically fragile / technology dependent). The program itself is described as "specialized services to support the mental health and well-being of the entire family unit throughout their caregiving journey."
+- **Ages + components, verbatim:** **Siblings Connect** — peer support groups for siblings, ages **8-11 and 12-16**. **Parents Connect** — drop-in groups across three age categories (preschool, school-age, transitional youth). **Transitional Aged Youth Support Program** — individualised planning for families with older children. **Grief and Bereavement Program** — counselling following a child's loss. **Ongoing Support Services** — individual/group counselling and healthcare navigation.
+- **Cost / value:** not published; no grant or financial-help component.
+- **How to apply:** "Contact our Social Worker to learn more about our comprehensive Family Support Program."
+- **URLs:** https://www.darlinghomeforkids.ca/family-support-program/ — 403 direct, LOADED-OK via r.jina.ai
+- **Contact:** 905.878.7673 · info@darlinghomeforkids.ca.
+- **Confidence:** medium-high — named components with real age bands; eligibility inherited rather than restated, and no fee or intake route published.
+- **Modality + provenance:** PCCN → darlinghomeforkids.ca (d2) → /family-support-program/ (d3).
+- **New?** yes. A **sibling** support program with published age bands is rare and directly useful — our data carries almost nothing sibling-facing.
+
+---
+
+### Longo Family Resource Centres (ErinoakKids) — resolved
+- **What it is:** A family lounge, resource library and toy-lending library at each ErinoakKids site.
+- **Who runs it:** ErinoakKids (charity).
+- **Catchment:** "Located at each of our **three sites**" — Brampton, Mississauga and Oakville (Orangeville is peripheral). Note the site elsewhere lists **four** locations; the LFRC is at three.
+- **Disability hook:** access is client-gated — it serves "families receiving ErinoakKids services", and the **toy lending library is restricted to clients "currently receiving therapy"**.
+- **Ages:** children and their families.
+- **Cost / value:** the facilities (lounge, resource library, kitchenette with complimentary beverages, free Wi-Fi and work stations) are free to clients; "**Therapeutic items available for purchase**" — there is a cashier, so a paid retail component exists.
+- **How to apply:** no application — walk in as a client.
+- **URLs:** https://erinoakkids.ca/about-us/visiting-our-sites/lfrc — LOADED-OK
+- **Contact:** **Brampton 905-855-2690 ext. 2205 · Mississauga ext. 2401 · Oakville ext. 2480**.
+- **Currency evidence:** published current hours — "Monday to Friday, 8:30 a.m. to 4:30 p.m.", with cashiering 9:00–12:00 and 1:00–4:00.
+- **Confidence:** high — this upgrades my earlier low-confidence lead.
+- **Modality + provenance:** ErinoakKids → /all-services/accessing-services/resources (d2) → /about-us/visiting-our-sites/lfrc (d3).
+- **New?** yes. Modest but concrete: a **toy lending library** and a therapeutic-equipment retail point are exactly the practical things a caregiver asks about.
+
+---
+
+### Kinark Autism Services — VERIFIED ABSENCE in Peel
+- **What it is:** A large Ontario autism services provider (ABA, Connections for Students, foundational family services, summer camps, early years, parent education).
+- **Catchment as published:** locations in "**Etobicoke, Markham, Oak Ridges/Richmond Hill, Oshawa**" plus "services throughout Simcoe Region". **Peel Region (Mississauga/Brampton) is NOT named.** Main office 7271 Warden Ave, Markham ON L3R 5X5; intake 1-800-283-3377; free confidential consultation; OAP referenced as a funding route.
+- **URLs:** https://signup.kinarkautismservices.ca/ — **301** to http://kinarkautismservices.ca/request-a-free-consultation/ — LOADED-OK
+- **Confidence:** medium on the absence — this is a **fetch-based** finding on the org's own consultation page, which is a location list, not an exhaustive catchment statement. **Not a verified absence by the project's standard.** Method named: single-page fetch of the org's own intake page.
+- **Why it matters:** Kinark is a **Peel Crisis Capacity Network partner**, so it holds Peel crisis capacity while publishing no Peel location. Etobicoke borders Mississauga and is the likely practical site. Worth one phone call — logged to the phone ledger.
+- **New?** as an absence/uncertainty, yes.
+
+---
+
+### Region of Peel Community Investment Program — funder-side, no agency roster
+- **What it is:** Peel's grant program — "Funding for not-for-profit agencies to support their operations, development, and collaborative partnerships" delivering human and social services. Includes a **B3 Funding Framework** for "Black-led, Black-focused, and Black-serving" organizations.
+- **URLs:** http://peelregion.ca/business/community-partnerships/community-investment-program — LOADED-OK · parent /business/community-partnerships — LOADED-OK
+- **Finding:** **NO list of funded agencies is published on this page.** I went looking for Peel's funded-agency roster (which would have been an agency index) and it is not there. Recorded as a negative so it is not re-hunted; sub-pages "About the program / Our funds / Applying for funds" were not individually loaded.
+- **Scope:** the grant itself is **OUT** — it funds organisations, not families.
+- **Confidence:** high on the negative for this page; medium that no roster exists anywhere on the site.

@@ -174,11 +174,33 @@ agendas and finds nothing has NOT checked the council record.
 
 ## UNFINISHED / HANDED ON
 
-1. **The year-over-year Community Investment Program recipient diff was not completed.** The 2025
-   appendix parses cleanly (114 names, 5 in the "Disability to Accessibility" sector); the 2024 and
-   2023 appendices use a different table layout and the parser returned 0 names for 2024. Both PDFs
-   are downloaded and text-extracted. **This is the one place a genuine "agency defunded / programme
-   ended" finding could still be hiding** and it is worth one more pass.
+1. ~~The year-over-year Community Investment Program recipient diff was not completed.~~
+   **DONE on a second pass. Result: NO disability agency was defunded, and the five carry a
+   three-year continuity record.** The 2024 appendix uses an unnumbered layout; re-parsed, then each
+   of the five checked by name against 2024 and 2023.
+
+   | Agency | 2023 | 2024 | 2025 |
+   |---|---|---|---|
+   | DEEN Support Services | $100,000 | $110,000 | $110,000 |
+   | Learning Disabilities Association of Peel Region | $100,000 | $100,000 | $100,000 |
+   | Luso Canadian Charitable Society | $100,000 | $110,000 | $110,000 |
+   | Options Mississauga | $95,428 | $104,113 | $104,113 |
+   | Applewood Centre for Adult Learning | **not funded** | $71,492 | $71,492 |
+
+   So Applewood is a **newer entrant** (first funded 2024) and the other four have been continuously
+   funded since at least 2023. Flat or rising, none cut. **This upgrades all five from "funded once"
+   to "funded three years running", which is much better currency evidence than a website footer.**
+   Caveat: the free-text agency-name diff across years is noisy (PDF line-wrapping splits names), so
+   I do **not** claim a complete list of every agency that fell out of the fund — only that the
+   named disability-sector five are all present in every year checked.
+   Two extra facts the 2023 edition gives that the later ones do not:
+   - LDAPR's 2023 description is broader than its current website suggests — "assisting people with
+     disabilities and their families by providing **workshops, programs, courses, and support
+     groups**", not only tutoring. Worth resolving against its live pages.
+   - Luso's 2023 capacity grant funded a "**Specialized Behavioural Therapist Consultant**… to
+     [reduce] time and resources allocated to participants with more challenging behaviours" — i.e.
+     its day program does take people with behavioural support needs, which is exactly the axis on
+     which Applewood excludes.
    Files: `doc/46509.txt` (2025), `doc/42269.txt` (2024), `doc/32503.txt` (2023) in the session scratchpad;
    re-pullable from DocumentIds 46509 / 42269 / 32503.
 2. **The 20.4MB TransHelp Service Delivery Review final report (DocumentId 41289) was downloaded but

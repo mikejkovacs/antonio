@@ -75,7 +75,83 @@ Method headline: the eScribe JSON enumeration API was used to enumerate **344 me
 - **Assessment:** this is a built-environment amenity, not a program a family applies to → **scope-out per the brief**. Recorded because it is a dated, concrete assistive-listening capability at named Caledon addresses that a hard-of-hearing resident could ask about, and because it will not appear on any public page until the 2026–27 rollout.
 - **Confidence: HIGH** on the facts, **scope-out** on the row decision.
 
-### A6. Caledon "Municipal Accessibility Fund" motion — ADVOCACY ONLY, not a program (explicit non-finding)
+### A6. **Mississauga Stormwater Charge Subsidy for residents with low income — NEW, not on the already-found list**
+- **What it is:** A subsidy that cancels the City's stormwater charge (billed on the Region of Peel water bill) for residents who qualify for Mississauga's low-income property tax rebate. **Granted automatically — there is no second application.**
+- **Who runs it + tier:** City of Mississauga (lower-tier), Revenue & Taxation. Delivered as a credit on the water bill (or a mailed cheque for condominium owners).
+- **Catchment (source's words):** City of Mississauga property owners/occupants; the applicant must "Own and live in your own home for at least one year."
+- **Disability hook (QUOTED eligibility prose, live City page — the tax rebate test, which the subsidy inherits):** you may qualify if you or your spouse "**Are at least 65 years old, or have a disability**" AND "**Receive benefits under income-tested federal programs like the Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP)**". Staff Report "Update on Tax Relief for Seniors" states it more precisely: "the income criteria for persons with disabilities is receiving benefits under the **Ontario Disability Support Program (ODSP)**."
+- **The automatic-grant rule (QUOTED):** "If you qualify for the property tax rebate, you **automatically qualify for the stormwater charge subsidy**." / "Residents who qualify for the Property Tax Rebate Program automatically qualify for the Stormwater Charge Subsidy." (Staff Report 0083-2026, 2026-01-30.)
+- **Ages:** the disability stream carries **no age floor** — the "65 or older, **or** have a disability" test is disjunctive. ODSP itself is 18–64 → squarely in the 0–65 population.
+- **Cost/value:** "An additional subsidy helps pay for **100 percent of the stormwater charge**" for recipients of the tax rebate program. Delivery: "For single-family homes, it credits to your water bill; for condominiums, the City mails a cheque."
+- **How to apply:** **Do not apply separately.** Apply once for the Tax Rebate (Form 2536) and the subsidy follows. "You must submit an application every year. The deadline to apply is **December 31** of each year."
+- **URLs:**
+  - `https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/` — **LOADED-OK** (this is where the stormwater subsidy rule is actually stated)
+  - `https://www.mississauga.ca/services-and-programs/property-taxes/rebates-reduction-assistance/tax-assistance-for-residents/` — **LOADED-OK** (index page only; carries no detail)
+  - `https://www.mississauga.ca/services-and-programs/water-and-stormwater/stormwater-charge/stormwater-charge-subsidy-for-residents-with-low-income/` — **404** (guessed path; do not cite)
+  - Staff Report 0083-2026 PDF: `https://pub-mississauga.escribemeetings.com/FileStream.ashx?DocumentId=84230` — **LOADED-OK**
+- **Contact + source page:** "Call **311** (**905-615-4311** from outside City limits) or email **tax@mississauga.ca**"; mail to Mississauga Taxes, 300 City Centre Drive, Floor 11, Mississauga ON L5B 3C1 — published on the tax-rebate page above.
+- **Currency evidence:** named as a current City program in Staff Report "Update on Tax Relief for Seniors" (report date **2026-01-30**, General Committee meeting date **2026-03-25**), and live on the City page.
+- **Confidence: HIGH.** A 2026 staff report and the live City page agree, and the report is a Treasurer's report enumerating the City's own assistance stack.
+- **How found:** eScribe attachment index → `pub-mississauga` General Committee, attachment "Update on Tax Relief for Seniors - 0083-2026.pdf", **DocumentId 84230**.
+- **Already-found list:** **NO — this is new.** (The list carries the Mississauga tax rebate and the outdoor maintenance subsidy, but not the stormwater subsidy.)
+
+### A7. **SNAPSO — Special Needs Adult Program Services Organization (Brampton/Caledon adult day program) — NEW provider, not on the already-found list**
+- **What it is:** A registered charity running an **adult day program for developmentally disabled adults**, housed inside a City of Brampton recreation centre. Own description: "Community based organization dedicated to providing developmentally disabled adults with supported opportunities to be active, visible and included in community life."
+- **Who runs it + tier:** SNAPSO, an independent registered charity — **not** a City program. The **City of Brampton is its landlord and is actively expanding its space** (see currency below).
+- **Catchment (source's words):** mandate "to establish, maintain and/or support adult day programs for developmentally disabled adults in the **Brampton and Caledon area**." (Note: that catchment spans two of my three municipalities.)
+- **Disability hook (QUOTED):** "**developmentally disabled adults**" — the City's own staff report describes it as "A community-based organization dedicated to providing developmentally disabled adults with supported opportunities to be active, visible, and included in community life."
+- **Ages:** "The program is for people **21 years and older**" → in-population band **21–65**. Relevant to the 18-transition / adult-day-program gap.
+- **Cost/value:** "the day support program is **fee-based**" — the specific fee is **not published**; see §(d).
+- **How to apply:** contact the organization directly; no online intake form found.
+- **URLs:**
+  - `https://www.snapso.ca/` — **LOADED-OK** (carries the mission statement and an upcoming "2026 Charity Golf Classic scheduled for August 10, 2026"; footer reads "© 2024 SNAPSO")
+  - `https://www.facebook.com/snapsoatellenmitchell/` — not fetched
+  - AAC presentation PDF: `https://pub-brampton.escribemeetings.com/FileStream.ashx?DocumentId=153975` — **LOADED-OK**
+  - Brampton 2025 Accessibility Annual Report: `.../FileStream.ashx?DocumentId=171905` — **LOADED-OK**
+  - Supported Employment staff report: `.../FileStream.ashx?DocumentId=109191` — **LOADED-OK**
+- **Contact + source page:** **922 North Park Drive, Brampton, ON, L6S 3Y5** (c/o Ellen Mitchell Recreation Centre) · **905-458-6217** · **info@snapso.ca** · hours Monday–Friday 8:30 am–4:30 pm. Address independently confirmed by the City's own architectural presentation, which states "Location • 922 N Park Dr, Brampton, ON • SNAPSO • Special Needs Adult Program Services Organization."
+- **Currency evidence — strong and dated:** the City of Brampton listed "**Ellen Mitchell Recreation Centre – Special Needs Adult Program Services Organization (SNAPSO) space renovation**" among the eight capital projects its Accessibility Office reviewed in 2025 (2025 Accessibility Annual Report, report date 2026-05-04, DocumentId 171905). The architect presented the renovation to Brampton's **Accessibility Advisory Committee on 2025-09-23** (DocumentId 153975), stating: "**SNAPSO has outgrown its current space within Ellen Mitchell Recreation Centre. Additional space is required to support the Day Program.** Multi-Purpose Rooms area (Existing racquetball area) to be remodelled for SNAPSO use." A municipality does not remodel racquetball courts for a defunct tenant — this is unusually strong proof of current, growing operation.
+- **Confidence: HIGH** on existence, catchment, address, age floor and current operation. **MEDIUM** on fee level and intake process (not published).
+- **How found:** Brampton staff report "Enhancing Accessibility and Inclusion Initiative — Supported Employment Program", Committee of Council **2024-03-20** (report date 2024-02-22), **DocumentId 109191**, which tabulates SNAPSO among Brampton-area disability organizations; then corroborated via the 2025 Annual Report and the 2025-09-23 AAC presentation.
+- **Already-found list:** **NO — this is new.**
+
+### A8. Brampton disability-organization roster named by City staff after formal consultation — provider LEADS
+Brampton's Human Resources + Equity Office consulted these organizations and tabulated each one's nature and whether it runs a formal employment program (staff report **Legislative/Corporate Support Services-2024-208**, Committee of Council **2024-03-20**, DocumentId **109191** — LOADED-OK). This is a *municipally vetted* list, which is why it is worth carrying as leads rather than as rows:
+
+| Organization | City's own one-line description (quoted/condensed) | Formal employment program? |
+|---|---|---|
+| **Concord in the City** | "Charitable Organization for job, education and housing solutions for people with **intellectual disabilities** in **Etobicoke and Brampton**" | No formal program |
+| **SNAPSO** | "developmentally disabled adults ... active, visible, and included in community life" | No formal program |
+| **Hope Endoors** | "day program ... created to provide support and community services to families with loved ones **transitioning out of youth services/high school to adult services and programs**" | No formal program |
+| **Jake's House** | "provides practical help and lasting hope to families living with **autism** ... Employment Mentoring supports the integration of young adults into the workforce" | **Yes** |
+| **Ready Willing and Able (RWA)** | national partnership of Inclusion Canada + Autism Alliance of Canada; "increase the labour force participation of people with an **intellectual disability or on the autism spectrum**" | **Yes** |
+| **March of Dimes Canada** | "supporting people at home, work, and in their communities" | **Yes** |
+| **Easter Seals Ontario** | "empowers **children and youth with physical disabilities**" | No formal program |
+| **South Asian Autism Centre (SAAC)** | autism centre — **the City notes it is located in Toronto**, not Brampton | No formal employment program |
+
+**Highest-value uncarried leads here: Hope Endoors** (an 18-transition day program — directly on the JTBD we care most about) and **Concord in the City** (intellectual disability, explicitly Brampton catchment). Both need their own verification pass — see §(d).
+Also dated in the same report: "The City has hosted **Easter Seals Annual Celebrity Hockey Classic** Tournament for the past several years. The rental agreement fees (ice/room) for this event have been **waived by council every year** ... an in-kind donation fluctuating from seven thousand and nine thousand dollars." That is a City-to-charity in-kind subsidy, **not** a resident-facing benefit — no row.
+
+### A9. Caledon Public Library — accessible services layer (the already-found list flags CPL as NOT yet swept)
+- **What it is:** the standard public-library accessibility stack, confirmed present at Caledon Public Library.
+- **Who runs it + tier:** Caledon Public Library (Town of Caledon library board), **seven branches**.
+- **Catchment:** Town of Caledon (library cardholders).
+- **Services, with the disability hook quoted where the source gives one:**
+  - **Visiting Library Service** — home delivery "Available for patrons **unable to visit in person**."
+  - **CELA (Centre for Equitable Library Access)** — "French and English fiction and non-fiction materials for all ages, as well as DAISY titles, newspapers, braille and described video". **Eligibility (QUOTED): must have "a print disability _(as defined in Section 32.1 of the Canadian Copyright Act)_" and a valid library card.**
+  - **Assistive technology:** "Low vision friendly keyboards", "Trackball mice", "Envoy Connect 2 Players", and "**Video Relay Service (VRS) installed on all accessible stations**" for deaf/hard-of-hearing patrons.
+  - Large Print books; DAISY readers to borrow; eBooks/eAudiobooks with adjustable text sizing.
+  - Built environment: "All seven branches wheelchair accessible", accessible workstations at all locations, elevators at two-story branches, wheelchairs at select locations.
+- **Ages:** all ages ("materials for all ages") — in population.
+- **Cost:** free with a library card.
+- **How to apply / request:** CELA registration via "905-857-1400 x244, reference@caledon.library.on.ca, or register online with CELA".
+- **URLs:** `https://caledon.library.on.ca/accessibility` — **LOADED-OK**.
+- **Contact + source page:** **905-857-1400 x244**, **reference@caledon.library.on.ca** — both published on that page.
+- **Currency evidence:** live page naming current holdings and the current CELA partnership.
+- **Confidence: HIGH** on the service list; **MEDIUM** on whether the CPL board has changed anything recently, because the eScribe library-board agendas are content-free (see §(c) blocks).
+- **Already-found list:** **NO** for Caledon (the list carries only the Mississauga/Brampton library layer and explicitly marks CPL unswept).
+
+### A10. Caledon "Municipal Accessibility Fund" motion — ADVOCACY ONLY, not a program (explicit non-finding)
 - Caledon Council resolution **2024-102, 2024-05-21** (DocumentId **40199** — LOADED-OK) supported the Municipality of Wawa's motion (DocumentId **40056** — LOADED-OK) urging the **Province** to "create a 'Municipal Accessibility Fund' for municipalities to develop, implement and enforce AODA standards."
 - **This creates no resident-facing benefit** — it is municipal-to-provincial advocacy, and the money (if it ever existed) would flow to municipalities, not families. Recorded so a later sweep does not mistake the phrase "Accessibility Fund" in Caledon minutes for a grant residents can apply to.
 
