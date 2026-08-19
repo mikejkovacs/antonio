@@ -95,4 +95,58 @@ No correction needed to the name: the Feb 5 2026 staff report and the live YRT p
 
 ---
 
-(further corrections appended as the hunt proceeds)
+## C5. ⭐⭐ `prog_york_property_tax_deferral_pwd` — the program is UNDER FORMAL COUNCIL REVIEW, and we attribute it to the wrong tier
+
+**Sources, both LOADED-OK (WebFetch, 2026-08-19):**
+`https://www.york.ca/newsroom/campaigns-projects/property-tax-discount-reviews` · `https://www.york.ca/york-region/regional-property-taxes`
+
+### C5a. ⚠ It is under review — a dated, live process against a program we present as settled
+Quoted: **York Regional Council approved a review of the Region's Low-Income Seniors and Persons with Disabilities Tax Relief Program on March 27, 2024**, and *"Initial findings from survey results will be reported to York Regional Council in 2025."* The Region states survey data collection has concluded and **final council decisions are pending**. The program has run *"Since 1998"*.
+
+This is the same class as the TAP sunset: a program a family would read as permanent, with an open council process that could change it. It belongs in the row, phrased to stay true in both windows, and it is a standing freshness trigger.
+(For completeness — the same review covers two items that are **out of our scope**: the Vacant and Excess Land Discount (commercial 30% / industrial 35%; York is *"currently the only Regional municipality still providing this discount"*) and a new Multi-Residential subclass adopted **May 23, 2024 by by-law 2024-19**. Recorded so nobody re-hunts them.)
+
+### C5b. ⚠ THE ROUTING IS WRONG — applications go to the LOCAL municipality, not the Region
+Quoted from the Region's own page: local municipalities handle applications, and applicants are directed to *"contact the tax office of your city or town."*
+
+Our row is `prog_york_property_tax_deferral_pwd`, administered by York Region. **The Region sets the program; the nine local tax offices run intake.** A caregiver told to call the Region will be redirected. This is the same two-tier trap as the Housing Stability phone line (C2) and it needs the same fix: name the local tax office as the route.
+
+**Consequence the row must carry: the DEADLINE IS LOCAL, and the Region does not publish one.** The Region's page states **no application deadline**. Richmond Hill's own application PDF (`https://www.richmondhill.ca/en/shared-content/resources/documents/Tax-Deferral-Application.pdf`, surfaced by search, not separately loaded) gives **September 30 of the taxation year**, and Aurora publishes its own form (`aurora.ca/media/n22nfhli/property-tax-deferral-program-form-for-seniors.pdf`). **Never state a single York-wide deadline.** ⚠ Also note King Township publishes a *"Tax relief available for seniors, pre-seniors and people with disabilities"* notice — the local terms may not be uniform either.
+
+### C5c. The eligibility figures, quoted (to check against the row)
+- Disability definition: *"Person with a disability eligible to claim a disability amount as defined in the Income Tax Act"* — i.e. **DTC-linked**, which is a hard, checkable gate and a natural cross-link to our DTC data.
+- Income: **1-person household up to $23,000**; **household of two or more up to $40,000**.
+- Senior limb (out of our population): *"Senior (age 65 or older) and receiving the Guaranteed Income Supplement"*.
+- Property: in York Region, *"owned by the applicant or the applicant's spouse as of January 1 of the taxation year"*, and *"must be the applicant's principal residence"*.
+- The catch that must be in the plain-language summary: *"All deferred taxes must be repaid in full upon the sale or transfer of the property's title, unless that transfer is to a spouse."* **This is a deferral, not a discount** — the debt survives.
+
+⚠ **Note for the row build:** the $23,000 / $40,000 pair is the *same* threshold pair Newmarket uses for its windrow pilot's senior stream. Two York programs share one income test; that is worth knowing but must not be generalised without checking each source.
+
+**Confidence:** HIGH on the review, the local-administration routing, and the quoted criteria.
+
+---
+
+## C6. ✅ `prog_york_homemakers_services` — CONFIRMED, no correction (recorded so it is not re-hunted)
+`https://www.york.ca/support/financial-assistance/homemakers-services` — **LOADED-OK**. Quoted: *"York Region can help cover the cost of an in-home homemaker for people who have a temporary or permanent illness or disability."* Eligibility, quoted: *"Be temporarily or permanently ill or disabled"* and *"Meet financial need requirements"*. Services: *"laundry, meals and light housekeeping."* Apply via Access York **1-877-464-9675**.
+**No age limit is published — the row should NOT carry one.** No fee schedule and no date stamp on the page (weak on test 6). The program is live and named on the Region's current financial-assistance hub.
+
+---
+
+## C7. ✅ `prog_york_play` — name CONFIRMED current, no rename
+The live page gives the full name **"Positive Leisure Activities for Youth (PLAY)"**. No correction. See the findings file for its two uncarried sibling camp-funding streams.
+
+---
+
+## C8. Sub-agent A's corrections — 13 items against the LOWER-TIER rows
+Sub-agent A (nine local municipalities) returned 13 corrections, in
+`notes/w0p2_pool/york/05_news_sub_a_councils.md` §"SUMMARY OF CORRECTIONS TO EXISTING ANTONIO ROWS`.
+**Read that table directly — it is not duplicated here.** The three that matter most:
+1. **`prog_vaughan_recassist` — our stacking claim is REFUTED by the City's own form** (*"will not be considered for clients who are currently receiving subsidy funding through other organizations, such as York Region Recreation Subsidies"*), while **Richmond Hill's page explicitly permits the same stacking**. We repeat one blanket "PLAY sits on top" sentence across Vaughan / Newmarket / Aurora / King. **Stacking is municipality-specific and every instance needs its own source.**
+2. **`prog_newmarket_care` — the $250 cap is a conflation** with York Region PLAY's figure printed beside it; CARE is *"up to a maximum of 50%"* off with no dollar ceiling. The stored contact is the **Canadian Tire Jumpstart Chapter** line, not CARE's. Name is *"**Creating** Accessible Recreation for Everyone"*. The same conflation hit **`prog_king_cap`** ($600 → published max **$300 per 12 months**).
+3. **`prog_east_gwillimbury_fair_eg` — all four stored URLs 404**, Wayback shows 200 as recently as **2026-02-10**, and the page is absent from the Town's 284-URL sitemap — **yet the Town's live recreation page still links to it.** Correctly recorded as a **broken link, not a terminated program**.
+
+**⚠ One of sub-agent A's open questions is SETTLED by this finder's own fetch.** A logged as unsettled "which programs trigger Aurora's windrow fee waiver". The Town's page names them: *"Guaranteed Income Supplement (GIS)"* and *"Ontario Disabilities Support Program monthly statement, or Drug Benefit Eligibility Card (ODSP)"*. **ODSP receipt waives Aurora's $200 windrow fee in full.**
+
+---
+
+(end of this finder's corrections)

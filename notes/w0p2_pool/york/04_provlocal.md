@@ -774,3 +774,110 @@ DEFEATED via `https://r.jina.ai/https://…`** (brief's proxy rule, inner scheme
   the EOWorks location finder is a JS dropdown. **Test 5 (verifiable contact) is NOT met for the
   individual providers.** They ship as NEEDS-VERIFICATION until someone drives the finder in a
   browser or loads each org's own site.
+
+---
+## ITEM 5 (CONFIRM-ONLY) — York Region Home Repair Program: the row's FRAMING is CONFIRMED, its DOLLAR FIGURE is probably STALE, and its live page could not be found
+**Sub-agent B ran out of budget before this. I completed it. Confirm-only, so this is not written up as
+a new find — but it produced one confirmation and two live problems.**
+
+### ✅ CONFIRMED, and now from a primary source: York DECLINED provincial Ontario Renovates for homeowners
+The carried row's note already says *"York Region's OWN Home Repair Program, NOT provincial 'Ontario
+Renovates' (York declined that for homeowners…)"*. **That is now corroborated from York Region
+Council's own record**, quoted from *"Updating the York Region Home Repair Program"*, Clause No. 1 in
+Report No. 2 of the Commissioner of Community and Health Services, **adopted by York Regional Council
+13 November 2014**:
+> *"The 2012-2015 Federal/Provincial Investment in Affordable Housing (IAH) Program included an
+> optional repair program called Ontario Renovates. Service Managers, including Halton Region, Region
+> of Waterloo, and the cities of London, Hamilton, and Ottawa are delivering the provincial Ontario
+> Renovates program. **The Region informed Council in June 2012 that the Ontario Renovates program
+> would be administratively complex and onerous for the Region to implement, and declined to
+> participate.**"*
+
+The report also confirms the program's origin — it was built to replace two funding sources that had
+been terminated, quoted: *"following termination of both the Canada Mortgage and Housing
+Corporation's (CMHC) Residential Rehabilitation Assistance Program and **the repair funding component
+of the Ontario Disability Support Program**."* **A disabled homeowner in York lost an ODSP repair
+benefit and this program is its local successor** — good provenance for the row.
+- **Method note (brief rule applied):** WebFetch reported both PDFs as unreadable binary **but wrote
+  the real files to disk and printed the paths**; I extracted them locally with `pypdf`. Exactly the
+  documented workaround, and it is what produced the quotes above.
+
+### ✅ CONFIRMED: "Ontario Renovates" DOES exist in York — but as a HOUSING-PROVIDER stream, not a homeowner one
+The other PDF (`https://www.york.ca/media/77936/download`, extracted locally) is titled **"HOUSING
+SERVICES · ONTARIO PRIORITIES HOUSING INITIATIVE (OPHI) · ONTARIO RENOVATES (CAPITAL REPAIRS) ·
+Application Guide for **Housing Providers**"**. Quoted: *"York Region has allocated approximately
+$3.9 million from 2020 to 2022 to support Housing Provider capital repair needs under the OPHI
+Ontario Renovates stream."* Applications went to Housing Strategy and Program Delivery, **17250 Yonge
+Street, 3rd Floor, Newmarket, ON L3Y 6Z1**, `housingproviderinfo@york.ca`.
+**This corroborates the row's warning that the forgivable-loan figures circulating online belong to
+the unrelated housing-PROVIDER stream — a family is not eligible for it.** (Wayback also shows
+`york.ca/form/housing-provider-capital-repair-funding-application` live at 200 on 2025-09-06, so the
+provider stream is current; the 2020–22 allocation in the guide is not.)
+
+### ⚠ PROBLEM 1 — the dollar figure in the row is very likely superseded
+The carried row states a **$5,000** maximum. Current descriptions state **"grants of up to $7,500 per
+year, with a lifetime maximum of $15,000"**, along with an operational tail the row does not have
+(application package by mail or via **Access York 1-877-464-9675, TTY 905-895-4293**; submissions to
+the **Home Repair Program Coordinator, Housing Services Branch, 17250 Yonge Street, 3rd floor,
+Newmarket L3Y 6Z1**; a decision *"within about six weeks"*).
+⚠ **I could NOT source the $7,500 / $15,000 figures to a first-party york.ca page** — see problem 2.
+**Do not ship them on my say-so.** But the row's `$5,000` traces to the 2014 council report era, and
+the 2014 report itself legislated indexing (*"maximum grant amounts are indexed over time"*, with the
+home-value cap tied to the Regional Official Plan affordable-ownership threshold plus a 5% buffer).
+**A never-updated indexed figure is stale by construction.**
+
+### ⚠ PROBLEM 2 — the program is NOT findable on york.ca's live housing navigation, and I could not defeat the site
+| Probe | Result |
+|---|---|
+| `https://www.york.ca/support/housing/housing-supports` | **LOADED-OK — no Home Repair Program on the page** |
+| `https://www.york.ca/support/housing/housing-affordability` | **LOADED-OK — no mention of Home Repair or Ontario Renovates** |
+| `curl` on `https://www.york.ca/support/housing-services` → link enumeration | **LOADED-OK — 15 housing child pages, NONE is a home-repair page** |
+| `https://www.york.ca/support/housing/home-repair-program` | **404** |
+| `https://www.york.ca/support/housing-services/home-repair-program` | **404** |
+| `https://www.york.ca/homerepair` | **404** — and Wayback CDX shows it **already 404ing on 2024-05-18** |
+| `https://www.york.ca/search?keys=home+repair+program` | **LOADED-OK but the site search is a Solr/AJAX widget (`/views/ajax`); a static fetch returns no results. NOT DEFEATED.** |
+
+**I am NOT recording this as an absence, and neither should anyone else.** The brief's rule is
+explicit — a fetch-only "not found" is not a verified absence, and the MEASURED failure was a program
+sitting in a collapsed JavaScript accordion. york.ca's search being JS-only means the fetch-only lane
+is structurally incapable of settling this. **But the parallel to the Toronto sweep's finding is too
+close to ignore: Toronto Renovates had a live-looking presence and had actually been discontinued.**
+York's row is carried at `medium` confidence against a generic landing URL
+(`https://www.york.ca/support/housing/`) that does not mention the program.
+
+**HANDOFF — two ways to settle it, both cheap:**
+1. **Browser lane (orchestrator):** run `york.ca/search?keys=home repair` in the in-app browser and
+   let the Solr widget render. One page load.
+2. **Phone:** Access York **1-877-464-9675**. Ledger line added.
+
+---
+## ITEM 6 — Special Services at Home (SSAH) local administration in York: SETTLED as a VERIFIED ABSENCE
+**Sub-agent B ran out of budget and explicitly flagged its expectation as "a hypothesis, not a
+verified absence". I completed it, and the hypothesis is confirmed — from the ministry's own page.**
+
+- **The answer: there is NO York-specific SSAH administering agent. It is administered centrally by
+  the MCCSS regional office**, and for York that is **MCCSS Central Region**.
+- **Source, first-party and freshly dated:**
+  `https://www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services` —
+  **LOADED-OK, last updated 30 March 2026.**
+- **MCCSS Central Region — areas served, quoted:** *"Dufferin, Halton, Peel, Simcoe, Waterloo,
+  Wellington, York"*. ⚠ **Note this is a THIRD, different geography** — it is not Ontario Health
+  atHome's Central area and not the Employment Ontario York catchment. **Sub-agent B's warning not to
+  assume these align was correct, and now it is demonstrated: MCCSS Central bundles York with Halton,
+  Peel, Waterloo, Wellington, Dufferin and Simcoe.**
+- **Offices:**
+  - **Newmarket — 17215 Leslie Street, Unit #101, Newmarket L3Y 8E4 · 905-868-8900 · fax 905-895-4330**
+  - Mississauga — 6733 Mississauga Road, Suite 200, L5N 6J5 · 905-567-7177 · fax 905-567-3215
+- **Confirms the standing understanding:** YSSN is York's **Passport** agency and a service
+  provider/broker; **it does not administer SSAH.** No local agency does.
+- **Confidence:** HIGH — the ministry's own office list, dated within the last five months.
+
+### ⭐ AND IT RESOLVES A LIVE DISCREPANCY IN THE ODSP RECORD (sub-agent B's Item 4)
+B recorded the ODSP Newmarket office at **17125** Leslie Street (from the 211 Central record, last
+updated 2025-12-04). The `centralhealthline` record (last updated **2026-05-15**) says **17215**
+Leslie Street. **The ministry's own page — updated 2026-03-30 — gives its Newmarket office as
+17215 Leslie Street, Unit #101, L3Y 8E4, phone 905-868-8900**: the **same address and the same phone
+as the ODSP office**.
+**So the correct street number is 17215, the "17125" in the 211 record is a transposition typo, and
+the MCCSS Central Region office and the ODSP Newmarket office are the SAME BUILDING.** Two directory
+records disagreed; the ministry settles it. **Ship 17215.**
