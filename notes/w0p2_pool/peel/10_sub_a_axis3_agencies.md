@@ -195,3 +195,9 @@ SOURCE_SECTION: kerrysplace.org `product` REST, `location` = [111]
 ---
 
 *(sweep continues — remaining agencies and the off-host leg appended below)*
+
+### RAW LEAD (being verified): Peel Behavioural Services — "Preventative Sexual Health Education Program"
+WebSearch surfaced `https://www.peelbehaviouralservices.ca/services` describing individualized education on "boundaries/relationships/social skills, consent/assent, healthy sexual expression, and abuse prevention", with clients required to be in day or work programs at **Community Living Mississauga** and **Brampton-Caledon Community Living**. Verifying now.
+
+### ✅ LEAD CONFIRMED — Peel Behavioural Services, Preventative Sexual Health Education Program
+`curl` and `r.jina.ai` BOTH 403 on peelbehaviouralservices.ca (Cloudflare/CDN "Robot Challenge Screen"), but **WebFetch got through** and returned the page. Full record below (record #10). Programme list on that page: Core Program (Pre-School, Child, Adult), **Preventative Sexual Health Education Program**, Foundations Program, Children's Therapeutic Respite Program, Take Charge Groups.

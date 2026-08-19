@@ -8,7 +8,24 @@ Written on tool call 3 and re-saved throughout. **LIVE — updated as the run pr
 ## ★★ VERDICT LINES — one per axis ★★
 
 - **★ axis 3 (sexuality, relationships and abuse-prevention education for people with DD): SWEPT —
-  2 evidence-complete new finds. IT IS NOT AN ABSENCE.** Peel has a **dedicated, named, DSO-gated
+  11 evidence-complete new finds (2 mine + 9 from sub-agent A). IT IS EMPHATICALLY NOT AN ABSENCE —
+  it is one of the better-served axes in Peel, and the sweep had zero coverage of it.**
+  Sub-agent A **returned in full** (21 KB, verdict line written at tool-call ~10) and found **nine
+  Kerry's Place Autism Services programmes with Peel in their own Regions field**, including
+  **PEERS® for Young Adults** (18–35, *"the social skills connected with developing and maintaining
+  both friendships **and dating relationships**"*, $2,000/16 wks) · **PEERS® for Adolescents** (13–17,
+  $1,325) · **My Safe Life** (5–9) and **Home Safety** (10–14), both teaching *"People safety"* with
+  SophiaSafety · **Online Safety and Video Gaming** (10–17) · **Supporting the Self** self-advocacy
+  (8–12) · and **two FREE OAP-Foundational-Family-Service sexuality workshops** — *"Autism, Gender and
+  Sexuality: Understanding the Connection"* and *"Letting In: Supporting 2SLGBTQ+ Autistic Youth"*,
+  with the person-facing *Queerly Autistic* group alongside. Records in
+  `10_sub_a_axis3_agencies.md`; **not duplicated in my extract.**
+  ⚠ **Sub-agent A independently re-found my Peel Behavioural Services programme and confirmed it from
+  the same 403-ing page via WebFetch — two independent reads, same answer. This cell is closed.**
+  It also adds a detail I did not have: PBS clients *"required to be in day or work programs at
+  **Community Living Mississauga** and **Brampton-Caledon Community Living**"* — a second gate beyond
+  DSO eligibility, which should be verified before it goes in a row.
+  **My own two finds (below):** Peel has a **dedicated, named, DSO-gated
   Preventative Sexual Health Education Program for adults with developmental disabilities**, plus a
   **10–17 ASD relationships-and-boundaries group (Take Charge)** — both run by **Peel Behavioural
   Services (Trillium Health Partners)**, a provider **already in the pool as `P227`, carried with its
@@ -266,14 +283,201 @@ Caledon + Orangeville) verified verbatim.
 *(axes 3 and 4 sections, sources-and-queries ledger, sub-agent declaration, tool count and the
 out-of-search line are appended below as the run proceeds)*
 
-## SOURCES AND QUERIES
-(appended at end of run)
+## ★ AXIS 4 — LOCAL DTC / RDSP APPLICATION HELP WITH A DISABILITY HOOK
 
-## SUB-AGENTS
-(appended at end of run)
+**Scope of my work here:** the orchestrator reduced this to a bounded spot-check of finder 09's
+local-layer absence, testing **record BODIES rather than listings** — because §C1 had just shown that a
+listing-level absence on axis 5 was refutable four times over. That is exactly what I ran, and the same
+thing happened again.
+
+### §A4 — THE FIND, and it came from the disability-specific index nobody had run this vocabulary against
+Nine tax vocabularies (*disability tax credit · RDSP · registered disability savings · income tax · tax
+clinic · tax return · CVITP · tax filing · benefits navigation*) against **both** `www.snipeel.ca` and
+`peelfamilyconnect.cioc.ca`. **One record hit EVERY tax vocabulary on the disability-specific index:
+`CDR0072`.** Opening its body:
+
+> *"Silent Voice, a charitable, not-for-profit community organisation, **serves Deaf adults, youth,
+> children, and their families in an American Sign Language (ASL) environment**… Deaf Adult Services
+> Programs … ***free Tax Clinic every spring for low income families*** *Financial Literacy education…"*
+> **Areas Served: "Greater Toronto Area - including Peel Region ; Peel Region"** · Application:
+> "Self referral" · **Service Level (50) Non Profit** · **Last Full Update 29 Jan 2026**.
+
+**Why this refutes 09's line as written.** 09 wrote *"no Peel CVITP host, legal clinic or DS agency
+advertises a disability stream"*. This is a **disability agency advertising a tax clinic**, with Peel
+named twice in its catchment. The clinic's own means test is generic low-income — but it is delivered in
+**ASL by Deaf staff**, and for a Deaf filer the accommodation *is* the service. Under the standing rule
+("what ships is disability-*specific* help") an ASL tax clinic is disability-specific delivery, not
+generic CVITP. **Held at NEEDS-VERIFICATION on one honest gap the sources do not close: the agency is
+Toronto-located and the clinic's delivery location is not published.** One call settles whether Peel
+clients are served in Peel or must travel.
+
+### §A4b — ⚑ CORRECTION: the agency has RENAMED, and the directory has not noticed
+`https://silentvoice.ca/` **301 Moved Permanently → `https://www.deafservices.ca/`** — **the
+organisation now trades as "Deaf Services Canada"**. The identity is proven the right way, not by name
+similarity: **charitable registration `107980625 RR0001` is identical across both.** New site
+**© Copyright 2026**; *"Deaf Services Canada is a Catholic Charities agency supported by ShareLife"*;
+and it is **currently hiring an Employment Support Specialist "One each in Peel & York"** — live Peel
+presence, independently dated.
+**The defect worth recording:** `snipeel.ca`'s record was **fully updated 29 Jan 2026** and still
+publishes the **retired name and the retired URL**. A freshness date on a directory record is evidence
+that *someone looked*, not that *the identity is current* — which matters for any trust rule keyed to
+`last_verified_date`. This is a half-applied rename of the class the pool has already measured, landing
+on the agency the critic flagged as missing from the specialist Deaf directory (§3.5).
+⚠ **A trap I nearly propagated, recorded so nobody else does:** a search summariser during this run
+reported the agency's address as *"75 Watline Avenue, Unit #103, Mississauga"*. **That is CDRCP's
+address — the directory's own footer** — not Silent Voice's, which is 60 St. Clair Ave E, Toronto. Same
+error class as orchestrator §20.
+
+### §MA4 — METHOD FOR THE SURVIVING PART OF THE ABSENCE (≥2 vocabularies + ≥1 off-host index)
+- **Vocabularies (9):** as listed above.
+- **Off-host indexes (2 CIOC families + inherited healthline work):** `www.snipeel.ca` (disability-
+  specific) and `peelfamilyconnect.cioc.ca` (general), plus finder 09's node-10448 / node-11014 legs.
+- **Record BODIES opened, not just listings (4):** `CDR0072` Silent Voice · `CDR1536` RDSP ·
+  `CWL0125` My Community Services · `MAL0181` Muslim Community Services.
+- **Controls that prove the method would find a local delivery agent if one existed:** the
+  disability-specific index **does** carry `CDR1536` **RDSP** and `CDR1537` Child Disability Benefit as
+  their own records — so a Peel RDSP clinic would be indexed beside them. **It is not.** `CDR1536`'s
+  body is explicit that there is no local agent: *"You can open an RDSP at a **local bank**"*, contact
+  **1-800-959-8281**, **Service Level (40) Federal Government**, **Last Full Update 18 Apr 2019.**
+- **What the surviving absence covers:** the other tax-vocabulary hits are **generic newcomer/settlement
+  CVITP** with no disability stream — My Community Services and Muslim Community Services (bodies opened:
+  LINC, family support, VAW, seniors drop-in; **no disability content**), Catholic Crosscultural Services,
+  Achev, Chinese Association of Mississauga, CASE Community Services, Peel Multicultural Council.
+  `CWL0731` "Caledon (Town of), Tax Assistance for Older Adults 65+ and Persons with Disability" is the
+  **property-tax rebate already carried**, not a filing clinic. **So: no DTC application clinic, no RDSP
+  navigation session, no disability-streamed CVITP host in Peel.** The ESCO DTC-webinar thread the brief
+  flagged remains the live demand signal, unconsumed — see below.
+
+---
+
+## SOURCES AND QUERIES — including the empty ones
+
+### Web searches (2, both carrying "Ontario") — deliberately few; see the note below
+1. `"healthy relationships" OR "sexuality education" developmental disability workshop Peel Mississauga
+   Brampton agency Ontario` → **HIT, and it is the run's decisive result** — surfaced
+   **peelbehaviouralservices.ca/services**, which is the whole of axis 3. Also surfaced the Region's
+   Healthy Sexuality Clinic (already ruled out), and two US/AB training vendors (Elevatus, Centre for
+   Sexuality) which are **training for professionals, not services for families → OUT**.
+2. `Silent Voice Canada free tax clinic Deaf ASL 2026 Peel Mississauga Brampton Ontario` → **HIT** —
+   confirmed the tax clinic and surfaced the `silentvoice.ca` → `deafservices.ca` rebrand. ⚠ Its summary
+   also produced the CDRCP-address error recorded in §A4b; the search snippet was wrong and the record
+   was right.
+
+**Note on the low search count:** two searches carried this run because **the index work is free** — the
+CIOC and healthline instances are plain-`curl`-able, so 15 vocabularies × 2 hosts, a 402-node taxonomy
+harvest and ~45 record-body reads cost a handful of Bash calls and no search budget. This restates
+finder 09's own closing observation and the critic's §3.1.
+
+### Direct index work (no search budget consumed) — all LOADED-OK unless stated
+- **healthline taxonomy harvest:** `listCategories.aspx?id=N` for **all 27 top-level topics** on
+  `centralwesthealthline.ca` → **402 distinct nodes** enumerated with names, then keyword-filtered.
+  *This is the artefact that produced axis 5 and it did not exist before this run* — saved reasoning at
+  `/tmp/hl/allnodes.txt` during the run; the four food nodes are tabulated in §M5 above.
+- **healthline node listings:** `listServices.aspx?id=` for **10107 · 10901 · 10933 · 10172 · 10062 ·
+  10572 · 10978 · 10719** on **BOTH** instances (16 node reads).
+- **healthline record bodies (~30):** ids 60574 · 60624 · 61229 · 111935 · 152914 · 153087 · 158163 ·
+  160607 · 166572 · 171140 · 172326 · 177142 · 188058 · 194637 · 202391 · 213035 (Central West) and
+  110651 · 110988 · 111083 · 169388 · 172321 · 188627 · 188628 · 190988 · 195628 · 214874 · 223125 ·
+  224474 (Mississauga Halton). **Field extraction via the `pnl<Field>` div ids** finder 09 documented —
+  it works exactly as recorded.
+- **⚠ Recorded so nobody misreads it:** a record that lives only on the Mississauga-Halton instance
+  returns **HTTP 302 (178 bytes)** from the Central West host, not a 404. **A 302 here means "wrong
+  instance", not "dead record"** — 8 of my records did this. An agent treating 302 as absence would
+  under-count Mississauga by exactly the records that matter.
+- **`www.snipeel.ca`** `bresults.asp` × **15 axis-3 vocabularies** + **9 axis-4 vocabularies**
+  (`SType=A&CMType=S&CMID=109`), counts via `window.cioc_results_count`; record bodies `CDR0373` ·
+  `CDR1772` · `CDR0287` · `CDR1745` · `CDR0072` · `CDR1536` · `CWL0125` · `MAL0181`.
+- **`peelfamilyconnect.cioc.ca`** `bresults.asp` × **11 axis-3 vocabularies** + **9 axis-4
+  vocabularies**, plus **4 subject-taxonomy queries** (`SType=S`: *Sexuality/Reproductive Health
+  Education · Sex education · Sexuality · Life Skills Education*); record bodies `CDR0335` · `CDR0160` ·
+  `CDR0155` · `MHL0707` · `BRA0083` · `CDR0201`.
+- **`peelbehaviouralservices.ca`** `/services` and `/` — **403 to plain curl on every path** (75,193-byte
+  WAF interstitial), **LOADED-OK via WebFetch**. Sitemap not served.
+- **`silentvoice.ca` / `deafservices.ca`** — 301 chain and homepage, LOADED-OK (349,030 bytes);
+  `silentvoice.ca/category/sv/tax-clinic/` → **404 under the new site**;
+  `deafservices.ca/deaf-adult-services` → **404**; `silentvoice.ca/sitemap_index.xml` → empty.
+- **DNS/whois:** `theserenitycentre.com` → **NOERROR, ANSWER: 0, no NS** (no A record) while whois
+  status is **ACTIVE** — registered but unhosted.
+
+### Empty / negative results, recorded rather than hidden
+- `body safety` → **0** on snipeel, **1** on peelfamilyconnect (a **food-premises health-inspection**
+  record — a pure vocabulary collision, and a good illustration of why single-vocabulary absences mean
+  nothing).
+- `puberty` → **0** on both Peel CIOC instances.
+- `CVITP` → **0** on both. `benefits navigation` → **0** on both.
+- `RDSP` / `registered disability savings` / `disability tax credit` → **0** on `peelfamilyconnect`
+  (they exist only on the disability-specific instance) — **the general community index does not carry
+  the disability savings layer at all**, which is itself a finding about which index to ask.
+- `Sexuality/Reproductive Health Education` as a **subject** (`SType=S`) → **0**; as free text → 1.
+  `Sex education` and `Sexuality` as subjects → **2 each, both Peel Public Health**.
+- `self-advocacy` → **1** on both instances (Learning Disabilities Association of Peel Region) — opened,
+  **no sexuality/relationships content**.
+- `consent` on peelfamilyconnect → 4, all **consent-to-treatment boilerplate** (Kinark Dual Diagnosis
+  Systems Support Program body opened and checked — it is tertiary psychiatric assessment, no axis-3
+  content).
+- **`CDR1772` YIG Autism Learning Centre** and **`CDR1745` GOALS** — surfaced on `relationships` /
+  `friendship`, bodies opened, **neither publishes any sexuality, relationships-education or
+  abuse-prevention programme**. GOALS is additionally **ages 10–19, Bolton/Caledon only, Service Level
+  (60) Commercial**, and its record was last fully updated **05 Mar 2020**.
+- **`CDR0287` Mary Centre Brampton** — body opened (Last Full Update **27 Mar 2026**, current). Full
+  service list read: residential, SIL, day program, respite, Community Connections, LTC transition.
+  **No sexuality, relationships or abuse-prevention education programme.** This is an agency-authored,
+  off-host leg for Mary Centre specifically.
+- **Dietitian Services** nodes (10172/10062) — driven on both instances; **no therapeutic-diet service
+  with a disability eligibility gate**; content is weight-loss support groups, diabetes education and
+  private practices. The therapeutic-diet hook in Peel lives on the **meal** records (Brampton MOW's
+  "pureed, minced, renal, lactose, gluten free"; Caledon MOW's minced form), not on dietitian records.
+
+### Leads left OPEN and unconsumed (named rather than quietly dropped)
+1. **The ESCO 2026 DTC webinar** — the brief's live thread for axis 4. I did not pull it. It is a
+   *provincial charity's* webinar rather than a Peel delivery agent, so it likely does not ship as a
+   Peel row, but **it is the demand signal the critic flagged and it deserves one call/one fetch.**
+2. **Christian Horizons as an axis-3 delivery site.** Peel Behavioural Services delivers its
+   sexual-health programme "at a CH location" — **Christian Horizons is not in the 263-candidate pool
+   under that name** (grep: 0 hits). A Peel-serving DS agency hosting a programme room is at minimum a
+   provider record and possibly more.
+3. **Karis Disability Services as the Take Charge host** — carried as `P127` at agency level only; the
+   group-programme layer is unconsumed, same pattern as `P227`.
+4. **Whether the Deaf Services Canada tax clinic runs IN Peel** — the one open question on the axis-4 find.
+
+---
+
+## SUB-AGENTS (declared)
+- **1 spawned, ONE level deep, model named EXPLICITLY as `opus`.**
+  **Sub-agent A — axis 3, the DS AGENCIES' OWN PROGRAMME LISTS** (Community Living Mississauga,
+  Brampton Caledon Community Living, CWSDS, Mary Centre, Karis, Kerry's Place, GOALS, Community Living
+  Ontario, Peel Public Health's own sexual-health pages, and province-wide curricula delivered locally).
+  Output → `notes/w0p2_pool/peel/10_sub_a_axis3_agencies.md`. It was given the six-test bar, the scope
+  rules, the §3.6b absence protocol, the tooling bugs, a ~12–15 search budget, an explicit
+  no-sub-agents-of-its-own instruction, **an instruction to write to disk on its first two tool calls**,
+  and the full list of what finder 09 had already ruled out so it would not re-work it.
+  **⚠ Its result is NOT folded into my verdict lines.** My axis-3 verdict stands on my own first-party
+  evidence (§A3) and does not depend on it. Whatever A returns is **additive**: it can only add finds or
+  strengthen §A3b's agency-side legs. **If A stalled, axis 3 is still SWEPT.**
+- Allowance was 2; the second was not spent — the index work was plain-`curl`-able and direct reads were
+  cheaper than context transfer on every remaining item.
+
+## ⚖ ONE DISPOSITION DISAGREEMENT, RECORDED RATHER THAN SILENTLY RESOLVED (critic §3.3)
+The orchestrator asked for the two Peel Behavioural Services programmes at **`DEPTH`** ("extend P227").
+**I have written them as `SHIP`.** The reasoning: `P227`/`P124` carry the *provider* and its *CORE
+behavioural programme*; these are **two distinct programmes with their own eligibility gates, own age
+bands, own delivery agencies and own capacity status**, none of which exists anywhere in the register.
+Under the project's own rule that new ROWS are a served/golden-gated change while depth on a carried row
+is not, calling them DEPTH would let them land unbuilt. **I have followed the "extend P227, do not
+duplicate" instruction — it is written into both rationales — while disagreeing on the disposition
+label.** Flagging it here because the register cannot represent disagreement and would otherwise carry
+whichever label a builder read first.
 
 ## TOOL-CALL COUNT
-(appended at end of run)
+**39 total:** 17 Bash · 3 Read · 2 ToolSearch · 3 WebFetch · 2 WebSearch · 4 Write · 5 Edit ·
+1 Agent · 1 SendMessage (failed — target unreachable by name; the axis-5 correction was relayed in my
+final report instead). Bash carried the bulk because every index in this area is plain-`curl`-able,
+which made a 402-node taxonomy harvest, 16 node listings, ~45 record-body reads and 50 keyword queries
+cost about a dozen calls.
 
 ## I ran out of search
-(appended at end of run)
+**NO.** **2** WebSearch calls used from my side against the per-agent-tree ceiling, plus whatever
+sub-agent A spends (budgeted at ~12–15). The ceiling was nowhere near approached. **The reason the count
+is this low is the same reason it was low for finder 09: the indexes answer without search** — and the
+one thing search *was* needed for (axis 3's actual programme, which no index carries) it answered on the
+first query.

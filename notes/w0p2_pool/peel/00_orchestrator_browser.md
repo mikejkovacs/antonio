@@ -2202,3 +2202,79 @@ It removes the last open axis, and it does so **by finding rather than by exclud
 outcome that should most reduce confidence that the area is converged. **Three programmes that two
 thorough sweeps missed were sitting one sitemap away**, so the correct posture going into the second
 critic pass is that **the provider-enumeration gap is probably not unique to this axis.**
+
+---
+
+## 34. ⚑ THE PROVIDER-ENUMERATION GAP REPEATING INSIDE THE FIX — Kerry's Place has 46 Peel-tagged programmes and the register held 3
+
+**Critic 2 caught this live and it is the most important finding of the second pass.** §33 closed axis
+3 by finding three Kerry's Place programmes from a sitemap read. **Finder 10's sub-agent had already
+pulled the real enumeration and nobody consumed it** — the exact §1.11 / §33b defect, happening
+*inside the work that was supposed to fix it.*
+
+**The enumeration, now consumed.** `kerrysplace.org` exposes a **`location` taxonomy** on its
+`product` post type. `wp-json/wp/v2/product?per_page=100&_fields=title,link,location` returns **98
+products**; **term `111` carries 46 of them**, and term 111 is **Peel** — verified by opening
+products in that set and reading their published *Regions* line (PEERS for Young Adults: *"Dufferin,
+Halton, **Peel**, Simcoe, Toronto, Waterloo, Wellington, York"*; Supporting the Self and Online Safety
+both list Peel). **The register carried 3 of the 46.**
+
+### 34a. All 46 Peel-tagged Kerry's Place programmes — the list, committed so it cannot be lost again
+PEERS for Young Adults · Life Skills · Empower Her · Games Night · Going Places · Children's Respite
+Flexible Funding · Out 'N About · **Supporting the Self: A Self-Advocacy Group** · ABA Summer Camp ·
+Creating Champions · Goal Getters · Service Coordination/Coordinated Service Planning · Foundations ·
+Day Supports · Living Life To The Full · Elliott Adult Respite House Program · Children's Respite
+House Program · Supporting Adults in Independent Living (SAIL) · Supported Independent Living (SIL) ·
+Home Share · Clinical Information Meeting (CIM) · Road to Robotics · Trails with eMOTION · Fun with
+Flavours · The Code · FUNdamentals · Home Safety · Sports and Team Skills · My Safe Life ·
+**Online Safety and Video Gaming** · F.I.T. (Fostering Independent Teens) · Let's Connect ·
+Ready 2 Work · Dollars and Sense · Unstuck and On Target © · Keep Calm and Breathe On ·
+PEERS ® for Adolescents · Making Connections · Getting Ready for Groups · Individual Clinical
+Services · Camp · Ready, Willing and Able (RWA) · Transitional Aged Youth – Individualized Support ·
+Consultation Services · Artfully Abstract · Community Training Initiative.
+*(Bold = already in the register. The third carried one, the Autism/Gender/Sexuality workshop, is
+Province-Wide virtual and is not location-tagged.)*
+
+**This is not 46 new rows.** Several are respite and residential lines we cover through other bodies,
+several are clinical fee-for-service, and each still needs the six-test bar. **It is 46 named,
+URL-addressable candidates from one carried agency**, which is the honest size of what one
+provider-enumeration step recovers.
+
+### 34b. ★ PEERS for Young Adults — the axis-3 flagship, and it changes the axis-3 answer
+`https://www.kerrysplace.org/product/peers-for-young-adults/` — LOADED-OK.
+- **"Who is this for? Autistic Adults 18+"** — the ADULT cohort, where Peel's coverage is thinnest and
+  where §33's three finds were weakest (two of them were 8–12 and 10–17).
+- **What it teaches, quoted:** relationship-building including **"dating skills"** and *"developing
+  and maintaining both friendships and dating relationships"*, practised across scenarios, **with
+  separate education sessions for coaches (parents and caregivers)**.
+- **Regions:** *"Dufferin, Halton, **Peel**, Simcoe, Toronto, Waterloo, Wellington, York"*.
+- **Format:** Group · **In-Person & Virtual** · **16 weeks, 1.5 hr/week**.
+- **⚠ COST: "$2000".** By a wide margin the most expensive single programme found anywhere in this
+  sweep, and **an order of magnitude above the $220 sibling groups**. A row naming PEERS without the
+  price would be actively misleading. Whether Passport or OAP funds can be applied to it is
+  unpublished → **phone ledger**.
+- **Oversight:** *"A Registered Behaviour Analyst registered under the College of Psychologists and
+  Behaviour Analysts of Ontario supervises the group."*
+- **Route:** intake form → active sessions on My Community Hub · 1-833-775-3779 · info@kerrysplace.org.
+
+**Axis-3-relevant siblings in the same set, none yet worked:** **PEERS ® for Adolescents** · **My Safe
+Life** · **Life Skills** (personal safety) · **Empower Her** · **Home Safety** · **The Code** ·
+**Making Connections** · **F.I.T. (Fostering Independent Teens)** · **Let's Connect**. Plus the
+Ontario-wide virtual set finder 10's sub-agent named — **Letting In (2SLGBTQ+)**, **Keeping Safe in a
+Digital World**, **Queerly Autistic**.
+
+### 34c. And it repeats at a second provider
+Critic 2's §1.3: **Peel Behavioural Services publishes FIVE programmes; the pool accounts for three**
+(the carried core behavioural programme, plus finder 10's Preventative Sexual Health Education
+Program and Take Charge). **Two are unnamed anywhere in the pool.**
+
+### 34d. What this does to the convergence question — it is the reason to say NOT CONVERGED
+**Two providers, two enumerations, both incompletely consumed, both found by a critic rather than by
+the sweep.** §33c predicted exactly this — *"there is no reason to think the provider-enumeration gap
+is unique to axis 3"* — and it was right within hours.
+**The defect is not that the sweep missed a provider. It is that the sweep repeatedly PULLED an
+enumeration and then failed to consume it** — §1.11 (SEAC rosters), §33b (Kerry's Place sitemap), and
+now §34 (the `location` taxonomy that a sub-agent had already extracted). **Three times, the same
+shape.** The fix for W1/W2 is procedural, not investigative: **any agent that pulls an enumeration
+must write it to the extract in the same turn, and the register build should fail loudly when a
+findings file names entities the extract does not carry.**
