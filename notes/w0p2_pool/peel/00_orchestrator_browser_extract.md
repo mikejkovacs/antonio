@@ -591,3 +591,51 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: Peel's Meals on Wheels operator, with an explicit disability clause in its eligibility and a Supports for Daily Living stream that is effectively attendant care. ⚠ The SMART exercise and supportive-housing streams on the same record ARE seniors-framed — do not carry the whole record as in-scope; the MOW and SDL lines are the ones with a functional rather than an age gate.
 SOURCE_SECTION: 00_orchestrator_browser.md §31; 09_axes_hunt.md axis 5
+
+### 38. Kerry's Place — Autism, Gender and Sexuality: Understanding the Connection (workshop)
+KIND: program
+CATCHMENT: "Province-Wide (Ontario)" — virtual, so no Peel family is excluded by geography. Kerry's Place has three Peel sites and is already carried in the pool (snipeel `CDR0155`; finder 04 record 14).
+DISABILITY_HOOK: audience "Caregivers of Autistic Children Under 18"; content "how a diagnosis of Autism may influence or impact a child or youth's journey with gender and sexual identity" and "supportive strategies that help to empower and validate Autistic 2SLGBTQ+ youth"
+AGES: caregivers of children under 18
+COST: "FREE"
+ROUTE: "Find active sessions on My Community Hub"; first-time users "Fill out our intake form to get started"; 1-833-775-3779 · info@kerrysplace.org
+URLS: https://www.kerrysplace.org/product/autism-gender-and-sexuality-understanding-the-connection-workshop/ — LOADED-OK
+CONTACT: 1-833-775-3779 · info@kerrysplace.org
+CURRENCY_EVIDENCE: live product page with active-session registration through My Community Hub
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no — Kerry's Place is carried; this programme is not
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ★ One of the finds that flips axis 3 from an absence to a find. **Caregiver-facing, free and virtual** — our exact user, with no cost or travel barrier. ⚠ Findability: it lives on a `/product/` URL and appears in NO index — not either healthline, not snipeel — so it is discoverable only from the agency's sitemap.
+SOURCE_SECTION: 00_orchestrator_browser.md §33a
+
+### 39. Kerry's Place — Supporting the Self: A Self-Advocacy Group
+KIND: program
+CATCHMENT: "Regions: Durham, Halton, Peel, Toronto, Wellington"
+DISABILITY_HOOK: "Who is this for? Supported Persons with Autism 8-12"; "Additional Information: ASD Diagnosis required"
+AGES: 8–12
+COST: "$220"
+ROUTE: intake form with the Kerry's Place Intake Team, then "Find active sessions on My Community Hub"; 1-833-775-3779 · info@kerrysplace.org
+URLS: https://www.kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/ — LOADED-OK
+CONTACT: 1-833-775-3779 · info@kerrysplace.org
+CURRENCY_EVIDENCE: live product page; 2 hours/week for 10 weeks, in-person, current session registration via My Community Hub
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Peel named explicitly in the Regions field. Content covers "sensory profiles, character strengths, neurodiversity, and self-advocacy tools… create a personal profile that they can use to advocate for their needs at school, recreational activities, and in the community" — **self-advocacy is the abuse-prevention primitive on this axis**. Fee-charging, but Kerry's Place is a non-profit DS agency we already carry, so the fee is a fact for the row rather than a scope exclusion.
+SOURCE_SECTION: 00_orchestrator_browser.md §33a
+
+### 40. Kerry's Place — Online Safety and Video Gaming
+KIND: program
+CATCHMENT: "Regions: Durham, Halton, Peel, Toronto, Wellington"
+DISABILITY_HOOK: "Who is this for? Autistic Children/Youth 10-17"; "Additional Information: ASD diagnosis"
+AGES: 10–17
+COST: "$220"
+ROUTE: intake form, then My Community Hub; 1-833-775-3779 · info@kerrysplace.org
+URLS: https://www.kerrysplace.org/product/online-safety-and-video-gaming/ — LOADED-OK
+CONTACT: 1-833-775-3779 · info@kerrysplace.org
+CURRENCY_EVIDENCE: live product page; 2 hours/week for 10 weeks, in-person
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Covers "cyberbullying, using apps, sharing on social media, internet exploration and online gaming" — **online safety is abuse prevention in the medium where this population is most exposed**, and it is the only such programme found anywhere in Peel. Peel named explicitly.
+SOURCE_SECTION: 00_orchestrator_browser.md §33a
