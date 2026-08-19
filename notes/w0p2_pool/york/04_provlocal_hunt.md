@@ -97,6 +97,45 @@ Consultation Services.
 | `https://www.centralhealthline.ca/aboutus.aspx` | **404** | Abandoned; the OHT page gave a better first-party answer. |
 | `https://ontariohealthathome.ca/find-my-local-office/` postal lookup | JS widget | **NOT DEFEATED** — no scrapeable endpoint found. The decisive municipality→office test is therefore unresolved by me; see NOT SETTLED. |
 
+### Employment Ontario (assigned deliverable — I ran this MYSELF as insurance, see the duplication note)
+| URL | Result |
+|---|---|
+| `https://wcgservices.com/our-programs/employment-ontario-service-system-manager/` | LOADED-OK — ⭐ **WCG Services is the SSM for the York catchment** (also Peel, Ottawa, Toronto) |
+| `https://eoworks.ca/about-us/service-providers/` | LOADED-OK — ⭐ **the full York roster: 12 providers, 5 with a disability designation** |
+| `https://eoworks.ca/jobseekers/locations/` | LOADED-OK **but the location finder is a JS dropdown — organisation names only, NO addresses or phones. NOT DEFEATED.** |
+| `https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=36897` | **403 to WebFetch → DEFEATED via `https://r.jina.ai/https://…`** (inner scheme kept https, per the brief). ⭐ York Region council staff report, **16 Sept 2022** |
+
+**Duplication note (declared honestly):** Employment Ontario was assigned to sub-agent B. B's output
+file had not advanced past its Item 2 for a long stretch, so I ran the item myself rather than risk
+an assigned deliverable landing nowhere, then messaged B to **skip Item 3** and spend its remaining
+budget on ODSP offices instead. Cost: a handful of duplicate calls. Benefit: the deliverable is
+secured regardless of what B returns.
+
+### Ontario Health atHome — the neighbour check sub-agent B did NOT run
+| URL | Result |
+|---|---|
+| `https://www.centralwesthealthline.ca/listServices.aspx?id=10121` | LOADED-OK — region facets include **"North Etobicoke, Malton, West Woodbridge"** |
+| `…?id=10121&region=NorthEtobicokeMaltonWestWoodbridge` | LOADED-OK — returns the **Brampton** office (199 County Court Blvd, 905-796-0040) serving that area from outside it |
+
+B checked Central **East** as its negative control; the plausible claimant for Woodbridge was Central
+**West**. Running it turned a two-way disagreement into a correctly-scoped flagged edge. **Method
+lesson: check BOTH neighbours, not just the adjacent one you happen to be thinking about.**
+
+### Child and youth mental health lead agency
+| URL | Result |
+|---|---|
+| `https://www.kinark.on.ca/about-us/lead-agency/` | LOADED-OK — ⭐ **Kinark is the MCCSS-appointed Lead Agency for the "York, Durham, and Haliburton/Kawartha Lakes/Peterborough service areas"**, and the page publishes the designated **York Core Service Providers** roster. Most recent date on the page: **2023/24** |
+
+Found by searching the **provincial structure**, not the agency. My working hypothesis (from
+third-party "largest children's mental health agency in York" phrasing) was that **York Hills** held
+it. **That was wrong, and the flag I had put on it is what caught it.**
+
+### Mackenzie Health — Centre for Behaviour Health Sciences
+| URL | Result |
+|---|---|
+| `https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences` | LOADED-OK — ⚠ **no date published** |
+| `…/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services` | LOADED-OK — ⚠ **no date published** |
+
 ### Other pages named on the government's own APSW guidance
 `https://www.ontario.ca/page/policy-guidelines-adult-protective-service-worker-program` — LOADED-OK,
 **last updated 13 April 2026**.
@@ -174,15 +213,35 @@ Consultation Services.
   Treat its provider attributions as leads, not as designations — which is exactly what happened
   with YRPSLP: the registry implies York Region holds it; **Oak Valley Health actually does.**
 
-## WebSearch budget
-Did **not** exhaust the ~200-call per-agent-tree ceiling on my own account (approx. 11 WebSearch
-calls by the lead agent). ⚠ The tree budget is shared with sub-agents A and B — see the STATUS
-section for their reported counts.
+## WebSearch budget — NOT exhausted, and the tree stayed well inside the ceiling
+**This sweep did NOT run out of search, so it is a CONVERGED sweep, not a truncated one** — the
+brief requires that distinction to be explicit.
+- Lead agent: **~16 WebSearch calls**.
+- Sub-agent A: **6** (reported; its own cap was 45).
+- Sub-agent B: not yet reported at the time of writing (its cap was 45).
+- **Tree total well under the measured ~200-call per-agent-tree ceiling.**
+
+Search was deliberately kept as a *disambiguation* tool. The heavy lifting was direct URL probing and
+link-graph enumeration, per the brief's OR-match under-recall rule.
+
+## Community-index cap rule — why it did not bite here, stated explicitly
+The brief requires naming which queries hit an index cap. **None did, because I did not rely on
+community-index keyword search for enumeration at any point.** The two index-shaped sources I used
+were both read exhaustively rather than queried:
+- **York Region's Early Years Support Services Registry** — a paginated registry, `?page=0..5`, and
+  I (and sub-agent A independently) read **every page / all 51 entries**. That is an enumeration.
+- **CIOC / healthline records** — used only to *open named records*, never as a keyword search whose
+  result count I would have had to trust.
+I did identify the platforms first, as the brief requires: `centraleastontario.cioc.ca` is an
+**OpenCIOC** instance operated by 211 Central East Ontario / Findhelp Information Services (it has
+since migrated to `cc.search211.ca`), and `centralhealthline.ca` / `211central.ca` are the
+Central-area directories. **I never wrote an absence off any of them.**
 
 ## Lead agent tool-call count
-Approximately **34** tool calls (3 Read, 1 ToolSearch, ~11 WebSearch, ~25 WebFetch, 4 Bash, 3 file
-writes/appends, 2 Agent spawns — overlapping because several were issued in parallel batches).
-Ran roughly one working session.
+Approximately **50** tool calls (3 Read, 3 ToolSearch, ~16 WebSearch, ~24 WebFetch, ~8 Bash,
+~10 file writes/edits/appends, 2 Agent spawns, 1 SendMessage — the total is approximate because many
+were issued in parallel batches). Ran roughly one extended working session, spanning a spend-limit
+pause and resume.
 
 ---
 
