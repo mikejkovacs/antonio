@@ -230,10 +230,10 @@ are written by the row build, not here** — this records what the sweep establi
 
 | cell | what the sweep established |
 |---|---|
-| `discretionary_health_benefits` | **PRESENT.** The OW Adult Dental Program is the anchor, with quoted eligibility, caps and deadlines (§1.3). ⚠ The **non-dental** menu — vision, hearing aids, prosthetics and orthotics, medical transportation, special diet, guide dog, funerals and burials, a "Breast Pump Discretionary Benefit" — had **no York source found** and went to the gap-filler. The MANDATORY-vs-DISCRETIONARY split that decided Toronto's answer is **not yet settled for York**. |
-| `public_health_dental` | **PRESENT**, with a shape caveat that changes the answer: what is established is a Region-administered **benefit** delivered through Accerta and private practitioners, **not a public-health clinic**. Whether York Region Public Health operates clinic *sites* is a separate question. Healthy Smiles Ontario covers ≤17 with **ACSD auto-enrolment**. |
-| `residential_care_subsidy` | **PRESENT** — **"Housing with Supports", 22 homes, all northern**. The Peel sweep's local naming transferred exactly, which is itself a reusable finding: search the local *name*, not the grid cell's name. |
-| `oh_athome_branch` | Owned by finder 04; the inventory header "OH atHome: Central" was **CONFIRMED CORRECT** with one edge flag. |
+| `discretionary_health_benefits` | **PRESENT and now fully sourced.** The OW Adult Dental Program is the anchor (§1.3), and the gap-filler recovered the rest: a full **11-page Funerals and Burials handbook (May 2025)** with every rate, a full **Vision Care Fee Schedule** with caps, and the **Breast Pump Discretionary Benefit**. **The MANDATORY-vs-DISCRETIONARY split that decided Toronto's answer is settled for York in the Region's own words: _"You cannot appeal an eligibility decision for a benefit that is discretionary"_**, with a 30-day internal review. ⚠ Two traps in the funerals benefit worth carrying: signing a contract first **voids** it, and claiming the CPP death benefit **delays or reduces** it. Non-recipients are admitted on an estate test — the same open door as the dental program. |
+| `public_health_dental` | **PRESENT on BOTH shapes, and the count was wrong.** A Region-administered **benefit** through Accerta and private practitioners, **and** public-health **clinic sites**. york.ca publishes four addresses while its own prose says five; finder 03 flagged the contradiction and provisionally read northern York as having no clinic. **The fifth is real** — *"Dental Clinics - Sutton", 20849 Dalton Rd, Georgina*, Children and Youth Dental 0–17, **Fees: None**, record updated 2025-11-24. So **five is right, the defect is york.ca's Locations block, and northern York does have a clinic** — the opposite of the tentative reading. Healthy Smiles Ontario covers ≤17 with **ACSD auto-enrolment**. |
+| `residential_care_subsidy` | **PRESENT** — **"Housing with Supports", 22 homes, all northern**, found independently by two finders. The Peel sweep's local naming transferred exactly, which is itself the reusable finding: **search the local *name*, not the grid cell's name.** |
+| `oh_athome_branch` | **CONFIRMED** — the inventory header "OH atHome: Central" is correct, with one edge flag. ⚠ And the critic added a fact that changes how the row reads: **Ontario Health atHome is a designated public service agency under the French Language Services Act (O. Reg. 398/93 item 158) with _no scoping clause at all_.** |
 
 Also moved: **`respite_provider` filled** (§1.1) · **`snow_or_yard_assistance` is NOT absent** — 5 of 9
 municipalities run one and we carry none · **`camp_subsidy` filled** · **`adapted_inclusive_recreation`
@@ -272,4 +272,50 @@ filled for all nine municipalities** · **`recreation_fee_subsidy`** settled for
 
 ## 8. Timings, cost and the circuit breaker
 
-*(Filled on completion — see §7.)*
+**Self-reported tool calls, tree-wide** (each finder's own count, sub-agents included where declared):
+
+| agent | calls |
+|---|---:|
+| 01 municipal (killed by an API limit; + sub-agent A) | ~40 |
+| 02 211/community index | ~78 |
+| 03 CMSM (+ 2 sub-agents) | ~33 |
+| 04 provincial → local (tree, 2 sub-agents) | ~186 |
+| 05 news + council (52 self / 108 tree) | ~108 |
+| 06 agency snowball | ~78 |
+| 07 named blind spots | ~78 |
+| 08 gap-filler (62 self / 99 tree) | ~99 |
+| 09 Fable critic | ~55 |
+| pool consolidator | ~60 (est.) |
+| axes 10 / 11 / 12 | *in flight* |
+| orchestrator (browser lane, adjudication, assembly) | ~125 |
+| **running total** | **~940**, plus the three axis sweeps and critic #2 |
+
+**Against the E0c full-area baseline of 2,715: ~35% so far, projected ~45–50% at completion.**
+**Circuit breaker (~2,400): NOT approaching.** Even with three axis sweeps and a second critic the
+projection lands near ~1,300.
+
+### ⭐ The cost finding that inverts Toronto
+**The binding constraint on this sweep was the CONCURRENCY ceiling, not the WebSearch ceiling.**
+
+Toronto's dossier warns that its low tool-call count was *partly a bound, not an efficiency* — four
+finders hit the 200-call WebSearch ceiling and named work they never reached. **York is the opposite.**
+Finder 08 used **zero** WebSearch calls itself and its tree used **8, against a ~200 ceiling**; finders 05
+and 06 also reported budget unexhausted. Meanwhile **six sub-agent spawns were refused** with
+`Concurrent subagent limit reached`, one finder was killed outright by an API limit, and a **host sleep at
+~16:09 killed three more agents mid-response**.
+
+Two consequences worth carrying to the next wave:
+1. **A low tool-call count no longer implies truncation.** Here it implies *method* — the gap-filler
+   enumerated 87 meetings across 3 years in **three scripted calls** and York's entire 3,292-URL sitemap
+   in two, because it found structured endpoints instead of searching. Search-ceiling accounting measures
+   the wrong thing when an agent stops searching.
+2. **At wave scale, parallelism is what rations a sweep.** With 20 concurrent agents shared across several
+   areas, the sixth refused spawn is a real coverage loss. Finder 08's response is the pattern to
+   standardise: when a spawn was refused it **executed the sub-agent's scope itself and said so in the
+   hunt record**, which is why axes 3 and 6 landed at all.
+
+### Survival
+The host sleep is the second measured instance of runbook v1.13's write-early rule paying out. Finder 07
+kept 48 KB, the gap-filler kept its grants sub-agent's output, and the consolidator — which had written
+nothing — lost everything and restarted. On resume it was switched to **commit one modality at a time**,
+which is the fix Toronto's PARTIAL register earned.
