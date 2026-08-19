@@ -447,7 +447,7 @@ CONTACT: Township admin 705-487-2171
 CURRENCY_EVIDENCE: the delivery-agent change is stated twice, verbatim, on the Township's own live page
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: yes (`prog_oro_medonte_rec_assist`)
-SUGGESTED_DISPOSITION: SHIP (as a correction to the carried row)
+SUGGESTED_DISPOSITION: SHIP (as a CORRECTION to the carried row — the no-disability-hook question does not arise here, the row already ships; what is being changed is its ROUTE field)
 RATIONALE: **If our row sends a family to the Township, the route is wrong** — applications now go to We Are The Villagers. This is a live failure moment on a row we already serve. Our existing note already says "administered via We Are The Villagers (Policy POL-PR-014)", so the partnership is known; what needs checking is whether the row's ROUTE field sends the user to the right place, and whether any dollar figure we carry is still sourced.
 SOURCE_SECTION: 01_sub_north.md — SECTION 1
 
@@ -817,7 +817,7 @@ CONTACT: Service Collingwood 705-445-1030
 CURRENCY_EVIDENCE: live 2026 site build
 FINDER_CONFIDENCE: high on currency
 ALREADY_CARRIED: yes (`prog_collingwood_affordable_rec`)
-SUGGESTED_DISPOSITION: SHIP (as a URL repoint + scope-of-use enrichment)
+SUGGESTED_DISPOSITION: SHIP (as a CORRECTION to the carried row — a URL repoint + scope-of-use enrichment; the no-disability-hook question does not arise here, the row already ships)
 RATIONALE: Our row carries a known-unstable URL and a note to "capture the stable page at refresh". **This is that capture.** Also newly captured: the full scope of eligible uses (swim/skate passes, swimming lessons, Museum day-camps, community recreation, minor sports). The two unloaded PDFs are the remaining place a disability hook could hide — worth one follow-up fetch before the category question is called finally settled.
 SOURCE_SECTION: 01_sub_southwest.md — SECTION 1C
 

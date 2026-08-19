@@ -589,5 +589,5 @@ Search-free hunt. **I made ZERO WebSearch calls.** Every entity was reached by d
 - **Ran out of search: NO — I never used WebSearch at all. 0 of the ~200-call shared ceiling consumed by this sub-agent.**
 - **Tool calls: 31.** 1 × ToolSearch, 29 × Bash (each running 1–8 curl fetches; ~85 HTTP requests total), 1 × Write. No WebSearch, no WebFetch, no Chrome MCP.
 - **Runtime:** single continuous session, no interruption.
-- **Candidates recorded: 25.** By confidence — **HIGH 8**, MEDIUM 11, LOW 6. Plus 9 verified negatives / corrected hypotheses and 8 open items.
-- **Net-new to the project: 25 of 25.** The project carried no Indigenous entity before this sweep.
+- **Candidates recorded: 32.** By first-word confidence rating — **HIGH 10**, MEDIUM-HIGH 3, MEDIUM 14, LOW-MEDIUM 1, LOW 4. Plus 9 verified negatives / corrected hypotheses and 8 open items.
+- **Net-new to the project: 32 of 32.** The project carried no Indigenous entity of any kind before this sweep.
