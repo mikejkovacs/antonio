@@ -1,0 +1,211 @@
+# York — orchestrator browser passes (in-app Browser pane, serial, 2026-08-19)
+
+The orchestrator owns the browser lane. These are pages that fetch-only finders cannot read
+(Cloudflare challenges, JS-rendered lists) or that settle a cross-area fact the finders were
+told not to re-discover.
+
+---
+
+## B1. respiteservices.com — the closure page, read in a browser. YORK'S HOST IS YSSN.
+
+**URL:** `https://respiteservices.com/` — LOADED-OK (browser). Footer: "Copyright © 2025
+respiteservices.com."
+
+The notice, quoted: *"effective April 1, 2025, this site no longer operational. The Geneva
+Centre in Toronto, which has hosted the site since its launch, has made the difficult decision
+to end their role as owner and host of this site."* … *"Recognizing the importance of this
+service to families across the province, alternative solutions are being explored."*
+
+**The host-site table names York:**
+
+| Community | Host Agency | Contact |
+|---|---|---|
+| **York** | **Your Support Services Network** | Developmental Services Access Department, `DSAccess@yssn.ca` |
+
+Also confirms, for cross-area consistency: Hamilton → Rygiel Supports (matches our corrected
+`loc_rygiel_supports` note); Halton → CWSDS; Peel → Child Development Resource Connection Peel
+(`infopeel.ca/respite`); Simcoe → Empower Simcoe **and** Catulpa. **Toronto appears nowhere in
+the table** — the Toronto dossier §3.2 absence stands.
+
+**Consequence for York:** the `respite_provider` coverage cell is FILLED, not absent. York
+families have a live route where Toronto families do not. It is a DEPTH addition to the row we
+already carry (`loc_yssn_passport` — Your Support Services Network), not a new organisation.
+
+---
+
+## B2. ⭐ The successor Toronto could not find — RESPITE NOW — is live and YSSN uses it for York
+
+**This is the single most valuable thing in this browser pass.** The Toronto sweep recorded
+respiteservices.com's closure with *"alternative solutions are being explored"* and could name
+no successor. A successor exists, it is operating, and York is inside it.
+
+### YSSN — Respite for Families
+- **URL parent:** `https://yssn.ca/coordination-services/peer-and-caregiver/respite-for-families/` — **LOADED-OK** (browser, 2026-08-19)
+- **What it is:** YSSN's respite access service for York Region — a Respite Access Facilitator
+  plus a matching app.
+- **Disability hook, quoted:** *"YSSN's respite services helps adults and families caring for a
+  loved one with developmental disabilities get support in their home or out in their community."*
+  Eligibility is gated: *"Connect with DS Access at 905-953-8354 or email DSAccess@yssn.ca to see
+  if you are eligible."*
+- **The app, quoted:** *"Register with Respite Now, a free app that connects people looking for
+  respite with local workers who match their needs. You can choose a worker based on their skills,
+  experience, and availability, then pay them directly."* … *"Services are flexible and inclusive."*
+- **Cost:** the app is free; **workers are paid directly by the family** — i.e. this is the
+  spend-side route for Passport / SSAH dollars, which is exactly why it matters to us.
+- **Contacts (from that page):** Respite Access Facilitator — DS Access, **905-953-8354**;
+  Respite Access Facilitator — Respite Now, **Natalia Annenkova, 905-898-6455 ext. 2265,
+  `NAnnenkova@yssn.ca`**.
+- **Currency evidence:** page live and rendering 2026-08-19; site footer "© 2026 YSSN".
+
+### Respite Now (the platform itself)
+- **URL:** `https://respite-now.com/` — **LOADED-OK** (browser; the front page is JS-rendered and
+  returns an almost-empty `<article>` to a text extractor — a fetch-only agent reading this site
+  would report it as blank. Method: `javascript_tool` on `document.body.innerText`.)
+- **Who runs it:** **Community Living Trent Highlands**, 223 Aylmer Street North, Peterborough,
+  ON K9J 3K3, (705) 743-2411, `info@respite-now.com`. Second contact: Community Living & Respite
+  Northumberland, 275 Cottesmore Ave., Cobourg, ON K9A 4E3, (905) 372-4455.
+- **What it is, quoted:** *"Respite Now connects caregivers and families with independent support
+  workers in their community—making care meaningful, flexible, and reliable."* Mission: *"Respite
+  Now supports families to gain access to respite opportunities."*
+- **Partner logos on the front page** (several of them former respiteservices.com host agencies,
+  which is the evidence that this is the successor and not a parallel product): Community Services
+  Belleville and District · Inclusion Northumberland · **Family Respite Services Windsor-Essex** ·
+  Community Living and Respite Northumberland · **THRIVE Child Development Centre** · PH Durham ·
+  Community Living Prince Edward · **Wesway**.
+- **Currency evidence (dated):** a posted caregiver information session, *"Date: May 22 2026,
+  Location: 12 Moira St. Belleville"*; iOS and Android app listings linked (`id1473623410`).
+- ⚠ **YSSN is not visible in the partner carousel** (it rotates; only 8 logos were captured). The
+  York link is established from **YSSN's own page**, which is the stronger source anyway.
+
+**Proposed disposition:** SHIP as depth on the YSSN row + a candidate row for Respite Now as the
+respite-matching registry serving York. **And a cross-area note for the Toronto dossier §3.2 and
+for W1/W2:** "no successor host as of 2026-08" is now too strong province-wide — the correct
+statement is that a successor platform (Respite Now) exists and is in use in several regions,
+**and Toronto is still not one of them**. Do not edit the Toronto row from here; flag it.
+
+---
+
+## B3. YSSN — the organisation, re-read (corrections to `loc_yssn_passport` / `loc_yssn_crisis`)
+
+**URL:** `https://yssn.ca/` — LOADED-OK (browser).
+
+- **Address:** 240 Edward Street, Unit 3, Aurora, ON L4G 3S9. **Tel: 905-898-6455 · Toll free:
+  1-866-257-9776 · `helloyssn@yssn.ca`.**
+- **Crisis:** *"In Crisis? Call 1-855-310 COPE (2673)"* — plus a **Crisis Live Chat** on every page.
+- Quoted history: *"In July 2011, YSSN was designated as Developmental Services Ontario for the
+  Central East Region. Most recently, in 2023 YSSN became founding partner in Canada's 9-8-8
+  Suicide Crisis Helpline."*
+- **YSSN is one organisation doing far more than the two rows we carry suggest.** Its own service
+  tree (enumerated from the site's link graph, so it is a complete list, not a sample):
+  - **Access Services:** Streamlined Access · **DSO CER** · Developmental Services Access
+  - **Coordination Services — Mental Health:** Case Management · **Dual Diagnosis Services** ·
+    Flexible Support Service · Groups and Workshops · Individualized Supports
+  - **Coordination Services — Developmental Services:** Case Management · **Children's Case
+    Coordination** · Dual Diagnosis · Facilitation Services · **Foundational Family Services** ·
+    Groups and Workshops · **Passport Program**
+  - **Peer and Caregiver:** **Family Peer Mentors** · Peer Support · **Respite for Families**
+  - **Crisis Services:** 310-COPE · **Crisis Beds** · Mobile Crisis Response Teams · Call
+    Diversion Unit · 9-8-8 partnership
+- **Named event with a date:** *"DS Resource Days 2026 — Need help understanding the developmental
+  services system? Book a free 1-hour session"* (event page `/event/ds-resource-days-2026/2026-08-20/`).
+  A free 1:1 navigation session run by the DSO operator is directly product-relevant.
+
+**Disposition:** DEPTH on `loc_yssn_passport` and `loc_yssn_crisis` — several of these streams
+(Crisis Beds, Dual Diagnosis, Foundational Family Services, Family Peer Mentors, Children's Case
+Coordination, Respite) are separately answerable services we do not currently name. Finder 06 owns
+the agency snowball; this is the anchor-org enumeration handed to it.
+
+---
+
+## B4. ⭐ CORRECTION to `loc_loft_community_services` — York does NOT route via The Access Point
+
+**URLs:** `https://loftcs.org/housing/` — **LOADED-OK in the browser** (Cloudflare challenge blocks
+curl and r.jina.ai, as our row already notes; `read_page` returns an empty tree on this site, so the
+working method is `javascript_tool` on `document.body.innerText`).
+
+**LOFT's own catchment prose, quoted:** *"Our services can be accessed through a referral system,
+based on location. If you are in Toronto or **York Region**, apply using the buttons below. The
+application form is available online or on paper. Our Simcoe/Muskoka Region services are available
+by referral only through our hospital and shelter partners."*
+
+**The two buttons resolve to different bodies** (hrefs read off the DOM):
+- `ACCESS TORONTO SERVICES` → **theaccesspoint.ca**
+- `ACCESS YORK REGION SERVICES` → **yssn.ca/access-services/**
+
+⚠ **Our row's note currently says "Toronto/York applications route via The Access Point." That is
+WRONG for York.** York's route is YSSN Streamlined Access. Two consequences: (1) the catchment
+extension to York is confirmed by LOFT's own prose — extend `loc_loft_community_services`, do not
+duplicate it; (2) the routing sentence in that row must be split by area or a York family is sent
+to a Toronto intake that will not take them.
+
+Also confirmed on the same page: charity registration **13058 6605 RR0001**, footer "© 2026 LOFT
+Community Services", and the High Support eligibility we already quote (*"individuals whose serious
+mental health issues or other complex challenges prevent them from living independently"*).
+
+---
+
+## B5. ⭐ STREAMLINED ACCESS (YSSN) — York's single access point for mental health, addiction, dual diagnosis AND supportive housing
+
+**Not in the inventory. This is the biggest structural gap the browser pass found.** It is York's
+equivalent of Toronto's The Access Point, and every mental-health supportive-housing answer for a
+York family runs through it.
+
+- **URL:** `https://yssn.ca/access-services/streamlined-access/` — **LOADED-OK** (browser, 2026-08-19).
+  Parent `https://yssn.ca/access-services/` LOADED-OK.
+- **What it is:** a single coordinated-access service that assesses eligibility once and refers into
+  mental-health, addiction, dual-diagnosis and supportive-housing programs across York.
+- **Catchment, quoted:** *"If you are 16 years and older living in **York Region or South Simcoe**
+  and need help with your mental health and/or addiction, we can connect you to resources and
+  housing supports in your community."* ⚠ **A catchment shape a municipality list cannot express** —
+  it spans a second CMSM (South Simcoe), and the FAQ adds: *"If you live outside of the service
+  Regions, you may apply for services if you are planning on moving to the area within the next 3
+  months. However, you will not receive service until you are living within York Region or South
+  Simcoe."*
+- **Disability hook — the eligibility prose, and it was inside a COLLAPSED ACCORDION** (invisible to
+  `get_page_text` and to every fetch-only agent; recovered by walking the DOM):
+  > *"To apply for services and supports through Streamlined Access, you must: Have a serious mental
+  > health concern, and/or addiction, and/or **dual diagnosis (mental illness and developmental
+  > disability)**; Are 16 years of age or older and live in York Region or South Simcoe.
+  > Additionally, if you are applying for any of the housing supports programs you must be: willing
+  > to accept some level of support from the housing provider."*
+
+  This clears the project's serious-mental-illness scope test (README §"two scope questions"): the
+  gate is *serious* mental health concern, and dual diagnosis is named explicitly. The service page
+  also states it will *"Give support for people with developmental disabilities who also have mental
+  health and/or addiction concerns."*
+- **Ages:** 16+. (ACTT 16+; PACTT 55+ — the PACTT stream is out of our 0–65 frame only at its upper end.)
+- **Cost, quoted:** *"There are no fees for our services."*
+- **Programs you can be referred into, quoted:** Intensive Case Management · *"Assertive Community
+  Treatment Teams (ACTT) and Psychogeriatric Community Treatment Teams (PACTT) — If you have a
+  serious mental illness, are experiencing the effects of psychosis, and have a history of
+  hospitalizations, ACTT (for people 16 years and older) … can help you with your recovery by
+  providing you with psychiatric treatment, rehabilitation, and support"* · Supportive Housing for
+  People with Mental Health Needs.
+- **The housing itself, quoted:** *"Housing is for individuals with a mental illness and/or
+  addictions who need support to live independently. Units are shared accommodation, are found
+  throughout York Region, and are staff supported. The intensity of support may vary depending on
+  your needs."*
+- **Waitlist reality, quoted (operational layer, worth carrying):** *"We are unable to provide exact
+  wait times as they are based on programs and their availability. Once you are confirmed eligible
+  you will be placed on a wait list for the services you have applied for."*
+- **Crisis boundary, quoted:** *"If you need immediate mental health support, please call
+  1.855.310.COPE (2673) or your local emergency services… If you are already receiving services
+  through Streamlined Access, you may be eligible for short-term support (30-90 days)."*
+- **How to apply:** online application form on the page (or by phone).
+- **Contact:** **Tel 289-340-0348 · Toll-free 1-844-660-6602 · Fax 905-898-6457 · open Monday to
+  Friday 8:30 a.m.–8:30 p.m.** Office: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9.
+- **Currency evidence:** page live 2026-08-19; site footer "© 2026 YSSN".
+- **Confidence:** HIGH — six tests all met from the responsible body's own site.
+
+### The partner list is itself an agency index — four bodies we do not carry
+Quoted: *"Streamlined Access is a partnership made up of YSSN, **Canadian Mental Health Association
+(CMHA)—York and South Simcoe**, LOFT Community Services, **Addiction Services Central Ontario**,
+**Krasman Centre**, and **Southlake Regional Health Centre (SRHC)**."*
+
+Of those, **CMHA York and South Simcoe · Addiction Services Central Ontario · Krasman Centre** are
+not in the York inventory. Krasman Centre in particular is a peer-run consumer/survivor organisation
+— a category with zero coverage in York. **Handed to finder 06 (agency snowball) to work up to the
+six-test bar; do not assume they ship on this mention alone.**
+
+**Proposed disposition:** SHIP (Streamlined Access as an `intake_routing` row for York) + a
+correction to `loc_loft_community_services` + three NEEDS-VERIFICATION agency leads.
