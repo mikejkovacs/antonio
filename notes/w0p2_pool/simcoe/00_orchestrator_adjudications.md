@@ -307,3 +307,53 @@ its *summary of its own evidence* drifted one notch stronger. Toronto's critic c
 pattern (a finder recommending Halton re-open a row on a directives page whose scope banner it had
 not captured). **Read the quote, not the rationale** — including when both were written by the same
 competent agent in the same record.
+
+---
+
+## ADJ-11 — a THIRD cross-area axis assigned mid-sweep: SEAC membership lists (finder 08)
+
+Cross-area alert from **York's critic**, actioned 2026-08-19 before the Simcoe critic runs. Logged
+here so the critic can see the axis was assigned deliberately rather than reached by luck — and so
+the next area inherits the reason, not just the task.
+
+**The mechanism.** A Special Education Advisory Committee must by regulation seat representatives of
+**local associations**, and every Ontario board publishes that membership as a single page. **That
+page is a curated list of the condition-specific parent organisations that actually operate in the
+area, compiled by people who know.** Measured twice now: York's critic got **5 uncarried bodies from
+one page-load**, and E0c's Halton run found the area's Down syndrome association this way *after the
+community index had reported it did not exist* — i.e. it beat a false absence produced by the
+highest-recall modality we have.
+
+**Simcoe has five boards, one of which exists nowhere else in the province:** SCDSB · SMCDSB ·
+CSC MonAvenir · CS Viamonde · **the Penetanguishene Protestant Separate School Board**, Ontario's
+only Protestant separate board. **No area sweep has ever encountered one**, so there is no prior
+method for it and its result — finding or absence — is new information either way.
+
+Finder 08 also carries two axes that ride along cheaply on the same hunt: **condition-specific parent
+associations** generally (Learning Disabilities Association and Down syndrome chapters are the two
+classes most often present locally and most often missed), and **volunteer/community transport**
+(York's "Routes Connecting Communities" class — we carry only Community Reach for north Simcoe and
+New Tecumseth's own programme, leaving eleven rural townships unaccounted for).
+
+**A standing instruction given to finder 08, worth keeping for every area:** a SEAC list naming an
+association is evidence it existed when the list was written, **not** evidence it runs today —
+parent associations are volunteer-run and go dormant quietly. Each name must be dated separately
+against the association's own presence, or recorded honestly as NEEDS-VERIFICATION.
+
+**And a live test of a standing fact:** finder 02 established **epilepsy as a verified absence** for
+Simcoe (the York branch's catchment page lists nine York municipalities, none in Simcoe; the Barrie
+office has closed). **If any board's SEAC seats an epilepsy association, that refutes it** — which
+is exactly how Halton's false absence was caught. Finder 08 has been told to report it as a
+correction if so.
+
+### The running tally of cross-area axes folded into this sweep
+| axis | source | assigned to |
+|---|---|---|
+| Indigenous · francophone · EarlyON specialized · fee-for-service DS | Toronto critic | finder 07 |
+| epilepsy · home-delivered meals | Hamilton critic | finders 02 and 06 |
+| SEAC membership · condition-specific parent associations · community transport | **York critic** | **finder 08** |
+
+**Three of the six covered areas have now exported an axis into this sweep**, which is a result about
+the method rather than about Simcoe: **the critic step is functioning as a shared, accumulating
+checklist across areas, not just as a per-area gate.** Worth stating in the plan — it is the
+strongest argument yet for running the critic on every area rather than treating it as optional.

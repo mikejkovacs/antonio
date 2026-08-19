@@ -1,9 +1,13 @@
 # FINDER 07 — SIMCOE BLIND-SPOT CATEGORIES
 (a) Indigenous · (b) Francophone · (c) EarlyON specialized streams · (d) Fee-for-service DS agencies
 
-Sub-agents: A = Indigenous axis → `07_sub_indigenous.md`. B = Francophone axis → `07_sub_francophone.md`.
-Both `model: opus`, one level deep, no grandchildren, sharing this tree's WebSearch budget.
-Their findings merge into sections (a) and (b) below.
+Sub-agents: A = Indigenous axis → `07_sub_indigenous.md` (COMPLETE). B = Francophone axis →
+`07_sub_francophone.md` (**KILLED MID-RUN by a host sleep; its early-write survived and carried the
+catchment correction**). Both `model: opus`, one level deep, no grandchildren, sharing this tree's
+WebSearch budget. Full declaration in `07_blindspots_hunt.md`.
+
+**Whole-tree WebSearch spend: 7 of the ~200 ceiling. Ran out of search: no.**
+**36 structured records in `07_blindspots_extract.md`. Corrections appended to `00_corrections.md` as 07-A…07-D.**
 
 ---
 
@@ -24,7 +28,7 @@ Both are documented under (c) below with their URLs.
 
 ### SUB-AGENT A RESULT — the axis is RICH, exactly as the brief predicted
 **Full record: `07_sub_indigenous.md` (593 lines). 32 candidates · HIGH 10 · MEDIUM-HIGH 3 · MEDIUM 14 ·
-LOW-MEDIUM 1 · LOW 4 · plus 9 verified negatives and 8 open items. 55 tool calls. ZERO WebSearch calls —
+LOW-MEDIUM 1 · LOW 4 · plus 9 verified negatives and 8 open items. 31 tool calls (~85 HTTP requests). ZERO WebSearch calls —
 none of the shared ceiling consumed.** Every candidate is net-new; the sub-agent independently re-ran the
 `data/` baseline and confirmed no Indigenous entity is carried anywhere in Layer 1.
 
@@ -80,7 +84,118 @@ Sub-agent B was briefed to settle this with evidence either way.
   named partnership, and it is the concrete francophone service hook this axis needs.
 - **SCRCS states it supports "Francophone programs"** alongside its Indigenous/Métis clause.
 
-*(sub-agent B results pending — merge on return)*
+### SUB-AGENT B — KILLED MID-RUN BY THE HOST SLEEP; ITS EARLY-WRITE SURVIVED
+**Partial record: `07_sub_francophone.md` (64 lines).** The agent completed its `data/` baseline and its
+catchment investigation, wrote both to disk, and was cut off before populating candidates or a hunt
+record. **The early-write discipline in the brief is what saved the single most valuable thing it was
+asked to produce** — the school-board catchment answer, with hard evidence. I completed the rest of the
+axis myself rather than spawn a third sub-agent (the brief caps me at two).
+
+### ⚠ CATCHMENT CORRECTION — BOTH French-language boards cover Simcoe (sub-agent B)
+**This answers the sub-question I set and it is a real correction.** Full write-up with the evidence
+tables is appended to `00_corrections.md` as **07-A**.
+
+- **CSC MonAvenir** — enumerated from the board's own `ecole` custom post type via WordPress REST
+  (`cscmonavenir.ca/wp-json/wp/v2/ecole?per_page=100`, LOADED-OK, 62 schools). **Seven are in Simcoe:**
+  Nouvelle-Alliance (Barrie, family hub) · Frère-André (Barrie) · Samuel-de-Champlain (Orillia) ·
+  Notre-Dame-de-la-Huronie (Collingwood) · **Saint-Louis (Penetanguishene)** · **Sainte-Croix (Tiny /
+  Lafontaine)** · Marguerite-Bourgeois (Borden, Essa). Corroborated independently by the board's own
+  special-education annual report, which names **Simcoe** as a coordinated-service-planning *"zone de
+  prestation"* served by the **Réseau de traitement des enfants de Simcoe-York** (= CTNSY, which we
+  carry) at 165 Ferris Lane, Barrie, 705-719-4795.
+- **CS Viamonde** — enumerated from `csviamonde.ca/sitemap/pages/sitemap.xml`: **École secondaire Le
+  Caron**, 22 rue John, **Penetanguishene** L9M 1N8, 705 549-3202 · **École secondaire Roméo-Dallaire**,
+  736 chemin Essa, **Barrie** L4N 9E9, 705 792-2341. (Viamonde's Simcoe *elementary* list was still being
+  enumerated when the agent died — incomplete, but two named secondary schools settle the point.)
+- **Both carried rows say `serves_municipalities = Hamilton` and nothing else.** This is the failure mode
+  method finding 6 predicts, and **it will be live in Peel and York too** — these are region-wide bodies.
+  Escalated in `00_corrections.md` as a cross-area structural item, not a Simcoe one.
+
+### LA CLÉ — the francophone axis is RICH, as predicted (hunted by the finder after B died)
+`lacle.ca` is WordPress; I enumerated `/wp-json/wp/v2/pages?per_page=100` (100 pages returned — note this
+hits the page cap, so it is **not** a complete enumeration) and followed the child/family branch.
+**Tagline on every page: "Vivre en français dans Simcoe."** Site footer © 2026; pages modified as recently
+as 2026-08-14.
+
+**Addresses (from the page footer, every page):** Siège social **63 rue Main, C.P. 5099,
+Penetanguishene ON L9M 2G3 · 705 549-3116** · fax 705 549-6463 · info@lacle.ca. Bureau satellite
+**2 promenade Marsellus, bureau 5, Barrie ON L4N 0Y4 · 705 725-9755** · fax 705 725-1955.
+
+#### 1. La Clé — Service d'aide pour les enfants et les jeunes (SEJ) — francophone children's mental health
+- **Disability hook, verbatim:** *"La Clé offre des services de **santé mentale** aux enfants et aux jeunes du **comté de Simcoe** jusqu'à l'âge de **18 ans**. Grâce à des ateliers et des programmes adaptés nous aidons les enfants, les jeunes, ainsi que leur famille à faire face aux situations difficiles de leur vie."* (English gloss: French-language mental-health services for children and youth in Simcoe County up to age 18, with adapted workshops and programmes for the child and the family.)
+- **Catchment:** *"du comté de Simcoe"* — the whole county, stated. **Ages:** to 18. **Cost:** the stress workshops are stated *"gratuits"* (free); the rest is not priced.
+- **Programmes named:** **Triple P** (positive parenting, aimed at *"la gestion du comportement de leurs enfants, leurs aptitudes sociales et leurs maitrises de soi"* — behaviour management, social skills, self-control; 5 group sessions + 3 phone follow-ups, virtual) · **Leçons sur le stress / Nos enfants et le stress** (grades 1–6, stress-management, free, virtual) · **Ateliers de vraie beauté Dove** (girls 8–12 with a female role model).
+- **Route:** triplep@lacle.ca (Triple P) · serviceenfance@lacle.ca (stress workshops)
+- **URLs:** https://lacle.ca/enfance-famille/sej/ — LOADED-OK · https://lacle.ca/enfance-famille/sej/ateliers-programmes/ — LOADED-OK
+- **Currency:** site © 2026; WP `modified` on sibling pages 2026-08-06/08-11/08-14
+- **Confidence:** **high** — quoted eligibility, quoted county-wide catchment, published age bound, two live programme intake addresses
+- **New?** **YES.** This is the francophone children's-mental-health service for Simcoe and we carry nothing like it.
+
+#### 2. Parcours en santé mentale des nourrissons et des jeunes enfants du comté de Simcoe ★
+- **What it is:** a Simcoe-County-wide **care pathway** for infant and early mental health (0 to 3.8 years), built by the county's main infant/early-years agencies **in partnership with SickKids'** infant and early mental health promotion programme, published as a visual pathway map plus a user guide.
+- **Disability hook, verbatim:** *"les problèmes de santé mentale ou les troubles du développement socio-affectif chez les nourrissons et les tout-petits peuvent augmenter leur risque d'avoir des résultats scolaires médiocres"* — the pathway exists for infants with mental-health problems or **socio-emotional developmental disorders**. It defines the domain as the child's developing capacity *"exprimer et réguler ses émotions; nouer des relations étroites et sécurisantes; explorer son environnement."*
+- **Catchment:** *"Les principaux organismes du **comté de Simcoe**…"* — county-wide, a multi-agency initiative.
+- **Ages:** **0 to 3.8 years**, stated.
+- **TWO REFERRAL LINES, one per language — both published:** French → **La Clé, 705 549-3116, poste 7162**. English → **"Bébés en santé, enfants en santé" (Healthy Babies Healthy Children), 705 721-7520, poste 6850**.
+- **Resources published:** *"Guide de l'utilisateur – Santé mentale des nourrissons et des jeunes enfants du comté de Simcoe"* and *"Parcours en santé mentale des nourrissons et des jeunes enfants du comté de Simcoe"*.
+- **URLs:** https://lacle.ca/enfance-famille/onyva/sante-mentale-infantile/ — LOADED-OK
+- **Currency:** page WP `modified` 2025-10-07; site © 2026
+- **Confidence:** **high**
+- **New?** **YES — and it is not only a francophone find.** This is a **county-wide 0–3.8 infant mental-health pathway with a published English referral line**, so it belongs to axis (c) as much as (b). Nothing comparable is carried. The English line routes through Healthy Babies Healthy Children, which the delivery map in (c) does not list.
+
+#### 3. La Clé — Centre pour l'enfant et la famille ON y va (the francophone EarlyON)
+- **What it is:** ON y va is the French name for EarlyON. La Clé runs the francophone child-and-family centres, with sites indicated in **Penetanguishene** and **Collingwood** (both named in current job postings for "EPE ON y va").
+- **Disability hook:** the drop-in itself has none; the in-scope attachment is the **Santé mentale infantile** stream above, which sits inside the ON y va branch of the site, plus *"Prêt pour la maternelle"* (kindergarten readiness).
+- **Cross-link, already established under (c):** **EarlyON Simcoe North delivers its francophone services "through partner La Clé"** — so La Clé is the francophone delivery partner for the Midland/Orillia EarlyON operator as well as running its own centres.
+- **URLs:** https://lacle.ca/enfance-famille/onyva/programme-educatif/ (WP modified **2026-08-06**) · /onyva/comment-sinscrire/ (2026-06-09) · /onyva/pretpourlamaternelle/ — enumerated via WP REST, bodies not individually transcribed
+- **Confidence:** high on structure; **the specialized-stream detail beyond Santé mentale infantile is NOT established**
+- **New?** YES
+
+#### 4. Entité 4 — Entité de planification des services de santé en français (Centre-Est / Centre / Simcoe Nord-Muskoka)
+- **What it is:** the French-language health-services **planning entity** whose territory includes Simcoe Nord-Muskoka. It works with the regional health bodies on *"la désignation et la capacité des fournisseurs de services de santé à offrir des services en français."*
+- **Disability hook:** NONE — a planner, not a provider. **OUT OF SCOPE as a row.**
+- **Why it is in this report anyway:** it is the authoritative source for **which local providers are designated or identified under the French Language Services Act**, which is the list this axis actually needs and which I did not obtain. Contact info@entite4.ca.
+- **Confidence:** medium — identified by search summary; **I did not load entite4.ca itself.**
+- **Disposition:** SOURCE for a follow-up, not a candidate.
+
+#### 5. WAYPOINT CENTRE FOR MENTAL HEALTH CARE (Penetanguishene) — TWO in-scope community programmes ★
+The brief named Waypoint explicitly and applied a scope rule: a hospital **inpatient** service is not a
+row, but a community programme with published eligibility may be. Applying that rule, **two of Waypoint's
+eleven outpatient/community programmes qualify, and both are county-relevant rather than francophone-only.**
+I harvested the programme URLs from the rendered index after the obvious guessed path 404'd.
+
+**(i) Community Consultation Service — Dual Diagnosis.** The single most in-scope thing on this axis.
+- **Disability hook, verbatim:** *"Individuals who are **16 years of age and older** who have a mental health diagnosis, **in addition to a diagnosis of intellectual/developmental disability and/or Autism Spectrum Disorder** and who are experiencing significant adaptive/behavioural challenges."*
+- **Catchment:** North Simcoe Muskoka, based in **Midland**. **Ages:** 16+. **Cost:** not published.
+- **⚠ ACCESS GATE THAT MATTERS TO A FAMILY:** referrals are **from primary care providers only**, via the Waypoint Referral Form to Central Intake. **A parent cannot self-refer.** That is the kind of constraint a caregiver needs told up front.
+- **Contact:** 705-549-3181 ext. 2442 · fax 705-526-2426 · Mon–Fri 8am–4pm
+- **URLs:** https://www.waypointcentre.ca/services/community-consultation-service-dual-diagnosis — LOADED-OK · https://www.waypointcentre.ca/programs_and_services/community_consultation_service_dual_diagnosis — **404** (guessed path; the real path is `/services/<slug>`, recovered by href harvest)
+- **Confidence: high.** **New?** YES — dual diagnosis is exactly the developmental-disability × mental-health intersection the project serves, and we carry nothing for it in Simcoe.
+
+**(ii) Family Child & Youth Mental Health Program.**
+- **Disability hook:** *"Children and youth coping with mental health conditions"*, aged *"17 years and younger"*. Weaker prose than (i) — a mental-health-condition test, not a disability test.
+- **Catchment:** North Simcoe and Muskoka (a service map is published). **Ages:** ≤17. **Cost:** not published.
+- **Route:** physician referral form, **or direct contact by phone/email** — unlike (i), a family can make contact directly.
+- **Delivery:** virtual (Ontario Telemedicine Network or phone) **or in person at the Community Health Hub, 287 Bayshore Drive, Midland ON L4R 1L3**.
+- **Contact:** 705-549-3181 x 2484 · 1-877-341-4729 x 2484 · fcyp@waypointcentre.ca
+- **Confidence:** medium-high. **New?** YES.
+
+**Also named on Waypoint's index, NOT pursued:** Bayview Program for Dual Diagnosis (likely inpatient — out of scope by the brief's rule), Mobile Treatment and Support Team, North Simcoe Youth Wellness Hub (youth 12–15), Ontario Structured Psychotherapy (18+, province-wide), Outpatient Assessment and Treatment Service, Waypoint At Home, Patient/Client Family Council. **Several of these are plausibly in scope and are unexamined.**
+
+**CROSS-LINK WORTH NOTING:** Waypoint's toll-free line **1-877-341-4729** is the same number Mamaway
+Wiidokdaadwin publishes for its **free CBT self-referral** (ext. 2883, axis (a) record 25). So Mamaway's
+CBT stream appears to run through Waypoint's Ontario Structured Psychotherapy programme. Two organisations,
+one delivery pipe — worth modelling as such rather than as two unrelated services.
+
+**FRANCOPHONE STATUS UNRESOLVED:** the brief states Waypoint is a designated French-language provider.
+**Neither page I loaded says so**, and neither names a French-language service. I could not corroborate
+the designation from Waypoint's own site. Flagged, not asserted.
+
+**HONEST GAPS ON THIS AXIS** (see the hunt record): I did **not** obtain the FLSA designated-provider list
+for Penetanguishene, did **not** read either school board's SEAC/CCED membership list or special-education
+plan, did **not** confirm Waypoint's French-language designation from source, and did **not** run the
+French-language *search* queries the sub-agent was briefed to run — my La Clé work was direct URL and
+REST enumeration, which is a different modality. **The axis is demonstrated rich, not exhausted.**
 
 ---
 

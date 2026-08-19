@@ -1,6 +1,6 @@
 # FINDER 04 / SUB-AGENT B — Simcoe Muskoka District Health Unit (SMDHU)
 
-STATUS: IN PROGRESS (stub written at start; appended as confirmed)
+STATUS: **COMPLETE** — all four numbered items resolved; hunt record at the end of this file.
 
 Territory: SMDHU, simcoemuskokahealth.org. Baseline: Antonio carries NO public-health-unit row for Simcoe.
 
@@ -171,3 +171,160 @@ SMDHU publishes the **Indigenous and Métis HBHC (I/MHBHC)** alternative provide
 => Split responsibility, cleanly stated: **eligibility/coverage is administered by the OW/ODSP office** (County of Simcoe Social & Community Services for OW; the provincial ODSP office for ODSP), while **the treatment can be delivered by the SMDHU clinic**. Both halves are local-agent facts Antonio does not currently carry.
 
 ---
+## ITEM 4 — EVERYTHING ELSE AT SMDHU WITH A DISABILITY / DEVELOPMENTAL HOOK (0–65)
+
+Filter applied as instructed: **eligibility prose, not the title.** Several plausible-sounding SMDHU topics turned out to be information pages with no SMDHU-delivered service behind them — those are recorded below as **verified absences**, which is a real answer.
+
+### 4a. SMDHU Breastfeeding Support Groups (PHN-led, in-person)
+- **What it is:** free weekly drop-in/pre-register groups run by SMDHU public health nurses for parents feeding a baby.
+- **Who runs it:** SMDHU public health nurses, hosted in EarlyON centres and public libraries.
+- **Catchment — QUOTED:** "Our Breastfeeding Support Groups are for **all parents living in Simcoe County or the District of Muskoka**." → **Simcoe + Muskoka.**
+- **Disability hook — WEAK, honestly flagged:** the only developmental language is
+  > "Public health nurses offer support and answer your questions about feeding your baby, baby care, infant sleep, **developmental stages**, and parenting."
+  There is **NO disability-specific eligibility prose.** Feeding difficulty is disability-adjacent in practice (it is a common first presentation of low tone, cleft, tongue-tie, prematurity), but SMDHU does not say so. **Treat as routing knowledge, not a Layer 1 disability row**, per the disability-relevance inclusion rule.
+- **Ages:** infants/parents; no published bound.
+- **Cost:** free.
+- **How to apply:** drop-in and register on arrival, or pre-register via the host EarlyON calendar.
+- **Locations, as published:**
+  - **Barrie** — Thursdays 10:00–11:30 a.m., Barrie EarlyON Child and Family Centre, 129 Ferris Lane, Barrie, ON L4N 2Y1 (pre-register via Barrie EarlyON calendar or drop in)
+  - **Alliston** — Wednesdays 1:00–2:30 p.m., Alliston EarlyON Child and Family Centre, 13 Wellington Street West, Alliston, ON L9R 1J3
+  - **Bradford** — Thursdays 10:00–11:30 a.m., Bradford West Gwillimbury Public Library, 425 Holland Street West, Bradford, ON L3Z 0J2 (drop-in)
+  - **Wasaga Beach** — Thursdays 1:00–2:30 p.m., Wasaga Beach Public Library, 544 River Rd W, Wasaga Beach, ON L9Z 2P1 (drop-in)
+  - **Bracebridge** (Muskoka) — Thursdays 1:00–2:30 p.m., Bracebridge Library, 34 Salmon Ave., Bracebridge, ON P1L 1C1 (drop-in)
+- **URLs:** https://www.simcoemuskokahealth.org/Topics/PP2B/Breastfeeding/BreastfeedingSupportGroups — LOADED-OK · parent https://www.simcoemuskokahealth.org/Topics/Breastfeeding.aspx — LOADED-OK · https://www.simcoemuskokahealth.org/Topics/PP2B/Breastfeeding/HelpAndSupportBreastfeeding — LOADED-OK
+- **Confidence:** HIGH that it exists as described; **LOW that it belongs in Layer 1 as a disability row.**
+- **NOTE:** the "Breastfeeding Help and Support" page is organised by sub-area — **Barrie and Area · Collingwood and Area · Muskoka · North Simcoe · Orillia and Area · South Simcoe** — a useful SMDHU-internal sub-geography for Simcoe.
+
+### 4b. SMDHU Perinatal Mental Health referral directory (SMDHU curates; others deliver)
+- **What it is:** an SMDHU-maintained directory of perinatal mental health services across Simcoe/Muskoka. **SMDHU is the curator, not the provider** (except HBHC).
+- **SMDHU's own disclaimer, QUOTED:** "The Simcoe Muskoka District Health Unit has developed a list of community services for your information. **It does not represent a complete listing** of all available services. It is not intended as an endorsement..."
+- **Disability hook:** perinatal mood/anxiety/psychotic disorders — mental-health, disability-adjacent. The one clean eligibility statement with a diagnosis gate is the **Regional Perinatal Mental Health Program** (below).
+- **HBHC's own mental-health role, QUOTED from this page** (adds to Item 1): "Home visiting for pregnant women and families with children up to school entry. Provides information about **perinatal mood and anxiety disorders**, strategies around coping... **referrals to local counseling** and information about community resources including groups for perinatal mood and anxiety disorders." Contact 705-721-7520 / 1-877-721-7520.
+- **Named local delivery agents, transcribed as published** (all are OTHER agencies — hand to the relevant finder):
+  - **Regional Perinatal Mental Health Program** — Orillia Soldiers' Memorial Hospital, Community Mental Health Services. **Eligibility prose, QUOTED:** "intended for individuals **16 years of age or older** who are preconception, pregnant or within one year postpartum and **at risk of developing psychiatric problems and/or have a history of mental illness and/or experiencing postpartum mood disorders, anxiety disorders, psychotic disorders, or complicated perinatal related bereavement (up to one year after loss) or birth trauma**." Services: "clinical mental health assessments, counselling, psychotherapy, case management, and educational services." **Referrals by phone 705-325-2201 ext. 3122, fax 705-325-0450, or in person, and can be made by anyone, including SELF-REFERRALS.** Catchment: "Central Region North," in person and virtually. → **In-scope: ages 16–65, clear disability/diagnosis gate, self-referral. Best single find on this page.**
+  - **After Baby Groups** — free groups "for parents who are struggling with postpartum mood changes":
+    - Alliston / Simcoe County (virtual) — Wed 11:00 a.m.–noon, 8-week series — Natalie Kirby, **705-435-3377 ext. 2318**
+    - Collingwood / Simcoe County (virtual) — Tue 10:30–11:30 a.m., 8-week series, **mild to moderate** — Collingwood Well Baby Clinic, **705-445-4243**
+    - Collingwood: Before Baby Mental Wellness Group (in-person) — Tue 1:00–3:00 p.m., Collingwood EarlyON, 250A Peel St., Collingwood, 8-week — Mental Health Services CGMH, **705-444-6600**
+    - Collingwood: Mother Baby Wellness Group (in-person) — Tue 1:00–3:00 p.m., Collingwood EarlyON, 250A Peel St., 10-week series, **moderate to high** — Mental Health Services CGMH, **705-444-6600**
+    - Orillia (in-person) — Wed 1:30–3:00 p.m., Orillia EarlyON, 250 West St. N. Unit 2, Orillia, 8-week — Regional Perinatal Mental Health Program, **705-325-2201 ext. 3122**
+    - Bracebridge (Muskoka) — Wed 9:30 a.m., 7 sessions — Keely Freeburn, **CMHA Muskoka Parry Sound, 705-645-2262 ext. 1227**
+  - **Indigenous Perinatal Mental Health Program — Chigamik Community Health Centre.** Catchment, QUOTED: "works with First Nation, Métis, and Inuit mothers in **North Simcoe Muskoka**." Contact: **Heather Cusson, Indigenous Perinatal Mental Health Counsellor, 705-527-4154 x 7227.** → hand to the Indigenous blindspot finder.
+  - **Canadian Mental Health Association Simcoe County** — **1-888-893-8333**
+  - Province-wide/national also listed: 9-8-8 Suicide Crisis Helpline · Health811 (811, TTY 1-866-797-0007) · 211 · Postpartum Matters (Women's College Hospital) · PSI Postpartum Support International 1-800-944-4773.
+- **URL:** https://www.simcoemuskokahealth.org/Topics/PP2B/PregnancyBirthPostpartum/HelpAndSupportPerinatalMentalHealth — LOADED-OK
+- **Confidence:** HIGH for transcription; the Regional Perinatal Mental Health Program is HIGH-confidence in-scope, the rest are directory entries needing first-party confirmation from their own sites.
+
+### 4c. SMDHU "Help and Support — Children and Parenting" referral directory
+- **What it is:** SMDHU's curated outbound list for child/parenting supports. **SMDHU delivers none of these** — it links out.
+- **SMDHU's framing, QUOTED:** "**We are one of many local service providers available to assist you.** The Simcoe Muskoka District Health Unit has developed a list of community services for your information. It does not represent a complete listing..."
+- **What it points to** (each links to a generic **ontario.ca** page, NOT to a named Simcoe agency): 211 Ontario · Health 811 · Breastfeeding Services · **Healthy Babies Healthy Children** (SMDHU's own) · Child Care · EarlyON Child and Family Centres · Community Action for Prenatal and Child Health Program (CAPCHP) · **Infant Hearing Program** · **Preschool Speech and Language Program** · **Blind-Low Vision Early Intervention Program** · **Infant Child Development Program** · Mental Health Services for Children and Youth · School Mental Health Ontario · One Stop Talk.
+- **Two Simcoe-specific directory links worth passing on:**
+  - **Services for Children (0-6) — Simcoe:** https://www.simcoe.ca/dpt/ccs/childrens-services
+  - **Services for Children and Youth (7-18) — Simcoe:** http://simcoebeststart.cioc.ca/  ← a CIOC-powered Simcoe children's-services directory; likely high-yield for the 211/index finder.
+  - (Muskoka: https://www.muskoka.on.ca/en/children-and-seniors/children-s-programs-and-services.aspx)
+- **URL:** https://www.simcoemuskokahealth.org/Topics/PP2B/RaisingChildren/HelpAndSupportChildrenAndParenting — LOADED-OK
+- **Confidence:** HIGH.
+
+### 4d. Health Connection — SMDHU's single front door (access/accommodation facts)
+- **What it is:** SMDHU's general public-health information and intake line.
+- **Catchment:** Simcoe + Muskoka.
+- **Access facts worth carrying, QUOTED:**
+  > "**Language Support: Interpretation is available in over 200 languages.** Please tell us of your preferred language when you call."
+  > "Chat with SAM - Our Virtual Assistant... available **24/7**."
+  > "Use our Online Form for general public health questions only... We cannot provide medical advice through this form. Do not include personal or private health information. You'll receive a response **within 3 business days**."
+  > "**Dental Clinics** — To book a dental appointment call **1-877-721-7520, ext. 8818**."
+  > "For After-Hours Public Health Emergencies... please call our on-call public health staff at **1-888-225-7851**."
+  > "Prenatal Classes: Available in-person, live online, or self-guided for **Simcoe Muskoka residents**."
+- **Contact:** 705-721-7520 / 1-877-721-7520, Mon–Fri 8:30 a.m.–4:30 p.m.
+- **URL:** https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthConnection.aspx — LOADED-OK (note: this URL serves the **Contact Us** page content)
+- **Confidence:** HIGH. The 200-language interpretation line is a genuine accessibility fact Antonio can use.
+
+---
+
+## VERIFIED ABSENCES AT SMDHU (each with its method)
+
+1. **SMDHU does NOT run vision screening.** METHOD: `/Topics/Vision-Screening` is a top-level nav item, which is the strongest possible signal SMDHU would deliver it — but the URL resolves to `Parents and Parents To Be / Raising Children / Your Growing Child / **Vision**`, a pure information page. Its entire action content is outbound: "It is recommended that children have their first eye exam at six months of age... **Eye exams are free for children 19 years old and under with an Ontario Health Insurance Plan (OHIP) card**... **Eye See...Eye Learn - only for children in junior or senior kindergarten. The program provides a comprehensive eye exam and if your child needs glasses they will receive a free pair**... See the College of Optometrists of Ontario website to find an Optometrist near you." **No SMDHU clinic, no SMDHU phone, no SMDHU screening event.** → Vision screening in Simcoe is delivered by community optometrists via OHIP + Eye See Eye Learn, not by the health unit.
+
+2. **SMDHU does NOT deliver the Ontario Infant Hearing Program.** METHOD: checked the two pages where it would necessarily appear — `/Topics/PP2B/NewbornBaby/NewbornTestsCheckUps` (which lists newborn screening and ends with an outbound "**Infant Hearing Screening** English / Francais" link, no SMDHU role stated) and the children's referral directory (4c), which links **Infant Hearing Program → ontario.ca generic page**. SMDHU names no local hearing agent and claims no role. → SMDHU's role is **referral/information only**.
+
+3. **SMDHU does NOT deliver the Preschool Speech and Language Program.** METHOD: same — the referral directory links **Preschool Speech and Language Program → https://www.ontario.ca/page/preschool-speech-and-language-program** (generic provincial page). SMDHU asserts no role and names no lead agency. Also absent from the Services menu, which lists only four services (Health Connection · Classes, Clinics & Training · HBHC · Inspection Connection).
+
+4. **SMDHU does NOT deliver the Blind-Low Vision Early Intervention Program or the Infant Child Development Program.** METHOD: identical — both appear only as outbound ontario.ca links in the 4c directory.
+
+5. **NO Nurse-Family Partnership at SMDHU.** METHOD: NFP is a distinct branded programme that health units running it advertise by name. SMDHU's home-visiting offer is presented **exclusively** as HBHC across the Services menu, the dedicated HBHC page (updated 2026-08-05), and the perinatal mental health directory's own entry for SMDHU home visiting. Nowhere on the crawled tree is NFP named. → **NFP is NOT run by SMDHU; HBHC is its only home-visiting programme.** (Confidence: medium-high — this is an argument from a well-covered site tree plus the dedicated page, not from a first-party "we do not run NFP" statement, which no health unit would ever publish.)
+
+6. **NO SMDHU treating dental clinic outside Barrie and Gravenhurst.** METHOD: see Item 2 — the treating-clinic page enumerates two sites while the screening page separately enumerates six, so the short list is deliberate.
+
+7. **Huntsville is NOT a dental screening site** despite being one of the eight SMDHU offices. METHOD: the screening page enumerates its six sites explicitly.
+
+8. **NO Alliston/New Tecumseth and NO Bracebridge SMDHU office.** METHOD: the Locations page self-declares "**eight** office locations" and enumerates all eight. (Note the wrinkle: SMDHU *runs programmes* in Alliston and Bracebridge — breastfeeding groups at 4a — it just has no office there.)
+
+9. **SMDHU is NOT a Canadian Dental Care Plan provider.** METHOD: first-party explicit statement — "**SMDHU does not provide services under this plan.**" This is the strongest class of absence: the organisation says so itself.
+
+---
+
+## HUNT RECORD
+
+### Sources fetched (all via `curl` with a desktop UA, HTML stripped to text locally — collapsed accordions were captured because SMDHU renders accordion bodies server-side into the HTML, so `textContent`-class content was already present in the curl body)
+
+| # | URL | Result |
+|---|---|---|
+| 1 | https://www.simcoemuskokahealth.org/ | 200 LOADED-OK (nav harvested) |
+| 2 | https://www.simcoemuskokahealth.org/sitemap.xml | **404** |
+| 3 | https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx | 200 LOADED-OK ★ |
+| 4 | https://www.simcoemuskokahealth.org/Topics/Dental | 200 LOADED-OK |
+| 5 | https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics | 200 LOADED-OK ★ |
+| 6 | https://www.simcoemuskokahealth.org/Topics/Dental/FinancialHelp.aspx | 200 LOADED-OK ★ |
+| 7 | https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Screening | 200 LOADED-OK ★ |
+| 8 | https://www.simcoemuskokahealth.org/Topics/Dental/Oral-Health-Resources-and-Advocacy | 200 LOADED-OK |
+| 9 | https://www.simcoemuskokahealth.org/Home/About/Contact/OfficeLocations | **200 but WRONG BODY** — serves the homepage. Dead link in SMDHU's own footer. |
+| 10 | https://www.simcoemuskokahealth.org/HealthUnit/About/Contact.aspx | 200 LOADED-OK (used to find the live locations path) |
+| 11 | https://www.simcoemuskokahealth.org/HealthUnit/About/Contact/Locations-and-Hours | 200 LOADED-OK ★ |
+| 12 | https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthConnection.aspx | 200 LOADED-OK |
+| 13 | https://www.simcoemuskokahealth.org/Topics/Vision-Screening | 200 LOADED-OK (→ absence #1) |
+| 14 | https://www.simcoemuskokahealth.org/Topics/RaisingChildren | 200 LOADED-OK |
+| 15 | https://www.simcoemuskokahealth.org/Topics/PP2B | 200 LOADED-OK |
+| 16 | https://www.simcoemuskokahealth.org/Topics/PP2B/RaisingChildren/YourGrowingChild | 200 LOADED-OK |
+| 17 | https://www.simcoemuskokahealth.org/Topics/PP2B/RaisingChildren/HelpAndSupportChildrenAndParenting | 200 LOADED-OK ★ |
+| 18 | https://www.simcoemuskokahealth.org/Topics/PP2B/NewbornBaby/NewbornTestsCheckUps | 200 LOADED-OK (→ absence #2) |
+| 19 | https://www.simcoemuskokahealth.org/Topics/PP2B/PregnancyBirthPostpartum/HelpAndSupportPerinatalMentalHealth | 200 LOADED-OK ★ |
+| 20 | https://www.simcoemuskokahealth.org/Topics/PP2B/Breastfeeding/HelpAndSupportBreastfeeding | 200 LOADED-OK |
+| 21 | https://www.simcoemuskokahealth.org/Topics/PP2B/Breastfeeding/BreastfeedingSupportGroups | 200 LOADED-OK |
+| 22 | https://www.ontario.ca/page/infant-hearing-program | 200 LOADED-OK (out-of-lane; abandoned per orchestrator correction) |
+| 23 | https://www.ontario.ca/page/preschool-speech-and-language-program | 200 LOADED-OK (same) |
+| 24 | https://www.ontario.ca/page/infant-child-development-program | 200 LOADED-OK (same) |
+| 25 | https://www.ontario.ca/page/blind-low-vision-early-intervention-program | 200 LOADED-OK (same) |
+
+★ = load-bearing for a finding.
+
+### Queries run
+- **NO web searches were run.** Direct URL probing plus nav/link harvesting from the fetched HTML answered every question. Site-structure discovery came from parsing `<a href>` out of the homepage and each section page.
+
+### URLs that blocked me
+- **NONE.** Zero 403s. `simcoemuskokahealth.org` served plain HTML to `curl` with a desktop UA throughout; no WAF, no JS-only pages, no jina fallback needed. Browser tools were never required.
+- Two structural obstacles, both routed around:
+  - `/sitemap.xml` → **404**. No `/sitemap_index.xml` or `/wp-sitemap.xml` either — **the site is ASP.NET/IIS, NOT WordPress**, so the wp-json REST route in the method rules does not apply here. Enumeration was done by link-harvesting instead.
+  - `/Home/About/Contact/OfficeLocations` → HTTP 200 with the **homepage body**. This is SMDHU's own footer link and it is broken; the live path is `/HealthUnit/About/Contact/Locations-and-Hours`. Anyone re-running this sweep will hit the same trap.
+
+### Verified absences
+Nine, enumerated with method in the section above. Summary: vision screening (1), Infant Hearing Program (2), Preschool Speech and Language (3), Blind-Low Vision + Infant Child Development (4), Nurse-Family Partnership (5), dental clinics outside Barrie/Gravenhurst (6), Huntsville screening (7), Alliston/Bracebridge offices (8), CDCP provider status (9).
+
+### Counts
+- **WebSearch call count: 0.**
+- **Total tool calls: 24** (2 Write/Edit-class file writes at the start + ~17 Bash calls driving curl/parse + 1 ToolSearch + file read-backs). No sub-agents spawned.
+- **ran out of search: no**
+
+### Resolution of the four numbered items
+1. **HBHC — RESOLVED, HIGH confidence.** Own eligibility prose quoted (six-bullet list; the growth-and-development-milestone bullet is the disability hook); intake route resolved to **both self-referral and provider referral**; phone **705-721-7520 ext. 6850**, fax **705-734-9265**; ages **pregnancy → school entry**; plus the material gate that referral ≠ service, eligibility is PHN-assessed. Page dated **2026-08-05**. Bonus: four named Indigenous/Métis HBHC delivery agents in Simcoe with phones.
+2. **Public health DENTAL — RESOLVED IN FULL, HIGH confidence.** Two treating clinics with exact addresses (**80 Bradford St., Suite 403, Barrie L4N 6S7, enter via door #5**; **2-5 Pineridge Gate, Gravenhurst P1P 1Z3**), booking **ext. 8818**, six screening sites, HSO enrolment at **any of the eight offices** (**ext. 8804**), screening line **ext. 8342**, oral-health fax **705-734-9369**. Streams confirmed: **HSO, OW Adult Emergency Dental, ODSP basic dental, NIHB, OSDCP**. **The headline find: SMDHU treats ODSP and OW adults directly.** CDCP interaction quoted three ways — children **can hold HSO + CDCP and benefits coordinate**; adults — **SMDHU is not a CDCP provider**; seniors — **both allowed but coordination not supported**.
+3. **Office addresses/phones — RESOLVED, HIGH confidence.** All **eight** transcribed with phone, fax and lunch-closure times, from the live Locations and Hours page. Absences named (no Alliston, no Bracebridge). Footer link trap documented.
+4. **Everything else — RESOLVED, mixed.** Four positives (breastfeeding groups with five locations · perinatal mental health directory incl. the in-scope **Regional Perinatal Mental Health Program, ages 16+, self-referral, 705-325-2201 ext. 3122** · children/parenting referral directory · Health Connection access facts incl. **200-language interpretation**) and **nine verified absences** — the honest answer for hearing, speech, vision, blind-low-vision, infant child development and NFP is **"SMDHU refers, it does not deliver."**
+
+### Handoffs to sibling finders
+- **Indigenous finder:** four named Simcoe I/MHBHC agents with phones (Item 1 bonus) + Chigamik Indigenous Perinatal Mental Health Program (Heather Cusson, 705-527-4154 x 7227).
+- **CMSM / County finder:** SMDHU explicitly routes OW/ODSP adult dental *eligibility* to "your local social and community services office" — the County of Simcoe side of that split is unowned by me.
+- **211/index finder:** `http://simcoebeststart.cioc.ca/` (Simcoe children & youth 7-18 directory, CIOC-powered) and `https://www.simcoe.ca/dpt/ccs/childrens-services` (0-6).
+- **Whoever owns hospitals:** Orillia Soldiers' Memorial Hospital Community Mental Health Services runs the Regional Perinatal Mental Health Program for "Central Region North."
+
+*Hunt complete. File written incrementally throughout; survived one host watchdog kill at the Item 4 stage with Items 1-3 already durable.*

@@ -332,5 +332,303 @@ RATIONALE: A source-corroborated absence, not a fetch-only one: Catulpa states t
 SOURCE_SECTION: 07_blindspots.md — (d) items 8, 14, 15
 
 ---
-*(records for axes (a) Indigenous and (b) Francophone append here from `07_sub_indigenous.md` and
-`07_sub_francophone.md` when the sub-agents return)*
+
+# AXIS (a) INDIGENOUS — records 20–27
+Merged from `07_sub_indigenous.md` (32 candidates: HIGH 10 · MED-HIGH 3 · MED 14 · LOW-MED 1 · LOW 4).
+**Only the SHIP/near-SHIP subset is extracted here — the full 32, plus 9 verified negatives and 8 open
+items, are in the sub-agent file, which the critic should read directly.** ALREADY_CARRIED is `no` for
+every record on this axis: the project carries zero Indigenous entities.
+
+### 20. Barrie Native Friendship Centre — Life Long Care
+KIND: program
+AXIS: indigenous
+CATCHMENT: urban Barrie; BNFC serves "all Indigenous / Métis people in the area, regardless of legal definition". No residency test published.
+DISABILITY_HOOK: "The Life Long Care program provides care and services to all ages with physical disabilities, health issues, developmental disabilities, and who are frail and/or elderly. This program assists participants in stabilizing well-being through wholistic short or long term approach; incorporating the physical, mental, emotional, and spiritual aspects of life."
+AGES: "all ages" — explicitly stated, squarely inside the 0–65 bound
+COST: not published (do not assert free)
+ROUTE: contact the named Program Coordinator directly, or the centre's main line
+URLS: https://www.barrienfc.ca/program/life-long-care/ — LOADED-OK · https://www.barrienfc.ca/about/ — LOADED-OK · https://www.barrienfc.ca/ — LOADED-OK
+CONTACT: Evelyn Schleihauf, Life Long Care Program Coordinator · (249) 288-9012 · evelyn@bnfc.ca. Centre: 175 Bayfield Street, Barrie ON L4M 3B4 · 705-721-7689 · fax 705-721-7418
+CURRENCY_EVIDENCE: named incumbent with direct dial and email; /about/ shows a maintained board with two VACANT posts. WEAKNESS: no dated post newer than 2022-09-12 (WP posts endpoint returns 3 posts).
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The cleanest disability-eligibility sentence found anywhere on this axis, and it says "all ages" — no age-scope argument needed. Urban Indigenous disability care in Barrie, a population the project currently serves with nothing at all.
+SOURCE_SECTION: 07_sub_indigenous.md — "Barrie Native Friendship Centre — Life Long Care ★ TOP FIND"
+
+### 21. Dnaagdawenmag Binnoojiiyag Child & Family Services — Education Liaison
+KIND: program
+AXIS: indigenous
+CATCHMENT: member communities include Beausoleil First Nation and Chippewas of Rama First Nation; FIVE offices inside the target geography — Barrie (64 Cedar Pointe Drive, Unit 1405, L4N 5R7) · Midland (175 Yonge St, L4R 2A7) · Beausoleil FN (9 Zhingwak Miikan, Christian Island L9M 0A9) · Cedar Point (3 Dock Lane, Christian Island L9M 0W5) · Rama FN (6036 Rama Road, Suite 300, L3V 6H6). Names "Simcoe Muskoka Family Connexions" as a CAS partner "in our service area".
+DISABILITY_HOOK: "We advocate in specialized classroom placements, alternative learning opportunities, increasing or decreasing modified days, visuals, data tracking, modifications, understanding an Individual Education Plan (IEP), relationship building, educating the school on the barriers our youth may be facing, transition planning, attending school meetings, and ensuring the youth and family understand the information given by school board professionals."
+AGES: children and youth in the education system; not numerically bounded
+COST: not published (funded child-well-being agency service)
+ROUTE: 1-844-523-2237 or info@binnoojiiyag.ca; Mon–Fri 8:30am–4:30pm
+URLS: https://www.binnoojiiyag.ca/service/education-liason/ — LOADED-OK (note misspelled slug "liason") · /about/communities/ — LOADED-OK · /contact/local-offices/ — LOADED-OK · /contact/ — LOADED-OK · dnaagdawenmag.ca and dbcfs.ca — both curl 000 (dead domains)
+CONTACT: 1-844-523-2237 · info@binnoojiiyag.ca · head office 517 Hiawatha Line, Hiawatha ON K9J 0E6
+CURRENCY_EVIDENCE: STRONG — WP REST `modified`: /careers/ 2026-08-17 (two days before the sweep), /child-rights/ 2026-07-16, / 2026-07-08. Footer "© 2026".
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Verbatim IEP and special-education-placement advocacy — the exact service an Indigenous family fighting a school placement needs, delivered from five Simcoe addresses. Settles the brief's open question about whether this agency covers Simcoe: emphatically yes.
+SOURCE_SECTION: 07_sub_indigenous.md — "Education Liaison ★ TOP FIND"
+
+### 22. Dnaagdawenmag Binnoojiiyag — Jordan's Principle and Post-Majority Care
+KIND: program
+AXIS: indigenous
+CATCHMENT: as record 21 — Beausoleil and Rama are member communities; five in-geography offices
+DISABILITY_HOOK: "Our Opportunities & Funding Specialists can act as authorized representatives to help in the following ways: Research applicable funding for First nations, Inuit and Métis children, youth and families; Prepare and submit requests; Access approved products, services and supports; and Submit appeals when requests are denied." The page's own framing: "Jordan River Anderson was born in 1999 with multiple disabilities…"
+AGES: children and youth; Post-Majority Care extends past 18 (band not numerically published)
+COST: no fee; the value is the ISC funding secured
+ROUTE: 1-844-523-2237 / info@binnoojiiyag.ca
+URLS: https://www.binnoojiiyag.ca/service/jordans-principle-and-post-majority-care/ — LOADED-OK
+CONTACT: 1-844-523-2237 · info@binnoojiiyag.ca
+CURRENCY_EVIDENCE: site-wide as record 21 (/careers/ modified 2026-08-17; "© 2026" footer)
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: An authorized-representative service that also FILES APPEALS on denied requests — an appeals function nothing in our data covers for any program. NOTE: this is the SECOND independent Jordan's Principle route into Simcoe (record 23 is the first). Model as two front doors, not one.
+SOURCE_SECTION: 07_sub_indigenous.md — "Jordan's Principle and Post-Majority Care ★ TOP FIND"
+
+### 23. Beausoleil First Nation — Jordan's Principle Navigator
+KIND: program
+AXIS: indigenous
+CATCHMENT: "it applies to all First Nations children whether they live on or off-reserve"; the post is "Beausoleil First Nation's Jordan's Principle Navigator". BFN is on Christian Island / Chimnissing, in the Township of Tiny, County of Simcoe.
+DISABILITY_HOOK: "The Navigators' role is to help identify barriers and bridge any gaps when it comes to accessing services, supports, and acquiring products that meet the needs of our younger generations. I work with individuals and/or families who have Education, Health and Social related requests… Areas covered include: Mental Health / Cultural products, supports and services / Special Education / Recreational therapy / Medical equipment / and more…"
+AGES: children and youth ("our younger generations"); Jordan's Principle is under 18 by ISC rule, not stated on the page
+COST: no fee; "all requests are evaluated by Indigenous Services Canada on a case-by-case basis"
+ROUTE: contact the Navigator directly; she will "explain the application process, compile supporting information, submit applications, connect families with appropriate service providers"
+URLS: https://www.chimnissing.ca/jp.html — LOADED-OK · https://www.chimnissing.ca/ — LOADED-OK
+CONTACT: Rebecca Monague, Jordan's Principle Navigator, Christian Island ON · rebecca.monague@bfhc.ca · 705-247-2955. Backstop on the same page: Jordan's Principle Call Centre 1-855-JP-CHILD (1-855-572-4453).
+CURRENCY_EVIDENCE: parent site carries notices dated 08112026, 06252026, DUNES-JULY-2026, FERRY-SCHEDULE-2026 — content posted 8 days before the sweep
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A named in-community navigator with quoted scope that explicitly includes special education, medical equipment and recreational therapy. The local delivery agent for a federal principle — in scope per the brief, where the federal programme itself is not.
+SOURCE_SECTION: 07_sub_indigenous.md — "Beausoleil First Nation — Jordan's Principle Navigator"
+
+### 24. Métis Nation of Ontario — Community Support Services Program (MIDLAND site)
+KIND: program
+AXIS: indigenous
+CATCHMENT: "The CSS Program is available to all Indigenous people who wish to access our services" (NOT Métis-only). Delivered from a list of Métis communities that includes "Midland". Locally anchored by the Georgian Bay Métis Council, 845 King Street Unit 10, Midland ON L4R 0B7.
+DISABILITY_HOOK: "CSS Coordinators can also provide support with filling out forms, applying for Old Age Security, the Guarantee Income Supplement, ODSP Forms, and other such needs. CSS Coordinators are there to advocate on their client's behalf to help get them the services they need." Programme focus: "to help people who are elderly and/or chronically ill and who may be experiencing isolation or are having difficulty managing their disease". Caregiver stream: "we provide referrals for respite care and friendly visits to help reduce isolation for both clients and caregivers."
+AGES: not age-gated in the eligibility prose — the "and/or chronically ill" limb carries the under-65 population. (MNO's separate Aging at Home Program is the 65+ stream, out of V1 scope.)
+COST: no fee published. Medical transport requires "proof of appointment and attendance in the form of a prescription copy, stamped appointment card, doctor's note, discharge papers, or admittance bracelet."
+ROUTE: "please contact our Community Support Services Supervisor Caitlyn Morris at 437-449-3112 or email caitlynm@metisnation.org". Provincial line 1-800-263-4889.
+URLS: https://www.metisnation.org/programs-and-services/healing-wellness/community-support-services-program/ — LOADED-OK · .../healing-wellness/ — LOADED-OK · .../community-councils/council-contacts/ — LOADED-OK · .../community-councils/community-council-contacts/ — 404 (URL moved; the working slug is /council-contacts/)
+CONTACT: Caitlyn Morris 437-449-3112 caitlynm@metisnation.org · MNO 1-800-263-4889 · Georgian Bay Métis Council: Ron Lepage, President, 845 King Street Unit 10, Midland ON L4R 0B7
+CURRENCY_EVIDENCE: MNO site footer "© 2026"; same site publishes an AGA 2026 page and a "Housing & Homelessness Action Plan Report 2025–2026"; named incumbents with direct dials
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Lands directly on this product's wedge — a service that HELPS FILL OUT ODSP FORMS, with a named supervisor and a delivery site inside the county. Catchment prose is open to all Indigenous people, not Métis-only, which widens who it serves. The project carries no Métis entity at all.
+SOURCE_SECTION: 07_sub_indigenous.md — "Métis Nation of Ontario — Community Support Services Program (Midland site) ★ TOP FIND"
+
+### 25. Mamaway Wiidokdaadwin Indigenous Interprofessional Primary Care Team (BANAC)
+KIND: provider
+AXIS: indigenous
+CATCHMENT: two clinics inside the target geography — Barrie Clinic, 125 Bell Farm Rd Suite 200; Orillia Clinic, 210 Memorial Ave Unit 112A&B. Published "Partnership Primary Care Services" reach Rama Health Centre (705-325-3611), Beausoleil Family Health Centre Nurse Practitioner (705-247-2035), Wahta Mohawks and Moose Deer Point.
+DISABILITY_HOOK: "Free, culturally based, face-to-face cognitive behavioural therapy for Indigenous adults experiencing depression, anxiety, and the effects of trauma. Potential clients are assessed for readiness to participate in a CBT program." Also: "Chronic Conditions Support — We offer chronic disease prevention and management support for conditions such as diabetes, high blood pressure, respiratory conditions and much more." And: "Footcare services are available for those living with diabetes as well as those who may require footcare services due to health-related issues and other complications."
+AGES: not bounded; CBT stream specifies "Indigenous adults"
+COST: CBT is stated "Free"; primary care is OHIP
+ROUTE: "If you are looking to become a Primary Care client of Mamaway Wiidokdaadwin, please call our clinics for assistance: Barrie Clinic (705) 721-9554 / Orillia Clinic (705) 259-9520." CBT self-referral 1-877-341-4729 ext. 2883. Non-patients: "you may still be access counselling through external mental health partners of our clinic… Please note that this service cannot be guaranteed."
+URLS: https://mamaway.ca/ — LOADED-OK · /clinic-information/ — LOADED-OK · /services-overview/ — LOADED-OK · /mental-health-services/ — LOADED-OK · /contact-us/ — LOADED-OK · mamawaywiidokdaadwin.ca and .com — curl 000 (not the org's domains)
+CONTACT: Barrie 705-721-9554 (fax 855-941-2529) · Orillia 705-259-9520 (fax 855-941-2531) · ED 705-229-4211 / edmw@banac.on.ca · hours 8:00am–4:00pm both sites
+CURRENCY_EVIDENCE: STRONG — WP REST modified /clinic-information/ 2026-08-07 (12 days before the sweep); the page publishes a live operational fact, "We are currently experiencing a wait time of 2-3 months"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Indigenous primary care with clinics in BOTH separated cities, a priced ("Free") CBT stream with quoted eligibility, and partnership arms reaching both Simcoe First Nations. A live waitlist figure is unusually strong currency evidence.
+SOURCE_SECTION: 07_sub_indigenous.md — "Mamaway Wiidokdaadwin ★ TOP FIND"
+
+### 26. Chippewas of Rama First Nation — Independent Living Support Worker Program
+KIND: program
+AXIS: indigenous
+CATCHMENT: Rama Health Centre is "dedicated to providing holistic health services for all community members"; Rama has "1,269 members living off-reserve and 720 living on-reserve (as of December 18th, 2020)". Rama adjoins Orillia in the Township of Ramara.
+DISABILITY_HOOK: "Independent Living Support Worker Program — Assists vulnerable clients with life skills to enable them to live in the community." Staff role: "Independent Living Support Worker — Assists vulnerable clients in daily living; counseling and liaises with outside agencies for clients and advocacy."
+AGES: not stated; the seniors streams are separately labelled on the same page, so this one is not age-gated
+COST: not published
+ROUTE: "Telephone: 705-325-3611 — ask to be transferred to the Health Centre." Mon–Fri 8:30am–5:00pm.
+URLS: https://www.ramafirstnation.ca/rama-health/ — LOADED-OK via r.jina.ai (parent https://ramafirstnation.ca/ is Cloudflare-403 to curl on every path) · /rama-community-and-family-services/ — LOADED-OK via jina
+CONTACT: Rama Health Centre 705-325-3611 · Director of Health and Social Services Leanne McRae Douglas, ext. 1608 / ext. 1601, leannem@ramafirstnation.ca, rfnhealth@ramafirstnation.ca
+CURRENCY_EVIDENCE: MEDIUM — named incumbent director with extensions; site actively run (Rama mobile app published; "Support Services Directory" PDF dated July 2023). No 2026-dated item on the health pages themselves.
+FINDER_CONFIDENCE: high on eligibility prose and contact; medium on currency
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Quoted eligibility for an independent-living support service on the Simcoe First Nation adjoining Orillia. Settling fact is currency — the health pages carry no 2026 date and a phone re-verify is warranted before shipping. NOTE the jina returns here were confirmed to be real body content (accordion text absent from any nav), not the navigation-chrome false positive of method finding 1.
+SOURCE_SECTION: 07_sub_indigenous.md — "Chippewas of Rama First Nation — Rama Health Centre: Independent Living Support Worker Program"
+
+### 27. Enaahtig Healing Lodge — Community Mental Health and Addictions Outreach
+KIND: provider
+AXIS: indigenous
+CATCHMENT: "Services are available in office at home or in the community. Service providers will travel to the individual at a suitable location that works best for them." Offered "to Indigenous individuals and their families." Enaahtig is in the Victoria Harbour / Tay Township area of Simcoe, with a confirmed Orillia mental-health office.
+DISABILITY_HOOK: "Child and Youth Mental Health and Addictions Case Management"; "Counselling and Psychotherapy"; "Screening and Comprehensive Assessments"; client groups: "Families affected by mental health challenges. / Persons affected by Concurrent Disorders (a number of different mental health challenges at the same time; i.e. someone affected by a mental illness and a substance abuse problem). / Children, youth and adults needing aftercare."
+AGES: children, youth and adults, all named; not numerically bounded. (Separate residential streams publish ages: Youth Wellness 15–18, Youth Cultural Connection 13–15.)
+COST: not published — do NOT assert free
+ROUTE: a downloadable "Initial Contact Package (ICP)" plus a web enquiry form on the page
+URLS: https://www.enaahtig.ca/ — LOADED-OK · https://www.enaahtig.ca/services — LOADED-OK · https://www.enaahtig.ca/locations — LOADED-OK (confirms a Simcoe County mental-health office in Orillia) · /wp-json/ — 301, NOT WordPress (Wix)
+CONTACT: NOT CAPTURED from /services — the site publishes a /locations page and web forms instead. Open item.
+CURRENCY_EVIDENCE: Wix pages-sitemap lastmod 2026-08-18 — the day before the sweep. CAVEAT: the page still carries COVID-era text ("In response to the COVID-19 pandemic, we have altered program dates").
+FINDER_CONFIDENCE: high on service and eligibility prose; medium overall pending a published phone number
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Mobile Indigenous mental-health service that travels to the client — a real access advantage for a rural county — with quoted concurrent-disorders eligibility. Settling fact is a phone number, which is one fetch of /locations away. Its Gladue/Indigenous Peoples' Court arm separately publishes an unusually explicit Simcoe catchment: "All self-identified Indigenous youth and adults with matters in Simcoe County courts… available in Midland, Orillia, Collingwood and Barrie."
+SOURCE_SECTION: 07_sub_indigenous.md — "Enaahtig Healing Lodge — Community Mental Health and Addictions Outreach Services"
+
+### 28. Dnaagdawenmag Binnoojiiyag Mental Health & Wellness EXCLUDES Simcoe
+KIND: absence
+AXIS: indigenous
+CATCHMENT: York Region only — despite the agency having five Simcoe offices
+DISABILITY_HOOK: n/a (exclusion)
+AGES: —
+COST: —
+ROUTE: none for a Simcoe family — this is a dead end
+URLS: https://www.binnoojiiyag.ca/service/child-youth-mental-health-addictions/ — LOADED-OK
+CONTACT: —
+CURRENCY_EVIDENCE: on a site whose /careers/ page was modified 2026-08-17
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: THE MEASURED TRAP, landing exactly as the brief warns. Title and the agency's five Simcoe offices both imply coverage; the eligibility prose refutes it: "This program is currently funded by the United Way Greater Toronto and only available to families living within York Region. We continue to advocate and pursue funding to expand this critical service." A Simcoe family routed here would be turned away — carry the exclusion so the assistant does not send them.
+SOURCE_SECTION: 07_sub_indigenous.md — "VERIFIED NEGATIVES" item 2
+
+### 29. BNFC's Akwe:Go and Wasa-Nabin carry NO published disability stream
+KIND: absence
+AXIS: indigenous
+CATCHMENT: urban Indigenous children (Akwe:Go 7–12) and youth (Wasa-Nabin 13–18) in the Barrie area
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — neither page names disability, special needs, developmental delay, or accommodation
+AGES: Akwe:Go 7–12; Wasa-Nabin 13–18 (both published)
+COST: not published
+ROUTE: Paige Burt, Akwe:Go Coordinator, ext. 213, p.burt@bnfc.ca · Blake Riggs, Wasa Nabin Program Worker, (249) 733-5635, b.riggs@bnfc.ca
+URLS: https://www.barrienfc.ca/program/akwego/ — LOADED-OK · https://www.barrienfc.ca/program/wasa-nabin/ — LOADED-OK
+CONTACT: as above
+CURRENCY_EVIDENCE: named incumbents with direct contacts
+FINDER_CONFIDENCE: high (that the pages contain no disability eligibility); the programmes plainly exist and are staffed
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: A CORRECTED HYPOTHESIS worth recording so the axis is not re-hunted on it. The brief predicted these OFIFC programmes "often" carry a disability/special-needs stream; both pages were loaded in full and neither does. They belong in the landscape as urban Indigenous 1:1 child/youth support, but they are not disability rows on this evidence. This is a fetch-verified absence on the operator's OWN programme pages — the strongest form short of phoning — but not proof such children are excluded in practice.
+SOURCE_SECTION: 07_sub_indigenous.md — "VERIFIED NEGATIVES" item 1
+
+# AXIS (b) FRANCOPHONE — records 30–33
+
+### 30. La Clé — Service d'aide pour les enfants et les jeunes (SEJ)
+KIND: program
+AXIS: francophone
+CATCHMENT: "du comté de Simcoe" — the whole county, stated
+DISABILITY_HOOK: "La Clé offre des services de santé mentale aux enfants et aux jeunes du comté de Simcoe jusqu'à l'âge de 18 ans. Grâce à des ateliers et des programmes adaptés nous aidons les enfants, les jeunes, ainsi que leur famille à faire face aux situations difficiles de leur vie." (Gloss: French-language mental-health services for children and youth in Simcoe County up to age 18, with adapted workshops and programmes for the child and family.)
+AGES: to 18, stated
+COST: the stress workshops are stated "gratuits" (free); the rest is not priced
+ROUTE: triplep@lacle.ca (Triple P) · serviceenfance@lacle.ca (stress workshops). Named programmes: Triple P (behaviour management, social skills, self-control — 5 group sessions + 3 phone follow-ups, virtual); Leçons sur le stress / Nos enfants et le stress (grades 1–6, free, virtual); Ateliers de vraie beauté Dove (girls 8–12).
+URLS: https://lacle.ca/enfance-famille/sej/ — LOADED-OK · https://lacle.ca/enfance-famille/sej/ateliers-programmes/ — LOADED-OK
+CONTACT: Siège social 63 rue Main, C.P. 5099, Penetanguishene ON L9M 2G3 · 705 549-3116 · fax 705 549-6463 · info@lacle.ca. Bureau satellite 2 promenade Marsellus, bureau 5, Barrie ON L4N 0Y4 · 705 725-9755.
+CURRENCY_EVIDENCE: site footer © 2026; WP `modified` on sibling pages 2026-08-06 / 08-11 / 08-14
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The francophone children's mental-health service for Simcoe, with quoted eligibility, a county-wide catchment and a published age bound. Penetanguishene is an FLSA-designated area and we carry nothing francophone for it.
+SOURCE_SECTION: 07_blindspots.md — (b) item 1
+
+### 31. Parcours en santé mentale des nourrissons et des jeunes enfants du comté de Simcoe
+KIND: program
+AXIS: francophone
+CATCHMENT: "Les principaux organismes du comté de Simcoe…" — a county-wide multi-agency initiative, built with SickKids' infant and early mental health promotion programme
+DISABILITY_HOOK: "les problèmes de santé mentale ou les troubles du développement socio-affectif chez les nourrissons et les tout-petits peuvent augmenter leur risque d'avoir des résultats scolaires médiocres et compromettre leur bien-être mental et physique tout au long de leur vie." Domain defined as the child's capacity to "exprimer et réguler ses émotions; nouer des relations étroites et sécurisantes; explorer son environnement."
+AGES: 0 to 3.8 years, stated
+COST: not published
+ROUTE: TWO referral lines, one per language, both published — French: "Pour obtenir un aiguillage vers un service en français, appelez La Clé au 705 549-3116, poste 7162." English: "Pour obtenir un aiguillage vers un service en anglais, appelez le programme « Bébés en santé, enfants en santé » au 705 721-7520, poste 6850."
+URLS: https://lacle.ca/enfance-famille/onyva/sante-mentale-infantile/ — LOADED-OK
+CONTACT: La Clé 705 549-3116 poste 7162 (FR) · Healthy Babies Healthy Children 705 721-7520 poste 6850 (EN)
+CURRENCY_EVIDENCE: page WP `modified` 2025-10-07; site © 2026. Published artefacts: a "Guide de l'utilisateur" and a visual pathway map for Simcoe County.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: NOT ONLY A FRANCOPHONE ROW — this is a county-wide 0–3.8 infant mental-health care pathway with a published ENGLISH referral line, so it belongs to axis (c) as much as (b). Nothing comparable is carried, and the English route (Healthy Babies Healthy Children) does not appear anywhere in the County's own early-intervention delivery map.
+SOURCE_SECTION: 07_blindspots.md — (b) item 2
+
+### 32. La Clé — Centre pour l'enfant et la famille ON y va (francophone EarlyON)
+KIND: provider
+AXIS: francophone
+CATCHMENT: sites indicated in Penetanguishene and Collingwood (both named in current job postings for "EPE ON y va"); La Clé is also the francophone delivery partner for EarlyON Simcoe North (Midland/Orillia)
+DISABILITY_HOOK: the drop-in itself has none; the in-scope attachment is the Santé mentale infantile stream (record 31), which sits inside the ON y va branch, plus "Prêt pour la maternelle" (kindergarten readiness)
+AGES: early years
+COST: not established
+ROUTE: not transcribed
+URLS: https://lacle.ca/enfance-famille/onyva/programme-educatif/ — enumerated via WP REST, WP modified 2026-08-06 · /onyva/comment-sinscrire/ — WP modified 2026-06-09 · /onyva/pretpourlamaternelle/ — enumerated, body NOT individually transcribed
+CONTACT: La Clé 705 549-3116 · info@lacle.ca
+CURRENCY_EVIDENCE: WP `modified` 2026-08-06 on the programme page; current job postings for EPE ON y va in Penetanguishene and Collingwood dated 2026-06-04
+FINDER_CONFIDENCE: high on structure; the specialized-stream detail beyond Santé mentale infantile is NOT established
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: The francophone EarlyON for Simcoe, and the partner behind EarlyON Simcoe North's francophone stream — so it appears twice in this sweep from two independent directions. Settling facts: the full site list with addresses, and whether any site carries a specialized developmental stream of its own.
+SOURCE_SECTION: 07_blindspots.md — (b) item 3
+
+### 33. Entité 4 — Entité de planification des services de santé en français
+KIND: resource
+AXIS: francophone
+CATCHMENT: Centre-Est, Centre and Simcoe Nord-Muskoka
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a planning body, not a provider
+AGES: n/a
+COST: n/a
+ROUTE: info@entite4.ca
+URLS: entite4.ca — NOT LOADED (identified from a search-result summary only)
+CONTACT: info@entite4.ca
+CURRENCY_EVIDENCE: none captured — I did not load the site
+FINDER_CONFIDENCE: medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: A planner, not a service — not a row. Recorded because it is the authoritative source for WHICH local providers are designated or identified under the French Language Services Act, which is the list this axis needs and did not obtain. Penetanguishene is an FLSA-designated area, so that list is the highest-value remaining francophone artefact.
+SOURCE_SECTION: 07_blindspots.md — (b) item 4
+
+
+# AXIS (b) FRANCOPHONE / (c) OVERLAP — WAYPOINT, records 34–35 (finder, post-interruption)
+
+### 34. Waypoint Centre for Mental Health Care — Community Consultation Service, Dual Diagnosis
+KIND: program
+AXIS: francophone
+CATCHMENT: North Simcoe Muskoka; based in Midland
+DISABILITY_HOOK: "Individuals who are 16 years of age and older who have a mental health diagnosis, in addition to a diagnosis of intellectual/developmental disability and/or Autism Spectrum Disorder and who are experiencing significant adaptive/behavioural challenges."
+AGES: 16 and older
+COST: not published
+ROUTE: PRIMARY CARE PROVIDERS ONLY — Waypoint Referral Form submitted to Central Intake. A family cannot self-refer.
+URLS: https://www.waypointcentre.ca/services/community-consultation-service-dual-diagnosis — LOADED-OK · https://www.waypointcentre.ca/programs_and_services — LOADED-OK (index, href-harvested) · https://www.waypointcentre.ca/programs_and_services/community_consultation_service_dual_diagnosis — 404 (guessed path; real path is /services/<slug>)
+CONTACT: 705-549-3181 ext. 2442 · fax 705-526-2426 · Mon–Fri 8am–4pm
+CURRENCY_EVIDENCE: published current hours of operation and a live central-intake referral route; site dating 2024–2025 throughout. WEAKNESS: no explicit date stamp on the programme page.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Dual diagnosis — the developmental-disability × mental-health intersection — is core to this project's population and we carry nothing for it in Simcoe. The eligibility prose is unusually precise and names IDD and ASD explicitly. The primary-care-only referral gate is itself a fact a caregiver needs told up front, and is the sort of constraint the assistant currently cannot warn about.
+SOURCE_SECTION: 07_blindspots.md — (b) item 5(i)
+
+### 35. Waypoint Centre for Mental Health Care — Family Child & Youth Mental Health Program
+KIND: program
+AXIS: francophone
+CATCHMENT: North Simcoe and Muskoka regions (a service map is published on the page)
+DISABILITY_HOOK: "Children and youth coping with mental health conditions", aged "17 years and younger" — a mental-health-condition test, NOT a disability test. Weaker than record 34.
+AGES: 17 and younger
+COST: not published
+ROUTE: physician referral form, OR direct contact by phone/email (a family CAN make contact directly, unlike record 34). Delivered virtually via Ontario Telemedicine Network or phone, or in person at the Community Health Hub, 287 Bayshore Drive, Midland ON L4R 1L3.
+URLS: https://www.waypointcentre.ca/services/family-child-youth-mental-health-program — LOADED-OK
+CONTACT: 705-549-3181 x 2484 · 1-877-341-4729 x 2484 · fcyp@waypointcentre.ca · 705-526-2462
+CURRENCY_EVIDENCE: live appointment scheduling and eConsult services described as available
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: In-geography children's mental health with a published age bound and two access routes, but the eligibility prose does not name disability — it needs a judgement call on whether a mental-health-condition test alone clears the disability-relevance bar. NOTE the toll-free line 1-877-341-4729 is the same number Mamaway Wiidokdaadwin publishes for free CBT self-referral (record 25), so Waypoint appears to be the delivery pipe behind Mamaway's CBT stream.
+SOURCE_SECTION: 07_blindspots.md — (b) item 5(ii)
+
+### 36. Enaahtig's Simcoe County office — contact CLOSED (upgrades record 27)
+KIND: correction
+AXIS: indigenous
+CATCHMENT: the operator labels this office "Community Mental Health and Addictions Outreach Services - Simcoe County"
+DISABILITY_HOOK: as record 27 (concurrent disorders, child/youth mental health case management)
+AGES: as record 27
+COST: not published
+ROUTE: Intake Coordinator 705-330-4059 ext. 130 · outreachintake@enaahtig.ca
+URLS: https://www.enaahtig.ca/locations — LOADED-OK
+CONTACT: Community Mental Health & Addictions Outreach — Simcoe County, 334 West Street North, Orillia ON L3V 5E3 · office (705) 330-4059 · intake ext. 130 · outreachintake@enaahtig.ca · Program Manager 705-330-4049 ext. 124 · outreachpm@enaahtig.ca. Admin office & Youth Healing Lodge: 4184 Vasey Road, Victoria Harbour ON L0K 2A0 · (705) 534-3724 · youth intake ext. 256 · youthlodgeintake@enaahtig.ca. Miikanaake Justice Programme: 184 Pillsbury Dr, Midland ON L4R 2S7 · 249-388-2990.
+CURRENCY_EVIDENCE: Wix pages-sitemap lastmod 2026-08-18 (the day before the sweep)
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Closes the ONLY gap sub-agent A left on record 27 — it could not find a published phone number. The /locations page carries a named Simcoe County office with a street address, a direct intake extension and an intake email, and the operator's own label confirms the catchment. Record 27 should move from NEEDS-VERIFICATION to SHIP on this evidence.
+SOURCE_SECTION: 07_blindspots.md — (a) Enaahtig entry, contact line

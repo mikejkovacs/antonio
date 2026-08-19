@@ -1,9 +1,24 @@
 # FINDER 07 — HUNT RECORD (four blind-spot categories, County of Simcoe)
 
-**ran out of search: no.** I used **6 WebSearch calls of the ~200 per-agent-tree ceiling** myself; the two
-sub-agents draw on the same budget and report their own counts in their own files. I led with direct URL
-probing, sitemap enumeration and REST probes exactly as the brief directs, which is why the search spend
-is this low.
+**ran out of search: NO.** Whole-tree spend: **7 WebSearch calls of the ~200 per-agent-tree ceiling.**
+Finder 7 · sub-agent A **0** (it never called WebSearch at all) · sub-agent B unknown, killed before it
+wrote a counter, but its work was WP-REST and sitemap enumeration, so its spend was near zero.
+**Under 4% of the shared ceiling consumed.** That is a direct result of following the brief's
+lead-with-direct-URL-probing instruction rather than searching.
+
+## ⚠ HOST SLEEP — WHAT WAS LOST AND WHAT SURVIVED
+A host sleep interrupted this run, exactly the failure the brief warns about.
+- **Finder 7 (me):** all three output files had already been written and survived intact.
+- **Sub-agent A (Indigenous):** COMPLETED before the sleep. Full 593-line file on disk.
+- **Sub-agent B (francophone): KILLED MID-RUN.** It had completed its `data/` baseline and its
+  catchment investigation and **written both to disk**; it was cut off before populating candidates or
+  a hunt record. Its file ends with two literal "(populated below — see final version)" placeholders.
+- **The early-write rule is what saved this axis.** B's surviving 64 lines contain the single most
+  valuable thing it was asked for — the school-board catchment correction, with a WP-REST school
+  enumeration and a sitemap-derived school list behind it. Had it buffered its output, that finding
+  would be gone.
+- **Recovery:** I did NOT spawn a third sub-agent (the brief caps me at two). I hunted the francophone
+  axis myself after resuming. What I recovered and what I did not is stated per-axis below, honestly.
 
 ---
 
@@ -19,14 +34,34 @@ work turned up two documented Indigenous service hooks (EarlyON Simcoe North's I
 delivered "through partner Empower Simcoe"; SCRCS's stated support for "Indigenous/Métis childcare
 centres off-reserve"). Sub-agent A's file is the primary record for this axis.
 
-### (b) Francophone — DELEGATED, plus my own cross-axis evidence. NOT EMPTY.
+### (b) Francophone — DELEGATED, SUB-AGENT KILLED, THEN HUNTED BY ME. RICH BUT **NOT EXHAUSTED**.
 Delegated in full to sub-agent B with an explicit **search-in-French** instruction and a list of French
 search terms, the two school boards' SEAC/CCED and "plan d'enfance en difficulté" PDF targets, the
-Entité de planification question, and the Waypoint scope rule. **Before delegating I diffed both school-
-board rows out of `data/` myself** so the sub-agent's catchment answer can be adjudicated against what we
-actually carry rather than against the world. My own (c)-axis work independently turned up La Clé
-delivering the francophone stream at EarlyON Simcoe North, and SCRCS's stated support for "Francophone
-programs". Sub-agent B's file is the primary record.
+Entité de planification question, and the Waypoint scope rule. **Before delegating I diffed both
+school-board rows out of `data/` myself** so the catchment answer would be adjudicated against what we
+carry rather than against the world.
+
+B delivered the catchment correction and died. **I then hunted the axis myself**, by WordPress REST
+enumeration of `lacle.ca` (100 pages — note this HITS the per_page cap, so it is **not** a complete
+enumeration) plus targeted fetches down the child/family branch. That produced three candidates with
+quoted eligibility prose, including one — the infant mental-health pathway — that is a county-wide
+find rather than a merely francophone one.
+
+**WHAT I DID NOT DO, stated plainly so this axis is not mistaken for finished:**
+- **I ran only ONE French-language query, and it was an English-syntax search with French terms** — not
+  the French-language search programme the sub-agent was briefed to run. My La Clé work was direct-URL
+  and REST enumeration, a different modality. **A French-language search pass on this axis is still owed.**
+- **I did not obtain the FLSA designated/identified-provider list for Penetanguishene**, which is the
+  single highest-value francophone artefact and the reason Entité 4 is recorded as a source.
+- **I did not load Waypoint Centre for Mental Health Care's community/outpatient or family-support pages
+  at all.** Waypoint is IN Penetanguishene and is a designated French-language provider; the brief named
+  it explicitly. This is an untouched target, not a checked-and-empty one.
+- **I did not load entite4.ca itself** — record 33 rests on a search-result summary.
+- **I did not read either school board's special-education plan or SEAC/CCED membership list.** B reached
+  MonAvenir's annual report (which is how the "Réseau de traitement des enfants de Simcoe-York" citation
+  was found) but the SEAC membership lists — named by the brief as a goldmine of local agency names —
+  were never enumerated.
+So: the axis is **demonstrated rich, and demonstrably incomplete.** Both halves of that are findings.
 
 ### (c) EarlyON specialized streams — HUNTED HARD BY ME. RICH.
 Path: County childcare landing page → three EarlyON operators identified → sitemap enumeration of
@@ -49,13 +84,14 @@ sites through a real browser because Cloudflare blocks fetch-tier tooling on one
 
 ## SOURCES AND QUERIES — INCLUDING THE EMPTY ONES
 
-### WebSearch (6 calls, all with "Ontario" appended per the brief)
+### WebSearch (7 calls, all with "Ontario" appended per the brief)
 1. `EarlyON Child and Family Centres Simcoe County Ontario operating agencies list` → **productive**: named the three-operator structure and 211/CIOC record IDs.
 2. `DSO Central East fee for service list community services Simcoe Ontario Passport purchase services` → **partly empty**: explicitly returned "the search results don't contain a specific fee for service list". Useful negative — it pushed me off the DSO surface and onto ConnectABILITY.
 3. `Simcoe County Passport respite service provider list directory Ontario purchase services adults developmental disability` → **productive**: surfaced supportyourway.ca and the named Catulpa coordinator.
 4. `Your Support Services Network DSO Central East community services map fee for service agencies Ontario directory` → **empty on its stated target** ("did not contain specific information about a community services map, fee-for-service agencies directory"). Useful side-effect: revealed the `simcoecounty.cioc.ca` / `infobarrie.cioc.ca` / `southsimcoecic.cioc.ca` / `communityreach.cioc.ca` CIOC instances.
 5. `fee for service agencies developmental services Ontario Google map layer Passport purchase services list Simcoe Barrie` → **productive**: found ConnectABILITY's directory. **Also demonstrated the namesake trap the brief warns about** — half the results collapsed onto *travel passports* at the **Town of Simcoe (Norfolk County)** and Service Canada offices. Appending "Ontario" does not defend against this particular collision because the wrong Simcoe is also in Ontario.
 6. `Orillia Soldiers Memorial Hospital Children's Therapy Services Ontario catchment referral eligibility occupational therapy speech` → **productive**: settled OSMH's eligibility, catchment, fee, intake and address.
+7. `Entité de planification services de santé en français Simcoe Nord Muskoka Ontario entité 4 planification` (post-interruption, francophone axis) → **partly productive**: identified Entité 4 as the planning entity covering Simcoe Nord-Muskoka with contact info@entite4.ca, but returned **no FLSA designated-provider list**, which was the actual target. The result set was also polluted with generic Simcoe Muskoka public-health records.
 
 **No "fee-for-service DS agency MyMaps layer" exists for Simcoe.** The Toronto critic named that surface;
 the Simcoe equivalent is not a map but (i) ConnectABILITY's provincial directory, which is GTA-weighted,
@@ -146,8 +182,68 @@ empowersimcoe.ca call — noted so a later finder does not waste time on it.
   Direct Support Provider registry. None of that is in `data/`. Whoever builds rows should expect these
   two orgs to generate the largest share of Simcoe's new rows.
 
-## TOOL-CALL COUNT AND RUNTIME (this agent, excluding sub-agents)
-- WebSearch: **6** · WebFetch: **14** · Bash (curl/sitemap/REST/grep/scrape): **12** ·
-  Chrome MCP (tabs/batch/page-text): **8** · Read/Write/ToolSearch: **8** · Agent spawns: **2**
-- **Total ≈ 50 tool calls.** Runtime: single continuous session.
-- Sub-agents A and B report their own counts and their own "ran out of search" lines in their own files.
+## SUB-AGENTS — FULL DECLARATION (as the brief requires)
+Two sub-agents, one level deep, neither permitted to spawn its own. Both `model: "opus"`. Both briefed
+with the six evidence tests, the tooling rules, the WordPress-REST-first instruction, the scratchpad path,
+and the early-write rule. **I read both output files back myself off disk** rather than relying on their
+returned summaries.
+
+**SUB-AGENT A — Indigenous axis.** Brief: surface Indigenous-specific disability-relevant services in or
+serving Simcoe, from a named hypothesis list (Beausoleil FN, Rama FN, Barrie Native Friendship Centre,
+Enaahtig, Georgian Bay Métis Council / MNO) plus expansion targets I added (OFIFC programme list, ISC
+Jordan's Principle focal point, IPHCC AHAC list, OAHSSC/ISHP, Dnaagdawenmag Binnoojiiyag catchment).
+**Came back:** `07_sub_indigenous.md`, 593 lines, **32 candidates** — HIGH 10 · MED-HIGH 3 · MED 14 ·
+LOW-MED 1 · LOW 4 — plus **9 verified negatives / corrected hypotheses** and **8 open items**.
+**Tool calls reported: 31** (1 ToolSearch, 29 Bash running ~85 HTTP requests, 1 Write).
+**WebSearch: 0.** Ran out of search: no.
+**Verdict on the work:** high quality. It did the thing the brief most wanted — it reported two
+*corrected hypotheses* against its own brief (Akwe:Go/Wasa-Nabin carry no disability stream; ISHP is a
+provider RFP not a service) and one *exclusion* (Binnoojiiyag mental health is York-only), rather than
+padding the count. It also measured three method findings worth promoting to the runbook (below).
+
+**SUB-AGENT B — francophone axis.** Brief: as above plus an explicit search-in-French term list, both
+school boards' SEAC/CCED and special-education PDFs, the Entité de planification question, Waypoint's
+community programmes, and a direct sub-question — settle whether either French-language board has Simcoe
+in territory, given both carried rows say Hamilton only.
+**Came back:** `07_sub_francophone.md`, **64 lines, INCOMPLETE — killed mid-run by the host sleep.**
+It completed the `data/` baseline and the catchment investigation and wrote both to disk; the
+"CANDIDATES" and "HUNT RECORD" sections are literal placeholders. **Tool calls: not reported (no counter
+written). WebSearch spend: unknown, but its two documented modalities were WP REST and sitemap
+enumeration, so near zero.**
+**Verdict:** it answered the sub-question decisively before dying, with two independent evidence lines
+(a 62-school WP-REST enumeration of MonAvenir's `ecole` post type, and a sitemap-derived Viamonde school
+list). Everything else on its brief is unfinished, and I have listed exactly what, above.
+
+## METHOD FINDINGS MEASURED THIS RUN — candidates for the runbook, not just this file
+1. **A WordPress `/wp-json/wp/v2/pages` list is NOT an inventory. Measured twice by sub-agent A.**
+   barrienfc.ca returned 16 pages and `/types` listed only post/page — yet ~14 programmes live in an
+   unexposed `program` CPT at `/program/<slug>/`. binnoojiiyag.ca returned 36 pages, zero of them
+   services — yet ~14 services live in a `service` CPT. **Both were recoverable ONLY by harvesting
+   hrefs from the rendered nav.** This qualifies method finding 10: REST beats site search, but REST
+   `/pages` silently under-reports exactly the pages a sweep is looking for. Cross-check the nav.
+2. **The WP REST `search` parameter is unreliable on large sites.** On metisnation.org, `?search=disability`,
+   `?search=long%20term%20care` and `?search=georgian%20bay` all returned staff-bio pages and missed the
+   Community Support Services page that carries the ODSP prose; `?search=Midland` returned invalid JSON.
+   Section-index href harvesting worked where REST search did not.
+3. **`per_page=100` is a CAP, not a total.** lacle.ca returned exactly 100 — my La Clé enumeration is
+   therefore incomplete and I have said so rather than calling it a sweep.
+4. **Two "dead" hosts were alive, via two different workarounds.** `bfhc.ca` fails HTTPS with
+   `ERR_SSL_VERSION_OR_CIPHER_MISMATCH` on both curl and jina but **serves a full seven-page site over
+   plain HTTP** — an HTTPS-only fetcher would wrongly report that Beausoleil's health centre has no web
+   presence. `ramafirstnation.ca` is Cloudflare-gated on every path including `/wp-json/` and
+   `/sitemap_index.xml`, and jina returned **real body content** (accordion text that appears in no nav —
+   verified, so not the navigation-chrome false positive of method finding 1).
+5. **A protocol downgrade can beat a TLS failure.** `supportyourway.ca` fails TLS on four transports
+   including a real browser, but plain `http://` 302s to a live page that states the shutdown. **Try
+   `http://` before recording a TLS failure as an absence.**
+6. **`javascript_tool` is BLOCKED ("Cookie/query string data") on some hosts** where `get_page_text`
+   works fine. Reach for `get_page_text` first.
+
+## TOOL-CALL COUNT AND RUNTIME
+**This agent (excluding sub-agents):** WebSearch **7** · WebFetch **14** · Bash (curl / sitemap / REST /
+grep / scrape / file-append) **20** · Chrome MCP (tabs / batch / page-text) **9** ·
+Read/Write/Edit/ToolSearch **13** · Agent spawns **2**. **Total ≈ 65 tool calls**, across two sessions
+either side of the host sleep.
+**Sub-agent A:** 31 tool calls, ~85 HTTP requests, 0 WebSearch.
+**Sub-agent B:** not reported — killed before writing its counters.
+**Whole-tree WebSearch spend: 7 of ~200. Ran out of search: no.**

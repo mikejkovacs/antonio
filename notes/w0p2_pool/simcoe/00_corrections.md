@@ -429,3 +429,743 @@ municipality names does not do.
 - **Still unresolved.** I loaded the attendant-card page and the specialized-transit page (both LOADED-OK) and neither states a card fee, a validity period, or a certification requirement. **I did not load the application form itself**, which is where our row correctly says the answer lives. Recording this so the open item is not mistaken for closed by the volume of Barrie material in this sweep.
 - **Confirmed:** "Attendant must be 12+" is right — the specialized-transit page states "An Attendant must be 12 years of age or older and capable to meeting all your needs."
 - **New context worth attaching to the row:** on Barrie's specialized service an attendant can be **compelled**, not merely permitted — "If it is determined in your application that you require an Attendant, an Attendant must accompany you on all trips. **You must provide your own Attendant.**" A family that cannot supply one may be unable to use the service at all. That is a materially different picture from "an attendant may ride free".
+
+## FINDER-07-BLINDSPOTS (lead + 2 sub-agents) — 2026-08-19
+
+Per the diff rule at the top of this file, every entry below names the row id it was diffed against and
+quotes what that row currently says. I read both school-board rows and the Catulpa row out of
+`data/local_resources.csv` **before** the sub-agents went hunting, so the direction of the check is
+row-first, world-second.
+
+### 07-A — `loc_csviamonde_specialed` AND `loc_cscmonavenir_specialed` — **BOTH French-language school boards cover Simcoe; both rows say Hamilton only**
+**Found by:** sub-agent B (francophone axis). **Confidence: HIGH.** **Disposition: CORRECTION (row edit, both rows).**
+
+**What we carry.** Both rows have `serves_municipalities = Hamilton` and nothing else:
+- `loc_csviamonde_specialed` — Conseil scolaire Viamonde · `service_system_region = Region-wide (Ontario peninsula / Greater Golden Horseshoe)` · notes: *"French-language PUBLIC board; REGION-WIDE (Hamilton is within territory, not Hamilton-specific)"*
+- `loc_cscmonavenir_specialed` — CSC MonAvenir · `service_system_region = Region-wide (Niagara to Peterborough)` · notes: *"French-language CATHOLIC board; REGION-WIDE (Hamilton within territory)"*
+
+**This is an UNDER-STATEMENT, not an error.** Both rows' own `notes` already concede the boards are
+region-wide and that Hamilton is merely *within* territory. The rows were written during the Hamilton
+onboarding and never re-scoped. This is exactly the failure mode method finding 6 predicts: **area-by-area
+onboarding creates catchment errors on rows we already carry.** The rows are not wrong about Hamilton;
+they are silent about everywhere else, and a Simcoe francophone family querying special education
+currently matches nothing.
+
+**What is true.** Both boards have Simcoe County in territory, with named schools at published addresses.
+
+**Evidence — CSC MonAvenir**, enumerated from the board's own `ecole` custom post type via WordPress REST
+(`https://cscmonavenir.ca/wp-json/wp/v2/ecole?per_page=100` — LOADED-OK, 62 schools returned). Seven are
+in the County of Simcoe service area:
+
+| School | Municipality |
+|---|---|
+| École secondaire catholique **Nouvelle-Alliance** (family hub) | **Barrie** |
+| École élémentaire catholique **Frère-André** | **Barrie** |
+| École élémentaire catholique **Samuel-de-Champlain** | **Orillia** |
+| École élémentaire catholique **Notre-Dame-de-la-Huronie** | **Collingwood** |
+| École élémentaire catholique **Saint-Louis** | **Penetanguishene** |
+| École élémentaire catholique **Sainte-Croix** | **Tiny** (Lafontaine) |
+| École élémentaire catholique **Marguerite-Bourgeois** | **Borden** (CFB Borden, Essa Twp) |
+
+Corroborated **independently of the school list** in the board's own special-education annual report,
+which names **Simcoe** as one of its coordinated-service-planning *"zones de prestation"*, served by the
+**Réseau de traitement des enfants de Simcoe-York** (i.e. CTNSY, which we carry as `loc_ctn_simcoe_york`)
+at **165 Ferris Lane, Barrie ON L4M 2Y1, 705-719-4795**. Two independent artefacts on the same domain.
+
+**Evidence — Conseil scolaire Viamonde**, enumerated from `https://csviamonde.ca/sitemap/pages/sitemap.xml`
+(LOADED-OK), each school fiche then loaded:
+
+| School | Address | Grades |
+|---|---|---|
+| **École secondaire Le Caron** | 22, rue John, **Penetanguishene** ON L9M 1N8 · 705 549-3202 · lecaron@csviamonde.ca | 7–12 |
+| **École secondaire Roméo-Dallaire** | 736, chemin Essa, **Barrie** ON L4N 9E9 · 705 792-2341 · romeodallaire@csviamonde.ca | 7–12 |
+
+**Recommended edit.** Add at minimum **Barrie · Orillia · Penetanguishene · Tiny · Collingwood · Essa
+(Borden)** to both rows. In practice the correct value is the whole county for both, because there is
+exactly one French Catholic and one French public board covering Simcoe — there is no alternative
+French-language board a family could be routed to instead.
+
+**⚠ SCOPE WARNING FOR THE ORCHESTRATOR — this is bigger than Simcoe.** These two rows are region-wide
+bodies whose territories span roughly Windsor→Peterborough (Viamonde) and Niagara→Peterborough incl.
+Simcoe (MonAvenir). **The same under-statement will be live in Peel, York and every other area on this
+sweep**, and fixing it only for Simcoe would leave the identical hole everywhere else. Treat as a
+cross-area structural correction, not a Simcoe one.
+
+**Caveat, stated honestly:** sub-agent B was killed by a host sleep partway through and its Viamonde
+**elementary** enumeration was incomplete — the two secondary schools above are what it had confirmed.
+That does not weaken the correction (two named Simcoe schools with addresses and phones settle it), but
+the full Viamonde Simcoe school list is not yet in hand.
+
+### 07-B — `loc_catulpa_passport` materially understates Catulpa's Simcoe roles
+**Found by:** finder 07 (lead). **Confidence: HIGH on the roles; MEDIUM on their eligibility.** **Disposition: DEPTH (row enrichment), not a factual correction.**
+
+**Row diffed:** `loc_catulpa_passport`. **What it currently says:** *"Catulpa is the agency that runs the
+Passport program for Simcoe County — once DSO Central East confirms your adult…"* — the Passport role and
+nothing else.
+
+**NOT REFUTED — the row is accurate as far as it goes.** Catulpa really is the Simcoe Passport agency.
+The issue is scope: the County of Simcoe's own current Early Intervention contacts table
+(https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK, page live in
+simcoe.ca's `page-sitemap.xml` with `lastmod 2026-08-19`) assigns Catulpa **two further Simcoe roles we
+do not record**:
+- **FASD Initiative** — 705-733-3227 ext. 2515
+- **Respite Care (South)** — 705-733-3227 ext. 2282
+
+**Plus, from Catulpa's own site** (https://www.catulpa.on.ca/programs/passport-program — LOADED-OK;
+Webflow header "Last Published: Wed Aug 05 2026"), three operational facts the row lacks:
+- Quoted eligibility: *"Passport Program support through Catulpa Community Support Services is available to Simcoe County adults (18 years of age and older) who have been successfully referred through Developmental Services Ontario (DSO), Central East Region."*
+- **Brokers may charge "up to 10 per cent of the amount spent"** — a real cost to a family, unrecorded.
+- Direct Funding Workers are allocated **by recipient surname**: A–F Christina Beaudin-Burdick (cburdick@catulpa.on.ca) · G–M Melina McKay (mmckay@catulpa.on.ca) · N–Z Breanna Lucas (blucas@catulpa.on.ca).
+- Catulpa also holds the county's **Direct Support Provider registry** — coordinator-held, not published: *"Direct Support Providers register with Catulpa Community Support Services and a Coordinator will provide their profiles to people seeking support."* Route: **Angie Bridekirk, 705-733-3227 ext. 2235, abridekirk@catulpa.on.ca**. Respite: catulparespite@catulpa.on.ca.
+
+**Eligibility caveat:** the FASD and respite-south roles are named on the County page **without** eligibility
+prose. Those two need Catulpa's own pages before they become rows; the Passport enrichments above are ready.
+
+### 07-C — `prog_icdp` has no Simcoe delivery agent; it is EMPOWER SIMCOE
+**Found by:** finder 07 (lead). **Confidence: HIGH.** **Disposition: DEPTH (attach local delivery agent).**
+
+**Row diffed:** `prog_icdp` (Infant and Child Development Program). **What it currently says:** *"A free
+early-development program for children from birth to school entry who have, or are at risk of, a
+developmental delay. It's mostly home-based — a consultant works with you and your…"* — a provincial
+description with **no local delivery agent named for Simcoe**.
+
+**What is true.** In Simcoe County the program is delivered by **Empower Simcoe**, at
+**705-726-9082 ext. 2281**.
+
+**Evidence — two independent sources agreeing on agency AND phone:**
+1. County of Simcoe Early Intervention contacts table (LOADED-OK) — "Infant and Child Development | Empower Simcoe | 705-726-9082 ext. 2281".
+2. Empower Simcoe's own programme page (https://www.empowersimcoe.ca/family-services/ — LOADED-OK **via a real Chrome browser**; WebFetch and curl both hit a Cloudflare managed challenge on this host, which per method finding 1 is a blocked fetch, not a thin page). It publishes its own eligibility: *"Families with infants or young children who have a developmental delay or are at high risk of experiencing a development delay · Ages zero to school-entry · **Resident of Simcoe County**"* — and the same extension, 705-726-9082 ext. 2281.
+
+**Also worth attaching:** the worker "assist[s] with accessing funding resources that your child may be
+eligible for" and provides transition-to-school support — i.e. this is a benefits-navigation touchpoint,
+not only a therapy referral.
+
+### 07-D — a STALE BODY NAME on a live County page (not a correction to us — flagged so nobody "fixes" our row to match)
+**Found by:** finder 07 (lead). **Confidence: HIGH.** **Disposition: NO ACTION on `data/`.**
+
+The County of Simcoe's current Early Intervention contacts page still lists **"NSM LHIN"** as the nursing
+contact (705-721-8010 ext. 6006). LHINs were dissolved; the body is **Ontario Health atHome — North
+Simcoe Muskoka**, which we already carry correctly as `loc_oh_athome_nsm`. **Our row is right and their
+page is stale.** Recording it so a later pass does not "correct" our row toward the County's wording.
+The phone may still route — unverified.
+
+---
+
+# FROM FINDER 04 — PROVINCIAL PROGRAMME → LOCAL DELIVERY AGENT — 2026-08-19
+
+**Diff-rule compliance:** every entry below names the row id it was diffed against and quotes what that
+row currently says, read out of `data/local_resources.csv` **before** the world was consulted. Two of my
+candidate corrections died on that diff and are recorded as REFUTED at the end rather than deleted.
+
+### C04-1. `loc_empower_simcoe` — Empower Simcoe is the SPONSORING AGENCY of the Simcoe County Infant and Child Development Program, and our row does not say so. ★
+**Row diffed:** `loc_empower_simcoe`. **What it currently says** — `plain_language_summary`: "supporting
+people with intellectual/developmental disabilities through group living and supported independent living,
+community participation, respite, regional housing support, and a preschool/EarlyON division";
+`notes`: "County-wide DD service provider (residential / SIL / community participation / respite /
+Regional Housing Support / preschool)". **The Infant and Child Development Program appears nowhere in
+either field**, and `administers_programs` is empty.
+
+**What is true.** The **Ontario Association of Infant and Child Development member directory** — the
+directory ontario.ca's own ICDP page sends families to — carries a member record whose fields read:
+
+```
+Simcoe County Infant and Child Development Program        (city: Barrie)
+Address:   39 Fraser Court, Barrie, ON, L4N 5J5
+Phone 1:   705-726-9082 ext. 2281        Fax 1: 705-720-1083
+Area:      Simcoe County
+Includes:  Alliston, Barrie, Bradford, Collingwood, Innisfil, Midland, Orillia, Penetanguishene
+Manager Supports and Services: Michele Kapteyn, ext. 2377, mkapteyn@empowersimcoe.ca
+                    Supervisor: Corrie Patton, ext. 2292, cpatton@empowersimcoe.ca
+Sponsoring Agency:  Empower Simcoe
+```
+
+**Why the evidence is strong.** 39 Fraser Court and 705-726-9082 are **already** `loc_empower_simcoe`'s
+carried address and phone — reproduced here by an independent provincial association, along with two
+`@empowersimcoe.ca` staff emails. This is not a name match; it is the same organisation.
+
+**Proposed edit:** add the ICDP designation to `loc_empower_simcoe`'s summary/notes (and, if a
+`prog_icdp`-linked local row is wanted, `administers_programs`). **Why it matters:** `prog_icdp` is a
+carried provincial row with no Simcoe delivery agent attached, so today a Simcoe family asking "who do I
+call about my baby's development" cannot be routed. **Confidence: HIGH.**
+**URL:** https://www.oaicd.ca/memberdirectory/simcoecountyinfantandchilddevelopmentprogram — LOADED-OK.
+
+### C04-2. `loc_erinoakkids` catchment omits Simcoe and York, but the MINISTRY lists it as an OAP provider for both.
+**Row diffed:** `loc_erinoakkids`. **What it currently says** — `serves_municipalities` =
+`Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills`; `service_system_region` =
+`Peel, Halton, Dufferin`; `notes` = "Serves Peel + Halton + Dufferin (some services Waterloo/Wellington)".
+**Simcoe and York are absent from all three.**
+
+**What is true.** ontario.ca's Caregiver-Mediated Early Years provider table (last updated **2026-05-08**)
+lists ErinoakKids delivering **ESI/SCERTS** with areas "**York, Simcoe**, Peel, Halton, Dufferin/Wellington,
+Waterloo" — intake 905-855-2690 ext. 1 / 1-877-374-6625 ext. 1.
+
+**This is the ~18%-of-a-provider-sample pattern the runbook warns about**: a body onboarded during Peel
+whose catchment genuinely reaches the area now being swept. **Confidence: HIGH** (ministry table).
+**Proposed edit:** extend `serves_municipalities` to the Simcoe (and York) municipalities **for the OAP
+CMEY stream**, and say in `notes` that the reach is stream-specific — ErinoakKids is not a general
+children's treatment centre for Simcoe (CTNSY/RVH are). Do not over-extend it.
+**URL:** https://www.ontario.ca/page/ontario-autism-program-caregiver-mediated-early-years-programs — LOADED-OK.
+
+### C04-3. `loc_catulpa_passport` — Catulpa is ALSO the OAP Foundational Family Services provider for Simcoe, on a different extension.
+**Row diffed:** `loc_catulpa_passport`. **What it currently says** — `phone` = `705-733-3227`;
+`administers_programs` = `prog_passport_baseline|prog_passport_full`; `plain_language_summary` ends
+"Catulpa also supports children, youth and families with respite, **autism case management** and early
+intervention across the county." So the row gestures at autism work but **does not carry the OAP
+Foundational Family Services designation, its extension, or its OAP URL**.
+
+**What is true.** ontario.ca's Foundational Family Services provider table (last updated **2026-04-02**)
+lists **Catulpa Community Support Services, 165 Ferris Lane Barrie, 705-733-3227 ext. 2099**, website
+`https://www.catulpa.on.ca/programs/ontario-autism-program`, Region: Central. Eligibility, verbatim:
+"Everyone registered in the Ontario Autism Program is eligible to receive foundational family services."
+
+**Proposed edit:** add the FFS designation, **ext. 2099**, and the OAP URL. **Why it matters:** FFS is the
+one OAP benefit available to *every* registered family with no waitlist and no funding allocation — it is
+the highest-yield thing to tell a newly-registered Simcoe family, and we currently cannot name who
+delivers it. **Confidence: HIGH.**
+
+### C04-4. `loc_ysan` has an EMPTY phone and intake_url, and does not say which OAP streams it delivers.
+**Row diffed:** `loc_ysan`. **What it currently says** — `phone` = *(empty)*, `intake_url` = *(empty)*,
+`address` = *(empty)*; `notes` = "10-agency ASD coordinated-access network (…). CTN is OAP centralized-intake lead."
+
+**What is true.** ontario.ca names YSAN as the **delivery agent for two OAP streams in Simcoe**:
+- **Caregiver-Mediated Early Years** — programmes **PRT and PLAY Project**, areas York Region and Simcoe County, English and French, **1-866-377-0286**, **OAPintake@ctnsy.ca**, https://www.ysanetwork.ca/caregiver-mediated-early-years-services/
+- **Entry to School** — "partnered with Kinark Child and Family Services, Children's Treatment Network, CLH Developmental Support Services, Empower Simcoe, Kerry's Place Autism Services, Mackenzie Health", OAPintake@ctnsy.ca, 1-866-377-0286, ysanetwork.ca/entry-to-school/
+
+**Proposed edit:** fill `phone` = 1-866-377-0286, `intake_url` = the YSAN OAP page, and record the two
+streams. **Bonus value of the ETS partner list:** it tells us, from the ministry's own table, which of our
+carried Simcoe agencies actually deliver an OAP stream here — **Kinark ✓, CTN ✓, CLH DSS ✓, Empower
+Simcoe ✓**. **Confidence: HIGH.**
+
+### C04-5. `loc_oh_athome_nsm` — our summary implies OH atHome arranges therapy in schools. In PUBLIC schools it explicitly does not. ★
+**Row diffed:** `loc_oh_athome_nsm`. **What it currently says** — `plain_language_summary`: "It arranges
+in-home nursing, personal support, **therapies, school-based services**, long-term-care placement and help
+finding community services." Read by a parent, that sentence says OH atHome is who you call for school OT/PT/SLP.
+
+**What is true — Ontario Health atHome's own School Health Support Services page, verbatim:**
+> "**Therapy services are not offered through Ontario Health atHome. If you are looking for school-based
+> therapy services in public schools, you can find the information through the provincial Children's
+> Treatment Centres.**"
+
+In a **public** school OH atHome provides only: nursing · diet and nutrition counselling · information and
+referral · coordination of services. The full therapy list (OT, PT, speech-language, plus personal support)
+applies **only to private schools and home schooling**. School-based therapy in a Simcoe public school
+routes to the children's treatment centre — **CTNSY / RVH, both already carried.**
+
+**Also new and not carried:** home-schooling families **self-refer on 1-833-515-1234**; public and private
+school referrals must come from "the student's school principal or special education representative", and
+"eligible services will not be initiated until a referral is received from the school and an assessment and
+care plan have been completed by a care coordinator."
+
+**Proposed edit:** split the school clause in the summary — public school = nursing/nutrition/coordination
+and therapy via the CTC; private/home school = the full therapy list; add the 1-833 self-referral line.
+**Confidence: HIGH.** **URL:** https://ontariohealthathome.ca/community-care/school-supports/school-support-services/ — LOADED-OK.
+
+### C04-6. ⚑ The Barrie/Orillia catchment omission is SYSTEMIC across `serves_municipalities`, not confined to one row — and I now have two independent sources that name both cities.
+**Rows diffed — all 15 Simcoe local_resources rows and all 7 Simcoe program rows.** Read directly out of
+`data/`: **not one of the 22 contains the string "Barrie" or "Orillia" in `serves_municipalities`.** That
+includes `loc_county_simcoe_social`, **whose own `notes` field already says** "Also serves separated cities
+Barrie & Orillia for social services/housing", and `loc_empower_simcoe`, **whose own `address` field is**
+"39 Fraser Court, Barrie … (Orillia: 35 West St N)". The rows contradict themselves field-to-field.
+
+**Relationship to what is already logged — read this before treating it as new.** ORCHESTRATOR-01 corrects
+exactly one row (`loc_oh_athome_nsm`) on exactly this field. ORCHESTRATOR-03 corrects the two **crosswalk
+spine rows**. **Neither covers the other 21 `serves_municipalities` values**, which is the gap I am adding.
+
+**Two NEW independent sources that name the cities explicitly**, so the fix is not an inference from the
+census-division boundary:
+1. **OAICD member directory**, Simcoe County ICDP: `Includes: Alliston, **Barrie**, Bradford, Collingwood, Innisfil, Midland, **Orillia**, Penetanguishene` — sponsoring agency Empower Simcoe.
+2. **CTN SmartStart Hub eligibility**, verbatim: "You and your child or youth live in **Simcoe County** or York Region" — with Toronto residents explicitly redirected elsewhere, i.e. the county line is the real boundary and Barrie/Orillia sit inside it.
+
+**Proposed disposition:** treat as ONE batched field sweep at build time, not 22 separate judgements —
+and note the gate consequence is already spelled out in ORCHESTRATOR-03. **Confidence: HIGH that the
+omission is systemic and wrong; the per-row extension still needs the orchestrator's eye**, because a few
+rows may be genuinely county-members-only (e.g. a transit programme run by member municipalities).
+**Do not blanket-apply to the `prog_simcoe_*` rows without checking each** — see the REFUTED note below.
+
+### C04-7. CORROBORATION of C02-5, not a new correction — and one field added.
+FINDER 02 established the MCCSS regional office for Simcoe SSAH/ACSD/Enhanced Respite as **Newmarket**
+from a **211 record**. I reached the same office from the **ministry's own page**
+(https://www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services — LOADED-OK,
+last updated 2026-03-30): **MCCSS Central region, 17215 Leslie Street Unit #101, Newmarket ON L3Y 8E4 ·
+905-868-8900 · toll-free 1-877-669-6658**, areas served verbatim "Dufferin, Halton, Peel, Simcoe, Waterloo,
+Wellington, York". **Added: TTY 905-715-7759**, which C02-5 does not carry.
+**This upgrades C02-5 from registry-sourced to ministry-sourced.** The routing trap worth carrying with it:
+Simcoe's **DSO** is **Central East**, but its **MCCSS regional office** is **Central**. Two different
+"Central-something" regions, one county.
+
+### REFUTED BY THE DIFF — candidates I dropped rather than logged
+- **"`loc_rvh_childrens` should be corrected to name the Preschool Speech and Language lead."** REFUTED. The
+  row already carries "preschool speech-language" in its summary **and the exact two numbers ontario.ca
+  publishes (705-739-5696 / 1-800-675-1979)**. ontario.ca confirms RVH; our row was already right. The only
+  additions worth anything are the official programme name "Simcoe County Preschool Speech and Language
+  Program" and a ministry second source — DEPTH, not a correction.
+- **"`loc_kerrys_place` catchment should be extended to Simcoe."** NOT ASSERTED. Kerry's Place is named in
+  the YSAN **Entry to School** partner list, but that list is YSAN-wide (York **and** Simcoe) and I found no
+  source placing a Kerry's Place delivery site in Simcoe. **MEDIUM at best — left as a lead for the critic,
+  not written as a correction.** This is the Hamilton lesson applied: five of fifteen finder "corrections"
+  there were refuted by the rows as they already stood.
+
+---
+
+## FINDER-05-A — `prog_sgb_transitplus`: a would-be correction, **REFUTED by the row as it stands**
+**Found by:** finder 05 (news + council/staff reports), 2026-08-19. **Confidence: HIGH.**
+**Disposition: NO CHANGE — recorded so it is not re-discovered and re-litigated.**
+
+**Row diffed against:** `prog_sgb_transitplus` (South Georgian Bay TransitPLUS — Specialized Transit).
+**What that row currently says**, read from `data/programs.csv` BEFORE going to the world:
+- `serves_municipalities` = `Wasaga Beach|Collingwood|Clearview`
+- `plain_language_summary` = "…operated for the three municipalities by Landmark Bus Lines and
+  **replaced the older Red Cross service and subsidized accessible-taxi**."
+- `notes` = "Do NOT extend the catchment beyond the three SGB municipalities."
+- `last_verified_date` = 2026-06-26
+
+**What looked like a change.** CollingwoodToday, **2024-10-11**, *"'It makes me angry': Ace slashes
+hours for accessible cabs"*: Ace Transportation Group cut its accessible-taxi service to 5 p.m.
+weekdays with no weekend service from Oct. 1; Ace had wound up its regular cab business Sept. 30
+after 80 years. The article links a further CollingwoodToday piece headlined *"Council extending
+transit hours, ending Ace Cabs contract in 2025."* On its face: a specialized-transit provider in
+our catchment cutting and then ending service.
+
+**Why it is NOT a correction to us.** Our row already states that TransitPLUS **replaced** the
+subsidised accessible-taxi arrangement. The Ace contract was the *predecessor/supplement* our row
+already describes as superseded, not the service our row models. Nothing in the row asserts Ace
+Cabs, its hours, or its contract.
+
+**And the row's catchment is independently re-confirmed.** CollingwoodToday, **2026-06-24**, photo
+caption on the town's new accessibility plan: *"An accessible van, part of the TransitPLUS fleet
+serving Collingwood, Wasaga Beach, and Clearview Township."* That is exactly the three
+municipalities we store, from a third party, two days before our `last_verified_date`.
+
+**Net effect: fresh third-party currency evidence for a carried row, and one fewer false
+correction.** This is the fifth-and-onward instance of the cross-area pattern the header warns
+about — the finder had corrected the world, not us.
+
+**Live watch item attached (NOT a correction today).** Coun. Chris Potts, 2026-06-15, on accessible
+transit: *"contracts are up for renewal in 2027."* Collingwood gave initial approval to the new
+accessibility plan 2026-06-15 with a final vote 2026-07-06, and the plan commits the town to review
+fixed-route and specialized transit, wait times and trip denials. **`prog_sgb_transitplus` should be
+re-verified ahead of the 2027 contract renewal.**
+
+---
+
+## FINDER-05-B — `prog_innisfil_fair`: dated warning that the row may go stale
+**Found by:** finder 05, 2026-08-19. **Confidence: HIGH that the review happened; LOW that our row
+is wrong today.** **Disposition: WATCH / re-verify — no edit proposed now.**
+
+**Row diffed against:** `prog_innisfil_fair` (Fee Assistance In Recreation (F.A.I.R.) — Innisfil).
+**What that row currently says:** `overview_url`, `apply_url` and `action_url` all =
+`https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx`;
+`last_verified_date` = **2026-06-26**; `confidence` = high.
+
+**What is true / what changed.** InnisfilToday, **2026-07-06**, *"New survey focuses on price of
+Innisfil's recreational user fees"*: the Town launched a recreation user-fee survey, open online
+until **2026-07-31** at `https://www.getinvolvedinnisfil.ca/fees`. Quoting the piece:
+> "The town will use the survey to help determine future fees **and assistance programs** 'to ensure
+> residents are provided with affordable spaces at a fair price.'"
+
+and one of the published survey questions is:
+> "If the town increases recreation user fees, **which types of users, if any, should receive
+> discounts or subsidies?**"
+
+**Why it matters.** F.A.I.R. *is* Innisfil's recreation fee-assistance programme — it is precisely
+the "assistance program" the survey is scoping. Our row was verified **2026-06-26, ten days before
+the survey opened**, so it reflects the pre-review state by construction. The survey closed
+2026-07-31 and a fee/assistance decision is plausibly in front of council now.
+
+**Method.** InnisfilToday reached via `https://r.jina.ai/https://www.innisfiltoday.ca/search?q=…`
+(the site 403s curl directly behind Cloudflare). Article body read via the same proxy.
+
+**No edit proposed.** Nothing yet contradicts the stored row. This is logged as the dated trigger
+for a `layer1-refresh` on `prog_innisfil_fair` against Innisfil's next recreation fee by-law.
+
+---
+
+## SNOWBALL-06-A — the Barrie/Orillia omission is SYSTEMIC, not one row
+**Found by:** finder 06 (agency snowball), 2026-08-19. **Confidence: HIGH.**
+**Disposition: CORRECTION (row edits, 10 rows) — generalises ORCHESTRATOR-01.**
+
+**DIFF RULE COMPLIANCE — which rows I diffed against, and what they currently say.** I read
+`data/local_resources.csv` directly and tested `'Barrie' in serves_municipalities` and
+`'Orillia' in serves_municipalities` for every row whose `serves_municipalities` contains a Simcoe
+municipality. **All fifteen returned False for both.** Direction of the check was row-first: I
+enumerated the rows from the CSV, then went to the sources.
+
+| resource_id | what the row currently says (`serves_municipalities`) | Barrie? | Orillia? | verdict |
+|---|---|---|---|---|
+| `loc_catulpa_passport` | the 16 lower-tier members, Wasaga Beach…Severn | no | no | **DEFECT** |
+| `loc_empower_simcoe` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_county_simcoe_social` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_simcoe_legal_clinic` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_cnsc_central_east` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_kinark_central_east` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_rvh_childrens` | the 16 lower-tier members | no | no | **DEFECT** |
+| `loc_ctn_simcoe_york` | York 9 + Simcoe lower-tier | no | no | **DEFECT** |
+| `loc_ysan` | York 9 + Simcoe lower-tier | no | no | **DEFECT** |
+| `loc_dso_central_east` | York 9 + Simcoe lower-tier | no | no | **DEFECT** |
+| `loc_oh_athome_nsm` | 13 lower-tier members | no | no | already ORCHESTRATOR-01 |
+| `loc_class_south_simcoe` | New Tecumseth\|Bradford WG\|Adjala-Tosorontio\|Essa\|Innisfil | no | no | **CORRECT AS IS** — south Simcoe only |
+| `loc_clh_dss` | Midland\|Penetanguishene\|Tiny\|Tay\|Springwater\|Severn\|Oro-Medonte | no | no | **CORRECT AS IS** — north Simcoe (but see SNOWBALL-06-B) |
+| `loc_e3_community` | Collingwood\|Wasaga Beach\|Clearview | no | no | **CORRECT AS IS** — South Georgian Bay only |
+| `loc_community_reach` | Midland\|Penetanguishene\|Tiny\|Tay | no | no | **CORRECT AS IS** — north Simcoe only |
+
+**I am NOT claiming all fifteen are wrong.** Four are legitimately narrow and I am recording them
+as REFUTED-BY-THE-ROW so the critic can see the check ran in both directions. **Ten rows are
+defective** (the eleventh, `loc_oh_athome_nsm`, is already filed).
+
+**Why it happened (structural, worth recording):** the inventory's municipality list is *"16 member
+municipalities **PLUS** the separated cities of Barrie and Orillia"*. Whoever built the rows
+appears to have pasted the 16-member list. **Barrie and Orillia are separated cities — they are in
+the County of Simcoe service-system area but not County members** — so a member-list paste silently
+drops them. This is the same class of defect as the Karis catchment error (area-by-area onboarding
+producing catchment errors), but caused by a two-tier boundary rather than by area scoping.
+
+**What is true, with source evidence per body (all quoted from the bodies' own pages, loaded today):**
+
+- **Catulpa** — *"With more than 100 staff, we have offices in Alliston, **Barrie**, Bradford,
+  Campbellford, Collingwood, Lindsay (City of Kawartha Lakes), Midland, Newmarket, **Orillia**, and
+  Whitby."* — *Navigating Children's Services* guide, PDF footer-stamped **Updated May 2026**,
+  `https://cdn.prod.website-files.com/68652d6595eb27fa05eed385/6a15ba057aabd8f866ed0d73__Final%20Digital%20MAY%2026_Children%27s%20Services%20Guide%20for%20Web%20(PDF)%20.pdf`
+  (LOADED-OK, 16pp, extracted with `pypdf`). Corroborated twice more: its APSW page —
+  *"Offices are located in Midland, Collingwood, **Orillia**, **Barrie**, and Alliston/Bradford"*
+  (`/programs/adult-protective-service-worker-program`, LOADED-OK); and YSAN's provider roster,
+  which repeats the same office list (`ysanetwork.ca/providers/`, LOADED-OK, `modified` 2026-06-30).
+  Catulpa's head office **is** 165 Ferris Lane, **Barrie** — already the `address` in our own row,
+  which makes the omission self-contradicting exactly as it was for `loc_oh_athome_nsm`.
+- **County of Simcoe / Ontario Works** — the Community Legal Clinic's referral page lists six OW
+  offices, of which two are **Barrie** (136 Bayfield St, 4th Floor) and **Orillia** (50 Andrew St S,
+  2nd Floor), all on (705) 722-3132.
+  `https://www.communitylegalclinic.ca/community/community-resources/` — LOADED-OK.
+  ⚠ that page's wp-json `modified` is **2018-08-13**, so treat the ADDRESSES as
+  NEEDS-VERIFICATION; the *existence* of County OW service in Barrie and Orillia is not in doubt
+  (the County is the CMSM for the whole service area including both separated cities — a standing
+  fact in the inventory, not something I am deriving).
+- **Community Legal Clinic — Simcoe, Haliburton, Kawartha Lakes** — our own row's `notes` already
+  say *"LAO-funded clinic covering all of Simcoe"* and its `address` is **71 Colborne Street East,
+  Orillia**. The row's own address is in a municipality its own catchment field excludes.
+- **DSO Central East** — publishes its service area as *"Port Severn · York · Kawartha Lakes ·
+  **Simcoe** · Peterborough · Northumberland · Haliburton · Durham"* — Simcoe entire, undivided.
+  `https://www.dsontario.ca/agencies/dso-central-east` — LOADED-OK.
+- **Empower Simcoe** — YSAN's roster describes it as *"the lead agency for Regional Housing Support
+  Services… in **Simcoe County**"* and our own row's `address` field already carries
+  *"39 Fraser Court, **Barrie**… (**Orillia**: 35 West St N)"*. Same self-contradiction.
+- **RVH Children's Development Services** — YSAN roster catchment: **"Simcoe County"**; RVH is
+  physically **in Barrie**, and our row's `address` says *"Barrie (satellites in Alliston, Bradford,
+  Collingwood, Innisfil, Midland, **Orillia**)"*. Third self-contradiction.
+- **Kinark** — YSAN roster catchment: **"York Region and Simcoe County"**.
+- **CTNSY** — YSAN roster: *"primarily in York Region and **Simcoe County**"*.
+- **YSAN itself** — the network's name is *York **Simcoe** Autism Network* and its roster page
+  scopes member services to "Simcoe County" without carve-outs.
+- **CNSC Central East** — hosted by CLH; mandate page scopes to adults with DD across the Central
+  East region with no municipal carve-out (`community-networks.ca/about-us/`, LOADED-OK).
+
+**Proposed edit:** append `|Barrie|Orillia` to `serves_municipalities` on the **ten** rows marked
+DEFECT above (plus `loc_oh_athome_nsm` per ORCHESTRATOR-01 = eleven total).
+**Store-only or gated?** `serves_municipalities` is a **served** field → **goes through the golden
+gate** with the rest of the batch. Row count unchanged; jurisdiction coverage widens.
+
+**Why it matters.** Barrie (~150k) and Orillia (~33k) are the largest and second-largest population
+centres in this service area. As the rows stand, **a caregiver in Barrie matches none of the fifteen
+Simcoe rows on municipality** — in the one city where most of the county's services are physically
+located. This is the single highest-impact defect I found.
+
+---
+
+## SNOWBALL-06-B — `loc_clh_dss` is scoped to north Simcoe but runs a COUNTY-WIDE programme
+**Found by:** finder 06, 2026-08-19. **Confidence: HIGH.** **Disposition: CORRECTION or NEW ROW —
+orchestrator's call.**
+
+**DIFF RULE — the row I diffed against.** `loc_clh_dss.serves_municipalities` currently reads
+`Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte` (7 north-Simcoe municipalities).
+Its `notes` say *"North-Simcoe DD provider (Midland-based; serves ~2,500/yr)… Also delivers OAP +
+resource consultation (Special Needs Resourcing)."* **So we already know it does resource
+consultation — but the row's catchment confines that to north Simcoe.**
+
+**What is true.** CLH's resource-consultation arm operates as **Simcoe County Resource Consultation
+Services (SCRCS)** and is **county-wide**, with offices in **Midland, Alliston, Barrie and
+Bradford** — i.e. across north, central and south Simcoe.
+
+**Evidence, quoted:** *"Simcoe County Resource Consultation Services (SCRCS) also provides general
+and child-specific consultation in licensed Before and After school programs in **Simcoe County**."*
+· *"SCRCS is a program of CLH Developmental Support Services."* · offices listed as *"Midland ·
+Alliston · **Barrie** · Bradf[ord]"* · contact *230 Aberdeen Blvd, Unit 9, Midland, Ontario L4R 5N4
+· 705-302-0078 · 1-888-399-8394 · info@scrcs.ca*.
+**Source:** `https://www.clhmidland.on.ca/scrcs` — LOADED-OK (200). **Currency: the page's own
+wp-json `modified` is 2026-04-30**, read from
+`https://www.clhmidland.on.ca/wp-json/wp/v2/pages?per_page=100&_fields=title,link,modified` (200).
+
+**Two ways to fix, orchestrator's call:**
+(a) widen `loc_clh_dss.serves_municipalities` to the full county — but that would wrongly imply its
+    *residential* and *day* programmes are county-wide, which they are not (its Community
+    Participation Supports page says *"offered Monday to Friday to individuals living in the
+    Midland, Penetanguishene, Tiny, and Tay area"*); **or**
+(b) **preferred** — keep `loc_clh_dss` narrow and add SCRCS as its own county-wide row, since it
+    has its own name, its own phone numbers, its own email domain and its own office network.
+    That also fixes the finding without over-claiming CLH's residential reach.
+
+⚠ **One unresolved fact, stated as unresolved:** `https://scrcs.ca/` **fails to connect**
+(`Failed to connect to scrcs.ca port 443`) even though `info@scrcs.ca` is the published contact.
+Per the measured rule that a failed domain probe is not a death certificate — and because the
+programme page itself is live with an April-2026 modified date — **I am not recording scrcs.ca as
+dead.** Needs a phone check before any URL is stored.
+
+---
+
+## FINDER-05-C — three County social-services rows omit Barrie and Orillia (FLAG, not yet a correction)
+**Found by:** finder 05, 2026-08-19. **Confidence: MEDIUM — the diff is certain, the fix is not
+yet sourced.** **Disposition: FLAG for the CMSM finder / orchestrator. I did NOT verify this to the
+standard the header demands, and I am not proposing an edit on my own evidence.**
+
+**Rows diffed against, read from `data/programs.csv`.** All five County of Simcoe rows carry an
+**identical** 16-value `serves_municipalities`:
+
+`Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn`
+
+— the 16 lower-tier members. **Barrie and Orillia are absent from all five:**
+`prog_simcoe_subsidized_housing` · `prog_simcoe_ontario_renovates` · `prog_simcoe_discretionary_benefits` · `prog_simcoe_linx_plus` · `prog_simcoe_linx_support_person`.
+
+**Why this looks wrong for three of the five.** The sweep's own standing fact is that *"the County
+of Simcoe is CMSM for 16 member municipalities **PLUS the separated cities of Barrie and
+Orillia**."* Social housing, Ontario Renovates and Ontario Works discretionary benefits are
+CMSM-delivered — the separated cities do not run their own. If that standing fact holds, then
+**`prog_simcoe_subsidized_housing`, `prog_simcoe_ontario_renovates` and
+`prog_simcoe_discretionary_benefits` are under-scoped by the two largest population centres in the
+service area.**
+
+**This is the same shape as ORCHESTRATOR-01 in this file** (`loc_oh_athome_nsm` omitting Barrie and
+Orillia while sitting at a Barrie address) — which suggests a systematic construction artefact:
+the area was modelled from the 16-member list and the separated cities fell out.
+
+**The other two are probably CORRECT as they stand and should NOT be swept up.** LINX PLUS+ and the
+LINX Support Person Card are *County transit* products; Barrie and Orillia run their own transit
+systems (Barrie Transit; Orillia Transit + OWLS — see `05_news_extract.md` records 6–9). Excluding
+the separated cities from a county specialized-transit row may be exactly right. **Do not apply a
+blanket 16→18 edit across all five.**
+
+**What I could NOT establish, stated plainly.**
+- `https://www.simcoe.ca/residents/housing/access-to-housing/` — 200, 42,074 B, but **contains no
+  occurrence of "Barrie" or "Orillia"** (grepped raw HTML, browser UA).
+- `https://www.simcoe.ca/residents/ontario-works/` — 200, 148,557 B, **likewise no occurrence of
+  either city name** (grepped raw HTML).
+- `https://r.jina.ai/https://www.simcoe.ca/residents/housing/access-to-housing/` — **200 but only
+  885 B = a BLOCKED fetch, not a thin page.**
+So simcoe.ca does not state its own catchment on those pages, which is very likely *why* the rows
+were built from the 16-member list in the first place.
+
+**What would settle it:** O. Reg. 367/11 under the *Housing Services Act* (the Service Manager
+designation and its service area), or the County's Ontario Works / Social & Community Services
+staff reports. **Sub-agent A is in the County's staff-report layer and finder 03 owns the CMSM
+axis — this belongs to one of them, not to me.** Recorded here so it is not lost.
+
+---
+
+## FINDER-05-D — two carried rows hold LEGACY `.aspx` URLs after municipal site relaunches
+**Found by:** finder 05 / sub-agent B (Wayback CDX), 2026-08-19. **Confidence: HIGH.**
+**Disposition: CORRECTION (URL repoint × 2). Served fields — goes through the gate.**
+
+**Row 1 diffed against: `prog_newtecumseth_community_transport`.** What that row currently says —
+**all five** URL fields are the same legacy path:
+`overview_url` = `apply_url` = `action_url` = `contact_url` = `eligibility_url` =
+`https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx`
+(`last_verified_date` 2026-06-26).
+
+**What is true.** That URL still returns 200, but only because it **redirects** to
+`https://www.newtecumseth.ca/live-here/services/community-transportation-program/`.
+New Tecumseth has relaunched off the legacy eSolutionsGroup CMS onto a new information
+architecture. **Proposed edit: repoint all five fields to the `/live-here/services/…` URL.**
+
+**Row 2 diffed against: `prog_innisfil_fair`.** What that row currently says — again **all five**
+URL fields identical:
+`https://innisfil.ca/en/recreation-parks-and-culture/fee-assistance-program.aspx`
+(`last_verified_date` 2026-06-26, `confidence` high).
+
+**What is true.** Also 200-by-redirect, to
+`https://www.innisfil.ca/resident-services/permits-applications-licences/recreation-fee-assistance-program`.
+Note the page has **moved section** — it now sits under *Permits, Applications & Licences*, not
+under Recreation, and the slug is "recreation-fee-assistance-program". **Check whether the
+"F.A.I.R." branding survived the relaunch**; if the town has dropped the acronym, the row's `name`
+needs the same treatment as the URL.
+
+**Method — and why this is a repoint and not a death.** Wayback CDX
+(`https://web.archive.org/cdx/search/cdx?url=…&output=json&collapse=digest`, via curl; WebFetch is
+blocked for web.archive.org, curl is not):
+- New Tecumseth: first capture 2021-06-20, **last capture at the OLD path 2026-01-20**, 200
+  throughout, no death transition.
+- Innisfil: first capture 2022-01-31, **last capture at the OLD path 2026-01-20**, 19 clean 200s,
+  no death transition.
+Both relaunches therefore bracket to **after 2026-01-20**. Per the brief's standing rule, a 404 (or
+here, a redirect) after a relaunch means *"URL moved"* until proven otherwise — and in both cases
+the programme was found alive at the new path. **Neither programme ended.**
+
+**Why it matters even though the redirects work.** A redirect that works today is a redirect the
+municipality can retire at any point in the relaunch cleanup, and these are the *apply* URLs — the
+click a family actually makes. Two of our 18 units are one server-config change away from a dead
+apply link.
+
+**Cross-check worth running at adjudication:** a THIRD unit relaunched in the same window —
+**Orillia**, whose `orillia.ca/en/living-here/*.aspx` paths now hard-**404** (39,952 B error page,
+not a redirect). We carry no Orillia row today, so nothing breaks, but it confirms a cluster of
+Simcoe municipal relaunches around early 2026. **Any other Simcoe row holding an `/en/…aspx` URL
+should be swept.**
+
+---
+
+## FINDER-05-E — `prog_oro_medonte_rec_assist`: the `watvnew.com` URL is CORRECT (claim REFUTED)
+**Found by:** finder 05 / sub-agent B, 2026-08-19. **Confidence: HIGH.**
+**Disposition: NO CHANGE. Recorded so the anomaly is not re-raised.**
+
+**Row diffed against: `prog_oro_medonte_rec_assist`.** What it currently says: `overview_url` =
+`https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/`
+but `apply_url` **and** `action_url` = `https://watvnew.com/contact-us/support-application/` — an
+off-domain URL that looks like a data error.
+
+**It is not an error.** `watvnew.com` is **We Are The Villagers (WATV)**, a children's-activity
+funding charity, live (200; 109 KB homepage; 2026 events on its calendar). The township's own page
+says so:
+> "The Township of Oro-Medonte, in partnership with **We Are The Villagers**… **We Are The Villagers
+> will manage and distribute the recreation fee assistance funds on behalf of the Township.**"
+> "How to Apply: **Residents can apply directly through the We Are The Villagers website.**"
+
+And WATV corroborates from its side: *"The Township of Oro-Medonte and We Are The Villagers are
+committed to making recreation accessible to all residents… We Are The Villagers will manage and
+distribute the recreation fee assistance funds on the township's behalf."*
+
+**The township deliberately routes applicants off-domain to its administering charity. Our row is
+right.** *Optional improvement only:* the row could also carry the township page as a source URL so
+a reader can see the township's own statement of the arrangement.
+
+**This is the third "correction" in this file that the rows refuted** (with FINDER-05-A and the
+header's Hamilton/Toronto tallies). The diff-first discipline is earning its keep.
+
+---
+
+## FINDER-05-F — a NEW sibling programme the `watvnew.com` page exposed (not a correction — a gap)
+**Found by:** finder 05 / sub-agent B, 2026-08-19. **Confidence: MEDIUM-HIGH.**
+**Disposition: NEW CANDIDATE — see `05_news_extract.md`.**
+
+The same WATV application page carries a **third** municipal block:
+> "ATTENTION: RESIDENTS OF PENETANGUISHENE — We Are The Villagers has worked with the **Town of
+> Penetanguishene** to create this subsidy available to the residents of Penetanguishene for low
+> income families for use towards the fees for the Town's recreation programs."
+
+**Checked against `data/programs.csv`:** the string "Penetanguishene" appears on **5 rows and all
+five are county-wide programmes that merely list it as a served municipality**
+(`prog_simcoe_linx_plus`, `prog_simcoe_subsidized_housing`, `prog_simcoe_ontario_renovates`,
+`prog_simcoe_discretionary_benefits`, `prog_simcoe_linx_support_person`). **There is no
+Penetanguishene recreation-subsidy row.**
+
+We carry the **Tiny** and **Oro-Medonte** WATV-administered recreation subsidies but missed the
+**Penetanguishene** sibling — the same administering charity, the same product, the third
+municipality. Same shape as the Orillia support-person gap in `05_news_extract.md` record 7.
+**Caveat:** the quoted prose is a *low-income* hook, not a disability hook, so it needs the
+disability-relevance test applied before it ships.
+
+### C04-8. RESOLVES FINDER 02's watch item C02-6 — `northsimcoemuskokahealthline.ca` IS dead, and the live host is `nsmhealthline.ca`.
+**Row diffed:** none — this is a source-host fact, and FINDER 02 correctly declined to assert it.
+C02-6 recorded that `northsimcoemuskokahealthline.ca` "DNS resolves … but https/http/www/deep-path all time
+out", explicitly declined to call it dead because fetch-only is not a verified absence, and could not use
+Wayback because CDX was offline for that session.
+
+**Now settled from two directions.** (a) My sub-agent A independently found
+`northsimcoemuskokahealthline.ca` **and** `simcoemuskokahealthline.ca` both **connection-refused on http and
+https**, while **`www.nsmhealthline.ca` served 200 HTML to curl** on six separate deep paths
+(`displayService.aspx?id=203498`, `displayService.aspx?id=206138`,
+`listServicesDetailed.aspx?id=10829&region={BarrieArea,CollingwoodArea,OrilliaArea,MidlandArea}`).
+(b) I loaded `https://www.nsmhealthline.ca/displayService.aspx?id=203498` (200) in my own run.
+
+**So this is not "the directory is gone" — it is a HOST RENAME.** The content is alive at the short host.
+**Operational rule for anyone repointing URLs:** the live Simcoe healthline host is **`nsmhealthline.ca`**,
+and the Central-region equivalent for South Simcoe is **`centralhealthline.ca`**.
+**Second, tool-level finding worth keeping:** **WebFetch returned ECONNREFUSED on healthline hosts where
+plain `curl` succeeded.** On this network of sites, curl is the right tool and a WebFetch failure means
+nothing. That is a false-negative generator across the whole sweep, not just this row.
+**Confidence: HIGH.** Two agents, three hosts, eight paths.
+
+---
+
+## FINDER-05-G — `prog_collingwood_affordable_rec` has NO deep link: all four URL fields are the bare homepage
+**Found by:** finder 05 / sub-agent B, 2026-08-19. **Confidence: HIGH.**
+**Disposition: CORRECTION (URL fill × 4 + action_url). Served fields — goes through the gate.**
+**This is the most useful correction in this finder's batch: it is a live failure moment, not a tidy-up.**
+
+**Row diffed against: `prog_collingwood_affordable_rec` ("Affordable Recreation Program (Collingwood)").**
+What that row currently says, read from `data/programs.csv`:
+- `overview_url` = `eligibility_url` = `apply_url` = `contact_url` = **`https://www.collingwood.ca/`** — the bare homepage
+- `action_url` = **empty**
+- `last_verified_date` 2026-06-26, `confidence` **medium**
+
+**What is true.** Collingwood has no dedicated page for this programme (which is presumably why the
+homepage was stored), but the content and **both PDFs do exist** as a titled section of the
+Recreation page. Found by fetching `https://www.collingwood.ca/sitemap.xml` (1,207 URLs) and probing
+the `/recreation` tree — **a sitemap, not a domain probe**, per the standing method rule:
+- **Overview:** `https://www.collingwood.ca/recreation` — section heading *"Affordable Recreation - Fee Subsidy Policy"*
+- **Policy PDF:** `https://www.collingwood.ca/media/file/recreation-assistance-overview-0` ("Affordable Recreation Policy Overview [PDF/131KB]")
+- **Application form PDF:** `https://www.collingwood.ca/media/file/access-recreation-application-formaug2025-1fillablepdf` ("Affordable Recreation Application Form [PDF/136KB]")
+
+**The eligibility prose, verbatim from the live page:**
+> "The affordable recreation program is directed at individuals and households who face financial
+> barriers to participating in sport and recreation programming providing fee assistance to
+> Collingwood residents. Eligible households can access financial credit which may be directed at
+> subsidizing programs delivered by the Parks, Recreation & Culture Department including swim or
+> public skate passes, swimming lessons, and Museum day-camps as well as community recreation or
+> minor sports delivered in Collingwood recreation facilities."
+
+**Proposed edit:** `overview_url`/`eligibility_url` → `https://www.collingwood.ca/recreation`;
+`apply_url`/`action_url` → the fillable application PDF above. Consider raising `confidence` from
+medium once the policy PDF is read.
+
+**Why it matters.** Sending a Collingwood family to `collingwood.ca` and leaving them to find a
+fee-subsidy policy buried in a Recreation page is close to sending them nowhere. We hold the
+programme but not the door.
+
+**Change-detection datum (this is my modality's contribution to it):** the application form's own
+filename is `access-recreation-application-form**aug2025**-1fillablepdf` — **the fillable form was
+revised in August 2025**, i.e. after most of our Simcoe modelling. The eligibility terms should be
+re-read against our row rather than assumed unchanged.
+
+---
+
+## FINDER-05-H — `prog_tiny_affordable_rec` holds a stale slug (minor)
+**Found by:** finder 05 / sub-agent B, 2026-08-19. **Confidence: HIGH.**
+**Disposition: CORRECTION (URL repoint × 4).**
+
+**Row diffed against: `prog_tiny_affordable_rec`.** What it currently says: four URL fields all =
+`https://www.tiny.ca/recreation-community/programs-registration/affordable-recreation-program`;
+`action_url` = `https://watvnew.com/contact-us/support-application/`; `confidence` high.
+
+**What is true.** The carried URL returns 200 (23,672 B) **only after a 301** to
+`…/programs-**and**-registration/affordable-recreation-program` — the slug gained an "and".
+**Proposed edit: repoint the four fields to the `programs-and-registration` form.**
+
+**The row's `action_url` is CORRECT** — WATV's own page names Tiny explicitly (*"The Township of Tiny
+works in partnership with We Are The Villagers to determine funding eligibility"*) and points back
+at `www.tiny.ca/playportal`, which itself 301s to `https://www.tiny.ca/recreation-community/programs-and-registration`.
+Same WATV arrangement as Oro-Medonte (FINDER-05-E) and Penetanguishene (FINDER-05-F).
+
+---
+
+## FINDER-05-I — `prog_innisfil_fair`: is the "F.A.I.R." branding still current? (OPEN FLAG, not a claim)
+**Found by:** finder 05 / sub-agent B, 2026-08-19. **Confidence: LOW — deliberately.**
+**Disposition: OPEN FLAG. Needs a browser. No edit proposed on the name.**
+
+**Row diffed against: `prog_innisfil_fair`.** Its `name` is
+**"Fee Assistance In Recreation (F.A.I.R.) — Innisfil"**.
+
+**What was observed on the relaunched page** (the URL repoint itself is certain — see FINDER-05-D):
+- the new page `<title>` is plainly **"Recreation Fee Assistance Program | Town of Innisfil"**
+- the new slug is `recreation-fee-assistance-program`
+- the site's own left-nav item reads **"Fee Assistance Program"**
+- the string **"F.A.I.R." does not appear anywhere in the fetched HTML**
+
+**Why this is NOT recorded as a correction.** The body content is JS-rendered; the fetch returned
+only ~5,269 characters of extracted text, **all navigation chrome, with none of the
+eligibility/subsidy body**. Per method finding 1, *a proxy 200 with navigation-only content is a
+BLOCKED fetch, not a thin page* — so the absence of "F.A.I.R." in that HTML is **not a verified
+absence**. A fetch-only "not found" does not clear the bar.
+
+**What would settle it:** load the page in a real browser and read `textContent` (collapsed
+accordions are absent from innerText but present in textContent). If Innisfil has dropped the
+acronym in the relaunch, the row's `name` needs the same treatment as its URLs.
+
+**Note this row now carries two independent reasons to be re-verified** — this naming flag, and
+FINDER-05-B (the 2026-07-06 recreation user-fee review that closed 2026-07-31). Worth doing once,
+together.
