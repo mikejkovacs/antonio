@@ -52,9 +52,64 @@ it is stated, just not on the hospital's own page. HHS deliberately does not use
 provincial programme name, which is exactly why fetch-only work on hamiltonhealthsciences.ca
 kept coming up empty.
 
-### 2. Is Banyan Community Services the SOLE APSW holder in Hamilton? — **PARTLY SETTLED / "sole" NOT CONFIRMABLE**
+### 2. Is Banyan Community Services the SOLE APSW holder in Hamilton? — **PARTLY SETTLED. The provider is confirmed. "Sole" is NOT confirmable, and should not be published.**
 
-See the hunt record for method. Result recorded there and in the extract.
+**Confirmed, from Banyan's own site** (`https://banyancommunityservices.org/what-we-do/helping-adults/developmental-services/`, LOADED-OK 200):
+
+> "Funded by the Ministry of Children, Community and Social Services, Banyan's Adult
+> Protection Service Workers (APSW) enhance the quality of life for individuals with
+> developmental disabilities and their families…"
+> "**Developmental Services Ontario (DSO) determines eligibility and makes referral to Banyan
+> Community Services.**"
+
+**Confirmed, from ontario.ca's APSW policy guidelines** (LOADED-OK 200, read end to end):
+
+> "The DSO will refer eligible individuals to local APSW agencies, following the
+> prioritization process and **within available resources**."
+> "Eligible adults **18 years of age or older with a developmental disability** are suitable
+> for the APSW program if the involvement of the APSW would not duplicate or replace a
+> similar program that is currently in place…"
+> "The primary focus of the APSW program is supporting eligible adults who have a
+> developmental disability **who live on their own in the community**." And, importantly for
+> a caregiver: "**Ongoing service provision for eligible adults who continue to live at home
+> with their family is not the focus of the APSW program.**"
+
+**NOT confirmable: "sole".** Method and its limit:
+- **Banyan's own page makes no exclusivity claim.** I read it in full. The phrase finder 04
+  quoted ("one agency providing APSW services in the Hamilton-Niagara region") is not on it.
+- **ontario.ca's APSW policy guidelines name no agencies at all** — anywhere in the document.
+  What they do give is the reason a single generic agency tends to hold it: "the agency that
+  sponsors the APSW program would… offer **'generic' community services rather than
+  delivering developmental services**. The rationale is to mitigate against conflict of
+  interest situations where the APSW, in advocating on behalf of an individual, comes into
+  conflict with the services offered by the sponsoring agency." That explains why a generic
+  agency like Banyan holds it and a developmental-services provider like Community Living
+  Hamilton does not — but it is a design rule, not a roster.
+- **MCCSS publishes no APSW agency list**, and the regional index (hnhbhealthline.ca) puts
+  its search behind an ASP.NET postback that a fetch client cannot drive. **So this is not a
+  verified absence of other providers — it is an absence of a published list.**
+
+**Ship instruction:** carry Banyan as *the* Hamilton APSW agency, named by the provider
+itself and reached only through DSOHNR (1-877-376-4674 · info@dsohnr.ca). **Do not publish
+the word "sole" or "only".** Settling that would take a call to DSOHNR, which is the body
+that actually knows.
+
+**Two things I did find that finder 04 did not:**
+
+1. **The APSW programme's street address.** Finder 04 recorded "Banyan street address not on
+   the page" — it is on the *contact* page, under "OUR PROGRAM LOCATIONS":
+   > "**The Manor — 500 Mohawk Road West, Hamilton, ON, Canada. P 289.246.9064 F
+   > 905.549.9011**" — and the programme list under it begins "Adult Protection Service
+   > Worker (APSW)".
+   Main switchboard 905 545 0133. Site footer "© 2026 Banyan Community Services", Registered
+   Charity #887355881RR0001.
+
+2. **Free APSW self-help toolkits, downloadable with no referral and no DSO gate.** Banyan
+   publishes six: "Toolkit Guidance How-to · Toolkit – Budgeting and Banking · Toolkit –
+   Cooking and Kitchen Skills · Toolkit – Grocery Shopping · Toolkit – Household Cleaning and
+   Laundry · Toolkit – Safety Awareness". Given that APSW itself is DSO-gated, prioritised
+   and rationed "within available resources", these are the thing a family can actually use
+   the day they hear about it. Candidate block in the extract (record 4).
 
 ### 3. RJCHC address discrepancy (325 Wellington St N vs 237 Barton St E) — **SETTLED. DO NOT MERGE.**
 
@@ -79,7 +134,43 @@ carried at all, carry it as "registered under Hamilton Health Sciences Corp's co
 address (237 Barton St E, the Hamilton General campus)" with the service address stated
 separately. Do NOT silently merge the two into one row.
 
-### 4. Fedcap Canada's currency as Employment Ontario SSM for Hamilton — **see below**
+### 4. Fedcap Canada's currency as Employment Ontario SSM for Hamilton — **SETTLED to 2025. Yes, still the SSM — and the catchment is WIDER than the 2020 designation.**
+
+**Answer: yes.** Two independent 2025-dated sources, and the correct catchment is now
+**Hamilton, Niagara AND Halton**, not "Hamilton-Niagara".
+
+1. **fedcapcanada.org itself is live and 2025-stamped.** Footer: "**© 2025 Fedcap Canada**",
+   with two live regional numbers — "Hamilton: 289.246.9063 · Halton: 289.815.5944" — and
+   two offices: "Hamilton Head Office: 225 King William Street, Unit 301 Hamilton, ON L8R
+   1B1" and "Halton Hub: 105 Cross Ave, Unit A7, Oakville ON, L6J 2W7".
+   Its live provider directory (`/find-a-service-provider`, LOADED-OK 200) has a working
+   region picker — "Hamilton · Brantford · Niagara North · Niagara South · Halton · Haldimand
+   Norfolk" — and lists Hamilton providers by name (AGILEC · Amity Goodwill Career Centre –
+   King William · Amity Goodwill Career Centre – Mountain, among others). A live, filterable
+   provider roster is operational evidence, not just a claim.
+
+2. **A dated third-party certifier profile.** Fedcap Canada's Great Place To Work Canada
+   certified-company page (LOADED-OK 200) carries a **September 2025 certification badge**
+   (`certification_badge_september_2025.svg`) and an **October 2025** profile-image path, and
+   states:
+   > "Fedcap Canada is the **Service System Manager for employment services in the Hamilton,
+   > Niagara, and Halton regions of Ontario Canada**. We oversee a network of **45 providers
+   > and over 600 staff** who delivery [sic] employment services to jobseekers…"
+
+⚠ **What I could NOT get: a ministry-published 2026 confirmation.** Both government routes
+failed and both failures are worth recording, because they will fail for the next finder too:
+- `https://www.ontario.ca/page/employment-ontario-transformation` → **404**.
+- `https://eopg.labour.gov.on.ca/en/topics/province-wide-rollout/` → **HTTP 200 but the page
+  body is literally "Nothing here."** This is the URL finder 04 recorded as
+  "index-confirmed, NOT fetched". It is an empty page. Fetching it would have told them
+  nothing; the index entry was not evidence.
+- The Employment Ontario Partners' Gateway posts index is stale at the top — its most recent
+  transformation posts are 2023-dated ("Selection of Phase 2 Service System Managers",
+  February 9 2023).
+
+**Ship instruction: UPGRADE finder 04's record #10 from NEEDS-VERIFICATION to SHIP**, with
+the catchment corrected to "Hamilton, Niagara and Halton" and the network size (45 providers)
+carried. Finder 04 held it back only because its evidence was 2020-dated; that is fixed.
 
 ### 5. Disability relevance of three child/youth mental-health providers — **SETTLED for two of three**
 
@@ -129,7 +220,59 @@ record, which finder 04 could not get: **905-308-8090**, Director Norma Joaquim.
 routes: "referrals from Good Shepherd Youth Services Programs, the Street Youth Planning
 Collaborative (SYPC), and direct self-referrals". Free/cost still not stated on the page.)
 
-**Centre de santé communautaire Hamilton/Niagara (CSCHN) — see below.**
+**Centre de santé communautaire Hamilton/Niagara (CSCHN) — SPLIT RULING. The ORGANISATION is
+out; two of its PROGRAMMES are in.**
+
+The organisation's own eligibility gate is **language, not disability**
+(`https://www.cschn.ca/apercu-des-services/`, LOADED-OK 200), quoted:
+
+> "**Pour qui?** Les services et programmes du CSCHN sont offerts à toute personne francophone
+> qui habite dans les régions de Hamilton ou du Niagara."
+> "**Admissibilité** : Les clients du CSCHN doivent être des individus d'expression française
+> capables de communiquer en français et qui acceptent de se faire servir en français."
+> "**Territoire desservi** : Le CSCHN dessert le territoire desservi par le RLISS HNHB. Les
+> services sont offerts à partir de deux points de services principaux dont Hamilton et
+> Welland."
+
+Its "Accessibilité" section is **AODA premises compliance** — wheelchair access, reserved
+parking, elevator, ramp — which is a building fact, not a disability service. On the
+organisation alone, finder 04's instinct was right: routing knowledge, not a row.
+
+**But finder 04 stopped at the org.** Driving the site's own link tree surfaced two
+programmes that do clear the bar:
+
+**(a) Services d'ergothérapie — SHIP.** (`https://www.cschn.ca/clinique-medicale/services-dergotherapie/`, LOADED-OK 200)
+> "Évaluation de la mobilité et sécurité à domicile · **Assistance pour l'obtention
+> d'équipement d'aide à la mobilité (cannes, marchettes, fauteuils roulants, etc.) et
+> équipement de sécurité à domicile** · **Évaluation cognitive (troubles de mémoire)** ·
+> Éducation de gestion de la douleur chronique et hygiène posturale · Navigation des soins à
+> domicile/services communautaires"
+> "**Pour qui** : Le programme s'adresse aux adultes 18 ans et plus"
+> "**Admissibilité** : Toutes les personnes francophones des régions de Hamilton et du
+> Niagara, **client ou non de l'équipe médicale du CSCHN**."
+
+Two things make this a real row. It is **open to non-patients** — you do not have to join the
+health centre first. And its own Resources block links "**Programme d'appareils et accessoires
+fonctionnels**", i.e. it positions itself as a francophone route into ADP. Named clinician
+with a direct line: **Karine Wibrin, OT Reg. (Ont.), 905-528-0163 ext. 3236** (Hamilton).
+
+**(b) Santé mentale enfance et jeunesse — NEEDS-VERIFICATION.** (`https://www.cschn.ca/sante-mentale-enfance-et-jeunesse/`, LOADED-OK 200)
+> "Le CSCHN offre un ensemble de programmes et de services en matière de prévention, de
+> sensibilisation et de traitement de difficultés en santé mentale pour les enfants, les
+> adolescents et leurs familles."
+> "**Tous les services sont gratuits, confidentiels et offerts en français.**"
+
+Eight sub-streams (case management, parenting skills, individual therapy, school-based
+service, community programme, workshops, family engagement). The hook is a mental-health
+presenting need plus francophone status — **no disability wording** — so the verifier should
+apply one consistent rule: Antonio already carries Lynwood Charlton and the McMaster CYMH
+Program on the same basis. Held at NEEDS-VERIFICATION for one concrete reason: **the phone
+number published on the CYMH page is the Welland number (905-734-1141 ext. 2222), not the
+Hamilton one.** A Hamilton family needs the right number before this ships.
+
+⚠ **Currency flag:** cschn.ca still describes its catchment as "le territoire desservi par le
+**RLISS HNHB**". The LHINs were dissolved into Ontario Health. The geography is unchanged, but
+do not repeat "RLISS" in a Layer 1 row.
 
 ---
 
@@ -213,7 +356,67 @@ distinction Layer 1 exists to hold, and it is invisible from the parent page.
 
 Per-sub-page detail (ages, cost, route, contact, currency) is in `08_gapfill_extract.md`.
 
-### 8. Hamilton Public Library accessibility services beyond Home Library Service — **see below**
+### 8. Hamilton Public Library accessibility services beyond Home Library Service — **SETTLED. There is a whole Accessibility Services branch nobody had reached.**
+
+Method: enumerated HPL's two-part sitemap (`https://www.hpl.ca/sitemap.xml?page=1` and
+`?page=2`, both LOADED-OK 200) → **7,129 URLs**, then filtered. HPL's accessibility layer is a
+hub with three children, all loaded:
+
+| Page | URL | Result |
+|---|---|---|
+| **Accessibility Services** (hub) | `https://www.hpl.ca/access` | LOADED-OK 200 |
+| Accessibility **Tools** | `https://www.hpl.ca/articles/accessibility-tools` | LOADED-OK 200 |
+| **Accessible Collections** | `https://www.hpl.ca/articles/accessible-collections` | LOADED-OK 200 |
+| **CELA** (Centre for Equitable Library Access) | `https://www.hpl.ca/articles/cela-centre-equitable-library-access` | LOADED-OK 200 |
+| HPL AODA | `https://www.hpl.ca/articles/aoda-accessibility-ontarians-disabilities` | in sitemap, NOT fetched |
+
+**The hub's own statement of who it is for**, quoted:
+> "The Hamilton Public Library is committed to accessibility when developing services for
+> **people with disabilities, their families and their caregivers**."
+
+**CELA is the strongest single row here — it is disability-gated in the source's own words:**
+> "Do you have difficulty reading print? **If you have trouble reading print because of a
+> visual, physical or learning disability** the Hamilton Public Library offers lots of other
+> ways to read. As a member of CELA, we offer: Titles for all ages in audio, e-text and
+> braille · More than 85,000 books, magazines and newspapers · Materials in English and
+> French, with expanding access to other languages."
+Route: "Register for CELA service using the new self-registration form found at the CELA
+website" or "contact your local library branch or email askhpl@hpl.ca."
+Note the breadth — **visual, physical AND learning** disability. That reaches far more
+families than a blind/low-vision framing would.
+
+**Accessibility Tools names actual equipment a caregiver can plan around:**
+> "Service animals and service animals in-training are welcome · Wheelchair accessibility ·
+> Automatic doors at entrances · Elevators · **Hearing Loop** · **Accessible Catalogue Only
+> computers** · Accessible Checkout stations · Computer workstations are wheelchair
+> accessible · Headphone accessibility for all Internet workstations · Magnifying sheets and
+> handheld magnifiers"
+> "**Aroga Merlin Text Enlarger** features brightly lit large screen with adjustable or
+> stationary platform, custom text blocking, use of lines to assist with tracking of text,
+> background colour change options. It is available at the following branches: **Central, Red
+> Hill and Dundas**."
+> "**C-Pens**: The C-Pen Reader is a small, compact pen-like device that scans text and reads
+> it out loud. (Available at **Central Library**.)"
+Plus Magnifier / Narrator / On-Screen Keyboard in a desktop accessibility folder on every
+public computer.
+
+**Accessible Collections:** "Audio-described DVDs · Books on CD · Closed Captioned DVDs ·
+**Daisy Books** · eAudioBooks · eBooks · Large Print Books".
+
+**Currency:** the hub carries live service alerts dated **August 4–13, 2026**, several of them
+accessibility-specific (accessible washroom and accessible door outages by branch). The
+accessibility layer is actively maintained, not a legacy page.
+
+All free; HPL is a City board. Two candidate blocks in the extract (records 5 and 6).
+
+⚠ **What I could NOT settle: sensory / autism-friendly programming.** No standing page for it
+exists anywhere in the 7,129-URL sitemap. **But this is NOT a verified absence**: HPL's event
+calendar is JavaScript-driven — `https://www.hpl.ca/events?keys=<term>` returns the same
+32,414-byte shell for every term (I tried `sensory`, `autism`, `accessible`, `adapted`), so a
+fetch client cannot enumerate programmes. A web search for it returned **Hamilton East Public
+Library in the United States** — the namesake collapse the brief warns about, and it survived
+appending "Ontario". **This needs a browser pass on hpl.ca/events.** Flagged for the
+NEEDS-BROWSER list.
 
 ---
 
@@ -264,9 +467,129 @@ Founded 1986.
 It also carries a caregiver-facing service (peer support explicitly open to unpaid
 caregivers and family members), which is directly on Antonio's value prop.
 
-### 10. RHYC Able Sail and S.W.A.M. Hamilton fees and age bands — **see below**
+### 10. RHYC Able Sail and S.W.A.M. Hamilton fees and age bands — **RHYC FULLY SETTLED. S.W.A.M. ages settled, fee genuinely not published.**
 
-### 11. CNIB Hamilton "Mobile Hub" — **see below**
+#### 10a. RHYC Able Sail — fees and ages captured in full
+
+`https://www.rhyc.ca/able-sail` is a **JS-only Vue single-page app** — a plain fetch returns
+only the contact block. `https://r.jina.ai/https://www.rhyc.ca/able-sail` returned a
+**Cloudflare challenge (403)** — noteworthy, because the brief's method note says jina clears
+most 403s; on this run **jina itself was the thing being challenged**. I got the content by
+URL-decoding the `column_prop` attributes inside the raw 1.2 MB HTML, which is where the Vue
+components carry their text.
+
+**Ages, quoted:**
+> "For more than 25 years, Able Sail at RHYC has been creating life-changing opportunities for
+> **individuals aged 8 and up with physical or developmental disabilities** through accessible
+> sailing."
+
+**2026 fees, quoted in full:**
+> "**Membership & Fees** — **Full Season (June 30 – August 22): $257.** Participate in any
+> program stream. One sail per week (additional sails available based on availability). Mix
+> and match program types.
+> **Half Season — $153.** Session 1: June 30 – July 25. Session 2: July 28 – August 22 (except
+> Civic Holiday Monday). One sail per week (additional sails available based on availability).
+> **Single Sail — $40.** A pay-as-you-play with one-time sailing sessions.
+> **Free Trial Sail — $0.** First time participants* are welcome to try a free trial sail
+> with, no cost or obligation… *including sailors who have not participated in at least 2
+> years!"
+> "Important Information — To ensure safety, sessions are weather-dependent and may be
+> cancelled. **Cancelled or missed sessions cannot be refunded.**"
+
+**The provision that matters most to a caregiver, quoted:**
+> "Our family-focused approach also allows **parents and caregivers to learn alongside
+> participants at no extra cost**, making it easier to support and enjoy sailing together."
+
+**Published limit — carry it, quoted:**
+> "We do not currently offer **electric or sip-and-puff control systems**, but we are
+> committed to helping connect individuals with programs across Ontario that do."
+
+Schedule: "Evenings (Racing / Introductory / Select Programs): Monday & Wednesday — 1:00 PM to
+8:30 PM. Daytime (Lessons / Recreation): Tuesday, Thursday, Friday — 9:00 AM to 4:00 PM."
+Streams: recreational sailing · CANSail 1 & 2 certification · racing. Fleet: "Hansa Access 2.3
+and 303, Martin 16s, and our new-for-2026 Freedom Independence 20", delivered through the
+Greater Hamilton Community Sailing School to Sail Canada standards, from a
+"wheelchair-accessible facility, combined with specialized transfer lifts developed and
+designed through our program".
+Currency: banner reads "**2026 Registration is Open**"; "The 2026 John Farrell Memorial Regatta
+will be held on July 4th and July 5th."
+Programme contact: **ablesail@rhyc.ca** (distinct from the club's general sail@rhyc.ca) · 555
+Bay Street North, Hamilton ON L8L 1H1 · 1.905.528.8464.
+
+#### 10b. S.W.A.M. Hamilton — ages settled; **the fee is not published anywhere**
+
+**Ages, quoted from the national eligibility page** (`https://www.swamcanada.ca/our-lessons`,
+LOADED-OK 200) — the Hamilton chapter page states none:
+> "SWAM lessons are open to children and youth (**typically ages 3–18**) with a wide range of
+> disabilities. This may include, but is not limited to: ADD & ADHD · Autism spectrum disorder
+> (ASD) · Cerebral palsy · Developmental or intellectual disabilities · Down syndrome ·
+> **Medical conditions that make traditional lessons inaccessible** · Physical disabilities ·
+> Sensory differences"
+
+**Fee: NOT SETTLED, and that is the finding.** The only cost statement anywhere is
+> "Affordable — Programs are offered at a low cost (**price is chapter dependant**)."
+
+I checked, and all returned 200: the Hamilton chapter site
+(`hamilton.on.swamcanada.ca` — its `/frequently-asked-questions/` and `/register/` paths
+return the **same single-page content**; the "FAQ" is an anchor, not a page), the national
+`swamcanada.ca/swam-hamilton` page, `/our-lessons`, and the full `swamcanada.ca/sitemap.xml`
+(19 URLs, no fee page; `/faq` **404**). **The fee is disclosed inside the Winter 2026
+registration form, `https://forms.gle/3e8knBqnxTethiXP9`.** Carry cost as "low, chapter-set,
+disclosed at registration" — do not invent a figure. A search engine surfaced a claim about a
+flexible payment plan and a toll-free number; **neither appears on any page I loaded, so I am
+not carrying them.**
+
+Venue and two disclaimers worth shipping, quoted:
+> "Our lessons take place at the Boys and Girls Club Hamilton-Halton Pool, located at **45
+> Ellis Avenue, Hamilton, ON**." · "*Please note that **S.W.A.M. Hamilton is not a Boys and
+> Girls Club program and does not have a presence at the Hamilton-Halton pool except during
+> lessons**." (so a family must not phone the Boys and Girls Club) · "Registration is done on a
+> first come, first serve basis. Please note that **the demand for the program often exceeds
+> our capacity, so a spot is not guaranteed**."
+Contact: **hamilton@swamcanada.ca**. Volunteer-run by McMaster University students, so
+capacity tracks the academic year.
+
+### 11. CNIB Hamilton "Mobile Hub" — **SETTLED. The programme is real. It is ITINERANT, and the bigger fact is that CNIB has no Hamilton office at all.**
+
+**Finder 05 was right to refuse to call it ended, and that refusal is now vindicated.** The
+Mobile Hub is a live national CNIB service today, confirmed from CNIB's own programme page
+(`https://www.cnib.ca/en/programs-and-services/live/cnib-mobile-hub`, LOADED-OK 200), quoted:
+
+> "Meet the CNIB Mobile Hub – **a new program delivery model where we visit your community to
+> deliver in-person programming at no cost to you**. Drop in to meet CNIB staff and learn more
+> about free programs and resources for **people who are blind, Deafblind, or have low
+> vision**. Enjoy a day of recreational and social activities, technology workshops, and much
+> more."
+
+Its live Upcoming Events list runs through **September 24, 2026** and includes ten Ontario and
+Maritime stops (Kingston Sep 1 · Chatham Sep 3 · Kenora Sep 14 · Bracebridge Sep 15 · Sioux
+Lookout Sep 15 · Dryden Sep 16 · Timmins Sep 17 · Goderich Sep 24, among others). **No
+Hamilton date is in the current list.**
+
+**So the absence from the 2026 City grant register meant nothing about the programme** — it is
+a national CNIB delivery model, not a City-funded Hamilton programme. Finder 05's instinct
+(one call settles it) was correct; what settles it is CNIB's own page, not the register.
+
+**The much more consequential fact, which nobody had, is on CNIB's own news page**
+(`https://www.cnib.ca/en/news/cnib-foundation-transitions-its-hamilton-programs-hybrid-community-resource-access-and-virtual`, LOADED-OK 200), quoted:
+
+> "**CNIB Foundation Hamilton will be transitioning to a hybrid community resource access, and
+> virtual program delivery model, as of November 1, 2020.**"
+> "Please note: **Effective January 2021, the Vision Loss Rehabilitation Ontario Hamilton
+> office will be relocating to 565 Sanitorium Road. The new office will be open by appointment
+> only.**"
+
+**Ship instruction:** do **not** ship "CNIB Hamilton Mobile Hub" as a standing local
+programme. Attach to the carried CNIB Hamilton row that **there is no CNIB office in
+Hamilton** — the routes are virtual programmes plus itinerant Mobile Hub visits whose dates
+are published on cnib.ca. ⚠ A Hamilton visit was reported (Chartwell Deerview Crossing
+Retirement Residence, 460 Rymal Road W) but **the CNIB event page and the tour-schedule page
+both 403'd to me**, so that specific date is UNVERIFIED and should not be published.
+
+⚠ **Separate flag for the verifier:** Antonio carries "Vision Loss Rehabilitation Canada —
+Vision Loss Rehabilitation Services (Hamilton)". Its address and its **by-appointment-only**
+status should be re-checked against visionlossrehab.ca — the 565 Sanitorium Road relocation is
+2021-dated and I did not verify it against VLRC's current site.
 
 ### 12. July 2026 Public Works myRide report + Schedule 25 accessible-taxi review — **BOTH SETTLED**
 
@@ -379,4 +702,53 @@ Committee as of the July 27, 2026 agenda."* Do NOT write that the programme has 
 
 ## D. If budget remains
 
-### 13. City Enrichment Fund grantee list as a programme index — **see below**
+### 13. City Enrichment Fund grantee list as a programme index — **DONE. One new agency, and a useful negative.**
+
+Method: finder 05's extraction of the 2026 CEF recommendations survived on disk
+(`cef2026_appA.txt`, 3,276 lines = REVISED Appendix "A" to report GRA26003, 47 pages, dated
+2026-05-20). I mined it **as a name index**, not as a funder sweep, per the standing fact that
+the province-wide funder register is already built. I grepped the whole appendix for
+disability, accessibility, autism, Deaf, blind, wheelchair, special-needs, inclusion, adaptive,
+brain-injury, Down syndrome, cerebral, mental-health, respite, caregiver and ability terms, and
+read every hit in context.
+
+**The one new agency: Grace Anglican Church — Graceful Abilities Day Program.**
+> "MYF - CS - E11 · **Grace Anglican Church** · **Graceful Abilities Day Program** · rating A ·
+> 2025 $13,921 · programme budget $110,781 · amount requested $25,781 · **2026 recommended
+> $13,921**" (multi-year funded)
+
+Verified independently and in full — see extract record 1. It is an adult day program for
+adults with developmental disabilities, running Wednesdays and Fridays 9:30–16:30 out of Grace
+Anglican Church, **157 Mill Street North, Waterdown** (Waterdown is in former Flamborough,
+amalgamated into the City of Hamilton in 2001 — **in area**), at **$715 per month for two days
+a week**, with intake by emailed application to Tracey Adomeit,
+dayprogram@graceanglicanwaterdown.org · (905) 689-6715 ext. 83. Its own page states it is
+"funded in part by the City of Hamilton Enrichment Fund", and a second independent source (the
+Diocese of Niagara's news site) covers it. Not in the inventory and not in any of the six
+finders' extracts.
+
+**The useful negative: the "Accessibility" stream is fully covered already.** The SAL-E
+Accessibility stream has exactly **four** grantees in 2026, and **all four are already in the
+pool** (finder 05 has them):
+> "SAL - E1 Flamborough Dundas Soccer Club — Sport & Active Lifestyles · **SAL - E2 Royal
+> Hamilton Yacht Club — RHYC Able Sail** · SAL - E3 Hamilton Aquatic Club — HAC Para Ready
+> Program · SAL - E4 TEAD Therapeutic Riding Centre — Subsidies. Accessibility Total $28,500 →
+> $19,497."
+
+**And a trap worth recording so nobody re-sweeps it: SAL-D "Sport Development/Inclusion" is not
+a disability stream.** It has 40 grantees, and "inclusion" there means equity-deserving groups
+broadly — Black youth, francophone, newcomer, queer, women's leagues. Reading the eligibility
+rather than the stream title, **only one of the 40 is disability**: "SAL - D27 Saltfleet Stoney
+Creek Soccer Club — **SSC - Special Needs & All Abilities Program**", already in the pool. This
+is the title-versus-prose rule applied to a funding stream name.
+
+Everything else the disability-term grep surfaced across all 47 pages was already carried or
+already in the pool: Disability Justice Network of Ontario ("Disabled Youth in Action –
+Organizing Care in Times of Crisis", CCH-B43) · Hamilton Brain Injury Association (MYF-CS-F4) ·
+The Down Syndrome Association of Hamilton ("O.W.L.S.", CS-H26, rated D, **$0 recommended**) ·
+Hamilton Roundtable for Poverty Reduction / Hamilton Community Legal Clinic ("Canada Disability
+Benefit Outreach in Hamilton", CS-H4) · Canadian Mental Health Association · Compass Community
+Health · St. Matthew's House · Flamborough Connects · Glanbrook / Dundas / Ancaster Community
+Services. One out-of-scope hit: "CS - H14 Sai Dham Food Bank — Seniors & Disabled Grocery
+Delivery Program", rated C with **$0 recommended** and no evidence of Hamilton delivery — not
+pursued.
