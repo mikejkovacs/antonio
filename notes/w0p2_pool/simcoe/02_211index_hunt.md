@@ -197,3 +197,116 @@ the `dataportal` plugin renders server-side, which is why bulk curl worked.
 Approximately **21 assistant tool calls**, which issued roughly **450 HTTP requests** (26 sitemap
 pages + 369 record pages + ~45 probes/cap tests + ~10 org pages). **0 WebSearch calls.**
 **0 sub-agents (both refused by the concurrency limiter).** Wall time roughly 25 minutes.
+
+---
+
+# ADDENDUM — TWO ASSIGNED TAXONOMY AXES (orchestrator, mid-run 2026-08-19)
+
+Both axes were assigned to me after my main sweep. Both were run against the **already-cached
+full enumeration** (2,046 agencies / 4,672 programs), so neither required re-crawling the index
+and neither cost any WebSearch budget. Per-axis effort recorded below so an empty result is
+distinguishable from a lazy one.
+
+## AXIS 1 — EPILEPSY-SPECIFIC SERVICES — RESULT: VERIFIED ABSENCE
+
+**How hard I hunted:** the enumeration contained exactly **2** epilepsy records for the whole of
+Central East Ontario, both under the "Epilepsy Ontario [Central East]" agency umbrella:
+- `71088777` York Region Branch — `Service Area(s): Simcoe County | York Region`
+- `71088780` Epilepsy Peterborough & Area — Kawartha Lakes / Northumberland / Peterborough
+
+I did NOT stop at the 211 record, because the orchestrator's instruction was explicit that
+"Epilepsy Ontario" is a federation and that the agency's own catchment page governs. So:
+
+1. Fetched `epilepsyyork.org` — thin site, footer "© 2019", address given as **Markham**, which
+   conflicts with the 211 record's Whitchurch-Stouffville. Initially read as possible dormancy.
+2. Checked currency before concluding anything: the site advertises the **"2026 Glimmer of Hope
+   Golf Tournament"** and states current office hours "Monday to Thursday from 10am to 4pm" with
+   the same phone (905-640-8000) as the 211 record. **The agency is operating; the © 2019 footer
+   is stale.** Recording this because "stale footer" nearly became a false "defunct" call.
+3. `epilepsyyork.org/wp-json/wp/v2/search?search=Simcoe` — not a WordPress site, no REST API.
+4. `epilepsyontario.org/agencies/` — 200, but it is a **2014 blog post about Purple Day**, not the
+   directory. The real directory is `/agency/?region=ontario`.
+   `epilepsyontario.org/find-your-local-agency/` — **404**.
+5. Enumerated the federation's **complete** directory at `/agency/?region=ontario` — **12 agencies
+   province-wide**: Canadian Epilepsy Alliance, CLAE, Durham Region, Niagara, North Bay, Ottawa,
+   Sault Ste Marie, South Eastern Ontario, South Central Ontario, Sudbury, York Region, and the
+   Seizure & Brain Injury Centre. **There is no Simcoe, Barrie, Orillia, Muskoka, Huronia or
+   "Central East" chapter.**
+6. Read the `AREAS SERVED` block on the two geographically nearest chapters:
+   - **York Region**: "Aurora, East Gwillumbury [sic], Georgina, King Township, Markham, Newmarket,
+     Richmond Hill, Vaughan, Whitchurch-Stouffville" — **no Simcoe municipality**; About text scopes
+     it to "people with epilepsy and their families **in York Region**".
+   - **Durham Region**: Ajax, Clarington, Pickering, Whitby, Oshawa, Uxbridge, Scugog, Brock — no Simcoe.
+
+**ABSENCE METHOD (named, as required):** enumeration of the federation's own complete agency
+directory plus direct reading of the AREAS SERVED block on the nearest chapters' own pages. This is
+a **source-stated absence**, not a fetch-only inference. It is independently corroborated by the
+211 record's own comment: "**Barrie office has closed.** Most services can be provided by the York
+Region office. Other areas served by Epilepsy Ontario."
+
+**Verdict:** Simcoe County, Barrie and Orillia have **no epilepsy agency claiming them in its own
+catchment**. There WAS a Barrie office; it closed. 211 carries Simcoe against the York branch as a
+soft legacy fallback that the York branch does not itself publish. Contact for the fallback:
+Epilepsy York Region, 6356 Main St, Stouffville ON L4A 1G9, 905-640-8000, info@epilepsyyork.org.
+Full record: #26 in `02_211index_extract.md`. Correction C02-4.
+
+**Side observation, outside Simcoe:** "Epilepsy Peterborough & Area" has a live 211 record updated
+**August 18, 2026** but does NOT appear in the federation's current 12-agency directory. Possible
+second closure; flagged for whoever owns Peterborough, not chased by me.
+
+## AXIS 2 — HOME-DELIVERED MEALS WITH A DISABILITY GATE — RESULT: 3 IN-SCOPE + 1 BONUS
+
+**How hard I hunted:** my original disability keyword filter would have **missed this axis almost
+entirely** — the orchestrator's warning was well founded. Only the Red Cross record was in my
+369 because "Red Cross" happened to be in my agency keyword list; "Meals on Wheels" matches none of
+my ~40 disability patterns. So I ran a **second independent pass** over the full 4,672-record
+enumeration with a meals-specific pattern (meal, meals on wheels, MOW, diner, dining, food deliver,
+congregate, lunch, nutrition, frozen food, wheels) → **51 records across Central East Ontario**.
+I then fetched every Simcoe-plausible one and read its eligibility prose.
+
+**The in-scope three — each with the gate quoted, each a different operator and territory:**
+
+| operator | territory | quoted gate | age floor |
+|---|---|---|---|
+| Canadian Red Cross Simcoe Muskoka | Angus, Barrie, Borden CFB, Clearview, Collingwood, Essa, Innisfil, Midland, Penetanguishene, Wasaga Beach (+Muskoka) | "65 years and older **OR** a person convalescing from hospital **OR** terminally or chronically ill **OR Mental health or developmental disability** OR Indigenous 55+" | **none on the disability branch** |
+| Helping Hands (Orillia) | Orillia, Oro-Medonte, Rama, Ramara, Severn | "**Seniors or individuals living with physical disabilities.**" | **none** |
+| CHATS (Aurora) | "York Region and **South Simcoe**" | "Older adults 55 years and older **and adults with disabilities**" | **none on the disability branch** |
+
+The orchestrator's expectation that "Simcoe's rural townships likely have several separate
+operators — this is not one county-wide programme" is **confirmed**, and the three operators
+partition the county almost cleanly: Red Cross takes the west/north (north of Hwy 89), Helping
+Hands takes the Orillia/Ramara/Severn east, CHATS takes South Simcoe. Together they approach
+county-wide coverage with three different intake numbers.
+
+**Seniors-gated, ruled OUT (recorded so nobody re-hunts them):**
+- Wendat Community Programs congregate dining (Midland/Penetanguishene) — "Individuals **65 years
+  and older** … (emphasis is on Individuals 75 years and older)".
+- Grove Park Home Senior Encounter Adult Day Program; Doane House Hospice Oasis; Peaceful Hearts
+  Georgina; Matthews House memory care — all seniors/dementia framed.
+
+**Not disability-gated, marginal:** RVH Frozen Meals To Go (Simcoe County, "No restrictions",
+$6.95/meal — a hospital retail service, not a benefit). Heart to Home Meals — private company, out.
+
+**Resource, no gate:** Community Connection's "Free and Low Cost Meals, Central East Ontario" —
+a continually-updated per-county calendar including a Simcoe County calendar, free or under $6.
+Routing knowledge; record #25, dispositioned DEPTH not SHIP because it has no disability hook.
+
+**Bonus find from this pass:** `Huronia Seniors Volunteer Care Team — Wheels 4 Wheels` was caught by
+the "wheels" pattern and is not a meal program at all — it is **donation-based wheelchair-accessible
+transport** across Midland, Penetanguishene, Tay, Tiny, Springwater and Christian Island, gating on
+"**Clients must be reliant on a wheelchair or scooter for mobility**" with no age floor despite
+"Seniors" in the operator's name. Updated July 22 2026. Record #24, SHIP. **Same trap as the meals
+axis, in a different service category** — which suggests the seniors-labelled-but-disability-gated
+pattern is worth a dedicated pass in every area, not just on meals.
+
+**Also surfaced by this axis:** the Red Cross residency rule "must live **north of Hwy 89** for all
+programs, **consistent with the Ontario Health atHome boundary**" — the single most useful sentence
+I found for the unsettled NSM/Central home-care split. Logged as correction C02-3 at medium
+confidence (it is Red Cross citing the boundary, not OH atHome stating it).
+
+## Addendum tool cost
+
+~8 additional assistant tool calls, ~25 HTTP requests, **0 WebSearch calls**. Both axes were
+answered from the cached enumeration plus targeted fetches of the epilepsy federation's own site.
+
+## ran out of search: no  (0 WebSearch calls used across the entire run, including both axes)

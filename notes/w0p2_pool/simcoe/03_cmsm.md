@@ -1,6 +1,8 @@
 # FINDER 03 — CMSM MODALITY (simcoe.ca) — County of Simcoe
 W0 Part 2 retro-completeness sweep · 2026-08-19
-STATUS: IN PROGRESS (written early per v1.13; re-saved as work proceeds)
+STATUS: COMPLETE. 40 structured records in `03_cmsm_extract.md`; hunt record in `03_cmsm_hunt.md`; 13 corrections appended to `00_corrections.md`.
+SUB-AGENTS: 0 — both declared sub-agents were REFUSED by the concurrency limiter (pool saturated by sibling finders). All three lanes worked solo; the council-staff-report lane is consequently unworked. See §R and the hunt record.
+NOTHING APPENDED TO `notes/phone_ledger.md`: I placed no phone calls, so I hold no phone-only facts. Every figure below is from a published page. Three items are flagged as needing a call (County Clerk 705-726-9300 ext.1246 for the s.319 by-law; Orillia 705-325-1311; the domiciliary care per diem).
 
 ## ACCESS RECORD (measured, first)
 - `https://www.simcoe.ca/` **301 → `https://simcoe.ca/`** (apex, no www). Follow redirects or you get an empty 301.
@@ -194,3 +196,91 @@ All Ontario Works offices share one phone: **705-722-3132**. Hours: "Monday to F
 
 ---
 (continues — see sections below as the sweep proceeds)
+
+---
+
+## M. CHILD CARE — the special-needs door into fee subsidy
+### M1. Child Care Fee Subsidy — a disability route that bypasses the work/school test — **NEW**
+- **Quoted eligibility prose:** "In order to apply, Parents/Guardians must be: working · attending school · fulfilling a participation agreement with Ontario Works or **in need of developmental programming for a child with special needs** · in receipt of Ontario Works Temporary Care Assistance · Children's Aid Society Referrals"
+- **Why this matters:** every other route requires the parent to be working or in school. The special-needs route does not. **A parent who left work to care for a disabled child still qualifies.** There is a dedicated form for it — "Recognized Need for Child Care Fee Subsidy – **Early Intervention**" (alongside Medical Professional, SMFC and Dnaagdawenmag Biinoojiiyag variants).
+- **Assessment:** "Eligibility for Child Care Fee Subsidy is determined by a standard assessment **based on income only**." A subsidy estimator is published (needs Line 236 of the federal Notice of Assessment). An appeal form is published.
+- **Current status (quoted):** "**Fee Subsidy Waitlist Opening Soon** — The County of Simcoe will soon be opening a **limited number** of fee subsidy applications for families who meet specific eligibility criteria… a member of our team will be reaching out to applicants on the waiting list directly." Also: "If we are in a waitlist situation, your application will be placed on a first come, first served waiting list with a **priority ranking based on income level**."
+- **Route:** OLAF (On Line Application for Fee Subsidy), or call **705-722-3132 or 905-729-4514 and press 2**. Childcare arrangement must be in place before the assessment appointment.
+- **Contact:** Sharon Barnes, Program Supervisor, **705-722-3132 ext. 1144**, sharon.barnes@simcoe.ca
+- **URL:** https://simcoe.ca/childcare/ — LOADED-OK
+- **Currency evidence:** "Early Learning and Child Care Service System Plan **2025 – 2029**"; "County of Simcoe Cost Based Funding Guidelines (**June-2026**)"; "2026 County of Simcoe Local Priorities Guidelines (June)".
+- **Confidence:** HIGH. **SHIP.**
+
+### M2. Special Needs Resourcing Collaborative (SNRC) — **NEW**
+- **Quoted:** "Together, in partnership with ELCC programs across Simcoe County, the **Special Needs Resourcing Collaborative (SNRC)** foster inclusive environments, promote safe participation and ensure equitable access to programming for all children… **SNRC Consists of Resource Consultants, Speech & Language Therapists, and Occupational Therapists.**"
+- **Who delivers resource consultation:** **CLH Developmental Support Services**, named on the Early Intervention contacts table as the provider of "Simcoe County Resource Consultation Services", 1-888-399-8394. That answers the brief's question directly.
+- **URL:** https://simcoe.ca/childcare/ — LOADED-OK · https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK
+- **Confidence:** HIGH. **SHIP.**
+
+### M3. Early Intervention — the County's own service→agency routing map
+The contacts table is the County's routing map for children's disability services. Three providers on it are **absent from our inventory**:
+- **Kerry's Place Autism Services** — Autism Consultation — **705-713-6808 ext. 350** — NEW
+- **Children's Therapy Services, Orillia Soldiers' Memorial Hospital (OSMH)** — Physiotherapy, OT, Psychological Assessment, Social Work — **705-325-2201 ext. 6753** (also listed as 705-558-2260) — NEW. **We carry RVH's Barrie-side equivalent but not OSMH's Orillia-side one — a real geographic hole.**
+- **Centre for Behaviour Health Sciences, Mackenzie Health** — Behaviour Management — **705-728-9143** — NEW. Quoted: "care for individuals living in **York Region or Simcoe County** who have a **developmental disability with a significant cognitive delay, autism or are living with the effects of an acquired brain injury**… Behavioral intervention is provided to **children and adults**." Spans our full 0–65 range and covers ABI, which is thin for us.
+- **Respite routing split (quoted):** Orillia/Midland/Collingwood/Alliston → **Catulpa, 705-733-3227 ext. 2282**; Barrie/Innisfil/Bradford/Angus → **Empower Simcoe, 705-726-9082 ext. 2259**.
+- **System scope (quoted):** "support the early identification and treatment of infants and young children with special needs **up to six (6) years old**, or those who may be at risk of experiencing barriers to development, who live in Simcoe County." · "**Services are free** and funded through the County of Simcoe, Ministry of Education, Children's Treatment Network…"
+- **URL:** https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK · .../services/ — LOADED-OK
+
+---
+
+## N. THE SENIORS-LABEL TRAP, PAID OFF: Adult Day Program is 18+
+### N1. Adult Day Program — County of Simcoe — **NEW, SHIP**
+- **Quoted eligibility, verbatim:** "Live at home and are having difficulty with daily living activities · Would benefit from a small group, social, recreational and supportive atmosphere · **Have a cognitive disability and are able to cope within a more generic programs** · **Require services related to physical disability, chronic illness or condition, diminished functional and/or physical impairment, communication disability and social isolation** · **18 years of age or older** · Have a valid health card · Do not pose a risk to self or others"
+- **Also quoted:** "Adult day programs offer supervised programming in a community setting for adults, **including those with Dementia and physical disabilities**."
+- **Caregiver framing (quoted):** the programme's stated goals are "to provide **daytime respite**, support and education for **families and caregivers**"; it allows families to "Take a break · Attend to their daily errands and their own physical and emotional needs · Keep working · Access caregiver support".
+- **Cost:** **$26.50 + HST per person, per day**, lunch and afternoon snack included. Bathing/shower service available on a fee-for-service basis. Missed-day rule: 48 hours' notice or half the fee; no-shows pay full.
+- **Sites:** Georgian Village, 101 Thompsons Road, Penetanguishene L9M 0V3 — **(705) 549-6277** — Mon–Fri 9am–4pm · 17 Allenwood Drive, Elmvale L0L 1P0 — **(705) 322-4786** — Mon–Thu 9am–3pm.
+- **Route (quoted):** "**Ontario Health at Home manages the wait list and referral process for Adult Day Programs.**" **310-2222** (no area code) / toll-free **1-888-721-2222**.
+- **Transportation** is the attendee's responsibility; the page names Red Cross Transportation **705-721-3313** and Community Reach Transportation **705-528-6999**.
+- **Medication rule (quoted):** "Adult Day Program staff are only permitted to provide **medication reminders**… Program staff are **not able to hold, distribute or administer medication**." — an operational fact a family must know before enrolling.
+- **URL:** https://simcoe.ca/residents/seniors/adult-day-programs/ — LOADED-OK
+- **Confidence:** HIGH. **This is both a `respite_provider` and an `adapted_inclusive_recreation` entry, run by the CMSM itself, hiding under a `/residents/seniors/` URL.**
+
+---
+
+## O. PROPERTY TAX — `property_tax_relief_disability`
+### O1. City of Barrie Property Tax Deferral — **CELL FILLED. SHIP.**
+- **Quoted:** "The Property Tax Deferral Program is available to any property owner aged 65 or older **and/or any individual who is currently receiving benefits under the Ontario Disability Support Program**. All property taxes must be paid up to date in order to apply for the program."
+- **Mechanism (quoted):** "Eligible property owners will have their property taxes '**frozen**' at their base year amount (the year prior to the application.)… The tax deferrals are **interest free**, however, the total deferral amount must be **re-paid in full when the property is sold**."
+- **Deadline (quoted):** "A new application must be completed **each year by August 31** to confirm continued eligibility."
+- **Contact:** Service Barrie, ServiceBarrie@barrie.ca, **705-726-4242**.
+- **URL:** https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application — LOADED-OK
+- **Currency evidence:** "Updated: February 12, 2026"; a same-dated live site alert ("State of Emergency to Address Encampments") confirms active maintenance.
+- **Confidence:** HIGH. The textbook Municipal Act s.319 ODSP clause the brief predicted, in the service area's largest municipality.
+
+### O2. County of Simcoe s.319 — **NOT FOUND, and NOT declared absent**
+The County's by-law index lists only Development Charges (6930), Procurement (7147-25) and Fees and Charges (7176-26) under Finance. But that page is self-described as "**commonly requested**" by-laws — absence there proves nothing. WP REST API returned **0 results** for "deferral" and "tax relief" across all 466 pages and 667 posts. The page also states some services "are provided by your **local municipality** rather than the County of Simcoe as the upper-tier government", so relief may run municipality-by-municipality. **Next step is the Clerk's Department, 705-726-9300 ext. 1246 / Clerks@Simcoe.ca — not another fetch.**
+
+### O3. City of Orillia s.319 — **UNRESOLVED**
+Orillia's property-taxes page mentions only a charity rebate and tax sales. But its **site search is JavaScript-rendered and returns an empty shell**, its **sitemap carries only 183 URLs**, and its pre-relaunch `.aspx` URLs 404. Per the brief's rule, a fetch-only "not found" is not a verified absence — and s.319 is a statutory obligation on single-tier municipalities. **Needs a browser or a call to 705-325-1311.** Logged honestly rather than guessed.
+
+### O4. Barrie items checked and dispositioned
+- **Low-Income Water/Wastewater Relief** — income-tested only, **no disability clause** → routing knowledge, not a row. Value: ≤40% of the bill, max **$60 per billing cycle**, six bills, annual re-application; income table 1 person $31,264 → 7 persons $82,739 (+$8,424 each additional). Council-approved May 2021. Its FAQ redirects home-dialysis users to the **Ontario Renal Network** grant for added electricity and water costs — **worth checking against Layer 1 separately.**
+- **"Disabled Parking Authorization"** — **a title-level trap.** It is a **property-owner/business** consent form letting by-law officers enforce on private property ("I, the undersigned, owner/authorized agent of the property known as (Business name)"). It is NOT a resident permit. Individual permits come from ServiceOntario, as the County's own resources page confirms. Recorded so no later sweep files it as an `accessible_parking_municipal` row.
+
+---
+
+## P. VERIFIED ABSENCE — `homemaking_support` is not a County programme
+Method (three legs, not fetch-only):
+1. WordPress REST API `search=homemaking` returned **0 results on both `/wp/v2/pages` and `/wp/v2/posts`**. The API matches **full body text** across all 466 pages and 667 posts — this is a whole-site body sweep, not a title check.
+2. The County's Social & Community Services page **enumerates its departments exhaustively**: "Social Housing · Children's Services · Homelessness Services · Ontario Works · Local Immigration Partnership". Homemaking is not among them.
+3. The only homemaking-like content anywhere on the site is **Home For Life**, a volunteer programme on an undated age-friendly link list ("friendly visiting, dog walking, shopping assistance, **meal preparation**, lawn care, and driving to appointments") — no eligibility prose, no contact, no currency evidence.
+**Conclusion: homemaking in Simcoe routes through Ontario Health atHome, a provincial delivery agent, not the CMSM. Disposition the cell as "not a municipal programme in this area" rather than leaving it open.**
+
+---
+
+## Q. Items checked and ruled OUT of scope
+- **Community Paramedicine** — eligibility is chronic illness ("chronic **CHF, COPD and/or Diabetes**"), not disability; no disability eligibility prose. Free, countywide, 705-726-9300 ext. 1579, commparamedicine@simcoe.ca. Two facts worth keeping as routing knowledge: Wellness Clinics run "in **homeless shelters and social housing buildings** throughout the County… collaborating with the **Canadian Mental Health Association (CMHA)**", and the Paramedic Referral Program has a formal **211 Ontario partnership**.
+- **Social and Community Investment Fund (SCIF)** — organisation-facing grants (Micro-Grants $5,000–$20,000 opening **February 23, 2026**; Standard Grants $20,001–$100,000 **currently closed**). **No recipient list is published** — it goes to County Council for approval, so it lives in council reports (unworked). The brief's hope that the funded-agency list would act as a programme index is unreached, not refuted.
+- **Secondary Suites Program** ($50,000/unit) and **Affordable Homeownership Program** (10% down, 20-year forgivable loan, **waitlist closed**, 705 725-7215 x 1119, iah@simcoe.ca) — no disability eligibility clause.
+- **Emergency shelters and VAW crisis centres** — no disability eligibility prose; carried as routing knowledge only. The genuinely shippable OW fact from the same page: "**Persons in an emergency hostel may be eligible for money for basic needs, a drug card and other supports.**"
+
+---
+
+## R. WHAT I DID NOT REACH — see the hunt record for the full list
+The sub-agent pool was saturated by sibling finders and **both of my declared sub-agents were refused**, so I worked all three lanes solo. The largest remaining hole is the **council and committee staff reports** lane — which is exactly where the OW discretionary item-level caps, the domiciliary care per diem, the HPP allocation and the SCIF recipient list actually live. Also unreached: the County's own housing **directives / policies / information-bulletins** PDFs, the **85 `rgi_properties` pages**, and the 16 member municipalities' tax by-laws. **I did not find the Central-vs-NSM Ontario Health atHome split stated anywhere on simcoe.ca** — the County references only NSM.

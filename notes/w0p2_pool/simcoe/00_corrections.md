@@ -171,3 +171,178 @@ areas.** Two consequences:
 **Not fixable in this sweep** — recorded so W1/W2 inherit it rather than rediscovering it a third
 time. This is the same class of finding as the Toronto critic's four zero-coverage categories,
 which is why this sweep has a finder assigned to those four by name.
+
+---
+## FROM FINDER 02 (community index / 211) — 2026-08-19
+
+### C02-1. The Simcoe community directory has MOVED. Any stored `*.cioc.ca` URL for Simcoe is stale.
+`simcoecounty.cioc.ca` (and `simcoe.cioc.ca`, which 301s to it) is now a **relaunch stub**, not an
+index. Its own notice states: "211 Central East Ontario has transitioned its community directories
+to a new location. Search for Community Services in Central East Ontario at **cc.search211.ca**".
+The live index is `https://cc.search211.ca/`.
+**Action:** repoint any Simcoe directory URL to cc.search211.ca. Per the standing rule, treat the
+old host's 404s on `/pages/search-widgets`, `/topics.asp`, `/sitemap.xml` as MOVED, not ended.
+
+### C02-2. `community_info_211` for Simcoe = Community Connection, and it is NOT a 211central.ca body.
+Community Connection, 199 Campbell Street, Collingwood ON L9Y 4J9, 705-444-0040.
+Call/text **2-1-1** 24/7; alternate **1-877-330-3213** (their own note: "Some prepaid phones or VoIP
+phone services cannot dial our three-digit phone number"). Founded 1969, internationally accredited.
+Do not attribute Simcoe's 211 coverage to 211central.ca — that platform serves the Toronto/York side.
+
+### C02-3. OH atHome NSM / Central split — a SOURCE-STATED boundary line, medium confidence.
+The carried row `loc_oh_athome_nsm` has an unsettled southern boundary. The Canadian Red Cross
+Simcoe Muskoka Meals on Wheels record states its residency rule as:
+> "must live **north of Hwy 89** for all programs, **consistent with the Ontario Health atHome boundary**."
+Independently consistent with CHATS (an Aurora/York body) describing its Simcoe catchment as
+"York Region and **South Simcoe**".
+**Confidence: medium, and deliberately not upgraded** — this is the Red Cross describing its OWN
+program boundary and *citing* the OH atHome line, not OH atHome stating it. It is a strong lead for
+which municipalities route Central vs NSM (Hwy 89 runs east–west across south Simcoe, putting
+Adjala-Tosorontio / New Tecumseth / Bradford West Gwillimbury and part of Innisfil on the south
+side), but it should be confirmed against an OH atHome source before it is written into data/.
+
+### C02-4. Epilepsy: the Barrie office has CLOSED, and no chapter claims Simcoe.
+The 211 record for Epilepsy Ontario [Central East] — York Region Branch carries
+`Service Area(s): Simcoe County | York Region` and comments "**Barrie office has closed.**"
+But Epilepsy York Region's own catchment page lists AREAS SERVED as Aurora, East Gwillimbury,
+Georgina, King Township, Markham, Newmarket, Richmond Hill, Vaughan, Whitchurch-Stouffville —
+**no Simcoe municipality**. If Antonio ever adds an epilepsy row for Simcoe, it must be recorded as
+a fallback to a York-based agency, not as local coverage. Full absence method in record 26 of
+`02_211index_extract.md`.
+
+### C02-5. MCCSS regional office for Simcoe ACSD / SSAH / Enhanced Respite = NEWMARKET.
+The 211 record for "Assistance for Children with Disabilities, Enhanced Respite and Special Services
+programs" gives `Service Area(s): Simcoe County | York Region` with the regional office at
+**17215 Leslie St Unit 101, Newmarket ON L3Y 8E4 · 905-868-8900 · toll-free 1-877-669-6658**.
+Relevant if any carried ACSD/SSAH row routes Simcoe families elsewhere.
+
+### C02-6. Watch item, not a correction: `northsimcoemuskokahealthline.ca` is unreachable.
+DNS resolves (216.254.158.73) but https/http/www/deep-path all time out. **I am NOT asserting it is
+dead** — fetch-only is not a verified absence, and Wayback CDX was offline all session so I could
+not date it. If any carried row cites a northsimcoemuskokahealthline.ca URL, it needs a browser check.
+
+---
+
+# FROM FINDER 03 — CMSM MODALITY (simcoe.ca)
+
+### C03-1. `prog_simcoe_discretionary_benefits` — the governing sentence is a CLOSED door, and we should carry it as such.
+The County's own wording gates the discretionary menu to recipients only:
+"**People in receipt of Ontario Works or Ontario Disability Support assistance** may be eligible for
+other discretionary benefits such as: Dental care for adults · Vision care for adults · Dentures ·
+**Prosthetic devices** · Other items required for health related reasons."
+This **matches Toronto's finding** — non-recipients are outside the discretionary door. ODSP
+recipients ARE inside it, which is the fact that matters most for our population.
+**BUT** Simcoe publishes a separate named route Toronto did not have, and we do not carry it:
+"Assistance is available to help **low income and non social assistance recipients** with expenses for
+the following health related items: Eyeglasses · Dentures · Emergency Dental."
+Both from https://simcoe.ca/residents/ontario-works/benefits/ and
+https://simcoe.ca/residents/ontario-works/programs/ (LOADED-OK).
+**Action: DEPTH on the carried row — add the item list, the governing sentence, and the
+non-recipient route, so we stop answering "no" to a low-income non-ODSP caregiver.**
+Item-level dollar caps are NOT published publicly; they will be in a council report (unworked).
+
+### C03-2. Ontario Renovates — CONFIRMED STILL OPEN. Cap $15,000, year-round, may be waitlisted.
+Toronto's equivalent was discontinued c. March 2024 with a live-looking page, so this was verified
+positively rather than assumed. County wording:
+"Funding of up to **$15,000 per unit** is available. Accessibility modifications are particularly
+beneficial for seniors to allow them to 'age in place' and **persons with disabilities who require unit
+modifications**." · "Application intake for urgent home repairs and accessibility modifications is
+**year round**; however, as funding is limited, **applicants may be placed on a waitlist**."
+https://simcoe.ca/residents/housing/affordable-housing-programs/ — LOADED-OK
+**Action: check our row carries the $15,000 cap and the year-round-with-waitlist status.**
+
+### C03-3. `prog` RGI / Subsidized Housing — three additions to the carried row.
+From https://simcoe.ca/residents/housing/access-to-housing/ (LOADED-OK):
+- **Barrier-Free stream (NEW):** "The County of Simcoe offers **modified or Barrier-Free (BF) units,
+  which are identified on housing applications**… **If you or someone you are assisting requires a
+  modified or barrier-free unit, please contact Simcoe County Housing Corporation at
+  705-725-7215, then press 3.**" Note the page addresses the caregiver directly.
+- **Eligibility detail:** household member **16+**; **assets may not exceed $50,000**; homeowners must
+  agree to sell within six months of being housed.
+- **Stock:** SCHC "owns and operates **1,292 RGI units, and 360 affordable units**, countywide, and
+  maintains a **Centralized Waitlist**." An **Indigenous secondary programme** has its own application.
+
+### C03-4. COHB in Simcoe is CLOSED — a caregiver must not be sent to apply.
+"The County of Simcoe's current COHB allocation for **Year 5 has been fully allocated and the program
+is currently closed to new applications**." Existing recipients → Ontario Ministry of Finance
+**1-888-544-5101** / **1-800-263-7776 (TTY)**.
+https://simcoe.ca/residents/housing/access-to-housing/ (COHB tab) — LOADED-OK
+The brief warned not to assume the programme is healthy just because it exists. It is not.
+
+### C03-5. `loc_county_of_simcoe_social_community_services` — SEVEN OW offices, one shared phone.
+All offices: **705-722-3132**. Hours Mon–Fri 8:30–4:30.
+Alliston 39 Victoria St E · Barrie 136 Bayfield St 4th Fl · Bradford 151 Simcoe Rd Unit 1 L3Z 4P7
+(closed 12–1pm) · Collingwood 485 Second St · Orillia 250 West St N Unit 6 · Midland 9226 Hwy 93
+Unit 109 · **Angus sub-office 199 Mill St — by appointment only, document drop-off requires an
+appointment**. Per-office emails follow `<town>owoffice@simcoe.ca`.
+Mailing: 1110 Highway 26, Midhurst L9X 1N6. Repayments: owpayments@simcoe.ca
+https://simcoe.ca/residents/ontario-works/contact/ — LOADED-OK
+
+### C03-6. Empower Simcoe — we are missing its Housing Resource Centre function, and its SOUTH SIMCOE counterpart entirely.
+The County designates Housing Resource Centres providing "Resources to assist with securing and
+maintaining housing · Weekly housing list of available rentals · Landlord/tenant mediation ·
+Referrals to community services · Referrals to the Redwood Furniture Bank":
+- **Empower Simcoe** — Barrie, Orillia, Collingwood, Midland — **(705) 739-0485** (carried org, new function + phone)
+- **CONTACT Community Services** — Alliston, Bradford, South Simcoe — **(705) 435-4900** — **NOT IN OUR INVENTORY**
+https://simcoe.ca/residents/housing/access-to-housing/ — LOADED-OK
+
+### C03-7. Respite routing split (child side) — Catulpa vs Empower Simcoe, by municipality.
+County's own table, verbatim:
+- "**Orillia, Midland, Collingwood, Alliston areas: Catulpa Community Services — 705-733-3227 ext. 2282**"
+- "**Barrie, Innisfil, Bradford, Angus areas: Empower Simcoe — 705-726-9082 ext. 2259**"
+Respite Care defined as "funding for temporary relief from the physical and emotional demands
+involved in caring for a family member who has a disability… in your family's home, in your care
+provider's home, or in a community setting."
+This is the child-side counterpart of the known respiteservices.com Simcoe host split.
+https://simcoe.ca/residents/children-services/early-intervention/contacts/ — LOADED-OK
+
+### C03-8. Carried Early Intervention orgs — add what each is the designated provider OF.
+Same page. Empower Simcoe = Infant and Child Development Program (705-726-9082 ext. 2281) ·
+**CLH = Simcoe County Resource Consultation Services** (1-888-399-8394) — this answers "who the
+County contracts for resource consultation" · Catulpa = FASD Initiative (705-733-3227 ext. 2515) ·
+RVH Children's Development Services = Blind Low Vision, Feeding, Infant Hearing, OT, Preschool
+Speech & Language, AAC (705-739-5696 / 1-800-675-1979) · CTN = Recreation and Leisure, Spasticity
+Management and Orthotics, Seating and Mobility (1-866-377-0286).
+"Services are **free** and funded through the County of Simcoe, Ministry of Education…"
+
+### C03-9. SOURCE STALENESS on the County's Early Intervention table — it names a dissolved body.
+The Nursing row reads "The **North Simcoe Muskoka Local Health Integration Network (NSM LHIN)** |
+705-721-8010 ext. 6006 | healthcareathome.ca". LHINs were wound up; home care is Ontario Health
+atHome — as the County's OWN Adult Day Program page correctly states. Not a correction to our data,
+but (a) that phone may still be a usable OH atHome NSM children's-nursing contact, and (b) it means
+the rest of that table deserves spot-checking before shipping.
+
+### C03-10. Broken link in the County's live A-Z index.
+`/a-z-services/` links **`/residents/housing/rent-supplement-housing-allowance/`** under BOTH
+"Housing Allowance" and "Rent Supplements". That URL **404s**, and it is **absent from
+`page-sitemap.xml` entirely**. Live rent-supplement content sits on `/residents/housing/access-to-housing/`.
+Consequence for us: **"Housing Allowance" appears as a distinct named County programme with no
+surviving page**, so I could not establish whether it is separate from Rent Supplement. Not claimed
+as an absence. Worth one browser check or a call to 705-725-7215.
+
+### C03-11. Rent Supplement excludes group homes — and is currently closed.
+"not eligible: rooms for rent, hostels, **group home/congregate living arrangements**, long term care
+and retirement homes" · "**Applications are currently closed.**" Subsidy paid directly to the landlord,
+"currently 5-years in duration". The congregate-living exclusion directly affects our population.
+https://simcoe.ca/residents/housing/access-to-housing/ (Rent Supplement tab) — LOADED-OK
+
+### C03-12. CROSS-MODALITY ALERT for FINDER 02 — 211 Central East has MIGRATED off CIOC.
+`simcoecounty.cioc.ca/record/MID0210` returns 200 but: "the record… exists in the database, but
+**access to it has been restricted from this area**", plus "**211 Central East Ontario has transitioned
+its community directories to a new location.** Search for Community Services in Central East Ontario
+at **cc.search211.ca**".
+**Anyone enumerating Simcoe through `simcoecounty.cioc.ca`, `simcoebeststart.cioc.ca` or
+`centraleastontario.cioc.ca` is sweeping a RETIRED directory and will read restricted records as
+absences.** Also: `211ontario.ca` service pages are **JS-only** (curl yields 12 chars of text).
+Record owner: Community Connection, 199 Campbell St, Collingwood L9Y 4J9, 705-444-0040 ext 161,
+bbyrne@communityconnection.ca
+
+### C03-13. For the MUNICIPAL finder — two items found outside my lane.
+- **City of Barrie Property Tax Deferral** — "available to any property owner aged 65 or older
+  **and/or any individual who is currently receiving benefits under the Ontario Disability Support
+  Program**." Taxes frozen at base-year amount, **interest free**, repaid in full on sale,
+  **re-apply every year by August 31**. Service Barrie 705-726-4242, ServiceBarrie@barrie.ca.
+  Page updated 2026-02-12. **This fills `property_tax_relief_disability`.**
+- **Orillia Wheelchair Limousine Service (OWLS)** — "for those who are **unable to board public
+  transit or ride in a taxi and need the assistance of a wheelchair-accessible vehicle**."
+  We carry no Orillia specialized transit at all. https://www.orillia.ca/living-here/community/older-adults/

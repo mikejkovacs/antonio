@@ -382,3 +382,167 @@ SUB-NORTH found a **Midland** s.319 relief program with the hook "A disabled per
 
 - The **16 member municipalities** are lower-tier; the s.319 by-law sits at the **County of Simcoe** (upper-tier) level with lower-tier tax offices administering intake. That matches the shape Antonio already uses for Peel, Halton and York (`prog_peel_property_tax_rebate_pwd`, `prog_halton_property_tax_increase_deferral_pwd`, `prog_york_property_tax_deferral_pwd` are all described as "administered via the lower-tier tax departments"). **So: ONE county row + intake points, per SUB-NORTH's recommendation — not eight municipal rows.**
 - **Barrie and Orillia are SEPARATED cities and are NOT county members.** The county by-law does not reach them; each must pass its own. Barrie has one and publishes it (record 5). **Orillia's is unfound — and this cross-reference makes its absence LESS likely, not more.** Two of the three s.319-capable governments in the service area demonstrably have a program. Orillia's stays on the phone ledger (record 22); do not write it up as an absence.
+
+---
+# RECORDS 23+ — SUB-AGENT NORTH (Midland · Penetanguishene · Tay · Tiny · Severn · Ramara · Oro-Medonte · Springwater)
+Source: `01_sub_north.md`. Merged by the lead; dispositions are the lead's, adjusted against `data/` where noted.
+
+### 23. Property Tax Relief for Low-Income Seniors and Low-Income Disabled Persons (County of Simcoe framework, published by Midland)
+KIND: program
+CATCHMENT: "Low-income homeowners in the County of Simcoe who meet certain criteria, and whose property taxes have increased over the previous year, may apply for a tax reduction of up to $250 against an eligible increase." Applications taken by the lower-tier office for that town's properties.
+DISABILITY_HOOK: "This program has been established under Section 319 of the Municipal Act, 2001 and is open to residential property owners who are, or whose spouse is: 65 years of age or older and eligible for support under the Federal Guaranteed Income Supplement (GIS) program or Ontario Works; or **A disabled person of any age who is eligible for benefits under the Ontario Disability Support Program (ODSP).**"
+AGES: "A disabled person of any age" — explicitly not age-gated; fully in the 0–65 population
+COST: free to apply. Relief = the year-over-year tax increase to a maximum of $250. Worked example in the PDF: increase $200 → eligible $200; increase $600 → eligible $250; decrease → $0
+ROUTE: paper application (2-page form, Parts 1–3) at the Town of Midland Municipal Office, 575 Dominion Ave. Applicant declares "A. Low-Income Senior / B. Low-Income Disabled Person / C. Spouse of A or B". Principal residence only — "No relief can be granted for properties used on a seasonal or occasional basis, that are tenanted or are otherwise used for a purpose other than the owner's primary residence." Deadline: "Applications may be made once final tax bills have been issued and must be received by December 31st of the year for which relief is being requested."
+URLS: https://www.midland.ca/living-here/your-property/property-taxes/tax-relief-rebate-programs/ — LOADED-OK · https://www.midland.ca/media-manager/media-pages/forms-applications/tax-relief-application-for-low-income-seniors-persons-with-disabilities/ — LOADED-OK · https://media-003-ca.cdn.govstack.com/midland-ca/media/rffp04md/low-income-seniors-and-persons-with-disabilities.pdf — LOADED-OK (application/pdf, 1,417,204 bytes, 3 pages, extracted locally with pypdf)
+CONTACT: Town of Midland, 575 Dominion Ave, Midland ON L4R 1R2 · **705-526-4275 ext. 2226** (given in the PDF specifically for application help) · service@midland.ca · 705-526-4275 ext. 2255
+CURRENCY_EVIDENCE: form header carries a live "Taxation Year:" field and a December 31 deadline tied to the year relief is sought; hosting page in the current sitemap; site footer "© 2026 Town of Midland"
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP — **as ONE County of Simcoe row with lower-tier offices as intake points, not eight municipal rows**
+RATIONALE: Settles `property_tax_relief_disability` for the 16 member municipalities. The ODSP-any-age hook is verbatim and unusually clean. **Model shape is already established in Antonio** — `prog_peel_property_tax_rebate_pwd`, `prog_halton_property_tax_increase_deferral_pwd` and `prog_york_property_tax_deferral_pwd` are all upper-tier rows described as administered via the lower-tier tax departments. SUB-NORTH confirmed a second publication point at Severn. **Note the boundary: this county row does NOT reach Barrie or Orillia, which are separated cities — Barrie has its own (record 5) and Orillia's is unfound (record 22).**
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 24. Mid-Pen Transit — Support Person Travels Free
+KIND: program
+CATCHMENT: the Mid-Pen Transit conventional route network serving Midland and Penetanguishene
+DISABILITY_HOOK: "One support person can travel free on Mid-Pen Transit and must be able to assist with boarding and exiting, as well as manage the client's medical, behavioral, and personal needs." Under "When is a support person required?" — "If the passenger is prone to seizures or other medical conditions that require support · If the passenger needs physical assistance with mobility · If the passenger cannot travel alone · If the passenger poses a flight risk when left alone on the transit system · If the passenger displays unsafe or unacceptable behaviour that threatens safety."
+AGES: not age-restricted
+COST: free for the support person; accompanied rider pays normal fare — adult cash $3.25, student $2.75
+ROUTE: **no card or registration published** — appears to be an at-the-farebox policy, unlike the Barrie Attendant Card and LINX Support Person Card. SUB-NORTH searched for an application route and found none published.
+URLS: https://www.midland.ca/getting-around/mid-pen-transit/accessible-transit/ — LOADED-OK · https://www.midland.ca/getting-around/mid-pen-transit/mid-pen-transit-fares-rates/ — LOADED-OK · https://www.midland.ca/getting-around/mid-pen-transit/ — in sitemap
+CONTACT: Town of Midland, 575 Dominion Avenue · service@midland.ca · 705-526-4275 ext. 2255. Smart Card / in-person also at Penetanguishene Municipal Office, 10 Robert Street West
+CURRENCY_EVIDENCE: fares page cites current 2026 rates against the Composite Fee Schedule and the Fees By-law (Transit Schedule); describes the currently-live midland.usetransit.com Smart Card portal; footer "© 2026"
+FINDER_CONFIDENCE: high on the policy and its wording; medium on operational detail
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The **fourth** transit system in the service area and the fourth support-person provision. With Barrie (carried), LINX (carried), Orillia (record 8) and now Mid-Pen, every conventional transit system in the Simcoe service area has a support-person-free policy — that is now a complete, checkable set rather than four scattered facts. The same fares page confirms **no low-income and no disability fare** on Mid-Pen, contributing to `low_income_transit_fare`.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 25. Township of Springwater — Camp & Recreation Inclusion Services
+KIND: program
+CATCHMENT: Township of Springwater municipal camps and recreation programs, "in Elmvale, Minesing and Midhurst"
+DISABILITY_HOOK: "How do I know if my child requires additional support? Additional support is required, if: Extra support is required at school · **A disability exists that could affect the safety of the participant or other participants in the camp** · Extra support is required at home for basic care · **Participant is associated with a support agency and/or program** · Participant has a safety plan with their educational institution · There are behaviours to be managed i.e.: biting, scratching, pinching, eloping etc." And: "Yes, you may provide your own support worker. We require that they provide us with a Vulnerable Sector Screening and sign a release of liability prior to attending a program with a participant."
+AGES: children and youth; minimum generally turning 5 by September 4; LIT program for older youth
+COST: no fee for the inclusion accommodation itself. **The Township does NOT supply a 1:1 worker** — "A family member, friend, trained support person or social worker, at least 16 years of age, or older, can provide support."
+ROUTE: "If you are interested in providing your own support person for an individual in a recreation program, please contact the Recreation Supervisor."
+URLS: https://www.springwater.ca/recreation-culture/camps/ — LOADED-OK (Inclusion Services block is an ACCORDION on this page, captured from source HTML) · https://www.springwater.ca/recreation-culture/ — in sitemap
+CONTACT: Supervisor of Recreation — 705-728-4784 x2053 (registration/transfers), 705-728-4784 x2380 (camp safe-arrival line), recreation@springwater.ca
+CURRENCY_EVIDENCE: "Camps will run from Monday to Friday through July and August"; 2026-dated age rule ("turning the minimum age by September 4, 2026"); live Spring & Summer Recreation Guide. NB a stale line survives beside it — "Registration is now open for 2025 Springwater Summer Camps"
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP — **but the caveat below MUST travel with the row**
+RATIONALE: Settles `adapted_inclusive_recreation` for Springwater. **CAVEAT THAT MUST BE CARRIED:** the same page publishes hard exclusions — campers must "be fully potty trained and washroom independent (no pull-ups)… Campers who are unable to be fully independent may result in the camper's removal from the program," and the Township "reserves the right to re-evaluate a participant's registration if: The participant's needs cannot be safely met · The participant poses a danger to themselves or others · Staff are unable to meet the care level necessary." This is the title-vs-prose trap live: the section is called "Inclusion Services" but the operative terms are conditional and put the support burden on the family. A caregiver told only "Springwater has inclusion services" would be misled.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 26. CORRECTION — Recreation Fee Assistance Program (Oro-Medonte) — intake body has CHANGED
+KIND: correction
+CATCHMENT: residents of the Township of Oro-Medonte
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — published criteria are "Proof of residency in Oro-Medonte · Identification for each household member applying · Documentation of household income or financial need"
+AGES: not stated
+COST: **no dollar figure published on the Township page** — if our row carries an amount it is not corroborated by this source
+ROUTE: **CHANGED** — "The Township of Oro-Medonte, in partnership with **We Are The Villagers**… **Program Overview: We Are The Villagers will manage and distribute the recreation fee assistance funds on behalf of the Township.** … **How to Apply — Residents can apply directly through the We Are The Villagers website.**"
+URLS: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/ — LOADED-OK · https://www.oro-medonte.ca/playing-here/recreational-programs/ — LOADED-OK
+CONTACT: Township admin 705-487-2171
+CURRENCY_EVIDENCE: the delivery-agent change is stated twice, verbatim, on the Township's own live page
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: yes (`prog_oro_medonte_rec_assist`)
+SUGGESTED_DISPOSITION: SHIP (as a correction to the carried row)
+RATIONALE: **If our row sends a family to the Township, the route is wrong** — applications now go to We Are The Villagers. This is a live failure moment on a row we already serve. Our existing note already says "administered via We Are The Villagers (Policy POL-PR-014)", so the partnership is known; what needs checking is whether the row's ROUTE field sends the user to the right place, and whether any dollar figure we carry is still sourced.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 27. CORRECTION/ENRICHMENT — Affordable Recreation Program (Township of Tiny)
+KIND: correction
+CATCHMENT: Township of Tiny residents
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — purely income/financial-need tested (see the precedent note above; ships on the established affordability-as-hook basis)
+AGES: not stated
+COST: "There is a maximum funding allocation of **$500 per family per year**." Tiered: 100% of registration fee for 1 activity for the 1st registrant; 75% for a 2nd; 50% for a 3rd; 25% for a 4th. "Each registrant may receive funding for a maximum of one activity. Funding will be allocated first to the program with the highest value." First-come, first-served.
+ROUTE: **A FEE-DEFERRAL LIMB, SEPARATE FROM THE SUBSIDY** — "Through the Affordable Recreation Program, you can delay payment of registration fees until three weeks before your program starts." Administered by **We Are The Villagers** ("The township partners with We Are The Villagers to determine funding eligibility"); applicants must "be prepared to provide detailed financial, budget, and tax information for We Are The Villagers." Registration via a **Play Portal** account; approval lands as "a credit on your Play Portal account" and "the credit must be used before December 31 of the current year." **Deadline: "Apply for funding at least 2 weeks before your program's start date to be eligible."** Alternate funders named by the Township: We Are The Villagers, **Jumpstart**, **Youth Reach**.
+URLS: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program — LOADED-OK (Drupal; captured from source HTML) · short URL tiny.ca/affordable-rec advertised on Tiny's day-camps page · https://www.tiny.ca/recreation-community/programs-and-registration — reachable from homepage nav
+CONTACT: via the Township recreation department / Play Portal
+CURRENCY_EVIDENCE: cross-references live 2026 day-camp registration and a currently-operating Play Portal; the day-camps page (LOADED-OK) points to it for the current season
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: yes (`prog_tiny_affordable_rec`)
+SUGGESTED_DISPOSITION: SHIP (as enrichment to the carried row)
+RATIONALE: Our note already carries "$500/family/yr tiered, first-come-first-served" and the We Are The Villagers partnership, so the core is right. **The genuinely new and caregiver-relevant fact is the FEE-DEFERRAL limb** — a family can hold a spot and delay payment until three weeks before the program starts, which is operationally distinct from a discount and is the thing that lets a family register before money is available. Also newly specified: the 2-week application deadline and the December 31 credit expiry.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 28. We Are The Villagers — intake body for two carried rows, unmodelled
+KIND: provider
+CATCHMENT: for our purposes, residents of the Township of Tiny and the Township of Oro-Medonte, per each township's own page
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE on the municipal pages that name it; **its own site was NOT independently loaded**, so it does not yet clear evidence test 1 (verifiable on a source that is not itself)
+AGES: unknown
+COST: unknown
+ROUTE: via the We Are The Villagers website, linked from both townships
+URLS: named and linked verbatim from https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/ — LOADED-OK · and https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program — LOADED-OK
+CONTACT: not captured
+CURRENCY_EVIDENCE: named as the current administrator on two live municipal pages
+FINDER_CONFIDENCE: high that it is the operative intake body for two carried programs; low on its own detail
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: **The most consequential open item from the North sweep.** It is the actual application route for two programs Antonio already ships, and it is in neither our program nor our organisation list. A caregiver following our Oro-Medonte row cannot complete the application without it. Needs its own site loaded and a charity-registry check before shipping. Assign to a follow-up.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 29. Tay Township Accessibility and Functional Needs Registry (AFNR)
+KIND: program
+CATCHMENT: Township of Tay
+DISABILITY_HOOK: see `01_sub_north.md` for the verbatim prose — a voluntary registry letting residents with accessibility and functional needs identify themselves to the municipality for emergency planning and response
+AGES: not age-gated
+COST: free
+ROUTE: live online form endpoint; named staff contact with a direct extension
+URLS: see `01_sub_north.md` SECTION 1 for the full URL set — LOADED-OK, reached under a `/seniors/` URL path
+CONTACT: named staff contact with direct extension — see `01_sub_north.md`
+CURRENCY_EVIDENCE: dedicated launch release; live form endpoint
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **A service type with no analogue anywhere in the carried set** — Antonio carries no emergency/functional-needs registry for any area. Worth flagging to the census skill as a possible missing CATEGORY, not just a missing row: if Tay has one, other municipalities across all covered areas may too, and none are modelled. **Also a clean instance of the URL-path trap** — an in-scope all-ages disability service sitting under `/seniors/`, exactly as the brief warned.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 30. Access to Affordable Recreation Subsidy Program (Town of Penetanguishene)
+KIND: program
+CATCHMENT: "The Access to Affordable Recreation Policy, extends to residents of Penetanguishene, regardless of age." / "Anyone who resides within the Town of Penetanguishene can apply."
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — application PDF pulled and the test is purely income: "Household income will be determined using the Notice of Assessment document from the CRA… The Notice of Assessment(s) will be compared to **Statistics Canada Low Income Measure** to confirm eligibility." No ODSP route, no disability stream, no support-person provision.
+AGES: "regardless of age"
+COST: covers "Recreation programs directly delivered by the Recreation & Community Services Department · Annual Membership Fee for the Penetanguishene 55+ Centre · Annual Membership Fee for the Penetanguishene Centennial Museum · Registration in a Day Camp hosted by BGC North Simcoe · Registration in recreation programs offered by third-party organizations as approved by the town." No percentage or dollar cap published.
+ROUTE: "Complete an application form, in person at Townhall or by emailing recreation@penetanguishene.ca."
+URLS: https://www.penetanguishene.ca/recreation-and-culture/recreation-programs/access-to-affordable-recreation/ — LOADED-OK · https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf — LOADED-OK (application/pdf, 114,895 bytes, 1 page, extracted with pypdf)
+CONTACT: Danielle Torrie, Recreation & Community Services Admin, 705-549-7453 ext. 231, dtorrie@penetanguishene.ca (web page); **the PDF gives a DIFFERENT mailbox — dbrown@penetanguishene.ca — same extension. The two sources disagree; do not ship an email without resolving which is current.** Town of Penetanguishene, 10 Robert Street West, Penetanguishene ON L9M 2G2
+CURRENCY_EVIDENCE: live fillable application PDF; page in the current sitemap; contact named to a specific staff member
+FINDER_CONFIDENCE: high on the facts
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP — **under the precedent adjudicated above**
+RATIONALE: SUB-NORTH correctly declined to resolve the scope question and escalated it. **Adjudicated by the lead against `data/`:** all four carried Simcoe rec fee-assistance rows are equally income-only and each is justified as "Disability hook via recreation/camp affordability", so the category ships. Settles `recreation_fee_subsidy` for Penetanguishene. Resolve the two conflicting staff mailboxes before shipping the contact.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
+
+### 31. Snow Angels Canada (volunteer snow-shovelling platform; promoted by Tiny, named for Severn/Ramara, and by Barrie)
+KIND: resource
+CATCHMENT: platform is national; promoted by Township of Tiny and named as used by Severn and Ramara; independently found by the lead on Barrie's winter-maintenance page and named there alongside Wasaga Beach, Collingwood and Innisfil
+DISABILITY_HOOK: framed as being for "residents who require assistance with snow shoveling" — see `01_sub_north.md` for the townships' verbatim framing
+AGES: not gated
+COST: free (volunteer matching)
+ROUTE: snowangelscanada.ca — residents post a request, local volunteers respond
+URLS: snowangelscanada.ca — see `01_sub_north.md` and https://www.barrie.ca/services-payments/road-sidewalk-maintenance/winter-maintenance — LOADED-OK
+CONTACT: via the platform
+CURRENCY_EVIDENCE: promoted on current municipal winter pages in at least two independent municipalities
+FINDER_CONFIDENCE: high that municipalities point to it; low that it constitutes a service
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: **This is the answer to `snow_or_yard_assistance` across the whole area, and the answer is "no municipality provides it; they all point at a volunteer platform they do not run."** Barrie states the disclaimer explicitly: "The City does not own or operate the online platform." Carry as routing knowledge attached to the snow absences (records 19, 20), **with that caveat attached** — it is volunteer matching, not a service guarantee, and must never be presented to a caregiver as a municipal service they can rely on.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1; corroborated independently by the lead on barrie.ca
+
+### 32. Minor — Oro-Medonte: an accessible parking permit does NOT exempt you from the municipal resident permit
+KIND: absence
+CATCHMENT: Township of Oro-Medonte municipal parking
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the point is the *absence* of an exemption
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: see `01_sub_north.md` SECTION 1
+CONTACT: Township admin 705-487-2171
+CURRENCY_EVIDENCE: see `01_sub_north.md`
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: **Directly contradicts the pattern in Barrie (record 6) and Orillia (record 21).** Confirms that `accessible_parking_municipal` cannot be generalised across the service area — Barrie exempts APP holders in any paid space, Orillia only in marked accessible spaces, and Oro-Medonte not at all. Three municipalities, three different answers. Any single "Simcoe accessible parking" row would be wrong in two of them.
+SOURCE_SECTION: 01_sub_north.md — SECTION 1
