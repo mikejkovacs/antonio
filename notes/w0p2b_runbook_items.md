@@ -38,3 +38,12 @@
     successor** (measured: UWHH → United Way Golden Horseshoe, same office/CEO, local page still
     live). Before recording a dissolution, look for the successor; the operative fact for rows is
     which name is referrable TODAY.
+12. **r.jina.ai can now return a Cloudflare challenge ITSELF** (measured, Hamilton gap-fill) — a
+    jina 403/challenge says nothing about the target site. Treat jina as one more probe, never
+    as the arbiter; the browser remains the absence-grade check.
+13. **SPA content can be recovered by URL-decoding component props locally** (measured: RHYC's
+    fee schedule extracted from encoded props without a browser). Try prop-decoding before
+    declaring a page JS-only.
+14. **A local paper's own search box may be network-wide, not local** (measured: thespec.com
+    search is Torstar-wide — 'DARTS' returns an NFL quarterback). A null there means nothing;
+    crawl the section path instead.
