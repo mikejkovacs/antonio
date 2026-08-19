@@ -356,3 +356,46 @@ of *the responsible body's* site — which is the right standard for an absence 
 place to look. **The CMSM does not always publish who holds its contracts; the contract holder
 advertises it.** Agency snowball reached in one hop what a complete municipal crawl could not, which is
 the clearest demonstration in this sweep of why the snowball modality exists.
+
+---
+
+# Part 7 — ⚠ THE CRITIC CORRECTING ME, TWICE. Both stand.
+
+## 7a. Part 1's framing was wrong — the Housing Emergency Fund's three doors are ALREADY CARRIED
+Part 1 above says of the Hamilton Housing Help Centre: *"Three City pages now name this body; we carry
+it nowhere"*, and calls the ODSP-door finding *"the single most consequential uncarried body found in
+the municipal layer"*. **Verified against `data/programs.csv` after the critic flagged it: the row
+`prog_hamilton_housing_emergency_fund` already reads** —
+> "Intake: low-income & ODSP → Hamilton Housing Help Centre (119 Main St E, 905-526-8100); OW → OW
+> office; Indigenous applicants → Hamilton Regional Indian Centre."
+— and its `administering_body` is *"City of Hamilton — Social Services (intake via Hamilton Housing
+Help Centre)"*. **The mis-routing risk I described does not exist.** A caregiver asking Antonio today
+gets the right door.
+
+**What survives, and it is still worth having:** both bodies are absent from `local_resources.csv`, so
+they are two genuine new **organisation** rows (verified to the six-test bar in Part 1, which stands);
+the **$3,000–$7,000 per-24-month maxima** are new against a row that currently says the figure is "not
+a stable public figure"; and HRIC's own programmes are new. **Two new org rows plus depth — not a
+correction.** The evidence in Part 1 was sound; the claim I built on it was not, because I never read
+the row.
+
+## 7b. Part 5(d) over-claimed — a platform is not a layer
+Part 5's axis table records the fee-for-service developmental-services layer as *"COVERED, and settled
+as a VERIFIED ABSENCE"*. **The absence is real but narrower than that phrasing.** What finder 06
+verified, by full API enumeration, is that **MyCommunityHub carries no purchasable Hamilton listings**
+(`cityIds=99` → `totalCount: 0`; Rygiel registered with zero live programmes). That is a sound method
+and a sound finding **about the platform**.
+**Hamilton's fee-for-service DS layer itself is demonstrably rich**, and this sweep's own pool proves
+it: Above and Beyond, Adults in Motion, Bloom, CHOICES, Dundas Learning Centre, Unique Optimism and
+S.A.I.L. in the 211 extract; Mishka's Twilight Connections; Community Living Hamilton's purchasable
+respite; and Graceful Abilities Day Program from the gap-filler.
+**Corrected phrasing for the build: absent from MyCommunityHub; the layer itself is covered via the
+211 extract.** Left uncorrected, "verified absence" would have been recorded against a category the
+pool itself proves present — which is the worst kind of error, because an absence is exactly what
+nobody re-checks.
+
+## 7c. The pattern in both, and in the six refuted corrections
+All three failures are the same shape: **I evidenced the source thoroughly and asserted the delta
+without reading our side.** The evidence-gathering was fine. The comparison was unsupported. That is
+why the runbook rule coming out of this area is not "verify harder" but specifically:
+**a claim about a difference requires quoting both sides.**
