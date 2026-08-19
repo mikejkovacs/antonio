@@ -597,3 +597,59 @@ first-party. Entirely uncarried, and it closes categories York has nothing in.**
 - **New?** YES — **acquired brain injury is a coverage category with ZERO York content**, and this
   find also ties **March of Dimes Canada** (a provincial body the project carries) to a named York
   delivery partnership.
+
+---
+## ⚖ RECONCILIATION — the `oh_athome_branch` split question, settled properly
+**My finding and sub-agent B's finding LOOKED contradictory. They are not. They are about two
+different structures, and the residue is one real edge case.**
+
+**Sub-agent B is right about the branch, and its evidence is stronger than mine was.** It found the
+Central area's own directory record with a dated "Areas Served" field, quoted:
+> **"Areas Served: York Region, South Simcoe County, and parts of North Toronto and Etobicoke"**
+— Ontario Health atHome Markham (`centralhealthline.ca/displayService.aspx?id=130331`) and Newmarket
+(`…?id=218969`), both **Last Updated September 2, 2025**. B's reading of the phrasing is the right
+one: the source says *"**South** Simcoe County"* and *"**parts of** North Toronto and Etobicoke"* in
+the same sentence, so it demonstrably knows how to say "part of" — **and it does not say it about
+York.** B also ran the negative check against Central East (Whitby, Scarborough, Port Hope, Lindsay,
+Campbellford, Peterborough, Haliburton, Uxbridge — **no York municipality**).
+
+**My OHT finding is about a different structure.** The five OHTs I enumerated are **Ontario Health
+Teams** — care-integration partnerships — not Ontario Health atHome service areas. Woodbridge
+appearing under the Central West **OHT** does not by itself move it out of the atHome **Central**
+area. I over-read it, and B's dated first-party catchment field beats my inference.
+
+**BUT the residue is real, and I closed the gap B's negative check missed.** B checked Central *East*;
+the plausible claimant for Woodbridge was Central *West*. I checked it:
+- `https://www.centralwesthealthline.ca/listServices.aspx?id=10121` — **LOADED-OK**. The Central West
+  directory's own region facets are: Central West · Dufferin · Bolton Caledon · Bramalea · Brampton ·
+  **"North Etobicoke, Malton, West Woodbridge"**.
+- `…?id=10121&region=NorthEtobicokeMaltonWestWoodbridge` — **LOADED-OK**. It returns **Ontario Health
+  atHome – Brampton, 199 County Court Blvd, Brampton L6W 4P3, 905-796-0040**, described as providing
+  service to *"North Etobicoke, Malton, West Woodbridge"* from outside that area.
+
+**So: THREE independent sources place WEST WOODBRIDGE in the Central West footprint** — the Central
+West healthline region facet, the Central West **OHT** geography on Ontario Health atHome's own site
+(*"Brampton, Bramalea, North Etobicoke, Malton and Woodbridge"*), and the legacy phrasing that the
+Central LHIN served *"York Region excluding west Woodbridge"*. **And the Central healthline
+simultaneously claims "York Region" without carve-out.** The two directories genuinely disagree at
+this one edge.
+
+**SETTLED ANSWER for the row:**
+1. **York Region's home-and-community-care branch is Ontario Health atHome — Central.** HIGH
+   confidence. The inventory header is correct.
+2. **The northern municipalities are NOT split out.** Georgina and East Gwillimbury are Central —
+   B corroborated this three ways, and CTN's independent directory record separately names Georgina
+   inside the York/Simcoe service system. **The Simcoe-style north/south split does NOT recur in York.**
+3. **One real edge remains: WEST WOODBRIDGE (in Vaughan).** Do not assert either way in the row.
+   **Carry the published rule instead — 1-833-515-1234, "seven days a week, 365 days a year",
+   automatically directed to the nearest office from the calling location** — and carry the flag.
+   Phone-ledger line already open.
+4. **And the reverse caution, which matters as much:** *Central ≠ York.* The Central area also covers
+   **South Simcoe County** and **parts of North Toronto and Etobicoke**, and its **North York office
+   (45 Sheppard Ave E) is in Toronto but explicitly serves York Region**. A York-only mental model of
+   this branch is wrong in the other direction.
+
+**Method note for the sweep:** the corporate site publishes no catchment prose at all; the
+**operator-linked regional healthline directory records do, with last-updated dates**. That is the
+source to go to for catchment on any Ontario Health atHome branch — and **checking BOTH neighbouring
+branches, not just one, is what turned a confident wrong answer into a correct flagged one.**

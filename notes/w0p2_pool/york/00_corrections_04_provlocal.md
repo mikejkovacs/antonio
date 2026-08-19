@@ -60,24 +60,55 @@ a named service. A caregiver of a disabled child who calls DS Access is in the w
 
 ---
 
-## C3 — the inventory header "OH atHome: Central" is too simple to be safe
-**Severity: MEDIUM-HIGH.** Ontario Health atHome's **own** Ontario Health Teams page
-(`https://ontariohealthathome.ca/ontario-health-teams/` — LOADED-OK) names **Woodbridge** — which is
-in Vaughan, York Region — under the **Central West OHT**, while the rest of York sits in
-Central-family OHTs (Western York Region; Northern York South Simcoe; Eastern York Region and North
-Durham; North York Toronto Health Partners).
+## C3 — the inventory header "OH atHome: Central" is CONFIRMED CORRECT, with one edge flag
+**Severity: LOW as a correction, HIGH as a confirmation. Revised after reconciling my finding with
+sub-agent B's stronger evidence — see the RECONCILIATION section of `04_provlocal.md`.**
 
-**Proposed:** keep "Central" as the primary, and add the caveat that **part of Vaughan (Woodbridge)
-may route to Central West**. **Carry the 1-833-515-1234 line and its published rule —
+**CONFIRMED:** York Region's home-and-community-care branch is **Ontario Health atHome — Central**.
+The organisation's own dated directory record states *"Areas Served: York Region, South Simcoe
+County, and parts of North Toronto and Etobicoke"* (last updated **2 Sept 2025**), naming York
+entire with no municipal carve-out in a sentence that demonstrably knows how to say "part of".
+Corroborated negatively: the Central East branch claims no York municipality.
+
+**CORRECTION TO THE ORGANISATION NAME, though:** the row must read **"Ontario Health atHome"** — not
+"Home and Community Care Support Services Central", not "Central LHIN", not "Central CCAC". Rename
+proof: `https://www.healthcareathome.ca/` returns **HTTP 301 Moved Permanently** to
+`https://ontariohealthathome.ca/`. **The old domain is moved, not dead** — the brief's rename rule in
+its literal form.
+
+**THE NORTHERN SPLIT DOES NOT RECUR.** Georgina and East Gwillimbury are inside Central. The
+Simcoe-style NSM/Central split has no York analogue.
+
+**ONE REAL EDGE, flag it rather than assert it: WEST WOODBRIDGE (in Vaughan).** Three independent
+sources place it in the Central West footprint — the Central West healthline's own region facet
+"North Etobicoke, Malton, **West Woodbridge**" (which returns the Brampton office, 199 County Court
+Blvd, 905-796-0040); the **Central West OHT** geography on Ontario Health atHome's own site
+(*"Brampton, Bramalea, North Etobicoke, Malton and Woodbridge"*); and the legacy phrasing that the
+Central LHIN served *"York Region excluding west Woodbridge"*. Meanwhile the Central directory claims
+"York Region" without carve-out. **The two directories disagree at this one edge.**
+
+**Proposed:** keep "Central" as the branch. Carry the published routing rule — **1-833-515-1234,
 "seven days a week, 365 days a year", automatically directed to the nearest office from the calling
-location — rather than a municipality→branch table**, because the OHT map and the atHome office map
-are related but NOT proven identical. Phone-ledger line opened to settle it.
+location** — rather than a municipality→branch table, and flag West Woodbridge. Phone-ledger line
+already open.
 
-⚠ Two honesty flags for whoever writes the row: (a) Ontario Health atHome publishes **no catchment
-prose at all** for any area — verified by loading `/region/central/`, `/region/central-west/` and
-`/find-my-local-office/`; (b) the site's "Eastern York Region and North Durham OHT — *providers in
-East York and North Durham*" wording is almost certainly eastern York **Region**, not the Toronto
-neighbourhood. **Do not copy that phrase verbatim into a row.**
+⚠ Three honesty flags for whoever writes the row:
+(a) The **corporate** site publishes **no catchment prose at all** for any area (verified by loading
+`/region/central/`, `/region/central-west/` and `/find-my-local-office/`); the catchment lives in the
+operator-linked **regional healthline directory records, which carry last-updated dates**. That is
+the source to use for any Ontario Health atHome branch.
+(b) *Central ≠ York.* Central also covers **South Simcoe County** and **parts of North Toronto and
+Etobicoke**, and its **North York office (45 Sheppard Ave E) is in Toronto but explicitly serves York
+Region**. A York-only mental model is wrong in the other direction.
+(c) The site's "Eastern York Region and North Durham OHT — *providers in East York and North Durham*"
+wording is almost certainly eastern York **Region**, not the Toronto neighbourhood. **Do not copy
+that phrase verbatim into a row.**
+
+**Method lesson worth carrying to W1/W2:** I initially concluded from the OHT map that Woodbridge sat
+outside Central. **Ontario Health Teams are a different structure from Ontario Health atHome service
+areas** and must not be read as one. Checking BOTH neighbouring branches — not just the one that
+happens to be adjacent to the part of the region you are thinking about — is what turned a confident
+wrong answer into a correctly flagged one.
 
 ---
 
