@@ -2130,3 +2130,75 @@ inference is "the site is down, record the absence and move on." On this run tha
 more than any other single misread in the sweep. **Sibling hosts answering on their apex is what makes
 it misleading: consistency across a family is exactly what stops you testing the one member that
 differs.** Try `www.` before recording any host as unreachable.
+
+---
+
+## 33. ★★ AXIS 3 IS A FIND, NOT AN ABSENCE — and the indexes were right while the world was not
+
+The last open item on the whole area. Finder 09's sub-agent had established the **index side** as a
+verified absence with unusual rigour: **563 record bodies fetched and full-text grepped across 20
+taxonomy nodes on both healthlines, 11 matched, zero was a Peel-delivered sexuality/relationships/
+abuse-prevention programme**, and **no taxonomy node for it exists in either tree**. Finder 10's
+sub-agent then grepped **every wp-json page and post** of `clmiss.ca` (59+172), `marycentre.com`
+(36+20) and `cwsds.ca` (17+4) across 19 vocabularies — **zero**. It surfaced one lead and stalled.
+
+**I settled the lead. It flips the axis.**
+
+### 33a. Kerry's Place Autism Services runs THREE such programmes and every one names Peel
+**Kerry's Place is already in our pool twice** — `snipeel.ca` record `CDR0155` and finder 04's OAP
+fee-for-service record with **three Peel sites** — so the catchment question was already half-answered.
+
+1. **Autism, Gender and Sexuality: Understanding the Connection** — `kerrysplace.org/product/autism-gender-and-sexuality-understanding-the-connection-workshop/` — LOADED-OK.
+   **"FREE" · "Virtual" · "Province-Wide (Ontario)" · 2.5 hrs.** Audience, quoted: **"Caregivers of
+   Autistic Children Under 18"**. Content: *"how a diagnosis of Autism may influence or impact a child
+   or youth's journey with gender and sexual identity"* and *"supportive strategies that help to
+   empower and validate Autistic 2SLGBTQ+ youth."* Register via **My Community Hub**; first-timers
+   complete an intake form. **1-833-775-3779 · info@kerrysplace.org.**
+   **⚠ This one is caregiver-facing — our exact user — and it is free and virtual, so no Peel family
+   is excluded by geography.**
+2. **Supporting the Self: A Self-Advocacy Group** — LOADED-OK. **"Regions: Durham, Halton, **Peel**,
+   Toronto, Wellington"** · In-Person · **"Who is this for? Supported Persons with Autism 8-12"** ·
+   *"ASD Diagnosis required"* · **2 hours/week for 10 weeks** · **Cost $220**. Content includes
+   *"sensory profiles, character strengths, neurodiversity, and self-advocacy tools… create a personal
+   profile that they can use to advocate for their needs at school, recreational activities, and in
+   the community"* — **self-advocacy is the abuse-prevention primitive on this axis.**
+3. **Online Safety and Video Gaming** — LOADED-OK. **"Regions: Durham, Halton, **Peel**, Toronto,
+   Wellington"** · In-Person · **"Autistic Children/Youth 10-17"** · *"ASD diagnosis"* · 2 hrs/week ×
+   10 weeks · **$220**. Content: *"cyberbullying, using apps, sharing on social media, internet
+   exploration and online gaming"* — **online safety is abuse prevention in the medium where this
+   population is most exposed.**
+
+Kerry's Place also publishes **2SLGBTQ+ Supports** as a standing service line and a **Gender Identity,
+Sexuality and Inclusivity Committee**.
+
+**Verdict: axis 3 SWEPT — 3 evidence-complete finds, all Peel-delivered, one free.**
+
+### 33b. ⚑ The method finding, and it is the sharpest in the whole sweep
+**Both absences were correct about their sources and wrong about the world.**
+- The healthlines genuinely contain nothing on this axis, *and there is no node name for it* — 563
+  record bodies confirm it.
+- The three biggest Peel DS agencies' own websites genuinely contain nothing — every page and post
+  grepped.
+- **And the programmes exist anyway**, at a fourth agency, on a `/product/` URL path, discoverable
+  only by reading a **sitemap** — not a service page, not a directory, not a search.
+
+**So this axis had a triple findability failure**: no index carries it, no taxonomy names it, and the
+agency that runs it files it as a *product* rather than a service. **A family cannot find this. Neither
+could two rigorous automated sweeps.** It took a sitemap read plus a human-shaped guess about which
+agency to try.
+
+**The rule this yields, and it inverts §25's:** §25 established that *an absence claim needs an
+off-host leg* — I had four legs on one host and was wrong. **Here two agents had good off-host legs
+AND thorough on-host legs and were still wrong, because the programme was on a fifth host nobody
+enumerated.** The honest formulation is therefore narrower than "check off-host": **an absence over a
+CATEGORY is only ever as wide as the set of providers you enumerated, and provider enumeration is the
+step both agents skipped.** Neither had asked "which agencies could plausibly run this?" and then
+gone to each — they had asked "what do my indexes and my three agencies say?"
+**For W1/W2: on any category axis, enumerate the PROVIDER SET first, and sweep sitemaps, not just
+service pages.**
+
+### 33c. What this does to the convergence question
+It removes the last open axis, and it does so **by finding rather than by excluding** — which is the
+outcome that should most reduce confidence that the area is converged. **Three programmes that two
+thorough sweeps missed were sitting one sitemap away**, so the correct posture going into the second
+critic pass is that **the provider-enumeration gap is probably not unique to this axis.**

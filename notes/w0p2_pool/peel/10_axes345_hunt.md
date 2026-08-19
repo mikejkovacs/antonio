@@ -7,7 +7,14 @@ Written on tool call 3 and re-saved throughout. **LIVE — updated as the run pr
 
 ## ★★ VERDICT LINES — one per axis ★★
 
-- **axis 3 (sexuality, relationships and abuse-prevention education for people with DD): IN PROGRESS**
+- **★ axis 3 (sexuality, relationships and abuse-prevention education for people with DD): SWEPT —
+  2 evidence-complete new finds. IT IS NOT AN ABSENCE.** Peel has a **dedicated, named, DSO-gated
+  Preventative Sexual Health Education Program for adults with developmental disabilities**, plus a
+  **10–17 ASD relationships-and-boundaries group (Take Charge)** — both run by **Peel Behavioural
+  Services (Trillium Health Partners)**, a provider **already in the pool as `P227`, carried with its
+  CORE behavioural program only**. Extend, do not duplicate. See §A3.
+  ⚠ **Both are at "full capacity and temporarily pausing new referrals"** — an allocated-benefit fact
+  that belongs in the row, not a reason to drop it.
 - **axis 4 (local DTC / RDSP application help with a disability hook): IN PROGRESS**
 - **axis 5 (food security with a disability hook): SWEPT — 5 evidence-complete new finds
   + 2 corrections + 1 bounded verified absence.**
@@ -32,7 +39,123 @@ Written on tool call 3 and re-saved throughout. **LIVE — updated as the run pr
    resolve? *Non-blocking* — I reached the same records off-host on the healthlines, which is where
    the richer eligibility prose turned out to live (§C2).
 
-*(further items appended as found)*
+2. `https://www.peelbehaviouralservices.ca/services` — **403 to plain `curl` (75,193 bytes of WAF
+   interstitial) on EVERY path including `/`; WebFetch renders it fine.** I have the programme text
+   (§A3) via WebFetch. **Exact remaining question:** the page gives **no phone, email or address for
+   the Preventative Sexual Health Education Program specifically**, and no delivery address for the
+   Christian Horizons site. Confirm in a browser: the referral route for the sexual-health programme
+   (is it DSO-only, or can a clinician refer?), the CH delivery location, and whether the
+   "temporarily pausing new referrals" banner still stands. Org-level phone **905-712-4124 ext 2201**
+   is confirmed first-party.
+3. `https://www.theserenitycentre.com/` — **the domain has NO A record** (`dig` → `NOERROR, ANSWER: 0`,
+   no NS); `whois` says the registration is still `ACTIVE`. So the business may exist while the website
+   does not. Not worth a browser call unless the row needs it — it is OUT-OF-SCOPE as commercial (§A3).
+
+**Resolved mid-run, recorded as a method finding:** `snipeel.ca` **requires the `www.` prefix**.
+`https://snipeel.ca/…` fails with a connection failure (exit 000, 0 bytes) — not a 403, not a 404 —
+while **`https://www.snipeel.ca/…` returns 200 and the full `bresults.asp` interface** with `CMID`,
+`GHID` and `window.cioc_results_count` all exactly as `00_orchestrator_browser.md` §13 records. **Every
+other member of the Peel CIOC family answers on its bare host and this one does not.** A missing
+subdomain reads identically to "the site is down", and it cost me one wasted BROWSER-NEEDED entry
+before a peer agent supplied the fix. **Worth one line in the runbook.**
+
+---
+
+## ★ AXIS 3 — SEXUALITY, RELATIONSHIPS AND ABUSE-PREVENTION EDUCATION FOR PEOPLE WITH DD
+
+### §A3 — THE FIND: the axis is LIVE in Peel, and it was hiding behind a provider we already carry
+
+**`P227` Peel Behavioural Services is in the pool as a provider, carried with ONE programme — the CORE
+behavioural service.** Its own `/services` page publishes **five** programmes, and **two of them are
+this axis**:
+
+**(1) PREVENTATIVE SEXUAL HEALTH EDUCATION PROGRAM — the axis, by name.**
+- **Population, verbatim:** *"Our clients are adults 18 years of age and up who would benefit from
+  learning preventative sexual health education."*
+- **Eligibility, verbatim:** *"All adult clients must reside in the Peel region and been deemed
+  eligible for services through **Developmental Services Ontario (DSO)**."* — a documented Peel
+  catchment AND a developmental-disability gate, in the source's own words.
+- **Curriculum, verbatim:** *"Boundaries/Relationships/Social Skills"* · *"Consent/Assent"* ·
+  ***"Abuse Prevention & When/How to say No"*** · *"Healthy Sexual Expression"*. **That is the critic's
+  §4 item 3 restated almost word for word.**
+- **Exclusions, verbatim in substance:** individuals with *pending sexual offences*, *current
+  supervision for sexual offences*, or specified sexual interests. ⚠ **This is a trap clause of the
+  measured kind** — the programme is *preventative* education and explicitly NOT a treatment service
+  for people who have offended. A row that says "Peel has sexuality education for adults with DD"
+  without it will send the wrong family. **It also means the axis's other half — post-offence
+  socio-sexual treatment — is genuinely NOT delivered in Peel by a non-commercial body** (see §A3b).
+- **Delivery:** group format, at a **Christian Horizons (CH)** location.
+- **Status, verbatim:** *"We have reached full capacity and are temporarily pausing new referrals"*.
+
+**(2) TAKE CHARGE GROUPS — the children-and-youth half of the same axis.**
+- **Ages:** 10–17. **Eligibility, verbatim:** *"Clients must have a diagnosis of ASD"*.
+- **Focus, verbatim:** *"Getting Along with Others, Making Friends, **Relationships & Boundaries**"*.
+- **Delivery:** group format at a **Karis Disability Services** location.
+
+**Org-level facts, first-party from `peelbehaviouralservices.ca/`:** *"Individuals with developmental
+disabilities, including individuals with Autism Spectrum Disorder, who are experiencing behavioural
+difficulties. They must be over the age of two and **live in the Region of Peel**."* · **hosted by
+Trillium Health Partners** · **905-712-4124 ext 2201** · **copyright 2026** (currency).
+
+**Why nine modalities and two finders missed it, and it is a repeat of a defect already named twice.**
+`P227` was captured at **agency level** by finder 06's snowball and at **directory level** by finder 02
+(`P124`, Trillium Health Partners — Peel Behavioural Services). Both recorded the *agency's* eligibility
+prose and neither opened the agency's own `/services` page — so **four of its five programmes never
+entered the register**. This is the critic's §1.11 pipeline defect ("a modality that collects an
+enumeration another modality never consumes") and §3.5 ("directory-shaped rows without own-site
+verification") landing on the same record at once. **The healthline index could not have saved anyone
+here: Peel Behavioural Services publishes this programme only on its own site.**
+
+**A second reason it was invisible: the site 403s.** `curl` returns a 75 KB WAF interstitial on every
+path. An agent that probed it with `curl` and moved on would have logged "403, agency site blocked" —
+exactly the false-negative class in `[[url-freshness-bot-block-false-negatives]]`. **WebFetch renders
+it fine.** The lesson is narrow and cheap: **when an agency host 403s to `curl`, try WebFetch before
+recording anything.**
+
+### §A3b — WHAT IS GENUINELY ABSENT, stated separately so the find does not paper over it
+Three sub-parts of this axis have **no non-commercial Peel provider**, and the method below meets §3.6b:
+1. **Post-offence / responsive socio-sexual treatment for adults with DD** — explicitly excluded by the
+   only Peel programme. The one body in Peel's own disability directory that offers it is **Serenity
+   Supports (`CDR0373`)**, which is **Service Level (60) Commercial** (a private business → OUT of
+   scope), **Hamilton-located** (449 Main St W), record **last fully updated 21 Dec 2020**, and **its
+   website no longer resolves** (`theserenitycentre.com` → no A record). Its listed offer — *"socio-sexual
+   assessments"*, *"therapy for persons with inappropriate sexual behaviours or offences"*, and a
+   curriculum naming ***"Abuse Prevention"*** and ***"Healthy Sexuality"*** — names the gap precisely.
+   Provincially the equivalent is **CPRI's Sexual Behaviours Team** (London, already ruled out by 09).
+2. **A disability accommodation on Peel Public Health's own sexual-health service.** Its record offers
+   *"sexuality and relationship counselling"* but its eligibility is generic — *"People who need sexual
+   health services"* — with **no disability adaptation stated anywhere** on either the healthline record
+   (Brampton 151426, Malton 151427, ruled out by 09) or the two CIOC records I opened
+   (`BRA0083`, `MHL0707` — the latter **last fully updated 30 May 2019**).
+3. **A taxonomy cell.** Neither healthline nor the CIOC family has a node for sexuality education or
+   healthy relationships for people with disabilities. The CIOC *service category* string
+   **"Sexuality/Reproductive Health Education"** exists and returns **2 records for Peel — both of them
+   Peel Public Health**. **§3.6b's vocabulary defect in a fifth form: a missing cell name.**
+
+### §MA3 — METHOD FOR THE §A3b ABSENCES (critic §3.6b: ≥2 vocabularies + ≥1 off-host index)
+- **Vocabularies queried — 15, not 2:** *sexuality · healthy relationships · relationships · abuse
+  prevention · abuse · personal safety · body safety · consent · puberty · dating · boundaries ·
+  friendship · social skills · self-advocacy · sexual*. Plus the CIOC **subject-taxonomy** strings
+  *Sexuality/Reproductive Health Education · Sex education · Sexuality · Life Skills Education*
+  (`SType=S`, which searches the controlled vocabulary rather than free text).
+- **Off-host indexes — THREE distinct index families, none owned by any provider:**
+  1. **`www.snipeel.ca`** — Peel's **disability-specific** directory (`CMType=S&CMID=109`). *The single
+     most on-point index for this axis in existence, and nobody had run this vocabulary against it.*
+  2. **`peelfamilyconnect.cioc.ca`** — Peel's general community index, same 15 vocabularies + the
+     subject taxonomy.
+  3. **both healthlines** — 563 record bodies fetched and grepped by finder 09's sub-agent (inherited,
+     not repeated).
+- **Control that proves the method finds this service class when it exists:** the snipeel vocabulary run
+  **did** surface a socio-sexual/abuse-prevention provider (`CDR0373`) on six separate vocabularies —
+  the index does carry this content when a body publishes it. It is simply commercial and defunct.
+- **⚠ The honest limit on the method, stated rather than buried:** **all three indexes missed the
+  programme that actually exists.** Peel Behavioural Services' Preventative Sexual Health Education
+  Program appears in **none** of them — not snipeel, not peelfamilyconnect, not either healthline —
+  despite the agency itself being indexed in all of them. **So the §A3b absences are absences from the
+  INDEX LAYER, and this run has just proved the index layer under-reports this axis by at least one
+  whole programme.** They should be carried as *"no indexed Peel provider"*, **not** as *"does not exist
+  in Peel"*. The only way to close them properly is agency-site reads, which is what my sub-agent A is
+  doing.
 
 ---
 
