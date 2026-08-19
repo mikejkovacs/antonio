@@ -2013,3 +2013,51 @@ committee members, which is a cheaper route than searching.**
 Community Living, Kerry's Place, LDA Peel Region, Fragile X Research Foundation of Canada, and
 **VOICE for children who are Deaf and Hard of Hearing** — the last of which is a **third** Deaf-serving
 body for the population the Toronto dossier says we carry none of.
+
+---
+
+## 30. PEEL RENOVATES — a fifth leg, and the row-writing instruction the critic derived
+
+### 30a. ⚠ Third-party aggregators still sell Peel Renovates as live in 2026 — with an address, a fax and a phone
+The critic flagged this and it checks out. A search returns **`showmethegreen.ca`** publishing a
+*"Peel Renovates Homeowner Renovations Program **2026**"* page, plus `getrana.com` and
+`findlayrealestate.ca`, all presenting a complete, confident, actionable programme:
+> *"one-time assistance of **up to $15,000 per household**… to assist in financing major home repairs
+> and/or **accessibility renovations**"*, applied for by downloading a form and mailing it to
+> **"Assessment Unit, 7120 Hurontario Street, PO Box 3600 RPO Streetsville, Mississauga ON L5M0T3"**,
+> or by **fax 905-826-980**, or **by phone 905-793-9200**. Eligibility given as owning and living in
+> the home **3 years** with maximum home values **Brampton $487,165 · Caledon $685,189 ·
+> Mississauga $546,203**.
+**Those home-value caps are the tell.** They are far below current Peel prices, so the figures are
+years stale — and a family reading that page has a form, an address and a phone number, and no reason
+to doubt any of it.
+
+**This is the Toronto Renovates pattern reproduced exactly**, and the Toronto dossier's sentence
+applies verbatim to Peel: *a family is currently being sent to a programme nobody can confirm is
+running, by everyone except us.* **It converts the row from a passive gap into an active correction.**
+
+**Row-writing instruction (critic's, and it is right):** the row must **actively contradict** the
+aggregators rather than merely stay silent — it is not enough to omit an apply route when the first
+page a family finds supplies one. And the existing row already does the hard part (`confidence: low`,
+"DATA GAP", no `apply_url`); what it lacks is a sentence telling the family that **the $15,000 figure
+and the mailing address they will find elsewhere are unverified**.
+
+### 30b. A fifth leg — and it is a different KIND of evidence: 403, not 404
+`https://peelregion.ca/services/second-unit-renovations` returns **HTTP 403 — "You are not authorized
+to access this page."** Not a 404, not a redirect. **A 403 on a CMS route means the page exists and
+has been UNPUBLISHED**, which is a materially stronger signal than a missing page: somebody took it
+down deliberately and recently enough that the route is still registered.
+Alongside it, `/housing-social-support/second-unit-renovations` returns a clean **404** ("could not be
+located… the content has been deleted or moved").
+And independent reporting says **the Region is no longer accepting applications for the My Home
+Second Unit Renovation Program.**
+
+**So Peel's whole renovation family — homeowner repair AND second-unit — is wound down or between
+cycles**, which is a more coherent story than a single missing page and makes the phone call sharper:
+not *"does Peel Renovates exist?"* but *"is the Region running ANY homeowner renovation or
+accessibility-modification programme in 2026, and when does the next intake open?"*
+**The phone-ledger line is updated to ask that instead.**
+
+**Method note worth carrying:** the runbook's rule is *"after a relaunch a 404 means moved until
+proven otherwise."* **A 403 is different and deserves its own line — it means unpublished, and it is
+positive evidence of a deliberate withdrawal rather than ambiguous evidence of a move.**

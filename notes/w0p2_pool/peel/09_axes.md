@@ -263,3 +263,243 @@ ABI family or a serious-mental-illness family they are not eligible. Both readin
 ---
 
 *(axes 2–5 and the remainder of task 6 follow below as they are worked)*
+
+---
+
+# AXIS 2 — JUSTICE-SYSTEM INVOLVEMENT
+
+**Verdict: SWEPT, and Peel's answer is emphatically statable — the critic's "currently unstatable"
+is now false.** Peel has a **named therapeutic court**, a **staffed court office inside the
+courthouse**, a **regional HSJCC with published co-chairs and a 26-organisation membership**, and a
+**DSO-gated dual-diagnosis justice case-management route**. None of this is in the pool.
+
+### A2.1 ★ Peel Alternative Resolution Court (ARC) — A Grenville and William Davis Courthouse, Brampton — THE headline find
+- **What it is, quoted from the Human Services and Justice Coordinating Committee's own resource
+  library:** *"The Peel Alternative Resolution Court is a collaborative approach in a 'therapeutic
+  judicial' environment at the A Grenville and William Davis Court. ARC supports individuals who are
+  living with **mental illness, developmental and intellectual delay, dual diagnosis, concurrent
+  disorders, acquired** [brain injury — the abstract truncates here]"*.
+- **Why this is the axis's centre of gravity:** it names our exact population — **developmental and
+  intellectual delay** and **dual diagnosis** — in a COURT's own eligibility description. This is the
+  single fact that turns "a DD adult in a Peel courthouse" from unanswerable into answerable.
+- **Where:** A Grenville and William Davis Courthouse, **7765 Hurontario St, Brampton** (address
+  confirmed first-party from CMHA's own contact block, A2.2).
+- **Catchment:** Peel Region (the Brampton courthouse is Peel's Ontario Court of Justice seat; see
+  also `centralwesthealthline.ca/displayService.aspx?id=60053` — "Ontario. Ministry of the Attorney
+  General - Central West Region - **Peel Region - A Grenville and William Davis Courthouse**").
+- **Cost:** court process, no fee.
+- **Route:** not published on this source. In practice the door is Crown/court referral plus CMHA's
+  in-courthouse team (A2.2) — but **do not assert the referral mechanism from this source; it does
+  not state one.**
+- **URLs:** `https://hsjcc.on.ca/resource-library/therapeutic-courts/` — **LOADED-OK** (curl 200,
+  339KB, full text parsed; the ARC entry is an indexed item titled *"Alternative Resolution Court –
+  How Do We Spell SUCCESS? – 2019-11-05"*).
+- **⚠ CURRENCY IS THE WEAK LEG AND I AM LABELLING IT HONESTLY.** The HSJCC source item is dated
+  **2019-11-05 / posted 2019-11-10**. What corroborates current operation is *indirect but strong*:
+  CMHA Peel Dufferin's live page (updated site, © 2026) publishes a **staffed court office in that
+  same courthouse with weekday hours**, describes **Mental Health Diversion at "the Brampton and
+  Orangeville Courthouse"** as a current service, and the **Peel Regional HSJCC's serving co-chair is
+  CMHA Peel Dufferin's Manager of Mental Health and Justice Services** (A2.3). **Disposition:
+  NEEDS-VERIFICATION on the ARC name specifically** — the court's current name/status wants one
+  first-party check (MAG or a call to the CMHA court office, 416-735-2965). The *service* behind it
+  is verified; the *court program's current branding* is not.
+- **Confidence: MEDIUM-HIGH on existence and population, MEDIUM on 2026 currency. New? YES.**
+
+### A2.2 ★ Mental Health and Justice Services (MHJS) — CMHA Peel Dufferin — evidence-complete, and it has a physical office INSIDE the courthouse
+- **What it is, quoted first-party:** *"CMHA Peel Dufferin's Mental Health and Justice Services
+  (MHJS) offers a range of mental health supports to individuals experiencing mental health
+  concerns, who are in conflict with the law and live in the Peel or Dufferin Region."*
+- **Eligibility, quoted first-party:** *"**Anyone 18 years of age or over** who is experiencing
+  mental health concerns, **charged with a criminal offense** and **reside in the Peel or Dufferin
+  Region**."* (The healthline record states *"Ages 16 years and up"* — **the two sources disagree on
+  the age floor, 16 vs 18. Do not state one without the other; this is a PHONE item.**)
+- **Catchment, in its own words:** *"live in the Peel or Dufferin Region"* / Area Served *"Dufferin
+  County and Peel Region"*.
+- **The five streams, quoted:**
+  1. **Court Support Services** — *"General assistance with navigating the mental health and justice
+     system. The MHJS team support the Brampton and Orangeville courthouse to **coordinate forensic
+     assessment orders**. Our court office phone number is: 416-735-2965"*
+  2. **Mental Health Diversion** — *"When determined in court, the Brampton and Orangeville
+     Courthouse can refer individuals to CMHA to address their mental health concerns, as an
+     alternative resolution… **A Crown Attorney referral is required**"* (there is a published
+     *Court Support Referral Form*).
+  3. **Release from Custody** — *"reintegration support into their home communities once released
+     from custody in court, **Maplehurst Correctional Complex, Ontario Correctional Institute or
+     Vanier Centre for Women**"* (published *Release From Custody Referral Form*).
+  4. **Post Court Transitional Support** — *"Intensive community support and access to a housing
+     specialist… **in partnership with Services and Housing in the Province (SHIP)**"*.
+  5. **Family Support** — *"Assistance and help with navigating the mental health and justice system
+     is available for **loved ones** who are clients of MHJS programs."* **← this is a
+     caregiver-facing service, which is directly our user.**
+- **★ THE OPERATIONAL FACT THE ROW MUST CARRY, quoted verbatim:**
+  > *"Court Office: **A Grenville and William Davis Courthouse, 7765 Hurontario Street, Brampton,
+  > Room 321, Monday-Friday 8:30am – 4:30pm.** Phone: 416-735-2965"*
+  **A staffed, room-numbered, weekday-hours mental-health office inside the Peel courthouse.** That
+  is an answer a caregiver can act on in the worst hour of their life. Nothing in the 246-candidate
+  pool comes close to it on this axis.
+- **Ages:** 18+ first-party (16+ per healthline — unresolved, see above). **Youth are covered by a
+  different body — see A2.4.**
+- **Cost, quoted from the healthline record:** *"None"*. Free.
+- **URLs:**
+  - `https://cmhapeeldufferin.ca/programs/mental-health-and-justice/` — **LOADED-OK** (curl 200,
+    91KB, full text parsed) — **this is the LIVE URL.**
+  - `https://cmhapeeldufferin.ca/programs-services/mental-health-and-justice-services/` — **404**
+    (confirmed twice, via `r.jina.ai` and direct) — **and this dead URL is what the healthline
+    record `centralwesthealthline.ca/displayService.aspx?id=152666` publishes as the program's
+    website.** See the correction file.
+  - `https://www.centralwesthealthline.ca/displayService.aspx?id=152666` — **LOADED-OK**, record
+    **updated April 16, 2026**.
+- **Contact as published:** court office **416-735-2965** · main office **905-451-2123** /
+  1-877-451-2123 · **courtsupport@cmhapeel.ca** · 7700 Hurontario St, Unit 314, Brampton L6Y 4M3.
+- **Currency:** healthline record updated **April 16, 2026**; the org's own page carries a **© 2026**
+  footer and current crisis-line numbers.
+- **⚠ SCOPE, stated honestly:** the eligibility prose is *"experiencing mental health concerns"* —
+  **that is NOT the "substantial functional impairment" bar our standing rule sets for serious mental
+  illness.** What puts MHJS in scope anyway is (a) it **coordinates forensic assessment orders** —
+  fitness/NCR work, which is by definition the severe end; (b) it is the community arm of the ARC,
+  whose own description names developmental and intellectual delay; and (c) it **runs the FASD
+  clinic** at A2.5, which is unambiguously a developmental disability. **Recommend SHIP with the
+  hook written as the forensic/diversion function plus FASD, not as generic mental-health support.**
+- **Confidence: HIGH. New? YES** — P134 in the pool is the CMHA **branch** as an organisation; the
+  justice stream, the courthouse office, the five program streams and the FASD clinic are all absent.
+
+### A2.3 ★ Peel Regional HSJCC — the coordinating body, with a published roster ★ NEW
+- **What it is:** the **Peel Regional Human Services and Justice Coordinating Committee**, one of the
+  HSJCC Network's 14 Regional Committees. The Network's own framing: committees exist to coordinate
+  services for people in conflict with the law, with *"Priority consideration… for people with a
+  **serious mental illness, developmental disability, acquired brain injury**, drug and alcohol
+  addiction, and/or **fetal alcohol syndrome**"*. **Every one of those is our population, named by
+  the body itself.**
+- **Catchment:** Peel Region; the page also lists a **Dufferin Local HSJCC** under the same Peel
+  regional grouping.
+- **Co-chairs, published with e-mail addresses:**
+  - **Lisa Mahibir**, *Manager, Mental Health and Justice Services*, **CMHA Peel Dufferin** —
+    Mahabirl@cmhapeel.ca
+  - **Shereen Rampersad**, *Equity, Diversity and Inclusion Manager*, **SHIP** —
+    Shereen.Rampersad@shipshey.ca
+  - **Conlin Delbaere-Sawchuk**, **Métis Nation of Ontario** — ConlinD@metisnation.org
+  ⚠ Note the site publishes the surname two ways ("Mahibir" in the heading, "Mahabirl@" in the
+  e-mail; "Delbaere-Sawchuk" vs "Delbaiere-Sawchuk"). Quote carefully.
+- **★ The roster is an ENUMERATION OF PEEL'S JUSTICE-ADJACENT SERVICE LAYER — 26 organisations, and
+  it is exactly the kind of collected list §1.11 says this sweep keeps dropping.** Verbatim:
+  *Associated Youth Services of Peel · Brampton Youth Court · Canadian Mental Health Association Peel
+  Dufferin · Crown Attorney Office · Dufferin Area Family Health Team · JDCS Law · John Howard
+  Society of Peel-Halton-Dufferin · Keyser Mason Ball LLP · Legal Aid Ontario · Metis Nation of
+  Ontario · Ministry of the Attorney General – Courts · Ministry of the Solicitor General –
+  Probation & Parole · Mississauga Community Legal Services · Ontario Provincial Police · **Our
+  Place Peel** · Peel Children's Aid Society · **Peel Crisis Capacity Network** · Peel Region Police ·
+  **Punjabi Community Health Services** · **Revive** · Services and Housing in the Province (SHIP) ·
+  **Springboard** · The Salvation Army · Victim Services of Peel · YMCA GTA · Zonta Club of
+  Brampton – Caledon*
+  **Cross-check against the pool: "Peel Crisis Capacity Network", "Our Place Peel", "Springboard",
+  "JDCS Law" and "Zonta" have ZERO pool records. `Peel Crisis Capacity Network` is the highest-value
+  unworked name on that list — a named crisis-capacity body for Peel, and the pool's crisis cell is
+  thin (snipeel's Crisis Response node holds only 6 records).**
+- **Cost / route:** it is a coordinating committee, **not a service a family applies to**. Correct
+  disposition is **administrator / routing knowledge**, not a program row — but it is the right body
+  to name when a caregiver asks "who is responsible for making this work in Peel".
+- **URLs:** `https://hsjcc.on.ca/peel-regional-hsjcc/committee-members/` — **LOADED-OK** (WebFetch).
+- **Currency:** named serving co-chairs with working institutional e-mail domains; the Network page
+  states the current structure (39 Local, 14 Regional, 1 Provincial).
+- **Confidence: HIGH. New? YES** — pool grep for "HSJCC": 0 hits.
+
+### A2.4 EveryMind — Court Clinic (youth) — the 12–18 answer ★ NEW
+- **What it is, quoted:** *"Court Clinic service provides **court-ordered assessments for youth
+  charged under Section 34 of the Youth Criminal Justice Act (2003)** whose offence(s) were
+  committed while between the ages of 12 and 18 years. The Court Clinic assessment process may
+  include interviews with the youth and the parents or legal guardian, psychological testing, and
+  the integration of information from other relevant service providers. A report is prepared and
+  submitted to the Judge for consideration. This report summarizes the assessment and offers
+  recommendations for sentencing, treatment, and community reintegration"*.
+- **Who runs it:** **EveryMind Mental Health Services** (Peel's lead child & youth mental-health
+  agency), 85A Aventura Court, Mississauga L5T 2Y6, via **WhereToStart.ca**.
+- **Catchment:** Area Served **Peel Region**.
+- **Eligibility, quoted:** *"A child sent by the judge looking into the case decides if the child
+  comes to the program. **Children age 12-18 years**"*. Application: *"Court-ordered assessments for
+  youth between the age of 12-18"*.
+- **Cost, quoted:** *"None"*.
+- **Route:** **court order only — a family cannot self-refer.** That limitation is itself the useful
+  fact.
+- **URLs:** `https://www.centralwesthealthline.ca/displayService.aspx?id=174137` — **LOADED-OK**,
+  updated **October 1, 2025**. Referral line **905-451-4655** · info@everymind.ca · `wheretostart.ca`.
+- **⚠ SCOPE, honestly:** the record states **NO disability eligibility gate** — the gate is a judge's
+  order. It is in-scope as the **youth-justice assessment route in Peel** (and YCJA s.34 assessments
+  are the mechanism by which a developmental or psychological condition gets before the court), but
+  **the record does not say that, so do not write it as though it did.**
+- **Disposition: NEEDS-VERIFICATION / routing knowledge. Confidence: MEDIUM. New? YES.**
+
+### A2.5 ★ Fetal Alcohol Spectrum Disorder (FASD) Diagnostic Clinic — CMHA Peel Dufferin ★ NEW — and it fills the gap the critic named
+The critic flagged (§2 leads) that *"the FASD axis currently has 3 records and no local family
+organisation"*. **There is a diagnostic clinic, and it is hiding inside the justice stream.**
+- **Quoted, first-party:** *"**Fetal Alcohol Spectrum Disorder (FASD) Diagnostic Clinic** — A FASD
+  Nurse coordinator assists individuals in completing assessments needed to determine a diagnosis of
+  FASD. This includes education for individuals, their loved ones/caregivers and other service
+  providers working alongside the person with FASD."*
+- **Who runs it:** CMHA Peel Dufferin, under Mental Health and Justice Services. **Staffed post: a
+  FASD Nurse Coordinator.**
+- **Catchment:** Peel and Dufferin (the MHJS catchment).
+- **Disability hook:** FASD — a developmental disability; unambiguously in scope. **Caregivers are
+  explicitly served** (*"education for individuals, their loved ones/caregivers"*).
+- **Cost:** free (MHJS is free).
+- **Route:** via MHJS — 416-735-2965 (court office) or 905-451-2123.
+- **⚠ The finding beneath the finding:** **a FASD diagnostic clinic is filed under "justice", not
+  under "developmental services".** A family looking for an FASD assessment would never look at a
+  justice page, and a diagnosis-seeking route that is only discoverable through a criminal-justice
+  program is a first-order findability defect — §3.6's pattern, in its sharpest form yet.
+- **URLs:** `https://cmhapeeldufferin.ca/programs/mental-health-and-justice/` — **LOADED-OK**;
+  corroborated on `centralwesthealthline.ca/displayService.aspx?id=152666` (**updated April 16,
+  2026**), which carries the same clinic text.
+- **Confidence: HIGH on existence and operator; MEDIUM on access route** (does the clinic take
+  non-justice-involved referrals? — **PHONE**). **New? YES.**
+
+### A2.6 Dual Diagnosis Justice Case Managers (DDJCM) — the DSO protocol the critic asked for
+- **What it is, quoted:** *"people with a dual diagnosis – that is, **a developmental disability and
+  mental health and/or behavioural issues** – receive the right community supports"*; and the access
+  rule, quoted: *"**All our services are provided based on a referral from Developmental Services
+  Ontario (DSO)**"*.
+- **The provincial framing** (search-surfaced, from the program's public description): DDJCMs have
+  been placed into Court Support and Court Diversion Services across Ontario since 2006; the target
+  population is *persons 18 years or older involved in the criminal justice system who have a
+  confirmed or suspected dual diagnosis*, and involvement runs *until the conclusion of their
+  criminal proceedings*.
+- **★ THIS IS THE ANSWER TO "IS THERE A DSO PROTOCOL FOR JUSTICE-INVOLVED ADULTS": YES — DSO is the
+  access point, and the DDJCM is the instrument.** For our purposes that is a routing fact of high
+  value: a Peel family whose DD adult son is charged should be told to contact **DSO Central West**,
+  not only a lawyer.
+- **URLs:** `http://www.community-networks.ca/collaboration/dual-diagnosis-justice-case-managers/`
+  — **LOADED-OK** (WebFetch). Host is the **Community Networks of Specialized Care**.
+- **⚠ WHAT I COULD NOT ESTABLISH — stated plainly:** the page says positions are *"housed in Mental
+  Health Agencies and some are with Developmental Services Agencies"* but **does not name the Peel /
+  Central West host agency**, and gives no Peel contact. **Given CMHA Peel Dufferin holds the
+  courthouse office and the MHJS contract, CMHA is the obvious candidate — but that is inference,
+  not evidence, and I am not recording it as a finding.** → **PHONE** (CMHA court office
+  416-735-2965, or DSO Central West): *"who is the Dual Diagnosis Justice Case Manager for Peel?"*
+- **Disposition: NEEDS-VERIFICATION (the route is real and citable; the local agent is not yet
+  named). Confidence: MEDIUM-HIGH on the mechanism, LOW on the Peel agent. New? YES.**
+
+### A2.7 Checked and ruled OUT / routing-only on this axis (recorded so nobody re-hunts them)
+- **John Howard Society of Peel-Halton-Dufferin — Bail Verification and Supervision Program**
+  (`centralwesthealthline.ca/displayService.aspx?id=152912`, **LOADED-OK, updated July 16, 2026**).
+  Real, live, Peel-serving, 44 Peel Centre Dr Suite 400 Brampton, 905-459-0111, Program Manager
+  **Tanya Colangelo** ext 213. **But its eligibility prose has NO disability hook** — quoted:
+  *"Counter-Point Program… Federally sentenced medium to high risk male offenders"* and *"Anger and
+  Emotions Management Program… Adolescent males (13-24yrs) * adult males (25yrs and older) at risk
+  for inappropriate or violent behavior"*. **Fees: "Fees on a sliding scale may apply to some
+  services"** — a paid justice service, worth knowing. **Routing knowledge, not a row.**
+- **JHS "Healthy Partner Relationship program"** (id 174268, LOADED-OK, updated Nov 18 2025) — a
+  10-week DV group; eligibility *"Persons involved in the justice system, persons at risk of becoming
+  involved in the justice system"*. **No disability hook. OUT.** (It is indexed under *Sexual Health
+  Clinics*, which is why it surfaced on axis 3 — a taxonomy artifact, not a sexuality-education
+  program.)
+- **Victim Services of Peel — Bail Court Program** (id 170783, LOADED-OK, **updated June 25, 2026**).
+  Eligibility: *"For residence of Brampton and Mississauga"* — **no disability hook. OUT as a row**,
+  but note it serves victims, and a person with a disability is disproportionately a victim; the same
+  agency's *"Sexual Assault Centre and Anti-Human Trafficking Support Services"* (id 225303) is
+  likewise generic.
+- **African Community Services of Peel — Black Youth Re-engagement and Diversion Program** (id
+  214559) — a real Peel diversion program, no disability hook in its title; **not opened** (search
+  budget). Noted as an unworked lead.
+- **Ontario Correctional Institute, Brampton** (ids 60103 / 223532) — a **provincial correctional
+  facility with a "Treatment Centre" record**, in Brampton. Not a family-facing benefit; recorded
+  because a Peel row on justice should know OCI is the local institution named in CMHA's own
+  release-from-custody text.
