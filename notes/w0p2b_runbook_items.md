@@ -202,3 +202,12 @@
     shape: Kerry's Place has 46 Peel-tagged programmes; the register held 3 until the second
     critic loop). When a source hands you a complete list, the register must account for every
     item — held, dispositioned, or explicitly deferred — or the enumeration was decoration.
+36. **Every bounded absence needs an own-site leg over its named-and-checked list** (measured,
+    Peel, four providers: Kerry's Place 46-vs-3, PBS 5-vs-3, Food Banks Mississauga — whose
+    own site refuted an absence that had named and "checked" it — and Special Olympics; each
+    gap found by the first agent to open the provider's own surface). Index records are not a
+    substitute for provider sites, just as listings are not a substitute for records. Peel's
+    epitaph line: every absence asserted in the area was eventually refuted — five times.
+37. **Register cand_ids must be FROZEN before anything cites them** (measured, Peel: positional
+    ids re-pointed 274→288 mid-critique, so every by-id citation in critic 1's report dangles).
+    Assign ids append-only; a re-sort or insertion renumbers history. Cite by name until frozen.
