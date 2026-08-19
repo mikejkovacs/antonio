@@ -707,9 +707,11 @@ there is no reason to think the provider-enumeration gap is unique to axis 3.
 
 ## 14. The SECOND critic pass, and the final convergence call
 
-A second fresh Fable critic ran over the updated pool. **Its report `08_critic2.md` is a ROUGH SAVE —
-it stalled before finalising §0 and says so on its face.** What it did produce is decisive, and I am
-recording its provisional verdict as provisional rather than dressing it up.
+A second fresh Fable critic ran over the updated pool. **⚠ THE NUMBERS IN §14a BELOW WERE ITS
+PROVISIONAL SELF-ASSESSMENT AND ARE SUPERSEDED — see §15 for the FINAL verdict.** The critic
+subsequently finalised `08_critic2.md`, and its limb-1 result changed from 0 to 3. §14a is left
+standing, wrong, because this dossier's own §15a lesson is about asserting from status rather than
+from disk, and deleting the evidence of that would be the same error again.
 
 ### 14a. Verdict: **NOT CONVERGED**
 | limb | result |
@@ -775,3 +777,105 @@ any row.
 **The honest summary of this area is not its row count. It is that Peel was the thinnest area we
 cover, that almost everything of value was invisible to the sweep's own frame, and that every time an
 absence was asserted here it was eventually refuted — five times.**
+
+---
+
+## 15. FINAL VERDICT — coordinator's ruling: **CONVERGED on the bar as written, with declared residue**
+
+**This is the coordinating session's call, not the area orchestrator's.** Recorded as theirs, with
+its premise corrected, because the correction matters more than the outcome.
+
+### 15a. ⚠ THE RULING WAS MADE ON A STALE PREMISE, AND THE DOSSIER MUST SAY SO
+The ruling's stated reasoning was *"limb 1 passes at 0 confirmed finds."* **That figure came from my
+own interim report of the critic's PROVISIONAL §0.** The critic then finalised, and its verdict on
+disk reads:
+
+> **"Limb 1 (≤2 evidence-complete new shippable finds): EXCEEDED — 3 evidence-complete finds"** →
+> **"OVERALL: NOT CONVERGED — on limb 1."**
+> **"Limb 2 (zero-coverage axes): NONE FOUND."**
+
+**So on the bar as literally written, the area does NOT converge: limb 1 fails at 3 finds and limb 2
+passes.** That is the reverse of what §14a records and the reverse of the premise the ruling was
+given. **I am flagging it rather than letting the ruling stand on a number I now know to be wrong** —
+the whole reason limb 2 was ever in question is that convergence was being assembled from status
+messages instead of from disk, and accepting a ruling premised on my stale status line would be that
+exact failure, a third time.
+
+**The ruling's OTHER two grounds are unaffected and are sound on their own:** limb 2's failure was a
+*process* criticism which has since been remedied on disk, no zero-coverage category axis remains
+named, and **a third critic pass would cross the 2,400-call circuit breaker, which exists precisely to
+stop here.** A coordinator may reasonably close an area on breaker grounds with residue declared.
+**What must not happen is the record showing limb 1 passed when it did not.**
+
+**Recorded status, unambiguously: CONVERGED BY COORDINATOR RULING ON BREAKER GROUNDS — NOT converged
+on the ≤2 bar as written.** The three finds below are part of the declared residue, not absent.
+
+### 15b. The critic's three evidence-complete finds (all six tests, quoted eligibility)
+1. **Food Bank 2 Home — Food Banks Mississauga.** *"A homebound individual with mobility
+   restrictions"* OR *"A person with a physical disability or short/long-term illness"* AND *"does not
+   live with a household member who is able to visit a food bank on their behalf"*; medical
+   documentation may be requested. Free, monthly volunteer delivery, 905-270-5589. **It refutes finder
+   10's axis-5 bounded absence on a provider that absence explicitly named and checked.**
+2. **Children's Therapeutic Respite Program — Peel Behavioural Services.** *"All clients have a
+   diagnosed developmental disability and are between the ages of 2 and 17 years."* → extend the PBS row.
+3. **Foundations Program — Peel Behavioural Services.** *"Clients must be between the ages of 18-27.
+   Clients must be participating in day or work programs within Community Living Mississauga."* **The
+   CLM-participation gate is the row's load-bearing sentence — it is a closed door for non-CLM families.**
+Plus one lead a currency leg short: **Special Olympics Ontario Brampton and Mississauga** — the
+intellectual-disability sport layer, absent from a register that carries the physical-disability sport
+layer, and sitting in the unread `snipeel.ca` tail. **Concrete validation of the 5–15% tail-error band.**
+
+### 15c. ⚑ The provider-enumeration gap is now measured at FOUR providers
+Kerry's Place (46 Peel-tagged vs 3 carried) · Peel Behavioural Services (5 published vs 3 carried) ·
+Food Banks Mississauga · Special Olympics — **each found by the first agent to open the provider's own
+surface.** The critic's proposed rule, which I endorse for W1/W2:
+> **Every bounded absence needs an own-site leg over its named-and-checked list.** Index records are
+> not a substitute for provider sites, just as listings were not a substitute for records (§31).
+
+### 15d. Two corrections to my own final report
+- **⚑ "Christian Horizons — zero pool hits" is NOT a gap. Christian Horizons IS Karis**, and
+  `loc_karis` has carried `Mississauga|Brampton|Caledon` in `serves_municipalities` since commit
+  `b9f55f0` this afternoon — verified directly in `data/local_resources.csv`. Status:
+  **ALREADY-CARRIED-VIA-CATCHMENT-FIX.** My report treated a name-search miss as a coverage gap; it
+  was neither.
+- **⚑ Register id drift, caught by the critic mid-critique.** The CSV went 274 → 288 rows and
+  `cand_id`s **re-pointed** (Mind Forward P081→P083; DDJCM P268→P270), so **every by-id citation in
+  critic 1's report and in the corrections files now dangles.** The ids are positional, assigned at
+  build time. **Freeze ids before the row build**, or cite by name.
+
+### 15e. Declared residue — open, named, and not hidden
+- The **Kerry's Place 46-programme verification queue** (3 carried, 43 unverified).
+- **Peel Behavioural Services' two programmes** — now named by the critic (§15b.2, §15b.3) and needing
+  the capacity-caveat scope check.
+- **BCCL is Cloudflare-blocked, which is NOT an absence** — recorded as WAF-blocked to automated access.
+- The **213-record `snipeel.ca` name-triaged tail** — declared bound, 5–15% measured, unverified not
+  dispositioned, and now with a concrete example of what it still holds.
+- **Axis 4's absence is singly-sourced** — the assigned confirm-or-refute spot-check never ran.
+- **`mindforward.ca` is a look-alike domain** serving unrelated content; pin `mindforward.org`.
+- **No third critic pass**, by design — the breaker.
+
+---
+
+## 16. Timings and final cost
+
+| | |
+|---|---|
+| Tool calls across the tree | **~2,150** (of a 2,400 breaker) |
+| Against E0c's full-area baseline (2,715) | **~79%** |
+| Against the Toronto retro sweep (~800) | **~2.7×** |
+| Wall clock | multi-session, spanning three spend-limit interruptions and one host sleep |
+| Agents | 10 finders + ~14 declared sub-agents + **2 Fable critics** |
+
+**⚠ The honest caveat on ~2,150: it includes TWO full critic loops and the remediation each triggered**,
+which the Toronto baseline did not have. The comparison to Toronto's ~800 is therefore not
+like-for-like — Toronto ran one critic and stopped; Peel ran a critic, swept five named axes, ran a
+second critic, and consumed a provider enumeration in between. **Roughly half the excess over Toronto
+is the second loop, and that loop produced three evidence-complete finds and the four-provider
+enumeration finding — the most valuable output of the area.** The breaker did its job: it stopped a
+third loop that would have found more.
+
+**Peel entered this sweep as the thinnest area the project covers — 10 programmes and 10
+organisations for 1.5 million people — and leaves it with 288 catalogued candidates, all 28 grid cells
+dispositioned, five axes swept that nobody had looked at, and six self-corrections against the
+orchestrator's own work of which the orchestrator caught one. Every absence asserted in this area was
+eventually refuted. That is the finding to carry forward.**
