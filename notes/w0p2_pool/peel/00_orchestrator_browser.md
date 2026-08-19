@@ -1065,3 +1065,80 @@ that **no Deaf-serving organisation is carried at all, anywhere in Layer 1**. Pe
 three real ones, two of them province-wide bodies (Bob Rumball, Silent Voice) that under the
 runbook's reuse rule would be authored **once at the provincial tier and apply everywhere** — so this
 find is worth materially more than one area's coverage.
+
+---
+
+## 15. ★ `respite_provider` — PEEL HAS A LIVE RESPITE REGISTRY. Toronto's absence INVERTS here.
+
+**Read directly at `https://snipeel.ca/record/CDR0095` (200).** This is the single most consequential
+cell reversal in the sweep, because Toronto's `respite_provider` is a **verified absence** — the
+respiteservices.com registry ceased 2025-04-01 when Geneva Centre gave up the host role, its closure
+notice named 17 surviving regional hosts, and **Toronto was not among them**. The obvious inference,
+and the wrong one, is that the same hole exists in Peel.
+
+**Peel Respite Services** — run by **CDRCP (Child Development Resource Connection Peel)**:
+- Record `CDR0095`, **Last Full Update 07 Apr 2025** — i.e. updated *after* the respiteservices.com
+  wind-down, which is the currency evidence that matters here.
+- **75 Watline Ave, Unit 103, Mississauga ON L4Z 3E5** (Hurontario St / Watline Ave). Directory field
+  **"Accessibility: Fully Accessible."**
+- **Office 905-890-9432 · TTY 905-890-8089 · toll-free 1-888-836-5550 ·
+  peelrespiteservices@cdrcp.com · https://infopeel.ca/respite/**
+- **Primary contact: a named "Respite Facilitator" role**, not a general inbox.
+- A staffed registry with a facilitator, a TTY line and a toll-free number is not a leftover page.
+
+**Independently corroborated:** finder 04 reached the same body from the provincial→local direction
+(its extract record 17, "Peel Respite Services (CDRCP)"). **Two modalities, two routes, one answer.**
+
+⚠ **Do not write Peel's respite answer from Toronto's.** Peel has: this registry · **25 records** in
+`snipeel.ca`'s Respite node · and **nine municipally-run overnight beds** (§12a). The correct
+cross-jurisdiction sentence is that the respite *registry* layer survived in Peel and did not in
+Toronto — which is the same asymmetry the Toronto dossier drew for Ontario Renovates, in the opposite
+direction.
+
+**⚠ Note on 75 Watline Ave, Unit 103** — finder 04's correction C5 flags a "possible directory
+conflation" at that address, because **The Indigenous Network** is also listed there. Both records
+are plausible: it is a multi-tenant office building. **Recorded as a caution, not as an error** —
+somebody should confirm rather than "fix" it.
+
+### 15b. Four nodes read, with record IDs, so the enumerator skips the listing step
+**`GHID=89` Respite (25).** Already carried: Brampton Caledon Community Living (`CDR0876`, and
+Caledon Community Living `CAL0427`) · CWSDS (`CDR0372`) · Community Living Mississauga (`CDR0299`) ·
+DSO Peel Office (`CDR0989`) and DSO Central West Dufferin/Peel (`CDR1295`) · ErinoakKids (`CDR0298`).
+**Not carried:** **Peel Respite Services `CDR0095`** · **Brain Injury Association of Peel & Halton
+`MHL0015`** · **Mary Centre, Brampton `CDR0287`** · **Kerry's Place Autism Services `CDR0155`** ·
+**Growing Opportunities for Adult Life Skills — GOALS `CDR1745`** · **Surrey Place TRE-ADD Program
+`CDR1279`** (a Toronto body serving Peel — in scope, say so explicitly) · **Indus Community Services,
+Adult Day Services, Tech Avenue `MHL0059`** (a culturally-specific adult day programme) ·
+**Caledon Community Services — Health, Respite Companionship `CWL0712`** (CCS again, a *third*
+independent citation) · **Recreational Respite `CDR0891`** · **YIG Autism Learning Centre `CDR1772`**
+· Alzheimer Society Peel, Sam McCallion Day Centre (`MHL0006`) and Hospice Mississauga (`MHL0057`) —
+both need the age/scope test. Out by the private-business rule: Amica Erin Mills, Comfort Keepers,
+Homewatch CareGivers, Esmar Nursing, Spectrum Health Care, Sunrise Personnels.
+
+**`GHID=84` Dual Diagnosis (17).** New: **EveryMind, Peel Wraparound `CMH0065`** · **Karis Disability
+Services, Peel Services `CDR1448`** (check — Christian Horizons→Karis may already be carried) ·
+**Kids Pathways Peel `CDR0842`** · **Trillium Health Partners, Peel Behavioural Services `CDR0049`**
+· **Mary Centre — Peel Region Office, Supported Independent Living `CWL1198`** · Imagine
+Consultations `CDR1756` (test for private practice).
+
+**`GHID=95` Crisis (6).** New: **Caledon/Dufferin Victim Services** (Caledon East `CWL0719`,
+Orangeville `CWL0711`) · Distress Centres of Greater Toronto — Brampton 24-hour helplines
+`CWL0262` · Distress Centre Halton, Georgetown `BRA1177` · Housing Client Services `BRA0085`.
+Carried: Peel Crisis Capacity Network `CMH0190`. **⚠ Six records is thin for a crisis category across
+1.5M people — worth asking whether the node is under-tagged rather than the service being absent.**
+
+**`GHID=364` FASD (3).** All three new: **Breaking the Cycle `CDR0106`** · **ErinoakKids — Peel FASD
+Worker Service `CDR1709`** (a named FASD worker attached to the CTC we already carry — a DEPTH edit,
+not a new body) · FASD Ontario `CDR1706` (provincial).
+
+### 15c. Structural: snipeel.ca is an AGGREGATE of several source directories
+The record-ID prefixes are not decorative — they name the source register: **`CDR`** (CDRCP/SNIP's
+own), **`MHL`** (Mississauga Halton healthline), **`CWL`** (Central West healthline), **`CAL`**
+(Caledon), **`BRA`** (Brampton), **`CMH`** (a mental-health register). **So snipeel.ca is already
+doing the cross-index join that a Peel family would otherwise have to do by hand across five sites**
+— which is both why its 406 is worth so much and why its records vary in freshness and depth by
+prefix. An enumerator should record the prefix with each candidate; it is a provenance signal.
+
+Its nav also exposes six curated resources beyond the directory itself, none yet read: **Peel Autism
+Resources · Special Needs Supports · Special Needs Events Calendar · Kids Pathways Peel · Respite
+Services Peel · Ontario Autism Program-MCCSS.**
