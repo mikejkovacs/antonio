@@ -762,3 +762,155 @@ accurate, and the inference joining them was not. The refutation needed a source
 open — a *tax-adjustments* page on a *third* municipality. This is the Toronto dossier's §2c pattern
 running in the orchestrator's own work: **the browser pass is not a privileged position, and an
 orchestrator's finding needs the critic exactly as much as a finder's does.**
+
+---
+
+## 10. ⚠ METHOD FINDING FIRST — peelregion.ca's site search fails SILENTLY toward "lots of results"
+
+**The parameter is `search_api_fulltext`, not `search`** (a Drupal Search API form; recovered by
+reading the form's own `action` and input names off the DOM at
+`https://www.peelregion.ca/search?search=renovates`).
+
+**Query with the wrong parameter and the site returns the ENTIRE corpus — 2,881 records — with a
+"Search 1 - 10 of 2881 results" header and no error.** I ran four unrelated queries (`renovates`,
+`home repair`, `Ontario Renovates`, `accessibility modification`) through `?search=` and every one
+returned **the identical 2,881 results with the identical first three hits** (a PAMA art article, an
+organics pilot, a Coca-Cola watershed grant). That is the tell.
+
+This is the runbook's silent-failure class, in the direction nobody checks: **the Halton Hills case
+failed toward emptiness and looked like an absence; this one fails toward abundance and looks like a
+successful search.** An agent that runs `?search=respite` gets 2,881 hits, reads the first ten, sees
+nothing about respite, and concludes the search worked and the topic is thin. **Any Peel finding in
+this sweep or a previous one that rests on peelregion.ca's site search must be re-run with
+`search_api_fulltext`.** Correct usage returns sane counts: `renovates` → 23, `"home repair"` → 41,
+`respite` → 39, `autism` → **6**, `"special needs"` → 139, `"Adult Day Services"` → 77.
+
+## 11. `home_accessibility_repair` — PEEL RENOVATES IS NOT FINDABLE AS A LIVE PROGRAM (four legs)
+
+We carry `prog_peel_renovates` as a live program row. Finder 03 flagged it and asked for a browser
+check; this is that check. **I am NOT writing this as "the program ended"** — the runbook's rule is
+that after a relaunch a 404 means "moved" until proven otherwise, and peelregion.ca has clearly been
+rebuilt onto Drupal. What is established is stronger than a 404 and weaker than a discontinuation
+notice, and it should be carried as exactly that.
+
+1. **The vanity URL resolves to nothing.** `https://www.peelregion.ca/peelrenovates` → **301** →
+   `http://peelregion.ca/peelrenovates` → **404**. Wayback CDX (`curl` against the CDX API) shows the
+   `/peelrenovates` path has been a **301 vanity redirect since at least 2016-05-12**, with captures
+   in 2016, 2024-05-14 and **2025-08-20 all returning 301** — so the vanity URL never held content
+   and its *target* is what has gone. There is no 200 in the record to date the loss from.
+2. **Absent from a complete site enumeration.** Finder 03: zero matches in a **3,349-URL sitemap** and
+   no entry in the A–Z index.
+3. **`"Ontario Renovates"` returns ZERO results across the whole Region of Peel site** — run through
+   the CORRECT `search_api_fulltext` parameter established in §10, on a search that demonstrably
+   works (`renovates` → 23, `"home repair"` → 41, and none of those 23 or 41 is a homeowner
+   renovation-assistance program).
+4. **The Region's own current housing index enumerates every housing route and contains no repair,
+   renovation or accessibility-modification program.** `https://www.peelregion.ca/housing-social-support/help-housing`
+   — LOADED-OK, all accordions expanded — lists: homeless drop-in and shelters, Street Helpline
+   1-877-848-8481, 211, the Peel community services directory, housing subsidy, "help with utility or
+   rent", affordable housing options, GTA affordable-housing lists, community housing **outside**
+   Peel (Chatham-Kent, London, Niagara, Stratford, Sudbury, Windsor), co-op housing and a list of
+   commercial rental sites. **A service manager that still ran Ontario Renovates would name it here.**
+   This is the same leg that carried the Toronto Renovates absence.
+
+**Disposition: the row must not assert a live application route and must not point at
+`peelregion.ca/peelrenovates`. → PHONE** (905-793-9200 / 905-791-7800; ledger line already added).
+**⚠ And the cross-jurisdiction asymmetry the Toronto dossier flagged now has a third data point:**
+Halton and Hamilton still run Ontario Renovates; Toronto's ended; **Peel's cannot be found.** "Your
+region has a renovation grant" is wrong in Toronto and unsafe in Peel.
+
+## 12. THE REGION'S OWN CARE-SERVICES LAYER — three programs, published prices, and NOT seniors-only
+
+Found by driving §10's working search. **All three are attached to Peel's Long Term Care division,
+which is why every disability-shaped and benefits-shaped crawl in this sweep missed them, and why
+they read as seniors programs. Their published eligibility says otherwise — each names disability
+explicitly and none has an upper age limit.** This is the `/seniors-services/` URL-path trap from the
+Toronto sweep, reproduced at the level of an entire service division.
+
+### 12a. Respite care (overnight) — Region of Peel — SHIP · settles `respite_provider`
+**URL LOADED-OK (browser):** `https://www.peelregion.ca/services/respite-care`
+- **Eligibility, quoted:** "Respite care is appropriate for **adults who are frail, living with
+  dementia, a disability, chronic illness, or other conditions. They are required to be 18 years or
+  older and have a valid Ontario health card.**" **18+, no upper bound, disability named.**
+- **What, quoted:** "Funded in part by the Government of Ontario, respite care **overnight stays**
+  give caregivers in the community a scheduled break… Respite care provides clients with a place to
+  stay for a short period of time." Amenities as published: "Private bedroom with a private
+  bathroom · 3 nutritious meals and snacks · Assistance with personal care and activities of daily
+  living, including dressing, bathing, and washroom assistance · **Medication assistance provided by
+  trained staff** · Access to recreational activities and services · **The reassurance of a
+  Registered Nurse on-site.**"
+- **Locations and capacity — small, and the number matters:** **8 beds** at the Seniors Health and
+  Wellness Village at **Peel Manor, Brampton** ("minimum 7-day stay, with a maximum stay of
+  2 weeks"); **1 bed** at the **Vera M. Davis Centre, Caledon** ("minimum 13-night stay per
+  booking"), and that one bed is **"reserved for clients who attend our in-person Adult Day Services
+  program"**. **Nine beds for a region of 1.5 million.**
+- **⚠ First-stay rule, quoted:** "For new clients, the first respite stay at the Seniors Health and
+  Wellness Village at Peel Manor is **limited to 2 nights**. This helps our team learn about the
+  client's individual needs." So the 7-day minimum does not apply to the first booking — a family
+  reading only the minimum would wrongly think a trial stay is impossible.
+- **Fees, quoted:** "**a daily fee of $82.04** for short-term respite. **A subsidized fee based on
+  income may be available** for those who qualify. Fees are reviewed and updated annually."
+- **Apply, quoted:** "Contact the **Integrated Care Coordinator at 905-791-6905 ext. 7663** or by
+  email. We accept bookings on short notice (10 days or less), but recommend booking as far in
+  advance as possible, **preferably 6 to 8 weeks**."
+- **Framing the Region itself supplies, worth carrying verbatim because it answers the objection
+  families actually raise:** "Respite care is **not only for crisis situations** … It is designed to
+  **prevent crisis, not respond to one**."
+- **⚠ Grid consequence:** Toronto's `respite_provider` cell was a **verified absence** (no successor
+  host after respiteservices.com closed). **Peel's is a PRESENT, municipally-operated, priced,
+  bookable service.** Do not carry Toronto's answer into Peel.
+
+### 12b. Adult Day Services — Region of Peel — SHIP
+**URL LOADED-OK (browser):** `https://www.peelregion.ca/services/adult-day-services`
+- **Eligibility, quoted:** "Adult Day Services is for **adults who are frail, living with dementia,
+  have a disability, chronic illness, or other condition.**" Requires "A valid Ontario Health Card."
+  **No age floor or ceiling published.**
+- **What, quoted:** "offered at **all 5 Peel Long Term Care centres**… It provides residents with a
+  place to go during the day to engage in activities and social interaction. This service allows
+  families and caregivers to: **Take a break. Attend to their daily errands and their own physical
+  and emotional needs. Keep working. Access caregiver support. Connect with other service providers.**"
+- **Programs included, quoted:** "Personal care services · **Thrive program for clients living with
+  dementia** · Physiotherapy · Foot care · Hair salon and barber services · Bathing · **Dental and
+  eye care**." A day program that includes dental and eye care is a benefit route in its own right.
+- **Fees, quoted:** "**$27.35 per day.** You may be able to apply for a subsidy to help with the
+  cost. Fees are reviewed annually."
+- **⚠ Apply — and this corrects our inventory (see 12d), quoted:** "**Call your local Ontario Health
+  atHome** to complete the application process. **Mississauga Halton** — Call 310-2222 or
+  **1-877-336-9090**. **Central West** — Call 310-2222 or **1-888-733-1177**."
+- **Named coordinators with direct numbers, published:** Bhawan Sandhu **437-224-8759** (Peel Manor,
+  Brampton) · Mabel Oppong-Agyei **437-236-5843** (Tall Pines, Brampton and Davis Centre, Bolton) ·
+  Kelsey Schiller **437-224-8932** (Sheridan Villa and Malton Village, Mississauga) · Micaela
+  Mennaman **905-791-7800 ext. 1125** (**virtual** recreation programs only).
+  A **Virtual Adult Day Services** stream exists as a separate related service — not separately read.
+
+### 12c. Bathing assistance program — Region of Peel — SHIP
+**URL LOADED-OK (browser):** `https://www.peelregion.ca/services/bathing-assistance-program`
+- **What, quoted:** "Offers help to people that need assistance to bathe or who **cannot safely use
+  their bathroom at home**." Located at **Sheridan Villa, 2460 Truscott Dr., Mississauga**.
+- **Eligibility, quoted:** "**Adults who are having trouble with at-home facilities are eligible.**
+  This could include seniors, **people with disabilities** or individuals recovering from an illness,
+  accident, or surgical procedure."
+- **Fee, quoted:** "**$10.56 for a one-hour appointment.** You may be able to apply for a subsidy."
+- **Also provided, quoted:** "Hair washing · Basic nail care for hands and feet · Shaving ·
+  **Changing the dressings on minor wounds** · Monitoring weight · Referral to community resources."
+- **Book:** Kelsey Schiller **437-224-8932**; "Appointments need to be made at least 24-hours in
+  advance."
+- **⚠ The gap the page names itself, quoted:** "You will need to **arrange your own transportation**
+  to Sheridan Villa." For the population this serves, that is the binding constraint, and it is the
+  sentence that should travel with the row (route: TransHelp, or the Taxi Voucher Program in §8b).
+- **Why it matters disproportionately:** this is the one concrete answer in Peel to a caregiver who
+  physically cannot bathe the person they care for — the Region's own framing: "The program also
+  supports caregivers who **can't help their loved ones to bathe at home because of their own
+  physical or health limitations**, their loved ones physical limitations, or **inadequate bathroom
+  facilities**." At $10.56 it is also the cheapest thing in this entire dossier. Partial cover for
+  `homemaking_support`, though it is not homemaking — flag, don't conflate.
+
+### 12d. ⚑ CORRECTION — Peel spans TWO Ontario Health atHome regions, not one
+Our inventory records **"OH atHome: Mississauga Halton"** for Peel, full stop. **The Region's own
+application instructions name both Mississauga Halton (1-877-336-9090) AND Central West
+(1-888-733-1177)**, which matches the DSO/Passport geography (Peel is **DSO Central West**) rather
+than contradicting it. Independently flagged by finder 04 (its C7: "Peel's `oh_athome_branch`
+inventory entry is incomplete as written"), reached from a different source. **Two finders, two
+sources, same defect — this one is safe to act on.** The practical consequence is that a Peel family
+told to call "Mississauga Halton" may be calling the wrong branch for their address, and 310-2222
+reaches either.
