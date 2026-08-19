@@ -830,3 +830,58 @@ trap is sitting in this regulation twice, in the two North York garderies — bo
 for "York" would report as York Region francophone childcare designations. **06's proposed rule holds and
 should be adopted: for York Region work, an `M` postal code disqualifies the address.** York Region is
 `L`; Toronto is `M`.
+
+---
+
+## B14. Southlake Health — the site is ALIVE (06's "unreachable" was a fetch block), and it carries an Indigenous Patient Navigator
+
+Finder 06 could not reach Southlake's community resource guide by three methods and — correctly, per the
+relaunch rule — recorded it as **URL MOVED, not ended**. In the browser the site loads fine. **It has
+been rebranded "Southlake Health" and its information architecture is new**, which is why stored paths
+fail. `https://southlake.ca/` — **LOADED-OK**.
+
+⚠ **Method note, third instance today:** on this site `document.body.textContent` returns navigation
+chrome only and buries the article. The content came from the browser's `get_page_text`, which targets
+the article container. **On JS sites, try both extraction routes before concluding a page is empty** —
+§B11 needed `body.textContent` because `main` was wrong, and here the opposite was true.
+
+### Indigenous Patient Navigator (IPN) — Southlake Health
+- **URL:** `https://southlake.ca/about-southlake/office-of-patient-experience/indigenous-patient-navigator-services/` — **LOADED-OK**
+- **What it is, quoted:** *"The Indigenous Patient Navigator (IPN) offers support to Indigenous patients,
+  families, and caregivers throughout their health journey. IPN services are available to those who
+  identify as First Nations, Inuit, or Métis to bridge the gap between Indigenous communities and
+  healthcare providers. IPN services also include cultural supports for individuals who want a
+  traditional healing journey."*
+- **Catchment, in the hospital's own words, and it ties directly to §B9:** *"We would also like to
+  acknowledge the Chippewa's of Georgina Island First Nation as **our closest First Nation community**."*
+  Southlake is the Newmarket hospital serving northern York.
+- **What the navigator actually does, quoted in full** — several of these are the caregiver-facing acts
+  our product exists to surface: *"Advocate for Indigenous patients and their family members · Coordinate
+  community resources and healing supports · Provide counselling · Accommodate requests for spiritual
+  ceremonies and traditional medicines (such as smudging, cedar baths and more) · Assist with care and
+  discharge planning · Advocate for respectful end-of-life care · Help explain what to expect during a
+  patient's healthcare journey · Act as a resource for a patient's care team and advise staff on
+  Indigenous cultural safety."*
+- **Route, quoted:** *"As part of Southlake Health's registration process, all patients are asked if they
+  would like to self-identify as Indigenous… Once a patient self-identifies, they have the option to be
+  connected with the IPN."* … *"Patients can also ask a member of their healthcare team to connect them
+  with the IPN."* Self-identification *"is added to their electronic health record"* and *"they can
+  change their answer at any time."*
+- **⚠ Disability hook: NO-ELIGIBILITY-PROSE.** The gate is Indigenous identity plus being a Southlake
+  patient — **disability is nowhere in the eligibility**. It is a navigation and advocacy service that a
+  disabled Indigenous person in York would benefit from, which is not the same thing as a disability
+  service. **Disposition: NEEDS-VERIFICATION**, and the honest framing for a row is "how an Indigenous
+  family gets navigation support at the hospital", not "a disability service".
+- **Contact:** no direct phone published on the page — access is by self-identification at registration or
+  through the care team. → phone ledger if a direct line is wanted.
+- **Currency evidence:** live page on the current "Southlake Health" brand; the page also advertises
+  *"Smudging at Southlake Health"* and *"Local Indigenous items now available in the gift shop"*.
+
+**Handed on rather than finished:** Southlake's other high-yield surfaces remain unswept by me —
+`/patient-care-program/mental-health/`, `/about-southlake/accessibility/`, and the resource guide 06 was
+chasing. In Toronto a single hospital family-resource guide produced three shippable benefit rows and was
+named the highest-yield remaining surface, so **this is the strongest known remaining lead in York** and
+should be stated as such in the dossier rather than quietly dropped.
+
+⚠ **Not added to `york_pool.csv` by me:** the pool consolidator is appending from Y025 right now and
+concurrent writes would collide. These records fold in after it finishes.
