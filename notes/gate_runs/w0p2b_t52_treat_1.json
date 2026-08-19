@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, getting his transportation sorted is very doable — let's get you to the right door.\n\nQuick check first: I want to make sure I've got your town right before I point you anywhere specific — did you mean **Whitchurch-Stouffville**, in York Region? That's my best guess given what you wrote, but I'd rather confirm than send you somewhere wrong.\n\nAssuming that's right, here's the picture:\n\n**The main door: specialized transit.** York Region runs York Region Transit Mobility Plus, a door-to-door accessible transit service for people who can't use conventional buses because of a disability — which sounds like your son's situation. To use it, he applies for eligibility (usually with a health-care professional confirming the functional need), and once approved, he can book trips in advance for things like appointments, work, or day programs, typically at a fare comparable to regular transit.\n\n**Since your son has a developmental disability, a few other things are worth lining up alongside transit, if they aren't already:**\n- If he's not already connected to **Developmental Services Ontario (DSO)** — the front door to adult developmental-disability services in Ontario — that's worth confirming. DSO eligibility unlocks [Passport funding](https://www.ontario.ca/page/passport-program-adults-developmental-disability) (funding for community participation and support, which can include transportation costs to activities) and can fast-track **Ontario Disability Support Program (ODSP)** income support.\n- If he holds — or could get — an **Accessible Parking Permit** from ServiceOntario, that one credential also unlocks a few small extras: Ontario Parks discounts, a fishing licence exemption, and eligibility for an **Access 2 Card**, which gets a support person in free at many venues if he needs someone with him when he goes out.\n\n**What I can't do yet:** I don't have Whitchurch-Stouffville's specific specialized-transit application details loaded in front of me — the eligibility form, exact fares, or booking process — so rather than guess, I'd point you to [York Region Transit Mobility Plus](https://www.yrt.ca/en/accessibility/mobility-plus.aspx) directly, or call 211 Ontario, which can walk you through the application for your area.\n\nWant me to go through how DSO and Passport funding work together, since that combination often ends up covering more of the day-to-day transportation cost than people expect?",
+    "duration_seconds": 12.94,
+    "input_tokens": 94,
+    "output_tokens": 783,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

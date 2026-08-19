@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, getting around safely comes down to two things: setting up specialized transit, and locking in the disability status that unlocks discounts everywhere else. Let's get both moving.\n\nQuick check first: I want to make sure I've got your town right — did you mean **Whitchurch-Stouffville**, in York Region? I'll answer assuming that's it, but flag me if not.\n\n**First thing to do: get him an Accessible Parking Permit (if he doesn't have one) and look into York Region's specialized transit.**\n\nYork Region Transit runs **Mobility Plus**, a door-to-door specialized transit service for people who can't use regular conventional buses — this is the direct answer to \"how does he get around.\" Since I don't have York Region's specific application steps loaded in detail right now, the fastest path is to call **York Region Transit** directly or start through [211 Ontario](https://211ontario.ca/) to get the current application form and eligibility process. Typically these programs require a health-professional to confirm the functional need (can't navigate stairs, can't wait outdoors, can't understand or follow a fixed route safely, etc.) — worth asking about at that first call.\n\n**Second: one credential unlocks several other benefits at once.**\n\nIf your son doesn't already have a provincial [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit), it's worth getting — a regulated health practitioner certifies the application, there's no fee, and a permanent permit lasts 5 years with automatic renewal by mail. That same permit (or a CNIB card) then opens several doors with no extra paperwork:\n\n- **50% off Ontario Parks** day-use and camping fees\n- **Fishing without a licence** in Ontario\n- The **Access 2 Card** (Easter Seals) — a support person gets free or discounted admission at 800+ movie theatres and attractions across Canada, while your son pays his own way in\n- A **free support-person designation on GO Transit** — useful if you ever travel together by GO\n\nNone of these affect ODSP or any other income-tested benefit — they're discounts, not income or assets, so nothing to report.\n\n**Is he on ODSP?** If so, that status may also make him eligible for things like a specialized-transit fare discount depending on how York Region structures its program — worth mentioning when you call.\n\n**One thing worth asking about while you're at it:** does your son have a Developmental Services Ontario (DSO) eligibility letter on file? At 30, if he hasn't gone through DSO, that's the gateway to Passport funding (up to $44,275/year, need-weighted) and other adult supports — and it's worth having regardless of the transit question, since it can also fund transportation costs directly. Happy to walk through that if it's not already in place.",
+    "duration_seconds": 15.64,
+    "input_tokens": 94,
+    "output_tokens": 911,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

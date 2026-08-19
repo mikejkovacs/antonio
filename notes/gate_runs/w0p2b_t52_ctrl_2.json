@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Whitchurch-Stouffville is part of York Region — I'll go with that. Let's get your son moving.\n\nThe first thing to nail down: does he already have an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) or another disability credential on file? That affects what's fastest to set up. But regardless, here's the landscape for getting around without driving.\n\n## The main option: specialized transit\n\nYork Region Transit runs **Mobility Plus** — door-to-door specialized transit for people who can't use regular conventional buses because of a disability. This is almost certainly your son's main path. To use it, he applies for eligibility (a functional assessment, similar to other specialized transit programs across Ontario, confirms he needs it rather than conventional transit), and once approved he can book trips in advance, much like a shared accessible taxi service.\n\nI don't have York Region's specific Mobility Plus application link verified in what's in front of me right now, so rather than guess at a URL, the reliable way in is to call York Region directly or start at [211 Ontario](https://211ontario.ca/) — they'll route you to the exact intake number and application for Mobility Plus in York Region.\n\n## While that's being set up\n\nA few things worth knowing about, since he can't use regular buses:\n\n- **[Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)** — if he doesn't have one yet, it's free, a doctor or other regulated health professional certifies the application, and it's valid for 5 years with automatic renewal. Useful any time someone drives him.\n- **Support-person travel** — under Ontario's accessibility law, every transit system in the province (including York Region Transit) must let one support person ride free with him if he needs one to travel. Worth asking about when you set up his transit registration.\n- **[Access 2 Card](https://access2card.ca/eligibility/)** — a separate national card (not transit-specific) that gets a support person free or discounted admission at movie theatres and attractions. Doesn't help with getting around, but pairs well once you're already gathering disability documentation for Mobility Plus.\n\n## What decides most of this\n\nWhether he qualifies for Mobility Plus and gets the fastest path through comes down to whether he already has documentation of his disability on file somewhere — a doctor's note, a psychological/functional assessment, or something similar. If you have that in hand, the application moves faster. If not, that's the first thing to gather.\n\nIs he on the Ontario Disability Support Program (ODSP) or does he have a Developmental Services Ontario (DSO) eligibility letter? Either of those would likely satisfy Mobility Plus's disability-proof requirement directly, which would save you a separate assessment.",
+    "duration_seconds": 15.34,
+    "input_tokens": 94,
+    "output_tokens": 896,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

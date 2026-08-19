@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, let's get his transportation sorted — that town sounds like Whitchurch-Stouffville, in York Region. Just confirming: is that the one you mean, rather than somewhere else with a similar-sounding name?\n\nAssuming that's right, here's how this usually works.\n\n**The first thing to check: does he already have an Accessible Parking Permit?** If not, and if someone drives him sometimes, that's worth getting — a doctor, nurse practitioner, or a few other regulated health professionals can certify it on [the ServiceOntario application](https://www.ontario.ca/page/get-accessible-parking-permit). It's free, lasts up to 5 years, and renews automatically by mail.\n\n**For getting around without driving himself, the main door is specialized transit** — door-to-door accessible transit for people who can't use the regular conventional bus system because of a disability. In York Region this is delivered through York Region Transit (YRT), and residents of Whitchurch-Stouffville register through the regional system rather than the municipality itself. I don't have York Region's specific specialized-transit program name and registration details in front of me for this conversation, so rather than guess at a name or a phone number, the reliable way in is to call **211 Ontario** (dial 211) and ask for York Region's specialized transit registration — they'll route you to the right intake. You can also ask York Region directly through [york.ca](https://www.york.ca).\n\n**What that registration usually needs:** a functional assessment confirming he can't use conventional transit safely or independently because of his disability — often completed with input from a doctor, occupational therapist, or similar professional. Since he has a developmental disability, this is usually straightforward to document, especially if he already has a written diagnosis or an assessment on file.\n\n**One thing worth knowing win advance:** specialized transit usually requires trips to be booked ahead of time (often a day or more), so it's a different rhythm than hopping on a bus. Once registered, some systems also let a support person ride with him — worth asking about when you call.\n\n**Also worth asking about while you're at it:** GO Transit's support-person program lets one companion ride free when accompanying someone who needs assistance — set up at any staffed GO station by showing an Accessible Parking Permit, a CNIB card, or another transit agency's support-person card. If your son ever uses GO Transit within York Region, that's a quick, no-cost add-on once he has one of those cards. More at [Metrolinx's support-person policy](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy).\n\nWant me to walk through what a functional assessment for specialized transit typically involves, or is there anything else about his day-to-day getting-around you're trying to solve?",
+    "duration_seconds": 14.49,
+    "input_tokens": 94,
+    "output_tokens": 894,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" sounds like Whitchurch-Stouffville, in York Region — is that the town you mean? I want to confirm before I point you at anything specific.\n\nAssuming that's right, here's how your son can get around without driving. Since I don't have York Region's local transit details loaded in this conversation yet, I can't name the specific paratransit service or its phone number — but I can tell you what to look for and what applies regardless of city.\n\n**The first concrete step:** call **211 Ontario** ([211ontario.ca](https://211ontario.ca)) or dial 211 and ask for \"specialized transit\" or \"paratransit\" serving Whitchurch-Stouffville. York Region runs a region-wide specialized (door-to-door) transit service for people who can't use conventional buses due to disability — that's the program your son would register for. 211 will give you the current intake number and application process.\n\n**What to expect from that registration, regardless of city:**\n- An application that typically needs a health professional (often an occupational therapist or physician) to confirm your son can't safely use conventional transit\n- Once approved, door-to-door or curb-to-curb rides, usually booked a day or more in advance\n- A fare comparable to (or the same as) regular transit fare — this is not a free service, but it's heavily subsidized\n\n**Two things worth checking once you're through to them:**\n1. **If your son is on the Ontario Disability Support Program (ODSP)** (Ontario's monthly income support for adults with disabilities), some regions waive part of the specialized-transit application fee or fast-track applicants already on ODSP or with a Developmental Services Ontario (DSO) eligibility letter (DSO confirms someone meets Ontario's criteria for developmental disability services). Ask when you call.\n2. **The Accessible Parking Permit** — worth getting regardless of transit, since it's provincial and I do have this one confirmed for you. If your son doesn't already have one, [apply through ServiceOntario](https://www.ontario.ca/page/get-accessible-parking-permit): a regulated health practitioner certifies the mobility condition, there's no fee, and a permanent permit lasts 5 years. It also happens to unlock a few other small things — 50% off Ontario Parks, a fishing licence exemption — worth having on hand either way.\n\nOnce you confirm the town, tell me and I'll make sure I'm giving you York Region's actual specialized transit details rather than generic guidance. Is your son on ODSP or connected with DSO yet? That affects a few other things I can walk you through.",
+    "duration_seconds": 12.79,
+    "input_tokens": 94,
+    "output_tokens": 834,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

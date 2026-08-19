@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, getting around safely usually comes down to a mix of specialized transit and some credentials worth having on hand — let's get you set up.\n\nFirst, let me check the town name — that came through as \"Wichurch Stoufville,\" and I want to make sure I point you to the right place. Did you mean **Whitchurch-Stouffville**, in York Region? I'll answer based on that, but flag it in case I've got it wrong.\n\nAssuming that's right, here's what applies to your son:\n\n**Provincial credential — worth getting first, regardless of transit specifics**\nAn [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) is free, requires a regulated health practitioner to certify the condition on the form, and lasts 5 years with automatic renewal. It's useful any time you or someone else drives him somewhere, and it's also the credential that unlocks a few adjacent things — a Metrolinx GO Transit support-person designation (a companion rides free with him on GO), a 50% discount at Ontario Parks, and an exemption from needing a fishing licence. Worth having even if driving isn't his main way of getting around.\n\n**Specialized transit in York Region**\nYork Region runs door-to-door accessible transit for people who can't use conventional buses because of a disability — this is the service you'd register him for directly. I don't have York Region's specific program name and registration details loaded in front of me right now, so I don't want to guess at the exact process. The reliable way to reach it: call **211 Ontario** (dial 211) and ask for York Region's specialized transit registration, or check York Region Transit's accessibility page directly. Registration typically involves an application with a health-professional section confirming the functional need — similar in spirit to how Accessible Parking Permits work, but it's a separate registration.\n\n**A support person riding with him**\nOntario law (under the AODA) requires every transit provider in the province — conventional and specialized — to let one support person travel free when someone needs help getting around. How each system administers this varies: some issue a card you apply for, others just take your word at the point of boarding. York Region's own YRT system has its own version of this; ask about it when you call about specialized transit registration.\n\nWant me to walk through how the Accessible Parking Permit application works, or help you think through what to say when you call 211?",
+    "duration_seconds": 13.08,
+    "input_tokens": 94,
+    "output_tokens": 759,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

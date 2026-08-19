@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, getting transportation sorted is very doable — let's get into it. Quick check first: I want to make sure I've got your town right before pointing you at anything specific — did you mean **Whitchurch-Stouffville**, in York Region? That name gets mangled a lot in speech-to-text, so I don't want to guess wrong and send you to the wrong municipality's service.\n\nAssuming that's it, here's the picture for York Region:\n\n**The main option: York Region Transit Mobility Plus.** This is specialized, door-to-door transit for people who can't use conventional buses because of a disability — exactly your son's situation. It typically requires an application with a functional assessment confirming he can't use conventional transit independently. I don't have York Region's specific application details in front of me right now, so I'd point you to **211 Ontario** ([211ontario.ca](https://211ontario.ca)) or York Region's own accessibility/transit office to get the exact application process and current fares — I don't want to hand you a specific phone number or form I haven't verified.\n\n**A few things worth layering on top, once transit is sorted:**\n\n- **Accessible Parking Permit** — if you or another family member drives him places, this Ontario-wide permit (from ServiceOntario, no fee, valid 5 years) gets him access to accessible parking. A regulated health professional signs off on the functional need. [Get an Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)\n- **Access 2 Card** — if he needs a support person to go out to movies, attractions, or events, this card (from Easter Seals Canada) gets that support person in free or discounted at 800+ participating venues across Canada. Not income-tested, doesn't affect any benefit he's on. [Learn about the Access 2 Card](https://access2card.ca/)\n- **GO Transit Support Person designation** — if he ever takes GO Transit, one support person rides free once you show an Access 2 card or similar credential at a staffed GO station.\n\n**One thing I'd ask, since it shapes a lot of this:** does your son have a Developmental Services Ontario (DSO) eligibility letter, or is he on the Ontario Disability Support Program (ODSP)? Either status often unlocks other local supports (fare subsidies, recreation programs) without a separate application, so it's worth knowing before we go further.\n\nOnce you confirm the town, I can be much more specific about the exact Mobility Plus application and fare structure — want me to hold that thought until you've confirmed?",
+    "duration_seconds": 13.06,
+    "input_tokens": 94,
+    "output_tokens": 836,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

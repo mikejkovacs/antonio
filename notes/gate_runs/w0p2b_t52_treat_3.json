@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" sounds like Whitchurch-Stouffville in York Region — can you confirm that's the town you mean? I want to make sure I point you to the right local transit options rather than guessing.\n\nIn the meantime, here's how this generally works for your son.\n\n**The starting point: an Accessible Parking Permit isn't transportation, but it's often the first credential worth having.** More useful for someone who can't use regular buses is specialized transit — door-to-door service for people whose disability prevents them from using the regular conventional bus or train system. In York Region, this is delivered through **YRT/Viva Mobility Plus**, the region's specialized transit service. To use it, your son applies for eligibility (usually involving a functional assessment confirming he can't use conventional transit), and once approved, he can book door-to-door trips.\n\n**While we confirm the town, here's what's true no matter where in Ontario you are:**\n\n1. **Specialized transit (paratransit)** is run by the municipality or region — it's the main door-to-door option for someone who can't use conventional buses. You apply for eligibility first; approval isn't automatic.\n2. **A support person can often ride free.** Under Ontario's accessibility law (AODA), every transit system in the province must let one support person travel free with a person who needs one — your son pays his own fare, the support person doesn't. Some systems (like [GO Transit](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy)) set this up by adding a sticker to a PRESTO card once you show an existing disability credential — an [Access 2 Card](https://access2card.ca/eligibility/) or a CNIB card work for this.\n3. **The Access 2 Card** is worth getting regardless of which transit system serves him — it's a national card (not tied to any one municipality) that gets a support person free or discounted admission at participating attractions, and it can also unlock the GO Transit support-person setup with no extra paperwork.\n\nOnce you confirm the town, I can tell you exactly how to apply for specialized transit there, what the eligibility assessment looks like, and whether a support-person policy is handled by a card or automatically by the driver.\n\nOne more thing worth knowing regardless of transit: if your son is on the Ontario Disability Support Program (ODSP) — Ontario's monthly income support for adults with disabilities — or has a Developmental Services Ontario (DSO) eligibility letter (the front door to adult developmental-disability services), those often make him automatically eligible for transit fare discounts too. Is he connected to either of those yet? If not, and if this is the first time you're navigating adult disability supports for him, I'm happy to lay out the fuller picture — DSO, ODSP, and Passport funding are usually the three biggest pieces for a 30-year-old in his situation.",
+    "duration_seconds": 14.01,
+    "input_tokens": 94,
+    "output_tokens": 916,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]

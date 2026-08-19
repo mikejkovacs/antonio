@@ -1,0 +1,22 @@
+[
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With a 30-year-old son who can't use regular buses, getting his transportation sorted matters a lot — let's get you to the right options. Quick check first: I want to make sure I've got your town right before I point you anywhere specific — did you mean **Whitchurch-Stouffville**, in York Region? That's the closest match to what you wrote, and I want to confirm rather than guess.\n\nAssuming that's right, here's what typically applies to an adult with a developmental disability who can't use conventional transit in York Region:\n\n**Specialized transit (door-to-door).** York Region runs a specialized transit service for residents who can't use regular buses because of a disability — this is the accessible, pre-booked, door-to-door service your son would register for. Since I want to confirm your town before naming exact contact details, the fastest path is to call **211 Ontario** (dial 211) and ask for York Region's specialized transit registration — they'll route you to the right intake line immediately. You can also check [211 Ontario](https://www.211ontario.ca/) online.\n\n**What the application usually needs:** a functional eligibility form, completed partly by your son (or you, if you have authority to act for him) and partly by a health care professional, describing why conventional transit isn't safe or accessible for him. This is separate from any provincial disability program — it's assessed on its own.\n\n**Two other pieces worth having in place, since he's an adult:**\n\n1. **Accessible Parking Permit** — if he ever travels by private vehicle (yours or a family member's), a permanent Accessible Parking Permit is free, lasts 5 years, and renews automatically. A regulated health professional certifies the application; there's no cost. [Get an Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit)\n\n2. **Developmental Services Ontario (DSO)** — if your son hasn't already been assessed through DSO (the provincial gateway for adult developmental-disability services), that's worth doing regardless of the transit question, since it also opens up Passport funding (which can cover transportation to community activities) and other adult supports. If he's already DSO-confirmed, tell me and I can point you to what that unlocks specifically.\n\nOne more thing I can't confirm without your city: some regions run their specialized transit at the regional level (all of York Region, one system) while others split it by city — so once you confirm Whitchurch-Stouffville, I can tell you exactly who administers it and how to register.\n\nWant me to walk through the Passport funding piece, or focus first on getting the transit registration moving?",
+    "duration_seconds": 13.62,
+    "input_tokens": 94,
+    "output_tokens": 825,
+    "cache_read_input_tokens": 232396,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "09199a11c2a823b7"
+  }
+]
