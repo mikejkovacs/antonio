@@ -1349,3 +1349,60 @@ All four categories Toronto measured at **zero** have explicit, named coverage i
 francophone one is the one that repaid the assignment most, and not in the way expected: its value
 was not the francophone rows, it was that walking into a directory nobody would have opened revealed
 the disability directory the whole area sweep turned on.
+
+---
+
+## 19. `respite_provider` — THE CLAIM IS NOW AIRTIGHT, not a directory entry
+
+§15 rested the reversal of Toronto's absence on a `snipeel.ca` directory record. That was the fair
+criticism to make of it, so I closed it: **`https://infopeel.ca/respite/` — LOADED-OK (browser).**
+It is not a maintained record for a wound-down service. It is a **live, funded, operating
+provider-matching registry with an open database and open registration on both sides.**
+
+**Eligibility and purpose, quoted — this is the prose §15 was missing:**
+> "Respite care is a family support service that promotes active living and provides temporary relief
+> from the physical and emotional demands involved in **caring for a family member who has a
+> disability**. Respite creates greater opportunities for all family members to live actively and
+> participate in community activities and allows parents/guardians time for themselves."
+
+**Age coverage, quoted — and it covers our whole band:**
+> "To develop and maintain a coherent access process for **families of children and adults** requiring
+> respite options."
+Its other guiding principle: "To develop a comprehensive respite system in Peel."
+
+**It is a MATCHING registry, which is the exact function Toronto lost, quoted:**
+> "**Respite Facilitators activate provider and family profiles, generate matches through the
+> database**, and provide resources to families and providers. They also host respite events that
+> help network providers and families, as well as information events."
+> "Our **database matches Respite Providers** … to families supporting individuals with disabilities
+> **throughout the Region of Peel**."
+> "The purpose of the Peel Respite Services is to make the process of **recruiting and contracting
+> support workers easier for families and caregivers**. If you are still seeking connections outside
+> of your matched profiles please search through our **classified ads**."
+Live entry points on the page: **Family Registration · Provider Registration · Find a Family Seeking
+Respite · Find a Respite Provider**.
+
+**What it delivers besides matching, quoted:** "assists with providing parent/caregiver relief, **in
+the family home or in the community**… This may include **one to one support in the community** or
+**assisting families to implement recommendations made by qualified therapists (e.g. Speech Language
+Pathologist or Occupational Therapist)**."
+
+**Currency and funding:** "Peel Respite Services are **funded in partnership with the Government of
+Ontario**." Site footer **© 2026 CDRCP**. Published office hours: **Monday, Wednesday, Friday
+8:30 am–5 pm; Tuesday & Thursday 8:30 am–7:30 pm** — evening hours twice a week, which is a working
+caregiver's only realistic window and is itself evidence of an operating service.
+**Contact:** 905-890-9432 · peelrespiteservices@cdrcp.com · contact@infopeel.ca · 75 Watline Avenue
+Unit #103, Mississauga ON L4Z 3E5.
+
+**Resource pages published alongside it, none yet mined:** Funding Options · Respite Options · Leisure
+and Recreation Programming · Transportation · Printable Activities · and a **"Legal Guide to Engaging
+Support Workers"** — that last one is directly relevant to Passport/SSAH families who become employers
+of their own support worker, a job nothing in Layer 1 currently helps with.
+
+**So the cross-jurisdiction sentence can now be written with confidence:** respiteservices.com ceased
+2025-04-01 and Toronto has no successor host; **Peel's registry is a different system, run by CDRCP,
+provincially funded, and operating.** The two areas genuinely differ, and a Peel family must not be
+given Toronto's answer.
+
+⚠ **One thing this does NOT establish:** whether the matching database has providers in it *now*, and
+what the wait is. A live registry with an empty roster looks identical from outside. → phone ledger.

@@ -372,15 +372,15 @@ SOURCE_SECTION: 00_orchestrator_browser.md §12c
 ### 24. Peel Respite Services (CDRCP) — the respite registry
 KIND: administrator
 CATCHMENT: Region of Peel
-DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the directory record carries the contact and operating facts; the eligibility statement is on infopeel.ca/respite and was not read on this pass
-AGES: not read
-COST: not read
-ROUTE: Respite Facilitator, peelrespiteservices@cdrcp.com, https://infopeel.ca/respite/
-URLS: https://snipeel.ca/record/CDR0095 — LOADED-OK (browser) · https://infopeel.ca/respite/ — not fetched on this pass
+DISABILITY_HOOK: "Respite care is a family support service that promotes active living and provides temporary relief from the physical and emotional demands involved in caring for a family member who has a disability." Access principle: "To develop and maintain a coherent access process for families of children and adults requiring respite options."
+AGES: children AND adults, stated — covers the full 0-65 band
+COST: not published; the service is "funded in partnership with the Government of Ontario"
+ROUTE: Family Registration / Provider Registration on infopeel.ca/respite; "Respite Facilitators activate provider and family profiles, generate matches through the database"; classified ads for connections outside matched profiles. Office hours Mon/Wed/Fri 8:30-5, Tue/Thu 8:30-7:30.
+URLS: https://snipeel.ca/record/CDR0095 — LOADED-OK (browser) · https://infopeel.ca/respite/ — LOADED-OK (browser)
 CONTACT: 905-890-9432 · TTY 905-890-8089 · toll-free 1-888-836-5550 · peelrespiteservices@cdrcp.com · 75 Watline Ave Unit 103, Mississauga ON L4Z 3E5; directory field "Accessibility: Fully Accessible"
-CURRENCY_EVIDENCE: directory record "Last Full Update: 07 Apr 2025" — maintained AFTER the respiteservices.com wind-down of 2025-04-01
+CURRENCY_EVIDENCE: site footer "© 2026 CDRCP"; live Family and Provider registration; "funded in partnership with the Government of Ontario"; published twice-weekly evening hours; directory record "Last Full Update: 07 Apr 2025" — maintained AFTER the respiteservices.com wind-down of 2025-04-01
 FINDER_CONFIDENCE: high — found independently by the orchestrator and by finder 04 (its extract record 17)
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
-RATIONALE: ★ Settles `respite_provider` and INVERTS Toronto's verified absence. A staffed registry with a named facilitator role, a TTY line and a toll-free number is not a leftover page. Peel also has 25 records in snipeel.ca's Respite node and nine municipally-run overnight beds. "There is no respite registry for your area" is Toronto's answer and is wrong for Peel. ⚠ Needs the eligibility prose from infopeel.ca/respite before it ships — hence NO-ELIGIBILITY-PROSE. ⚠ 75 Watline Ave Unit 103 also hosts The Indigenous Network; finder 04's C5 flags a possible directory conflation — it is a multi-tenant building, so confirm rather than "fix".
+RATIONALE: ★ Settles `respite_provider` and INVERTS Toronto's verified absence. Not a maintained record for a wound-down service — a live provider-MATCHING registry with an open database, open registration on both sides, and classified ads, i.e. the exact function respiteservices.com performed for Toronto and lost on 2025-04-01. Also delivers in-home and community one-to-one support and helps families implement SLP/OT recommendations. Peel also has 25 records in snipeel.ca's Respite node and nine municipally-run overnight beds. "There is no respite registry for your area" is Toronto's answer and is wrong for Peel. ⚠ Needs the eligibility prose from infopeel.ca/respite before it ships — hence NO-ELIGIBILITY-PROSE. ⚠ 75 Watline Ave Unit 103 also hosts The Indigenous Network; finder 04's C5 flags a possible directory conflation — it is a multi-tenant building, so confirm rather than "fix".
 SOURCE_SECTION: 00_orchestrator_browser.md §15
