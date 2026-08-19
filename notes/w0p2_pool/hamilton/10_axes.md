@@ -1,2 +1,269 @@
-# Hamilton W0P2 — FINDER 10 (zero-coverage axes sweep)
+# Hamilton W0P2 — FINDER 10: the ZERO-COVERAGE AXES sweep (critic F1 · F2 · S2 · S3)
 STATUS: IN PROGRESS (written early per brief; re-saved as work proceeds)
+
+Two jobs, both named by the adversarial critic:
+- **JOB 1** — the CONDITION-SPECIFIC axis, epilepsy first, then the whole association layer.
+- **JOB 2** — the FULL SERVICE LIST of every multi-service agency the pool already covers (S2:
+  the 211/Red Book work enumerated the right agencies but only their disability-*titled* lines).
+
+The method spine for both is the **Red Book open-data export** (ArcGIS FeatureServer, 5,508 raw
+rows → **1,563 distinct records** after collapsing on OBJECTID sequence). ⚠ The export is a
+**SUBSET of the live index** (HPL's own 2018 announcement says "more than 4,000 records"), and
+`Rygiel Supports` and `Woodview` return ZERO hits in it although both plainly serve Hamilton.
+**An absence measured only against the export is NOT a verified absence** — every absence below
+says which method backs it.
+
+---
+
+# JOB 1 — THE CONDITION-SPECIFIC AXIS
+
+## 1.0 The headline measurement: epilepsy is absent from the LOCAL INDEX too, not just from our pool
+
+The critic measured "epilepsy" appearing in ~250 pool records only inside the HSR Sunflower
+example list. I measured the same word against the index Hamilton actually runs on:
+
+> **`epilep` matches 0 of 1,563 Red Book records** (full-record regex across every field —
+> NAME, ALTERNATE_NAMES, DESCRIPTION, ELIGIBILITY, CLASSIFICATIONS_TERM_NAME,
+> CLASS_TARGET_POP_NAME, APPLICATION_INSTRUCTIONS). Method: local regex over the complete
+> grouped export, not a paginated search — no cap applies.
+
+So the pool's zero is not a finder failure; **Hamilton's own community-information index carries
+no epilepsy record either.** That is a materially different finding from "our sweep missed it",
+and it raises the bar on any epilepsy row we ship: it must stand on the org's own evidence.
+
+Same measurement, same method, for the conditions with NO target-population node in the export:
+
+| term searched (full record, regex) | records matched |
+|---|---|
+| `epilep` | **0** |
+| `cerebral palsy` | **0** |
+| `spina bifida` / `hydroceph` | **0** |
+| `muscular dystroph` | **0** |
+| `sickle cell` / `thalassem` | **0** |
+| `crohn` / `colitis` / `inflammatory bowel` | **0** |
+| `congenital heart` | **0** |
+| `rare disease` / `rare disorder` | **0** |
+| `ADHD` / `attention deficit` | **1** (Centre for Diverse Learners — already carried, 02 #53) |
+
+## 1.1 The AIRS target-population worklist, pulled
+
+The hunt record's Step-3 counts were a worklist. I pulled the actual records behind every
+condition-specific target-population node. **19 records** carry one. Disposition per record is in
+`10_axes_extract.md`; the condition-by-condition verdict table is in `10_axes_hunt.md`.
+
+⚠ **Scoping rule applied literally throughout:** a national or provincial charity with no
+Hamilton chapter, office, staff or named Hamilton programme is **NOT a local row** — it is
+already covered at the provincial tier. Each block below says which of the two it is.
+
+*(Candidate blocks and the Epilepsy SCO hardening verdict are filed below once the
+condition-association sub-agent returns; see `10_axes_extract.md` for the structured records.)*
+
+---
+
+# JOB 2 — THE FULL-SERVICE-LIST WALK (critic §S2)
+
+**The shape, restated:** for each multi-service agency already in the pool, retrieve its
+*complete* service list — its own site's services index **and** its full record set in the Red
+Book export (`AGENCIES_LOCATIONS_AGENCY` groups every service line for one agency) — and report
+every line whose **eligibility prose** names disability, mobility, cognitive impairment, mental
+health, ODSP, or a support person, **regardless of the service's title**.
+
+**Result: the shape is real and it is not confined to meals.** 15 agencies walked, **164 service
+lines retrieved**, **66 with a disability hook in the eligibility prose**, of which the pool
+already carries 14. The two meal programmes the critic found are two of *dozens*.
+
+**It also has a second, worse half the critic did not name:** at three of the four
+former-municipality bodies the **agency's own site carries service lines the Red Book export does
+not have at all**. Flamborough Connects publishes 14 service pages; the export holds 6. So
+"walk the agency's full list" cannot mean "group the index by agency" — it needs the agency's own
+site as well. That is a method correction for Peel/York/Simcoe, not just a Hamilton finding.
+
+## 2.1 The critic's F2 evidence — CONFIRMED, and both records are BIGGER than reported
+
+### F2(a) VON Hamilton — Meals on Wheels: **CONFIRMED, and confirmed from VON's OWN page**
+The critic's evidence rested on hnhbhealthline record 180887 plus a 200 on von.ca. I loaded
+`https://von.ca/en/von-care/Meals-on-Wheels-Hot` (curl UA-spoofed, **LOADED-OK 200**) and read
+the body: the eligibility sentence is on VON's own page, not only in the directory —
+> "Our Meals on Wheels meal delivery service provides affordable, hot and nutritious meals to a
+> range of clients, including **older adults, adults with disabilities** or those recovering from
+> illness or surgery."
+
+and the page's own **Service Locations** list names **Hamilton** among 15 sites. Red Book record
+**2091** (`https://redbook.hpl.ca/node/2091`, LAST_UPDATED **2026-04-23**) carries the same
+clause, gives the address **414 Victoria Ave N, Hamilton ON L8L 5G8**, phone **905-522-1022**,
+"Contact for meal pricing. Recipients are invoiced monthly", and — the part the critic's record
+missed — **the Hamilton record covers BOTH the hot and the frozen line under one node**
+(`WEBSITES_URL` holds `…/Meals-on-Wheels-Hot` *and* `…/meals-wheels-frozen`).
+
+### F2(b) Glanbrook Community Services — Meals on Wheels: **CONFIRMED, and there are TWO programmes plus a SUBSIDY the critic did not reach**
+The critic found the **Frozen** line. Glanbrook runs **Hot as well** (Red Book **2061**;
+`https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/` **LOADED-OK 200**), with
+the same disability clause verbatim:
+> "Meals on Wheels (MOW) delivers nutritious, delicious and affordable meals to seniors,
+> **people living with physical disabilities and cognitive impairments**, individuals suffering
+> from illnesses and recovering from surgeries, and those who need special dietary planning and
+> assistance."
+
+**And the hot page carries a means-tested SUBSIDY the frozen page the critic read does not
+advertise** — this is the genuinely shippable half:
+> "Glanbrook Community Services (GCS), is committed to ensuring that our Meals on Wheels program
+> remains accessible to all who may benefit from it. … **All applications will be reviewed by our
+> Executive Director, utilizing a formula based on the Government of Canada's Low-Income Cut-Off
+> (LICO) guidelines.**"
+
+Cost **$8.00, delivery included**; catchment "Residents of this program must reside in the
+**Binbrook / Mt. Hope / Glanbrook** Areas"; 3-day wait before meals start; 24-hour cancellation
+or you are charged. Register: **905-692-3464** / `carole@glanbrookcommunityservices.ca`.
+Red Book 2061 LAST_UPDATED **2026-02-12**.
+
+## 2.2 The equivalent meal / home-help lines at the other former-municipality bodies
+
+### Ancaster Community Services — meals on wheels AND frozen meals, both with the clause
+`https://ancastercommunityservices.ca/programs-services/meals-on-wheels/` **LOADED-OK 200**.
+Eligibility, verbatim from the agency's own page (a bulleted list, not a title):
+> "Seniors who are finding it challenging preparing their own meals · Adults who are chronically
+> ill · **Adults living with a disability** · Adults recovering from surgery or illness · Adults
+> undergoing medical treatment"
+
+$8.75/meal, invoiced monthly, Mon–Fri 11:00–12:30, prepared by Set The Table Kitchen & Co,
+24 hours' notice to start or cancel. Register: Kristin Shuttleworth **905-648-6675**.
+**Dated currency, from the page itself:** "From April 2024 to March 2025 … 70 unique clients
+served · 4,068 meals delivered · 70+ volunteers · 8,537 KM driven."
+Frozen line (`…/frozen-meals/` **LOADED-OK 200**), Red Book **2046** eligibility: "Ancaster
+residents who are seniors, **have a disability**, or are confined to home." **$7.25 entrée /
+$3.25 soup / $2.75 dessert**, sold separately, soft-texture (pureed) menu available, prepared by
+Ina Grafton Gage Village. **Currency: "Beginning the week of August 17, 2026, frozen meals will
+be ordered two weeks in advance"** — a forward-dated operational change, five days before this
+sweep. Catchment (Red Book 631): "Ancaster residents (including **Alberton, Lynden, Jerseyville,
+and Carluke**)" — again a sub-municipal zone a municipality list cannot express.
+
+### Dundas Community Services — hot + frozen meals, and a SOURCE CONFLICT worth flagging
+Red Book **2056** (hot, LAST_UPDATED 2026-01-12): "**Seniors or adults living with a disability.**
+Must be residents of Dundas and do not live beyond the railway line at Sydenham and York Road or
+beyond the Conservation Area on Governor's Road."
+**But the agency's own live page contradicts it.** `https://dundascommunityservices.on.ca/meals-on-wheels/`
+**LOADED-OK 200**, FAQ "Who is eligible to receive meals?":
+> "**Seniors or older adults** living in Dundas and not beyond the railway line at Sydenham and
+> York Road or beyond the Conservation Area on Governor's Road (Ask the coordinator to see if you
+> qualify)."
+
+**The disability clause is present in the Red Book record and ABSENT from the agency's own page.**
+This is the uwhh failure shape pointed the other way — the directory is more generous than the
+responsible body's current page. **Do not ship a disability hook for Dundas hot meals on the
+directory alone**; it needs a phone confirmation. Fee $7.50 (subject to change); meals prepared
+at **Wentworth Lodge**; special diets incl. diabetic/vegetarian/gluten-free/low-salt and
+chopped/minced/pureed; 905-627-5461.
+
+### Flamborough Connects — the export UNDER-COUNTS this agency by more than half
+Red Book holds **6** Flamborough Connects lines; the agency's own `/our-services/` index
+(**LOADED-OK 200**) publishes **14**, including **Community Services · Food Bank Delivery ·
+Senior Services · Seniors Social Connection Program · In-Home Help · Information & Referral ·
+Community Guide** — none of which are in the export. Findings from walking them:
+
+- **Snow Angels — the pool's record (02 #64) is materially thin.** The own page
+  (`…/our-services/snow-angels/` **LOADED-OK 200**) publishes the full eligibility, including an
+  **interaction with a row we already carry**:
+  > "Applicants must: Be a senior (65+) **or identify as a person with a disability** · Live on a
+  > low income (**annual income of $40,000 or less for an individual or $50,000 or less for a
+  > couple**) · Have no one in the household physically able to remove snow · Reside in the home
+  > throughout the winter months · **Not be receiving the City of Hamilton Snow Clearing
+  > Subsidy** · **Live in Waterdown**"
+  >
+  > "Flamborough Connects may request proof of eligibility, such as a Notice of Assessment,
+  > **ODSP or CPP Disability statement, or Disability Tax Credit approval**."
+  >
+  > "The Snow Angels program in Flamborough is **free** and runs from **November 1 to March 31**."
+
+  Three things our record does not have: the income test, the **mutual exclusion with
+  `prog_hamilton_snow_clearing_subsidy`**, and the **Waterdown-only** restriction (the Red Book
+  says "Waterdown"; the own page says "Flamborough Connects delivers this program for **Waterdown
+  residents only**"). The ODSP/CPP-D/DTC proof list is an exact disability hook.
+- **In-Home Help** (`/in-home-help/` **LOADED-OK 200**) — a referral page, not a service:
+  "Services to help individuals and families who are **frail, elderly or disabled** remain
+  independent and in their own homes." It names the **Ontario Home and Vehicle Modification
+  Program** (a zero-coverage axis the critic flagged as `vehicle modification` = 0 in the pool)
+  and three private fee-for-service home-care firms with a disclaimer. ⚠ **The page is STALE**:
+  it calls OHVMP a programme of the "Ministry of Community and Social Services" (renamed MCCSS)
+  and names "**Home and Community Care Support Services**" (renamed **Ontario Health atHome**).
+  Treat as routing knowledge with a currency warning, not a row.
+- **Seniors Social Connection Program — QUIETLY ENDED, with a live-looking page.** "**THIS
+  PROGRAM IS CURRENTLY PAUSED** … funding for the initiative has concluded." Ontario Seniors
+  Community Grant funded. Seniors-framed, so out of our population anyway — recorded because it
+  is exactly the shape the brief tells us to hunt.
+- Office: **163 Dundas Street East, Waterdown** · **905-689-7880** · admin@flamboroughconnects.ca.
+
+## 2.3 The other agencies — the hooks that were NOT in a disability-titled line
+
+- **Banyan Community Services — Grocer-Ease (grocery shopping and delivery).** NEW; nothing in
+  the pool. Own page **LOADED-OK 200**: "Grocer-Ease is a community support service for **eligible
+  seniors and adults with disabilities** who live within the **City of Hamilton**." Running since
+  **1986**; Mon–Fri 8:30–16:30; service fee scaled to the grocery bill, extra charge where the
+  program shops for a client who does not control their own finances (i.e. it works with the
+  **caregiver**). 905-545-1175. Red Book **401**, LAST_UPDATED 2025-08-12. ⚠ The page's funder
+  line is stale twice over ("Home and Community Care Support Services" and "United Way Halton &
+  Hamilton") — see the standing fact on UWGH.
+- **St. Joseph's Home Care — Home Maintenance Program.** NEW, and it carries an **age conflict
+  that must be settled before shipping.** Red Book **5206** (LAST_UPDATED 2026-04-30) eligibility:
+  "**Adults with permanent disabilities** or seniors ages 60 and older." The agency's own page
+  (`https://www.stjosephshomecare.ca/client-services/help-at-home/home-maintenance`
+  **LOADED-OK 200**) opens "specially designed to meet the needs of **seniors and adults with
+  disabilities** living independently in their own homes or apartments" but its **Referral
+  Process** says "**Clients must be 60 years of age or older to be eligible for this service.**"
+  **If the 60+ gate is real, the whole programme is out of our 0–65 population except 60–65.**
+  Services: minor plumbing/electrical/carpentry, heavy cleaning, closet/basement/garage
+  organising, **snow removal**, landscaping, move/downsizing prep; discounted rates; one-hour
+  minimum. 905-522-6887 ext. 2252 / vsheweli@stjhc.ca. ⚠ Funder named as "Home and Community Care
+  Support Services" — stale name.
+- **Glanbrook Community Services — Foot Care Clinic.** My keyword net **missed this one** and the
+  manual read caught it, which is the whole argument for the walk: "Open to adults who are unable
+  to otherwise access footcare due to **physical, mental, or financial limitations**." Nurse
+  practitioner, GCS office 4280 Binbrook Rd (wheelchair accessible), every third Tuesday of every
+  other month. ⚠ **Currency soft: the own page's posted schedule is 2025 dates only** (Feb 18 →
+  Dec 9 2025), no 2026 schedule, though the Red Book record was refreshed 2026-02-12.
+- **VON Hamilton — six more hooked lines beyond the four the pool carries.** Nursing at Home
+  ("Seniors and persons with disabilities, or convalescing persons requiring home nursing
+  support"; **referral route: Ontario Health atHome 905-523-8600**) · Telephone Assurance
+  ("Seniors and people with disabilities living alone") · Volunteer Visiting ("elderly, or those
+  **with disabilities** living alone in their own home, with no or non-supportive relatives …
+  **Anyone can make a referral**") · Hospice/Palliative Volunteer Visiting (includes "**respite
+  support for caregivers**") · Specialized Palliative Care · Adult Day Program (55+, "living with
+  long-term health conditions" — weak hook, seniors-framed). Catchment in VON's own words
+  (`von.ca/en/site/hamilton` **LOADED-OK 200**): "VON services are available in these cities:
+  **Ancaster · Binbrook · Dundas · Flamborough · Stoney Creek · Waterdown**" — i.e. the whole
+  amalgamated city by former-municipality name. Every VON Hamilton record LAST_UPDATED
+  **2026-04-23**.
+- **Good Shepherd Centres — Non-Profit Homes.** "Open to all low income applicants, as well as
+  those who have been homeless, **who are living with a mental illness and/or physical
+  disabilities**, street youth, victims of domestic violence, the frail elderly, and individuals
+  living with HIV/AIDS." 905-525-5188. Distinct from the carried Barrett Centre / youth mental
+  health rows; a housing row, not a crisis row.
+- **Wesley — Supportive Housing** (289-639-2928) and **Special Care Unit** ("anyone 18 and older
+  who has an addiction **and serious medical conditions**", 905-528-5629).
+- **Community Living Hamilton — Child Care Supports** ("Children with **special needs** in
+  licensed community child care settings") — this is CLH's Special Needs Resourcing contract for
+  the City, already reached from the other side at 06 #9; the two records should be merged, not
+  duplicated.
+- **Hamilton Public Library** — full list walked (8 Red Book lines + the site's Services tree).
+  Only **Home Library Service** carries an eligibility hook ("Hamilton residents who are homebound
+  or institutionalized for three months or longer because of **age, illness, frailty, or caregiver
+  responsibilities**" — note it is framed on *homebound-ness*, not disability). The Accessibility
+  Services branch (**LOADED-OK 200**, hub + Tools + Accessible Collections + HPL AODA + CELA) is
+  **already fully captured by gapfill #5/#6** — no new children. Bookmobile, Rural Extended
+  Access, Makerspaces, Lendporium, Free Museum Access: **no disability eligibility prose**
+  (NO-ELIGIBILITY-PROSE).
+- **Rygiel Supports — the export's recall hole confirmed, and their own site has no service pages
+  either.** `rygiel.on.ca` **does not resolve** (curl exit 000); the carried URL `rygiel.ca` is
+  live and its `wp-sitemap.xml` **LOADED-OK 200** lists **33 pages with no services section at
+  all** — who-we-are, image gallery, accountabilities, resources, contact, events, a "new-era"
+  page. **Rygiel publishes no service list.** Any Rygiel depth must come from DSOHNR/Passport or a
+  phone call, not the web. (Recorded so nobody re-sweeps it.)
+- **Canadian Red Cross Hamilton Branch** — Transportation is the only hooked line ("Service aimed
+  toward **seniors and people with disabilities**", 289-443-9474) and the pool already carries it
+  (02 #65). The branch page itself **403s to curl** (recorded, not worked around).
+- **Compass Community Health** — 15 lines walked, **no disability-specific eligibility prose in
+  any of them**; Mental Wellness Services is "Open to all". Compass is carried as an org (06 #21);
+  no new hooked service line. This is a *negative* result worth recording.
+- **YWCA Hamilton** — 25 lines walked. The only disability-gated line is **The Opportunities
+  Program** ("Applicants must be: **a person with a self-disclosed disability**; legally entitled
+  to work in Ontario; **not eligible for EI** benefits…") which the pool already carries (06 #15).
+  The other hooked lines gate on newcomer/gender status, not disability.
