@@ -787,3 +787,115 @@ nearby 1900 Main West site"; Valley Park "Temporarily closed after June 24 for t
 can visit St. James school at 29 John Murray St. for EarlyON programming starting July 2."
 Sign-in is via **KEyON** (`keyon.ca`), where all virtual programming is listed under "City of
 Hamilton → Virtual Programming"; all adults attending must have a KEyON account (since 2022-05-02).
+
+---
+
+### B28. `/people-programs/public-health/dental-health/adult-seniors-dental-health` — LOADED-OK · CORRECTION-shaped DEPTH on `prog_hamilton_adult_dental_clinic`
+⚠ **There are TWO clinic sites, not one**, and the eligibility is defined by exclusion from Special
+Supports:
+> "**For low-income adults who do not receive coverage through Special Supports and who do not have
+> dental insurance**, the Public Health Services Dental Clinics provide free dental services such as
+> dental exams, x-rays, fillings, extractions or removal of teeth, and cleanings. Services are
+> available by appointment only."
+- **Mountain Dental Clinic — Unit 106 A-891 Upper James Street, Hamilton**
+- **Downtown Dental Clinic — 3rd Floor, Jackson Square, 110 King Street West, Hamilton**
+Route: complete the Public Health Services Dental Clinic Application Form (PDF 95.87 KB); fax
+**905-546-2649**, mail or drop off to Robert Thomson Building, Dental Clinic, 110 King Street West,
+3rd Floor, Hamilton ON L8P 3S6. The clinic calls you after approval to book. Info/booking
+**905-546-2424 ext. 3789**.
+> "Note: The locations are **fragrance / scent free environments**" — a real accessibility fact for
+> chemical-sensitivity and asthma.
+Interactions the page states: **Canadian Dental Care Plan "available for those with an annual income
+under $90,000"**; Ontario Seniors Dental Care Program 65+ (single net income <$25,000 or couple
+<$41,500) — out of population but the correct hand-off.
+
+### B29. `/people-programs/public-health/dental-health/emergency-dental-services` — LOADED-OK · **NEW** (mod 2026-04-23)
+> "Public Health Services Dental Health Program is continuing to provide Emergency Dental Services
+> to low-income residents of the city of Hamilton with no other form of dental insurance or dental
+> program coverage. Appointments are offered as **walk-in same day** Emergency Dental Service visits."
+Eligibility (all four): City of Hamilton resident · considered low-income · no dental insurance ·
+no dental care program coverage.
+Process: **arrive at 8:30 am**; "Visit times will be given to people with the most severe dental
+emergencies"; "You may not be given a visit time that day if our visit times are filled."
+Where and when: **Mountain Dental Clinic — Mondays and Tuesdays ONLY** · **Downtown Dental Clinic —
+Wednesdays, Thursdays and Fridays ONLY** · **Seniors Bus at Dominic Agostino Riverdale Community
+Centre, 150 Violet Drive — the last Wednesday of each month, but "Bus Out of service July 31. Visit
+our Downtown Dental Clinic."** 905-546-2424 ext. 3789.
+NO explicit disability eligibility — in scope as a low-income health benefit that our population
+uses heavily and that the Special Supports dental route does NOT cover for same-day emergencies.
+
+### B30. `/people-programs/public-health/mental-health-services/mental-health-street-outreach-program` — LOADED-OK · **NEW** (mod 2022-07-25)
+A City of Hamilton Public Health programme with **two teams**, accessed through one coordinator:
+> "Contact **IntAC (Intensive Case Management Access Coordination)** Monday to Friday from 9am to 5pm
+> for a referral… Call **905-528-0683 (direct private line)** · hpfs.on.ca"
+- **Street outreach** — "For people **age 16 and older** who are homeless, staying in shelters or
+  living on the street. Help to connect to income sources, health care, housing and support
+  services." Mon–Fri 08:30–21:00.
+- **Intensive case management** — "**Public health nurses** work with people **age 16 and older with
+  a serious mental health concern** and currently living in a home with a fixed address. Help to
+  increase independence and participation in their community, as well as address health concerns.
+  The team visits people in their home and in the community." Mon–Fri 08:30–16:30.
+> "**We do not provide emergency or crisis services.**"
+Disability hook: "a **serious mental health concern**" — which is exactly the functional-severity
+test our own `dx_severe_mental_illness` uses. In scope. The referral route being a third-party
+access line (**IntAC**, hosted at Hamilton Program for Schizophrenia / hpfs.on.ca) is the operational
+fact — you cannot self-refer to the City programme directly.
+Related bodies the City itself names: **Crisis Outreach and Support Team (COAST)**, **Barrett Centre
+for Crisis Support**, ConnexOntario. None carried — chase all three.
+
+---
+
+### B31. `/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton` — LOADED-OK · **NEW · SHIPPABLE · real money**
+Distinct from the carried `prog_hamilton_accessible_parking_permit` (the reserved on-street space).
+This is what an MTO permit is worth in Hamilton, in the City's words:
+> "**Municipal Car Parks:** Vehicles displaying a valid MTO Accessible Parking Permit are **exempt
+> from payment** in City of Hamilton operated municipal car parks **for up to the posted time limit
+> or a maximum of 8 hours, whichever is less. This exemption does not apply to Municipal Car Park 37
+> (Summers Lane Parking Garage), located at 80 Main Street West.**"
+> "**On-Street Paid Parking:** … exempt from payment at on street parking meters and payment machines
+> **up to a maximum of three hours**."
+> "**On-Street Time Limit Permit (1, 2 or 3 Hour):** … exempt from the posted time limit **up to a
+> maximum of 12-hours**."
+> "**No Parking & No Stopping:** Regardless of Accessible Permit status, all vehicles are subject to
+> posted and unposted parking prohibitions… including at on-street parking meters where a rush hour
+> restriction is in effect."
+Also: "Obstructing access aisles adjacent to accessible parking spaces is prohibited, **even for
+vehicles with a valid MTO Accessible Parking Permit**." Starting fine for misuse or aisle
+obstruction: **$350**. Report misuse: Parking Enforcement **905-540-6000**.
+
+### B32. `/city-council/plans-strategies/strategies/youth-strategy/xperience-annex-youth-support-hamilton` — LOADED-OK · NEW, needs verification (mod 2024-09-25)
+> "Are you between the ages of **16 and 29**? … our **Youth Navigator** is available to connect with
+> you… a safe, confidential space where you can seek guidance on a wide range of issues, including:
+> Goal setting · Problem-solving · Time management · **Stress management** · Self-esteem building."
+Contact: **Erin Goetz, Youth Navigator, 905-973-5636**, `xperienceannex@hamilton.ca`. Location:
+Hamilton Central Library, 55 York Blvd, 4th Floor (at Circuit 4.0), Hamilton ON L8R 3K1.
+In-person Tuesdays and Thursdays 09:00–17:00; virtual Monday, Wednesday, Friday 09:00–17:00.
+⚠ **NO-ELIGIBILITY-PROSE for disability.** The `/people-programs/youth-services` index says the same
+navigator covers "mental health, addictions" — the Xperience Annex page itself does not. Also note
+the **age band contradicts across the City's own pages: 14–29 on the Youth Services index, 16–29
+here.** Disposition NEEDS-VERIFICATION; a phone call settles both.
+
+### B33. `/things-do/recreation/programs/camp-kidaca` — LOADED-OK · DEPTH on `prog_hamilton_camp_kidaca_support`
+Year-round: PA Day, Winter Break, March Break and Summer camps; **all locations Ontario Camps
+Association and HIGH FIVE® accredited**. Streams named: Camp Kidaca · **Camp Kidaca Preschool** ·
+**Camp Kidaca Lite** (some dates HWCDSB-only). Locations: Ancaster Rotary Centre · Bennetto ·
+Bernie Morelli · Huntington Park · Westmount · Sir Wilfrid Laurier · Valley Park · Winona.
+**Dated and imminent:** "Registration for 2026/2027 PA Days, Winter & March Break camps starts on
+**Wednesday, September 16 & Thursday September 17, 2026 at 8 am**. Programs will be available for
+review on **Tuesday, August 18, 2026**" (yesterday). Cross-reference: the 1:1 support waitlist for
+Camp Kidaca opens in JANUARY for the following summer (B7) — a family that waits for camp
+registration has already missed the support waitlist. **That sequencing is the single most useful
+thing to tell a Hamilton parent about Camp Kidaca.**
+
+### B34. `/things-do/recreation/customer-service/admissions-memberships` — LOADED-OK · DEPTH (fee base for RAP)
+Fee schedule **effective July 1, 2026**, needed to price what RAP's 90% / 75% discounts are worth.
+Drop-in Swim & Gym: Youth 3–17 single $4.28 / 10-visit clip $31.19 / monthly $17.11 / 3-month $46.19
+/ yearly $59.37 · Adult 18+ $6.40 / $47.97 / $25.56 / $69.01 / **$140.72** · Older Adult 55+ same as
+youth · Family (2 adults max + dependent children under 18) $13.09 single / $218.49 yearly ·
+**infants under 36 months free**.
+WaterFit (instructor-led) 12+: single $7.11 · 3-month $79.42 · clip $53.26 · monthly $29.41 ·
+yearly **$269.65** (55+ $110.28).
+Skating: Youth $4.28 / yearly $54.04 · Adult $6.40 / $79.44 · Family $13.09 / $121.37. Shinny/Stick
+& Puck: youth 3–7 $6.62, adult $9.89, 55+ $6.62. **Non-residents pay an extra $15.96 + tax on clip
+cards and passes.** Senior Centre membership (Ancaster Achievement Centre, Flamborough, Sackville
+Hill) resident $44.53/yr, non-resident $63.22.

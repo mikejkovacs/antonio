@@ -263,13 +263,152 @@ Device labels: `Airway Clearance Devices`, `Apnea/Cardiorespiratory Monitors`, `
 
 ---
 
+## ⚠ ADDRESS CONFLICT — RJCHC (resolve before row-building)
+The **ADP vendor registry** gives Hamilton Health Sciences' ADP-registered address as **"237 Barton St E, Ron Joyce Children's Health Centre, Hamilton L8L 2X2"**. **HHS's own website gives RJCHC's address as "325 Wellington St N, Hamilton ON L8L 0A4"** on every RJCHC clinic page (Technology Access Clinic, School Based Rehabilitation Services, CDRP, Audiology, Adult Complex Wheelchair and Seating Clinic — five independent pages, all agreeing).
+**237 Barton St E is Hamilton General Hospital's address, not RJCHC's.** The ADP registry is carrying HHS's corporate/billing address with an RJCHC label attached.
+**Resolution: use 325 Wellington St N, Hamilton ON L8L 0A4 for anything a family will physically attend.** The 237 Barton St E entry is an administrative artefact of the registry. Confidence HIGH — the operator's own five clinic pages beat a registry address field.
+
+---
+
 ## ITEM 3 — ONTARIO HEALTH atHOME (HNHB)
 
-(in progress)
+### Ontario Health atHome — Hamilton local office
+- **What it is:** the single provincial organisation that assesses for and coordinates government-funded home and community care, long-term-care placement, school health support, and community navigation. Formed by consolidating the 14 Home and Community Care Support Services organisations.
+- **Who runs it:** Ontario Health atHome. Source's words on the HNHB page: *"We are Ontario Health atHome, a single organization coordinating local home and community care, long-term care placement and help finding services in the community."*
+- **★ HAMILTON OFFICE ADDRESS: 211 Pritchard Road, Unit 1, Hamilton, ON, L8J 0G5** — stated on the HNHB region page under the heading "Hamilton Niagara Haldimand Brant Area Local Offices → Hamilton". Corroborated a second time on the same page in the patient-relations mailing address.
+- **★ PHONE — this is a CORRECTION to Layer 1.** The HNHB page publishes:
+  - **Information and Referral: 1-833-515-1234** ← the number to give a family
+  - Toll-free: **1-800-810-0000**
+  - Fax (patient-related information and referrals): **1-866-655-6402**
+  - TTY: **711**
+  - Patient relations: `patientrelations@ontariohealthathome.ca` / **1-866-790-4642 ext. 3883**
+  - **Layer 1's `loc_oh_athome_hnhb` currently carries `1-866-790-4642` as THE phone number. That number is now the *patient relations* line, not intake.** The intake number is 1-833-515-1234. The `/contact/` page confirms the role of the new number: *"To contact Ontario Health atHome, seven (7) days a week, 365 days a year call 1-833-515-1234. This service will automatically direct your call to the nearest office from your calling location."*
+- **All four HNHB offices** (useful because Hamilton families are sometimes routed to Burlington):
+  | Office | Address |
+  |---|---|
+  | **Hamilton** | 211 Pritchard Road, Unit 1, Hamilton, ON, L8J 0G5 |
+  | Niagara | 149 Hartzel Road, St. Catharines, ON, L2P 1N6 |
+  | Haldimand-Norfolk / Brant | 195 Henry Street, Unit 4, Building 4, Brantford, ON, N3S 5C9 |
+  | Burlington | 440 Elizabeth Street, 4th Floor, Burlington, ON, L7R 2M1 |
+- **Catchment (source's words):** the region page is titled *"Hamilton Niagara Haldimand Brant area"*; the four-office table is the operative local breakdown. Layer 1's catchment string `Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington` is CONFIRMED correct by the office list.
+- **2025-26 reorganisation — captured:** the site now brands as **Ontario Health atHome** throughout; the old regional identity survives only as a URL path (`/region/hamilton-niagara-haldimand-brant/`) and a wayfinding label ("Find my local office" / "Find my local branch" — note the site uses BOTH words, "office" on `/find-my-local-office/` and "branch" on `/contact/`, a live inconsistency). **`healthcareathome.ca/hnhb` still returns HTTP 200** (redirects into the new site) — so the legacy URL has not been retired. **No office consolidation is visible in HNHB: four offices are still listed.**
+- **Disability hook:** NO-ELIGIBILITY-PROSE on the region page itself (it is a contact page). The disability hook lives on the service pages — see School Health Support Services below.
+- **Ages:** all ages.
+- **URLs:**
+  - `https://ontariohealthathome.ca/` — LOADED-OK (200)
+  - `https://ontariohealthathome.ca/sitemap.xml` — LOADED-OK (200) → 4 child sitemaps; `page-sitemap1.xml` LOADED-OK, ~200 EN pages enumerated
+  - `https://www.ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/` — **LOADED-OK** ← the address/phone source
+  - `https://www.ontariohealthathome.ca/contact/` — LOADED-OK
+  - `https://www.ontariohealthathome.ca/find-my-local-office/` — LOADED-OK, but the office map is **JS-only** (renders as a bare list of 14 region names with no addresses; the postal-code lookup is a script widget). **The region page, not the finder, is where the addresses actually live.**
+  - `https://healthcareathome.ca/hnhb` — 200 (legacy domain alive)
+  - 404s from guessed slugs: `https://ontariohealthathome.ca/contact-us/` 404, `https://ontariohealthathome.ca/locations/` 404, `https://ontariohealthathome.ca/wp-sitemap.xml` 404. **Per the brief's rule these are "URL moved", and indeed the real slugs are `/contact/` and `/find-my-local-office/`.**
+- **Currency evidence:** the HNHB page lists *"Annual Accessibility Status Report 2025"*, *"Multi-Year Accessibility Plan – 2025"* and *"AODA 2025 Compliance Report Submission"* as current downloads — dated 2025 documents on a live page. Sitemap `page-sitemap1.xml` served today.
+- **Confidence:** HIGH.
+- **New?** Organisation already in Layer 1 as `loc_oh_athome_hnhb`. **The Hamilton street address is NEW; the intake phone number is a CORRECTION.**
 
-## ITEM 4 — SCHOOL HEALTH PROFESSIONAL SERVICES
+### Complex / paediatric care stream — status
+The HNHB region page does **not** publish a separate paediatric or complex-care stream contact. Province-wide service pages exist (`/home-care/`, `/care-coordination/`, `/home-care/rapid-response-nurses/`, `/home-care/family-managed-home-care/`, `/community-care/specialized-services/therapy-rehab/`, `/community-care/community-clinics/`, `/supportive-living/…`) but none is HNHB-specific. **ANSWER: the paediatric/complex stream is not separately locally branded — it runs through the same 1-833-515-1234 intake and a care coordinator.** Recorded as a real answer. The one HNHB-specific clinical artefact found is the region's own *"Parenteral Therapy Referral (Orders)"* form, whose summary states: *"Nursing services are primarily provided in clinics, with in-home care only by exception."* — a materially important operational fact for a family expecting in-home nursing.
+**Note the paediatric therapy carve-out:** OT/PT/SLP for children is largely NOT delivered by OH atHome in Hamilton — see Item 4.
 
-(in progress)
+---
+
+## ITEM 4 — SCHOOL HEALTH SUPPORT SERVICES / SCHOOL-BASED REHABILITATION
+**This is the sharpest, most decision-changing finding in this sub-agent's whole sweep.** The service is SPLIT between two organisations by school type, and the split is counter-intuitive.
+
+### The split, in the sources' own words
+
+**A. Publicly funded schools (HWDSB, HWCDSB, and the two French boards) — OT / PT / SLP is delivered by McMaster Children's Hospital, NOT by Ontario Health atHome.**
+Ontario Health atHome states it plainly on `/community-care/school-supports/school-support-services/` under "Public School":
+> *"Please note: Therapy services are not offered through Ontario Health atHome. If you are looking for school-based therapy services in public schools, you can find the information through the provincial Children's Treatment Centres."*
+What OH atHome DOES still deliver in public schools: *"Nursing; Diet and nutrition counseling; Information and referral services; Coordination of services."*
+
+**B. Private schools and home schooling — OT / PT / SLP IS still delivered by Ontario Health atHome.**
+Same page, "Private School" and "Home Schooling" sections list: *"Nursing; Occupational therapy; Physiotherapy; Speech and language therapy; Diet and nutrition counseling; Information and referral services; Coordination of services; Personal support services."*
+
+**So a Hamilton family's route for the same child's OT depends on whether the school is publicly funded.** This is exactly the kind of trap Antonio exists to catch.
+
+### School Based Rehabilitation Services (SBRS) — the Hamilton delivery agent
+- **What it is:** in-school OT, PT and speech-language pathology for students in publicly funded schools.
+- **Who runs it:** **McMaster Children's Hospital – Ron Joyce Children's Health Centre (Hamilton Health Sciences)** — i.e. Hamilton's Children's Treatment Centre.
+- **★ DATED HANDOVER EVIDENCE (the brief asked for this explicitly).** HHS's own SBRS page:
+  > *"Beginning in January 2020, McMaster Children's Hospital – Ron Joyce Children's Health Centre staff will commence delivery of School-Based Rehabilitation Services (SBRS) in publically funded schools (Hamilton-Wentworth District School Board, Hamilton-Wentworth Catholic District School Board, Conseil Scolaire De District and the Conseil Scolaire De District Catholique Centre-Sud.)"*
+  > *"We are committed to a smooth transition and endeavor to ensure that children and youth will not experience delays in service."*
+  **Date: January 2020. Predecessor: the then-LHIN/CCAC school health support services. Successor: MCH-RJCHC.** Both named school boards the brief asked about (HWDSB and HWCDSB) are explicitly listed, plus both French boards.
+- **Catchment (source's words):** the four named boards — *"Hamilton-Wentworth District School Board, Hamilton-Wentworth Catholic District School Board, Conseil Scolaire De District and the Conseil Scolaire De District Catholique Centre-Sud."*
+- **Disability hook (QUOTED):** *"School Based Rehabilitation Services provides access to occupational therapy, physiotherapy, and speech-language pathology services for students with rehabilitation/habilitation needs. These services are provided in-school help students attend school, participate in school routines, and receive instruction in publicly funded education settings."* (sic — the typo is in the source).
+- **Ages:** *"school aged children and youth"*.
+- **Cost:** not stated on the page; it is an OHIP-funded provincial service — no fee mentioned anywhere. LOW-confidence on cost, HIGH that no fee is advertised.
+- **★ How to apply — and the trap:** *"All new referrals for School Based Rehabilitation Services will continue to be done by the child's home school through the Intake team at RJCHC. Please talk to your child's teacher or principal about referrals for School Based Rehabilitation Services."* **Parents cannot self-refer for public-school SBRS — the school must refer.** (Contrast: for home schooling, OH atHome says *"Parents and families can refer directly to Ontario Health atHome."*)
+- **★ Contact:** SBRS Intake Team **905-521-2100 ext. 77950**; Fax **905-577-8029**; **Ron Joyce Children's Health Centre, 325 Wellington St N, Hamilton ON L8L 0A4**. Hours: *"Monday and Friday 8:00 a.m. to 6:00 p.m.; Tuesday, Wednesday, Thursday 8:00 a.m. to 7:30 p.m."* — from the SBRS page's own Contact Us block.
+- **URLs:** parent `https://www.hamiltonhealthsciences.ca/sitemap.xml` LOADED-OK → `page-sitemap.xml` LOADED-OK (`lastmod 2026-08-17`, i.e. two days ago). Child `https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/` — **LOADED-OK**. OH atHome side: `https://www.ontariohealthathome.ca/community-care/school-supports/school-support-services/` — **LOADED-OK**.
+  - 404s from guessed slugs (recorded, not treated as absence): `https://www.ontario.ca/page/school-based-rehabilitation-services` 404, `https://www.ontario.ca/page/childrens-treatment-centres` 404, `https://www.hamiltonhealthsciences.ca/ron-joyce-childrens-health-centre/` 404, `https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/school-based-rehabilitation/` 404. All four resolved via the sitemap — **method: sitemap enumeration, not search.**
+- **Currency evidence:** the HHS page sitemap carries `<lastmod>2026-08-17T21:20:59+00:00</lastmod>`. NB the SBRS page body itself is written in the future tense of January 2020 and has not been rewritten since — so the page is *served* current but its prose is six years old. **NEEDS-BROWSER / follow-up: confirm SBRS is still with RJCHC in 2026 and has not moved again.** Confidence that it is: HIGH, because the page is still linked from the live nav and the intake extension is published in the current Contact Us block.
+- **Confidence:** HIGH on who/where/how; MEDIUM-HIGH on "still true in 2026".
+- **New?** YES — Layer 1 has no SBRS row and no school-based rehab row for Hamilton.
+
+### OH atHome School Health Support Services — eligibility (all three school types)
+Identical prose for public, private and home school:
+> *"Has a valid Ontario health card; Is registered as a student at a school as defined under the Education Act; Would experience a significant disruption in school attendance, instruction or participation without the support of this program."*
+Home schooling adds: *"Has a valid letter of satisfactory instruction from their local school or local school board."*
+Priority rule (source's words): *"These supports are provided on a priority-needs basis and children with complex needs requiring assistance in order to safely attend school are the top priority."*
+Referral for public/private: *"A referral from the student's school principal or special education representative is required. Parents may contact either the school or Ontario Health atHome to begin the process. Eligible services will not be initiated until a referral is received from the school and an assessment and care plan have been completed by a care coordinator."*
+Home school referral phone: **1-833-515-1234**.
+**New?** YES.
+
+---
+
+## BONUS FINDS AT RJCHC (turned up while chasing Items 1 and 4 — all NEW, all high value)
+
+### Technology Access Clinic (TAC) — the ADP AAC clinic, adults AND children
+This is the operational identity behind the ADP registry's bare "Hamilton Health Sciences Corp / Communication Aids (Clinics)" line.
+- **What it is:** *"The Technology Access Clinic (TAC) provides augmentative and alternative communication (AAC) services for children and adults whose speech does not meet their face-to-face communication needs. TAC also serves children and adults whose handwriting does not meet their written communication needs due to a physical disability."*
+- **★ Catchment IN THE SOURCE'S WORDS:** *"TAC serves residents of the Greater Hamilton Area, Brant and Haldimand-Norfolk Counties as well as adults who live in Burlington."* ← note the asymmetry: Burlington **adults only**.
+- **Ages:** children AND adults — **explicitly not paediatric-only**, despite living inside a children's hospital. This corrects the natural assumption.
+- **Disability hook (QUOTED readiness criteria):** *"Non-speaking or limited speech but independently communicates using at least 10 symbols (e.g. pictures, signs) across 3 topics… with 2 people"* / *"Speaking but speech is rarely understood due to a speech sound disorder"* / *"Physical or visual impairment(s) that limit their ability to use a communication aid"*. Plus a gate: *"Current (not future) unmet home or community communication needs (not only school)"* ← **a school-only communication need does not qualify.**
+- **★ THE MONEY TRAP, quoted twice on the page:** *"If you purchase a communication device (including an iPad with a communication app) before your TAC assessment, you will not be able to receive reimbursement for it through the Assistive Devices Program (ADP). ADP requires that an individualized assessment is completed to determine the most appropriate technology and vocabulary layout in order to access funding for a communication aid."* and *"TAC can only recommend funding for communication systems approved by ADP."* **This single fact can save a family thousands of dollars and is exactly the proactive, unasked-for thing Antonio should surface.**
+- **Who can refer:** *"TAC accepts referrals from parents or caregivers, clinicians and physicians"* — **parents CAN self-refer here** (unlike SBRS).
+- **Contact:** Ron Joyce Children's Health Centre, **325 Wellington St N, Hamilton ON L8L 0A4, Level 2**; **905-521-2100 ext. 77833**; Fax 905-521-4964; **tacinfo@hhsc.ca**; Mon–Fri 7:30 a.m.–5:30 p.m. Appointment changes: 905-521-2100 ext. 44446.
+- **URL:** `…/developmental-pediatrics-and-rehabilitation/technology-access-clinic/` — LOADED-OK.
+- **Confidence:** HIGH. **New?** YES.
+
+### Adult Complex Wheelchair and Seating Clinic — the ADP mobility AUTHORIZER for Hamilton adults
+The ADP registry publishes vendors but **not** mobility authorizers. This page names the authorizer.
+- **Who runs it:** Hamilton Health Sciences, Rehabilitation / Outpatient Services.
+- **★ Relocation, stated on the page:** *"Please note, the Adult Complex Wheelchair and Seating Clinic has moved across Wellington Street to the Ron Joyce Children's Health Centre."* — so the **adult** seating clinic now sits inside the **children's** health centre. Address **325 Wellington St N, Hamilton ON L8L 0A4**, 905-521-2100.
+- **What it does:** *"This service focuses on the prescription of power wheelchairs, manual wheelchairs, and postural seating supports (modular and custom), including facilitating access to funding through the Assistive Device Program."* Care list includes *"Assistive Device Program application authorization"*.
+- **★ Authorizer status, quoted:** *"The OTs in the seating clinic are registered authorizers for ADP and will complete the funding forms for you."*
+- **★ Vendor-choice rule, quoted — a real constraint families are not told:** *"you will be asked to identify a vendor with whom you wish to work. The only exception to this choice is if you require a power chair with powered seating options (tilt, recline, power legs) in which case you are limited to the vendor selected by the Ministry of Health."*
+- **★ ODSP interaction, quoted:** *"ADP covers a percentage of the cost and you are responsible for the balance… Clients who are ODSP recipients are fully covered for most equipment."* ← direct `program_interactions` candidate (ADP × ODSP).
+- **Staffing:** *"staffed by Occupational Therapists who are registered with the College of Occupational Therapists of Ontario and an Occupational Therapist/Physiotherapist Assistant."*
+- **URL:** `https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/` — LOADED-OK.
+- **Confidence:** HIGH. **New?** YES. **Answers the brief's "Hamilton mobility/seating clinic" question for ADULTS**, where the ADP registry only revealed the paediatric-hospital entry.
+
+### HHS Audiology Clinic — Infant Hearing Program regional diagnostic centre
+- **Who runs it:** Hamilton Health Sciences, at Ron Joyce Children's Health Centre.
+- **★ Catchment IN THE SOURCE'S WORDS:** *"We are the regional diagnostic centre for the Infant Hearing Program for Hamilton, Brantford, Niagara, Haldimand and Norfolk."* ← **this directly extends Layer 1's existing `prog_infant_hearing` row with the Hamilton delivery agent.**
+- Referral catchment for general audiology is wider: *"We serve anyone in Ontario."*
+- **Services:** *"a full service clinic that provides testing and dispensing, for people of all ages… hearing tests; hearing aid sales; repairs and services"*. **All ages, not paediatric-only.**
+- **Cost:** *"You do not have to pay for the hearing test. It is paid for by OHIP."* Hearing aids are purchased, with *"the cost of the hearing aids including payment choices (including help from the government)"* discussed at the evaluation; 40-day trial.
+- **How to apply:** *"Please ask your family doctor to call our department or fax in a referral."* Physician-gated.
+- **Contact:** RJCHC, 325 Wellington St N, Hamilton ON L8L 0A4, **Level 2**; **905-521-7951**; Fax 905-521-4994; Mon–Fri 8:00–4:30, *"Closed between 12:00 noon and 1:00 p.m."*
+- **URL:** `…/mcmaster-childrens-hospital/areas-of-care/services/audiology-clinic/` — LOADED-OK.
+- **Confidence:** HIGH. **New?** YES.
+
+### Children's Developmental Rehabilitation Program (CDRP)
+- **What it is:** *"Children's Developmental Rehabilitation Program (CDRP) provides services to children and youth from birth to 19 years old who experience functional limitations due to neurological or developmental issues in the Greater Hamilton Area."*
+- **Catchment (source's words):** *"in the Greater Hamilton Area"*. **Ages:** *"birth to 19 years old"*.
+- **Disability hook (QUOTED):** *"who experience functional limitations due to neurological or developmental issues"*; opening line — *"Are you concerned that your child has difficulty doing activities of daily living, such as moving around, communicating, playing by themselves, playing with other children, toileting, dressing, bathing, or eating?"*
+- **Team:** PT, OT, OTA/PTA, S-LP, Communication Disorder Assistant, Early Childhood Resource Specialist, Therapeutic Recreationist, Social Worker, Developmental Pediatrician.
+- **Distinctive services worth carrying:** *"balance bike training; choir; climbing wall, scootering and magic group; constraint therapy; feeding programs; Motion Lab; Moving on Teen Independence Program; pressure mapping; Recreational Therapy - learn to skate; serial casting; splinting; social thinking groups; speech groups; Youth Advisory Committee; 24-hour postural care"*.
+- **Contact:** RJCHC, 325 Wellington St N, Hamilton ON L8L 0A4; **905-521-2100 ext. 77950** (same intake extension as SBRS); Fax 905-577-8029. Therapeutic Recreationist: **905-521-2100 ext. 74482**. Referral forms published for both family and professional — **so families can self-refer.**
+- **URL:** `…/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/` — LOADED-OK.
+- **Confidence:** HIGH. **New?** YES.
+
+### Other RJCHC / MCH programmes enumerated from the sitemap (leads, not yet verified — for the parent finder)
+From `https://www.hamiltonhealthsciences.ca/page-sitemap.xml` (LOADED-OK, `lastmod 2026-08-17`), under Developmental Pediatrics & Rehabilitation and Pediatrics:
+`smartstart-hub` · `preschool-communication-services` · `infant-parent-program` · `cleft-lip-palate-program` · `spina-bifida-clinic` (and Acquired Spinal Cord Injury clinic) · `spasticity-clinic` · `neuromuscular-clinic` · `neurodiagnostics-clinic` · `developmental-pediatrics-clinic` · `specialized-developmental-behaviour-services` · `autism-spectrum-disorder-diagnostic-hub` · `support-and-care-for-complex-autism-and-neurodevelopmental-disorders` · `feeding-swallowing-clinic` · `extensive-needs-service` · `child-advocacy-and-assessment-program` · `pediatric-chronic-pain` · `ophthalmology-clinic` · `voice-clinic` · `childrens-exercise-and-nutrition-centre` · `quality-of-life-and-advanced-care-program`.
+Adult side: `areas-of-care/rehabilitation/outpatient/prosthetics-orthotics/` (with its own `funding/` child page — likely ADP-relevant) · `acquired-brain-injury-services` · `regional-rehabilitation-centre`.
+**SmartStart Hub and the ASD Diagnostic Hub and Extensive Needs Service are the three I would chase next** — all are named provincial programmes with a Hamilton delivery agent, exactly this finder's remit. Handing them to the parent rather than expanding scope.
 
 ## ITEM 5 — VISION / HEARING / DEAF-SERVING BODIES
 
