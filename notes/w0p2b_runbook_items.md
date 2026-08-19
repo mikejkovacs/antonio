@@ -173,3 +173,15 @@
     data, sitemaps, JSON APIs and same-origin fetch instead. This is the first clean efficiency
     measurement in the wave, and it should be compared against item 16's caveat (an area swept under
     a delegation cap has a bounded count, not an efficient one).
+31. **A carried agency's own LIVE page can be the stale source** (measured twice, same day:
+    Surrey Place's relaunched site and Empower Simcoe's Family Relief page both route families
+    to respiteservices.com, dead since 2025-04-01). URL-rot checking misses this class entirely —
+    the page loads fine; it's the ROUTE on the page that is dead. Both instances were caught only
+    because a verifier FOLLOWED the link instead of confirming the page loaded. → F3/freshness:
+    the check for a routing page is "does its destination still exist", not "does it 200".
+32. **Catchment fixes are per-row verdicts, never a sweep** (measured, Simcoe: 17 of ~22 rows
+    omit the separated cities and need edits, but FIVE are genuinely sub-county and a blanket
+    "add Barrie/Orillia" pass would corrupt them — including two specialized-transit rows where
+    the wrong catchment books a family a ride that won't come). The Karis lesson runs in both
+    directions: a catchment written from the onboarding area's perspective can under-claim OR
+    the fix can over-claim.

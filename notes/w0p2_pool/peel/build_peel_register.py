@@ -68,6 +68,10 @@ ALIASES = [
     # one row rather than silently duplicated. NB "Next Step to Active Living", "Luso" and
     # "Applewood" are DIFFERENT adult day programmes and are deliberately not in this group.
     {"adult day", "ads adult day including is s seniors virtual"},
+    # Sai Dham Food Bank — the orchestrator's record (named for its two disability streams) and
+    # finder 10's (named for the org) are the same body under different dispositions. Found by
+    # the collision report, which is what it exists for.
+    {"bank dham disabled food for physically sai seniors taaza", "bank canada dham food sai"},
 ]
 
 
