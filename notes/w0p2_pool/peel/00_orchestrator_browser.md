@@ -1945,3 +1945,71 @@ correct route into client services still needs capturing → verification item.
 Item 2 (the Rubicon VPR registration portal, a JS app) and item 5 (whether Caledon OPP participates
 in any vulnerable-persons registry) are **assigned to finder 09**, whose brief covers the whole
 emergency-services axis. Recorded so the next session does not assume they were missed.
+
+---
+
+## 29. CONSUMING THE SEAC ROSTERS — the pipeline defect the critic named, worked rather than noted
+
+Critic §1.11: `04_sub_schoolboards.md` holds the **DPCDSB and PDSB Special Education Advisory
+Committee rosters** — the list of organisations Peel parents actually sit beside — and **six named
+Peel-serving disability organisations were collected and never entered the register.**
+*"A modality that collects an enumeration another modality never consumes is a pipeline defect, not a
+coverage defect — but the effect is identical."* Worked here so it stops being either.
+
+The full DPCDSB SEAC roster, from the sub-agent's file: **Abilities to Work · Autism Ontario Central
+West · Brampton Caledon Community Living · FASworld Canada – Peel Chapter · Fragile X Research
+Foundation of Canada · Kerry's Place · Learning Disabilities Association of Peel Region · OPVIC ·
+Sawubona Africentric Circle of Support · VOICE for children who are Deaf and Hard of Hearing.**
+Meetings **10/yr, third Tuesday 7–9 pm, hybrid**, Brampton room at the Central Board Office.
+**A SEAC roster is a curated list of the disability organisations a board considers its community's
+representatives — it is a better index than most directories and it costs nothing to read.**
+
+### 29a. ⚑ FASD Connection Peel — the SEAC name is STALE, and the real body is not in Peel's own directory
+The roster lists **"FASworld Canada – Peel Chapter"**. That name does not resolve to a live Peel body
+(`fasworld.ca` does not resolve). What does exist is **FASD Connection Peel**, Mississauga —
+independently confirmed on **FASD ONE's provincial support-group list**
+(`fasdontario.ca/service-areas/intervention-and-support/support-groups/` — LOADED-OK), verbatim:
+> "**FASD Connection Peel** — Location: Mississauga, ON — Contact: **Nancy Jane Johnson** at
+> **info@fasdconnection.ca**"
+Described elsewhere as *"a community of caregivers and educators… to encourage and equip others
+living and supporting individuals with FASD in the Region of Peel"*, running webinars, **monthly
+support-group check-ins**, and access to local FASD professionals.
+**⚠ Evidence of current operation is WEAK and I am not going to dress it up: `fasdconnection.ca` does
+not resolve from here** (curl HTTP 000; WebFetch `ENOTFOUND`; the browser refuses the navigation).
+It is listed on a live provincial network page, which is a real independent source, but a dead
+domain is a dead domain. **→ NEEDS-VERIFICATION, not SHIP.**
+**Why it still matters more than its confidence suggests:** `snipeel.ca`'s **FASD node has three
+records** — Breaking the Cycle, ErinoakKids' FASD Worker Service, and FASD Ontario — and **not one
+local family organisation.** The SEAC roster knew about one and the disability directory does not.
+**That is the SEAC layer earning its keep**, and it is the argument for making SEAC rosters a
+standing source rather than a school-board footnote.
+**Also confirmed on the same page, and useful cross-area:** a **Halton FASD Parent/Caregiver Support
+Group** in Burlington (Mary Ann Bunkowsky, 905-978-0826) — relevant to Halton, not Peel, recorded so
+it is not lost.
+
+### 29b. OPVIC — Ontario Parents of Visually Impaired Children
+`https://opvic.ca/` — **LOADED-OK, HTTP 200**. Quoted target population:
+> "Are you the **parent, guardian or family member of a child or youth who is blind, has low vision,
+> is deafblind, or who has vision loss and other disabilities** anywhere in Ontario?"
+Province-wide, with published sections for **Short Term Programs @ W. Ross MacDonald**, resources, a
+newsletter, a forum, SEAC and TVI material. **Province-wide, so under the reuse rule it is authored
+ONCE at the provincial tier and applies everywhere** — which makes it worth more than a Peel row, in
+the same way the Deaf-serving bodies are (§14b). Its SEAC seat is what puts it in front of Peel
+parents. **→ NEEDS-VERIFICATION** (programme-level eligibility and contact not yet read).
+
+### 29c. The two I could not settle, stated plainly rather than left implied
+**Abilities to Work** (SEAC contact kevin.wilson@abilitiestowork.com) and **Sawubona Africentric
+Circle of Support** (Topaz Hines; ALT Felix Isawode / Shay Osobu; ALT Dawnia Wade) — **neither
+`abilitiestowork.com` nor `sawubona.ca` resolves**, and I did not spend further search budget on
+them. **Both remain unworked leads, not absences.**
+Two reasons to prioritise them anyway: **Abilities to Work** is an employment body, and finder 04
+recorded that **no dedicated Peel disability-employment agency surfaced** in the whole sweep;
+**Sawubona Africentric Circle of Support** is the only **Africentric** disability body named anywhere
+in this pool, in a region where that matters. **Handed to the build session as named leads with a
+named starting point — a board's SEAC secretary can supply current contact details for its own
+committee members, which is a cheaper route than searching.**
+
+**Also from the roster, already in the register:** Autism Ontario Central West, Brampton Caledon
+Community Living, Kerry's Place, LDA Peel Region, Fragile X Research Foundation of Canada, and
+**VOICE for children who are Deaf and Hard of Hearing** — the last of which is a **third** Deaf-serving
+body for the population the Toronto dossier says we carry none of.

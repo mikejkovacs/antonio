@@ -527,3 +527,35 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: A second benefit that arrives with the first and requires no application — so a row naming only the rebate understates what the applicant gets. Also settles the §6b lead. ⚠ Found on mississaugahaltonhealthline.ca, one of the two indexes nobody swept; the City's own page names the programme but does not say it is automatic, and publishes no rebate amount at all.
 SOURCE_SECTION: 00_orchestrator_browser.md §28b
+
+### 34. FASD Connection Peel
+KIND: provider
+CATCHMENT: "Region of Peel"; located in Mississauga
+DISABILITY_HOOK: "a community of caregivers and educators with a mission to encourage and equip others living and supporting individuals with FASD in the Region of Peel"
+AGES: not published
+COST: not published
+ROUTE: contact Nancy Jane Johnson, info@fasdconnection.ca; monthly support-group check-ins and webinars
+URLS: https://fasdontario.ca/service-areas/intervention-and-support/support-groups/ — LOADED-OK (independent provincial source) · https://fasdconnection.ca/ — DOES NOT RESOLVE (curl HTTP 000, WebFetch ENOTFOUND, browser navigation refused)
+CONTACT: Nancy Jane Johnson, info@fasdconnection.ca
+CURRENCY_EVIDENCE: ⚠ WEAK — listed on FASD ONE's live provincial support-group page, but its own domain does not resolve and the page carries no update date
+FINDER_CONFIDENCE: low-medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Recovered by consuming the DPCDSB SEAC roster, which the critic found was collected and never used. The roster's own name for it — "FASworld Canada – Peel Chapter" — is stale. Matters more than its confidence suggests: snipeel.ca's FASD node holds three records and NOT ONE local family organisation, so the SEAC layer found what the disability directory missed. Do not ship until the domain or a current contact is confirmed.
+SOURCE_SECTION: 00_orchestrator_browser.md §29a
+
+### 35. OPVIC — Ontario Parents of Visually Impaired Children
+KIND: provider
+CATCHMENT: "anywhere in Ontario" — province-wide; holds a seat on the Dufferin-Peel Catholic DSB SEAC
+DISABILITY_HOOK: "Are you the parent, guardian or family member of a child or youth who is blind, has low vision, is deafblind, or who has vision loss and other disabilities anywhere in Ontario?"
+AGES: children and youth
+COST: not read
+ROUTE: supporter sign-up / newsletter / forum on the site; SEAC seat at DPCDSB
+URLS: https://opvic.ca/ — LOADED-OK (HTTP 200)
+CONTACT: not read (site has a Contact Us section)
+CURRENCY_EVIDENCE: live site with active programme sections (Short Term Programs @ W. Ross MacDonald, SEAC, TVI)
+FINDER_CONFIDENCE: medium
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Province-wide, so under the reuse rule it is authored ONCE at the provincial tier and applies to every covered area — worth more than one area's coverage. Also part of the vision/deafblind axis. Needs programme-level eligibility and contact before shipping.
+SOURCE_SECTION: 00_orchestrator_browser.md §29b
