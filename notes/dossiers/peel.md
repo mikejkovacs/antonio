@@ -879,3 +879,14 @@ organisations for 1.5 million people — and leaves it with 288 catalogued candi
 dispositioned, five axes swept that nobody had looked at, and six self-corrections against the
 orchestrator's own work of which the orchestrator caught one. Every absence asserted in this area was
 eventually refuted. That is the finding to carry forward.**
+
+---
+## Addendum (coordinator, 2026-08-19, post-close-out)
+One axis-3 sub-agent landed AFTER the register froze at P288:
+`notes/w0p2_pool/peel/10_sub_a_axis3_agencies.md` — 16 structured records, 11 evidence-complete
+(9 SHIP), headed by **Peel Behavioural Services' Preventative Sexual Health Education Program**
+(18+, DSO-referral-only, ⚠ currently pausing new referrals — phrase accordingly), plus Kerry's
+Place's Peel-delivered PEERS/dating-skills and safety curricula, and three wp-json-exhaustive
+agency absences. Its records are NOT in peel_pool.csv; the build session must consume this file
+alongside the register. Four BROWSER-NEEDED items at its top (BCCL and Karis are blocked, active,
+and carry NO absence claim).
