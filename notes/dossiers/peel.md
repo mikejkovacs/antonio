@@ -4,7 +4,7 @@
 This dossier is written to be read cold. Where it stops, it says so.
 
 Pool: `notes/w0p2_pool/peel/` (2.0 MB, 39 files, uncurated, with hunt records).
-Register: `notes/w0p2_pool/peel/peel_pool.csv` — **250 candidates** (header byte-identical to `toronto_pool_PARTIAL.csv`; ids sequential P001–P250), built by
+Register: `notes/w0p2_pool/peel/peel_pool.csv` — **263 candidates** (header byte-identical to `toronto_pool_PARTIAL.csv`; ids sequential P001–P250), built by
 `notes/w0p2_pool/peel/build_peel_register.py`, which is committed alongside it because its dedup
 rule is a judgement, not a detail.
 
@@ -14,18 +14,18 @@ rule is a judgement, not a detail.
 
 | | |
 |---|---|
-| Modalities run | **6 measured + gap-fill + adversarial critic** |
+| Modalities run | **6 measured + gap-fill + adversarial critic + a post-critic axis sweep** |
 | Agents | 7 finders + 1 extract-completer + 1 gap-filler + ~10 declared sub-agents + 1 Fable critic |
-| Candidates surfaced | **250 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
-| Proposed dispositions | 121 SHIP · 57 NEEDS-VERIFICATION · 23 ABSENCE · 21 OUT-OF-SCOPE · 17 DEPTH · 9 PHONE · 2 ALREADY-SHIPPED |
-| ⚠ Verification queue | **79 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
+| Candidates surfaced | **263 consolidated**, of which **25 were found independently by two or more modalities** (one — Peel Respite Services — by **four**) |
+| Proposed dispositions | 127 SHIP · 62 NEEDS-VERIFICATION · 24 ABSENCE · 21 OUT-OF-SCOPE · 18 DEPTH · 9 PHONE · 2 ALREADY-SHIPPED |
+| ⚠ Verification queue | **80 records flagged `NO-ELIGIBILITY-PROSE`** — the honest measure of how much is *found* versus *verified* |
 | Row corrections found | **20+ across seven correction files**, including three that change who administers a carried row |
 | New rows built | **0** — this was a sweep, not a build |
 | Phone-ledger lines added | **15** (orchestrator + finders) |
 
 **Peel entered this sweep as the thinnest area we cover: 10 local programs and 10 local
 organisations for ~1.5 million people**, against Toronto's 37 rows and Halton's 83. The gap is real
-and much larger than 250 candidates makes it look, because Peel's own special-needs directory
+and much larger than 263 candidates makes it look, because Peel's own special-needs directory
 carries **406 records** for the area (§4).
 
 **But the sweep's most valuable output is not the count.** It is three things: what is *wrong* in the
@@ -373,10 +373,10 @@ register and the per-modality extracts.
 
 - **No rows were built and no golden gate was run.** The gate is a paid stop point needing owner
   approval and a spend estimate.
-- **79 of 250 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
+- **80 of 263 records are flagged `NO-ELIGIBILITY-PROSE`.** That is the verification queue and it is
   why none of this is shippable as-is. **A record without quoted eligibility is a lead, not a row** —
   this project's most-repeated trap is a programme whose title implies our population while its
-  eligibility excludes it. Read against 121 SHIP, the honest reading is that the sweep found a great
+  eligibility excludes it. Read against 127 SHIP, the honest reading is that the sweep found a great
   deal and verified a fraction of it.
 - **`snipeel.ca`'s 406 records are NOT enumerated to the six-test bar.** The interface, community IDs,
   taxonomy, counts and absence of a cap are established, and six nodes were read. **The remaining
@@ -546,7 +546,7 @@ spots (Indigenous, francophone, EarlyON specialized, fee-for-service DS).
 
 ### 10a. The honest state of this area
 - **NOT converged.** Three finds against a ≤2 bar, five axes named, six index-passes outstanding.
-- **250 candidates** in the register; **79 still lack quoted eligibility.**
+- **263 candidates** in the register; **80 still lack quoted eligibility.**
 - **The `snipeel.ca` tail is UNVERIFIED, not dispositioned** — a 20-record audit of my own name-triage
   (§27 in the browser file) measured a **5–15% error rate** and recovered a non-profit adult day and
   vocational programme I would have dropped. **213 records remain triaged by a method the bar
@@ -555,3 +555,85 @@ spots (Indigenous, francophone, EarlyON specialized, fee-for-service DS).
   five.** Three were cases of inferring from a pattern — that rebates stack, that a programme was
   unfindable, that an area code was wrong — rather than checking a source. **That is the durable
   finding of this run and it belongs in the runbook, not just in this dossier.**
+
+## 11. The post-critic axis sweep (finder 09) — two of five axes closed, and they were the big ones
+
+Spawned against the critic's five named zero-coverage axes plus its §3.1 (the two unswept
+healthlines). It produced a **40 KB findings file and then stalled before writing its extract** — so
+the orchestrator consumed its findings into `09_axes_extract.md` (13 records) and wrote the per-axis
+verdicts, rather than repeat the exact pipeline defect the critic had just named.
+
+| axis | verdict |
+|---|---|
+| 1. Emergency-services disability registration | **SWEPT — 6 new + 1 correction** |
+| 2. Justice-system involvement | **SWEPT — 6 new, all of them** |
+| 3. Sexuality / relationships / abuse prevention for people with DD | **NOT SWEPT** — sub-agent returned a stub |
+| 4. DTC / RDSP / tax-filing help | **NOT REACHED** |
+| 5. Food security with a disability hook | **NOT REACHED** (two providers pre-found by the orchestrator) |
+| 6. The two healthlines | **interface + caps established, partially mined; no systematic taxonomy sweep** |
+
+### 11a. Axis 1 — Peel does not have "a" vulnerable-persons registry. It has FIVE.
+**Five registries run by four responder organisations, plus two wandering-technology programs, and no
+two share a catchment, an eligibility gate, a renewal rule or a responder.** The critic found two;
+this sweep found the rest.
+- **A Mississauga or Brampton family should register with TWO bodies** — the police *and* their city's
+  fire service. **A Caledon family has no police registry at all** (OPP runs none — now a *verified*
+  absence by the off-host protocol, upgraded from the critic's search-negative), and their tracking
+  option is the only **paid** one.
+- **Three registries, three renewal regimes:** Mississauga Fire expires silently after one year;
+  Brampton Fire the same; the police registry emails a reminder and runs **yearly under 18, every two
+  years over 18**. **Two of the three will lapse without telling anyone.**
+- **Brampton Fire's form is the most disability-explicit in Peel — it names autism twice, split by
+  verbal status.** Mississauga Fire's is the narrowest and **names neither autism nor dementia.**
+- **⚠ Project Lifesaver Caledon costs $400 up front plus $10/month.** Every registry is free; this is
+  not. A caregiver told to "register with Project Lifesaver" without that would be misled.
+- **⚑ A correction to the critic's own find:** the police registry's eligibility is **broader than
+  peelpolice.ca states** — the healthline record for the same registry also names **brain injury,
+  mental-health conditions and physical conditions**. A row built on the police page alone would tell
+  an ABI or serious-mental-illness family they do not qualify.
+
+### 11b. Axis 2 — "a DD adult in a Peel courthouse" is now answerable
+The critic called Peel's answer *"currently unstatable"*. It is not.
+- **Peel Alternative Resolution Court** — a therapeutic court whose own description names *"mental
+  illness, developmental and intellectual delay, dual diagnosis, concurrent disorders"*. ⚠ Its
+  currency is the weak leg (the source item is 2019) and it ships as NEEDS-VERIFICATION.
+- **★ CMHA Peel Dufferin's Mental Health and Justice Services** — *"A Grenville and William Davis
+  Courthouse, 7765 Hurontario Street, Brampton, **Room 321**, Monday-Friday 8:30am – 4:30pm.
+  Phone: 416-735-2965."* **A staffed, room-numbered, weekday-hours office inside the courthouse**,
+  with five streams including a **Family Support** stream for *"loved ones"* — our exact user.
+- **Peel Regional HSJCC** — published co-chairs and a **26-organisation roster** that is itself an
+  enumeration of Peel's justice-adjacent service layer. **Four of the 26 have zero pool records.**
+- **FASD Diagnostic Clinic (CMHA Peel Dufferin)** — fills the gap the critic named. ⚠ **And the
+  finding beneath it: an FASD *diagnostic* clinic is filed under *justice*, not developmental
+  services.** A family seeking an assessment would never look at a justice page.
+- **Dual Diagnosis Justice Case Managers** — *"All our services are provided based on a referral from
+  Developmental Services Ontario (DSO)."* **So a Peel family whose DD adult is charged should be told
+  to contact DSO Central West, not only a lawyer.** The Peel host agency is unnamed; finder 09
+  explicitly declined to infer it, which was right.
+
+### 11c. The method finding, and it confirms the critic's §3.1
+**Both healthlines carry a taxonomy node literally called "Wandering."** Six records on one instance,
+five on the other. **That single node name is the whole of axis 1, pre-enumerated by someone else, on
+the two indexes nobody swept.** The healthline layer is not optional polish — for a two-OH-region area
+it is two passes, and it holds whole axes the community index does not.
+
+---
+
+## 12. Where Peel actually stands
+
+**NOT CONVERGED, and the remaining work is now named rather than suspected.**
+- **Three of the critic's five axes are still unswept** (sexuality/relationships, DTC/RDSP, food
+  security), and **no second critic pass has run** — so convergence has not been re-tested since the
+  axis sweep added 13 records.
+- **The `snipeel.ca` tail (213 records) remains triaged by a method the bar forbids**, with a measured
+  5–15% error rate.
+- **No systematic taxonomy sweep of either healthline has been done**, and both have now produced
+  material finds for every agent that has looked at them.
+- **80 of 263 candidates still lack quoted eligibility.**
+- **No rows were built and no golden gate was run.**
+
+**What this area has produced that is worth more than its row count:** a coverage cell that inverts
+Toronto's answer (`respite_provider`), a disability directory of 406 records nobody knew existed, a
+whole emergency-services layer that was invisible to the sweep's own frame, a courthouse office a
+family can walk into, and **five corrections to the orchestrator's own work of which the orchestrator
+caught one.**
