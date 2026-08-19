@@ -1,3 +1,485 @@
 # York W0P2 — Finder 04 — PROVINCIAL PROGRAM → LOCAL DELIVERY AGENT — CANDIDATES
 
 STATUS: IN PROGRESS (2026-08-19). Written early per brief v1.13; re-saved as work proceeds.
+Every search string ended with "Ontario" (York/UK namesake trap).
+
+---
+
+### Maple Youth Wellness Hub (Youth Wellness Hubs Ontario — York Region site)
+- **What it is:** York Region's Youth Wellness Hubs Ontario (YWHO) site — a free walk-in
+  Integrated Youth Services hub for mental health, substance use, primary care and social supports.
+- **Who runs it:** **York Hills Centre for Children, Youth and Families** is the named lead/primary
+  partner (provincial program, locally delivered). Partners named on York Hills' own YWHO page:
+  360Kids, Canadian Mental Health Association (York Region & South Simcoe).
+- **Catchment:** "Integrated Youth Services (IYS) for young people all across York Region"
+- **Disability hook:** ⚠ **NO DISABILITY-SPECIFIC ELIGIBILITY PROSE FOUND.** The hub page names no
+  developmental/neurodivergence stream. In-scope status rests on the serious-mental-health route
+  only; a verifier must decide. Flagged NO-ELIGIBILITY-PROSE (disability).
+- **Ages:** "aged 12 to 25" (and their families)
+- **Cost:** "These services are free of charge" · "no health card is required"
+- **How to apply:** "available on walk-in or appointment"; Mon–Fri 10:30am–6pm
+- **URLs:** `https://youthhubs.ca/site/maple-youth-wellness-hub` — LOADED-OK ·
+  `https://www.yorkhills.ca/services/youth-wellness-hubs-ontario/` — LOADED-OK ·
+  `https://youthhubs.ca/ywho-sites` — not fetched
+- **Contact:** 9401 Jane St, Building A, Unit 321, Vaughan ON L6A 4H9 · 905-503-4946 ·
+  Nsingh@yorkhills.ca (from youthhubs.ca site page). YWHO Manager Nina Singh 289-380-2662
+  (from yorkhills.ca).
+- **Currency evidence:** youthhubs.ca site page carries a live August 2026 calendar; opening
+  announced as one of 10 new provincial hubs.
+- **Confidence:** MEDIUM-HIGH — entity, contact, catchment, ages, cost and currency all met; test 4
+  (disability hook) NOT met from the source.
+- **Modality + provenance:** search "Youth Wellness Hubs Ontario York Region site location" → the
+  provincial site directory → the lead agency's own page.
+- **New?** YES — neither the hub nor York Hills appears in the York inventory.
+
+### ⭐ York Hills Centre for Children, Youth and Families (the agency behind the hub)
+- **What it is:** York Region's largest children's/youth mental health agency; the local delivery
+  body for several provincially-structured child-and-youth streams.
+- **Who runs it:** independent non-profit (charity), York Region.
+- **Catchment:** York Region; head office in Aurora.
+- **Disability hook:** ⚠ **NO ELIGIBILITY PROSE QUOTED YET** — the service list is strongly
+  in-population (Birth to Six, Day Treatment, Therapeutic Live-In Care, Respite Services, Complex
+  Transition Fund, COMPASS, CCAAS) but I did not load an eligibility page. NO-ELIGIBILITY-PROSE.
+- **Ages:** 0–18 (per third-party description; not yet quoted from the org's own page)
+- **Cost:** child and youth mental health services described as free of charge (third-party source)
+- **How to apply:** "Intake" and "Family Navigation" are named services on the org site.
+- **URLs:** `https://www.yorkhills.ca/services/youth-wellness-hubs-ontario/` — LOADED-OK ·
+  `https://www.yorkhills.ca/` — not directly fetched
+- **Contact:** 402 Bloomington Road, Aurora, Ontario L4G 0L9 · 905-503-9560 · toll-free
+  1-866-536-7608 · yorkhills@yorkhills.ca (from the YWHO page footer)
+- **Currency evidence:** live site, current YWHO program page.
+- **Confidence:** MEDIUM — org existence and contact are solid; the MCCSS **Lead Agency**
+  designation for York child/youth mental health is ASSERTED by third parties but I could NOT
+  confirm it from a provincial source (see hunt record). Also relevant: a 211 Ontario record names
+  York Hills as running **"York Region Centralized Children's Respite Services"** — a centralized
+  children's respite access function the project does not carry.
+- **Modality + provenance:** reached via the YWHO lead-agency question.
+- **New?** YES — not in the York inventory.
+
+### ⭐ Ontario Structured Psychotherapy (OSP) — CMHA York Region and South Simcoe is the Network Lead Organization
+- **What it is:** the provincial free-CBT program; York's delivery network is led by a community
+  agency rather than a hospital — unusual and worth carrying.
+- **Who runs it:** **Canadian Mental Health Association, York Region and South Simcoe**
+  (provincial program delivered locally). Quoted: *"Canadian Mental Health Association York Region
+  and South Simcoe is the first and only community agency selected to lead OSP as a Network Lead
+  Organization in Ontario."* Delivery partners named: **Across Boundaries** and **HF Care**.
+- **Catchment (quoted):** "York Region, South Simcoe, North York, North Etobicoke, and Malton."
+  ⚠ Another catchment a York municipality list cannot express — it crosses into Toronto and Peel.
+- **Disability hook:** ⚠ eligibility is *"Ontario residents aged 18+, experiencing depression or
+  anxiety symptoms"* — a mental-health-condition gate, NOT a serious-mental-illness gate and not a
+  disability gate. **Flagged NO-ELIGIBILITY-PROSE (disability hook not met).** A verifier must
+  decide whether this clears the project's scope test; my read is it likely does NOT on its own,
+  but it is high-value ROUTING knowledge for York.
+- **Ages:** 18+ (teens 15–17 routed to BounceBack Ontario)
+- **Cost (quoted):** "Fully funded by the Government of Ontario. There are no fees, and no cost to you."
+- **How to apply:** online self-referral form, or provider referral via eReferral
+- **URLs:** `https://cmha-yr.on.ca/get-support/osp/` — LOADED-OK ·
+  `https://cmha-yr.on.ca/get-support/osp-info-for-care-providers/` — not fetched ·
+  `https://cmha-yr.on.ca/wp-content/uploads/2024/02/OSP-Reference-Pamphlet.pdf` — not fetched
+- **Contact:** 905-841-3977 · toll-free 1-866-345-0183 · osp-referral@cmha-yr.on.ca ·
+  crisis 1-855-310-COPE (2673) / 9-8-8
+- **Currency evidence:** live program page with current referral routes and language streams.
+- **Confidence:** HIGH on the designation and contact; LOW that it clears the disability scope test.
+- **Modality + provenance:** search "Ontario Structured Psychotherapy program York Region Ontario
+  lead organization referral".
+- **New?** YES — CMHA York Region & South Simcoe is not in the York inventory (the orchestrator's
+  B5 flagged it as a Streamlined Access partner lead for finder 06; **this adds a second,
+  independent provincial designation to it**).
+
+### Ontario Health atHome — Central (York's home & community care body) [cell `oh_athome_branch`]
+- **What it is:** the single provincial organisation coordinating home care, long-term-care
+  placement and community-service navigation; York sits in its **Central** area.
+- **Who runs it:** Ontario Health atHome (provincial, delivered from local offices). Official
+  current name CONFIRMED as **"Ontario Health atHome"** from its own site.
+- **Catchment:** ⚠ **the Central area page publishes NO catchment/boundary prose** — quoted, all it
+  says is *"We are Ontario Health atHome, a single organization coordinating local home and
+  community care, long-term care placement and help finding services in the community."* The area
+  is identified only by its office list. Boundary/split question handed to sub-agent B (see below).
+- **Disability hook:** not yet quoted — pending sub-agent B (School Health Support Services is the
+  0–18 disability route).
+- **Ages:** all ages
+- **Cost:** publicly funded
+- **How to apply:** self-referral or provider referral by phone
+- **URLs:** `https://ontariohealthathome.ca/` — LOADED-OK ·
+  `https://ontariohealthathome.ca/region/central/` — LOADED-OK ·
+  `https://ontariohealthathome.ca/find-my-local-office/` — LOADED-OK (postal-code lookup + map;
+  the office detail is JS-loaded and did not render to a text extractor)
+- **Contact / OFFICES (from the Central area page):**
+  - **Markham (corporate office)** — 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8
+  - **Newmarket** — 1100 Gorham Street, Unit 1, Newmarket, ON L3Y 8Y8
+  - **North York** — 45 Sheppard Avenue East, Suite 600, North York, ON M2N 5W9
+    ⚠ the Central area therefore extends INTO Toronto (North York), not just York Region.
+  - Main 1-833-515-1234 · Toll-free 1-888-470-2222 · Patient Experience 905-948-1872 ext. 7230 ·
+    Fax 416-222-6517 / 905-952-2404 · TTY 711
+  - Newmarket office direct (third-party listing, needs first-party confirmation): Toll free
+    1-888-470-2222, office 905-895-1240, admin Mon–Fri 8:30am–8:30pm, walk-in Mon–Fri 8:30am–4:30pm
+- **Currency evidence:** live site, current office list; no page date published.
+- **Confidence:** HIGH on name + offices; **the two-branch/split question and the 0–65 service
+  detail are NOT settled by me — see sub-agent B.**
+- **Modality + provenance:** direct URL probing of the provincial body's own site.
+- **New?** The branch is named in the inventory's header line ("OH atHome: Central") but there is
+  no row; the coverage cell is undispositioned.
+
+### FASD Key Services and Support Coordination — Catulpa Community Support Services (serves York)
+- **What it is:** the MCCSS-funded FASD worker / key-services coordination program.
+- **Who runs it:** **Catulpa Community Support Services** — a Simcoe-based agency whose FASD
+  catchment explicitly includes York Region (an out-of-area body serving York = IN scope).
+- **Catchment:** "Simcoe County and York Region families"
+- **Disability hook:** FASD is the eligibility condition; support is built for "children/youth with
+  FASD or possible FASD". ⚠ prose so far taken from a search snippet — **must be re-quoted off the
+  Catulpa page before shipping.**
+- **Ages:** "up to the age of 18 (or 21 if still in school)"
+- **Cost:** "There is no fee for eligible children, adults or families for FASD services."
+- **How to apply:** pending
+- **URLs:** `https://catulpa.on.ca/fetal-alcohol-spectrum-disorder-key-services-supports/` — NOT YET LOADED
+- **Contact:** pending
+- **Currency evidence:** pending
+- **Confidence:** MEDIUM-LOW pending a first-party page load.
+- **Modality + provenance:** search "FASD worker York Region Ontario agency".
+- **New?** YES — Catulpa is known to the project only as Simcoe's Passport agency; its York FASD
+  catchment is not carried.
+
+### ⭐ Regional Complex Care Services — Catulpa Community Support Services (catchment INCLUDES York Region)
+- **What it is:** the MCCSS regional service that supports children/youth approved for **Complex
+  Special Needs (CSN) funding** — the high-needs escalation tier above local coordinated service
+  planning.
+- **Who runs it:** Catulpa Community Support Services (Barrie-based; provincially-funded regional
+  lead whose catchment covers York — an out-of-area body serving York, explicitly IN scope).
+- **Catchment:** referral agencies named by region — **"Simcoe County & York Region"**, Durham
+  Region, Peterborough Counties and City of Kawartha Lakes, Northumberland.
+- **Disability hook (quoted):** *"Regional Complex Care Services support children and youth (under
+  the age of 18) who have been approved for complex special needs funding by the Ministry of
+  Children, Community and Social Services."* Eligibility: *"Families with children and youth
+  (under the age of 18) requiring long-term, specialized services or supports for day-to-day
+  activities, and who have support from their local Coordinated Service Planning to develop a
+  Coordinated Service Plan and have had a CSN Resource review that has been confirmed eligible for
+  Complex Special Needs funding."*
+- **Ages:** under 18
+- **Cost (quoted):** *"Funding is provided by the Ministry of Children, Community, and Social
+  Services. There is no fee for this service."*
+- **How to apply (quoted):** *"Referral for Regional Complex Care Services is facilitated through
+  the local Coordinated Service agencies."* — for York that is CTNSY.
+- **URLs:** `https://www.catulpa.on.ca/programs/regional-complex-care-services` — LOADED-OK ·
+  parent `https://www.catulpa.on.ca/` — LOADED-OK
+- **Contact:** Tammy Ingram, Program Assistant — (705) 733-3227 ext. 2504 · tingram@catulpa.on.ca
+- **Currency evidence:** site last published **Wed 05 Aug 2026** (Webflow build stamp read off the
+  HTML) — the whole site is current.
+- **Confidence:** HIGH — all six tests met.
+- **Modality + provenance:** enumerated Catulpa's `/programs/*` link graph off the homepage HTML
+  after the branded 404 (the site is a Webflow RELAUNCH — old `/fetal-alcohol-…` URLs 404 because
+  they MOVED, not because the programs ended; brief rule applied).
+- **New?** YES — Catulpa is known to the project only as Simcoe's Passport agency.
+
+### ⭐ Regional Service Resolution Process — Catulpa (catchment INCLUDES York Region)
+- **What it is:** the escalation/appeal-like table for children and youth whose needs exceed what
+  the local system can resolve. Directly product-relevant: it is the named next step when a York
+  family is stuck.
+- **Who runs it:** Catulpa Community Support Services (regional lead, MCCSS-funded).
+- **Catchment:** *"Simcoe County, York Region, Durham Region, Peterborough County, Northumberland
+  County, Haliburton County, and the City of Kawartha Lakes"* — York explicitly named.
+- **Disability hook (quoted):** *"helps to provide consistent, transparent, and equitable
+  decision-making in situations where the needs of a child or youth (under the age of 18) and their
+  family are extensive or of longer duration and are beyond the resources available in the local
+  community."* Eligibility: *"available to children, youth, and families supported by the Intensive
+  Service Coordination Service in their local area, but who still have unresolved needs."*
+- **Ages:** under 18
+- **Cost (quoted):** *"There is no fee for this service."*
+- **How to apply (quoted):** *"A referral is through local Intensive Service Coordination Services
+  only. Families or service providers (with consent) may self-refer to Intensive Services
+  Coordination."*
+- **URLs:** `https://www.catulpa.on.ca/programs/regional-service-resolution-process` — LOADED-OK
+- **Contact — ⭐ THE YORK ROUTE IS PUBLISHED HERE:** **York Region: 905-898-1171 or
+  1-866-257-9776; `ccc@yssn.ca`** (Simcoe 705-792-5740 ext. 2294; Durham 905-427-7207).
+- **Currency evidence:** site last published 05 Aug 2026.
+- **Confidence:** HIGH.
+- **New?** YES. **AND it yields a DEPTH CORRECTION to `loc_yssn_passport`/YSSN:** York's Intensive
+  Service Coordination / Children's Case Coordination line is **905-898-1171 · ccc@yssn.ca** — a
+  distinct intake from the DS Access line (905-953-8354) the orchestrator recorded.
+
+### FASD Key Services and Support — Catulpa (Simcoe County AND York Region)
+- **What it is:** the MCCSS FASD worker program — support planning for children/youth with or
+  suspected of FASD.
+- **Who runs it:** Catulpa Community Support Services.
+- **Catchment:** *"Simcoe County and York Region"* — both explicitly named as the designated
+  service area.
+- **Disability hook (quoted):** eligibility = *"Suspected or diagnosed with FASD"* and *"Reside
+  within Simcoe County or York Region"*. Program: *"Fetal Alcohol Spectrum Disorder Key Services
+  and Support workers provide services for children and youth up to the age of 18 (or up to 21
+  years of age if they remain in school)."*
+- **Ages:** to 18, or 21 if still in school
+- **Cost:** no fee; MCCSS-funded
+- **How to apply:** via **Children's Treatment Network — 1-866-377-0286**, online referral at
+  `www.ctnsy.ca`
+- **URLs:** `https://www.catulpa.on.ca/programs/fasd` — LOADED-OK ·
+  `https://catulpa.on.ca/fetal-alcohol-spectrum-disorder-key-services-supports/` — **404 (URL MOVED
+  in the Webflow relaunch, program is live)**
+- **Contact:** 1-866-377-0286 (CTN); no direct FASD email/address published on the page
+- **Currency evidence:** site last published 05 Aug 2026
+- **Confidence:** HIGH.
+- **New?** YES — FASD is a coverage category with no York row at all.
+
+### Ontario Autism Program — Urgent Response Services (URS) for York: CTNSY is the lead [DEPTH, not new org]
+- **What it is:** the OAP crisis-tier service for children/youth with newly emerged or intensified
+  high-risk behaviour.
+- **Who runs it for York:** **Children's Treatment Network of Simcoe York (CTNSY)** — ALREADY
+  CARRIED as `loc_ctn_simcoe_york`. CTNSY is the OAP **centralized intake and lead agency** for
+  York Region and Simcoe County, coordinating OAP Core Clinical Services, Caregiver-Mediated Early
+  Years, Entry to School **and** Urgent Response. It is also the lead agency for the York Simcoe
+  Autism Network (YSAN, `loc_ysan`, also carried).
+- **Catchment:** York Region and Simcoe County.
+- **Disability hook (quoted, from Catulpa's Simcoe-only sibling page — the program definition is
+  the ministry's):** *"supports eligible children and youth with Autism who are experiencing one or
+  more key high-risk behaviours that have developed or increased in the past 14 days"*; must be
+  *"Registered with the Ontario Autism Program (OAP)"*.
+- **Ages:** to 18
+- **Cost:** no fee; MCCSS-funded
+- **How to apply:** **1-866-377-0286 ext. 215** or **urs@ctnsy.ca**
+- **URLs:** `https://www.catulpa.on.ca/programs/ontario-autism-program-oap-urgent-response-services`
+  — LOADED-OK (establishes the Simcoe/York DELIVERY SPLIT: Catulpa's URS is *"Designated service
+  areas: Simcoe County"* only, so York's URS is NOT Catulpa) · `https://www.ctnsy.ca/Program-Services/URS.aspx`
+  — not yet loaded · `https://ysanetwork.ca/urgent-response/` — not yet loaded
+- **Contact:** as above
+- **Currency evidence:** pending a first-party CTNSY page load
+- **Confidence:** MEDIUM-HIGH — the designation is consistent across two sources but the URS
+  ext./email still needs a first-party CTNSY confirmation.
+- **New?** NO as an organisation — **YES as DEPTH**: the project carries CTNSY as `intake_routing`
+  but not that it is York's OAP centralized intake / URS / Entry-to-School / CMEY lead with its own
+  phone extension and email.
+
+### ⭐⭐ SmartStart Hub for York Region — the lead agency is CTNSY [SETTLES the `smartstart_or_child_access` cell]
+- **What it is (quoted):** *"a one-stop point of entry to help families in Simcoe and York find the
+  help their child or youth may require"* — the province's SmartStart Hub, York's instance.
+- **Who runs it:** **Children's Treatment Network of Simcoe York (CTNSY)** — provincial program
+  delivered locally by an organisation the project ALREADY CARRIES (`loc_ctn_simcoe_york`), but the
+  SmartStart designation itself is NOT carried.
+- **Catchment (quoted):** *"You and your child or youth live in Simcoe County or York Region"*
+- **Disability hook (quoted):** *"You have concerns about their development. No diagnosis is
+  needed"* and *"You are looking for support and services for your child and family"*. ⚠ Note the
+  deliberately low gate — no diagnosis required — which is the operationally important fact for a
+  caregiver at the start of the journey.
+- **Ages (quoted):** *"from birth up until their 19th birthday (or until completion of high school)"*
+- **Cost (quoted):** *"There is no cost for SmartStart Hub services"*
+- **How to apply:** phone **1-866-377-0286**, or the online referral form at `forms.treat.ca`;
+  service in English and French.
+- **URLs:** `https://www.ctnsy.ca/Program-Services/SmartStart-Hub.aspx` — LOADED-OK ·
+  `https://www.ctnsy.ca/Program-Services.aspx` — LOADED-OK (used to enumerate the service tree)
+- **Contact:** 1-866-377-0286 (page). ⚠ **No drop-in / in-person location is published on this
+  page** — if the orchestrator wants addresses, that is a PHONE item.
+- **Currency evidence:** CTNSY site events/news dated through **July 2026**.
+- **Confidence:** HIGH.
+- **Modality + provenance:** found by enumerating CTNSY's `/Program-Services/*` link graph from the
+  index page (curl), after the URS page's navigation listed "SmartStart Hub" as a CTNSY service.
+- **New?** YES as a designation — the inventory has NO `smartstart_or_child_access` row for York.
+  **Recommended disposition: DEPTH on `loc_ctn_simcoe_york` (or a new row), not a new organisation.**
+
+### ⭐ ADP authorizer in York for COMMUNICATION AIDS — CTN's Augmentative Communication Consultation Service (ACCS)
+- **What it is:** York/Simcoe's ADP-accredited AAC clinic — the body that must assess and prescribe
+  before a family can access ADP funding for a high-tech communication device.
+- **Who runs it:** Children's Treatment Network of Simcoe York (CTNSY).
+- **Catchment:** Simcoe County and York Region.
+- **Disability hook (quoted):** *"assists kids and youth with complex communication needs, who
+  would benefit from using an Augmentative and Alternative Communication (AAC) system to maximize
+  their communication potential."* Detailed eligibility as published: direct accessors; intentional
+  symbolic communicators with picture discrimination; receptive language significantly better than
+  expressive; more than one communication function beyond requesting; living in Simcoe or York;
+  under 19. **⚠ This is exactly the brief's MEASURED trap in reverse — the eligibility prose is
+  much narrower than the service title suggests. Carry the prose, not the title.**
+- **THE ADP FACT, quoted:** *"As an Assistive Devices Program (ADP) accredited General Level One AAC
+  Clinic, CTN's ACCS prescribes high technology communication systems for eligible kids and youth."*
+  … *"An AAC user must be assessed and prescribed a high tech communication system through an ADP
+  Accredited AAC Clinic in order to access government funding."*
+- **Ages:** up to 19
+- **Cost:** not published on the page
+- **How to apply:** online referral form, or via a Child and Family Team SLP; otherwise CTN Intake.
+- **URLs:** `https://www.ctnsy.ca/Program-Services/Augmentative-Communication-Consultation-Services.aspx`
+  — LOADED-OK
+- **Contact:** 1-866-377-0286 (no email published)
+- **Currency evidence:** CTNSY site current to July 2026.
+- **Confidence:** HIGH.
+- **New?** YES as a designation — answers part of the "who authorises ADP locally in York" question
+  for the communication-aids category. DEPTH on `loc_ctn_simcoe_york`.
+- ⚠ **Also enumerated on the same site and NOT carried (leads for the verifier / finder 06):**
+  CTNSY **Equipment Loan Program**, **Autism Spectrum Disorder Diagnostic Hub**, **School-Based
+  Rehabilitation Services (SBRS)**, **Feeding Assessment and Consultation Services**,
+  **Developmental Medical Clinic**, **Medical Behavioural Clinic**, **Neuromotor Clinic**,
+  **Spasticity Management Clinic**, **Community and Family Participation Program**, **Psychology
+  Services**. Several are named specialty clinics with their own intake.
+
+### ⭐⭐ THE `oh_athome_branch` ANSWER — and York is NOT cleanly inside one health-routing body
+**This is my most consequential structural finding and it is first-party.**
+
+Ontario Health atHome's own Ontario Health Teams page (`https://ontariohealthathome.ca/ontario-health-teams/` — **LOADED-OK**) publishes each OHT's geography. **FIVE OHTs touch York Region:**
+
+| OHT | Quoted geography |
+|---|---|
+| **Western York Region OHT** | *"Supporting a continuum of care with providers in Vaughan, Richmond Hill and King City."* |
+| **Northern York South Simcoe OHT** | *"…providers in Newmarket, Aurora, East Gwillimbury, Bradford West Gwillimbury, Georgina, New Tecumseth (Alliston, Beeton, Tottenham), Cookstown, Essa Township (including Base Borden), Township of Adjala-Tosorontio and the Town of Mono."* |
+| **Eastern York Region and North Durham OHT** | *"…providers in East York and North Durham."* ⚠ the "East York" wording is the site's, and is almost certainly eastern York REGION (Markham/Stouffville), not the Toronto neighbourhood — **flagged as a source ambiguity, do not copy it verbatim into a row.** |
+| **North York Toronto Health Partners OHT** | *"…providers in North York, Thornhill and Markham."* |
+| **Central West OHT** | *"…providers in Brampton, Bramalea, North Etobicoke, Malton and **Woodbridge**."* |
+
+**Consequences:**
+1. **A part of York Region (Woodbridge, in Vaughan) sits in the CENTRAL WEST orbit, not Central.**
+   The split I was told to look for exists — but it is at the **southwest** corner, not the north.
+   Georgina and East Gwillimbury (the northern municipalities I was told to check) are named in the
+   **Northern York South Simcoe OHT**, which is in the Central family — so **the north is NOT split
+   out**. Corroborating third-party phrasing found in search: "*the Central LHIN provides access for
+   York Region excluding west Woodbridge*" — consistent, but **third-party and legacy-LHIN framed**.
+2. **Ontario Health atHome's own `/region/central/` and `/region/central-west/` pages publish NO
+   catchment prose at all** (both LOADED-OK; verified by reading each). The areas are defined only
+   by their office lists. **There is no first-party boundary statement to cite** — this is a
+   verified absence of published catchment, established by loading both area pages plus
+   `/find-my-local-office/`.
+3. Practical routing the site does publish: **1-833-515-1234, seven days a week, 365 days a year**,
+   and the call is *automatically directed to the nearest office from the calling location*. For a
+   Woodbridge family this matters — a postal-code-based answer, not a "York Region = Central" answer.
+4. **Central area offices** (from `/region/central/`, LOADED-OK): Markham (corporate) 11 Allstate
+   Parkway, Suite 500, Markham L3R 9T8 · **Newmarket 1100 Gorham Street, Unit 1, Newmarket L3Y 8Y8**
+   · North York 45 Sheppard Ave E, Suite 600, North York M2N 5W9. **Central West office:** 199 County
+   Court Blvd., Brampton L6W 4P3 (toll-free 1-888-733-1177).
+
+- **Confidence:** HIGH that five OHTs touch York and that Woodbridge is named under Central West
+  (first-party). **MEDIUM** that this translates to a different Ontario Health atHome *office* for
+  Woodbridge home-care patients — the OHT map and the atHome area map are related but not proven
+  identical. **Recommend: carry the 1-833 number and the "nearest office by location" rule rather
+  than a municipality→branch table.**
+- **New?** The inventory records only "OH atHome: Central" as a header fact. The cell has no row.
+  **Disposition: SHIP a row for Ontario Health atHome (Central) with the Newmarket/Markham offices
+  and the 1-833 line, PLUS a caveat that Woodbridge/Vaughan may route to Central West.**
+
+---
+## ASSIGNED EXTRA AXIS — EarlyON / early-years specialized developmental streams (Toronto measured ZERO here)
+
+### ⭐⭐ York Region Early Intervention Services (EIS) — the Region IS the lead agency for ICDP and for child-care inclusion
+- **What it is:** York Region's own early-intervention branch, delivering the provincially-structured
+  **Infant and Child Development Services (ICDS)** and **Inclusion Support Services (ISS)**.
+- **Who runs it:** **The Regional Municipality of York — Community and Health Services, Family and
+  Children's Branch** (municipal delivery of a provincial program). ⚠ Note this is a DIFFERENT
+  answer from most Ontario areas, where ICDP sits with a children's treatment centre or a community
+  agency. In York the CMSM itself holds it.
+- **Catchment:** children who "live in York Region"
+- **Disability hook (quoted):** eligibility is *"from birth to school entry who live in York Region
+  and have one or more of the following: established risk — a diagnosed developmental disability,
+  disorder or medical condition, biological risk from events that occurred prior to, during, or
+  soon after a child's birth that may impact a child's development, or delays in developmental
+  functioning including signs/red flags for Autism Spectrum Disorder (ASD)."*
+- **Ages:** ICDS birth to school entry · **ISS "children with special needs from birth to age 13"**
+  in licensed child care · Neonatal Follow-up through 36 months · Autism Sibling Monitoring
+  *"children who are between birth and 36 months of age"*
+- **Cost (quoted):** *"All early intervention services are provided at no cost"* (minimal material
+  costs may apply)
+- **How to apply:** **parents self-refer by calling the KIDS Line, 1-888-703-KIDS (5437)**; licensed
+  child care providers submit a Consultation Request Form; physicians refer by fax **905-762-2115**.
+- **URLs:** `https://www.york.ca/support/childrens-services/children-special-needs` — **LOADED-OK** ·
+  `https://www.york.ca/support/childrens-services/early-years-support-services-registry` (+ `?page=1..5`)
+  — **all LOADED-OK** · `https://www.york.ca/support/childrens-services/early-intervention-services`
+  — **404 (guessed path)**
+- **Contact:** KIDS Line **1-888-703-KIDS (5437)**; fax 905-762-2115. **SIX EIS office locations —
+  Georgina, Markham, Newmarket, Richmond Hill (two offices) and Vaughan** (street addresses are on
+  the page's location block but were not transcribed by the extractor — ⚠ a verifier should pull
+  the six addresses, or it is a PHONE item).
+- **Currency evidence:** live current york.ca page; the registry it sits in is maintained for
+  professionals and lists current provider names.
+- **Confidence:** HIGH.
+- **Modality + provenance:** found via the **York Region Early Years Support Services Registry**, an
+  open referral registry for professionals — *"a resource for health, early learning and child care
+  professionals in York Region who wish to refer a young child or their family for support
+  services"* — enumerated across all 6 pages. **This is exactly the "lead-agency designation buried
+  in a registry" layer the modality exists to find.**
+- **New?** YES — the inventory carries `loc_york_community_health_services` for income support only;
+  nothing about early intervention, ICDP or child-care inclusion.
+
+### ⭐ York Region Preschool Speech and Language Program (YRPSLP)
+- **Who runs it:** named on york.ca as **"York Region Preschool Speech and Language Program"** — the
+  Ontario Preschool Speech and Language Program lead for York, and it is listed alongside EIS under
+  York Region's own Children with Special Needs page (i.e. Region-held, not agency-held).
+- **Catchment:** York Region · **Ages:** birth to school entry
+- **Disability hook (quoted, from the Region's registry):** children with *"difficulty learning to
+  communicate or interact"*
+- **Cost:** no cost (per the EIS "all early intervention services are provided at no cost" statement)
+- **How to apply:** KIDS Line 1-888-703-KIDS (5437)
+- **URLs:** `https://www.york.ca/support/childrens-services/children-special-needs` — LOADED-OK ·
+  `…/early-years-support-services-registry?page=4` — LOADED-OK
+- **Confidence:** MEDIUM-HIGH — the designation is first-party; **I did not load a dedicated YRPSLP
+  page with its own eligibility prose. NO-ELIGIBILITY-PROSE beyond the registry line.**
+- **New?** YES.
+
+### ⭐ Blind-Low Vision and Infant Hearing for York — the lead is a "TRI-REGIONAL" program, NOT York Region
+- **The Region's own registry names them as separate bodies:**
+  - *"Blind-Low Vision Program — Child Development — Birth to school entry — **Tri-Regional Blind or
+    Low Vision Program** — Children who are blind or have vision loss"*
+  - *"Infant Hearing — Child Development — Infants at risk — **Tri-Regional Infant Hearing Program**
+    — 'monitoring babies who are at risk for hearing loss'"*
+- **Why it matters:** York's Children with Special Needs page does **NOT** list either program —
+  they are held by a tri-regional body outside York Region government. A family looking on york.ca
+  will not find them.
+- **URLs:** `…/early-years-support-services-registry?page=3` — LOADED-OK ·
+  `https://www.york.ca/support/childrens-services/children-special-needs` — LOADED-OK (establishes
+  the ABSENCE from the Region's own list)
+- **Confidence:** MEDIUM — the DESIGNATION NAME is first-party from york.ca, but I did NOT establish
+  the operating agency behind "Tri-Regional", its address or its phone. **NEEDS-VERIFICATION —
+  handed to sub-agent A; see my final summary for how it landed.**
+- **New?** YES.
+
+### ⭐ R.I.S.E. — Resources for Inclusion Support in Early Learning Settings (York Region Children's Services)
+- **What it is:** York's wraparound inclusion-support service for early learning settings — the
+  functional equivalent of Toronto's "Every Child Belongs".
+- **Who runs it:** York Region Children's Services (registry entry gives an email contact).
+- **Ages:** 0–6 · **Themes:** Child Development, Child Care Supports
+- **Disability hook (quoted from the registry):** R.I.S.E. provides *"wraparound supports…to support
+  the inclusion of all children with varying abilities"* and addresses *"children with developmental
+  differences requiring specialized supports"*.
+- **URLs:** `https://www.york.ca/support/childrens-services/early-years-support-services-registry`
+  — LOADED-OK
+- **Confidence:** MEDIUM — registry entry only; no dedicated program page loaded, no phone captured.
+  **NEEDS-VERIFICATION.**
+- **New?** YES.
+
+### Other in-population York bodies the registry surfaced that the inventory does NOT carry
+(evidence = the York Region registry pages, all LOADED-OK; each is a LEAD, not a find — no
+eligibility prose loaded from the org itself)
+- ⭐ **Mackenzie Health — Centre for Behaviour Health Science** — Behaviour Intervention, all ages,
+  registry eligibility quote: *"developmental disability with significant cognitive delay, autism"*
+  or acquired brain injury. **A hospital-based behaviour service for the exact population; strong
+  candidate.**
+- **Kinark Child and Family Services** — appears repeatedly (child care consultation, Bounce Back &
+  Thrive, Watch Wait Wonder, Triple P, mental health services). Major York children's agency, absent
+  from the inventory.
+- **Learning Disabilities Association of York Region** — "Learning Disabilities Advocacy", all ages.
+- **Cedar Centre Child, Youth and Family** — trauma therapy, ages 3–18.
+- **Family Services York Region**, **Jewish Child and Family Services**, **Counselling Services for
+  York Region**, **Mood Disorders Association** — child/family mental health.
+- **Jennifer Ashley Children's Charity (JACC)** — a York funding support, any age.
+- **Autism Ontario — York Region Chapter** — the provincial charity's local chapter; registry lists
+  it as supporting families to access the OAP. ⚠ Its own page `https://yssn.ca/autism-ontario-york-region-chapter/`
+  returned **403 to WebFetch and 404 through `r.jina.ai`** — I could not load a first-party page.
+  Third-party contact (UNVERIFIED, do not ship): 905-780-1590, chaptermgr.york@autismontario.com,
+  Richmond Hill.
+- ⚠ **STALENESS SIGNAL in the Region's own registry:** two entries still say **"LHIN Home and
+  Community Care"** as the provider. That naming has been dead through two renames (LHIN → HCCSS →
+  Ontario Health atHome). Useful evidence that york.ca's registry is not maintained against
+  provincial renames — relevant to how much weight the verifier gives its provider names.
+
+### York Region Centralized Children's Respite Services — York Hills Centre
+- **What it is:** the single centralized access point for children's/youth respite in York Region.
+- **Who runs it:** York Hills Centre for Children, Youth and Families.
+- **Catchment:** families must live in York Region.
+- **Disability hook (quoted):** *"a time-limited service designed to offer relief to
+  families/caregivers who are overwhelmed with caring for a child/youth."* Eligibility: families must
+  live in York Region and be *"actively involved with a Children's Mental Health agency"*, and the
+  service *"must be part of the core treatment plan as determined by the referring case manager/team"*.
+  ⚠ **CRITICAL GATE: families CANNOT self-refer** — *"Referrals are made by professionals who are
+  directly supporting the family in other services."* Third-party 211 record adds the age band as
+  *"children and youth 5-18 years with complex mental health needs"*.
+- **Ages:** 5–18 (211 record; not stated on the org page)
+- **Cost:** not published
+- **URLs:** `https://www.yorkhills.ca/services/respite-services/` — LOADED-OK ·
+  `https://211ontario.ca/service/69802638/…` — **loaded but returned only a "Verification" stub
+  (JS-rendered)**
+- **Contact:** 905-503-9560 · toll-free 1-866-536-7608 · yorkhills@yorkhills.ca · 402 Bloomington
+  Road, Aurora, ON L4G 0L9
+- **Confidence:** HIGH on the org/route; MEDIUM on the age band (third-party only).
+- **New?** YES. **⚠ Cross-reference for the orchestrator:** this is a SECOND York respite access
+  route alongside YSSN/Respite Now (browser pass B1/B2) — **and it is the CHILDREN'S mental-health
+  one, gated to professional referral, whereas YSSN's is developmental-disability and
+  family-initiated. The two are not substitutes and a row must not merge them.**
