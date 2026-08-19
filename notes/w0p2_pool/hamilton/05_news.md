@@ -1,6 +1,13 @@
 # Hamilton — FINDER 05 (local news + council/staff reports) — findings
 
-STATUS: IN PROGRESS (2026-08-19). Re-saved as I go.
+STATUS: COMPLETE (2026-08-19).
+
+**Companion files:** `05_news_hunt.md` (hunt record, method, verified absences) ·
+`05_news_extract.md` (27 structured records) · **`05_sub_news_outlets.md`** (my sub-agent's
+press sweep — a separate 685-line file with its own findings, including a **correction to the
+inventory's Standing Facts**: United Way Halton & Hamilton **merged** into United Way Golden
+Horseshoe on 2026-04-01, it did not dissolve; and a **Passport rate change to $5,665 effective
+2026-08-17**. Read it — its findings are not duplicated here.)
 
 Ordering: the ENDED / CHANGED items first (this modality's reason to exist), then new
 candidates, then softer leads.

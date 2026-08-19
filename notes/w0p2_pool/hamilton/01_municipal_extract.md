@@ -651,3 +651,560 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
 RATIONALE: `NO-ELIGIBILITY-PROSE` and no dated evidence. Pairs with records 33 and 34 as the third of Hamilton's three closed-door housing benefits — the honest municipal housing-benefit answer in Hamilton is that all three are case-manager-gated, which is itself worth saying plainly.
 SOURCE_SECTION: 00_browser_orchestrator.md — §B25
+
+---
+
+### 36. Eviction Prevention (provider toolkit) — and the 43-provider / 14,600-unit figure
+KIND: depth
+CATCHMENT: City of Hamilton.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: the page is "**Not a family-facing benefit** — it is a provider toolkit." The one structural number worth carrying: "In Hamilton, there are **43 social housing providers who are responsible for 14,600 social housing units**, most of which are rent-geared-to-income."
+AGES: n/a
+COST: n/a
+ROUTE: The related links the City itself gives a tenant: **Hamilton Community Legal Clinic** (carried as `loc_hamilton_legal_clinic`), Landlord and Tenant Board, and a **Housing Help Centre** (see record 48 — not carried).
+URLS: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/eviction-prevention — LOADED-OK
+CONTACT: 905-546-2424 ext. 3727; housingservices@hamilton.ca
+CURRENCY_EVIDENCE: page "Date modified February 21, 2024".
+FINDER_CONFIDENCE: high; browser pass recorded it explicitly so "nobody re-hunts it".
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Kept as an explicit negative so a future sweep does not re-open it: the page is written for housing providers, not tenants. The 43-provider / 14,600-unit figure is useful scale context for an RGI answer, and the page independently surfaces the Housing Help Centre as an uncarried body.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B26
+
+---
+
+### 37. Dental and Denture Services (OW / ODSP / ACSD) — three routes, and the dependent-adult trap
+KIND: intake_routing
+CATCHMENT: City of Hamilton social assistance recipients.
+DISABILITY_HOOK: "Mandatory and discretionary dental services are available to those receiving Ontario Works, **Ontario Disability Support Program (ODSP), Assistance for Children with Severe Disabilities (ACSD)**." ⚠ **And the trap, quoted:** "For ODSP Dependent Adults 18 years of age and older: ODSP dependent adults are **not covered under the 'ODSP dental card'**. ODSP dependent adults are to call Special Supports at **905-546-2590**."
+AGES: three bands — ODSP adults and spouses 18+ · children 17 and under · ODSP dependent adults 18+.
+COST: Free at the City/provincial schedules.
+ROUTE: **ODSP adults and spouses 18+** → "Call the ODSP office at **905-521-7280**" (health card at the dentist). **Children 17 and under on ODSP, ACSD or Ontario Works** → automatically enrolled in **Healthy Smiles Ontario**, card mailed; questions to Hamilton Public Health **905-546-2424 ext. 4725**; ServiceOntario INFO line 1-844-296-6306 (TTY 1-800-387-5559). **ODSP Dependent Adults 18+** → Special Supports **905-546-2590**.
+URLS: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services — LOADED-OK (browser)
+CONTACT: 905-546-2590 (Special Supports) · 905-521-7280 (ODSP office) · 905-546-2424 ext. 4725 (Public Health, Healthy Smiles).
+CURRENCY_EVIDENCE: NONE RECORDED in this modality's sources — no Date modified was captured.
+FINDER_CONFIDENCE: high — three routes quoted verbatim from the City's own page.
+ALREADY_CARRIED: no (the inventory carries `prog_hamilton_adult_dental_clinic`, which is the Public Health clinic — a different service; see record 43)
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Meets five of six tests — entity, live URL, catchment, a quoted ODSP/ACSD eligibility statement, three verifiable phone numbers. Fails only "dated evidence of operation" in **these** sources. Substantively this is one of the highest-value records in the pass: **"you're covered by the ODSP dental card" is the wrong answer for an adult child with a disability living at home on a parent's ODSP** — precisely our population — and the correct route is a different phone number.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B17 (indexed at §A3)
+
+---
+
+### 38. Funerals, Burials and Cremations assistance
+KIND: program
+CATCHMENT: "deceased Hamilton residents".
+DISABILITY_HOOK: the ODSP hook is in the application rule, quoted — "**No application is required for people in receipt of OW or ODSP at time of death** — however, eligibility must be reviewed." Programme statement: "The City of Hamilton provides financial assistance on behalf of deceased Hamilton residents who do not have sufficient funds in their estate to fully cover the cost of a basic funeral, burial and/or cremation."
+AGES: none published (a minor child's eligibility is assessed on the parent/guardian's).
+COST: Cost of a basic funeral, burial and/or cremation. Eligibility is tested on the deceased's assets, life insurance and property (the family unit's assets if not single).
+ROUTE: ⚠ **The two traps, both quoted:** "City of Hamilton, Special Supports **must authorize services before a contract is signed**… Special Supports **will not reimburse** the cost of a funeral, burial or cremation **after a contract is signed**." And: "Special Supports will **not** accept an application to pre-approve arrangements for a person which is not deceased." The applicant may be next of kin, any relative, or a "bona fide friend who has assumed responsibility"; where there is no family or friend, a professional (nursing-home administrator, hospital representative). Unclaimed bodies: the Regional Supervising Coroner issues a written order to Special Supports **under the Anatomy Act**.
+URLS: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations — LOADED-OK
+CONTACT: Special Supports **905-546-2590**, Mon–Fri 08:30–16:30.
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: high on the facts (quoted verbatim); the browser pass flags it as "a straight symmetry gap" because Halton ships the equivalent.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Fails only the dated-evidence test. The authorize-before-you-sign rule is the kind of fact that costs a family thousands of dollars at the worst possible moment, and the no-pre-approval rule closes the obvious workaround. A symmetry gap against Halton makes this a strong candidate for the build.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B18 (indexed at §A3)
+
+---
+
+### 39. Accessible Transportation Services (ATS) — eligibility and registration
+KIND: correction
+CATCHMENT: City of Hamilton. Door-to-door, shared ride, accessible entrance to accessible entrance; drivers assist in and out of the vehicle and between the vehicle and the exterior accessible doors; at non-private addresses also to/from a lobby or designated waiting area; at some private properties (e.g. malls) service is to designated entrances only.
+DISABILITY_HOOK: ⚠ **the single most-misstated fact about specialized transit, stated plainly by the source** — "ATS is available to people with **physical or functional limitations or health conditions that are unable to use the regular HSR bus**. **Eligibility for ATS is considered on a case-by-case basis. It is not based on a particular disability or income level.**"
+AGES: none published (a separate application form exists for residents of long-term care).
+COST: no application fee stated; regular HSR fares apply (and Fare Assist's 50% applies to DARTS trips — record 6).
+ROUTE: **ATS (the City) determines eligibility and registers passengers; DARTS is the contractor, not the eligibility body.** ATS office hours 08:30–16:30 Mon–Fri. **Up to fourteen (14) calendar days** to determine eligibility. **Two different forms** — "ATS Application Form - General" (PDF 711.56 KB) and "ATS Application Form - **Residents of Long-Term Care**" (PDF 621.5 KB); "Please ensure the most up-to-date form is being used. Outdated forms may not be accepted." Part 1A–1G by the applicant; **Part 2A–2B must be completed by one of: Physician, Nurse Practitioner, Registered Nurse (RN), Chiropractor, Physiotherapist, Occupational Therapist, or regulated/licensed MSW** — a notably wide list, which matters when a family cannot get a doctor's appointment. Part 3 optional (reciprocity with other transit properties). "You may have to go for a **third party functional assessment**." **Categories: Unconditional · Conditional ("able to use HSR buses under certain conditions") · Seasonal**, with a published appeals route ("How to Appeal your Eligibility"). Applications by mail to Accessible Transportation Services, c/o 71 Main St. West, Hamilton ON L8P 4Y5.
+URLS: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration — LOADED-OK · https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit — enumerated in the IA harvest, not separately read
+CONTACT: HSR 905-528-4200; ATS c/o 71 Main St. West, Hamilton ON L8P 4Y5.
+CURRENCY_EVIDENCE: NONE RECORDED — no Date modified captured; current form file sizes and a current process description.
+FINDER_CONFIDENCE: C8 verbatim — "**Confidence: HIGH** on the facts. If our row implies a diagnosis-based or income-based test for DARTS, that is a correction."
+ALREADY_CARRIED: yes — `prog_hamilton_ats_darts`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Two corrections in one: the eligibility test is **functional, not diagnostic and not income-based**, and **the City, not DARTS, decides**. The wide list of professionals who can complete Part 2 removes the most common practical blocker, and the 14-day clock plus the three eligibility categories are what a family needs to plan around.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B20 · 00_corrections.md — C8
+
+---
+
+### 40. Taxi Scrip Program
+KIND: depth
+CATCHMENT: "eligible City of Hamilton residents".
+DISABILITY_HOOK: "Eligibility for Taxi Scrip is determined using the **same eligibility criteria as DARTS**, and is offered in conjunction with DARTS service… providing subsidized taxi fares to eligible City of Hamilton residents." So the hook is record 39's functional test, by reference; same 14-day determination and same ATS application form.
+AGES: none published.
+COST: **Coupon books cost $24 and contain $40 of coupons** (a 40% subsidy); **maximum three books per month**; each book mixes $1, $2 and $5 coupons and **the holes punched in a coupon give its value — 1 hole $1, 2 holes $2, 3 holes $5**; write your ATS passenger number on the back of every coupon. An **ATS Photo ID card is mandatory** to buy or spend scrip; replacement costs **$16.67 + HST = $18.84**.
+ROUTE: Sold at **HSR Customer Service Centre, 36 Hunter Street E** and at **Municipal Service Centres**; mail order via the form inside the back cover of each book. Friends or family buying on your behalf must carry your ATS Photo ID or an image of it — "the City is not responsible for purchases you have not authorized." Applications by mail to Accessible Transportation Services, c/o 71 Main St. West, Hamilton ON L8P 4Y5.
+URLS: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program — LOADED-OK
+CONTACT: HSR Customer Service 905-528-4200; 36 Hunter Street East.
+CURRENCY_EVIDENCE: current published prices ($24 for $40; $18.84 replacement card) — no Date modified captured.
+FINDER_CONFIDENCE: C8 — "**Confidence: HIGH** on the facts."
+ALREADY_CARRIED: yes — `prog_hamilton_taxi_scrip`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: The mechanics are the answer: what a book costs, what it is worth, the three-book monthly cap, the punched-hole denomination system, the mandatory photo ID and its replacement fee, and where to physically buy it. None of that is derivable from a programme name.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B21 · 00_corrections.md — C8
+
+---
+
+### 41. Snow Clearing Subsidy — the under-65 route is explicitly "a physical disability"
+KIND: correction
+CATCHMENT: City of Hamilton homeowners. Purpose is by-law compliance: it "assists Hamilton seniors and disabled residents… to help them meet the requirements of the City of Hamilton **Sidewalk Snow Clearing By-law**… to clear the sidewalk and to provide safe walking access to the front door and **through the snow-plow windrow**. This subsidy is **not** to be used for whole driveway snow clearing."
+DISABILITY_HOOK: "Applicants must meet **ALL** of the following criteria: Be a resident of Hamilton · **Own your home AND must live in the home during the winter season** · Be **unable to remove your own snow and have no other adult living in the home who is physically able to remove snow** · Be 65 years of age or older **and/or have a physical disability** · Have a total household income below the current Statistics Canada Low-Income Measurement for your family size." Proof of disability if under 65: **CPP Disability benefit statement, CRA Disability Tax Credit, or ODSP recipient.**
+AGES: 65+ **or** under-65 with a physical disability.
+COST: **Two installments of $225, total $450.** The second requires a completed **City of Hamilton Snow Removal Expense log** proving the first was spent on snow removal. Same LIM table as Special Supports and RAP.
+ROUTE: Special Supports. **Intake window: November 1 – March 31 each snow season, "or until program capacity is reached."**
+URLS: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy — LOADED-OK
+CONTACT: Special Supports **905-546-2590**.
+CURRENCY_EVIDENCE: the **dated intake window** (November 1 – March 31) — closed at the sweep date, reopens 2026-11-01 (refresh trigger). Current amounts ($225 × 2).
+FINDER_CONFIDENCE: C5 verbatim — "**Confidence: HIGH** on the facts; **MEDIUM** that our row misstates them."
+ALREADY_CARRIED: yes — `prog_hamilton_snow_clearing_subsidy`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Two scope-narrowing facts that are not in the title and that a generic answer gets wrong: the under-65 route is explicitly **physical**, so a developmental or psychiatric disability alone is not obviously covered; and the "no other adult living in the home who is physically able" clause **excludes most two-adult households**. Both change the answer. The two-instalment structure with an expense log is the other missing operational detail.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B22 · 00_corrections.md — C5
+
+---
+
+### 42. Home Management Program — a teaching programme, not homemaking
+KIND: correction
+CATCHMENT: City of Hamilton.
+DISABILITY_HOOK: ⚠ **a capability gate that excludes much of our population, quoted** — "It is a **short-term life skills program that works with people who have the capacity and ability to perform the tasks independently**." There is no disability eligibility route; the gate runs the other way.
+AGES: not published.
+COST: Free. ⚠ **Uses a DIFFERENT and much lower income table than every other City programme** — after-tax, not the LIM used by Special Supports / RAP / Snow Clearing: 1 → $24,600 · 2 → $30,625 · 3 → $37,650 · 4 → $45,712 · 5 → $51,846 · 6 → $58,473 · 7+ → $65,101.
+ROUTE: Referrals accepted from community agencies **or individuals**; complete the Home Management Referral Form (PDF 173.71 KB), download it and email it as an attachment; or call ext. 4804 to have the application taken over the phone. Content: budgeting and bill planning · routines and schedules to maintain household function · accessing information and resources · **navigating systems and connecting to services** · time management, problem solving, goal setting, stress management.
+URLS: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program — LOADED-OK
+CONTACT: homemanagement@hamilton.ca · **905-546-2424 ext. 4804**.
+CURRENCY_EVIDENCE: page "**Date modified March 18, 2026**".
+FINDER_CONFIDENCE: C4 verbatim — "**Confidence: HIGH** on the facts. **MEDIUM-HIGH** that this is a correction to us: if our row (or the coverage grid) treats Home Management as Hamilton's homemaking-support answer, that is wrong, and the `homemaking_support` cell may be an absence. **Needs a check against the row before edit.**"
+ALREADY_CARRIED: yes — `prog_hamilton_home_management`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Home Management is **teaching, not doing** — it does not do housework or personal care. If the row or the coverage grid slots it as `homemaking_support`, that cell is mis-filled and may in fact be an absence for Hamilton. The distinct, much lower income table is the second correction: a family screened against the Special Supports LIM would be told the wrong answer about eligibility.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B23 · 00_corrections.md — C4
+
+---
+
+### 43. Adult and Seniors Dental Health — TWO clinic sites, eligibility defined by exclusion
+KIND: correction
+CATCHMENT: City of Hamilton low-income adults.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE for disability — and the exclusion is the operative fact. Quoted: "**For low-income adults who do not receive coverage through Special Supports and who do not have dental insurance**, the Public Health Services Dental Clinics provide free dental services such as dental exams, x-rays, fillings, extractions or removal of teeth, and cleanings. Services are available by appointment only." So an ODSP recipient covered through Special Supports is routed **away** from this clinic.
+AGES: adults; 65+ routed to the Ontario Seniors Dental Care Program (single net income <$25,000 or couple <$41,500).
+COST: Free. Interactions the page states: **Canadian Dental Care Plan "available for those with an annual income under $90,000"**.
+ROUTE: Complete the Public Health Services Dental Clinic Application Form (PDF 95.87 KB); fax **905-546-2649**, mail or drop off to Robert Thomson Building, Dental Clinic, 110 King Street West, 3rd Floor, Hamilton ON L8P 3S6. The clinic calls you after approval to book. ⚠ **Two sites, not one:** **Mountain Dental Clinic, Unit 106 A-891 Upper James Street** and **Downtown Dental Clinic, 3rd Floor Jackson Square, 110 King Street West.** "Note: The locations are **fragrance / scent free environments**" — a real accessibility fact for chemical sensitivity and asthma.
+URLS: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health — LOADED-OK
+CONTACT: booking and information **905-546-2424 ext. 3789**; fax 905-546-2649.
+CURRENCY_EVIDENCE: page "**Date modified April 23, 2026**" (recorded in C6 for the paired dental pages).
+FINDER_CONFIDENCE: C6 verbatim — "**Confidence: HIGH** on the facts; **MEDIUM-HIGH** that our single-clinic row is incomplete."
+ALREADY_CARRIED: yes — `prog_hamilton_adult_dental_clinic`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Two sites rather than one, plus an eligibility defined **by exclusion from Special Supports** — which means our ODSP population's dental answer is record 37, not this clinic. The scent-free environments line is a genuine accessibility fact worth carrying.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B28 · 00_corrections.md — C6
+
+---
+
+### 44. Emergency Dental Services (walk-in, same-day)
+KIND: program
+CATCHMENT: "low-income residents of the city of Hamilton with no other form of dental insurance or dental program coverage."
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say — all four criteria are: City of Hamilton resident · considered low-income · no dental insurance · no dental care program coverage. The browser pass's own note: "NO explicit disability eligibility — in scope as a low-income health benefit that our population uses heavily and that the Special Supports dental route does NOT cover for same-day emergencies."
+AGES: not stated on this page.
+COST: Free.
+ROUTE: "Appointments are offered as **walk-in same day** Emergency Dental Service visits." **Arrive at 8:30 am**; "Visit times will be given to people with the most severe dental emergencies"; "You may not be given a visit time that day if our visit times are filled." **Mountain Dental Clinic — Mondays and Tuesdays ONLY** · **Downtown Dental Clinic — Wednesdays, Thursdays and Fridays ONLY** · **Seniors Bus at Dominic Agostino Riverdale Community Centre, 150 Violet Drive — the last Wednesday of each month**, but "Bus Out of service July 31. Visit our Downtown Dental Clinic."
+URLS: https://www.hamilton.ca/people-programs/public-health/dental-health/emergency-dental-services — LOADED-OK
+CONTACT: 905-546-2424 ext. 3789.
+CURRENCY_EVIDENCE: page "**Date modified April 23, 2026**"; a dated service interruption ("Bus Out of service July 31").
+FINDER_CONFIDENCE: high on the facts; browser pass marked it NEW.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: `NO-ELIGIBILITY-PROSE` caps it at NEEDS-VERIFICATION. It is nonetheless the answer to a real question our population asks — where to go with a dental emergency today when Special Supports requires an application and approval first — and the day-of-week split between the two clinics is the operational detail.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B29
+
+---
+
+### 45. Mental Health Street Outreach Program (two teams: street outreach + intensive case management)
+KIND: program
+CATCHMENT: City of Hamilton Public Health.
+DISABILITY_HOOK: "**Intensive case management** — **Public health nurses** work with people **age 16 and older with a serious mental health concern** and currently living in a home with a fixed address. Help to increase independence and participation in their community, as well as address health concerns. The team visits people in their home and in the community." (**Street outreach** — "For people **age 16 and older** who are homeless, staying in shelters or living on the street. Help to connect to income sources, health care, housing and support services.") Limit, quoted: "**We do not provide emergency or crisis services.**"
+AGES: 16 and older, both teams.
+COST: Free (City Public Health programme).
+ROUTE: ⚠ **You cannot self-refer to the City programme directly** — "Contact **IntAC (Intensive Case Management Access Coordination)** Monday to Friday from 9am to 5pm for a referral… Call **905-528-0683 (direct private line)** · hpfs.on.ca". IntAC is hosted at Hamilton Program for Schizophrenia. Hours: street outreach Mon–Fri 08:30–21:00; intensive case management Mon–Fri 08:30–16:30.
+URLS: https://www.hamilton.ca/people-programs/public-health/mental-health-services/mental-health-street-outreach-program — LOADED-OK
+CONTACT: IntAC **905-528-0683**.
+CURRENCY_EVIDENCE: page "**Date modified July 25, 2022**" — dated, but four years old; it evidences a last edit, not current operation.
+FINDER_CONFIDENCE: high on the facts as published; browser pass: "Disability hook: 'a serious mental health concern' — which is exactly the functional-severity test our own `dx_severe_mental_illness` uses. In scope."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Quoted in-population eligibility and a verifiable phone line, but the page is four years stale, so "dated evidence of operation" is not genuinely met. Verification is one call to IntAC on 905-528-0683 confirming both teams still run — which also confirms the referral gate, the fact most likely to waste a family's time.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B30
+
+---
+
+### 46. COAST, Barrett Centre for Crisis Support, ConnexOntario — named by the City, not carried
+KIND: provider
+CATCHMENT: Hamilton (COAST and Barrett Centre); province-wide (ConnexOntario).
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: these three are named on the City's Mental Health Street Outreach page as the related bodies, in a context where the City states its own programme "does not provide emergency or crisis services" — i.e. these are the crisis route. No eligibility text for any of the three was captured.
+AGES: not recorded.
+COST: not recorded.
+ROUTE: not recorded — only the names.
+URLS: https://www.hamilton.ca/people-programs/public-health/mental-health-services/mental-health-street-outreach-program — LOADED-OK (the page naming them). No URL for any of the three bodies was fetched.
+CONTACT: none recorded.
+CURRENCY_EVIDENCE: NONE RECORDED (the naming page is dated 2022-07-25).
+FINDER_CONFIDENCE: the browser pass recorded only "None carried — chase all three."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Leads, not records — carried here so the names are not lost. **Crisis Outreach and Support Team (COAST)** is Hamilton's mobile crisis service and the **Barrett Centre for Crisis Support** is its crisis-bed/short-stay counterpart; both are named by the City itself as where its own programme stops. A crisis answer for Hamilton is incomplete without them, and neither is in the inventory.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B30 (closing paragraph)
+
+---
+
+### 47. Housing Emergency Fund — THREE doors, and the ODSP door is not the City
+KIND: correction
+CATCHMENT: "within the geographic boundaries of the City of Hamilton"; establishing a first residence or remaining in current housing.
+DISABILITY_HOOK: "The Housing Emergency Fund (HEF) helps **Ontario Support Disability (ODSP) recipients**, Ontario Works (OW) recipients and people with low income maintain their existing housing or establish a new permanent residence." Benefit split by stream: "ODSP and OW recipients can receive help with **last month's rent, rent arrears, utility arrears**. People with low income can receive help with **utility and rent arrears**" — i.e. no last month's rent for the non-social-assistance stream.
+AGES: none published.
+COST: Maximum per household in a **24-month period**: Single **$3,000** · Couple **$4,000** · Family of 3 **$5,000** · Family of 4 **$6,000** · Family of 5+ **$7,000**. "Accommodation costs do not exceed **95% of your household income**." ⚠ "**The Housing Emergency Fund cannot reimburse funds to participants, friends, family or landlords. The funds can only be issued direct to the third party where they are owing.**"
+ROUTE: ⚠ **THE ROUTING FACT — three different doors by who you are.** Ontario Works recipients → Housing Services Division, 350 King St East, Suite 110, Hamilton ON L8N 3Y3 · **905-546-4800** · housing@hamilton.ca. **Low-income and ODSP recipients → Hamilton Housing Help Centre, 119 Main St. East, Hamilton · 905-526-8100 · housinghelpcentre.ca.** **Indigenous community members → Hamilton Regional Indian Centre, 34 Ottawa St. N., Hamilton · 905-548-9593 · hric.ca.**
+URLS: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund — LOADED-OK (browser)
+CONTACT: three, as above — 905-546-4800 (OW) · 905-526-8100 (ODSP/low-income) · 905-548-9593 (Indigenous).
+CURRENCY_EVIDENCE: NONE RECORDED as a page date. ⚠ The page labels its low-income threshold table "**2022**" in one line and "**2023**" in the next — "do not publish a year we cannot pin."
+FINDER_CONFIDENCE: C3 verbatim — "**Confidence: HIGH.** This is the single most consequential correction found so far: our whole population is ODSP, and the ODSP door is a different organisation."
+ALREADY_CARRIED: yes — `prog_hamilton_housing_emergency_fund`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Two corrections. First, the programme replaced two others — "**The Housing Emergency Fund has replaced the Housing Stability Benefit and Rent Ready programs**" — so any row naming those as live is wrong. Second and larger: **telling a Hamilton ODSP family to phone the City about this fund sends them to the wrong organisation.** The correct door is a community agency we do not carry (record 48). This settles the `housing_stability_fund` cell and independently confirms the Indigenous axis as a formal municipal delivery channel (record 49).
+SOURCE_SECTION: 00_browser_orchestrator.md — §B35 · 00_corrections.md — C3
+
+---
+
+### 48. Hamilton Housing Help Centre
+KIND: intake_routing
+CATCHMENT: City of Hamilton; 119 Main St. East, Hamilton.
+DISABILITY_HOOK: the hook is its published role, quoted from the City's own routing table — "**Low-income and ODSP recipients** → Hamilton Housing Help Centre, 119 Main St. East, 905-526-8100". It is the City's designated intake door for ODSP recipients seeking the Housing Emergency Fund. No eligibility prose from the Centre's own materials was captured (its site was not fetched).
+AGES: none published.
+COST: not published in the source.
+ROUTE: 905-526-8100; walk-in address published by the City.
+URLS: housinghelpcentre.ca — cited by the City, **not fetched** · https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund — LOADED-OK (the page that names it) · https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/eviction-prevention — LOADED-OK (names a Housing Help Centre as a tenant resource)
+CONTACT: **905-526-8100**; 119 Main St. East, Hamilton.
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: C3 — "**Neither the Hamilton Housing Help Centre nor the Hamilton Regional Indian Centre is in the inventory** — both are new rows, not just a correction." HIGH that the City publishes it as the ODSP door.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A named organisation with a verified address and phone, published by the City as the intake channel our entire population must use for the Housing Emergency Fund — but its own site was never fetched, so there is no dated evidence and no first-party eligibility prose. Verification is one fetch of housinghelpcentre.ca. Independently surfaced twice in the browser pass (§B35 and §B26), which is a confidence signal.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B35 (b) and §B26 · 00_corrections.md — C3
+
+---
+
+### 49. Hamilton Regional Indian Centre (HRIC)
+KIND: intake_routing
+CATCHMENT: City of Hamilton; 34 Ottawa St. N., Hamilton.
+DISABILITY_HOOK: the hook is its published role, quoted from the City's routing table — "**Indigenous community members** → Hamilton Regional Indian Centre, 34 Ottawa St. N., 905-548-9593". No eligibility prose from HRIC's own materials was captured (hric.ca was not fetched).
+AGES: none published.
+COST: not published in the source.
+ROUTE: 905-548-9593; walk-in address published by the City.
+URLS: hric.ca — cited by the City, **not fetched** · https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund — LOADED-OK (the page that names it)
+CONTACT: **905-548-9593**; 34 Ottawa St. N., Hamilton.
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: C3 — HIGH that the City publishes HRIC as the Indigenous delivery channel for the fund.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Confirms the Indigenous axis as **a formal municipal delivery channel rather than a parallel community service** — the City routes its own housing fund through HRIC. Same gap as record 48: no first-party fetch, no dated evidence. Note the standing lesson the browser pass drew alongside it (record 62): the City's own "Indigenous Hub" page does not carry this; the services are on the programme pages.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B35 (b), cross-referenced §B38 · 00_corrections.md — C3
+
+---
+
+### 50. Residential Care Facilities Subsidy Program — the order of operations
+KIND: correction
+CATCHMENT: City of Hamilton. "There are **over 70 Residential Care Facilities in the City of Hamilton and over 40** Residential Care Facilities are part of the subsidy program."
+DISABILITY_HOOK: "RCF's are buildings where people live and received 24-hour care services. RCF's can include **psychiatric care homes, homes for residents with developmental disabilities**, and/or geriatric care homes." Eligibility, quoted: "Eligibility for admission to a Residential Care Facility (RCF) is based on **functional assessments, not specific diagnoses**. This approach keeps the focus on meeting housing needs first." / "To reside in an RCF, an individual must meet the following criteria: **Be 18 years or older · Be able to maintain personal mobility at the time of admission · Require help with activities such as meals, medication, or personal care (as assessed by a healthcare professional)**". Limit: "The program **does not cover specialized health or therapy services**. These are provided separately through provincial programs such as: Health care · Mental health services · **Developmental services**."
+AGES: 18+.
+COST: Subsidy toward residential care fees (amount not published in the source). Admission needs a **Schedule 20 assessment** by a healthcare professional. Forms published: Schedule 20 Assessment Form · Release of Information Form · Transfer Sheet · Report of Assault, Injury or Death.
+ROUTE: ⚠ **the order is the opposite of what families assume** — 1. Connect with an RCF that is part of the Subsidy Program and ask about vacancies. 2. Tour the home and discuss suitability with the Operator. 3. Have a Schedule 20 assessment completed and return it to the Operator. 4. Once approved and admitted, **the Operator** makes the referral to the RCF Subsidy Program. 5. City case workers schedule an intake appointment to review income and assets. **The family finds and secures the bed first; the subsidy is applied afterwards, by the operator, not by the family.**
+URLS: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program — LOADED-OK (browser)
+CONTACT: rcfsubsidy@hamilton.ca. Facility complaints (cleanliness, food, fire safety, health and safety, infestation, maintenance): **905-546-2026**, Mon–Fri 08:30–16:30, rcflicensing@hamilton.ca.
+CURRENCY_EVIDENCE: NONE RECORDED as a page date; the published 44-facility directory with current operator phone numbers (record 51) is the strongest currency signal.
+FINDER_CONFIDENCE: C10 verbatim — "**Confidence: HIGH.** Mostly DEPTH; the 'mobility at admission' exclusion is the correction."
+ALREADY_CARRIED: yes — `prog_hamilton_rcf_subsidy`
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Getting the order of operations wrong wastes the entire process, and no directory carries it. "**Be able to maintain personal mobility at the time of admission**" is an exclusion that will surprise families of non-ambulatory adults and is not in the programme's title — the project's signature failure mode, caught here before it reached a row. The "functional assessments, not specific diagnoses" line is unusually good eligibility prose and worth quoting to families directly.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B37 (a)(b)(c) · 00_corrections.md — C10
+
+---
+
+### 51. The 44 subsidised Residential Care Facilities — the City's own accessibility rating per home
+KIND: depth
+CATCHMENT: City of Hamilton, by ward.
+DISABILITY_HOOK: the directory itself is the disability data — the City publishes an **Accessibility** column and a **Demographic** column for every subsidised home, alongside ward, facility, address, operator name and phone/email.
+AGES: several homes are restricted to 55+ (Residence on Catherine, Residence on Aikman, Residence on Main, St. Thomas Mill); others are sex-restricted (Male or Female only).
+COST: n/a — this is the facility directory behind record 50.
+ROUTE: contact the operator directly (phone/email published per facility); admission precedes subsidy (record 50).
+URLS: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program — LOADED-OK (browser)
+CONTACT: rcfsubsidy@hamilton.ca; licensing/complaints 905-546-2026.
+CURRENCY_EVIDENCE: the directory publishes current operator names, phone numbers and emails for all 44 homes — no page date captured.
+FINDER_CONFIDENCE: high — transcribed from the City's own published table.
+ALREADY_CARRIED: no — the subsidy programme is carried (`prog_hamilton_rcf_subsidy`); the facility directory and its accessibility ratings are not
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: ⚠ **Read the accessibility column as a whole and it is a finding in its own right: of 44 subsidised Residential Care Facilities, exactly ONE is rated "Fully" accessible (Residence on Aikman — and it is 55+), about a dozen are "Limited", and the rest are "Not Accessible."** Hamilton's subsidised supportive-housing stock is effectively closed to wheelchair users under 55. That is a verified-by-the-City fact, published by the City, and no directory states it. Two structural notes: **Kelly's Residence operates 8 of the 44**, and **Indwell Community Homes** appears in the list (record 52). Ratings as published, compressed (ward | facility | accessibility | demographic): 1 Pat's Lodging Home Not Accessible F/M · 1 Queen's Lodge Not accessible Male · 1 West Valley Suites Not Accessible F/M · 2 Bold Street Residence Not Accessible F/M · 2 Evergreen Manor Limited F/M · 2 Faith Hope Manor Not Accessible F/M · 2 Gradatim Retirement Home Limited F/M · 2 Kelly's Residence-Robinson Not Accessible Male · 2 Kelly's Residence-West Not Accessible F/M · 2 Maxwell's Retirement Home Limited F/M · 2 Residence on Catherine Limited F/M (55+) · 2 Sampaguita Lodging Home Not Accessible F/M · 2 St. Andrew's Lodge Not Accessible F/M · 2 Sunrise Lodge Not Accessible F/M · 2 Verolen's Rest Home Not Accessible F/M · 2 Wellington Lodge Not Accessible F/M · 2 YWCA-West Place Limited Female · 3 Adelaide's Residence Limited F/M · 3 East Avenue Place Limited F/M · 3 Gage Park Lodge Not Accessible F/M · 3 Indwell Community Homes Limited (elevator) F/M · 3 J&M Rest Home Not Accessible Male · 3 Jerelday Lodge Not Accessible F/M · 3 Kelly's Residence-Main Limited F/M · 3 Kelly's Residence-Proctor/Rutherford/Sherman/Stinson/Victoria all Not Accessible F/M · 3 Mabuhay Lodge Not Accessible F/M · 3 Main East Rest Home Not Accessible F/M · 3 Maple Crest Manor Not Accessible F/M · **3 Residence on Aikman Fully (elevator) F/M (55+)** · 3 Residence on Victoria I Limited F/M · 3 Residence on Victoria II Limited F/M · 3 St. Clair Lodge Not Accessible Female · 3 St. Patrick's Lodge Not Accessible Male · 4 Residence on Main Limited F/M (55+) · 5 Sunnyside Lodge Not Accessible F/M · 8 CLS Retirement Home Not Accessible F/M · 13 Elm Villa Retirement Home Limited F/M · 13 Governor's Manor Not Accessible Male · 14 Olga Stella Manor Not Accessible Male · 15 St. Thomas Mill Retirement Residence Limited (elevator) F/M (55+).
+SOURCE_SECTION: 00_browser_orchestrator.md — §B37 (d) · 00_corrections.md — C10
+
+---
+
+### 52. Indwell Community Homes
+KIND: provider
+CATCHMENT: Hamilton, ward 3 (as listed in the RCF subsidy directory).
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: Indwell appears as one of the 44 subsidised Residential Care Facilities, rated "Limited (elevator)" accessibility, demographic F/M — and RCFs are defined by the City as including "psychiatric care homes, homes for residents with developmental disabilities". No Indwell first-party material was fetched.
+AGES: not recorded.
+COST: RCF subsidy applies (record 50).
+ROUTE: via the RCF admission route — contact the operator directly.
+URLS: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program — LOADED-OK (the page listing it). No Indwell URL was fetched.
+CONTACT: operator phone/email published in the City's directory (not transcribed into the source).
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: browser pass — "**Indwell Community Homes** — a significant supportive-housing provider — appears here and is **not in our inventory**."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A supportive-housing provider surfaced only as a row in a City table, with no first-party fetch and no eligibility prose. Worth a proper look because supportive housing for adults with mental health and developmental disabilities is a thin part of the Hamilton picture, and record 51 shows how thin the accessible stock is.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B37 (d)
+
+---
+
+### 53. Xperience Annex Youth Navigator
+KIND: program
+CATCHMENT: Hamilton Central Library, 55 York Blvd, 4th Floor (at Circuit 4.0), Hamilton ON L8R 3K1.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE on the programme page. What the sources DO say, and **they disagree with each other**: the Xperience Annex page itself lists only "Goal setting · Problem-solving · Time management · **Stress management** · Self-esteem building", while `/people-programs/youth-services` says the same navigator "Supports youth ages 14-29 in the areas of employment, housing, education, training, **mental health, addictions**, leadership, and community engagement." Neither states a disability eligibility route.
+AGES: ⚠ **the City's own pages contradict each other — 14–29 on the Youth Services index, 16–29 on the Xperience Annex page** ("Are you between the ages of 16 and 29?").
+COST: Free.
+ROUTE: In-person Tuesdays and Thursdays 09:00–17:00; virtual Monday, Wednesday, Friday 09:00–17:00. "our **Youth Navigator** is available to connect with you… a safe, confidential space where you can seek guidance."
+URLS: https://www.hamilton.ca/city-council/plans-strategies/strategies/youth-strategy/xperience-annex-youth-support-hamilton — LOADED-OK · https://www.hamilton.ca/people-programs/youth-services — LOADED-OK
+CONTACT: **Erin Goetz, Youth Navigator, 905-973-5636**, xperienceannex@hamilton.ca
+CURRENCY_EVIDENCE: page "Date modified September 25, 2024".
+FINDER_CONFIDENCE: browser pass — "Disposition NEEDS-VERIFICATION; a phone call settles both." Corrections tail — "One call to 905-973-5636 settles it. → phone ledger."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: PHONE
+RATIONALE: Two questions, one call to 905-973-5636: (1) which age band is right, 14–29 or 16–29; (2) whether the navigator does in fact cover mental health and addictions as the index claims but the programme page does not. Until then the record has no disability eligibility prose and cannot ship. The 14/16–29 band matters because it spans the 18-transition cliff.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B32 and §B24 · 00_corrections.md — "Flagged and NOT yet a correction", second item
+
+---
+
+### 54. The Centre: Youth Recreation — accessibility ratings per youth space
+KIND: program
+CATCHMENT: City of Hamilton dedicated youth spaces: **Ancaster Rotary Centre** (385 Jerseyville Rd West) · **Bernie Morelli Recreation Centre** (876 Cannon St. East) · **Huntington Park Recreation Centre** (87 Brentwood Dr) · **Winona Community Centre** (255 Winona Rd).
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say is an accessibility rating per site — a scheme the City "does not use anywhere else in recreation": Ancaster Rotary Centre "Accessibility: **Medium** (limited to no barriers)" · Bernie Morelli "Accessibility: **High** (limited to no barriers and **adapted equipment**)" · Huntington Park "Accessibility: **High** (limited to no barrier and adapted equipment)". The City holds a **Platinum "Youth Friendly Community" designation through Playworks / Parks and Recreation Ontario**.
+AGES: 12–17 for drop-in and registered programmes.
+COST: Drop-in free; "Youth Rec Week is now all Summer long… free events for young people 12-17… NEW – Summer Day Trips… supervised and include transportation. Registration Required. Fees Apply. Limited Spaces."
+ROUTE: youth@hamilton.ca; all sites 905-546-3747.
+URLS: https://www.hamilton.ca/things-do/recreation/programs/centre-youth-recreation — LOADED-OK
+CONTACT: youth@hamilton.ca; 905-546-3747.
+CURRENCY_EVIDENCE: NONE RECORDED as a page date; a current seasonal notice ("Youth Rec Week is now all Summer long", NEW Summer Day Trips).
+FINDER_CONFIDENCE: high on the facts; no disability eligibility on the page.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: `NO-ELIGIBILITY-PROSE` — it is a general youth recreation brand. Its value to us is the **per-site accessibility rating with "adapted equipment" named at two sites**, which is exactly the fact a parent of a physically disabled teenager needs and which nothing else in the sweep provides. Verify whether the 1:1 Support Program (record 24) extends to The Centre's drop-in programming.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B39 (indexed at §B24)
+
+---
+
+### 55. Hamilton youth-services index — YSAN, the Child and Youth Network, and the other named bodies
+KIND: provider
+CATCHMENT: City of Hamilton; the City Youth Strategy covers **ages 14–29**.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. The browser pass is explicit: "**None carries disability eligibility prose on this index page** — NO-ELIGIBILITY-PROSE, all NEEDS-VERIFICATION, but YSAN and the Child and Youth Network are high-value snowball seeds."
+AGES: 14–29 (Youth Strategy).
+COST: not published on the index.
+ROUTE: index page only.
+URLS: https://www.hamilton.ca/people-programs/youth-services — LOADED-OK · https://www.hamilton.ca/city-council/plans-strategies/strategies/community-safety-and-well-being-plan/hamiltons-child-and — enumerated in the IA harvest, not fetched
+CONTACT: none recorded for the bodies named.
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: high that the bodies are named by the City; nothing verified about any of them.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Carried so the names are not lost. Named on the index and not in the inventory: **Youth Serving Agencies Network (YSAN)** (an agency index — a snowball seed), **Hamilton's Child and Youth Network** (a collaborative of community organisations), **Hamilton Public Library Teen Services**, Advanced Leadership Programs, Public Health Services in Schools (Health Action Teams, **dental and vision screening**, immunizations), and **LEAP** (Learning, Earning and Parenting — also enumerated in the IA harvest at `/people-programs/financial-stability-supports/support-programs/learning-earning-and-parenting`, never read). Plus records 29, 53 and 54, which are indexed here and modelled separately.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B24 (and §A3)
+
+---
+
+### 56. EarlyON "Ask A Professional" — the specialized developmental stream
+KIND: program
+CATCHMENT: "**monthly at select EarlyONs**" across Hamilton.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the session is open to any family, with no disability gate. What the source DOES say is eligibility-by-function, quoted: "a **Speech-Language Pathologist, Resource Consultant, Mental Health Counsellor, Home Management Worker, Subsidy Eligibility Worker, and Newcomer Vaccine Ambassador** are available monthly at select EarlyONs to answer questions about child development and well-being." Per professional: **Speech-Language Pathologist** — "Do you wonder if your child should be using more words or talking more clearly at this point in their preschool development? … Would you like more information about the **Early Words Preschool Speech/Language Program**?" · **Resource Consultant** — "Do you have questions about your child's development? … Are you looking for strategies to address behaviour? Do you need tips on preparing your child for school?" · **Mental Health Counsellor** — "Do you have questions about your child's social, emotional and/or behavioural concerns? … Are you looking for a **referral to community services for assessment and treatment options**?"
+AGES: "Bring your child (**ages 0 to 6**)".
+COST: "**for free. No pre-registration required.**"
+ROUTE: Walk in to a hosting EarlyON on a session date. ⚠ **The published session schedule is stale** — sessions listed are dated Thursday June 18 / June 25 against a page modified 2026-06-10. The *programme* is current; the *calendar* is two months old. Phone the host EarlyON rather than trusting the table. Note `Queen St. EarlyON … PROGRAM CANCELLED` appears in the schedule while the locations page says Queen Street is "Now open Monday to Friday" — the cancellation is of the Ask-a-Professional session, not the centre.
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/early-years-programs-services — LOADED-OK · https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/earlyon-child-and-family-centres — LOADED-OK
+CONTACT: per-site phone and email published on the locations page (see record 58); KEyON sign-in at keyon.ca.
+CURRENCY_EVIDENCE: page "**Date modified June 10, 2026**" — but the session calendar on it is stale (June dates).
+FINDER_CONFIDENCE: high that the programme runs; low on the published calendar.
+ALREADY_CARRIED: no — this **settles the assigned axis (c) "EarlyON specialized developmental streams"**
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: `NO-ELIGIBILITY-PROSE` caps it, and the schedule is demonstrably stale. But substantively this is the closest thing Hamilton publishes to a free, no-referral developmental-concern front door for 0–6: a parent worried about speech or behaviour can talk to an SLP or a Resource Consultant without a referral, a diagnosis or a wait. Verification is a call to a host EarlyON for the current session calendar.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (i)
+
+---
+
+### 57. Early Words Preschool Speech and Language Program
+KIND: program
+CATCHMENT: Hamilton (named as the local Preschool Speech and Language programme).
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say is a single mention inside the SLP's Ask-a-Professional blurb: "Would you like more information about the **Early Words Preschool Speech/Language Program**?" The browser pass's instruction: "**Early Words is named as Hamilton's Preschool Speech and Language programme. Chase it as a separate entity.**"
+AGES: preschool (implied by the programme type; not stated).
+COST: not published in the source.
+ROUTE: not published in the source.
+URLS: no Early Words URL was fetched. Named on https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/early-years-programs-services — LOADED-OK
+CONTACT: none recorded.
+CURRENCY_EVIDENCE: NONE RECORDED (the naming page is dated 2026-06-10).
+FINDER_CONFIDENCE: high that the programme exists and is Hamilton's PSL programme; nothing else verified.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A named lead only — but Preschool Speech and Language is a standard Ontario programme family and its Hamilton delivery agent is a real gap in the inventory. One fetch of the Early Words site would model it properly. Recorded so the name is not lost.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (i)
+
+---
+
+### 58. EarlyON sites — per-site physical accessibility descriptions and current closures
+KIND: depth
+CATCHMENT: ~35 EarlyON sites across Hamilton, each with address, phone, email and a written access note.
+DISABILITY_HOOK: the access notes are the disability data, quoted from the locations page: `N2N Athens Street EarlyON, 28 Athens St., 289-775-7971 — "Second Floor, Lending Library Hallway, Main Room 1, **not fully accessible**"` · Bernie Morelli "second floor… staircase on the left or the **elevator** beside the reception desk, Room #213" · Binbrook, St. David, St. Patrick, St. Thomas and Holy Name of Jesus each stated "**Fully accessible**" · Queen Street "accessible ramp to right of stairs" · Niwasa "**fully accessible ramp entrance … around back of the building, far side of playground**" · Dundas Lions "second floor… accessible with elevator access".
+AGES: EarlyON serves 0–6.
+COST: Free.
+ROUTE: Sign-in is via **KEyON** (keyon.ca); all virtual programming is listed under "City of Hamilton → Virtual Programming"; all adults attending must have a KEyON account (since 2022-05-02).
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/earlyon-child-and-family-centres — LOADED-OK (35.6 KB page)
+CONTACT: per-site phone and email published on the page.
+CURRENCY_EVIDENCE: current dated closures published on the page — Churchill Park EarlyON "Temporarily Closed — families can attend the nearby 1900 Main West site"; Valley Park "Temporarily closed after June 24 for the summer. Families can visit St. James school at 29 John Murray St. for EarlyON programming starting **July 2**"; ON y va de Notre-Dame Hamilton "**TEMPORARILY CLOSED**".
+FINDER_CONFIDENCE: high — transcribed from the City's own locations page.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: A parent pushing a wheelchair or a stroller needs to know which EarlyON is on a second floor without an elevator before they travel there — and the City publishes exactly that, site by site, in prose no directory carries. Best used as depth attached to an EarlyON answer rather than 35 rows.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (ii)
+
+---
+
+### 59. Niwasa Kendaaswin Teg EarlyON and Kanétskare EarlyON (Indigenous-led sites)
+KIND: provider
+CATCHMENT: Hamilton. `Niwasa EarlyON, 24 Smith Ave., Hamilton, 905-549-4884 ext. 0` and `Kanétskare EarlyON, 251 Duke Street, 905-574-9344 ext. 1162`.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: Niwasa "also hosts Ask-a-Professional with an **SLP and Resource Consultant**" (record 56), and its access note reads "**fully accessible ramp entrance … around back of the building, far side of playground**". These are Indigenous-led EarlyON hosts, not disability programmes.
+AGES: 0–6 (EarlyON).
+COST: Free.
+ROUTE: Walk-in EarlyON programming; KEyON account required.
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/earlyon-child-and-family-centres — LOADED-OK (the page listing them). No first-party Niwasa or Kanétskare URL was fetched.
+CONTACT: Niwasa 905-549-4884 ext. 0; Kanétskare 905-574-9344 ext. 1162.
+CURRENCY_EVIDENCE: NONE RECORDED beyond the page's currency (record 58).
+FINDER_CONFIDENCE: high that the sites exist and host the developmental stream; no first-party verification.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Contributes to the assigned Indigenous axis (a). Niwasa is doubly relevant — an Indigenous-led host that also runs the SLP/Resource Consultant sessions and publishes an accessible entrance. Verification is a first-party fetch of Niwasa Kendaaswin Teg's own site to see what else it runs.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (ii), axis (a)
+
+---
+
+### 60. "ON y va" francophone EarlyON network — Centre de Santé Communautaire Hamilton/Niagara
+KIND: provider
+CATCHMENT: Hamilton, francophone. `ON y va du CSCHN rue Barton Est, 1320 Barton Street East, 905-528-0163 x3228 or x3297` · `ON y va Gage Park, 1000 Main Street East, 905-528-0163` · `ON y va de Notre-Dame Hamilton — **TEMPORARILY CLOSED**, Notre Dame Catholic Elementary School, 400 Cumberland Avenue, 905-549-3383`.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: these are the francophone EarlyON sites, run from the **Centre de Santé Communautaire Hamilton/Niagara**. No disability programme or eligibility is recorded.
+AGES: 0–6 (EarlyON).
+COST: Free.
+ROUTE: Walk-in EarlyON programming.
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/earlyon-child-and-family-centres — LOADED-OK. No CSCHN first-party URL was fetched.
+CONTACT: 905-528-0163 (x3228 / x3297); 905-549-3383 (Notre-Dame site, currently closed).
+CURRENCY_EVIDENCE: the published closure of the Notre-Dame site is a current, if undated, operational fact.
+FINDER_CONFIDENCE: high that the sites exist; no first-party verification.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Contributes to the assigned francophone axis (b). The **Centre de Santé Communautaire Hamilton/Niagara** is the body worth chasing — a francophone community health centre is likely to run more than EarlyON sites, and nothing francophone is in the Hamilton inventory except the two school boards.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (ii), axis (b)
+
+---
+
+### 61. BGC Hamilton-Halton (EarlyON operator)
+KIND: provider
+CATCHMENT: Hamilton. Ellis site, 45 Ellis Ave, 905-549-2814 ext. 230; Sanford site, 735 King St E, ext. 303.
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE. What the source DOES say: BGC Hamilton-Halton is named as an EarlyON operator running two sites, listed among "**Operators worth carrying as providers**".
+AGES: 0–6 at the EarlyON sites.
+COST: Free (EarlyON).
+ROUTE: per-site phone.
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/earlyon-child-and-family-centres — LOADED-OK. No BGC first-party URL was fetched.
+CONTACT: 905-549-2814 ext. 230 (Ellis); ext. 303 (Sanford).
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: the browser pass listed it as an operator worth carrying; nothing verified beyond the listing.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: A named multi-site community operator with no eligibility prose and no first-party fetch. Recorded so the name is not lost; a first-party check would show whether it runs anything disability-specific.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B27 (ii), "Operators worth carrying as providers"
+
+---
+
+### 62. VERIFIED ABSENCE — the City's "Indigenous Hub" carries no services
+KIND: absence
+CATCHMENT: hamilton.ca.
+DISABILITY_HOOK: n/a — a structural absence.
+AGES: n/a
+COST: n/a
+ROUTE: n/a. The City's Indigenous-services routes found in this sweep are elsewhere: **Hamilton Regional Indian Centre** as a named delivery channel on the Housing Emergency Fund page (record 49), and **Niwasa** and **Kanétskare** as EarlyON host sites (record 59).
+URLS: https://www.hamilton.ca/people-programs/inclusion-diversity-equity-accessibility/indigenous-relations/indigenous-hub — LOADED-OK (browser)
+CONTACT: indigenousrelations@hamilton.ca (the Urban Indigenous Strategy contact — the only contact on the page).
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: high — established by a direct browser read of the whole page.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: METHOD — the orchestrator opened the page named for the population and read its complete contents: "Despite the name, the 'Indigenous Hub' is a **reading list** — books, films, HPL collections, #IndigenousReads. **No services, no agencies, no contacts.**" This is a second instance of the standing lesson that records 20 and 62 jointly establish for Hamilton: **the page named for a population is not where that population's services are.** For a crawl strategy that matters more than the page does.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B38
+
+---
+
+### 63. Special-needs resourcing in licensed child care — NOT FOUND on hamilton.ca (flagged, NOT asserted as an absence)
+KIND: absence
+CATCHMENT: City of Hamilton licensed child care.
+DISABILITY_HOOK: n/a — this is a search result, not a programme. In Toronto the equivalent is a named programme ("Every Child Belongs") with five contracted agencies.
+AGES: n/a
+COST: n/a
+ROUTE: The only trace found is the **Resource Consultant** who appears at EarlyON "Ask a Professional" sessions (record 56), and the **Resource Teachers** named on the Child Care Services Referral (record 13) and on Red Hill Family Centre's staff list (record 18).
+URLS: https://www.hamilton.ca/people-programs/early-years-child-care/child-care-services/financial-support-child-care — LOADED-OK · https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance — LOADED-OK · CWELCC page — LOADED-OK. **All three of the City's child-care pages were read and none publishes a special-needs resourcing programme.**
+CONTACT: n/a
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: the browser pass is explicit — "This is a real gap in the City's own publishing and a named question for the finders/critic, **NOT yet an absence**."
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: **Deliberately NOT dispositioned ABSENCE**, per the runbook v1.9 rule that a not-found is not a verified absence. The method so far is a browser read of all three City child-care pages plus the IA harvest — good coverage of hamilton.ca, but the programme may exist under a contracted agency's name (as in Toronto) rather than the City's. Resolving it needs a call to child care fee subsidy (905-546-4870) or a check of the Hamilton EarlyON/child-care agency set. Record 13 is the closest thing found and is a different mechanism (a referral gate into subsidy, not resource consultation).
+SOURCE_SECTION: 00_browser_orchestrator.md — §B40 and §C tally item (3)
+
+---
+
+### 64. Municipal vulnerable-person registry — NOT FOUND on hamilton.ca (flagged, NOT asserted as an absence)
+KIND: absence
+CATCHMENT: City of Hamilton.
+DISABILITY_HOOK: n/a — a search result.
+AGES: n/a
+COST: n/a
+ROUTE: n/a. The nearest City artefact is the Medical Emergency Information Program (record 19), which **is not a vulnerable persons registry** — both sources say so explicitly.
+URLS: https://www.hamilton.ca/home-neighbourhood/emergency-services/paramedics/medical-emergency-information-program — LOADED-OK. Hamilton Police was **not swept** by either source.
+CONTACT: n/a
+CURRENCY_EVIDENCE: NONE RECORDED.
+FINDER_CONFIDENCE: both sources agree and both decline to assert. Browser pass: "No municipal vulnerable-person registry was found on this branch — the police service is the usual host. Flagged for a finder/critic check, **NOT asserted as an absence yet**." Corrections tail: "the usual host is the police service (Hamilton Police), which was not swept by the browser pass. **Not asserted as an absence.**"
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: **Deliberately NOT dispositioned ABSENCE.** The likely host — Hamilton Police Service — was never swept, so the search space was not covered; calling this an absence would be exactly the fetch-only "not found" that runbook v1.9 stopped counting as a verified absence. One sweep of hamiltonpolice.on.ca settles it. Independently flagged by both sources, which is why it is here rather than buried.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B6 and §C "Not swept" · 00_corrections.md — "Flagged and NOT yet a correction", third item
+
+---
+
+### 65. City Enrichment Fund — Community Services stream
+KIND: depth
+CATCHMENT: City of Hamilton community organisations (a grant programme, not a family benefit).
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE for individuals — this funds organisations, not people. What the source DOES say: the programme funds under streams including "No one is hungry or without shelter" and an **IDEA (Inclusion, Diversity, Equity and Accessibility)** framework, plus a NEW Community Services Organizational Capacity Building Stream.
+AGES: n/a
+COST: n/a to a family.
+ROUTE: **2026 CEF intake is CLOSED.** Interactive web maps publish 2024 requests and total funding by ward, programme area and funding stream.
+URLS: https://www.hamilton.ca/people-programs/community-funding-grant-programs/city-enrichment-fund/cef-community-services — LOADED-OK
+CONTACT: Grants Coordinator **289-260-8119**, cef@hamilton.ca
+CURRENCY_EVIDENCE: "2026 CEF intake is CLOSED"; funding maps dated 2024.
+FINDER_CONFIDENCE: high on the facts; the browser pass recorded it as a lead only.
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE
+RATIONALE: Out of scope as a row — the standing facts bar a funder sweep, and the province-wide funder register is already built. Kept because **the grantee list is reachable through the published maps**, which makes it a programme index for local disability agencies — a lead for the snowball finder, not a benefit. Recorded so nobody re-hunts it as a funder.
+SOURCE_SECTION: 00_browser_orchestrator.md — §B41 (and the standing facts in 00_inventory_hamilton.md)
+
+---
+
+## APPENDIX A — named in the sources but NOT turned into records, and why
+
+**Method findings (not candidates).** These belong in the runbook, not in a candidate pool:
+- **hamilton.ca's block is USER-AGENT based, not a WAF.** `curl -A "<Chrome UA>" -L` returns 200 with full server-rendered Drupal 10 HTML, accordion bodies included. Established independently by finders 01 and 03 within the hour. Generalisable rule: **before assigning a browser, spend one probe on a normal User-Agent.** (01_municipal_hunt.md; 00_browser_orchestrator.md §A correction block)
+- **Sitemap vs mega-menu.** `https://www.hamilton.ca/sitemap.xml` → a `simple_sitemap` index of 3 child sitemaps holding **5,024 URLs**; the home-page mega-menu yields **1,487 unique in-site paths** (3.4× fewer). Both were used; they answer different questions — the sitemap is the enumeration, the mega-menu is what a person can reach by clicking. Top-level split: city-council 3680 · home-neighbourhood 377 · people-programs 345 · build-invest-grow 298 · things-do 224 · environmental-assessments 47 · alert 17. (01_municipal_hunt.md; §A)
+- **Same-origin `fetch()` from an already-loaded page defeats a WAF** — several pages per tool call, with accordion content. (§B3)
+- **Site search is blocked** — `GET /search?q=…` returns **403** even from an in-page same-origin fetch. (§B42)
+- **The collapsed-accordion trap, measured:** Special Supports `article.innerText` 2,199 chars vs `innerHTML` 32,246. (§B2 — carried into record 21)
+- **Cost accounting:** the orchestrator's browser pass cost ~50 tool calls to obtain content a UA header would have served. (§A, §C)
+
+**Paths enumerated in the IA harvest (§A3) but never fetched** — no fields exist for any of them, so a record would be a name and nothing else:
+`support-programs/learning-earning-and-parenting` (LEAP) · `support-programs/free-menstrual-products` · `support-programs/holiday-registry` · `housing-supports/veteran-homelessness-program` · `tenant-landlord-resources/tenant-support-program` · `tenant-landlord-resources/tenant-defence-fund-pilot-program` · `child-care-services/child-care-subsidy-calculator` · `operating-business/earlyon-child-and-family-centre-service-providers` (+5 children) · `public-health/visual-health` and `healthy-schools/…/visual-health` · `public-health/parenting/car-seat-support` · `parenting/childrens-mental-health` · `parenting/parenting-groups-hamilton` · `healthy-schools/…/public-health-nurses` · `getting-around/walking-pedestrians/accessible-pedestrian-signals` · `business-licences/accessible-taxicab-owner-licence` (+ feedback form) · `driving-traffic/taxi-services-hamilton` · `hsr/fares/fares-photo-ids` · `hsr/fares/presto-cards` · `hsr/accessible-transit/accessible-low-floor-buses` · `hsr/accessible-transit/darts` · `streets-sidewalks/sidewalk-snow-clearing` · `recreation/customer-service/how-register` · `recreation/customer-service/swimming-policies-guidelines` · the accessibility-tree pages under `inclusion-diversity-equity-accessibility/accessibility-services` (covered structurally by record 20).
+
+**Explicitly not swept by either source** (recorded in §C so a later pass knows the boundary): **Hamilton Police** (the likely vulnerable-person registry host — record 64), **Hamilton Public Library accessibility services**, the **RCF FAQ accordions** (Resident Rights and Responsibilities · How long can I live in an RCF · What can I expect · Eviction / notice to vacate · What rules guide all RCFs · Public Health Inspections · Is a municipal business licence required — all present in the HTML and browser-readable), the **CEF grantee maps**, and the **~1,450 IA paths outside the keyword filter**.

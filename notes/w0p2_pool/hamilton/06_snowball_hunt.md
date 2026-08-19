@@ -102,3 +102,214 @@ present. Useful for Antonio's routing model; not itself a new row.
 ---
 
 (hunt record continues below as the run proceeds)
+
+## LEVEL 1 → 2 → 3: the Extend-A-Family chain
+`https://www.hamiltonextendafamily.com/communitylinks` **LOADED-OK (200)** — a carried anchor's
+external-resource page. Every outbound href pulled. What it listed, and what was NEW:
+
+| link on EAF's page | status | new? |
+|---|---|---|
+| `https://www.schooladvocacy.ca/links.html` (School Advocacy Hamilton) | site **DOWN** (see below) | **NEW** |
+| `https://specialneedsresourcecentre.wordpress.com/` | **410 GONE** | **NEW (dead)** |
+| `https://www.autismontario.com/programs-services/under-18/service-navigation` | live | **NEW** |
+| `https://ldahalton.ca/programs-services/reading-rocks/` (Reading Rocks) | see below | **NEW but OUT** |
+| `http://www.planningnetwork.ca/en-ca` | not opened | provincial, out |
+| `https://www.hamiltoncas.com/` | **301 → hamiltoncfs.ca** | rename fact |
+| `https://www.respiteservices.com/Hamilton/index.aspx?CategoryID=552` | dead platform | corroborates finder 02 |
+| `https://www.hwdsb.on.ca/secondary/supports/special-ed/` | **404** (EAF publishing a dead board URL) | correction to THEIR page |
+| Contact Hamilton, DSO, DARTS, Lynwood, RJCHC, City adapted programs, Autism Canada, MCCSS | carried / provincial | — |
+
+**LDA Halton — checked and RULED OUT for Hamilton.** `https://ldahalton.ca/` **LOADED-OK (200)**.
+Its own words scope it to Halton, not Hamilton: "providing information, support and programs to
+the **Halton Region** for more than 45 years… we are **the only Halton association** that
+responds to the exclusive needs of those with [LDs]… delivering services to families, children,
+youth and adults with [LDs] **within Halton**." Also stale: its "Upcoming Events" block still
+advertises a workshop for "Wednesday, October 19th" with no year. **Catchment stated by the
+source excludes Hamilton — not a candidate.** (Hamilton's LD equivalent is the Centre for
+Diverse Learners, already found by finder 02.)
+
+**School Advocacy Hamilton — a bot-block false-positive that a browser resolved.**
+`curl` → **503**. `https://r.jina.ai/https://www.schooladvocacy.ca/` → **403** with a Cloudflare
+"Just a moment…" interstitial. Both of those normally mean "bot-blocked, site is fine."
+**Driving a real browser (Chrome MCP) rendered the page body as literally `apache2 is down`** —
+a genuine server failure. Wayback CDX: last **200** at **2025-07-31**, **302** from
+**2025-08-03**. Recorded as PHONE, not as "ended".
+
+**Special Needs Resource Centre — HTTP 410, which is a positive statement of deletion.**
+WordPress.com serves **410 Gone** (not 404) for a *deleted* blog. Wayback CDX captures stop at
+**2024-04-09**. Method named; recorded as an absence.
+
+---
+
+## LEVEL 1 → 2 → 3 → 4: the Contact Hamilton → FASD chain (the richest chain of this run)
+1. Carried anchor **Contact Hamilton**. `https://contacthamilton.ca/` **LOADED-OK**; its sitemap
+   `wp-sitemap.xml` **404** (relaunched multisite), so I enumerated from the nav instead.
+2. `https://contacthamilton.ca/our-services/` **LOADED-OK** — splits the carried org into THREE
+   named services with different age rules, and names + links the **Hamilton FASD Collaborative**.
+3. `https://www.fasdhamilton.ca/` **LOADED-OK**, and four child pages all **LOADED-OK**:
+   `/our-membership`, `/fasd-support-group`, `/resource-team`, `/hamilton-referal-forms`.
+4. `/our-membership` is an agency roster — 13 agencies. Cross-checked every one against the
+   inventory and the five prior finders:
+   - **NEW: Beth Tikvah** → resolved to **Beth Tikvah Foundation of Hamilton** (a full find).
+   - **NEW: Hamilton Child and Family Supports** → the renamed CAS of Hamilton (out of scope as
+     a row, but it dates the roster as maintained).
+   - John Howard Society, Catholic Children's Aid Society — out of scope (no disability hook).
+   - Choices → already finder 02 #5. Bethesda, Contact Hamilton, HRIC, both boards, Lynwood,
+     Rygiel, Lawson Ministries — all carried.
+5. `/hamilton-referal-forms` yielded the **De dwa da dehs nye>s × McMaster FASD Diagnostic and
+   Assessment Service** with verbatim dated eligibility ("Eligibility criteria August 2021:
+   -Self-identifies as indigenous -Age 0-18") and BOTH a professional and a **Community/Self**
+   referral form.
+
+---
+
+## LEVEL 1 → 2: DSO Hamilton-Niagara → the Hamilton Housing Resource Guide
+- `https://dsohnr.ca/` **LOADED-OK**. `https://dsohnr.ca/resources/` — the URL search engines
+  surface — is **404**; the site was relaunched onto the Contact Hamilton multisite, so this is
+  "moved", not "withdrawn". Enumerated from the live nav instead.
+- `https://dsohnr.ca/housing-resources/` **LOADED-OK** → yielded the **Housing Navigator**
+  (`housing@dsohnr.ca`, 1-877-376-4674 **x255**) and the **Service Navigation team**
+  (`servicenavigation@dsohnr.ca`, **x212**) — two different extensions on one number.
+- `.../Housing-Resource-Guide-Hamilton-April-2023.pdf` **LOADED-OK, 1.6 MB, 58 pages**, extracted
+  locally with `pypdf`. Yielded, as NEW names: **ACTT 1 / ACTT 2** with phone numbers,
+  **YWCA Hamilton's The Opportunities Program** with verbatim eligibility, **Compass Community
+  Health**, **Goodwill TEAM**, **Worktopia**, and the private vendors **Bartimaeus / Home Care
+  Hub / Invisible Care / WM+A** (out of scope, but logged so nobody re-decides them).
+- Sibling guides also on the site: Niagara, Brant, Haldimand-Norfolk, Provincial, Financial
+  Resources, Technology Resources — **not Hamilton, not opened.**
+- `https://hnhousing.org/` (linked from that page) → 301 → `https://www.hnhss.ca/` **LOADED-OK**:
+  **Haldimand & Norfolk**, not Hamilton. Ruled out.
+- dsohnr.ca's own footer still links `.../wp-content/uploads/2024/10/Statement-of-RightsFR.pdf`
+  on the pre-relaunch path — a live broken link on their side.
+
+---
+
+## LEVEL 1: Community Living Hamilton's own service tree — where the assigned axis actually lives
+`https://communitylivinghamilton.com/` **LOADED-OK** (note `www.` 301s to bare domain). All
+outbound hrefs enumerated; the `/services-supports/` tree contains an entire **fee-for-service**
+branch that no prior finder opened (grep: 0 hits for "fee-for-service", "Templemead", "Charlton
+site" across all five). Pages loaded, all **200**:
+`/services-supports/fee-for-service-programming/` ·
+`/services-supports/fee-for-service-programming/in-the-know-on-the-go/` ·
+`/services-supports/fee-for-service-programming/dragonfly-summer-adventures/` ·
+`/services-supports/for-adults/passport-ssah-fund-management/` ·
+`/services-supports/for-adults/overnight-childrens-respite-charlton/` ·
+`/services-supports/for-children-youth/childrens-day-respite/` ·
+`/services-supports/for-children-youth/child-care-supports/` ·
+`/services-supports/for-employment/employment-services/`.
+**404 from a search-engine suggestion:** `https://communitylivinghamilton.com/respite/`.
+⚠ Slug/content mismatch on their site: `/for-adults/overnight-childrens-respite-charlton/`
+renders as **"Adult Respite"**. Do not infer content from that slug.
+Not opened, worth a later pass: the **2025-26 Annual Report**
+(`/wp-content/uploads/2026/07/Annual-Report-2025-26_FINAL_FINAL_WEB_Spreads.pdf`), the
+**2026-2029 Strategic Plan** PDF, `/about-us/resources/` (newsletter + podcast),
+`/services-supports/for-adults/community-participation/`, `/supported-group-living/`,
+`/supported-independent-living/`, and `https://dropnshop.ca/` (**200**, an apparent CLH-linked
+social enterprise — unexamined).
+
+**This chain also CLOSED an open lead belonging to another finder:** finder 04's record #27 said
+"Community Living Hamilton surfaced as a possible SNR contract holder via a job posting — that is
+a LEAD, not a find." CLH's own current page states it outright: "Community Living Hamilton is
+proud to have been selected as the provider of **Special Needs Resourcing in the City of
+Hamilton**." Lead → find.
+
+---
+
+## The `respite_provider` cell — how I settled it
+- `https://www.respiteservices.com/index.html` **LOADED-OK**: the closure notice names **both**
+  brands — "RespiteServices.com / **SupportYourWay.ca**" — and states "effective April 1, 2025,
+  this site no longer operational," with Geneva Centre ending its host role. It now publishes a
+  **host-agency contact list**; **Hamilton → Rygiel Supports for Community Living → Jennifer
+  Steffler, jsteffler@rygiel.ca**. This independently corroborates finder 02 #16 (convergence
+  across two modalities is itself the result).
+- **NEW: `supportyourway.ca` is unreachable by every client I have.** It still ranks in search
+  with the title "Welcome to respiteservices.com Hamilton", so it will get picked up again unless
+  recorded. Evidence:
+  `curl` (LibreSSL 3.3.6) → `tlsv1 alert internal error`, exit 000 · `curl --tlsv1.2 --tls-max 1.2`
+  → 000 · `curl -4` → 000 · Python `ssl` → `TLSV1_ALERT_INTERNAL_ERROR` · `r.jina.ai` → 403
+  Cloudflare · **Chrome MCP → "Frame with ID 0 is showing error page"** · plain `http://` → **302**
+  (host up, TLS broken). Four clients incl. a real browser. **Genuine server failure, not a
+  bot-block.** Never store a supportyourway.ca URL.
+- Live route today = Rygiel (host/matching) + the two funded doors and the purchasable option
+  under Community Living Hamilton + finder 02's VON and Mishka streams.
+
+---
+
+## Blocks encountered and how they went
+| host | block | resolution |
+|---|---|---|
+| `v2.mycommunityhub.ca` | Angular SPA, fetch-blind; 10 guessed API paths 404 | **drove a browser, read the endpoints off the network log**, then curled them |
+| `schooladvocacy.ca` | curl 503, jina 403 Cloudflare | **browser** — real body is "apache2 is down" |
+| `supportyourway.ca` | TLS handshake failure | 4 clients incl. browser + `http://` 302 → genuine server fault |
+| `hwdsb.on.ca` `/wp-content/**` | 404 after Drupal migration | sitemap.xml; carried URL re-verified LOADED-OK |
+| `dsohnr.ca/resources/` | 404 after multisite relaunch | enumerated the live nav |
+| `web.archive.org` (page view) | anti-bot "Please wait while your request is being verified" | used the **CDX API** by curl instead — it is not challenged |
+| `web.archive.org/cdx` (late run) | "Internet Archive: Temporarily Offline" | CDX queries run earlier in the session had already returned |
+| `accessoap.ca` | `/service-provider-directory` and `/find-a-provider` both 200 but land on `/page-not-found`; `sitemap.xml` returns the HTML shell | delegated to sub-agent |
+
+## Verified absences asserted, with method
+1. **MyCommunityHub has nothing purchasable in Hamilton.** Method: browser network capture to
+   discover the API, then **full enumeration** — agencies `totalCount 38` at pageSize 1000,
+   programs `totalCount 1135` pulled over two pages, plus filtered queries returning 0. Not a
+   keyword search, not capped.
+2. **`supportyourway.ca` is unreachable.** Method: four independent TLS clients including a real
+   browser, plus a plain-HTTP 302 proving the host is up.
+3. **Special Needs Resource Centre is gone.** Method: WordPress.com **HTTP 410** (deletion, not
+   absence) + Wayback CDX ending 2024-04-09.
+4. **LDA Halton does not serve Hamilton.** Method: catchment stated by the source in its own
+   words ("within Halton", "the only Halton association").
+5. **No Autism Ontario `/chapters/hamilton` URL exists.** Method: 404 on the chapter path while
+   the org is live — the chapter URL scheme is retired, not the chapter.
+
+## Sub-agents declared
+**One** sub-agent spawned (of the 2 permitted), model **opus**, one level deep, no further
+spawning permitted to it.
+- **Asked for:** two narrow axes I could not fit — (A) independent facilitation / person-directed
+  planning / microboard organisations serving Hamilton (OIFN, PLAN affiliates, Partners for
+  Planning, Microboards Ontario, Families for a Secure Future), and (B) whether AccessOAP
+  publishes a public provider directory at all, plus non-profit OAP-usable providers serving
+  Hamilton. Told it the accessoap.ca dead-ends I had already hit, capped its WebSearch at 25, and
+  bound it to the same evidence bar and the "Ontario" search suffix.
+- **Output file:** `06_sub_facilitation_oap.md`.
+- **Returned:** see the closing note in this file / the orchestrator summary.
+
+## Tool-call count
+Approximately **65** tool calls by me (bash/curl/pypdf/python dominant; 6 WebSearch; 8 Chrome MCP;
+plus file writes), over roughly one working session. **I did NOT run out of WebSearch** — I used
+about 6 of the shared per-agent-tree budget directly and capped the sub-agent at 25, deliberately
+leading with direct URL probing, sitemap enumeration, API enumeration and PDF extraction instead.
+
+---
+
+## Anchors walked that produced NO new disability-specific candidate (recorded so they are not re-walked)
+- **Youth Serving Agencies Network of Greater Hamilton (YSAN)** — `https://www.ysan.ca/`
+  **LOADED-OK**. Scope stated in its own words: "build agencies' capacity to support the positive
+  development of, healthy, helpful, and hopeful **youth aged 12-29 in Hamilton, Ontario**",
+  since 1998. **No disability hook anywhere on the site** — it is a sector capacity network, not
+  a service. Its `/member-network` page, linked from its own nav and from its Youth Services
+  page, is **404** — so the member roster (the only part with snowball value) is not published.
+  `/youth-services` **LOADED-OK** and lists: Healthy Youth Network, HamOnt Youth, Red Book by
+  HPL *(finder 02 has it)*, **Xperience Annex** *(finder 03 #25 has it)*, "Youth Services Guide
+  by Public Health Hamilton" (EN + FR PDFs), 211, and two index leads worth someone's time but
+  **not disability-specific**: the **Greater Hamilton Health Network "Find Services" tool** and
+  an **Addictions Service Mapping in the GHHN (2025)** covering "32 addictions programs across
+  12 health service providers". Not written up as candidates.
+- **BGC Hamilton-Halton** — `https://www.bgchh.com/` **200**, not walked further; no
+  disability-specific stream surfaced from any anchor. `https://bgchamiltonhalton.ca/` is
+  **DEAD (curl 000)** — do not store it.
+- **Passport HN** (`https://passporthn.ca/`) — every page enumerated from the nav; it publishes
+  **no provider or purchasable-service list**, only programme explainer pages
+  (`/what-is-passport-funding/`, `/i-applied-now-what/`, `/managing-my-funding/`,
+  `/publications/`). Relevant to the assigned axis as a *negative*: the Passport agency itself
+  does not tell a Hamilton family who they can spend the money with. That is why the
+  Community Living Hamilton catalogue matters.
+- **Indwell** — walked and productive; see the candidate block. Its `/find-a-home/`, `/apply/`
+  and `/our-homes/` are all **404**, so the intake route remains open.
+
+## Not walked, and worth a later pass
+Community Living Hamilton's **2025-26 Annual Report** and **2026-2029 Strategic Plan** PDFs (both
+uploaded 2026/07) · `dropnshop.ca` (**200**, an apparent CLH-linked social enterprise) ·
+CLH `/services-supports/for-adults/community-participation/`, `/supported-group-living/`,
+`/supported-independent-living/` · Beth Tikvah's `/services/accessing-services/` and
+`/personal-centered-planning/` · the **Greater Hamilton Health Network Find Services tool** ·
+Hamilton Public Health's **Youth Services Guide** PDFs · the six sibling DSOHNR resource guides.

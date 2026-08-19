@@ -580,3 +580,52 @@ Aid Society of Hamilton now operates as "Hamilton Child and Family Supports."** 
 a row (child protection, no disability hook), but worth knowing because (a) Hamilton & District
 Extend-A-Family still publishes the old CAS name and URL to families, and (b) the new name
 appearing on the FASD Collaborative's roster is what dates that roster as maintained.
+
+---
+
+### Indwell — 14 supportive-housing communities in Hamilton
+- **What it is:** Ontario's largest faith-based supportive-housing developer/operator. Its
+  "enhanced supportive housing" pairs a permanent affordable apartment with an on-site
+  interdisciplinary clinical team. **It runs 14 of its 33 programs in Hamilton** — more than
+  in any other city — and the City of Hamilton already names it in the Residential Care
+  Facility subsidy directory.
+- **Who runs it:** Indwell (charity).
+- **Catchment:** its own programme directory tags each community by place. **Hamilton (14):**
+  King William Flats (24 units) · McQuesten Lofts (50) · **North End Landing (45, Enhanced
+  Support)** · Ottawa Street Apartments (12) · Rudy Hulst Commons (47) · The Oaks –
+  Ain-dah-ing (13) · The Oaks – Dairy Lofts (43) · The Oaks – Heartwood Apartments (52) ·
+  Perkins Centre (46) · Prinzen Flats (42) · Caroline Apartments (40) · Parkdale Landing (57) ·
+  **Strathearne Suites (39, Enhanced Support)** · **Wentworth Program (44, Enhanced Support)**.
+  Plus one Hamilton project in development: the **Kenmore Theatre Project**.
+- **Disability hook (QUOTED):** "Many tenants arrive to Indwell from **hospital, the justice
+  system, shelter services** or other forms of precarious housing." · "Indwell's **enhanced
+  supportive housing** offers tenants a permanent affordable apartment and provides services
+  through an **on-site interdisciplinary staff team**." · The clinical framing is explicit:
+  tenants are surveyed annually with "the **Ontario Perception of Care (OPOC) survey for Mental
+  Health and Addictions**, a standardized survey developed by the Centre for Addiction and
+  Mental Health (CAMH)." So the population is mental health and addictions, stated by the
+  source, not inferred.
+- **Support types published as filters, with counts across all 33 programs:** Addictions (24) ·
+  Nursing (23) · Behavioural Therapy (10) · Meal Plan (11) · Furnished Apartment (10) ·
+  Psychosocial (9) · Medication Support (8) · Recreationist (2). A family can filter on these.
+- **Ages:** adult; not separately published.
+- **Cost / value:** "permanent **affordable** apartment"; rent levels not published on the
+  pages I loaded.
+- **How to apply:** ⚠ **NOT ESTABLISHED.** `/find-a-home/`, `/apply/` and `/our-homes/` all
+  **404**. The site offers a "Wondering if Indwell is right for you? Answer two questions to
+  find out" widget instead of a published application route. **This is the open item and it is
+  the single thing a caregiver most needs.**
+- **URLs:** `https://indwell.ca/` **LOADED-OK** · `https://indwell.ca/housing-programs/`
+  **LOADED-OK (200, 887 KB — the full 33-programme directory renders in the HTML)** ·
+  `https://indwell.ca/supports/` **LOADED-OK** · `/find-a-home/` **404** · `/apply/` **404** ·
+  `/our-homes/` **404**.
+- **Contact:** `https://indwell.ca/contact/` present, not opened.
+- **Currency evidence:** the site carries news posts dated **2026-05-19, 2026-07-17, 2026-07-28
+  and 2026-08-17** — six days before this sweep.
+- **Confidence:** HIGH on the entity, the 14 Hamilton communities, the unit counts and the
+  disability hook. **LOW on the application route.**
+- **Modality + provenance:** SNOWBALL — flagged in the browser pass as appearing in the City's
+  Residential Care Facility subsidy directory, and swept by nobody. Its own programme directory
+  is the artefact.
+- **New?** **YES** — 0 hits for "Indwell" in any of the five prior finders' extracts (it appears
+  only as an unswept name in `00_browser_orchestrator.md`).

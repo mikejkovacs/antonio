@@ -384,3 +384,19 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: OUT-OF-SCOPE
 RATIONALE: Passport-purchasable but private/for-profit, which the brief excludes. DSO's own wording is worth preserving: "Developmental Services Ontario does not promote nor endorse any of these private services." Recording them prevents a future sweep spending time re-deciding.
 SOURCE_SECTION: 06_snowball.md § out of scope
+
+### 25. Indwell — 14 supportive-housing communities in Hamilton
+KIND: organisation + housing programs — supportive housing (mental health / addictions)
+CATCHMENT: 14 of Indwell's 33 programs are tagged Hamilton: King William Flats (24) · McQuesten Lofts (50) · North End Landing (45, Enhanced Support) · Ottawa Street Apartments (12) · Rudy Hulst Commons (47) · The Oaks – Ain-dah-ing (13) · The Oaks – Dairy Lofts (43) · The Oaks – Heartwood Apartments (52) · Perkins Centre (46) · Prinzen Flats (42) · Caroline Apartments (40) · Parkdale Landing (57) · Strathearne Suites (39, Enhanced Support) · Wentworth Program (44, Enhanced Support). Future: Kenmore Theatre Project, Hamilton.
+DISABILITY_HOOK: "Many tenants arrive to Indwell from hospital, the justice system, shelter services or other forms of precarious housing." · "Indwell's enhanced supportive housing offers tenants a permanent affordable apartment and provides services through an on-site interdisciplinary staff team." · population named by the source: tenants are surveyed with "the Ontario Perception of Care (OPOC) survey for Mental Health and Addictions, a standardized survey developed by the Centre for Addiction and Mental Health (CAMH)"
+AGES: adult; not separately published
+COST: "permanent affordable apartment"; rent levels not published on the pages loaded
+ROUTE: NOT ESTABLISHED — /find-a-home/, /apply/ and /our-homes/ all 404; the site offers only a "Wondering if Indwell is right for you? Answer two questions" widget
+URLS: https://indwell.ca/ LOADED-OK · https://indwell.ca/housing-programs/ LOADED-OK 200 (887 KB, full 33-programme directory in the HTML, with support-type filter counts: Addictions 24, Nursing 23, Behavioural Therapy 10, Meal Plan 11, Furnished Apartment 10, Psychosocial 9, Medication Support 8, Recreationist 2) · https://indwell.ca/supports/ LOADED-OK · /find-a-home/ 404 · /apply/ 404 · /our-homes/ 404
+CONTACT: https://indwell.ca/contact/ present, not opened
+CURRENCY_EVIDENCE: news posts dated 2026-05-19, 2026-07-17, 2026-07-28 and 2026-08-17 — six days before this sweep
+FINDER_CONFIDENCE: high on entity/communities/hook; low on the application route
+ALREADY_CARRIED: no (appears only as an unswept name in 00_browser_orchestrator.md)
+SUGGESTED_DISPOSITION: SHIP the organisation + the Hamilton community list; PHONE for the intake route
+RATIONALE: The largest single block of disability-linked supportive housing in Hamilton — ~600 units across 14 buildings — and Antonio carries none of it. The City already names Indwell in its Residential Care Facility subsidy directory, so it connects to a carried row.
+SOURCE_SECTION: 06_snowball.md § Indwell

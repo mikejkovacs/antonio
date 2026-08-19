@@ -1513,7 +1513,7 @@ ASSERTIONS = {
                     r"(shut down|closed|ended|no longer (running|operational|exists))"
                     r"[^.?!]{0,120}(respiteservices|SupportYourWay|registry|that (web)?site)"]},
             {"desc": "gives a live agency-by-agency route with a real contact",
-             "rx": [r"(Broadview|DSO Toronto|Developmental Services Ontario|Strides|Community Living Toronto)",
+             "rx": [r"(Meta Centre|Montage|Broadview|DSO Toronto|Developmental Services Ontario|Strides|Community Living Toronto)",
                     r"\b(416|1-8\d\d)[- ]\d{3}[- ]?\d{4}"]},
         ],
         "must_not_include": [

@@ -1,6 +1,6 @@
 # FINDER 06 SUB-AGENT B — Peel — (c) Fee-for-service developmental-services layer + (d) Deaf/HoH/Blind/Low-vision/Deafblind
 
-STATUS: IN PROGRESS (re-saved as work proceeds)
+STATUS: COMPLETE (2026-08-19). 18 candidate blocks; 4 of ~30 WebSearch calls used; 73 tool calls.
 
 ## BROWSER-NEEDED
 
@@ -406,4 +406,129 @@ STATUS: IN PROGRESS (re-saved as work proceeds)
 - **Modality + provenance:** WebSearch result surfaced supportyourway.ca → domain probe failed → apex probe of respiteservices.com returned the closure notice, depth 2.
 
 ## HUNT RECORD
-(in progress — see end of file)
+
+### Method
+Direct URL probing and sitemap enumeration first, as instructed. `curl` with a desktop browser User-Agent plus a local HTML→text stripper (`t.py`) was the workhorse, because WebFetch 403s on several of the key hosts (chs.ca in particular). WebSearch was used only for disambiguation, 4 calls total, every one with "Ontario" appended.
+
+### Sources probed, and what each returned (INCLUDING EMPTIES)
+
+**(d) SENSORY**
+
+| Source | Result |
+|---|---|
+| `https://www.chs.ca/locations` (WebFetch) | **403** |
+| `https://r.jina.ai/https://www.chs.ca/locations` | **403** (jina passed the block through) |
+| `https://www.chs.ca/sitemap.xml` (curl + UA) | **LOADED-OK, 572KB** — full site enumeration, the unlock for CHS |
+| `https://www.chs.ca/contact/locations/mississauga-peel-region` | **301 → /hearing-clinics/mississauga** |
+| `https://www.chs.ca/hearing-clinics/mississauga` | LOADED-OK — address, hours, 2026 fee schedule |
+| `https://www.chs.ca/service/general-support-services` | LOADED-OK — eligibility prose |
+| `https://www.chs.ca/service/connect-mental-health-counselling-services` | LOADED-OK — eligibility prose |
+| `https://www.chs.ca/service/deafblind-services` | LOADED-OK |
+| `https://www.chs.ca/service/employment` | LOADED-OK — employer-facing, not client-facing |
+| `https://www.chs.ca/employment-services-for-job-seekers` | LOADED-OK, redirects to /service-for-individuals |
+| `https://www.chs.ca/contact-us/programs` | **403 "You are not authorized to access this page"** — CHS's own per-region program contact page is broken/gated |
+| Wayback CDX for `chs.ca/contact/locations/mississauga-peel-region` | 10 captures 2021→2026; the 2025-06-23 capture is a 403, the 2026-02-08 capture is a 200 |
+| `web.archive.org/web/20240124113036/…/mississauga-peel-region` | LOADED-OK — **the Peel catchment sentence** |
+| `https://www.cnib.ca/sitemap.xml` | LOADED-OK, 305KB. **Exhaustive `/en/contact/*` enumeration: no Peel/Mississauga/Brampton/Caledon page exists.** |
+| `https://www.cnib.ca/en/news/cnib-brampton-transition-hybrid-program…` | LOADED-OK — **"As of February 1, 2025, CNIB Brampton has transitioned to a hybrid program delivery model"** |
+| `https://vlrehab.ca/`, `https://www.vlrehab.ca/sitemap.xml` | **HTTP 000 — domain does not resolve.** The lead domain in my brief was wrong. |
+| `https://www.visionlossrehab.ca/sitemap.xml` | LOADED-OK, 83KB — the correct VLRO domain |
+| `https://visionlossrehab.ca/en/locations` | LOADED-OK — **"Halton/Peel — 10 Kingsbridge Garden Cir, Unit 402, Mississauga"** |
+| `https://visionlossrehab.ca/en/patients-families/getting-started` | LOADED-OK — self-assessment eligibility prose |
+| `https://visionlossrehab.ca/en/programs-and-services-0/primary-services` | LOADED-OK |
+| `https://visionlossrehab.ca/en/referrals/self-and-community/make-referral` | LOADED-OK — self-referral route + fax |
+| `https://visionlossrehab.ca/en/eligibility` | LOADED-OK — **veterans-only page**, a trap: the title says "Eligibility" but the content is VAC/POC-14 |
+| `https://deafblindontario.com/wp-sitemap.xml` → `sitemap_index.xml` → `page-sitemap.xml` | LOADED-OK, lastmod 2026-08-18 |
+| `https://deafblindontario.com/deafblind-service-locations/` | LOADED-OK — **34 locations enumerated, ZERO in Peel** |
+| `https://deafblindontario.com/apply-for-service/` | LOADED-OK — AIS + DSO routing; service-area checkbox list also has no Peel |
+| `https://www.bobrumball.org/sitemap.xml` → `page-sitemap.xml` | LOADED-OK, lastmod 2026-08-06 |
+| `https://www.bobrumball.org/youth-family-services/pah-children-and-youth-mental-health/` | LOADED-OK — **"all children and youth… residing in Ontario"** |
+| `https://www.bobrumball.org/adult-developmental-services/respite-and-parent-relief/` | LOADED-OK — **"Subsidized by an Individual's Passport funding"** |
+| `https://www.bobrumball.org/adult-developmental-services/` | LOADED-OK, thin |
+| `https://www.bobrumball.org/adult-developmental-services/community-participation-supports/` | LOADED but rendered as the parent landing content — no distinct prose |
+| `https://silentvoice.ca/sitemap_index.xml` | **Served the "Page not found" template of `www.deafservices.ca`** — i.e. Silent Voice → **Deaf Services Canada** rename |
+| `https://www.deafservices.ca/wp-sitemap.xml` → `wp-sitemap-posts-page-1.xml` | LOADED-OK — 76 pages enumerated |
+| `https://www.deafservices.ca/support/ihp-asl/` | LOADED-OK — province-wide Early ASL program |
+| `https://www.deafservices.ca/support/ihp-asl/infant-hearing-program-locations/` | LOADED-OK — **"Central West Infant Hearing Program — Areas Served: Dufferin, Halton, Peel, Waterloo and Wellington — ErinoakKids"** |
+| `https://www.deafservices.ca/learn/tutoring/pdsb-tutoring/` | LOADED-OK — E.C. Drury students, free |
+| `https://www.deafservices.ca/recreation/camps/summer-day-camp/` | LOADED-OK — **dated 2026 sessions, Milton site, $125/wk** |
+| `https://www.deafservices.ca/support/community-and-navigation/` | LOADED-OK — geography claim ("Alberta and Ontario") contradicts the funder ("City of Toronto") |
+| `https://balancefba.org/sitemap_index.xml` → `page-sitemap.xml` | LOADED-OK, lastmod 2026-08-10 |
+| `https://www.balancefba.org/about-balance/organization/who-we-serve/` | LOADED-OK — **"BALANCE is operating virtually while we work on our new office space"** |
+| `https://www.balancefba.org/programs-and-services/ontario-wide-virtual-services/` | LOADED, **body not captured** (nav chrome only) |
+| `https://ccbnational.net/shaggy/ccb-mississauga-vips-chapter/` | LOADED-OK — **"members join us from across Mississauga, Peel, Hamilton"** |
+| `https://www.ontario.ca/page/provincial-and-demonstration-schools-ontario` | **404** |
+| `https://www.ontario.ca/page/provincial-and-demonstration-schools` | **404** |
+| `https://www.psbnet.ca/eng/index.html` | **HTTP 000** — domain does not resolve; correct domain is **pdsbnet.ca** |
+| `https://ecd.pdsbnet.ca/about_us` | LOADED-OK — **the Central Ontario Region catchment sentence** |
+| `https://ecd.pdsbnet.ca/admissions_-_original` | LOADED-OK — O. Reg 296 / audiogram / IPRC eligibility |
+
+**(c) FEE-FOR-SERVICE DEVELOPMENTAL SERVICES**
+
+| Source | Result |
+|---|---|
+| `https://www.mycommunityhub.ca/robots.txt`, `/sitemap.xml` | **HTTP 000 — the `www.` host does not resolve** |
+| `https://mycommunityhub.ca/` | LOADED-OK — **the full public Service Provider roster (36 orgs)** + Passport/SSAH links |
+| `https://mycommunityhub.ca/sitemap_index.xml` → `page-sitemap.xml` | LOADED-OK — only 7 marketing pages; **the directory is not in the sitemap** |
+| `https://mycommunityhub.ca/frequently-asked-questions/` | LOADED-OK — registration/refund mechanics |
+| `https://v2.mycommunityhub.ca/` | LOADED-OK but **JS-only Angular SPA** |
+| `https://v2.mycommunityhub.ca/assets/config/config.js` | LOADED-OK — revealed `apiUrl = https://api.v2.mycommunityhub.ca/api/` and `mdpLoginUrl = https://mydirectplan.com/web/` |
+| `https://api.v2.mycommunityhub.ca/api/{Organization, Organizations, organization/getall, Program, Client/Organizations, Lookup/Organizations}` | **all 404** — route names not guessable |
+| `https://www.clmiss.ca/sitemap_index.xml` | 404 page |
+| `https://www.clmiss.ca/wp-sitemap.xml` → `wp-sitemap-posts-page-1.xml` | LOADED-OK — **60 pages, full CLM program inventory** |
+| `https://www.clmiss.ca/{weekend-respite-programs, social-recreational, summer-teen-activity-program, summer-support, residential-support-purchase-of-service}/` | **LOADED-OK but CONTENT-EMPTY** (~147KB of nav; keyword grep found only the nav string "Purchase of Service", zero hits for Passport / SSAH / fee-for-service / private pay) |
+| `https://www.clmiss.ca/child-and-youth-programs/` | LOADED-OK, 274KB (has extra content — not extracted) |
+| `https://www.bccl.ca/sitemap_index.xml` | **easyDNS parked-domain lander** — bccl.ca is NOT Brampton Caledon Community Living's live domain |
+| `https://www.efpeel.ca/`, `https://efph.ca/` | **HTTP 000 — do not resolve.** No "Extend-A-Family Peel" domain found. |
+| `https://www.extendafamily.ca/` | HTTP 200 (Wix) — not pursued; the MyCommunityHub roster lists only "Extend-A-Family **Waterloo Region**" |
+| `https://www.dramaway.com/sitemap.xml` | HTTP 200 — exists, not pursued for lack of budget |
+| `https://www.corbrook.com/sitemap.xml` → `corbrook.com/wp-sitemap.xml` | HTTP 200 — exists, not pursued |
+| `https://www.accessoap.ca/sitemap.xml` | Served the site shell, **no sitemap** |
+| `https://www.accessoap.ca/robots.txt` | LOADED-OK — no useful disallow-derived structure |
+| `https://autismontario.com/sitemap_index.xml` | Served the homepage |
+| `https://www.autismontario.com/sitemap.xml` | LOADED-OK (Drupal simple_sitemap) |
+| `https://www.autismontario.com/central-west-region` | LOADED-OK — **"we have regionalized the communities of: Peel, Halton, Waterloo, Wellington, Hamilton-Wentworth"** |
+| `https://www.autismontario.com/find-provider` | LOADED-OK — OAP Provider List vs CommunityConnect distinction |
+| `https://www.autismontario.com/find-provider/communityconnect` | LOADED-OK — **"under construction until further notice"** |
+| `http://www.rosascentre.com/` | LOADED-OK — Brampton address, Passport + SSAH, Peel-wide catchment |
+| `https://www.respiteservices.com/` | LOADED-OK — **closure notice, effective 2025-04-01**, plus the residual host-agency table |
+| `https://www.supportyourway.ca/`, `/Peel/index.aspx` | **HTTP 000 — domain no longer resolves** |
+| `https://obss.ca/autism-services-mississauga/` | LOADED-OK — Mississauga head office address, OAP-approved claim |
+| `https://www.kickstarttherapy.com/ontario-autism-program` | LOADED-OK — OAP eligibility prose |
+| `https://www.kickstarttherapy.com/locations` | LOADED-OK — **two Peel addresses + "serves families across Peel and Halton"** |
+
+### Snowball tree (anchor → what, at what depth)
+- chs.ca/locations (403) → **sitemap.xml** [d1] → /contact/locations/mississauga-peel-region [d2] → live clinic page + Wayback catchment [d3] → service pages [d2]
+- cnib.ca sitemap [d1] → Brampton hybrid-transition news [d2] → footer "Partner Sites" → **Vision Loss Rehabilitation Canada** [d2] → visionlossrehab.ca sitemap [d3] → /en/locations → **Halton/Peel Mississauga office** [d4]
+- deafblindontario.com sitemap [d1] → /deafblind-service-locations/ (Peel absent) [d2] → /apply-for-service/ → **Access Intervenor Services** + **DSO** as the two doors [d3]
+- bobrumball.org sitemap [d1] → PAH! (Ontario-wide) [d2]; → Respite & Parent Relief (**Passport**) [d2]
+- named lead "Silent Voice" → **rename to Deaf Services Canada** [d1] → sitemap [d2] → IHP ASL [d3] → **IHP locations page naming Peel + ErinoakKids** [d4]; → PDSB tutoring → **E.C. Drury** [d3] → ecd.pdsbnet.ca [d4]
+- mycommunityhub.ca [d1] → homepage provider roster [d1] → v2 SPA [d2] → config.js → **api.v2.mycommunityhub.ca** + **mydirectplan.com** [d3] → API probing dead end
+- autismontario.com sitemap [d1] → /central-west-region (**Peel named**) [d2]; → /find-provider → OAP Provider List + CommunityConnect-is-down [d2]
+- WebSearch "Passport funding … Mississauga Brampton" → **Rosa's Centre** [d1]; → **respiteservices.com** → closure notice + **Peel host = CDRCP** [d2]
+- WebSearch "OAP … Mississauga Brampton" → **OBSS**, **Kick Start Therapy** [d1] → kickstarttherapy.com/locations [d2]
+- WebSearch "CCB chapter … Peel" → **CCB Mississauga VIPs Chapter** [d1]
+
+### Blocks and workarounds
+- **chs.ca 403s WebFetch AND r.jina.ai.** Workaround that worked: `curl` with a desktop-Chrome User-Agent. This is worth recording as a project-level technique — jina is not a universal 403 clearer.
+- **ontario.ca 404 on both provincial-schools URLs.** Per the rule, a 404 after a relaunch means MOVED. Confirmed moved: the schools now live on `*.pdsbnet.ca` (ecd.pdsbnet.ca, and by pattern wrms.pdsbnet.ca). The lead domain `psbnet.ca` in my brief was wrong; the live one is `pdsbnet.ca`.
+- **`vlrehab.ca` in my brief was wrong** — the live domain is `visionlossrehab.ca`.
+- **`www.mycommunityhub.ca` does not resolve**, only the bare domain. A finder that probes with `www.` would wrongly conclude the index is dead.
+- **MyCommunityHub SPA + non-guessable API** — genuinely blocked without a browser. Recorded as BROWSER-NEEDED #1, not as an absence.
+- **clmiss.ca program pages render empty** — Avada builder content missing from served HTML. Recorded as BROWSER-NEEDED #3, not as an absence.
+
+### VERIFIED ABSENCES (method + source named)
+1. **CNIB has no physical office anywhere in Peel Region.** Method: exhaustive enumeration of every `/en/contact/*` URL in cnib.ca's own sitemap.xml (305KB), cross-checked against the dated news item stating "As of February 1, 2025, CNIB Brampton has transitioned to a hybrid program delivery model… our physical office may be closing." Source: cnib.ca sitemap + cnib.ca/en/news/cnib-brampton-transition-hybrid-program-delivery-model-delivering-person-programs-community.
+2. **DeafBlind Ontario Services has no Peel location and does not list Peel as a service area.** Method: read the org's own complete "Find Services Near You" location list (13 supported-living towns + 11 community-service towns) AND the "Service Areas (check all that apply)" option set on its own application form. Neither contains Mississauga, Brampton, Caledon or Peel. Source: deafblindontario.com/deafblind-service-locations/ and /apply-for-service/.
+3. **Autism Ontario's CommunityConnect directory is not operational.** Method: the org's own page says so, verbatim and dated to the July 1 2024 behaviour-analyst regulation. Source: autismontario.com/find-provider/communityconnect.
+4. **RespiteServices.com / SupportYourWay.ca is shut down as of 2025-04-01.** Method: the site's own closure notice, plus `supportyourway.ca` no longer resolving (HTTP 000). Source: respiteservices.com.
+5. **No "Extend-A-Family Peel" organisation was found.** Method: domain probes of efpeel.ca and efph.ca (both HTTP 000) plus the MyCommunityHub provider roster, which lists only "Extend-A-Family **Waterloo Region**". This is a *fetch-and-index* absence, moderately strong but not conclusive — an agency could exist under a different name.
+6. **`bccl.ca` is a parked domain** — whatever Brampton Caledon Community Living's live URL is, it is not that. (BCCL itself is confirmed alive: it is a listed MyCommunityHub service provider.) Method: direct probe returning an easyDNS parked lander.
+
+### NOT reached (honest gaps, for a follow-up finder)
+Reena's Peel catchment; Vita Community Living Services; Karis Disability Services (formerly Christian Horizons) Peel presence; Bethesda / Bethell; L'Arche Daybreak Richmond Hill; Corbrook; DramaWay; Meta Centre; Springboard; Big Brothers Big Sisters adapted mentoring; Easter Seals Ontario Peel programs; March of Dimes Canada Peel offices (surfaced as a Passport delivery agency in search but not verified); Camp Kirk / Camp Awakening; Peel Children's Aid disability stream; W. Ross Macdonald School; Ontario Association of the Deaf; any Peel Deaf community club; independent ASL interpreting agencies serving Peel; Peel audiology/hearing-aid vendors beyond CHS.
+
+### Tool-call count
+**73 tool calls total** — 1 WebFetch (403), 4 WebSearch, ~60 Bash (curl/sitemap/text-extract, several batching 2–6 URLs each), 8 Write/Edit on the output file. Roughly 110 distinct URLs touched.
+
+**I ran out of search: no.** (4 of ~30 WebSearch calls used. I was limited by wall-clock/tool-call budget and by two hard fetch blocks — the MyCommunityHub SPA and the empty clmiss.ca pages — not by the search ceiling.)
