@@ -452,3 +452,122 @@ route we do not carry.
   **York Region is itself a W0 Part 2 area still to be built**. Hand it to the York build, where it
   is in-catchment, rather than discarding it. Also carry the French DSO line **416-925-4930** as the
   francophone entry point to DSO Toronto Region.
+
+---
+
+# §R — RECONCILIATION against the shipped row build (`291dae1`)
+*Run 2026-08-19 after the build landed. Every verdict in this file was re-checked against
+`data/local_resources.csv` (128 rows, **31 serving Toronto**) and `data/programs.csv`.*
+
+**This step changed four verdicts and it is the reason it was worth doing.** Verifying an
+organisation tells you it is real; only checking the data tells you whether we need a row for it.
+Two of the four changes below turn an expensive new-row build into a cheap one-field edit.
+
+## R1. ⚑ Karis Disability Services is CARRIED — but scoped to Hamilton, and it serves Toronto
+
+```
+loc_karis | Karis Disability Services | service_provider | juris=local_on | serves_municipalities = "Hamilton"
+```
+Karis's own community list names **Toronto** verbatim (verified 2026-08-18 at
+`karis.org/find-services/community/`; re-confirmation in flight). So the DSO-list item
+"Christian Horizons" is **not a new Toronto row — it is a one-field catchment correction** to a row
+we already ship: add Toronto to `serves_municipalities`.
+
+**Why this matters beyond one field.** Karis is one of the **four uncarried agencies in the DSO's own
+Respite/Caregiver Support category** (§C). We had it filed as a missing Toronto org. It is actually a
+present row with a too-narrow catchment — which is a *worse* failure mode, because the row exists and
+silently withholds itself from Toronto families. **A row scoped too narrowly is invisible in exactly
+the way a missing row is, and it costs nothing to fix.**
+
+⚠ **Do not fix this by hand-editing Hamilton→"Hamilton|Toronto" without checking the rest.** Karis
+names roughly a dozen Ontario communities including Halton, Hamilton, Niagara, Ottawa, Peel and
+Peterborough. **Halton and Peel are also areas we serve.** The correction should be made against the
+full community list at once, or we will repeat this in Halton next month. The B3 verification is
+capturing that full list for exactly this reason.
+
+## R2. ⚑ A Deaf-serving organisation IS carried — the dossier's claim is WRONG
+
+```
+loc_bob_rumball_milton | Bob Rumball Canadian Centre of Excellence for the Deaf — Milton | serves = "Milton"
+```
+The Toronto dossier §5 says *"Bob Rumball (no Deaf-serving org is carried at all)"*. **That is not
+correct.** One is carried — scoped to **Milton**, from the Halton build. Meanwhile Bob Rumball's
+**main campus is 2395 Bayview Ave, North York — in Toronto** — and it is the campus that runs the
+Adult Developmental Services stream (verified in `_v2_partA2.md`, BUILD-RESOURCE, MEDIUM-HIGH).
+
+So the correct disposition is **not** "build the first Deaf-serving org". It is: **add the Toronto
+row as a sibling site of an organisation we already know**, and reconcile the two so a family in
+either area finds the right campus. The same organisation, entered twice from two area builds, is a
+predictable artifact of area-by-area onboarding — and this is the second instance in this cluster
+after Karis. **Two of eleven named providers turned out to be catchment errors on existing rows
+rather than missing organisations. That is a ~18% rate on this sample and it is a systematic pattern,
+not a coincidence: the onboarding method finds orgs area by area and has no step that asks "do we
+already carry this body under a different area?"** Worth naming for the runbook.
+
+## R3. Broadview Village is now CARRIED — verdict changes to ALREADY-CARRIED + an UPDATE
+
+`loc_broadview_village` shipped in `291dae1`. My §B4 verdict of BUILD-RESOURCE is **superseded →
+ALREADY-CARRIED**. Two things I verified today should still be applied to the shipped row:
+1. **The TLS certificate is expired and now dated precisely** — `notBefore Mar 20 2026`,
+   **`notAfter Jun 18 2026`**, `CN=broadviewvillage.ca`. Expired **two months ago and unrenewed**;
+   plain HTTPS fails, `curl -k` returns 200. Every browser shows a security interstitial before this
+   site. **Annotate the row so the served answer leads with the phone number (416-425-1052)**, and
+   record it so our own freshness checker does not "discover" a closure that is not there.
+2. **The ODSP-receipt gate** — *"◾ Have a developmental disability ◾ Are over 18 years old and
+   **receiving ODSP**"*.
+
+## R4. ARCH is CARRIED at the provincial tier — the province-wide question is SETTLED
+
+```
+loc_arch | ARCH Disability Law Centre | advocacy_legal | jurisdiction = provincial_on | geography_type = province | serves_municipalities = (blank)
+```
+The brief asked whether ARCH is Toronto-local or province-wide. **Province-wide, and already authored
+once at the provincial tier, exactly as our convention requires.** `_v2_partA1.md` settles it from
+ARCH's own and Legal Aid Ontario's wording; the data confirms the row is already filed correctly.
+**No Toronto row. No change.** The dossier's framing — *"we carry six general legal clinics and not
+the province's disability specialty clinic"* — is **wrong on the facts**: we do carry it, just not in
+the Toronto local layer, which is the correct place for it not to be.
+
+## R5. The Direct Funding Program is GENUINELY ABSENT — confirmed against the data
+
+I checked this directly rather than accepting the finding, because it is a **core-row** claim and
+core rows render into every user's cached prefix.
+
+```
+grep -ric "direct funding|dfontario|cilt|attendant service application" data/*.csv
+  → programs.csv 0 · local_resources.csv 0 · requirements.csv 0 · means_test_rules.csv 0
+  → program_interactions.csv 1   ← the phrase "(direct funding) and HATC (federal", an unrelated HVMP interaction
+```
+Every `attendant` hit in `programs.csv` is a **transit support-person / attendant card**
+(`prog_barrie_attendant_card`, Wheel-Trans, GO) or the **CRA attendant-care METC** — a different thing
+entirely. The single `self-managed` hit is SSAH/Passport fund-administration prose
+(`prog_ssah`, `prog_passport_baseline`, `prog_passport_full`), not Direct Funding.
+
+**CONFIRMED: Ontario's Direct Funding Program — self-managed attendant services, administered by CILT
+with the Ontario Network of Independent Living Centres — is not in Layer 1 in any form.** It is a
+provincial programme, so it is a **core row**, and `_v2_partA1.md` specs it to full depth with
+verbatim eligibility from `dfontario.ca`.
+
+**Two consequences the builder must hold together.**
+- **This is the most consequential single find in the whole V2 cluster.** It is a province-wide
+  programme that hands an adult with a permanent physical disability the money to hire and direct
+  their own attendants. For the right family it is the difference between agency-scheduled care and
+  self-directed care, and we have been silent on it.
+- **⚠ It converts the batch's gate.** A new provincial row renders into CORE, so shipping Direct
+  Funding turns a narrow area gate into a **full** gate — the same consequence already logged for the
+  deferred `prog_odsp_employment` edit. **Batch them.** Per the prefix-cost note, prefix-changing
+  deploys should go out together, not one at a time.
+- **And it lands with the title trap attached, measured:** despite the name *Centre for Independent
+  Living*, Direct Funding eligibility is a **permanent physical disability** — it does **not** serve
+  developmental-disability-only applicants. Confirmed, not refuted, in `_v2_partA1.md`.
+
+## R6. Everything else in this cluster is still uncarried
+
+Verified absent from `data/local_resources.csv` today: SurexCARE · Participation House Toronto ·
+Unison · St. Vincent de Paul · New Leaf · MukiBaum · Cota · WoodGreen · JVS Toronto · SAAAC ·
+Strides Toronto · CILT · Canadian Helen Keller Centre · Variety Village · PACE · Meta Centre ·
+Montage · addus · APTUS · Common Ground · CORE Toronto · Harmony Place · LIGHTS.
+Apparent grep hits for "CARD", "PACE", "CORE", "Variety" and "Participation" in `programs.csv` are
+substring collisions with *attendant **Card***, *s**pace***, *s**core***, *"a **variety** of"* and
+*"Community **Participation** Supports"* — checked by parsing the `name` and `resource_id` columns,
+not by grep. **Recorded so the next pass does not re-derive a false "already carried".**
