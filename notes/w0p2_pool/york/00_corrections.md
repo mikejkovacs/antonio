@@ -91,14 +91,22 @@ the finder's "medium, pending YSSN's own site" to high confidence with contacts:
   health, addiction, dual diagnosis and supportive housing, 16+, York **and South Simcoe**.
   Not a YSSN-row edit so much as a **new `intake_routing` row** (see below).
 
-### ✅ APPLY (NEW ROW) — `loc_loft_community_services` routing is WRONG for York (orchestrator §B4)
+### ✅ MUST-FIX-AT-BUILD (not a live failure) — `loc_loft_community_services` routing is wrong for York (orchestrator §B4)
 
 The carried row's notes say *"Toronto/York applications route via The Access Point."* **LOFT's own site
 routes them differently**: its two buttons resolve to `theaccesspoint.ca` (Toronto) and
-`yssn.ca/access-services/` (York). **Verdict: APPLY** — extend the catchment to York as the row's own
-notes already flag (*"Also delivers in YORK REGION and SIMCOE/MUSKOKA … extend this row rather than
-duplicating"*), **and split the routing sentence by area**. Left as written, a York family is sent to a
-Toronto intake that will not take them. Plus a new `intake_routing` row for **YSSN Streamlined Access**.
+`yssn.ca/access-services/` (York).
+
+⚠ **Severity, stated correctly: this is DORMANT, not live.** The shipped row's
+`serves_municipalities` is **Toronto only**, so no York family reads it today and nobody is currently
+being misrouted. The wrong half of the sentence only becomes reachable at the moment the catchment is
+extended. My earlier framing ("a York family is sent to a Toronto intake") overstated it.
+
+**Verdict: MUST-FIX-AT-BUILD.** Extend the catchment to York as the row's own notes already invite
+(*"Also delivers in YORK REGION and SIMCOE/MUSKOKA … extend this row rather than duplicating"*) **and fix
+the routing sentence in the same edit** — the extension is what arms the defect, so the two must not be
+separated. Plus a new `intake_routing` row for **YSSN Streamlined Access** (Y001), which is the body the
+York half should point at.
 
 ### ✅ APPLY (NEW ROW), not an edit — "L'Arche: the carried row is Toronto-scoped; L'Arche Daybreak is in Richmond Hill" (finder 02, C4)
 
@@ -108,14 +116,23 @@ separate L'Arche community with its own site and address in Richmond Hill**, not
 the Toronto one. **Verdict: APPLY (NEW ROW).** Do **not** extend `loc_larche_toronto`'s catchment — that
 would tell a York family to call Floyd Avenue.
 
-### ⏳ PENDING — `loc_karis` catchment
+### ✅ CONFIRMS — `loc_karis` catchment: the fix HAS landed. York is covered.
 
-The task brief said a Karis Disability Services catchment fix serving York was "already in flight from
-V2". **Checked against `data/local_resources.csv` today: it is NOT there.** `loc_karis` still reads
-`serves_municipalities = Hamilton`, `service_system_region = West District (Hamilton-Niagara)`, last
-verified 2026-06-02. **So the fix has not landed and York must not assume it.** Whoever builds York
-should either carry the extension itself or confirm the other batch shipped it — flagged so it does not
-fall between two sweeps.
+⚠ **This entry previously said the fix was NOT in `data/`. That was wrong, and the error is instructive:
+I read `data/local_resources.csv` at ~15:13 and the Toronto V2 batch committed it at 15:23
+(`b9f55f0`, "W0 Part 2 Toronto V2: providers cluster authored — 2 programs, 24 resources, 3
+catchment/routing edits"). A row diff is only as current as the moment you read it, and on a day when
+several areas are writing to the same repo, "not in `data/`" needs a timestamp beside it.**
+
+Re-read after the correction, `loc_karis` now carries `serves_municipalities` = all **33** municipalities
+across the six covered areas — Hamilton, Toronto, the nine York municipalities, Simcoe, Halton and Peel —
+`geography_type = custom`, `last_verified_date = 2026-08-19`. Its notes quote Karis's own community list
+verbatim from `/our-services` and `/find-services/community` (loaded 2026-08-19), including Central
+District *"Toronto, Simcoe & York"*, and record that the agency hits eleven of our twelve in-scope areas
+with instructions to extend as Durham, Peterborough, Ottawa, Niagara and Waterloo are onboarded.
+
+**Verdict: CONFIRMS. York needs no Karis action.** Also already carried in the shipped row: the negative
+finding that Karis does **not** deliver respite in Toronto. Do not re-report either.
 
 ### ✅ CONFIRMS — `loc_dso_central_east` (finder 02, C6) and "OH atHome: Central" (finder 04, C3)
 Both corroborated with no defect found. Record the verification date; change nothing.
@@ -134,7 +151,17 @@ already known to need care:
 
 ---
 
-## Standing rule for whoever finalises this
-**Diff before you apply.** Three of the first nine claims adjudicated here were refuted or re-aimed by
+## Standing rules for whoever finalises this
+
+**1. Diff before you apply.** Three of the first nine claims adjudicated here were refuted or re-aimed by
 the row as it stands — the same rate Hamilton measured. A correction that arrives without the carried
 row quoted beside it has not been checked.
+
+**2. Timestamp the diff.** My own Karis entry was wrong for ten minutes' worth of reason: I read
+`data/` at ~15:13 and the fix committed at 15:23. When several areas are writing to one repo in the same
+session, **re-read `data/` immediately before finalising**, and treat any "not in `data/`" claim older
+than the last commit as unverified. `git log --oneline -- data/` is the cheap check.
+
+**3. Separate dormant defects from live ones.** A wrong sentence inside a row whose catchment does not
+yet include this area harms nobody today. Label those **MUST-FIX-AT-BUILD** and bind the fix to the edit
+that arms it, rather than reporting them as families currently being misrouted.
