@@ -2061,3 +2061,50 @@ accessibility-modification programme in 2026, and when does the next intake open
 **Method note worth carrying:** the runbook's rule is *"after a relaunch a 404 means moved until
 proven otherwise."* **A 403 is different and deserves its own line — it means unpublished, and it is
 positive evidence of a deliberate withdrawal rather than ambiguous evidence of a move.**
+
+---
+
+## 31. ⚑ CORRECTING FINDER 09's AXIS-5 ABSENCE — Sai Dham Food Bank has TWO named disability streams
+
+Finder 09 closed axis 5 with one find (VON Peel) and an absence: *"across 4 food nodes on 2 instances
+(Food Banks 57 + 69, Community Food Programs 4 + 2, Community Meals 28 + 21 — 181 record slots), **no
+other food program states a disability eligibility gate**."*
+
+**That absence is wrong, and it is wrong on a record inside the very nodes it counted.** I drove the
+same nodes independently and opened the records rather than grepping the listings.
+
+### 31a. Sai Dham Food Bank — `centralwesthealthline.ca/displayService.aspx?id=202391` — LOADED-OK
+Two streams, both naming disability explicitly, both free, both **home-delivered**:
+> **"Food for Seniors and Physically Disabled:** provides shelf stable groceries on a monthly basis
+> that are **delivered to the doorstep at no cost** * based on supplies, fruits/vegetables and dairy
+> may be added to the hamper * for individuals living in GTA and Hamilton (GTHA)"
+> **"Sai Taaza:** delivers fresh fruits and vegetables at an economical price, with **free home
+> delivery every 2 weeks for seniors and disabled living in Peel Region**"
+It also runs 24/7 emergency food delivery (*"food is delivered to the doorstep free of cost * service
+is provided 24 hours a day, 7 days a week"*) and a Peel District School Board breakfast programme.
+
+**This is exactly the Langar Seva class the brief named as counting** — free, culturally-connected,
+home-delivered, with a **named disability stream** rather than a generic low-income gate. **"Sai
+Taaza" even names Peel Region specifically.** → **SHIP.**
+
+### 31b. Why the absence failed, and it is a method finding not a scolding
+09's method was to enumerate the four food nodes and grep the **listings**. Sai Dham's record title is
+*"Sai Dham Food Bank - Sai Dham Canada"* — **nothing in the title says disability**, and the
+disability gate lives in the third and fourth sentences of the service description. **A listing-level
+grep cannot see an eligibility gate that only exists inside the record.**
+**That is the same failure as my own §27 name-triage, committed in the other direction**: I excluded
+records on their titles, 09 included/excluded on titles too. **The rule both of us broke is the same
+one: on this axis the eligibility is in the record, not the name, so an absence claim over a node
+requires opening the records — or at minimum grepping the fetched record bodies, which is precisely
+what 09's own axis-3 sub-agent DID do (563 records fetched and full-text grepped) and what makes its
+axis-3 index absence trustworthy where its axis-5 absence is not.**
+
+**Revised axis-5 verdict: SWEPT — 2 evidence-complete finds (VON Peel, Sai Dham) + 2 already found by
+the orchestrator (Caledon Meals on Wheels, Langar Seva) = FOUR food programmes with disability hooks
+in Peel.** The residual absence claim — that the rest of Peel's food-bank layer is generic low-income
+and therefore routing knowledge — **is still probably right, but it is now unproven at the record
+level and should be written as "not established" rather than as a verified absence.**
+
+**Ledger note:** this is the **sixth** correction to a claim made inside this sweep, and the second
+where an absence was asserted from a listing rather than from the records. **Both healthlines'
+record bodies are cheap to fetch; the listings are not a substitute.**

@@ -503,3 +503,129 @@ organisation"*. **There is a diagnostic clinic, and it is hiding inside the just
   facility with a "Treatment Centre" record**, in Brampton. Not a family-facing benefit; recorded
   because a Peel row on justice should know OCI is the local institution named in CMHA's own
   release-from-custody text.
+
+---
+
+# AXIS 4 — TAX-FILING / RDSP-UPTAKE HELP WITH A DISABILITY HOOK
+
+**Verdict: 1 evidence-complete find; the local layer is a VERIFIED ABSENCE.** The critic was right
+that Peel's own tax-clinic layer is generic low-income CVITP — and wrong that the axis was empty.
+
+### A4.1 ★ Barrier-Free Benefits — Inclusion Canada ★ NEW
+- **Quoted service description:** *"Canada wide free program that helps persons with disabilities and
+  their families access federal supports such as the **Disability Tax Credit, Registered Disability
+  Savings Plan and Canada Disability Benefit** * information on filing taxes and other free programs
+  * trained navigators provide individual guidance with applications, documentation and follow-ups to
+  reduce barriers"*.
+- **Eligibility, quoted:** *"People with intellectual disabilities and their families"*.
+- **Cost, quoted:** *"None"*. Free.
+- **Local delivery agent — the thing the standing rule requires:** the record names **Kabira Jamal,
+  Navigator, Ontario region, 1-855-661-9611 ext 277**, navigator.central@inclusioncanada.ca.
+- **URLs:** `https://www.centralwesthealthline.ca/displayService.aspx?id=224637` — **LOADED-OK**;
+  indexed on **both** instances under node 10448. Own site not loaded.
+- **Currency:** *"last completely updated on October 22, 2025"*; covers the **Canada Disability
+  Benefit**, which makes it more current than most tax-help entries in the landscape.
+- **New? YES** — pool grep for "Inclusion Canada" / "Barrier-Free Benefits" returns only unrelated
+  uses of "barrier-free".
+
+### A4.2 VERIFIED ABSENCE — no Peel-local disability-hooked tax help
+No Peel CVITP host, legal clinic or DS agency advertises a disability stream. Peel's layer is: Peel
+Multicultural Council's free income tax clinic; the Region's own clinics at its Brampton and
+Mississauga offices (**currently "fully booked and no longer accepting appointments"**); and the Peel
+Poverty Reduction Committee's CRA partnership pointing at the CRA directory. **All generic
+low-income = routing knowledge under the standing rule.** Method and controls in the hunt file.
+
+---
+
+# AXIS 5 — FOOD SECURITY WITH A DISABILITY HOOK
+
+**Verdict: 1 evidence-complete find; otherwise a VERIFIED ABSENCE.** Closed cheaply, as the critic
+asked.
+
+### A5.1 Community Support Services — VON Peel Region ★ NEW
+- **Eligibility, quoted:** *"Older adults **and people with disabilities**, who need physical,
+  social, or emotional supports"* — the only Peel food program besides Caledon Meals on Wheels and
+  Langar Seva whose eligibility prose states a disability gate.
+- **What it carries:** Meals on Wheels (*"hot and frozen * volunteers deliver nourishing meals to
+  people unable to cook or shop for themselves"*); dining programs (*"bring together community
+  members who are at risk of isolation"*); Supports for Daily Living (24-hour PSW support,
+  *"eligibility is determined by individual assessment * contact Mississauga Halton Central Registry
+  at 905-281-4443"*).
+- **⚠ CATCHMENT TRAP:** the organisation is named **"VON Peel Region"** but Area Served is
+  *"Mississauga, South Etobicoke, Oakville, Milton"* — **it does NOT reach Brampton or Caledon.**
+  A title-vs-eligibility trap expressed in the catchment field rather than the eligibility field.
+- **Cost:** *"Varies per program"*. **Route:** *"Call * no referral required"*, 905-821-3254.
+- **URL:** `https://www.centralwesthealthline.ca/displayService.aspx?id=61229` — **LOADED-OK**,
+  updated **December 15, 2025**; *"VON is accredited with Exemplary Standing from Accreditation
+  Canada"*.
+- **⚠ Seniors-framing caution:** SMART and Supportive Housing are explicitly elderly-framed. Same
+  shape as the P022/P207 Adult Day Services dispute — apply the critic's §1.3 rule (framing narrows
+  the expectation, never the eligibility) and merge-check before build.
+
+### A5.2 VERIFIED ABSENCE — everything else in Peel's food layer is generic low-income
+181 record slots across 4 nodes × 2 instances. Enumerated in `09_axes_extract.md` record 17 so nobody
+re-hunts it. Caledon Community Services' *The Exchange Food Support+* states only *"open to residents
+of Caledon who are on limited incomes"* — no disability hook.
+
+---
+
+# §T6 — WHAT THE TWO HEALTHLINES HOLD THAT `snipeel.ca` AND `peelfamilyconnect.cioc.ca` DO NOT
+
+All 21 children of the "People with Disabilities" tree driven on **both** instances (42 node reads),
+then diffed by organisation token against all 246 pool candidates. **These are name-level leads, NOT
+six-test finds** — I am labelling them honestly rather than inflating the count. Each needs one
+record read to reach the bar; the record URLs are given so that read is one call.
+
+### ★ The three that most change the picture
+1. **Stride — Mississauga** (`centralwesthealthline` **223696**; also `mississaugahaltonhealthline`)
+   and **Stride — Employment Peer Mentor Program** (**171978**), both under *Employment Assistance
+   for People with Disabilities*. **This refutes the sweep's standing note that "no dedicated Peel
+   disability-employment agency surfaced".**
+2. **PCAS — Peel Career Assessment Services** (**160394** Adult Day Programs; **191426** Employment
+   Services; **191435** Seniors Active Living Centre). A **second** Peel disability-employment body,
+   Peel-named, with a distinct employment-services record. Neither Stride nor PCAS appears anywhere
+   in the pool.
+3. **Vision Loss Rehabilitation Canada — Halton/Peel Region** (**176022**, under both *Community
+   Support Services* and *Life Skills for People with Disabilities*). A Peel-serving vision-rehab
+   office distinct from CNIB (P128), which the pool carries only as NEEDS-VERIFICATION.
+
+### Also present and absent from the pool (grouped by what they'd answer)
+- **Dual diagnosis / specialised MH:** Waypoint Centre for Mental Health Care — **Bayview Program for
+  Dual Diagnosis** (**206173**, node *Mental Health for People with Developmental Disabilities*) —
+  provincial, but it is the tertiary dual-diagnosis bed and Peel's DD/justice families are routed to
+  it.
+- **Caregiver support (a cell the pool is thin on):** Punjabi Community Health Services — **Sahara
+  Caregiver Support and Respite Program (SCSRP)** (**152655**) · WellFort Community Health Services —
+  **WellCare Caregiver Support Program**, Bramalea (**188045**) and Four Corners (**188047**) ·
+  **Wellspring Chinguacousy** (**60565**, Brampton) · Philip Aziz Centre for Hospice Care (**133468**)
+  · Sinai Health **Reitman Centre for Alzheimer's Support and Training** (**120515**) and **Enhancing
+  Care for Ontario Care Partners** (**145486**) · **caregiverexchange.ca** (**12590**).
+- **Respite / home care providers (`respite_provider` depth):** Merrynath Support Service (**213965**)
+  · Nnenia Extended Care Services (**188775**) · Vidal Home Care (**182612**) · Papillon Family Health
+  — Brampton Clinic (**202672**) · HomeStay Health Services (**154614**) · Krish Hope Rehabilitation
+  (**196485**) · **Trading Reins** (**216885**, therapeutic riding + respite for children).
+- **Adult day / life skills:** **White Birch Special Needs Day Program** (**171489**) ·
+  **VirtualRecConnect.ca — Virtual Adult Day Programs** (**197234**) · SurexCARE (7 site records,
+  **131744/745/747/748/749/753/754**, under *Housing and Residential Services for People with
+  Developmental Disabilities*) · Veera M Davis Community Care Centre (**60749**).
+- **Moeen Centre For Physically Disabled and Developmentally Challenged Young Adults** (**179525**) —
+  on both instances, under *Children and Youth with Disabilities* and *Fitness/Recreation/Social*.
+  Name alone puts it squarely in our population; **zero pool records**.
+- **Advocacy:** **OASIS** (**146162**) · **Ontario Federation for Cerebral Palsy** (**14005**) ·
+  Links2Care — Care at Home for Seniors and Adults with Disabilities (**92394**) and its **Community
+  Wellness Hub** (**226510**).
+- **Two cells our grid has no name for:** *Service Animals* (node **10977**) — Lions Foundation of
+  Canada Dog Guides (**13414**), National Service Dogs (**13880**); and *Vehicle Modification*
+  (node **10942**). **Neither concept appears anywhere in the 246-candidate pool.**
+- **Deaf:** **Volleyball for Deaf Children** (**188311**) — trivial alone, but it is a Peel-side Deaf
+  record the specialist directory missed, which is the §14b pattern again.
+- **Justice-adjacent housing:** Victim Services of Peel — **Transitional Housing and Support
+  Services** (**170788**) · St Leonard's Place Peel (**154119**, org-level record; the pool has P026
+  and the Community Residential Facility **173751**).
+
+**Bottom line for §3.1: the critic's "two unswept indexes, two material finds" understates it.**
+Two unswept indexes held **the entire emergency-registry axis** (a node literally named *Wandering*),
+**the entire justice axis**, the **only** disability-hooked tax help, the **only** disability-hooked
+food program, **two Peel disability-employment agencies the sweep declared absent**, and **two
+coverage-grid cells that have no name in our vocabulary**. For a two-Ontario-Health-region area the
+healthline pass is not optional polish — it is where a third of the answer lives.

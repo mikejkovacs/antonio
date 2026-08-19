@@ -214,3 +214,107 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
 RATIONALE: ★ Answers the critic's question "is there a DSO protocol for justice-involved adults" — YES, and DSO is the door. High-value routing fact: **a Peel family whose DD adult is charged should be told to contact DSO Central West, not only a lawyer.** ⚠ The source says positions are "housed in Mental Health Agencies and some are with Developmental Services Agencies" but does not name the Peel host. CMHA Peel Dufferin is the obvious candidate given it holds the courthouse office — but finder 09 explicitly declined to record that as a finding because it is inference, not evidence. That restraint is correct and is preserved here.
 SOURCE_SECTION: 09_axes.md A2.6
+
+---
+
+*Records 14–19 written by FINDER 09 itself (axes 3, 4, 5 and the corrections), appended to the
+orchestrator's 1–13. Finder 09 did not stall — it wrote `09_axes_hunt.md` in full and then these.*
+
+---
+
+### 14. Barrier-Free Benefits — Inclusion Canada  [AXIS 4 — the axis's only find]
+KIND: program
+CATCHMENT: Area Served — "Canada". A named Ontario-region navigator post exists and is the local delivery agent: Kabira Jamal, Navigator, Ontario region, 1-855-661-9611 ext 277.
+DISABILITY_HOOK: "People with intellectual disabilities and their families"
+AGES: not stated
+COST: "None" — free. Described in the record as a "Canada wide free program".
+ROUTE: "Call or visit website". Service description, quoted: "helps persons with disabilities and their families access federal supports such as the Disability Tax Credit, Registered Disability Savings Plan and Canada Disability Benefit * information on filing taxes and other free programs * trained navigators provide individual guidance with applications, documentation and follow-ups to reduce barriers"
+URLS: https://www.centralwesthealthline.ca/displayService.aspx?id=224637 — LOADED-OK · indexed on BOTH instances under node 10448 (Financial Assistance for People with Disabilities) · inclusioncanada.ca/page/barrier-free-benefits — NOT loaded
+CONTACT: 416-661-9611 · 1-855-661-9611 · navigator.central@inclusioncanada.ca · Kabira Jamal ext 277 · 850 King St W Suite 20, Oshawa L1J 8N5
+CURRENCY_EVIDENCE: "last completely updated on October 22, 2025"; a named serving navigator with a direct extension.
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: no — pool grep for "Inclusion Canada" / "Barrier-Free Benefits" returns only unrelated uses of the phrase "barrier-free" (Caledon's Accessibility Advisory Committee, the Indigenous Network's washrooms).
+SUGGESTED_DISPOSITION: SHIP as a route (own-site page to be loaded first), or NEEDS-VERIFICATION
+RATIONALE: The ONLY disability-hooked tax/benefit-uptake help reachable from Peel. National, so under the standing rule only a local delivery agent counts — and the record names one, a designated Ontario-region navigator with a direct line. It covers the **Canada Disability Benefit** as well as DTC and RDSP, which makes it more current than most tax-help entries in the landscape. The critic's "expected yield LOW" was right about Peel's own tax-clinic layer and wrong about the axis as a whole.
+SOURCE_SECTION: 09_axes.md axis 4; 09_axes_hunt.md verdict line 4
+
+### 15. VERIFIED ABSENCE — no Peel-local tax-filing or DTC/RDSP help with a disability hook  [AXIS 4]
+KIND: absence
+CATCHMENT: Peel Region (Mississauga, Brampton, Caledon)
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — that IS the finding. Peel's tax-clinic layer is generic low-income CVITP.
+AGES: n/a
+COST: n/a
+ROUTE: n/a — routing knowledge only: Peel Multicultural Council's free income tax clinic; the Region's clinics at its Brampton and Mississauga offices (currently "fully booked and no longer accepting appointments"); the Peel Poverty Reduction Committee's CRA partnership pointing at the CRA free-tax-clinic directory.
+URLS: https://www.centralwesthealthline.ca/listServices.aspx?id=10448 — LOADED-OK (39 records) · https://www.mississaugahaltonhealthline.ca/listServices.aspx?id=10448 — LOADED-OK (41 records) · https://www.centralwesthealthline.ca/listServices.aspx?id=11014 — LOADED-OK (28 records) · peelregion.ca tax-filing-resources + community-support pages and peelmc.ca income-tax clinic — surfaced by search, NOT separately loaded
+CONTACT: n/a
+CURRENCY_EVIDENCE: Node 10448 is live and current on both instances and carries DTC, RDSP, ODSP, Passport, SSAH, ADP, Easter Seals' Incontinence Supplies Grant and the Inclusion Canada navigator — so a disability-hooked tax service in Peel WOULD have been indexed there.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Method per §3.6b — the concept queried in THREE vocabularies ("tax clinic / CVITP" on the web; "Financial Assistance for People with Disabilities"; "Low-Income Support Services") across TWO off-host indexes plus the Region's own pages, with a working control (the node DOES carry disability-hooked benefit entries, so the field is populated when it applies). Under the standing disability-relevance rule generic low-income CVITP is routing knowledge, not a row. Closing this cheaply is the correct outcome and the critic predicted it.
+SOURCE_SECTION: 09_axes_hunt.md, "Method for the VERIFIED ABSENCES"
+
+### 16. Community Support Services — Victorian Order of Nurses (VON), Peel Region  [AXIS 5 — the axis's only find]
+KIND: program
+CATCHMENT: Area Served — "Mississauga, South Etobicoke, Oakville, Milton". Office 78 William St, Mississauga L5M 1J3. ⚠ Named "VON **Peel Region**" but the served area is Mississauga-side ONLY — it does NOT reach Brampton or Caledon. Do not let the organisation's name imply region-wide coverage; this is a title-vs-eligibility trap in the catchment field rather than the eligibility field.
+DISABILITY_HOOK: "Older adults and people with disabilities, who need physical, social, or emotional supports"
+AGES: not stated. The org-level eligibility names disabilities with no age floor; individual streams (SMART) are seniors-framed.
+COST: "Varies per program"
+ROUTE: "Call * no referral required" — 905-821-3254. For the Supports for Daily Living stream the record states: "eligibility is determined by individual assessment * contact Mississauga Halton Central Registry at 905-281-4443".
+URLS: https://www.centralwesthealthline.ca/displayService.aspx?id=61229 — LOADED-OK · indexed on BOTH instances · von.ca/en/services-programs — NOT loaded
+CONTACT: 905-821-3254 · 1-855-285-2991 · clientrelations@von.ca · Moazam Malik, Administrative Assistant, Moazam.Malik@von.ca
+CURRENCY_EVIDENCE: "last completely updated on December 15, 2025"; the record states "VON is accredited with Exemplary Standing from Accreditation Canada".
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: no — one incidental pool mention of VON; this program is absent.
+SUGGESTED_DISPOSITION: SHIP (Mississauga-scoped), with the seniors framing carried IN the row
+RATIONALE: The only food-related program in Peel besides Caledon Meals on Wheels and Langar Seva whose eligibility prose states a disability gate. It carries Meals on Wheels ("hot and frozen * volunteers deliver nourishing meals to people unable to cook or shop for themselves") plus dining programs that "bring together community members who are at risk of isolation", plus Supports for Daily Living (24-hour pre-scheduled or on-call PSW support). ⚠ Honest caution: several sub-streams (SMART, Supportive Housing) are explicitly elderly-framed, so this reproduces the P022/P207 Adult Day Services pattern — a working-age disabled adult is ELIGIBLE at the org level but would be entering a seniors-designed service. Apply the critic's §1.3 rule: framing narrows the expectation, never the eligibility. Merge-check against P022/P207 before build.
+SOURCE_SECTION: 09_axes.md axis 5; 09_axes_hunt.md verdict line 5
+
+### 17. VERIFIED ABSENCE — no Peel food bank or meal program (beyond three named exceptions) states a disability eligibility gate  [AXIS 5]
+KIND: absence
+CATCHMENT: Peel Region
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — that IS the finding.
+AGES: n/a
+COST: n/a
+ROUTE: n/a — routing knowledge. The generic layer, enumerated so nobody re-hunts it: Knights Table (7 program records — Our Pantry, Cecil's Kitchen, First Bite Breakfast, Kids Breakfast Club, Seniors Cafe, Good Neighbour Mobile, Holiday Hampers), Seva Food Bank (Malton + Wolfedale), Regeneration Outreach Community (+ Marketplace, Essential Care), Ste Louise Outreach Centre of Peel, Sai Dham Food Bank, Muslim Welfare Centre Mississauga, Salvation Army Mississauga (Cawthra / Collegeway / Meadowvale), Food Banks Mississauga, Heart Lake Community Food Cupboard, The Compass, Oak Park Neighbourhood Centre, Sakeenah Canada Brampton, The Lighthouse, Giving Without Expectations, CASE Community Services, Apostles Continuation Church. Caledon Community Services' "The Exchange Food Support+" states only "open to residents of Caledon who are on limited incomes" and "Services provided to residents in the Town of Caledon only".
+URLS: https://www.centralwesthealthline.ca/listServices.aspx?id=10572 — LOADED-OK (57) · https://www.mississaugahaltonhealthline.ca/listServices.aspx?id=10572 — LOADED-OK (69) · both instances' listServices.aspx?id=10978 — LOADED-OK (4 CW / 2 MH) · both instances' listServices.aspx?id=10719 — LOADED-OK (28 CW / 21 MH) · https://www.centralwesthealthline.ca/displayService.aspx?id=158163 — LOADED-OK (CCS The Exchange, read at record level)
+CONTACT: n/a
+CURRENCY_EVIDENCE: All four nodes live and current on both instances; 181 record slots examined.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: Method per §3.6b — THREE vocabularies ("Food Banks", "Community Food Programs", "Community Meals") across TWO off-host indexes, with a working control: the eligibility field IS populated with a disability gate where one exists — VON (record 16), Caledon Meals on Wheels (CWL0724, "Older Adults and adults with disabilities") and Langar Seva (CDR1679, "cannot cook due to complex medical issues"), the latter two already in the pool. Generic food banks are routing knowledge, not rows, per the standing disability-relevance rule. Closing this cheaply is the correct outcome and the critic predicted it.
+SOURCE_SECTION: 09_axes_hunt.md, "Method for the VERIFIED ABSENCES"
+
+### 18. CORRECTION — the healthline publishes a DEAD URL for CMHA Peel Dufferin's justice program
+KIND: correction
+CATCHMENT: n/a
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: https://cmhapeeldufferin.ca/programs-services/mental-health-and-justice-services/ — **404**, confirmed twice (direct curl and via r.jina.ai) · https://cmhapeeldufferin.ca/programs/mental-health-and-justice/ — **LOADED-OK, this is the LIVE url** · https://www.centralwesthealthline.ca/displayService.aspx?id=152666 — LOADED-OK, the record that publishes the dead URL
+CONTACT: n/a
+CURRENCY_EVIDENCE: The healthline record was "last completely updated on April 16, 2026" and STILL carries the dead URL.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP as a correction — see `00_corrections_09_axes.md`
+RATIONALE: A record updated four months ago still points at a 404. A fresh instance of §3.6's findability property, and a direct instruction for the row-builder: on this axis a directory's URL must not be copied through without a load test. Note also that the site's own program index links the live URL, so the fix is a one-line repoint, not a hunt.
+SOURCE_SECTION: 09_axes.md A2.2
+
+### 19. AXIS 3 — INDEX-SIDE ABSENCE ONLY; the agency-side half is NOT DONE
+KIND: absence
+CATCHMENT: Peel Region
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — no such programme is indexed on either healthline.
+AGES: n/a
+COST: n/a
+ROUTE: n/a
+URLS: 20 taxonomy nodes driven on BOTH healthline instances (10471, 10136, 10882, 10883, 10707, 10295, 10296, 10728, 10120, 10273, 10428, 10276, 10929, 10835, 10501, 10669, 10464, 10092, 10096, 10305) — all LOADED-OK, yielding 827 (host,id) pairs and **563 unique service records, ALL of which were fetched at record level (HTTP 200, plain curl) and full-text grepped.**
+CONTACT: n/a
+CURRENCY_EVIDENCE: All nodes live; the disability tree's 21 children and the trees 10010 / 10028 / 10014 were enumerated in full.
+FINDER_CONFIDENCE: high for the INDEX side; the agency side is INCOMPLETE
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: ABSENCE (index side ONLY — this is NOT yet a whole-axis verified absence)
+RATIONALE: Sub-agent A (opus) grepped all 563 records for (sexual|sexuality|healthy relationship|relationship skill|abuse prevention|preventing abuse|intimacy|dating|puberty|consent) AND (developmental|intellectual|autis|dual diagnos|disabilit). **11 matched; ZERO are a Peel-delivered sexuality / relationship / abuse-prevention education programme for people with developmental disabilities.** Near-misses ruled out with reasons: **CPRI (Child and Parent Resource Institute, id 12648)** has a **Sexual Behaviours Team** but is provincial and London-based, Area Served "Ontario" — a real lead for a PROVINCIAL row, not a Peel one; **Abilities to Work – Orangeville (id 190493)** runs an "Empower Abilities Life Skills Program" whose Social Skills module includes "Building and maintaining healthy relationships", but that is Orangeville/Dufferin — **its Peel site (id 163855, Area Served "Peel Region") is EmpAcc, EMPLOYMENT ONLY, with no life-skills or relationships module**, which also partly answers the critic's unworked "Abilities to Work" lead. The remaining 8 matched on Toronto-catchment records or on consent-to-treatment boilerplate. Sub-agent A additionally established that **there is no taxonomy node anywhere in either tree for sexuality education or healthy relationships for people with disabilities** — a MISSING CELL NAME, not merely a missing record, which is §3.6b's vocabulary defect in a fourth form.
+⚠ **THE AGENCY-SIDE HALF IS NOT DONE.** Sub-agent A STALLED (stream watchdog, no progress for 600s) before hunting the DS agencies' own program lists — Community Living Mississauga, Brampton Caledon Community Living, CWSDS, Mary Centre, Karis, Kerry's Place, GOALS — and Peel Public Health's sexual-health disability accommodation. **This axis must NOT be recorded as a whole-axis verified absence until that half is run.** Its partial output is preserved at `09_sub_a_sexuality_dd.md` and its method is reusable as written.
+SOURCE_SECTION: 09_sub_a_sexuality_dd.md; 09_axes_hunt.md axis-3 verdict line

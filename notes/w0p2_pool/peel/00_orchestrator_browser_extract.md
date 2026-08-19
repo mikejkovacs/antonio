@@ -559,3 +559,35 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
 RATIONALE: Province-wide, so under the reuse rule it is authored ONCE at the provincial tier and applies to every covered area — worth more than one area's coverage. Also part of the vision/deafblind axis. Needs programme-level eligibility and contact before shipping.
 SOURCE_SECTION: 00_orchestrator_browser.md §29b
+
+### 36. Sai Dham Food Bank — "Food for Seniors and Physically Disabled" + "Sai Taaza"
+KIND: program
+CATCHMENT: "for individuals living in GTA and Hamilton (GTHA)" (monthly hamper stream); "seniors and disabled living in Peel Region" (Sai Taaza fresh-produce stream)
+DISABILITY_HOOK: "Food for Seniors and Physically Disabled: provides shelf stable groceries on a monthly basis that are delivered to the doorstep at no cost" · "Sai Taaza: delivers fresh fruits and vegetables at an economical price, with free home delivery every 2 weeks for seniors and disabled living in Peel Region"
+AGES: not stated
+COST: monthly hamper "at no cost"; Sai Taaza "at an economical price, with free home delivery"; emergency food free
+ROUTE: emergency stream — "short verification conducted and once qualified, food is delivered to the doorstep free of cost * service is provided 24 hours a day, 7 days a week"
+URLS: https://www.centralwesthealthline.ca/displayService.aspx?id=202391 — LOADED-OK (browser)
+CONTACT: on the record; not separately transcribed on this pass
+CURRENCY_EVIDENCE: live healthline record; runs a current Peel District School Board breakfast programme supporting "over 1000 children in 4 different schools"
+FINDER_CONFIDENCE: high on the disability streams and the Peel catchment; medium on contact detail, not yet transcribed
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⚑ REFUTES finder 09's axis-5 absence ("no other food program states a disability eligibility gate" across 181 record slots). Exactly the Langar Seva class the brief said counts — free, culturally-connected, home-delivered, with a NAMED disability stream rather than a generic low-income gate, and "Sai Taaza" names Peel Region specifically. ⚠ Method note: the record title says nothing about disability; the gate is in the third and fourth sentences of the description, so a listing-level grep could not see it.
+SOURCE_SECTION: 00_orchestrator_browser.md §31a
+
+### 37. VON Peel Region — Community Support Services (Meals on Wheels + Supports for Daily Living)
+KIND: provider
+CATCHMENT: Peel Region
+DISABILITY_HOOK: "Older adults and people with disabilities, who need physical, social, or emotional supports" (per finder 09's read of the eligibility field). Service description: Meals on Wheels — "volunteers deliver nourishing meals to people unable to cook or shop for themselves"; Supports for Daily Living — "24-hour pre-scheduled or urgent on call response … by trained personal support workers (PSWs) * personal care could include bathing, dressing, grooming, medication assistance/reminders, light food preparation"
+AGES: not stated; much of the surrounding programming is seniors-framed
+COST: not transcribed
+ROUTE: "eligibility is determined by individual assessment * contact Mississauga Halton Central Registry at 905-281-4443"
+URLS: https://www.centralwesthealthline.ca/displayService.aspx?id=61229 — LOADED-OK (browser)
+CONTACT: Mississauga Halton Central Registry 905-281-4443
+CURRENCY_EVIDENCE: live healthline record
+FINDER_CONFIDENCE: high — found independently by finder 09 and by the orchestrator
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Peel's Meals on Wheels operator, with an explicit disability clause in its eligibility and a Supports for Daily Living stream that is effectively attendant care. ⚠ The SMART exercise and supportive-housing streams on the same record ARE seniors-framed — do not carry the whole record as in-scope; the MOW and SDL lines are the ones with a functional rather than an age gate.
+SOURCE_SECTION: 00_orchestrator_browser.md §31; 09_axes_hunt.md axis 5

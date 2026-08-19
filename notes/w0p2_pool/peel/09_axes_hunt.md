@@ -5,6 +5,33 @@ Written on tool call 2 and re-saved throughout.
 
 ---
 
+## ⚠ READ THIS FIRST — HAND-OFF TO WHOEVER PICKS UP AXES 3/4/5 (e.g. `10_axes345_*`)
+
+**Axes 4 and 5 are FINISHED. Axis 3's INDEX side is FINISHED. Do not re-run any of them.**
+The only outstanding work on this whole assignment is **axis 3's AGENCY side**:
+the DS agencies' own program lists — **Community Living Mississauga · Brampton Caledon Community
+Living (live domain `bramptoncaledoncl.ca`; `bccl.ca` is a PARKED page) · CWSDS · Mary Centre ·
+Karis · Kerry's Place · GOALS** — plus **Peel Public Health's sexual-health disability
+accommodation**.
+
+Two near-misses already ruled out — **do not re-hunt them**:
+- **CPRI (Child and Parent Resource Institute, id 12648)** has a **Sexual Behaviours Team**, but is
+  provincial and London-based (Area Served "Ontario"). A lead for a PROVINCIAL row, not a Peel one.
+- **Abilities to Work** (the critic's unworked SEAC lead) runs an "Empower Abilities Life Skills
+  Program" whose Social Skills module includes *"Building and maintaining healthy relationships"* —
+  **but only at its Orangeville site (id 190493). Its Peel site (id 163855, Area Served "Peel
+  Region") is EmpAcc, EMPLOYMENT ONLY**, with no life-skills or relationships module.
+- Also ruled out: **John Howard Society's "Healthy Partner Relationship program"** (id 174268) — a
+  10-week DV group for justice-involved men, *"Persons involved in the justice system"*, **no
+  disability hook**. It only appears on this axis because it is cross-filed under *Sexual Health
+  Clinics*.
+
+The reusable method and the full 563-record grep are preserved in `09_sub_a_sexuality_dd.md`.
+The healthline interface, region vocabularies and empirical cap are below — use them rather than
+re-deriving.
+
+---
+
 ## ★★ VERDICT LINES — one per axis (this is the convergence-decision line) ★★
 
 - **axis 1 (emergency-services disability registration): SWEPT — 5 evidence-complete new finds
@@ -20,9 +47,30 @@ Written on tool call 2 and re-saved throughout.
   Clinic**. Route: DDJCM, accessed **through DSO**. **The critic's "Peel's answer is currently
   unstatable" is refuted.**
 - **axis 3 (sexuality, relationships and abuse-prevention education for people with DD):
-  DELEGATED IN FLIGHT** to sub-agent A (opus) → `09_sub_a_sexuality_dd.md`. **Its verdict line lives
-  in that file and must be read before convergence is declared.** What I established directly and
-  hand over: the healthline node *Sexual Health Clinics* (id 10096) on Central West returns 18
+  HALF-SWEPT — INDEX SIDE = VERIFIED ABSENCE; AGENCY SIDE = NOT DONE. ⚠ This is the one axis that is
+  NOT closed, and it must not be counted as closed.**
+  **Done (high confidence):** sub-agent A (opus) drove **20 taxonomy nodes on BOTH healthline
+  instances → 827 (host,id) pairs → 563 unique records, and fetched and full-text grepped ALL 563**
+  for `(sexual|sexuality|healthy relationship|relationship skill|abuse prevention|preventing abuse|
+  intimacy|dating|puberty|consent)` AND `(developmental|intellectual|autis|dual diagnos|disabilit)`.
+  **11 matched; ZERO are a Peel-delivered sexuality / relationship / abuse-prevention education
+  programme for people with developmental disabilities.** It further established that **no taxonomy
+  node for sexuality education or healthy relationships for people with disabilities exists anywhere
+  in either tree** — a missing CELL NAME, §3.6b's vocabulary defect in a fourth form.
+  Two near-misses worth carrying: **CPRI (id 12648) has a Sexual Behaviours Team** but is provincial
+  and London-based (a lead for a provincial row, not a Peel one); and **Abilities to Work** —
+  the critic's unworked lead — runs a relationships module **only at its Orangeville site (id
+  190493)**, while **its Peel site (id 163855, Area Served "Peel Region") is EmpAcc, employment
+  only**.
+  **NOT done:** sub-agent A **STALLED** (stream watchdog, no progress for 600s) before hunting the DS
+  agencies' own program lists — Community Living Mississauga, Brampton Caledon Community Living,
+  CWSDS, Mary Centre, Karis, Kerry's Place, GOALS — and Peel Public Health's sexual-health
+  disability accommodation. **That half is the remaining work on this axis and is the single
+  outstanding item on my whole assignment.** Partial output preserved at `09_sub_a_sexuality_dd.md`;
+  its method is reusable as written. *(Process note for the area log: this is the FIFTH lost or
+  interrupted delegated write this run — but the FIRST one that left usable work on disk, because it
+  was instructed to write on its first two tool calls and did. The instruction works.)*
+  What I established directly alongside it: the healthline node *Sexual Health Clinics* (id 10096) on Central West returns 18
   records, of which the only Peel-relevant non-generic entries are **Region of Peel Public Health's
   Healthy Sexuality Clinics (Brampton id 151426, Malton id 151427)** — generic public-health
   clinics, no disability adaptation stated on the record — and the **John Howard Society "Healthy
@@ -298,8 +346,8 @@ were consumed into `09_axes_extract.md` (13 records) and the verdicts recorded h
 | **1. Emergency-services disability registration** | **SWEPT — 7 records, 6 new + 1 correction.** Peel has **FIVE registries run by FOUR responder organisations plus TWO wandering-technology programs**, and no two share a catchment, an eligibility gate, a renewal rule or a responder. The critic found two of the five; 09 found the other three plus both technology programs plus a correction to the critic's own row. |
 | **2. Justice-system involvement** | **SWEPT — 6 records, all new.** The critic's "currently unstatable" is now false. Peel has a named therapeutic court (ARC), a staffed room-numbered court office inside the courthouse, a regional HSJCC with published co-chairs and a 26-organisation roster, a youth court clinic, an FASD diagnostic clinic, and a DSO-gated dual-diagnosis justice case-management route. |
 | **3. Sexuality, relationships and abuse prevention for people with DD** | **PARTIAL — sub-agent A launched and returned only a 3 KB stub (`09_sub_a_sexuality_dd.md`). NOT SWEPT. Remains a zero-coverage axis.** |
-| **4. DTC / RDSP / tax-filing help with a disability hook** | **NOT REACHED.** 09 stopped after axis 2. Remains open; expected yield LOW per the critic. |
-| **5. Food security with a disability hook** | **NOT REACHED by 09.** Partially pre-answered by the orchestrator (§24a: Caledon Meals on Wheels with quoted disability eligibility, Langar Seva free Punjabi meal delivery). A systematic pass has not run. |
+| **4. DTC / RDSP / tax-filing help with a disability hook** | ⚠ **THIS ROW IS STALE — see finder 09's own verdict block above, which supersedes it.** It was written by the orchestrator while 09 appeared stalled. 09 in fact SWEPT axis 4 (find: Inclusion Canada Barrier-Free Benefits; absence for the local layer). Left in place rather than deleted so the sequence is legible. |
+| **5. Food security with a disability hook** | ⚠ **ALSO STALE — superseded by 09's own verdict block above, and then CORRECTED by the orchestrator.** 09 swept it and found VON Peel, but its residual absence is refuted by **Sai Dham Food Bank** (`00_orchestrator_browser.md` §31). Revised: FOUR food programmes with disability hooks in Peel. |
 | **6. The two unswept healthlines** | **INTERFACE AND CAPS ESTABLISHED; PARTIALLY MINED.** Both instances driven for axes 1–2. Caps tested empirically — counts 74/32/13/1/0, not round and not repeating across unrelated nodes, and region-filtering returns strict subsets. **Verdict: no cap at these sizes on either instance; single-page full listings.** Record pages expose an exact **"This information was last completely updated on <date>"** stamp, which is per-record currency evidence. **A systematic disability-taxonomy sweep of both instances has NOT been done.** |
 
 ## ★ The find that unlocked axis 1, and it is a method finding
