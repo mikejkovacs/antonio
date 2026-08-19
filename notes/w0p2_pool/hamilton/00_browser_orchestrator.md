@@ -1054,3 +1054,56 @@ is on the Housing Emergency Fund page (B35), where Hamilton Regional Indian Cent
 delivery channel, and in the EarlyON list (B27), where Niwasa and Kanétskare are host sites. Another
 instance of the standing lesson: **the page named for a population is not where that population's
 services are.**
+
+---
+
+### B39. `/things-do/recreation/programs/centre-youth-recreation` — LOADED-OK · accessibility ratings per youth space
+"The Centre" is the City's youth recreation brand, **ages 12–17** for drop-in and registered
+programs. `youth@hamilton.ca`, all sites 905-546-3747. The City holds a **Platinum "Youth Friendly
+Community" designation through Playworks / Parks and Recreation Ontario**.
+Dedicated youth spaces, with the City's own accessibility rating — a rating scheme it does not use
+anywhere else in recreation:
+- **Ancaster Rotary Centre**, 385 Jerseyville Rd West — "Accessibility: **Medium** (limited to no barriers)"
+- **Bernie Morelli Recreation Centre**, 876 Cannon St. East — "Accessibility: **High** (limited to no barriers and **adapted equipment**)"
+- **Huntington Park Recreation Centre**, 87 Brentwood Dr — "Accessibility: **High** (limited to no barrier and adapted equipment)"
+- **Winona Community Centre**, 255 Winona Rd
+Current: "Youth Rec Week is now all Summer long… free events for young people 12-17… NEW – Summer
+Day Trips… supervised and include transportation. Registration Required. Fees Apply. Limited Spaces."
+
+### B40. `/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance` — LOADED-OK
+Operator-facing. Fee-subsidy contact **905-546-4870**, `childcaresubsidy@hamilton.ca`; families apply
+via the Online Child Care Fee Subsidy Application and a "My Child Care" account. Hours of approved
+care "based on the parent's situation"; approval form issued to the operator; parental contribution
+can change mid-case; reconciled monthly through **OCCMS** Record of Attendance.
+⚠ **The special-needs resourcing / resource-consultation route is NOT published on any of the City's
+three child-care pages** (Financial Support for Child Care, Child Care Fee Assistance, CWELCC). In
+Toronto the equivalent is a named programme ("Every Child Belongs") with five contracted agencies.
+**Hamilton's equivalent is not findable on hamilton.ca** — the only trace is the **Resource
+Consultant** who appears at EarlyON "Ask a Professional" sessions (B27). This is a real gap in the
+City's own publishing and a named question for the finders/critic, NOT yet an absence.
+
+### B41. `/people-programs/community-funding-grant-programs/city-enrichment-fund/cef-community-services` — LOADED-OK
+**2026 CEF intake is CLOSED.** Grants Coordinator **289-260-8119**, `cef@hamilton.ca`. The programme
+funds under streams including "No one is hungry or without shelter" and an IDEA (Inclusion,
+Diversity, Equity and Accessibility) framework, plus a **NEW Community Services Organizational
+Capacity Building Stream**. Interactive web maps publish **2024 requests and total funding by ward,
+program area and funding stream** — i.e. the grantee list is reachable, which makes it a programme
+index for local agencies. Not swept here (funder sweep is out of scope per the standing facts); the
+maps are recorded as a lead for the snowball finder.
+
+### B42. Site search is blocked
+`GET /search?q=…` returns **403** even from an in-page same-origin fetch. So the mega-menu harvest
+(§A) is not merely convenient, it is the only complete enumeration route available on this host.
+
+---
+
+## C. Orchestrator browser pass — tally
+**Tool calls: ~50.** Pages read: 34 distinct hamilton.ca URLs, all LOADED-OK, several with
+accordion-hidden content recovered that a fetch-only agent cannot see.
+**Verified absences established by browser method:** (1) the City has no services-for-people-with-
+disabilities index — its accessibility tree is AODA compliance only; (2) Access to Housing has no
+disability/medical priority category; (3) no special-needs-resourcing programme is published on any
+City child-care page (flagged, not yet asserted).
+**Not swept by the browser pass:** Hamilton Police (vulnerable person registry), Hamilton Public
+Library accessibility services, the RCF FAQ accordions, the CEF grantee maps, LEAP,
+`/people-programs/public-health/visual-health`, and the ~1,450 IA paths outside the keyword filter.

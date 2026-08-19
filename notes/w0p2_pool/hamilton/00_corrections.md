@@ -1,0 +1,201 @@
+# Hamilton — corrections to EXISTING carried rows (evidence attached; data/ NOT edited)
+
+Rule from the Toronto run: **expect roughly a third of flagged "corrections" to be wrong** — a
+finder's correction can be a correction to the world, not to us. Each item below therefore states
+what we appear to carry, what the source says, and **how confident I am that it applies to US**.
+Nothing here has been applied to `data/`.
+
+Standing facts that pre-empt several likely false corrections:
+- OW rates are frozen; old dated directives are current until a figure is shown otherwise.
+- Labour disruption / strikes never hedge a row. Dissolutions and renames do get recorded.
+- United Way Halton & Hamilton dissolved 2026-04-01.
+
+---
+
+## C1. `prog_hamilton_special_supports` — the row is almost certainly ONE programme where the source has THREE streams
+**Source:** hamilton.ca Special Supports Program, **date modified 2026-08-12**, read in a browser
+(the item lists sit in collapsed accordions: `article.innerText` 2,199 chars vs `innerHTML` 32,246).
+**What the source says:** three eligibility routes — OW recipients · ODSP recipients · **low-income
+Hamilton residents 18+ who do NOT receive OW or ODSP**, tested against the StatCan LIM
+(1 → $31,317 · 2 → $44,289 · 3 → $54,243 · 4 → $62,634 · 5 → $70,027 · 6 → $76,711 · 7 → $82,857 ·
+8 → $88,578 · 9 → $93,951 · 10 → $99,033) — each with a DIFFERENT item list, and two different
+application channels (ODSP items split between "contact your ODSP case worker" and "apply to Special
+Supports").
+**Named exclusions:** sponsored immigrants · refugee status covered under other programs ·
+self-employed · residents of homes for special care, hospital, chronic or long-term care.
+**Seasonal:** air conditioner applications accepted **June 01 – September 30 only** (OPEN as of
+2026-08-19; refresh triggers 2026-10-01 and 2027-06-01).
+**Confidence it applies to us: HIGH** for the three-stream structure and the LIM table. The item
+lists are DEPTH, not a correction. Full detail in `00_browser_orchestrator.md` §B2.
+
+## C2. `prog_hamilton_property_tax_deferral` — TWO programmes, not one
+**Source:** hamilton.ca Tax Assistance Programs, read in a browser.
+**Deferral of tax INCREASE** — interest-free while eligible. **FULL deferral of tax** — subject to
+interest, **2026 rate 4.45%**. Both: 65+ **OR** ODSP / GIS-disability / CPP-Disability; combined
+income **$44,568 or less** (line 15000 of the 2025 CRA Notice of Assessment); principal residence;
+owned ≥1 year; annual application; prior-year taxes paid in full; **accumulated deferrals ≤ 40% of
+assessed value**; special lien on Tax Certificates; deadline **the last business day of February of
+the following year**; **emailed applications no longer accepted**. Contact 905-546-2489 /
+tax@hamilton.ca.
+**Confidence: HIGH** that the row needs the two-programme split, the $44,568 figure and the February
+deadline. **MEDIUM** that our row is currently wrong rather than merely thin — a build session
+should diff before editing.
+
+## C3. `prog_hamilton_housing_emergency_fund` — ⚠ the ODSP route is NOT the City, and the Indigenous route is HRIC
+**Source:** hamilton.ca Housing Emergency Fund page, read in a browser.
+Verbatim: "**The Housing Emergency Fund has replaced the Housing Stability Benefit and Rent Ready
+programs.**" Three published intake channels:
+- Ontario Works recipients → Housing Services Division, 350 King St E Suite 110, **905-546-4800**
+- **Low-income and ODSP recipients → Hamilton Housing Help Centre, 119 Main St. East, 905-526-8100**
+- **Indigenous community members → Hamilton Regional Indian Centre, 34 Ottawa St. N., 905-548-9593**
+Maxima per 24 months: single $3,000 · couple $4,000 · family of 3 $5,000 · 4 $6,000 · 5+ $7,000.
+"Accommodation costs do not exceed 95% of your household income." OW/ODSP get last month's rent +
+rent arrears + utility arrears; low-income (non-social-assistance) get **utility and rent arrears
+only**. Funds are never reimbursed — "issued direct to the third party where they are owing."
+**Confidence: HIGH.** This is the single most consequential correction found so far: our whole
+population is ODSP, and the ODSP door is a different organisation. **Neither the Hamilton Housing
+Help Centre nor the Hamilton Regional Indian Centre is in the inventory** — both are new rows, not
+just a correction.
+⚠ Minor: the page labels its low-income threshold table "2022" in one line and "2023" in the next.
+Do not publish a year we cannot pin.
+
+## C4. `prog_hamilton_home_management` — likely mis-slotted as `homemaking_support`
+**Source:** hamilton.ca Home Management Program, **date modified 2026-03-18**.
+Verbatim: "It is a **short-term life skills program that works with people who have the capacity and
+ability to perform the tasks independently**." It teaches budgeting, routines, system navigation,
+time management — it does **not** do housework or personal care.
+It also uses a **different, lower, after-tax income table** from every other City programme:
+1 → $24,600 · 2 → $30,625 · 3 → $37,650 · 4 → $45,712 · 5 → $51,846 · 6 → $58,473 · 7+ → $65,101.
+Contact homemanagement@hamilton.ca · 905-546-2424 ext. 4804; referrals from agencies **or
+individuals**; PDF form must be downloaded and emailed as an attachment, or taken by phone.
+**Confidence: HIGH** on the facts. **MEDIUM-HIGH** that this is a correction to us: if our row (or
+the coverage grid) treats Home Management as Hamilton's homemaking-support answer, that is wrong,
+and the `homemaking_support` cell may be an absence. **Needs a check against the row before edit.**
+
+## C5. `prog_hamilton_snow_clearing_subsidy` — the under-65 route is "a physical disability", and the amount is two instalments
+**Source:** hamilton.ca Snow Clearing Subsidy, read in a browser.
+ALL of: Hamilton resident · **own your home and live in it during the winter season** · **unable to
+remove your own snow AND no other adult living in the home who is physically able** · **65+ and/or
+have a physical disability** · household income below the StatCan LIM.
+**Amount: two instalments of $225 = $450**; the second requires a completed City Snow Removal Expense
+log. **Intake November 1 – March 31, or until program capacity is reached.**
+Proof of disability under 65: CPP-D statement, CRA Disability Tax Credit, or ODSP.
+Purpose is compliance with the **Sidewalk Snow Clearing By-law**; "not to be used for whole driveway
+snow clearing." Contact Special Supports 905-546-2590.
+**Confidence: HIGH** on the facts; **MEDIUM** that our row misstates them. The load-bearing scope
+point is that the under-65 route is explicitly **physical** — a developmental or psychiatric
+disability alone is not obviously covered, and the "no other adult physically able" clause excludes
+most two-adult households.
+
+## C6. `prog_hamilton_adult_dental_clinic` — TWO clinic sites, and the eligibility is defined by exclusion from Special Supports
+**Source:** hamilton.ca Adult & Senior's Dental Health + Emergency Dental Services (mod 2026-04-23).
+Verbatim: "For low-income adults **who do not receive coverage through Special Supports** and who do
+not have dental insurance, the Public Health Services Dental Clinics provide free dental services…"
+Sites: **Mountain Dental Clinic, Unit 106 A-891 Upper James Street** and **Downtown Dental Clinic,
+3rd Floor Jackson Square, 110 King Street West**. Application form → fax 905-546-2649 or mail to
+Robert Thomson Building, 110 King Street West, 3rd Floor, L8P 3S6. Booking 905-546-2424 ext. 3789.
+"The locations are **fragrance / scent free** environments."
+Separate walk-in **Emergency Dental Service**: arrive 08:30, triaged by severity; Mountain Mon–Tue
+only, Downtown Wed–Fri only, plus a Seniors Bus at Dominic Agostino Riverdale on the last Wednesday
+monthly ("Bus Out of service July 31").
+**Confidence: HIGH** on the facts; **MEDIUM-HIGH** that our single-clinic row is incomplete.
+
+## C7. `prog_hamilton_ontario_renovates_pwd` vs the Emergency Repair Program — two programmes, one phone number, opposite accessibility rules
+**Source:** hamilton.ca Ontario Renovates Programs + Emergency Repair Program.
+Ontario Renovates PWD: 10-year forgivable loan **up to $25,000**, interest-free and payment-free,
+10% forgiven per year if the owner leaves; household gross income **≤ $60,000**; assessed home value
+**≤ $300,000**; loan registered on title.
+Emergency Repair Program (**not carried**): **$5,000 grant**, OW/ODSP homeowners only, MPAC value
+**≤ $330,000**, first-come first-served until funding is exhausted; eligible repairs include
+"**accessibility (repairs to existing accessibility modifications only)**" while ineligible repairs
+explicitly include "**accessibility modifications**".
+Both via the Housing Loans Officer, **905-546-2424 ext. 2758**.
+**Confidence: HIGH.** ERP is a new row; the Ontario Renovates figures are DEPTH. The two different
+property-value ceilings ($300K vs $330K) are the kind of detail that decides an application.
+
+## C8. `prog_hamilton_ats_darts` and `prog_hamilton_taxi_scrip` — DEPTH, and one likely misconception to correct
+**Source:** hamilton.ca ATS Eligibility & Registration + Taxi Scrip Program.
+Verbatim: "**Eligibility for ATS is considered on a case-by-case basis. It is not based on a
+particular disability or income level.**" ATS (the City) determines eligibility; **DARTS is the
+contractor**. Up to **14 calendar days** to determine. Two forms (General; Residents of Long-Term
+Care). Part 2 completed by **Physician, Nurse Practitioner, RN, Chiropractor, Physiotherapist,
+Occupational Therapist, or regulated/licensed MSW**. Possible third-party functional assessment.
+Categories: **Unconditional · Conditional · Seasonal**, with a published appeals route.
+Taxi Scrip: books **$24 for $40 of coupons, maximum 3 books/month**; coupon value by punched holes
+(1=$1, 2=$2, 3=$5); **ATS Photo ID card mandatory**, replacement **$18.84**; sold at HSR Customer
+Service (36 Hunter St E) and Municipal Service Centres; applications to ATS c/o 71 Main St West.
+**Confidence: HIGH** on the facts. If our row implies a diagnosis-based or income-based test for
+DARTS, that is a correction.
+
+## C9. `prog_hamilton_access_to_housing` — two eligibility facts a generic answer gets wrong
+**Source:** hamilton.ca Social Housing + Priority Applications (both mod 2024-02-21).
+- "To qualify for social housing in Hamilton, applicants must: **Be 16 years of age or older and be
+  able to live independently**…"
+- **There is NO disability or medical priority category.** The six categories are Special Priority
+  (abuse) · Urgent (abuse) · Homeless · Newcomer · Youth (16–17) · Chronological, plus a Terminal
+  Illness stream that states: "**This is not meant for people who may be suffering from a serious
+  chronic condition, illness or disease.**"
+- RGI = 30% of gross monthly income, or a social assistance rent scale for OW/ODSP recipients.
+- Owned residential property must be **sold within 180 days** after RGI starts; no arrears to **any**
+  Ontario social housing provider; income **and asset** limits since **2023-07-01**.
+- ATH 905-546-2424 ext. 3708 · accesstohousing@hamilton.ca · First Place, 350 King St E Suite 110 ·
+  fax 905-546-2809.
+**Confidence: HIGH.** The "no disability priority" fact is a NEGATIVE we should carry explicitly —
+families ask this constantly and the generic Ontario answer is misleadingly hopeful.
+
+## C10. `prog_hamilton_rcf_subsidy` — the order of operations is the opposite of what families assume
+**Source:** hamilton.ca Residential Care Facilities Subsidy Program.
+The family must **find and be admitted to a facility first**; the **Operator** then refers to the
+subsidy programme, and only then does the City do the income/asset intake. Admission needs a
+**Schedule 20 assessment** by a healthcare professional.
+Eligibility "based on **functional assessments, not specific diagnoses**": 18+ · **able to maintain
+personal mobility at the time of admission** · requires help with meals, medication or personal care.
+"The program does not cover specialized health or therapy services" (health care, mental health
+services, **developmental services** are separate).
+"Over 70 Residential Care Facilities in the City of Hamilton and over 40 … part of the subsidy
+program"; the City publishes all 44 with ward, operator, phone and an **accessibility rating**.
+rcfsubsidy@hamilton.ca; facility complaints 905-546-2026 / rcflicensing@hamilton.ca.
+**Confidence: HIGH.** Mostly DEPTH; the "mobility at admission" exclusion is the correction.
+
+## C11. `prog_hamilton_adapted_inclusive_rec` — the 1:1 support route is waitlist-first and mailing-list-gated
+**Source:** hamilton.ca Adapted and Inclusive Programming.
+"**You must add your child to the waitlist & submit all required paperwork in order for us to
+process your registration.**" A different waitlist per season. The paperwork (Support Program
+Registration Form + **Individual Accommodation Plan**) is only sent to people on the participant or
+agency email database — join via `inclusion@hamilton.ca`. Support is free ("subsidized by the
+Recreation Division, at no additional cost to the family"; program fees still apply) and includes
+"**assistance with bathroom, changing and eating**".
+Dated: Fall 2026 newsletter **2026-08-12**; Fall waitlist opened **2026-08-17**, course code 59552.
+Camp Kidaca support waitlist opens the preceding **January** (2026 codes 43383 camp, 43379 Teen
+Connections 13–21 at Westmount and Bernie).
+City-wide policy quote: participants "are encouraged to bring their own **assistive devices, service
+animal or support person at no additional charge**."
+⚠ Seasonal: the **1:1 Support Program for swim lessons is suspended over the summer** — "will be
+offered again in the Fall while resources are being used to support Camp Kidaca operations."
+**Confidence: HIGH.** All DEPTH, no contradiction of our row — but the January-waitlist-for-summer-camp
+sequencing is the fact most likely to change an outcome.
+
+## C12. `prog_hamilton_rap` — DEPTH, benefit table and the ODSP documentation shortcut
+**Source:** hamilton.ca Recreation Assistance Program.
+Families (children under 18): free Family Participation Pass · free Family Skate Pass · **90% off
+City registered programs to $150/child** · **50% off affiliated minor-sport house-league fees** (max
+$100 baseball/soccer/lacrosse, $150 aquatics/hockey/skating/ringette) · **65% off Camp Kidaca up to
+15 days**. Adults/seniors with no children choose ONE of: 75% off Annual Participation Pass · 75% off
+Annual Skating Pass · 50% off Annual Waterfit Pass · 50% off Adult Monthly Waterfit. Valid 12 months.
+Eligibility LIM after tax (line 23600), same table as Special Supports.
+⚠ **An ODSP or OW Drug Benefit Eligibility Card / My Benefits printout is accepted as proof of income
+on its own** — no Notice of Assessment needed. Tax-software output is not accepted.
+905-546-2424 ext. 4569 · recassistance@hamilton.ca · minimum 2 weeks to process.
+**Confidence: HIGH.** DEPTH, not a correction.
+
+---
+
+## Flagged and NOT yet a correction (needs a second source or a phone call)
+- **`prog_hamilton_camp_kidaca_support`** — 2026/2027 PA Day, Winter and March Break registration
+  opens **2026-09-16 and 2026-09-17 at 8 am**; programmes viewable from 2026-08-18. Streams named:
+  Camp Kidaca, Camp Kidaca **Preschool**, Camp Kidaca **Lite** (some dates HWCDSB-only). Whether the
+  carried "Support Program" row already reflects the January support-waitlist sequencing is unchecked.
+- **Xperience Annex age band** — the City's own pages disagree: **14–29** on `/people-programs/youth-services`,
+  **16–29** on the Xperience Annex page. One call to 905-973-5636 settles it. → phone ledger.
+- **A municipal vulnerable-person registry** — not found on hamilton.ca; the usual host is the police
+  service (Hamilton Police), which was not swept by the browser pass. **Not asserted as an absence.**

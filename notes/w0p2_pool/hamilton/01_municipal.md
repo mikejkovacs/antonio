@@ -136,3 +136,143 @@ fetched that way and the body text extracted locally. Sitemap: 5,024 URLs, 3 chi
 - **Confidence:** high that it runs; **low** that it belongs as a disability row.
 - **Modality + provenance:** 01 MUNICIPAL — sitemap. Included because the brief asked specifically about rural transit into Flamborough.
 - **New?** NOT in the inventory. Suggest as routing knowledge, not a row.
+
+---
+
+### MTO Accessible Parking Permit — Hamilton municipal payment and time-limit exemptions
+- **What it is:** Holding a valid provincial Accessible Parking Permit buys you concrete, quantified free parking inside Hamilton — this is a municipal benefit layered on top of the provincial permit, and it is not the same thing as the reserved on-street space program.
+- **Who runs it:** City of Hamilton — Parking Enforcement / Municipal Parking.
+- **Catchment:** City of Hamilton municipal car parks and on-street paid parking.
+- **Disability hook:** QUOTED — "Only vehicles displaying a valid MTO Accessible Parking Permit are authorized to park in designated accessible parking spaces." The exemptions below are all conditioned on "Vehicles displaying a valid MTO Accessible Parking Permit."
+- **Ages:** none published (tied to the provincial permit).
+- **Cost / value — the numbers:**
+  - **Municipal car parks:** "exempt from payment in City of Hamilton operated municipal car parks for up to the posted time limit **or a maximum of 8 hours, whichever is less**. This exemption does **not** apply to **Municipal Car Park 37 (Summers Lane Parking Garage), located at 80 Main Street West.**"
+  - **On-street paid parking:** "exempt from payment at on street parking meters and payment machines **up to a maximum of three hours**."
+  - **On-street time-limit permit (1, 2 or 3 hour):** "exempt from the posted time limit **up to a maximum of 12-hours**."
+  - **The limit:** "Regardless of Accessible Permit status, all vehicles are subject to posted and unposted parking prohibitions in the City of Hamilton including at on-street parking meters where a rush hour restriction is in effect."
+  - Enforcement against others: "The starting fine amount for parking in an Accessible Parking Space without a valid permit or obstructing an access isle is **$350**."
+- **How to apply:** No municipal application — the exemption follows the provincial MTO permit. To report misuse of an accessible space, call Parking Enforcement **905-540-6000**.
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton — LOADED-OK · parent https://www.hamilton.ca/home-neighbourhood/getting-around/parking — LOADED-OK
+- **Contact:** Parking Enforcement 905-540-6000, from the page.
+- **Currency evidence:** "Date modified December 16, 2025."
+- **Confidence:** high.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap `home-neighbourhood/getting-around/parking/*`.
+- **New?** NOT in the inventory. The inventory's "Reserved Accessible On-Street Parking Permit" is a different program (a designated space near a residence).
+
+---
+
+### Emergency Repair Program (ERP) — OW/ODSP homeowners
+- **What it is:** A grant of up to $5,000 to an OW or ODSP homeowner for an urgent repair that threatens the household's health and safety.
+- **Who runs it:** City of Hamilton — Housing Services.
+- **Catchment:** "You must own a home in Hamilton that is their sole and principal residence."
+- **Disability hook:** QUOTED — "The Emergency Repair Program (ERP) is open to Ontario Works (OW) and **Ontario Disability Support Program (ODSP)** homeowners to fund serious and urgent repairs…" and "**You must be current recipients of Ontario Works (OW) or Ontario Disability Support Program (ODSP)**." This is a hard ODSP-recipient gate, not an income test.
+- **Ages:** none published.
+- **Cost / value:** "provided in the form of a **grant up to the amount of $5,000**." Not a loan. "Funding for the program is limited and applications will be reviewed on a 'first come, first serve basis' until funding is exhausted."
+- **Other eligibility:** MPAC tax assessment **at or below $330,000**; confirmed home insurance with all insurance and funding sources exhausted first; mortgage, property taxes and utilities up to date.
+- **THE TRAP — read this carefully:** eligible repairs include "**accessibility (repairs to existing accessibility modifications only)**" while ineligible repairs explicitly include "**accessibility modifications**". So ERP will fix a broken ramp or lift but will not build a new one — a new modification routes to Person with Disabilities Ontario Renovates instead. A caregiver asking "can the City pay to make my house accessible?" gets the wrong answer if these two programs are conflated.
+- **Other ineligibles:** energy-efficiency work, aesthetics, additions/secondary suites, preventative maintenance, new foundation, work done before approval, a new furnace unless the City agrees the existing one is unsafe, insulation materials, and any cost over $5,000.
+- **How to apply:** application through Housing Services; incomplete applications are not considered; do not start work before approval.
+- **URLs:** https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/emergency-repair-program — LOADED-OK
+- **Contact:** email address on the page is Cloudflare-obfuscated; a phone is present in the page's Contact block — needs a browser or a de-obfuscation pass to transcribe exactly. **Flagging as an incomplete field.**
+- **Currency evidence:** live page under the current Housing Supports index alongside programs we already carry.
+- **Confidence:** high on the program and its terms; medium on the contact block (obfuscated).
+- **Modality + provenance:** 01 MUNICIPAL — sitemap `people-programs/housing-shelter/housing-supports/*`.
+- **New?** NOT in the inventory. The inventory carries Person with Disabilities Ontario Renovates and the Hamilton Housing Emergency Fund but not ERP.
+
+---
+
+### Person with Disabilities Ontario Renovates — DEPTH on a carried row
+- **Disability hook:** QUOTED — "The **Person with Disabilities Ontario Renovates** offers financial assistance to low income households occupied by **persons with disabilities who require special modifications to improve accessibility to their residence**."
+- **Cost / value:** "Assistance is provided as a **10 year forgivable loan up to a maximum of $25,000**… If the homeowner remains in the home as their sole and principal residence for the 10 year forgivable loan period, and complies with all program requirements during the term, the loan is **interest free and payment free and is completely forgiven after 10 years**." If the homeowner stops occupying the home, **10% is forgiven per year and the pro-rated balance is repayable**. The full amount is repayable if false information was given or funds were misused.
+- **Eligibility numbers:** "maximum total household **gross** annual income at or below **$60,000**"; "the assessed value of the home must not exceed **$300,000**"; applicant must own and occupy as sole and principal residence.
+- **Eligible accessibility work, named:** "permanent installations of ramps, handrails, chair and bath lifts, height adjustments to countertops, cues for doorbells/fire alarms."
+- **Timing rules (operational, easy to miss):** "Any work started prior to the **registration of the Loan Agreement on title** is not eligible." "Work must **begin within 45 days** of date the Loan Agreement is registered on title and be **completed within 120 days of commencement**."
+- **URLs:** https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs — LOADED-OK
+- **Confidence:** high.
+- **New?** Carried as "Person with Disabilities Ontario Renovates" — the dollar caps, the income and assessment thresholds, the forgiveness mechanics and the 45/120-day construction clock are the depth likely missing. **DEPTH.**
+
+---
+
+### Child Care Services Referral — the special-needs route into subsidized child care
+- **What it is:** A referral pathway that must be completed *before* a child care fee subsidy application when child care is needed because of a child's special needs or a parent's illness or disability — assessed by the City's **therapeutic coordinators**, not by the ordinary subsidy process.
+- **Who runs it:** City of Hamilton — Children's and Community Services (child care).
+- **Catchment:** City of Hamilton (the CMSM's child care service system).
+- **Disability hook:** QUOTED — "A child care services referral is required if: **If child care is required due to the special needs of a child** or **If the parent/guardian is unable to care for the child due to illness or disability** or There is a high-risk family situation." And: "Referrals must be submitted for review by the **therapeutic coordinators** to determine eligibility **prior to an application for child care fee subsidy being completed**."
+- **Ages:** child care ages; not separately stated.
+- **Cost / value:** the referral is the gate to a fee subsidy; no separate fee.
+- **How to apply:** The family does **not** self-refer — "The referral must be completed by one of these approved professionals," a list that includes Public Health, Shelters, **Resource Teachers**, **Support Facilitator**, Children's Aid Society workers, and **Speech and Language Pathologist**. To request a referral package call **905-546-2424 ext. 7133** and give the name and fax number of the referring agent.
+- **URLs:** https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance — LOADED-OK
+- **Contact:** 905-546-2424 ext. 7133 (referral packages); 905-546-4870 (child care licensees general).
+- **Currency evidence:** "Date modified April 01, 2025."
+- **Confidence:** high.
+- **Modality + provenance:** 01 MUNICIPAL — **a direct hit on the brief's title-vs-path trap.** This family-facing route lives at a `/build-invest-grow/operating-business/child-care-licensees/` URL — the "for businesses" tree. A benefits-shaped or family-shaped crawl never reaches it. It is not on the family-facing "Financial Support for Child Care" page.
+- **New?** NOT in the inventory. It is Hamilton's equivalent of the special-needs child-care access route.
+
+---
+
+### Housing waitlist — Terminal Illness priority category
+- **What it is:** One of six priority categories on Hamilton's centralized subsidized-housing waiting list, for people who are terminally ill.
+- **Who runs it:** City of Hamilton — Access to Housing (the RGI registry we already carry).
+- **Catchment:** Hamilton's centralized social housing waiting list.
+- **Disability hook:** QUOTED — "**Terminal Illness** — For people who are terminally ill and the wait list may prevent someone from getting housing. **This is not meant for people who may be suffering from a serious chronic condition, illness or disease.**" The second sentence is the load-bearing exclusion: a chronic disabling condition does NOT qualify.
+- **Ages:** none published.
+- **Cost / value:** priority placement on the RGI waitlist.
+- **How to apply:** "A physician must complete the Verification of Terminal Illness Form (PDF)" plus "A letter outlining the circumstances must be provided by a physician."
+- **The other five categories, for completeness:** Special Priority (abuse by a co-resident within the last six months), Urgent (abuse by a non-co-resident or a co-resident more than six months ago, legal interventions exhausted), Homeless (**1 in every 5 offers**; qualifying routes include "about to be discharged from a care facility"), Newcomer (**1 in every 10 offers**), Youth (16 or 17 at time of application, **1 in every 10 offers**), and Chronological.
+- **URLs:** https://www.hamilton.ca/people-programs/housing-shelter/housing-services/priority-applications — LOADED-OK · https://www.hamilton.ca/…/Verification of Terminal Illness Form (PDF, 184.35 KB) — linked, not fetched
+- **Contact:** Access to Housing (contact block on the page is Cloudflare-obfuscated).
+- **Currency evidence:** "Date modified February 21, 2024" — **the oldest date on any housing page I read.** Flag for re-verification.
+- **Confidence:** medium-high. The categories and quotas are stated plainly, but the page is over two years stale.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap.
+- **New?** The registry itself is carried ("Access to Housing (Subsidized Housing Registry)"); the priority categories, the offer ratios and the terminal-illness/chronic-condition distinction are not. **DEPTH.** Also note: **I found NO disability or accessibility priority category** — see the verified-absence note in the hunt record.
+
+---
+
+### Gwen Lee Supportive Housing Community Program
+- **What it is:** 24/7 on-site support in a CityHousing Hamilton building.
+- **Who runs it:** **St. Joseph's Healthcare**, in a CityHousing Hamilton building.
+- **Catchment:** residents of **191 Main Street West, Hamilton**.
+- **Disability hook:** QUOTED — "The Gwen Lee Supportive Housing Community Program, operated by St. Joseph's Healthcare, provides **24/7 support to seniors and individuals with disabilities** at 191 Main Street West." Note the "and individuals with disabilities" clause — it is not seniors-only, so it is in scope.
+- **Ages:** not published; the "and individuals with disabilities" branch carries no age floor.
+- **Cost / value:** not published.
+- **How to apply:** not published on this page — presumably via CityHousing Hamilton tenancy at that address plus a St. Joseph's referral. **Unresolved.**
+- **URLs:** https://www.hamilton.ca/people-programs/cityhousing-hamilton/tenants/housing-support-programs — LOADED-OK
+- **Contact:** none given on this page.
+- **Currency evidence:** "Date modified May 06, 2026."
+- **Confidence:** medium. The existence and the disability clause are firm on a current City page; the intake route, cost and ages are entirely unpublished.
+- **Modality + provenance:** 01 MUNICIPAL — CityHousing tenant page.
+- **New?** NOT in the inventory. St. Joseph's Healthcare Hamilton is carried, but only as its Developmental Services / Dual Diagnosis Program.
+
+---
+
+### Red Hill Family Centre (City-operated inclusive child care)
+- **What it is:** The City of Hamilton's own licensed child care centre, described as fully inclusive and staffed with Resource Teachers and Home Management Workers alongside RECEs.
+- **Who runs it:** City of Hamilton directly.
+- **Catchment:** "Serving the Hamilton area for over 40 years."
+- **Disability hook:** SOFT — QUOTED — "Red Hill Family Centre is a **fully inclusive** family based child care centre for children 18 months-5 years… Our qualified team of Registered Early Childhood Educators, **Resource Teachers**, **Home Management Workers** and other community professionals encourage children and families to develop to their highest potential." There is **no disability eligibility prose** and no stated special-needs admission stream — inclusion is a philosophy statement plus a staffing fact.
+- **Ages:** 18 months to 5 years (toddler 18–30 months at 5:1; preschool 30 months–5 years at 8:1).
+- **Cost / value:** licensed child care fees, CWELCC-reduced; fee subsidy applies.
+- **How to apply:** email the centre; intake appointment and site tour when space allows; there may be a waiting list.
+- **URLs:** https://www.hamilton.ca/people-programs/early-years-child-care/child-care-services/red-hill-family-centre — LOADED-OK
+- **Contact:** Red Hill Family Centre, 25 Mount Albion Road, Hamilton ON L8K 5S4; 905-546-2424 ext. 3084; Mon–Fri 7:30 am–5:30 pm. From the page.
+- **Currency evidence:** current hours, current staffing, live intake instruction.
+- **Confidence:** high that it exists and is City-run; **low-medium** that it is a disability row rather than a general child care centre.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap.
+- **New?** NOT in the inventory.
+
+---
+
+### Medical Emergency Information Program (Hamilton Paramedic Service)
+- **What it is:** A free printable form you complete with your medical information and medication list and tape to the outside of your fridge door so paramedics can find it.
+- **Who runs it:** Hamilton Paramedic Service (City of Hamilton).
+- **Catchment:** City of Hamilton (paramedic service area).
+- **Disability hook:** **NO DISABILITY ELIGIBILITY PROSE.** QUOTED in full — "The Medical Emergency Information program was introduced to help you provide paramedics and other emergency responders with quick access to your important medical information." It is open to anyone; it is disability-*relevant* (a person who cannot speak for themselves in a crisis) but has no disability gate.
+- **Ages:** none.
+- **Cost / value:** free; self-serve PDF.
+- **How to apply:** download the Emergency Medication Information Form (PDF, 1.79 MB), print two copies, tape one in a clear plastic bag to the fridge door, tell paramedics it is there.
+- **URLs:** https://www.hamilton.ca/home-neighbourhood/emergency-services/paramedics/medical-emergency-information-program — LOADED-OK
+- **Contact:** none on the page.
+- **Currency evidence:** **"Date modified July 18, 2022"** — four years stale, and the form is a 2022-era asset. The page is live and the PDF is linked, but there is no dated evidence the program is actively run.
+- **Confidence:** medium that it is live; high that this is the City's only self-serve emergency medical-information tool. **This is NOT a Vulnerable Persons Registry** — see the hunt record; I could not find a City-run vulnerable persons registry on hamilton.ca and that gap is unsettled.
+- **Modality + provenance:** 01 MUNICIPAL — sitemap `home-neighbourhood/emergency-services/paramedics/*`.
+- **New?** NOT in the inventory.

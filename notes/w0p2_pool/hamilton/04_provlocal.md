@@ -321,3 +321,14 @@ NOTE: **CMHA Hamilton is not in the carried inventory** — it surfaces here as 
 - **BLOCKED:** the City of Hamilton early-years pages render their substance in JS accordions — WebFetch returned navigation only, and `r.jina.ai` also returned nav-only for the Early Years Programs & Services page. WHICH EarlyON sites host the Resource Consultant, and who holds the Special Needs Resourcing contract, are UNRESOLVED. → NEEDS-BROWSER (named list below).
 - Candidate SNR contract holder surfaced but NOT verified: Community Living Hamilton (a "Resource Consultant" job posting) — LEAD ONLY, not a find.
 - **URLs:** https://www.hamilton.ca/people-programs/early-years-child-care/early-years-services/early-years-programs-services JS-ONLY · .../earlyon-child-and-family-centres JS-ONLY (assumed, same CMS) · https://www.hamilton.ca/build-invest-grow/operating-business/earlyon-child-and-family-centre-service-providers indexed, TO PROBE
+
+## N. ICDP DESIGNATION — RESOLVED
+The unsettled question "is the HHS Infant-Parent Program Hamilton's Infant and Child Development Program?" is now CLOSED.
+- https://www.ontario.ca/page/infant-child-development-program LOADED-OK, "Updated: April 15, 2026". It does NOT list agencies by area; it points to the Ontario Association for Infant and Child Development (OAICD) member directory.
+- Provincial eligibility (QUOTED): "Your child is eligible for the program: if you have concerns about your child's development / from birth until they start school. No medical diagnosis is required."
+- The OAICD member directory (fetched via r.jina.ai; page carries "© 2025 The Ontario Association for Infant and Child Development") lists **"Infant-Parent Program Hamilton"** as the Hamilton member — alongside e.g. "Infant and Child Development Services Halton Oakville", "Infant and Child Development Services Peel Mississauga", "ICDP Niagara Children's Centre St. Catharine's".
+- **CONCLUSION:** the HHS Infant-Parent Program IS Hamilton's ICDP. **Remaining discrepancy to flag, not to smooth over:** the HHS page says 0-30 months; the provincial ICDP band is birth until school start.
+
+## O. MCCSS WEST REGION HAMILTON OFFICE — parent record confirmed
+https://www.hnhbhealthline.ca/displayservice.aspx?id=180821 LOADED-OK, "Last Updated: November 4, 2025".
+Confirms the office carries exactly two programmes — ACSD and SSAH — and adds **fax 905-546-8277**. Description: "provides financial assistance to families with children who have disabilities" and "information and referral for supports for children and youth." Wheelchair accessible; English and French with French interpretation on request. Application method: "Call or visit website". Official page: www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services#West_region
