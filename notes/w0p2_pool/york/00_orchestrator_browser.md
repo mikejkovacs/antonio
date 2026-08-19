@@ -777,3 +777,56 @@ register"), the intake renewal (King annual, Aurora biennial), whether a members
 yes since 2026-01-05, Richmond Hill yes, others no), and what the free companion is called (Aurora
 "Mediator Pass", Vaughan "Support Person Access", Markham/King "external support person", Georgina
 "caregiver or volunteer"). **One regional answer would be wrong in at least six of the nine towns.**
+
+---
+
+## B13. ⭐ O. REG. 398/93 — the francophone axis CLOSED. No designated agency in York Region.
+
+Finder 06 reported this as **BLOCKED, not absent** — e-Laws served it a 54 KB HTML shell with 1,681
+characters of text and zero hits for "Schedule", CanLII 403'd, and the jina proxy was WAF'd. It was
+right to refuse to call that an absence. **In the browser the regulation renders in full**, and the
+answer is clean.
+
+- **URL:** `https://www.ontario.ca/laws/regulation/930398` — **LOADED-OK in the in-app browser.**
+  `document.body.textContent` returns **68,382 characters** against the 1,681 a fetch-only agent saw.
+  **Method note for the runbook: e-Laws is a JavaScript application. Every regulation on it is a
+  browser-lane job, and a fetch of one returns a shell that looks like a thin page rather than a block.**
+- **Currency, quoted from the page header:** *"ONTARIO REGULATION 398/93 — DESIGNATION OF PUBLIC SERVICE
+  AGENCIES. **Current.** Consolidation period: **January 1, 2026 – e-Laws currency date (August 14,
+  2026)**. Last amendment: 332/25."* That is five days before this read — as current as the instrument gets.
+
+### The finding
+A scan of the full consolidated text for `York · Markham · Vaughan · Richmond Hill · Newmarket · Aurora ·
+Georgina · Stouffville · Gwillimbury · King` returns **three hits, and none of them is in York Region**:
+
+| hit | what it actually is |
+|---|---|
+| item 113, *Garderie La Joie de **North York** Inc.* | **North York is in Toronto**, not York Region |
+| item 116, *Garderie Rayon de Soleil de **North York** Inc.* | same |
+| s. 4(1), ***York University*** (Glendon College) | a university, and its campuses are in Toronto |
+
+`Markham`, `Vaughan` and `Regional Municipality of York` return **zero** hits.
+
+**VERIFIED ABSENCE: no agency in York Region is designated under the French Language Services Act's
+public-service-agency regulation.** Method: the consolidated regulation itself, read in a browser,
+scanned in full.
+
+### What this means, read together with §B7
+York's francophone picture is now complete and it is a two-part answer:
+1. **The City of Markham is York Region's only designated AREA** (O. Reg. 272/25, item 6) — so provincial
+   government services must be offered in French there, and nowhere else in the region.
+2. **No York AGENCY carries a designation** (O. Reg. 398/93) — so there is no locally-designated
+   transfer-payment agency a francophone family can be routed to as of right.
+
+Together: **a francophone caregiver in York has an area right in Markham and no designated agency
+anywhere in the region.** The practical routes are the non-designated bodies finder 06 found (AFRY, and
+the Centre francophone du Grand Toronto's "On y va" provision), plus DSO Central East. **This also
+retires the task brief's original francophone lead completely** — see §B6, where New Leaf was refuted;
+the axis is now settled from the regulations rather than from any agency's self-description.
+
+### ⚠ And it confirms finder 06's namesake rule, which should go to the runbook
+06 hit this trap on NCFST, whose "York, ON" sites are in the **former City of York, Toronto**. The same
+trap is sitting in this regulation twice, in the two North York garderies — both of which a keyword sweep
+for "York" would report as York Region francophone childcare designations. **06's proposed rule holds and
+should be adopted: for York Region work, an `M` postal code disqualifies the address.** York Region is
+`L`; Toronto is `M`.

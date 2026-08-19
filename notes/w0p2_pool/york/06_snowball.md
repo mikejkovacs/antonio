@@ -25,6 +25,10 @@ finder depth, not sub-agent depth, and I say so honestly per axis at the end.
 # ⭐ HIGH CONFIDENCE
 
 ## 1. Up Hub — York Region's own service navigator (`uphub.ca`)
+> ⛔ **SUPERSEDED BY CANDIDATE 11 — DO NOT SHIP THIS.** Written before the registry check landed.
+> Up Hub is **DEAD** (NXDOMAIN; content last archived 2021-10-27) and was **YSSN's own product**,
+> OTF-funded. Kept verbatim so the correction is auditable. Read candidate 11 instead.
+
 - **What it is:** a York-Region-specific online service navigator that takes a person through a
   personalised assessment and routes them to local mental-health, addictions **and developmental-
   disability** services.
