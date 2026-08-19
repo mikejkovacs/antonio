@@ -218,7 +218,10 @@ it. **That was wrong, and the flag I had put on it is what caught it.**
 brief requires that distinction to be explicit.
 - Lead agent: **~16 WebSearch calls**.
 - Sub-agent A: **6** (reported; its own cap was 45).
-- Sub-agent B: not yet reported at the time of writing (its cap was 45).
+- Sub-agent B: **13** (its cap was 45) — and its 13th returned the spend-limit error rather than results.
+  ⚠ **Sub-agent B was TRUNCATED by the monthly spend limit, not converged.** Its Items 5 and 6 were
+  never started; I completed both myself after the limit was raised. Recorded here because the brief
+  requires a truncated sweep to be distinguishable from a converged one, and this tree contains both.
 - **Tree total well under the measured ~200-call per-agent-tree ceiling.**
 
 Search was deliberately kept as a *disambiguation* tool. The heavy lifting was direct URL probing and
@@ -238,10 +241,13 @@ since migrated to `cc.search211.ca`), and `centralhealthline.ca` / `211central.c
 Central-area directories. **I never wrote an absence off any of them.**
 
 ## Lead agent tool-call count
-Approximately **50** tool calls (3 Read, 3 ToolSearch, ~16 WebSearch, ~24 WebFetch, ~8 Bash,
-~10 file writes/edits/appends, 2 Agent spawns, 1 SendMessage — the total is approximate because many
-were issued in parallel batches). Ran roughly one extended working session, spanning a spend-limit
-pause and resume.
+Approximately **72** tool calls (4 Read, 4 ToolSearch, ~22 WebSearch, ~34 WebFetch, ~14 Bash,
+~14 file writes/edits/appends, 2 Agent spawns, 1 SendMessage — approximate because many were issued
+in parallel batches). Ran one extended working session spanning a spend-limit pause and resume, plus
+a second stretch completing sub-agent B's two unfinished items.
+
+**Tree total: roughly 72 + 57 + 57 = ~186 tool calls, of which ~41 were WebSearch** — comfortably
+inside the measured ~200-call per-agent-tree WebSearch ceiling.
 
 ---
 
@@ -295,4 +301,44 @@ a JS map with no addresses in the served HTML, call
 One call returned every address, phone, fax and named staff lead behind the CDP map — 25 sites.
 This is the direct answer to the brief's "a fetch-only not-found is not a verified absence" rule.
 
-### Sub-agent B — see the final summary. (Status at the time this file was last saved: RUNNING.)
+### Sub-agent B — COMPLETE for Items 1–4; Items 5–6 NEVER STARTED. File read off disk: `notes/w0p2_pool/york/04_sub_b_adp_eo_athome.md` (658 lines).
+**Reported tool calls: ~57** (13 WebSearch — its cap was 45; ~40 WebFetch including 8×404, 2×TLS
+failure, 1×timeout, 1×307, 1×301, 2×empty; 1 ToolSearch, 1 Bash, 4 file writes).
+⚠ **It terminated on the account's monthly spend limit, not on task completion** — its own final
+WebSearch returned the spend-limit error. **This is the "truncated vs converged" distinction the brief
+demands be explicit: sub-agent B was TRUNCATED.** After the limit was raised I completed its Items 5
+and 6 myself (see ITEM 5 and ITEM 6 in `04_provlocal.md`).
+
+**Its early-write discipline is the reason none of this was lost** — Items 1 and 2 were on disk and
+usable long before it finished, and I had already built on them while it was still running.
+
+**What I asked for → what came back:**
+- **Ontario Health atHome** → the strongest single piece of evidence in this finder. The 301 rename
+  proof (`healthcareathome.ca` → `ontariohealthathome.ca`), the dated catchment field *"Areas Served:
+  York Region, South Simcoe County, and parts of North Toronto and Etobicoke"*, per-office direct
+  phones the corporate site does not publish, the self-referral rule, the legal anchor (O. Reg.
+  187/22 under the *Connecting Care Act, 2019*), and ⭐ **the School Health Support Services split by
+  school type** — public schools get nursing/nutrition/coordination only because OT, PT and SLP are
+  the school board's responsibility; private and home-schooled students get those too. **Its dated
+  catchment field beat my OHT-map inference and I corrected myself accordingly.**
+- **ADP** → ⭐ a verified absence with the method named: **Ontario publishes no public authorizer
+  directory**, and three ministry device pages independently instruct the reader to email
+  **adp@ontario.ca**. Plus the trap: a healthline category *titled* "ADP Authorizers" returns
+  **vendors**. Plus the cost rules (75%/25%, **100% for OW/ODSP/ACSD**, home oxygen 100% for Ontario
+  Health atHome clients). Its CTN ACCS record independently names **Georgina** in the catchment.
+- **Employment Ontario** → I had already completed this and told it to stop. It had independently
+  reached the same answer and added two things I did not have: the **ministry's own rollout table**
+  giving York's IES go-live as **April 2023**, and — by defeating the JS location finder with
+  `r.jina.ai` — **nine York provider street addresses**, which closed the contact gap I had flagged
+  as failing test 5.
+- **ODSP** → one office, Newmarket, with full contact and quoted eligibility; the **Access York
+  conflation warning**; and an honest MEDIUM on "is it the only one", because the ministry locator
+  failed on TLS. ⚠ Its street number (17125) was **corrected to 17215 by my Item 6 work**.
+
+**Its own honesty flags, which I have preserved rather than smoothed over:** hospital-based ADP
+clinics are "probed, not exhausted" and explicitly NOT an absence; the ODSP sole-office claim rests on
+one dated field; and its SSAH expectation was recorded as "a hypothesis, not a verified absence" —
+which was the correct call and which I then confirmed from the ministry's own page.
+
+**Method note it recorded against itself, worth carrying:** three of its four ontario.ca 404s were
+slug guesses. **Start from the parent page's own child links, not from guessed slugs.**
