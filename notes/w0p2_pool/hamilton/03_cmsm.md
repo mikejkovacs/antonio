@@ -363,3 +363,85 @@ Collected from the pages above, each with its source page:
 - **Currency evidence:** Date modified December 05, 2025; handbooks are 2025-09/2025-11 uploads named `2026`.
 - **⚠ GAP:** **The recipient list is NOT on this page.** The brief expects the grant-recipient list to be a program index naming local disability agencies. It is not published in the CEF web section — it lives in the **Emergency & Community Services Committee** approval reports. See the NEEDS-BROWSER / council list below.
 - **Disposition:** DEPTH / index-source, not a row.
+
+---
+
+### ⚠ SELF-CORRECTION to my own Priority Applications block above — the modified-unit stream DOES exist
+Earlier in this file I recorded a "verified absence" of a modified/accessible-unit stream on Hamilton's RGI waitlist. **That was wrong and I am correcting it before hand-off.** The stream exists; it is simply **not one of the six *priority* categories** and is not mentioned on the Priority Applications page at all. It lives on the sibling **Social Housing** page as a separate application form:
+
+- **Special Needs Form — Modified Unit Requests (PDF, 224.23 KB)** — `https://www.hamilton.ca/sites/default/files/2026-02/supportedhousing-special-needs-modified-unit-request-form-jan2026.pdf` (a **2026-02 upload named jan2026** — current).
+
+**The corrected statement of the absence, with method:** Hamilton's RGI waitlist has **no disability *priority* category** — the six ranked categories are Special Priority, Urgent, Terminal Illness, Homeless, Newcomer, Youth, plus Chronological, and the City states "There are six categories on our waiting list." Disability is instead handled through (a) a **Special Needs / Modified Unit Request form** at application, and (b) the **social assistance rent scale** for OW/ODSP households. Method: full read of the Priority Applications page (a self-enumerating source) *and* the Social Housing page. **This is the correct nuance to carry — a family told "there's no disability priority" and a family told "there's no disability stream at all" would act very differently.**
+
+**This is also a methodological lesson for the orchestrator: a self-enumerating page ("there are six categories") is a reliable source for what is IN the enumeration, but NOT for what exists elsewhere on the site.**
+
+---
+
+### Access to Housing (ATH) — application mechanics (DEPTH on a carried row)
+- **Disability-relevant rule (QUOTED):** "Subsidized housing is rent-geared-to-income or RGI housing which is based on **30% of a household's gross monthly income** or **if the household is receiving assistance from Ontario Works or the Ontario Disability Support Program, a social assistance rent scale is applied**."
+- **Basic eligibility (quoted):** "Be **16 years of age or older and be able to live independently**" — note the "able to live independently" clause, which is an implicit functional gate. Each member must be Canadian Citizen, Landed Immigrant or Refugee Claimant; no deportation/departure/exclusion order; no arrears to any social housing provider in Ontario; "If you own residential property, you must agree to **sell within 180 days** after RGI assistance is received."
+- **⚠ Not online:** "Applications **cannot be submitted online**. ATH determines eligibility for Rent-Geared-to-Income (RGI) housing based on a **complete** application only. Your application will not be considered for eligibility if the application form is incomplete or if documents are missing." Submit by mail, fax or in person.
+- **Disability-relevant document rule (quoted):** "If you are claiming homelessness, abuse, **a serious medical condition**, a dangerous or life threatening situation, etc., **proof is required from someone in a professional position** (court/lawyer/doctor/police/worker)."
+- **Annual re-confirmation:** "You are responsible to confirm your interest in remaining on the waiting list… **once a year**. A reminder letter will be sent to you." (A missed letter loses the place — worth carrying.)
+- **Forms (all 2026 uploads):** Subsidized Housing Application Package `/sites/default/files/2026-02/supportedhousing-access-to-housing-application-package-2026.pdf` · Application for Housing `/sites/default/files/2026-01/supportedhousing-housing-application-2026.pdf` · Building Selection Form `/sites/default/files/2026-02/…building-selection-form-2026.pdf` · **Special Needs Form – Modified Unit Requests** `/sites/default/files/2026-02/supportedhousing-special-needs-modified-unit-request-form-jan2026.pdf` · Map of Geographic Areas `/sites/default/files/2022-08/…geographic-area-map.pdf`
+- **Where to get forms (three walk-in points, from the page):** Access to Housing, **350 King St East Suite 110 – First Place, Hamilton ON L8N 3Y3**, 905-546-2424 ext. 3708, fax 905-546-2809 · **Housing Help Centre, 119 Main Street East, Hamilton ON L8N 3Z3, 905-526-8100** · **CityHousing Hamilton, 181 Main Street West, Hamilton ON L8P 4R8, 905-523-8496**.
+- **URLs:** `https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing` LOADED-OK
+- **Confidence:** HIGH.
+- **New?** DEPTH on carried "Access to Housing (Subsidized Housing Registry)". **The Modified Unit Request form and the ATH extension 3708 are the shippable additions.**
+
+---
+
+### Social Housing Review Panel (appeal body) — NEW
+- **What it is:** An **independent appeal panel** for decisions made by a housing provider or by Access to Housing.
+- **Who runs it:** City of Hamilton Housing Services Division.
+- **Catchment:** Hamilton social housing applicants and tenants.
+- **Disability hook (QUOTED):** Reviewable decisions include "Size and type of RGI unit or mandate of building" and — directly — "**Eligibility for special needs housing**." Also "Priority on the centralized waiting list" (which is how a refused Terminal Illness or Special Priority claim gets challenged).
+- **Ages:** 16+ (matching ATH eligibility).
+- **Cost:** Free.
+- **⚠ Deadlines and gates that decide the outcome:** "Tenants must complete an **internal review with their housing provider** before requesting a review from the Social Housing Review Panel." Submit "within **10 business days** of receipt of the Notice of Decision / Internal Review." "The Review will be scheduled within 10 business days… informed in writing of the Review results within **five business days**." "**Decisions of the Social Housing Review Panel are final. There is no further opportunity to appeal final decisions.**"
+- **Accessibility provision (quoted):** "For more information, **alternative format form** or if you **require accessible services for the review** please call 905-546-2424 ext. 6719."
+- **How to apply:** Social Housing Review Panel Information Sheet `https://www.hamilton.ca/sites/default/files/2024-12/supportedhousing-request-for-social-housing-review-form-nov-2024.pdf`; by fax, mail or in person to Housing Services Division, 350 King Street East Suite 110, Hamilton ON L8N 3Y3.
+- **Contact:** Housing Administration Clerk, 905-546-2424 ext. 6719, fax 905-546-3271, Mon–Fri 8:30 am–4:30 pm.
+- **URLs:** `https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review` LOADED-OK
+- **Currency evidence:** Date modified **February 03, 2026**; form is a 2024-12 upload named nov-2024.
+- **Confidence:** HIGH.
+- **New?** **YES.** An appeal route with a 10-business-day clock and an explicit "special needs housing" ground is exactly the kind of thing families miss.
+
+---
+
+### Child & Adolescent Services (City of Hamilton Public Health children's mental health clinic) — NEW
+- **What it is:** "Child and Adolescent Services is a **community-based children's mental health clinic. It is part of Public Health Services in the City of Hamilton.** We provide mental health counselling and treatment for children and youth, under 18, and their families. **Our services are confidential and free.**"
+- **Who runs it:** City of Hamilton Public Health Services. Manager: Lynn Foye, 905-546-2424 ext. 3697.
+- **Catchment:** Hamilton (a City Public Health service).
+- **Disability hook (QUOTED):** Supports children, youth and families with "**Social, emotional and behavioral difficulties · Self-harm · Suicidal thoughts · Anxiety · Depression · Grief · Gender and sexuality · Trauma · Fire setting · School difficulties**." Team includes "**Occupational Therapy**" and "**Psychological Services**" alongside Counselling and Therapy.
+- **Ages:** "children and youth, **under 18**" — squarely in our 0–65 population.
+- **Cost / value:** **Free.**
+- **How to apply — THREE distinct doors, and the difference matters:**
+  1. **Walk-in single-session:** "single session therapy with a qualified therapist, typically lasting 90 minutes. This service is **free, confidential with no referral and no health card needed**." Location **100 Main St. East, Suite 220 (2nd floor), use Commercial Entrance**. Hours: **Mon 9 am–12 pm · Tue 1–7 pm · Wed 9 am–7 pm · Thu 1–4 pm**; last walk-in accepted 90 minutes before closing; first-come first-served with a daily cap. A second community walk-in site: **Eva Rothwell Centre, 460 Wentworth St. N**. Call 905-546-2424 ext. 3678 for other community walk-in locations.
+  2. **Ongoing counselling — REQUIRES A REFERRAL FROM LYNWOOD CHARLTON CENTRE:** "To request ongoing counselling and therapy services, you will need a **referral from Lynwood Charlton Centre (LCC)**." LCC 905-389-1361, `https://www.lynwoodcharlton.ca/referrals`. **We already carry Lynwood Charlton Centre — this establishes that LCC is the single gateway to the City's own ongoing child mental-health service.**
+  3. **Virtual — One Stop Talk / Parlons maintenant:** free province-wide virtual counselling, under 18, no booking; Mon–Fri 12 noon–8 pm, Sat 12 noon–4 pm (entry closes 60 min before); "dedicated **Francophone** therapists and interpretation services to over **200+ languages, including ASL**". `https://www.onestoptalk.ca/`, 1-855-416-TALK (8255).
+- **⚠ Rule that closes files:** "After **missing three appointments** we will close your referral… If your referral has been closed for **two months or more**, you will need to call Lynwood Charlton Centre… to initiate a new referral."
+- **Escalation routes named on the page:** **COAST (Crisis Outreach and Support Team) 905-972-8338, a mental health clinician available 24 hours** · Kids Help Phone 1-800-668-6868 · 9-8-8 Suicide Crisis Helpline.
+- **URLs:** `https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services` LOADED-OK
+- **Contact:** 100 Main St. East, Suite 220, Hamilton; 905-546-2424 ext. 3678; fax 1-844-444-0537; Mon–Fri 8:30 am–4:30 pm, "Late appointments are available on a limited basis and upon request."
+- **Currency evidence:** Page advertises "**NEW: Mental health workshops are now available**"; One Stop Talk is a current provincial service; the page sits in the live Public Health nav.
+- **Confidence:** HIGH.
+- **New?** **YES.** Neither Child & Adolescent Services nor **COAST** is in our 27 carried Hamilton organisations. **COAST (905-972-8338, 24h) is a strong second SHIP candidate from this page.**
+
+---
+
+### Xperience Annex Youth Navigator — lead, NEEDS-VERIFICATION
+- **What the City says:** "Supports youth ages **14-29** in the areas of employment, housing, education, training, **mental health, addictions**, leadership, and community engagement."
+- **Disability hook:** NO-ELIGIBILITY-PROSE on the City's index page. Mental health and addictions are named as service areas but no disability eligibility is stated.
+- **Ages:** 14–29 — partially in our 0–65 band.
+- **URLs:** listed on `https://www.hamilton.ca/people-programs/youth-services` LOADED-OK; the program's own child page was NOT loaded — **NEEDS-BROWSER / next-pass fetch.**
+- **Disposition:** NEEDS-VERIFICATION.
+
+---
+
+### Visual Health (Public Health) — assessed, mostly OUT
+- The page is health *education* (signs of an eye problem, when to see an optometrist), not a program. Useful facts: "In Ontario, **children up to age 19 are covered for annual eye exams with a valid health card**"; school **vision screening** "does not replace an eye exam… includes 3 short tests."
+- It states "Families can also find help locating an optometrist and **accessing financial support for glasses through local programs**" but **does not name the local programs.** In Hamilton that financial support is the **Special Supports Program** eyeglasses item (documented above) — the City does not cross-link them, which is itself a navigation gap worth noting.
+- Referral aids given: College of Optometrists of Ontario 1-888-825-2554 (all Hamilton optometrists, searchable by language); Ontario Association of Optometrists 1-800-540-3837 (members only).
+- **URL:** `https://www.hamilton.ca/people-programs/public-health/visual-health` LOADED-OK
+- **Disposition: OUT-OF-SCOPE** as a program; the eyeglasses cross-reference is a DEPTH note for Special Supports.

@@ -899,3 +899,158 @@ Skating: Youth $4.28 / yearly $54.04 · Adult $6.40 / $79.44 · Family $13.09 / 
 & Puck: youth 3–7 $6.62, adult $9.89, 55+ $6.62. **Non-residents pay an extra $15.96 + tax on clip
 cards and passes.** Senior Centre membership (Ancaster Achievement Centre, Flamborough, Sackville
 Hill) resident $44.53/yr, non-resident $63.22.
+
+---
+
+### B35. `/people-programs/housing-shelter/housing-supports/housing-emergency-fund` — LOADED-OK · ⚠ **CORRECTION + settles `housing_stability_fund` + finds two uncarried bodies**
+
+**(a) The correction.** Quoted:
+> "**The Housing Emergency Fund has replaced the Housing Stability Benefit and Rent Ready programs.**"
+If any row still names the Housing Stability Benefit or Rent Ready as live in Hamilton, it is wrong.
+
+**(b) THE ROUTING FACT — three different doors by who you are, and the ODSP door is not the City.**
+The page publishes three separate intake channels for the same fund:
+| you are | you go to |
+|---|---|
+| **Ontario Works recipients** | Housing Services Division, 350 King St East, Suite 110, Hamilton ON L8N 3Y3 · **905-546-4800** · `housing@hamilton.ca` |
+| **Low-income and ODSP recipients** | **Hamilton Housing Help Centre**, 119 Main St. East, Hamilton · **905-526-8100** · housinghelpcentre.ca |
+| **Indigenous community members** | **Hamilton Regional Indian Centre**, 34 Ottawa St. N., Hamilton · **905-548-9593** · hric.ca |
+
+⚠ **Neither the Hamilton Housing Help Centre nor the Hamilton Regional Indian Centre is in our
+inventory** — and the ODSP door is the one our whole population uses. Telling a Hamilton ODSP family
+to phone the City about the Housing Emergency Fund sends them to the wrong organisation. **This is
+the highest-value single correction of the browser pass**, and it independently confirms the assigned
+Indigenous axis (a) as a formal municipal delivery channel rather than a parallel community service.
+
+**(c) Mechanics.**
+> "The Housing Emergency Fund (HEF) helps Ontario Support Disability (ODSP) recipients, Ontario Works
+> (OW) recipients and people with low income maintain their existing housing or establish a new
+> permanent residence."
+> "ODSP and OW recipients can receive help with **last month's rent, rent arrears, utility arrears**.
+> People with low income can receive help with **utility and rent arrears**." (i.e. no last-month's
+> rent for the non-social-assistance stream — a real asymmetry.)
+Maximum per household in a **24-month period**: Single **$3,000** · Couple **$4,000** · Family of 3
+**$5,000** · Family of 4 **$6,000** · Family of 5+ **$7,000**.
+Other criteria: "Accommodation costs do not exceed **95% of your household income**" · establishing a
+first residence or remaining in current housing, **within the geographic boundaries of the City of
+Hamilton** · circumstances must match a situation on the application (being evicted, utility
+disconnection notice, moving to first-time or more affordable housing).
+> "**The Housing Emergency Fund cannot reimburse funds to participants, friends, family or landlords.
+> The funds can only be issued direct to the third party where they are owing.**"
+Non-social-assistance income threshold is stated against the **2022/2023 Statistics Canada LIM** —
+note the page's own heading says "2022" in one line and "2023" in the next. Flag as a small internal
+inconsistency for the build; do not publish a year we cannot pin.
+
+---
+
+### B36. `/people-programs/housing-shelter/housing-services/social-housing` — LOADED-OK · DEPTH on `prog_hamilton_access_to_housing`
+**Access to Housing (ATH)** · **905-546-2424 ext. 3708** · `accesstohousing@hamilton.ca` ·
+First Place, 350 King St East, Suite 110, Hamilton ON L8N 3Y3 · fax **905-546-2809**. Apply by mail,
+fax or in person.
+> "Subsidized housing is rent-geared-to-income or RGI housing which is based on **30% of a household's
+> gross monthly income** or if the household is receiving assistance from Ontario Works or the
+> Ontario Disability Support Program, a **social assistance rent scale** is applied."
+> "ATH is **not a landlord** and does not offer housing to applicants. They can not predict or guess
+> when you will be housed. They do not provide emergency shelters or housing."
+⚠ **The eligibility line that matters to our population, quoted:**
+> "To qualify for social housing in Hamilton, applicants must: **Be 16 years of age or older and be
+> able to live independently**…"
+"Able to live independently" is an unquantified capability gate on the RGI registry itself. Combined
+with B16 (no disability priority category, and terminal-illness priority explicitly excluding chronic
+conditions), the honest Hamilton answer on subsidised housing for a disabled adult is materially less
+favourable than a generic Ontario answer.
+Other criteria: every household member a Canadian Citizen, Landed Immigrant or Refugee Claimant · no
+deportation/departure/exclusion order · **no arrears for rent or damage to ANY social housing provider
+in Ontario** · if you own residential property you must **agree to sell within 180 days** after RGI
+starts.
+**Provincial change carried on the page:** "Effective **July 1, 2023**, a household's total net income
+**and or assets** must not be higher than the local limits… No Action is Needed Now… Our office will
+assess your income and assets during the annual review."
+
+---
+
+### B37. `/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program` — LOADED-OK · **the richest single artefact of the browser pass**
+Contact `rcfsubsidy@hamilton.ca`. Facility complaints (cleanliness, food, fire safety, health and
+safety, infestation, maintenance): **905-546-2026**, Mon–Fri 08:30–16:30, `rcflicensing@hamilton.ca`.
+
+**(a) What an RCF is, in the City's words** — and it is squarely our population:
+> "RCF's are buildings where people live and received 24-hour care services. RCF's can include
+> **psychiatric care homes, homes for residents with developmental disabilities**, and/or geriatric
+> care homes (also known as retirement homes)."
+> "There are **over 70 Residential Care Facilities in the City of Hamilton and over 40** Residential
+> Care Facilities are part of the subsidy program."
+
+**(b) Eligibility — quoted, and the phrasing is unusually good:**
+> "Eligibility for admission to a Residential Care Facility (RCF) is based on **functional
+> assessments, not specific diagnoses**. This approach keeps the focus on meeting housing needs first."
+> "To reside in an RCF, an individual must meet the following criteria: **Be 18 years or older · Be
+> able to maintain personal mobility at the time of admission · Require help with activities such as
+> meals, medication, or personal care (as assessed by a healthcare professional)**"
+⚠ **"Be able to maintain personal mobility at the time of admission" is an exclusion** that will
+surprise families of non-ambulatory adults, and it is not in the programme's title.
+> "The program **does not cover specialized health or therapy services**. These are provided
+> separately through provincial programs such as: Health care · Mental health services ·
+> **Developmental services**"
+
+**(c) The route, in order** (this is the part no directory carries):
+1. Connect with an RCF that is part of the Subsidy Program and ask about vacancies.
+2. Tour the home and discuss suitability with the Operator.
+3. Have a **Schedule 20 assessment** completed by a healthcare professional and return it to the
+   Operator. (Forms published: Schedule 20 Assessment Form · Release of Information Form · Transfer
+   Sheet · Report of Assault, Injury or Death.)
+4. Once approved and admitted, **the Operator** makes the referral to the RCF Subsidy Program.
+5. City case workers schedule an intake appointment to review income and assets.
+**So the family finds and secures the bed first and the subsidy is applied afterwards, by the
+operator, not by the family.** Getting that order wrong wastes the whole process.
+
+**(d) ⚠ The City publishes a full directory of the 44 subsidised facilities — with an ACCESSIBILITY
+rating per home.** Columns: Ward · facility · address · operator name and phone/email · Accessibility
+· Demographic. Compressed (ward | facility | accessibility | demographic):
+
+1 | Pat's Lodging Home | Not Accessible | F/M · 1 | Queen's Lodge | Not accessible | Male ·
+1 | West Valley Suites (single rooms) | Not Accessible | F/M · 2 | Bold Street Residence | Not Accessible | F/M ·
+2 | Evergreen Manor (one floor) | Limited | F/M · 2 | Faith Hope Manor | Not Accessible | F/M ·
+2 | Gradatim Retirement Home | Limited | F/M · 2 | Kelly's Residence - Robinson | Not Accessible | Male ·
+2 | Kelly's Residence - West | Not Accessible | F/M · 2 | Maxwell's Retirement Home | Limited | F/M ·
+2 | Residence on Catherine | Limited | F/M (55+) · 2 | Sampaguita Lodging Home | Not Accessible | F/M ·
+2 | St. Andrew's Lodge | Not Accessible | F/M · 2 | Sunrise Lodge | Not Accessible | F/M ·
+2 | Verolen's Rest Home | Not Accessible | F/M · 2 | Wellington Lodge | Not Accessible | F/M ·
+2 | **YWCA - West Place** | Limited | Female · 3 | Adelaide's Residence | Limited | F/M ·
+3 | East Avenue Place | Limited | F/M · 3 | Gage Park Lodge | Not Accessible | F/M ·
+3 | **Indwell Community Homes** | Limited (elevator) | F/M · 3 | J&M Rest Home | Not Accessible | Male ·
+3 | Jerelday Lodge | Not Accessible | F/M · 3 | Kelly's Residence - Main | Limited | F/M ·
+3 | Kelly's Residence - Proctor / Rutherford / Sherman / Stinson / Victoria | all Not Accessible | F/M ·
+3 | Mabuhay Lodge | Not Accessible | F/M · 3 | Main East Rest Home | Not Accessible | F/M ·
+3 | Maple Crest Manor | Not Accessible | F/M · 3 | **Residence on Aikman | Fully (elevator) | F/M (55+)** ·
+3 | Residence on Victoria I | Limited | F/M · 3 | Residence on Victoria II | Limited | F/M ·
+3 | St. Clair Lodge | Not Accessible | Female · 3 | St. Patrick's Lodge | Not Accessible | Male ·
+4 | Residence on Main | Limited | F/M (55+) · 5 | Sunnyside Lodge | Not Accessible | F/M ·
+8 | CLS Retirement Home | Not Accessible | F/M · 13 | Elm Villa Retirement Home | Limited | F/M ·
+13 | Governor's Manor | Not Accessible | Male · 14 | Olga Stella Manor | Not Accessible | Male ·
+15 | St. Thomas Mill Retirement Residence | Limited (elevator) | F/M (55+)
+
+⚠ **Read the accessibility column as a whole and it is a finding in its own right: of 44 subsidised
+Residential Care Facilities, exactly ONE is rated "Fully" accessible (Residence on Aikman, and it is
+55+), about a dozen are "Limited", and the rest are "Not Accessible."** Hamilton's subsidised
+supportive-housing stock is effectively closed to wheelchair users under 55. That is a
+verified-by-the-City fact, published by the City, and no directory states it.
+Note also the concentration: **Kelly's Residence operates 8 of the 44**; four ward-1/2 operators run
+several homes each. And **Indwell Community Homes** — a significant supportive-housing provider —
+appears here and is **not in our inventory**.
+
+**(e) FAQ headings still unread** (accordions, all present in the HTML): Resident Rights and
+Responsibilities · How long can I live in an RCF · What can I expect when living in an RCF · What if
+I am being evicted / have received a notice to vacate · What rules guide all RCFs · Public Health
+Inspections · Is a municipal business licence required. Left for the build session; the page is the
+source and it is browser-readable.
+
+---
+
+### B38. `/people-programs/inclusion-diversity-equity-accessibility/indigenous-relations/indigenous-hub` — LOADED-OK · **negative result, recorded**
+Despite the name, the "Indigenous Hub" is a **reading list** — books, films, HPL collections,
+#IndigenousReads. No services, no agencies, no contacts. The Urban Indigenous Strategy contact is
+`indigenousrelations@hamilton.ca`. **The City's Indigenous-services route is NOT on this page** — it
+is on the Housing Emergency Fund page (B35), where Hamilton Regional Indian Centre is a named
+delivery channel, and in the EarlyON list (B27), where Niwasa and Kanétskare are host sites. Another
+instance of the standing lesson: **the page named for a population is not where that population's
+services are.**
