@@ -106,3 +106,70 @@
     having no windrow assistance; Vaughan clears EVERY residential windrow free within ~4 hours —
     "no program keyed to disability" and "no help available" are different findings, and the
     second is what the family needs).
+
+--- from the HAMILTON area close-out (2026-08-19) ---
+
+22. **⚠ A CORRECTION MAY NOT BE FILED AGAINST A CARRIED ROW WITHOUT QUOTING THAT ROW'S CURRENT
+    VALUE.** (Measured, Hamilton: `data/programs.csv` was on disk the whole sweep; the orchestrator
+    characterised rows from the area inventory's one-line summaries instead. The Fable critic diffed
+    all 15 recorded corrections against the data and **refuted 6** — the Toronto base rate,
+    reproduced inside a file that opens by quoting the Toronto rule.) The corrections template
+    already requires quoting the SOURCE; it must equally require quoting US. **A correction is a
+    claim about a difference, and a difference cannot be evidenced from one side.**
+    The failure is not symmetric: Hamilton's C6 said our dental row was "single-clinic" and
+    incomplete, when the row says three clinics and the City's live page lists two — **the correction
+    pointed the opposite way to the truth**, and a builder acting on it would have left a family
+    routed to a clinic that is not there.
+23. **Probe a normal User-Agent before assigning a browser.** (Measured, Hamilton: the area was
+    scoped as "hamilton.ca WAF-blocks fetch-only agents, browser-assigned modality". It blocks on
+    **User-Agent**, not JS — `curl -A "<desktop Chrome UA>"` returns 200 with full Drupal 10 HTML
+    *including accordion bodies*. Two finders established it independently within the hour; the
+    orchestrator had already spent ~50 tool calls in a browser for content a header would serve.)
+    Extends the standing "a 403 on a gov host is bot-blocking, not death" rule by one cheap step.
+24. **Before establishing a community index's search cap, check whether it publishes OPEN DATA.**
+    (Measured, Hamilton: the whole `community_info_211` question was answered by downloading the HPL
+    Red Book's ArcGIS FeatureServer — 5,508 raw rows → 1,564 records, paged at `maxRecordCount` 2000,
+    nothing truncated — so the brief's "establish ITS cap empirically" step correctly has **no
+    answer** here.) A full export beats the best taxonomy dump and is the only provably complete
+    route. Corollary, same run: **an export can be a SUBSET of the live index** (HPL's own 2018
+    announcement says "more than 4,000 records"; Rygiel Supports is in the live index and absent from
+    the export), so an absence measured only against an export is **not** a verified absence.
+25. **Disability-keyword enumeration truncates at the SERVICE-LINE level, not just the agency level.**
+    (Measured, Hamilton, found by the critic: the 211/Red Book work enumerated the right agencies but
+    only their *disability-titled* service lines. Both Meals on Wheels programmes it found sit at
+    agencies already in the pool, under titles with no disability keyword, with the hook down in the
+    eligibility prose — "older adults **and people with disabilities**".) **For every multi-service
+    agency already in the pool, walk that agency's FULL service list once.** Closely related to item
+    17 (the funder-side record) and it will recur in every remaining area.
+26. **Cross-check a source against ITSELF before shipping any figure.** (Measured, Hamilton: two live
+    hamilton.ca pages publish **different current LIM tables** — Special Supports $31,317 vs Fare
+    Assist $30,255 for a one-person household, both readable the same day; and two finders read the
+    same Fare Assist page and recorded different application routes.) The method treats each page
+    read as independently authoritative. **A cheap final pass — collate every figure appearing twice
+    in the pool and diff it — catches both shapes.** Ship instruction that follows: store each
+    programme's table against its own page and date; never "synchronise" one municipal LIM.
+27. **A municipality's own accessibility index may be EMPTY, and that is a finding, not a failed
+    search.** (Measured, Hamilton: runbook v1.13 says find the City's accessibility index first,
+    because Toronto's is its most productive page. Hamilton's — read in a browser — is corporate AODA
+    compliance only: a Multi-Year Accessibility Plan, policies, a feedback form, Barrier-Free
+    Guidelines. **Not one service or benefit on it.**) So the v1.13 step returns a real but empty
+    answer here, and the consequence is a cross-jurisdiction asymmetry worth encoding: **"check your
+    city's accessibility page" is good advice in Toronto and useless in Hamilton**, where the
+    programmes sit in the financial-supports, housing, transit, recreation and public-health silos.
+28. **Freeze the pool before invoking the critic.** (Measured, Hamilton: the critique ran while the
+    gap-filler was still working its punch-list and still producing new in-scope agencies. The critic
+    said so itself.) **The ≤2-new-finds test is only meaningful against a frozen pool** — otherwise a
+    converged verdict and a still-yielding sweep are indistinguishable.
+29. **Same-origin `fetch()` from one already-loaded page pulls MANY pages per tool call, with
+    accordion content included.** (Measured, Hamilton: once any hamilton.ca page was open,
+    `await fetch('/other/path', {credentials:'same-origin'})` + `DOMParser` retrieved 4 pages per
+    `javascript_tool` call at 200, including collapsed panels. The Special Supports page is 2,199
+    chars of `innerText` and 32,246 of `innerHTML` — the difference is the entire benefit menu.)
+    Complements item 12 (same-origin `wp-json`): the pattern generalises beyond WordPress.
+30. **Cost note for the model: Hamilton's ~29% of the E0c baseline is an EFFICIENCY, not a bound.**
+    Toronto also measured ~29%, but partly because four finders hit the WebSearch ceiling and named
+    work they never reached. **In Hamilton not one agent in the tree ran out of search** — the
+    gap-filler spent 5 WebSearch calls on a 13-item punch-list — because the work went through open
+    data, sitemaps, JSON APIs and same-origin fetch instead. This is the first clean efficiency
+    measurement in the wave, and it should be compared against item 16's caveat (an area swept under
+    a delegation cap has a bounded count, not an efficient one).
