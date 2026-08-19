@@ -605,7 +605,7 @@ LOCAL PROGRAMS — TORONTO
   jurisdiction: local_on
   serves_municipalities: Toronto
   administering_tier: city
-  administering_body: City of Toronto — Children's Services (five contracted agencies)
+  administering_body: City of Toronto — Children's Services
   program_type: direct_service
   acquisition_model: entitlement
   age_min: 0
@@ -922,7 +922,24 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (31 rows)
+# local_resources (56 rows)
+
+--- loc_karis (Karis Disability Services)
+  resource_id: loc_karis
+  name: Karis Disability Services
+  short_name: Karis (formerly Christian Horizons)
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
+  address: 2972 Islington Ave, Unit 2-5, Toronto, ON
+  phone: 416-633-0614
+  overview_url: https://karis.org/
+  contact_url: https://karis.org/
+  last_verified_date: 2026-08-19
+  confidence: high
 
 --- loc_dso_toronto (Developmental Services Ontario Toronto Region)
   resource_id: loc_dso_toronto
@@ -1470,5 +1487,421 @@ LOCAL RESOURCES
   overview_url: https://ontariohealthathome.ca/
   intake_url: https://ontariohealthathome.ca/
   contact_url: https://ontariohealthathome.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_cilt (Centre for Independent Living in Toronto (CILT))
+  resource_id: loc_cilt
+  name: Centre for Independent Living in Toronto (CILT)
+  short_name: CILT
+  plain_language_summary: CILT is where you apply for attendant care in Toronto and York Region. Its Attendant Service Application Centre (ASAC) is the single front door — one application covers every attendant-service agency in both regions, so you do not apply to each agency separately, and CILT keeps the shared waiting list. CILT also runs Direct Funding, the Ontario program that pays you to hire your own attendants. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
+  administers_programs: prog_direct_funding
+  address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
+  phone: 416-599-2458
+  overview_url: https://www.dfontario.ca/
+  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166582
+  contact_url: https://www.dfontario.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_pace_independent_living (PACE Independent Living)
+  resource_id: loc_pace_independent_living
+  name: PACE Independent Living
+  short_name: PACE
+  plain_language_summary: PACE provides attendant care for adults in Toronto with physical disabilities and neurological conditions — workers who come to your own home to help with personal care, up to about 21 hours a week, plus 24-hour on-site care in nine supportive housing buildings. You do not apply to PACE. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 970 Lawrence Ave. West, Suite 210, Toronto, ON M6A 3B6
+  phone: 416-789-7806
+  overview_url: https://www.pace-il.ca/
+  intake_url: https://www.pace-il.ca/attendant-outreach
+  contact_url: https://www.pace-il.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_canadian_helen_keller_centre (Canadian Helen Keller Centre)
+  resource_id: loc_canadian_helen_keller_centre
+  name: Canadian Helen Keller Centre
+  short_name: CHKC
+  plain_language_summary: The Canadian Helen Keller Centre supports people who are deafblind. Its intervenors act as your eyes and ears — they go with you to appointments, to the bank, to the grocery store, and help you communicate — and they serve people right across Ontario, not only in Toronto. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 101-422 Willowdale Ave., Toronto, ON M2N 5B1
+  phone: 416-730-9501
+  overview_url: https://www.chkc.org/
+  intake_url: https://www.chkc.org/intervenors/
+  contact_url: https://www.chkc.org/contact/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_cota (Cota)
+  resource_id: loc_cota
+  name: Cota
+  short_name: Cota
+  plain_language_summary: Cota supports Toronto adults living with mental health challenges, a brain injury, or a developmental disability — case management, day programs and supportive housing. Most of it is reached through Developmental Services Ontario or the Toronto ABI Network rather than by calling Cota directly, with one exception worth knowing: the Dual Diagnosis Case Management team takes self-referrals from age 1 […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  phone: 416-785-9230
+  overview_url: https://cotainspires.ca/
+  intake_url: https://cotainspires.ca/developmental-services/
+  contact_url: https://cotainspires.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_woodgreen (WoodGreen Community Services)
+  resource_id: loc_woodgreen
+  name: WoodGreen Community Services
+  short_name: WoodGreen
+  plain_language_summary: WoodGreen is one of Toronto's biggest community agencies, and it runs free developmental-disability support for both children and adults in the city's east end. Adult services are reached only through Developmental Services Ontario, so start there — but the children's stream and the employment help you can approach directly. Both developmental streams are also delivered in French.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 815 Danforth Avenue, Suite 100, Toronto, ON M4J 1L2
+  phone: 416-645-6000
+  overview_url: https://www.woodgreen.org/services/disability
+  intake_url: https://www.woodgreen.org/programs/services-for-adults-with-developmental-disabilities
+  contact_url: https://www.woodgreen.org/contact-us
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_jvs_toronto (JVS Toronto)
+  resource_id: loc_jvs_toronto
+  name: JVS Toronto
+  short_name: JVS Toronto
+  plain_language_summary: JVS Toronto helps people with disabilities find and keep work. Most of its disability employment services are free and government-funded, including streams for people on ODSP and a six-month project with a paid work placement for adults 18 to 30 on the autism spectrum. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
+  address: Al Green Resource Centre, Toronto, ON
+  phone: 416-787-1151
+  overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
+  intake_url: https://www.jvstoronto.org/riseability/
+  contact_url: https://www.jvstoronto.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_saaac (SAAAC Autism Centre)
+  resource_id: loc_saaac
+  name: SAAAC Autism Centre
+  short_name: SAAAC
+  plain_language_summary: SAAAC is a Scarborough autism centre offering therapy, family support, art, camps and adult day programs. Despite its origins serving South Asian families it is open to everyone — say that out loud, because the name puts families off. Its caregiver counselling program, SAAAC CARES, is free, runs across Ontario, and the only requirement is that your child has an autism diagnosis.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 705 Progress Ave, Unit 63, Scarborough, ON M1H 2X1
+  phone: 416-289-0100
+  overview_url: https://saaac.org/programs/
+  intake_url: https://saaac.org/program/saaac-cares/
+  contact_url: https://saaac.org/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_strides_toronto (Strides Toronto)
+  resource_id: loc_strides_toronto
+  name: Strides Toronto
+  short_name: Strides Toronto
+  plain_language_summary: Strides Toronto runs autism and developmental services for children, youth and young adults in Toronto's east end and Scarborough — including some of the only respite left in the city. Alternate Saturdays, after-school, and cover for March break, summer and school closure days, at 184 Galloway Road. You do not need a referral: call 416-438-3697 and press 1 to book an intake appointment. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 100 Consilium Place, Suite 600, Toronto, ON M1H 3E3
+  phone: 416-438-3697
+  overview_url: https://stridestoronto.ca/programs-services/autism-and-developmental-services/
+  intake_url: https://stridestorontoautismservices.ca/programs-services/
+  contact_url: https://stridestoronto.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_bob_rumball_toronto (Bob Rumball Canadian Centre of Excellence for the Deaf — Toronto (North York) campus)
+  resource_id: loc_bob_rumball_toronto
+  name: Bob Rumball Canadian Centre of Excellence for the Deaf — Toronto (North York) campus
+  short_name: Bob Rumball Toronto
+  plain_language_summary: The main campus of Bob Rumball, on Bayview Avenue in North York. It supports Deaf, deafened and hard-of-hearing adults who also have a developmental disability or dual diagnosis — residential support, community participation, a day program, and respite and parent relief — all delivered in sign language rather than through an interpreter. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Bob Rumball Foundation for the Deaf
+  address: 2395 Bayview Ave., North York, ON M2L 1A2
+  phone: 416-449-9651
+  overview_url: https://bobrumball.org/adult-developmental-services/
+  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166505
+  contact_url: https://www.bobrumball.org/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_surexcare (SurexCARE (formerly Surex Community Services))
+  resource_id: loc_surexcare
+  name: SurexCARE (formerly Surex Community Services)
+  short_name: SurexCARE
+  plain_language_summary: SurexCARE runs eleven staffed group homes in Toronto's east end and Scarborough for adults with developmental disabilities, with support available around the clock. Its John Carbone Centre in Scarborough runs day programs — and those are open to people from the community, not only to residents of its homes, which is the part most families miss.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 40 Wynford Drive, Suite 311, North York, ON M3C 1J5
+  phone: 416-469-4109
+  overview_url: https://www.surexcare.com/
+  intake_url: https://www.surexcare.com/programs/community-support-program/
+  contact_url: https://www.surexcare.com/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_participation_house_toronto (Participation House Toronto)
+  resource_id: loc_participation_house_toronto
+  name: Participation House Toronto
+  short_name: Participation House Toronto
+  plain_language_summary: Participation House Toronto runs staffed homes in Scarborough for adults 18 and over who live with both physical and developmental disabilities and need help around the clock — a combination very little else in Toronto serves. Places are limited and referrals go through Developmental Services Ontario, and you need to be receiving ODSP to qualify. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Participation House Toronto Parent Association (PHTPA)
+  address: 1 Burnview Crescent, Toronto, ON M1H 1B4
+  phone: 416-439-3226
+  overview_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=51148
+  contact_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=51148
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_aptus (Aptus Treatment Centre)
+  resource_id: loc_aptus
+  name: Aptus Treatment Centre
+  short_name: Aptus
+  plain_language_summary: Aptus supports children and adults with developmental disabilities and complex needs, including dual diagnosis, across Toronto and York Region — supported living homes, day programs and clinical services. Important right now: Aptus is in a legal strike, and as of its last update the school programs and the adult day program at Samor Road are closed. Supported living is still running. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Toronto and York Region
+  address: 40 Samor Rd, Toronto, ON M6A 1J6
+  phone: 416-633-5775
+  overview_url: https://aptustc.com/
+  intake_url: https://aptustc.com/contact-us
+  contact_url: https://aptustc.com/contact-us
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_core_toronto (CORE Toronto)
+  resource_id: loc_core_toronto
+  name: CORE Toronto
+  short_name: CORE Toronto
+  plain_language_summary: CORE runs a day program in west-end Toronto for adults 18 and over who have a developmental disability or a dual diagnosis. There are two ways in and they are different doors: for government-funded support the application goes through Developmental Services Ontario – Toronto Region, but if you have Passport funding or are paying privately you can contact CORE directly at intake@core-toronto.ca or […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 41 Alma Ave, 2nd Floor, Toronto, ON M6K 3L6
+  phone: 416-340-7929
+  overview_url: https://core-toronto.ca/
+  intake_url: https://core-toronto.ca/apply-now/
+  contact_url: https://core-toronto.ca/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_montage_support_services (Montage Support Services)
+  resource_id: loc_montage_support_services
+  name: Montage Support Services
+  short_name: Montage
+  plain_language_summary: Montage supports adults 18 and over with a developmental disability who live in the GTA — group homes, supported independent living, planning help, and respite. The order matters: you need to be registered with Developmental Services Ontario FIRST, and only then do you apply to Montage directly. They confirm within about seven business days, then arrange an intake meeting and trial visits. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: Unit #1 – 130 North Queen Street, Etobicoke, ON M8Z 2E4
+  phone: 416-780-9630
+  overview_url: https://montagesupport.ca/
+  intake_url: https://montagesupport.ca/our-services/respite/
+  contact_url: https://montagesupport.ca/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_meta_centre (Meta Centre)
+  resource_id: loc_meta_centre
+  name: Meta Centre
+  short_name: Meta Centre
+  plain_language_summary: Meta Centre has supported people with developmental disabilities, dual diagnoses and multiple disabilities across the GTA for forty years. Its respite runs in Toronto as well as Vaughan — Saturdays at 401 Champagne Drive, a Tuesday and Thursday evening social club, one Sunday a month, and holiday, March break and summer camps. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan
+  service_system_region: GTA — Toronto, Vaughan, Scarborough
+  address: 401 Champagne Drive, Toronto, ON M3J 2C6
+  phone: 416-736-0199
+  overview_url: https://metacentre.ca/
+  intake_url: https://metacentre.ca/programs/respite-services/
+  contact_url: https://metacentre.ca/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_harmony_place (Harmony Place Support Services)
+  resource_id: loc_harmony_place
+  name: Harmony Place Support Services
+  short_name: Harmony Place
+  plain_language_summary: Harmony Place runs weekday programs in North York for adults with disabilities — wellness, life skills, community outings and learning. There are two ways in and the age matters: from 18 you can buy a spot directly by sending an intake questionnaire to Jackie Kelly, but government-funded spots only start at 21 and go through DSO Toronto. Between 18 and 21 the private-pay route is the only one.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 6-132 Railside Rd., Toronto, ON M3A 1A3
+  phone: 416-510-3114
+  overview_url: https://www.harmonyplace.on.ca/
+  intake_url: https://www.harmonyplace.on.ca/hp/accessing-services
+  contact_url: https://www.harmonyplace.on.ca/hp/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_addus (Addus)
+  resource_id: loc_addus
+  name: Addus
+  short_name: Addus
+  plain_language_summary: Addus runs day programs, art studios and supported employment in Toronto for young adults with developmental disabilities, across five sites. You pay with Passport funding or privately — there is no DSO-allocated route in, which means no DSO waitlist either. Call 416-544-8847 to ask about space and cost, because neither the age range nor the fees are published anywhere.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 40 Orchard View Blvd., Suite 213, Toronto, ON M4R 1B9
+  phone: 416-544-8847
+  overview_url: https://addus.org/
+  intake_url: https://addus.org/day-supports-programs/
+  contact_url: https://addus.org/contact/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_card_riding (CARD — Community Association for Riding for the Disabled)
+  resource_id: loc_card_riding
+  name: CARD — Community Association for Riding for the Disabled
+  short_name: CARD
+  plain_language_summary: CARD runs therapeutic horseback riding in North York for children and adults with disabilities. Riders start at age 4 and there is no upper age limit. Everyone is assessed by CARD staff first; that assessment costs $100, and a session of 9 to 11 weeks runs $570 to $870, with CARD fundraising to cover the rest of the real cost of more than $1,500. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 4777 Dufferin Street, Toronto, ON M3H 5T3
+  phone: 416-667-8600
+  overview_url: https://card.ca/
+  intake_url: https://card.ca/program-riders/
+  contact_url: https://card.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_united_for_literacy_toronto (United for Literacy — Toronto Independent Studies Program)
+  resource_id: loc_united_for_literacy_toronto
+  name: United for Literacy — Toronto Independent Studies Program
+  short_name: United for Literacy (Toronto)
+  plain_language_summary: United for Literacy runs Independent Studies in Toronto — free one-to-one and small-group tutoring for adults with a mild intellectual disability who want to keep building reading, writing and everyday self-management skills. It runs September to June, online or in person at 35 Jackes Avenue near Yonge and St. Clair, with trained volunteer tutors for one or two hours a week. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: United for Literacy (formerly Frontier College)
+  address: 35 Jackes Ave, Toronto, ON M4T 1E2
+  phone: 1-800-555-6523
+  overview_url: https://www.unitedforliteracy.ca/Programs/Ontario
+  intake_url: https://www.unitedforliteracy.ca/
+  contact_url: https://www.unitedforliteracy.ca/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_lights_toronto (LIGHTS (Community Living Toronto))
+  resource_id: loc_lights_toronto
+  name: LIGHTS (Community Living Toronto)
+  short_name: LIGHTS
+  plain_language_summary: LIGHTS helps Toronto families set up a home outside the family house for an adult with an intellectual disability. A facilitator works with you on the plan, the budget and the funding proposal, and the program itself can contribute up to $25,000 a year for up to five years while you wait for ministry funding. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Community Living Toronto
+  address: 20 Spadina Road, Toronto, ON M5R 2S7
+  phone: 647-725-1326
+  overview_url: https://www.lights.to/
+  intake_url: https://www.lights.to/faq
+  contact_url: https://www.lights.to/contact-us
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_variety_village (Variety Village)
+  resource_id: loc_variety_village
+  name: Variety Village
+  short_name: Variety Village
+  plain_language_summary: Variety Village is a sports and recreation centre in Scarborough built to be usable by people with disabilities — one-to-one adapted swim lessons from age 3, adapted sport, camps with a support worker, and evening respite programs from age 14 so you get a break. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Variety – the Children's Charity (Ontario)
+  address: 3701 Danforth Ave, Toronto, ON M1N 2G2
+  phone: 416-699-7167
+  overview_url: https://www.varietyvillage.ca/
+  intake_url: https://www.varietyvillage.ca/adult-day-programs/
+  contact_url: https://www.varietyvillage.ca/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_centennial_infant_child_centre (Centennial Infant and Child Centre)
+  resource_id: loc_centennial_infant_child_centre
+  name: Centennial Infant and Child Centre
+  short_name: Centennial Infant and Child Centre
+  plain_language_summary: A Toronto charity for young children with developmental delays or disabilities, from birth to about age four. An early-childhood interventionist comes into your home to work on goals alongside you, and there is an integrated half-day preschool at Yonge and St. Clair with a physiotherapist, occupational therapist and speech-language pathologist on site. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 1580 Yonge St, Toronto, ON M4T 1Z8
+  phone: 416-935-0200
+  overview_url: https://cicc.ca/
+  intake_url: https://cicc.ca/programs/early-intervention/
+  contact_url: https://cicc.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_silver_creek_preschool (Silver Creek Centre for Early Learning & Development (Silver Creek Pre-School))
+  resource_id: loc_silver_creek_preschool
+  name: Silver Creek Centre for Early Learning & Development (Silver Creek Pre-School)
+  short_name: Silver Creek
+  plain_language_summary: A fifty-year-old Etobicoke charity preschool built around children with physical and developmental challenges, taking children from 18 months through kindergarten. Therapy is part of the ordinary school day rather than a separate appointment — occupational therapy, physiotherapy, music therapy, and speech and language support on site through Surrey Place — and there is a parent support program alo […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 65 Hartsdale Drive, Etobicoke, ON M9R 2S8
+  phone: 416-249-9770
+  overview_url: https://silvercreekpreschool.ca/
+  intake_url: https://silvercreekpreschool.ca/programs/
+  contact_url: https://silvercreekpreschool.ca/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_yes_i_can_nursery_school (Yes I Can Nursery School)
+  resource_id: loc_yes_i_can_nursery_school
+  name: Yes I Can Nursery School
+  short_name: Yes I Can Nursery School
+  plain_language_summary: A North York charity nursery school where children with and without disabilities are in the same rooms on purpose, serving ages 18 months to 10. Alongside the regular preschool it runs specialized communication classes for children with autism or social communication delays, a specialized kindergarten, and a Friday morning playgroup for medically fragile children and their caregivers. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 25 Old York Mills Rd, Toronto, ON
+  phone: 416-486-4911
+  overview_url: https://yesicannurseryschool.com/
+  intake_url: https://yesicannurseryschool.com/our-programs/
+  contact_url: https://yesicannurseryschool.com/
   last_verified_date: 2026-08-19
   confidence: high

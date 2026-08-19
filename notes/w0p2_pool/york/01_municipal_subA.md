@@ -218,6 +218,141 @@
 - **Modality + provenance:** WebFetch
 - **New?** NEW but probably NOT a row (training, not a support)
 
+### Ed Sackfield Fitness Studio — accessible fitness equipment (City of Richmond Hill)
+- **What it is:** A City fitness studio equipped with specialized strength and cardiovascular equipment for people with disabilities.
+- **Who runs it:** City of Richmond Hill — municipal.
+- **Catchment:** City of Richmond Hill.
+- **Disability hook:** QUOTED (City Accessibility Services page) — "Specialized strength and cardiovascular equipment for people with disabilities", naming "Armbike, Uppertone machine, MotoMed". (Uppertone and MotoMed are both spinal-cord-injury / limited-hand-function machines — this is a genuinely specialised facility, not a generic gym with a ramp.)
+- **Ages:** not published — assume adult fitness
+- **Cost / value:** not published on the accessibility page — see PHONE-ONLY
+- **How to apply:** call the studio
+- **URLs:** https://www.richmondhill.ca/en/living-here/Accessibility-Services.aspx — LOADED-OK; parent https://www.richmondhill.ca/en/living-here/Accessibility.aspx — LOADED-OK
+- **Contact:** 905-771-8333 (studio, from the Accessibility Services page); City 905-771-8800 · access@richmondhill.ca
+- **Currency evidence:** Listed on the City's current Accessibility Services page, which sits under the live 2023–2027 Multi-Year Accessibility Plan with 2023/2024/2025 status reports published.
+- **Confidence:** medium-high (existence and equipment confirmed by the City; fee, hours and booking route not published)
+- **Modality + provenance:** Corporate AODA section crawl — this was reached from richmondhill.ca/Accessibility, NOT from recreation. The load-bearing-first-step rule found it.
+- **New?** NEW
+
+### Crosby Park — fully accessible playground and sensory garden (City of Richmond Hill)
+- **What it is:** A barrier-free destination park with a step-free playground, sensory garden and accessible trails.
+- **Who runs it:** City of Richmond Hill — municipal.
+- **Catchment:** City of Richmond Hill.
+- **Disability hook:** QUOTED — "One of the largest playground structures in Ontario that is completely accessible without steps"; accessible swings, elevated sandbox, "double-width slide for caregivers", Sensory Garden, "Extra-wide, gently sloping trails", accessible board game tables.
+- **Ages:** children and families
+- **Cost / value:** free public park
+- **How to apply:** n/a — drop in
+- **URLs:** https://www.richmondhill.ca/en/living-here/Accessibility-Services.aspx — LOADED-OK
+- **Contact:** 905-771-8800 · access@richmondhill.ca
+- **Currency evidence:** on the City's current Accessibility Services page
+- **Confidence:** high on facts; LOW on whether it belongs in Layer 1 — this is an amenity, not a program/benefit. Flag for the row-build decision rather than assuming a row.
+- **Modality + provenance:** Corporate AODA section crawl.
+- **New?** NEW (amenity)
+
+### Newmarket accessible aquatic and facility equipment
+- **What it is:** Adaptive equipment kept at Town pools and facilities so people with disabilities can use them.
+- **Who runs it:** Town of Newmarket Recreation and Culture — municipal.
+- **Catchment:** Town of Newmarket facilities — named: Magna Centre, Ray Twinney Complex.
+- **Disability hook:** Published as accommodations for participants with disabilities: "water wheelchairs available at each pool, variable level tables at indoor pool facilities for changing, and portable lifts with slings available at the Magna Centre and Ray Twinney Complex."
+- **Ages:** all
+- **Cost / value:** no separate charge published
+- **How to apply:** inclusion@newmarket.ca / ask at the facility
+- **URLs:** https://www.newmarket.ca/inclusion (short URL surfaced by search) and https://www.newmarket.ca/recreation-parks/programs-camps/inclusion-support-services — the latter LOADED-OK
+- **Contact:** inclusion@newmarket.ca · 905-953-5300 ext. 2821
+- **Currency evidence:** current Inclusion and Support Services page
+- **Confidence:** medium-high on facts; amenity rather than program — flag for row-build decision.
+- **Modality + provenance:** WebSearch + WebFetch.
+- **New?** NEW (amenity — the portable-lift and water-wheelchair detail is the kind of thing a caregiver actually phones to ask about)
+
+### Home Library Service (Vaughan Public Libraries)
+- **What it is:** Free delivery of library material, including Books by Mail, to people who cannot get to a branch on their own.
+- **Who runs it:** Vaughan Public Libraries — municipal library board.
+- **Catchment:** City of Vaughan (VPL service area).
+- **Disability hook:** QUOTED — "If you are physically unable to visit the library independently you may benefit from the Home Library Service." Offered "temporarily or on a permanent basis".
+- **Ages:** not age-limited (so IN SCOPE 0–65; this is not a seniors-only service)
+- **Cost / value:** QUOTED — "free of charge". Includes longer loan periods, flexible hold pickup dates, staff assistance with material selection, Books by Mail.
+- **How to apply:** complete the online declaration form — "A library staff member will contact you to complete the application process."
+- **URLs:** https://www.vaughanpl.info/home_library_service — LOADED-OK; https://www.vaughanpl.info/about/accessibility — surfaced, not separately loaded
+- **Contact:** no direct phone/email published on the service page; VPL main site vaughanpl.info. See PHONE-ONLY.
+- **Currency evidence:** live online declaration form on the service page.
+- **Confidence:** high
+- **Modality + provenance:** WebSearch → WebFetch. Note the library is a separate corporate body from the City — a vaughan.ca-only crawl never reaches it.
+- **New?** NEW
+
+### CELA membership and DAISY reader loan (Vaughan Public Libraries)
+- **What it is:** Access to the Centre for Equitable Library Access alternate-format collection, plus a loanable DAISY digital talking-book player.
+- **Who runs it:** Vaughan Public Libraries (CELA is a national service the library buys into) — municipal library delivering a national service.
+- **Catchment:** VPL members.
+- **Disability hook:** QUOTED — VPL "offers access to over 85,000 items to seniors or anyone who has a visual, physical or learning disability that prevents them from reading conventional print." The DAISY Reader is "provided by the Government of Ontario as a digital talking book player to assist people who are blind or have print-related disabilities."
+- **Ages:** not age-limited
+- **Cost / value:** free with library membership
+- **How to apply:** via VPL
+- **URLs:** http://www.vaughanpl.info/about/accessibility — surfaced by search, NOT independently loaded (http scheme in the search result). Treat as medium until re-loaded.
+- **Contact:** VPL branches
+- **Currency evidence:** collection size stated (85,000+ items)
+- **Confidence:** medium (not loaded at source by me)
+- **Modality + provenance:** WebSearch summary only.
+- **New?** NEW — note "learning disability that prevents them from reading conventional print" is a much wider hook than "blind", and is exactly the eligibility prose a name-based filter would miss.
+
+### Visiting Library Service (Richmond Hill Public Library)
+- **What it is:** Library service delivered to people who are homebound.
+- **Who runs it:** Richmond Hill Public Library — municipal library board.
+- **Catchment:** RHPL service area (City of Richmond Hill).
+- **Disability hook:** QUOTED — "RHPL offers a Visiting Library Service for individuals who are homebound."  (Weaker prose than Vaughan's/Newmarket's — "homebound" without a stated disability test. NO explicit disability eligibility prose on the page.)
+- **Ages:** not published
+- **Cost / value:** not published (library services normally free)
+- **How to apply:** contact VLS directly
+- **URLs:** https://www.rhpl.ca/library-services/accessibility — LOADED-OK
+- **Contact:** 905-773-5533 ext. 9103 · vls@rhpl.ca (from the RHPL accessibility page). NOTE a conflicting number circulates in search results (905-884-9288 ext. 5036) — the page I loaded says 905-773-5533 ext. 9103. Use the page number.
+- **Currency evidence:** RHPL accessibility plans published for 2023–2027.
+- **Confidence:** medium-high
+- **Modality + provenance:** WebSearch → WebFetch.
+- **New?** NEW
+
+### Assistive technology stations and CELA collection (Richmond Hill Public Library)
+- **What it is:** Two assistive-technology workstations at the Central Branch plus a large alternate-format collection for people with print disabilities.
+- **Who runs it:** Richmond Hill Public Library — municipal library board.
+- **Catchment:** RHPL members.
+- **Disability hook:** "The Centre for Equitable Library Access provides the Richmond Hill Public Library with a collection of over 230,000 books, magazines, newspapers and described videos in a choice of formats for people with a print disability." Also: all four buildings physically accessible, automatic doors, accessible-permit parking spots.
+- **Ages:** not limited
+- **Cost / value:** free with membership
+- **How to apply:** in person / via the library
+- **URLs:** https://www.rhpl.ca/library-services/accessibility — LOADED-OK (the loaded page did NOT itself carry the assistive-tech-station and 230,000-item detail; that came from search snippets of https://rhpl.ca/services/accessibility-services, which I did not load). Confidence reduced accordingly.
+- **Contact:** vls@rhpl.ca · 905-773-5533
+- **Currency evidence:** 2023–2027 accessibility plans
+- **Confidence:** medium (two overlapping RHPL accessibility URLs; only one loaded)
+- **Modality + provenance:** WebFetch + WebSearch.
+- **New?** NEW
+
+### Visiting Library Service (Newmarket Public Library)
+- **What it is:** Volunteers select, deliver and collect library material at the homes of Newmarket residents who cannot leave home because of a disability.
+- **Who runs it:** Newmarket Public Library — municipal library board.
+- **Catchment:** QUOTED — "For Newmarket residents unable to leave their homes due to disability".
+- **Disability hook:** QUOTED — "For Newmarket residents unable to leave their homes due to disability, the library's Visiting Library Service is a way to continue accessing our collection." This is the clearest disability eligibility prose of the three library services.
+- **Ages:** not published — not age-limited, so IN SCOPE 0–65
+- **Cost / value:** no cost published (free library service)
+- **How to apply:** complete the "Visiting Library Services Client application"
+- **URLs:** https://www.newmarketpl.ca/en/services/visiting-library-service.aspx — LOADED-OK
+- **Contact:** Newmarket Public Library, 438 Park Ave., Newmarket ON L3Y 1W1 · 905-953-5110 (from the service page)
+- **Currency evidence:** The page carries a live capacity statement — "We are currently at full capacity for volunteers and are not taking applications at this time" — which is a dated operational note showing the page is actively maintained. NB this is the VOLUNTEER stream being full, not the client stream; a volunteer shortage is nonetheless a real risk to client service and worth flagging to a caregiver.
+- **Confidence:** high
+- **Modality + provenance:** WebSearch → WebFetch.
+- **New?** NEW
+
+### Accessible and Age-Friendly Business Resource Page (City of Vaughan Economic Development)
+- **What it is:** A City resource hub helping Vaughan businesses become accessible and age-friendly, with checklists, toolkits and funding pointers.
+- **Who runs it:** City of Vaughan Economic Development / Vaughan Business and Entrepreneurship Centre — municipal.
+- **Catchment:** Vaughan businesses.
+- **Disability hook:** It is an AODA compliance and accessibility resource FOR BUSINESSES, not a benefit to a person with a disability. NO-ELIGIBILITY-PROSE for an individual.
+- **Ages:** n/a
+- **Cost / value:** free downloadable toolkits including an "Age-Friendly Business Checklist"; free 1:1 business advisory consultations.
+- **How to apply:** n/a
+- **URLs:** https://vaughanbusiness.ca/accessibility/ — LOADED-OK
+- **Contact:** Vaughan Business and Entrepreneurship Centre
+- **Currency evidence:** DATED — news items through April 2026; most recent "Vaughan is recognized as an age-friendly Community" (April 17, 2026).
+- **Confidence:** high on existence
+- **Modality + provenance:** WebSearch on the corporate accessibility term (this sits on a separate domain, vaughanbusiness.ca, off the main city site).
+- **New?** NEW but OUT OF SCOPE for Layer 1 rows — recorded so a later sweep does not re-chase it. There is NO accessible-business DIRECTORY here (i.e. no consumer-facing list of accessible venues); it is a business-facing compliance hub.
+
 ---
 
 ## CORRECTIONS
