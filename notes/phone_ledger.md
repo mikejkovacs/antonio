@@ -29,13 +29,13 @@ make them; that is the point of the ledger.
 | halton | prog_burlington_specialized_transit | support-person card issuance: who signs off, what proof | "Does the Handi-Van support-person card need a physician signature, and is there a form?" | *to fill* | 2026-08-12 | open |
 | halton | prog_milton_access_plus | same, for Milton access+ | as above | *to fill* | 2026-08-12 | open |
 | peel | (new) Windrow Removal Assistance Program — Town of Caledon | the entire program: does it exist as an open program, its eligibility, grant/service value, and whether an ODSP recipient under 65 qualifies | "Your Outdoor Maintenance Assistance Program application says it can't be combined with the Windrow Removal Assistance Program. What is the Windrow program, who is eligible, is it open, and what does it provide?" | 311 in Caledon / 905-584-2272 x. 7750 | 2026-08-19 | **closed — answered by source, never asked**: the Peel critic found it on centralwesthealthline.ca (id=220754, upd. 2025-12-02). ALL occupants must be 65+; resident pays $200/yr non-refundable; a 200-residence pilot. NO disability route → OUT-OF-SCOPE. |
-| peel | prog_mississauga_property_tax_rebate *(not yet a row)* | the rebate AMOUNT — Mississauga publishes eligibility and deadline but no dollar figure, and Caledon (\$1,050) and Brampton (\$590) both publish theirs | "What is the dollar amount of the City of Mississauga low-income/disability property tax rebate for the 2026 tax year?" | 311 / 905-615-4311, tax@mississauga.ca | 2026-08-19 | open |
+| peel | prog_mississauga_property_tax_rebate *(not yet a row)* | the rebate AMOUNT — Mississauga publishes eligibility and deadline but no dollar figure, and Caledon (\$1,050) and Brampton (\$590) both publish theirs | "What is the dollar amount of the City of Mississauga low-income/disability property tax rebate for the 2026 tax year?" | 311 / 905-615-4311, tax@mississauga.ca | 2026-08-19 | **partly answered by source** (Peel critic): **$571 for 2025**, indexed from $400 in 2018; the Stormwater Charge Subsidy is automatic with the rebate. The 2026 figure still needs confirming. |
 | peel | prog_mississauga_outdoor_maintenance_subsidy *(not yet a row)* | the maximum subsidy amount per year — the page states the rules, the deadline and the payment date but never the cap | "What is the maximum Outdoor Maintenance Subsidy a person can claim for one year?" | 311 / 905-615-4311, tax@mississauga.ca | 2026-08-19 | open |
 | peel | prog_brampton_accessibility_support_discount *(not yet a row)* | whether the Accessibility Support Discount can be COMBINED with ActiveAssist — neither page says, and they share a mailbox | "Can a resident receive both ActiveAssist and the Accessibility Support Discount on the same membership?" | activeassist@brampton.ca | 2026-08-19 | open |
 | peel | prog_peel_renovates | whether the program is still accepting applications at all — the URL 404s, it is absent from a complete 3,349-URL sitemap and absent from the A–Z index, and the only descriptive material is 2017-dated and hosted off-site | "Is Peel Renovates still accepting applications in 2026, and if so under what name and at what URL?" | 905-793-9200 / 905-791-7800 | 2026-08-19 | open |
 | peel | (new) Region of Peel Adult Day Services | whether a working-age adult with a disability is actually accepted — the public page names disability with no age gate, the council report frames the whole programme around seniors, and neither answers the question | "Do you accept adults under 65 with a disability into Adult Day Services, or is it seniors-only in practice? What is the current wait time for a non-senior?" | Adult Day Services coordinators: 437-224-8759 (Peel Manor) / 437-236-5843 (Tall Pines, Davis) / 437-224-8932 (Sheridan Villa, Malton) | 2026-08-19 | open |
 | peel | (new) Peel Respite Services (CDRCP) | whether the matching database currently has PROVIDERS in it and what the wait is — a live registry with an empty roster looks identical from outside | "How many respite providers are currently registered and available in Peel, and how long does a family typically wait for a match?" | 905-890-9432 / peelrespiteservices@cdrcp.com | 2026-08-19 | open |
-| peel | (new) Oliver House — Peel supportive housing | the published application email `oliverhousecorbett@gmail` has NO top-level domain and cannot receive mail; it is the sole published route in | "What is the correct email address for Oliver House residential home referrals? The Region's transitional housing page prints it without a domain." | 519-927-5285 (fax 519-927-5677) | 2026-08-19 | open |
+| peel | (new) Oliver House — Peel supportive housing | the published application email `oliverhousecorbett@gmail` has NO top-level domain and cannot receive mail; it is the sole published route in | "What is the correct email address for Oliver House residential home referrals?" | 519-927-5285 (fax 519-927-5677) | 2026-08-19 | **closed — answered by source**: `oliverhousecorbett@gmail.com` (mississaugahaltonhealthline id=60280, upd. 2026-02-25). The Region's page simply drops the `.com`. NB the 519 numbers are CORRECT — Oliver House is at 18186 Heart Lake Rd, Caledon, which is in the 519 area code. |
 | peel | (new) Oliver House — Peel supportive housing | the cost — no per-diem, rent or room-and-board fee is published anywhere, unlike every other service manager's equivalent programme | "What does a tenant pay at Oliver House, and is there a subsidy or an ODSP board-and-lodging rate?" | 519-927-5285 | 2026-08-19 | open |
 
 | halton | prog_halton_harp *(not yet a row)* | Is the Halton Accessibility Repair Program accepting applications in 2026-27, and on what terms? | "Is HARP still open? Grant $5,000 + forgivable loan $10,000 — are those still the amounts, and what are the current income and property-value caps?" | 311 / 905-825-6000, ask Housing Services | 2026-08-12 | open |
@@ -294,3 +294,67 @@ the program, and future areas should go straight to the phone rather than spendi
   dental-PROFESSIONALS page, not a family-facing one.
   SOURCE: https://www.york.ca/health/dental/information-dental-and-other-health-professionals-and-educators (2026-08-19)
   STATUS: unresolved for the non-dental items. Do not generalise from other regions' menus.
+
+- **area: york · New Leaf: Living and Learning Together · (905) 478-1418 · contactus@newleaf.ca**
+  QUESTION: **what does New Leaf's fee-for-service community participation support actually cost,
+  what is sold, who is eligible, and can Passport or SSAH funding pay for it?**
+  WHY IT MATTERS: this is the one named open piece the orchestrator handed to finder 06 (§B8), and
+  it sits on the fee-for-service axis the Toronto sweep measured at ZERO coverage — the live failure
+  moment where we tell a family they have Passport money and cannot name anyone to spend it on.
+  METHOD ALREADY TRIED — **SETTLED AS NOT-PUBLISHED, not as absent**: `newleaf.ca/sitemap.xml` →
+  `wp-sitemap-posts-page-1.xml` enumerated **all 14 pages on the site** (privacy, home, about,
+  contact, news-events, get-involved, support-new-leaf, accountability ×3, staff-profiles, 404,
+  AODA, submit-post) — **there is no fee-for-service page in the sitemap at all**, and the
+  fee-for-service content that does render says, verbatim: **"Under Construction — Please contact us
+  if you are interested in fee-for-service community participation support opportunities."**
+  The org itself is asking to be phoned. No rate, no eligibility, no funding statement anywhere.
+  SOURCE: https://newleaf.ca/about/ (LOADED-OK 2026-08-19) · https://newleaf.ca/wp-sitemap-posts-page-1.xml
+  STATUS: open — finder 06.
+
+- **area: york · Reena · 905.889.6484 · info@reena.org**
+  QUESTION: **(a) what are the rates for Reena's fee-for-service day programs (Pathways and
+  Channels), (b) can Passport funding be used to buy them, and (c) what is Reena's street address
+  for each York-Region program location?**
+  WHY IT MATTERS: Reena's own Family Handbook is the first York source found that names a
+  fee-for-service DS route in quotable terms — *"Reena's Residential and Family Supports Department
+  is the first point of entry into our range of fee-for-service day programs, including the Pathways
+  and Channels programs"* — but publishes **no rate and no funding statement**, and **no page on the
+  site publishes a street address**. Six-test #5 (verifiable contact) is therefore incomplete for
+  one of the largest DS agencies operating in York.
+  SOURCE: https://reena.org/wp-content/uploads/2023/10/Family-Handbook_Accessible.pdf (via r.jina.ai,
+  LOADED-OK 2026-08-19) · https://www.reena.org/programs-housing/support-services/
+  STATUS: open — finder 06.
+
+- **area: york · Kinark Child and Family Services · CYMH central intake 1-888-454-6275 · autism 1-800-283-3377**
+  QUESTION: **what is Kinark's York Region office address (or addresses), and is there a fee for any
+  of its York services?**
+  WHY IT MATTERS: Kinark names York Region as its primary catchment — *"Greater Toronto Area,
+  primarily in York Region, Durham Region, and Simcoe County"* — and finder 04 established it as the
+  named York delivery agency for OAP CMEY/ETS, PECE and Child Care Consultation. It is inside two
+  York service structures we already model. **Neither its home page nor its autism page publishes a
+  single street address or any fee information.**
+  SOURCE: https://www.kinark.on.ca/autism/ (LOADED-OK 2026-08-19)
+  STATUS: open — finder 06.
+
+- **area: york · AFRY — Association des francophones de la région de York · (no phone published) ·
+  11685 Rue Yonge, Units A305 & A306, 3rd floor, Richmond Hill ON L4E 0K7**
+  QUESTION: **what is AFRY's phone number and general email**, and does its free French-language
+  mental-health service have an age gate or serve families of a person with a disability?
+  WHY IT MATTERS: AFRY is the only French-language mental-health and navigation door in York Region,
+  and **neither its home page nor its `sante-mentale` page publishes a phone number or an email
+  address** — only a booking button and social handles (@afryyork). A francophone caregiver cannot
+  phone the one francophone service in the region from anything we could publish.
+  METHOD ALREADY TRIED: `afry.ca/` and `afry.ca/sante-mentale/` both LOADED-OK and carry no number;
+  `afry.ca/annuaire/` 404; `afry.ca/sitemap.xml` returned **429 Retry-After 3600**.
+  SOURCE: https://afry.ca/sante-mentale/ (LOADED-OK 2026-08-19, © AFRY 1994–2026)
+  STATUS: open — finder 06.
+
+- **area: york · Youthdale Treatment Centres — York Region (Aurora) · (number not established)**
+  QUESTION: **is Youthdale's York Region (Aurora) site still open, what does it treat, and what ages?**
+  WHY IT MATTERS: recovered from the **archived URL slugs of a dead York service directory**
+  (`findhelp.uphub.ca/Home/View/youthdale-treatment-centre---york-region-auro`, last captured
+  2021-10-27). Children's mental-health treatment, **not in the York inventory and not surfaced by
+  any other York finder** — but the only evidence it ever existed in Aurora is an archive, so it must
+  not be shipped on that alone.
+  SOURCE: Wayback CDX `web.archive.org/cdx/search/cdx?url=uphub.ca&matchType=domain`
+  STATUS: open — finder 06.

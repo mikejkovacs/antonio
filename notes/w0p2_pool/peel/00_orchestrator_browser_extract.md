@@ -393,12 +393,12 @@ AGES: "vulnerable adults"; no ceiling published
 COST: NOT PUBLISHED — no per-diem, rent or room-and-board figure anywhere → phone ledger
 ROUTE: "Email oliverhousecorbett@gmail to request a residential home referral application… send the form back by email or fax: 519-927-5677. If you need help completing the referral form, call 519-927-5285… initial screening → intake appointment → tour → finalize"
 URLS: https://peelregion.ca/housing-social-support/homeless-support/transitional-housing — LOADED-OK (browser, accordions expanded)
-CONTACT: 519-927-5285 · fax 519-927-5677 · the published email is malformed (see rationale)
+CONTACT: **oliverhousecorbett@gmail.com** (the Region's page drops the `.com`) · 519-927-5285 · fax 519-927-5677 · **18186 Heart Lake Rd, Caledon L7K 1Z6** — the 519 numbers are CORRECT, that is the Caledon/Belfountain exchange
 CURRENCY_EVIDENCE: live on the Region's current transitional-housing page; "Housing With Supports" returns 26 results site-wide on the corrected search parameter
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
-RATIONALE: Settles `residential_care_subsidy`, which looked empty only because Peel does not use the vocabulary — `domiciliary` returns two by-laws and `"residential care"` returns ZERO site-wide. Clears our SMI functional-impairment test four ways ("requiring supervision and assistance", "activities of daily living", "24-hour supportive care", "do not qualify for long-term care"). ⚠ TWO DEFECTS ON THE REGION'S OWN PAGE break the only route in: the application email `oliverhousecorbett@gmail` has NO top-level domain and cannot receive mail, and both phones are 519 (Dufferin) not Peel 905/289. DO NOT SHIP THE EMAIL AS PRINTED.
+RATIONALE: Settles `residential_care_subsidy`, which looked empty only because Peel does not use the vocabulary — `domiciliary` returns two by-laws and `"residential care"` returns ZERO site-wide. Clears our SMI functional-impairment test four ways ("requiring supervision and assistance", "activities of daily living", "24-hour supportive care", "do not qualify for long-term care"). ⚠ ONE defect, not two (critic §1.13 corrected my §21): the Region's page truncates the email to `oliverhousecorbett@gmail`, dropping the `.com` — ship the full address. **The 519 phones are CORRECT**; Oliver House is in rural northwest Caledon, which is in the 519 area code, and "fixing" them would have broken a working contact. Operated by **SHIP (Community Homes for Opportunity) "in partnership with Region of Peel"**, rent-geared-to-income, TWO streams: **CHO 47 beds** (apply via SHIP) and **Housing With Supports 7 beds** (apply by email/fax). HWS is the modern domiciliary-hostel instrument, which is what makes the cell PRESENT.
 SOURCE_SECTION: 00_orchestrator_browser.md §21a
 
 ### 26. St. Leonard's Place — transitional residential support, Peel

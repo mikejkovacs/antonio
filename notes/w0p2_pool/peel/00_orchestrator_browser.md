@@ -1778,3 +1778,49 @@ I found that split three times and never drew the inference that it doubles the 
 others came from a finder, a sub-agent two levels down, and the adversarial critic. Recorded plainly
 because the pattern is the finding: **on this run the orchestrator's own browser passes were the most
 frequently corrected source in the pool**, and every correction arrived from a frame I did not have.
+
+---
+
+## 26. ⚑ FIFTH SELF-CORRECTION — the 519 phone numbers were RIGHT, and "fixing" them would have broken a correct row
+
+§21 flagged **two defects** on the Region's transitional-housing page. **There is one.** The critic
+(§1.13) checked the claim against sources I never opened and the phone half is wrong.
+
+**What I said:** *"Both phone numbers are 519 area codes (Dufferin/Orangeville), not Peel's 905/289…
+a Peel family will read it as a wrong number."*
+
+**What is true:** **Oliver House is at 18186 Heart Lake Rd, Caledon L7K 1Z6** — rural northwest
+Caledon, **which is in the 519 area code**; 519-927 is the Caledon/Belfountain exchange. The numbers
+belong to Oliver House and they are correct. Sources: `mississaugahaltonhealthline.ca` record
+id=60280, **Last Updated 2026-02-25**, corroborated on `centralwesthealthline.ca` and
+`peel.cioc.ca/record/CAL1229` — whose **`CAL` prefix independently says Caledon**.
+
+**⚠ This is the corrections-of-corrections case the brief warns about, and it had teeth.** Had the
+build session acted on my flag, it would have "corrected" a working phone number for a residence with
+**7 beds** into something wrong, on the strength of an area-code assumption. **I inferred a defect
+from a pattern instead of checking the address** — the same shape of error as §25's four same-host
+legs, and the same fix: check off-host before asserting.
+
+**The email defect is real but smaller than described:** it is a **truncation**, not a malformed
+address. The working address is **`oliverhousecorbett@gmail.com`**; the Region's page drops the
+`.com`. So the row should carry the full address and note that the Region's page prints it short —
+not "do not ship the email", which was over-cautious.
+
+**And the critic strengthened the cell settlement beyond what I had.** Oliver House is **two streams
+with two routes**, operated by **SHIP** (Community Homes for Opportunity) *"in partnership with Region
+of Peel"*: **CHO — 47 beds**, applied for through SHIP's own site; and **Housing With Supports —
+7 beds**, applied for by email/fax to the addresses above. It is **rent-geared-to-income**, and its
+eligibility reads *"Men and women with mental health disorders who require a supportive housing
+environment."* **Housing With Supports is the modern domiciliary-hostel instrument**, which is what
+makes `residential_care_subsidy` PRESENT rather than absent — a cleaner basis than the one I gave.
+
+**Five self-corrections now stand — §9, §17, §20, §25, §26 — and I caught one of the five.** Two came
+from finders, one from a sub-agent two levels down, two from the critic. **Every single one arrived
+from a frame I did not have**, and three of the five were cases where I inferred from a pattern
+(stacking, "unfindable", an area code) rather than checking a source. That is the durable finding
+about this run and it belongs in the runbook, not just in this file.
+
+**Also corrected by the critic, and worth carrying:** the **Mississauga property-tax rebate amount is
+recoverable — $571 for 2025**, indexed from $400 in 2018, and the **Stormwater Charge Subsidy is
+automatic with the rebate** (which settles the §6b lead I handed to finder 01). Two of my phone-ledger
+lines are therefore answerable from sources rather than by phone.
