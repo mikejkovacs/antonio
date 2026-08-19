@@ -34,6 +34,7 @@ MODALITY = {
     "06_snowball_extract.md": "06 snowball",
     "07_gapfill_extract.md": "07 gapfill",
     "08_critic_extract.md": "08 critic",
+    "09_axes_extract.md": "09 axes",
 }
 
 FIELD_RE = re.compile(r"^([A-Z_]+):\s*(.*)$")
