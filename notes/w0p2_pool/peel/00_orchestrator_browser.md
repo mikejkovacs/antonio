@@ -1406,3 +1406,48 @@ given Toronto's answer.
 
 ⚠ **One thing this does NOT establish:** whether the matching database has providers in it *now*, and
 what the wait is. A live registry with an empty roster looks identical from outside. → phone ledger.
+
+---
+
+## 20. ⚑ THIRD SELF-CORRECTION — I propagated a stale address, and the better explanation is not mine
+
+§15 recorded that **75 Watline Ave, Unit 103** hosts both Peel Respite Services (CDRCP) and **The
+Indigenous Network**, noted finder 04's "possible directory conflation" flag, and concluded: *"it is a
+multi-tenant office building… confirm rather than 'fix'."*
+
+**That conclusion is wrong, and I am the one who introduced the error.** Early in the run I passed
+The Indigenous Network's address to two finders as 75 Watline Ave Unit #103, taken from a web-search
+result summary. **Finder 06's sub-agent A caught it and diagnosed it properly:**
+
+> the finder brief's address for The Indigenous Network — 75 Watline Ave #103 — is **STALE; that
+> address belongs to CDRCP** and appears in the **footer of every record in the Peel directory**,
+> which is the likely source of the mix-up. Current: **208 Britannia Rd E Unit 1, L4Z 1S6**.
+
+That is a better explanation than mine on every count. It is not a coincidence of tenancy — it is a
+**scraping artefact**: CDRCP operates the directory, its own address sits in every record's footer,
+and anything summarising a record page can attach the directory operator's address to the
+organisation described. Confirmed on my own evidence without my noticing: `infopeel.ca`'s footer
+(§19) reads **"contact@infopeel.ca · 75 Watline Avenue, Unit #103 Mississauga, ON L4Z 3E5"** — the
+directory's address, on every page of the directory.
+
+**Corrections that follow:**
+- **The Indigenous Network's address is 208 Britannia Rd E, Unit 1, Mississauga L4Z 1S6.** Anything in
+  this pool carrying 75 Watline for it — including the message I sent finder 06 — is wrong.
+- §15's "confirm rather than fix" note is **withdrawn**. Finder 04's C5 conflation flag was right, and
+  the mechanism is now known.
+- **Generalise it: on ANY CIOC instance, an address that matches the directory operator's own is
+  suspect until confirmed against the organisation's own site.** This will recur across the whole
+  wave, because the same operator pattern holds for `snipeel.ca`, `peelfamilyconnect.cioc.ca`,
+  `peelchildcare.cioc.ca` and `peel-francais.cioc.ca` — all CDRCP/CIPP.
+
+**Also corrected by the same sub-agent, and it affects the method not just a fact:** the shared brief
+(and the runbook) give the CIOC taxonomy-listing pattern as **`tresults.asp?TC=<code>`**. For the Peel
+instances that is **wrong**; they use **`bresults.asp?SubjID=`** and **`bresults.asp?GHType=AG&GHID=`**.
+My own enumeration used `bresults.asp?…&GHID=` and is unaffected, but a finder following the runbook
+literally would have got nothing and had no way to tell that from an empty directory.
+
+**Three self-corrections now stand in this file — §9, §17 and §20 — and only one of them was mine to
+catch.** §9 I found myself; §17 came from finder 05; §20 from a sub-agent two levels down. That is the
+argument for the declaration rule and for the critic phase, made from inside the run rather than
+asserted: **the orchestrator's browser position is not privileged, and on this run it was the most
+frequently corrected single source in the pool.**

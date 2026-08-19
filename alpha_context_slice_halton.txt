@@ -1470,7 +1470,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (37 rows)
+# local_resources (36 rows)
 
 --- loc_oh_athome_hnhb (Ontario Health atHome (Hamilton Niagara Haldimand Brant))
   resource_id: loc_oh_athome_hnhb
@@ -1486,23 +1486,6 @@ LOCAL RESOURCES
   overview_url: https://ontariohealthathome.ca/
   contact_url: https://ontariohealthathome.ca/
   last_verified_date: 2026-06-02
-  confidence: high
-
---- loc_karis (Karis Disability Services)
-  resource_id: loc_karis
-  name: Karis Disability Services
-  short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
-  resource_type: service_provider
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
-  address: 2972 Islington Ave, Unit 2-5, Toronto, ON
-  phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
   confidence: high
 
 --- loc_woodview (Woodview Mental Health and Autism Services)
@@ -1874,7 +1857,7 @@ LOCAL RESOURCES
   phone: 416-993-7008
   overview_url: https://www.bobrumball.org/contact-us/
   contact_url: https://www.bobrumball.org/contact-us/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-17
   confidence: medium
 
 --- loc_acclaim_health (Acclaim Health)

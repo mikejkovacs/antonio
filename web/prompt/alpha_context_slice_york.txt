@@ -715,24 +715,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (15 rows)
-
---- loc_karis (Karis Disability Services)
-  resource_id: loc_karis
-  name: Karis Disability Services
-  short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
-  resource_type: service_provider
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
-  address: 2972 Islington Ave, Unit 2-5, Toronto, ON
-  phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
-  confidence: high
+# local_resources (10 rows)
 
 --- loc_kerrys_place (Kerry's Place Autism Services)
   resource_id: loc_kerrys_place
@@ -909,77 +892,4 @@ LOCAL RESOURCES
   overview_url: https://ysanetwork.ca/
   contact_url: https://ysanetwork.ca/
   last_verified_date: 2026-06-15
-  confidence: high
-
---- loc_cilt (Centre for Independent Living in Toronto (CILT))
-  resource_id: loc_cilt
-  name: Centre for Independent Living in Toronto (CILT)
-  short_name: CILT
-  plain_language_summary: CILT is where you apply for attendant care in Toronto and York Region. Its Attendant Service Application Centre (ASAC) is the single front door — one application covers every attendant-service agency in both regions, so you do not apply to each agency separately, and CILT keeps the shared waiting list. CILT also runs Direct Funding, the Ontario program that pays you to hire your own attendants. […]
-  resource_type: program_administrator
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
-  administers_programs: prog_direct_funding
-  address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
-  phone: 416-599-2458
-  overview_url: https://www.dfontario.ca/
-  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166582
-  contact_url: https://www.dfontario.ca/
-  last_verified_date: 2026-08-19
-  confidence: high
-
---- loc_jvs_toronto (JVS Toronto)
-  resource_id: loc_jvs_toronto
-  name: JVS Toronto
-  short_name: JVS Toronto
-  plain_language_summary: JVS Toronto helps people with disabilities find and keep work. Most of its disability employment services are free and government-funded, including streams for people on ODSP and a six-month project with a paid work placement for adults 18 to 30 on the autism spectrum. […]
-  resource_type: service_provider
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
-  address: Al Green Resource Centre, Toronto, ON
-  phone: 416-787-1151
-  overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
-  intake_url: https://www.jvstoronto.org/riseability/
-  contact_url: https://www.jvstoronto.org/
-  last_verified_date: 2026-08-19
-  confidence: high
-
---- loc_aptus (Aptus Treatment Centre)
-  resource_id: loc_aptus
-  name: Aptus Treatment Centre
-  short_name: Aptus
-  plain_language_summary: Aptus supports children and adults with developmental disabilities and complex needs, including dual diagnosis, across Toronto and York Region — supported living homes, day programs and clinical services. Important right now: Aptus is in a legal strike, and as of its last update the school programs and the adult day program at Samor Road are closed. Supported living is still running. […]
-  resource_type: service_provider
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region
-  address: 40 Samor Rd, Toronto, ON M6A 1J6
-  phone: 416-633-5775
-  overview_url: https://aptustc.com/
-  intake_url: https://aptustc.com/contact-us
-  contact_url: https://aptustc.com/contact-us
-  last_verified_date: 2026-08-19
-  confidence: high
-
---- loc_meta_centre (Meta Centre)
-  resource_id: loc_meta_centre
-  name: Meta Centre
-  short_name: Meta Centre
-  plain_language_summary: Meta Centre has supported people with developmental disabilities, dual diagnoses and multiple disabilities across the GTA for forty years. Its respite runs in Toronto as well as Vaughan — Saturdays at 401 Champagne Drive, a Tuesday and Thursday evening social club, one Sunday a month, and holiday, March break and summer camps. […]
-  resource_type: service_provider
-  jurisdiction: local_on
-  geography_type: custom
-  serves_municipalities: Toronto|Vaughan
-  service_system_region: GTA — Toronto, Vaughan, Scarborough
-  address: 401 Champagne Drive, Toronto, ON M3J 2C6
-  phone: 416-736-0199
-  overview_url: https://metacentre.ca/
-  intake_url: https://metacentre.ca/programs/respite-services/
-  contact_url: https://metacentre.ca/contact/
-  last_verified_date: 2026-08-19
   confidence: high
