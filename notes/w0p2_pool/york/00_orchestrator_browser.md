@@ -514,3 +514,128 @@ the two the cell is being filled with. Do not close the cell on this document al
 
 **Local copy retained** at the session scratchpad as `york_ow_dental.pdf` (not committed — it is a
 478 KB third-party PDF; the URL plus this extract is the durable record).
+
+---
+
+## B11. The two priority municipal cells, settled in a browser — WHITCHURCH-STOUFFVILLE and GEORGINA
+
+The inventory carries a recreation fee-assistance program for six of York's nine municipalities.
+**Markham, Whitchurch-Stouffville and Georgina had none.** Markham was settled by finder 01
+(present-but-unpublished, criteria by phone only). The orchestrator took the other two in a browser
+because finder 01 was killed by an API limit before reaching them, and because a fetch-only "not
+found" is not a verified absence.
+
+### WHITCHURCH-STOUFFVILLE — `recreation_fee_subsidy` is a VERIFIED ABSENCE
+
+- **Method named:** driven in a real browser. `townofws.ca` is a JS site whose `main` element renders
+  a waste-collection promo — a text extractor pointed at `main` returns *"Waste Collection — Check
+  your waste collection calendar here"* and nothing else. The page body had to be read off
+  `document.body.textContent`. ⚠ **A fetch-only agent reading this page would have reported it empty.**
+  The old `.aspx` URL pattern 404s; the live path has no extension.
+- **URL:** `https://www.townofws.ca/town-hall/accessibility/financial-assistance/` — **LOADED-OK**.
+  (Note the path: the Town files recreation financial assistance under **`/town-hall/accessibility/`**,
+  not under recreation. This is the v1.13 "start at the municipality's own accessibility index" rule
+  paying off literally.)
+- **The Town's complete published offer, quoted:**
+  > *"The Town of Stouffville believes that everyone should be able to participate in recreation
+  > programs, which helps develop important skills, self-esteem and confidence. View available funding
+  > options and learn how to apply."*
+  followed by exactly two options, **both external to the Town**:
+  > *"**York Region Recreation Subsidies** — York Region offers a variety of recreation subsidies for
+  > recreation programs, day camps and overnight camps for families that qualify."*
+  > *"**Canadian Tire Jumpstart** Resources — Explore the programs, resources and subsidies available
+  > through Canadian Tire Jumpstart to help kids play…"*
+- **Disposition: VERIFIED ABSENCE.** Whitchurch-Stouffville runs **no municipal recreation
+  fee-assistance program of its own**; it routes to York Region PLAY (which we already carry as
+  `prog_york_play`) and to Jumpstart. The absence is stated by the responsible body's own page, read
+  in a browser. **This is a useful negative fact**: "your town has a rec subsidy" is wrong here, and
+  the correct answer is the regional one.
+- **Contact:** `customer.service@townofws.ca` · **(905) 640-1900** · 111 Sandiford Drive, Stouffville,
+  ON L4A 0Z8. Recreation: `leisure.services@townofws.ca` · 905-642-PLAY (7529). **Inclusion:
+  `inclusion@townofws.ca`.** Site footer "© 2024 Town of Whitchurch-Stouffville".
+
+**What the same accessibility index DID produce — two new candidates for `adapted_inclusive_recreation`:**
+
+**Play Buddies — Adapted Aquatics (Town of Whitchurch-Stouffville)**
+- URL `https://www.townofws.ca/town-hall/accessibility/special-needs-adapted-recreation/` — LOADED-OK.
+- Quoted: *"Our **Play Buddies** program offers **one on one support in swim classes for those who
+  qualify**. Volunteers help individuals build their swimming and water safety skills while working on
+  personal bests and socializing with other classmates."* Framing: *"The Town of Stouffville is
+  committed to offering inclusive recreation programs that everyone can participate in. Explore the
+  adapted recreation programs available with special accommodations and assistive devices."*
+- ⚠ **NO-ELIGIBILITY-PROSE on the "for those who qualify" gate** — the qualifying criteria are not
+  published. Contact `inclusion@townofws.ca`. → NEEDS-VERIFICATION / phone.
+
+**Assistive devices at Town facilities (Town of Whitchurch-Stouffville)** — an unusual municipal
+offering and a genuinely useful, concrete answer:
+- URL `https://www.townofws.ca/town-hall/accessibility/assistive-devices/` — LOADED-OK.
+- Quoted: *"We also have several assistive devices available at our facilities to help remove barriers
+  for people with disabilities… please contact each facility directly: **Leisure Centre** – for access
+  to **aqua wheelchairs and Hoyer lifts**; **Library** – for access to accessible computer stations with
+  scanners, zoom text and voice assistive technology. We also offer large print books, audiobooks and
+  e-books; **Museum** – for magnification sheets; **Town offices** – vote tabulators and assistive
+  hearing devices during elections or for interpretive service, large format print items and other
+  alternative formats."*
+- Service animals, quoted: *"Guide dogs and other service animals are welcome in all Town facilities
+  except where excluded by law. In places where service animals aren't allowed by law, we will take
+  other measures to make sure everyone can still access our programs and services."*
+- A **Hoyer lift and an aqua wheelchair at the municipal pool** is exactly the kind of fact that
+  decides whether a family can use a public facility at all. Disposition: SHIP (depth or a small row).
+
+### GEORGINA — `recreation_fee_subsidy` is a VERIFIED ABSENCE, and `adapted_inclusive_recreation` is RICH
+
+- **Method named:** driven in a real browser across three of the Town's own pages.
+- **The absence, on three legs:**
+  1. The Town's **Camps** page states the funding position in the Town's own words:
+     *"**Financial assistance and subsidy funding through third-party providers** may be available for
+     qualifying families. To learn more about funding sources and eligibility, visit georgina.ca/inclusion."*
+     — *third-party*, not municipal.
+  2. `https://www.georgina.ca/inclusion` — **LOADED-OK**, read in full: it carries the whole inclusion
+     offer and **contains no municipal fee subsidy at all** (and, incidentally, no funding section — the
+     Camps page's pointer to it for "funding sources" is a broken internal reference).
+  3. `https://www.georgina.ca/things-do/recreation/recreation-general-information` — **LOADED-OK**; a
+     regex over the rendered text for *financial / subsid / assistance / Jumpstart* returns **no match**.
+- **Disposition: VERIFIED ABSENCE** for a Georgina-run fee subsidy; the route is York Region PLAY plus
+  Jumpstart. Same shape as Whitchurch-Stouffville — **two of York's nine municipalities have no rec
+  subsidy of their own, and both are among the least affluent. Worth carrying as a fact, not a silence.**
+
+**Georgina's inclusion offer — several NEW candidates, none in the inventory.**
+URL `https://www.georgina.ca/inclusion` — LOADED-OK. Contact throughout: **`inclusion@georgina.ca`**,
+905-476-4301 / 705-437-2210, 26557 Civic Centre Rd, Keswick, ON L4P 3G1.
+
+- **Partnership fact worth carrying:** *"In partnership with the **York Support Services Network** and
+  **Children's Treatment Network**, the Town strives to make all of its programs as inclusive as
+  possible to better serve children, youth, adults and seniors with special needs."* — both are bodies
+  we already carry (`loc_yssn_passport`, `loc_ctn_simcoe_york`); this is a municipal-level FK worth noting.
+- **B.A.S.E. Camp** (Belonging, Accessibility, Support, Engagement) — *"a specialized summer camp
+  program for children with special needs and disabilities, made possible through funding support from
+  Canadian Tire Jumpstart Charities… Each participant is paired with dedicated one-on-one inclusion
+  staff."* **Ages 6–13. $125 per two-day session, $250 for the four-day.** ⏰ **Application window is
+  brutally short and it is a hard trap: *"Applications will be accepted from Wednesday, May 27 at 8:30
+  a.m. to Sunday, May 31 at 11:59 p.m."*** — five days. Apply by emailing `inclusion@georgina.ca` with
+  a completed Inclusion Support Intake Application Form plus an IEP or safety plan.
+  ⚠ **Named exclusions, quoted:** *"staff are unable to assist with toileting, medication administration
+  or feeding."* That is the eligibility-prose-not-the-title rule in action — a "specialized camp for
+  children with disabilities" that cannot serve a child needing personal care.
+  *"Submitting an application does not guarantee placement"*; placement depends on staff availability,
+  program capacity and each child's support needs.
+- **Inclusion Support for Day Camps** — *"families may provide their own independent worker or request
+  a Georgina Camp Inclusion Counsellor. All attempts will be made to accommodate requests… however…
+  support cannot be guaranteed; we ask that you submit your request no later than **May 1**."*
+  Requires an inclusion and integration package plus an IEP and Safety Plan, and a pre-camp meeting.
+- **General inclusion support, quoted:** *"If an individual requires support to participate in
+  recreation activities, **a caregiver or volunteer is admitted to the program at no charge.**"*
+- **Adaptics** — *"a sensory drop-in program for school-aged children (4 - 14yrs) - no music and minimal
+  noise levels. Adapted equipment will be available… **Participants must come accompanied by their own
+  support worker (one support worker per participant.)** … capped at 10 participants."*
+- **Accessibility swim** — *"All pools. For individuals with accessibility needs."*
+- **The Lifesaving Swim – Integrated Adapted** and **– Sensory Adapted**, both *"(with 1:1 support)"*,
+  *"Swim-for-life for swimmers with disabilities"*, ages 3+. **An "Adapted Membership" is required —
+  contact the pool at 905-722-1429 for an application.** (A separate membership gate that appears
+  nowhere else; a caregiver would not guess it.)
+- **Drum Circle** — *"All ages and abilities are welcome."* (Weak hook; likely OUT as a row.)
+- Accessible facilities include *"the beach wheelchair and swings and playgrounds"*; the Town has a
+  **Georgina Accessibility Advisory Committee**.
+- ⚠ **Georgina contains the Chippewas of Georgina Island First Nation** (see §B9). **Nothing on the
+  Town's inclusion pages mentions island residents or the ferry constraint** — so the Town's programs
+  are, in practice, mainland programs. Recorded as an observed gap, not asserted as a Town policy.

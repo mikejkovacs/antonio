@@ -392,3 +392,86 @@ still names the dissolved LHIN.** Handing that to finder 04, which owns the cell
 - **Currency evidence:** live calculator + live portal, a published current income-limit table and fee table, current
   numbered form set (CCS 6/15B/17/18/21/24).
 - **Confidence:** HIGH. **New?** YES — no York child-care-subsidy row exists.
+
+---
+
+## York Region COMMUNITY PARTNERSHIPS AND SUPPORT SERVICES — three social-work programs in community housing
+Found by sweeping `/health/seniors-services/` — **a path a disability-shaped crawl skips entirely**, and two of the
+three programs have NO age gate. Exactly the Hamilton-pilot silo pattern.
+
+- **Parent page:** `https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents` — **LOADED-OK**
+- **The authoritative eligibility table is in the INTAKE FORM PDF, not on the web page:**
+  `https://www.york.ca/media/101391/download?attachment` → HTTP 200, `filename=CISS-Form_0.pdf`,
+  `last-modified: Wed, 27 Sep 2023`, 6 pages, form number **23-2056**, extracted with `pypdf`.
+- **Single intake for all three, quoted:** *"Once completed, please email this form to **CISS.Intake@york.ca** or fax it
+  to **905-830-5023**. Please contact the Intake Representative at **1-877-464-9675 ext. 73433**."*
+- **Referral sources accepted, quoted:** *"Self · Family Member · **Caregiver** · Housing York Inc. · Housing Access Unit ·
+  Rent Supplement Program · Agency/Other"* — **a caregiver can refer directly.** That is worth carrying on its own.
+
+### 1. Housing Support Services (HSS) — Social Worker for Housing York Inc. residents — **NO AGE GATE**
+- **Eligibility, quoted verbatim from the intake form:** *"Households must: **Reside in a Housing York Inc. building**;
+  Consent to service and participate in service plans."* — **no age limit, no income test.**
+- **Disability hook, quoted:** *"Provides households with Social Worker supports that offer psycho-social assessments,
+  case management, supportive counselling, referrals, and advocacy when managing situations, such as: **Mental health
+  concerns**; Complex family dynamics; Tenant conflict; System navigation; Eviction prevention; **Hoarding, clutter,
+  housekeeping**."* The brochure adds: *"Advocating for client needs, including for **physical and mental health
+  supports**"* and *"Managing hoarding and clutter"*, *"Preventing eviction"*.
+- ⚠ **Scope boundary the Region states itself, quoted:** *"**People with severe primary mental health diagnosis may be
+  better served by a mental health case manager or healthcare provider.**"* — i.e. serious mental illness routes to YSSN
+  Streamlined Access instead. Carry the boundary, it stops a wrong referral.
+- **Crisis boundary, quoted:** *"Anyone experiencing a mental health crisis should call 1-855-310-COPE (2673)."*
+- **Brochure:** `https://www.york.ca/media/121771/download?attachment` → HTTP 200,
+  `filename=CHS-HS-BRO-Social-Work-Program-for-Housing-York-Inc-Residents.pdf`, **last-modified 2025-03-03**, doc code 24-HS4-243.
+- **Confidence:** HIGH. **New?** YES.
+
+### 2. Community Housing Family Support Worker (FSW) — **NO AGE GATE, and an unusual EXCLUSION**
+- **Eligibility, quoted verbatim from the intake form:** *"Households must: Live in York Region; **Not receive Ontario
+  Works**; Have financial or program navigation concerns; Consent to service."*
+- ⚠ **The web page and the form DISAGREE on catchment.** Web page: *"individuals and families who live in **community
+  housing** across York Region."* Intake form: *"**Live in York Region**"* with no housing condition. **Flag for
+  verification by phone — the difference decides whether a private-market York family with a disabled member can use it.**
+- **Disability hook:** **NO EXPLICIT DISABILITY PROSE** → flagged NO-ELIGIBILITY-PROSE. The hook is functional, not
+  stated: it is benefits navigation, quoted — *"Applying for tax credits, filing taxes and applying for income supports,
+  such as Canada Pension Plan (CPP), Old Age Security (OAS) and Guaranteed Income Supplement (GIS)"*, *"income benefits
+  system navigation"*, *"Keeping individuals and families in their homes and eviction prevention"*, *"Advocating to lower
+  household expenses, such as phone, cable or utilities"*. **Note the listed income supports are CPP/OAS/GIS — ODSP and
+  the DTC are NOT named**, which is itself a gap worth knowing about a benefits-navigation service.
+- **Brochure:** `https://www.york.ca/media/121776/download?attachment` → HTTP 200,
+  `filename=CHS-HS-BRO-Family-Support-Worker.pdf`, **last-modified 2024-10-18**.
+- **Confidence:** MEDIUM (real and current, but the catchment contradiction is unresolved and there is no disability prose).
+- **New?** YES.
+
+### 3. Client Intervention and Support Services (CISS) — 60+, so only the 60–65 sliver is in our frame
+- **Eligibility, quoted verbatim from the intake form:** *"Households must: Live in York Region; **Not live in long-term
+  care**; **Be 60 years of age or over**; Consent to service."*
+- **Purpose, quoted:** *"can help older adults **delay or avoid placement in long-term care** by providing in-home
+  assessments, case management, counselling, referrals, psychoeducation, and support advocating for a client's needs."*
+- **Its functional assessment is a disability assessment in all but name** (form §6): ADLs *"Bathing / Dressing / Eating /
+  Toileting / Foot Care / Mobility … If yes, list the aids used"*; IADLs incl. *"Managing Money/Finances"*,
+  *"Medication Management"*; conditions incl. *"Memory Problems · Parkinson's · Stroke · Mental Health"*; and
+  *"8. Does the client have any of the following impairments?: Visual · Hearing · Speech"*; plus a psychiatrist field.
+- **Brochure:** `https://www.york.ca/media/104416/download?attachment` → HTTP 200, `filename=CISS-Brochure-DIGITAL_0.pdf`,
+  **last-modified 2025-01-08**. Areas of assistance include *"Support for family members/caregivers"*.
+- **Disposition:** partially in scope (60–65 only). SHIP with the age gate carried explicitly, or record as a boundary.
+
+---
+
+### LOFT Crosslinks Street Outreach Van — York Region
+- **What it is:** a mobile mental-health / harm-reduction / housing outreach van covering York Region, 7 days a week.
+- **Who runs it, quoted:** *"York Region Public Health is a partnering agency working with the **Loft Crosslinks Street
+  Outreach Van** that provides various mobile and harm reduction services to eligible clients at no charge."*
+  Tier: charity (LOFT Community Services) in partnership with the Region.
+- **Catchment, quoted:** *"for people who are street involved, homeless and at risk of being homeless at **various
+  locations throughout York Region**."*
+- **Disability hook, quoted:** services include *"**Mental health and addiction resources**"* and *"**Crisis support,
+  intervention and prevention**"*; staffing includes *"**mental health workers** … **peer support workers**, housing
+  outreach workers"*.
+- **Cost, quoted:** *"Services and supplies are provided at no cost to eligible clients."*
+- **Hours, quoted:** *"Seven days a week from 2 p.m. to 9 p.m. excluding STAT holidays."*
+- **How to reach it, quoted:** *"To schedule a meeting place and time with the Street Outreach Van, call **1-866-553-4053**
+  or **text 416-274-4972**."* — a text-first outreach service; that matters for someone who will not phone.
+- **URL:** `https://www.york.ca/support/street-outreach` — **LOADED-OK**.
+- **Confidence:** HIGH.
+- **Disposition:** SHIP as a York service + **DEPTH on `loc_loft_community_services`** — the row currently has no York
+  street-outreach arm and no York-facing phone/text.
+- **New?** YES.
