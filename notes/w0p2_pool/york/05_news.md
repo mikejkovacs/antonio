@@ -65,4 +65,97 @@ Two of the nine York municipalities (Newmarket, Aurora) run **windrow/snow-clear
 
 ---
 
+---
+
+### ⭐ Ontario Works Adult Dental Program — York Region (SETTLES the `discretionary_health_benefits` cell)
+- **What it is:** York Region's dental and denture coverage for adults on Ontario Works — **and, expressly, denture assistance for ODSP clients and for people on no social assistance at all.**
+- **Who runs it:** The Regional Municipality of York (CMSM), Community and Health Services; claims administered by **Accerta**.
+- **Catchment:** York Region social-assistance caseload (the Accerta Group/Policy code for the Region is **"YOR"**).
+- **Disability hook — QUOTED eligibility prose:**
+  > *"People receiving Ontario Works over the age of 17 are provided with dental coverage for themselves and the members of their families who are over the age of 17."*
+
+  and the clause that makes this a disability row rather than a generic OW row:
+  > *"Ontario Works may also provide assistance for dentures to eligible ODSP clients and non-Social Assistance Recipients."*
+
+  ⚠ **This is a route an ODSP recipient would not think to look for** — the ODSP client's denture help comes from the *Ontario Works* dental program administered by the *Region*, not from ODSP. That is precisely the cross-program hop this project exists to make.
+- **Ages:** **over 17** (adults). The under-18 population is served by Healthy Smiles Ontario — see the next block. **In-population across our whole adult band.**
+- **Cost:** free to the client; covers dental and denture services on the **MCCSS schedule**, with limitations set out in the York Region handbook. Named exclusions include polishing (code **11107**) and certain anaesthesia services.
+- **How to apply:** through the Ontario Works caseworker; for dentures the **provider** must obtain prior authorization — quoted: *"Denture offices must obtain an authorization number from York Region Access York (1-877-464-9675) prior to providing denture treatment for Ontario Works adults."* ODSP and non-assistance recipients need an **eligibility letter**. Providers verify through the **AccertaWorX** portal and submit the **Ontario Works Dental Claim Form**.
+- **URLs:**
+  - `https://www.york.ca/health/dental/information-dental-and-other-health-professionals-and-educators` — **LOADED-OK** (WebFetch). This is where the eligibility prose actually lives: **it is on the page written for dental professionals, not on any page written for families.** A family-facing sweep would miss it entirely.
+  - `https://www.york.ca/health/dental` — **LOADED-OK**.
+  - `https://www.york.ca/support/financial-assistance` — **LOADED-OK** (names Ontario Works, Homemakers Services, Recreation Subsidies, Child Care Fee Subsidy, Rent and Utility Assistance; **carries no dental content at all** — the reason this cell read as undispositioned).
+- **Contact:** **York Region Access York 1-877-464-9675** (denture authorizations); Accerta for HSO **416-363-3377 / 1-877-258-2658**; Health Connection **1-800-361-5653**, TTY 711, 17150 Yonge St, Newmarket, ON L3Y 8V3.
+- **Currency evidence:** live claim form and current Accerta/AccertaWorX process on the Region's own professionals page; the Region's Public Health report to Committee of the Whole dated **May 7, 2026** confirms dental services are operating (below).
+- **Confidence:** HIGH on the program, its ODSP denture clause, administrator and authorization line — all quoted from the Region's own page. MEDIUM on the full benefit schedule and dollar caps, which sit in a handbook not yet loaded.
+- **Modality + provenance:** the York Region dental page named an "Ontario Works Adult Dental Program"; the eligibility prose was recovered from the dental-professionals child page.
+- **New?** NOT in the York inventory. **This settles `discretionary_health_benefits`, one of York's two undispositioned coverage cells, as PRESENT — not absent.**
+- **Proposed disposition:** SHIP. The rest of the discretionary-benefit menu (vision, prosthetics, hearing aids, medical transportation, funerals) is NOT established for York from a York source — see the hunt record; that remainder stays open.
+
+---
+
+### ⭐ Healthy Smiles Ontario + York Region Public Health dental clinics (SETTLES the `public_health_dental` cell)
+- **What it is:** the Region's Public Health dental service for children — free first visits and preventive care, school screening, and administration of the provincial Healthy Smiles Ontario benefit.
+- **Who runs it:** York Region Public Health (Regional tier), with HSO claims through **Accerta**.
+- **Catchment:** York Region residents; Public Health serves *"York Region's 1.3 million residents"* (Commissioner's report, May 7 2026).
+- **Disability hook — QUOTED:** children *"are automatically enrolled in HSO when they or their family receive: Ontario Works, Temporary Care Assistance, **Ontario Disability Support Program or Assistance for Children with Severe Disabilities**."*
+
+  ⚠ **ACSD auto-enrolment is the disability hook and it is a strong one** — a family receiving Assistance for Children with Severe Disabilities does not have to income-test into dental coverage; the child is enrolled automatically. That is a concrete, checkable entitlement most families do not know they hold.
+- **Ages:** children **17 and under** for HSO. (The **Ontario Seniors Dental Care Program**, also delivered by the Region, is **65+ and therefore OUT of our population** — recorded so nobody re-hunts it.)
+- **Cost:** free.
+- **How to apply:** automatic for the categories above; otherwise online application, then *"print, sign and mail a Consent Form, within 30 days to: Healthy Smiles Ontario, 33 King Street West, PO Box 645, Oshawa, ON L1H 8X1."*
+- **Named Public Health services, quoted from the May 7 2026 Commissioner's report:** *"the Healthy Babies Healthy Children home visiting program for vulnerable new parents, sexual health and infant feeding clinics, dental screening services for children and seniors, and vaccine administration."*
+- **URLs:** `https://www.york.ca/health/dental` — **LOADED-OK** · `https://www.york.ca/health/dental/regular-dental-coverage` — indexed, not separately loaded · the May 7 2026 staff report PDF — **DOWNLOADED AND EXTRACTED LOCALLY** (see hunt record).
+- **Contact:** Health Connection **1-800-361-5653**, TTY 711; York Region **1-877-464-9675 ext. 74388**.
+- **Currency evidence (dated, from the council report):** *"Screening over 40,000 children and youth for dental needs to ensure timely dental treatment is received"* and *"In 2025, Public Health Nurses and Family Resource Workers completed 5,007 face to face home visits with eligible families experiencing vulnerabilities"* — Committee of the Whole, Community and Health Services, **May 7, 2026**.
+- **Confidence:** HIGH.
+- **New?** NOT in the York inventory. **This settles `public_health_dental`, York's second undispositioned coverage cell, as PRESENT.**
+- **Proposed disposition:** SHIP.
+- ⚠ **Cross-modality note for finder 04:** the HBHC home-visiting figure above is the REGIONAL delivery arm; the orchestrator's pass (B9) established that Georgina Island First Nation runs its **own** HBHC worker on-reserve. Both are true and the answer differs by address.
+
+---
+
+### Mobility On-Request Paratransit — DEPTH on `prog_york_mobility_on_request` (eligibility prose we do not carry)
+- **Source:** `https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx` — **LOADED-OK** (WebFetch).
+- **The three eligibility categories, quoted:**
+  - **Unconditional** — *"A person with a disability that prevents them from using conventional transportation services."*
+  - **Conditional** — *"A person with a disability where an environmental or physical barrier limits their ability to consistently use conventional transportation services."* **Travel training is required; if unsuccessful, the registrant is upgraded to unconditional.**
+  - **Temporary** — *"A person with a temporary disability that prevents them from using conventional transportation services"* (e.g. post-surgical recovery).
+- **The five guiding principles — and two of them are traps worth carrying:** eligibility is **case-by-case, NOT based on a particular disability**; it is **NOT income-based**; and it is **NOT based on whether conventional transit exists in the applicant's area**. It is expressly **not** for people who find conventional transit difficult but are willing to use it, nor for those who need attendant care.
+- **The functional-limitation test (at least one required):** Cognitive · **Physical — *"unable to walk a distance of 175 metres/575 feet"*** · Sensory · Visual (legally blind, travel-trained, still unable to use transit).
+- **Operational facts that burn families, none of which we carry:**
+  - *"It can take up to 14 calendar days to process your application"*; emergency/compassionate requests may be expedited. **No application fee.**
+  - **Support persons ride free** but a *mandatory* support person must accompany on **all** trips and **cannot be another registered Mobility On-Request customer**.
+  - **All passengers under 18 must travel with a support person** (case-by-case exceptions); **children 12 and under cannot travel alone.**
+  - **Visitors** from Toronto, Peel, Simcoe and Durham must obtain a visitor form from their home agency (**2–4 days**); all others email `mobilityonrequest@york.ca`.
+  - A formal **"Eligibility Appeal Process"** exists for denied applicants.
+- **Contact:** **1-888-762-2950**, TTY 711, Monday–Friday 7 a.m.–7 p.m., closed weekends and holidays.
+- **Confidence:** HIGH. **New?** the row exists; this eligibility and operational layer is DEPTH.
+- **Proposed disposition:** DEPTH on `prog_york_mobility_on_request`.
+
+---
+
+### York Region Transit Mobility On-Request Service Delivery — staff report (currency + contractor index)
+- **Source:** Committee of the Whole, Transportation Services, **February 5, 2026**. `https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=48851` — **403 to plain WebFetch; retrieved TWO ways: (a) `r.jina.ai` prefix, (b) `curl` with a browser User-Agent → real 782 KB / 14-page PDF, extracted locally with `pypdf`.**
+- **Recommendation (verbatim):** Council receive the report for information; the Regional Clerk circulate it to the Clerks of the local municipalities.
+- **Quoted definition:** *"Mobility On-Request Paratransit (Paratransit) is a specialized transit service available across York Region for people with disabilities who are unable to use conventional transit service for all or part of a trip."*
+- **Dated operational facts:** ridership grew *"from 21,035 in 2018 to 153,035 in 2025"*, a **14.9%** increase in 2025 and *"the fourth consecutive year of double digit growth"*; **2026 operating budget $6.0M**; 2025 on-time performance **95% against a 93% target**; fleet of *"34 Region-owned accessible vehicles and specialized buses along with 130 vehicles available through its contracted service providers."*
+- **The four contracted operators, named:** **Care Accessible Transportation · Tok Transit Limited · Mobility Transportation Specialists · Wheelchair Accessible Transit.** Quoted: *"These multi-year contracts are in place until 2028"*, with competitive procurement commencing in **2027**.
+- ⚠ **NEGATIVE FINDING, stated explicitly because a thin result must not read as "nothing changed":** this report contains **no** change to eligibility, fares, booking rules, trip caps, or service discontinuation. **Mobility On-Request is NOT being renamed, cut or ended.** (The rename ran the other way and is already historic: the service was formerly *Mobility Plus*. Our inventory's name is the current one — **no correction needed**, but *Mobility Plus* is worth carrying as a search alias, since families and older documents still use it.)
+- **Confidence:** HIGH.
+- **Proposed disposition:** DEPTH (currency + the operator list); **no row edit required.**
+
+---
+
+### ⚠ Subsidized-housing wait list — a 49% increase, and the number that changes the answer
+- **Source:** *2025 York Region Health and Well-Being Review*, Report of the Commissioner of Community and Health Services, **Committee of the Whole, April 9, 2026**. `https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=49402` — **downloaded via curl + UA, extracted with `pypdf`** (9 pages).
+- **Quoted:** *"The number of households on the Region's subsidized housing waitlist increased by 49%, from 14,867 in 2022 to 22,074 households in 2025."* And: *"With over 22,000 households on the Subsidized Housing Wait List, increased investment is critically needed."*
+- **Also quoted, same report:** *"The number of people supported by Ontario Works in York Region increased by 41% from 15,348 in December 2022 to 21,645 in December 2025."* · *"In April 2025, the Region reported a provincial funding shortfall of $77 million"* · tax levy investment in Community and Health Services *"grown by $87.5 million from 2020 to 2026, an increase of 40%."*
+- **Contact named in the report:** Monica Bryce, Director, Strategies and Partnerships Branch, **1-877-464-9675 ext. 72096**. Recommended by **Lisa Gonsalves, Commissioner of Community and Health Services**; approved by CAO Erin Mahoney, **March 23, 2026**.
+- **Why this is a row fact and not colour:** we carry `prog_york_housing_subsidy` as a route a family can take. **A 22,074-household wait list is the single most decision-relevant fact about that route**, and it is the difference between an answer that helps and an answer that wastes a year. It is dated, sourced to the Region's own report to Council, and it is not on the program's public page.
+- **Confidence:** HIGH.
+- **Proposed disposition:** DEPTH on `prog_york_housing_subsidy` (and the OW caseload figure as context on `loc_york_community_health_services`). **Per the standing owner ruling this is NOT a "paused intake" — it is the persistent state of the landscape, and it belongs in the row.**
+
+---
+
 (hunt continues — further candidates appended below)

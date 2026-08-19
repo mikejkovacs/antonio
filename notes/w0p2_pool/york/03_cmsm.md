@@ -552,9 +552,9 @@ probing `/support/housing/housing-with-supports` → **404**, `/support/housing/
     L4P 3E9, 905-989-1016). **Newmarket:** Botsford Place · Brigitta's · Brookside Lodge (542 Wellington St, L3Y 3T4,
     905-853-7342) · Heritage Lodge · Hillcrest · Parkview Manor · Prospect House (137 Prospect St, L3Y 3T3, 905-868-8057).
   - ⚠ **Geographic reality worth stating to a family: there are NO homes in Vaughan, Markham, Richmond Hill, King or
-    Whitchurch-Stouffville.** Every one of the 22 is in the northern half of the Region (Aurora, East Gwillimbury,
+    Whitchurch-Stouffville.** Every one of them is in the northern half of the Region (Aurora, East Gwillimbury,
     Georgina, Newmarket). A Markham family will be placed an hour from home.
-- **Currency evidence:** live page with 22 homes carrying current phone numbers; the governing Lodging Bylaw file was
+- **Currency evidence:** live page with 21 homes carrying current phone numbers; the governing Lodging Bylaw file was
   re-served 2022-07-07; the "formerly domiciliary hostels" wording matches the province's post-2013 CHPI terminology.
 - **Confidence:** HIGH.
 - **Modality + provenance:** the STALE legacy A–Z index gave the program's real name → 404 on the legacy slug → the live
@@ -647,3 +647,81 @@ probing `/support/housing/housing-with-supports` → **404**, `/support/housing/
 - **Confidence:** HIGH that each agency is currently Region-funded (they are on the Region's own 2026 roster with a live
   URL). **NEEDS-VERIFICATION** on each as a shippable row — the grant description is not the agency's own eligibility
   prose, and the brief's six tests are not met by a funder mention alone. **Handing the whole block to finder 06.**
+
+---
+
+## The `/health/seniors-services/` silo — THREE 18+ programs a seniors-labelled path hides
+**All three are explicitly `18 years and older`, and all three are filed under a URL path a disability crawl skips.**
+Source: `https://www.york.ca/health/seniors-services/adult-day-programs` and
+`https://www.york.ca/health/seniors-services/long-term-care-homes` — both **LOADED-OK**.
+
+### York Region Adult Day Programs — **18+**, caregiver respite, and we carry nothing like it for York
+- **What it is, quoted:** *"Adult Day Programs provide stimulating activities for eligible individuals **18 years or
+  older** referred by Ontario Health atHome, and offer **caregivers support and respite**."*
+- **Who runs it:** The Regional Municipality of York (regional). Referral gate: Ontario Health atHome.
+- **Disability hook — the Region's own stream descriptions, quoted:**
+  - *"For adults over the age of 18 with (including Alzheimer's disease) and other **cognitive impairments**."* [sic — the
+    diagnosis word is missing on the live page; transcribed as published]
+  - *"For adults over the age of 18 who live with **enhanced cognitive impairments and physical disabilities**, socially
+    isolated, or diagnosed with another age-related illnesses…"*
+  - *"For adults over the age of 18 who are frail, socially isolated, or diagnosed with dementia (including Alzheimer's
+    disease), **an acquired brain injury or aphasia** or other age-related illnesses…"*
+  **ABI and aphasia are named explicitly — this reaches well below 65.**
+- **Exclusions, quoted (carry these; they are why a placement gets refused):** *"Individuals are not eligible if they
+  require the following: **Management of severe disinhibited behaviours or disruptive agitation**; Management of any
+  behaviours that are threatening to other clients or staff, or place the client or any other person at risk."*
+- **Cost, quoted:** *"Each program has a **daily fee for service**. **Subsidies are available for qualified participants
+  upon intake to the program.** Please contact Christina Burns at … 1-877-464-9675 ext. 76079."* (No fee figure published.)
+- **Transport, quoted:** *"Families are encouraged to drop off and pick up their loved ones or **arrange transportation
+  with York Region Transit Mobility On-Request**. Our staff can provide you with the Mobility On-Request application."*
+  — **a direct link to `prog_york_mobility_on_request`, which our row does not currently make.**
+- **Waitlist, quoted:** *"Participants on a waitlist to join the Adult Day Programs will be offered the opportunity to
+  join **virtual programs** to socialize and engage with other clients."*
+- **How to apply, quoted:** *"To be referred to our Adult Day Programs, contact **Ontario Health atHome Support Services
+  at 1-888-470-2222**."*
+- **Contact:** Christina Burns, **1-877-464-9675 ext. 76079**, Mon–Fri 8:30–4:30.
+- **Confidence:** HIGH. **New?** YES. Fills a `respite_provider` / adult day-program gap for York.
+
+### York Region Short Stay Respite Program — **respite BEDS for adults with disabilities**
+- **Quoted in full:** *"Short stay beds are available for **seniors and adults with disabilities** to use while their
+  regular caregivers are on vacation or need a rest. The Short Stay/Respite program offers family members relief from
+  the physical, mental and emotional demands of caring for their loved ones."*
+- **Planning warning, quoted:** *"Please note that if you wish to use these services **during the peak holiday season you
+  are encouraged to book well in advance**."*
+- **Route, quoted:** *"For adults who require complex or secured care, contact **Central Ontario Health atHome** to
+  request a Short Stay/Respite bed in a long-term care home. Telephone: **1-888-470-2222**."* Link given:
+  `https://ontariohealthathome.ca/long-term-care/short-stay/`.
+- **Where:** York Region's own two homes — **Newmarket Health Centre** and **Maple Health Centre**, tel **1-866-967-5582**.
+- **Why it matters:** this is **bed-based respite for a disabled adult**, a category York families otherwise have only
+  through YSSN/Passport. **New?** YES.
+
+### Convalescent Care Program
+- **Quoted:** *"People who are leaving the hospital after an accident or illness but are not ready to return home can
+  recover in a convalescent care bed. Convalescent care beds are available at **Newmarket Health Centre and Maple Health
+  Centre**. All the services that are available to long-term care residents are available to clients staying in the
+  convalescent care beds."*
+- **Eligibility + cap, quoted:** *"This service is available to York Region residents while they recover from an accident
+  or illness. **Residents are entitled to a maximum of 90 days of convalescent care.**"*
+- **Cost, quoted:** *"This service is provided at **no cost**. Costs such as a telephone are extra."*
+- **Route:** Ontario Health atHome, **310-2222 (no area code required)**.
+- **New?** YES. A time-boxed post-hospital bed that a family in a discharge crisis needs to know exists.
+
+### York Region's own LONG-TERM CARE HOMES — stated as **18+**, not seniors-only
+- **Quoted:** *"York Region's two long-term care homes provide nursing and personal care services for **eligible adults
+  18 years and older** who are no longer able to live in their own homes. Both homes specialize in meeting the needs of
+  residents who require **complex care and those with cognitive impairments**."*
+- **Subsidy, quoted:** *"The Government of Ontario determines rates for all long-term facilities. **The co-payment for a
+  standard room can be subsidized depending on a person's income.** We will work with you to determine if you are
+  eligible for a reduction."*
+- Homes: Newmarket Health Centre · Maple Health Centre — **1-866-967-5582**. Substitute Decision Maker information
+  package published at `/media/102101/download?attachment`.
+- **Disposition:** in scope only at its edge (18+ LTC placement is real but rare under 65). Recorded, low priority.
+
+### ✅ `oh_athome_branch` — york.ca DOES state the routing (handing to finder 04, which owns the cell)
+york.ca names the branch and its numbers in the Region's own words: *"**(Central) Ontario Health atHome Support
+Services**"* linking `https://ontariohealthathome.ca/long-term-care/`, with **1-888-470-2222** for adult day programs and
+short-stay respite, and **310-2222 (no area code required)** for LTC and convalescent care. ⚠ **But the Region's own
+Early Years registry is STALE on the same fact** — it still says *"The **Central Local Health Integration Network
+(LHIN)** provides nursing services to children with complex health conditions and disabilities"* and lists *"LHIN Home
+and Community Care"* as a provider. **So york.ca is internally inconsistent on this cell: current on the adult/LTC
+pages, dissolved-LHIN-era on the children's registry.** Finder 04 should cite the LTC/ADP pages, not the registry.

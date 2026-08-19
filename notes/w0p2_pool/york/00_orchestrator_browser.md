@@ -639,3 +639,141 @@ URL `https://www.georgina.ca/inclusion` — LOADED-OK. Contact throughout: **`in
 - ⚠ **Georgina contains the Chippewas of Georgina Island First Nation** (see §B9). **Nothing on the
   Town's inclusion pages mentions island residents or the ferry constraint** — so the Town's programs
   are, in practice, mainland programs. Recorded as an observed gap, not asserted as a Town policy.
+
+---
+
+## B12. KING · AURORA · EAST GWILLIMBURY — the last three unswept municipalities, taken in a browser
+
+Finder 01 was killed by API limits before reaching these, and its replacement could not launch against
+the session's concurrency ceiling. The orchestrator took them so that all nine municipalities are
+covered. **Every item below is NEW against the inventory** — the inventory carries only a fee-assistance
+program for each of these three towns and nothing about inclusion or adapted recreation.
+
+### ⭐ KING TOWNSHIP — a brand-new program, eight months old
+
+**Inclusion Membership — Township of King. Launched 2026-01-05.**
+- **URL:** `https://www.king.ca/Inclusion` — **LOADED-OK** (browser; the site's nav swamps a naive text
+  extract — the content is in `.layout-content`, and a `main`/`body` grab returns 5,000 characters of
+  menu before reaching a word of it).
+- **Quoted, with its own launch date:** *"King Township introduces new Inclusion Membership, available
+  starting January 5, 2026"* … *"Introducing King Township's Inclusion Membership – **a free membership
+  that makes it easier for families and individuals with a disability to access the one-on-one support
+  they need**. Available starting January 5, this membership is designed to streamline the process for
+  parents and guardians of children who require inclusion support to participate in Township recreation
+  programs. This includes aquatic programs, camps, sports, and other recreational activities. **The
+  membership is now required for signing up for one-to-one support in a Township program.**"*
+- **Cost:** *"Free for residents and non-residents."* (A rare non-resident-inclusive municipal benefit.)
+- **Renewal trap:** *"Annual completion and renewal of the Participant Intake Form."*
+- **Disability hook — the published support test, quoted in full:** *"Extra support may be required if:
+  Extra support is required at school; Additional support or assistance is required at home for basic
+  personal care needs such as eating, dressing or toileting; An exceptionality exists that affects
+  mobility, communication, comprehension, social interaction and/or behaviour; **The child is currently
+  diagnosed with a disability**; The participant requires support participating independently in a group
+  setting; There are behaviours that need to be managed that could affect the safety of the participant
+  or other participants, such as biting, pinching, slapping, or running."*
+- **⚠ THE ORDERING TRAP — the single most useful operational fact on the page, quoted:** *"**Do not
+  register for the camp that you requested support for until support has been confirmed by the
+  Township.**"* Register for the membership → complete the Inclusion Participant Intake Form → browse
+  programs → register for the **1:1 inclusion support session** at `townshipofking.perfectmind.com`
+  → wait for confirmation from the Lead Hand, Aquatics and Inclusion Services → **only then** register
+  for the program itself. A family that books the camp first can lose the fee.
+- **1:1 support:** *"Inclusion support staff for children with disabilities is provided **free of charge
+  to Township of King residents**, pending availability… support cannot be guaranteed."*
+- **External support workers:** free, but gated — *"Be 16 years or older, Be able to support the
+  participant integrating into the activity, **Completing a Vulnerable Sector Check (VSC)**, and
+  Complete an external support person contract."*
+- **Adaptive equipment, free to registered participants:** *"A **Hippocampe All-terrain Wheelchair** is
+  available for use on the trails at **Cold Creek Conservation Area**. Note: [it] must be booked for use
+  prior to your visit. To book, email **coldcreek@king.ca**"* · *"Rental equipment for **Para Ice Hockey
+  (Sledges/sticks)**"* · *"Wheelchair Basketball coming soon!"* · *"**Snoozelen Room – Coming Soon!**"*
+  ⚠ Two of those are "coming soon" — phrase them as announced, not available. (Note the Town's own
+  spelling "Snoozelen"; the standard term is Snoezelen.)
+- **Skating aids** welcome at Parent & Tot, 55+ Skate and Public Skates.
+- **⭐ A precise routing fact worth carrying verbatim:** *"The Township of King is affiliated with both
+  the PLAY and Summer Camp subsidy programs. If families wish to seek more avenues to receive funding
+  for 1:1 support, they are welcome to contact **York Region's Access York at 1-877-464-9675 (Press 5
+  for Summer Camp and 6 for PLAY)**."* — an IVR menu position, which is exactly the kind of detail that
+  turns a phone number into an answer.
+- **Contact:** `inclusion@king.ca`; ServiceKING **905-833-5321** / `serviceking@king.ca`.
+- **Confidence:** HIGH. **Disposition: SHIP** (and it is a genuinely new program, not a backfill).
+
+### AURORA — three distinct supports, none carried
+
+**URL:** `https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/inclusion-services/` — **LOADED-OK**.
+- **Scope, quoted:** *"The Town of Aurora welcomes and encourages residents of all abilities to have
+  equitable and meaningful access to recreation opportunities. This is accomplished through specialized
+  programming, individualized support options and accessible facilities for patrons with disabilities
+  or unique needs."*
+- **⭐ Mediator Passes** — Aurora's name for free companion admission, and the name is why nobody finds
+  it: *"Mediator Passes are available to allow the individual requiring support to be accompanied by a
+  Mediator into our Aquatics, Fitness, Gymnasium drop-in programs and pay as you go activities **without
+  additional cost to the Mediator**."* Obtained from a coordinator or Customer Service. **No caregiver
+  searching "support person" finds the word "Mediator."**
+- **Participant Intake Form** — required for anyone needing support; *"This form should be completed at
+  minimum **every 2 years**"* (Aurora's renewal cycle is 2 years; King's is annual — a real divergence).
+- **Support test, quoted:** *"They have extra support at school or at home; A physical, medical, or
+  developmental/learning disability exists that affects the safety of others; Extra support is required
+  at home for basic care such as dressing and toileting; The individual is currently associated with a
+  support agency or program; or There are challenging behaviours to be managed."*
+- **1:1 staff:** *"Town of Aurora Inclusion Staff are available to support participants in a 1:1 capacity
+  to be integrated into a mainstream recreational program. In most cases, 1:1 support can be arranged,
+  however we ask families to provide **at least two weeks notice** prior to the start of a program."*
+- **External support:** allowed; *"External Support Persons must provide a recent Police Vulnerable
+  Sector Screening to Inclusion Services prior to the start of the program."*
+- **Adapted programs:** *"specialized programs specifically designed for participants with special needs.
+  These adapted programs have smaller staff to participant ratios, modified instruction, and an overall
+  more sensory aware environment."* Locations A.C.C. / A.F.L.C. / A.R.C. **plus Zoom — Aurora runs
+  VIRTUAL adapted programs**, and its FAQ answers two questions that matter to us:
+  - *"My participant does not have a formalized disability, can they still participate? **Participants of
+    any and all abilities are welcome to participate in this program, regardless of formal disability or
+    not.**"* — a rare no-diagnosis-required door.
+  - *"My participant does not fit in the age range of this program – are they still eligible… **Age
+    exemptions will be made**"* (text truncates on the page).
+  - Non-residents may participate.
+- **Currency evidence:** the page lists *"Inclusion Programs - Spring & Summer 2026"* and *"Inclusion
+  Programs - Fall 2026"* guides, both as interactive and PDF files.
+- ⚠ **A dated negative, phrased to stay true in both windows:** *"Inclusion March Break Camps will be
+  returning in **March 2027** - see you then!"* Read literally, Aurora is not running an inclusion March
+  Break camp before March 2027. State it as "next scheduled for March 2027", not as "runs every March".
+- **Confidence:** HIGH on all of the above. **Disposition: SHIP.**
+
+### EAST GWILLIMBURY — ⚠ a live failure moment on the Town's own site
+
+**The Town's Camps page links to an Inclusion Services page that no longer exists.**
+- `https://www.eastgwillimbury.ca/en/living-in-eg/camps.aspx` — **LOADED-OK**; its body text reads
+  *"Our camps are committed to creating a welcoming and inclusive environment for all children.
+  **Inclusion Services**"* and that phrase links to `/en/living-in-eg/recreation-inclusion-services.aspx`.
+- That target: **302 → `/Common/PageNotFound.aspx?aspxerrorpath=/en/living-in-eg/recreation-inclusion-services.aspx` → 404.**
+  Confirmed by curl (`%{redirect_url}` captured) **and** in a real browser, which renders "Page Not
+  Found - The Town of East Gwillimbury". So it is not bot-blocking.
+- **The content is not elsewhere in the recreation tree either.** The Recreation and Leisure index
+  (`/en/living-in-eg/activities_and_recreation.aspx`, LOADED-OK) enumerates 17 sections — Aquatic,
+  Adult, Camp, Children's, Drop-In, Facility Bookings, **Fee Assistance Programs**, Older Adult,
+  Preschool, Youth, EGPL and so on — **and has no inclusion or accessibility entry at all**. A regex for
+  inclusion / one-on-one across the rendered Camps page returns no match.
+- **What we know the page used to say** (recovered from search-engine snippets, **not** from a page we
+  loaded — labelled as such deliberately): that *"EG inclusion one-on-one support is not a camp, it is a
+  support service for campers who may need additional assistance"*, that support *"cannot be guaranteed"*,
+  and that *"the town may only be able to provide support for up to two weeks at this time."*
+- ⚠ **Wayback could not be used to date the disappearance** — `web.archive.org/cdx/search/cdx` returned
+  *"Internet Archive services are temporarily offline"* at the time of this pass. **The CDX leg of the
+  verified-absence method was unavailable; re-run it before anyone writes this as a dated absence.**
+- **DISPOSITION: PHONE, not ABSENCE.** The rule is that after a site change a 404 means "URL moved"
+  until proven otherwise, and the two-week cap and the service's existence are corroborated by cached
+  text. What is *established* is that **a family clicking "Inclusion Services" from East Gwillimbury's
+  camps page today lands on an error** — that is worth carrying on its own. → phone ledger: Recreation
+  Services **905-478-3826** (Customer Service 905-478-4282, `leisure1@eastgwillimbury.ca`): does EG
+  inclusion 1:1 support still run, what is the current two-week cap, and where does it live on the site?
+- Also captured from the Camps page, useful and non-obvious: **resident registration opens a week before
+  non-resident**, and *"The system will not recognize Sharon, Mount Albert, Queensville, etc. as
+  residential addresses"* — a family in a hamlet must set their ActiveNet city to "East Gwillimbury" or
+  lose resident priority. That is a real, checkable trap for exactly the rural households in this town.
+
+### The cross-municipal picture this produces
+**All nine municipalities now have an inclusion/adapted-recreation answer, and they diverge on every
+axis that matters** — who pays for 1:1 (King and Newmarket free; **Vaughan charges the family**),
+the notice period (Aurora two weeks, Georgina May 1 for camps, Markham May 19, King "before you
+register"), the intake renewal (King annual, Aurora biennial), whether a membership is required (King
+yes since 2026-01-05, Richmond Hill yes, others no), and what the free companion is called (Aurora
+"Mediator Pass", Vaughan "Support Person Access", Markham/King "external support person", Georgina
+"caregiver or volunteer"). **One regional answer would be wrong in at least six of the nine towns.**

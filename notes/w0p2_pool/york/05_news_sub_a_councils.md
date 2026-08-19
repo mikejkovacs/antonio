@@ -111,3 +111,38 @@ URL: https://www.enrichking.ca/cap (WebFetch LOADED-OK)
 - **NO-ELIGIBILITY-PROSE** — the page never states a disability test in words; the only disability signal is the page's own section title. Ages, cost and criteria are all absent.
 - Contact: inclusion@townofws.ca; customer.service@townofws.ca / 905-640-1900; 111 Sandiford Drive, Stouffville L4A 0Z8. Registration via Active Communities portal.
 - Confidence: LOW-MEDIUM. **A LEAD, not a find** under the evidence bar — needs a source that states the eligibility in words before it becomes a row.
+
+### Markham — the "equivalent program" question ANSWERED: Markham's fee assistance is UNNAMED AND UNPUBLISHED
+- URL: https://www.markham.ca/about-the-city-of-markham/seniors-older-adults/seniors-resources-support/inclusion-services-financial-assistance — **LOADED-OK** (found via one WebSearch restricted to markham.ca; note the page is filed under Seniors but is the City's general inclusion + financial-assistance page)
+- The entire published City financial-assistance text is: *"If you can't afford a program, we may be able to help"* + phone **905.477.7000 extension 6258**. **No program name. No eligibility criteria. No dollar amount. No income threshold. No application form.**
+- Everything else on the page is REFERRAL: Canadian Tire Jumpstart (quoted: *"children and youth between the ages 4 and 18 years of age"*, *"up to $600 per calendar year; maximum $300 for the same sport"*, *"maximum of $150 per application"*, *"sustained program that lasts a season. One week camps are not eligible"*) and York Region Recreation Subsidies (york.ca/recreationsubsidies, 1.877.464.9675).
+- **CONCLUSION: Markham has NO named, published recreation fee-assistance program of the CARE/RecAssist class.** It is discretionary and phone-only. This is ROUTING KNOWLEDGE, not a program row.
+
+### **NEW ROW CANDIDATE — City of Markham Inclusion Services (Adapted Programs + camp inclusion support)**
+- Who runs it: City of Markham Recreation — Inclusion Services (lower tier). Catchment: City of Markham recreation programs.
+- **DISABILITY HOOK — QUOTED**: Adapted Programs are *"Available year-round for participants with disabilities"*.
+- Components (quoted/summarised from the same page): **Adapted Programs** (intake application required after registration); **One-to-One Summer Camp Inclusion Staff** ("For campers of all abilities"); **Program Inclusion Volunteer** (ages 14–15 volunteers, "not guaranteed", "Cannot support individuals with challenging behaviors"); **External Support Person** (must be 16+, requires a Vulnerable Sector Check and a contract, and there is **"No charge to families"**).
+- Cost: inclusion supports are free; regular program fees apply.
+- Contact: **Inclusion@markham.ca** (all four components); City Contact Centre 905-477-5530 / customerservice@markham.ca.
+- URL as above — **LOADED-OK**. Confidence: HIGH for existence + disability prose; MEDIUM on ages (not stated for adapted programs).
+
+### **NEW ROW CANDIDATE — Town of Georgina Windrow Snow Clearing Program**
+- What it is: the Town clears the road-plow windrow at the end of the driveway.
+- Who runs it: Town of Georgina (lower tier). Catchment: Georgina households.
+- **DISABILITY HOOK — QUOTED ELIGIBILITY PROSE**: every person in the household over age 12 must be either *"65 years of age or older, or"* *"Under 65 years of age and have a formal doctor's note or Functional Abilities Form (FAF) identifying they are unable to shovel snow"*. The under-65 limb is explicit and squarely in-population.
+- Service rules (quoted): triggered *"After a minimum 7.5-centimetre (three-inch) snowfall event"*, delivered *"Within 24 hours after the snow plowing of roads and sidewalks are completed"*; exclusions — *"the service does not include clearing the snow from the private walkways to a residence, the driveway or the snow windrow left by the sidewalk plow"*.
+- Cost: not published on the page. Reapply annually. *"The application for the 2025/2026 windrow program is closed for the season."* → dated currency evidence.
+- Contact: Service Georgina **905-476-4301, ext. 3001** / **info@georgina.ca** (same page).
+- URL: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal — **LOADED-OK**
+- Confidence: HIGH. How found: georgina.ca/sitemap (Drupal 11 HTML sitemap — georgina.ca has NO sitemap.xml; /en/sitemap.aspx and /sitemap.xml both 404).
+
+### **NEW ROW CANDIDATE — Town of Georgina B.A.S.E. Camp + Adapted Recreation**
+- **DISABILITY HOOK — QUOTED**: B.A.S.E. is a *"specialized summer camp program for children with special needs and disabilities"*; the acronym is *"BA.S.E. (Belonging, Accessibility, Support, Engagement) Camp"*.
+- Ages: *"6 to 13 years"*. Hours 9 a.m.–4 p.m.
+- Cost (quoted): *"Option 1: Two-day session - June 29 to 30 | $125 per child"*; *"Option 2: Two-day session - July 2 to 3 | $125 per child"*; *"Option 3: Four-day session - June 29 to July 3 (excluding July 1) | $250 per child"*.
+- Apply: expression of interest + **Inclusion Support Intake Application Form** to inclusion@georgina.ca; window *"Wednesday, May 27 at 8:30 a.m. to Sunday, May 31 at 11:59 p.m."*
+- Stated limits: *"staff are unable to assist with toileting, medication administration or feeding"*.
+- Companion adapted offerings on the same page: **The Lifesaving Swim – Integrated Adapted** (ages "3yrs +", requires an "Adapted Membership", pool 905-722-1429); **The Lifesaving Swim – Sensory Adapted**; **Adaptics**, a *"sensory drop-in program for school-aged children (4 - 14yrs)"*.
+- Contact: inclusion@georgina.ca / 905-476-4301.
+- URL: https://www.georgina.ca/things-do/recreation/inclusion-and-support — **LOADED-OK**. Confidence: HIGH.
+- **NAMED LOCAL DISABILITY ORGANISATIONS harvested from this page (Town's own partner list): York Support Services Network; Children's Treatment Network; Canadian Tire Jumpstart Charities.**
