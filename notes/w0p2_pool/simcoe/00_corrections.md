@@ -5,6 +5,21 @@ adjudicates and a later build session applies.
 
 Record shape: what we carry · what is actually true · the evidence · the method · who found it.
 
+**⚠ THE DIFF RULE (cross-area, from the Hamilton sweep, 2026-08-19): every correction claim in this
+file is diffed against the carried row in `data/` BEFORE it is written down. Hamilton had 5 of 15
+finder "corrections" REFUTED by the rows as they already stand** — the finder had corrected the
+world, not us. Toronto measured the same thing (its §2b lists five "corrections" where our row was
+already right, including one whose "correct" URL 301'd to the one we already store).
+
+**Status of the three orchestrator entries below: all three were derived FROM `data/` rather than
+checked against it afterwards** — ORCHESTRATOR-01 from `loc_oh_athome_nsm.serves_municipalities`
+read directly, ORCHESTRATOR-02 from that row's own `notes` field, ORCHESTRATOR-03 from
+`data/geography_crosswalk.csv` plus the built `alpha_context_slice_simcoe.txt`. The direction of
+the check is the point: read the row first, then the world.
+
+**Every finder appending here must state, per entry, which row id it diffed against and what that
+row currently says.** An entry without that line is a lead, not a correction.
+
 ---
 
 ## ORCHESTRATOR-01 — `loc_oh_athome_nsm` omits Barrie and Orillia from its catchment
@@ -122,3 +137,37 @@ The columns being empty is unambiguously wrong; the `covered` flag is a judgemen
 the flag means, and it belongs to the owner.
 
 ---
+
+## ORCHESTRATOR-04 — ⚑ CROSS-AREA STRUCTURAL: we carry ZERO epilepsy and ZERO home-delivered-meals rows, province-wide
+**Found by:** orchestrator, 2026-08-19, acting on the Hamilton Fable critic's cross-area alert.
+**Confidence: HIGH (measured against `data/`).** **Disposition: STRUCTURAL — escalate beyond Simcoe.**
+
+Hamilton's critic reported both axes as zero-coverage in that sweep. Checked here against the whole
+of Layer 1, not just Simcoe:
+
+```
+grep -inE "epilep|meals on wheels|meal delivery|home-delivered" data/local_resources.csv data/programs.csv
+→ ONE hit, and it is a false positive: loc_woodgreen, matched on the substring "meal" inside
+  ordinary prose. No epilepsy agency. No meal-delivery row. In any area.
+```
+
+So this is **not a Simcoe gap and not a Hamilton gap — it is a Layer 1 gap in all six covered
+areas.** Two consequences:
+
+1. **Simcoe's sweep must not "fix" it for Simcoe alone.** Assigned explicitly to finder 02 (the
+   community index owns both surfaces). But whatever Simcoe finds, the same two axes need running
+   against Toronto, Hamilton, Peel, Halton and York before any of them is called converged.
+2. **The meals axis is a scope trap, and that is probably why it is empty.** "Meals on Wheels" reads
+   as a seniors programme, so a disability-shaped sweep skips it — the same failure that hid three
+   in-scope 18+ Toronto programmes under `/seniors-services/` URLs. Many Ontario community-support
+   agencies gate meals on *"adults with a physical disability or a chronic condition"* with **no age
+   floor**, which is squarely our 0–65 population. The filter is the eligibility sentence, never the
+   programme's name — the single most-repeated finding in this project.
+3. **The epilepsy axis is a catchment trap.** Ontario's epilepsy agencies are independent regional
+   chapters with hard catchment lines and real gaps between them; "Epilepsy Ontario" is a
+   federation, not a service. Naming the wrong chapter is worse than naming none, so the catchment
+   must be quoted from the agency's own page.
+
+**Not fixable in this sweep** — recorded so W1/W2 inherit it rather than rediscovering it a third
+time. This is the same class of finding as the Toronto critic's four zero-coverage categories,
+which is why this sweep has a finder assigned to those four by name.
