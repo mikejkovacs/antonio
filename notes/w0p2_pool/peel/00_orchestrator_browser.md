@@ -1824,3 +1824,62 @@ about this run and it belongs in the runbook, not just in this file.
 recoverable — $571 for 2025**, indexed from $400 in 2018, and the **Stormwater Charge Subsidy is
 automatic with the rebate** (which settles the §6b lead I handed to finder 01). Two of my phone-ledger
 lines are therefore answerable from sources rather than by phone.
+
+---
+
+## 27. THE NAME-TRIAGE AUDIT — the critic was right to call it, and here is the measured error rate
+
+**The charge (critic):** §24c dismissed roughly 233 `snipeel.ca` records as *"predominantly
+fee-for-service clinical practice"* **on their names**, which is the exact title-vs-eligibility
+inference the six-test bar forbids — committed by the person enforcing it. The critic asked for a
+20-record random audit. **Done: 20 records pulled and their actual eligibility prose read.**
+
+### 27a. Result — 16 of 20 correctly triaged, 1 clear refutation, 2 misfiled, 1 incidental find
+**⚑ THE REFUTATION — `CDR1708` New Haven Learning Centre.** My label would have dropped it. Its own
+description: *"**a non-profit charitable organization** specializing in the provision of
+evidence-based treatment and academic intervention for school aged children. They also offer early
+intervention for those 18 - 48 months old and have **a productive adult program and day service model
+that supports life skills development, vocational training and personal well-being.**"*
+**A charity running an adult day and vocational programme is not "fee-for-service clinical
+practice"** — it is squarely the kind of body this sweep exists to find, and it serves the adult
+cohort where Peel's coverage is thinnest. **→ new candidate, NEEDS-VERIFICATION** (catchment and
+Peel-specific delivery still to confirm).
+
+**⚑ TWO MISFILED, and they belong to a category I was explicitly assigned.** `CDR1730` Sensational
+Kidz Therapy Services — *"We are an **Ontario Autism Program (OAP) approved provider**, enabling
+families to access eligible funding"* — and `CDR1544` Shining Stars Support Services — three levels
+of support *"through the OAP"*, including **"community-based respite support"**, at a published
+**$40.00 per hour plus HST**. Both are commercial, so the private-business rule would exclude them as
+businesses — **but "the fee-for-service developmental-services agency layer" was one of the four
+blind-spot axes assigned to this sweep precisely because families spend Passport and OAP money there.**
+Filing them under "private clinics, ignore" answers the scope rule and misses the assignment.
+**→ recorded as OUT-OF-SCOPE-as-businesses but IN-SCOPE-as-routing**, which is a distinction the
+register should be able to hold and currently cannot.
+
+**⚑ ONE INCIDENTAL FIND that closes a different open question.** `CDR0249` Bravo Hearing Centre is
+described as an *"**ADP, WSIB, DVA authorized vendor and dispenser**"*. Finder 04's extract record 25
+records **"NO published ADP authorizer registry"** as a finding. **The directory tags authorizer
+status on individual records** — so an ADP authorizer list for Peel is derivable from `snipeel.ca`
+even though no registry is published. That is a route finder 04 could not have known about.
+
+**Correctly triaged (16/20)** — genuinely commercial private practice, correctly out: AlphaBee
+(*"A privately operated…"*), Always Connected Treatment Network, Bolton Medical Practice
+(**Service Level (60) Commercial**), Eastwood Psychologists (*"private psychology practice"*),
+Exceptional Minds Inc., Papillon Family Health, Alpha Hearing and Speech Rehab, Bovaird Hearing
+Clinic, Clear Sound, Kick Start Therapy (*"a private practice"*), ADD Centre, Rowden and Associates,
+Telus Health, Monarch House, Shining Through Centre, and the Speech and Stuttering Institute (which
+is a training/research institute and worth one more look, not a clinic).
+
+### 27b. What this measures, and the rule that follows
+**Name-triage error rate: 1 clear refutation and 2 misfilings in 20 — call it 5–15%.** Real, worth
+correcting, and much smaller than the failure would have been if the tail had been *large* in
+in-scope terms. **The honest conclusion is that §24c's triage was mostly right and its METHOD was
+wrong** — and those are different sentences that a sweep must not collapse, because "I got away with
+it" is not a defence of an inference the bar prohibits.
+
+**The rule I should have applied, and which the build session must:** a record may be excluded on its
+name **only** when the record itself states a disqualifying fact — the directory's own
+**`Service Level (60) Commercial`** tag, or a self-description like *"private practice"* — and that
+tag is **in the record, one fetch away**, on every one of these. **There was never a reason to infer.**
+The 213 records not sampled here remain triaged-by-name and should be treated as **unverified**, not
+as dispositioned.

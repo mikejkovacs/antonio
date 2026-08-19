@@ -479,3 +479,35 @@ FINDER_CONFIDENCE: high for the directory-stated fact; explicitly NOT a service-
 SUGGESTED_DISPOSITION: ABSENCE
 RATIONALE: Not one local disability-serving agency in Peel is tagged "Full services in French" — CMHA Peel Dufferin's six streams, EveryMind's six, both Community Livings, CDRCP/SNIP, Kids Pathways, Trillium Peel Behavioural and Ontario Health atHome are all "some French". "Full" holds the government income layer and the school system. So a francophone family can be served fully in French for their money and their child's schooling and only partially by every agency that delivers disability support. ⚠ The directory does not define the tier, so this ships as a directory-stated fact with a verification flag, never as a service-quality claim.
 SOURCE_SECTION: 00_orchestrator_browser.md §18a
+
+### 31. New Haven Learning Centre — non-profit adult day and vocational programme
+KIND: provider
+CATCHMENT: listed in Peel's Special Needs Services Directory; Peel-specific delivery footprint NOT yet confirmed
+DISABILITY_HOOK: "a non-profit charitable organization specializing in the provision of evidence-based treatment and academic intervention for school aged children. They also offer early intervention for those 18 - 48 months old and have a productive adult program and day service model that supports life skills development, vocational training and personal well-being."
+AGES: early intervention 18–48 months · school-aged children · a separate adult programme
+COST: not read
+ROUTE: not read
+URLS: https://snipeel.ca/record/CDR1708 — LOADED-OK (browser)
+CONTACT: not read
+CURRENCY_EVIDENCE: live record in the Peel Special Needs Services Directory, read 2026-08-19
+FINDER_CONFIDENCE: medium — the non-profit status and the adult day/vocational stream are quoted; catchment and contact are not
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: ⚑ Recovered by the 20-record audit of my own name-triage (§27) — my "predominantly fee-for-service clinical practice" label would have dropped a CHARITY running an adult day and vocational programme, in the adult cohort where Peel's coverage is thinnest. The single clear refutation in the audit sample.
+SOURCE_SECTION: 00_orchestrator_browser.md §27a
+
+### 32. ADP authorizer status is tagged on individual snipeel.ca records
+KIND: correction
+CATCHMENT: Peel Region
+DISABILITY_HOOK: n/a — a method finding about how to derive a list finder 04 recorded as unpublished
+AGES: n/a
+COST: n/a
+ROUTE: read the record body; e.g. Bravo Hearing Centre CDR0249 is described as an "ADP, WSIB, DVA authorized vendor and dispenser"
+URLS: https://snipeel.ca/record/CDR0249 — LOADED-OK (browser)
+CONTACT: n/a
+CURRENCY_EVIDENCE: read live 2026-08-19
+FINDER_CONFIDENCE: medium — demonstrated on one record; not yet enumerated across the directory
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: DEPTH
+RATIONALE: Finder 04 (extract record 25) records "NO published ADP authorizer registry" for Peel. True of the province's own publishing, but the directory tags authorizer status on individual records, so a Peel ADP authorizer list is DERIVABLE from snipeel.ca. Amends a negative finding without contradicting it.
+SOURCE_SECTION: 00_orchestrator_browser.md §27a
