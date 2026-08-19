@@ -158,4 +158,51 @@ Two of the nine York municipalities (Newmarket, Aurora) run **windrow/snow-clear
 
 ---
 
+---
+
+### ⭐ Housing with Supports (formerly domiciliary hostels) — York Region (FILLS `residential_care_subsidy`)
+- **What it is:** subsidised board-and-care housing for adults who need supervision with daily living — *"Housing and daily meals for people who need supervision of their daily living activities. These are permanent homes for most people who stay there."*
+- **Who runs it:** The Regional Municipality of York (CMSM), Housing Services; delivered through **22 privately-operated homes**.
+- **Catchment:** York Region. **22 residential homes across Aurora, East Gwillimbury, Georgina and Newmarket**, each with a published phone number. ⚠ **Note the geographic skew — all 22 are in the four NORTHERN municipalities; there are none in Vaughan, Markham or Richmond Hill.** A family in the south is being asked to move north, and that belongs in the answer.
+- **Disability hook — QUOTED eligibility prose.** An applicant must be **18+**, *"require supervision in activities of daily living"*, **not be eligible for long-term care**, require financial help (assessed by York Region staff), **AND** meet one of:
+  > *"Be the recipient of mental health services or have a mental health diagnosis"* · have a **physical or developmental disability verified by a medical doctor, hospital, or referral source** · be a frail elderly person.
+
+  **Two of the three qualifying routes are explicitly disability routes**, and the developmental/physical route requires medical verification. This clears the bar comfortably.
+- **Ages:** **18+**, no published ceiling. In-population for the whole adult band.
+- **Cost:** the Region's financial assistance covers *"Cost to stay at the home"*, *"Monthly allowance for personal needs expenses"* and *"Cost of special services offered"*. ⚠ **No per-diem or personal-needs-allowance dollar figure is published** — that is the gap.
+- **How to apply — an unusual route worth carrying exactly:** *"Contact the home you are interested in and make an appointment to visit… When you choose a home, the home staff will contact York Region and set up an appointment for you."* **The family approaches the home first and the home brings in the Region** — the reverse of every other Regional intake, and a family told to "call the Region" will be bounced.
+- **URLs:** `https://www.york.ca/support/housing/housing-supports` — **LOADED-OK** (WebFetch) · parent `https://www.york.ca/support/housing` — **LOADED-OK**.
+- **Contact:** 1-877-464-9675 · 17250 Yonge St, Newmarket, ON L3Y 6Z1.
+- **Currency evidence:** live list of 22 homes with phone numbers; site copyright 2022–2026. ⚠ **No explicit date stamp** — weaker than the other finds on test 6.
+- **Confidence:** HIGH on the entity, eligibility prose, route and catchment; **MEDIUM on currency** (no dated element) and the dollar figures are absent.
+- **New?** NOT in the York inventory. **Fills the `residential_care_subsidy` checklist cell.**
+- **Rename note for the row build:** *"formerly domiciliary hostels"* — the old term is still what many agencies and older documents use, so carry it as an alias.
+- **Proposed disposition:** SHIP; the per-diem / personal-needs-allowance figures → NEEDS-VERIFICATION.
+
+---
+
+### ⭐ Summer Day Camp Funding + Youth Overnight Camp Funding — York Region (FILLS `camp_subsidy`)
+- **What it is:** two camp-fee subsidies sitting alongside PLAY under the Region's "Recreation Subsidies" banner. **We carry PLAY (`prog_york_play`) but not its two siblings.**
+- **Who runs it:** York Region Community and Health Services.
+- **Disability hook — QUOTED, and it is an automatic qualification:** a family qualifies if it receives *"Ontario Works, Ontario Disability Support Program or Assistance for Children with Severe Disabilities"* — alternatively by receiving a Rent Subsidy, living in Housing York Inc./non-profit/co-op housing, or receiving Child Care Fee Subsidy with annual income **$43,000 or less**.
+  ⚠ **ACSD receipt is a named auto-qualifier.** This is the second York program in this finder's set where **Assistance for Children with Severe Disabilities is a direct key** (the other is Healthy Smiles Ontario). That pattern is worth carrying at the area level: **in York, ACSD unlocks dental, recreation and camp.**
+- **Ages:** **PLAY** — *"children ages four to 18 and single parents"*. **Youth overnight camp** — **ages 12–17**.
+- **Cost:** no per-child dollar amount is published on the page.
+- **How to apply:** online form, or **Access York 1-877-464-9675**. Operational fact worth carrying: *"Applications only need to be submitted once per calendar year."*
+- **URLs:** `https://www.york.ca/support/financial-assistance/recreation-subsidies` — **LOADED-OK** (WebFetch) · parent `https://www.york.ca/support/financial-assistance` — **LOADED-OK**.
+- **Currency evidence (dated and live):** the page currently carries the notice *"Applications for the 2026 PLAY period are now open. Please note that applications for Summer 2026 are now closed."* — **a seasonal deadline already passed at the time of this sweep (2026-08-19)**, which is exactly the kind of thing that must not be flattened in an answer.
+- **Confidence:** HIGH on existence, eligibility and the open/closed status; the dollar values are unpublished.
+- **New?** PLAY is carried; **the two camp streams are NOT. Fills the `camp_subsidy` checklist cell.**
+- **Proposed disposition:** SHIP as depth/siblings on `prog_york_play`; the full name *"Positive Leisure Activities for Youth (PLAY)"* confirms our row's name is current — **no rename correction needed.**
+
+---
+
+### ⛔ Regional funding pressure — recorded and DELIBERATELY NOT treated as row edits
+Local coverage and the Region's own reports document severe funding pressure: a **$79.1M shortfall across four provincially-mandated services in the 2026 budget**; Community and Health Services operating budget **up 105.3% between 2020 and 2026**; a **$77M shortfall reported April 2025**; *"Current service delivery levels are at risk as demand and costs rise faster than provincial and federal funding"*; and a **$4.9B** estimated impact from provincial mandates and changes. A community safety and well-being program's **federal funding expired March 2026**.
+
+⚠ **Per the standing owner ruling, none of this is a row edit.** No named program in our York set is shown by these sources to have been dissolved, closed, renamed or permanently defunded. It is recorded here so that (a) a later pass does not re-hunt it, and (b) the row build knows the direction of travel. **The one item that WOULD qualify — the expiring federal community-safety funding — does not touch a program we carry.**
+Sources: `newmarkettoday.ca` items 12120814, 12336174, 9911409 (titles and summaries via WebSearch; not individually loaded) and the April 9 2026 Commissioner's report (loaded and extracted).
+
+---
+
 (hunt continues — further candidates appended below)

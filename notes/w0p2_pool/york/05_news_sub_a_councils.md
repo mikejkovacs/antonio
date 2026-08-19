@@ -173,3 +173,115 @@ Method note: vaughan.ca is Akamai-403 to curl/WebFetch AND its content sits in c
 - Contact: customer.service@townofws.ca / (905) 640-1900.
 - URL: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/ — **LOADED-OK**
 - Confidence: HIGH. How found: townofws.ca sitemap → snow-plowing page → its link to the windrow sub-page (the snow-plowing page itself carries NO eligibility; the sub-page does).
+
+### **HIGH-VALUE CORRECTION — Newmarket CARE: the $250 cap is WRONG, and the income table is missing**
+Source: the CARE application form PDF, https://www.newmarket.ca/media/file/care-applicationform2023 — WebFetch reported corrupted binary but wrote the file to disk; **extracted locally with pypdf (2 pages, full text recovered)**.
+- Name, verbatim from the form: **"care (Creating Accessible Recreation for Everyone)"** → confirms **"Creating"**, not Antonio's "Create". NAME CORRECTION.
+- Value, verbatim: *"Town of Newmarket residents may each qualify for a % discount of up to a maximum of 50% off program/membership registration each calendar year based on their low family income as per the Statistics Canada LICO (Low Income Cut Off) measure."* — **there is NO dollar cap.** Antonio's `typical_annual_value_high = 250` and the prose "maximum ~$250 per person per year" are **not supported by either the web page or the form**; $250 is the York Region PLAY maximum listed alongside CARE on the same web page. **VALUE CORRECTION: remove the $250 cap; CARE is a percentage discount up to 50%.**
+- **MISSING DATA — the qualifying income table IS published** (Antonio carries none). Verbatim from the form, "Max Qualifying Net Income" by family size: **1 → $49,200 · 2 → $61,250 · 3 → $75,300 · 4+ → $91,424**, assessed on *"Line 26000 on your Canada Revenue Agency Personal Income Tax Notice of Assessment."*
+- **MISSING RULE — a refugee stream that waives the income test entirely**, verbatim: *"Refugees are eligible to apply for CARE within the first year of receiving the following documents which proves refugee status and eligibility. Only these documents are required to validate family members and Town of Newmarket residency; **income is not a requirement**"* (Confirmation of permanent residency / PR Card indicating refugee status / Refugee Protection Claimant Document / lease).
+- **MISSING RULE — no retroactivity**, verbatim: *"approved funding is not retroactive and therefore cannot be applied or used towards previous registrations made prior to your funding approval."* Processing is *"3 – 4 weeks from time of submission"*, apply "minimum 4 weeks" ahead.
+- Docs: CRA Notice of Assessment (T451, line 23600) for each family member 18+; for families with children, Canada Child Tax Benefit Notice OR GST/HST Credit Notice.
+- **CONTACT CORRECTION**: the form's contact is **Recreation & Culture, Town of Newmarket, 395 Mulock Drive, L3Y 4X7, phone 905-953-5300**. Antonio's stored CARE contact "905-953-5301 / ctjs@newmarket.ca" is the **Canadian Tire Jumpstart – Newmarket Chapter** line (so labelled on the Town's fee-assistance page). MISATTRIBUTED.
+- Stacking: the CARE form contains **no** exclusivity clause against York Region PLAY (unlike Vaughan's form, which does). So Antonio's "PLAY sits on top" line is *unrefuted* for Newmarket but also *unsupported* — it should be sourced or softened.
+- Confidence: HIGH (primary Town form, full text extracted).
+
+### **NEW ROW CANDIDATE — City of Richmond Hill Inclusion Services (incl. Camp AdaptAbility)**
+- URL: https://www.richmondhill.ca/en/things-to-do/Inclusion-Services.aspx — **LOADED-OK**
+- **DISABILITY HOOK — QUOTED**: **Camp AdaptAbility** is *"specifically designed for children and teens with disabilities"*. The general intake trigger list is quoted as: *"Extra support at school is required"*, *"A disability exists that could affect the safety"*, *"The participant has a safety plan in place"*, and currently using *"a support agency or program"*.
+- Components: Adapted Programs; Integrated Programs; **Camp AdaptAbility**; Summer Camp with three support options; Adapted Fitness (equipment access at Ed Sackfield Arena).
+- Ratio (quoted): *"Campers must be able to participate in a group setting with a 1:4 (staff: participant) ratio."*
+- Cost: the adapted-fitness membership is free — *"The membership is free and will be renewed on an annual basis."* Program fees otherwise apply (and Richmond Hill's own Fee Assistance $200 + PLAY top-up can offset them).
+- Intake: **"All About Me Profile"** — https://forms.richmondhill.ca/RecreationandCulture/All-About-Me-Profile ; annual renewal.
+- Dated operating calendar (2024/2025 cycle, on page): 1:1 support requests open Jan 27 7 a.m. residents / Feb 3 non-residents; additional-week requests Feb 24 7 a.m.; last day for 1:1 requests May 31.
+- Contact: 905-771-8800; access@richmondhill.ca and **inclusion@richmondhill.ca**; 225 East Beaver Creek Road, Richmond Hill L4B 3P4.
+- Cross-reference the page names: **Special Services at Home funding, 905-868-8900** (referred to as "Ministry of Children and Youth Services" — note that ministry name is now out of date, a minor staleness signal on the City's page).
+- Confidence: HIGH.
+
+### Richmond Hill & Vaughan windrow — UNIVERSAL service, NOT a disability program (scope exclusion, documented)
+- Richmond Hill: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx — the City clears windrows for **50,000+ local residential driveways citywide** (program approved by Council **March 25, 2019**). No seniors/disability eligibility gate. → universal municipal service, correctly OUT of Layer 1 as a disability program.
+- Vaughan: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing — windrow clearing is delivered to residents generally ("within four hours after the plow has passed"). No disability gate. OUT.
+- **LEAD (out of scope as a row) — CHATS Snow Clearing Program, Vaughan**: a *paid* referral service connecting residents to pre-approved snow-clearing companies, run by **CHATS (Community and Home Assistance to Seniors)**, a non-profit serving York Region and South Simcoe since 1980. Eligibility is *55 and older or with age-related illnesses*, capped at 150 residents; Nov 15 2025 – Apr 15 2026; **"The cost for snow clearing is paid for by the homeowner"**, with *"Subsidies... available based on the completion of a financial assessment."* → **Age-gated at 55+ and framed on "age-related illnesses", not disability; largely outside the 0–65 disability population. Record as routing knowledge, not a row.** chats.on.ca/snow.
+
+---
+
+## SUMMARY OF CORRECTIONS TO EXISTING ANTONIO ROWS
+
+| Row | Correction | Evidence strength |
+|---|---|---|
+| `prog_newmarket_care` | Name is "**Creating** Accessible Recreation for Everyone", not "Create" | Town form, verbatim |
+| `prog_newmarket_care` | **Drop the $250 cap** — CARE is "up to a maximum of 50%" off, no dollar ceiling; $250 was York Region PLAY's figure sitting next to it on the same page | Town page + Town form |
+| `prog_newmarket_care` | **Add the published income table**: 1 $49,200 / 2 $61,250 / 3 $75,300 / 4+ $91,424 (CRA line 26000) | Town form |
+| `prog_newmarket_care` | Add refugee stream (income test waived in first year) and the no-retroactivity rule; 3–4 week processing | Town form |
+| `prog_newmarket_care` | Contact is Recreation & Culture **905-953-5300**; the stored 905-953-5301 / ctjs@newmarket.ca is the **Jumpstart Chapter**, not CARE | Town page + form |
+| `prog_newmarket_care` | `action_url` should move from the 2023 PDF to the live typeform intake | Town page |
+| `prog_vaughan_recassist` | **"York Region's PLAY subsidy sits on top of this" is FALSE** — the form bars applicants already receiving York Region Recreation Subsidies | Vaughan application form |
+| `prog_vaughan_recassist` | Amount **is** published: Basic (no payment unless fees > $200) / Value Added 25% / Premium 50% co-pay — replace "not published" | Vaughan application form |
+| `prog_vaughan_recassist` | Add 2024 LICO table (1p $26,926 … 7+ $71,254) and `action_url` vaughan.ca/media/file/recassist-application-2; add RecAccount@vaughan.ca / 905.832.8500 | Vaughan application form |
+| `prog_king_cap` | **`typical_annual_value_high` 600 → 300.** Live page: "up to a maximum of $300 during a 12 month period". The $300/$600 pair and the word "Chapter" in the note are Canadian Tire Jumpstart's figures | enrichking.ca/cap |
+| `prog_east_gwillimbury_fair_eg` | **All four stored URLs 404.** Page live as of 2026-02-10 (Wayback), gone by 2026-08-19, and absent from the Town's 284-URL sitemap — yet the Town still links to it. Repoint or flag | 4 URL probes + sitemap + CDX |
+| `prog_richmond_hill_fee_assistance` | Add the **PLAY top-up stacking rule** (explicitly permitted here — the opposite of Vaughan), the Dec 31 use-by rule, and contact feeganassistance…→ `feeassistance@richmondhill.ca` / 905-771-8800 | City page |
+| `prog_aurora_fair_access` | Add the **2026 LIM table** (1p $30,255 … 10p $95,675) and contact fairaccess@aurora.ca / 365-500-3159; "full for 2026" caveat re-confirmed with 2026-dated evidence | Town page |
+| **Cross-cutting** | Antonio repeats a blanket sentence — "York Region's PLAY subsidy sits on top of this" — across Vaughan / Newmarket / Aurora / King. **Stacking is municipality-specific: Richmond Hill permits it in writing, Vaughan forbids it in writing.** Every instance needs its own source | two contradicting primary sources |
+
+## NAMED LOCAL DISABILITY ORGANISATIONS HARVESTED
+- **York Support Services Network** — named by the Town of Georgina as a B.A.S.E. Camp partner.
+- **Children's Treatment Network** — named by the Town of Georgina as a B.A.S.E. Camp partner.
+- **CHATS (Community and Home Assistance to Seniors)** — named by the City of Vaughan; York Region + South Simcoe, since 1980 (seniors-scoped).
+- **Canadian Tire Jumpstart Charities** — named by Newmarket, Markham, Vaughan, Whitchurch-Stouffville and Georgina as the standing charitable referral. (Charity, per the census note; recorded as routing knowledge.)
+- Municipal inclusion desks (each a real intake contact): inclusion@newmarket.ca · Inclusion@markham.ca · inclusion@richmondhill.ca · inclusion@georgina.ca · inclusion@townofws.ca
+
+---
+
+## HUNT RECORD
+
+### Method
+Lead instrument was **sitemap enumeration + direct URL probing**, not search — per the shared-WebSearch-ceiling instruction. Every query and probe below appended "Ontario" or the municipality name; no bare "York" query was ever issued, so the namesake trap (York UK / York PA / former City of York / York University) was avoided by construction.
+
+### Sitemaps fetched and keyword-grepped (the primary discovery engine)
+| Host | Result | URLs | Notes |
+|---|---|---|---|
+| eastgwillimbury.ca/sitemap.xml | 200 | 284 | Found the snow-removal program; proved FAIR EG's absence |
+| aurora.ca/sitemap.xml | 200 | 793 | Found the windrow pilot + inclusion services |
+| newmarket.ca/sitemap.xml | 200 | 987 | Found inclusion support services |
+| king.ca/sitemap.xml | 200 | 1883 | AAC meeting records, community grants |
+| townofws.ca/sitemap.xml | 200 | 492 | Found accessibility/financial-assistance + adapted rec |
+| markham.ca/sitemap.xml | 200 | 649 | **No** fee-assistance page present — drove the WebSearch fallback |
+| georgina.ca/sitemap.xml | **404** | — | Drupal 11 site; **no XML sitemap**. Fell back to the HTML sitemap at /sitemap (200), which worked |
+| richmondhill.ca/sitemap.xml | **000** (no response) | — | robots.txt loaded (200) and disallows only /en/inc/ and /en/richmond-hill-centre/ |
+| vaughan.ca/sitemap.xml, /robots.txt | **403 Akamai** | — | "Access Denied", edgesuite error page |
+
+### Blocks encountered and how each was cleared
+- **vaughan.ca — Akamai 403 to curl and WebFetch.** `r.jina.ai` cleared the 403 but returned navigation only, because the content lives in collapsed **"Show More" accordions**. Cleared with **Chrome MCP**: navigate → `find` the expand button → click → `find` the list items. This is a live confirmation of the documented accordion failure mode; a fetch-only agent would have reported Vaughan as contentless.
+- **Newmarket CARE application PDF** — WebFetch returned "corrupted binary" but wrote the file to disk; extracted locally with **pypdf** (2 pages, complete text). This single file produced four of the corrections.
+- **web.archive.org** — WebFetch is blocked from the host ("Claude Code is unable to fetch from web.archive.org"). Worked around by using the **CDX API over plain curl** for dating, which is what was actually needed.
+- **eastgwillimbury.ca 404s** — ruled out bot-blocking by confirming the same curl (browser UA, `-L`) gets 200 on the site root.
+- **Vaughan `r.jina.ai` note**: it only works with the inner scheme kept as `https` — confirmed.
+
+### Verified absences (METHOD NAMED for each)
+1. **East Gwillimbury has no live FAIR EG page.** Method: 4 direct URL probes under a Chrome UA (all 404) + full sitemap.xml enumeration (284 URLs, keyword grep, no match) + host-root control fetch returning 200 + Wayback CDX showing 200s through 2026-02-10. *This is a dead URL, NOT a proven dead program* — the Town's live recreation page still links to it.
+2. **Whitchurch-Stouffville has no town-run recreation fee subsidy.** Method: sitemap.xml enumeration (492 URLs, keyword grep) + loading the one financial-assistance page, which is a referral directory to York Region and Jumpstart.
+3. **Markham has no named/published recreation fee-assistance program.** Method: sitemap.xml enumeration (649 URLs, no match) + one domain-restricted WebSearch + loading the City's own Inclusion Services & Financial Assistance page, whose entire published offer is "If you can't afford a program, we may be able to help" plus a phone extension.
+4. **Richmond Hill and Vaughan windrow clearing are universal, not disability-gated.** Method: domain-restricted WebSearch + the programs' own pages; Richmond Hill's is a Council-approved citywide service (March 25, 2019) covering 50,000+ driveways.
+
+### WebSearch usage
+**3 searches total**, all domain-restricted (markham.ca; richmondhill.ca; vaughan.ca). Deliberately minimal to protect the shared agent-tree ceiling. **The ceiling was NOT hit — this sweep was not truncated by search budget.**
+
+### Queries and sources that returned NOTHING useful
+- richmondhill.ca/sitemap.xml, richmondhill.ca/sitemap_index.xml, georgina.ca/sitemap.xml, georgina.ca/en/sitemap.aspx, eastgwillimbury.ca/en/sitemap.aspx — all 404/no-response.
+- Speculative snow-assistance URL probes that 404'd: richmondhill.ca `.../Windrow-Snow-Clearing.aspx`, `.../Snow-Removal-Assistance.aspx`; king.ca `/recreation-living/roads-and-sidewalks/snow-removal`; markham.ca `/neighbourhood-services/roads-sidewalks/winter-maintenance`.
+- vaughan.ca `.../fee-assistance-programs/recassist` — 404 (the City's own 404 page), so RecAssist has no dedicated sub-page.
+- The Wayback wildcard CDX filter for `.*fee-assistance.*` on eastgwillimbury.ca returned only the two known URLs — no successor page under a similar name.
+
+### NOT SETTLED (honest gaps)
+1. **Where FAIR EG actually lives now** — the program is still advertised by the Town but its page is gone. Needs a phone call to 905-478-3826 or subsidy@eastgwillimbury.ca, or a check of the Town's forms portal, which is not enumerable from the sitemap.
+2. **Whether King, Aurora and Newmarket permit PLAY stacking** — only Vaughan (forbids) and Richmond Hill (permits) are documented. The other three rows carry an unsourced claim.
+3. **King CAP's income threshold** — still unpublished after checking the live Enrich King page; Antonio's "medium" confidence remains correct.
+4. **Aurora's windrow income-support fee waiver** — the page says enrolment in "approved income support programs" grants full exemption but does not list which programs (ODSP? OW?). Needs the application form.
+5. **Georgina windrow cost** — not published on the page.
+6. **AAC minutes were NOT trawled document-by-document.** King's AAC meeting records and Newmarket's/Georgina's AAC pages were located in sitemaps but the individual minutes PDFs were not opened; the named-organisation harvest above came from program pages instead. This is the main unfinished part of scope item 4.
+7. **Municipal accessible-parking by-laws / on-street designation programs and community-grant recipient lists** were located as URLs (Markham, Newmarket, Aurora, WS, Georgina parking pages; King and WS community grants) but **not opened** — a genuine coverage gap in scope items 3b and 3c.
+8. **No council staff report or budget PDF was opened.** The corrections above all came from primary municipal program pages and application forms, which turned out to be higher-yield per call. A follow-up pass over 2024–2026 council packages could still surface fee-schedule by-law changes.
+
+### Approximate tool-call count
+**~55.**

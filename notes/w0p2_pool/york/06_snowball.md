@@ -452,3 +452,201 @@ not a row.** Superseding candidate 1 above, which I wrote before the registry ch
 - **Method note for the runbook:** the failed domain probe went straight to **Wayback CDX** per the
   brief's rule, and CDX did three things a domain probe could not — dated the death, named the
   owner from an image path, and yielded two live entity leads from archived URL slugs.
+
+## 12. ⭐ FRANCOPHONE (axis b) — AFRY, Association des francophones de la région de York
+- **What it is:** York Region's own francophone community organisation, operating since 1994 —
+  daycares, summer camps, newcomer settlement, community events, and a **free French-language
+  mental-health support service**.
+- **Who runs it:** Association des francophones de la région de York (AFRY). Charity / community org.
+- **Catchment, in the source's words:** AFRY's own home page names **Vaughan, Aurora and Richmond
+  Hill** with *"13+ points de service"*; press coverage of its settlement centre describes it
+  serving *"nine municipalities in York Region, including King, Vaughan, Richmond Hill, Markham,
+  Whitchurch-Stouffville, Aurora, Newmarket, East Gwillimbury and Georgina"*. ⚠ The nine-municipality
+  claim comes from press, not from AFRY's own site — **cite the three it names itself, note the nine.**
+- **Disability hook — the mental-health service, eligibility QUOTED from `afry.ca/sante-mentale/`:**
+  *"Toute personne francophone ou francophile ayant besoin de soutien dans la région de York"* and
+  *"Nouveaux arrivants francophones francophiles de la région de York"*. What it provides, quoted:
+  *"Un espace d'écoute, de soutien et d'accompagnement pour la communauté francophone"* — mental
+  health needs assessment, information and resource orientation, wellness workshops (stress,
+  anxiety, adaptation, parenting, isolation), **personalised support, case management**, and
+  *"Accès à des séances de thérapie"* (free subject to eligibility criteria).
+  ⚠ **Honest scope call:** this is general mental-wellness and navigation support, **not** a serious-
+  mental-illness or disability service, and the page names **no disability, handicap, besoins
+  particuliers, développement or autisme**. Per the project's disability-relevance rule this is
+  **routing knowledge for a francophone family, not a benefit row** — but it is the ONLY French-
+  language mental-health and navigation door in York, which makes it worth carrying as a resource.
+- **Cost, quoted:** *"Service gratuit, confidentiel et sécurisant"*.
+- **Ages:** garderies 0–12, camps 6–12; the mental-health service publishes **no age gate**.
+- **How to apply:** *"Prendre rendez-vous"* booking on the page.
+- **URLs:** `https://afry.ca/` — LOADED-OK · `https://afry.ca/sante-mentale/` — **LOADED-OK** (after
+  one **429 Too Many Requests**, succeeded on retry) · `https://afry.ca/annuaire/` — **404 (the
+  directory slug cited in a search result is wrong; the real path was not found)** ·
+  `https://afry.ca/sitemap.xml` — **429, Retry-After 3600 — not retried**.
+- **Contact:** **11685 Rue Yonge, Units A305 & A306, 3rd floor, Richmond Hill ON L4E 0K7** ·
+  @afryyork on Facebook/YouTube/Instagram. ⚠ **No phone and no email published on either page I
+  loaded.** → PHONE LEDGER.
+- **Currency evidence:** **"© AFRY 1994–2026"**; events listed for **June 2026**.
+- **Confidence:** HIGH on the entity, catchment, cost and the mental-health service's eligibility
+  prose. LOW on contact completeness (no phone/email found).
+- **New?** NOT in the inventory.
+
+## 13. ⭐ FRANCOPHONE (axis b+c) — the "ON y va" handover: AFRY opened Markham, CLOSED it, and CFGT now runs both York sites
+**This is the francophone axis's real shape, and it is a story of a program that ended and was
+replaced — the pattern the brief says to aim at.**
+- **What happened, with dates:** AFRY inaugurated York Region's **first** francophone EarlyON
+  centre — **Centre ON y va Markham, at École élémentaire catholique Sainte-Marguerite-Bourgeoys,
+  opened 31 January 2020**. Its **last day of activities was 18 December 2020** (Radio-Canada:
+  *"Fermeture du Centre ON y va à Markham : une déception pour les parents"*). **Centre francophone
+  du Grand Toronto (CFGT) subsequently took over**, and *"Le Centre francophone ouvre deux centres
+  ON y va dans la région de York"* — **Kleinburg and Markham**.
+- **The current state, from two sources I loaded:** `centresonyva.com` (the province-wide ON y va
+  portal, **403 to WebFetch, cleared via `r.jina.ai`** — LOADED-OK) lists six CFGT-operated centres,
+  of which **three are York Region: Markham, Kleinburg, and an "ON y va mobile"**. York Region's own
+  EarlyON page (LOADED-OK) publishes both with current schedules: **On y va Markham — 111 John
+  Button Boulevard, Markham L3R 9C1, *"Lundi et mardi de 8h30 à 16h30"***; **On y va Kleinburg —
+  École élémentaire La Fontaine, 10110 Islington Avenue, Woodbridge L4H 3N5, *"Mercredi et jeudi de
+  8h30 à 16h30"***. Contact `centreONYva@centrefranco.org`.
+- **This SETTLES candidate 6's open question:** CFGT operates **both** York sites, not just
+  Kleinburg. **Confidence upgraded to HIGH.**
+- **CFGT itself:** `https://www.centrefranco.org/services` — LOADED-OK. Catchment quoted:
+  ***"région du Grand Toronto (RGT)"***; service points listed are *downtown Toronto, Mississauga
+  (incl. Pearson), North York, Scarborough* + virtual. ⚠ **CFGT's own services page does NOT name
+  York Region, Markham, Vaughan or Kleinburg** — the York link is visible only from York Region's
+  page and from the ON y va portal. **A fetch-only sweep of centrefranco.org would conclude CFGT
+  does not serve York. It does.** Services: santé et santé mentale · aide juridique · emploi ·
+  enfance et famille · établissement et intégration · accès au logement. Copyright **2025**.
+- **Disability hook:** ⚠ **NO-ELIGIBILITY-PROSE.** `centresonyva.com` contains **no mention** of
+  *besoins particuliers, handicap, inclusion* or special needs; neither does york.ca's EarlyON page.
+  → **This independently corroborates finder 04's verified absence A5 and EXTENDS it: York has no
+  adapted/specialized EarlyON stream in French either.** Method: read the province-wide ON y va
+  portal + York Region's own EarlyON page + CFGT's own services index — three sources, none names one.
+- **The asymmetry worth carrying:** **Markham is York's only FLSA-designated area** (O. Reg. 272/25
+  item 6, orchestrator §B7) — yet the francophone EarlyON footprint is **Markham AND Vaughan**, and
+  **nothing in the other seven municipalities**. Designation and service do not line up in either
+  direction. A Newmarket or Georgina francophone family has neither.
+- **Confidence:** HIGH. **New?** NOT in the inventory.
+
+## 14. FEE-FOR-SERVICE (axis d) — Reena, and its published Passport can/cannot-spend list
+**Extends finder 02, which listed neither Reena nor a Passport spend rule.** Reena is one of the
+largest developmental-services agencies operating in York and it is **not in the inventory**.
+- **What it is:** a developmental-services agency delivering residential, day, employment, social
+  and respite programs, within a Jewish cultural framework but explicitly open to all faiths.
+- **Catchment, quoted (Family Handbook):** *"Toronto and York Region"*; programs are published in
+  **Vaughan, Markham, North York, Richmond Hill and Thornhill**.
+- **Disability hook, quoted:** supports *"individuals with developmental disabilities"* within a
+  framework of Jewish culture and values, and *"recognizes the importance of providing supports to
+  individuals of all faiths."* Community Participation eligibility, quoted from its own program
+  page: *"Individuals with complex needs, mental health diagnoses, Supported Individual Living
+  (SIL), and seniors"*.
+- **⭐ THE FEE-FOR-SERVICE ANSWER, QUOTED:** *"Reena's Residential and Family Supports Department is
+  the first point of entry into our range of **fee-for-service day programs, including the Pathways
+  and Channels programs**."* **This is the first named, quotable fee-for-service DS route found for
+  York.** Rates are **not published** → PHONE LEDGER.
+- **⭐ THE PASSPORT SPEND RULE, QUOTED from Reena's Family Handbook — this is the "what can I
+  actually buy" answer Antonio cannot currently give:**
+  - **CAN be used for:** *"Community Participation And Activities of Daily Living…Programs, classes
+    and supports that help develop independence, social and life skills; Participation in community
+    activities and events; Pre-employment and employment supports; Transportation"*.
+  - **CANNOT be used for:** *"Housing and home maintenance; Household items and electronics;
+    Personal need items…Fee for therapies…Assistance devices and specialized equipment; Services
+    covered by ODSP"*.
+  ⚠ **This is an AGENCY's restatement of a PROVINCIAL rule, not the rule itself.** It is a strong
+  lead for a Passport deep-dive; **verify against MCCSS's own Passport guidelines before shipping
+  it as the rule.** (Flagged to the critic.)
+- **The York application route, quoted:** *"If your family member is 16 years of age or older, you
+  may apply for services in: Toronto through DSO Toronto at 1.855.372.3858; **York Region through
+  DSO Central East Region at 1.855.277.2121**"* — an independent confirmation of the DSO CER route
+  we already carry, from an agency's side.
+- **Named programs:** Café Lundi · Creative Arts · **Channels North & South** · **Pathways North &
+  South** · Reena Day Options/Battle Centre · **Older Adult Program (Schwartz Reisman Centre)** ·
+  **Residential Respite** · Special Olympics programming. Plus, from the Support Services page:
+  **Reena Residential Respite Services** — *"Respite is available for children and young adults
+  starting at age 7"*, children 7–17 and *"individuals aged 18+ with moderate to independent
+  needs"*, **Friday–Sunday**; and **Chai-Tikvah Mental Health Services** (Club Simcha, Mondays
+  11:30–1:30; The Bagel Club, Fridays 11–1).
+- **How to apply:** 4 steps published — *"Contact Us"* (a social worker responds) → *"Intake
+  Session"* → *"Program Schedule"* (response within 2 weeks if approved) → *"Get Started!"*.
+  For government-funded residential/day services and Passport: via DSO CER.
+- **URLs:** `https://www.reena.org/` — LOADED-OK · `/programs-housing/community-participation-programs/`
+  — LOADED-OK · `/programs-housing/support-services/` — LOADED-OK ·
+  `https://reena.org/wp-content/uploads/2023/10/Family-Handbook_Accessible.pdf` — **LOADED-OK via
+  `r.jina.ai` (PDF returned as text)**.
+- **Contact:** **905.889.6484 · info@reena.org**; Respite — Grace Ceron, Supervisor,
+  **(905) 889-2690 x2115 · Reenarespite@reena.org**; Mental Health — **(905) 889-6484 x2999 ·
+  socialworkintro@Reena.org**. ⚠ **No street address published on any page I loaded** → PHONE LEDGER.
+- **Currency evidence:** site copyright **"2012-2026"**; a live news item *"Reena Welcomes Ontario's
+  Investment in Developmental Services"*; handbook dated by its upload path **2023/10**.
+- **Confidence:** HIGH on entity, catchment, disability hook, the fee-for-service statement and the
+  contact set. MEDIUM on the Passport can/cannot list (agency restatement, see caveat).
+- **New?** NOT in the inventory. Finder 02's *unverified* list mentions *"Reena (York presence)"*
+  only — **this is the work-up, and it lands the axis-(d) answer 02 was still looking for.**
+- ⚠ **De-duplication note:** finder 02 lists **Schwartz Reisman Centre (Vaughan)** separately in its
+  unverified list. Reena's **Older Adult Program runs AT the Schwartz Reisman Centre** — check
+  before creating two rows.
+
+---
+
+# VERIFIED ABSENCES (method named for each)
+
+**AB1. There is NO Indigenous Friendship Centre in York Region, and no OFIFC member centre publishes
+a York catchment.** *Method:* (i) `centralhealthline.ca/listServicesDetailed.aspx?id=10071&region=YorkRegion`
+— the **regional healthline's own taxonomy node "Health Centres and Programs for Indigenous
+Peoples" for York Region**, read in full: it returns **exactly ONE service located in York Region**
+(Chippewas of the Georgina Island Health Centre, Box N-13 RR 2 Sutton West L0E 1R0, 705-437-4242)
+and 14 located outside serving York — **no friendship centre among them**; (ii) `ofifc.org` —
+the association names no York centre and publishes its directory only as a map; (iii) the nearest
+centre, **Barrie Native Friendship Centre** (175 Bayfield St, Barrie L4M 3B4, 705-721-7689,
+`g.sutherland@bnfc.ca`), states its purpose as serving *"the Aboriginal and non-aboriginal
+communities in **Barrie**"* — **York, Georgina, Keswick and Newmarket are not named on its page.**
+Three sources, one of them the definitive regional index. **The absence is real.**
+
+**AB2. There is NO Aboriginal Health Access Centre / Indigenous Primary Health Care Council member
+with a York Region catchment.** *Method:* the same healthline taxonomy node returns no AHAC for
+York; and the nearest candidate — **Mamaway Wiidokdaadwin** (BANAC's Indigenous interprofessional
+primary care team, Barrie/Orillia/Beausoleil) — states its catchment verbatim as
+***"residents of North Simcoe and Muskoka"***, with **York not mentioned**. `iphcc.ca` member-list
+slugs `/indigenous-primary-health-care-organizations/` returned **404**. **York's only in-boundary
+Indigenous health service is the Georgina Island Health Centre** — which is on-reserve, ferry-gated
+(§B9), and therefore unreachable for the off-reserve Indigenous population of the other eight
+municipalities.
+
+**AB3. York has no adapted / specialized EarlyON stream in FRENCH either.** *Method:* read (i) the
+province-wide ON y va portal `centresonyva.com` (via `r.jina.ai` after a 403) — **no mention of
+besoins particuliers, handicap, inclusion or special needs**; (ii) York Region's own EarlyON page —
+same; (iii) CFGT's own services index — same. **This corroborates and extends finder 04's absence
+A5 from an independent direction.**
+
+**AB4. `helpwithaddictions.ca`'s Community Support Directory names NO Indigenous-specific and NO
+francophone-specific service.** *Method:* read the directory page in full — all nine entries are
+generic (211 ×3, ConnexOntario, Health811, three distress lines, and the dead Up Hub). Recorded
+because it is a *funded York agency's* published referral list, so its silence is itself a fact
+about what York routes to.
+
+---
+
+# WHAT I COULD NOT SETTLE (flagged honestly, not asserted)
+
+1. **O. Reg. 398/93 (Designation of Public Service Agencies) — York entries: BLOCKED, NOT ABSENT.**
+   `ontario.ca/laws/regulation/930398` returns **HTTP 200 and 54,247 bytes of HTML containing only
+   1,681 characters of text** — I stripped the tags locally and grepped: **the strings "York",
+   "Markham", "Vaughan", "Richmond Hill", "Newmarket", "Aurora", "Georgina" and even "Schedule" all
+   return ZERO hits, because the Schedule is not in the HTML at all.** e-Laws is a JS app (the
+   orchestrator hit the same wall in §B7). CanLII: **403 to WebFetch**, and **`r.jina.ai` returned a
+   CAPTCHA notice**. **I make NO claim about whether any York agency is designated under 398/93.**
+   → **Hand to the browser lane.** This is the single named piece of my francophone assignment I
+   could not close.
+2. **Southlake's community resource guide.** The old `southlakeregional.org` "Patient & Family
+   Resources in the Local Community" page is unreachable by three methods and the org has rebranded
+   to `southlake.ca`, where no equivalent exists in the nav. Per the relaunch rule: **URL MOVED,
+   not "guide ended"** — unresolved. In Toronto this exact surface produced three shippable rows.
+3. **New Leaf's fee-for-service TERMS** — settled as *not published* (see corrections file), but the
+   rates themselves are phone-only.
+4. **Kinark has no published York street address**; **Reena publishes no street address**; **AFRY
+   publishes no phone or email.** All three → phone ledger.
+5. **Youthdale Treatment Centres — York Region (Aurora)**, recovered from the dead Up Hub
+   directory's archived URL slugs. Real entity, but I did not verify the Aurora site is still open.
+6. **NCFST's York catchment.** A 211 summary says NCFST *"serves Toronto and Durham, Peel and York
+   Regions"*, but ⚠ **the "York" locations a search surfaced (20 Bansley Ave M6E; 1290 Weston Rd)
+   are in the FORMER CITY OF YORK, Toronto — the exact namesake collision the brief warns about.**
+   NCFST does appear in the York healthline node as an outside-serving body (30 College St,
+   416-969-8510). **Treat as in-catchment-from-outside, NOT as having a York Region site.**

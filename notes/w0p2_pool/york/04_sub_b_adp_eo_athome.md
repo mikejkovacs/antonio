@@ -367,3 +367,292 @@ faceted to York Region → one record opened end-to-end to test whether "authori
 third-party directory record.
 
 ---
+
+## ITEM 3 — Employment Ontario Service System Manager for York — **SETTLED, then handed back to Finder 04**
+
+Finder 04 completed this item itself and instructed me (2026-08-19, mid-run) to spend nothing further
+on it. My independent findings agreed with the parent's on every point, so I record them here only as
+corroboration — the parent's write-up is authoritative.
+
+**SSM for the York catchment: WCG International Consultants Ltd. (brand: EOWorks / "Employment Ontario York").**
+
+Primary ministry source, quoted from the Employment Ontario Partners' Gateway rollout table:
+`https://eopg.labour.gov.on.ca/en/programs/integrated-employment-services/questions-and-answers/province-wide-rollout/`
+(loaded 200)
+
+| Catchment | Service System Manager | IES start date |
+|---|---|---|
+| **York** | **WCG INTERNATIONAL CONSULTANTS LTD** | **Apr 2023** |
+
+(For orientation, same table: Hamilton–Niagara Peninsula = Fedcap Canada, Jan 2021; Muskoka–Kawarthas
+= Fleming College, Jan 2021; Peel = WCG, Jan 2021; Halton = Fedcap, Apr 2023; Stratford–Bruce = County
+of Bruce, Apr 2023; Kingston–Pembroke = Serco, Oct 2023; Durham = Region of Durham, Jan 2024;
+Kitchener–Waterloo–Barrie = Serco, Jan 2024; London = City of London, Jan 2024; Ottawa = WCG, Jan 2024;
+Windsor–Sarnia = City of Windsor, Jan 2024; Northeast / Northwest / Toronto = TBA in this table.)
+
+**So York's go-live date IS published: April 2023.**
+
+WCG's own confirmation, quoted — `https://wcgservices.com/our-programs/employment-ontario-service-system-manager/` (loaded 200):
+> "As the SSM for the Peel, York, Ottawa and Toronto catchment areas, we work closely with local
+> Service Providers"
+
+Central contact for the delivery network: **1-888-353-8140**, ServiceCentre@eoworks.ca, `https://eoworks.ca/` (loaded 200).
+
+### York Region delivery sites I independently enumerated
+`https://eoworks.ca/jobseekers/locations/` (loaded 200 but the location list is **JS-injected** —
+static fetch returned only "Loading…"). Defeated with the text proxy
+`https://r.jina.ai/https://eoworks.ca/jobseekers/locations/` (loaded 200), which rendered the roster:
+
+| Provider | York address |
+|---|---|
+| ACCES Employment | 8500 Leslie Street, Suite 470, Markham, ON L3T 7M8 |
+| Achēv | 420 Hwy 7 East, #204B, Richmond Hill, ON L4B 3K2 |
+| AFRY (Association des Francophones de la Région de York) | 9131 Keele Street, Vaughan, ON L4K 2N1 |
+| Job Skills | 4961 Highway 7, Unit 100/101, Markham, ON L3R 1N1 |
+| Job Skills | 155 Riverglen Drive, Unit 7, Keswick, ON L4P 3M3 |
+| Job Skills | 70 Innovator Avenue, Unit 5, Stouffville, ON L4A 0Y2 |
+| **March of Dimes Canada** | 13311 Yonge Street, Suite 202, Richmond Hill, ON L4E 3L6 |
+| Thornhill Employment Hub | 8199 Yonge Street, Unit 101B, Thornhill, ON L3T 2C6 |
+| YMCA of Greater Toronto | 10610 Bayview Avenue, Unit 12, Richmond Hill, ON L4C 3N8 |
+
+The site also exposes a **"Disability Jobseeker Support"** filter on the locations page — i.e. the
+disability stream is a first-class facet of the SSM's own finder, not an afterthought.
+**March of Dimes Canada** is the clearest disability-specific provider on the York roster (the parent
+adds Achēv, Corbrook and Deaf Services as also carrying disability designations).
+
+**Phone numbers are not published per-location on eoworks.ca.** I recovered Job Skills' directly from
+`https://www.jobskills.org/contact-us/` (loaded 200):
+- Newmarket (head office): 14-130 Davis Drive, Box 34, Newmarket, ON L3Y 2N1 — **905-898-5138**
+- Newmarket, "Right Fit for You" program: same address — **905-235-5255**
+- Markham: 4961 Highway 7, Units 100–101, Markham, ON L3R 1N1 — **905-948-9996**
+- **Keswick (Georgina):** 155 Riverglen Drive, Unit 7, Keswick, ON L4P 3M3 — **905-476-8088**
+- **Stouffville (Whitchurch-Stouffville):** 70 Innovator Avenue, Unit 5, Stouffville, ON L4A 0Y2 — **905-640-3909**
+- Welcome Centre – Markham North: 8400 Woodbine Ave, Suite 102-103, Markham, ON L3R 4N7 — 289-846-3645
+
+Job Skills' site lists "Persons with disabilities" as a distinct service category under both Job Seeker
+Services and Self-Employment Services. Note Job Skills is the provider that actually reaches the
+**northern and rural** municipalities (Keswick = Georgina; Stouffville = Whitchurch-Stouffville) —
+useful, because every other York provider sits on the Yonge/Hwy 7 spine.
+
+Per instruction: **ODSP Employment Supports was not investigated.** Zero calls spent on it.
+
+`https://eoworks.ca/service-providers/` → **404** (no such path; the roster lives under /jobseekers/locations/).
+
+Confidence: **HIGH** on the SSM identity and the April 2023 go-live (ministry table). **HIGH** on the
+nine site addresses. **MEDIUM** on completeness of the roster — the parent counts 12 providers, I
+rendered 9 rows, so my list is a subset, not the whole roster.
+
+---
+
+## ITEM 4 — ODSP offices serving York Region
+
+### What it is
+The Ontario Disability Support Program income-support caseload for York Region residents is
+administered by the **Ministry of Children, Community and Social Services (MCCSS)** — note the
+rename from Ministry of Community and Social Services / Ministry of Children and Youth Services.
+
+### ⭐ The finding: York Region is served by ONE ODSP office, in Newmarket
+Not three. The assignment anticipated offices in Newmarket, Richmond Hill/Markham and Vaughan; the
+dated directory record shows a **single** York office whose own "Areas Served" field is the whole region.
+
+**Ontario Disability Support Program — Newmarket Office (MCCSS)**
+- **Address: 17125 Leslie Street, Unit 101, Newmarket, ON L3Y 8E4** (cross street: Yonge St & Davis Dr)
+- **Phone: 905-868-8900**
+- **Toll-free: 1-877-669-6658**
+- **Fax: 905-715-7662**
+- **TTY: 905-715-7759**
+- **Hours: Monday–Friday, 8:30 a.m. – 5:00 p.m.**
+- **Areas Served (quoted field): "York Region"**
+- Eligibility (quoted): *"Adults 18 years and older with a verified physical or mental disability
+  expected to last a year or more, must live in Ontario"* and meet financial criteria. The record adds
+  that employment supports are available to Ontario residents **16+** with qualifying disabilities.
+- Application route (quoted): *"Call to arrange a meeting or apply online"* at ontario.ca.
+  **Application Line: 1-888-999-1142** (toll free); **Application Line TTY: 1-800-387-5559**.
+- Source page: `https://211central.ca/record/69796449/` (loaded 200) — **Last Updated December 4, 2025.**
+  Record title: "Ontario. Ministry of Children, Community and Social Services – Ontario Disability
+  Support Program, Newmarket Office".
+
+Corroborated by the John Howard Society of Ontario's referral directory, which lists the same site as
+the **"Newmarket Regional Office (ODSP)"** — `https://johnhoward.on.ca/referrals/newmarket-regional-office-odsp/`
+(surfaced in search; **not individually loaded by me** — treat as a pointer, not as verified).
+
+### ⚠ A CONFLATION TO AVOID — "Access York" is NOT ODSP
+A search surfaced "Access York … offices in Richmond Hill, Markham and Vaughan … 1-877-464-9675" in
+an ODSP-flavoured result. **Access York is the Regional Municipality of York's own contact centre for
+Ontario Works and regional social services — it is not an ODSP office and does not administer ODSP.**
+Anyone building rows from search snippets will get this wrong. ODSP is provincial (MCCSS); Ontario
+Works in York is delivered by the upper-tier Region. Flagging it explicitly because the project's
+CMSM/city-split note makes exactly this distinction load-bearing.
+
+### Central / non-office routes (the ones most York clients actually use)
+- **MyBenefits** — the online self-serve channel for reporting income, updating address, viewing
+  payments: `https://www.ontario.ca/page/mybenefits` (**not loaded by me this run** — carried from the
+  record's "apply online at ontario.ca" instruction; verify before shipping).
+- **ODSP application line: 1-888-999-1142** / TTY 1-800-387-5559.
+- Office direct line 905-868-8900 for an existing York caseload.
+
+### URLs, with load status
+| URL | Status |
+|---|---|
+| https://211central.ca/record/69796449/ | 200 — full record, Last Updated 2025-12-04 |
+| https://www.ontario.ca/page/social-assistance-office-locations | **307 → http://www.officelocator.mcss.gov.on.ca/?redirect_id=…&redirect_year=2022** |
+| http://www.officelocator.mcss.gov.on.ca/?redirect_id=…&redirect_year=2022 | **FAILED — "unable to verify the first certificate"** (TLS chain error, not a 404) |
+| https://www.officelocator.mcss.gov.on.ca/ | **FAILED — same TLS certificate error** |
+| https://www.ontario.ca/page/ontario-disability-support-program-odsp-offices | 404 — no such page |
+| https://www.centralhealthline.ca/listServices.aspx?id=10047&region=YorkRegion | 200 but empty: *"We are sorry, but there are currently no service records for the category selected."* (wrong category id — that's Consumer Services) |
+
+⚠ **The ministry's own office locator is currently unreachable over TLS** (`officelocator.mcss.gov.on.ca`
+presents an incomplete certificate chain). That is a *transport* failure, not evidence the locator is
+gone — ontario.ca still 307s to it, which means the ministry still considers it live. Per the
+renaming/bot-block rule this must be confirmed in a real browser before anyone concludes anything from
+it. **This is the single biggest gap in Item 4:** I could not independently confirm from the ministry
+itself that Newmarket is York's only ODSP office. The claim rests on the 211 Central record's
+"Areas Served: York Region" field (dated 2025-12-04), which is strong but is one source.
+
+### Confidence
+**HIGH** on the Newmarket office's existence, address, phones, hours, eligibility prose and intake
+line — a dated record from the region's official 211 body.
+**MEDIUM** on "Newmarket is the ONLY ODSP office serving York Region" — well-evidenced by the
+Areas-Served field, but unconfirmed against the ministry locator, which failed on TLS. Someone should
+re-probe `officelocator.mcss.gov.on.ca` in a real browser.
+
+### How I found it
+ontario.ca office-locator path (307 → ministry locator → TLS failure), then fell back to the regional
+211 body's dated record, then a deliberate check on whether the Richmond Hill / Markham / Vaughan
+"offices" surfaced by search were really ODSP (they were not — they are Access York).
+
+---
+
+## ITEM 5 — Ontario Renovates / York Region Home Repair Program — **NOT COMPLETED**
+
+Budget exhausted before I reached this. **No fetches performed. Nothing confirmed, nothing corrected.**
+The project's existing "York Region Home Repair Program" row is neither validated nor challenged by me.
+
+Suggested one- or two-fetch route for whoever picks it up:
+- `https://www.york.ca/` housing section → Home Repair Program page (funding maxima, open/closed status)
+- Cross-check against MMAH's Ontario Renovates component of the Ontario Priorities Housing Initiative
+  to confirm the Home Repair Program is the delivery vehicle, i.e. that York's Service Manager
+  (the Regional Municipality of York, which is the CMSM) is the Ontario Renovates deliverer.
+- Watch for an intake window that is **closed** — these programs frequently open for a short annual
+  application period, and "closed today" is not "ended".
+
+---
+
+## ITEM 6 — Special Services at Home (SSAH) local administration in York — **NOT COMPLETED**
+
+Budget exhausted before I reached this. **No fetches performed.**
+
+What I did *not* verify but which should frame the next attempt (flagged as unverified prior, NOT a finding):
+SSAH is provincially administered by **MCCSS regional offices** (the Central East / Central West
+regional office structure of MCCSS, which is a *different* geography from Ontario Health atHome's
+areas and from the Employment Ontario catchments — do not assume they align). Applications go to the
+MCCSS regional office, not to a local agency. Your Support Services Network (YSSN) is York's
+**Passport** agency and a service-provider/broker, which is a distinct role from SSAH administration.
+The likely-correct answer is "administered centrally by an MCCSS regional office; no York-specific
+administering agent" — but that is a **hypothesis, not a verified absence**, and per the evidence bar
+it must not be recorded as one until someone loads the MCCSS regional office list and quotes it.
+
+---
+
+## VERIFIED ABSENCES (with the method named)
+
+1. **There is no public directory of ADP-registered authorizers in Ontario, therefore none for York
+   Region.** Method: loaded the ADP parent page and four device-category child pages plus the
+   health-care-professionals document on ontario.ca. Three separate category pages independently
+   instruct the reader to **email adp@ontario.ca** to be *sent* a list of registered professionals
+   "in your area" — an instruction that only makes sense if no published list exists. This is a
+   positive statement of the substitute method by the program owner, not a failure to find a page.
+   **Status: verified absence, high confidence.**
+
+2. **Ontario Health atHome has no office in seven of York's nine municipalities.** Method: the
+   operator's own `find-my-local-office` tree for the Central area lists exactly three offices
+   (Markham, Newmarket, North York), corroborated by the regional healthline's per-office records.
+   Service is delivered in-home/in-school by travelling care coordinators. **Status: verified absence
+   of *offices*, not of service.**
+
+3. **No York Region municipality is served by Ontario Health atHome Central East.** Method: loaded
+   Central East's office list from both the corporate site and its healthline; enumerated all
+   seven/eight offices; none is in York, and the footprint is Scarborough + Durham + Northumberland +
+   Kawartha Lakes + Peterborough + Haliburton. Combined with Central's own "Areas Served: York Region"
+   this is a two-sided check. **Status: verified absence, high confidence.**
+   *(Parent's addendum: Central **West**'s healthline does carry a "North Etobicoke, Malton, West
+   Woodbridge" facet, so West Woodbridge in Vaughan is a genuine flagged edge. My check did not cover
+   Central West. The conclusion holds for the other eight municipalities and for Georgina/East
+   Gwillimbury.)*
+
+### NOT verified absences — do not record these as absences
+- **Hospital-based ADP clinics in York** (Southlake, Mackenzie Health, Oak Valley Health). I probed
+  and did not find public pages, but I did not exhaust the hospital sites, and one URL
+  (`southlake.ca/programs-and-services/`) simply 404'd — a fetch-only miss. **Re-probe required.**
+- **Whether Newmarket is the only ODSP office in York.** The ministry locator failed on TLS. A
+  transport failure is not evidence.
+- **SSAH local administration** and **Ontario Renovates** — not investigated at all.
+
+---
+
+## HUNT RECORD
+
+### WebSearch queries (10; every one had "Ontario" appended per the disambiguation rule)
+| # | Query | Yield |
+|---|---|---|
+| 1 | Central East LHIN Georgina York Region boundary Ontario home care | Central-LHIN sub-region list incl. "Northern York" + Chippewas of Georgina Island; healthline York facet URL |
+| 2 | "Ontario Health atHome" Central "areas served" York Region Ontario 211 | healthline detailed/York-facet URLs; "serves … York Region and South Simcoe" |
+| 3 | Assistive Devices Program Ontario find an authorizer list clinics ministry | healthline ADP category id=11231; assistivedevicesprogram.ca (third-party) |
+| 4 | centralhealthline.ca "ADP Authorizers" hearing communication aids oxygen Ontario | York/North York ADP facets; no separate hearing/AAC authorizer categories |
+| 5 | Southlake Regional Health Centre Newmarket Ontario assistive devices program clinic seating wheelchair | **empty** — no ADP clinic surfaced |
+| 6 | ADP augmentative communication clinic York Region Ontario children AAC assessment | ⭐ CTN ACCS as an ADP-accredited AAC clinic |
+| 7 | Mackenzie Health Richmond Hill Ontario audiology hearing aid clinic assistive devices ADP | **empty** — only private retail hearing clinics |
+| 8 | Oak Valley Health Markham Stouffville Hospital Ontario outpatient OT seating mobility ADP clinic | **empty** — rehab program only, not ADP-badged |
+| 9 | Children's Treatment Network Simcoe York Newmarket address phone intake Ontario | CTN Richmond Hill hub address; healthline record id |
+| 10 | Employment Ontario Service System Manager York Region catchment area announcement | WCG as York SSM; EOPG rollout page |
+| 11 | WCG Employment Ontario York Region service providers list … | partial — Job Skills, Women's Centre of York Region, RNC (Aurora) |
+| 12 | ODSP office locations Newmarket Richmond Hill Vaughan Markham Ontario … | ⭐ Newmarket ODSP address; **also the Access York red herring** |
+| 13 | 211central.ca ODSP office Richmond Hill OR Markham OR Vaughan York Region record | **BLOCKED — monthly spend limit reached.** Run ended here. |
+
+(13 issued; #13 returned the spend-limit error rather than results, so 12 produced content.
+Well inside the ≤45 shared-tree budget.)
+
+### Fetches (34), including the empty and failed ones
+**Ontario Health atHome:** healthcareathome.ca (**301**, rename proof) · ontariohealthathome.ca (200) ·
+/contact/ (200) · /find-my-local-office/ (200, no addresses inline) · /central/ (200) ·
+/find-my-local-office/central/ (200) · r.jina.ai of the same (200) · /region/central/ (200) ·
+/region/central-east/ (200) · /home-care/ (200) · /making-a-referral/ (200) ·
+/community-care/school-supports/school-support-services/ (200)
+**Healthlines:** centralhealthline listServices id=10121 (200) · …&region=YorkRegion (200) ·
+r.jina.ai of the same, for record ids (200) · listServicesDetailed id=10121 (200) ·
+displayService id=130331 Markham (200) · id=218969 Newmarket (200) ·
+**displayservice id=10121 (404 — category id used as a record id, my error, not a dead program)** ·
+displayService id=131630 Wellwise (200) · displayservice id=130350 CTN (200) ·
+listservices id=11231&region=YorkRegion via r.jina.ai (200) ·
+listServices id=10047&region=YorkRegion (**200 but empty — wrong category**) ·
+centraleasthealthline listServicesDetailed id=10121 (200)
+**ADP / ontario.ca:** /page/assistive-devices-program (200) ·
+/document/assistive-devices-program-health-care-professionals (200) ·
+**/page/mobility-aids-wheelchairs-and-scooters (404)** · /page/mobility-aids (200) ·
+r.jina.ai /page/mobility-aids (200, vendor table only partly rendered) · /page/communication-aids (200) ·
+**/page/hearing-aids-and-other-hearing-devices (404)** · **/page/hearing-aids (404)** ·
+/page/hearing-devices (200) · /page/home-oxygen-therapy (200)
+**AAC / CTN:** ctnsy.ca ACCS page (200) · **ctnsy.ca/Contact-Us.aspx (TIMEOUT 60s)** ·
+**ctnsy.ca/en/contact-us.aspx (404)** · assistivetechnologyclinic.ca AAC page (200, no York catchment)
+**Hospitals:** **southlake.ca/programs-and-services/ (404)**
+**Employment Ontario:** wcgservices.com SSM page (200) · eopg.labour.gov.on.ca province-wide-rollout (200) ·
+eoworks.ca (200) · eoworks.ca/jobseekers/locations/ (**200 but JS-injected, "Loading…"**) ·
+r.jina.ai of the same (200, roster rendered) · **eoworks.ca/service-providers/ (404)** ·
+jobskills.org/contact-us/ (200) · **marchofdimes.ca/en-ca/programs/es/eo (200 but empty body)**
+**ODSP:** ontario.ca/page/social-assistance-office-locations (**307** → ministry locator) ·
+**officelocator.mcss.gov.on.ca (TLS: "unable to verify the first certificate")** ·
+**www.officelocator.mcss.gov.on.ca (same TLS failure)** ·
+**ontario.ca/page/ontario-disability-support-program-odsp-offices (404)** · 211central.ca/record/69796449/ (200)
+
+### Tool-call count
+**~57 tool calls total** — 13 WebSearch, ~40 WebFetch (including the 8 × 404, 2 × TLS failure,
+1 × timeout, 1 × 307, 1 × 301, 2 × empty-body/empty-category), 1 ToolSearch, 1 Bash mkdir,
+and 4 file writes/appends. The run terminated on the account's monthly spend limit, not on task
+completion — Items 5 and 6 were never started.
+
+### Note on the failure mode
+Three of the four ontario.ca 404s were me guessing slugs (`/page/hearing-aids`,
+`/page/hearing-aids-and-other-hearing-devices`, `/page/mobility-aids-wheelchairs-and-scooters`). Slug
+guessing on ontario.ca is cheap but noisy; the ADP parent page's own child links would have been the
+correct first move and would have saved three calls. Recording this so the next runner starts from the
+parent page's link list rather than from guesses.
