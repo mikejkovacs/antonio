@@ -138,13 +138,105 @@ Top-level topic ids on this instance, for future sweeps: 470 Food · 500 Homeles
 
 ## STEP 4 — KEYWORD BATTERY (supplement only, per the brief)
 
-68 queries, York anchor, `sd=40`, each run to exhaustion. Counts recorded in
-`02_211index_hunt_queries.md` (companion file). **None hit 480.**
+67 queries, York anchor, `sd=40`, each run to exhaustion. **Every count — including the empties —
+is recorded in the companion file `02_211index_hunt_queries.md`.** **None hit 480.**
 
 **Caveat I record against myself:** multi-word `searchTerms` are **OR-matched, not phrase-matched**.
 So `caregiver support` is a loose union, not a count of caregiver-support programs. The
 single-concept queries and the taxonomy nodes are the trustworthy slices; the broad multi-word ones
 were used as recall insurance only, never as a count.
+
+### ⚠ A FALSE CAP AT 145 — worth recording for the runbook
+`supportive housing` returned **exactly 145**, the number the shared brief warns about (Halton's
+CIOC instance). **It is a coincidence here, and I checked rather than assuming:** page 7 = 20
+records, page 8 = **5**, page 9 = 0. A partial page 8 means natural termination, not a ceiling.
+The Toronto pass hit the same coincidence at 146 on a different query. **The 145 in the brief is
+Halton-specific and should not be pattern-matched on other instances** — measure, then decide.
+
+---
+
+## STEP 5 — THE ASSIGNED EXTRA AXIS: the OAP PROVIDER LIST, ENUMERATED IN FULL
+
+The brief assigned "fee-for-service developmental-services agencies serving York" as an extra axis
+because **Toronto measured it at zero coverage**. I enumerated the province's Ontario Autism Program
+Provider List completely.
+
+- `https://www.oapproviderlist.ca/search/` → **301** → `https://oapproviderlist.ca/search/` — **LOADED-OK**.
+- The results are **AJAX-paginated**; `?page=N` on the HTML page is inert and silently returns page 1
+  every time. **This is a trap: a fetch-only agent paginating by query string would collect page 1
+  a hundred times and believe it had enumerated the list.** I caught it by diffing page 1 and page 2
+  (identical first three names).
+- Recovered the real interface from the site's own assets: `wp-content/themes/digia/assets/js/search.min.js`
+  gave the action name `digia_search`, and the inline `digia_ajax` object gave the endpoint and nonce.
+
+| thing | value |
+|---|---|
+| endpoint | `POST https://oapproviderlist.ca/wp-admin/admin-ajax.php` |
+| params | `action=digia_search`, `nonce=<from digia_ajax>`, `page=<N>`, plus optional `address`/`distance`/`lat`/`lng`/`services`/`features`/`languages` |
+| page size | 10 listings |
+| pages | **103** |
+
+**Result: all 103 pages pulled → 1,026 clinician listings → 1,345 organisation blocks → 722 distinct
+organisations → 101 with a York Region address.** Full list at `oap_york.txt`.
+
+Caveats recorded against myself:
+- The list is **not name-normalised**. Kinark appears under **8 spellings**, Superminds 3, Autism in
+  Mind 3, Centre for Behaviour Health Sciences 3. A raw distinct-org count overstates.
+- **"Private Practice" (16) and "Self Employed"/"Self-Employed"/"Self-employed" (27) are placeholder
+  org names for independent clinicians**, not organisations, and were excluded.
+- Positive control: **Kerry's Place Autism Services**, which we already carry, appears with 6 listings
+  — evidence the enumeration and the inventory intersect correctly.
+
+---
+
+## SUB-AGENT A — ⚠ FAILED. Declared honestly.
+
+**Sub-agent A ("fee-for-service developmental-services agencies serving York"), model opus, one level
+deep, was TERMINATED MID-RUN by the account's monthly spend limit** — the same constraint that
+stopped W0 Part 2 earlier. It wrote only a 10-line stub (`02_211index_sub_feeforservice.md`) recording
+that it had begun enumerating the OAP list and MyCommunityHub. **It saved no data.**
+
+**I redid the axis myself, locally, with `curl` — at zero API cost** (Step 5 above), and went further
+than the stub reported (it had counted 48 York organisations; the full enumeration gives 101).
+**No second sub-agent was spawned**, both because the brief caps me at 2 and because spawning into a
+hit spend limit would have failed the same way.
+
+**What the stub claimed that I did NOT independently verify:** it said it had also enumerated
+**MyCommunityHub** (37 agencies). I did not reach MyCommunityHub or the DSO Central East agency list.
+**Those two sources remain unswept for York** and are the clearest next step on this axis.
+
+---
+
+## VERIFIED ABSENCES — and the things I deliberately did NOT call absences
+
+**Nothing in this sweep is asserted as a verified absence.** Per the brief, a fetch-only miss is not
+an absence, and every candidate absence I found is refutable or single-sourced:
+
+| candidate absence | why I did NOT assert it |
+|---|---|
+| "York has no learning-disability / adapted-sport / accessible-transport services" (3 taxonomy nodes returned 0) | **Refuted from within this sweep.** Learning Disabilities Association of York-Simcoe (`/record/84591427/`) and ADAPT of Ontario accessible transportation (`/record/69803472/`) both exist. These are index **tagging gaps**. |
+| "Vaughan has no snow-removal assistance" | Single-index miss; the other 8 municipalities all have records, which makes a Vaughan program more likely than not. |
+| "York has no residential care subsidy" | Method: keyword queries + a regex scan of **all 768** cached York record pages for `domiciliary\|residential care subsidy\|per diem\|rest home\|Homes for Special Care` → **1 hit, a seniors residence**. That is one index missing an instrument, not proof it does not exist. **Routed to the CMSM modality.** |
+
+---
+
+## TOOL-CALL COUNT AND BUDGET
+
+- **My own tool calls: ~40** (Bash/Read/Write/Edit/WebFetch/Agent/ToolSearch).
+- **WebSearch calls: 0.** I used **none** of the shared ~200-call agent-tree budget. Per the brief I
+  led with direct URL probing and platform reverse-engineering; search was never needed because the
+  index and the OAP list both yielded to `curl`. **I did not run out of search — I did not use it.**
+- **WebFetch calls: 1** (respiteservices.com).
+- **Network fetches performed locally by my scrapers (no API cost): ~1,400** — 211central results
+  pages + 768 record detail pages + 103 OAP AJAX pages. All cached to disk under
+  `scratchpad/york211/{cache,reccache,oapcache}/`.
+- **Sub-agents: 1 spawned, 1 failed (spend limit), 0 useful output. Work redone locally.**
+
+## ARTIFACTS ON DISK (scratchpad, for a re-run)
+`q.py` (211central paginating scraper) · `rec.py` (record-detail fetcher) · `oap.py` (OAP list scraper)
+· `filt.py` (York address filter: 9 municipalities + communities + 28 FSAs) · `york_orgs.txt` (344 orgs)
+· `final_candidates.txt` (69 orgs with disability eligibility prose, inventory removed) · `oap_york.txt`
+(101 York OAP orgs) · `batch1.json`/`batch2.json` (2,555 distinct records).
 
 ---
 

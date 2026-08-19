@@ -287,11 +287,27 @@ ROUTE: "Intake" and "Family Navigation" are named services on the org site
 URLS: https://www.yorkhills.ca/services/youth-wellness-hubs-ontario/ — LOADED-OK · https://www.yorkhills.ca/services/respite-services/ — LOADED-OK · https://www.yorkhills.ca/ — not directly fetched
 CONTACT: 402 Bloomington Road, Aurora, Ontario L4G 0L9 · 905-503-9560 · toll-free 1-866-536-7608 · yorkhills@yorkhills.ca
 CURRENCY_EVIDENCE: live site with a current YWHO program page
-FINDER_CONFIDENCE: medium — org existence and contact are solid; the MCCSS Lead Agency designation for York child/youth mental health is asserted by third parties but could NOT be confirmed from a provincial source
+FINDER_CONFIDENCE: medium — org existence and contact are solid; ⚠ **the MCCSS Lead Agency claim is now REFUTED, see rationale**
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
-RATIONALE: Found independently by the lead agent (via the YWHO lead-agency question) and by sub-agent A (via York Region's registry, where it co-delivers Child Care Consultation and Watch Wait and Wonder). The settling fact = a provincial or MCCSS source confirming the child-and-youth-mental-health Lead Agency designation, plus an org eligibility page.
-SOURCE_SECTION: 04_provlocal.md — "York Hills Centre"; 04_sub_a_earlyintervention.md — HANDOFF LEADS
+RATIONALE: Found independently by the lead agent (via the YWHO lead-agency question) and by sub-agent A (via York Region's registry, where it co-delivers Child Care Consultation and Watch Wait and Wonder). ⚠ **CORRECTION APPLIED IN-RUN: York Hills is NOT the MCCSS Lead Agency for child and youth mental health in York — Kinark is (record 29). York Hills is one of six designated York Core Service Providers.** Do not ship the Lead Agency claim against York Hills. It is now corroborated as a designated core provider by the accountable body itself, which raises its standing; the outstanding settling fact is an org-level eligibility page.
+SOURCE_SECTION: 04_provlocal.md — "York Hills Centre" and "Kinark Child and Family Services"; 04_sub_a_earlyintervention.md — HANDOFF LEADS
+
+### 29. Kinark Child and Family Services — MCCSS-appointed Lead Agency for child and youth mental health in York
+KIND: designation (provincial structure, local lead agency)
+CATCHMENT: Lead Agency for the "York, Durham, and Haliburton/Kawartha Lakes/Peterborough service areas" — York Region explicitly named
+DISABILITY_HOOK: ⚠ **NO-ELIGIBILITY-PROSE.** This is a system-planning designation, so the page carries no client eligibility criteria. Its in-population relevance is as the routing and accountability body for children's mental health in York and the holder of central intake. Role quoted: "tasked with moving this system-building work forward for children, youth and families", with four focus areas including "streamlining navigation and access"
+AGES: children and youth
+COST: child and youth mental health services in Ontario are free at point of use
+ROUTE: central intake **1-888-454-6275**, Monday–Thursday 9 a.m.–8 p.m., Friday 9 a.m.–5 p.m.
+URLS: https://www.kinark.on.ca/about-us/lead-agency/ — LOADED-OK · https://www.kinark.on.ca/child-youth-mental-health/ — not fetched
+CONTACT: 1-888-454-6275; no street address published on this page
+CURRENCY_EVIDENCE: ⚠ the most recent date on the page is **"2023/24"** (service plan renewal and development engagements) — older than ideal for a currency test. The designation is an MCCSS appointment, which does not churn, but the page is not freshly dated
+FINDER_CONFIDENCE: high on the designation and the provider roster; medium on currency
+ALREADY_CARRIED: no — Kinark is absent from the York inventory despite holding York's Lead Agency appointment and a central intake line, and despite appearing as a York delivery agency for OAP CMEY/ETS, PECE, Child Care Consultation and Bounce Back & Thrive
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ⭐ **The page also publishes a designated "York Core Service Providers" roster — a list from the accountable body, not a directory scrape, which is much stronger evidence than the registry mentions that first surfaced most of these names: Cedar Centre · Family Services York Region · Kinark · Mackenzie Health · Southlake Regional Health Centre · York Hills Centre.** None of the six is in the York inventory; only Mackenzie Health (record 27) and York Hills (record 16) have independent corroboration in this finder's work. Handed to finder 06 to work each to the six-test bar. Found by searching the PROVINCIAL STRUCTURE rather than the agency — the designation was findable only from the structure end, which is textbook for this modality.
+SOURCE_SECTION: 04_provlocal.md — "Kinark Child and Family Services"
 
 ### 17. York Region Centralized Children's Respite Services — York Hills Centre
 KIND: program

@@ -42,3 +42,72 @@ URL: https://www.enrichking.ca/cap (WebFetch LOADED-OK)
 - No income threshold published (MATCHES Antonio's "medium" caveat).
 - Contact 905-833-5321 / 1-800-688-5013 confirmed.
 - Note: page also carries a separate King Community Grant Program, deadline November 1, 2026.
+
+### East Gwillimbury FAIR EG — **STORED URL IS DEAD (404)** — HIGH-VALUE CORRECTION
+- Antonio's `overview_url` = `eligibility_url` = `apply_url` = https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+- WebFetch: **404**. curl with a real Chrome UA + `-L`: **404**. Three URL variants also 404 (`fee-assistance-programs.aspx`, `things-to-do/fee-assistance-program.aspx`, `living-in-eg/fair-eg.aspx`).
+- NOT a bot-block: `https://www.eastgwillimbury.ca/` returns **200** to the same curl call (redirects to /en/index.aspx), so the host answers this client fine.
+- ABSENCE METHOD (named): (a) fetched `https://www.eastgwillimbury.ca/sitemap.xml` — **284 URLs**, keyword-grepped for fee/fair/subsid/assist/accessib/inclus/special — **NO fee-assistance URL present**; (b) 4 direct URL probes, all 404 under a browser UA; (c) Wayback CDX.
+- Wayback CDX (`http://web.archive.org/cdx/search/cdx?url=www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx&output=json&from=2025`) returns:
+  `20250421 200 · 20250811 200 · 20250812 200 · 20251107 200 · 20251224 **301** · 20260210 200`
+  → the page was **live and 200 as recently as 2026-02-10**, and 404s now (2026-08-19). Disappearance is between 2026-02 and 2026-08.
+- **The Town's own live navigation still links to the dead page**: `https://www.eastgwillimbury.ca/en/living-in-eg/activities_and_recreation.aspx` (LOADED-OK) carries link text "Fee Assistance Programs" → `/en/living-in-eg/fee-assistance-program.aspx` with the blurb "Learn more about the fee assistance programs the Town offers for residents of East Gwillimbury."
+- **INTERPRETATION: this is a BROKEN TOWN LINK, not (yet) proof the program ended.** The live site still advertises the program; only the destination page is gone. Antonio must repoint or flag. Do NOT record FAIR EG as terminated on this evidence alone.
+
+### **NEW ROW CANDIDATE — East Gwillimbury Snow Removal Financial Assistance Program**
+- What it is: a $150 grant reimbursing a resident's own snow-removal contractor cost.
+- Who runs it: Town of East Gwillimbury (lower tier).
+- Catchment (source's words): applicants must "occupy the property on which the application is made" in East Gwillimbury; "Only one application per municipal address will be approved."
+- **DISABILITY HOOK — QUOTED ELIGIBILITY PROSE**: *"Be 65 years of age or older at the date of application **or be an applicant with a permanent physical disability**."* — a true disjunctive disability branch with **no age floor**, so in-population (0–65) qualifies via the disability limb.
+- Ages: no minimum on the disability limb; the 65+ limb is the seniors-only alternative.
+- Cost/value: "$150 financial grant"; "75 grants are available" for the 2025/2026 winter season (allocated/capped, not entitlement).
+- Other criteria (quoted): "Not have claimed a credit on any other property for the same winter season."; "Not live in a condominium dwelling whereby all snow removal is the direct responsibility of the condominium corporation."
+- Apply: in person at Civic Centre (19000 Leslie St), Sports Complex (1914B Mount Albert Rd), or Health and Active Living Plaza (160 Jim Mortson Dr). Docs: application form, **proof of age or disability**, proof of payment to service provider, proof of residence. Payment "within four to six weeks".
+- Contact: 905-478-4282 (from the same page).
+- URL: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx — **LOADED-OK**
+- Currency: page names the **2025/2026 winter season** → dated, current.
+- Confidence: HIGH — explicit quoted disability eligibility, dollar figure, cap, and contact all on one live municipal page.
+- Antonio gap check: `data/programs.csv` has snow/windrow rows for **Hamilton, Oakville, Burlington, Milton only** — **no York Region snow program at all**. Genuine new row.
+- How found: sitemap.xml enumeration of eastgwillimbury.ca (284 URLs) while hunting the dead FAIR EG page.
+
+### **NEW ROW CANDIDATE — Town of Aurora Windrow Removal Pilot Program**
+- What it is: Town clears the snow windrow at the end of the driveway for households who cannot.
+- Who runs it: Town of Aurora (Operational Services / winter maintenance), lower tier.
+- Catchment: Town of Aurora households ("per household", "the subject property"), in-person registration at Aurora facilities.
+- **DISABILITY HOOK — QUOTED ELIGIBILITY PROSE**: the under-65 stream requires that *"all occupants of the address over the age of 16 are unable to remove snow"*, evidenced by *"provincial disability permit or doctor's note on letterhead"*. The 65+ stream is the separate seniors limb (*"all occupants of the household must be over 65 years of age and have no other able-bodied occupants residing at the subject property"*).
+- Ages: the disability stream is explicitly UNDER 65 → squarely in-population.
+- Cost: *"$200 non-refundable fee per household"* for 2025/2026 — **but** "Residents enrolled in approved income support programs qualify for full fee exemption with proof" (an income-support/ODSP-style waiver; exact program list to confirm).
+- Apply: in-person only, Aurora Family Leisure Complex / Aurora Recreation Complex / Aurora Town Square, application window Oct 2 – Nov 1 2025; season Dec 1 2025 – Apr 1 2026. "Applications for the 2025/26 windrow program are now closed."
+- Contact: windrows@aurora.ca / 905-727-3123 (same page).
+- URL: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/ — **LOADED-OK**
+- Currency: 2025/2026 season dates on page → current. Council/news corroboration: aurora.ca news post `town-of-aurora-extends-windrow-removal-pilot-program-for-seniors-and-residents-with-disabilities` (in sitemap) = a council-level EXTENSION decision.
+- Confidence: HIGH.
+- Antonio gap check: no York windrow row exists. New row.
+- How found: aurora.ca/sitemap.xml (793 URLs) keyword grep.
+
+### Whitchurch-Stouffville — has NO town-run recreation fee subsidy (evidence-backed)
+- URL: https://www.townofws.ca/town-hall/accessibility/financial-assistance/ — **LOADED-OK**. It is a REFERRAL DIRECTORY, not a town program: it points to *"York Region offers a variety of recreation subsidies for recreation programs, day camps and overnight camps for families that qualify"* (→ york.ca/support/financial-assistance/recreation-subsidies) and to Canadian Tire Jumpstart. No town dollar figure, no town eligibility test.
+- Contact on page: customer.service@townofws.ca / 905-640-1900.
+- ABSENCE METHOD: townofws.ca/sitemap.xml enumerated (**492 URLs**) and keyword-grepped (fee/assist/subsid/inclusi/adapt/special/access/financial) — the ONLY financial-assistance page is the referral page above. So WS residents are routed to the REGIONAL subsidy Antonio already carries (`prog_york_play`), which is the correct answer, not a missing row.
+
+### **NEW ROW CANDIDATE — Town of Newmarket Inclusion and Support Services**
+- What it is: an Inclusion Facilitator assigned to support a person with a disability inside regular Town recreation programs, plus separate adapted programs.
+- Who runs it: Town of Newmarket, Recreation & Culture — Inclusion Services (lower tier).
+- Catchment: Town of Newmarket recreation programs.
+- **DISABILITY HOOK — QUOTED**: the service is for *"people with disabilities through inclusive and adapted programs."*
+- Ages: children, youth and adults (no upper cut stated) → in-population.
+- Cost: Inclusion Facilitator support is *"Offered at no additional cost to the family (program fees still apply)"*. Adapted programs charge normal program fees. Page states financial assistance is available "through York Region and Town's Care Fund" — i.e. it STACKS with CARE and with regional PLAY.
+- Program design (quoted): *"Smaller group sizes, Smaller staff to participant ratios (1:3), Specialized adapted programming, An overall more sensory aware recreation environment"*.
+- How to apply: contact at least two weeks before the program starts; complete the "All About Me" (Inclusion Intake Form).
+- Contact: inclusion@newmarket.ca / 905-953-5300 ext. 2821; recreation line 905-895-5193 (all from the same page).
+- URL: https://www.newmarket.ca/recreation-parks/programs-camps/inclusion-support-services — **LOADED-OK**
+- Confidence: HIGH — explicit disability eligibility prose, cost rule, intake mechanism, contact.
+- How found: newmarket.ca/sitemap.xml (987 URLs) keyword grep.
+- NB this page independently corroborates that CARE is a **Town "Care Fund"** and that the correct CARE contact channel is Recreation/Inclusion, not the Jumpstart Chapter line Antonio currently records.
+
+### LEAD (weak evidence) — Whitchurch-Stouffville "Play Buddies" adapted aquatics
+- URL: https://www.townofws.ca/town-hall/accessibility/special-needs-adapted-recreation/ — **LOADED-OK**
+- Described as *"one on one support in swim classes for those who qualify"*; volunteers assist with swimming and water-safety skills.
+- **NO-ELIGIBILITY-PROSE** — the page never states a disability test in words; the only disability signal is the page's own section title. Ages, cost and criteria are all absent.
+- Contact: inclusion@townofws.ca; customer.service@townofws.ca / 905-640-1900; 111 Sandiford Drive, Stouffville L4A 0Z8. Registration via Active Communities portal.
+- Confidence: LOW-MEDIUM. **A LEAD, not a find** under the evidence bar — needs a source that states the eligibility in words before it becomes a row.

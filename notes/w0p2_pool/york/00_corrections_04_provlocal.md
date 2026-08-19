@@ -192,3 +192,50 @@ cannot represent any of them:
 **Proposed:** flag to whoever owns the geography crosswalk (region-structure audit R6 was deferred).
 This is not a York-only quirk — it is the same shape as Simcoe's NSM/Central split, and it will
 recur in W1/W2.
+
+---
+
+## C10 — York's child and youth mental health LEAD AGENCY is Kinark, not York Hills
+**Severity: MEDIUM-HIGH (a wrong lead-agency attribution mis-routes every children's mental health
+answer for York).**
+
+Third-party sources describe **York Hills** as "the largest children and youth mental health agency
+in York Region", which reads as the lead. **It is not the Lead Agency.** The MCCSS *Roadmap to
+Wellness* appointment for the **"York, Durham, and Haliburton/Kawartha Lakes/Peterborough service
+areas"** is held by **Kinark Child and Family Services** — stated on Kinark's own Lead Agency page
+(`https://www.kinark.on.ca/about-us/lead-agency/` — LOADED-OK), which also publishes the appointing
+ministry and central intake **1-888-454-6275**.
+
+**And the same page publishes the designated "York Core Service Providers" roster** — six agencies,
+from the accountable body rather than a directory: **Cedar Centre · Family Services York Region ·
+Kinark · Mackenzie Health · Southlake Regional Health Centre · York Hills Centre for Children, Youth
+and Families**. **None of the six is in the York inventory.**
+
+**Proposed:** add Kinark with the Lead Agency designation and the central intake line; record York
+Hills as a **Core Service Provider**, not the lead; hand the roster to finder 06.
+
+⚠ **Currency caveat, stated plainly:** the most recent date on Kinark's page is **2023/24**. The
+designation is an MCCSS appointment and does not churn, but the page is not freshly dated and the
+verifier should know that.
+
+---
+
+## C11 — the ADP row needs the ODSP/ACSD 100% uplift and the Ontario Health atHome oxygen link
+**Severity: MEDIUM (a missing cross-reference that changes the dollar answer for exactly our users).**
+Established by sub-agent B from ontario.ca's ADP device pages (all LOADED-OK):
+- General ADP share is **75% covered / client pays 25%**.
+- **100% covered** if the person receives **Ontario Works, ODSP, or Assistance for Children with
+  Severe Disabilities (ACSD)** — i.e. for most of our users the 25% co-pay does not apply, and that
+  is not obvious from the ADP landing page.
+- **Home oxygen is 100%** if you are 65+, in long-term care, on social assistance, **or receive
+  Ontario Health atHome services** — so the `oh_athome_branch` row (C3) *unlocks* full oxygen
+  coverage. A genuine program interaction.
+- Hearing maxima: hearing aids **$500 per side**; FM systems **$1,350**; cochlear implants **$5,444**.
+- Duration test: the disability must require the device **6 months or longer**.
+- Income is **not** a factor in basic ADP eligibility — only in the 75%→100% uplift.
+
+**Proposed:** carry these as interactions on the existing ADP rows, and note the finder-method trap
+alongside: a community index titled **"ADP Authorizers"** may in fact list **vendors**
+(`centralhealthline.ca/listservices.aspx?id=11231` does exactly this — every York entry is a retail
+dealer). **Authorizer ≠ vendor**, and Ontario publishes **no public authorizer directory at all**;
+the ministry's own published method is to email **adp@ontario.ca**.

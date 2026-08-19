@@ -475,3 +475,175 @@ three programs have NO age gate. Exactly the Hamilton-pilot silo pattern.
 - **Disposition:** SHIP as a York service + **DEPTH on `loc_loft_community_services`** — the row currently has no York
   street-outreach arm and no York-facing phone/text.
 - **New?** YES.
+
+---
+
+## ⭐⭐ `residential_care_subsidy` — **SETTLED AS A PROGRAM.** York Region HOUSING WITH SUPPORTS (formerly domiciliary hostels)
+**The Peel naming lead was exactly right, and it is why this was found.** The cell name never appears on york.ca;
+the sitemap has zero hits for `domicil`, `residential-care` or `rest-home`. The program is filed as **"Housing with
+Supports"** at `/support/housing/housing-supports` — a slug that reads like generic housing-help boilerplate.
+**Provenance chain, worth recording as method:** the legacy A–Z index (`/a-z-services`) still carries the old label
+*"Housing with Supports"* pointing at the dead WCM path `/support/housing/housingwithsupports/housingwithsupports`;
+probing `/support/housing/housing-with-supports` → **404**, `/support/housing/housing-supports` → **200**.
+
+- **What it is, quoted:** *"**Housing with supports (formerly domiciliary hostels)** offers housing and daily meals for
+  people who need supervision of their daily living activities. **These are permanent homes for most people who stay
+  there.**"*
+- **Who runs it:** The Regional Municipality of York — Community and Health Services / Social Services. Regional / CMSM.
+  The Region **licenses** the homes: Lodging Bylaw, and it pays the per-diem-equivalent subsidy to the home.
+- **What the money covers, quoted:** *"York Region may be able to offer financial help to pay for housing at a home.
+  This funding is for people who cannot pay the full cost on their own. Assistance covers: **The cost to stay at the
+  home**; **A monthly allowance to cover personal needs expenses**; **The cost of special services offered at the home**."*
+- ⭐ **Disability hook — the eligibility test, quoted VERBATIM AND IN FULL:**
+  > *"To qualify for assistance, individuals must: **Be at least 18 years of age**; **Require supervision in activities
+  > of daily living**; **Not be eligible for long-term care**, and **Require financial help***. They also must either:
+  > **Be the recipient of mental health services or have a mental health diagnosis**; **Have a physical and/or
+  > developmental disability verified by a medical doctor, hospital or referral source**, or **Be a frail, elderly
+  > person**."* (*"*This will be assessed by York Region staff."*)
+
+  **This is a squarely in-scope 18–65 disability program**: two of the three qualifying limbs are a mental health
+  diagnosis and a physical/developmental disability, with a doctor/hospital/referral-source verification route. The
+  "frail elderly" limb is the 65+ one; the other two are not age-capped upward.
+- **Ages:** 18+. No upper limit stated.
+- **Cost / value:** subsidy amount not published; assessed by York Region staff. **No dollar figures on the page** —
+  a verifier should phone Access York for the current per diem and personal-needs allowance.
+- **How to apply — and it is an UNUSUAL route worth carrying, quoted:** *"**Contact the home you are interested in and
+  make an appointment to visit.** The staff will help you decide if the home will meet your needs. They can also help
+  you find out if financial help may be available. When you choose a home, **the home staff will contact York Region**
+  and set up an appointment for you. You will meet with York Region staff to talk about your finances and find out if
+  you qualify for help."* — **the family approaches the HOME first, not the Region.** Anyone who calls the Region first
+  is starting in the wrong place.
+- **Oversight, quoted:** *"All homes undergo inspections conducted by authorized regulatory bodies to ensure compliance
+  with applicable standards and safety requirements."* … *"All homes are supervised 24 hours a day, seven days a week."*
+- **URLs:**
+  - `https://www.york.ca/support/housing/housing-supports` — **LOADED-OK** (curl 200, 224KB)
+  - `https://www.york.ca/fr/support/housing/logements-avec-services-de-soutien` — French version, linked
+  - `https://www.york.ca/support/housing/housing-with-supports` — **404** (the A–Z's legacy label)
+  - `https://www.york.ca/media/107191/download?attachment` — **Lodging Bylaw**, HTTP 200, `filename=Lodging-Bylaw.pdf`,
+    `last-modified: 2022-07-07`, 21 pages, extracted with pypdf: **"THE REGIONAL MUNICIPALITY OF YORK · BILL NO. 74 ·
+    BYLAW NO. 2014-71 · A bylaw to provide for the issuance of licences for lodging houses"**, administered by
+    *"the **General Manager of Social Services** of The Regional Municipality of York"* and the *"Commissioner of
+    Community and Health Services"*. **This is the legal instrument behind the program — the by-law-language route the
+    Peel sweep used, confirmed for York.**
+- ⭐ **THE HOME LIST IS ITSELF A PROVIDER INDEX — 22 licensed homes with addresses and phone numbers**, and three of
+  them state a MENTAL-HEALTH-specific mandate in the Region's own words:
+  - **Halsey Lodge**, 875 Lake Drive East, Jackson's Point L0E 1L0 — 905-722-8001 — *"a home for residents with mental
+    health illnesses who cannot function independently. **It also provides short-term respite care.**"* ⭐ **A respite
+    bed for an adult with mental illness — a `respite_provider` fact for adults, which our York data does not have.**
+  - **Heritage Lodge York Region**, 508 College Street, Newmarket L3Y 6M5 — 905-853-1587 — *"a home for residents with
+    mental health illnesses who cannot function independently."*
+  - **Hillcrest Residential Home**, 208 Prospect Street, Newmarket L3Y 3T3 — 905-895-3231 — same wording.
+  - **Sunnybrook Residential Care Home**, 825 Lake Drive East, Jackson's Point L0E 1L0 — 905-722-3184 — *"offers many
+    social and **job-related activities** in-house and in the community."*
+  - Two homes are flagged **fully accessible**: **Cobblestone Lodge** (15029 Yonge St, Aurora L4G 1M3, 905-841-9390) and
+    **Parkview Manor** (683 Gorham St, Newmarket L3Y 1L5, 905-895-9064).
+  - Gender-restricted homes (material to a placement decision): **Queenview Residential Home** (2729 Doane Rd,
+    Queensville L0G 1R0, 905-478-4817) *"all-female"*; **Brigitta's Residential Home** (128 Arden Ave, Newmarket L3Y 1Z4,
+    905-895-5890) *"all-female"*; **Botsford Place** (445 Botsford St, Newmarket L3Y 1T1, 905-895-3983) *"all-male"*;
+    **Pipe and Slipper Home** (2926 Old Homestead Rd, Keswick L4P 3E9, 905-476-3601) *"family-operated home for males"*.
+  - Full roster by municipality — **Aurora:** Cobblestone Lodge. **East Gwillimbury:** Cedar Lane Residential Home
+    (19704 Holland Landing Rd, L9N 1M8, 905-836-4272) · Country Living Retirement Home (5091 Mount Albert Rd, Mount
+    Albert L0G 1M0, 905-473-2731) · MacDonald House Seniors Inc. (688 Mt. Albert Rd, Holland Landing L9N 1P1,
+    905-715-7785) · The Newmarket Residence (3248 Davis Dr, L0G 1V0, 905-895-9353 — *"Short or long-term placements are
+    available"*) · Queenview · Valley View Rest Home (1345 Ravenshoe Rd, Queensville L0G 1R0, 905-478-2221) · Westwood
+    Manor (9 School St, Holland Landing L9N 1K9, 905-836-9199). **Georgina:** Fairpark Manor (85 Fairpark Lane, Sutton
+    West L0E 1R0, 905-722-8899) · Halsey Lodge · Hilltop Manor Retirement Residence (233 Glenwoods Ave, Keswick L4P 2W7,
+    905-476-4712) · Pipe and Slipper Home · Sunnybrook Residential Care Home · Victoria House (961 Metro Rd N, Keswick
+    L4P 3E9, 905-989-1016). **Newmarket:** Botsford Place · Brigitta's · Brookside Lodge (542 Wellington St, L3Y 3T4,
+    905-853-7342) · Heritage Lodge · Hillcrest · Parkview Manor · Prospect House (137 Prospect St, L3Y 3T3, 905-868-8057).
+  - ⚠ **Geographic reality worth stating to a family: there are NO homes in Vaughan, Markham, Richmond Hill, King or
+    Whitchurch-Stouffville.** Every one of the 22 is in the northern half of the Region (Aurora, East Gwillimbury,
+    Georgina, Newmarket). A Markham family will be placed an hour from home.
+- **Currency evidence:** live page with 22 homes carrying current phone numbers; the governing Lodging Bylaw file was
+  re-served 2022-07-07; the "formerly domiciliary hostels" wording matches the province's post-2013 CHPI terminology.
+- **Confidence:** HIGH.
+- **Modality + provenance:** the STALE legacy A–Z index gave the program's real name → 404 on the legacy slug → the live
+  slug. **Precisely the "A–Z sweep finds what the disability crawl misses" pattern the task predicted.**
+- **New?** YES. **This settles the `residential_care_subsidy` cell as a PROGRAM, not an absence.**
+
+---
+
+## ⭐ THE SERVICE MANAGER'S GRANT LIST — York Region COMMUNITY INVESTMENT FUND (2026 funded projects)
+- **URL:** `https://www.york.ca/business/assistance-non-profits/community-investment-fund` — **LOADED-OK** (curl 200, 257KB).
+  Parent `https://www.york.ca/business/assistance-non-profits` — **LOADED-OK**.
+  Found via the legacy A–Z entry *"Funding for Non-Profits → communityinvestmentfund"*. **Filed under `/business/`, which
+  is why a disability-shaped or `/support/`-shaped crawl never reaches it.**
+- **What it is, quoted:** *"The Community Investment Fund invests in local initiatives delivered by not-for-profit
+  community agencies and other partners. These initiatives target gaps in the delivery of human services, complement or
+  enhance Regional programs and deliver on policy priorities set by Regional Council."*
+- **Currency evidence — dated and live:** an open call, quoted: *"York Region's Community Investment Fund is now accepting
+  applications for Housing Stability projects… Stream One: Supports homelessness prevention and tenancy stabilization;
+  Stream Two: Funds coordinated, targeted supports for people experiencing or at risk of homelessness **with complex
+  needs**."* **"Deadline to Apply: Tuesday, September 1, 2026 at 4:30 pm"** and an info session *"Friday, August 14,
+  2026, from 10:30 a.m. to 11:30 a.m."* — i.e. this page is current to **this month**. (Agency-facing, not family-facing;
+  recorded as currency evidence and as a sector signal, not as a family benefit.)
+- **Why it is a find:** the "2026 Funded Projects" roster is **the Region's own map of who actually delivers mental-health,
+  disability and housing-stability service in York**, with a one-line description of each funded service and a live URL.
+  This is the brief's "a service manager's grant list is itself a program index" pattern, and it produced more York
+  agencies than any other single page on the site.
+
+### Funded projects with an explicit DISABILITY / SERIOUS-MENTAL-ILLNESS hook (quoted) — agencies NOT in the York inventory
+1. ⭐ **VHA Home Healthcare — "Rebound and Reclaim"** — *"Comprehensive cleaning services and ongoing support to
+   **individuals with serious mental illness and/or physical disabilities, at-risk of eviction**."* `https://www.vha.ca/`
+   — **the single most explicitly disability-gated grant on the list**, and a service category (hoarding/heavy-clean
+   eviction prevention for disabled tenants) we carry nowhere.
+2. ⭐ **CHATS (Community and Home Assistance to Seniors) — "Hoarding/Tenancy Risk Reduction Services"** — *"Support to
+   **low-income adults living with mental illness, specifically hoarding disorder**, to achieve sustainable and positive
+   behaviour change that reduces risk of housing loss."* `https://chats.on.ca/` — note the program is **adults**, not
+   seniors, despite the agency's name. **Do not filter CHATS out as seniors-only on the strength of its name.**
+3. ⭐ **LOFT Community Services — "Crosslinks Supported Eviction Prevention"** — *"Individualized and group-based
+   life-enrichment supports tailored towards addressing challenges for **tenants in social housing experiencing complex
+   mental health and addiction challenges** so that they can live sustainably and independently in their communities."*
+   **DEPTH on `loc_loft_community_services`** — a third York-specific LOFT arm (with the Street Outreach Van above).
+4. **Lance Krasman Memorial Centre for Community Mental Health (Krasman Centre)** — *"Peer Support Pathways to
+   Well-being — Peer-based recovery education group services that will provide access to immediate support and mental
+   health resources"* and *"Miijim Taaswin (Food Cupboard) — Enhancing food distribution and access in northern Georgina
+   and Georgina Island First Nation."* `https://krasmancentre.com`. **Corroborates the orchestrator's Streamlined-Access
+   partner lead from a second independent Region source, and adds its legal name and two current funded services.**
+5. **Midaynta Community Services — "Mental Wellness for Housing Stability"** — *"Clinically trained Mental Well-Being
+   Support Worker and a structured **Intensive Case Management** model to serve high-risk clients experiencing **mental
+   health crises alongside housing instability** in York Region."* `https://midaynta.com/`
+6. **Hong Fook Mental Health Association — "Asian Youth Mental Health Clinic Counselling"** — *"Counselling,
+   psychoeducational groups, and community outreach to immigrant youth of Asian ethnicity **aged 12 to 29**, and their
+   families."* `https://hongfook.ca/` — a named age band squarely inside our frame.
+7. **Canadian Centre for Men and Families — "Men's Mental Health and Stabilization Initiative"** — *"Specialized
+   **psychotherapy, case management**, and related supports for vulnerable adult men."* `https://www.menandfamilies.org`
+8. **John Howard Society of York Region** — *"New Paths — Trauma-informed supports for justice-involved individuals…
+   fostering healing, reunification, and **positive mental health** for all family members"* + *"Service Navigator
+   Pilot"*. `https://johnhoward.on.ca/yorkregion/`
+9. **360kids** — *"Black Mental Health & Wellness Counsellor"*, *"Landlord Engagement Specialist"*, *"Youth Mobile
+   Pop-Up Project — Mobile, community-based crisis intervention and prevention through outreach supports for youth at
+   risk of homelessness or criminal involvement, including food security, **mental health and addiction support**, life-
+   skills and pre-employment programming."* `https://www.360kids.ca/` — York's principal youth-homelessness agency.
+10. **CAYR Community Connections** — *"Thrive Together: 2SLGBTQIA+ Youth Wellness Initiative … through **mental health
+    promotion, early intervention**, and life skills development."* `https://cayrcc.org/`
+11. **Chippewas of Georgina Island — "Circle of Care Team"** — *"Culturally grounded mobile wellness team that provides
+    **wraparound mental health and addictions support**, including aftercare, for both on- and off-Georgina Island
+    Reserve Indigenous residents **across York Region**."* `https://georginaisland.com/` — **an Indigenous-specific
+    mental-health service with a Region-wide catchment; York has zero Indigenous-service coverage in the inventory.**
+12. **Blue Door Support Services** — *"Housing For All"*, Affordable Housing Land Trust. `https://bluedoor.ca/`
+13. **The Housing Help Centre (York)** — *"Eviction Prevention Through Information Dissemination, Mediation, Settlement
+    and Re-Housing"*. `https://www.shhc.ca/housing-help-york`
+14. **Inn from the Cold Inc. — "Housing Retention Program"** — case management against repeat homelessness.
+    `https://www.innfromthecold.ca/`
+15. **Family Services York Region** — *"Community Cares South Central Richmond Hill"* + *"Outreach"*. `https://fsyr.ca`
+    (Second independent Region source for this agency — it also appears in the Early Years registry above.)
+16. **Canadian Centre for Housing Rights** — *"Housing Access, Stabilization, and Eviction Prevention — Legal
+    information, advice, system navigation, and referrals to pro bono legal assistance for renters facing eviction and
+    housing insecurity in York Region."* `https://housingrightscanada.com`
+17. **Victim Services of York Region** · **Women's Support Network of York Region** (*"Crisis online chat and texting
+    service"*) · **Yellow Brick House** · **York Region Centre for Community Safety** · **Jewish Family and Child
+    Service of Greater Toronto** (*"Housing Program Worker"*) — GBV/victim-services cluster; disability hook not stated,
+    recorded as routing knowledge.
+18. **Association des Francophones de la Région de York — "Connexion Bien-Être Francophone"** — *"Mental well-being
+    program created by and for Francophones in York Region."* `https://www.afry.ca/` — the French-language mental-health
+    route for York.
+- **Also named (no disability hook — routing knowledge only, do NOT sweep):** Agincourt Community Services Association ·
+  Black Youth Write · Centre for New Immigrant Well-Being · Community Family Services of Ontario · Dnaagdawenmag
+  Binnoojiiyag CFS · ENAGB Youth Agency · Human Endeavour · NACCA · Parents of Black Children · Play Forever · Routes
+  Connecting Communities · Tribe Canada · Women's Centre of York Region · York Region Food Network · York Region Elite
+  Basketball · ACSDC · Anishnabeg Outreach · East Gwillimbury Public Library · Georgina Community Food Pantry · HF Care ·
+  JIAS · MACCA · Odeiwin Foundation · Community Legal Clinic of York Region (already carried).
+- **Confidence:** HIGH that each agency is currently Region-funded (they are on the Region's own 2026 roster with a live
+  URL). **NEEDS-VERIFICATION** on each as a shippable row — the grant description is not the agency's own eligibility
+  prose, and the brief's six tests are not met by a funder mention alone. **Handing the whole block to finder 06.**

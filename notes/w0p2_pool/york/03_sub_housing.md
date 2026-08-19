@@ -1,7 +1,30 @@
 # York Region — Housing stack (CMSM layer) + `residential_care_subsidy`
 
 FINDER 03 / SUB-AGENT B. Date: 2026-08-19. Working notes, W0 Part 2 York sweep.
-STATUS: IN PROGRESS (re-saved incrementally).
+STATUS: COMPLETE.
+
+## Bottom line
+
+| Ask | Verdict |
+|---|---|
+| `residential_care_subsidy` | **PROGRAM FOUND** — "Housing with Supports (formerly domiciliary hostels)", 24 licensed homes, explicit disability eligibility. **NEW ROW.** Per-diem rate not published (method for that negative given in §1b). |
+| Accessible/modified unit route | **NEW ROW** — Request for Modified Accessible Unit (physician-completed), plus a parallel accessible building-selection catalogue, plus a separate HYI in-place **internal transfer on medical grounds**. |
+| Waitlist priorities | SPP (domestic violence/trafficking) only on the public page — but **In-Situ Priority exists and has an explicit disability trigger + a "bridging benefit"**, and the Region's own FAQ wrongly denies it. |
+| COHB | Referral-only, offered by the Region in wait-list order. **2.3-year average wait vs 9.6 years for a subsidized unit.** |
+| Rent/utility assistance | **We carry only half of it** — Housing Stability Program is OW/ODSP-only; the **Homelessness Prevention Program** for everyone else is a MISSING ROW. |
+| Supportive/emergency housing | Many new partner bodies; **Krasman Centre** (peer-run mental health) is the notable one. |
+| Ontario Renovates / home repair | **`prog_york_home_repair_program` does not check out** — York's Ontario Renovates is a provider-side capital-repair loan that closed in 2020. Verify-or-remove. |
+
+### Row actions
+- **ADD** `prog_york_housing_with_supports` (residential_care_subsidy) — §1, §1b
+- **ADD** `prog_york_homelessness_prevention_program` — §5b
+- **ADD** modified/accessible unit access route — §2a/2b (and HYI internal transfer, §2c)
+- **ADD** In-Situ Priority + bridging benefit — §3b
+- **ADD** the three social-work programs, esp. Community Housing Family Support Worker — §2d
+- **CORRECT** `prog_york_housing_stability` — OW/ODSP-only gate, 2-year lockout, own phone line — §5a
+- **CORRECT** `prog_york_housing_subsidy` — $80K income / $75K asset limits, RDSP + disability-trust exemptions, additional-bedroom rule, one-offer rule — §3
+- **VERIFY-OR-REMOVE** `prog_york_home_repair_program` — §7
+- `prog_york_homemakers_services` — verified, genuinely thin at source — §5c
 
 ---
 
@@ -491,7 +514,7 @@ number.
 
 ---
 
-## 7. Homemakers Services (`prog_york_homemakers_services`) — verified, thin at source
+## 5c. Homemakers Services (`prog_york_homemakers_services`) — verified, thin at source
 
 `https://www.york.ca/support/financial-assistance/homemakers-services` — LOADED-OK. Full text:
 
@@ -507,5 +530,467 @@ not named by York.)
 
 ---
 
-*(sections on Housing York Inc. resident info, emergency/transitional housing, home repair /
-Ontario Renovates, COHB, and the per-diem rate follow — work in progress)*
+---
+
+## 1b. Housing with Supports — the operating machinery, from the Region's own 10-Year Plan
+
+Source: **"Housing Solutions: A place for everyone — YORK REGION 10-YEAR HOUSING PLAN, JUNE 2014"**,
+`https://www.york.ca/media/75996/download` — PDF LOADED-OK, 8.78 MB, 32 pages, extracted with
+`pypdf`. **This document is 2014** — treat the *numbers* as historical, but it is the only place
+York publishes the program's internal structure, and the structure is corroborated by the live
+page and the still-in-force 2014 bylaw.
+
+> "The Region funds and administers a domiciliary hostel system that provides supported housing
+> services for people with disabilities and mental health needs."
+
+> "York Region provides support for residents who need supervision of their daily living activities
+> in domiciliary hostels. Domiciliary hostels are an important part of a broad system of housing
+> and supports services for people who are at risk of homelessness. The program includes:
+> - **Licensing over 650 domiciliary hostel beds** through York Region's Lodging House By-law and
+>   monitoring compliance with standards of care for residents
+> - Administering agreements with domiciliary hostel operators to fund **financial support for
+>   board and lodging and a monthly personal needs allowance for about 400 residents**
+> - **Funding for Quality of Life Programs** for domiciliary hostel residents to enhance social
+>   inclusion
+> - Providing a **Regionally-funded clothing allowance** to ensure domiciliary hostel residents
+>   have adequate and weather appropriate clothing
+> - Providing financial and support services to domiciliary hostel residents and making referrals
+>   to appropriate community resources to enable them to maintain their housing"
+
+Scale of historical spend, quoted from the same document's 2002–2012 accomplishments list:
+*"Providing more than $29 million in domiciliary hostel funding for people who need housing with
+supports"*.
+
+**Three components the live web page does not mention and we should carry as operational detail:**
+the **Quality of Life Programs** funding, the **Regionally-funded clothing allowance**, and
+**case-management/referral support** attached to residency. A family placing someone should know
+the clothing allowance and personal needs allowance exist and are separate from the board-and-
+lodging payment.
+
+### On the per-diem rate specifically — NOT PUBLISHED; here is exactly what I checked
+
+I could **not** find a published per-diem dollar figure. Method, so the absence is auditable:
+
+1. Grepped all 3,292 sitemap URLs for `per-diem|perdiem|domicil|hostel|residential|rest-home`
+   — nothing.
+2. Read the live Housing with Supports page in full (raw HTML, accordions included) — it names
+   the three things assistance covers but **no rate**.
+3. Read the **Lodging Bylaw 2014-71** in full (21 pp.) — it is a *licensing* bylaw; the fee is a
+   licence fee on the operator, not a per-diem to the operator. No per-diem.
+4. Read the **2014 10-Year Housing Plan** (32 pp.) — gives programme structure and the $29M
+   aggregate, no rate.
+5. Read **Housing Solutions 2023 Progress Report** (Committee of the Whole, Community and Health
+   Services, **June 13, 2024**, escribe DocumentId 44530, 15 pp., LOADED-OK) — grepped for
+   `domiciliary`, `Housing with Supports`, `per diem`: **zero hits**. The Region's own annual
+   Housing Services progress report to Council does not mention this program at all.
+6. Read the **Implementing the Canada-Ontario Housing Benefit Program** report (Committee of the
+   Whole, **March 12, 2020**, escribe DocumentId 10841, 11 pp.) — no per-diem.
+7. Checked the **December 4, 2025 Housing and Homelessness Committee memo** (escribe DocumentId
+   48455, 9 pp., LOADED-OK, from the Commissioner of Community and Health Services and the
+   Commissioner of Finance) — no domiciliary/per-diem hits.
+8. Two targeted web searches against `yorkpublishing.escribemeetings.com` for
+   `"domiciliary hostel" / "Housing with Supports" per diem rate` returned only the pages above.
+
+**Conclusion on the rate:** the per-diem is set administratively and is not a published figure.
+Antonio should say the assistance exists and what it covers, and route to the operator/Region for
+the amount — it should **not** guess a number. (Contrast: the *client-side* facts — what's covered,
+who qualifies, how to apply — are all fully published and quotable, above.)
+
+### Currency evidence for the Housing with Supports row
+
+- The page is live and lists **24 named homes with current phone numbers**, several described as
+  "newly renovated" — an inventory that is maintained, not an orphan page.
+- The **Lodging Bylaw 2014-71 remains the linked, in-force instrument** on that page.
+- The program's own name change ("formerly domiciliary hostels") reflects the province-wide
+  post-2012 consolidation into the Community Homelessness Prevention Initiative and its successor
+  the Homelessness Prevention Program — consistent with York's current HPP naming elsewhere on the
+  site (see §5b). So the naming on the page is *current-era*, not 2012-era.
+- Weakness to record honestly: **no Date Modified is exposed** on york.ca pages, and the program is
+  absent from the 2023 Progress Report. Currency confidence: **good on content, medium on
+  last-review-date.**
+
+---
+
+## 2c. Housing York Inc. — corporate facts and the accessibility posture
+
+`https://www.york.ca/support/housing/housing-york-inc` — LOADED-OK.
+
+> "As York Region's housing corporation, Housing York proudly manages a diverse portfolio of
+> townhomes and apartment buildings, located across all nine cities and towns. Housing York is
+> committed to inclusivity and accessibility, offering housing solutions for seniors, families,
+> **individuals with diverse abilities** and multilingual residents within supportive communities."
+
+By the numbers, quoted: *"Established in January 2003 · **38 community housing properties and seven
+emergency and transitional housing properties** · Approximately 5,000 residents · 3,124 units"*.
+Market rent: *"Subscribe to receive updates about available market rent units in **17 Housing York
+communities**."*
+
+Contact: **1-866-308-2226**, Mon–Fri 8:30–4:30, mailing office **17150 Yonge Street, 5th Floor,
+Newmarket, ON L3Y 8V3**. Offices are *"open to the public, however, visits are strictly by
+appointment only."*
+
+**Is there disability-specific STOCK?** Not as a separate portfolio — HYI's answer is (a) the
+region-wide **accessible-unit inventory** reached through the Request for Modified Accessible Unit
+route (§2a/2b), and (b) **seniors buildings** (all members 60+). There is no HYI-only disability
+priority.
+
+Two accessibility commitments worth quoting:
+
+> "Documents are available in an accessible format or with communication supports upon request.
+> Contact: 1-866-308-2226"
+
+and the **Resident Inclusion Plan**, listed on the resident-information page under "Inclusion".
+
+### Resident-side forms that matter to a disabled tenant already housed
+
+`https://www.york.ca/support/housing/housing-york-inc/housing-york-inc-resident-information`
+— LOADED-OK. The document table lists, among others:
+
+- **Internal Transfer Policy and Guidelines + Request for Internal Transfer Form + *Medical
+  Verification Form*** — i.e. **an in-place tenant whose condition changes can transfer to an
+  accessible unit on medical grounds without going back to the wait list.** This is a distinct
+  route from the applicant-side Request for Modified Accessible Unit and we do not carry it.
+- **Annual Subsidy Renewal Form**, Employment Income Verification Form, Guide to Understanding Your
+  Rent Subsidy, **Request for Review Form – Tenant/Member** (the internal appeal).
+- Smoke-Free Policy, Parking Policy, Tenant Insurance Policy, Overnight Guest Policy, Resident
+  Handbook, Pre-Authorized Payment Program.
+- Maintenance is portal-only: *"Please submit all maintenance requests electronically using the
+  Resident Portal"*, with published *"Maintenance and repair service standards"*.
+
+### 2d. Support Services for Seniors and Housing Residents — **THREE social-work programs, none carried**
+
+`https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents`
+— LOADED-OK. *"To apply for any of these services, please fill out the intake form."*
+Contact 1-877-464-9675.
+
+1. **Housing York Inc. Social Work Program** — *"York Region offers social work supports for
+   residents living in Housing York Inc. Communities."* Eligibility: *"available to individuals
+   and households who live in Housing York Inc. communities and meet the eligibility criteria."*
+2. **Client Intervention and Support Services** — *"a social work program that helps seniors live
+   independently in their communities."* Services quoted: *"In-home assessment · Information and
+   referrals to community programs and services · Supportive counselling · Advocating for client's
+   needs and/or rights · Helping clients access appropriate services and resources"*. Areas of
+   assistance quoted: *"Elder abuse · Finances · Bereavement · Managing family relationships/
+   tensions · Age-related future planning · Other age-related concerns · **Support for family
+   members/caregivers**"*. Eligibility: *"seniors 60 years of age or older who live in York Region"*.
+3. **Community Housing Family Support Worker Program** — *"helps stabilize households facing
+   financial challenges by providing **system navigation, financial education training, income
+   benefits education and financial assessments** to individuals and families who live in community
+   housing across York Region."* Eligibility: *"households who live in community housing in York
+   Region."*
+
+**#2 explicitly names caregiver support and #3 is literally a benefits-navigation service** — both
+are directly on Antonio's beam. #2 is 60+ so it sits outside the V1 ≤65 core for the care
+receiver, but is squarely relevant to a caregiver-of-a-senior and to the "support for family
+members/caregivers" line. #3 has **no age bar** and no OW/ODSP bar — just "lives in community
+housing".
+
+---
+
+## 4. COHB — how York refers, and the wait-time reality
+
+York does **not** publish a client-facing COHB page; the mechanics live in Council reports.
+
+**Source A — "Implementing the Canada-Ontario Housing Benefit Program", The Regional Municipality
+of York, Committee of the Whole, Community and Health Services, March 12, 2020** (escribe
+DocumentId 10841, 11 pp., LOADED-OK).
+
+The division of labour, quoted:
+
+> "The Canada-Ontario Housing Benefit will be delivered by the Ministry of Finance. The Ministry
+> will determine eligibility, calculate how much financial support the household is entitled to
+> receive based on their income, provide payments directly to households and manage an annual
+> renewal process. Service Ontario will operate the program call center for enquiries and for
+> households to report changes."
+
+> "**The Region's role is to refer households that meet the minimum eligibility requirements and
+> assist with application submissions to the Ministry.** The program permits Service Managers to
+> claim up to 5% for administrative costs, and reimbursements for any rent assistance that might be
+> provided to households to help them afford first and last months' rent."
+
+Which list you get referred from, quoted:
+
+> "The benefit is not required to be allocated through the subsidized housing wait list, **although
+> households applying for the benefit must meet the Region's wait list eligibility criteria**"
+
+> "The Province of Ontario has stated the program is intended to support households that are on, or
+> eligible to be on, social housing wait lists and households that meet the definition of housing
+> need who are living in community housing units and not currently receiving subsidy."
+
+**Source B — "Housing Solutions 2023 Progress Report", Committee of the Whole, Community and Health
+Services, June 13, 2024** (escribe DocumentId 44530, 15 pp., LOADED-OK) gives the referral order
+and the wait-time reality:
+
+> "**Staff have offered the benefit to all wait list households in order of priority status and
+> application date.** Over time, as applicants with older application dates have refused COHB,
+> staff have supported more recent applicants who need more immediate financial assistance to
+> stabilize or find housing."
+
+> "**COHB has had a significant impact in helping to house people faster and reducing average wait
+> times. Applicants accepting COHB in 2023 waited on average 2.3 years, compared to 9.6 years for
+> those who accepted a subsidized unit.**"
+
+**This is the single most useful number in the whole sweep for a caregiver: 2.3 years vs 9.6
+years.** It converts an abstract "take the benefit or wait for the unit" choice into a real one.
+
+Other quoted facts from the same report:
+
+> "976 households from the subsidized housing wait list accepted housing offers in 2023, including
+> 527 households accepting the Canada-Ontario Housing Benefit. The Region has cumulatively housed
+> 2,765 households from the wait list since 2019."
+
+> "York Region has helped more than 1,200 households access COHB as an alternative to waiting for a
+> subsidized unit, including people experiencing or at-risk of homelessness."
+
+Wait-list size by year (Figure 2 of the report): **2019: 17,457 · 2020: 15,810 · 2021: 15,679 ·
+2022: 14,867 · 2023: 15,716**. Housed in year: 245 / 584 / 329 / 629 / 976.
+
+> "On average, between 2008 and 2023, over 400 applicants were housed annually, including through
+> COHB, while the wait list grew by an average of 659 applicants each year."
+
+The funding cliff, quoted: *"While COHB has increased housing options available through the wait
+list, this program is currently funded only until March 2029, potentially putting those tenancies
+at risk."* The 2024 report's first recommendation is that Council ask the senior governments to
+*"Expand the Canada-Ontario Housing Benefit to add new households for the 2024-25 program year and
+beyond"* — i.e. **as of mid-2024 York was not able to enrol new COHB households at will.** A
+caregiver should be told the benefit is offer-driven and capped, not applied-for.
+
+### COHB benefit calculation, quoted (2020 report — figures are 2019-vintage, mechanics are current)
+
+> "For households receiving employment income and seniors receiving pensions, the benefit
+> calculation is based on the difference between 30% of the client's monthly net income and 80% of
+> average rent as reported by CMHC for the size of unit for which a household is eligible."
+
+> "Social assistance recipients will have a separate benefit calculation that takes into account
+> their Ontario Works or ODSP shelter allowance and actual rent paid. For example, **a single
+> person receiving ODSP and paying $1,091 in rent would receive approximately $594 per month. The
+> benefit amount is equal to the difference between the actual monthly rent for their units
+> ($1,091) and their maximum monthly shelter allowance ($497).**"
+
+The ODSP worked example is directly reusable (with a rate-refresh caveat) and is exactly the shape
+of question our users ask.
+
+**The documented risk, quoted — say this out loud to users:**
+
+> "The program guidelines cap the benefit calculation at 80% of CMHC rent; however, actual market
+> rents in the Region are significantly higher … Due to the artificially low rent cap, households
+> participating in the program may be required to pay a significantly higher portion of their
+> income towards rent."
+
+> "The program is time limited; therefore, **households that accept a rent benefit will come off
+> the subsidized housing wait list but may reapply to the wait list after accepting the benefit**
+> and wait for a permanent RGI subsidy"
+
+Note that last clause **materially qualifies** the Rent Assistance information sheet's flat "you
+will be removed from the wait list" (§3c): you come off, but you may re-apply — losing your place,
+not your eligibility. Both statements should be carried together or the answer will mislead.
+
+Also quoted, tying COHB back to our two rent-arrears rows:
+
+> "Eligible households may receive assistance with first and last months' rent, if needed, through
+> two existing programs offered by the Community and Health Services Department: the Housing
+> Stability Program, for people receiving Ontario Works or Ontario Disability Support Program
+> (ODSP) benefits, and the Homelessness Prevention Program for people who are not receiving
+> financial assistance from ODSP or Ontario Works."
+
+Context quoted: *"York Region had the lowest proportion of rental housing in the Greater Toronto
+Area with 14% of households renting"*; *"The Region has the lowest supply of social housing units
+relative to its population of all municipalities participating in Municipal Benchmarking Network
+Canada reporting … Durham has 29 units per 1,000 residents and York Region has 17."*
+
+---
+
+## 6. Emergency and transitional housing — partner bodies
+
+`https://www.york.ca/support/housing/emergency-and-transitional-housing` — LOADED-OK.
+
+**Front door, quoted:** *"York Region Emergency Housing Central Intake Line at: **1-877-464-9675
+ext. 76140**. This phone line is answered 24 hours a day, seven days a week. TTY: Dial 711 with a
+TTY device. People who are at risk of homelessness are also encouraged to contact the intake
+line."*
+
+Per the brief, LOFT and YSSN Streamlined Access are already settled. **NEW partner bodies York
+names that were not on that list:**
+
+Emergency/transitional operators: **360°kids** (The Youth Hub, Richmond Hill; and Richmond Hill
+Youth Hub – Home Base drop-in, 13–26); **Salvation Army** (Sutton Youth Services, Georgina;
+**Belinda's Place**, Newmarket — women; The Bridge, Georgina — families/couples); **Blue Door**
+(Leeder Place, East Gwillimbury — families/couples; Passage House, Porter Place, East Gwillimbury —
+men; Kevin's Place, Newmarket — men; and **Mosaic Interfaith Out of the Cold**); **Inn From the
+Cold** (Newmarket — adults 16+, and the Newmarket and Georgina drop-ins).
+
+Drop-ins: **Krasman Centre**, 145 Essex Avenue, Richmond Hill, 905-780-0491 / 1-888-780-0724,
+krasmancentre.com — open 7 days. **Krasman is a consumer/survivor peer-run mental-health
+organisation and is the one on this list most likely to matter to our users.**
+
+VAW shelters named: **Sandgate Women's Shelter** (905-722-4043 / 1-800-661-8294 crisis) and
+**Yellow Brick House** (905-727-1944 / 1-800-263-3247 crisis).
+
+Outreach: **York Region Outreach Services** — *"Case Management and service navigation and
+referrals · Supports to access social assistance programs, rent assistance, ID supports, and other
+services"* — 1-877-464-9675, 17150 Yonge Street, Newmarket. And the **Street Outreach Van (LOFT
+Crosslinks)**, **1-866-553-4053** or text **416-274-4972**, 7 days 2 p.m.–9 p.m.
+(`https://www.york.ca/support/street-outreach`, LOADED-OK): staff include *"mental health workers ·
+harm reduction and outreach workers · peer support workers · housing outreach workers"*.
+
+Seasonal: **Heat Relief Strategy** (June–September, Cool Spaces Map) and **Cold Weather Response
+Plan** (*"typically in effect October and April"*, Warm Spaces Map); Mosaic Interfaith Out of the
+Cold runs *"5 p.m. until 7 a.m., seven nights a week, October 15 to June 15"* rotating through
+Markham/Richmond Hill/Vaughan, plus fixed sites at Rouge Valley Mennonite Church (Markham) and
+Victory Baptist Church (East Gwillimbury); eligibility *"People aged 16+ and are experiencing
+homelessness"*. Twelve community meal programs are listed with day, time, address and phone.
+
+**HYI's own community-partner list** (from the HYI page) adds further bodies we may not carry:
+Bereaved Families Ontario – York Region, Canadian Centre for Housing Rights, **Canadian Hearing
+Services**, **Carefirst**, Catholic Community Services York Region, **CHATS**, Children Youth and
+Families Situation Tables, **Hong Fook**, LOFT Crosslinks Street Outreach, Play Forever,
+**Vulnerable Seniors Network**, Women's Centre of York Region, York Region Alliance of African
+Canadian Communities, York Region Paramedic Services, York Region Public Health, York Region
+Transit, York Regional Police.
+
+Also from the 2023 Progress Report: **York Region's Community Paramedicine Outreach Response
+Team** — *"a partnership of physicians, Community Paramedics and Outreach Workers who deliver
+mobile, accessible and low barrier primary care, mental health and addictions services to people at
+risk of or experiencing homelessness. As of December 31, 2023 … has helped 891 people since
+inception."*
+
+---
+
+## 7. Ontario Renovates / home modification — **`prog_york_home_repair_program` DOES NOT CHECK OUT**
+
+**Answer to "is the York Region Home Repair Program the Ontario Renovates delivery vehicle?" — no,
+and I could not find a current York Region home repair program for homeowners at all.**
+
+What Ontario Renovates actually is in York:
+`https://www.york.ca/media/77936/download` — PDF LOADED-OK, 10 pages, form **20-2048**,
+**"ONTARIO PRIORITIES HOUSING INITIATIVE (OPHI) — ONTARIO RENOVATES (CAPITAL REPAIRS) — Application
+Guide for *Housing Providers*"**.
+
+> "The Ontario Priority Housing Initiative (OPHI) is a federally/provincially funded program
+> designed to address local housing priorities. **York Region has allocated approximately $3.9
+> million from 2020 to 2022 to support Housing Provider capital repair needs** under the OPHI
+> Ontario Renovates stream. Ontario Renovates provides financial assistance to renovate and/or
+> rehabilitate community housing units."
+
+> "**A maximum of $50,000 per unit is available as a forgivable loan** for repairs and
+> rehabilitation to bring a unit to an acceptable standard while improving energy efficiency. The
+> loan is not repayable provided a Housing Provider meets a 10-year affordability commitment."
+
+Eligible work includes *"Health and safety repairs (e.g. **accessibility renovations**)"* — so
+accessibility work is fundable, **but the applicant is the housing provider, not the resident, and
+the deadline has long passed**: *"Housing Providers interested in participating in the program must
+submit a completed application form to York Region by 4:30 pm on Friday, February 28, 2020."*
+Construction windows: April 2020–March 2021 and April 2021–March 2022. Contact was
+housingproviderinfo@york.ca / Housing Strategy and Program Delivery, 17250 Yonge Street, 3rd Floor,
+Newmarket.
+
+**So York's Ontario Renovates is a landlord-side capital-repair loan, expired, with no
+disability stream and no resident-facing route.** It cannot be what our row describes.
+
+The only homeowner-facing trace anywhere is a **2014 commitment that was never built out on the
+public site** — from the 2014 10-Year Housing Plan, in a "what we will do" action table:
+
+> "In 2012, the federal Homeowner Residential Rehabilitation Assistance Program and the home repair
+> funding component of the Ontario Disability Support Program ended. The discontinuation of these
+> programs leaves low-income residents without resources to make necessary home repairs or
+> accessibility modifications. The end of these programs also discourages aging at home … To
+> address this gap, the Region will: **Deliver and evaluate a Home Repair and Renovation Pilot
+> Program providing grants to low-income households who need assistance with accessibility
+> modifications or critical repairs**"
+
+That is a *planned pilot from 2014*, phrased as a future action.
+
+### METHOD for this negative finding
+
+1. Grepped all 3,292 sitemap URLs for `repair|renovat|ophi|loan|accessib|modif` — the only
+   housing hits are the three accessible-unit forms; **no home-repair page exists.**
+2. Direct URL probes: `york.ca/homerepair` **404**, `york.ca/HomeRepair` **404**,
+   `york.ca/ontariorenovates` **404**, `york.ca/support/housing/home-repair-program` **404**,
+   `york.ca/support/housing/york-region-home-repair-program` **404**.
+3. york.ca's own site search (`/search?search_api_fulltext=home+repair`) returns HTTP 200 but is
+   **JS-only** — the server-rendered page contains only *"Enter a search query and click Apply to
+   see results"*. **Recorded as JS-only, not as an absence.**
+4. Two web searches for a York Region home repair / Ontario Renovates homeowner program returned
+   London, Hamilton, Ottawa, Thunder Bay, Brantford, Muskoka, HNHSS and Ontario Aboriginal Housing
+   — **every Ontario service manager that runs one except York.**
+5. Read the full OPHI Ontario Renovates guide (above) — provider-side only.
+6. Grepped the 2024 Housing Solutions Progress Report for `Home Repair` / `Ontario Renovates` —
+   **zero hits**; the only "repair" references are to repairing *existing community housing units*.
+
+**Recommended action: flag `prog_york_home_repair_program` for verify-or-remove.** Either it was
+sourced from the 2014 plan's *planned* pilot, or from the provider-side OPHI stream, or from
+another region's Ontario Renovates. On the evidence above there is no live York Region homeowner
+home-repair/accessibility-modification program to send a caregiver to. If the row survives, it must
+be restated as *provider-side, expired* — and if it is removed, the honest replacement answer for
+a York homeowner needing a ramp or a bathroom is: **not from the Region**, so route to HCCSS/Ontario
+Health atHome, the March of Dimes Home and Vehicle Modification Program, and the federal Home
+Accessibility Tax Credit / Multigenerational Home Renovation Tax Credit.
+
+---
+
+## Other York items surfaced in passing (leads, not settled)
+
+- **Eviction Prevention Assistance program** — from the 2014 plan: *"Delivering the Eviction
+  Prevention Assistance program for market tenants in social housing who are at risk of losing
+  their housing. The program provides **up to two years of rent subsidy** to tenants and
+  co-operative members to enable them to stabilize their housing situations."* This looks like the
+  ancestor of today's in-situ priority + bridging benefit (§3b). Worth one check whether it still
+  runs under that name.
+- **Special needs housing directory** — 2014 plan: *"Maintaining a detailed special needs housing
+  directory to assist applicants in finding housing that best meets their needs."* If this still
+  exists it is a directly relevant artefact; I found no live URL for it.
+- **Housing Locations directory** — `https://www.york.ca/support/housing/housing-locations`,
+  LOADED-OK, **88 buildings**, with a facet filter set that includes an explicit **"Accessible
+  Units"** filter under "Other Categories", plus Municipality, Types of Housing (Market Rent /
+  Subsidized) and Priority Group (Individual and Family Housing / Seniors). Each of the 88 has its
+  own page in the sitemap. The building-count-by-accessible-units data is rendered client-side; the
+  authoritative static equivalent is the **Accessible Building Selection form** (§2b, 10 pp.).
+- **Portable housing benefits** are named as a distinct wait-list product on the Housing
+  Affordability page: *"York Region offers a number of housing programs through the centralized
+  subsidized housing wait list, including: Subsidized units at community housing locations · Rent
+  supplement units offered through participating private landlords · **Portable housing benefits to
+  help applicants pay rent in their market rental unit**"*.
+- **Community Housing Supply Grant Pilot Program** — new ongoing Regional funding for non-profits/
+  co-ops to build, first funded in the 2023 budget (2024 Progress Report). Supply-side, not a
+  benefit; noted for completeness.
+
+---
+
+## Fetch log
+
+| URL | Result |
+|---|---|
+| `york.ca/sitemap.xml?page=1` / `?page=2` | 200 / 200 — 3,292 URLs |
+| `york.ca/support/housing` | 200 LOADED-OK (accordions recovered from raw HTML) |
+| `york.ca/support/housing/housing-supports` | 200 LOADED-OK — **the residential_care_subsidy page** |
+| `york.ca/support/housing/applying-subsidized-housing` | 200 LOADED-OK (FAQ in DOM) |
+| `york.ca/support/housing/subsidized-housing-resources` | 200 LOADED-OK |
+| `york.ca/support/housing/rent-and-utility-assistance` | 200 LOADED-OK |
+| `york.ca/support/housing/emergency-and-transitional-housing` | 200 LOADED-OK |
+| `york.ca/support/housing/housing-york-inc` | 200 LOADED-OK |
+| `york.ca/support/housing/housing-york-inc/housing-york-inc-resident-information` | 200 LOADED-OK |
+| `york.ca/support/housing/housing-york-inc/market-rent-housing-york` | 200 LOADED-OK |
+| `york.ca/support/housing/housing-locations` | 200 LOADED-OK (list is client-side faceted) |
+| `york.ca/support/housing/housing-affordability` | 200 LOADED-OK |
+| `york.ca/support/financial-assistance/homemakers-services` | 200 LOADED-OK |
+| `york.ca/support/street-outreach` | 200 LOADED-OK |
+| `york.ca/health/seniors-services/support-services-seniors-and-housing-residents` | 200 LOADED-OK |
+| `york.ca/resource/request-modified-accessible-unit` | 302 → `/media/95781` — PDF-extracted, 3 pp. |
+| `york.ca/resource/applicant-accessible-building-selection-form` | 302 → `/media/95446` — PDF-extracted, 10 pp. |
+| `york.ca/resource/applicant-non-accessible-building-selection-form` | 302 → `/media/95441` — PDF-extracted, 11 pp. |
+| `york.ca/resource/situ-priority-application-faq` | 302 → `/media/84776` — PDF-extracted |
+| `york.ca/resource/rent-assistance-information-sheet` | 302 → `/media/129856` — PDF-extracted |
+| `york.ca/resource/regional-rent-assistance-guide` | 302 → `/media/84696` — 200, 705 KB (not fully read) |
+| `york.ca/media/107191/download` (Lodging Bylaw 2014-71) | 200 — PDF-extracted, 21 pp. |
+| `york.ca/media/77936/download` (OPHI Ontario Renovates, providers) | 200 — PDF-extracted, 10 pp. |
+| `york.ca/media/75996/download` (10-Year Housing Plan 2014) | 200 — PDF-extracted, 32 pp., 8.78 MB |
+| escribe DocumentId 10841 (COHB implementation, 2020-03-12) | 200 — PDF-extracted, 11 pp. |
+| escribe DocumentId 44530 / 43695 (Housing Solutions 2023 Progress Report, 2024-06-13) | 200 — PDF-extracted, 15 pp. (same doc, two ids) |
+| escribe DocumentId 48455 (H&H Committee memo, 2025-12-04) | 200 — PDF-extracted, 9 pp. |
+| escribe DocumentId 1630 (Eligibility Rules attachment) | 200 — PDF-extracted, 3 pp. |
+| `york.ca/homerepair`, `/HomeRepair`, `/ontariorenovates`, `/support/housing/home-repair-program`, `/support/housing/york-region-home-repair-program` | **404 × 5** |
+| `york.ca/search?search_api_fulltext=…` | 200 but **JS-only** — no server-rendered results; not usable as evidence |
+
+No 403s and no Cloudflare challenges encountered; plain `curl` sufficed throughout, as the brief
+predicted. No r.jina.ai was used.
+

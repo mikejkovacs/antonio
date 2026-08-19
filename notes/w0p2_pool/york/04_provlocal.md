@@ -653,3 +653,57 @@ this one edge.
 **operator-linked regional healthline directory records do, with last-updated dates**. That is the
 source to go to for catchment on any Ontario Health atHome branch — and **checking BOTH neighbouring
 branches, not just one, is what turned a confident wrong answer into a correct flagged one.**
+
+---
+### ⭐⭐ Kinark Child and Family Services — the MCCSS-appointed LEAD AGENCY for child and youth mental health in York Region
+**This settles a designation I had flagged as unconfirmed, and it settles it AGAINST my working
+hypothesis — York Hills is NOT the Lead Agency. Kinark is.**
+
+- **What it is:** under MCCSS's *Roadmap to Wellness*, each service area has one appointed **Lead
+  Agency** that oversees and coordinates child and youth mental health service delivery for the area
+  and holds the system-planning mandate.
+- **Who runs it:** **Kinark Child and Family Services**, appointed by the **Ministry of Children,
+  Community and Social Services**.
+- **Catchment (quoted):** Kinark is the Lead Agency for the *"York, Durham, and Haliburton/Kawartha
+  Lakes/Peterborough service areas"* — **York Region explicitly named.**
+- **Disability hook:** ⚠ this is a *system-planning* designation, so the page carries no client
+  eligibility prose. **NO-ELIGIBILITY-PROSE.** Its in-population relevance is as the routing and
+  accountability body for children's mental health in York, and as the named holder of central
+  intake. The role, quoted, is *"tasked with moving this system-building work forward for children,
+  youth and families"*, with four focus areas including **"streamlining navigation and access"**.
+- **Ages:** children and youth
+- **Cost:** child and youth mental health services in Ontario are free at point of use
+- **How to apply:** **central intake 1-888-454-6275**, Monday–Thursday 9 a.m.–8 p.m., Friday
+  9 a.m.–5 p.m.
+- **URLs:** `https://www.kinark.on.ca/about-us/lead-agency/` — **LOADED-OK** ·
+  `https://www.kinark.on.ca/child-youth-mental-health/` — not fetched
+- **Contact:** 1-888-454-6275 (no street address published on this page)
+- **Currency evidence:** the page references **"2023/24"** service plan renewal and development
+  engagements. ⚠ That is the most recent date on it — **older than I would like for a currency
+  test.** Confidence on the designation is still high because it is an MCCSS appointment, which does
+  not churn, but a verifier should note the page is not freshly dated.
+- **Confidence:** HIGH on the designation and the provider list; MEDIUM on currency.
+- **Modality + provenance:** searched the *provincial structure* ("child and youth mental health lead
+  agency … York Region ministry") rather than the agency — the designation was findable only from
+  the structure end. Textbook for this modality.
+- **New?** YES — **Kinark is not in the York inventory at all**, despite holding York's child and
+  youth mental health Lead Agency appointment and a central intake line.
+
+#### ⭐ AND THE PAGE PUBLISHES THE YORK CORE SERVICE PROVIDER LIST — a designated six-agency roster
+Quoted from the Lead Agency page, "York Core Service Providers":
+1. **Cedar Centre**
+2. **Family Services York Region**
+3. **Kinark Child and Family Services**
+4. **Mackenzie Health** ← independently found by me at the Centre for Behaviour Health Sciences
+5. **Southlake Regional Health Centre**
+6. **York Hills Centre for Children, Youth and Families** ← the YWHO lead I found
+
+**This is a designated roster from the accountable body, not a directory scrape** — much stronger
+evidence than the registry mentions that first surfaced most of these names. **Of the six, only
+Mackenzie Health and York Hills have any independent corroboration in this finder's work; none of
+the six is in the York inventory.** Handed to finder 06 to work each to the six-test bar.
+
+**⚠ CORRECTION TO MY OWN EARLIER BLOCK:** I recorded York Hills as "the MCCSS Lead Agency
+designation is asserted by third parties but I could not confirm it". That was the right caution and
+the answer is now in: **York Hills is a Core Service Provider, not the Lead Agency.** Do not ship the
+Lead Agency claim against York Hills.
