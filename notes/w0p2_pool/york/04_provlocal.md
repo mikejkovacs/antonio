@@ -707,3 +707,70 @@ the six is in the York inventory.** Handed to finder 06 to work each to the six-
 designation is asserted by third parties but I could not confirm it". That was the right caution and
 the answer is now in: **York Hills is a Core Service Provider, not the Lead Agency.** Do not ship the
 Lead Agency claim against York Hills.
+
+---
+### ⭐⭐ Employment Ontario Service System Manager for York Region = WCG Services (and the 12-provider York roster)
+**Assigned deliverable, fully settled. I ran this myself as insurance rather than wait on sub-agent B
+— see the hunt record's duplication note.**
+
+- **What it is:** under Employment Services Transformation, Ontario replaced the old patchwork of
+  employment programs with one **Service System Manager (SSM)** per catchment, holding the contract
+  and managing local providers.
+- **Who runs it for York:** **WCG Services** — *"WCG serves the Peel, York, Ottawa and Toronto
+  catchment areas."* Operating brand for jobseekers: **EOWorks (`eoworks.ca`)**.
+- **Catchment:** the York Region catchment.
+- **Disability hook:** WCG's own page names the priority groups it serves, quoted: *"People with
+  Disabilities, Indigenous Peoples, Newcomers, Youth and Francophones"*. ⚠ **No formal eligibility
+  criteria are published on the SSM page — NO-ELIGIBILITY-PROSE at the SSM level.** The disability
+  hook is concrete one level down, at the provider roster (below), where EOWorks tags providers
+  **"Disability support"** and publishes a **"Disability Jobseeker Support"** service-type filter.
+- **Cost:** free (Employment Ontario)
+- **How to apply:** `eoworks.ca` → "Begin your journey"; **1-888-353-8140** ·
+  **ServiceCentre@eoworks.ca**
+- **URLs:** `https://wcgservices.com/our-programs/employment-ontario-service-system-manager/` —
+  **LOADED-OK** · `https://eoworks.ca/about-us/service-providers/` — **LOADED-OK** ·
+  `https://eoworks.ca/jobseekers/locations/` — **LOADED-OK but the finder is a JS dropdown widget;
+  it returns organisation names with NO addresses or phones. NOT DEFEATED.**
+- **Currency evidence:** ⭐ from a **York Region council staff report** — see below — plus live sites.
+- **Confidence:** HIGH on the SSM identity and the provider roster; the per-site addresses are the gap.
+- **New?** YES — nothing about Employment Ontario's York structure is in the inventory.
+
+#### ⭐ THE COUNCIL STAFF REPORT — exactly the artefact class the brief prizes
+`https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=36897` — **403 to WebFetch,
+DEFEATED via `https://r.jina.ai/https://…`** (brief's proxy rule, inner scheme kept https).
+**"Integration of Employment Services, York Region", dated 16 September 2022.** Quoted facts:
+- **Contract Duration: "April 2022 – March 2024 + 2 years extension period"** — ⚠ so the base term
+  plus the full extension runs to **March 2026**, which is *now past*. **The contract's current
+  status is a real open question a verifier should not paper over.**
+- The structural change, quoted: *"5 separately run contracts - ES, ODSP, OEAS, YJC, YJCS"* combined
+  into *"one Integrated Employment Service contract"*, with *"20% Performance-Based Funding received
+  quarterly based on outcomes"*. **Note "ODSP" is named as one of the five folded-in contracts** —
+  consistent with, and further corroboration of, the inventory's settled standing fact that ODSP
+  employment support routes to Employment Ontario.
+- Ontario Works integration: *"WCG: dedicated Contract Manager OW referrals/management"*.
+- ⭐ **A dedicated People with Disabilities working group**, led by "Louise Duncan/Stefanie Fournier",
+  involving **March of Dimes, Corbrook, JVS, RNC**, with stakeholders including the **Canadian Mental
+  Health Association** and the **Autism Alliance of Canada**.
+- Providers named in the report: *"March of Dimes, Corbrook, JVS, RNC, Access, Job Skills, Costi,
+  YMCA, TDSB, VPI, Thornhill"*.
+
+#### The YORK catchment provider roster, from EOWorks' own service-provider page (LOADED-OK)
+**12 providers; the five with a disability designation are the ones that matter to us.**
+
+| Provider | EOWorks designation for York |
+|---|---|
+| **Achēv** | **General & Disability support** |
+| **Corbrook** | **Disability support — "developmental disabilities"** |
+| **Deaf Services** | **Disability support — "American Sign Language (ASL)"** (listed for Toronto, Ottawa, Peel **and York**) |
+| **March of Dimes Canada** | **General & Disability support** |
+| **RNC Employment Services** | General support in York (Aurora) — ⚠ **but "General & Disability support" in the Peel listing.** A per-catchment designation difference; do not assume the disability stream is available in York without checking |
+| ACCES (Markham/Newmarket) · AFRY (Francophone) · CICS · Centre Francophone du Grand Toronto · COSTI (Vaughan) · Job Skills · JVS Toronto (Markham) | General / French support |
+
+- **Disability relevance:** Corbrook and Deaf Services are disability-specific by mandate; Achēv and
+  March of Dimes carry disability streams. **These clear the project's disability-relevance rule;
+  the general/newcomer/Francophone providers are routing knowledge, not rows.**
+- **Confidence:** HIGH that these are the designated York providers (the SSM's own roster).
+  ⚠ **MEDIUM-LOW on contact detail — I have NO addresses or phone numbers for any of them**, because
+  the EOWorks location finder is a JS dropdown. **Test 5 (verifiable contact) is NOT met for the
+  individual providers.** They ship as NEEDS-VERIFICATION until someone drives the finder in a
+  browser or loads each org's own site.
