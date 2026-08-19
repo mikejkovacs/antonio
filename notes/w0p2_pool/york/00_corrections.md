@@ -213,6 +213,52 @@ correction that was itself wrong. The row's substantive claim (CTN is the OAP ce
 not in question. A membership count is a quietly-ageing field: it is right when written and nobody
 re-checks it.
 
+### ⛔ REFUTED — STRIKE THIS BEFORE THE BUILD: finder 08's "York's Passport agency is Catulpa, not YSSN" (critic C-CRIT-2)
+
+`08_sub_a_grants.md` §5 carries the aside: *"Also York Region's Passport agency is Catulpa, not YSSN —
+see existing memory note."* **This is inverted, and applying it would damage a correct row.**
+
+- `loc_yssn_passport` as it stands: *"YSSN administers Passport funding for **York Region**"*, with the
+  explicit warning *"the DSO CER region uses 3 Passport agencies by sub-area — YSSN (York), Canopy
+  (Durham/Haliburton/Kawartha/Northumberland/Peterborough), **Catulpa (Simcoe)** — so this row is
+  York-scoped, do NOT extend it."*
+- `loc_catulpa_passport`: *"Catulpa is the agency that runs the Passport program for **Simcoe County**."*
+- YSSN's own site lists the Passport Program under its Coordination Services (orchestrator §B3).
+- The memory note finder 08 half-remembered is the **Simcoe** fact — "Passport = Catulpa not YSSN" was
+  recorded about *Simcoe's* onboarding, where the surprise was that Simcoe does **not** use YSSN.
+
+**Verdict: REFUTED. Strike the sentence from `08_sub_a_grants.md`'s findings before consolidation and do
+not carry it into the pool.** This is the fifth correction claim on this run refuted by the carried row.
+
+⚠ **And note the failure mode, because it is new and nastier than the others.** The previous four were
+finders correcting the world rather than us. This one is a finder **misapplying our own memory** — a
+true fact about a neighbouring area, recalled without its scope. Our memory notes are compressed by
+design, and a compressed fact retrieved without its geography inverts cleanly. **A memory citation is
+not a source; re-read the row before acting on a remembered fact.**
+
+### ✅ APPLY — `snow_or_yard_assistance` is 9 of 9, not 8 of 9, and Vaughan's shape is the opposite of what was reported (critic C-CRIT-3)
+
+Finder 02 reported *"Vaughan is the one York municipality with no record in this network"*; finder 01's
+sub-agent A recorded a **verified absence** — *"Vaughan has NO municipal windrow / snow-clearing program
+keyed to disability"* — and presented a paid CHATS referral as the only assistance the City lists.
+
+**The absence is literally true and produces the wrong caregiver answer.** The critic found
+`centralhealthline.ca/displayService.aspx?id=222816` — *"York Region Snow Removal Assistance Network -
+Vaughan"*, last updated 2025-11-11: **"Windrow-clearing service for all residential driveways"**, ~80% of
+the windrow cleared **within four hours of plowing**, eligibility *"Residents of Vaughan"*, **Fees:
+None**, *"Application: Not applicable"*. The child page
+`vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing` was never loaded —
+sub-agent A keyword-scanned the parent, saw `windrow=true`, and stopped.
+
+**Verdict: APPLY.** (1) Vaughan needs **no** disability-keyed program because it clears every driveway's
+windrow automatically and free — the Richmond Hill shape, not the "paid CHATS or nothing" shape.
+(2) The network count is **9 of 9**; the ninth record lives in the healthline index rather than
+211central. (3) ⚠ Registry data error to carry, not propagate: that healthline record gives Vaughan City
+Hall's address as *"2141 Major Mackenzie Dr, **Newmarket**"* — right street, wrong city.
+
+**The lesson is the sharpest in this file: "no program keyed to disability" and "no help available" are
+different findings, and only one of them is an answer.** A universal service is not an absence.
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,

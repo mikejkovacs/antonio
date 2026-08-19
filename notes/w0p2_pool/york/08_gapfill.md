@@ -456,3 +456,114 @@ request paramedics for your event, when to call 911. **No community-paramedicine
 URL anywhere on york.ca contains "community paramedic". **A family cannot find this program on the
 Region's website.** The only public description is Appendix A of a council memo. → the program's
 eligibility, referral route and phone number are **PHONE**.
+
+---
+
+## BONUS FINDS FROM THE SITEMAP ENUMERATION — three of them are strong, and one is a top-3 find
+
+### ⭐⭐ York Region **Adult Day Programs** — 18+, and they include an **ABI** stream and an **APHASIA** stream
+
+**This is the eligibility-prose-not-the-title rule paying off at maximum value.** The page lives at
+`/health/**seniors-services**/adult-day-programs`, so every seniors-filtered sweep drops it and every
+disability-filtered sweep never reaches it. **It is not a seniors program. It is explicitly 18+ and
+two of its five streams are defined by disability, not age.**
+
+- **URL:** `https://www.york.ca/health/seniors-services/adult-day-programs` — **LOADED-OK** (curl+UA).
+  Reached by enumerating york.ca's sitemap, not by search.
+- **What it is:** Region-operated day programs — *"provide stimulating activities for eligible
+  individuals 18 years or older referred by Ontario Health atHome, and **offer caregivers support and
+  respite**."*
+- **Who runs it:** The Regional Municipality of York, Community and Health Services (regional tier),
+  operated directly by the Region.
+- **Ages, quoted:** *"York Region's Adult Day Programs are for individuals who are **18 years or older**"*.
+- **Disability hook — the streams, each with its own published population, quoted:**
+  - **ABI Program** (Maple Health Centre, Tue + Fri 9:00–3:30) — *"For adults **18 years and older,
+    living with the effects of an acquired brain injury.**"*
+  - **Aphasia Program** (Maple Health Centre, Wed 9:00–3:30) — *"For adults **18 years and older living
+    with aphasia or related communication disorders.**"*
+  - **The Meeting Place** (Mon–Fri 7:30–6:00) — *"For adults over the age of 18 with (including
+    Alzheimer's disease) and other **cognitive impairments**."* (the page's own sentence is malformed)
+  - **The Club** (Mon + Thu 7:30–6:00) — *"For adults over the age of 18 who live with **enhanced
+    cognitive impairments and physical disabilities**, socially isolated…"*
+  - **Keswick ADP Program** (Mon–Fri 7:30–5:00) — frail, socially isolated, or *"diagnosed with
+    dementia (including Alzheimer's disease), **an acquired brain injury or aphasia** or other
+    age-related illnesses"*.
+  ⚠ **ABI and aphasia in the 18+ band are categories with no York coverage in Antonio at all.**
+- **Full eligibility test, quoted:** referred by Ontario Health atHome · valid Ontario health card ·
+  *"Live in a community setting"* · *"Can adhere to our procedures for medication reminders"* ·
+  *"Would benefit from socially interacting with others"*.
+- **⚠ NAMED EXCLUSIONS — the part a caregiver must know before hoping, quoted verbatim:** individuals
+  are **not** eligible if they require *"Two-person transfers"*; *"Extensive assistance with personal
+  care (e.g., changing incontinence products, personal cleansing during toileting, consistent
+  one-on-one support requirements, assistance with eating etc.)"*; *"Management of severe disinhibited
+  behaviours or disruptive agitation"*; *"Management of any behaviours that are threatening to other
+  clients or staff"*. And: *"**The use of restraints and isolation are not allowed** within the Adult
+  Day Programs"*.
+- **Locations:** **Maple Health Centre, 10424 Keele Street, City of Vaughan** (The Meeting Place,
+  Aphasia, ABI, The Club) · **Keswick, 43 The Queensway North, Town of Georgina** (ADP Program).
+  ⚠ **Two sites only, one in the far south and one in the far north — nothing in Markham, Richmond
+  Hill, Newmarket or Aurora.**
+- **Cost, quoted:** *"Each program has a **daily fee for service**. **Subsidies are available for
+  qualified participants upon intake to the program.**"* ⚠ **No fee amount and no subsidy criteria are
+  published** → NO-ELIGIBILITY-PROSE on the subsidy. Contact **Christina Burns, 1-877-464-9675
+  ext. 76079**.
+- **How to apply:** **referral only, through Ontario Health atHome Support Services, 1-888-470-2222.**
+  A family cannot self-refer. That is a hard routing fact.
+- **Operational facts worth carrying:** lunch and snacks served daily; families drop off/pick up or
+  arrange **YRT Mobility On-Request** (staff supply the application); *"Participants on a **waitlist**
+  … will be offered the opportunity to join **virtual programs**"*.
+- **Currency evidence:** live weekday schedules per stream; named current staff contact; linked
+  *Adult Day Programs – Bill of Rights* and *Adult Day Programs – Brochure* resources.
+- **Confidence:** HIGH on everything except the fee and subsidy figures.
+- **New?** **NOT in the York inventory.** Also answers the ITEM 1C lead *"Keswick Adult Day Program
+  Landscaping Renewal"* — the Keswick ADP is real, Region-operated, and 18+.
+- **Disposition: SHIP.** Fee/subsidy figures → PHONE.
+
+### ⭐ York Region Public Health **DENTAL CLINICS** — this closes the orchestrator's §B10 open question
+
+The orchestrator's dental-handbook block explicitly said: *"Finder 03 must still establish separately
+whether York Region Public Health operates actual dental clinic sites."* **It does.**
+
+- **URL:** `https://www.york.ca/health/dental/dental-care-clinics-children` — **LOADED-OK**.
+- **Quoted:** *"If you would like to bring your child in for a dental screening call 1-877-464-9675
+  x74388 to book an appointment in **one of our five dental clinics**."*
+- **Locations published:** **Newmarket** 17150 Yonge Street · **Richmond Hill** 50 High Tech Road ·
+  **Markham** 4261 Highway 7 East, Unionville · **Vaughan** 9060 Jane Street.
+  ⚠ **The page says five clinics and lists four addresses.** Flag it; do not publish "five".
+  **Hours: Monday–Friday 8:30 a.m.–4:30 p.m., by appointment only.**
+- **Eligibility, quoted:** First Dental Visit and routine screening — *"Children 17 years of age or
+  younger"*. Preventive treatment — *"They are 17 years of age or younger"* **and** *"**The cost of
+  dental services is difficult to pay**"* (no income figure published; a self-declared affordability
+  test, which is unusually low-friction and worth saying plainly).
+- **What preventive covers, quoted:** *"Cleaning (scaling and polishing) · Dental health and oral
+  hygiene instruction · Professionally applied topical fluoride · **Sealants**"*.
+- **Consent rule worth carrying, quoted:** *"Parental consent and a medical history are needed. **Youth
+  who come to a dental clinic without a parent have to complete a medical history and may be able to
+  consent for themselves.**"*
+- **Screening happens in schools, online and by appointment**, and *"Families in need of financial
+  support will be supported with the application process for the Healthy Smiles Ontario Program"*.
+- **Contact:** **1-877-464-9675 ext. 74388.**
+- **Disposition:** the `public_health_dental` cell is filled **twice over and by two different shapes
+  of answer** — a Region-operated CLINIC network (this) and a Region-administered BENEFIT paid through
+  Accerta to private dentists (orchestrator §B10). **Say which one in the row.** SHIP.
+
+### LOFT Crosslinks **Street Outreach Van** — a mobile service with a live dispatch number
+
+- **URL:** `https://www.york.ca/support/street-outreach` — **LOADED-OK**.
+- **Quoted:** *"York Region Public Health is a partnering agency working with the **Loft Crosslinks
+  Street Outreach Van**… mobile services and supplies for people who are street involved, homeless and
+  at risk of being homeless at various locations throughout York Region."*
+- **Services, quoted:** *"**Mental health and addiction resources · Crisis support, intervention and
+  prevention** · Referrals to shelters and other community supports · Sexual health information and
+  resources · **Harm reduction services**"*. Staff *"can include: **mental health workers**, harm
+  reduction and outreach workers, **peer support workers**, housing outreach workers"*.
+- **Cost:** *"Services and supplies are provided at no cost to eligible clients."*
+- **⭐ How to reach it — this is the useful part:** *"To schedule a meeting place and time with the
+  Street Outreach Van, call **1-866-553-4053** or **text 416-274-4972**."*
+  **Hours: seven days a week, 2 p.m.–9 p.m., excluding statutory holidays.**
+- ⚠ **A currency question worth resolving:** sub-agent A found the CIF grant *"Crosslinks Street
+  Outreach"* ($410,751) in the **2024** recipient table and **not** in the 2025 table, while this
+  Region page is live. Two readings: the service moved to a different funding line, or the page is
+  stale. → NEEDS-VERIFICATION; the phone/text numbers make it cheap to check.
+- **Disposition:** DEPTH on `loc_loft_community_services` (which the orchestrator already corrected
+  for York routing) — this is a second, distinct LOFT service delivered in York.

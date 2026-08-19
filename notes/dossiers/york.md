@@ -162,13 +162,35 @@ to call its blocked read an absence.
    was repealed 2026-01-01. Section 2's further amendments come into force **2029-01-01 and do not touch
    item 6** — so this statement is true today and after 2029.
 2. **O. Reg. 398/93 (Designation of Public Service Agencies)**, consolidation current to the **e-Laws
-   currency date of 2026-08-14**: a full-text scan returns **three "York" hits and none is in York
-   Region** — two *North York* garderies (Toronto) and *York University*. `Markham`, `Vaughan` and
-   `Regional Municipality of York` return zero. **VERIFIED ABSENCE: no York Region agency is designated.**
+   currency date of 2026-08-14**. My first pass scanned it for place names, found three "York" hits —
+   two *North York* garderies and *York University*, none in York Region — and concluded no designated
+   agency serves York. **The critic broke that, and it is the most instructive error of the sweep.**
 
-**Together: a francophone caregiver in York has an area right in Markham and no designated agency anywhere
-in the region.** The practical routes are non-designated bodies (AFRY; the Centre francophone du Grand
-Toronto's "On y va") plus DSO Central East.
+   **A place-name scan answers "is any York-NAMED agency designated?" It cannot answer "does any
+   designated agency SERVE York?", because a designation names the agency, not its service area.** A
+   province-wide or Toronto-named designated body is invisible to that grep by construction. Enumerating
+   all **216 schedule items** instead surfaces three designated agencies delivering into York:
+   **Ontario Health atHome** (item 158, with **no scoping clause at all** — and it is the very body we
+   ship for York's `oh_athome_branch` cell), the **Centre francophone du Grand Toronto** (item 49, scoped
+   to four ministries), and **Autism Society Ontario** (item 16, scoped to the Ontario Autism Service
+   Navigation Program, delivered locally from its Richmond Hill office).
+
+   What survives: re-run against **agency names** — Blue Hills, New Leaf, Kinark, Kerry's Place, YSSN,
+   the three Community Livings, Cedar Centre, Krasman, Reena, Southlake, Mackenzie, Oak Valley — the scan
+   returns **zero**. So **no York-headquartered agency is designated** is correct.
+
+   ⚠ One caveat that must survive into any row: CFGT runs York's two French EarlyON sites, but **EarlyON
+   is Ministry of Education funded and Education is not in item 49's ministry list** — so the "On y va"
+   provision may sit *outside* the designation even though CFGT's MCCSS and MOH services sit inside it.
+
+**Corrected: a francophone caregiver in York has an area right in Markham, no designated agency based in
+the region, and three designated agencies serving into it** — plus non-designated local routes (AFRY) and
+DSO Central East.
+
+**Method rule earned, and it generalises well beyond francophone work: when a register lists ENTITIES and
+you need COVERAGE, a place-name grep cannot answer the coverage question. Enumerate the register and test
+each entity's catchment.** "I searched for York and found nothing" is exactly the shape of silent failure
+this project keeps paying for.
 
 ⚠ **Namesake rule, adopted from finder 06 and confirmed twice more here:** for York Region work, **an `M`
 postal code disqualifies the address** (York Region is `L`, Toronto is `M`). It fired on NCFST's "York,

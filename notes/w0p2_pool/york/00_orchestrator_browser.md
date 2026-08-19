@@ -811,18 +811,61 @@ Georgina · Stouffville · Gwillimbury · King` returns **three hits, and none o
 public-service-agency regulation.** Method: the consolidated regulation itself, read in a browser,
 scanned in full.
 
-### What this means, read together with §B7
-York's francophone picture is now complete and it is a two-part answer:
+### ⛔ CORRECTION TO THIS SECTION — the scan is right, my INFERENCE from it was wrong (critic C-CRIT-1)
+
+**The Fable critic broke this finding and it was my error, not the finders'.** What I ran was a
+**PLACE-NAME scan** — `York|Markham|Vaughan|…` over the regulation. That answers *"is any York-NAMED
+agency designated?"* It cannot answer *"does any designated agency SERVE York?"* — **and the second is
+the question a family actually asks.** A designation names the agency, not its service area, so a
+province-wide or Toronto-named designated body serving York is invisible to my grep **by construction**.
+
+Enumerating all 216 schedule items instead, the critic found **three designated agencies that deliver
+into York**:
+- **Item 158 — "Ontario Health atHome", designated with NO scoping clause at all** (its neighbours carry
+  "but only in respect of…" limits). ⚠ This is the same body we are shipping for York's
+  `oh_athome_branch` cell.
+- **Item 49 — "Centre francophone du Grand Toronto"**, designated *"in respect of the programs carried
+  out on behalf of the Ministry of the Attorney General, the Ministry of Children, Community and Social
+  Services, the Ministry of Health and the Ministry of Labour, Immigration, Training and Skills
+  Development."* CFGT operates York's two French EarlyON sites (finder 06). ⚠ The critic's own honest
+  caveat, which must survive into any row: **EarlyON is Ministry of *Education* funded and Education is
+  NOT in item 49's ministry list**, so the "On y va" provision may sit *outside* the designation even
+  though CFGT's MCCSS and MOH services sit inside it.
+- **Item 16 — "Autism Society Ontario"**, designated *"in respect of the Ontario Autism Service
+  Navigation Program"*. Autism Ontario's Central East office in Richmond Hill is its local delivery
+  presence for that function.
+
+**What survives of my finding:** the scan itself. The critic re-ran it against agency *names* rather than
+place names — Blue Hills, New Leaf, Kinark, Kerry's Place, YSSN, the three Community Livings, Cedar
+Centre, Krasman, Reena, Southlake, Mackenzie, Oak Valley — **all zero hits**. So *"no York-headquartered
+agency is designated"* holds.
+
+**What does not survive:** the sentence *"there is no locally-designated agency a francophone family can
+be routed to as of right"*, and the description of CFGT as non-designated. Both are struck. **Read the
+corrected version in §B7's replacement below, not the original text above.**
+
+### What this means, read together with §B7 — CORRECTED
+York's francophone picture is a two-part answer:
 1. **The City of Markham is York Region's only designated AREA** (O. Reg. 272/25, item 6) — so provincial
    government services must be offered in French there, and nowhere else in the region.
-2. **No York AGENCY carries a designation** (O. Reg. 398/93) — so there is no locally-designated
-   transfer-payment agency a francophone family can be routed to as of right.
+2. **No York-HEADQUARTERED agency carries a designation** (O. Reg. 398/93, verified against agency names
+   as well as place names) — **but three designated agencies deliver into York**: Ontario Health atHome
+   (unscoped), the Centre francophone du Grand Toronto (four ministries), and Autism Society Ontario
+   (autism service navigation).
 
-Together: **a francophone caregiver in York has an area right in Markham and no designated agency
-anywhere in the region.** The practical routes are the non-designated bodies finder 06 found (AFRY, and
-the Centre francophone du Grand Toronto's "On y va" provision), plus DSO Central East. **This also
-retires the task brief's original francophone lead completely** — see §B6, where New Leaf was refuted;
-the axis is now settled from the regulations rather than from any agency's self-description.
+Together: **a francophone caregiver in York has an area right in Markham, no designated agency based in
+the region, and three designated agencies that serve into it.** That is a materially better answer than
+the one I first wrote, and the difference is the whole point of the critic phase. Plus the non-designated
+local routes finder 06 found (AFRY) and DSO Central East.
+
+**This still retires the task brief's original francophone lead completely** — see §B6, where New Leaf
+was refuted. The axis is settled from the regulations rather than from any agency's self-description.
+
+⚠ **Method rule earned here, and it generalises beyond francophone work:** when a register lists
+**entities** and you need **coverage**, a place-name grep cannot answer the coverage question. Enumerate
+the register and test each entity's catchment. My scan was sound and my inference from it was not — and
+"I searched for York and found nothing" is exactly the shape of a silent failure this project keeps
+paying for.
 
 ### ⚠ And it confirms finder 06's namesake rule, which should go to the runbook
 06 hit this trap on NCFST, whose "York, ON" sites are in the **former City of York, Toronto**. The same
