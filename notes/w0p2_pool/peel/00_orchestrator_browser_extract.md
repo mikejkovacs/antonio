@@ -639,3 +639,35 @@ ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: SHIP
 RATIONALE: Covers "cyberbullying, using apps, sharing on social media, internet exploration and online gaming" — **online safety is abuse prevention in the medium where this population is most exposed**, and it is the only such programme found anywhere in Peel. Peel named explicitly.
 SOURCE_SECTION: 00_orchestrator_browser.md §33a
+
+### 41. Kerry's Place — PEERS for Young Adults
+KIND: program
+CATCHMENT: "Dufferin, Halton, Peel, Simcoe, Toronto, Waterloo, Wellington, York"
+DISABILITY_HOOK: "Who is this for? Autistic Adults 18+" — teaches relationship-building including "dating skills" and "developing and maintaining both friendships and dating relationships", with "separate education sessions for coaches (parents and caregivers)"
+AGES: 18+
+COST: "$2000" — an order of magnitude above the $220 sibling groups; whether Passport or OAP funding can be applied is NOT published → phone ledger
+ROUTE: intake form with the Kerry's Place Intake Team, then "Find active sessions on My Community Hub"; 1-833-775-3779 · info@kerrysplace.org. "A Registered Behaviour Analyst registered under the College of Psychologists and Behaviour Analysts of Ontario supervises the group."
+URLS: https://www.kerrysplace.org/product/peers-for-young-adults/ — LOADED-OK
+CONTACT: 1-833-775-3779 · info@kerrysplace.org
+CURRENCY_EVIDENCE: live product page; 16 weeks at 1.5 hr/week, in-person and virtual, current session registration via My Community Hub
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: ★ The axis-3 flagship and the record that changes the axis-3 answer — it serves the ADULT cohort, where Peel's coverage is thinnest and where the three earlier axis-3 finds were weakest (two were 8-12 and 10-17). Explicitly includes the caregiver as a "coach". ⚠ The $2000 price is the single most important fact on the record; a row naming PEERS without it would be actively misleading.
+SOURCE_SECTION: 00_orchestrator_browser.md §34b
+
+### 42. Kerry's Place — the 46 Peel-tagged programmes (enumeration, not yet six-tested)
+KIND: administrator
+CATCHMENT: Peel Region — established from the `location` taxonomy term 111 on kerrysplace.org's `product` post type, verified by opening products in the set and reading their published Regions line
+DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — this record is the ENUMERATION itself, not a programme; each of the 46 needs the six-test bar applied individually
+AGES: various
+COST: various — observed range $220 to $2000, plus free virtual workshops
+ROUTE: all via the Kerry's Place intake form and My Community Hub; 1-833-775-3779 · info@kerrysplace.org
+URLS: https://www.kerrysplace.org/wp-json/wp/v2/product?per_page=100&_fields=title,link,location — LOADED-OK (98 products; term 111 = Peel carries 46)
+CONTACT: 1-833-775-3779 · info@kerrysplace.org
+CURRENCY_EVIDENCE: live wp-json API returning current product records
+FINDER_CONFIDENCE: high that the enumeration is complete and Peel-scoped; the individual records are UNVERIFIED
+ALREADY_CARRIED: no — 3 of the 46 are in the register (Supporting the Self, Online Safety and Video Gaming, and the Province-Wide Autism/Gender/Sexuality workshop, which is not location-tagged)
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: ⚑ Committed as a record so the enumeration cannot be lost a third time. **This is a QUEUE, not 46 rows** — several are respite and residential lines covered through other bodies and several are clinical fee-for-service. Axis-3-relevant and unworked: PEERS for Adolescents · My Safe Life · Life Skills · Empower Her · Home Safety · The Code · Making Connections · F.I.T. · Let's Connect, plus the Ontario-wide virtual Letting In (2SLGBTQ+), Keeping Safe in a Digital World and Queerly Autistic. The full 46 are listed by name in the source section.
+SOURCE_SECTION: 00_orchestrator_browser.md §34a
