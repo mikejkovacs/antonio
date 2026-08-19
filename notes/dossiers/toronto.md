@@ -1,8 +1,10 @@
-# Toronto — evidence dossier (W0 Part 2 retro sweep, 2026-08-18)
+# Toronto — evidence dossier (W0 Part 2 retro sweep, 2026-08-18; row build 2026-08-19)
 
-**Status: SWEPT AND CONVERGED. Corrections shipped to `main`; new rows NOT built.**
-The session hit its monthly API spend limit partway through the build. What is here is complete
-and honest about where it stops.
+**Status: SWEPT, CONVERGED, CORRECTIONS LIVE, and the ROW BUILD IS COMMITTED (2026-08-19,
+`291dae1`) — awaiting its golden gate.** §8 below records what the build shipped and what it
+deliberately deferred. The original 2026-08-18 status text is kept beneath for provenance:
+the sweep session hit its monthly API spend limit partway through the build; the build was
+completed the next day from the committed pool.
 
 Pool: `notes/w0p2_pool/` (1.1 MB, uncurated, with hunt records).
 
@@ -227,3 +229,44 @@ tool-call count.
 agent-tree, not session-wide**. Four finders reported exhaustion; the orchestrator searched
 successfully afterwards and a freshly-launched agent had a full budget. **An agent shares its
 budget with its own sub-agents** — so a finder spawning two sub-agents splits one budget three ways.
+
+---
+
+## 8. The row build (2026-08-19, commit `291dae1`) — what shipped and what moved
+
+**37 local rows → 58** (13 programs → 26; 24 resources → 31), plus one CORE row (SMILE Canada,
+federal), 9 depth edits, Toronto's grid written 1/28 → **28/28**, scenarios 62–63, and 4 phone-ledger
+lines. Toronto slice 24,692 → **39,384 tokens** (49% of the 80K trigger); core +935 (SMILE).
+
+**Verification moved facts AGAIN — Part 1 finding 2 held at every layer** (full record:
+`notes/w0p2_pool/verify_toronto_V1.md` / `verify_toronto_V3.md`):
+- The governing discretionary-benefits quote **is not on the page**. The real sentence is a closed
+  door ("can only be granted to persons in receipt of OW or ODSP") — non-recipients route to the
+  Hardship Fund. Guide Dog and Medical Transportation are **mandatory** benefits, not discretion,
+  so refusals are appealable (416-397-0292).
+- The air-conditioner conflict was **two different programmes**: TESS Cooling Devices (medical,
+  shipped) vs the Air Conditioner Assistance Program (65+/pregnancy, rejected).
+- The Snoezelen room has been **closed since August 2025**; the sweep had it bookable.
+- Broadview's ODSP-gated streams are **developmental-disability streams** — the README's
+  serious-mental-illness framing conflated two ladders. The Access Point's published gate
+  ("serious and persistent mental health concerns") settles the cluster: Neighbours and LOFT in,
+  **A-Way and Fresh Start rejected on scope** (owner check flagged in V3 §D4/D5).
+- SMILE Canada is **Canada-wide by its own prose** → core/federal, not a Toronto slice row.
+- `camp_subsidy` closed as predicted: the Welcome Policy credit **explicitly covers camps**
+  (verified live; page mod. 2026-06-24) — the subsidy is Welcome Policy, the support is AIS.
+- Surrey Place relaunched its site; old deep links 404 with a "page may have moved" banner. The
+  SmartStart-Hub-is-Surrey-Place mapping is now **confirmed on a loaded surreyplace.ca page**;
+  `loc_dso_toronto`'s URL repointed to the new location.
+
+**Deliberately deferred to the follow-on batch** (the V2 providers verifier was cut off by the
+monthly spend limit; its partial file is committed):
+- The provider cluster: ARCH, Cota, WoodGreen, JVS, SAAAC, Strides, Bob Rumball, CILT (+ the
+  Direct Funding program question), Canadian Helen Keller Centre, Variety Village, PACE.
+- The DSO 2021 list's 23-agency liveness triage and the 4 uncarried DSO respite agencies.
+- The three Every Child Belongs delivering agencies not carried.
+- The SickKids and CAMH family-resource guides (3-for-3 shippable rate on Bloorview's guide makes
+  these the highest-yield remaining Toronto surface).
+
+**Gate consequence:** the batch contains CORE edits (the deferred ODSP-ES encoding `1498e4e`,
+the SMILE row, a Special Diet depth note) → **FULL gate**, batched exactly as V3 recommended so
+one full gate covers all core work. Not yet run — paid stop point.
