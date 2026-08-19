@@ -483,3 +483,62 @@ eligibility prose loaded from the org itself)
   route alongside YSSN/Respite Now (browser pass B1/B2) — **and it is the CHILDREN'S mental-health
   one, gated to professional referral, whereas YSSN's is developmental-disability and
   family-initiated. The two are not substitutes and a row must not merge them.**
+
+### ⭐⭐ Oak Valley Health — Child Development Programs (CDP): York's lead agency for THREE provincial early-years designations
+**This SUPERSEDES my tentative earlier reading that York Region itself holds the Preschool Speech
+and Language Program.** york.ca *lists* YRPSLP; **Oak Valley Health *is* the lead agency.**
+
+- **What it is (quoted, Oak Valley Health):** *"The Child Development Program"* — three services
+  offering early identification and treatment for children with developmental needs.
+- **Who runs it:** **Oak Valley Health** (the Markham Stouffville / Uxbridge hospital corporation)
+  — the MCCSS-designated lead agency for all three. Operational brand + site:
+  **Child Development Programs (CDP), `childdevelopmentprograms.ca`**.
+- **The three designations, and their catchments in the source's own words:**
+  1. **York Region Preschool Speech and Language Program (YRPSLP)** — *"York Region children from
+     birth to Junior Kindergarten entry"*
+  2. **Tri-Regional Infant Hearing Program** — *"children living in York and Durham Regions,
+     Peterborough, Northumberland, Haliburton Counties, and City of Kawartha Lakes"*
+  3. **Tri-Regional Blind-Low Vision Early Intervention Program** — *"children from birth to Grade 1
+     entry"* in the same tri-regional catchment.
+  Site-wide statement: *"serving York & Durham Regions; Peterborough, Northumberland, Haliburton
+  Counties & City of Kawartha Lakes"*.
+- **Disability hook (quoted):**
+  - Infant Hearing: *"Screens all infants for permanent childhood hearing loss in hospital or in the
+    family's local community"* · *"Assesses and identifies infants who are Deaf or hard of hearing
+    through funded audiology services"* · *"Offers a wide range of communication programming
+    services for infants and toddlers who are Deaf or hard of hearing, including instruction in
+    American Sign Language, and Auditory Verbal Therapy"*
+  - Blind-Low Vision: *"The Tri-Regional Blind-Low Vision Early Intervention Program provides family
+    support services and early childhood vision consultation to families."* ⭐ **and the delivery
+    sub-contract is named:** *"Consultation is provided by Early Childhood Vision Consultants (ECVC)
+    from **Surrey Place** who are trained and knowledgeable in child development and visual
+    impairment."* — i.e. a Toronto agency delivers the vision consultation into York.
+  - YRPSLP: children with *"difficulty learning to communicate or interact"* (from York Region's
+    registry — CDP's own eligibility prose not separately loaded).
+- **Ages:** birth to school entry (Blind-Low Vision to Grade 1 entry; YRPSLP to JK entry)
+- **Cost:** not published on any of the pages loaded — **NO COST PROSE. A verifier should not assume
+  "free" even though these are MCCSS-funded early-years programs.**
+- **How to apply (quoted):** *"If in doubt, check it out. We encourage all families to get in touch
+  with Child Development Programs if they have any concerns."* — i.e. **family self-referral is
+  invited.**
+- **URLs:**
+  - `https://www.oakvalleyhealth.ca/clinics-departments/childbirth-children/childrens-health/childrens-health-additional-services/child-development-program/` — **LOADED-OK**
+  - `https://www.childdevelopmentprograms.ca/` — **LOADED-OK**
+  - `https://www.childdevelopmentprograms.ca/vision/program-information/` — **LOADED-OK**
+  - `https://www2.yrdsb.ca/schools-programs/elementary-school/child-care/early-intervention/tri-regional-infant-hearing` — **LOADED-OK** (the school board's page; gives a direct line)
+- **Contact:** **1-888-703-KIDS (5437)** — ⭐ note this is the SAME number as York Region's "KIDS
+  Line", so the one number fronts both York Region EIS and Oak Valley Health CDP. Direct hearing
+  line from YRDSB: **905-762-1281 ext. 2810**. No email or street address published on the pages
+  loaded.
+- **Currency evidence:** all four pages live and rendering 2026-08-19; the YRDSB early-intervention
+  section is current. ⚠ No page date published on any of them — **the weakest of the six tests here.**
+- **Confidence:** HIGH on the three lead-agency designations and the catchments (first-party from the
+  lead agency and corroborated by york.ca's registry and by YRDSB); MEDIUM on cost and on a dated
+  currency marker.
+- **Modality + provenance:** york.ca's registry named "Tri-Regional Blind or Low Vision Program" and
+  "Tri-Regional Infant Hearing Program" without an agency → searched the designation name → Oak
+  Valley Health's own page → the CDP operational site.
+- **New?** YES — **Oak Valley Health is not in the York inventory at all**, and it holds three
+  provincial lead-agency designations for York children. **Also surfaces Surrey Place as a
+  York-serving delivery body (its own catchment is Toronto), and YRDSB as the publisher of a
+  Deaf and Hard of Hearing Preschool Program and a 0–6 Mental Health Services stream.**
