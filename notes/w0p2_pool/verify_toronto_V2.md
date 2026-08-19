@@ -571,3 +571,152 @@ Apparent grep hits for "CARD", "PACE", "CORE", "Variety" and "Participation" in 
 substring collisions with *attendant **Card***, *s**pace***, *s**core***, *"a **variety** of"* and
 *"Community **Participation** Supports"* — checked by parsing the `name` and `resource_id` columns,
 not by grep. **Recorded so the next pass does not re-derive a false "already carried".**
+
+---
+
+# §D-pre — Every Child Belongs: a "correction" that does NOT apply, settled before it spread
+
+The ECB verification (`_v2_partD.md`) reports that
+`toronto.ca/community-people/children-parenting/children-programs-activities/every-child-belongs/`
+returns **404** and recommends repointing our ECB row. **I checked our row before acting, and no
+repoint is needed.**
+
+```
+prog_toronto_every_child_belongs — Every Child Belongs (Toronto licensed child care inclusion support)
+  overview_url / eligibility_url / apply_url / contact_url =
+  https://www.toronto.ca/community-people/employment-social-support/child-family-support/
+  child-care-support/licensed-child-care/services-for-children-with-extra-support-needs/
+```
+Both checked with a browser User-Agent, 2026-08-19:
+- **our stored URL → 200** (City "Date modified: May 14, 2026")
+- the 404 URL → **404**, and **we do not store it anywhere.**
+
+**The dead URL was the verifier's guess at where ECB ought to live, not a URL we ship.** Our row is
+already on the live page. **No edit.** This is the dossier §2b pattern again — *a finder's
+"correction" can be a correction to the world, not to us* — and it is worth logging because applying
+it blind would have replaced a correct URL with the same correct URL, or worse, with the dead one.
+**The rule this reinforces: check our own row before writing down a correction to it.** Two of the
+five "corrections" surfaced in this session (this and the ARCH framing in §R4) evaporated on contact
+with the data.
+
+Two things from that verification that ARE real and do carry forward:
+1. **The City publishes no ECB delivering-agency list.** The brief's premise — that Centennial,
+   Silver Creek and Yes I Can are ECB *deliverers* — is wrong: they are ECB *recipients*, like every
+   licensed centre in Toronto, each with an assigned ECB Resource Consultation Staff member. Delivering
+   ECB is therefore **not** a disability hook for any of them.
+2. **A better hook exists, and it is the City's own.** All three appear verbatim under the heading
+   **"Specialized Child Care Programs"** on the City's extra-support-needs page (mod. **May 14, 2026**),
+   alongside two Holland Bloorview sites: *"If you are looking for a specialized child care program
+   with additional supports for your child, contact: Centennial Infant and Child Centre · Holland
+   Bloorview Kids Rehab - Play and Learn site · Holland Bloorview Kids Rehab - Scarborough site ·
+   Silver Creek Centre for Early Learning & Development · Yes I Can Nursery School."*
+   That is a **five-item City-curated specialised-childcare set on a disability page** — a cleaner
+   basis for a row than the ECB-deliverer story, and it names two Holland Bloorview sites we may be
+   folding into a single hospital row. Per-agency verdicts follow in §D.
+
+---
+
+# §C — THE RESPITE CLUSTER: the four uncarried DSO Respite/Caregiver Support agencies
+
+## C0. First — the absence they exist to answer, RE-VERIFIED TODAY, with a methodological trap in it
+
+The DSO Toronto Region's own **Respite / Caregiver Support** category names **12 agencies**. Eight are
+carried (Community Living Toronto · Geneva Centre · Griffin/Lumenus · Kerry's Place · Mary Centre ·
+New Visions · Reena · Vita). **Four are not: Karis (Christian Horizons) · Meta Centre · Montage ·
+Muki Baum.** Arithmetic checked against `00_inventory_at_sweep.md` — 12 − 8 = 4, and the dossier's
+list of the four is correct.
+
+These four matter because Toronto has no respite-matching registry. I re-verified that today, and
+**the way it fails is a trap worth recording:**
+
+```
+https://respiteservices.com/  →  301 → /index.html  →  HTTP 200, 40,354 bytes
+```
+
+**The registry's domain is not dead. It returns a healthy 200 with a full page of content.** Any
+automated URL-freshness check — including ours — will see 200 and conclude the service is fine. The
+page it serves is a **closure notice**:
+
+> *"Unfortunately, effective **April 1, 2025**, this site no longer operational. The Geneva Centre in
+> Toronto, which has hosted the site since its launch, has made the difficult decision to end their
+> role as owner and host of this site… Recognizing the importance of this service to families across
+> the province, **alternative solutions are being explored**."*
+
+**⚑ Log this against the freshness design (F3 / the Layer 1 freshness commitment): a 200 is not a
+living service.** This is the cleanest example we have that status-code monitoring cannot detect a
+service death when the closure notice is served with a 200 from the original domain. A content check —
+or a stored assertion about what the page should say — is the only thing that catches it. Wayback CDX
+shows the 301 in place continuously from **2025-04-16 through 2026-08-13**, so this state is stable
+and has been for sixteen months.
+
+**The surviving host list, enumerated from the live page today — 16 communities, and Toronto is not
+one of them:** Algoma · Chatham-Kent · Frontenac-Lennox & Addington · **Halton** · Muskoka/Parry
+Sound & Nipissing · Ottawa · **Peel** · Perth · **Hamilton** · **Simcoe** · **York** · Durham ·
+Sudbury & Manitoulin · Thunder Bay · Kenora · Windsor-Essex.
+The only occurrence of the word "Toronto" on the entire page is the sentence naming Geneva Centre as
+the host that left. **Absence confirmed, by enumeration rather than by inference.**
+
+*(Honest note: the dossier says 17 surviving hosts; I count **16 communities** on the page today. The
+difference is a counting convention — Simcoe and Muskoka each name two host agencies. Sixteen
+communities, more than sixteen agencies. Not a change in the world.)*
+
+**Two by-products that belong to the areas still being built, not to Toronto:**
+1. **Halton → Central West Specialized Developmental Services (`intake@cwsds.ca`) · Hamilton →
+   Rygiel Supports (Jennifer Steffler, `jsteffler@rygiel.ca`) · Peel → Child Development Resource
+   Connection Peel (`peelrespiteservices@cdrcp.com`, `https://infopeel.ca/respite`) · Simcoe →
+   Empower Simcoe + Catulpa · York → (host named on the page).** Four of these five are W0 Part 2
+   areas we have yet to finish. **Hamilton, Peel, York and Simcoe each still have a working respite
+   route, and Toronto does not.** That asymmetry is the single most useful cross-area fact in this
+   file, and it confirms the dossier's Rygiel/Hamilton correction from an independent direction.
+2. It also independently re-confirms the shipped correction to `loc_rygiel_supports`: the host was
+   **Geneva Centre**, and **Rygiel is the surviving Hamilton host** — both stated verbatim on this page.
+
+**And the live failure moment still stands, now twice-verified (see §B0):** Surrey Place's *current,
+relaunched* resource list — loaded today — still sends Toronto families to *"Respiteservices.com – or
+calling 416-322-6317."* **The city's DSO host is actively routing families to a service that has been
+closed for sixteen months.** That is not a stale-link problem; it is the failure moment the product
+exists to prevent, and we can now state it with a date on both ends.
+
+## C1. Muki Baum → MukiBaum Accessibility Centre — **PHONE** (LOW; does not ship)
+Full workup in **§B1**. Two renames (2011, 2016) explain why every domain probe failed; the entity is
+real (**charity 846039683RR0001**) and its no-formal-diagnosis-required policy would make it unusually
+valuable — but its website has been gone since **after 2024-11-14** and there is **no dated 2025/2026
+evidence of operation**. Test 6 fails. **One call to 416-661-8222 settles it.**
+
+## C2. Montage Support Services — **BUILD-RESOURCE** (HIGH) — respite fully specced
+Verified in `_v2_partB2.md`; **all four named gaps closed.** Eligibility quoted: *"Adults 18 and over
+with a developmental disability"* · *"Residing in the Greater Toronto Area (GTA)"* · *"Registered with
+Developmental Services Ontario (DSO)"*. Respite page is `/our-services/respite/` (**200**; the guessed
+`/our-services/respite-services/` **404s** — do not store it). Intake goes **direct to Montage** after
+DSO registration: form → confirmation within 7 business days → review → intake meeting → trial visits.
+**416.780.9630 · Unit #1 – 130 North Queen Street, Etobicoke, ON M8Z 2E4.** Currency is excellent
+(sitemap regenerated **2026-08-19**, today). **One gap open: respite fees / funding model NOT PUBLISHED.**
+
+## C3. Karis Disability Services — **UPDATE-EXISTING-ROW, not a new build**
+See **§R1**. We already ship `loc_karis`, scoped to **Hamilton only**, while Karis's own community
+list names **Toronto**. The respite capacity we were about to "add" is attached to a row we already
+have. Correct the catchment across **all** the Ontario communities Karis names, not just Toronto.
+
+## C4. Meta Centre — verification in flight (`_v2_partB3.md`)
+Operating and current beyond doubt — I confirmed the home page myself today: news items dated
+**August 17, 2026**, *"Celebrating 40 years!"* (July 21, 2026) and *"Strategic Plan 2026–2029"*
+(June 30, 2026). Published scale: *"5 Community Participation Support Services, 28 Residences, as
+well as Respite and Supported Independent Living services in multiple locations in the GTA"*, serving
+*"people with developmental disabilities, persons with dual diagnoses, and individuals with multiple
+disabilities."* The **dual-diagnosis residential capability is scarce in Toronto** and is the reason
+this one is worth the depth. Respite-page eligibility, ages, fees, intake and street address are being
+captured now.
+
+## C5. What the respite cluster actually amounts to — read this before building
+
+**Of the four "missing respite agencies", only two are genuinely new rows** (Montage, Meta Centre).
+One is a catchment fix to an existing row (Karis). One cannot ship without a phone call (Muki Baum).
+
+And **none of them replaces what was lost.** The registry was a *matching* service — one door, one
+list, one place to be told who has capacity. What survives is four separate agencies, each with its
+own DSO-registration prerequisite, its own form, and its own waitlist. **The honest answer for a
+Toronto family is not "here is respite" — it is "there is no longer one place to ask, so here are the
+agencies that still run respite, and here is what each one requires first."** Both Montage and
+Meta Centre require **DSO registration before you can even apply**, which means the first step for a
+family with no DSO file is not respite at all — it is a DSO application. That sequencing is the
+product's job to say, and it is exactly what the dead registry used to hide.
