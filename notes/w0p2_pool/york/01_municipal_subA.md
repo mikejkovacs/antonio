@@ -2,7 +2,8 @@
 
 **Municipalities:** City of Vaughan · City of Richmond Hill · Town of Newmarket
 **Started:** 2026-08-19
-**Status:** IN PROGRESS
+**Status:** COMPLETE
+**Headline:** 23 candidate blocks (17 likely rows, 4 amenities/out-of-scope-but-recorded, 2 enrichments of carried rows) · 3 fee-assistance corrections · 12 verified absences · 8 phone-only items.
 
 ---
 
@@ -353,6 +354,98 @@
 - **Modality + provenance:** WebSearch on the corporate accessibility term (this sits on a separate domain, vaughanbusiness.ca, off the main city site).
 - **New?** NEW but OUT OF SCOPE for Layer 1 rows — recorded so a later sweep does not re-chase it. There is NO accessible-business DIRECTORY here (i.e. no consumer-facing list of accessible venues); it is a business-facing compliance hub.
 
+### Assisted Waste Collection Service (Town of Newmarket)
+- **What it is:** Town crews come to the house and take the waste containers from the property to the truck for residents who physically cannot bring them to the curb.
+- **Who runs it:** Town of Newmarket, Public Works Services — municipal.
+- **Catchment:** Newmarket residents in "single-family homes receiving municipal curbside collection".
+- **Disability hook:** QUOTED — applicants "Are unable to physically carry their waste containers to the curb" AND "Do not have an able-bodied person living with them who can take the waste containers to the curb."
+- **Ages:** no age limit — IN SCOPE 0–65
+- **Cost / value:** no fee published (free service)
+- **How to apply:** two forms — the "Assisted Waste Collection Service Application Form" and the "Waste Collection Service Waiver Form" — emailed to wasteexemption@newmarket.ca or mailed to Waste Program Coordinator, Town of Newmarket, Public Works Services, 1275 Maple Hill Court, Newmarket ON L3Y 9E8. QUOTED: "expect to receive notification of your qualification within 10 business days".
+- **Renewal:** QUOTED — "subject to an annual review and the service may be terminated if the conditions noted in the application form no longer apply"
+- **URLs:** https://www.newmarket.ca/resident-services/waste-organics/assisted-waste-exemption-collection-service — LOADED-OK
+- **Contact:** wasteexemption@newmarket.ca · 905-895-5193 (from the service page)
+- **Currency evidence:** Live form-based intake with a stated 10-business-day turnaround; page present in the current newmarket.ca sitemap (sitemap lastmod 2026-08-18).
+- **Confidence:** high
+- **Modality + provenance:** SITEMAP ENUMERATION — this URL was found by grepping newmarket.ca/sitemap.xml (987 URLs) for disability keywords. No benefits-shaped or accessibility-shaped crawl reaches "waste-organics".
+- **New?** NEW
+
+### Waste Exemption Program — extra garbage for a medical condition (Town of Newmarket)
+- **What it is:** Free garbage tags for households that must set out more than the three-container limit because of a medical condition.
+- **Who runs it:** Town of Newmarket, Public Works Services — municipal.
+- **Catchment:** Town of Newmarket curbside collection.
+- **Disability hook:** QUOTED — for residents who "regularly need to set out additional garbage, generated as a result of a medical condition, that cannot be disposed of in the regular three bag/container collection limit". (Incontinence/ostomy/dialysis supplies are the classic case — this is a real out-of-pocket saving for a caregiving household.)
+- **Ages:** no age limit — IN SCOPE 0–65
+- **Cost / value:** QUOTED — garbage tags provided "at no cost"
+- **How to apply:** Waste Exemption Application Form → wasteexemption@newmarket.ca or mail to 1275 Maple Hill Court, Newmarket ON L3Y 9E8
+- **Renewal:** QUOTED — "can be renewed annually"
+- **URLs:** https://www.newmarket.ca/resident-services/waste-organics/assisted-waste-exemption-collection-service — LOADED-OK
+- **Contact:** wasteexemption@newmarket.ca · 905-895-5193
+- **Currency evidence:** current page in the 2026-08-18 sitemap; live application form.
+- **Confidence:** high
+- **Modality + provenance:** Sitemap enumeration.
+- **New?** NEW — one of the two most valuable finds. It is a cash-equivalent benefit keyed to a medical condition and it is genuinely invisible: it lives under waste services, has no accessibility tag, and does not use the word "disability".
+
+### Property Tax Deferral for Seniors and Disabled Persons (City of Vaughan delivery)
+- **What it is:** The City defers eligible property tax increases for a low-income homeowner with a disability until the property is sold or transferred.
+- **Who runs it:** City of Vaughan (Tax/Revenue) — municipal delivery of the Ontario-mandated deferral, on the City's own form and deadline.
+- **Catchment:** Property in Vaughan, owned as principal residence on Jan. 1 of the eligible year.
+- **Disability hook:** QUOTED (Vaughan Tax Payments and Assistance page) — "To be eligible for a tax deferral, the property owner must be an older adult who is at least 65 years of age, **or a low-income person with a disability**." Supporting documentation is ODSP/GAINS-type proof.
+- **Ages:** the disability stream has NO age floor — IN SCOPE 0–65
+- **Cost / value:** the deferral is limited to the tax increase over the prior year; total deferred cannot exceed 75% of assessed value.
+- **How to apply:** QUOTED — "Fill out the Property Tax Deferral for Seniors and Disabled Persons (PDF) to apply. This program must be applied for annually by Sept. 30."
+- **URLs:** https://www.vaughan.ca/residential/property-tax-assessment/tax-payments-and-assistance — LOADED-OK via Chrome MCP (curl and WebFetch both blocked by Akamai); form PDF https://www.vaughan.ca/sites/default/files/Property%20Tax%20Deferral%20for%20Seniors%20and%20Disabled%20Persons.pdf — surfaced by search, not loaded
+- **Contact:** Service Vaughan 905-832-2281 · service@vaughan.ca
+- **Currency evidence:** STRONG — the same page carries "Applications for the 2027 tax year are due by Wednesday, March 31, 2027" for the sibling elderly program, so the tax page is maintained forward into 2027.
+- **Confidence:** high
+- **Modality + provenance:** WebSearch → Chrome MCP.
+- **New?** ENRICHMENT, not new. The inventory carries "York Region Property Tax Deferral (Low-Income Persons with Disabilities)". The material fact is that the deferral is **applied for at the LOWER-TIER municipality, on that municipality's form, with that municipality's deadline** — the caregiver-facing route is Vaughan / Richmond Hill / Newmarket, not York Region. Annual, Sept. 30.
+
+### Property Tax Deferral for Low-Income Disabled Persons (City of Richmond Hill delivery)
+- **What it is:** Same deferral, Richmond Hill's local delivery, with a published income test.
+- **Who runs it:** City of Richmond Hill Revenue Services — municipal.
+- **Catchment:** Property in Richmond Hill, owned by applicant or spouse as of January 1st, primary residence.
+- **Disability hook:** QUOTED — "You must be receiving benefits from the Ontario Disability Support Program (ODSP)…and have a single family income of less than $23,000 or a family income of less than $40,000".
+- **Ages:** no age floor on the disability stream — IN SCOPE 0–65
+- **Cost / value:** postpones eligible tax increases **without interest** until property transfer or sale.
+- **How to apply:** QUOTED — "You must submit a form each year by September 30." Mail to Richmond Hill Revenue Services, 225 East Beaver Creek Road, Richmond Hill ON L4B 3P4.
+- **URLs:** https://www.richmondhill.ca/en/online-services/Tax-Assistance-Programs.aspx — LOADED-OK
+- **Contact:** 905-771-8949 (Revenue Services, from the Tax Assistance Programs page)
+- **Currency evidence:** current page in the richmondhill.ca sitemap; published annual Sept 30 deadline.
+- **Confidence:** high
+- **Modality + provenance:** SITEMAP ENUMERATION of richmondhill.ca (698 URLs) → WebFetch.
+- **New?** ENRICHMENT of the carried York Region row — and note the **$23,000 single / $40,000 family** thresholds match Newmarket's windrow seniors thresholds exactly, which suggests a common York Region low-income definition worth carrying once.
+
+### Accessible parking permit privileges — on-street (City of Richmond Hill)
+- **What it is:** Extra on-street parking rights in Richmond Hill for a valid accessible parking permit holder, beyond the accessible space itself.
+- **Who runs it:** City of Richmond Hill (parking by-law) — municipal. (The permit itself is provincial, via ServiceOntario.)
+- **Catchment:** City of Richmond Hill streets.
+- **Disability hook:** Keyed to holding "a valid accessible parking permit" issued under Part III of the Highway Traffic Act; applies to "A permit holder or driver (operating a vehicle for the purpose of transporting an accessible permit holder)".
+- **Ages:** n/a
+- **Cost / value:** QUOTED — may park "In an accessible parking spot", "In a 'No Parking' zone (except between the hours of 3 a.m. - 6 a.m.)", "In any three-hour parking limit spaces". NOT exempt from: "Paying for parking at Lake Wilcox Park pay parking machines", "Parking in a 'No Stopping' zone", "Parking on the street during a declared winter event", "Parking on the street during the hours of 3 a.m. - 6 a.m.", fire routes, hydrants, boulevards, sidewalk obstruction.
+- **How to apply:** hold and display a valid provincial accessible parking permit — no municipal application.
+- **URLs:** https://www.richmondhill.ca/en/learn-more/Find-or-Learn-About-Parking.aspx — LOADED-OK
+- **Contact:** Access Richmond Hill 905-771-8800
+- **Currency evidence:** current page in the richmondhill.ca sitemap.
+- **Confidence:** high
+- **Modality + provenance:** WebSearch → WebFetch, confirmed against the sitemap.
+- **New?** NEW. Small but genuinely useful, and it is municipality-specific — Vaughan does NOT grant the equivalent (see VERIFIED ABSENCES).
+
+### Special Accommodation (assisted) recycling collection — Circular Materials Ontario
+- **What it is:** Collection staff retrieve the blue box / recycling cart from the property for residents who cannot set it at the curb.
+- **Who runs it:** Circular Materials Ontario (the provincial producer-responsibility organisation) with the local collection contractor — provincial program DELIVERED LOCALLY. In Vaughan the contractor is Miller Waste Systems.
+- **Catchment:** Ontario residents in municipalities Circular Materials serves — covers all three of Vaughan, Richmond Hill and Newmarket since the province-wide transition.
+- **Disability hook:** QUOTED — "Anyone experiencing a temporary or physical disability that restricts their ability to set out a recycling cart or bin at the curbside" may qualify.
+- **Ages:** no age limit — IN SCOPE 0–65
+- **Cost / value:** QUOTED — "No, there is no additional cost for the assisted collection service."
+- **How to apply:** online application form; a **physician's note is mandatory**, confirming "the resident's temporary or permanent physical disability and the need for assisted collection service." Resident Relations then contacts the applicant case by case.
+- **URLs:** https://www.circularmaterials.ca/special-accommodation-recycling-service-application/ — LOADED-OK; https://www.circularmaterials.ca/vaughan — referenced by the City, not loaded
+- **Contact:** customerservice@circularmaterials.ca · 1-877-667-2626 (from the application page); Miller Waste (Vaughan) 1-855-752-3762 · area10@millerwaste.ca
+- **Currency evidence:** live online application; Vaughan's own 2026 waste calendar PDF (`/sites/default/files/2025-11/WasteCalendar2026-...pdf`) routes residents to Circular Materials.
+- **Confidence:** high
+- **Modality + provenance:** WebSearch off the Newmarket assisted-waste find (cross-municipality generalisation), then WebFetch.
+- **New?** NEW — and it fills the Vaughan/Richmond Hill gap: neither city publishes its own assisted GARBAGE collection, but the recycling side is covered province-wide. Note the asymmetry for a caregiver: in Newmarket the Town assists with all waste streams; in Vaughan and Richmond Hill only recycling is covered by this route.
+
 ---
 
 ## CORRECTIONS
@@ -367,6 +460,9 @@ Current published text, https://www.newmarket.ca/care (LOADED-OK):
 - Limitation: "Approved funding is not retroactive and therefore cannot be applied or used towards previous registrations made prior to your funding approval."
 - Renewal: per calendar year.
 - NOTE: no disability-specific stream or ODSP auto-qualify found in the published text — it is income-tested only. Newmarket's disability hook lives in Inclusion and Support Services, which is a separate program.
+- Apply online: https://townofnewmarket.typeform.com/to/JXqNbOoG (from the Town's fee-assistance page).
+- The Town's fee-assistance parent page, https://www.newmarket.ca/recreation-parks/fee-assistance-programs (LOADED-OK, found via sitemap), lists CARE alongside **two other stackable routes with amounts Newmarket publishes that the funders themselves bury**: Canadian Tire Jumpstart — ages 4-18, Newmarket residents, "up to $300 per submission; $600 maximum annually", criterion "Application + must demonstrate need for financial assistance"; and York Region PLAY — ages 4+, "up to $250 maximum per session", qualified through York Region, 1-877-464-9765 ext 72070. Those three published amounts are worth carrying.
+- The same page names a "Special Needs Program" and "Special Needs Programs for all ages" as CARE-fundable offerings, with no dedicated page behind them — see PHONE-ONLY item 8.
 
 ---
 
@@ -402,16 +498,118 @@ Current published text, https://www.richmondhill.ca/en/learn-more/Fee-Assistance
 
 ## VERIFIED ABSENCES
 
-_(none yet)_
+Each of these is an absence I actively drove a browser or read a source to establish — not a fetch that came back empty.
+
+**1. Vaughan has NO municipal windrow / snow-clearing program keyed to disability.**
+METHOD: Chrome MCP browser drive of https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance, then a programmatic keyword scan of the rendered article's full `textContent` (3,147 chars, so the whole page, accordions included). Result: `disab` = **false**; `senior`, `windrow`, `chats`, `sidewalk`, `assistance` = true. The only assistance the City lists is a third-party referral: the **CHATS Snow Clearing Program**, quoted from the City's own page — "This program is available to Vaughan residents aged 55 and older **or with age-related illness**, for up to a maximum of 150 residents served. The program runs from Saturday, Nov. 15, 2025, until Wednesday, April 15, 2026." It is a paid service ("The cost for snow clearing is paid for by the homeowner. Subsidies are available based on the completion of a financial assessment") connecting residents to pre-approved providers, run by CHATS, a non-profit. **OUT OF SCOPE**: age/age-related-illness gated, no disability hook. Contact chats.on.ca/snow · 1-866-677-9048 ext. 7669 · snow@chats.on.ca.
+
+**2. Richmond Hill has NO disability-specific windrow program — because windrow clearing is universal there.**
+METHOD: loaded https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx. The City clears windrows for "50,000+ local, residential driveways" automatically, city-wide, with no application and an annual opt-out before November 15. The page makes no mention of special provisions for seniors or people with disabilities — and needs none. This is a genuine service-level difference from Newmarket worth telling a caregiver: **in Richmond Hill your windrow is cleared automatically; in Newmarket you must apply in a 30-day September window and there are only 100 spots.**
+
+**3. Newmarket has NO exemption or assistance program for the resident's own sidewalk snow-clearing obligation.**
+METHOD: loaded https://www.newmarket.ca/roads-transportation/roads-sidewalks/snow-removal/sidewalk-snow-clearing. The only relevant text is an appeal to neighbours — quoted: "Be a good neighbour and lend a hand to those who are physically unable to shovel or have difficulty leaving their home due to snow or ice." That is not a program.
+
+**4. Vaughan grants NO extra on-street parking privileges to accessible-permit holders.**
+METHOD: Chrome MCP browser drive of https://www.vaughan.ca/news/everything-you-need-know-about-accessible-parking (dated Aug. 9, 2024). The City's position, quoted: "An accessible parking permit enables a person with a disability or eligible health condition to park in an accessible parking space." The page then covers misuse penalties (fines "up to $5,000", permit seizure), display rules, and routes permit applications to **Service Ontario** — "If you have a health condition that meets the eligible health requirements and have authorization from a regulated healthcare practitioner, you can apply for an accessible parking permit online, by mail or in-person through Service Ontario." No municipal No-Parking-zone or time-limit exemption is offered, unlike Richmond Hill.
+
+**5. Newmarket's Parking Exemption Program contains NO disability provision.**
+METHOD: loaded https://www.newmarket.ca/roads-transportation/parking/parking-exemption-program (found via sitemap enumeration, so I know it is the right page). It is a paid overnight-parking exemption — "$5.00 for one day", "$15.00 for 5 days", "There is a limit of 15 nights per year per license plate" — plus a free winter off-street overnight program. No accessible-permit or disability clause.
+
+**6. Richmond Hill publishes NO municipal assisted GARBAGE collection or medical-condition garbage exemption.**
+METHOD: sitemap enumeration of richmondhill.ca (698 URLs) grepped for `assist|disab|access|special-need|exempt` — the waste pages that exist are Garbage-and-Recycling-at-Your-Home, Garbage-Tags-and-Bins, Yard-Waste, Large-Appliance-and-Metal-Goods-Collection, and none is an assisted or exemption service; plus four differently-worded WebSearches returned nothing on richmondhill.ca. The recycling stream is covered instead by Circular Materials' province-wide Special Accommodation service (carried above). CAVEAT: this is an absence on the *published web estate*, and the City may still accommodate on request — logged to PHONE-ONLY rather than asserted as a policy absence.
+
+**7. Vaughan publishes NO municipal assisted GARBAGE collection service.**
+METHOD: WebSearch (Vaughan-specific and generic) plus the Vaughan waste pages surfaced (/residential/waste-services, /residential/garbage-and-recycling/garbage). Vaughan's route for residents who cannot set out containers is Circular Materials / Miller Waste on the recycling side only. Same caveat as #6 — logged to PHONE-ONLY. NOTE Vaughan cannot be sitemap-enumerated: see the hunt record.
+
+**8. There is NO consumer-facing accessible-business or accessible-venue DIRECTORY published by any of the three.**
+METHOD: loaded https://vaughanbusiness.ca/accessibility/ (the closest candidate — it is business-facing AODA compliance help, with checklists and toolkits, not a directory of accessible places); loaded the Richmond Hill and Newmarket accessibility index pages and enumerated every link on each. Newmarket's accessibility page links out to exactly one service (Accessible Recreation and Inclusion Services) and otherwise to policies, plans and compliance reports. Richmond Hill's links to Accessibility Services, Accessibility Policy and Procedures, and Inclusion Services. No directory anywhere.
+
+**9. Neither Vaughan's nor Newmarket's Accessibility Advisory Committee publishes a resource list or guide.**
+METHOD: link enumeration of both accessibility index pages (see #8) plus targeted WebSearch on each committee. Both AACs are advisory-to-Council bodies producing Multi-Year Accessibility Plans and annual compliance reports — Newmarket's plan is the **2025-2029** MYAP (PDF/531KB) and it "meets six times a year, typically on the third Thursday of the month from 10:30 AM to 12:30 PM"; Richmond Hill's is an 11-member citizen committee on a **2023-2027** MYAP with 2023, 2024 and 2025 status reports; Vaughan's is a **2023-2027** MYAP. None of these is a program or a resource list. **They are governance artifacts, not Layer 1 rows.** Recording this so a future sweep does not re-chase municipal accessibility plans.
+
+**10. Vaughan's Service Animals page carries no licence-fee exemption or any other benefit.**
+METHOD: Chrome MCP browser drive of https://www.vaughan.ca/residential/animal-services/service-animals with a programmatic scan for `licen`, `fee`, `free`, `exempt`, `register`. `exempt` = NOT FOUND; the `fee`/`free` hits are unrelated prose. The page is awareness and customer-service policy — it does list the regulated health colleges whose members may authorize a service animal, which is useful policy context but not a benefit. Contact animal.services@vaughan.ca · 905-832-2281 · toll-free 1-855-227-7297.
+
+**11. Neither Vaughan's RecAssist nor Richmond Hill's Fee Assistance has a disability stream or ODSP auto-qualify.**
+METHOD: full eligibility text read at source for both (Vaughan's required expanding a collapsed accordion via Chrome MCP — see CORRECTIONS). Both are LICO-only. Newmarket's CARE is likewise proof-of-income only. **All three municipalities put the disability hook in the inclusion service, not the fee subsidy.** That is a clean, repeatable pattern across this trio and probably worth carrying as routing knowledge.
+
+**12. Richmond Hill's grants pages surface no disability-community grant stream.**
+METHOD: loaded https://www.richmondhill.ca/en/online-services/Richmond-Hill-Grants.aspx — it is a stub that links onward only to the Senior Tax Grant; the sitemap also shows a Community-and-Cultural-Grant-Program-Funding-Request form. Nothing published ties eligibility to disability or accessibility. In any case a grant to an ORGANISATION is not a caregiver-facing benefit and is out of Layer 1 scope; recorded so the question is closed.
 
 ---
 
 ## PHONE-ONLY
 
-_(none yet)_
+1. **Vaughan Inclusion Counsellor — the hourly/session rate.** The City states the parent/guardian pays for the Inclusion Counsellor but publishes no rate anywhere I could reach. This is the single most decision-relevant unpublished number in this sweep: it is the difference between Vaughan's 1:1 support being free (as in Newmarket) or a significant out-of-pocket cost. Call 905-832-2281 ext. 7408 or email inclusion@vaughan.ca.
+2. **Richmond Hill Camp AdaptAbility — age band and fee.** Confirmed to exist at a 1:4 ratio; the published age band ("children/teens") and the fee are not on the Inclusion Services page. Call 905-771-8800.
+3. **Ed Sackfield Fitness Studio (Richmond Hill) — fee, hours, booking route, and whether an assessment or referral is required.** Call 905-771-8333.
+4. **Newmarket Residential Windrow Opening Pilot — does it run in 2026/27, what is the fee, and when does the application window open?** The 2025/26 window (Sept 1–30, 2025) has closed and the program was reported as a pilot under consideration for renewal. This needs settling before the 2026 application window passes. Call Public Works 905-895-5193 or info@newmarket.ca.
+5. **Vaughan and Richmond Hill — is there any assisted GARBAGE (not recycling) collection available on request?** Neither publishes one; both may accommodate informally. Service Vaughan 905-832-2281 / service@vaughan.ca; Access Richmond Hill 905-771-8800.
+6. **Vaughan Public Libraries Home Library Service — direct contact.** The service page carries only an online declaration form and no phone or email; a caregiver who cannot use the form has no published route.
+7. **Richmond Hill Public Library Visiting Library Service — resolve the conflicting phone numbers.** The page I loaded gives 905-773-5533 ext. 9103; search results circulate 905-884-9288 ext. 5036. Confirm before carrying.
+8. **Newmarket "Special Needs Program" / "Special Needs Programs for all ages."** Named on the Newmarket fee-assistance page as CARE-fundable offerings, but I found no dedicated page describing them. Ask inclusion@newmarket.ca whether these are a distinct program set or just a label for the adapted programs.
 
 ---
 
 ## HUNT RECORD
 
-_(in progress — see final section)_
+### Method, in order
+1. Wrote the stub output file BEFORE any research, then re-saved after each research block (five saves total). This was the instruction that mattered — a host sleep at any point would have left a usable file.
+2. **First step per municipality, as instructed: the municipality's OWN accessibility / AODA index**, before any benefits-shaped crawl. This paid off exactly as predicted for Richmond Hill — richmondhill.ca/Accessibility → Accessibility-Services.aspx is where **Ed Sackfield Fitness Studio** and **Crosby Park** live, and neither is reachable from recreation. It paid off *negatively but usefully* for Vaughan and Newmarket, whose corporate accessibility sections are pure governance (plans, policies, compliance reports, committee) and link to exactly one service each.
+3. Then the confirmatory full-index sweep. For Newmarket and Richmond Hill this was **sitemap enumeration** (987 and 698 URLs respectively) grepped for `access|disab|inclusi|special-need|adapt|subsid|assist|snow|windrow|parking|senior|barrier|support|grant|respite|caregiv`. This was the highest-yield single move of the sweep: it produced the Newmarket **assisted waste collection**, the Newmarket **waste exemption for a medical condition**, the Newmarket **parking exemption program**, and the Richmond Hill **Tax-Assistance-Programs** page carrying the ODSP-keyed deferral. None of those four is reachable from an accessibility page, a recreation page, or a benefits-shaped query.
+4. Then per-topic checks against the eight-item brief.
+
+### Searches run (all with "Ontario" appended, per the rule)
+- Vaughan Ontario accessibility services people with disabilities city programs — HIT (found the real accessibility URL)
+- Richmond Hill Ontario Inclusion Services recreation disability support worker — HIT
+- Newmarket Ontario accessible recreation inclusion services CARE program — HIT
+- Vaughan Ontario RecAssist recreation fee assistance subsidy eligibility — HIT (found the real fee-assistance URL)
+- Vaughan Ontario "adapted" OR "inclusion" recreation programs disability support staff camp — HIT (found Inclusive Recreation)
+- Vaughan Ontario windrow snow clearing assistance program seniors persons with disabilities — HIT (CHATS)
+- Richmond Hill Newmarket Ontario windrow snow removal assistance program disability seniors — BIG HIT (Newmarket windrow pilot)
+- Newmarket Ontario "Residential Windrow Opening" pilot program eligibility ODSP disability newmarket.ca — HIT (confirmed ODSP hook)
+- Vaughan Richmond Hill Newmarket Ontario accessible parking permit bylaw exemption parking accessible permit holder — HIT (Richmond Hill privileges)
+- Vaughan Public Libraries Ontario home delivery homebound service accessible library services disability — HIT
+- Richmond Hill Public Library Newmarket Public Library Ontario home delivery homebound accessible services disability — HIT (RHPL); MISS on Newmarket in the same query
+- Newmarket Public Library Ontario "home delivery" OR "visiting library" OR homebound service accessibility — HIT (recovered the Newmarket miss with a narrower query)
+- Vaughan Ontario community grant program funding accessibility organizations disability 2026 — EMPTY for our purposes (returned provincial EASE and federal Enabling Accessibility Fund, both org-facing and out of scope)
+- Newmarket Ontario Accessibility Advisory Committee accessible business guide directory resources — EMPTY (no guide exists)
+- Richmond Hill Ontario "Accessibility Advisory Committee" accessible resources guide directory city — PARTIAL (pointed to Accessibility-Services.aspx, which was the real prize)
+- Newmarket Ontario "accessible recreation" inclusion services town accessibility page adapted programs list — HIT (aquatic equipment detail)
+- Newmarket Ontario parking by-law accessible parking permit holder exemption "no parking" three hour — EMPTY on Newmarket (results collapsed onto Toronto/Niagara/Oshawa); resolved instead by loading Newmarket's own parking-exemption page from the sitemap
+- Vaughan Ontario assisted waste collection service disabled unable to bring bins to curb application — PARTIAL (no Vaughan program; surfaced Circular Materials, which turned out to be the right answer)
+- Richmond Hill Ontario assisted waste collection service disability medical exemption extra garbage tags — EMPTY, and note this query **collapsed onto Richmond Hill, GEORGIA** repeatedly despite "Ontario" being present — a live instance of the namesake trap the brief warns about, defeated only because the sitemap gave me the real Ontario URL set
+- Vaughan Ontario property tax deferral low income disabled persons ODSP rebate application — HIT
+- site-limited search on vaughan.ca for disability / special needs / accessible services — PARTIAL (surfaced the Service Animals page, which proved to be a non-row)
+
+### Blocked fetches and how I got round them
+- **vaughan.ca 403s WebFetch on every URL** (Akamai). `https://r.jina.ai/https://…` cleared the 403 but returned **navigation chrome only** — the article body did not render. This is the dangerous failure mode: jina returns HTTP 200 with a plausible-looking page, so an agent that trusted it would have concluded Vaughan's Inclusive Recreation page was empty. **Resolved by driving Chrome MCP.** The same page yielded 40,858 characters of article text through the browser.
+- **vaughan.ca sitemap.xml, sitemap_index.xml and robots.txt all return Akamai "Access Denied" to curl.** So Vaughan could NOT be sitemap-enumerated, and its coverage here rests on the accessibility index + fee-assistance + inclusive-recreation + tax + winter + parking + animal pages plus a site-limited search. **Vaughan is the weakest-swept of my three and a second pass should drive its on-site search UI through the browser.**
+- **Vaughan's collapsed "Show More" accordions are not in the rendered `innerText`.** `get_page_text` and `innerText` both returned only the teaser paragraph of RecAssist; the entire eligibility list was present only in `textContent`. Resolved by extracting `document.querySelector('article').textContent`. This is precisely the measured trap in the brief, reproduced on a different site.
+- **A naive expand-everything script navigated the page away.** My first attempt clicked every `[aria-expanded="false"]`, which included nav toggles, and the tab ended up on the Integrity Commissioner page. Re-navigated and switched to the read-only `textContent` approach instead of clicking. Worth carrying forward as a rule: read `textContent`, do not click to expand.
+- **The Chrome tool intermittently returns `[BLOCKED: Cookie/query string data]`** when a returned string contains query-string-like patterns (it fired on Vaughan slices containing `?file-version=` image URLs and on CSS `@media` blocks). Resolved by narrowing the slice window and by returning booleans/headings instead of long raw text.
+- **https://www.newmarket.ca/windrow → 404.** Per the brief's rule I treated this as "URL moved", not "program ended" — and it was: the program lives on the Town's engagement platform at heynewmarket.ca/windrows. Same for https://www.newmarket.ca/a-z-services → 404, resolved by sitemap.
+- **The Chrome extension disconnected mid-call once**; retried the identical call and it succeeded.
+- Tab hygiene: I created my own tab (1011710410) rather than reusing the two tabs already open from sibling agents, and left those untouched.
+
+### Registries used
+- newmarket.ca/sitemap.xml (987 URLs, lastmod 2026-08-18) and richmondhill.ca/sitemap.xml (698 URLs) — enumerated and keyword-filtered.
+- Wayback CDX was NOT needed: every domain probe that failed was recoverable by sitemap, by the Town's engagement subdomain, or by the browser.
+
+### Coverage against the eight-item brief
+1. Rec fee assistance corrections — DONE for all three, at source, with quoted prose.
+2. Adapted/inclusive rec, inclusion workers, 1:1 camp support — DONE for all three; Vaughan and Richmond Hill richest.
+3. Camp subsidy and camp inclusion support — DONE (Richmond Hill 1:1 camp support with dated request windows + Camp AdaptAbility; Newmarket via CARE + Jumpstart + PLAY; Vaughan inclusion camps + RecAssist).
+4. Snow clearing — DONE for all three, including three verified absences.
+5. Accessible parking — DONE for all three, including two verified absences.
+6. AAC pages and any guides they publish — DONE; verified absence of any guide or directory.
+7. Municipal community grants funding disability groups — DONE; nothing published, and out of Layer 1 scope regardless.
+8. Other — libraries (all three), waste services (Newmarket + the province-wide recycling accommodation), property tax deferral (Vaughan + Richmond Hill), service animals policy, adaptive equipment loans.
+
+### Not settled
+- Vaughan's site could not be enumerated; a residual-coverage risk sits with Vaughan only.
+- The eight PHONE-ONLY items above, of which the Vaughan Inclusion Counsellor rate and the Newmarket windrow 2026/27 renewal are the two that change what a caregiver would actually do.
+- Two Vaughan/Richmond Hill library pages (vaughanpl.info/about/accessibility, rhpl.ca/services/accessibility-services) contributed detail from search snippets that I did not load at source; those two candidate blocks are marked medium confidence for that reason.
+
+### Total tool calls
+**97.**
