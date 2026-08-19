@@ -192,3 +192,13 @@
     provider's — they outlive closures by months and read freshest exactly when most wrong.
     Grade them STRONG for existence and catchment, WEAK for currency; currency needs a
     first-party dated artifact.
+34. **The off-host absence protocol is necessary but NOT SUFFICIENT for a stigmatised service
+    class** (measured, Peel: eleven live sexuality/relationships/abuse-prevention programmes,
+    NONE appearing in any of the four indexes the sweep used — a fully-executed 15-vocabulary ×
+    3-index absence check would have returned a confident verified absence and been WRONG).
+    For stigmatised classes (sexuality, abuse, justice involvement), an agency-site read of the
+    obvious provider set is a required leg before any absence ships.
+35. **A sweep that PULLS enumerations must CONSUME them** (measured, Peel, three repeats of one
+    shape: Kerry's Place has 46 Peel-tagged programmes; the register held 3 until the second
+    critic loop). When a source hands you a complete list, the register must account for every
+    item — held, dispositioned, or explicitly deferred — or the enumeration was decoration.
