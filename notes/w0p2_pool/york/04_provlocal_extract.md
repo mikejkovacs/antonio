@@ -421,6 +421,38 @@ SUGGESTED_DISPOSITION: ABSENCE (note only — do not edit the Toronto row from h
 RATIONALE: Two facts the Toronto dossier does not record: (a) the closed service ran under a **second domain, `supportyourway.ca`**, which a family may still be searching for; (b) as of Catulpa's July 2025 notice, "efforts are underway to identify an alternative solution" and **no successor was named**. This does NOT contradict the orchestrator's browser finding (B2) that Respite Now is live and YSSN uses it for York — it dates the gap between closure and successor.
 SOURCE_SECTION: 04_provlocal_hunt.md — VERIFIED ABSENCES item 5
 
+### 27. Mackenzie Health — Centre for Behaviour Health Sciences (CBHS)
+KIND: provider (holds four provincially-structured streams for York)
+CATCHMENT: "York Region and Simcoe County"
+DISABILITY_HOOK: "provides care for individuals who have a developmental disability with a significant cognitive delay, autism or are living with the effects of an acquired brain injury"; Behavioural Services eligibility — "Children and adults must have a developmental disability with a significant cognitive delay who exhibits challenging behaviour that is interfering with their ability to participate in daily living activities."
+AGES: children AND adults, no ceiling published (ABI stream 16+) — spans the 18 transition, which is rare
+COST: **NOT PUBLISHED on any page loaded**
+ROUTE: referral required for the children's behavioural service; York Region 905-773-2362 / 1-888-557-5550; Simcoe County 1-888-577-6955 / 705-728-9143
+URLS: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences — LOADED-OK · https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services — LOADED-OK · https://211central.ca/record/69802673/ — not fetched
+CONTACT: Richmond Hill — 13311 Yonge Street, L4E 3L6; Barrie — 570 Bryne Drive Unit H, L4N 9P6; York Region 905-773-2362 / 1-888-557-5550
+CURRENCY_EVIDENCE: ⚠ **NO DATE PUBLISHED.** Live and rendering 2026-08-19 with a current sub-program list and working phone numbers — test 6 is the weak one here
+FINDER_CONFIDENCE: high on entity, catchment, eligibility and contact; medium on currency (undated) and cost (unpublished)
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Surfaced independently by the lead agent and sub-agent A from York Region's own registry, then loaded first-party. Sub-programs each worth a row: Autism Services · ABI Adult Day Program · Adult Day Program · Behavioural Services · **Behavioural Supports Services (BSO)** — the local delivery arm of the provincial Behavioural Supports Ontario program · **FASD Assessment and Diagnostic Collaborative** — the DIAGNOSTIC counterpart to Catulpa's FASD support workers (record 12), so between them York has a full FASD pathway the project carries no part of · PATHS (Program for Assessment and Treatment for Healthy Sexuality) · York-Simcoe Brain Injury Services.
+SOURCE_SECTION: 04_provlocal.md — "Mackenzie Health — Centre for Behaviour Health Sciences"; 04_sub_a_earlyintervention.md — HANDOFF LEADS
+
+### 28. York-Simcoe Brain Injury Services (Mackenzie Health CBHS × March of Dimes Canada)
+KIND: program
+CATCHMENT: York Region, Simcoe County and Muskoka
+DISABILITY_HOOK: eligibility — 16 years or older, living with an acquired brain injury, resident in the catchment. "York-Simcoe Brain Injury Services is a partnership between Mackenzie Health's Centre for Behaviour Health Sciences and March of Dimes Canada."
+AGES: 16+ — fully inside the project's 0–65 frame at its lower end
+COST: not published
+ROUTE: ⚠ **NOT self-referral.** York Region and South Simcoe use the hospital's referral form; North Simcoe Muskoka use the North Simcoe Muskoka Acquired Brain Injury Collaborative form
+URLS: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services — LOADED-OK
+CONTACT: 905-773-3038 or 1-800-362-7793; no email or address published on the page
+CURRENCY_EVIDENCE: ⚠ none dated — live page only
+FINDER_CONFIDENCE: high on eligibility, catchment and route; medium on currency
+ALREADY_CARRIED: no
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **Acquired brain injury is a coverage category with ZERO York content.** Services are "comprehensive assessment, case management and rehabilitation support". Also ties March of Dimes Canada — a provincial body the project already carries — to a named York delivery partnership, which is exactly this modality's target.
+SOURCE_SECTION: 04_provlocal.md — "York-Simcoe Brain Injury Services"
+
 ---
 
 ## RECORDS PENDING SUB-AGENT B
