@@ -77,3 +77,11 @@
     record says so — so make the refusal a mandatory hunt-record line. Consequence for the cost model:
     an area swept under a delegation cap has a BOUNDED tool-call count, not an efficient one, and must
     not be compared to E0c's 2,715 without that caveat attached.
+15. **Ontario publishes ADP VENDOR registries as open data** (data.ontario.ca CKAN, 13 CSVs by
+    device class, ~4,900 rows, refreshed 2026-03). The Toronto sweep's "the ministry publishes
+    no list" is true of AUTHORIZERS and false of VENDORS — extract any area's vendor layer by
+    the City column in minutes. Standing source for every area's 04 modality (and for E2
+    refresh: the registry carries the refresh date).
+16. **Healthline hosts: `northsimcoemuskokahealthline.ca` is dead; the live host is
+    `nsmhealthline.ca`** — and plain curl succeeds on healthline hosts where WebFetch gets
+    ECONNREFUSED. Repoint any stored NSM healthline URLs at refresh.
