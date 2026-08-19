@@ -185,3 +185,10 @@
     the wrong catchment books a family a ride that won't come). The Karis lesson runs in both
     directions: a catchment written from the onboarding area's perspective can under-claim OR
     the fix can over-claim.
+33. **A provider registry is not currency evidence** (measured, York: a SHIP candidate's
+    strongest currency evidence was ~95 registry-listed clinicians — 30 of them at a site
+    closed five months earlier; the discontinued services were still listed). Third-party
+    registries (provider lists, healthline, 211) update on the REGISTRY's schedule, not the
+    provider's — they outlive closures by months and read freshest exactly when most wrong.
+    Grade them STRONG for existence and catchment, WEAK for currency; currency needs a
+    first-party dated artifact.
