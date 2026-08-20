@@ -239,3 +239,9 @@
     repo several areas write concurrently, every negative disk claim carries a read-time, and
     `git log --oneline -- <path>` is the one-line guard. Annotate a stale claim where it
     stands; never quietly correct it — the next reader must see the pattern.
+43. **Report NO-ELIGIBILITY-PROSE by KIND and DISPOSITION, never as one number** (measured,
+    Simcoe: 14 flagged SHIP records decomposed to 5 corrections inheriting the carried row's
+    prose + 3 routing bodies where catchment is the right test + 2 income-only rows that ship
+    BECAUSE they have no disability gate + 2 genuine verification threads + absences, which
+    have no prose by definition). The aggregate number is alarming and wrong; the decomposed
+    one is the actionable queue.
