@@ -135,7 +135,7 @@ was otherwise carrying open**, and shipping those unresolved would have made the
 | open item | resolved by |
 |---|---|
 | O. Reg. 398/93 York entries "blocked, not absent" (Y217) | three FLSA-**designated** agencies *do* deliver into York — the scan was right, the inference wrong |
-| four-vs-five public-health dental clinics (Y078) | **five** is correct; the fifth is in Sutton, and it was sitting **unjoined in finder 02's own record list** |
+| four-vs-five public-health dental clinics (Y078) | **five** is correct; the fifth is in Sutton, and it was sitting **unjoined in finder 02's own record list** — ⚠ **subsequently REOPENED by critic #2, see below** |
 | Vaughan snow "absence" (Y062) and the 8-of-9 network (Y077) | Vaughan clears **every** driveway free and automatically — the absence is literally true and produces the wrong caregiver answer; the network is **9 of 9** |
 | home-repair verify-or-remove (Y166) | york.ca's Solr search defeated (`?search=`, not the decoy `?keys=`) — the program exists only in 2014–2016 council paper |
 | Krasman ODSP application-support worker (Y239) | **alive**, gated by Ontario Works referral |
@@ -144,9 +144,35 @@ was otherwise carrying open**, and shipping those unresolved would have made the
 It also carries a **Passport-agency inversion in finder 08** that would have damaged a correct carried
 row (`loc_yssn_passport`), and the **seven zero-coverage axes** that generated modalities 10/11/12.
 
+⚠ **One of those six resolutions did not survive.** Critic #2 audited C-CRIT-6 on first-party sources
+and broke it: york.ca's **children's** 0–17 clinic page says "five" and lists **four**, with Sutton
+appearing nowhere, and the Region's own page for The Link (20849 Dalton Rd, Sutton) names **only the
+Ontario Seniors Dental Care Program** among dental offerings. The site *count* of five may be right,
+but the fact a V1 family needs — **does the Sutton clinic serve children 0–17?** — rests on a single
+registry record and is contradicted by silence on two of the Region's own pages. **Y078 carries both
+readings and stays at NEEDS-VERIFICATION; the phone item is open, not confirmatory.** (It was already
+there from the orchestrator's re-marking for weak currency — C2-1 is a *second, independent* reason,
+an unsupported in-population claim.) That is the
+registry-currency lesson applied to a *critic's* resolution, and it is why the merge chain on that row
+now runs six modalities deep.
+
 ### Not folded in — and why
 
-- **Nothing is outstanding.** Every `*_extract.md`, every finder candidate file, every declared
+- **`13_critic2.md` (critic #2) is NOT folded in.** It is complete, but **the orchestrator owns it and
+  is working it live** — three commits already act on it (`be0d030` the 29-row re-marking, `8cb7a48`
+  a phone-ledger sharpening, `13defce` annotating one of its findings as refuted by disk). Folding it
+  here would duplicate or collide with in-flight work. **One exception was made**: its **C2-1
+  directly refutes a merge this consolidation made**, so Y078 carries that annotation and was moved
+  SHIP → NEEDS-VERIFICATION (see below). Everything else in critic #2 is the orchestrator's to route.
+- **Modality `14_axes_n1n3` is NOT folded in — it is mid-flight.** Three files exist
+  (`14_axes_n1n3_hunt.md`, `14_sub_a_n2.md`, `14_sub_b_n3.md`); **all three say "in progress"**, there
+  is **no `14_axes_n1n3.md` findings file and no extract**, and `14_sub_b_n3.md` is 15 lines whose
+  candidate section reads `(pending)`. Folding it would repeat the measured error the first critic
+  named — finder 08's file **doubled in size between two reads**. Its axes (N1 attendant services /
+  physical-disability supportive housing · N2 board-mediated transition-to-employment, including
+  Project SEARCH York · N3 disability camps by facility geography) are **known to be productive** and
+  should be folded once its findings file lands.
+- **Everything else is folded.** Every `*_extract.md`, every finder candidate file, every declared
   sub-agent file, and `09_critic.md` has been read and folded.
 - **The `00_corrections_*.md` files were used as cross-references, not as a source of rows.** They are
   per-modality correction write-ups that restate findings already carried in the extracts; their
