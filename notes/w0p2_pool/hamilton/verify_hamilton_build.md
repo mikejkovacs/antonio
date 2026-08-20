@@ -60,6 +60,129 @@ And the standing rules, each of which was earned by a failure on this wave:
 
 ---
 
+# §0. The two both-directions-unsettled disputes — both settled
+
+The sweep left two items that "must not ship either way". Both are now settled from primary sources
+loaded 2026-08-20. Neither settles the way the critic guessed.
+
+## Dispute 1 — the live Hamilton income tables
+
+**The pool framed this as "two live LIM tables". It is four LIM-labelled tables and two further
+income tests that are not LIM at all.** Every hamilton.ca page in the batch that publishes an income
+test, loaded today with a desktop-Chrome UA:
+
+| page | its own Date modified | what it publishes | 1-person figure |
+|---|---|---|---|
+| Special Supports Program | **2026-08-12** | "Statistics Canada Low-Income Measurement (LIM)", 10 rows | **$31,317** |
+| Snow Clearing Subsidy | **2026-07-02** | LIM, 10 rows — **identical to Special Supports, byte for byte** | **$31,317** |
+| Housing Emergency Fund | **2026-07-24** | LIM, 10 rows — **identical to Special Supports** | **$31,317** |
+| HSR Fare Assist | **2026-05-25** | "current Statistics Canada Low-Income Measurement (LIM)", 10 rows | **$30,255** |
+| Home Management Program | **2026-03-18** | a table labelled only "Income (after taxes)" — **the words LIM / Low-Income Measure appear nowhere on the page** | **$24,600** |
+| Ontario Renovates PWD | **2025-08-13** | no table — a flat cap, "maximum total household gross annual income at or below $60,000" | n/a |
+| Tax Assistance Programs | **2026-06-11** | no LIM — a CRA **line 15000 (Total Income)** test | **$44,568** |
+
+And a fifth threshold sits outside the City entirely: Flamborough Connects' Snow Angels publishes
+*"annual income of $40,000 or less for an individual or $50,000 or less for a couple"*, which
+matches none of the above.
+
+**The City tells us the mechanism on its own page.** The Housing Emergency Fund page says verbatim
+*"income threshold is based on the **2022** Statistics Canada Low Income Measure (LIM) as follows:"*
+and the table heading immediately beneath it reads *"**2023** Statistics Canada Low Income Measure
+(LIM)"* — two vintages, one table, one page, modified 2026-07-24, citing StatCan table
+11-10-0232-01. The City is publishing different LIM vintages on different pages and mislabelling at
+least one of them.
+
+### ⚖ Ruling (coordinator, 2026-08-20): do not choose a vintage
+
+**Store each programme's income table against its own page and its own Date modified. Do not
+normalise. No single "Hamilton LIM" may exist anywhere in this build.** A single value would be
+wrong for at least three of the four programmes no matter which one you picked.
+
+Concretely, the build does four things:
+
+1. **`CORRECTION-EDIT prog_hamilton_special_supports`.** Our row is carrying **the wrong page's
+   numbers**, and this is the reverse of what the critic guessed.
+   - **our side today**, `notes`, `last_verified_date` 2026-06-02: *"Income table (1-person ~$30,255
+     to 4-person ~$60,510) read from the site 2026-06-02"* — that is **Fare Assist's** table stored
+     against the **Special Supports** row.
+   - **the source side**, `https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program`,
+     **200 LOADED-OK**, Date modified **2026-08-12**: $31,317 · $44,289 · $54,243 · $62,634 ·
+     $70,027 · $76,711 · $82,857 · $88,578 · $93,951 · $99,033, under *"Have a total family income
+     below the current Statistics Canada Low-Income Measurement (LIM) for your family size"*.
+2. **`prog_hsr_fare_assist` keeps its own published table** — $30,255 · $42,787 · $52,403 · $60,510 ·
+   $67,652 · $74,109 · $80,047 · $85,574 · $90,765 · $95,675 — **noted as the oldest page
+   (2026-05-25) and the lone outlier**, ~3.5% below the other three, consistent with it still
+   publishing the prior year's LIM. It is 3-against-1, not 1-against-1.
+   ⚠ The City's page renders the 6-person figure as **`$74.109`** — a period, not a comma. That is
+   the City's typo, not ours. Ship the corrected `$74,109` and record that the source is malformed.
+3. **Every affected row's `notes` carries one shared sentence, verbatim:**
+   > "Hamilton publishes different LIM vintages on different pages (its HEF page cites 2022 LIM above
+   > a table headed 2023 LIM) — this row stores its OWN page's figures; do not normalise across
+   > programmes."
+   Affected: `prog_hamilton_special_supports` · `prog_hsr_fare_assist` ·
+   `prog_hamilton_snow_clearing_subsidy` · `prog_hamilton_housing_emergency_fund` ·
+   `prog_hamilton_home_management` · `prog_hamilton_rap` (RAP was out of batch scope and must be
+   re-read at build time before its table is touched).
+4. **One new phone-ledger line to the City** — see §P: which LIM vintage is authoritative going
+   forward, and flag the `$74.109` typo on the Fare Assist page.
+
+**Refresh trigger:** Fare Assist is the stale page — re-read it whenever Special Supports moves, and
+re-read all three each **July** (both newer pages were touched in July/August 2026).
+
+## Dispute 2 — the $200 property-tax application fee — **our row is right; the sweep's browser pass missed the accordion**
+
+`https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs`
+— **200 LOADED-OK** with a desktop-Chrome UA, 1,023,741 bytes of raw Drupal HTML, Date modified
+**2026-06-11**, every accordion body present in the raw HTML.
+
+| our side (`prog_hamilton_property_tax_deferral`, verified 2026-06-02) | the City's side today |
+|---|---|
+| "…full deferral carries interest (4.45% in 2026) plus **a $200 application fee and an annual renewal fee**." | > "A non-refundable application fee of **$200 (plus HST)** must be paid at the time of application (**annual renewal fee of $100 plus HST** thereafter)." |
+| "Income thresholds (~**$43,704** increase / ~$44,568 full) read from the site accordion 2026-06-02" | **Both** streams now test at **$44,568** — CRA 2025 Notice of Assessment, **line 15000 (Total Income)**, adjusted for pension-income splitting (T1032). **The $43,704 figure is no longer on the page.** |
+
+Corroborated in the linked form:
+`https://www.hamilton.ca/sites/default/files/2026-03/propertytaxes-full-deferral-of-tax-application-2026.pdf`
+— **200 `application/pdf`**, 615,555 bytes, 2 pages, text extracted; the identical sentence appears
+in the form's IMPORTANT INFORMATION checklist.
+
+**The negative is honest about its method:** the raw HTML (not `innerText`) was searched for `200`,
+`fee`, `renewal` and `HST`, plus the full extracted page text and the extracted text of both
+deferral PDFs.
+
+### ⚖ Ruling: the fee is present, and our row is right — but incomplete in three ways
+
+`CORRECTION-EDIT prog_hamilton_property_tax_deferral` (spec at `H246`, §A): add **"(plus HST)" on
+both figures**, name the **$100 + HST** renewal amount, and replace the stale **$43,704**
+increase-stream threshold with **$44,568 on both streams**.
+
+This is the second time in this area that a correction ran opposite to the truth — C6 said "add
+clinics" to a dental row that needs one removed, and the browser pass said "the fee may be gone"
+about a fee that is on the page and in the PDF. **The rule both produce is the same one: a
+correction must quote both sides.**
+
+## A third item ruled with the disputes — H049's mutual exclusion
+
+Not one of the two assigned disputes, but the same shape and it must not be smoothed over. The
+pool's build instruction was **backwards**.
+
+- **The pool said:** *"DO NOT merge with the City subsidy — a Waterdown caregiver should get both."*
+- **Flamborough Connects' own live eligibility list says, verbatim:** *"**Not be receiving the City
+  of Hamilton Snow Clearing Subsidy**"* (`https://flamboroughconnects.ca/our-services/snow-angels/`,
+  **200 LOADED-OK** — the own-site leg the sweep never load-checked).
+
+**A family cannot hold both.** Building on the pool's instruction would send a Waterdown family to
+apply for two things that disqualify each other. The honest answer is a **choice**: $450 cash from
+the City versus free volunteer labour from Flamborough Connects — and for a household that cannot
+find or manage a contractor, the labour may be worth more than the money.
+
+**Ship instruction:** quote the exclusion clause on **both** rows —
+`prog_hamilton_snow_clearing_subsidy` and the new `prog_flamborough_snow_angels` — and write **one
+`program_interactions` candidate row covering both directions**. It is a single exclusion that Snow
+Angels publishes from its side; the City's row must carry it too, because the family reading the
+City's page is the one who will not otherwise see it.
+
+---
+
 <!-- BATCHES APPENDED BELOW -->
 
 ---
@@ -72,6 +195,7 @@ None of these was talked into a row. Each is one call.
 |---|---|---|---|
 | `H080` | Xperience Annex Youth Navigator | Which age band is right, **14–29** or **16–29** — the City's own two pages disagree — and does the navigator actually serve youth with disabilities? The eligibility prose names only stress, goal-setting and self-esteem. | **905-973-5636** (Erin Goetz, Youth Navigator) |
 | `H216` | School Advocacy Hamilton | Is the organisation operating? The 503/403 pair would normally read as bot-blocking; **only the browser distinguished a real server failure.** Do not store the URL until the body is confirmed live. | see §D entry — number to be taken from the body's own listing |
+| **new** | **City of Hamilton — which LIM vintage is authoritative?** (opened by §0 Dispute 1) | Four City pages publish LIM tables and **three agree on $31,317 while Fare Assist alone publishes $30,255**; the Housing Emergency Fund page cites the **2022** LIM in prose above a table headed **2023** LIM. Which vintage is current for each programme, and when does Fare Assist update? ⚠ **Also flag their typo**: the Fare Assist 6-person figure renders as `$74.109` — a period, not a comma. | Special Supports **905-546-2590** · HSR Customer Service **905-528-4200** |
 | `H224` | Red Book of Community Information — export completeness | Does the live index hold ~4,000 records (HPL's 2018 figure) against the export's 1,563? Rygiel Supports is in the live index (`node/36466`) and absent from the export, and legacy `…/redbook/record/HAM####` URLs still serve. **This decides whether an absence measured against the export counts as a verified absence at all.** | **redbook@hpl.ca** · 211 |
 
 `H080` and `H224` are already open on the ledger as **H2** and **H1** (`notes/phone_ledger.md`,
