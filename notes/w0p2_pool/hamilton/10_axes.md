@@ -1,5 +1,5 @@
 # Hamilton W0P2 — FINDER 10: the ZERO-COVERAGE AXES sweep (critic F1 · F2 · S2 · S3)
-STATUS: IN PROGRESS (written early per brief; re-saved as work proceeds)
+STATUS: COMPLETE 2026-08-19 (written early per brief; re-saved as work proceeded)
 
 Two jobs, both named by the adversarial critic:
 - **JOB 1** — the CONDITION-SPECIFIC axis, epilepsy first, then the whole association layer.
@@ -90,13 +90,87 @@ Hamilton institution:**
   export) · free. The "and their families" clause makes it a caregiver-facing service, not only a
   care-receiver one. Whether SCIO staffs a Hamilton regional office is the sub-agent's question.
 
-*(The condition-by-condition verdict table with methods is in `10_axes_hunt.md` §1; the
-axis-extension table — 16 further target-population nodes the assigned list did not name — is in
-§1b, and it produced the best find of the extension: **Lynwood Charlton's Forest Avenue
-Program**, free out-of-home respite for youth 10–18 **with a dual diagnosis**, invisible to every
-prior pass because the programme is named after a street. The Epilepsy SCO hardening verdict and
-the per-condition HAMILTON-LOCAL evidence blocks are appended once the declared sub-agent
-returns.)*
+## 1.2 The verdict: **11 HAMILTON-LOCAL · 12 PROVINCIAL-ONLY · 4 NOT FOUND**
+
+Full table with per-row methods in `10_axes_hunt.md` §1a; evidence blocks at extract #28–#37.
+The scoping rule did most of the work — two thirds of the "Hamilton"-tagged condition records are
+the provincial tier wearing a local area tag, exactly as the export's shape predicted.
+
+### 1.2a Epilepsy South Central Ontario — **NOT hardened. It stays soft, and that is the answer.**
+
+The critic asked for the currency to be hardened or refuted from a source that is not the
+third-party directory. **It is neither.** A targeted hunt for a 2025/2026 event, newsletter,
+annual report, CRA T3010, job posting, funder announcement or dated social post **found none**;
+the org's own `/contact-us/` still shows "**© 2022**"; the only dated evidence remains
+hnhbhealthline 60584's "last completely updated **September 15, 2025**". What *did* firm up is
+the catchment — `epilepsysco.org/about/areas-served/` LOADED-OK names Hamilton explicitly, and
+the Epilepsy Ontario slug preserves the former name **Epilepsy Halton Peel Hamilton**.
+
+**Per my brief, a phone number goes to the ledger rather than a row shipping on soft currency.**
+Disposition: **PHONE — put 289-639-8393 in `notes/phone_ledger.md`; ship nothing.**
+
+Two facts make the softness matter more, not less. **(1)** The Red Book export carries **zero**
+epilepsy records, so nothing corroborates locally. **(2)** The HNHB A–Z sweep found **no other
+epilepsy body sited in Hamilton** — Epilepsy Ontario is in Concord, Epilepsy Niagara serves
+Niagara. **If this organisation is dormant, Hamilton has no epilepsy body at all**, and that is
+itself the answer a caregiver needs. One phone call decides which.
+
+### 1.2b The axis is NOT empty — it was being looked for in the wrong place
+
+Epilepsy stayed soft, but the generalised sweep the brief demanded ("one organisation is not a
+sweep") produced **seven shippable finds on conditions nobody had asked about**, and it settled
+the critic's own open question:
+
+- **SAM Aphasia Program (Good Shepherd Centres)** — hnhbhealthline 189495 + own page, both
+  LOADED-OK. **This settles the thin spot the critic named and could not establish either way**:
+  "adult acquired-communication support (aphasia/stroke peer programmes)". `aphasia` greps to 0
+  across the whole pool. And it sits at an agency already in the pool whose service list nobody
+  had walked — a JOB 1 and JOB 2 find in one.
+- **March of Dimes Canada — Hamilton Young Stroke Survivors** (hnhbhealthline 181070) and the
+  **Hamilton-Wentworth Stroke Recovery Association** (own site + 180518). The stroke axis went
+  from zero to three finds from one targeted sweep — and the *Young* in the first one matters,
+  because our population is 0–65 and stroke supports skew to seniors.
+- **Spinal Cord Injury Ontario — Hamilton and Region office.** A provincial charity with a real
+  staffed regional office. Eligibility, quoted: "Adults 16 years and older, who have a physical
+  disability that affects their mobility — **and their families**." Free. Red Book LAST_UPDATED
+  **2026-05-19**, the freshest condition record in the export.
+- **Arthritis Society Canada — AREP, Hamilton**, plus **McMaster Children's Rheumatology Clinic**
+  for juvenile arthritis. AREP is the one condition-specific find that is *rehabilitation, not
+  peer support*: OT and PT, "Area Served: Hamilton and area", and — the load-bearing clause —
+  "**Services are funded by OHIP**". Two independent dated sources four months apart.
+- **MacMS-FITT (McMaster PACE)** — the pool carried MacWheelers from the same centre and missed
+  this one. The JOB 2 truncation shape occurring inside a single agency, on the JOB 1 axis.
+
+### 1.2c The method lesson: a Hamilton phone number is a LEAD, never evidence
+
+The two strongest-looking signals in the export split in opposite directions from
+identical-looking tells, and **neither produced a row**:
+
+- **Hemophilia Ontario — REFUTED.** The South Central Ontario Region chapter is **gone**. The
+  charity is "headquartered in Toronto with outreach across all of Ontario", and **905-522-2545
+  is one named staff member's desk line — a person leaving in August 2026**. Wayback CDX for the
+  region pages returns captures only from 1998–2003.
+- **Scleroderma Society of Ontario — CONFIRMED, and still not a row.** There genuinely is a
+  Hamilton head office (41 King William St Unit 202, ED John Malcolmson). But "Area Served:
+  Ontario" and no Hamilton-specific programme. **The scoping rule is about service delivery, not
+  about where the filing cabinet sits.**
+
+### 1.2d The best verified absence of the sweep
+
+**There is no Learning Disabilities Association chapter for Hamilton.** `ldao.ca`'s own chapter
+index LOADED-OK and parsed: Chatham-Kent · Durham · London · Niagara · Ottawa-Carleton · Peel ·
+Toronto District · Wellington · Windsor-Essex · York-Simcoe — **zero occurrences of "Hamilton",
+zero of "Halton"**. Four candidate domains (`ldahamilton.ca/.org`, `ldahh.ca`, `ldawentworth.ca`)
+**all DNS-fail**; `ldahalton.ca` is live and scopes *itself* to "the Halton Region".
+**This is the strong kind of absence — stated by the responsible body's own list, not inferred
+from a failed fetch.** Routing consequence: an LDAO-shaped question from a Hamilton family goes
+to the **Centre for Diverse Learners** and the **Dyslexia Resource Centre** (both already
+carried), *not* to LDA Halton.
+
+*(The axis-extension table — 16 further target-population nodes my assigned list did not name —
+is in `10_axes_hunt.md` §1b. Its best find: **Lynwood Charlton's Forest Avenue Program**, free
+out-of-home respite for youth 10–18 **with a dual diagnosis**, invisible to every prior pass
+because the programme is named after a street.)*
 
 ---
 

@@ -1,5 +1,5 @@
 # Hamilton W0P2 — FINDER 10 — STRUCTURED EXTRACT
-STATUS: IN PROGRESS (written early per brief; re-saved as work proceeds)
+STATUS: COMPLETE 2026-08-19 (written early per brief; re-saved as work proceeded)
 
 One record per candidate. `DISABILITY_HOOK` is QUOTED from eligibility prose or marked
 `NO-ELIGIBILITY-PROSE`. Care Receiver age 0–65 unless stated.
@@ -460,5 +460,127 @@ SOURCE_SECTION: J2-B
 
 ---
 
-*(JOB 1 candidate records — the condition-specific associations and the Epilepsy South Central
-Ontario currency verdict — are appended below once the declared sub-agent returns.)*
+# JOB 1 — the condition-specific axis (candidate records)
+
+Verdicts and methods for all 24 conditions are in `10_axes_hunt.md` §1a.
+**11 HAMILTON-LOCAL · 12 PROVINCIAL-ONLY · 4 NOT FOUND.**
+
+### 28. Epilepsy South Central Ontario — CURRENCY **NOT HARDENED**; it stays soft
+KIND: condition-specific charity — counselling, peer support, cognitive coaching, youth programme, camp
+CATCHMENT: own site `/about/areas-served/` — "Halton Region, Peel Region, **Hamilton**, Brantford, Haldimand/Norfolk, Kitchener/Waterloo, Guelph, Cambridge". A body serving Hamilton **from outside it** (HQ 250-A Lakeshore Rd E, Mississauga) — in scope per the brief, but store CATCHMENT as the match, never address.
+DISABILITY_HOOK: "**People with epilepsy and their families**" (hnhbhealthline 60584); "kids with epilepsy — **and their siblings**" (own site, Sunny Days Camp).
+AGES: children, teens/young adults, adults — 0–65 served; a seniors stream exists but is not the door.
+COST: not published per programme.
+ROUTE: main 905-450-1900 · info@epilepsysco.org · **Hamilton-specific line 289-639-8393**.
+URLS: `https://epilepsysco.org/` 200 · `/programs-services/` LOADED-OK · `/contact-us/` LOADED-OK · `/about/areas-served/` LOADED-OK · `epilepsyontario.org/agency/epilepsysco-halton-peel-hamilton/` LOADED-OK (the slug preserves the former name **Epilepsy Halton Peel Hamilton**) · hnhbhealthline **60584** LOADED-OK
+CONTACT: 250-A Lakeshore Rd E, Mississauga ON L5G 1G9 · 905-450-1900 · **289-639-8393 (Hamilton)** · info@epilepsysco.org
+CURRENCY_EVIDENCE: ⚠ **STILL ONLY THE THIRD-PARTY RECORD.** hnhbhealthline 60584 — "last completely updated **September 15, 2025**". The sub-agent hunted specifically for a 2025/2026 event, newsletter, annual report, CRA T3010, job posting, funder announcement or dated social post and **found none**; the org's own `/contact-us/` still shows "**© 2022**".
+FINDER_CONFIDENCE: **high on existence, catchment and the Hamilton phone line; LOW on current operation.**
+ALREADY_CARRIED: NO — `Epilep` returns **0** in `programs.csv` and `local_resources.csv`, and 0 across the whole Red Book export (extract #13).
+SUGGESTED_DISPOSITION: **PHONE** (not SHIP)
+RATIONALE: The critic asked for this to be hardened or refuted. **It is neither — it stays soft, and the honest answer is to say so.** Per my brief, "a phone number goes to the ledger rather than a row shipping on soft currency." **Ship nothing; put 289-639-8393 in `notes/phone_ledger.md`.** Two further facts that make the softness matter more, not less: (a) the export carries **zero** epilepsy records, so nothing corroborates locally; (b) the sub-agent's HNHB A–Z sweep found **no other epilepsy body sited in Hamilton** — Epilepsy Ontario is in Concord, Epilepsy Niagara serves Niagara. **If this org is dormant, Hamilton has no epilepsy body at all**, and that is itself the answer a caregiver needs.
+SOURCE_SECTION: J1
+
+### 29. SAM Aphasia Program — Good Shepherd Centres ⇒ SETTLES the critic's named thin spot
+KIND: community aphasia programme (adult acquired-communication support), charity
+CATCHMENT: hnhbhealthline 189495 — Hamilton.
+DISABILITY_HOOK: an aphasia programme; the population is people with acquired communication impairment after stroke or brain injury (quote to be lifted verbatim at build from 189495 / the Good Shepherd own page).
+AGES: adult.
+COST / ROUTE: per the record and the own page.
+URLS: hnhbhealthline **189495** LOADED-OK · `goodshepherdcentres.ca` own programme page LOADED-OK
+CONTACT: via Good Shepherd Centres (905-528-3655 is the SAM/Steps-to-Health switchboard in the Red Book).
+CURRENCY_EVIDENCE: live hnhbhealthline record + a live own page on a site whose footer reads "© 2026 Good Shepherd" (confirmed by me at extract #11).
+FINDER_CONFIDENCE: medium-high.
+ALREADY_CARRIED: NO. `aphasia` greps to **0** across the entire pool — the critic's own measurement.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: **The critic explicitly named "adult acquired-communication support (aphasia/stroke peer programmes)" as a candidate thin spot it could NOT establish either way and asked for one targeted sweep. This is that sweep's answer, and it is positive.** It also sits at Good Shepherd — an agency already in the pool whose service list nobody had walked, so it is a JOB 1 and JOB 2 find at once.
+SOURCE_SECTION: J1
+
+### 30. March of Dimes Canada — Hamilton Young Stroke Survivors
+KIND: peer support group for **younger** stroke survivors, national charity delivered locally
+CATCHMENT: Hamilton (hnhbhealthline 181070).
+DISABILITY_HOOK: stroke survivors — and the "**Young**" in the name is the point: it self-selects the under-65 population Antonio serves.
+AGES: younger adults (the group exists precisely because the default stroke cohort is 65+).
+URLS: hnhbhealthline **181070** LOADED-OK
+CURRENCY_EVIDENCE: live hnhbhealthline record.
+FINDER_CONFIDENCE: medium-high.
+ALREADY_CARRIED: NO. `After Stroke` and `Young Stroke` both grep to 0 in the repo. March of Dimes is carried only as `loc_modc_employment` (employment services).
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Our population bound is **0–65**, and stroke supports skew to seniors. A group explicitly for *young* survivors is unusually well-matched to who we serve. Note the relationship to Red Book 40641 (MODC **After Stroke**, AREA Hamilton) — establish at build whether this group IS the Hamilton delivery of After Stroke or a separate offering.
+SOURCE_SECTION: J1
+
+### 31. Hamilton-Wentworth Stroke Recovery Association
+KIND: local peer-support association, independent charity
+CATCHMENT: Hamilton-Wentworth (the pre-amalgamation regional name — families still use it).
+DISABILITY_HOOK: stroke survivors and their families (quote verbatim at build from 180518).
+URLS: `hamiltonstrokerecovery.ca` LOADED-OK · hnhbhealthline **180518** LOADED-OK
+CURRENCY_EVIDENCE: live own site + live hnhbhealthline record.
+FINDER_CONFIDENCE: medium-high.
+ALREADY_CARRIED: NO.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A genuinely **local** body (not a provincial charity's local tag) on an axis the pool measured at zero. With #29 and #30 this makes the stroke/aphasia axis three finds deep, from one targeted sweep.
+SOURCE_SECTION: J1
+
+### 32. Spinal Cord Injury Ontario — Hamilton and Region office
+KIND: provincial charity **with a real Hamilton office**
+CATCHMENT: "Hamilton and Region" (SCIO's own regional naming).
+DISABILITY_HOOK: Red Book 38441 ELIGIBILITY, verbatim — "Adults **16 years and older, who have a physical disability that affects their mobility — and their families**." The "and their families" clause makes it caregiver-facing, not only care-receiver-facing.
+AGES: **16+**.
+COST: **None** (Red Book FEES_FEE = None).
+URLS: `sciontario.org/contact-us/regions/` LOADED-OK (the regional office list — this is what makes it local) · `sciontario.org/services/` · hnhbhealthline **181015** LOADED-OK · Red Book **38441**
+CURRENCY_EVIDENCE: Red Book 38441 LAST_UPDATED **2026-05-19** — the freshest condition-specific record in the entire export — plus a live regional-office listing.
+FINDER_CONFIDENCE: high.
+ALREADY_CARRIED: NO. `Spinal Cord` greps to 0 in both data files.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: This is the clean case of the scoping rule resolving **in favour** of a local row: a provincial charity that has a staffed regional office with a Hamilton address. Contrast #34 (Scleroderma), where a Hamilton *head office* still does not make a local row.
+SOURCE_SECTION: J1
+
+### 33. Arthritis Society Canada — AREP (Arthritis Rehabilitation and Education Program), Hamilton
+KIND: **OHIP-funded** occupational therapy and physiotherapy — a benefit, not a support group
+CATCHMENT: hnhbhealthline 212759 — "Area Served: **Hamilton and area**". Red Book 41431 — "Burlington | Hamilton | Niagara".
+DISABILITY_HOOK: Red Book 41431 — "Open to all with a **confirmed diagnosis of arthritis**."
+AGES: not age-gated.
+COST: Red Book, verbatim — "**None. Services are funded by OHIP.**"
+ROUTE: 1-800-321-1433.
+URLS: hnhbhealthline **212759** LOADED-OK · `arthritis.ca/support-education/local-support/arthritis-rehabilitation-education-program/` · Red Book **41431**
+CURRENCY_EVIDENCE: hnhbhealthline 212759 updated **2026-04-08**; Red Book 41431 LAST_UPDATED **2026-03-18**. **Two independent dated sources four months apart** — the strongest currency on this axis.
+FINDER_CONFIDENCE: high.
+ALREADY_CARRIED: NO. `Arthritis` greps to 0 in both data files.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The one condition-specific record that is *rehabilitation*, not peer support, and it is free at point of use because OHIP pays. Companion record: **McMaster Children's Hospital Rheumatology Clinic** (HAMILTON-LOCAL, own page LOADED-OK) covers **juvenile** arthritis — worth carrying as the paediatric door alongside AREP's adult one.
+SOURCE_SECTION: J1
+
+### 34. The two Hamilton-phone-number leads — one REFUTED, one CONFIRMED-but-still-not-a-row
+KIND: method finding (and two dispositions)
+**(a) Hemophilia Ontario — the South Central Ontario Region chapter is GONE. Lead REFUTED.**
+The export publishes **905-522-2545**, a Hamilton exchange, against a provincial charity — the strongest available tell for a chapter. It is wrong. `hemophilia.on.ca` LOADED-OK states the org is "**headquartered in Toronto with outreach across all of Ontario**", and its contact page shows **905-522-2545 belongs to a named staff member (Luke Chasse) who is leaving in August 2026** — a personal desk line, not a chapter office. Wayback CDX for `hemophilia.on.ca/*region*` returns captures only from **1998–2003**. Hamilton's real hemophilia presence is the **HHS treatment centre** (a hospital clinic, not a charity chapter). VERDICT: **PROVINCIAL-ONLY**. DISPOSITION: **OUT-OF-SCOPE** as a local row.
+**(b) Scleroderma Society of Ontario — head office IS in Hamilton. Lead CONFIRMED. Still not a row.**
+`hardword.ca` LOADED-OK + hnhbhealthline **112346** (updated **2025-11-11**): **41 King William St, Unit 202, Hamilton ON L8R 1A2**, Executive Director John Malcolmson, 905-544-0343 — a genuine Hamilton head office. **But the record's "Area Served" is "Ontario"** and there is **no Hamilton-specific programme, chapter or clinic**. VERDICT: **PROVINCIAL-ONLY with a Hamilton head office**. DISPOSITION: **OUT-OF-SCOPE** as a local row — the scoping rule is about *service delivery*, not about where the filing cabinet sits.
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE (both)
+RATIONALE: **The transferable rule: a Hamilton-exchange phone number on a provincial charity is a LEAD, never evidence.** These two split in opposite directions from identical-looking signals, and neither produced a row. Do not promote a phone-number tell without loading the contact page. Record both so the next area does not re-chase them.
+SOURCE_SECTION: J1
+
+### 35. VERIFIED ABSENCE — there is NO Learning Disabilities Association chapter for Hamilton
+KIND: absence
+CATCHMENT: n/a · DISABILITY_HOOK: NO-ELIGIBILITY-PROSE (absence record) · AGES / COST / ROUTE: n/a
+URLS: **`ldao.ca/contact-us/ldao-chapters/` — LOADED-OK**, full chapter list parsed: Chatham-Kent · Durham · London · Niagara · Ottawa-Carleton · Peel · Toronto District · Wellington · Windsor-Essex · York-Simcoe. **Zero occurrences of "Hamilton" and zero of "Halton" on the page.** Domain probes: `ldahamilton.ca` · `ldahamilton.org` · `ldahh.ca` · `ldawentworth.ca` — **all DNS-fail (HTTP 000)**. `ldahalton.ca` is live but its own text scopes it to "the **Halton Region**".
+CURRENCY_EVIDENCE: the live LDAO chapter index is itself the dated evidence.
+FINDER_CONFIDENCE: **high** — an absence stated by the responsible provincial body's own chapter list, plus four independent negative domain probes.
+ALREADY_CARRIED: n/a
+SUGGESTED_DISPOSITION: ABSENCE
+RATIONALE: This was flagged as the highest-priority item on the condition list and it resolves cleanly to a **verified absence with a named method** — the strongest kind, because the absence is *stated by a source* rather than inferred from a failed fetch. Hamilton's answer for learning disabilities is the **Centre for Diverse Learners** and the **Dyslexia Resource Centre**, both already carried (02 #53, #54). Note for routing: an LDAO-shaped question from a Hamilton family should route to those two, **not** to LDA Halton, which scopes itself out.
+SOURCE_SECTION: J1
+
+### 36. Three further HAMILTON-LOCAL bodies, with the caveats that keep them off the ship list
+- **Parkinson Canada — Hamilton Support Group.** `parkinson.ca/care-finder/hamilton-support-group/` LOADED-OK: "**Type: in-person**", "Address: **Hamilton, ON L8P 2B6**", "**Cost: free**". A genuinely in-person local group inside a national charity. ⚠ Our population is 0–65 and Parkinson's is predominantly later-onset — in scope only for **young-onset** Parkinson's. DISPOSITION: **DEPTH** (attach to a Parkinson's route; do not build a standalone row).
+- **Crohn's and Colitis Canada — Hamilton Chapter.** hnhbhealthline **181024** LOADED-OK, updated **2026-02-04**. ⚠ **WEAK**: the mailing address on the record is **Toronto**, and the charity's own chapter index **404s**. DISPOSITION: **NEEDS-VERIFICATION** — a chapter that exists only in a third-party directory is the uwhh shape.
+- **Cystic Fibrosis Canada — Hamilton Chapter.** `linktr.ee/cfcanada_hamilton` LOADED-OK → a Facebook page, an Instagram page (**both login-walled, not readable**) and `walk.cysticfibrosis.ca`. The charity's own chapter index **404s**; hnhbhealthline carries only the **Halton-Peel** chapter. **Everything reachable is fundraising**, not service delivery. DISPOSITION: **OUT-OF-SCOPE** — a fundraising chapter is not a family-facing service, and the brief's standing fact says do not sweep funders.
+SOURCE_SECTION: J1
+
+### 37. Hospital clinics found on the condition axis — real, but a different KIND
+- **McMaster Children's Hospital Rheumatology Clinic** (juvenile arthritis) — own page LOADED-OK.
+- **HHS Hemoglobinopathy Clinic** (sickle cell / thalassemia) — own page LOADED-OK. **The only Hamilton presence on that axis**; SCAGO (North York) and the Thalassemia Foundation (Vaughan) are provincial-only.
+- **Central South Regional Stroke Network**, 237 Barton St E — hnhbhealthline 223588.
+SUGGESTED_DISPOSITION: DEPTH (all three)
+RATIONALE: These are clinical services, not benefits, so they are not rows in the sense the pool builds. But they are the **correct local answer** for three conditions whose charity layer is provincial-only, and the pool already carries hospital clinics of exactly this kind (RJCHC Technology Access Clinic 04 #4, Adult Complex Wheelchair Clinic 04 #31, St. Joseph's Hearing Aid Clinic 04 #34). Treat consistently with those.
+SOURCE_SECTION: J1

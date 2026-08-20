@@ -1,5 +1,5 @@
 # Hamilton W0P2 — FINDER 10 — HUNT RECORD
-STATUS: IN PROGRESS (written early per brief; re-saved as work proceeds)
+STATUS: COMPLETE 2026-08-19 (written early per brief; re-saved as work proceeded)
 
 ## 0. Method spine — what I actually drove
 
@@ -389,6 +389,62 @@ its own out-of-search line is reproduced in §4.
 
 ## 6. Tool-call count
 
-**~40 tool calls** by me at the time of this save: file reads 4 · repo greps and diffs 5 · python
-analysis over the export 10 · curl batches 10 · Agent spawn 1 · file writes/edits 10.
-**Zero WebSearch calls of my own.** Sub-agent tool calls reported separately in §4.
+**~48 tool calls by me**: file reads 5 · repo greps and diffs 6 · python analysis over the export
+10 · curl batches 11 · Agent spawn 1 · ToolSearch 1 · SendMessage 1 · file writes/edits 13.
+**Zero WebSearch calls of my own** — the whole JOB 2 leg was direct URL probing, sitemap
+enumeration, Red Book node-page loads and local analysis of the open-data export.
+**Plus 42 by the declared sub-agent** (§4), of which 6 were WebSearch.
+**Agent-tree total ≈ 90 tool calls, 6 WebSearch.**
+
+---
+
+## 7. What I could NOT settle — handed up explicitly
+
+1. **Epilepsy South Central Ontario's current operation.** Hunted specifically; no dated
+   non-directory evidence exists. **PHONE 289-639-8393.** If it is dormant, Hamilton has no
+   epilepsy body at all — the A–Z sweep found no other one sited here.
+2. **Dundas Community Services hot meals — does the disability clause still apply?** The Red Book
+   says "Seniors or adults living with a disability"; the agency's own page says "Seniors or
+   older adults". **PHONE 905-627-5461.**
+3. **St. Joseph's Home Care Home Maintenance — is the 60+ gate real?** The record reads the
+   disability stream as an alternative to 60+; the own page reads 60+ as a hard gate on everyone.
+   This decides whether the programme is in our population at all. **PHONE 905-522-6887 x2252.**
+4. **Heritage Green Seniors Apartments — is it City-administered RGI?** "Rental rates are as
+   directed by the City of Hamilton" suggests yes, which would attach it to
+   `prog_hamilton_access_to_housing` and its Modified Unit Request route rather than standing
+   alone. **Verify from the City side.**
+5. **Glanbrook Meals on Wheels subsidy thresholds.** The LICO formula is real and quoted, but the
+   three supporting documents are **Adobe Acrobat cloud viewer links — JS-only**. A browser is
+   needed to read the actual income cut-offs.
+6. **Glanbrook Foot Care Clinic 2026 schedule.** Own page publishes 2025 dates only.
+7. **Crohn's and Colitis Canada Hamilton Chapter.** Exists in hnhbhealthline (updated 2026-02-04)
+   with a **Toronto** mailing address, while the charity's own chapter index **404s**. Classic
+   uwhh shape — a chapter that exists only in a third-party directory.
+8. **Whether MODC "Hamilton Young Stroke Survivors" IS the Hamilton delivery of the After Stroke
+   programme** (Red Book 40641) or a separate offering. Two records, one axis, unreconciled.
+9. **`rygiel.ca/new-era/`** — an unexplored page on a carried org's site that may be a rebrand or
+   programme relaunch. One load would settle it.
+
+## 8. Method corrections this sweep produced (for the runbook, not just for Hamilton)
+
+1. **The export's collapse method was wrong.** Group on `OBJECTID` sequence, not on `ID` — 3,945
+   of 5,508 rows are null-`ID` continuation rows (§0). Grouping on `ID` creates a phantom record.
+2. **S2 must be stated as "the agency's OWN services index AND its full record set, diffed."**
+   Grouping the index by agency is not enough: Flamborough Connects publishes 14 service pages
+   and the export holds 6.
+3. **A hook-keyword net over eligibility prose still under-recalls — the prose must be read.**
+   Glanbrook's Foot Care Clinic ("physical, mental, or financial limitations") contains no
+   disability keyword and my own regex missed it.
+4. **37% is the number to carry.** 56 of the 153 records with a disability hook in their
+   eligibility prose have no disability keyword in name, classification or target-population tag.
+5. **`redbook.hpl.ca/node/<id>` is not WAF'd even though `/search` is.** Pull ids from the export,
+   then load the node page — uncapped, unblocked, and it carries a human-readable
+   "Last Full Update" date the export lacks.
+6. **`hnhbhealthline.ca/alphaListing.aspx?filter=<LETTER>` is a fetchable A–Z organisation index
+   with a city column** for the whole HNHB region. 26 pulls beats per-org probing. Casing trap:
+   `displayService.aspx` on listing pages vs `displayservice.aspx` in external links — both work.
+7. **A local-exchange phone number on a provincial charity is a LEAD, never evidence** (§1a).
+8. **A scheme mismatch is a sibling of the bot-block false-negative.** `seniorsoutreach.net` is
+   **HTTP-only**; `https://` returns curl exit 000 while `http://` returns 200. Store the scheme
+   that works, or the next freshness pass scores a live org as a dead link.
+9. **Seniors-framed titles are where a large share of the yield lives** — not an edge case (§2b).

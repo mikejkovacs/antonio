@@ -1,12 +1,12 @@
 # Hamilton — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
 
-**Status: SWEPT. Critic run and converged on breadth. Corrections NOT applied; no new rows built.**
+**Status: SWEPT, CRITICISED, AND CLOSED. Corrections NOT applied; no new rows built.**
 No `data/` edits, no golden run — this session was a research sweep, a critic pass and a register.
 
 Pool: `notes/w0p2_pool/hamilton/` (committed, uncurated, with hunt records).
-Register: `notes/w0p2_pool/hamilton/hamilton_pool.csv` — **254 candidates, H001–H254**, header
+Register: `notes/w0p2_pool/hamilton/hamilton_pool.csv` — **284 candidates, H001–H284**, header
 byte-identical to `toronto_pool_PARTIAL.csv`. Unlike Toronto's, it is **complete**: every modality,
-the critic and the orchestrator files are folded in.
+the gap-filler, the critic, the critic-mandated axis sweep and the orchestrator files are folded in.
 
 ---
 
@@ -15,12 +15,12 @@ the critic and the orchestrator files are folded in.
 | | |
 |---|---|
 | Modalities run | **6 measured + orchestrator browser pass + gap-fill + adversarial critic + a critic-mandated axis sweep** |
-| Agents | 10 finders/assemblers + 6 declared sub-agents + 1 Fable critic |
-| Tool calls, self-reported across the tree | **~800** (see §9) — **~29% of E0c's 2,715 baseline** |
-| Candidates surfaced | **254**, consolidated and dispositioned |
-| Disposition split | SHIP 127 · NEEDS-VERIFICATION 48 · DEPTH 47 · OUT-OF-SCOPE 18 · ABSENCE 11 · PHONE 3 |
-| Found independently by 2+ modalities | **98 of 254 (39%)** — against Toronto's 36 of 198 (18%) |
-| Records flagged `NO-ELIGIBILITY-PROSE` | **62 of 254 (24%)** — against Toronto's 508 of 731 (70%) |
+| Agents | 11 finders/assemblers + 7 declared sub-agents + 1 Fable critic |
+| Tool calls, self-reported across the tree | **~880** (see §9) — **~32% of E0c's 2,715 baseline** |
+| Candidates surfaced | **284**, consolidated and dispositioned |
+| Disposition split | SHIP 141 · NEEDS-VERIFICATION 53 · DEPTH 49 · OUT-OF-SCOPE 25 · ABSENCE 13 · PHONE 3 |
+| Found independently by 2+ modalities | **98 of 284 (35%)** — against Toronto's 36 of 198 (18%) |
+| Records flagged `NO-ELIGIBILITY-PROSE` | **66 of 284 (23%)** — against Toronto's 508 of 731 (70%) |
 | Corrections recorded | 15 — of which **6 REFUTED by the critic against the carried rows** |
 | Critic verdict | **CONVERGED on breadth: 2 evidence-complete new shippable finds, against a ≤2 bar** |
 | Coverage cell settled | **`community_info_211`** — Hamilton's one undispositioned cell, both heads |
@@ -347,11 +347,76 @@ Not rows yet. Listed so the build session starts from evidence. Full detail in `
 - **Hamilton Public Library's Accessibility Services branch** — a whole service line nobody had reached
   until the gap-filler.
 
-### 7a. The critic-mandated axis sweep
-The critic named **two zero-coverage axes** — the **condition-specific epilepsy axis** (the word appears
-in ~250 records only inside an HSR example list) and **home-delivered meals** as a service class. Per
-the acceptance rule, both were swept before the area could be called converged; results are in
-`10_axes.md` / `10_axes_extract.md` and are folded into the register.
+### 7a. The critic-mandated axis sweep (finder 10) — both axes closed
+
+The critic named **two zero-coverage axes**: the **condition-specific** axis (the word "epilepsy"
+appeared in ~250 records only inside an HSR example list) and **home-delivered meals** as a service
+class. The acceptance rule requires sweeping a named zero-coverage axis before the area is called
+converged, so both were swept. **30 further candidates**, folded into the register as H255–H284.
+
+**JOB 1 — the condition-specific axis: a 24-row verdict table, method named per row.**
+Result: **11 HAMILTON-LOCAL · 12 PROVINCIAL-ONLY · 4 NOT FOUND.** The scoping rule did most of the
+work — *two thirds of the "Hamilton" records in the export are the provincial tier wearing a local
+area tag*.
+- **HAMILTON-LOCAL and new**: Parkinson Canada Hamilton Support Group (in-person, free) · Arthritis
+  Society AREP Hamilton (OT/PT, OHIP-funded) · McMaster Children's Rheumatology Clinic · **SCIO
+  Hamilton and Region office** · MacMS-FITT at McMaster PACE · **March of Dimes Hamilton Young Stroke
+  Survivors** · **Hamilton-Wentworth Stroke Recovery Association** · **the SAM Aphasia Program at Good
+  Shepherd Centres — which settles the critic's own named unsettled thin spot** · HHS Hemoglobinopathy
+  Clinic · Crohn's and Colitis Canada Hamilton Chapter (weak — its mailing address is Toronto).
+- **NOT FOUND, each on two independent methods**: a Hamilton ADHD body · a diabetes programme with a
+  disability hook (17 `diabet` records read individually, plus an HNHB A–Z sweep) · a congenital-heart
+  family-support body · **and an LDAO chapter — `ldao.ca`'s full chapter list was parsed and contains
+  zero occurrences of "Hamilton", while `ldahamilton.ca`, `.org`, `ldahh.ca` and `ldawentworth.ca` all
+  DNS-fail.**
+- **⚠ The methodological result worth carrying: a Hamilton-exchange phone number on a provincial
+  charity is a LEAD, not evidence — and the two strongest such leads split in opposite directions.**
+  Hemophilia Ontario's 905-522-2545 turned out to be **one departing staff member's desk** (the South
+  Central Ontario Region chapter is gone; Wayback captures for its region pages stop in 2003), while
+  the Scleroderma Society of Ontario's 905-544-0343 is **a real Hamilton head office** — and *still*
+  does not make it a local row, because its published Area Served is "Ontario" with no Hamilton
+  programme. Same signal, opposite readings, and only source-side verification separates them.
+- **Epilepsy verdict:** Epilepsy South Central Ontario is **HAMILTON-LOCAL but regional — no service is
+  sited in Hamilton**, though it publishes a dedicated Hamilton line (289-639-8393). No other epilepsy
+  body serves Hamilton.
+
+**JOB 2 — the full-service-list walk.** Confirmed the critic's F2 from the operators' own pages rather
+than the directory, and found more: **Glanbrook's Meals on Wheels carries a LICO-based fee subsidy**
+reviewed by its Executive Director — a means-tested benefit, not just a service listing — plus meal
+lines at Ancaster and Dundas, Banyan's **Grocer-Ease**, St. Joseph's Home Care Home Maintenance,
+Extend-A-Family's **Buddy Program** (free 1:1 support with an explicit respite hook), L'Arche's Day
+Program, Lynwood Charlton's **Forest Avenue youth dual-diagnosis respite**, and **Stoney Creek Seniors
+Outreach Services — the fifth former-municipality body, which closes the critic's §S7 residual.**
+
+**Two findings that change other rows:**
+1. **Flamborough Connects' Snow Angels requires that applicants "not be receiving the City of Hamilton
+   Snow Clearing Subsidy."** A family cannot hold both. We carry the City subsidy and the pool had the
+   programme — but not the mutual exclusion. A cross-row interaction only visible in the smaller
+   programme's eligibility prose.
+2. **A "Seniors Apartments" building with a disability door.** Heritage Green's published eligibility
+   reads *"Open to individuals with disabilities **or** adults 59 years of age or older"* — disjunctive,
+   no age floor — and its rents are *"as directed by the City of Hamilton"*, which likely places it
+   inside the Access to Housing registry we already carry, with accessible units. A title-level seniors
+   filter discards it. Verify the City relationship before shipping.
+
+**And one exemplar of the shape the brief hunts:** Flamborough Connects' Seniors Social Connection
+Program has **quietly ended behind a live 200 page** — *"not currently being offered as funding for the
+initiative has concluded"*, the funder named as the Province's Seniors Community Grant. Out of our
+population, so not a row, but it is the grant-lapse failure mode to expect across the four remaining
+areas.
+
+**A correction to this sweep's own method, from finder 10:** the Red Book export's correct collapse is
+**1,563 records, not 1,564**. 3,945 of the 5,508 raw rows have a **null `ID`** — they are continuation
+rows carrying extra values of a multi-valued field, keyed by `OBJECTID` order behind their parent.
+Grouping on `ID` alone dumps all 3,945 into one phantom record. Sort by `OBJECTID`, start a new record
+on each non-null `ID`, fold the following null-`ID` rows into it.
+
+**A reusable source, worth carrying to Peel/York/Simcoe:**
+`hnhbhealthline.ca/alphaListing.aspx?filter=<LETTER>` returns the **full A–Z organisation index with a
+city column** for the whole HNHB region, server-rendered and fetchable. Pulling all 26 letters once and
+regex-filtering is far cheaper than per-organisation probing, and it produced most of the verdicts
+above. ⚠ Casing trap: the href is `displayService.aspx` on listing pages and `displayservice.aspx` in
+external links — both resolve.
 
 ---
 
@@ -389,11 +454,11 @@ the acceptance rule, both were swept before the area could be called converged; 
 | The plan's assumed retro cost | 40–50% of an area |
 | Circuit breaker (~2,400) | **not tripped — measured cost is well below the assumption** |
 
-Per-agent, self-reported: orchestrator ~115 (of which ~50 was the browser pass that a User-Agent header
+Per-agent, self-reported: orchestrator ~130 (of which ~50 was the browser pass that a User-Agent header
 would have made unnecessary) · finder 04 34 + sub-agent 46 · finder 05 ~50 + sub-agent 84 · finder 06
-~65 + sub-agent ~25 · gap-filler ~70 · critic **38** · 01-extract agent 18 · register assembler ~25 ·
-finders 01/02/03 not self-reported (their hunt records were left as stubs — **estimated ~160 combined**,
-and the estimate is flagged rather than hidden).
+~65 + sub-agent ~25 · gap-filler ~70 · critic **38** · finder 10 ~40 + sub-agent 42 · 01-extract agent
+18 · register assembler ~25 · finders 01/02/03 not self-reported (their hunt records were left as stubs
+— **estimated ~160 combined**, and the estimate is flagged rather than hidden).
 
 **⚠ Read the number with its caveat, and the caveat is different from Toronto's.** Toronto's ~29% was
 partly a *bound* — four finders hit the WebSearch ceiling and named work they never reached. **Hamilton's
