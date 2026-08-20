@@ -238,7 +238,7 @@
     was mid-fold; critic #2 verified a file's absence eight minutes before its commit). In a
     repo several areas write concurrently, every negative disk claim carries a read-time, and
     `git log --oneline -- <path>` is the one-line guard. Annotate a stale claim where it
-    stands; never quietly correct it — the next reader must see the pattern.
+    stands; never quietly correct it — the next reader must see the pattern. AMENDED same day, fourth instance: the York orchestrator — author of the area's own 'diff before you apply' rule — filed a headline defect claim against loc_cilt without reading the row (which carried the exact gate the claim said was missing). Its own post-mortem is the operative sentence: the rule is hardest to remember to follow WHEN THE FINDING FEELS IMPORTANT — which is exactly when it does the most damage. A defect claim about a shipped row is the sweep's highest-leverage output and therefore gets the cheapest check FIRST, not last.
 43. **Report NO-ELIGIBILITY-PROSE by KIND and DISPOSITION, never as one number** (measured,
     Simcoe: 14 flagged SHIP records decomposed to 5 corrections inheriting the carried row's
     prose + 3 routing bodies where catchment is the right test + 2 income-only rows that ship
