@@ -1497,3 +1497,90 @@ MYAP passage sits in the plan's **"2018-2022 Accomplishments" retrospective**, n
 commitment. The 2024 status report has **0 mentions**, the sitemap has **0 URLs**, and the 2019 form
 publishes no intake route. **A retrospective is not a commitment**, and this is the one item in
 cluster A whose row is blocked rather than merely refined.
+
+## Cluster C — health / sensory / Deaf / mental-health-and-justice layer (32 candidates)
+
+| verdict | n |
+|---|---:|
+| BUILD-PROVIDER | 13 |
+| BUILD-PROGRAM | 9 |
+| DEPTH-EDIT | 3 — P236 · P245 |
+| PHONE | 6 — P089 · P095 · P147 · P150 · P155 · P260 |
+| DOWNGRADE-TO-NEEDS-VERIFICATION | 1 — P145 |
+| REJECT | 0 |
+
+**9 of 32 moved verdict (28%); a further 9 ship only with a named correction** (P087, P101, P119,
+P130, P141, P142, P143, P146, P151), so **18 of 32 — 56% — cannot be built as written.**
+
+### ⚑ The Deaf/sensory layer: the risk was real, and two of three are Toronto organisations
+
+**P142 Bob Rumball — no Peel service point.** Full page-sitemap enumeration returns **zero Peel
+pages**; delivery is **North York**, plus **PAH!** in **Milton (Halton)**. Its own catchment sentence:
+*"We provide services to all children and youth and their families residing in Ontario."* — a
+province-wide statement with no Peel delivery behind it.
+
+**P143 Silent Voice — no Peel service point, and it has been renamed.** `silentvoice.ca` redirects to
+**`deafservices.ca`** — *"**Deaf Services Canada, formerly Silent Voice Canada**."* One Toronto
+office; catchment *"Alberta and Ontario"*; `?s=peel` → **0 results**. **And the three streams the
+sweep's rationale rested on — the free spring tax clinic, the Housing Resource Centre and the Deaf
+Parenting Program — return 0 results on the operator's own site search.** The rationale for shipping
+it was built on three programmes that are not findable at the renamed organisation.
+
+**P141 Canadian Hearing Services — a real, open Peel service point, and every operational fact
+around it is wrong.**
+> **The sweep:** Mississauga Regional Office, **Suite 300**; "most programs free"; **all ages**.
+>
+> **The source:** **Suite 104** · a hearing test is **$80 for anyone under 55** — which is *our whole
+> population* — · age floor **5**.
+
+**"Most programs free" is the most damaging kind of error**: it is the fact that decides whether a
+family picks up the phone. ⚠ And a currency problem to carry: CHS's own `mississauga-peel-region`
+URL now **301s to a hearing-clinic page**, and its office-locations, programmes and areas-served
+pages all return **403 "You are not authorized to access this page."** **CHS has taken its own
+directory offline, so no catchment sentence is quotable** — the Peel office ships on its address and
+its service page, with the catchment flagged as unquotable.
+
+### ⚑ Three more index-only claims that the operator does not support
+
+**P150 March of Dimes — the sweep's "single most decision-changing fact" is unsourceable.**
+*"5 years for supportive housing, 2–5 years for outreach"* appears **nowhere on MOD's own site**,
+which also lists **no Brampton office**. ⚠ Channel note: `marchofdimes.ca` is an **Incapsula
+fake-200 to curl AND to WebFetch — only `r.jina.ai` gets through.** A third distinct fake-200
+pattern in this area, and the only one where jina is the winning channel.
+
+**P147 SHIP — the operator publishes 5 eligibility criteria, not 11**, and says nothing about
+self-referral or "no waitlist" — the two facts the record leaned on. *(This is consistent with what I
+read directly at Part 3's bonus section: SHIP's own page gives a clean five-criterion list.)*
+
+**P155 H-PCAP — the own site names "client fees"** against the index's *"Fees: None"*, and
+**publishes a waiting list nobody recorded.** *"Free"* against *"client fees"* is the same class of
+error as CHS's.
+
+### Two corrections that change who is eligible
+
+**P130 EveryMind — the phone number is the wrong one.** **905-278-9036 is the 24/7 crisis line, not
+the WhereToStart intake line**, which is **905-451-4655**. Also: **Tangerine has been renamed,
+redomained, rehoured, and is capped at 18, not 25.**
+
+**P119 PIRS has a second hard gate the row omits.** *"children 12 years and younger **who attend
+licensed child care in Peel**."* **Not enrolled means not eligible — diagnosis or no diagnosis.**
+A family whose child is at home, or on a child-care waitlist, is outside the programme entirely, and
+our row would tell them otherwise. *(Note this sits alongside Part 1 B1's finding that BCCL delivers
+its Early Childhood Education service **in partnership with PIRS** — same programme, two doors.)*
+
+### The registry layer, and two naming corrections to my own brief
+
+**The five-registry claim HOLDS**, and the mechanism is now clear: the **Peel Regional Police VPR
+covers Brampton or Mississauga only**, so **Caledon has no police registry — which is exactly why
+Project Lifesaver exists there**, run by Caledon Meals on Wheels. That is not five parallel
+registries; it is **a police registry with a hole in it and a charity filling the hole.**
+
+**⚠ Two corrections to the terms in my own task brief:**
+
+- **"PAHA / PAH!" is a conflation.** They are unrelated. **PAHA** = Peel Association for Handicapped
+  Adults (cluster B, where its "no contacts published" claim was inverted). **PAH!** = **Bob
+  Rumball's Deaf children's mental-health programme in Milton, Halton** — not Peel, not PAHA.
+- **"VLRO" resolves, and it is a real gap.** **Vision Loss Rehabilitation Ontario**, with a live
+  **Halton/Peel office at 10 Kingsbridge Garden Circle** — and **zero records in
+  `peel_pool.csv`.** The sweep never caught it. **This is a new, uncatalogued Peel provider and it
+  goes to the residue as a build candidate, not as a resolved abbreviation.**
