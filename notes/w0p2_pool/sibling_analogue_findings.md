@@ -410,6 +410,130 @@ applications to ServiceOntario. It publishes no free-parking privilege, no time-
 no designated-space-near-your-home programme. Source: vaughan.ca "Everything you need to know about
 accessible parking", dated Aug. 9, 2024, loaded 2026-08-20 in browser.
 
+# 10b. york · accessible parking — GRAIN CLOSED (2026-08-20)
+
+All nine of York's lower-tier municipalities have now been read. **Three grant a municipal
+accessible-parking privilege; six grant none.** The six unresolved towns from §10 (Markham,
+Newmarket, Aurora, Georgina, King, Whitchurch-Stouffville) were closed in this pass, five of them
+by reading the town's own parking by-law end to end rather than by failing to find a webpage.
+This closes Unresolved item 3.
+
+**The load-bearing method note:** in five of the six towns the *webpage* says nothing about an
+accessible privilege, and in five of the six the *by-law* affirmatively shows there is none — the
+"Disabled Parking" part of each by-law is purely restrictive (designate spaces, display the permit,
+don't obstruct, don't overcharge). That is a positive finding, not a failed search. Aurora is the
+one town where the by-law says more than the website does, which is exactly why the by-law had to
+be read: Aurora's website publishes no privilege at all, and its Schedule VI designates five
+on-street accessible spaces with no time limit.
+
+### The nine verdicts
+
+| municipality | verdict | the privilege in one line | source URL | channel that worked |
+|---|---|---|---|---|
+| **Richmond Hill** | ✅ **EXISTS** | Permit holder may park in any three-hour-limit space and in a "No Parking" zone anywhere in the city (not 3–6 a.m., not "No Stopping", not during a declared winter event, not free at Lake Wilcox pay machines) | https://www.richmondhill.ca/en/learn-more/Find-or-Learn-About-Parking.aspx | browser (§10) |
+| **East Gwillimbury** | ✅ **EXISTS — time-boxed** | Permit holder "may park in some no-parking areas" town-wide; introduced as a one-year pilot beginning 2026-05-01, with no published permanent status as at 2026-08-20 | https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx | browser (§10) |
+| **Aurora** | ✅ **EXISTS — narrow, five spaces** | By-law Schedule VI designates five on-street accessible spaces (Mosley St ×3, Victoria St, Wells St) at "No Maximum" duration, permitted "Anytime"; no free parking, no town-wide time-limit or winter-ban exemption | https://records.aurora.ca/WebLink/edoc/15461/By-law%20-%20Parking%20Control%20By%20law%20-%2020040928%20-%20457404T.pdf?dbid=0&repo=Public (linked as current from https://www.aurora.ca/your-government/by-laws/frequently-requested-bylaws/) | curl → PDF text; town pages browser-verified |
+| **Vaughan** | ❌ **VERIFIED ABSENCE** | No free parking, no exemption, no municipal permit, no designated on-street space | https://www.vaughan.ca/news/everything-you-need-know-about-accessible-parking | browser only — vaughan.ca 403s every fetch lane (§10) |
+| **Markham** | ❌ **VERIFIED ABSENCE** | By-law 2005-188 §11 is restrictive only, and §11(3) explicitly contemplates a *fee* for accessible spaces ("not… in excess of that fee charged to other members of the general public"). Overnight exemptions exist but only for driveway repairs and out-of-town guests | https://www.markham.ca/sites/default/files/2005-188-Consolidated%20-%20Updated%20Dec%204,%202024.pdf · https://www.markham.ca/about-city-markham/city-hall/bylaw/parking · https://www.markham.ca/permits-licences-taxes/parking/overnight-parking-request | curl (by-law PDF, 121 pp.) + browser (three city pages) |
+| **Newmarket** | ❌ **VERIFIED ABSENCE** | By-law 2019-63 §14 is restrictive only; §4 exemptions are emergency/Town/transit/school-bus vehicles, and the paid overnight exemption programme has no accessible route. (All Newmarket municipal lots are free to everyone, so "free parking" does not arise) | https://www.newmarket.ca/media/file/parking-by-law-2019-63-consolidation · https://www.newmarket.ca/roads-transportation/parking | curl (by-law PDF) + browser (parking page) |
+| **Georgina** | ❌ **VERIFIED ABSENCE** | By-law 2023-0087 recites the Municipal Act *power* to exempt permit holders but never exercises it; the operative text is restrictive only, and the 3-hour limit and the Nov 15–Apr 15 2 a.m.–7 a.m. ban are published with no accessible carve-out | https://www.georgina.ca/sites/default/files/2024-07/bylaw-2023-0087-tr-1-to-regulate-traffic-and-to-govern-and-control-the-parking-of-vehicles-in-the.pdf · https://www.georgina.ca/living-here/parking | curl (by-law PDF + `/living-here/parking` HTTP 200 body); browser confirmed `/living-here/parking/parking-regulations` is **Access denied** in the browser too, i.e. an unpublished page, not a fetcher block |
+| **King** | ❌ **VERIFIED ABSENCE** | By-law 2005-36 Part 31 is restrictive only, **and Schedule "A" Part 9 "Disabled Persons Parking – Designated Areas" is an empty table** — the Township has designated no on-street accessible space at all | https://www.king.ca/sites/default/files/uploads/bylaws/2005-36%20-%20Parking%20By-law%20(Office%20Consolidation).pdf · https://www.king.ca/parkingFAQ | curl (by-law PDF) + browser (FAQ + by-law page) |
+| **Whitchurch-Stouffville** | ❌ **VERIFIED ABSENCE** | By-law 2008-114-PR §20 is restrictive only; §20(c) is the standard "no fee… in excess of that fee charged to other members of the general public", **not** free parking. Winter ban §17(a) exempts two named streets, no permit class | https://whitchurch.civicweb.net/document/109578/ · https://www.townofws.ca/live/roads-parking-and-traffic/parking/parking-permits/ | curl (by-law PDF + town pages); browser loaded the parking pages (the town site's `<article>` element carries only a banner — read the full body, not the article node) |
+
+**A trap this pass nearly fell into.** Search-result snippets for both Whitchurch-Stouffville and
+Markham surface the by-law phrase *"No fee shall be charged for the use of a designated accessible
+parking space"* with the qualifier **"in excess of that fee charged to other members of the general
+public"** cut off. Read whole, the clause is an anti-gouging rule that *presumes* the permit holder
+pays the normal fee. Quoting the truncated half would have produced two false EXISTS verdicts.
+
+**A real but off-grain accommodation worth carrying somewhere else.** Georgina's resident
+waterfront parking passes are normally plate-locked and non-transferable, but: *"Residents in
+possession of an Accessible Parking Permit can use it in multiple vehicles (displayed along with
+your resident parking pass) in order to accommodate accessible needs."*
+(https://www.georgina.ca/living-here/parking/resident-parking-passes). That is a genuine
+disability-tied accommodation — it is just not one of the four privileges this grain asks about, so
+Georgina still verdicts as an absence for the grain.
+
+### Six-test table — the three EXISTS municipalities
+
+| test | Richmond Hill | East Gwillimbury | Aurora |
+|---|---|---|---|
+| independently verifiable entity | ✅ City of Richmond Hill (Parking Control) | ✅ Town of East Gwillimbury (By-law Enforcement Services) | ✅ Town of Aurora (By-law Services) |
+| typed URL live, parent AND child | ✅ parent page, full body, browser | ✅ parent page, full body, browser; links out to permit pages | ✅ by-law PDF loaded and read in full (100 pp.); parent `aurora.ca/town-services/parking/` and the by-law index page both browser-loaded |
+| documented catchment | ✅ "in the City of Richmond Hill" | ✅ "Town-wide" | ⚠ **five named on-street locations only** — Mosley St (3 segments), Victoria St, Wells St, all in the Town Park / downtown block. Not town-wide |
+| in-population service match | ✅ gated only on a valid Ontario Accessible Parking Permit — no age floor | ✅ same | ✅ same |
+| verifiable contact | ✅ Parking Control, 1200 Elgin Mills Rd E, 905-771-8860 | ✅ 905-478-4282, 19000 Leslie St, Sharon ON L0G 1V0 | ✅ By-law Services, 100 John West Way, Aurora ON L4G 6J1, 905-727-1375 |
+| evidence of current operation | ✅ current fee schedule and by-law table on the page | ⚠ **live but time-boxed** — introduced as a one-year pilot beginning 2026-05-01, with no published permanent status as at 2026-08-20 | ⚠ **published as current, consolidation date not verifiable** — the Town's own "Frequently Requested Bylaws" page links this document as "Parking – By-law No. 4574-04.T, as amended", but the PDF itself carries no consolidation date and every internal reference is to the 2004 by-law; later amendments (e.g. 6667-25) are published as separate documents |
+
+### Field-ready spec — ONE roll-up row
+
+Shape follows the carried `prog_york_windrow_snow_clearing`: one row that is the index across the
+nine, carrying the differences rather than flattening them. Unlike the windrow set there are **no
+per-town child rows** to point at, so this row has to be self-sufficient.
+
+- **`program_id`** — `prog_york_accessible_parking` (coordinator's call)
+- **`name`** — `Which York town gives an accessible parking permit extra privileges on the street, and which does not`
+- **`short_name`** — `York accessible parking — which town does what`
+- **`plain_language_summary`** (1,172 characters):
+
+> Three of York's nine towns give a person with an Ontario accessible parking permit something extra on the street, and six give nothing beyond the marked accessible space that any permit holder can already use. Richmond Hill is the broadest: a valid permit lets you park in any three-hour-limit space and in a "No Parking" zone anywhere in the city — but not in a "No Stopping" zone, not on the street between 3 and 6 a.m., not during a declared winter event, and not free at the Lake Wilcox Park pay machines. East Gwillimbury lets a permit holder park in some no-parking areas across the whole town; the Town introduced this as a one-year pilot beginning May 1, 2026, so call 905-478-4282 and confirm it is still in place before you rely on it. Aurora's is only five marked on-street spaces downtown, on Mosley, Victoria and Wells streets, where a permit holder may stay with no time limit. In Markham, Newmarket, Vaughan, Georgina, King and Whitchurch-Stouffville there is no municipal privilege at all — the time limits, the overnight bans and the winter bans apply to a permit holder exactly as to everyone else. Nowhere in York does the permit make paid parking free.
+
+- **`jurisdiction`** — `local_on`
+- **`serves_municipalities`** — `Richmond Hill|East Gwillimbury|Aurora`
+  (only the three where the privilege EXISTS; the six absences live in the summary and the notes,
+  where they answer the caregiver's real question, which is "does this work in my town?")
+- **`administering_tier`** — `city`
+- **`administering_body`** — `Each lower-tier municipality separately (there is no York Region accessible-parking programme)`
+- **`program_type`** — `discount_access` · **`acquisition_model`** — `universal_entitlement`
+- **`is_means_tested`** — `false` · **`age_min` / `age_max`** — blank
+- **`diagnosis_gate_notes`**:
+
+> The gate is not a diagnosis and not an age — it is holding a valid Ontario Accessible Parking Permit, which is issued by the Ministry of Transportation through ServiceOntario on a physician's, nurse practitioner's, occupational therapist's, physiotherapist's or chiropractor's certification. No York municipality issues its own permit, and none of the three privileges asks for anything beyond the provincial permit — no residency test, no application, no registration with the town. ⚠ The permit is the gate for the PRIVILEGE, and the privilege stops at the town line: the same permit that exempts a driver from a three-hour limit in Richmond Hill exempts them from nothing in Markham, Newmarket, Vaughan, Georgina, King or Whitchurch-Stouffville. ⚠ Aurora's is a place, not a rule — five marked spaces downtown, so it does not help a family anywhere else in Aurora.
+
+- **`typical_annual_value_low` / `_high`** — `0` / blank
+- **`typical_annual_value_notes`**:
+
+> No town charges for the privilege and the provincial permit itself is free from ServiceOntario, so the dollar value is entirely in fines not paid and in trips that become possible — nowhere in York is paid parking waived for permit holders. The downside risk is large and worth naming: misuse or a missing permit draws $350 in Richmond Hill, a $425 administrative penalty in Aurora, $300 in Georgina, and up to $5,000 in Markham and Vaughan under the Highway Traffic Act, with the permit seized.
+
+- **URLs** —
+  - `overview_url`: https://www.richmondhill.ca/en/learn-more/Find-or-Learn-About-Parking.aspx
+  - `alt_action_urls`: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx | https://www.aurora.ca/town-services/parking/ | https://www.vaughan.ca/news/everything-you-need-know-about-accessible-parking | https://www.markham.ca/about-city-markham/city-hall/bylaw/parking | https://www.newmarket.ca/roads-transportation/parking | https://www.georgina.ca/living-here/parking | https://www.king.ca/parkingFAQ | https://www.townofws.ca/live/roads-parking-and-traffic/parking/
+  - `legislation_reference`: Richmond Hill parking by-law · East Gwillimbury parking pilot · Aurora By-law 4574-04.T Sch. VI · Markham By-law 2005-188 §11 · Newmarket By-law 2019-63 §14 · Georgina By-law 2023-0087 §5.7 · King By-law 2005-36 Part 31 + Sch. A Part 9 · Whitchurch-Stouffville By-law 2008-114-PR §20
+- **`last_verified_date`** — `2026-08-20` · **`confidence`** — `high` for the six absences and for Richmond Hill; `medium` for Aurora's currency (see unresolved 2 below)
+- **`notes`** — must carry: (a) the six named absences, because "no row" and "no programme" read the
+  same to a model and only one of them is an answer; (b) the tense-safe East Gwillimbury sentence
+  above, which reads true whether the pilot ends, continues or is made permanent; (c) the
+  anti-gouging trap — the by-law phrase "no fee shall be charged… in excess of that fee charged to
+  other members of the general public" appears in Markham, King and Whitchurch-Stouffville and is
+  **not** free parking; (d) `vaughan.ca` is browser-lane-only (403 to every fetch lane), and
+  `georgina.ca/living-here/parking/parking-regulations` returns **Access denied** in a real browser
+  too — an unpublished page, not a bot block, and the live page is `/living-here/parking`.
+
+### Unresolved
+
+1. **East Gwillimbury's pilot status after 2027-05-01.** The Town published a one-year pilot from
+   2026-05-01 and no permanent decision. *Closes with:* one call to 905-478-4282, or a re-read of
+   the parking-and-idling page after the Council report lands. Until then the row's wording must
+   stay true in both windows — the sentence above does that by naming the start date and telling the
+   reader to confirm, never by asserting the pilot "is running" or "has ended".
+2. **Aurora Schedule VI currency (medium confidence).** The five designated on-street accessible
+   spaces are read from the document the Town itself links as its current parking by-law, but that
+   PDF has no consolidation date and its amendments are published separately, so a later amendment
+   could have moved or removed a space. Aurora's own website publishes no list of accessible
+   on-street spaces. *Closes with:* one call to Aurora By-law Services, 905-727-1375, asking whether
+   Schedule VI of By-law 4574-04.T still designates accessible spaces on Mosley, Victoria and Wells
+   streets and what the current consolidation date is.
+3. **Aurora's winter overnight ban versus Schedule VI.** Schedule VI lists these spaces as
+   "Anytime / PROHIBITED TIMES OR DAYS: None", while §5.2 bans on-street parking town-wide from
+   2 a.m. to 6 a.m., November 15 to April 15, with no permit-class exemption. The two are not
+   reconciled in the document and the conservative reading — the winter ban still applies — is the
+   one written above. *Closes with:* the same call as unresolved 2, asking specifically whether a
+   permit holder may remain in a Schedule VI space overnight in winter.
+4. **Set-fine amounts for accessible misuse in Newmarket, King and Whitchurch-Stouffville.** Not
+   published on the pages read; each town's AMPS schedule would carry them. Not blocking — the row
+   quotes the four amounts that are published (Richmond Hill $350, Aurora $425, Georgina $300,
+   Markham/Vaughan up to $5,000 under the HTA).
+
 # 11. york · hearing services — REAL GAP
 
 **Canadian Hearing Services operates a York Region service point in Newmarket and York carries no

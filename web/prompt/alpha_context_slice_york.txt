@@ -157,7 +157,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
 LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
 ==============================================================================
 
-# programs (75 rows)
+# programs (76 rows)
 
 --- prog_york_mobility_on_request (Mobility On-Request Paratransit (York Region Transit))
   program_id: prog_york_mobility_on_request
@@ -2133,6 +2133,30 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   contact_url: https://www.circleofcare.com/meals-on-wheels/
   last_verified_date: 2026-08-20
   confidence: high
+
+--- prog_york_accessible_parking (Which York town gives an accessible parking permit extra privileges on the street, and which does not)
+  program_id: prog_york_accessible_parking
+  name: Which York town gives an accessible parking permit extra privileges on the street, and which does not
+  short_name: York accessible parking — which town does what
+  plain_language_summary: Three of York's nine towns give a person with an Ontario accessible parking permit something extra on the street, and six give nothing beyond the marked accessible space any permit holder can already use. Richmond Hill is the broadest: a valid permit lets you park in any three-hour-limit space and in a "No Parking" zone anywhere in the city — but not in a "No Stopping" zone, not on the street between 3 and 6 a.m., not during a declared winter event, and not free at the Lake Wilcox Park pay machines. East Gwillimbury lets a permit holder park in some no-parking areas across the whole town; the Town introduced this as a one-year pilot beginning May 1, 2026, so call 905-478-4282 and confirm it is still in place before you rely on it. Aurora's is only five marked on-street spaces downtown, on Mosley, Victoria and Wells streets, where a permit holder may stay with no time limit. In Markham, Newmarket, Vaughan, Georgina, King and Whitchurch-Stouffville there is no municipal privilege at all — the time limits, the overnight bans and the winter bans apply to a permit holder exactly as to everyone else. Nowhere in York does the permit make paid parking free.
+  jurisdiction: local_on
+  serves_municipalities: Richmond Hill|East Gwillimbury|Aurora
+  administering_tier: city
+  administering_body: Each lower-tier municipality separately (there is no York Region accessible-parking programme)
+  program_type: discount_access
+  acquisition_model: entitlement
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: The gate is not a diagnosis and not an age — it is holding a valid Ontario Accessible Parking Permit, issued by the Ministry of Transportation through ServiceOntario on a physician's, nurse practitioner's, occupational therapist's, physiotherapist's or chiropractor's certification. No York municipality issues its own permit, and none of the three privileges asks for anything beyond the provincial permit — no residency test, no application, no registration with the town. ⚠ THE PRIVILEGE STOPS AT THE TOWN LINE: the same permit that exempts a driver from a three-hour limit in Richmond Hill exempts them from nothing in Markham, Newmarket, Vaughan, Georgina, King or Whitchurch-Stouffville. […]
+  typical_annual_value_low: 0
+  typical_annual_value_notes: No town charges for the privilege and the provincial permit is free from ServiceOntario, so the dollar value is entirely in fines not paid and trips that become possible — nowhere in York is paid parking waived for permit holders. The downside risk is large and worth naming: misuse or a missing permit draws $350 in Richmond Hill, a $425 administrative penalty in Aurora, $300 in Georgina, and up to $5,000 in Markham and Vaughan under the Highway Traffic Act, with the permit seized.
+  application_lifecycle: one_time
+  overview_url: https://www.richmondhill.ca/en/learn-more/Find-or-Learn-About-Parking.aspx
+  alt_action_urls: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx|https://www.aurora.ca/town-services/parking/|https://www.markham.ca/about-city-markham/city-hall/bylaw/parking|https://www.newmarket.ca/roads-transportation/parking|https://www.georgina.ca/living-here/parking|https://www.king.ca/parkingFAQ|https://www.townofws.ca/live/roads-parking-and-traffic/parking/
+  last_verified_date: 2026-08-20
+  confidence: medium
 
 
 ==============================================================================
