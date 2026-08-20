@@ -582,34 +582,177 @@ specific building**. A merged row answers neither family.
   completed.
 - **Y274 Huntington Society** — one 404 on a guessed path; no second attempt.
 
-## H. ⚠ RESIDUE WITH NO REGISTER ID — the `15/16` fold did not land
+## H. The register moved FOUR times while this file was written — the log, once, not four times
 
-Because the tail is a partial fold (see the register-state note at the top), the following are
-**evidence-complete per critic #3 and finder 16 but have no candidate id**, and will be invisible to
-anyone building from the CSV alone. **They must be read from `15_critic3.md` §3 and
-`00_corrections_16_axes.md` directly:**
+`york_pool.csv`, re-derived from disk each time (never inherited):
 
-1. **York Regional Police — Vulnerable Person Registry.** Antonio **ships the exact analogue for
-   Halton** (`prog_hrps_vulnerable_person_registry`). Catchment is wider than residency — the person
-   must *"reside, work, go to school or regularly visit York Region"*. The operational trap:
-   **under 16 renew ANNUALLY, 16+ every two years**, on the birthdate — a lapsed registration fails
-   silently. ⚠ Store the new path (`yrp.ca/reports-and-services/registration-services/…`), never the
-   old `/en/…​.asp` one that still circulates.
-2. **YRP Project Lifesaver.** ⚠ **Our Halton row records Project Lifesaver as a VERIFIED ABSENCE.**
-   York has it live. **A cross-area answer that treats Lifesaver as dead everywhere is wrong in
-   York, and only this row prevents it.** Fee published only as *"set fees"* → PHONE.
-3. **Vaughan Fire and Rescue Service — Vulnerable Persons Registry**, whose own page says
-   *"**the City's registry is separate from York Regional Police's registry**"* — **a Vaughan family
-   must register twice.** Retention is **one year from the date received**, so an unrenewed entry
-   silently disappears. This is exactly the multi-hop fact the product exists to give.
-4. **Vision Loss Rehabilitation Canada — Newmarket office**, 1091 Gorham St Suite 202, with **all
-   nine municipalities enumerated** in its published Area Served. It fills the **adult** half of the
-   vision-loss cell, which critic #2 had closed as "no York office — routing row only".
-5. **Finder 16's OW-benefit corrections** — including a benefit that **quietly ended and is still
-   being offered on a live-linked York document** (C-16-6), and the CTN family-fund fact (C-16-2).
+| clock | rows | what landed |
+|---|---:|---|
+| 08:52 | **353** | state at batch-1 launch |
+| 09:01:24 | **394** | `14_axes_n1n3` (`9b4a967`) — the attendant/board/camp fold |
+| 09:08:23 | **428** | `16_axes_z1z2` + `15_critic3` §3 + `13_critic2` leads — **FINAL** |
+| 09:12 | 428 | confirmed stable; SHIP **120**, NV **143**, ABSENCE **75**, DEPTH **50**, OUT-OF-SCOPE **24**, PHONE **16** |
 
-**S3-1, the sibling-area analogue check, is the standing lesson under items 1–2 and it is still
-unrun**: a category Antonio already ships in a sibling area, absent in the area under sweep,
-discoverable by grepping our own `data/`. It has now produced a miss **twice** (Project SEARCH, then
-the VPR). It is a scripted pass over ~30 carried categories, not a research modality — and it should
-be run against Hamilton, Peel and Simcoe now, not just York.
+**§H as originally written said the Z1/Z2 material "has no register id and will be invisible to
+anyone building from the CSV alone." That is now false, and it is replaced rather than deleted.**
+The residue has ids: **Y421** YRP Vulnerable Person Registry · **Y422** YRP Project Lifesaver ·
+**Y423** Vaughan Fire and Rescue VPR · **Y424** Vision Loss Rehabilitation Canada Newmarket ·
+**Y425** YRP Remote Care Monitoring · **Y426** the Richmond Hill Fire absence · **Y415** the
+quietly-ended FTEB · **Y395** CTN Family Fund.
+
+**The honest reading of all four moves, stated once.** Every "not on disk" claim in this file was
+re-derived at the moment of writing and was still overtaken. **That is not a failure of the rule —
+it is the rule working.** The claims are dated, so each one can be checked and superseded instead of
+silently misleading a builder. The failure mode the York record keeps measuring is the *undated*
+claim. **Nothing here should be read as an argument for checking less; it is an argument for
+timestamping everything, because on a day when several agents write to one repo, a disk fact has a
+half-life measured in minutes.**
+
+---
+
+## I. The Z1/Z2 and critic-3 rows — verified live today (the sibling-analogue cluster)
+
+### ⭐ I1. Y421 York Regional Police — Vulnerable Person Registry — **BUILD-PROGRAM**
+`yrp.ca/reports-and-services/registration-services/vulnerable-person-registry` — **200 LOADED-OK,
+real body, 2026-08-20 09:12.**
+1. **Entity** — York Regional Police, one of seven registration services on the parent page. ✓
+2. **URLs** — parent + child both live. ⚠ **The old path `yrp.ca/en/community/vulnerable-person-registry.asp`
+   still circulates and Vaughan's own fire page links it. Store the new path only.** ✓
+3. **Catchment, quoted as the page words it today** — the person must *"**reside, attends school,
+   works or otherwise regularly visits York Region**"* [sic — the page's own subject-verb slip].
+   **Wider than residency**, which is a shape a municipality list cannot express. ✓
+4. **In-population, quoted** — *"A vulnerable person may include someone with a **cognitive,
+   developmental or physical disability, or a medical condition that affects their behaviour,
+   mobility or communication**."* ✓
+5. **Contact** — 1-866-876-5423 ext. 6877 · vpr@yrp.ca. ✓
+6. **Currency** — © 2026 footer + a live application portal. ✓
+- **The operational trap, published:** **under 16 → renew ANNUALLY on the birthdate; 16+ → every two
+  years on the birthdate.** A lapsed registration fails silently.
+- **Application** requires *an up-to-date JPEG photo* — a small fact that stops a family part-way
+  through the form.
+- ⛔ **THE ONE THING NOT TO ASSERT: no fee or cost is stated anywhere on the page. I checked
+  specifically.** Halton's analogue is free; **do not infer York's is.** One-line phone confirm.
+
+### ⭐⭐ I2. Y422 YRP Project Lifesaver — **BUILD-PROGRAM, and shipping it ARMS A DEFECT IN A CARRIED ROW**
+`…/registration-services/project-lifesaver` — **200 LOADED-OK, real body, 2026-08-20 09:12.**
+- **In-population, quoted** — *"Be living with a **cognitive, physical, intellectual or
+  developmental disability, or other condition which may place them at an increased risk of
+  wandering**."*
+- **Catchment, quoted** — *"**Reside in York Region**."* ⚠ **Narrower than the VPR's**, which admits
+  work/school/regular-visit. Two programmes from the same police service with two different
+  catchment shapes — **do not flatten them into one "YRP" answer.**
+- **Three further gates, quoted** — *"Be monitored by a caregiver"* · *"Not be involved in
+  unescorted activities that would increase the risk of wandering"* · *"Not operate a motor
+  vehicle."*
+- **⭐ THE CAREGIVER OBLIGATIONS, quoted, and absent from the register** — *"Wear the equipment at
+  all times and not remove the device"* · *"Keeping the equipment in good working order, **including
+  regular battery changes**"* · *"Testing the equipment regularly to make sure it's working
+  properly"* · *"Contacting York Regional Police right away if the equipment is missing, not worn or
+  not working."* **This is the layer that decides whether a family can sustain the programme**, and
+  the battery obligation is what the fee question is actually about.
+- **Fee: the page states none. The registry record says *"set fees"* with no amount. → PHONE**, and
+  it stays PHONE. The equipment/battery cost is the operative family fact.
+- **Apply:** `event.yrp.ca/PLS/authorizationform`. **Contact:** 1-866-876-5423 ext. 6668 ·
+  projectlifesaver@yrp.ca · TTY 1-800-668-0398.
+
+**⛔ THE CORRECTION THIS ROW CREATES — `prog_hrps_vulnerable_person_registry` (Halton).** Read
+**2026-08-20 09:12:50**, its `notes` field says, quoted:
+> *"W0 verification: **Project Lifesaver Halton** … **is VERIFIED ABSENT** — its halton.ca URL
+> dissolves into the parent page, its HRPS URL 404s, it is missing from the fully-enumerated HRPS
+> services menu, and its community-index record carries the directory's retirement disclaimer.
+> **This registry is what a family should be pointed to instead.**"*
+
+That sentence is **true about Halton and wrong as a general statement**, and **York has the live
+programme.** Today the defect is **DORMANT** — the Halton row's `serves_municipalities` is
+`Oakville|Burlington|Milton|Halton Hills`, so no York family reads it. **It arms the moment Y422
+ships.** Per Standing Rule 3, **bind the fix to the edit that arms it**: when the York Lifesaver row
+lands, scope the Halton sentence to Halton in the same commit. **A cross-area answer that treats
+Project Lifesaver as dead everywhere is wrong in York, and only this pairing prevents it.**
+
+**And the divergence is worth carrying in both rows, because it is the answer:** Halton's registry
+**expires every year** for everyone; **York's is age-differentiated** (annual under 16, biennial
+16+). Same category, different renewal clock, in two adjacent regions.
+
+### I3. Y423 Vaughan Fire and Rescue Service — Vulnerable Persons Registry — **BUILD-PROGRAM**
+Not re-driven by me (`vaughan.ca` needs the `r.jina.ai` lane and the register's own load is dated
+2026-08-19, inside the window). **The load-bearing sentence, quoted:** *"**Please note: the City's
+registry is separate from York Regional Police's registry.**"* — **a Vaughan family must register
+TWICE for full coverage, fire and police.** That two-registry fact exists nowhere else in our data
+and is precisely the multi-hop answer the product exists to give.
+**The operational trap, published:** *"update this information annually as **the list is retained
+for a period of one year from the date received**"* — an unrenewed entry silently disappears.
+⚠ The page's "Additional Resources" block **links YRP's old `.asp` VPR URL** — do not follow it into
+our data. **Within-region divergence confirmed: Vaughan yes, Richmond Hill no (Y426), seven others
+absent (Y413).** One fire registry in nine municipalities is itself the answer to "does my town
+have one?"
+
+### I4. The three build-edit flags from the fold — all three check out, and all three are APPEND-ONLY ARTEFACTS
+The consolidation is append-only by rule, so a row's **disposition and flags stayed frozen while its
+`rationale` gained the very evidence that should move them.** All three are build edits, correctly
+left for this pass:
+
+- **Y094 Kayla's Children Centre → SHIP.** The re-mark demanded *"ONE first-party dated signal"*.
+  The merged rationale supplies it: `/about/` **page-dated 2026-05-28**, quoted — *"Kayla's Children
+  Centre is a school, therapy clinic, recreation and respite centre, and camp for children with
+  disabilities and complex medical needs. Our centre supports children aged **6 weeks to 21 years**…"*
+  with the programme list (*"a licensed daycare and specialized school; an accredited high school;
+  an on-site therapy clinic; early intervention for infants; **overnight and weekend respite**;
+  adapted sports; life skills programs for teens; a state-of-the-art hydrotherapy pool"*).
+  **The age band is the movement**: the registry says *"Infants, youth and teens"*; the operator
+  publishes **6 weeks to 21 years**. Note also the unusually open second clause the register flagged
+  — *"therapy clinic open to the public - no diagnosis or disability necessary"* — which widens who
+  can walk in and should reach served prose. Y379/Y380/Y381 (Camp18 with the CWELCC fee cap, Camp
+  Lionheart, and the **$50/night respite apartment**) attach here. **MERGE, do not duplicate.**
+- **Y082 Participation House Markham → SHIP**, and it supplies the fact §D7 was missing.
+  First-party, quoted: *"Participation House Markham offers a home to more than 100 adults with
+  disabilities in York Region. We have **three group homes and four assisted living locations** in
+  Markham, Ontario"*. **⭐ THE TWO-DOOR INTAKE SPLIT, which the registry record does not carry:
+  assisted living applies through ASAC** — quoted from PHM's own page, *"For more information, or to
+  apply, please visit https://cilt.ca/programs-and-services/asac/asac-application-and-guide"* —
+  **while the group homes do not.** A York delivery agency's own live page confirming our carried
+  `loc_cilt` route is current is an unusually good corroboration, and **the split is the answer**: a
+  family told "apply through ASAC" for a group home has been sent to the wrong door.
+- **Y268 YCDSB Pathways to EmployABILITY → the `NO-ELIGIBILITY-PROSE` flag is now WRONG and must be
+  cleared at build.** The prose exists, recovered from raw HTML inside a `javascript:void(0)`
+  accordion — quoted: *"Ideal student candidates for the PEP are: **at least 16 years old**;
+  typically participating in non-credit programs; **identified with a Mild Intellectual Disability
+  (MID), Developmental Disability (DD) or Autism Spectrum Disorder (ASD)**…"* **Ages 16+,
+  published.** A named funded support, quoted: *"**Providing funding for transit as a means to
+  travel to and from the workplace**"* — plus transit/pedestrian training, AAC devices and assistive
+  technology. Route, quoted: *"Admission into this program is via application in consultation with
+  the Itinerant Work Experience Teacher and Special Education teacher."* Contact 320 Bloomington Rd
+  W, Aurora L4G 0M1 (`L`-postal ✓) · 905-713-1211 · **pep@ycdsb.ca**.
+  ⚠ **Currency is mixed and must be stated, not smoothed:** the flyer is *"Revised Jan 2022"* —
+  outside the trust window — **upgraded by a live 2026 mailbox** evidenced at the 2026-05-07 YCDSB
+  transition symposium. **Ship the eligibility; date it to the 2022 flyer.**
+  ⚠ **And the structural defect the register names is real and should reach the row's notes:** *"a
+  board program whose only description lives on Google Drive and Canva cannot be verified or
+  monitored."* Off-domain flyer hosting means this content can vanish without the board's site
+  changing at all.
+
+### I5. Y415 — a benefit that QUIETLY ENDED and that York still offers in a live-linked document
+**VERIFIED ABSENCE, and the strongest currency finding in the Z2 axis.** MCCSS Directive 7.1
+(*"Updated: May 20, 2026"*), footnote 3, quoted: *"**Effective March 1, 2025, the Full-time
+Employment Benefit is no longer available in Integrated Employment Services (IES) sites.**"*
+Directive 7.4 corroborates. **And York's own Job Search Handbook — linked TODAY from a live York OW
+page — still offers it.** Any answer built from that handbook offers a family a benefit that ended
+eighteen months ago. **This is the inverse of the Kinark case**: there, a registry outlived a
+closure; here, **the service manager's own live-linked document outlives the province's rule
+change.** First-party is not automatically current either — *a document is only as fresh as the last
+time someone re-read it*, and York links a **2014** handbook (cover code `6367 01_2014`, PDF
+CreationDate 2014-01-27) as current guidance.
+**⚠ Consequence for Y414** (extended health on leaving OW, SHIP from **page 19 of that same 2014
+handbook**): the handbook is demonstrably stale in at least one place. Y414's sub-agent did the
+right thing — it **tested the prose against the current directive** rather than trusting the PDF.
+**Any other fact taken from that handbook needs the same treatment, individually.** Do not ship
+handbook facts as a block.
+
+### I6. Y424 Vision Loss Rehabilitation Canada — Newmarket — the refutation that cuts both ways
+Left at **NEEDS-VERIFICATION** by the fold and it should ship on the evidence recorded: VLRC's
+**own locations page** lists *"Newmarket: 1091 Gorham St, Suite 202"*, and centralhealthline 130378
+(updated **2026-05-27**) enumerates **all nine municipalities by name** in Area Served, with
+*"Fees: Free."* **This simultaneously fills the adult half of the vision-loss cell and refutes
+critic #2's N4**, which closed the axis with *"No York-located CNIB/VLRO office found … the adult
+side is a routing row on the provincial register, not a York row."* **It is a York office.**
+The lesson is critic #2's own S2-6 in reverse: **he closed an axis on a null search while the
+registry AND the operator's own site both carried the positive.** A null search is not an absence.
