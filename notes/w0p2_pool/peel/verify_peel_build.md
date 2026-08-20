@@ -1384,3 +1384,116 @@ write-up did not carry: *"Can provide medical documentation supporting above eli
 catchment correction stands on top of that verdict, not against it:** all four are tagged
 **Ontario-Wide** in Kerry's Place's own `location` taxonomy, not `peel`. **Build them — with an
 Ontario-wide catchment and a virtual-delivery note, not as Brampton-office programmes.**
+
+## Cluster A — municipal / council layer (44 candidates)
+
+| verdict | n |
+|---|---:|
+| BUILD-PROGRAM | 22 |
+| BUILD-PROVIDER | 4 |
+| DEPTH-EDIT | 11 |
+| ABSENCE (confirmed) | 2 — P053 · P064 |
+| REJECT | 4 — P002 · P014 · P044 · P045 |
+| DOWNGRADE-TO-NEEDS-VERIFICATION | 1 — P070 |
+
+**17 of 44 moved (39%).** Six hard moves — **four duplicates rejected**, one downgrade, one kind
+change (P063 provider→program). Eleven refinements from *new row* to *edit an existing row*
+(P017, P051, P055, P058, P066, P068, P072, P073, P075, P179, P224).
+
+### ⚑ P016/P017 — Mississauga's amount IS published, and "replaces vs delivers" is SETTLED against the REGRADE
+
+**This overturns two things I specified earlier in this document, and both amendments are below.**
+
+> **The REGRADE (1.4) and the dossier grid:** Mississauga **unpublished**.
+>
+> **The source — by-law 0056-2010 and the current form (Rev. 2026-04):** **$400.00 plus annual
+> indexing to the Blended Tax Impact since 2018.**
+
+**"Unpublished → phone" was wrong.** The amount is published as a formula rather than as a figure,
+which is why a search for a number found nothing. Caledon **$1,050** and Brampton **$590** both
+confirmed verbatim.
+
+> **The REGRADE (1.3):** Brampton's programme *"**replaces** rather than delivers"* the regional one
+> — *"which changes the row's shape, not just its notes."*
+>
+> **The source:** **one application at the lower-tier municipality produces one rebate covering the
+> municipal + regional + school-board portions.** Brampton's sentence records a **2010 consolidation
+> of two streams**, not a substitution of the regional programme.
+
+**⚑ AMENDMENT TO PART 6 §1.3 — WITHDRAWN.** The SHAPE-CHANGE I specced is not warranted. This is
+**one programme delivered at three counters with three Council-set amounts**, which is what the
+carried row already says. And **P017's "dead-end error" is a fix to our own row, not a source
+error** — the Region's page routes correctly to all three municipalities. **REGRADE 1.1's refutation
+was right and 1.3 now joins it: that is 6 refutations, not 5.**
+
+**⚑ AMENDMENT TO PART 4 CELL 3 AND PART 6 §1.4.** Not "three municipal programmes"; **one programme,
+three amounts**: Caledon **$1,050** · Brampton **$590** · Mississauga **$400 + indexing since 2018**.
+`typical_annual_value_notes` gains three figures and the Mississauga indexing formula; the row shape
+does not change.
+
+### ⚑ P033 Stormwater Charge Subsidy — the sweep's own caveat is refuted, and the row gains real mechanics
+
+> **The sweep:** the auto-link appears only on healthline, and *"the City's own page does not say it
+> is automatic."*
+>
+> **Both City pages today, 2026-08-20:** they say it, **verbatim**.
+
+**The row is now fully City-sourced.** And Council policy **04-14-02** adds what nobody had:
+**100% subsidy for single residential**, but **condominium units get a prorated share with no
+subsidy paid under $5.00/year**; **delivery differs by property type** (water-bill credit vs mailed
+cheque); a **3-month lag**; and **backdating to January 1**.
+
+**The under-$5.00 floor is the caregiver-relevant half** — a condo owner who qualifies may receive
+nothing at all, and no one tells them.
+
+### ⚑ P007 OMAP — the exhaustible-fund mechanics are NOT PUBLISHED
+
+**The brief called this the cluster's most operationally consequential item. The answer is that the
+mechanics as described do not exist on the page.**
+
+> **What Caledon actually publishes:** *"overwhelming response… while our funding is limited… we
+> encourage you to apply."*
+
+**No first-come rule. No fund balance. No mid-season cutoff.** The exhaustible-fund framing is an
+inference from a scarcity sentence, not a published mechanic. **→ the fund state must be PHONED, and
+the row must not assert first-come mechanics we cannot source.**
+
+**But the page publishes a rule the sweep missed entirely**, and it is a genuine trap:
+
+> *"This program is not eligible to be combined with the **Windrow Removal Assistance Program**."*
+
+**A mutual-exclusivity rule between two subsidies** — and the Windrow programme has **zero URLs in
+Caledon's sitemap today**, so a family told to choose between them cannot find the other one. That
+is both a rule to carry and a phone question.
+
+### ⚑ P086 SNAPSO — the own-site leg overturned the record
+
+> **The sweep:** *"Fee NOT PUBLISHED ANYWHERE… do not estimate."*
+>
+> **SNAPSO's own FAQ:** **$90/day**, plus a **waitlist**, a **30-participant daily cap**, flexible
+> 1–5 day attendance, monthly emailed receipts, and the funding route (**Developmental Services
+> Ontario**).
+
+**Six operational facts recovered from the provider's own site against an asserted
+nothing-is-published.** ⚠ **Catchment (Brampton · Caledon) remains registry-asserted only** — the own
+site publishes none, so the catchment ships at medium confidence with that flagged.
+
+### Four dead or duplicate artefacts in the recreation records
+
+**Two duplicate pairs: P010 ≡ P045 and P011 ≡ P044** — four proposed rows, two real ones.
+**Worse, P044's URL now 302s to the adapted-programs page**: the dedicated Recreation Support
+Program page is gone and everything has been consolidated, which is *why* the duplication looks like
+two programmes.
+
+**Brampton's Camp-Programming-FAQ page is now 404**, which **strips P060's "$145–$425/week" of any
+source** — a price with no live citation must not ship. **P065's recorded URL is a 200 with a
+soft-404 body** — the second measured instance of body-vs-status in this area, after
+`erinoakkids.ca`.
+
+### The one blocker
+
+**P070 Caledon Disabled Road Sign Program — DOWNGRADE.** Its currency evidence was **misread**: the
+MYAP passage sits in the plan's **"2018-2022 Accomplishments" retrospective**, not in a 2023–2027
+commitment. The 2024 status report has **0 mentions**, the sitemap has **0 URLs**, and the 2019 form
+publishes no intake route. **A retrospective is not a commitment**, and this is the one item in
+cluster A whose row is blocked rather than merely refined.
