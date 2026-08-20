@@ -1,7 +1,7 @@
 # York — CORRECTIONS proposed by FINDER 11 (axes A3 / A4 / A5)
 House rule: every claim diffed against the row as it stands in `data/`, carried field quoted
 beside the claim, or marked UNVERIFIED-AGAINST-ROW. I did not edit anything under `data/`.
-STATUS: IN PROGRESS (2026-08-19).
+STATUS: COMPLETE (2026-08-19).
 
 ---
 
@@ -97,3 +97,38 @@ in-region records A→Z, then **restarts at A** with the adjacent/other-region r
 separator in the extracted text.** A finder who reads the page as one list will report Brampton,
 Etobicoke, Barrie and Ottawa bodies as York services — on node 10109 that would have turned **6** in-York
 records into **27**. **The alphabetical restart IS the region boundary.** Not in the runbook; should be.
+
+### B-5 ⚠ `yorkinfo.ca` record URLs are DEAD — which touches one of the fresh critic's own citations
+Sub-agent A established (method: domain probe both schemes) that `yorkinfo.ca` returns 200 at the root
+but **its record layer is gone** — `yorkinfo.ca/record/NKT1039` **404s on both http and https**, and the
+surviving site is a thin rebuilt community page with no record IDs.
+**Where this lands:** the fresh critic's **C-CRIT-9** cites *"yorkinfo.ca record NKT0968"* as evidence
+that older directories still list the Blue Hills name. **That URL is almost certainly dead too.**
+⚠ **The FACT C-CRIT-9 asserts is not affected** — the Blue Hills → York Hills rename is independently
+established by the `bluehillscentre.ca` → `yorkhills.ca` 301, which the critic also verified. **Only the
+yorkinfo citation needs dropping or replacing.**
+Per the brief's relaunch rule this is recorded as *"the record URLs moved or were retired"*, **NOT**
+*"the index ended"* — sub-agent A could not find where they went.
+**Also a HANDOFF:** if any stored Layer 1 URL anywhere points at `yorkinfo.ca/record/...`, it is dead.
+I did not grep `data/` for this — **UNVERIFIED-AGAINST-ROW**, flagged for URL freshness.
+
+### B-6 Domain guesses that must NOT be stored (measured, both axes)
+- **Evergreen Hospice:** `evergreenhospice.ca` **times out**; `evergreenhospice.com` is a **parked
+  lander**. The real domain is **`evgcares.org`**. Neither guess is the organisation.
+- **Doane House Hospice:** the real domain is **`doanehospice.org`**. `doanehousehospice.ca`,
+  `doanehousehospice.com`, `doanehouse.com`, `doanehouse.ca` are **all DNS NXDOMAIN**;
+  `doanehospice.com` **403s to curl AND to r.jina.ai**.
+- Also NXDOMAIN: `hillhousehospice.ca` · `hospicegeorgina.ca` · `margaretbahenhospice.ca/.com` ·
+  `hopehousehospice.ca` · `newmarketnighthawks.ca/.com` · `nighthawksspecialhockey.ca`.
+- `hopehouse.ca` returns **200 but is an UNRELATED site** — the sharpest trap in this set, because it
+  resolves and looks plausible. Hope House Community Hospice is **`hopehousehospice.com`**.
+- `betterlivinghealth.ca` (Margaret Bahen's operator) — 200 but **redirects to `/password`**: gated.
+
+### B-7 Two status codes that LOOK like blocks and are not (measured on this run)
+- **`parasportontario.ca` returns HTTP 406 on every path while serving the full body** (326 KB on the
+  club directory). Sub-agent A's words: *"the most dangerous status code I hit today."* **Parse the
+  body; ignore the status.** Anyone reading status codes only would record the province's parasport
+  club registry as dead.
+- **`211central.ca` record pages 403 to a bare `curl` and load fine with a browser `User-Agent`.**
+  A UA gate, **not** a robots block — `r.jina.ai` is not needed.
+Neither is in the runbook. Both belong there alongside the eSCRIBE and york.ca `?search=` items.

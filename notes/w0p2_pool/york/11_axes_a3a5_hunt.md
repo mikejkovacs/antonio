@@ -1,5 +1,5 @@
 # FINDER 11 — HUNT RECORD (axes A3 / A4 / A5)
-STATUS: IN PROGRESS (2026-08-19). Written early, re-saved as I go.
+STATUS: COMPLETE (2026-08-19).
 
 ## 0. HEADLINE — how the axes landed
 
@@ -190,3 +190,69 @@ York body (Toronto **M1V**).
 - **Did not use Wayback CDX at all** — no claim of mine needed it. **I therefore cannot say whether the
   Internet Archive outage reported earlier today has cleared.**
 
+## 6. SUB-AGENTS — DECLARED
+
+**Attempted: 2. Spawned: 2. Neither was refused. Both were `opus`, both ONE level deep, and both were
+instructed in writing that they may not spawn any sub-agents of their own. Neither did.**
+
+| | Sub-agent A | Sub-agent B |
+|---|---|---|
+| Axis | **A4** — adapted sport / therapeutic recreation charities | **A5** — hospice / palliative / bereavement, under-65 relevance |
+| Output file | `notes/w0p2_pool/york/11_sub_a_adaptedsport.md` (366 lines) | `notes/w0p2_pool/york/11_sub_b_hospice.md` (626 lines) |
+| Tool calls reported | **~32** (3 WebSearch, 4 WebFetch, ~23 Bash, 2 writes) | not stated in its file (killed mid-write) |
+| WebSearch used | **3 of its 30 cap — cap NOT hit** | **1 of its 30 cap at last log — cap NOT hit** |
+| Completeness | **COMPLETE** — §1, §2 and §3 all finished, including a tool-call count and a declared not-reached list | ⚠ **PARTIAL** — 9 candidate blocks complete and fully sourced, but **§2 (out-of-scope) and §3 (hunt record) are both marked "in progress"** |
+
+**I read both files back off disk myself** (per the brief's rule not to assume sub-agent output arrives)
+and folded them into `11_axes_a3a5_extract.md` as records 13–27 (A4) and 28–36 (A5).
+
+**Mid-flight direction I sent (both delivered and both acted on):**
+- **To A:** the `211central.ca` `dataportal` endpoint recipe and the `centralhealthline.ca` three-level
+  walk; the measured **TAX1221 = 0** result **with an explicit warning not to read it as an absence**;
+  and the Variety Village record id with the M-postal caution. A used the endpoint, re-fetched the
+  Variety Village record itself rather than accepting my summary, read the Service Area field directly,
+  and **found Beyond Abilities Centre through that endpoint** on an exact-phrase search for
+  *"horseback riding"* — a body that surfaced under no other term it tried.
+- **To B:** **Hospice Vaughan and Margaret Bahen Hospice — two York hospices that are NOT among the
+  critic's four** — which I turned up from the York Simcoe Transfer Service record's About text
+  (A3-6), plus the same two endpoint recipes and the exact-phrase record counts I had measured.
+  B worked both to the bar (extract records 29 and 34), and Margaret Bahen resolved the Doane House
+  relationship: **both are Better Living Health and Community Services bodies**, not independents.
+
+**⚠ What the partial B file means for convergence:** its **candidate evidence is usable** — nine blocks,
+each with quoted eligibility prose, dated currency and probed URLs. Its **absence picture is not
+closed**: the seniors-only null on A5 is NOT established the way A4's is (A4's is explicit and closed —
+see extract #27). **A5 should not be recorded as converged.**
+
+## 7. HOW THE THREE AXES LANDED
+
+| Axis | Verdict | New entities | Notes |
+|---|---|---|---|
+| **A3** volunteer / community-support transportation | **CLOSED BY ENUMERATION** | **3 shippable** (Routes CC, ADAPT of Ontario, CHATS iRIDEplus) + 3 recorded-and-excluded private operators + 3 out-of-scope with quotes | The critic's F1 gap is closed; its third named target (Carefirst) is settled in the negative with the excluding quote |
+| **A4** adapted sport / therapeutic recreation charities | **From ZERO to 9 candidates + 2 verified absences** | 8 shippable-or-near (Horses at Heart, SOO York South / York North / Aurora, Islanders Sledge, Beyond Abilities Centre, RH Budokan, Variety Village) + 1 lead (Newmarket Nighthawks) | The critic's named target (Horses at Heart) confirmed and NOT a CARD duplicate |
+| **A5** hospice / palliative / bereavement | **All four assigned bodies read — plus THREE the critic did not name** | 8 shippable (Hospice Georgina, Hospice Vaughan, Doane House, Hill House, Evergreen, **Hope House**, Margaret Bahen, BFOYR) | ⚠ candidates complete, absence picture NOT closed |
+
+**The axis brief's central prediction was borne out.** It said: *"Bereavement and caregiver-support
+programs are often age-open and open to non-clients, which is where the shippable rows usually are.
+Read the eligibility, not the label."* Every one of the eight A5 bodies is **free**; seven of eight are
+**age-open**; and the single best find — Hope House — ships on its **caregiver-support and children's
+grief** programs, which name **disability** in their own eligibility prose and are **explicitly open to
+people whose family member is not a hospice client**. Only Hill House is adults-only, and that fact
+appears **nowhere on its own website** — only in the funder's registry.
+
+## 8. TOOL-CALL COUNT AND WEBSEARCH BUDGET
+
+**My own tool calls: ~40** (≈6 Read, ~22 Bash — most batching several curl fetches and a parse each —
+2 Agent spawns, 2 SendMessage, 2 ToolSearch, 2 image Reads, ~6 Write/Edit). Roughly 75 minutes across a
+limit interruption.
+
+**⭐ WebSearch: I personally used ZERO.** Axis A3 was closed entirely on registry taxonomy walks and
+direct URL probing. Across the whole agent tree the total was **4** (3 by sub-agent A, ≥1 by sub-agent B).
+
+**I did NOT run out of WebSearch budget** — the mandatory line, stated in the negative so a truncated
+sweep stays distinguishable from a converged one. The tree used roughly **4 of ~200**.
+
+**What DID truncate this run:** a limit interruption mid-write, and sub-agent B being killed before it
+finished §2 and §3. Neither cost any candidate evidence — every file was written incrementally per the
+brief's write-early rule, and B's nine candidate blocks all survived on disk. **The write-early rule
+worked exactly as advertised, for the second sweep running.**

@@ -1,6 +1,6 @@
 # York W0P2 — STRUCTURED EXTRACT of the 11-AXES (A3/A4/A5) file family
 Shape copied from notes/w0p2_pool/01_municipal_extract.md.
-STATUS: IN PROGRESS (2026-08-19).
+STATUS: COMPLETE (2026-08-19) — 36 records across A3, A4 and A5.
 
 Source files: findings/11_axes_a3a5.md · findings/11_axes_a3a5_hunt.md · findings/11_sub_a_adaptedsport.md · findings/11_sub_b_hospice.md
 Judged ALREADY_CARRIED against 00_inventory_york.md. No cross-family dedup attempted.
