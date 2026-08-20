@@ -228,6 +228,24 @@ bounds.
 
 ## Parking lot — specific deferred items (smaller; fold into the milestone above when picked up)
 
+- **CHC census pass (owner-approved to roadmap 2026-08-20).** `data/local_resources.csv` carries
+  ZERO Community Health Centres in any area — measured during the W0 Part 2 build verification —
+  while the wave kept surfacing disability-relevant CHCs (CSC Chigamik, Hamilton Urban Core,
+  Unison-class). One PROVINCE-WIDE census pass via `layer1-census`, not one-off rows: per-area
+  authoring is exactly how the Karis-class catchment errors happen. Sources: the Alliance for
+  Healthier Communities member list is the enumeration; FLSA designations overlay it.
+- **Symmetry-audit instrument fix (owner-approved to roadmap 2026-08-20).** Two measured blind
+  spots in `scripts/audit_coverage_symmetry.py`: (a) k=4 means a category carried in 1-3 areas
+  generates no expectation anywhere — epilepsy and home-delivered meals stayed invisible this
+  way; (b) keyword `any_of` matchers fill cells on false positives, so silence reads as coverage
+  (three Hamilton cells measured filled by false positives, two silently empty). Fix: tighten
+  per-cell matchers, add absolute expectations for the standing category-axis checklist
+  (runbook v1.14 Phase B2), and report matcher-hit provenance per cell.
+- **Barrie/Orillia `covered` flags — DEFERRED (owner, 2026-08-20)** to the retrieval-era
+  architecture work: flipping them is a core edit + full gate and implies complete local
+  coverage; the W0P2 tier-1 batch already fixed the row content those families read. Revisit
+  when F1/retrieval touches the crosswalk-serving path anyway.
+
 - **R6 office-routing metadata** — encode the MCCSS 5 regional offices (SSAH/ACSD) + OAP 9 service
   areas as program routing metadata so "where *exactly* do I send the form?" is pinpoint, not generic.
   Today covered by `contact_url` + `local_resources`; only SSAH/ACSD is generic. (→ likely folds into
