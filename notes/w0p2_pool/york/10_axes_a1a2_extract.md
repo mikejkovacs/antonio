@@ -243,9 +243,90 @@ SOURCE_SECTION: 10_axes_a1a2.md — hunt record
 
 ---
 
-## RECORDS FROM SUB-AGENTS
-Sub-agent A (YCDSB · CS Viamonde · CSC MonAvenir) → `10_sub_a_boards.md`.
-Sub-agent B (CP · spina bifida · muscular dystrophy · MS · ALS · Tourette · FASD · rare disease) →
-`10_sub_b_conditions.md`.
-**Both files are to be read as part of this extract.** They were spawned in the background and their
-records are NOT restated here — see the hunt record for what each was asked for and what returned.
+## RECORDS FROM SUB-AGENTS — both returned; both files read back off disk
+
+**Both files are part of this finder's output and must be read alongside this extract.** Their
+records are deliberately NOT restated here. What follows is the disposition-relevant summary plus the
+dedup and correction checks I ran against them.
+
+### Sub-agent A → `10_sub_a_boards.md` (646 lines; 37 tool calls; 1 WebSearch; 0 sub-agents)
+Closed the other three boards. Its status ledger:
+- **YCDSB** — SEAC roster GOT (9 member orgs live + a full contact block for 8 in the SEAC flyer PDF);
+  2026-2027 Special Education Plan GOT (120 pp, mined); transition material GOT and called *"the
+  richest artefact on the sweep"*; **8 preschool/entry agencies + 7 CTEP partners + 5 mental-health
+  partners named.**
+- **CSC MonAvenir** — CCÉS roster GOT (6 named members); Rapport ES 2025-2026 GOT (125 pp, June 2026).
+- **CS Viamonde** — Plan annuel 2026-2027 GOT (104 pp); **CCÉS roster NOT PUBLISHED, verified absent by
+  four methods**; names no agencies for preschool deaf/blind/speech.
+- **It independently reproduced E0c's measured asymmetry:** the Catholic boards name local agencies
+  with addresses, the public boards do not. That is now confirmed on BOTH sides — my A1-6 (YRDSB's
+  Transition Strategy names zero agencies, full 28-page extraction) and its Viamonde finding.
+- **Its highest-value single record is FIND 3 — CTN School-Based Rehabilitation Services, York office,
+  50 McIntosh Drive Suite 212, Markham L3R 9T3, 647-351-9900 / 877-972-7277** — an address the ENGLISH
+  Catholic board's plan does not print and the FRENCH Catholic board's annex does. Antonio carries
+  `loc_ctn_simcoe_york`; this is a DEPTH addition (a second, distinct York intake site), not a new row.
+- **Its FIND 4 — the seven YCDSB CTEP / Section 23 partners: Aptus · Rose of Sharon · York Hills ·
+  Lumenus · Kinark · Southlake Regional Health Centre · Atlas Day Program at Markham Hospital** —
+  **partially answers my own A1-3 open item.** My record 3 says YRDSB names none of its six CTEP
+  partners; YCDSB names all seven of its own. Southlake's quoted catchment — *"A day hospital program
+  serving youth from 13 to 18 years of age who live in York Region"* — is, in sub-agent A's words, the
+  strongest catchment statement on the sweep. **These remain LEADS at entity level** (tests 1/3/4/6
+  met; tests 2 and 5 not verified per agency).
+
+**⚠ DEDUP CORRECTION I am applying to sub-agent A's output (Standing Rule 1 / structural criticism S6
+— any sentence asserting what Antonio carries must quote the row or be struck):**
+- Its §0 summary lists **Community Living York South** among the member orgs that "look uncarried",
+  and its §7 table marks it **FIND**. **REFUTED from the carried data:** `data/local_resources.csv`
+  row **`loc_community_living_york_south`** exists in `00_inventory_york.md` under "Local
+  ORGANISATIONS / resources already carried". **It IS carried. Do not open a new row for it.** Its
+  quoted transition prose (*"This association works in conjunction with the school, student and their
+  families to plan for the transition from school to community"*) is still valuable — as DEPTH on the
+  existing row.
+- Its roster also names **Down Syndrome Association of York Region**, **Early Intervention Services
+  York Region**, **Easter Seals Ontario** and **Learning Disabilities Association of York-Simcoe** —
+  all four already dispositioned above as records 8, 14, "provincial (carried as programs)" and 9
+  respectively. **No duplicate rows.**
+- **York Hills Centre for Children, Youth and Families** on YCDSB's roster = finder 06 candidate 10,
+  and per the critic's C-CRIT-9 it is the renamed **Blue Hills Child and Family Centre** — carry the
+  alias. YCDSB's roster is a second independent currency source for it.
+
+**⭐ Sub-agent A's roster hands me a SECOND instance of my own C-10-2:** YCDSB's live SEAC page links
+"Learning Disabilities Association of York-Simcoe" to **`http://ldayr.org/`** — the squatted domain.
+So **two** York school boards route families to a Turkish casino page. That escalates C-10-2 from a
+data-hygiene note to a pattern.
+
+### Sub-agent B → `10_sub_b_conditions.md` (337 lines; 20 candidate blocks C1–C20)
+Swept the condition extension via `centralhealthline.ca`'s **enumerable condition taxonomy** (not
+keyword search — it extracted all 90+ leaf condition IDs from `listCategories.aspx?id=10026` and
+walked 17 relevant leaves), which is the method the finder brief prescribes and the anti-cap answer.
+- **Its structural finding matters for disposition:** for these conditions the taxonomy returns
+  *almost entirely provincial/national bodies with an Ontario- or Canada-wide `Area Served`*, not
+  York-incorporated chapters. It flagged base location and the M-vs-L postal code on every record.
+- **York-LOCAL finds it marked ★:** Brain Injury Association of York Region (C8) · York-Simcoe Brain
+  Injury Services, Mackenzie Health × March of Dimes (C9) · March of Dimes Richmond Hill Brain Injury
+  Outreach and Case Management (C10) · **Huntington Society of Canada Resource Centre, Toronto and
+  York Region (C11)** · March of Dimes Richmond Hill Aphasia and Communication Disabilities Program,
+  four York sites (C12) · **Alzheimer Society of York Region Young-Onset Caregiver Support Group
+  (C13)** — the conditional under-65 stream, which is how a seniors-branded body becomes in-scope ·
+  **Mackenzie Health Centre for Behaviour Health Sciences FASD Assessment and Diagnostic Collaborative
+  (C17)** — which it notes is **invisible to centralhealthline**, i.e. found off-index · Krasman Centre
+  Family Support Program (C19, record updated 2026-02-13).
+- **Verified absences it established with a named registry method:** the **PCMH York/Aurora chapter no
+  longer exists** — `pcmh.ca` failed over HTTPS, so it followed the redirect chain to CMHO's live
+  "Caregiver Connection" directory and enumerated all 16 surviving chapters; York/Aurora/Newmarket/
+  Markham/Vaughan/Richmond Hill appear on none. And **Tourette Canada has no York chapter**
+  (`tourette.ca/chapters/` → 404), so the York-reachable offering is its national virtual groups
+  (C20), including the parent-facing "Moms of Children with Tourette Syndrome", Mondays 8pm EST.
+- **Provincial-only, in-scope-by-catchment but NOT York rows:** OFCP (C1) · Hydrocephalus Canada (C2,
+  ex-Spina Bifida & Hydrocephalus Association of Ontario — carry the alias) · Muscular Dystrophy
+  Canada Ontario (C3) · ALS Canada (C4) · MS Canada (C5) · Tourette Canada (C6) · SCAGO (C14).
+  **FASD ONE (C7) and Hemophilia Ontario Toronto-and-Central (C15) it marked LEAD**; Southlake's
+  Schizophrenia Clinic (C16) it marked LEAD `NO-ELIGIBILITY-PROSE`.
+- **⚠ Its file is TRUNCATED — it ends at C20 with no §2 verified-absence roll-up, no search-budget
+  line and no tool-call count.** Its per-record absences and methods ARE inline and usable; the
+  missing summary is a reporting gap, not a work gap. **Treat its coverage as unconfirmed-complete:
+  do not read it as a converged sweep of the extension list.**
+- **Dedup note:** C10/C12 both sit at March of Dimes' Richmond Hill office (13311 Yonge St), which is
+  also on YRDSB's community directory (my record 6). Antonio carries March of Dimes provincially —
+  these are LOCAL DELIVERY ARMS and are the candidates, per the finder brief. C19 (Krasman) overlaps
+  the critic's C-CRIT-8 and finder 08's Application Support Worker item — **one Krasman row, not two.**

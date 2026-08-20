@@ -54,6 +54,14 @@ online-casino page** ("Abebet Casino" welcome-bonus copy). It is not the associa
 form. The live organisation is **`https://ldays.org/`** — Learning Disabilities Association of
 York-Simcoe — HTTP 200, 100,159 bytes, with events dated August 2026.
 
+**⭐ ESCALATION — it is TWO boards, not one.** Sub-agent A's transcription of YCDSB's live SEAC page
+(`https://www.ycdsb.ca/programs-services/special-education/special-education-advisory-committee-seac/`,
+LOADED-OK, 256,199 bytes) shows the York **Catholic** board hyperlinks its SEAC member "Learning
+Disabilities Association of York-Simcoe" to **`http://ldayr.org/`** — the same squatted domain. So
+both York English-language school boards currently route families to it. This is no longer a stale
+link on one page; it is a pattern, and it is the strongest single argument for shipping an LDAYS row
+with the correct URL and the LDAYR alias.
+
 **The consequence for the sweep, not just for us:** YRDSB's own family-facing directory
 (`https://www2.yrdsb.ca/community/community-supports`, LOADED-OK) publishes *"The Learning
 Disabilities Association of York Region … 9040 Leslie Street, Suite 208, Richmond Hill, ON L4B 3M4 ·

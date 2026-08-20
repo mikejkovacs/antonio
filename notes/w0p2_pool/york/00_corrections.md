@@ -358,6 +358,54 @@ expense **only for private out-of-pocket payments, not for services paid with OA
 with proof-of-payment invoices. That is a federal-tier fact affecting every OAP family in the province,
 not a York row. → flag to the owner for the federal/core tier, not this batch.
 
+---
+
+## From the axis sweeps (10 · 11 · 12) — the critic's zero-coverage axes
+
+### ⭐ APPLY (NEW ROWS, not a widening) — the two French school-board rows are scoped to Hamilton and their own notes say they are region-wide (finder 10, C-10-1)
+
+`loc_csviamonde_specialed` and `loc_cscmonavenir_specialed` both carry `serves_municipalities: Hamilton`
+while their own fields say otherwise — `service_system_region` reads *"Region-wide (Ontario peninsula /
+Greater Golden Horseshoe)"* and *"Region-wide (Niagara to Peterborough)"*, and both `notes` say Hamilton
+is *within* the territory rather than being it. **York sits inside both descriptions on the rows' own
+words**, so a geography-matched retrieval for a York francophone family misses them.
+
+**This is C-CRIT-1's failure mode one level down**, and worth stating that way: the critic showed a
+*place-name scan* cannot answer *"does any designated agency serve York?"*; these rows answer *"is this
+Hamilton's board?"*, not *"whose board is this?"* Same shape, different artefact.
+
+**Verdict: APPLY — but as NEW YORK ROWS, not by widening the Hamilton ones**, for two reasons the finder
+was right to insist on: widening `serves_municipalities` is a **reclassifying edit and a full gate under
+§4A** (the precedent is `loc_centre_diverse_learners`, which carries exactly that note), and new rows keep
+each board's address, phone and satellite-office facts locally true. ⚠ **Flagged, not settled** — the
+finder did not load either board's York pages; read `10_sub_a_boards.md` before acting.
+
+### ⛔ SAFETY — never store `ldayr.org`; the domain is squatted and YRDSB still publishes it (finder 10, C-10-2)
+
+`https://ldayr.org/` returns **HTTP 200 and 11,338 bytes of a Turkish online-casino page**. The live
+organisation is **`https://ldays.org/`** — Learning Disabilities Association of York-Simcoe — 100,159
+bytes, events dated August 2026.
+
+**The live failure moment is not ours, it is the school board's:** YRDSB's own family-facing directory
+publishes *"The Learning Disabilities Association of York Region … 9040 Leslie Street, Suite 208,
+Richmond Hill … **info@ldayr.org**"*. **A caregiver following their school board's own index reaches a
+squatted casino domain.** If we ship an LDAYS row it must carry `ldays.org` **plus the LDAYR alias**, so
+old referral lists resolve — the treatment C-CRIT-9 prescribed for Blue Hills → York Hills.
+
+⚠ **A 200 is not liveness.** This is the third distinct currency trap the sweep has produced, after the
+provider-registry trap (Y080/Kinark) and the relaunch-404 trap. **HTTP 200 tells you a server answered,
+not that the organisation did.** Our nearest carried row already records the identical hazard for Halton
+(*"Do NOT cite ldahalton.ca — it 403s and is frozen at 2016 content"*), which suggests LDA chapter domains
+are a systematic weak point worth checking wherever we carry one.
+
+### ✅ APPLY — YRT fare figures, now with the numbers (finder 11 A-1, corroborating critic C-CRIT-7)
+
+Independently confirmed by two agents: **adult PRESTO $4.12 → $4.24, cash/credit/debit $4.50 → $4.65, a
+3% increase effective 2026-07-01**, approved in the Region's 2026 budget. `prog_york_mobility_on_request`
+still phrases this as upcoming (*"YRT fares increase July 1, 2026"*) seven weeks after it happened.
+⚠ Also repoint any stored fare URL: `yrt.ca/en/fares/fare-prices.aspx` **404s** — the tree moved to
+`/en/fares-and-passes/`.
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,
