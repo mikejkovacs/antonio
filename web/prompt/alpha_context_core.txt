@@ -7728,20 +7728,20 @@ MULTI-PROGRAM INTERACTION RULES (PROVINCE-WIDE)
   confidence: high
   notes: Added in schema v0.11. Under-25 Care Receivers on OHIP+ would also not need Trillium typically; OHIP+ is the under-25 universal coverage and is itself excluded by private plans.
 
---- int_healthy_smiles_excludes_cdcp_under_18 (Healthy Smiles Ontario excludes CDCP for under-18)
+--- int_healthy_smiles_excludes_cdcp_under_18 (Healthy Smiles Ontario and CDCP coordinate for under-18 (not mutually exclusive))
   interaction_id: int_healthy_smiles_excludes_cdcp_under_18
-  name: Healthy Smiles Ontario excludes CDCP for under-18
-  description: CDCP eligibility requires no other dental coverage. Enrolment in Healthy Smiles Ontario counts as other dental coverage. Therefore for under-18 Care Receivers in low-income Ontario families, Healthy Smiles is the dental-coverage route, not CDCP.
+  name: Healthy Smiles Ontario and CDCP coordinate for under-18 (not mutually exclusive)
+  description: CORRECTED 2026-08-20: the previous version said CDCP was unavailable while Healthy Smiles was active — WRONG in the harmful direction. CDCP's no-other-coverage test is about PRIVATE/employer dental coverage; access to a provincial government social program (Healthy Smiles Ontario) does NOT make a child ineligible, and benefits are COORDINATED — CDCP pays as coordinated with the provincial program. A low-income family can hold both: apply for CDCP even while enrolled in Healthy Smiles.
   programs_involved: prog_healthy_smiles|prog_cdcp
-  kind: exemption
-  trigger: Under-18 Care Receiver enrolled in Healthy Smiles Ontario
-  consequence: CDCP not available while Healthy Smiles is active. CDCP becomes available at 18 once Healthy Smiles ages out (if other CDCP criteria met).
+  kind: eligibility_rule
+  trigger: Under-18 Care Receiver enrolled in Healthy Smiles Ontario, family within CDCP income tiers
+  consequence: Both can be held; benefits coordinate (Healthy Smiles/provincial pays per its schedule, CDCP coordinates rather than being blocked). At 18, Healthy Smiles ages out and CDCP continues on its own criteria.
   applies_when_age_min: 0
   applies_when_age_max: 17
-  source_url: https://www.canada.ca/en/services/benefits/dental/dental-care-plan/coverage.html
-  last_verified_date: 2026-05-27
+  source_url: https://www.simcoemuskokahealth.org/ (SMDHU dental pages, read live 2026-08-19/20) | https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html
+  last_verified_date: 2026-08-20
   confidence: high
-  notes: Added in schema v0.11. At the 18th-birthday transition, families should check whether to switch from Healthy Smiles to CDCP — Healthy Smiles aged out and CDCP available if no other coverage and income within tiers.
+  notes: Corrected from the W0P2 Simcoe verification: SMDHU's live pages state the CDCP relationship three ways — children: 'benefits can be coordinated'; adults at SMDHU clinics: 'SMDHU does not provide services under this plan' (a clinic-scope statement, not an eligibility exclusion); seniors: both allowed, 'coordination of benefits is not supported' at the clinic. The under-18 EXCLUSION we previously carried appears on no live source. Both sides recorded: old claim = 'CDCP not available while Healthy Smiles is active'; live rule = coordination. The 18th-birthday check-CDCP prompt from the old note remains good advice and is kept.
 
 --- int_hvmp_hatc_compatibility (HVMP and HATC can compound on same renovation expense)
   interaction_id: int_hvmp_hatc_compatibility
