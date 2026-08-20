@@ -948,3 +948,240 @@ answering *"call 2-1-1"* — **the shallower of the two doors** for a disability
 **So the catchment edit ships together with the SNIP / InfoPeel / CIPP rows** (register P124, P170,
 P125, P201 — entity resolution governed by the cluster-D verification, since those four may be one
 organisation wearing four names). **The cell is not discharged by the catchment edit alone.**
+
+---
+
+# PART 6 — Correction specs from the REGRADE, both sides quoted
+
+## ⚑ FIRST: the REGRADE's own headline arithmetic is wrong, and it is wrong by half
+
+I counted its tables programmatically before specifying anything from them.
+
+> **The REGRADE's headline, verbatim:** *"of **24 discrete claims** checked, **11 APPLY**, **9 are
+> ALREADY-CARRIED**, and **4 are REFUTED-BY-ROW** — a **54% no-edit rate**."*
+>
+> **Counted on disk, 2026-08-20:** its tables hold **46 claim rows**, of which **19 are APPLIES**,
+> **20 ALREADY-CARRIED**, **5 REFUTED-BY-ROW**, **2 PARTLY-ALREADY-CARRIED**, and **1
+> ALREADY-CARRIED-in-substance-but-APPLIES-as-evidence**.
+
+**Every count is understated by roughly half — and the RATE is almost exactly right.**
+11/24 = 45.8% edit; 19/46 = 41.3%. No-edit: (9+4)/24 = **54.2%**; (20+5)/46 = **54.3%**. The base was
+halved consistently, which is precisely why nobody caught it: the headline percentage that everyone
+quoted was computed correctly on a sample and then reported as a census.
+
+**Consequences for the build, and they run the opposite way to the usual:**
+- **There are 22 actionable edits, not 11** — 19 APPLIES + 2 PARTLY + 1 APPLIES-as-evidence.
+  Anyone scheduling this work off "11" would under-resource it by half.
+- **There are 5 refutations, not 4.** The fifth is **3.1** (`prog_peel_housing_stability` route),
+  which the file's own prose discusses at length but its headline omits.
+
+**This is the third count error found in Peel's inputs today** — after the late file's "11 records
+not in the register" (five of them are) and Oliver House's "52 total / 47 + 7" (which sums to 54).
+**The pattern is consistent and worth naming: Peel's evidence layer is sound and its summarising
+layer miscounts.** That is exactly the diagnosis the REGRADE itself reached about the dossier —
+*"The finders were mostly careful; the summarising was not"* — and then reproduced in its own
+headline. **A count in a summary is a claim, and it needs the same row-diff as any other claim.**
+
+---
+
+## The 22 correction specs
+
+Each is written as **OUR SIDE → THE SOURCE**, with the target field named.
+
+### `prog_peel_property_tax_rebate_pwd` — 2 edits
+
+**1.3 — Brampton REPLACES rather than delivers. `SHAPE-CHANGE`, not a note edit.**
+> **Our row:** `administering_body: "Region of Peel (administered via the three lower-tier tax
+> departments)"`
+>
+> **The source:** Brampton's programme *replaces* the City's and the Region's previous programmes.
+
+**This changes the row's shape, not its notes.** If Brampton's replaces rather than delivers, Peel
+has **three municipal programmes with different amounts, not one regional programme with three
+counters.** → split into three rows, or re-shape as a parent with three municipal children.
+⚠ **What must NOT change:** REGRADE 1.1 refuted the "names a body that does not take the
+application" claim. The row's notes **already** read *"Administered via Brampton 905-874-2200 /
+Mississauga 905-615-4311 / Caledon 905-584-2272"* — **it already routes a family to their own
+municipality, with the number.** Do not "fix" a defect the row does not have.
+
+**1.4 — Two published amounts and one gap. `typical_annual_value_notes` + `low`/`high`.**
+> **Our row:** *"The amount is set by Council each year (**no fixed published figure**). Applies
+> against the municipal + Regional + selected school-board portions for the current tax year."*
+>
+> **The source:** Caledon **$1,050** · Brampton **$590** (2026) · Mississauga **$571 (2025)**,
+> indexed from $400 in 2018 (the last recovered from the critic).
+
+"No fixed published figure" becomes **three published figures**. The Council-set caveat survives as
+the reason the figures move annually, not as a reason to publish none.
+
+### `prog_peel_disability_additional_benefits` — 5 edits, one of them the file's highest priority
+
+**4.8 — ⚑ THE DEAD SCREENING-TOOL INSTRUCTION. Highest-priority edit in the whole REGRADE.**
+> **Peel's `/services/disability-additional-benefits`:** still instructs ODSP recipients to complete
+> the **housing support screening tool** for moving expenses and first/last month's rent.
+>
+> **Peel's `/housing-social-support/help-housing`:** the tool *"**is no longer available.**"*
+
+**This is not a missing detail. It is a live instruction, inside a row we serve, sending ODSP
+recipients to a tool the Region has withdrawn.** Note the routing: REGRADE 3.2 found it on the
+*housing* row and correctly reassigned the fix here. → `notes` + `plain_language_summary`: name the
+dead route and give the working one.
+
+**4.4 — The application form's four-item menu.** → `notes`. Our row carries a *verified covered
+items* list (grab bars, tub seats, commodes, transfer bench, handheld shower, bed rails, hearing
+aids, patient lifts/slings, protective helmets); the **form's own four-item menu** is the structure a
+family actually fills in and is a different artefact from our list.
+
+**4.5 — Vision restriction for "ODSP dependent adults".** → `diagnosis_gate_notes`. Our row says
+*"Gate is ODSP receipt (Peel residents currently on ODSP), not a specific diagnosis"* — true, but
+silent on a **sub-population restriction on the vision item**. Add it; a restriction inside an item
+is invisible at the row's gate level.
+
+**4.7 — OW dental/denture/emergency eye care runs through Accerta, NOT this programme.** →
+`notes` + a routing line. This is a **wrong-door correction**: a family on OW asking about dental is
+in the wrong programme entirely.
+
+**4.6 — `PARTLY` — the explicit no-reimbursement wording.**
+> **Our row:** `retroactive_window: "Pre-approval expected; last-resort after other coverage
+> exhausted."`
+>
+> **The source:** an explicit **no-reimbursement** rule.
+
+"Pre-approval expected" already says it softly; **"you will not be reimbursed if you buy it first"**
+says it in the register a family needs. Sharpen the wording; do not add a field.
+⚠ REGRADE 4.9 is **already carried as a negative** — the row holds `"No dollar limits disclosed"`.
+The Toronto comparison is context, not a correction.
+
+### `prog_peel_housing_stability` — 1 edit, and one refutation to respect
+
+**3.1 is REFUTED on the load-bearing half.** Our `overview_url` and `eligibility_url` are **already**
+`/housing-social-support/financial-social-support/keep-housing-avoid-eviction` and our `apply_url` is
+already `/housing-social-support/help-housing`. **We already point at the live pages.** The rename to
+"Keep housing and avoid eviction" is a **searchability choice**, not a correction. 3.3 (no published
+dollar cap, need-determined) is already exact. **3.2's real fix belongs to §4.8 above, not here.**
+
+### `prog_peel_housing_subsidy` — 2 edits
+
+**5.2 — One row over FIVE subsidy types, including portable subsidies. `SHAPE-CHANGE`.**
+> **Our row:** *"Rent geared to income (typically ~30% of household income) instead of market rent;
+> value varies by income and unit."* — unit-linked RGI only.
+>
+> **The source:** **five** subsidy types, including **portable subsidies that move with the person.**
+
+**A portable subsidy is a materially different product from unit-linked RGI** — it changes what
+"waiting" means, what a move costs, and whether an accessible unit has to be found before help
+starts. We describe only the latter. → new rows or an explicit five-type enumeration.
+
+**5.3 — 2026 income limits now published.** → `typical_annual_value_notes`; our row has none.
+⚠ **5.1 REFUTED.** `diagnosis_gate_notes` **already** ends *"Modified/accessible units exist for
+applicants who need them"* and `notes` already say *"Accessible/modified-unit stream relevant to DD
+applicants."* The finder read one silent page and wrote a negative against a row that already carries
+the positive. **A page-level absence is not a data-level gap** — the single lesson the REGRADE named
+for W1/W2, and the one this whole document keeps re-proving.
+
+### `prog_peel_affordable_transit` — 4 edits
+
+**6.2 — Single fares from 2026-04-01.**
+> **Our row:** *"50% discount on conventional transit fares for 12 months, renewable… applied to
+> PRESTO."*
+>
+> **The source:** extended to **single fares** on **2026-04-01**; previously monthly-pass only.
+
+→ `typical_annual_value_notes`. **A future-dated fact that is now past-dated: it is true in both
+windows and needs no hedge**, but the effective date must be carried so the next refresh can tell
+what changed when.
+
+**6.5 — GO Transit affordability pilot auto-enrolment** for adult monthly-pass holders. → `notes`.
+A second benefit a family gets without applying, and nobody tells them.
+
+**6.6 — 20-business-day decision SLA.** → `funding_period_rules`. Our row is silent on how long a
+decision takes, which is the first question anyone asks.
+
+**6.3 — `PARTLY` — the youth 13–19 stream.**
+> **Our row:** `age_min: 20` · *"the income test counts household members aged 20–64."*
+>
+> **The source:** adult floor **20** confirmed; **youth 13–19 on a separate single-fare discount.**
+
+The floor is right; **the row is silent on the stream below it**, so a 15-year-old's family reads
+`age_min: 20` as exclusion. → `notes` + a routing line.
+⚠ 6.1, 6.4 and 6.7 are **ALREADY-CARRIED** — the row already covers all three municipalities and
+names Caledon transit, the OW/ODSP auto-qualification is modelled as
+`int_peel_odsp_ow_affordable_transit`, and PRESTO is in the value notes.
+
+### `prog_mississauga_activeassist` / `prog_brampton_activeassist` — 3 edits
+
+**7.6 — ⚑ Brampton accepts an ODSP drug benefit card as SOLE proof of income. The single most
+useful line in the REGRADE.**
+> **Our row:** *"Must show proof of Brampton residency, **income**, and legal responsibility for any
+> dependants listed."*
+>
+> **The source:** an **ODSP drug benefit card is accepted as sole proof of income.**
+
+**This is the disability route into an otherwise purely income-tested programme, and it removes the
+Notice-of-Assessment barrier** — the exact barrier that stops families who have not filed, or whose
+income changed mid-year. → `diagnosis_gate_notes` + `plain_language_summary`.
+
+**7.5 — Mississauga's thresholds are labelled "Effective May 1, 2026".**
+> **Our row:** *"~$26,440 single, ~$49,991 family of four, **2026 figures from site**"* with
+> `last_verified_date: 2026-06-03` and a note *"re-verify annually"*.
+>
+> **The source:** the thresholds carry an explicit **"Effective May 1, 2026"** label.
+
+→ makes the annual re-verify trigger **precise** rather than calendar-guessed.
+
+**7.7 — Brampton's live notice: application backlog / longer wait times.** → `notes` +
+`plain_language_summary`. Currency, and a real expectation-setter.
+⚠ **7.1–7.4 all came back CLEAN** — both rows already carry $275, the 1-year/2-year renewal split,
+the family-of-four $1,100 example and the LICO figure, several verbatim. **The finders flagged these
+to check, not as errors, and the check confirmed them. That is a correct and valuable outcome and
+must not be scored as a miss.**
+
+### `prog_caledon_support_inclusion` — 4 edits, and a refutation of the framing
+
+**8.9 — ⚑ Participant Profile deadlines. The most actionable single fact in the Peel material.**
+> **Our row:** `funding_period_rules: "Per-program/per-session; **request support ≥2 weeks ahead**;
+> subject to staff availability."`
+>
+> **The source:** courses **2 weeks** · seasonal camps **1 week** · **summer camps by the start of
+> June** — and **late or incomplete = entry denied.**
+
+Our row carries **one** deadline where the Town publishes **three different ones**, and it does not
+carry the consequence. **"By the start of June" for summer camp is a deadline a family will miss in
+April without knowing it exists**, and the penalty is exclusion, not delay. → `funding_period_rules`
++ `plain_language_summary`.
+
+**8.6 — Adapted vs integrated are two distinct products with different routes.** →
+`plain_language_summary` + `notes`. Our row describes inclusion support as one thing.
+
+**8.7 — Ongoing support is rationed to ONE COURSE PER SEASON.** → `funding_period_rules`. A hard
+rationing rule our row does not carry at all.
+
+**8.8 — NO internal support at all for drop-in / single-day programmes.** → `diagnosis_gate_notes`.
+Our row says *"PSW admission to drop-ins is free"* — true — but is silent that **the Town provides no
+staff support for drop-ins**, so a family without a PSW has no drop-in option. **The positive we
+carry hides an adjacent negative we do not.**
+
+⚠ **8.1 REFUTED as stated.** This row is one of the better-authored in `data/`: five of nine claims
+were already carried, several verbatim — the no-medical/therapeutic/1:1 clause, the free external
+support worker and the 16+ rule, the two-week notice, and the no-fee-subsidy routing with its three
+named partners. **Calling it a "large depth gap" was wrong.** Four of nine apply and 8.9 is genuinely
+important, so the *work* was worthwhile — the *framing* overstated it.
+
+## `prog_peel_renovates` — evidence, not correction
+
+⚠ **2.1 REFUTED.** The row **already** carries `confidence: low`, a plain-language *"Confirm current
+details by phone, as the Region's web page for this program is currently offline"*, notes reading
+*"DATA GAP — live Region paths … 404 … DO NOT serve as verified. Phone-verify 905-793-9200 before
+ship"*, and **no `apply_url` and no `overview_url` at all**. **Whoever authored this row did the
+right thing and said so.** 2.2's four evidentiary legs convert a cautious row into a **documented**
+one and give the phone call a precise question — **but they do not change what a family is told
+today.** Ship as evidence, not as an edit.
+
+## What is NOT re-graded, and is flagged rather than claimed clean
+
+**The `local_resources.csv` side was never row-diffed.** Peel carries only **7 of its 10 named
+organisations** under Peel-matching ids (CWSDS, DSOCWR and ErinoakKids resolve under region-level
+ids), and the resource-side corrections — office addresses, the CWSDS age-5 respite gate, the OH
+atHome two-region split — are **additive rather than contradictory**. **Flagged as not done rather
+than claimed as clean**, and it now also carries the BCCL service-point additions from Part 1 B1 and
+the Karis catchment confirmation from Part 1 B2.
