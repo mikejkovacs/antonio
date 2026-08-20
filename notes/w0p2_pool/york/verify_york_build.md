@@ -296,3 +296,150 @@ designated public service agency under the French Language Services Act — O. R
 with NO scoping clause at all.** Every other designated agency serving York is scoped to named
 ministries or a named program. This one is not. **It is also the very body we ship for York's
 `oh_athome_branch` cell**, so the designation and the cell are the same row.
+
+---
+
+# The correction specs — both sides quoted
+
+**Six were commissioned. Five are resolved here; the sixth (the French school-board rows) sits in
+the boards cluster.** Two of the six went a different way than the brief expected, and both are
+called out.
+
+## CS-1. `prog_york_home_repair_program` — **POSITIVE ABSENCE on six legs · EMPTY THE URLs**
+
+**The required edit is NOT a confidence downgrade.** *A wrong URL on a dead program is worse than no
+URL, because it looks like verification.*
+
+**Carried row:** `overview_url`, `eligibility_url` and `apply_url` all resolve to
+`https://www.york.ca/support/housing/` — a hub page which, loaded today (**200, 223 KB**), names
+**16 programs and contains ZERO occurrences of "repair"**. The row meanwhile asserts *"Council-set
+grants up to $5,000 for accessibility modifications or critical home repairs"* with a home-value cap
+and an income threshold that **no live URL supports**.
+
+**Six negative legs, each with its method named; four re-verified today:**
+1. the Region's own **sitemap** (3,292 URLs) does not contain it;
+2. the **582-document `/resource/` policy library** does not contain it;
+3. **Council's Subject Index under "H"**, Nov 2022 – Jun 2026, does not contain it; an exact-phrase
+   eSCRIBE search finds it in **one** document, the Committee of the Whole package of **2023-04-13**,
+   and nothing after;
+4. york.ca's Solr search (`?search=` — **not** the decoy `?keys=`) returns **5 results, all
+   council/committee records dated April 2016 and November 2014, and zero live pages**;
+5. `centralhealthline.ca` "Home Maintenance and Repair — York Region" lists Mr. Fix Senior, the
+   nine-municipality Snow Removal Assistance Network, CANES, CHATS, Snow Angels and Tarion — **and
+   no York Region home-repair grant**;
+6. the **Housing Solutions 2022 Progress Report and 2023 Action Plan** contains **zero occurrences
+   of "home repair"** — a live homeowner grant is absent from its own programme's annual accounting.
+**Two new legs added today:** **york.ca's entire global navigation contains zero occurrences of
+"repair"**, and the healthline "See Also" cross-link space is likewise empty.
+
+**⭐ A SEPARATE DEFECT THAT IS TRUE EITHER WAY: the row's "$5,000" has been wrong since NOVEMBER
+2014.** `york.ca/media/62766/download` — *"15 Update on the York Region Home Repair Program"*,
+Council-adopted **April 21, 2016**, fetched and quoted today — records that the November 2014 update
+*"raised the single-grant limit **from $5,000 to $7,500**, and introduced a life-time maximum of
+**$15,000**"*; 2015 activity 54 grants / $282,897 of a $300,000 budget; income limit $77,269;
+home-value limit $424,175, indexed annually. **Even on the most generous reading — that the program
+still runs — our figure is twelve years stale.**
+
+**⚠ HONESTY FLAG on the register's own claim:** the corrections register says that PDF *"ratifies"*
+the row's Ontario Renovates and $50,000-forgivable-loan notes. **It contains neither "Renovates" nor
+"forgivable".** Those notes came from the **2014** report. **Keep the notes; change the citation.**
+
+**No termination date was found by anyone**, and the delegated-authority clause explains why — *"the
+Commissioner… approves all projects and allocations"* — so a quiet wind-down leaves no paper.
+**Absence of records is not cancellation. The PHONE item stands and stays PHONE.**
+
+## CS-2. `prog_york_mobility_on_request` — the fares, and a phrase that was true only in the past
+
+**Carried:** *"$4.12 PRESTO / $4.50 cash adult, as of 2026; **YRT fares increase July 1, 2026**"* —
+a forward-looking sentence, seven weeks after the event.
+**Live from `yrt.ca` today:** **adult PRESTO $4.24, cash/credit/debit $4.65** — a 3% increase, and
+the page's own wording is now past tense: ***"Fares increased on July 1, 2026."***
+**Also repoint the URL:** `yrt.ca/en/fares/fare-prices.aspx` **404s**; the tree moved to
+`/en/fares-and-passes/`. The programme **name is correct** — do not rename; add the legacy alias.
+**Write the replacement so it is true in BOTH windows** — no "will increase".
+
+**⭐ And a finding worth more than the fare itself: YRT's own chart defines "Adult" as 20–64.** V1
+serves care receivers **≤65**, so **a large share of our population pays the youth fare $3.29 or the
+child fare $2.60, not the adult fare.** Quoting the adult fare over-states the cost of a trip for
+much of the population we exist to serve. **Carry the band, not just the number.**
+
+## CS-3. ⚠ `prog_york_housing_stability` — **THE CORRECTION CLAIM IS 80% REFUTED BY THE CARRIED ROW**
+
+**This is the spec that went the other way, and it is the most instructive one in the batch.**
+
+The claim (`00_corrections_03_cmsm.md` §2) was that the row is *"scoped too WIDE"* and needs five
+things: the recipient gate, the two-year lockout, the correct phone number, and **a new row for the
+Homelessness Prevention Program sibling**.
+
+**Four of the five asserted defects are false, and the row is quoted to prove it** (read
+`2026-08-20 09:00:57 EDT`, re-read `09:12:08`):
+> `diagnosis_gate_notes`: *"REQUIRES the applicant be receiving Ontario Works or ODSP in York Region
+> … Must be homeless or at risk of homelessness, a York resident, and **not have received the benefit
+> within the prior two years**. **People NOT on OW/ODSP use the Homelessness Prevention Program
+> instead (income-tested, generic — deliberately not modelled).**"*
+> `renewal_interval_years`: **"2"** · `notes`: *"…Apply via a Housing Stability Worker (**toll-free
+> 1-888-256-1112**…). Once every two years… The non-assistance sibling (Homelessness Prevention
+> Program) is **generic low-income and deliberately NOT modelled per the disability-relevance
+> inclusion rule.**"*
+
+The recipient gate is there. The lockout is there **twice** — in prose and in a structured field.
+The phone number is there. **And HPP is not merely mentioned: it is named, characterised, and its
+exclusion recorded as a deliberate decision under our standing disability-relevance inclusion rule.**
+**"The missing HPP sibling" is not missing — it was deliberately excluded, and the row says so.**
+
+**This is the Hamilton pattern reproducing itself** — a correction written from memory of the
+landscape rather than from a diff of the row. **It is the fifth such instance on this pool and the
+second filed by a modality lead.** The brief this wave inherited passed the claim through as
+established; it is not.
+
+**What IS wrong, and it is real:** **all four URL fields resolve to a 301.**
+`york.ca/support/financial-assistance/rent-and-utility-assistance` → **301** →
+`york.ca/support/housing/rent-and-utility-assistance`. **Fix: repoint the URLs.** The live page
+carries the sibling distinction in the Region's own words — *"The Homelessness Prevention Program
+helps eligible York Region residents, who are homeless or at risk of homelessness **not receiving**
+Ontario Works or Ontario Disability Program benefits"* — which **corroborates the carried row's
+framing rather than correcting it**. **HPP is an EDIT to this row's prose, not a new row.**
+
+## CS-4. `loc_reena` — a York provider carried as Toronto-only (**§4A full gate**)
+
+**Carried row, read `2026-08-20 09:00:49 EDT`:** `serves_municipalities` = **`Toronto`**;
+`plain_language_summary` = *"…**It serves Toronto residents from a hub just north of the city.**"*;
+**`address` = `927 Clark Avenue West, Thornhill, ON L4J 8G6`** — an **`L` postal, i.e. Vaughan,
+inside York Region**; `notes` = *"catchment GTA-wide"*.
+
+**The row contradicts itself in three fields.** Reena's own Family Handbook gives catchment
+**"Toronto and York Region"**, with programmes published in Vaughan, Markham, Richmond Hill and
+Thornhill. **A geography-matched retrieval for a York family misses the region's largest Jewish
+developmental-services provider whose buildings are in York** — with the added absurdity that the
+organisation's HQ municipality is one we serve.
+
+**⚠ And the pool's `already_carried` column is FALSE here.** Y209 says *"no — finder 02's UNVERIFIED
+list mentions 'Reena (York presence)' only"*. `loc_reena` predates the sweep. **The Hamilton lesson
+has a consolidation-side variant: the carried row refutes the pool's `already_carried` column, not
+just its correction claims.** **Extend and annotate `loc_reena`; do not author a duplicate.**
+Attach in the same edit: the ASAC guide places a March-of-Dimes attendant-service allocation inside
+Reena's **Lou Fruitman Residence, 919 Clark Ave W** (Y356) — a `program_interaction`, not a row.
+
+## CS-5. `ldayr.org` — **SAFETY · never store it**
+
+Re-measured **2026-08-20 09:00:52** and independently by the boards cluster at **09:01**:
+`https://ldayr.org/` → **HTTP 200, 11,338 bytes, `<html lang="tr-TR">`, `<title>Abebet Casino</title>`.**
+The live organisation is **`ldays.org`** → 200, 100,937 bytes, *"Learning Disabilities Association of
+York-Simcoe"*.
+
+**Disk check, timestamped 2026-08-20 09:01:18:** `grep -rin "ldayr\|yorkworks\|ldays\.org" data/` →
+**zero hits.** **Neither the poisoned domain nor the good one is in `data/` today. There is nothing
+to fix — there is something not to introduce.** If an LDAYS row ships it must carry `ldays.org`
+**plus the LDAYR alias**, so old referral lists resolve (the Blue Hills → York Hills treatment).
+
+**⚠ The live failure moment is the school boards', and it is current: YCDSB publishes `http://ldayr.org/`
+as a live link on its SEAC page today**, and YRDSB's directory publishes `info@ldayr.org`. **A
+caregiver following their own school board's index reaches a Turkish casino. Flagging this to the
+boards is not ours to do** — recorded as an external defect, no action.
+
+**Two sibling domains in the same class, both confirmed today:** **`dani.org`** → 200, 7,460 bytes,
+a travel blog (the live org is `dani-toronto.com`); **`yorkworks.ca`** → a dead employment service
+still returning 200 and still linked from every live YRDSB page. **Three dead-or-hijacked domains
+returning 200 in one area sweep.** The standing rule should harden from a caution to a procedure:
+**for any organisation whose only evidence is a domain, read the page BODY before recording the
+domain at all.**
