@@ -147,3 +147,152 @@ orchestrator executed that cluster's scope itself**, per the pattern finder 08 e
 coverage is correspondingly narrower; the gaps are named in `_verify_york_part_V3.md` §G rather than
 hidden. **Twenty SHIP provider rows in that cluster were not individually re-driven and remain at
 the register's disposition, unverified by this pass.**
+
+---
+
+# York's four grid cells — disposition lines
+
+York carried **four undispositioned coverage cells** at sweep start. All four now have evidence, and
+all four are dispositioned here. **Each line states what a family gets, not what a sweep found.**
+
+## 1. `discretionary_health_benefits` — **PRESENT · and York's door is OPEN where Toronto's is CLOSED**
+
+**The inversion is the disposition.** Toronto's directive is a closed door:
+> *"Discretionary benefits **can only be granted to persons in receipt of** OW or Ontario Disability
+> Support Program."*
+
+York's OW Adult Dental Program Handbook says the opposite:
+> *"**Low-income residents not receiving social assistance** who are ineligible or waiting to be
+> deemed eligible for CDCP **may apply** for coverage through the York Region Ontario Works Adult
+> Dental Program."*
+
+**"You must be on OW or ODSP to get municipal dental help" is TRUE in Toronto and FALSE in York.**
+This is the sharpest cross-area divergence the wave produced and it is invisible from either area
+alone. The funerals benefit admits non-recipients on the same shape (an **estate test**). ODSP
+dependent adults 18+ are covered explicitly.
+
+**Anchored on first-party dated documents, re-verified today** — the **Adult Dental Program Handbook**
+(`/CreationDate` 2025-11-28, `/ModDate` 2025-12-03, p.1 *"December 2025"*, 15 pp) and the **Funerals,
+Burials and Cremations handbook** (`/CreationDate` 2025-05-19, p.1 *"MAY 2025"*, 11 pp). Both are
+reachable **only** by `curl` + browser UA + `pypdf`; WebFetch cannot see them.
+
+**The appeal rule that decides whether a refusal is worth fighting**, in the Region's own words:
+> *"You cannot appeal an eligibility decision for a benefit that is **discretionary**."*
+…with a 30-day internal review. **So the mandatory/discretionary split is not bookkeeping — it is
+the difference between a refusal you can challenge and one you cannot.**
+
+**⚠ Two traps in the funerals benefit that cost a family money:** signing a contract first **voids**
+the benefit, and claiming the **CPP death benefit delays or reduces** it.
+
+**⛔ The cell ships with a standing freshness caveat, and this is the one thing the build must not
+skip.** **A benefit inside this cell quietly ended and York still offers it.** The **Full-Time
+Employment Benefit** ended **2025-03-01** per MCCSS Directive 7.1 (*"Updated: May 20, 2026"*) —
+*"the Full-time Employment Benefit is no longer available in Integrated Employment Services (IES)
+sites"* — while York's own Job Search Handbook, **linked today from a live York OW page**, still
+offers it. **That handbook is from 2014.** **First-party is not automatically current: a document is
+only as fresh as the last time someone re-read it.** Every fact drawn from a York handbook needs its
+own check against the current directive — **do not ship handbook facts as a block.**
+
+**And keep two kinds of "no" apart**, because they are different answers to a family: **absence of
+PUBLICATION** (the OW Guide Dog Benefit and Medical Transportation — mandatory benefits York almost
+certainly provides and simply does not publish → *"it exists, ask for it"*) versus **outright
+absence** (no Toronto-style Hardship Fund → *"York doesn't have this"*). Toronto ships all three, so
+this is a **coverage asymmetry, not a gap in the landscape**.
+
+## 2. `public_health_dental` — **PRESENT ON BOTH SHAPES · and the two must never be merged**
+
+York has **two different things** under this cell, and collapsing them produces a wrong answer:
+- **(a) A Region-administered BENEFIT** — adjudicated by **Accerta** (policy code **YOR**, BIN
+  **311140**) and delivered by **private dental practitioners**. Not a clinic. Its operational layer
+  exists only in the December 2025 practitioner handbook: a **60-day deadline** to begin treatment
+  after the approval letter · **five-year denture replacement** with prior approval to replace early
+  · lab caps **$250 / $150 / $30** · a **no-balance-billing** rule · **CDCP primary, York secondary,
+  top-up only on codes York covers** · and — the fact that matters most to our population —
+  **general anaesthetic, deep sedation and IV sedation are NOT covered**, which is often the only
+  way a person with a developmental disability can be treated at all.
+- **(b) Public-health CLINIC SITES** — **five locations: Markham, Newmarket, Richmond Hill, Sutton
+  and Vaughan**, serving children 0–17, fees none, with Healthy Smiles Ontario and **ACSD
+  auto-enrolment**.
+
+**⭐ The Sutton question is SETTLED, and the brief this wave inherited was on the losing side.** My
+brief carried critic #2's C2-1 (*"the Sutton dental item is OPEN-PHONE"* — the children's stream
+*"contradicted by silence"* on two york.ca pages). **Critic #3's C3-1 broke it and V1 upheld C3-1
+first-party today**: York Region Public Health's own children's fact sheet **26-PH2-060**, *"ORAL
+HEALTH FOR BABIES AND CHILDREN"*, `/CreationDate` **2026-04-15**, `/ModDate` **2026-05-12**, states:
+> *"Clinic locations include **Markham, Newmarket, Richmond Hill, Sutton and Vaughan**."*
+
+**An argument from silence loses to a dated first-party artifact.** That is the standard this wave
+enforces everywhere else, and it applies to a critic's resolution exactly as to a finder's.
+**Build the five-clinic row with Sutton included for children 0–17; the phone item downgrades from
+an open question to an optional availability confirm** (Access York 1-877-464-9675 x74388).
+
+**⚠ Carry the Region's own inconsistency as a fact, rather than withholding the row for it:**
+york.ca's clinic pages still say *"five"* in prose and list **four** in their Locations block, with
+Sutton absent. **The count is right and the web estate is wrong** — a family checking the page will
+not find the clinic nearest to northern York. (Two published postal codes for 20849 Dalton Rd also
+diverge: **L0E 1R0** on one page, **L4P 3E9** elsewhere.)
+
+**⚠ A method note that governs every york.ca currency claim: `york.ca` returns `Last-Modified: <now>`
+on every HTML page** — the header is the fetch time, not the edit time. **No york.ca HTML page can
+supply a currency date from its headers.** York currency must come from the `/media/` PDFs, whose
+`/CreationDate` and `/ModDate` are real.
+
+## 3. `residential_care_subsidy` — **PRESENT · "Housing with Supports" · 21 homes, and the number was wrong everywhere**
+
+**21 homes**, counted mechanically on the Region's own page **2026-08-20** (21 `Telephone:`
+occurrences, 21 name blocks). **The dossier said 22 and a finder said 24; both are transcription
+artefacts, because the Region publishes a LIST and no number at all.** Ship **21 as listed
+2026-08-20**, with a note that the count is derived from the list and can move without notice.
+
+**⭐ The geographic fact is the answer, not the count.** The homes are in **Aurora (1), East
+Gwillimbury (7), Georgina (6), Newmarket (7)** — and **there is no Housing with Supports home in
+Markham, Vaughan, Richmond Hill, King or Whitchurch-Stouffville.** A family in Markham is placed
+**40–60 km from home**. That is the sentence a caregiver needs before they start.
+
+**The intake contradiction is STATED, not resolved** (critic #2's S2-6 tie rule, and the row must not
+pick a side either). **Three doors are published and no single source names all three**: the Region
+says *"Contact the home you are interested in"*; Heritage Lodge's record says apply via **Community
+Homes for Opportunity (CHO), 905-686-0159, or directly to the home**; Halsey Lodge's record names
+neither, and says *"Hospitals and agencies"*. The honest row sentence: *"Three doors are published —
+the home itself, CHO for the mental-health homes, and a hospital or agency referral. Which one
+applies depends on the home. Call the home first and ask which route it takes."* **Spec the row on
+the operator records with the contradiction carried in prose. Phone flag filed.**
+
+**⭐ The eligibility rules exist nowhere public.** The Region's 51-page standards document (served
+`/CreationDate` 2022-07-05, appendices **EDOCS#9024697, December 2021**) carries what the public
+page's *"Require financial help\*"* footnote actually means:
+> *"**Not have assets valued at greater than TEN THOUSAND DOLLARS ($10,000.00)**"* · *"Not have an
+> income that is greater than … **Per Diem Rate × Number of Days in Month + Personal Allowance**"* ·
+> *"Have a physical, and/or developmental disability, and/or mental health diagnosis, **documented by
+> a medical doctor using the Medical Report (Appendix B-10)**"*
+
+**A family with $10,001 in savings is ineligible and nothing public says so.** ⚠ **Ship the $10,000
+with its date attached** — *"the Region's 2021–22 standards say $10,000"* — never as a bare current
+number; and **never ship a per-diem or personal-allowance figure**, because neither is published
+anywhere and the income test is defined in terms of both.
+
+**⛔ And the sentence that decides a placement, which appears nowhere on york.ca**, from CMHA York
+Region and South Simcoe's CHO page: *"**Ambulate independently; homes are not fully accessible and
+cannot support wheelchairs.** Use of walkers will be assessed on a case-by-case basis"* — alongside
+*"We ARE accepting referrals at this time."* **Carry both.**
+
+## 4. `oh_athome_branch` — **CONFIRMED: Central, single · with the headline catchment quote DEMOTED**
+
+The inventory header *"OH atHome: Central"* is **correct**. The rename is proven first-party —
+`healthcareathome.ca` **301s to `ontariohealthathome.ca`** — and the body is constituted under
+**O. Reg. 187/22, *Connecting Care Act, 2019***.
+
+**⛔ But the cell's most-quoted sentence does NOT ship, and this is critic #3's C3-7 applied as
+written.** The catchment quote — *"Residency Requirements: York Region, South Simcoe County, and
+parts of North Toronto and Etobicoke"* — rests **only** on `centralhealthline.ca` records **Last
+Updated 2025-09-02**: a third-party registry, **11½ months old, outside any trust window**. C3-7
+named Y079 as *"the one missed demotion by the rule's own letter"*; **it is demoted here.** The
+branch facts ship on first-party pages; **the quoted catchment does not ship as a quote.** Applying
+the rule to a Crown agency's row, where the substantive risk is low, is the point — **the rule is
+stated by evidence CLASS, not by how plausible the fact feels.**
+
+**⭐ And one fact changes how this row reads for a francophone family: Ontario Health atHome is a
+designated public service agency under the French Language Services Act — O. Reg. 398/93, item 158,
+with NO scoping clause at all.** Every other designated agency serving York is scoped to named
+ministries or a named program. This one is not. **It is also the very body we ship for York's
+`oh_athome_branch` cell**, so the designation and the cell are the same row.
