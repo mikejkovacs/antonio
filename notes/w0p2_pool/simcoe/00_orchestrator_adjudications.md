@@ -533,3 +533,87 @@ they were the same debt, and they are not.
 **→ Runbook/tooling item: `build_simcoe_register.py` should break the `NO-ELIGIBILITY-PROSE` count
 down by `kind` and by disposition, so the number that reaches a dossier is the actionable one.**
 Cheap to add; it changes a headline figure from alarming-and-misleading to small-and-true.
+
+---
+
+## ADJ-15 — S277 Chigamik CHC: **KEEP AS SHIP.** Coordinator's ruling on a scope call critic #2 refuted.
+
+**The challenge.** Critic #2 flagged S277 (Centre de santé communautaire **CHIGAMIK**, Midland) as
+*"the first service-provider SHIP with no disability hook"* — a finder-level scope call made without
+a ruling behind it. That is a fair catch: a community health centre serving a francophone population
+is not, on its face, a disability service, and ADJ-14 had just separately identified S277 as one of
+only two genuine gaps in the actionable verification queue.
+
+**The ruling (coordinator, 2026-08-19): KEEP AS SHIP**, with the hook stated precisely as
+**FLSA-designated French Language System Navigation** for a population our francophone-axis families
+belong to.
+
+**The reasoning, and it is a class rule rather than a one-off.** *Navigation and access are the
+service; the disability hook is the population navigated FOR.* This is the same class as the 211 /
+community-information bodies we already carry — `loc_community_reach`, Community Connection (211
+Central East), the DSO offices. None of those delivers a disability service either; each one is the
+door through which a disabled person reaches services in a language and a system they can use. A
+francophone family in Penetanguishene or Lafontaine with a disabled child faces **two** access
+barriers, and this body exists to remove one of them.
+
+**⚠ The condition attached to the ruling, and it is not optional: the regulation paragraph must be
+quoted in the record's rationale so a build session can re-judge it.** The designation is a dated
+administrative fact under the French Language Services Act, and it is what carries the row — not the
+organisation's existence, and not its francophone character alone. **A build session that cannot see
+the designation prose should treat this as unresolved rather than inherit the ruling.**
+
+**Recorded as a ruling rather than a finder judgement precisely because critic #2 was right that it
+was under-argued.** The disposition does not change; its justification now exists.
+
+---
+
+## ADJ-16 — Matthews House RESOLVES IN, and the owner flag can close — but stays in the final report
+
+**ADJ-13 flagged Matthews House as borderline and sent it to the owner.** Critic #2 read all five
+hospices' own pages and **the flag resolves — not on the clause I flagged, but on a programme
+nobody had found.**
+
+**What I flagged** was the Hospice@Home eligibility pair, now confirmed on the org's own site rather
+than only in a 211 record: *"Client has a life-limiting illness (PPS score is 50% or less)"* AND
+*"Client requires assistance with Activities of Daily Living"* — free, 4 hrs/week PSW support,
+reassessed every 3 months.
+
+**What actually settles it** is the **Memory Care & Dementia Day Program**, which is *not* a
+palliative service at all: *"Mild-Moderate dementia or cognitive impairment (**open to those with
+Parkinson's Disease, Stroke, etc. with cognitive changes**)"*, *"Requires assistance with
+Instrumental Activities of Daily Living (IADLs), cueing for ADLs"*, one-person-transfer maximum,
+**$30/day**, Mon–Fri 9:30–3, Recreational-Therapist-led. **No age gate published.**
+
+**Under ADJ-13's own rule this is IN on two independent legs** — a **disability-shaped population**
+(named neurological conditions: Parkinson's, stroke) and a **stated functional-impairment
+requirement** (IADL assistance, ADL cueing). It is exactly the ALS/MS/neurological branch the ruling
+carved out, and it needed no stretching to get there.
+
+**The consequence is a real service gap we are currently silent on:** a family in New Tecumseth with
+a **under-65 stroke or Parkinson's** diagnosis gets nothing from us here today.
+
+**DISPOSITION: SHIP the Memory Care & Dementia Day Program as a programme-level row.** Matthews House
+enters Layer 1 through this door, not through its hospice door. ⚠ **Store the canonical domain:**
+`matthewshospice.ca` 301s to **`matthews.house`**.
+
+**The ruling itself is unchanged and the other four still fall where ADJ-13 put them** — critic #2
+read all their prose and **two of the three NEEDS-VERIFICATION hospices resolve OUT**:
+- **Mariposa House — OUT, confirmed** on its own five-criterion admission list, with *"no ALS/
+  neurological/disability language on any page"* established by a verified-empty search. The purest
+  prognosis gate, exactly as ruled. *(Currency nit for the row: its FAQ still routes referrals via
+  "the LHIN… 705-310-2222" — a body dissolved years ago, live on the page.)*
+- **Hospice Simcoe — OUT** on its own prose. Day programs gate on *"individuals diagnosed with a
+  life limiting illness"*; residence on prognosis <3 months. **And the Children & Teen Bereavement
+  stream gates on *"any child and/or teen who is anticipating or has already experienced the loss of
+  a loved one due to death within the last five years and lives in Simcoe County"* — grief-only,
+  precisely the title-vs-eligibility trap ADJ-13 predicted in advance.** The merger is also confirmed
+  live on its homepage (*"the 2024 merger of Hospice Simcoe and Seasons Centre for Grieving Children
+  (now Hospice Simcoe-Seasons Centre)"*) — do not model Seasons Centre separately.
+- **Hospice Georgian Triangle — OUT** on its own prose.
+
+**Net for the hospice axis: 1 SHIP (Matthews House Memory Care), 4 OUT, 0 unresolved.** An axis that
+was zero-coverage two loops ago is now fully dispositioned with every organisation's own prose read.
+
+**⚠ The owner flag stays in the final report even though it resolved.** The ruling excluded four real
+hospices **on scope, not on quality**, and that is a judgement the owner should see stated rather
+than discover in a disposition table.
