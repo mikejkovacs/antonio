@@ -18,7 +18,11 @@
 > *unadjudicated correction source*, not merely a candidate source. Its substantive content — the three
 > divergent tax-deferral eligibility formulations, the Sept-30/by-law finding, the Whitchurch-Stouffville
 > 55–64 partial-deferral stream, the East Gwillimbury water/wastewater deferral — is real and is folded
-> into `00_corrections.md`.
+> folded into `00_corrections.md` **— CORRECTED 2026-08-19 21:5x: when this annotation was written that
+> fold had NOT happened. Critic #3 re-checked at 21:36 and found it still absent, and the register was
+> still carrying the superseded "drop the date" instruction. The fold has now actually been done. The
+> annotation that corrected a stale criticism was itself an over-claim, which is the same failure one
+> level up.**
 >
 > S2-3 (the CSV's advertised size is stale) was correct when written and has drifted again: the register
 > is now at **318 rows**, not the 242 the brief quoted or the 283 the critic measured.

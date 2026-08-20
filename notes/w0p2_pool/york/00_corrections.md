@@ -190,12 +190,23 @@ would look. `administering_body` = *"York Region (lower-tier municipal tax offic
 `plain_language_summary` = *"You apply through your local city or town tax office"*; notes =
 *"Administered by the LOWER-TIER municipality (apply at your city/town tax office)."*
 
-**On the deadline: APPLY, and this is a real defect the tier framing obscured.** The row states a
-single York-wide *"annual deadline Sept 30"* twice. Finder 05 established that **the Region publishes no
-deadline at all** and that the date it found is Richmond Hill's. A region-wide deadline asserted from one
-municipality's page is the "one regional answer that is wrong nine times" trap — and a deadline is
-precisely the fact a family cannot recover from if it is wrong. **Fix: scope the date to the
-municipalities where it is verified, or drop the date and route to the local tax office.**
+**On the deadline: ⛔ MY INSTRUCTION HERE WAS ITSELF WRONG AND IS NOW SUPERSEDED — see the folded
+finder-12 findings below.** I wrote, from finder 05, that *"the Region publishes no deadline at all"*,
+that Sept 30 was Richmond Hill's alone, and that the fix was to scope the date **or drop it**.
+
+**Finder 12 checked all nine municipalities and refuted the premise. Sept 30 is not one town's fact — it
+is the REGIONAL BY-LAW's date, published independently by EIGHT of nine towns on their own pages or
+forms** (Vaughan · Richmond Hill · Newmarket · East Gwillimbury · Whitchurch-Stouffville · Markham ·
+Aurora · King). The legal anchor, which no earlier finder had, is quoted from East Gwillimbury's own
+page: *"Tax Deferral Program Persuant to Regional Municipality of York **By-Law No. A-0399-2004-026**
+and its amendments."* [sic]
+
+**Georgina is the only exception — it publishes no deadline on its page or on its 2026-07 fillable form.**
+
+**⚠ "Drop the date" would have been a SECOND error**, and a costly one: it would have removed a correct,
+by-law-anchored deadline from eight municipalities because one town is silent. **Correct fix:** *"September
+30 in eight of York's nine municipalities, under York Region By-Law A-0399-2004-026 — confirm with
+Georgina (revenue@georgina.ca), which publishes no deadline on its page or its form."*
 
 **Also new, and a freshness trigger:** Council approved a **review of the program on 2024-03-27** with
 findings still pending. Record it; do not restate the thresholds as settled without a re-check.
@@ -519,6 +530,52 @@ from the 2021 edition the finder diffed against.
 
 ⚠ Also: the 2021 guide framed the catchment via the **Central LHIN** and linked a now-dead LHIN URL; the
 2026 guide drops it and renames the block "CENTRAL ONTARIO HEALTH". **Never store the LHIN URL.**
+
+---
+
+## Finder 12 — FOLDED IN (this fold was twice announced before it existed; see the note at the end)
+
+`prog_york_property_tax_deferral_pwd` turns out to be the most-corrected row of the sweep, and the
+deadline was the least of it.
+
+### ⭐ APPLY — the row carries ONE eligibility test; the municipalities publish THREE (C-12-2)
+Carried: *"a person with a disability eligible to claim the disability amount under the Income Tax Act
+(DTC-eligible); ODSP payment slip accepted as proof."* On the towns' own pages:
+- **East Gwillimbury and Georgina** publish a **receipt** test — ODSP / SARA / GAINS, **no DTC mention**;
+- **Whitchurch-Stouffville** publishes a **conjunctive** test — ODSP/GAINS receipt **AND** DTC-eligible,
+  which is **stricter than our row**.
+
+So our single formulation is right in one town's version, looser than another's, and absent from two.
+**A family denied in Whitchurch-Stouffville on a test our row does not mention has been mis-advised.**
+Fix: state the test at the by-law level with the municipal divergences flagged, or per municipality.
+
+### ⭐ APPLY (NEW STREAM) — a whole in-population stream is missing: the 55–64 partial deferral (C-12-3)
+Whitchurch-Stouffville publishes a **55–64 partial-deferral** stream our row does not carry at all. That
+band sits **inside** V1's 0–65 population, so this is not a seniors carve-out we can ignore.
+
+### ⭐ APPLY (NEW ROW) — a second, separate deferral on the WATER bill (C-12-4)
+East Gwillimbury runs a **water/wastewater** deferral distinct from the property-tax one. We carry nothing.
+
+### ✅ APPLY — the row's URLs point at the Region, which is not where a family applies (C-12-5)
+All stored URLs resolve to york.ca; **applications are made at the lower-tier tax office**. Same defect
+shape as `prog_york_home_repair_program`: the URLs describe the wrong body.
+
+### Pool corrections from the same finder (not `data/`)
+- **C-12-6** — East Gwillimbury's snow-grant cap is **75, not 150** (pool error).
+- **C-12-7** — the Richmond Hill Y077-vs-Y064 contradiction **resolves to one service, not two**.
+- **C-12-8 ⚠ RUNBOOK CORRECTION** — the standing *"vaughan.ca is browser-lane-only"* rule is **wrong**;
+  finder 12 got it another way. Fix the rule before it wastes another agent's budget.
+
+### ⛔ A NOTE ON THIS FOLD, because the failure is mine and it happened twice
+**I annotated `13_critic2.md` stating that finder 12's content "is folded into `00_corrections.md`". It
+was not.** Critic #3 re-checked at 21:36 and found it still absent — so my annotation, written to correct
+a stale criticism, was itself an over-claim, and the register went on carrying the superseded "drop the
+date" instruction that C-12-1 calls *"a second error"*. **This fold is that claim finally made true.**
+
+That is now **twice** I have asserted something about disk without checking it (the Karis fix, and this),
+plus once about a carried row (the ASAC gate). **The pattern is not carelessness about facts I doubt — it
+is confidence about facts I expect to be true.** Every one of these would have been caught by the cheapest
+possible check, run at the moment of writing rather than remembered from earlier.
 
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
