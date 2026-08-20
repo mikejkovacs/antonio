@@ -1344,9 +1344,55 @@ their fail line; the cost-to-serve plan already sequenced recall-first retrieval
 Retrieval-first converts the shelf into shipped value from work already paid for. W1
 (Ottawa · Durham · Waterloo · London · Niagara) follows retrieval.
 
-## SESSION R1 — recall-first retrieval, then ship the shelf
+## SESSION R1 — ⏳ IN FLIGHT (2026-08-20). **ITS STEP 1 WAS ANSWERED THE OTHER WAY — read this first.**
 
-*Paste from here into a fresh session, verbatim.*
+**Owner decision, taken 2026-08-20 on R1's own measurement: per-query retrieval is NOT built.**
+The block below is kept verbatim as the brief that was pasted; this header records what happened to
+it. Canonical: `notes/r1_retrieval_decision_brief.md` · `notes/retrieval_design.md` §11.
+
+R1 measured the build before starting it, as step 1 instructs ("decide it against the measured
+constraint, not by preference"), and three numbers changed the answer:
+
+1. **The upside is 27% of the served prefix, and it COSTS more per turn** — $0.088 vs $0.061.
+   Anything surviving [[proactivity-is-the-product]] must keep the whole INDEX in context, so only
+   operational DEPTH can move behind a fetch; measured, an index-only slice is 0.59–0.67× the full
+   one and the deferrable core block is 25%. And the second model pass re-reads the cached prefix,
+   which is a bigger read than everything the split removed. [[retrieval-cache-interaction]],
+   re-measured at today's sizes.
+2. **What forced the shelf was a constant we chose.** The 80K/350K budgets were W0's declared
+   REASONED raise on one measurement, carrying their own caveat that only a gate could test them.
+   None ever had.
+3. **The gate R1 must run anyway IS that test.** The full-context arm serves **576,019 real tokens**
+   as designated ground-truth recall — 63% larger than the worst prefix the whole shelf could
+   produce, with five other areas' rows as distractors on top.
+
+**So R1 does step 4 first and step 1 never**: the budget raise ships as the declared change
+(slice 90K/120K, prefix 360K/400K, reasoning in `scripts/validate_data.py`), the ~193-item shelf
+ships behind it, and **one three-arm gate** answers all three live questions at once —
+control (today, 303K) · treatment (shelf, ~354K) · full (everything, ~640K on the batch's own data).
+If the treatment degrades against either arm, the budgets come back down and per-query retrieval
+inside a slice is due, with a number behind it instead of an assumption.
+
+**Step 1's other item is DONE and both premises of its deferral were wrong.** Barrie and Orillia are
+`covered=true`. It is **not a core edit** — `alpha_context_core.txt` is byte-identical, because the
+separated-cities tail already named both cities in the local-tier prose and the COVERAGE INDEX — so
+it is slice-only, narrow-gate class. And it implies no coverage we lack: the slice already attached,
+27 programmes and 21 local resources already reached those families, and eight rows exist for those
+two cities alone. What `covered=false` withheld was the Job-2 mapping every other municipality has.
+Reasoning and first-party catchment quotes: `scripts/r1_flip_barrie_orillia_covered.py`.
+
+**Step 5 is done and away from any gate.** #11's assertion was broken in both directions and failed
+16 of 19 banked samples — rebuilt, 19/19 now, with three paired negatives. #41's cap was examined at
+21 banked samples and **deliberately left at 3200**, with the decision bar fixed in advance in the
+file (this also corrects the w0p2c record: the char cap has never fired in a control arm). F8 tic
+rates measured across every full banked run: **28/678 = 4.1%**, control 4.5% vs treatment 3.8% —
+indistinguishable, so a tic hit is never evidence about the change under test, and the rate has not
+drifted since the Sonnet swap. The sibling-analogue pass has an instrument
+(`scripts/audit_sibling_analogues.py`) and a first diff.
+
+---
+
+*The block as pasted, kept verbatim below.*
 
 **FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, then `notes/retrieval_design.md`
 (§10 = the shipped sharding record and the measured cache cascade), `notes/next_session_efficiency_and_ops.md`

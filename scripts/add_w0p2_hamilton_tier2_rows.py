@@ -3119,3 +3119,302 @@ NEW_PROGRAMS += [
         "funding_period_rules": "", "program_mechanics": "",
     },
 ]
+
+# ═══════════ SENSORY AND DEAF-SERVING ═══════════
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_cnib_dbcs_intervenor_hamilton",
+        "name": "Intervenor Services (CNIB Deafblind Community Services, Hamilton)",
+        "short_name": "DBCS Intervenor Services",
+        "plain_language_summary": (
+            "Free intervenor support for Deafblind adults 18 and over, delivered from 565 "
+            "Sanatorium Road in Hamilton. An intervenor is the person who makes the world reachable "
+            "— relaying what is happening and helping you act on it. Call 905-688-0022 extension "
+            "5333 to start an eligibility assessment. There is a separate emergency line, "
+            "1-855-862-6001, and that is the number that matters in a crisis."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "CNIB Deafblind Community Services",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: \"Our intervenor services are available to Deafblind adults who "
+            "are at least 18 years old\" and \"who live in Ontario, Saskatchewan and British "
+            "Columbia\". Red Book 26091: \"Open to all Deafblind people in Ontario who are age 18 "
+            "or older.\" THE 18 FLOOR IS HARD ON BOTH SOURCES."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Red Book Fee: None. Free.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.deafblindservices.ca/programs-and-services/intervenor-services/",
+        "amount_url": "",
+        "eligibility_url": "https://www.deafblindservices.ca/programs-and-services/intervenor-services/",
+        "apply_url": "https://www.deafblindservices.ca/programs-and-services/intervenor-services/",
+        "contact_url": "https://www.deafblindservices.ca/programs-and-services/intervenor-services/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "LAYER 1 CARRIED ZERO DEAFBLIND COVERAGE ANYWHERE before this row (grep of "
+            "data/programs.csv and data/local_resources.csv, 2026-08-20). ⚠ TWO FACTS THE SWEEP DID "
+            "NOT HAVE. (1) A SEPARATE EMERGENCY INTERVENOR LINE, 1-855-862-6001, published in the "
+            "site header — this is the number a caregiver needs in a crisis, and it is not the "
+            "office line. (2) A PUBLISHED SERVICE BOUNDARY: \"Clients in Northern Ontario can "
+            "access services from the Canadian Hearing Services.\" Not a Hamilton constraint, but "
+            "do not describe DBCS as covering all of Ontario without it. ROUTE: contact for an "
+            "eligibility assessment, then \"Request Intervenor Services\" on the own site, or "
+            "phone. CONTACT: 905-688-0022 ext 5333, info@deafblindservices.ca, 565 Sanatorium Rd, "
+            "Hamilton ON L9C 7N4. ⚠ 565 SANATORIUM RD HOUSES THREE DIFFERENT CORPORATE ENTITIES — "
+            "CNIB Deafblind Community Services, Vision Loss Rehabilitation Canada (Unit 207) and "
+            "the AbleLiving Services office. DO NOT MERGE THEM. Currency: own-site footer "
+            "\"Copyright 2026 CNIB Deafblind Community Services\"; Red Book 26091 Last Full Update "
+            "2025-08-26."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_vlrc_hamilton",
+        "name": "Vision Loss Rehabilitation Services — Hamilton (Vision Loss Rehabilitation Canada)",
+        "short_name": "VLRC Hamilton",
+        "plain_language_summary": (
+            "Free rehabilitation from certified specialists for people living with vision loss — "
+            "learning to move around safely, manage daily tasks and use low-vision aids. The "
+            "Hamilton clinic is at 565 Sanatorium Road, Unit 207. It is APPOINTMENT ONLY, not a "
+            "walk-in office, Monday to Friday 8:30 to 4:30. Call 1-844-887-8572; you can refer "
+            "yourself."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Vision Loss Rehabilitation Canada",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "Red Book 25976: \"Open to all visually impaired individuals. Volunteers of any age are "
+            "welcomed.\" ⚠ DO NOT DERIVE A CLIENT AGE BAND FROM THAT SECOND SENTENCE — it is about "
+            "VOLUNTEERS, not clients. VLRC does serve children, but that fact must come from a "
+            "services page, not from this field. No client age band is set on this row."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Free.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://visionlossrehab.ca/en/locations",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/25976",
+        "apply_url": "https://visionlossrehab.ca/en/locations",
+        "contact_url": "https://visionlossrehab.ca/en/locations",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ ADDRESS CORRECTION — THE UNIT NUMBER. Every source the sweep used (and Red Book "
+            "25976) says \"565 Sanatorium Rd, Hamilton, ON L9C 7N4\"; VLRC's own locations page "
+            "says \"Hamilton — 565 Sanatorium Rd, Unit 207, Hamilton ON, L9C 7N4\". 565 Sanatorium "
+            "Rd is a large medical building shared with at least two other CNIB-family entities. "
+            "SHIP UNIT 207. ⚠ APPOINTMENT-ONLY IS CURRENT AND IS NOT A HAMILTON PECULIARITY — this "
+            "settles a flag that had rested on a January 2021 news item. VLRC's own locations page, "
+            "loaded 2026-08-20, publishes EVERY VLRC clinic in Canada with the same access mode; "
+            "the Hamilton entry reads \"Hours: Services by Appointment, Monday to Friday, 8:30 - "
+            "4:30\" and Belleville reads \"By appointment only\". Write it as a plain service fact, "
+            "NOT as \"this office changed in 2021\". THE 2021 CNIB RELOCATION NEWS ITEM IS "
+            "SUPERSEDED AND MISSPELLS THE STREET (\"Sanitorium\") — drop it entirely and never "
+            "carry the misspelling. CONTACT: 1-844-887-8572, fax 905-527-9536 or 1-855-251-4156. "
+            "ROUTE: phone, or visionlossrehab.ca/en/referrals, which accepts SELF-REFERRAL as well "
+            "as health-professional referral. ⚠ visionlossrehab.ca/en/where-we-are/ontario/ is a "
+            "404 — a path that does not exist; the live one is /en/locations. WORTH NOTING FOR THE "
+            "WEDGE: VLRC publishes /en/disability-benefits-navigation, a benefits-navigation "
+            "service directly adjacent to our own value proposition. Currency: the own locations "
+            "and \"New Locations\" pages are maintained into 2026 (they announce \"Regina, SK – As "
+            "of January 2, 2026\"); Red Book 25976 Last Full Update 2025-08-28. VLRC is the "
+            "CNIB-family HEALTH-SERVICES body and is DISTINCT from the CNIB Foundation — see "
+            "prog_cnib_card, where the two organisations own different halves of one process."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_cnib_card",
+        "name": "CNIB Card",
+        "short_name": "CNIB Card",
+        "plain_language_summary": (
+            "An identity card for people who are legally blind, widely accepted as proof for "
+            "transit and other concessions. It costs $10 and you need a colour passport-style photo "
+            "taken in the last six months. The trap is which number to call: a NEW card goes "
+            "through Vision Loss Rehabilitation Canada on 1-844-887-8572, but RENEWALS and "
+            "replacements go through CNIB on 1-800-563-2642. Two different organisations. There is "
+            "no online payment option."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "CNIB Foundation (issuer), with Vision Loss Rehabilitation Canada as the application channel",
+        "program_type": "discount_access", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "true",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "A hard clinical threshold, verbatim: \"You're eligible for a CNIB card if you are "
+            "legally blind, meaning: Your visual acuity is 20/200 or less in both eyes after "
+            "correction, and/or [a visual field of 20 degrees or narrower].\" Low vision that does "
+            "not meet the legal-blindness threshold does not qualify."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "The card COSTS $10. ⚠ PAYMENT METHODS DIFFER BETWEEN APPLY AND RENEW AND THERE IS NO "
+            "ONLINE OPTION — apply (new): \"$10 processing fee, payable by cheque, money order or "
+            "credit card\"; renew: \"$10 processing fee, payable by credit card, visa debit, cheque, "
+            "or money order\". Also required: \"A colour passport-style photo taken within the last "
+            "six months.\""),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.cnib.ca/en/cnib-card?region=on_west",
+        "amount_url": "https://www.cnib.ca/en/cnib-card?region=on_west",
+        "eligibility_url": "https://www.cnib.ca/en/cnib-card?region=on_west",
+        "apply_url": "https://www.cnib.ca/en/cnib-card?region=on_west",
+        "contact_url": "https://www.cnib.ca/en/cnib-card?region=on_west",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE MOST LIKELY USER ERROR ON THIS ROW IS CALLING THE WRONG ORGANISATION. ROUTE, in "
+            "order: (1) NEW CARD → Vision Loss Rehabilitation Canada, 1-844-887-8572, or the VLRC "
+            "Contact Us form; (2) RENEW, or replace a lost or damaged card → CNIB, 1-800-563-2642; "
+            "(3) \"CNIB will connect with the client to arrange for the payment and photo to be "
+            "received.\" Sending a renewal to VLRC or a new application to CNIB is the failure mode. "
+            "The Hamilton issue point is 565 Sanatorium Rd (see prog_vlrc_hamilton). The card is "
+            "national; this row is filed locally so it reaches Hamilton families with the local "
+            "issue point attached. Currency: cnib.ca's card page carries 2025/2026 date literals; "
+            "Red Book 26036 Last Full Update 2025-08-28."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_mohawk_deaf_empowerment",
+        "name": "Deaf Empowerment Program (Mohawk College)",
+        "short_name": "Mohawk Deaf Empowerment",
+        "plain_language_summary": (
+            "Free college-preparation upgrading taught in American Sign Language at Mohawk College's "
+            "Fennell campus — a genuine post-secondary route for a Deaf adult, at no cost. Four "
+            "things all have to be true: you are Deaf, deafened or hard of hearing; you can "
+            "communicate in ASL; you are 19 or older; and you are a Canadian citizen, permanent "
+            "resident or protected person. 905-575-2029, dep@mohawkcollege.ca."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Mohawk College",
+        "program_type": "education", "acquisition_model": "entitlement",
+        "age_min": "19", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "Verbatim, and ALL FOUR PARTS BIND: \"Applicants must be: Deaf, deafened, or hard of "
+            "hearing; Able to communicate using American Sign Language (ASL); 19 years of age or "
+            "older; A Canadian Citizen, Permanent Resident, or Protected Person in Canada (with "
+            "notice of decision)\". ⚠ THE ASL REQUIREMENT EXCLUDES A DEAF YOUNG ADULT WHO DOES NOT "
+            "SIGN — a real and common exclusion. The citizenship/status clause is the second most "
+            "likely disqualifier. Do not present this as \"a programme for deaf students\" without "
+            "both."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Red Book Fee: None. Free. Languages of delivery: ASL and English.",
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program",
+        "amount_url": "",
+        "eligibility_url": "https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program",
+        "apply_url": "https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program",
+        "contact_url": "https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "A genuine post-secondary transition route for a Deaf young adult at zero cost — it "
+            "belongs on the education and transition axis, not the recreation one. 135 Fennell Ave "
+            "W, Hamilton ON L9C 7V7. Currency: Red Book 41230 Last Full Update 2025-10-22; the own "
+            "page is live with forward-dated academic content. Pairs with loc_chs_hamilton "
+            "(ASL/LSQ counselling and interpreting) and loc_chha_hamilton."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_dsah_owls",
+        "name": "O.W.L.S. and Owlets (Down Syndrome Association of Hamilton)",
+        "short_name": "O.W.L.S. and Owlets",
+        "plain_language_summary": (
+            "A free speech-and-language-led literacy programme for people with Down syndrome of "
+            "all ages, run by DSAH. Owlets, for ages 0 to 8, works through signs, stories and songs "
+            "— and siblings and caregivers are explicitly welcome, which matters if you have two "
+            "children. O.W.L.S., for ages 8 and up, runs Thursday evenings and is CURRENTLY "
+            "WAITLISTED, so what you join is the queue. Email contactus@dsah.ca."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Down Syndrome Association of Hamilton",
+        "program_type": "education", "acquisition_model": "discretionary_allocation",
+        "age_min": "0", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "intellectual_disability|developmental_disability",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"O.W.L.S. is a literacy and SLP led speech program for individuals with "
+            "Down syndrome of all ages.\" Two streams: OWLETS, ages 0-8 — \"early literacy and "
+            "communication skill building... We explore concepts through signs, stories and songs\" "
+            "and \"Ages 0-8 are welcome.\" O.W.L.S., ages 8+ — \"a registered program for ages 8 "
+            "and older. A unique speech and language led literacy program.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Verbatim: \"Thanks to our generous donors, we provide this program free to our "
+            "members.\" Membership itself is free for adults with Down syndrome and $25 a year for "
+            "families — see loc_dsah."),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://dsah.ca/owls/",
+        "amount_url": "",
+        "eligibility_url": "https://dsah.ca/owls/",
+        "apply_url": "https://dsah.ca/owls/",
+        "contact_url": "https://dsah.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "** SIBLINGS AND CAREGIVERS ARE EXPLICITLY INCLUDED IN OWLETS, verbatim: \"This is a "
+            "free program for our youngest members, their siblings and caregivers.\" That is "
+            "directly on our value proposition and it changes the answer for a parent with two "
+            "children. ⚠⚠ THE WAITLIST MUST SHIP WITH THE ROW. O.W.L.S. (8+) runs \"Thursday "
+            "evenings\" and the page's own words are \"Currently Waitlisted\" — the route is a "
+            "WAITLIST REGISTRATION, not a registration. The honest answer to a parent is \"this "
+            "exists, it is free, and there is a queue.\" ⚠ THE $0 CITY FUNDING IS CONTEXT, NOT "
+            "CLOSURE: the City Enrichment Fund 2026 report (2026-05-20) records \"O.W.L.S. · rating "
+            "D · 2025 $0 · request $11,000 · 2026 recommended $0\". That explains the queue; it is "
+            "NOT evidence the programme ended, because the registration page was updated after the "
+            "funding decision. CURRENCY IS THE STRONGEST KIND FOR AN INTAKE-GATED PROGRAMME: "
+            "dsah.ca's WordPress API reports owls-registration-form modified 2026-07-30. No phone "
+            "or address is published on the programme page — use DSAH's, 289-200-3786 (calls and "
+            "texts), 420 Crerar Dr."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_dsah_club_gain",
+        "name": "Club GAIN Dances (Down Syndrome Association of Hamilton)",
+        "short_name": "Club GAIN",
+        "plain_language_summary": (
+            "A supervised social dance night at Delta United Church on Ottawa Street South, $6 at "
+            "the door, for people aged 14 and over with developmental disabilities. Although DSAH "
+            "runs it, you do not need to have Down syndrome — it is open to developmental "
+            "disabilities generally. 905-383-9784 or clubgain2013@gmail.com."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Down Syndrome Association of Hamilton",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "14", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Open to all people ages 14 and older with developmental disabilities.\" "
+            "⚠ DESPITE BEING A DSAH PROGRAMME THE GATE IS DEVELOPMENTAL DISABILITIES GENERALLY, NOT "
+            "DOWN SYNDROME — a wider door than the host organisation implies. DO NOT NARROW IT."),
+        "typical_annual_value_low": "6", "typical_annual_value_high": "6",
+        "typical_annual_value_notes": "$6 admission.",
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://dsah.ca/club-gain/",
+        "amount_url": "https://dsah.ca/club-gain/",
+        "eligibility_url": "https://redbook.hpl.ca/node/35696",
+        "apply_url": "",
+        "contact_url": "https://dsah.ca/club-gain/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Venue: Delta United Church, 47 Ottawa St S, Hamilton ON L8K 2C9. Route: contact for "
+            "information. Currency: Red Book 35696 Last Full Update 2026-02-17; the parent site is "
+            "maintained to 2026-08-13. One of the very few evening social options in Hamilton with "
+            "a published price and a published age floor — compare prog_clh_in_the_know_on_the_go "
+            "(18+, $60-$680) and loc_unique_optimism (18+, $50-$260)."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
