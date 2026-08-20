@@ -73,3 +73,13 @@ is verified by its BODY (nav-chrome/casino/security-challenge/fake-jina-200 = fo
 enumerate registers, never grep by geography · name the grain of every absence · own-site leg
 over every named-and-checked list · critic audits the loop's own work · universal service ≠
 absence · per-row catchment verdicts, never sweeps.
+
+## STRUCTURAL TRIGGER (2026-08-20, post-verification) — OWNER FORK PENDING
+The four verified specs total 418 build rows (301P/117R + ~75 edits). Projected AS-VERIFIED:
+hamilton slice 112K · simcoe 117K · york 87K (all over the 80K fail line); simcoe served
+prefix 352K (over the 350K fail). Per the replanning protocol this is STRUCTURAL.
+Fork presented to owner: A) tier-1 ships now inside budgets + tier-2 shelved as the retrieval
+forcing function (RECOMMENDED, matches the cost-to-serve plan's sequencing) · B) raise budgets
+again (walks into the pre-sharding trap) · C) retrieval first (418 rows wait). Gate estimate:
+narrow $6-9 if core candidates held (recommended; both need more verification anyway) · full
+$12-18 if any core item rides.
