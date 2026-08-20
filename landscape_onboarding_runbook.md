@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.13 (2026-08-19 — W0 Part 2: eleven measured method findings from the Toronto retro folded in as one versioned edit; see the changelog. Full history in the changelog below.)
+**Version:** 1.14 (2026-08-20 — W0 Part 2 resume: the 44 measured method findings from the Hamilton · Peel · York · Simcoe close-outs folded in as one versioned edit; see the changelog. Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -13,6 +13,126 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.14 (2026-08-20)** — **the W0 Part 2 resume wave's measured method findings — Hamilton, Peel,
+  York and County of Simcoe — one versioned edit** (full record, with every item and its measurement,
+  in `notes/w0p2b_runbook_items.md`; that file's numbering is per-append, so this entry is the
+  canonical consolidation). The load-bearing ones:
+  **(a) A fetch is verified by its BODY, never by its status.** The blocked-200 class now has four
+  measured variants: a jina/proxy 200 carrying only navigation chrome (item 1, vaughan.ca — a real
+  browser got 40,858 chars from the same URL), a jina 200 carrying a **Cloudflare interstitial**
+  that reads like a successful read (item 20-region, midlandlibrary.com), a bare 200 with a zero-byte
+  body (item 5, mukibaum.com), and a `wp-json` 200 returning raw Divi shortcodes — a successful API
+  read carrying no prose (ntpl.ca). Treat every 200 as unverified until its body contains content you
+  can quote; `curl --compressed` is now mandatory in the default probe (item 13-region: simcoe.ca
+  returns raw gzip without it and the binary reads exactly like a block).
+  **(b) Registries settle liveness; domain probes don't** (item 5, Toronto V2 — five "dead org" calls
+  refuted via Wayback CDX, CRA/CanadaHelps and healthline records; the one true death was
+  registry-dated). And a dissolution may be a **merger with a live successor** (item 11).
+  **(c) Enumerate registers; never grep them by geography** (item 19, York: an O. Reg. 398/93
+  place-name scan found no York agency, the critic's full 216-item enumeration found three — one with
+  no scoping clause at all). Simcoe's FLSA remake reproduced the shape.
+  **(d) A taxonomy NULL is not an absence until the sister index's same node is checked** (item 40,
+  York: 211central's disability-transportation node returns zero York records while centralhealthline
+  returns six — and 211central *holds* two of them, untagged). Taxonomy-first (v1.13 item 2) still
+  stands; one index is not the network. Related: **healthline listing pages render TWO alphabetical
+  runs under one heading and the restart IS the region boundary** (item 41 — reading them as one list
+  turned 6 in-York records into 27).
+  **(e) ⚠ A CORRECTION MUST QUOTE BOTH SIDES — the source's claim AND the carried row's current
+  value** (item 22, the wave's headline finding: `data/programs.csv` was on disk the whole Hamilton
+  sweep, the orchestrator characterised rows from one-line inventory summaries instead, and the critic
+  **refuted 6 of 15** recorded corrections. One pointed the *opposite* way to the truth). A correction
+  is a claim about a difference, and a difference cannot be evidenced from one side.
+  **(f) Timestamp the diff — any negative disk claim older than the last commit is unverified**
+  (item 42, four instances in one day across four agents; `git log --oneline -- <path>` is the
+  one-line guard). Its fourth instance is the operative one: the rule is hardest to remember **when
+  the finding feels important**, which is exactly when it does the most damage.
+  **(g) The early-write rule is UNCONDITIONAL and propagates to every level of the tree** (item 39:
+  a finder briefed its sub-agent "return findings in your final message"; both hand-off SendMessages
+  then failed because the parent had completed, and only the coordinator's overriding early-write
+  instruction saved 24 verdicts). A parent's output-hygiene preference never overrides it. Alongside
+  it: **agents commit NAMED PATHS, never `git add -A`, in a shared tree** (item 44 — control-arm
+  artifacts were swept into an unrelated agent's `-A` commit and the deploy published old bytes over
+  new data), and **helper files are namespaced per agent, never bare `/tmp`** (item 9 — a sibling's
+  stale file made an extractor print a 211 record as the requested page).
+  **(h) The critic AUDITS THE LOOP'S OWN WORK, not only the world** (item 23-region, Simcoe: at the
+  third loop the error rate moved from the landscape to the *artefacts* — a ratified condition whose
+  paste never happened, an adjudication that closed an axis its own evidence left open, a merge
+  directive with two ids transposed, three finder-dispositioned notes silently promoted to SHIP. The
+  critic caught all four, but only because it was told to). **Every adjudication that imposes a
+  condition names the file and field the condition lands in, and the next loop's first act is to
+  verify it landed.**
+  **(i) The category axes are a SHARED, ACCUMULATING checklist across areas**, not a per-area
+  brainstorm — the current standing list is carried in Phase B2. Its hardest member is the
+  **stigmatised class** (item 34, Peel: eleven live sexuality/relationships/abuse-prevention
+  programmes, none in any of the four indexes the sweep used — a fully-executed 15-vocabulary ×
+  3-index absence check would have returned a confident, wrong absence). Indexes structurally
+  under-recall these; an own-site read of the obvious provider set is a required leg.
+  **(j) The absence bar rises again.** Name the **GRAIN** of every absence (item 19-region, Simcoe,
+  twice: three complete transit fare tables settled a claim "for the service area" where the area runs
+  **eight** systems; healthline enumerations settled "Simcoe County" where three municipalities sit in
+  the **Central** health region). **A universal service is not an absence** (item 21, Vaughan clears
+  every residential windrow free). **Every bounded absence needs an own-site leg over its
+  named-and-checked list** (item 36, four Peel providers; the area's epitaph: every absence asserted
+  in it was eventually refuted — five times). **A provider registry is not currency evidence** (item
+  33 — STRONG for existence and catchment, WEAK for currency; currency needs a first-party dated
+  artifact), and **a carried agency's own LIVE page can be the stale source** (item 31 — Surrey Place
+  and Empower Simcoe both route families to respiteservices.com, dead since 2025-04-01; the page
+  loads fine, the ROUTE on it is dead).
+  **(k) The 37% measurement.** A keyword-driven index sweep is structurally blind to about a third of
+  relevant records — **measured at 37%** on a complete Hamilton Red Book enumeration: 153 of 1,563
+  records carry a disability hook in their eligibility prose and **56 of those 153 have no disability
+  keyword** in name, AIRS classification or target-population tag (item 38). Read the eligibility
+  field on every record in a full enumeration. Its siblings: the hook may exist **only in the funder's
+  registry record**, never on the operator's own site (item 17), and keyword enumeration truncates at
+  the **service-line** level as well as the agency level (item 25).
+  **(l) Candidate-register hygiene.** `cand_id`s are **append-only and frozen before anything cites
+  them** (item 37, Peel: positional ids re-pointed 274→288 mid-critique and every by-id citation in
+  critic 1's report dangles). **A sweep that PULLS an enumeration must CONSUME it** (item 35: Kerry's
+  Place has 46 Peel-tagged programmes, the register held 3). And **report NO-ELIGIBILITY-PROSE by KIND
+  and DISPOSITION, never as one number** (item 43, Simcoe: 14 flagged records decomposed to 5
+  corrections, 3 routing bodies, 2 income-only rows that ship *because* they have no disability gate,
+  2 verification threads, and absences, which have no prose by definition).
+  **(m) Catchment fixes are per-row verdicts, never a sweep** (item 32, Simcoe: 17 of ~22 rows omit
+  the separated cities, but FIVE are genuinely sub-county and a blanket "add Barrie/Orillia" would
+  corrupt them — including two specialized-transit rows where the wrong catchment books a family a
+  ride that will not come). Its mirror is the **onboarding step this wave added**: before authoring
+  any org, check `data/` for **"do we already carry this body under another area?"** (item 6, measured
+  at ~18% of one provider sample — Karis scoped Hamilton-only while serving 11 in-scope areas; Bob
+  Rumball scoped Milton while the main campus is North York — and repeated after).
+  **(n) Cheap routes that beat expensive ones.** WordPress `wp-json` REST beats site search and costs
+  no WebSearch budget (item 10), and a WAF that 403s the shell is beaten by the site's **own
+  `wp-json` called SAME-ORIGIN from inside a browser** (item 12-region, empowersimcoe.ca) — order:
+  curl `wp-json` → browser same-origin `wp-json` → browser DOM `textContent`. Same-origin `fetch()`
+  from one loaded page pulls **four pages per tool call with accordion content included** (item 29).
+  **Probe a normal User-Agent before assigning a browser** (item 23: hamilton.ca blocks on
+  User-Agent, not JS — `curl -A "<desktop Chrome UA>"` returns full Drupal HTML including accordion
+  bodies, after ~50 browser tool calls had been spent). **Ontario publishes ADP VENDOR registries as
+  open data** (item 15, data.ontario.ca CKAN, 13 CSVs, ~4,900 rows) — a standing source for every
+  area's provincial-programme → local-delivery-agent modality. **Check for OPEN DATA before
+  establishing an index's cap** (item 24: Hamilton's whole `community_info_211` question was answered
+  by the HPL Red Book's ArcGIS FeatureServer — but an export can be a SUBSET of the live index, so an
+  absence measured only against an export is not a verified absence).
+  Also folded in without their own inline home: collapsed accordions live in `textContent`, not
+  `innerText` (2); community-index caps are per-instance and sometimes absent entirely (3); the
+  specialist directory is not a superset of the general one (4); eScribe agendas index attachments by
+  `DocumentId` (7); recreation-desk programmes never reach council agendas (8); SPA props can be
+  URL-decoded locally (13); a local paper's search box may be network-wide (14); a coverage-grid
+  `expected_tier` is a hypothesis, not an answer, and two finders can reach opposite dispositions and
+  both be right (15-region); a refused sub-agent spawn is "unswept", not "swept and empty", and must
+  be a mandatory hunt-record line (16-region); healthline host repoint `northsimcoemuskokahealthline.ca`
+  → `nsmhealthline.ca` (16); MyCommunityHub's REST API paginates only by `pageNumber` (18); a
+  cross-area fact recalled from memory must be re-scoped against the crosswalk before use (20);
+  a page read is not a page harvested — extraction misses are their own failure class (17-region);
+  curated indexes lag reality **in both directions**, resurrecting dead bodies and hiding live ones
+  (18-region); an accessibility-page-only sweep scores real services empty (21-region), and a
+  municipality's accessibility index may be genuinely EMPTY — a finding, not a failed search (27);
+  **institutions are provider surfaces** (22-region: a base, a school board, a college and a local
+  charity each ran services for our population and none appears in any index as a provider); cross-check
+  a source against ITSELF before shipping a figure (26); freeze the pool before invoking the critic
+  (28); a French-language *referral notice* reads to a keyword sweep exactly like a French-language
+  *service* claim — designation is a legal status, check the regulation (York); and the cost note
+  that Hamilton's ~29% of the E0c baseline is the wave's first clean **efficiency** measurement,
+  where Toronto's ~29% was partly a search ceiling and Simcoe's was a delegation cap (30, with 16-region).
 - **v1.13 (2026-08-19)** — **the Toronto retro's eleven measured method findings
   (`notes/w0p2_runbook_items.md`), one versioned edit.** The load-bearing ones: (1) the
   v1.11 "CIOC caps at 145" rule was stated too generally — Toronto's index is not CIOC at all
@@ -455,6 +575,16 @@ Corollary, same run: delegated work OUTLIVES the agent waiting for it — extrac
 requesting agent was restarted, each fuller than the version it replaced. **Anything that reports "my
 sub-agent returned nothing" is re-checked on disk before it is believed.**
 
+**⚠ THE EARLY-WRITE RULE IS UNCONDITIONAL AND PROPAGATES TO EVERY LEVEL OF THE TREE (v1.14; full record
+`notes/w0p2b_runbook_items.md`).** A finder may not brief its sub-agents against it — "don't write repo
+files, return findings in your final message" cost a Hamilton sub-agent both its hand-off messages when
+the parent completed first, and only the coordinator's overriding instruction saved 24 verdicts. A
+parent's output-hygiene preference never overrides the rule. Two companions in a tree several agents
+write concurrently: **commit NAMED PATHS, never `git add -A`** (an unrelated agent's `-A` swept
+swapped gate-arm artifacts into its commit and the deploy published old bytes over new data), and
+**namespace every helper file per agent — never bare `/tmp`**, which is shared between siblings and
+once made an extractor print a stale 211 record as the requested page.
+
 **A flat curve from pass 1 is a finding about the sweep, not about the area.** Three passes that each surface
 nothing, in an area with 60,000 people and a recreation department, means the modality set was too narrow.
 
@@ -477,7 +607,59 @@ whichever modalities you happened to start with. A pass that only repeats earlie
    community index reported no Down syndrome association (the school boards' SEAC lists have one), and no
    adult dual-diagnosis provider (there is one, on the *neighbouring region's* healthline).
 
+   **⚠ THE ABSENCE BAR, as the resume wave measured it (v1.14; full record
+   `notes/w0p2b_runbook_items.md`).** Every absence in this wave that was asserted in Peel was later
+   refuted — five times — so before a cell ships as verified-absent:
+   - **Name the GRAIN.** An absence is valid only at the grain its source actually covers. Three
+     complete transit fare tables do not settle "the service area" where the area runs eight systems;
+     healthline enumerations do not settle "Simcoe County" where three municipalities sit in the
+     **Central** health region. State the grain in the disposition, not just the method.
+   - **A universal service is not an absence.** "No programme keyed to disability" and "no help
+     available" are different findings, and the second is what the family needs (Vaughan clears every
+     residential windrow free, recorded twice as an absence).
+   - **Own-site leg over the named-and-checked list.** Enumerate the PROVIDER SET first — "which
+     agencies could plausibly run this?" — then sweep each provider's own surface **including its
+     sitemap**, not just its service pages. Index records are not a substitute for provider sites.
+   - **A provider registry is not currency evidence.** Third-party registries update on the
+     *registry's* schedule: grade them STRONG for existence and catchment, **WEAK for currency**
+     (~95 registry-listed clinicians, 30 at a site closed five months earlier). Currency needs a
+     first-party dated artifact — and note that a carried agency's own LIVE page can itself be the
+     stale source, so **check a routing page's DESTINATION, not that it 200s**.
+   - **Read eligibility on every record — the 37% measurement.** A keyword-driven index sweep misses
+     about a third of relevant records: 56 of 153 disability-hooked Red Book records carry no
+     disability keyword in name, classification or tag. In a full enumeration the eligibility field is
+     read per record, never reached by disability-term search — and the hook may exist only in the
+     **funder's** record, never on the operator's site.
+
    **Techniques that paid for themselves in E0c — try these before concluding a source is unreachable:**
+   - **⚠ A FETCH IS VERIFIED BY ITS BODY, NEVER BY ITS STATUS (v1.14).** Four measured variants of the
+     blocked-200: a jina/proxy 200 carrying only **navigation chrome** (a browser got 40,858 chars from
+     the same URL), a jina 200 carrying a **Cloudflare interstitial** that reads like a successful read,
+     a bare 200 with a **zero-byte body**, and a `wp-json` 200 returning **raw Divi shortcodes**. A jina
+     403 or challenge likewise says nothing about the target. Treat every 200 as unverified until its
+     body contains content you can quote; add **`curl --compressed`** to the default probe (some
+     municipal hosts return raw gzip without it, and the binary reads exactly like a block).
+   - **Registries settle liveness; domain probes don't (v1.14).** When a domain probe fails, the next
+     step is a REGISTRY — Wayback CDX, CRA/CanadaHelps, healthline — not another domain probe: five
+     "dead org" calls were refuted that way and the one true death was registry-dated. Before recording
+     a dissolution, look for a **live successor** (a "dissolved" United Way had merged, same office).
+   - **Enumerate a register; never grep it for the area name (v1.14).** A place-name scan of
+     O. Reg. 398/93 found no York agency; the full 216-item enumeration found three delivering into
+     York, one with no scoping clause at all. When a register lists ENTITIES and you need COVERAGE,
+     only enumeration answers the question.
+   - **A taxonomy NULL needs the sister index's same node checked (v1.14).** 211central's
+     disability-transportation node returns zero York records; centralhealthline returns six — and
+     211central holds two of them, untagged. One index is not the network. Related: **healthline
+     listing pages render TWO alphabetical runs under one heading, and the restart IS the region
+     boundary** — reading them as one list turned 6 in-York records into 27.
+   - **WordPress `wp-json` REST beats site search and costs no WebSearch budget (v1.14).** Order to
+     try: `curl` the `wp-json` → the same call **same-origin from inside a browser** (a WAF that 403s
+     the shell filters on client fingerprint, not path) → browser DOM `textContent`. The API also gives
+     real paths where guessed ones 404, and `modified` dates for free.
+   - **Ontario publishes ADP VENDOR registries as open data (v1.14)** — data.ontario.ca CKAN, 13 CSVs
+     by device class, ~4,900 rows with a City column and a refresh date. A standing source for every
+     area's provincial-programme → local-delivery-agent modality (the ministry publishes no list of
+     *authorizers*; that is not true of vendors).
    - **`https://r.jina.ai/<url>` extracts text from PDFs and clears most 403s.** Direct PDF fetches return
      unparsed binary. **The inner scheme must stay `https` — `r.jina.ai/http://…` fails with 422 every
      time.** That one detail opened two anchor-provider sites that had 403'd across three passes.
@@ -587,6 +769,28 @@ because at 41 areas an optional step is an omitted one.
      regional system. None of those is a row; each one changes how every row must be written.
    - Its standard for a grid: ***"An inventory that is silent where the landscape is empty cannot be
      distinguished from one that didn't look."***
+   - **⚠ THE CRITIC AUDITS THE LOOP'S OWN WORK, NOT ONLY THE WORLD (v1.14; full record
+     `notes/w0p2b_runbook_items.md`).** By the third loop the error rate moves from the landscape to
+     the *artefacts*: a ratified condition whose paste never happened, an adjudication that closed an
+     axis its own cited evidence left open, a merge directive with two ids transposed, three
+     finder-dispositioned notes silently promoted to SHIP. All four were caught only because the
+     critic was told to look. **Every adjudication that imposes a condition names the file and field
+     the condition lands in, and the next loop's first act is to verify it landed** — a ratified
+     condition without an owner is not a condition. Freeze the pool before invoking the critic: the
+     ≤2-new-finds test means nothing against a still-yielding sweep.
+   - **⚠ THE CATEGORY AXES ARE A SHARED, ACCUMULATING CHECKLIST ACROSS AREAS (v1.14)** — not a
+     per-area brainstorm. Run every standing axis, and append any new one this area produces:
+     **Indigenous · francophone** *(designation is a legal status — check the regulation; a French
+     **referral notice** on a site reads to a keyword sweep exactly like a French service claim)* **·
+     EarlyON specialized · fee-for-service · epilepsy / condition associations · home-delivered meals ·
+     SEAC rosters · volunteer transport · adapted sport · hospice-palliative under-65** *(with the
+     illness-vs-disability scope test)* **· sexuality / relationships · justice · emergency-services
+     registries · DTC/RDSP help · food security with a disability hook · service-dog organisations ·
+     military-family / MFRC · institutions as provider surfaces** (a base, a school board, a college,
+     a home-grown charity each run services and none appears in any index as a provider). **The
+     stigmatised-class rule:** for sexuality, abuse-prevention and justice involvement the indexes
+     structurally under-recall — eleven live Peel programmes appeared in none of four indexes — so an
+     **own-site read of the obvious provider set is a required leg** before any absence ships there.
 4. **Disposition every finding like any other candidate** — through Phase C's relevance gate and six-test bar.
    A critic finding is a candidate, not a row.
 
@@ -595,6 +799,29 @@ because at 41 areas an optional step is an omitted one.
 
 ### Phase C — Classification & quality gate
 **Goal:** every candidate is correctly typed and clears the trust bar before any depth work.
+
+**⚠ CANDIDATE-HANDLING RULES (v1.14; full record `notes/w0p2b_runbook_items.md`).**
+- **A CORRECTION MUST QUOTE BOTH SIDES — the source's claim AND the carried row's current value.**
+  Hamilton characterised rows from one-line inventory summaries while `data/programs.csv` sat on disk
+  the whole sweep; the critic diffed all 15 corrections against the data and **refuted 6**, one of
+  which pointed the *opposite* way to the truth. A correction is a claim about a difference, and a
+  difference cannot be evidenced from one side.
+- **Timestamp the diff — any negative disk claim older than the last commit is unverified.** Measured
+  four times in one day across four agents; `git log --oneline -- <path>` is the one-line guard.
+  Annotate a stale claim where it stands rather than quietly correcting it. The rule is hardest to
+  remember **when the finding feels important** — so a defect claim about a shipped row gets the
+  cheapest check FIRST, not last.
+- **Register `cand_id`s are append-only and FROZEN before anything cites them** — positional ids that
+  re-pointed 274→288 mid-critique left every by-id citation in the first critic's report dangling.
+  Cite by name until frozen.
+- **Consume every enumeration you pull.** When a source hands you a complete list, the register must
+  account for every item — held, dispositioned or explicitly deferred — or the enumeration was
+  decoration (46 Peel-tagged programmes; the register held 3).
+- **Report NO-ELIGIBILITY-PROSE by KIND and DISPOSITION, never as one number** — 14 flagged Simcoe
+  records decomposed to 5 corrections, 3 routing bodies where catchment is the right test, 2
+  income-only rows that ship *because* they have no disability gate, 2 verification threads, and
+  absences, which have no prose by definition. The aggregate is alarming and wrong.
+
 **Steps:**
 1. **Classify each candidate into one of three kinds:**
    - **Kind 1 — genuine local *program*:** a rule-based benefit with eligibility + value, created/funded/rule-set end-to-end by the municipality. Becomes a **program record** scoped to this locale.
@@ -639,7 +866,9 @@ written down, per area, with a source and a date.
 3. Record every cell you cannot fill in `notes/coverage_grid_dispositions.csv` as a **verified absence with
    the source and the date**, and say where the need routes instead when you know: *"no municipal recreation
    subsidy in Wellesley; the township routes residents to Jumpstart — township recreation page, 2026-09-02."*
-   That is an answer the model can give. A blank cell is not.
+   That is an answer the model can give. A blank cell is not. **Every absence must clear the absence
+   bar in Phase B step 0 (v1.14) — name its GRAIN, survive an own-site leg over the enumerated
+   provider set, and distinguish "no programme keyed to disability" from "no help available".**
 4. **Run the symmetry audit across this area and every covered one**, and resolve every flag — a row, a
    verified absence, or an explained structural difference:
    ```
@@ -830,6 +1059,16 @@ An area is "done" when **every shipped entity** clears the bars below. These are
       classifies into that area. *(Added W0 after `audit_coverage_symmetry.py` was found taking
       `disposition=row` on trust: nine Halton cells read green with nothing behind them, HARP
       among them, because findings had been recorded where shipped rows belong.)*
+- [ ] **Before authoring ANY org, `data/` was checked for "do we already carry this body under
+      another area?"** *(Added v1.14; full record `notes/w0p2b_runbook_items.md`. Area-by-area
+      onboarding writes catchments from the onboarding area's perspective — measured at ~18% of one
+      provider sample: Karis scoped Hamilton-only while serving 11 in-scope areas, Bob Rumball scoped
+      Milton while the main campus is North York — and it recurred in every area after.)*
+- [ ] **Catchment fixes made as PER-ROW verdicts, never as a sweep.** *(Added v1.14: 17 of ~22 Simcoe
+      rows omitted the separated cities, but FIVE were genuinely sub-county and a blanket "add
+      Barrie/Orillia" pass would have corrupted them — including two specialized-transit rows where
+      the wrong catchment books a family a ride that will not come. The fix can over-claim exactly as
+      the original under-claimed.)*
 - [ ] Every phone-only fact logged in `notes/phone_ledger.md`.
 - [ ] Every local program resolves to exactly **one** service area; every local resource to **at least one** (several = duplicated, and declared); every interaction to core or one area (allowlist/override entries reasoned).
 - [ ] Rendered artifacts rebuilt **via `scripts/regenerate_artifacts.sh`**; the new `alpha_context_slice_<slug>.txt` is tracked at **both** the root and `web/prompt/`; token budget in range.

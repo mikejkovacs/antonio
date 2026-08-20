@@ -1,6 +1,13 @@
 # Method findings from the W0 Part 2 RESUME sessions — for the NEXT versioned runbook edit
 (One edit at close-out, same discipline as notes/w0p2_runbook_items.md → v1.13.)
 
+> **Numbering here is PER-APPEND, not global** — area orchestrators appended their findings with their
+> own numbering, so several numbers appear twice (12, 13, 14, 15, 16, 17–23) meaning different items.
+> Numbers are NOT reassigned: citations exist against them. **The canonical consolidation is the
+> runbook v1.14 changelog entry** (`landscape_onboarding_runbook.md`), which disambiguates the
+> duplicates by tagging the second occurrence "-region". Cite items from this file by number **plus a
+> quoted phrase**, never by number alone.
+
 1. **A jina/proxy 200 with navigation-only content is a BLOCKED fetch, not a thin page** (measured,
    vaughan.ca: r.jina.ai returned 200 with chrome only; a real browser got 40,858 chars from the
    same URL). An agent trusting the proxy body would have written a false "page is empty".
