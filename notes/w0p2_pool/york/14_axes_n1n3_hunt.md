@@ -127,11 +127,29 @@ page was explicitly unpaginated. Treated as genuine enumerations.
    Botsford Place's own record says "**Not wheelchair accessible**". The category is not the filter;
    the prose is.
 
-### ⚠ What I did NOT do on N1 (so a truncated hunt is distinguishable from a converged one)
-- **`211central.ca` was NOT independently walked.** The brief asked for it as a cross-check. I drove
-  centralhealthline's taxonomy instead (which shares the AIRS/CIOC-style backbone) and judged the
-  marginal return low once the first-party CILT roster was in hand. **This is my one unrun
-  instruction on N1** and it is the place a missed non-ASAC provider would hide.
+### ⚠ 211central.ca — ATTEMPTED, NOT COMPLETED (my one incomplete instruction; recorded, not glossed)
+The brief asked for `211central.ca` as a cross-check on centralhealthline. What I did and what
+stopped me:
+- **WebSearch** `211central.ca attendant services supportive housing physical disability York Region
+  Ontario` → returned record URLs in the form `211central.ca/record/<id>/` and confirmed 211central
+  carries attendant/supportive-housing records (e.g. **North Yorkers for Disabled Persons**, record
+  94141472) — i.e. **the index exists and is populated for this service class.**
+- **WebFetch** `211central.ca/search/?q=attendant%20services&location=York%20Region` → **NOT a valid
+  search URL.** Returned the search *interface*, no results, no count.
+- **Browser pane** `211central.ca/search/?search=attendant&location=Richmond Hill, ON` → the query
+  string is **not honoured**; the page renders the empty search form. Its interface is a **JS
+  topic/keyword UI** (20+ topics incl. "Accessibility", plus Located-Near vs Serving, language and
+  distance filters). Driving it to a genuine enumeration means form-filling per topic per
+  municipality and establishing its result cap empirically — **several times the cost of the
+  centralhealthline walk**, which I had already completed.
+- **I stopped there.** ⚠ **So this is an ATTEMPTED-AND-INCOMPLETE cross-check, not a verified
+  absence.** I make **no claim** that 211central holds nothing further. It is the single most likely
+  place a **non-ASAC** York attendant or supportive-housing provider is hiding, and it is the first
+  thing the next agent on this axis should do. (Note the two non-ASAC finds I *did* get —
+  Victoria House and Botsford Place — came from centralhealthline, which proves the point that the
+  registries are not subsets of the CILT roster.)
+
+### ⚠ Other things I did NOT do on N1
 - I did not open the 73 private home-care records under node 10363 individually.
 - No phone lane (8 items logged to the ledger instead).
 - No Wayback CDX — **not needed for any claim I made, and not tested for availability**, so I make
@@ -158,21 +176,50 @@ promoting into this record because they are cross-cutting tooling facts:
 
 ---
 
-## AXIS N3 — sub-agent B
-Status and roll-up recorded in the extract §N3; its own queries, caps, blocks and absences are in
-`14_sub_b_n3.md` §HUNT RECORD.
+## AXIS N3 — sub-agent B (complete). My own legs: none — delegated in full.
+Full queries, caps, blocks and absences in `14_sub_b_n3.md` §HUNT RECORD. Promoted here because
+they are cross-cutting:
+- **Two COMPLETE enumerations, both address-filtered:** MyCommunityHub's REST API (**all 1,136
+  programmes**; cap re-confirmed at **500/request**, only `pageNumber` paginates; `category.id 1 =
+  Camps`) and the Ontario Camps Association directory (**all 468 records downloaded via sitemap** —
+  **the JS camp finder was never touched, so no result cap applies**). ⚠ MyCommunityHub's
+  `totalCount` has moved **1,132 → 1,137** since finder 07 measured it.
+- ⚠ **`ontariocamps.ca` is the WRONG DOMAIN** — curl 000, r.jina.ai 422, WebFetch ECONNREFUSED.
+  **The live directory is `ontariocampsassociation.ca`.** A finder who probed the first and stopped
+  would have recorded a false absence for the entire camp axis.
+- ⚠ **`dani.org` returns HTTP 200 serving a TRAVEL BLOG** (live domain `dani-toronto.com`) —
+  **the third "200 is not liveness" case in this one area sweep**, after `ldayr.org` (casino page)
+  and `yorkworks.ca` (closed 2021, still in every YRDSB footer).
+- **The axis premise, measured:** Community Living Toronto's MyCommunityHub agency record carries
+  **M5R 2S7**, so an operator-postal filter puts Shadow Lake in Toronto — and **36 of 91
+  York-facility programmes (40%) have an out-of-York operator.**
+- **OCA's `supports` taxonomy is self-declared accommodation, not eligibility prose** — ranking by
+  node count would have ranked the two real finds **last**.
+- **Five OCA records matched a York place-name but resolved outside York; one is slugged "Richmond
+  Hill" for a Vaughan address. Only the street address is reliable.**
 
 ---
 
 ## WEB SEARCH BUDGET
-**I did NOT run out of WebSearch budget.** My own WebSearch usage was **3 calls**; sub-agent A
-declared **1**; sub-agent B's count is in its file. The agent-tree total is nowhere near the ~200
-ceiling. **This sweep was not truncated by search budget** — it was bounded by the one unrun
-instruction named above (211central) and by nothing else.
+**I did NOT run out of WebSearch budget, and neither did either sub-agent.** My own usage: **4
+WebSearch calls.** Sub-agent A declared **1**. Sub-agent B declared **3**. **Agent-tree total ≈ 8
+against a ~200 ceiling** — not remotely a constraint.
+**This sweep was NOT truncated by search budget.** Its one incomplete item is the 211central
+cross-check recorded above, and that was a cost/benefit judgement, not a budget wall.
 
-## MY OWN TOOL-CALL COUNT
-**~46 tool calls** (excluding the two sub-agents' own, which they declare separately):
-17 Bash · 8 WebFetch · 3 WebSearch · 2 Read · 1 ToolSearch · 7 browser-pane calls
-(`preview_start`, `get_page_text` ×2, `computer wait`, `navigate`, `javascript_tool` ×7 — of which
-**5 were the failed in-page inflate attempts**) · 6 Write/Edit on my own output files ·
-2 Agent spawns. Roughly 45 minutes of wall time.
+## TOOL-CALL COUNTS
+- **Me: ~55 tool calls.** 21 Bash · 10 WebFetch · 4 WebSearch · 3 Read · 1 ToolSearch · 9
+  browser-pane calls (`preview_start`, `navigate` ×2, `get_page_text` ×3, `computer wait`,
+  `javascript_tool` ×7 — **5 of which were the failed in-page inflate attempts**, recorded so
+  nobody repeats them) · 10 Write/Edit across my five output files · 2 Agent spawns.
+  Roughly **60 minutes** of wall time.
+- **Sub-agent A (N2): ~60 tool calls declared** (≈110 distinct HTTP fetches), 1 WebSearch, no
+  sub-agents. Completed.
+- **Sub-agent B (N3): ~60 tool calls declared**, 3 WebSearch, no sub-agents. Completed.
+- **Agent-tree total: ~175 tool calls.**
+
+## FILES WRITTEN (nothing under `data/` was touched)
+`14_axes_n1n3.md` · `14_axes_n1n3_extract.md` · `14_axes_n1n3_hunt.md` ·
+`00_corrections_14_axes.md` · `notes/phone_ledger.md` (appended, 3 blocks, 19 items) ·
+`14_sub_a_n2.md` and `14_sub_b_n3.md` (written by the sub-agents; **I read both back myself**
+rather than trusting their summaries, per the brief).

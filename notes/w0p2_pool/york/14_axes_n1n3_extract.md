@@ -8,6 +8,32 @@ Judged ALREADY_CARRIED against `00_inventory_york.md` **and** a direct read of `
 signal. Records resting only on a registry "Last Updated" are marked NEEDS-VERIFICATION, per the
 Y080 lesson and critic S2-1.
 
+## COUNTS — 33 records across the three axes
+
+| | N1 attendant/housing | N2 board→employment | N3 camps | **Total** |
+|---|---|---|---|---|
+| **SHIP** | 6 | 6 | 2 | **14** |
+| **NEEDS-VERIFICATION** | 2 | 1 | 3 | **6** |
+| **DEPTH** | 2 | 3 | 1 | **6** |
+| **OUT-OF-SCOPE** | 1 | — | 1 (a class of 19 + 2 boundary cases) | **2 blocks** |
+| **VERIFIED ABSENCE** | 3 | 4 | 6 | **13** |
+| **CORRECTION** | 6 (N1-C1…C6) | 5 (N2-C1…C5) | 6 (N3-C1…C6) | **17** |
+| **PHONE items logged** | 8 | 5 | 6 | **19** |
+
+**All three axes were live, and none was a one-find axis.** The critic found one thing on each;
+each produced between two and six shippable records plus a correction set. The misses were
+systematic, exactly as the critic predicted.
+
+**The three highest-value records, by what they change for a family:**
+1. **Kayla's Children Centre** (N3, record 25) — an entire disability children's centre in Vaughan,
+   invisible to eleven finders, carrying a **CWELCC-capped camp fee (82% off, ~$2,700/summer)** and
+   a **$50/night overnight respite apartment**.
+2. **The complete ASAC provider enumeration** (N1, record N1-0) — two organisations, nine York
+   sites, behind a door Antonio already carries and had nothing behind.
+3. **Tony Wong Place's age band moving 55+ → 30+** between guide editions (N1, record 7) — the
+   currency rule paying for itself inside a single record, and the strongest concrete argument for
+   the critic's S2-1 backfill.
+
 ---
 
 ## AXIS N1 — ATTENDANT SERVICES / PHYSICAL-DISABILITY SUPPORTIVE HOUSING, LOCAL DELIVERY
@@ -270,4 +296,78 @@ SUGGESTED_DISPOSITION: **ABSENCE / CORRECTION.** If any Antonio row or prose eve
 4. **Conseil scolaire Viamonde publishes no disability-specific transition-to-employment program** — METHOD: sitemap enumeration; its co-op/PAJO eligibility is age/credit-based with no disability hook.
 
 ## AXIS N3 — DISABILITY CAMPS BY FACILITY GEOGRAPHY, OPERATOR-BLIND
-*(Sub-agent B, file `14_sub_b_n3.md`. Same.)*
+*(Sub-agent B, `14_sub_b_n3.md`, 696 lines — COMPLETED; declared ≈60 tool calls, 3 WebSearch, no
+sub-agents. **I read the file back myself**, in full for the Kayla's and Shadow Lake blocks.)*
+
+**⭐ THE AXIS PREMISE WAS PROVED, MEASURABLY.** Community Living Toronto's MyCommunityHub agency
+record carries postal **M5R 2S7** — so any operator-postal filter puts Shadow Lake in Toronto, which
+is exactly how eleven finders missed it. **36 of the 91 York-facility programmes (40%) have an
+out-of-York operator.** Operator-blind, facility-address enumeration was not a refinement; it was
+the only method that could have worked.
+
+**METHOD — two complete enumerations, both filtered on facility address, never operator name:**
+· **MyCommunityHub REST API** — all **1,136 programmes** retrieved (cap re-confirmed at 500/request;
+only `pageNumber` paginates); `category.id 1 = "Camps"`; cross-cut by taxonomy node **and** by name;
+all 5 address-null camp records read by hand. ⚠ `totalCount` has moved **1,132 → 1,137** since
+finder 07 measured it. · **Ontario Camps Association** — **all 468 camp records downloaded via
+sitemap** and parsed for address, postal code and the 16-node `supports` taxonomy. **The JS camp
+finder was never touched, so no result cap applies.**
+
+### 25. ⭐⭐ Kayla's Children Centre (formerly Zareinu Educational Centre) — 36 Atkinson Ave, Thornhill (Vaughan) L4J 8C9
+**THE LARGEST SINGLE MISS THE WHOLE SWEEP FOUND — and it is an organisation, not a camp.**
+DISABILITY_HOOK: QUOTED first-party (`/about/`, page-dated **2026-05-28**) — "Kayla's Children Centre is a school, therapy clinic, recreation and respite centre, and camp for **children with disabilities and complex medical needs**. Our centre supports **children aged 6 weeks to 21 years**…" Programme list, quoted: "a licensed daycare and specialized school; an accredited high school; an on-site therapy clinic; early intervention for infants; **overnight and weekend respite**; adapted sports; life skills programs for teens; a state-of-the-art hydrotherapy pool."
+AGES: **6 weeks to 21 years** — the widest band any camp in this sweep publishes, and it reaches **infants**.
+⭐ **THE MOST VALUABLE NUMBER ON THIS AXIS — CWELCC AS A CAMP SUBSIDY.** KCC's daycare licence pulls its camp inside the **Canada-Wide Early Learning and Child Care** fee cap. Quoted from `/respite-camp/`: "**Fees covered as part of the CWELCC subsidy system for students under 6.**" The published 2026 table: Camp18 Main Division Session 1 (**June 30 – July 31, 2026**) = **$585 at the CWELCC rate (ages 2–5) vs $3,312 at age 6+** — **an 82% reduction, ~$2,700 per child per summer.** Session 2 $233.75 vs $1,325; Bonus Week $115 vs $800.
+**Antonio's coverage checklist has a `camp_subsidy` cell. CWELCC-as-camp-subsidy is a route into it that NO finder on this sweep named.**
+⭐ **Camp Lionheart** — a brand-new **overnight** camp, first season 2026: Main Division **Aug 3–13, 2026, $2,500**; Adventure Teen **Aug 17–25, 2026, $2,000**. Facility is **Muskoka** (the 750-acre former Camp Tamarack, purchased per a dated **CNW release, VAUGHAN ON, Feb 21 2025** — "the only Jewish overnight camp for children with disabilities and complex medical needs in the country"); **operator and intake are Vaughan** — the mirror image of Shadow Lake, in scope under the brief's "bodies serving the area from outside it" rule.
+⭐ **A PRICED OVERNIGHT RESPITE BED IN VAUGHAN.** `/respite-apartment/` is a **live payment form**: "Respite Apartment Payment … **Cost Per Night … Price: $50.00 CAD**", card-expiry years 2026→2045 (currently transacting). `/respite/` (dated 2025-10-20): "**weekly sleepovers in our respite apartment**". `/respite-camp/`: "Purim and Passover respite • **$90/day**; June respite • **$360**".
+**This answers York's `respite_provider` cell from a THIRD direction** — Y002 (Respite Now) is in-home matching, Shadow Lake is out-of-home overnight camp, **KCC is a weekly overnight respite apartment at a published nightly rate. Antonio carries none of the three.**
+ALSO ON SITE (for whoever owns provider depth): licensed therapeutic daycare · specialized day school + accredited high school · therapy clinic (PT incl. CME-MEDEK, OT, SLP, ABA, music therapy) · early intervention for infants · hydrotherapy pool with adapted swim lessons · sensory gym · accessible playground · a scholarship fund.
+CONTACT: 36 Atkinson Avenue, Thornhill ON **L4J 8C9** · **905-738-5542** · office@kaylaschildrencentre.org · **Charitable Reg. No. 12646 2332 RR0001** (entity test passes on the registration, not on a directory echo).
+CURRENCY_EVIDENCE: **five independently dated first-party artefacts** — `/about/` 2026-05-28 · `/intake/` + `/new-camper/` 2026-06-24 · `/lionheart-medical/` 2026-04-28 · `/fees/` 2026-02-20 · `/camp/` 2026-01-16 — plus a complete 2026 fee schedule with 2026 session dates and a live payment form.
+ALREADY_CARRIED: **no** — absent from the inventory **and** from the pool (critic 2's own name-presence grep explicitly tested "Kayla/Zareinu" and found nothing).
+SUGGESTED_DISPOSITION: **SHIP — the ORGANISATION plus programme rows** for Camp18 Day Camp (with the CWELCC rate), Camp Lionheart Overnight, and the respite apartment / respite camp.
+⚠ **ONE GATE NOT TO ASSERT EITHER WAY:** the intake form asks "My child has at least one Jewish parent — Yes/No" and "Jewish Community Affiliation". **The site nowhere states this is a gate and the OCA listing declares no religious restriction.** A caregiver deserves to know the question is asked; whether affiliation is *required* is a **PHONE** item. Do not assert it in a row in either direction.
+
+### 26. ⭐ Shadow Lake Centre (Community Living Toronto) — 15041 Ninth Line, Whitchurch-Stouffville L4A 3E4
+**Extended from the critic's entity record to a bookable, priced, dated calendar.**
+· **2026 fee schedule, first-party — a SIX-tier summer support ladder: 1:1 $5,500 → 8:1 $2,250.** ⚠ **MyCommunityHub lists only the 8:1 tier — pricing a family off the platform understates top-support summer by 2.4×.** Year-round: week 1:1 $3,750 → 5:1 $2,200; weekend 1:1 $2,000 → 5:1 $1,000.
+· **A full Sep–Dec 2026 session calendar** (4 week-long + 5 weekend) = **a standing year-round overnight respite calendar**, Passport-spendable via MCH → MyDirectPlan.
+· ⚠ **Every 1:1 session is `Closed` for the entire fall**; 3:1/4:1/5:1 remain open. **The high-support tier sells out by mid-August** — a scheduling fact worth more to a family than the price.
+· **PA Day Camp — $75/day, 8am–5pm, ages 5+, all abilities; 2026 dates Jan 30 / Jun 5 / Jun 26 — exists ONLY on the operator site, not the platform**, and books by phone.
+· ⚠ **SUBSIDY IS A NEGATIVE, and the two sources contradict each other:** Shadow Lake's own page says "**Financial assistance through Shadow Lake is not available at this time**" and routes families to an external fund (record 27) **whose own page says it is paused until October 2026 — while Shadow Lake still advertises a Sept 30 deadline.** Do not tell a family a subsidy exists.
+CURRENCY: May 2026 newsletter + a 2026 health-and-safety page + live registration windows.
+SUGGESTED_DISPOSITION: **SHIP**
+
+### 27. Choices that Can Change Lives Fund (Community Living Toronto)
+The subsidy door Shadow Lake's own fee page names. **Fails test 3 — no documented catchment**, and its page says it is **paused until October 2026**.
+SUGGESTED_DISPOSITION: **NEEDS-VERIFICATION**
+
+### 28. Kerry's Place Autism Services — York camps, 17345 Leslie St, Newmarket L3Y 0A4
+SUGGESTED_DISPOSITION: **DEPTH** — attach to the carried `loc_kerrys_place` as its York camp/respite offer.
+
+### 29. Camp Reena (Reena) — summer day camp, 927 Clark Ave W, Thornhill L4J 8C1
+⚠ **Fails test 4** — no eligibility prose. And note the address: **927 Clark Ave W is next door to 919 Clark Ave W**, the MoD attendant-services site in N1 record 3. Two different disability systems on one block, neither cross-referenced anywhere.
+SUGGESTED_DISPOSITION: **NEEDS-VERIFICATION** — the camp is real, dated and York-sited, but **it exists only on MyCommunityHub; Reena's own 57-page sitemap publishes no camp page at all.**
+
+### 30. Autism Ontario — Kids Camp (Camp AOK) & Adult Summer Program — postal-only "L4S 1L2"
+**Fails test 5** (no verifiable street address) and the facility is unconfirmed.
+SUGGESTED_DISPOSITION: **NEEDS-VERIFICATION**
+
+### 31. OUT-OF-SCOPE, recorded so nobody re-hunts them
+· **19 mainstream York camps that merely DECLARE accommodation** — a whole class, deliberately not shipped as rows; kept as routing knowledge. · **Forever Tyme Sanctuary** (14571 Warden Ave, Whitchurch-Stouffville L4A 3V7) — a single activity session, not a camp. · **Canada's Wonderland** (Vaughan L6A 1S6) as an Extend-A-Family **Waterloo Region** SEEDS destination — **a destination is not a facility**; logged deliberately as the boundary case of the operator-blind rule.
+
+### 32. VERIFIED ABSENCES on N3 (each with its method)
+1. **Easter Seals Ontario runs NO York camp** — only Merrywood (Perth) and Woodeden (London). METHOD: both OCA records read + operator site.
+2. **Reena publishes no camp page** — METHOD: full 57-page sitemap enumeration. Camp Reena exists only on MyCommunityHub.
+3. **DANI runs no camp today** — METHOD: full 19-page sitemap; the current offer is "Recreational Sundays".
+4. **No Camp Awakening / Extend-A-Family / Silent Voice / Bob Rumball / Variety Village / Holland Bloorview / Chai Lifeline / Zareinu-branded / Giant Steps / muscular-dystrophy / cerebral-palsy / spina-bifida camp in the OCA directory** — METHOD: grep of **all 468 downloaded records**, zero each.
+5. Oochigeas (Toronto M5T), Camp Kirk (Kirkfield), Camp Winston (Muskoka) — all confirmed **outside** York.
+6. **QUALIFIED, not an absence:** **YMCA Cedar Glen** is physically in **King Township** but both its OCA records declare **zero** disability supports → **PHONE item**, not a verified absence.
+
+### 33. ⚠ TOOLING TRAPS from N3 — four of them are the "200 is not liveness" family
+· **`ontariocamps.ca` is the WRONG DOMAIN** — refuses curl (000), r.jina.ai (422) and WebFetch (ECONNREFUSED). **The live directory is `ontariocampsassociation.ca`.**
+· ⚠ **`dani.org` returns HTTP 200 serving a TRAVEL BLOG** — the `ldayr.org` failure mode, hit a **third** time on this sweep. **The live domain is `dani-toronto.com`.**
+· **OCA's `supports` taxonomy is self-declared accommodation, NOT eligibility prose** — ranking by node count would have ranked the two real finds **last**.
+· **Neither the platform nor the operator site is complete alone** — Shadow Lake's PA-day camp exists only on the operator site; Camp Reena only on the platform. **"One index is not the network", measured twice on one axis.**
+· **Five OCA records matched a York place-name but resolved OUTSIDE York; one is slugged "Richmond Hill" for a Vaughan address. Only the street address is reliable** — the M/L rule generalised.

@@ -241,3 +241,69 @@ Learning Centre** (Keswick) · **Good Neighbour Project** · **L'Arche Daybreak*
 index nobody enumerated. ⚠ Also recorded so nobody re-hunts it: **STEAR** (YRDSB × Oak Valley
 Health skilled-trades co-op) is **OUT-OF-SCOPE — no disability hook in its eligibility prose**; it
 is open to Grades 11–12 generally.
+
+---
+
+# AXIS N3 CORRECTIONS (from sub-agent B; I read its file back and verified the quotes against it)
+
+## N3-C1 ⭐ `loc_kerrys_place` and the carried Reena row — camp/respite offers are missing, and the pool's whole camp picture was operator-filtered
+**The measured fact that justifies re-opening this:** Community Living Toronto's MyCommunityHub
+agency record carries postal **M5R 2S7**, so **any operator-postal filter puts Shadow Lake in
+Toronto** — and **36 of the 91 York-facility programmes (40%) have an out-of-York operator.**
+Every prior modality filtered on operator. **The `camp_subsidy` and `respite_provider` checklist
+cells were therefore assessed against a systematically incomplete camp set.**
+**Action:** attach Kerry's Place's York camp/respite offer to `loc_kerrys_place` as depth, and
+record against the carried Reena row that **Camp Reena exists only on MyCommunityHub — Reena's own
+57-page sitemap publishes no camp page at all.** **UNVERIFIED-AGAINST-ROW** for the specific fields:
+I did not diff `loc_kerrys_place`'s stored notes.
+
+## N3-C2 ⭐ MyCommunityHub UNDER-STATES Shadow Lake's price by 2.4× — a platform-vs-operator divergence that would misinform a family
+Shadow Lake's own site publishes a **six-tier** 2026 summer support ladder (**1:1 $5,500 → 8:1
+$2,250**). **MyCommunityHub lists only the 8:1 tier.** A family pricing an overnight respite week
+off the platform would budget **$2,250** for a child who actually needs 1:1 and costs **$5,500**.
+**Rule to carry:** for any camp, **the operator's fee page beats the booking platform**, and where
+Antonio cites a camp price it must say which support ratio it is for. Converse case on the same
+operator: **the PA Day Camp ($75/day, ages 5+, 2026 dates Jan 30 / Jun 5 / Jun 26) exists ONLY on
+the operator site and not on the platform.** Neither source is complete alone.
+
+## N3-C3 ⚠ Do not tell a family a Shadow Lake subsidy exists — the two sources contradict, and both are wrong in a different way
+Shadow Lake's own fee page, quoted: "**Financial assistance through Shadow Lake is not available at
+this time**", and it routes families to the **Choices that Can Change Lives Fund**. **That fund's
+own page says it is paused until October 2026 — while Shadow Lake still advertises a September 30
+deadline.** So the camp advertises a deadline for a fund that is not open.
+**Action:** ship the negative ("no subsidy through the camp at this time"), name the fund as a
+watch-item with its stated pause, and **do not publish the Sept 30 date** as if actionable.
+⚠ Also carry the **scheduling** fact, which matters more than price to a high-support family:
+**every 1:1 session is `Closed` for the whole of fall 2026** while 3:1/4:1/5:1 remain open — the
+top-support tier sells out by mid-August.
+
+## N3-C4 ⭐ CWELCC is a camp-subsidy route the `camp_subsidy` cell does not know about
+Kayla's Children Centre's daycare licence pulls its camp inside the **Canada-Wide Early Learning
+and Child Care** fee cap. Quoted first-party: "**Fees covered as part of the CWELCC subsidy system
+for students under 6.**" Effect on the published 2026 table: **$585 vs $3,312** for the same
+five-week session — **82% off, ~$2,700 per child per summer.**
+**This is a general mechanism, not a KCC quirk:** any disability camp run by a CWELCC-enrolled
+licensed child-care operator can carry the capped rate for ages 2–5. **Nobody on this sweep named
+it.** Recommend it be checked against every carried and candidate camp with a licensed-daycare
+operator, in York and in the other eleven areas. **UNVERIFIED-AGAINST-ROW** — this is a new
+mechanism, not a correction to a stored field.
+
+## N3-C5 ⚠ `dani.org` returns HTTP 200 serving a TRAVEL BLOG — the third "200 is not liveness" case on this sweep
+The live domain is **`dani-toronto.com`**. Alongside **`ldayr.org`** (200, casino page — still
+published by YRDSB) and **`yorkworks.ca`** (200, closed 2021-03-31 — still in every YRDSB footer),
+that is **three dead-or-hijacked domains returning 200 in one area sweep**. **The standing rule
+should be strengthened from a caution to a procedure: for any org whose only evidence is a domain,
+read the page content before recording the domain at all.**
+Related, and cheap to get wrong: **`ontariocamps.ca` is the WRONG DOMAIN** for the Ontario Camps
+Association — it refuses curl (000), r.jina.ai (422) and WebFetch (ECONNREFUSED). **The live
+directory is `ontariocampsassociation.ca`.** A finder who probed the first and stopped would have
+recorded a false absence for the entire camp axis.
+
+## N3-C6 The Ontario Camps Association `supports` taxonomy is self-declared ACCOMMODATION, not eligibility
+Ranking OCA records by `supports`-node count would have ranked **the two real finds LAST**. Nineteen
+mainstream York camps declare accommodation nodes and are **not** disability programs; Shadow Lake
+and Kayla's are. **The brief's test 4 applies to directory taxonomies exactly as it applies to
+titles: the eligibility prose is the filter.**
+Also: **five OCA records matched a York place-name but resolved outside York, and one is slugged
+"Richmond Hill" for a Vaughan address. Only the street address is reliable** — the M/L postal rule,
+generalised beyond postal codes to slugs and place-name fields.
