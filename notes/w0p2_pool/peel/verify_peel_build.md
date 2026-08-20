@@ -782,3 +782,169 @@ not-an-immediate-risk exclusion, and — crucially — a reserved non-justice-in
 That last detail opens the programme to a family whose relative is in crisis but has no criminal
 involvement, which the programme's own name would tell them they are excluded from.
 **P147: BUILD-PROGRAM, verified, own-site leg.**
+
+---
+
+# PART 4 — Peel's 28 grid disposition lines
+
+**Format.** `SHIP-WITH-ROW` = a row already exists in `data/` and the cell is discharged by editing
+it. `SHIP-WITH-NEW-ROW(n)` = the cell needs *n* new rows. `ABSENCE` = verified absent, with the
+method. `PHONE` = real but unpublished. Where a cell is settled in more than one direction, both are
+written — **Peel's municipal tier is three different countries and a single disposition per cell
+would be a lie in two of the three.**
+
+| # | cell | disposition | the line |
+|---:|---|---|---|
+| 1 | `discretionary_health_benefits` | **SHIP-WITH-ROW** | `prog_peel_disability_additional_benefits` — ODSP-only, four-item form menu, **no item-level dollar caps published** (the opposite of Toronto). DEPTH: the dead screening-tool instruction (REGRADE 4.8), the vision restriction for "ODSP dependent adults", the Accerta split for OW dental/denture/emergency eye care. |
+| 2 | `housing_stability_fund` | **SHIP-WITH-ROW** (label edit only) | Carried and **already pointing at the live pages** — REGRADE 3.1 refuted the "stale route" claim. Rename to the Region's own "Keep housing and avoid eviction" for searchability, not because anything is wrong. |
+| 3 | `property_tax_relief_disability` | **SHIP-WITH-NEW-ROW(3)** — *devolved* | **Not one regional programme with three counters: three municipal programmes with different amounts.** Caledon **$1,050** · Brampton **$590** · Mississauga **$571 (2025)**, indexed from $400 in 2018. Brampton's **replaces** rather than delivers the regional one (REGRADE 1.3 — the substantive survivor). Annual, Dec 31 deadline, already carried. |
+| 4 | `cohb_local_admin` | **SHIP-WITH-NEW-ROW(1)** | P172 — Canada-Ontario Housing Benefit, Peel local administration. Ship with the volume fact from P225: **COHB reached 31 households in 2024 against a centralized waiting list of 32,329.** A benefit that exists and effectively never arrives is a different answer from a benefit that exists. |
+| 5 | `residential_care_subsidy` | **SHIP-WITH-NEW-ROW(2)** | **Settled this run.** Oliver House **Housing With Supports** — see Part 3 for the full spec, the failed own-site leg, the "Not Wheelchair Accessible" fact and the two-gatekeeper route. The cell looked empty only because Peel does not use the words: `domiciliary` → 2 by-laws, `"residential care"` → **0 site-wide**. |
+| 6 | `rgi_housing_registry` | **SHIP-WITH-ROW** + DEPTH | Carried. DEPTH: **five** subsidy types, not one — including **portable subsidies that move with the person**, a materially different product from unit-linked RGI (REGRADE 5.2). 2026 income limits now published. The accessible/modified-unit stream was **already carried** — REGRADE 5.1 refuted. |
+| 7 | `home_accessibility_repair` | **PHONE** — not an absence, a phone question | Peel Renovates: four evidentiary legs (Wayback CDX shows a 301 vanity redirect with **no 200 in the record**; absent from a complete 3,349-URL sitemap and the A–Z; **zero site-wide hits for "Ontario Renovates"**; the successor housing index enumerates no repair programme). **The carried row already does the right thing** — `confidence: low`, no `apply_url`, and a plain-language "confirm by phone" — so this is documentation, not a correction (REGRADE 2.1 refuted). **905-793-9200.** |
+| 8 | `snow_or_yard_assistance` | **SHIP-WITH-NEW-ROW(3)** · **ABSENCE at the Region** | Three municipal programmes with **three different disability tests**. Caledon's **OMAP** (formerly the Snow Removal Assistance Program) is the operationally hardest — see the cluster-A verification for the exhaustible-fund mechanics. Mississauga's outdoor-maintenance subsidy and Brampton's Snow Removal Financial Assistance are the other two. Nothing at the Region. |
+| 9 | `specialized_transit` | **SHIP-WITH-ROW** + **NEW-ROW(1)** | TransHelp carried. New: the **Taxi Voucher Program** (P019). DEPTH: the operational layer — support-person travel, fares, **demerit points** (P179). Correction P224: **TransHelp will NOT be transferred to the lower-tier municipalities**, and a Specialized Transit Master Plan is in flight. |
+| 10 | `support_person_transit_card` | **ABSENCE OF THE ARTEFACT · ENTITLEMENT PRESENT ON ALL FOUR SYSTEMS** | See the spec below — this is the area's one genuinely two-sided cell. |
+| 11 | `low_income_transit_fare` | **SHIP-WITH-ROW** + DEPTH | Affordable Transit Program. Already covers all three municipalities (REGRADE 6.1 refuted the "expanded to Caledon" framing as new). DEPTH that genuinely applies: **single fares** from 2026-04-01 (previously monthly-pass only), the **GO Transit affordability pilot auto-enrolment** for adult monthly-pass holders, the **20-business-day decision SLA**, and the **youth 13–19 stream** the row does not carry. |
+| 12 | `recreation_fee_subsidy` | **SHIP-WITH-ROW ×2** · **ABSENCE in Caledon (verified)** | ActiveAssist Mississauga + Brampton, both carried and both **already exact** on amount, renewal interval and thresholds (REGRADE 7.1–7.4 all ALREADY-CARRIED). DEPTH: Mississauga's *"Effective May 1, 2026"* threshold label, and **Brampton accepts an ODSP drug benefit card as sole proof of income** — the disability route into an otherwise purely income-tested programme, and the single most useful line in the REGRADE. Plus Brampton's live backlog notice. **Caledon runs no fee subsidy and routes out** — already carried verbatim with its three named routes. |
+| 13 | `adapted_inclusive_recreation` | **SHIP-WITH-NEW-ROW(3+)** | Mississauga's **seven** adapted programmes + Recreation Support Program + Therapeutic Recreation (24 classes, 5 referral programmes) + NSTAL adult day programme + Sauga Stroke Breakers. Brampton's Integrated Support / Multi-Sensory Room / Participant Profile layer, 2:1 support. Caledon's adapted-vs-integrated split. DEPTH on `prog_caledon_support_inclusion`: **Participant Profile deadlines — courses 2 weeks, seasonal camps 1 week, summer camps by the start of June; late or incomplete = entry denied.** The most actionable single fact in the Peel material. |
+| 14 | `camp_subsidy` | **ABSENCE at the Region · ROUTED municipally** | `"camp subsidy"` → **0 site-wide** on `peelregion.ca`, checked 2026-08-19. The function exists through ActiveAssist and the municipal inclusion streams. **Search the function, not the label.** |
+| 15 | `public_health_dental` | **SPLIT: SHIP-WITH-NEW-ROW(1) for children · ABSENCE for adults 18–64** | Peel Public Health dental screening clinics serve children. **No adult 18–64 stream** — the opposite of Toronto's CDCP position, and a real difference a family moving between the two would hit. |
+| 16 | `homemaking_support` | **ABSENCE at the Region · PARTIAL via the bathing programme** | No homemaking programme. The Region's **bathing assistance programme at $10.56/hour** (Sheridan Villa) covers part of the function. ⚠ The Region's own care layer is filed under **Long Term Care** and reads as seniors — the disability hook must survive the build or the row does not ship (inclusion rule). |
+| 17 | `accessible_parking_municipal` | **THREE-WAY, and all three differ** | **Mississauga issues its own City permit** (P049). **Brampton does not** — *"The City of Brampton does not issue these permits, the Province of Ontario assumes this responsibility."* What Brampton has is a **privilege set**: free metered on-street parking, **2 am–6 am on-street parking for up to three hours** in a city that otherwise bans overnight on-street parking, driver-side-to-curb, and "no parking" zones (but not fire routes or no-stopping zones). **Caledon: administered centrally.** Do not author a Brampton issuance row — the provincial APP is already carried. |
+| 18 | `dso_office` | **SHIP-WITH-ROW** | DSOCWR, carried, + the Peel office address. |
+| 19 | `passport_agency` | **SHIP-WITH-ROW** | CWSDS, carried, + the Peel office address and the **age-5 respite gate**. |
+| 20 | `childrens_treatment_centre` | **SHIP-WITH-ROW** + **NEW-ROW(7)** | ErinoakKids carried as an organisation; **seven uncarried programmes** behind it — Family Support Fund, SSAH fund management, Independent Living, Respite (day + overnight, incl. the 18+ stream), ADRS, Transitions, Longo Family Resource Centres. Governed by the cluster-B verification. |
+| 21 | `oh_athome_branch` | **SHIP-WITH-ROW** + **CATCHMENT-EDIT** | **TWO regions, not one** — Mississauga Halton **and** Central West, three sources. A Peel family's home-care branch depends on where in Peel they live, and a single-branch row gives half of them the wrong number. |
+| 22 | `smartstart_or_child_access` | **SHIP-WITH-NEW-ROW(1)** | ErinoakKids **SmartStart Hub** for Peel, Halton and Dufferin (P193). |
+| 23 | `community_info_211` | **SHIP-WITH-CATCHMENT-EDIT** + **NEW-ROW(2–3)** | See Part 5. It is **a family of four directories, not "211"**, and `snipeel.ca` — **406 special-needs records against our 10** — is the disability one. Answering "call 2-1-1" alone sends a Peel family to the shallower door. |
+| 24 | `cmsm_social_services_office` | **SHIP-WITH-NEW-ROW(1)** | Service Peel counters, with published addresses and hours (P174). |
+| 25 | `community_legal_clinic` | **SHIP-WITH-ROW** | Carried, and the **catchment is CONFIRMED complete — Caledon included**. A negative that came back clean. |
+| 26 | `developmental_services_agency` | **SHIP-WITH-ROW** + **a large uncarried layer** | The anchor agencies are carried. Behind them: **Kerry's Place 46 Peel programmes** (Part 2), **BCCL's 8** (Part 1 B1), **Peel Behavioural Services' 5** (Part 1 B4), Community Living Mississauga's child-and-youth set, Mary Centre, Family Services of Peel. **This cell is "present" at organisation level and thin at programme level, and that gap is the area's defining shape.** |
+| 27 | `respite_provider` | **SHIP-WITH-ROWS** — **inverts Toronto's verified absence** | Peel has a **respite registry** (Peel Respite Services / CDRCP), **25 directory records**, **9 municipal beds**, ErinoakKids' day and overnight streams, **BCCL's MFTD Respite / Teen Scene / The Zone**, Kerry's Place's respite houses in the **Brampton-Peel Region** and its **Children's Respite Flexible Funding**, and CCS Respite Companionship. Toronto's verified absence does not generalise, and this is the proof. |
+| 28 | `family_hub` | **SHIP-WITH-NEW-ROW(1)** | `"family hub"` → **0 site-wide**; the service is **EarlyON** (P171), plus EarlyON Resource Consultants. **A grid cell named after another area's vocabulary reads as an absence.** |
+
+**Grid totals: 28 dispositioned. 26 settled either way; `home_accessibility_repair` is a phone
+question rather than a disposition; `property_tax_relief_disability` is settled but needs three rows
+where we carry one.**
+
+⚠ **The wave-wide warning, restated because it caught two cells in one area.**
+`residential_care_subsidy` and `family_hub` both looked empty **only because Peel uses different
+vocabulary from other service managers.** Search the function, not the label.
+
+## Cell 10 in full — `support_person_transit_card`, the honest disposition
+
+**Disposition: `ABSENCE-OF-ARTEFACT + ENTITLEMENT-PRESENT`. This is not a gap, and it is not a
+programme. It is a correction to an assumption we would otherwise import from Toronto and Halton.**
+
+**The finding, stated the way it should reach a family:** *there is no support-person card anywhere
+in Peel, and you do not need one.* The entitlement exists on **all four** transit systems — MiWay,
+Brampton Transit/Züm, Caledon transit and TransHelp — and on every one of them it is exercised **by
+telling the driver**, not by producing an artefact.
+
+**Quoted, MiWay:**
+> "If you're a CNIB card holder or a person with a disability travelling with a support person, **you
+> only pay a single fare**." · "A support person helps to provide assistance to a person with a
+> disability, such as helping you board or exit the bus, or securing your mobility aid." ·
+> "**Tell the operator when you board the bus** if you're travelling with a support person."
+
+Fare table, verbatim: *"Support person — you only need to pay a single fare."*
+**Brampton Transit:** *"A support person accompanying a passenger…"* travels free on conventional bus
+and Züm.
+
+**Method for the absence — this is the part that makes it a verified absence rather than a silence.**
+Full **sitemap enumeration of the MiWay subsite** (`wp-sitemap-posts-page-1.xml`, **40 pages**,
+LOADED-OK) established that `accessible-services` is the **only** accessibility page and that **no
+support-person or attendant-card page exists**; both fare pages were read; Brampton's and TransHelp's
+accessible-service and support-person pages were read; a targeted web search returned no application
+artefact. **No application artefact appears anywhere in Peel**, checked 2026-08-19 and re-confirmed
+against the same four URLs today.
+
+**Why this cell earns a disposition rather than a blank.** Toronto issues a **TTC Support Person
+Assistance Card**; Halton has **Burlington and Milton cards**. An assistant generalising from either
+will tell a Peel family to *"apply for a support person card"* — and there is nothing to apply for.
+**Wrong advice is worse than no advice here**, because the family goes looking for an application,
+fails to find one, and concludes the entitlement does not exist. It does.
+
+**Build shape:** carry this as **prose on the four transit rows**, not as a standalone row. The
+sentence a family needs is: *"Peel has no support-person card. On MiWay, Brampton Transit and Züm,
+and TransHelp, your support person travels on your single fare — just tell the driver when you
+board."*
+
+---
+
+# PART 5 — `loc_findhelp_211_central` → Peel: the CATCHMENT-EDIT spec
+
+**Disposition: `CATCHMENT-EDIT` on the existing row. Do NOT author a duplicate.** Register item
+**P126** is correctly classed `ALREADY-SHIPPED`.
+
+## The row set its own trigger, and Peel's retro pass has now met it
+
+The carried row's `notes` already say, verbatim:
+
+> "**CATCHMENT IS BROADER THAN THIS ROW: 211 Central also serves Durham, Peel and York — extend
+> `serves_municipalities` when those areas' retro passes disposition their `community_info_211`
+> cells, rather than authoring duplicates.**"
+
+Peel's `community_info_211` cell is now dispositioned (Part 4, cell 23). **The condition the row
+wrote for itself is met, and this edit is the discharge of it.** Worth noting as a pattern: a row
+that names its own future trigger is cheaper to maintain than one that silently goes stale.
+
+## Two sources, two framings, both live today — carry both
+
+**Leg 1 — the operator's own site.** `https://211central.ca/` **200 LOADED-OK 2026-08-20**, masthead
+verbatim:
+
+> "**211 Central — Serving Toronto and Durham, Peel and York Regions**"
+
+**Unqualified.** Under the own-site-leg rule this is the stronger evidence for the fact of service.
+
+**Leg 2 — the Peel directory's own record.** `https://peel.cioc.ca/record/CDR0286` **200 LOADED-OK
+2026-08-20**; *"Record #: CDR0286 · Last Modified: **09 Apr 2026** · Last Full Update: **09 Apr
+2026**"*. Areas Served, verbatim:
+
+> "Durham Region ; **Peel Region - Some services provided for residents of Peel** ; Toronto (City
+> of) ; York Region"
+
+And the partnership line, verbatim:
+
+> "In partnership with United Way Greater Toronto, Information Durham (United Way Durham Region),
+> **Peel Region** and York Region"
+
+**⚠ The qualifier must survive verbatim.** The operator says it serves Peel; the Peel directory says
+*"Some services provided for residents of Peel."* Those are not the same claim, and **extending the
+catchment without the qualifier would overstate the source.** Carry the operator's sentence as the
+catchment fact and the directory's qualifier as the hedge — that is the honest shape, and it happens
+to be the useful one, because the qualifier is what tells a caregiver why 211 may not know about a
+local Peel service.
+
+## The edit
+
+| field | from | to |
+|---|---|---|
+| `serves_municipalities` | `Toronto` | `Toronto\|Mississauga\|Brampton\|Caledon` |
+| `plain_language_summary` | *"**Toronto's 211 service** — … when a **Toronto** caregiver dials 211, this is who answers."* | Re-write for the four-municipality catchment. The Toronto Community Crisis Service dispatch role stays but must be marked **Toronto-only**, or a Peel caregiver will read it as available to them. |
+| `notes` | the "extend when those areas' retro passes disposition their cells" trigger | Replace with the discharge: extended to Peel on 2026-08-20 on the operator's own masthead, **with the Peel directory's qualifier "Some services provided for residents of Peel" carried verbatim**; Durham and York still pending their own areas' passes. |
+| `service_system_region` | `211 Central Region` | unchanged |
+| `last_verified_date` | `2026-08-19` | `2026-08-20` |
+
+**⚠ A phone discrepancy to settle before the edit lands.** The carried row holds toll-free
+**1-800-836-3238**; the Peel record publishes toll-free **1-877-330-3213** alongside
+**416-397-4636** and administration **416-392-4605**. Both cannot be the current toll-free line, or
+if both work they should both be carried. TTY **1-888-340-1001** agrees across both sources.
+**Verify before shipping the edit — a wrong toll-free number on an information-and-referral row is
+self-defeating.**
+
+## ⚑ The edit is necessary but NOT sufficient, and the row must say so
+
+**211 is not the disability-specific information service for Peel. `snipeel.ca` is.**
+
+The Peel Special Needs Services Directory carries **406 special-needs records against our 10**, and
+it is one of **four** directories a Peel family faces (Community Services · Early Learning and Child
+Care · **French Language Services** · **Special Needs Services**, all under Community Information
+Partners Peel / CDRCP). Extending 211's catchment and stopping there would leave an assistant
+answering *"call 2-1-1"* — **the shallower of the two doors** for a disability question in Peel.
+
+**So the catchment edit ships together with the SNIP / InfoPeel / CIPP rows** (register P124, P170,
+P125, P201 — entity resolution governed by the cluster-D verification, since those four may be one
+organisation wearing four names). **The cell is not discharged by the catchment edit alone.**
