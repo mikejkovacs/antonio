@@ -148,8 +148,8 @@ SOURCE_SECTION: (3) community transport
 
 ---
 
-### 9. Innisfil Transit — Fair Transit Program food-bank trips
-KIND: correction
+### 9. Innisfil Transit — FAIR TRANSIT PROGRAM (income-tested transit fare) ⚑ RE-DISPOSITIONED BY THE CRITIC
+KIND: program
 CATCHMENT: Town of Innisfil
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — the programme is described as removing financial barriers for **low-income** residents; **the eligibility test is published only inside the application PDF, not on the public page**. No disability hook is stated on the page.
 AGES: not stated
@@ -159,10 +159,10 @@ URLS: https://innisfil.ca/en/living-here/transit.aspx — LOADED-OK · https://o
 CONTACT: 705-436-3710 · inquiry@innisfil.ca
 CURRENCY_EVIDENCE: live municipal transit page
 FINDER_CONFIDENCE: medium
-ALREADY_CARRIED: yes — inventory carries "F.A.I.R. Innisfil"
-SUGGESTED_DISPOSITION: DEPTH
-RATIONALE: Operational detail on a row we already hold. **⚠ Also carries a REFUTATION:** news coverage describes an "**Essential Trips Assistance Program**" (Uber vouchers, four free trips to grocery stores, pharmacies, the Innisfil Food Bank and the Rizzardo Health and Wellness Centre). **The town's own live transit page does not mention it** — ended or folded into Fair Transit. **Do not ship the Essential Trips programme.**
-SOURCE_SECTION: (3) community transport
+ALREADY_CARRIED: **NO — CORRECTED 2026-08-19.** The original record read *"yes — inventory carries 'F.A.I.R. Innisfil'"*. **That was a NAME COLLISION, not a match.** `prog_innisfil_fair` is **Fee Assistance In Recreation** — a RECREATION fee subsidy (25% off, $200/participant/yr). This is the **Fair Transit Program**, a TRANSIT fare product. Two different programmes, two different departments, one similar name.
+SUGGESTED_DISPOSITION: **NEEDS-VERIFICATION** (was DEPTH)
+RATIONALE: ⚑ **This record REFUTES the sweep's own area-wide `low_income_transit_fare` absence.** It is an income-tested transit fare product inside the service area: 50% off ALL rides, exemption from the 30-rides-per-month cap, and two free return trips to the Innisfil Food Bank each month. The three-system enumeration (Barrie · Orillia · County LINX) is CONFIRMED accurate and still stands — but the **area-level** conclusion drawn from it does not, because Innisfil runs a seventh system nobody enumerated. **NEEDS-VERIFICATION rather than SHIP** because the eligibility test is published only inside the application PDF at `online.innisfil.ca/Transit`, which was never loaded — so tests 3 and 4 are unmet and there is no quoted eligibility prose. Note also the town page is a legacy `.aspx` URL; the relaunch warning applies (a 404 means "moved", not "ended"). **Also carries a separate REFUTATION:** news coverage describes an "Essential Trips Assistance Program" (Uber vouchers, four free trips to grocery stores, pharmacies, the Innisfil Food Bank and the Rizzardo Health and Wellness Centre) that **the town's own live transit page does not mention** — ended or folded into Fair Transit. **Do not ship the Essential Trips programme.**
+SOURCE_SECTION: (3) community transport · re-dispositioned by the adversarial critic, `10_critic.md` §4-A
 
 ---
 

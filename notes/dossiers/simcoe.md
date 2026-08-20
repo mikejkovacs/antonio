@@ -1,11 +1,13 @@
 # County of Simcoe — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
 
-**Status: SWEPT. Pool committed. Critic running at time of writing — §9 carries the verdict.**
+**Status: SWEPT · CRITIC RUN · NOT CONVERGED ON THE FIRST CRITIC PASS · re-swept on the named axes · CRITIC #2 RUNNING.** §9 carries the verdict.
 No rows built, no `data/` edits, no golden gate. This is a research + critic deliverable.
 
 Pool: `notes/w0p2_pool/simcoe/` (~1.4 MB, uncurated, with hunt records).
-Consolidated register: `notes/w0p2_pool/simcoe/simcoe_pool.csv` — **276 candidates (S001–S276)**,
-re-derivable at any time via `build_simcoe_register.py`.
+Consolidated register: `notes/w0p2_pool/simcoe/simcoe_pool.csv` — **308 candidates (S001–S308)**,
+re-derivable at any time via `build_simcoe_register.py`. Grown append-only: S277+ are the
+francophone gap-filler and the critic's own findings, folded in with **zero ids lost** and only two
+deliberate in-place corrections (S017's title, S267's disposition).
 
 ---
 
@@ -13,15 +15,15 @@ re-derivable at any time via `build_simcoe_register.py`.
 
 | | |
 |---|---|
-| Modalities run | **8 + 1 francophone gap-filler + adversarial critic** |
-| Agents | 9 finders + 7 declared sub-agents (4 more **refused** by a concurrency limiter, 1 **killed** mid-run) + 1 Fable critic |
+| Modalities run | **8 + francophone gap-filler + adversarial critic (+ critic #2 running)** |
+| Agents | 9 finders + 9 declared sub-agents (4 more **refused** by a concurrency limiter, 1 **killed** mid-run) + 2 Fable critics |
 | Tool calls (self-reported, comparable to E0c/E0d) | **~790** (see §7 — the number is a BOUND, not an efficiency) |
-| Candidates surfaced | **276**, consolidated and committed |
-| Dispositions | 124 SHIP · 59 NEEDS-VERIFICATION · 39 DEPTH · 29 ABSENCE · 15 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE |
-| Verification queue | **72 of 276 flagged `NO-ELIGIBILITY-PROSE` (26%)** — against Toronto's 508 of 731 (**70%**) |
+| Candidates surfaced | **308**, consolidated and committed |
+| Dispositions | 134 SHIP · 68 NEEDS-VERIFICATION · 41 DEPTH · 38 ABSENCE · 17 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE |
+| Verification queue | **82 of 308 flagged `NO-ELIGIBILITY-PROSE` (27%)** — against Toronto's 508 of 731 (**70%**) |
 | Coverage cells **settled with evidence** | **all five that were open** — see §4a. ⚠ Their dispositions are **not yet written**, so `audit_coverage_symmetry.py` still reports all five as UNDISPOSITIONED. That is correct: writing a disposition is a build action, and this sweep is research + critic. §4a is the handoff. |
 | Row corrections proposed | see §2 — including **17 rows that under-claim their catchment** |
-| Critic verdict | **§9** |
+| Critic verdict | **NOT CONVERGED** — 5 evidence-complete finds against a ≤2 bar, plus 5 named axes. Re-swept; critic #2 pending. **§9** |
 
 **Simcoe carried 27 local rows (12 programs + 15 organisations) against Halton's 83 at the bar.**
 The gap is real and large. But as in Toronto, the most valuable output is not the new rows — it is
@@ -172,7 +174,7 @@ settles it, and where the evidence sits.
 |---|---|---|
 | `housing_stability_fund` | **ROW** — County of Simcoe **Housing Retention Fund**: $1,500 singles / $3,500 families per 24 months, with an explicit **ODSP-only** first-month's-rent stream | `03_cmsm_extract.md` |
 | `property_tax_relief_disability` | **ROW(S)** — Barrie's deferral (ODSP route, no age floor, annual **Aug 31** deadline) is evidence-complete. **The area needs up to three instruments**: the County (upper tier, 16 members), Barrie and Orillia (single tiers). Finder 01 resolved the County structure; **Orillia's is unlocated** | `00_orchestrator_browser.md` §1 · `03_cmsm_extract.md` · ADJ-04/ADJ-08 |
-| `low_income_transit_fare` | **VERIFIED ABSENCE** — three complete published fare tables, method named | `00_orchestrator_browser.md` §2, §6, §13 |
+| `low_income_transit_fare` | ⚑ **REWRITTEN BY THE CRITIC — the enumeration holds, the area-wide conclusion does not.** **ROW-CANDIDATE (Innisfil)**: the **Fair Transit Program** is an income-tested fare product — 50% off all rides, exemption from the 30-ride monthly cap, two free food-bank return trips a month (**S267**, NEEDS-VERIFICATION: eligibility lives only inside the application PDF). **Plus VERIFIED ABSENCE on the other two**: Barrie and County LINX, off complete published fare tables, independently re-read and confirmed by the critic. **Orillia's "affordable transit initiative" is a universal reduction, not income-tested.** **Still unswept: BWG · Mid-Pen · Colltrans · Wasaga.** | `00_orchestrator_browser.md` §2, §6, §13 · `10_critic.md` §4-A · S267 |
 | `adapted_inclusive_recreation` | **ROW** — City of Barrie Inclusion Programs & Services, with quoted eligibility and the full operational layer | `00_orchestrator_browser.md` §3 |
 | `homemaking_support` | **ROW + QUALIFIER** — ILS Simcoe's Homemaking Program fills it, but **only for "the Barrie and Area region"**; elsewhere the route is OH atHome. **Not an absence**, despite finder 03's correct finding that the County does not deliver it | `02_211index_extract.md` · ADJ-01 |
 
@@ -184,15 +186,27 @@ where skipping it lets the model invent a programme (§4.1).
 
 ## 4. Verified absences (each a grid disposition, with the method named)
 
-1. **`low_income_transit_fare` — ABSENCE across the whole service area.** Three complete published
-   fare tables read end to end, not keyword searches: **Barrie Transit** (11,120 chars, browser),
-   **Orillia Transit/OWLS** (5,060 chars, browser), **County LINX** (WP REST full body). Every
-   discount is by AGE, student status, or disability (CNIB-free in Barrie and Orillia; support person
-   free on all three). **No income-tested product anywhere.**
-   **⚠ This cell is filled in 5 of our 6 areas, so a model reasoning by analogy from Toronto's Fair
-   Pass or Hamilton's affordable pass WILL INVENT ONE HERE.** The absence must be written, not left
-   silent. The honest route is the CNIB exemption, the support-person passes, specialized transit,
-   and the County's discretionary health benefits for medical transportation.
+1. **`low_income_transit_fare` — ⚑ THE CRITIC REFUTED THIS, AND THE REFUTATION IS THE MOST USEFUL
+   THING IT FOUND.** Three complete published fare tables were read end to end — **Barrie Transit**
+   (11,120 chars, browser), **Orillia Transit/OWLS** (5,060 chars), **County LINX** (WP REST full
+   body) — and the critic independently re-read all three and **confirmed the enumeration is
+   accurate**. But the conclusion drawn from it was stated at the wrong grain: **the service area
+   runs at least seven separately-governed transit systems, not three**, and the **Innisfil Fair
+   Transit Program** is an income-tested fare product sitting inside it.
+   **Worse, this sweep had already found it.** S267 captured Fair Transit and then **lost it to a
+   name collision** — filed `already_carried: yes` against `prog_innisfil_fair`, which is *Fee
+   Assistance In Recreation*, a recreation subsidy. Two departments, two programmes, one similar
+   name. **Corrected: S267 is now a NEW CANDIDATE, NEEDS-VERIFICATION** (its eligibility test is
+   published only inside the application PDF, so tests 3 and 4 are unmet).
+   **The cell now reads: FILLED in Innisfil (NV) · ABSENT on Barrie, Orillia and County LINX
+   (method: complete published fare tables) · UNSWEPT on BWG, Mid-Pen, Colltrans and Wasaga.**
+   **⚠ The original warning still stands for the systems where the absence holds** — this cell is
+   filled in 5 of our 6 areas, so a model reasoning by analogy from Toronto's Fair Pass will invent
+   one. The honest route on those systems is the CNIB exemption, the support-person passes,
+   specialized transit, and the County's discretionary health benefits for medical transportation.
+   **Title hygiene, also the critic's:** S017 read *"no low-income **or disability** fare"* on LINX —
+   which contradicts `prog_simcoe_linx_support_person`, a row we already ship. Corrected to
+   "no INCOME-TESTED fare".
 2. **Epilepsy — no agency covers Simcoe.** The York branch's own catchment page lists nine York
    municipalities and no Simcoe one; the Barrie office has closed. Corroborated twice.
    **⚠ Flagged to the critic for adversarial test, NOT accepted** — Halton's equivalent absence was
@@ -322,11 +336,87 @@ treating it as optional.
 
 ---
 
-## 9. The critic's verdict
+## 9. The critic's verdict — **NOT CONVERGED**, and it was right
 
-*(Running at time of writing — `notes/w0p2_pool/simcoe/10_critic.md`. This section is completed when
-it lands, together with any zero-coverage axis it names, which must be swept before Simcoe can be
-called converged.)*
+`notes/w0p2_pool/simcoe/10_critic.md`. Fresh Fable agent, two declared opus sub-agents (both
+accepted — the concurrency limiter did not fire on that tree). **It deduped its sub-agents' finds
+against the register before counting and discarded three as re-discoveries of pooled records** —
+which is the discipline that makes the number believable.
+
+### 9a. Five evidence-complete new finds, against a bar of two
+
+1. **Special Olympics South Simcoe** — *"have an intellectual disability"*, ages 8+, 2026 softball
+   season dated and located. Catchment includes **CFB Borden**, a military-family population nothing
+   else in Layer 1 reaches.
+2. **Special Olympics Orillia** — *"ages 8 to 65 + years"*, 12 sports, 187 registered athletes.
+3. **Barrie Police Vulnerable Person Registry** — *"a medical, mental health or physical
+   condition"*, examples naming autism and ABI. **Annual re-registration required.**
+4. **Project Lifesaver Simcoe** — eligibility explicitly reaching *"Autism Spectrum Disorder,
+   acquired Brain Injuries"*, **$500 one-time**, run by the Alzheimer Society but not dementia-only.
+5. **CMHA Simcoe County — Court Support & Diversion / Release from Custody** — *"intellectual
+   disability, acquired brain injury, FASD"*, page **modified 2026-08-12, seven days before the
+   sweep**. The pool held only the name, as a bare lead off a COVID-era partner list.
+
+**Three of the five sit on axes NO finder was assigned** — adapted sport, emergency registries,
+justice. That is the finding about the sweep: it was thorough on the axes it was given.
+
+### 9b. What the critic REFUTED in our own work
+- **The `low_income_transit_fare` area-wide absence** — enumeration confirmed, conclusion refuted by
+  the sweep's own S267 (§4.1). **The best single catch of the run**, because we had already found the
+  contradicting evidence and filed it under a name collision.
+- **S017's title** claimed no *"disability"* fare on LINX while we ship `prog_simcoe_linx_support_person`.
+- **ADJ-06's illustrative reasoning, though not its conclusion.** I argued Barrie made fee assistance
+  and the disability question "the same question". Barrie's own instrument **severs** them:
+  recACCESS lists *"1:1 Inclusion Support Services"* among **ineligible** uses, and the Camp Access
+  Program is closed for 2026. **The precedent stands; my rationale for it was wrong**, and the Barrie
+  rows must say the subsidy cannot buy the 1:1 support.
+- **The Family Relief row would have shipped county-wide and been wrong.** Child respite is
+  **bisected** between Catulpa (Orillia/Midland/Collingwood/Alliston) and Empower Simcoe
+  (Barrie/Innisfil/Bradford/Angus) along a metes-and-bounds line. Three pool records hold the pieces;
+  none stated it. My `00_orchestrator_browser.md` §10 gave no catchment at all.
+
+### 9c. What it CONFIRMED under adversarial test
+- **The epilepsy absence HOLDS** — registry-dated via CanadaHelps, DNS gone, the agency's own
+  farewell text recovered. **Tested, not accepted** — which mattered, because Halton's equivalent
+  absence was false. Two corrections attached (§9d).
+- **The FindMyRegion API result** — independently re-queried; the 13/3 split and Barrie/Orillia-in-NSM
+  stand. The critic recommends recording the endpoint as a durable verification method.
+- **The homemaking absence, both legs** — plus a new tool fact: **`simcoe.ca/wp-json/wp/v2/search`
+  returns identical results for any query.** Never use it as absence evidence. The method S114
+  actually used (enumerating `/pages` and `/posts` body text) is different and sound.
+- **The bare Barrie/Orillia crosswalk spine rows** — re-read from `data/` exactly as described.
+
+### 9d. Actioned in this loop
+- **S267 re-dispositioned** from `DEPTH / already_carried: yes` to **NEW CANDIDATE,
+  NEEDS-VERIFICATION**, with the name collision written out.
+- **S017 title corrected.**
+- **The five finds + 12 axis dispositions folded in as S277–S308**, append-only.
+- **ADJ-13 — the hospice/palliative scope ruling** (§3c): illness alone is not a disability hook.
+  Applied per programme: Mariposa House OUT (prognosis-only gate), **Matthews House flagged to the
+  owner** (its ADL-assistance clause is a stated functional-impairment requirement), three
+  NEEDS-VERIFICATION pending their own prose. **0 ship.** Precedent check: Layer 1 already carries
+  exactly one hospice — `loc_darling_home_for_kids`, a **children's** hospice — so we have been
+  applying this rule implicitly all along.
+- **Epilepsy fallback repointed** to Epilepsy Ontario provincial (905-738-9431 / 1-888-984-2324),
+  **not** the York branch, which serves only York Region.
+- **`epilepsyontario.org/local-agencies/` recorded as a refresh trap** — it still lists "Simcoe
+  County" behind a 404ing link, and would cause a future freshness pass to re-create the agency we
+  have just established is gone. Same class as the supportyourway.ca finding: **a live third-party
+  page can be the stale source.**
+- **The OPP-area registry hole written as an explicit absence** — Barrie PS and South Simcoe PS run
+  registries; the four OPP detachment areas run none, and County Community Paramedicine gates on
+  CHF/COPD/diabetes with no disability hook. **A family in Orillia gets the $500 device or nothing.**
+- **DTC/RDSP recorded as a verified-by-hunt absence** — empty in the pool *and* empty in the world.
+  CVITP clinics in Midland and Orillia **exclude DTC form completion**. ⚑ This is the
+  psychoeducational-assessment wedge showing up as a live landscape hole: the paperwork that unlocks
+  the DTC and the RDSP has **no local helper**.
+- **Sexuality and relationships**: the one youth programme pooled (NEEDS-VERIFICATION), and the
+  **adult absence written with its method named** — the stigmatised-class rule was applied, so the
+  hunt went to agency sites directly rather than through the index, and still found nothing.
+
+### 9e. Critic #2
+Fresh agent, same ≤2 bar, running now. **If it still exceeds the bar, this stops and reports rather
+than looping past the circuit breaker** — the coordinator rules with declared residue instead.
 
 ---
 

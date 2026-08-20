@@ -1203,3 +1203,131 @@ verifier followed the link rather than confirming the page loaded. **A 200 on a 
 not evidence the route behind it works.**
 
 **Not a phone question. Do not add it to the ledger.** It is a verified, dated, two-source fact.
+
+---
+
+## 09-A — `loc_autism_ontario` carries no French-language fact, though its OAP navigation programme is FLSA-designated by regulation
+**Found by:** finder 09 (francophone gap-fill), 2026-08-19. **Confidence: HIGH.** **Disposition: ENRICHMENT (notes field).**
+
+**DIFF RULE — the row I diffed against, and what it currently says.**
+`loc_autism_ontario` · `name = Autism Ontario` · `serves_municipalities = ` (empty) ·
+`service_system_region = Ontario (Hamilton = Central West Region)` · `last_verified_date = 2026-06-16`.
+Its `notes` run to a full paragraph on what it DOES ("OAP/AccessOAP navigation, funding-program info,
+school-advocacy toolkits, transition resources, regional programs") and DOES NOT do, plus the March Break
+fund and BBFF. **The words French, français, francophone, designated and FLSA appear nowhere in the row.**
+Checked by reading the row, not by assuming.
+
+**What is true.** Autism Ontario's legal name **Autism Society Ontario** appears in **O. Reg. 398/93,
+DESIGNATION OF PUBLIC SERVICE AGENCIES**, made under the French Language Services Act, at **¶16**:
+
+> *"Autism Society Ontario in respect of the **Ontario Autism Service Navigation Program** carried out on
+> behalf of the Ministry of Children, Community and Social Services."*
+
+**Why it matters.** OAP service navigation must be available in French **as a matter of law**, province-wide.
+A francophone family in Penetanguishene, Tiny or Midland working through the Ontario Autism Program has a
+statutory French-service right at the navigation step, and nothing we serve says so. This is exactly the
+kind of unasked-for fact the product exists to surface.
+
+**Note the scope limit** — the designation names *the Ontario Autism Service Navigation Program*, not the
+whole charity. Autism Ontario's own March Break fund and BBFF are **not** covered by it. Do not overstate.
+
+**Method.** `ontario.ca/page/government-services-french` → its "Read the list" link → `ontario.ca/laws/regulation/930398`,
+which is a JS-only e-Laws SPA to curl (415 chars of "e-Laws needs JavaScript"); recovered in full via
+`https://r.jina.ai/https://www.ontario.ca/laws/regulation/930398` (64,914 bytes). Consolidation amended
+through **O. Reg. 332/25** and **O. Reg. 181/25** — a live, maintained register.
+
+**Proposed edit:** add to `loc_autism_ontario.notes` — designated under the FLSA (O. Reg. 398/93 ¶16) in
+respect of the Ontario Autism Service Navigation Program only; French-language navigation is a legal
+entitlement. Served field? `notes` is served — goes through the gate.
+
+---
+
+## 09-B — the two French school-board rows carry a stale plan year and a superseded committee name
+**Found by:** finder 09, 2026-08-19. **Confidence: HIGH (MonAvenir) / MEDIUM (Viamonde).** **Disposition: ENRICHMENT (notes field).**
+*(Separate from 07-A, which is about `serves_municipalities`. This is about the notes text on the same two rows.)*
+
+**DIFF RULE — the rows I diffed against, and what they currently say.**
+- `loc_csviamonde_specialed` · `notes` = *"French-language PUBLIC board; REGION-WIDE (Hamilton is within
+  territory, not Hamilton-specific); administered from Toronto/Welland, no Hamilton office. CIPR=IPRC,
+  PEI=IEP, **CCED=SEAC**; **current 2025-26 plan**. Six-test: HIGH. Verified live (HTTP 200) 2026-06-02."*
+- `loc_cscmonavenir_specialed` · `notes` = *"French-language CATHOLIC board; REGION-WIDE (Hamilton within
+  territory); Hamilton satellite at 52 Pearl St S. CIPR=IPRC; offers Classe de preparation a la vie (CPV)
+  for ASD/intellectual/developmental disability. Six-test: HIGH. Verified live (HTTP 200) 2026-06-02."*
+
+**What is true.**
+1. **The committee has been renamed, and MonAvenir says so in its own words.** From
+   `cscmonavenir.ca/comite-consultatif-de-leducation-en-specialisee/` (WP `modified` **2026-08-12**):
+   > *"Le **Comité consultatif de l'éducation spécialisée (CCÉS)**, **autrefois appelé** Comité consultatif
+   > pour l'enfance en difficulté (CCED), étudie et fait des recommandations au Conseil…"*
+   So the Viamonde row's glossary line `CCED=SEAC` is now half-stale: on the Catholic board the French
+   term is **CCÉS**. Viamonde's own page uses the fuller *"Comité consultatif pour les élèves ayant des
+   besoins particuliers en éducation spécialisée"*. **A francophone parent told to look for "CCED" will
+   not find it under that name on either board.** Statutory basis unchanged: **Règlement 464/97**, twelve
+   members — three trustees and nine association/community representatives.
+2. **Viamonde now advertises a "Plan annuel 2026-2027", not a 2025-26 plan.** Its
+   `services/enfance-en-difficulte` page links *"**Plan annuel 2026-2027** du Conseil pour les élèves ayant
+   des besoins particuliers en éducation spécialisée"*. The row's *"current 2025-26 plan"* is one cycle behind.
+   **Honest limit: I could not open the plan** — the link's `href` attribute is empty in the served HTML
+   (JS-populated), so this is the plan's advertised title, not its verified contents. **MEDIUM, not HIGH.**
+
+**Method.** MonAvenir via WordPress REST (`?slug=comite-consultatif-de-leducation-en-specialisee`) after a
+direct WebFetch of `/comite-consultatif-pour-lenfance-en-difficulte` returned **403**. Viamonde via curl of
+the rendered page; **Viamonde is NOT WordPress** (`/wp-json/…` → 404, nginx 301), so the REST modality does
+not apply there — its sitemap is the working route.
+
+**Proposed edit:** in both rows' `notes`, record CCED → **CCÉS** as the current French name (MonAvenir's own
+wording, "autrefois appelé"), and update Viamonde's plan year to **2026-2027** with the JS-only caveat.
+
+---
+
+## 09-C — `loc_oh_athome_nsm` carries no French-language fact, though Ontario Health atHome is FLSA-designated without restriction
+**Found by:** finder 09, 2026-08-19. **Confidence: HIGH.** **Disposition: ENRICHMENT (notes field).**
+*(Independent of ORCHESTRATOR-01, which adds Barrie and Orillia to `serves_municipalities`. This is the notes field.)*
+
+**DIFF RULE — the row I diffed against, and what it currently says.**
+`loc_oh_athome_nsm` · `name = Ontario Health atHome — North Simcoe Muskoka` · `phone = 705-721-8010` ·
+`notes` = *"Home-care region for the 13 NORTH/CENTRAL Simcoe municipalities (oh_athome_region = North
+Simcoe Muskoka in their crosswalk rows). The 3 SOUTH municipalities — Bradford West Gwillimbury, New
+Tecumseth, Adjala-Tosorontio — fall under Ontario Health atHome CENTRAL instead… Patient Relations
+705-721-8010 ext 3999. Six-test: HIGH. Verified 2026-06-26."* **No French-language or FLSA fact anywhere.**
+
+**What is true.** **O. Reg. 398/93 ¶158** reads, in its entirety:
+
+> *"**Ontario Health atHome.**"*
+
+**A bare entry with no qualifier.** This is the load-bearing detail: most health entries in the register are
+narrowed — compare **¶118.0.1 Georgian Bay General Hospital** (*"**but only in respect of** the ambulatory
+care program and the finance, human resources and telecommunications services"*) or ¶35.0.2 Chigamik, which
+enumerates its designated programmes one by one. ¶158 narrows nothing. **The whole organisation is
+designated, so French-language home and community care is a designated service in North Simcoe Muskoka.**
+
+**Independent corroboration.** The **vice-president of CSC MonAvenir's special-education committee**,
+Arlette Kasongo-Chima, is listed as representing **"Santé à domicile Ontario"** — the French operating name
+of Ontario Health atHome — on a page modified 2026-08-12. The body operates in French in practice, not only
+on paper.
+
+**Why it matters.** Penetanguishene, Tiny, Tay and Midland are the francophone core of north Simcoe and all
+four are inside this row's catchment. A francophone family arranging home care for a child or adult with a
+disability has a statutory right to that service in French, and the row that routes them is silent on it.
+
+**Proposed edit:** add to `loc_oh_athome_nsm.notes` — Ontario Health atHome is designated under the French
+Language Services Act (O. Reg. 398/93 ¶158, unqualified); home and community care is available in French as
+of right. Served field — goes through the gate.
+
+---
+
+## 09-D — NOT a correction to us: an age-band conflict inside the sweep pool
+**Found by:** finder 09, 2026-08-19. **Confidence: MEDIUM.** **Disposition: FOR THE ORCHESTRATOR, not a row edit.**
+
+**Recorded here only because the diff rule cuts both ways.** Nothing in `data/` is wrong; two *pool notes*
+disagree, and whoever builds the row needs to know before picking a number.
+
+- **Finder 07** recorded the **North Simcoe Youth Wellness Hub** as *"youth 12–15"*, read off Waypoint's
+  programme index.
+- **Chigamik's French page** (`/fr/services/allied-health/soutien-des-jeunes`) states:
+  > *"C'est un **guichet-unique pour les jeunes de 12 à 25 ans**."*
+
+12–25 is the standard Youth Wellness Hubs Ontario band, which is weak corroborating evidence for the French
+page. **But my source page is dated 2023-03-06 and finder 07's is current**, so I am not asserting the
+correction — I am flagging the conflict. **Settle from the Hub's own site before shipping either number.**
+Route published on the French page: Ligne carrefour **705 427-5639** (call or text).

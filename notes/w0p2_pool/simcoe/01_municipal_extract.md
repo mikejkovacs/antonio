@@ -259,7 +259,7 @@ SUGGESTED_DISPOSITION: DEPTH
 RATIONALE: Row confirmed, no correction. Add the two barrier facts: the form needs a health-professional signature, and **the County will not reimburse what that professional charges** — a real out-of-pocket cost gating a "free" card. **Also flag a phrasing trap on the County's own page: the signatory list still names "CCAC Care Coordinator", and CCACs were dissolved in 2017 (→ LHINs → Ontario Health atHome). Do NOT copy "CCAC" into our row.**
 SOURCE_SECTION: 01_municipal.md — "COUNTY-WIDE TRANSIT PICTURE"
 
-### 17. VERIFIED ABSENCE — no low-income or disability fare on county LINX transit
+### 17. VERIFIED ABSENCE — no INCOME-TESTED fare on county LINX transit ⚑ TITLE CORRECTED BY THE CRITIC (was "no low-income **or disability** fare" — LINX carries a Support Person Card, which we already ship as `prog_simcoe_linx_support_person`; the old title contradicted our own row)
 KIND: absence
 CATCHMENT: County of Simcoe LINX conventional transit, all six routes, 3 fare zones
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — no such fare exists

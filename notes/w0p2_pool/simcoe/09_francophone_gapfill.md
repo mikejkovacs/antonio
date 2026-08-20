@@ -187,4 +187,145 @@ organisation is not necessarily defunct — **its web presence is.** Stated as t
 
 ---
 
-(further candidates below as the French search pass continues)
+### 8. **CMHA Simcoe County — "Services de navigation en français" / La Navigatrice régionale francophone** ★
+**A SECOND francophone navigator for Simcoe, on a different axis from Chigamik's — this one is
+mental-health and addictions, county-wide, and it sits inside an agency we do not carry at all.**
+Reachable only through a French-language page: the English programme index links it as *"French Services…
+(continuer la lecture…)"* and the detail page is entirely in French.
+
+- **What it is, verbatim:**
+  > *"Lors de moments difficiles, nous reconnaissons l'importance de recevoir des services dans la langue
+  > de son choix. **La Navigatrice régionale francophone** offre un soutien aux personnes et familles qui
+  > recherchent des services en français dans les domaines de **la santé mentale et le traitement des
+  > dépendances**."*
+  > *"La navigatrice travaille en collaboration avec plusieurs organismes communautaires et des
+  > professionnels de la santé… **La navigation est une stratégie qui permet d'éliminer les obstacles à
+  > l'accès à des services de santé mentale et de toxicomanie de qualité et ceci dans un temps opportun**."*
+- **Services offered, verbatim list:** *"– Soutien individuel ou de groupe (**gestion de cas**) pour
+  naviguer le système de santé – Ateliers sur des sujets reliés à la santé mentale ou la toxicomanie –
+  **Soutien aux membres de famille** – Aiguillage vers les ressources communautaires"*
+  **"Soutien aux membres de famille" is a caregiver-facing line** — rare on this axis.
+- **Who runs it:** Canadian Mental Health Association, **Simcoe County Branch** — head office 128 Anne St
+  South, Barrie ON L4N 6A2, (705) 726-5033, toll-free 1-800-461-4319, **charity 118834126 RR0001**.
+  **CMHA Simcoe County is not in `data/` at all** (we carry only CMHA Halton Region Branch).
+- **Catchment:** *régionale* — Simcoe County (the branch's territory). **Ages/Cost:** not published.
+- **Contact, published verbatim:** *"Contactez la navigatrice régionale francophone **Catherine Cloutier**
+  au **705-527-8738 poste 1413** · **ccloutier@cmhastarttalking.ca**"* (705-527-… is a Midland exchange —
+  the navigator is posted in north Simcoe, not at the Barrie head office).
+- **URLs:** `https://cmhastarttalking.ca/about-cmha/our-programs-and-services/` — LOADED-OK ·
+  `https://cmhastarttalking.ca/8648-2/` — **LOADED-OK** (the French page; note the slug is a bare post id,
+  which is why no keyword URL guess would have found it) · `https://cmhastarttalking.ca/wp-json/wp/v2/pages/8648` — **404** (it is a `post`, not a `page`)
+- **Currency evidence:** site footer **© 2026**; the page publishes a named staff member with a direct
+  extension and email. **Weakness:** the newest document linked on it is the *Rapport Annuel 2022-2023*.
+- **Also on CMHA Simcoe's index, in-population and uncarried:** **Dual Diagnosis** — *"Provides intensive
+  case management support geared to meet the unique needs of dual diagnosis clients."* (This is a SECOND
+  Simcoe dual-diagnosis service; finder 07 found Waypoint's. **Model as two front doors.**)
+- **Confidence: HIGH** on the navigator's existence, prose, contact and parent; **MEDIUM** on currency.
+- **New? YES — organisation and service both.**
+
+---
+
+### 9. TWO further community health centres serving Simcoe, in a named French-language partnership
+Surfaced by a French-language search only (a Radio-Canada item), not by any English sweep.
+- **The three CHCs in North Simcoe Muskoka are Chigamik (Midland), Barrie CHC, and South Georgian Bay
+  CHC**, and they formed a partnership *"pour améliorer les services en français"* / to guarantee better
+  access to services in French, working *"to bring themselves closer to the Francophone community…
+  particularly through workshops."*
+- **Neither Barrie CHC nor South Georgian Bay CHC is in `data/`**, and **neither is in O. Reg. 398/93** —
+  I grepped the full register for `barrie` and `georgian bay`; the only hit is Georgian Bay General
+  Hospital. So **Chigamik is the only FLSA-designated CHC of the three.**
+- **URLs:** `https://ici.radio-canada.ca/nouvelle/1058322/services-francais-ontario-midland-barrie-chigamik-south-georgian-bay` — not loaded (search-result summary only)
+- **Confidence: MEDIUM** — the partnership and the three names are corroborated, but I did not load either
+  CHC's own site. **DEPTH — hand to a verifier.** **New? YES.**
+
+---
+
+### 10. French-language corroboration on services other finders are already shipping
+From the County's own **French** parent guide, *"Services d'intervention précoce du comté de Simcoe —
+GUIDE À L'INTENTION DES PARENTS"* (32 pp, extracted locally with `pypdf`). **This is the artefact a French
+pass reaches: it is the French edition of the English guide, and it carries French-capability statements
+the English text does not surface in one place.**
+- **Simcoe Early Intervention Services as a whole:** *"Les services sont **gratuits** et financés par le
+  comté de Simcoe, le ministère de l'Éducation, le ministère des Services à l'enfance et des Services
+  sociaux et communautaires, le ministère de la Santé… • **Des services en français sont disponibles.**
+  • Certaines pratiques peuvent être adaptées pour répondre aux besoins des **familles autochtones**."*
+  (The same sentence pair also serves axis (a).)
+- **Empower Simcoe — Infant and Child Development:** *"Des bureaux satellites se situent dans tout le
+  comté de Simcoe. **Les services sont offerts en français et en anglais.**"* Contact 705 726-9082 x 2281.
+- **CLH DSS / Simcoe County Resource Consultant Services:** *"Des services de soutien sont offerts **dans
+  les deux langues**… Les services sont offerts à l'échelle du comté aux bureaux de Midland, de Barrie,
+  d'Orillia, de Collingwood…"* 1 888 399-8394. Eligibility, verbatim: *"Les enfants qui ont besoin d'une
+  aide au développement et qui fréquentent un programme de garderie agréé jusqu'à l'entrée à l'école sont
+  admissibles à ce service."*
+- **⚠ A caution the guide states plainly about everything else:** *"Certains services peuvent être offerts
+  en français."* — *some*. **Bilingual capability is not designation and is not a guarantee**; only
+  Chigamik, La Clé (as CAF), Colibri, GBGH-ambulatory, Ontario Health atHome and Autism Society Ontario
+  carry a statutory French-service obligation in this county.
+- **URL:** `https://www.clhmidland.on.ca/wp-content/uploads/Guide-des-parents-sur-les-Services-dintervention-pre%CC%81coce-du-comte%CC%81-de-Simcoe.pdf` — **LOADED-OK, 1,128,488 bytes, 32 pages** (note: the ONE variant with the combining acute on `interventio´n` **404s** — the working URL puts the accent on `pre´coce` and `comte´` only)
+- **Confidence: HIGH.** **New?** the French-capability facts are; the services themselves are already in the pool from finder 07.
+
+---
+
+### 11. WAYPOINT'S FRENCH-LANGUAGE STATUS — settled as far as public evidence allows: **NOT DESIGNATED**
+Finder 07 flagged this honestly and did not assert it. I pushed it as far as it goes.
+- **Not in the register.** Grep of the full O. Reg. 398/93 text for `waypoint | mental health centre |
+  centre de santé mentale`: **zero hits.** The regulation does contain Penetanguishene (¶29) and Midland
+  (¶118.0.1) entities, so this is not a geography artefact.
+- **No live French web surface.** `https://www.waypointcentre.ca/fr` — **404** (the 404 page renders the
+  full English nav, i.e. the site is healthy and simply has no `/fr`). A French Waypoint host does appear
+  in search results — `fr.waypoint.hosted.medcreate.com` — but it **fails to connect entirely (curl exit
+  code 000, no HTTP response)**: a stale index entry for a decommissioned CMS.
+- **Conclusion:** Waypoint should be described as *serving* a designated area, **not** as a designated
+  French-language provider. The designated Midland-area health bodies are **Chigamik** (community
+  services) and **Georgian Bay General Hospital** (ambulatory care only).
+- **Confidence: HIGH** for the negative. **Method:** statutory register + two independent URL probes,
+  not a single failed fetch.
+
+---
+
+### 12. NEGATIVE — the francophone school boards' special-education committees yield **NO uncarried Simcoe body**
+The brief's secondary check, run in French. **This is the York/Halton SEAC play, and on the French boards
+it does not repeat.**
+- **CSC MonAvenir — Comité consultatif de l'éducation spécialisée (CCÉS).** Full current membership,
+  published (page modified **2026-08-12**): Dorothée Petit-Pas (présidente, conseillère scolaire) ·
+  **Arlette Kasongo-Chima, vice-présidente — Santé à domicile Ontario** (= Ontario Health atHome) ·
+  Estelle Ah-Kiow · Melinda Chartrand (conseillères scolaires) · **Joanne Bovine — coordinatrice bilingue,
+  Contact Niagara** · **Manoushka Aimable — coordonnatrice, Programme La Passerelle 6-17, Centre
+  francophone du Grand Toronto**.
+  **Only 6 of the 12 statutory seats are filled**, and the page carries an open *"Appel de candidatures…
+  pour le mandat se terminant en **novembre 2030**"*. Mandate, verbatim: *"étudie et fait des
+  recommandations au Conseil sur toutes les questions touchant la création, l'élaboration et la prestation
+  de programmes d'enseignement et de services à l'intention des élèves en difficulté"*; *"En vertu du
+  **Règlement 464/97**, le CCÉS est composé de douze membres dont trois conseillers ou conseillères
+  scolaires et neuf représentantes et représentants d'associations ou de la communauté."* Meets the 3rd
+  Wednesday monthly; minutes published at `/category/reunions-du-cces/`.
+  **NOT ONE member organisation is Simcoe-based** — Contact Niagara is Niagara, Centre francophone du
+  Grand Toronto is Toronto, Santé à domicile Ontario is provincial. **A Simcoe francophone family has no
+  local association representing it on its own Catholic board's special-education committee.**
+  *(Adjacent lead, out of area: **Programme La Passerelle 6-17**, Centre francophone du Grand Toronto —
+  a francophone 6-17 programme whose coordinator sits on a special-ed committee. Toronto-catchment on
+  present evidence; **DEPTH**, and relevant to the Toronto pool rather than Simcoe.)*
+- **CS Viamonde — publishes NO CCÉS membership list.** Its `services/enfance-en-difficulte` page describes
+  the committee's role but names nobody; the useful links (*"Guide des parents"*, *"**Plan annuel
+  2026-2027** du Conseil pour les élèves ayant des besoins particuliers en éducation spécialisée"*) are
+  rendered with **empty `href` attributes** — JS-populated. **This is a JS-only absence, not a verified
+  one**, and it is the one loose end on this check.
+- **URLs:** `https://cscmonavenir.ca/comite-consultatif-de-leducation-en-specialisee/` — **LOADED-OK via
+  WP REST** (direct WebFetch of `/comite-consultatif-pour-lenfance-en-difficulte` → **403**) ·
+  `https://csviamonde.ca/services/enfance-en-difficulte` — **LOADED-OK but link targets JS-only** ·
+  `https://csviamonde.ca/wp-json/…` — **404, Viamonde is NOT WordPress** (nginx 301 → not a REST host);
+  `csviamonde.ca/sitemap/pages/sitemap.xml` — LOADED-OK, and is the working modality for that host
+- **Confidence: HIGH** on MonAvenir, **MEDIUM** on Viamonde (JS-only). **New? NO — a documented negative.**
+
+---
+
+## SUMMARY
+
+**12 records. HIGH 7 · MEDIUM 3 · negatives/out-of-scope 2.**
+Net-new organisations found: **Chigamik CHC · CMHA Simcoe County · Colibri · Georgian Bay General Hospital ·
+Catholic Family Services of Simcoe County · Barrie CHC · South Georgian Bay CHC** — seven bodies, none of
+them in `data/`, none of them named by any prior Simcoe finder.
+Net-new *services*: **two independent francophone system navigators** (Chigamik's health navigator, CMHA's
+mental-health-and-addictions navigator) and a **second dual-diagnosis front door**.
+Corrections raised: **4** (see `00_corrections.md`, 09-A…09-D).
+

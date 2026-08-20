@@ -430,3 +430,57 @@ written from the area being onboarded rather than from the body's own published 
 **→ The per-row diff is build-batch gold and is kept in full.** The dossier states the mechanism as:
 *matching works; the served prose under-claims; and the fix is 17 individually-sourced edits, not
 one.*
+
+---
+
+## ADJ-13 — ⚑ SCOPE RULING: hospice / palliative care for under-65s. **Illness alone is NOT a disability hook.**
+
+**Ruled by the coordinator, 2026-08-19, applying the settled Toronto pattern** (`notes/w0p2_pool/README.md`,
+scope-question 2). Recorded here so five finders across five areas do not re-derive it, the same way
+ADJ-06 fixed the recreation-subsidy question once.
+
+### The rule
+A hospice or palliative programme **ships only where its own eligibility prose names**:
+- **disability**, or
+- **medical fragility / technology dependence**, or
+- **a disability-shaped population** — ALS, MS and neurological-disease programmes qualify;
+  **adult-cancer-palliative alone does not**; a **children's hospice qualifies**, because its
+  population *is* the medically-fragile one.
+
+**Grief and caregiver-support streams open to non-clients follow the same test on their own prose**
+(York's Hope House precedent: its caregiver programme names disability → IN).
+
+**Apply per programme, quote the prose, and flag borderline calls to the owner rather than closing
+them silently.**
+
+### Why this is the right line, and it is not new
+It is `dx_mfdt_general` restated. Our own model carries that as a **status, not a diagnosis** —
+*"requires 24/7 care + dependence on medical technology (ventilator / tracheostomy / feeding tubes /
+continuous IV)… May overlay any other diagnosis."* Toronto used exactly this to rule the Chai
+Lifeline cluster out: **a child who is medically fragile is in population; a child with a serious
+illness who is not disabled by it is not.** Hospice is the adult mirror of that question.
+
+**And we have already behaved this way once, which is the strongest evidence the rule is right.**
+Layer 1 carries exactly one hospice entity — `loc_darling_home_for_kids`, *"Paediatric respite,
+hospice and residential care for chi…"* — a **children's** hospice. Zero adult hospices, in any of
+the six areas. That was not an oversight; it is this rule, applied implicitly. ADJ-13 makes it
+explicit.
+
+### Applied to Simcoe's five, on the prose the critic actually captured
+
+| body | its own gate, as quoted | ruling |
+|---|---|---|
+| **Mariposa House** (Orillia/Severn/Oro-Medonte/Ramara/Rama FN) | *"life expectancy of less than three months"*, no age gate | **OUT.** Prognosis only. The purest instance of the rule: a terminal-illness gate that names nothing about disability or fragility. |
+| **Matthews House** (Alliston) | *"PPS score is 50% or less"* AND *"**Requires assistance with Activities of Daily Living**"* | **BORDERLINE → OWNER.** The ADL clause is a stated functional-impairment requirement, which is the closest thing in the cluster to a disability hook — and functional impairment is how our own `dx_severe_mental_illness` definition draws its line. **Do not close silently. Flagged.** |
+| **Hospice Simcoe** (county-wide; **Seasons Centre merged into it 2024-04-01 — do not model separately**), incl. Children & Teen Bereavement | catchment *"lives in Simcoe County"*; **programme-level eligibility prose NOT captured** | **NEEDS-VERIFICATION.** ⚠ And a caution: *bereavement* support for a child is grief support for a **grieving** child, not a service to a **disabled** one. It ships only if its own prose names disability. Do not let the words "Children & Teen" carry it over the line — that is the title-vs-eligibility trap wearing a sympathetic face. |
+| **Hospice Georgian Triangle** (Collingwood) | not captured | **NEEDS-VERIFICATION** |
+| **Hospice Huronia** (Penetanguishene) | not captured | **NEEDS-VERIFICATION** |
+
+**Net: 0 SHIP, 1 OUT, 1 owner-flagged, 3 NEEDS-VERIFICATION.** The axis is no longer zero-coverage —
+it is dispositioned, with the three unresolved ones named rather than silent.
+
+**⚠ One thing this ruling does NOT do, stated plainly because it is a real cost:** it excludes a set
+of good, real, locally-important services that a dying person's family in Simcoe will need. It
+excludes them **on scope, not on quality** — the same caveat Toronto attached to Chai Lifeline. If
+the owner wants palliative care in the landscape it is a deliberate expansion of the population
+definition, not a gap to be quietly filled by finders one hospice at a time.
