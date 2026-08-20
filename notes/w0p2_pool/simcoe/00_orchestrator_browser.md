@@ -474,7 +474,25 @@ verified against a live Catulpa page.** Handed to finder 06.
 
 # COUNTY LINX — the third complete fare table, and the cell closes
 
-## 13. `low_income_transit_fare` — ABSENCE across ALL THREE transit systems in the service area
+## 13. `low_income_transit_fare` — ⚑ **THIS SECTION'S AREA-WIDE CONCLUSION WAS REFUTED. READ THIS FIRST.**
+
+> **The three-system enumeration below is ACCURATE and was independently re-read and confirmed by
+> both critics. Its CONCLUSION was stated at the wrong grain.** The service area runs **EIGHT**
+> separately-governed transit systems, not three, and **Innisfil's Fair Transit Program is an
+> income-tested fare product with an explicit ODSP door** — *"households below the 'Low Income
+> Cut-Off' … **or currently receiving Ontario Works or Ontario Disability Support Program
+> payments**"* (register **S267**, now SHIP).
+>
+> **All eight are now swept.** Income-tested fare exists in **Innisfil only**. Confirmed absent on:
+> Barrie · Orillia · County LINX (this section) · **BWG Transit** (*"we are offering the same low
+> fare for all riders age 5 and up"*) · **Mid-Pen Transit** · **Collingwood Colltrans/BLINK** ·
+> **Wasaga Beach**. See `11_critic2.md` §4.
+>
+> **The lesson, and it generalises past this cell: in a two-tier county, every transit question must
+> be answered PER SYSTEM.** I answered it per *area* off three systems and got a true enumeration
+> attached to a false conclusion. Halton's four-fiefdom finding, one layer deeper.
+
+### The original three-system enumeration (accurate, and still the evidence for those three)
 
 Read via `simcoe.ca`'s WordPress REST API (`?slug=fare-information`, full body text). **Note the
 access detail that cost a sibling finder a page: `curl --compressed` is mandatory on simcoe.ca** —
