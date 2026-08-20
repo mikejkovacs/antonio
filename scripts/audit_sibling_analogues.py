@@ -20,6 +20,21 @@ declared in advance, and the threshold is a parameter you can drop to 2. It atta
 printing, for every match, the row id that produced it — provenance, so a filled cell can
 be disbelieved by looking rather than by trusting.
 
+⚠ AND IT HAD (b)'s MIRROR IMAGE, MEASURED ON ITS OWN FIRST RUN. Provenance guards against
+believing a FILLED cell. It does nothing for an EMPTY one — and on 2026-08-20 a verification
+pass over the first 14 flags found **5 of them were this script's blind spot, not gaps**:
+Hamilton's "Recreation ASSISTANCE Program" and "HOUSING EMERGENCY Fund", Toronto's
+"Property Tax, Water and Solid Waste Relief", Halton's TWO property-tax rows, Peel's
+ActiveAssist. Every one is a well-modelled row with a recent `last_verified_date`; the
+regex simply did not know the name. **A false absence here is worse than a false positive**,
+because the work it invites is authoring a second, thinner row on top of a good one.
+
+Two things came out of that and both are in the code below: the six measured patterns were
+added (each tagged with the row it missed), and every flag now prints the THREE rows in that
+area whose names are nearest the sibling exemplar's — so "Recreation Assistance Program"
+appears directly under the flag "hamilton lacks recreation fee assistance" and a reader
+disbelieves it at a glance. Turn it off with --no-neighbours if it is ever in the way.
+
 It is deliberately NOT a replacement. A fixed grid can assert that something SHOULD exist
 everywhere; a data diff can only notice what some sibling already has. Absence everywhere
 is invisible to this script by construction, and that is what the critic's category-axis
@@ -45,6 +60,7 @@ Exit 0 always.
 """
 import argparse
 import csv
+import difflib
 import re
 import sys
 from collections import defaultdict
@@ -73,18 +89,28 @@ CONCEPTS = {
     "support_person_transit":    [r"attendant card", r"support person.{0,30}(ride|travel|free)",
                                   r"companion (card|pass|rides)"],
     "taxi_scrip":                [r"taxi scrip", r"taxi voucher", r"accessible taxi"],
+    # The bracketed names below are MEASURED misses, not guesses — each one is a real row this
+    # concept failed to see (see the header note on the 2026-08-20 verification pass).
     "recreation_fee_assistance": [r"(recreation|rec).{0,30}(fee assist|subsid|bursary|financial assist)",
-                                  r"\bJumpstart\b", r"fee assistance in recreation", r"\bRecAssist\b"],
+                                  r"\bJumpstart\b", r"fee assistance in recreation", r"\bRecAssist\b",
+                                  r"recreation assistance",        # prog_hamilton_rap
+                                  r"\bActive ?Assist\b",           # Mississauga + Brampton ActiveAssist
+                                  r"affordable recreation"],       # Collingwood, Tiny
     "adapted_recreation":        [r"adapt(ed|ive) (recreation|sport|program)", r"inclusive (recreation|camp|program)",
                                   r"integrated (recreation|program)", r"1:1 support.{0,25}(camp|program)"],
     "accessible_parking":        [r"accessible parking", r"parking permit"],
-    "property_tax_relief":       [r"property tax (deferral|relief|rebate|credit|assistance)",
+    # The qualifier does NOT have to be adjacent: "Property Tax, Water and Solid Waste Relief"
+    # (Toronto) and "Property Tax INCREASE Deferral" (Halton) both interpose words, and
+    # "reduction" was missing from the alternation entirely (Burlington).
+    "property_tax_relief":       [r"property tax\b.{0,40}\b(deferral|relief|rebate|reduction|credit|assistance)",
                                   r"tax deferral"],
     "snow_windrow":              [r"windrow", r"snow (clearing|removal|shovel)"],
     "municipal_water_waste":     [r"water (rebate|assistance)", r"(waste|garbage) collection assist"],
     # ── income, housing, money ──
     "rent_bank_housing_stability": [r"rent bank", r"housing stability", r"eviction prevention",
-                                    r"emergency (rent|housing) (fund|assist)"],
+                                    r"emergency (rent|housing) (fund|assist)",
+                                    r"housing emergency (fund|assist)",   # word order is not fixed
+                                    r"housing retention"],                # County of Simcoe
     "home_accessibility_repair": [r"home (accessibility|repair|modification)", r"Ontario Renovates",
                                   r"\bHARP\b", r"ramp (program|grant)"],
     "subsidized_housing":        [r"rent[- ]geared[- ]to[- ]income", r"\bRGI\b", r"subsidized housing",
@@ -126,7 +152,8 @@ CONCEPTS = {
     "epilepsy":                  [r"epilep", r"seizure"],
     "service_dogs":              [r"service dog", r"guide dog", r"assistance dog", r"autism dog"],
     "vulnerable_person_registry":[r"vulnerable person", r"Project Lifesaver", r"safety registry",
-                                  r"wander(ing)? (registry|program)", r"elopement"],
+                                  r"wander(ing)? (registry|program)", r"elopement",
+                                  r"functional needs registry"],   # prog_tay_functional_needs_registry
     # ── navigation, community, identity-specific ──
     "passport_ssah_admin":       [r"passport (agency|program|funding|administrat)", r"\bSSAH\b",
                                   r"fund (management|administration)"],
@@ -188,6 +215,27 @@ def area_rows():
     return out
 
 
+def nearest_names(area_rows_, exemplars, n):
+    """The n rows in this area whose NAMES read most like ANY of the sibling exemplars'.
+
+    Deliberately crude — a similarity ratio over lowercased names, not embeddings. It does not
+    need to be right; it needs to put the candidate in front of a human's eyes. "Recreation
+    Assistance Program" scores 0.72 against "Recreation Fee Assistance (Burlington)" precisely
+    because the regex's failure was a one-word difference.
+
+    Scored against EVERY printed exemplar, not just the first, and that is not a detail:
+    "Hamilton Housing Emergency Fund" scores 0.29 against "Toronto Rent Bank" and would have
+    fallen under the floor, while scoring far higher against a differently-named sibling. Taking
+    the best match across exemplars is what makes the guard fire on the case it was built for."""
+    exs = [e.lower() for e in exemplars]
+    scored = []
+    for _kind, rid, disp, _nh, _bh in area_rows_:
+        d = disp.lower()
+        scored.append((max(difflib.SequenceMatcher(None, e, d).ratio() for e in exs), rid, disp))
+    scored.sort(reverse=True)
+    return [t for t in scored[:n] if t[0] >= 0.30]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--k", type=int, default=2,
@@ -196,6 +244,10 @@ def main() -> int:
     ap.add_argument("--area", help="report one area only")
     ap.add_argument("--show-covered", action="store_true",
                     help="also print what each area DOES carry, with the row that matched")
+    ap.add_argument("--no-neighbours", action="store_true",
+                    help="suppress the nearest-name rows printed under each flag (the "
+                         "false-absence guard; on by default, and it is the reason this "
+                         "instrument can be trusted when it says an area lacks something)")
     args = ap.parse_args()
 
     rows = area_rows()
@@ -249,9 +301,21 @@ def main() -> int:
                     print(f"       here: {rid} — {name[:60]}   [summary only /{pat}/]")
                 continue
             print(f"   • {concept:30s} carried by {len(carriers)}/{len(slugs)}: {', '.join(carriers)}")
+            exemplars = []
             for c in carriers[:2]:
                 rid, name, pat = hits[concept][c][0]
+                exemplars.append(name)
                 print(f"       e.g. {c}: {rid} — {name[:64]}   [name matched /{pat}/]")
+            # THE FALSE-ABSENCE GUARD. Five of the first fourteen flags this script produced
+            # were its own matcher's blind spot, and the rows it could not see were among the
+            # best in the corpus. Nothing about provenance catches that, so: show the reader
+            # what this area actually has under a similar name, and let them refuse the flag.
+            if exemplars and not args.no_neighbours:
+                near = nearest_names(rows[slug], exemplars, 3)
+                if near:
+                    print(f"       nearest here — REFUSE THE FLAG if one of these IS the concept:")
+                    for score, rid, name in near:
+                        print(f"         {score:.2f}  {rid} — {name[:62]}")
         total += len(missing)
         unresolved += sum(1 for m in missing if not m[2])
         if args.show_covered:
@@ -262,7 +326,9 @@ def main() -> int:
     print(f"{total} area×concept flag(s), of which {unresolved} have no local mention and are the "
           f"actual work list; the rest are marked '?' and most will be matcher gaps.")
     print("Provenance is printed for every match, so a keyword false positive can be SEEN rather "
-          "than trusted — the blind spot the fixed-grid audit has.")
+          "than trusted — the blind spot the fixed-grid audit has. And the nearest-name rows under "
+          "each flag guard the OTHER direction, which is the one that bites: a measured 5 of the "
+          "first 14 flags were this matcher's blind spot, not gaps.")
     return 0
 
 
