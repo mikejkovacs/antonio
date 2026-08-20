@@ -12,7 +12,15 @@ independent and the dependency runs one way:
 
 1. **The declared budget raise** — slice 60K/80K → 90K/120K, served prefix 320K/350K → 360K/400K.
 2. **The ~193-row tier-2 shelf**, which only exists because of (1) and cannot ship without it.
-3. **Barrie and Orillia flipped to `covered=true`** — measured slice-only (core byte-identical).
+3. **Barrie and Orillia flipped to `covered=true`** — measured slice-only on its own (core was
+   byte-identical when it landed alone).
+
+⚠ **CORRECTED after the batch landed: the treatment is NOT core-byte-identical.** Core moves
+236,038 → 236,197 (+159 tokens) on three lines, and they are worth naming because a core edit
+invalidates every user's cached prefix: two `last_verified_date` bumps on core-rendering rows
+(`prog_special_needs_resourcing`, `loc_autism_ontario`), plus the Autism Ontario
+`service_system_region` rewrite — a served field, which is the whole reason that fix exists. So
+this is a full gate on its own merits, not only because arm C is in it.
 
 (2) is unshippable without (1), so separate arms would each grade against a moving baseline — the
 same reasoning that made W0's three-change re-admission arm a ruled-legitimate exception. (3) is a
@@ -76,9 +84,6 @@ areas the family does not live in. That is an artifact of the arm, not a finding
   slice is due — with a number behind it. That is the branch `validate_data.py` already names.
 
 ## Spend estimate
-
-Grounded in the last comparable gate (w0p2c: $6.87 treatment + $5.91 control, 70×2 sharded arms),
-scaled by prefix size, at Sonnet-5 intro pricing.
 
 Recomputed after the batch landed, from the measured prefixes above and ~78 API calls per arm
 (70 scenarios, 8 extra turns), at Sonnet-5 intro pricing (in $2/M · cache read $0.20/M · cache
