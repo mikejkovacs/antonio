@@ -349,3 +349,267 @@ finder 14 established it is **present in the 2021 ASAC guide and ABSENT from the
 folded, moved or discontinued is unknown. **REJECT as a York row; keep the absence recorded so the
 next sweep does not re-find it**, and leave the "what happened to it" question on the phone ledger
 (ASAC ext. 225 / asac.info@cilt.ca) rather than answering it by inference.
+
+---
+
+## E. The registry-currency re-marked rows — worked to the rule, one first-party dated leg each
+
+**The rule being applied**, quoted from the register's own re-marking text:
+> *"currency_evidence is a third-party registry date only. A registry is strong for EXISTENCE and
+> CATCHMENT and weak for CURRENCY — it updates on the registry's schedule, not the provider's, and
+> outlives closures by months (measured: a Kinark record listed 30 clinicians at a site that closed
+> March 2026). Needs ONE first-party dated signal before it ships."*
+
+All probes below run **2026-08-20 09:05–09:12**.
+
+| id | org | first-party dated leg found today | verdict |
+|---|---|---|---|
+| Y095 | Giant Steps Toronto/York Region | **© Copyright 2026** on the operator's own site + spring/summer 2026 newsletter + 2nd Annual Golf Tournament May 29 | **SHIP** |
+| Y096 | Wayne's Cup Café and Life Skills Centre | ⛔ **none — the operator's own footer reads "© Copyright 2020"** and its most recent dated content is a blog post **"23 February 2017"** | **PHONE** |
+| Y097 | Clarico Place of York Region | ⚠ **© 2024** + a news post dated **April 6, 2017** — dated and first-party, but two years outside the trust window | **PHONE** |
+| Y098 | Waves of Changes for Autism | own site live (`wavesofchanges.ca`); no dated item recovered before the fetch dropped | **NV-HOLD** |
+| Y100 | Achēv — Specialized Employment Services | **a hiring event dated August 26, 2026 on the operator's own service page** | **SHIP** |
+| Y101 | Oak Valley Health — Child Development Programs | **`sitemap_index.xml`: page-sitemap `lastmod` 2026-03-06T14:54:34Z, resource-sitemap `lastmod` 2026-05-11T14:17:17Z** | **SHIP** |
+| Y103 | DANI | ⛔ **none** — own site publishes no date, **no addresses at all**, and no eligibility prose | **PHONE** |
+| Y104 | Krasman Centre | ⚠ own site tops out at 2022–2025 (see E6) — but the **Region's 2026 Community Investment Fund funded-projects roster** names two current Krasman projects | **SHIP on a FUNDER-DATED leg** (new class, argued below) |
+| Y109 | Home on the Hill Supportive Housing | ⛔ **no date on the own site** — but the site is live and carries a decisive operational fact (E7) | **NV-HOLD → PHONE** |
+| Y271 | March of Dimes — Richmond Hill, Brain Injury Outreach | ⛔ **unobtainable: `marchofdimes.ca` is bot-blocked to every fetch lane I have** (§D5). **That is a BLOCK, not an absence.** | **NV-HOLD (blocked, not negative)** |
+| Y272 | March of Dimes — Richmond Hill, Aphasia and Communication | ⛔ same block, same reason | **NV-HOLD (blocked, not negative)** |
+| Y273 | Alzheimer Society of York Region — Young-Onset | own event page live; recurring schedule published, **but the dates carry no year** (E8) | **NV-HOLD → PHONE** |
+| Y274 | Huntington Society of Canada — Resource Centre | not reached (404 on the guessed path); no leg | **NV-HOLD** |
+| Y302 | Variety Village / Variety Ontario | **© 2026 + a 2026 Impact Report on the operator's own site** | **SHIP** (with the caveat at E9) |
+
+**Score: 5 of 14 recovered SHIP** (Y095 · Y100 · Y101 · Y104 · Y302). **Nine did not**, and — this is the
+point of the exercise — **not one of the nine failed for a reason a registry date would have
+revealed.**
+
+### ⭐ E1. The measurement that vindicates the whole re-marking: TWO operators whose own estates are STALER than the registry record about them
+
+| id | registry says "Last Updated" | the operator's own site says | gap |
+|---|---|---|---|
+| **Y096 Wayne's Cup** | **May 22, 2026** | **© Copyright 2020**; newest post **23 Feb 2017** | **~6 years** |
+| **Y097 Clarico Place** | **July 9, 2026** | **© 2024**; newest news post **6 Apr 2017** | **~2 years** |
+
+**The registry record is fresher than the organisation.** That is the failure mode stated exactly:
+a third-party index updates on *its* schedule, and its freshness is a fact about the indexer, not
+about the service. A row built on either of these dates would have carried a 2026 confidence badge
+over a fee schedule and an age gate nobody has touched since before the pandemic. **Y079 is the
+same shape and is still SHIP** (registry-only, last updated 2025-09-02, outside the six-month
+window) — critic #3's C3-7 called it the one missed demotion by the rule's own letter; it sits in
+V1's cluster and should be demoted or the exemption stated.
+
+### ⭐ E2. Y096 Wayne's Cup — an AGE GATE that differs between the registry and the operator
+- **Registry (211central 69803368), quoted:** *"day program for adults with special needs includes,
+  but is not limited to autism spectrum disorder, Asperger syndrome and developmental delay,
+  **ages 18 to 64**"*
+- **The operator's own site, quoted:** *"adults with special needs which includes, but is not
+  limited to, autism spectrum disorder, Asperger syndrome and developmental delay"* — and, on
+  programme availability, ***"adults over the age of twenty-one"***.
+
+**A family with a 19-year-old is told YES by the registry and NO by the operator.** Per critic #2's
+S2-6 tie rule, neither source resolves the other: **ship the conflict stated, with a phone flag** —
+or hold. Given the operator's estate is also six years stale, **hold: PHONE** (905-471-0808 /
+info@waynescup.com). Confirmed unchanged: 9889 Markham Rd Unit 4, Markham L6E 0B7; Mon–Fri
+08:30–16:00 (the site says 16:15, the registry 16:00 — a second, minor divergence).
+
+### ⭐ E3. Y097 Clarico Place — a RENAME, a FEE SCHEDULE we do not carry, and a RESPITE programme nobody found
+- **Rename:** formerly **"Vaughan in Action Community Program Inc."**, renamed **Clarico Place of
+  York Region in April 2017**. Any old referral list uses the former name — **carry it as an alias**,
+  the Blue Hills → York Hills treatment.
+- **⭐ The fees, first-party from `claricoplace.com`, and the pool row carries NONE of them:**
+  Day Program **$76/day** · After-School **$50/day** · **Saturday Respite Program $50/day** ·
+  Holiday Programs "call for pricing" · **High School Transition FREE** · **Job Training FREE**.
+  ⚠ A third-party summary gives the day rate as **$90**; the operator's own page says **$76**.
+  **Take the operator's figure and flag the divergence** — a day rate is exactly the fact a family
+  cannot recover from if it is wrong, and it is two years old on a © 2024 page. **PHONE.**
+- **⭐ A Saturday RESPITE programme at $50/day that the register does not carry at all.** York's
+  `respite_provider` cell was filled by YSSN/Respite Now; this is a *purchasable* respite option, of
+  the kind Passport dollars are spent on. It is a new row, not a depth item.
+- **Ages, first-party:** **16+** for after-school, day and holiday programmes; **18+** for the rest.
+  The registry said only *"some programs for adults 18 years and older"* — the 16–17 band is real
+  and uncarried, and it sits inside our population.
+- **Address:** the operator writes **Concord, ON L4K 2C8**; the registry writes **Vaughan**. Concord
+  is in Vaughan — both defensible, same shape as the Thornhill/Markham case at St. Luke's Lodge.
+  Languages: **English, Farsi, Italian.** Two numbers: 905-761-2139 (general) · 905-597-0051 (direct).
+
+### ⭐ E4. Y098 Waves of Changes — the CATCHMENT IN OUR REGISTER IS TOO WIDE, and the org contradicts itself on the age gate
+- **Catchment, first-party:** the organisation funds *"families residing in **Vaughan**, Ontario"* and
+  describes itself as founded *"to bring hope and relief to **Vaughan** families"*. **This is a
+  VAUGHAN-only program, not a York Region one.** Filing it as regional would tell eight
+  municipalities' families to apply for something they cannot have.
+- **Age gate — the operator's own site says both:** *"a child **under the age of 13**"* in one place
+  and *"**13 years of age or younger**"* in another. **Those are different gates**, and a
+  13-year-old's family is on the wrong side of one of them. **PHONE / NV-HOLD.**
+- What is funded, worth carrying: ABA/IBI therapy · Speech and Language Therapy · camps (summer or
+  winter) · Occupational Therapy (motor skills) · **communication devices** · support equipment.
+  Contact 905-597-9283 · info@wavesofchanges.ca · 260 Edgeley Blvd Unit 32, Vaughan.
+
+### E5. Y100 Achēv and Y101 Oak Valley Health — both SHIP, both with a correction attached
+**Y100 → SHIP.** Eligibility, quoted first-party: *"In receipt of Ontario Disability Support Program
+(ODSP)"* | *"Able to self Identify as a person with a disability"* | *"A resident of Ontario"* |
+*"Legally entitled to work in Canada (Open work permit, if applicable)"*. **Two new operational
+facts the pool row lacks:** the Richmond Hill office is **by appointment only**, and the York
+contact is **YorkES@achev.ca / 855-330-8655** (the pool row carried an address and no phone). Named
+manager: Amira Masud, Employment Services Toronto/PWD York, 365-440-7057, AMasud@achev.ca.
+⚠ The pool row's suite is *"204B-203"*; the operator publishes *"Suite 204B"*.
+
+**Y101 → SHIP, and RENAME THE ROW.** The register calls it *"Markham Stouffville Hospital — Child
+Development Programs"*. **The operator is Oak Valley Health** — `childdevelopmentprograms.ca` is
+titled *"Oak Valley Health Child Development Programs"*. **Markham Stouffville Hospital → Oak Valley
+Health is a RENAME, not a new body**; carry the former name as an alias.
+**⚠ And this settles correction C4, first-party: the York Region Preschool Speech and Language
+Program is operated by OAK VALLEY HEALTH, not by York Region.** Do not attribute it to the Region.
+Catchments, quoted from the operator: **Speech and Language → York Region**; **Tri-Regional Infant
+Hearing and Tri-Regional Blind-Low Vision → "York & Durham Regions; Peterborough, Northumberland,
+Haliburton Counties & City of Kawartha Lakes"**. Single front door for all three:
+**1-888-703-KIDS (5437)** — the same number as pool row Y142, which confirms Y142 and Y101 are one
+door, not two.
+
+### ⭐ E6. Y104 Krasman — SHIP on a FUNDER-DATED leg, and why that is a real evidence class
+Krasman's own estate, enumerated today, tops out **below the trust window**: 2023-2024 audited
+financial statements (uploaded April 2025) · 2023 Accessibility Compliance Report · Accreditation
+Report **2022** ("Accredited with Commendation") · **Strategic Plan 2022 to 2025 — which expires
+this year**. The homepage's newest asset is a **2024** image path. **I re-derived the sweep's "NO
+2026-DATED ITEM FOUND" rather than inheriting it, and it holds.**
+
+**But the 2026 leg that exists is not a registry.** Krasman appears on **York Region's 2026 Community
+Investment Fund funded-projects roster with two named current projects** — a *funder's* dated
+record. **A funder is not an indexer.** A registry outlives a closure because nothing forces it to
+look; a **funder disburses public money against a current agreement and is legally obliged to know
+the recipient is operating**. That is a materially stronger currency signal than a directory date,
+and weaker than the provider's own dated page.
+
+**Proposed as a named third class between the two: FUNDER-DATED.** It is enough to ship an
+*existence-and-operation* claim and **not** enough to ship a *service-detail* claim (hours, fees,
+intake). Krasman ships on it; its **published drop-in hours** do not, and go to the phone item.
+⚠ Also note Krasman publishes **no street addresses** on its About page — locations named as
+"Richmond Hill" and "Alliston" only; service area quoted as *"communities across York Region, parts
+of Simcoe County, and North Toronto"*. Office **1-888-780-0724**.
+
+### E7. Y109 Home on the Hill — the site is live, the row's address is right, and the answer has CHANGED
+`homeonthehillsupportivehousing.com` **200 LOADED-OK, real body** (2026-08-20 09:10).
+- **Confirms the register:** 10825 Yonge St., Suite 201, Richmond Hill L4C 3E3 · 905-737-0825. (A
+  third-party directory gives *"209 Harding Blvd West"* — **stale; do not propagate.**)
+- **⭐ MOVEMENT, and it is the whole answer: "Supportive Housing (currently full)".** A row that
+  offers supportive housing without that sentence sends a family to a closed door. Undated, so it
+  cannot carry a confidence badge — but it must reach served prose as a "confirm before you apply".
+- **⭐ A CONTACT NAME CHANGED.** Register: *"Joni **Dulberg**, Family Support Worker, 416-953-7836"*.
+  Live site: *"Joni **Richardson** (Caregiver Support): 416-953-7836"*. Same number, different
+  surname. Take the operator's.
+- **The eligibility the register carries is the registry's, not the operator's.** Registry: *"Individuals
+  **21 years and older** living with severe mental health disorders and their families and
+  caregivers"*. The operator publishes only a mission sentence — *"Our goal is to provide a safe,
+  caring, stable home environment for persons with serious mental illness"* — **which is not an
+  eligibility gate.** The 21+ gate rests on the registry alone. Ship the gate with that attribution
+  or phone it.
+- Programmes the register does not carry: Monday **Caregiver Mingle** · Wednesday Art Creations ·
+  Thursday Peer Support Group · Friday Music Jam · family respite community activities · the
+  **Robert Veltheer Lecture Series on Mental Illness**. Additional contacts: Maggie Veltheer (Board
+  Director) 416-509-6137.
+
+### E8. Y273 Alzheimer Society of York Region — a domain trap and a self-contradicting event page
+- **⛔ THREE domain forms, one of them dead — and the dead one is the obvious guess.** The website is
+  **`alzheimer.ca/york`** (a path on the national society's domain, not a standalone site). The
+  staff email domain is **`alzheimer-york.com`** (hyphenated) — *ajohnston@alzheimer-york.com*. And
+  **`alzheimeryork.com` (unhyphenated) is NXDOMAIN** — I guessed it, it failed, and it is recorded
+  here so the next agent does not guess it too. **Store `alzheimer.ca/york/en`.**
+- **The young-onset offering is real and in-population**: young-onset dementia is *by definition*
+  onset before 65, so the person with dementia sits inside V1's 0–65 band — one of the few dementia
+  facts that does. A weekly virtual support group for people with young onset dementia runs in York.
+- **⚠ The event page contradicts itself on the time**: *"Thu, May 20, **6:30 pm - 7:30 pm**"* against
+  *"the third Thursday of the month from **7:30 to 8:30 p.m.**"* — **and the date carries no year.**
+  An undated recurring schedule is not a currency leg. **PHONE** (Angela,
+  ajohnston@alzheimer-york.com). Address 2-240 Edward St, Aurora L4G 3S9 — ⚠ **the same building as
+  YSSN** (Y001, 240 Edward Street Unit 3, Aurora), which is worth knowing and is not in either row.
+
+### E9. Y302 Variety Village — currency SHIPS, the York catchment does not come from the operator
+**© 2026 and a 2026 Impact Report on `varietyontario.ca`** — a clean first-party dated leg, so the
+currency re-mark clears. **But the operator's own site does not name York Region**, and the
+organisation is at **3701 Danforth Avenue, Scarborough M1N 2G2** — an **`M` postal code**. The York
+catchment in our register comes from a registry record. **That is the correct division of labour:
+registries are strong for CATCHMENT and weak for CURRENCY, and here each source is being used for
+the thing it is good at.** Ship, and say in the row that this is a Toronto facility a York family
+travels to — not a York service.
+
+---
+
+## F. Y354–Y361 — the attendant-services delivery layer, now with register ids
+
+The `14_axes_n1n3` fold (09:01:24) gave the records specced in §D their ids. Mapping, so the build
+does not author duplicates of work already specced above:
+
+| id | disposition | maps to |
+|---|---|---|
+| **Y354** | SHIP | MoD Attendant Outreach — §D2. **90-hour cap, 6 am–midnight, no on-call, region-wide, you keep your housing.** |
+| **Y355** | SHIP | MoD York Region Supportive Housing, 3 sites — §D3. **MoD delivers the service and is NOT the landlord.** |
+| **Y356** | DEPTH | Lou Fruitman Reena Residence, 919 Clark Ave W — attaches to the **`loc_reena` edit** (§C), not to a new row. |
+| **Y357** | SHIP | MoD Vaughan Congregate Care Program, 49 Lebovic Campus Drive. |
+| **Y358 / Y359** | SHIP | Participation House Markham — §D7. Y359 is **Tony Wong Place**, whose age band moved **55+ → 30+** between guide editions. |
+| **Y360 / Y361** | NEEDS-VERIFICATION | Victoria House (Keswick, Georgina) · Botsford Place (Newmarket). |
+| **Y362** | OUT-OF-SCOPE | York U–Seneca — §D8, `M` postal + student-scoped + absent from the 2026 guide. |
+| **Y363/Y364/Y365** | ABSENCE | ⭐ **Y365 is the register's own version of §D3**: *"March of Dimes Canada owns no supportive housing in York Region."* It corroborates the N1-C2 correction from the register side. |
+| **Y366** | DEPTH | NOT ESTABLISHED — deliberately left open. **Do not close it in either direction.** |
+
+**The one thing the build must not do here:** collapse Y354 and Y355/Y357 into a single "March of
+Dimes attendant services" row. **They are opposite answers to the same question.** Outreach lets a
+person stay in their own home anywhere in York and caps at 90 hours a month (~3 hrs/day, no
+on-call); the building programmes give 24-hour on-call care **only if the person moves into that
+specific building**. A merged row answers neither family.
+
+---
+
+## G. What I did NOT get to, named so a truncated pass is distinguishable from a converged one
+
+- **20 SHIP provider rows** in this cluster (Y002 Y004 Y090 Y106 Y108 Y110 Y111 Y115 Y203 Y204 Y205
+  Y209 Y220 Y222 Y229 Y234 Y251 Y270 Y284 Y285) were **not individually re-driven**. The cluster's
+  named sub-jobs were prioritised over breadth because the spawn refusal cut the budget for this
+  cluster to what one orchestrator could run alongside assembly. **They remain at the register's
+  disposition, unverified by this pass** — that is a stated gap, not a silent pass.
+- **The CHATS no-wheelchair trap (Y285) was not re-driven first-party today.** The sweep's quotation
+  stands and must reach the row: *"**CHATS is unable to provide wheelchair-accessible transportation
+  to residents of York Region.**"* For a York wheelchair user the answer is ADAPT, Routes' single
+  accessible van, or a private operator — **not CHATS**. Routes' hard limits likewise: **one van**,
+  *"up to 3 wheelchairs … and 3 walk-ons"*, **"all wheelchair clients must be accompanied by
+  caregiver"**, and an exclusion of *"those using wheelchairs wider than 28 inches"*.
+- **Mackenzie Health's five OAP stream pages** were not walked. Correction C4 stands unverified by
+  me: **"York-Simcoe Brain Injury Services" is a stream inside Mackenzie Health's Centre for
+  Behaviour Health Sciences, not a free-standing agency** → ONE organisation row with ABI inside it
+  (that is Y093's disposition), not a second agency row.
+- **The YSAN 10-vs-11 count.** Unresolved and it must stay that way until YSAN's **own** membership
+  page is read. One member's number against another's is not decisive.
+- **Oak Valley Health's designations** — partly established (E5): the operator's own site confirms
+  the three programmes and their two distinct catchments. The full designation enumeration was not
+  completed.
+- **Y274 Huntington Society** — one 404 on a guessed path; no second attempt.
+
+## H. ⚠ RESIDUE WITH NO REGISTER ID — the `15/16` fold did not land
+
+Because the tail is a partial fold (see the register-state note at the top), the following are
+**evidence-complete per critic #3 and finder 16 but have no candidate id**, and will be invisible to
+anyone building from the CSV alone. **They must be read from `15_critic3.md` §3 and
+`00_corrections_16_axes.md` directly:**
+
+1. **York Regional Police — Vulnerable Person Registry.** Antonio **ships the exact analogue for
+   Halton** (`prog_hrps_vulnerable_person_registry`). Catchment is wider than residency — the person
+   must *"reside, work, go to school or regularly visit York Region"*. The operational trap:
+   **under 16 renew ANNUALLY, 16+ every two years**, on the birthdate — a lapsed registration fails
+   silently. ⚠ Store the new path (`yrp.ca/reports-and-services/registration-services/…`), never the
+   old `/en/…​.asp` one that still circulates.
+2. **YRP Project Lifesaver.** ⚠ **Our Halton row records Project Lifesaver as a VERIFIED ABSENCE.**
+   York has it live. **A cross-area answer that treats Lifesaver as dead everywhere is wrong in
+   York, and only this row prevents it.** Fee published only as *"set fees"* → PHONE.
+3. **Vaughan Fire and Rescue Service — Vulnerable Persons Registry**, whose own page says
+   *"**the City's registry is separate from York Regional Police's registry**"* — **a Vaughan family
+   must register twice.** Retention is **one year from the date received**, so an unrenewed entry
+   silently disappears. This is exactly the multi-hop fact the product exists to give.
+4. **Vision Loss Rehabilitation Canada — Newmarket office**, 1091 Gorham St Suite 202, with **all
+   nine municipalities enumerated** in its published Area Served. It fills the **adult** half of the
+   vision-loss cell, which critic #2 had closed as "no York office — routing row only".
+5. **Finder 16's OW-benefit corrections** — including a benefit that **quietly ended and is still
+   being offered on a live-linked York document** (C-16-6), and the CTN family-fund fact (C-16-2).
+
+**S3-1, the sibling-area analogue check, is the standing lesson under items 1–2 and it is still
+unrun**: a category Antonio already ships in a sibling area, absent in the area under sweep,
+discoverable by grepping our own `data/`. It has now produced a miss **twice** (Project SEARCH, then
+the VPR). It is a scripted pass over ~30 carried categories, not a research modality — and it should
+be run against Hamilton, Peel and Simcoe now, not just York.
