@@ -510,7 +510,39 @@ third-party claims administrator and a private practitioner network — not a cl
 different shapes of answer for a caregiver ("go to this clinic" vs "call Access York for a letter,
 then take it to any participating dentist").
 
-### ⛔ THIS "RESOLUTION" DID NOT SURVIVE AUDIT — read the correction below it (critic #2, C2-1)
+### ✅ SETTLED, on the third pass — Sutton IS a children's clinic, and the registry was right all along
+
+**This cell went registry-says-yes → critic #1 accepts → critic #2 breaks it → critic #3 settles it FOR
+the registry. Read this line before the two below it; they are kept for provenance.**
+
+Critic #3 found the Region's own children's publication: `york.ca/media/97741/download` —
+**"ORAL HEALTH FOR BABIES AND CHILDREN"**, York Region Public Health, document code **26-PH2-060**
+(the `26-` prefix is the Region's 2026 print code), 4 pp, fetched with a browser UA and extracted with
+`pypdf`. Its "WHERE TO GET HELP" section, verbatim:
+
+> *"If you cannot afford to take your child to the dentist, make a screening appointment for your child
+> at a York Region Public Health dental clinic. **Clinic locations include Markham, Newmarket, Richmond
+> Hill, Sutton and Vaughan.** Your child may qualify … through the Healthy Smiles Ontario (HSO) program
+> … they are 17 years of age or under."*
+
+**That is the Region itself, in a children's dental document, naming Sutton among the five clinics where
+a child 0–17 is screened.** The 211 record (92990103, "Children and Youth Dental 0–17", updated
+2025-11-24) was correct.
+
+⚠ **The lesson is sharper than the fact.** Critic #2's "contradicted by silence" ruling rested on two
+*web* pages — and **the corroboration lived in the `/media/<id>/download` space that critic #2 itself
+named as a blind spot in its own S2-4, and then did not apply to its own resolution.** A critic named the
+gap and fell into it in the same report. That space has now produced the Funerals and Burials handbook,
+the Vision Care fee schedule, the OW Adult Dental handbook and this — **it is the single richest source
+in the sweep, and york.ca's sitemap does not cover it.**
+
+**Build: the five-clinic row with Sutton included for children 0–17.** york.ca's two web pages still list
+only four (re-read 21:26) — that is the Region's own internal inconsistency to report, not a reason to
+withhold the row. The phone item drops from an open question to an optional availability confirm.
+
+---
+
+### ~~⛔ THIS "RESOLUTION" DID NOT SURVIVE AUDIT — read the correction below it (critic #2, C2-1)~~ (now itself superseded — see above)
 
 **I propagated critic #1's C-CRIT-6 as settled. Critic #2 checked it first-party and it fails on the one
 fact a V1 family needs.** The site COUNT of five may be right; the claim that the fifth site serves
