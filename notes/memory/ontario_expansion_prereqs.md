@@ -1,11 +1,11 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS, NOT 47 (owner, 2026-08-14) = 76.1% of Ontario. E0/E0b/E0c/E0d/S1/W0-Part-1 DONE. W0 Part 2 resumed 2026-08-19: TORONTO ROW BUILD COMMITTED 291dae1 (37→58 local rows + SMILE core row; FULL gate $12-18 awaiting owner) + runbook v1.13 + ODSP-ES core encoding applied; Hamilton/Peel HALF-SWEPT (01-04 committed), York/Simcoe not started — monthly spend limit is the blocker again. Plan: notes/ontario_expansion_plan.md."
+description: "SCOPE IS 12 AREAS = 76.1% of Ontario. As of 2026-08-19 EVENING: Toronto rows GATED (PASSED, ~$15) + PUSH AUTHORIZED; ALL FOUR RETRO SWEEPS COMPLETE (Hamilton converged; Peel+Simcoe accepted by coordinator ruling; York swept-not-converged, honest label) — registers 284/288/353/348 candidates, dossiers committed. NEXT per owner: push → close-out (cost table, plan update, runbook v1.14 from ~45 banked items) → four-area ROW BUILD → bring gate ESTIMATE (do not run). RECOVERY ANCHOR: notes/w0p2b_session_state.md. Plan: notes/ontario_expansion_plan.md."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 8d91929e-400b-4587-b88f-6d21a5a59441
-  modified: 2026-08-19T18:50:06.250Z
+  modified: 2026-08-20T12:00:00.363Z
 ---
 
 **Design target (owner, 2026-08-11): every resident of Ontario.** Federal + provincial-ON apply to every user
