@@ -43,10 +43,11 @@ Pool: `notes/w0p2_pool/york/` (committed, uncurated, with hunt records).
 | Modalities run | 6 measured + a named-blind-spot pass + a gap-filler + adversarial critic |
 | Agents | 8 finders + declared sub-agents + 1 pool consolidator + 1 Fable critic |
 | Municipalities swept | **9 of 9** (six of them by the orchestrator in the browser after finder 01 was killed) |
-| Candidate register | **`york_pool.csv` — 242 candidates (Y001–Y242), COMPLETE**: every modality folded in, unlike Toronto's PARTIAL |
-| Register dispositions | **89 SHIP · 72 NEEDS-VERIFICATION · 35 ABSENCE · 24 DEPTH · 13 PHONE · 9 OUT-OF-SCOPE** |
-| Found by 2+ modalities | **42 of 242** — independent rediscovery, deliberately preserved rather than deduplicated |
-| Flagged `NO-ELIGIBILITY-PROSE` | **43 of 242 (18%)** — the verification queue. Toronto's was 508 of 731 (70%) |
+| Candidate register | **`york_pool.csv` — 394 candidates (Y001–Y394), COMPLETE**: every modality, every axis sweep and all three critics folded in. Toronto's equivalent shipped PARTIAL at 198 |
+| Register dispositions | **133 NEEDS-VERIFICATION · 112 SHIP · 65 ABSENCE · 45 DEPTH · 24 OUT-OF-SCOPE · 15 PHONE** |
+| Found by 2+ modalities | **75 of 394 (19%)** — independent rediscovery, deliberately preserved rather than deduplicated |
+| Flagged `NO-ELIGIBILITY-PROSE` | **65 of 394 (16%)** — the verification queue. Toronto's was 508 of 731 (**70%**) |
+| Verified absences | **65** — each with its method named. A verified absence is an answer, not a silence |
 | Undispositioned coverage cells at sweep start | **4** — `discretionary_health_benefits` · `public_health_dental` · `residential_care_subsidy` · `oh_athome_branch` |
 | Cells now evidenced | see §3 |
 | Correction claims adjudicated against the carried rows | see §2 — **the refutation rate matched Hamilton's** |
