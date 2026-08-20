@@ -1584,3 +1584,157 @@ registries; it is **a police registry with a hole in it and a charity filling th
   **Halton/Peel office at 10 Kingsbridge Garden Circle** — and **zero records in
   `peel_pool.csv`.** The sweep never caught it. **This is a new, uncatalogued Peel provider and it
   goes to the residue as a build candidate, not as a resolved abbreviation.**
+
+---
+
+# PART 8 — Totals, movement, residue
+
+## ⚑ A fourth count error, and this one is in today's own work
+
+Before totalling, I re-added the clusters' own tables. **Cluster B's summary states
+`BUILD-PROGRAM | 15` while the same cell lists eighteen P-ids** (P021 · P023 · P024 · P096 · P097 ·
+P193 · P194 · P198 · P199 · P202 · P227 · P228 · P233 · P237 · P238 · P239 · P240 · P241). With 18,
+its table sums to **38 — exactly its cluster size**; with 15 it sums to 35 and three candidates
+vanish. **The item list is right and the count is wrong.** (Cluster C likewise states
+`DEPTH-EDIT | 3` and names two; its total still reconciles to 32.)
+
+**This is the fourth count error found today, and it is in a verifier working under a brief that
+explicitly required counts to be checked.** The other three were the late file's record count, Oliver
+House's bed arithmetic, and the REGRADE's headline. **The pattern is now four-for-four and it is not
+about carelessness in any one agent: enumerated evidence survives and the number summarising it
+drifts.** The operational rule that follows is small and cheap — **re-add every summary table against
+its own item list before quoting it** — and it would have caught all four.
+
+## Register verdicts — 142 candidates, corrected totals
+
+| verdict | A | B | C | D | **total** |
+|---|---:|---:|---:|---:|---:|
+| BUILD-PROGRAM | 22 | 18 | 9 | 8 | **57** |
+| BUILD-PROGRAM (+ provider row) | — | 2 | — | 2 | **4** |
+| BUILD-PROVIDER | 4 | 9 | 13 | 5 | **31** |
+| DEPTH-EDIT | 11 | 3 | 3 | 4 | **21** |
+| ABSENCE (confirmed) | 2 | — | — | — | **2** |
+| PHONE | — | 1 | 6 | 6 | **13** |
+| DOWNGRADE-TO-NEEDS-VERIFICATION | 1 | 1 | 1 | — | **3** |
+| REJECT | 4 | 3 | 0 | 3 | **10** |
+| correction confirmed | — | 1 | — | — | **1** |
+| **cluster size** | **44** | **38** | **32** | **28** | **142** |
+
+**Plus, outside the register:** 6 late-file `L`-ids (**6 BUILD-PROGRAM, zero movement**) · `X01`
+Food Bank 2 Home (**BUILD-PROGRAM**) · late-file **#10 Life Skills closed → BUILD-PROGRAM** ·
+late-file **#15 "GOALS" dropped** as an unresolved name rather than carried as a phantom.
+
+## Movement
+
+| measure | figure |
+|---|---:|
+| Register candidates that **moved verdict** | **45 of 142 — 31.7%** (A 17 · B 8 · C 9 · D 11) |
+| Register candidates that **do not ship as the sweep wrote them** (verdict move *or* a material correction) | **at least 68 of 142 — 48%** |
+| Late-file `L`-ids that moved | **0 of 6** |
+| Expected rate, per the brief | ~25% |
+
+**Verdict movement ran at 32% against a 25% expectation. The truer number is 48%** — because a row
+that keeps its BUILD verdict but has the wrong suite number, the wrong fee, the wrong catchment or
+an omitted eligibility gate is not a row that ships as written. **Cluster B measured 58% and cluster
+C 56% on that basis.**
+
+**The zero movement on the six late-file records is the sharpest single datum in this document.**
+The one input that never entered the register had the strongest evidence in the area. Its records
+were built by opening providers' own sites; the register's weakest tranche — cluster D's
+index-sourced tail — moved at 39%.
+
+## The finding that runs through every part of this document
+
+**Index records are where Peel's errors live, and an own-site leg overturns them at a rate we can
+now put a number on.**
+
+Every one of these was an index-sourced claim that the operator's own surface refuted or could not
+support, found today:
+
+| claim | source of the claim | what the operator's own site says |
+|---|---|---|
+| Rosa's Centre **$80–$100/day**, **21+** | CIOC index | **zero hits**; site last modified **2022-02-26** |
+| CHS Mississauga **"most programs free"**, Suite **300**, all ages | index | **$80 hearing test under 55**, Suite **104**, age floor **5** |
+| March of Dimes **"5 years / 2–5 years"** waits | index | **appears nowhere**; no Brampton office listed |
+| SHIP **11 eligibility criteria**, self-referral, no waitlist | index | **5 criteria**; silent on both |
+| H-PCAP **"Fees: None"** | index | **"client fees"** + an unrecorded waiting list |
+| Luso **$85 rate, 1:4 ratio** | CIOC record, **21 months old** | publishes neither |
+| Brampton MOW price + **6** therapeutic diets | index | **no price**, **3** diets |
+| Sai Dham **"Sai Taaza"**, "Peel Region" | index | **neither string exists** |
+| VON **"Peel Region"** | index says Mississauga/S. Etobicoke/Oakville/Milton | own site **lists Brampton** — *and the index is wrong in the other direction* |
+| Oliver House **47 + 7 beds**, "Housing With Supports" | 3 index records | **SHIP's own site contains none of it** |
+| SNAPSO **"fee not published anywhere"** | asserted absence | own FAQ: **$90/day**, waitlist, 30/day cap |
+| PAHA **"no contacts published"** | asserted absence | **two named contacts with numbers** |
+| Silent Voice's three programmes | index | **0 results** at the renamed organisation |
+
+**Thirteen instances in one area.** The dossier's §15c rule — *"every bounded absence needs an
+own-site leg over its named-and-checked list"* — is now carried by far more than the four provider
+enumerations it was written from. **The stronger form the evidence supports: an index record is
+sufficient to find a service and insufficient to describe one.**
+
+**And the provider-enumeration gap is now measured at SIX**, not four: Kerry's Place (46) · Peel
+Behavioural Services (5) · Food Banks Mississauga · Special Olympics · **BCCL (8, Part 1 B1)** ·
+**SNAPSO**. Every one found by the first agent to open the provider's own surface.
+
+## Channel findings, consolidated — four distinct fake-200 / block patterns in one area
+
+| host | pattern | winning channel |
+|---|---|---|
+| `bramptoncaledoncl.ca` | Cloudflare JS challenge, **self-clears in ~8 s** | **browser pane** |
+| `peelbehaviouralservices.ca` | 403 to curl and jina; **403 to top-level navigation but 200 to same-origin `fetch`** | **WebFetch**, or in-page fetch |
+| `marchofdimes.ca` | **Incapsula fake-200 to curl AND WebFetch** | **`r.jina.ai` only** |
+| `erinoakkids.ca` · Brampton `Camp-Programming-FAQ` | **soft-404 body under HTTP 200** | any — but **verify the body** |
+| `karis.org` | JS-rendered shell to curl; `/sitemap.xml` 404s but **`/sitemap` exists** | **browser pane** |
+| `snipeel.ca` apex | **TLS failure** — cert has no matching SAN | **`www.snipeel.ca` only** |
+| `officelocator.mcss.gov.on.ca` | recorded as TLS-blocked; **is not** — 200 over plain HTTP with a live first-party API | **plain HTTP** |
+| `mindforward.ca` | **self-signed certificate** on a look-alike of a real provider | **pin `mindforward.org`** — confirmed 200 |
+
+**No single channel wins.** Four hosts in one area each needed a different one, and two of the eight
+were recorded as blocked when they were not.
+
+## Residue — carried forward, open and named
+
+**Closed by this pass** — the Kerry's Place 46-programme queue (Part 2) · the PBS two-programme
+capacity-caveat check (Part 1 B4, cluster B) · the BCCL block (Part 1 B1) · the
+`mindforward.ca` look-alike (**self-signed cert; pin `mindforward.org`**) · **Special Olympics**,
+which was *"a lead a currency leg short"* and is now sourced: **Brampton, Mississauga AND Caledon**
+are all named Special Olympics Ontario communities with **named coordinators and emails** — Brampton
+(Wendi Best, `brampton.comunitycoordinator@specialolympicsontario.ca`), Mississauga (Gwen Johnson),
+Caledon (John Quintieri) — each with its own community site, the intellectual-disability hook stated
+(*"sports training and athletic competition for individuals with intellectual disabilities"*), and
+11 sports enumerated for Brampton. **Age floor, fee and registration route remain unpublished →
+PHONE.** *(Note Caledon was not in the residue's "Brampton and Mississauga" framing, and Caledon is
+the municipality that runs no recreation fee subsidy and routes out — so this matters most there.)*
+
+**Still open, and three of these got WORSE:**
+
+1. **⚑ AXIS 4 now has ZERO finds.** Its only find (P271 Barrier-Free Benefits) is **REJECTED as
+   national with no Peel delivery agent**, and §15e already recorded the absence as singly-sourced
+   with the confirm-or-refute spot-check never run. **Re-sweep. Do not close.**
+2. **⚑ VLRO — Vision Loss Rehabilitation Ontario** has a live **Halton/Peel office, 10 Kingsbridge
+   Garden Circle**, and **zero records in `peel_pool.csv`.** An uncatalogued Peel provider found
+   only because a verifier chased an abbreviation in its brief. **A whole vision-rehabilitation
+   layer is unswept.**
+3. **⚑ VON's catchment is contradicted between two current sources** (index excludes Brampton, own
+   site lists it) and **Caledon is unresolved in both.** → PHONE.
+4. The **213-record `snipeel.ca` name-triaged tail** — still bound, still unverified, 5–15% measured.
+   Note the apex TLS failure: sweep it as `www.snipeel.ca`.
+5. **Karis's Peel-filtered catalogue** on **My Community Hub (`agencyIds=37`)** — bounded, named,
+   one enumeration job. **Not an absence.**
+6. **The `local_resources.csv` side has still never been row-diffed**, and now has more to absorb:
+   BCCL's three service points, Karis's catchment confirmation, CHS's suite number, the ODSP office
+   emails, and the MCCSS Central West ACSD office.
+7. **The Windrow Removal Assistance Program (Caledon)** — named in OMAP's exclusivity rule, **zero
+   URLs in Caledon's sitemap**. A programme we can prove exists and cannot find.
+8. **No third critic pass**, by design — the breaker.
+
+## Phone ledger
+
+**36 items across the four cluster files**, plus this document's own: A 11 · B 11 · C 6 · D 8, plus
+Oliver House's five-question call (Part 3), the two PBS group programmes' cost and schedule
+(Part 1 B3), and the 211 toll-free discrepancy (Part 5). Each is written in its own file with the
+number, who to ask for, the exact wording, and what it blocks.
+
+**Only two block a row outright:** **P070** Caledon Disabled Road Sign (currency evidence is a
+retrospective, not a commitment) and **P136** Rosa's Centre (own site four years stale; both
+load-bearing facts index-only). **Everything else is a row that ships with a gap named on it.**
