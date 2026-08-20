@@ -443,3 +443,75 @@ still returning 200 and still linked from every live YRDSB page. **Three dead-or
 returning 200 in one area sweep.** The standing rule should harden from a caution to a procedure:
 **for any organisation whose only evidence is a domain, read the page BODY before recording the
 domain at all.**
+
+---
+
+# ⛔ Absences that did NOT survive verification
+
+**The single most useful thing this pass did was verify absence METHODS rather than absence
+conclusions.** A verified absence is an answer we give families; a false one is an answer that is
+wrong and confident. Two failed.
+
+## Y407 — "no borrowable sensory/disability kit in EIGHT of nine York library systems" — **REFUTED. Do not ship at any count.**
+
+**Two of the eight have one.**
+- **Whitchurch-Stouffville**: `wsplibrary.ca/lendery/` links a catalogue collection literally named
+  `collection:"Sensory Kit"`, labelled **"Sensory Collections"** in the page's own sidebar.
+- **Georgina**: its Lendery lends **C-Pens** — *"particularly helpful for individuals with dyslexia,
+  vision impairments, or other reading challenges"*, and holdable left- and right-handed. (Y398
+  records C-Pens as Vaughan-only; that is also wrong.)
+
+**⭐ THE FLAW IS THE FINDING, AND IT GENERALISES TO EVERY MULTI-SITE ABSENCE WE WRITE.** The nine
+systems **were not checked the same way** — an accessibility page for four, a Library-of-Things page
+for two. **Both false absences are in the accessibility-page group; both real collections live in the
+Lendery.** *The error correlates exactly with which page was read.*
+
+**Rule earned: an N-site absence is only as good as its WORST site's method, and a mixed-method
+enumeration is not an enumeration.** Before any "N of M have none" claim ships, every site must have
+been checked by the same method, and the method must be named. This is the sibling of the rule the
+sweep already had — *"a blanket sentence across N municipalities is a claim about N things"* — with
+the sharper edge: **it is a claim about N things checked the SAME way.**
+
+Two further defects in the same record: **Richmond Hill's enumeration is not reproducible** (8,974
+characters of static text out of a 191,602-byte response — the 13 categories are JS-rendered), and
+**King, Newmarket and Markham were never tested by anyone.** Aurora's *"not found, not absent"*
+qualifier is correct and stands — **it is the only one of the nine written to the right standard.**
+
+## Y405 — "no disability fare on York Region Transit" — **TRUE AS WRITTEN, FALSE AS READ. Narrow it.**
+
+**A new row the fares sweep structurally could not find: the YRT Support Person Assistance Card.**
+A support person travels **free**; it is **disability-gated with medical certification** and **valid
+ten years**. It lives under `/en/schedules-and-maps/`, so Y405's method — *"enumerate all 16
+`/en/fares-and-passes/` children"* — **could not reach it by construction.**
+
+**Y405 ships, but narrowed.** *"No disability fare on YRT"* reads to a caregiver as *"being disabled
+gets you nothing on the bus"*, **and that is false**: it gets the second seat free. The absence is
+about a *discounted rider fare*; say that, and say what does exist.
+
+**The method lesson pairs with Y407's:** an enumeration is bounded by the URL subtree it walks, and
+a benefit filed under the wrong subtree is invisible to it. **A negative from a subtree walk must
+name the subtree it walked** — otherwise it reads as a claim about the whole service.
+
+## The two rulings requested of the municipal cluster
+
+- **Y404 (Vaughan accessible taxis at meter rate) → `NV-HOLD` + `PHONE`, not "routing knowledge".**
+  It passes the disability-relevance inclusion rule but **fails tests 5 and 6** — the rendered page
+  was regexed for any broker or booking number and there is **no match** — and the sentence is
+  **historical**: *"was the **first** municipality… to provide"*. **It asserts a three-municipality
+  catchment with nothing to call.** Given Y405 and Y406 (no scrip), a wheelchair user is the worst
+  possible family to hand a dead end.
+- **The fire axis is NOT a seventh class on the 6×9 table → model it as a TWO-TIER axis.** All six
+  existing classes share a property fire does not: **the lower tier is the sole provider.** Fire has
+  a **regional substitute** — YRP's registry covers all nine municipalities — so a seventh row would
+  render as *"7 of 9 have nothing"*, **which is false in seven municipalities**: those families have
+  the regional registry. The caregiver-facing facts survive either way: **Vaughan requires DOUBLE
+  registration** (its own page says the City registry *"is separate from York Regional Police's
+  registry"*) and **Vaughan's list silently expires after one year**.
+
+## Y400 — a currency claim that cites the wrong thing
+
+Newmarket Public Library's content is fine; **the cited *"Updated: August 12, 2026"* is a site-wide
+alert about painting a staircase**, not a date on the accessibility content. **Ship at medium
+currency.** This is the third distinct way a "date on the page" has misled on this run, after
+`york.ca`'s `Last-Modified: <now>` header and the Islanders' league-calendar-vs-club-date confusion.
+**A date is evidence of currency only when it is attached to the CONTENT being cited.**
