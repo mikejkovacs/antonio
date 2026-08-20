@@ -181,8 +181,28 @@ Direct URL probes, all curl + browser UA:
   mental-health associations, each with a York chapter or catchment, via centralhealthline.ca AND
   211central.ca (the sibling-index rule) and the provincial associations' chapter lists. Told to skip
   epilepsy, autism, Down syndrome, OPVIC, VOICE and ABC (mine).
-- Both wrote their files. **Read `10_sub_a_boards.md` and `10_sub_b_conditions.md` off disk as part of
-  this finder's output** — their records are deliberately not restated in my extract.
+- **BOTH RETURNED. I read both files back off disk myself** (not assumed) and dedup-checked them
+  against `00_inventory_york.md` and `data/local_resources.csv`. Declared counts:
+  - **Sub-agent A: 646 lines, 37 tool calls** (34 Bash — curl probes, PDF downloads, pypdf extraction,
+    text mining, file writes — 1 WebSearch, 1 ToolSearch, 1 directory check), **1 WebSearch call**, 0
+    sub-agents spawned, 0 edits under `data/`. It states explicitly that it did **not** run out of
+    search budget; its sitemap-first strategy meant search was needed once, to disambiguate a dead
+    board link.
+  - **Sub-agent B: 337 lines, 20 candidate blocks (C1–C20). ⚠ ITS FILE IS TRUNCATED** — it ends at C20
+    with **no verified-absence roll-up section, no search-budget line and no tool-call count.** Its
+    per-record methods and absences are inline and usable (the PCMH chapter-directory enumeration and
+    the `tourette.ca/chapters/` 404 are both properly method-named), but **its coverage of the
+    extension list must be treated as unconfirmed-complete, not converged.** Recorded here rather than
+    smoothed over, so a truncated sub-sweep stays distinguishable from a finished one.
+- **Two dedup errors caught in sub-agent output and corrected in my extract** (structural criticism S6
+  — a finder file asserting what Antonio carries must quote the row or be struck):
+  1. Sub-agent A lists **Community Living York South** as an uncarried FIND. **REFUTED:**
+     `loc_community_living_york_south` is in `00_inventory_york.md` and in `data/local_resources.csv`.
+     Its quoted transition prose survives as DEPTH on the carried row.
+  2. Sub-agent B's C10/C12 (March of Dimes Richmond Hill) and C19 (Krasman) overlap my record 6 and
+     the critic's C-CRIT-8 / finder 08 respectively — one row each, not two.
+- **Sub-agent A also handed me a second instance of my own correction C-10-2:** YCDSB's live SEAC page
+  links LDA York-Simcoe to `http://ldayr.org/`, the squatted domain. **Two** York boards publish it.
 
 ## WEBSEARCH BUDGET
 **I used 1 WebSearch call** (`YRDSB Special Education Advisory Committee SEAC members association
