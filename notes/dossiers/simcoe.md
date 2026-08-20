@@ -262,6 +262,58 @@ flagship agencies of an area are not always the area's own agencies.
 
 ---
 
+## 4c. The library axis — and the clearest "we can answer better than any source" case in the sweep
+
+Swept in one pass after critic #2 named it (precedented in carried data by `prog_halton_library_sensory_kits`,
+so the scope question was already settled). **28 records, 19 SHIP, all 18 municipalities settled.**
+15 library systems serve the area: **12 published a named disability service**, 2 published accessible
+formats only (Penetanguishene, Tay), **1 published nothing** (Springwater — established by
+enumerating all 41 pages of its site, not by failing to find it), and **3 municipalities run no
+library at all**.
+
+Cross-cutting: **6 home-delivery services, none age-gated** · 4 sensory offers · **11 CELA routes,
+1 NNELS** (Collingwood only) · 3 dyslexia/decodable collections · 2 First Nations named in
+membership rules (Chippewas of Rama at Orillia, Christian Island/Beausoleil at Midland).
+
+**Two finds worth naming:**
+- **Midland's KultureCity sensory-inclusive certification** — sensory bags at both desks, annually
+  trained staff, an app-published sensory map and a **Social Story** families can read before
+  visiting. **A venue certification, not a borrowable kit; nothing of this class exists anywhere in
+  Antonio's data.**
+- **Barrie's Visiting Library Service is, in part, a service FOR THE CAREGIVER** — one of its six
+  eligibility conditions is *"They are the primary caregiver of a disabled or a critically ill
+  individual"*, with a dedicated `vls@barrielibrary.ca`. Almost everything in Layer 1 addresses the
+  care receiver; this addresses the person we are actually talking to, and it is the second such
+  find in this area after Empower Simcoe's Respitality.
+
+### ⚑ The Tiny Township case — the sharpest illustration of the product thesis this sweep produced
+
+**Tiny Township runs no library.** It reimburses **one** membership per household at **Midland,
+Springwater, Penetanguishene or Wasaga Beach**. A family is asked to choose, once.
+
+**The four are not equivalent, and the difference is enormous for a disabled child:**
+
+| choice | what the family gets |
+|---|---|
+| **Midland** | KultureCity sensory bags · Books on Wheels · C-Pen readers · DAISY · Cognitive Care Kits · CELA |
+| **Wasaga Beach** | Books on Wheels · CELA · decodable dyslexia collection |
+| **Penetanguishene** | accessible formats only |
+| **Springwater** | **nothing** |
+
+**Nothing on the Township's page tells them this.** Neither does any of the four libraries' pages —
+each one only describes itself. **The comparison does not exist anywhere in the world; it exists
+only if someone reasons across all four.**
+
+That is precisely the capability the project is for, stated by the landscape rather than by us — the
+same shape as Toronto's benefits picker showing a caregiver a third of the benefits that applied to
+them, but one step further: **here no source is even wrong. Every page is accurate, and the family
+still cannot see the answer.**
+
+*(Oro-Medonte gets free membership at Barrie, Orillia AND Midland — confirmed three times
+seller-side. Adjala-Tosorontio gets eight branches across New Tecumseth, Clearview and Essa.)*
+
+---
+
 ## 5. The best structural fact the sweep produced
 
 **A coverage-grid cell carries a TIER, and the tier is a hypothesis about how the landscape is
