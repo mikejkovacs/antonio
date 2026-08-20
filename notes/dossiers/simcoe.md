@@ -457,9 +457,55 @@ justice. That is the finding about the sweep: it was thorough on the axes it was
   **adult absence written with its method named** — the stigmatised-class rule was applied, so the
   hunt went to agency sites directly rather than through the index, and still found nothing.
 
-### 9e. Critic #2
-Fresh agent, same ≤2 bar, running now. **If it still exceeds the bar, this stops and reports rather
-than looping past the circuit breaker** — the coordinator rules with declared residue instead.
+### 9e. Critic #2 — **NOT CONVERGED, by ONE, and the finds are small-bore**
+
+`11_critic2.md`. Fresh agent, two declared opus sub-agents (both accepted). **Three counted finds
+against the ≤2 bar**: Challenger Baseball Barrie (free, ages 5–18, dated 2026 season) · Georgian
+College **CICE** Barrie campus (⏰ the Orillia campus **closes summer 2026** — record Barrie-only) ·
+**Wasaga Beach CNIB-free fare**. Three further marginals named and deliberately **not** counted
+(Innisfil Snowdogs · JHS Mental Health & Wellness · Matthews House Memory Care, which then resolved
+an open flag) — that restraint is what makes the count believable.
+
+**No previously-named axis is still empty.** One genuinely new axis — **post-secondary transition
+(CICE)**, which no prior area's critic has exported — and one precedented-but-unswept axis,
+**public-library disability services**, already shipped elsewhere in Layer 1 (`prog_halton_library_sensory_kits`).
+Swept this loop.
+
+**What it audited in our work:** ADJ-12's 17/5 row counts **CONFIRMED** by independent re-measurement
+from `data/` · ADJ-13 **CONFIRMED and settled** · the epilepsy citation C02-4 **settled at its cited
+source** · S267's re-disposition **CONFIRMED but two of its three cost facts REFUTED as stale** ·
+S277 Chigamik **REFUTED as an under-argued finder scope call** → ruled at ADJ-15.
+
+**The Wasaga find is the one worth remembering: an EXTRACTION miss, not a search miss.** Finder 01
+had already loaded that exact fare table for a different question. **A hunt record proving a URL was
+loaded is not evidence its contents were harvested** → runbook item 17.
+
+### 9f. Applied in the second loop
+- **S267 upgraded NV → SHIP**, eligibility now read at source: *"households below the 'Low Income
+  Cut-Off' … **or currently receiving Ontario Works or Ontario Disability Support Program
+  payments**"* — an **ODSP categorical door**, stronger in-scope footing than the four ADJ-06
+  recreation rows. Two stale cost facts struck (**no "50%" on any live source**; the 30-ride cap
+  **died 2026-07-01**, now 50 subsidized trips). **New bundling fact:** one application also
+  auto-approves the recreation subsidy — *the two name-collided programmes are administratively
+  coupled.*
+- **All eight transit systems now swept.** Income-tested fare exists in **Innisfil only**.
+- **`00_orchestrator_browser.md` §13 now carries its own refutation at the top** — the register and
+  the narrative file had been contradicting each other, and the narrative file is the more quotable
+  one.
+- **ADJ-15** — Chigamik **KEEP as SHIP**, hook stated as FLSA-designated French Language System
+  Navigation: *navigation is the service; the disability hook is the population navigated for* — the
+  same class as the 211 bodies we already carry. **Condition: the regulation paragraph must be quoted
+  in the record so a build session can re-judge.**
+- **ADJ-16** — **Matthews House resolves IN**, not on the palliative clause I flagged but on its
+  **Memory Care & Dementia Day Program**: *"open to those with Parkinson's Disease, Stroke, etc."* +
+  IADL/ADL assistance, $30/day, no age gate. **Hospice axis final: 1 SHIP, 4 OUT, 0 unresolved.**
+- **CMHA triple-merge directive** (S206 · S287 · S297 = one entity) with **all three modality tokens
+  kept** — independent rediscovery is a confidence signal and dedup is where it normally dies.
+- **Register: 315 candidates (S001–S315)**, appended clean — **0 ids lost, 0 name drift.**
+
+### 9g. Critic #3 — the deciding read
+Fresh, same bar, after the library sweep folds in. **If it exceeds ≤2 this stops and reports rather
+than looping past the circuit breaker**, and the coordinator rules with declared residue.
 
 ---
 
