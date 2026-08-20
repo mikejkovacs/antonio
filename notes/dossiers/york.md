@@ -92,30 +92,32 @@ All nine now have an inclusion/adapted-recreation answer, and they diverge on ev
 - **Recreation fee subsidy** — six municipalities run one; **Whitchurch-Stouffville and Georgina verifiably
   do not** (browser method named), and **Markham's exists but publishes no criteria at all**.
 
-### 1.5 ⭐⭐ We point York families at a door, and we do not tell them who it shuts out
-The single most consequential finding, because it is about a row already live for all nine municipalities.
-`loc_cilt` carries **ASAC**, the Attendant Services Application Centre. The row carries the door. It does
-not carry the gate, which the 2026-06 Application Guide states in capitals:
+### 1.5 The attendant-services door: what we already say well, and the one thing we miss
+**I first wrote this section as the sweep's headline defect — that `loc_cilt` points York families at the
+ASAC door without saying who it shuts out. That was wrong, and the row refutes it in its first field.**
+`loc_cilt.plain_language_summary` already reads: *"**Read the gate before you invest time:** attendant
+services here are for people 16 and older with a permanent physical disability who can direct their own
+care… **Despite the words 'Independent Living' in the name, this is not the route for someone whose
+disability is only developmental.**"* Its notes carry the title-trap with three independent quotes. It is
+one of the better-written rows we ship. (See §2d — this was the fourth refuted correction of the sweep and
+the only one filed by the orchestrator.)
 
-> *"You are **16 years of age or older** · You have a **PERMANENT PHYSICAL DISABILITY** · You require
-> ongoing **PHYSICAL ASSISTANCE** with activities of daily living · **You must be able to direct your own
-> services**… **IF YOU DO NOT MEET THE ABOVE ELIGIBILITY REQUIREMENTS YOUR APPLICATION FOR ATTENDANT
-> SERVICES WILL NOT BE ACCEPTED.**"*
-
-…and which excludes, by name, *"respite care… supervision… 'care' or taking responsibility for the person
-with a disability."*
-
-**This is the project's most-measured trap hit a third time — and the first time on a row we ship.** The
-gate excludes much of the developmental-disability population Antonio primarily serves, and excludes a
-caregiver seeking respite outright.
-
-The delivery layer behind that door is now enumerated first-party for the first time: **exactly two
-organisations serve York** — March of Dimes Canada and Participation House Markham — across **nine sites**,
-all `L`-postal. And the distinction that decides the answer: MoD's **Attendant Outreach** keeps you in your
-own home anywhere in York but is capped at **90 hours a month** (*"approximately 3 hours daily"*,
-pre-scheduled, 6 am–midnight, no on-call); the other eight require **moving into a specific building**,
-where care is 24-hour on-call. **The 90-hour ceiling is new in the 2026 guide and it is the number that
-tells a family whether staying home is possible at all.**
+**What the axis-14 work genuinely adds is four things, all DEPTH:**
+1. **The respite exclusion, by name — the row's one real gap.** The row warns off developmental-only
+   *applicants*; it says nothing to a **caregiver seeking respite**, who the guide excludes explicitly:
+   *"respite care; short term temporary services; **supervision**; 'care' or taking responsibility for the
+   person with a disability."* A caregiver arriving here for respite is the likeliest wrong turn our data
+   can currently produce at this door, because the existing warning is about diagnosis, not service sought.
+2. **The delivery layer, enumerated first-party — we carry zero of it.** **Exactly two organisations serve
+   York**: March of Dimes Canada and Participation House Markham, across **nine sites, all `L`-postal**.
+3. **The 90-hour cap and the stay-vs-move distinction.** MoD **Attendant Outreach** keeps you in your own
+   home anywhere in York but caps at *"**90** (Approximately 3 hours daily)"*, pre-scheduled, 6 am–midnight,
+   no on-call; the other eight give 24-hour on-call care **only if you move into that building**. **The cap
+   is NEW in the 2026 guide**, dated by diffing it against a 2021 copy mirrored on March of Dimes' own site.
+   The 2021 guide also carried a now-dead Central LHIN URL the 2026 edition drops — never store it.
+4. **A phrasing anchor**: the guide states the gate in capitals — *"IF YOU DO NOT MEET THE ABOVE
+   ELIGIBILITY REQUIREMENTS YOUR APPLICATION FOR ATTENDANT SERVICES WILL NOT BE ACCEPTED."* Our row's
+   warning is gentler; the cost of a wrong application here is a wait, not just a refusal.
 
 ### 1.6 An ordering trap that costs money
 King Township, quoted: ***"Do not register for the camp that you requested support for until support has
@@ -163,6 +165,23 @@ reproduced that rate.
   sends York to YSSN. ⚠ **Dormant, not live** — the row is Toronto-only today, so the defect arms itself
   only when the catchment is extended. Bind the fix to that edit.
 - **`snow_or_yard_assistance` is not absent** — 5 of 9 municipalities run one and we carry none.
+
+### 2d. ⚠ The refutation rate, and who it caught
+**Four correction claims on this sweep were refuted by the carried row itself** — TAP's "inverted gate",
+the property-tax "wrong tier", finder 08's Catulpa/Passport inversion, and **my own ASAC headline**. Three
+were finders correcting the world rather than us; one was the orchestrator, who wrote the standing rule
+("diff before you apply") and then filed a headline finding without reading the row.
+
+**That is the useful datum.** The rule is not difficult to follow — it is difficult to *remember to follow
+when the finding feels important*, which is exactly when it does the most damage. A defect claim about a
+row we ship is the highest-leverage thing a sweep produces and therefore the one that most needs the
+cheapest check. Recorded rather than quietly fixed, because a rule its own author broke is stronger
+evidence for the rule than four finder examples.
+
+**A related shape, three instances:** structural claims that were *already false when written* because the
+author read disk and the disk changed minutes later — critic #1 on the pool CSV, critic #2 on finder 12's
+corrections file, and the orchestrator on the Karis catchment fix. The fix is the same and it is cheap:
+**timestamp the diff**, and treat any "X is not there" claim older than the last commit as unverified.
 
 ### 2c. A correction to a correction
 **The francophone lead was refuted.** The task brief carried, from Toronto's V2 pass, that New Leaf is a
@@ -248,6 +267,17 @@ ON" sites and sits in O. Reg. 398/93 twice.
    returned "temporarily offline"), so that absence cannot be dated yet.
 6. **Diff rows against each other, not only against the world** — the PLAY contradiction was structurally
    invisible to per-row verification.
+7. **⭐ A 200 is not a fetch — and this is now a three-way measured class.** The sweep hit the same failure
+   in three different costumes, and any one of them reads as "a thin or empty page" to an agent that only
+   checks the status code:
+   - **nav-chrome 200** — `r.jina.ai` on `vaughan.ca` returns 200 of navigation menus with the body absent;
+   - **squatted 200** — `ldayr.org` returns 200 serving a Turkish casino page, and YRDSB still publishes
+     that address to families;
+   - **security-challenge 200** — `r.jina.ai` on `cilt.ca` returns **200 of 482 bytes** reading
+     *"Performing security verification"*.
+   **Rule: a fetch is verified by its BODY, never by its status.** Check for the content you expected, not
+   for the absence of an error — and when a 200 body is implausibly short, treat it as a block and reach
+   for the browser pane or a registry.
 
 ---
 

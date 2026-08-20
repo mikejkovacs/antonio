@@ -178,3 +178,66 @@ waitlists are independent.* This is exactly the multi-hop fact the product exist
 4. **St. Luke's Lodge address/postal** — L3T 5W4 (CILT) vs L3T 7M9 (operator) (N1-C4). 905-731-0792.
 5. **PHM Adult Day Services community access** — "as well as community members **where space allows**". Is there capacity for non-residents now, and is there a fee? postmaster@participationhouse.net / 905-294-0944.
 6. **York University–Seneca College Attendant Care Program** — present in the 2021 guide, **absent from the 2026 guide**. Folded, moved, or discontinued? ASAC ext. 225 / asac.info@cilt.ca. (Out of scope for York Region either way — see N1-6 — but a clean answer prevents the next sweep re-finding it.)
+
+---
+
+# AXIS N2 CORRECTIONS (from sub-agent A; I read its file back and verified the quotes against it)
+
+## N2-C1 ⭐ `yorkworks.ca` — a dead employment service linked from EVERY live YRDSB page, returning HTTP 200
+**What it was:** "Operated by the York Region District School Board, yorkworks has served the
+Sutton, Stouffville and surrounding areas… for over 20 years" — a board-run Employment Ontario
+service with two offices.
+**Its own front page, quoted:** "**** IMPORTANT NOTICE **** It is with great sadness that we must
+inform you we will be **closing our offices permanently, effective March 31, 2021**."
+**Why it is a correction and not just a null:** `https://www.yorkworks.ca/` returns **HTTP 200,
+44 KB** and renders as a working employment service. It appears in the **footer of every current
+YRDSB page** — all 12 the sub-agent fetched, including the **2026** Transitions Hub, the Work
+Experience Program page and the Adulthood page. A caregiver following the board's own footer link
+in 2026 lands on a service that shut in 2021. (Two further tells: last blog post 2017-11-29; a
+placeholder "Toll-Free: **1-888-888-8888**" in the header.)
+**Action:** never carry yorkworks as live; if any Antonio row or prose ever points at
+`yorkworks.ca`, remove it. **UNVERIFIED-AGAINST-ROW:** I grepped `data/` and found no yorkworks
+reference, so nothing is carried wrong today — this is a guard, not a repair.
+**The residue is NOT a row source:** its closure notice publishes YRDSB's municipality-by-
+municipality Employment Ontario referral list (RNC, Job Skills, ACCES, JVS, 360 Kids, VPI, YMCA,
+COSTI, Thornhill Hub…). Those are **generic EO providers with no disability hook** = routing
+knowledge, not rows, per the brief's scope rule — **and the phone numbers are 2021-vintage.**
+
+## N2-C2 ⭐ `ldayr.org` — the sweep's standing casino-domain warning, now with a source publishing it
+The Learning Disabilities Association of York Region's domain **`ldayr.org` returns HTTP 200
+serving a casino page** (the sweep's standing example that HTTP 200 is not liveness). **YRDSB's
+live Community Supports page still publishes `info@ldayr.org`**, with 905-884-7933 and 9040 Leslie
+St Suite 208, Richmond Hill L4B 3M4.
+**Two distinct facts for whoever holds the LD cell:** (a) the domain is compromised/parked — never
+store it, and never treat its 200 as evidence of anything; (b) **a live school board is publishing
+it as a referral**, which is worth knowing when judging how families actually reach (or fail to
+reach) that association. ⚠ Cross-area note: the Simcoe ledger carries **LDAYS (Learning
+Disabilities Association of York-Simcoe)** with a working `ldays.org` and a Richmond Hill address —
+reconcile the two bodies before building either; they may be the same organisation post-merger.
+
+## N2-C3 Project SEARCH — a navigation gap inside YRDSB's own site (not a data error, but a real finding)
+**METHOD (sub-agent A):** grep of raw HTML across 16 YRDSB pages. **Project SEARCH is absent from
+the board's entire Special Education / Transitions Hub tree** — the "Adulthood" page names only the
+Work Experience Program and PEAK. The board runs Project SEARCH, publicises it in its newsroom, and
+does not mention it on the pages a transition-planning family is told to read. **This is exactly why
+the sweep missed it, and it is worth carrying as a fact about how York families find things** — the
+board's newsroom and its service tree are not the same index.
+
+## N2-C4 ⚠ A wrong number that is live on March of Dimes' own page
+MoDC's Project SEARCH material still publishes **705-561-0761**, which is its **SUDBURY** Project
+SEARCH contact. **Do not use it for York**, and do not let it into a row. (Recorded because a
+plausible-looking, first-party, on-topic phone number is the hardest kind of wrong fact to catch.)
+
+## N2-C5 Cross-axis leads surfaced on N2 — handed on, NOT worked to the bar
+Found on YRDSB's live Community Supports page (`https://www2.yrdsb.ca/community/community-supports`,
+LOADED-OK, 197 KB, one long page of category tables) and on YCDSB's Secondary Transition page, and
+**none of them are in `00_inventory_york.md`**: York Regional Police **Vulnerable Person Registry**
+and **Project Lifesaver** · **MentorAbility** · **Down Syndrome Association of York Region**
+(416-410-3696) · **Family Support Network** (314 Botsford St, Newmarket) · **Autism Unplugged
+Learning Centre** (Keswick) · **Good Neighbour Project** · **L'Arche Daybreak** (Richmond Hill) ·
+**Reena** (927 Clark Ave W, Thornhill — *note the proximity to 919 Clark Ave W in N1-C2/record 3*) ·
+**DeafBlind Ontario Services** · **Base4Success @ 360Kids**.
+**Whoever holds the agency/provider axis should sweep that one page** — it is a single high-yield
+index nobody enumerated. ⚠ Also recorded so nobody re-hunts it: **STEAR** (YRDSB × Oak Valley
+Health skilled-trades co-op) is **OUT-OF-SCOPE — no disability hook in its eligibility prose**; it
+is open to Grades 11–12 generally.

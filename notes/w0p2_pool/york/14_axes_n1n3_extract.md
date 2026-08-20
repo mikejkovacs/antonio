@@ -209,7 +209,65 @@ SUGGESTED_DISPOSITION: **DEPTH** for a later pass; does not block the build.
 ---
 
 ## AXIS N2 — SCHOOL/BOARD-MEDIATED TRANSITION-TO-EMPLOYMENT
-*(Sub-agent A, file `14_sub_a_n2.md`. Roll-up written when the agent reported — see the hunt record for its declared tool-call count and for whether it completed.)*
+*(Sub-agent A, `14_sub_a_n2.md`, 792 lines — COMPLETED; declared ~60 tool calls / ≈110 HTTP fetches
+/ 1 WebSearch / no sub-agents. **I read the file back myself**, in full for the Project SEARCH,
+PEAK, WEP, PEP, symposium and yorkworks blocks. Summary below; full evidence in that file.)*
+
+**Headline: the axis was NOT a one-find axis.** The critic found Project SEARCH; the sweep found
+**six SHIP, one NEEDS-VERIFICATION, three DEPTH, two verified ABSENCES and one live CORRECTION**.
+Both boards run named, gated, in-scope transition-to-employment programs, and **not one of them was
+carried**.
+
+### 15. Project SEARCH — York Region (YRDSB × March of Dimes Canada × Markham YMCA)
+KIND: program · DISABILITY_HOOK: QUOTED — "a one-year transition-to-work program designed to provide **young adults with intellectual and developmental disabilities** the skills and experience necessary to achieve competitive, integrated employment" ⚠ flagged **NO-ELIGIBILITY-PROSE (partial)** — that is the *purpose* statement; no admission criteria are published by YRDSB, MoDC, YMCA GTA **or** projectsearch.us.
+**THE FOUR UNSETTLED FACTS — two settled, two genuinely unpublished:**
+· **Host site — SETTLED: Markham Family YMCA, 101 YMCA Blvd, Unionville, ON L6G 0A1** (recovered from Project SEARCH's store-locator **JSON feed**, `cdn.storelocatorwidgets.com/json/…`, 792 sites — the map itself is JS-only). **L6G ✓.**
+· **Cohort size — SETTLED: FOUR interns**, quoted "Meet the **four** student interns…" (YRDSB news 2026-01-15 / ENC 1180026 2026-01-20). **Say four, not "a cohort".**
+· **Age band — NOT SETTLED.** Nobody publishes one. ⚠ **Do not infer it from WEP's 15–21 or PEAK's "last two years"** — the sub-agent explicitly refused the inference and so should the build.
+· **Intake route — NOT SETTLED.** No family-facing door exists on any published page. Ship as "no published application route — ask your school's Special Education department / Work Experience Transition Coordinator."
+· **2026-27 cohort — SETTLED AS "NOT ANNOUNCED"** (method: full text of both program pages + ~300 headlines across `/newsroom/news` pages 0–29 + the directory record). **An absence of announcement, not evidence of ending** — the one-year model started Oct 2025, so it is mid-cycle.
+COST: internships are "three **volunteer** internship rotations" — **unpaid**. CURRENCY_EVIDENCE: three dated first-party signals (signing ceremony 2025-10-22; "four interns" 2026-01-15; a Board of Trustees Applause award) plus a live international-directory record.
+ALREADY_CARRIED: no — **and Antonio carries the Halton analogue `prog_halton_project_search`**
+SUGGESTED_DISPOSITION: **SHIP**, with the unknowns stated and no age band published. PHONE for age band + intake.
+
+### 16. ⭐ YRDSB PEAK — Pathways to Employment and Applied Knowledge
+DISABILITY_HOOK: QUOTED — "Ideal candidates… **having an identification of a Mild Intellectual Disability or Developmental Disability or Autism**; …typically entering their last two years of secondary school; able and willing to work 4-5 hours per day 5 days per week." SITES: "PEAK West - Thornhill SS / PEAK Central - Richmond Green SS / PEAK North - Huron Heights SS" — south, central and north York. ROUTE: teacher referral + interview; ⭐ **hard deadline, quoted: "A student profile must be completed by the teacher and forwarded to the Student Services Coordinator no later than November 15 for the following school year."** **Families cannot self-refer** — the lever is the classroom teacher and that date. ⚠ MEASURED-TRAP: the brochure's "able to work and transit **independently**" is a functional-independence screen that excludes a student needing a support person or door-to-door transit — carry the caveat. CURRENCY: brochure hosted under `/sites/default/files/2025-01/`; live page; three current schools.
+SUGGESTED_DISPOSITION: **SHIP** — *the highest operational value on this axis.* A published deadline a caregiver will otherwise miss.
+
+### 17. YRDSB Work Experience Program (WEP)
+DISABILITY_HOOK: QUOTED — "an opportunity for **students in Special Education Programs**…"; "hands-on experience for students **(15 to 21 years of age) in non-credit earning Secondary School Community Class**". **AGES SETTLED: 15–21, published.** CURRENCY: YRDSB news **2025-09-24** — "a program that has been running for **40 years**", with staff, a student and an employer on the record.
+SUGGESTED_DISPOSITION: **SHIP** — the feeder program families need named *before* PEAK or Project SEARCH.
+
+### 18. YRDSB Transitions Hub + Transition Navigators
+KIND: resource / intake-routing. Includes a "Skill Development for Day Program Pathway" track. CONTACT: **`transition.strategy@yrdsb.ca`** — the only published channel that reaches the right team.
+SUGGESTED_DISPOSITION: **SHIP** as intake-routing, not a benefit.
+
+### 19. ⭐ YCDSB Pathways to EmployABILITY Program (PEP)
+DISABILITY_HOOK: QUOTED — "**Ideal student candidates for the PEP are: at least 16 years old; typically participating in non-credit programs; identified with a Mild Intellectual Disability (MID), Developmental Disability (DD) or Autism Spectrum Disorder (ASD)**…" **AGES: 16+, published.** ⭐ **A NAMED FUNDED SUPPORT, quoted: "Providing funding for transit as a means to travel to and from the workplace"** — plus transit/pedestrian training, AAC devices and assistive tech. ROUTE: "Admission into this program is via application in consultation with the Itinerant Work Experience Teacher and Special Education teacher." CONTACT: 320 Bloomington Rd W, Aurora **L4G 0M1** (L-postal ✓), 905-713-1211. Found inside a **`javascript:void(0)` JS accordion** — recovered from raw HTML.
+CURRENCY: flyer "Revised Jan 2022" (outside the 6-month window) **but upgraded by record 20's live 2026 `pep@ycdsb.ca`**.
+SUGGESTED_DISPOSITION: **SHIP.** ⭐ **E0c's measurement held again: the Catholic board publishes the eligibility, ages and funded supports the public board does not.**
+
+### 20. YCDSB "Life After High School: Transition Planning Symposium"
+DISABILITY_HOOK: QUOTED — "designed for **parents/guardians of students with developmental or intellectual disabilities**". Free. Dated **2026-05-07**, register by 2026-05-05, inquiries **pep@ycdsb.ca**.
+SUGGESTED_DISPOSITION: **SHIP** as a recurring family event — and it is the leg that gives PEP a live 2026 contact. Treat as annual; re-check each spring.
+
+### 21. March of Dimes Canada — Employment Services, York Region
+DISABILITY_HOOK: QUOTED — "18 years and older with a disability or barrier"; Area Served: York Region; fees none. ⚠ **Three-way address/phone conflict** (Newmarket 25 Millard Ave W vs Richmond Hill 13311 Yonge) and **registry-only currency**.
+SUGGESTED_DISPOSITION: **NEEDS-VERIFICATION** (the Y080 shape). NB Antonio carries only `loc_modc_employment` = **Hamilton**.
+
+### 22. DEPTH (3)
+· **YCDSB Secondary Transition resource set** — 7-year plans + a named local-partner list. · **MoDC "Paving the Path to Work"** — **virtual only, absence stated by the operator**; not a York row. · **CS MonAvenir — Classe d'apprentissage alternatif (CAA), École catholique Pape-François, Stouffville** — ⭐ the **only French-language school-mediated work-placement route in York** (from the board's June-2026 annual report); reached via the CIPR, so DEPTH not a program.
+
+### 23. ⭐ CORRECTION — `yorkworks.ca` closed **2021-03-31** and is still linked from every live YRDSB page
+Quoted from its own front page: "**closing our offices permanently, effective March 31, 2021**." The URL returns **HTTP 200 (44 KB)** and looks like a working employment service; it appeared in the footer of **all 12 YRDSB pages the sub-agent fetched**, including the 2026 Transitions Hub. A placeholder "Toll-Free: 1-888-888-8888" sits in its header.
+⚠ **This is the second `ldayr.org`-shaped case on this sweep** (200 serving a casino page) — and YRDSB **still publishes `info@ldayr.org`** too. **HTTP 200 is not liveness**, twice over, on the same board's site.
+SUGGESTED_DISPOSITION: **ABSENCE / CORRECTION.** If any Antonio row or prose ever points at yorkworks.ca, remove it. Its closure notice does contain YRDSB's own municipality-by-municipality Employment Ontario referral list — but those are **generic EO providers with no disability hook** = routing knowledge, not rows, and the numbers are 2021-vintage.
+
+### 24. VERIFIED ABSENCES on N2 (methods named)
+1. **Project SEARCH is absent from YRDSB's entire Special Education / Transitions Hub tree** — METHOD: grep of raw HTML across 16 pages; the Adulthood page names only WEP and PEAK. **A real navigation gap: the board runs the program and its own transition tree does not mention it.**
+2. **Exactly ONE Project SEARCH site in York Region** — METHOD: full enumeration of the operator's **792-record** directory JSON (26 Ontario sites). Toronto's M4G/M5G sites correctly excluded by the M-postal rule. ⭐ **The 26-site Ontario list is reusable by the Halton, Hamilton, Peel and Durham pools.**
+3. **"Paving the Path to Work" is not offered in person in York** — absence stated by the operator.
+4. **Conseil scolaire Viamonde publishes no disability-specific transition-to-employment program** — METHOD: sitemap enumeration; its co-op/PAJO eligibility is age/credit-based with no disability hook.
 
 ## AXIS N3 — DISABILITY CAMPS BY FACILITY GEOGRAPHY, OPERATOR-BLIND
 *(Sub-agent B, file `14_sub_b_n3.md`. Same.)*

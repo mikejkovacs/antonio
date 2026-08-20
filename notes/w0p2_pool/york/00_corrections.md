@@ -406,12 +406,73 @@ still phrases this as upcoming (*"YRT fares increase July 1, 2026"*) seven weeks
 ⚠ Also repoint any stored fare URL: `yrt.ca/en/fares/fare-prices.aspx` **404s** — the tree moved to
 `/en/fares-and-passes/`.
 
-### ⭐⭐ APPLY — `loc_cilt` (ASAC) is a door we already point York families at, and we do not say who it shuts out (finder 14, N1)
+### ⛔ MY OWN CLAIM, REFUTED BY THE ROW — `loc_cilt` already carries the gate, prominently (fourth instance)
 
-**This is the highest-consequence correction in the sweep, because the row is already live for all nine
-York municipalities.** `loc_cilt` carries ASAC — the Attendant Services Application Centre — with
-`serves_municipalities` covering York. What the row does not carry is **the gate**, quoted verbatim from
-the ASAC Application Guide, *"Revised: 2026 06"*, 22 pp:
+**I wrote, as this sweep's headline finding, that we point York families at the ASAC door "and do not say
+who it shuts out". That is false, and the row refutes it in the first field a reader sees.**
+`loc_cilt.plain_language_summary`, as committed:
+
+> *"**Read the gate before you invest time:** attendant services here are for people **16 and older with a
+> permanent physical disability who can direct their own care** and have an OHIP card. **Despite the words
+> 'Independent Living' in the name, this is not the route for someone whose disability is only
+> developmental.**"*
+
+And its `notes` carry the title-trap with **three independent quotes** (Direct Funding, the ASAC healthline
+record, and PACE), plus the explicit finding *"the 0-15 band is NOT served"* and an honest limit marking
+CILT's non-attendant programmes as publishing no eligibility prose in either direction.
+
+**So the row is not merely adequate here — it is one of the better-written rows we ship, and it already
+encodes the exact trap I claimed it missed.**
+
+⚠ **This is the FOURTH instance of the same failure on this sweep, and the first one is mine.** The
+previous three were finders: the TAP "inverted gate", the property-tax "wrong tier", and finder 08's
+Catulpa/Passport inversion. **I wrote Standing Rule 1 — "diff before you apply" — and then filed a
+headline correction without reading the row.** The rule is not hard to follow; it is hard to *remember to
+follow when the finding feels important*, which is precisely when it matters. Recorded rather than quietly
+deleted, because a rule the rule's author broke is better evidence for the rule than four finder examples.
+
+---
+
+### ✅ WHAT FINDER 14's N1 WORK GENUINELY ADDS — all of it DEPTH on `loc_cilt`, not a defect
+
+The evidence is excellent and none of it is in the row. Four build items:
+
+**(1) The respite exclusion, by name — the one gap the row genuinely has.** The row warns off
+developmental-only applicants; it says nothing to a **caregiver seeking respite**, who is excluded
+explicitly. Add verbatim, from the ASAC Application Guide *"Revised: 2026 06"*:
+> *"Professional Services such as nursing care, physiotherapy, occupational therapy, physician services;
+> **respite care**; short term temporary services; **supervision**; 'care' or taking responsibility for the
+> person with a disability."*
+And the guide's warning to referrers:
+> *"the organizations listed in this Application Guide **specialize in providing a service (as directed by
+> the consumer; doing with the consumer) and not in providing 'care' (as in caretaking; doing to the
+> consumer) or 'supervision'.**"*
+**A caregiver arriving at this door for respite is the single likeliest wrong-turn our data can currently
+produce here**, because the row's existing warning is about the *applicant's diagnosis*, not the
+*service sought*.
+
+**(2) The delivery layer, enumerated first-party — we carry ZERO of it.** **Exactly two organisations
+deliver attendant services in York: March of Dimes Canada and Participation House Markham**, across
+**nine sites, every postal code `L`**. Every other provider in the guide is Toronto-located. `data/` holds
+only `loc_modc_employment` (Hamilton employment) for March of Dimes and nothing for Participation House
+Markham.
+
+**(3) The 90-hour cap, and the distinction that decides a family's answer.** MoD **Attendant Outreach** is
+care **in your own home anywhere in York — you keep your housing** — but *"the monthly maximum number of
+Attendant Outreach Service hours available is **90** (Approximately 3 hours daily)"*, pre-scheduled only,
+6 am–midnight, *"cannot provide service on an on-call basis"*. The other eight sites give *"pre-scheduled
+and **on-call 24-hour**"* care **only if you move into that specific building**. **The cap is NEW in the
+2026 guide** — dated by diffing against a 2021 copy mirrored on March of Dimes' own site, which is the
+method finding here. ⚠ That 2021 guide also framed the catchment via the **Central LHIN** with a now-dead
+URL; the 2026 guide drops it and renames the block "CENTRAL ONTARIO HEALTH". **Never store the LHIN URL.**
+
+**(4) The phrasing anchor for the served answer.** The guide states the gate in capitals —
+*"**IF YOU DO NOT MEET THE ABOVE ELIGIBILITY REQUIREMENTS YOUR APPLICATION FOR ATTENDANT SERVICES WILL
+NOT BE ACCEPTED.**"* The row's current warning is well-judged and gentle; this sentence is the source's
+own register, and it is worth carrying because the cost of a wrong application here is a wait, not just a
+refusal.
+
+**Supporting evidence, quoted from the same guide** (context for the four items above, not a defect claim):
 
 > *"AM I ELIGIBLE FOR ATTENDANT SERVICES? Yes if… You have a valid Ontario Health Card (OHIP) · You are
 > **16 years of age or older** · You have a **PERMANENT PHYSICAL DISABILITY** · You require ongoing

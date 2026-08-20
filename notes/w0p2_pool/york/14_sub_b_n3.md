@@ -1,6 +1,16 @@
 # York SUB-B / FINDER 14 — Axis N3: disability camps by FACILITY GEOGRAPHY, operator-blind
 
-STATUS: in progress (started 2026-08-19). Written early per the brief; re-saved as work lands.
+STATUS: **COMPLETE / CONVERGED** (2026-08-19). Written early per the brief and re-saved five times
+as work landed. WebSearch ceiling **not** reached (3 calls used) — this sweep is converged, not truncated.
+
+**Result in one line:** two independent complete enumerations (MyCommunityHub's 1,136-programme
+catalogue and the Ontario Camps Association's 468-camp directory), filtered by **facility address**
+rather than operator name, found **three disability camps at York facilities that the sweep did not
+carry** — Shadow Lake Centre (now with its full 2026 fee schedule, session calendar and an
+invisible-to-platform PA-day camp), **Kayla's Children Centre in Thornhill/Vaughan** (an entire
+missing organisation: day camp, brand-new overnight camp, **a $50/night overnight respite apartment**,
+and **a CWELCC-capped camp fee worth ~$2,700 a summer**), and **Camp Reena** — plus five verified
+absences and two domain traps.
 
 **Axis premise:** a camp sits in York whether or not its operator does. Enumerate by FACILITY
 ADDRESS + POSTAL CODE (York = `L`, Toronto = `M`), never by operator name.
@@ -458,6 +468,20 @@ rows**. Listed once so the next agent does not re-walk them, with facility addre
   when registration opens.
 - **Reena / Camp Reena** (927 Clark Ave W, Thornhill L4J 8C1): 2027 camp fees by ratio tier, age
   band, and the eligibility prose the platform record omits.
+- **⭐ Kayla's Children Centre** (905-738-5542 / office@kaylas.org): **(a)** whether Jewish parentage
+  or community affiliation is an eligibility GATE or only an intake question — the form asks, the
+  site never says, and this must not be guessed in either direction; **(b)** the `/fees/` page
+  content (2026-02-20) and `/lionheart-medical/` (2026-04-28), both behind embeds a fetch cannot
+  read; **(c)** whether the **respite apartment** at $50/night is open to families who are not
+  already KCC clients, and how nights are booked; **(d)** whether Camp18 **Winter Camp** runs in
+  December 2026 (only the 2025 dates are posted); **(e)** confirm the CWELCC rate applies to camp
+  for ages 2–5 in 2027, since it is the single largest dollar fact on this axis.
+- **YMCA GTA Cedar Glen Outdoor Centre** (905-859-9622, King Township): whether any disability or
+  inclusion programming runs at the site — both OCA records declare none, and no source states it
+  either way.
+- **Autism Ontario** (416-246-9592): the actual street address behind the OCA record's bare
+  "L4S 1L2", i.e. whether Camp AOK is held in York or merely administered from the Richmond Hill
+  regional office (pool candidate Y112).
 
 ---
 
@@ -526,8 +550,147 @@ rows**. Listed once so the next agent does not re-walk them, with facility addre
   registered agencies. **Method:** full agency enumeration (42/42 read). This bounds only the
   platform; it is NOT an absence in York. Those operators are chased in section C.
 
-### C. Remaining legs — IN PROGRESS
-(see continuation below; this file is re-saved as each lands)
+### C. The second enumeration — the Ontario Camps Association directory, driven by sitemap
+**⚠ DOMAIN TRAP, and it is the kind that silently ends a sweep.** The task named
+**`ontariocamps.ca`**. That host **refuses every client**: `curl` → **HTTP 000** (connection
+refused, 4 URLs tried); `r.jina.ai/https://ontariocamps.ca/…` → **422 TimeoutError** on all four;
+`WebFetch` → **`connect ECONNREFUSED 216.40.34.41:443`**. A finder would have recorded "the OCA
+directory is unreachable" and moved on. **The live directory is on a different domain —
+`ontariocampsassociation.ca`** — recovered by one WebSearch. *Record the correct domain for the
+next agent.*
 
-### D. Tool-call count
-~14 at this save point (2 file reads, 4 repo greps/CSV reads, 8 API/curl legs). Running total updated at each re-save.
+Then, instead of driving the JS camp-finder (which would have capped, per the brief's rule):
+1. `https://ontariocampsassociation.ca/robots.txt` → **200**, and it names `wp-sitemap.xml`.
+2. `.../wp-sitemap.xml` → **200**. WordPress, with custom post types and **four relevant
+   taxonomies: `supports`, `focuses`, `activities`, `divisions`.**
+3. `.../wp-sitemap-taxonomies-supports-1.xml` → **200. The disability filter is a real taxonomy with
+   16 nodes:** autism · cancer · diabetes · emotional-behavioral · learning · physical · tourette ·
+   add-adhd · **deafblind** · developmental · blind-partially-sighted · deaf-hard-of-hearing ·
+   facial-differences · genetic · mental-health · dietary-restrictions.
+4. `.../wp-json/wp/v2/types` → **200 but the custom post types are NOT exposed** (`oca_program`
+   absent; `/wp-json/wp/v2/oca_member_page` → **404**; `/wp-json/wp/v2/supports` → **`rest_no_route`**).
+   The REST route is a dead end — **recorded so the next agent does not retry it.**
+5. `.../wp-sitemap-posts-oca_program-1.xml` → **200, and it lists ALL 468 camp records.**
+6. **Fetched all 468 program pages** (12-way parallel curl, 25 MB on disk, 468/468 retrieved) and
+   parsed each for street address, postal code, `supports` nodes, session types, ages and subsidy
+   flag. **This is a complete census of the OCA directory, not a search — no cap can apply.**
+   *(⚠ `xargs -I{}` blew the command-line length limit on 468 URLs; a two-line wrapper script with
+   `xargs -P 12 -n 1` worked. Small, but it cost a call.)*
+7. Filtered on **York FSAs** (`L3P L3R L3S L3T L3X L3Y L3Z L4A L4B L4C L4E L4G L4H L4J L4K L4L L4P
+   L4S L6A L6B L6C L6E L6G L7B L9N L0E L0G L0H L0J`) **and** on York place-names (including the
+   everyday names from the inventory: Kettleby, Nobleton, Schomberg, Keswick, Sutton, Maple,
+   Woodbridge, Unionville, Thornhill, Oak Ridges, Mount Albert…). **34 files matched; 21 resolved to
+   genuine York facility addresses** after reading each record.
+
+**⚠ THE M-POSTAL RULE EARNED ITS KEEP — and so did its inverse.** Five records matched on a York
+place-name but resolved OUT of York on the address, and would have been false positives:
+**Hollows Camp** (Bradford **L3Z** = Bradford West Gwillimbury, **SIMCOE**, matched only because L3Z
+looks like a York FSA) · **Camp Arrowhead** (**L9S**, Innisfil — "Thornhill" appears as a bus stop) ·
+**Earthbound Kids** (New Tecumseth **L0G 1T0**) · **Elite Basketball Camps** (**Toronto M3B 2R2**;
+"Richmond Hill, Thornhill & Newmarket" are *rented venues* — the record says *"Day Camp Locations:
+Toronto, Richmond Hill, Thornhill & Newmarket"*) · **YMCA Simcoe/Muskoka: Innisfil** (record carries
+**L4S 4V7**, a Richmond Hill FSA, for a camp in **Innisfil** — an outright bad datum in the registry).
+**Conversely `rougecamps_richmondhill` is slugged "Richmond Hill" and sited at 360 Thomas Cook Ave,
+Maple = VAUGHAN.** Slug, place-name and postal code each lie at least once in this directory;
+**only the street address is reliable.**
+
+**⚠ THE `supports` TAXONOMY IS NOT ELIGIBILITY PROSE — and this is the axis's main methodological
+warning.** It is **self-declared accommodation capacity**. Camp Robin Hood ticks 11 nodes; Eco Camp
+@ Chimo ticks 14; Adventure Camp ticks 13. **None of them is a disability camp** — they are ordinary
+camps saying "we can take your child." Under the standing disability-relevance inclusion rule those
+are routing knowledge, not rows (recorded once, in N3-8, so nobody re-walks them). **Exactly two OCA
+York records carry real eligibility prose** — Kayla's Children Centre ("*6 weeks to 21 years who
+have a wide range of disabilities*") and Autism Ontario Camp AOK ("*Autism Spectrum Disorder*", 1:1
+counsellor) — **plus Shadow Lake, already in hand.** A finder who ranked by node-count would have
+ranked the mainstream camps first and the two real finds last.
+
+### D. Verified absences — ALL with the method named
+- **ABSENCE-1 (as above): MyCommunityHub carries no York-facility camp beyond Shadow Lake, Kerry's
+  Place Newmarket and Camp Reena.** Method: complete 1,136-record catalogue enumeration, cross-cut
+  by taxonomy node and by name, plus individual reads of all 5 address-null camp records.
+- **ABSENCE-2 (as above): none of the named disability-camp operators is an MCH agency.** Method:
+  full 42/42 agency enumeration.
+- **⭐ ABSENCE-3: EASTER SEALS ONTARIO OPERATES NO CAMP IN YORK REGION.** It runs exactly two camps —
+  **Camp Merrywood (Perth)** and **Camp Woodeden (London)**. **Method:** both OCA directory records
+  read (`easter-seals-camp`, `easter-seals-camp-woodeden-camp` — neither publishes any address
+  beyond "ON"), corroborated by a WebSearch returning Easter Seals' own `eastersealscamps.org`
+  site and its per-camp pages, which name only those two sites. **This answers the task's item 3
+  directly: there is no York-located Easter Seals site and no York-run Easter Seals respite camp.**
+- **⭐ ABSENCE-4: REENA PUBLISHES NO CAMP PAGE ON ITS OWN WEBSITE.** Camp Reena is sold on
+  MyCommunityHub and **appears on reena.org only inside a testimonial** (*"…inspired me to become a
+  staff member at Camp Reena…"* on `/programs-housing/`). **Method:** full sitemap enumeration —
+  `reena.org/sitemap.xml` → `sitemap_index.xml` → `page-sitemap.xml`, **all 57 pages listed**, none
+  is a camp page; then targeted `camp` greps across `/programs-housing/`,
+  `/programs-housing/social-programs/`, `/programs-housing/support-services/` and
+  `/programs-housing/social-programs/toby-and-henry-battle-developmental-centre/`. **Consequence:
+  a first-party-only sweep of Reena would conclude Camp Reena does not exist. It does — the
+  platform is the only place it is published.** That is the mirror of the Shadow Lake PA-day
+  finding (where the platform was the incomplete source), and together they are the strongest
+  argument on this axis for reading BOTH the platform and the operator site.
+- **⭐ ABSENCE-5: DANI (Developing And Nurturing Independence), 501 Clark Ave W, Thornhill L4J 4E5,
+  RUNS NO CAMP TODAY.** Its week-long summer camp is **historical** — search results describe the
+  organisation as having *"started off as a social group, with a week-long summer camp"* that
+  *"grew quickly to a daily program"*. Its current recreation offer is **"Recreational Sundays."**
+  **Method:** full sitemap enumeration of `dani-toronto.com` (**19 pages**, no camp page; the
+  recreation page is `/recreational` = "Recreational Sundays"), plus zero DANI records among the
+  468 OCA files. ⚠ **Two domain traps here:** `danitoronto.org` → **HTTP 000** (dead), and
+  **`dani.org` returns HTTP 200 serving an unrelated travel blog** — the exact `ldayr.org` failure
+  mode the task warned about, hit a second time. The live domain is **`dani-toronto.com`**.
+  ⚠ **Also a grep trap:** grepping DANI's homepage for `camp` returns hits — every one of them is
+  the Squarespace JS string **`campaigns`**. A substring match on "camp" is not evidence of a camp.
+- **ABSENCE-6: none of Camp Awakening, Reena, Extend-A-Family, Silent Voice, Bob Rumball, Kerry's
+  Place, Variety Village, Holland Bloorview, Chai Lifeline, Zareinu, Giant Steps, or any muscular-
+  dystrophy / cerebral-palsy / spina-bifida camp appears anywhere in the OCA directory.** Method:
+  case-insensitive grep of all 468 downloaded records — **zero files each.** (Kayla's Children
+  Centre IS listed, under its current name, not as "Zareinu" — which is why a name-grep for
+  "Zareinu" returns nothing and a facility sweep finds it.)
+- **ABSENCE-7: the other named children's-medical camps are NOT in York.** **Camp Oochigeas day
+  camp = 464 Bathurst St, Toronto M5T 2S6 (M-postal, Toronto)**; **Camp Kirk = 1083 Portage Rd,
+  Kirkfield K0M 2B0**; **Camp Winston** publishes no address (known Muskoka; 416 phone);
+  Camp Trillium / Rainbow Lake likewise outside York. Method: OCA records read individually.
+- **ABSENCE-8 (qualified): YMCA of Greater Toronto's Cedar Glen Outdoor Centre** — physically in
+  **King Township** — holds **two** OCA records, and **both declare ZERO disability supports and no
+  session types**, and publish the address as bare *"Toronto, ON"* (phone 905-859-9622).
+  `cedarglen.ymcagta.org` → **200, redirecting to `ymcagta.org/cedar-glen/`** (site live). **So the
+  facility is in York but no source states a disability offer** → out of scope on test 4, not an
+  absence of the facility. Flagged rather than dismissed: it is the one York-sited outdoor centre
+  where a phone call could change the answer.
+
+### E. Sources swept that produced nothing on this axis
+- `ontariocamps.ca` — dead/refusing on three clients (see §C). Superseded, not worked around.
+- OCA WordPress REST API — custom post types unregistered (404 / `rest_no_route`).
+- `kaylaschildrencentre.org/lake-joseph/` — **not an overnight camp**; it is the "Lake Joseph Swim
+  Challenge", a fundraiser (page-dated 2023-07-11). Recorded because the slug reads like a camp site
+  and would mislead a slug-only sweep.
+- `kaylaschildrencentre.org/pno/` — "Parent's Night Out" is a **literacy evening**, not respite care
+  (page-dated 2025-01-14). Another slug that reads like respite and is not.
+- `kaylaschildrencentre.org/fees/` and `/lionheart-medical/` — pages exist and are 2026-dated, but
+  their content sits in an embed a text fetch cannot reach → browser or phone.
+- MCH `/api/locations/{id}` — **401**, auth-gated.
+
+### F. Sub-agents
+**None.** The task forbids it ("You may NOT spawn sub-agents") and none was spawned.
+
+### G. Tool-call count and search budget
+**≈60 tool calls.** Breakdown: 2 file reads · 6 repo greps / CSV parses · ~20 curl+python legs
+(MyCommunityHub API, three sitemaps, the 468-file OCA download, KCC, Reena, DANI, Easter Seals) ·
+6 WebFetch · **3 WebSearch** · 5 file writes/edits.
+**WebSearch budget: 3 calls used, and the ceiling was NOT reached** — search was used only for
+disambiguation, as instructed (recovering the OCA domain; Easter Seals camp locations; DANI). Every
+enumeration in this file came from direct URL probing, sitemaps or a REST API, never from search.
+**This sweep is converged, not truncated.**
+
+### H. Transferable method notes for the next agent
+1. **The MyCommunityHub API's `category.id == 1` is "Camps", and every programme carries a facility
+   `postalCode` and `city`.** That makes operator-blind facility enumeration a two-line filter.
+   Pair it with a name-contains cross-cut, and read the address-null records by hand.
+2. **The list endpoint has no `description`; `/api/programs/{id}` does, URL-encoded.** Eligibility
+   prose lives only there.
+3. **The OCA directory is at `ontariocampsassociation.ca`, is a WordPress site with a working
+   sitemap and a broken REST API, and has 468 camp records that can be downloaded whole.** Its
+   `supports` taxonomy is a self-declared accommodation claim, **not** eligibility prose.
+4. **Neither the platform nor the operator site is complete on its own.** Shadow Lake's PA Day Camp
+   is on the operator site and not the platform; Camp Reena is on the platform and not the operator
+   site. **Always read both.**
+5. **A 200 is not liveness (`dani.org` → travel blog) and a 000 is not death (`ontariocamps.ca` is
+   simply the wrong domain).** Both failure modes occurred on this one axis.
