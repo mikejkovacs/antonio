@@ -39,7 +39,7 @@ windows · low ≠ ship.
 | cluster | scope | n | status |
 |---|---|---:|---|
 | A | County / CMSM + council layer, SMDHU, meals axis, Indigenous block | 38 | ⏳ running |
-| B | Municipal layer — 18 municipalities incl. Barrie and Orillia | 40 | ⏳ running |
+| B | Municipal layer — 18 municipalities incl. Barrie and Orillia | 40 | ✅ **32 BUILD-PROGRAM · 4 DEPTH-EDIT · 3 REJECT (duplicates) · 1 ALREADY-SHIPPED · 6 PHONE · 1 OPEN — 14 moved (35%)** |
 | C | Providers and agencies | 50 | ⏳ running |
 | D | Francophone + SEAC + institutions-as-providers + the library axis | 37 | ⏳ running |
 
@@ -60,9 +60,15 @@ service area's two largest cities, and the two that reach the Simcoe slice today
 (runbook item 6): there, a body serving eleven areas was scoped to one; here, bodies serving eighteen
 municipalities are scoped to sixteen.
 
-**Why it is 17 individual edits and not one sweep: five more rows are genuinely sub-county and a
-blanket pass would corrupt all five.** They are listed first, before anything else, so the build
-cannot sweep them.
+**Why it is individual edits and not one sweep: five more rows are genuinely sub-county and a blanket
+pass would corrupt all five.** They are listed first, before anything else, so the build cannot sweep
+them.
+
+**⚑ AND THE COUNT ITSELF MOVED. 17 suspected → 16 candidate edits.** `prog_simcoe_linx_plus` is
+**refuted by its own source**: the County publishes, in its own words, that *"Residents of the City of
+Barrie and City of Orillia are considered outside Simcoe County's service area"* for LINX Specialized
+Transit. That row's 16-municipality list is **correct** and must not be touched — §2.3. A refuted
+suspicion is a result, and it is the sixth row this fix must not sweep.
 
 ## 2.0 ⛔ THE FIVE DO-NOT-TOUCH ROWS — these are CORRECT as they stand
 
@@ -125,11 +131,80 @@ edit is specified **on the CMSM-jurisdiction basis**, and the confirming phone c
 
 ## 2.3 TIER 3 — OPEN unless a source settled it today
 
-**The two LINX rows.** `prog_simcoe_linx_plus` and `prog_simcoe_linx_support_person` both carry the
-16-member list. **This is not assumed to be an error.** Barrie and Orillia each run their own
-specialized transit (Barrie Specialized Transit; OWLS — Orillia Wheelchair Limousine Service), so
-LINX PLUS+ may deliberately not serve door-to-door inside them even though LINX conventional routes
-plainly stop in both. Finder 05 reached the same caution independently. ⏳ *Verifier B's probe.*
+### The two LINX rows — **PROBE CLOSED 2026-08-20. They are not the same shape, and copying one row's catchment onto the other was the actual error.**
+
+Both carried rows read live today: `simcoe.ca/residents/linx-transit/accessible-transit/`
+(200, 171,741 B) · `…/support-persons-linx/` (200, 167,986 B) · the routes index (200) · Route 3 (200).
+
+#### `prog_simcoe_linx_plus` — ⛔ **THE 16-MUNICIPALITY LIST IS CORRECT. DO NOT CHANGE IT.**
+
+The County publishes a service area, and it names both cities, under its own heading
+"CROSS-BOUNDARY TRAVEL":
+> "**Note: Residents of the City of Barrie and City of Orillia are considered outside Simcoe County's
+> service area, and must complete a cross-boundary application to use LINX Specialized Transit
+> services.**"
+
+and the scope rule twice over:
+> "LINX PLUS+ service currently operates within 1 kilometer of our existing routes"
+> "We provide door-to-door service only within 1 kilometre of our LINX Conventional Transit routes."
+
+**The caution was right and this row was never part of the defect.** The reason is exactly the one
+hypothesised — the two cities run their own, and the County names them:
+> "If you're already registered with a specialized transit service in your home municipality, such as:
+> Barrie (BACTS) · Orillia (OWLS) · TTC Wheel-Trans · YRT Mobility Plus · Peel TransHelp — You are
+> automatically eligible for equivalent specialized transit services when visiting other regions in
+> the Greater Toronto and Hamilton Area (GTHA)."
+
+**→ the count moves: 17 rows suspected, 16 candidate edits. The seventeenth is refuted by its own
+source, and that refutation is a result.**
+
+**But "outside the service area" is not "cannot use it", and the difference is a route a Barrie or
+Orillia family cannot get anywhere else. DEPTH-EDIT `prog_simcoe_linx_plus`** to add it, verbatim:
+> "GTHA specialized transit providers have a mutual agreement to recognize each other's eligibility
+> determinations. There is no need to reapply or undergo a separate assessment when travelling
+> between service areas."
+> "Contact your home transit agency (e.g., BACTS, OWLS). Request that a cross-boundary application be
+> submitted to Simcoe County LINX Specialized Transit… Please allow at least one week's notice."
+
+Named transfer hubs, quoted: **Barrie** — *"Royal Victoria Hospital – 201 Georgian Dr. (Main
+Entrance)"*, *"Allandale GO Station – 24 Essa Rd."*; **Orillia** — *"West Orillia Sports Complex
+(Rotary Place Arena) – 100 University Ave."*, *"Georgian College – 825 Memorial Ave."*, *"Lakehead
+University – 500 University Ave."*; **York** — *"Bradford GO Station – 251 Holland St. E"*.
+Also uncarried and worth the row: no-show fee **$5.00**, late-cancellation **$3.00**, *"A LINX
+Smartcard cannot be used to pay the no show/late cancellation fee"*, *"A maximum of four No Shows
+and/or late cancellations in one calendar month… will result in a five-day suspension of service"*,
+ride time *"up to 80 minutes"*, ramp capacity **600 lbs**, and the disqualifier *"LINX PLUS+ is not
+an attendant care service."*
+
+#### `prog_simcoe_linx_support_person` — **DEPTH-EDIT the catchment. The 16-list UNDERSTATES it.**
+
+**Does the County publish a service area for the card? No.**
+**Timestamped negative: no geographic restriction on the LINX Support Person Card is published as of
+2026-08-20; method: full-body read of `…/accessible-transit/support-persons-linx/` and of the parent
+accessible-transit page.**
+
+What it does say, verbatim:
+> "The program allows a customer's support person to travel for free on Simcoe County LINX Transit
+> conventional or specialized services."
+> "The program is open to anyone who, due to a disability, cannot travel independently on conventional
+> or specialized transit service."
+
+The card covers LINX **conventional**, and conventional LINX plainly serves both cities — the County's
+own route index names them as endpoints (*"Route 1 – Penetanguishene/Midland to Barrie · Route 2 –
+Wasaga Beach to Barrie · Route 3 – Orillia to Barrie · Route 6 – Midland to Orillia"*), and Route 3's
+live fare table treats them as **fare zones**: *"Zone1 | Barrie"*, *"Zone2 | Orillia"*, with stops
+*"RVH, Barrie – 106"* and *"Memorial Avenue at OPP, Orillia – 380"*.
+
+**THE EDIT:** carry the eligibility sentence as published, record that **the County publishes no
+service-area limit for the card**, and do not confine the card's benefit to the 16 members.
+Contact also moves: **1-866-893-9300 ext. 1210** · fax 705-726-9832 · transit@simcoe.ca (the row's
+`notes` currently say "call 705-735-6901", and a sibling row says ext. 1353).
+
+**⚑ OPEN, and it stays open.** The card's eligibility sentence states a **functional** test and **no
+residency test** — but the County elsewhere calls Barrie and Orillia residents "outside Simcoe
+County's service area" for the specialized service. **Whether a Barrie or Orillia resident may HOLD a
+card, as opposed to benefiting from one on a LINX route, is not published as of 2026-08-20; method:
+full-body reads of all four pages above.** Do not resolve it by inference. → phone ledger.
 
 **The regional bodies.** Ten rows — `loc_karis` · `loc_dso_central_east` · `loc_ctn_simcoe_york` ·
 `loc_ysan` · `loc_catulpa_passport` · `loc_empower_simcoe` · `loc_simcoe_legal_clinic` ·
@@ -195,13 +270,13 @@ row) **and it is the one where dropping it lets the model invent a programme.** 
 equivalent unless the absences are written down.
 
 ```csv
-simcoe,low_income_transit_fare,row,prog_innisfil_fair_transit,<Innisfil Fair Transit page — Verifier B>,2026-08-20,"FILLED IN ONE MUNICIPALITY ONLY. Innisfil's Fair Transit Program is the area's only income-tested fare product: 50% off all rides, exemption from the 30-ride monthly cap, and two free food-bank return trips a month. VERIFIED ABSENCE on three named systems, method = complete published fare tables read end to end and independently re-read by the critic: Barrie Transit (11,120 chars, browser), Orillia Transit/OWLS (5,060 chars), County LINX (WP REST full body) — none publishes an income-tested fare. GRAIN: the service area runs AT LEAST SEVEN separately-governed transit systems, not three; BWG, Mid-Pen, Colltrans and Wasaga Beach are UNSWEPT as of 2026-08-20 and are recorded as unswept, not as absent. Orillia's 'affordable transit initiative' reduced fares are a UNIVERSAL reduction with a published end date, NOT income-tested — it does not fill this cell and must never be presented as though it does. Do NOT read the absence as 'no disability fare': CNIB cardholders ride free on Barrie, Orillia and Wasaga Beach transit, support-person passes exist across the area, and prog_simcoe_linx_support_person is already carried. NAME COLLISION, the reason this find was lost once already: prog_innisfil_fair is Fee Assistance In Recreation, a recreation subsidy from a different department. The two rows must carry disambiguating names."
+simcoe,low_income_transit_fare,row,prog_innisfil_fair_transit,https://online.innisfil.ca/Transit,2026-08-20,"FILLED IN ONE MUNICIPALITY ONLY. Innisfil's Fair Transit Program is the area's only income-tested fare product, and its eligibility was read at source on 2026-08-20 (online.innisfil.ca/Transit is server-rendered HTML, 16688 B, not a JS wall and not a PDF): 'Only Innisfil residents in households below the Low Income Cut-Off established by Statistics Canada or currently receiving Ontario Works or Ontario Disability Support Program payments will be eligible.' ODSP receipt is a CATEGORICAL route parallel to the income test, which puts this row on firmer in-scope footing than the four income-only recreation rows. Full after-tax LICO table published on the form (family of 1 $21,637 through 7+ $56,746). Confirmed live: two free return trips to the Innisfil Food Bank each month; the monthly cap moved from 30 to 50 subsidized trips and the Town covers up to $10 of a trip fare, under a distance-based pricing structure introduced 2026-07-01. THE DISCOUNT SIZE IS NOT PUBLISHED as of 2026-08-20 (method: full-body reads of the Town transit page and of the complete application) - the 2019-era '50 percent' figure appears on neither live source; the row ships with the discount unquantified and the amount goes to the phone ledger. Omit rather than hedge. VERIFIED ABSENCE of an income-tested fare on SIX other systems, method = complete published fare table read in the live page body on 2026-08-20: Barrie Transit, Orillia Transit/OWLS, County LINX (per-route zone matrix; there is no standalone LINX fares page - that URL is a genuine 404), Mid-Pen Transit, Colltrans, Wasaga Beach Transit. GRAIN: the service area runs SEVEN separately-governed transit systems, not three - the sweep's area-wide absence was an accurate enumeration attached to a false conclusion, and the four previously-unswept systems are now swept and absent rather than unknown. Orillia's affordable transit initiative reduced fares are a UNIVERSAL reduction with a published end date, NOT income-tested; it does not fill this cell and must never be presented as though it does. DO NOT read the absence as 'no disability fare': all seven systems publish a disability provision - CNIB free fare on Barrie, Orillia and Wasaga Beach, and support-person free travel on all seven (Wasaga Beach's is the eighth such provision and was in no candidate record). NAME COLLISION, the reason this find was lost once already: prog_innisfil_fair is Fee Assistance In Recreation, a different department's recreation subsidy - the two rows must carry disambiguating names. AND THE COLLISION HIDES A REAL LINK: 'If eligible for the Fair Transit program, you will also be automatically approved for the Town's Fee Assistance in Recreation program' - one tick-box, no second application, so a program_interaction must record the auto-approval or we send that family to file a form they do not need."
 ```
-⏳ *Verifier B re-confirms the three fare tables and the Innisfil eligibility today; the source URL
-and any movement land here.*
 
 ### 4. `adapted_inclusive_recreation` → **row**
-⏳ *pending Verifier B (City of Barrie Inclusion Programs & Services).*
+```csv
+simcoe,adapted_inclusive_recreation,row,prog_barrie_inclusion_services,https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services,2026-08-20,"City of Barrie Inclusion Programs & Services, verified live 2026-08-20 with the eligibility prose found in the page body. Quoted gate: 'The City is dedicated to providing meaningful recreation opportunities for participants experiencing disability through both adapted and integrated program options', plus a published support-need test ('Need or currently have additional support in a school setting; Have a safety plan in place at their school setting; Engage in behaviours often that could affect their safety or the safety of others; Need extra support at home for personal care such as feeding or toileting; Are currently using services from a disability or mental health agency'). Ages 4-21 for camps with adult camp programming in summer. TWO THINGS THE ROW MUST CARRY OR IT MISLEADS: the one-to-one support is NOT free ('There is an additional cost and separate registration required for inclusion one-to-one support staff') and it is NOT guaranteed ('it is not guaranteed that Inclusion One-to-One Support Staff will be available for the date(s) and time(s) requested'). The Summer camp one-to-one support subsidy is named but unpriced - phone ledger, not a guess. GRAIN: this cell is filled MUNICIPALLY, not county-wide; Barrie is one of at least eight municipalities in the service area publishing an inclusion or support-person recreation provision and the others are separate rows."
+```
 
 ### 5. `homemaking_support` → **row + qualifier**
 ⏳ *pending Verifier C (ILS Simcoe).* **Not an absence** — but the qualifier is the whole content of
@@ -246,7 +321,19 @@ a row-hedge: where a fact is unresolved the row omits it.**
 **RETIRED (mis-premised, do not call):** the two library-contact items superseded by contacts found on
 the pages themselves — Innisfil Home Library **705-431-7410**, Wasaga Beach **705-429-5481 x2260**.
 
-⏳ *Cluster additions append here.*
+## Cluster B additions (municipal), 2026-08-20 — each rides on a SHIP and blocks nothing
+
+| # | Who | Number | Exact question |
+|---|---|---|---|
+| B1 | Barrie Inclusion Services (S001) | **705-739-4220 ext. 4773** | "What does Inclusion One-to-One Support cost per program, and what does the Summer camp one-to-one support subsidy cover — a percentage, a flat amount, or a full waiver — and is there an application separate from the Inclusion Participation Form?" |
+| B2 | Orillia Recreation / camps (S010) | **705-325-4386** | "Is there any fee to a family for the Day Camp Buddy Program on top of the day-camp registration fee, or is the Buddy provided at no additional charge?" |
+| B3 | Penetanguishene Recreation (S030) | **705-549-7453 ext. 231** | "Two published contacts for Access to Affordable Recreation disagree — the web page lists one mailbox and the application PDF another, both at ext. 231. Which is current? And what subsidy rate or annual cap applies — the policy page publishes none." |
+| B4 | Town of Wasaga Beach (S045) | **705-429-3844** | "How does a visitor borrow one of the Town's four Mobi-chairs — where are they kept, is there a booking or sign-out process, and which of Beach Areas 2, 4 and 5 has one available?" |
+| B5 | Town of Innisfil Customer Service (S267) | **705-436-3710** | "What is the size of the Fair Transit discount under the distance-based pricing that started 2026-07-01 — a percentage off the flat fee, a reduced flat fee, or a larger Town subsidy than the standard $10 per trip?" |
+| B6 | BWG Inclusion Coordinator (S034) | **905-775-7529 ext. 8307** | "What is the additional fee for one-to-one Inclusion support, on top of the general camp registration fee, for the one week per child that is available?" |
+| B7 | County of Simcoe LINX | **1-866-893-9300 ext. 1210** | "May a City of Barrie or City of Orillia resident **hold** a LINX Support Person Card, or is the card only issued to residents of the sixteen member municipalities? The eligibility sentence states a functional test and no residency test, but Barrie and Orillia residents are called 'outside the service area' for LINX Specialized Transit." |
+
+⏳ *Further cluster additions append here.*
 
 ---
 
