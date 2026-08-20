@@ -1,0 +1,160 @@
+SIBLING-ANALOGUE DIFF — 46 concepts, 6 areas, k=3
+A flag means a sibling area carries this and you do not. It is a WORK LIST, not a finding:
+verify to the six-test bar, or record a verified absence with its grain named.
+
+── hamilton  (89 local rows) — 6 concept(s) siblings carry
+   • recreation_fee_assistance      carried by 4/6: toronto, halton, york, simcoe
+       e.g. toronto: prog_toronto_welcome_policy — Welcome Policy (Recreation Fee Subsidy)   [name matched /(recreation|rec).{0,30}(fee assist|subsid|bursary|financial assist)/]
+       e.g. halton: prog_burlington_rec_fee_assistance — Recreation Fee Assistance (Burlington)   [name matched /(recreation|rec).{0,30}(fee assist|subsid|bursary|financial assist)/]
+   • rent_bank_housing_stability    carried by 4/6: toronto, peel, halton, york
+       e.g. toronto: prog_toronto_rent_bank — Toronto Rent Bank   [name matched /rent bank/]
+       e.g. peel: prog_peel_housing_stability — Peel Housing Stability   [name matched /housing stability/]
+   • vulnerable_person_registry     carried by 4/6: peel, halton, york, simcoe
+       e.g. peel: prog_mississauga_vulnerable_person_registry — Vulnerable Person Registry — Mississauga Fire and Emergency Serv   [name matched /vulnerable person/]
+       e.g. halton: prog_hrps_vulnerable_person_registry — Vulnerable Person Registry (Halton Regional Police Service)   [name matched /vulnerable person/]
+   ? specialized_transit            carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_hsr_fare_assist — HSR Fare Assist   [summary only /\bDARTS\b/]
+       here: prog_hamilton_ats_darts — Accessible Transportation Services (DARTS)   [summary only /door[- ]to[- ]door/]
+   ? hearing                        carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_hamilton_t911 — Text with 911 (T9-1-1) — Hamilton Police Service   [summary only /\bdeaf\b/]
+       here: loc_ascy — Affiliated Services for Children and Youth (ASCY)   [summary only /hearing (aid|program|service|clinic)/]
+   ? passport_ssah_admin            carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_dsohnr — Developmental Services Ontario Hamilton Niagara Region   [summary only /passport (agency|program|funding|administrat)/]
+       here: loc_passport_hn — Passport Hamilton Niagara   [summary only /passport (agency|program|funding|administrat)/]
+
+── toronto  (82 local rows) — 14 concept(s) siblings carry
+   • property_tax_relief            carried by 4/6: hamilton, peel, york, simcoe
+       e.g. hamilton: prog_hamilton_property_tax_deferral — Property Tax Deferral for Low-Income Seniors and Persons with Di   [name matched /property tax (deferral|relief|rebate|credit|assistance)/]
+       e.g. peel: prog_peel_property_tax_rebate_pwd — Peel Property Tax Rebate for Persons with Disabilities   [name matched /property tax (deferral|relief|rebate|credit|assistance)/]
+   • snow_windrow                   carried by 4/6: hamilton, peel, halton, york
+       e.g. hamilton: prog_hamilton_snow_clearing_subsidy — Snow Clearing Subsidy   [name matched /snow (clearing|removal|shovel)/]
+       e.g. peel: prog_brampton_snow_removal_assistance — Snow Removal Financial Assistance Program — City of Brampton   [name matched /snow (clearing|removal|shovel)/]
+   • vulnerable_person_registry     carried by 4/6: peel, halton, york, simcoe
+       e.g. peel: prog_mississauga_vulnerable_person_registry — Vulnerable Person Registry — Mississauga Fire and Emergency Serv   [name matched /vulnerable person/]
+       e.g. halton: prog_hrps_vulnerable_person_registry — Vulnerable Person Registry (Halton Regional Police Service)   [name matched /vulnerable person/]
+   • transit_fare_assistance        carried by 3/6: hamilton, peel, simcoe
+       e.g. hamilton: prog_hsr_fare_assist — HSR Fare Assist   [name matched /fare (assist|subsid|discount)/]
+       e.g. peel: prog_peel_affordable_transit — Affordable Transit Program   [name matched /affordable transit/]
+   • taxi_scrip                     carried by 3/6: hamilton, peel, halton
+       e.g. hamilton: prog_hamilton_taxi_scrip — Taxi Scrip Program   [name matched /taxi scrip/]
+       e.g. peel: prog_peel_taxi_vouchers — TransHelp Taxi Voucher Program (Region of Peel)   [name matched /taxi voucher/]
+   • condition_association          carried by 3/6: hamilton, halton, simcoe
+       e.g. hamilton: loc_epilepsy_sco — Epilepsy South Central Ontario   [name matched /Epilepsy (Ontario|[A-Z][a-z]+)/]
+       e.g. halton: loc_cmha_halton — Canadian Mental Health Association — Halton Region Branch   [name matched /Canadian (Hard of Hearing|Mental Health) Association/]
+   • library_accessibility          carried by 3/6: hamilton, halton, simcoe
+       e.g. hamilton: prog_hpl_home_library_service — Home Library Service (Hamilton Public Library)   [name matched /librar/]
+       e.g. halton: prog_halton_library_sensory_kits — Library Sensory Kits (Burlington, Milton and Halton Hills public   [name matched /librar/]
+   ? respite                        carried by 5/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_hb_family_support_fund — Holland Bloorview Family Support Fund   [summary only /\brespite\b/]
+       here: loc_family_service_toronto — Family Service Toronto (Passport / Options)   [summary only /\brespite\b/]
+   ? supportive_housing             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_toronto_tess_medical_items — Toronto Medical Items, Devices and Supplies (TESS)   [summary only /group home/]
+       here: loc_new_visions_toronto — New Visions Toronto   [summary only /group home/]
+   ? passport_ssah_admin            carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_karis — Karis Disability Services   [summary only /passport (agency|program|funding|administrat)/]
+       here: loc_dso_toronto — Developmental Services Ontario Toronto Region   [summary only /passport (agency|program|funding|administrat)/]
+   ? adult_day_program              carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_vita_community_living — Vita Community Living Services (incl. Mens Sana)   [summary only /day (program|wellness)/]
+       here: loc_corbrook — Corbrook Awakening Abilities   [summary only /day (program|wellness)/]
+   ? employment_supports            carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_karis — Karis Disability Services   [summary only /employment (services|support|program)/]
+       here: loc_geneva_centre_autism — Geneva Centre for Autism   [summary only /employment (services|support|program)/]
+   ? camps                          carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_hb_family_support_fund — Holland Bloorview Family Support Fund   [summary only /\bcamp\b/]
+   ? seniors_60_plus                carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_toronto_property_tax_relief — Property Tax, Water and Solid Waste Relief Program   [summary only /\bseniors?\b/]
+       here: prog_toronto_homemakers_nurses — Homemakers and Nurses Services (City of Toronto)   [summary only /\bseniors?\b/]
+
+── peel  (81 local rows) — 8 concept(s) siblings carry
+   • dental                         carried by 5/6: hamilton, toronto, halton, york, simcoe
+       e.g. hamilton: prog_hamilton_adult_dental_clinic — Hamilton Public Health Adult Dental Clinic   [name matched /dental/]
+       e.g. toronto: prog_toronto_public_health_dental — Toronto Public Health Dental Care   [name matched /dental/]
+   • recreation_fee_assistance      carried by 4/6: toronto, halton, york, simcoe
+       e.g. toronto: prog_toronto_welcome_policy — Welcome Policy (Recreation Fee Subsidy)   [name matched /(recreation|rec).{0,30}(fee assist|subsid|bursary|financial assist)/]
+       e.g. halton: prog_burlington_rec_fee_assistance — Recreation Fee Assistance (Burlington)   [name matched /(recreation|rec).{0,30}(fee assist|subsid|bursary|financial assist)/]
+   • condition_association          carried by 3/6: hamilton, halton, simcoe
+       e.g. hamilton: loc_epilepsy_sco — Epilepsy South Central Ontario   [name matched /Epilepsy (Ontario|[A-Z][a-z]+)/]
+       e.g. halton: loc_cmha_halton — Canadian Mental Health Association — Halton Region Branch   [name matched /Canadian (Hard of Hearing|Mental Health) Association/]
+   ? subsidized_housing             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_peel_housing_subsidy — Housing Subsidy (Centralized Waiting List)   [summary only /rent[- ]geared[- ]to[- ]income/]
+       here: prog_peel_cohb — Canada-Ontario Housing Benefit — Peel local administration   [summary only /centralized waiting list/]
+   ? adult_day_program              carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_caledon_support_inclusion — Caledon Recreation Support & Inclusion Services   [summary only /day (program|wellness)/]
+       here: prog_peel_respite_care_overnight — Respite care (overnight) — Region of Peel Long Term Care   [summary only /adult day/]
+   ? employment_supports            carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_karis — Karis Disability Services   [summary only /employment (services|support|program)/]
+   ? library_accessibility          carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_kerrys_life_skills — Life Skills — Kerry's Place with Brampton Caledon Community    [summary only /librar/]
+   ? seniors_60_plus                carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_peel_property_tax_rebate_pwd — Peel Property Tax Rebate for Persons with Disabilities   [summary only /\bseniors?\b/]
+       here: prog_peel_respite_care_overnight — Respite care (overnight) — Region of Peel Long Term Care   [summary only /\bseniors?\b/]
+
+── halton  (84 local rows) — 6 concept(s) siblings carry
+   • property_tax_relief            carried by 4/6: hamilton, peel, york, simcoe
+       e.g. hamilton: prog_hamilton_property_tax_deferral — Property Tax Deferral for Low-Income Seniors and Persons with Di   [name matched /property tax (deferral|relief|rebate|credit|assistance)/]
+       e.g. peel: prog_peel_property_tax_rebate_pwd — Peel Property Tax Rebate for Persons with Disabilities   [name matched /property tax (deferral|relief|rebate|credit|assistance)/]
+   • transit_fare_assistance        carried by 3/6: hamilton, peel, simcoe
+       e.g. hamilton: prog_hsr_fare_assist — HSR Fare Assist   [name matched /fare (assist|subsid|discount)/]
+       e.g. peel: prog_peel_affordable_transit — Affordable Transit Program   [name matched /affordable transit/]
+   ? subsidized_housing             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_halton_hatch_housing — Halton Access to Community Housing (HATCH)   [summary only /rent[- ]geared[- ]to[- ]income/]
+       here: loc_halton_social_services — Region of Halton — Social & Community Services   [summary only /subsidized housing/]
+   ? supportive_housing             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_clb_lifeshare — LifeShare / Host Family (Community Living Burlington)   [summary only /group home/]
+   ? adult_day_program              carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: loc_woodview — Woodview Mental Health and Autism Services   [summary only /day (program|wellness)/]
+       here: loc_cl_burlington — Community Living Burlington   [summary only /day (program|wellness)/]
+   ? seniors_60_plus                carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_halton_split — Subsidized Passes for Low Income Transit (SPLIT)   [summary only /\bseniors?\b/]
+       here: prog_halton_hills_activan — ActiVan Specialized Transit (Halton Hills)   [summary only /\bseniors?\b/]
+
+── york  (62 local rows) — 10 concept(s) siblings carry
+   • accessible_parking             carried by 5/6: hamilton, toronto, peel, halton, simcoe
+       e.g. hamilton: prog_hamilton_accessible_parking_permit — Reserved Accessible On-Street Parking Permit   [name matched /accessible parking/]
+       e.g. toronto: prog_toronto_accessible_parking — Accessible Parking — Municipal Exemptions and Designated On-Stre   [name matched /accessible parking/]
+   • hearing                        carried by 4/6: toronto, peel, halton, simcoe
+       e.g. toronto: loc_bob_rumball_toronto — Bob Rumball Canadian Centre of Excellence for the Deaf — Toronto   [name matched /\bdeaf\b/]
+       e.g. peel: loc_chs_mississauga — Canadian Hearing Services — Mississauga (Peel) service point   [name matched /hearing (aid|program|service|clinic)/]
+   • transit_fare_assistance        carried by 3/6: hamilton, peel, simcoe
+       e.g. hamilton: prog_hsr_fare_assist — HSR Fare Assist   [name matched /fare (assist|subsid|discount)/]
+       e.g. peel: prog_peel_affordable_transit — Affordable Transit Program   [name matched /affordable transit/]
+   • taxi_scrip                     carried by 3/6: hamilton, peel, halton
+       e.g. hamilton: prog_hamilton_taxi_scrip — Taxi Scrip Program   [name matched /taxi scrip/]
+       e.g. peel: prog_peel_taxi_vouchers — TransHelp Taxi Voucher Program (Region of Peel)   [name matched /taxi voucher/]
+   • condition_association          carried by 3/6: hamilton, halton, simcoe
+       e.g. hamilton: loc_epilepsy_sco — Epilepsy South Central Ontario   [name matched /Epilepsy (Ontario|[A-Z][a-z]+)/]
+       e.g. halton: loc_cmha_halton — Canadian Mental Health Association — Halton Region Branch   [name matched /Canadian (Hard of Hearing|Mental Health) Association/]
+   • library_accessibility          carried by 3/6: hamilton, halton, simcoe
+       e.g. hamilton: prog_hpl_home_library_service — Home Library Service (Hamilton Public Library)   [name matched /librar/]
+       e.g. halton: prog_halton_library_sensory_kits — Library Sensory Kits (Burlington, Milton and Halton Hills public   [name matched /librar/]
+   ? specialized_transit            carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_york_mobility_on_request — Mobility On-Request Paratransit (York Region Transit)   [summary only /door[- ]to[- ]door/]
+       here: loc_chats — CHATS — Community and Home Assistance to Seniors (York Regio   [summary only /paratransit/]
+   ? adapted_recreation             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_vaughan_recassist — RecAssist (City of Vaughan)   [summary only /adapt(ed|ive) (recreation|sport|program)/]
+       here: prog_newmarket_care — CARE — Create Accessible Recreation for Everyone (Town of Ne   [summary only /adapt(ed|ive) (recreation|sport|program)/]
+   ? employment_supports            carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_york_project_search — Project SEARCH — York Region   [summary only /job (coach|development|readiness)/]
+       here: loc_karis — Karis Disability Services   [summary only /employment (services|support|program)/]
+   ? camps                          carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_york_play — Recreation Subsidies (PLAY) — York Region   [summary only /\bcamp\b/]
+
+── simcoe  (71 local rows) — 5 concept(s) siblings carry
+   • snow_windrow                   carried by 4/6: hamilton, peel, halton, york
+       e.g. hamilton: prog_hamilton_snow_clearing_subsidy — Snow Clearing Subsidy   [name matched /snow (clearing|removal|shovel)/]
+       e.g. peel: prog_brampton_snow_removal_assistance — Snow Removal Financial Assistance Program — City of Brampton   [name matched /snow (clearing|removal|shovel)/]
+   • rent_bank_housing_stability    carried by 4/6: toronto, peel, halton, york
+       e.g. toronto: prog_toronto_rent_bank — Toronto Rent Bank   [name matched /rent bank/]
+       e.g. peel: prog_peel_housing_stability — Peel Housing Stability   [name matched /housing stability/]
+   • taxi_scrip                     carried by 3/6: hamilton, peel, halton
+       e.g. hamilton: prog_hamilton_taxi_scrip — Taxi Scrip Program   [name matched /taxi scrip/]
+       e.g. peel: prog_peel_taxi_vouchers — TransHelp Taxi Voucher Program (Region of Peel)   [name matched /taxi voucher/]
+   ? adapted_recreation             carried by 4/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_barrie_inclusion_services — Inclusion Programs & Services (City of Barrie)   [summary only /inclusive (recreation|camp|program)/]
+       here: prog_ctn_equipment_loan — Equipment Loan Program (Children's Treatment Network of Simc   [summary only /adapt(ed|ive) (recreation|sport|program)/]
+   ? camps                          carried by 3/6 — but this area MENTIONS it, so check the matcher before hunting:
+       here: prog_collingwood_affordable_rec — Affordable Recreation Program (Collingwood)   [summary only /\bcamp\b/]
+       here: prog_barrie_inclusion_services — Inclusion Programs & Services (City of Barrie)   [summary only /\bcamp\b/]
+
+49 area×concept flag(s), of which 24 have no local mention and are the actual work list; the rest are marked '?' and most will be matcher gaps.
+Provenance is printed for every match, so a keyword false positive can be SEEN rather than trusted — the blind spot the fixed-grid audit has.

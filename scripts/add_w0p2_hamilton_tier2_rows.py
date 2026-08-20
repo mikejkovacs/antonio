@@ -1867,3 +1867,506 @@ NEW_PROGRAMS += [
         "funding_period_rules": "", "program_mechanics": "",
     },
 ]
+
+# ═══════════ RESPITE, ADULT DAY PROGRAMMES AND SERVICE LINES ═══════════
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_lynwood_forest_avenue",
+        "name": "Forest Avenue Program (Lynwood Charlton Centre) — youth dual-diagnosis out-of-home respite",
+        "short_name": "Forest Avenue Program",
+        "plain_language_summary": (
+            "Free scheduled out-of-home respite and treatment for youth aged 10 to 18 who have both "
+            "developmental needs and mental health needs alongside challenging behaviour — a "
+            "six-bed house on Forest Avenue. Each family gets a stay once a month on a rotating "
+            "basis, so it is a planned break rather than something you can call on in a crisis. "
+            "Referrals go through Contact Hamilton, 905-570-8888."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Lynwood Charlton Centre",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "10", "age_max": "18", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability|mental_health",
+        "diagnosis_gate_notes": (
+            "Own page, verbatim, AND IT DEFINES DUAL DIAGNOSIS WHERE THE DIRECTORY DOES NOT: "
+            "\"Youth (10-18 years) with a dual diagnosis (developmental needs + mental health in "
+            "combination with challenging behaviours) that have made home life unstable or "
+            "unsafe.\" Red Book 34646: \"Open to all youth ages 10 to 18 with a dual diagnosis.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Programme Details block, verbatim: \"Fees: Free\".",
+        "application_lifecycle": "ongoing_reimbursement", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue",
+        "amount_url": "",
+        "eligibility_url": "https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue",
+        "apply_url": "https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue",
+        "contact_url": "https://www.lynwoodcharlton.ca/contact",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "CLOSES TWO ZERO-COVERAGE AXES AT ONCE — dual diagnosis in children and youth, and free "
+            "out-of-home respite — and the sweep nearly missed it because the programme is named "
+            "after a street. The carried loc_lynwood_charlton is an intake_routing row about the "
+            "CYMH lead-agency function and carries none of this. SHAPE, verbatim: \"The Forest "
+            "Avenue Program is a 6-bed, intensive out of home treatment program for youth aged "
+            "10-18\". ** THE FACT A CAREGIVER ACTUALLY NEEDS, verbatim: \"Each famil[y] receive[s] "
+            "services 1x/month on a rotating basis.\" THIS IS SCHEDULED MONTHLY RESPITE, NOT "
+            "ON-DEMAND — a family in crisis this week is not helped by it. Respite framing, "
+            "verbatim: \"Short-term stays designed to prevent burnout for families · Consistent, "
+            "scheduled breaks tailored to each family's needs\". STAFFING: child and youth workers, "
+            "an on-site occupational therapist, and consultative resources including a psychiatric "
+            "nurse practitioner, an FASD CONSULTANT and a complex needs consultant. SCHOOL: \"We "
+            "will support children attending their current school placement, or will work with them "
+            "to explore other school options\". ROUTE, verbatim: \"Referrals to the Forest Avenue "
+            "Program are made through Contact Hamilton\" — 905-570-8888, info@contacthamilton.ca, "
+            "i.e. the carried loc_contact_hamilton; there is a Make a Referral button on the site. "
+            "⚠ TWO NAMES FOR ONE SERVICE ARRAY, BOTH LIVE, NEITHER RETIRED: the own page says it is "
+            "\"part of the Children with Complex Needs Partnership service array which includes "
+            "case management support and respite support\", while Red Book 34646 (updated "
+            "2026-05-06) says it is \"part of the service array available through the Guiding "
+            "Partnerships and Solutions (GPS) Program\". Carry the own-site name as current and GPS "
+            "as the alias a referring professional may use; DO NOT DECLARE GPS DEFUNCT — there is "
+            "no dated record of a rename. Site: 135 Forest Ave, Hamilton ON L8N 1X6, 905-527-3396; "
+            "organisation 905-389-8765, info@lynwoodcharlton.ca."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_extend_a_family_buddy",
+        "name": "Buddy, 1:1 Buddy, Virtual Buddy and the Host Family Program (Hamilton & District Extend-A-Family)",
+        "short_name": "Extend-A-Family Buddy & Host Family",
+        "plain_language_summary": (
+            "Free volunteer matching for neurodivergent children and teens in Hamilton — and real "
+            "respite for the family in the process. A Buddy takes your child out into the community "
+            "6 to 8 hours a month; a 1:1 Buddy comes with them to group programmes; a Virtual Buddy "
+            "meets online. The Host Family Program goes further: a volunteer family provides at "
+            "least 8 hours of respite a month for at least a year. One membership application "
+            "registers your child, then you choose. 905-383-2885."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton and District Extend-A-Family",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "autism|developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: the organisation \"provides social opportunities and friendships to "
+            "children with neurodivergencies and/or developmental delays while providing respite to "
+            "their families.\" Red Book 36676: \"Open to all youth with special needs.\" The Buddy "
+            "streams are child- and teen-facing; the organisation's Teen and Young Adult "
+            "Connections Club reaches 13-25, so the ORGANISATION is not children-only even though "
+            "these streams largely are."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Red Book FEES_FEE: None — free.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonextendafamily.com/our-programs",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonextendafamily.com/our-programs",
+        "apply_url": "https://www.hamiltonextendafamily.com/our-programs",
+        "contact_url": "https://www.hamiltonextendafamily.com/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THE FOUR STREAMS, own-site wording. BUDDY: \"encourages a one-to-one match between a "
+            "volunteer and a neurodivergent child. The volunteer takes the child or teen on outings "
+            "in the community for 6-8 hours each month.\" 1:1 BUDDY: \"A volunteer is matched with a "
+            "neurodivergent child and the two attend our ASD/Recreation programs together... a "
+            "fantastic opportunity for youth who wish to attend our group programs, but typically "
+            "do best with 1:1 support.\" VIRTUAL BUDDY: \"matched with volunteers from the community "
+            "and meet regularly over online platforms... while caregivers can take some time for "
+            "themselves.\" ** THE HOST FAMILY PROGRAM IS THE DEEPEST RESPITE EAF OFFERS AND THE "
+            "SWEEP MISSED IT, verbatim: \"Volunteer families from the community are matched with a "
+            "child or teen that has a developmental delay... The family agrees to provide a minimum "
+            "of 8 hours of respite each month for at least a year.\" THE RESPITE HOOK IS EXPLICIT, "
+            "Red Book: \"the caregivers benefit from additional respite.\" ROUTE: one Online "
+            "Membership Application (or a downloadable PDF) registers the child with the "
+            "organisation, then you choose programmes. ⚠ A LIVE PRE-SCREENING GATE, verbatim: \"All "
+            "participants must complete a pre-screening survey online each time prior to attending "
+            "our programs. Participants will not be permitted to join in-person events until a "
+            "parent/guardian has successfully completed the survey\", plus a contactless temperature "
+            "check. ⚠ ADDRESS: the carried loc_extend_a_family address is RIGHT and the Red Book's "
+            "is WRONG — own site footer today: \"Hamilton & District Extend-A-Family, 200 Glendale "
+            "Avenue North, Hamilton, ON, L8L 7K3\", 905-383-2885, "
+            "officemanager@hamiltonextendafamily.com, mail to 3-200 Glendale Ave N. Red Book 36676 "
+            "gives 1022 Barton St E and eaf@execulink.com — DO NOT STORE EITHER. Currency: Red Book "
+            "Last Full Update 2026-01-07; own site live with an application and the pre-screening "
+            "requirement, but no dated post — medium currency, high on substance. The org's fuller "
+            "menu, for context: The Day Program (\"a minimum of six hours of respite time\") · "
+            "ASD/Recreation Program (about six programmes a month across Hamilton) · Teen and Young "
+            "Adult Connections Club (13-25) · Summer Support Program (four student workers, 8-12 "
+            "children each, July-August) · Holiday Hamper Program · Homework Club, PAUSED (say "
+            "\"paused\", not \"gone\")."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_mishka_twilight_connections",
+        "name": "Twilight Connections Respite Program (Mishka Social Services)",
+        "short_name": "Twilight Connections",
+        "plain_language_summary": (
+            "Free out-of-home respite for newcomer, immigrant and refugee youth with developmental "
+            "disabilities, run by Mishka Social Services in Hamilton in English and Arabic. There "
+            "is nothing else in Hamilton at that intersection. No age band and no schedule are "
+            "published, so call extension 705 before turning up: 289-864-4100 ext. 705 or "
+            "intake@mishkasocialservices.org."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Mishka Social Services",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: \"Designed to create a welcoming environment where newcomers, "
+            "immigrants, and refugee youth with developmental disabilities can engage in "
+            "recreational activities, and develop community and belonging while promoting social "
+            "inclusion and personal growth.\" Red Book 41267: \"Open to all newcomer, immigrant, and "
+            "refugee youth with developmental disabilities.\" ⚠ THERE IS NO AGE BAND ANYWHERE. "
+            "\"Youth\" is the only word either source uses; the Red Book Age Range field is empty "
+            "and the own page says nothing. DO NOT INVENT A RANGE."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Red Book Fee: None. The organisation's own page publishes no fee at all, so \"free\" "
+            "is registry-sourced here."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://mishkasocialservices.org/respite/",
+        "amount_url": "",
+        "eligibility_url": "https://mishkasocialservices.org/respite/",
+        "apply_url": "https://mishkasocialservices.org/respite/",
+        "contact_url": "https://mishkasocialservices.org/respite/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Layer 1 carried nothing at the newcomer × developmental-disability intersection in "
+            "Hamilton as of 2026-08-20. Mishka Social Services is Registered Charity No. 796452092 "
+            "RR 0001, published on its own footer. LANGUAGES: English and ARABIC. ROUTE: \"Fill out "
+            "the registration form online or contact for information\" — first-party there is a "
+            "REGISTER button linking to a Google Form. ⚠ NO SCHEDULE AND NO VENUE ARE PUBLISHED ON "
+            "THE ORGANISATION'S OWN PAGE; the venue — Hamilton Mountain Mosque, 1545 Stone Church "
+            "Rd E, Hamilton ON L8W 3P8 — comes from Red Book 41267 only. A family should call ext. "
+            "705 first. ⚠ A BLOCK RECORDED AS A BLOCK, NOT AN ABSENCE: "
+            "mishkasocialservices.org/respite/ returns 403 to a UA-spoofed curl because of a "
+            "Cloudflare interstitial (body = \"Just a moment...\"). It is NOT a 404 and NOT a dead "
+            "page — the real body was retrieved through a text-extraction proxy and carries the "
+            "org's own nav, the programme prose quoted here and the charity number. CURRENCY, "
+            "first-party: \"Copyright © 2026 Mishka Social Services\" and page assets served from "
+            "/wp-content/uploads/2026/08/ and /2026/04/; Red Book updated 2026-04-29. The Red Book "
+            "files it under \"Children's Out of Home Respite Care\" with sub-tags "
+            "\"Immigrants/Refugees\" and \"Developmental Disabilities\". THE ORGANISATION IS BIGGER "
+            "THAN THIS ROW — it also runs Sanad, Mishka Therapy, BarakahBox, Sawa Youth Centre, a "
+            "Senior Wellness Program and a Parenting Program in Hamilton plus Niagara programmes; "
+            "only Twilight Connections is evidenced to the disability bar today."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_above_and_beyond_adult_day",
+        "name": "Above & Beyond Adult Day Program (Copetown)",
+        "short_name": "Above & Beyond Adult Day",
+        "plain_language_summary": (
+            "A weekday adult day programme at the Copetown community centre for adults 18 and over "
+            "with special needs or an intellectual or developmental disability. It is the one "
+            "Hamilton adult day programme that publishes a hoyer lift and an adult change table, "
+            "so it is the option for someone who needs personal care. Passport funding pays for it; "
+            "the base rate is $90 a day. 905-979-4813."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Above & Beyond Adult Day Program",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "intellectual_disability|developmental_disability",
+        "diagnosis_gate_notes": (
+            "Red Book 41483 eligibility, verbatim: \"Adults who are diagnosed with special needs, "
+            "intellectual disabilities, or developmental disabilities.\" Age Range field: \"18+\"."),
+        "typical_annual_value_low": "90", "typical_annual_value_high": "90",
+        "typical_annual_value_notes": (
+            "\"Base rate $90 daily. Program is covered by DSO Passport Program.\" ⚠ THIS FIGURE IS "
+            "RED BOOK-SOURCED (record 41483, Last Full Update 2026-07-27) — the organisation's own "
+            "site publishes NO price. Attribute it, do not present it as first-party."),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.anbadultdayprogram.ca/",
+        "amount_url": "https://redbook.hpl.ca/node/41483",
+        "eligibility_url": "https://redbook.hpl.ca/node/41483",
+        "apply_url": "https://www.anbadultdayprogram.ca/",
+        "contact_url": "https://www.anbadultdayprogram.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Before this row Layer 1 carried NO Hamilton adult day programme at all — the only "
+            "adult-day row in the inventory was loc_adults_in_motion_oakville, a Halton row. ** THE "
+            "ACCESSIBILITY FACT IS THE REASON THIS ROW MATTERS, first-party verbatim: \"We are a "
+            "fully accessible program with an adult change table and hoyer lift\". It is the only "
+            "Hamilton adult day programme in the batch that publishes either, and it is the mirror "
+            "image of the Dundas Learning Centre's published exclusion "
+            "(prog_dundas_learning_centre, \"The building is not wheelchair accessible\") and of "
+            "Adults in Motion's personal-care exclusion. ROUTE THE HIGH-SUPPORT CASE HERE. HOURS: "
+            "Mon-Fri 09:30-15:30, closed weekends. ROUTE: \"Contact for information\" — phone "
+            "first; Passport is the payment path, so a family holding Passport can direct it here. "
+            "⚠ MUNICIPALITY CAVEAT, not smoothed over: the sweep and the Red Book address block say "
+            "\"1950 Governors Rd, Dundas\"; the organisation's OWN site says \"1950 Governors Rd, "
+            "Hamilton\". Copetown is in the former Township of Flamborough, not Dundas. The plain "
+            "address and postal code are stored and no former municipality is asserted. NAME: the "
+            "org styles it with an ampersand, the Red Book uses \"and\". Contact 905-979-4813, "
+            "anbadultdayprogram@gmail.com, Copetown Community Centre, 1950 Governors Rd, Hamilton "
+            "ON L9H 5E3. CURRENCY, first-party: own sitemap lastmod 2026-06-11 plus the live line "
+            "\"We are accepting new students\"; Red Book updated 2026-07-27. INTERACTION: the "
+            "City's prog_hamilton_special_supports funds an \"Adult Day Program\" item for "
+            "OW/ODSP/low-income streams."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_dundas_learning_centre",
+        "name": "Dundas Learning Centre and Civitan Place",
+        "short_name": "Dundas Learning Centre",
+        "plain_language_summary": (
+            "A free weekday day programme in Dundas for adults with a developmental disability — "
+            "math and literacy classes, makerspaces, exercise and computers, 8 to 4 Monday to "
+            "Friday. Two things to check first, in the programme's own words: the building is not "
+            "wheelchair accessible, and you need to be independent when eating and generally "
+            "independent in the washroom. 905-627-2678."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Dundas Learning Centre and Civitan Place",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Red Book 36086, verbatim, and the second sentence stands on its own line in the "
+            "record: \"Open to all adults with a developmental disability, who are independent when "
+            "eating and generally independent in the washroom.\" / \"The building is not wheelchair "
+            "accessible.\" ⚠ BOTH THE FUNCTIONAL GATES AND THE ACCESSIBILITY EXCLUSION MUST BE ON "
+            "THE FACE OF THIS ROW. A family using a wheelchair reads it, learns it is not for them, "
+            "and does not lose a day."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None. Free.",
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.dundaslearningcentre.com/",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/36086",
+        "apply_url": "",
+        "contact_url": "https://www.dundaslearningcentre.com/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THE PUBLISHED ACCESSIBILITY EXCLUSION IS THE REASON TO CARRY THIS ROW — it is the "
+            "opposite pole from prog_above_and_beyond_adult_day, which publishes a hoyer lift and "
+            "an adult change table. ⚠ CATCHMENT: Red Book 36086 Areas Served lists BOTH \"Dundas\" "
+            "and \"Hamilton\"; the sweep recorded only Dundas. WHAT IT DOES, Red Book verbatim: "
+            "\"educational classes including math and literacy\", makerspaces, exercise programs, "
+            "computers and internet. HOURS Mon-Fri 08:00-16:00. ROUTE: \"Contact for information.\" "
+            "CONTACT: 905-627-2678; the record carries TWO emails, dlearningc@gmail.com and "
+            "dundascivitan@gmail.com; 15 Baldwin St, Dundas ON L9H 1A5. ⚠ THE OWN SITE IS A THIN "
+            "LEG: dundaslearningcentre.com loads 200 but is a Wix site whose visible text is almost "
+            "entirely navigation plus the address block — NO PROGRAMME PROSE RENDERS IN THE HTML. "
+            "First-party currency is its pages-sitemap lastmod 2025-09-15; the substantive leg is "
+            "Red Book 36086, Last Full Update 2026-04-21. SECOND ENTITY: the record covers two "
+            "named things, the Dundas Learning Centre day programme and Civitan Place, but only one "
+            "programme is described — not split into two rows on this evidence."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_kemp_adult_day_wellness",
+        "name": "Adult Day Wellness Program (Kemp Care Network)",
+        "short_name": "Kemp Adult Day Wellness",
+        "plain_language_summary": (
+            "A free Wednesday day programme, 10 to 2, at Dr. Bob Kemp Hospice on Stone Church Road "
+            "East, for adults living with a progressive life-limiting illness — art therapy, pet "
+            "therapy, lunch and mindfulness, with palliative care staff and trained volunteers. Two "
+            "hard limits before you plan around it: you must be able to feed yourself, manage "
+            "toileting and personal care, and manage your own medications; and you have to arrange "
+            "your own transport. 905-387-2448 extension 2209."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Kemp Care Network (Dr. Bob Kemp Hospice)",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "physical_disability|any",
+        "diagnosis_gate_notes": (
+            "Own site, and this is the version to carry: \"A safe and supportive environment where "
+            "adults living with a progressive life-limiting illness can build meaningful "
+            "connections, discover new friendships, and enhance their well-being.\" ⚠ THE REAL GATE "
+            "IS FUNCTIONAL, NOT DIAGNOSTIC, and the Red Book's shorter \"Open to anyone with "
+            "life-threatening conditions\" omits it entirely. Verbatim: \"For the safety of our "
+            "staff and volunteers, prospective clients must be able to: Feed themselves "
+            "independently / Manage toileting and personal care / Manage own medications / "
+            "Participate safely in a group setting\". A PERSON WHO NEEDS HELP FEEDING, TOILETING OR "
+            "WITH MEDICATIONS IS NOT ELIGIBLE — that is the opposite of the population most of this "
+            "cluster serves, and it must be on the row or the row sends the wrong families."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Verbatim: \"Thanks to the generosity of our community supporters and donors, this "
+            "program is offered at no cost to eligible clients.\""),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://kempcarenetwork.org/program/adult-day-wellness/",
+        "amount_url": "",
+        "eligibility_url": "https://kempcarenetwork.org/program/adult-day-wellness/",
+        "apply_url": "https://kempcarenetwork.org/program/adult-day-wellness/",
+        "contact_url": "https://kempcarenetwork.org/program/adult-day-wellness/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "POPULATION RULING, STATED SO IT CAN BE OVERRULED: \"progressive life-limiting "
+            "illness\" is a condition gate, not a disability label — but for an Ontario care "
+            "receiver under 65 the conditions that meet it (ALS, advanced MS, Huntington's, "
+            "metastatic cancer, advanced organ failure) are disabling conditions and the person's "
+            "caregiver is exactly our user. What narrows the row is the functional gate above, not "
+            "the diagnosis. WHEN: \"Every Wednesday... The program runs from 10:00am - 2:00pm\" "
+            "(Red Book's hours table agrees: Wednesday 10:00-14:00, all other days closed). DAY "
+            "SHAPE: 10-11 group check-in; 11-12 art therapy or pet therapy with the SPCA; 12 lunch; "
+            "1-2 mindfulness meditation. Staffed by palliative care specialists and trained hospice "
+            "volunteers. ⚠ TRANSPORT IS THE FAMILY'S PROBLEM, first-party verbatim: \"clients must "
+            "have their own way of transportation to the program (i.e. DARTS, taxi, family members, "
+            "drive themselves, etc.).\" THAT CHAINS DIRECTLY TO prog_hamilton_ats_darts — a family "
+            "needs DARTS eligibility FIRST, and DARTS registration is not same-week — and to "
+            "prog_von_hamilton_transportation. ROUTE: \"Contact for information or fill out and "
+            "submit the hospice referral form\" (Red Book) / \"Fill the Interest Form\" (own site) "
+            "/ or call the coordinator. CONTACT: 905-387-2448, admin@kempcarenetwork.org; "
+            "programme-specific and first-party, Kayla Dennahower (R/TRO), Program Coordinator, "
+            "volunteerprogram@kempcarenetwork.org or 905-387-2448 ext. 2209; 277 Stone Church Rd E, "
+            "Hamilton. Charitable Registration #134922392RR0001. ⚠ FOUR CAVEATS THAT MUST NOT BE "
+            "SMOOTHED OVER: the four-part functional gate; ONE DAY A WEEK ONLY; transport not "
+            "provided; and it is a hospice programme — a family will read the framing, and the row "
+            "should not disguise that. Currency: live programme schedule and a current 50/50 raffle "
+            "promotion on the page; Red Book 10531 updated 2026-01-27."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_lawson_dare",
+        "name": "D.A.R.E. and Let's Learn (Salvation Army Lawson Ministries Hamilton)",
+        "short_name": "Lawson D.A.R.E.",
+        "plain_language_summary": (
+            "Free literacy and life-skills teaching for adults with developmental disabilities at "
+            "Lawson Ministries on Main Street East — one-to-one lessons plus group computer classes "
+            "in the Juchniewicz DARE Learning Centre, and a partnership with Mohawk College called "
+            "Let's Learn on healthy living, relationships and recreation therapy. Ask for Ruby "
+            "Gill, the D.A.R.E. case manager, on 905-527-6212 extension 226."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "The Salvation Army Lawson Ministries Hamilton",
+        "program_type": "education", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Red Book 12666, verbatim: \"Open to adults with a developmental disability.\" Own "
+            "page, verbatim: \"The DARE program was established in the 2007 with the goal of "
+            "providing and enhancing literacy skills for adults with developmental disabilities, "
+            "including the development of necessary skills to eventually attain employment and "
+            "independence in the community.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Red Book FEES_FEE: None. Free.",
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://lawsonministries.org/d-a-r-e-and-learning-for-life/",
+        "amount_url": "",
+        "eligibility_url": "https://lawsonministries.org/d-a-r-e-and-learning-for-life/",
+        "apply_url": "",
+        "contact_url": "https://lawsonministries.org/d-a-r-e-and-learning-for-life/",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "⚠ STORE THE CANONICAL URL, NOT THE REDIRECT: the sweep's "
+            "/our-services/d-a-r-e-and-learning-for-life/ 301s to "
+            "/d-a-r-e-and-learning-for-life/. ⚠ THE SECOND PROGRAMME IS CALLED \"LET'S LEARN\", NOT "
+            "\"LEARNING FOR LIFE\" — the page's own heading is \"D.A.R.E AND LET'S LEARN\" while "
+            "the URL slug and the site footer still say \"Learning for Life\". Two names on one "
+            "site; carry both. What Let's Learn actually is, verbatim: \"In partnership with Mohawk "
+            "College we are pleased to announce the Lets Learn! program. We have partnered with the "
+            "Mohawk's Health and Wellness program to offer students a unique opportunity to pair up "
+            "and learn about healthy living, healthy relationships, and many other topics, as well "
+            "as involvement with the Recreation Therapy program to explore exercise and other "
+            "elements of a healthy lifestyle.\" THERE IS A NAMED VENUE AND IT IS NOT ONLY 1:1, "
+            "verbatim: \"The Juchniewicz DARE Learning Centre is equipped with a library and "
+            "computer lab where group classes are taught for those looking to develop their "
+            "computer skills.\" CONTACT — A NAMED HUMAN THE REGISTER DID NOT HAVE: Ruby Gill, "
+            "D.A.R.E. program Case Manager, 905-527-6212 x226, rupinder.gill@salvationarmy.ca. "
+            "Organisation: 533 Main St E, Hamilton ON L8M 1H9, (905) 527-6212, "
+            "HamiltonLM.Hello@salvationarmy.ca. CURRENCY IS THE WEAK LEG — medium: Red Book 12666 "
+            "Last Full Update 2026-02-02; the own site's only dated item is a \"Ministry Compliance "
+            "2024\" entry. ** THE BIGGEST FINDING IN THIS ITEM IS NOT THIS ITEM: Lawson's own "
+            "navigation lists a full service menu the sweep walked none of — Camp Smores N' Snores, "
+            "Commuting Confidently, CPS Adult Day Services, Fee For Service, the Paparella "
+            "Innovative Art Program, Residential Supports, S.A.F.E. Hub, SIL – Supported "
+            "Independent Living and Spiritual Care. That is at least four more candidate rows at an "
+            "organisation Layer 1 already carries, and it is convergence evidence that the Hamilton "
+            "sweep had not finished."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_graceful_abilities_day",
+        "name": "Graceful Abilities Day Program (Grace Anglican Church, Waterdown)",
+        "short_name": "Graceful Abilities",
+        "plain_language_summary": (
+            "A two-day-a-week day programme for adults with developmental disabilities in "
+            "Waterdown — Wednesdays and Fridays, 9:30 to 4:30, $715 a month, including crafts, "
+            "weekly afternoon outings, a monthly full-day outing, transport for outings and a daily "
+            "snack. It exists because Waterdown families were being sent downtown, and it takes "
+            "people who need more support than many day programmes will. Email Tracey Adomeit at "
+            "dayprogram@graceanglicanwaterdown.org or call (905) 689-6715 x83."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Grace Anglican Church, Waterdown (Diocese of Niagara)",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Own page, verbatim: \"Graceful Abilities Day Program exists to support adults with "
+            "developmental disabilities in leading active and fulfilling lives.\" ⚠ ONE WIDENING TO "
+            "RESIST: the independent Niagara Anglican article says \"adults with disabilities\"; "
+            "the programme's own page says \"adults with DEVELOPMENTAL disabilities\". Ship the own "
+            "page's gate."),
+        "typical_annual_value_low": "8580", "typical_annual_value_high": "8580",
+        "typical_annual_value_notes": (
+            "Verbatim: \"The fee for Graceful Abilities Day Program is $715 per month for 2 days "
+            "each week payable on the first day of the month.\" The annual figures here are $715 × "
+            "12 as an order-of-magnitude only — the programme takes week-long breaks at the end of "
+            "each term, so confirm the billed months. What the fee includes, verbatim: \"2 full "
+            "program days each week · Dignity, respect and friendship · Enjoyable daily activities "
+            "· Crafts and program materials · Weekly afternoon outings · Monthly full day outings · "
+            "Transportation for outings · A daily snack · Special guest visits · An Inclusive Cafe "
+            "for skill building\"."),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.graceanglicanwaterdown.org/graceful-abilities-day-program",
+        "amount_url": "https://www.graceanglicanwaterdown.org/graceful-abilities-day-program",
+        "eligibility_url": "https://www.graceanglicanwaterdown.org/graceful-abilities-day-program",
+        "apply_url": "https://www.graceanglicanwaterdown.org/graceful-abilities-day-program",
+        "contact_url": "https://www.graceanglicanwaterdown.org/graceful-abilities-day-program",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "SCHEDULE, verbatim: \"runs two days a week, Wednesdays and Fridays, from 9:30am until "
+            "4:30pm\" and \"divides the year into 3 terms. Term 1 is January to April. Term 2 is "
+            "May to August. Term 3 is September to December. The program takes week long breaks at "
+            "the end of each term (last weeks of April, August, and December), and will have a week "
+            "long break during the first week of January.\" ROUTE: download the application from "
+            "the page, email the completed form to Tracey Adomeit, "
+            "dayprogram@graceanglicanwaterdown.org; questions to the same address or (905) 689-6715 "
+            "x83. Grace Anglican Church, 157 Mill Street North (parking at 182 Main Street North), "
+            "P.O. Box 727, Waterdown ON L0R 2H0. Waterdown is in the former Flamborough, "
+            "amalgamated into the City of Hamilton in 2001 — in area. ** TWO FACTS ONLY THE SECOND "
+            "SOURCE HAS, AND BOTH ARE ROUTING GOLD. Why it exists, verbatim: \"there was not a "
+            "suitable day program in the Waterdown area, and that programming in other areas of "
+            "Hamilton were difficult to access due to distance, transportation issues, and the "
+            "level of support that some participants required.\" And: \"Graceful Abilities is able "
+            "to provide higher levels of support than many day programs.\" For a Waterdown or "
+            "Flamborough family that has been told to go downtown, that is the whole answer. "
+            "Launched January 2023; start-up funders named (Diocese of Niagara Walking on Water "
+            "Fund, Hamilton Community Foundation's Edith H. Turner Fund, Unity for Autism); the "
+            "page also states it is \"funded in part by the City of Hamilton Enrichment Fund\". "
+            "CURRENCY IS INDEPENDENT AND DATED: niagaraanglican.news/"
+            "building-belonging-through-graceful-abilities-day-program/, 200 LOADED-OK, dated 4 "
+            "June 2026. ⚠ DO NOT CITE the Grace page's \"© 2024 by The Focused View\" footer as a "
+            "content date — it is the web designer's credit. SCOPE RULING: church-run, but "
+            "family-facing with published eligibility, hours, a fee and an application form — a "
+            "service, not an institutional fundraiser, so the service-clubs exclusion does not "
+            "bite."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
