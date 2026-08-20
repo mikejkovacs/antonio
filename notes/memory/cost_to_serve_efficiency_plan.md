@@ -1,6 +1,6 @@
 ---
 name: cost-to-serve-efficiency-plan
-description: Cost-to-serve blocks broad sharing. Sonnet swap DONE (0.40×); sharding DONE; retrieval is NOW SCHEDULED — owner decided 2026-08-20 it ships BEFORE W1 as SESSION R1 (block in ontario_expansion_plan.md), forced by the ~193-item tier-2 shelf against the 80K slice ceilings. The Efficiency foundation.
+description: Cost-to-serve blocks broad sharing. Sonnet swap DONE (0.40×); sharding DONE. Per-query retrieval MEASURED AND NOT BUILT (R1, 2026-08-20) — it buys 27% of served bytes and COSTS more per turn; the real trigger is core past ~300K, not slice size. The Efficiency foundation.
 metadata: 
   node_type: memory
   type: project
@@ -26,3 +26,38 @@ Cost-to-serve is the blocker to sharing Antonio broadly. It's **~96% INPUT token
 **Near-term product milestones the owner knows cold** (deliver fast via [[faster-operating-model]]): all Ontario local regions · retrieval · model swap · PDF-upload form-help (the GET wedge). See [[future-roadmap-doc]] (F1 RAG, F8 fine-tune, F17 vSLM arc).
 
 **STATUS 2026-08-20: steps 1 + 4 DONE (Sonnet swap live, [[sonnet5-solo-golden-eval]]); sharding DONE ([[retrieval-sharding-decision]]); steps 2 + 3 are now SESSION R1** — owner decided retrieval ships BEFORE W1, forced by W0's tier-2 shelf (~193 verified items against the 80K slice ceilings; three slices at 82–84% of fail). The paste-ready R1 block in `notes/ontario_expansion_plan.md` supersedes this file's sequence for execution: full-vs-retrieval diff on the 70-scenario suite, proactivity the bar, budgets stay until green, the shelf ships behind it. See [[ontario-expansion-prereqs]].
+
+## ⚠ STATUS 2026-08-20 (session R1) — RETRIEVAL WAS MEASURED AND DELIBERATELY NOT BUILT
+
+**This supersedes the paragraph above and the R1 block's step 1.** Owner decision, taken on R1's
+measurement rather than on the plan: **do not build per-query retrieval now.** Canonical write-ups:
+`notes/r1_retrieval_decision_brief.md` and `notes/retrieval_design.md` §11.
+
+Three measured findings, all against the live build with `count_tokens`, not chars/4:
+
+1. **The upside is 27% of served bytes, not the order-of-magnitude this file assumed.** Anything that
+   survives [[proactivity-is-the-product]] must keep the whole INDEX in context, so only operational
+   DEPTH can move behind a fetch — and depth is 33–41% of a slice (measured per area) and 25% of core.
+   Best case 303K → ~220K. Step 2's "a typical family is structurally eligible for ~20–30 of 151" was
+   the right instinct about the data and the wrong instinct about what we are allowed to withhold.
+2. **It costs MORE per warm turn: $0.088 vs $0.061.** The second model pass re-reads the cached
+   prefix, and that read is larger than everything the split removed. [[retrieval-cache-interaction]]
+   re-measured at today's sizes and Sonnet prices, landing exactly as it did on 2026-08-07.
+3. **The thing forcing it was a constant we chose.** The 80K slice / 350K prefix budgets were a
+   declared REASONED raise in W0 on one measurement, and no gate had ever tested them — while the
+   golden suite's full-context arm serves **576,019 real tokens** as designated ground-truth recall,
+   63% larger than the worst prefix the shelf could produce.
+
+**So R1 raised the budgets as its declared change, shipped the ~193-item shelf, and put all three
+questions on one three-arm gate** (control 303K · treatment ~354K · full ~640K). If the treatment
+degrades against either, the budgets come back down and per-query retrieval inside a slice is due —
+with a number behind it instead of an assumption.
+
+**The go-forward trigger is now specific, and it is NOT slice size.** `retrieval_design.md` §8's "50K
+per slice" is retired (every completed area crossed it, and the crossing was about depth modelling).
+The live trigger is **core past ~300K from federal/provincial depth** — core is at 236,038 — and §11.1
+names where that build should aim: the requirements + evidence_types + joins block, 59,014 tokens and
+25% of core, is the one genuinely index-and-fetch-shaped thing in the prefix.
+
+**Still outstanding from this plan:** step 5(b), the Level-1 anonymous visitor ID. Nothing else here
+is queued.
