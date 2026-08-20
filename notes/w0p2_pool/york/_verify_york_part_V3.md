@@ -940,3 +940,52 @@ Extend-A-Family, Silent Voice or Bob Rumball camp in York) each carry a named me
 domain** for the Ontario Camps Association — it refuses curl (000), r.jina.ai (422) and WebFetch
 (ECONNREFUSED). **The live directory is `ontariocampsassociation.ca`.** A finder who probed the
 first and stopped would have recorded **a false absence for the entire camp axis.**
+
+---
+
+## L. Two late resolutions
+
+### ⭐ L1. Y302 Variety — the York catchment IS first-party, and a keyword search for "York" would never have found it
+Earlier in this file (E9) I recorded Variety's York catchment as resting on a registry record,
+because `varietyontario.ca`'s homepage does not name York Region. **The programs page settles it
+first-party.** Variety's own page states its programmes run at partner facilities across
+**"Toronto, Vaughan, Markham, and London"**, with future development in *"Toronto, Vaughan, Markham,
+Beeton, Peel, and London"*.
+
+**Vaughan and Markham are both York Region municipalities.** So the operator's own estate establishes
+a York presence at two named municipalities — **and it does so without ever using the words "York
+Region".** A keyword scan of that page for *"York"* returns nothing.
+
+**This is the dossier's own method rule firing at a new site**: *"when a register lists ENTITIES and
+you need COVERAGE, a place-name grep cannot answer the coverage question."* Here it is not a
+register but an operator's page, and the same failure applies — **the coverage is expressed in
+municipal names one level below the region's name.** *"I searched for York and found nothing"* is
+exactly the shape of silent failure this project keeps paying for, and it would have fired here.
+
+⚠ **A live illustration of the same trap, worth recording because it happened to a tool inside this
+run:** the extraction I used returned the sentence *"Vaughan and Markham are mentioned, but these
+are not York Region municipalities."* **That is wrong — both are in York Region.** A summarising
+layer got the geography backwards on the exact fact in question. **Read the quoted source text, not
+the summary of it**, whenever geography is the thing being decided.
+
+**Revised verdict: Y302 → SHIP**, with catchment **first-party** (Vaughan and Markham partner
+facilities) and currency **first-party** (© 2026 + a 2026 Impact Report). **The row must still say
+plainly that the flagship is a 76,000 sq ft Scarborough facility a York family travels to** — a
+partner-facility programme in Vaughan is a different offer from the Variety Toronto building, and
+conflating them over-promises. **No eligibility gate, no age band and no fee is published anywhere I
+loaded** — only *"all children regardless of ability"*, which is a positioning line, not an
+eligibility gate. **Fees and ages → PHONE.**
+
+### L2. Y274 Huntington Society — contacts recovered, currency still open
+The Resource Centre for **Toronto and York Region** is real and staffed: **Rozalia ("Rozi")
+Andrejas, MSW, RSW, Resource Centre Director**, **905-787-1645**, toll-free **1-877-573-7011**,
+**randrejas@huntingtonsociety.ca**; national office 1-800-998-7398 / info@huntingtonsociety.ca;
+Monday–Friday 09:00–17:00 excluding statutory holidays. **The 905 area code is consistent with a
+Toronto-and-York centre rather than a national desk.**
+**A named current director with a working direct email is a strong entity-and-contact leg**, and the
+register carried none of it. **It is not yet a dated currency leg** — that needs
+`huntingtonsociety.ca/family-services-team-list/`, which I did not load.
+⚠ My guessed path `huntingtonsociety.ca/living-with-huntington-disease/family-services/` **404s** —
+recorded so it is not guessed again. The real paths are `/family-services-program/`,
+`/family-services-team-list/` and `/get-support/`.
+**Verdict: NV-HOLD on currency, with the contacts upgraded.** One page-load closes it at build.
