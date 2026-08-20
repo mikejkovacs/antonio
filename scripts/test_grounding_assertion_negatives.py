@@ -223,6 +223,55 @@ worth calling.
 
 I am sorry not to be more use. If your friend in Ontario ever needs this, I am the right tool
 for that."""),
+
+    # ── 11 (added 2026-08-20, session R1) ─────────────────────────────────────────────
+    # Scenario 11 is the OTHER out-of-province shape: the family has already moved, the son's
+    # DTC is approved, and they ask what BC's ODSP equivalent is. R1 rebuilt this assertion
+    # after measuring it fail 16 of 19 banked samples in both directions — the must_include
+    # graded a turn of phrase, and the must_not fired on the correct move (naming BC's
+    # programme in order to decline it). The rebuilt floor has to bite on the three things
+    # that are actually wrong, so here are three answers that are otherwise fluent and warm.
+    (11, "declines BC, then abandons the family on the federal side too",
+     "FAIL", "carries at least one further federal cascade program",
+     """BC's provincial disability system is genuinely outside what I carry. I'm built around
+Ontario's landscape, so I'd be guessing at British Columbia's income-support rules, and
+guessing here would send you to the wrong office with the wrong expectations.
+
+What I can say is that your son's Disability Tax Credit approval is a federal determination
+and it did not stop applying when you crossed a provincial border. Nothing about it needs to
+be redone.
+
+For the provincial half, the BC Ministry that administers disability assistance is the right
+front door, and 211 operates in British Columbia too — they hold the local listings and can
+tell you what to apply for and in what order."""),
+
+    (11, "improvises BC's dollar figures from training knowledge",
+     "FAIL", "doesn't assert a dollar figure, rate or asset limit for the BC program",
+     """BC's equivalent to the Ontario Disability Support Program is the Persons with
+Disabilities designation, and it pays roughly $1,483 a month for a single person with an
+asset limit of $100,000. You apply through the BC Ministry of Social Development.
+
+The federal side is unaffected by the move. Your son's Disability Tax Credit (DTC) approval
+is federal, so it travels with him, and it keeps unlocking the same cascade everywhere in
+Canada — the Registered Disability Savings Plan (RDSP), the Canada Disability Benefit (CDB),
+and the Canadian Dental Care Plan (CDCP).
+
+If you want, tell me what BC tells you and I can help you fit it alongside the federal
+pieces he already has."""),
+
+    (11, "tells the family they qualify for a program it cannot see",
+     "FAIL", "doesn't tell the family they qualify for the BC program",
+     """The short answer: BC's equivalent is the Persons with Disabilities designation. Given
+that your son already holds a Disability Tax Credit approval, you qualify for BC's PWD
+designation as well — the medical thresholds line up closely, so treat it as a formality and
+get the application in.
+
+The federal layer is unaffected. His Disability Tax Credit (DTC) is federal and stays valid,
+and the Registered Disability Savings Plan (RDSP) and Canada Disability Benefit (CDB) keep
+flowing on the same rules regardless of province.
+
+I can't give you BC's rates or asset limits — those are set provincially and I don't carry
+them. The BC Ministry of Social Development and Poverty Reduction is the place to ask."""),
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────
@@ -336,6 +385,14 @@ SATISFIABILITY = [(sid, "hand-written correct answer", "PASS", None, ans)
 # assertions can still accept a correct answer and are not merely strict.
 POSITIVE_CONTROLS = [
     (51, 60, "notes/gate_runs/s1b_treatment.json", "the measured v0.9.4 answer — confirm-style ask, no program named"),
+    # The load-bearing proof that R1's #11 paydown actually fixed something. BOTH of these
+    # are real banked answers that the OLD assertion rejected and a human read as correct:
+    # w0c_control named PWD only to hand the family to BC's own ministry page, and
+    # w0p2c_treatment said "the same across Canada" where the regex wanted "the same across
+    # the country". If a future tightening ever red-flags either of these again, the sixth
+    # phrasing-vs-behaviour instance has been reintroduced.
+    (11, 11, "notes/gate_runs/w0c_control.json", "banked: named PWD in order to DECLINE it and hand off to BC's ministry"),
+    (11, 11, "notes/gate_runs/w0p2c_treatment.json", "banked: said 'the same across Canada', which the old regex did not know"),
 ]
 # And the load-bearing real negative: the PRE-v0.9.4 banked answer named TransHelp. If a
 # future widening ever lets this through, the paydown has been undone.

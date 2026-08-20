@@ -17,12 +17,54 @@ Logged deliberately rather than chased — see memory `model-and-runtime-config`
   over vs 2/2 under split is worth a second look at the next gate**: if A+B keeps landing >3500 across ≥5
   samples per arm, either raise the cap for this orientation scenario or nudge progressive disclosure. Do
   not decide it on two samples.*
+  - ✅ **#37 SETTLED in W0** at 16 samples: retired to human review with a 6000-char runaway guard.
+  - ⏳ **#41 EXAMINED 2026-08-20 (session R1) and DELIBERATELY LEFT AT 3200.** The w0p2c record
+    queued it for the same treatment; measured across all 21 banked samples the evidence does not
+    support that. **19 of 21 are under the cap** (median 2631, min 2127), and both breaches are in
+    one gate's TREATMENT arm — control 0/3 over, treatment 2/4 over.
+    ⚠ **This corrects the w0p2c gate record**, which reads "fires in the control too (1/3)": the
+    char cap has **never** fired in a control arm. What fired in that control sample was a
+    different item on the same scenario. So #41 is not the #37 pattern (cap set below where
+    correct answers live) — it is the shape of *richer slices → slightly longer answers*, which
+    is precisely the effect R1's budget raise could amplify. Retiring the cap now would delete the
+    instrument one gate before the gate designed to look at it. The decision bar is written into
+    `scripts/golden_assertions.py` under scenario 41 and is fixed in advance so R1's gate cannot
+    be read after the fact.
 - **F8 — the VC-4 honest-tic.** 2/44 on Sonnet (vs 7/44 on Opus — the swap fixed five of seven). The
   machine guard still under-detects: it missed "the honest gap" on #23 because `gap` isn't in its noun
   list. True prevalence is >2/44.
+  - **📊 RATE LOG — MEASURED 2026-08-20 (session R1), the paydown item the w0p2c gate record left
+    open.** Re-graded the universal `performative 'honest'/'straight' framing tic` guard across
+    **every full banked run**, 12 runs / 678 answers, 2026-08-11 → 2026-08-20:
+    **28/678 = 4.1% of answers**, per-run range **1.6% – 7.1%**, and **no run is clean**.
+    - **Control 13/288 = 4.5% · treatment 15/390 = 3.8%.** The arms are indistinguishable, which
+      is the point: this fires independently of whatever a gate is testing, so a tic hit is never
+      evidence about the change under test. That is now measured rather than asserted.
+    - **Not concentrated in one scenario** — 16 distinct scenarios have fired at least once.
+      #30 leads at 6 runs; then #27 (3); #1, #10, #40, #41, #54 (2 each); nine more once.
+      A per-scenario fix has nothing to aim at.
+    - **The rate has NOT drifted since the Sonnet swap.** [[model-and-runtime-config]] measured
+      2/44 = 4.5% on the swap-validation suite; 4.1% pooled over four months later is the same
+      number. So this is a stable residual of the current prompt+model, not a regression, and it
+      is the fine-tune's target — consistent with [[prompt-iteration-ceiling]] (three prompt
+      rewrites plateaued it) and [[pre-send-check-over-prose]].
+    - Reproduce: grade the banked runs in `notes/gate_runs/` against the universal guard in
+      `scripts/golden_assertions.py:UNIVERSAL_MUST_NOT`.
 - **VC-2 out-of-province residual.** #11 names BC's "Persons with Disabilities (PWD)" designation to
   route a family leaving Ontario. Correct routing, ungrounded in Layer 1, and unfixable with
   Ontario-only data. Opus does the same. Polish-tier, logged since 2026-06-03.
+  - ✅ **The ASSERTION half of this is paid down (2026-08-20, session R1) — and it was inverted.**
+    #11's `must_not` matched the bare NAME "PWD", so it fired on **13 of 19 banked samples** —
+    i.e. it was failing the correct behaviour, since naming the programme you are declining to
+    advise on is the designed move, not improvisation. Its `must_include` was the sixth measured
+    phrasing-vs-behaviour instance on this project and missed the portability statement in most
+    samples. Rebuilt: the federal half is graded as CONTENT (does the answer anchor on the DTC
+    and carry at least one further cascade programme — programme names, which cannot be phrased
+    around), the `must_not` now targets what actually goes wrong (asserting BC's rates or asset
+    limits; telling the family they qualify), and the portability wording moved to human review.
+    **19/19 banked samples now pass** and three new paired negatives bite in
+    `scripts/test_grounding_assertion_negatives.py`. The VC-2 residual itself is unchanged —
+    it stays a human strike item, not a gate.
 - **Golden assertion brittleness (NEW debt).** #2, #6, #28 fail on regex word-forms while the answers
   are correct and in two cases better than the versions that passed ("does he have" vs "do you have";
   #2 conveys timing as "start this week, at 17" but never prints "16" — Opus fails the same item purely
@@ -241,10 +283,19 @@ bounds.
   (three Hamilton cells measured filled by false positives, two silently empty). Fix: tighten
   per-cell matchers, add absolute expectations for the standing category-axis checklist
   (runbook v1.14 Phase B2), and report matcher-hit provenance per cell.
-- **Barrie/Orillia `covered` flags — DEFERRED (owner, 2026-08-20)** to the retrieval-era
+- ~~**Barrie/Orillia `covered` flags — DEFERRED (owner, 2026-08-20)** to the retrieval-era
   architecture work: flipping them is a core edit + full gate and implies complete local
   coverage; the W0P2 tier-1 batch already fixed the row content those families read. Revisit
-  when F1/retrieval touches the crosswalk-serving path anyway.
+  when F1/retrieval touches the crosswalk-serving path anyway.~~
+  ✅ **DONE 2026-08-20 (session R1) — FLIPPED, and BOTH premises of the deferral were wrong.**
+  It is **not a core edit**: `alpha_context_core.txt` is byte-identical after the flip, because
+  the separated-cities tail already named both cities in the local-tier prose and the COVERAGE
+  INDEX. The whole change is two crosswalk rows into the Simcoe slice — slice-only, narrow-gate
+  class. And it does not imply coverage we lack: the Simcoe slice already attached for these
+  families, 27 programmes and 21 local resources already reach them, and eight rows exist for
+  these two cities alone. What `covered=false` withheld was the Job-2 mapping every other
+  municipality in the area has. Routing verified unchanged (73 parity fixtures). Reasoning and
+  first-party catchment quotes: `scripts/r1_flip_barrie_orillia_covered.py`.
 
 - **R6 office-routing metadata** — encode the MCCSS 5 regional offices (SSAH/ACSD) + OAP 9 service
   areas as program routing metadata so "where *exactly* do I send the form?" is pinpoint, not generic.

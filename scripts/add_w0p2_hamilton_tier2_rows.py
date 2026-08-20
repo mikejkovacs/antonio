@@ -1,0 +1,1869 @@
+#!/usr/bin/env python3
+"""
+add_w0p2_hamilton_tier2_rows.py — W0 Part 2's Hamilton batch, TIER 2 (one-shot, idempotent).
+
+Source: notes/w0p2_pool/hamilton/verify_hamilton_build.md (verified live to the six-test bar on
+2026-08-20) and the work list notes/w0p2_pool/hamilton/tier2_shelf.md. Companion edits:
+scripts/apply_w0p2_hamilton_tier2_edits.py. Tier 1 is add_w0p2_hamilton_rows.py.
+
+WHY THIS FILE EXISTS NOW. The tier-2 shelf was never in doubt — it was deferred for SLICE BUDGET
+under the 72,000-token cap the owner's tiering ruling set on 2026-08-20. Session R1 raised the
+budgets as a declared change (slice warn 90K / fail 120K; see the block on SIZE_FAIL_SLICE_TOKENS
+in scripts/validate_data.py), so the shelf ships. Hamilton's slice was 65,840 real tokens before
+this file; the shelf was projected to take it to ~112K, inside the new fail line but NOT BY MUCH.
+Every row here is therefore written LEAN — the decision-changing facts, not the colour. Where the
+spec carries three good quotes, this file carries the one that changes what a family does.
+
+CURRENCY. The shelf was verified 2026-08-20, which is the date this file was written, so no
+re-verification was required. But the runbook v1.13 tense rule still binds: every dated or
+time-sensitive fact is written true in BOTH windows, with a refresh trigger named. Applied to
+Ancaster's frozen-meals change (a future-dated sentence that is now in the past), the Dragonfly
+and RHYC season ends, the Unique Optimism sold-out blocks, and the S.W.A.M. season link.
+
+THE IDS ARE FROZEN. Every candidate id used below is mapped to its item NAME here, once, and
+prose cites by NAME. (Peel §15d's lesson: register ids re-pointed mid-critique dangled every
+citation.) Two of these ids resolve to an EDIT, not a row — they are in the edits file.
+
+  H038  Indwell Community Homes — Hamilton .................. loc_indwell_hamilton
+  H101  Technology Access Clinic (RJCHC), ADP AAC ............ prog_rjchc_technology_access_clinic
+  H102  Children's Developmental Rehabilitation Program ...... prog_rjchc_childrens_dev_rehab
+  H103  Infant-Parent Program (RJCHC) ........................ prog_rjchc_infant_parent
+  H118  Ontario Structured Psychotherapy (OSP) West .......... prog_osp_west_hamilton
+  H119  COAST — Crisis Outreach and Support Team ............. prog_coast_hamilton
+  H120  Homes for Special Care, via St. Joe's SCIS ........... prog_homes_for_special_care_scis
+  H122  Adult Complex Wheelchair and Seating Clinic .......... prog_hhs_adult_wheelchair_seating
+  H123  HHS Audiology Clinic (RJCHC) ......................... prog_hhs_audiology_clinic
+  H124  HHS Corp — the ADP device registrations ............ → DEPTH-EDIT loc_rjchc (edits file)
+  H125  St. Joseph's Healthcare Hearing Aid Clinic ........... loc_stjoes_hearing_clinic
+  H127  Canadian Hearing Services — Hamilton ................. loc_chs_hamilton
+  H131  Centre de santé communautaire Hamilton/Niagara ....... loc_cschn_hamilton
+  H132  Above and Beyond Adult Day Program ................... prog_above_and_beyond_adult_day
+  H133  Adults in Motion — Hamilton .......................... loc_adults_in_motion_hamilton
+  H136  CHOICES Association Inc. ............................. loc_choices_association
+  H137  Dundas Learning Centre and Civitan Place ............. prog_dundas_learning_centre
+  H138  Unique Optimism Outdoor and Community Support ........ loc_unique_optimism
+  H139  S.A.I.L. Special Needs Services ...................... loc_sail_special_needs
+  H148  Mishka — Twilight Connections Respite Program ........ prog_mishka_twilight_connections
+  H154  Kemp Care Network — Adult Day Wellness Program ....... prog_kemp_adult_day_wellness
+  H155  CNIB Deafblind Community Services — Intervenor ....... prog_cnib_dbcs_intervenor_hamilton
+  H156  Vision Loss Rehabilitation Canada — Hamilton ......... prog_vlrc_hamilton
+  H130  VLRC relocation + by-appointment-only .............. → folded into prog_vlrc_hamilton
+  H157  CNIB Card ............................................ prog_cnib_card
+  H158  Canadian Hard of Hearing Association — Hamilton ...... loc_chha_hamilton
+  H159  Mohawk College — Deaf Empowerment Program ............ prog_mohawk_deaf_empowerment
+  H161  Hamilton Brain Injury Association .................... loc_hbia
+  H162  Head Injury Rehabilitation Ontario (HIRO) ............ loc_hiro
+  H163  IntAc — Intensive Case Management Access Coord. ...... loc_intac_hamilton
+  H164  CMHA Hamilton — branch + four gated programmes ....... loc_cmha_hamilton +
+                                                               prog_cmha_community_enrichment,
+                                                               prog_cmha_baldwin_housing,
+                                                               prog_cmha_mh_justice_housing,
+                                                               prog_cmha_mh_court_support
+  H165  Hamilton Program for Schizophrenia ................... loc_hpfs
+  H167  Barrett Centre for Crisis Support Services ........... prog_barrett_centre_crisis
+  H169  Hamilton Peer Support Chapter — PCMH ................. prog_pcmh_hamilton_peer_support
+  H170  Rainbow's End Community Development Corporation ...... prog_rainbows_end_work
+  H171  Hamilton Challenger Sports Association ............... prog_hamilton_challenger_sports
+  H174  TEAD Therapeutic Riding Centre ....................... prog_tead_therapeutic_riding
+  H175  Saltfleet Stoney Creek SC — All Abilities ............ prog_saltfleet_all_abilities_soccer
+  H176  Club GAIN Dances (DSAH) .............................. prog_dsah_club_gain
+  H177  Down Syndrome Association of Hamilton ................ loc_dsah
+  H178  DSAH — O.W.L.S. and Owlets ........................... prog_dsah_owls
+  H179  MacWheelers Exercise Program — McMaster PACE ......... prog_macwheelers_pace
+  H180  Royal Hamilton Yacht Club — Able Sail ................ prog_rhyc_able_sail
+  H181  S.W.A.M. Hamilton .................................... prog_swam_hamilton
+  H184  Tetra Society — Hamilton/Halton Chapter .............. prog_tetra_hamilton_halton
+  H185  Cancer Assistance Program — Equipment Loans .......... prog_cancer_assist_equipment_loans
+  H189  Empowering Abilities — The Career Foundation ......... prog_career_foundation_empowering
+  H190  Goodwill Pathways to Employment ...................... prog_goodwill_pathways
+  H191  Hamilton and District Injured Workers' Group ......... loc_hdiwg
+  H192  Ancaster CS — Assisted Volunteer Driving ............. prog_ancaster_assisted_driving
+  H193  Dundas CS — Assisted Transportation Services ......... prog_dundas_assisted_transport
+  H195  Glanbrook CS — Volunteer-Assisted Transportation ..... prog_glanbrook_assisted_transport
+  H199  De dwa da dehs nye>s — Healthy Living / FASD ......... prog_ddn_healthy_living_fasd
+  H200  Beth Tikvah Foundation of Hamilton ................... loc_beth_tikvah_hamilton
+  H204  Community Living Hamilton — Passport & SSAH Fund Mgmt  prog_clh_passport_ssah_fund_mgmt
+  H205  CLH — In The Know & On The Go ........................ prog_clh_in_the_know_on_the_go
+  H206  CLH — Dragonfly Adventures ........................... prog_clh_dragonfly_adventures
+  H207  CLH — Adult Respite + Child & Youth Respite .......... prog_clh_respite_charlton
+  H208  CLH — Children's Inclusion Services / SNR ......... → DEPTH-EDIT prog_special_needs_resourcing
+  H209  CLH — Employment Access + Transitional Employment .... prog_clh_employment_services
+  H210  Autism Ontario — Hamilton ......................... → CORRECTION-EDIT loc_autism_ontario
+  H233  Graceful Abilities Day Program (Waterdown) ........... prog_graceful_abilities_day
+  H234  CSCHN — Services d'ergothérapie ...................... prog_cschn_ergotherapie
+  H239  McMaster Children's Hospital — CYMH Outpatient ....... prog_mch_cymh_outpatient
+  H240  McMaster Children's Hospital — CYMH Day Treatment .... prog_mch_cymh_day_treatment
+  H257  Ancaster CS — Meals on Wheels (hot) .................. prog_ancaster_cs_meals
+  H258  Ancaster CS — Frozen Meals ........................ → folded into prog_ancaster_cs_meals
+  H265  Good Shepherd Non-Profit Homes (Hamilton) ............ prog_good_shepherd_nonprofit_homes
+  H270  Lynwood Charlton Centre — Forest Avenue Program ...... prog_lynwood_forest_avenue
+  H274  Salvation Army Lawson Ministries — D.A.R.E. .......... prog_lawson_dare
+  H275  De dwa da dehs nye>s — Wheels for Seniors ............ prog_ddn_wheels_for_seniors
+  H280  Extend-A-Family — Buddy streams + Host Family ........ prog_extend_a_family_buddy
+  E4    Arthritis Society Canada — AREP Hamilton ............. prog_arep_hamilton
+  ASCY  Blind-Low Vision Early Intervention Program .......... prog_central_south_blind_low_vision
+  ASCY  Central South Infant Hearing Program ................. prog_central_south_infant_hearing
+
+HOLDS APPLIED EXACTLY:
+  · WSIB FIGURES DO NOT SHIP IN ANY FORM, including on the Injured Workers' Group row (H191).
+    The organisation ships; its own post's claims about the WSIB age-65 cut-off and the Loss of
+    Earnings rate do not, because an advocacy group reporting an announcement is not the
+    government's dated source.
+  · H135 Bloom Adult Day Program — BACKLOG (fails dated currency). Not here.
+  · H198 HRIC Indigenous Community Mental Health — REJECT as its own row (ancestry gate, no
+    disability hook); it is depth inside loc_hric, which shipped in tier 1.
+  · H197 HRIC "FASD and Nutrition Program" — NOT AUTHORED. §D proposed BUILD-PROGRAM from a Red
+    Book record; §A's own-site grep of hric.ca found no FASD programme at all ("FASD" and "fetal
+    alcohol" appear nowhere across five pages of raw HTML). §A's own-site grep governs. What
+    exists on the site is the Canada Prenatal Nutrition Program, which carries no disability
+    hook and is therefore routing knowledge, not a row. Recorded as a verified absence in
+    notes/w0p2_pool/hamilton/tier2_build_report.md.
+  · H146b AbleLiving / Bethany Residence is a HALTON row (DEPTH-EDIT
+    prog_halton_housing_related_supports). Its four facts are handed to the coordinator in the
+    build report, not authored here.
+  · §P's phone items, the ten PHONE verdicts and §L's 37 backlog candidates stay out.
+  · Already SHIPPED in tier 1 and re-checked in data/ before writing: H147 (loc_rygiel_supports
+    depth), H281 (loc_larche_hamilton), H236 (loc_banyan), E1 (loc_sciontario_hamilton).
+
+Run from project root:  python3 scripts/add_w0p2_hamilton_tier2_rows.py
+"""
+import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+VERIFIED = "2026-08-20"
+
+NEW_RESOURCES = [
+    # ═══════════ THE FRANCOPHONE AXIS — PREREQUISITE PROVIDER (H131) ═══════════
+    {
+        "resource_id": "loc_cschn_hamilton",
+        "name": "Centre de santé communautaire Hamilton/Niagara — Hamilton",
+        "short_name": "CSCHN Hamilton",
+        "plain_language_summary": (
+            "Hamilton's French-language community health centre, on Barton Street East. Health and "
+            "social services are delivered in French to francophone residents of Hamilton and "
+            "Niagara — free, and you do not need a referral. Its occupational therapy service is "
+            "open to francophones who are not patients of the medical clinic, which is unusual and "
+            "worth knowing. Call 905-528-0163."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "prog_cschn_ergotherapie",
+        "parent_org": "",
+        "address": "1320 Barton St E, Hamilton, ON L8H 2W1",
+        "phone": "905-528-0163",
+        "overview_url": "https://cschn.ca/apercu-des-services/",
+        "intake_url": "https://cschn.ca/clinique-medicale/services-dergotherapie/",
+        "contact_url": "https://cschn.ca/apercu-des-services/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "PREREQUISITE PROVIDER ROW, and the shelf's two structural facts sit on it: Layer 1 "
+            "carried ZERO francophone health bodies and, before loc_hamilton_urban_core_chc, zero "
+            "Community Health Centres in any area. ⚠ A DISPOSITION CONTRADICTION, RESOLVED AND "
+            "RECORDED. The spec's §B ruled H131 \"REJECT — out of population at the organisation "
+            "level; ship the programme instead\", because the ORGANISATION's gate is language, not "
+            "disability (hnhbhealthline 179879: \"Eligibility / Target Population: Varies per "
+            "program\"). The tier-2 shelf lists it BUILD-RESOURCE. Resolved the way the batch "
+            "already resolved the identical shape at HART Hub — the programme carries the "
+            "disability hook and this row exists so the programme does not hang off an "
+            "organisation the answer cannot describe (the same prerequisite-provider rule that "
+            "produced loc_ableliving_services and loc_von_hamilton in tier 1). This row is NOT a "
+            "disability programme and must not be offered as one. Contact: toll-free "
+            "1-866-437-7606, cschn@cschn.ca, fax general 905-528-9196 / medical clinic "
+            "905-528-9001, Mon-Thu 08:30-17:00, Fri 08:30-16:30, wheelchair accessible, Crown "
+            "Point. Catchment verbatim: \"Health and social services to the French-speaking "
+            "community of the Hamilton and Niagara regions\"; Area Served \"Hamilton, Burlington "
+            "and area\". Fees: Free. Route: \"Call or visit * no referral required * appointments "
+            "required for some programs\". Record last completely updated 2026-06-09. ⚠ NAME "
+            "VARIANT a builder should expect: the directory lists the OT service as "
+            "\"Occupational Therapy Services (Progression)\", not \"Services d'ergothérapie\". "
+            "CSCHN also operates ON y va EarlyON sites. ⚠ DO NOT REPEAT \"RLISS\" anywhere: "
+            "CSCHN's older catchment prose still names the dissolved LHIN structure. ⚠ Its child "
+            "and youth mental health service is a PHONE item, not shipped — its page gives a "
+            "Hamilton family the WELLAND number (905-734-1141 poste 2222) and we will not publish "
+            "a Welland number as the Hamilton contact."),
+    },
+    # ═══════════ THE MENTAL-HEALTH LAYER (H164, H163, H165) ═══════════
+    {
+        "resource_id": "loc_cmha_hamilton",
+        "name": "Canadian Mental Health Association, Hamilton Branch",
+        "short_name": "CMHA Hamilton",
+        "plain_language_summary": (
+            "Hamilton's CMHA branch, at 131 John Street South. It runs case management, two "
+            "supportive-housing streams, court support, a peer drop-in and an evening social "
+            "programme for adults living with serious mental illness — every one of them free. "
+            "Most of it is entered through one door, IntAc, rather than by calling the programme "
+            "you want. Reach the branch on 905-521-0090."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": (
+            "prog_cmha_community_enrichment|prog_cmha_baldwin_housing|"
+            "prog_cmha_mh_justice_housing|prog_cmha_mh_court_support"),
+        "parent_org": "Canadian Mental Health Association",
+        "address": "131 John Street South, Hamilton, ON L8N 2C3",
+        "phone": "905-521-0090",
+        "overview_url": "https://cmhahamilton.ca/",
+        "intake_url": "https://cmhahamilton.ca/intac/",
+        "contact_url": "https://cmhahamilton.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "CMHA HAMILTON WAS ENTIRELY ABSENT FROM data/local_resources.csv as of 2026-08-20 — "
+            "the single largest organisational gap the 211 modality found in Hamilton, and it "
+            "verifies clean. Charitable Registration Number 12658 3855 RR0001 on its own site. "
+            "info@cmhahamilton.ca, Mon-Fri 08:00-16:00, closed statutory holidays. Catchment, own "
+            "footer verbatim: \"Serving Hamilton, Ancaster, Dundas, Flamborough, Glanbrook, and "
+            "Stoney Creek\" — the former municipalities, enumerated. Currency: own site footer "
+            "\"© 2026 CMHA Hamilton\" plus four of six Red Book records updated June/July 2026. "
+            "** EVERY ONE OF THE SIX PROGRAMMES IS FREE. Four have their own gate and their own "
+            "row; two are depth and live here because they have no gate and no separate door: "
+            "PEER SUPPORT DROP-IN SERVICES (Red Book 41155, updated 2026-06-09) — eligibility "
+            "verbatim \"Open to all facing mental health challenges\", fee none; and the EVENING "
+            "SOCIAL RECREATION REHABILITATION PROGRAM (Red Book 28126, updated 2026-06-08) — "
+            "\"Program is designed for consumers of mental health services\", fee none. ** 131 "
+            "John Street South is also a named, \"fully accessible\" delivery site for Ontario "
+            "Structured Psychotherapy West (prog_osp_west_hamilton) and the address of IntAc "
+            "(loc_intac_hamilton), of which CMHA is one of three provider agencies. ⚠ A BLOCK "
+            "RECORDED AS A BLOCK, NOT AN ABSENCE: Red Book nodes 27911 and 27921 and records "
+            "HAM1174 and HAM0101 return 403 to every fetch. They may hold further CMHA services; "
+            "this row's programme list is not proven complete."),
+    },
+    {
+        "resource_id": "loc_intac_hamilton",
+        "name": "IntAc — Intensive Case Management Access Coordination (Hamilton)",
+        "short_name": "IntAc",
+        "plain_language_summary": (
+            "One door into intensive mental-health case management in Hamilton. You do not pick "
+            "the agency — IntAc's admissions team decides which of three organisations fits, so "
+            "one referral covers all of them. In its own words: \"Who can refer to IntAc? Anyone! "
+            "There is no wrong door.\" Families and clients can refer directly. Call 905-528-0683. "
+            "It is not a crisis service and does not provide counselling."),
+        "resource_type": "intake_routing",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "Canadian Mental Health Association, Hamilton Branch",
+        "address": "131 John St S, Hamilton, ON L8N 2C3",
+        "phone": "905-528-0683",
+        "overview_url": "https://cmhahamilton.ca/intac/",
+        "intake_url": "https://cmhahamilton.ca/intac/",
+        "contact_url": "https://cmhahamilton.ca/intac/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "ITS OWN ROW, NOT DEPTH ON CMHA, and the reason matters: IntAc is the single door to "
+            "THREE different organisations, only one of which is CMHA. Filing it as CMHA depth "
+            "would tell a caregiver they are being routed to CMHA when admissions may place them "
+            "with the City or with HPS. THE THREE PROVIDERS, verbatim: \"Canadian Mental Health "
+            "Association (CMHA), Hamilton Branch · Community Mental Health Promotion Program "
+            "(CMHPP) – City of Hamilton · Hamilton Program for Schizophrenia (HPS)\". ELIGIBILITY, "
+            "verbatim: living in Hamilton · 16 years of age or older · \"Diagnosed with a serious "
+            "and persistent mental illness or concurrent disorder\" · \"Under the care of a "
+            "physician (some services require a Hamilton physician)\" · willing to participate and "
+            "work on wellness goals. PROCESS: self- or professional referral by Service Request "
+            "Form → coordinator meets the client for consents → admissions team decides eligibility "
+            "and which agency fits → client and referrer told the outcome. Printable Service "
+            "Request and Consent forms on the page. ⚠ THE SCOPE CAVEAT MUST TRAVEL WITH THIS ROW, "
+            "verbatim: \"IntAc does not provide counselling services or crisis support.\" CMHA "
+            "itself points crisis cases to ConnexOntario 1-866-531-2600, 9-8-8, or COAST Hamilton "
+            "905-972-8338 (prog_coast_hamilton). ⚠ PHONE NUMBER PROVENANCE: 905-528-0683 does NOT "
+            "appear on CMHA's own /intac/ page, which publishes only 905-521-0090; the IntAc line "
+            "is published on the Red Book records (node 37396, updated 2026-06-09) labelled \"Work: "
+            "905-528-0683 (IntAc)\". Both are carried on purpose. Mon-Fri 08:00-16:00, "
+            "info@cmhahamilton.ca. ⚠ AN UNCARRIED BODY SURFACES HERE: the Community Mental Health "
+            "Promotion Program (CMHPP) — City of Hamilton is a City-operated intensive case "
+            "management service and is in no Layer 1 row as of 2026-08-20."),
+    },
+    {
+        "resource_id": "loc_hpfs",
+        "name": "Hamilton Program for Schizophrenia",
+        "short_name": "HPS",
+        "plain_language_summary": (
+            "A small Hamilton agency providing psychiatry, case management and peer support to "
+            "adults living with schizophrenia — free, and with a Family Association for relatives. "
+            "It is one of the three agencies IntAc can place you with. Call 905-525-2832, or go "
+            "through IntAc. Its website has not been maintained for some years, so confirm "
+            "anything time-sensitive by phone."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "20 Hughson St S, Suite 405, Hamilton, ON L8N 2A1",
+        "phone": "905-525-2832",
+        "overview_url": "https://www.hpfs.on.ca/",
+        "intake_url": "https://cmhahamilton.ca/intac/",
+        "contact_url": "https://www.hpfs.on.ca/",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "STRUCTURALLY LOAD-BEARING: HPS is one of three IntAc member agencies "
+            "(loc_intac_hamilton), so dropping it would leave IntAc's routing description naming "
+            "an organisation Layer 1 cannot resolve. Eligibility, Red Book 41186 verbatim: \"Open "
+            "to all adults with schizophrenia.\" Areas Served: Hamilton. Fee: None. Hours, own "
+            "site: \"Monday to Friday 9:00am-5:00pm (Closed daily 12:00pm-1:00pm)\". Fax "
+            "905-546-0055; info@hpfs.on.ca (obfuscated on-site). Services named on its own site: "
+            "psychiatry · case management · peer support · Client Betterment Committee · Cottage "
+            "Studio · education · FAMILY ASSOCIATION · steering committee. The Family Association "
+            "is caregiver-facing and is the part of this row most likely to matter to our user. "
+            "⚠ CURRENCY IS THIRD-PARTY ONLY AND THE ROW SAYS SO — confidence medium. There is no "
+            "first-party dated artifact: the site's only date is an auto-generated \"HPFS © 2026\" "
+            "footer, and its posted governing documents are all 2019-2020 vintage. The homepage "
+            "still states \"HPS is accountable to the HNHB LHIN\" — a governance claim that has "
+            "been wrong for about five years and a direct signal the site is unmaintained. What "
+            "carries currency: CMHA's live 2026 page naming HPS as a current IntAc provider, and "
+            "Red Book 41186 Last Full Update 2025-11-03. REFRESH TRIGGER: re-confirm by phone at "
+            "the next Hamilton pass; do not write \"verified current on the organisation's own "
+            "site\". ⚠ francais.hpfs.on.ca was never load-checked — not a verified absence, and "
+            "not stored."),
+    },
+    # ═══════════ HOSPITAL-BASED ADP ROUTES AND DEAF-SERVING BODIES ═══════════
+    {
+        "resource_id": "loc_stjoes_hearing_clinic",
+        "name": "St. Joseph's Healthcare Hearing Aid Clinic",
+        "short_name": "St. Joe's Hearing Aid Clinic",
+        "plain_language_summary": (
+            "A second hospital-based hearing route in Hamilton, in the Audiology department at "
+            "St. Joseph's Charlton campus. It is registered with the province's Assistive Devices "
+            "Program as a hearing-aid vendor, so it can handle ADP funding paperwork. Call "
+            "905-521-6101 — 50 Charlton Avenue East, Level O, Room D03."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "St. Joseph's Healthcare Hamilton",
+        "address": "50 Charlton Avenue East, Audiology Dept, Level O, Rm D03, Hamilton, ON L8N 4A6",
+        "phone": "905-521-6101",
+        "overview_url": "https://data.ontario.ca/dataset/assistive-devices-program-hearing-aids-vendors",
+        "intake_url": "",
+        "contact_url": "https://data.ontario.ca/dataset/assistive-devices-program-hearing-aids-vendors",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "⚠ THIS IS THE WEAKEST ROW IN THE HAMILTON BATCH AND IT IS NOT DRESSED UP. It ships "
+            "on a ministry registry alone: hearing_aids_vendors_en_march_2026.csv from "
+            "data.ontario.ca (HTTP 200, 1,145 rows read in full, resource last_modified "
+            "2026-03-25), which lists \"St. Joseph's Healthcare Hearing Aid Clinic\", 50 Charlton "
+            "E., Audiology Dept, Level O, Rm D03, Hamilton L8N 4A6, 905-521-6101. NO own-site page "
+            "was located on stjoes.ca; NO catchment is published; there is NO eligibility prose, "
+            "because a registry is a directory. The 2026-03-25 date proves the REGISTRATION, not "
+            "that the clinic is operating. It ships because a hospital audiology department at a "
+            "fixed room number with a direct phone is a low-risk, high-value pointer. ⚠ ADDRESS "
+            "DISAMBIGUATION, important: the same registry file lists HearingLife at \"unit 402, 25 "
+            "Charlton Ave E\" — a different vendor at a nearby Charlton address. St. Joe's is 50 "
+            "Charlton; HearingLife is 25 Charlton. Do not conflate. ⚠ THE REGISTRY E-MAIL "
+            "(breaburn@stjosham.on.ca) IS A NAMED ADMINISTRATIVE MAILBOX AND IS NOT PUBLISHED TO "
+            "FAMILIES here. The dollar figures for ADP hearing funding are on "
+            "prog_hhs_audiology_clinic, which has an own-site source for them. REFRESH TRIGGER: "
+            "find an own-site Audiology page on stjoes.ca at the next pass and re-anchor."),
+    },
+    {
+        "resource_id": "loc_chs_hamilton",
+        "name": "Canadian Hearing Services — Hamilton",
+        "short_name": "CHS Hamilton",
+        "plain_language_summary": (
+            "Hamilton's office of Canadian Hearing Services, on Dundurn Street South. It provides "
+            "counselling delivered in ASL and LSQ by counsellors who sign, sign-language "
+            "interpreting, and access to funded hearing and telephone devices. Counselling line "
+            "1-877-215-9530; general 1-866-518-0000; info@chs.ca."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "Canadian Hearing Services",
+        "address": "50 Dundurn St S, Unit 119, Hamilton, ON L8P 4W3",
+        "phone": "1-866-518-0000",
+        "overview_url": "https://www.chs.ca/",
+        "intake_url": "https://www.chs.ca/counselling",
+        "contact_url": "https://www.chs.ca/",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "WHY IT MATTERS: free ASL/LSQ-native mental-health counselling plus Hamilton's "
+            "sign-language interpreting route — two named gap axes at one body. Corroborated on a "
+            "first-party dated ministry registry in TWO device categories, both resources "
+            "last_modified 2026-03-25: hearing_aids_vendors_en_march_2026.csv and "
+            "telecommunication_device_vendors_en_march_2026.csv, both listing Canadian Hearing "
+            "Services at this address with 905-522-0755. ** CONFIRMED BY WHOLE-FILE ENUMERATION: "
+            "the telecommunication-device file holds 33 rows province-wide and EXACTLY TWO are in "
+            "Hamilton — Canadian Hearing Services and Hamilton Health Sciences Corp. CHS holds one "
+            "of only two Hamilton TTY registrations. ⚠ THE MINISTRY REGISTRY MISSPELLS THE STREET "
+            "as \"Dunburn St S\". The street is Dundurn Street South; the misspelling is recorded "
+            "here only as a search aid. ⚠ THE REGISTRY E-MAIL SGreeff@chs.ca IS NOT PUBLISHED TO "
+            "FAMILIES — it is a named corporate ADP mailbox that also appears against CHS's "
+            "TORONTO hearing-implant registration, so it is not the Hamilton office. Use "
+            "info@chs.ca. ⚠ CURRENCY IS INHERITED, NOT RE-VERIFIED: the 2026-03-25 registry date "
+            "proves the ADP registration at a Dundurn Street address, not that the counselling "
+            "programme runs. The own-site leg (chs.ca/counselling) and three Red Book records "
+            "(LAST_UPDATED 2025-09-29) were not re-loaded on 2026-08-20. Confidence medium for "
+            "that reason. REFRESH TRIGGER: re-load chs.ca/counselling at the next pass. ADP/"
+            "registry line 905-522-0755."),
+    },
+    {
+        "resource_id": "loc_chha_hamilton",
+        "name": "The Canadian Hard of Hearing Association — Hamilton Branch",
+        "short_name": "CHHA Hamilton",
+        "plain_language_summary": (
+            "A Hamilton self-help and advocacy group run by people who are hard of hearing or "
+            "deafened themselves. Its local job is municipal-level advocacy — pressing the City on "
+            "the barriers hearing loss creates — alongside peer support. Membership is open to "
+            "anyone, so a hearing partner or parent can join too. There is a fee. "
+            "289-780-CHHA (2442), info@chha-hamilton.ca."),
+        "resource_type": "community_hub",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "Canadian Hard of Hearing Association",
+        "address": "", "phone": "289-780-2442",
+        "overview_url": "https://chha-hamilton.ca/",
+        "intake_url": "https://chha-hamilton.ca/",
+        "contact_url": "https://chha-hamilton.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "NAME CORRECTION: the organisation's own heading is \"The Canadian HARD of HEARING "
+            "Association – Hamilton Branch\"; the sweep's version dropped \"Branch\". The phone is "
+            "rendered by the org in letters, 289-780-CHHA. ⚠ THE ELIGIBILITY FIELD IS A TRAP AND "
+            "THE ANSWER IS \"BOTH\". Red Book 23051 says \"Membership is open to all and not "
+            "limited to people with hearing loss.\" That is a deliberately OPEN-MEMBERSHIP rule "
+            "for families and allies — not an absence of population. The population is in the "
+            "org's own words: \"a non-profit organization led by hard of hearing and deafened "
+            "individuals with varying degrees of hearing loss\" and \"a self-help support group "
+            "made up of hard of hearing people, who have come together to share their problems, "
+            "needs, experiences and strategies for coping\". Ship the hook from the description "
+            "and the open membership as a FEATURE. COST: membership fees vary by type — this is "
+            "not free. THE LOCAL FUNCTION, verbatim: it \"advocates the rights and needs of hard "
+            "of hearing and deafened persons at the municipal level in an effort to break down "
+            "social barriers\" — that is what makes it a local row rather than a pointer to CHHA "
+            "national. ⚠ THE \"© Copyright 2021\" FOOTER IS A RED HERRING: the site's own "
+            "WordPress API reports the home page modified 2026-08-13, one week before "
+            "verification. Do not date this organisation from its footer. No street address is "
+            "published."),
+    },
+    # ═══════════ BRAIN INJURY (H161, H162) ═══════════
+    {
+        "resource_id": "loc_hbia",
+        "name": "Hamilton Brain Injury Association",
+        "short_name": "HBIA",
+        "plain_language_summary": (
+            "A Hamilton association for people living with an acquired brain injury and for their "
+            "families. Programs are free unless it says otherwise, and you can try them before any "
+            "intake paperwork. Its telephone peer support is explicitly open to unpaid caregivers "
+            "and family members, not only the person injured. 289-442-4023, info@hbia.ca. The "
+            "office is at B-20 King Street West in Stoney Creek, which is part of Hamilton."),
+        "resource_type": "community_hub",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "B-20 King Street West, Stoney Creek, ON L8G 1G8",
+        "phone": "289-442-4023",
+        "overview_url": "https://hbia.ca/",
+        "intake_url": "https://hbia.ca/programs/support-programs",
+        "contact_url": "https://hbia.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Acquired brain injury is a population none of the 35 previously-carried Hamilton rows "
+            "covered. Eligibility, Red Book 37046 verbatim: \"Open to all people in Hamilton who "
+            "have an acquired brain injury, and their friends and families.\" COST: \"All programs "
+            "are free to attend unless otherwise specified.\" ** THE SINGLE MOST USEFUL SENTENCE "
+            "FOR A HESITANT FAMILY, verbatim: \"A formal intake will be conducted after a trial of "
+            "our programs is completed\" — you may try before intake. ** THE PEER SUPPORT PROGRAM "
+            "(telephone) is \"available to people living with the effects of acquired brain "
+            "injury, unpaid caregivers and family members\" — directly caregiver-facing. ⚠ ADDRESS "
+            "TRAP: B-20 King Street West is in STONEY CREEK, amalgamated into the City of Hamilton "
+            "in 2001. In area and correct, but a family searching \"Hamilton\" will not recognise "
+            "it — render the municipality explicitly. AGES: adults; NO numeric band is published, "
+            "so none is set here. CURRENCY: Red Book 37046 Last Full Update 2025-11-05; City "
+            "Enrichment Fund multi-year grantee (2025 $18,800, 2026 recommended $18,800, report "
+            "2026-05-20); own site © 2026. ⚠ hamiltonbraininjury.org is a DNS failure — never cite "
+            "it. INTERACTION: the carried prog_hamilton_rcf_subsidy names acquired brain injury in "
+            "its diagnosis gate; HBIA is the community-side counterpart to that residential row."),
+    },
+    {
+        "resource_id": "loc_hiro",
+        "name": "Head Injury Rehabilitation Ontario (HIRO)",
+        "short_name": "HIRO",
+        "plain_language_summary": (
+            "Rehabilitation for adults with an acquired brain injury, from a downtown Hamilton "
+            "office. Three services: a free weekday day programme, free outreach support at home "
+            "or in the community, and residential homes. It reaches well beyond Hamilton — "
+            "Burlington, Niagara, St. Catharines, Brant and Haldimand-Norfolk. 905-523-8852."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "225 King William St, Suite 508, Hamilton, ON L8R 1B1",
+        "phone": "905-523-8852",
+        "overview_url": "https://hiro.ca/services/",
+        "intake_url": "https://hiro.ca/services/residential-services/",
+        "contact_url": "https://hiro.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE SWEEP'S THREE HTTP 500s WERE TRANSIENT AND ARE RESOLVED — /services/, "
+            "/services/community-services/group-services/ and /outreach-services/ all returned 200 "
+            "with full bodies on 2026-08-20. Nothing here is defunct. ⚠ CATCHMENT CORRECTION, and "
+            "it is the point of this row: the Red Book says \"Hamilton\" on all three records; "
+            "HIRO's own outreach page says \"HIRO provides ABI rehabilitation in the community, at "
+            "home and/or virtually throughout the following regions: Hamilton / Burlington / "
+            "Niagara / St. Catharines / Brant / Haldimand-Norfolk\", and residential homes are in "
+            "\"Hamilton, Vineland and St. Catharines\". serves_municipalities is Hamilton for this "
+            "pass; extend when Halton and Niagara disposition their own cells. ELIGIBILITY, all "
+            "three Red Book records verbatim and identical: \"Open to all adults with an acquired "
+            "brain injury\", ages 18 and older. THE THREE SERVICES. (1) GROUP SERVICES, a day "
+            "programme, cost NONE: Mon-Fri at the main office, virtually or in the community; "
+            "\"Clinic Wednesdays\" add a behaviour therapist, dental hygiene, nursing and vitals, "
+            "social work and case co-ordination; fully accessible recreation room, accessible "
+            "kitchen, quiet area, dedicated medication room, \"Accessible via public transit and "
+            "DARTS\". (2) OUTREACH SERVICES, cost NONE: in-home, in-community and virtual skill "
+            "development, including \"hospital/emergency department avoidance, managing medications "
+            "or physical health, establishing predictable daily routines\". (3) RESIDENTIAL: six "
+            "named homes — Campden Heights, Cathy Wever Place, Elmhurst Place, John Reesor Centre, "
+            "Kenny House, Ravenda Place — plus a Transitional Living Service; \"fees vary, contact "
+            "for details\" and NO figure is published anywhere; placement is decided on \"risk to "
+            "self or others, risk of elopement, degree of support required and accessibility "
+            "requirements\". ROUTE: application and medical status forms online, returned by email, "
+            "fax or mail; an APPLY FOR SERVICE button on the site. ⚠ THE 24-HOUR HELPLINE IS "
+            "INTERNAL — it is for existing clients, not a public crisis line, and must not be "
+            "presented as one. CURRENCY: board minutes PDFs uploaded 2026/06 and 2026/07; Red Book "
+            "36571, 41368 and 36576 all updated 2025-11-04. info.news@hiro.ca. INTERACTION: shares "
+            "225 King William St with Goodwill's Hamilton Downtown Career Centre "
+            "(prog_goodwill_pathways) — two disability services at one downtown address."),
+    },
+    # ═══════════ CONDITION ASSOCIATIONS AND PROVIDERS ═══════════
+    {
+        "resource_id": "loc_dsah",
+        "name": "Down Syndrome Association of Hamilton",
+        "short_name": "DSAH",
+        "plain_language_summary": (
+            "Hamilton's parent-led association for people and families affected by Down syndrome. "
+            "Membership is $25 a year for a family and free for adults with Down syndrome. It runs "
+            "the O.W.L.S. literacy and speech programme and the Club GAIN dances. The number takes "
+            "texts as well as calls, which matters if you cannot take a phone call: 289-200-3786."),
+        "resource_type": "community_hub",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "prog_dsah_owls|prog_dsah_club_gain",
+        "parent_org": "",
+        "address": "420 Crerar Dr, Hamilton, ON L9A 5K3",
+        "phone": "289-200-3786",
+        "overview_url": "https://dsah.ca/",
+        "intake_url": "https://dsah.ca/",
+        "contact_url": "https://dsah.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "contactus@dsah.ca. Corroborated on Red Book 32681 (2026-02-17) AND hnhbhealthline "
+            "180758 (\"last completely updated on April 8, 2026\") — two independent dated legs. "
+            "Currency, first-party: dsah.ca's WordPress API reports pages modified to 2026-08-13. "
+            "⚠ THE ELIGIBILITY FIELD READS \"Open to all.\" — that is an INCLUSIVE MEMBERSHIP rule, "
+            "not a missing population (same shape as loc_chha_hamilton). The hook is in the "
+            "description: \"support services to people and families impacted by Down syndrome\". "
+            "COST: membership $25 per year; FREE for adults with Down syndrome. Route: register "
+            "online, in person, or by mail. ⚠ dsahamilton.ca is a DNS failure — never cite it. "
+            "INTERACTIONS: DSAH holds a seat on the HWCDSB Special Education Advisory Committee, "
+            "already named in loc_hwcdsb_specialed. Its two gated programmes ship as their own "
+            "rows: prog_dsah_owls and prog_dsah_club_gain. Note 420 Crerar Dr is the same address "
+            "as S.A.I.L.'s day programme (loc_sail_special_needs) — a shared building, two "
+            "unrelated operators."),
+    },
+    {
+        "resource_id": "loc_hdiwg",
+        "name": "Hamilton and District Injured Workers' Group",
+        "short_name": "HDIWG",
+        "plain_language_summary": (
+            "A free, peer-run group on Barton Street for people disabled or injured at work, and "
+            "for their families. They sit down with you privately, help you fill in the forms, and "
+            "run monthly peer support meetings. This is not a law firm and not the WSIB — it is "
+            "the help between \"my claim was denied\" and a lawyer. 905-543-9090 or toll-free "
+            "1-877-543-4349."),
+        "resource_type": "community_hub",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "709 Barton St, Hamilton, ON L8L 3A5",
+        "phone": "905-543-9090",
+        "overview_url": "https://hdiwg.net/",
+        "intake_url": "https://hdiwg.net/",
+        "contact_url": "https://hdiwg.net/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Fills the work-acquired-disability path Layer 1 does not cover locally. Eligibility, "
+            "Red Book 36696 verbatim: \"Open to all injured workers in Hamilton and their "
+            "families.\" Service: \"Offers a variety of services to help disabled or injured "
+            "workers, and family, friends, and co-workers of workers injured or killed on the "
+            "job.\" FEE: None. WHAT YOU GET, verbatim: \"educational seminars and workshops / guest "
+            "speakers / information on current and pending legislation / private consultation / "
+            "assistance with completing forms / monthly peer support meetings\". Toll-free "
+            "1-877-543-4349 (in the Red Book, not in the sweep's register); fax 905-543-1775; "
+            "hamiltoninjuredworkers@hdiwg.net. CURRENCY IS THE STRONGEST IN THE BATCH: a live "
+            "dated post archive running continuously through July 2026 (RISE UP! 2026-07-21; "
+            "Rights Don't Retire and LOE Updates 2026-04-13; National Day of Mourning 2026-03-23; "
+            "Tenant Help from the City of Hamilton 2026-02-26), footer © 2026. ⚠⚠ WSIB FIGURES DO "
+            "NOT SHIP FROM THIS ROW IN ANY FORM. Their own 2026-04-13 post reports a ministerial "
+            "announcement touching the WSIB age-65 cut-off and the Loss of Earnings rate. An "
+            "advocacy group reporting an announcement is not the government's dated source, and "
+            "both numbers would matter enormously to our users if wrong. No figure is carried "
+            "here; the lead is logged for a separate authoritative WSIB check. CROSS-REFERENCE "
+            "loc_hamilton_legal_clinic. Also genuinely useful and no-internet-required: they will "
+            "print and hold a copy of the City's Tenant Support Program guide for anyone who calls "
+            "905-543-9090 for an appointment."),
+    },
+    {
+        "resource_id": "loc_beth_tikvah_hamilton",
+        "name": "Beth Tikvah Foundation of Hamilton",
+        "short_name": "Beth Tikvah Hamilton",
+        "plain_language_summary": (
+            "A Hamilton developmental-services agency running group living, intensive support and "
+            "supported independent living residences, and managing Passport funding. Its homes are "
+            "Orthodox Jewish and keep kosher — and, in its own words, \"one does not have to be "
+            "Jewish to live or work there\". Residential places come through DSO; for Passport, "
+            "call 905-523-0411 and ask for Chris Barone at extension 308 or Anna Fischer at 311."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "1605 Main Street West, Hamilton, ON L8S 1E6",
+        "phone": "905-523-0411",
+        "overview_url": "https://bethtikvahhamilton.org/",
+        "intake_url": "https://bethtikvahhamilton.org/services/",
+        "contact_url": "https://bethtikvahhamilton.org/about/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "A Hamilton developmental-services agency Layer 1 carried NOWHERE as of 2026-08-20, "
+            "with a faith-and-culture specificity nothing else in Layer 1 covers. Founded 1990; "
+            "first home opened August 1991 in Westdale. THE PORTFOLIO, verbatim: \"Presently Beth "
+            "Tikvah operates 1 group living residence, 5 intensive support residence, 3 supported "
+            "independent living residence, supports 3 other individuals within their own homes "
+            "through supported independent living and provides Passport Funding Supports.\" "
+            "PASSPORT, verbatim: \"Beth Tikvah Foundation of Hamilton will work with families to "
+            "administer the direct funding they receive from the Passport Supports Program... you "
+            "can also use your funding to purchase service from Beth Tikvah\" — NO FEE IS "
+            "PUBLISHED, unlike Community Living Hamilton's 10% (prog_clh_passport_ssah_fund_mgmt). "
+            "It is one of Hamilton's three Passport/SSAH fund managers alongside CLH and "
+            "S.A.I.L.; the fee comparison across the three exists nowhere and only one of the "
+            "three publishes a price. ** THE ANTI-EXCLUSION FACT, and it must ship, verbatim: "
+            "\"The Beth Tikvah residences are Orthodox Jewish homes that strictly follows the "
+            "rules of kashrut, but one does not have to be Jewish to live or work there.\" ** THE "
+            "HONEST COUNTERWEIGHT, also verbatim: all properties are kept kosher; there are "
+            "programming constraints on religious holidays and especially Shabbat; Sabbath rituals "
+            "are observed in the homes; all agency-sponsored activities observe kosher dietary "
+            "laws. A family choosing this should know both halves. ROUTE: residential/MCCSS-funded "
+            "→ DSO referral (DSOHNR 1-877-376-4674 or Hamilton direct 905-297-5604); direct "
+            "funding or purchase of service → Chris Barone ext. 308, cbarone@bethtikvahhamilton.org "
+            "or Anna Fischer ext. 311, af@bethtikvahhamilton.org. info@bethtikvahhamilton.org. "
+            "CURRENCY: a fetched first-party dated artifact — /wp-content/uploads/2026/03/"
+            "April-2026-Newsletter.pdf, 200, application/pdf. Ignore the site footer's \"Copyright "
+            "2022\". ⚠ bethtikvahfoundation.com is DEAD (000) — never store it. ⚠ the nav label "
+            "\"Accessing Services\" resolves to /services/, NOT /accessing-services/, which 404s. "
+            "The organisation's own claim to uniqueness, carried as ITS claim and not as our "
+            "finding: it says it is \"the only agency providing services to individuals with a "
+            "focus on the individual's culture, religion and history that is not the mainstream "
+            "Christian Anglo-Saxon\"."),
+    },
+    # ═══════════ SUPPORTIVE HOUSING (H038) ═══════════
+    {
+        "resource_id": "loc_indwell_hamilton",
+        "name": "Indwell Community Homes — Hamilton",
+        "short_name": "Indwell Hamilton",
+        "plain_language_summary": (
+            "A Christian charity operating fourteen supportive-housing communities in Hamilton — "
+            "about 554 apartments — for adults living with mental health challenges, with staff "
+            "support on site. The thing to know before you start: you do not apply to Indwell. "
+            "Seven of its buildings are on the City's Access to Housing list, and for the rest you "
+            "get onto Hamilton's by-name list through a partner agency. Head office 905-529-0454."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "1430 Main St E, Hamilton, ON L8K 1C3",
+        "phone": "905-529-0454",
+        "overview_url": "https://indwell.ca/housing-programs/",
+        "intake_url": "https://indwell.ca/eoi/",
+        "contact_url": "https://indwell.ca/contact/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "NOT A PROGRAMME ROW: Indwell publishes no eligibility criteria, no rents and no "
+            "application. What it publishes is how you get REFERRED, which is an attribute of the "
+            "organisation. ⚠ THE APPLICATION ROUTE, now established — indwell.ca/apply/ still 404s, "
+            "but the live slug is indwell.ca/eoi/ (\"Applying for housing\"), verbatim: \"Indwell "
+            "partners with local community organizations to connect individuals with priority-based "
+            "waitlists (by-name lists). To find a partner in your area, click on the housing helper "
+            "icon in the bottom-right corner of your screen\". That is a COMPLETELY DIFFERENT "
+            "mechanism from the RGI registry, and both are live for different buildings. ⚠ UNIT "
+            "COUNT CORRECTION: the sweep said \"approximately 600 units across 14 buildings\"; the "
+            "directory's own per-programme counts total 554 — King William Flats 24, McQuesten "
+            "Lofts 50, North End Landing 45, Ottawa Street Apartments 12, Rudy Hulst Commons 47, "
+            "The Oaks–Ain-dah-ing 13, The Oaks–Dairy Lofts 43, The Oaks–Heartwood 52, Perkins "
+            "Centre 46, Prinzen Flats 42, Caroline Apartments 40, Parkdale Landing 57, Strathearne "
+            "Suites 39, Wentworth Program 44. The four buildings tagged Enhanced Support today are "
+            "McQuesten Lofts, Parkdale Landing, Strathearne Suites and Wentworth Program (NOT North "
+            "End Landing, which the sweep tagged). SUPPORT MODEL, verbatim: standard supports may "
+            "add \"Nursing, Behavioural Therapy, Recreationist, Psychosocial, or Therapeutic "
+            "Rehabilitation\"; enhanced supports add \"Furnished Apartment · Daily Meals · "
+            "Medication Support\". ⚠ POPULATION: there is NO published eligibility criterion "
+            "anywhere on the site. The population is named indirectly — the org serves \"vulnerable "
+            "adults dealing with mental health challenges\" and surveys tenants with the Ontario "
+            "Perception of Care survey \"for Mental Health and Addictions\". IN-POPULATION AS "
+            "MENTAL-HEALTH DISABILITY; DO NOT FILE IT UNDER DEVELOPMENTAL DISABILITY. RENTS ARE "
+            "NOT PUBLISHED ANYWHERE — seven buildings are RGI through Access to Housing (≈30% of "
+            "income), the other seven have no published rent. Do not state a figure. ROUTE, in "
+            "order: (1) tick the Indwell buildings on the City's ATH Building Selection Form if you "
+            "want one of the seven RGI ones — free, and you may already be on the list; (2) for the "
+            "rest, get onto Hamilton's by-name list through a partner agency; (3) 905-529-0454 to "
+            "find out which agency that is. ⚠ THE TOP-RANKED PHONE RIDER IN THE WHOLE HAMILTON "
+            "BATCH IS OPEN AGAINST THIS ROW — 145 units turn on the Access to Housing household-type "
+            "question, and Indwell names the by-name-list mechanism but not the Hamilton partner "
+            "(it lives inside a chatbot). ⚠ page.joonbot.com/... returns 200 but is a JS-only "
+            "chatbot shell whose entire fetched body is the word \"Joonbot\" — NOT a usable URL and "
+            "not stored. Also on file from the City's Residential Care Facility directory: Indwell "
+            "Community Homes, 118 Wentworth Street South, Daniel Wooster, 905-546-0617, ward 3, "
+            "\"Limited (elevator)\". Toll-free 1-866-529-0454, fax 905-529-0355, info@indwell.ca, "
+            "Mon-Fri 09:00-16:00 (\"Please call ahead of time if you plan on meeting someone\"). "
+            "Currency: indwell.ca's own posts API returns 2026-08-17, 2026-08-13, 2026-08-07, "
+            "2026-08-04. Org-wide it supports \"over 1,450 tenants\" across southwestern Ontario."),
+    },
+    # ═══════════ RESPITE, DAY AND DEVELOPMENTAL-SERVICES PROVIDERS ═══════════
+    {
+        "resource_id": "loc_sail_special_needs",
+        "name": "S.A.I.L. Special Needs Services",
+        "short_name": "S.A.I.L.",
+        "plain_language_summary": (
+            "A private Hamilton and Stoney Creek operator selling respite and day programmes for "
+            "autistic children, teens and adults and people with developmental disabilities — "
+            "hourly, daily, overnight and weekend, in your home or at their support home, with "
+            "pick-up and drop-off available. It also offers Passport brokerage. It is not a funded "
+            "service: you pay, or you direct Passport money to it. No rates are published anywhere. "
+            "905-979-0307."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "420 Crerar Dr, Hamilton, ON L9A 5K3",
+        "phone": "905-979-0307",
+        "overview_url": "https://www.sailspecialneedsservices.ca/",
+        "intake_url": "https://www.sailspecialneedsservices.ca/services",
+        "contact_url": "https://www.sailspecialneedsservices.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE RULING THAT DECIDES HOW THIS ROW IS USED: S.A.I.L. is a PRIVATE PAY-FOR-SERVICE "
+            "OPERATOR that is Passport-purchasable — NOT a funded door. No charity registration, no "
+            "funder, no MCCSS or CMSM claim, a gmail contact address and a storefront with a /cart. "
+            "It therefore does NOT discharge the respite_provider coverage cell; that cell is "
+            "filled by the funded doors — Community Living Hamilton (prog_clh_respite_charlton), "
+            "Lynwood Charlton's Forest Avenue Program (prog_lynwood_forest_avenue), VON "
+            "(prog_von_hamilton_adult_respite, prog_von_hamilton_overnight_respite) and Mishka "
+            "(prog_mishka_twilight_connections). S.A.I.L. is the paid option you name AFTER those, "
+            "for a family whose funded respite is capped or waitlisted. THREE NAMES, ONE OPERATOR "
+            "— carry the aliases: the org is \"S.A.I.L. Special Needs Services\", the Red Book "
+            "service record is \"S.A.I.L. Support Services\", the website brands itself \"Sail "
+            "Support Services\". FOUR THINGS MOVED AGAINST THE REGISTER. (1) A SECOND ADDRESS the "
+            "register does not have — the DAY PROGRAM at 420 Crerar Dr, Hamilton L9A 5K3, in the "
+            "footer of every page; the Red Book carries only the Stoney Creek residential address, "
+            "102 Athenia Dr, Stoney Creek L8J 1S8. There is also an unnamed \"Support Home\" for "
+            "overnight stays. (2) AGES — the Red Book says \"Open to all adults with developmental "
+            "disabilities and their families\"; the own site is materially WIDER: \"supportive "
+            "respite and day programs for autistic children, teens, and adults\". (3) IT SELLS "
+            "PASSPORT BROKERAGE, verbatim: \"Our Brokerage Services help families navigate the "
+            "often complex process of accessing and managing funding supports. We provide guidance "
+            "with applications, including Passport funding, and assist in organizing and allocating "
+            "funds\" — the direct competitor to Community Living Hamilton's published 10%. (4) THE "
+            "RESPITE MENU, verbatim and unusually flexible: \"Hourly, daily, overnight, and weekend "
+            "care · In-home support or care at our fully equipped Support Home · Personalized care "
+            "tailored to each individual · Support for all ages and abilities · Weekly stays "
+            "available upon request · Pick-up and drop-off transportation available\". ⚠ CATCHMENT: "
+            "the own site claims \"across Ontario\" in one place and \"across Hamilton and Stoney "
+            "Creek\" in another; Red Book says Hamilton. Carry Hamilton/Stoney Creek as the real "
+            "service area and treat \"across Ontario\" as marketing. ⚠⚠ NO PUBLISHED RATES FOR "
+            "ANYTHING — not respite, not the day programme, not brokerage. Red Book Fees = "
+            "\"Service\" with the amount blank; the site's own store returns \"No results found\". "
+            "The row must say \"no published rates\" in plain words; presenting this as free or "
+            "funded would be a real harm. A PHONE RIDER IS OPEN: 905-979-0307 — what is the hourly "
+            "in-home respite rate, the overnight rate at the Support Home, the day-programme day "
+            "rate, and the Passport brokerage fee? sailspecialneedsservices@gmail.com. Currency: "
+            "own sitemap lastmod 2026-05-20 for /home, /about and /services; Red Book 41192 Last "
+            "Full Update 2025-11-10."),
+    },
+    {
+        "resource_id": "loc_choices_association",
+        "name": "Choices Association Inc.",
+        "short_name": "Choices",
+        "plain_language_summary": (
+            "A not-for-profit in Dundas providing free supports for adults with a confirmed "
+            "developmental disability across Dundas, Flamborough and Hamilton — group living "
+            "residences, supported independent living, a Host Family programme, and two community "
+            "participation sites. Everything starts with Developmental Services Ontario: if the DSO "
+            "application is not done, this door cannot open. 905-628-6147."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "459 Ofield Rd S, Dundas, ON L9H 5E2",
+        "phone": "905-628-6147",
+        "overview_url": "https://www.choicesgroup.org/",
+        "intake_url": "https://www.choicesgroup.org/services",
+        "contact_url": "https://www.choicesgroup.org/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ CATCHMENT IS BROADER THAN THE SWEEP RECORDED: the sweep had the Area field as "
+            "\"Dundas\"; Red Book 28301's Areas Served block lists THREE — Dundas, Flamborough, "
+            "Hamilton. The own site adds \"community-based programs throughout the Hamilton area\" "
+            "and \"Dundas, Hamilton, and Waterdown areas\". Eligibility, Red Book verbatim: "
+            "\"Individuals with a confirmed developmental disability.\" FEE: None — free at the "
+            "point of use, funded ministry/DSO-side. ROUTE, verbatim: \"Referral through "
+            "Developmental Services Ontario (DSO) Hamilton 905-297-5604.\" ** FOUR SERVICES THE RED "
+            "BOOK RECORD DOES NOT NAME AT ALL, all first-party. SUPPORTED GROUP LIVING RESIDENCES: "
+            "\"With the support of Developmental Services Ontario (DSO), the matching process at "
+            "Choices is designed to ensure that each person is supported to live in an environment "
+            "where they are compatible with their peers\". SUPPORTED INDEPENDENT LIVING: \"SIL "
+            "supports individuals in a variety of living arrangements — including those living on "
+            "their own, with family members, or with roommates... The level of support varies from "
+            "a few hours each day to a few hours each week\". HOST FAMILY: \"This program connects "
+            "adults with developmental disabilities to families in the community... Choices is "
+            "responsible for screening, approving, and providing ongoing supervision of these "
+            "living arrangements\" — HOST FAMILY IS THE RAREST OF THESE AND WORTH NAMING: Layer 1 "
+            "carried nothing describing a host-family arrangement in Hamilton as of 2026-08-20. "
+            "COMMUNITY PARTICIPATION: \"We currently have two Community Participation Programs "
+            "available - Mohawk CP (Hamilton Mountain) and Ernest CP (Dundas)\", "
+            "community@choicesgroup.org. Hours Mon-Fri 8am-4pm; choices@choicesgroup.org. Currency: "
+            "own sitemap lastmod 2026-03-06; Red Book 28301 updated 2026-04-21. Union-certified "
+            "(S.E.I.U.). ⚠ /passport-funding and /annual-reports-financial-statements 404 at those "
+            "guessed paths — the live nav items exist but the paths differ; do not store guesses."),
+    },
+    {
+        "resource_id": "loc_unique_optimism",
+        "name": "Unique Optimism Outdoor and Community Support Services",
+        "short_name": "Unique Optimism",
+        "plain_language_summary": (
+            "A small, very active Hamilton operator running paid social and outing programmes for "
+            "adults with developmental disabilities — an eight-week evening club and small-group "
+            "outings of three to six people, deliberately kept low-capacity for people who find "
+            "crowds hard. Support workers and guardians come free. Prices are published and the "
+            "blocks sell out. 905-746-3841, pathfinder@uniqueoptimism.ca."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "",
+        "address": "", "phone": "905-746-3841",
+        "overview_url": "https://www.uniqueoptimism.ca/",
+        "intake_url": "https://www.uniqueoptimism.ca/trailblazersclub",
+        "contact_url": "https://www.uniqueoptimism.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "Founder and Director Ashley Wilson, named on both legs. NO STREET ADDRESS — it is a "
+            "programme-at-venues operation, not a facility; the named venue is "
+            "St. Stephen-on-the-Mount, 625 Concession St., Hamilton. Eligibility: Red Book 41220 "
+            "\"Open to all adults with developmental disabilities\"; own site \"adults with "
+            "developmental disabilities who are ready to step out, build confidence, and engage in "
+            "life beyond four walls\". ⚠ TWO REGISTER FACTS DO NOT SURVIVE. (1) \"Some programs are "
+            "Passport friendly\" is a RED BOOK-ONLY CLAIM: the string \"Passport\" appears ZERO "
+            "times across all four of the org's own service pages. DO NOT PRINT PASSPORT "
+            "ELIGIBILITY AS A FACT FOR THIS PROVIDER. (2) \"Fees vary\" badly understates it — the "
+            "site publishes hard prices. PRICES, first-party: THE TRAILBLAZERS CLUB, 8 weeks, "
+            "Wednesdays 6:30-8:30pm at 625 Concession St, \"All-Inclusive Price: $260 (Future "
+            "sessions may vary in price)\" including themed weeks, snacks and materials. THE "
+            "ADVENTURE CLUB, small-group outings of 3-6 people, per outing, HST included: Club GAIN "
+            "$50 · Movie Adventure $75 · The Beatles Band $105 · Bowling $56 · Triple C Farm $50 · "
+            "Friday Night Hangs $85, and \"All outings and pricing are inclusive, including "
+            "transportation (unless otherwise stated)\". ** SUPPORT WORKERS AND GUARDIANS ARE FREE, "
+            "verbatim: \"1:1 Support Workers | Guardians — Welcome at no extra cost and encouraged "
+            "to join the fun\". CAPACITY AND SENSORY POSTURE, first-party: \"Tracking numbers in "
+            "real time helps us stick to very comfy low-capacity limits. No overcrowding... I "
+            "recognize the need to keep things sensory friendly in terms of space and crowds.\" "
+            "⚠ TWO FACTS PHRASED TRUE IN BOTH WINDOWS. (a) The Trailblazers Club block that runs "
+            "23 September to 11 November 2026 SOLD OUT before it started — \"All spots have been "
+            "filled! Thank you!\" as at 2026-08-20 — and several Adventure Club outings are marked "
+            "FULL (Club GAIN, The Beatles Band, Bowling, Friday Night Hangs). The programme runs; "
+            "the fall block is closed; the next block opens after it. (b) TGIF NIGHTS ARE NOT "
+            "RUNNING — the TGIF page says \"Check back in 2027!\" Do not carry TGIF as an available "
+            "stream. REFRESH TRIGGERS: re-check /uo-tgif-nights in January 2027, and re-read prices "
+            "each season. THIS IS A PAID, PRIVATE-PAY PROVIDER WITH SMALL CAPACITY THAT SELLS OUT — "
+            "not a funded service. Currency is the strongest kind: own sitemap lastmod 2026-08-11, "
+            "plus a fully dated Fall 2026 schedule; Red Book 41220 updated 2026-03-31."),
+    },
+    {
+        "resource_id": "loc_adults_in_motion_hamilton",
+        "name": "Adults in Motion — Hamilton",
+        "short_name": "Adults in Motion Hamilton",
+        "plain_language_summary": (
+            "The Hamilton site of Adults in Motion, a community-based day programme on Main Street "
+            "East for adults with developmental disabilities who are fairly independent. The first "
+            "day is free, so you can try it before deciding. Weekdays 8:15 to 3:45. "
+            "905-541-3723, hamilton@adultsinmotion.org."),
+        "resource_type": "service_provider",
+        "jurisdiction": "local_on", "geography_type": "municipal",
+        "serves_municipalities": "Hamilton", "service_system_region": "",
+        "administers_programs": "",
+        "parent_org": "Adults in Motion",
+        "address": "627 Main St E, Hamilton, ON L8M 1J5",
+        "phone": "905-541-3723",
+        "overview_url": "https://adultsinmotion.org/day-programs",
+        "intake_url": "https://adultsinmotion.org/day-programs",
+        "contact_url": "https://adultsinmotion.org/day-programs",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "SIBLING ROW to the carried loc_adults_in_motion_oakville — same organisation, "
+            "different site, built the same shape on purpose so the two read as siblings. The "
+            "sweep's \"already carried: no\" was right about the Hamilton site and wrong about the "
+            "organisation. ⚠ URL: the sweep's deep path "
+            "/day-programs-for-adults-with-developmental-disabilities/ 301s to /day-programs — the "
+            "destination is stored, and the redirect is recorded so nobody logs it as a 404. "
+            "⚠ THE THREE EXCLUSIONS ARE THE WHOLE VALUE OF THIS ROW, own site verbatim: \"You can "
+            "travel safely, in a small supervised group, out in the community.\" / \"Day-to-day "
+            "personal care is something you manage on your own.\" / \"You're comfortable around "
+            "others, without aggressive or disruptive behaviours.\" (Red Book 4956 states the same "
+            "three harder.) A CAREGIVER OF AN ADULT WHO NEEDS PERSONAL CARE IS NOT ELIGIBLE HERE "
+            "and should be routed to prog_above_and_beyond_adult_day, which publishes a hoyer lift "
+            "and an adult change table. ⚠ AGES ARE NOT 18+ AS THE RED BOOK SAYS: the org's own page "
+            "says adult members are \"Typically 21 and up. Many people join us after finishing high "
+            "school\" and high-school students \"Around 16 and up\" on PD days, March break and "
+            "holidays or through a school placement. SUPPORT RATIO, first-party: \"an average 5:1 "
+            "level of support needs\", fluctuating by activity. HOURS: Mon-Fri 8:15-15:45 (both "
+            "legs agree). COST: \"fees vary, contact for details\" — NO PRICE IS PUBLISHED ON "
+            "EITHER LEG; do not invent one, and check before copying the Oakville row's Passport "
+            "claim onto Hamilton. ROUTE, verbatim: \"Come spend a full day with us: meet the group, "
+            "try the activities, and see how it feels before you decide anything. The first day is "
+            "free.\" Currency: \"© 2026 Adults in Motion\" plus a live per-location contact form; "
+            "Red Book 4956 Last Full Update 2025-08-27. The org has four sites — "
+            "Kitchener-Waterloo, Cambridge, Hamilton, Oakville."),
+    },
+]
+
+NEW_PROGRAMS = [
+    # ═══════════ PRIORITY 3 — THE TWO UNIQUE CATEGORIES ═══════════
+    {
+        "program_id": "prog_rjchc_technology_access_clinic",
+        "name": "Technology Access Clinic (Ron Joyce Children's Health Centre) — communication aids",
+        "short_name": "Technology Access Clinic",
+        "plain_language_summary": (
+            "Hamilton's clinic for communication devices — the place that assesses what a child or "
+            "adult needs to be understood, and that authorises Assistive Devices Program funding "
+            "for it. Parents and caregivers can refer directly; you do not need a doctor. "
+            "905-521-2100 ext. 77833 or tacinfo@hhsc.ca. One warning first, and it costs families "
+            "real money: if you buy a communication device — including an iPad with a "
+            "communication app — before your assessment here, ADP will not reimburse it."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences — Ron Joyce Children's Health Centre",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "physical_disability|developmental_disability|sensory|any",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"provides augmentative and alternative communication (AAC) services for "
+            "children and adults whose speech does not meet their face-to-face communication "
+            "needs. TAC also serves children and adults whose handwriting does not meet their "
+            "written communication needs due to a physical disability.\" So the SPEECH stream has "
+            "no diagnosis gate; the WRITTEN stream requires a physical disability. ⚠ THE HARD "
+            "PEDIATRIC GATE, verbatim: \"Current (not future) unmet home or community "
+            "communication needs (not only school)\" PLUS one of — non-speaking or limited speech "
+            "but independently using at least 10 symbols across 3 topics with 2 people; speech "
+            "rarely understood due to a speech sound disorder with good language understanding; or "
+            "physical or visual impairments limiting use of a communication aid. A SCHOOL-ONLY "
+            "COMMUNICATION NEED DOES NOT QUALIFY — the re-open pathway repeats it: the goal "
+            "\"cannot be exclusively at school\". ⚠ AND THE DOOR IS NOT SHUT IF YOU FAIL IT: "
+            "\"Children who do not meet these criteria will be offered a workshop for caregivers "
+            "and up to 3 virtual or in-person clinic follow ups... They can be referred to TAC "
+            "again if they later meet the criteria.\" ADULT PATHWAY, distinct: \"Their spoken "
+            "communication is unreliable, insufficient, or not well understood by others · They "
+            "anticipate a decline in speech due to progression of illness (could include voice "
+            "messaging/voice banking)\". WRITTEN-COMMUNICATION PATHWAY: a long-term physical "
+            "disability, a need lasting \"six (6) months or longer\", regular ongoing needs at "
+            "home, and literacy skills — with an explicit extension for children under six with "
+            "severe physical limitations who recognise some letters and have sight words."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "The clinic is the ADP authoriser, not the funder. ADP pays a share and, verbatim, "
+            "\"client co-payment is often required\". Other funders named on the page: ACSD, ODSP, "
+            "extended benefits, the Ontario Federation of Cerebral Palsy, the Ontario Autism "
+            "Program and ALS Canada."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/",
+        "apply_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "AAC was a named gap axis and this is Hamilton's door. CATCHMENT, verbatim, and note "
+            "the asymmetry: \"TAC serves residents of the Greater Hamilton Area, Brant and "
+            "Haldimand-Norfolk Counties as well as adults who live in Burlington.\" BURLINGTON IS "
+            "ADULTS-ONLY — a Burlington child is not served here. ** THE MONEY TRAP, stated twice "
+            "on the page, verbatim: \"If you purchase a communication device (including an iPad "
+            "with a communication app) before your TAC assessment, you will not be able to receive "
+            "reimbursement for it through the Assistive Devices Program (ADP). ADP requires that an "
+            "individualized assessment is completed to determine the most appropriate technology "
+            "and vocabulary layout in order to access funding for a communication aid. Your TAC "
+            "clinician may recommend something different than the device you have purchased prior "
+            "to coming to our clinic. TAC can only recommend funding for communication systems "
+            "approved by ADP.\" Surface it unasked, and attach it to any ADP answer. ** A SECOND "
+            "MONEY CAVEAT, verbatim: \"Depending on length of time since original prescription, the "
+            "client may not be immediately eligible to access Assistive Devices Program (ADP) "
+            "funding\" — replacement is not automatic. ROUTE, verbatim: \"TAC accepts referrals "
+            "from parents or caregivers, clinicians and physicians\" — PARENTS CAN SELF-REFER. Five "
+            "named referral forms: Face-to-Face, Written, Face-to-Face AND Written, Consultation, "
+            "Re-Open. CONTACT: RJCHC, 325 Wellington St N, Level 2 · 905-521-2100 ext. 77833 · fax "
+            "905-521-4964 · tacinfo@hhsc.ca · Mon-Fri 07:30-17:30 · appointment changes 905-521-2100 "
+            "ext. 44446. CURRENCY: per-URL sitemap lastmod 2025-12-16, corroborated independently "
+            "by the ministry's communication_aids_vendors_en_march_2026.csv (resource last_modified "
+            "2026-03-25), which registers Hamilton Health Sciences Corp under Communication Aids as "
+            "both a Clinic and an Individual Authorizer. A duplicate adult-path page exists at "
+            "/areas-of-care/medicine-and-complex-care/clinics/technology-access-clinic. ⚠ THE "
+            "REGISTRY'S ADDRESS (237 Barton St E) IS THE CORPORATE ADDRESS AND MUST NEVER BE GIVEN "
+            "TO A FAMILY AS AN RJCHC ADDRESS — see the loc_rjchc depth edit."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_cschn_ergotherapie",
+        "name": "Services d'ergothérapie — Centre de santé communautaire Hamilton/Niagara (francophone occupational therapy)",
+        "short_name": "CSCHN ergothérapie",
+        "plain_language_summary": (
+            "Occupational therapy in French, in Hamilton, for francophone adults 18 and over — and "
+            "you do not have to be a patient of the health centre to use it. It covers home safety "
+            "and mobility assessment, help getting mobility equipment such as canes, walkers and "
+            "wheelchairs funded, memory and cognitive assessment, chronic pain management, and "
+            "navigation into home care and community services. By appointment: Karine Wibrin, OT "
+            "Reg. (Ont.), 905-528-0163 extension 3236."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Centre de santé communautaire Hamilton/Niagara",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "physical_disability|mental_health|any",
+        "diagnosis_gate_notes": (
+            "The gate is language plus age, not diagnosis. Verbatim: \"Admissibilité : Toutes les "
+            "personnes francophones des régions de Hamilton et du Niagara, client ou non de "
+            "l'équipe médicale du CSCHN.\" — OPEN TO NON-CLIENTS, which is the unusual part; you do "
+            "not have to register with the health centre first. Age, verbatim: \"Pour qui : Le "
+            "programme s'adresse aux adultes 18 ans et plus\". The disability hook is the service "
+            "list itself: \"Évaluation de la mobilité et sécurité à domicile · Assistance pour "
+            "l'obtention d'équipement d'aide à la mobilité (cannes, marchettes, fauteuils roulants, "
+            "etc.) et équipement de sécurité à domicile · Évaluation cognitive (troubles de "
+            "mémoire) · Éducation de gestion de la douleur chronique et hygiène posturale · "
+            "Navigation des soins à domicile/services communautaires\"."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "⚠ COST IS NOT STATED ON THE OT PAGE and must not be flattened to \"free\". The best "
+            "available evidence is ORGANISATION-LEVEL: hnhbhealthline 179879 records \"Fees: Free\" "
+            "for CSCHN as a whole (last completely updated 2026-06-09). Carry it as \"the "
+            "organisation's services are recorded as free; the OT page itself does not state a "
+            "fee\"."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://cschn.ca/clinique-medicale/services-dergotherapie/",
+        "amount_url": "",
+        "eligibility_url": "https://cschn.ca/clinique-medicale/services-dergotherapie/",
+        "apply_url": "https://cschn.ca/clinique-medicale/services-dergotherapie/",
+        "contact_url": "https://cschn.ca/apercu-des-services/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "LAYER 1 CARRIED ZERO FRANCOPHONE HEALTH SERVICES BEFORE THIS ROW. The organisation's "
+            "own gate is language, not disability (see loc_cschn_hamilton, where that disposition "
+            "is recorded); THIS PROGRAMME is where the disability hook lives, which is why the "
+            "programme ships and the organisation ships only as its provider row. ROUTE, verbatim: "
+            "\"Tous nos services individuels sont sur rendez-vous.\" Phone the Hamilton extension, "
+            "or complete the Formulaire de demande de services if you are not already a client. "
+            "CONTACT — HAMILTON ONLY: Karine Wibrin, OT Reg. (Ont.), 905-528-0163 ext. 3236, 1320 "
+            "rue Barton Est, Hamilton ON L8H 2W1, toll-free 1-866-437-7606, fax confidentiel "
+            "905-528-9001. ⚠ THE WELLAND COUNTERPART (Jini Joo, OT Reg. (Ont.), 905-734-1141 ext. "
+            "2251) IS RECORDED HERE SO IT IS NOT PUBLISHED TO A HAMILTON FAMILY BY MISTAKE. THE "
+            "PAGE POSITIONS ITSELF AS A ROUTE INTO ADP — its own Resources block links "
+            "\"Programme d'appareils et accessoires fonctionnels\", so wire this to the carried ADP "
+            "rows. RELATED at the same centre: \"Gardez l'équilibre\", falls-prevention exercise "
+            "and education groups with an occupational therapist, 55+. ⚠ DO NOT REPEAT \"RLISS\" "
+            "ANYWHERE — CSCHN's older catchment prose still names the dissolved LHIN structure; it "
+            "did not appear on the OT page loaded 2026-08-20, but the wording survives elsewhere on "
+            "the site. ⚠ NAME VARIANT: the hnhbhealthline record calls this \"Occupational Therapy "
+            "Services (Progression)\"."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    # ═══════════ THE HOSPITAL LAYER (RJCHC / HHS / MCH) ═══════════
+    {
+        "program_id": "prog_rjchc_childrens_dev_rehab",
+        "name": "Children's Developmental Rehabilitation Program (Ron Joyce Children's Health Centre)",
+        "short_name": "Children's Developmental Rehab",
+        "plain_language_summary": (
+            "Hospital-based rehabilitation for Greater Hamilton children and youth from birth to 19 "
+            "whose neurological or developmental condition limits what their body can do — "
+            "everything from serial casting and splinting to a Motion Lab, feeding programs, "
+            "learn-to-skate, social thinking groups and a Moving on Teen Independence Program. "
+            "905-521-2100 ext. 77950, at 325 Wellington Street North."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences — Ron Joyce Children's Health Centre",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "0", "age_max": "19", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "physical_disability|developmental_disability|any",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"provides services to children and youth from birth to 19 years old who "
+            "experience functional limitations due to neurological or developmental issues in the "
+            "Greater Hamilton Area.\" The gate is functional limitation from a neurological or "
+            "developmental cause — not a named diagnosis."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "⚠ COST IS NOT STATED ANYWHERE ON THE PAGE. Do not write \"free\". A phone question."),
+        "application_lifecycle": "ongoing_reimbursement", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/",
+        "apply_url": "",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "CONTACT: 905-521-2100 ext. 77950; Therapeutic Recreationist ext. 74482; RJCHC, 325 "
+            "Wellington St N. THE SERVICE LIST IS UNUSUALLY CONCRETE and is the useful part: "
+            "balance bike training · choir · climbing wall, scootering and magic group · constraint "
+            "therapy · feeding programs · Motion Lab · Moving on Teen Independence Program · "
+            "occupational therapy groups (early hands) · pressure mapping · recreational therapy, "
+            "learn to skate · serial casting · splinting · social thinking groups · speech groups · "
+            "Youth Advisory Committee · 24-hour postural care. ** THE PAGE'S RECREATION BLOCK "
+            "ROUTES FAMILIES TO MONEY, and none of it was in the sweep. Verbatim: \"City of "
+            "Hamilton Recreation Fee Assistance Program: Acts as a broker for families who require "
+            "assistance to financially access recreation programs in the community – Up to $100 "
+            "(sports, music, art or dance). Contact Pat Mitchell: 905-546-2424 ext 4569\" — that is "
+            "the carried prog_hamilton_rap, with a named contact we did not have. And: "
+            "\"Recreational Choices Program through Easter Seals: Easter Seals will pay up to $250 "
+            "per child registered to attend a recreational summer program. Application must be "
+            "received by July 1st each year.\" A HARD ANNUAL DEADLINE, currently uncarried — flag "
+            "it every spring. Also named: Jump Start (Canadian Tire) via \"Warren Oda (City of "
+            "Hamilton) 905-546-2424 ext. 1395\", KidSport, the Hamilton Accessible Sports Council, "
+            "the Ontario Wheelchair Sports Association, the free Hamilton Paracycling Training "
+            "Program, and Community Living Hamilton's Cool Teen Summer Activities (ages 12-17). "
+            "⚠ CURRENCY IS THE WEAK LEG — confidence medium: per-URL sitemap lastmod 2025-01-15 is "
+            "a bulk-migration date and should be treated as undated, and the page still links a "
+            "\"Community Camps 2019\" item."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_rjchc_infant_parent",
+        "name": "Infant-Parent Program (Ron Joyce Children's Health Centre) — Hamilton's Infant and Child Development Program",
+        "short_name": "Infant-Parent Program",
+        "plain_language_summary": (
+            "Hamilton's infant and child development service, for families with children 0 to 30 "
+            "months. Developmental screening and assessment, speech-language consultation, home "
+            "visits and parenting groups — and you can refer your own child, no doctor's note "
+            "needed. Workshops need no referral at all. 905-521-2100 ext. 77406 or ipp@hhsc.ca. "
+            "In-person workshops include transportation help and limited on-site childcare, which "
+            "is often what decides whether a parent can actually get there."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences — Ron Joyce Children's Health Centre",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "0", "age_max": "2", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|any",
+        "diagnosis_gate_notes": (
+            "⚠ THERE IS NO DISABILITY OR DIAGNOSIS CRITERION ON THE HOSPITAL'S PAGE. What it "
+            "states is scope, verbatim: \"The Infant-Parent Program provides a variety of services "
+            "to children 0-30 months old and their families.\" ⚠ THE AGE DISCREPANCY IS REAL AND "
+            "MUST NOT BE AVERAGED: HHS says 0-30 months; the provincial/OAICD band for Infant and "
+            "Child Development Programs is birth to school entry; and HHS's own Circle of Security "
+            "workshop runs to age 6. No source reconciles them. Carry 0-30 months as the local "
+            "intake band, note the provincial band, note the workshop exception, and do not split "
+            "the difference."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Not stated on the page.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/",
+        "apply_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THE ICDP DESIGNATION IS EXTERNAL, NOT ON THE HOSPITAL'S PAGE: HHS titles this only "
+            "\"Infant-Parent Program\" and never uses the provincial name; the designation and the "
+            "catchment both come from the OAICD member directory, which lists \"Infant-Parent "
+            "Program Hamilton\" as the Hamilton member. ROUTE, verbatim: \"Please fill out the "
+            "Family Referral Form and fax (or deliver) it to Ron Joyce Children's Health Centre. "
+            "You are able to fill out this form as a parent/caregiver.\" Workshops need no referral "
+            "— call ext. 77406 or register online. SERVICES: virtual and in-person parenting groups "
+            "and workshops · IN-HOME SESSIONS · developmental assessments and screenings (Ages & "
+            "Stages Questionnaires) · speech-language consultation · information and referral. "
+            "Team: infant-parent specialists, a psychometrist, a psychologist, an SLP. ** THE "
+            "PRACTICAL DETAIL THAT DECIDES WHETHER A CAREGIVER CAN ATTEND, verbatim: \"Our "
+            "in-person workshops include prizes, transportation assistance & limited on-site "
+            "childcare.\" NAMED WORKSHOPS: \"Ready, Set, Smile!\" (60-minute virtual) · \"Circle of "
+            "Security Parenting Group\", 8 sessions, \"for moms, dads and, caregivers of children "
+            "up to 6 years of age\" · \"Treasuring Your Toddler, Taming Their Tantrums\". CURRENCY "
+            "IS STRONG AND BETTER THAN THE SITEMAP: the page publishes future-dated 2026 sessions "
+            "(15 July 2026; eight weekly Friday sessions 11 September to 30 October 2026; Wednesday "
+            "afternoons 16 and 23 September 2026); per-URL sitemap lastmod 2026-04-17. REFRESH "
+            "TRIGGER: those dated session lists turn over each term — carry the shape, not the "
+            "calendar. Contact: ext. 77406, ipp@hhsc.ca, fax 905-521-7953, RJCHC 325 Wellington St "
+            "N Level 2."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_hhs_adult_wheelchair_seating",
+        "name": "Adult Complex Wheelchair and Seating Clinic (Hamilton Health Sciences)",
+        "short_name": "Adult Wheelchair & Seating Clinic",
+        "plain_language_summary": (
+            "The Hamilton clinic that prescribes power and manual wheelchairs and custom seating, "
+            "and whose occupational therapists are registered to authorise Assistive Devices "
+            "Program funding and fill in the forms for you. Two things worth knowing before you "
+            "go: if you are on ODSP you are fully covered for most equipment, and you get to "
+            "choose your vendor unless you need a power chair with tilt, recline or power legs — "
+            "then the Ministry picks. 905-521-2100 ext. 77128."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "physical_disability|any",
+        "diagnosis_gate_notes": (
+            "No diagnosis gate is published. The service is defined by need, verbatim: \"This "
+            "service focuses on the prescription of power wheelchairs, manual wheelchairs, and "
+            "postural seating supports (modular and custom), including facilitating access to "
+            "funding through the Assistive Device Program.\" Its care list includes \"Assistive "
+            "Device Program application authorization\"."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "⚠ THE TWO FACTS A FAMILY WILL NOT OTHERWISE BE TOLD, both verbatim. (1) \"ADP covers a "
+            "percentage of the cost and you are responsible for the balance. If you need help "
+            "paying for the balance on your prescribed equipment, you are encouraged to identify "
+            "possible community agencies or resources and to request funding applications from "
+            "them. The clinic can provide you with supporting documentation to help with your "
+            "application. CLIENTS WHO ARE ODSP RECIPIENTS ARE FULLY COVERED FOR MOST EQUIPMENT.\" "
+            "A direct ADP × ODSP interaction. (2) \"As a client of the clinic, you will be asked to "
+            "identify a vendor with whom you wish to work. The only exception to this choice is if "
+            "you require a power chair with powered seating options (tilt, recline, power legs) in "
+            "which case you are limited to the vendor selected by the Ministry of Health.\""),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/",
+        "apply_url": "",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ CATCHMENT IS NOT PUBLISHED AND NO CATCHMENT STRING IS WRITTEN HERE. The page states "
+            "a location, not a service area — and its sibling clinic (the Technology Access Clinic) "
+            "DOES publish one, so this is a real asymmetry, not a site convention. Record: "
+            "catchment not published; the clinic is located at RJCHC, 325 Wellington St N, Hamilton. "
+            "THE OTs ARE THE AUTHORISERS, verbatim: \"The OTs in the seating clinic are registered "
+            "authorizers for ADP and will complete the funding forms for you.\" Staffed by OTs "
+            "registered with the College of Occupational Therapists of Ontario plus an OTA/PTA. "
+            "⚠ RELOCATION, STILL POSTED AND NOT AN ERROR: \"Please note, the Adult Complex "
+            "Wheelchair and Seating Clinic has moved across Wellington Street to the Ron Joyce "
+            "Children's Health Centre.\" The ADULT clinic now sits inside the CHILDREN'S centre — "
+            "do not let anyone \"fix\" this. CONTACT, new and much better than a switchboard: "
+            "RJCHC, 325 Wellington St N, Level 1, inside the Prosthetics & Orthotics Clinic · "
+            "905-521-2100 ext. 77128 · fax 905-577-8231 · 08:30-16:30. PREPARATION INSTRUCTIONS "
+            "WORTH SURFACING: wear form-fitting clothing; bring information about your current "
+            "wheelchair; bring someone if you need help with toileting or remembering details; "
+            "\"we have a ceiling lift and are prepared to transfer you as needed\". ⚠ REGISTRY "
+            "CAVEAT, stated plainly: HHS appears in the ministry's mobility_devices file under "
+            "SEATING ONLY — not Ambulation Aids, Manual Wheelchairs or Power Wheelchairs, whose "
+            "Hamilton rows are commercial vendors. The registry publishes VENDORS, not mobility "
+            "AUTHORISERS, so it cannot corroborate the authoriser role; only this page can. "
+            "Currency: per-URL sitemap lastmod 2025-01-15 is a bulk-migration date; the live "
+            "relocation notice is the better signal."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_hhs_audiology_clinic",
+        "name": "HHS Audiology Clinic (Ron Joyce Children's Health Centre)",
+        "short_name": "HHS Audiology Clinic",
+        "plain_language_summary": (
+            "The hospital audiology clinic at 325 Wellington Street North — the regional diagnostic "
+            "centre for the Infant Hearing Program, and a full testing and hearing-aid service for "
+            "all ages. Your doctor has to make the referral; you cannot book it yourself. The "
+            "hearing test is paid by OHIP. Hearing aids are not: the Assistive Devices Program pays "
+            "$500 toward one aid and $1,000 toward two, and you pay the rest. 905-521-7951."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory|any",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"The HHS Audiology Clinic is a full service clinic that provides testing "
+            "and dispensing, for people of all ages\" and — an explicit accommodation statement "
+            "worth surfacing — \"Our audiologists are qualified to serve clients of all ages, "
+            "including those with physical, developmental and emotional issues.\" ⚠ TWO DIFFERENT "
+            "CATCHMENTS ON ONE PAGE AND THE DISTINCTION MATTERS: \"We are the regional diagnostic "
+            "centre for the Infant Hearing Program for Hamilton, Brantford, Niagara, Haldimand and "
+            "Norfolk\", but for general referral \"We serve anyone in Ontario.\""),
+        "typical_annual_value_low": "500", "typical_annual_value_high": "1000",
+        "typical_annual_value_notes": (
+            "Verbatim, and the split is the useful part: \"You do not have to pay for the hearing "
+            "test. It is paid for by OHIP.\" But \"The cost of a hearing aid is not covered by "
+            "OHIP. Most people will receive funding through the Assistive Devices Program, a "
+            "government program, which will pay $500 towards the cost of one hearing aid and $1000 "
+            "for the cost of two hearing aids.\" Other funders named: Social Services, Veterans "
+            "Affairs Canada, WSIB. ⚠ THE 40-DAY TRIAL AND ITS TRAP, verbatim: \"you will be able to "
+            "try the hearing aids for 40 days... you may return the hearing aids for exchange or "
+            "credit if the hearing aids do not seem to be helping your hearing. There is no cost to "
+            "exchange the hearing aids, but if you return them, the hearing aid deposit is "
+            "non-refundable.\" A deposit is taken at ordering and the balance is due at fitting."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/",
+        "amount_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/",
+        "apply_url": "",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE ROUTE IS PHYSICIAN-GATED — A PARENT CANNOT SELF-REFER, verbatim: \"It is easy to "
+            "arrange a referral and an appointment in audiology. Please ask your family doctor to "
+            "call our department or fax in a referral.\" A TAX FACT WORTH SURFACING, verbatim: "
+            "\"You will be provided with the paperwork that can be submitted to your insurance "
+            "company or for your income taxes, as hearing aids may be claimed as a medical "
+            "device.\" A TRUST SIGNAL WORTH CARRYING: \"You will not feel pressured to buy. Our "
+            "certified audiologists do not receive any money from hearing aid sales.\" CONTACT: "
+            "RJCHC, 325 Wellington St N, Level 2 · 905-521-7951 · fax 905-521-4994 · Mon-Fri "
+            "08:00-16:30, CLOSED 12:00-13:00. ** THE TWO-ROLE INTERACTION IN THE INFANT HEARING "
+            "PROGRAM, and neither body's page states both: ASCY holds the IHP LEAD-AGENCY "
+            "designation (loc_ascy, prog_central_south_infant_hearing); HHS Audiology is the "
+            "regional DIAGNOSTIC centre. Two different roles in one programme. CURRENCY: per-URL "
+            "sitemap lastmod 2025-11-18, corroborated by hearing_aids_vendors_en_march_2026.csv "
+            "(resource last_modified 2026-03-25) listing Hamilton Health Sciences Corp at \"237 "
+            "Barton St E., c/o RJCHC\". A duplicate adult-path page exists at "
+            "/areas-of-care/medicine-and-complex-care/clinics/audiology-clinic."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_mch_cymh_outpatient",
+        "name": "McMaster Children's Hospital — Child and Youth Mental Health Outpatient Clinic",
+        "short_name": "MCH CYMH Outpatient",
+        "plain_language_summary": (
+            "Hospital outpatient mental health assessment and treatment for children and youth up "
+            "to their 18th birthday, at two sites — McMaster Children's Hospital and Ron Joyce "
+            "Children's Health Centre. If you live in Hamilton you get more than a family from the "
+            "surrounding region does: clinical outreach and psychological testing are Hamilton-only. "
+            "905-521-2100 ext. 77621. Expect a 20 to 30 minute questionnaire by email before the "
+            "first visit, which itself runs one to two hours."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences — McMaster Children's Hospital",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "0", "age_max": "17", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"These services are available to children and youth, up to their 18th "
+            "birthday.\" NO diagnostic or disability criterion is stated — the gate is a presenting "
+            "mental-health need. In scope on the same basis the project already carries "
+            "loc_lynwood_charlton and loc_stjoes_dual_diagnosis."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Cost not stated. An OHIP card is required in person; \"not needed for virtual care\"."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/",
+        "apply_url": "",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "** THE HAMILTON-VS-REGIONAL SERVICE SPLIT IS THE REASON THIS ROW EXISTS, and it is "
+            "invisible from the parent page. Verbatim: \"Outpatient Services for City of Hamilton "
+            "Residents — These services are available to children and youth, up to their 18th "
+            "birthday, that live in the city of Hamilton: Mental Health Consultation and Assessment "
+            "· Individual, Family, and Group Treatment · Clinical Outreach Services · Psychological "
+            "Testing and Consultation Services · Brief Intervention Services\" versus \"Regional "
+            "Outpatient Services — These services are available to children and youth that live in "
+            "the region of Niagara, Haldimand, Brant, Burlington and Norfolk: Mental Health "
+            "Consultation and Assessment · Individual, Family, and Group Treatment · Brief "
+            "Intervention Services\". A HAMILTON FAMILY GETS CLINICAL OUTREACH AND PSYCHOLOGICAL "
+            "TESTING THAT A BURLINGTON FAMILY DOES NOT. ⚠ TWO SITES, NOT ONE: \"McMaster Children's "
+            "Hospital, 1200 Main St W, Hamilton ON L8N 3Z5, Level 3, Section G (Red)\" and \"Ron "
+            "Joyce Children's Health Centre, 325 Wellington St N, Hamilton ON L8L 0A4, Level 3\". "
+            "⚠ CONTACT CORRECTION: ext. 44446 does NOT appear on this page — it is the "
+            "appointment-change line on the Technology Access Clinic page. This clinic publishes "
+            "ONE number for both jobs, ext. 77621: \"For Outpatient Services at the Ron Joyce "
+            "Children's Health Centre call 905-521-2100 ext. 77621\" and \"If you have lost the "
+            "link, call us at (905) 521-2100 x. 77621 and we will resend the email.\" ⚠ THE "
+            "REFERRAL ROUTE IS UNSETTLED AND MUST NOT BE INVENTED. The page names a \"Mental Health "
+            "Consultation Referral Form\" and referral information via Access & System Navigation, "
+            "but DOES NOT STATE WHO MAY REFER. Do not write \"self-referral\" or \"physician "
+            "referral\" — neither is evidenced. A phone question is open on ext. 77621: can a "
+            "parent refer directly, or must it come from a physician or from Contact Hamilton? "
+            "PRACTICAL FACTS: the pre-visit email questionnaire is mandatory and takes 20-30 "
+            "minutes; the first visit runs 1-2 hours; virtual or in-person is the family's choice; "
+            "interpreters are arranged if you tell the scheduler; check in on the 1st floor at "
+            "Central Registration & Scheduling, then take the lift to the 3rd floor. AN ATTENDANCE "
+            "RULE WITH TEETH, verbatim: \"Patients who frequently cancel or fail to attend their "
+            "appointments may not be able to continue receiving service\" — give 24-48 hours "
+            "notice. ENTITY LEG: the page credits \"the Lynwood Charlton Centre (Hamilton's Lead "
+            "Agency) Youth and Family Engagement\" teams as co-creators, which is a live tie to the "
+            "carried loc_lynwood_charlton. Currency is the weak leg — sitemap lastmod 2025-01-15 is "
+            "a bulk-migration date; the co-authorship credit to the current lead agency is the "
+            "better signal."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_mch_cymh_day_treatment",
+        "name": "McMaster Children's Hospital — Child and Youth Mental Health Day Treatment",
+        "short_name": "MCH CYMH Day Treatment",
+        "plain_language_summary": (
+            "A voluntary four to six week day programme for youth aged 13 to 17 with complex mental "
+            "health challenges — Monday to Friday at Ron Joyce Children's Health Centre, home every "
+            "evening. A Hamilton-Wentworth District School Board teacher is on the team, so "
+            "schoolwork continues and the return to school is planned. Two things families do not "
+            "expect: it adds to existing care rather than replacing it, and under the Health Care "
+            "Consent Act a capable youth of any age can consent for themselves. 905-521-2100 "
+            "ext. 72831."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Hamilton Health Sciences — McMaster Children's Hospital",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "13", "age_max": "17", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"a voluntary, intensive, short-term program for youth aged 13-17 years who "
+            "are experiencing complex mental health challenges that are affecting their ability to "
+            "function at home, in school or work, and in their community\". ⚠ CATCHMENT IS NOT "
+            "STATED ON THIS PAGE. The sibling outpatient clinic's catchment (Hamilton plus "
+            "Niagara/Haldimand/Brant/Burlington/Norfolk) is the nearest evidence and must not be "
+            "asserted as this programme's own."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Cost not stated.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "Health Care Consent Act, 1996",
+        "overview_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/",
+        "amount_url": "",
+        "eligibility_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/",
+        "apply_url": "",
+        "contact_url": "https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THE FRESHEST PAGE IN THE WHOLE HAMILTON BATCH: per-URL sitemap lastmod 2026-08-14, six "
+            "days before verification. ** TWO FACTS A CAREGIVER NEEDS AND CANNOT GET ELSEWHERE. (1) "
+            "SCHOOL CONTINUES, verbatim: \"Our team includes a teacher from the Hamilton Wentworth "
+            "District School Board. Our teacher will work with you and your school to plan how you "
+            "can continue your schoolwork at your own pace while you are at Day Treatment\" — and "
+            "the team will \"Send a letter to your principal explaining why you are not at school, "
+            "and Speak with the school to better understand you and plan your return to school.\" "
+            "(2) THE YOUTH CAN CONSENT FOR THEMSELVES, verbatim: \"The hospital operates under the "
+            "Health Care Consent Act. This Act states that a capable patient of any age can consent "
+            "(agree) to a treatment. The consent of a parent or caregiver is not necessary.\" The "
+            "capacity test is published — the youth must understand the information relevant to the "
+            "decision, understand the consequences of deciding or not, and be able to tell the team "
+            "the decision — with a substitute-decision-maker fallback. And the part caregivers "
+            "feel: \"If you are capable, you have the right to keep your information private from "
+            "anyone you choose, including your parents/caregivers.\" ** IT DOES NOT REPLACE "
+            "EXISTING CARE, verbatim: \"Day Treatment is an adjunct (complimentary) service, "
+            "meaning it adds to and does not replace existing care. Youth continue to work with "
+            "their community-based mental health providers, who remain actively involved in "
+            "treatment planning and follow-up.\" (\"complimentary\" is the hospital's own typo.) "
+            "** ATTENDANCE IS ENFORCED, verbatim: \"If you repeatedly cancel or fail to attend Day "
+            "Treatment, you may be asked to leave the Day Treatment Program.\" SHAPE: \"a 4-6 week, "
+            "group-based program that runs Monday to Friday. Youth attend during the day and return "
+            "home each evening.\" Team: child and youth workers, occupational therapists, social "
+            "workers, teachers. SPACES, worth surfacing to a sensory-sensitive family: multipurpose "
+            "room, classroom, gymnasium, outdoor natural spaces, 3rd floor terrace garden, fully "
+            "equipped kitchen, SENSORY ROOMS WITH ADJUSTABLE LIGHTING. LIMITS OF CONFIDENTIALITY, "
+            "published and worth carrying because families ask: reporting is required if a child or "
+            "youth under 16 is being hurt or at risk; if anyone is in imminent danger; if a "
+            "regulated health professional has been sexually inappropriate; if a court official "
+            "asks for records. HOUSE RULES: no racism, sexism or negative comments about sexual "
+            "identity including on clothing; no violence, aggression, self-harm, bullying, "
+            "threatening, lying or verbal abuse; no substances; \"Romantic relationships are not "
+            "permitted between young people attending Day Treatment.\" ⚠ THE REFERRAL ROUTE IS NOT "
+            "STATED ON THIS PAGE EITHER — same open phone question as the outpatient clinic, or ask "
+            "on ext. 72831. Location: RJCHC, 325 Wellington Street N, 3rd floor."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    # ═══════════ ASCY'S OTHER TWO PROVINCIAL PROGRAMMES ═══════════
+    {
+        "program_id": "prog_central_south_blind_low_vision",
+        "name": "Central South Blind-Low Vision Early Intervention Program (ASCY)",
+        "short_name": "Blind-Low Vision (Central South)",
+        "plain_language_summary": (
+            "Free provincial early intervention for babies and young children who are blind or have "
+            "low vision, delivered locally by ASCY from 26 Arrowsmith Road. It serves Hamilton, "
+            "Niagara, Brant and Haldimand-Norfolk — wider than Hamilton alone. 905-385-7927 "
+            "extension 221, or toll-free 1-866-826-4327."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Affiliated Services for Children and Youth (ASCY), for the Ontario Ministry of Children, Community and Social Services",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "0", "age_max": "5", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "Blindness or low vision, identified in the early years. The provincial programme's own "
+            "eligibility lives on the ministry page; ASCY is the delivery agency for Central "
+            "South."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Provincially funded; free to families.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://ascy.ca/",
+        "amount_url": "",
+        "eligibility_url": "https://www.ontario.ca/page/blind-low-vision-early-intervention-program",
+        "apply_url": "https://ascy.ca/",
+        "contact_url": "https://ascy.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE CATCHMENT RULE THAT BINDS ALL THREE ASCY PROGRAMMES: they have THREE DIFFERENT "
+            "SERVICE AREAS and no row may give them one. Early Words is HAMILTON ONLY; Blind-Low "
+            "Vision and the Infant Hearing Program both reach four counties. A Niagara or Brant "
+            "family sent to Early Words is sent to the wrong door and is correctly served by these "
+            "two. ⚠ AND THE CATCHMENT IS NOT ON THE PROGRAMME PAGE. ASCY's Blind-Low Vision "
+            "programme page contains NO catchment prose at all — storing it as the catchment source "
+            "would be a live 200 that does not evidence the fact built on it. The catchment source "
+            "for this row is ascy.ca's own About block, verbatim: \"Central South Blind Low Vision "
+            "Early Intervention Program, offered in Hamilton, Niagara, Brant, and Haldimand "
+            "Norfolk\". CORROBORATING DATED LEG: ontario.ca/page/blind-low-vision-early-intervention"
+            "-program lists ASCY under the heading \"Hamilton, Niagara, Brant and Haldimand-"
+            "Norfolk\" with 905-385-7927 and toll-free 1-866-826-4327, page Updated 2025-10-15. "
+            "CONTACT: 26 Arrowsmith Road Unit 1, Hamilton · 905-385-7927 ext. 221. "
+            "serves_municipalities is Hamilton for this pass; extend when Niagara and Brant "
+            "disposition their own cells rather than authoring duplicates. ⚠ DO NOT QUOTE ASCY'S "
+            "HOMEPAGE IHP CARD as prose — its region label carries the typo \"Norolk\"; the About "
+            "block is spelled correctly and is what is quoted here."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_central_south_infant_hearing",
+        "name": "Central South Infant Hearing Program (ASCY)",
+        "short_name": "Central South IHP",
+        "plain_language_summary": (
+            "The provincial Infant Hearing Program for Hamilton, Niagara, Brant and "
+            "Haldimand-Norfolk — newborn hearing screening, follow-up, and language development "
+            "support for babies and young children who are deaf or hard of hearing. ASCY is the "
+            "lead agency and the regional office is in Hamilton; the diagnostic testing itself is "
+            "done at the HHS Audiology Clinic. 905-385-7927 or 1-866-826-4327."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Affiliated Services for Children and Youth (ASCY), for the Ontario Ministry of Children, Community and Social Services",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "0", "age_max": "5", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "sensory",
+        "diagnosis_gate_notes": (
+            "Permanent hearing loss identified in infancy or the early years, plus infants at risk "
+            "identified through newborn screening."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Provincially funded; free to families.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://ascy.ca/",
+        "amount_url": "",
+        "eligibility_url": "https://www.ontario.ca/page/infant-hearing-program",
+        "apply_url": "https://ascy.ca/",
+        "contact_url": "https://ascy.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ UNLIKE BLIND-LOW VISION, THIS PROGRAMME'S OWN PAGE CARRIES ITS CATCHMENT, verbatim: "
+            "\"The Central South Infant Hearing Program (CSIHP) serves the Brant, Haldimand-Norfolk, "
+            "Hamilton and Niagara communities. The Regional Infant Hearing Program Office is "
+            "located in Hamilton. The Central South IHP is part of a provincial system of 12 Infant "
+            "Hearing Programs.\" Store the catchment from the programme page for THIS row and from "
+            "ascy.ca's About block for Blind-Low Vision — see the H095 rule recorded on "
+            "prog_central_south_blind_low_vision, and never give ASCY's three programmes one "
+            "service area (Early Words is Hamilton only). CORROBORATING DATED LEG: "
+            "ontario.ca/page/infant-hearing-program lists ASCY under \"Hamilton, Niagara, Brant and "
+            "Haldimand Norfolk\" with 905-385-7927 and 1-866-826-4327, page Updated 2026-07-13 — "
+            "the freshest of the three ministry pages. ** TWO ROLES IN ONE PROGRAMME, and neither "
+            "body's page states both: ASCY holds the LEAD-AGENCY designation; the HHS Audiology "
+            "Clinic (prog_hhs_audiology_clinic) is the REGIONAL DIAGNOSTIC CENTRE for Hamilton, "
+            "Brantford, Niagara, Haldimand and Norfolk. A family told only \"go to ASCY\" will not "
+            "know where the test happens. CONTACT: 26 Arrowsmith Road Unit 1, Hamilton, "
+            "905-385-7927. serves_municipalities is Hamilton for this pass; extend when the other "
+            "counties disposition their own cells."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
+
+# ═══════════ COMMUNITY LIVING HAMILTON'S PROGRAMME LAYER ═══════════
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_clh_passport_ssah_fund_mgmt",
+        "name": "Passport and SSAH Fund Management (Community Living Hamilton)",
+        "short_name": "CLH fund management",
+        "plain_language_summary": (
+            "Community Living Hamilton will manage your Passport or Special Services at Home money "
+            "for you — and, crucially, it fronts the cost of eligible purchases and handles the "
+            "claims, so you are never left paying out of pocket and waiting to be paid back. The "
+            "fee is 10% of what you spend, for Passport. Ask separately about SSAH; no SSAH fee is "
+            "published. 905-528-0281 extension 262."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Community Living Hamilton",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "prog_passport_full", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "The gate is holding MCCSS individualised funding — Passport or SSAH — which is itself "
+            "developmental-disability gated. Verbatim: \"help you make the most of your Passport or "
+            "Special Services at Home (SSAH) funding\". Passport is 18+, SSAH is 0-17, so THIS ROW "
+            "SPANS BOTH SIDES OF THE 18 TRANSITION, which almost nothing else does."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "It is a fee, not a benefit. Verbatim: \"Passport fund management services is offered "
+            "at fee of just 10% of the total cost of funds spent, making it a flexible option that "
+            "adapts to your actual usage.\" ⚠ DO NOT GENERALISE THE 10%: the page prices PASSPORT "
+            "fund management only. It names SSAH in the same breath and publishes no SSAH fee. "
+            "Write \"10% for Passport fund management; ask about SSAH\"."),
+        "application_lifecycle": "ongoing_reimbursement", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/",
+        "amount_url": "https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/",
+        "eligibility_url": "https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/",
+        "apply_url": "https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/",
+        "contact_url": "https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "** THE SINGLE MOST USEFUL SENTENCE IN THE HAMILTON BATCH, verbatim: \"Community Living "
+            "Hamilton will front the cost of any eligible purchases, programs, and services—and "
+            "handle all the paperwork and claims—so you're never stuck paying out of pocket or "
+            "navigating the process on your own.\" PASSPORT IS A REIMBURSEMENT PROGRAMME AND A "
+            "FAMILY WITHOUT FLOAT CANNOT USE IT. Cost-fronting is the workaround, and it is the "
+            "answer to \"we were approved but we can't afford to pay first\". ROUTE: Coordinator of "
+            "Community Resources, 905-528-0281 ext. 262; the page also points to the Passport One "
+            "website for building your own plan. ⚠ CLH'S E-MAIL DOMAIN IS clham.com, NOT "
+            "communitylivinghamilton.com — info@clham.com (decoded from the site's Cloudflare "
+            "data-cfemail obfuscation). Fax 905-528-5156. HAMILTON HAS THREE PASSPORT/SSAH FUND "
+            "MANAGERS and only this one publishes a price: Community Living Hamilton (10%), Beth "
+            "Tikvah Foundation (loc_beth_tikvah_hamilton, no fee published) and S.A.I.L. "
+            "(loc_sail_special_needs, no fee published). The comparison a family most wants is the "
+            "one nobody can make. ⚠ CURRENCY IS THE WEAKEST LEG IN THE CLH CLUSTER — no date on the "
+            "page itself; the org-wide dated artifacts are a 2026-2029 Strategic Plan and a 2025-26 "
+            "Annual Report uploaded 2026/07."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_clh_respite_charlton",
+        "name": "Adult Respite and Child & Youth Respite, Charlton site (Community Living Hamilton)",
+        "short_name": "CLH Charlton respite",
+        "plain_language_summary": (
+            "Overnight and weekend respite at Community Living Hamilton's Charlton site — two "
+            "streams, and they are reached through two different agencies. For adults, the referral "
+            "comes from Developmental Services Ontario on 1-877-376-4674. For children and youth it "
+            "comes from Contact Hamilton on 905-570-8888. Weekend day respite runs for ages 6 to "
+            "18; overnight respite runs to 21. Both streams can also be bought fee-for-service with "
+            "Passport or SSAH money, but no rate is published — ask on 905-528-0281."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Community Living Hamilton",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "6", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Adult stream, verbatim: \"Adult Respite offers just that: peace of mind for families, "
+            "and a fun, enriching experience for adults with developmental disabilities.\" Child "
+            "and youth stream, verbatim: \"Caring for a child with an intellectual or developmental "
+            "disability can be deeply rewarding, but it also comes with extra responsibilities and "
+            "daily demands.\" AGES: day respite \"for kids aged 6 to 18 ... available on Saturdays "
+            "and Sundays throughout the year\"; overnight \"Open to children and youth aged 6 to 21, "
+            "overnight respite includes meals, activities, and 24/7 support ... available on "
+            "weekends, holidays, March break, and over the Summer and Winter breaks\". ⚠ THE "
+            "OVERNIGHT BAND RUNS TO 21, THREE YEARS PAST THE DAY BAND — that keeps a family in "
+            "service through the transition years."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Ministry-funded when accessed by referral. Fee-for-service is available on both "
+            "streams — adult: \"ideal for individuals with Passport funding\"; child and youth: "
+            "\"ideal for families with SSAH funding\" — but ⚠ NO RATE IS PUBLISHED FOR EITHER. A "
+            "phone question is open on 905-528-0281: what is the hourly, per-day and per-overnight "
+            "fee-for-service rate for each stream?"),
+        "application_lifecycle": "ongoing_reimbursement", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://communitylivinghamilton.com/services-supports/for-adults/overnight-childrens-respite-charlton/",
+        "amount_url": "",
+        "eligibility_url": "https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/",
+        "apply_url": "https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/",
+        "contact_url": "https://communitylivinghamilton.com/services-supports/for-adults/overnight-childrens-respite-charlton/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THE STRONGEST SINGLE ANSWER TO \"who provides respite in Hamilton\", and the "
+            "two-doors fact is the part a generic answer gets wrong. ** TWO DIFFERENT DOORS, both "
+            "verbatim. Adults: \"By referral from the Developmental Services Ontario Hamilton – "
+            "Niagara Region office at 1-877-376-4674.\" Children and youth: \"By referral from "
+            "Contact Hamilton at 905-570-8888\". A FAMILY WITH A 17-YEAR-OLD AND A FAMILY WITH A "
+            "19-YEAR-OLD GO TO DIFFERENT AGENCIES. This row is where the carried loc_dsohnr and "
+            "loc_contact_hamilton finally do visible work. ⚠ URL TRAP: the adult page's slug is "
+            "/for-adults/overnight-childrens-respite-charlton/ but the page renders \"Adult "
+            "Respite\" — do not label the stored URL from the slug. ⚠ A DEAD LINK ON CLH'S OWN "
+            "PAGE: the child and youth page routes families to http://contacthamilton.com/main/; "
+            "the carried loc_contact_hamilton stores https://contacthamilton.ca/, which is correct. "
+            "Store ours, not theirs. communitylivinghamilton.com/respite/ 404s. Currency is the "
+            "weak leg — no date on either page; the org's 2026 site rebuild and 2026/07 document "
+            "uploads are the signal."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_clh_in_the_know_on_the_go",
+        "name": "In The Know & On The Go (Community Living Hamilton)",
+        "short_name": "In The Know & On The Go",
+        "plain_language_summary": (
+            "Evening social sessions and day outings for adults and transitional-age youth 18 and "
+            "over with a developmental disability, run by Community Living Hamilton — cooking "
+            "clubs, men's and ladies' nights, coffee socials, and trips out around the city. You "
+            "pay per session, and Passport or SSAH money can pay for it. Single-day outings run "
+            "roughly $60 to $170; eight-week evening sessions run roughly $320 to $680. Register "
+            "per session; 905-528-0281 extension 262."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Community Living Hamilton",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"In The Know & On The Go sessions and outings are available to adults and "
+            "transitional age youth (18+) with a developmental disability and are an allowable "
+            "expense under Passport and SSAH.\""),
+        "typical_annual_value_low": "60", "typical_annual_value_high": "680",
+        "typical_annual_value_notes": (
+            "⚠ CARRY THE SHAPE, NOT THE CALENDAR — the session list turns over every term and a row "
+            "that hard-codes one outing is wrong by October. THE DURABLE FACTS: single-day outings "
+            "approximately $60-$170; multi-week evening sessions approximately $320-$680 for eight "
+            "weeks; all Passport/SSAH-allowable; register online per session. Prices read live on "
+            "2026-08-20 for the autumn 2026 calendar were: Community Kitchen – Foods of the World, "
+            "8 weeks, $680 · Mixed Social 8 weeks $520 · Men's Club 8 weeks $520 · Ladies Night 8 "
+            "weeks $520 · Coffee Social 8 weeks $320; and single-day outings from $60 (Locke Street "
+            "Festival) to $170 (Elvis Tribute & Luncheon). REFRESH TRIGGER: re-read the price band "
+            "each term."),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/",
+        "amount_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/",
+        "eligibility_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/",
+        "apply_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/",
+        "contact_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "WHY IT MATTERS: this is the concrete answer to \"what can I actually spend Passport on "
+            "in Hamilton\" — a question Layer 1 previously answered only in the abstract. CURRENCY "
+            "IS THE STRONGEST IN THE CLH CLUSTER: a live registration calendar with future-dated "
+            "sessions running to 28 November 2026, loaded 2026-08-20. Venue 191 York Blvd and "
+            "around the city. Contact 905-528-0281 ext. 262, info@clham.com."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_clh_dragonfly_adventures",
+        "name": "Dragonfly Adventures (Community Living Hamilton)",
+        "short_name": "Dragonfly Adventures",
+        "plain_language_summary": (
+            "A summer week-long day programme at 22 Leeming Street, Monday to Friday 8:30 to 3:30, "
+            "$950 a week — and despite the name it is for ADULTS and transitional-age youth 18 and "
+            "over with a developmental disability, not children. Passport and SSAH can pay for it. "
+            "Ask the Manager of Client Services on 905-961-7122."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Community Living Hamilton",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Dragonfly Adventures sessions are available to adults and transitional age "
+            "youth (18+) with a developmental disability and are an allowable expense under "
+            "Passport and SSAH.\" ⚠ A NAME-VS-ELIGIBILITY TRAP THAT RUNS THE OPPOSITE WAY TO THE "
+            "USUAL ONE: \"Dragonfly Adventures\" reads as a children's camp, so a caregiver of a "
+            "22-year-old would skip it on the name."),
+        "typical_annual_value_low": "950", "typical_annual_value_high": "950",
+        "typical_annual_value_notes": (
+            "$950 per week, Monday to Friday 08:30-15:30, per the programme page. Passport and SSAH "
+            "allowable."),
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/",
+        "amount_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/",
+        "eligibility_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/",
+        "apply_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/",
+        "contact_url": "https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ PHRASED TRUE IN BOTH WINDOWS: this is an ANNUAL SUMMER WEEK-LONG DAY PROGRAMME. As "
+            "at 2026-08-20 its 2026 calendar showed weeks of 10-14, 17-21 and 24-28 August with "
+            "registration open, and 24-28 August was the last session posted. After 28 August 2026 "
+            "the page will show no open sessions until the 2027 calendar posts. DO NOT SHIP THE "
+            "WORDS \"REGISTRATION IS OPEN\" AS A STANDING FACT. REFRESH TRIGGER: 2026-08-28, then "
+            "each spring. KEPT AS A SEPARATE ROW FROM In The Know & On The Go DELIBERATELY: "
+            "different site (22 Leeming St), different manager and phone (905-961-7122, not ext. "
+            "262), different cost model (flat weekly, not per session), different season. A family "
+            "asking \"is there a summer programme for my 19-year-old\" and a family asking \"is "
+            "there something on Thursday evenings\" are asking different questions. FILLS A REAL "
+            "HOLE: Layer 1 carries prog_hamilton_camp_kidaca_support, a CHILDREN'S camp subsidy, "
+            "and nothing for adult or transitional-age summer programming."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_clh_employment_services",
+        "name": "Employment Access Program and Transitional Employment Program (Community Living Hamilton)",
+        "short_name": "CLH employment services",
+        "plain_language_summary": (
+            "Two employment streams at Community Living Hamilton with two different doors. "
+            "Employment Access supports anyone 16 and over with any disability to find work. "
+            "Transitional Employment is for people 18 and over with a developmental disability and "
+            "works through pre-employment training and volunteer placements. So a physically "
+            "disabled 17-year-old qualifies for one and not the other. There is a fully accessible "
+            "Employment Services Centre with computers, a printer and a job board. 905-528-0281, "
+            "info@clham.com."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Community Living Hamilton",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "any|developmental_disability|intellectual_disability",
+        "diagnosis_gate_notes": (
+            "TWO GATES ON ONE PAGE, both verbatim, and the contrast is the whole point. Employment "
+            "Access: \"support individuals aged 16 and up with a disability in finding meaningful "
+            "employment\" — ANY DISABILITY, 16+. Transitional Employment: \"If you're 18 or older "
+            "and have a developmental disability, our Transitional Employment Program can help you "
+            "take the next step toward meaningful work.\" — DEVELOPMENTAL ONLY, 18+. A physically "
+            "disabled 17-year-old qualifies for Employment Access and NOT for Transitional "
+            "Employment; a 19-year-old with a developmental disability qualifies for both. No other "
+            "Layer 1 row makes that distinction locally."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "⚠ COST AND FUNDER ARE NOT STATED ON THE PAGE. Do not write \"free\"."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://communitylivinghamilton.com/services-supports/for-employment/employment-services/",
+        "amount_url": "",
+        "eligibility_url": "https://communitylivinghamilton.com/services-supports/for-employment/employment-services/",
+        "apply_url": "https://communitylivinghamilton.com/services-supports/for-employment/employment-services/",
+        "contact_url": "https://communitylivinghamilton.com/services-supports/for-employment/employment-services/",
+        "last_verified_date": VERIFIED, "confidence": "medium",
+        "notes": (
+            "THE BENEFITS HOOK, verbatim: the Employment Access supports list includes \"Accessing "
+            "financial supports (including ODSP Employment Start-Up Benefits)\" — a direct join to "
+            "the carried ODSP rows. ON SITE: a \"fully accessible Employment Services Centre\" with "
+            "computers, printers, fax, resume software and a job board, plus regular workshops on "
+            "job readiness, interviews, networking, workplace safety and job retention. "
+            "TRANSITIONAL EMPLOYMENT CONTENT: pre-employment training, VOLUNTEER placements, "
+            "practical workshops, one-on-one coaching. ⚠ THE PLACEMENT IS UNPAID VOLUNTEER WORK — "
+            "the honest contrast is prog_goodwill_pathways, where the placement pays minimum wage. "
+            "CONTACT: Community Placement Specialists, 905-528-0281, info@clham.com (decoded from "
+            "the page's Cloudflare data-cfemail obfuscation). Currency: current 2026 site, no page "
+            "date — medium confidence, and the cost silence is why."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]

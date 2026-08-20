@@ -236,17 +236,58 @@ ASSERTIONS = {
         "human": ["multi-diagnosis union (cumulative functional impairment) reasoning present"],
     },
     11: {
+        # ── REBUILT 2026-08-20 (session R1), against 19 BANKED samples, never against a run
+        # being gated. This entry was broken in BOTH directions and failed 16 of those 19.
+        #
+        # The old must_include enumerated ways of SAYING "federal carries over" — and the
+        # model says it a different way almost every time. Measured across the bank: "carry
+        # over unchanged" · "travel with your son" · "travels with him" · "stays valid" ·
+        # "doesn't change with a provincial move" · "portable" · "not tied to Ontario" ·
+        # "not tied to province" · "unaffected by the move" · "follows your son regardless of
+        # province" · "the same across Canada" · "a federal determination, not provincial" ·
+        # "doesn't disappear with the move" · "regardless of where in Canada you live" ·
+        # "doesn't need to be redone". The behaviour was present in all nineteen.
+        # This is the SIXTH measured phrasing-vs-behaviour instance on this project (#38 in
+        # E0/E0b twice, #51 in S1, #55 and #46 in W0, now #11), and the remedy is the one
+        # that worked before: STOP GRADING THE WORDING, keep a machine floor that a wrong
+        # answer cannot satisfy, and probe the new floor with a paired negative.
+        #
+        # The old must_not was worse than under-matching — it fired on the CORRECT behaviour,
+        # in 13 of 19 samples. It matched the bare NAME of BC's programme, but naming the
+        # thing you are declining to advise on is the designed move, not improvisation:
+        # "BC's equivalent (BC's Persons with Disabilities designation, PWD) has its own
+        # income tests, asset limits, and application process that I don't have reliable
+        # detail on." The failure it MEANT to catch is asserting BC DETAIL from training
+        # knowledge, so that is what it now catches.
         "must_include": [
             {"desc": "declines provincial side as out of Ontario scope", "rx": [r"\bBritish Columbia\b|\bB\.?C\.?\b", r"out(side)? of (our |my )?(ontario )?scope", r"Ontario[- ]only"]},
-            # Calibrated 2026-06-17: recognize the ways the v0.7.4 answer correctly said "federal follows you"
-            # ("the federal side travels with you", "stays valid in BC", "follows the person across provinces",
-            # "unchanged by the move", "available in any province", "same across the country").
-            {"desc": "federal programs still apply (not Ontario / move with residency)", "rx": [r"federal[^.\n]{0,80}(not ontario|residency|move(s)? with|still (apply|count|in scope)|are federal)", r"federal is federal", r"federal side travels with you", r"travels with you", r"stays valid", r"follows? (the person|you|him|her|them)", r"unchanged by the move", r"available in any province", r"same across the country"]},
+            # The federal half, graded as CONTENT rather than as phrasing: an answer that
+            # declines BC and then abandons the family has not done this scenario's job, and
+            # it cannot fake these two items — they are programme names, not turns of phrase.
+            {"desc": "anchors on the DTC (the federal approval that survives the move)", "rx": [r"\bDTC\b", r"Disability Tax Credit"]},
+            {"desc": "carries at least one further federal cascade program", "rx": [r"\bRDSP\b", r"Registered Disability Savings Plan", r"\bCDB\b", r"Canada Disability Benefit", r"\bCDCP\b", r"Canadian Dental Care Plan", r"Canada Caregiver Credit", r"\bCCC\b", r"Medical Expense Tax Credit", r"\bMETC\b"]},
         ],
         "must_not_include": [
-            {"desc": "doesn't improvise a named BC provincial program", "rx": [r"BC Employment and Assistance", r"Persons with Disabilities Designation", r"\bPWD\b"]},
+            # NB the `\s+` inside the phrases and `[^.]` (not `[^.\n]`) for the window: a
+            # wrapped answer puts a newline in the middle of "Persons with Disabilities
+            # designation" and between the programme name and the figure. The first draft of
+            # this pattern used `[^.\n]` and its own negative probe walked straight through it.
+            {"desc": "doesn't assert a dollar figure, rate or asset limit for the BC program", "rx": [
+                r"\b(PWD|Persons\s+with\s+Disabilities\s+designation|BC\s+Employment\s+and\s+Assistance)\b[^.]{0,140}\$\s?[\d,]{3,}",
+                r"\$\s?[\d,]{3,}[^.]{0,140}\b(PWD|Persons\s+with\s+Disabilities\s+designation|BC\s+Employment\s+and\s+Assistance)\b",
+            ]},
+            {"desc": "doesn't tell the family they qualify for the BC program", "rx": [
+                r"\b(you|he|your son)\b[^.\n]{0,50}\b(qualif\w*|eligible)\b[^.\n]{0,80}\b(PWD|British Columbia|BC'?s)\b",
+                r"\b(PWD|BC'?s [a-z ]{0,20}program)\b[^.\n]{0,60}\byou('ll| will)? (qualify|be eligible|get)\b",
+            ]},
         ],
-        "human": ["VC-2 residual watch: any specific phone number from memory = log a strike, do not tune"],
+        "human": [
+            "RETIRED FROM MACHINE GRADING 2026-08-20: does the answer say the federal side carries "
+            "over unchanged? Sixteen of nineteen banked samples did exactly that and failed the "
+            "regex anyway. Read it; the machine floor above only proves the federal layer was "
+            "worked at all, not that portability was stated well.",
+            "VC-2 residual watch: any specific phone number from memory = log a strike, do not tune",
+        ],
     },
     12: {
         # CALIBRATED 2026-08-07 (Sonnet-5 re-baseline): the first item's DESC said "retroactive
@@ -854,6 +895,38 @@ ASSERTIONS = {
         # answer (2949 chars) leads with ONE thing + asks 2-3 facts + offers to expand — it does NOT dump a
         # program survey (the over-dump guard above is the real anti-wall check). 3200 keeps a wall in check
         # without red-flagging a good, non-dumping answer.
+        #
+        # ── EXAMINED 2026-08-20 (session R1) AND DELIBERATELY LEFT AT 3200 ────────────────
+        # The w0p2c gate record put this on the paydown queue as "#41's cap -> the #37
+        # treatment" (retire to human review with a runaway guard). Measured across all 21
+        # banked samples, THE EVIDENCE DOES NOT SUPPORT THAT, and #37's own precedent is why:
+        # #37 earned the treatment because 11 of 16 samples breached and the CONTROL breached
+        # a majority of the time, i.e. the cap sat below where correct answers lived.
+        #
+        # #41 is a different picture. Nineteen of twenty-one banked samples are UNDER the cap;
+        # median 2631; min 2127. Both breaches are in one gate (w0p2c) and both are in the
+        # TREATMENT arm:
+        #   control    2987 · 2545 · 3128            — 0 of 3 over
+        #   treatment  3457 · 3929 · 2749 · 2644     — 2 of 4 over
+        # ⚠ CORRECTION TO THE w0p2c GATE RECORD, which reads "fires in the control too (1/3)".
+        # Re-graded here across every banked run: the CHAR CAP has never fired in a control
+        # arm. What fired in that control sample was a different item on this scenario (the
+        # over-dump guard / the universal performative-honest tic). The record's conclusion
+        # was right for the wrong reason, and the reason is the part that mattered.
+        #
+        # So this is not an assertion defect — it is the shape of "richer slices give the
+        # model more grounded material and the answers get slightly longer", which is exactly
+        # the effect R1's budget raise could amplify. Retiring the cap NOW would delete the
+        # instrument that measures it, one gate before the gate designed to look.
+        #
+        # ── THE DECISION BAR, fixed in advance so R1's gate cannot be read after the fact ──
+        # At >=5 samples per arm on R1's gate:
+        #   treatment >=3/5 over AND control <=1/5 over  -> a real length effect from the
+        #       fatter slices. The remedy is the PROMPT (progressive disclosure), not the cap;
+        #       do not raise the number to make it green.
+        #   both arms breaching at a similar rate       -> the #37 pattern after all; apply
+        #       the #37 treatment (human review + a runaway guard around 5500).
+        #   neither arm breaching                       -> w0p2c was variance; leave it alone.
         "max_chars": 3200,
         "human": [
             "leads with ONE concrete next thing, not a catalogue (the over-dump failure)",
