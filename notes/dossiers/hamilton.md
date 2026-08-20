@@ -470,3 +470,17 @@ this project has measured one cleanly.**
 **The load-bearing evidence for convergence is the critic's verdict, not the tool-call count**: 2
 evidence-complete new shippable finds against a ≤2 bar, from a fresh Fable agent that had 38 tool calls
 and spent most of them refuting the corrections file rather than hunting rows.
+
+---
+## Addendum (coordinator, 2026-08-19, post-close-out)
+One condition-axis sub-agent landed AFTER the register and dossier were committed:
+`notes/w0p2_pool/hamilton/10_sub_a_conditions.md` — all 24 conditions dispositioned, SIX
+Hamilton-local rows with full evidence blocks (SCIO Hamilton · MODC Young Stroke Survivors ·
+SAM Aphasia · Arthritis Society AREP · HWSRA · Parkinson group), the Hemophilia lead REFUTED
+(a Haliburton camp record + a departing staff member's desk phone), and LDAO-Hamilton a
+verified non-existence. Its records are NOT in hamilton_pool.csv; the build session must
+consume it alongside the register.
+⚠ CONFLICTING VERDICT the build must reconcile: finder 10 dispositioned **Epilepsy South
+Central Ontario** as PHONE (no dated 2025/26 artifact found); this file HARDENS it (dedicated
+Hamilton line 289-639-8393, May-2026 and forward-dated 2026 evidence, no Hamilton street
+address). Reconcile from both files' cited evidence — do not average; read the sources.

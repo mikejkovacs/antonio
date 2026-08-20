@@ -217,3 +217,9 @@
     name, AIRS classification, or target-population tag). This is the quantified form of the
     read-eligibility-never-labels rule: the eligibility field must be read on every record in
     a full enumeration, not reached via disability-term search.
+39. **A finder must never brief its sub-agents against the early-write rule** (measured,
+    Hamilton: a sub-agent was told "do not write repo files, return findings in your final
+    message"; both its hand-off SendMessage calls then failed because the parent had completed,
+    and only the coordinator's overriding early-write instruction saved 24 verdicts). The
+    early-write rule is UNCONDITIONAL and propagates to every level of the tree; a parent's
+    output-hygiene preference never overrides it.
