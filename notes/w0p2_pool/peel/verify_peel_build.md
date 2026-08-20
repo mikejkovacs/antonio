@@ -389,3 +389,206 @@ Program (both partner agencies) · `BUILD-PROGRAM` Children's Therapeutic Respit
 **All four blocked items are closed. None was an absence. Every one of the four changed what we
 would tell a family** — which is the strongest available evidence for the dossier's own §15c rule
 that a bounded absence needs an own-site leg.
+
+---
+
+# PART 2 — Kerry's Place Autism Services: the 46-programme Peel queue, as ONE grouped spec
+
+**The declared residue (dossier §15e) was: "the Kerry's Place 46-programme verification queue
+(3 carried, 43 unverified)." This part discharges it as a single grouped record.**
+
+**Method, and its declared cap.** I loaded the organisation's own catalogue live on **2026-08-20**
+via `kerrysplace.org/wp-json/wp/v2/product`, pulled all **98** programme records with their
+`location`/`age`/`audience`/`format`/`topic` taxonomy terms, resolved the terms against
+`wp-json/wp/v2/{location,age,audience,format,topic}`, and filtered on `location` term **111 = peel**.
+Then I fetched the rendered product page for **every one of the 46** and extracted the published
+`Who is this for?`, `Program Length`, `Regions` and `Cost` fields.
+
+> **⚠ THE CAP, DECLARED. Consuming an enumeration is not verifying every leaf.** The 46 rows below
+> are verified as to **existence, audience, duration, cost and Peel-availability**, all from the
+> provider's own structured surface on one date. They are **not** individually verified for the six
+> tests — no per-programme catchment reasoning, no per-programme currency leg beyond the WP
+> `modified` timestamp, no phone confirmation of a single session. **Ten are verified to the full
+> bar below; the other 36 ship as ONE DEPTH record with the enumeration attached**, and the build
+> must treat them as a catalogue we can quote, not as 36 independently verified rows.
+
+**Count confirmed live: 98 products, 46 Peel-tagged.** The dossier's "46 Peel-tagged vs 3 carried"
+figure is **exact**, re-measured today, twelve months of drift notwithstanding.
+
+## ⚑ The structural finding: this is a fee-for-service catalogue, and that is the headline
+
+Thirty of the 46 carry a **published price**. Kerry's Place is not a free DD service layer in Peel —
+it is largely a **paid programme catalogue**, and the prices are not small.
+
+| price band | n | examples |
+|---|---:|---|
+| **FREE** | 8 | SIL · SAIL · Foundations · Consultation Services · Living Life To The Full · Ready Willing and Able · Transitional Aged Youth · Community Training Initiative |
+| **$60–$260** (recreation / respite / safety groups) | 19 | most 10-week groups at **$220**; the safety ladder and Creating Champions / The Code at **$260**; Games Night and Going Places at **$60** |
+| **$125–$200/wk** (assessment, camp) | 3 | Clinical Information Meeting **$125** · Camp **$200/week** · respite-house user fees **$75 / $150** |
+| **$1,200–$3,300** (clinical and evidence-based curricula) | 8 | Dollars and Sense · Keep Calm and Breathe On · Making Connections · Ready 2 Work **$1,200** · **PEERS® for Adolescents $1,325** · Unstuck and On Target **$1,350** · Getting Ready for Groups **$1,500** · **PEERS® for Young Adults $2,000** · **ABA Summer Camp $3,300** |
+| N/A or individualized | 5 | Children's Respite Flexible Funding · Service Coordination · Individual Clinical Services · Day Supports ("User fees may apply") · Home Share |
+
+**The eight FREE programmes are, without exception, the MCCSS/DSO-funded ones.** The paid ones are
+the groups. For a Peel family this is the whole shape of the answer: the DSO-gated residential and
+support services cost nothing and are rationed by eligibility; the social, safety and relational
+skills groups are open-access and cost $220–$2,000. **Passport funding is the bridge between those
+two facts**, and no row we carry says so.
+
+## ⚑ Three corrections to the record, both sides quoted
+
+### (a) The safety ladder is NOT free
+
+> **Late file (`10_sub_a_axis3_agencies.md`, closing paragraph):** "…and **four free** OAP
+> Foundational Family Service workshops/groups on gender, sexuality and online safety."
+>
+> **The provider's own product pages, 2026-08-20:** **My Safe Life `Cost $260`** · **Home Safety
+> `Cost $260`** · **Online Safety and Video Gaming `Cost $220`** · **Life Skills `Cost $220`**.
+
+Four programmes described as free carry published prices totalling **$960**. This is the single most
+consequential correction in Part 2: telling a caregiver a $260 programme is free is a worse failure
+than not knowing about it.
+
+### (b) Four axis-3 programmes are **Ontario-Wide**, not Peel-delivered
+
+The late file and the register place these at Kerry's Place's Brampton office. Their own `location`
+taxonomy says otherwise:
+
+| record | register id | `location` terms today |
+|---|---|---|
+| Autism, Gender and Sexuality: Understanding the Connection | **P038** | **Ontario-Wide** — *not* `peel` |
+| Letting In: Supporting 2SLGBTQ+ Autistic Youth | L09 | **Ontario-Wide** — *not* `peel` |
+| Queerly Autistic | L11 | **Ontario-Wide** — *not* `peel` |
+| Keeping Safe in a Digital World | L12 | **Ontario-Wide** — *not* `peel` |
+
+**This is a CATCHMENT correction, not a rejection.** Ontario-Wide is *broader* than Peel — a Peel
+family can access all four. But they are **province-wide (largely virtual) offerings, not local
+Brampton delivery**, and the row must say so. The dossier's line that Kerry's Place "carries the
+entire rest of the axis for Peel **from its Brampton office**" is wrong for exactly these four.
+
+**And the sharper version of the same fact:** filtering all 98 products on the `Sexuality` (term 125)
+and `2SLGBTQ+` (term 95) topics returns **seven programmes, of which exactly one is Peel-tagged** —
+*Consultation Services*, a general individualized service that carries nearly every topic term.
+**Kerry's Place has no Peel-tagged programme dedicated to sexuality.** The axis-3 answer for Peel is
+Peel Behavioural Services (paused, DSO-gated, with a seven-category exclusion list) and the PBS
+Social Skills Group (open) — with Kerry's Place supplying **relational-skills** curricula (PEERS) and
+a **personal-safety** ladder, which are adjacent to the axis but are not sexuality education.
+
+### (c) Life Skills is Peel-EXCLUSIVE, and its NEEDS-VERIFICATION can be closed
+
+> **Late file record #10:** `SUGGESTED_DISPOSITION: NEEDS-VERIFICATION`.
+>
+> **Verified 2026-08-20:** `Regions: **Peel**` — the only one of the 46 with a **single-region**
+> tag. *"This 10-week recreation and respite group supports autistic youth and teens **ages 12–17**
+> through engaging activities within the community focused on independence and social connection…
+> Participants will practice real-world skills… grocery shopping, cooking in a kitchen space,
+> visiting the library, and **meeting with local Police/OPP** and other community resources… This
+> group is delivered in partnership between Kerry's Place Autism Services, **Brampton Caledon
+> Community Living, and Town of Caledon**."* `Cost $220` · `2 hours per week for 10 weeks` ·
+> WP `modified` **2026-02-25**.
+
+**CLOSED → BUILD-PROGRAM.** A tri-party municipal/agency programme, unique to Peel, that we carry
+nowhere. It also independently corroborates B1: BCCL is a live delivery partner, not just a name.
+
+## The ten verified to the full six-test bar
+
+All ten: **Entity** = Kerry's Place Autism Services, a registered Ontario autism-services agency with
+a physical Peel office. **URLs** = `kerrysplace.org/product/<slug>/` **200 LOADED-OK 2026-08-20**,
+parent `kerrysplace.org/autism-services-ontario/groups/` **200 LOADED-OK**, catalogue endpoint
+`wp-json/wp/v2/product` **200**. **Catchment** = the programme's own `Regions` field, quoted per row.
+**Contact** = **1-833-77-KERRY / 1-833-775-3779** · `info@kerrysplace.org` · **Brampton office
+178 John St, Suite 300, Brampton ON L6W 2A4, (905) 457-8711**. **Current operation** = WP `modified`
+per row, all 2025–2026, plus live session registration through **My Community Hub**.
+
+| # | programme | quoted eligibility | ages | cost | length | `modified` | verdict |
+|---|---|---|---:|---:|---|---|---|
+| 1 | **PEERS® for Young Adults** (P041) | *"a group program for Autistic adults ages 18 – 35 who want to learn and practice the social skills connected with developing and maintaining both friendships and dating relationships"*; *"overseen by a Registered Behaviour Analyst registered under the College of Psychologists and Behaviour Analysts of Ontario"* | 18–35 | **$2,000** | 16 wk, 1.5 h/wk | 2026-08-04 | **BUILD-PROGRAM** |
+| 2 | **PEERS® for Adolescents** (L03) | *"a group social intervention program for Autistic teens ages 13 – 17"*; Additional Information: *"ASD diagnosis"* | 13–17 | **$1,325** | 14 wk, 1.5 h/wk | 2026-04-06 | **BUILD-PROGRAM** |
+| 3 | **My Safe Life** (L04) | *"for Autistic children ages 5-9 who want to learn the facts about staying safe online and offline"*; *"delivered in partnership between Kerry's Place Autism Services and SophiaSafety"* | 5–9 | **$260** | 10 wk, 2 h/wk | 2026-01-15 | **BUILD-PROGRAM** |
+| 4 | **Home Safety** (L05) | *"for Autistic youth and teens ages 10-14 who want to grow their independence and safety"*; *"All participants will get the Home Alone Safety manual and earn a certificate of completion"*; SophiaSafety partnership | 10–14 | **$260** | 10 wk, 2 h/wk | 2026-01-15 | **BUILD-PROGRAM** |
+| 5 | **Online Safety and Video Gaming** (P040) | *"for Autistic youth and teens ages 10-17 who want to stay safe while using social media, apps and video games"* — cyberbullying, apps, social sharing, online gaming | 10–17 | **$220** | 10 wk, 2 h/wk | 2026-01-15 | **BUILD-PROGRAM** |
+| 6 | **Supporting the Self: A Self-Advocacy Group** (P039) | *"designed to enhance self-knowledge and develop self-advocacy skills in Autistic youth and teens ages 8-12"*; ends with *"a personal profile that they can use to advocate for their needs at school, recreational activities, and in the community"* | 8–12 | **$220** | 10 wk, 2 h/wk | 2026-01-13 | **BUILD-PROGRAM** |
+| 7 | **Life Skills** (L10, closed) | see (c) above — tri-party with **BCCL and Town of Caledon**, **Peel-only** | 12–17 | **$220** | 10 wk, 2 h/wk | 2026-02-25 | **BUILD-PROGRAM** |
+| 8 | **Supporting Adults in Independent Living (SAIL)** | *"community-based, client-centred program offers supportive housing for Autistic persons with dual diagnoses **based in Brampton**. Eligible recipients must be aged **16+ with a mental health and Autism diagnosis**. This service is offered in partnership between Kerry's Place, **Brampton-Caledon Community Living**, and **Services and Housing in the Province (SHIP)**… referrals for this program must go through **Developmental Services Ontario (DSO)**"* | 16+ | **FREE** | ≤10 h/wk | 2025-05-29 | **BUILD-PROGRAM** ★ |
+| 9 | **Children's Respite Flexible Funding** | *"for families living In York Region, Simcoe County, Durham Region, **Peel**, Dufferin, Wellington, And Haliburton, Kawartha & Pine Ridge (HKPR)… from the **Ministry of Children, Community and Social Services** to serve as an enhancement for families to access respite services in their community. **Families can only apply for these funds once a year and there is no guarantee of the availability of these funds in future years.**"* | ≤17 | N/A (it *is* the money) | annual application | 2026-05-07 | **BUILD-PROGRAM** ★ |
+| 10 | **Children's Respite House Program** | *"out-of-home respite services and supports out of **three respite houses** located in Mono-Dufferin Region and the **Brampton-Peel Region**… supports Autistic children and youth **ages 17 and younger**"* | ≤17 | **$75** ≤8 h · **$150** >8 h | varies | 2025-07-29 | **BUILD-PROGRAM** |
+
+### ★ The two that matter most, and why
+
+**SAIL is the single most valuable row in the Kerry's Place queue.** It is *supportive housing* for a
+population we route badly — **dual-diagnosis (mental health + autism) adults 16+** — physically in
+**Brampton**, free, DSO-gated, and delivered jointly by **three organisations we already carry or are
+building**: Kerry's Place, **Brampton-Caledon Community Living** (B1), and **SHIP / Services and
+Housing In the Province** (register **P147**). It is the connective tissue between three rows that
+currently sit unrelated. Note also the **age 16** floor — below the usual adult-services 18 — which is
+a rare and useful exception.
+
+**Children's Respite Flexible Funding is a cash benefit, not a service**, and it behaves like one:
+MCCSS money, Peel-eligible, **once per year**, and it carries its own warning that future
+availability is not guaranteed. It belongs in `programs.csv` with `application_lifecycle: annual`
+and the no-guarantee sentence quoted in the value notes. Nobody in the sweep surfaced it.
+
+### One more that resolves a register item outright
+
+**Service Coordination / Coordinated Service Planning IS Kids Pathways Peel** (register **P154**,
+an `administrator` proposed SHIP). Kerry's Place's own page:
+
+> "Get system navigation help with **Kids Pathways Peel** Service Coordination… This service is
+> available to families of children and youth **18 years and younger** with special needs…
+> Kids Pathways Peel offers children and youth service coordination supports **through a network of
+> Peel community partner agencies including Brampton Caledon Community Living, Child Development
+> Resource Connection Peel, Community Living Mississauga, ErinoakKids Centre for Treatment and
+> Development and Kerry's Place Autism Services**. Contact Us **905-890-9432** or
+> **www.infopeel.ca/kpp**"
+
+That is P154 verified, with its five delivery partners enumerated and a phone number — sourced from
+a *partner's* own site rather than from an index. It also confirms the CDRCP/InfoPeel relationship
+that Part 7's cluster D was asked to resolve.
+
+## The tail — 36 programmes, ONE DEPTH record, enumeration attached
+
+**Disposition: `DEPTH` — a single record on the Kerry's Place provider row carrying the enumeration
+below.** Not 36 rows. The enumeration is the deliverable; it is quotable, priced and dated, and it
+lets an answer say "Kerry's Place runs a 10-week social group for your child's age band at $220"
+without our having verified that specific group.
+
+| programme | who | length | cost | `modified` |
+|---|---|---|---:|---|
+| ABA Summer Camp | Autistic Children/Youth 8-17 | 30 h/wk | $3,300 | 2026-01-13 |
+| Artfully Abstract | Autistic Children/Youth 10-14 | 10 wk, 2 h/wk | $220 | 2026-01-15 |
+| Camp | Autistic Children/Youth 5-17 | 7 h/day | $200/wk | 2026-01-13 |
+| Clinical Information Meeting (CIM) | Caregivers; Supported Persons and Parents/Caregivers | 1 h | $125 | 2026-07-09 |
+| Community Training Initiative | Professionals | 1.5 h | FREE | 2025-06-17 |
+| Consultation Services | Caregivers of Autistic People | individualized | FREE *(available for purchase in non-funded regions)* | 2025-08-10 |
+| Creating Champions | Autistic Children/Youth 14-17 | 2 h/wk | $260 | 2026-01-13 |
+| Day Supports | Autistic Adults 18+ | 2–6 h, weekly | "User fees may apply" | 2024-07-03 |
+| Dollars and Sense | Autistic Children/Youth 12-17 | 10 wk, 1.5 h/wk | $1,200 | 2026-04-06 |
+| Elliott Adult Respite House Program | Autistic Adults 18+ | varies | $75 ≤8 h / $150 >8 h | 2026-06-22 |
+| Empower Her | Autistic Children/Youth 13-17 | 10 wk, 2 h/wk | $220 | 2026-02-05 |
+| F.I.T. (Fostering Independent Teens) | Autistic Children/Youth 10-14 | 10 wk, 2 h/wk | $220 | 2026-01-15 |
+| Foundations | Autistic Adults 18+ | 1–3 h, weekly | FREE | 2025-05-29 |
+| Fun with Flavours | Autistic Children/Youth 6-17 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| FUNdamentals | Autistic Children 4-6 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| Games Night | Autistic Adults 18+ | 2 h/month × 3 months | $60 | 2026-02-11 |
+| Getting Ready for Groups | Supported Persons with Autism 3-17 | 10 wk, 1 h/wk | $1,500 | 2026-04-06 |
+| Goal Getters | Autistic Children 5-9 | 10 wk, 2 h/wk | $220 | 2026-01-15 |
+| Going Places | Autistic Adults 18+ | 2 h/month × 3 months | $60 | 2026-02-11 |
+| Home Share | Autistic Adults 18+ | 24/7 | call | 2024-07-03 |
+| Individual Clinical Services | All ages; caregivers | individualized | "price based on clinical recommendation" | 2026-07-09 |
+| Keep Calm and Breathe On | Supported Persons with Autism 7-17 | 10 wk, 1.5 h/wk | $1,200 | 2026-04-06 |
+| Let's Connect | Autistic Children/Youth 14-17 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| Living Life To The Full | Caregivers; Autistic Adults 18+ | 8 wk, 1.5 h/wk | FREE | 2026-01-13 |
+| Making Connections | Supported Persons with Autism 4-17 | 10 wk, 1.5 h/wk | $1,200 | 2026-04-06 |
+| Out 'N About | Autistic Children 5-9 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| Ready 2 Work | Autistic Children/Youth 14-17 | 10 wk, 1.5 h/wk | $1,200 | 2026-04-06 |
+| Ready, Willing and Able (RWA) | Autistic Adults 18+ | 1 session | FREE | 2026-04-14 |
+| Road to Robotics | Autistic Children/Youth 13-17 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| Service Coordination / CSP (= **Kids Pathways Peel**) | Autistic Children ≤18 (21 if CSP and still in school) | individualized | N/A | 2025-08-10 |
+| Sports and Team Skills | Autistic Children 5-9 | 10 wk, 2 h/wk | $220 | 2026-01-13 |
+| Supported Independent Living (SIL) | Autistic Adults 18+ — *"ASD Diagnosis, DSO Eligible"* | <24 h/day, ≤7 days/wk | FREE | 2025-05-29 |
+| The Code | Autistic Youth 14-17 | 12 wk, 2 h/wk | $260 | 2026-01-13 |
+| Trails with eMOTION | Autistic Children/Youth 5-17 | 10 wk, 2 h/wk | $220 | 2026-04-29 |
+| Transitional Aged Youth — Individualized Support | Autistic Youth 14-18 | 6 h | FREE | 2025-09-17 |
+| Unstuck and On Target © | Supported Persons with Autism 8-11 | 14 wk, 1.5 h/wk | $1,350 | 2026-06-15 |
+
+**Queue disposition: 3 carried → 10 verified BUILD-PROGRAM + 1 DEPTH record covering 36 + 4 moved to
+an Ontario-Wide catchment. The 43-unverified residue item is DISCHARGED.**
