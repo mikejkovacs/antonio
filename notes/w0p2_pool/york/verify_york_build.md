@@ -837,3 +837,111 @@ editions) · **Home on the Hill** (supportive housing shows *"currently full"*).
 *Assembled 2026-08-20 from four verification clusters. Every URL status is that day's, loaded by the
 agent that records it. Every disk claim carries the clock time it was read and was re-derived rather
 than inherited. **No files under `data/`, no prompts and no scripts were edited by this pass.***
+
+---
+
+# CS-7. `prog_hrps_vulnerable_person_registry` — PRECISION EDIT, shipped in the SAME COMMIT as York's Project Lifesaver row
+
+**Coordinator ruling, 2026-08-20: ship the York row, and scope the Halton absence in the same
+commit. Halton's four-leg verification stands untouched; what changes is only the phrasing that
+would otherwise read as programme-dead-everywhere.** This is the Toronto-Renovates
+cross-jurisdiction-asymmetry pattern — *"your municipality has X"* being wrong in one place
+specifically — **applied in reverse: a correct local negative that reads as a global one.**
+
+## Both sides, quoted
+
+**(a) The carried row — `data/programs.csv`, `prog_hrps_vulnerable_person_registry`, `notes` field,
+read `2026-08-20 09:29:59 EDT` and re-read for this spec, verbatim:**
+
+> "Victim Services Unit Coordinator 905-825-4777 ext. 5239 / VictimServices@haltonpolice.ca.
+> Registration is an online portal: name, address, contacts, medical conditions, de-escalation
+> strategies, tendencies and routines, optional photo. W0 verification: **Project Lifesaver Halton
+> (the radio-tracking bracelet in the E0c backlog) is VERIFIED ABSENT — its halton.ca URL dissolves
+> into the parent page, its HRPS URL 404s, it is missing from the fully-enumerated HRPS services
+> menu, and its community-index record carries the directory's retirement disclaimer. This registry
+> is what a family should be pointed to instead.** Verified live 2026-08-17 (W0)."
+
+**(b) The live sources that make the sentence's *reading* false, both loaded by me today:**
+
+> **York Regional Police**, `yrp.ca/reports-and-services/registration-services/project-lifesaver` —
+> **200 LOADED-OK 2026-08-20 09:12**, © 2026 footer, live authorization form at
+> `event.yrp.ca/PLS/authorizationform`: *"Be living with a **cognitive, physical, intellectual or
+> developmental disability, or other condition which may place them at an increased risk of
+> wandering**."* Catchment: *"Reside in York Region."*
+
+> **Caledon Meals on Wheels**, `cmow.org/project-lifesaver/` — **200 LOADED-OK 2026-08-20 09:30**,
+> footer *"Caledon Meals on Wheels © 2026 All Rights Reserved"*, present tense: *"**Project Lifesaver
+> is a partnership between Caledon Meals on Wheels and Caledon and Dufferin OPP.**"* ·
+> *"**Participants must live in Caledon or Dufferin County.**"* · *"The system operates 24/7, 365
+> days a year."*
+
+## ⛔ The finding that makes this more than a phrasing fix
+
+**Disk check, timestamped `2026-08-20 09:30:41 EDT`:** `grep -rin "lifesaver\|caledon meals\|cmow" data/`
+returns **exactly one hit — the Halton `notes` field above.**
+
+**So our entire dataset's only statement about Project Lifesaver is a negative one, written about
+Halton.** And **Caledon is in Peel Region, which we cover.** The sentence therefore mis-answers in
+**two** covered areas, not one — and in Caledon's case there is no competing row at all to correct
+the impression.
+
+## The edit, ready to apply mechanically
+
+**Replace**, inside `notes`, exactly this span:
+
+> "W0 verification: Project Lifesaver Halton (the radio-tracking bracelet in the E0c backlog) is
+> VERIFIED ABSENT — its halton.ca URL dissolves into the parent page, its HRPS URL 404s, it is
+> missing from the fully-enumerated HRPS services menu, and its community-index record carries the
+> directory's retirement disclaimer. This registry is what a family should be pointed to instead."
+
+**with:**
+
+> "W0 verification: **Project Lifesaver has no HALTON delivery** — verified absent on four legs
+> 2026-08: its halton.ca URL dissolves into the parent page, its HRPS URL 404s, it is missing from
+> the fully-enumerated HRPS services menu, and its community-index record carries the directory's
+> retirement disclaimer. **In Halton, this registry is what a family should be pointed to instead.**
+> ⚠ **DO NOT READ THIS AS PROGRAMME-DEAD: Project Lifesaver operates elsewhere in Ontario**, including
+> **York Region (York Regional Police, verified live 2026-08-20)** and **Caledon and Dufferin County
+> (Caledon Meals on Wheels with Caledon and Dufferin OPP, verified live 2026-08-20)**. The absence
+> is a fact about **Halton delivery**, not about the programme."
+
+**Nothing else in the row changes.** `serves_municipalities`, the four-leg evidence, the
+`last_verified_date` of the Halton verification, the annual-expiry rule and the contact block are
+all untouched. **The four legs were correct when written and are correct now; only their scope was
+implicit.**
+
+## Two things the authoring pass must NOT do
+
+1. **⛔ Do not import Caledon's fee into the York row.** CMOW publishes *"$400 to purchase the
+   transmitter; however, a **subsidy may be available for low-income participants**"* and a *"$10
+   monthly fee for transmitter batteries"*. **That is a different operator (CMOW with the OPP) from
+   York's (YRP).** York's page publishes **no fee at all**, and its registry record says only *"set
+   fees"*. **The Caledon figures are calibration for the phone call — "is York's fee this shape?" —
+   and must not appear as a York fact.** Note the shape is why the York fee question matters: the
+   recurring **$10/month battery cost** is the part a family has to sustain, and York's own page
+   already makes battery upkeep the caregiver's obligation.
+2. **⛔ Do not widen the Halton row's catchment to cover Caledon.** Caledon is a **separate
+   programme with a separate operator and a separate catchment** (*"Caledon or Dufferin County"*,
+   which straddles Peel and a county we do not cover). It is a **new Peel row**, not an extension —
+   the same §4A reasoning as the French school boards.
+
+## → Handed to Peel as a lead, not built here
+
+**`prog_peel_project_lifesaver`-shaped row: Caledon Meals on Wheels × Caledon and Dufferin OPP**,
+905-857-7651 / info@cmow.org, catchment *"Caledon or Dufferin County"*, gate *"a history of wandering
+or … deemed by a health care provider as someone that may wander due to cognitive disability or
+impairment"*, $400 transmitter + $10/month batteries with a low-income subsidy, three-step intake,
+24/7 operation, © 2026.
+
+**⚠ Scope caveat for whoever builds it:** the catchment is **wider than Peel** and **narrower than
+Caledon-plus-Peel** — it is Caledon **and** Dufferin County, and **Dufferin is not one of our twelve
+areas**. Model it as a Caledon-scoped row with the Dufferin extension stated, not as a Peel-wide
+programme. **Brampton and Mississauga are not in it.**
+
+**This is critic #3's S3-1 firing for the third time.** S3-1 said: *a category Antonio already ships
+in a sibling area, absent in the area under sweep, discoverable by grepping our own `data/`* — and it
+asked directly, *"does any of Hamilton/Peel/Simcoe lack a VPR row where its police service runs
+one?"* **Project SEARCH was the first miss, York's VPR the second, and Caledon's Project Lifesaver
+is the third — found by a grep of our own data taking eleven seconds.** The sibling-analogue pass
+remains the highest-yield unrun sweep in the wave, and it should now be run against Hamilton, Peel
+and Simcoe rather than named again.
