@@ -245,3 +245,26 @@
     BECAUSE they have no disability gate + 2 genuine verification threads + absences, which
     have no prose by definition). The aggregate number is alarming and wrong; the decomposed
     one is the actionable queue.
+17. **A page can be READ by the sweep and still lose a row on it — extraction misses are a distinct
+    failure class from search misses** (measured, Simcoe: finder 01 loaded the Wasaga Beach transit
+    page to resolve a companion-fare conflict, and the "Visually Impaired (CNIB Card) FREE" line on
+    the same fare table went uncaptured; "visually impaired" appears exactly ONCE across a 308-record
+    register, though three of the area's eight transit systems publish the exemption). **A hunt record
+    proving a URL was loaded is not evidence its contents were harvested.** Cheap mitigation: when a
+    page is opened for one purpose, extract the whole eligibility-bearing table, not the target line.
+18. **In a county with no big-city information infrastructure, third-party CURATED indexes lag reality
+    by 2–5 years IN BOTH DIRECTIONS** (measured, Simcoe): epilepsyontario.org still lists a dead
+    "Simcoe County" agency; Autism Ontario's own Next Steps guides still route families to the
+    LHIN (dissolved 2021+) and to respiteservices.com (dead 2025-04-01) — while the same layer
+    **under-lists live bodies** (a CIOC record withdrawal is not a death; one agency's restricted
+    record sits behind a live site). **Neither direction of a curated index is currency evidence.**
+    It resurrects dead bodies and hides live ones, and a freshness pass that trusts it will re-create
+    what a sweep correctly buried.
+19. **Name the GRAIN of every absence before writing it** (measured twice in one area, Simcoe). Two
+    true enumerations were attached to false conclusions: three complete transit fare tables settled
+    `low_income_transit_fare` "for the service area" when the area runs **eight** systems and the
+    eighth has an income-tested fare; and `nsmhealthline.ca` enumerations settled "Simcoe County"
+    absences when three municipalities sit in the **Central** health region and appear only on
+    `centralhealthline.ca`. **In any area with an internal boundary — two-tier, separated cities, a
+    split health region — an absence is valid only at the grain its source actually covers.** State
+    the grain in the disposition, not just the method.
