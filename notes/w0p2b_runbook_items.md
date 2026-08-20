@@ -232,3 +232,10 @@
 41. **centralhealthline listing pages render TWO alphabetical runs under one heading — the
     restart IS the region boundary** (measured, York: reading them as one list turns 6 in-York
     records into 27). Watch for the A-Z restart on every healthline-family listing page.
+42. **Timestamp the diff — any "X is not on disk" claim older than the last commit is
+    unverified** (measured THREE times in one day, three different agents, one shape: an
+    orchestrator read data/ ten minutes before the fix landed; critic #1 read a register that
+    was mid-fold; critic #2 verified a file's absence eight minutes before its commit). In a
+    repo several areas write concurrently, every negative disk claim carries a read-time, and
+    `git log --oneline -- <path>` is the one-line guard. Annotate a stale claim where it
+    stands; never quietly correct it — the next reader must see the pattern.
