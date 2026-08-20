@@ -146,7 +146,71 @@ each body's own published words, or OPEN.*
 
 # §4. Simcoe's grid disposition lines — drafted, for `notes/coverage_grid_dispositions.csv`
 
-⏳ *Drafted below once the four cells with live dependencies are verified.*
+`audit_coverage_symmetry.py` reports **exactly five UNDISPOSITIONED cells for simcoe** today
+(run 2026-08-20):
+
+```
+  simcoe
+    ** UNDISPOSITIONED housing_stability_fund         filled in 5/6 areas · cmsm
+    ** UNDISPOSITIONED property_tax_relief_disability filled in 5/6 areas · cmsm
+    ** UNDISPOSITIONED low_income_transit_fare        filled in 5/6 areas · either
+    ** UNDISPOSITIONED adapted_inclusive_recreation   filled in 5/6 areas · municipal
+    ** UNDISPOSITIONED homemaking_support             filled in 4/6 areas · cmsm
+```
+
+That is the same five the dossier's §4a handoff table holds, and the count is correct rather than a
+defect: **writing a disposition is a build action, and the sweep was research + critic.** This section
+is the build action, specified.
+
+**⚠ Two of the five answer at a DIFFERENT TIER than the grid predicts, and the grid's tier is a
+hypothesis about how the landscape is organised, not a description of what is there** (dossier §5).
+`homemaking_support` is flagged `cmsm`; in Simcoe it is delivered by a community agency scoped to one
+municipality, and the County does not deliver it at all. `property_tax_relief_disability` is flagged
+`cmsm`; Simcoe needs **up to three instruments** because two of its eighteen municipalities are
+separated cities with their own tax base. Neither is a miss. **Read the landscape, not the label —
+including when the label is ours.**
+
+**Valid dispositions are `row` · `verified-absence` · `not-applicable` · `phone-pending`.** A `row`
+disposition must name row ids that resolve, or the audit rejects it — so every line below is
+conditional on its rows actually being built in the same session.
+
+## The five lines, CSV-ready
+
+*(⏳ PROVISIONAL where a verifier's live check is still outstanding; each line says which.)*
+
+### 1. `housing_stability_fund` → **row**
+⏳ *pending Verifier A's live check of the County's Housing Retention Fund page.*
+
+### 2. `property_tax_relief_disability` → **row**
+⏳ *pending Verifiers A (County instrument / By-law 7071-24) and B (Barrie's deferral).*
+**The shape is already settled and does not depend on the checks:** the area needs up to three
+instruments — the County (upper tier, 16 members), **Barrie** and **Orillia** (single tiers) — and
+**Orillia's s.319 by-law is UNLOCATED.** That is not an absence: the *Municipal Act* obliges it. The
+answer to an Orillia family must be *"the City runs one, ask for it"*, **never** *"there is none"*.
+
+### 3. `low_income_transit_fare` → **row** — the Innisfil row, with the absences named at their grain
+**This is the disposition most likely to be quietly dropped** (an absence takes work and produces no
+row) **and it is the one where dropping it lets the model invent a programme.** The cell is filled in
+5 of our 6 areas, so a model reasoning by analogy from Toronto's Fair Pass will manufacture a Simcoe
+equivalent unless the absences are written down.
+
+```csv
+simcoe,low_income_transit_fare,row,prog_innisfil_fair_transit,<Innisfil Fair Transit page — Verifier B>,2026-08-20,"FILLED IN ONE MUNICIPALITY ONLY. Innisfil's Fair Transit Program is the area's only income-tested fare product: 50% off all rides, exemption from the 30-ride monthly cap, and two free food-bank return trips a month. VERIFIED ABSENCE on three named systems, method = complete published fare tables read end to end and independently re-read by the critic: Barrie Transit (11,120 chars, browser), Orillia Transit/OWLS (5,060 chars), County LINX (WP REST full body) — none publishes an income-tested fare. GRAIN: the service area runs AT LEAST SEVEN separately-governed transit systems, not three; BWG, Mid-Pen, Colltrans and Wasaga Beach are UNSWEPT as of 2026-08-20 and are recorded as unswept, not as absent. Orillia's 'affordable transit initiative' reduced fares are a UNIVERSAL reduction with a published end date, NOT income-tested — it does not fill this cell and must never be presented as though it does. Do NOT read the absence as 'no disability fare': CNIB cardholders ride free on Barrie, Orillia and Wasaga Beach transit, support-person passes exist across the area, and prog_simcoe_linx_support_person is already carried. NAME COLLISION, the reason this find was lost once already: prog_innisfil_fair is Fee Assistance In Recreation, a recreation subsidy from a different department. The two rows must carry disambiguating names."
+```
+⏳ *Verifier B re-confirms the three fare tables and the Innisfil eligibility today; the source URL
+and any movement land here.*
+
+### 4. `adapted_inclusive_recreation` → **row**
+⏳ *pending Verifier B (City of Barrie Inclusion Programs & Services).*
+
+### 5. `homemaking_support` → **row + qualifier**
+⏳ *pending Verifier C (ILS Simcoe).* **Not an absence** — but the qualifier is the whole content of
+the line: ILS Simcoe's Homemaking Program serves *"the Barrie and Area region"* only, and **the County
+does not deliver homemaking at all** (method: the simcoe.ca WordPress REST API, which indexes full
+page *body* text, returned zero hits across all 466 pages and 667 posts, and the County's own division
+page enumerates its five departments exhaustively). Everywhere outside Barrie and area the honest
+route is **Ontario Health atHome**. Finder 02 said FILLED and finder 03 said VERIFIED ABSENCE, and
+**both were right** — what was wrong was the grid's `cmsm` tier for the cell (ADJ-01).
 
 ---
 
