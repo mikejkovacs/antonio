@@ -700,3 +700,140 @@ providers cluster — **the same host, the same block, two different byte counts
 Together with `cilt.ca` returning a **403 today where the sweep measured a 200 of 482 bytes**, the
 conclusion is firm: **block responses vary in size AND in status code, so neither can be used as a
 detector. Only the body content can.**
+
+---
+
+# ⭐ The one thing the build must not get wrong
+
+## FIRST-PARTY IS NOT CURRENT
+
+The sweep's hardest-won rule was *registries are weak for currency; get a first-party dated
+artifact*. **That rule is right and it is not sufficient.** York links **three first-party documents
+as live guidance, with three different vintages, and one of them is actively wrong:**
+
+| document | vintage | status |
+|---|---|---|
+| **Job Search Handbook** — still offers the **Full-Time Employment Benefit** | **2014** (`/CreationDate` 2014-01-27) | **The FTEB ENDED 2025-03-01** for IES sites, and York is one. **REJECT.** |
+| **Vision care fee schedule** — a **2014 MCSS schedule inside a 2016 PDF** | 2014 / 2016 | the sweep called it *"currently published… current"*. **Ship the caps dated.** |
+| **Housing with Supports standards** — the unpublished **$10,000 asset limit** | 2021–22 | ship the figure **with its date attached**, never as a bare current number |
+
+Add to that: `york.ca` returns **`Last-Modified: <now>` on every HTML page** — the header is the
+fetch time, not the edit time, so **no york.ca HTML page can supply a currency date at all**. And
+CHATS's wheelchair rule, quoted on a live path, is a **2021** document.
+
+**The rule the build must carry: DATE EVERY YORK FACT TO ITS OWN DOCUMENT, AND NEVER SHIP A YORK PDF
+AS A BLOCK.** A document is only as fresh as the last time someone re-read it. **This is the exact
+inverse of the Kinark case** — there, a third-party registry outlived a closure; here, a service
+manager's own live-linked document outlives the province's rule change. **Both directions are live in
+York simultaneously, which is why neither "it's a registry" nor "it's first-party" settles anything
+on its own.**
+
+---
+
+# Residue — what this pass did NOT do
+
+**Named, so a truncated pass is distinguishable from a converged one.**
+
+1. **⛔ Ten registry-currency rows were never reached** — **Y081, Y083, Y084, Y085, Y086, Y087,
+   Y088, Y091, Y092, Y093.** They remain `NEEDS-VERIFICATION` on registry-only currency. **Cause:
+   the providers cluster's sub-agent spawn was refused (`Concurrent subagent limit reached`,
+   08:57), so that cluster ran at orchestrator capacity alongside assembly.**
+2. **Twenty SHIP provider rows were not individually re-driven** — Y002 Y004 Y090 Y106 Y108 Y110
+   Y111 Y115 Y203 Y204 Y205 Y209 Y220 Y222 Y229 Y234 Y251 Y270 Y284 Y285 (Y284/Y285 were later
+   driven; the other 18 were not). Same cause.
+3. **Mackenzie Health's five OAP stream pages were not walked**, and correction C4 — *"York-Simcoe
+   Brain Injury Services is a stream inside Mackenzie Health's CBHS, not a free-standing agency"* —
+   stands verified by V1 but its OAP siblings are unswept.
+4. **The YSAN 10-vs-11 membership count is unresolved and must stay so** until YSAN's **own**
+   membership page is read. One member's number against another's is not decisive.
+5. **The Shadow Lake fee ladder and the paused-fund contradiction were not re-verified today** —
+   they stand on finder 14's 2026-08-19 work and are flagged as such rather than restated as
+   verified. My guessed `/camp-fees` path 404s.
+6. **Georgina Island's ODSP Employment Supports delivery-site status remains OPEN** — four
+   independent nulls now. **Do not close it in either direction without a source.** Phone/FOI-shaped
+   (CGIFN 705-437-1337).
+7. **Library systems King, Newmarket and Markham were never tested by anyone** for sensory
+   collections, and **Richmond Hill's enumeration is not reproducible** (JS-rendered).
+8. **`marchofdimes.ca` could not be read by any fetch lane** — so Y271/Y272 hold as
+   **blocked, not negative**, and the MoD toll-free conflict stays PHONE.
+
+---
+
+# Phone ledger — 20 items
+
+**No calls were made.** The full ranked ledgers live in the cluster files
+(`_verify_york_part_V1.md` §PHONE LEDGER, 12 items · `_verify_york_part_V2.md`, 6 items · plus the
+providers items below). **The four that block the most answers:**
+
+1. **Home Repair — Access York 1-877-464-9675 → Housing Services.** Does it still run? Is the cap
+   still **$7,500 / $15,000 lifetime**? What are the current indexed thresholds? Is there a live
+   URL? *Six negative legs and no termination record; the Commissioner holds delegated approval, so
+   a wind-down leaves no paper. **Absence of records is not cancellation.***
+2. **Housing with Supports — which door, and is the home accessible?** Call each of the 21 homes.
+   *Three doors are published and no source names all three; and CMHA says the CHO homes **cannot
+   support wheelchairs**, which york.ca never mentions.* Second call, Access York: **the per diem
+   and personal allowance** — the income test is *defined* in terms of two numbers published
+   nowhere.
+3. **Georgina Revenue — revenue@georgina.ca · 905-476-4301.** Is there a tax-deferral deadline?
+   **Eight towns publish Sept 30 and Georgina publishes none, on its page or its 2026-07 form.**
+   ⚠ **Sept 30 is 41 days out.** *A deadline cannot be inferred from neighbours.*
+4. **Employment Ontario SSM — EOWorks 1-888-353-8140.** Who holds the York SSM contract today? *The
+   only dated artefact gives "April 2022 – March 2024 + 2 years extension", which expired March
+   2026; WCG's own page claims the role in the present tense and is undated.* **Three agents have
+   now hit the same wall on the same document. Do not infer.**
+
+**Providers-cluster phone items:** the **MoD York toll-free** (1-800-**537**-0315 vs
+1-800-**567**-0315 — the conflict is inside CILT's own 2026 guide, not a registry typo; dial both) ·
+**YRP Project Lifesaver's fee** (published only as *"set fees"*; the battery obligation is what the
+question is really about) · **YRP VPR's fee** (not stated anywhere — Halton's is free; do not infer)
+· **Wayne's Cup** (age gate 18-64 vs *"over the age of twenty-one"*; site untouched since 2020) ·
+**Clarico Place** (is the $76/day still current on a © 2024 page?) · **CHATS** (is the Mobility Plus
+carve-out still the rule? — the document is 2021) · **Tony Wong Place** (55+ → 30+ between guide
+editions) · **Home on the Hill** (supportive housing shows *"currently full"*).
+
+---
+
+# Standing lessons this verification earned
+
+1. **First-party is not current** (above). Date every fact to its own document.
+2. **An N-site absence is only as good as its WORST site's method.** Y407's two false absences
+   correlate *exactly* with which page was read. **A mixed-method enumeration is not an
+   enumeration.**
+3. **A negative from a subtree walk must name the subtree it walked.** The YRT Support Person
+   Assistance Card was invisible to a `/fares-and-passes/` enumeration because it lives under
+   `/schedules-and-maps/`.
+4. **A block response varies in size AND status code — only the BODY is a detector.** Measured this
+   run: `marchofdimes.ca` returned a 212-byte 200 to one agent and an 847-byte 200 to another,
+   minutes apart; `cilt.ca` returned a 403 today where the sweep measured a 200 of 482 bytes;
+   `r.jina.ai` beat `vaughan.ca` yesterday and does not today. **Method notes of the form "host X is
+   reachable via lane Y" need the date they were measured, and neither direction belongs in the
+   runbook as settled.**
+5. **A date is currency evidence only when it is attached to the CONTENT being cited.** Three
+   failures this run: `york.ca`'s `Last-Modified: <now>`, a library's site-wide alert about painting
+   a staircase, and a sledge-hockey club dated from its *league's* calendar.
+6. **Read the quoted source text, not a summary of it, whenever geography is what is being
+   decided.** A summarising layer inside this very run reported *"Vaughan and Markham … are not York
+   Region municipalities"*. Both are.
+7. **Template placeholders in a contact block are the cheapest test of a live-but-unmaintained
+   site.** Langar Seva still publishes `(+91)-1231231231` and `info@website99.net`.
+8. **Enumerate by FACILITY, not by operator.** 40% of York-facility programmes have an out-of-York
+   operator; Community Living Toronto's `M5R` record hides a York camp. The `camp_subsidy` and
+   `respite_provider` cells were assessed against a systematically incomplete set.
+9. **A TLD or path guess produces false absences and false doubts.** Measured: `hillhousehospice.ca`
+   (NXDOMAIN) hid the live `.com`; `ontariocamps.ca` would have falsified the entire camp axis;
+   `alzheimeryork.com`, `giantstepstoronto.org`, `homeonthehill.ca` and two `huntingtonsociety.ca`
+   paths all failed as guesses in this pass alone.
+10. **The carried row refutes the pool's `already_carried` column, not just its correction claims.**
+    Y209 says Reena is not carried; `loc_reena` predates the sweep.
+11. **Shipping a row can ARM a dormant defect in another area's row.** Y422 (York Project Lifesaver)
+    makes the carried Halton row's *"Project Lifesaver … is VERIFIED ABSENT"* sentence reachable and
+    wrong. **Bind the fix to the edit that arms it.**
+12. **Append-only consolidation freezes dispositions while rationales gain the evidence that should
+    move them.** Y082, Y094 and Y268 all read wrong in the disposition column and right in the
+    rationale cell.
+
+---
+
+*Assembled 2026-08-20 from four verification clusters. Every URL status is that day's, loaded by the
+agent that records it. Every disk claim carries the clock time it was read and was re-derived rather
+than inherited. **No files under `data/`, no prompts and no scripts were edited by this pass.***
