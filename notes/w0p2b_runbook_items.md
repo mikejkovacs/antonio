@@ -211,3 +211,9 @@
 37. **Register cand_ids must be FROZEN before anything cites them** (measured, Peel: positional
     ids re-pointed 274→288 mid-critique, so every by-id citation in critic 1's report dangles).
     Assign ids append-only; a re-sort or insertion renumbers history. Cite by name until frozen.
+38. **A keyword-driven index sweep is structurally blind to ~a third of relevant records —
+    MEASURED at 37%** (Hamilton Red Book, complete enumeration: 153 of 1,563 records carry a
+    disability hook in their eligibility prose; 56 of those 153 have NO disability keyword in
+    name, AIRS classification, or target-population tag). This is the quantified form of the
+    read-eligibility-never-labels rule: the eligibility field must be read on every record in
+    a full enumeration, not reached via disability-term search.
