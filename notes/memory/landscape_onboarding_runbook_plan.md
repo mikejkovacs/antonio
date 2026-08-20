@@ -1,6 +1,6 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "landscape_onboarding_runbook.md (root) — the repeatable method for adding/refreshing a part of the landscape. NOW v1.9: MEASURED at 100% row recovery by a blind re-run, with 3 modalities added and a fetch-only 'not found' no longer accepted as a verified absence."
+description: "landscape_onboarding_runbook.md = the repeatable add method. NOW v1.14 (2026-08-20): the W0 Part 2 wave's ~45 measured items consolidated — the ABSENCE BAR block (grain·universal-service·own-site-leg·registry-currency·37% measurement), the blocked-200 body-not-status class, the critic now AUDITS ITS OWN LOOP and carries a STANDING 17-AXIS accumulating checklist across areas, quote-both-sides + timestamp-the-diff candidate handling, and two new DoD checkboxes (already-carried-elsewhere check; per-row catchment verdicts). v1.9 recovery/convergence history still holds. §4A holds the gate-scope rule."
 metadata: 
   node_type: memory
   type: project
