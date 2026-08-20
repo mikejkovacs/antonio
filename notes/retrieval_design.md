@@ -371,3 +371,94 @@ must match both, exactly. Dropped, mis-filed, over-duplicated and under-duplicat
 `regenerate_artifacts.sh` and fails if any slips through. Under-duplication is the mode the change *created*:
 a body present in only some of the areas it serves is indistinguishable from a correct single-area row unless
 the manifest is consulted.
+
+---
+
+## 11. Session R1 (2026-08-20) — per-query retrieval measured again, and NOT built
+
+**Status: no retrieval was built this session, by owner decision taken on the measurement below.**
+The R1 block existed because the owner decided on 2026-08-20 that recall-first retrieval would ship
+before W1, forced by a ~193-item tier-2 shelf that the slice budget had made unshippable. R1 measured
+the shape of that build before starting it, brought the numbers back, and the answer changed.
+
+The full brief is `notes/r1_retrieval_decision_brief.md`. This section is the part that belongs with
+the architecture record: **what per-query retrieval is actually worth on this system, in real tokens,
+at the sizes we serve today.** §2's numbers were chars/4 and Opus-priced; these are neither.
+
+### 11.1 The only mass that can move is DEPTH, and depth is a third of a slice
+
+Any retrieval that survives [[proactivity-is-the-product]] has to keep the whole INDEX in context —
+the model cannot surface the unasked thing it cannot see, and "the unasked thing" is the product.
+So the deferrable mass is operational depth, not row identity. Measured with `count_tokens` against
+the live build: an index-only rendering of each slice (identity, plain-language summary, who it
+serves, every eligibility gate, the value band, the front door) against the full rendering —
+
+| area | full slice | index-only | ratio |
+|---|---:|---:|---:|
+| hamilton | 65,840 | 44,257 | 0.67 |
+| toronto | 49,441 | 32,536 | 0.66 |
+| peel | 67,306 | 39,565 | 0.59 |
+| halton | 52,311 | 35,136 | 0.67 |
+| york | 55,396 | 36,468 | 0.66 |
+| simcoe | 65,290 | 41,558 | 0.64 |
+
+**33–41% of a slice; 11–17% of the served prefix.** The same question asked of the 236,038-token core
+gives one genuinely deferrable block — requirements (73) + evidence_types (77) + joins (314) =
+**59,014 tokens, 25% of core** — because "what documents does this need" is needed once a programme is
+in play, not in order to notice it. Interactions (37,932) are NOT deferrable: that table is the
+multi-hop surface proactivity runs on. Best honest case for index-in-context + fetch-depth:
+**303K → ~220K, a 27% reduction.**
+
+### 11.2 And it costs more, not less — §2.3.1 re-measured four months later
+
+Sonnet-5, intro pricing ($2/M in, cache read $0.20/M, cache write $2.50/M):
+
+| | prefix | warm turn |
+|---|---:|---:|
+| today, deepest area (peel) | 303,344 | **$0.061** |
+| index+fetch design | ~220,000 **+ a second model pass** | **$0.088** |
+| the whole tier-2 shelf shipped raw (worst case, simcoe) | ~353,000 | **$0.071** |
+
+**The second pass re-reads the cached prefix, and that read is larger than everything the split
+removed.** This is [[retrieval-cache-interaction]] landing exactly as it did on 2026-08-07: the win
+only exists for a *small variable tail on a large stable core*, and here the tail is not small and
+the core does not shrink. Alternative (D) in §3 was rejected on a $0.19 second pass at Opus prices;
+at Sonnet prices the second pass is $0.044 and the conclusion is unchanged, because what killed it
+was never the absolute number — it was that the saving and the cost are the same order.
+
+### 11.3 What was binding was a constant we chose, and the gate tests it directly
+
+The tier-2 shelf existed because of the 80K slice / 350K prefix budgets. Those were set in W0 on
+2026-08-17 as a declared REASONED raise from 45K/50K, on the first measurement of one completed area,
+and the raise recorded its own caveat: *what it protects is whether the model can still USE a slice
+that size, and only a gate answers that.* No gate ever had.
+
+Meanwhile the golden suite's **full-context arm is 576,019 real tokens** and is designated
+ground-truth recall — a context **63% larger** than the worst prefix the entire shelf could produce,
+carrying five *other* areas' local rows as distractors on top. The experiment that settles whether
+those constants protect anything is an experiment R1 had to run anyway.
+
+**So R1 raised the budgets as its declared change (slice 90K/120K, prefix 360K/400K), shipped the
+shelf, and put all three questions on one gate**: control (today, 303K) · treatment (shelf, ~354K) ·
+full (everything, ~640K on the batch's own data). The reasoning is written into
+`scripts/validate_data.py` at `SIZE_FAIL_SLICE_TOKENS`, including what makes it come back down.
+
+### 11.4 The trigger for retrieval, restated honestly
+
+§8 says per-query retrieval reopens when "slice sizes outgrow ~50K/area". That threshold is now
+retired — it was crossed by every completed area and the crossing turned out to be about depth
+modelling, not about anything the model could not handle. **§8's OTHER trigger is the real one and it
+is unchanged: when the CORE outgrows ~300K, from federal/provincial depth rather than geography.**
+Core is at 236,038 and grows only with fed/prov depth. When that day comes, §11.1 says where the
+build should aim: the requirements/evidence/joins layer, 59,014 tokens and 25% of core, is the one
+block that is genuinely index-and-fetch shaped.
+
+Two lossless byte levers were measured along the way and are worth having whenever someone touches
+the renderer, neither of them retrieval:
+- **URL de-duplication: 49% of program URL bytes are repeats** (322 of 337 rows repeat a URL across
+  `overview` / `eligibility` / `apply` / `contact`). Collapsing repeats is information-preserving and
+  worth ~2–3K per slice. It was deliberately kept OUT of R1's treatment arm — it is a *renderer*
+  change, and bundling it with a 193-row data batch would make any regression unattributable.
+- **Municipality sub-sharding** is structurally lossless for two-tier areas (Halton 33 of 47 programs
+  are municipality-specific, Simcoe 18 of 34, Peel 25 of 62) — but **zero for Hamilton and Toronto**,
+  which are single-tier, and Hamilton is the worst slice. It cannot be the general answer.

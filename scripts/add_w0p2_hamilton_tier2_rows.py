@@ -2370,3 +2370,752 @@ NEW_PROGRAMS += [
         "funding_period_rules": "", "program_mechanics": "",
     },
 ]
+
+# ═══════════ SUPPORTIVE HOUSING, EMPLOYMENT ═══════════
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_good_shepherd_nonprofit_homes",
+        "name": "Good Shepherd Non-Profit Homes (Hamilton) — supportive rental housing",
+        "short_name": "Good Shepherd Non-Profit Homes",
+        "plain_language_summary": (
+            "Supportive rental housing in Hamilton, applied for on Good Shepherd's own form — not "
+            "through the City's Access to Housing list. Some Good Shepherd buildings are on the "
+            "City list and some are not, so you need both applications. The one thing families get "
+            "wrong: if you need a subsidy you must tick the subsidy box on the form, because a "
+            "separate subsidy list is kept. Ages 16 and over. 905-525-5188."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Good Shepherd Non-Profit Homes Inc. (Good Shepherd Centres)",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "true", "means_tested_on": "household income",
+        "eligible_diagnosis_categories": "physical_disability|mental_health|any",
+        "diagnosis_gate_notes": (
+            "⚠ TWO SOURCES, AND ONLY ONE HAS A GATE IN IT. The own page DESCRIBES: \"Tenants are "
+            "typically those with mental or physical disabilities and victims of domestic "
+            "violence\" — \"typically\" is a description, not a criterion. Red Book 5146 carries "
+            "the eligibility: \"Open to all low income applicants, as well as those who have been "
+            "homeless, who are living with a mental illness and/or physical disabilities, street "
+            "youth, victims of domestic violence, the frail elderly, and individuals living with "
+            "HIV/AIDS.\" Ages 16 and older (Red Book)."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Good Shepherd Square is \"20% below the average market rental costs\" (own page) \"as "
+            "determined by CMHC\" (application form) — NOT rent-geared-to-income. The three Good "
+            "Shepherd Homes townhouse sites that sit inside the City's Access to Housing registry "
+            "ARE RGI. ** THE HIDDEN SECOND LIST, verbatim from the form: \"Good Shepherd Square "
+            "offers rental units at 20% below the average market as determined by CMHC. THERE MAY "
+            "BE LIMITED SUBSIDIES AVAILABLE. If you require a subsidy, please ensure you have "
+            "checked off the subsidy box on this application, as a separate subsidy list is "
+            "maintained.\" A family that does not tick that box is on the wrong list."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/5146",
+        "apply_url": "https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/",
+        "contact_url": "https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THE SWEEP'S HEADLINE NEEDS ONE QUALIFICATION. \"A separate application from the "
+            "City's Access to Housing registry — a door a family will miss if they only join the "
+            "municipal waitlist\" is TRUE for the buildings on the application form and FALSE as a "
+            "blanket claim: three Good Shepherd Homes sites are inside Access to Housing. Write it "
+            "as \"some Good Shepherd housing is on the City list and some is not — you need "
+            "both.\" ⚠ THE FORM'S BUILDING LIST IS FIVE ADDRESSES AND THEY DO NOT RECONCILE WITH "
+            "THE NINE NAMES ON THE WEB PAGE. The form, verbatim: \"15 Ray St N — Family Building, "
+            "Smoke Free · 10 Pearl St N — Seniors Building (55+), Smoke Free · 100 Locke St S — "
+            "Smoke Free · 194 Gage Ave S — Seniors Building (65+), Smoke Free · 1320/1322 King St E "
+            "— Smoke Free, Market Rent Only\". The web page's nine names (Brennan House, Emmaus "
+            "Place, Taylor Apartments, Aberdeen Avenue, Mathias Place, Emmanuel House, John Street "
+            "North, Simcoe Street, Good Shepherd Square) MUST NOT be presented as \"buildings you "
+            "can apply to on this form\". ROUTE, in order: download the form → complete ALL "
+            "sections in blue or black ink → TICK THE SUBSIDY BOX IF YOU NEED A SUBSIDY → fax "
+            "905.525.2366 or mail to Good Shepherd Non-Profit Homes, 15 Ray Street, Box A1, "
+            "Hamilton ON L8R 2X5. SEPARATELY, tick the three Good Shepherd Homes entries on the "
+            "City's Access to Housing Building Selection Form. ⚠ TWO SOURCES NAME TWO DIFFERENT "
+            "DIRECTORS: the own page (fresher, © 2026) says \"Director of Tenant and Housing "
+            "Services: Jillian Bennett\"; Red Book 5146 (2025-09-15) says Heidi Billyard. CARRY "
+            "JILLIAN BENNETT. CONTACT: 15 Ray Street North, Hamilton ON L8R 2X5, 905-525-5188, fax "
+            "905.525.2366, info@gsch.ca. Crisis lines appear on every Good Shepherd page and are "
+            "DIFFERENT SERVICES: Mental Health Crisis 905-529-7878 (the Barrett Centre line) and "
+            "Women's Services Crisis 905-523-6277. CURRENCY: the application PDF is stamped \"July "
+            "2025\" on all four pages — a first-party dated artifact, much better than its 2020/07 "
+            "upload path suggests. INTERACTION: this second door matters precisely because "
+            "Hamilton's social-housing waitlist has NO disability priority category — see "
+            "prog_hamilton_access_to_housing."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_career_foundation_empowering",
+        "name": "Empowering Abilities Program (The Career Foundation, Hamilton)",
+        "short_name": "Empowering Abilities",
+        "plain_language_summary": (
+            "A free ten-week employment programme for people with disabilities at 110 James Street "
+            "South — job coaching, work placements with wage subsidies, and certifications like "
+            "SmartServe, Safe Food Handling, WHMIS and First Aid/CPR. The reason to lead with it: "
+            "the disability is SELF-DISCLOSED. No medical documentation, no ODSP status, no "
+            "Disability Tax Credit certificate. (905) 667-0321."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "The Career Foundation",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "any",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: \"Eligible participants must have a self-disclosed disability and "
+            "be willing to participate in different program elements for up to 10 weeks.\" ⚠ THE "
+            "TWO LEGS DISAGREE ON HOW MANY GATES THERE ARE. The own page states TWO; Red Book 27496 "
+            "states FOUR, verbatim: \"have a self-disclosed disability / legally entitled to work "
+            "in Canada / little to no recent employment history / willing to participate in program "
+            "over a duration of 10 weeks\". All four are carried, with the two extra ones attributed "
+            "to the Red Book — A FAMILY WITH A RECENT WORK HISTORY SHOULD ASK RATHER THAN "
+            "SELF-REJECT."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Fee: None. Red Book verbatim on what you get: \"job coaching / work placements / "
+            "industry-specific certifications / first aid/CPR and WHMIS training / wage subsidies "
+            "for job placements\". The own site names the certifications: \"Customer Service, "
+            "Retail Sales & Loss Prevention, SmartServe, Safe Food Handling, WHMIS, and First "
+            "Aid/CPR.\""),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://careerfoundation.com/programs/eap/",
+        "amount_url": "",
+        "eligibility_url": "https://careerfoundation.com/programs/eap/",
+        "apply_url": "https://careerfoundation.com/programs/eap/",
+        "contact_url": "https://careerfoundation.com/contact-us/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "** THE FACT WORTH LEADING WITH IS \"SELF-DISCLOSED\" — no medical documentation, no "
+            "ODSP status, no DTC certificate. That is rare in this landscape and it is what makes "
+            "the row useful to a family still waiting on an assessment. FUNDER, Red Book verbatim: "
+            "\"This program is funded by the Government of Canada through the Opportunities Fund.\" "
+            "ROUTE: complete the registration form online / a \"Submit Now\" application-of-interest "
+            "button on the own site. CONTACT, both first-party and both real: office line (905) "
+            "667-0321 (carry as primary), eap@careerfoundation.org, 110 James Street South, "
+            "Hamilton ON L8P 2Z2, Mon-Fri 08:30-16:30; and staff-direct Elaine Logie, Project "
+            "Coordinator, 437-703-7646 ext. 730, elogie@careerfoundation.org. Catchment confirmed "
+            "first-party on the org's own contact page: \"Empowering Abilities - Hamilton / James "
+            "Street South & Hunter Street West / 110 James Street South / Hamilton, ON L8P 2Z2\". "
+            "⚠ DOMAIN SPLIT, BOTH LIVE AND NEITHER IS AN ERROR: the website is careerfoundation.com, "
+            "the email domain is careerfoundation.org. ⚠ CURRENCY IS WEAK ON THE FIRST-PARTY LEG: "
+            "\"Copyright © 2025 The Career Foundation\" — a stale copyright in August 2026 — and no "
+            "date-modified; the page is otherwise fully live with a working application button, "
+            "current staff names and current funder logos. The dated leg is Red Book 27496, Last "
+            "Full Update 2026-04-27."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_goodwill_pathways",
+        "name": "Pathways to Employment (Goodwill Industries, Ontario Great Lakes — Hamilton)",
+        "short_name": "Goodwill Pathways",
+        "plain_language_summary": (
+            "A PAID employment programme for people aged 15 to 30 with disabilities or health "
+            "conditions, run from Goodwill's Hamilton Downtown Career Centre at 225 King William "
+            "Street. Seven weeks of paid training at minimum wage for 150 hours, then a twelve-week "
+            "job with coaching and mentorship alongside it. It is the one thing in the Hamilton set "
+            "aimed squarely at the 18 transition. 905-526-8482 extension 2307; walk-ins Tuesdays "
+            "and Thursdays 9 to 3."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Goodwill Industries, Ontario Great Lakes",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "15", "age_max": "30", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "any",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: \"This program helps people between 15 and 30 years of age with "
+            "disabilities or health conditions that make it difficult for them to find work.\" Red "
+            "Book 41321: \"Open to all people ages 15-30 years with disabilities or health "
+            "conditions that make it difficult to find work.\" THE 15-30 BAND IS HARD."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Fee: None — AND IT PAYS. Own site, verbatim: \"It offers 7 weeks of paid employment "
+            "skills training, where participants earn minimum wage for 150 hours of pre-employment "
+            "training. Participants also receive employment coaching, one-on-one mentorship, and "
+            "job readiness training\". Red Book adds \"and a 12 week employment opportunity\"; the "
+            "own site adds \"program staff provide ongoing support and monitor progress during the "
+            "first 12 weeks of employment.\" ⚠ WAGE INCOME INTERACTS WITH ODSP EARNINGS RULES — "
+            "flag it, do not compute it. Funder: \"This project is funded by the Government of "
+            "Canada.\""),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.goodwillindustries.ca/hamilton-downtown-career-centre/",
+        "amount_url": "https://www.goodwillindustries.ca/hamilton-downtown-career-centre/",
+        "eligibility_url": "https://www.goodwillindustries.ca/hamilton-downtown-career-centre/",
+        "apply_url": "",
+        "contact_url": "https://www.goodwillindustries.ca/hamilton-downtown-career-centre/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "CATCHMENT SETTLED FIRST-PARTY, and the sweep's worry was wrong twice. (1) Red Book "
+            "41321's Areas Served block lists BOTH \"Halton\" and \"Hamilton\", not Halton alone. "
+            "(2) Goodwill's own Hamilton page says \"visit us at 225 King William St (Suite 107) in "
+            "Hamilton, Ontario\" with \"Phone: 905-526-8482 ext. 2307\" — the exact number and "
+            "extension the Red Book carries — and lists Pathways to Employment by name under \"Our "
+            "Goodwill Career Centre in Hamilton services all job seekers and is also funded to "
+            "facilitate the following specialized employment programs\". ⚠ THERE IS NO DEDICATED "
+            "PATHWAYS PAGE — the programme lives inside the Hamilton Downtown Career Centre page, "
+            "so store that URL and never a guessed /pathways/. ⚠ the own page obfuscates the "
+            "programme email; the Red Book gives customerservice@goodwillindustries.ca. ROUTE: "
+            "\"Contact for information\" — no online form. HOURS: in-office and virtual Mon-Fri "
+            "08:30-17:00; walk-ins \"EVERY TUESDAY & THURSDAY 9:00 am – 3:00 pm\". CURRENCY IS "
+            "FIRST-PARTY AND STRONG: a dated upcoming workshop on the page (\"August 24, 2026 @ "
+            "09:30 am... Networking Session with Employment Development Specialists, Hamilton, "
+            "ON\") and a \"Read Our 2026 Annual Report!\" banner; Red Book updated 2026-07-16. "
+            "⚠ THREE MORE DISABILITY-RELEVANT GOODWILL HAMILTON PROGRAMMES SIT ON THE SAME PAGE AND "
+            "ARE IN NO LAYER 1 ROW — recorded as leads, not modelled: ODSP CASEWORKER SUPPORT "
+            "(\"If you are between the ages of 16-65, have a disability (or self-identified barrier "
+            "to employment), and are having trouble finding or keeping a job, we can provide free "
+            "services...\" — an explicit 16-65 gate, exactly our population band); T.E.A.M. "
+            "(Transitional Employment and Mentoring), \"An 8-week program designed to assist people "
+            "with disabilities obtain and identify skills\"; and Better Jobs Ontario, generic but "
+            "with \"Additional funding may be available for childcare, disability-related supports, "
+            "living away from home...\" INTERACTION: same address as HIRO (loc_hiro), 225 King "
+            "William St — two disability services at one downtown door."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
+
+# ═══════════ THE MENTAL-HEALTH LAYER ═══════════
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_osp_west_hamilton",
+        "name": "Ontario Structured Psychotherapy — West Region (Hamilton)",
+        "short_name": "OSP West",
+        "plain_language_summary": (
+            "Free publicly funded cognitive behavioural therapy for adults 18 and over living in "
+            "Ontario who are dealing with anxiety, depression, panic, trauma, phobias or obsessive "
+            "thoughts — and you can refer yourself, on 1-833-944-9966 or through the online form. "
+            "Read the exclusions before you plan around it. There is one that catches our families "
+            "in particular: moderate or severe cognitive impairment is a hard exclusion. There is "
+            "no walk-in service; everything goes through central intake."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "St. Joseph's Healthcare Hamilton and St. Joseph's Health Care London, with community partners",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "INCLUSION, verbatim: \"You are 18 years or older. · You live in Ontario. · You need "
+            "help dealing with: anxiety, stress or worry · feeling down or hopeless · panic attacks "
+            "· traumatic memories, flashbacks and nightmares · social anxiety · fears and phobias · "
+            "obsessive thoughts or behaviours\" — plus three participation commitments that are "
+            "genuine gates: willingness to fill out progress surveys regularly, willingness to "
+            "practise strategies between sessions, and openness to different CBT formats \"including "
+            "a self-led approach with support from a coach or therapist\". ⚠⚠ THE EXCLUSION LIST IS "
+            "DECISION-CHANGING AND MUST TRAVEL WITH THIS ROW. Verbatim, \"OSP will not meet your "
+            "needs if:\" — \"You are in crisis, meaning you need help quickly and you or others are "
+            "at risk of serious harm if you do not receive help right away. · You are currently "
+            "self-harming. · You have an addiction. · In the last 12 months, you have had mania or "
+            "psychosis which is not due to medication or substance use. · You have an eating "
+            "disorder or a personality disorder that you have not yet treated. · You are actively "
+            "suicidal or have attempted suicide in the past six months. · YOU HAVE MODERATE OR "
+            "SEVERE COGNITIVE IMPAIRMENT.\" That last one lands directly on our population: a "
+            "caregiver of someone with an intellectual disability and co-occurring anxiety would be "
+            "sent here by a naive answer and turned away at screening. The programme's own reason, "
+            "verbatim: \"We are trained in cognitive behavioural therapy (CBT) for depression, "
+            "anxiety and anxiety-related concerns only. The concerns listed above require more "
+            "specialized care than we can provide.\" THE HONEST SCOPE IS: adults 18+ with anxiety "
+            "or depression AND WITHOUT moderate or severe cognitive impairment."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Free. Verbatim: \"provides access to free, evidence-based psychotherapy and related "
+            "approaches for individuals 18+ with depression, anxiety and anxiety-related "
+            "concerns\". Free publicly funded psychotherapy WITH REAL SELF-REFERRAL is rare and "
+            "high-value."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.ospwest.ca/locations",
+        "amount_url": "",
+        "eligibility_url": "https://www.ospwest.ca/refer-yourself-now",
+        "apply_url": "https://www.ospwest.ca/refer-yourself-now",
+        "contact_url": "https://www.stjoes.ca/hospital-services/mental-health-addiction-services/ontario-structured-psychotherapy-program",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "GENUINE SELF-REFERRAL, verbatim: \"OSP West accepts referrals from health care "
+            "providers and self-referrals from potential clients.\" Providers may also use the "
+            "Ocean eReferral Network. A screening call follows submission. ⚠ NO WALK-IN SERVICE, "
+            "verbatim and still published: \"OSP West does not offer walk-in service.\" Clients go "
+            "through central intake, NOT the local sites — this is the routing fact that would "
+            "otherwise waste a family's trip. THE THREE HAMILTON DELIVERY SITES, all published as "
+            "accessible: CMHA Hamilton, 131 John Street South (\"This location is fully "
+            "accessible\") — the same address as loc_cmha_hamilton and loc_intac_hamilton; Hamilton "
+            "Family Health Team Queensdale hub, 688 Queensdale Avenue East, Suite 3 (\"Accessible "
+            "parking and a small elevator are available on site\"); and the OSP West Hamilton "
+            "office, 1 King Street West, Unit 400 (\"This location is fully accessible\"). ⚠ A "
+            "SMALL PRACTICAL CAVEAT THE PROGRAMME PUBLISHES ITSELF, verbatim: \"If you are using "
+            "GPS to guide you to this location, ensure that your directions are going to lead you "
+            "to King Street in downtown Hamilton and not to King Street in Stoney Creek.\" REGIONAL "
+            "STRUCTURE, verbatim: \"In Ontario's West Region, OSP is managed through a partnership "
+            "between St. Joseph's Health Care London and St. Joseph's Healthcare Hamilton, along "
+            "with a number of community organizations who provide local therapy to clients.\" "
+            "CONTACT: 1-833-944-9966, OSPWest@stjoes.ca. Currency: live hospital and programme "
+            "pages; no date-modified is published."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_coast_hamilton",
+        "name": "COAST — Crisis Outreach and Support Team (Hamilton)",
+        "short_name": "COAST Hamilton",
+        "plain_language_summary": (
+            "Hamilton's 24-hour mental health crisis line and mobile team, run jointly by St. "
+            "Joseph's Healthcare and Hamilton Police. It serves all ages, children included. Call "
+            "905-972-8338 any time. The team will come to a home, workplace, school, coffee shop or "
+            "any other safe place, in an unmarked car. In their own words: \"COAST is not a "
+            "rapid-response unit. If your situation is a life threatening emergency, please call "
+            "911.\""),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "St. Joseph's Healthcare Hamilton with Hamilton Police Service",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim, and explicitly all ages: \"COAST serves all ages from seniors, adults, "
+            "youth, and children who are in crisis and have a mental health and addiction "
+            "concern.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Free.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast",
+        "amount_url": "",
+        "eligibility_url": "https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast",
+        "apply_url": "https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast",
+        "contact_url": "https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠⚠ THE CAVEAT MUST TRAVEL WITH THIS ROW EVERY TIME IT IS SURFACED, verbatim: \"COAST "
+            "is not a rapid-response unit. If your situation is a life threatening emergency, "
+            "please call 911.\" WHAT IT IS, verbatim: \"COAST is a unique partnership between mental "
+            "health professionals from St. Joseph's Healthcare Hamilton and specially trained "
+            "police officers from Hamilton Police Service.\" 24-hour / 7 days a week crisis line "
+            "905-972-8338. Clinical Manager Jenn Sansalone. TWO MOBILE RESPONSE MODELS, verbatim: "
+            "\"Mobile visits will occur with the officer and mental health worker in an unmarked "
+            "vehicle or two COAST staff in a co-response model.\" Team: nurses, social workers, "
+            "occupational therapists, crisis triage workers and PLAINCLOTHES police officers. WHERE "
+            "THEY WILL COME, verbatim: \"The team will response to a residence, workplace, school, "
+            "a coffee shop, or any other safe location\" (their \"will response\"). A CHILD AND "
+            "YOUTH RESOURCE THE SWEEP MISSED, verbatim: \"A Nurse Practitioner provides support to "
+            "children and youth, and their families/caregivers.\" THREE STAGES: intake and triage → "
+            "outreach → FOLLOW-UP, including \"Ongoing bridging support by telephone may also be "
+            "provided to individuals, families, and caregivers as needed\" — caregiver-facing, "
+            "which is our user. COAST ALERT, a non-urgent route the sweep did not have, verbatim: "
+            "\"If you would like the COAST team to provide additional non urgent crisis support, "
+            "click here to submit an alert. Once submitted, please follow up with a phone call so "
+            "the team may gather additional information.\" IT ROUTES ONWARD, verbatim: \"Making "
+            "connections to other supports (i.e. outpatient programs, Barrett Centre)\" — "
+            "prog_barrett_centre_crisis. ⚠ DISTINCT AND SEPARATE, DO NOT MERGE: the Mobile Crisis "
+            "Rapid Response Team (MCRRT) is \"First Responders consisting of mental health "
+            "professionals and dedicated uniformed police officers in a marked police cruiser, "
+            "responding to 911 calls for persons in crisis\". Same clinical manager, different "
+            "service, different door, and it is not in Layer 1. ⚠ URL: the sweep's "
+            "/hospital-services/... path is a SITE RE-PATH, not a dead programme — /health-services/ "
+            "is live and is what is stored."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_homes_for_special_care_scis",
+        "name": "Homes for Special Care — Hamilton, via St. Joseph's Schizophrenia and Community Integration Service",
+        "short_name": "Homes for Special Care (Hamilton)",
+        "plain_language_summary": (
+            "Residential placement for adults with a serious mental illness in Hamilton and "
+            "Vineland, coordinated by St. Joseph's Healthcare's Schizophrenia and Community "
+            "Integration Service at 100 West 5th Street, alongside two Skills Centres where "
+            "residents build life and social skills. A referral is required — you cannot refer "
+            "yourself. 905-522-1155 extension 36328."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "St. Joseph's Healthcare Hamilton — Schizophrenia and Community Integration Service (SCIS)",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Eligibility - Population(s) Served: Adults with a serious mental "
+            "illness.\" Areas Served: \"Vineland and Hamilton\"."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Cost is not stated on either source.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/schizophrenia-community-integration-service-scis-",
+        "amount_url": "",
+        "eligibility_url": "https://www.hnhbhealthline.ca/displayService.aspx?id=179561",
+        "apply_url": "",
+        "contact_url": "https://www.hnhbhealthline.ca/displayService.aspx?id=179561",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "⚠ THREE THINGS THIS ROW HANDLES DELIBERATELY. (1) DO NOT STORE "
+            "hnhb.rehabcareontario.ca AS A SOURCE URL. That host serves the same record but banners "
+            "the page, in August 2026, with \"This website is in beta testing, please return in "
+            "March 2016.\" It is a decade-stale skin over live thehealthline.ca data; the record "
+            "underneath is current but any future re-verifier who loads it will reasonably conclude "
+            "the source is dead. The stored URL is hnhbhealthline.ca/displayService.aspx?id=179561 "
+            "— same record, same data, maintained chrome, 200 on 2026-08-20. (2) THE TWO SOURCES "
+            "CONTRADICT EACH OTHER ON WHO OWNS THE HOMES, AND THE ROW RESOLVES NEITHER. Directory: "
+            "\"Residential care program for adults with a serious mental illness * owns and "
+            "operates nine residential homes in urban and rural areas * operates day programs in "
+            "two Skills Centres in Hamilton and Vineland where participants develop life and social "
+            "skills\". St. Joe's own page: \"Homes for Special Care (HSC) program works with "
+            "independently owned group homes to provide quality living experiences and operate two "
+            "Skills Centres (Hamilton & Vineland)\". \"Owns and operates\" versus \"works with "
+            "independently owned\" is a material difference to a family deciding whether St. Joe's "
+            "is the landlord. The own-site wording is preferred per the own-site rule, and the "
+            "discrepancy is carried as a caveat. (3) THE DIRECTORY'S DATE \"8/3/2026\" IS M/D ON "
+            "THAT SKIN — read as 2026-08-03; the ambiguity is noted rather than asserted silently. "
+            "ROUTE: \"Call * referral required\" — NOT self-referable. CONTACT: 100 West 5th St, "
+            "Level 2, Block D, Hamilton ON L8N 3K7 · 905-522-1155 ext 36328 · fax 905-381-5600 · "
+            "Manager Mark Fellin, 905-522-1155 ext 36624 · wheelchair accessible · at West 5th St "
+            "and Fennell Ave W. WHY THE ROW MATTERS: residential capacity for adults with serious "
+            "mental illness was a real gap in Hamilton's coverage, and this answers who "
+            "administers Homes for Special Care locally — not centrally, but SCIS at St. Joe's. "
+            "⚠ SCIS'S OWN PAGE ENUMERATES A WHOLE UNCARRIED SERVICE CLUSTER, flagged and not "
+            "modelled: Hamilton ACTT1 and Hamilton ACTT2 (both \"serving City of Hamilton\"), Brant "
+            "ACTT, Haldimand-Norfolk ACTT, the Family Education Program for Schizophrenia with its "
+            "own referral form, the Community Treatment Order Program, the Schizophrenia Outpatient "
+            "Clinic, TOPSS, three 24-bed inpatient units, the Patient and Family Collaborative "
+            "Support Service, Centralized Rehabilitation and Therapeutic Recreation. ASSERTIVE "
+            "COMMUNITY TREATMENT FOR HAMILTON IS A GENUINE HOLE IN LAYER 1."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
+
+NEW_PROGRAMS += [
+    {
+        "program_id": "prog_cmha_community_enrichment",
+        "name": "Community Enrichment Services (CMHA Hamilton)",
+        "short_name": "CMHA Community Enrichment",
+        "plain_language_summary": (
+            "Free long-term intensive case management and counselling for Hamilton residents 16 and "
+            "over with a serious mental illness, including where a substance use or gambling "
+            "disorder sits alongside it. You need a diagnosis from your family doctor or "
+            "psychiatrist. Referrals go through IntAc on 905-528-0683 — anyone can refer, including "
+            "the person themselves or a family member — and taking part is voluntary."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Canadian Mental Health Association, Hamilton Branch",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Individuals 16 years of age and older, with a diagnosis of a serious "
+            "mental illness/concurrent disorder from their family physician or psychiatrist, who "
+            "live in the City of Hamilton.\" THE DIAGNOSIS MUST COME FROM A PHYSICIAN OR "
+            "PSYCHIATRIST — that is a real gate, not a formality."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None.",
+        "application_lifecycle": "ongoing_reimbursement", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://cmhahamilton.ca/programs-services/community-enrichment-services/",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/28051",
+        "apply_url": "https://cmhahamilton.ca/intac/",
+        "contact_url": "https://cmhahamilton.ca/programs-services/community-enrichment-services/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "CMHA Hamilton's flagship. Service, verbatim: \"A community-based program offering "
+            "counselling and case management services to individuals with serious mental illness... "
+            "Provides long-term intensive case management to individuals diagnosed with a combined "
+            "or co-occurring substance use disorder and/or gambling disorder and serious mental "
+            "illness.\" Goals include \"Reduce the likelihood of re-hospitalization\". ROUTE, "
+            "verbatim: \"All referrals are processed through IntAc, call 905-528-0683... Referrals "
+            "accepted from medical professionals, social service agencies, family members, or from "
+            "the individual. Participation is voluntary.\" — see loc_intac_hamilton, which decides "
+            "WHICH of three agencies you are placed with. CURRENCY: Red Book 28051 Last Full Update "
+            "2026-06-09; CMHA's own programme page live. 131 John Street South, Hamilton ON L8N "
+            "2C3, 905-521-0090, info@cmhahamilton.ca."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_cmha_baldwin_housing",
+        "name": "Baldwin Housing and Community Support Program (CMHA Hamilton)",
+        "short_name": "CMHA Baldwin Housing",
+        "plain_language_summary": (
+            "Free supportive housing in Hamilton for people 16 and over with a serious mental "
+            "illness who do not need 24-hour support. Three conditions decide whether you can "
+            "apply, and a family that does not know them applies and is refused: you cannot need "
+            "round-the-clock support, you must already have a clinical support system such as a "
+            "doctor, psychiatrist or social worker, and anyone with a history of drug or alcohol "
+            "abuse must be in a recognised treatment programme. Referrals through CMHA Hamilton, "
+            "905-521-0090."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Canadian Mental Health Association, Hamilton Branch",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim, and all three gates are in one sentence: \"Open to Hamilton residents age 16 "
+            "and older with serious mental illness who don't require 24-hour support. All residents "
+            "must have a clinical support system such as a doctor, psychiatrist, or social worker, "
+            "and those with a history of drug/alcohol abuse must be involved in a recognized "
+            "treatment program.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://redbook.hpl.ca/node/39031",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/39031",
+        "apply_url": "https://cmhahamilton.ca/",
+        "contact_url": "https://cmhahamilton.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THREE HARD GATES ARE THE WHOLE VALUE OF THIS ROW — see diagnosis_gate_notes. A family "
+            "told only \"CMHA has housing\" will apply and be refused. Currency: Red Book 39031 "
+            "Last Full Update 2025-09-04 — the older of CMHA's six records; the organisation-level "
+            "currency (own site © 2026, four sibling records updated June/July 2026) carries it. "
+            "Contact via loc_cmha_hamilton: 131 John Street South, 905-521-0090, "
+            "info@cmhahamilton.ca. Compare with prog_hamilton_access_to_housing and "
+            "loc_indwell_hamilton — three different supportive-housing doors in one city, with "
+            "three different application mechanisms."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_cmha_mh_justice_housing",
+        "name": "Mental Health and Justice Housing Support Services (CMHA Hamilton)",
+        "short_name": "CMHA MH & Justice Housing",
+        "plain_language_summary": (
+            "Free housing support for Hamilton residents 16 and over with a serious mental illness "
+            "who are currently involved with the criminal justice system and assessed as low risk. "
+            "It is a narrow door and a family would never infer it exists. CMHA Hamilton, "
+            "905-521-0090."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Canadian Mental Health Association, Hamilton Branch",
+        "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Hamilton residents 16 years of age or older with a serious mental illness, "
+            "who are currently involved with the criminal justice system and deemed low risk.\" "
+            "BOTH the justice-involvement AND the low-risk assessment are gates."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://redbook.hpl.ca/node/28131",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/28131",
+        "apply_url": "https://cmhahamilton.ca/",
+        "contact_url": "https://cmhahamilton.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "A justice-involved plus low-risk gate found nowhere else in Layer 1; a family cannot "
+            "infer it, which is exactly why it earns a row rather than a line inside the "
+            "organisation. Pairs with prog_cmha_mh_court_support, which is the court-based side of "
+            "the same population. Currency: Red Book 28131 Last Full Update 2025-09-04, carried by "
+            "the organisation-level currency on loc_cmha_hamilton. 131 John Street South, "
+            "905-521-0090."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_cmha_mh_court_support",
+        "name": "Mental Health Court Support Services (CMHA Hamilton)",
+        "short_name": "CMHA Court Support",
+        "plain_language_summary": (
+            "Free court-based support for people with a serious mental illness who become involved "
+            "in the criminal justice system in Hamilton. It has its own phone number rather than "
+            "going through the branch line: 905-645-5252 extension 3662. Eligibility varies by "
+            "programme, so call and ask."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Canadian Mental Health Association, Hamilton Branch",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Program is designed for individuals with a serious mental illness who "
+            "become involved in the criminal justice system. Eligibility varies by program, contact "
+            "for details.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://redbook.hpl.ca/node/28136",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/28136",
+        "apply_url": "",
+        "contact_url": "https://cmhahamilton.ca/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "ITS OWN PHONE NUMBER IS THE ROUTING FACT: 905-645-5252 ext 3662, not the CMHA branch "
+            "line — court support is delivered at the courthouse, not at 131 John Street South. "
+            "The freshest of CMHA Hamilton's six Red Book records: node 28136, Last Full Update "
+            "2026-07-14. Pairs with prog_cmha_mh_justice_housing (the housing side of the same "
+            "population) and with loc_hamilton_legal_clinic."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_barrett_centre_crisis",
+        "name": "Barrett Centre for Crisis Support Services (Good Shepherd Centres)",
+        "short_name": "Barrett Centre",
+        "plain_language_summary": (
+            "Hamilton's free 24-hour crisis service for people 16 and over in a mental health or "
+            "substance use crisis who do not need a hospital stay — a crisis line, in-person "
+            "counselling, and short-stay crisis stabilization beds. Open 24 hours a day, 365 days a "
+            "year, all genders. Crisis line 905.529.7878 or toll-free 1.844.777.3571. One thing to "
+            "check before an overnight stay: the directory records that people staying overnight "
+            "must be able to care for themselves physically or have supports in place."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Good Shepherd Centres",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "16", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Own site, verbatim: \"Barrett Centre for Crisis Support provides a safe environment in "
+            "the community for individuals who are experiencing a mental health and/or substance "
+            "use crisis and who do not require a hospital stay. We serve all genders, 16 years of "
+            "age or older. Our confidential and free services are available 24 hours a day, 365 "
+            "days a year.\" ⚠ AN ACCESSIBILITY GATE THAT IS NOT ON THE ORGANISATION'S OWN PAGE — "
+            "Red Book carries it and it is material for our population: \"People who stay overnight "
+            "at Barrett Centre must be able to physically care for themselves or have supports in "
+            "place.\" Carried here ATTRIBUTED to the directory, with a trigger to confirm it "
+            "first-party."),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Free.",
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/",
+        "amount_url": "",
+        "eligibility_url": "https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/",
+        "apply_url": "https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/",
+        "contact_url": "https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "SERVICES, verbatim: \"Telephone crisis assessment, intervention and support · "
+            "In-person crisis counselling · Short-term crisis stabilization bed stay (including "
+            "police designated Safe Beds) · Group counselling · Peer support drop-in group\". "
+            "CONTACT: 24-Hour Crisis Line 905.529.7878 · toll-free 1.844.777.3571 · Administration "
+            "Office 905.529.4343 · fax 905.529.3993 · 126 Emerald St S, Hamilton ON L8N 2V5. "
+            "** PAIRS WITH COAST: COAST (prog_coast_hamilton) is the mobile crisis line and team, "
+            "Barrett is the crisis-bed and short-stay counterpart; COAST's own page names Barrett "
+            "as an onward connection and the City names both. ⚠ A SECOND GOOD SHEPHERD CRISIS LINE "
+            "IS PUBLISHED SITE-WIDE AND IS A DIFFERENT SERVICE — Women's Services Crisis "
+            "905-523-6277. Do not merge them. ⚠ THE PAGE NAMES A RETIRED MINISTRY: \"The Barrett "
+            "Centre is funded by the Ontario Ministry of Health and Long-Term Care\" — MOHLTC was "
+            "split into the Ministry of Health and the Ministry of Long-Term Care in 2019. Do not "
+            "repeat the retired name. CURRENCY IS FIRST-PARTY AND 2026-DATED: the page publishes "
+            "\"Referral Form 2026 (fillable)\" and \"Referral Form 2026 (PDF)\"; Red Book 4716 "
+            "LAST_UPDATED 2025-09-09."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_pcmh_hamilton_peer_support",
+        "name": "Hamilton Peer Support Chapter — Parents for Children's Mental Health",
+        "short_name": "PCMH Hamilton chapter",
+        "plain_language_summary": (
+            "A free monthly virtual meeting for parents and caregivers of children and youth with "
+            "mental health challenges — first Wednesday of the month, 7:00 to 8:30pm. It is for "
+            "you, not for your child. Register online or email hamilton@pcmh.ca. There is no phone "
+            "number published anywhere, so email is the only way in."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Parents for Children's Mental Health (PCMH)",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "Verbatim: \"Open to all parents and caregivers of children with mental health "
+            "challenges.\" The gate is the caregiving relationship, not a diagnosis. Service: "
+            "\"Monthly virtual meetings providing support, education, and empowerment to parents "
+            "and families of children and youth who face mental health challenges.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": "Fee: None.",
+        "application_lifecycle": "periodic", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://family.cmho.org/find-a-peer-support-chapter/",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/37811",
+        "apply_url": "https://family.cmho.org/find-a-peer-support-chapter/",
+        "contact_url": "https://family.cmho.org/find-a-peer-support-chapter/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "A CAREGIVER-FACING ROW, AND OUR USER IS THE CAREGIVER. WHEN: \"Wednesday: 19:00-20:30, "
+            "1st Wednesday monthly\", virtual. ROUTE: \"Register online or contact for "
+            "information.\" ⚠ NO PHONE. The chapter's only published contact is hamilton@pcmh.ca — "
+            "DO NOT INVENT A NUMBER, and say plainly that a caregiver without email cannot reach "
+            "this chapter. That limitation should be visible rather than papered over. Hosted on "
+            "Children's Mental Health Ontario's family site, whose chapter finder lists both "
+            "\"Hamilton\" and \"Hamilton (Virtual)\" and publishes the email. Currency: Red Book "
+            "37811 Last Full Update 2025-09-11 plus the live CMHO chapter finder read 2026-08-20."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+    {
+        "program_id": "prog_rainbows_end_work",
+        "name": "Rainbow's End Community Development Corporation — jobs and volunteer roles",
+        "short_name": "Rainbow's End",
+        "plain_language_summary": (
+            "Real paid work in Hamilton, not a job-search service. Rainbow's End runs five social "
+            "enterprises — Mow-Town lawn care, Colours Cafe, the Clean-up Crew, Pins 'n Needles "
+            "sewing and Get R.E.A.L general labour — and gives priority to applicants with lived "
+            "experience of mental illness. Apply by emailing a cover letter and resume; you can "
+            "also apply to join the board. Free to apply. 905-667-1840."),
+        "jurisdiction": "local_on", "serves_municipalities": "Hamilton",
+        "administering_tier": "single_tier",
+        "administering_body": "Rainbow's End Community Development Corporation",
+        "program_type": "direct_service", "acquisition_model": "entitlement",
+        "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
+        "is_means_tested": "false", "means_tested_on": "",
+        "eligible_diagnosis_categories": "mental_health",
+        "diagnosis_gate_notes": (
+            "A PRIORITY RULE, NOT AN EXCLUSION. Red Book, verbatim: \"Open to all, applicants who "
+            "have lived experience of mental illness will be given priority. Although it is not "
+            "necessary to have all the skills or experience listed in a job description, candidates "
+            "do need to demonstrate that they are reliable and capable of doing work.\" Confirmed "
+            "first-party: \"Rainbow's End prioritizes applications to work from people who have "
+            "lived experience of mental illness.\""),
+        "typical_annual_value_low": "", "typical_annual_value_high": "",
+        "typical_annual_value_notes": (
+            "Fee: None to apply — and the positions are PAID WORK. ⚠ Employment income interacts "
+            "with ODSP earnings rules; flag, do not compute."),
+        "application_lifecycle": "one_time", "renewal_interval_years": "",
+        "legislation_reference": "",
+        "overview_url": "https://rainbowsend.ca/work-volunteer-opportunities/",
+        "amount_url": "",
+        "eligibility_url": "https://redbook.hpl.ca/node/38426",
+        "apply_url": "https://rainbowsend.ca/work-volunteer-opportunities/",
+        "contact_url": "https://rainbowsend.ca/work-volunteer-opportunities/",
+        "last_verified_date": VERIFIED, "confidence": "high",
+        "notes": (
+            "THIS BELONGS IN A DIFFERENT MENTAL SLOT FROM AN EMPLOYMENT AGENCY — it is real paid "
+            "work with mental-illness priority, not job search. THE FIVE SOCIAL ENTERPRISES, "
+            "enumerated first-party (the sweep had the count, not the list): \"Mow-Town – lawn "
+            "maintenance and landscaping · Colours Cafe – cafe and food services · Clean-up Crew – "
+            "janitorial services and outdoor clean-up · Pins 'n Needles – sewing · Get R.E.A.L – "
+            "general labour\". ROUTE: \"To apply for a posted position send in a cover letter and "
+            "resume via email.\" A SECOND ROUTE THE SWEEP MISSED: applications TO JOIN THE BOARD, "
+            "also by cover letter and resume — board participation is a real inclusion pathway for "
+            "someone with lived experience. Hours Mon-Fri 08:00-16:00. 905-667-1840, "
+            "info@rainbowsend.ca. Catchment, verbatim: \"Provides job and volunteer opportunities "
+            "for people in Hamilton who have a lived experience of mental illness.\" ⚠ NO STREET "
+            "ADDRESS IS PUBLISHED in Red Book or on the page — phone before travelling. Currency is "
+            "third-party: Red Book 38426 Last Full Update 2025-11-07; the own site carries live job "
+            "and board application routes but no date."),
+        "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
+        "funding_period_rules": "", "program_mechanics": "",
+    },
+]
