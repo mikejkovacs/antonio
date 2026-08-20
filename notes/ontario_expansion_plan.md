@@ -1332,6 +1332,57 @@ finder spawning two sub-agents is splitting one budget three ways.
    not CIOC at all; its cap is 500), and that **OR-matched keyword enumeration under-recalls
    invisibly**.
 
+## DECIDED (owner, 2026-08-20): RETRIEVAL SHIPS BEFORE W1
+
+Three measured reasons: the tier-2 shelf (~193 verified items) exists because the 80K slice
+ceiling binds and W1 would deepen that backlog mid-wave; three live slices sit at 82-84% of
+their fail line; the cost-to-serve plan already sequenced recall-first retrieval next.
+Retrieval-first converts the shelf into shipped value from work already paid for. W1
+(Ottawa · Durham · Waterloo · London · Niagara) follows retrieval.
+
+## SESSION R1 — recall-first retrieval, then ship the shelf
+
+*Paste from here into a fresh session, verbatim.*
+
+**FIRST ACTION: read `notes/ontario_expansion_plan.md` in FULL**, then `notes/retrieval_design.md`
+(§10 = the shipped sharding record and the measured cache cascade), `notes/next_session_efficiency_and_ops.md`
+(the cost-to-serve handoff), and `notes/w0p2b_session_state.md` (the W0 close-out anchor).
+Memories `retrieval-cache-interaction`, `retrieval-sharding-decision`, `proactivity-is-the-product`
+and `golden-suite-variance-floor` are binding.
+
+You're picking up **Antonio**. W0 is COMPLETE: all six covered areas at the bar and LIVE
+(three wire-verified deploys, 2026-08-18 → 2026-08-20). **DECIDED (owner 2026-08-20):
+retrieval ships BEFORE W1** — the tier-2 shelves are the forcing function and the first
+beneficiary.
+
+1. **Build recall-first retrieval** per the cost-to-serve plan: structured filter +
+   join-traversal over Layer 1, serving the STABLE CACHED CORE plus a small per-query tail.
+   THE CENTRAL CONSTRAINT IS THE CACHE (memory `retrieval-cache-interaction`): a
+   per-query-varying prefix breaks the 0.1× cache read and can cost MORE than cached full
+   slices — variable content rides AFTER the cache breakpoints (message stream), never inside
+   or ahead of them. The retrieval approach is genuinely open (deterministic filter vs
+   join-traversal vs hybrid); decide it against the measured constraint, not by preference.
+2. **The gate that guards it: full-vs-retrieval golden diff** on the standing 70-scenario
+   suite, holding the model constant (the sequencing rule). THE BAR THAT MUST SURVIVE IS
+   PROACTIVITY — surfacing the unasked is the product; retrieval that fetches only what was
+   asked kills it. Any recall regression on the diff is a design failure, not a tuning knob.
+   Paid runs = estimate + owner approval, per standing rule.
+3. **First cargo: the tier-2 shelves** — `notes/w0p2_pool/{hamilton,peel,york,simcoe}/tier2_shelf.md`,
+   ~193 items verified to the six-test bar on 2026-08-20 with per-item spec pointers.
+   RE-VERIFY CURRENCY before authoring (the shelves' own instruction); the ~45 UNVERIFIED
+   York items need full verification. Author behind retrieval, gate, ship.
+4. **Budgets stay until the diff proves otherwise.** The 80K slice / 350K prefix ceilings are
+   only obsolete AFTER full-vs-retrieval shows equal-or-better recall + proactivity at lower
+   served bytes. Do not raise or ignore them on the promise of retrieval.
+5. Riding along, away from any gate: the assertion paydown queue (#11 federal-portability
+   regexes; #41's cap → the #37 human-review treatment; tic rates → F8), and the owner-approved
+   **sibling-analogue wave pass** (data-diff each area against all others' carried categories +
+   targeted verification — three measured misses earned it).
+
+Stop points: paid golden runs (estimate + go-ahead) · production push · genuine judgment
+calls. Close-out: this plan updated, `retrieval_design.md` extended with the built design,
+memory updated. **W1 unblocks when the diff is green.**
+
 ## SESSION W0 PART 2 — ✅ RETROS COMPLETE; TORONTO DEPLOYED + WIRE-VERIFIED (2026-08-20)
 
 **The second deploy is LIVE and proven from the wire.** Gate PASSED (0 sustained regressions,
