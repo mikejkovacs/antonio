@@ -592,3 +592,193 @@ without our having verified that specific group.
 
 **Queue disposition: 3 carried → 10 verified BUILD-PROGRAM + 1 DEPTH record covering 36 + 4 moved to
 an Ontario-Wide catchment. The 43-unverified residue item is DISCHARGED.**
+
+---
+
+# PART 3 — Housing With Supports (Oliver House, 7-bed HWS stream): the row spec
+
+**Verdict: `BUILD-PROGRAM` + `BUILD-PROVIDER`, with the per-diem held at PHONE and the bed counts
+carried as index-sourced, not as fact.** This is the row that settles the
+`residential_care_subsidy` grid cell.
+
+## What the evidence actually rests on — three legs, and they are not equal
+
+| leg | what it carries | status today |
+|---|---|---|
+| **Region of Peel's own page** — `peelregion.ca/housing-social-support/homeless-support/transitional-housing` | Oliver House's existence, its service description, its eligibility gate, its referral route | **200 LOADED-OK 2026-08-20**, re-read today |
+| **Ontario Health atHome healthline record** — `mississaugahaltonhealthline.ca/displayservice.aspx?id=60280` | the *"Housing With Supports"* naming, the two-stream split, bed counts, RGI, the operator relationship, accessibility, hours | **200 LOADED-OK 2026-08-20**; *"This information was last completely updated on **February 25, 2026**"* |
+| **SHIP's own site** — `shipshey.ca` | — | ⚠ **200 LOADED-OK 2026-08-20 and it corroborates NONE of it** |
+
+### ⚠ The own-site leg FAILS, and that governs how this row is written
+
+I read SHIP's whole housing section today — `/housing/` and
+`/housing/community-homes-for-opportunity-cho/`, both **200 LOADED-OK 2026-08-20**.
+
+**SHIP's own site does not contain the string "Oliver House". It does not contain "Housing With
+Supports". It publishes no bed count for CHO.** Its CHO page reads, in full and in the future tense:
+
+> "Community Homes for Opportunity (CHO) is a supportive housing program for people with serious
+> mental illness within the community, who may require a 24-hour supportive care living environment.
+> **The CHO program will be available to** individuals within SHIP's catchment area and is intended
+> to assist tenants by providing appropriate housing and support services within their own community."
+
+So the critic's structural finding — *"two streams with two routes… CHO **47 beds**… Housing With
+Supports **7 beds**"* — is sourced **entirely from index records** (healthline, corroborated on
+centralwesthealthline and `peel.cioc.ca/record/CAL1229`), and **the operator named in those records
+does not repeat any of it on its own surface.**
+
+**Registries are not currency.** The dated index record is good evidence that this was true in
+February 2026, and the Region's page independently proves Oliver House is live. But the bed split is
+a one-source structural claim, and the row must say so rather than assert 47 and 7 as facts.
+
+### ⚑ And the index contradicts itself on the arithmetic
+
+> **The healthline, verbatim:** *"Total capacity is **52 residents**, delivered through two intake
+> streams: Option 1: Community Homes for Opportunity (CHO) - **47 beds**… Option 2: Region of Peel -
+> Housing With Supports (HWS) - **7 beds**"*
+>
+> **The critic (`08_critic.md` §1.10):** *"a **54-bed** facility whose only published HWS application
+> route is a gmail address"*
+
+**47 + 7 = 54, but the source states 52.** The critic silently took the sum and wrote 54; the source
+says 52. **Neither number is safe to publish.** Carry the capacity as *"about 50 beds across two
+streams"* and put the exact figure on the phone ledger.
+
+## The row, as specified
+
+**Six tests**
+
+1. **Entity** — **Oliver House**, a residential home at **18186 Heart Lake Rd, Caledon ON L7K 1Z6**
+   (intersection Heart Lake Rd and Charleston Side Rd), operating **two intake streams in
+   partnership with the Region of Peel and SHIP (Services and Housing In the Province)**. The
+   healthline's organisation string is literally *"Oliver House - Community Homes for Opportunity
+   SHIP - Housing with Supports Region of Peel"*. Independently verifiable on the Region's own page
+   and in three separate index records.
+2. **URLs, loaded 2026-08-20** — Region parent `peelregion.ca/housing-social-support/homeless-support/transitional-housing`
+   **200 LOADED-OK** · healthline record **200 LOADED-OK** · `shipshey.ca/housing/` **200 LOADED-OK**
+   (silent on Oliver House) · `peel.cioc.ca/record/CAL1229` (index corroboration).
+   **⚠ Oliver House has no website of its own.** Its only published contact is a Gmail address.
+3. **Catchment** — *"Area Served: **Peel Region**"* (healthline). The home itself sits in **rural
+   northwest Caledon**, which matters for transport and for family visiting.
+4. **In-population match, quoted eligibility** — the Region's own page:
+
+   > "Offers **permanent housing, room and board, personal support, and assistance with activities of
+   > daily living for vulnerable adults with limited financial resources**. This support is crucial,
+   > as without it, these individuals risk facing significant health issues and potential loss of
+   > their housing."
+
+   > "**Specifically designed for those who do not qualify for long-term care**, Oliver House serves
+   > as a safe and affordable home for tenants requiring supervision and assistance. Peel Region's
+   > supportive housing program aims to help individuals with **serious mental illness** achieve and
+   > maintain stability… ensuring that those in need of **24-hour supportive care** receive essential
+   > housing, meals, and services."
+
+   And the two streams' own target sentences, from the healthline:
+   > **HWS (7 beds):** *"HWS is for adults who need **supportive housing with daily living assistance
+   > in a home-like setting**"*
+   > **CHO (47 beds):** *"CHO is for adults living with mental health challenges who want stable,
+   > safe, and affordable housing with person-centred, goal-focused supports in their own community"*
+   > **Overall target population:** *"**Men and women with mental health disorders who require a
+   > supportive housing environment**"*
+
+   **In scope, four ways** — "requiring supervision and assistance", "assistance with activities of
+   daily living", "24-hour supportive care", and the "do not qualify for long-term care" gate. This
+   is serious mental illness with substantial functional impairment, which clears our hook.
+5. **Contact** — **oliverhousecorbett@gmail.com** · **519-927-5285** · fax **519-927-5677** ·
+   administration Mon–Fri 8:30 am–4:30 pm.
+6. **Current operation** — live on the Region's current page today; healthline record *"last
+   completely updated on February 25, 2026"*; the referral workflow is described in operational
+   detail, which a dormant programme does not maintain.
+
+## Two defects to reproduce correctly, and one NOT to "fix"
+
+**(a) The Region truncates the email — ship the full address.** The Region's page says
+`oliverhousecorbett@gmail`, dropping the `.com`. The working address, verbatim on the healthline, is
+**oliverhousecorbett@gmail.com**. Ship the working one; note the Region's typo so a family who has
+already tried the broken address understands why.
+
+**(b) ⚠ DO NOT "correct" the 519 numbers.** This was caught as a correction-of-a-correction and it
+stands. Oliver House is in **rural northwest Caledon**, which is in the **519** area code — 519-927
+is the Caledon/Belfountain exchange. **519-927-5285 and 519-927-5677 are correct.** Normalising them
+to 905 would break a working contact for a family in crisis.
+
+## ⚑ Two facts nobody carried, and one of them is disqualifying for some families
+
+**⚠ `Accessibility: **Not Wheelchair Accessible**`** (healthline, verbatim). A supportive-housing
+home for adults needing *"assistance with activities of daily living"* and *"24-hour supportive
+care"* that **cannot house a wheelchair user**. This is the single most important line on the row.
+Any answer that offers Oliver House to a family whose relative uses a wheelchair without saying this
+sends them through an application that cannot succeed.
+
+**The two streams have genuinely different gatekeepers, and the row must not blur them.** Verbatim:
+
+> **CHO route:** *"Go to SHIP's website. Click the orange 'Apply' button. Complete the housing
+> application form. Under 'Housing Preferences,' select 'Oliver House.' **Important: All CHO
+> applications must go through SHIP's central intake. Oliver House does not have access to CHO
+> wait-lists**"*
+>
+> **HWS route:** *"Submit the application: Email to oliverhousecorbett@gmail.com, or Fax to
+> 519-927-5677. Call 519-927-5285 for assistance completing the form. Initial screening: Eligibility
+> is reviewed based on program criteria. If minimum criteria are met, an intake assessment is
+> scheduled… the home operator will contact applicant to arrange a tour and finalize the process.
+> If Oliver House is at full capacity, eligible referrals are placed on a waiting list… **All HWS
+> referrals are assessed internally by Oliver House**"*
+
+**Same building, two application systems, and the wrong one is a dead end.** A family that emails
+Oliver House for a CHO bed will not reach the waitlist; a family that applies through SHIP's central
+intake for an HWS bed is in the wrong queue. That is the most useful thing this row can say.
+
+**Historical lineage, worth carrying:** *"previously connected to the **Homes for Special Care
+Program**"*. That is the domiciliary-hostel ancestry, and it is why the `residential_care_subsidy`
+cell is PRESENT — HWS is the modern instrument in that lineage.
+
+## Cost — PHONE, as instructed, and here is exactly what to ask
+
+**Fees, verbatim and all we have: `Fees : Rent-geared-to-income`.** No per-diem, no room-and-board
+rate, no resident charge, no maximum is published anywhere — not on the Region's page, not on
+SHIP's, not in any of the three index records. Timestamped negative: searched all five surfaces on
+**2026-08-20**.
+
+> **PHONE — Oliver House, 519-927-5285** (Mon–Fri 8:30–4:30). Ask, in this order:
+> 1. For the **Housing With Supports** stream, what does a resident pay per month, and is it set as
+>    a per-diem or as a percentage of income? Is there a maximum?
+> 2. What happens to a resident on **ODSP** — is the charge taken from the board-and-lodge rate, and
+>    does the resident keep a comfort allowance?
+> 3. **How many HWS beds are there today, and what is the home's total capacity?** (The published
+>    record says 52 total but 47 + 7 = 54.)
+> 4. Is the home **wheelchair accessible in any part**, or is the "Not Wheelchair Accessible"
+>    classification whole-building?
+> 5. What is the current **HWS waiting time**?
+
+**Row disposition: `BUILD-PROGRAM` `prog_peel_housing_with_supports` (the HWS stream, Region-side
+intake) · `BUILD-PROVIDER` `loc_oliver_house` · `DEPTH` note recording the CHO stream and its
+SHIP-central-intake route as the sibling path · `confidence: medium` on the bed counts, `high` on
+eligibility, route and contact · one PHONE line on cost.**
+
+## Bonus — P147 SHIP Short Stay Crisis Support Program, verified from the operator's own site
+
+While confirming SHIP's silence on Oliver House I read `shipshey.ca/housing/short-stay-crisis/`
+(**200 LOADED-OK 2026-08-20**), which verifies register item **P147** far past what the register
+holds — and from the **operator's own surface**, not an index:
+
+> "The Short Stay Crisis Support Program offers voluntary support services to people with serious
+> mental illness, who are experiencing a crisis, and have come into conflict with the criminal
+> justice system. The program has **two locations, (South Mississauga and South Brampton) and 8 beds
+> at each location. 1 bed at each location is available for individuals who meet the program criteria
+> but who are not involved with the criminal justice system.** … Clients are provided with lodging
+> and support for **up to 14 days**."
+
+> "To receive services, the individual must meet the following criteria: **16+ years old** with
+> diagnosed or apparent mental health symptoms · Experiencing a crisis that escalates their symptoms
+> of mental illness · **Engaged in legal involvement (in the past 2 years) or have the potential for
+> criminal involvement** · **Residing or receiving services in Peel Region** · **NOT an immediate
+> risk to self or others**"
+
+Contacts: **Intake & Community Liaison 416-553-1288** (Mon–Fri 9 am–4 pm), fax 1-855-221-2120;
+Mississauga programme staff **905-279-9294**.
+
+**This is a mental-health-and-justice row with a hard 16+ floor, a 14-day cap, an explicit
+not-an-immediate-risk exclusion, and — crucially — a reserved non-justice-involved bed at each site.**
+That last detail opens the programme to a family whose relative is in crisis but has no criminal
+involvement, which the programme's own name would tell them they are excluded from.
+**P147: BUILD-PROGRAM, verified, own-site leg.**
