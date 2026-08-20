@@ -598,3 +598,72 @@ row: CFGT runs York's two French EarlyON sites, but **EarlyON is Ministry of Edu
 Education is not in item 49's ministry list** — so the "On y va" provision may sit **outside** the
 designation even though CFGT's MCCSS and MOH services sit inside it. **Encode that as a stated
 uncertainty, not as a resolved fact.**
+
+---
+
+# Boards, Early Intervention, and the community annex — what moved
+
+## The counts in the briefs were wrong in both directions
+- **YCDSB SEAC member associations: the live page names NINE.** The 2023 flyer prints **eight**.
+  **My brief said seven.** All three numbers circulate; **the live page is the one to build from.**
+  One entry is a **REJECT**: *ABC Ontario* is a **giftedness** association with **no York chapter** —
+  it fails the disability-relevance rule and has no local presence.
+- **CS Viamonde 2 / CSC MonAvenir 7 York schools** — the register's Y264 has six (CS-6 above).
+
+## York Region Early Intervention Services — **all six offices and all three neonatal clinics verified first-party today, exactly**
+The office layer is what turns an umbrella into an answer, and it is now established rather than
+asserted. ⚠ **Three different Newmarket addresses circulate for EIS; york.ca's `17150 Yonge St` is
+the one to use.** The KIDS Line **1-888-703-KIDS (5437)** is confirmed as the single front door, and
+it is **the same number Oak Valley Health publishes for its three Child Development Programs** — so
+Y142 and Y101 are **one door, not two**, and the build must not create two.
+
+## YRDSB CTEP — **the brief and the register are each HALF right**
+The register's parent-self-referral quote **is** on the page. **But so is a school-mediated default
+that runs on a staff-only internal form, and admission is always the agency's decision.** A row
+carrying only the self-referral sentence tells a parent they can apply directly, which is true on
+the page and misleading in practice; a row carrying only the school route tells them they cannot,
+which is false. **Carry both, and say which is the default.** ⚠ Also: **"York Academy" is the school
+REGISTER, not a set of classes** — the register's framing mislabels the entity.
+
+## ⛔ A depth fact that did NOT survive: Hope House's Richmond Hill office
+Critic #2 added *"a Richmond Hill office at 10909 Yonge St, Suite 212"* as depth the axis file
+lacked. **The organisation's own contact page publishes Aurora ONLY — zero hits for "Richmond
+Hill".** **Do not store it.** A critic's added depth is subject to the same bar as a finder's find.
+
+## The Kinark contamination question — **DISCHARGED, and one brief claim corrected**
+**`loc_kinark_central_east` IS carried** — contrary to my brief, which told V4 that we carry neither
+Kinark nor York Hills. It is **scoped to Simcoe only** and offers **no assessment services**, so the
+2026-02-18 discontinuation does not reach it. **"Kinark" returns 0 hits in 49,514 characters of the
+EIS page.** It appears in two board rows **as a transition collaborator only**. **No carried or
+specced row in the boards/EIS cluster routes a family to Kinark for an assessment.** That is the
+question that mattered, and it is closed.
+
+## The registry-currency rows in this cluster — 2 of 4 recovered, and the two failures are instructive
+- **Y226 Circle of Care → SHIP** (own news post dated **2026-08-17** — three days old).
+- **Y312 Hill House Hospice → SHIP** (its own *"Fall 2025 Newsletter"*). ⭐ **And the reason it was
+  ever in doubt: the register never loaded `hillhousehospice.com` — only the `.ca`, which is
+  NXDOMAIN. The organisation's real site was one character away.** A TLD guess produced a
+  false doubt, exactly as `ontariocamps.ca` would have produced a false absence for the whole camp
+  axis.
+- **Y225 Langar Seva → stays NV.** Newest first-party content is a **March 2024** newsletter; the
+  critic's *"Aug 30 event"* is a day-and-month with **no year**; and — the decisive signal — **the
+  site's contact bar still carries unedited template placeholders: `(+91)-1231231231` and
+  `info@website99.net`.** **A live site is not a maintained site**, and template placeholders in the
+  contact block are the cheapest possible test of which one you are looking at.
+- **Y311 Doane House Hospice → stays NV.** Sitemap generated **2012**, Events page empty, **no
+  2024-or-later date anywhere.**
+
+## Y305 — the Vaughan Special Olympics gap is REAL, and its evidence needed a qualifier
+**Verified live:** the catchment sentence names **five municipalities and zero occurrences of
+"Vaughan"**, while York South runs Vaughan Bocce at Maple Community Centre. ⚠ **But that entry's
+schedule line reads *"starting Thursday September 12, 2024"*** — a qualifier the register lacks.
+**A gap asserted from a stale roster is worse than no gap**, so the row must carry the date of the
+evidence it rests on.
+
+## A fifth costume for the "200 is not a fetch" class, on a host already in the class
+`marchofdimes.ca` returned an **HTTP 200 of 212 bytes** with an **empty `<body>`** (Imperva
+challenge) to the boards cluster, and an **HTTP 200 of 847 bytes** carrying an iframe to the
+providers cluster — **the same host, the same block, two different byte counts, minutes apart.**
+Together with `cilt.ca` returning a **403 today where the sweep measured a 200 of 482 bytes**, the
+conclusion is firm: **block responses vary in size AND in status code, so neither can be used as a
+detector. Only the body content can.**
