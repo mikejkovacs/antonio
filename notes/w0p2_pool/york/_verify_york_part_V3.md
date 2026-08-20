@@ -565,12 +565,9 @@ specific building**. A merged row answers neither family.
   named sub-jobs were prioritised over breadth because the spawn refusal cut the budget for this
   cluster to what one orchestrator could run alongside assembly. **They remain at the register's
   disposition, unverified by this pass** — that is a stated gap, not a silent pass.
-- **The CHATS no-wheelchair trap (Y285) was not re-driven first-party today.** The sweep's quotation
-  stands and must reach the row: *"**CHATS is unable to provide wheelchair-accessible transportation
-  to residents of York Region.**"* For a York wheelchair user the answer is ADAPT, Routes' single
-  accessible van, or a private operator — **not CHATS**. Routes' hard limits likewise: **one van**,
-  *"up to 3 wheelchairs … and 3 walk-ons"*, **"all wheelchair clients must be accompanied by
-  caregiver"**, and an exclusion of *"those using wheelchairs wider than 28 inches"*.
+- **The CHATS no-wheelchair trap (Y285) WAS re-driven — see §J. The sweep's version is too absolute
+  and would produce a wrong answer in the hardest case.**
+- **Routes CC (Y284) re-driven — see §J.**
 - **Mackenzie Health's five OAP stream pages** were not walked. Correction C4 stands unverified by
   me: **"York-Simcoe Brain Injury Services" is a stream inside Mackenzie Health's Centre for
   Behaviour Health Sciences, not a free-standing agency** → ONE organisation row with ABI inside it
@@ -756,3 +753,111 @@ critic #2's N4**, which closed the axis with *"No York-located CNIB/VLRO office 
 side is a routing row on the provincial register, not a York row."* **It is a York office.**
 The lesson is critic #2's own S2-6 in reverse: **he closed an axis on a null search while the
 registry AND the operator's own site both carried the positive.** A null search is not an absence.
+
+---
+
+## J. ⭐ The transportation cluster — and the CHATS trap is REAL but STATED TOO ABSOLUTELY
+
+### J1. ⛔ CHATS (Y285) — the sweep's sentence would give the wrong answer in exactly the hard case
+**The sweep's version, carried through two files and my own brief:**
+> *"CHATS is unable to provide wheelchair-accessible transportation to residents of York Region."*
+
+**What CHATS's own document says, recovered and quoted today (2026-08-20 09:15):**
+> *"CHATS has no service available for wheelchair dependent clients in York Region, **unless the
+> client is going to a location not serviced by Mobility Plus (YRT+)**."*
+
+**The exception is the whole answer.** The absolute version tells a wheelchair user "CHATS is not
+for you". The real rule says CHATS **is** their option **precisely when York's own paratransit
+cannot take them** — i.e. the **out-of-region trip**, which is the hard case: the out-of-town
+specialist appointment, the hospital in another region. **Our data would have shut the one door that
+was open**, and it would have done so with a quoted sentence, which is the most convincing way to be
+wrong.
+
+**How it was recovered, and it is a new trap in its own right.** `https://www.chats.on.ca/transportation`
+**301-redirects to `http://chats.on.ca/transportation`** — an **HTTPS→HTTP downgrade** — and that
+page-shaped path serves **`application/pdf`, 219.8 KB**, not HTML. An agent expecting a web page
+gets binary and is likely to record it as empty or unreadable. Extracted with `pypdf`.
+
+**⚠ Two corrections this forces:**
+1. **`00_corrections_11_axes.md` B-2 attached the https→http 301 warning to the WRONG HOST.** It
+   says the warning on **`routescc.org`** *"DID NOT REPRODUCE"* — correct, and I confirm it: Routes
+   loaded cleanly over HTTPS today. **The host that actually does it is `chats.on.ca`.** The
+   observation was real and the attribution was wrong, which is why it looked like a false alarm.
+2. **⚠ CURRENCY — the quoted document is FIVE YEARS OLD.** PDF metadata: `/CreationDate
+   D:20201015`, `/ModDate D:20210611`, `/Author DONNA`, Microsoft Word. **It is linked from a live
+   path today**, which is exactly the Y415/FTEB shape — *a document is only as fresh as the last
+   time someone re-read it*. **Ship the exception, and date the quote to 2021.** Then phone it: the
+   Mobility Plus carve-out is the kind of interagency arrangement that changes without a web edit.
+
+**Also recovered from the same document, none of it in the register, all quoted:**
+- **Persons Served:** *"Older adults, and persons over the age of 18 with a physical or cognitive
+  condition needing a non-medical escort, who find it physically/financially difficult to use taxis,
+  or are ineligible for municipal accessible transit."* — **18+ with a physical OR COGNITIVE
+  condition**, which is a wider disability hook than the register carries.
+- **Eligibility:** *"Persons over 55 **and** adults who are ineligible for or unable to use other
+  publicly funded transportation services due to physical or other barriers"* — **note the `and`:
+  this is not a 55+ programme**, and reading it as one (the obvious skim) excludes our whole
+  population.
+- **The four gates that decide whether a person can actually use it**, quoted: *"be able to enter
+  and exit the agency vehicles with limited assistance (i.e. arm for support)"* · *"not require
+  continuous supervision, unless an escort is present"* · *"meet CHATS guidelines for wheelchair
+  transport, if a wheelchair is required"* · *"have a pathway from his/her door to the vehicle that
+  is safe and free of obstacles and hazards"* · *"consent to participate in a telephone assessment,
+  or at the Service Coordinator's discretion, a home visit"*.
+  **"Not require continuous supervision" is this project's most-measured trap, hit again** — the
+  third door in York (after ASAC and "Independent Living") that excludes much of the
+  developmental-disability population by a capability test rather than a diagnosis test. **The
+  escort clause is the mitigation and must travel with the gate**: supervision is disqualifying
+  *unless an escort comes along*.
+- **Exclusions:** those who *"demonstrate behaviour that may put others/himself/herself at risk"*
+  and those who *"are eligible for municipally funded accessible transportation services"* — the
+  second is the mirror of the Mobility Plus carve-out and confirms the logic: **CHATS is designed to
+  sit where the municipal service does not reach.**
+
+### J2. Routes Connecting Communities (Y284) — clean, and the age claim is confirmed STRONGER
+`routescc.org/transportation` — **200 LOADED-OK over HTTPS, real body, 2026-08-20 09:15** (no
+downgrade; B-2 confirmed).
+- **Eligibility, quoted:** *"residents of York Region who cannot, because of their financial,
+  physical or mental challenges, travel by conventional transit or taxi."*
+- **⭐ NO AGE REQUIREMENT IS STATED ANYWHERE ON THE PAGE.** That confirms correction **B-1** — *"the
+  Routes CC age claim is understated, and the correct version is stronger"* — from the operator's own
+  current page. In a service class where nearly everything else is gated at 55+ or 65+, **an
+  all-ages community transportation service in York is a materially different answer** and must not
+  be flattened into the seniors category by association.
+- **Catchment:** York Region, destinations *"within 160km round trips"* — so out-of-region medical
+  travel is in scope, which pairs directly with the CHATS carve-out above.
+- **⚠ The fee structure has a rule a family will not expect, quoted in substance:** self-funded
+  clients pay by distance, and **a one-way trip is billed at the two-way distance**. Extra stops $2
+  each (max 2); an appointment exceeding 2 hours incurs **double fare** minus an admin fee. **Fee
+  subsidy assistance is available for those in financial need** — that last clause is the row's most
+  useful sentence and is absent from the register.
+- **⭐ The booking window is the operational fact that decides the answer: rides must be booked by
+  4 PM Wednesday for the following week** (dispatch Thursdays); last-minute requests *may* be
+  accommodated with confirmation the day prior. **This is not a service you can use for an
+  appointment booked on short notice**, and a caregiver needs to know that before they rely on it.
+- **Currency:** no explicit date or copyright year; the fee graphic is named **`NEWFEES2026`** — a
+  first-party 2026 signal, but a filename is thin. **Treat as adequate for existence, not for the
+  fee figures**; the fees go to the phone item.
+- **⚠ Registry-richer-than-operator, the Doane House shape:** the accessibility specifics the sweep
+  carried — **one accessible van**, *"up to 3 wheelchairs … and 3 walk-ons"*, **"all wheelchair
+  clients must be accompanied by caregiver"**, and the exclusion of *"those using wheelchairs wider
+  than 28 inches"* — **are NOT on the operator's own page**, which mentions only an *"Accessibility
+  Vehicle"* option. Per S2-6, **ship both with attribution**: the operator for the service, the
+  registry for the specifications, and neither presented as resolving the other. **The 28-inch limit
+  and the mandatory caregiver are the two facts most likely to turn a booking into a refusal at the
+  door**, so they must reach served prose even though they are registry-sourced.
+
+### J3. The York wheelchair-transport answer, assembled
+Putting J1, J2 and the municipal cluster's Y405/Y406 together gives the honest picture, which no
+single row states:
+- **Mobility Plus (YRT+)** is the municipal paratransit and the default.
+- **CHATS** is available to a wheelchair user **only for destinations Mobility Plus does not serve**
+  (2021 document — confirm).
+- **Routes CC** has **one** accessible van, needs a caregiver, excludes chairs wider than 28 inches,
+  and needs a week's notice.
+- **Vaughan** offers accessible taxis at meter rate (Y404).
+- **There is no disability fare on YRT conventional service (Y405) and no taxi scrip in York
+  (Y406).**
+
+**That is a thin answer, and the thinness is itself the finding.** It should be stated plainly to a
+family rather than concealed by listing four providers as though each were a full option.
