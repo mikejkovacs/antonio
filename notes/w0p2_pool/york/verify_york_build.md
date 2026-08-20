@@ -124,3 +124,26 @@ evidence standard this wave enforces everywhere else — **a first-party dated a
 argument from silence on two web pages** — so the brief's instruction is the stale half. It is
 resolved on the evidence in the regional cluster below, and the resolution is stated explicitly
 rather than assumed.
+
+---
+
+## How this file is organised
+
+Four verification clusters ran against the register. **Each cluster's full per-item six-test detail
+lives in its own part file**; this file carries the integrated build spec — verdicts, the correction
+specs, the grid dispositions, the phone ledger and the residue.
+
+| cluster | scope | part file |
+|---|---|---|
+| **V1** | regional / CMSM — dental, Housing with Supports, EIS-adjacent, provincial→local, OW benefits | `_verify_york_part_V1.md` |
+| **V2** | municipal — the 6×9 table, windrow, tax deferral, home repair, fares, PLAY, libraries, transit, fire | `_verify_york_part_V2.md` |
+| **V3** | providers — Kinark, LDAYS, attendant services, transport, camps, the registry-currency rows, Z1/Z2 | `_verify_york_part_V3.md` |
+| **V4** | boards · EIS · francophone · community annex (hospice / adapted sport / meals) | `_verify_york_part_V4.md` |
+
+**⚠ V3 was not a sub-agent.** Its spawn was refused — **`Concurrent subagent limit reached`,
+2026-08-20 08:57** — which is the constraint the York sweep itself measured as binding (*"at wave
+scale, parallelism — not search — is what rations a sweep"*), firing again one wave later. **The
+orchestrator executed that cluster's scope itself**, per the pattern finder 08 established, and its
+coverage is correspondingly narrower; the gaps are named in `_verify_york_part_V3.md` §G rather than
+hidden. **Twenty SHIP provider rows in that cluster were not individually re-driven and remain at
+the register's disposition, unverified by this pass.**
