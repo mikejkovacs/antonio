@@ -1215,7 +1215,7 @@ number for an area not listed above.
 PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
 ==============================================================================
 
-# programs (70 rows)
+# programs (73 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -2264,9 +2264,9 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   program_id: prog_odsp_employment
   name: ODSP Employment Supports
   short_name: ODSP-ES
-  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. In some regions Employment Ontario handles this instead.
+  plain_language_summary: ODSP Employment Supports is the job-and-training side of ODSP — separate from the monthly income support. It funds job placement, training, business start-up assistance, workplace accommodations, and other employment-related services for adults whose disability is a substantial barrier to competitive employment. You DON'T need to be on ODSP Income Support to qualify; the eligibility test is whether your disability creates a real barrier to work. Everywhere except First Nations delivery sites, Employment Ontario now handles this — call Employment Ontario or your local Employment Ontario provider rather than an ODSP office.
   jurisdiction: provincial_on
-  administering_body: MCCSS (delivered via local service providers or Employment Ontario in some regions)
+  administering_body: MCCSS (First Nations delivery sites only); Employment Ontario everywhere else
   program_type: direct_service
   acquisition_model: entitlement
   age_min: 16
@@ -2282,7 +2282,7 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   eligibility_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   apply_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
   contact_url: https://www.ontario.ca/page/ontario-disability-support-program-employment-supports
-  last_verified_date: 2026-05-27
+  last_verified_date: 2026-08-18
   confidence: high
 
 --- prog_accessible_parking_permit (Accessible Parking Permit)
@@ -3116,6 +3116,82 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   overview_url: https://parks.canada.ca/voyage-travel/tarifs-fees
   program_mechanics: At a Parks Canada national park or historic site, a support person accompanying a visitor with a disability who depends on them is admitted free, with free program access. No card; assessed at the gate. The visitor pays regular admission.
   last_verified_date: 2026-08-06
+  confidence: high
+
+--- prog_smile_accessibility_fund (SMILE Canada Accessibility Fund)
+  program_id: prog_smile_accessibility_fund
+  name: SMILE Canada Accessibility Fund
+  short_name: SMILE Accessibility Fund
+  plain_language_summary: SMILE Canada helps families of children and youth with disabilities pay for therapies, adaptive equipment and respite — without requiring a formal diagnosis, which makes it one of the few funds a family stuck on an assessment waitlist can actually use. The child must be 30 or younger, live in Canada, and the household income must be $70,000 or less. You cannot apply cold: the family registers with SMILE first and a needs assessment (typically scheduled 4-8 weeks after intake) must be on file before the fund opens up — so register well before you need the money.
+  jurisdiction: federal
+  administering_body: SMILE Canada — Support Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 30
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Org registration gate (verbatim): 'Have a disability and/or long-term health condition (no formal diagnosis required)', 'Be under 30 years old', 'Live in Canada.' Fund gate (verbatim): registered with SMILE with a needs assessment on file; 30 or younger; 'In financial need — as determined by a total combined annual household income of $70,000 or under', with a published multi-child exception.
+  typical_annual_value_notes: No per-family cap is published — deliberately left empty. Covers: therapeutic activities (SLP, behavioural, OT, PT, aquatic, music), counselling/mental-health services for the child, respite, parent coaching, assistive technology and adaptive equipment (wheelchairs, walkers, standers, bath seats, hospital beds and mattresses, ceiling track/lifts). NOT covered: non-adaptive strollers; iPads or any electronic devices (with or without doctor recommendation); medications, dental, prescription glasses; household items; food; accessibility vehicles and modifications; tutoring.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.smilecan.org/accessibility-fund
+  amount_url: https://www.smilecan.org/accessibility-fund
+  eligibility_url: https://www.smilecan.org/accessibility-fund
+  apply_url: https://www.smilecan.org/become-a-smile-family
+  contact_url: https://www.smilecan.org/contact-us
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_direct_funding (Direct Funding Program (self-managed attendant services))
+  program_id: prog_direct_funding
+  name: Direct Funding Program (self-managed attendant services)
+  short_name: Direct Funding
+  plain_language_summary: Direct Funding pays you to hire your own attendants instead of being assigned workers by an agency. Money comes to you every month and you become the employer — you recruit, hire, train, schedule and pay the people who help you with things like washing, dressing and getting out of bed, up to about 212 hours a month. To qualify you need to be 16 or older, live in Ontario, need attendant services because of a permanent physical disability, and be able to run it yourself: the application has to be written in your own words and you meet a selection panel in person. There is a province-wide waiting list and its length is not published — call and ask. Being the employer is real work: about 21% goes on top of wages for CPP, EI, vacation pay and WSIB, out of the same money.
+  jurisdiction: provincial_on
+  administering_body: Ontario Ministry of Health — administered by the Centre for Independent Living in Toronto (CILT), Inc. with the Ontario Network of Independent Living Centres (ONILC)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ THE TITLE TRAP, MEASURED AND CONFIRMED: despite the administering body being a Centre for INDEPENDENT LIVING, this program does NOT serve applicants whose disability is developmental or intellectual only. Eligibility (verbatim, dfontario.ca — the applicant must meet ALL): 'you are age 16 or over' · 'you are a resident of Ontario' · 'you require attendant services due to a permanent physical disability' · 'you are able to complete the written application on your own initiative and in your own words' · 'you are able to meet with a Selection Panel to discuss your needs and determine your eligibility' · 'you are able to schedule attendants' · 'you are able to hire (and fire, if necessary), train and supervise one or more attendant workers' · 'you are able to meet all the legal requirements a […]
+  typical_annual_value_notes: No dollar figure is published — the amount follows the assessed hours. Maximum hours verbatim: 'The maximum amount of attendant service allowed for any one individual is an average of 7 hours per day. When averaged over a year, the maximum is 212.2 hours per month.' Paid as monthly funds to the participant, who self-manages and is the employer of record. THE HEADLINE FIGURE IS NOT ALL WAGES: the participant must pay Mandatory Employment Related Costs at 21% of total employee earnings — CPP, EI, vacation pay, public holidays and WSIB — out of the same funding. Funding is portable throughout Ontario. For contrast, PACE's agency attendant outreach caps at 'up to 21 hours of personal support/week maximum' — a very different level of service from ~212 hours a month.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.dfontario.ca/
+  amount_url: https://www.dfontario.ca/
+  eligibility_url: https://www.dfontario.ca/
+  apply_url: https://www.dfontario.ca/
+  contact_url: https://www.dfontario.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_rmhc_toronto (Ronald McDonald House Toronto (family accommodation))
+  program_id: prog_rmhc_toronto
+  name: Ronald McDonald House Toronto (family accommodation)
+  short_name: Ronald McDonald House Toronto
+  plain_language_summary: If your child is being treated at SickKids or another qualifying Toronto hospital and you live more than 55 km away, you can stay in a private family bedroom steps from the hospital for $15 a night. You cannot refer yourself — a hospital social worker in Toronto has to send the referral, so ask them early, because rooms are wait-listed and there is no guarantee of one on the day you arrive. Every adult guest also has to pass a criminal background check, which takes time to arrange. Laundry, food from the pantry and an on-site school are included.
+  jurisdiction: provincial_on
+  administering_body: Ronald McDonald House Charities Toronto (charity 11885 2631 RR0001)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: The gate is the child's illness and the family's DISTANCE, not a diagnosis category. Verbatim from the admission-requirements page — families who stay at the House: 'Live a minimum distance of 55 km away from the House / Are parents/legal guardians of a child, 18 years of age or younger, receiving medical treatment for a life-threatening or serious illness at SickKids or another qualifying hospital / Have a referral from a hospital social worker in Toronto, and complete an application form.' ⚠ THE 55 KM RULE IS AN EXCLUSION AND IT IS EASY TO READ BACKWARDS: a Toronto family can never qualify. This is a row for an out-of-town Ontario family travelling INTO Toronto for care — which is why it is authored at the provincial tier and not as a Toronto local row. No income test is published. […]
+  typical_annual_value_notes: $15 a night per family, verbatim: 'While the actual cost to Ronald McDonald House Toronto to accommodate one family is $183 per night, donations mean families are asked to contribute just $15 a night. A family is defined as up to two adults and their children.' (The admission-requirements page states the internal cost as $288 a night — the two RMHC pages disagree on the internal figure; $15 is consistent across both and is the only number worth serving.) Also free: laundry machines and detergent, pantry and common-fridge food, business centre, on-site school. 81 bedrooms.
+  application_lifecycle: one_time
+  overview_url: https://ronaldmcdonaldhousetoronto.ca/
+  amount_url: https://ronaldmcdonaldhousetoronto.ca/staying-with-us/
+  eligibility_url: https://ronaldmcdonaldhousetoronto.ca/our-house/admission-requirements/
+  apply_url: https://ronaldmcdonaldhousetoronto.ca/our-house/admission-requirements/
+  contact_url: https://ronaldmcdonaldhousetoronto.ca/
+  last_verified_date: 2026-08-19
   confidence: high
 
 

@@ -41,7 +41,7 @@ GEOGRAPHY CROSSWALK — TORONTO
 LOCAL PROGRAMS — TORONTO
 ==============================================================================
 
-# programs (13 rows)
+# programs (26 rows)
 
 --- prog_toronto_fair_pass (Fair Pass Transit Discount Program)
   program_id: prog_toronto_fair_pass
@@ -149,7 +149,7 @@ LOCAL PROGRAMS — TORONTO
   eligibility_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/welcome-policy-recreation-fee-subsidy/
   apply_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/welcome-policy-recreation-fee-subsidy/welcome-policy-application/
   contact_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/welcome-policy-recreation-fee-subsidy/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-19
   confidence: high
 
 --- prog_toronto_adapted_inclusive_rec (Adapted and Inclusive Recreation Services (AIS))
@@ -175,8 +175,8 @@ LOCAL PROGRAMS — TORONTO
   eligibility_url: https://www.toronto.ca/city-government/accessibility-human-rights/accessibility-at-the-city-of-toronto/city-services-for-people-with-disabilities/accessible-recreation/
   apply_url: https://www.toronto.ca/city-government/accessibility-human-rights/accessibility-at-the-city-of-toronto/city-services-for-people-with-disabilities/accessible-recreation/adapted-inclusive-services-first-contact-form/
   contact_url: https://www.toronto.ca/city-government/accessibility-human-rights/accessibility-at-the-city-of-toronto/city-services-for-people-with-disabilities/accessible-recreation/
-  last_verified_date: 2026-06-03
-  confidence: medium
+  last_verified_date: 2026-08-19
+  confidence: high
 
 --- prog_toronto_access_to_housing (Access to Housing (Rent-Geared-to-Income / MyAccesstoHousingTO))
   program_id: prog_toronto_access_to_housing
@@ -338,7 +338,7 @@ LOCAL PROGRAMS — TORONTO
   retroactive_window: N/A (typically prospective approval before purchase).
   funding_period_rules: Discretionary, budget-limited; help is per-approved-item.
   program_mechanics: Call 416-338-8888 → eligibility/needs screen (income, not-on-assistance, item) → approval for the specific health item → fund pays the vendor or reimburses on approval.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-19
   confidence: medium
 
 --- prog_toronto_tess_medical_items (Toronto Medical Items, Devices and Supplies (TESS))
@@ -368,7 +368,7 @@ LOCAL PROGRAMS — TORONTO
   retroactive_window: N/A (approval typically before purchase).
   funding_period_rules: Per-item discretionary; consumable supplies can be ongoing.
   program_mechanics: Identify the medically needed item → if ADP-eligible, apply to ADP (~75%) and request TESS for the ~25% co-pay; if non-ADP, TESS assesses directly → approval → vendor paid / item provided.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-19
   confidence: medium
 
 --- prog_toronto_rent_bank (Toronto Rent Bank)
@@ -402,6 +402,358 @@ LOCAL PROGRAMS — TORONTO
   funding_period_rules: Budget-limited city-funded grant delivered by NIP; one-time grant per qualifying crisis.
   program_mechanics: Apply online/Local Access Centre with proof of income + arrears (landlord ledger / eviction notice / LTB docs) or deposit docs → NIP eligibility review (85% rent test, income/asset limits, not-on-assistance) → grant paid to landlord.
   last_verified_date: 2026-08-18
+  confidence: high
+
+--- prog_toronto_guide_dog_benefit (Guide Dog Benefit (Toronto Ontario Works))
+  program_id: prog_toronto_guide_dog_benefit
+  name: Guide Dog Benefit (Toronto Ontario Works)
+  short_name: Toronto Guide Dog Benefit
+  plain_language_summary: If someone in your household receives Ontario Works and has a specially trained guide, hearing or service dog, the City pays $84 a month toward the dog's care — no receipts required. This is a MANDATORY benefit, not a favour: if it is refused, the refusal can be appealed. You will need the dog's certificate from an accredited training facility, or a registration card from the Ministry of the Attorney General — that second route matters if your dog was owner-trained.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Toronto Employment & Social Services
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: ontario_works_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Any client, spouse or dependant who, due to a disability, has a specially trained dog certified for use as a guide, hearing or service dog. NOT vision-only — hearing and service dogs are named. Documentation: certificate from an accredited training facility OR a registration card from the Ministry of the Attorney General.
+  typical_annual_value_low: 1008
+  typical_annual_value_high: 1008
+  typical_annual_value_notes: $84.00 per month, per dog, per benefit-unit member; reviewed every 12 months; no receipts required.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  amount_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/guide-dog-benefit/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  appeal_window: Refusal appealable — Appeals Review Unit 416-397-0292.
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_medical_transportation (Medical Transportation Benefit (Toronto Ontario Works))
+  program_id: prog_toronto_medical_transportation
+  name: Medical Transportation Benefit (Toronto Ontario Works)
+  short_name: Toronto Medical Transportation
+  plain_language_summary: If you receive Ontario Works in Toronto and your travel to medical appointments costs $15 or more in a month, the City pays those transportation costs — public transit, or a taxi if a health professional writes that you cannot take transit for medical reasons. Taxi money can be issued in advance of the appointments. This is a mandatory benefit: a refusal can be appealed.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Toronto Employment & Social Services
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: ontario_works_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Regular appointments with a doctor, dentist or other designated health professional (published list includes physician, optometrist, OT, physiotherapist, dentist, denturist, dietician, midwife, nurse, pharmacist, SLP, audiologist, psychologist, chiropractor, chiropodist, podiatrist), or attending an addiction treatment program; costs $15+/month and not otherwise covered.
+  typical_annual_value_notes: Reimbursement with a $15/month floor. Public-transit claims are capped at the cost of a TTC monthly transit pass; the TTC retires the Monthly Pass on 2026-08-31 in favour of fare capping, and the City has not yet published a replacement ceiling — ask your caseworker what the current monthly maximum is. The taxi stream is written as an alternative to transit and is not obviously bound by that cap.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  amount_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/medical-transportation/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  appeal_window: Mandatory benefit — refusal appealable (Appeals Review Unit 416-397-0292).
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_ow_dental_dentures (Emergency Dental and Dentures (Toronto Ontario Works / Accerta))
+  program_id: prog_toronto_ow_dental_dentures
+  name: Emergency Dental and Dentures (Toronto Ontario Works / Accerta)
+  short_name: Toronto OW Dental & Dentures
+  plain_language_summary: Adults 18+ receiving Ontario Works or Emergency Assistance in Toronto — and, less obviously, adult dependants 18+ of someone on ODSP — get emergency dental treatment and dentures through the City's dental administrator, Accerta. Coverage is automatic once you are eligible; there is no application. The rule that catches people: the dentist or denturist must get pre-approval BEFORE the work — the City never reimburses dental costs you have already paid.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — TESS, delivered by AccertaClaim Servicorp Inc.
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: ontario_works_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: adults 18+ on OW/EA, 'as well as dependents 18 years and older whose parent is receiving Ontario Disability Support Program (ODSP)'. The surprise rule: 'Adult dependents (aged 18 and up) of people receiving ODSP are covered by Ontario Works for dental instead of by ODSP.'
+  typical_annual_value_notes: Emergency dental treatment, dentures, replacements/repairs/relines, lab fees and exams. Denture amounts: complete upper $469 · complete lower $577 · partial upper $482 · partial lower $506; replacement once per 5 years; repairs capped $88 per denture per 12 months; relines once per 36 months.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  amount_url: https://www.toronto.ca/community-people/employment-social-support/health-support/eligible-emergency-dental-procedures/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/dental-services/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  appeal_window: Dental/denture denials appealable — Appeals Review Unit 416-397-0292.
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_extended_health_benefit (Extended Health Coverage on Leaving Ontario Works (Toronto))
+  program_id: prog_toronto_extended_health_benefit
+  name: Extended Health Coverage on Leaving Ontario Works (Toronto)
+  short_name: Toronto Extended Health Benefit
+  plain_language_summary: When you leave Ontario Works — for a job, or because other income puts you over the limit — your health coverage does not have to stop with it. Toronto runs three continuation streams: up to 12 months of employment health benefits if you left for work, the Extended Health Benefit if you left for other income and your medical costs outweigh the excess, and coverage through Better Jobs Ontario training. The catch is timing: ask your caseworker BEFORE the file closes, because after one month the door moves to the Hardship Fund.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Toronto Employment & Social Services
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Directive: 'Eligible for social assistance in the month preceding application' and 'Cost of the requested health benefit exceeds the amount of excess income.' The disability hook is what it carries forward: medical supplies and special devices, ADP co-payments, mobility-device batteries and repairs, medical transportation, routine eye exams.
+  typical_annual_value_notes: Extended Employment Health Benefit: six months, extendable by six more where ending it 'may be harmful to the health of a member of the benefit unit or may jeopardize the employment' — up to 12 months; ODB for the first six, then Trillium, with the Trillium deductible payable by the City on request.
+  application_lifecycle: periodic
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/extended-health-benefit/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_funeral_burial (Funeral and Burial Assistance (City of Toronto))
+  program_id: prog_toronto_funeral_burial
+  name: Funeral and Burial Assistance (City of Toronto)
+  short_name: Toronto Funeral & Burial Assistance
+  plain_language_summary: When someone dies in Toronto without enough money in their estate to pay for a basic funeral, burial or cremation, the City pays for it — including for anyone who was on Ontario Works or ODSP when they died. The one rule that cannot be undone: the City must authorize the services BEFORE you sign anything with a funeral home or cemetery. Call 416-338-8888, option 4, first — or if the death happens after hours, tell the funeral provider you will be applying to the City on the next business day.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — TESS, Client Special Services Unit / Funeral Services Unit
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: estate_and_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: available 'for those who pass away while receiving assistance from Ontario Works (OW) or Ontario Disability Support Program (ODSP), as well as for deceased Toronto residents who do not have enough money in their estate to cover funeral expenses.' Not restricted to social-assistance recipients.
+  typical_annual_value_notes: Covers funeral services, burial including opening/closing the plot, and cremation including interment or scattering, 'in accordance with the established rates' — the dollar maximums are not published (phone ledger).
+  application_lifecycle: one_time
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/policies-and-procedures/funerals-and-burials/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_cooling_device (Cooling Devices — Free Portable Air Conditioner (Toronto TESS))
+  program_id: prog_toronto_cooling_device
+  name: Cooling Devices — Free Portable Air Conditioner (Toronto TESS)
+  short_name: Toronto Cooling Device
+  plain_language_summary: The City gives out free portable air conditioners — purchased, delivered and installed at no cost — to Toronto residents whose doctor or nurse practitioner prescribes one for a medical condition. Requests are only taken in a summer window (May 1 to July 31 in 2026) and a household can get one once every four years. The window is closed for this year; the City has run a May-to-July window each season, so plan to call in early May with the prescription ready.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Toronto Employment & Social Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: STRICTER than it looks (verbatim): 'A prescription from a physician or nurse practitioner with a diagnosis is required. The diagnosis must indicate that a cooling device is required to control the room temperature/humidity as part of a treatment plan, and failing to provide this care would result in a hospitalization or severe risk to life.' Conditions named: cancer, chronic heart/lung conditions incl. COPD, heart or neurological conditions, HIV, dialysis, chronic mental disorders on medication, severe asthma. Any age; OW/ODSP or low-income.
+  typical_annual_value_notes: A portable air conditioner unit purchased and installed by the City through its delivery partner, at no cost. Once per household every four years, without exception. Central AC and ceiling fans are excluded.
+  application_lifecycle: periodic
+  renewal_interval_years: 4
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/health-support/medical-supplies-and-devices/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/health-support/medical-supplies-and-devices/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/health-support/medical-supplies-and-devices/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/medical-supplies-and-devices/
+  funding_period_rules: Intake window May 1 - July 31 each year (2026 dates published; closed as of 2026-08).
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_homemakers_nurses (Homemakers and Nurses Services (City of Toronto))
+  program_id: prog_toronto_homemakers_nurses
+  name: Homemakers and Nurses Services (City of Toronto)
+  short_name: Toronto Homemakers Services
+  plain_language_summary: The City pays for in-home homemaking — light housekeeping, laundry, shopping and meal preparation — for Toronto residents with limited income whose disability or health condition stops them doing those things. It is not a seniors-only programme, even though it lives on the City's seniors pages: an adult 18 or over qualifies if a physician confirms in writing that the condition is not expected to improve. Call 416-392-8579 to start; there is a phone screening, then a home visit for a financial and functional assessment. Seniors are given priority and there is a wait list, so call before the need is urgent.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Seniors Services & Long-Term Care (delivered via contracted community agencies)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 18+, 'Have a physical disability or mental condition that a physician confirms, in writing, is not expected to improve; OR are sixty-five years of age or over and have a sustained or periodic impairment.' The 65+ clause is an alternative route, not a gate. Also required: unable to carry out homemaking tasks; stable medical/mental health status, compliant with treatment plan, ABLE TO SELF-DIRECT CARE (a real gate for significant cognitive impairment); no other formal or informal supports available.
+  typical_annual_value_notes: Subsidised homemaking; no fee schedule published — the subsidy is set at the financial assessment.
+  application_lifecycle: periodic
+  overview_url: https://www.toronto.ca/community-people/children-parenting/seniors-services/seniors-health-services/homemakers-and-nurses-services/
+  eligibility_url: https://www.toronto.ca/community-people/children-parenting/seniors-services/seniors-health-services/homemakers-and-nurses-services/
+  apply_url: https://www.toronto.ca/community-people/children-parenting/seniors-services/seniors-health-services/homemakers-and-nurses-services/
+  contact_url: https://www.toronto.ca/community-people/children-parenting/seniors-services/seniors-health-services/homemakers-and-nurses-services/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_every_child_belongs (Every Child Belongs (Toronto licensed child care inclusion support))
+  program_id: prog_toronto_every_child_belongs
+  name: Every Child Belongs (Toronto licensed child care inclusion support)
+  short_name: Every Child Belongs
+  plain_language_summary: If your child has extra support needs and is in a licensed Toronto child care programme, the City puts a resource consultant into that programme — at no cost to you — to build an individual support plan with you and the staff, and to coach the centre. You do not apply directly: ask the centre supervisor, or your home child care agency's home visitor, to make a request for service. If your child is not in a programme yet, start with the Toronto SmartStart Hub at 1-833-575-KIDS.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Children's Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: For 'children with extra support needs' in Toronto LICENSED child care (centre-based or licensed home child care); the page defines the term: 'The term "extra support needs" refers to "special needs".' No diagnosis requirement published. Ages not published — effectively the licensed-child-care range; recorded as not published, not invented.
+  typical_annual_value_notes: No cost to the family; the resource consultant is funded by the City.
+  application_lifecycle: periodic
+  overview_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/child-care-support/licensed-child-care/services-for-children-with-extra-support-needs/
+  eligibility_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/child-care-support/licensed-child-care/services-for-children-with-extra-support-needs/
+  apply_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/child-care-support/licensed-child-care/services-for-children-with-extra-support-needs/
+  contact_url: https://www.toronto.ca/community-people/employment-social-support/child-family-support/child-care-support/licensed-child-care/services-for-children-with-extra-support-needs/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_ttc_travel_training (Wheel-Trans Travel Training (TTC))
+  program_id: prog_ttc_travel_training
+  name: Wheel-Trans Travel Training (TTC)
+  short_name: TTC Travel Training
+  plain_language_summary: A free, one-on-one TTC programme that teaches Wheel-Trans customers to use regular buses, streetcars and the subway — up to four sessions with a travel trainer on a route you choose, covering trip planning, wayfinding, PRESTO, boarding, and what to do when things go wrong. If Wheel-Trans has moved your trips to 'Family of Services' — partly on conventional transit — this is the support that makes that workable, and nobody tells you it exists.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: Toronto Transit Commission — Wheel-Trans
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_ttc_wheel_trans
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Wheel-Trans offers a free Travel Training program for all Wheel-Trans customers who are required to take conventional transit.' Eligibility is DERIVATIVE of Wheel-Trans registration (itself disability-tested) — the disability hook is inherited, not independently tested.
+  typical_annual_value_notes: Free. Up to four 1:1 sessions with a travel trainer on the route of your choice.
+  application_lifecycle: one_time
+  overview_url: https://www.ttc.ca/accessibility
+  eligibility_url: https://www.ttc.ca/wheel-trans/family-of-services/travel-training
+  apply_url: https://www.ttc.ca/wheel-trans/family-of-services/travel-training
+  contact_url: https://www.ttc.ca/wheel-trans/family-of-services/travel-training
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_community_crisis_service (Toronto Community Crisis Service (TCCS))
+  program_id: prog_toronto_community_crisis_service
+  name: Toronto Community Crisis Service (TCCS)
+  short_name: Toronto Community Crisis Service
+  plain_language_summary: If someone 16 or older is in a mental health crisis in Toronto and you do not want to call the police, dial 211 and ask for the Toronto Community Crisis Service. Trained crisis workers come to you — any hour, any day, anywhere in the city, free. They can also help afterwards: food, a shelter referral, a ride to hospital if that is what is needed, and a follow-up connection to ongoing support.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Community Safety and Wellbeing (four community anchor partners; 211 dispatch)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'provides free, confidential, in-person mental health supports city-wide from mobile crisis worker teams. TCCS supports Toronto residents 16 years of age or older and is available 24 hours a day, seven days a week.' No upper age bound. Serves exactly the population a police response harms — autistic adults and people with intellectual disabilities in crisis.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.toronto.ca/community-people/public-safety-alerts/community-safety-wellbeing-programs/toronto-community-crisis-service/
+  eligibility_url: https://www.toronto.ca/community-people/public-safety-alerts/community-safety-wellbeing-programs/toronto-community-crisis-service/
+  apply_url: https://www.toronto.ca/community-people/public-safety-alerts/community-safety-wellbeing-programs/toronto-community-crisis-service/
+  contact_url: https://www.toronto.ca/community-people/public-safety-alerts/community-safety-wellbeing-programs/toronto-community-crisis-service/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_habitat_subsidy (Habitat Services Boarding Home Subsidy (Toronto))
+  program_id: prog_toronto_habitat_subsidy
+  name: Habitat Services Boarding Home Subsidy (Toronto)
+  short_name: Habitat Services Housing
+  plain_language_summary: Habitat Services funds and monitors supportive boarding homes across Toronto for adults 16+ whose mental health challenges are seriously impacting their lives. Rent is room and board — meals, 24-hour staffing and housekeeping included — at a fixed rate: $543.30 a month on ODSP, $356.72 on Ontario Works. You cannot apply to Habitat directly: all referrals go through The Access Point (416-640-1934), and it is a vacancy match, not an entitlement — the home's operator has a say. This is the closest thing Toronto has to the residential care subsidy other municipalities run.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: Habitat Services (under agreement with the City of Toronto; jointly funded with the Ministry of Health)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Habitat's own gate: 'Individuals 16 years and older with mental health challenges that are seriously impacting their lives'; must qualify for a housing subsidy under Ministry of Health criteria and be 'willing to accept some level of support from the housing provider'. The adjudicating gate is The Access Point's: 16+, 'living with serious and persistent mental health concerns' — the functional-severity threshold dx_severe_mental_illness requires. Some homes offer higher support and/or programs for addictions and/or managed alcohol.
+  typical_annual_value_notes: Room and board at fixed rates read live 2026-08-19: ODSP tenants $543.30/month; Ontario Works tenants $356.72/month; other income pays a percentage of income; tenants ineligible for subsidy negotiate individually with the owner/operator.
+  application_lifecycle: one_time
+  overview_url: https://habitatservices.org/
+  amount_url: https://habitatservices.org/intake-and-referral/
+  eligibility_url: https://habitatservices.org/intake-and-referral/
+  apply_url: https://habitatservices.org/intake-and-referral/
+  contact_url: https://habitatservices.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_hb_family_support_fund (Holland Bloorview Family Support Fund)
+  program_id: prog_hb_family_support_fund
+  name: Holland Bloorview Family Support Fund
+  short_name: HB Family Support Fund
+  plain_language_summary: If your child under 19 receives OHIP-covered clinical care at Holland Bloorview, this fund can pay up to $1,000 a year toward equipment, respite, recreation or medication. The mechanic families get wrong: the annual limit counts what you REQUEST, not what you receive — an inflated ask burns the limit even if only part is approved. Ask for what you need. Applications need a letter of support from the care team and a cost estimate; decisions usually come within one to four weeks.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_body: Holland Bloorview Kids Rehabilitation Hospital
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family_need
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim gate: 'A child under the age of 19 who is receiving clinical care and/or therapy through an OHIP-covered service at Holland Bloorview.' EXCLUSIONS verbatim: fee-for-service programs only (aquatics, dental, Spiral Garden camp) do NOT qualify — 'The fee-for-service programs are not clinical services'; and 'Accessing care through Holland Bloorview after the age of 19 does not qualify.' The catchment is clinical, not geographic — a Peel family whose child is a Bloorview client IS eligible.
+  typical_annual_value_high: 1000
+  typical_annual_value_notes: Total $1,000 per fiscal year across all categories; equipment $1,000/yr (up to $1,500 for a single piece on one invoice); respite $750/yr; recreation $500/yr; medication $500/yr. 'For most families, a portion of the requested amount will be approved.'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://hollandbloorview.ca/our-services/family-workshops-resources/holland-bloorview-family-support-fund
+  amount_url: https://hollandbloorview.ca/our-services/family-workshops-resources/holland-bloorview-family-support-fund
+  eligibility_url: https://hollandbloorview.ca/our-services/family-workshops-resources/holland-bloorview-family-support-fund
+  apply_url: https://hollandbloorview.ca/our-services/family-workshops-resources/holland-bloorview-family-support-fund
+  contact_url: https://hollandbloorview.ca/our-services/family-workshops-resources/holland-bloorview-family-support-fund
+  funding_period_rules: Fiscal-year fund (April-March); applications accepted until exhausted.
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_toronto_accessible_parking (Accessible Parking — Municipal Exemptions and Designated On-Street Spaces (Toronto))
+  program_id: prog_toronto_accessible_parking
+  name: Accessible Parking — Municipal Exemptions and Designated On-Street Spaces (Toronto)
+  short_name: Toronto Accessible Parking
+  plain_language_summary: In Toronto, a valid Accessible Parking Permit is worth real money and access on the street: permit holders park free at on-street meters and pay-machines during legal hours, and are exempt from signed permit-parking streets, 1- and 2-hour limits, and some prohibited-parking areas (10 a.m. to 3 p.m. only), up to a maximum of 24 hours. You can also ask the City for a designated accessible space in front of your home — free, via 311 — if you have a permanent permit, live at the address, and have no off-street parking. If you don't drive, a letter from the TTC confirming you are a regular Wheel-Trans user supports the request.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: city
+  administering_body: City of Toronto — Transportation Services
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Gated only on holding a valid Ontario Accessible Parking Permit. Designated on-street space (verbatim): 'Have a valid permanent Accessible Parking Permit', 'Live at the address where the space is requested', 'Have no available off-street parking'; non-drivers 'must provide confirmation from the Toronto Transit Commission (TTC) that you are a regular Wheel-Trans user.'
+  typical_annual_value_notes: Free metered parking during legal hours plus exemptions (verbatim): 'may park at on-street parking meters, parking machines or mobile only zones without depositing a payment during the hours of legal operation'; exempt from signed prohibited parking (10:00-15:00 restrictions), signed permit-parking streets, and signed 1-2 hour limits — all 'for a period not to exceed a maximum of 24 hours'.
+  application_lifecycle: one_time
+  overview_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
+  eligibility_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
+  apply_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
+  contact_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
+  last_verified_date: 2026-08-19
   confidence: high
 
 
@@ -570,7 +922,24 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (24 rows)
+# local_resources (56 rows)
+
+--- loc_karis (Karis Disability Services)
+  resource_id: loc_karis
+  name: Karis Disability Services
+  short_name: Karis (formerly Christian Horizons)
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
+  address: 2972 Islington Ave, Unit 2-5, Toronto, ON
+  phone: 416-633-0614
+  overview_url: https://karis.org/
+  contact_url: https://karis.org/
+  last_verified_date: 2026-08-19
+  confidence: high
 
 --- loc_dso_toronto (Developmental Services Ontario Toronto Region)
   resource_id: loc_dso_toronto
@@ -585,10 +954,10 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 2 Surrey Place, Toronto, ON M5S 2C2
   phone: 1-855-372-3858
-  overview_url: https://www.surreyplace.ca/services/dso-toronto-region/
+  overview_url: https://www.surreyplace.ca/programs/inquire/ea07bcca-784d-f111-bec7-7c1e52531a50/developmental-services-ontario-dso-toronto-region
   intake_url: https://www.dsontario.ca/agencies/dso-toronto
-  contact_url: https://www.surreyplace.ca/services/dso-toronto-region/
-  last_verified_date: 2026-06-03
+  contact_url: https://www.surreyplace.ca/programs/inquire/ea07bcca-784d-f111-bec7-7c1e52531a50/developmental-services-ontario-dso-toronto-region
+  last_verified_date: 2026-08-19
   confidence: high
 
 --- loc_family_service_toronto (Family Service Toronto (Passport / Options))
@@ -623,7 +992,7 @@ LOCAL RESOURCES
   phone: 416-925-5141
   overview_url: https://www.surreyplace.ca/
   contact_url: https://www.surreyplace.ca/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-19
   confidence: high
 
 --- loc_community_living_toronto (Community Living Toronto)
@@ -654,11 +1023,12 @@ LOCAL RESOURCES
   geography_type: ctc_catchment
   serves_municipalities: Toronto
   service_system_region: Toronto (GTA-wide referral)
+  administers_programs: prog_hb_family_support_fund
   address: 150 Kilgour Road, Toronto, ON M4G 1R8
   phone: 416-425-6220
   overview_url: https://hollandbloorview.ca/
   contact_url: https://hollandbloorview.ca/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-19
   confidence: high
 
 --- loc_geneva_centre_autism (Geneva Centre for Autism)
@@ -991,4 +1361,547 @@ LOCAL RESOURCES
   intake_url: https://springboardservices.ca/springboard-developmental-services-ds/
   contact_url: https://springboardservices.ca/contact-springboard/
   last_verified_date: 2026-06-09
+  confidence: high
+
+--- loc_habitat_services (Habitat Services (Toronto boarding home program))
+  resource_id: loc_habitat_services
+  name: Habitat Services (Toronto boarding home program)
+  short_name: Habitat Services
+  plain_language_summary: The non-profit that funds and monitors Toronto's subsidized supportive boarding homes for adults with serious mental health challenges — 45 boarding homes and 31 apartment units across the city, most with 24-hour staffing and meals included. Referrals go through The Access Point, not to Habitat directly.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  administers_programs: prog_toronto_habitat_subsidy
+  parent_org: Mental Health Program Services of Metropolitan Toronto
+  address: 2238 Dundas St W, Suite 301, Toronto, ON M6R 3A9
+  phone: 416-537-2721
+  overview_url: https://habitatservices.org/
+  intake_url: https://habitatservices.org/intake-and-referral/
+  contact_url: https://habitatservices.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_broadview_village (The Salvation Army Broadview Village)
+  resource_id: loc_broadview_village
+  name: The Salvation Army Broadview Village
+  short_name: Broadview Village
+  plain_language_summary: A Salvation Army agency in Toronto running 14 residential group homes, supported independent living, day programs, respite and pre-employment programs for adults 18+ with developmental disabilities — plus a separate mental-health ladder (Booth Supportive Services) for adults with a mental health diagnosis who have experienced homelessness. Which door you use depends on which of the two you have.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: The Salvation Army
+  address: 1132 Broadview Avenue, Toronto, ON M4K 2S5
+  phone: 416-425-1052
+  overview_url: https://broadviewvillage.ca/
+  intake_url: https://broadviewvillage.ca/admission-information/
+  contact_url: https://broadviewvillage.ca/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_the_access_point (The Access Point (Toronto Mental Health and Addictions Access Point))
+  resource_id: loc_the_access_point
+  name: The Access Point (Toronto Mental Health and Addictions Access Point)
+  short_name: The Access Point
+  plain_language_summary: The single front door for Toronto's mental health supportive housing and intensive case management — one application reaches 50+ partner agencies, and none of them can be applied to directly. Free, self-referral accepted, also serves people in French. Be prepared for a wait: intake assessment can take several weeks, and Toronto's supportive-housing waitlist holds more than 14,000 people.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: LOFT Community Services (lead agency)
+  address: 145 Front St East, Unit 301, Toronto, ON M5A 1E3
+  phone: 416-640-1934
+  overview_url: https://theaccesspoint.ca/
+  intake_url: https://theaccesspoint.ca/
+  contact_url: https://theaccesspoint.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_neighbours_community_homes (Neighbours Community Homes (formerly Houselink))
+  resource_id: loc_neighbours_community_homes
+  name: Neighbours Community Homes (formerly Houselink)
+  short_name: Neighbours (Houselink)
+  plain_language_summary: One of Toronto's largest non-profit supportive housing providers for people living with mental health and substance use challenges — more than 50 properties across the city, rent geared to income. Applications go through The Access Point's centralized waitlist, not to Neighbours directly.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 805 Bloor St W, Toronto, ON
+  phone: 416-703-9266
+  overview_url: https://neighbours.org/
+  intake_url: https://neighbours.org/supportive/
+  contact_url: https://neighbours.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_loft_community_services (LOFT Community Services)
+  resource_id: loc_loft_community_services
+  name: LOFT Community Services
+  short_name: LOFT
+  plain_language_summary: A large mental-health agency providing supportive housing and one-on-one support for people 16+ whose serious mental health issues or other complex challenges prevent them from living independently — over 30 residential locations, plus in-home supports in Toronto Community Housing buildings. LOFT is also the lead agency behind The Access Point, which is where housing applications actually go.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 15 Toronto Street, 9th Floor, Toronto, ON M5C 2E3
+  phone: 416-979-1994
+  overview_url: https://loftcs.org/
+  intake_url: https://loftcs.org/housing/
+  contact_url: https://loftcs.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_findhelp_211_central (Findhelp Information Services / 211 Central Region)
+  resource_id: loc_findhelp_211_central
+  name: Findhelp Information Services / 211 Central Region
+  short_name: 211 Central (Findhelp)
+  plain_language_summary: Toronto's 211 service — free, confidential information and referral to community, social, health and government services, 24 hours a day in 180+ languages. Findhelp runs the Central Region contact centre: when a Toronto caregiver dials 211, this is who answers. It is also the dispatch line for the Toronto Community Crisis Service.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto
+  service_system_region: 211 Central Region
+  parent_org: Findhelp Information Services
+  address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
+  phone: 211
+  overview_url: https://211central.ca/
+  intake_url: https://211central.ca/
+  contact_url: https://211central.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_oh_athome_toronto (Ontario Health atHome — Toronto (four branches))
+  resource_id: loc_oh_athome_toronto
+  name: Ontario Health atHome — Toronto (four branches)
+  short_name: OH atHome Toronto
+  plain_language_summary: Government-funded home care — nursing, personal support, school health support services and therapy at home — for Toronto. One number reaches it: call 310-2222 (no area code) or 1-833-515-1234, any day of the year. Toronto is split across four regional branches and the dividing lines aren't published, but you never need to know them: the central number routes you.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Toronto
+  service_system_region: Toronto (split: Toronto Central · Central · Central East · Mississauga Halton)
+  parent_org: Ontario Health atHome
+  address: 250 Dundas St W, Suite 305, Toronto, ON M5T 2Z5 (Toronto Central branch)
+  phone: 310-2222
+  overview_url: https://ontariohealthathome.ca/
+  intake_url: https://ontariohealthathome.ca/
+  contact_url: https://ontariohealthathome.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_cilt (Centre for Independent Living in Toronto (CILT))
+  resource_id: loc_cilt
+  name: Centre for Independent Living in Toronto (CILT)
+  short_name: CILT
+  plain_language_summary: CILT is where you apply for attendant care in Toronto and York Region. Its Attendant Service Application Centre (ASAC) is the single front door — one application covers every attendant-service agency in both regions, so you do not apply to each agency separately, and CILT keeps the shared waiting list. CILT also runs Direct Funding, the Ontario program that pays you to hire your own attendants. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
+  administers_programs: prog_direct_funding
+  address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
+  phone: 416-599-2458
+  overview_url: https://www.dfontario.ca/
+  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166582
+  contact_url: https://www.dfontario.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_pace_independent_living (PACE Independent Living)
+  resource_id: loc_pace_independent_living
+  name: PACE Independent Living
+  short_name: PACE
+  plain_language_summary: PACE provides attendant care for adults in Toronto with physical disabilities and neurological conditions — workers who come to your own home to help with personal care, up to about 21 hours a week, plus 24-hour on-site care in nine supportive housing buildings. You do not apply to PACE. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 970 Lawrence Ave. West, Suite 210, Toronto, ON M6A 3B6
+  phone: 416-789-7806
+  overview_url: https://www.pace-il.ca/
+  intake_url: https://www.pace-il.ca/attendant-outreach
+  contact_url: https://www.pace-il.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_canadian_helen_keller_centre (Canadian Helen Keller Centre)
+  resource_id: loc_canadian_helen_keller_centre
+  name: Canadian Helen Keller Centre
+  short_name: CHKC
+  plain_language_summary: The Canadian Helen Keller Centre supports people who are deafblind. Its intervenors act as your eyes and ears — they go with you to appointments, to the bank, to the grocery store, and help you communicate — and they serve people right across Ontario, not only in Toronto. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 101-422 Willowdale Ave., Toronto, ON M2N 5B1
+  phone: 416-730-9501
+  overview_url: https://www.chkc.org/
+  intake_url: https://www.chkc.org/intervenors/
+  contact_url: https://www.chkc.org/contact/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_cota (Cota)
+  resource_id: loc_cota
+  name: Cota
+  short_name: Cota
+  plain_language_summary: Cota supports Toronto adults living with mental health challenges, a brain injury, or a developmental disability — case management, day programs and supportive housing. Most of it is reached through Developmental Services Ontario or the Toronto ABI Network rather than by calling Cota directly, with one exception worth knowing: the Dual Diagnosis Case Management team takes self-referrals from age 1 […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  phone: 416-785-9230
+  overview_url: https://cotainspires.ca/
+  intake_url: https://cotainspires.ca/developmental-services/
+  contact_url: https://cotainspires.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_woodgreen (WoodGreen Community Services)
+  resource_id: loc_woodgreen
+  name: WoodGreen Community Services
+  short_name: WoodGreen
+  plain_language_summary: WoodGreen is one of Toronto's biggest community agencies, and it runs free developmental-disability support for both children and adults in the city's east end. Adult services are reached only through Developmental Services Ontario, so start there — but the children's stream and the employment help you can approach directly. Both developmental streams are also delivered in French.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 815 Danforth Avenue, Suite 100, Toronto, ON M4J 1L2
+  phone: 416-645-6000
+  overview_url: https://www.woodgreen.org/services/disability
+  intake_url: https://www.woodgreen.org/programs/services-for-adults-with-developmental-disabilities
+  contact_url: https://www.woodgreen.org/contact-us
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_jvs_toronto (JVS Toronto)
+  resource_id: loc_jvs_toronto
+  name: JVS Toronto
+  short_name: JVS Toronto
+  plain_language_summary: JVS Toronto helps people with disabilities find and keep work. Most of its disability employment services are free and government-funded, including streams for people on ODSP and a six-month project with a paid work placement for adults 18 to 30 on the autism spectrum. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
+  address: Al Green Resource Centre, Toronto, ON
+  phone: 416-787-1151
+  overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
+  intake_url: https://www.jvstoronto.org/riseability/
+  contact_url: https://www.jvstoronto.org/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_saaac (SAAAC Autism Centre)
+  resource_id: loc_saaac
+  name: SAAAC Autism Centre
+  short_name: SAAAC
+  plain_language_summary: SAAAC is a Scarborough autism centre offering therapy, family support, art, camps and adult day programs. Despite its origins serving South Asian families it is open to everyone — say that out loud, because the name puts families off. Its caregiver counselling program, SAAAC CARES, is free, runs across Ontario, and the only requirement is that your child has an autism diagnosis.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 705 Progress Ave, Unit 63, Scarborough, ON M1H 2X1
+  phone: 416-289-0100
+  overview_url: https://saaac.org/programs/
+  intake_url: https://saaac.org/program/saaac-cares/
+  contact_url: https://saaac.org/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_strides_toronto (Strides Toronto)
+  resource_id: loc_strides_toronto
+  name: Strides Toronto
+  short_name: Strides Toronto
+  plain_language_summary: Strides Toronto runs autism and developmental services for children, youth and young adults in Toronto's east end and Scarborough — including some of the only respite left in the city. Alternate Saturdays, after-school, and cover for March break, summer and school closure days, at 184 Galloway Road. You do not need a referral: call 416-438-3697 and press 1 to book an intake appointment. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 100 Consilium Place, Suite 600, Toronto, ON M1H 3E3
+  phone: 416-438-3697
+  overview_url: https://stridestoronto.ca/programs-services/autism-and-developmental-services/
+  intake_url: https://stridestorontoautismservices.ca/programs-services/
+  contact_url: https://stridestoronto.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_bob_rumball_toronto (Bob Rumball Canadian Centre of Excellence for the Deaf — Toronto (North York) campus)
+  resource_id: loc_bob_rumball_toronto
+  name: Bob Rumball Canadian Centre of Excellence for the Deaf — Toronto (North York) campus
+  short_name: Bob Rumball Toronto
+  plain_language_summary: The main campus of Bob Rumball, on Bayview Avenue in North York. It supports Deaf, deafened and hard-of-hearing adults who also have a developmental disability or dual diagnosis — residential support, community participation, a day program, and respite and parent relief — all delivered in sign language rather than through an interpreter. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Bob Rumball Foundation for the Deaf
+  address: 2395 Bayview Ave., North York, ON M2L 1A2
+  phone: 416-449-9651
+  overview_url: https://bobrumball.org/adult-developmental-services/
+  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166505
+  contact_url: https://www.bobrumball.org/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_surexcare (SurexCARE (formerly Surex Community Services))
+  resource_id: loc_surexcare
+  name: SurexCARE (formerly Surex Community Services)
+  short_name: SurexCARE
+  plain_language_summary: SurexCARE runs eleven staffed group homes in Toronto's east end and Scarborough for adults with developmental disabilities, with support available around the clock. Its John Carbone Centre in Scarborough runs day programs — and those are open to people from the community, not only to residents of its homes, which is the part most families miss.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 40 Wynford Drive, Suite 311, North York, ON M3C 1J5
+  phone: 416-469-4109
+  overview_url: https://www.surexcare.com/
+  intake_url: https://www.surexcare.com/programs/community-support-program/
+  contact_url: https://www.surexcare.com/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_participation_house_toronto (Participation House Toronto)
+  resource_id: loc_participation_house_toronto
+  name: Participation House Toronto
+  short_name: Participation House Toronto
+  plain_language_summary: Participation House Toronto runs staffed homes in Scarborough for adults 18 and over who live with both physical and developmental disabilities and need help around the clock — a combination very little else in Toronto serves. Places are limited and referrals go through Developmental Services Ontario, and you need to be receiving ODSP to qualify. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Participation House Toronto Parent Association (PHTPA)
+  address: 1 Burnview Crescent, Toronto, ON M1H 1B4
+  phone: 416-439-3226
+  overview_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=51148
+  contact_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=51148
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_aptus (Aptus Treatment Centre)
+  resource_id: loc_aptus
+  name: Aptus Treatment Centre
+  short_name: Aptus
+  plain_language_summary: Aptus supports children and adults with developmental disabilities and complex needs, including dual diagnosis, across Toronto and York Region — supported living homes, day programs and clinical services. Important right now: Aptus is in a legal strike, and as of its last update the school programs and the adult day program at Samor Road are closed. Supported living is still running. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: Toronto and York Region
+  address: 40 Samor Rd, Toronto, ON M6A 1J6
+  phone: 416-633-5775
+  overview_url: https://aptustc.com/
+  intake_url: https://aptustc.com/contact-us
+  contact_url: https://aptustc.com/contact-us
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_core_toronto (CORE Toronto)
+  resource_id: loc_core_toronto
+  name: CORE Toronto
+  short_name: CORE Toronto
+  plain_language_summary: CORE runs a day program in west-end Toronto for adults 18 and over who have a developmental disability or a dual diagnosis. There are two ways in and they are different doors: for government-funded support the application goes through Developmental Services Ontario – Toronto Region, but if you have Passport funding or are paying privately you can contact CORE directly at intake@core-toronto.ca or […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 41 Alma Ave, 2nd Floor, Toronto, ON M6K 3L6
+  phone: 416-340-7929
+  overview_url: https://core-toronto.ca/
+  intake_url: https://core-toronto.ca/apply-now/
+  contact_url: https://core-toronto.ca/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_montage_support_services (Montage Support Services)
+  resource_id: loc_montage_support_services
+  name: Montage Support Services
+  short_name: Montage
+  plain_language_summary: Montage supports adults 18 and over with a developmental disability who live in the GTA — group homes, supported independent living, planning help, and respite. The order matters: you need to be registered with Developmental Services Ontario FIRST, and only then do you apply to Montage directly. They confirm within about seven business days, then arrange an intake meeting and trial visits. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: Unit #1 – 130 North Queen Street, Etobicoke, ON M8Z 2E4
+  phone: 416-780-9630
+  overview_url: https://montagesupport.ca/
+  intake_url: https://montagesupport.ca/our-services/respite/
+  contact_url: https://montagesupport.ca/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_meta_centre (Meta Centre)
+  resource_id: loc_meta_centre
+  name: Meta Centre
+  short_name: Meta Centre
+  plain_language_summary: Meta Centre has supported people with developmental disabilities, dual diagnoses and multiple disabilities across the GTA for forty years. Its respite runs in Toronto as well as Vaughan — Saturdays at 401 Champagne Drive, a Tuesday and Thursday evening social club, one Sunday a month, and holiday, March break and summer camps. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan
+  service_system_region: GTA — Toronto, Vaughan, Scarborough
+  address: 401 Champagne Drive, Toronto, ON M3J 2C6
+  phone: 416-736-0199
+  overview_url: https://metacentre.ca/
+  intake_url: https://metacentre.ca/programs/respite-services/
+  contact_url: https://metacentre.ca/contact/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_harmony_place (Harmony Place Support Services)
+  resource_id: loc_harmony_place
+  name: Harmony Place Support Services
+  short_name: Harmony Place
+  plain_language_summary: Harmony Place runs weekday programs in North York for adults with disabilities — wellness, life skills, community outings and learning. There are two ways in and the age matters: from 18 you can buy a spot directly by sending an intake questionnaire to Jackie Kelly, but government-funded spots only start at 21 and go through DSO Toronto. Between 18 and 21 the private-pay route is the only one.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 6-132 Railside Rd., Toronto, ON M3A 1A3
+  phone: 416-510-3114
+  overview_url: https://www.harmonyplace.on.ca/
+  intake_url: https://www.harmonyplace.on.ca/hp/accessing-services
+  contact_url: https://www.harmonyplace.on.ca/hp/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_addus (Addus)
+  resource_id: loc_addus
+  name: Addus
+  short_name: Addus
+  plain_language_summary: Addus runs day programs, art studios and supported employment in Toronto for young adults with developmental disabilities, across five sites. You pay with Passport funding or privately — there is no DSO-allocated route in, which means no DSO waitlist either. Call 416-544-8847 to ask about space and cost, because neither the age range nor the fees are published anywhere.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 40 Orchard View Blvd., Suite 213, Toronto, ON M4R 1B9
+  phone: 416-544-8847
+  overview_url: https://addus.org/
+  intake_url: https://addus.org/day-supports-programs/
+  contact_url: https://addus.org/contact/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_card_riding (CARD — Community Association for Riding for the Disabled)
+  resource_id: loc_card_riding
+  name: CARD — Community Association for Riding for the Disabled
+  short_name: CARD
+  plain_language_summary: CARD runs therapeutic horseback riding in North York for children and adults with disabilities. Riders start at age 4 and there is no upper age limit. Everyone is assessed by CARD staff first; that assessment costs $100, and a session of 9 to 11 weeks runs $570 to $870, with CARD fundraising to cover the rest of the real cost of more than $1,500. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 4777 Dufferin Street, Toronto, ON M3H 5T3
+  phone: 416-667-8600
+  overview_url: https://card.ca/
+  intake_url: https://card.ca/program-riders/
+  contact_url: https://card.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_united_for_literacy_toronto (United for Literacy — Toronto Independent Studies Program)
+  resource_id: loc_united_for_literacy_toronto
+  name: United for Literacy — Toronto Independent Studies Program
+  short_name: United for Literacy (Toronto)
+  plain_language_summary: United for Literacy runs Independent Studies in Toronto — free one-to-one and small-group tutoring for adults with a mild intellectual disability who want to keep building reading, writing and everyday self-management skills. It runs September to June, online or in person at 35 Jackes Avenue near Yonge and St. Clair, with trained volunteer tutors for one or two hours a week. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: United for Literacy (formerly Frontier College)
+  address: 35 Jackes Ave, Toronto, ON M4T 1E2
+  phone: 1-800-555-6523
+  overview_url: https://www.unitedforliteracy.ca/Programs/Ontario
+  intake_url: https://www.unitedforliteracy.ca/
+  contact_url: https://www.unitedforliteracy.ca/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_lights_toronto (LIGHTS (Community Living Toronto))
+  resource_id: loc_lights_toronto
+  name: LIGHTS (Community Living Toronto)
+  short_name: LIGHTS
+  plain_language_summary: LIGHTS helps Toronto families set up a home outside the family house for an adult with an intellectual disability. A facilitator works with you on the plan, the budget and the funding proposal, and the program itself can contribute up to $25,000 a year for up to five years while you wait for ministry funding. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Community Living Toronto
+  address: 20 Spadina Road, Toronto, ON M5R 2S7
+  phone: 647-725-1326
+  overview_url: https://www.lights.to/
+  intake_url: https://www.lights.to/faq
+  contact_url: https://www.lights.to/contact-us
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_variety_village (Variety Village)
+  resource_id: loc_variety_village
+  name: Variety Village
+  short_name: Variety Village
+  plain_language_summary: Variety Village is a sports and recreation centre in Scarborough built to be usable by people with disabilities — one-to-one adapted swim lessons from age 3, adapted sport, camps with a support worker, and evening respite programs from age 14 so you get a break. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  parent_org: Variety – the Children's Charity (Ontario)
+  address: 3701 Danforth Ave, Toronto, ON M1N 2G2
+  phone: 416-699-7167
+  overview_url: https://www.varietyvillage.ca/
+  intake_url: https://www.varietyvillage.ca/adult-day-programs/
+  contact_url: https://www.varietyvillage.ca/
+  last_verified_date: 2026-08-19
+  confidence: medium
+
+--- loc_centennial_infant_child_centre (Centennial Infant and Child Centre)
+  resource_id: loc_centennial_infant_child_centre
+  name: Centennial Infant and Child Centre
+  short_name: Centennial Infant and Child Centre
+  plain_language_summary: A Toronto charity for young children with developmental delays or disabilities, from birth to about age four. An early-childhood interventionist comes into your home to work on goals alongside you, and there is an integrated half-day preschool at Yonge and St. Clair with a physiotherapist, occupational therapist and speech-language pathologist on site. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 1580 Yonge St, Toronto, ON M4T 1Z8
+  phone: 416-935-0200
+  overview_url: https://cicc.ca/
+  intake_url: https://cicc.ca/programs/early-intervention/
+  contact_url: https://cicc.ca/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_silver_creek_preschool (Silver Creek Centre for Early Learning & Development (Silver Creek Pre-School))
+  resource_id: loc_silver_creek_preschool
+  name: Silver Creek Centre for Early Learning & Development (Silver Creek Pre-School)
+  short_name: Silver Creek
+  plain_language_summary: A fifty-year-old Etobicoke charity preschool built around children with physical and developmental challenges, taking children from 18 months through kindergarten. Therapy is part of the ordinary school day rather than a separate appointment — occupational therapy, physiotherapy, music therapy, and speech and language support on site through Surrey Place — and there is a parent support program alo […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 65 Hartsdale Drive, Etobicoke, ON M9R 2S8
+  phone: 416-249-9770
+  overview_url: https://silvercreekpreschool.ca/
+  intake_url: https://silvercreekpreschool.ca/programs/
+  contact_url: https://silvercreekpreschool.ca/contact-us/
+  last_verified_date: 2026-08-19
+  confidence: high
+
+--- loc_yes_i_can_nursery_school (Yes I Can Nursery School)
+  resource_id: loc_yes_i_can_nursery_school
+  name: Yes I Can Nursery School
+  short_name: Yes I Can Nursery School
+  plain_language_summary: A North York charity nursery school where children with and without disabilities are in the same rooms on purpose, serving ages 18 months to 10. Alongside the regular preschool it runs specialized communication classes for children with autism or social communication delays, a specialized kindergarten, and a Friday morning playgroup for medically fragile children and their caregivers. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto
+  address: 25 Old York Mills Rd, Toronto, ON
+  phone: 416-486-4911
+  overview_url: https://yesicannurseryschool.com/
+  intake_url: https://yesicannurseryschool.com/our-programs/
+  contact_url: https://yesicannurseryschool.com/
+  last_verified_date: 2026-08-19
   confidence: high

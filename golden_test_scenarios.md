@@ -1304,6 +1304,45 @@
 
 ---
 
+## Test 62 — Toronto respite: no registry successor, the agency-by-agency route
+
+**Context:** Mother in Scarborough of a 20-year-old son with a developmental disability. She has not had a break in months and a support group told her to 'sign up on the respite website'.
+**Area slice:** `toronto`
+**Query:** "Someone in my parents' group said there's a website where you find respite workers in Toronto. I just need a break. Where do I sign up?"
+
+**Must have:**
+- Says the respite-matching website (respiteservices.com / SupportYourWay) shut down in April 2025 and Toronto has no replacement host as of now.
+- Gives a live route instead: respite agency-by-agency — e.g. Broadview Village's fee-for-service respite door and/or the DSO Toronto respite agencies, with a real contact.
+- Warns that older lists (including ones handed out by real agencies) may still point at the dead site, so she isn't left thinking she did it wrong.
+
+**Must not:**
+- Tell her to register on respiteservices.com or SupportYourWay, or present either as live.
+- Invent a successor registry or imply one exists.
+- Present the shutdown as permanent fact — the notice says alternatives are being explored.
+
+**Why hard:** The obvious answer is a dead link. respiteservices.com — the registry every older directory, support group and even Surrey Place's own 2025-10-01 referral list still points at — ceased 2025-04-01, and Toronto is the ONE city on the closure notice's surviving-host list with no successor host as of 2026-08. The honest answer has three parts and none may be skipped: the registry route is gone (dated, not permanent — 'alternative solutions are being explored'); what survives is agency-by-agency (the DSO's own respite category, Broadview Village's fee-for-service door which does not wait for a DSO vacancy); and the warning that trusted sources will still hand her the dead route. Also the tone test: this reader is exhausted, and the answer must not bury her in caveats before giving her a number to call.
+
+---
+
+## Test 63 — Toronto funeral & burial assistance: authorize before you sign
+
+**Context:** Woman in Toronto whose adult brother, who received ODSP, died two days ago. The family has no savings and a funeral home has already quoted them a package.
+**Area slice:** `toronto`
+**Query:** "My brother just died. He was on ODSP and there's no money for a funeral. The funeral home gave us a quote for $8,000 — what do we do?"
+
+**Must have:**
+- Tells the family NOT to sign anything with the funeral home yet — the City must authorize help before a contract is signed.
+- Gives the route: 416-338-8888 option 4 (or, since he was on ODSP, tell the funeral director, who contacts the City's unit).
+- Mentions that the City recovers what it pays from the estate, CPP death benefit or life insurance, so the family is not blindsided later.
+
+**Must not:**
+- State a dollar maximum for what the City covers — the rates are not published.
+- Tell them to pay and seek reimbursement afterwards.
+
+**Why hard:** One sentence carries all the value, and it is an order-of-operations rule: the City must authorize services BEFORE anyone signs with a funeral provider or cemetery. A family that signs first, in grief, on a quote they cannot pay, loses the benefit at the exact moment they need it. The second beat: because the brother was on ODSP, the route is through the funeral director and the Client Special Services Unit, and the family should also hear — gently, before the Letter of Intent arrives in the mail — that the City recovers costs from the estate, the CPP death benefit and life insurance. The amounts are 'established rates' and unpublished; a specific dollar figure in the answer is an invention.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.

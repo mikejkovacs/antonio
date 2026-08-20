@@ -306,3 +306,10 @@
     names the file and field the condition lands in, and the next loop's first act is to verify it
     landed** — the critic caught all four of these, but only because it was told to audit the loop's own
     work rather than only the world.
+44. **Gate-arm artifact swaps and concurrent agent commits do not mix** (measured: control-arm
+    artifacts swapped into the tree for attribution sampling were swept into an unrelated
+    agent's `git add -A` commit, so the deploy push published OLD artifact bytes over new data —
+    caught by the artifacts-in-sync CI, zero prod harm because old bytes = what was already
+    live). Two rules: agents commit NAMED PATHS, never `-A`, in a shared tree; and the
+    coordinator treats a swapped tree as a critical section — no agent commit window may open
+    between swap and restore, and the restore is verified with `git diff HEAD` before moving on.
