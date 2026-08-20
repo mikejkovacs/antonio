@@ -510,7 +510,30 @@ third-party claims administrator and a private practitioner network — not a cl
 different shapes of answer for a caregiver ("go to this clinic" vs "call Access York for a letter,
 then take it to any participating dentist").
 
-### ✅ RESOLVED 2026-08-19 — York has BOTH, and there are FIVE clinics, not four
+### ⛔ THIS "RESOLUTION" DID NOT SURVIVE AUDIT — read the correction below it (critic #2, C2-1)
+
+**I propagated critic #1's C-CRIT-6 as settled. Critic #2 checked it first-party and it fails on the one
+fact a V1 family needs.** The site COUNT of five may be right; the claim that the fifth site serves
+**children 0–17** rests on a single 211 registry record and is **contradicted by silence on both of the
+Region's own pages**:
+- `york.ca/health/dental/preventive-dental-clinics` (the children's 0–17 page) — LOADED-OK. It says
+  *"…book an appointment in one of our **five dental clinics**"* and then **lists four** (Newmarket,
+  Richmond Hill, Markham/Unionville, Vaughan). **Sutton / Georgina / The Link appear nowhere on it.**
+- `york.ca/newsroom/campaigns-projects/york-region-services-link-community-hub-town-georgina` (the
+  Region's own page for The Link, 20849 Dalton Rd) — LOADED-OK. Among dental offerings it names **only
+  the Ontario Seniors Dental Care Program**. No children's clinic, no Healthy Smiles.
+
+**So the phone item is OPEN, not confirmatory.** Do not build "five children's clinics including Sutton"
+without the call (Access York 1-877-464-9675 ext. 74388). ⚠ Also note the Region publishes two different
+postal codes for 20849 Dalton Rd (L0E 1R0 on the Link page, L4P 3E9 elsewhere).
+
+**This is our own Y080 registry-currency lesson reaching a critic's resolution** — the registry record was
+the only leg under an in-population claim, and I repeated it because it *resolved* a contradiction rather
+than because it was independently sound. **A resolution that makes a contradiction go away is exactly the
+kind you should check hardest.** The text below is retained for provenance; treat its confident framing as
+superseded.
+
+### ~~RESOLVED 2026-08-19 — York has BOTH, and there are FIVE clinics, not four~~ (SUPERSEDED — see above)
 The open question above ("does York Region Public Health operate actual clinic sites?") is now closed
 from two directions:
 - **The gap-filler established that it does** — York Region Public Health operates dental clinics, with
