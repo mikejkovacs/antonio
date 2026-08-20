@@ -484,3 +484,52 @@ of good, real, locally-important services that a dying person's family in Simcoe
 excludes them **on scope, not on quality** — the same caveat Toronto attached to Chai Lifeline. If
 the owner wants palliative care in the landscape it is a deliberate expansion of the population
 definition, not a gap to be quietly filled by finders one hospice at a time.
+
+---
+
+## ADJ-14 — the `NO-ELIGIBILITY-PROSE` count OVER-STATES the verification queue, and the honest number is much smaller
+
+Measured by the orchestrator, 2026-08-19, pre-empting critic #2's audit item.
+
+**The raw metric: 82 of 308 records (27%) carry the `NO-ELIGIBILITY-PROSE` token, and 14 of those are
+dispositioned SHIP.** A SHIP without quoted eligibility is the exact failure this project has
+measured twice (the "Developmental Disabilities Employment Skills" and "Independent Living"
+programmes), so 14 looks alarming. **It is mostly an artefact of the metric.**
+
+**All 82, by record kind:** resource 22 · provider 18 · **absence 17** · program 14 · correction 11.
+
+**The 14 SHIP records, by kind:** correction 5 · program 3 · resource 3 · provider 3.
+
+**Eligibility prose is not the right test for most of these kinds:**
+- An **absence** (17 records) has no eligibility prose *by definition* — it is the record of a thing
+  that does not exist. Flagging it as a verification gap is a category error.
+- A **correction** (5 of the 14 SHIPs) amends a fact on a row we already carry — a URL repoint, a
+  renamed intake body, a confirmed-live status. It inherits the carried row's eligibility.
+- A **resource** that is an intake or routing body (Community Connection 211, SMDHU as an
+  organisation, the EO Service System Manager) has a *catchment* and a *function*, not an eligibility
+  gate. The gate lives on the programmes it routes to.
+
+**The genuinely load-bearing subset is SIX records**, where the kind is `program` or `provider` and
+prose is the right test:
+
+| id | record | assessment |
+|---|---|---|
+| **S012** Orillia Recreation Financial Assistance | **NOT a defect.** Income-tested municipal recreation subsidy — **ADJ-06 rules these ship precisely because they have no disability gate.** "NO-ELIGIBILITY-PROSE" is the *expected* value here. |
+| **S030** Penetanguishene Access to Affordable Recreation | **NOT a defect.** Same — ADJ-06. |
+| **S095** Temporary Care Assistance (County of Simcoe) | ⚠ **REAL GAP.** A genuine OW benefit with a real eligibility test that was not captured. Must not ship without it. |
+| **S122** EmployNext (EO Service System Manager) | Routing body, not a service — prose not the right test, but its **catchment** must be quoted before it ships. |
+| **S136** SMDHU (the body, eight offices) | Same — an organisation record. Its *programmes* (HBHC, dental) carry the gates and are separate records. |
+| **S277** CHIGAMIK Community Health Centre (Midland) | ⚠ **REAL GAP.** A community health centre ships on a *service* with published eligibility, not on existing. Needs its prose. |
+
+**So the honest verification queue on the SHIP pile is TWO records (S095, S277) plus two
+catchment-not-eligibility items (S122, S136)** — not 14, and not 82.
+
+**⚠ Do not read this as the metric being useless.** Toronto's 508-of-731 was the single most useful
+number in that pool, and the same token still marks the 68 NEEDS-VERIFICATION records that genuinely
+need prose before anyone can act on them. **The fix is to report it BY KIND rather than as a bare
+count** — a flat percentage compares an absence, a correction and an unverified provider as though
+they were the same debt, and they are not.
+
+**→ Runbook/tooling item: `build_simcoe_register.py` should break the `NO-ELIGIBILITY-PROSE` count
+down by `kind` and by disposition, so the number that reaches a dossier is the actionable one.**
+Cheap to add; it changes a headline figure from alarming-and-misleading to small-and-true.
