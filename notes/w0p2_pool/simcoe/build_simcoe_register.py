@@ -38,6 +38,8 @@ MODALITIES = [
     ("08_seac_assoc_extract.md", "08_seac_assoc"),
     ("09_francophone_gapfill_extract.md", "09_francophone"),
     ("10_critic_extract.md", "10_critic"),
+    ("11_critic2_extract.md", "11_critic2"),
+    ("12_library_extract.md", "12_library"),
 ]
 
 # extract field name -> csv column
