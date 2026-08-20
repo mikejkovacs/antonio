@@ -219,6 +219,49 @@ where skipping it lets the model invent a programme (§4.1).
 
 ---
 
+## 4b. ⚑ TWO STRUCTURAL FINDINGS THAT CHANGE HOW EVERY SIMCOE ROW MUST BE WRITTEN
+
+Both from critic #2 (§3 items 1 and 5). Neither is a row; each one re-scopes work already done.
+
+### 4b-i. "Simcoe County" absences built on North-Simcoe-Muskoka-only directories silently exclude the Central-side third
+
+Finder 08's MS-services absence names its method explicitly: *"nsmhealthline.ca … enumerates every
+MS service for **North Simcoe Muskoka**."* That is a complete enumeration — **of NSM, not of Simcoe
+County.** Bradford West Gwillimbury, New Tecumseth and Adjala-Tosorontio sit in the **Central**
+health region (the Hwy-89 line, ORCH-02/05), and their services live on `centralhealthline.ca` —
+which ADJ-05 named as unswept and which nobody has walked beyond one tree.
+
+**Every absence whose method is "nsmhealthline enumerated" must therefore either (a) be re-scoped to
+the 13 + 2 NSM municipalities, or (b) gain a `centralhealthline` leg for the three southern ones.**
+
+**This is the §13 transit error one layer up** — an area-wide claim settled at a sub-area grain, in a
+service area that splits. Twice now the same mistake shape has produced a true enumeration attached
+to a false conclusion. **The general rule this sweep should export: in an area with an internal
+boundary, name the grain of every absence before writing it.**
+
+### 4b-ii. "South Simcoe" is a de facto YORK-attached service sub-region — six measurements, one mechanism
+
+The pool records this six separate times and joins it up **nowhere**:
+
+| measurement | source |
+|---|---|
+| OH atHome routes BWG / New Tecumseth / Adjala-Tosorontio to **Central** | ORCH-01/02 |
+| Red Cross meals gate on *"north of Hwy 89"* | C02-3 |
+| **CHATS serves "York Region and South Simcoe"**, from Aurora | S074 |
+| CMHA's national roster names a separate **"York Region and South Simcoe Branch"**, while CMHA Simcoe County's own ACT team covers only *"Barrie, Collingwood, Orillia, Midland and Penetang"* | S206 |
+| CONTACT Community Services runs the *"Alliston, Bradford, and South Simcoe"* housing resource centre | S090 |
+| Child respite splits Catulpa / Empower along a metes-and-bounds line | critic #1 §3-2 |
+
+**One mechanism: for the southern quarter of the county the correct answer routinely lives in a
+YORK-based or Central-region body — and a "Simcoe County" row scoped county-wide will misroute those
+families north.**
+
+**This needs stating ONCE in the slice as a routing fact**, the way the Hwy-89 home-care line already
+is, rather than being re-derived row by row. It is the Halton lesson in its strongest form yet: the
+flagship agencies of an area are not always the area's own agencies.
+
+---
+
 ## 5. The best structural fact the sweep produced
 
 **A coverage-grid cell carries a TIER, and the tier is a hypothesis about how the landscape is
