@@ -91,3 +91,11 @@ the Toronto V-pass independently quoted "benefits can be coordinated" for childr
 converts the tier-1 gate narrow($6-9) → full($12-18). One-line owner choice at gate time.
 The OTHER core candidates (CRA/RBA METC · Epilepsy Ontario provincial · One Stop Talk) stay
 held — unverified this wave.
+
+## TERMINAL STATE (2026-08-20 afternoon) — W0 COMPLETE
+Third deploy PUSHED (c18ee94..be33251) and WIRE-VERIFIED: Barrie probe → areas=simcoe,
+cold cw=301,321 vs local 301,328 (core 236,038 + simcoe 65,290). Answer served pure tier-1
+content (Barrie deferral ODSP-door, Aug-31 renewal phrased true-in-both-windows, deferral-not-
+rebate honesty). Gate w0p2c PASSED (record: notes/gate_runs/w0p2c_GATE_RECORD.md). Assertion
+paydown queue: #11 regexes · #41 cap→#37 treatment · tic rates→F8. Tier-2 shelves are the
+retrieval forcing function. W0 = DONE across all six areas.

@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS = 76.1% of Ontario. As of 2026-08-19 EVENING: Toronto rows GATED (PASSED, ~$15) + PUSH AUTHORIZED; ALL FOUR RETRO SWEEPS COMPLETE (Hamilton converged; Peel+Simcoe accepted by coordinator ruling; York swept-not-converged, honest label) — registers 284/288/353/348 candidates, dossiers committed. NEXT per owner: push → close-out (cost table, plan update, runbook v1.14 from ~45 banked items) → four-area ROW BUILD → bring gate ESTIMATE (do not run). RECOVERY ANCHOR: notes/w0p2b_session_state.md. Plan: notes/ontario_expansion_plan.md."
+description: "SCOPE IS 12 AREAS = 76.1% of Ontario. AS OF 2026-08-20: W0 COMPLETE — all six covered areas at/near the bar and LIVE. Three deploys shipped+wire-verified: Toronto corrections ($3.34) · Toronto row build 37→84 rows + core (gate ~$15) · the four-area TIER-1 wave (178 rows + CDCP core fix, full gate PASSED ~$15.1, Barrie probe cold-wrote 301,321 = core+slice exact). Slices 49-67K, prefixes ≤303K. TIER-2 SHELVES (~193 verified items, 4 files) = the retrieval forcing function — owner chose fork A. Next: W1 (Ottawa·Durham·Waterloo·London·Niagara) inherits runbook v1.14 + the 17-axis critic checklist; retrieval before or with W1 per the shelf pressure. Anchor: notes/w0p2b_session_state.md."
 metadata: 
   node_type: memory
   type: project
