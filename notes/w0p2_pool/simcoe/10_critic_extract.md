@@ -242,7 +242,7 @@ SOURCE_SECTION: 10_critic.md §2 hospice · ADJ-13
 
 ---
 
-### 14. Hospice Simcoe · Hospice Georgian Triangle · Hospice Huronia
+### 14. Hospice Simcoe · Hospice Georgian Triangle (both resolved OUT) · **Hospice Huronia — PHONE, NEVER RESOLVED** ⚑ SPLIT AND CORRECTED 2026-08-19
 KIND: provider
 CATCHMENT: Hospice Simcoe county-wide ("lives in Simcoe County") · Georgian Triangle (Collingwood) · Huronia (Penetanguishene)
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — programme-level eligibility was not captured for any of the three
@@ -255,7 +255,7 @@ CURRENCY_EVIDENCE: live organisations
 FINDER_CONFIDENCE: low on scope-qualification; high on existence
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
-RATIONALE: **ADJ-13 applied — cannot be ruled either way without their own prose.** ⚠ Two cautions for whoever verifies: (a) **Seasons Centre merged into Hospice Simcoe on 2024-04-01 — do NOT model it as a separate entity**; (b) Hospice Simcoe's "Children & Teen Bereavement" stream is grief support for a **grieving** child, not a service to a **disabled** one — it ships only if its own prose names disability. Do not let the words "Children & Teen" carry it over the line; that is the title-vs-eligibility trap wearing a sympathetic face.
+RATIONALE: ⚑ **CORRECTED 2026-08-19 — this record was closed too fast and ADJ-16's tally was wrong.** **Hospice Simcoe and Hospice Georgian Triangle DID resolve OUT** on their own prose (critic #2 read both). **Hospice Huronia did NOT.** Its criteria were never read — the only source was an unread referral PDF — so ADJ-16's "4 OUT" silently absorbed an unresolved case into a closed tally. **It is a PHONE item (705-549-1034), not an OUT.** Corrected hospice-axis tally: **1 SHIP (Matthews House Memory Care) · 3 OUT (Mariposa, Hospice Simcoe, Georgian Triangle) · 1 PHONE (Hospice Huronia).** **The failure mode is worth naming: an adjudication closed an axis its own cited evidence left open.** That is artefact drift, not a landscape gap — and it is the class critic #3 identified as this loop's characteristic failure. — Original rationale follows. **ADJ-13 applied — cannot be ruled either way without their own prose.** ⚠ Two cautions for whoever verifies: (a) **Seasons Centre merged into Hospice Simcoe on 2024-04-01 — do NOT model it as a separate entity**; (b) Hospice Simcoe's "Children & Teen Bereavement" stream is grief support for a **grieving** child, not a service to a **disabled** one — it ships only if its own prose names disability. Do not let the words "Children & Teen" carry it over the line; that is the title-vs-eligibility trap wearing a sympathetic face.
 SOURCE_SECTION: 10_critic.md §2 hospice · ADJ-13
 
 ---

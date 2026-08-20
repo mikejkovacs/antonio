@@ -40,6 +40,7 @@ MODALITIES = [
     ("10_critic_extract.md", "10_critic"),
     ("11_critic2_extract.md", "11_critic2"),
     ("12_library_extract.md", "12_library"),
+    ("13_critic3_extract.md", "13_critic3"),
 ]
 
 # extract field name -> csv column

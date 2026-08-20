@@ -80,7 +80,7 @@ SOURCE_SECTION: 11_critic2.md §4 (ADJ-13 audit)
 ### 5. MERGE DIRECTIVE — CMHA Simcoe County Branch is THREE register records for ONE entity
 KIND: correction
 CATCHMENT: "residents of Simcoe County"
-DISABILITY_HOOK: see S287 — "…16 years of age or older and have a mental illness/mental disorder (e.g. psychiatric illness, **intellectual disability, acquired brain injury, FASD**, etc.)"
+DISABILITY_HOOK: see **S297** (corrected from S287) — "…16 years of age or older and have a mental illness/mental disorder (e.g. psychiatric illness, **intellectual disability, acquired brain injury, FASD**, etc.)"
 AGES: 12–17 (youth stream) · 16+ (adult streams)
 COST: free; self-referral
 ROUTE: Court office (705) 739-6577 · Release from Custody (705) 733-2113 · Mon–Fri 9–5
@@ -90,7 +90,7 @@ CURRENCY_EVIDENCE: page modified 2026-08-12 — the freshest source in the pool
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
 SUGGESTED_DISPOSITION: DEPTH
-RATIONALE: ⚑ **TRIPLE MERGE for the build: S206 · S287 · S297 are the same body.** S206 is finder 06's bare NEEDS-VERIFICATION lead off a COVID-era partner list; S287 is critic #1's evidence-complete SHIP; S297 is a further reference. **Merge to ONE entity — and KEEP ALL THREE MODALITY TOKENS on the merged record.** Independent rediscovery across three modalities is a confidence signal, and dedup is exactly where that signal normally gets destroyed (the Toronto register kept its `modality` column for this reason: 36 of 198 candidates were multi-modality). **Do not let the merge erase the corroboration.**
+RATIONALE: ⚑ **TRIPLE MERGE for the build: S206 · S287 · S297 are the same body.** ⚠ **ID DESCRIPTIONS CORRECTED 2026-08-19 — the original had S287 and S297 REVERSED.** Correctly: **S206** (06_snowball) is a NEEDS-VERIFICATION record that in fact holds **four programmes with quoted eligibility plus a branch-boundary caution** — it is NOT "the name only", and that mis-description was itself part of the error; **S287** (09_francophone) is the **francophone-navigator NV record**, carrying a SECOND dual-diagnosis front door; **S297** (10_critic) is the **evidence-complete justice SHIP** (Court Support & Diversion / Release from Custody). The `disability_hook` field above cites the 16+ Release-from-Custody quote, which belongs to **S297**, not S287. **Merge to ONE entity — and KEEP ALL THREE MODALITY TOKENS on the merged record.** Independent rediscovery across three modalities is a confidence signal, and dedup is exactly where that signal normally gets destroyed (the Toronto register kept its `modality` column for this reason: 36 of 198 candidates were multi-modality). **Do not let the merge erase the corroboration.**
 SOURCE_SECTION: 11_critic2.md §4 · register S206/S287/S297
 
 ---

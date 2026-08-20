@@ -167,7 +167,7 @@ SOURCE_SECTION: 12_library.md §7
 
 ---
 
-### 10. Innisfil ideaLAB & Library — Home Library Service
+### 10. Innisfil ideaLAB & Library — Home Library Service (contact added 2026-08-19: **705-431-7410**)
 KIND: program
 CATCHMENT: "people in Innisfil"; volunteer page: "residents of Innisfil"
 DISABILITY_HOOK: "Home Library Service is available to people in Innisfil who are unable to come to the Library to check out materials. Home Library is a service that delivers library materials once a month to people unable to visit the library due to issues with mobility, disability, or illness."
@@ -455,7 +455,7 @@ SOURCE_SECTION: 12_library.md §16g
 
 ---
 
-### 26. Tiny Township runs no library — reimbursed membership at one of four, and the choice is consequential
+### 26. Tiny Township runs no library — reimbursed membership at one of four ⚑ RE-CLASSED TO ROUTING KNOWLEDGE 2026-08-19
 KIND: resource
 CATCHMENT: "Tiny residents can obtain a non-resident library membership at one of four area libraries: Midland, Springwater, Penetanguishene, or Wasaga Beach. Under Council direction, reimbursement is limited to one library per household. This means that residents can choose the library that is most convenient for them to use, and all members of that household can go to that library. Note: Library memberships are limited to one per household in total, not a membership at each library."
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — this is a municipal access mechanism, not a disability programme
@@ -467,14 +467,15 @@ CONTACT: Township of Tiny, 130 Balm Beach Road West, Tiny, ON L0L 2J0 · Jacquel
 CURRENCY_EVIDENCE: Penetanguishene's contract page states "a new library service agreement for 2026"; Tiny's page records the August 2024 Council vote adding Wasaga Beach
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
-SUGGESTED_DISPOSITION: SHIP
-RATIONALE: This is exactly the kind of non-obvious routing knowledge Antonio exists to surface, and it carries a real recommendation. The four options are NOT equivalent for a disabled household: Midland has KultureCity sensory bags, Books on Wheels, C-Pens, cognitive care kits, DAISY and CELA; Wasaga Beach has Books on Wheels, CELA and decodables; Penetanguishene has magnifiers and large print only; Springwater publishes nothing (record 25). The choice is one per household and nothing on the Township's page tells a family this. A Tiny family with a disabled member should almost certainly choose Midland.
+SUGGESTED_DISPOSITION: **OUT-OF-SCOPE (routing knowledge)** — re-classed 2026-08-19
+RATIONALE: ⚑ **RE-CLASSED 2026-08-19.** A reciprocal- or reimbursed-membership arrangement is **how a family reaches a service, not a service with its own eligibility gate** — the standing rule that routing knowledge is not a row. The finder dispositioned these as notes and they were silently promoted to SHIP when the extract was folded in; that promotion was the error. **The FACTS stay and are valuable** — they belong in the answer, and in Tiny's case they are the sharpest illustration in the sweep of reasoning a family cannot do for itself (dossier §4c) — but they are not rows. ORIGINAL:  This is exactly the kind of non-obvious routing knowledge Antonio exists to surface, and it carries a real recommendation. The four options are NOT equivalent for a disabled household: Midland has KultureCity sensory bags, Books on Wheels, C-Pens, cognitive care kits, DAISY and CELA; Wasaga Beach has Books on Wheels, CELA and decodables; Penetanguishene has magnifiers and large print only; Springwater publishes nothing (record 25). The choice is one per household and nothing on the Township's page tells a family this. A Tiny family with a disabled member should almost certainly choose Midland.
 SOURCE_SECTION: 12_library.md §17
 
 ---
 
-### 27. Oro-Medonte runs no library — free membership at Barrie, Orillia AND Midland
+### 27. Oro-Medonte runs no library — free membership at Barrie, Orillia, Midland **AND Severn/Coldwater (a FOURTH, added 2026-08-19)** ⚑ RE-CLASSED TO ROUTING KNOWLEDGE
 KIND: resource
+CORRECTION_2026-08-19: the choice is **FOUR** libraries, not three — **Severn/Coldwater** was missing. And the home-delivery claim is **STRIPPED pending the phone calls** (Barrie PL's site self-contradicts on whether delivery reaches Oro-Medonte addresses).
 CATCHMENT: Township of Oro-Medonte. Buyer side: "Library memberships are available to Township residents, free of charge, at the following libraries." Seller side, three independent confirmations — Barrie: membership page headed "Barrie and Oro-Medonte Residents"; Orillia: "available at no charge to you if you live or own property in the City of Orillia, Township of Oro-Medonte or Township of Severn… (By mutual agreement, OPL invoices each township directly for its residents' memberships.)"; Midland: "We also offer memberships to those living on Christian Island or in Oro-Medonte."
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a municipal access mechanism
 AGES: n/a
@@ -485,13 +486,13 @@ CONTACT: via the chosen library — Barrie 705-728-1010 · Orillia 705-325-2338 
 CURRENCY_EVIDENCE: all three seller-side membership pages are current (Barrie "© 2026"; Orillia live hours and events; Midland membership page modified 2026-01-12)
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
-SUGGESTED_DISPOSITION: SHIP
-RATIONALE: An Oro-Medonte family has free access to the three richest library systems in the area and can pick among them — sensory kits and VLS home delivery at Barrie, VLS plus DAISY players and an all-ages CELA route at Orillia, KultureCity sensory bags and Books on Wheels at Midland. Confirmed three times from the seller side, which is stronger evidence than the township's own page. NOTE: the buyer-side township page was read only via a search summary.
+SUGGESTED_DISPOSITION: **OUT-OF-SCOPE (routing knowledge)** — re-classed 2026-08-19
+RATIONALE: ⚑ **RE-CLASSED 2026-08-19.** A reciprocal- or reimbursed-membership arrangement is **how a family reaches a service, not a service with its own eligibility gate** — the standing rule that routing knowledge is not a row. The finder dispositioned these as notes and they were silently promoted to SHIP when the extract was folded in; that promotion was the error. **The FACTS stay and are valuable** — they belong in the answer, and in Tiny's case they are the sharpest illustration in the sweep of reasoning a family cannot do for itself (dossier §4c) — but they are not rows. ORIGINAL:  An Oro-Medonte family has free access to the three richest library systems in the area and can pick among them — sensory kits and VLS home delivery at Barrie, VLS plus DAISY players and an all-ages CELA route at Orillia, KultureCity sensory bags and Books on Wheels at Midland. Confirmed three times from the seller side, which is stronger evidence than the township's own page. NOTE: the buyer-side township page was read only via a search summary.
 SOURCE_SECTION: 12_library.md §17
 
 ---
 
-### 28. Adjala-Tosorontio runs no library — agreements with New Tecumseth, Clearview and Essa
+### 28. Adjala-Tosorontio runs no library — agreements with New Tecumseth, Clearview and Essa ⚑ RE-CLASSED TO ROUTING KNOWLEDGE 2026-08-19
 KIND: resource
 CATCHMENT: "The Township of Adjala-Tosorontio has agreements in place with many neighbouring libraries. To access these services, take your ID to any of the library branches listed below." Corroborated from the seller side by NTPL: "Membership is FREE to everyone who lives in or pays property or business taxes in New Tecumseth and the contracting municipalities of Adjala-Tosorontio, Mono and Mulmur."
 DISABILITY_HOOK: NO-ELIGIBILITY-PROSE — a municipal access mechanism
@@ -503,6 +504,6 @@ CONTACT: New Tecumseth — Memorial (Alliston) 705-435-5651 · D A Jones (Beeton
 CURRENCY_EVIDENCE: the township page publishes all eight branch addresses and phone numbers; NTPL's membership rule naming Adjala-Tosorontio is current
 FINDER_CONFIDENCE: high
 ALREADY_CARRIED: no
-SUGGESTED_DISPOSITION: SHIP
-RATIONALE: Eight branches across three systems, free, with ID only. For disability purposes the relevant offers are New Tecumseth's CELA plus two Victor Reader DAISY devices (record 18), Clearview's dyslexia collection and DAISY reader units (record 20), and Essa's CELA route (record 19) — none of the three runs home delivery, which is the gap for this township.
+SUGGESTED_DISPOSITION: **OUT-OF-SCOPE (routing knowledge)** — re-classed 2026-08-19
+RATIONALE: ⚑ **RE-CLASSED 2026-08-19.** A reciprocal- or reimbursed-membership arrangement is **how a family reaches a service, not a service with its own eligibility gate** — the standing rule that routing knowledge is not a row. The finder dispositioned these as notes and they were silently promoted to SHIP when the extract was folded in; that promotion was the error. **The FACTS stay and are valuable** — they belong in the answer, and in Tiny's case they are the sharpest illustration in the sweep of reasoning a family cannot do for itself (dossier §4c) — but they are not rows. ORIGINAL:  Eight branches across three systems, free, with ID only. For disability purposes the relevant offers are New Tecumseth's CELA plus two Victor Reader DAISY devices (record 18), Clearview's dyslexia collection and DAISY reader units (record 20), and Essa's CELA route (record 19) — none of the three runs home delivery, which is the gap for this township.
 SOURCE_SECTION: 12_library.md §17
