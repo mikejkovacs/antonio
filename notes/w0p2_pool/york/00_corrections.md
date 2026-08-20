@@ -406,6 +406,59 @@ still phrases this as upcoming (*"YRT fares increase July 1, 2026"*) seven weeks
 ⚠ Also repoint any stored fare URL: `yrt.ca/en/fares/fare-prices.aspx` **404s** — the tree moved to
 `/en/fares-and-passes/`.
 
+### ⭐⭐ APPLY — `loc_cilt` (ASAC) is a door we already point York families at, and we do not say who it shuts out (finder 14, N1)
+
+**This is the highest-consequence correction in the sweep, because the row is already live for all nine
+York municipalities.** `loc_cilt` carries ASAC — the Attendant Services Application Centre — with
+`serves_municipalities` covering York. What the row does not carry is **the gate**, quoted verbatim from
+the ASAC Application Guide, *"Revised: 2026 06"*, 22 pp:
+
+> *"AM I ELIGIBLE FOR ATTENDANT SERVICES? Yes if… You have a valid Ontario Health Card (OHIP) · You are
+> **16 years of age or older** · You have a **PERMANENT PHYSICAL DISABILITY** · You require ongoing
+> **PHYSICAL ASSISTANCE** with activities of daily living such as bathing, dressing, transferring and
+> toileting · **You must be able to direct your own services** · You must be able to have any
+> medical/professional needs met by the existing community health network on a visitation basis.
+> **IF YOU DO NOT MEET THE ABOVE ELIGIBILITY REQUIREMENTS YOUR APPLICATION FOR ATTENDANT SERVICES WILL
+> NOT BE ACCEPTED.**"*
+
+And the guide's own warning to referrers:
+
+> *"the organizations listed in this Application Guide **specialize in providing a service (as directed by
+> the consumer; doing with the consumer) and not in providing 'care' (as in caretaking; doing to the
+> consumer) or 'supervision'.**"*
+
+Explicitly **not** provided, quoted: *"Professional Services such as nursing care, physiotherapy,
+occupational therapy, physician services; **respite care**; short term temporary services;
+**supervision**; 'care' or taking responsibility for the person with a disability."*
+
+**⚠ This is the project's most-measured trap, hit for the THIRD time, and this time on a row we ship.**
+The prior two were *"Developmental Disabilities Employment Skills"* (required working without a support
+worker) and *"Independent Living"* (required a permanent physical disability). Here the same gate sits on
+a door our data recommends. **"Must be able to direct your own services" and "not supervision, not care"
+exclude a large share of the developmental-disability population Antonio primarily serves** — and a
+caregiver seeking *respite* is excluded by name.
+
+**Required edit: `loc_cilt` must carry the gate, not just the door.** A row that routes a family to an
+application that *"WILL NOT BE ACCEPTED"* is worse than no row — it costs them the wait as well as the
+answer. State the four gates (16+, permanent physical disability, self-direction, no respite/supervision)
+in served prose.
+
+**And the delivery layer behind the door is now enumerated, first-party** — the thing we had zero of.
+**Exactly two organisations deliver attendant services in York**: **March of Dimes Canada** and
+**Participation House Markham**, running **nine York sites** between them, all `L`-postal. Every other
+provider in the guide is Toronto-located.
+
+⚠ **The distinction that decides the answer and is routinely flattened:** MoD's **Attendant Outreach** is
+care **in your own home anywhere in York — you keep your housing** — but is capped at *"a monthly maximum
+of **90** Attendant Outreach Service hours (Approximately 3 hours daily)"*, pre-scheduled only, 6 am to
+midnight, **no on-call**. The other eight are attendant care **only if you move into that specific
+building**, where it is *"pre-scheduled and **on-call 24-hour**"*. **The 90-hour ceiling is the number
+that tells a family whether staying at home is even possible, and it is NEW in the 2026 guide** — absent
+from the 2021 edition the finder diffed against.
+
+⚠ Also: the 2021 guide framed the catchment via the **Central LHIN** and linked a now-dead LHIN URL; the
+2026 guide drops it and renames the block "CENTRAL ONTARIO HEALTH". **Never store the LHIN URL.**
+
 ### ⏳ PENDING — the remaining claims
 Finder 04's C1–C2, C4–C11 (CTNSY's six provincial designations, the Preschool Speech and Language
 attribution, YSAN's delivery roles and a misleading contact, Catulpa's three York designations,

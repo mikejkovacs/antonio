@@ -92,7 +92,32 @@ All nine now have an inclusion/adapted-recreation answer, and they diverge on ev
 - **Recreation fee subsidy** — six municipalities run one; **Whitchurch-Stouffville and Georgina verifiably
   do not** (browser method named), and **Markham's exists but publishes no criteria at all**.
 
-### 1.5 An ordering trap that costs money
+### 1.5 ⭐⭐ We point York families at a door, and we do not tell them who it shuts out
+The single most consequential finding, because it is about a row already live for all nine municipalities.
+`loc_cilt` carries **ASAC**, the Attendant Services Application Centre. The row carries the door. It does
+not carry the gate, which the 2026-06 Application Guide states in capitals:
+
+> *"You are **16 years of age or older** · You have a **PERMANENT PHYSICAL DISABILITY** · You require
+> ongoing **PHYSICAL ASSISTANCE** with activities of daily living · **You must be able to direct your own
+> services**… **IF YOU DO NOT MEET THE ABOVE ELIGIBILITY REQUIREMENTS YOUR APPLICATION FOR ATTENDANT
+> SERVICES WILL NOT BE ACCEPTED.**"*
+
+…and which excludes, by name, *"respite care… supervision… 'care' or taking responsibility for the person
+with a disability."*
+
+**This is the project's most-measured trap hit a third time — and the first time on a row we ship.** The
+gate excludes much of the developmental-disability population Antonio primarily serves, and excludes a
+caregiver seeking respite outright.
+
+The delivery layer behind that door is now enumerated first-party for the first time: **exactly two
+organisations serve York** — March of Dimes Canada and Participation House Markham — across **nine sites**,
+all `L`-postal. And the distinction that decides the answer: MoD's **Attendant Outreach** keeps you in your
+own home anywhere in York but is capped at **90 hours a month** (*"approximately 3 hours daily"*,
+pre-scheduled, 6 am–midnight, no on-call); the other eight require **moving into a specific building**,
+where care is 24-hour on-call. **The 90-hour ceiling is new in the 2026 guide and it is the number that
+tells a family whether staying home is possible at all.**
+
+### 1.6 An ordering trap that costs money
 King Township, quoted: ***"Do not register for the camp that you requested support for until support has
 been confirmed by the Township."*** A family that books first can lose the fee. Georgina's B.A.S.E. Camp
 has a **five-day application window** (May 27–31). Both are the operational layer that decides whether a
