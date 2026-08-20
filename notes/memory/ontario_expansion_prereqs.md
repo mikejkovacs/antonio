@@ -280,7 +280,7 @@ OUT-OF-PROVINCE real city (data can never fix it; an invented town has no traini
 leak) — SHIPPED in Part 2 as scenario 61 (Vancouver) with paired negative probes.
 
 
-## SESSION W0 Part 2 ⏸ HALF-DONE 2026-08-18 — Toronto corrections LIVE; row build + four areas remain
+## SESSION W0 Part 2 ⏸ HALF-DONE 2026-08-18 *(interim — superseded by the TERMINAL section at the end)*
 
 **Toronto swept to convergence; 7 verified corrections SHIPPED + LIVE** (5 programs + 2 resources;
 narrow gate $3.34, 15 matcher-computed scenarios, 0 regressions, core byte-identical) — led by
@@ -311,7 +311,7 @@ First Nations sites"; Halton's row stands) is assigned to ride W1's full gate ·
 `notes/w0p2_runbook_items.md` holds **11** findings awaiting ONE versioned runbook edit. **The
 Part 2 paste block in the plan was updated and now pastes clean.**
 
-## W0 Part 2 RESUMED 2026-08-19 — Toronto row build DONE (ungated); four areas blocked on the limit
+## W0 Part 2 RESUMED 2026-08-19 *(interim — superseded by the TERMINAL section below)*
 
 **Shipped to main (not deployed):** runbook **v1.13** (the 11 items, one edit) · the four areas'
 inventories regenerated mechanically from `data/` · the **ODSP-ES core encoding applied**
@@ -330,9 +330,40 @@ Start REJECTED on scope with quotes (owner check flagged); camp_subsidy closed I
 rows (Welcome Policy explicitly covers camps). Surrey Place RELAUNCHED its site — old deep links
 404; DSO Toronto URL repointed; SmartStart-Hub-is-Surrey-Place now confirmed on a loaded page.
 
-**Waiting on the owner:** (1) the FULL gate for the batch (~$12–18; treatment `291dae1` vs
-shipping build; hand read must cover every dated-fact scenario per the v1.13 tense rule);
-(2) **raise/reset the monthly agent spend limit** — Hamilton and Peel died mid-sweep (01–04
-committed under `notes/w0p2_pool/hamilton/` + `peel/`), York/Simcoe never started, and the
-Toronto V2 providers cluster (ARCH, CILT/Direct Funding, DSO-list triage, SickKids/CAMH guides)
-is deferred to a follow-on batch. Post-deploy live grounding probe still owed with the deploy.
+~~**Waiting on the owner:** the FULL gate · the spend-limit reset · the V2 cluster · the live
+probe.~~ *(All resolved — see the terminal section below.)*
+
+## W0 TERMINAL — ✅ COMPLETE ACROSS ALL SIX AREAS (2026-08-20), reviewed + ratified
+
+**Three wire-verified deploys:** Toronto corrections (narrow gate $3.34) · Toronto row build
+37→84 local rows + 2 core rows (w0p2b, ≈$14–16, 7 improvements) · **the four-area TIER-1 wave**
+— 178 rows + 7 interactions + ~79 verified edits across Hamilton/Peel/York/Simcoe + the
+**Healthy Smiles × CDCP core fix** (our row denied CDCP during HSO — wrong in the harmful
+direction; now coordination, both sides quoted) — w0p2c PASSED, 0 sustained regressions,
+5 improvements, ≈$15.1; Barrie probe cold-wrote cw=301,321 vs local 301,328. **W0 total
+≈$52–54 across five gates** (the interim "~$23" counted only the first two).
+
+**Convergence labels are HONEST AND NON-UNIFORM — "all six at the bar" is NOT the claim:**
+Hamilton CONVERGED at the ≤2 bar · Peel accepted by coordinator ruling on BREAKER grounds
+(3 finds declared residue; its dossier §15a records the ruling's stale-premise correction) ·
+Simcoe accepted by ruling on the TREND (5→3→3) · York SWEPT, NOT CONVERGED (3 critics). The
+2026-08-20 frontier review ratified all four closures; Simcoe's is the weakest and an optional
+cheap re-critic rides the R1 shelf build. **Retro cost is a RANGE: 29–79% of a full area**
+(cheap end = bounds, expensive end = critic loops); breaker (2,400 calls) never tripped.
+**Verification movement measured FOUR times: 32–64% of a curated SHIP pile (not ~25%).**
+
+**The STRUCTURAL trigger + fork A:** the full verified batch projected three slices over the
+80K fail line → owner chose tier-1-inside-budgets + **~193 verified items shelved as TIER-2**
+(`notes/w0p2_pool/*/tier2_shelf.md`; York's shelf has explicit BUDGET/EVIDENCE/UNVERIFIED
+classes — its §C is NOT verified). Measured now: hamilton/peel/simcoe slices at 82–84% of fail;
+prefixes ≤303K. **Symmetry audit ends at 2 DELIBERATE flags** (Halton HARP phone-pending ·
+peel/oh_athome_branch open until the shelf ships); runbook **v1.14** (44 findings); suite =
+**70 scenarios** (ids 1–71, #31 retired).
+
+## DECIDED (owner 2026-08-20): RETRIEVAL BEFORE W1 — SESSION R1 IS NEXT
+
+The tier-2 shelf is the forcing function. **SESSION R1** block in
+`notes/ontario_expansion_plan.md` is paste-ready (hardened by the 2026-08-20 review: #52 watch
+rides its diff, Barrie/Orillia flag decision carried, budget-retirement mechanics named).
+Sequence now **R1 → W1 → W2 → E2; W1 unblocks when the full-vs-retrieval diff is green.**
+Anchor: `notes/w0p2b_session_state.md`.

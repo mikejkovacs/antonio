@@ -1,6 +1,6 @@
 ---
 name: cost-to-serve-efficiency-plan
-description: Cost-to-serve blocks broad sharing. Plan — Sonnet-5-solo eval → recall-first retrieval → conditional prod swap → Level-1 anon-ID instrumentation. The Efficiency foundation.
+description: Cost-to-serve blocks broad sharing. Sonnet swap DONE (0.40×); sharding DONE; retrieval is NOW SCHEDULED — owner decided 2026-08-20 it ships BEFORE W1 as SESSION R1 (block in ontario_expansion_plan.md), forced by the ~193-item tier-2 shelf against the 80K slice ceilings. The Efficiency foundation.
 metadata: 
   node_type: memory
   type: project
@@ -24,3 +24,5 @@ Cost-to-serve is the blocker to sharing Antonio broadly. It's **~96% INPUT token
 5. **Instrumentation — two tracks:** (a) **aggregate cost telemetry** (cost/query, cache-hit, retrieval-recall) for sustainability; (b) **Level-1 anonymous persistent visitor ID** for measurement (distinct people, return visits, cost-per-user) — a MEASUREMENT key, **explicitly NOT profile persistence**: it's Legibility, not the Layer-2 "earned profile," so each session is still a blank slate for the user (we don't replay "7yo autistic son"). Level-2 email/magic-link is an optional later step-up; Level-3 full accounts only for Layer 2.
 
 **Near-term product milestones the owner knows cold** (deliver fast via [[faster-operating-model]]): all Ontario local regions · retrieval · model swap · PDF-upload form-help (the GET wedge). See [[future-roadmap-doc]] (F1 RAG, F8 fine-tune, F17 vSLM arc).
+
+**STATUS 2026-08-20: steps 1 + 4 DONE (Sonnet swap live, [[sonnet5-solo-golden-eval]]); sharding DONE ([[retrieval-sharding-decision]]); steps 2 + 3 are now SESSION R1** — owner decided retrieval ships BEFORE W1, forced by W0's tier-2 shelf (~193 verified items against the 80K slice ceilings; three slices at 82–84% of fail). The paste-ready R1 block in `notes/ontario_expansion_plan.md` supersedes this file's sequence for execution: full-vs-retrieval diff on the 70-scenario suite, proactivity the bar, budgets stay until green, the shelf ships behind it. See [[ontario-expansion-prereqs]].
