@@ -223,3 +223,12 @@
     and only the coordinator's overriding early-write instruction saved 24 verdicts). The
     early-write rule is UNCONDITIONAL and propagates to every level of the tree; a parent's
     output-hygiene preference never overrides it.
+40. **Taxonomy-driven sweeps inherit the index's TAGGING quality — measured failing at region
+    scale** (York: 211central's TAX1216 disability-transportation node returns ZERO York records
+    while centralhealthline returns six, and 211central HOLDS two of them, untagged; same defect
+    on TAX1221/adapted-sport). Taxonomy-first (v1.13 item 2) still stands against keyword-OR
+    under-recall — but a taxonomy NULL needs the sister index's same node checked before it
+    supports any absence. One index is not the network.
+41. **centralhealthline listing pages render TWO alphabetical runs under one heading — the
+    restart IS the region boundary** (measured, York: reading them as one list turns 6 in-York
+    records into 27). Watch for the A-Z restart on every healthline-family listing page.
