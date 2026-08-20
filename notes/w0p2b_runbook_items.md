@@ -285,3 +285,24 @@
     accessibility index the *first* municipal step; this is the third measurement that it must never
     be the *last* — after Toronto (AODA index richest), Simcoe municipal (AODA page is a compliance
     artefact, programmes live in the recreation tree) and now Simcoe libraries.
+22. **INSTITUTIONS ARE PROVIDER SURFACES, NOT JUST DIRECTORY ENTRIES** (measured, Simcoe: three of the
+    final five finds came from this class). A **military base**, a **school board**, a **college** and a
+    home-grown local **charity** each *run services* for our population, and none appears in a community
+    index as a service provider: SCDSB was swept only for SEAC *governance* and turned out to run free
+    ASD after-school programming with a SIBSHOPs sibling stream; Georgian College was held only as an
+    employment-delivery site and a transit pass while running the CICE post-secondary pathway; CFB
+    Borden's MFRC was named inside two pooled records that never followed it. **Sweep the area's
+    institutions as PROVIDERS, explicitly, alongside the directories.** Two axes exported from this:
+    **service-dog organisations** and **military-family/MFRC services** (Trenton, Petawawa, Kingston,
+    Meaford are in or near W1/W2 areas; a posted family's provincial waitlist positions do not travel).
+23. **A RATIFIED CONDITION NEEDS AN OWNER OR IT IS NOT A CONDITION** (measured, Simcoe: ADJ-15 shipped a
+    record on the explicit condition that a regulation paragraph be quoted in it, and the paste never
+    happened — the verbatim text sat two files away for a whole loop while the register said
+    "unresolved" by the ruling's own terms). Same loop, same class: an adjudication closed a hospice
+    axis its own cited evidence left open (a PHONE item absorbed into a "4 OUT" tally), a merge
+    directive shipped with two ids transposed, and three finder-dispositioned routing notes were
+    silently promoted to SHIP when their extract was folded in. **At the third loop the error rate moved
+    from the landscape to the artefacts.** Practical rule: **every adjudication that imposes a condition
+    names the file and field the condition lands in, and the next loop's first act is to verify it
+    landed** — the critic caught all four of these, but only because it was told to audit the loop's own
+    work rather than only the world.
