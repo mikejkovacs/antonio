@@ -137,8 +137,31 @@ def main() -> int:
         d = (r["proposed_disposition"] or "UNSTATED").split()[0].strip("*` ")
         disp[d] = disp.get(d, 0) + 1
     print("  dispositions:", ", ".join(f"{k} {v}" for k, v in sorted(disp.items(), key=lambda x: -x[1])))
-    noprose = sum(1 for r in rows if "NO-ELIGIBILITY-PROSE" in (r["disability_hook"] or ""))
-    print(f"  NO-ELIGIBILITY-PROSE: {noprose}/{len(rows)}  <- the verification queue")
+    # NO-ELIGIBILITY-PROSE, broken down by kind and disposition (ADJ-14).
+    # A flat count misleads: an `absence` has no eligibility prose BY DEFINITION, and a
+    # `correction` inherits the carried row's. Reporting the bare percentage compares an
+    # absence, a correction and an unverified provider as though they were the same debt.
+    nep = [r for r in rows if "NO-ELIGIBILITY-PROSE" in (r["disability_hook"] or "")]
+    by_kind = {}
+    for r in nep:
+        k = (r["kind"] or "unstated").split()[0]
+        by_kind[k] = by_kind.get(k, 0) + 1
+    print(f"  NO-ELIGIBILITY-PROSE: {len(nep)}/{len(rows)} raw — by kind: "
+          + ", ".join(f"{k} {v}" for k, v in sorted(by_kind.items(), key=lambda x: -x[1])))
+
+    # The actionable queue: records where quoted eligibility is the RIGHT test and the
+    # disposition asserts they are ready to ship.
+    actionable = [
+        r for r in nep
+        if (r["proposed_disposition"] or "").upper().startswith("SHIP")
+        and (r["kind"] or "").startswith(("program", "provider"))
+    ]
+    print(f"  -> SHIP + (program|provider) + no prose: {len(actionable)}  <- THE ACTIONABLE QUEUE")
+    for r in actionable:
+        print(f"       {r['cand_id']} [{r['kind']}] {r['name'][:66]}")
+    pending = sum(1 for r in nep
+                  if (r["proposed_disposition"] or "").upper().startswith("NEEDS-VERIFICATION"))
+    print(f"  -> NEEDS-VERIFICATION + no prose: {pending}  (correctly flagged, not a defect)")
     if missing:
         print("  NOT YET FOLDED IN:", "; ".join(missing))
     return 0

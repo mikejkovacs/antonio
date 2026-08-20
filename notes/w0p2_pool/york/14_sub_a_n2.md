@@ -220,3 +220,116 @@ STATUS: in progress — re-saved as work proceeds.
   is the only published door to the WEP/PEAK/Project SEARCH chain.
 
 ---
+### YCDSB Pathways to EmployABILITY Program (PEP)
+- **What it is:** The York Catholic District School Board's experiential-learning /
+  work-experience program for secondary students with special needs who need accommodations
+  to access work placements — job-readiness curriculum, in-school work experience, community
+  placements, transit training, and liaison with adult employment-support agencies in the
+  graduating year.
+- **Who runs it:** York Catholic District School Board — Itinerant Work Experience Teachers,
+  Special Education Department Heads, Coordinator of Special Programs (Secondary), under the
+  Superintendent of Education: Exceptional Learners. (Public Catholic school board.)
+- **Catchment (source's words):** YCDSB secondary schools — the board serves York Region;
+  the flyer's contact address is "York Catholic District School Board, 320 Bloomington Road
+  West, Aurora, ON L4G 0M1" (L-postal = York Region; not an M-postal Toronto collision).
+- **Disability hook (QUOTED eligibility prose):** "PEP is an experiential learning program
+  intended for students with special needs who require accommodations to overcome barriers in
+  accessing work experience opportunities… **Ideal student candidates for the PEP are: at
+  least 16 years old; typically participating in non-credit programs; identified with a Mild
+  Intellectual Disability (MID), Developmental Disability (DD) or Autism Spectrum Disorder
+  (ASD); interested in full or part time work, and/or volunteer work, as noted in their
+  Transition Goals in the IEP; and willing to learn job readiness skills and participate in
+  transit training.**"
+- **Ages — published: "at least 16 years old."**
+- **Cost / value:** No fee (in-school program). Concrete family-relevant supports named in the
+  flyer: "Facilitating transportation arrangements to and from the workplace by providing
+  transit and/or pedestrian training" and "**Providing funding for transit as a means to travel
+  to and from the workplace**", plus workplace accommodations (AAC devices, assistive tech,
+  visual schedules) and "adapted Work Experience Health and Safety Modules for students with
+  special needs."
+- **How to apply (intake route):** "**Admission into this program is via application in
+  consultation with the Itinerant Work Experience Teacher and Special Education teacher.**"
+  School-mediated; families start with the school's Special Education Department Head.
+- **URLs:**
+  - Parent: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/ —
+    **LOADED-OK** (HTTP 200, 272 KB). The PEP entry sits inside a **JS accordion** whose
+    header link is `javascript:void(0)`; the contents were recovered from the raw HTML, not
+    from the rendered default view.
+  - Grandparent: https://www.ycdsb.ca/programs-services/special-education/transition/ —
+    **LOADED-OK**; https://www.ycdsb.ca/programs-services/special-education/ — **LOADED-OK**
+    (redirects from /programs/special-education/).
+  - Child (flyer): https://drive.google.com/file/d/1EoQdxGEpX0QcKLHN8fnVZTS91PevP-e7/view —
+    **LOADED-OK** as a PDF via `https://drive.google.com/uc?export=download&id=…` (HTTP 200,
+    1.23 MB, 2 pages, extracted with pypdf). Titled "Pathways To EmployABILITY Program",
+    footer "Revised Jan 2022".
+  - Employer flyer: https://www.canva.com/design/DAFgwRjzGuI/… — **NOT LOADED** (Canva edit
+    link, requires an account; recorded as a broken public reference on YCDSB's page).
+- **Contact:** York Catholic District School Board, 320 Bloomington Road West, Aurora, ON
+  L4G 0M1; Telephone 905-713-1211 / 416-221-5051; Fax 905-713-1267 — from the PEP flyer PDF.
+  Roles to ask for: Special Education Department Head (school), Itinerant Work Experience
+  Teacher, Coordinator of Special Programs (Secondary).
+- **Currency evidence:** MIXED. The flyer is dated "Revised Jan 2022" (older than the 6-month
+  trust window), BUT it is linked from a **currently live** YCDSB Secondary Transition page
+  that also carries 2025-26 material (the sibling "YCDSB Feeder Schools 2025-26" PDF), and the
+  named staff roles are current board roles. → first-party but not freshly dated.
+- **Confidence:** high on existence and eligibility (first-party board flyer + live board
+  page); medium on current operating detail (2022 flyer).
+- **Modality + provenance:** E0c's measurement held — the Catholic board's transition page
+  names local agencies and programs the public board's does not. Found by sitemap-driven
+  enumeration of ycdsb.ca, then raw-HTML extraction of a collapsed accordion.
+- **New?** Yes.
+- **DISPOSITION: SHIP.** Rationale: quoted age + diagnosis eligibility, named intake route,
+  a named funded support (workplace transit funding), verifiable board contact. The only
+  caveat to carry is the 2022 flyer date — worth one confirming call.
+
+---
+
+### YCDSB Secondary Transition resource set (7-year plans + named partner list)
+- **What it is:** YCDSB's public transition-planning resource hub for students with special
+  education needs, including three board-authored "7 Year Plans" (Transition to Community /
+  Transition to the World of Work / Transition to Vocational Program) and a named list of
+  York-local partners the board routes families to.
+- **Who runs it:** YCDSB Student Services / Special Education.
+- **Catchment:** YCDSB (York Region Catholic board) students and families.
+- **Disability hook (QUOTED):** "For students with Special Education needs, the probability of
+  a successful post-secondary transition is significantly increased when schools collaborate
+  with the student, parents/guardians, employers, community agencies, and providers of further
+  education to develop coordinated transition plans, as required under Regulation 181/98".
+- **Ages:** secondary (the "7 year plans" run the seven years to the end of secondary).
+- **How to apply:** no application — resources are public; planning happens through the IEP
+  transition plan (mandated by PPM 156 / Reg. 181/98).
+- **Named partners on the page (the E0c finding, confirmed):** Your Support Services Network
+  (yssn.ca), Kerry's Place, Kinark, Developmental Services Ontario, **March of Dimes
+  Employment Services (modcemploymentservices.ca)**, **MentorAbility (supportedemployment.ca)**,
+  Community Living Ontario student links, ConnectABILITY, P4P Parent Network, **York Regional
+  Police Vulnerable Person Registry**, **Project Lifesaver**, Easter Seals Access2 Card,
+  Special Olympics Canada, YRT Support Person Assistance Card / Mobility on Request / Travel
+  Training, plus college pathways (Humber CICE, Durham CICE, Georgian CICE, George Brown
+  Vocational, Humber/Karis Culinary).
+  → **Cross-axis leads, not my finds:** YRP Vulnerable Person Registry and Project Lifesaver
+  are York-local and do NOT appear in `00_inventory_york.md`; MentorAbility and MODC
+  Employment Services are handled below. Flagging for the orchestrator to route.
+- **URLs:** https://www.ycdsb.ca/programs-services/special-education/secondary-transition/ —
+  **LOADED-OK**; 7-year plans are Google Docs links (docs.google.com/document/d/17qeu… ,
+  /19h713… , /1Phn1v…) — **NOT FETCHED** (Google Docs viewer; recorded as first-party-linked).
+- **Contact:** YCDSB, 320 Bloomington Road West, Aurora, ON L4G 0M1; 905-713-1211.
+- **Currency evidence:** live page linking the 2025-26 feeder-schools PDF and a live
+  News & Events feed; Kerry's Place link carries a 2025-campaign tracking id.
+- **Confidence:** high (first-party).
+- **New?** Yes (as a resource; several of the partners it names are already carried).
+- **DISPOSITION: DEPTH.** Rationale: valuable as routing/depth attached to YCDSB rather than a
+  standalone benefit row; the shippable pieces inside it are PEP (above) and the cross-axis
+  leads named.
+
+---
+
+### YCDSB Pathway to Independence Planning (PIP) — checked, not a program
+- **DISPOSITION: OUT-OF-SCOPE.** It is an IEP practice ("a precise plan of action for all
+  students receiving support from an Education Worker to move to increased independence…
+  included as a separate section of the student's Individualized Education Plan"), not a
+  service a family applies to. Flyer "Revised December 2021", contact YCDSB 320 Bloomington
+  Rd W, Aurora L4G 0M1, 905-713-1211. Recorded so no later agent re-hunts it.
+  URL: https://drive.google.com/file/d/1ZuMZ3c9-iXUmbhu6vY870uyK2sczSK01/view — LOADED-OK
+  as PDF (2 pages, pypdf).
+
+---

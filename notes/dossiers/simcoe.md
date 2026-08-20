@@ -20,7 +20,7 @@ deliberate in-place corrections (S017's title, S267's disposition).
 | Tool calls (self-reported, comparable to E0c/E0d) | **~790** (see §7 — the number is a BOUND, not an efficiency) |
 | Candidates surfaced | **308**, consolidated and committed |
 | Dispositions | 134 SHIP · 68 NEEDS-VERIFICATION · 41 DEPTH · 38 ABSENCE · 17 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE |
-| Verification queue | **82 of 308 flagged `NO-ELIGIBILITY-PROSE` (27%)** — against Toronto's 508 of 731 (**70%**) |
+| Verification queue | **82 of 308 raw (27%)** vs Toronto's 508 of 731 (**70%**) — but the raw metric over-counts (**ADJ-14**). By kind: resource 22 · provider 18 · **absence 17 (no prose by definition)** · program 14 · correction 11. **The ACTIONABLE queue is 6 records, and only 2 are real gaps** (S095 Temporary Care Assistance, S277 CHIGAMIK); two more need catchment rather than eligibility, and two are income-only recreation subsidies that ADJ-06 rules ship *because* they have no disability gate. |
 | Coverage cells **settled with evidence** | **all five that were open** — see §4a. ⚠ Their dispositions are **not yet written**, so `audit_coverage_symmetry.py` still reports all five as UNDISPOSITIONED. That is correct: writing a disposition is a build action, and this sweep is research + critic. §4a is the handoff. |
 | Row corrections proposed | see §2 — including **17 rows that under-claim their catchment** |
 | Critic verdict | **NOT CONVERGED** — 5 evidence-complete finds against a ≤2 bar, plus 5 named axes. Re-swept; critic #2 pending. **§9** |
