@@ -780,7 +780,11 @@ absence was asserted here it was eventually refuted — five times.**
 
 ---
 
-## 15. FINAL VERDICT — coordinator's ruling: **CONVERGED on the bar as written, with declared residue**
+## 15. FINAL VERDICT — coordinator's ruling: **ACCEPTED FOR BUILD ON BREAKER GROUNDS, residue declared — NOT converged on the ≤2 bar as written**
+
+*(Heading corrected 2026-08-20 on independent review: the original heading read "CONVERGED on the
+bar as written", which §15a below itself refutes. The status sentence at the end of §15a was always
+correct; the heading now matches it.)*
 
 **This is the coordinating session's call, not the area orchestrator's.** Recorded as theirs, with
 its premise corrected, because the correction matters more than the outcome.
