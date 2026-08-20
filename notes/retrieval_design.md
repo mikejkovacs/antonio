@@ -462,3 +462,37 @@ the renderer, neither of them retrieval:
 - **Municipality sub-sharding** is structurally lossless for two-tier areas (Halton 33 of 47 programs
   are municipality-specific, Simcoe 18 of 34, Peel 25 of 62) — but **zero for Hamilton and Toronto**,
   which are single-tier, and Hamilton is the worst slice. It cannot be the general answer.
+
+### 11.5 ⚠ THE FULL-CONTEXT GOLDEN ARM HAS A SHELF LIFE, AND R1's GATE IS ITS LAST RUN
+
+The gate protocol treats the full-context arm (`--context-mode full`, the compact artifact) as
+ground-truth recall. **That arm stops being runnable during W1.** Projected from today's measured
+per-row cost:
+
+| state | compact artifact | vs Sonnet's 1M window |
+|---|---:|---:|
+| today | 577,407 | 58% |
+| + R1's ~193 tier-2 rows | ~722,000 | **72%** |
+| + W1's five areas at ~90 rows each | **~1,060,000** | **106% — does not fit** |
+
+This is §2.2's null-option row arriving early and by a different route than expected: it was
+projected for *all-Ontario at 47 areas*, and the scope cut to 12 was supposed to have retired it.
+What brings it forward is **depth**, not coverage — a completed area is ~3× an incomplete one, and
+every area is now being completed.
+
+**Three consequences, all of them for the gate protocol rather than for serving:**
+
+1. **R1's gate is the last opportunity to measure sharded-vs-full at full corpus size.** Its result
+   is therefore not just a pass/fail on one batch; it is the standing evidence that the sharded
+   serving path preserves recall, and every later gate inherits it transitively. Run it, bank the
+   arms, and write the conclusion down as evidence rather than as a gate outcome.
+2. **W1's gate cannot have a full arm and must not be planned with one.** Its control is
+   `--context-mode wave` with the areas under test, which E0b built for exactly this and which is
+   already the W1 block's instruction. Nothing to change there — but nobody should reach for a full
+   arm at W1 and discover the ceiling by paying for it.
+3. **Note what this does NOT threaten.** Serving is unaffected: a family reads core + their own
+   slice (~354K after R1), and sharding made that flat in coverage, which is the whole reason it
+   exists. Only the *unserved* reference artifact outgrows the window. If a full-corpus ground truth
+   is ever needed again, it has to be assembled per-scenario (core + only that scenario's areas),
+   which is a different instrument and a weaker claim — it can no longer show that a slice's absence
+   costs nothing, because the other slices are not there to be absent.
