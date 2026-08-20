@@ -1185,3 +1185,202 @@ ids), and the resource-side corrections — office addresses, the CWSDS age-5 re
 atHome two-region split — are **additive rather than contradictory**. **Flagged as not done rather
 than claimed as clean**, and it now also carries the BCCL service-point additions from Part 1 B1 and
 the Karis catchment confirmation from Part 1 B2.
+
+---
+
+# PART 7 — Cluster verification of the 142 register SHIPs
+
+Four verifiers, all working the six-test bar in `_verify/00_verifier_brief.md`, all loading URLs live
+on 2026-08-20. Full working files:
+`_verify/verify_A_municipal.md` · `_verify/verify_B_providers.md` ·
+`_verify/verify_C_health_sensory.md` · `_verify/verify_D_index_tail.md`.
+
+## Cluster B — providers / DS + FFS layer (38 candidates)
+
+| verdict | n |
+|---|---:|
+| BUILD-PROGRAM | 15 |
+| BUILD-PROGRAM (+ provider row) | 2 — P025 Oliver House · P232 Peel Behavioural Services |
+| BUILD-PROVIDER | 9 |
+| DEPTH-EDIT | 3 — P076 · P217 · P243 |
+| PHONE | 1 — P136 Rosa's Centre |
+| DOWNGRADE-TO-NEEDS-VERIFICATION | 1 — P037 VON |
+| REJECT (duplicate) | 3 — P093 · P129 · P231 |
+| correction confirmed | 1 — P230 |
+
+**8 of 38 moved verdict (21%); a further 14 keep a BUILD verdict but carry a material correction.**
+So **22 of 38 — 58% — do not ship as the sweep wrote them.** 11-entry phone ledger.
+
+### P136 Rosa's Centre — the cluster's weak leg, settled as **PHONE**
+
+The own-site leg was obtained and **it does not carry the row.** `rosascentre.com` serves a real
+52 KB body, but `Last-Modified: **Sat, 26 Feb 2022**`, every asset stamped `20220226`, footer
+*"2022 Rosa's Centre"*, **zero occurrences of 2023–2026 anywhere on the site**, HTTPS fails outright,
+and it still links a placeholder `blort.com`.
+
+**The two facts the row was built on are index-only.** The **$80–$100/day price** and the **21+ gate**
+return **zero hits on the provider's own site**. The row's eligibility as registered —
+*"Contact Service Provider. Simple Application over age of 21"* — is an index field, not the
+provider's sentence.
+
+**And the own site contradicts the index on catchment.** Its own words: it serves *"anyone living in
+**Brampton, Mississauga and Caledon** with a physical, intellectual, or developmental disability"* —
+against the index's *"Peel Region ; Vaughan"*.
+
+**The only 2026 dates anywhere are two CIOC-family index records updated on the same day.** CRA
+registration is active, which proves legal status, not that a day programme ran this week.
+**Registries are not currency, and this is the cleanest instance of the rule in the whole area.**
+**PHONE — one call settles it.**
+
+### The four findings from cluster B that change rows
+
+**1. `erinoakkids.ca` serves soft-404s under HTTP 200** — proved against two deliberately bogus
+paths. **Three cluster URLs the sweep recorded as loaded are 404s**, including the SmartStart
+registration link (real path `/smartstarthubrequest`) and P227's currency citation
+`/programs/summer-programs-2026`. **A 200 is verified by BODY, not by status code**, and this is the
+measured instance for the wave.
+
+**2. P239 ErinoakKids Respite — the fees ARE published.**
+> **The sweep:** "not published".
+> **The source:** **$340/weekend under 18**, **$720/weekend ages 18–25**; Day Respite $300/$250.
+
+And the "18+ stream" has a **ceiling of 25** the sweep did not carry, while *"Regional Respite
+Centre"* resolves to a **26-bed Brampton facility**, not a programme.
+
+**3. P232 Peel Behavioural Services — the door is not shut, and this independently confirms Part 1
+B4.** The pause is live but names **four of five** streams; *"Referrals continue to be accepted for
+Take Charge Groups."* Both critic programmes verified, and the **Foundations two-agency correction
+was reached independently** — *"Community Living Mississauga **and Brampton-Caledon Community
+Living**"*, not CLM alone. The **IQ ≤ 70** gate and a supported-living exclusion were also found.
+**Two independent agents, working different channels, produced the same three corrections.**
+
+**4. P037 VON is a catchment failure — `DOWNGRADE`.**
+> **The sweep:** "VON **Peel Region** — Community Support Services".
+> **The source:** *"Area Served: **Mississauga, South Etobicoke, Oakville, Milton**"*.
+
+**Shipping this as "VON Peel Region" would tell Brampton and Caledon families they can get Meals on
+Wheels from a body that does not serve them.** ⚠ **This collides with cluster D's finding on the same
+organisation — see the reconciliation below.**
+
+**Also: P138 PAHA's headline fact was inverted.** The sweep wrote *"no phone or email published; that
+absence is itself the operational fact."* The record publishes **two named contacts with numbers**,
+and the own site (© 2026, a picnic dated Aug 29) **widens** eligibility from "physically disabled" to
+"disabled adults". **An asserted absence that was not an absence, again.**
+
+**P230 re-proved both sides:** `respiteservices.com` **301s to a live wind-down notice naming CDRCP
+as Peel's host**, while `dsocwr.ca/community-resources/` **still links it as a live resource** with
+zero mentions of InfoPeel or CDRCP. **The dead front door is still being advertised by a body we
+carry** — that is the shippable fact, not merely "the site is dead".
+
+### Cluster B's Oliver House reading, cross-checked against Part 3
+
+Cluster B reached Part 3's conclusion independently: *"right facts, wrong source"* — "Housing With
+Supports", "Community Homes for Opportunity", 47/7 and "rent-geared" all return **zero on the cited
+`peelregion.ca` URL** and live only on `peel.cioc.ca/record/CAL1229`. **Two facts to fold into
+Part 3's spec** that I did not have: the index gives an **18–70 age band**, and the CIOC record's
+accessibility field reads **"Not Accessible"** (the healthline's reads "Not Wheelchair Accessible").
+**Three independent index records, one own-site silence, and an age band nobody carried.**
+
+## Cluster D — index-sourced tail (28 register + 6 late-file + 1 added)
+
+| verdict | n | register items |
+|---|---:|---|
+| BUILD-PROGRAM | 8 | P036 · P038 · P039 · P040 · P041 · P154 · P171 · P172 |
+| BUILD-PROGRAM (+ provider row) | 2 | P124 SNIP (+ CDRCP) · P280 Central Registry Food Support |
+| BUILD-PROVIDER | 5 | P174 · P188 · P203 · P204 · P205 |
+| DEPTH-EDIT | 4 | P125 → CDRCP · P173 → `prog_peel_housing_stability` · P225 · P283 |
+| PHONE | 6 | P135 · P273 · P277 · P278 · P279 · P281 |
+| REJECT | 3 | P170 InfoPeel (duplicate) · P175 dental screening (no disability hook) · P271 Barrier-Free Benefits (national) |
+
+**11 of 28 moved off SHIP — 39%, well above the ~25% expected.** The **L-ids all held: 6 of 6
+BUILD-PROGRAM, zero movement** — the late file's evidence was the strongest in the area, which is a
+pointed comment on it never having entered the register.
+
+### The entity resolution: four proposed rows → one provider + two programmes
+
+**One organisation, one website, four directories, three distinct services.** `CDR0003`'s own title is
+*"Child Development Resource Connection Peel, Special Needs Information Peel"*; its alternate names
+are *"CDRCP ; CIP ; SNIP"*; `infopeel.ca` footers *"© 2026 CDRCP"*; and **`kidspathwayspeel.com`
+301-redirects to `infopeel.ca/kpp/`**.
+
+- **CDRCP** → the provider row.
+- **InfoPeel** → CDRCP's *website*, an alias. **No row. P170 REJECT.**
+- **CIPP** → the directory-*maintenance function*: no eligibility, no route. **DEPTH-EDIT onto CDRCP,
+  not a peer row.**
+- **SNIP** and **Kids Pathways Peel** → genuinely separate programme rows (a staffed information
+  service; a five-agency coordination partnership with its own funder, age gate and referral form).
+
+**This was the highest-risk duplication in the Peel pool and it resolves cleanly.** It also
+independently corroborates Part 2's Kids Pathways Peel finding, which arrived from a *partner's*
+site — two routes, same answer.
+
+### ⚑ Axis 4 now has ZERO Peel finds, and its absence is worse than declared
+
+**P271 Barrier-Free Benefits — REJECT.** It is a real direct-service programme, not an advocacy page,
+but it is **national**: Inclusion Canada's *Central* region covers **Manitoba and Ontario** from
+Oshawa and downtown Toronto. **No Peel delivery agent.**
+
+The dossier recorded this as *"AXIS 4 — the axis's only find"*. **Removing it leaves axis 4 with
+nothing**, and §15e already declared *"Axis 4's absence is singly-sourced — the assigned
+confirm-or-refute spot-check never ran."* **So the axis is now a singly-sourced absence with zero
+finds standing against it. Escalate in the residue: re-sweep, do not close.**
+
+### Four more findings that move rows
+
+**Six own-site legs contradicted the index the sweep trusted.** The pattern is now the area's
+signature. **VON's own site lists Brampton** (the index does not) **and a different office address**
+(6925 Century Ave Ste 501, not 78 William St). **Sai Dham's own site contains no "Sai Taaza" and no
+"Peel Region" at all.** **Brampton Meals on Wheels publishes no price** and only **3 of the 6** claimed
+therapeutic diets. **Luso's site publishes neither the $85 rate nor the 1:4 ratio** — both come from a
+**21-month-old** CIOC record.
+
+**⚠ VON reconciliation — the two clusters disagree, and both are right about different things.**
+Cluster B found the *index* says *"Mississauga, South Etobicoke, Oakville, Milton"* (no Brampton);
+cluster D found **VON's own site lists Brampton**. **Under the own-site rule, D's leg wins on the
+fact of Brampton service** — but the *programme-level* catchment (which VON services reach Brampton,
+and whether Caledon is reached at all) is unresolved between them. **P037/P273: hold at PHONE, ask
+VON directly which services reach Brampton and Caledon.** This is the clearest demonstration in the
+area that index and own-site can *both* be current and still disagree.
+
+**`officelocator.mcss.gov.on.ca` is NOT TLS-blocked** — it serves 200 over plain HTTP and exposes a
+live first-party API (`connector.aspx?q=<postal>`). It confirmed both ODSP addresses exactly, added
+**ODSP.Brampton@ontario.ca** and **ODSP.Mississauga@ontario.ca**, proved **Caledon routes to
+Brampton**, and surfaced the **MCCSS Central West ACSD office — 6733 Mississauga Road Ste 200,
+Mississauga L5N 6J5, 905-567-7177**, which appears to settle **P202**. **A first-party government API
+we had written off as blocked.**
+
+**⚑ Peel's own pages contradict each other on the housing screening tool 3-to-1, live today — and
+the sweep read it BACKWARDS.**
+> `/help-housing`: *"The housing screening tool **is no longer available**."*
+> `/keep-housing-avoid-eviction`, the **COHB page**, **and** the ODSP disability-benefits page: all
+> **still tell residents to use it**.
+
+The REGRADE identified one page with a dead instruction (4.8). **It is three pages, not one** — so the
+correction is bigger than specced in Part 6 §4.8, and the dead-tool note belongs on the housing and
+COHB rows as well as on `prog_peel_disability_additional_benefits`. **Part 6 §4.8 is hereby widened.**
+
+**Two Peel Council PDFs from the same 2025-11-13 meeting disagree** (88/174 vs 92/170 subsidies) —
+but **COHB = 31 and CASP = 260 are identical in both**, so **P225's headline survives**. A
+disagreement that does not touch the load-bearing number is worth recording precisely so nobody
+re-litigates it.
+
+**P175 fails the in-population test outright** — zero disability hook anywhere on the page →
+**REJECT** under the inclusion rule, and the `public_health_dental` children's half of grid cell 15
+therefore has **no shippable row**. **Part 4 cell 15 is amended: children's dental is a routing fact,
+not a row.**
+
+### The late-file records and the two additions
+
+**All six L-ids: BUILD-PROGRAM, zero movement.** **#10 Life Skills CLOSED → BUILD-PROGRAM**, reached
+independently of Part 2 (D found `Cost $220` renders on the page today; Part 2 found `Regions: Peel`
+and the tri-party delivery). **#15 "GOALS" cannot be closed** — an unresolved *name*, not an absence;
+**dropped from the candidate set** rather than carried as a phantom.
+
+**X01 Food Bank 2 Home → BUILD-PROGRAM**, and D recovered **a fourth eligibility clause** the critic's
+write-up did not carry: *"Can provide medical documentation supporting above eligibility criteria."*
+**The critic's §15b.1 find is confirmed and extended.**
+
+⚠ **Reconciliation with Part 2.** D shipped P038, L09, L11 and L12 as BUILD-PROGRAM. **Part 2's
+catchment correction stands on top of that verdict, not against it:** all four are tagged
+**Ontario-Wide** in Kerry's Place's own `location` taxonomy, not `peel`. **Build them — with an
+Ontario-wide catchment and a virtual-delivery note, not as Brampton-office programmes.**
