@@ -32,7 +32,7 @@ DISABILITY_HOOK: own page, verbatim — "Meals on Wheels (MOW) delivers nutritio
 AGES: not age-gated; disabilities and cognitive impairments are named classes alongside seniors.
 COST: **$8.00 per meal, delivery included** ("Prices subject to change without written notice"). **SUBSIDY** — own page: "we have streamlined the application process… **All applications will be reviewed by our Executive Director, utilizing a formula based on the Government of Canada's Low-Income Cut-Off (LICO) guidelines.**" Separate "Subsidy Application" and "Learn More about the Subsidization Process" links on the page.
 ROUTE: new clients complete a New Client Form; call 905-692-3464 or email the form to carole@glanbrookcommunityservices.ca. **3-day wait period before meals start.** 24-hour cancellation notice or you are charged. Meals Mon–Fri (not holidays), delivered 11:00–13:00, dietitian-overseen, now supplied by Fortinos Stoney Creek Upper Centennial.
-URLS: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/ — LOADED-OK 200 (body read) · https://glanbrookcommunityservices.ca/services/ — LOADED-OK 200 (full services index, 9 lines) · https://glanbrookcommunityservices.ca/services/meals-on-wheels-frozen/ — the critic's record · https://redbook.hpl.ca/node/2061
+URLS: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/ — LOADED-OK 200 (body read) · https://glanbrookcommunityservices.ca/services/ — LOADED-OK 200 (full services index, 9 lines) · https://glanbrookcommunityservices.ca/services/meals-on-wheels-frozen/ — the critic's record · https://redbook.hpl.ca/node/2061 · ⚠ the three subsidy documents ("Learn More about the Subsidization Process", "Subsidy Application", and the menu) are **Adobe Acrobat cloud viewer links** (`https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:…` ×3) — **JS-only**, no direct PDF route; a verifier will need a browser to read the actual income thresholds.
 CONTACT: 4280 Binbrook Rd, Binbrook ON L0R 1C0 · 905-692-3464 · carole@glanbrookcommunityservices.ca
 CURRENCY_EVIDENCE: Red Book 2061 LAST_UPDATED **2026-02-12**; the own page names a current supplier change ("Now supplied by Fortinos Stoney Creek Upper Centennial") and a live winter-weather cancellation policy.
 FINDER_CONFIDENCE: high
@@ -178,15 +178,15 @@ KIND: non-profit / supportive rental housing, charity
 CATCHMENT: Red Book 5146 AREAS_SERVED_AREA "Hamilton".
 DISABILITY_HOOK: Red Book 5146 ELIGIBILITY, verbatim — "Open to all low income applicants, as well as those who have been homeless, **who are living with a mental illness and/or physical disabilities**, street youth, victims of domestic violence, the frail elderly, and individuals living with HIV/AIDS."
 AGES: not published.
-COST: FEES_FEE = "Service" (rent; no figure published in the record).
-ROUTE: 905-525-5188.
-URLS: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/ — record URL, not independently loaded by me · https://redbook.hpl.ca/node/5146
-CONTACT: 905-525-5188
-CURRENCY_EVIDENCE: Red Book LAST_UPDATED **2025-09-15**.
-FINDER_CONFIDENCE: medium — record-sourced only; I did not load the own page.
+COST: **"Good Shepherd Square offers rental units at 20% below the average market rental costs"** (own page). Red Book FEES_FEE = "Service".
+ROUTE: own page — "To apply for housing please **download the application form** (APPLICATION FOR HOUSING — GOOD SHEPHERD NON-PROFIT HOMES) and **fax it to 905.525.2366** or mail to: Good Shepherd Non-Profit Homes, 15 Ray Street, Box A1, Hamilton ON L8R 2X5." **A separate application from the City's Access to Housing registry** — i.e. a door a family will miss if they only join the municipal waitlist.
+URLS: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/ — **LOADED-OK 200** (body read, 2026-08-19) · https://redbook.hpl.ca/node/5146
+CONTACT: **15 Ray Street North, Hamilton ON L8R 2X5** · **905-525-5188** · fax 905-525-2366 · Director of Tenant and Housing Services: **Jillian Bennett** (all from the own page)
+CURRENCY_EVIDENCE: own page footer "**© 2026 Good Shepherd**", live application form link and named current director; Red Book LAST_UPDATED **2025-09-15**.
+FINDER_CONFIDENCE: **high** (upgraded — own page loaded and it corroborates the eligibility).
 ALREADY_CARRIED: NO. The pool carries Good Shepherd's Barrett Centre (02 #38) and Youth Community Mental Health (02 #39 / 04 #15) — both crisis/mental-health, not housing.
-SUGGESTED_DISPOSITION: DEPTH
-RATIONALE: A `rgi_housing_registry`-adjacent supply the Access to Housing row does not name. Worth one own-page load before shipping.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The own page states the population plainly — "**Tenants are typically those with mental or physical disabilities** and victims of domestic violence" — and names **nine Hamilton housing sites**: Brennan House · Emmaus Place · Taylor Apartments · Aberdeen Avenue · Mathias Place · Emmanuel House · John Street North · Simcoe Street · Good Shepherd Square. Directly relevant to 01 #15's VERIFIED ABSENCE (Hamilton's social-housing waitlist has **no** disability priority category): this is disability-oriented supportive-housing supply reached by a **separate application**, which is exactly what a family denied a municipal priority needs to know.
 SOURCE_SECTION: J2
 
 ### 12. Flamborough Connects — In-Home Help (a ROUTING page, and it is STALE)
@@ -245,6 +245,218 @@ FINDER_CONFIDENCE: high
 ALREADY_CARRIED: NO
 SUGGESTED_DISPOSITION: OUT-OF-SCOPE (seniors-only)
 RATIONALE: Out of our population, so not a row — but it is a clean instance of the shape the brief hunts (a programme that has ended behind a live-looking page) and of a **grant-funded programme whose funding concluded**, which is the failure mode to expect across the four remaining areas.
+
+### 16. Lynwood Charlton Centre — Forest Avenue Program (youth DUAL DIAGNOSIS out-of-home respite)
+KIND: live-in treatment / out-of-home respite for youth with a dual diagnosis, MCCSS-funded charity
+CATCHMENT: Red Book 34646 AREAS_SERVED_AREA "Hamilton".
+DISABILITY_HOOK: Red Book 34646 ELIGIBILITY, verbatim — "Open to all **youth ages 10 to 18 with a dual diagnosis**." Description: "The Forest Program serves youth ages 10 to 18 with a **dual diagnosis** and is part of the service array available through the **Guiding Partnerships and Solutions (GPS) Program**. Provides **out of home respite for the youth and their families** and provides services to help develop and support the capacity of youth to reside within their own family homes."
+AGES: own page, "Program Details" block — "**Ages: 10-18 years**". Squarely in-population.
+COST: own page — "**Fees: Free**".
+ROUTE: "Referrals to the Forest Avenue Program are made through **Contact Hamilton**" — 905-570-8888 / info@contacthamilton.ca; a body we already carry (`loc_contact_hamilton`).
+SIZE AND MODEL (own page): "a **6-bed**, intensive out of home treatment program for youth aged 10-18". Respite is "**Short-term stays designed to prevent burnout for families** · Consistent, scheduled breaks tailored to each family's needs". Staffing: "Child and youth workers, **on site Occupational Therapist**, and collaboration with consultative resources such as a nurse practitioner and social worker". Frequency: "**Each famil[y] receive[s] services 1x/month on a rotating basis.**" School: "We will support children attending their current school placement."
+⚠ **NAME CHANGE, worth carrying:** the Red Book calls the parent service array the "**Guiding Partnerships and Solutions (GPS) Program**"; the own page calls it the "**Children with Complex Needs Partnership**" service array. Same array, two names live in two current sources.
+URLS: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue — **LOADED-OK 200** (body read, 2026-08-19) · https://redbook.hpl.ca/node/34646
+CONTACT: **135 Forest Ave, Hamilton ON L8N 1X6** · **905-527-3396** (own page, Location block)
+CURRENCY_EVIDENCE: Red Book 34646 LAST_UPDATED **2026-05-06**; own page live with current programme details, bed count and staffing model.
+FINDER_CONFIDENCE: **high** (upgraded — own page loaded, every field corroborated).
+ALREADY_CARRIED: NO. Lynwood Charlton is carried only as `loc_lynwood_charlton` [intake_routing] and as the CYMH Lead Agency (04 #12) / CSP host (04 #6). **This service line is absent, and so is the whole GPS programme.**
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Two zero-coverage axes at once — **dual diagnosis in children/youth**, and **free out-of-home respite for a family**, on the `respite_provider` cell that 06 #18 left in a bad state (respiteservices.com dead, supportyourway.ca unreachable). It was invisible to the sweep because the title is a street name.
+SOURCE_SECTION: J2 (found by extending the target-population enumeration past my assigned condition list)
+
+### 17. The amputation axis — checked, and it is COVERED at the provincial tier (no local row)
+KIND: axis check / negative result
+CATCHMENT: War Amps records carry AREAS_SERVED_AREA "**Ontario**", HQ 2827 Riverside Dr., Ottawa.
+DISABILITY_HOOK: (quoted, for the record) Child Amputee Program — "Open to Canadian **children under 18 years old who are born without a limb or have lost a limb** due to an accident or medical causes"; the service includes "**financial assistance for artificial limbs**, regional seminars, advocacy and peer support."
+AGES: <18 (CHAMP) and adult (Adult Amputee Program).
+COST: None; "Registration required."
+ROUTE: 1-800-267-4023 / online enrolment form.
+URLS: https://www.waramps.ca/ways-we-help/child-amputees/ — record URL · https://redbook.hpl.ca/node/32886 (+ 32891, 32896, 32901, 32906)
+CONTACT: 1-800-267-4023 · 1-866-235-0350
+CURRENCY_EVIDENCE: Red Book LAST_UPDATED 2025-12-08.
+FINDER_CONFIDENCE: high
+ALREADY_CARRIED: **YES at the provincial tier** — `notes/provincial_funder_register.md` returns 5 matches for War Amps/amputee. `data/programs.csv` and `data/local_resources.csv` return **0** for `amput`, which is correct: there is **no Hamilton chapter, office or named Hamilton programme** — all five War Amps records are Ontario-wide from an Ottawa address.
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE (provincial, no Hamilton presence — the scoping rule applied)
+RATIONALE: Recorded so the next area does not re-sweep it, and as a worked example of the scoping rule: a real, valuable, disability-specific financial benefit that is nonetheless **not a local row**.
+SOURCE_SECTION: J1 (axis extension)
+
+---
+
+# JOB 2, PART B — the SILENT SET, measured index-wide
+
+**The measurement that generalises S2.** Of the 1,563 records, **153 carry a disability hook in
+their ELIGIBILITY prose**, and **56 of those 153 (37%) have NO disability keyword anywhere in
+their name, their AIRS classification, OR their target-population tag.** A keyword-driven sweep
+of a community index — however the keywords are applied — is structurally blind to **more than a
+third** of the disability-relevant records in it. **That number is the transferable finding for
+Peel, York and Simcoe.** Method: regex over the complete grouped export; hook net applied to
+ELIGIBILITY only, keyword net applied to NAME + CLASSIFICATIONS_TERM_NAME + CLASS_TARGET_POP_NAME.
+
+I read all 56. Most resolve to rows the pool already holds (Fare Assist, Snow Clearing Subsidy,
+Special Supports, RCF Subsidy, Home Management, ADP, Able Sail, the adult day programmes, the
+CNIB lines, COAST…) — which is itself reassuring. **Nine are new**, and one of them closes a
+residual the critic recorded as unresolvable.
+
+### 18. Stoney Creek Seniors Outreach Services — the FIFTH former-municipality body (closes critic S7's residual)
+KIND: community support services, charity — the Stoney Creek counterpart to Ancaster/Dundas/Glanbrook CS and Flamborough Connects
+CATCHMENT: Red Book 2236 ELIGIBILITY, verbatim — "Seniors and people with disabilities who live in **Stoney Creek and Winona**."
+DISABILITY_HOOK: **confirmed by TWO independent sources, which matters because the title says "Seniors".** (a) Red Book record — "Seniors and **people with disabilities** who live in Stoney Creek and Winona." (b) The org's **own** Our Services page, verbatim — "**Seniors and disabled residents must register with SOS to make use of our services.**" and "Senior residents **and disabled residents** are offered a number of services to accomplish that goal." ⚠ Read carefully: the own page's history paragraph says "we assist senior residents **60 years of age and older**" — that 60+ figure attaches to the *seniors* stream; the **disabled-residents clause is separate and carries no age gate**, in both sources. (Contrast #5 Dundas, where the own page silently dropped the clause — here it holds up.)
+AGES: not published; the disability stream is **not age-gated** in the eligibility prose.
+WHAT IT ACTUALLY DOES (record page, verbatim): "Non-profit community organization that assists **seniors and disabled persons** to remain independent and in their homes. Services include: **Transportation services** — volunteer drivers will provide transportation to medical appointments, shopping, hair appointments, etc. **within the Greater Hamilton Area**; **Household services** — assistance with **minor home repairs, yard work, or housekeeping**; **Snow removal**." AIRS classifications: Non-Emergency Medical Transportation · Senior Ride Programs · Housekeeping Assistance · **Residential Snow Shovelling** · Yard Maintenance.
+COST: "Fee: Service — **fees vary by service, contact for details**."
+ROUTE: "**Registration is required** to make use of services, contact for registration information. **Transportation must be booked two days in advance.**" Office hours **Mon–Fri 9:00–12:00** only.
+FEE MECHANIC (own page): transportation and snow removal are "provided on a **pre-determined reimbursement fee set by SOS**" — a volunteer-reimbursement model, not a market rate. "A reimbursement fee is pre-determined based on the loc[ation]." Yard work, housekeeping and minor home repairs are **information/referral only**, not delivered services — a distinction the Red Book record blurs.
+URLS: **https://redbook.hpl.ca/node/2236 — LOADED-OK 200** (individual record pages are not behind the WAF; full record read 2026-08-19) · **http://seniorsoutreach.net/ — LOADED-OK 200** · **http://seniorsoutreach.net/pagefiles/aboutus.html — LOADED-OK 200** (the Our Services page; source of the disability quotes) · **http://seniorsoutreach.net/pagefiles/contact.html — LOADED-OK 200** · ⚠ **`https://seniorsoutreach.net/` returns curl exit 000 — the site is HTTP-ONLY, no TLS.** Store the `http://` URL or it will read as a dead link on the next freshness pass. (DNS resolves fine: 107.180.46.162.)
+CONTACT: **777 Highway #8, Stoney Creek ON L8E 5J4** (the Red Book renders the same address as "777 Hamilton Regional Rd 8", at the **Stoney Creek Municipal Service Centre**) · **905-643-1919** · **seniorsoutreach608@gmail.com** · office **Mon–Fri 9:00–12:00, excluding holidays** — from the own contact page and the record page, agreeing.
+CURRENCY_EVIDENCE: Red Book record page states "**Last Full Update: April 7, 2026**". ⚠ The org's own site is dated "**©2016**" and is a three-page static site — **currency rests entirely on the Red Book's April 2026 full update**, exactly the softness pattern flagged for Epilepsy SCO. Founded **1990** by the late William Mitchell; funders named on the site: **City of Hamilton**, Winona Men's Club, volunteers.
+FINDER_CONFIDENCE: **high** on the entity, catchment, eligibility, services, route, address, phone, email and hours — all corroborated across two independent loaded sources. **Medium on currency** (the org's own site is stale; the dated evidence is third-party).
+ALREADY_CARRIED: NO — and the pool has **nothing** under this name.
+SUGGESTED_DISPOSITION: SHIP
+CROSS-ROW NOTE: it delivers **snow removal** and **household/yard help** — the same needs as `prog_hamilton_snow_clearing_subsidy` and Flamborough's Snow Angels, on a **third** delivery footprint (Stoney Creek + Winona). Together with 03 #26 ("community snow-removal bodies named by the City (3)") this looks like a coherent city-wide patchwork the pool has only ever seen in pieces — worth assembling once.
+RATIONALE: **This directly answers critic S7.** S7 said each of Dundas, Ancaster, Glanbrook and Flamborough "has a community-services body in the pool", while **Stoney Creek** carried only HBIA, a soccer club and Trans-Cab. Stoney Creek has a community-support body too, with a disability clause in its eligibility, and the sweep missed it **because its title says "Seniors"** — the exact failure the seniors-framed carve-out in my brief warns about. Verify contact + currency, then ship.
+SOURCE_SECTION: J2-B
+
+### 19. Hamilton Police Service — Text with 911 (T9-1-1)
+KIND: municipal emergency-services accessibility programme
+CATCHMENT: Red Book 6306 AREAS_SERVED_AREA "Hamilton" (Hamilton Police Service jurisdiction).
+DISABILITY_HOOK: verbatim — "**The deaf, deafened, hard of hearing, or speech impaired (DHHSI) community** in Canada; must have an active wireless subscription and a 3G, 4G, or GSM cell phone meeting minimum requirements."
+AGES: none.
+COST: "**no fee for service**; an active wireless subscription is required."
+ROUTE: "**Pre-registration with a wireless service provider is a prerequisite** to access this service." — i.e. you must register BEFORE an emergency; a family that has not registered cannot use it when they need it. Instructional videos in **ASL** at textwith911.ca.
+URLS: **https://redbook.hpl.ca/node/6306 — LOADED-OK 200** (full record read 2026-08-19) · https://hamiltonpolice.on.ca/report-crime/text-9-1-1 — the Service's own page, **not loaded** · `www.textwith911.ca` — the national T9-1-1 site named by the record, **not loaded**
+CONTACT: Hamilton Police Service **Central Station, 155 King William St, Hamilton ON L8R 1A7** · open **Mon–Sun, 24 hours** · hamiltonpolice.on.ca
+CURRENCY_EVIDENCE: record page states "**Last Full Update: March 13, 2026**". AIRS classification: **911 Services**.
+FINDER_CONFIDENCE: medium-high — every field from a loaded record page; the Service's own page still needs one load to confirm the programme is live on Hamilton's side.
+ALREADY_CARRIED: NO. `text with 911` / `T9-1-1` returns **0** across the entire pool.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: A zero-coverage axis nobody named: **emergency access for deaf and speech-impaired people**. The pre-registration requirement is the whole point of carrying it — it is only useful if a family sets it up in advance, which is exactly the kind of unasked-for thing worth surfacing.
+SOURCE_SECTION: J2-B
+
+### 20. Salvation Army Lawson Ministries — D.A.R.E. (Determined Adults Reading and Education)
+KIND: free one-to-one adult literacy/numeracy/computer tutoring for adults with developmental disabilities, charity
+CATCHMENT: Red Book 12666 AREAS_SERVED_AREA "Hamilton".
+DISABILITY_HOOK: verbatim — "Open to **adults with a developmental disability**." Description: "individualized one-on-one lessons for adults with developmental disabilities looking to learn and enhance skills in **reading, math, computers, or spelling**."
+AGES: adults.
+COST: **None** (FEES_FEE = None).
+ROUTE: "Contact the program manager for information about joining the program or becoming a volunteer." 905-527-6212.
+URLS: https://lawsonministries.org/our-services/d-a-r-e-and-learning-for-life/ — record URL, not independently loaded · https://redbook.hpl.ca/node/12666
+CONTACT: **533 Main St E, Hamilton ON L8M 1H9** · 905-527-6212
+CURRENCY_EVIDENCE: Red Book 12666 LAST_UPDATED **2026-02-02**.
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: **The ORG is carried** (`loc_lawson_ministries`, The Salvation Army Lawson Ministries Hamilton) — **this service line is not.** Textbook S2 shape: a carried multi-service agency whose service list was never walked.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: Free adult education for people with a developmental disability is a rare, concrete thing to offer, and the URL slug names a second programme ("**and Learning for Life**") the record does not describe — worth one page load to catch both.
+SOURCE_SECTION: J2-B
+
+### 21. De dwa da dehs nye>s Aboriginal Health Centre — Wheels for Seniors (medical transportation)
+KIND: free non-emergency medical transportation, Indigenous health centre
+CATCHMENT: "Clients can be picked up and dropped off to any medical appointments within **Hamilton, Niagara, Haldimand, and Brant** areas." Red Book AREA "Hamilton".
+DISABILITY_HOOK: verbatim — "Open to all Indigenous seniors, those with **early on-set aging**, and those with **complex physical disabilities**."
+AGES: not age-gated for the disability stream (the "early on-set aging" clause exists precisely to reach people below the seniors threshold).
+COST: **None**.
+ROUTE: "Call **905-544-4320 x234 or x212 at least 48 hours prior** to the appointment to book a ride. Drivers will connect directly with clients regarding time and location."
+URLS: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/ — record URL, not independently loaded · https://redbook.hpl.ca/node/12981
+CONTACT: **678 Main St E, Hamilton ON L8M 1K2** · 905-544-4320
+CURRENCY_EVIDENCE: Red Book 12981 LAST_UPDATED **2026-02-17**.
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: **The ORG is in the pool** (02 #68, Healthy Living Department incl. FASD) — **this transportation line is not.** S2 shape again.
+SUGGESTED_DISPOSITION: SHIP
+RATIONALE: The `specialized_transit` cell for an Indigenous family is a different door from DARTS, it is free, and the eligibility explicitly reaches under-65 people with complex physical disabilities despite the "Seniors" in the title. Another seniors-framed title hiding an in-population clause.
+SOURCE_SECTION: J2-B
+
+### 22. HART Hub Hamilton — Hamilton Urban Core Community Health Centre
+KIND: provincially-funded Homelessness and Addiction Recovery Treatment (HART) hub, delivered by a CHC
+CATCHMENT: Red Book 41328 AREAS_SERVED_AREA "Hamilton".
+DISABILITY_HOOK: verbatim — "**Adults 18+ who are navigating complex and overlapping challenges such as homelessness, substance use, mental health concerns**, and the need for social service supports." Named services include "**Mental health and addiction care, counseling, and supports**" and "**Bed-based inten[sive]**" treatment.
+AGES: **18+**.
+COST: **None**.
+ROUTE: "**No appointment or ID required. Walk-ins and self-referrals are welcome.**" 905-522-3233.
+URLS: https://hucchc.com/hart-hub — record URL, not independently loaded · https://redbook.hpl.ca/node/41328
+CONTACT: **430 Cannon St E, Hamilton ON L8L 2C8** · 905-522-3233
+CURRENCY_EVIDENCE: Red Book 41328 LAST_UPDATED **2026-07-23** — one of the freshest records in the whole export, consistent with a recently-stood-up provincial programme.
+FINDER_CONFIDENCE: medium-high
+ALREADY_CARRIED: NO — **and neither is the host body.** `urban core` returns **0** across the entire Hamilton pool and **0** in `data/local_resources.csv`. **Hamilton Urban Core Community Health Centre is a whole Hamilton CHC the sweep never reached**, alongside Compass and CSCHN which it did.
+SUGGESTED_DISPOSITION: SHIP (the hub) + DEPTH (the CHC as an org row)
+RATIONALE: The bigger find here is the **missing agency**, not the programme. A CHC is a primary-care door with wrap-around supports; the pool caught two of Hamilton's and missed this one. Also: "no appointment or ID required" is exactly the low-barrier detail a family in crisis needs.
+SOURCE_SECTION: J2-B
+
+### 23. PAWS (Progressive Animal Welfare Services) — Vet Care Subsidies
+KIND: veterinary-cost subsidy with an explicit ODSP/CPP-Disability eligibility door, charity
+CATCHMENT: verbatim — "Open to people who live in **Hamilton, Brant, Middlesex, or Waterloo counties**". Red Book AREA "Hamilton". (A regional body whose catchment includes Hamilton — IN scope per the brief.)
+DISABILITY_HOOK: verbatim, from the eligibility list — "…who meet at least one of the following criteria: meet the CRA's low income cutoff criteria · be a resident of a temporary shelter · be a person in crisis, including homelessness, fleeing violence, temporary care in a medical facility (**including mental health**), addiction treatment in a residential facility · **receiving government assistance, including GIS, ODSP, CPP Disability, OW, OSAP**."
+AGES: none.
+COST: **None** (it IS the subsidy). Covers "spays/neuters, vaccinations, and parasite controls, as well as **essential and urgent medical care**".
+ROUTE: "Application form is available online. **Proof of income and/or government assistance programs are required.** A pet owner may apply for a **maximum of two animals**, and a separate form is required for each animal."
+URLS: **https://redbook.hpl.ca/node/41206 — LOADED-OK 200** (full record read 2026-08-19) · https://pawscanada.ca/vet-care-subsidies/ — the org's own page, **not loaded**
+CONTACT: ⚠ **none published** — the record's contact block reads only "PAWS Website / Contact for information. / Website: pawscanada.ca". No phone, no address, no email. The route is the online form.
+CURRENCY_EVIDENCE: record page states "**Last Full Update: December 18, 2025**". AIRS classification: **Veterinary Care Expense Assistance**.
+FINDER_CONFIDENCE: medium — eligibility, catchment, route and fee confirmed from a loaded page; **contact fails the six-test bar** (test 5) because the body publishes none in this source.
+ALREADY_CARRIED: NO. `PAWS` / `pawscanada` returns 0 across the pool, the repo, and `notes/provincial_funder_register.md`.
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: **ODSP-recipient auto-qualification is an explicit in-scope pattern in the brief** ("Income-based programs WITH a disability hook … an ODSP-recipient auto-qualification"). Vet costs are a real reason ODSP households lose a service animal or a companion animal; the axis has zero coverage anywhere in Antonio. Load the page for contact + current subsidy caps before shipping.
+SOURCE_SECTION: J2-B
+
+### 24. Farley Foundation — Subsidized Veterinary Services
+KIND: province-wide veterinary-cost subsidy administered through veterinary clinics, charity
+CATCHMENT: Red Book 6561 AREA "**Hamilton | Ontario**" — province-wide, applied for locally through your own vet.
+DISABILITY_HOOK: verbatim eligibility list — "seniors receiving the Guaranteed Income Supplement (GIS) · **recipients of the Ontario Disability Support Payment (ODSP) or Canada Pension Plan Disability Payment (CPP Disability)** · Ontario Works (OW) recipients · persons with an annual household income of less than $25,000 · pets owned by care facilities for seniors."
+AGES: none.
+COST: **None** — "subsidizing the cost of **non-elective veterinary care** for their sick or injured pets."
+ROUTE: ⚠ the mechanic that makes this worth carrying — "**Applications for funding must be made by veterinary clinics, not directly from pet owners.** Call your regular veterinarian."
+URLS: https://www.farleyfoundation.org/ — record URL, not independently loaded · https://redbook.hpl.ca/node/6561
+CONTACT: no phone or address published in the record (route is via your own vet).
+CURRENCY_EVIDENCE: Red Book 6561 LAST_UPDATED **2025-12-12**.
+FINDER_CONFIDENCE: medium
+ALREADY_CARRIED: NO — **0 hits in `notes/provincial_funder_register.md`**, so it is not covered at the provincial tier either. This is a genuine hole in the register, not just in Hamilton.
+SUGGESTED_DISPOSITION: OUT-OF-SCOPE **as a Hamilton row** (province-wide, no Hamilton chapter) — **but ESCALATE to the provincial funder register**, which does not have it.
+RATIONALE: The scoping rule says this is not a local row. It also says the provincial tier should already carry it, and the standing fact says the register is built — **it isn't carrying this one.** The "your vet applies, not you" mechanic is precisely the operational detail a family cannot guess.
+SOURCE_SECTION: J2-B
+
+### 25. Two more service lines at agencies the pool already carries (a depth block)
+- **Hamilton and District Extend-A-Family — Buddy Program** (node 36676, LAST_UPDATED
+  **2026-01-07**). ELIGIBILITY: "Open to all **youth with special needs**." Free. **1022 Barton St
+  E, Hamilton ON L8L 3E4 · 905-383-2885.** Three streams described: Buddy Program (volunteer takes
+  the child or teen on outings **6–8 hours each month**), **1:1 Buddy Program** ("For youth who
+  wish to attend the ASD/Recreation group programs but do best with 1:1 support"), and a Virtual
+  Buddy Program. **The respite hook is explicit: "the caregivers benefit from additional
+  respite."** Apply via online form. ALREADY_CARRIED: the org is (`loc_extend_a_family`); this
+  programme is not. SUGGESTED_DISPOSITION: **SHIP** — it is free 1:1 support and respite in one,
+  on a cell (`respite_provider`) the pool left in a bad state at 06 #18.
+- **L'Arche Hamilton — Day Program** (node 37336, LAST_UPDATED **2026-07-31**). ELIGIBILITY: "Open
+  to all **adults with developmental disabilities**." "A day program in the **Creative Hands Art
+  Studio** … candle making, painting, puzzles, pottery, music, and gathering for meals."
+  **664 Main St E, Hamilton ON L8M 1K2 · 905-312-0162.** Fees vary. ALREADY_CARRIED: the org is
+  (`loc_larche_hamilton`); this programme is not. SUGGESTED_DISPOSITION: **SHIP**.
+
+### 26. Heritage Green Seniors Apartments — a disability door inside a "Seniors" building
+KIND: rental housing
+CATCHMENT: Hamilton (Stoney Creek).
+DISABILITY_HOOK: Red Book 5641 ELIGIBILITY, verbatim — "Open to **individuals with disabilities** or adults 59 years of age or older."
+AGES: the disability stream carries **no age floor** — the "or" is disjunctive.
+WHAT IT IS (record page, verbatim): "Seniors' apartment building offering one and two bedroom apartments, as well as **apartments suitable for individuals with disabilities**." Part of the Heritage Green Seniors Complex / Heritage Green Long Term Care Centre. Open 24 hours.
+COST: ⚠ **the load-bearing line** — "Fee: Service — **Rental rates are as directed by the City of Hamilton**, contact for details."
+ROUTE: "**Call for information.**" Contact: **Fina Lizondro, Superintendent**.
+URLS: **https://redbook.hpl.ca/node/5641 — LOADED-OK 200** (full record read 2026-08-19) · `hgseniorcare.ca` — own site, **not loaded**
+CONTACT: **353 Isaac Brock Dr, Stoney Creek ON L8J 2J3** · **905-573-7177** · **info@hgseniorcare.ca**
+CURRENCY_EVIDENCE: record page states "**Last Full Update: July 6, 2026**".
+FINDER_CONFIDENCE: **medium-high** (upgraded — full record loaded; the City-rate relationship still needs confirming from the City side).
+ALREADY_CARRIED: NO
+SUGGESTED_DISPOSITION: NEEDS-VERIFICATION
+RATIONALE: Two reasons, and the second is the bigger one. (1) The *shape*: a building named "Seniors Apartments" whose published eligibility opens a disability door with **no age floor** — a title-level seniors filter discards it. Same shape as #18 and #21. (2) **"Rental rates are as directed by the City of Hamilton"** means this is very likely a **City-administered rent-geared-to-income building** — which would put it inside the Access to Housing registry we already carry (`prog_hamilton_access_to_housing`), and it has **accessible units**. That matters against 01 #14/#15: Hamilton's waitlist has **no disability priority category**, but it does have a **Modified Unit Request form** (03 #20) — and this is a named building with units to request. Verify the City relationship before shipping; if confirmed, it belongs attached to the Access to Housing row, not as a standalone.
+SOURCE_SECTION: J2-B
+
+### 27. Checked and DISPOSED — the silent-set records that are NOT candidates
+- **Advocacy Centre for the Elderly** (11801) — the eligibility does reach "younger persons with
+  cognitive deficits or physical disabilities", but only those "**who reside in long term care or
+  retirement homes**", and AREAS_SERVED_AREA is "**GTA**" from a **Toronto** address
+  (55 University Ave). **OUT-OF-SCOPE: not Hamilton.**
+- **Hamilton Occupational Health Clinic / OHCOW** (38316) — 21 Hunter St E, Hamilton, free. But
+  its published exclusion list explicitly rules out our population's needs: "OHCOW does **not**
+  address … **Disability Claims (such as CPP, STD, LTD, EI, ODSP)** … WSIB case management …
+  Fitness for work or modified work determinations." **OUT-OF-SCOPE** — and the pool already
+  carries the Hamilton & District Injured Workers' Group (02 #59) for that need.
+- **Access Personal Support Ltd.** (10211) — a **private business** selling home support.
+  OUT-OF-SCOPE per the brief.
 
 ---
 

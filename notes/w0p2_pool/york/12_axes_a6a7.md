@@ -167,3 +167,392 @@ Cells marked (01) / (crit) come off disk from earlier files and are NOT re-repor
   10 cm, secondary at 8 cm, sidewalks at 2.5 cm within 24 hours).
 - **This is why the $150 grant exists** — EG is the "buy it yourself, we'll help pay" shape. Stating
   "your town clears the windrow" would be wrong here and right in Vaughan and Richmond Hill.
+
+---
+
+## GEORGINA
+
+### ⭐ Windrow Snow Clearing Program — Town of Georgina (found in a COLLAPSED ACCORDION)
+- **What it is:** the Town clears the plow windrow across the end of the driveway, free, for households
+  where nobody can shovel. Application-based, annual re-registration.
+- **Who runs it:** Town of Georgina, Operations / Service Georgina — municipal (lower-tier).
+- **Catchment, quoted:** *"available to residents of Georgina who require assistance in clearing their
+  snow windrow and who meet the requirements below."*
+- **⭐ Disability hook — QUOTED IN FULL, and the structure is the important part:**
+  *"**Households are eligible if each person over the age of 12 meets one of the following
+  requirements:** 65 years of age or older, **or** Under 65 years of age and have a formal doctor's
+  note or **Functional Abilities Form (FAF)** identifying they are unable to shovel snow. Applicants
+  must reapply every year to receive the service."*
+  ⚠ **This is a WHOLE-HOUSEHOLD test, not an individual one.** A disabled parent living with a
+  healthy 13-year-old is **not eligible**. Every single York windrow program we have now seen with an
+  application gate uses this "no able-bodied person in the household" shape (Georgina and
+  Whitchurch-Stouffville explicitly) — and a caregiver would never guess it. This is the single most
+  important operational fact in this class.
+  ⚠ Note also the under-65 door is **functional** ("unable to shovel snow"), not diagnostic — no
+  ODSP receipt, no DTC. A **Functional Abilities Form** is named as an accepted document.
+- **Ages:** whole household; every member **over 12** must qualify. Under-65 route explicit.
+- **Cost:** none published (no fee named anywhere on the page).
+- **Cap:** **none published** — unlike Newmarket (100 households) or East Gwillimbury (75 grants).
+- **Service level, quoted:** *"After a minimum 7.5-centimetre (three-inch) snowfall event"*, *"Within
+  24 hours after the snow plowing of roads and sidewalks are completed"*, and the exclusions:
+  *"the service does not include clearing the snow from the private walkways to a residence, the
+  driveway or the snow windrow left by the sidewalk plow."* Season: *"Annually in parallel with the
+  winter season, typically Nov. 15 - March 15."*
+- **How to apply:** *"contact Service Georgina to apply at 905-476-4301, ext. 3001 or
+  info@georgina.ca."* ⏰ **Status today (2026-08-19), quoted:** *"The application for the 2025/2026
+  windrow program is closed for the season… We encourage you to check back in the fall to apply for
+  the next program year."* — i.e. the 2026/27 window has NOT opened yet. A caregiver reading this in
+  August must diarise the fall.
+- **URLs:** `https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal` — **LOADED-OK** (HTTP 200, 88,670 bytes). Child: `https://georgina.ca/snow#FAQ` (same page anchor). `https://www.georgina.ca/sites/default/files/2023-12/Winter%20Control%20Guide%202023%20-%20accessible.pdf` — linked, not loaded.
+- ⚠ **METHOD NOTE — this is a collapsed-accordion find.** The program is **not visible** in a normal
+  extraction of the page: a `main`-style extract of the first 9,000 characters returns snowplow naming
+  contests and mailbox-damage policy and never reaches it. It surfaced only by regexing the **whole
+  rendered `textContent`** for `windrow` (12 hits) and reading the accordion bodies. The page's own FAQ
+  confirms it: *"Does the Town clear windrows? Georgina offers a Windrow Snow Clearing Program for
+  eligible residents, clearing the end of residential driveways after plowing. This program requires
+  annual registration."* **Two finders and the orchestrator all missed this.**
+- **Contact:** Service Georgina **905-476-4301 ext. 3001** / 705-437-2210 · info@georgina.ca · 26557 Civic Centre Rd, Keswick ON L4P 3G1 — from the page header block.
+- **Currency evidence:** the page names the **2025/2026** season explicitly and carries a live
+  "closed for the season / check back in the fall" status message.
+- **Confidence:** HIGH.
+- **Shape:** **PROGRAM (application-gated Town service, free).**
+- **New?** NOT carried; in no finder file. Fills `snow_or_yard_assistance` for Georgina.
+
+### Property Tax Deferral — Town of Georgina delivery, and it publishes NO DEADLINE
+- **What it is:** Georgina's delivery of the York Region low-income-disability tax deferral.
+- **Disability hook — QUOTED from the application form itself:** *"I qualify as a 'low-income disabled
+  person' and have attached the following documentation: **Ontario Disability Support Program (ODSP);
+  or Social Assistance Reform act; or Guaranteed Annual Income Supplement (GAIN); or Most recent
+  income tax assessment notice and documentation verifying one of the above**"*, plus the income test:
+  *"For a single person – income tax assessment notice showing income of **$23,000 or less**; or For a
+  family of two or more – income tax assessment notice showing income of **$40,000 or less**."*
+- **⚠ DEADLINE: NOT PUBLISHED.** Neither the Tax Rebate and Incentive Programs page nor the fillable
+  application PDF states any deadline. Compare East Gwillimbury, Whitchurch-Stouffville, Vaughan and
+  Richmond Hill, all of which publish **September 30**. **Do not tell a Georgina family the deadline
+  is Sept 30 on the strength of the other towns** — the Town does not say so. → PHONE.
+- **How to apply:** the **"Application for property tax deferral seniors or low-income disabled
+  persons"** (fillable PDF), mailed to Town of Georgina, 26557 Civic Centre Rd, Keswick ON L4P 3G1 or
+  emailed to **revenue@georgina.ca**.
+- **URLs:**
+  - `https://www.georgina.ca/municipal-government/taxes/tax-rebate-and-incentive-programs` — **LOADED-OK** (HTTP 200, 50,235 bytes)
+  - `https://www.georgina.ca/sites/default/files/2026-07/seniors-and-low-income-disabled-persons-tax-deferral-program_fillable.pdf` — **LOADED-OK** (HTTP 200, 187,205 bytes; text extracted with pypdf)
+- **Contact:** revenue@georgina.ca; Town 905-476-4301 / 705-437-2210; info@georgina.ca.
+- **Currency evidence:** the form's own path is dated **2026-07** (`/sites/default/files/2026-07/`) — a
+  form republished last month. Strong currency.
+- **Confidence:** HIGH on the criteria; HIGH that no deadline is published.
+- **Shape:** **PROGRAM (lower-tier delivery), deadline PHONE.**
+
+### VERIFIED ABSENCE — Georgina has NO assisted waste collection and NO medical waste exemption
+- **METHOD (named):** the Town has no XML sitemap (`/sitemap.xml` → 404, `?page=1` → 404,
+  `/sitemap_index.xml` → 404) but publishes an **HTML sitemap at `/sitemap`** (HTTP 200, 140,150
+  bytes) — enumerated in full and every link grepped for
+  `assist|waste|garbage|recycl|exempt|parking|tax|defer|rebate|snow|windrow|plow|librar|homebound|delivery|accessib|disab`.
+  The entire waste tree is four pages: `waste-collection`, `waste-and-recycling/bag-tags`,
+  `waste-and-recycling/collection-guidelines`, `waste-and-recycling/blue-box-program-changes`. **No
+  assisted-collection or exemption page exists.** Then the collection-guidelines and bag-tags pages
+  were fetched in full and keyword-scanned for `medical / disab / assist / exempt / incontinen /
+  accessib` — **the only "exemption" published is a universal one**: *"**Bag Tag Exemption Week** — Take
+  advantage of Bag Tag Exemption Week from May 19 to May 22. Georgina residents can put out up to five
+  untagged bags, items or containers for collection."* Four days a year, for everyone, unrelated to
+  disability.
+- **Shape:** **ABSENCE (published-offer absence, sitemap-complete).** → PHONE for an unpublished accommodation.
+
+### VERIFIED ABSENCE — Georgina grants NO municipal accessible-parking privilege
+- **METHOD (named):** `https://www.georgina.ca/living-here/parking` fetched in full (HTTP 200, 59,472
+  bytes) and keyword-scanned. The **only** disability content is enforcement, quoted: *"Public parking
+  areas are required to provide designated accessible parking spaces to allow people with disabilities
+  to have close access to their destination and also allow more space to maneuver wheelchair and
+  equipment. **Only vehicles displaying a valid accessible parking permit are allowed to park in these
+  spaces. The fine for this parking infraction is $300.**"* There is **no exemption from the three-hour
+  limit, no exemption from the Nov 15–Apr 15 2 a.m.–7 a.m. overnight ban, and no municipal permit** —
+  the opposite of Richmond Hill and East Gwillimbury.
+- **The binding fact for a caregiver, quoted from the winter page:** *"As per the Town's Traffic and
+  Parking Bylaw, parking is not permitted on most Town streets from **2 a.m. to 7 a.m., Nov. 15 to
+  April 15**."* An APP does not lift it in Georgina.
+- **Shape:** **ABSENCE (privileges), with an enforcement-only accessible-space regime.**
+
+---
+
+## WHITCHURCH-STOUFFVILLE
+
+### ⭐ Windrow Clearing Service — Town of Whitchurch-Stouffville (FREE, and the eligibility is a household test)
+- **What it is:** the Town clears one car-width of the plow windrow at the end of the driveway, at no
+  cost, for qualifying households. Application-based, annual.
+- **Who runs it:** Town of Whitchurch-Stouffville, Engineering & Public Works — municipal (lower-tier).
+- **Catchment:** Town of Whitchurch-Stouffville residential driveways (the Town's own winter-roads tree).
+- **⭐ Disability hook — QUOTED IN FULL:** *"The Town provides a windrow snow clearing service to
+  **seniors and physically challenged residents where there is no able-bodied person living in the
+  household** at no cost. The snow windrow is the snow bank left across your driveway by the
+  snowplow."*
+  ⚠ Two gates in one sentence: **"physically challenged"** (a physical-disability gate, like East
+  Gwillimbury's — not a developmental or mental-health one on its face) **and** the whole-household
+  "no able-bodied person" test, matching Georgina's. **Neither is inferable from the program's name.**
+  ⚠ NO-ELIGIBILITY-PROSE on *how* "physically challenged" is proved — no form, doctor's note or
+  documentation requirement is published. → PHONE.
+- **Ages:** not stated; the "physically challenged" limb is age-open (in-population for 0–65).
+- **Cost:** **"at no cost"** — free.
+- **Cap:** none published.
+- **Service level, quoted:** *"Windrow clearing may take place **up to 12 hours after the road snow
+  clearing ends**"*; *"The center portion (**one car width**) of the windrow will be cleared at the end
+  of the driveway"*; excludes *"the clearing of the remainder of the snow from private approaches to
+  residence or driveways or the windrow left by the sidewalk plow."* Conditions on the household:
+  obstructions on Town property must be removed and *"The house number must be visible and
+  illuminated."*
+- **How to apply:** an annual application. ⏰ **Status today (2026-08-19), quoted twice on the page:**
+  *"The application deadline for the Windrow Program for the 2025–2026 season has now closed. We
+  encourage you to check back in the fall to apply for the next program year."* The application route
+  itself is not published while the window is shut → Customer Service.
+- **URLs:**
+  - `https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/` — **LOADED-OK** (HTTP 200, 101,389 bytes)
+  - parent `https://www.townofws.ca/live/roads-parking-and-traffic/` — **LOADED-OK**
+  - ⚠ `https://www.townofws.ca/living-here/roads-and-sidewalks/snow-removal/` — **404** (a guessed path; the live tree is `/live/roads-parking-and-traffic/winter-roads/…`)
+- **Contact:** customer.service@townofws.ca · **(905) 640-1900** · Town Hall, 111 Sandiford Drive, Stouffville ON L4A 0Z8 — from the page footer block.
+- **Currency evidence:** the page names the **2025–2026 season** and carries a live seasonal status.
+- **Confidence:** HIGH on the offer; MEDIUM on the application mechanics (unpublished out of season).
+- **Shape:** **PROGRAM (application-gated Town service, free).**
+- **New?** NOT carried; in no finder file. Fills `snow_or_yard_assistance` for Whitchurch-Stouffville.
+
+### ⭐ Property Tax Deferral — Whitchurch-Stouffville delivery — the fullest published eligibility in York, and it carries a stream we do not
+- **What it is:** the Town's delivery of the York Region deferral, published with **three streams**.
+- **Catchment, quoted:** *"if you own a principal residence **in York Region**"* (the Town restates the
+  regional catchment, not a municipal one).
+- **⭐ Disability hook — QUOTED (a THREE-part conjunctive test, stricter than any other town's):**
+  *"To be eligible for a **full** deferral of the tax increase, you must be either: A senior over 65
+  years old; **or Disabled, as defined by the Ontario Disability Support Program Act, 1997, receiving
+  benefits under the Ontario Disability Support Program, (ODSP) or the Guaranteed Annual Income System
+  for the disabled (GAINS) and be eligible to claim a disability amount as defined in the Income Tax
+  Act**."*
+  ⚠ Note this town requires **ODSP/GAINS receipt AND DTC eligibility** — our carried row states only
+  the DTC test, and East Gwillimbury/Georgina state only the receipt test. Three different published
+  formulations of the same regional by-law. See the corrections file.
+- **⭐ THE UNCARRIED STREAM — a partial deferral for ages 55–64, quoted:** *"To be eligible for a
+  **partial** deferral, you must: **Be 55 to 64 years old and receiving a property tax increase of
+  more than $100 in a reassessment year**; Have an annual gross household income of $23,000 or less if
+  single, or $40,000 or less in the case of a family of two or more persons; Be the owner of the
+  property on January 1 of the taxation year."* Our row has **no 55–64 stream at all**, and this is
+  squarely in the under-65 population V1 serves.
+- **Repayment, quoted:** *"All deferred taxes must be repaid in full upon the sale or transfer of title
+  to the property. Repayment is not required if the transfer of the property is being made to a spouse."*
+- **DEADLINE, quoted:** *"We must receive your application **no later than September 30** of the
+  taxation year for which you are requesting a property tax deferral."*
+- **How to apply, quoted:** *"complete and submit the **Property Tax Deferral Application Form for
+  Seniors and Low-Income Persons with Disabilities** to us at **revenue@townofws.ca**."*
+- **Also on the page — a route we should NOT confuse with this one:** *"Senior Homeowners' Property Tax
+  Grant — The Province of Ontario has a grant program to help eligible low income seniors"* (provincial,
+  seniors-only, out of V1 population).
+- **URLs:** `https://www.townofws.ca/live/property-taxes/tax-appeals-rebates-and-grants/` — **LOADED-OK** (HTTP 200, 108,377 bytes). Parent `https://www.townofws.ca/live/property-taxes/` — **LOADED-OK**.
+- **Contact, quoted:** *"please contact us by phone at **905-640-1900 ext 2462 or 2240**, or by email at **tax@townofws.ca**"*; applications to **revenue@townofws.ca**.
+- **Currency evidence:** the parent property-taxes page publishes a live instalment due date of
+  **September 18, 2026**; the Town's next Council meeting is listed as Nov 18, 2026 — the site is current.
+- **Confidence:** HIGH.
+- **Shape:** **PROGRAM (lower-tier delivery).**
+
+### VERIFIED ABSENCE — Whitchurch-Stouffville has NO assisted waste collection and NO medical waste exemption
+- **METHOD (named):** the Town has no XML sitemap (`/sitemap.xml` → **301 to `/sitemap/`**, which is
+  JS-rendered and yields zero links to a fetcher). Worked around by **harvesting the mega-nav link set
+  from a rendered page** (167 `href`s) and then walking the waste tree's own child list from the
+  section index — **11 waste pages enumerated**, none of them an assistance or exemption page. The
+  bag-limit page was then read in full (HTTP 200, 105,921 bytes): *"we will pick up a maximum of
+  **three** garbage bags or containers… If you have more than three bags or containers, you need to
+  buy a garbage sticker. There is a limit of **six (6)** bags per collection"*; *"Garbage bag tags cost
+  **$3.00** (tax included) per bag."* **No medical, incontinence, disability or hardship exemption.**
+- **Consequence for a caregiver:** a Stouffville family with medical waste is **capped at six bags** —
+  a hard ceiling no amount of money lifts — and pays $3.00 each above three.
+- **Shape:** **ABSENCE (published-offer absence).** → PHONE.
+
+### VERIFIED ABSENCE — Whitchurch-Stouffville grants NO municipal accessible-parking privilege
+- **METHOD (named):** `https://www.townofws.ca/live/roads-parking-and-traffic/parking/parking-permits/`
+  fetched in full (HTTP 200, 111,044 bytes). The Town's complete permit offer is general, quoted:
+  *"As a Stouffville resident, you can get a on-street parking permit **12 times per year** if you need
+  to park on a street for longer than three hours or for overnight guests"*, plus paid lot permits.
+  **No accessible-parking permit holder exemption of any kind is published**, and the winter carve-out
+  is absolute: *"You cannot park on the street during winter road maintenance activities, such as snow
+  clearing or road salting. If you order an on-street parking permit during winter road maintenance
+  activities, the permit will be void."*
+- **Shape:** **ABSENCE (privileges).**
+
+---
+
+## CLASS 2 — LIBRARY HOME DELIVERY + CELA (three library systems established)
+
+### Home Library Service + CELA registration — East Gwillimbury Public Library
+- **What it is:** monthly delivery of library materials to the home, plus CELA registration for
+  accessible-format books.
+- **Who runs it:** East Gwillimbury Public Library — municipal library board.
+- **Catchment, quoted:** *"available to anyone who lives in East Gwillimbury and has registered for a
+  Library Card."*
+- **Disability hook — QUOTED (two different gates on two pages, and they are NOT the same):**
+  - Home Library Service page (**deliberately broad, no disability gate**): *"Do you struggle to get to
+    the library due to **any sort of limitation**? … a convenient solution for busy families, shift
+    workers, or anyone who may have difficulty making a trip to the Library."*
+  - Accessibility page, CELA (**an explicit print-disability gate**): *"Print alternatives through
+    **Centre for Equitable Library Access (CELA)**, which includes books, magazines, newspapers and
+    described videos in formats for people with print disabilities. **Anyone who has a visual,
+    physical, or learning disability that affects their ability to read print can sign up for this
+    service.** CELA collections use a 'Daisy Reader' device."*
+- **Ages:** none published — age-open.
+- **Cost:** free with a library card; *"Items will be brought to your home or residence and given a
+  **slightly longer loaning period**."*
+- **How to apply, quoted:** *"To register, **call our Holland Landing Branch at 905 836-6492**, or
+  complete the online registration form."* CELA has its own "Sign up for CELA" link.
+- **URLs:** `https://www.egpl.ca/services/home-library-service` — **LOADED-OK** (HTTP 200, 125,676 bytes) · `https://www.egpl.ca/services/accessibility` — **LOADED-OK** (HTTP 200, 127,958 bytes) · `https://www.egpl.ca/services/home-library-service/home-library-service-application` — enumerated from the sitemap, not loaded · `https://www.egpl.ca/services/outreach-services` — enumerated, not loaded.
+- **Contact:** Holland Landing Branch **905-836-6492**; two branches (Holland Landing, Mount Albert), both single-floor and wheelchair accessible per the accessibility page.
+- **Currency evidence:** live registration form; the Town's snow-grant page independently names *"both library branches"* as a current form-pickup point.
+- **Confidence:** HIGH. **Shape: PROGRAM.** **New?** Not carried.
+
+### Visiting Library Service (VLS) + CELA — Georgina Public Library
+- **What it is:** volunteer-driven delivery of library materials to Georgina residents who cannot get
+  to a branch, every 2–4 weeks.
+- **Who runs it:** Georgina Public Library (municipal board) with volunteer drivers; the volunteer
+  Vulnerable Sector Check fee is reimbursed by **Friends of the Library**.
+- **Catchment, quoted:** *"Library materials are made available to **Georgina residents** who are
+  unable to access our locations."*
+- **⭐ Disability hook — QUOTED:** *"Georgina Public Library offers a visiting library service (VLS) to
+  members of our local community who are **unable to visit the library in person for an extended
+  period due to disability, illness, or surgery**."* Explicit, age-open, and NOT seniors-gated.
+- **Cost:** free. *"There are **no fines charged** for books, audio books, or music CDs"*, and
+  *"Volunteers and VLS patrons will **not be held responsible for lost materials**."*
+- **⚠ Named limits, quoted (these are the eligibility-prose-not-the-title facts):** *"VLS volunteers
+  are **not authorized to transport VLS patrons** to our branches"*; *"Because magazines can be
+  difficult to keep track of, we are **unable to lend magazines to VLS patrons living in nursing
+  homes**"*; *"**Items with a one-week borrowing period cannot be borrowed**"*; items may not be
+  renewed if on hold. Staff-selected materials stretch the cycle to 3–4 weeks.
+- **How to apply, quoted:** *"please **call any of our branches** or **email us**."*
+- **CELA, quoted with its own step-by-step:** *"**CELA - Centre for Equitable Library Access** (for
+  visual, physical, or comprehension disabilities). Ask for details at your library, or sign yourself
+  up on the CELA website: Type in the name of your community: **Keswick, Sutton or Pefferlaw**. Click
+  on the name of your community (will be shown as **Georgina Public Libraries**). Type in your
+  14-digit library card number."* ⚠ The community name to type is a branch town, not "Georgina" — a
+  concrete self-serve step a family would otherwise fail at.
+- **Also published:** magnifying sheets, carry baskets, large print, talking books on CD, accessible
+  computer workstations and **walkers** at the Keswick, Discovery and **Peter Gzowski (Sutton)** branches.
+- **URLs:** `https://www.georginalibrary.ca/services/library-services/visiting-library-service/` — **LOADED-OK** (HTTP 200, 68,948 bytes) · `https://www.georginalibrary.ca/services/library-services/accessibility/` — **LOADED-OK** (HTTP 200, 66,153 bytes) · `…/accessibility/accessible-computers/` — enumerated from sitemap, not loaded.
+- **Contact:** Georgina Public Library, 90 Wexford Drive, Keswick ON L4P 3P7 · **905-476-5762** · eServices@georgina.ca.
+- **Currency evidence:** live volunteer-recruitment terms (VSC through York Regional Police, AODA training, one-year commitment) — an operating, staffed service, not a legacy page.
+- **Confidence:** HIGH. **Shape: PROGRAM.** **New?** Not carried.
+
+### CELA and assistive technology — Whitchurch-Stouffville Public Library — ⚠ but NO home delivery
+- **What it is:** the Library's accessible-materials and adaptive-technology offer.
+- **Disability hook — QUOTED:** *"Through a variety of innovative technology, the Library's collection
+  of books and resources are accessible for Library members who are **visually impaired, or struggle
+  with reading or language**."*
+- **What is published:** *"**CELA audiobooks (from the Centre for Equitable Library Access)**, Large
+  Print books, **Braille books**, eBooks, eMagazines, eAudiobooks"*; **ZoomText** (*"enlarges everything
+  on the computer screen up to 36 times"*), **JAWS**, **Kurzweil 1000 and 3000** (*"scan the text …
+  and the software will convert it into speech and read it aloud"*), UserWay on the website.
+  Service animals: *"Guide dogs and other service animals are welcome at Stouffville Library except
+  where excluded by law."*
+- **Alternate formats on request, quoted:** *"Stouffville Library is committed to providing accessible
+  formats and communication supports for **all Library-created documents upon request** … Email:
+  explore@wsplibrary.ca Phone: 905-642-7323 … within a reasonable timeframe."*
+- **⚠ VERIFIED ABSENCE — WSPL publishes NO home/homebound/visiting delivery service.**
+  **METHOD (named):** the Library's Yoast sitemap index was fetched (HTTP 200, 4,678 bytes), **all 29
+  child sitemaps walked, and all 97 page URLs enumerated** and grepped for
+  `home|deliver|bound|outreach|visit|senior|shut|door|mobile|book`. The only hits are unrelated
+  (`/lendery/home-garden-equipment/`, `/childrens-homework-help/`, `/audiobooks/`, dev leftovers
+  `/home-page-test-1/` and `/homepage_old/`). **There is no home-delivery page on the site.**
+  This is a real gap for a Stouffville family and the opposite of EG's and Georgina's answer.
+- **URLs:** `https://wsplibrary.ca/accessibility/` — **LOADED-OK** (HTTP 200, 303,995 bytes) · `https://wsplibrary.ca/sitemap.xml` + 29 children — **LOADED-OK**.
+- **Contact:** explore@wsplibrary.ca · **905-642-7323**.
+- **Confidence:** HIGH on both the offer and the delivery absence. **Shape: PROGRAM (CELA/AT) + ABSENCE (home delivery).**
+
+---
+
+## THE REMAINING CELLS I FILLED OUTSIDE MY THREE MUNICIPALITIES
+
+### Property Tax Deferral — Town of Newmarket delivery (the cell was open)
+- **Disability hook — QUOTED:** *"To be eligible a tax deferral, the property owner must be a senior
+  citizen who is at least 65 years of age **or a low-income disabled person** (as determined below)."*
+  [sic — the Town's own dropped "for"]
+- **DEADLINE, quoted:** *"Seniors and disabled persons must apply annually for the tax deferral by
+  **September 30** of each taxation year for which a deferral is requested."*
+- **Ceiling, quoted:** *"The cumulative amount of the deferred and outstanding taxes cannot exceed
+  **75% of the assessed value** of the property"*; repayable on disposition/transfer except to a spouse.
+- **How to apply, quoted:** *"Complete the **Application for Property Tax Deferral**, email it to
+  **taxes@newmarket.ca** or **fax it to 905-953-5150**."*
+- **Also on the page — the s.357/358 hardship route, quoted:** *"**Persons experiencing sickness and or
+  extreme poverty** (should be e-filed with the Assessment Review Board (ARB) and a copy submitted to
+  the Town… **Medical and/or financial information must be disclosed** to the Town and to the ARB)."*
+  Deadline: *"An application under S.357 must be submitted no later then the last day of February of
+  the year following."* ⚠ This is a **separate, sickness-triggered tax-cancellation route with an ARB
+  hearing** that no York town but Newmarket spells out — and it is a genuinely different remedy from
+  the deferral.
+- **URLs:** `https://www.newmarket.ca/resident-services/property-taxes/property-tax-rebates` — **LOADED-OK** (HTTP 200, 151,593 bytes; found by enumerating `newmarket.ca/sitemap.xml`, HTTP 200, 237,756 bytes). ⚠ Content sits in **collapsed "Open all" accordions** — a `main`-scoped extractor misses it.
+- **Contact:** **905-953-5300 ext. 2140** / 905-895-5193 · taxes@newmarket.ca · fax 905-953-5150.
+- **Confidence:** HIGH. **Shape: PROGRAM.**
+
+### VERIFIED ABSENCE — Richmond Hill has NO assisted waste collection and NO medical waste exemption
+- **METHOD (named):** `richmondhill.ca/sitemap.xml` fetched (HTTP 200, 105,044 bytes) and enumerated —
+  the whole waste tree is 12 pages, **none an assisted-collection or exemption page**. Then
+  `Garbage-and-Recycling-at-Your-Home.aspx` (HTTP 200, 162,186 bytes) and `Garbage-Tags-and-Bins.aspx`
+  (HTTP 200, 138,724 bytes) were read in full and scanned for
+  `unable / assisted collection / special needs / mobility / physical / medical / disab / exempt` —
+  **zero relevant hits** (the single `unable` is about separating a two-piece toilet).
+- **The only extra-capacity relief is universal and calendar-based, quoted:** *"**2026 Spring Double-Up
+  Days** — Blue zone: March 17-20; Yellow zone: March 24-27. **2026 Fall Double-Up Days** — Blue zone:
+  September 15-18; Yellow zone: September 22-25"* — extra items *"without purchasing garbage tags"*,
+  for everyone, four windows a year. Same shape as Georgina's Bag Tag Exemption Week.
+- **Shape: ABSENCE.** → PHONE (905-771-8800 / access@richmondhill.ca).
+
+### RESOLVED — the pool's open Richmond Hill snow contradiction (Y077 vs Y064)
+The pool kept two unreconciled readings: finder 01 said Richmond Hill's windrow clearing is universal
+with no application, while finder 02's index carried a "Richmond Hill snow-removal-assistance" record,
+and the pool warned *"the two are probably different services … but that has not been checked."*
+**They are the same service.** `211central.ca/record/92218676/` — **LOADED-OK** — reads:
+*"Windrow clearing service for residents"*, removal *"13 hours after snowfall ends"*, **Eligibility:
+"Residents of Richmond Hill"**, **Fees: None**, and the application field is an **opt-OUT**:
+*"Submit an online opt-out request form at the City of Richmond Hill website if you wish to decline
+service before November 15 each winter season."* Website field: the same
+`richmondhill.ca/en/living-here/windrow-clearing-program.aspx` finder 01 loaded. Last Updated
+**November 11, 2025**. Contact 905-771-8800, 225 East Beaver Creek Rd.
+**Do not build two rows.** Richmond Hill is the UNIVERSAL/opt-out shape, exactly like Vaughan.
+
+---
+
+# AXIS A7 — CICE AT SENECA: SETTLED AS A VERIFIED ABSENCE
+
+**Question:** does Seneca Polytechnic's King Campus (King Township, York Region) host a CICE-type
+inclusive post-secondary program for students with developmental disabilities?
+
+**ANSWER: NO — and no CICE program is delivered anywhere in York Region.**
+
+**METHOD (named, three legs, no leg is a fetch-only null):**
+1. **Seneca's own full AEM sitemap enumerated** — `senecapolytechnic.ca/robots.txt` names three
+   sitemaps; `https://www.senecapolytechnic.ca/aem.sitemap.xml` was fetched (**HTTP 200, 512,212
+   bytes, 3,645 URLs**) and every `<loc>` grepped for `cice|community-integration|integration|disab|
+   accessib|inclusive`. **ZERO hits for `cice` or `community-integration`.** The only matches are
+   policy pages (`accessible-learning-services-policy`, `inclusion-policy`), an EDI fund, and one
+   unrelated Azure-AI news release.
+2. **The King Campus program list read directly** —
+   `https://www.senecapolytechnic.ca/programs/bycampus/king.html` — **LOADED-OK** (HTTP 200, 33,987
+   bytes; this page IS server-rendered, unlike `/programs.html`, which is JS-only and returns 604 KB
+   of chrome with no program names — a trap). Its complete list of **28 programs** at King is:
+   Advanced Investigations & Enforcement · Behavioural Sciences · Child & Youth Care · Early Childhood
+   Education · Environmental Landscape Management · Fitness & Health Promotion · Hon. B. Behavioural
+   Psychology · Hon. B. Child Development · Hon. B. Crime & Intelligence Analysis · Hon. B. Health
+   Administration · Hon. B. Mental Health and Addiction · Hon. B.Sc. Nursing (×3 streams) ·
+   Hon. B. Therapeutic Recreation · Infant & Early Child Mental Health · Mental Health Intervention ·
+   OTA/PTA · Personal Support Worker · Police Foundations · Practical Nursing · Pre-Health Sciences ·
+   Social Service Worker (×3) · Veterinary Assistant · Veterinary Technician · Workplace Safety &
+   Prevention. **No CICE, and no inclusive-education program for students with developmental
+   disabilities.** The page confirms the campus is in York: *"Located on 282 hectares of woods, lake
+   and fields **in York Region**, King Campus is about 40 minutes north of Toronto."*
+3. **No other college campus in York Region delivers it.** Seneca is the only college with campuses in
+   York (King Campus in King Township; the Markham site is the **"Markham – Seneca International
+   Academy"**, an international-student campus, and it too appears on Seneca's campus list with no
+   CICE). A WebSearch enumeration of Ontario CICE deliverers (query with "Ontario" appended) returns
+   **Humber · Durham · Georgian (Barrie/Owen Sound) · Centennial · George Brown · Mohawk · St. Lawrence
+   · Sault · Confederation · St. Clair** — **every one of them outside York Region**. The nearest to a
+   York family are Humber (Toronto/Etobicoke), Centennial and George Brown (Toronto), Durham (Oshawa)
+   and Georgian (Barrie).
+- ⚠ **Blocked and noted:** `humber.ca/explore-programs/…/cice` returns **403 (CloudFront)** to both
+  WebFetch and `r.jina.ai` — an r.jina.ai 200 carrying only the CloudFront 403 body, which per the
+  standing rule is a BLOCKED fetch, not a thin page. Humber's CICE eligibility prose was therefore
+  **not** transcribed and I do not assert it. If the row build wants it, try
+  `healthsciences.humber.ca/programs/cice-ontario-college-certificate.html` or a browser lane.
+- **Confidence:** HIGH on the Seneca absence (the college's own sitemap + the campus's own program
+  list). MEDIUM-HIGH on "no CICE anywhere in York Region" — established from the college-list side
+  rather than by walking every Ontario college's campus roster.
+- **Shape: ABSENCE — and it is a real answer.** A York family whose young adult wants inclusive
+  post-secondary must travel out of region. That is worth carrying as routing knowledge (Seneca sits
+  *in* King Township and a family will reasonably assume it is the local door — it is not).

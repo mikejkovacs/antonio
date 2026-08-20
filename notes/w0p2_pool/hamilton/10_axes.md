@@ -55,8 +55,48 @@ condition-specific target-population node. **19 records** carry one. Disposition
 Hamilton chapter, office, staff or named Hamilton programme is **NOT a local row** — it is
 already covered at the provincial tier. Each block below says which of the two it is.
 
-*(Candidate blocks and the Epilepsy SCO hardening verdict are filed below once the
-condition-association sub-agent returns; see `10_axes_extract.md` for the structured records.)*
+**What the export shape itself tells you before any web work.** Of the 19 condition-specific
+records, **12 are a provincial or national body's support group or information line with an
+`AREAS_SERVED_AREA` of "Hamilton" or "Hamilton | Ontario" and a 1-800 number** — Tourette Canada
+("**Virtual** Support Groups"), Lupus Ontario ("**Online** Support Groups"), MS Canada, Parkinson
+Canada, Brain Tumour Foundation, ALS Canada, Cystic Fibrosis Canada, NEDIC, IDA Ontario, War Amps
+×… These are the provincial tier wearing a local area tag, and the scoping rule disposes of them
+unless a chapter is found. **Only three records break that pattern**, and they break it in ways
+worth chasing:
+
+1. **A Hamilton-exchange phone number published against a provincial charity.** Hemophilia
+   Ontario carries **905-522-2545**; the Scleroderma Society of Ontario carries **905-544-0343**.
+   A national body does not publish a local exchange unless something local answers it. This is
+   the cheapest available tell for a real chapter and it is the highest-yield lead on this axis.
+2. **A chapter-shaped link handle.** Cystic Fibrosis Canada's record points at
+   `https://linktr.ee/**cfcanada_hamilton**`.
+3. **A programme that is rehabilitation, not peer support.** Arthritis Society Canada's **AREP**
+   (Arthritis Rehabilitation and Education Program) is OT and PT, catchment "Burlington |
+   Hamilton | Niagara", and — the load-bearing clause — "**Services are funded by OHIP**". An
+   OHIP-funded rehab programme with a documented Hamilton catchment is a benefit, not a listing.
+
+**Two records I can call in-scope from the export alone, because the delivering body IS a
+Hamilton institution:**
+
+- **MacMS-FITT Exercise Program for Adults with MS** (McMaster Physical Activity Centre of
+  Excellence, node 10866). "Open to all adults with Multiple Sclerosis who can be cleared by a
+  physician for physical activity." AREA Hamilton · 905-525-9140 · fee-for-service (initial
+  assessment plus monthly membership) · LAST_UPDATED 2025-10-07. **The pool already carries
+  MacWheelers from the same centre (02 #49) and missed this one — the JOB 2 silent-truncation
+  shape occurring inside a single agency, on the JOB 1 axis.**
+- **Spinal Cord Injury Ontario — Hamilton programmes** (node 38441). Eligibility quoted: "Adults
+  **16 years and older, who have a physical disability that affects their mobility — and their
+  families**." AREA Hamilton · LAST_UPDATED **2026-05-19** (the freshest condition record in the
+  export) · free. The "and their families" clause makes it a caregiver-facing service, not only a
+  care-receiver one. Whether SCIO staffs a Hamilton regional office is the sub-agent's question.
+
+*(The condition-by-condition verdict table with methods is in `10_axes_hunt.md` §1; the
+axis-extension table — 16 further target-population nodes the assigned list did not name — is in
+§1b, and it produced the best find of the extension: **Lynwood Charlton's Forest Avenue
+Program**, free out-of-home respite for youth 10–18 **with a dual diagnosis**, invisible to every
+prior pass because the programme is named after a street. The Epilepsy SCO hardening verdict and
+the per-condition HAMILTON-LOCAL evidence blocks are appended once the declared sub-agent
+returns.)*
 
 ---
 
@@ -68,9 +108,10 @@ Book export (`AGENCIES_LOCATIONS_AGENCY` groups every service line for one agenc
 every line whose **eligibility prose** names disability, mobility, cognitive impairment, mental
 health, ODSP, or a support person, **regardless of the service's title**.
 
-**Result: the shape is real and it is not confined to meals.** 15 agencies walked, **164 service
-lines retrieved**, **66 with a disability hook in the eligibility prose**, of which the pool
-already carries 14. The two meal programmes the critic found are two of *dozens*.
+**Result: the shape is real and it is not confined to meals.** 15 agencies walked, **156 service
+lines retrieved from the export plus 8 more that exist only on the agencies' own sites = 164**,
+**68 with a disability hook in the eligibility prose**, of which **26 are NEW to the pool**. The
+two meal programmes the critic found are two of *dozens*.
 
 **It also has a second, worse half the critic did not name:** at three of the four
 former-municipality bodies the **agency's own site carries service lines the Red Book export does
@@ -267,3 +308,41 @@ Community Guide** — none of which are in the export. Findings from walking the
   Program** ("Applicants must be: **a person with a self-disclosed disability**; legally entitled
   to work in Ontario; **not eligible for EI** benefits…") which the pool already carries (06 #15).
   The other hooked lines gate on newcomer/gender status, not disability.
+
+## 2.4 Generalising S2 properly — the silent set, measured index-wide
+
+The per-agency walk proves S2 for 15 agencies. Before Peel/York/Simcoe inherit the finding it
+needs to be a number, so I measured the shape against the whole index:
+
+> **153 of 1,563 records carry a disability hook in their ELIGIBILITY prose. 56 of those 153 —
+> 37% — have NO disability keyword in their name, their AIRS classification, OR their
+> target-population tag.**
+
+**A keyword-driven sweep of a community index is structurally blind to more than a third of the
+disability-relevant records in it, however good the keywords are.** That is the portable version
+of S2. I read all 56; most are rows the pool already holds, **nine are new** (extract #18–#26),
+three are disposed out-of-scope (#27). Three of the nine matter beyond Hamilton:
+
+- **Stoney Creek Seniors Outreach Services — this CLOSES critic S7's stated residual.** S7
+  recorded Dundas, Ancaster, Glanbrook and Flamborough as each having a community-services body
+  in the pool, with **Stoney Creek** carrying only HBIA, a soccer club and Trans-Cab. Stoney Creek
+  has one too: "Seniors and people with disabilities who live in **Stoney Creek and Winona**."
+  Every pass missed it because the title says "Seniors". **Hamilton's former-municipality axis is
+  five bodies, not four.**
+- **HART Hub Hamilton — and behind it a whole missing agency.** Its host, **Hamilton Urban Core
+  Community Health Centre**, returns **0 hits across the entire pool and 0 in
+  `data/local_resources.csv`**, while the sweep found Compass and CSCHN. A Hamilton CHC was
+  simply never reached.
+- **Farley Foundation — a hole in the PROVINCIAL register, surfaced by a local sweep.** An
+  Ontario-wide veterinary-cost subsidy whose eligibility names "recipients of the **Ontario
+  Disability Support Payment (ODSP) or Canada Pension Plan Disability Payment (CPP Disability)**",
+  applied for **by your veterinarian, not by you** — and it returns **0 hits in
+  `notes/provincial_funder_register.md`**, which the standing facts describe as already built.
+
+**The recurring sub-shape, and the one line to carry forward:** *a seniors-framed title with an
+in-population disability clause in the body.* It caught this sweep at least four times — Stoney
+Creek **Seniors** Outreach · Wheels for **Seniors** · Heritage Green **Seniors** Apartments · and
+every single meal programme. The brief's carve-out ("a seniors-framed service that explicitly
+names people with disabilities in its eligibility **is IN scope**") is not an edge case in
+Hamilton. **It is where a large share of the yield lives**, and a title-level seniors filter would
+have thrown all of it away.

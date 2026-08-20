@@ -127,21 +127,32 @@ STATUS: IN PROGRESS (started 2026-08-19). Written early and re-saved as I go.
 - **URLs:**
   - `https://www.centralhealthline.ca/displayService.aspx?id=220845` — LOADED-OK (200)
   - `https://www.adaptofontario.com/` — LOADED-OK (200, 279 KB) — About / Our Services / Contact / Donate
+  - `https://211central.ca/record/69803472/` — LOADED-OK (200) — **the SIBLING index carries it too**
+    (title "ADAPT of Ontario — Accessible Transportation Services"), independently, with the same
+    eligibility and fee text and the contact named as **Kim Jalbert, President**. Cross-index
+    corroboration, per the S2 rule.
 - **Contact:** **kimjalbert@adaptofontario.com** · **83 Mosaics Ave, Aurora, ON L4G 7L5** (postal
-  **L4G** ✅ York, not `M`) · intersection Yonge St & Henderson Dr. ⚠ **No phone number is published on
-  either the registry record or the org's own home page** — see residual.
+  **L4G** ✅ York, not `M`) · intersection Yonge St & Henderson Dr · **Kim Jalbert, President**
+  (211central). ⚠ **There is no phone number — and that is a PUBLISHED FACT, not a gap in my research:**
+  the 211central record's Office field reads verbatim ***"No public phone number"***. Email and the
+  website contact form are the only routes. A row must say that explicitly or a caregiver will hunt
+  for a number that does not exist.
 - **Currency evidence:** the Ontario Health atHome registry record states *"This information was last
   completely updated on **July 7, 2026**"* — six weeks old, and the freshest currency signal in this
   axis. (The org's own site is undated and looks long-unrevised — the registry is doing the work here.)
-- **Confidence:** **MEDIUM-HIGH.** Entity ✓ (registry + own site + charity registrations) · URLs ✓ ·
-  catchment ✓ · in-population ✓ quoted · contact ⚠ **email + address only, no phone** · currency ✓
-  (2026-07-07 registry update). Held below HIGH only on the missing phone and the hours conflict.
+- **Confidence:** **HIGH.** Entity ✓ (TWO independent registries — centralhealthline and 211central —
+  plus its own site and three charity/lottery registrations) · URLs ✓ (3 loaded, all 200) · catchment ✓
+  quoted · in-population ✓ quoted from an explicit Eligibility field · contact ✓ (email + address; the
+  absence of a phone is itself published) · currency ✓ (2026-07-07). *Upgraded from MEDIUM-HIGH once
+  211central corroborated it and resolved the phone as a stated fact rather than a gap.* The only
+  remaining soft spot is the hours conflict below.
 - **Modality + provenance:** `centralhealthline.ca` **taxonomy** walk — `listCategories.aspx?id=10012&region=YorkRegion`
   → category **10109 "Transportation - Accessible"** → the six in-York records. **Not found by any
   keyword search**; it is the first entry in the taxonomy listing.
 - **New?** **YES — appears in NO finder file and in no inventory list.** This is a fresh entity, not a
   gap-fill on a known one.
-- **⚠ Residuals (phone ledger):** (1) no published phone; (2) van hours **Tue–Fri 7am–5pm** (registry)
+- **⚠ Residuals (phone ledger):** (1) *resolved — the absence of a phone is published, see Contact*;
+  (2) van hours **Tue–Fri 7am–5pm** (registry)
   vs **24/7** (own site) — the registry is far fresher, so treat 24/7 as stale marketing until confirmed;
   (3) the CRA charity number is in the pre-2000 format and its current CRA registration status is
   unverified (the CRA charity listing is a JS app I did not drive).
@@ -216,4 +227,121 @@ STATUS: IN PROGRESS (started 2026-08-19). Written early and re-saved as I go.
   finder 07's Meals on Wheels) but **no CHATS transportation row is carried**, and the inventory has
   no CHATS entry at all.
 - **⚠ Residual:** the zone-by-zone fare table (image-only PDF) — read it as an image or phone.
+
+### A3-4 Wheelchair Accessible Transit — Concord (Vaughan) — private operator, but the only 24/7 accessible option in York
+- **What it is:** a commercial door-to-door wheelchair-accessible transportation and accessible-school-bus
+  operator based in Vaughan.
+- **Who runs it:** Wheelchair Accessible Transit — **private business** (not a charity; no registration published).
+- **Catchment:** *"Southern to Central Ontario"*; *"transportation across Toronto and Ontario"*.
+- **Disability hook — QUOTED:** Eligibility / Target Population: ***"Seniors * Children and adults with
+  physical disabilities"***; Service Description: *"door-to-door wheelchair accessible transportation for
+  individuals with physical disabilities… **wheelchair accessible school buses for students**"*.
+- **Ages:** **children AND adults**, explicitly. In-population on the source's own words.
+- **Cost:** *"Varies depending on location for pick up and destination - call for details"* — NOT PUBLISHED.
+- **How to apply:** call; *"Same day services and prebooking services available 7 days a week"*.
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=131930` — LOADED-OK (200).
+  ⚠ Note the registry's Email field is `info@wheelchairtransit.ca` while its Website field is
+  `wheelchairtransit.com` — **two different TLDs**; neither probed (private business, low priority).
+- **Contact:** 416-884-9898 · 1-877-222-2212 · fax 416-661-0303 · info@wheelchairtransit.ca ·
+  **7250 Keele St, Unit 402, Concord, ON L4K 1Z8** (**L4K** ✅ York/Vaughan — the 416 phone number is a
+  near-miss on the postal rule; the ADDRESS is what settles it and it is York).
+- **Currency evidence:** registry *"last completely updated on May 25, 2026"*.
+- **Confidence:** medium — six tests pass EXCEPT cost, which is unpublished.
+- **DISPOSITION: probably OUT — private business.** Recorded anyway, with the quote, because it is
+  **7-days-a-week, 24-hour, wheelchair-accessible and York-based**, which is exactly the shape of service
+  a York wheelchair user is left needing once CHATS excludes them (A3-3) and Routes' single van is booked.
+  A verifier should decide; if it is excluded, this block is the record of why, so it is not re-swept.
+
+### A3-5 GTA Accessible Transportation — Vaughan (Concord) — private operator
+- **Disability hook — QUOTED:** Eligibility / Target Population: *"Everyone with special needs and
+  mobility challenges"*; *"Door to Door service and Hand to Hand service available * provides
+  transportation services for those with special needs * vehicles include ramps and lifts"*.
+  ⚠ **"Special needs" is the source's own phrase, not a documented disability test** — this is weaker
+  eligibility prose than A3-2/A3-3/A3-4 carry.
+- **Catchment:** *"York Region, Toronto and surrounding areas"*. **Ages:** not stated.
+- **Cost:** *"Call for details"* — NOT PUBLISHED.
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=50702` — LOADED-OK (200).
+  `www.gtaaccessible.com` — listed, not probed.
+- **Contact:** 416-834-5559 · 1-800-936-3040 · info@gtaaccessible.com · **8111 Jane St, Unit 8, Vaughan,
+  ON L4K 4K7** (**L4K** ✅ York). Hours Mon–Fri 7am–10pm, Sat–Sun 8am–9pm.
+- **Currency evidence:** registry updated **August 30, 2025** — the stalest record in this axis (~12 months).
+- **Confidence:** low-medium. **DISPOSITION: OUT — private business**, and the weakest eligibility prose
+  of the six. Recorded so it is not re-swept.
+
+### A3-6 York Simcoe Transfer Service — Holland Landing — private patient transfer (OUT, but it carries an A5 lead)
+- **What it is:** *"Fully insured patient transfer service * offer ambulatory, wheelchair accessible and
+  stretcher transport."* Private business; *"Fees: Set fees * Fees can be covered by certain insurance
+  policies"*. **NO Eligibility / Target Population field is published at all → NO-ELIGIBILITY-PROSE.**
+- **Catchment:** *"GTA, Newmarket, Aurora, Bradford, New Tecumseth, Barrie"*.
+- **Contact:** 289-338-4188 · 1-888-820-9787 · after-hours 289-231-3362 · info@yorksimcoetransferservice.com ·
+  **63 Olive St, Holland Landing, ON L9N 1L5** (**L9N** ✅ York / East Gwillimbury).
+- **URL:** `https://www.centralhealthline.ca/displayService.aspx?id=222502` — LOADED-OK (200), updated
+  **September 26, 2025**.
+- **DISPOSITION: OUT — private business, and no eligibility prose.**
+- **⭐ BUT ITS "About Us" TEXT IS EVIDENCE FOR AXIS A5** — it names its hospice clients, which is dated
+  third-party corroboration that four hospices are operating: *"Proud to be the primary choice of
+  transportation for **Margaret Bahen, Matthews House, Hill House and Vaughan Hospice**."*
+  **Margaret Bahen and Hospice Vaughan are NOT in the critic's A5 list of four.** Relayed to sub-agent B
+  mid-flight. (Matthews House is Alliston = Simcoe, not York.)
+
+## A3 — OUT-OF-SCOPE, WITH THE QUOTE THAT EXCLUDES THEM (so the next sweep does not re-litigate)
+
+- **Carefirst Seniors and Community Services Association — Transportation** *(the critic named this as an
+  A3 target; it is settled as OUT)*. Eligibility / Target Population: ***"Older adults"*** — full stop.
+  Service Description: *"Non-emergency transportation service **for older adults** for medical or therapy
+  appointments."* Area Served *"Toronto, York Region and Peel Region"*, so the catchment does reach York,
+  but the population gate does not reach us. ⚠ **Also fails the postal rule for a York-based body:**
+  300 Silver Star Blvd, Toronto **M1V 0G2** — an `M` postal code, i.e. Scarborough, not York.
+  `centralhealthline.ca/displayService.aspx?id=50254` — LOADED-OK, updated **March 31, 2026**.
+  **VERDICT: OUT — seniors-only.** (Carefirst's other services are a separate question; only its
+  transportation program was in my axis.)
+- **Social Services Network (Markham, L3P 2T4)** — a York-based ethnocultural community-support charity;
+  I checked it because CSS agencies often run rides. Eligibility / Target Population: ***"Seniors"***;
+  Service Description *"…for **older adults and seniors** with a specific focus on supporting those that
+  come from diverse communities."* **It runs no transportation program at all**, and its population gate
+  excludes us. `displayService.aspx?id=131660` — LOADED-OK, updated **February 6, 2026**. **VERDICT: OUT.**
+- **Canadian Cancer Society "Wheels of Hope" (Toronto, Peel and Southern York Region Community Office)** —
+  age-open and genuinely useful, but **disease-gated, not disability-gated**: Eligibility *"Transportation
+  program: Individuals undergoing active treatment or within their first year after registration"*.
+  Fees: *"**$100 annual fee** for transportation program (subsidies may be available) * **patients under 18
+  are free**)"*; Application: *"Self referral"*; Area Served *"Greater Toronto Area"*; 1-888-939-3333.
+  Office 55 St Clair Ave W, Toronto **M4V 2Y7** (`M` — Toronto). `displayService.aspx?id=166523` —
+  LOADED-OK, updated **April 13, 2026**. **VERDICT: routing knowledge, not a row** — no disability hook
+  per the standing disability-relevance rule. ⚠ Recorded because the office name says *"**Southern** York
+  Region"* — **northern York (Newmarket, East Gwillimbury, Georgina) is not named by any CCS community
+  office in this index**, which a verifier may want to settle.
+- **Out-of-York records returned by the taxonomy's "nearby" run** (the listing renders two alphabetical
+  runs; the first is in-region, the second is adjacent — I used the run boundary, not distance):
+  ABC Health Transportation (Brampton) · Angels of Flight Canada · Aurevia Patient Transfers ·
+  CANES Community Care – Transport Ride Connect (Etobicoke) · Care Supports Life · Dignity Transportation
+  ×2 · Emery Mobility · Hope Air · MedEvac Canada · Mobility Medical Transportation · NUPT ·
+  Rapid City Transportation · Safety First Medical Transportation · Unity MedLift · Voyago ·
+  We The AMT Guyz · Wheelchair Taxi Ontario · York Simcoe Wheelchair Service · Home Instead ·
+  North York Seniors Centre · Seniors for Seniors (Toronto) · Spark Lifecare. **None is in-York on the
+  index's own regional grouping; none swept further.**
+
+## ⭐ BONUS FIND — OUT OF MY THREE AXES, surfaced by the A3 method, flagged rather than dropped
+
+### Arthritis Society Canada — York Region — Arthritis Rehabilitation and Education Program (AREP)
+Found in `centralhealthline.ca` category **10883 Community Support Services · York Region** while checking
+whether any CSS agency ran unlisted rides. **It is not in the inventory and not in any finder file.**
+- **Disability hook + ages — QUOTED:** Eligibility / Target Population: ***"Ontario residents of all ages
+  (including children) with a suspected or confirmed arthritis diagnosis * clients are matched on
+  registration to the closest available site to their home or virtually"***.
+- **Cost — QUOTED:** ***"Free to Ontario residents with a valid OHIP card"***.
+- **Route — QUOTED:** ***"Self-referral or referral from a health care provider. Call or download referral form"***.
+- **What it delivers:** *"the services provided by **Occupational Therapists, Physiotherapists and Social
+  Workers**"* — consultation on self-management *"in the community/home/**workplace**"*, a *"customized
+  arthritis service plan"*, and group education; delivered *"in person, by telephone, or videoconferencing"*.
+- **Contact:** 1-800-321-1433 ext 3307 · fax 1-888-519-6869 · **arep@arthritis.ca** · `www.arthritis.ca`.
+  Hours *"By appointment only"*. **No York street address is published** — *"Clients are matched on
+  registration to the closest available site to their home or virtually"*, so the York presence is a
+  service footprint, not a building.
+- **URL:** `https://www.centralhealthline.ca/displayService.aspx?id=176486` — LOADED-OK (200),
+  *"last completely updated on **April 8, 2026**"*.
+- **Why it matters:** free, OHIP-gated, **all ages including children**, self-referral, OT/PT/SW —
+  a paediatric-JIA and working-age family can use it today, and the registry names it **as a York Region
+  program**. This is the local-delivery-agent shape the brief says IS in scope for a national body.
+- **Confidence:** medium-high (registry only; I did not load `arthritis.ca`'s own AREP page — out of axis).
+- **HANDOFF:** belongs to whoever owns condition-specific programs (critic axis **A2**), not to A3/A4/A5.
 

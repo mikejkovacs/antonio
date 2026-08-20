@@ -268,3 +268,70 @@ My brief said to include Alzheimer Society York Region **only if** it has an und
 - **Confidence:** MEDIUM. It is a clinical service, not a family association — carried because my brief asked for mental-health family bodies and this is the only York-catchment record on the schizophrenia leaf.
 - **Provenance:** centralhealthline.ca leaf 10406 — which contains only TWO records total, the other being Institute for Advancements in Mental Health (Oakville).
 
+### C17 — Mackenzie Health – Centre for Behaviour Health Sciences – **FASD Assessment and Diagnostic Collaborative**  [FASD] ★ YORK-LOCAL, TOP FIND — and **invisible to centralhealthline**
+This is the single most valuable result of the sweep, and it is a direct payoff of the "check BOTH indexes" rule. centralhealthline's FASD leaf (10212) contains only 2 records and FASD ONE's own province-wide clinic list names **no York clinic**. **211central has one.**
+- **Name:** Mackenzie Health — Centre for Behaviour Health Sciences (CBHS). The FASD arm is named on the record as "**Fetal Alcohol Spectrum Disorder (FASD) Assessment and Diagnostic Collaborative**".
+- **What it is (quoted):** "Cares for individuals who have a developmental disability with a significant cognitive delay, Autism Spectrum Disorder (ASD) or who are living with the effects of an acquired brain injury". Programs enumerated on the record:
+  - "**Fetal Alcohol Spectrum Disorder (FASD) Assessment and Diagnostic Collaborative** — for children, youth and adults **where prenatal exposure to alcohol is suspected**"
+  - "Behavioural Services — for children, youth and adults with a developmental disability with a significant cognitive delay showing behaviour challenges interfering with ability to participate in activities of daily living **who reside in York Region or Simcoe County**"
+  - "Program for Assessment and Treatment for Healthy Sexuality Clinic (PATHS) — for children, youth and adults with confirmed intellectual disability who have engaged in concerning or offensive sexual behaviour **living in York Region or Simcoe County**"
+  - "York-Simcoe Brain Injury Services — for persons **age 16 and older**, diagnosed with an acquired brain injury **living in York Region, Simcoe County or Muskoka** … run in partnership with March of Dimes Canada" (this is C9, seen from the hospital's side)
+  - "Acquired Brain Injury (ABI) Adult Day Program — for persons **aged 18 and older**, diagnosed with an acquired brain injury who are medically stable **living in York Region or South Simcoe**"
+  - "Adult Day Program — for persons **age 18 and older** with an acquired brain injury **living in York Region** … **3 community locations in Vaughan, Maple and Newmarket**" (this names the "three locations within York Region" that C9's centralhealthline record referred to but did not list)
+- **Who runs it:** Mackenzie Health (York Region's hospital corporation).
+- **Catchment (source's words):** `Service Area(s): **Muskoka District · Simcoe County · York Region**`, with per-program residency conditions quoted above.
+- **Disability hook (QUOTED eligibility prose):** "Individuals with a developmental disability, and/or an acquired brain injury; see description for additional eligibility information" — plus each program's own quoted residency/diagnosis line.
+- **Ages:** FASD collaborative = "children, youth and adults" (no bound). Brain-injury streams 16+ / 18+. All in-population.
+- **Cost:** `Fees: **None**`
+- **How to apply (quoted):** "Behavioural Services for adults, call Developmental Services Ontario, 1-855-277-2121; for children living in York Region, call 905-773-2362 or 1-888-557-5550 / York Simcoe Brain Injury Services, ABI Adult Day Program and Adult Day Program, call 905-773-3038 or 1-800-362-7793 / PATHS, to refer an adult, call DSO at 1-855-277-2121; to refer a child living in York Region, contact 905-773-2362 or 1-888-557-5550"
+- **URLs:** `https://211central.ca/record/69802673/` **LOADED-OK** (HTTP 200, 59,049 B — 211central *record* pages are server-rendered even though its *results list* is JS-only).
+- **Contact:** **905-773-2362 (Behavioural Sciences) · toll-free 1-855-557-5550 · fax 905-773-8499** · Pateras Plaza, 13311 Yonge St, Richmond Hill, ON **L4E 3L6** (cross street Yonge St and Bloomington Rd). Fully Accessible. Mon–Fri 8:30am–4:30pm. **POSTAL CHECK: L4E = Richmond Hill, York Region. PASSES.**
+- **Currency evidence:** `Last Updated On: **March 3, 2026**`.
+- **Confidence:** **HIGH**.
+- **Provenance:** 211central.ca, reached by keyword query `FASD` with a York Region location (see hunt record). **Not present on centralhealthline's FASD leaf** — a demonstrated index divergence.
+
+### C18 — Parents For Children's Mental Health (PCMH) Peer Support — **York/Aurora chapter**  [MENTAL-HEALTH PARENT ASSOCIATION] ★ YORK-LOCAL — but stale, see caution
+- **Name:** Parents For Children's Mental Health Peer Support - York/Aurora (program of **Children's Mental Health Ontario**)
+- **What it is (quoted):** "Peer support groups for parents and caregivers in regions across Ontario. The groups are led by **volunteer Chapter Leaders who are parents and caregivers on their own journey supporting their child with mental health needs**. Chapters meet regularly providing parents and caregivers a safe and friendly place to connect with others, feel heard and get help navigating the child and youth mental health system."
+- **Who runs it:** Children's Mental Health Ontario (CMHO), volunteer-led locally.
+- **Catchment (source's words):** `Area Served: **Counties: Regional Municipality of York**`
+- **Disability hook (QUOTED eligibility prose):** "**Caregivers Only ; Families Only**" — the eligibility field is caregiver-scoped. Note this is a *caregiver* eligibility, not a care-receiver diagnosis gate; the care receiver is "their child with mental health needs" per the description.
+- **Ages:** child/youth mental health → in-population.
+- **Cost:** not stated (peer support, volunteer-led).
+- **How to apply:** `Application: Please call, email or visit the website to find a peer support chapter near you.`
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=218531` **LOADED-OK** · parent leaf `https://www.centralhealthline.ca/listServices.aspx?id=11238` (Mental Health Peer and Family Programs) **LOADED-OK** · `https://pcmh.ca/` **connection failure over HTTPS (curl exit, HTTP=000)** → registry fallback used: `http://www.pcmh.ca/` returns **302 → http://family.cmho.org/**, which resolves **200 (final https://family.cmho.org/)**. So the old PCMH domain is alive but now redirects into CMHO's family site.
+- **Contact:** **416-921-2109 ext 128 · yorkaurora@pcmh.ca** · Aurora Town Hall, 100 John West Way, Aurora, ON **L4G 6J1**. **POSTAL CHECK: L4G = Aurora, York Region. PASSES.**
+- **Currency evidence:** ⚠️ **FAILS. "last completely updated on June 6, 2023"** — and I ran the org's own registry down to settle it.
+- **🔴 VERIFIED ABSENCE — the York/Aurora chapter no longer exists. Method (registry, not another domain probe):** `pcmh.ca` over HTTPS gave a connection failure (HTTP 000); rather than re-probe, I followed the redirect chain — `http://www.pcmh.ca/` → **302 → `http://family.cmho.org/`** → 200. CMHO's family site (now branded "**Caregiver Connection**") publishes a live chapter directory at **`https://family.cmho.org/find-a-peer-support-chapter/` — LOADED-OK**, which enumerates **16 chapters**: Algoma · Brantford · Burlington · Cochrane-Timiskaming · Durham (*"currently on pause"*) · Guelph · Hamilton · Kenora/Rainy River · London · Nipissing–Parry Sound · Oxford County · Sudbury · Thunder Bay · Toronto · Waterloo (*"seeking volunteers"*) · Windsor. **York / Aurora / Newmarket / Markham / Vaughan / Richmond Hill appear nowhere on it.** The pattern `<region>@pcmh.ca` is still in use for the live chapters (e.g. `toronto@pcmh.ca`), which makes `yorkaurora@pcmh.ca` a plausibly-still-routing address for a chapter that is no longer listed.
+- **Confidence:** **LOW — do NOT carry as a live York row.** It clears five evidence tests but fails test 6 outright, and the organisation's own current directory contradicts it. Correct treatment: the nearest live PCMH/Caregiver Connection chapter for a York family is **Toronto (virtual), toronto@pcmh.ca**.
+- **Provenance:** centralhealthline.ca leaf 11238 (stale record) refuted by family.cmho.org's own chapter directory.
+
+### C19 — Krasman Centre — Family Support Program  [MENTAL-HEALTH FAMILY SUPPORT] ★ YORK-BASED
+- **Name:** Krasman Centre - Family Support Program
+- **What it is (quoted):** "Offers support and resources services to families of individuals recovering from mental health issues."
+- **Who runs it:** Krasman Centre (peer-run, Richmond Hill). Sibling York records on the same leaf: Warm Line and Peer Crisis Support (194706), Peer Support Drop-In Richmond Hill – Yonge Street (194707), **York Region Peer Support Outreach (194708)**, Peer Support Drop-In Richmond Hill – Essex Avenue (226586).
+- **Catchment (source's words):** `Area Served: **LHINs: Central**` — the Central LHIN footprint contains York Region; the sibling record 194708 is titled "York Region Peer Support Outreach", which pins the local delivery.
+- **Disability hook (QUOTED eligibility prose):** "**Caregivers Only ; Families Only**"
+- **Ages:** not stated.
+- **Cost:** not stated.
+- **How to apply:** `Application: Self- referrals and family referrals are accepted. Please contact the program or visit the website for groups dates and times.`
+- **URLs:** `https://www.centralhealthline.ca/displayService.aspx?id=198077` **LOADED-OK** · parent leaf 11238 **LOADED-OK**.
+- **Contact:** **416-230-3639 · fax 905-780-1960** · krasmancentre.com · 10121 Yonge St, Richmond Hill, ON **L4C 1T7**. `Hours: Daily 24 hours`. **POSTAL CHECK: L4C = Richmond Hill, York Region. PASSES.**
+- **Currency evidence:** "last completely updated on **February 13, 2026**".
+- **Confidence:** **HIGH** for the record; note this is a general mental-health family program, not condition-specific — flagged in case another agent's axis already carries Krasman.
+- **Provenance:** centralhealthline.ca leaf 11238.
+
+### C20 — Tourette Canada national virtual support groups (incl. **"Moms of Children with Tourette Syndrome"**)  [TOURETTE — the actual York-accessible offering]
+Because there is **no York chapter** (see §2 verified absence), the York-reachable Tourette offering is Tourette Canada's national virtual groups, listed on its own Programs and Services page:
+- "**Moms of Children with Tourette Syndrome** — This support group offers a safe, confidential and encouraging environment for moms who have children, of any age, living with Tourette Syndrome … We now meet **every Monday** at 8pm EST" — a *parent* group, which is exactly the axis I was assigned.
+- "Adults with Tourette Syndrome — … every **Tuesday** night at 8pm EST … connect with other adults throughout Canada"
+- "**Youth Hangout (13-18)** — … for youth between the ages of 13 and 18 living with Tourette Syndrome … If you are a **parent of a youth**, or a youth interested in joining our virtual group please reach out and join us every **Wednesday** night at 8pm EST"
+- "General Tourette Support Group — Anyone and everyone across Canada is welcome"
+- **Catchment:** national/virtual ("throughout Canada", "across Canada") → York residents can join; there is nothing York-located.
+- **Ages:** Youth Hangout **13–18** stated; others unbounded.
+- **Cost:** parent record — "Membership fee available * no fee for information or meetings".
+- **URLs:** `https://tourette.ca/` **LOADED-OK** (200) · `https://tourette.ca/programs-services/support-groups/` **LOADED-OK** (200, 194,979 B) · `https://tourette.ca/chapters/` **404**.
+- **Currency evidence:** the site's own navigation carries "**April 2026 – Call for Board Nominations**" → the site is maintained into 2026.
+- **Confidence:** MEDIUM-HIGH (national virtual; nothing York-specific).
+- **Provenance:** tourette.ca's own Programs and Services page + centralhealthline record 15956.
+

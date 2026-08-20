@@ -86,3 +86,129 @@ currency doubt. This is the same class of silent failure as the collapsed-accord
   (LDAYS)** — HTTP 200, 100 KB.
 This is the "after a relaunch/rename a stale URL is worse than no URL" pattern, and the reason the
 finder brief says a 200 is not a load. **Any Antonio row must use `ldays.org`, never `ldayr.org`.**
+
+### Phase 3 — YRDSB Special Education Plan + Transitions Hub (axis A1 depth)
+All LOADED-OK (curl, browser UA, HTTP 200). The plan is a WEB DOCUMENT, not a PDF — 23 section pages
+under `/student-support/special-education/special-education-plan/…`. Sections I actually loaded:
+- `4-0-Coordination-of-Services` (22,587 chars extracted) — **the highest-yield section.** Yielded
+  A1-2 (DHH Preschool Home Visiting), A1-3 (CTEP/day treatment), the Entry-to-School and
+  Connections-for-Students autism limbs, the Early Intervention Services description, and the
+  Child Protection Agency partner list (York CAS · Toronto CAS · Toronto Catholic CAS · Jewish Family
+  and Child Service · Dnaagdawenmag Binnoojiiyag Child & Family Services · Durham CAS · Simcoe Muskoka
+  Family Connexions) with the funded **stability supports** for students in care (tutoring, technology,
+  cultural supports, transportation to stay at their current school after a move).
+- `2-8-Special-Education-Placements` — the CTEP placement trigger prose.
+- `2-6-Specialized-Health-Support-Services` — PPM 81 / PPM 161 framing; the board engages
+  "York Region Public Health and Third Party Service Providers"; per-service eligibility tables for
+  board Regulated Health Professionals (S-LP, PT/OT). No new entity.
+- `2-3-Early-Intervention`, `2-15-Transportation` — loaded, no new entity extracted.
+- `transitions-hub`, `transitions-hub/adulthood`, `transitions-hub/skill-development-day-program-pathway`,
+  `work-experience-program`, `resources` — all LOADED-OK.
+**NOT loaded (stated so a truncated hunt is distinguishable):** plan sections 1.0, 2.1, 2.2, 2.4, 2.5,
+2.7, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 3.0, 5.0 and the Appendices; `/sites/default/files/2021-03/SS-ParentGuide-SEA.pdf`;
+the two EIS "Transition to School: A guide for parents" documents; the `yrdsb.civicweb.net` SEAC
+minutes portal (which WOULD likely name the 6 CTEP partner agencies — the single best unexploited lane
+on this axis).
+
+### Phase 4 — axis A2, the four named associations + the one nobody had
+Direct URL probes, all curl + browser UA:
+| URL | Result |
+|---|---|
+| `https://dsayr.ca/` | 200, 226,620 bytes |
+| `https://dsayr.ca/programs/` | 200 |
+| `https://dsayr.ca/wp-json/wp/v2/posts?per_page=10` | **200, 7 dated posts** (see the method find above) |
+| `https://dsayr.ca/wp-json/tribe/events/v1/events` | 200, **total 0** |
+| `https://ldays.org/` | 200, 100,159 bytes |
+| `https://ldays.org/programs/` · `/about-us/` · `/psycoed-assesments-and-adhd-adult-assesments-now-available/` | 200 each |
+| `https://ldays.org/children/` · `https://ldays.org/our-vision/` | **404** (guessed paths — the site is flat) |
+| `https://ldayr.org/` | **200 — DOMAIN-SQUATTED, Turkish casino page** (see the correction) |
+| `https://opvic.ca/` | 200, 58,619 bytes |
+| `https://opvic.ca/seac/` | 200, 70,838 bytes |
+| `https://voicefordeafkids.com/` | 200, 47,132 bytes |
+| `https://voicefordeafkids.com/chapters` | 200, 38,643 bytes — **the chapter list; no York chapter** |
+| `https://abcontario.ca/` | 200, 19,337 bytes |
+| `https://abcontario.ca/chapters/york/` | 200, 20,183 bytes — content-thin, contact JS-obfuscated |
+
+## VERIFIED ABSENCES (each with the METHOD named — none is a fetch-only "not found")
+1. **VOICE for Deaf and Hard of Hearing Children has NO York chapter.** METHOD: loaded the
+   organisation's own `/chapters` page and transcribed the complete published list — HHNP, London,
+   Saskatchewan, Near North (Vacant), Ottawa, Toronto, Thunder Bay (Vacant), Waterloo/Wellington
+   (Vacant) — and the page's own invitation *"Don't live in one of the above regions? Consider
+   starting your own chapter!"*. This is an absence stated by the source about itself, the strongest
+   form available.
+2. **The YRDSB Transition Strategy names ZERO community agencies.** METHOD: downloaded the 3.4 MB PDF
+   with curl + browser UA, extracted all 28 pages / 43,785 characters with `pypdf`, then grepped the
+   full text for agency names and for agency/partner/community-organisation. Not a page-by-page fetch,
+   not a landing-page scan. Confirms E0c's public-vs-Catholic board pattern.
+3. **The six CTEP partner agencies and nine locations are NOT published on YRDSB's web estate.**
+   METHOD: read §4.0 and §2.8 in full — the count is stated, the names are not — and no other plan
+   section index entry covers them. ⚠ This absence is **scoped to the web plan only**; the
+   `yrdsb.civicweb.net` minutes portal was NOT searched, so do not upgrade this to "unpublished".
+4. **The Association for Bright Children publishes no disability gate.** METHOD: loaded both the
+   provincial About/home page and the York chapter page and read the eligibility/scope prose; the
+   word disability, LD, ADHD and twice-exceptional appear nowhere on either.
+5. **`www2.yrdsb.ca` and `www.yrdsb.ca` publish no root sitemap.** METHOD: probed
+   `/sitemap.xml` on both hosts → 404 on both. (Consequence: sitemap enumeration, the move sub-agent A
+   called highest-yield on the municipal axis, is unavailable here; I used the in-page navigation tree
+   from `/student-support/special-education` instead, which lists all 23 plan sections and all 15
+   special-education child pages.)
+
+## BLOCKS AND HOW I GOT ROUND THEM
+- **yrdsb.ca returns an 84 KB full-chrome 404 page.** Any check that looks at body size or "did it
+  return HTML" reads it as a successful load. I only caught it by printing `%{http_code}` on every
+  probe. **Runbook item.** Five of my first six probes were this failure mode.
+- **The live path is `/student-support/special-education/…`** — not `/programs/…`, not `/schools/…`.
+  A single WebSearch resolved it; without that I would have burned probes.
+- **`abcontario.ca`'s chapter emails are JS-obfuscated** ("This email address is being protected from
+  spambots"). Worked round it from the YRDSB SEAC roster, which publishes both addresses in plain text.
+- **`ldayr.org` returns 200 on a squatted domain** — the exact inverse of a 403 block, and far more
+  dangerous, because it looks like a successful load of the right org. Caught by reading the body.
+- **`dsayr.ca`'s rendered news feed says "No more posts"** while the site is active. Worked round via
+  the WordPress REST API. See the method find above.
+- Nothing on this axis required `r.jina.ai`; no 403 was encountered. No browser lane was needed.
+
+## SUB-AGENTS — DECLARED (2 attempted, 2 spawned, model opus, ONE level deep, no re-spawn permitted)
+- **Sub-agent A — "A1 French + Catholic boards"** (`10_sub_a_boards.md`). Asked for: YCDSB, CS Viamonde
+  and CSC MonAvenir — each board's SEAC/CCED member roster transcribed verbatim, the Special Education
+  Plan / Plan de l'enfance en difficulté downloaded by curl and extracted with pypdf and mined for
+  named community agencies, transition/Entry-to-School protocols, home instruction, the SEA claim
+  route, and DHH/BLV preschool and itinerant services. Explicitly told YRDSB was mine, told to
+  prioritise YCDSB's transition guide on E0c's measured finding, and bound to the six-test bar, the
+  "Ontario" search rule, the M-postal rule and write-early.
+- **Sub-agent B — "A2 extended condition associations"** (`10_sub_b_conditions.md`). Asked for: CP ·
+  spina bifida/hydrocephalus · muscular dystrophy · MS · ALS · Tourette · FASD · rare disease, plus
+  opportunistic brain injury, sickle cell, hemophilia, Crohn's/colitis, aphasia and family
+  mental-health associations, each with a York chapter or catchment, via centralhealthline.ca AND
+  211central.ca (the sibling-index rule) and the provincial associations' chapter lists. Told to skip
+  epilepsy, autism, Down syndrome, OPVIC, VOICE and ABC (mine).
+- Both wrote their files. **Read `10_sub_a_boards.md` and `10_sub_b_conditions.md` off disk as part of
+  this finder's output** — their records are deliberately not restated in my extract.
+
+## WEBSEARCH BUDGET
+**I used 1 WebSearch call** (`YRDSB Special Education Advisory Committee SEAC members association
+Ontario`, "Ontario" appended per the rule). I led with direct URL probing and in-page navigation
+enumeration exactly as the brief instructs, which is why the count is this low.
+**I did NOT run out of WebSearch budget.** My two sub-agents draw on the same agent-tree ceiling —
+their own counts are in their files.
+
+## MY OWN TOOL-CALL COUNT
+**~40 tool calls** (4 Read · 1 ToolSearch · 1 WebSearch · ~25 Bash — each batching several curl probes
+and a local Python extraction · 3 Write · 2 Edit · 2 Agent spawns · 1 chapter mark · 1 file-length
+check), roughly 55 minutes wall clock. Zero WebFetch (curl with a browser UA outperformed it on every
+target here) and zero browser-pane calls.
+
+## NOT ATTEMPTED (so a truncated hunt is distinguishable from a converged one)
+- Phoning anything (no phone lane) — six items routed to `notes/phone_ledger.md`, area york.
+- `yrdsb.civicweb.net` SEAC/board minutes portal — **the single best unexploited lane**; it is the
+  likely home of the six CTEP partner agency names and of SEAC's own community-agency discussions.
+- The 14 unloaded Special Education Plan sections and the Appendices.
+- Per-entity verification of the eleven-plus uncarried agencies on `/community/community-supports`
+  (Kinark, L'Arche Daybreak, Reena, DeafBlind Ontario, Family Support Network, York Region Respite
+  Center, March of Dimes Richmond Hill, Autism Unplugged, CMHA YR&SS, Addiction Services of York
+  Region, John Howard Society) — logged as a batch NEEDS-VERIFICATION lead record, not as finds.
+- 211central.ca / centralhealthline.ca cross-checks for my own candidates (I had the organisations'
+  own sites and the board's roster; sub-agent B holds the index lane for A2).
+- CRA charity listing lookups — I captured all four charity registration numbers off the orgs' own
+  footers (DSAYR 891560971 RR 0001 · OPVIC 0011928-5872RR0001 · VOICE 123609364 RR 0001) but did not
+  verify any against the CRA register.
+- Wayback CDX — not needed for any claim I make.
