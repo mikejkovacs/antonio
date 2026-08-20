@@ -113,9 +113,18 @@ AREA_PREFIXES = ("Regional Municipality of ", "Region of ", "County of ",
 
 # Separated cities: single-tier municipally, but the County of Simcoe remains their
 # Service System Manager (it delivers their social services), so they belong to the
-# Simcoe SERVICE area. They are not rows in geography_crosswalk — they reach the data
-# only through programs.serves_municipalities (e.g. prog_barrie_attendant_card), which
-# is why this mapping is explicit rather than derived.
+# Simcoe SERVICE area.
+#
+# ⚠ UPDATED 2026-08-20 (session R1). This comment used to read "They are not rows in
+# geography_crosswalk — they reach the data only through programs.serves_municipalities."
+# That stopped being true when R1 flipped their `covered` flags: Barrie and Orillia now
+# carry full crosswalk rows with their own regional bodies, like every other municipality
+# in the area. The map stays because the RELATIONSHIP is still not derivable from a row —
+# nothing in the columns distinguishes "single-tier municipality that is its own service
+# area" (the City of London) from "single-tier municipality whose service area is somebody
+# else" (Barrie). That distinction is a curated fact, in the same spirit as
+# AMBIGUOUS_TOKEN_RESOLUTIONS, and area_groups() uses it to keep `municipalities` and
+# `separated` disjoint so a separated city is named once, not twice.
 SEPARATED_CITY_SERVICE_AREA = {
     "Barrie": "County of Simcoe",
     "Orillia": "County of Simcoe",
@@ -238,6 +247,13 @@ def area_groups() -> list:
     for g in groups:
         g["separated"] = [city for city, area in SEPARATED_CITY_SERVICE_AREA.items()
                           if slug_of(area) == g["slug"]]
+        # Keep the two lists DISJOINT. Before R1 a separated city had no crosswalk row, so
+        # `municipalities` (read from the rows) and `separated` (read from the map) could not
+        # overlap. Barrie and Orillia now have rows, and without this every rendering that
+        # concatenates the two would name them twice — the slice header, the coverage index
+        # tail and the two-tier lead-in all do exactly that.
+        sep = set(g["separated"])
+        g["municipalities"] = [m for m in g["municipalities"] if m not in sep]
     return groups
 
 

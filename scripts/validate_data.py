@@ -156,8 +156,44 @@ SIZE_WARN_CORE_TOKENS = 280_000
 # USE a slice this size — and that is answered by the golden gate, not by arithmetic. W0's gate
 # is the first test of a 54K slice. If recall or proactivity degrades there, the number comes
 # back down and the honest conclusion is that per-query retrieval inside a slice is due.
-SIZE_FAIL_SLICE_TOKENS = 80_000   # reopens per-query retrieval inside an area
-SIZE_WARN_SLICE_TOKENS = 60_000
+#
+# ── RAISED AGAIN 2026-08-20 (session R1). READ THIS BEFORE TREATING IT AS DRIFT. ───────────
+#
+# The 60K/80K band above did exactly what its own warning said it might: it became the binding
+# constraint on real verified work. W0 Part 2's four-area build verified ~418 rows and could
+# only ship ~225 of them; the remaining ~193 were shelved as tier-2
+# (notes/w0p2_pool/*/tier2_shelf.md) purely to stay under this number. Nothing about those rows
+# was in doubt — they are shelved for BUDGET, not for evidence.
+#
+# So the number had to be either defended or moved, and R1 measured it (full write-up:
+# notes/r1_retrieval_decision_brief.md). Three things came out:
+#   1. The only alternative — per-query retrieval inside a slice — buys 33-41% of a slice
+#      (measured: an index-only rendering is 0.59-0.67x the full one, because the deferrable
+#      mass is operational DEPTH and the index has to stay in context or proactivity dies),
+#      and it costs MORE per turn, because the second model pass re-reads the cached core and
+#      that read is larger than everything the split removed.
+#   2. Cost is not what binds. The worst prefix this batch can produce is ~353K, which is
+#      +16% per turn for the four affected areas and zero for everyone else — sharding already
+#      made cost flat in coverage.
+#   3. The size question has a direct test that R1 has to run anyway. The golden suite's
+#      full-context arm serves alpha_context_compact.txt at 576,019 real tokens as GROUND-TRUTH
+#      RECALL — a context 63% larger than the worst prefix here, carrying five other areas'
+#      local rows as distractors on top.
+#
+# NEW BUDGETS: slice warn 90K / fail 120K; prefix warn 360K / fail 400K (below).
+#   - 120K fail ≈ the deepest projected slice (~117K simcoe) plus nothing, deliberately: it is
+#     a ceiling on THIS batch, not an allowance for the next one.
+#   - 400K prefix fail ≈ ~47K above the worst projected prefix — one more depth pass of
+#     headroom — and 69% of the arm the gate validates.
+#
+# ⚠ THIS RAISE IS THE DECLARED CHANGE THAT RIDES R1's GATE (R1 block step 4: "when the diff IS
+# green, retiring/raising them is its own declared change, shipped in the same arm"). It is NOT
+# validated yet. The gate's treatment arm serves the raised build; if recall or proactivity
+# degrades against either the control (303K) or the full arm (576K), these numbers come back
+# down and per-query retrieval inside a slice is due — with a measured number behind it instead
+# of an assumption, which is the one thing the 2026-08-17 raise could not offer.
+SIZE_FAIL_SLICE_TOKENS = 120_000  # reopens per-query retrieval inside an area
+SIZE_WARN_SLICE_TOKENS = 90_000
 
 # ── THE CHECK THAT WAS MISSING: what a real turn actually costs ────────────────────────────
 # Core and slice had independent budgets and NOTHING checked their sum — but no family is ever
@@ -166,8 +202,12 @@ SIZE_WARN_SLICE_TOKENS = 60_000
 # Measured today: 233,052 + 54,091 = 287,143, against warm prefixes of 245K-264K that E0 and S1
 # both measured working. This guard couples the two budgets so that core growth and slice growth
 # cannot each stay "in budget" while together putting a family past what the system can serve.
-SIZE_FAIL_PREFIX_TOKENS = 350_000
-SIZE_WARN_PREFIX_TOKENS = 320_000
+#
+# Raised 2026-08-20 (session R1) with the slice band above and for the same declared reason —
+# see the block on SIZE_FAIL_SLICE_TOKENS. This is the number that matters most of the two,
+# because it is the only one that describes a real turn.
+SIZE_FAIL_PREFIX_TOKENS = 400_000
+SIZE_WARN_PREFIX_TOKENS = 360_000
 
 
 GEO_AUTHORITY = ROOT / "scripts" / "fixtures" / "projected_ontario_crosswalk.csv"

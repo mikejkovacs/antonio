@@ -32,7 +32,7 @@ but the County still delivers their social services.
 GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
 ==============================================================================
 
-# geography_crosswalk (16 rows)
+# geography_crosswalk (18 rows)
 
 --- Wasaga Beach
   municipality: Wasaga Beach
@@ -245,6 +245,28 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
   ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
   school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-06-26
+  confidence: high
+
+--- Barrie
+  municipality: Barrie
+  municipality_type: single_tier
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- Orillia
+  municipality: Orillia
+  municipality_type: single_tier
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-20
   confidence: high
 
 

@@ -37,6 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_alpha_context as bac  # noqa: E402
 import shard_classify  # noqa: E402
+import validate_data as vd  # noqa: E402  — canonical budget constants
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = "claude-sonnet-5"
@@ -102,11 +103,15 @@ def main():
     print(f"{'artifact':<22}{'chars':>10}{'tokens':>10}{'tok/char':>10}  budget")
     core_tokens = None
     slice_tokens = {}
-    # Budgets mirror validate_data.py (canonical): slice band raised 45K/50K → 60K/80K in W0.
+    # Budgets are IMPORTED from validate_data.py (canonical) rather than mirrored. They used to
+    # be restated here with a "keep in sync" comment, and that comment is the whole failure mode:
+    # R1 raised the slice and prefix bands and this file would have gone on reporting the old
+    # ones, printing a green budget line against a number nobody was checking any more.
     for label, kind, text in artifacts(args.built):
         n = count(text) if count else bac.real_tokens(text, kind)
-        warn, fail = ((280_000, 300_000) if kind == "core"
-                      else (60_000, 80_000) if kind == "slice" else (None, None))
+        warn, fail = ((vd.SIZE_WARN_CORE_TOKENS, vd.SIZE_FAIL_CORE_TOKENS) if kind == "core"
+                      else (vd.SIZE_WARN_SLICE_TOKENS, vd.SIZE_FAIL_SLICE_TOKENS) if kind == "slice"
+                      else (None, None))
         if kind == "core":
             core_tokens = n
         elif kind == "slice":
@@ -116,10 +121,12 @@ def main():
     # The served prefix (core + that area's slice) is what a family is actually served; nothing
     # checked the sum until W0 added this budget alongside the slice raise.
     if core_tokens is not None and slice_tokens:
-        print(f"\nSERVED PREFIX (core + slice) — warn 320,000 / fail 350,000")
+        print(f"\nSERVED PREFIX (core + slice) — warn {vd.SIZE_WARN_PREFIX_TOKENS:,} "
+              f"/ fail {vd.SIZE_FAIL_PREFIX_TOKENS:,}")
         for slug, n in sorted(slice_tokens.items(), key=lambda kv: -kv[1]):
             total = core_tokens + n
-            print(f"{'prefix ' + slug:<22}{'':>10}{total:>10,}{'':>10}  {verdict_for(total, 320_000, 350_000)}")
+            print(f"{'prefix ' + slug:<22}{'':>10}{total:>10,}{'':>10}  "
+                  f"{verdict_for(total, vd.SIZE_WARN_PREFIX_TOKENS, vd.SIZE_FAIL_PREFIX_TOKENS)}")
     return 0
 
 

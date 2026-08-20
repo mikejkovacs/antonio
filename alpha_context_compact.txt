@@ -17197,7 +17197,7 @@ DIAGNOSES LOOKUP
 GEOGRAPHY CROSSWALK (LOCAL TIER)
 ==============================================================================
 
-# geography_crosswalk (34 rows)
+# geography_crosswalk (36 rows)
 
 --- Hamilton
   municipality: Hamilton
@@ -17650,6 +17650,28 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
   school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-06-26
+  confidence: high
+
+--- Barrie
+  municipality: Barrie
+  municipality_type: single_tier
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- Orillia
+  municipality: Orillia
+  municipality_type: single_tier
+  cmsm: County of Simcoe (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: North Simcoe Muskoka
+  ctc_name: Children's Treatment Network of Simcoe York (CTNSY)
+  school_boards: Simcoe County DSB|Simcoe Muskoka Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-20
   confidence: high
 
 

@@ -6630,34 +6630,10 @@
     }
   },
   "served_over_unserved": {
-    "barrie": {
-      "to": "simcoe",
-      "over": [
-        "the City of Barrie"
-      ]
-    },
-    "city of barrie": {
-      "to": "simcoe",
-      "over": [
-        "the City of Barrie"
-      ]
-    },
-    "city of orillia": {
-      "to": "simcoe",
-      "over": [
-        "the City of Orillia"
-      ]
-    },
     "hamilton": {
       "to": "hamilton",
       "over": [
         "the Township of Hamilton, in the County of Northumberland"
-      ]
-    },
-    "orillia": {
-      "to": "simcoe",
-      "over": [
-        "the City of Orillia"
       ]
     }
   },
