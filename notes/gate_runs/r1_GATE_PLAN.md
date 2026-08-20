@@ -24,9 +24,13 @@ Barrie/Orillia row, then whether it touches a tier-2 row, and only then whether 
 
 | arm | build | mode | served prefix | what it answers |
 |---|---|---|---|---|
-| **A — control** | shipping build `f84b358`, in a worktree | `sharded` | 303,344 (peel, deepest) | the baseline everyone is live on today |
-| **B — treatment** | the R1 build | `sharded` | ~354,000 projected (simcoe, deepest) | did the batch regress anything · does +50K of context hurt |
-| **C — full** | the R1 build | `full` | ~722,000 (the compact artifact) | does slicing lose recall against having everything — **the R1 block's mandated diff** |
+| **A — control** | shipping build `f84b358`, in a worktree (already created) | `sharded` | **303,344** (peel, deepest) | the baseline everyone is live on today |
+| **B — treatment** | the R1 build | `sharded` | **351,521** (simcoe, deepest) | did the batch regress anything · does +48K of context hurt |
+| **C — full** | the R1 build | `full` | **730,012** (the compact artifact) | does slicing lose recall against having everything — **the R1 block's mandated diff** |
+
+All three numbers are MEASURED with `count_tokens` after the batch landed, not projected.
+Treatment's deepest served prefix is **+15.9%** on the control's. 43 of the 70 scenarios attach at
+least one slice; the other 27 run core-only in A and B, and serve the whole corpus in C.
 
 Both A and B `--thinking disabled`, **verified from the config stamped inside each results file, never
 from the invocation**. C likewise.
@@ -76,13 +80,25 @@ areas the family does not live in. That is an artifact of the arm, not a finding
 Grounded in the last comparable gate (w0p2c: $6.87 treatment + $5.91 control, 70×2 sharded arms),
 scaled by prefix size, at Sonnet-5 intro pricing.
 
+Recomputed after the batch landed, from the measured prefixes above and ~78 API calls per arm
+(70 scenarios, 8 extra turns), at Sonnet-5 intro pricing (in $2/M · cache read $0.20/M · cache
+write $2.50/M · out $10/M):
+
 | | |
 |---|---|
-| A — control, 70 scenarios @ 303K | ~$6.0 |
-| B — treatment, 70 + new scenarios @ ~354K | ~$7.5 |
-| C — full, 70 + new scenarios @ ~722K | ~$13.0 |
-| attribution resamples + per-scenario samples | ~$3.5 |
-| **total** | **≈ $30 (range $25–36)** |
+| A — control @ 303K (core write $0.59 + 6 slice writes $0.89 + reads $4.09 + out $1.17) | **~$6.7** |
+| B — treatment @ 351K (core write $0.59 + 6 slice writes $1.28 + reads $4.28 + out $1.17) | **~$7.3** |
+| C — full @ 730K (cold write $1.83 + 77 reads $11.24 + out $1.17) | **~$14.2** |
+| attribution resamples + per-scenario samples (~25) | **~$2.8** |
+| **base total** | **≈ $31** |
+| **range, including one fix re-gate** | **$28 – $38** |
+
+**Arm C is half the gate.** It could be trimmed to the 43 slice-attaching scenarios plus the
+proactivity canaries #3/#7/#28 and the grounding canaries — about 50 calls, ~$9, saving ~$5.
+**Recommend paying for the full 70 anyway**, because §11.5 measured that this arm cannot be run
+again after W1 (compact reaches ~1.06M tokens, past the window), so its value is as standing
+evidence for every later gate rather than as this batch's pass/fail. A partial ground truth is a
+weaker thing to inherit.
 
 Above the R1 block's `~$12–18`, and the reason is specific rather than an overrun: that figure was
 written when the compact artifact was smaller and before the third arm existed. **A fix re-gate is an
