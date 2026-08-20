@@ -861,3 +861,82 @@ single row states:
 
 **That is a thin answer, and the thinness is itself the finding.** It should be stated plainly to a
 family rather than concealed by listing four providers as though each were a full option.
+
+---
+
+## K. The camp cluster (Y379–Y393) — entity confirmed, and the two pricing traps stand UNRE-VERIFIED BY ME
+
+### K1. Shadow Lake Centre (Y382) — entity and location confirmed first-party today
+`shadowlakecentre.ca/welcome-to-shadow-lake-centre` — **200 LOADED-OK, real body, 2026-08-20 09:17.**
+- **Entity/location:** *"15041 9th Line, Stouffville, ON **L4A 3E4**"* — an **`L` postal, so the
+  facility is in York Region** (Whitchurch-Stouffville), operated by **Community Living Toronto**.
+  905-640-6432 · shadowlake.office@cltoronto.ca. Operating *"Since 1965"*.
+- **In-population, quoted:** camps for *"people with an intellectual disability"*; the site also says
+  it *"offers camp experiences for people of all abilities"* and the PA Day Camps are for *"children
+  and youth of all abilities."* **Both framings are on the operator's own page** — the row must carry
+  the intellectual-disability programme as the disability-specific offer and not let the
+  "all abilities" marketing line blur it.
+- **Programmes:** Summer (June–August) · **Year-Round Day, Weekend and Week-Long camps
+  (September–April)** · PA Day Camps (September–May) · facility rentals. **The year-round weekend and
+  week-long camps are the respite-shaped offer** and are the part a caregiver actually needs.
+
+**⭐ Why eleven finders missed it, and the rule that follows.** Community Living Toronto's
+MyCommunityHub agency record carries postal **M5R 2S7** — **so any operator-postal filter puts a
+York facility in Toronto.** Finder 14 measured the scale of this: **36 of 91 York-facility
+programmes (40%) have an out-of-York operator.** **Every prior modality filtered on operator.**
+**Consequence for the grid: the `camp_subsidy` and `respite_provider` cells were assessed against a
+systematically incomplete camp set.** The rule is *enumerate by FACILITY address, not by operator*
+— and finder 14 generalises it further: **five OCA records matched a York place-name but resolved
+outside York, and one is slugged "Richmond Hill" for a Vaughan address. Only the street address is
+reliable** — the `M`/`L` postal rule extended to slugs and place-name fields.
+
+### K2. ⚠ THE TWO PRICING TRAPS — I did NOT re-verify them today, and I am saying so rather than restating them as verified
+My guessed path `shadowlakecentre.ca/camp-fees` **404s** (recorded so nobody guesses it again). The
+fee ladder lives behind a page I did not locate, so **the following stand on finder 14's first-party
+work of 2026-08-19, not on mine.** They are build-critical and should be re-confirmed at build:
+
+1. **The booking platform under-states the price by 2.4×.** Shadow Lake's own site publishes a
+   **six-tier 2026 support ladder — 1:1 $5,500 down to 8:1 $2,250 — and MyCommunityHub lists only
+   the 8:1 tier.** A family pricing an overnight respite week off the platform budgets **$2,250** for
+   a child who needs 1:1 and will be charged **$5,500**. **Rule: for any camp, the operator's fee
+   page beats the booking platform, and any price we publish must name the support ratio it is
+   for.** Converse case, same operator: the **PA Day Camp ($75/day, ages 5+, 2026 dates Jan 30 /
+   Jun 5 / Jun 26) exists ONLY on the operator site and not on the platform.** **Neither source is
+   complete alone** — which is the general finding, and it applies to `mycommunityhub.ca` (Y229)
+   wherever we cite it.
+2. **⛔ DO NOT TELL A FAMILY A SHADOW LAKE SUBSIDY EXISTS.** The camp's own fee page says
+   *"**Financial assistance through Shadow Lake is not available at this time**"* and routes families
+   to the **Choices that Can Change Lives Fund** — **whose own page says it is paused until October
+   2026, while the camp still advertises a September 30 deadline.** **The camp advertises a deadline
+   for a fund that is not open.** Ship the negative, name the fund as a watch-item with its stated
+   pause, and **do not publish the Sept 30 date as if actionable.** (That fund is **Y383**, correctly
+   left at NEEDS-VERIFICATION.)
+3. **The scheduling fact that matters more than price to a high-support family: every 1:1 session is
+   `Closed` for the whole of fall 2026** while 3:1/4:1/5:1 remain open. **The top-support tier sells
+   out by mid-August** — so for the family with the highest needs, the answer in August is "not this
+   year", and saying so is more useful than a price.
+
+### K3. ⭐ CWELCC — a camp-subsidy route the grid does not know about, and it is NOT a York quirk
+Kayla's Children Centre's **licensed-daycare** status pulls its camp inside the **Canada-Wide Early
+Learning and Child Care** fee cap. Quoted first-party: *"**Fees covered as part of the CWELCC
+subsidy system for students under 6.**"* Effect on the published 2026 table: **$585 against $3,312
+for the same five-week session — 82% off, roughly $2,700 per child per summer.**
+
+**This is a general mechanism.** Any disability camp run by a **CWELCC-enrolled licensed child-care
+operator** can carry the capped rate for ages 2–5. **Nobody on this sweep named it**, and it should
+be checked against **every carried and candidate camp with a licensed-daycare operator, in York and
+in the other eleven areas.** It is the largest single dollar figure this verification surfaced and
+it is a mechanism, not a programme — which is exactly the kind of thing a per-row sweep cannot see.
+
+### K4. The camp absences are strong and their method survives scrutiny
+**Y387** correctly puts **19 mainstream York camps that merely DECLARE accommodation** out of scope.
+The reasoning is the brief's own test 4 applied to a directory taxonomy: **the Ontario Camps
+Association `supports` field is self-declared ACCOMMODATION, not eligibility** — and ranking by
+`supports`-node count *"would have ranked the two real finds LAST."* **The eligibility prose is the
+filter, and a taxonomy is not eligibility prose.** Y390 (no Easter Seals camp in York), Y391 (DANI
+runs no camp, and `dani.org` is squatted — I re-measured it today, §B) and Y392 (no Camp Awakening,
+Extend-A-Family, Silent Voice or Bob Rumball camp in York) each carry a named method.
+⚠ **One domain trap recorded so the next sweep does not repeat it: `ontariocamps.ca` is the WRONG
+domain** for the Ontario Camps Association — it refuses curl (000), r.jina.ai (422) and WebFetch
+(ECONNREFUSED). **The live directory is `ontariocampsassociation.ca`.** A finder who probed the
+first and stopped would have recorded **a false absence for the entire camp axis.**
