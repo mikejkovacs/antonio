@@ -325,3 +325,17 @@
     arithmetic, a regrade headline whose BASE was halved while its rate was right, and the
     verifier's own verdict table). Never carry a count forward from a summary; recount from
     the enumeration at the point of use. (Same family as item 43's by-kind decomposition.)
+46. **The 20-concurrent-subagent ceiling is WAVE-WIDE, so a verifier's sub-agent budget is not
+    reservable** (measured, Hamilton batch D: both permitted spawns rejected instantly at
+    saturation; the verifier did all 42 items itself). Schedule fan-out stages so briefs treat
+    sub-agents as opportunistic, never load-bearing — the finder-08 pattern (execute the scope
+    yourself and say so) is the standard response.
+47. **The directory layer itself rots into squats that 200** (measured, Hamilton:
+    informationhamilton.ca AND incommunities.ca — the claimed operator of 211 Central South —
+    both re-registered as casino-affiliate pages returning healthy 200s). Never cite a
+    directory domain without a body check, and strip operator attributions that rest only on
+    squatted or fake-200 sources.
+48. **A copyright-year footer is not a currency signal in either direction** (measured twice in
+    one batch: ESCO © 2022 with wp-json modified 2026-06-01; CHHA © 2021 with home modified
+    2026-08-13). wp-json publish/modify timestamps are the cheap first-party dated artifact on
+    any WordPress site — check them before ruling currency or placing a PHONE call.
