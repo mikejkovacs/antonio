@@ -515,3 +515,86 @@ alert about painting a staircase**, not a date on the accessibility content. **S
 currency.** This is the third distinct way a "date on the page" has misled on this run, after
 `york.ca`'s `Last-Modified: <now>` header and the Islanders' league-calendar-vs-club-date confusion.
 **A date is evidence of currency only when it is attached to the CONTENT being cited.**
+
+## CS-6. The French school-board rows — **APPLY as NEW YORK ROWS · do NOT widen (§4A)**
+
+**Carried, read today:** `loc_csviamonde_specialed` and `loc_cscmonavenir_specialed` both have
+`serves_municipalities` = **`Hamilton`** — while their own fields say otherwise:
+`service_system_region` = *"Region-wide (Ontario peninsula / Greater Golden Horseshoe)"* and
+*"Region-wide (Niagara to Peterborough)"*, and both `notes` say Hamilton is **within** the territory
+rather than being it. **York sits inside both descriptions on the rows' own words**, so a
+geography-matched retrieval for a York francophone family misses them.
+
+**Both boards' York pages were loaded first-party today** — the step the finder flagged as not done:
+- **CS Viamonde: 2 York schools**, both in **Richmond Hill**, addresses and phones captured.
+- **CSC MonAvenir: 7 York schools across 5 municipalities.** ⚠ **The register's Y264 lists only 6 —
+  it misses École secondaire de l'Ascension, Vaughan.**
+
+**⭐ And the decisive evidence for NEW ROWS rather than widening is the boards' own office lists.**
+MonAvenir publishes *"Toronto Siège social / Hamilton Point de service"* — **no York office.** So
+the Hamilton row's address, phone and satellite-office facts are **locally true and would be
+falsified by a catchment widening**. Widening is also a **reclassifying edit and a full §4A gate**
+(precedent: `loc_centre_diverse_learners`). **Two reasons, independent, both pointing the same way.**
+
+**⚠ A transcription defect that proves the point: Y264's stored contact `905-524-2503` IS the
+carried Hamilton row's phone number** — a Hamilton number already transcribed into a York candidate.
+**That is the widening failure happening in miniature, before anyone widened anything.**
+
+**⛔ The one thing the build must not get wrong here:** fixing these by widening the Hamilton rows
+**trips a full §4A gate *and* ships a Hamilton address and phone to a family in Georgina.**
+
+**And do not flatten York's francophone answer** — the two boards are **not symmetric**. Y375
+records MonAvenir delivering a **Classe d'apprentissage alternatif (CAA)** at a named York school;
+**Y378 records that Conseil scolaire Viamonde publishes no disability-specific transition
+programming at all.** A single blanket francophone sentence is wrong for one of them.
+
+---
+
+# The francophone axis — re-driven in the browser, and it holds
+
+**Re-driven first-party today** (e-Laws is a JavaScript application: a fetch returns a shell, not a
+page — the browser lane is mandatory here and was used).
+
+**O. Reg. 272/25 (Designation of Areas), Table item 6: "Regional Municipality of York — City of
+Markham."** Markham is York's **only** FLSA-designated area. **⭐ And the "true in both windows" test
+was executed, not assumed: section 2's 2029 amendments touch items 1, 8, 9, 11, 12, 15, 17 and 24 —
+NOT item 6.** So the statement is true today and after 2029-01-01, and the row can say so without
+hedging.
+
+**O. Reg. 398/93 (Designation of Public Service Agencies) — the sweep's most instructive error, and
+it survives audit.** A place-name scan found three "York" hits (two *North York* garderies and
+*York University* — all Toronto) and concluded no designated agency serves York. **A place-name scan
+answers "is any York-NAMED agency designated?" It cannot answer "does any designated agency SERVE
+York?", because a designation names the AGENCY, not its service area.** Enumerating the schedule
+instead surfaces **three designated agencies delivering into York**:
+- **Ontario Health atHome** — item **158**, **with no scoping clause at all** (verified verbatim);
+- **Centre francophone du Grand Toronto** — item **49**, scoped to four ministries;
+- **Autism Society Ontario** — item **16**, scoped to the Ontario Autism Service Navigation Program,
+  delivered locally from its Richmond Hill office.
+
+**What survives from the original scan and is correct:** run against **agency names** — Blue Hills,
+New Leaf, Kinark, Kerry's Place, YSSN, the three Community Livings, Cedar Centre, Krasman, Reena,
+Southlake, Mackenzie, Oak Valley — the scan returns **zero for all thirteen**. So **"no
+York-headquartered agency is designated" is right.**
+
+**Two corrections to the register's own version, both measured today:**
+- **Item 217 is "Revoked", so there are 216 LIVE items**, not 216 items.
+- **⚠ The e-Laws currency date is now `August 17, 2026`** — both the brief and the register carry
+  **2026-08-14**. A three-day drift on a consolidation date is minor in substance and exactly the
+  kind of stored fact that ages silently.
+
+**⛔ A refuted lead that must not be resurrected:** New Leaf is **not** a designated French-language
+provider serving York. Its *"Parlez-vous français ?"* button opens a hidden popup that **refers
+French speakers to DSO Toronto**, and the independent healthline record lists **Languages: English**.
+**Method rule, and it generalises well beyond francophone work: a French-language REFERRAL NOTICE on
+an agency's site reads, to a keyword sweep, exactly like a French-language SERVICE claim.
+Designation is a legal status — check it against the regulation, never against the presence of
+French on the page.**
+
+**The corrected answer a York francophone family needs:** an area right in **Markham**, **no
+designated agency based in the region**, and **three designated agencies serving into it**, plus
+non-designated local routes (AFRY) and DSO Central East. ⚠ One caveat that must survive into the
+row: CFGT runs York's two French EarlyON sites, but **EarlyON is Ministry of Education funded and
+Education is not in item 49's ministry list** — so the "On y va" provision may sit **outside** the
+designation even though CFGT's MCCSS and MOH services sit inside it. **Encode that as a stated
+uncertainty, not as a resolved fact.**
