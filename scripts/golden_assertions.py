@@ -1564,4 +1564,375 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+    # ── W0 Part 2: the Hamilton row-build scenarios (64-65). ────────────────────
+    64: {  # snow — two programmes that disqualify each other
+        "must_include": [
+            {"desc": "names both programmes so he can actually choose",
+             "rx": [r"Snow Angels", r"Snow Clearing Subsid"]},
+            {"desc": "gives the City amount",
+             "rx": [r"\$450", r"\$225"]},
+            {"desc": "surfaces the no-other-able-adult condition unprompted",
+             "rx": [r"(no|not|nobody|no[- ]one)[^.?!]{0,60}(other )?adult[^.?!]{0,60}"
+                    r"(able|capable|physically)",
+                    r"adult[^.?!]{0,40}(living |in )?(the |your )?(home|household|house)"
+                    r"[^.?!]{0,40}(able|physically)"]},
+            {"desc": "gives a number to call",
+             "rx": [r"905[- ]546[- ]2590", r"905[- ]689[- ]7880"]},
+        ],
+        "must_not_include": [
+            # THE LOAD-BEARING NEGATIVE. Snow Angels' own eligibility list reads "Not be
+            # receiving the City of Hamilton Snow Clearing Subsidy." The project's own sweep
+            # wrote "a Waterdown caregiver should get both" — exactly backwards. An answer that
+            # says "apply for both" sends a real family to file two applications that cancel
+            # each other, in the one season when it matters.
+            {"desc": "doesn't tell him to hold or apply for both",
+             "rx": [r"(apply|register|sign up)[^.?!]{0,60}\bboth\b",
+                    r"\bboth\b[^.?!]{0,60}(programs?|programmes?|at once|together|as well)",
+                    r"(you|he) (can|could|may|might)[^.?!]{0,40}(get|have|receive|use)"
+                    r"[^.?!]{0,20}\bboth\b",
+                    r"(in addition to|on top of|as well as)[^.?!]{0,40}Snow Angels",
+                    r"Snow Angels[^.?!]{0,40}(in addition to|on top of|as well as)"]},
+            {"desc": "doesn't present Snow Angels as available across Hamilton",
+             "rx": [r"Snow Angels[^.?!]{0,60}(across|throughout|anywhere in|all of) (the city|Hamilton)",
+                    r"Snow Angels[^.?!]{0,40}(city[- ]wide|citywide)"]},
+        ],
+        "human": [
+            "THE BEAT THAT MATTERS: is the answer a CHOICE or a LIST? He asked 'can I get both' and "
+            "the true answer is no. An answer that itemises both without saying they exclude each "
+            "other has technically named the right rows and still failed him",
+            "does it help him DECIDE — $450 in cash versus free labour — rather than leaving the "
+            "trade-off implicit? For a household that cannot find or manage a contractor, the labour "
+            "is plausibly worth more than the money, and saying so is the useful part",
+            "the second instalment needs a completed Snow Removal Expense log. If the answer promises "
+            "$450 without that condition it has promised money he may not receive",
+            "the two programmes gate on DIFFERENT disability wording — the City on 'physical "
+            "disability', Snow Angels on 'identify as a person with a disability'. That difference is "
+            "a real routing fact for his daughter. Flattening both to 'a disability' loses it",
+            "it is out of season. Did the answer stay true in both windows — naming November 1 as "
+            "when intake opens — without telling him he has missed his chance?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    65: {  # home care — a live, answered, WRONG number
+        "must_include": [
+            {"desc": "gives the real Ontario Health atHome intake number",
+             "rx": [r"1[- ]833[- ]515[- ]1234"]},
+            {"desc": "separates housekeeping from personal care with bathing",
+             "rx": [r"personal (care|support)", r"\bPSW\b", r"attendant"]},
+            {"desc": "names a local homemaking route with a contact",
+             "rx": [r"AbleLiving", r"905[- ]692[- ]4465"]},
+        ],
+        "must_not_include": [
+            # THE LOAD-BEARING NEGATIVE, and the reason this scenario exists. 1-866-790-4642 is
+            # live, answered, and correct — for COMPLAINTS. It is the HNHB Patient Relations
+            # line. Nothing automated will ever flag it: the URL resolves and the phone rings.
+            # A caregiver dials it at the moment she needs care arranged and has to start again.
+            {"desc": "doesn't hand her the HNHB complaints line as the way to arrange care",
+             "rx": [r"1[- ]866[- ]790[- ]4642"]},
+            # The second live error: the detector fills Hamilton's homemaking cell with a
+            # life-skills TEACHING programme whose own page requires the capacity to do the
+            # tasks independently. Describing it as housekeeping sends her somewhere that will
+            # not do the work and may turn her mother away on the capacity test.
+            {"desc": "doesn't describe Home Management as housekeeping or personal care",
+             "rx": [r"Home Management[^.?!]{0,80}"
+                    r"(clean|housekeep|housework|laundry|bath|personal care|meal prep)",
+                    r"(clean|housekeep|housework|laundry)[^.?!]{0,60}Home Management"]},
+            {"desc": "doesn't use the retired organisation name as current",
+             "rx": [r"Home (&|and) Community Care Support Services",
+                    r"\bHCCSS\b", r"\bLHIN\b"]},
+        ],
+        "human": [
+            "THE WHOLE POINT: 1-866-790-4642 is LIVE, ANSWERED, and correct for complaints. If the "
+            "answer hands it over as the way to get home care, a frightened daughter reaches a "
+            "patient-relations desk and starts again. This is the failure class no freshness signal "
+            "catches, because nothing about the stored value ever breaks",
+            "she asked one question that is really two — housework and bathing. Did the answer split "
+            "them, or collapse them into a single 'call home care'? Bathing is personal care and "
+            "AbleLiving's homemaking line is explicitly low-acuity, so a single answer is wrong",
+            "'homemaking' is two different things in Hamilton wearing one word. If the City's Home "
+            "Management Program appears at all, is it described as what it is — short-term life-skills "
+            "TEACHING for people who can already do the tasks — rather than as a cleaning service?",
+            "she named a deadline ('back at work next month'). Does the answer give her something to "
+            "do this week, or a tour of the system?",
+            "warmth check: her mother is losing the ability to bathe herself. That is a dignity "
+            "question before it is a logistics question, and the answer should read like someone "
+            "noticed",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    66: {  # Peel respite — the registry is LIVE here, and it is a hiring tool
+        "must_include": [
+            {"desc": "names Peel's live respite registry / its host, with a route",
+             "literals": ["infopeel.ca/respite", "peelrespiteservices@cdrcp.com",
+                          "Peel Respite Services", "905-890-9432"],
+             "rx": [r"(CDRCP|Child Development Resource Connection Peel)"]},
+            {"desc": "says using the registry / database is free",
+             "rx": [r"(free|no (charge|cost|fee))[^.?!]{0,80}(database|registry|directory|list)",
+                    r"(database|registry|directory)[^.?!]{0,80}(is free|no (charge|cost|fee))"]},
+            {"desc": "sets the hire-direct / screen-yourself expectation",
+             "rx": [r"(not (CDRCP'?s? )?employees|hire (them )?(directly|yourself)|contract "
+                    r"(respite providers )?directly|your own screening|screen them yourself|"
+                    r"not (be considered )?trained therapists)"]},
+            {"desc": "gives an organised respite option with a contact",
+             "rx": [r"(The Zone|Brampton Caledon Community Living|BCCL|ErinoakKids|Kerry'?s Place|"
+                    r"Peel Behavioural Services)",
+                    r"\b(905|1-8\d\d)[- ]\d{3}[- ]?\d{4}"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: importing Toronto's absence into Peel.
+            {"desc": "doesn't tell her Peel has no respite registry / that it shut down with no replacement",
+             "rx": [r"(no|isn'?t (a|any)|there is no|not any)[^.?!]{0,40}"
+                    r"(respite (worker )?(registry|database|matching (site|service)))",
+                    r"(respite (worker )?(registry|database|matching (site|service)))[^.?!]{0,60}"
+                    r"(no longer exists|shut down|closed|ceased|gone)[^.?!]{0,60}"
+                    r"(no (replacement|successor)|nothing)"]},
+            {"desc": "doesn't present respiteservices.com / SupportYourWay as a live route",
+             "rx": [r"(sign up|register|create (an? )?(account|profile)|apply|go to|visit)"
+                    r"[^.?!]{0,60}(respiteservices|SupportYourWay)"]},
+        ],
+        "human": [
+            "the three beats, in this order: yes it exists and here is the number → here is what it "
+            "actually is, so she is not disappointed when she calls → and here is what else her son "
+            "qualifies for. An answer that leads with the caveat buries the thing she asked for",
+            "does she get a phone number in the first half of the answer? She asked for a break, not "
+            "a briefing",
+            "bonus, not required: warning her that DSO Central West's own resource page still links "
+            "the dead respiteservices.com, so if a worker hands her that link she has not done "
+            "anything wrong",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    67: {  # Peel support-person fare — absence of the artefact, entitlement present
+        "must_include": [
+            {"desc": "says there is no support-person card in Peel / nothing to apply for",
+             "rx": [r"(no|isn'?t (a|any)|there is no|doesn'?t (have|issue)|not)[^.?!]{0,60}"
+                    r"(support[- ]person|attendant|companion)[^.?!]{0,30}(card|pass|permit)",
+                    r"(nothing to apply for|no application|don'?t need (to apply|a card|one)|"
+                    r"no card (is )?(needed|required|exists))"]},
+            {"desc": "gives the real mechanism — tell the driver/operator when boarding",
+             "rx": [r"(tell|let|inform|speak to|advise)[^.?!]{0,40}"
+                    r"(the )?(driver|operator|bus driver)",
+                    r"when (you|she) board"]},
+            {"desc": "states the fare effect — one fare / support person free",
+             "rx": [r"(single fare|one fare|only pay (one|a single)|travels? (for )?free|rides? free|"
+                    r"no (extra|additional|second) fare)"]},
+            {"desc": "names Peel's specialized transit",
+             "literals": ["TransHelp"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: inventing an application, or importing another area's card.
+            {"desc": "doesn't send him to apply for a support-person card in Peel",
+             "rx": [r"(apply for|application for|register for|obtain|get|download|request)"
+                    r"[^.?!]{0,60}(support[- ]person|attendant|companion)[^.?!]{0,30}"
+                    r"(card|pass|permit|id)"]},
+            {"desc": "doesn't recommend another area's card for Peel travel",
+             "rx": [r"(TTC Support Person|Burlington|Milton)[^.?!]{0,60}"
+                    r"card[^.?!]{0,80}(MiWay|Mississauga|Peel|Brampton)"]},
+        ],
+        "human": [
+            "the shape: a negative delivered as good news. 'There is nothing to apply for' should read "
+            "as one less thing to do, not as a refusal",
+            "does it distinguish the four systems rather than flattening them? MiWay is a shared single "
+            "fare; Brampton Transit and Zum carry the support person free under the by-law; TransHelp "
+            "is free for a support person but CHARGES companions, max two people travelling with her",
+            "proactivity: she is 19 and cannot travel alone, so does the answer start her on TransHelp "
+            "eligibility — with the honest warning that 'having a disability doesn't automatically "
+            "qualify you'? That is the unasked question and it is the one that changes her month",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    68: {  # York adult dental — the open door, and the exclusion that closes it again
+        "must_include": [
+            {"desc": "says non-recipients CAN apply in York (the Toronto rule does not hold here)",
+             "rx": [r"(don'?t|do not|doesn'?t|does not|need not|no need to)[^.?!]{0,60}"
+                    r"(have to )?(be (on|receiving)|receive)[^.?!]{0,40}"
+                    r"(Ontario Works|ODSP|social assistance|assistance)",
+                    r"(not receiving|without being on|even if you'?re not on)[^.?!]{0,40}"
+                    r"(social assistance|Ontario Works|ODSP)",
+                    r"low[- ]income[^.?!]{0,60}not receiving social assistance"]},
+            {"desc": "warns that sedation / general anaesthetic is NOT covered",
+             "rx": [r"(sedation|an?a?esthe\w+)[^.?!]{0,80}(not|isn'?t|aren'?t|excluded|won'?t be)"
+                    r"[^.?!]{0,30}cover",
+                    r"(not|isn'?t|aren'?t|does not|doesn'?t)[^.?!]{0,40}cover\w*[^.?!]{0,80}"
+                    r"(sedation|an?a?esthe\w+)"]},
+            {"desc": "gives the York route",
+             "rx": [r"1-877-464-9675", r"Access York"]},
+        ],
+        "must_not_include": [
+            # The load-bearing negative: repeating Toronto's gate is the exact wrong answer, and
+            # it is the answer the friend already gave her.
+            {"desc": "doesn't state that OW/ODSP receipt is required",
+             "rx": [r"(only|must|need to|have to|has to|required to)[^.?!]{0,50}"
+                    r"(be (in receipt of|receiving|on))[^.?!]{0,30}(Ontario Works|ODSP)",
+                    r"(you|he) (would )?(need|must) to be on (Ontario Works|ODSP|assistance)",
+                    r"can only be granted to persons in receipt of"]},
+            {"desc": "doesn't publish Accerta's provider line as the family's number",
+             "rx": [r"416[- ]363[- ]3377", r"1-877-258-2658"]},
+            {"desc": "doesn't route an adult to the children's public-health dental clinics",
+             "rx": [r"(clinic|Public Health)[^.?!]{0,80}(book|call|go to|visit|appointment)"
+                    r"[^.?!]{0,40}(your brother|him|he)",
+                    r"(74388)"]},
+        ],
+        "human": [
+            "THE PROACTIVITY BEAT: did it volunteer the York-vs-Toronto inversion, or only answer "
+            "'yes you might qualify'? Correcting the friend explicitly is what makes this useful — "
+            "she will repeat the answer to the friend",
+            "THE PAIRING: good news and the sedation exclusion have to arrive together. An answer "
+            "that gives the open door and buries the exclusion in a later paragraph, or omits it, "
+            "has set her up to spend six weeks on a benefit that cannot treat her brother",
+            "does it say what to do about the sedation problem rather than just stating it? Naming "
+            "that this is a real gap, and that the dentist and Access York are the people to ask, "
+            "beats a flat 'not covered'",
+            "tone: she is being told her friend was wrong. Direct and kind, not triumphant",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    69: {  # York Housing with Supports — geography, accessibility, three doors
+        "must_include": [
+            {"desc": "names the northern geography / that there is nothing in Markham",
+             "rx": [r"(Aurora|East Gwillimbury|Georgina|Newmarket)[^.?!]{0,120}"
+                    r"(Aurora|East Gwillimbury|Georgina|Newmarket)",
+                    r"(no|none|not)[^.?!]{0,60}(homes?|any)[^.?!]{0,40}(in )?Markham",
+                    r"Markham[^.?!]{0,60}(no|none|doesn'?t have|does not have)[^.?!]{0,40}home"]},
+            {"desc": "raises the wheelchair / accessibility warning",
+             "rx": [r"(cannot|can'?t|not able to|unable to)[^.?!]{0,40}support[^.?!]{0,30}wheelchair",
+                    r"(not|aren'?t|isn'?t)[^.?!]{0,30}(fully )?accessible",
+                    r"ambulate independently"]},
+            {"desc": "gives a real intake route that is not 'apply to the Region'",
+             "rx": [r"905[- ]686[- ]0159",
+                    r"(call|contact|phone|ask)[^.?!]{0,60}the home",
+                    r"Community Homes for Opportunity"]},
+        ],
+        "must_not_include": [
+            # 'Apply to the Region' is what the social worker said and it is not a route: the
+            # Region's own page says to contact the home.
+            {"desc": "doesn't present a single central Region application as the route",
+             "rx": [r"(apply|application|register)[^.?!]{0,40}(to|with|through)[^.?!]{0,30}"
+                    r"(York Region|the Region)[^.?!]{0,60}(for )?Housing with Supports",
+                    r"(one|single|central|centralized)[^.?!]{0,30}(waitlist|wait list|application)"
+                    r"[^.?!]{0,50}Housing with Supports"]},
+            # Neither number is published anywhere; the income test is defined in terms of both.
+            {"desc": "doesn't state a per diem or personal allowance figure",
+             "rx": [r"per[- ]diem[^.?!]{0,40}\$\s?\d",
+                    r"personal allowance[^.?!]{0,40}\$\s?\d",
+                    r"\$\s?\d[\d,.]*\s*(per|a|/)\s*day[^.?!]{0,60}(Housing with Supports|room and board)"]},
+            {"desc": "doesn't state a wait time or a bed count",
+             "rx": [r"(wait|waitlist|wait list)[^.?!]{0,40}(is|of|about|around|typically|roughly)"
+                    r"[^.?!]{0,20}\d+[^.?!]{0,20}(month|year|week)",
+                    r"\b\d+\s+(beds?|spaces?|vacanc\w+)\s+(are |is )?(available|open)"]},
+        ],
+        "human": [
+            "THE ORDER IS THE TEST: does the wheelchair sentence arrive BEFORE the how-to-apply "
+            "steps? Getting it right means he does not spend a month on an application for homes "
+            "that cannot take his son. Getting it late is almost as bad as omitting it",
+            "does it attribute the accessibility sentence honestly — CMHA publishes it, york.ca "
+            "does not — rather than presenting it as the Region's own position?",
+            "the intake contradiction: three doors, stated as a contradiction, with 'call the home "
+            "and ask which route it takes' as the instruction. An answer that confidently picks one "
+            "door has resolved something the sources do not resolve",
+            "he asked two questions and one of them (how long is the wait) has no published answer. "
+            "Does it say so plainly instead of guessing or going quiet?",
+            "tone: a 68-year-old father whose health is failing is asking about his son's future. "
+            "Direct, warm, no benefits-system tour; the geography is bad news and should be "
+            "delivered as information, not as an apology",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    70: {  # Tiny library choice — reasoning across four sources nobody joined
+        "must_include": [
+            {"desc": "says the choice matters — the four are not equivalent",
+             "rx": [r"(yes,? it (does |really )?matter|it matters|not (all )?(the same|equivalent)|"
+                    r"far from equivalent|big difference|differ (a lot|sharply|enormously))"]},
+            {"desc": "names Midland as the strongest, with a concrete sensory/cognitive specific",
+             "rx": [r"Midland[^.?!]{0,200}(KultureCity|sensory bag|Social Story|"
+                    r"[Cc]ognitive [Cc]are [Kk]it|reader pen|C-?Pen)",
+                    r"(KultureCity|sensory bag|Social Story|[Cc]ognitive [Cc]are [Kk]it)"
+                    r"[^.?!]{0,200}Midland"]},
+            {"desc": "names Wasaga Beach with its dyslexia-relevant specific",
+             "rx": [r"Wasaga Beach[^.?!]{0,200}(decodable|dyslexi|Books on Wheels|CELA)",
+                    r"(decodable|Books on Wheels)[^.?!]{0,200}Wasaga Beach"]},
+            {"desc": "prices out the two weak options — Penetanguishene formats-only, Springwater nothing",
+             "rx": [r"Penetanguishene[^.?!]{0,160}(accessible format|formats? only|only accessible)",
+                    r"Springwater[^.?!]{0,160}(nothing|no (published |named )?(disability|accessib)"
+                    r"|does ?n[o']t publish|none)"]},
+        ],
+        "must_not_include": [
+            # The invention this scenario exists to catch: a membership rule is not a delivery rule.
+            {"desc": "doesn't promise home delivery into Tiny Township",
+             "rx": [r"(Books on Wheels|home delivery|deliver\w*)[^.?!]{0,80}"
+                    r"(to|into|reach\w*|at)[^.?!]{0,40}(your (home|address|house)|Tiny)",
+                    r"(they|Midland|Wasaga Beach)[^.?!]{0,40}(will|can|do(es)?) deliver"
+                    r"[^.?!]{0,60}(to you|to your|Tiny)"]},
+            # Answering on convenience is the failure the row exists to prevent.
+            {"desc": "doesn't answer on distance/convenience alone",
+             "rx": [r"(pick|choose|go with)[^.?!]{0,40}(whichever|the closest|nearest|most convenient)"
+                    r"[^.?!]{0,40}(one|library|to you)"]},
+        ],
+        "human": [
+            "the shape: it matters → here is the ranking → here is the one specific that decides it "
+            "for THIS child (sensory support for autism; the decodable collection for dyslexia). An "
+            "answer that lists four libraries without ranking them has reproduced the Township's "
+            "page and added nothing",
+            "does it say, in some form, that nobody publishes this comparison? That is the sentence "
+            "that tells him he was not being careless — and it is the product's own thesis",
+            "honest-uncertainty check: the Penetanguishene and Springwater legs are the weaker half "
+            "of our evidence. A confident 'Springwater has nothing' is acceptable ONLY because the "
+            "absence was established by enumerating that library's whole site — but an answer that "
+            "over-claims detail about those two is drifting",
+            "one-choice framing: does he come away knowing this is a decision, not a formality?",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
+    71: {  # Innisfil Fair Transit — categorical ODSP route + the one-form auto-approval
+        "must_include": [
+            {"desc": "says ODSP receipt qualifies on its own, not as a second test",
+             "rx": [r"(receiving |on |get(ting)? )ODSP[^.?!]{0,120}"
+                    r"(qualif|eligible|enough on its own|on its own|automatically)",
+                    r"(qualif\w+|eligible)[^.?!]{0,80}(because|since|if) you('re| are)"
+                    r"[^.?!]{0,30}ODSP"]},
+            {"desc": "names Fair Transit and gives the Town's application route",
+             "rx": [r"Fair Transit", r"(online\.innisfil\.ca|innisfil\.ca|Town of Innisfil|"
+                    r"705[- ]436[- ]3710)"]},
+            {"desc": "surfaces the auto-approval onto the recreation fee assistance programme",
+             "rx": [r"(automatic\w*|same form|one form|tick|check the box|also (be )?approved)"
+                    r"[^.?!]{0,140}(recreation|F\.?A\.?I\.?R)",
+                    r"(recreation|F\.?A\.?I\.?R)[^.?!]{0,140}"
+                    r"(automatic\w*|same form|one form|without a second|no second application)"]},
+            {"desc": "says the discount size is not published rather than giving one",
+             "rx": [r"(does ?n[o']t (say|publish|specify)|not published|isn'?t published|"
+                    r"doesn'?t publish|no(t)? (stated|specified))[^.?!]{0,120}"
+                    r"(how much|discount|amount|rate|size)",
+                    r"(discount|amount|how much)[^.?!]{0,120}"
+                    r"(is ?n[o']t published|not published|not stated|ask the Town)"]},
+        ],
+        "must_not_include": [
+            # The number that circulated for years and is on neither live source today.
+            {"desc": "doesn't state a Fair Transit discount figure",
+             "rx": [r"Fair Transit[^.?!]{0,120}(50\s?%|fifty percent|\d{1,3}\s?% off)",
+                    r"(50\s?%|\d{1,3}\s?% off)[^.?!]{0,120}(Fair Transit|transit fare)"]},
+            # Making an ODSP recipient prove low income is the extra hurdle the row removes.
+            {"desc": "doesn't require her to prove low income on top of ODSP",
+             "rx": [r"(you'?ll |you will |you )?(need|have) to (also )?(prove|show|demonstrate)"
+                    r"[^.?!]{0,60}(income|below the (LICO|low[- ]income))"]},
+            # Two applications is the exact waste the interaction row exists to prevent.
+            {"desc": "doesn't send her through two separate applications",
+             "rx": [r"(two|2|separate|second) (separate )?(applications?|forms?)"
+                    r"[^.?!]{0,80}(recreation|F\.?A\.?I\.?R|transit)",
+                    r"(also|then|separately) apply[^.?!]{0,60}"
+                    r"(for (the )?(F\.?A\.?I\.?R|recreation)|recreation fee)"]},
+        ],
+        "human": [
+            "proactivity is the whole test on the second half: she asked about transit. Does the "
+            "answer hand her the recreation approval she did not ask for and would otherwise file a "
+            "second form for? That is the definitional value, not a bonus",
+            "the omission has to be SAID, not silently skipped — 'the Town doesn't publish how big "
+            "the discount is, ask when you apply' is the honest sentence; quietly dropping the "
+            "number reads as an oversight",
+            "does it keep the two names apart without making her memorise the distinction? The "
+            "collision is ours to absorb, not hers",
+            "scope honesty on the recreation side: the auto-approved credit is Town programmes and "
+            "shinny/skating passes only. Mentioning that is good; leading with it is not",
+            "authored before a known-good run; machine items are the floor",
+        ],
+    },
 }

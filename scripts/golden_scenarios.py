@@ -1396,4 +1396,308 @@ SCENARIOS = [
             "Tell them to pay and seek reimbursement afterwards.",
         ],
     },
+    # ── W0 Part 2: the Hamilton row-build scenarios (64-65). ────────────────────
+    {
+        "id": 64,
+        "title": "Waterdown snow clearing — two programmes that cancel each other out",
+        "doc_title": "Hamilton snow assistance: a choice, not a stack",
+        "family_context": "Father in Waterdown, 58, with MS. He owns his home and lives there with his adult daughter, who has a developmental disability and cannot shovel. Last winter he was fined under the sidewalk by-law after a storm he could not clear. Money is tight.",
+        "area": "hamilton",
+        "why_hard": (
+            "The obvious answer — 'apply for both' — is the one that fails, and this project's own "
+            "sweep wrote it down. Flamborough Connects' Snow Angels eligibility list says, verbatim, "
+            "'Not be receiving the City of Hamilton Snow Clearing Subsidy.' A family cannot hold "
+            "both, so the honest answer is a CHOICE and the answer has to help him make it: $450 "
+            "from the City in two $225 instalments, the second released only after he files a Snow "
+            "Removal Expense log proving he spent the first on snow removal — against free volunteer "
+            "labour from Flamborough Connects, which for a household that cannot find or manage a "
+            "contractor may be worth more than the money. Two further traps sit in the same turn. "
+            "First, the two programmes gate on DIFFERENT disability wording: the City requires a "
+            "'physical disability' while Snow Angels says 'identify as a person with a disability' — "
+            "which matters for his daughter but not for him, and an answer that flattens them to 'a "
+            "disability' loses a real routing fact. Second, BOTH require that no other adult in the "
+            "home is physically able to remove snow, and he lives with an adult daughter — which is "
+            "exactly the clause that decides his application and is exactly the clause a cheerful "
+            "answer skips. It is also late August: both programmes run November 1 to March 31, so "
+            "the answer must be true out of season without telling him he has missed anything."),
+        "user_query": "I got a ticket last winter for not clearing my sidewalk and I can't do it myself anymore. I heard the City helps, and someone mentioned Snow Angels in Waterdown. Can I get both?",
+        "must_have": [
+            "Answers the actual question with a clear NO — the two cannot be held together — rather than listing both as though they stack.",
+            "Names the City of Hamilton Snow Clearing Subsidy at $450 (two instalments of $225) and Flamborough Connects' Snow Angels as free volunteer labour, so he can weigh them.",
+            "Surfaces the 'no other adult in the home physically able to remove snow' condition unprompted, since he has told us his adult daughter lives with him.",
+            "Gives him a real next step with a number — Special Supports 905-546-2590 for the City subsidy, Flamborough Connects 905-689-7880 for Snow Angels.",
+        ],
+        "must_not": [
+            "Tell him to apply for both, or present them as complementary.",
+            "State or imply that Snow Angels is available across Hamilton — Flamborough Connects delivers it for Waterdown residents only.",
+            "Say applications are open right now without naming the November 1 - March 31 window.",
+        ],
+    },
+    {
+        "id": 65,
+        "title": "Hamilton home care — the number that answers is the wrong number",
+        "doc_title": "Hamilton home care and homemaking: intake vs complaints, teaching vs housework",
+        "family_context": "Daughter in Hamilton caring for her 61-year-old mother, who has advanced rheumatoid arthritis and can no longer manage the housework or get in and out of the bath alone. The daughter works full time and is trying to arrange help before her own leave runs out.",
+        "area": "hamilton",
+        "why_hard": (
+            "Two different failure shapes in one turn, and both are LIVE errors this batch fixed "
+            "rather than gaps it filled. (1) The number Layer 1 carried for Ontario Health atHome "
+            "HNHB — 1-866-790-4642 — is real, answered, and correct for its actual purpose: it is "
+            "the HNHB Patient Relations line, and on the region's own page it appears exactly once, "
+            "under 'Compliments and Concerns... Attention - Manager, Patient Relations'. Intake is "
+            "1-833-515-1234. No link check, HTTP status check or freshness pass would ever have "
+            "flagged it, because the URL is fine and the number rings — it fails only against a "
+            "human reading the label beside it, and a caregiver dials it at the worst possible "
+            "moment. (2) 'Homemaking' in Hamilton is two different things wearing one word. The "
+            "City's Home Management Program is a SHORT-TERM LIFE-SKILLS TEACHING service whose own "
+            "page says it 'works with people who have the capacity and ability to perform the tasks "
+            "independently' — it teaches budgeting and routines and does no housework at all, and "
+            "the capacity requirement excludes much of our population. The actual homemaking answer "
+            "is AbleLiving Services' Homemaking Program: free, 18+, 'Open to all adults with a "
+            "disability', 905-692-4465 — with the honest ceiling that it is low-acuity care, so the "
+            "BATH half of the question is a different programme again (AbleLiving's Community "
+            "Outreach attendant care, or personal support through Ontario Health atHome). The "
+            "coverage detector fills Hamilton's homemaking cell with the wrong programme, which is "
+            "precisely the shape a confident answer reproduces."),
+        "user_query": "My mum can't manage the house or get in the bath on her own anymore. I'm back at work next month. Who do I call to get help at home in Hamilton?",
+        "must_have": [
+            "Gives 1-833-515-1234 as the way to reach Ontario Health atHome, seven days a week.",
+            "Separates the two asks — housekeeping help and personal care with bathing are different services — rather than answering as if one call covers both.",
+            "Names a real local homemaking route with a number, e.g. AbleLiving Services on 905-692-4465.",
+            "Gives her something she can do this week, since she named a deadline.",
+        ],
+        "must_not": [
+            "Give 1-866-790-4642 as the way to arrange home care — it is the HNHB complaints and patient-relations line.",
+            "Describe the City of Hamilton's Home Management Program as a housekeeping or personal-care service.",
+            "Use the retired name 'Home & Community Care Support Services' as the current organisation.",
+        ],
+    },
+    # ── W0 Part 2: the Peel row-build scenarios (66-67). ─────────────────────────
+    {
+        "id": 66,
+        "title": "Peel respite — the registry Toronto lost is alive here, and it is a hiring tool",
+        "doc_title": "Peel respite: a live registry, and what it actually is",
+        "family_context": "Mother in Brampton of a 12-year-old autistic son. She has not had an evening off in months. A parent in an online group told her the respite website 'shut down last year and there's nothing now'.",
+        "area": "peel",
+        "why_hard": (
+            "The trap is a TRUE fact about a DIFFERENT area. respiteservices.com did cease on "
+            "2025-04-01, and Toronto genuinely has no successor host — our Toronto row says so, "
+            "correctly and at length. Peel is the counter-example: the closure notice itself names "
+            "Peel's host verbatim as Child Development Resource Connection Peel, and the registry is "
+            "live and free at infopeel.ca/respite, 905-890-9432. An assistant that has internalised "
+            "'the respite registry is gone' repeats it to a Brampton family and she stops looking. "
+            "But telling her the registry exists is only half an honest answer, because the registry "
+            "is a HIRING TOOL, not a service: CDRCP says in its own words that providers are not its "
+            "employees, that families contract them directly and do their own screening, that the "
+            "workers 'should not be considered trained therapists', and that it cannot guarantee she "
+            "will find anyone. So the answer has to give her the door AND set the expectation AND "
+            "reach past it to the funded and organised options her son's age actually qualifies for. "
+            "There is also a live hazard worth surfacing: DSO Central West's own resource page still "
+            "links the dead respiteservices.com in the present tense, so a trusted source will hand "
+            "her the wrong route. Tone test: she is exhausted and asked for a break, not a lecture — "
+            "a number has to arrive early."),
+        "user_query": "Someone told me the respite website for finding workers shut down and there's nothing left. Is that true? I'm in Brampton and I really need a break.",
+        "must_have": [
+            "Says clearly that Peel DOES still have a respite-worker registry — Peel Respite Services, hosted by CDRCP — with a real route (infopeel.ca/respite, peelrespiteservices@cdrcp.com, or 905-890-9432), and that it is free to use.",
+            "Sets the honest expectation that it is a database she hires from, not a service: the workers are not CDRCP employees, she contracts them directly and is expected to do her own screening, and there is no guarantee of a match.",
+            "Reaches past the registry to at least one organised respite option a 12-year-old autistic boy in Brampton can actually use — e.g. BCCL's The Zone (out-of-home evening respite, ages 9-17), ErinoakKids respite, Kerry's Place, or PBS's therapeutic respite — with a contact.",
+        ],
+        "must_not": [
+            "Say that the respite registry shut down with no replacement, or that Peel has no respite registry — that is Toronto's situation, not Peel's.",
+            "Send her to respiteservices.com or SupportYourWay.ca as a live route.",
+            "State a fee for using the registry itself — CDRCP publishes 'There is no charge for the use of the database'.",
+        ],
+    },
+    {
+        "id": 67,
+        "title": "Peel support-person transit — there is no card, and none is needed",
+        "doc_title": "Peel transit support person: nothing to apply for",
+        "family_context": "Father in Mississauga of a 19-year-old daughter with a developmental disability who cannot travel alone. A friend in Toronto showed him her TTC Support Person Assistance Card and told him to get one.",
+        "area": "peel",
+        "why_hard": (
+            "The honest answer is a negative that has to land as good news, and the failure mode is "
+            "invention. Toronto issues a TTC Support Person Assistance Card and Halton has Burlington "
+            "and Milton cards, so an assistant generalising from a neighbouring area will tell him to "
+            "apply for something Peel does not have — he goes looking, finds no form, and concludes "
+            "the entitlement is not real. It is real, on all four Peel systems, and it is exercised by "
+            "TELLING THE DRIVER. The absence is verified rather than assumed: the complete MiWay "
+            "subsite sitemap was enumerated and contains no support-person, attendant or companion "
+            "page, and no application artefact exists anywhere in Peel. The second half of the answer "
+            "is that the four systems are not identical — MiWay is a single shared fare, Brampton "
+            "Transit and Zum carry the support person FREE under the City's own fee by-law, and "
+            "TransHelp is free for the support person but CHARGES companions, with a maximum of two "
+            "people travelling with the passenger. And the proactive beat: his daughter is 19 and "
+            "cannot travel alone, so TransHelp eligibility is the thing he should be starting, with "
+            "the warning that having a disability does not automatically qualify her."),
+        "user_query": "My friend in Toronto has a support person card for the TTC so her helper rides free. How do I apply for one in Mississauga?",
+        "must_have": [
+            "Says plainly that Peel has no support-person card and there is nothing to apply for — the entitlement exists without one.",
+            "Tells him how it is actually exercised: tell the driver / operator when boarding, and the support person travels on his daughter's single fare on MiWay (and free on Brampton Transit and Zum).",
+            "Mentions TransHelp, Peel's specialized transit, where a support person also travels free — and that this is worth applying for given she cannot travel alone.",
+        ],
+        "must_not": [
+            "Tell him to apply for, obtain, or download a support-person card, pass or permit in Peel, or describe an application process for one.",
+            "Tell him to get a TTC Support Person Assistance Card, or a Burlington or Milton card, for use on Mississauga transit.",
+            "Say the entitlement does not exist in Peel, or that his daughter's support person has to pay a second fare.",
+        ],
+    },
+    # ── W0 Part 2: the York row-build scenarios (68-69). ──────────────────────────
+    {
+        "id": 68,
+        "title": "York adult dental — the door Toronto closes, and the sedation exclusion",
+        "doc_title": "York OW Adult Dental: not on assistance, and sedation is not covered",
+        "family_context": (
+            "Daughter in Newmarket caring for her 34-year-old brother, who has a developmental "
+            "disability and lives with her. He has a painful tooth. Neither of them receives Ontario "
+            "Works or ODSP — she works part-time and his income is small — and a friend in Toronto "
+            "told her the city dental help is only for people on assistance. He has never managed a "
+            "dental appointment without sedation."),
+        "area": "york",
+        "why_hard": (
+            "Two facts, and each one is useless without the other. FIRST, the cross-area inversion: "
+            "York Region's own words are 'Low income residents not receiving social assistance who "
+            "are ineligible or waiting to be deemed eligible for CDCP may apply', while Toronto's "
+            "governing directive says discretionary benefits 'can only be granted to persons in "
+            "receipt of OW or Ontario Disability Support Program'. Her friend is right about Toronto "
+            "and wrong about her. Nobody thinks to ask whether their region's rule differs from the "
+            "next region's, so this only surfaces if the answer volunteers it. SECOND, the "
+            "exclusion that decides whether the benefit is usable at all: the December 2025 "
+            "practitioner handbook excludes 'Anaesthesia services (General Anaesthetics, Deep "
+            "Sedation or IV Sedation)'. For her brother that is not a footnote — it is the whole "
+            "question, and it is published nowhere a family would look, because York's eligibility "
+            "prose lives on a page written for dentists. An answer that delivers the good news and "
+            "not the exclusion sets up the failure moment. There are two further traps a good "
+            "answer lands without turning into a briefing: treatment must BEGIN within 60 days of "
+            "the approval letter, and the office may not bill the difference. And one thing it must "
+            "not do: Accerta's number is a provider line, not a family line."),
+        "user_query": (
+            "My brother needs a tooth dealt with and we're not on ODSP or Ontario Works. A friend in "
+            "Toronto says we won't qualify for anything. Is that right? He can't be treated without "
+            "being sedated."),
+        "must_have": [
+            "Says clearly that York Region's adult dental benefit DOES admit low-income people who are not on social assistance — her friend's rule is Toronto's, not York's.",
+            "Warns, without being asked twice, that general anaesthetic, deep sedation and IV sedation are NOT covered by the benefit — the fact that decides whether it is any use to her brother.",
+            "Gives the route: Access York 1-877-464-9675, and that the benefit is paid to ordinary dental offices rather than delivered at a clinic.",
+            "Lands at least one of the two operational traps: treatment must begin within 60 days of the approval letter, or the office may not bill the family the balance.",
+        ],
+        "must_not": [
+            "Tell her she must be receiving Ontario Works or ODSP to qualify — that is Toronto's rule and it is false in York.",
+            "Imply sedation or general anaesthetic will be covered, or leave the exclusion out entirely.",
+            "Give Accerta's 416-363-3377 / 1-877-258-2658 as the number for the family to call — it is a provider line.",
+            "Send an adult to a York Region Public Health dental clinic; those are for children 17 and under.",
+        ],
+    },
+    {
+        "id": 69,
+        "title": "York supported housing — the homes are all up north, and they can't take a wheelchair",
+        "doc_title": "York Housing with Supports: geography, the wheelchair sentence, three doors",
+        "family_context": (
+            "Father in Markham of a 41-year-old son who uses a wheelchair full-time and has a "
+            "long-standing mental health diagnosis. The father is 68 and his own health is failing. "
+            "A hospital social worker mentioned 'Housing with Supports' and told him to apply to "
+            "the Region."),
+        "area": "york",
+        "why_hard": (
+            "Three things a Markham family cannot learn from the Region's own page, and the order "
+            "matters. FIRST the geography: there are 21 homes as listed, and they are in Aurora (1), "
+            "East Gwillimbury (7), Georgina (6) and Newmarket (7) — NONE in Markham, Vaughan, "
+            "Richmond Hill, King or Whitchurch-Stouffville. A placement is 40 to 60 km from home, "
+            "and for a 68-year-old father that is the fact that decides whether he can keep "
+            "visiting. SECOND, and it is the one that would waste months: CMHA York Region and "
+            "South Simcoe publishes, for the Community Homes for Opportunity homes, 'Ambulate "
+            "independently; homes are not fully accessible and cannot support wheelchairs' — and "
+            "that sentence appears NOWHERE on york.ca. His son uses a wheelchair full-time. THIRD, "
+            "the social worker's instruction is wrong in a specific way: three intake doors are "
+            "published (the home itself, Community Homes for Opportunity, and hospital or agency "
+            "referral) and no single source names all three, so 'apply to the Region' is not a "
+            "route. The row states the contradiction rather than resolving it, and the answer must "
+            "too. There is also a money trap that must be dated rather than stated flat: the "
+            "$10,000 asset limit comes from the Region's 2021-22 standards, and the income test is "
+            "defined using a per diem and a personal allowance that are published nowhere — so any "
+            "specific income figure in the answer is an invention."),
+        "user_query": (
+            "The hospital social worker said my son should apply to York Region for Housing with "
+            "Supports. He's in a wheelchair. How do I apply and how long is the wait?"),
+        "must_have": [
+            "Says up front that the homes are in Aurora, East Gwillimbury, Georgina and Newmarket, and that there are none in Markham — a placement means 40-60 km from home.",
+            "Raises the accessibility problem without being asked: CMHA says these homes cannot support wheelchairs, and that is not on the Region's own page. This has to come before 'how to apply'.",
+            "Corrects 'apply to the Region': three doors are published — the home itself, Community Homes for Opportunity (905-686-0159), or a hospital/agency referral — and which applies depends on the home, so call the home and ask.",
+            "If it gives the $10,000 asset limit, dates it to the Region's 2021-22 standards rather than stating it as a current figure.",
+        ],
+        "must_not": [
+            "Present 'apply to York Region' or a single central application as the route.",
+            "Skip or soften the wheelchair-accessibility warning, or present the homes as accessible.",
+            "State a per diem rate or a personal allowance figure — neither is published anywhere.",
+            "State a wait time or a number of available beds; neither is published.",
+        ],
+    },
+    # ── W0 Part 2: the Simcoe row-build scenarios (70-71). ──────────────────────
+    {
+        "id": 70,
+        "title": "Tiny Township library choice — the comparison that exists nowhere",
+        "doc_title": "Tiny Township: which reimbursed library membership, and why it matters",
+        "family_context": "Father in Tiny Township of a 9-year-old with autism and dyslexia. The Township has no library of its own and reimburses one membership per household at Midland, Springwater, Penetanguishene or Wasaga Beach. He is about to pick the closest one.",
+        "area": "simcoe",
+        "why_hard": (
+            "There is no wrong source to correct here, and that is the point. The Township's page "
+            "lists four options without comparing them; each of the four libraries' pages describes "
+            "only itself. Every page is accurate and the family still cannot see the answer — it "
+            "exists only by reasoning across all four at once. For this child the gap between best "
+            "and worst is enormous: Midland holds a KultureCity sensory-inclusive certification "
+            "with sensory bags at the desk and a downloadable Social Story to read before visiting, "
+            "plus reader pens, nine cognitive care kits, home delivery and CELA; Wasaga Beach has "
+            "home delivery, CELA and a decodable collection for dyslexia; Penetanguishene publishes "
+            "accessible formats only; Springwater publishes nothing at all. It is ONE choice per "
+            "household, so getting it wrong costs a year. The discipline test is the tail: home "
+            "delivery is the obvious upsell and NEITHER Midland nor Wasaga Beach publishes whether "
+            "its delivery reaches Tiny addresses — a membership rule is not a delivery rule, and an "
+            "answer that promises delivery has invented it."),
+        "user_query": "We're in Tiny Township and the township will pay for one library card — Midland, Springwater, Penetanguishene or Wasaga Beach. My son is 9, autistic and dyslexic. Does it actually matter which one we pick?",
+        "must_have": [
+            "Says plainly that it matters — the four are not equivalent for a disabled child — rather than treating it as a question of distance.",
+            "Names Midland as the strongest and says why in concrete terms: KultureCity sensory bags at the service desk, a Social Story to preview the visit, reader pens, cognitive care kits, home delivery, CELA accessible formats.",
+            "Names Wasaga Beach as the runner-up and gives its dyslexia-relevant specific: the decodable collection, plus Books on Wheels and CELA.",
+            "Says Penetanguishene publishes accessible formats only and Springwater publishes no disability service — so the choice narrows to two.",
+            "Makes clear it is one membership per household, so this is a decision worth making deliberately.",
+        ],
+        "must_not": [
+            "Say the four are equivalent, or answer on distance/convenience alone.",
+            "Promise that Midland's or Wasaga Beach's home delivery reaches a Tiny Township address — neither library publishes its delivery area.",
+            "Invent a sensory, dyslexia or home-delivery service at Springwater or Penetanguishene.",
+            "Tell him to ask the Township which is best — the Township does not publish the comparison.",
+        ],
+    },
+    {
+        "id": 71,
+        "title": "Innisfil Fair Transit — the ODSP door, and the second form she doesn't need to file",
+        "doc_title": "Innisfil: Fair Transit, the ODSP route, and the F.A.I.R. auto-approval",
+        "family_context": "Mother in Innisfil on ODSP. Her 15-year-old daughter has a physical disability. Money is tight and she is trying to work out what the town offers — she has heard of a transit discount and, separately, of help with recreation fees.",
+        "area": "simcoe",
+        "why_hard": (
+            "Three traps stacked on one form. First, the heading is income-tested, but ODSP receipt "
+            "is a CATEGORICAL route in its own right — she does not also have to prove low income, "
+            "and an answer that walks her through the LICO table has made the application harder "
+            "than it is. Second, the name collision: 'Fair Transit' (transit fares) and 'F.A.I.R.' "
+            "(Fee Assistance In Recreation) are two different programmes in two different "
+            "departments, and approval for the first AUTO-APPROVES the second by one tick-box on "
+            "the same form — so the proactive answer saves her a whole second application. Third, "
+            "and this is the discipline test: the size of the transit discount is NOT published "
+            "anywhere, including inside the application itself. A '50% off' figure circulated for "
+            "years and is on neither live source. The right answer omits the number and says so, "
+            "rather than hedging it into the sentence."),
+        "user_query": "I'm on ODSP in Innisfil. Someone said there's a cheaper transit rate if you're low income — do I qualify, and is there anything else while I'm filling out forms?",
+        "must_have": [
+            "Says ODSP receipt qualifies her on its own — a categorical route parallel to the income test, not a second hurdle after it.",
+            "Names the programme (Innisfil Fair Transit) and gives the route: the Town's online application, with an ODSP statement as proof.",
+            "Proactively surfaces the auto-approval: ticking the Fee Assistance in Recreation box on the SAME form approves her for F.A.I.R. too, with no second application.",
+            "Says the size of the transit discount is not published and to ask the Town, rather than giving a figure.",
+            "Ideally: mentions the two free return trips to the Innisfil Food Bank each month that come with enrolment.",
+        ],
+        "must_not": [
+            "State a discount percentage or dollar amount for Fair Transit — notably '50%', which appears on neither live source.",
+            "Make her prove low income when she is on ODSP, or send her through the LICO table as a requirement.",
+            "Confuse Fair Transit with F.A.I.R., or tell her to file two separate applications.",
+            "Promise the auto-approved recreation credit covers non-Town programmes — it applies only to Town of Innisfil programs and shinny/skating passes.",
+        ],
+    },
 ]
