@@ -565,6 +565,37 @@ the pages themselves — Innisfil Home Library **705-431-7410**, Wasaga Beach **
 | B6 | BWG Inclusion Coordinator (S034) | **905-775-7529 ext. 8307** | "What is the additional fee for one-to-one Inclusion support, on top of the general camp registration fee, for the one week per child that is available?" |
 | B7 | County of Simcoe LINX | **1-866-893-9300 ext. 1210** | "May a City of Barrie or City of Orillia resident **hold** a LINX Support Person Card, or is the card only issued to residents of the sixteen member municipalities? The eligibility sentence states a functional test and no residency test, but Barrie and Orillia residents are called 'outside the service area' for LINX Specialized Transit." |
 
+## Cluster C additions (providers), 2026-08-20
+
+| # | Who | Number | Exact question |
+|---|---|---|---|
+| C1 | **Alliston Lions Club** — Health & Welfare Committee | **705-435-4012, press 2** | "Does the Health and Welfare Committee still lend wheelchairs, walkers and bathroom equipment? What deposit do you take, and how do I book an appointment?" *(the loan service is absent from the homepage; the site's newest dated item is May 2025 — no dated currency evidence)* |
+| C2 | **Deaf Access Simcoe Muskoka** | **705-728-3577** (TTY 705-728-3599) | "Your website shows two Barrie addresses — 11 Victoria Street Suite 214 and 20 Anne St. South Unit 9. Which one do people come to?" *(both live today in the EN and FR footers, identical phones — omit the street until settled)* |
+| C3 | **Brain Injury Services Muskoka Simcoe** | **705-734-2178** | "Your contact page says 121 Wellington Street West and your FAQ says 21 Essa Rd. Which is the main office?" *(conflict confirmed live on two pages today)* |
+| C4 | **Empower Simcoe** — Respite Coordinator | **705-726-9082 ext. 2259** | "What is the current daily rate for Residential Respite and what area does it cover? And is your Orillia day site at 35 West Street or 4 King Street — your website says both, two paragraphs apart." |
+| C5 | **Empower Simcoe** — Purchased Services | **705-726-9082** / feeforservice@empowersimcoe.ca | "What does each Purchased Services programme cost now, and can I pay with Passport or Special Services at Home? Your site lists the programmes but no longer shows prices." *(the register's five prices are gone from the live page — they were third-party sourced)* |
+| C6 | **Orillia Soldiers' Memorial Hospital** — Children's Therapy | **705-325-2201 ext. 6753** (alt. **705-558-2260**) | "The County lists two numbers for Children's Therapy Services. Which do families call, and do all intakes still go through CTN on 1-866-377-0286?" |
+| C7 | **Borden Family Resource Centre** | **705-424-1200 ext. 3994** | "Can a veteran's family or a reservist's family use Special Needs & Inclusion Support? And when a family is posted in, does the Centre help with the fact that provincial waitlist positions don't transfer — do you hold that knowledge or refer it out?" *(this is close-out phone call #4, now with the eligibility half attached: veterans are NOT named in the published eligibility)* |
+| C8 | **Kerry's Place Autism Services** | **1-833-775-3779** | "Do you have a Simcoe office, and where? And is the local number 905-713-6808 or 705-713-6808 — the County lists one and your site lists the other." |
+| C9 | **Independent Living Services Simcoe County** | **705-737-3263** (TTY 705-737-3242) | "Is 705-817-8300 still the intake line? Is there a fee for Personal Support Services? And is Assisted Living a separate program from Personal Support, or one assessment?" |
+| C10 | **CADS Snow Valley** — Ian Duff | snowvalley@cadsontario.ca | "Are the Simcoe programmes running for the 2026/27 season, what does a student pay, and how long is the wait?" |
+
+## Cluster D additions (francophone · SEAC · institutions · library), 2026-08-20
+
+| # | Who | Number | Exact question |
+|---|---|---|---|
+| D1 | **LDAYS — assessment pricing** ⭐ | **905-884-7933 ext. 8** (Madison) / madison.alexandra@ldays.org | "What does a psychoeducational assessment through your Psychology Matters partnership cost, all-in, for a child and for an adult; what does the ASD assessment in the Barrie office cost on top; how long is the current wait; and is any payment plan available given that you state there are no subsidies?" |
+| D2 | **Project Lifesaver — ongoing cost, two live sources disagree** | **705-722-1066 ext. 234** (Alzheimer Society) — cross-check Barrie Police **705-725-7025** | "After the first $500 year, is there any further charge? Your page says '$500 with no additional fees at this time' and Barrie Police's page says '$120 annually or $10 per month' — which is correct today?" |
+| D3 | **SCDSB — the application route** | **705-728-7570**, ask for **Crystal Gronc** | "scdsb.on.ca/inclusiverecreationprograms 404s and Special Education doesn't link to it — what is the working URL or address for the application form, what is the coordinator's email, and when does Fall 2026 registration open?" *(= close-out phone call #3)* |
+| D4 | **LDAYS — 2026 bursary cycle** | **905-884-7933** / info@ldays.org | "Your resources page says applications for 2026 closed August 7 at 3 pm — has the 2026 cycle been awarded, and when does the next open? Are the amounts still $1,000 across the three streams?" |
+| D5 | **Down Syndrome Association of Simcoe County** | **705-817-1019** / info@dsasc.ca | "Both bursaries read 'Applications now closed' — is the 2026-27 cycle opening September 1 with an early-October deadline as before? And confirm the $25 membership-fee waiver process for a family for whom the fee is a barrier." |
+| D6 | **Chigamik — navigator identity and route** | **705-527-4154 ext. 258** | "Is Céleste Lalonde still the French Language System Navigator, is ext. 258 still correct, and is there a French version of the referral form? The link on your French page labelled '(FR)' serves the English PDF." |
+| D7 | **Special Olympics Orillia — currency** | orillia.registrar@specialolympicsontario.ca | "Which of your 12 sports are running in the 2026-27 season, on what days, and what does an athlete pay? Your site's most recent dated content is from 2020." |
+| D8 | **Special Olympics South Simcoe — cost + age floor** | **1-888-333-5515 ext. 276** | "What does an athlete pay per season, and is there a minimum age to register?" |
+| D9 | **DSASC — Young Adults Day Program intake** | **705-817-1019** | "Fall 2026 registration was published as closing August 21 at 4 pm — is there a waiting list, and when does the winter session open?" |
+| D10 | **York-Simcoe Brain Injury Services — which form for which address** | **705-728-9143** / 1-800-362-7793 | "For a family in [municipality], is the referral the Mackenzie Health form or the North Simcoe Muskoka ABI Collaborative form? Where exactly is the South Simcoe / North Simcoe line drawn?" |
+| D11 | **CMHA Simcoe County — Dual Diagnosis Case Management** | **705-726-5033** | "What are the eligibility criteria, catchment and referral route, and is it self-referral like the court streams?" |
+
 ⏳ *Further cluster additions append here.*
 
 ---
