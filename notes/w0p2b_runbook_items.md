@@ -268,3 +268,20 @@
     `centralhealthline.ca`. **In any area with an internal boundary — two-tier, separated cities, a
     split health region — an absence is valid only at the grain its source actually covers.** State
     the grain in the disposition, not just the method.
+20. **`r.jina.ai` can return a FAKE 200 carrying a Cloudflare interstitial** (measured, Simcoe:
+    `midlandlibrary.com` 403s curl AND returns a plausible-looking 200 through jina that is actually
+    the challenge page; the real content came only from a **same-origin `wp-json` fetch inside a real
+    browser** — and it turned out to be the richest library page in the area). **This extends item 1
+    in the worse direction:** item 1's failure looked like a thin page, this one looks like a
+    *successful read*. **Treat a jina 200 as unverified until its body contains content you can
+    quote.** Two further shapes from the same sweep: a JS-only Iguana ILS whose pages are reachable
+    only via GUID query strings pulled from the live DOM (`bradford.library.on.ca`), and a
+    **`wp-json` 200 returning raw Divi shortcodes** — a successful API read carrying no prose
+    (`ntpl.ca`).
+21. **An accessibility-page-only sweep scores real services as empty** (measured, Simcoe libraries:
+    Clearview publishes **no accessibility page at all** and keeps its entire disability offer on a
+    collections page; Innisfil's bookable **Sensory Room is not linked from its accessibility page**).
+    Both were found only by **enumerating the site's full page index**. Runbook v1.13 makes the
+    accessibility index the *first* municipal step; this is the third measurement that it must never
+    be the *last* — after Toronto (AODA index richest), Simcoe municipal (AODA page is a compliance
+    artefact, programmes live in the recreation tree) and now Simcoe libraries.
