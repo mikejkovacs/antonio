@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "With Passport already self-administered for your son, the question of who can actually be paid is worth getting right up front — the rules are specific and getting them wrong means repaying money later.\n\n**Short answer: no, you and your husband can't be paid as his support workers.** Passport's rules exclude the recipient's parents and step-parents from being paid support workers, no matter how the funding is managed. This applies regardless of whether one of you is his primary caregiver or not — parents are excluded as a category.\n\nThe full list of who **cannot** be paid:\n- Anyone under 18 (including the recipient's own minor family members)\n- The recipient's spouse\n- The recipient's parents and step-parents (this covers you and your husband)\n- The unpaid primary caregiver(s), and their spouse(s)\n- The Person Managing Funds (PMF) — the person administering the Passport funds for your son\n- Anyone already being paid by the Ministry of Children, Community and Social Services (MCCSS) to support him through another route (a Transfer Payment Recipient, the Adult Protective Service Worker program, or the Host Family program)\n\n**Where \"keeping it in the family\" still works:** other family members — an adult sibling, an aunt or uncle, a grandparent who isn't his primary caregiver, even a family friend or neighbour — generally **can** be registered and paid as support workers. So if there's an adult sibling or another relative who could take on some of the support hours, that's genuinely open to you under [Passport's guidelines](https://www.ontario.ca/page/passport-program-guidelines).\n\nOne more piece worth knowing since you're self-administering: whoever is your **Person Managing Funds (PMF)** — the person who signs the service agreement, sets the budget, and registers workers — also can't be one of the paid support workers themselves. If you're currently the PMF, that's a separate reason you couldn't also be paid, on top of the parent exclusion.\n\nWant me to walk through who in your extended family or circle could realistically be registered, or how the PMF role interacts with hiring decisions?",
+    "duration_seconds": 9.56,
+    "input_tokens": 89,
+    "output_tokens": 663,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "With your son unable to use regular buses, sorting out his transportation options is worth getting right — let's find what's available to him.\n\nFirst, a quick check: I read \"Wichurch Stoufville\" as **Whitchurch-Stouffville**, in York Region — is that right? I'll answer based on that; let me know if I've got the wrong town.\n\n## The core tool: an Accessible Parking Permit\n\nIf your son doesn't drive but travels by car (with you or another driver), the [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) is worth getting first regardless of what else you set up. A regulated health professional certifies the application — no fee, and a permanent permit lasts 5 years and renews automatically by mail. It also opens the door to a few smaller wins: a 50% discount at Ontario Parks, and free entry for a support person at Parks Canada sites.\n\n## Specialized transit for door-to-door trips\n\nFor getting around without a regular bus, York Region's transit system runs a specialized, door-to-door accessible transit service for people who can't use conventional transit — this is the standard model across Ontario (Toronto's Wheel-Trans, Hamilton's DARTS, and so on all work the same way). I don't have York Region's specific program name and application process loaded in front of me right now, so I don't want to hand you a name I can't verify — but this is exactly what **211 Ontario** (dial 211) or York Region's own transit website can point you to directly, including the application form and any medical certification it needs.\n\n## A support person can often ride free\n\nSeparately — worth knowing regardless of which transit service your son uses: Ontario's accessibility law requires every transit provider in the province, conventional and specialized, to let a support person travel with a person with a disability for free (the rider still pays their own fare). How you set this up varies — some systems issue a card you apply for, others just tell the driver — so check with York Region Transit (YRT) directly on how they handle it locally.\n\n## What I'd do first\n\n1. Start the Accessible Parking Permit application with his doctor or nurse practitioner — no cost, straightforward.\n2. Call 211 or check YRT's website for the name of their specialized transit service and how to apply — this is likely to need its own eligibility assessment, so the sooner you start, the sooner he's set up.\n\nWant me to walk through what a typical specialized-transit application asks for, so you're ready when you call?",
+    "duration_seconds": 13.46,
+    "input_tokens": 94,
+    "output_tokens": 784,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  }
+]

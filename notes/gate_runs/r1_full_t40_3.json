@@ -1,0 +1,22 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "With Passport funding already flowing to your son, the rules on who you can pay are specific — and the short answer is: not you or your husband, but the door isn't closed to family generally.\n\n**Who can't be paid as a Passport support worker:**\n- The recipient's parents or step-parents — so neither you nor your husband\n- The recipient's spouse\n- Anyone under 18\n- The unpaid primary caregiver(s), or their spouse\n- The Person Managing Funds (PMF) — the person who administers the Passport account\n- Anyone already being paid by MCCSS to support your son through another channel (a Transfer Payment Recipient, Adult Protective Service Worker, or Host Family arrangement)\n\n**Who *can* be paid** — and this is the part worth knowing, since \"keep it in the family\" doesn't have to mean giving up: an adult sibling, aunt, uncle, cousin, family friend, or neighbour can be registered and paid as a support worker, as long as they aren't your son's unpaid primary caregiver. So if you have an adult child, a niece or nephew, or a trusted family friend your son already knows and likes, that's a real option within the rules — not a workaround, just how the program is designed.\n\nOne clarification on roles: whoever is your son's **Person Managing Funds** (the person who signs the service agreement, sets the budget, and registers workers) can't also be paid as his support worker. If that's you right now, that's fine for administering the funds — it just means you can't double as the paid worker.\n\n**Next step:** if there's a family member who fits — over 18, not his primary caregiver, not already MCCSS-compensated for his care — you'd register them as a support worker through whoever administers your Passport funding locally (your Passport agency). Want help thinking through who in your circle might fit, or want to talk through what registering a worker actually involves?",
+    "duration_seconds": 10.83,
+    "input_tokens": 89,
+    "output_tokens": 594,
+    "cache_read_input_tokens": 737030,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7dca9c9dc113608b"
+  }
+]

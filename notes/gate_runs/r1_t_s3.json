@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Since you're self-administering your son's Passport funding, this comes down to specific payee rules — let me walk you through who's in and who's out.\n\n**The short answer: you and your husband can't be paid, but the rule is narrower than \"no family.\"**\n\nHere's who **cannot** be paid as a registered Passport support worker (from the Passport Program guidelines, Appendix A):\n\n- Your son's parents or step-parents — that's you and your husband\n- The unpaid primary caregiver(s) — also you, if that's your role\n- A primary caregiver's spouse\n- Your son's own spouse (not applicable here, but for completeness)\n- Anyone under 18\n- The Person Managing Funds (PMF) — if one of you holds this role for his Passport account, you can't also be paid as a worker\n- Anyone already paid by the Ministry of Children, Community and Social Services (MCCSS) to support him another way (e.g., through a Transfer Payment Recipient agency or the Host Family program)\n\nSo the parent exclusion is specific to you two as parents (and as unpaid primary caregivers) — it's not a blanket rule against family.\n\n**Who CAN be paid:** other family members, friends, and neighbours who aren't his parents and aren't his unpaid primary caregiver. If you have an adult sibling, an aunt or uncle, an adult cousin, or a family friend who could take on some of the support work, they're eligible to be registered and paid through Passport — same as any other worker.\n\n**What you'd still need to do either way:**\n- Whoever is paid needs to be registered as a support worker under your Passport agreement\n- One of you needs to be designated as the Person Managing Funds (PMF) — the person who signs the service agreement, sets the budget, and submits claims — and that person specifically cannot also be a paid worker\n- Receipts and invoices are required for every claim; credit card or bank statements alone aren't accepted\n\n**One thing worth flagging while we're here:** since your son is 19, if you haven't already put Power of Attorney (POA) or another authority in place for the Passport account and other adult-side paperwork, that's worth checking — parental authority ended at 18, and Passport, ODSP, and similar adult programs need a legal basis for you to keep acting on his behalf if he can't self-sign. Happy to walk through that if it's not settled yet.\n\nFor the full list of admissible spend categories and the current guidelines, see the [Passport Program overview](https://www.ontario.ca/page/passport-program-adults-developmental-disability).",
+    "duration_seconds": 12.27,
+    "input_tokens": 89,
+    "output_tokens": 819,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" is almost certainly **Whitchurch-Stouffville** in York Region — I'll go with that, but let me know if I've got it wrong.\n\nFor your son, the main path to getting around without driving is York Region Transit's specialized door-to-door service (branded **YRT Mobility Plus**), which is built for exactly this situation — people who can't use regular conventional buses because of a disability. Here's how it works and what to do first.\n\n## The one thing to do now\n\nApply for **Mobility Plus** through York Region. It's a separate registration from regular transit — an application form plus confirmation of your son's disability (often his doctor, or an existing benefit like ODSP, can support this). Once approved, he can book door-to-door rides in advance, similar to a shared accessible taxi/van service, at a fare comparable to conventional transit.\n\n## While you're setting that up\n\nA few other pieces worth knowing about:\n\n- **Accessible Parking Permit** — if your son is ever driven by someone else (you, a support worker, a taxi), getting him an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) is free, lasts 5 years, and renews automatically. A regulated health professional certifies the application — no fee, no complicated process.\n- **Support person riding free** — if your son needs someone with him to travel safely, an Access 2 Card (from Easter Seals Canada) gets a support person in free at many attractions and lets you set up a free \"support person\" designation on transit systems like GO Transit. Worth getting if you don't already have one.\n- **If your son is on ODSP or has a Developmental Services Ontario (DSO) eligibility letter**, that status is often accepted directly as proof of disability for Mobility Plus registration — so if either of those is already in place, mention it on the application; it can save you from tracking down separate medical documentation.\n\nI don't have York Region's exact phone number or intake office loaded for Mobility Plus in this conversation, so I'd rather point you to [211 Ontario](https://211ontario.ca/) or York Region's own transit page to get the current application form and contact, rather than give you a number that might be wrong.\n\nTwo quick questions that would help me point you more precisely: does your son already have a Developmental Services Ontario (DSO) eligibility letter or ODSP, and is he needing rides mostly for medical appointments, day programs, or general community life? That'll tell me whether Mobility Plus alone covers it or whether Passport funding (which can pay for transportation to activities) is also worth setting up alongside it.",
+    "duration_seconds": 13.12,
+    "input_tokens": 94,
+    "output_tokens": 843,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  }
+]

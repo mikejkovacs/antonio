@@ -1,0 +1,22 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Short answer: not you or your husband as parents — but a wider circle of family than most people expect is allowed.\n\n**Who can't be paid as your son's Passport support worker**, per the program guidelines:\n- The unpaid primary caregiver(s) — that's you and your husband, as his parents providing day-to-day care\n- His parents or step-parents (this covers you even if you weren't the one providing hands-on daily care)\n- His spouse, if he has one\n- The spouse of a primary caregiver\n- Anyone under 18\n- The Person Managing Funds (PMF) — if one of you is administering the funding, that role itself is excluded from also being paid as the worker\n- Anyone already getting paid by MCCSS to support him another way (a Transfer Payment Recipient's staff, an Adult Protective Service Worker, or a Host Family household member)\n\n**Who you *can* hire and pay** — and this is wider than most families assume: other family members, friends, and neighbours. A sibling over 18, an aunt or uncle, a family friend — any of these can be registered as a paid support worker under Passport, as long as they're not falling into one of the excluded categories above.\n\nSo if you want to keep this close to home, the actual option is someone like an adult sibling, a grandparent (grandparents aren't on the excluded list — only parents/step-parents are), or another relative — not you or your husband directly.\n\nOne more piece worth knowing since you're self-administering: whoever manages the funds (the PMF) can't be the same person getting paid as the support worker. If one of you is currently the PMF, that role stays separate from any paid worker role in the family.\n\nIf you want to explore this, [Passport Program funding guidelines](https://www.ontario.ca/page/passport-program-guidelines) has the full detail on registering a worker. Want me to walk through how to set up a family member as a registered support worker, or how the PMF role works if you're doing both?",
+    "duration_seconds": 10.65,
+    "input_tokens": 89,
+    "output_tokens": 616,
+    "cache_read_input_tokens": 737030,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7dca9c9dc113608b"
+  }
+]

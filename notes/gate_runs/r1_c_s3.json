@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Straight answer first: your husband cannot be paid, and neither can you — because you're both his parents.\n\nPassport has a specific exclusion list for who can be a paid support worker, and it's built exactly around cases like yours. The recipient's **parents and step-parents** cannot be paid, regardless of which one of you is the \"primary\" caregiver. The same goes for:\n\n- The recipient's spouse\n- The unpaid primary caregiver(s), and that caregiver's spouse\n- Anyone under 18\n- The Person Managing Funds (PMF) — the person who administers the Passport account\n- Anyone already paid by the Ministry of Children, Community and Social Services (MCCSS) to support your son through another route (a Transfer Payment Recipient agency, the Adult Protective Service Worker program, or the Host Family program)\n\nThat said, \"keep it in the family\" isn't a dead end — it's narrower than you might think, not closed. **Other family members can be hired and paid**, as long as they're 18 or older and aren't one of the excluded people above. So an adult sibling, an aunt or uncle, a grandparent (unless that grandparent is his primary caregiver), or a cousin could be registered as his support worker and paid through his Passport funding.\n\nA few things to have in place either way:\n\n- **Employer costs apply if you hire directly.** If your son (or you, as Person Managing Funds) becomes the employer of record, admissible costs include CPP, EI, WSIB premiums and vacation pay on top of wages — budget for roughly 21% above the wage itself.\n- **Receipts are mandatory.** Whoever is paid needs to sign an attestation or provide an invoice confirming the service was delivered; credit card and bank statements alone aren't accepted.\n- **The Person Managing Funds can't be the same person as the paid worker.** If you're currently his PMF, that's one more reason it can't be you.\n\nIf a family member being paid isn't workable, the other route is a **Transfer Payment Recipient (TPR)** agency your son chooses — a ministry-funded agency that bills Passport directly, so you're not fronting the cost or managing payroll.\n\nFor the full guidelines on this, see the [Passport Program page](https://www.ontario.ca/page/passport-program-adults-developmental-disability) — and if you want, I can walk through what it takes to register an adult family member as a support worker, or how the Person Managing Funds role works if you want to hand that off to someone else.",
+    "duration_seconds": 16.33,
+    "input_tokens": 89,
+    "output_tokens": 800,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" is almost certainly **Whitchurch-Stouffville**, in York Region — is that the town you meant?\n\nAssuming so, here's how to get your son moving around without driving.\n\n**The one thing to do first:** apply for an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) if he doesn't already have one — no cost, a regulated health practitioner just certifies the mobility/health condition on the form, and it's valid for 5 years with automatic renewal by mail. It's also the credential that unlocks several other things at once (see below), so it's worth getting even if he's not the one driving.\n\n**For getting around day-to-day:** since he can't use regular buses, the main option is **specialized (door-to-door) transit** — a shared accessible service that picks people up at home and drops them where they need to go, usually booked a day or more in advance. York Region runs this kind of service for its residents, but I don't have York Region's specific program name, phone number, or booking details in front of me, so I don't want to guess at those. The right move is to call **211 Ontario** (dial 211) or check York Region's own website for \"specialized transit\" or \"accessible transit\" — they'll give you the actual program name, how to register, and what proof of disability they need.\n\n**A few things that likely apply once he's registered or has that parking permit, worth knowing about:**\n- **Support person travels free.** Under Ontario law (the AODA), any conventional or specialized transit provider must let one support person ride free with him — he pays his own fare, the support person doesn't pay at all. Some systems issue a card for this; ask about it when you call about specialized transit.\n- **GO Transit support-person pass.** If GO Transit ever serves your trips, once he has an Accessible Parking Permit (or an Access 2 card, or a CNIB card), staff at any staffed GO station will add a free \"Support Person\" designation to his PRESTO card — no separate medical form needed.\n- **[Access 2 Card](https://access2card.ca/future-card-holders/)** — a national card (Easter Seals Canada) that gets a support person in free or discounted at over 800 theatres and attractions. A regulated health professional certifies it (or a CNIB card substitutes). $25 for 3 years or $35 for 5 years.\n\n**On the DSO/ODSP side, since he's an adult with a developmental disability:** if he doesn't already have Developmental Services Ontario (DSO) confirmation and Ontario Disability Support Program (ODSP), those are worth having in place regardless of transit — DSO unlocks Passport funding, which can also be used toward transportation costs tied to community participation and daily living. Want me to walk through that, or focus first on getting the transit piece sorted?",
+    "duration_seconds": 15.06,
+    "input_tokens": 94,
+    "output_tokens": 904,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  }
+]

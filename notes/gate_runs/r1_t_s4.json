@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Here's the plain answer: no, you and your husband cannot be paid as your son's Passport support worker. Neither can any parent or step-parent — that exclusion holds regardless of who manages the funds or how the household is set up.\n\n**Who cannot be paid** ([Passport Program guidelines](https://www.ontario.ca/page/passport-program-guidelines)):\n- The recipient's parents and step-parents — this includes you and your husband\n- The recipient's spouse (not applicable here, but for completeness)\n- The unpaid primary caregiver(s), and that caregiver's spouse\n- Anyone under 18\n- The Person Managing Funds (PMF) — the person who administers the Passport account can't also be the paid worker\n- Anyone already paid by MCCSS to support your son through another route (a Transfer Payment Recipient, the Adult Protective Service Worker program, or the Host Family program)\n\n**Who CAN be paid** — this is the part worth knowing, because \"keep it in the family\" doesn't have to mean \"outside person only.\" Other relatives can be hired and paid: an adult sibling, an aunt or uncle, a grandparent (as long as they're not his primary caregiver), or a family friend or neighbour. So if you have another adult family member your son trusts, that's a real option within the rules — just not you or your husband directly.\n\n**Why the rule exists this way:** Passport respite and support-worker funding is meant to pay for support *beyond* what a family already provides unpaid — paying the primary caregivers themselves would collapse that distinction. The same exclusion applies to Special Services at Home (SSAH) and Enhanced Respite funding, so if you're navigating those too, expect the same limits.\n\nOne practical note since you're self-administering: whoever you do hire (an adult sibling, etc.) still needs to be registered as a support worker under your service agreement, and you as the Person Managing Funds sign off on that setup — you just can't be the one collecting the pay.\n\nWant me to walk through how to register a family member as a paid support worker, or talk through what Passport funding *can* pay for beyond direct support work (respite, community participation, etc.)?",
+    "duration_seconds": 10.68,
+    "input_tokens": 89,
+    "output_tokens": 699,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" is very likely **Whitchurch-Stouffville**, in York Region — let me know if that's not right, since I want to point you to the correct local services.\n\nFor your son, getting around without driving usually rests on two things: a **provincial credential** that applies everywhere in Ontario, and **York Region's own transit programs**, which is where the local options actually live.\n\n**Start here: the Accessible Parking Permit.** Even though your son doesn't drive, this permit matters because it's often the gateway credential other programs ask for. A regulated health practitioner certifies the mobility or health condition on the [application form](https://services.ontario.ca/on-form/app/apply-for-an-accessible-parking-permit), there's no fee, and a permanent permit lasts 5 years with automatic renewal by mail.\n\n**For actual rides:** the core service for someone who can't use regular (conventional) buses is **specialized door-to-door transit** — usually called paratransit. In York Region this is coordinated regionally, but I don't have York Region's specific paratransit program name and application process loaded in front of me right now, so I don't want to guess at the details. The reliable way to get the exact program name, eligibility form, and phone number today is to call **211 Ontario** (dial 211) or search \"York Region accessible transit\" — they'll route you straight to the right intake point.\n\nA few other things worth knowing while you sort this out:\n\n- **GO Transit** (which runs through York Region) has a [support-person policy](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy) — if your son needs someone to travel with him, that companion can ride free once you show an Access 2 card, a CNIB card, or another transit agency's support-person card at a staffed station.\n- **The Access 2 Card** is worth getting regardless of transit — it's a national card (from Easter Seals Canada) that gets a support person free or discounted admission at participating venues, and it doubles as one of the credentials that unlocks the GO Transit support-person perk. It costs $25 (3-year) or $35 (5-year) card, with a regulated health professional certifying the need for a support person on the [application](https://access2card.ca/future-card-holders/).\n\nSince your son is 30 with a developmental disability, it's also worth confirming he's connected to **Developmental Services Ontario (DSO)** — the provincial gateway to adult developmental-disability supports (Passport funding, residential supports, and more) — if he isn't already. That's a separate track from transit, but it's the kind of thing that's easy to miss.\n\nWant me to help figure out exactly which door to knock on for York Region's transit program once you confirm the town, or would it help to talk through the DSO piece first?",
+    "duration_seconds": 13.65,
+    "input_tokens": 94,
+    "output_tokens": 888,
+    "cache_read_input_tokens": 236195,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "a4ca371ac37842ef"
+  }
+]

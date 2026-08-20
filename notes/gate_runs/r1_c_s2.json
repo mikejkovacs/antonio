@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "With Passport funding already in hand for your son, the rules on who can be paid are specific — let's get this exactly right so you don't set up something that gets flagged later.\n\n**The short answer: no, you and your husband cannot be paid as his support workers.**\n\nPassport's rules (from the [MCCSS Passport Guidelines](https://www.ontario.ca/page/passport-program-guidelines)) exclude a specific list of people from being registered and paid as support workers, and both of you fall into it:\n\n- **Parents and step-parents** of the recipient — explicitly excluded, regardless of how the funding is managed\n- **The unpaid primary caregiver(s)** — this is almost certainly you or your husband, if one of you is his main day-to-day support\n- **A caregiver's spouse** — so even if only one of you is formally \"the caregiver,\" the other is excluded too as their spouse\n- **The Person Managing Funds (PMF)** — whoever signs the service agreement and manages the budget can't also be the paid worker\n\nSo the parent relationship excludes you both twice over: once as parents, and again as the primary caregiver(s) and caregiver's spouse.\n\n**Who *can* be paid, though — and this is the good news for keeping it in the family:**\n- Other family members: siblings (18+), aunts, uncles, grandparents (as long as a grandparent isn't the primary caregiver), cousins\n- Friends and neighbours\n- Anyone else who isn't his parent, isn't his primary caregiver, and isn't the PMF\n\nSo if you have another relative — an adult sibling, an aunt or uncle — who could take on a support-worker role, that's fully allowed and keeps things close to home even though you and your husband can't be paid directly.\n\n**One nuance worth flagging:** if your son's disability support needs mean one of you *isn't* really acting as his primary caregiver (for example, if he already lives more independently and one of you plays a lesser role), that's a specific factual question about your situation — worth confirming directly with your Passport agency before assuming either of you is automatically excluded as \"the caregiver.\" But the parent exclusion applies regardless, so practically speaking, neither of you can be the paid worker here.\n\n**What you can still do:** register another eligible family member or a hired worker as his support worker, and use your role as PMF to manage his budget, sign the service agreement, and handle receipts — that part stays entirely in your hands even though you can't be the paid worker yourself.\n\nWant me to walk through how to add a new support worker to his Passport service agreement, or talk through what respite or community-participation categories his funding could cover instead?",
+    "duration_seconds": 14.13,
+    "input_tokens": 89,
+    "output_tokens": 843,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" is almost certainly **Whitchurch-Stouffville** in York Region — is that the town you mean?\n\nAssuming so, here's how your son can get around without driving:\n\n**The starting point: an Accessible Parking Permit isn't just for driving.** If he has a condition that makes it hard to walk or manage independently, this permit (free, from ServiceOntario, certified by a regulated health professional) is worth getting regardless — it's a permanent 5-year credential that also opens doors to other discounts. But since he doesn't use regular buses, the more relevant piece is specialized transit.\n\n**Specialized transit — the real answer.** Every Ontario region runs a door-to-door accessible transit service for people who can't use conventional buses. In York Region, this would be **York Region Transit Mobility Plus** — I don't have York Region's specific local intake details loaded in front of me right now, so I don't want to name the wrong contact number or process. What I can tell you confidently: your son would need to apply and be assessed as eligible (usually based on a functional inability to use conventional transit — which fits his situation), and once approved, it's a shared, pre-booked door-to-door service, similar to services in Toronto (Wheel-Trans) or Hamilton (DARTS).\n\n**What to do this week:** Call **211 Ontario** (dial 2-1-1) and ask specifically for \"York Region Transit Mobility Plus application\" — they'll give you the current phone number and intake process. You can also search \"York Region Mobility Plus application\" directly.\n\n**One thing that stacks with this:** under Ontario's accessibility law (AODA), a support person can ride free alongside your son on almost any Ontario transit system, including specialized transit — so if he needs someone with him, that companion typically doesn't pay a second fare. Worth confirming this applies the same way with York Region Transit when you call.\n\n**Also worth knowing:** if your son already has, or could get, [an Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit), that same credential can unlock a few other small things — 50% off Ontario Parks admission, a fishing licence exemption, and (via a CNIB or Access 2 card) the GO Transit companion pass if regional travel comes up.\n\nOnce you confirm the town, I can help you think through what else might apply locally — funding for transportation costs (Passport, if he's connected to Developmental Services Ontario), for instance. Is he currently linked up with DSO or receiving any adult developmental services funding?",
+    "duration_seconds": 13.86,
+    "input_tokens": 94,
+    "output_tokens": 831,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  }
+]

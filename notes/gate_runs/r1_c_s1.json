@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "With Passport funding already in hand and self-administered, the eligibility rule here is specific and worth getting right before you set anything up.\n\n**The short answer: no, not you or your husband — but other family members likely can be.**\n\nPassport (Ontario's reimbursement funding for community participation, respite, and daily-living supports for adults with a developmental disability) has a defined list of people who **cannot** be paid as a registered support worker:\n\n- The recipient's parents or step-parents — so neither you nor your husband\n- The recipient's spouse\n- The unpaid primary caregiver(s), and that caregiver's spouse\n- Anyone under 18\n- The Person Managing Funds (PMF) — the person administering the Passport account, which may be you\n- Anyone already paid by the Ministry of Children, Community and Social Services (MCCSS) to support your son through another route (a Transfer Payment Recipient agency, the Adult Protective Service Worker program, or the Host Family program)\n\nThat list rules out you and your husband as parents, regardless of which of you (or a third party) is set up as the PMF.\n\n**What does still count as \"keeping it in the family\":** other relatives — an adult sibling, an aunt or uncle, a grandparent who isn't his primary caregiver, or a family friend — **can** be registered and paid as his support worker. This is a genuinely common setup for families who want continuity and trust rather than an agency worker.\n\nIf you employ that person directly rather than going through an agency, Passport also covers the employer-side costs on top of their wages — Canada Pension Plan (CPP), Employment Insurance (EI), and Workplace Safety and Insurance Board (WSIB) premiums, and vacation pay — so those aren't coming out of pocket separately.\n\n**Next step:** if you have someone specific in mind — a sibling, a relative — check with your local Passport agency that they're not excluded for another reason (e.g., already paid by MCCSS elsewhere) before setting up payroll. You can find the payee rules and the funding guidelines here: [Passport Program guidelines](https://www.ontario.ca/page/passport-program-guidelines).\n\nWant me to walk through what setting up a family member as a paid support worker actually involves — the registration, the employer paperwork, and how claims get submitted?",
+    "duration_seconds": 14.74,
+    "input_tokens": 89,
+    "output_tokens": 740,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 236036,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "Your son's situation — a developmental disability that rules out regular buses — usually opens up a few doors at once, so let's get you the right ones.\n\n\"Wichurch Stoufville\" is almost certainly **Whitchurch-Stouffville**, in York Region — I want to confirm that before pointing you at anything specific, since I don't want to send you toward the wrong municipality's service.\n\nAssuming that's right, here's the landscape for getting around without driving:\n\n**Specialized transit.** York Region runs a door-to-door accessible transit service (YRT Mobility Plus) for residents whose disability prevents them from using regular conventional buses — which fits what you've described. It typically requires an application with a health-professional's confirmation of the mobility/functional limitation. I don't have the specific application details loaded for York Region's service in this conversation, so rather than guess at the form or wait time, I'd point you to [211 Ontario](https://211ontario.ca/) to get the direct intake line, or to York Region's own accessibility/transit office.\n\n**A support person riding free.** Separately — and this applies everywhere in Ontario, not just York Region — under provincial accessibility law, any conventional or specialized transit system must let one support person travel free alongside a person with a disability who needs one; your son pays his own fare. Different systems administer it differently (some issue a card, some just tell the driver), so once I know your son uses YRT specifically, I can point you to how that system handles it.\n\n**Accessible Parking Permit — worth getting regardless.** If anyone in the household ever drives your son anywhere, it's worth getting him an [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) — free, no cost to renew, valid 5 years, and a regulated health professional just needs to certify the mobility condition. It also happens to unlock a few small extras (free/discounted access at Parks Canada and Ontario Parks, and it's one of the accepted credentials for GO Transit's own support-person setup if you ever take the train into Toronto).\n\n**Taxi-style top-up programs.** Some municipalities also run a subsidized taxi-scrip program alongside their specialized transit registration, for trips outside the door-to-door service's hours or area. I don't have that confirmed specifically for York Region/Whitchurch-Stouffville, so I'd ask about it when you call in about Mobility Plus rather than assume it exists.\n\nCan you confirm — is it Whitchurch-Stouffville in York Region? Once I know that's right, I can walk you through exactly how YRT Mobility Plus registration works and what a health professional needs to sign off on.",
+    "duration_seconds": 13.4,
+    "input_tokens": 94,
+    "output_tokens": 863,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  }
+]

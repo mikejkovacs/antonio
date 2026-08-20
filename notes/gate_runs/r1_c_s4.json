@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Direct answer: no. Passport funding can pay many family members and friends as support workers — but not you or your husband, because you're your son's unpaid primary caregivers.\n\nHere's the actual rule, from the Passport guidelines: you cannot be paid as a [Passport](https://www.ontario.ca/page/passport-program-adults-developmental-disability) support worker if you are:\n\n- The recipient's parent or step-parent (that's you and your husband, out regardless of how the funding is managed)\n- The recipient's spouse\n- The unpaid primary caregiver, or that caregiver's spouse\n- The Person Managing Funds (PMF) — the role you're already filling since you self-administer\n- Anyone under 18\n- Anyone already paid by the ministry to support your son through another route (a Transfer Payment Recipient, the Adult Protective Service Worker program, or Host Family)\n\nWho **can** be paid: other family members — a grown sibling, an aunt or uncle, a grandparent who isn't the primary caregiver, a family friend or neighbour. If keeping this in the family matters to you, that's the real door: an adult sibling or extended family member who isn't your son's unpaid primary caregiver can be hired and paid through Passport, and the exclusion doesn't touch them.\n\nOne thing to watch: since you're the Person Managing Funds, you also can't register *yourself* in that dual role as a paid worker even for hours your husband might otherwise cover, and vice versa — the PMF exclusion applies to whichever of you holds that role. If you want more flexibility here, some families designate a different PMF (a trusted friend, or a Transfer Payment Recipient agency) — worth knowing if the administrative role itself is becoming a barrier to how you want to structure care.\n\nWant me to walk through what registering a family member as a paid support worker actually involves — the paperwork, and how their wages get claimed against your son's allocation?",
+    "duration_seconds": 10.98,
+    "input_tokens": 89,
+    "output_tokens": 624,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  },
+  {
+    "id": 52,
+    "title": "Voice mangling of a municipality name — ask, don't assume",
+    "family_context": "Parent of a 30-year-old son with a developmental disability who cannot use regular buses. The parent is speaking, not typing, and the transcription has mangled the name of their town.",
+    "user_query": "We live in Wichurch Stoufville — how does my son get around without driving?",
+    "response": "\"Wichurch Stoufville\" is almost certainly **Whitchurch-Stouffville**, in York Region — is that the town you meant?\n\nAssuming so: for a 30-year-old who can't use regular buses, here's how to get him moving.\n\n**The first thing to do this week:** apply for a provincial [Accessible Parking Permit](https://www.ontario.ca/page/get-accessible-parking-permit) if he'll ever travel by car (yours or a family member's) — a regulated health professional certifies the application, there's no fee, and it's valid for 5 years. That one credential also opens doors to a few other things (transit support-person designations, park discounts) once you have it in hand.\n\n**For getting around day-to-day without driving,** the real answer depends on what \"can't use regular buses\" means for him — physically can't board a conventional bus (mobility), or can't safely navigate a regular route independently (cognitive/developmental). Both point toward specialized transit, but I want to flag this because it changes which door you knock on:\n\n- **Specialized (door-to-door) transit** — most Ontario municipalities and regions run one (accessible vans/buses that pick up and drop off at your address, for people who can't use conventional transit). In York Region, this would be York Region Transit's specialized service. Registration usually requires an application with a health-professional's assessment of functional need.\n- **A support person riding free** — under Ontario's accessibility law (AODA), every conventional and specialized transit provider in the province must let one support person travel free alongside someone who needs one; he pays his own fare, the support person doesn't. Some systems (GO Transit, for instance) set this up by showing an [Access 2 card](https://access2card.ca/eligibility/) or similar credential at a station; others issue their own support-person card.\n\nI don't have York Region's specific specialized-transit program name or application details loaded yet, so rather than guess at a name I'd get wrong, here's what to do: call **211 Ontario** (dial 211) and ask for \"specialized transit registration for adults with disabilities in Whitchurch-Stouffville\" — they'll route you to the right York Region office directly. You can also ask the [Developmental Services Ontario (DSO)](https://www.dsontario.ca/find-your-dso) office for York Region — if your son doesn't already have DSO eligibility confirmed, that's worth starting in parallel, since it unlocks other adult supports too (Passport funding, ODSP's disability determination bypass) that often matter for transportation costs down the line.\n\nOne more thing worth asking about while you're at it: the [Access 2 card](https://access2card.ca/eligibility/) — $25 for 3 years, gets a support person free or discounted admission at 800+ venues across Canada, and doesn't affect any income-tested benefit he might be on.\n\nWant me to walk through what Developmental Services Ontario eligibility would open up for him, if that's not already in place?",
+    "duration_seconds": 15.8,
+    "input_tokens": 94,
+    "output_tokens": 951,
+    "cache_read_input_tokens": 236036,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8b77083861dd6be7"
+  }
+]

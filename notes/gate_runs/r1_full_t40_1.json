@@ -1,0 +1,22 @@
+[
+  {
+    "id": 40,
+    "title": "Passport payee exclusions — can I pay a relative? (eligibility_rule)",
+    "family_context": "Parent of a 19-year-old son with a developmental disability who self-administers his Passport funding. They want to keep support in the family.",
+    "user_query": "Can I pay myself or my husband to be our son's Passport support worker, or does it have to be an outside person?",
+    "response": "Since you're managing your son's Passport funding yourselves, the good news is the answer isn't \"no\" across the board — it's specific about who's excluded. Here's how it breaks down.\n\n**You and your husband — as his parents — cannot be paid.** Passport's rule specifically excludes the recipient's parents and step-parents from being paid support workers, regardless of how the funding is managed. It also excludes the unpaid primary caregiver (and that caregiver's spouse) — which typically means you both, if you're his main day-to-day support. This isn't a documentation gap or something you can work around with paperwork; it's a hard exclusion in the [Passport Program Guidelines](https://www.ontario.ca/page/passport-program-guidelines).\n\n**Other family members can be paid.** A sibling (18 or older), an aunt or uncle, a cousin, a family friend — these are all fine to register and pay as support workers, as long as they're not his parents, his spouse, or someone already being compensated by the ministry to support him (for example, through a Host Family arrangement). So if keeping support \"in the family\" means an older sibling or another relative he's close to, that's a real option, not a workaround.\n\n**The other person to flag: the Person Managing Funds (PMF).** Since you're self-administering, one of you is likely already the PMF — the person who signs the service agreement and manages the money. Whoever holds that role also cannot be paid as a support worker, on top of the parent exclusion.\n\n**Who else is excluded**, for completeness:\n- Anyone under 18 (including his own siblings if they're minors)\n- His spouse, if he has one\n- Anyone already paid by MCCSS to support him through a Transfer Payment Recipient agency, the Adult Protective Service Worker program, or Host Family\n\n**What this means practically:** if you want to hire family, look to adult siblings, extended family (grandparents who aren't primary caregivers, aunts/uncles, adult cousins), or close family friends. They'd register as his support worker, get paid through his Passport funds like any other worker, and the arrangement is completely legitimate — it's a common way families keep care consistent and familiar.\n\nOne thing worth double-checking as you plan: if either of you is currently the primary caregiver *and* thinking about stepping back from that role in favor of paid support from someone else in the family, that's worth a conversation with your Passport agency — the caregiver-respite portion of funding can shift if the day-to-day support structure changes. Want me to walk through how to register a new support worker, or talk through who in your extended family might make sense for this?",
+    "duration_seconds": 13.63,
+    "input_tokens": 89,
+    "output_tokens": 833,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 737030,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "full",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "7dca9c9dc113608b"
+  }
+]
