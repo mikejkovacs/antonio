@@ -40,8 +40,8 @@ windows · low ≠ ship.
 |---|---|---:|---|
 | A | County / CMSM + council layer, SMDHU, meals axis, Indigenous block | 38 | ⏳ running |
 | B | Municipal layer — 18 municipalities incl. Barrie and Orillia | 40 | ✅ **32 BUILD-PROGRAM · 4 DEPTH-EDIT · 3 REJECT (duplicates) · 1 ALREADY-SHIPPED · 6 PHONE · 1 OPEN — 14 moved (35%)** |
-| C | Providers and agencies | 50 | ⏳ running |
-| D | Francophone + SEAC + institutions-as-providers + the library axis | 37 | ⏳ running |
+| C | Providers and agencies | 50 | ✅ **11 BUILD-PROVIDER · 21 BUILD-PROGRAM · 4 DEPTH-EDIT · 5 REJECT · 3 PHONE · 4 OPEN · 2 ALREADY-SHIPPED — 33 moved (66%)** |
+| D | Francophone + SEAC + institutions-as-providers + the library axis | 37 | ✅ **28 BUILD-PROGRAM · 5 BUILD-PROVIDER · 3 DEPTH-EDIT · 1 PHONE · 0 REJECT — 36 moves across 22 candidates (59%)** |
 
 ---
 
@@ -206,16 +206,245 @@ County's service area" for the specialized service. **Whether a Barrie or Orilli
 card, as opposed to benefiting from one on a LINX route, is not published as of 2026-08-20; method:
 full-body reads of all four pages above.** Do not resolve it by inference. → phone ledger.
 
-**The regional bodies.** Ten rows — `loc_karis` · `loc_dso_central_east` · `loc_ctn_simcoe_york` ·
-`loc_ysan` · `loc_catulpa_passport` · `loc_empower_simcoe` · `loc_simcoe_legal_clinic` ·
-`loc_cnsc_central_east` · `loc_kinark_central_east` · `loc_rvh_childrens`. ⏳ *Verifier C's probe:
-each body's own published words, or OPEN.*
+### The ten regional bodies — **PROBE CLOSED 2026-08-20. 10 of 10 SETTLED-ADD. 0 OPEN.**
+
+They were briefed to stay OPEN unless a source settled them today. **Every one was settled by its own
+published words**, so they move out of Tier 3 and into the shippable set. All ten sources read live
+2026-08-20; each row currently carries some subset of the 16 lower-tier members with Barrie and
+Orillia absent.
+
+| body | row id | the body's own published words today | Barrie | Orillia | verdict |
+|---|---|---|:--:|:--:|---|
+| Karis Disability Services | `loc_karis` | Central District: *"Toronto, **Simcoe** & York"*. North District: *"Algoma & Sudbury, Nipissing, Almaguin, Muskoka, **& Orillia**"* | ✅ inclusive | ✅ **named** | **SETTLED-ADD** |
+| DSO Central East | `loc_dso_central_east` | *"**We serve** Port Severn · York · Kawartha Lakes · **Simcoe** · Peterborough · Northumberland · Haliburton · Durham"* | ✅ inclusive | ✅ inclusive | **SETTLED-ADD** |
+| Children's Treatment Network | `loc_ctn_simcoe_york` | *"**Barrie Site – The Common Roof, 165 Ferris Lane, Barrie**"* and *"**Orillia Site – The Common Roof, 169 Front Street South, Orillia**"* | ✅ **site** | ✅ **site** | **SETTLED-ADD** |
+| York Simcoe Autism Network | `loc_ysan` | *"Services through YSAN are available to families in **York Region and Simcoe County** who have a child with a diagnosis of Autism Spectrum Disorder (ASD) and are registered in the Ontario Autism Program"* | ✅ inclusive | ✅ inclusive | **SETTLED-ADD** |
+| Catulpa (Passport agency) | `loc_catulpa_passport` | *"available to **Simcoe County adults (18 years of age and older)**…"*; APSW: *"**Offices are located in Midland, Collingwood, Orillia, Barrie, and Alliston/Bradford**"* | ✅ **office** | ✅ **office** | **SETTLED-ADD** |
+| Empower Simcoe | `loc_empower_simcoe` | *"Empower Simcoe has 2 day service sites, **40 Fraser Court in Barrie** and **35 West Street in Orillia**"* | ✅ **named ×2** | ✅ **day site** | **SETTLED-ADD** |
+| Community Legal Clinic | `loc_simcoe_legal_clinic` | *"**Main Office: 71 Colborne St. E., Orillia**"* · *"**BARRIE – Every Monday → Drop-in from 2pm to 4 pm, 80 Bradford Street, Suite WW18**"* | ✅ **drop-in** | ✅ **HQ** | **SETTLED-ADD** |
+| Networks of Specialized Care CE | `loc_cnsc_central_east` | *"**Central East Region covers the districts of Durham, Haliburton, Kawartha and Pine Ridge, Northumberland, Peterborough, Simcoe and York.**"* | ✅ inclusive | ✅ inclusive | **SETTLED-ADD** |
+| Kinark | `loc_kinark_central_east` | *"Kinark's Crisis Services across **Durham, Northumberland and Simcoe County**"*; *"**Simcoe County Child and Youth Crisis Services at 1-844-417-1945**"* | ✅ inclusive | ✅ inclusive | **SETTLED-ADD** |
+| RVH Children's Development Services | `loc_rvh_childrens` | RVH **is in Barrie**; satellites include *"**Orillia — The Orillia Common Roof, 169 Front St. S.**"* | ✅ own city | ✅ **satellite** | **SETTLED-ADD** |
+
+**The grain question, answered rather than assumed.** As a *municipal corporation* the County of Simcoe
+excludes Barrie and Orillia, so "the County of Simcoe" read strictly would **not** settle them.
+**None of these ten uses that strict formulation about its own service area** — nine say "Simcoe" or
+"Simcoe County" in the ordinary census-division sense with no separated-city carve-out, and the tenth
+(the legal clinic) says *"the counties of Simcoe and Haliburton"* while operating **out of Orillia**,
+which settles it by conduct. The one place the strict corporate phrase does appear is YSAN's provider
+blurb for Catulpa — immediately followed by Catulpa's office list naming Barrie and Orillia.
+
+**⚠ Three caveats that must travel with the edits, or widening the rows creates a new error:**
+1. **Karis — Orillia is served by the NORTH district**, a different office and phone (North Bay,
+   705-789-1725, ndo@karis.org) from the Central district that covers the rest of Simcoe. An Orillia
+   family routed to the Central number is routed wrong. Widen the catchment **and** carry the split.
+2. **Empower Simcoe — widening the ORG row must not imply county-wide access to its PROGRAMS.**
+   Family Support is *"Barrie, Bradford, Innisfil, Angus, and Base Borden"* only; Family Relief is a
+   metes-and-bounds box. The org serves the county; several of its programmes do not.
+3. **Catulpa — scope the PASSPORT row county-wide, not the respite rows.** Catulpa's respite and
+   Family Resource service areas are narrower and name Orillia but **not** Barrie.
+
+**And one row is NARROWER than the world, the opposite error:** **CTN's own catchment is wider than we
+carry** — *"York Region and Simcoe County, as well as Central and West Toronto, Dufferin, Halton,
+Peel, Waterloo and Wellington"*. Flagged, not silently widened: that is a cross-area change and it
+belongs to whichever session owns those areas.
 
 ---
 
-# §3. The Empower Simcoe `supportyourway.ca` stale-route correction
+# §3. The Empower Simcoe `supportyourway.ca` stale-route correction — build-ready
 
-⏳ *Verifier C.*
+**Rows affected:** `loc_empower_simcoe`, and the new S230 Family Relief row.
+**Class:** *a live partner page routing families to a dead destination.* This is the second measured
+instance in two areas (Surrey Place in Toronto was the first), and it is the pattern worth naming:
+**we check OUR URLs for rot; we do not check whether a live partner page routes families somewhere
+dead. A 200 on a partner's page is not evidence the route behind it works.** Both instances were
+caught only because a verifier *followed the link* rather than confirming the page loaded.
+
+### (a) The routing sentences on Empower Simcoe's own live page
+
+Source: `https://www.empowersimcoe.ca/family-services/`, read in a driven Chrome tab **2026-08-20**
+(curl gets a Cloudflare 403, not a page — a fetch failure here is a block, not a death). Two
+occurrences, both verbatim:
+
+> "The program's three main components—Family Relief funding, **supportyourway.ca**, and Residential
+> Respite—strive to create greater opportunities for all family members to live actively and
+> participate in community activities while giving parents and guardians time for themselves."
+
+> "How to Access Services: … **Respite Information and Options: Visit supportyourway.ca to connect
+> with a screened respite provider (Community Helper for Active Participation).**"
+
+The second is the operative one: it is an instruction in a numbered how-to-access list, sitting
+directly beside three live routes.
+
+### (b) The destination, measured **2026-08-20T12:57:33Z**
+
+```
+https://supportyourway.ca
+  → LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal error
+  → curl: (35)   [TLS handshake fails; host resolves to 74.208.236.157 / 2607:f1c0:100f:f000::200]
+
+http://supportyourway.ca
+  → HTTP/1.1 302 Found   Location: https://www.respiteservices.com/
+  → HTTP/2   301         location: https://www.respiteservices.com/index.html
+  → HTTP/2   200         last-modified: Wed, 25 Jun 2025 14:14:31 GMT
+```
+
+**A family that types the address as published gets a TLS error page** — every modern browser tries
+https first. A family that reaches it over plain http lands on a closure notice.
+
+### (c) What the destination says, verbatim, today
+
+> "Thank you for your involvement with RespiteServices.com / SupportYourWay.ca … Unfortunately,
+> effective April 1, 2025, this site no longer operational. The Geneva Centre in Toronto, which has
+> hosted the site since its launch, has made the difficult decision to end their role as owner and
+> host of this site. Please contact your local host agency for further information regarding supports
+> in your community."
+
+### (d) The correct current route — and a correction to the sweep's own version
+
+The sweep's premise was *"Catulpa is the correct current route."* **That is half right.** The dead
+site's own successor list names **two** Simcoe host agencies:
+
+> "Community **Simcoe** — Host Agency **Empower Simcoe · Catulpa Community Support Services** —
+> Contact: **Empower Simcoe - Family Relief Program `familyreliefadmin@empowersimcoe.ca`** ·
+> **Catulpa Community Support Services `catulparespite@catulpa.on.ca`**"
+
+Catulpa's own words (`/programs/childrens-respite-services`, republished **Wed Aug 19 2026 20:18:19
+GMT** — one day before verification):
+
+> "As of April 1st, 2025, this site will no longer be operational… If you are currently using this
+> service through Catulpa, please reach out directly to the appropriate contact listed below …
+> **Children's Services** Whitney Moore … `wmoore@catulpa.on.ca` | (705) 733-3227 Ext. 2335 ·
+> **Adult Services** Angie Bridekirk … `abridekirk@catulpa.on.ca` | (705) 733-3227 Ext. 2235"
+
+⚠ **The two closure notices are differently worded** — Catulpa paraphrases (*"conclude its role in
+maintaining this service"*) where respiteservices.com says *"end their role as owner and host"*.
+**Quote whichever you cite to its own source; do not blend them.**
+
+### (e) Build spec
+
+1. **Do not store `supportyourway.ca` as a URL on any row.** If it is stored anywhere, remove it.
+2. On `loc_empower_simcoe` and the S230 Family Relief row, record the fact plainly: *Empower Simcoe's
+   Family Services page still tells families to "Visit supportyourway.ca"; that site stopped operating
+   1 April 2025 and now redirects to a closure notice. Verified 2026-08-20.*
+3. **Give BOTH live routes**, because the closure notice itself names both — Empower Simcoe Family
+   Relief `familyreliefadmin@empowersimcoe.ca` / 705-726-9082 ext. 2259; Catulpa
+   `catulparespite@catulpa.on.ca`, children's ext. 2335, adults ext. 2235.
+4. **Do not claim a province-wide replacement exists.** Catulpa's published position is that one is
+   being *sought*, not that one is in place.
+5. Honest phrasing: *"The respite-provider matching website Empower Simcoe's page points you to has
+   been shut down since April 2025. Two Simcoe agencies took over that function — Empower Simcoe and
+   Catulpa — and both publish a direct human contact. Call or email one of them rather than the
+   website."*
+
+### (f) And the split behind it, both sides verbatim — because a family must know which agency is theirs
+
+**Empower Simcoe — Family Relief Program:**
+> "**Geographic Area: The area bounded by Elmvale with Horseshoe Valley Road to the north, 9th line of
+> Oro to the east, Simcoe County boundary to the south, Highway 27 up to Thornton and Base Borden
+> from Highway 27 to 90 on the west.**"
+
+**Catulpa — Children's Respite Services:**
+> "available to **families residing in Orillia, Midland, Collingwood, Alliston, and surrounding
+> areas** who have a school-age child (up to 18 years of age) with a confirmed diagnosis of a
+> developmental disability (IQ below 70)."
+
+They are complementary, not overlapping, and **neither covers the whole county.** Empower holds a
+metes-and-bounds box centred on Barrie–Innisfil–Base Borden; Catulpa holds the four outlying towns.
+**Do not paraphrase Empower's boundary into a municipality list — it does not map cleanly onto one.**
+
+---
+
+# §3b. ⚑ THE CHIGAMIK SPEC — ADJ-15's condition, ACTIONED
+
+**The condition, and why it is here.** ADJ-15 ruled S277 ships, *"with a condition attached to the
+ruling, and it is not optional: the regulation paragraph must be quoted in the record's rationale so
+a build session can re-judge it."* That condition was ratified at close-out and had **no owner** —
+the close-out's own diagnosis of why it nearly went unactioned. It is discharged here, and
+**re-confirmed against the live consolidated regulation on 2026-08-20.**
+
+### The regulation, confirmed live today
+
+Source: **O. Reg. 398/93, DESIGNATION OF PUBLIC SERVICE AGENCIES**, made under the *French Language
+Services Act*, `https://www.ontario.ca/laws/regulation/930398`.
+
+**Method, stated because it is exactly the trap this wave keeps measuring:** a direct curl with a
+browser UA returns **HTTP 200 — and a JavaScript shell**, 1,681 characters reading *"e-Laws needs
+JavaScript to function properly"*, with **no Schedule content at all**. That is a 200 that is not a
+read. The working route was `r.jina.ai`, which returned the full 64,914-byte consolidated Schedule;
+"Chigamik" appears exactly once, and ¶35, ¶35.0.1, ¶35.1 and ¶36 were read around it to confirm the
+paragraph sits in situ. **Verified by body, not by status code.**
+
+**¶35.0.2, verbatim:**
+> **35.0.2** Centre de santé communautaire Chigamik Community Health Centre in respect of the
+> following programs carried out on behalf of the Ministry of Health:
+>
+> i. Primary Care Services.
+>
+> ii. Community Outreach, **French Language System Navigation**, Mental Health and Addictions
+> Counselling, Physiotherapy and Nutrition Services.
+>
+> iii. Administration and Management.
+
+**Currency of the consolidation:** the amending-instrument citations inside the consolidated text run
+to **O. Reg. 181/25 and O. Reg. 332/25** — amended through 2025. (The e-Laws currency banner renders
+client-side and does not survive the jina route; the 2025 citations *inside the text* are the evidence
+that can be stood behind, and that distinction is the honest one.)
+
+**The scope note a later re-judge needs — the whole point of the condition.** The designation is
+**programme-scoped, not organisation-scoped**, and **French Language System Navigation is designated
+in its own right**. So the row's hook is statutory rather than inferred: navigation is the designated
+service, the disability hook is the population navigated *for*, on the same footing as the 211 bodies
+we already carry. **A session that wants to narrow the scope call can do it against the paragraph
+above without re-fetching anything.** That is what the condition was for.
+
+### The catchment rule that carries the row — in Chigamik's own French
+
+`chigamik.ca/fr/a-notre-sujet/devenez-client`, loaded 2026-08-20:
+> Habiter dans la zone de service qui comprend Midland, Penetanguishene, le canton de Tiny ou le
+> canton de Tay.
+> **Si vous préférez recevoir les services en français ou que vous en avez besoin, vous devez habiter
+> dans la zone de service ou dans la plus vaste région de Simcoe Muskoka.**
+
+And a third line **not in the register**, applying the same widening to Indigenous residents:
+> Si vous vous identifiez en tant que personne des Premières nations, Métis, Inuit, ou autochtone
+> urbain, vous devez habiter dans la zone de service ou dans la plus vaste région de Simcoe Muskoka.
+
+**Grain, stated:** the anglophone catchment is four north-Simcoe municipalities; the francophone **and
+Indigenous** catchment is the whole of Simcoe Muskoka. **A Barrie or Orillia francophone family IS in
+catchment.** Carry it as a routing fact — it is the single thing a caregiver cannot get anywhere else,
+and it is invisible on every finder and directory.
+
+⚠ **A boundary the build must not blur.** The quoted criteria are headed *"soins de santé primaires"*.
+The widening is stated **inside the primary-care eligibility block**. The community programmes are
+separately and unconditionally open (*"Nul besoin d'être client inscrit de Chigamik pour participer
+aux programmes gratuits — tous sont les bienvenus!"*) and the navigation service states its own
+geography. **Do not paste the Simcoe-Muskoka widening onto every Chigamik service without saying
+which one it governs.**
+
+### Both sides quoted — the agency's list is not the regulation's list
+
+| O. Reg. 398/93 ¶35.0.2 | Chigamik's own accreditations page |
+|---|---|
+| Primary Care · Community Outreach · **French Language System Navigation** · Mental Health and Addictions Counselling · Physiotherapy · Nutrition Services · Administration and Management | Soins de santé primaires · Services de diététiste · **Programmes d'éducation sur le diabète** · Services de santé mentale · Physiothérapie · **Navigation des services de santé en français** · **Programmes de promotion de la santé** |
+
+The agency adds diabetes education and health promotion and drops Community Outreach and
+Administration. **The regulation governs.** Carry the regulation's list and note the agency's wording
+is looser. (That page's WP `modified` is **2023-03-25** — not fresh; currency for the organisation
+comes from elsewhere on the same site: `carrefour-sante-communautaire-2` modified **2026-08-18**,
+board page 2026-08-12, four more pages inside the last month. **The FLSA designation is a statutory
+fact and does not depend on page freshness.**)
+
+**Contact:** 287, promenade Bayshore, Midland ON L4R 0H1 · **705-527-4154** · fax 705-526-2870 ·
+Mon 8h30–16h, Tue–Thu 8h30–19h30, Fri 8h30–16h, closed 12h–13h daily.
+
+**⚠ The NAME DRIFT resolved, and the rule that comes out of it.** The register flagged two different
+personal names for the French-language navigator. The agency-hosted referral form names **Céleste
+Lalonde** and gives **ext. 258 — not the ext. 7258 the register carried**. The web page names no
+person. **Ship the ROLE and the extension from the form; do not publish a person's name that the
+agency's own live page does not carry.**
+*(Incidental find worth a line in the row: the French page's "(FR)" form link serves an
+English-only PDF.)*
 
 ---
 
@@ -279,7 +508,10 @@ simcoe,adapted_inclusive_recreation,row,prog_barrie_inclusion_services,https://w
 ```
 
 ### 5. `homemaking_support` → **row + qualifier**
-⏳ *pending Verifier C (ILS Simcoe).* **Not an absence** — but the qualifier is the whole content of
+```csv
+simcoe,homemaking_support,row,prog_ils_simcoe_homemaking,https://ilssimcoe.ca/programs/homemaking-services/,2026-08-20,"Independent Living Services Simcoe County's Homemaking Program, verified on ILS's own page 2026-08-20 (wp-json modified 2025-07-09). THE QUALIFIER IS THE CONTENT OF THIS LINE and the cell is NOT filled county-wide: 'This program is available in Barrie & area only at this time.' Eligibility verbatim: 'Be an adult with a physical disability or a senior 55 years or older; Be able to direct your own care; Have a safe home environment; Live within the Barrie and Area region; Be able to provide the cleaning equipment and products required.' Exclusion the sweep missed, also verbatim: 'Homemaking services are not available to individuals already receiving government-funded support services that include a homemaking service.' Dose: 'a minimum one-hour visit up to a maximum of four hours per month', Mon-Fri 8-5. Cost from ILS's own words rather than the 211 record: 'The ILS homemaking service is a fee-for-service program that is subsidized by Ontario Health with a subsidized rate based on your income.' GRAIN, and it runs the OPPOSITE way to the rest of this area's catchment work: Barrie is a SEPARATED CITY, so this programme does NOT serve the County's 16 member municipalities - a Midland or Alliston family must not be routed to it, and everywhere outside Barrie and area the honest route is Ontario Health atHome. THE COUNTY DOES NOT DELIVER HOMEMAKING AT ALL, method named: the simcoe.ca WordPress REST API, which indexes full page BODY text, returned zero hits across all 466 pages and 667 posts, and the County's own division page enumerates its five departments exhaustively. TIER CORRECTION: the grid flags this cell 'cmsm'; in Simcoe it is answered by a community agency scoped to one municipality. Finder 02 said FILLED and finder 03 said VERIFIED ABSENCE and both were right - what was wrong was the tier (ADJ-01)."
+```
+**Not an absence** — but the qualifier is the whole content of
 the line: ILS Simcoe's Homemaking Program serves *"the Barrie and Area region"* only, and **the County
 does not deliver homemaking at all** (method: the simcoe.ca WordPress REST API, which indexes full
 page *body* text, returned zero hits across all 466 pages and 667 posts, and the County's own division
