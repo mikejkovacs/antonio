@@ -2319,7 +2319,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (38 rows)
+# local_resources (39 rows)
 
 --- loc_karis (Karis Disability Services)
   resource_id: loc_karis
@@ -3004,5 +3004,22 @@ LOCAL RESOURCES
   overview_url: https://islanderssledgehockey.ca/
   intake_url: https://islanderssledgehockey.ca/
   contact_url: https://islanderssledgehockey.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_chs_newmarket (Canadian Hearing Services — Newmarket (York Region))
+  resource_id: loc_chs_newmarket
+  name: Canadian Hearing Services — Newmarket (York Region)
+  short_name: CHS Newmarket
+  plain_language_summary: Canadian Hearing Services has a clinic on Yonge Street in Newmarket for hearing tests, hearing-aid consultations and follow-up, Monday to Friday. Two things decide whether it is affordable: THE HEARING TEST IS FREE ONLY AT 55 AND OVER — under 55 it costs $80, which is most of the people we serve — and TESTING STARTS AT AGE 5, not at any age. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipality
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: Canadian Hearing Services
+  address: Yonge Street, Newmarket, ON
+  phone: 1-866-518-0000
+  overview_url: https://www.chs.ca/contact/locations/newmarket-york-region
   last_verified_date: 2026-08-20
   confidence: medium

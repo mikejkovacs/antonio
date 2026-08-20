@@ -41,7 +41,7 @@ GEOGRAPHY CROSSWALK — TORONTO
 LOCAL PROGRAMS — TORONTO
 ==============================================================================
 
-# programs (26 rows)
+# programs (27 rows)
 
 --- prog_toronto_fair_pass (Fair Pass Transit Discount Program)
   program_id: prog_toronto_fair_pass
@@ -754,6 +754,33 @@ LOCAL PROGRAMS — TORONTO
   apply_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
   contact_url: https://www.toronto.ca/services-payments/streets-parking-transportation/sidewalk-tours-wayfinding/accessible-streets/accessible-parking-permits/
   last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_tps_vulnerable_person_registry (Vulnerable Persons Registry (Toronto Police Service))
+  program_id: prog_tps_vulnerable_person_registry
+  name: Vulnerable Persons Registry (Toronto Police Service)
+  short_name: TPS Vulnerable Persons Registry
+  plain_language_summary: You can tell Toronto police in advance, for free, what an officer would need to know if they ever meet the person you care for in a crisis — what behaviours to expect, what calms them, who to call. Dispatchers see it when they are sent to that person. Two things Toronto does differently from every neighbouring registry, and both catch people out. YOU CANNOT FINISH THE REGISTRATION ONLINE: after you submit, police email you to come IN PERSON to your local Division with government photo ID and proof you are the guardian or hold power of attorney, and the record is not on the registry until you do. And the entry is DELETED AFTER TWO YEARS if nothing is updated — police say they will try to warn you, the form's own privacy text does not promise it.
+  jurisdiction: local_on
+  serves_municipalities: Toronto
+  administering_tier: single_tier
+  administering_body: Toronto Police Service
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis requirement and no income test — it turns on RISK, not on a label. Verbatim from the live form: 'Not all persons living with these conditions need be registered - only if the individual, their family member or their support person believes that their condition affects their cognitive ability, their behaviour could be perceived as violent, they may pose a danger to themselves or others or are likely to be reported missing.' WHO MAY SUBMIT, verbatim: 'The information will only be accepted if it is entered by the vulnerable person named in the record, their parent or guardian or a person with power of attorney or similar authority over the individual.'
+  typical_annual_value_notes: Free.
+  application_lifecycle: periodic
+  renewal_interval_years: 2
+  overview_url: https://www.tps.ca/services/vulnerable-persons-registry/
+  apply_url: https://core.tps.ca/dors/startreport/100001500/101865500
+  action_url: https://core.tps.ca/dors/startreport/100001500/101865500
+  funding_period_rules: Entries EXPIRE two years after registration. Verbatim: 'Entries on the Vulnerable Person Registry are set to expire 2 years after a person has been entered onto the system.' Toronto Police say they will attempt to make contact before expiry; the form's own privacy text is blunter — 'If no update to the record has been submitted within two years the record will be deleted from the system.' Treat the renewal as yours to diarise.
+  program_mechanics: THREE STEPS, AND THE SECOND IS WHERE REGISTRATIONS DIE. (1) Submit the online form. (2) Police email you to attend your local Division IN PERSON with government photo ID plus proof of guardianship or power of attorney — the record is not live until this is done. (3) It is then visible to dispatchers and responding officers. A paper 'Vulnerable Persons Registry Occurrence Form' can be taken to a Division instead. YOU CANNOT EDIT OR REMOVE IT ONLINE, verbatim: 'If you wish to change the information or want to remove the entry from the registry, please visit the police station to file a supplemental report.' DATA SHARING IS WIDER THAN FAMILIES EXPECT — the form's privacy policy says the information 'may be accessible to other police agencies upon request', may be shared with 'Toronto Fire Services, Toronto Paramedic Services or other police organizations', and 'may also be shared with organizations such as media and public transit organizations in cases where a Vulnerable Person has been reported missing.'
+  last_verified_date: 2026-08-20
   confidence: high
 
 

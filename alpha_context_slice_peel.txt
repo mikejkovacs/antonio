@@ -78,7 +78,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
 LOCAL PROGRAMS — REGION OF PEEL
 ==============================================================================
 
-# programs (78 rows)
+# programs (79 rows)
 
 --- prog_peel_transhelp (TransHelp)
   program_id: prog_peel_transhelp
@@ -2173,6 +2173,32 @@ LOCAL PROGRAMS — REGION OF PEEL
   eligibility_url: https://caledon.library.on.ca/visiting-library-service/
   apply_url: https://caledon.library.on.ca/visiting-library-service/
   contact_url: https://caledon.library.on.ca/visiting-library-service/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_public_health_dental_children (Preventive Dental Services for Children — Peel Public Health)
+  program_id: prog_peel_public_health_dental_children
+  name: Preventive Dental Services for Children — Peel Public Health
+  short_name: Peel Public Health children's dental
+  plain_language_summary: If the child you care for is 17 or under, lives in Peel, and the dentist is simply out of reach financially, Peel Public Health's own dental staff will clean their teeth, seal the molars and apply fluoride — free, with no programme to join first and no diagnosis test. Peel is also where you enrol a child in Healthy Smiles Ontario, the provincial card a regular dentist bills for fillings and emergencies. THE SENTENCE MOST FAMILIES GET WRONG, verbatim from the Region: 'Households with dental insurance or the Canadian Dental Care Plan can still enroll in Healthy Smiles Ontario.' Having coverage does not disqualify you.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Peel Public Health (Health Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Affordability-screened, NOT document-tested — no income threshold is published. Verbatim: 'Children may qualify for preventive dental services if: They live in Peel. They are 17 years and younger. The cost of going to the dentist is too expensive for the family.' Healthy Smiles Ontario, the separate provincial card Peel enrols you in, is 'a government funded dental program that provides free dental services for eligible children 17 years and younger.'
+  typical_annual_value_notes: Free. Covers, verbatim: 'Dental cleaning · Pit and fissure sealants · Professionally applied topical fluoride', plus oral-health education, delivered by Peel Public Health dental staff 'free of charge'. ⚠ The Healthy Smiles EMERGENCY AND ESSENTIAL SERVICES stream is rationed and the Region says so plainly: 'Children enrolled in this stream are covered for 6 months' and 'Each child can enroll up to a maximum of 3 times in their lifetime.' Three uses, ever.
+  application_lifecycle: one_time
+  overview_url: https://peelregion.ca/children-parenting/childrens-dental-health/preventive-dental-services
+  funding_period_rules: NOTHING IS RETROACTIVE, verbatim: 'Dental services received before approval will not be reimbursed.' And there is a HARD 20-BUSINESS-DAY CLOCK on returning the Parent Notification Form after a school dental screening flags urgent need.
+  program_mechanics: Two clinics, verbatim: Brampton East Dental Clinic, 10 Peel Centre Drive, Suite A, Suite 101, Brampton ON L6T 4B9; and the Fairview clinic, Parkways West Plaza, 325 Central Parkway W., Unit 21, Mississauga. Book on 905-799-7700 or 1-888-919-7800. ⚠ NOT EVERY DENTIST TAKES THE HEALTHY SMILES CARD — 'Ask your dentist if they accept Healthy Smiles Ontario'; Peel Public Health will help find one by phone.
   last_verified_date: 2026-08-20
   confidence: high
 

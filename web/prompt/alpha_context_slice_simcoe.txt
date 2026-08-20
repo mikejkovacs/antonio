@@ -274,7 +274,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
 LOCAL PROGRAMS — COUNTY OF SIMCOE
 ==============================================================================
 
-# programs (97 rows)
+# programs (99 rows)
 
 --- prog_simcoe_linx_plus (LINX PLUS+ Specialized Accessible Transit (Simcoe County))
   program_id: prog_simcoe_linx_plus
@@ -2608,6 +2608,59 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Tuition is not published on the programme page; it links to Georgian's general tuition and fees page, and points to OSAP and to 'awards, scholarships and bursaries'.
   application_lifecycle: one_time
   overview_url: https://www.georgiancollege.ca/academics/full-time-programs/community-integration-through-co-operative-education-cice/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_simcoe_housing_retention (Housing Retention Program (County of Simcoe))
+  program_id: prog_simcoe_housing_retention
+  name: Housing Retention Program (County of Simcoe)
+  short_name: Simcoe Housing Retention Program
+  plain_language_summary: If you are behind on rent, mortgage or utilities anywhere in Simcoe County — or you have found somewhere affordable and cannot cover first or last month's rent, or the move itself — the County can pay it once, directly to the landlord, the utility or the moving company. It is a grant, not a loan. YOU APPLY BY PHONE, NOT ONLINE: a caseworker takes the application and decides on the call, so have the N4, your income figures and the landlord's details in front of you before you dial.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Social Housing, funded through the provincial Homelessness Prevention Program; Empower Simcoe is a named intake partner
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate — need- and income-based. ODSP MATTERS HERE AND IS NAMED: recipients of social assistance qualify, with ODSP recipients on basic needs explicitly named for the First Month's Rent stream, and the programme also serves 'individuals and families with low-income (non-social application)'. Arrears help is aimed at people who have been ISSUED AN N4 and are facing eviction, and total housing costs must be sustainable against monthly income. ⚠ UNLIKE TORONTO, SIMCOE DOES NOT SPLIT THE DOOR: Toronto sends OW/ODSP recipients to its Housing Stabilization Fund and everyone else to the Rent Bank. Here one programme serves both, so there is no wrong door to pick.
+  typical_annual_value_low: 1500
+  typical_annual_value_high: 3500
+  typical_annual_value_notes: Verbatim: 'up to $1,500 within a 24-month period' for singles and couples; 'up to $3,500 within a 24-month period' for families. ⚠ THAT CAP IS COMBINED ACROSS ALL THE INTERVENTIONS, not per intervention — spending it on arrears this winter leaves nothing for a move next year. Covers first month's rent, last month's rent, rental and mortgage arrears, utility arrears, and moving and storage costs.
+  application_lifecycle: periodic
+  renewal_interval_years: 2
+  overview_url: https://www.simcoe.ca/residents/housing/housing-retention-program/
+  funding_period_rules: The $1,500 / $3,500 ceiling runs on a ROLLING 24-MONTH WINDOW and is shared across every stream — the same structural trap carried on prog_hamilton_housing_emergency_fund.
+  program_mechanics: PHONE INTAKE, verbatim: 'Call 705-722-3132 ext. 1833 to complete an application over the phone.' Second route, and it matters for this population because the agency is one families already know: Empower Simcoe, 705-739-0485, housingcalls@empowersimcoe.ca. ⚠ FUNDS ARE ISSUED TO THIRD PARTIES, NEVER TO YOU — landlord, utility or moving company. Do not plan on receiving cash.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_wasaga_snow_removal_assistance (Snow Removal Financial Assistance Program — Town of Wasaga Beach)
+  program_id: prog_wasaga_snow_removal_assistance
+  name: Snow Removal Financial Assistance Program — Town of Wasaga Beach
+  short_name: Wasaga Beach snow removal grant
+  plain_language_summary: If you own and live in your Wasaga Beach home and cannot clear your own driveway because of a permanent mobility disability — or you are 65+ and on the Guaranteed Income Supplement — the Town pays you back up to $400 a winter for hiring someone to do it. YOU PAY FIRST AND CLAIM AFTER, so plan the cash flow. It runs season by season with an application deadline in JANUARY and a receipts deadline the following JULY, and the Town does not arrange the contractor — you hire and it reimburses.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach
+  administering_tier: city
+  administering_body: Town of Wasaga Beach — Treasury / Finance
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ THIS IS A MOBILITY GATE, NOT A DISABILITY GATE, and the difference decides most applications. Verbatim: 'eligible low-income older adults (65+ years of age) OR a person who have been permanently confined to a wheelchair, restricted to the permanent use of crutches or braces, or otherwise be permanently disabled in such a way as to restrict physical mobility'. Developmental disability, autism, mental-health disability and episodic conditions are OUTSIDE it — the same trap already carried on prog_brampton_snow_removal_assistance. NO AGE FLOOR on the disability route. […]
+  typical_annual_value_high: 400
+  typical_annual_value_notes: Verbatim: 'Qualifying applicants will receive a grant of up to $400.'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.wasagabeach.com/programs-services/roads
+  funding_period_rules: RUNS SEASON BY SEASON, and the deadlines are the thing to diarise. In the most recent published season the application closed 23 January 2026 and reimbursement forms were due 23 July 2026; the Town has not yet published the next season's dates, so confirm them before relying on the pattern. If your provider demands payment up front you may submit the reimbursement form early. Funding is conditional — the Town's own wording is 'available while program funding remains in place.'
+  program_mechanics: ⚠ THE TOWN FUNDS THE GRANT BUT DOES NOT ARRANGE THE CONTRACTOR, verbatim: 'The Town of Wasaga Beach only provides the financial assistance for clearing snow from driveways, not the service.' You hire, you pay, you claim; a cash receipt per occurrence is the preferred proof. The application PDF is linked from the Roads page; return it by mail, in person at 30 Lewis Street, or scanned to financemanager@wasagabeach.com. Inquiries: Finance Manager, 705-429-3844.
   last_verified_date: 2026-08-20
   confidence: high
 
