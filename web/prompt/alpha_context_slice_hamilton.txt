@@ -47,7 +47,7 @@ GEOGRAPHY CROSSWALK — HAMILTON
 LOCAL PROGRAMS — HAMILTON
 ==============================================================================
 
-# programs (17 rows)
+# programs (50 rows)
 
 --- prog_hsr_fare_assist (HSR Fare Assist)
   program_id: prog_hsr_fare_assist
@@ -75,7 +75,7 @@ LOCAL PROGRAMS — HAMILTON
   apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
   contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
   action_url: https://specialsupportsbenefits.hamilton.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_hamilton_ats_darts (Accessible Transportation Services (DARTS))
@@ -100,7 +100,7 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
   apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
   contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/darts
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_hamilton_accessible_parking_permit (Reserved Accessible On-Street Parking Permit)
@@ -156,7 +156,7 @@ LOCAL PROGRAMS — HAMILTON
   apply_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
   contact_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
   action_url: https://www.hamilton.ca/form/recreation-assistance-program-ap
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_hamilton_camp_kidaca_support (Camp Kidaca Support Program)
@@ -205,7 +205,7 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
   apply_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
   contact_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_hamilton_rcf_subsidy (Residential Care Facilities Subsidy Program)
@@ -231,7 +231,7 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
   apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
   contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_hamilton_property_tax_deferral (Property Tax Deferral for Low-Income Seniors and Persons with Disabilities)
@@ -257,8 +257,8 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
   apply_url: https://www.hamilton.ca/sites/default/files/2026-03/propertytaxes-full-deferral-of-tax-application-2026.pdf
   contact_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
-  last_verified_date: 2026-06-02
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hamilton_special_supports (Special Supports Program)
   program_id: prog_hamilton_special_supports
@@ -283,8 +283,8 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
   apply_url: https://specialsupportsbenefits.hamilton.ca/
   contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
-  last_verified_date: 2026-06-02
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hamilton_snow_clearing_subsidy (Snow Clearing Subsidy)
   program_id: prog_hamilton_snow_clearing_subsidy
@@ -309,8 +309,8 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
   apply_url: https://www.hamilton.ca/sites/default/files/2026-02/Snow-Angels-Application-Snow-Removal-Subsidy-Fillable-2026.pdf
   contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
-  last_verified_date: 2026-06-02
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hamilton_access_to_housing (Access to Housing (Subsidized Housing Registry))
   program_id: prog_hamilton_access_to_housing
@@ -334,8 +334,8 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/priority-applications
   apply_url: https://www.hamilton.ca/sites/default/files/2026-02/supportedhousing-access-to-housing-application-package-2026.pdf
   contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
-  last_verified_date: 2026-06-02
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hamilton_taxi_scrip (Taxi Scrip Program)
   program_id: prog_hamilton_taxi_scrip
@@ -386,7 +386,7 @@ LOCAL PROGRAMS — HAMILTON
   eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
   apply_url: https://www.hamilton.ca/sites/default/files/2025-02/supports-home-management-referral-form-fillable-feb2025.pdf
   contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- prog_hamilton_ontario_renovates_pwd (Person with Disabilities Ontario Renovates)
@@ -442,8 +442,8 @@ LOCAL PROGRAMS — HAMILTON
   retroactive_window: N/A
   funding_period_rules: Appointment-based clinical service; capacity-limited.
   program_mechanics: Submit application → Public Health reviews income/insurance → clinic phones approved applicants to book → treatment at no cost.
-  last_verified_date: 2026-06-23
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hamilton_housing_emergency_fund (Hamilton Housing Emergency Fund)
   program_id: prog_hamilton_housing_emergency_fund
@@ -472,8 +472,8 @@ LOCAL PROGRAMS — HAMILTON
   retroactive_window: N/A
   funding_period_rules: Budget-limited; per-household cap by size within a rolling 24-month period. One-time per qualifying crisis.
   program_mechanics: Submit application + ODSP/OW stub (≤30 days) at the correct intake point → eligibility review (95% income test, residency, crisis) → if approved, payment to landlord/utility within ~15 business days.
-  last_verified_date: 2026-06-23
-  confidence: medium
+  last_verified_date: 2026-08-20
+  confidence: high
 
 --- prog_hsr_support_person (HSR Support Person ID Card)
   program_id: prog_hsr_support_person
@@ -501,6 +501,833 @@ LOCAL PROGRAMS — HAMILTON
   program_mechanics: Apply through Accessible Transportation Services (ATS) with a health-care professional's certification of the need for a support person. Present the card when a support person travels with you; one support person rides free per trip (the person can change). Renew every 3 years.
   last_verified_date: 2026-08-06
   confidence: high
+
+--- prog_hsr_sunflower (Hidden Disabilities Sunflower on HSR)
+  program_id: prog_hsr_sunflower
+  name: Hidden Disabilities Sunflower on HSR
+  short_name: HSR Sunflower
+  plain_language_summary: A free lanyard or wristband that tells HSR drivers and staff you may need extra time, patience or help — without you having to explain why. Walk into HSR Customer Service at the Hamilton GO Centre, 36 Hunter Street East, and ask. There is no application and no proof of disability required. Be clear about what it is not: it changes nothing about your fare, and wearing it is entirely your choice.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Hamilton Street Railway (HSR)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Non-visible disability, defined broadly by the City: "A non-visible disability can include, but is not limited to, autism, anxiety, chronic pain, hearing or vision loss, dementia, epilepsy, learning difficulties, and mental health conditions." No proof, no assessment, no age gate published. "You do not need to explain your disability to wear the Sunflower."
+  typical_annual_value_notes: Free item, no cash value. The City states the limit itself: "The Sunflower program is not a fare program and regular HSR fares still apply."
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
+  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
+  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_mto_parking_exemptions (Municipal parking payment and time-limit exemptions (MTO Accessible Parking Permit holders))
+  program_id: prog_hamilton_mto_parking_exemptions
+  name: Municipal parking payment and time-limit exemptions (MTO Accessible Parking Permit holders)
+  short_name: Hamilton parking exemptions
+  plain_language_summary: If you hold a provincial Accessible Parking Permit, Hamilton waives what you would otherwise pay to park: free in City-operated municipal car parks up to the posted limit or 8 hours, whichever is less; free at on-street meters and pay machines for up to three hours; and up to 12 hours where a 1, 2 or 3-hour time limit is posted. There is nothing to apply for — the exemption follows the permit. Two things to watch: it does not apply at Municipal Car Park 37, the Summers Lane garage at 80 Main Street West, and it never overrides a posted no-parking or rush-hour restriction.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Parking / Parking Enforcement
+  program_type: discount_access
+  acquisition_model: entitlement
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No municipal disability test at all — every exemption is conditioned on holding a valid provincial permit: "Only vehicles displaying a valid MTO Accessible Parking Permit are authorized to park in designated accessible parking spaces." The disability assessment happens once, at ServiceOntario, for prog_accessible_parking_permit.
+  typical_annual_value_notes: No published dollar figure, but the cash value is real and recurring for anyone with frequent downtown appointments — municipal car parks and on-street meters are both waived.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
+  contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_emergency_repair (Emergency Repair Program (City of Hamilton))
+  program_id: prog_hamilton_emergency_repair
+  name: Emergency Repair Program (City of Hamilton)
+  short_name: Hamilton ERP
+  plain_language_summary: A grant of up to $5,000 — not a loan — for urgent repairs to a home you own and live in, if you receive Ontario Works or ODSP and the MPAC assessment is $330,000 or less. The accessibility rule is the part that catches people out: ERP will repair an accessibility modification you already have, but it will not build a new one. For a new ramp or lift, the answer is Ontario Renovates, same Loans Officer, same phone extension. Money runs out — it is first come, first served — and any work you start before approval is not covered.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Housing Services Division
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: ontario_works_or_odsp_receipt
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A hard social-assistance gate, not a general income test, verbatim: "The Emergency Repair Program (ERP) is open to Ontario Works (OW) and Ontario Disability Support Program (ODSP) homeowners..." and "You must be current recipients of Ontario Works (OW) or Ontario Disability Support Program (ODSP)". Disability relevance is the ODSP door plus the accessibility-repair line in the eligible-works list.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 5000
+  typical_annual_value_notes: "provided in the form of a grant up to the amount of $5,000" — a grant, nothing to repay. Hard cap: "the portion of costs exceeding $5000" is ineligible and the family pays it.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
+  amount_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
+  apply_url: https://www.hamilton.ca/sites/default/files/2023-01/supportedhousing-emergency-repair-program-application-october-2022.pdf
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_hamilton_social_housing_review (Social Housing Review Panel (City of Hamilton))
+  program_id: prog_hamilton_social_housing_review
+  name: Social Housing Review Panel (City of Hamilton)
+  short_name: Hamilton Social Housing Review
+  plain_language_summary: If Hamilton or a housing provider decides against you on social housing — including a decision about eligibility for special needs housing, or the size or type of unit — you can ask an independent panel to review it. It is free. Two things decide whether you get heard at all: you must have tried the housing provider's own internal review first, and you have ten business days from the Notice of Decision to file. The panel's decision is final — there is no appeal after it.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Housing Services Division, Social Housing Review Panel
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Open to City of Hamilton social housing applicants and tenants. Reviewable grounds explicitly include, verbatim, "Eligibility for special needs housing." alongside the size or type of RGI unit and building mandate — which is what makes it a disability route rather than a generic appeal.
+  typical_annual_value_notes: Free. The value is the decision, not a payment.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
+  apply_url: https://www.hamilton.ca/sites/default/files/2024-12/supportedhousing-request-for-social-housing-review-form-nov-2024.pdf
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
+  appeal_window: 10 business days from receipt of the Notice of Decision or Internal Review result. Panel decisions are final — no further appeal.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_cohb (Canada-Ontario Housing Benefit — Hamilton local administration)
+  program_id: prog_hamilton_cohb
+  name: Canada-Ontario Housing Benefit — Hamilton local administration
+  short_name: Hamilton COHB
+  plain_language_summary: A portable monthly rent benefit paid by the Province — but in Hamilton you cannot apply for it. The City selects who is referred, and only from three priority groups: people experiencing chronic homelessness, victims of abuse, and households whose housing allowance is ending. If you are offered it there is a real trade to weigh: accepting COHB means agreeing to come off the Access to Housing waiting list for subsidized housing. And the renewal is unforgiving — the Province mails renewals each May, they are due by September 1, and missing that date ends the benefit permanently.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Province of Ontario (Ministry of Finance), referred by the City of Hamilton
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income_and_rent
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability stream and no disability test. The reason to carry it for our population is the ODSP interaction, verbatim: "All payments under the COHB program are exempt as income for the purposes of social assistance and will not affect benefits from Ontario Works or Ontario Disability Support Program." Applicants must be on, or eligible for, the Access to Housing centralized waiting list.
+  typical_annual_value_notes: Amount is set provincially from the gap between 30% of household income and average market rent for the area and household size; the City's Hamilton page publishes no local figure.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
+  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
+  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
+  funding_period_rules: Provincial renewals issue each May and are due September 1. A missed deadline ends eligibility permanently — reinstatement is not permitted.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_hamilton_discretionary_emergency_dental (Discretionary Adult Emergency Dental Treatment Plan (City of Hamilton))
+  program_id: prog_hamilton_discretionary_emergency_dental
+  name: Discretionary Adult Emergency Dental Treatment Plan (City of Hamilton)
+  short_name: Hamilton emergency dental
+  plain_language_summary: Free emergency dental treatment for adults 18 to 64 on Ontario Works, ODSP or Assistance for Children with Severe Disabilities, and for low-income residents — paid by the City at its own fee schedule, at a dentist of your choosing. It covers exams, x-rays, fillings, extractions and root canals on front teeth only, with a limit of four symptomatic teeth per visit and four visits a calendar year. It does not cover cleaning and scaling — for that you call the Public Health dental clinic on 905-546-2424 ext. 3789 — and it does not cover crowns, bridges, orthodontics or sedation.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Special Supports Program
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 64
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: social_assistance_receipt_or_low_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "Mandatory and discretionary dental services are available to those receiving Ontario Works, Ontario Disability Support Program (ODSP), Assistance for Children with Severe Disabilities (ACSD)." ODSP and ACSD are both disability doors. The fee guide's own title bounds the age: "Ontario Works Adult; Ontario Disability Support Program Dependent Adult and Low Income (18 to 64 years)".
+  typical_annual_value_notes: Free to the client at the City-set schedule. No dollar cap is published; the limits are clinical — a maximum of 4 symptomatic teeth per visit and 4 visits per Jan-Dec year.
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  amount_url: https://www.hamilton.ca/sites/default/files/2026-07/supportprograms-Discretionary-Adult-Emergency-Treatment-Dental-Services-and-Fee-Guide-July2026-accessible.pdf
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  apply_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  funding_period_rules: 4 emergency/treatment visits per Jan-Dec calendar period; max 4 symptomatic teeth per visit. Pre-approvals, where still accepted, are honoured 6 months from approval.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_discretionary_denture (Discretionary Denture Program (City of Hamilton))
+  program_id: prog_hamilton_discretionary_denture
+  name: Discretionary Denture Program (City of Hamilton)
+  short_name: Hamilton dentures
+  plain_language_summary: The City pays for dentures for adults on Ontario Works, ODSP or a low income, at its own fee schedule. You do not apply — your denturist or dentist sends a predetermination to the Special Supports Program by fax or mail, and when it is approved the City mails you an approval letter to take back to them. If you already have Canadian Dental Care Plan coverage you must claim there first and bring the Sun Life Explanation of Benefits: Ontario Works pays second, not first.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Special Supports Program
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: social_assistance_receipt_or_low_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Fee guide title, verbatim: "Ontario Works Adult; Ontario Disability Support Program and Low Income Denture Program Schedule of Services and Fees". The ODSP door is the disability hook; the low-income door has none.
+  typical_annual_value_notes: Free to the client at the City-set schedule; the published fee guide is the schedule the denturist is paid against, not a cap on the family.
+  application_lifecycle: periodic
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  amount_url: https://www.hamilton.ca/sites/default/files/2026-07/supportprograms_DentureFeeGuide-July2026-accessible.pdf
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  apply_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_funerals (Funerals, Burials and Cremations assistance (City of Hamilton))
+  program_id: prog_hamilton_funerals
+  name: Funerals, Burials and Cremations assistance (City of Hamilton)
+  short_name: Hamilton funeral assistance
+  plain_language_summary: If someone dies in Hamilton and their estate cannot cover a basic funeral, burial or cremation, the City will pay at its approved rates. There is one thing you must do first and it is easy to miss in the hours after a death: call Special Supports on 905-546-2590 BEFORE anyone signs anything with a funeral home. The City will not reimburse a funeral once a contract is signed, and it will not pre-approve arrangements for someone who is still alive. If the person was receiving Ontario Works or ODSP, no application is needed — but eligibility is still reviewed.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Special Supports Program
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: estate_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Estate-tested, not disability-tested. The disability relevance is the automatic route, verbatim: "Applications are not required for deceased persons who were in receipt of Ontario Works (OW) or Ontario Disability Support Program (ODSP) benefits at their time of death, however, eligibility must be reviewed." Carried for the caregiver of an ODSP recipient, for whom this is the answer at the worst possible moment.
+  typical_annual_value_notes: KNOWN GAP, stated rather than estimated: the package rates are NOT published anywhere on the City's page — the raw HTML and extracted text were searched for '$' and 'rate' on 2026-08-20 and neither appears. Two packages exist, "two funeral packages according to rates approved": Full Service (one visitation and service plus cremation and burial) and Immediate Disposition (no visitation or service). Call 905-546-2590 for the current schedule. Do not estimate an amount.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
+  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
+  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_flamborough_snow_angels (Snow Angels (Flamborough Connects) — Waterdown)
+  program_id: prog_flamborough_snow_angels
+  name: Snow Angels (Flamborough Connects) — Waterdown
+  short_name: Snow Angels Waterdown
+  plain_language_summary: Free volunteer snow clearing in Waterdown for people on a low income who are 65 or older or identify as having a disability — sidewalk, windrow and the path to your main door, within 24 hours of a snowfall. Runs November 1 to March 31. One thing you have to decide before you apply: you cannot have this AND the City of Hamilton's Snow Clearing Subsidy. It is one or the other — $450 in cash from the City, or free labour here. If finding and managing a contractor is the hard part, the labour may be worth more than the money.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Flamborough Connects
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility criterion verbatim: "Be a senior (65+) or identify as a person with a disability". NOTE THE CONTRAST WITH THE CITY SUBSIDY, and it is a real routing answer: Snow Angels says "identify as a person with a disability" — NOT "physical disability", which is what prog_hamilton_snow_clearing_subsidy requires. A Waterdown resident with a developmental or psychiatric disability plausibly fits Snow Angels where the City subsidy's wording is doubtful. Also required: "Have no one in the household physically able to remove snow".
+  typical_annual_value_notes: Free — volunteer labour, no cash. Verbatim: "The Snow Angels program in Flamborough is free and runs from November 1 to March 31."
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  eligibility_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  apply_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  contact_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  funding_period_rules: Runs each snow season, November 1 to March 31. Mutually exclusive with the City of Hamilton Snow Clearing Subsidy.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_hamilton_child_care_referral (Child Care Services Referral (City of Hamilton))
+  program_id: prog_hamilton_child_care_referral
+  name: Child Care Services Referral (City of Hamilton)
+  short_name: Hamilton child care referral
+  plain_language_summary: The route into subsidized child care in Hamilton when the usual work-or-school requirement does not fit — because your child has special needs, or because you cannot care for your child due to your own illness or disability. It is the gate: therapeutic coordinators review the referral before a fee-subsidy application can even be made. You cannot refer yourself. Call 905-546-2424 ext. 7133 or email childcaresubsidy@hamilton.ca with the name and fax number of the professional who will refer you — a family doctor, paediatrician, specialist, public health nurse, resource teacher, support facilitator, speech-language pathologist, shelter or CAS worker.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Child Care Subsidy Program (CMSM for child care)
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  age_min: 0
+  age_max: 4
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A disability hook on BOTH sides — the child's and the caregiver's — verbatim: "A child care services referral is required if: If child care is required due to the special needs of a child or If the parent/guardian is unable to care for the child due to illness or disability or There is a high-risk family situation." No diagnosis list; the referring professional makes the case.
+  typical_annual_value_notes: The referral itself is free; its value is unlocking the fee subsidy behind it. CWELCC has cut participating providers' rates 52.75% below March 2022 and subsidised families' fees a further 50% since 2022-12-31.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
+  eligibility_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
+  apply_url: https://www.hamilton.ca/sites/default/files/2026-01/child-care-referral-form-dec2025.pdf
+  contact_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
+  funding_period_rules: Fee-subsidy eligibility can be extended up to three months during a parent's medical leave with a doctor's note; beyond that a services referral is the route.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_child_adolescent_services (Child and Adolescent Services (City of Hamilton Public Health))
+  program_id: prog_hamilton_child_adolescent_services
+  name: Child and Adolescent Services (City of Hamilton Public Health)
+  short_name: Hamilton Child & Adolescent Services
+  plain_language_summary: A free children's mental health clinic run by the City. The walk-in is the part worth knowing: a 90-minute single session with a qualified therapist, no referral and no health card needed, at 100 Main Street East Suite 220 — Monday 9-12, Tuesday 1-7, Wednesday 9-7, Thursday 1-4, with the last walk-in taken 90 minutes before closing. There are a limited number of sessions each day, so "walk in" can still mean coming back tomorrow. Ongoing counselling is different: that needs a referral from Lynwood Charlton Centre. Call 905-546-2424 ext. 3678.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Public Health Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Child and Adolescent Services is a community-based children's mental health clinic. It is part of Public Health Services in the City of Hamilton. We provide mental health counselling and treatment for children and youth, under 18, and their families. Our services are confidential and free." No diagnosis required. Presenting issues named on the page: social/emotional/behavioural difficulties, self-harm, suicidal thoughts, anxiety, depression, grief, gender and sexuality, trauma, fire setting, school difficulties. Team includes Occupational Therapy and Psychological Services.
+  typical_annual_value_notes: Free. No health card required for the walk-in.
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
+  eligibility_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
+  apply_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
+  contact_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_alarmed_and_ready (Alarmed and Ready Program (Hamilton Fire Department))
+  program_id: prog_hamilton_alarmed_and_ready
+  name: Alarmed and Ready Program (Hamilton Fire Department)
+  short_name: Alarmed and Ready
+  plain_language_summary: Hamilton firefighters will come to your home and install or replace smoke and carbon monoxide alarms, free of charge, if you own your home and are a senior, have a physical disability, or are on a low income. Appointments run 8am to 8pm Monday to Friday — call 905-546-2424 ext. 1380 or email fire.prevention@hamilton.ca. If you rent, this visit is not for you: your landlord is legally responsible for your alarms. But the same number is still your route — Fire Prevention will follow up with a landlord who is not maintaining them.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: City of Hamilton — Hamilton Fire Department, Fire Prevention
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: low_income_or_senior_or_physical_disability
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: "PHYSICAL disability" — the City's own narrowing, verbatim: "If you own your home and are a senior, have a physical disability or are running your household on a low income, firefighters will come to your home and either replace your batteries or fully install the correct number of smoke and/or carbon monoxide alarms for your home, free of charge." DO NOT WRITE "a disability": this is the second City programme gated on physical disability specifically (the other is prog_hamilton_snow_clearing_subsidy). A developmental or psychiatric disability alone is not obviously covered — though the low-income door is open to anyone. […]
+  typical_annual_value_notes: Free — alarms and installation both, "free of charge".
+  application_lifecycle: one_time
+  overview_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
+  eligibility_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
+  contact_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_t911 (Text with 911 (T9-1-1) — Hamilton Police Service)
+  program_id: prog_hamilton_t911
+  name: Text with 911 (T9-1-1) — Hamilton Police Service
+  short_name: Hamilton T9-1-1
+  plain_language_summary: Emergency access by text for people who are Deaf, deafened, hard of hearing or speech-impaired. The mechanism is the opposite of what the name suggests, and getting it wrong in an emergency is dangerous: you still CALL 9-1-1. Texting the digits 9-1-1 does not reach anyone. When you call, the operator sees that your phone is registered and, if nobody answers their voice question, starts texting you. So: place the call, leave the line open, say nothing, and wait for the text. The other half matters just as much — you have to register with your own wireless carrier in advance. A phone that was never registered will not work when you need it.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Police Service (delivering the national T9-1-1 service)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Verbatim, Hamilton Police: "persons who are Deaf, Deafened, Hard of Hearing or Speech Impaired (DHHSI)". National site: "T9-1-1 is a service available to you if you are part of the deaf, deafened, hard of hearing or speech impaired (DHHSI) community." No assessment or certification — registration is with the wireless carrier.
+  typical_annual_value_notes: No fee for the service; an active wireless subscription is required.
+  application_lifecycle: one_time
+  overview_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
+  eligibility_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
+  apply_url: https://www.textwith911.ca/
+  contact_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_hpl_home_library_service (Home Library Service (Hamilton Public Library))
+  program_id: prog_hpl_home_library_service
+  name: Home Library Service (Hamilton Public Library)
+  short_name: HPL Home Library Service
+  plain_language_summary: Hamilton Public Library brings books, audiobooks and other materials to your door if you cannot get to a branch. The eligibility line is unusually generous and worth reading twice: it covers being housebound "because of age, illness, frailty, or caregiver responsibilities" — so a caregiver who cannot leave the house qualifies in their own right, not just the person they care for. Free, no late fines, postage-paid returns. Call 905-546-3200 x 3222 or email HLS@hpl.ca. Expect four to six weeks from applying to the first delivery.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Public Library (a City of Hamilton board)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: HPL's own page, verbatim: "Homebound or institutionalized for three months or more because of age, illness, frailty, or caregiver responsibilities." THE CAREGIVER CLAUSE IS LOAD-BEARING AND IT IS ON THE OWN SITE, not just in a directory: a person housebound BECAUSE THEY ARE CARING FOR SOMEONE qualifies independently. That is genuinely rare across Layer 1 and it is directly ours. Catchment, verbatim: "The Home Library Service provides library materials to Hamilton residents unable to get to any of our 23 branches or Bookmobile sites."
+  typical_annual_value_notes: Free — no charge, no late fines, postage-paid returns.
+  application_lifecycle: one_time
+  overview_url: https://www.hpl.ca/Home-Library-Service
+  eligibility_url: https://www.hpl.ca/Home-Library-Service
+  apply_url: https://www.hpl.ca/Home-Library-Service
+  contact_url: https://www.hpl.ca/Home-Library-Service
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hpl_cela (CELA — Centre for Equitable Library Access (via Hamilton Public Library))
+  program_id: prog_hpl_cela
+  name: CELA — Centre for Equitable Library Access (via Hamilton Public Library)
+  short_name: HPL CELA
+  plain_language_summary: More than 85,000 books, magazines and newspapers in audio, e-text and braille, free, through your Hamilton library card. The eligibility test is broader than most people expect: it is difficulty reading print "because of a visual, physical or learning disability" — so it reaches dyslexia and physical conditions that make holding or turning a book hard, not only blindness and low vision. You register yourself on CELA's website; there is no assessment and no gatekeeper.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Centre for Equitable Library Access, accessed through Hamilton Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|physical_disability
+  diagnosis_gate_notes: HPL's own page, verbatim: "Do you have difficulty reading print? If you have trouble reading print because of a visual, physical or learning disability the Hamilton Public Library offers lots of other ways to read." The test is PRINT DISABILITY BROADLY — visual, physical AND learning — which reaches far more people than a blind-and-low-vision row would, and it is stated in the source's own words. Access is via an HPL card, which is free to Hamilton residents.
+  typical_annual_value_notes: Free with a Hamilton Public Library card.
+  application_lifecycle: one_time
+  overview_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
+  eligibility_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
+  apply_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
+  contact_url: https://www.hpl.ca/access
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_early_words (Early Words Preschool Speech and Language Program (Hamilton))
+  program_id: prog_early_words
+  name: Early Words Preschool Speech and Language Program (Hamilton)
+  short_name: Early Words
+  plain_language_summary: Free speech and language assessment and therapy for Hamilton children from birth to school entry, funded by the Province and run by ASCY with Ron Joyce Children's Health Centre. Parents refer their own child — no doctor's note needed — through the online intake form at ascy.ca/intake or by calling 905-381-2828 ext. 224. Assessment and intervention are also available in French. There is a routing rule worth knowing before you call: if speech and language is the only concern, Early Words is the right door; if there are also behavioural or developmental concerns, or a suspected or confirmed diagnosis like autism or cerebral palsy, the right door is RJCHC on 905-521-7950. The wrong door costs months on the wrong waitlist.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Affiliated Services for Children and Youth (ASCY), with HHS Ron Joyce Children's Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 4
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: The hard age gate is on the intake form itself, verbatim: "Child's Date of Birth — Child must be under 5 years of age." Programme scope, verbatim: "Children with speech and language only needs are seen at Early Words." No diagnosis required — a parent's concern is enough. NB the pool's quote beginning "You can register for the program if you have concerns about your child's speech or language development..." is NOT on ASCY's programme page as of 2026-08-20; source it from ontario.ca or leave it out.
+  typical_annual_value_notes: Free — "Funded by the Government of Ontario."
+  application_lifecycle: one_time
+  overview_url: https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/
+  eligibility_url: https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/
+  apply_url: https://ascy.ca/intake/
+  contact_url: https://ascy.ca/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_smartstart_hub (SmartStart Hub — Hamilton (Hamilton Health Sciences))
+  program_id: prog_hamilton_smartstart_hub
+  name: SmartStart Hub — Hamilton (Hamilton Health Sciences)
+  short_name: Hamilton SmartStart Hub
+  plain_language_summary: Hamilton's designated front door for any concern about a child's development, from birth to 19 (or 21 if still in school). You do not need a diagnosis and you do not need a referral — families can refer themselves using the Family Referral Form, or call the intake office on 905-521-2100 ext. 77950. It sits with the Developmental Rehabilitation Program at Ron Joyce Children's Health Centre. One honest gap: the page does not say whether there is any charge, so ask when you call.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — Developmental Rehabilitation Program, Ron Joyce Children's Health Centre
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  age_min: 0
+  age_max: 21
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: NO DIAGNOSIS GATE IS STATED — that is the point of a SmartStart Hub. Verbatim: "SmartStart Hubs serve children and youth from birth until the age of 19, or up to age 21 if they are in school and living in Ontario." The trigger, verbatim: "Do you have concerns about your child's development? Are you unsure what your child's developmental support needs are? Are you unsure what services to seek or how to access them?"
+  typical_annual_value_notes: COST IS NOT STATED on the page and the row must not say "free". A phone-ledger question is open on the cost field alone: 905-521-2100 ext. 77950, "Is there any charge to a family for SmartStart Hub intake?"
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
+  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
+  contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_rjchc_school_based_rehab (School Based Rehabilitation Services (Ron Joyce Children's Health Centre))
+  program_id: prog_rjchc_school_based_rehab
+  name: School Based Rehabilitation Services (Ron Joyce Children's Health Centre)
+  short_name: SBRS Hamilton
+  plain_language_summary: Occupational therapy, physiotherapy and speech-language pathology delivered inside publicly funded Hamilton schools by Ron Joyce Children's Health Centre. The rule that surprises most parents: you cannot refer your own child. The school refers, through the RJCHC intake team — so the conversation you need is with your child's teacher or principal, not with the hospital. Which school your child attends decides where the therapy comes from: publicly funded schools get it here, while private school and home schooling get OT, PT and speech from Ontario Health atHome instead.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — McMaster Children's Hospital / Ron Joyce Children's Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "provides access to occupational therapy, physiotherapy, and speech-language pathology services for students with rehabilitation/habilitation needs. These services are provided in-school help students attend school, participate in school routines, and receive instruction in publicly funded education settings." (HHS's own grammar, reproduced.) Functional need, not diagnosis.
+  typical_annual_value_notes: Cost is not stated on the page. Do not write "free".
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
+  contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_oh_athome_school_health (School Health Support Services (Ontario Health atHome))
+  program_id: prog_oh_athome_school_health
+  name: School Health Support Services (Ontario Health atHome)
+  short_name: OH atHome school supports
+  plain_language_summary: Health supports delivered at school — and what you get depends on the kind of school. In a publicly funded school, Ontario Health atHome provides nursing, dietitian input, and referral and coordination; therapy comes from the children's treatment centre instead. In a private school or home schooling, Ontario Health atHome provides occupational therapy, physiotherapy, speech and language therapy and personal support as well. In every case except home schooling, the school principal or special education representative has to make the referral — nothing starts until that arrives. Home-schooling families are the one group who can refer directly: call 1-833-515-1234.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Ontario Health atHome — Hamilton Niagara Haldimand Brant
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: A three-part test, identical for public and private school, verbatim: "Has a valid Ontario health card * Is registered as a student at a school as defined under the Education Act * Would experience a significant disruption in school attendance, instruction or participation without the support of this program". Home schooling adds: "Has a valid letter of satisfactory instruction from their local school or local school board." Functional, not diagnostic — the third clause is the disability hook.
+  typical_annual_value_notes: Publicly funded; no fee to the family.
+  application_lifecycle: one_time
+  overview_url: https://ontariohealthathome.ca/community-care/school-supports/school-support-services/
+  eligibility_url: https://ontariohealthathome.ca/community-care/school-supports/school-support-services/
+  contact_url: https://ontariohealthathome.ca/contact/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ableliving_community_outreach (Community Outreach Services — attendant care (AbleLiving Services))
+  program_id: prog_ableliving_community_outreach
+  name: Community Outreach Services — attendant care (AbleLiving Services)
+  short_name: AbleLiving Community Outreach
+  plain_language_summary: Free, scheduled personal support at home in the Hamilton area — bathing, toileting, range of motion, daily living activities and light housekeeping, in your own home. There is a gate that matters more than the diagnosis wording and it is easy to miss: you must be able to direct your own care, or have someone who can do it for you as backup. Call 905-692-4465.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: AbleLiving Services (a Thrive Group organisation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: TWO LEGS THAT DISAGREE, and both are carried rather than one being silently picked. Red Book, verbatim: "Open to all adults with a permanent physical disability." AbleLiving's OWN site is broader and does NOT say permanent: "Community Outreach Services is designed to support individuals to live at home safely by providing essential, non-medical, personal support services for older adults and persons with disabilities on a scheduled basis." ** THE REAL GATE IS SELF-DIRECTION and it appears only on the own site: "Clients living in their own home, living in the community, must be able to direct their care needs and/or have an alternative support person or resource as a backup support if needed." A person who cannot direct their own care and has nobody to do it for them is not eligible. […]
+  typical_annual_value_notes: Red Book Fee: None — no charge for the funded stream. AbleLiving's directory record adds "Varies per program" at the organisation level, and a separate fee-for-service option exists; confirm which stream you are being offered.
+  application_lifecycle: one_time
+  overview_url: https://ableliving.org/programs/
+  eligibility_url: https://ableliving.org/programs/
+  contact_url: https://ableliving.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ableliving_homemaking (Homemaking Program (AbleLiving Services))
+  program_id: prog_ableliving_homemaking
+  name: Homemaking Program (AbleLiving Services)
+  short_name: AbleLiving Homemaking
+  plain_language_summary: Free light housekeeping, meal preparation and laundry at home in Hamilton for adults 18 and over living with a disability — you direct what gets done. This is Hamilton's actual homemaking answer. It has a ceiling worth knowing: it is described as low-acuity care, so it is not personal care. If what you need is help with bathing or toileting, ask about Community Outreach Services instead. Same number: 905-692-4465.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: AbleLiving Services (a Thrive Group organisation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: BROADER than the attendant-care programme beside it. Red Book, verbatim: "Open to all adults with a disability." Age Range: "ages 18 and older". Own site, verbatim: "Community Home Support ... Client directed light housekeeping services for adults living with disabilities in their own homes in Hamilton. Low acuity care."
+  typical_annual_value_notes: Red Book Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://ableliving.org/programs/
+  eligibility_url: https://ableliving.org/programs/
+  contact_url: https://ableliving.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ableliving_shared_living (Shared Living Services (AbleLiving Services))
+  program_id: prog_ableliving_shared_living
+  name: Shared Living Services (AbleLiving Services)
+  short_name: AbleLiving Shared Living
+  plain_language_summary: Congregate accessible living with 24-hour personal support and life-skills help, across several Hamilton-area sites. Room and board is charged; no rate is published, so ask. The thing to check before you get hopeful about any one address is that the sites do not all take the same people: Roxanne in east Hamilton admits only people being discharged from hospital or transferred from another programme, and both Roxanne and Binbrook require nursing as well as personal support. Ask which site, not just whether the programme takes you.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: AbleLiving Services (a Thrive Group organisation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Red Book, verbatim: "Open to all adults with a physical disability or traumatic brain injury who have their other needs met and are willing and able to direct their own services." Self-direction is a real gate here as across the AbleLiving cluster. PER-SITE GATES ARE NOT UNIFORM — see notes.
+  typical_annual_value_notes: Red Book Fee/Service, verbatim: "Room and board charges for congregate living." NO DOLLAR FIGURE IS PUBLISHED on either leg — do not estimate one. The Red Book's own description calls the Mistywood townhouse "geared-to-income".
+  application_lifecycle: one_time
+  overview_url: https://ableliving.org/programs/
+  eligibility_url: https://ableliving.org/programs/
+  contact_url: https://ableliving.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ableliving_supportive_housing (Supportive Housing — 24-hour attendant care, rent-geared-to-income (AbleLiving Services))
+  program_id: prog_ableliving_supportive_housing
+  name: Supportive Housing — 24-hour attendant care, rent-geared-to-income (AbleLiving Services)
+  short_name: AbleLiving Supportive Housing
+  plain_language_summary: A rent-geared-to-income, fully accessible one-bedroom apartment with 24-hour access to attendant and life-skills support — meal prep and eating, bathing, dressing, transferring, continence, medication, housekeeping, communication, arranging transportation and shopping. Three conditions all have to hold, and the third is the one that stops people: you must be able to live safely at home, direct your own services, and qualify to lease your own apartment. That last one is a tenancy and credit screen, not a disability screen — AbleLiving provides the support, not the tenancy, and rent is set by the landlord.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: AbleLiving Services (a Thrive Group organisation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: rent_geared_to_income
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Red Book, verbatim: "Open to all individuals with a physical disability or traumatic brain injury. Clients must be able to live safely in their home, direct their own services, and qualify to lease their own apartment." Own site is near-identical: "Clients must be able to live safely in their home, direct their own services and qualify to lease their own apartment." All three conditions must hold.
+  typical_annual_value_notes: Red Book Fee/Service, verbatim: "Rent is geared to income and determined by the landlord". That last clause is the one that matters — AbleLiving provides the attendant service, NOT the tenancy, so rent is negotiated with a third-party landlord.
+  application_lifecycle: one_time
+  overview_url: https://ableliving.org/programs/
+  eligibility_url: https://ableliving.org/programs/
+  contact_url: https://ableliving.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_capability_vis_able (Vis-Able Program (Capability Support Services))
+  program_id: prog_capability_vis_able
+  name: Vis-Able Program (Capability Support Services)
+  short_name: Vis-Able
+  plain_language_summary: Free attendant care plus orientation-and-mobility training for people 16 and over living with BOTH vision loss and a permanent physical condition, in Hamilton and Burlington. The double gate is the whole programme: vision loss on its own does not qualify, and a physical disability on its own does not qualify. If it is vision loss alone, Vision Loss Rehabilitation Ontario is the right door. Self-referrals are accepted — no DSO, no Ontario Health atHome, no doctor's note. Call 289-408-8000.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Capability Support Services Inc. (a Thrive Group organisation), with Vision Loss Rehabilitation Ontario
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|physical_disability
+  diagnosis_gate_notes: A DOUBLE GATE, and a third clause in the directory leg. Red Book, verbatim: "Must have both vision loss and a physical disability to qualify for service and require personal care." Own site, verbatim: "Vis-Able is an alliance between Capability Support Services and Vision Loss Rehabilitation Ontario. It is a goal-based program that fosters and promotes independence for adults experiencing difficulties with daily living as a result of vision loss and a permanent physical condition." Age Range: "Ages 16 and older" — the only row in this cluster starting at 16, not 18.
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://capabilitysupport.ca/programs/
+  eligibility_url: https://capabilitysupport.ca/programs/
+  contact_url: https://capabilitysupport.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_von_hamilton_adult_respite (In-Home Adult Respite (VON Hamilton))
+  program_id: prog_von_hamilton_adult_respite
+  name: In-Home Adult Respite (VON Hamilton)
+  short_name: VON in-home adult respite
+  plain_language_summary: A VON worker comes to your home so you can leave it. They provide company, personal care, supervision, light housekeeping, meal prep, laundry, medication assistance, and can go with your person to a medical appointment. A visit typically happens once a week for a few hours, and can also be booked occasionally to cover an appointment or event — so set your expectations there rather than on a big block of hours. VON visits first to meet you both and build a plan. Self-referral is fine; call 905-523-1055 ext. 405.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: VON Hamilton (Victorian Order of Nurses for Canada)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Red Book, verbatim: "Open to caregivers of individuals with Alzheimer's disease, dementia, and physical disabilities who need a respite break from their caregiver role." Age Range: "18 years and older". VON's own page is broader and says "a disability", not "physical disabilities": "Our in-home adult respite program provides temporary relief to caregivers of adults with a disability, dementia or other chronic illness." Carry both; do not silently pick one.
+  typical_annual_value_notes: $6 per hour — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price for this programme and HNHB says only "Varies per program". Confirm the current rate when you register.
+  application_lifecycle: one_time
+  overview_url: https://von.ca/en/von-care/home-adult-respite
+  eligibility_url: https://von.ca/en/von-care/home-adult-respite
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_von_hamilton_overnight_respite (Overnight / Weekend Respite (VON Hamilton))
+  program_id: prog_von_hamilton_overnight_respite
+  name: Overnight / Weekend Respite (VON Hamilton)
+  short_name: VON overnight respite
+  plain_language_summary: Out-of-home overnight respite in a home-like centre — meals, help with daily activities, and recreational and therapeutic activities, with a multi-disciplinary team. The "overnight" is worth reading carefully: it is a 24-hour block starting at 4pm, available seven days a week, not a bedtime-to-morning stay. One honest gap: neither VON's own page nor the directory says where the Hamilton beds actually are, so ask when you call 905-523-1055 ext. 6266.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: VON Hamilton (Victorian Order of Nurses for Canada)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: TWO LEGS THAT DIFFER IN A WAY WORTH CARRYING. Red Book Eligibility field, verbatim: "Open to seniors, people with disabilities, or people with a chronic illness." von.ca, first-party: "We operate several centres where seniors, people with intellectual or cognitive challenges or people with chronic conditions can receive overnight respite care in a home-like setting." VON's own wording is narrower on the disability axis and broader on the cognitive one. NB the register's claim that the record has NO eligibility prose is wrong — it does, and it is quoted here.
+  typical_annual_value_notes: $48.00 per overnight — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price. Confirm the current rate when you register.
+  application_lifecycle: one_time
+  overview_url: https://von.ca/en/von-care/overnight-weekend-respite
+  eligibility_url: https://von.ca/en/von-care/overnight-weekend-respite
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_von_hamilton_caregiver_supports (Caregiver Supports / Stress to Strength (VON Hamilton))
+  program_id: prog_von_hamilton_caregiver_supports
+  name: Caregiver Supports / Stress to Strength (VON Hamilton)
+  short_name: VON caregiver supports
+  plain_language_summary: Free education and one-to-one support for family caregivers — by phone, at home, in peer support groups, or as a three-part education series on managing stressful caregiving, building self-care, regaining a sense of control and finding community resources. The eligibility is genuinely open: anyone caring for anyone can call. There is no diagnosis test, no income test and no age test beyond "adults". This one is for you, not for the person you care for. Call 905-523-1055 ext. 6261.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: VON Hamilton (Victorian Order of Nurses for Canada)
+  program_type: education
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ** THERE IS NO DISABILITY-SPECIFIC ELIGIBILITY ON EITHER LEG AND THE ROW MUST NOT IMPLY ONE. ** Red Book Eligibility field, verbatim and in full: "Program open to adults, seniors, and family caregivers." von.ca describes the audience only as "caregivers" and "family caregivers". No diagnosis, no disability, no income test. IT SHIPS ANYWAY, and the reasoning is stated so a reviewer can disagree with it: the project's inclusion rule requires a disability hook for INCOME-BASED programmes; this is not income-based, it is CAREGIVER-GATED, and Antonio's user IS the caregiver. Write it from the caregiver's side and say the eligibility is open — never as though it serves people with disabilities.
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://von.ca/en/von-care/caregiver-supports
+  eligibility_url: https://von.ca/en/von-care/caregiver-supports
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_von_hamilton_transportation (Transportation Services (VON Hamilton))
+  program_id: prog_von_hamilton_transportation
+  name: Transportation Services (VON Hamilton)
+  short_name: VON Hamilton transportation
+  plain_language_summary: Volunteer and paid drivers take Hamilton adults with disabilities to medical appointments, grocery shopping, adult day programs, errands and social outings. Two limits decide whether this is your answer, and both are absolute: they cannot take a wheelchair, and they cannot take a child who needs a car seat. If a wheelchair is involved, DARTS is the service. Book at least five business days ahead — this is not for anything urgent. $14 per round trip plus parking. Call 905-529-0700 ext. 3.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: VON Hamilton (Victorian Order of Nurses for Canada)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Catchment and population in one sentence, Red Book verbatim: "Older adults and adults with disabilities living in the City of Hamilton who are unable to use other forms of transportation, such as public transit. Walkers and canes accepted, cannot accommodate wheelchairs or children requiring car seats." First-party corroboration on von.ca: "Our transportation services help seniors and adults with disabilities who have no access to transportation, so they can stay independent at home."
+  typical_annual_value_notes: $14 per round trip, plus parking if applicable — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price. Confirm on registration.
+  application_lifecycle: one_time
+  overview_url: https://von.ca/en/von-care/transportation
+  eligibility_url: https://von.ca/en/von-care/transportation
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_von_hamilton_meals_on_wheels (Meals on Wheels — hot and frozen (VON Hamilton))
+  program_id: prog_von_hamilton_meals_on_wheels
+  name: Meals on Wheels — hot and frozen (VON Hamilton)
+  short_name: VON Meals on Wheels
+  plain_language_summary: Hot meals delivered to the door, and frozen meals you can stock up on — for adults with disabilities as well as older adults and people recovering from illness or surgery. The delivery is a safety check as well as a meal, which is often the reason a family starts. Frozen delivery is free; hot meals are around $8 including soup and dessert, invoiced monthly. Call 905-522-1022 ext 1 to register and confirm the current price.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: VON Hamilton (Victorian Order of Nurses for Canada)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: VON's own hot-meals page, verbatim: "provides affordable, hot and nutritious meals to a range of clients, including older adults, adults with disabilities or those recovering from illness or surgery." VON's own frozen page, verbatim: "We deliver frozen meals to seniors, people with disabilities or those who aren't able to do their own grocery shopping and/or cook for themselves." Both are own-site, not directory.
+  typical_annual_value_notes: $8 per hot meal including dessert and soup — DIRECTORY-SOURCED, attributed to HNHB Healthline record 180887, "last completely updated on March 31, 2026". VON's own pages publish NO figure (hot says nothing; frozen says only "There is a small fee per meal"); Red Book node 2091 says "Contact for meal pricing. Recipients are invoiced monthly." Frozen delivery is free: "Meals can be picked up or delivered free of charge." Confirm on registration.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://von.ca/en/von-care/Meals-on-Wheels-Hot
+  eligibility_url: https://von.ca/en/von-care/meals-wheels-frozen
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_glanbrook_cs_meals (Meals on Wheels with LICO fee subsidy (Glanbrook Community Services))
+  program_id: prog_glanbrook_cs_meals
+  name: Meals on Wheels with LICO fee subsidy (Glanbrook Community Services)
+  short_name: Glanbrook Meals on Wheels
+  plain_language_summary: Hot and frozen meals delivered in Binbrook, Mount Hope and Glanbrook — and, unusually, a fee subsidy if the price is the barrier. Glanbrook's eligibility names physical disabilities and cognitive impairments explicitly, not just seniors. Hot meals are $8.00 with delivery included; frozen is $7.50 an entrée, $3.00 soup, $2.50 dessert. If you cannot afford it, apply for the subsidy: the Executive Director reviews each application against the federal Low-Income Cut-Off. Call 905-692-3464. The delivery zones for hot and frozen are different — frozen reaches Stoney Creek and Hamilton Mountain, hot does not.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Glanbrook Community Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income_lico
+  eligible_diagnosis_categories: physical_disability|intellectual_disability
+  diagnosis_gate_notes: Own page, on BOTH the hot and frozen lines, word-for-word identical and verbatim: "Meals on Wheels (MOW) delivers nutritious, delicious and affordable meals to seniors, people living with physical disabilities and cognitive impairments, individuals suffering from illnesses and recovering from surgeries, and those who need special dietary planning and assistance." Red Book node 2061 is broader still: "seniors and other adults with physical or developmental disabilities, cognitive impairments..."
+  typical_annual_value_notes: Hot: "$8.00 (Delivery included)*" with "*Prices subject to change without written notice" — three courses (salad or soup, main, dessert). Frozen: "$ 7.50 - ENTRÉE / $ 3.00 - SOUP / $ 2.50 - DESSERT". THE SUBSIDY IS THE SHIPPABLE BENEFIT and its threshold is NOT published — see notes; do not invent or infer a LICO figure.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/
+  amount_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-frozen/
+  eligibility_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/
+  contact_url: https://glanbrookcommunityservices.ca/services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_banyan_grocer_ease (Grocer-Ease grocery shopping and delivery (Banyan Community Services))
+  program_id: prog_banyan_grocer_ease
+  name: Grocer-Ease grocery shopping and delivery (Banyan Community Services)
+  short_name: Grocer-Ease
+  plain_language_summary: Someone takes your grocery list, shops at the store you choose anywhere in Hamilton, delivers, and will put the groceries away. You pay for the groceries plus a service charge that scales with the bill — $12 on an order up to $100, rising in $2.50 steps to $62 at $575-$600. It has run since 1986. Two things families miss: mental health problems are on the qualifying list, not just physical ones; and if the person is under trusteeship, Banyan will take the list from them or their caregiver and invoice the trustee directly (an extra $5 per order). Call 905-545-1175.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Banyan Community Services — Senior Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Catchment and population in one sentence, verbatim: "Grocer-Ease is a community support service for eligible seniors and adults with disabilities who live within the City of Hamilton." THE QUALIFYING LIST IS BROADER THAN THE STREAM'S MISSION LINE and any one of these qualifies, verbatim: "Physical health problems * Mental health problems * Mobility/balance problems * Medically frail * Unable or struggling to carry heavy/bulky items * Uses a walker, cane or wheelchair * Does not have access to a car * Does not have a reliable support network * Recovering from acute or chronic hospital says [sic] * Other circumstances deemed appropriate by the Program Manager". Note MENTAL HEALTH is named, where the stream's mission line says only "physical disabilities".
+  typical_annual_value_notes: A published service-charge chart by grocery amount, rising $2.50 per $25 bracket: $0-$100 = $12.00; $100-$125 = $14.50; $125-$150 = $17.00; $150-$175 = $19.50; $175-$200 = $22.00; $200-$225 = $24.50; $225-$250 = $27.00; $250-$275 = $29.50; $275-$300 = $32.00; $300-$325 = $34.50; $325-$350 = $37.00; $350-$375 = $39.50; $375-$400 = $42.00; $400-$425 = $44.50; $425-$450 = $47.00; $450-$475 = $49.50; $475-$500 = $52.00; then $54.50 up to $62.00 at $575-$600. Trustee accounts are charged an extra $5.00 per order. (The Red Book says only "Service fee chart available online" — the chart IS on the page and is reproduced here.)
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
+  amount_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
+  eligibility_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
+  contact_url: https://banyancommunityservices.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_sam_aphasia (SAM Aphasia Program (Good Shepherd Centres))
+  program_id: prog_sam_aphasia
+  name: SAM Aphasia Program (Good Shepherd Centres)
+  short_name: SAM Aphasia
+  plain_language_summary: Supported conversation groups for adults 18 and over living with aphasia, apraxia of speech or dysarthria after a stroke, brain injury or brain illness — run by a speech-language pathologist with a communicative disorders assistant, social worker and trained volunteers. It works on the partner as well as the person: the programme trains family and friends in how to have a conversation, and provides caregiver support directly. One in-person site, at 194 Gage Avenue South, basement level, Monday, Tuesday and Thursday — plus three virtual programmes. Fees vary, so ask. Call 905-525-5632.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Good Shepherd Centres
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|sensory
+  diagnosis_gate_notes: Verbatim, in full: "Adults 18 years and older who have an acquired communication disorder such as aphasia, apraxia of speech, and/or dysarthria due to stroke, brain injury, or brain illness * must be medically stable and live in the community * must be willing to participate in supported conversation groups to improve communication * must be able to participate in a group setting". ** 18+, NO UPPER BOUND — the age question is settled. ** The register flagged SAM as possibly seniors-scoped because Good Shepherd files it under a website heading reading "Seniors at Risk in Hamilton". That heading is Good Shepherd's site taxonomy, not the programme's eligibility. A classic title-trap, resolved in the row's favour.
+  typical_annual_value_notes: "Varies per program." ⚠ NOT FREE — do not render it as free. No rate is published.
+  application_lifecycle: one_time
+  overview_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
+  eligibility_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
+  contact_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_modc_hamilton_young_stroke (Hamilton Young Stroke Survivors (March of Dimes Canada))
+  program_id: prog_modc_hamilton_young_stroke
+  name: Hamilton Young Stroke Survivors (March of Dimes Canada)
+  short_name: Hamilton Young Stroke Survivors
+  plain_language_summary: A free peer support group for stroke survivors AND their caregivers, meeting the first Wednesday of the month from 1pm to 3pm at Chartwell Deerview Crossing, 460 Rymal Road West. Despite the name there is no age rule published anywhere — "Young" is what the group calls itself, not who it will admit. Call 1-888-540-6666 or email afterstroke@marchofdimes.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: March of Dimes Canada — Hamilton Office (After Stroke)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: The eligibility field reads, in full: "Stroke survivors and their caregivers" — and nothing else. ⚠ THERE IS NO AGE RULE ANYWHERE ON THE RECORD. "Young" in the group's name is the group's framing, not an eligibility criterion. A row claiming under-65 or "for younger survivors" would be inventing a gate. Ages are deliberately left unset.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://afterstroke.ca/
+  eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=181070
+  contact_url: https://afterstroke.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
 
 
 ==============================================================================
@@ -791,7 +1618,7 @@ LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
 LOCAL MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (5 rows)
+# interactions (7 rows)
 
 --- int_provincial_app_gates_hamilton_parking (Provincial Accessible Parking Permit gates Hamilton reserved on-street permit)
   interaction_id: int_provincial_app_gates_hamilton_parking
@@ -860,12 +1687,40 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
   confidence: medium
   notes: evidence_reuse (not a full bypass): the disability test is satisfied by existing enrollment, but the income test remains. Added in the v0.13 confirmatory hamilton.ca sweep.
 
+--- int_hamilton_snow_angels_subsidy_exclusive (Hamilton Snow Clearing Subsidy and Flamborough Snow Angels are mutually exclusive)
+  interaction_id: int_hamilton_snow_angels_subsidy_exclusive
+  name: Hamilton Snow Clearing Subsidy and Flamborough Snow Angels are mutually exclusive
+  description: A Waterdown household cannot hold both the City of Hamilton Snow Clearing Subsidy and Flamborough Connects' Snow Angels. Snow Angels publishes the exclusion from its side, in its own eligibility list: "Not be receiving the City of Hamilton Snow Clearing Subsidy". The City's page does not mention Snow Angels' condition, so the family reading the City's page is the one who will not otherwise see it — which is why the rule is carried on both rows. The honest answer is a choice, not a stack: $450 in two $225 instalments from the City (with a snow-removal expense log required for the second), or free volunteer labour from Flamborough Connects. For a household that cannot find or manage a contractor, the labour may be worth more than the money. There is also a real eligibility difference pointing the other way: the City subsidy requires a PHYSICAL disability, while Snow Angels says "identify as a person with a disability" — so a Waterdown resident with a developmental or psychiatric disability plausibly fits Snow Angels where the City subsidy's wording is doubtful.
+  programs_involved: prog_hamilton_snow_clearing_subsidy|prog_flamborough_snow_angels
+  kind: eligibility_rule
+  trigger: A Waterdown resident is eligible for, or already receiving, the City of Hamilton Snow Clearing Subsidy
+  consequence: They are disqualified from Snow Angels, and vice versa. Applying for both wastes the family's effort on two things that cancel each other; the household must choose.
+  applies_when_other_condition: Waterdown residents only — Flamborough Connects delivers Snow Angels for Waterdown, not the rest of Hamilton
+  source_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  last_verified_date: 2026-08-20
+  confidence: high
+  notes: VERIFIED 2026-08-20 on Flamborough Connects' own page (200 LOADED-OK) — the own-site leg the sweep never load-checked. ** THE SWEEP'S BUILD INSTRUCTION WAS EXACTLY BACKWARDS: it read "DO NOT merge with the City subsidy — a Waterdown caregiver should get both." Building on that would send a family to apply for two things that disqualify each other. ** Both programmes run the same season, November 1 to March 31, so the choice is made once a year; refresh trigger 2026-11-01. Both also require that no other adult in the household is physically able to remove snow.
+
+--- int_hamilton_medicalert_connect_protect_chain (Ontario Works clients in Hamilton can have a MedicAlert bracelet funded, which activates police Connect Protect)
+  interaction_id: int_hamilton_medicalert_connect_protect_chain
+  name: Ontario Works clients in Hamilton can have a MedicAlert bracelet funded, which activates police Connect Protect
+  description: Hamilton's Special Supports Program lists a MedicAlert bracelet among the medical devices it funds — and a MedicAlert ID is what activates Hamilton Police's MedicAlert Connect Protect, which gives officers 24-hour access to a registered member's photo, identity, medical information and caregiver contacts. For a person prone to wandering, at any age, that chain is the closest thing Hamilton has to a vulnerable-person registry — Hamilton Police runs no such registry. ** THE DOOR IS ONTARIO WORKS ONLY. ** The bracelet appears in the Ontario Works Clients list on the Special Supports page and NOT in the ODSP Clients list or the Low Income Residents list. A family on ODSP — far more likely for our population — or low-income but not on OW pays MedicAlert themselves. Writing this without the OW gate would send most caregivers to ask for something they cannot get.
+  programs_involved: prog_hamilton_special_supports
+  kind: cascade
+  trigger: A Hamilton household receiving Ontario Works has a member prone to wandering — a child or adult with autism, a cognitive disorder, or dementia
+  consequence: Special Supports can fund a MedicAlert bracelet (OW stream only), and the bracelet gives Hamilton Police 24-hour access to the wearer's photo, identity, medical information and caregiver contacts through MedicAlert Connect Protect.
+  applies_when_other_condition: Ontario Works recipients only; ODSP and low-income-non-recipient households are not on that funded-item list
+  source_url: https://hamiltonpolice.on.ca/how-to/file-missing-person-report
+  last_verified_date: 2026-08-20
+  confidence: medium
+  notes: BOTH SIDES VERIFIED 2026-08-20 and neither page mentions the other, so the chain is real but undocumented by either body. Side A — the Special Supports page (mod 2026-08-12): the string "Medicalert" occurs EXACTLY ONCE in the raw HTML, under Ontario Works Clients -> Medical Devices, as "TENS Machine and Supplieso Medicalert bracelet" (the run-together "Supplieso" is the City's own broken list markup). Side B — hamiltonpolice.on.ca's missing-person page, section headed "Medic Alert Connect Protect", verbatim: "This partnership provides Hamilton police officers with direct access to personal and caregiver information relating to some of Hamilton's most vulnerable citizens through their MedicAlert ID bracelets. This benefits citizens who are prone to wandering away from their environment regardless of age - children and adults living with autism, seniors affected by dementia, and others living with cognitive disorders." and "In an emergency, MedicAlert Connect Protect gives police officers direct 24-hour access to a registered MedicAlert member's photo, identity and medical information through their MedicAlert ID." ** THE COST HALF IS NOT EVIDENCED AND THE ROW SAYS SO: MedicAlert publishes NO server-rendered subscription price. medicalert.ca/connect-protect is a first-responder-facing page with no consumer price and no consumer sign-up route; the subscription page renders its price client-side (the server HTML contains a bare '$' with no figure); /pricing, /plans, /protection-plans and /how-it-works all 404; and the marketing shell served to a plain fetch still carries Black Friday 2024 and September 2025 promo copy. So: the bracelet requires a paid MedicAlert subscription whose current price is not published in a form we can quote, and Ontario Works clients in Hamilton may be able to have it funded. Confidence medium for that gap. MedicAlert also volunteers that "Any first responder can access MedicAlert's subscribers health information by calling MedicAlert's 24/7 Emergency Hotline, even if they are not a Connect Protect partner" — partnership speeds access rather than creating it. ⚠ The police page's own link text reads "Media Alert Connect Protect" (their typo). ALSO ON THAT PAGE and worth carrying: Senior Support Officers at Central 905-540-5351, East End 905-546-2945 and Mountain 905-546-8917, and the Missing Persons Act, 2018 (in force July 2019). ⚠ HAMILTON POLICE RUNS NO VULNERABLE PERSON REGISTRY — verified three ways (its own site and community-programme list; a targeted search returning Halton's and Peterborough's but not Hamilton's; and vulnerablepersonsregistry.ca publishing a coverage area that excludes Hamilton). And the Paramedic Service's Medical Emergency Information Program is NOT a vulnerable persons registry — both sources say so, and conflating them would be worse than omitting it.
+
 
 ==============================================================================
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (27 rows)
+# local_resources (39 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -901,7 +1756,7 @@ LOCAL RESOURCES
   overview_url: https://dsohnr.ca/
   intake_url: https://dsohnr.ca/
   contact_url: https://dsohnr.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_passport_hn (Passport Hamilton Niagara)
@@ -934,10 +1789,11 @@ LOCAL RESOURCES
   geography_type: oh_athome_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
   service_system_region: HNHB
-  phone: 1-866-790-4642
-  overview_url: https://ontariohealthathome.ca/
-  contact_url: https://ontariohealthathome.ca/
-  last_verified_date: 2026-06-02
+  address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
+  phone: 1-833-515-1234
+  overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
+  contact_url: https://ontariohealthathome.ca/contact/
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_community_living_hamilton (Community Living Hamilton)
@@ -987,7 +1843,7 @@ LOCAL RESOURCES
   service_system_region: Hamilton
   overview_url: https://rygiel.ca/
   contact_url: https://rygiel.ca/
-  last_verified_date: 2026-08-18
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_lawson_ministries (The Salvation Army Lawson Ministries Hamilton)
@@ -1018,7 +1874,7 @@ LOCAL RESOURCES
   service_system_region: Hamilton
   overview_url: https://www.banyancommunityservices.org/
   contact_url: https://www.banyancommunityservices.org/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_karis (Karis Disability Services)
@@ -1029,13 +1885,13 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
   contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_bethesda (Bethesda Services)
@@ -1100,7 +1956,7 @@ LOCAL RESOURCES
   phone: 905-312-0162
   overview_url: https://www.larchehamilton.org/
   contact_url: https://www.larchehamilton.org/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_modc_employment (March of Dimes Canada Employment Services (Hamilton))
@@ -1114,9 +1970,11 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   service_system_region: Hamilton
   parent_org: March of Dimes Canada
+  address: 20 Emerald St N, Unit 309, Hamilton, ON L8L 8A4
+  phone: 905-527-6653
   overview_url: https://www.marchofdimes.ca/
   contact_url: https://www.marchofdimes.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- loc_path_employment (PATH Employment Services)
@@ -1149,7 +2007,7 @@ LOCAL RESOURCES
   phone: 905-521-2100
   overview_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
   contact_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_mch_autism_program (McMaster Children's Hospital Autism Program)
@@ -1184,14 +2042,14 @@ LOCAL RESOURCES
   overview_url: https://www.lynwoodcharlton.ca/
   intake_url: https://www.lynwoodcharlton.ca/lead-agency
   contact_url: https://www.lynwoodcharlton.ca/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_extend_a_family (Hamilton & District Extend-A-Family)
   resource_id: loc_extend_a_family
   name: Hamilton & District Extend-A-Family
   short_name: Extend-A-Family
-  plain_language_summary: Hamilton & District Extend-A-Family matches volunteers with children and teens who are neurodivergent or have developmental delays, and runs social and recreation programs — giving families connection and respite. Note: it's focused on children and teens, not adults.
+  plain_language_summary: Hamilton & District Extend-A-Family matches volunteers with children and teens who are neurodivergent or have developmental delays, and runs social and recreation programs — giving families connection and respite. Most of its programming is for children and teens, but it is NOT children-only — the Connections Club takes youth and young adults 13-25 and it runs recreation for people 18 and over.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -1201,7 +2059,7 @@ LOCAL RESOURCES
   phone: 905-383-2885
   overview_url: https://www.hamiltonextendafamily.com/
   contact_url: https://www.hamiltonextendafamily.com/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_special_olympics_hamilton (Special Olympics Hamilton)
@@ -1298,23 +2156,240 @@ LOCAL RESOURCES
   address: 116 Cornelius Pkwy, Toronto, ON M6L 2K5 (admin Toronto/Welland)
   phone: 1-888-583-5383
   overview_url: https://csviamonde.ca/services/enfance-en-difficulte
+  intake_url: https://csviamonde.ca/fileadmin/Plan_annuel_de_l_Education_specialisee_CSViamonde_2026_v2.pdf
   contact_url: https://csviamonde.ca/services/enfance-en-difficulte
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_cscmonavenir_specialed (Conseil scolaire catholique MonAvenir - Education specialisee)
   resource_id: loc_cscmonavenir_specialed
   name: Conseil scolaire catholique MonAvenir - Education specialisee
   short_name: CSC MonAvenir (French Catholic)
-  plain_language_summary: CSC MonAvenir is the French-language Catholic school board whose territory includes Hamilton (with a Hamilton satellite office). Special education uses the CIPR (French IPRC) and offers a 'Classe de preparation a la vie' for students with ASD or intellectual/developmental disabilities.
+  plain_language_summary: CSC MonAvenir is the French-language Catholic school board whose territory includes Hamilton (with a Hamilton satellite office). Special education uses the CIPR (French IPRC) and offers a 'classe d'apprentissage alternatif (CAA)' for students with ASD or intellectual/developmental disabilities.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
   service_system_region: Region-wide (Niagara to Peterborough)
-  address: Hamilton satellite: 52 rue Pearl Sud, Hamilton, ON L8P 3W8 (head office Toronto)
+  address: Service de l'education specialisee: 52 rue Pearl Sud, Hamilton, ON L8P 3W8
   phone: 905-524-2503
   overview_url: https://cscmonavenir.ca/service-education-specialisee/
+  intake_url: https://cscmonavenir.ca/wp-content/uploads/2026/05/Guide-des-programmes-et-services-en-ES-2025-2026.pdf
   contact_url: https://cscmonavenir.ca/service-education-specialisee/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_ableliving_services (AbleLiving Services)
+  resource_id: loc_ableliving_services
+  name: AbleLiving Services
+  short_name: AbleLiving
+  plain_language_summary: A non-profit that has supported adults with physical disabilities in the Hamilton area for more than thirty-five years — attendant care at home, homemaking, congregate shared living, and rent-geared-to-income apartments with 24-hour attendant support. It is part of Thrive Group, alongside Capability Support Services. One number reaches all of it: 905-692-4465.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_ableliving_community_outreach|prog_ableliving_homemaking|prog_ableliving_shared_living|prog_ableliving_supportive_housing
+  parent_org: Thrive Group
+  address: 565 Sanatorium Rd, Hamilton, ON L9C 7N4
+  phone: 905-692-4465
+  overview_url: https://ableliving.org/
+  intake_url: https://ableliving.org/programs/
+  contact_url: https://ableliving.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_von_hamilton (VON Hamilton (Victorian Order of Nurses for Canada))
+  resource_id: loc_von_hamilton
+  name: VON Hamilton (Victorian Order of Nurses for Canada)
+  short_name: VON Hamilton
+  plain_language_summary: The Hamilton branch of VON — in-home adult respite, overnight and weekend respite, caregiver education and support, volunteer-driver transportation, and Meals on Wheels hot and frozen. Reach the branch on 905-529-0700; the meals line is 905-522-1022 ext 1 and most programmes have their own extension on 905-523-1055. No referral is needed — you can call yourself.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_von_hamilton_adult_respite|prog_von_hamilton_overnight_respite|prog_von_hamilton_caregiver_supports|prog_von_hamilton_transportation|prog_von_hamilton_meals_on_wheels
+  parent_org: Victorian Order of Nurses for Canada
+  address: 414 Victoria Ave N, Hamilton, ON L8L 5G8
+  phone: 905-529-0700
+  overview_url: https://von.ca/en/locations/hamilton
+  intake_url: https://von.ca/en/locations/hamilton
+  contact_url: https://von.ca/en/locations/hamilton
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_capability_support_services (Capability Support Services Inc.)
+  resource_id: loc_capability_support_services
+  name: Capability Support Services Inc.
+  short_name: Capability Support Services
+  plain_language_summary: A Thrive Group non-profit in Hamilton providing attendant care and independence supports — including Vis-Able, for adults living with both vision loss and a permanent physical condition, and Helen Homes, a nine-person congregate residence with 24-hour attendant care. Self-referrals are accepted. Call 289-408-8000.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_capability_vis_able
+  parent_org: Thrive Group
+  address: 565 Sanatorium Rd, Hamilton, ON L9C 7N4
+  phone: 289-408-8000
+  overview_url: https://capabilitysupport.ca/
+  intake_url: https://capabilitysupport.ca/programs/
+  contact_url: https://capabilitysupport.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_hpl_red_book (The Red Book of Community Information (Hamilton Public Library))
+  resource_id: loc_hpl_red_book
+  name: The Red Book of Community Information (Hamilton Public Library)
+  short_name: Red Book (HPL)
+  plain_language_summary: Hamilton's community services directory, run by Hamilton Public Library — not by a United Way, not by 211, not by Findhelp. It is where Hamilton's own records live, and 211 Central South gets its Hamilton data from it. Search it at redbook.hpl.ca, or email redbook@hpl.ca. The library's own line on the front page: call 211 or email redbook@hpl.ca for community information.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Hamilton Public Library
+  address: HPL Central Library, 55 York Blvd, Hamilton, ON L8R 3K1
+  phone: 905-546-3200
+  overview_url: https://redbook.hpl.ca/
+  intake_url: https://redbook.hpl.ca/
+  contact_url: https://redbook.hpl.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_211_central_south (211 Central South)
+  resource_id: loc_211_central_south
+  name: 211 Central South
+  short_name: 211 Central South
+  plain_language_summary: Dial 2-1-1 from Hamilton and this is who answers — free, confidential help finding community, social, health and government services, 24 hours a day, 365 days a year, in more than 150 languages. If you cannot dial 211, use 905-682-6611 or 1-800-263-3695. Its Hamilton records come from the Red Book at Hamilton Public Library.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton
+  service_system_region: 211 Central South
+  phone: 211
+  overview_url: https://211centralsouth.ca/
+  intake_url: https://211centralsouth.ca/
+  contact_url: https://211centralsouth.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_hamilton_public_library (Hamilton Public Library)
+  resource_id: loc_hamilton_public_library
+  name: Hamilton Public Library
+  short_name: HPL
+  plain_language_summary: Hamilton's library board — 23 branches and a Bookmobile — with a genuinely maintained accessibility layer: service animals welcome, automatic doors, elevators, a hearing loop, wheelchair-accessible catalogue and checkout stations, magnifiers, text enlargers and C-Pen reading pens. Any library document can be provided in large print or another accessible format on request. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_hpl_home_library_service|prog_hpl_cela
+  parent_org: City of Hamilton (library board)
+  address: Central Library, 55 York Blvd, Hamilton, ON L8R 3K1
+  phone: 905-546-3200
+  overview_url: https://www.hpl.ca/access
+  intake_url: https://www.hpl.ca/access
+  contact_url: https://www.hpl.ca/access
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hamilton_housing_help_centre (Hamilton Housing Help Centre)
+  resource_id: loc_hamilton_housing_help_centre
+  name: Hamilton Housing Help Centre
+  short_name: Housing Help Centre
+  plain_language_summary: 119 Main Street East, 905-526-8100. This is where the City sends low-income and ODSP recipients living in the community to apply for the Housing Emergency Fund — rent arrears, last month's rent, utility arrears. It also does tenant and landlord support, the Ontario Electricity Support Program, a bed bug portal, rental listings and newcomer support, and it hands out Access to Housing application fo […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 119 Main Street East, Hamilton, ON L8N 3Z3
+  phone: 905-526-8100
+  overview_url: https://housinghelpcentre.ca/
+  intake_url: https://housinghelpcentre.ca/
+  contact_url: https://housinghelpcentre.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_hric (Hamilton Regional Indian Centre)
+  resource_id: loc_hric
+  name: Hamilton Regional Indian Centre
+  short_name: HRIC
+  plain_language_summary: An urban Indigenous centre in Hamilton since 1972, at 34 Ottawa Street North, 905-548-9593. For Indigenous community members it is a formal door into the City's Housing Emergency Fund — the City routes people here by name. It also runs housing and outreach programs, children's and family programs, and an Indigenous Community Mental Health Program offering individual sessions and virtual sharing ci […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 34 Ottawa St N, Hamilton, ON L8H 3Y7
+  phone: 905-548-9593
+  overview_url: https://hric.ca/
+  intake_url: https://hric.ca/supports-and-services/
+  contact_url: https://hric.ca/contact-us/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_epilepsy_sco (Epilepsy South Central Ontario)
+  resource_id: loc_epilepsy_sco
+  name: Epilepsy South Central Ontario
+  short_name: Epilepsy SCO
+  plain_language_summary: The epilepsy organisation that serves Hamilton — free education, seizure first aid training, counselling and peer groups for adults, child and youth support including training for teachers and camp leaders, a Youth Empowerment Program, day camps for children with epilepsy, and HOBSCOTCH, an eight-week memory and attention course. There is a dedicated Hamilton phone line: 289-639-8393. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton
+  service_system_region: South Central Ontario (regional catchment, no Hamilton site)
+  phone: 289-639-8393
+  overview_url: https://epilepsysco.org/
+  intake_url: https://epilepsysco.org/programs-services/
+  contact_url: https://epilepsysco.org/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hamilton_urban_core_chc (Hamilton Urban Core Community Health Centre)
+  resource_id: loc_hamilton_urban_core_chc
+  name: Hamilton Urban Core Community Health Centre
+  short_name: Hamilton Urban Core CHC
+  plain_language_summary: A community health centre at 430 Cannon Street East, 905-522-3233 — primary care with wrap-around supports, and no roster requirement. Its HART Hub is a walk-in access point for mental health, substance use and social supports: no appointment, no ID, no referral. That is the door at 430 Cannon Street East. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 430 Cannon St E, Hamilton, ON L8L 2C8
+  phone: 905-522-3233
+  overview_url: https://hucchc.com/
+  intake_url: https://hucchc.com/hart-hub
+  contact_url: https://hucchc.com/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_ascy (Affiliated Services for Children and Youth (ASCY))
+  resource_id: loc_ascy
+  name: Affiliated Services for Children and Youth (ASCY)
+  short_name: ASCY
+  plain_language_summary: The agency that delivers three provincial early-identification programmes for Hamilton children: Early Words preschool speech and language, the Blind-Low Vision Early Intervention Program, and the Central South Infant Hearing Program. Parents can refer their own child through ascy.ca/intake. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_early_words
+  address: 526 Upper Paradise Road, Unit A, Hamilton, ON L9C 5E3
+  phone: 905-574-6876
+  overview_url: https://ascy.ca/
+  intake_url: https://ascy.ca/intake/
+  contact_url: https://ascy.ca/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_sciontario_hamilton (Spinal Cord Injury Ontario — Hamilton and Region)
+  resource_id: loc_sciontario_hamilton
+  name: Spinal Cord Injury Ontario — Hamilton and Region
+  short_name: SCIO Hamilton
+  plain_language_summary: A real regional office inside the Regional Rehabilitation Centre at 300 Wellington Street North, for adults 16 and over with a spinal cord injury. Free. Service navigation (practical help and advocacy from injury through rehab into the community), peer support, and employment services. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Spinal Cord Injury Ontario
+  address: 300 Wellington St North, Regional Rehabilitation Centre Rm B1-3, Hamilton, ON L8L 0A4
+  phone: 1-877-422-1112
+  overview_url: https://sciontario.org/contact-us/regions/
+  intake_url: https://sciontario.org/referral
+  contact_url: https://sciontario.org/contact-us/regions/
+  last_verified_date: 2026-08-20
   confidence: high

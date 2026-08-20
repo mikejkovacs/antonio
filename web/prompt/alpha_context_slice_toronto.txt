@@ -932,13 +932,13 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
   contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_dso_toronto (Developmental Services Ontario Toronto Region)
@@ -1056,30 +1056,30 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon
   service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
   contact_url: https://www.kerrysplace.org/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_reena (Reena)
   resource_id: loc_reena
   name: Reena
   short_name: Reena
-  plain_language_summary: Reena supports people with developmental disabilities — including complex needs, dual diagnosis, autism, and aging — with residential, community, employment, and mental-health programs. It serves Toronto residents from a hub just north of the city.
+  plain_language_summary: Reena supports people with developmental disabilities — including complex needs, dual diagnosis, autism, and aging — with residential, community, employment, and mental-health programs. It serves Toronto AND York Region, and its head office and much of its housing are in York: Thornhill, Vaughan, Markham and Richmond Hill.
   resource_type: service_provider
   jurisdiction: local_on
-  geography_type: municipal
-  serves_municipalities: Toronto
-  service_system_region: GTA (HQ Vaughan)
+  geography_type: custom
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill
+  service_system_region: Toronto and York Region (HQ Vaughan/Thornhill)
   address: 927 Clark Avenue West, Thornhill, ON L4J 8G6
   phone: 905-889-6484
   overview_url: https://www.reena.org/
   contact_url: https://www.reena.org/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_lumenus_griffin (Lumenus Community Support Network (LCSN, formerly Griffin))
@@ -1456,11 +1456,11 @@ LOCAL RESOURCES
   resource_id: loc_findhelp_211_central
   name: Findhelp Information Services / 211 Central Region
   short_name: 211 Central (Findhelp)
-  plain_language_summary: Toronto's 211 service — free, confidential information and referral to community, social, health and government services, 24 hours a day in 180+ languages. Findhelp runs the Central Region contact centre: when a Toronto caregiver dials 211, this is who answers. It is also the dispatch line for the Toronto Community Crisis Service.
+  plain_language_summary: 211 Central is the free, confidential information and referral line for Toronto AND for Peel — 24 hours a day, in more than 180 languages. Findhelp runs the contact centre: when you dial 2-1-1 from Mississauga, Brampton, Caledon or Toronto, this is who answers. Two things to know before you rely on it in Peel. […]
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Toronto
+  serves_municipalities: Toronto|Mississauga|Brampton|Caledon
   service_system_region: 211 Central Region
   parent_org: Findhelp Information Services
   address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
@@ -1468,7 +1468,7 @@ LOCAL RESOURCES
   overview_url: https://211central.ca/
   intake_url: https://211central.ca/
   contact_url: https://211central.ca/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_oh_athome_toronto (Ontario Health atHome — Toronto (four branches))
@@ -1504,9 +1504,9 @@ LOCAL RESOURCES
   address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
   phone: 416-599-2458
   overview_url: https://www.dfontario.ca/
-  intake_url: https://www.torontocentralhealthline.ca/displayservice.aspx?id=166582
+  intake_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
   contact_url: https://www.dfontario.ca/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_pace_independent_living (PACE Independent Living)

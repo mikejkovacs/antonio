@@ -78,7 +78,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
 LOCAL PROGRAMS — REGION OF PEEL
 ==============================================================================
 
-# programs (10 rows)
+# programs (62 rows)
 
 --- prog_peel_transhelp (TransHelp)
   program_id: prog_peel_transhelp
@@ -95,7 +95,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis gate. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional transit (MiWay, Brampton Transit, Caledon transit) some or all of the time. A registered health professional completes part of the application; an in-person or virtual assessment may be requested. Three eligibility categories: unconditional, conditional, temporary.
+  diagnosis_gate_notes: No diagnosis gate. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional transit (MiWay, Brampton Transit, Caledon transit) some or all of the time. A registered health professional completes part of the application; an in-person or virtual assessment may be requested. Three eligibility categories: unconditional, conditional, temporary. ⚠ THE SENTENCE THE ROW WAS MISSING, and it is the most important one on the page for a caregiver's expectations, verbatim: 'Having a disability doesn't automatically qualify you for TransHelp. We decide who's eligible for TransHelp on a case-by-case basis. This means we'll look at your disability plus other factors to see if you qualify. We do not base eligibility on: Your age. […]
   typical_annual_value_notes: Flat fare $3.75 one way / $7.50 return; monthly pass $124; $37.50 prepayment opens an account. Discounted taxi vouchers available to registered riders.
   application_lifecycle: one_time
   overview_url: https://peelregion.ca/transhelp
@@ -103,7 +103,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   eligibility_url: https://peelregion.ca/transhelp/eligibility-categories-application-guidelines/transhelp-eligibility-application-guidelines
   apply_url: https://peelregion.ca/services/transhelp-eligibility
   contact_url: https://peelregion.ca/transhelp
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_peel_affordable_transit (Affordable Transit Program)
@@ -123,7 +123,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   means_tested_on: household_income
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: No diagnostic gate. Income-based: household income at or below the Low-Income Measure (LIM). Applicant 20+; the income test counts household members aged 20–64. Being on Ontario Works or ODSP auto-qualifies, bypassing the income-document review (see int_peel_odsp_ow_affordable_transit).
-  typical_annual_value_notes: 50% discount on conventional transit fares for 12 months, renewable. Dollar value depends on ridership; applied to PRESTO.
+  typical_annual_value_notes: 50% discount on conventional transit fares for 12 months, renewable. Dollar value depends on ridership; applied to PRESTO. ⚠ SINGLE FARES ARE NOW INCLUDED — extended from monthly-passes-only to single fares effective 2026-04-01, which is the change that makes it usable for someone who travels a few times a week rather than daily.
   application_lifecycle: periodic
   renewal_interval_years: 1
   overview_url: https://peelregion.ca/services/bus-fare-discounts
@@ -132,7 +132,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   apply_url: https://peelregion.ca/services/bus-fare-discounts
   contact_url: https://peelregion.ca/services/bus-fare-discounts
   action_url: https://peelregion.my.site.com/resident/s/affordable-transit
-  last_verified_date: 2026-06-03
+  funding_period_rules: Decisions take up to 20 business days — the first thing anyone asks and the row was silent on it. Approval runs 12 months and is renewable.
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_peel_housing_subsidy (Housing Subsidy (Centralized Waiting List))
@@ -152,13 +153,13 @@ LOCAL PROGRAMS — REGION OF PEEL
   means_tested_on: income_and_assets
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: No diagnostic gate. Eligibility: at least one household member 16+; at least one member able to live independently, with or without support services; income within program limits; no qualifying arrears to social housing. Modified/accessible units exist for applicants who need them.
-  typical_annual_value_notes: Rent geared to income (typically ~30% of household income) instead of market rent; value varies by income and unit. Wait times often several years.
+  typical_annual_value_notes: Rent geared to income (typically ~30% of household income) instead of market rent; value varies by income and unit. Wait times often several years. ⚠ FIVE SUBSIDY TYPES, NOT ONE — and one of them is a PORTABLE subsidy that moves with the person rather than being attached to a unit. That is a materially different product: it changes what waiting means, what a move costs, and whether an accessible unit has to be found before help can start. Ask Peel Housing (905-453-1300) which subsidy types you are being considered for, not just 'am I on the list'. 2026 income limits are now published on the Region's page.
   application_lifecycle: one_time
   overview_url: https://peelregion.ca/housing-social-support/housing-subsidy
   eligibility_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
   apply_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
   contact_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- prog_mississauga_activeassist (ActiveAssist (City of Mississauga))
@@ -180,21 +181,21 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No diagnostic gate. Income-based: net family income below the Low-Income Cut-Off (LICO; e.g. ~$26,440 single, ~$49,991 family of four, 2026 figures from site). Newcomers with refugee status (documents within one year) also eligible. Not for full-time post-secondary students without dependants.
   typical_annual_value_low: 275
   typical_annual_value_high: 275
-  typical_annual_value_notes: $275 credit per eligible family member per year toward City of Mississauga recreation/culture registrations. Reapply annually.
+  typical_annual_value_notes: $275 credit per eligible family member per year toward City of Mississauga recreation/culture registrations. Reapply annually. Income thresholds carry an explicit 'Effective May 1, 2026' label on the City's page — so the annual re-verification trigger is May 1, not a calendar guess.
   application_lifecycle: periodic
   renewal_interval_years: 1
   overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/active-assist/
   eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/active-assist/
   apply_url: https://forms.mississauga.ca/activeassist
   contact_url: https://www.mississauga.ca/recreation-and-sports/contact-recreation-and-sports/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- prog_brampton_activeassist (ActiveAssist (City of Brampton))
   program_id: prog_brampton_activeassist
   name: ActiveAssist (City of Brampton)
   short_name: ActiveAssist Brampton
-  plain_language_summary: If your family's income is below the Low-Income Cut-Off, the City of Brampton's ActiveAssist gives each eligible family member a $275 credit toward recreation programs, drop-ins, camps, and memberships — and once you're approved, you're enrolled for two years before you reapply. It helps keep a family member with a disability active and connected.
+  plain_language_summary: If your family's income is below the Low-Income Cut-Off, the City of Brampton's ActiveAssist gives each eligible family member a $275 credit toward recreation programs, drop-ins, camps, and memberships — and once you're approved, you're enrolled for two years before you reapply. It helps keep a family member with a disability active and connected. If someone in the household is on ODSP, bring the ODSP drug benefit card — Brampton accepts it on its own as proof of income, so you do not need a tax assessment.
   jurisdiction: local_on
   serves_municipalities: Brampton
   administering_tier: city
@@ -206,7 +207,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_means_tested: true
   means_tested_on: household_income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnostic gate. Income-based: total family net income below the Low-Income Cut-Off (LICO). Must show proof of Brampton residency, income, and legal responsibility for any dependants listed.
+  diagnosis_gate_notes: No diagnostic gate. Income-based: total family net income below the Low-Income Cut-Off (LICO). Must show proof of Brampton residency, income, and legal responsibility for any dependants listed. ⚠ THE DISABILITY ROUTE IN: Brampton accepts an ODSP DRUG BENEFIT CARD as SOLE PROOF OF INCOME. That removes the Notice-of-Assessment barrier entirely — it is the route for a family who has not filed, or whose income changed mid-year, and it turns a purely income-tested programme into one a disabled household can enter with a card they already carry in their wallet.
   typical_annual_value_low: 275
   typical_annual_value_high: 275
   typical_annual_value_notes: $275 credit per eligible family member (e.g. a family of four = $1,100) toward registered programs, drop-ins, camps, and select memberships. Enrolment lasts two years before reapplication.
@@ -217,7 +218,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   apply_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
   contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
   action_url: https://www.brampton.ca/EN/residents/Recreation/Connections/Documents/ActiveAssist%20-Program-Application-Form.pdf
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- prog_peel_housing_stability (Peel Housing Stability)
@@ -244,7 +245,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   appeal_window: N/A (discretionary).
   retroactive_window: N/A (pays existing arrears by nature).
   funding_period_rules: One-time emergency assistance; not a recurring benefit; subject to funding availability.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_peel_renovates (Peel Renovates — Homeowner Renovation Assistance)
@@ -270,7 +271,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   retroactive_window: Pre-approval required (reported, unverified).
   funding_period_rules: First-come, first-served; allocation-limited (Ontario Renovates/IAH cycle). One-time per household (reported, unverified).
   program_mechanics: Income-tested home-repair assistance incl. accessibility renovations; pre-approval + inspection workflow typical of Ontario Renovates delivery. Forgivable-loan mechanics common to this program family but NOT confirmed for the live Peel version.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
   confidence: low
 
 --- prog_peel_property_tax_rebate_pwd (Peel Property Tax Rebate for Persons with Disabilities)
@@ -291,7 +292,9 @@ LOCAL PROGRAMS — REGION OF PEEL
   means_tested_on: income
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: Disability gate satisfied via ODSP receipt (receiving income support as a person with a disability under ODSP). No separate diagnosis required. Under-65 path only; the seniors/GIS branch is out of V1 scope.
-  typical_annual_value_notes: The amount is set by Council each year (no fixed published figure). Applies against the municipal + Regional + selected school-board portions for the current tax year.
+  typical_annual_value_low: 400
+  typical_annual_value_high: 1050
+  typical_annual_value_notes: THREE AMOUNTS, ONE PROGRAMME — you apply once, at your own municipality, and one rebate offsets the municipal, Regional and school-board portions of your bill. Caledon $1,050 · Brampton $590.00 for the 2026 tax year (indexed annually to the Toronto CPI since 2023) · Mississauga $400.00 base PLUS annual indexing to the Blended Tax Impact since 2018 (By-law 0056-2010; application form Rev. 2026-04). ⚠ Mississauga's amount is PUBLISHED AS A FORMULA, NOT A FIGURE, which is why searching for a number finds nothing — a Mississauga homeowner on ODSP is looking at roughly $400 indexed since 2018, not at an unknown. Only the current indexed dollar figure needs a phone call: 311 / 905-615-4311 / tax@mississauga.ca. Council sets the amounts annually, which is why they move — not a reason to publish none.
   application_lifecycle: annual
   renewal_interval_years: 1
   overview_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
@@ -301,14 +304,14 @@ LOCAL PROGRAMS — REGION OF PEEL
   retroactive_window: Current tax year only — apply before Dec 31; no retroactive multi-year rebate.
   funding_period_rules: Annual; amount Council-set each year; one application per tax year, deadline Dec 31.
   program_mechanics: Eligibility = ODSP receipt + ≥1 yr home ownership/primary residence. Rebate credited to the tax account across municipal/Regional/school-board portions.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_peel_disability_additional_benefits (Peel Disability Additional Benefits)
   program_id: prog_peel_disability_additional_benefits
   name: Peel Disability Additional Benefits
   short_name: Peel Disability Additional Benefits
-  plain_language_summary: If you're on ODSP and living in Peel, the Region can help pay for disability-related items that ODSP itself won't fully cover — grab bars, a tub seat, bed rails, hearing aids, a patient lift, or a protective helmet. It's last-resort help, so you apply after other sources (like ADP, March of Dimes, VON or CNIB) are exhausted.
+  plain_language_summary: If you're on ODSP and living in Peel, the Region can help pay for disability-related items that ODSP itself won't fully cover — grab bars, a tub seat, bed rails, hearing aids, a patient lift, or a protective helmet. It's last-resort help, so you apply after other sources (like ADP, March of Dimes, VON or CNIB) are exhausted. ⚠ ONE INSTRUCTION ON THIS PAGE IS DEAD. It tells ODSP recipients to complete the housing support screening tool for moving expenses, first or last month's rent, or overdue rent — and the Region's own help-housing page says that tool 'is no longer available'. Call 905-793-9200 (Brampton and Mississauga) or 1-800-327-5379 (Caledon) instead of following the link, and 905-453-1300 for the housing side.
   jurisdiction: local_on
   serves_municipalities: Mississauga|Brampton|Caledon
   administering_tier: region
@@ -328,10 +331,10 @@ LOCAL PROGRAMS — REGION OF PEEL
   eligibility_url: https://peelregion.ca/services/disability-additional-benefits
   apply_url: https://peelregion.ca/services/disability-additional-benefits
   appeal_window: N/A (discretionary; internal review via caseworker).
-  retroactive_window: Pre-approval expected; last-resort after other coverage exhausted.
+  retroactive_window: Pre-approval is required and the Region says so explicitly: if you buy the item first you will NOT be reimbursed. Last resort after other coverage is exhausted.
   funding_period_rules: Per-request, discretionary, as-needed; no fixed annual cap published.
   program_mechanics: Last-resort discretionary top-up for ODSP recipients. Requires exhausting ADP/March of Dimes/VON/CNIB first. OT/MD documentation drives approval.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_caledon_support_inclusion (Caledon Recreation Support & Inclusion Services)
@@ -349,7 +352,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Open to participants with disabilities or diverse needs; no formal diagnosis gate. Inclusion staff provide reminders/redirection/basic guidance — not medical, therapeutic, or one-to-one behavioural support.
+  diagnosis_gate_notes: Open to participants with disabilities or diverse needs; no formal diagnosis gate. Inclusion staff provide reminders/redirection/basic guidance — not medical, therapeutic, or one-to-one behavioural support. ⚠ NO INTERNAL SUPPORT FOR DROP-IN OR SINGLE-DAY PROGRAMMES, verbatim: 'We do not provide internal support for drop-in or single-day courses. Participants who need support for these programs must attend with their own external support worker.' The row's true positive — a support worker gets into drop-ins free — hides that adjacent negative: a family WITHOUT a worker has no drop-in option at all.
   typical_annual_value_notes: Direct service, not a cash benefit. PSW/support-worker admission to drop-ins is free; inclusion support staff for registered programs at no extra charge on request (2-week notice).
   application_lifecycle: ongoing_reimbursement
   overview_url: https://www.caledon.ca/en/living-here/recreation-programs.aspx
@@ -357,9 +360,1405 @@ LOCAL PROGRAMS — REGION OF PEEL
   apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
   appeal_window: N/A
   retroactive_window: N/A
-  funding_period_rules: Per-program/per-session; request support ≥2 weeks ahead; subject to staff availability.
+  funding_period_rules: ⚠ THREE DIFFERENT DEADLINES, AND MISSING ONE MEANS EXCLUSION, NOT DELAY: the Participant Profile and support request must be in 2 WEEKS before a course, 1 WEEK before a seasonal camp, and BY THE START OF JUNE for summer camps — late or incomplete means entry is denied. The June cut-off is the one a family misses in April without knowing it exists. Ongoing support is also RATIONED: 'inclusion support may be requested for one course per season (i.e., spring, summer, fall, winter), based on staff availability.' All subject to staff availability.
   program_mechanics: Disability recreation inclusion: free PSW drop-in admission + on-request support staff + universal change rooms + adapted/integrated streams. No Town fee subsidy (routes out).
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_housing_with_supports (Housing With Supports — Oliver House (Region of Peel))
+  program_id: prog_peel_housing_with_supports
+  name: Housing With Supports — Oliver House (Region of Peel)
+  short_name: Peel Housing With Supports (Oliver House)
+  plain_language_summary: Oliver House is a supportive home in rural north-west Caledon for adults with serious mental illness who need supervision, help with daily living and 24-hour support, and who do not qualify for long-term care. It has two intake streams in the same building and USING THE WRONG ONE IS A DEAD END: for the Region's Housing With Supports beds you email or fax the home directly (oliverhousecorbett@gmail.com / fax 519-927-5677, help completing the form at 519-927-5285). For the larger Community Homes for Opportunity stream you must apply through SHIP's central intake and choose 'Oliver House' under housing preferences — the home has no access to those waitlists at all. Before you apply, know two things: the home is recorded as NOT wheelchair accessible, and what a resident pays is not published anywhere, so ask on the call.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Housing Support Services, with SHIP (Services and Housing In the Province) as the CHO-stream operator
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 70
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income
+  eligible_diagnosis_categories: mental_health|physical_disability
+  diagnosis_gate_notes: Region of Peel, verbatim: 'Offers permanent housing, room and board, personal support, and assistance with activities of daily living for vulnerable adults with limited financial resources' and 'Specifically designed for those who do not qualify for long-term care… individuals with serious mental illness… those in need of 24-hour supportive care'. The two streams' own target sentences (healthline record 60280): HWS 'is for adults who need supportive housing with daily living assistance in a home-like setting'; CHO 'is for adults living with mental health challenges who want stable, safe, and affordable housing with person-centred, goal-focused supports in their own community'. Index age band 18-70. […]
+  typical_annual_value_notes: PHONE — the resident charge is NOT PUBLISHED anywhere. All five surfaces searched 2026-08-20 (Region page, healthline, shipshey.ca, peel.cioc.ca, centralwesthealthline): 'per diem' returns zero. The only fee statement is 'Fees: Rent-geared-to-income', and cioc adds a rule with no number — 'The tenants in the program pay their rent based on their income. The homeowner provides meals, snacks, and boarding… Fee assistance available.' Ask Oliver House 519-927-5285 (Mon-Fri 8:30-4:30): what does an HWS resident pay per month, is it a per-diem or a share of income, is there a maximum, what happens on ODSP (is it taken from the board-and-lodge rate, does the resident keep a comfort allowance), and what is the current HWS wait?
+  application_lifecycle: one_time
+  overview_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  eligibility_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  apply_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  funding_period_rules: Permanent housing, not time-limited. Waitlist when full.
+  program_mechanics: Same building, two application systems. HWS (Region stream): application by email or fax to the home -> initial screening against programme criteria -> intake assessment -> tour -> waitlist if full. CHO (SHIP stream): SHIP's website, orange 'Apply' button, housing application form, select 'Oliver House' under Housing Preferences. A family that emails the home for a CHO bed never reaches the waitlist; a family that goes through SHIP for an HWS bed is in the wrong queue.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_peel_respite_care_overnight (Respite care (overnight) — Region of Peel Long Term Care)
+  program_id: prog_peel_respite_care_overnight
+  name: Respite care (overnight) — Region of Peel Long Term Care
+  short_name: Peel overnight respite beds
+  plain_language_summary: The Region of Peel keeps nine overnight respite beds so a caregiver can get a break — eight at the Seniors Health and Wellness Village at Peel Manor in Brampton and one at the Vera M. Davis Centre in Caledon. It is not a seniors-only programme: the eligibility sentence names disability directly, the floor is 18 and there is no upper age limit. Two things decide whether it is usable for you: the Caledon bed is reserved for people already in the Region's in-person Adult Day Services with a 13-night minimum stay, so Peel Manor is the only door open to the wider community; and it is designed to prevent a crisis, not to answer one — book six to eight weeks ahead where you can. $82.04 a day.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Long Term Care
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Respite care is appropriate for adults who are frail, living with dementia, a disability, chronic illness, or other conditions. They are required to be 18 years or older and have a valid Ontario health card.' A seniors-NAMED programme with a functional gate — the disability hook is on the page, and there is no upper age bound.
+  typical_annual_value_notes: $82.04 per day (Region's published rate, live 2026-08-20; 'Fees are reviewed and updated annually').
+  application_lifecycle: periodic
+  overview_url: https://www.peelregion.ca/services/respite-care
+  amount_url: https://www.peelregion.ca/services/respite-care
+  eligibility_url: https://www.peelregion.ca/services/respite-care
+  apply_url: https://www.peelregion.ca/services/respite-care
+  contact_url: https://www.peelregion.ca/services/respite-care
+  funding_period_rules: Peel Manor 7 nights min / 2 weeks max, first stay 2 nights; Vera M. Davis 13 nights min and Adult Day Services clients only.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_bathing_assistance (Bathing assistance program — Region of Peel)
+  program_id: prog_peel_bathing_assistance
+  name: Bathing assistance program — Region of Peel
+  short_name: Peel bathing assistance (Sheridan Villa)
+  plain_language_summary: If bathing at home has become unsafe or impossible — because of the bathroom, because of the person's limitations, or because the caregiver physically cannot do it any more — the Region runs supervised bathing appointments at Sheridan Villa in Mississauga for $10.56 an hour. Hair washing, basic nail care, shaving and dressing changes on minor wounds come with it. The catch is transport: you arrange your own way there, so in practice this is a Mississauga-side service even though anyone in Peel is eligible.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Long Term Care (Sheridan Villa)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Adults who are having trouble with at-home facilities are eligible. This could include seniors, people with disabilities or individuals recovering from an illness, accident, or surgical procedure.' And the caregiver-facing sentence that justifies the row: 'The program also supports caregivers who can't help their loved ones to bathe at home because of their own physical or health limitations, their loved ones physical limitations, or inadequate bathroom facilities in their home.'
+  typical_annual_value_notes: $10.56 per one-hour appointment; 'Fees are reviewed annually.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.peelregion.ca/services/bathing-assistance-program
+  amount_url: https://www.peelregion.ca/services/bathing-assistance-program
+  eligibility_url: https://www.peelregion.ca/services/bathing-assistance-program
+  apply_url: https://www.peelregion.ca/services/bathing-assistance-program
+  contact_url: https://www.peelregion.ca/services/bathing-assistance-program
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_cohb (Canada-Ontario Housing Benefit — Peel local administration)
+  program_id: prog_peel_cohb
+  name: Canada-Ontario Housing Benefit — Peel local administration
+  short_name: Peel COHB
+  plain_language_summary: The Canada-Ontario Housing Benefit is a portable rent subsidy, but in Peel you cannot apply for it. The Region selects who gets referred, and if you are eligible they contact you. That is worth knowing before you spend an afternoon hunting for a form. It is also worth knowing the scale: in 2024 COHB reached 31 households in Peel, against a centralized housing waiting list of 32,329. Three conditions can disqualify you and they are easy to miss — you have to give up any other housing subsidy, you have to consent to coming OFF Peel's centralized waiting list, and if you live in a home owned by a household member you must move out within 90 days of being found eligible.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Housing Services (eligibility determined by the Ontario Ministry of Finance)
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability stream — re-checked on the Region's page 2026-08-20 and there is none. The row exists because a caregiver told to 'apply for COHB' needs to know there is nothing to apply for in Peel, not because the benefit has a disability hook.
+  typical_annual_value_notes: No dollar figures published by the Region. THE VOLUME FACT, from Peel Council reporting: COHB reached 31 households in 2024 against a centralized waiting list of 32,329. Two Council PDFs from the 2025-11-13 meeting disagree on other subsidy counts (88/174 vs 92/170) but COHB = 31 and CASP = 260 are identical in both. A benefit that exists and effectively never arrives is a different answer from a benefit that exists.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
+  eligibility_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
+  contact_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
+  funding_period_rules: Annual renewal application required to continue.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_taxi_vouchers (TransHelp Taxi Voucher Program (Region of Peel))
+  program_id: prog_peel_taxi_vouchers
+  name: TransHelp Taxi Voucher Program (Region of Peel)
+  short_name: TransHelp taxi vouchers
+  plain_language_summary: If you are already a TransHelp passenger, you can buy a $40 book of taxi vouchers for $25 — up to five books a month, so up to $200 of taxi travel for $125. It is the fastest way to turn a booked-in-advance service into something you can use on the day. Two things to plan around: participating taxi companies are in Mississauga and Brampton only, none is listed in Caledon; and while a participating vendor will take you out of Peel, you cannot PAY with vouchers outside Peel, so budget cash for the return.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — TransHelp
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_peel_transhelp
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Inherited from TransHelp, verbatim: 'only TransHelp passengers can use taxi vouchers. Your TransHelp account must be in good standing.' No separate medical test.
+  typical_annual_value_low: 180
+  typical_annual_value_high: 900
+  typical_annual_value_notes: Verbatim: 'You purchase a $40 book of taxi vouchers for only $25' and 'You may buy a maximum of 5 books per month' — a 37.5% discount, up to $200 of travel for $125 a month, so $900/yr of subsidy at the cap. Denominations $1/$2/$5, combinable with cash; NO CHANGE IS GIVEN if you pay in vouchers only.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
+  amount_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
+  eligibility_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
+  apply_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
+  contact_url: https://www.peelregion.ca/transhelp/fares-payments
+  funding_period_rules: Maximum 5 books per calendar month.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_vulnerable_person_registry (Vulnerable Person Registry — Mississauga Fire and Emergency Services)
+  program_id: prog_mississauga_vulnerable_person_registry
+  name: Vulnerable Person Registry — Mississauga Fire and Emergency Services
+  short_name: Mississauga Fire VPR
+  plain_language_summary: You can tell Mississauga's firefighters, in advance and for free, that someone in your home will need special help in an emergency — mobility limitations, vision or hearing loss, oxygen in use. No age limit, so children are in. Two things the form does not say loudly enough: the registration silently expires after a year and the City will not remind you, and you CANNOT change your information mid-year — if your child's needs change in March, the record firefighters see stays wrong until you re-register. Registering here does not register you with Peel Regional Police, which runs a separate registry.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Mississauga Fire and Emergency Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|sensory
+  diagnosis_gate_notes: Verbatim: 'A person registered to the Vulnerable Person Registry can receive special assistance from Mississauga Fire and Emergency Services (MFES) firefighters during an emergency. You can register if you have: Mobility limitations · Visual and hearing impairment · Oxygen use or other requirements'. ⚠ AUTISM AND DEMENTIA ARE NOT NAMED on Mississauga's list — they ARE named on Brampton's and on the Peel Regional Police registry. 'Other requirements' is the only door for them here. No age gate published.
+  typical_annual_value_notes: Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
+  eligibility_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
+  apply_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/vulnerable-person-registry-form/
+  contact_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
+  funding_period_rules: Registration lapses 12 months after submission; no reminder is sent; no mid-year edits.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_vulnerable_persons_registry (Vulnerable Persons Registry — Brampton Fire and Emergency Services)
+  program_id: prog_brampton_vulnerable_persons_registry
+  name: Vulnerable Persons Registry — Brampton Fire and Emergency Services
+  short_name: Brampton Fire VPR
+  plain_language_summary: Brampton's fire registry is free and its condition list is the widest of Peel's three: autism (verbal and non-verbal), three kinds of dementia, hearing and visual impairment, mobility, oxygen, wheelchair use, heart problems, and 'other'. Up to three people per form, all ages including under-12. Unlike Mississauga's, it accepts updates — the form has a New Form / Updated Form toggle — but it also expires after one year. Read one sentence carefully before you assume you are covered: 'This information is provided only to Brampton Fire and Emergency Services.' Peel Regional Police runs its own separate registry, and if you live in a high-rise you should tell building management too.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Brampton Fire and Emergency Services, Communications Division
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Framing sentence, verbatim: 'Vulnerable Persons Registry List that offers specialized assistance to residents who have disabilities, during an emergency.' The form's own condition list, verbatim and complete: 'Autism: Non-Verbal · Autism: Verbal · Dementia: Alzheimer disease · Dementia: Frontal temporal lobe · Dementia: Vascular · Hearing Impaired · Heart Problems · Mobility Limitations · Oxygen in use · Require wheelchair · Visual impairment · Other'. Age ranges collected per occupant: 'Under 12, 12-17, 18-24, 25-34, 35-44, 45-64, 65+' — children explicitly in scope. Up to three occupants per form.
+  typical_annual_value_notes: Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
+  apply_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
+  contact_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
+  funding_period_rules: Form retained 12 months; updates accepted mid-year via the Updated Form toggle.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_police_vpr (Vulnerable Persons Registry — Peel Regional Police)
+  program_id: prog_peel_police_vpr
+  name: Vulnerable Persons Registry — Peel Regional Police
+  short_name: Peel Police VPR
+  plain_language_summary: Peel Regional Police keep a free registry so that if someone autistic, or living with dementia, wanders or gets lost, officers already have their photo, their communication needs and where they are likely to go. A parent, guardian, caregiver or attorney can register them. Its catchment is wider in kind than the fire registries: you qualify if you LIVE IN, attend school or daycare, work in, or often visit Brampton or Mississauga — so a Caledon child who goes to school in Brampton is eligible here even though the Brampton fire registry (residents only) would turn them away. The gap it leaves is the important part: Caledon is policed by the OPP, not Peel Regional Police, so a Caledon family has no police registry at all — which is exactly why Project Lifesaver exists there.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton
+  administering_tier: region
+  administering_body: Peel Regional Police
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|intellectual_disability|any
+  diagnosis_gate_notes: Verbatim: 'A person can be registered by a parent, guardian, caregiver or someone with Power of Attorney (or similar authority). Individuals eligible for the VPR include, but are not limited to those who: Live in, attend school/daycare/work or often visit Brampton or Mississauga · Are Autistic, on the Autism Spectrum, living with Dementia/Alzheimer's Disease or other related disorders · Wander or get lost and cannot communicate or return to safety on their own'. 'Include, but are not limited to' — the list is illustrative, not exhaustive.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
+  eligibility_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
+  apply_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
+  contact_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_project_lifesaver_caledon (Project Lifesaver Caledon and Dufferin — Caledon Meals on Wheels)
+  program_id: prog_project_lifesaver_caledon
+  name: Project Lifesaver Caledon and Dufferin — Caledon Meals on Wheels
+  short_name: Project Lifesaver Caledon
+  plain_language_summary: Project Lifesaver is a wrist or ankle transmitter that lets police find someone quickly if they wander — for people living with Alzheimer's, autism, Down syndrome, acquired brain injury or another cognitive disability. It is run by Caledon Meals on Wheels with Caledon and Dufferin OPP, and it is the reason Caledon families are not left without anything when Peel Regional Police's registry stops at the Brampton and Mississauga lines. ⚠ IT IS THE ONE PAID PROGRAMME ON THIS AXIS: $400 to PURCHASE the transmitter plus about $10 a month for batteries. A subsidy 'may be available for low income participants' but the amount is not published — ask when you call. One easier-than-expected detail: you do not need a doctor. A history of wandering works, or an assessment by any health care provider.
+  jurisdiction: local_on
+  serves_municipalities: Caledon
+  administering_tier: city
+  administering_body: Caledon Meals on Wheels, in partnership with Caledon and Dufferin OPP
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|autism|any
+  diagnosis_gate_notes: Operator's own site, verbatim: 'Project Lifesaver Caledon and Dufferin County helps families to locate individuals who may wander as a result of a cognitive impairment. This service is suitable for individuals living with Alzheimer's disease, Autism, Down Syndrome, acquired brain injury or other kinds of cognitive disability.' And the route in, verbatim: 'This program applies to people with a history of wandering or who have been deemed by a health care provider as someone that may wander due to cognitive disability or impairment.' ⚠ CORRECTION: the healthline record says 'physician'; the operator says HEALTH CARE PROVIDER — an NP, OT or nurse counts, which is the difference between a six-week wait for a doctor's appointment and a same-week letter. […]
+  typical_annual_value_notes: ⚠ COSTS THE FAMILY MONEY. $400 initial charge to PURCHASE the transmitter (the healthline says 'to lease' — the operator's own page says purchase, and that changes whether it is recoverable, whether a funder could cover it as a capital cost, and what happens if you withdraw), plus roughly $10 a month for batteries. 'A subsidy may be available for low income participants' — unquantified on the operator's own page. PHONE 905-857-7651 and ask what the subsidy actually is before assuming the $400 is a barrier.
+  application_lifecycle: one_time
+  overview_url: https://cmow.org/project-lifesaver/
+  amount_url: https://cmow.org/project-lifesaver/
+  eligibility_url: https://cmow.org/project-lifesaver/
+  apply_url: https://cmow.org/project-lifesaver/
+  contact_url: https://cmow.org/project-lifesaver/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_snip_peel (Special Needs Information Peel (SNIP))
+  program_id: prog_snip_peel
+  name: Special Needs Information Peel (SNIP)
+  short_name: SNIP
+  plain_language_summary: SNIP is Peel's own special-needs information line, and it is a better first call than 2-1-1 for a disability question here. A real person answers, it is free, there is no eligibility test, and it covers children, youth AND adults — autism, dual diagnosis, mental health, respite, child protection, behaviour, infant development. They will tell you what a service costs, who it serves and whether you qualify before you apply. 905-890-9432, Monday to Friday 9-5 and late on Tuesdays and Thursdays until 7:30pm, which is what a working caregiver actually needs. From Caledon call 1-888-836-5550 free. TTY 905-890-8089. Interpretation is available, and staff work in English, French, Arabic, Hindi, Polish, Punjabi, Spanish and Urdu.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Child Development Resource Connection Peel (CDRCP)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility-free by design. Scope sentence, verbatim: 'Special Needs Information Peel is a free information service in Peel Region with information on services related to Autism, Dual Diagnosis, Mental Health, Respite, Child Protection, Behavior Management, Infant Development and Special Needs for children, youth and adults. Types of information available include types of service, eligibility criteria, locations of agencies, areas served, hours of service and program costs. Interpretive services are available.'
+  typical_annual_value_notes: Free. 'Fees: None.'
+  application_lifecycle: one_time
+  overview_url: https://www.snipeel.ca/
+  eligibility_url: https://www.snipeel.ca/
+  apply_url: https://www.snipeel.ca/
+  contact_url: https://www.snipeel.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kids_pathways_peel (Kids Pathways Peel — service coordination for children and youth with special needs)
+  program_id: prog_kids_pathways_peel
+  name: Kids Pathways Peel — service coordination for children and youth with special needs
+  short_name: Kids Pathways Peel
+  plain_language_summary: If your child has more than one service and nobody is joining them up, Kids Pathways Peel assigns a coordinator to do it. It is free, covers Brampton, Caledon and Mississauga, and runs from birth to 18 — with an extension to 21 if your young person is still in full-time education, which is the part that matters most at the transition cliff. It is not one agency: five work it together — Brampton Caledon Community Living, CDRCP, Community Living Mississauga, ErinoakKids and Kerry's Place Autism Services. You refer with a Community Referral Form; families can refer themselves. 905-890-9432.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: A five-agency partnership hosted by Child Development Resource Connection Peel (CDRCP)
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 21
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Kids Pathways Peel provides resource coordination for children and youth from 0-18 with special needs, living in Brampton, Caledon, and Mississauga.' Eligibility field, verbatim: 'Ages: 18 year(s) and under. 18-21 Supports provided to children still attending full time education.' No diagnosis is required — 'special needs' is the gate.
+  typical_annual_value_notes: Free. 'Fees: None.'
+  application_lifecycle: one_time
+  overview_url: https://infopeel.ca/kpp/
+  eligibility_url: https://infopeel.ca/kpp/
+  apply_url: https://infopeel.ca/kppref/
+  contact_url: https://infopeel.ca/kppcontact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_respite_services (Peel Respite Services — the respite-worker registry (CDRCP))
+  program_id: prog_peel_respite_services
+  name: Peel Respite Services — the respite-worker registry (CDRCP)
+  short_name: Peel Respite Services registry
+  plain_language_summary: Peel still has a respite-worker registry, and it is free to use. CDRCP keeps a database of respite providers you can search and contact, for children and adults with a disability, plus classified ads and a facilitator who will help you work out what you need. Be clear about what it is: a hiring tool, not a service. The workers are not CDRCP employees — you contract them directly, they are not trained therapists, and although each has a police reference check and an information session, CDRCP says plainly that you should do your own screening and that they cannot guarantee you will find someone. 905-890-9432 · peelrespiteservices@cdrcp.com.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Child Development Resource Connection Peel (CDRCP)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Respite care is a family support service that promotes active living and provides temporary relief from the physical and emotional demands involved in caring for a family member who has a disability' and 'To develop and maintain a coherent access process for families of children and adults requiring respite options.' No age gate, no diagnosis gate, no eligibility test to use the database.
+  typical_annual_value_notes: The database is free — verbatim, 'There is no charge for the use of the database.' What you pay the worker is between you and them. The funding sources CDRCP itself names on the page are the ones to pair it with: ACSD, SSAH (up to age 18), Passport, ODSP, the Incontinence Supplies Grant, RDSP, OHIP and the CCB.
+  application_lifecycle: one_time
+  overview_url: https://infopeel.ca/respite/
+  eligibility_url: https://infopeel.ca/respite/
+  apply_url: https://infopeel.ca/respite/
+  contact_url: https://infopeel.ca/respite/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_peel_earlyon_resource_consultant (EarlyON Resource Consultant (Region of Peel))
+  program_id: prog_peel_earlyon_resource_consultant
+  name: EarlyON Resource Consultant (Region of Peel)
+  short_name: Peel EarlyON Resource Consultant
+  plain_language_summary: Peel has no 'family hub' by that name — the service other regions call that is EarlyON, and the part of it that matters when you are worried about your child's development is the Resource Consultant. You can speak to one privately about what you are seeing and be referred on. There is no diagnosis test and no waiting for one: the gate is simply having questions about your child's development. Free, for children 6 and under. Call 905-795-3527 extension 3550.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Early Years and Child Care Services
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No disability test. Verbatim, under the Region's own heading 'Supporting child development': 'If you have questions about your child's development, you can connect privately with an EarlyON Resource Consultant to discuss your child's needs and be referred to needed resources. Connect with an EarlyON Resource Consultant at 905-795-3527, extension 3550.' Ages: children 6 years and younger. ⚠ The sweep attributed the sentence 'Developmental support through EarlyON Resource Consultants' to this page; that sentence is not on it (full text pulled 2026-08-20). The phone number and extension ARE exact.
+  typical_annual_value_notes: Free — 'Free, high-quality registered programs.'
+  application_lifecycle: one_time
+  overview_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
+  eligibility_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
+  apply_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
+  contact_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pbs_core (Core Program (behavioural services) — Peel Behavioural Services)
+  program_id: prog_pbs_core
+  name: Core Program (behavioural services) — Peel Behavioural Services
+  short_name: PBS Core Program
+  plain_language_summary: Peel Behavioural Services is the region's specialist behaviour service for people with a developmental disability or autism who are having behavioural difficulties — preschool (2-6), children (7-17) and adults (18+). Two gates decide whether the door is open to you, and neither is obvious. For a child under 18 the developmental-disability route needs a psychological assessment showing an IQ of 70 or lower (autism qualifies without it). For an adult you must already have been found eligible by Developmental Services Ontario, and DSO makes the referral. ⚠ AS OF 20 AUGUST 2026 NEW REFERRALS TO THIS PROGRAMME ARE PAUSED — PBS is at capacity and says so on its own site. It also says it will update the site when services reopen, so this is a state to re-check, not a permanent closure.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services (a service of Trillium Health Partners)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|autism|intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'Our clients are individuals with developmental disabilities (including Autism Spectrum Disorder and individuals with a Dual Diagnosis) experiencing behavioural difficulties. They must be over the age of two and live in the Region of Peel.' ⚠ THE NUMERIC GATE, verbatim: 'Children under the age of 18 years of age must have either a developmental disability (IQ of 70 or lower based on psychological assessment) or an autism spectrum disorder with or without a developmental disability.' ⚠ ADULTS, verbatim: '18 years & older and must be eligible by the Developmental Services Ontario (DSO). […]
+  typical_annual_value_notes: Free — 'Fees: None' (peel.cioc.ca CDR0049, last full update 2026-06-10).
+  application_lifecycle: one_time
+  overview_url: https://www.peelbehaviouralservices.ca/services
+  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  funding_period_rules: Typically 3-6 months of service. New referrals paused as of 2026-08-20.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pbs_sexual_health_education (Preventative Sexual Health Education Program — Peel Behavioural Services)
+  program_id: prog_pbs_sexual_health_education
+  name: Preventative Sexual Health Education Program — Peel Behavioural Services
+  short_name: PBS Preventative Sexual Health Education
+  plain_language_summary: This is the only sexual-health education programme in Peel built for adults with a developmental disability — internet and social-media safety, boundaries and relationships, anatomy, puberty and hygiene, consent, abuse prevention, contraception and STIs, healthy sexual expression, gender identity and self-regulation. You cannot refer yourself: you must first be found eligible by Developmental Services Ontario, and DSO makes the referral. There is also a written exclusion list you should know about before you raise hopes — this is preventative education, not treatment for anyone whose concerns involve offending, and seven categories of person are refused outright. ⚠ AS OF 20 AUGUST 2026 THIS PROGRAMME IS NAMED IN PBS'S REFERRAL PAUSE. The cost is also unpublished — ask at 905-712-4124 ext 2201 whether DSO can still submit a referral to hold a place.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services (a service of Trillium Health Partners)
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability|autism
+  diagnosis_gate_notes: Verbatim: 'All adult clients must reside in the Peel region and been deemed eligible for services through Developmental Services Ontario (DSO).' · 'Our clients are adults 18 years of age and up who would benefit from learning preventative sexual health education.' · 'Referral for this program must be completed by DSO directly.' A family cannot self-refer: DSO Central West eligibility first, then a DSO referral. ⚠ THE SEVEN-CATEGORY EXCLUSION LIST, verbatim, and it is a routing fact of the first order because it is invisible in every index: the programme 'does not provide services to individuals that are engaging in or have been diagnosed as having the following concerns: • People who are currently supervised by probation or parole for a sexual offence • Have pending charges or are awaiting […]
+  typical_annual_value_notes: PHONE — cost is NOT PUBLISHED anywhere on the provider's site. Do NOT infer it is free even though the agency's cioc record says 'Fees: None' at organisation level. Ask 905-712-4124 ext 2201: is there any cost to the family or against Passport/OAP funding; with referrals paused, can DSO still submit to hold a wait-list place; and is it delivered one-to-one or in a group.
+  application_lifecycle: one_time
+  overview_url: https://www.peelbehaviouralservices.ca/services
+  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  funding_period_rules: New referrals paused as of 2026-08-20; refresh trigger on the provider's own reopening notice.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_pbs_take_charge (Take Charge Groups — Peel Behavioural Services with Karis Disability Services)
+  program_id: prog_pbs_take_charge
+  name: Take Charge Groups — Peel Behavioural Services with Karis Disability Services
+  short_name: PBS Take Charge Groups
+  plain_language_summary: Take Charge is a group for autistic young people aged 10 to 17 — getting along with others, making friends, relationships and boundaries — run by Peel Behavioural Services at Karis Disability Services' site. It is explicitly a respite product as well as a skills one: PBS says the objective is 'to provide respite for family members and skill development for individuals with ASD'. ⚠ AND IT IS OPEN. PBS paused new referrals in 2026 for its core services and its adult sexual-health programme, and its own referrals page says in the same breath: 'Referrals continue to be accepted for Take Charge Groups.' Anyone who tells a Peel family with a 10-to-17-year-old that PBS is closed is costing them a service that is running.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services, in partnership with Karis Disability Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 10
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'TAKE CHARGE GROUPS (Ages 10 to 17) … The Take Charge program is a partnership with Karis Disability Services (Karis) as well. Clients must have a diagnosis of ASD and be between the ages of 10 and 17. Services are delivered in a group format at the Karis location. The objective of the group is to provide respite for family members and skill development for individuals with ASD.' ⚠ The register carried the ASD gate but NO AGE BAND; 10-17 is on the page. Focus topics: 'Getting Along with Others, Making Friends, Relationships & Boundaries.'
+  typical_annual_value_notes: PHONE — cost is not published, and neither is the referral route for this programme specifically (unlike the sexual-health programme, which names DSO). Ask 905-712-4124 ext 2201 what it costs and who submits the referral.
+  application_lifecycle: periodic
+  overview_url: https://www.peelbehaviouralservices.ca/services
+  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  funding_period_rules: Runs as scheduled cohorts; the 2026 schedule is published.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pbs_childrens_therapeutic_respite (Children's Therapeutic Respite Program — Peel Behavioural Services with Karis)
+  program_id: prog_pbs_childrens_therapeutic_respite
+  name: Children's Therapeutic Respite Program — Peel Behavioural Services with Karis
+  short_name: PBS Children's Therapeutic Respite
+  plain_language_summary: Therapeutic respite for children aged 2 to 17 with a diagnosed developmental disability, run by Peel Behavioural Services with Karis Disability Services. It is not in PBS's 2026 referral pause, so the door is open — but read the capacity wording before you count on it: the programme serves 'a limited number of identified children', which means it is not an open-referral service. Call 905-712-4124 ext 2201.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services, in partnership with Karis Disability Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability
+  diagnosis_gate_notes: Verbatim: 'Peel Behavioural Services and Karis Disability Services work in partnership in providing therapeutic respite services to a limited number of identified children. All clients have a diagnosed developmental disability and are between the ages of 2 and 17 years.' The 'limited number of identified children' clause is the capacity caveat and it is on the page — this is an allocated service, not an open one.
+  typical_annual_value_notes: Not published; the agency's cioc record gives 'Fees: None' at organisation level. Confirm on the referral call.
+  application_lifecycle: one_time
+  overview_url: https://www.peelbehaviouralservices.ca/services
+  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pbs_foundations (Foundations Day Support Program — Peel Behavioural Services)
+  program_id: prog_pbs_foundations
+  name: Foundations Day Support Program — Peel Behavioural Services
+  short_name: PBS Foundations Program
+  plain_language_summary: Foundations is behavioural support for young adults aged 18 to 27 who are already in a day or work programme — and the door is wider than it has been recorded. You qualify if you take part at Community Living Mississauga OR at Brampton Caledon Community Living, so families in Brampton and Caledon are in, not just Mississauga. It is not in PBS's 2026 referral pause. What it is not is a walk-in service: if you are not in one of those two agencies' day or work programmes, this is closed to you.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services, with Community Living Mississauga and Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 27
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim, 2026-08-20: 'Clients must be between the ages of 18-27. Clients must be participating in day or work programs within Community Living Mississauga and Brampton-Caledon Community Living.' ⚠ CORRECTION, both sides: the critic and the register recorded this as 'within Community Living Mississauga' alone and called it the row's load-bearing sentence — 'a closed door for non-CLM families'. The door is half again as wide: BCCL day-programme participants in Brampton or Caledon also qualify. Two verifiers reached the correction independently on the same day.
+  typical_annual_value_notes: Not published; organisation-level cioc record gives 'Fees: None'.
+  application_lifecycle: one_time
+  overview_url: https://www.peelbehaviouralservices.ca/services
+  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pbs_social_skills_group (Social Skills Group — Peel Behavioural Services)
+  program_id: prog_pbs_social_skills_group
+  name: Social Skills Group — Peel Behavioural Services
+  short_name: PBS Social Skills Group
+  plain_language_summary: A group workshop for people with a developmental disability covering feelings, relationships, hygiene, private versus public, getting to know others, free time and tips for the job. It is the only group-delivered programme in Peel that teaches relationships and private-versus-public boundaries without a DSO gate — the adult sexual-health programme needs a DSO referral and is currently paused; this one is not named in the pause. Whether a group is running depends on enrolment and staffing, and neither the dates nor the cost are published, so call 905-712-4124 ext 2201.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services (a service of Trillium Health Partners)
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'The focus of this workshop is to provide guidance to individuals with a developmental disability on social issues. Topics may include: Feelings, Relationships, Hygiene, Private vs. Public, Getting to Know Others, Enjoying Free Time and Tips for on the Job.' Age band is not published for the group; the workshops page says only 'The age and composition of the client group is determined by enrollment.' The agency-level gate applies: developmental disability (including ASD and dual diagnosis), over 2, resident of the Region of Peel.
+  typical_annual_value_notes: PHONE — neither cost nor session dates are published. 905-712-4124 ext 2201.
+  application_lifecycle: periodic
+  overview_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  funding_period_rules: Runs only when enrolment and staffing allow.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_pbs_anger_management_group (Anger Management Group — Peel Behavioural Services)
+  program_id: prog_pbs_anger_management_group
+  name: Anger Management Group — Peel Behavioural Services
+  short_name: PBS Anger Management Group
+  plain_language_summary: A group workshop for people with a developmental disability on staying calm and responding constructively in stressful situations. The group's age range is set by whoever enrols, so there is no published band. It is not named in PBS's 2026 referral pause, but whether a group runs depends on enrolment and staffing and no dates or costs are published — call 905-712-4124 ext 2201.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Peel Behavioural Services (a service of Trillium Health Partners)
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'This workshop is designed for individuals with a developmental disability who could benefit from learning and practicing how to stay calm and how to respond constructively in stressful situations. The age and composition of the client group is determined by enrollment.'
+  typical_annual_value_notes: PHONE — neither cost nor session dates are published. 905-712-4124 ext 2201.
+  application_lifecycle: periodic
+  overview_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  apply_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  funding_period_rules: Runs only when enrolment and staffing allow.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_erinoak_smartstart_hub (SmartStart Hub — ErinoakKids)
+  program_id: prog_erinoak_smartstart_hub
+  name: SmartStart Hub — ErinoakKids
+  short_name: ErinoakKids SmartStart Hub
+  plain_language_summary: If you are worried about your child's development and have no idea where to start, the SmartStart Hub is a free phone conversation with a Service Navigator who works out what your child might need and who provides it in Peel, Halton or Dufferin. No diagnosis and no referral needed. Submit the request form and they call back within two business days. One honest caveat: free describes the CALL — some of what it routes you to is fee-for-service.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development (designated SmartStart Hub)
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis gate. Verbatim: 'The SmartStart Hub at ErinoakKids is for those not sure what their child's needs may be, or what services are available, but it is not the only way to access children's services. Families do not have to go through the Hub to access ErinoakKids/community programs.' ⚠ The usual 'birth to 19, or 21 if in school' sentence is NOT on this page (searched 2026-08-20) — that is the standard provincial band but do not attribute it to this source.
+  typical_annual_value_notes: Verbatim, with the qualifier the sweep dropped: 'There is no fee to connect with the SmartStart Hub at ErinoakKids. The initial, exploratory conversation will help determine appropriate and relevant services for your individual situation, which may include fee for service supports.'
+  application_lifecycle: one_time
+  overview_url: https://www.erinoakkids.ca/all-services/accessing-services/smartstart-hub
+  eligibility_url: https://www.erinoakkids.ca/all-services/accessing-services/smartstart-hub
+  apply_url: https://www.erinoakkids.ca/smartstarthubrequest
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_family_support_fund_peel (Family Support Fund — ErinoakKids (Peel))
+  program_id: prog_erinoak_family_support_fund_peel
+  name: Family Support Fund — ErinoakKids (Peel)
+  short_name: ErinoakKids Family Support Fund
+  plain_language_summary: A grant for ErinoakKids families facing extraordinary costs because of a child's disability: up to $1,000 for prescribed medication, recreation or respite, up to $2,000 in an emergency, and up to $3,000 for equipment. Household income must be under $75,000, you must have exhausted other funding first, and you can only receive one grant in any 12 months. You do not apply cold — an ErinoakKids staff member puts it forward with you.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 25
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'The need for financial assistance must result from extraordinary costs directly related to child's illness/disability'; client of ErinoakKids aged 0-18, OR a client of the 18+ overnight respite program; 'Household annual income to be under $75,000'; 'Families must have exhausted other available financial resources'; 'Must not have received a grant from this fund in the preceding 12 months.'
+  typical_annual_value_low: 1000
+  typical_annual_value_high: 3000
+  typical_annual_value_notes: Three bands: up to $1,000 (prescribed medication, recreation, respite) · up to $2,000 (emergency) · up to $3,000 (equipment). One grant per 12 months.
+  application_lifecycle: periodic
+  renewal_interval_years: 1
+  overview_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
+  amount_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
+  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
+  apply_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  funding_period_rules: One grant per 12-month period; other funding must be exhausted first.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_ssah_fund_management (Special Services at Home — fund management through ErinoakKids)
+  program_id: prog_erinoak_ssah_fund_management
+  name: Special Services at Home — fund management through ErinoakKids
+  short_name: ErinoakKids SSAH fund management
+  plain_language_summary: If your child has Special Services at Home funding, ErinoakKids will manage the money for you at no charge — submitting invoices, tracking your balance, running an online portal and publishing a payment schedule, with a Service Navigator and direct access to the finance staff. For a family drowning in receipts this removes the administrative half of SSAH entirely.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development (SSAH supporting agency)
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|physical_disability
+  diagnosis_gate_notes: The provincial SSAH gate, confirmed verbatim on ErinoakKids' page: the child must 'need extra support, beyond what is expected for their age, because of a physical and/or developmental disability', be under 18, be an Ontario resident legally entitled to live in Canada, and live at home.
+  typical_annual_value_notes: The fund-management service is free, verbatim: 'No charge for this support when families are utilizing ErinoakKids as a supporting agency.' The SSAH allocation itself is set by MCCSS, not by ErinoakKids.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.erinoakkids.ca/all-services/family-supports/special-services-at-home
+  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/special-services-at-home
+  apply_url: https://www.tpon.gov.on.ca/indiv/#/ssah/apply
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_independent_living (Independent Living Program — ErinoakKids)
+  program_id: prog_erinoak_independent_living
+  name: Independent Living Program — ErinoakKids
+  short_name: ErinoakKids Independent Living Program
+  plain_language_summary: An annual live-in independence programme for ErinoakKids clients aged 16 to 19 who are still in high school, held on the University of Toronto Mississauga campus for about 12 participants. It costs $800, and ErinoakKids' own Family Support Fund can help with that. The filter is not what the name suggests: you must already be receiving centre-based physiotherapy or occupational therapy at ErinoakKids. The cycle runs on a fixed calendar — applications in the winter, interviews in March, the programme in early July — so check the page for the next intake rather than the last one.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  age_max: 19
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ THE REAL FILTER, verbatim: 'Applicants must be receiving centre-based physiotherapy and/or occupational therapy services at ErinoakKids' — plus ages 16-19 and still attending high school. The title says Independent Living; the gate is an active centre-based PT/OT caseload.
+  typical_annual_value_notes: $800 fee. ErinoakKids' Family Support Fund (prog_erinoak_family_support_fund_peel) is named on the page as a way to cover it.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
+  amount_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
+  eligibility_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
+  apply_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  funding_period_rules: One annual cohort: applications in winter, interviews in March, programme in early July.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_respite (Respite (day and overnight) — ErinoakKids)
+  program_id: prog_erinoak_respite
+  name: Respite (day and overnight) — ErinoakKids
+  short_name: ErinoakKids respite
+  plain_language_summary: ErinoakKids runs respite for children, youth and young adults with complex medical or behavioural needs, and the fees ARE published: overnight is $340 a weekend under 18 and $720 a weekend for ages 18 to 25; day respite is $300 for six Saturday sessions or $250 for six evening sessions. Overnight happens at the Regional Respite Centre in Brampton, a 26-bed facility with nurses on site, an accessible pool and a Snoezelen room. Two things to plan around: the price more than doubles at 18, and intake is seasonal — four windows a year, each opening about three months ahead, so check the specific stream's page rather than the parent one.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 25
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Parent page, verbatim: 'respite offers a short-term break for caregivers of children, youth or young adults with complex medical or complex behavioural needs.' OVERNIGHT: 'children, youth and young adults up to age 25 currently living at home, who have complex medical and/or behavioural needs.' DAY RESPITE: 'children living at home in Peel or Halton with challenging behaviour needs, autism or developmental disabilities that make it difficult to access community based programs' — and its exclusion is the routing fact: children who do NOT require nursing support for medical complexities. That is the exact complement of the Darling Home for Kids, which requires nursing needs.
+  typical_annual_value_notes: PUBLISHED (the sweep recorded 'not published'): overnight under 18 — $340.00 per weekend stay; overnight ages 18-25 — $720.00 per weekend stay; Day Respite Saturday, 6 sessions 9am-3pm — $300; Day Respite Mon/Wed evening, 6 sessions 4-7pm — $250; Day Respite Tue/Thu evening — $250. The 18-25 rate is more than DOUBLE the under-18 rate, which changes what a family should plan for across the 18 transition.
+  application_lifecycle: periodic
+  overview_url: https://www.erinoakkids.ca/all-services/family-supports/respite
+  amount_url: https://www.erinoakkids.ca/all-services/family-supports/respite
+  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/respite
+  apply_url: https://www.erinoakkids.ca/all-services/family-supports/respite
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  funding_period_rules: Four seasonal intakes a year, each opening roughly 12-14 weeks ahead. Payment and pre-assessment must be complete before a stay is confirmed.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_mftd_respite (MFTD Respite (medically fragile / technologically dependent) — Brampton Caledon Community Living)
+  program_id: prog_bccl_mftd_respite
+  name: MFTD Respite (medically fragile / technologically dependent) — Brampton Caledon Community Living
+  short_name: BCCL MFTD Respite
+  plain_language_summary: Respite for children aged 1 to 17 who have been deemed medically fragile or technologically dependent by Ontario Health at Home, living in Brampton or Caledon. Your care coordinator at Ontario Health at Home is the way in — this is not a programme you apply to directly. A wheelchair-accessible vehicle is available if you need one, but the family supplies the equipment for safe transport.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 1
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim: 'Age: 1-17 years of age · Deemed MFTD by OHH · Child must be able to be safely transported in a vehicle (wheelchair accessible vehicle available if required). The family is to provide equipment for safe transport · Family must be living within our service area of Brampton or Caledon.'
+  typical_annual_value_notes: Not published. Route is through the Ontario Health at Home care coordinator, who holds the funding.
+  application_lifecycle: one_time
+  overview_url: https://bramptoncaledoncl.ca/respite-supports/
+  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
+  apply_url: https://bramptoncaledoncl.ca/respite-supports/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_teen_scene (Teen Scene — Brampton Caledon Community Living)
+  program_id: prog_bccl_teen_scene
+  name: Teen Scene — Brampton Caledon Community Living
+  short_name: BCCL Teen Scene
+  plain_language_summary: A monthly Sunday social gathering for autistic teenagers aged 14 to 17 in Brampton and Caledon. Teens who need extra help are welcome, but they must come with their own support worker.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 14
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'a monthly, Sunday social gathering for youth between the ages of 14 & 17 and identified with autism spectrum disorder. Teenagers requiring additional support are welcome but require a support worker.'
+  typical_annual_value_notes: Not published — ask BCCL.
+  application_lifecycle: periodic
+  overview_url: https://bramptoncaledoncl.ca/respite-supports/
+  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
+  apply_url: https://bramptoncaledoncl.ca/find-support/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_the_zone (The Zone — out-of-home respite, Brampton Caledon Community Living)
+  program_id: prog_bccl_the_zone
+  name: The Zone — out-of-home respite, Brampton Caledon Community Living
+  short_name: BCCL The Zone
+  plain_language_summary: Out-of-home respite for families of autistic children aged 9 to 17 in Brampton and Caledon — Tuesday and Thursday evenings, 4:30 to 7:30, with a seasonal camp as well. You go to BCCL directly; there is no DSO referral in the way.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 9
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'an out-of-home respite initiative for families of children identified with autism spectrum disorder between the ages of 9-17'. Tue and Thu 4:30-7:30 PM; a seasonal camp is also offered.
+  typical_annual_value_notes: Not published — ask BCCL.
+  application_lifecycle: periodic
+  overview_url: https://bramptoncaledoncl.ca/respite-supports/
+  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
+  apply_url: https://bramptoncaledoncl.ca/find-support/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_connections (Connections — community inclusion for young adults, Brampton Caledon Community Living)
+  program_id: prog_bccl_connections
+  name: Connections — community inclusion for young adults, Brampton Caledon Community Living
+  short_name: BCCL Connections
+  plain_language_summary: Social, cultural and recreational participation for young adults with a developmental disability, at sites in Brampton (61 George Street) and Bolton (12 Parr Blvd). This one IS gated: referrals come through Developmental Services Ontario, so if the adult is not yet DSO-eligible, that application comes first.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'community inclusion through meaningful social, cultural, and recreational participation for young adults' and 'Referrals are received through Developmental Services Ontario (DSO).'
+  typical_annual_value_notes: MCCSS/DSO-funded; no family fee published.
+  application_lifecycle: one_time
+  overview_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  apply_url: https://www.dsocwr.ca/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_community_participation (Community Participation Supports (Fisherman · Venture · Explore) — Brampton Caledon Community Living)
+  program_id: prog_bccl_community_participation
+  name: Community Participation Supports (Fisherman · Venture · Explore) — Brampton Caledon Community Living
+  short_name: BCCL Community Participation Supports
+  plain_language_summary: Three day-support streams for adults with a developmental disability in Brampton and Caledon: Fisherman (site-based, virtual and community activities, at 13 Fisherman Drive), Venture (registration-based, where the person chooses their own community activities and builds their own schedule) and Explore (person-centred community supports). Which one fits depends on how much structure the person wants, so ask for all three by name.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Adults with a developmental disability. Fisherman is on-site, virtual and community-based. Venture, verbatim: 'a registration-based program that empowers people to make the most of their days by choosing community-based activities' — the participant designs their own schedule. Explore CPS: person-centred community supports 'following the Journey To Belonging vision'.
+  typical_annual_value_notes: Not published. Passport funding is the usual way families pay for community participation supports — confirm with BCCL and with CWSDS (the Central West Passport agency).
+  application_lifecycle: one_time
+  overview_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  apply_url: https://bramptoncaledoncl.ca/find-support/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bccl_community_living_supports (Community Living Supports — group living, SIL and host family (Brampton Caledon Community Living))
+  program_id: prog_bccl_community_living_supports
+  name: Community Living Supports — group living, SIL and host family (Brampton Caledon Community Living)
+  short_name: BCCL Community Living Supports
+  plain_language_summary: Where an adult with a developmental disability actually lives, in Brampton and Caledon: group living, supported independent living, or a host family. Like all funded residential supports in Ontario this runs through Developmental Services Ontario — the application is made at DSO Central West and vacancies are matched from there, not by calling the agency.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Caledon
+  administering_tier: city
+  administering_body: Brampton Caledon Community Living
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'provides services to adults across Brampton and Caledon, in various support models such as: Group Living, Supported Independent Living (SIL), Host Family.' Adult developmental-services eligibility through DSO Central West is the gate.
+  typical_annual_value_notes: MCCSS-funded; residents contribute toward room and board out of ODSP. Rates not published by BCCL.
+  application_lifecycle: one_time
+  overview_url: https://bramptoncaledoncl.ca/community-living-supports-a/
+  eligibility_url: https://bramptoncaledoncl.ca/community-living-supports-a/
+  apply_url: https://www.dsocwr.ca/
+  contact_url: https://bramptoncaledoncl.ca/find-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_peers_young_adults (PEERS® for Young Adults — Kerry's Place Autism Services)
+  program_id: prog_kerrys_peers_young_adults
+  name: PEERS® for Young Adults — Kerry's Place Autism Services
+  short_name: Kerry's Place PEERS (young adults)
+  plain_language_summary: A 16-week evidence-based group for autistic adults aged 18 to 35 on the social skills behind making and keeping friendships — and dating relationships, which almost nothing else in Peel teaches. Parents or caregivers attend parallel 'social coach' sessions. It costs $2,000, it is overseen by a Registered Behaviour Analyst, and Passport funding is the usual way adults pay for something like this — ask intake whether it can be applied.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  age_max: 35
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'a group program for Autistic adults ages 18 – 35 who want to learn and practice the social skills connected with developing and maintaining both friendships and dating relationships.' ⚠ CORRECTION: the register recorded '18+' with no ceiling. The published band is 18-35 — a 42-year-old sent here on our say-so is outside it.
+  typical_annual_value_notes: Cost $2,000 (confirmed on the live page 2026-08-20). 16 weeks, 1.5 hours a week, in person and virtual. Whether Passport or OAP may be applied is not published — ask intake.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/peers-for-young-adults/
+  amount_url: https://kerrysplace.org/product/peers-for-young-adults/
+  eligibility_url: https://kerrysplace.org/product/peers-for-young-adults/
+  apply_url: https://kerrysplace.org/product/peers-for-young-adults/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_peers_adolescents (PEERS® for Adolescents — Kerry's Place Autism Services)
+  program_id: prog_kerrys_peers_adolescents
+  name: PEERS® for Adolescents — Kerry's Place Autism Services
+  short_name: Kerry's Place PEERS (adolescents)
+  plain_language_summary: The teen version of PEERS: a 14-week group for autistic 13-to-17-year-olds on making and keeping friendships, with parent and caregiver education sessions alongside. It is friendship only — there is no dating module at this age band, unlike the 18-35 programme. Cost $1,325.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 13
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'PEERS® is a group social intervention program for Autistic teens ages 13 – 17 who want to learn and practice the social skills connected with developing and maintaining friendships.' Additional information: 'ASD diagnosis'.
+  typical_annual_value_notes: Cost $1,325. 14 weeks, 1.5 hours a week, in person and virtual.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/peers-for-adolescents/
+  amount_url: https://kerrysplace.org/product/peers-for-adolescents/
+  eligibility_url: https://kerrysplace.org/product/peers-for-adolescents/
+  apply_url: https://kerrysplace.org/product/peers-for-adolescents/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_my_safe_life (My Safe Life — Kerry's Place Autism Services with SophiaSafety)
+  program_id: prog_kerrys_my_safe_life
+  name: My Safe Life — Kerry's Place Autism Services with SophiaSafety
+  short_name: Kerry's Place My Safe Life
+  plain_language_summary: A 10-week group for autistic children aged 5 to 9 on staying safe online and offline — home safety, people safety, online safety, travel and fire safety, injury prevention, and telling an emergency from a non-emergency. It is the earliest entry point in this strand. ⚠ It costs $260; it has been described elsewhere as free and it is not.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services, with SophiaSafety
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 5
+  age_max: 9
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'This group program is for Autistic children ages 5-9 who want to learn the facts about staying safe online and offline.' Additional information: 'ASD diagnosis'. ⚠ 'People safety' is the abuse-prevention-adjacent content; do not describe this as sexuality education.
+  typical_annual_value_notes: Cost $260. 2 hours a week for 10 weeks, in person.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/my-safe-life/
+  amount_url: https://kerrysplace.org/product/my-safe-life/
+  eligibility_url: https://kerrysplace.org/product/my-safe-life/
+  apply_url: https://kerrysplace.org/product/my-safe-life/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_home_safety (Home Safety — Kerry's Place Autism Services with SophiaSafety)
+  program_id: prog_kerrys_home_safety
+  name: Home Safety — Kerry's Place Autism Services with SophiaSafety
+  short_name: Kerry's Place Home Safety
+  plain_language_summary: A 10-week group for autistic youth aged 10 to 14 building the independence to be safe at home and out: street smarts, people safety, community and online safety, fire safety, accident prevention and first aid, weather, and emergencies versus non-emergencies. Every participant gets the Home Alone Safety manual and a certificate. Cost $260.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services, with SophiaSafety
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 10
+  age_max: 14
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'This group program is for Autistic youth and teens ages 10-14 who want to grow their independence and safety.' Additional information: 'ASD diagnosis'.
+  typical_annual_value_notes: Cost $260. 2 hours a week for 10 weeks, in person. 'All participants will get the Home Alone Safety manual and earn a certificate of completion.'
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/home-safety/
+  amount_url: https://kerrysplace.org/product/home-safety/
+  eligibility_url: https://kerrysplace.org/product/home-safety/
+  apply_url: https://kerrysplace.org/product/home-safety/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_supporting_the_self (Supporting the Self: A Self-Advocacy Group — Kerry's Place Autism Services)
+  program_id: prog_kerrys_supporting_the_self
+  name: Supporting the Self: A Self-Advocacy Group — Kerry's Place Autism Services
+  short_name: Kerry's Place Supporting the Self
+  plain_language_summary: A 10-week group for autistic children aged 8 to 12 that builds self-knowledge and self-advocacy, and ends with a personal profile the child can use to explain their own needs at school, in activities and in the community. That profile is a genuinely useful artefact to have before an IEP meeting. Cost $220.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 8
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'designed to enhance self-knowledge and develop self-advocacy skills in Autistic youth and teens ages 8-12'; 'ASD Diagnosis required'. ⚠ The provider's `age` taxonomy currently reads 8-14 while the visible page says 8-12 — carry 8-12.
+  typical_annual_value_notes: Cost $220. 2 hours a week for 10 weeks, in person.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
+  amount_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
+  eligibility_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
+  apply_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_life_skills (Life Skills — Kerry's Place with Brampton Caledon Community Living and the Town of Caledon)
+  program_id: prog_kerrys_life_skills
+  name: Life Skills — Kerry's Place with Brampton Caledon Community Living and the Town of Caledon
+  short_name: Kerry's Place Life Skills (Peel)
+  plain_language_summary: A 10-week recreation-and-respite group for autistic youth aged 12 to 17, and the only Kerry's Place programme run for Peel alone. Delivered in Caledon by three organisations together — Kerry's Place, Brampton Caledon Community Living and the Town of Caledon — it practises real-world skills in the community: grocery shopping, cooking, using the library, and meeting the local police and OPP. Cost $220.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services with Brampton Caledon Community Living and the Town of Caledon
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 12
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'This 10-week recreation and respite group supports autistic youth and teens ages 12–17 through engaging activities within the community focused on independence and social connection.' Who is this for: 'Autistic Children/Youth 12-17'.
+  typical_annual_value_notes: Cost $220. 2 hours a week for 10 weeks.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/life-skills/
+  amount_url: https://kerrysplace.org/product/life-skills/
+  eligibility_url: https://kerrysplace.org/product/life-skills/
+  apply_url: https://kerrysplace.org/product/life-skills/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_sail (Supporting Adults in Independent Living (SAIL) — Kerry's Place, BCCL and SHIP)
+  program_id: prog_kerrys_sail
+  name: Supporting Adults in Independent Living (SAIL) — Kerry's Place, BCCL and SHIP
+  short_name: Kerry's Place SAIL (Brampton)
+  plain_language_summary: Supportive housing in Brampton for autistic people aged 16 and over who ALSO have a mental health diagnosis — the dual-diagnosis population that usually falls between the developmental and mental-health systems. It is free, it is delivered jointly by Kerry's Place, Brampton Caledon Community Living and SHIP, and referrals go through Developmental Services Ontario. Note the age floor: 16, not the usual 18.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services with Brampton-Caledon Community Living and Services and Housing In the Province (SHIP)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|mental_health
+  diagnosis_gate_notes: Verbatim: 'community-based, client-centred program offers supportive housing for Autistic persons with dual diagnoses based in Brampton. Eligible recipients must be aged 16+ with a mental health and Autism diagnosis. This service is offered in partnership between Kerry's Place, Brampton-Caledon Community Living, and Services and Housing in the Province (SHIP)… referrals for this program must go through Developmental Services Ontario (DSO).' BOTH diagnoses are required, and the age floor of 16 is below the usual adult-services line — a rare and useful exception.
+  typical_annual_value_notes: FREE — one of the eight free programmes in Kerry's Place's Peel catalogue, and like all of them it is the DSO/MCCSS-funded kind. Up to 10 hours a week of support.
+  application_lifecycle: one_time
+  overview_url: https://kerrysplace.org/product/supporting-adults-in-independent-living-sail/
+  eligibility_url: https://kerrysplace.org/product/supporting-adults-in-independent-living-sail/
+  apply_url: https://www.dsocwr.ca/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_childrens_respite_flexible_funding (Children's Respite Flexible Funding — Kerry's Place Autism Services)
+  program_id: prog_kerrys_childrens_respite_flexible_funding
+  name: Children's Respite Flexible Funding — Kerry's Place Autism Services
+  short_name: Kerry's Place Children's Respite Flexible Funding
+  plain_language_summary: This one is money, not a service: MCCSS funding that families in Peel can apply for to buy respite in their own community, for a child 17 or under. You can apply ONCE A YEAR, and Kerry's Place says plainly that there is no guarantee the funding will exist in future years — so if you are eligible, apply in the window rather than waiting for a better moment.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services (MCCSS-funded)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|developmental_disability
+  diagnosis_gate_notes: Verbatim: 'for families living In York Region, Simcoe County, Durham Region, Peel, Dufferin, Wellington, And Haliburton, Kawartha & Pine Ridge (HKPR)… from the Ministry of Children, Community and Social Services to serve as an enhancement for families to access respite services in their community. Families can only apply for these funds once a year and there is no guarantee of the availability of these funds in future years.'
+  typical_annual_value_notes: Amount not published — it IS the money, allocated per family. One application per year, and the no-guarantee sentence above is the provider's own. Ask intake when the current window opens.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
+  eligibility_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
+  apply_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
+  contact_url: https://kerrysplace.org/
+  funding_period_rules: One application per year; future-year availability not guaranteed.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_childrens_respite_house (Children's Respite House Program — Kerry's Place Autism Services)
+  program_id: prog_kerrys_childrens_respite_house
+  name: Children's Respite House Program — Kerry's Place Autism Services
+  short_name: Kerry's Place children's respite houses
+  plain_language_summary: Out-of-home overnight respite for autistic children and youth 17 and under, in respite houses including one in the Brampton-Peel area. The user fee is $75 for a stay of up to eight hours and $150 for longer.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'out-of-home respite services and supports out of three respite houses located in Mono-Dufferin Region and the Brampton-Peel Region… supports Autistic children and youth ages 17 and younger.'
+  typical_annual_value_notes: User fee $75 for stays up to 8 hours, $150 for stays over 8 hours.
+  application_lifecycle: periodic
+  overview_url: https://kerrysplace.org/product/childrens-respite-house-program/
+  amount_url: https://kerrysplace.org/product/childrens-respite-house-program/
+  eligibility_url: https://kerrysplace.org/product/childrens-respite-house-program/
+  apply_url: https://kerrysplace.org/product/childrens-respite-house-program/
+  contact_url: https://kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_stormwater_subsidy (Stormwater Charge Subsidy — City of Mississauga)
+  program_id: prog_mississauga_stormwater_subsidy
+  name: Stormwater Charge Subsidy — City of Mississauga
+  short_name: Mississauga stormwater subsidy
+  plain_language_summary: If you qualify for Mississauga's low-income property tax rebate — which for a person with a disability means being on ODSP — you AUTOMATICALLY qualify for the stormwater charge subsidy too. There is no second application. For a single-family home it covers 100% of the annual stormwater charge, credited to your Region of Peel water bill, backdated to January 1 of the approved year, with up to a three-month lag. ⚠ For a condominium unit it works differently: your share is the whole property's charge divided by the number of units, and if that comes to less than $5.00 a year you get nothing at all — and no one tells you.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Taxes
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_peel_property_tax_rebate_pwd
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: gis_odsp_or_city_program_enrolment
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Inherited from the tax rebate. Verbatim from the City's stormwater page: 'Low-income seniors and persons with disabilities may be eligible for a subsidy to help pay their stormwater charge. If you qualify for tax assistance for residents, you'll automatically qualify for a stormwater charge subsidy. A separate application is not necessary.' Policy 04-14-02, verbatim: 'applicants in receipt of the Property Tax Rebate will automatically qualify for the Stormwater Charge Subsidy.' The disability route into the rebate is ODSP receipt, with no age floor.
+  typical_annual_value_notes: Policy 04-14-02, verbatim: '100% of the annual stormwater charge on the eligible portion of properties identified in this policy, with the exception of Condominium Units. For Condominium Units, the Stormwater Charge Subsidy will be equal to the total stormwater charge for the entire property divided by the number of individual Condominiums' — and 'For Condominium Units, no subsidy will be provided where the amount is less than $5.00 annually.'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
+  amount_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
+  eligibility_url: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/
+  apply_url: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/
+  contact_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
+  retroactive_window: Backdated to January 1 of the approved year.
+  funding_period_rules: Runs with the tax rebate; cancels when the rebate does.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_caledon_omap (Outdoor Maintenance Assistance Program (OMAP) — Town of Caledon)
+  program_id: prog_caledon_omap
+  name: Outdoor Maintenance Assistance Program (OMAP) — Town of Caledon
+  short_name: Caledon OMAP
+  plain_language_summary: Caledon pays up to $500 a calendar year toward outdoor maintenance — including snow — for a person under 65 on ODSP, or someone 65+ receiving the Guaranteed Income Supplement, or anyone 75 or over. You apply through the Town's Financial Assistance Programs form, and you must re-apply with all your documents every year. Two things to plan for. The Town says the fund is limited and the programme is oversubscribed, so apply as early in the year as you can rather than waiting for the first snow — although the Town publishes no first-come rule, so ask 311 what the fund state actually is. And you cannot combine it with the Windrow Removal Assistance Program; you have to pick one.
+  jurisdiction: local_on
+  serves_municipalities: Caledon
+  administering_tier: city
+  administering_body: Town of Caledon — Finance
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: gis_odsp_or_city_program_enrolment
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Three parallel routes, verbatim: 'Be 65 years of age or older by the date of the application and receiving the Guaranteed Income Supplement (GIS); OR be a low-income person with a disability (under 65) and receiving support from the Ontario Disability Support Program (ODSP), OR be 75 years or older by the date of application (with proof of age and residency).' TWO EXCLUSIONS, verbatim: 'You must be responsible for property maintenance, and the property cannot be a condominium, apartment, or similar dwelling where outdoor maintenance is managed by a property management company or condominium corporation' and 'Confirm that no abled-bodied persons under the age of 65 capable of maintaining the property reside at the address of the application' ('abled-bodied' is the Town's own typo, reproduce […]
+  typical_annual_value_low: 500
+  typical_annual_value_high: 500
+  typical_annual_value_notes: Verbatim: 'Qualified residents will receive a maximum grant of $500 per calendar year (January to December).'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.caledon.ca/en/government/accessibility.aspx
+  eligibility_url: https://www.caledon.ca/en/government/accessibility.aspx
+  apply_url: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx
+  contact_url: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx
+  funding_period_rules: Maximum $500 per calendar year (January-December); full documentation required annually; cannot be combined with the Windrow Removal Assistance Program.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_outdoor_maintenance_subsidy (Outdoor maintenance subsidy for residents with low income — City of Mississauga)
+  program_id: prog_mississauga_outdoor_maintenance_subsidy
+  name: Outdoor maintenance subsidy for residents with low income — City of Mississauga
+  short_name: Mississauga outdoor maintenance subsidy
+  plain_language_summary: Mississauga will reimburse yard work, tree and garden maintenance and snow removal you have already paid for, if you are on ODSP (or 65+ on GIS) and it is your primary residence. It is the only one of Peel's three outdoor-maintenance programmes that renters can use. ⚠ THE CASH-FLOW TRAP, and it is the last thing on the page: you pay out of pocket first, the deadline to claim is March 31 of the FOLLOWING year, and the cheque arrives after June 15 of the year after the claim year — so up to about 18 months. On an ODSP budget that decides whether the programme is usable at all.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Taxes
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: gis_odsp_or_city_program_enrolment
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Are at least 65 years old, or have a disability; Qualify as having low income; You own or rent the property, or you're married to the property owner; The property you're claiming expenses for must be your primary residence; Receive benefits under the Guaranteed Income Supplement (GIS) program or Ontario Disability Support Program (ODSP) during the year you're claiming the subsidy; Have proof of payment or a receipt for maintenance services you're claiming.' ⚠ HOUSEHOLD BAR, verbatim and harsher than Caledon's: 'Someone over the age of 16 lives at the property and can perform outdoor maintenance services at the property' disqualifies you.
+  typical_annual_value_notes: Amount is NOT published. Scope, verbatim: 'yard work, tree and garden maintenance and snow removal' — year-round, not winter-only. Ask 311 / tax@mississauga.ca how it is calculated.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
+  eligibility_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
+  apply_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
+  contact_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
+  retroactive_window: Claim by March 31 of the following year; no earlier years accepted.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_snow_removal_assistance (Snow Removal Financial Assistance Program — City of Brampton)
+  program_id: prog_brampton_snow_removal_assistance
+  name: Snow Removal Financial Assistance Program — City of Brampton
+  short_name: Brampton snow removal assistance
+  plain_language_summary: Brampton gives up to $300 (or $400 for a corner lot with sidewalks on two sides) toward clearing snow, for property owners and primary renters who are 65+ or have a PERMANENT PHYSICAL disability. Read that gate carefully: unlike Brampton's own recreation discount, which accepts developmental, mental-health and episodic conditions, this one is physical disability only. One application per address. The season runs on a fixed calendar — new applications closed on April 30, 2026 for the 2025/26 winter, and the City expects applications for 2026/27 to reopen in October 2026.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Public Works
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Verbatim: 'Be 65 years of age or older at the date of application or be an applicant with a permanent physical disability.' ⚠ 'Permanent PHYSICAL disability' excludes developmental disability, autism, mental-health disability and episodic conditions — while the same City's Accessibility Support Discount explicitly accepts all of them. Two programmes of one City with opposite definitions of disability.
+  typical_annual_value_low: 300
+  typical_annual_value_high: 400
+  typical_annual_value_notes: Verbatim: 'Qualifying applicants can receive a grant of up to $300 for non-corner lot properties or up to $400 for corner lot properties with sidewalks on two sides of the property and where both sidewalks are not cleared by City forces.'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  amount_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  apply_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  contact_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  funding_period_rules: Annual winter season; new applications by April 30, renewals/reimbursements by July 31, next intake expected October 2026.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_miway_support_person_fare (Support person single fare — MiWay (City of Mississauga))
+  program_id: prog_miway_support_person_fare
+  name: Support person single fare — MiWay (City of Mississauga)
+  short_name: MiWay support person fare
+  plain_language_summary: On MiWay, a person with a disability travelling with a support person pays ONE fare between them. There is no card, no application, no assessment and no medical proof — you tell the operator when you board. People with vision loss ride free on a CNIB card, but note the wording: the support-person rule applies to 'a CNIB card holder OR a person with a disability', so CNIB membership is one route in, not the gate.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — MiWay
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'If you're a CNIB card holder or a person with a disability travelling with a support person, you only need to pay a single fare. Tell the operator when you board the bus if you're travelling with a support person.' And the definition: 'A support person helps to provide assistance to a person with a disability, such as helping you board or exit the bus, or securing your mobility aid.' No documentation is specified.
+  typical_annual_value_notes: One fare instead of two. Fare table, verbatim: 'Support person — you only need to pay a single fare.' People with vision loss ride free with a valid CNIB card.
+  application_lifecycle: one_time
+  overview_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  amount_url: https://www.mississauga.ca/miway-transit/fares/fare-prices/
+  eligibility_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_transit_support_person_fare (Support person free travel — Brampton Transit and Züm)
+  program_id: prog_brampton_transit_support_person_fare
+  name: Support person free travel — Brampton Transit and Züm
+  short_name: Brampton Transit support person fare
+  plain_language_summary: On Brampton Transit and Züm a support person accompanying a passenger with a disability travels FREE — not a shared fare, free. It is in the City's own fee by-law, which is why it is reliable even though the customer-facing fares page never mentions it. There is nothing to apply for and no card, though operators may ask for identification at their discretion. Free apps called MagnusCards give step-by-step guides to riding, transferring, paying and using an accessibility device.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Brampton Transit
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Customer page, verbatim: 'A support person accompanying a passenger with a disability travels for free' and, in the boarding procedure, 'Passengers are required to board independently or have their Support Person assist them.' User Fee By-law schedule, verbatim: 'Support Person (with a fare paying passenger) Free Free As per Accessibility for Ontarians with Disabilities Act (AODA)'. Unsettled and worth saying: 'Riders may be asked to present identification at the Operators discretion.'
+  typical_annual_value_notes: Free for the support person. Adult cash $4.75 and PRESTO e-purse $3.55 from the 2026-02-09 increase (the $3.55 figure is in the by-law only — the customer fares page does not publish it).
+  application_lifecycle: one_time
+  overview_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
+  amount_url: https://www.brampton.ca/EN/residents/transit/Fares/Pages/TransitFares.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
+  contact_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_city_accessible_parking_permit (City-issued accessible parking permit — City of Mississauga)
+  program_id: prog_mississauga_city_accessible_parking_permit
+  name: City-issued accessible parking permit — City of Mississauga
+  short_name: Mississauga city accessible parking permit
+  plain_language_summary: If you already hold a provincial accessible parking permit and you cannot get into your own home because of driveway restrictions, Mississauga will issue a City permit for an on-street space. The gate is a property condition, not a new medical test — there is no second assessment. The City inspects your property before issuing, and the permit lasts a year; call 311 to extend. ⚠ Mississauga is the only Peel municipality that issues its own permit: Brampton explicitly does not, and Caledon is handled centrally.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Parking Enforcement
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_accessible_parking_permit
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'If you have a provincial accessible parking permit and you're unable to access your home due to driveway restrictions, you can apply for a City-issued accessible parking permit.' The provincial permit is a prerequisite; the additional gate is a property condition.
+  typical_annual_value_notes: No fee is stated on the page. Do not assert it is free or that it is paid.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
+  eligibility_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
+  apply_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
+  contact_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
+  funding_period_rules: One-year permit; extension by calling 311.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_food_bank_2_home (Food Bank 2 Home — Food Banks Mississauga)
+  program_id: prog_food_bank_2_home
+  name: Food Bank 2 Home — Food Banks Mississauga
+  short_name: Food Bank 2 Home
+  plain_language_summary: Monthly grocery delivery to the door for Mississauga residents who cannot get to a food bank themselves — homebound with mobility restrictions, or living with a physical disability or a short- or long-term illness — and who have no one in the household who could go for them. Volunteers leave the food on the doorstep. ⚠ ONE REQUIREMENT CATCHES PEOPLE OUT: you must be able to provide medical documentation supporting the criteria, so this is a documented application rather than a phone-and-go service. Mississauga only — not Brampton, not Caledon.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: Food Banks Mississauga
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: All four criteria, verbatim: 'A homebound individual with mobility restrictions' · 'A person with a physical disability or short/long-term illness' · 'Does not live with a household member able to visit a food bank on their behalf' · 'Can provide medical documentation supporting above eligibility criteria'. The fourth is load-bearing and is missing from most write-ups of this programme.
+  typical_annual_value_notes: Free; no fee is stated anywhere on the page. No waitlist or capacity notice published.
+  application_lifecycle: periodic
+  overview_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
+  eligibility_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
+  apply_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
+  contact_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_adapted_programs (Adapted recreation programs — City of Mississauga)
+  program_id: prog_mississauga_adapted_programs
+  name: Adapted recreation programs — City of Mississauga
+  short_name: Mississauga adapted programs
+  plain_language_summary: Mississauga runs seven adapted recreation programmes: adult multi-sport, adapted ice skating, Adapted Swim for Life (including a preschool stream the City's own page does not name), Adapted Fine Arts, Children in Motion, the Snoezelen Pool and Sensory Friendly Swim. Snoezelen and Sensory Friendly Swim need no diagnosis at all. ⚠ THE THING TO PLAN FOR: five of the seven put the support person on the family, and three make it a hard condition — for adapted skating your support person must be able to skate and go on the ice with the participant; for Swim for Life they must go INTO THE WATER; for the Snoezelen Pool they must be at least 14 and in the water too. A support person you bring yourself is always free.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Recreation
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 3
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: All seven hooks, verbatim: adult multi-sport 'for adults with a learning, intellectual or physical disability' (and 'participants must be older than 18 years old', which is narrower than 18+) · adapted ice skating 'designed for individuals with disabilities' · Adapted Swim for Life 'an adapted swimming program for swimmers with disabilities' · Adapted Fine Arts 'for participants from ages 13 to 18 with a learning, intellectual or physical disability' (⚠ the live catalogue says 13-17: 'Age at least 13 yrs but less than 18 yrs' — a 17-year-old turning 18 mid-session is out; take the catalogue, it is the system you register in) · Children in Motion 'an adapted program for participants with a learning, intellectual or physical disability' · Snoezelen Pool 'perfect for individuals with disabili […]
+  typical_annual_value_notes: Session fees are NOT published — the City's catalogue shows a 'View fee details' link rather than a value. Payment term published as 'Fall 50% now+50% Oct 5'. ActiveAssist credit can be applied. Ask Recreation Support, 905-615-3200 ext. 8147.
+  application_lifecycle: periodic
+  overview_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  eligibility_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  apply_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_recreation_support_program (Recreation Support Program (one-to-one camp support) — City of Mississauga)
+  program_id: prog_mississauga_recreation_support_program
+  name: Recreation Support Program (one-to-one camp support) — City of Mississauga
+  short_name: Mississauga Recreation Support Program
+  plain_language_summary: One-to-one support so a child can attend a City of Mississauga camp — for children who have an EA at school, have a disability, have attention or behaviour challenges, need support to be safe in a group, or need extra help with personal care. It costs about $350 a week ON TOP of the camp fee. ⚠ Read the limits before you decide: facilitators are often students, they cannot administer medication, cannot help with feeding or toileting, cannot operate lifts or transfers, and can only give verbal prompts for the washroom — even though needing personal-care support is one of the reasons a child qualifies. The free alternative is to send your own support person, who can be anyone over 14 who knows your child, at no extra cost.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Recreation
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 4
+  age_max: 14
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Your child may need to attend camp with one-to-one support if they: Receive one-to-one support at school, such as help from an Educational Assistant; Have a physical, visual, hearing, development or intellectual disability; Have attention or behaviour challenges; Need support to participate safely in a group setting; Need extra support at home for personal care, such as eating or using the bathroom.' Catchment, verbatim: 'This program is only available for participants registered in City of Mississauga camps.'
+  typical_annual_value_notes: Verbatim: 'Although the Recreation Support Program is subsidized, the cost of registration is approximately $350 per week. This amount does not include the cost of camp.' The free alternative, verbatim: 'If your child requires support, you can have their support person attend with them at no extra cost… any individual over the age of 14, who is familiar with your child's needs and requirements.'
+  application_lifecycle: periodic
+  overview_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  amount_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  eligibility_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  apply_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_inclusion_integration (Inclusion and Integration Programs — City of Brampton)
+  program_id: prog_brampton_inclusion_integration
+  name: Inclusion and Integration Programs — City of Brampton
+  short_name: Brampton inclusion and integration
+  plain_language_summary: Brampton is the one Peel municipality that STAFFS inclusion rather than asking the family to bring someone: its integrated programmes support participants with a disability at a 2:1 ratio inside ordinary registered programmes, and it also runs a full set of disability-specific programmes across the whole age range — A.D.A.P.T. for adults 21+, Early Learning Parent and Child (4-6, explicitly for children newly diagnosed), Life Skills and Out and About (14+), Swim and Explore (6-13), a Multi-Sensory Drop-In, inclusive swim and skate drop-ins and small groups, a weekly drop-in dance for teens and adults, and inclusion camps for 6-13, 14-20 and 21+. No diagnosis list and no documentation is required — you self-declare and complete an Inclusion and Integration Participant Profile. For camp you register for the camp first, then separately for Integration Support for each week you need it.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Recreation
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Our integrated program encourages participants who have a disability to take part in registered programs with additional support at a 2:1 ratio.' No diagnosis list and no documentation requirement is published — self-declared disability plus the Inclusion and Integration Participant Profile. Camps, verbatim: 'To request additional support for your child while they take part in a City of Brampton registered camp program, you must register your child into a camp of their choice and then register for Integration Support Request. Each week of camp has an Integration Support Request registration option. One to one support is available in integration and inclusion camp settings for additional fee.' Non-residents pay a non-resident fee.
+  typical_annual_value_notes: ⚠ NO PRICES SHIP HERE. An earlier record carried '$145 to $425 per week' for camps sourced to a Camp Programming FAQ page; that page is now a 404 and Camp-Information.aspx contains no dollar figures at all (grepped 2026-08-20, zero '$' matches). The range has no live source — do not carry it. What IS published: 2:1 integration support carries no stated extra fee, and 'One to one support is available… for additional fee' — an unpublished fee. Ask 905-846-2370 / inclusionprograms@brampton.ca for the current camp fee range and the 1:1 supplement.
+  application_lifecycle: periodic
+  overview_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  apply_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_accessibility_support_discount (Accessibility Support Discount — City of Brampton)
+  program_id: prog_brampton_accessibility_support_discount
+  name: Accessibility Support Discount — City of Brampton
+  short_name: Brampton Accessibility Support Discount
+  plain_language_summary: 20% off an annual City of Brampton fitness or swim/skate membership for someone with a disability or medical condition lasting 12 months or more. There is NO income test — and the proof is paperwork you almost certainly already have: a Disability Tax Credit certificate, ODSP documentation, or Passport Program paperwork is complete proof on its own, with no doctor's appointment needed on the permanent route. It is separate from ActiveAssist even though they share a mailbox and a web address; whether the two can be combined is not published, so ask.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Recreation
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim, with the City's own missing spaces reproduced: 'Individuals with a permanent, temporary episodic disability or medical condition lasting 12 months or longermay qualify for the City of BramptonAccessibility Support Discount. Those who have disabilities or medical conditions that are not fully corrected by technical/ assistive aids (e.g. glasses, hearing devices. etc.), and significantly affect daily activities (e.g. mobility, communication, learning, self-care, etc.) may be eligible for the discount.' DOCUMENTATION, verbatim: 'Applicants with a permanent disability or medical condition must provide: … one approved government-issued document (i.e. […]
+  typical_annual_value_notes: Verbatim: 'a Accessibility Support Discount (20% discount off the current rates) for an annual City of Brampton Fitness or Swim/Skate Membership.'
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  amount_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  apply_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  funding_period_rules: Annual membership; renew each year.
+  last_verified_date: 2026-08-20
   confidence: high
 
 
@@ -450,7 +1849,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (11 rows)
+# local_resources (19 rows)
 
 --- loc_karis (Karis Disability Services)
   resource_id: loc_karis
@@ -460,13 +1859,13 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
   contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_dsocwr (Developmental Services Ontario Central West Region)
@@ -485,7 +1884,7 @@ LOCAL RESOURCES
   overview_url: https://www.dsocwr.ca/
   intake_url: https://www.dsocwr.ca/
   contact_url: https://www.dsocwr.ca/contact-us
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_cwsds_passport (Central West Specialized Developmental Services (Central West Region Passport Agency))
@@ -517,12 +1916,12 @@ LOCAL RESOURCES
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
   service_system_region: Peel, Halton, Dufferin
-  administers_programs: prog_special_needs_resourcing
+  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
   overview_url: https://www.erinoakkids.ca/
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_community_living_mississauga (Community Living Mississauga)
@@ -540,7 +1939,7 @@ LOCAL RESOURCES
   phone: 905-542-2694
   overview_url: https://www.clmiss.ca/
   contact_url: https://www.clmiss.ca/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_brampton_caledon_community_living (Brampton Caledon Community Living)
@@ -553,12 +1952,13 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
   service_system_region: Brampton, Caledon
+  administers_programs: prog_bccl_mftd_respite|prog_bccl_teen_scene|prog_bccl_the_zone|prog_bccl_connections|prog_bccl_community_participation|prog_bccl_community_living_supports
   parent_org: Community Living Ontario
   address: 34 Church St W, Brampton, ON L6X 1H3
   phone: 905-453-8841
   overview_url: https://www.bramptoncaledoncl.ca/
   contact_url: https://www.bramptoncaledoncl.ca/
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_family_services_peel (Family Services of Peel — Developmental Services)
@@ -647,5 +2047,156 @@ LOCAL RESOURCES
   overview_url: https://peelregion.ca/housing-social-support
   intake_url: https://peelregion.ca/services/child-care-subsidy
   contact_url: https://peelregion.ca/housing-social-support
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_kerrys_place (Kerry's Place Autism Services)
+  resource_id: loc_kerrys_place
+  name: Kerry's Place Autism Services
+  short_name: Kerry's Place
+  plain_language_summary: Kerry's Place is Canada's largest autism-services provider — supporting autistic children, youth, and adults with the Ontario Autism Program, ABA, employment help, respite, supported living, and camps. It has a Toronto office and serves families across the region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon
+  service_system_region: Toronto (Ontario-wide org)
+  address: 222 Lesmill Road, Toronto, ON M3B 2T5
+  phone: 1-833-775-3779
+  overview_url: https://www.kerrysplace.org/
+  contact_url: https://www.kerrysplace.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_findhelp_211_central (Findhelp Information Services / 211 Central Region)
+  resource_id: loc_findhelp_211_central
+  name: Findhelp Information Services / 211 Central Region
+  short_name: 211 Central (Findhelp)
+  plain_language_summary: 211 Central is the free, confidential information and referral line for Toronto AND for Peel — 24 hours a day, in more than 180 languages. Findhelp runs the contact centre: when you dial 2-1-1 from Mississauga, Brampton, Caledon or Toronto, this is who answers. Two things to know before you rely on it in Peel. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Toronto|Mississauga|Brampton|Caledon
+  service_system_region: 211 Central Region
+  parent_org: Findhelp Information Services
+  address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
+  phone: 211
+  overview_url: https://211central.ca/
+  intake_url: https://211central.ca/
+  contact_url: https://211central.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_cdrcp (Child Development Resource Connection Peel (CDRCP))
+  resource_id: loc_cdrcp
+  name: Child Development Resource Connection Peel (CDRCP)
+  short_name: CDRCP (SNIP · InfoPeel · Kids Pathways Peel)
+  plain_language_summary: CDRCP is the charity behind Peel's disability information system, and one address and one phone number — 75 Watline Avenue, 905-890-9432 — is the front door to most of it: Special Needs Information Peel, Kids Pathways Peel service coordination, and the Peel Respite Services worker registry. It also maintains all four of Peel's public directories. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  administers_programs: prog_snip_peel|prog_kids_pathways_peel|prog_peel_respite_services
+  address: 75 Watline Avenue, Unit 103, Mississauga, ON L4Z 3E5
+  phone: 905-890-9432
+  overview_url: https://www.cdrcp.com/
+  intake_url: https://infopeel.ca/
+  contact_url: https://www.cdrcp.com/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_peel_behavioural_services (Peel Behavioural Services)
+  resource_id: loc_peel_behavioural_services
+  name: Peel Behavioural Services
+  short_name: Peel Behavioural Services (PBS)
+  plain_language_summary: Peel's specialist behaviour service for people with a developmental disability, autism or a dual diagnosis who are experiencing behavioural difficulties — a service of Trillium Health Partners, based in Mississauga, serving all of Peel from age two. It runs five programmes and, unusually, publishes a French-language service line. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  administers_programs: prog_pbs_core|prog_pbs_sexual_health_education|prog_pbs_take_charge|prog_pbs_childrens_therapeutic_respite|prog_pbs_foundations|prog_pbs_social_skills_group|prog_pbs_anger_management_group
+  parent_org: Trillium Health Partners
+  address: 5770 Hurontario Street, Suite 101, Mississauga, ON L5R 3G5
+  phone: 905-712-4124
+  overview_url: https://www.peelbehaviouralservices.ca/
+  intake_url: https://www.peelbehaviouralservices.ca/referrals
+  contact_url: https://www.peelbehaviouralservices.ca/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_oliver_house (Oliver House (Housing With Supports / Community Homes for Opportunity))
+  resource_id: loc_oliver_house
+  name: Oliver House (Housing With Supports / Community Homes for Opportunity)
+  short_name: Oliver House
+  plain_language_summary: A supportive home in rural north-west Caledon for adults with serious mental illness who need 24-hour supportive care and do not qualify for long-term care, run with the Region of Peel and SHIP. It has no website of its own — the only published contact is a Gmail address and a 519 phone number, both correct. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  administers_programs: prog_peel_housing_with_supports
+  parent_org: Region of Peel (HWS stream) · Services and Housing In the Province / SHIP (CHO stream)
+  address: 18186 Heart Lake Road, Caledon, ON L7K 1Z6
+  phone: 519-927-5285
+  overview_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  intake_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_caledon_meals_on_wheels (Caledon Meals on Wheels)
+  resource_id: loc_caledon_meals_on_wheels
+  name: Caledon Meals on Wheels
+  short_name: Caledon Meals on Wheels (CMOW)
+  plain_language_summary: A Caledon charity best known for meals, and the operator of Project Lifesaver for Caledon and Dufferin — the wandering-location programme run with the OPP that fills the gap left because Peel Regional Police's vulnerable-persons registry does not cover Caledon. 905-857-7651.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Caledon
+  service_system_region: Region of Peel
+  administers_programs: prog_project_lifesaver_caledon
+  address: Caledon, ON
+  phone: 905-857-7651
+  overview_url: https://cmow.org/
+  intake_url: https://cmow.org/project-lifesaver/
+  contact_url: https://cmow.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_vlro_halton_peel (Vision Loss Rehabilitation Ontario — Halton/Peel office)
+  resource_id: loc_vlro_halton_peel
+  name: Vision Loss Rehabilitation Ontario — Halton/Peel office
+  short_name: VLRO Halton/Peel
+  plain_language_summary: Vision Loss Rehabilitation Ontario is the CLINICAL arm of vision-loss services — orientation and mobility training, independent living skills, low-vision assessment — as distinct from CNIB's community programmes. It has a real office in Mississauga serving Halton and Peel, by appointment, Monday to Friday 8:30 to 4:30.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Halton/Peel
+  parent_org: Vision Loss Rehabilitation Canada
+  address: 10 Kingsbridge Garden Circle, Unit 402, Mississauga, ON L5R 3K6
+  overview_url: https://visionlossrehab.ca/en/locations
+  intake_url: https://visionlossrehab.ca/en/locations
+  contact_url: https://visionlossrehab.ca/en/locations
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_chs_mississauga (Canadian Hearing Services — Mississauga (Peel) service point)
+  resource_id: loc_chs_mississauga
+  name: Canadian Hearing Services — Mississauga (Peel) service point
+  short_name: CHS Mississauga
+  plain_language_summary: Canadian Hearing Services has an open service point in Mississauga at 2227 South Millway, Suite 104, Monday to Friday 9 to 5. What it publishes today is hearing care — tests, hearing-aid consultations and follow-up, no referral needed, with a 90-day trial. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Peel (index also lists Halton and Dufferin)
+  parent_org: Canadian Hearing Services
+  address: 2227 South Millway, Suite 104, Mississauga, ON L5L 3R6
+  phone: 1-866-518-0000
+  overview_url: https://www.chs.ca/hearing-clinics/mississauga
+  intake_url: https://www.chs.ca/hearing-clinics/mississauga
+  contact_url: https://www.chs.ca/
+  last_verified_date: 2026-08-20
   confidence: medium

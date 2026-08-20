@@ -1007,13 +1007,14 @@ LOCAL PROGRAMS — REGION OF HALTON
   means_tested_on: family_need
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: For children and youth receiving ErinoakKids services. ErinoakKids' catchment is Peel, Halton and Dufferin.
+  typical_annual_value_low: 1000
   typical_annual_value_high: 3000
-  typical_annual_value_notes: Up to $3,000, for equipment and related supports.
+  typical_annual_value_notes: Three bands, confirmed on the fund's own page 2026-08-20: up to $1,000 (prescribed medication, recreation, respite) · up to $2,000 (emergency) · up to $3,000 (equipment).
   application_lifecycle: one_time
   overview_url: https://www.erinoakkids.ca/
   eligibility_url: https://www.erinoakkids.ca/
   contact_url: https://www.erinoakkids.ca/
-  last_verified_date: 2026-08-17
+  last_verified_date: 2026-08-20
   confidence: medium
 
 --- prog_halton_library_sensory_kits (Library Sensory Kits (Burlington, Milton and Halton Hills public libraries))
@@ -1482,10 +1483,11 @@ LOCAL RESOURCES
   geography_type: oh_athome_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
   service_system_region: HNHB
-  phone: 1-866-790-4642
-  overview_url: https://ontariohealthathome.ca/
-  contact_url: https://ontariohealthathome.ca/
-  last_verified_date: 2026-06-02
+  address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
+  phone: 1-833-515-1234
+  overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
+  contact_url: https://ontariohealthathome.ca/contact/
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_karis (Karis Disability Services)
@@ -1496,13 +1498,13 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
+  serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
   contact_url: https://karis.org/
-  last_verified_date: 2026-08-19
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_woodview (Woodview Mental Health and Autism Services)
@@ -1554,7 +1556,7 @@ LOCAL RESOURCES
   overview_url: https://www.dsocwr.ca/
   intake_url: https://www.dsocwr.ca/
   contact_url: https://www.dsocwr.ca/contact-us
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_cwsds_passport (Central West Specialized Developmental Services (Central West Region Passport Agency))
@@ -1586,12 +1588,12 @@ LOCAL RESOURCES
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
   service_system_region: Peel, Halton, Dufferin
-  administers_programs: prog_special_needs_resourcing
+  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
   overview_url: https://www.erinoakkids.ca/
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
-  last_verified_date: 2026-06-03
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_cl_burlington (Community Living Burlington)
