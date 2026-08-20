@@ -26,34 +26,34 @@ one-record difference from the phantom). All counts below use the corrected grou
 
 Two columns of method: **RB** = what the Red Book export holds (complete enumeration of the
 export). **WEB** = the live-web verdict on whether the body has a Hamilton chapter/office/named
-Hamilton service, established by the declared sub-agent (§4).
+Hamilton service, established by the declared sub-agent (§4). **Every WEB cell resolves in §1a below.**
 
 | # | Condition | Body found | RB record(s) | Hamilton chapter / provincial-only / not found | Method |
 |---|---|---|---|---|---|
-| 1 | **Epilepsy** | Epilepsy South Central Ontario | **0 — `epilep` matches nothing in 1,563 records** | *(see §4 — sub-agent verdict)* | regex over complete export + web hardening |
-| 2 | Cerebral palsy | — | **0** (`cerebral palsy`) | *(see §4)* | regex over complete export + web |
-| 3 | Spina bifida / hydrocephalus | — | **0** (`spina bifida`, `hydroceph`) | *(see §4)* | regex over complete export + web |
-| 4 | Muscular dystrophy | — | **0** (`muscular dystroph`) | *(see §4)* | regex over complete export + web |
-| 5 | MS | MS Canada; McMaster PACE | **34531** (MS Canada Support Groups, AREA Hamilton) · **10866** (MacMS-FITT, McMaster PACE, AREA Hamilton) | **MacMS-FITT is HAMILTON-LOCAL** (McMaster PACE, in-person, Hamilton). MS Canada itself: *(see §4)* | target-pop node `Multiple Sclerosis` (2 records) pulled |
-| 6 | ALS | ALS Society of Canada | **17816** (Equipment Program, AREA "Hamilton \| Ontario") | *(see §4)* | target-pop node `Amyotrophic Lateral Sclerosis` |
-| 7 | Parkinson's (<65 onset) | Parkinson Canada | **37826** (Support Groups, AREA "Hamilton \| Ontario") | *(see §4)* | target-pop node `Parkinson's Disease` |
-| 8 | Arthritis / JIA | Arthritis Society Canada | **17911** (programmes for Burlington/Hamilton/Niagara) · **41431** (**AREP** — Arthritis Rehabilitation and Education Program, OT/PT, "**funded by OHIP**") | *(see §4)* | target-pop node `Arthritis` |
+| 1 | **Epilepsy** | Epilepsy South Central Ontario | **0 — `epilep` matches nothing in 1,563 records** | **RESOLVED → §1a** | regex over complete export + web hardening |
+| 2 | Cerebral palsy | — | **0** (`cerebral palsy`) | **RESOLVED → §1a** | regex over complete export + web |
+| 3 | Spina bifida / hydrocephalus | — | **0** (`spina bifida`, `hydroceph`) | **RESOLVED → §1a** | regex over complete export + web |
+| 4 | Muscular dystrophy | — | **0** (`muscular dystroph`) | **RESOLVED → §1a** | regex over complete export + web |
+| 5 | MS | MS Canada; McMaster PACE | **34531** (MS Canada Support Groups, AREA Hamilton) · **10866** (MacMS-FITT, McMaster PACE, AREA Hamilton) | **MacMS-FITT is HAMILTON-LOCAL** (McMaster PACE, in-person, Hamilton). MS Canada itself: **RESOLVED → §1a** | target-pop node `Multiple Sclerosis` (2 records) pulled |
+| 6 | ALS | ALS Society of Canada | **17816** (Equipment Program, AREA "Hamilton \| Ontario") | **RESOLVED → §1a** | target-pop node `Amyotrophic Lateral Sclerosis` |
+| 7 | Parkinson's (<65 onset) | Parkinson Canada | **37826** (Support Groups, AREA "Hamilton \| Ontario") | **RESOLVED → §1a** | target-pop node `Parkinson's Disease` |
+| 8 | Arthritis / JIA | Arthritis Society Canada | **17911** (programmes for Burlington/Hamilton/Niagara) · **41431** (**AREP** — Arthritis Rehabilitation and Education Program, OT/PT, "**funded by OHIP**") | **RESOLVED → §1a** | target-pop node `Arthritis` |
 | 9 | Diabetes (disability hook) | — | 17 records match `diabet`, all either diabetes education/foot care (generic chronic-disease, no disability hook) or a *dietary accommodation* inside a meal programme | **NOT FOUND** as a disability-hooked row | regex over complete export; each of the 17 read |
-| 10 | Tourette's | Tourette Canada | **33076** — title is literally "**Virtual** Support Groups", "Open to all ages **13 and older**" | *(see §4)* | target-pop node `Tourette's Syndrome` |
+| 10 | Tourette's | Tourette Canada | **33076** — title is literally "**Virtual** Support Groups", "Open to all ages **13 and older**" | **RESOLVED → §1a** | target-pop node `Tourette's Syndrome` |
 | 11 | ADHD | Centre for Diverse Learners | **41248** — only record in the export naming ADHD; **already carried** (02 #53) | **already covered** | regex `ADHD\|attention deficit` |
-| 12 | Learning disabilities | Centre for Diverse Learners; LDAO? | **41248** only | *(LDAO Hamilton chapter — see §4; flagged highest-priority)* | target-pop node `Learning Disabilities` (1 record) |
+| 12 | Learning disabilities | Centre for Diverse Learners; LDAO? | **41248** only | **RESOLVED → §1a (VERIFIED ABSENCE: no LDA Hamilton chapter)** | target-pop node `Learning Disabilities` (1 record) |
 | 13 | Deafblindness | CNIB Deafblind Community Services; Mohawk College DEP | **41230** (DEP) · **27596** (Get SET) — **both already carried** (02 #30, #31); CNIB DBCS carried (02 #24) | **already covered** | target-pop node `Deaf-Blindness` (2 records) |
-| 14 | Rare disease | — | **0** (`rare disease`, `rare disorder`) | *(see §4)* | regex over complete export |
-| 15 | Stroke (<65) / aphasia | March of Dimes **After Stroke** | **40641** (After Stroke, AREA Hamilton) · **10861** (MacWheelers — SCI, already carried) | *(see §4 — this is the critic's named unsettled thin spot)* | target-pop node `Stroke` |
-| 16 | Congenital heart | — | **0** (`congenital heart`) | *(see §4)* | regex over complete export |
-| 17 | Sickle cell / thalassemia | — | **0** (`sickle cell`, `thalassem`) | *(see §4)* | regex over complete export |
-| 18 | Crohn's & colitis | — | **0** (`crohn`, `colitis`, `inflammatory bowel`) | *(see §4)* | regex over complete export |
-| 19 | Cystic fibrosis | Cystic Fibrosis Canada | **32651** — website field is `https://linktr.ee/**cfcanada_hamilton**`, a chapter-shaped handle | *(see §4)* | target-pop node `Cystic Fibrosis` |
-| 20 | Hemophilia | Hemophilia Ontario | **32806** — phone **905-522-2545**, a Hamilton-exchange number on a provincial charity | *(see §4)* | target-pop node `Hemophilia` |
-| 21 | Scleroderma | Scleroderma Society of Ontario | **37891** — phone **905-544-0343** (Hamilton exchange), site `hardword.ca` | *(see §4)* | target-pop node `Scleroderma` |
-| 22 | Lupus | Lupus Ontario | **37391** — "**Online** Support Groups", 905-415-1099 | *(see §4)* | target-pop node `Lupus` |
-| 23 | Brain tumours | Brain Tumour Foundation of Canada | **35726** — Support Groups, 1-800 only | *(see §4)* | target-pop node `Brain Tumours` |
-| 24 | Spinal cord injury | Spinal Cord Injury Ontario; McMaster PACE | **38441** (SCIO Programs, AREA Hamilton, "Adults **16 years and older**, who have a physical disability that affects their mobility **and their families**") · **10861** MacWheelers (**already carried**, 02 #49) | *(see §4)* | target-pop node `Spinal Cord Injuries` (2 records) |
+| 14 | Rare disease | — | **0** (`rare disease`, `rare disorder`) | **RESOLVED → §1a** | regex over complete export |
+| 15 | Stroke (<65) / aphasia | March of Dimes **After Stroke** | **40641** (After Stroke, AREA Hamilton) · **10861** (MacWheelers — SCI, already carried) | **RESOLVED → §1a (SETTLED: SAM Aphasia Program)** | target-pop node `Stroke` |
+| 16 | Congenital heart | — | **0** (`congenital heart`) | **RESOLVED → §1a** | regex over complete export |
+| 17 | Sickle cell / thalassemia | — | **0** (`sickle cell`, `thalassem`) | **RESOLVED → §1a** | regex over complete export |
+| 18 | Crohn's & colitis | — | **0** (`crohn`, `colitis`, `inflammatory bowel`) | **RESOLVED → §1a** | regex over complete export |
+| 19 | Cystic fibrosis | Cystic Fibrosis Canada | **32651** — website field is `https://linktr.ee/**cfcanada_hamilton**`, a chapter-shaped handle | **RESOLVED → §1a** | target-pop node `Cystic Fibrosis` |
+| 20 | Hemophilia | Hemophilia Ontario | **32806** — phone **905-522-2545**, a Hamilton-exchange number on a provincial charity | **RESOLVED → §1a** | target-pop node `Hemophilia` |
+| 21 | Scleroderma | Scleroderma Society of Ontario | **37891** — phone **905-544-0343** (Hamilton exchange), site `hardword.ca` | **RESOLVED → §1a** | target-pop node `Scleroderma` |
+| 22 | Lupus | Lupus Ontario | **37391** — "**Online** Support Groups", 905-415-1099 | **RESOLVED → §1a** | target-pop node `Lupus` |
+| 23 | Brain tumours | Brain Tumour Foundation of Canada | **35726** — Support Groups, 1-800 only | **RESOLVED → §1a** | target-pop node `Brain Tumours` |
+| 24 | Spinal cord injury | Spinal Cord Injury Ontario; McMaster PACE | **38441** (SCIO Programs, AREA Hamilton, "Adults **16 years and older**, who have a physical disability that affects their mobility **and their families**") · **10861** MacWheelers (**already carried**, 02 #49) | **RESOLVED → §1a** | target-pop node `Spinal Cord Injuries` (2 records) |
 | — | Down syndrome | DSAH | **32681** — **already carried** (02 #48, 05 #12) | already covered | target-pop node `Down Syndrome` |
 
 ### 1a. THE VERDICT TABLE — resolved (RB + the sub-agent's live-web leg)
