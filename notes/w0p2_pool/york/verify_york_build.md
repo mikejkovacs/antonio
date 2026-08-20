@@ -66,11 +66,44 @@ Lifesaver · **Y423** Vaughan Fire and Rescue VPR · **Y424** VLRC Newmarket · 
 Care Monitoring · **Y426** the Richmond Hill Fire absence · **Y415** the quietly-ended FTEB ·
 **Y395** CTN Family Fund. All are verified in the providers section below.
 
-*(sections filled in per batch below — early-write, commit per batch)*
+## Verdict summary — all four clusters
 
-## Verdict summary
+**~147 items verified live on 2026-08-20** against the six-test bar (some rows carry more than one
+verdict, and three Catulpa rows are counted once).
 
-*(pending — written when the last batch lands)*
+| verdict | n | where |
+|---|---:|---|
+| **BUILD-PROGRAM** | **53** | incl. Y077 counted as **nine** municipal snow rows, not one |
+| **BUILD-PROGRAM (+ provider row)** | 6 | Y134 Housing with Supports (+21 homes) · Y154 · Y186 · Y348 · MoD attendant arm · Participation House Markham |
+| **BUILD-PROVIDER** | 12 | Y001 · Y007 · Y079 · Y189 · Y403 · Y421 · Y422 · Y423 · Y424 and the boards cluster's five |
+| **BUILD (new row, uncarried sibling)** | 2 | East Gwillimbury water/wastewater deferral · YRT Support Person Assistance Card |
+| **BUILD (routing knowledge / must-carry fact)** | 9 | incl. Y411 Personal Medical Information Kit · Y412 the green-bin instruction |
+| **DEPTH-EDIT** | 15 | named carried-row targets throughout |
+| **ABSENCE — confirmed with its method** | 11 | incl. Y415 FTEB · Y416 Hardship Fund · Y417/Y418 *of publication* |
+| **⛔ ABSENCE — REFUTED** | **2** | **Y407** sensory kits (two of the eight have one) · **Y405** narrowed |
+| **REJECT** | 7 | incl. Y164d FTEB (ended) · ABC Ontario (giftedness, no York chapter) · Y322 · Y200 |
+| **PHONE** | **20** | consolidated ledger at the end |
+| **NV-HOLD** | 12 | each says precisely what is missing |
+
+**Movement rate: ~76 of ~147 = 52%** — **double the ~25% expected**, and the per-cluster rates rise
+with how operational the cluster is: regional/CMSM **65% then 82%**, boards/EIS **44% then 50%**,
+providers ~54%, municipal **35% then 45%**. **The second batch moved more than the first in every
+cluster that ran two.** That is not fatigue in the sweep; it is the tail rows being newer and less
+re-read.
+
+**Registry-currency recovery: of the 35 re-marked rows, 25 were worked and 12 returned to SHIP** —
+Y078 · Y082 · Y094 · Y095 · Y100 · Y101 · Y102 · Y104 · Y189 · Y226 · Y302 · Y312. **Y169 was
+worked and became a DEPTH-EDIT instead** (the service is already carried on another row).
+**Ten were never reached** — Y081, Y083–Y088, Y091, Y092, Y093 — because the providers cluster's
+sub-agent spawn was refused; that is a stated coverage gap, not a pass.
+
+**⭐ And one row went the OTHER way: `Y079` (Ontario Health atHome) was not on the re-mark list and
+took the demotion anyway.** Critic #3's C3-7 had named it *"the one missed demotion by the rule's own
+letter"*. Applying the rule to a Crown agency's row — where the substantive risk is low and the
+temptation to make an exception is high — is the whole point: **the rule is stated by evidence
+CLASS, not by how plausible the fact feels.**
+
+---
 
 ---
 
