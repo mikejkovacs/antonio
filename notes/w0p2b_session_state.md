@@ -83,3 +83,11 @@ forcing function (RECOMMENDED, matches the cost-to-serve plan's sequencing) · B
 again (walks into the pre-sharding trap) · C) retrieval first (418 rows wait). Gate estimate:
 narrow $6-9 if core candidates held (recommended; both need more verification anyway) · full
 $12-18 if any core item rides.
+
+## GATE-TIME RIDER DECISION (staged 2026-08-20)
+`int_healthy_smiles_excludes_cdcp_under_18` (CORE) is verified WRONG in the harmful direction
+(our row denies CDCP eligibility during Healthy Smiles; SMDHU's live page says apply for both;
+the Toronto V-pass independently quoted "benefits can be coordinated" for children). Riding it
+converts the tier-1 gate narrow($6-9) → full($12-18). One-line owner choice at gate time.
+The OTHER core candidates (CRA/RBA METC · Epilepsy Ontario provincial · One Stop Talk) stay
+held — unverified this wave.
