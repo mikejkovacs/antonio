@@ -1332,7 +1332,49 @@ finder spawning two sub-agents is splitting one budget three ways.
    not CIOC at all; its cap is 500), and that **OR-matched keyword enumeration under-recalls
    invisibly**.
 
-### What is left in Part 2 — UPDATED 2026-08-19 (the resume session)
+## SESSION W0 PART 2 — ✅ RETROS COMPLETE; TORONTO DEPLOYED + WIRE-VERIFIED (2026-08-20)
+
+**The second deploy is LIVE and proven from the wire.** Gate PASSED (0 sustained regressions,
+7 improvements, ~$14-16 incl. attribution sampling; record `notes/gate_runs/w0p2b_GATE_RECORD.md`).
+Push `be64d20..1f7936c` + CI fix `c18ee94` (a concurrent agent commit had swept gate-control
+artifact bytes into history — regenerated output verified byte-identical to the gated versions;
+runbook item 44). **Post-deploy grounding probe PASSED**: a Kingston family got the full
+federal/provincial layer first, zero local names (not even the school board's), the coverage
+limit stated plainly, 211+DSO handover; **the Neon row shows the new core to the token
+(cw=235,687 cold vs local 235,689)** — deploy verified by observation, not deploy logs.
+Toronto: **37 → 58+26 local rows over two batches** (the V2 providers batch: Direct Funding CORE,
+RMHC provincial, 24 resources incl. the two respite doors, Karis re-scoped across 6 areas).
+
+**ALL FOUR RESEARCH RETROS ARE COMPLETE**, each with an honest convergence label:
+
+| area | label | register | tool calls (vs 2,715) |
+|---|---|---|---:|
+| Hamilton | **CONVERGED at the ≤2 bar** (both named axes swept first) | 284 (141 SHIP) | ~880 = 32%, a genuine efficiency — zero search exhaustion |
+| Peel | **ACCEPTED BY COORDINATOR RULING** (breaker grounds; 3 finds declared residue) | 288 (142 SHIP) + late axis-3 file | ~2,150 = 79% incl. two critic loops |
+| York | **SWEPT, NOT CONVERGED — label honest** (3 critics, misses systematic-but-nameable; axes then swept) | 353+ (96 SHIP + 29 registry-currency NV) | ~1,800+ = ~66%+, three critics + five axis sweeps |
+| Simcoe | **ACCEPTED BY RULING on the trend** (5→3→3 finds; axis checklist at ceiling) | 348 (158 SHIP) | ~1,430 = 53%, concurrency-bounded |
+
+**The retro-cost question is answered with a RANGE, not a number: 29-79% of a full area,
+where the spread is bought coverage, not waste** — the cheap end is bounds (search/concurrency
+ceilings), the expensive end is critic loops the amended bar required. The 40-50% planning
+figure sits inside the range; **the circuit breaker (2,400 calls) never tripped in any area.**
+
+**The wave's structural finding: the critic's category axes behave as a SHARED ACCUMULATING
+CHECKLIST across areas, not a per-area gate.** Toronto's four blind axes → Hamilton's epilepsy
++ meals → York's SEAC/attendant/camps-geography → Simcoe's service-dogs + military-family —
+each area inherited all prior axes and exported new ones. W1/W2 inherit the full standing list
+(runbook v1.14, Phase B2). Second structural finding: **~45 measured method items banked**
+(`notes/w0p2b_runbook_items.md`, consolidated as runbook v1.14), headed by: a correction must
+quote both sides · timestamp the diff (4 same-day instances) · a 200 is verified by its body ·
+registries are never currency evidence · the 37% keyword-blindness measurement.
+
+**In flight (2026-08-20):** the four-area BUILD — verification orchestrators over the four SHIP
+piles (~537 + corrections; expect ~25% movement), then central authoring, then the batch gate
+(ESTIMATE goes to the owner; not run without approval). Owner decisions travelling with the
+estimate: gate composition (core-tier candidates: CRA/RBA METC · Epilepsy Ontario provincial ·
+Barrie/Orillia covered-flags) · Matthews House · emergency_services_registry standing cell.
+
+### superseded: What is left in Part 2 — UPDATED 2026-08-19 (the resume session)
 - ✅ **The Toronto ROW BUILD is COMMITTED (`291dae1`), not yet gated.** 37 → 58 local rows
   (13 slice programs + SMILE core + 7 resources + 9 depth edits), Toronto's grid written
   1/28 → 28/28, scenarios 62–63, dossier §8. Verified to the six-test bar 2026-08-19 by two
