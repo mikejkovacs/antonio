@@ -71,3 +71,56 @@ Care Monitoring · **Y426** the Richmond Hill Fire absence · **Y415** the quiet
 ## Verdict summary
 
 *(pending — written when the last batch lands)*
+
+---
+
+## ⛔ Corrections to the briefs this verification wave was given — including my own
+
+**Three instructions handed to the verifiers were wrong, and each was caught by the "quote both
+sides" discipline rather than by luck. Recorded rather than quietly fixed**, because a brief error
+that survives into a build is more expensive than one that is logged.
+
+### 1. ⭐ THE BY-LAW NUMBER IN MY OWN BRIEF WAS WRONG — and it would have shipped a bad statutory citation
+I instructed V2 to carry the property-tax deferral's legal anchor as **`A-0399-2004-026`**, quoting
+East Gwillimbury's page (via the corrections register, which quoted it correctly *as East
+Gwillimbury writes it*). **V2 loaded all nine towns and found the number is `A-0339`**, published
+that way on **Richmond Hill's form (Rev. 2026-01-07)** and **twice on King's form**, the latter also
+naming amending by-law **2008-17**.
+
+**A statutory citation is exactly the kind of fact a reader cannot check and a caregiver cannot
+recover from.** The error's shape is instructive: I inherited a quotation from a corrections
+register, and the register was faithfully reproducing **one town's typo**. *"Quote both sides"*
+protects against a wrong claim; it does not protect against a **correctly-quoted wrong source**.
+**The defence is what V2 did — read the same fact at several publishers and compare.** For a
+by-law, a statute or a regulation number, one publisher is never enough.
+
+### 2. ⛔ THE `r.jina.ai`-BEATS-VAUGHAN METHOD NOTE IS NOW WRONG AGAIN — the rule has flipped twice in two days
+The standing note said *"vaughan.ca is browser-lane-only"*; finder 12's **C-12-8** overturned it
+(*"the rule is wrong; finder 12 got it another way"* — via `r.jina.ai`); critic #3 reconfirmed the
+jina route on 2026-08-19. **V2 measured today that `r.jina.ai` now returns its own Cloudflare
+challenge on `vaughan.ca`, alongside 403s to curl and WebFetch. Vaughan is browser-lane-only
+again.** I measured the same class independently on `cilt.ca`: **`r.jina.ai` returned a 403 today
+where the sweep recorded a 200 of 482 bytes** — *the same block, a different status code, one day
+apart*.
+
+**The general finding is worth more than the Vaughan fact: a bot-blocking result is not a stable
+property of a host.** It changes with the edge provider's configuration, and it changes what it
+returns — status code included. **Method notes of the form "host X is reachable via lane Y" have a
+short half-life and must carry the date they were measured.** Neither direction of this rule should
+be written into the runbook as settled.
+
+### 3. ⚠ THE 2016 COUNCIL PDF DOES NOT RATIFY WHAT THE REGISTER SAYS IT RATIFIES
+The corrections register says the recovered Home Repair council report *"ratifies two of the row's
+hardest-won notes — York **declined** Ontario Renovates for homeowners, and the $50,000 forgivable
+loan is the housing-**provider** stream."* **V2 fetched the PDF and searched it: it contains neither
+"Renovates" nor "forgivable".** The two notes may well be true — they came from the **2014** report,
+not the 2016 one. **Keep the notes; change their citation.** A correct fact attached to the wrong
+document is a citation that fails silently the first time anyone checks it.
+
+### 4. The Sutton dental instruction — a conflict inside the brief, flagged for resolution on evidence
+My brief stated *"the Sutton dental item is OPEN-PHONE"*, which is **critic #2's C2-1**. **Critic
+#3's C3-1 then broke C2-1** with a first-party Region publication. That supersession is exactly the
+evidence standard this wave enforces everywhere else — **a first-party dated artifact beats an
+argument from silence on two web pages** — so the brief's instruction is the stale half. It is
+resolved on the evidence in the regional cluster below, and the resolution is stated explicitly
+rather than assumed.
