@@ -74,38 +74,33 @@ NEW_PROGRAMS = [
         "name": "Next Step to Active Living (NSTAL) — City of Mississauga",
         "short_name": "NSTAL adult day program (Mississauga)",
         "plain_language_summary": (
-            "An adult day program for people living with an acquired physical disability — "
-            "Parkinson's, MS, stroke and conditions like them — run by the City of Mississauga at "
-            "Huron Park Recreation Centre. It runs all year in four sessions, and you can join "
-            "part-way through a session with the fees prorated, so a diagnosis in March does not "
-            "mean waiting until September. TWO THINGS TO CHECK BEFORE YOU CALL: it is not for "
-            "someone whose primary diagnosis is Alzheimer's or another dementia, and a physician or "
-            "allied health professional has to complete the referral — you cannot self-refer. "
-            "Halton residents are eligible too. Dawn Pech, 905-615-4820 ext. 2294."),
+            "An adult day program for people with an acquired physical disability — Parkinson's, MS, "
+            "stroke — run by the City of Mississauga at Huron Park Recreation Centre. It runs all "
+            "year in four sessions and you can join part-way through with fees prorated, so a "
+            "diagnosis in March does not mean waiting until September. TWO THINGS TO CHECK FIRST: it "
+            "is not for someone whose primary diagnosis is Alzheimer's or another dementia, and a "
+            "physician or allied health professional must complete the referral. Halton residents "
+            "are eligible too. 905-615-4820 ext. 2294."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga",
         "administering_tier": "city",
-        "administering_body": "City of Mississauga — Recreation and Culture (Therapeutic Recreation)",
+        "administering_body": "City of Mississauga — Recreation and Culture",
         "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
         "age_min": "21", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "physical_disability",
         "diagnosis_gate_notes": (
-            "Verbatim: 'Next Step to Active Living (NSTAL) is an adult day program for persons with "
-            "an acquired physical disability.' Criteria, verbatim: 'Age 21 or older with a primary "
-            "diagnosis of an acquired physical disability including but not limited to Parkinson's "
-            "Disease, Multiple Sclerosis, and stroke.' ⚠ EXCLUSION, verbatim: 'This program is not "
-            "suitable for individuals with a diagnosis of Alzheimer's Disease or other dementias.' "
-            "⚠ CATCHMENT IS CROSS-BOUNDARY, verbatim: 'A resident of Mississauga or Halton region' — "
-            "a Halton family can attend a City of Mississauga programme here, which is unusual and "
-            "which nothing else in Layer 1 would tell them."),
+            "Criteria, verbatim: 'Age 21 or older with a primary diagnosis of an acquired physical "
+            "disability including but not limited to Parkinson's Disease, Multiple Sclerosis, and "
+            "stroke.' ⚠ EXCLUSION, verbatim: 'This program is not suitable for individuals with a "
+            "diagnosis of Alzheimer's Disease or other dementias.' ⚠ CATCHMENT IS CROSS-BOUNDARY, "
+            "verbatim: 'A resident of Mississauga or Halton region' — a Halton family can attend "
+            "this City of Mississauga programme, and nothing else in Layer 1 says so."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "PHONE for the rate. Verbatim: 'Registration is required with fees calculated on a per "
-            "activity basis. Activity fees are calculated each session, which varies in length. "
-            "Scheduled payments are available and there is no drop-in.' No dollar figure is "
-            "published anywhere on the page. Ask Dawn Pech, 905-615-4820 ext. 2294: what does a "
-            "typical session cost, what is the per-activity rate, and does ActiveAssist "
-            "(prog_mississauga_activeassist) reduce it."),
+            "PHONE for the rate. Verbatim: 'fees calculated on a per activity basis. Activity fees "
+            "are calculated each session, which varies in length.' No dollar figure is published "
+            "anywhere. Ask Dawn Pech, 905-615-4820 ext. 2294 what a typical session costs and "
+            "whether ActiveAssist (prog_mississauga_activeassist) reduces it."),
         "application_lifecycle": "periodic", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/",
@@ -133,10 +128,10 @@ NEW_PROGRAMS = [
         "action_url": "https://www.centralregistry.ca/", "appeal_window": "", "retroactive_window": "",
         "alt_action_urls": "",
         "funding_period_rules": (
-            "Verbatim: 'The program runs year-round organized into four annual sessions: winter, "
-            "spring, summer, and fall' and 'Sessions vary in length from 8 to 12 weeks.' Mid-session "
-            "entry is allowed, verbatim: 'Admission to the program can occur at any time throughout "
-            "a session with fees prorated based on the number of days remaining in the session.'"),
+            "Verbatim: 'The program runs year-round organized into four annual sessions… Sessions "
+            "vary in length from 8 to 12 weeks.' Mid-session entry is allowed, verbatim: 'Admission "
+            "to the program can occur at any time throughout a session with fees prorated based on "
+            "the number of days remaining in the session.'"),
         "program_mechanics": (
             "Referral is the gate, verbatim: 'Completion of the Referral for participation which can "
             "be completed by a physician or allied health professional.' Then registration with "
@@ -149,30 +144,28 @@ NEW_PROGRAMS = [
         "short_name": "Sauga Stroke Breakers",
         "plain_language_summary": (
             "A City of Mississauga programme for stroke survivors working on mobility and "
-            "independence, at Mississauga Valley Community Centre. It is for adults who are "
-            "medically stable and who manage personal care and decisions independently or with "
-            "minimal help — so it sits after rehab, not instead of it. You start with a meet-and-"
-            "greet, an intake interview and a tour, and you will need a physician or medical "
-            "professional to sign a referral form. Participants bring their own lunch and arrange "
-            "their own transport. terri.dale@mississauga.ca, 905-615-4670 ext. 8282."),
+            "independence, at Mississauga Valley Community Centre. For adults who are medically "
+            "stable and manage personal care and decisions independently or with minimal help — it "
+            "sits after rehab, not instead of it. You start with a meet-and-greet, interview and "
+            "tour, and need a physician or medical professional to sign a referral. Bring your own "
+            "lunch and arrange your own transport. 905-615-4670 ext. 8282."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga",
         "administering_tier": "city",
-        "administering_body": "City of Mississauga — Recreation and Culture (Therapeutic Recreation)",
+        "administering_body": "City of Mississauga — Recreation and Culture",
         "program_type": "direct_service", "acquisition_model": "discretionary_allocation",
         "age_min": "18", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "physical_disability",
         "diagnosis_gate_notes": (
-            "Verbatim: 'Sauga Stroke Breakers (SSB) is a program that gives stroke survivors the "
-            "chance to work on improving their mobility and independence.' The four criteria, "
-            "verbatim: '18 years of age or older · Medically stable · Stroke survivor · Independent "
-            "or requires minimal assistance in personal care and decision-making.' Diagnosis-gated "
-            "on stroke specifically — not a general physical-disability programme."),
+            "Verbatim: 'a program that gives stroke survivors the chance to work on improving their "
+            "mobility and independence.' The four criteria, verbatim: '18 years of age or older · "
+            "Medically stable · Stroke survivor · Independent or requires minimal assistance in "
+            "personal care and decision-making.' Gated on stroke specifically — not a general "
+            "physical-disability programme."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "PHONE — no cost is published on the page. Ask on the intake call (905-615-4670 ext. "
-            "8282), and ask at the same time whether ActiveAssist "
-            "(prog_mississauga_activeassist) applies."),
+            "PHONE — no cost is published. Ask on the intake call (905-615-4670 ext. 8282), and ask "
+            "whether ActiveAssist (prog_mississauga_activeassist) applies."),
         "application_lifecycle": "periodic", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/",
@@ -193,8 +186,7 @@ NEW_PROGRAMS = [
             "Live intake, verbatim: 'A meet and greet with an intake interview, facility tour, and "
             "opportunity to ask questions will be scheduled with program staff.' Consent and a "
             "physician / medical-professional referral form are required. Participants bring their "
-            "own lunch and arrange their own transport — plan TransHelp (prog_peel_transhelp) or "
-            "MiWay around it."),
+            "own lunch and arrange their own transport."),
     },
     {
         "program_id": "prog_mississauga_therapeutic_recreation",
@@ -202,16 +194,15 @@ NEW_PROGRAMS = [
         "short_name": "Mississauga Therapeutic Recreation",
         "plain_language_summary": (
             "Mississauga's land and water therapeutic programs are the middle rung nobody tells you "
-            "about: gentler than a regular fitness class, and open without a disability label. The "
-            "City's own wording is 'anyone who requires gentle fitness, is living with chronic "
-            "disease, or recovering from an injury or surgery' — arthritis, diabetes, heart "
-            "conditions, and a Warm Water Fibromyalgia stream by name. It is the parent of two "
-            "programmes that ARE diagnosis-gated: Next Step to Active Living and Sauga Stroke "
-            "Breakers. If you have extended health coverage, ask your insurer first — some plans "
-            "reimburse these."),
+            "about: gentler than a regular fitness class, open without a disability label. The "
+            "City's wording is 'anyone who requires gentle fitness, is living with chronic disease, "
+            "or recovering from an injury or surgery' — arthritis, diabetes, heart conditions, and a "
+            "Warm Water Fibromyalgia stream by name. It is the parent of two diagnosis-gated "
+            "programmes: Next Step to Active Living and Sauga Stroke Breakers. If you have extended "
+            "health coverage, ask your insurer — some plans reimburse these."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga",
         "administering_tier": "city",
-        "administering_body": "City of Mississauga — Recreation and Culture (Therapeutic Recreation)",
+        "administering_body": "City of Mississauga — Recreation and Culture",
         "program_type": "direct_service", "acquisition_model": "entitlement",
         "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
         "is_means_tested": "false", "means_tested_on": "",
@@ -220,17 +211,15 @@ NEW_PROGRAMS = [
             "Verbatim: 'Our land and water therapeutic programs are designed for anyone who requires "
             "gentle fitness, is living with chronic disease, or recovering from an injury or "
             "surgery. They are helpful after completing required rehabilitation or after being "
-            "advised to be physically active by a doctor.' And: 'Safe and gentle classes help manage "
-            "chronic pain and conditions. Programs build strength, stamina, and stability for those "
-            "living with arthritis, diabetes, heart conditions, and more.' THE HOOK IS A CHRONIC "
-            "CONDITION, NOT A DISABILITY LABEL — this reaches the person who falls between ODSP "
-            "framing and a generic gym, and no referral or assessment is published."),
+            "advised to be physically active by a doctor.' Named conditions, verbatim: 'arthritis, "
+            "diabetes, heart conditions, and more', plus a Warm Water Fibromyalgia stream. THE HOOK "
+            "IS A CHRONIC CONDITION, NOT A DISABILITY LABEL — and no referral or assessment is "
+            "published."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "Registered and drop-in fees are in the City's recreation catalogue. Worth knowing "
-            "before you pay, verbatim from the City: 'Coverage varies depending on your insurance, "
-            "you should check with your provider.' ActiveAssist "
-            "(prog_mississauga_activeassist) reduces City recreation fees for low-income residents."),
+            "Registered and drop-in fees are in the City's recreation catalogue. Before you pay, "
+            "verbatim: 'Coverage varies depending on your insurance, you should check with your "
+            "provider.' ActiveAssist (prog_mississauga_activeassist) reduces City recreation fees."),
         "application_lifecycle": "periodic", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/",
@@ -273,19 +262,17 @@ NEW_PROGRAMS = [
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "any",
         "diagnosis_gate_notes": (
-            "Verbatim: 'Sensory needs are met with calming light features, sounds, and objects in "
-            "our new, comfortable, and relaxing sensory space.' Programmed use, verbatim: "
-            "'Multi-Sensory Drop-In (6 months to 4 years, age 14+) — This therapeutic space will "
-            "provide individuals living with a disability a personalized sensory input experience.' "
-            "No diagnosis test and no assessment is published. ⚠ THE AGE STRING IS TWO BANDS, NOT A "
-            "RANGE — a tots band of 6 months to 4 years and a separate 14-and-over band. There is "
-            "no published drop-in for a child between 5 and 13."),
+            "Verbatim: 'Sensory needs are met with calming light features, sounds, and objects.' "
+            "Programmed use, verbatim: 'Multi-Sensory Drop-In (6 months to 4 years, age 14+) — This "
+            "therapeutic space will provide individuals living with a disability a personalized "
+            "sensory input experience.' No diagnosis test and no assessment is published. ⚠ THE AGE "
+            "STRING IS TWO BANDS, NOT A RANGE — 6 months to 4 years, and 14 and over. No drop-in is "
+            "published for a child between 5 and 13."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "PHONE / EMAIL — neither the drop-in fee nor the rental rate is published anywhere on "
-            "the City's pages. Ask inclusionprograms@brampton.ca, and ask whether the Accessibility "
-            "Support Discount (prog_brampton_accessibility_support_discount) or ActiveAssist "
-            "(prog_brampton_activeassist) applies."),
+            "PHONE / EMAIL — neither the drop-in fee nor the rental rate is published anywhere. Ask "
+            "inclusionprograms@brampton.ca, and ask whether the Accessibility Support Discount "
+            "(prog_brampton_accessibility_support_discount) applies."),
         "application_lifecycle": "periodic", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx",
@@ -315,14 +302,13 @@ NEW_PROGRAMS = [
         "name": "Snoezelen Room at the Caledon Centre for Recreation and Wellness",
         "short_name": "Caledon Snoezelen Room (CCRW)",
         "plain_language_summary": (
-            "A bookable low-stimulus sensory room in Bolton, $5.75 including HST for a 30-minute "
+            "A bookable low-stimulus sensory room in Bolton, $5.75 including HST per 30-minute "
             "block — the only one of Peel's three municipal sensory spaces with a published price, "
-            "and no residency restriction is published, so a Brampton or Mississauga family can "
-            "book it too. READ THIS BEFORE YOU GO: the room is NOT staffed while you use it. The "
-            "person using it must be accompanied the whole time by a parent, guardian or support "
-            "person and may never be left alone, and the support person has to complete a short "
-            "orientation before the first visit. Book in person or by phone through Recreation "
-            "Customer Service, 905-584-2272 ext. 7327."),
+            "and no residency restriction is published, so a Brampton or Mississauga family can book "
+            "it too. READ THIS BEFORE YOU GO: the room is NOT staffed while you use it, the person "
+            "using it must be accompanied throughout and may never be left alone, and the support "
+            "person must complete a short orientation before the first visit. Book in person or by "
+            "phone, 905-584-2272 ext. 7327."),
         "jurisdiction": "local_on", "serves_municipalities": "Caledon",
         "administering_tier": "city",
         "administering_body": "Town of Caledon — Recreation (Support and Inclusion)",
@@ -336,9 +322,8 @@ NEW_PROGRAMS = [
             "test, no age gate, and NO RESIDENCY RESTRICTION IS PUBLISHED. "
             "⚠ THE ACCESS CONDITION IS A HARD ONE, verbatim: 'The room is not supervised by staff "
             "during use. Participants must always be accompanied by a parent, guardian, or support "
-            "person and may not be left alone in the space. For the best experience, a one-to-one "
-            "support ratio is recommended, although groups up to a maximum of four individuals may "
-            "attend, if appropriate.' And: 'Before the first visit, support persons are required to "
+            "person and may not be left alone in the space.' A one-to-one ratio is recommended, up "
+            "to four people may attend, and 'Before the first visit, support persons are required to "
             "complete a short orientation.' This is not respite — the caregiver stays."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
@@ -380,12 +365,11 @@ NEW_PROGRAMS = [
         "short_name": "MiWay Sunflower lanyard",
         "plain_language_summary": (
             "A free lanyard you wear on MiWay to signal, without explaining yourself, that you may "
-            "need a bit more help or a bit more time. There is no application, no diagnosis and no "
-            "assessment — you collect one. MiWay's own wording names the carer explicitly: 'You or "
-            "your carer can use your Sunflower to tell us about the additional help you may need.' "
-            "Lanyards are at the Information Booth inside the City Centre Transit Terminal, or ask "
-            "at miwayhelps@mississauga.ca. Brampton Transit and TransHelp are not participants — "
-            "their equivalent is MagnusCards (prog_magnuscards_peel)."),
+            "need a bit more help or a bit more time. No application, no diagnosis, no assessment — "
+            "you collect one from the Information Booth inside the City Centre Transit Terminal, or "
+            "ask at miwayhelps@mississauga.ca. MiWay's wording names the carer: 'You or your carer "
+            "can use your Sunflower to tell us about the additional help you may need.' Brampton "
+            "Transit and TransHelp are not participants — theirs is MagnusCards."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga",
         "administering_tier": "city",
         "administering_body": "City of Mississauga — MiWay",
@@ -394,14 +378,12 @@ NEW_PROGRAMS = [
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "any",
         "diagnosis_gate_notes": (
-            "No gate at all. Verbatim: 'The Hidden Disabilities Sunflower lets us know that you may "
-            "need some additional support. It is a discreet sign to indicate to people around you "
-            "that you may need additional support, help or a little more time.' MiWay's own framing, "
-            "verbatim: 'MiWay is joining the Sunflower Program to improve the customer experience "
-            "for individuals with hidden disabilities through the creation of an inclusive "
-            "environment that destigmatizes disabilities and ensures no individual feels "
-            "overlooked.' ⚠ THE CARER IS NAMED IN THE PROGRAMME'S OWN WORDING, which is rare: 'You "
-            "or your carer can use your Sunflower to tell us about the additional help you may need.'"),
+            "No gate at all — no diagnosis, no application, no assessment. Verbatim: 'The Hidden "
+            "Disabilities Sunflower lets us know that you may need some additional support. It is a "
+            "discreet sign to indicate to people around you that you may need additional support, "
+            "help or a little more time.' ⚠ THE CARER IS NAMED IN THE PROGRAMME'S OWN WORDING, "
+            "which is rare: 'You or your carer can use your Sunflower to tell us about the "
+            "additional help you may need.'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": "Free. No fee, no application, no proof of diagnosis.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
@@ -433,14 +415,13 @@ NEW_PROGRAMS = [
         "plain_language_summary": (
             "A free app that turns riding the bus into step-by-step picture cards, built for people "
             "with autism or other cognitive differences. Two Peel transit bodies publish their own "
-            "decks: Brampton Transit has seven (fares and PRESTO, planning a trip, riding, "
-            "transferring, riding with an accessibility device, riding safely, staying up to date) "
-            "and TransHelp has six, including one on buying and using taxi vouchers and one on "
-            "travelling beyond Peel's borders. Nothing to apply for and no cost. ⚠ MiWay does NOT "
-            "publish MagnusCards decks — Mississauga's equivalent is the Sunflower lanyard."),
+            "decks: Brampton Transit has seven, covering fares and PRESTO through to riding with an "
+            "accessibility device, and TransHelp has six, including buying and using taxi vouchers "
+            "and travelling beyond Peel's borders. Nothing to apply for and no cost. ⚠ MiWay does "
+            "NOT publish MagnusCards decks — Mississauga's equivalent is the Sunflower lanyard."),
         "jurisdiction": "local_on", "serves_municipalities": "Brampton|Mississauga|Caledon",
         "administering_tier": "region",
-        "administering_body": "City of Brampton (Brampton Transit) and Region of Peel (TransHelp), with Magnusmode",
+        "administering_body": "City of Brampton (Brampton Transit) and Region of Peel (TransHelp)",
         "program_type": "education", "acquisition_model": "entitlement",
         "age_min": "", "age_max": "", "gateway_program_id": "", "is_gateway": "false",
         "is_means_tested": "false", "means_tested_on": "",
@@ -452,7 +433,7 @@ NEW_PROGRAMS = [
             "card decks.' The Region's own page, verbatim: 'supports new transit riders and "
             "passengers with autism and other cognitive special needs.'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
-        "typical_annual_value_notes": "Free app, free decks. No registration and no proof of diagnosis.",
+        "typical_annual_value_notes": "Free app, free decks. No registration, no proof of diagnosis.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx",
@@ -486,13 +467,11 @@ NEW_PROGRAMS = [
         "short_name": "ErinoakKids ADRS",
         "plain_language_summary": (
             "ErinoakKids assesses children for communication devices, writing aids and adapted "
-            "switch access, and is an Assistive Devices Program authorizer for those device classes "
-            "— which matters, because Ontario publishes no list of who can authorise ADP funding. "
-            "Three streams, each with its own gate, and the gates are specific enough to check "
-            "before you refer: a full communication assessment expects a child already using at "
-            "least 20 different symbols to communicate on purpose in more than one setting; if your "
-            "child uses 2 to 19 symbols there is a workshop instead; writing aids run 7 to 18 for "
-            "ADP funding and need a long-term PHYSICAL disability, not a primary learning "
+            "switch access, and authorises Assistive Devices Program funding for them — which "
+            "matters, because Ontario publishes no list of who can. The gates are specific: a full "
+            "communication assessment expects a child already using at least 20 different symbols "
+            "in more than one setting, and a child using 2 to 19 gets a workshop instead; writing "
+            "aids run 7 to 18 and need a long-term PHYSICAL disability, not a primary learning "
             "disability. 905-855-2690."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
@@ -505,12 +484,11 @@ NEW_PROGRAMS = [
             "THREE STREAMS, THREE GATES, all verbatim. Face-to-Face Communication, full assessment: "
             "'Client currently uses a minimum of 20 different symbols…to communicate intentionally "
             "in more than one environment'; adapted access: 'at least 2 different symbols… and has "
-            "difficulty pushing buttons'; and the Communicating with Pictures workshop covers "
-            "'2-19 different symbols'. Writing Aids: 'Client is unable to use a pen/pencil and paper "
-            "to write due to a long-term physical disability' — ages 7-18 for ADP funding, a "
-            "PHYSICAL rather than a primary learning disability, and home-based writing needs beyond "
-            "homework; there is a separate pathway for under-6s on adjusted criteria. Adapted "
-            "Access: a documented physical disability with complex switch needs at home."),
+            "difficulty pushing buttons'; the Communicating with Pictures workshop covers '2-19 "
+            "different symbols'. Writing Aids: 'Client is unable to use a pen/pencil and paper to "
+            "write due to a long-term physical disability' — 7-18 for ADP funding, PHYSICAL rather "
+            "than primary learning disability, with a separate under-6 pathway. Adapted Access: "
+            "documented physical disability, complex switch needs at home."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
             "The service itself is part of ErinoakKids' funded programme. The DEVICE is funded "
@@ -537,10 +515,9 @@ NEW_PROGRAMS = [
         "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
         "funding_period_rules": "",
         "program_mechanics": (
-            "Referral into ErinoakKids, then a stream-specific assessment against the criteria "
-            "above, then ADP authorization for the device where the child qualifies. The workshop "
-            "route (Communicating with Pictures) exists precisely for the child who does not yet "
-            "meet the 20-symbol threshold — a 'no' on the full assessment is not the end of it."),
+            "Referral into ErinoakKids, then a stream-specific assessment, then ADP authorization "
+            "for the device. The Communicating with Pictures workshop exists for the child who does "
+            "not yet meet the 20-symbol threshold — a 'no' on the full assessment is not the end."),
     },
     {
         "program_id": "prog_erinoak_transitions",
@@ -548,12 +525,11 @@ NEW_PROGRAMS = [
         "short_name": "ErinoakKids Transitions",
         "plain_language_summary": (
             "Help planning the two hard handovers: into high school, and out of children's services "
-            "into the adult system at 19. ⚠ YOU CANNOT REFER YOURSELF AND YOU CANNOT PHONE YOUR WAY "
-            "IN. Your child must already be receiving at least one other ErinoakKids service, and an "
-            "ErinoakKids clinician makes the referral. So the thing to do is ask the clinician you "
-            "already see — the OT, the physio, the speech-language pathologist — to refer your child "
-            "to Transitions. If nobody at ErinoakKids sees your child, this door is closed and the "
-            "adult-side route is Developmental Services Ontario Central West instead."),
+            "into the adult system at 19. ⚠ YOU CANNOT REFER YOURSELF. Your child must already be "
+            "receiving at least one other ErinoakKids service and an ErinoakKids clinician makes the "
+            "referral — so ask the clinician you already see, the OT, the physio or the "
+            "speech-language pathologist. If nobody at ErinoakKids sees your child, this door is "
+            "closed and the adult-side route is Developmental Services Ontario Central West."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
         "administering_body": "ErinoakKids Centre for Treatment and Development",
@@ -566,13 +542,13 @@ NEW_PROGRAMS = [
             "the adult service sector or post-secondary education' · 'Clients transitioning to high "
             "school with concerns regarding the appropriate setting and program' · 'Clients with "
             "complex medical needs, to ensure those needs will be met within the adult service "
-            "system.' ⚠ THE REAL GATE IS NOT A DIAGNOSIS, IT IS EXISTING ATTACHMENT: the youth must "
-            "already be receiving at least one other ErinoakKids service, and the referral comes "
-            "from an ErinoakKids clinician. A family cannot self-refer."),
+            "system.' ⚠ THE REAL GATE IS EXISTING ATTACHMENT, NOT A DIAGNOSIS: the youth must "
+            "already receive at least one other ErinoakKids service and the referral comes from an "
+            "ErinoakKids clinician."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "Not published. Not decision-blocking — this is a clinician-referred service inside an "
-            "existing ErinoakKids relationship, so cost comes up in that conversation."),
+            "Not published, and not decision-blocking — it is a clinician-referred service inside an "
+            "existing ErinoakKids relationship."),
         "application_lifecycle": "one_time", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.erinoakkids.ca/all-services/family-supports/transitions-services",
@@ -605,12 +581,12 @@ NEW_PROGRAMS = [
         "short_name": "ErinoakKids Preschool Speech and Language",
         "plain_language_summary": (
             "Speech and language help for children from six months old until the June 30 of the "
-            "year they are eligible to start junior kindergarten — and if a child was seen and "
-            "discharged, they can be referred back up until April 1 of the JK year. Free, no "
-            "diagnosis needed, for families living in Peel, Halton or Dufferin. ⚠ ONE PRACTICAL "
-            "TRAP THAT STOPS FAMILIES COLD: the referral form is a password-protected PDF, and the "
-            "password is shown on the thank-you page after you submit the request. If you close "
-            "that page you cannot open your own form — screenshot it, or call 905-855-2690."),
+            "year they are eligible to start junior kindergarten, and a child seen and discharged "
+            "can be referred back up until April 1 of that year. Free, no diagnosis needed, for "
+            "families in Peel, Halton or Dufferin. ⚠ ONE PRACTICAL TRAP: the referral form is a "
+            "password-protected PDF and the password is shown on the thank-you page after you submit "
+            "the request. Close that page and you cannot open your own form — screenshot it, or call "
+            "905-855-2690."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
         "administering_body": "ErinoakKids Centre for Treatment and Development",
@@ -650,9 +626,8 @@ NEW_PROGRAMS = [
         "action_url": "", "appeal_window": "", "retroactive_window": "", "alt_action_urls": "",
         "funding_period_rules": "",
         "program_mechanics": (
-            "Request a referral form on the page; the form is a password-protected PDF and the "
-            "password appears on the Thank You page after the request — capture it before you "
-            "navigate away. Then submit the completed form to ErinoakKids."),
+            "Request a referral form on the page; it is a password-protected PDF and the password "
+            "appears on the Thank You page after the request — capture it before you navigate away."),
     },
     {
         "program_id": "prog_erinoak_oap_delivery",
@@ -660,13 +635,11 @@ NEW_PROGRAMS = [
         "short_name": "OAP delivery — ErinoakKids",
         "plain_language_summary": (
             "ErinoakKids is one of the agencies that actually delivers Ontario Autism Program "
-            "services in Peel, so this is where a registered family goes to receive them rather "
-            "than to apply for them. What it publishes today: Caregiver-Mediated Early Years "
-            "(12 months to four years), Entry to School (three to six, for children entering school "
-            "for the first time), Urgent Response Services (to 18), Autism/ABA services and free "
-            "Foundational Family Services. The gate for the funded streams is the same one the "
-            "province sets: 'your child must be registered with the OAP to access these services.' "
-            "905-855-2690."),
+            "services in Peel — where a registered family goes to RECEIVE them, not to apply. It "
+            "publishes Caregiver-Mediated Early Years (12 months to four years), Entry to School "
+            "(three to six, entering school for the first time), Urgent Response Services (to 18), "
+            "Autism/ABA services and free Foundational Family Services. The gate is the province's: "
+            "'your child must be registered with the OAP to access these services.' 905-855-2690."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
         "administering_body": "ErinoakKids Centre for Treatment and Development (an OAP delivery agency)",
@@ -677,15 +650,14 @@ NEW_PROGRAMS = [
         "diagnosis_gate_notes": (
             "Gate, verbatim: 'your child must be registered with the OAP to access these services.' "
             "Stream bands, verbatim: Caregiver-Mediated Early Years '12 months to four years'; Entry "
-            "to School 'three to six years of age', registered with the OAP and entering school for "
-            "the first time; Urgent Response Services to 18, 'Provides time-limited services and "
-            "supports intended to respond rapidly to a specific need'. ⚠ THREE OAP STREAMS, NOT "
-            "FOUR — 'Core Clinical' returns zero hits on this page and must not be asserted from it."),
+            "to School 'three to six years of age', registered and entering school for the first "
+            "time; Urgent Response Services to 18, 'time-limited services and supports intended to "
+            "respond rapidly to a specific need'. ⚠ THREE OAP STREAMS, NOT FOUR — 'Core Clinical' "
+            "returns zero hits on this page."),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": (
-            "The money is the province's, not ErinoakKids' — see prog_oap_core in core for childhood "
-            "budgets and the funding rules. Foundational Family Services are free and carry no "
-            "limit on how many times a family can register."),
+            "The money is the province's — see prog_oap_core for budgets and funding rules. "
+            "Foundational Family Services are free with no limit on how often a family registers."),
         "application_lifecycle": "periodic", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings",
@@ -727,11 +699,10 @@ NEW_PROGRAMS = [
         "short_name": "Kerry's Place Online Safety and Video Gaming",
         "plain_language_summary": (
             "A ten-week in-person group for autistic young people aged 10 to 17 who want to stay "
-            "safe on social media, apps and video games — two hours a week, $220 for the ten weeks. "
-            "An autism diagnosis is required. It is the online-world rung of the same safety ladder "
-            "as My Safe Life and Home Safety, and it is the one that covers the risk most families "
-            "worry about and least often find a programme for. Book through the Kerry's Place intake "
-            "team, 1-833-775-3779."),
+            "safe on social media, apps and video games — two hours a week, $220 for the ten weeks, "
+            "autism diagnosis required. It is the online-world rung of the same safety ladder as My "
+            "Safe Life and Home Safety, and the one covering the risk most families worry about and "
+            "least often find a programme for. Book through Kerry's Place intake, 1-833-775-3779."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
         "administering_body": "Kerry's Place Autism Services",
@@ -740,19 +711,17 @@ NEW_PROGRAMS = [
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "autism",
         "diagnosis_gate_notes": (
-            "Verbatim from the programme page: 'This group session is for Autistic youth and teens "
-            "ages 10-17 who want to stay safe while using social media, apps and video games.' Who "
-            "is this for: 'Autistic Children/Youth 10-17'. Additional information: 'ASD diagnosis'. "
-            "⚠ DO NOT WIDEN THE AGE BAND ON A DATA REFRESH. This one product's structured metadata "
-            "has degraded — its wp-json record carries an EMPTY audience array and an age term of "
-            "'Any Age', where every sibling product carries a proper band. The rendered page and the "
-            "body text both say 10-17, and that is what is true."),
+            "Verbatim: 'This group session is for Autistic youth and teens ages 10-17 who want to "
+            "stay safe while using social media, apps and video games.' Who is this for: 'Autistic "
+            "Children/Youth 10-17'. Additional information: 'ASD diagnosis'. ⚠ DO NOT WIDEN THE AGE "
+            "BAND ON A DATA REFRESH — this product's wp-json record has degraded to an EMPTY "
+            "audience array and an age term of 'Any Age' where siblings carry proper bands. The "
+            "rendered page says 10-17 and that is what is true."),
         "typical_annual_value_low": "220", "typical_annual_value_high": "220",
         "typical_annual_value_notes": (
-            "Cost $220 for the full programme — 2 hours a week for 10 weeks, in person. Published on "
-            "the programme's own page and re-checked 2026-08-20 for this build. Passport "
-            "(prog_passport_baseline) and SSAH (prog_ssah) can both be spent on programmes of this "
-            "kind for an eligible participant; ask the intake team what receipt they issue."),
+            "Cost $220 for the full programme — 2 hours a week for 10 weeks, in person; published on "
+            "the programme's own page. Passport (prog_passport_baseline) and SSAH (prog_ssah) can "
+            "both be spent on programmes of this kind; ask the intake team what receipt they issue."),
         "application_lifecycle": "one_time", "renewal_interval_years": "",
         "legislation_reference": "",
         "overview_url": "https://www.kerrysplace.org/product/online-safety-and-video-gaming/",
@@ -785,12 +754,11 @@ NEW_PROGRAMS = [
         "plain_language_summary": (
             "A free Region of Peel service that puts a resource consultant alongside your child's "
             "child-care staff to build a plan so your child can take part fully. No diagnosis is "
-            "needed — the Region says so in as many words. ⚠ BUT THERE IS A SECOND GATE AND IT IS "
-            "THE ONE THAT DECIDES: your child has to be 12 or younger AND already attending licensed "
-            "child care in Peel (or have a confirmed start date within two weeks). If your child is "
-            "at home, or waiting for a child-care space, PIRS is not open to you — the Region's own "
-            "page routes those families to Infant and Child Development Services Peel instead. "
-            "Referral online; a consultant contacts you within 20 days."),
+            "needed — the Region says so in as many words. ⚠ BUT A SECOND GATE DECIDES IT: your "
+            "child must be 12 or younger AND already attending licensed child care in Peel (or have "
+            "a confirmed start date within two weeks). If your child is at home or waiting for a "
+            "space, PIRS is closed to you — the Region routes those families to Infant and Child "
+            "Development Services Peel instead. Referral online; a consultant calls within 20 days."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga|Brampton|Caledon",
         "administering_tier": "region",
         "administering_body": "Region of Peel — Early Years and Child Care Services",
@@ -799,16 +767,14 @@ NEW_PROGRAMS = [
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "any",
         "diagnosis_gate_notes": (
-            "Verbatim: 'Peel Inclusion Resource Services (PIRS) is a free service that helps children "
-            "who need extra support to participate fully in licensed child care. Some children with "
-            "cognitive, physical, social, emotional, communication, or behavioural needs may need "
-            "extra support in child care to assist in their overall development.' And: 'A diagnosis "
-            "is not needed.' ⚠ THE SECOND GATE, verbatim and hard: 'PIRS is available to children 12 "
-            "years and younger who attend licensed child care in Peel.' NOT ENROLLED MEANS NOT "
-            "ELIGIBLE, diagnosis or no diagnosis. The Region itself redirects those families, "
-            "verbatim: 'If you're not planning to enroll your child in licensed child care and have "
-            "concerns about your child's development — Contact Infant and Child Development Services "
-            "Peel.'"),
+            "Verbatim: 'a free service that helps children who need extra support to participate "
+            "fully in licensed child care. Some children with cognitive, physical, social, "
+            "emotional, communication, or behavioural needs may need extra support…' And: 'A "
+            "diagnosis is not needed.' ⚠ THE SECOND GATE, verbatim and hard: 'PIRS is available to "
+            "children 12 years and younger who attend licensed child care in Peel.' NOT ENROLLED "
+            "MEANS NOT ELIGIBLE. The Region redirects those families itself, verbatim: 'If you're "
+            "not planning to enroll your child in licensed child care and have concerns about your "
+            "child's development — Contact Infant and Child Development Services Peel.'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": "Free. The Region's own first word for it is 'a free service'.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
@@ -842,12 +808,11 @@ NEW_PROGRAMS = [
         "funding_period_rules": "",
         "program_mechanics": (
             "Two doors. If your child attends a licensed infant, toddler or preschool programme — or "
-            "has a confirmed start date within the next 2 weeks — you submit the PIRS referral "
-            "yourself at regionofpeel.my.site.com/pirsconsent, and, verbatim, 'A resource consultant "
-            "will contact you within 20 days of your referral submission.' If your child is in a "
-            "before- or after-school programme, the route is through the programme supervisor and "
-            "the support is short-term. The consultant then builds a plan with you and the child-care "
-            "provider, shares strategies with the educators and supports the transition into school."),
+            "has a confirmed start date within the next 2 weeks — you submit the referral yourself "
+            "at regionofpeel.my.site.com/pirsconsent, and, verbatim, 'A resource consultant will "
+            "contact you within 20 days of your referral submission.' If your child is in a before- "
+            "or after-school programme the route is the programme supervisor instead, and the "
+            "support is short-term."),
     },
 
     # ───────── THE THREE LIBRARY HOME-DELIVERY SERVICES. All three Peel systems run one and
@@ -859,13 +824,12 @@ NEW_PROGRAMS = [
         "short_name": "Mississauga Library Homebound",
         "plain_language_summary": (
             "Free library delivery to your home or care facility every four weeks if you cannot get "
-            "to a branch. Mississauga writes the widest health-and-access wording of Peel's three "
-            "systems: 'unable to visit the library due to health' OR having 'accessibility concerns "
-            "or considerations' — you do not need a disability label. Staff verify eligibility and "
-            "arrange the delivery on a short call. The same accessible-services layer includes the "
-            "CELA print-disability collection, borrowable DAISY players at Hazel McCallion Central, "
-            "and sensory kits at every branch except South Common. "
-            "Homebound.Library@mississauga.ca, 905-615-3500, TTY 905-896-5151."),
+            "to a branch. Mississauga's wording is the widest of Peel's three systems: 'unable to "
+            "visit the library due to health' OR having 'accessibility concerns or considerations' — "
+            "no disability label needed. The same accessible-services layer includes the CELA "
+            "print-disability collection, borrowable DAISY players at Hazel McCallion Central, and "
+            "sensory kits at every branch except South Common. Homebound.Library@mississauga.ca, "
+            "905-615-3500, TTY 905-896-5151."),
         "jurisdiction": "local_on", "serves_municipalities": "Mississauga",
         "administering_tier": "city",
         "administering_body": "Mississauga Library (City of Mississauga)",
@@ -876,13 +840,10 @@ NEW_PROGRAMS = [
         "diagnosis_gate_notes": (
             "Verbatim: 'If you are unable to visit the library due to health, have accessibility "
             "concerns or considerations, you can use our homebound services to receive a free "
-            "monthly delivery.' CELA, verbatim: 'The Centre for Equitable Library Access (CELA) "
-            "collection is designed for people who have difficulty reading print due to a visual, "
-            "physical or learning disability.' Sensory kits, verbatim: 'Individuals on the autism "
-            "spectrum, as well as people with anxiety, can find certain environments stressful… "
-            "Available at all locations (exception: South Common Library).' Eligibility is verified "
-            "by staff, verbatim: 'We'll verify your eligibility, ask you about your reading "
-            "interests and make arrangements with you about delivery.'"),
+            "monthly delivery.' CELA, verbatim: 'designed for people who have difficulty reading "
+            "print due to a visual, physical or learning disability.' Sensory kits are for "
+            "'Individuals on the autism spectrum, as well as people with anxiety… Available at all "
+            "locations (exception: South Common Library).'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": "Free with a Mississauga library card.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
@@ -917,13 +878,12 @@ NEW_PROGRAMS = [
         "short_name": "Brampton Library VLS",
         "plain_language_summary": (
             "Volunteers deliver library material to homebound Brampton residents, free. ⚠ READ THE "
-            "WORDING BEFORE YOU ASSUME YOU QUALIFY: Brampton names age, a physical or visual "
-            "disability, or temporary immobilisation from illness or injury — and, as published, it "
-            "does NOT name intellectual, developmental, psychiatric or hearing disability. If your "
-            "situation is not on that list, call and ask rather than ruling yourself out. Separately, "
-            "the CELA collection covers a learning disability as well as physical and visual. Apply "
-            "online or hand a paper form to any branch. vls@bramptonlibrary.ca, 905-793-4636 "
-            "ext. 74228, TTY 1-866-959-9994."),
+            "WORDING BEFORE ASSUMING YOU QUALIFY: Brampton names age, a physical or visual "
+            "disability, or temporary immobilisation from illness or injury — as published it does "
+            "NOT name intellectual, developmental, psychiatric or hearing disability. If you are not "
+            "on that list, call and ask rather than ruling yourself out. The CELA collection does "
+            "cover learning disability. Apply online or at any branch. vls@bramptonlibrary.ca, "
+            "905-793-4636 ext. 74228, TTY 1-866-959-9994."),
         "jurisdiction": "local_on", "serves_municipalities": "Brampton",
         "administering_tier": "city",
         "administering_body": "Brampton Library (Brampton Public Library board)",
@@ -932,15 +892,13 @@ NEW_PROGRAMS = [
         "is_means_tested": "false", "means_tested_on": "",
         "eligible_diagnosis_categories": "physical_disability|sensory",
         "diagnosis_gate_notes": (
-            "Verbatim, and quote it rather than broadening it: 'The Visiting Library Service delivers "
-            "library materials to homebound Brampton Residents through the help of volunteers. This "
-            "free service is available to residents who cannot visit the library because of age, a "
-            "physical or visual disability, or temporary immobilization due to illness or injury.' "
-            "⚠ AS PUBLISHED THIS DOES NOT NAME intellectual, developmental, psychiatric or hearing "
-            "disability. That is the City's wording, not an assessment — tell a family what it says "
-            "and tell them to ask. CELA is wider, verbatim: 'The CELA collection is available to "
-            "library customers with a print disability. A print disability is a learning, physical, "
-            "or visual disability that prevents a person from reading conventional print.'"),
+            "Verbatim, and quote it rather than broadening it: 'This free service is available to "
+            "residents who cannot visit the library because of age, a physical or visual disability, "
+            "or temporary immobilization due to illness or injury.' ⚠ AS PUBLISHED THIS DOES NOT "
+            "NAME intellectual, developmental, psychiatric or hearing disability — that is the "
+            "Library's wording, not an assessment, so tell a family what it says and tell them to "
+            "ask. CELA is wider: 'a learning, physical, or visual disability that prevents a person "
+            "from reading conventional print.'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": "Free with a Brampton Library card.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
@@ -975,13 +933,12 @@ NEW_PROGRAMS = [
         "name": "Visiting Library Service — Caledon Public Library",
         "short_name": "Caledon Library VLS",
         "plain_language_summary": (
-            "The widest-open of Peel's three library home-delivery services, and the plainest: it is "
-            "for 'members of the community who have difficulty visiting a library branch'. No "
-            "diagnosis, no age test, no medical wording at all — free with a Caledon Public Library "
-            "card. ⚠ ONE LIMIT WORTH KNOWING BEFORE YOU COUNT ON IT: the contactless doorstep "
-            "drop-off and pick-up depends on volunteers, and the Library says it is currently only "
-            "accepting volunteer applications for the Caledon East area — so ask what coverage looks "
-            "like where you live. 905.857.1400, vls@caledon.library.on.ca."),
+            "The widest-open of Peel's three library home-delivery services, and the plainest: for "
+            "'members of the community who have difficulty visiting a library branch'. No diagnosis, "
+            "no age test, no medical wording at all — free with a Caledon Public Library card. ⚠ ONE "
+            "LIMIT: the contactless doorstep drop-off and pick-up depends on volunteers, and the "
+            "Library says it is only accepting volunteer applications for the Caledon East area — "
+            "ask what coverage looks like where you live. 905.857.1400, vls@caledon.library.on.ca."),
         "jurisdiction": "local_on", "serves_municipalities": "Caledon",
         "administering_tier": "city",
         "administering_body": "Caledon Public Library (seven branches)",
@@ -992,10 +949,10 @@ NEW_PROGRAMS = [
         "diagnosis_gate_notes": (
             "Verbatim, and this is the whole gate: 'Our Visiting Library Service is designed to bring "
             "library materials to members of the community who have difficulty visiting a library "
-            "branch. Our visiting library service has expanded to offer a contactless drop-off and "
-            "pick-up service outside your home with the help of volunteers.' PURELY FUNCTIONAL — not "
-            "diagnostic, not age-gated. Do not narrow it and do not broaden it. Cost, verbatim: 'The "
-            "service is free to residents with your Caledon Public Library card.'"),
+            "branch… a contactless drop-off and pick-up service outside your home with the help of "
+            "volunteers.' PURELY FUNCTIONAL — not diagnostic, not age-gated. Do not narrow it and do "
+            "not broaden it. Cost, verbatim: 'The service is free to residents with your Caledon "
+            "Public Library card.'"),
         "typical_annual_value_low": "", "typical_annual_value_high": "",
         "typical_annual_value_notes": "Free with a Caledon Public Library card.",
         "application_lifecycle": "one_time", "renewal_interval_years": "",
@@ -1040,10 +997,9 @@ NEW_RESOURCES = [
         "plain_language_summary": (
             "Government-funded home care — nursing, personal support, therapy at home, school health "
             "support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central "
-            "West (Brampton office), most of Mississauga is Mississauga Halton, and Malton and "
-            "north-east Mississauga are Central West even though they are in Mississauga. You never "
-            "need to work this out — call 1-833-515-1234 and the line routes you to the nearest "
-            "office, any day of the year."),
+            "West, most of Mississauga is Mississauga Halton, and Malton is Central West even though "
+            "it is in Mississauga. You never need to work this out — call 1-833-515-1234 and the "
+            "line routes you to the nearest office, any day of the year."),
         "resource_type": "intake_routing",
         "jurisdiction": "local_on", "geography_type": "oh_athome_region",
         "serves_municipalities": "Mississauga|Brampton|Caledon|Oakville|Milton|Halton Hills",
@@ -1106,9 +1062,9 @@ NEW_RESOURCES = [
         "name": "SNAPSO — Special Needs Adult Program Services Organization",
         "short_name": "SNAPSO (Brampton day program)",
         "plain_language_summary": (
-            "A Brampton day programme for adults 21+ with a developmental disability, $90 a day, "
-            "attend one day a week or five. There IS a waitlist and capacity is 30 people a day, so "
-            "call early. Anyone can refer — no professional gate. 905-458-6217."),
+            "A Brampton day programme for adults 21+ with a developmental disability, $90 a day, one "
+            "day a week or five. There IS a waitlist and capacity is 30 a day, so call early. Anyone "
+            "can refer — no professional gate. 905-458-6217."),
         "resource_type": "service_provider",
         "jurisdiction": "local_on", "geography_type": "municipal",
         "serves_municipalities": "Brampton|Caledon", "service_system_region": "Region of Peel",
@@ -1205,9 +1161,9 @@ NEW_RESOURCES = [
         "name": "EveryMind Mental Health Services",
         "short_name": "EveryMind (formerly Peel Children's Centre)",
         "plain_language_summary": (
-            "Peel's lead agency for child and youth mental health — free, confidential and voluntary, "
+            "Peel's lead agency for child and youth mental health — free, confidential, voluntary, "
             "up to age 25. It runs the 24/7 Peel crisis line (905-278-9036, press 1), the "
-            "WhereToStart intake door, and Tangerine single-session counselling. Routine intake is "
+            "WhereToStart intake door and Tangerine single-session counselling. Routine intake is "
             "905-451-4655, NOT the crisis number."),
         "resource_type": "service_provider",
         "jurisdiction": "local_on", "geography_type": "region",
@@ -1253,11 +1209,11 @@ NEW_RESOURCES = [
         "name": "Infant and Child Development Services Peel (ICDSP)",
         "short_name": "ICDS Peel",
         "plain_language_summary": (
-            "For children 6 and under with a developmental delay, or at risk of one — including "
-            "premature birth, a diagnosed medical condition, prenatal substance exposure, having a "
-            "sibling with autism, or needing feeding support. PARENTS CAN REFER THEMSELVES: call "
-            "905-568-3806 ext. 3203 and leave a message. This is also where the Region sends you if "
-            "your child is not in licensed child care and so cannot use PIRS."),
+            "For children 6 and under with a developmental delay or at risk of one — premature "
+            "birth, a diagnosed medical condition, prenatal substance exposure, a sibling with "
+            "autism, or feeding support. PARENTS CAN REFER THEMSELVES: 905-568-3806 ext. 3203, "
+            "leave a message. This is where the Region sends you if your child is not in licensed "
+            "child care and so cannot use PIRS."),
         "resource_type": "service_provider",
         "jurisdiction": "local_on", "geography_type": "region",
         "serves_municipalities": "Mississauga|Brampton|Caledon", "service_system_region": "Region of Peel",

@@ -47,7 +47,7 @@ GEOGRAPHY CROSSWALK — HAMILTON
 LOCAL PROGRAMS — HAMILTON
 ==============================================================================
 
-# programs (50 rows)
+# programs (107 rows)
 
 --- prog_hsr_fare_assist (HSR Fare Assist)
   program_id: prog_hsr_fare_assist
@@ -1329,6 +1329,1362 @@ LOCAL PROGRAMS — HAMILTON
   last_verified_date: 2026-08-20
   confidence: medium
 
+--- prog_rjchc_technology_access_clinic (Technology Access Clinic (Ron Joyce Children's Health Centre) — communication aids)
+  program_id: prog_rjchc_technology_access_clinic
+  name: Technology Access Clinic (Ron Joyce Children's Health Centre) — communication aids
+  short_name: Technology Access Clinic
+  plain_language_summary: Hamilton's clinic for communication devices — it assesses what a child or adult needs in order to be understood, and authorises Assistive Devices Program funding for it. Parents can refer directly; no doctor needed. 905-521-2100 ext. 77833. One warning first, because it costs families real money: buy a device — including an iPad with a communication app — before your assessment here and ADP will not reimburse it.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — Ron Joyce Children's Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability|sensory|any
+  diagnosis_gate_notes: Verbatim: "provides augmentative and alternative communication (AAC) services for children and adults whose speech does not meet their face-to-face communication needs. TAC also serves children and adults whose handwriting does not meet their written communication needs due to a physical disability." ⚠ THE PEDIATRIC GATE IS HARD AND A SCHOOL-ONLY NEED DOES NOT QUALIFY — the goal "cannot be exclusively at school". But failing it is not a closed door: those children get a caregiver workshop and up to three follow-ups and "can be referred to TAC again if they later meet the criteria."
+  typical_annual_value_notes: The clinic is the ADP authoriser, not the funder. ADP pays a share and, verbatim, "client co-payment is often required". Other funders named on the page: ACSD, ODSP, extended benefits, the Ontario Federation of Cerebral Palsy, the Ontario Autism Program and ALS Canada.
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/
+  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cschn_ergotherapie (Services d'ergothérapie — Centre de santé communautaire Hamilton/Niagara (francophone occupational therapy))
+  program_id: prog_cschn_ergotherapie
+  name: Services d'ergothérapie — Centre de santé communautaire Hamilton/Niagara (francophone occupational therapy)
+  short_name: CSCHN ergothérapie
+  plain_language_summary: Occupational therapy in French, in Hamilton, for francophone adults 18 and over — and you do not have to be a patient of the health centre. Home safety and mobility assessment, help getting canes, walkers and wheelchairs funded, memory and cognitive assessment, chronic pain management, and navigation into home care. By appointment: Karine Wibrin, 905-528-0163 ext. 3236.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Centre de santé communautaire Hamilton/Niagara
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|mental_health|any
+  diagnosis_gate_notes: The gate is language plus age, not diagnosis, and it is OPEN TO NON-CLIENTS — verbatim: "Toutes les personnes francophones des régions de Hamilton et du Niagara, client ou non de l'équipe médicale du CSCHN." Age: "adultes 18 ans et plus". The disability hook is the service list: home safety and mobility assessment, help obtaining canes, walkers and wheelchairs, cognitive/memory assessment, chronic pain management, and navigation into home care.
+  typical_annual_value_notes: ⚠ COST IS NOT STATED ON THE OT PAGE and must not be flattened to "free". The best evidence is ORGANISATION-LEVEL: the directory records "Fees: Free" for CSCHN as a whole (2026-06-09). Carry it as "the organisation's services are recorded as free; the OT page itself does not state a fee".
+  application_lifecycle: one_time
+  overview_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
+  apply_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
+  contact_url: https://cschn.ca/apercu-des-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_rjchc_childrens_dev_rehab (Children's Developmental Rehabilitation Program (Ron Joyce Children's Health Centre))
+  program_id: prog_rjchc_childrens_dev_rehab
+  name: Children's Developmental Rehabilitation Program (Ron Joyce Children's Health Centre)
+  short_name: Children's Developmental Rehab
+  plain_language_summary: Hospital-based rehabilitation for Greater Hamilton children and youth from birth to 19 whose neurological or developmental condition limits what their body can do — everything from serial casting and splinting to a Motion Lab, feeding programs, learn-to-skate, social thinking groups and a Moving on Teen Independence Program. 905-521-2100 ext. 77950, at 325 Wellington Street North.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — Ron Joyce Children's Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 19
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability|any
+  diagnosis_gate_notes: Verbatim: "provides services to children and youth from birth to 19 years old who experience functional limitations due to neurological or developmental issues in the Greater Hamilton Area." The gate is functional limitation from a neurological or developmental cause, not a named diagnosis.
+  typical_annual_value_notes: ⚠ COST IS NOT STATED ANYWHERE ON THE PAGE. Do not write "free". A phone question.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_rjchc_infant_parent (Infant-Parent Program (Ron Joyce Children's Health Centre) — Hamilton's Infant and Child Development Program)
+  program_id: prog_rjchc_infant_parent
+  name: Infant-Parent Program (Ron Joyce Children's Health Centre) — Hamilton's Infant and Child Development Program
+  short_name: Infant-Parent Program
+  plain_language_summary: Hamilton's infant and child development service, for families with children 0 to 30 months: developmental screening and assessment, speech-language consultation, home visits and parenting groups. You can refer your own child — no doctor's note — and workshops need no referral at all. 905-521-2100 ext. 77406. In-person workshops include transport help and limited on-site childcare.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — Ron Joyce Children's Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 2
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|any
+  diagnosis_gate_notes: ⚠ THERE IS NO DISABILITY OR DIAGNOSIS CRITERION ON THE HOSPITAL'S PAGE — what it states is scope: "services to children 0-30 months old and their families." ⚠ THE AGE DISCREPANCY MUST NOT BE AVERAGED: HHS says 0-30 months, the provincial band for Infant and Child Development Programs is birth to school entry, and HHS's own Circle of Security workshop runs to age 6. Carry 0-30 months as the local intake band and do not split the difference.
+  typical_annual_value_notes: Not stated on the page.
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/
+  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hhs_adult_wheelchair_seating (Adult Complex Wheelchair and Seating Clinic (Hamilton Health Sciences))
+  program_id: prog_hhs_adult_wheelchair_seating
+  name: Adult Complex Wheelchair and Seating Clinic (Hamilton Health Sciences)
+  short_name: Adult Wheelchair & Seating Clinic
+  plain_language_summary: The Hamilton clinic that prescribes power and manual wheelchairs and custom seating, whose occupational therapists are registered to authorise Assistive Devices Program funding and fill in the forms for you. Two things worth knowing: on ODSP you are fully covered for most equipment, and you choose your vendor unless you need a power chair with tilt, recline or power legs. 905-521-2100 ext. 77128.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: No diagnosis gate is published. The service is defined by need: "This service focuses on the prescription of power wheelchairs, manual wheelchairs, and postural seating supports (modular and custom), including facilitating access to funding through the Assistive Device Program."
+  typical_annual_value_notes: ⚠ TWO FACTS A FAMILY WILL NOT OTHERWISE BE TOLD, both verbatim. (1) "ADP covers a percentage of the cost and you are responsible for the balance... CLIENTS WHO ARE ODSP RECIPIENTS ARE FULLY COVERED FOR MOST EQUIPMENT." (2) "you will be asked to identify a vendor with whom you wish to work. The only exception... is if you require a power chair with powered seating options (tilt, recline, power legs) in which case you are limited to the vendor selected by the Ministry of Health."
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hhs_audiology_clinic (HHS Audiology Clinic (Ron Joyce Children's Health Centre))
+  program_id: prog_hhs_audiology_clinic
+  name: HHS Audiology Clinic (Ron Joyce Children's Health Centre)
+  short_name: HHS Audiology Clinic
+  plain_language_summary: The hospital audiology clinic at 325 Wellington Street North — the regional diagnostic centre for the Infant Hearing Program, and a full testing and hearing-aid service for all ages. Your doctor has to make the referral; you cannot book it yourself. The hearing test is paid by OHIP. Hearing aids are not: the Assistive Devices Program pays $500 toward one aid and $1,000 toward two, and you pay the rest. 905-521-7951.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|any
+  diagnosis_gate_notes: "for people of all ages", and explicitly "including those with physical, developmental and emotional issues." ⚠ TWO DIFFERENT CATCHMENTS ON ONE PAGE: "We are the regional diagnostic centre for the Infant Hearing Program for Hamilton, Brantford, Niagara, Haldimand and Norfolk", but for general referral "We serve anyone in Ontario."
+  typical_annual_value_low: 500
+  typical_annual_value_high: 1000
+  typical_annual_value_notes: The split is the useful part: "You do not have to pay for the hearing test. It is paid for by OHIP." But "The cost of a hearing aid is not covered by OHIP. Most people will receive funding through the Assistive Devices Program... which will pay $500 towards the cost of one hearing aid and $1000 for the cost of two hearing aids." ⚠ THE 40-DAY TRIAL HAS A TRAP: exchange is free, "but if you return them, the hearing aid deposit is non-refundable."
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mch_cymh_outpatient (McMaster Children's Hospital — Child and Youth Mental Health Outpatient Clinic)
+  program_id: prog_mch_cymh_outpatient
+  name: McMaster Children's Hospital — Child and Youth Mental Health Outpatient Clinic
+  short_name: MCH CYMH Outpatient
+  plain_language_summary: Hospital outpatient mental health assessment and treatment for children and youth up to their 18th birthday, at two sites — McMaster Children's Hospital and Ron Joyce Children's Health Centre. Hamilton residents get more than families from the surrounding region: clinical outreach and psychological testing are Hamilton-only. 905-521-2100 ext. 77621. Expect a 20-30 minute questionnaire before the first visit.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — McMaster Children's Hospital
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "These services are available to children and youth, up to their 18th birthday." No diagnostic or disability criterion is stated — the gate is a presenting mental-health need, the same basis on which Layer 1 already carries loc_lynwood_charlton.
+  typical_annual_value_notes: Cost not stated. An OHIP card is required in person; "not needed for virtual care".
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mch_cymh_day_treatment (McMaster Children's Hospital — Child and Youth Mental Health Day Treatment)
+  program_id: prog_mch_cymh_day_treatment
+  name: McMaster Children's Hospital — Child and Youth Mental Health Day Treatment
+  short_name: MCH CYMH Day Treatment
+  plain_language_summary: A voluntary four to six week day programme for youth 13 to 17 with complex mental health challenges — Monday to Friday at Ron Joyce Children's Health Centre, home every evening. A school board teacher is on the team, so schoolwork continues and the return to school is planned. Two surprises: it adds to existing care rather than replacing it, and a capable youth of any age can consent for themselves. 905-521-2100 ext. 72831.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Health Sciences — McMaster Children's Hospital
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 13
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "a voluntary, intensive, short-term program for youth aged 13-17 years who are experiencing complex mental health challenges that are affecting their ability to function at home, in school or work, and in their community". ⚠ CATCHMENT IS NOT STATED ON THIS PAGE and the sibling outpatient clinic's must not be asserted as this programme's own.
+  typical_annual_value_notes: Cost not stated.
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/
+  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_central_south_blind_low_vision (Central South Blind-Low Vision Early Intervention Program (ASCY))
+  program_id: prog_central_south_blind_low_vision
+  name: Central South Blind-Low Vision Early Intervention Program (ASCY)
+  short_name: Blind-Low Vision (Central South)
+  plain_language_summary: Free provincial early intervention for babies and young children who are blind or have low vision, delivered locally by ASCY from 26 Arrowsmith Road. It serves Hamilton, Niagara, Brant and Haldimand-Norfolk — wider than Hamilton alone. 905-385-7927 extension 221, or toll-free 1-866-826-4327.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Affiliated Services for Children and Youth (ASCY), for the Ontario Ministry of Children, Community and Social Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 5
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Blindness or low vision, identified in the early years. The provincial programme's own eligibility lives on the ministry page; ASCY is the delivery agency for Central South.
+  typical_annual_value_notes: Provincially funded; free to families.
+  application_lifecycle: one_time
+  overview_url: https://ascy.ca/
+  eligibility_url: https://www.ontario.ca/page/blind-low-vision-early-intervention-program
+  apply_url: https://ascy.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_central_south_infant_hearing (Central South Infant Hearing Program (ASCY))
+  program_id: prog_central_south_infant_hearing
+  name: Central South Infant Hearing Program (ASCY)
+  short_name: Central South IHP
+  plain_language_summary: The provincial Infant Hearing Program for Hamilton, Niagara, Brant and Haldimand-Norfolk — newborn hearing screening, follow-up, and language development support for babies and young children who are deaf or hard of hearing. ASCY is the lead agency and the regional office is in Hamilton; the diagnostic testing itself is done at the HHS Audiology Clinic. 905-385-7927 or 1-866-826-4327.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Affiliated Services for Children and Youth (ASCY), for the Ontario Ministry of Children, Community and Social Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 5
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Permanent hearing loss identified in infancy or the early years, plus infants at risk identified through newborn screening.
+  typical_annual_value_notes: Provincially funded; free to families.
+  application_lifecycle: one_time
+  overview_url: https://ascy.ca/
+  eligibility_url: https://www.ontario.ca/page/infant-hearing-program
+  apply_url: https://ascy.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_passport_ssah_fund_mgmt (Passport and SSAH Fund Management (Community Living Hamilton))
+  program_id: prog_clh_passport_ssah_fund_mgmt
+  name: Passport and SSAH Fund Management (Community Living Hamilton)
+  short_name: CLH fund management
+  plain_language_summary: Community Living Hamilton will manage your Passport or Special Services at Home money for you — and, crucially, it fronts the cost of eligible purchases and handles the claims, so you are never left paying out of pocket and waiting to be paid back. The fee is 10% of what you spend, for Passport. Ask separately about SSAH; no SSAH fee is published. 905-528-0281 extension 262.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Community Living Hamilton
+  program_type: direct_service
+  acquisition_model: entitlement
+  gateway_program_id: prog_passport_full
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: The gate is holding MCCSS individualised funding — Passport or SSAH — which is itself developmental-disability gated. Passport is 18+ and SSAH is 0-17, so THIS ROW SPANS BOTH SIDES OF THE 18 TRANSITION, which almost nothing else does.
+  typical_annual_value_notes: It is a fee, not a benefit: "Passport fund management services is offered at fee of just 10% of the total cost of funds spent, making it a flexible option that adapts to your actual usage." ⚠ DO NOT GENERALISE THE 10% — the page prices PASSPORT only and publishes no SSAH fee. Write "10% for Passport fund management; ask about SSAH".
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/
+  apply_url: https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_respite_charlton (Adult Respite and Child & Youth Respite, Charlton site (Community Living Hamilton))
+  program_id: prog_clh_respite_charlton
+  name: Adult Respite and Child & Youth Respite, Charlton site (Community Living Hamilton)
+  short_name: CLH Charlton respite
+  plain_language_summary: Overnight and weekend respite at Community Living Hamilton's Charlton site — two streams, reached through two different agencies. Adults are referred by Developmental Services Ontario, 1-877-376-4674; children and youth by Contact Hamilton, 905-570-8888. Weekend day respite runs ages 6 to 18; overnight runs to 21. Both can be bought fee-for-service with Passport or SSAH, but no rate is published.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Community Living Hamilton
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Adults: "a fun, enriching experience for adults with developmental disabilities." Children and youth: for "a child with an intellectual or developmental disability". AGES: day respite "for kids aged 6 to 18... on Saturdays and Sundays"; overnight "children and youth aged 6 to 21... on weekends, holidays, March break, and over the Summer and Winter breaks". ⚠ THE OVERNIGHT BAND RUNS TO 21, THREE YEARS PAST THE DAY BAND.
+  typical_annual_value_notes: Ministry-funded when accessed by referral. Fee-for-service is available on both streams — adult "ideal for individuals with Passport funding", child and youth "ideal for families with SSAH funding" — but ⚠ NO RATE IS PUBLISHED FOR EITHER. A phone question is open on 905-528-0281.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://communitylivinghamilton.com/services-supports/for-adults/overnight-childrens-respite-charlton/
+  eligibility_url: https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/
+  apply_url: https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_in_the_know_on_the_go (In The Know & On The Go (Community Living Hamilton))
+  program_id: prog_clh_in_the_know_on_the_go
+  name: In The Know & On The Go (Community Living Hamilton)
+  short_name: In The Know & On The Go
+  plain_language_summary: Evening social sessions and day outings for adults and transitional-age youth 18+ with a developmental disability — cooking clubs, men's and ladies' nights, coffee socials and trips around the city. You pay per session and Passport or SSAH can pay for it: outings roughly $60 to $170, eight-week evening sessions roughly $320 to $680. 905-528-0281 ext. 262.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Community Living Hamilton
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: "In The Know & On The Go sessions and outings are available to adults and transitional age youth (18+) with a developmental disability and are an allowable expense under Passport and SSAH."
+  typical_annual_value_low: 60
+  typical_annual_value_high: 680
+  typical_annual_value_notes: ⚠ CARRY THE SHAPE, NOT THE CALENDAR — the session list turns over every term. THE DURABLE FACTS: single-day outings about $60-$170; multi-week evening sessions about $320-$680 for eight weeks; all Passport/SSAH-allowable; register online per session. (Autumn 2026 prices read 2026-08-20 ran from a $320 Coffee Social to a $680 eight-week Community Kitchen.) REFRESH TRIGGER: re-read the band each term.
+  application_lifecycle: periodic
+  overview_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/
+  apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/
+  contact_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_dragonfly_adventures (Dragonfly Adventures (Community Living Hamilton))
+  program_id: prog_clh_dragonfly_adventures
+  name: Dragonfly Adventures (Community Living Hamilton)
+  short_name: Dragonfly Adventures
+  plain_language_summary: A summer week-long day programme at 22 Leeming Street, Monday to Friday 8:30 to 3:30, $950 a week — and despite the name it is for ADULTS and transitional-age youth 18 and over with a developmental disability, not children. Passport and SSAH can pay for it. Ask the Manager of Client Services on 905-961-7122.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Community Living Hamilton
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: "available to adults and transitional age youth (18+) with a developmental disability and are an allowable expense under Passport and SSAH." ⚠ A NAME TRAP THAT RUNS THE OPPOSITE WAY TO THE USUAL ONE: "Dragonfly Adventures" reads as a children's camp, so a caregiver of a 22-year-old would skip it on the name.
+  typical_annual_value_low: 950
+  typical_annual_value_high: 950
+  typical_annual_value_notes: $950 per week, Monday to Friday 08:30-15:30, per the programme page. Passport and SSAH allowable.
+  application_lifecycle: periodic
+  overview_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/
+  apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_employment_services (Employment Access Program and Transitional Employment Program (Community Living Hamilton))
+  program_id: prog_clh_employment_services
+  name: Employment Access Program and Transitional Employment Program (Community Living Hamilton)
+  short_name: CLH employment services
+  plain_language_summary: Two employment streams with two different doors. Employment Access supports anyone 16 and over with any disability to find work. Transitional Employment is for people 18 and over with a developmental disability, through pre-employment training and volunteer placements. So a physically disabled 17-year-old qualifies for one and not the other. 905-528-0281, info@clham.com.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Community Living Hamilton
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|developmental_disability|intellectual_disability
+  diagnosis_gate_notes: TWO GATES ON ONE PAGE and the contrast is the point. Employment Access: "support individuals aged 16 and up with a disability" — ANY DISABILITY, 16+. Transitional Employment: "If you're 18 or older and have a developmental disability" — DEVELOPMENTAL ONLY, 18+. A physically disabled 17-year-old qualifies for one and not the other. No other Layer 1 row makes that distinction locally.
+  typical_annual_value_notes: ⚠ COST AND FUNDER ARE NOT STATED ON THE PAGE. Do not write "free".
+  application_lifecycle: one_time
+  overview_url: https://communitylivinghamilton.com/services-supports/for-employment/employment-services/
+  apply_url: https://communitylivinghamilton.com/services-supports/for-employment/employment-services/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_lynwood_forest_avenue (Forest Avenue Program (Lynwood Charlton Centre) — youth dual-diagnosis out-of-home respite)
+  program_id: prog_lynwood_forest_avenue
+  name: Forest Avenue Program (Lynwood Charlton Centre) — youth dual-diagnosis out-of-home respite
+  short_name: Forest Avenue Program
+  plain_language_summary: Free scheduled out-of-home respite and treatment for youth aged 10 to 18 who have both developmental needs and mental health needs alongside challenging behaviour — a six-bed house on Forest Avenue. Each family gets a stay once a month on a rotating basis, so it is a planned break rather than something you can call on in a crisis. Referrals go through Contact Hamilton, 905-570-8888.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Lynwood Charlton Centre
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 10
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability|mental_health
+  diagnosis_gate_notes: Own page, verbatim, AND IT DEFINES DUAL DIAGNOSIS WHERE THE DIRECTORY DOES NOT: "Youth (10-18 years) with a dual diagnosis (developmental needs + mental health in combination with challenging behaviours) that have made home life unstable or unsafe."
+  typical_annual_value_notes: Programme Details block, verbatim: "Fees: Free".
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue
+  apply_url: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue
+  contact_url: https://www.lynwoodcharlton.ca/contact
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_extend_a_family_buddy (Buddy, 1:1 Buddy, Virtual Buddy and the Host Family Program (Hamilton & District Extend-A-Family))
+  program_id: prog_extend_a_family_buddy
+  name: Buddy, 1:1 Buddy, Virtual Buddy and the Host Family Program (Hamilton & District Extend-A-Family)
+  short_name: Extend-A-Family Buddy & Host Family
+  plain_language_summary: Free volunteer matching for neurodivergent children and teens in Hamilton — and real respite for the family. A Buddy takes your child out 6 to 8 hours a month; a 1:1 Buddy comes with them to group programmes; a Virtual Buddy meets online. The Host Family Program goes further: a volunteer family gives at least 8 hours of respite a month for at least a year. 905-383-2885.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton and District Extend-A-Family
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|developmental_disability|intellectual_disability
+  diagnosis_gate_notes: The organisation "provides social opportunities and friendships to children with neurodivergencies and/or developmental delays while providing respite to their families." Red Book: "Open to all youth with special needs." The Buddy streams are child- and teen-facing, but the organisation's Connections Club reaches 13-25, so IT IS NOT AN ADULT-FREE ORGANISATION.
+  typical_annual_value_notes: Red Book FEES_FEE: None — free.
+  application_lifecycle: one_time
+  overview_url: https://www.hamiltonextendafamily.com/our-programs
+  apply_url: https://www.hamiltonextendafamily.com/our-programs
+  contact_url: https://www.hamiltonextendafamily.com/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mishka_twilight_connections (Twilight Connections Respite Program (Mishka Social Services))
+  program_id: prog_mishka_twilight_connections
+  name: Twilight Connections Respite Program (Mishka Social Services)
+  short_name: Twilight Connections
+  plain_language_summary: Free out-of-home respite for newcomer, immigrant and refugee youth with developmental disabilities, run by Mishka Social Services in Hamilton in English and Arabic. There is nothing else in Hamilton at that intersection. No age band and no schedule are published, so call extension 705 before turning up: 289-864-4100 ext. 705 or intake@mishkasocialservices.org.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Mishka Social Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: "newcomers, immigrants, and refugee youth with developmental disabilities". ⚠ THERE IS NO AGE BAND ANYWHERE. "Youth" is the only word either source uses, the directory Age Range field is empty and the own page says nothing. DO NOT INVENT A RANGE.
+  typical_annual_value_notes: Red Book Fee: None. The organisation's own page publishes no fee at all, so "free" is registry-sourced here.
+  application_lifecycle: one_time
+  overview_url: https://mishkasocialservices.org/respite/
+  apply_url: https://mishkasocialservices.org/respite/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_above_and_beyond_adult_day (Above & Beyond Adult Day Program (Copetown))
+  program_id: prog_above_and_beyond_adult_day
+  name: Above & Beyond Adult Day Program (Copetown)
+  short_name: Above & Beyond Adult Day
+  plain_language_summary: A weekday adult day programme at the Copetown community centre for adults 18 and over with special needs or an intellectual or developmental disability. It is the one Hamilton adult day programme that publishes a hoyer lift and an adult change table, so it is the option for someone who needs personal care. Passport funding pays for it; the base rate is $90 a day. 905-979-4813.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Above & Beyond Adult Day Program
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Red Book 41483 eligibility, verbatim: "Adults who are diagnosed with special needs, intellectual disabilities, or developmental disabilities." Age Range field: "18+".
+  typical_annual_value_low: 90
+  typical_annual_value_high: 90
+  typical_annual_value_notes: "Base rate $90 daily. Program is covered by DSO Passport Program." ⚠ THIS FIGURE IS RED BOOK-SOURCED (record 41483, Last Full Update 2026-07-27) — the organisation's own site publishes NO price. Attribute it, do not present it as first-party.
+  application_lifecycle: periodic
+  overview_url: https://www.anbadultdayprogram.ca/
+  amount_url: https://redbook.hpl.ca/node/41483
+  eligibility_url: https://redbook.hpl.ca/node/41483
+  apply_url: https://www.anbadultdayprogram.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dundas_learning_centre (Dundas Learning Centre and Civitan Place)
+  program_id: prog_dundas_learning_centre
+  name: Dundas Learning Centre and Civitan Place
+  short_name: Dundas Learning Centre
+  plain_language_summary: A free weekday day programme in Dundas for adults with a developmental disability — math and literacy classes, makerspaces, exercise and computers, 8 to 4 Monday to Friday. Two things to check first, in the programme's own words: the building is not wheelchair accessible, and you need to be independent when eating and generally independent in the washroom. 905-627-2678.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Dundas Learning Centre and Civitan Place
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Red Book verbatim, and the second sentence stands on its own line: "Open to all adults with a developmental disability, who are independent when eating and generally independent in the washroom." / "The building is not wheelchair accessible." ⚠ BOTH THE FUNCTIONAL GATES AND THE ACCESSIBILITY EXCLUSION MUST BE ON THE FACE OF THIS ROW.
+  typical_annual_value_notes: Fee: None. Free.
+  application_lifecycle: periodic
+  overview_url: https://www.dundaslearningcentre.com/
+  eligibility_url: https://redbook.hpl.ca/node/36086
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kemp_adult_day_wellness (Adult Day Wellness Program (Kemp Care Network))
+  program_id: prog_kemp_adult_day_wellness
+  name: Adult Day Wellness Program (Kemp Care Network)
+  short_name: Kemp Adult Day Wellness
+  plain_language_summary: A free Wednesday day programme, 10 to 2, at Dr. Bob Kemp Hospice for adults living with a progressive life-limiting illness — art therapy, pet therapy, lunch and mindfulness with palliative care staff. Two hard limits: you must be able to feed yourself, manage toileting and personal care and manage your own medications; and you arrange your own transport. 905-387-2448 ext. 2209.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Kemp Care Network (Dr. Bob Kemp Hospice)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: "adults living with a progressive life-limiting illness". ⚠ THE REAL GATE IS FUNCTIONAL, NOT DIAGNOSTIC, and the directory omits it: "prospective clients must be able to: Feed themselves independently / Manage toileting and personal care / Manage own medications / Participate safely in a group setting". A PERSON WHO NEEDS HELP FEEDING, TOILETING OR WITH MEDICATIONS IS NOT ELIGIBLE.
+  typical_annual_value_notes: Verbatim: "Thanks to the generosity of our community supporters and donors, this program is offered at no cost to eligible clients."
+  application_lifecycle: periodic
+  overview_url: https://kempcarenetwork.org/program/adult-day-wellness/
+  apply_url: https://kempcarenetwork.org/program/adult-day-wellness/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_lawson_dare (D.A.R.E. and Let's Learn (Salvation Army Lawson Ministries Hamilton))
+  program_id: prog_lawson_dare
+  name: D.A.R.E. and Let's Learn (Salvation Army Lawson Ministries Hamilton)
+  short_name: Lawson D.A.R.E.
+  plain_language_summary: Free literacy and life-skills teaching for adults with developmental disabilities at Lawson Ministries on Main Street East — one-to-one lessons plus group computer classes in the Juchniewicz DARE Learning Centre, and a partnership with Mohawk College called Let's Learn on healthy living, relationships and recreation therapy. Ask for Ruby Gill, the D.A.R.E. case manager, on 905-527-6212 extension 226.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: The Salvation Army Lawson Ministries Hamilton
+  program_type: education
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Red Book: "Open to adults with a developmental disability." Own page: "providing and enhancing literacy skills for adults with developmental disabilities, including the development of necessary skills to eventually attain employment and independence in the community."
+  typical_annual_value_notes: Red Book FEES_FEE: None. Free.
+  application_lifecycle: periodic
+  overview_url: https://lawsonministries.org/d-a-r-e-and-learning-for-life/
+  eligibility_url: https://lawsonministries.org/d-a-r-e-and-learning-for-life/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_graceful_abilities_day (Graceful Abilities Day Program (Grace Anglican Church, Waterdown))
+  program_id: prog_graceful_abilities_day
+  name: Graceful Abilities Day Program (Grace Anglican Church, Waterdown)
+  short_name: Graceful Abilities
+  plain_language_summary: A two-day-a-week day programme for adults with developmental disabilities in Waterdown — Wednesdays and Fridays 9:30 to 4:30, $715 a month, including crafts, weekly outings, transport for outings and a daily snack. It exists because Waterdown families were being sent downtown, and it takes people who need more support than many day programmes will. (905) 689-6715 x83.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Grace Anglican Church, Waterdown (Diocese of Niagara)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Own page: "Graceful Abilities Day Program exists to support adults with developmental disabilities in leading active and fulfilling lives." ⚠ ONE WIDENING TO RESIST: the independent article says "adults with disabilities"; ship the own page's DEVELOPMENTAL gate.
+  typical_annual_value_low: 8580
+  typical_annual_value_high: 8580
+  typical_annual_value_notes: "The fee for Graceful Abilities Day Program is $715 per month for 2 days each week payable on the first day of the month." The annual figures are $715 x 12 as an order of magnitude only — the programme takes week-long breaks at the end of each term, so confirm the billed months. The fee includes crafts and materials, weekly afternoon outings, a monthly full-day outing, transport for outings and a daily snack.
+  application_lifecycle: periodic
+  overview_url: https://www.graceanglicanwaterdown.org/graceful-abilities-day-program
+  apply_url: https://www.graceanglicanwaterdown.org/graceful-abilities-day-program
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_good_shepherd_nonprofit_homes (Good Shepherd Non-Profit Homes (Hamilton) — supportive rental housing)
+  program_id: prog_good_shepherd_nonprofit_homes
+  name: Good Shepherd Non-Profit Homes (Hamilton) — supportive rental housing
+  short_name: Good Shepherd Non-Profit Homes
+  plain_language_summary: Supportive rental housing in Hamilton, applied for on Good Shepherd's own form — not through the City's Access to Housing list. Some Good Shepherd buildings are on the City list and some are not, so you need both applications. The one thing families get wrong: if you need a subsidy you must tick the subsidy box on the form, because a separate subsidy list is kept. Ages 16 and over. 905-525-5188.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Good Shepherd Non-Profit Homes Inc. (Good Shepherd Centres)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household income
+  eligible_diagnosis_categories: physical_disability|mental_health|any
+  diagnosis_gate_notes: ⚠ TWO SOURCES, ONLY ONE HAS A GATE IN IT. The own page DESCRIBES — "Tenants are typically those with mental or physical disabilities and victims of domestic violence" — and "typically" is not a criterion. The directory carries the gate: "Open to all low income applicants, as well as those who have been homeless, who are living with a mental illness and/or physical disabilities, street youth, victims of domestic violence, the frail elderly, and individuals living with HIV/AIDS." Ages 16+.
+  typical_annual_value_notes: Good Shepherd Square is "20% below the average market rental costs... as determined by CMHC" — NOT rent-geared-to-income. The three Good Shepherd Homes sites inside the City's Access to Housing registry ARE RGI. ** THE HIDDEN SECOND LIST: "THERE MAY BE LIMITED SUBSIDIES AVAILABLE. If you require a subsidy, please ensure you have checked off the subsidy box on this application, as a separate subsidy list is maintained." Miss that box and you are on the wrong list.
+  application_lifecycle: one_time
+  overview_url: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/
+  eligibility_url: https://redbook.hpl.ca/node/5146
+  apply_url: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_career_foundation_empowering (Empowering Abilities Program (The Career Foundation, Hamilton))
+  program_id: prog_career_foundation_empowering
+  name: Empowering Abilities Program (The Career Foundation, Hamilton)
+  short_name: Empowering Abilities
+  plain_language_summary: A free ten-week employment programme for people with disabilities at 110 James Street South — job coaching, work placements with wage subsidies, and certifications like SmartServe, Safe Food Handling, WHMIS and First Aid/CPR. The reason to lead with it: the disability is SELF-DISCLOSED. No medical documentation, no ODSP status, no Disability Tax Credit certificate. (905) 667-0321.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: The Career Foundation
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Own site: "Eligible participants must have a self-disclosed disability and be willing to participate in different program elements for up to 10 weeks." ⚠ THE TWO LEGS DISAGREE ON HOW MANY GATES THERE ARE — the Red Book adds "legally entitled to work in Canada" and "little to no recent employment history". Carry all four, attribute the extra two, and A FAMILY WITH A RECENT WORK HISTORY SHOULD ASK RATHER THAN SELF-REJECT.
+  typical_annual_value_notes: Fee: None. What you get, verbatim: "job coaching / work placements / industry-specific certifications / first aid/CPR and WHMIS training / wage subsidies for job placements". Certifications named: Customer Service, Retail Sales & Loss Prevention, SmartServe, Safe Food Handling, WHMIS, First Aid/CPR.
+  application_lifecycle: one_time
+  overview_url: https://careerfoundation.com/programs/eap/
+  apply_url: https://careerfoundation.com/programs/eap/
+  contact_url: https://careerfoundation.com/contact-us/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_goodwill_pathways (Pathways to Employment (Goodwill Industries, Ontario Great Lakes — Hamilton))
+  program_id: prog_goodwill_pathways
+  name: Pathways to Employment (Goodwill Industries, Ontario Great Lakes — Hamilton)
+  short_name: Goodwill Pathways
+  plain_language_summary: A PAID employment programme for people aged 15 to 30 with disabilities or health conditions, from Goodwill's Hamilton Downtown Career Centre at 225 King William Street. Seven weeks of paid training at minimum wage for 150 hours, then a twelve-week job with coaching alongside it. 905-526-8482 ext. 2307; walk-ins Tuesdays and Thursdays 9 to 3.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Goodwill Industries, Ontario Great Lakes
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 15
+  age_max: 30
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "people between 15 and 30 years of age with disabilities or health conditions that make it difficult for them to find work." THE 15-30 BAND IS HARD.
+  typical_annual_value_notes: Fee: None — AND IT PAYS: "It offers 7 weeks of paid employment skills training, where participants earn minimum wage for 150 hours of pre-employment training", plus coaching and mentorship, then "a 12 week employment opportunity" with staff support through the first 12 weeks. ⚠ WAGE INCOME INTERACTS WITH ODSP EARNINGS RULES — flag it, do not compute it. Funded by the Government of Canada.
+  application_lifecycle: one_time
+  overview_url: https://www.goodwillindustries.ca/hamilton-downtown-career-centre/
+  eligibility_url: https://www.goodwillindustries.ca/hamilton-downtown-career-centre/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_osp_west_hamilton (Ontario Structured Psychotherapy — West Region (Hamilton))
+  program_id: prog_osp_west_hamilton
+  name: Ontario Structured Psychotherapy — West Region (Hamilton)
+  short_name: OSP West
+  plain_language_summary: Free publicly funded cognitive behavioural therapy for adults 18+ living in Ontario with anxiety, depression, panic, trauma, phobias or obsessive thoughts — and you can refer yourself, on 1-833-944-9966. Read the exclusions before planning around it; one catches our families in particular, because moderate or severe cognitive impairment is a hard exclusion. There is no walk-in service.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: St. Joseph's Healthcare Hamilton and St. Joseph's Health Care London, with community partners
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: INCLUSION: 18 or older, living in Ontario, needing help with anxiety, stress or worry, feeling down or hopeless, panic attacks, traumatic memories and flashbacks, social anxiety, phobias, or obsessive thoughts. ⚠⚠ THE EXCLUSION LIST IS DECISION-CHANGING AND MUST TRAVEL WITH THE ROW — "OSP will not meet your needs if:" you are in crisis, currently self-harming, have an addiction, have had mania or psychosis in the last 12 months, have an untreated eating or personality disorder, are actively suicidal or attempted suicide in the past six months, or "YOU HAVE MODERATE OR SEVERE COGNITIVE IMPAIRMENT." That last one lands on our population: someone with an intellectual disability and co-occurring anxiety would be turned away at screening. […]
+  typical_annual_value_notes: Free. Verbatim: "provides access to free, evidence-based psychotherapy and related approaches for individuals 18+ with depression, anxiety and anxiety-related concerns". Free publicly funded psychotherapy WITH REAL SELF-REFERRAL is rare and high-value.
+  application_lifecycle: one_time
+  overview_url: https://www.ospwest.ca/locations
+  eligibility_url: https://www.ospwest.ca/refer-yourself-now
+  apply_url: https://www.ospwest.ca/refer-yourself-now
+  contact_url: https://www.stjoes.ca/hospital-services/mental-health-addiction-services/ontario-structured-psychotherapy-program
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_coast_hamilton (COAST — Crisis Outreach and Support Team (Hamilton))
+  program_id: prog_coast_hamilton
+  name: COAST — Crisis Outreach and Support Team (Hamilton)
+  short_name: COAST Hamilton
+  plain_language_summary: Hamilton's 24-hour mental health crisis line and mobile team, run jointly by St. Joseph's Healthcare and Hamilton Police. It serves all ages, children included. Call 905-972-8338 any time. The team will come to a home, workplace, school, coffee shop or any other safe place, in an unmarked car. In their own words: "COAST is not a rapid-response unit. If your situation is a life threatening emergency, please call 911."
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: St. Joseph's Healthcare Hamilton with Hamilton Police Service
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim, and explicitly all ages: "COAST serves all ages from seniors, adults, youth, and children who are in crisis and have a mental health and addiction concern."
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast
+  apply_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_homes_for_special_care_scis (Homes for Special Care — Hamilton, via St. Joseph's Schizophrenia and Community Integration Service)
+  program_id: prog_homes_for_special_care_scis
+  name: Homes for Special Care — Hamilton, via St. Joseph's Schizophrenia and Community Integration Service
+  short_name: Homes for Special Care (Hamilton)
+  plain_language_summary: Residential placement for adults with a serious mental illness in Hamilton and Vineland, coordinated by St. Joseph's Healthcare's Schizophrenia and Community Integration Service at 100 West 5th Street, alongside two Skills Centres where residents build life and social skills. A referral is required — you cannot refer yourself. 905-522-1155 extension 36328.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: St. Joseph's Healthcare Hamilton — Schizophrenia and Community Integration Service (SCIS)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Eligibility - Population(s) Served: Adults with a serious mental illness." Areas Served: "Vineland and Hamilton".
+  typical_annual_value_notes: Cost is not stated on either source.
+  application_lifecycle: one_time
+  overview_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/schizophrenia-community-integration-service-scis-
+  eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=179561
+  contact_url: https://www.hnhbhealthline.ca/displayService.aspx?id=179561
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cmha_community_enrichment (Community Enrichment Services (CMHA Hamilton))
+  program_id: prog_cmha_community_enrichment
+  name: Community Enrichment Services (CMHA Hamilton)
+  short_name: CMHA Community Enrichment
+  plain_language_summary: Free long-term intensive case management and counselling for Hamilton residents 16 and over with a serious mental illness, including where a substance use or gambling disorder sits alongside it. You need a diagnosis from your family doctor or psychiatrist. Referrals go through IntAc on 905-528-0683 — anyone can refer, including the person themselves or a family member — and taking part is voluntary.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Canadian Mental Health Association, Hamilton Branch
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Individuals 16 years of age and older, with a diagnosis of a serious mental illness/concurrent disorder from their family physician or psychiatrist, who live in the City of Hamilton." THE DIAGNOSIS MUST COME FROM A PHYSICIAN OR PSYCHIATRIST — a real gate, not a formality.
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://cmhahamilton.ca/programs-services/community-enrichment-services/
+  eligibility_url: https://redbook.hpl.ca/node/28051
+  apply_url: https://cmhahamilton.ca/intac/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cmha_baldwin_housing (Baldwin Housing and Community Support Program (CMHA Hamilton))
+  program_id: prog_cmha_baldwin_housing
+  name: Baldwin Housing and Community Support Program (CMHA Hamilton)
+  short_name: CMHA Baldwin Housing
+  plain_language_summary: Free supportive housing in Hamilton for people 16 and over with a serious mental illness who do not need 24-hour support. Three conditions decide whether you can apply, and a family that does not know them applies and is refused: no round-the-clock support needs, an existing clinical support system, and any history of drug or alcohol abuse must be in treatment. 905-521-0090.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Canadian Mental Health Association, Hamilton Branch
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim, and all three gates are in one sentence: "Open to Hamilton residents age 16 and older with serious mental illness who don't require 24-hour support. All residents must have a clinical support system such as a doctor, psychiatrist, or social worker, and those with a history of drug/alcohol abuse must be involved in a recognized treatment program."
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://redbook.hpl.ca/node/39031
+  eligibility_url: https://redbook.hpl.ca/node/39031
+  apply_url: https://cmhahamilton.ca/
+  contact_url: https://cmhahamilton.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cmha_mh_justice_housing (Mental Health and Justice Housing Support Services (CMHA Hamilton))
+  program_id: prog_cmha_mh_justice_housing
+  name: Mental Health and Justice Housing Support Services (CMHA Hamilton)
+  short_name: CMHA MH & Justice Housing
+  plain_language_summary: Free housing support for Hamilton residents 16 and over with a serious mental illness who are currently involved with the criminal justice system and assessed as low risk. It is a narrow door and a family would never infer it exists. CMHA Hamilton, 905-521-0090.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Canadian Mental Health Association, Hamilton Branch
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Hamilton residents 16 years of age or older with a serious mental illness, who are currently involved with the criminal justice system and deemed low risk." BOTH the justice-involvement AND the low-risk assessment are gates.
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://redbook.hpl.ca/node/28131
+  eligibility_url: https://redbook.hpl.ca/node/28131
+  apply_url: https://cmhahamilton.ca/
+  contact_url: https://cmhahamilton.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cmha_mh_court_support (Mental Health Court Support Services (CMHA Hamilton))
+  program_id: prog_cmha_mh_court_support
+  name: Mental Health Court Support Services (CMHA Hamilton)
+  short_name: CMHA Court Support
+  plain_language_summary: Free court-based support for people with a serious mental illness who become involved in the criminal justice system in Hamilton. It has its own phone number rather than going through the branch line: 905-645-5252 extension 3662. Eligibility varies by programme, so call and ask.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Canadian Mental Health Association, Hamilton Branch
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Program is designed for individuals with a serious mental illness who become involved in the criminal justice system. Eligibility varies by program, contact for details."
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: one_time
+  overview_url: https://redbook.hpl.ca/node/28136
+  eligibility_url: https://redbook.hpl.ca/node/28136
+  contact_url: https://cmhahamilton.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_barrett_centre_crisis (Barrett Centre for Crisis Support Services (Good Shepherd Centres))
+  program_id: prog_barrett_centre_crisis
+  name: Barrett Centre for Crisis Support Services (Good Shepherd Centres)
+  short_name: Barrett Centre
+  plain_language_summary: Hamilton's free 24-hour crisis service for people 16 and over in a mental health or substance use crisis who do not need a hospital stay — a crisis line, in-person counselling, and short-stay crisis beds, 365 days a year, all genders. Crisis line 905.529.7878 or 1.844.777.3571. Check first: the directory records that overnight guests must be able to care for themselves physically or have supports in place.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Good Shepherd Centres
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Own site: "individuals who are experiencing a mental health and/or substance use crisis and who do not require a hospital stay. We serve all genders, 16 years of age or older... available 24 hours a day, 365 days a year." ⚠ AN ACCESSIBILITY GATE THAT IS NOT ON THE ORGANISATION'S OWN PAGE, carried ATTRIBUTED to the directory: "People who stay overnight at Barrett Centre must be able to physically care for themselves or have supports in place."
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/
+  apply_url: https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pcmh_hamilton_peer_support (Hamilton Peer Support Chapter — Parents for Children's Mental Health)
+  program_id: prog_pcmh_hamilton_peer_support
+  name: Hamilton Peer Support Chapter — Parents for Children's Mental Health
+  short_name: PCMH Hamilton chapter
+  plain_language_summary: A free monthly virtual meeting for parents and caregivers of children and youth with mental health challenges — first Wednesday of the month, 7:00 to 8:30pm. It is for you, not for your child. Register online or email hamilton@pcmh.ca. There is no phone number published anywhere, so email is the only way in.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Parents for Children's Mental Health (PCMH)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Verbatim: "Open to all parents and caregivers of children with mental health challenges." The gate is the caregiving relationship, not a diagnosis.
+  typical_annual_value_notes: Fee: None.
+  application_lifecycle: periodic
+  overview_url: https://family.cmho.org/find-a-peer-support-chapter/
+  eligibility_url: https://redbook.hpl.ca/node/37811
+  apply_url: https://family.cmho.org/find-a-peer-support-chapter/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_rainbows_end_work (Rainbow's End Community Development Corporation — jobs and volunteer roles)
+  program_id: prog_rainbows_end_work
+  name: Rainbow's End Community Development Corporation — jobs and volunteer roles
+  short_name: Rainbow's End
+  plain_language_summary: Real paid work in Hamilton, not a job-search service. Rainbow's End runs five social enterprises — Mow-Town lawn care, Colours Cafe, the Clean-up Crew, Pins 'n Needles sewing and Get R.E.A.L general labour — and gives priority to applicants with lived experience of mental illness. Apply by emailing a cover letter and resume; you can also apply to join the board. Free to apply. 905-667-1840.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Rainbow's End Community Development Corporation
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: A PRIORITY RULE, NOT AN EXCLUSION. Verbatim: "Open to all, applicants who have lived experience of mental illness will be given priority." Confirmed first-party: "Rainbow's End prioritizes applications to work from people who have lived experience of mental illness."
+  typical_annual_value_notes: Fee: None to apply — and the positions are PAID WORK. ⚠ Employment income interacts with ODSP earnings rules; flag, do not compute.
+  application_lifecycle: one_time
+  overview_url: https://rainbowsend.ca/work-volunteer-opportunities/
+  eligibility_url: https://redbook.hpl.ca/node/38426
+  apply_url: https://rainbowsend.ca/work-volunteer-opportunities/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cnib_dbcs_intervenor_hamilton (Intervenor Services (CNIB Deafblind Community Services, Hamilton))
+  program_id: prog_cnib_dbcs_intervenor_hamilton
+  name: Intervenor Services (CNIB Deafblind Community Services, Hamilton)
+  short_name: DBCS Intervenor Services
+  plain_language_summary: Free intervenor support for Deafblind adults 18 and over, delivered from 565 Sanatorium Road in Hamilton. An intervenor is the person who makes the world reachable — relaying what is happening and helping you act on it. Call 905-688-0022 extension 5333 to start an eligibility assessment. There is a separate emergency line, 1-855-862-6001, and that is the number that matters in a crisis.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: CNIB Deafblind Community Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Own site: "Our intervenor services are available to Deafblind adults who are at least 18 years old" who live in Ontario, Saskatchewan or British Columbia. THE 18 FLOOR IS HARD ON BOTH SOURCES.
+  typical_annual_value_notes: Red Book Fee: None. Free.
+  application_lifecycle: one_time
+  overview_url: https://www.deafblindservices.ca/programs-and-services/intervenor-services/
+  apply_url: https://www.deafblindservices.ca/programs-and-services/intervenor-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_vlrc_hamilton (Vision Loss Rehabilitation Services — Hamilton (Vision Loss Rehabilitation Canada))
+  program_id: prog_vlrc_hamilton
+  name: Vision Loss Rehabilitation Services — Hamilton (Vision Loss Rehabilitation Canada)
+  short_name: VLRC Hamilton
+  plain_language_summary: Free rehabilitation from certified specialists for people living with vision loss — learning to move around safely, manage daily tasks and use low-vision aids. The Hamilton clinic is at 565 Sanatorium Road, Unit 207. It is APPOINTMENT ONLY, not a walk-in office, Monday to Friday 8:30 to 4:30. Call 1-844-887-8572; you can refer yourself.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Vision Loss Rehabilitation Canada
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Red Book: "Open to all visually impaired individuals. Volunteers of any age are welcomed." ⚠ DO NOT DERIVE A CLIENT AGE BAND FROM THAT SECOND SENTENCE — it is about VOLUNTEERS. VLRC does serve children, but that fact must come from a services page, not this field.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://visionlossrehab.ca/en/locations
+  eligibility_url: https://redbook.hpl.ca/node/25976
+  apply_url: https://visionlossrehab.ca/en/locations
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cnib_card (CNIB Card)
+  program_id: prog_cnib_card
+  name: CNIB Card
+  short_name: CNIB Card
+  plain_language_summary: An identity card for people who are legally blind, widely accepted as proof for concessions. It costs $10 and needs a colour passport-style photo from the last six months. The trap is which number to call: a NEW card goes through Vision Loss Rehabilitation Canada, 1-844-887-8572, but RENEWALS and replacements go through CNIB, 1-800-563-2642. There is no online payment option.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: CNIB Foundation (issuer), with Vision Loss Rehabilitation Canada as the application channel
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: A hard clinical threshold: "You're eligible for a CNIB card if you are legally blind, meaning: Your visual acuity is 20/200 or less in both eyes after correction, and/or [a visual field of 20 degrees or narrower]." Low vision below that threshold does not qualify.
+  typical_annual_value_notes: The card COSTS $10. ⚠ PAYMENT METHODS DIFFER BETWEEN APPLY AND RENEW AND THERE IS NO ONLINE OPTION — new: "payable by cheque, money order or credit card"; renew: "payable by credit card, visa debit, cheque, or money order". Also required: "A colour passport-style photo taken within the last six months."
+  application_lifecycle: periodic
+  overview_url: https://www.cnib.ca/en/cnib-card?region=on_west
+  apply_url: https://www.cnib.ca/en/cnib-card?region=on_west
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mohawk_deaf_empowerment (Deaf Empowerment Program (Mohawk College))
+  program_id: prog_mohawk_deaf_empowerment
+  name: Deaf Empowerment Program (Mohawk College)
+  short_name: Mohawk Deaf Empowerment
+  plain_language_summary: Free college-preparation upgrading taught in American Sign Language at Mohawk College's Fennell campus — a genuine post-secondary route for a Deaf adult, at no cost. Four things all have to be true: you are Deaf, deafened or hard of hearing; you can communicate in ASL; you are 19 or older; and you are a Canadian citizen, permanent resident or protected person. 905-575-2029, dep@mohawkcollege.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Mohawk College
+  program_type: education
+  acquisition_model: entitlement
+  age_min: 19
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: ALL FOUR PARTS BIND: "Applicants must be: Deaf, deafened, or hard of hearing; Able to communicate using American Sign Language (ASL); 19 years of age or older; A Canadian Citizen, Permanent Resident, or Protected Person in Canada". ⚠ THE ASL REQUIREMENT EXCLUDES A DEAF YOUNG ADULT WHO DOES NOT SIGN, and the status clause is the second most likely disqualifier.
+  typical_annual_value_notes: Red Book Fee: None. Free. Languages of delivery: ASL and English.
+  application_lifecycle: periodic
+  overview_url: https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program
+  apply_url: https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dsah_owls (O.W.L.S. and Owlets (Down Syndrome Association of Hamilton))
+  program_id: prog_dsah_owls
+  name: O.W.L.S. and Owlets (Down Syndrome Association of Hamilton)
+  short_name: O.W.L.S. and Owlets
+  plain_language_summary: A free speech-and-language-led literacy programme for people with Down syndrome of all ages, run by DSAH. Owlets, for ages 0 to 8, works through signs, stories and songs — and siblings and caregivers are explicitly welcome, which matters if you have two children. O.W.L.S., for ages 8 and up, runs Thursday evenings and is CURRENTLY WAITLISTED, so what you join is the queue. Email contactus@dsah.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Down Syndrome Association of Hamilton
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: "O.W.L.S. is a literacy and SLP led speech program for individuals with Down syndrome of all ages." Two streams: OWLETS, ages 0-8, "early literacy and communication skill building" through signs, stories and songs; O.W.L.S., "a registered program for ages 8 and older."
+  typical_annual_value_notes: Verbatim: "Thanks to our generous donors, we provide this program free to our members." Membership itself is free for adults with Down syndrome and $25 a year for families — see loc_dsah.
+  application_lifecycle: periodic
+  overview_url: https://dsah.ca/owls/
+  apply_url: https://dsah.ca/owls/
+  contact_url: https://dsah.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dsah_club_gain (Club GAIN Dances (Down Syndrome Association of Hamilton))
+  program_id: prog_dsah_club_gain
+  name: Club GAIN Dances (Down Syndrome Association of Hamilton)
+  short_name: Club GAIN
+  plain_language_summary: A supervised social dance night at Delta United Church on Ottawa Street South, $6 at the door, for people aged 14 and over with developmental disabilities. Although DSAH runs it, you do not need to have Down syndrome — it is open to developmental disabilities generally. 905-383-9784 or clubgain2013@gmail.com.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Down Syndrome Association of Hamilton
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 14
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim: "Open to all people ages 14 and older with developmental disabilities." ⚠ DESPITE BEING A DSAH PROGRAMME THE GATE IS DEVELOPMENTAL DISABILITIES GENERALLY, NOT DOWN SYNDROME — a wider door than the host organisation implies. DO NOT NARROW IT.
+  typical_annual_value_low: 6
+  typical_annual_value_high: 6
+  typical_annual_value_notes: $6 admission.
+  application_lifecycle: periodic
+  overview_url: https://dsah.ca/club-gain/
+  eligibility_url: https://redbook.hpl.ca/node/35696
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_hamilton_challenger_sports (Hamilton Challenger Sports Association)
+  program_id: prog_hamilton_challenger_sports
+  name: Hamilton Challenger Sports Association
+  short_name: Challenger Sports
+  plain_language_summary: Year-round adapted sport for youth and adults with disabilities in Hamilton — baseball $120 for the season, off-season programs $100. Contact is by email only: hcba.connect@outlook.com. 558 Upper Gage Avenue.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Hamilton Challenger Sports Association
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Red Book 31021: "Open to youth and adults with disabilities." Own site: "a program for players with special needs". No numeric age band is published.
+  typical_annual_value_low: 100
+  typical_annual_value_high: 120
+  typical_annual_value_notes: Baseball $120; off-season programs $100.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://hamiltonchallengersports.ca/
+  amount_url: https://redbook.hpl.ca/node/31021
+  eligibility_url: https://redbook.hpl.ca/node/31021
+  apply_url: https://hamiltonchallengersports.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_tead_therapeutic_riding (TEAD Therapeutic Riding Centre (Mount Hope))
+  program_id: prog_tead_therapeutic_riding
+  name: TEAD Therapeutic Riding Centre (Mount Hope)
+  short_name: TEAD
+  plain_language_summary: Therapeutic riding at a farm in Mount Hope, inside the City of Hamilton, for people with physical, cognitive or emotional challenges — more than 120 riders. It also delivers OT, speech therapy and psychotherapy alongside riding. Fees are not published. There is a subsidy, but it is not always available and you must apply before registration opens, every session. 905-679-8323 ext. 226.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: TEAD Therapeutic Riding Centre (Equestrian Association for the Disabled)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: need, assessed on TEAD's subsidy form
+  eligible_diagnosis_categories: physical_disability|intellectual_disability|mental_health|any
+  diagnosis_gate_notes: Red Book 36236: "Open to all with physical, cognitive, or emotional challenges." Own programmes page: "more than 120 riders with a disability".
+  typical_annual_value_notes: Fee-based; "fees vary by program, contact for details" and NO FIGURE IS PUBLISHED. ⚠ THE SUBSIDY IS REAL BUT CONDITIONAL AND MUST BE QUOTED: "Occasionally, TEAD is able to offer subsidies to participants in need. Our ability to do this depends on any grants given to us, therefore subsidies are not always available."
+  application_lifecycle: periodic
+  overview_url: https://tead.on.ca/programs
+  amount_url: https://tead.on.ca/subsidies
+  eligibility_url: https://redbook.hpl.ca/node/36236
+  apply_url: https://tead.on.ca/subsidies
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_saltfleet_all_abilities_soccer (Special Needs / All Abilities Program (Saltfleet Stoney Creek Soccer Club))
+  program_id: prog_saltfleet_all_abilities_soccer
+  name: Special Needs / All Abilities Program (Saltfleet Stoney Creek Soccer Club)
+  short_name: Saltfleet All Abilities soccer
+  plain_language_summary: Free year-round soccer in Stoney Creek for children with cognitive and physical disabilities — indoor October to April, outdoor June to August. The club's own words: it "continues to be NO COST to the player". You have to create an online profile to register. info@saltfleetstoneycreeksc.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Saltfleet Stoney Creek Soccer Club
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 3
+  age_max: 14
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|intellectual_disability|developmental_disability
+  diagnosis_gate_notes: ⚠ AN AGE CONFLICT THE ROW RESOLVES BY NAMING ITS SOURCE. Red Book (2026-02-23): "Open to children ages 3-14 years with cognitive and physical disabilities." The club's own page says "youth and young adults with cognitive and physical disabilities" AND PUBLISHES NO NUMERIC BAND. The 3-14 band is carried WITH THE DIRECTORY NAMED; a parent of a 17-year-old should ask rather than self-reject.
+  typical_annual_value_notes: Free — own site verbatim: "this program continues to be NO COST to the player."
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://saltfleetstoneycreeksc.ca/special-needs-program/
+  eligibility_url: https://redbook.hpl.ca/node/39756
+  apply_url: https://saltfleetstoneycreeksc.ca/special-needs-program/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_macwheelers_pace (MacWheelers Exercise Program (McMaster Physical Activity Centre of Excellence))
+  program_id: prog_macwheelers_pace
+  name: MacWheelers Exercise Program (McMaster Physical Activity Centre of Excellence)
+  short_name: MacWheelers
+  plain_language_summary: Supervised exercise at McMaster's PACE centre for adults 18+ with a spinal cord injury — and only a spinal cord injury; a wheelchair user without one is not eligible. Your doctor faxes a referral to 905-525-7629, then a physiotherapist assesses you and builds a programme with one-to-one student volunteers. There are assessment, membership and parking fees. 905-525-9140 x 27223.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: McMaster University — Physical Activity Centre of Excellence (PACE)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: "Adults (18+) with a diagnosis of a spinal cord injury" plus "Medical clearance to exercise (completed physician referral form)". ⚠ AN EXPLICIT EXCLUSION: "the program currently serves only participants who have sustained a spinal cord injury." THIS IS NOT GENERAL ADAPTED EXERCISE — a wheelchair user without an SCI is not eligible.
+  typical_annual_value_notes: "Fees for initial assessment, as well as monthly fees for membership", plus PARKING, which PACE's own reimbursement policy shows is a standing cost. ⚠⚠ CANCELLATION PENALTIES ARE A REAL FINANCIAL RISK: "Cancellations within 48 hours are subject to a $30 charge. No-shows and same day cancellations will be charged 100% of the appointment cost." For a care receiver whose health fluctuates that is decisive. Fees are credited after a full month's absence.
+  application_lifecycle: periodic
+  overview_url: https://pace.mcmaster.ca/programs/macwheelers
+  apply_url: https://pace.mcmaster.ca/programs/macwheelers
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_rhyc_able_sail (Able Sail (Royal Hamilton Yacht Club))
+  program_id: prog_rhyc_able_sail
+  name: Able Sail (Royal Hamilton Yacht Club)
+  short_name: RHYC Able Sail
+  plain_language_summary: Adapted sailing on Hamilton Harbour for people aged 8 and up with a physical or developmental disability, running since 2001. Two things decide whether a family tries it: the first sail is free with no obligation, and parents and caregivers can learn alongside at no extra cost. Wheelchair accessible, with transfer lifts. No electric or sip-and-puff controls. ablesail@rhyc.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Royal Hamilton Yacht Club
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 8
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability|intellectual_disability
+  diagnosis_gate_notes: "for individuals aged 8 and up with physical or developmental disabilities", corroborated independently on Parasport Ontario. No upper age limit. ⚠ THE PUBLISHED LIMIT THAT SAVES A WASTED TRIP: "We do not currently offer electric or sip-and-puff control systems, but we are committed to helping connect individuals with programs across Ontario that do."
+  typical_annual_value_low: 0
+  typical_annual_value_high: 257
+  typical_annual_value_notes: 2026 published fees: Full Season (30 June - 22 August) $257 · Half Season $153 · Single Sail $40 · FREE TRIAL SAIL $0 — "First time participants are welcome to try a free trial sail with no cost or obligation... including sailors who have not participated in at least 2 years!" ** THE CAREGIVER PROVISION: "parents and caregivers to learn alongside participants at no extra cost." ⚠ "Cancelled or missed sessions cannot be refunded."
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.rhyc.ca/able-sail
+  apply_url: https://www.rhyc.ca/able-sail
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_swam_hamilton (S.W.A.M. Hamilton — one-on-one swimming lessons for children with disabilities)
+  program_id: prog_swam_hamilton
+  name: S.W.A.M. Hamilton — one-on-one swimming lessons for children with disabilities
+  short_name: S.W.A.M. Hamilton
+  plain_language_summary: Low-cost one-to-one swimming lessons for children with disabilities, run by McMaster student volunteers at the Boys and Girls Club Hamilton-Halton pool, 45 Ellis Avenue. Thirty minutes a week with the same instructor, no set curriculum. Two things to know: demand often exceeds capacity so a spot is not guaranteed, and this is NOT a Boys and Girls Club programme — do not phone the club. Email hamilton@swamcanada.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: S.W.A.M. Canada — Hamilton chapter (McMaster University)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 3
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|physical_disability|intellectual_disability|developmental_disability|sensory|any
+  diagnosis_gate_notes: Chapter page: "1-on-1 swimming lessons for children with disabilities". National policy page: "open to children and youth (typically ages 3-18) with a wide range of disabilities... ADD & ADHD; Autism spectrum disorder (ASD); Cerebral palsy; Developmental or intellectual disabilities; Down syndrome; Medical conditions that make traditional lessons inaccessible; Physical disabilities; Sensory differences". The band is a guide, not a hard gate.
+  typical_annual_value_notes: ⚠ THE PRICE IS NOT PUBLISHED ANYWHERE. The national page says only "Programs are offered at a low cost (price is chapter dependant)" and the fee is disclosed inside the registration form. DO NOT INVENT ONE — carry it as "low, not published; chapter-dependent; set at registration".
+  application_lifecycle: periodic
+  overview_url: https://www.swamcanada.ca/swam-hamilton
+  eligibility_url: https://www.swamcanada.ca/our-lessons
+  apply_url: https://www.swamcanada.ca/swam-hamilton
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_tetra_hamilton_halton (Tetra Society of North America — Hamilton/Halton Chapter (custom assistive devices))
+  program_id: prog_tetra_hamilton_halton
+  name: Tetra Society of North America — Hamilton/Halton Chapter (custom assistive devices)
+  short_name: Tetra Hamilton/Halton
+  plain_language_summary: Volunteer engineers and skilled builders who design and build custom assistive devices — free for people with a disability, any age, and you refer yourself. The headline: Tetra does not require any written medical information. That makes it a door that is open to a family still waiting on a diagnosis. Call the national line, 1-877-688-8762, or use the Request for Assistance form.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Tetra Society of North America
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ THE HEADLINE FACT: "All ages are eligible for assistance. Clients are assessed individually based on need. Tetra does not require clients to provide written medical information." NO MEDICAL DOCUMENTATION, AND SELF-REFERRAL ACCEPTED.
+  typical_annual_value_notes: Verbatim: "Services are free for people with a disability; donations are appreciated."
+  application_lifecycle: one_time
+  overview_url: https://www.tetrasociety.org/eastern-region/
+  eligibility_url: https://redbook.hpl.ca/node/40171
+  apply_url: https://www.tetrasociety.org/eastern-region/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cancer_assist_equipment_loans (Home Health Equipment Loans (Cancer Assistance Program, Hamilton))
+  program_id: prog_cancer_assist_equipment_loans
+  name: Home Health Equipment Loans (Cancer Assistance Program, Hamilton)
+  short_name: CAP equipment loans
+  plain_language_summary: A free equipment cupboard for people living with cancer in the Greater Hamilton area — wheelchairs, walkers, rollators, commodes, crutches and bath rails, borrowed for as long as you need them, with no limit on how many items and free delivery to your door. It is only for people living with cancer. 905-383-9797 extension 108 or equipment@cancerassist.ca.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Cancer Assistance Program (CAP)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠⚠ A HARD CONDITION GATE THAT MUST NOT BE SOFTENED: "Open to all individuals living with cancer." A HAMILTON FAMILY WHOSE CARE RECEIVER HAS CEREBRAL PALSY CANNOT USE THIS. It is carried because it supplies mobility equipment to people whose cancer has produced a mobility impairment, and IT MUST NEVER BE SURFACED AS A GENERAL EQUIPMENT-LOAN OPTION.
+  typical_annual_value_notes: Verbatim: "CAP carries a variety of home health equipment that are available FREE of charge, for as long as you need it. There is no limit to the number of items you may borrow at any given time and exchanges can be made as many times as needed."
+  application_lifecycle: one_time
+  overview_url: https://cancerassist.ca/services/equipment/
+  apply_url: https://cancerassist.ca/services/equipment/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ancaster_assisted_driving (Assisted Volunteer Driving (Ancaster Community Services))
+  program_id: prog_ancaster_assisted_driving
+  name: Assisted Volunteer Driving (Ancaster Community Services)
+  short_name: Ancaster assisted driving
+  plain_language_summary: Volunteer drivers for Ancaster residents 65 and over OR with a disability. The part worth knowing: it is explicitly the bridge WHILE your DARTS application is going through. There is a nominal fee for gas and mileage, invoiced monthly. Register first with the Program Manager, Kristin Shuttleworth, on 905-648-6675. Passengers must be independently mobile; a wheelchair cannot be carried.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Ancaster Community Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "Ancaster residents who are 65 years or older or have a disability and are in the process of arranging more permanent transportation such as DARTS or have limited or no other means of transportation." EXCLUSIONS: "cognitively sound and independently mobile"; walkers and canes permitted.
+  typical_annual_value_notes: Verbatim: "There is a nominal fee associated with the service in order to help offset the cost of gas, and mileage on the volunteers car." Clients are invoiced monthly. NO FIGURE IS PUBLISHED.
+  application_lifecycle: one_time
+  overview_url: https://ancastercommunityservices.ca/programs-services/assisted-volunteer-driving/
+  eligibility_url: https://redbook.hpl.ca/node/2356
+  apply_url: https://ancastercommunityservices.ca/programs-services/assisted-volunteer-driving/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dundas_assisted_transport (Assisted Transportation Services (Dundas Community Services))
+  program_id: prog_dundas_assisted_transport
+  name: Assisted Transportation Services (Dundas Community Services)
+  short_name: Dundas assisted transportation
+  plain_language_summary: Door-to-door volunteer transport for seniors and people with disabilities who live in Dundas. Book at least a week ahead. Fees vary — ask the office on 905-627-5461. The exclusion that decides eligibility for most of our families is published plainly: NO WHEELCHAIRS, though a collapsible walker or cane can be accommodated.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Dundas Community Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: "Open to seniors and people with disabilities or limited means of transportation who live in Dundas." ⚠⚠ THE EXCLUSION MUST BE ON THE FACE OF THE ROW: "Users must be independently mobile and cognitively sound. No wheelchairs, but collapsible walkers or canes can be accommodated." HARDER THAN EITHER SIBLING SERVICE.
+  typical_annual_value_notes: Verbatim: "Fees vary, please inquire with office." No figure is published.
+  application_lifecycle: one_time
+  overview_url: https://dundascommunityservices.on.ca/assisted-transportation/
+  eligibility_url: https://redbook.hpl.ca/node/2161
+  apply_url: https://dundascommunityservices.on.ca/assisted-transportation/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_glanbrook_assisted_transport (Volunteer-Assisted Transportation (Glanbrook Community Services))
+  program_id: prog_glanbrook_assisted_transport
+  name: Volunteer-Assisted Transportation (Glanbrook Community Services)
+  short_name: Glanbrook assisted transportation
+  plain_language_summary: Volunteer drivers for seniors and people with disabilities in rural Glanbrook and Binbrook — and unlike most such services it is NOT medical-only: a social outing or a grocery run counts. Each ride is a flat $20 home to home, invoiced monthly. The catch is lead time: two to three weeks' notice. 905-692-3464. Passengers must be independently mobile and cognitively alert.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Glanbrook Community Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "Open to seniors and people with disabilities in the Glanbrook area. Passengers must be independently mobile and cognitively alert. Walkers are permitted."
+  typical_annual_value_low: 20
+  typical_annual_value_high: 20
+  typical_annual_value_notes: ⚠ CORRECTION — THE FEE IS A PUBLISHED FLAT RATE, NOT ZONE PRICING. The directory says "Standard prices have been set for local geographic areas in Glanbrook" and gives no figure; the agency's own page says "Each ride is $20.00 from Home to Home." SHIP $20 HOME-TO-HOME, invoiced at month end. ⚠ THE E-TRANSFER ADDRESS ON THEIR PAGE HAS A DOUBLED c — "glanbrookccommunityservices.ca" — reproduced as published, not silently corrected.
+  application_lifecycle: one_time
+  overview_url: https://glanbrookcommunityservices.ca/services/assisted-transportation/
+  apply_url: https://glanbrookcommunityservices.ca/services/assisted-transportation/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ancaster_cs_meals (Meals on Wheels and Frozen Meals (Ancaster Community Services))
+  program_id: prog_ancaster_cs_meals
+  name: Meals on Wheels and Frozen Meals (Ancaster Community Services)
+  short_name: Ancaster meals
+  plain_language_summary: Meals delivered to Ancaster residents, including adults living with a disability — the agency says so in its own eligibility list. Hot meals are $8.75, delivered weekdays 11:00 to 12:30, any combination of days, invoiced monthly; no weekend or holiday delivery and 24 hours' notice to start or cancel. Frozen meals are collected from the office: $7.25 an entree, $3.25 soup, $2.75 dessert. 905-648-6675.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Ancaster Community Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: The hot-meals eligibility list on the agency's own page names our population: "Seniors who are finding it challenging preparing their own meals · Adults who are chronically ill · Adults living with a disability · Adults recovering from surgery or illness · Adults undergoing medical treatment". ⚠ THE FROZEN LINE'S OWN PAGE CARRIES NO DISABILITY CLAUSE — it exists only in the directory, which is why hot and frozen are ONE ROW.
+  typical_annual_value_notes: HOT: $8.75 per meal, invoiced at month end, delivered by volunteers Mon-Fri 11:00-12:30, any combination of days, NO WEEKEND OR HOLIDAY DELIVERY, 24 hours notice to start or cancel; specialty diets "may be accommodated". FROZEN: "$7.25 - Entree only / $3.25 - Soup only / $2.75 - Dessert only", ordered Thursday before 15:00 and collected the following Wednesday at the office. ⚠ NO INCOME SUBSIDY HERE — prog_glanbrook_cs_meals is the Hamilton meals row that carries one.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://ancastercommunityservices.ca/programs-services/meals-on-wheels/
+  apply_url: https://ancastercommunityservices.ca/programs-services/meals-on-wheels/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ddn_healthy_living_fasd (Healthy Living Department, including FASD support (De dwa da dehs nye>s Aboriginal Health Centre))
+  program_id: prog_ddn_healthy_living_fasd
+  name: Healthy Living Department, including FASD support (De dwa da dehs nye>s Aboriginal Health Centre)
+  short_name: De dwa da dehs nye>s Healthy Living
+  plain_language_summary: Culturally grounded support at Hamilton's Indigenous health centre on Main Street East, including programming for children and youth affected by fetal alcohol spectrum disorder or at risk of it — and explicitly for their parents and caregivers too. Free, for First Nations, Métis and Inuit community members living in Hamilton. 905-544-4320.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: De dwa da dehs nye>s Aboriginal Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Ancestry gate plus a disability hook. "Open to all First Nations, Metis, and Inuit community members living in Hamilton." The FASD sub-programme reaches the caregiver too: "children and youth affected by this disorder, those at risk, as well as parents and caregivers". THIS IS THE STRONGER OF HAMILTON'S TWO INDIGENOUS FASD ROUTES for an already diagnosed child, because it is not limited to the prenatal window.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://aboriginalhealthcentre.com/healthy-living-department/
+  eligibility_url: https://redbook.hpl.ca/node/12991
+  apply_url: https://aboriginalhealthcentre.com/healthy-living-department/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ddn_wheels_for_seniors (Wheels for Seniors — medical transportation (De dwa da dehs nye>s Aboriginal Health Centre))
+  program_id: prog_ddn_wheels_for_seniors
+  name: Wheels for Seniors — medical transportation (De dwa da dehs nye>s Aboriginal Health Centre)
+  short_name: Wheels for Seniors
+  plain_language_summary: Free door-to-door transport to medical appointments for Indigenous people — and despite the name it is not only for seniors: the eligibility includes people with early onset aging and people with complex physical disabilities, so an under-65 care receiver can qualify. Give at least 48 hours' notice on 905-544-4320 ext. 234. Call volume means they may not take every request, so have a backup.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: De dwa da dehs nye>s Aboriginal Health Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ THE TITLE SAYS SENIORS AND THE ELIGIBILITY DOES NOT. Own site: "medical transportation to Indigenous Seniors (and those with early on-set aging), as well as those with complex physical disabilities". The under-65 clause is confirmed on the agency's OWN page, not only in the registry — that was the whole question and it is answered.
+  typical_annual_value_notes: Free — and that is the contrast worth carrying, because the carried prog_hamilton_ats_darts charges a fare.
+  application_lifecycle: one_time
+  overview_url: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/
+  apply_url: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_arep_hamilton (Arthritis Rehabilitation and Education Program — Hamilton (Arthritis Society Canada))
+  program_id: prog_arep_hamilton
+  name: Arthritis Rehabilitation and Education Program — Hamilton (Arthritis Society Canada)
+  short_name: AREP Hamilton
+  plain_language_summary: Free arthritis rehabilitation for children and adults, delivered by occupational therapists, physiotherapists and social workers — self-management guidance at home, at work or in the community, a customised plan and group education. Free to Ontario residents with a valid OHIP card, and you can refer yourself. By appointment only, 1-800-321-1433 ext. 3307. There is no Hamilton street address.
+  jurisdiction: local_on
+  serves_municipalities: Hamilton
+  administering_tier: single_tier
+  administering_body: Arthritis Society Canada
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ TAKEN FROM THE SERVICE DESCRIPTION, NOT THE ELIGIBILITY FIELD — SEE NOTES: "Range of services for children and adults with arthritis * the services provided by Occupational Therapists, Physiotherapists and Social Workers include: consultation and guidance on arthritis self-management in the community/home/workplace... customized arthritis service plan; group education". NO numeric age bound is published; juvenile arthritis is explicitly in scope.
+  typical_annual_value_notes: Verbatim: "Free to Ontario residents with a valid OHIP card." A clean, checkable gate.
+  application_lifecycle: one_time
+  overview_url: https://www.hnhbhealthline.ca/displayService.aspx?id=212759
+  eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=212759
+  last_verified_date: 2026-08-20
+  confidence: medium
+
 
 ==============================================================================
 LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
@@ -1720,7 +3076,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (39 rows)
+# local_resources (56 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -1811,7 +3167,7 @@ LOCAL RESOURCES
   phone: 905-528-0281
   overview_url: https://communitylivinghamilton.com/
   contact_url: https://communitylivinghamilton.com/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_ywca_hamilton_dev_services (YWCA Hamilton Developmental Services)
@@ -1857,9 +3213,11 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   service_system_region: Hamilton
   parent_org: The Salvation Army
+  address: 533 Main St E, Hamilton, ON L8M 1H9
+  phone: 905-527-6212
   overview_url: https://lawsonministries.org/
   contact_url: https://lawsonministries.org/
-  last_verified_date: 2026-06-02
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_banyan (Banyan Community Services)
@@ -2391,5 +3749,281 @@ LOCAL RESOURCES
   overview_url: https://sciontario.org/contact-us/regions/
   intake_url: https://sciontario.org/referral
   contact_url: https://sciontario.org/contact-us/regions/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_cschn_hamilton (Centre de santé communautaire Hamilton/Niagara — Hamilton)
+  resource_id: loc_cschn_hamilton
+  name: Centre de santé communautaire Hamilton/Niagara — Hamilton
+  short_name: CSCHN Hamilton
+  plain_language_summary: Hamilton's French-language community health centre, on Barton Street East. Health and social services in French for francophone residents of Hamilton and Niagara — free, no referral needed. Its occupational therapy service is open to francophones who are not patients of the clinic. Call 905-528-0163.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_cschn_ergotherapie
+  address: 1320 Barton St E, Hamilton, ON L8H 2W1
+  phone: 905-528-0163
+  overview_url: https://cschn.ca/apercu-des-services/
+  intake_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_cmha_hamilton (Canadian Mental Health Association, Hamilton Branch)
+  resource_id: loc_cmha_hamilton
+  name: Canadian Mental Health Association, Hamilton Branch
+  short_name: CMHA Hamilton
+  plain_language_summary: Hamilton's CMHA branch, at 131 John Street South: case management, two supportive-housing streams, court support, a peer drop-in and an evening social programme for adults with serious mental illness — all free. Most of it is entered through one door, IntAc, not by calling the programme. 905-521-0090.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_cmha_community_enrichment|prog_cmha_baldwin_housing|prog_cmha_mh_justice_housing|prog_cmha_mh_court_support
+  parent_org: Canadian Mental Health Association
+  address: 131 John Street South, Hamilton, ON L8N 2C3
+  phone: 905-521-0090
+  overview_url: https://cmhahamilton.ca/
+  intake_url: https://cmhahamilton.ca/intac/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_intac_hamilton (IntAc — Intensive Case Management Access Coordination (Hamilton))
+  resource_id: loc_intac_hamilton
+  name: IntAc — Intensive Case Management Access Coordination (Hamilton)
+  short_name: IntAc
+  plain_language_summary: One door into intensive mental-health case management in Hamilton. You do not pick the agency — IntAc's admissions team decides which of three fits, so one referral covers all. In its own words: “Who can refer to IntAc? Anyone! There is no wrong door.” Call 905-528-0683. Not a crisis service; no counselling.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Canadian Mental Health Association, Hamilton Branch
+  address: 131 John St S, Hamilton, ON L8N 2C3
+  phone: 905-528-0683
+  overview_url: https://cmhahamilton.ca/intac/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hpfs (Hamilton Program for Schizophrenia)
+  resource_id: loc_hpfs
+  name: Hamilton Program for Schizophrenia
+  short_name: HPS
+  plain_language_summary: A small Hamilton agency providing psychiatry, case management and peer support to adults with schizophrenia — free, with a Family Association for relatives. One of the three agencies IntAc can place you with. Call 905-525-2832. Its website is not maintained, so confirm anything time-sensitive by phone.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 20 Hughson St S, Suite 405, Hamilton, ON L8N 2A1
+  phone: 905-525-2832
+  overview_url: https://www.hpfs.on.ca/
+  intake_url: https://cmhahamilton.ca/intac/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_stjoes_hearing_clinic (St. Joseph's Healthcare Hearing Aid Clinic)
+  resource_id: loc_stjoes_hearing_clinic
+  name: St. Joseph's Healthcare Hearing Aid Clinic
+  short_name: St. Joe's Hearing Aid Clinic
+  plain_language_summary: A second hospital-based hearing route in Hamilton, in Audiology at St. Joseph's Charlton campus. It is registered with the province's Assistive Devices Program, so it can handle ADP funding paperwork. 905-521-6101 — 50 Charlton Avenue East, Level O, Room D03.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: St. Joseph's Healthcare Hamilton
+  address: 50 Charlton Avenue East, Audiology Dept, Level O, Rm D03, Hamilton, ON L8N 4A6
+  phone: 905-521-6101
+  overview_url: https://data.ontario.ca/dataset/assistive-devices-program-hearing-aids-vendors
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_chs_hamilton (Canadian Hearing Services — Hamilton)
+  resource_id: loc_chs_hamilton
+  name: Canadian Hearing Services — Hamilton
+  short_name: CHS Hamilton
+  plain_language_summary: Hamilton's office of Canadian Hearing Services, on Dundurn Street South. It provides counselling delivered in ASL and LSQ by counsellors who sign, sign-language interpreting, and access to funded hearing and telephone devices. Counselling line 1-877-215-9530; general 1-866-518-0000; info@chs.ca.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Canadian Hearing Services
+  address: 50 Dundurn St S, Unit 119, Hamilton, ON L8P 4W3
+  phone: 1-866-518-0000
+  overview_url: https://www.chs.ca/
+  intake_url: https://www.chs.ca/counselling
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_chha_hamilton (The Canadian Hard of Hearing Association — Hamilton Branch)
+  resource_id: loc_chha_hamilton
+  name: The Canadian Hard of Hearing Association — Hamilton Branch
+  short_name: CHHA Hamilton
+  plain_language_summary: A Hamilton self-help and advocacy group run by people who are hard of hearing or deafened themselves. Its local job is pressing the City on the barriers hearing loss creates, alongside peer support. Membership is open to anyone, so a partner or parent can join. There is a fee. 289-780-CHHA (2442).
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Canadian Hard of Hearing Association
+  phone: 289-780-2442
+  overview_url: https://chha-hamilton.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hbia (Hamilton Brain Injury Association)
+  resource_id: loc_hbia
+  name: Hamilton Brain Injury Association
+  short_name: HBIA
+  plain_language_summary: A Hamilton association for people living with an acquired brain injury and their families. Programs are free unless stated, and you can try them before any intake paperwork. Telephone peer support is explicitly open to unpaid caregivers too. 289-442-4023. The office is in Stoney Creek, part of Hamilton.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: B-20 King Street West, Stoney Creek, ON L8G 1G8
+  phone: 289-442-4023
+  overview_url: https://hbia.ca/
+  intake_url: https://hbia.ca/programs/support-programs
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hiro (Head Injury Rehabilitation Ontario (HIRO))
+  resource_id: loc_hiro
+  name: Head Injury Rehabilitation Ontario (HIRO)
+  short_name: HIRO
+  plain_language_summary: Rehabilitation for adults with an acquired brain injury, from a downtown Hamilton office: a free weekday day programme, free outreach at home or in the community, and residential homes. It reaches well beyond Hamilton — Burlington, Niagara, St. Catharines, Brant and Haldimand-Norfolk. 905-523-8852.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 225 King William St, Suite 508, Hamilton, ON L8R 1B1
+  phone: 905-523-8852
+  overview_url: https://hiro.ca/services/
+  intake_url: https://hiro.ca/services/residential-services/
+  contact_url: https://hiro.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_dsah (Down Syndrome Association of Hamilton)
+  resource_id: loc_dsah
+  name: Down Syndrome Association of Hamilton
+  short_name: DSAH
+  plain_language_summary: Hamilton's parent-led association for people and families affected by Down syndrome. Membership is $25 a year for a family and free for adults with Down syndrome. It runs the O.W.L.S. literacy programme and the Club GAIN dances. The number takes texts as well as calls: 289-200-3786.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  administers_programs: prog_dsah_owls|prog_dsah_club_gain
+  address: 420 Crerar Dr, Hamilton, ON L9A 5K3
+  phone: 289-200-3786
+  overview_url: https://dsah.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hdiwg (Hamilton and District Injured Workers' Group)
+  resource_id: loc_hdiwg
+  name: Hamilton and District Injured Workers' Group
+  short_name: HDIWG
+  plain_language_summary: A free, peer-run group on Barton Street for people disabled or injured at work, and their families. They sit down with you privately, help fill in the forms, and run monthly peer meetings. Not a law firm and not the WSIB — the help between “my claim was denied” and a lawyer. 905-543-9090.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 709 Barton St, Hamilton, ON L8L 3A5
+  phone: 905-543-9090
+  overview_url: https://hdiwg.net/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_beth_tikvah_hamilton (Beth Tikvah Foundation of Hamilton)
+  resource_id: loc_beth_tikvah_hamilton
+  name: Beth Tikvah Foundation of Hamilton
+  short_name: Beth Tikvah Hamilton
+  plain_language_summary: A Hamilton developmental-services agency running group living, intensive support and supported independent living residences, and managing Passport funding. Its homes are Orthodox Jewish and keep kosher — and “one does not have to be Jewish to live or work there”. Residential places come through DSO; for Passport call 905-523-0411 ext. 308.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 1605 Main Street West, Hamilton, ON L8S 1E6
+  phone: 905-523-0411
+  overview_url: https://bethtikvahhamilton.org/
+  intake_url: https://bethtikvahhamilton.org/services/
+  contact_url: https://bethtikvahhamilton.org/about/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_indwell_hamilton (Indwell Community Homes — Hamilton)
+  resource_id: loc_indwell_hamilton
+  name: Indwell Community Homes — Hamilton
+  short_name: Indwell Hamilton
+  plain_language_summary: A Christian charity operating fourteen supportive-housing communities in Hamilton — about 554 apartments — for adults with mental health challenges, with staff support on site. You do not apply to Indwell: seven buildings are on the City's Access to Housing list, and for the rest you join Hamilton's by-name list through a partner agency. 905-529-0454.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 1430 Main St E, Hamilton, ON L8K 1C3
+  phone: 905-529-0454
+  overview_url: https://indwell.ca/housing-programs/
+  intake_url: https://indwell.ca/eoi/
+  contact_url: https://indwell.ca/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_sail_special_needs (S.A.I.L. Special Needs Services)
+  resource_id: loc_sail_special_needs
+  name: S.A.I.L. Special Needs Services
+  short_name: S.A.I.L.
+  plain_language_summary: A private Hamilton and Stoney Creek operator selling respite and day programmes for autistic children, teens and adults and people with developmental disabilities — hourly, daily, overnight or weekend, in your home or at their support home. It also offers Passport brokerage. It is not funded: you pay, or direct Passport money to it. No rates published. 905-979-0307.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 420 Crerar Dr, Hamilton, ON L9A 5K3
+  phone: 905-979-0307
+  overview_url: https://www.sailspecialneedsservices.ca/
+  intake_url: https://www.sailspecialneedsservices.ca/services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_choices_association (Choices Association Inc.)
+  resource_id: loc_choices_association
+  name: Choices Association Inc.
+  short_name: Choices
+  plain_language_summary: A not-for-profit in Dundas providing free supports for adults with a confirmed developmental disability across Dundas, Flamborough and Hamilton — group living, supported independent living, a Host Family programme and two community participation sites. Everything starts with DSO. 905-628-6147.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  address: 459 Ofield Rd S, Dundas, ON L9H 5E2
+  phone: 905-628-6147
+  overview_url: https://www.choicesgroup.org/
+  intake_url: https://www.choicesgroup.org/services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_unique_optimism (Unique Optimism Outdoor and Community Support Services)
+  resource_id: loc_unique_optimism
+  name: Unique Optimism Outdoor and Community Support Services
+  short_name: Unique Optimism
+  plain_language_summary: A small, very active Hamilton operator running paid social and outing programmes for adults with developmental disabilities — an eight-week evening club and outings of three to six people, deliberately low-capacity for people who find crowds hard. Support workers and guardians come free. Prices are published and blocks sell out. 905-746-3841.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  phone: 905-746-3841
+  overview_url: https://www.uniqueoptimism.ca/
+  intake_url: https://www.uniqueoptimism.ca/trailblazersclub
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_adults_in_motion_hamilton (Adults in Motion — Hamilton)
+  resource_id: loc_adults_in_motion_hamilton
+  name: Adults in Motion — Hamilton
+  short_name: Adults in Motion Hamilton
+  plain_language_summary: The Hamilton site of Adults in Motion, a community-based day programme on Main Street East for adults with developmental disabilities who are fairly independent. The first day is free, so you can try it before deciding. Weekdays 8:15 to 3:45. 905-541-3723, hamilton@adultsinmotion.org.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Hamilton
+  parent_org: Adults in Motion
+  address: 627 Main St E, Hamilton, ON L8M 1J5
+  phone: 905-541-3723
+  overview_url: https://adultsinmotion.org/day-programs
   last_verified_date: 2026-08-20
   confidence: high

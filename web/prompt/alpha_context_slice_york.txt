@@ -157,7 +157,7 @@ GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF YORK
 LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
 ==============================================================================
 
-# programs (36 rows)
+# programs (75 rows)
 
 --- prog_york_mobility_on_request (Mobility On-Request Paratransit (York Region Transit))
   program_id: prog_york_mobility_on_request
@@ -964,11 +964,11 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   last_verified_date: 2026-08-20
   confidence: high
 
---- prog_york_windrow_snow_clearing (Snow windrow clearing and snow-removal assistance — York Region's nine municipalities)
+--- prog_york_windrow_snow_clearing (Which York town clears your windrow, and which does not — the nine municipal snow services compared)
   program_id: prog_york_windrow_snow_clearing
-  name: Snow windrow clearing and snow-removal assistance — York Region's nine municipalities
-  short_name: York windrow / snow assistance
-  plain_language_summary: Every one of York's nine towns and cities does something about the ridge of snow the plough leaves across your driveway — but they do four different things, so what to do depends entirely on where you live. In Vaughan every driveway is cleared automatically and free, and there is nothing to apply for. In Richmond Hill it is automatic too, unless you opt out by November 15. In Aurora, Georgina, King, Markham, Newmarket and Whitchurch-Stouffville you have to apply and qualify. In East Gwillimbury the town clears nothing — it gives you $150 back after you hire and pay someone yourself. The gate most families are caught by is not about the disabled person at all: in several towns EVERY adult in the household has to be unable to shovel, so a disabled parent living with a healthy teenager does not qualify. Application windows are short, they do not overlap, and most open in late summer or early fall.
+  name: Which York town clears your windrow, and which does not — the nine municipal snow services compared
+  short_name: York windrow — which town does what
+  plain_language_summary: Every one of York's nine towns and cities does something about the ridge of snow the plough leaves across your driveway, and they do four different things — so the answer depends entirely on where you live, and each town has its own entry in this data with its own rules. In Vaughan every driveway is cleared automatically and free, with nothing to apply for. In Richmond Hill it is automatic too unless you opt out by November 15. In Aurora, Georgina, King, Markham, Newmarket and Whitchurch-Stouffville you apply and qualify. In East Gwillimbury the town clears nothing at all — it gives you $150 back after you have hired and paid a contractor yourself. Two things catch families out everywhere. The gate is usually not about the disabled person: in several towns every adult in the household has to be unable to shovel, so a disabled parent living with a healthy teenager does not qualify. And the application windows are short, they do not overlap, and most of them open in late summer or early autumn — so this is a diary item, not something to sort out when it snows.
   jurisdiction: local_on
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   administering_tier: city
@@ -979,14 +979,11 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|any
-  diagnosis_gate_notes: ⚠ WHOLE-HOUSEHOLD GATES — each town's own sentence, because paraphrase loses the answer. GEORGINA: 'Households are eligible if each person over the age of 12 meets one of the following requirements: 65 years of age or older, or Under 65 years of age and have a formal doctor's note or Functional Abilities Form (FAF) identifying they are unable to shovel snow. Applicants must reapply every year to receive the service.' WHITCHURCH-STOUFFVILLE: 'The Town provides a windrow snow clearing service to seniors and physically challenged residents where there is no able-bodied person living in the household at no cost.' MARKHAM: 'To qualify for this program, all individual(s) residing in the household must be 60 years or older (proof of age is required)' and 'If any members of the household are betwe […]
-  typical_annual_value_notes: Free in every town that clears, EXCEPT Aurora, which charges a $200 non-refundable fee per household. East Gwillimbury pays a $150 grant instead of clearing, and 75 grants are available (the town's own page; a directory record saying 150 is stale).
+  diagnosis_gate_notes: ⚠ THE HOUSEHOLD GATES DIFFER TOWN BY TOWN AND EACH TOWN'S OWN SENTENCE IS ON ITS OWN ROW — paraphrase loses the answer, so read the town's row, not this one. What is true across them: the test is usually applied to EVERYONE in the household, not to the person with the disability, and the age at which another person in the house counts as able-bodied is different everywhere — Georgina 12, Aurora 16, Newmarket 18, Markham 60. Markham's 60 is the only age-60 floor in York and its medical route covers ages 12 to 60, squarely in our population. East Gwillimbury's wording is the narrowest of the nine — 'a permanent physical disability' — and neither adjective may be softened. […]
+  typical_annual_value_notes: Free in every town that clears, with two exceptions that matter to a household budget: Aurora charges a $200 non-refundable fee per household, and East Gwillimbury pays a $150 grant instead of clearing, capped at 75 grants and paid only after the resident has hired and paid a contractor. Newmarket's service is free but capped at 100 approved applicants, first come first served.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
-  eligibility_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
-  alt_action_urls: https://www.king.ca/SnowRemoval|https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/|https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/|https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
-  funding_period_rules: Annual, per municipality, with non-overlapping application windows: King from ~Aug 25 to Oct 24 - Newmarket Sept 1-30 - Aurora Oct 2 to Nov 1 - Richmond Hill opt-out by Nov 15. Georgina requires re-application every year.
+  funding_period_rules: Annual, per municipality, and the windows do not overlap: King about August 25 to October 24 - Newmarket last published September 1-30 - Aurora October 2 to November 1 - Richmond Hill opt-out by November 15. Georgina requires re-application every year. Each town's own row carries its current status.
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1118,6 +1115,1022 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   eligibility_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
   apply_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
   contact_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_vaughan_windrow_clearing (Windrow Clearing (City of Vaughan))
+  program_id: prog_vaughan_windrow_clearing
+  name: Windrow Clearing (City of Vaughan)
+  short_name: Vaughan windrow clearing
+  plain_language_summary: In Vaughan there is nothing to apply for. The City clears the ridge of snow the plough leaves across every driveway in the city, free, automatically, whether or not anyone in the house has a disability. The machines open enough of the driveway entrance for a car to get through — not the whole driveway, and not the smaller ridge left by the sidewalk plough, which is yours to clear. Clearing follows the ploughs and is finished up to four hours after a plough has passed your street. If someone told you Vaughan has no snow help for people with disabilities, they were reading the question too narrowly: Vaughan has no programme keyed to disability because every driveway is already done.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan
+  administering_tier: city
+  administering_body: City of Vaughan — Transportation and Fleet Management Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate of any kind — no diagnosis, no age, no income, no application. Verbatim from the City's own page, loaded in a browser 2026-08-20: 'As part of our winter maintenance efforts, the City offers a windrow-clearing service to all homes in Vaughan.' ⚠ A sweep recorded Vaughan as a VERIFIED ABSENCE because no programme is keyed to disability. That is literally true and it is the wrong caregiver answer. 'No programme keyed to disability' and 'no help available' are different findings and only one of them is an answer.
+  typical_annual_value_notes: Free. No fee and no application.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
+  eligibility_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
+  contact_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_richmondhill_windrow_clearing (Windrow Clearing Program (City of Richmond Hill))
+  program_id: prog_richmondhill_windrow_clearing
+  name: Windrow Clearing Program (City of Richmond Hill)
+  short_name: Richmond Hill windrow clearing
+  plain_language_summary: Richmond Hill clears the plough ridge at the end of more than 50,000 residential driveways automatically and free — you get it unless you deliberately opt out, and the deadline to opt out is November 15 each year. There is no disability test and nothing to apply for. The City aims to clear at least one car width at the curb, starting two hours after the ploughs begin and taking up to 13 hours after the snow stops. Three things can cost you the service on the day: parking on the street, leaving waste bins at the curb on collection day, and anything left at the bottom of the driveway — a vehicle, landscaping, a basketball net, decorative stones — which means the windrow will not be cleared at all.
+  jurisdiction: local_on
+  serves_municipalities: Richmond Hill
+  administering_tier: city
+  administering_body: City of Richmond Hill — winter maintenance
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate. Universal by OPT-OUT: 'The City provides snow windrow clearing service for 50,000+ local, residential driveways.' Like Vaughan, Richmond Hill has no disability-keyed programme because it does not need one.
+  typical_annual_value_notes: Free. Nothing to apply for; opting out is the only action.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
+  eligibility_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
+  contact_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
+  funding_period_rules: Opt-out only, by November 15 each year, and it must be renewed annually.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_newmarket_windrow_pilot (Residential Windrow Opening Pilot Program (Town of Newmarket))
+  program_id: prog_newmarket_windrow_pilot
+  name: Residential Windrow Opening Pilot Program (Town of Newmarket)
+  short_name: Newmarket windrow pilot
+  plain_language_summary: Newmarket is the one York town where the snow programme is means-tested as well as disability-gated, and the one with a hard cap: the first 100 eligible applicants get it and nobody else does. You qualify either as a senior 65 or over with income at or below $23,000 single or $40,000 for a household of two or more, OR as a person with a disability who receives ODSP or a disability amount under the Social Assistance Reform Act. Either way every adult 18 or over in the home must be unable to clear snow. The window is short — the last published one ran September 1 to 30 for the winter that followed — so this is a diary item, not something to look at when it snows. Apply online at heynewmarket.ca/Windrows or on paper at 395 Mulock Drive.
+  jurisdiction: local_on
+  serves_municipalities: Newmarket
+  administering_tier: city
+  administering_body: Town of Newmarket — Public Works Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: low_income_or_senior_or_physical_disability
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: TWO ROUTES, verbatim from the Town's programme page, loaded 2026-08-20: 'Seniors (65 years or older) who demonstrate a financial limitation' — proof of age plus an Income Tax Assessment Notice showing 'income of $23,000 or less' for one person or '$40,000 or less' for a family of two or more; and 'Person with a disability that demonstrates a financial limitation. Must provide one of the following information: Ontario Disability Support Program (ODSP) Or in receipt of disability amounts under the Social Assistance Reform Act'. ⭐ The disability route needs NO income document — ODSP receipt IS the financial test. […]
+  typical_annual_value_notes: Free to the approved applicant, but rationed: 'a maximum of 100 approved applications on a first come, first serve basis'. Service level is about 75% of each residential driveway, with residual snow left on the apron and boulevard.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.heynewmarket.ca/Windrows
+  eligibility_url: https://www.heynewmarket.ca/Windrows
+  apply_url: https://www.heynewmarket.ca/Windrows
+  contact_url: https://www.newmarket.ca/roads-transportation/roads-sidewalks/snow-removal
+  action_url: https://www.heynewmarket.ca/Windrows
+  funding_period_rules: Annual application window; last published September 1-30 for the following winter. Capped at 100 approved applicants, first come first served.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_aurora_windrow_removal (Windrow Removal Program (Town of Aurora))
+  program_id: prog_aurora_windrow_removal
+  name: Windrow Removal Program (Town of Aurora)
+  short_name: Aurora windrow removal
+  plain_language_summary: Aurora will clear the plough ridge at the end of your driveway if you apply and qualify — and it is the only town in York that charges for it: $200 per household, non-refundable. You qualify if you are 65 or over, or if you are under 65 and every single person at the address over 16 is unable to remove snow. Proof is either a provincial disability permit or a note on a doctor's letterhead. The application window is roughly the start of October to the start of November, so it is a diary item. Call Access Aurora at 905-727-1375.
+  jurisdiction: local_on
+  serves_municipalities: Aurora
+  administering_tier: city
+  administering_body: Town of Aurora — Operational Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: ⚠ WHOLE-HOUSEHOLD GATE, verbatim from the Town's page: 'If you are under 65 years of age and all occupants of the address over the age of 16 are unable to remove snow.' Aurora's household floor is 16 — lower than Georgina's 12-and-over rule reads and lower than Newmarket's 18 — so a disabled parent living with a healthy 16-year-old is ineligible. Proof, verbatim: 'The applicant must provide a provincial disability permit or a note from a doctor (on doctors letterhead).'
+  typical_annual_value_notes: ⚠ NOT FREE: '$200 non-refundable fee per household' — the only York windrow service with a charge. Eight of the nine towns charge nothing.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
+  eligibility_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
+  apply_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
+  contact_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
+  funding_period_rules: Annual application window, published as October 2 to November 1.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_georgina_snow_clearing_assistance (Snow Clearing Assistance Program (Town of Georgina))
+  program_id: prog_georgina_snow_clearing_assistance
+  name: Snow Clearing Assistance Program (Town of Georgina)
+  short_name: Georgina snow clearing assistance
+  plain_language_summary: Georgina will clear your windrow free if the whole household qualifies, and you have to apply again every single year — an approval does not carry over. The test is applied to everyone in the house over 12: each of them must be either 65 or over, or under 65 with a doctor's note or a Functional Abilities Form saying they cannot shovel. That means one healthy teenager in the home ends the application. Georgina does not publish a deadline the way most York towns do; its page says to check back in the fall. Call 905-476-4301.
+  jurisdiction: local_on
+  serves_municipalities: Georgina
+  administering_tier: city
+  administering_body: Town of Georgina — Operations Division
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: ⚠ WHOLE-HOUSEHOLD GATE, verbatim and unparaphrased because paraphrase loses the answer: 'Households are eligible if each person over the age of 12 meets one of the following requirements: 65 years of age or older, or Under 65 years of age and have a formal doctor's note or Functional Abilities Form (FAF) identifying they are unable to shovel snow. Applicants must reapply every year to receive the service.' The household floor of 12 is the lowest in York.
+  typical_annual_value_notes: Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
+  eligibility_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
+  apply_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
+  contact_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
+  funding_period_rules: Re-application required every year. No deadline is published on the Town's page.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_king_senior_snow_removal (Senior Snow Removal Assistance Program (Township of King))
+  program_id: prog_king_senior_snow_removal
+  name: Senior Snow Removal Assistance Program (Township of King)
+  short_name: King snow removal assistance
+  plain_language_summary: King's own page will tell you twice that there is no help, and then tell you there is. The sentence 'The Township does not have a windrow clearing program' sits above the one that matters: the Township can provide snow removal services to senior citizens and to people with disabilities. It is not a windrow service — it is assisted snow removal, and you apply. King's window opens earliest in York, historically late August, and runs to late October, so it is the first of the nine to diarise. Call ServiceKING at 905-833-5321.
+  jurisdiction: local_on
+  serves_municipalities: King
+  administering_tier: city
+  administering_body: Township of King — Public Works
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Both sentences are on king.ca/SnowRemoval today and the order on the page is the trap: 'The Township does not have a windrow clearing program' comes first and is about the general population; 'How do I sign up for the Senior Snow Removal Assistance Program? The Township of King can assist by providing services to senior citizens and persons with disabilities' comes after. A caregiver reading top-down concludes no help exists and stops. Lead with the second sentence and explain the first.
+  typical_annual_value_notes: No fee is published on the Township's page.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.king.ca/SnowRemoval
+  eligibility_url: https://www.king.ca/SnowRemoval
+  apply_url: https://www.king.ca/SnowRemoval
+  contact_url: https://www.king.ca/SnowRemoval
+  funding_period_rules: Annual window, historically opening about August 25 and closing about October 24.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_markham_windrow_assistance (Snow Windrow Removal Assistance Program (City of Markham))
+  program_id: prog_markham_windrow_assistance
+  name: Snow Windrow Removal Assistance Program (City of Markham)
+  short_name: Markham windrow assistance
+  plain_language_summary: Markham is the only York municipality that sets its age floor at 60 rather than 65, and that matters: the whole household has to be 60 or over, OR anyone in the house between 12 and 60 has to produce a current doctor's certificate saying they are physically unable to clear snow. So the disability route in Markham covers ages 12 to 60 — squarely the ages most other towns leave out. The City describes the programme as being for disabled and older adults maintaining road access from their driveways. Call 905-477-7000.
+  jurisdiction: local_on
+  serves_municipalities: Markham
+  administering_tier: city
+  administering_body: City of Markham — Operations
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: ⚠ WHOLE-HOUSEHOLD GATE with York's only age-60 floor, verbatim: 'To qualify for this program, all individual(s) residing in the household must be 60 years or older (proof of age is required)' and 'If any members of the household are between the ages of 12 years and 60 years, a current and valid doctor's certificate confirming they are physically unable to clear snow must be provided.' Purpose, verbatim: 'The City of Markham's Snow Windrow Removal Assistance Program is designed to help disabled and older adults (60 years or older) maintain road access from their driveways during the winter season.' Note 'physically unable' — the certificate is about physical capacity.
+  typical_annual_value_notes: No fee is published on the City's page.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
+  eligibility_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
+  apply_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
+  contact_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
+  funding_period_rules: Annual; the City publishes no application window on the winter road services page.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ws_windrow_clearing (Windrow Clearing Service (Town of Whitchurch-Stouffville))
+  program_id: prog_ws_windrow_clearing
+  name: Windrow Clearing Service (Town of Whitchurch-Stouffville)
+  short_name: Whitchurch-Stouffville windrow clearing
+  plain_language_summary: Whitchurch-Stouffville clears windrows free for seniors and for physically challenged residents — but only where there is no able-bodied person living in the household. That single clause is the one that decides most applications, and the Town states it plainly. The Town's page says to check back in the fall for the application, so this is a late-summer diary item. Call (905) 640-1900 or email customer.service@townofws.ca.
+  jurisdiction: local_on
+  serves_municipalities: Whitchurch-Stouffville
+  administering_tier: city
+  administering_body: Town of Whitchurch-Stouffville — Public Works
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|any
+  diagnosis_gate_notes: ⚠ WHOLE-HOUSEHOLD GATE, verbatim: 'The Town provides a windrow snow clearing service to seniors and physically challenged residents where there is no able-bodied person living in the household at no cost.' The Town sets no age for 'able-bodied' — unlike Georgina (12), Aurora (16), Newmarket (18) and Markham (60) — so ask what it means in your household rather than assuming. 'Physically challenged' is the Town's own wording and it points at physical capacity, not at a diagnosis category.
+  typical_annual_value_notes: Free — 'at no cost' in the Town's own sentence.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
+  eligibility_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
+  apply_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
+  contact_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
+  funding_period_rules: Annual; no dated window is published, the Town says to check back in the fall.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_eg_snow_removal_grant (Snow Removal Financial Assistance Program (Town of East Gwillimbury))
+  program_id: prog_eg_snow_removal_grant
+  name: Snow Removal Financial Assistance Program (Town of East Gwillimbury)
+  short_name: East Gwillimbury snow removal grant
+  plain_language_summary: East Gwillimbury is the one York town that clears nothing. It gives you $150 back after you have hired and paid a contractor yourself — so you need the money up front and a contractor you can find. There are only 75 grants. You qualify at 65 or over at the date of application, or as an applicant with a permanent physical disability. Read that wording carefully: it says permanent and it says physical, so a developmental disability or a serious mental illness does not obviously qualify. Call 905-478-4282.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: Town of East Gwillimbury
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ NARROWER THAN 'DISABILITY', verbatim from the Town's page: 'Be 65 years of age or older at the date of application or be an applicant with a permanent physical disability.' Both adjectives are load-bearing and neither may be softened: permanent excludes a temporary injury, physical excludes a developmental or mental-health-only case. This is the narrowest disability wording of the nine York snow programmes.
+  typical_annual_value_low: 150
+  typical_annual_value_high: 150
+  typical_annual_value_notes: '$150 financial grant', and '75 grants are available' — the Town's own page, 2026-08-20. ⚠ A third-party directory record says 150 grants; that figure is stale, take 75. Registries are good evidence of existence and catchment and weak evidence of currency. ⚠ It is a REIMBURSEMENT: the household pays a contractor first and claims afterwards, so a family with no cash to lay out cannot use it.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  amount_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  eligibility_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  apply_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  contact_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  funding_period_rules: Annual; capped at 75 grants of $150, paid after the resident pays a contractor.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_york_child_care_fee_subsidy (Child Care Fee Subsidy — including the exceptional-circumstance (special needs) route (York Region))
+  program_id: prog_york_child_care_fee_subsidy
+  name: Child Care Fee Subsidy — including the exceptional-circumstance (special needs) route (York Region)
+  short_name: York Child Care Fee Subsidy
+  plain_language_summary: Most child-care subsidies require the parent to be working or studying. York's does not have to be. The Region accepts a third reason for needing care: an exceptional circumstance in the child or in the parent — a physical or social/emotional need that requires the child to be in child care. So a parent who is not working because they are caring for a disabled child, or who cannot work because of their own disability, can qualify on that basis alone. Two clocks decide whether you keep it: you have 60 days from applying to upload your Notice of Assessment or Canada Child Benefit notice or the application is declined, and 15 business days to appeal any decision. It is for children under 13 and there is a waitlist. Apply through the Children's Services Portal or call the KIDS Line at 1-888-703-KIDS (5437).
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services (Children's Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⭐ THE DISABILITY DOOR INVERTS THE USUAL RULE, verbatim from york.ca, read 2026-08-20: 'Parents/caregivers must have a need during child care hours due to: Being employed Attending an educational or training program Having an exceptional circumstance (in child or parent) such as a physical or social/emotional need that requires the child to be in child care.' Everywhere else the family needs a job to get child care; here the need can be the disability itself, in EITHER the child or the parent. The Region publishes a matching form on the same page — 'Form CCS 6: Verification for Need for Child Care - Special Needs, Significant Risk or Exceptional Circumstances' (york.ca/media/100431/download). […]
+  typical_annual_value_notes: Income limits published on the page, 2026-08-20: 2 persons $43,000 - 3 $53,000 - 4 $61,000 - 5 $68,000 - 6 $74,500 - 7 $80,500. The daily parent fee comes off the provincial income test and the Region publishes a calculator. Full-day care is subsidised for infants, toddlers and preschoolers; families with school-age children (ages 3.8 to 12) get before/after school care on instructional days plus full days on PA days and school breaks where the child is enrolled year-round.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  amount_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  eligibility_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  apply_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  contact_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  action_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  appeal_window: 15 business days from receiving the decision, using Form CCS 24 (review appeal request).
+  funding_period_rules: Annual eligibility review; income tax return must be filed on time every year. Documents due within 60 days of application or it is declined.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_york_housing_social_work (Housing York Inc. Social Work Program (also called the Social Work Program for Housing York Inc. Residents, and York Region's Community Housing Social Worker Program))
+  program_id: prog_york_housing_social_work
+  name: Housing York Inc. Social Work Program (also called the Social Work Program for Housing York Inc. Residents, and York Region's Community Housing Social Worker Program)
+  short_name: Housing York social work
+  plain_language_summary: If you live in a Housing York Inc. building, the Region has social workers for you — at no cost, with no age limit, and a caregiver can make the referral. They do the work that keeps a tenancy from collapsing: psycho-social assessment, case management, counselling, referrals, and advocating for your physical and mental health needs. They also help with hoarding and clutter, which almost nothing else will touch, and with preventing eviction. One honest boundary, in the Region's own words: someone whose main diagnosis is a severe mental illness may be better served by a mental health case manager. Call 1-877-464-9675 ext. 73433 or email CISS.Intake@york.ca.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services (Housing Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility, verbatim from the Region's own intake form (form 23-2056): 'Households must: Reside in a Housing York Inc. building; Consent to service and participate in service plans.' NO age limit and NO income test — the tenancy is the gate. Disability hook, verbatim: supports offered 'when managing situations, such as: Mental health concerns; Complex family dynamics; Tenant conflict; System navigation; Eviction prevention; Hoarding, clutter, housekeeping', and from the brochure 'Advocating for client needs, including for physical and mental health supports'. […]
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  eligibility_url: https://www.york.ca/media/121771/download?attachment
+  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_york_community_housing_fsw (Community Housing Family Support Worker Program (York Region))
+  program_id: prog_york_community_housing_fsw
+  name: Community Housing Family Support Worker Program (York Region)
+  short_name: York Community Housing FSW
+  plain_language_summary: This is a free benefits-navigator, run by York Region, for households in community housing — and almost nobody knows it exists. The worker helps you apply for tax credits, file taxes, apply for income supports, and get your household expenses down: phone, cable, utilities. They also work on keeping you housed. There is no age limit and no disability requirement. One condition catches people out: the Region's own intake form says the household must NOT be receiving Ontario Works. Call 1-877-464-9675 ext. 73433 or email CISS.Intake@york.ca.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services (Housing Services)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ NO DISABILITY GATE AND NO DISABILITY PROSE — this row is carried because the SERVICE is benefits navigation for households that overwhelmingly include disabled members, not because the programme names disability. Eligibility, verbatim from the Region's intake form (23-2056): 'Households must: Live in York Region; Not receive Ontario Works; Have financial or program navigation concerns; Consent to service.' ⚠ THE CATCHMENT CONTRADICTS ITSELF ACROSS THE REGION'S OWN TWO SOURCES AND IT IS NOT RESOLVED: the web page says the service is for 'individuals and families who live in community housing across York Region'; the intake form says only 'Live in York Region', with no housing condition. That difference decides whether a private-market York family with a disabled member can use it. […]
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  eligibility_url: https://www.york.ca/media/121776/download?attachment
+  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_york_ciss (Client Intervention and Support Services (CISS) — York Region)
+  program_id: prog_york_ciss
+  name: Client Intervention and Support Services (CISS) — York Region
+  short_name: York CISS
+  plain_language_summary: CISS is for people 60 and over, so for most families reading this it will not apply yet — say that first, because the programme's own materials bury the age. For someone who is 60 to 65, it is free in-home help from York Region aimed at delaying or avoiding a move into long-term care: in-home assessment, case management, counselling, referrals, and advocating on the person's behalf. It also names support for family members and caregivers. You must live in York Region and not already be in long-term care. Call 1-877-464-9675 ext. 73433 or email CISS.Intake@york.ca.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region — Community and Health Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 60
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ THE AGE GATE IS THE FIRST FACT, not a footnote, verbatim: 'These services are available to seniors 60 years of age or older who live in York Region.' Against V1's population that leaves a 60-65 sliver in frame and the 0-59 majority out — a row that buries the gate over-promises to almost everyone who reads it. Full eligibility, verbatim from the intake form: 'Households must: Live in York Region; Not live in long-term care; Be 60 years of age or over; Consent to service.' No diagnosis gate.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  eligibility_url: https://www.york.ca/media/104416/download?attachment
+  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_yrdsb_work_experience (Work Experience Program (York Region District School Board))
+  program_id: prog_yrdsb_work_experience
+  name: Work Experience Program (York Region District School Board)
+  short_name: YRDSB Work Experience Program
+  plain_language_summary: This is the first rung of YRDSB's work ladder and the only one with a published age band: 15 to 21. It is for students in Special Education programs in a non-credit Secondary School Community Class, and it gives them hands-on experience in the community with job coaching from school support staff, building communication, independence and work skills. There is no form for a parent to fill in and no central office to phone. The board's own instruction is to speak to the Special Education Department at your local secondary school.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region District School Board — Special Education
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 15
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim from the board's page, © 2026: 'The Work Experience Program provides: an opportunity for students in Special Education Programs to develop communication, independence and work skills in the community - hands-on experience for students (15 to 21 years of age) in non-credit earning Secondary School Community Class - job coaching, by school support staff'. No diagnosis list; the gate is placement in a Special Education program and a non-credit Community Class, which is itself decided by the board's identification process.
+  typical_annual_value_notes: No fee — it is part of the student's school program.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  eligibility_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  apply_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_yrdsb_peak (PEAK — Practical Employment and Academic Knowledge (York Region District School Board))
+  program_id: prog_yrdsb_peak
+  name: PEAK — Practical Employment and Academic Knowledge (York Region District School Board)
+  short_name: YRDSB PEAK
+  plain_language_summary: PEAK is YRDSB's work-placement program for students in their last two years of secondary school: a quarter of the time in class and three quarters on a community work placement, at one of three sites — Thornhill Secondary School, Richmond Green Secondary School and Huron Heights Secondary School. Two things decide whether your child can get in, and neither is obvious. First, families cannot refer: a classroom teacher and the Work Experience Transition Coordinator do it, and the profile has to reach the Student Services Coordinator no later than November 15 for the following school year. Second, the board asks that the student be able to work and travel on transit independently — which rules out a student who needs a support person or door-to-door transport. And the board's two pages do not agree on who qualifies, so ask the school directly rather than reading either one.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region District School Board — Special Education
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability|autism
+  diagnosis_gate_notes: ⚠⚠ THE BOARD CONTRADICTS ITSELF AND BOTH SIDES ARE CARRIED HERE. Its web page says a candidate has 'an identification of a Mild Intellectual Disability or Developmental Disability or Autism'. Its own PEAK brochure PDF says 'Identified with an Intellectual Disability or Autism'. 'Developmental Disability' is on the page and not in the brochure, so a student identified with a Developmental Disability but not an Intellectual Disability qualifies on one board source and not the other. DO NOT PICK A SIDE — name the conflict and send the family to the school to settle it. […]
+  typical_annual_value_notes: No fee — it is part of the student's school program.
+  application_lifecycle: annual
+  overview_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  eligibility_url: https://www2.yrdsb.ca/sites/default/files/2025-01/PEAK%20Brochure.pdf
+  contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  funding_period_rules: Referral profile due to the Student Services Coordinator by November 15 for the following school year.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_yrdsb_ctep (Care and Treatment Education Programs (day treatment) — York Region District School Board)
+  program_id: prog_yrdsb_ctep
+  name: Care and Treatment Education Programs (day treatment) — York Region District School Board
+  short_name: YRDSB CTEP / day treatment
+  plain_language_summary: When a child cannot attend school because their main need is care, treatment or rehabilitation, YRDSB runs classes inside partner agencies and hospitals instead — 28 classrooms at 9 locations, run with 6 agencies, class sizes of 4 to 8, from early primary through grade 12. The board provides transportation and some programs run in the summer. How a child gets in is the part families get wrong. The usual route starts with an In-School Team Meeting and runs through the Principal of Care and Treatment Education Programs on a referral form only staff can reach. Some agencies will also take a referral straight from a parent, but the board does not say which ones. And whichever way the referral goes, admission is the agency's decision, not the board's. Ask through the school, and ask the agency too.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region District School Board with 6 government-approved partner agencies (Section 23)
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|any
+  diagnosis_gate_notes: Verbatim: CTEPs 'are designed to provide critical support to meet the needs of children and youth who cannot attend school due to their primary need for care, treatment and/or rehabilitation'; the placement trigger is 'a student with complex social, emotional and/or medical needs requires the programs and services of accredited government approved Care and Treatment Education Programs'. Ages 'early primary through to grade 12'. No diagnosis list is published — the gate is functional and it is the agency that applies it.
+  typical_annual_value_notes: No fee. Verbatim and worth knowing before you worry about it: 'Transportation Transportation to CTEPs is provided by the Board.' Some programs offer summer programming.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/4-0-Coordination-of-Services
+  eligibility_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/2-8-Special-Education-Placements
+  contact_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/4-0-Coordination-of-Services
+  funding_period_rules: Partner MOUs are renegotiated annually.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_yrdsb_preschool_home_visiting_dhh (Preschool Home Visiting Program, Deaf and Hard of Hearing (York Region District School Board))
+  program_id: prog_yrdsb_preschool_home_visiting_dhh
+  name: Preschool Home Visiting Program, Deaf and Hard of Hearing (York Region District School Board)
+  short_name: YRDSB preschool DHH home visiting
+  plain_language_summary: A school board service for children who are years away from school: from the year your child turns two until they start Year 1 Kindergarten in the year they turn four, a Teacher of the Deaf and Hard of Hearing comes to your home, or to the daycare, and works with you and your child. Very little else in York is delivered at home to a two-year-old. One honest gap: the board does not publish how to get a referral, so you will have to phone and ask — 905-727-0022, or Special.Ed@yrdsb.ca.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Region District School Board — Teachers of the Deaf and Hard of Hearing
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  age_max: 4
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: Age window, verbatim and precise: 'from the year in which a child turns two until Year 1 Kindergarten entry in the year in which a child turns four'. Delivered 'in the home and/or daycare setting' by Teachers of the Deaf and Hard of Hearing. The gate is a hearing loss; the board does not publish an audiological threshold for this preschool service (its identification thresholds apply to school-age placement, not to home visiting).
+  typical_annual_value_notes: No fee.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www2.yrdsb.ca/student-support/special-education
+  eligibility_url: https://www2.yrdsb.ca/student-support/special-education
+  contact_url: https://www2.yrdsb.ca/student-support/special-education
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ycdsb_early_facilitation (Early Facilitation Process — entry to school for preschool children with needs (York Catholic District School Board))
+  program_id: prog_ycdsb_early_facilitation
+  name: Early Facilitation Process — entry to school for preschool children with needs (York Catholic District School Board)
+  short_name: YCDSB Early Facilitation
+  plain_language_summary: If your child has support needs and is starting school for the first time in a York Catholic school, there is a short, specialised transition process for exactly that moment — and there are two ways into it. If an agency is already involved, York Region Early Intervention Services sends a notification form to the board's Coordinator of Special Programs. If no agency is involved, you register at your home school and tick SPECIAL NEEDS on the registration package. Either way you still have to register at the home school yourself. What follows is a consent form, an observation at the Welcome to Kindergarten session, and a Transition to School Action Plan. Interpretation and translation can be arranged at any point.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Catholic District School Board — Student Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 3
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim from the board: 'The York Catholic District School Board, in partnership with key community resources such as Early Intervention Services, has established an Early Facilitation Process. This is a short-term, specialized transition process specifically designed for high-needs preschool children who are enrolling in an elementary school for the first time.' No diagnosis list. Where educational-assistant support is at issue the board applies its own criteria — 'as per board Policy 229, Accommodations for Students with Moderate to Severe Needs' — and an SE5 and IEP are generated.
+  typical_annual_value_notes: No fee.
+  application_lifecycle: one_time
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/
+  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
+  apply_url: https://www.ycdsb.ca/programs-services/special-education/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_kerrys_place_asd_school_support_ycdsb (Kerry's Place York ASD School Support Program (in York Catholic schools))
+  program_id: prog_kerrys_place_asd_school_support_ycdsb
+  name: Kerry's Place York ASD School Support Program (in York Catholic schools)
+  short_name: Kerry's Place ASD school support (YCDSB)
+  plain_language_summary: Any student in a York Catholic school with a confirmed autism diagnosis is eligible for this program — but it is very small, supporting roughly 5 to 7 students at any one time across the whole board, so eligibility and availability are different things. The board's own rule is that a referral should be made once the resources at the school have been used up, or where school and home need to work together on carrying skills across. Ask the school's Student Services team to make the referral.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services, delivered inside York Catholic District School Board schools
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'Any student of the YCDSB with a confirmed diagnosis of ASD is eligible to participate in the program. A referral should be made once resources at the school have been accessed / exhausted and/or a need for school-home collaboration or generalization is required.' A confirmed diagnosis is required; a suspicion is not enough.
+  typical_annual_value_notes: No fee. ⚠ THE CAPACITY IS THE REASON THIS ROW EXISTS, verbatim: the program 'will support approximately 5-7 students at any given time'. Board-wide. Eligibility is broad and access is rationed, and a family should be told both in the same breath.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/
+  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ycdsb_home_instruction (Home Instruction — Special Education (York Catholic District School Board))
+  program_id: prog_ycdsb_home_instruction
+  name: Home Instruction — Special Education (York Catholic District School Board)
+  short_name: YCDSB home instruction
+  plain_language_summary: When a student's medical, mental health or special education needs are too intensive for a full school day, YCDSB can shorten the day or send a qualified teacher to teach the student at home or in the community for up to 10 hours a week. Be clear about what this is: it is discretionary and it is meant to be temporary. The Superintendent decides, the board reviews it with the student and family on an ongoing basis to work out next steps, and where needs cannot be met in the board the student may be referred to a day treatment program instead. It is not an entitlement you can claim and it is not a long-term substitute for school.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Catholic District School Board — Superintendent of Education: Exceptional Learners
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|any
+  diagnosis_gate_notes: Verbatim, and every hedge in it is the board's own: 'The Superintendent of Education: Exceptional Learners may reduce the length of the school day and/or provide home instruction as an interim service for students with intensive needs (i.e., medical, mental health, Special Education) when it is in the student's best interest. The student would receive home instruction for up to 10 hours a week in their home/community setting supported by a qualified teacher. Ongoing check ins/meetings with the student and parent(s)/guardian(s) are required to monitor status and determine next steps.' Note 'may', 'interim' and 'up to' — write it as discretionary and temporary, never as an entitlement.
+  typical_annual_value_notes: No fee. Up to 10 hours a week of teaching, not a full school week.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/
+  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  funding_period_rules: Interim by design; reviewed on an ongoing basis with the student and family.
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ycdsb_dhh_blv_identification (Deaf/Hard of Hearing and Blind/Low Vision identification thresholds (York Catholic District School Board))
+  program_id: prog_ycdsb_dhh_blv_identification
+  name: Deaf/Hard of Hearing and Blind/Low Vision identification thresholds (York Catholic District School Board)
+  short_name: YCDSB DHH / BLV thresholds
+  plain_language_summary: Most eligibility rules are vague. These are numbers, and you can check them against your child's own reports before any meeting. For Deaf and Hard of Hearing, the board wants a permanent hearing loss in one or both ears, mild to profound, confirmed by a clinical audiologist with a recent audiological assessment, plus a CELF-5 Language Battery with the Core Language, Receptive or Expressive Language Index at 70 or below within a 90% confidence level. For Blind and Low Vision, an eye report from an ophthalmologist or optometrist showing visual acuity of 20/70 or less in the better eye after correction, or a visual field of 20 degrees or less, or a progressive eye disease, or Cortical Visual Impairment. If your reports say those things, bring them.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Catholic District School Board — Student Services (Hearing Program and Services; Vision Programs and Services)
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  age_min: 4
+  age_max: 21
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: DEAF AND HARD OF HEARING, verbatim: 'Diagnosis of permanent hearing loss in one or both ears ranging from mild to profound, confirmed by a qualified clinical audiologist with a recent supporting audiological assessment; The CELF-5 Language Battery has been administered ... with the Core Language, Receptive Language Index, and/or Expressive Language Index at 70 or below within a 90% confidence level.' BLIND AND LOW VISION, verbatim: 'An eye report completed by an ophthalmologist or an optometrist which indicates: a visual acuity of 20/70 or less in the better eye after correction; a visual field of 20 degrees or less; any progressive eye disease; Cortical Visual Impairment (CVI) ... requires alternative format(s), rather than conventional print, to access the curriculum ... […]
+  typical_annual_value_notes: No dollar value — this is the gate to in-board Hearing Program and Services and Vision Programs and Services, to Specialist Blind/Low Vision Teachers and Deaf/Hard of Hearing Consultants, and to Specialized Equipment Allocation claims for amplification and FM systems, electronic magnifiers and communication aids.
+  application_lifecycle: one_time
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/
+  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ycdsb_pep (Pathways to EmployABILITY Program (PEP) — York Catholic District School Board)
+  program_id: prog_ycdsb_pep
+  name: Pathways to EmployABILITY Program (PEP) — York Catholic District School Board
+  short_name: YCDSB PEP
+  plain_language_summary: PEP is the York Catholic board's work-experience program for students who need accommodations to get work experience at all. The candidate the board describes is at least 16, usually in non-credit programs, identified with a Mild Intellectual Disability, a Developmental Disability or Autism Spectrum Disorder, interested in work or volunteering as set out in the transition goals in their IEP, and willing to do job readiness and transit training. Two things are worth knowing: the board funds transit to placements and provides pedestrian or transit training so the student can travel safely — so unlike YRDSB's PEAK, independent travel is something PEP teaches rather than requires. Admission is by application through the Itinerant Work Experience Teacher and the Special Education teacher at the school.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Catholic District School Board — Student Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability|autism
+  diagnosis_gate_notes: Verbatim from the board's own PEP flyer: 'Ideal student candidates for the PEP are: at least 16 years old; typically participating in non-credit programs; identified with a Mild Intellectual Disability (MID), Developmental Disability (DD) or Autism Spectrum Disorder (ASD); interested in full or part time work, and/or volunteer work, as noted in their Transition Goals in the IEP; and willing to learn job readiness skills and participate in transit training.' Note 'ideal candidates', not a closed list. Purpose, verbatim: 'PEP is an experiential learning program intended for students with special needs who require accommodations to overcome barriers in accessing work experience opportunities.'
+  typical_annual_value_notes: No fee, and the board names two things it pays for or provides, verbatim: 'Facilitating transportation arrangements to and from the workplace by providing transit and/or pedestrian training to ensure student is able to travel safely' and 'Providing funding for transit as a means to travel to and from the workplace.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_ycdsb_life_after_high_school (Life After High School: Transition Planning Symposium (York Catholic District School Board))
+  program_id: prog_ycdsb_life_after_high_school
+  name: Life After High School: Transition Planning Symposium (York Catholic District School Board)
+  short_name: YCDSB Life After High School symposium
+  plain_language_summary: Once a year, in the spring, the York Catholic board runs an evening for parents and guardians of students with developmental or intellectual disabilities about what happens after high school: post-secondary pathways, community supports, employability skills and future planning. The 2026 edition ran on May 7 from 6 to 9 p.m., so it has already happened this year — watch the board's news page around March for the 2027 date, which is when the announcement went up last time.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  administering_tier: region
+  administering_body: York Catholic District School Board — Student Services
+  program_type: education
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim from the board's own post: the symposium 'is designed for parents/guardians of students with developmental or intellectual disabilities and will provide valuable information on post-secondary pathways, community supports, employability skills, and future planning.' It is for the parents, not the student, and there is no eligibility test to attend.
+  typical_annual_value_notes: No fee published.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  funding_period_rules: Held annually in the spring; the 2026 edition was May 7 and the announcement went up March 23.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ws_assistive_devices (Assistive devices at Town facilities (Town of Whitchurch-Stouffville))
+  program_id: prog_ws_assistive_devices
+  name: Assistive devices at Town facilities (Town of Whitchurch-Stouffville)
+  short_name: Whitchurch-Stouffville assistive devices
+  plain_language_summary: Whitchurch-Stouffville keeps assistive equipment at its own buildings, and for some families it is the difference between using a public facility and staying home: aqua wheelchairs and Hoyer lifts at the Leisure Centre, accessible computer stations with scanners, ZoomText and voice assistive technology plus large print, audiobooks and e-books at the library, magnification sheets at the museum, and assistive hearing devices and large-format documents at the Town offices. There is no central booking line — the Town's instruction is to contact each facility directly. Service animals are welcome in all Town facilities except where the law excludes them, and where they are excluded the Town says it will make other arrangements so you can still take part.
+  jurisdiction: local_on
+  serves_municipalities: Whitchurch-Stouffville
+  administering_tier: city
+  administering_body: Town of Whitchurch-Stouffville
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate and no application. Verbatim: 'We also have several assistive devices available at our facilities to help remove barriers for people with disabilities.'
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
+  eligibility_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
+  contact_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_georgina_base_camp (B.A.S.E. Camp — summer camp for children with disabilities (Town of Georgina))
+  program_id: prog_georgina_base_camp
+  name: B.A.S.E. Camp — summer camp for children with disabilities (Town of Georgina)
+  short_name: Georgina B.A.S.E. Camp
+  plain_language_summary: Georgina runs a specialised summer camp for children 6 to 13 with special needs and disabilities, funded by Canadian Tire Jumpstart. Before you plan around it, read the line the Town publishes about what staff cannot do: they are unable to assist with toileting, medication administration or feeding. For many families that ends it, and it is better to know in May than in July. The other trap is the application window — it is about five days long, opening in late May, and it is not a rolling intake. Sessions have been priced at $125 for a two-day session and $250 for a four-day session. Email inclusion@georgina.ca or call 905-476-4301.
+  jurisdiction: local_on
+  serves_municipalities: Georgina
+  administering_tier: city
+  administering_body: Town of Georgina — Recreation, with funding from Canadian Tire Jumpstart Charities
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 6
+  age_max: 13
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: a 'specialized summer camp program for children with special needs and disabilities, made possible through funding support from Canadian Tire Jumpstart Charities.' Ages 6-13. ⚠⚠ THE NAMED EXCLUSIONS ARE THE WHOLE ANSWER FOR MANY FAMILIES, verbatim: 'staff are unable to assist with toileting, medication administration or feeding.' A camp described as being for children with disabilities that cannot serve a child needing personal care — say it plainly and early.
+  typical_annual_value_low: 125
+  typical_annual_value_high: 250
+  typical_annual_value_notes: Fees as published for the last season: 'Two-day session ... $125 per child - Four-day session - June 29 to July 3 (excluding July 1) | $250 per child'. Confirm the current year's fees when the window opens.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.georgina.ca/inclusion
+  eligibility_url: https://www.georgina.ca/inclusion
+  apply_url: https://www.georgina.ca/inclusion
+  contact_url: https://www.georgina.ca/inclusion
+  funding_period_rules: Annual, with an application window of about five days opening in late May.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_georgina_inclusion_supports (Inclusion supports in recreation — free companion admission, Adaptics and adapted swim (Town of Georgina))
+  program_id: prog_georgina_inclusion_supports
+  name: Inclusion supports in recreation — free companion admission, Adaptics and adapted swim (Town of Georgina)
+  short_name: Georgina inclusion supports
+  plain_language_summary: If someone needs support to take part in a Georgina recreation program, the person supporting them gets in free — the Town calls them a caregiver or volunteer, which is the same thing other towns call a support person, an external support person or, in Aurora, a Mediator. Georgina also runs Adaptics, a sensory drop-in for school-aged children 4 to 14 with no music and minimal noise. One gate nowhere else in York has: adapted swim requires a separate paid Adapted Membership, which you arrange by calling the pool at 905-722-1429. And support cannot be guaranteed unless you ask by May 1 — email inclusion@georgina.ca.
+  jurisdiction: local_on
+  serves_municipalities: Georgina
+  administering_tier: city
+  administering_body: Town of Georgina — Recreation
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Free companion, verbatim: 'Inclusion support: If an individual requires support to participate in recreation activities, a caregiver or volunteer is admitted to the program at no charge.' The test is needing support, not a diagnosis. Adaptics, verbatim: 'Adaptics is a sensory drop-in program for school-aged children (4 - 14yrs) - no music and minimal noise levels.'
+  typical_annual_value_notes: The companion place is free. ⚠ BUT ADAPTED SWIM IS NOT: 'An Adapted Membership is required. Please contact the pool 905-722-1429 for an application.' A separate paid membership gate for adapted swimming appears nowhere else in York and no caregiver would guess it.
+  application_lifecycle: annual
+  overview_url: https://www.georgina.ca/inclusion
+  eligibility_url: https://www.georgina.ca/inclusion
+  apply_url: https://www.georgina.ca/inclusion
+  contact_url: https://www.georgina.ca/inclusion
+  funding_period_rules: Support requests due by May 1 for the season.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_king_inclusion_membership (Inclusion Membership and adaptive equipment (Township of King))
+  program_id: prog_king_inclusion_membership
+  name: Inclusion Membership and adaptive equipment (Township of King)
+  short_name: King Inclusion Membership
+  plain_language_summary: King's Inclusion Membership is free, it is open to non-residents as well as residents, and since January 2026 you cannot sign up for one-to-one support in a Township program without it. Get the order right or it costs you money: the Township's own instruction is not to register for the camp you asked support for until the Township has confirmed the support. Families who book first can lose the fee. The Participant Intake Form is renewed every year. King also lends adaptive equipment — a Hippocampe all-terrain wheelchair for the trails at Cold Creek Conservation Area, free to registered participants, booked ahead through coldcreek@king.ca. Email inclusion@king.ca or call ServiceKING at 905-833-5321.
+  jurisdiction: local_on
+  serves_municipalities: King
+  administering_tier: city
+  administering_body: Township of King — Recreation
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Introducing King Township's Inclusion Membership - a free membership that makes it easier for families and individuals with a disability to access the one-on-one support they need', 'available starting January 5, 2026', and 'The membership is now required for signing up for one-to-one support in a Township program.' It is a gateway: no membership, no one-to-one support. Free to residents AND non-residents, which is rare in York.
+  typical_annual_value_notes: The membership is free and King does not charge the family for one-to-one support. The Hippocampe all-terrain wheelchair is free to registered participants.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.king.ca/Inclusion
+  eligibility_url: https://www.king.ca/Inclusion
+  apply_url: https://www.king.ca/Inclusion
+  contact_url: https://www.king.ca/Inclusion
+  funding_period_rules: Participant Intake Form renewed annually; membership required before requesting one-to-one support.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_aurora_inclusion_services (Inclusion Services and Mediator Passes (Town of Aurora))
+  program_id: prog_aurora_inclusion_services
+  name: Inclusion Services and Mediator Passes (Town of Aurora)
+  short_name: Aurora Inclusion Services / Mediator Passes
+  plain_language_summary: Aurora calls the person who supports you a Mediator, and a Mediator Pass lets them come with you into aquatics, fitness and gymnasium drop-in programs and pay-as-you-go activities at no cost to them. Nobody searching for 'support person' or 'attendant' or 'companion' will find that word, which is why it is worth knowing. Two more things: Aurora's virtual programs are open regardless of whether you have a formal disability, and the Town asks for at least two weeks' notice before a program starts so it can confirm a staff member. The Participant Intake Form is redone at least every two years. An external support person needs a Police Vulnerable Sector Screening. Call Access Aurora at 905-727-1375.
+  jurisdiction: local_on
+  serves_municipalities: Aurora
+  administering_tier: city
+  administering_body: Town of Aurora — Community Services
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Mediator Passes, verbatim: 'Mediator Passes are available to allow the individual requiring support to be accompanied by a Mediator into our Aquatics, Fitness, Gymnasium drop-in programs and pay as you go activities without additional cost to the Mediator.' ⭐ NO DIAGNOSIS REQUIRED FOR THE VIRTUAL PROGRAMS, verbatim: they are open 'regardless of formal disability or not.' The gate for in-person support is needing support, plus the intake form.
+  typical_annual_value_notes: The Mediator's admission is free; the participant pays their own way.
+  application_lifecycle: periodic
+  renewal_interval_years: 2
+  overview_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
+  eligibility_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
+  apply_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
+  contact_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
+  funding_period_rules: Participant Intake Form completed at minimum every two years; two weeks' notice before each program.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_vaughan_medical_waste_exemption (Medical Waste Exemption Program (City of Vaughan))
+  program_id: prog_vaughan_medical_waste_exemption
+  name: Medical Waste Exemption Program (City of Vaughan)
+  short_name: Vaughan medical waste exemption
+  plain_language_summary: If someone in your household has a medical condition that produces extra waste that cannot be recycled — incontinence products, dialysis supplies, ostomy or wound care — Vaughan gives you tags for 20 extra bags or bins a year at no cost. A medical professional signs the form. Two things set it apart from every other programme of its kind in York: applications are accepted all year round, with no window to miss, and the tags are standard City of Vaughan garbage tags, deliberately, so that nothing at your curb tells the street about your family's health. Personal protective equipment is not covered. Call Service Vaughan at 905-832-2281.
+  jurisdiction: local_on
+  serves_municipalities: Vaughan
+  administering_tier: city
+  administering_body: City of Vaughan — Environmental Services
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim from the City's page, loaded in a browser 2026-08-20: 'Does someone in your household have a medical condition that results in additional waste that cannot be recycled?' and 'The form must be signed by a medical professional before it is returned to the City as outlined in the application.' No diagnosis list — the medical professional's signature is the gate. EXCLUSION, verbatim: 'This program excludes personal protective equipment (PPE).'
+  typical_annual_value_notes: 'The program provides garbage tags for 20 additional bags/bins per year at no cost.' Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
+  eligibility_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
+  apply_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
+  contact_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
+  funding_period_rules: Applications accepted year-round; renewed annually.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_aurora_assisted_collection (Assisted Recycling and Garbage Collection (Town of Aurora))
+  program_id: prog_aurora_assisted_collection
+  name: Assisted Recycling and Garbage Collection (Town of Aurora)
+  short_name: Aurora assisted collection
+  plain_language_summary: Aurora will collect your garbage and recycling from where you can manage it rather than from the curb if you cannot get material out there, and it allows extra collection for dialysis waste. It is free and a physician certifies it, with an annual review. The reason most people never find it is not that it is hidden by accident: it lives on the Town's accessibility page, inside a collapsed section, and not on any garbage or recycling page at all. Searching Aurora's waste section will not turn it up. Call Access Aurora at 905-727-1375.
+  jurisdiction: local_on
+  serves_municipalities: Aurora
+  administering_tier: city
+  administering_body: Town of Aurora
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'If you are unable to place your recycling or garbage material at the curb, or require additional collection for dialysis waste you may qualify for the Town of Aurora's assisted collection service.' Two limbs, and they are different: an access limb (you cannot get it to the curb) and a volume limb (dialysis). Physician certification required; annual review. ⚠ THE VOLUME LIMB IS DIALYSIS-ONLY — Aurora has no general medical-waste allowance, unlike Vaughan's 20-bag exemption.
+  typical_annual_value_notes: Free.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.aurora.ca/town-services/accessibility/
+  eligibility_url: https://www.aurora.ca/town-services/accessibility/
+  apply_url: https://www.aurora.ca/town-services/accessibility/
+  contact_url: https://www.aurora.ca/town-services/accessibility/
+  funding_period_rules: Annual review with physician certification.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_eg_accessible_parking_exemption (Accessible Parking Exemption (Town of East Gwillimbury))
+  program_id: prog_eg_accessible_parking_exemption
+  name: Accessible Parking Exemption (Town of East Gwillimbury)
+  short_name: East Gwillimbury accessible parking exemption
+  plain_language_summary: In East Gwillimbury a valid Accessible Parking Permit lets you park in some no-parking areas — and the Town says explicitly that this covers residents OR visitors, which matters if you are driving in for an appointment. Two things it does not do, and both get people ticketed. It does not beat the overnight ban: you still cannot leave a vehicle on the road between 2 and 6 a.m. without an on-street overnight parking permit. And permits are not valid during snow events. The exemption sits inside a one-year parking pilot that began May 1, 2026, so check it again around May 2027. Call 905-478-4282.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: Town of East Gwillimbury — By-law Services
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: The gate is the provincial Accessible Parking Permit, not a Town assessment. Verbatim: 'Accessible Parking Exemption - Residents or visitors with a valid Accessible Parking Permit may park in some no-parking areas.' ⭐ Explicitly NOT resident-gated.
+  typical_annual_value_notes: No fee — the exemption follows the provincial permit.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
+  eligibility_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
+  contact_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
+  funding_period_rules: Inside a one-year parking pilot begun 2026-05-01; re-check around May 2027.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_eg_water_wastewater_deferral (Water and wastewater bill deferral for seniors and low-income households (Town of East Gwillimbury))
+  program_id: prog_eg_water_wastewater_deferral
+  name: Water and wastewater bill deferral for seniors and low-income households (Town of East Gwillimbury)
+  short_name: East Gwillimbury water bill deferral
+  plain_language_summary: East Gwillimbury runs a second deferral that almost nobody knows about. Everyone hears about deferring property tax; the Town also lets eligible households defer the water and wastewater bill. We can tell you it exists, because the Town says so on its own page, and we can tell you where the form is — but we have not read the form's eligibility rules, so do not assume they are the same as the tax deferral's. Ask before you apply. Call 905-478-4282 and ask for the Seniors and Low Income Deferral for water.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: Town of East Gwillimbury — Revenue Services
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: low_income_or_senior_or_physical_disability
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ THE ELIGIBILITY PROSE IS UNREAD AND MUST NOT BE INFERRED. All that is verified is the Town's own sentence: 'The Town also has a similar deferral option for water/wastewater.' The form sits at forms.eastgwillimbury.ca/Taxes_Water_Sewer/Seniors-Low-Income-Deferral-Water-Application and its criteria have not been read by anyone. ⛔ DO NOT COPY THE PROPERTY-TAX DEFERRAL'S RULES ACROSS — that is exactly the mistake the York tax-deferral correction exists to fix, and the tax programme's thresholds, deadline and by-law are its own.
+  typical_annual_value_notes: Not published; a deferral postpones the bill, it does not cancel it.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.eastgwillimbury.ca/en/municipal-services/taxes.aspx
+  apply_url: https://forms.eastgwillimbury.ca/Taxes_Water_Sewer/Seniors-Low-Income-Deferral-Water-Application
+  contact_url: https://www.eastgwillimbury.ca/en/municipal-services/taxes.aspx
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_aurora_pl_accessibility (Visiting Library Service and CELA registration (Aurora Public Library))
+  program_id: prog_aurora_pl_accessibility
+  name: Visiting Library Service and CELA registration (Aurora Public Library)
+  short_name: Aurora PL home delivery / CELA
+  plain_language_summary: Aurora Public Library brings materials to people who are homebound and have no other way of getting them, and it registers people for CELA, the national accessible-format library, which mails audio and braille to your door. One honest caveat about the home-delivery side: it runs on volunteers and the library says so, so it is limited by how many are available rather than guaranteed. CELA registration works on self-identification — if you say you need it, you are eligible. Call 905-727-9494, extension 275 for CELA.
+  jurisdiction: local_on
+  serves_municipalities: Aurora
+  administering_tier: city
+  administering_body: Aurora Public Library
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|physical_disability|any
+  diagnosis_gate_notes: Home delivery gate, verbatim: 'homebound and have no alternative means of obtaining library materials'. CELA gate, verbatim, and it is unusually low: '...self-identify as requiring this service, then you are eligible for CELA registration' — no medical documentation.
+  typical_annual_value_notes: Free. ⚠ RATIONED, NOT GUARANTEED: the library states the Visiting Library Service depends on 'availability of volunteers'. It is not a benefit you can insist on.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.aurorapl.ca/accessibility/
+  eligibility_url: https://www.aurorapl.ca/accessibility/
+  apply_url: https://www.aurorapl.ca/accessibility/
+  contact_url: https://www.aurorapl.ca/accessibility/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_king_library_cela (CELA accessible-format library service (King Township Public Library))
+  program_id: prog_king_library_cela
+  name: CELA accessible-format library service (King Township Public Library)
+  short_name: King Township PL CELA
+  plain_language_summary: King Township Public Library registers residents for CELA, which mails accessible formats — audio, braille, e-text — to your home, and you qualify by saying you need it rather than by proving anything. Be clear about the limit, because it is the whole answer for some families: King does not run a home delivery service. If the problem is a print disability, CELA solves it. If the problem is that you cannot get to the library but read ordinary print, King has nothing for that and the honest answer is to look at a neighbouring system or ask the branch directly.
+  jurisdiction: local_on
+  serves_municipalities: King
+  administering_tier: city
+  administering_body: King Township Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: CELA's self-identification clause, confirmed on King's page: a person who self-identifies as requiring the service is eligible to register. No medical documentation.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.kinglibrary.ca/accessibility
+  eligibility_url: https://www.kinglibrary.ca/accessibility
+  apply_url: https://www.kinglibrary.ca/accessibility
+  contact_url: https://www.kinglibrary.ca/accessibility
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_eg_library_home_service (Home Library Service (East Gwillimbury Public Library))
+  program_id: prog_eg_library_home_service
+  name: Home Library Service (East Gwillimbury Public Library)
+  short_name: East Gwillimbury PL home library service
+  plain_language_summary: East Gwillimbury's home delivery is the most open door of its kind in York and the row must not narrow it: the library asks whether you struggle to get to the library due to any sort of limitation, and names busy families and shift workers alongside anyone who has difficulty making the trip. You do not have to prove a disability, because East Gwillimbury deliberately does not require one. Most York library delivery services gate on disability or being homebound, so a caregiver who assumes they must qualify for something will never ask. Call the Holland Landing Branch at 905-836-6492.
+  jurisdiction: local_on
+  serves_municipalities: East Gwillimbury
+  administering_tier: city
+  administering_body: East Gwillimbury Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⭐ THE GATE IS DELIBERATELY BROAD AND MUST NOT BE NARROWED IN THE ANSWER, verbatim: 'Do you struggle to get to the library due to any sort of limitation?' and 'a convenient solution for busy families, shift workers, or anyone who may have difficulty making a trip to the Library.' No disability, no homebound status, no documentation.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.egpl.ca/services/home-library-service
+  eligibility_url: https://www.egpl.ca/services/home-library-service
+  apply_url: https://www.egpl.ca/services/home-library-service
+  contact_url: https://www.egpl.ca/services/home-library-service
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_georgina_library_vls (Visiting Library Service (Georgina Public Library))
+  program_id: prog_georgina_library_vls
+  name: Visiting Library Service (Georgina Public Library)
+  short_name: Georgina PL visiting library service
+  plain_language_summary: Georgina Public Library delivers to people who cannot visit in person for an extended period because of disability, illness or surgery — note that it is not gated on age, so a 30-year-old recovering from surgery qualifies as much as an older neighbour. There are no fines on the service. One limit worth knowing before you ask: the volunteers are not authorised to drive you to a branch, so this is delivery of materials, not a ride. Call 905-476-5762.
+  jurisdiction: local_on
+  serves_municipalities: Georgina
+  administering_tier: city
+  administering_body: Georgina Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'unable to visit the library in person for an extended period due to disability, illness, or surgery'. Age-open — not a seniors' service, which is how most families read a home-delivery offer.
+  typical_annual_value_notes: Free, and the library publishes that there are 'no fines charged'.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.georginalibrary.ca/services/visiting-library-service/
+  eligibility_url: https://www.georginalibrary.ca/services/visiting-library-service/
+  apply_url: https://www.georginalibrary.ca/services/visiting-library-service/
+  contact_url: https://www.georginalibrary.ca/services/visiting-library-service/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_ws_library_accessibility (Accessible formats and communication supports (Whitchurch-Stouffville Public Library))
+  program_id: prog_ws_library_accessibility
+  name: Accessible formats and communication supports (Whitchurch-Stouffville Public Library)
+  short_name: Whitchurch-Stouffville PL accessibility
+  plain_language_summary: Whitchurch-Stouffville Public Library serves people who are visually impaired or who struggle with reading or language, and it commits to providing accessible formats and communication supports for all library-created documents on request — a broad commitment, and one you can hold them to. What it does not have is home delivery: there is none here. If getting to the branch is the problem rather than reading print, the honest answer is that CELA registration is the only substitute and it does not cover a mobility-only case. Email explore@wsplibrary.ca or call 905-642-7323.
+  jurisdiction: local_on
+  serves_municipalities: Whitchurch-Stouffville
+  administering_tier: city
+  administering_body: Whitchurch-Stouffville Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|any
+  diagnosis_gate_notes: Verbatim: services for people who are 'visually impaired, or struggle with reading or language', and 'accessible formats and communication supports for all Library-created documents upon request'. The second clause has no eligibility test at all — it is on request.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.wsplibrary.ca/accessibility/
+  eligibility_url: https://www.wsplibrary.ca/accessibility/
+  contact_url: https://www.wsplibrary.ca/accessibility/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_newmarket_pl_accessibility (Support-person admission and Visiting Library Service (Newmarket Public Library))
+  program_id: prog_newmarket_pl_accessibility
+  name: Support-person admission and Visiting Library Service (Newmarket Public Library)
+  short_name: Newmarket PL support person / home delivery
+  plain_language_summary: Two things at Newmarket Public Library are worth knowing. If you have a support person, they can attend a library program with you at no extra charge — the same benefit Aurora calls a Mediator Pass and Georgina calls free caregiver admission. And if you cannot come in person, the library will deliver books to your home. Call 905-953-5110 extension 4880.
+  jurisdiction: local_on
+  serves_municipalities: Newmarket
+  administering_tier: city
+  administering_body: Newmarket Public Library
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim, both limbs: 'If you have a support person, that person may attend a program with you at no extra charge.' and 'Visiting Library Service - If you are unable to come to the library in person, we can provide delivery of books to your home.' Neither limb states a diagnosis test.
+  typical_annual_value_notes: Free; the support person's admission costs nothing.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.newmarketpl.ca/services/accessibility
+  eligibility_url: https://www.newmarketpl.ca/services/accessibility
+  contact_url: https://www.newmarketpl.ca/services/accessibility
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- prog_circle_of_care_mow_york (Meals on Wheels (Circle of Care) — five York municipalities)
+  program_id: prog_circle_of_care_mow_york
+  name: Meals on Wheels (Circle of Care) — five York municipalities
+  short_name: Circle of Care Meals on Wheels (York)
+  plain_language_summary: Circle of Care delivers meals in King City, Aurora, Newmarket, Richmond Hill and Vaughan — and only those five, so Markham, Georgina, East Gwillimbury and Whitchurch-Stouffville are not covered. The eligibility is all three things at once, not any one of them: 55 or older with nutritional concerns, AND a physical, emotional, cognitive or developmental disability, AND difficulty shopping or cooking. The age floor is real — this is not a service for a 40-year-old with a disability, and being told otherwise wastes a phone call. Prices are not published; call 416-635-2860 and ask.
+  jurisdiction: local_on
+  serves_municipalities: King|Aurora|Newmarket|Richmond Hill|Vaughan
+  administering_tier: region
+  administering_body: Circle of Care (Sinai Health)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 55
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|mental_health|intellectual_disability|developmental_disability
+  diagnosis_gate_notes: ⚠⚠ THE GATE IS CONJUNCTIVE AND THE 55 FLOOR MUST NEVER BE FLATTENED, verbatim: 'BE 55 OR OLDER with nutritional concerns; HAVE A PHYSICAL, EMOTIONAL, COGNITIVE, OR DEVELOPMENTAL DISABILITY; have difficulty shopping/cooking'. All three, not any. Against V1's population that leaves a 55-to-65 window and nothing below it. A row that drops the floor sends a 40-year-old to a door that will refuse them. ⭐ It passes the disability test because disability is REQUIRED here, not merely tolerated — unlike most meal services, where it appears only in a funder's registry record.
+  typical_annual_value_notes: ⚠ NOT PUBLISHED — the organisation's own instruction is 'Call Circle of Care for list of pricing'. Cost is a phone question and this row does not guess at it.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.circleofcare.com/meals-on-wheels/
+  eligibility_url: https://www.circleofcare.com/meals-on-wheels/
+  apply_url: https://www.circleofcare.com/meals-on-wheels/
+  contact_url: https://www.circleofcare.com/meals-on-wheels/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1306,7 +2319,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (26 rows)
+# local_resources (38 rows)
 
 --- loc_karis (Karis Disability Services)
   resource_id: loc_karis
@@ -1333,7 +2346,7 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
@@ -1693,18 +2706,20 @@ LOCAL RESOURCES
 --- loc_ldays (Learning Disabilities Association of York-Simcoe (LDAYS))
   resource_id: loc_ldays
   name: Learning Disabilities Association of York-Simcoe (LDAYS)
-  short_name: LDAYS (LDAYR)
-  plain_language_summary: The Learning Disabilities Association serving York Region and Simcoe County — information, advocacy and programmes for children and adults with learning disabilities and ADHD, and for their families. It is one of the associations York's Catholic school board names as a resource for parents. ⛔ Its website is ldays.org. […]
+  short_name: LDAYS
+  plain_language_summary: The learning-disabilities association for York Region and Simcoe County. Two things to be straight about: it does NOT fund psychoeducational assessments — it requires one — and its bursary gate is the sharpest here: ADHD alone does not qualify, nor does autism or mild intellectual disability. No Simcoe office; rotating venues. ⛔ Its site is ldays.org, never ldayr.org.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: York Region and Simcoe County
-  address: 9040 Leslie Street, Suite 208, Richmond Hill, ON (as published in YRDSB's family directory; not confirmed on the organisation's own site)
+  address: 9030 Leslie Street, Unit 216, Richmond Hill, ON L4B 1G2
+  phone: 905-884-7933
   overview_url: https://ldays.org/
-  contact_url: https://ldays.org/
+  intake_url: https://ldays.org/programs/
+  contact_url: https://ldays.org/about-us/
   last_verified_date: 2026-08-20
-  confidence: medium
+  confidence: high
 
 --- loc_routes_cc (Routes Connecting Communities (York Region community transportation))
   resource_id: loc_routes_cc
@@ -1773,3 +2788,221 @@ LOCAL RESOURCES
   contact_url: https://cscmonavenir.ca/service-education-specialisee/
   last_verified_date: 2026-08-20
   confidence: high
+
+--- loc_yrdsb_transitions_hub (YRDSB Transitions Hub and Transition Navigators)
+  resource_id: loc_yrdsb_transitions_hub
+  name: YRDSB Transitions Hub and Transition Navigators
+  short_name: YRDSB Transitions Hub
+  plain_language_summary: York Region District School Board keeps one place for everything about transitions — starting Kindergarten, moving between schools, the daily transitions inside a school day, and the big one, adulthood — with staff it calls Transition Navigators. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: York Region District School Board
+  address: 60 Wellington Street West, Aurora, ON L4G 3H2
+  phone: 905-727-0022
+  overview_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
+  intake_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
+  contact_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_ycdsb_seac (YCDSB Special Education Advisory Committee and its York member associations)
+  resource_id: loc_ycdsb_seac
+  name: YCDSB Special Education Advisory Committee and its York member associations
+  short_name: YCDSB SEAC
+  plain_language_summary: The York Catholic board's Special Education Advisory Committee is made up of parent and community associations, and its own page says members are there as a resource for students with exceptional needs, their parents and guardians, schools, educators and the community. That makes the member list a short, board-vetted directory of places to call. […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: school_board
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: York Catholic District School Board
+  address: 320 Bloomington Road West, Aurora, ON L4G 0M1
+  phone: 905-713-1211
+  overview_url: https://www.ycdsb.ca/programs-services/special-education/
+  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_kaylas_childrens_centre (Kayla's Children Centre (Thornhill, Vaughan))
+  resource_id: loc_kaylas_childrens_centre
+  name: Kayla's Children Centre (Thornhill, Vaughan)
+  short_name: Kayla's Children Centre
+  plain_language_summary: Kayla's Children Centre in Thornhill is one organisation doing what usually takes five, for children with disabilities and complex medical needs from six weeks old to 21: a licensed daycare and specialised school, an accredited high school, an on-site therapy clinic with physiotherapy, occupational therapy, speech-language pathology and music therapy, early intervention for infants, overnight and […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Vaughan|Markham|Richmond Hill
+  service_system_region: York Region
+  address: 36 Atkinson Avenue, Thornhill, ON L4J 8C9
+  phone: 905-738-5542
+  overview_url: https://kaylaschildrencentre.org/about/
+  intake_url: https://kaylaschildrencentre.org/therapy-clinic/
+  contact_url: https://kaylaschildrencentre.org/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hope_house_hospice (Hope House Community Hospice (Aurora))
+  resource_id: loc_hope_house_hospice
+  name: Hope House Community Hospice (Aurora)
+  short_name: Hope House Community Hospice
+  plain_language_summary: Hope House is worth knowing about long before anyone is dying. Its caregiver support and bereavement programs are free, you refer yourself, and you do not have to be a client of the hospice to use them. It supports caregivers of all ages, runs a children's grief program called HUUG, and has a service for young caregivers — a group nothing else in this data covers. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: King|Aurora|Richmond Hill
+  service_system_region: York Region
+  address: 15105 Yonge Street, Unit 105, Aurora, ON L4G 1M3
+  phone: 905-727-6815
+  overview_url: https://hopehousehospice.com/how-we-help
+  intake_url: https://hopehousehospice.com/how-we-help
+  contact_url: https://hopehousehospice.com/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_margaret_bahen_hospice (Margaret Bahen Hospice (Newmarket))
+  resource_id: loc_margaret_bahen_hospice
+  name: Margaret Bahen Hospice (Newmarket)
+  short_name: Margaret Bahen Hospice
+  plain_language_summary: Margaret Bahen is a residential hospice in Newmarket that also runs visiting hospice services across the area and partners with five community hospice organisations to deliver palliative care and support groups throughout York Region. If you are comparing residences, one number decides a lot: Margaret Bahen works to roughly a three-month prognosis where Hill House works to one month, so they are n […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  address: Newmarket, ON
+  phone: 905-967-1500
+  overview_url: https://myhospice.ca/
+  intake_url: https://myhospice.ca/community-hospice/
+  contact_url: https://myhospice.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hill_house_hospice (Hill House Hospice (Richmond Hill))
+  resource_id: loc_hill_house_hospice
+  name: Hill House Hospice (Richmond Hill)
+  short_name: Hill House Hospice
+  plain_language_summary: Hill House is a residential hospice for adults, and the number that separates it from the other York residence is the prognosis it works to: about one month, where Margaret Bahen works to about three. Neither website spells that out, so a family comparing the two from their web pages alone would get it wrong. Call 905-737-9308. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Richmond Hill|Markham|Vaughan|Aurora|King
+  service_system_region: York Region
+  address: Richmond Hill, ON
+  phone: 905-737-9308
+  overview_url: https://hillhousehospice.com/
+  intake_url: https://hillhousehospice.com/
+  contact_url: https://hillhousehospice.com/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_hospice_georgina (Hospice Georgina (Sutton West))
+  resource_id: loc_hospice_georgina
+  name: Hospice Georgina (Sutton West)
+  short_name: Hospice Georgina
+  plain_language_summary: Hospice Georgina serves the north end of York Region from Sutton West, and it publishes one sentence that nothing else in this data says: there is no fee for services and you do not need an OHIP card. For a family without status, without coverage, or in the gap between coverages, that removes the question that stops most people from calling. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Georgina|East Gwillimbury
+  service_system_region: York Region
+  address: Unit C, PO Box 721, Sutton West, ON L0E 1R0
+  phone: 905-722-9333
+  overview_url: https://hospicegeorgina.com/
+  intake_url: https://hospicegeorgina.com/
+  contact_url: https://hospicegeorgina.com/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_hospice_vaughan (Cortellucci Hospice Vaughan)
+  resource_id: loc_hospice_vaughan
+  name: Cortellucci Hospice Vaughan
+  short_name: Cortellucci Hospice Vaughan
+  plain_language_summary: Cortellucci Hospice Vaughan fills a gap in York's largest city, which had no hospice at all in earlier sweeps of this landscape. It runs a 12-bed residence and a set of community services that start from diagnosis rather than from the last weeks: a personalised care plan, psychosocial and emotional support, in-home social visits, workshops, and wellness activities including yoga, meditation and re […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Vaughan|King
+  service_system_region: York Region
+  address: 9383 Islington Avenue, Vaughan, ON L4H 3G7
+  phone: 905-850-6266
+  overview_url: https://hospicevaughan.com/
+  intake_url: https://hospicevaughan.com/community-services/
+  contact_url: https://hospicevaughan.com/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_evergreen_hospice_markham (Evergreen Hospice (Markham))
+  resource_id: loc_evergreen_hospice_markham
+  name: Evergreen Hospice (Markham)
+  short_name: Evergreen Hospice
+  plain_language_summary: Evergreen Hospice serves Markham and the surrounding area from 5762 Highway 7. Its illness-support programs are open to people of all ages; its bereavement groups are for adults only, which is a real limit for a family with a grieving child. Evergreen also publishes something useful about the wider picture: there are no hospice residences currently operating in Markham, Stouffville or Thornhill — […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Markham|Whitchurch-Stouffville|Richmond Hill
+  service_system_region: York Region
+  address: 5762 Highway 7, Markham, ON L3P 1A8
+  phone: 905-472-4128
+  overview_url: https://evgcares.org/
+  intake_url: https://evgcares.org/
+  contact_url: https://evgcares.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_bfo_york_region (Bereaved Families of Ontario — York Region)
+  resource_id: loc_bfo_york_region
+  name: Bereaved Families of Ontario — York Region
+  short_name: BFO York Region
+  plain_language_summary: Bereaved Families of Ontario York Region runs individual and group grief support for adults 18 and over, a separate stream for youth 17 to 24, and groups for people 55 and over. Know the gap before you call: there is no children's stream under 17. For a bereaved child in York the routes are Hope House's HUUG program in Aurora or Hospice Georgina, not this organisation. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: Bereaved Families of Ontario
+  address: York Region, ON
+  phone: 1-855-310-2673
+  overview_url: https://bfoyr.com/
+  intake_url: https://bfoyr.com/
+  contact_url: https://bfoyr.com/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_special_olympics_york (Special Olympics Ontario in York Region — York South and Newmarket & Area (York North))
+  resource_id: loc_special_olympics_york
+  name: Special Olympics Ontario in York Region — York South and Newmarket & Area (York North)
+  short_name: Special Olympics York
+  plain_language_summary: Special Olympics Ontario runs through local communities, and York has two: York South, coordinated by Margaret French, and Newmarket & Area, also called York North, coordinated by Leanne Harding. York South's published catchment names Richmond Hill, Markham, Thornhill, King City and Whitchurch-Stouffville — it does not name Vaughan, and yet York South runs bocce at Maple Community Centre in Vaugha […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
+  service_system_region: York Region
+  parent_org: Special Olympics Ontario
+  address: York Region, ON
+  phone: 905-898-1676
+  overview_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
+  intake_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
+  contact_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_islanders_sledge_hockey (Islanders Sledge Hockey Club (Markham / Thornhill))
+  resource_id: loc_islanders_sledge_hockey
+  name: Islanders Sledge Hockey Club (Markham / Thornhill)
+  short_name: Islanders Sledge Hockey
+  plain_language_summary: The Islanders Sledge Hockey Club has been running since 1986 out of the R. J. Clatworthy Arena in Markham, and in its own words it is open to players of all ages, genders and abilities — one of very few adapted sport options in York with no age ceiling. One thing to expect: there is no club phone number. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Markham|Richmond Hill|Vaughan
+  service_system_region: York Region
+  address: R. J. Clatworthy Arena, Markham, ON
+  overview_url: https://islanderssledgehockey.ca/
+  intake_url: https://islanderssledgehockey.ca/
+  contact_url: https://islanderssledgehockey.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium

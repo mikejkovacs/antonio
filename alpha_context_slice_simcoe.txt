@@ -274,7 +274,7 @@ GEOGRAPHY CROSSWALK — COUNTY OF SIMCOE
 LOCAL PROGRAMS — COUNTY OF SIMCOE
 ==============================================================================
 
-# programs (43 rows)
+# programs (97 rows)
 
 --- prog_simcoe_linx_plus (LINX PLUS+ Specialized Accessible Transit (Simcoe County))
   program_id: prog_simcoe_linx_plus
@@ -1421,6 +1421,1196 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   last_verified_date: 2026-08-20
   confidence: medium
 
+--- prog_barrie_visiting_library_service (Visiting Library Service — Barrie Public Library)
+  program_id: prog_barrie_visiting_library_service
+  name: Visiting Library Service — Barrie Public Library
+  short_name: Barrie PL Visiting Library Service
+  plain_language_summary: Free home delivery of library books and audiobooks in Barrie — and one of the very few services here written for the CAREGIVER: you qualify if caring for a disabled or critically ill person keeps you at home. No age condition. You need a Barrie library card, and deliveries depend on volunteers being available.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: Barrie Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Six alternative conditions, any ONE of which qualifies, verbatim: 'not able to leave their home address or senior's residence without assistance · confined to their home due to temporary immobilization because of accident, illness, or surgery · confined to their home seasonally · the parents of multiples · THEY ARE THE PRIMARY CAREGIVER OF A DISABLED OR A CRITICALLY ILL INDIVIDUAL, AND ARE THEREFORE UNABLE TO LEAVE THEIR HOME · physically unable to choose and/or transport library materials.' No age condition appears in the list.
+  typical_annual_value_notes: Free. The library is fine-free — 'we no longer have late fees'.
+  application_lifecycle: one_time
+  overview_url: https://www.barrielibrary.ca/services/visiting-library-service
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_barrie_library_sensory_kits (Sensory Support Kits (Library of Things) — Barrie Public Library)
+  program_id: prog_barrie_library_sensory_kits
+  name: Sensory Support Kits (Library of Things) — Barrie Public Library
+  short_name: Barrie PL Sensory Support Kits
+  plain_language_summary: Borrow an Autism Canada sensory kit from Barrie Public Library for three weeks, free, on a library card — noise-reducing ear covers, fidget items and tinted safety glasses. You can put one on hold and pick it up at any Barrie branch.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Oro-Medonte
+  administering_tier: single_tier
+  administering_body: Barrie Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|any
+  diagnosis_gate_notes: No gate — a library card is the only condition. The kit's stated purpose, verbatim 2026-08-20: 'Developed by Autism Canada, Sensory Support Kits are designed to support those on the Autism Spectrum by offering a selection of sensory and tactile items for self-regulation, comfort and to stimulate learning.'
+  typical_annual_value_notes: Free with a library membership; a replacement fee applies only if a kit is damaged or lost.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.barrielibrary.ca/borrow/library-of-things/sensory-support-kits
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_orillia_visiting_library_service (Visiting Library Service — Orillia Public Library)
+  program_id: prog_orillia_visiting_library_service
+  name: Visiting Library Service — Orillia Public Library
+  short_name: Orillia PL Visiting Library Service
+  plain_language_summary: Free home delivery of library material for City of Orillia residents who cannot get into the library. Four conditions, three of them disability, and no age condition at all. A volunteer brings a bag roughly every four weeks and takes the last one away.
+  jurisdiction: local_on
+  serves_municipalities: Orillia
+  administering_tier: single_tier
+  administering_body: Orillia Public Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Who is eligible for Home Delivery? Our Delivery Service is for those who cannot make it into the Library due to: Long-term illness; Mobility issues; Physical disability; Visual disability.' And on the accessibility page: 'This service is available to customers with a valid Library card who are confined to their home.' No age condition appears in the list.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.orilliapubliclibrary.ca/services/visiting-library-service/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_innisfil_library_sensory_room (Sensory Room (bookable) — Innisfil ideaLAB & Library)
+  program_id: prog_innisfil_library_sensory_room
+  name: Sensory Room (bookable) — Innisfil ideaLAB & Library
+  short_name: Innisfil ideaLAB Sensory Room
+  plain_language_summary: The only bookable sensory ROOM in the Simcoe area — everything else here is a portable kit. Book a 45-minute slot at the Lakeshore branch on a Friday or Saturday and choose a calm or a stimulating set-up. A child 17 or under, or a dependent adult, needs an adult in the room throughout; library staff do not supervise.
+  jurisdiction: local_on
+  serves_municipalities: Innisfil
+  administering_tier: single_tier
+  administering_body: Innisfil ideaLAB & Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|any
+  diagnosis_gate_notes: Verbatim: 'The sensory space… aims to provide a comfortable and inclusive environment for individuals with sensory sensitivities or disabilities… Its primary goal is to serve those seeking access to equipment for therapeutic reasons; HOWEVER, LIBRARY STAFF ARE NOT QUALIFIED THERAPISTS AND CANNOT OFFER ADVICE OR RECOMMEND SPECIFIC EQUIPMENT OR ACTIVITIES.' Nobody should arrive expecting therapy.
+  typical_annual_value_notes: No fee is published; a library card number is required to book.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.innisfilidealab.ca/sensory-room/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_innisfil_home_library_service (Home Library Service — Innisfil ideaLAB & Library)
+  program_id: prog_innisfil_home_library_service
+  name: Home Library Service — Innisfil ideaLAB & Library
+  short_name: Innisfil Home Library Service
+  plain_language_summary: A volunteer delivers library material to your door once a month in Innisfil if you cannot get to the library because of mobility, disability or illness. Free, no age limit, deliveries in the second week of the month.
+  jurisdiction: local_on
+  serves_municipalities: Innisfil
+  administering_tier: single_tier
+  administering_body: Innisfil ideaLAB & Library
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Home Library Service is available to people in Innisfil who are unable to come to the Library to check out materials. Home Library is a service that delivers library materials once a month to people unable to visit the library due to issues with mobility, disability, or illness.' No age condition in the prose.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_library_sensory_kits (Sensory Support Kit, Reader Pens and Light Therapy Lamps — Bradford WG Public Library)
+  program_id: prog_bwg_library_sensory_kits
+  name: Sensory Support Kit, Reader Pens and Light Therapy Lamps — Bradford WG Public Library
+  short_name: BWG Library Sensory Support Kit
+  plain_language_summary: Bradford West Gwillimbury's library lends an Autism Canada sensory kit for three weeks, a Reader Pen that reads printed text aloud for seven days, and a light therapy lamp for three weeks — all free on a library card, reservable online. The kit here has the fullest contents list of any in the area.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Bradford West Gwillimbury Public Library and Cultural Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|any
+  diagnosis_gate_notes: No gate — a library card is the only condition. Verbatim: 'Designed in partnership with Autism Canada, the Sensory Support Kit helps individuals self-regulate in overwhelming or stimulating environments like restaurants, shopping centers, or community events… Helps prevent sensory meltdowns or shutdowns.' The Reader Pen 'reads printed text aloud in English, Spanish, or French… ideal for… anyone with reading difficulties like dyslexia.'
+  typical_annual_value_notes: Free with a library card.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_red_cross_mow_simcoe_muskoka (Meals on Wheels — Canadian Red Cross, Simcoe Muskoka Branch)
+  program_id: prog_red_cross_mow_simcoe_muskoka
+  name: Meals on Wheels — Canadian Red Cross, Simcoe Muskoka Branch
+  short_name: Red Cross Meals on Wheels (Simcoe Muskoka)
+  plain_language_summary: Hot and frozen meals delivered at home across the northern part of Simcoe County. The part most families miss: you do not have to be 65. A mental health or developmental disability is a route in on its own, with no age floor. You do have to live north of Highway 89. Call 705-721-3313 and press 2 for hot meals, 3 for frozen.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Innisfil|Essa|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Canadian Red Cross — Simcoe Muskoka Branch
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|developmental_disability|physical_disability
+  diagnosis_gate_notes: Five alternative routes, verbatim from the 211 record: 'Individuals 65 years and older OR a person convalescing from hospital OR terminally or chronically ill OR MENTAL HEALTH OR DEVELOPMENTAL DISABILITY OR Indigenous Individuals 55 years and older.' THE DISABILITY ROUTE CARRIES NO AGE FLOOR. ⚠ This and the residency rule live ONLY in the 211 listing — attribute them to the directory, not to Red Cross.
+  typical_annual_value_notes: Price is not published anywhere — the 211 record says only 'Price varies depending on area'. Ask when you call; do not quote a figure.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.redcross.ca/in-your-community/ontario/find-a-branch/simcoe-muskoka-branch/simcoe-muskoka-branch-meals-on-wheels
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_helping_hands_orillia_meals (Meals on Wheels — Helping Hands Orillia)
+  program_id: prog_helping_hands_orillia_meals
+  name: Meals on Wheels — Helping Hands Orillia
+  short_name: Helping Hands Orillia Meals on Wheels
+  plain_language_summary: Hot and frozen meals delivered in Orillia and the townships around it. Read the gate before planning around it: this one is for seniors and adults with a PHYSICAL disability. A cognitive or developmental disability is not a stated route in here — the Red Cross programme north of Highway 89 is. 705-325-7861, answered 24/7.
+  jurisdiction: local_on
+  serves_municipalities: Orillia|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Helping Hands Orillia
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: 211 record, verbatim: 'Seniors or individuals living with physical disabilities.' Corroborated first-party: 'We provide services that help keep seniors and adults with physical disabilities healthy and independent at home.' ⚠ THE GATE IS PHYSICAL DISABILITY — not cognitive, not developmental. Both sources agree.
+  typical_annual_value_notes: Fees are not published. The site says only 'Our services are subsidized by government funding' — do not imply free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.helpinghandsorillia.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_chats_meals_on_wheels_south_simcoe (Meals on Wheels — CHATS (South Simcoe))
+  program_id: prog_chats_meals_on_wheels_south_simcoe
+  name: Meals on Wheels — CHATS (South Simcoe)
+  short_name: CHATS Meals on Wheels (South Simcoe)
+  plain_language_summary: Meals delivered in south Simcoe by CHATS, the York-based home-support agency. Adults with disabilities qualify at any age — the 55+ figure applies to the older-adult route, not yours. A caregiver may place the order on someone else's behalf. Orders must be in by noon on Monday for the following week.
+  jurisdiction: local_on
+  serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
+  administering_tier: region
+  administering_body: CHATS — Community & Home Assistance to Seniors
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: 211 record, verbatim 2026-08-20: 'Older adults 55 years and older and adults with disabilities.' The disability limb carries no age floor. ⚠ CHATS' own Meals on Wheels page publishes NO eligibility gate whatsoever — this quote is directory-only and must be attributed as such.
+  typical_annual_value_notes: Not published. CHATS' own page says only 'Applicable fees will be quoted during client registration process.' The directory adds that a subsidy 'may be available based on a fee assessment and availability of funds' — say it MAY be assessed; do not promise one.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://chats.on.ca/in-home-services/meals-on-wheels/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_wheels4wheels_hsvct (Wheels 4 Wheels — wheelchair-accessible transportation, North Simcoe (HSVCT))
+  program_id: prog_wheels4wheels_hsvct
+  name: Wheels 4 Wheels — wheelchair-accessible transportation, North Simcoe (HSVCT)
+  short_name: Wheels 4 Wheels (HSVCT)
+  plain_language_summary: Volunteer-driven wheelchair-accessible rides around North Simcoe for people who cannot transfer out of a wheelchair or scooter into an ordinary vehicle. There is no age limit despite 'Seniors' in the name. Donations are accepted but not required. Book several days ahead — it depends on a volunteer being free.
+  jurisdiction: local_on
+  serves_municipalities: Penetanguishene|Midland|Tay|Tiny|Springwater
+  administering_tier: region
+  administering_body: Huronia Seniors' Volunteer Care Team (HSVCT)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Clients must be reliant on a wheelchair or scooter for mobility (unable to transfer to seat of regular transportation).' Indexed under 'Disabilities – Disability Related Transportation'. No age floor, despite the operator's name.
+  typical_annual_value_notes: Verbatim: 'Donations accepted but not required.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://wheels4wheels5566.wixsite.com/hsvct
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_simcoe_adult_day_program (Adult Day Program — County of Simcoe (Penetanguishene and Elmvale))
+  program_id: prog_simcoe_adult_day_program
+  name: Adult Day Program — County of Simcoe (Penetanguishene and Elmvale)
+  short_name: Simcoe County Adult Day Program
+  plain_language_summary: Supervised daytime programming for adults 18+ living at home with a cognitive or physical disability, chronic illness, communication disability or social isolation — and the County's stated goal for it is daytime RESPITE for families. You cannot self-refer, it costs $26.50 plus HST a day, and getting there is on you.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Long Term Care and Seniors Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|physical_disability|developmental_disability|sensory
+  diagnosis_gate_notes: Full eligibility list, verbatim [sic]: 'Live at home and are having difficulty with daily living activities · Would benefit from a small group, social, recreational and supportive atmosphere · HAVE A COGNITIVE DISABILITY AND ARE ABLE TO COPE WITHIN A MORE GENERIC PROGRAMS · REQUIRE SERVICES RELATED TO PHYSICAL DISABILITY, CHRONIC ILLNESS OR CONDITION, DIMINISHED FUNCTIONAL AND/OR PHYSICAL IMPAIRMENT, COMMUNICATION DISABILITY AND SOCIAL ISOLATION · 18 YEARS OF AGE OR OLDER.'
+  typical_annual_value_notes: It costs money, it does not pay money: $26.50 + HST per person per day when read 2026-08-20, lunch and a snack included. ⚠ THE MISSED-DAY RULE BITES, verbatim: 'notify the program 48 hours in advance or will be charged 1/2 program attendance fee… No Shows will incur full program costs.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://simcoe.ca/residents/seniors/adult-day-programs/
+  amount_url: https://simcoe.ca/residents/seniors/adult-day-programs/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dbcfs_education_liaison (Education Liaison — Dnaagdawenmag Binnoojiiyag Child & Family Services)
+  program_id: prog_dbcfs_education_liaison
+  name: Education Liaison — Dnaagdawenmag Binnoojiiyag Child & Family Services
+  short_name: Binnoojiiyag Education Liaison
+  plain_language_summary: Someone who comes to the school meeting with you. The Education Liaison advocates on specialized classroom placements, modified days, accommodations and understanding an IEP. Nothing else in this landscape does that. For the families of the agency's member communities, from five offices inside Simcoe. 1-844-523-2237.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Midland|Tiny|Ramara
+  administering_tier: region
+  administering_body: Dnaagdawenmag Binnoojiiyag Child & Family Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: What the liaison does, verbatim: 'We advocate in SPECIALIZED CLASSROOM PLACEMENTS, alternative learning opportunities, increasing or decreasing MODIFIED DAYS, visuals, data tracking, MODIFICATIONS, UNDERSTANDING AN INDIVIDUAL EDUCATION PLAN (IEP), relationship building, TRANSITION PLANNING, ATTENDING SCHOOL MEETINGS…' The gate is community membership, not diagnosis.
+  typical_annual_value_notes: Cost is not published — say so rather than assuming a funded agency means free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.binnoojiiyag.ca/service/education-liason/
+  apply_url: https://www.binnoojiiyag.ca/contact/
+  contact_url: https://www.binnoojiiyag.ca/contact/local-offices/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_dbcfs_jordans_principle (Jordan's Principle and Post-Majority Care — Dnaagdawenmag Binnoojiiyag)
+  program_id: prog_dbcfs_jordans_principle
+  name: Jordan's Principle and Post-Majority Care — Dnaagdawenmag Binnoojiiyag
+  short_name: Binnoojiiyag Jordan's Principle
+  plain_language_summary: Their Opportunities & Funding Specialists can act as your AUTHORIZED REPRESENTATIVE for Jordan's Principle — researching the funding, preparing and submitting the request, and FILING THE APPEAL IF IT IS DENIED. Appeals- filing on a family's behalf is not carried anywhere else in this landscape, for any programme.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Midland|Tiny|Ramara
+  administering_tier: region
+  administering_body: Dnaagdawenmag Binnoojiiyag Child & Family Services
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Our OPPORTUNITIES & FUNDING SPECIALISTS CAN ACT AS AUTHORIZED REPRESENTATIVES to help in the following ways: Research applicable funding for First nations, Inuit and Métis children, youth and families; Prepare and submit requests; Access approved products, services and supports; and SUBMIT APPEALS WHEN REQUESTS ARE DENIED.'
+  typical_annual_value_notes: Cost of the support service is not published. Jordan's Principle funding itself is determined by Indigenous Services Canada, request by request.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.binnoojiiyag.ca/service/jordans-principle-and-post-majority-care/
+  apply_url: https://www.binnoojiiyag.ca/contact/
+  contact_url: https://www.binnoojiiyag.ca/contact/local-offices/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bfn_jordans_principle_navigator (Jordan's Principle Navigator — Beausoleil First Nation (Christian Island))
+  program_id: prog_bfn_jordans_principle_navigator
+  name: Jordan's Principle Navigator — Beausoleil First Nation (Christian Island)
+  short_name: Beausoleil FN Jordan's Principle Navigator
+  plain_language_summary: Beausoleil First Nation's own Navigator explains the Jordan's Principle process, gathers the supporting information, submits the application and connects families with providers — special education, medical equipment, recreational therapy, mental health and cultural supports, on reserve or off. She submits; Indigenous Services Canada decides.
+  jurisdiction: local_on
+  serves_municipalities: Tiny
+  administering_tier: region
+  administering_body: Beausoleil First Nation
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'The Navigators' role is to help identify barriers and bridge any gaps when it comes to accessing services, supports, and acquiring products that meet the needs of our younger generations… AREAS COVERED INCLUDE: MENTAL HEALTH · CULTURAL PRODUCTS, SUPPORTS AND SERVICES · SPECIAL EDUCATION · RECREATIONAL THERAPY · MEDICAL EQUIPMENT · and more…'
+  typical_annual_value_notes: No amount is published; each Jordan's Principle request is decided on its own facts.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.chimnissing.ca/jp.html
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mno_community_support_services_simcoe (Community Support Services Program — Métis Nation of Ontario (Midland))
+  program_id: prog_mno_community_support_services_simcoe
+  name: Community Support Services Program — Métis Nation of Ontario (Midland)
+  short_name: MNO Community Support Services (Midland)
+  plain_language_summary: MNO's Community Support Services coordinators will sit with you and FILL OUT THE FORMS — ODSP forms are named specifically — and advocate on your behalf. They also refer for respite care and friendly visiting, for the caregiver as much as the person cared for. Open to all Indigenous people, not only Métis.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Métis Nation of Ontario (Georgian Bay Métis Council, Midland)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ WIDER THAN 'MÉTIS', verbatim: 'The CSS Program is available to all Indigenous people who wish to access our services.' ⚠ AND NARROWER THAN 'DISABILITY': the stated focus is people 'who are ELDERLY AND/OR CHRONICALLY ILL and who may be experiencing isolation or are having difficulty managing their disease or dealing with a terminal illness.' Under 65 the route in is the chronically-ill limb.
+  typical_annual_value_notes: Fees are not published.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.metisnation.org/programs-and-services/healing-wellness/community-support-services-program/
+  contact_url: https://www.metisnation.org/community-councils/council-contacts/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_barrie_partners_in_recreation (Partners in Recreation — support person admitted free (City of Barrie))
+  program_id: prog_barrie_partners_in_recreation
+  name: Partners in Recreation — support person admitted free (City of Barrie)
+  short_name: Barrie Partners in Recreation
+  plain_language_summary: Barrie admits a support person to a City recreation programme at no extra cost — but only if you do a separate thing first. They must be registered into 'Partners in Recreation' for that session and named to Inclusion Services BEFORE it starts, and be at least 16.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: City of Barrie — Community & Recreation, Inclusion Services
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'The City of Barrie welcomes support persons in our programs at no additional cost… Must be at least 16 years of age.' The gate on the participant is the same disability framing the City uses across Inclusion Services; the 16-year floor is on the SUPPORT PERSON, not on the participant.
+  typical_annual_value_notes: The support person's admission is free; the participant still pays the normal programme fee.
+  application_lifecycle: periodic
+  overview_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services/inclusion
+  apply_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
+  contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_barrie_specialized_transit (Barrie Specialized Transit (door-to-door accessible transit))
+  program_id: prog_barrie_specialized_transit
+  name: Barrie Specialized Transit (door-to-door accessible transit)
+  short_name: Barrie Specialized Transit
+  plain_language_summary: Door-to-door shared rides inside Barrie for people who cannot use the regular bus because of a disability — permanent, temporary or conditional registration. One attendant travels free and must be 12 or older. Combined passenger-and-device weight can be up to 800 lbs here; the County's LINX PLUS+ stops at 600.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: City of Barrie — Barrie Transit
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Specialized Transit is a door-to-door shared ride accessible public transit service intended for persons unable to use Barrie Transit's conventional accessible fixed-route system due to a disability', 'available on an unconditional (permanent), temporary or conditional basis, depending on eligibility.' Catchment quoted: 'within the City of Barrie limits' — this does not stand for the county.
+  typical_annual_value_notes: Fares are the Barrie Transit fares; a CNIB cardholder rides free, and one attendant travels at no cost.
+  application_lifecycle: one_time
+  overview_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/specialized-transit
+  amount_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_barrie_transit_cnib_free (Barrie Transit — free fare for CNIB cardholders)
+  program_id: prog_barrie_transit_cnib_free
+  name: Barrie Transit — free fare for CNIB cardholders
+  short_name: Barrie Transit CNIB free fare
+  plain_language_summary: A valid CNIB card rides free on Barrie Transit — and not only on the regular buses: it covers Transit ON Demand and Specialized Transit too. There is nothing to apply for. Show the card.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: City of Barrie — Barrie Transit
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory
+  diagnosis_gate_notes: The fare table row, verbatim 2026-08-20: 'Visually impaired (valid CNIB card required) | FREE'. A CREDENTIAL GATE, NOT AN APPLICATION — the CNIB card is the whole test. Scope stated on the same page: 'The below fares, passes and ride cards apply to fixed routes, Transit ON Demand, and Specialized Transit services.'
+  typical_annual_value_notes: Free travel. Barrie adult fares sit on the same published table if you need to size what is being waived.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
+  amount_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_orillia_day_camp_buddy (Day Camp Buddy Program — City of Orillia)
+  program_id: prog_orillia_day_camp_buddy
+  name: Day Camp Buddy Program — City of Orillia
+  short_name: Orillia Day Camp Buddy Program
+  plain_language_summary: Orillia will put a one-to-one Buddy alongside a child who needs extra help to manage a City day camp. The benefit test is unusually broad and worth reading out loud — it includes anxiety and social difficulty in new places, not only physical or developmental disability. camps@orillia.ca · 705-325-4386.
+  jurisdiction: local_on
+  serves_municipalities: Orillia
+  administering_tier: single_tier
+  administering_body: City of Orillia — Parks, Recreation and Culture
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Six-clause benefit test, verbatim: 'A child may benefit from a Buddy if they: Have PHYSICAL, VISUAL, HEARING, DEVELOPMENTAL, OR INTELLECTUAL CHALLENGES. Require extra support to participate in group activities. Receive assistance at school or from a community agency. EXPERIENCE ANXIETY OR SOCIAL CHALLENGES IN NEW ENVIRONMENTS. Need help staying engaged, following instructions, or managing emotions in a group setting.' No diagnosis is required by any clause.
+  typical_annual_value_notes: ⚠ NO FAMILY FEE IS PUBLISHED AND NONE IS ASSERTED. The '$400 sponsors one child at camp' line is DONATION framing, not a price — do not read a fee out of it, and do not say it is free either. Ask when you register. On the phone ledger.
+  application_lifecycle: periodic
+  overview_url: https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_orillia_external_support_person (External support persons attend free — City of Orillia recreation)
+  program_id: prog_orillia_external_support_person
+  name: External support persons attend free — City of Orillia recreation
+  short_name: Orillia external support person free
+  plain_language_summary: If you already have a support worker they can come with you to any Orillia programme or facility free. But THE CITY DOES NOT ARRANGE THE WORKER. Before the programme starts they need a Police Record Check with Vulnerable Sector Screening from the last 12 months and a completed Mediator Support Form.
+  jurisdiction: local_on
+  serves_municipalities: Orillia
+  administering_tier: single_tier
+  administering_body: City of Orillia — Parks, Recreation and Culture
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Individuals may attend any of our programs or facilities with their own external support person or personal mediator that is arranged by the participant. THE CITY OF ORILLIA DOES NOT ARRANGE EXTERNAL SUPPORT WORKERS. The support person/facilitator will not be charged any additional fees.' Gates: a Vulnerable Sector Police Record Check 'within 12 months', and 'The Mediator Support Form must be completed prior to the participant starting the program.'
+  typical_annual_value_notes: The support person is admitted at no additional fee; the participant pays the ordinary programme fee.
+  application_lifecycle: periodic
+  overview_url: https://www.orilliarec.ca/recreation-and-culture/programs-leagues-and-camps/camps/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_orillia_rec_financial_assistance (Recreation Financial Assistance Program — City of Orillia)
+  program_id: prog_orillia_rec_financial_assistance
+  name: Recreation Financial Assistance Program — City of Orillia
+  short_name: Orillia Recreation Financial Assistance
+  plain_language_summary: A 70% discount on monthly FUN Pass memberships at the Orillia Recreation Centre for low-income Orillia residents. Applications are open all year, one per household. This one is income-tested only — there is no disability stream and no ODSP route, so do not expect the disability to help the application.
+  jurisdiction: local_on
+  serves_municipalities: Orillia
+  administering_tier: single_tier
+  administering_body: City of Orillia — Parks, Recreation and Culture
+  program_type: discount_access
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income_statscan_low_income_threshold
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ NO DISABILITY ELIGIBILITY PROSE EXISTS ON THIS PAGE — recorded plainly rather than dressed up. It ships on the same precedent as the four income- only Simcoe recreation rows already carried: a family living on ODSP is very often income-eligible, and that is the honest connection, not a disability gate. Verbatim: 'Applications are accepted year-round, with one submission per household, and eligibility is based on Statistics Canada low-income thresholds.'
+  typical_annual_value_notes: Verbatim: 'Eligible Orillia residents receive a 70% discount on monthly FUN Pass Memberships.' The fee schedule was published as 'effective as of May 1, 2026' when read 2026-08-20 — quote the percentage and check the current schedule.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/
+  amount_url: https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_midpen_transit_support_person (Mid-Pen Transit — support person travels free (Midland and Penetanguishene))
+  program_id: prog_midpen_transit_support_person
+  name: Mid-Pen Transit — support person travels free (Midland and Penetanguishene)
+  short_name: Mid-Pen Transit support person free
+  plain_language_summary: One support person travels free on Mid-Pen Transit, the bus network shared by Midland and Penetanguishene. They must be able to help you on and off and manage your medical, behavioural and personal needs. There is no card and no application — it is a policy applied at the farebox.
+  jurisdiction: local_on
+  serves_municipalities: Midland|Penetanguishene
+  administering_tier: single_tier
+  administering_body: Town of Midland (Mid-Pen Transit, with the Town of Penetanguishene)
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'One support person can travel free on Mid-Pen Transit and must be able to assist with boarding and exiting, as well as manage the client's medical, behavioral, and personal needs.' A support person is required 'If the passenger is prone to seizures or other medical conditions that require support · needs physical assistance with mobility · cannot travel alone · poses a flight risk when left alone · displays unsafe or unacceptable behaviour.'
+  typical_annual_value_notes: The support person's fare is waived. Mid-Pen's published 2026 fares when read 2026-08-20 were $3.25 adult cash, $2.75 student.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.midland.ca/getting-around/mid-pen-transit/accessible-transit/
+  amount_url: https://www.midland.ca/getting-around/mid-pen-transit/mid-pen-transit-fares-rates/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_midpen_accessible_transit (Accessible Transit and Transportation Linking Communities — Midland and Penetanguishene)
+  program_id: prog_midpen_accessible_transit
+  name: Accessible Transit and Transportation Linking Communities — Midland and Penetanguishene
+  short_name: Midland/Penetanguishene Accessible Transit
+  plain_language_summary: The specialized-transit answer for Midland and Penetanguishene — not the County's LINX PLUS+ and not South Georgian Bay TransitPLUS. The Town names Community Reach as the operator, for residents who cannot use the regular bus because of a physical, cognitive, visual or sensory disability. Expect a registration form AND a medical assessment form.
+  jurisdiction: local_on
+  serves_municipalities: Midland|Penetanguishene
+  administering_tier: single_tier
+  administering_body: Town of Midland, service operated by Community Reach
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|intellectual_disability|sensory
+  diagnosis_gate_notes: Verbatim from the Town's own page 2026-08-20: 'Accessible Transit (AT), a service operated by COMMUNITY REACH for residents who are unable to use public transit due to a PHYSICAL, COGNITIVE, VISUAL, OR SENSORY DISABILITY.' The Town also names a 'Transportation Linking Communities Program' — door-to-door for Midland and Penetanguishene — 'requiring an Online Registration Form and a Medical Assessment Form.'
+  typical_annual_value_notes: Fares are not restated on the Town's accessible-transit page; ask Community Reach or the Town when registering.
+  application_lifecycle: one_time
+  overview_url: https://www.midland.ca/getting-around/mid-pen-transit/accessible-transit/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_springwater_camp_inclusion (Camp and Recreation Inclusion Services — Township of Springwater)
+  program_id: prog_springwater_camp_inclusion
+  name: Camp and Recreation Inclusion Services — Township of Springwater
+  short_name: Springwater Camp Inclusion Services
+  plain_language_summary: Two hard limits before you plan the summer. Springwater's section is called 'Inclusion Services', but THE TOWNSHIP SUPPLIES NO WORKER — a family member, friend, trained support person or social worker aged 16+ provides it. And campers must be fully potty trained and washroom independent, no pull-ups.
+  jurisdiction: local_on
+  serves_municipalities: Springwater
+  administering_tier: single_tier
+  administering_body: Township of Springwater — Recreation
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Additional support is required, if: Extra support is required at school · A disability exists that could affect the safety of the participant or other participants · Extra support is required at home for basic care · Participant is associated with a support agency and/or program · Participant has a safety plan with their educational institution · There are behaviours to be managed i.e.: biting, scratching, pinching, eloping etc.'
+  typical_annual_value_notes: Ordinary camp fees apply; no inclusion fee and no subsidy is published, because the Township provides no worker to charge for.
+  application_lifecycle: periodic
+  overview_url: https://www.springwater.ca/recreation-culture/camps/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_penetanguishene_affordable_rec (Access to Affordable Recreation — Town of Penetanguishene)
+  program_id: prog_penetanguishene_affordable_rec
+  name: Access to Affordable Recreation — Town of Penetanguishene
+  short_name: Penetanguishene Access to Affordable Recreation
+  plain_language_summary: Fee help for recreation in Penetanguishene, open to residents of any age. It is purely income-tested against a CRA Notice of Assessment — there is no ODSP route and no disability stream. The Town does not publish how much it takes off, so ask before you count on a number.
+  jurisdiction: local_on
+  serves_municipalities: Penetanguishene
+  administering_tier: single_tier
+  administering_body: Town of Penetanguishene — Recreation & Community Services
+  program_type: discount_access
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: household_income_cra_notice_of_assessment_vs_statscan_lim
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ PURELY INCOME-TESTED. NO ODSP ROUTE, NO DISABILITY STREAM, NO SUPPORT- PERSON PROVISION. Verbatim from the application PDF: 'Household income will be determined using the Notice of Assessment document from the CRA… must be from within 12 months of the date of application… compared to Statistics Canada Low Income Measure.' The policy 'extends to residents of Penetanguishene, REGARDLESS OF AGE'.
+  typical_annual_value_notes: ⚠ NO SUBSIDY RATE AND NO CAP IS PUBLISHED. Timestamped negative as of 2026-08-20; method: full-body read of the policy page plus full text extraction of the one-page fillable application PDF. Do not estimate a figure.
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url: https://www.penetanguishene.ca/recreation-and-culture/recreation-programs/access-to-affordable-recreation/
+  eligibility_url: https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf
+  apply_url: https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_inclusion_support_services (Inclusion and Support Services — BWG Leisure Centre)
+  program_id: prog_bwg_inclusion_support_services
+  name: Inclusion and Support Services — BWG Leisure Centre
+  short_name: BWG Inclusion and Support Services
+  plain_language_summary: Bradford's one-to-one inclusion support is NOT free — the fee is added on top of the programme fee and the amount is not published — and it is rationed to one week per child, first come first served. You cannot register yourself: the Inclusion Coordinator does it, after an in-person meeting and a Camper Profile Package. Start weeks ahead.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Town of Bradford West Gwillimbury — Community Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: the Town 'promotes and encourages people with any exceptionalities and/or disabilities to participate.' ⚠ THREE GATES TRAVEL WITH IT, VERBATIM. Participation: 'it is asked that participants show the ability to participate in 50% of the programs.' Behaviour: harm 'to self, others, or property' may mean 'the participant may be denied access.' Medical: staff 'DO NOT PROVIDE ANY ONGOING MEDICAL INTERVENTIONS OR SUPPORT THERAPIES (i.e. injections, g-tube feeding, administering medication etc.)'.
+  typical_annual_value_notes: ⚠ A PAID ADD-ON, NOT A FREE SERVICE, verbatim: 'Additional one-to-one Inclusion fees are added on top of the general registration fees.' THE AMOUNT IS NOT PUBLISHED (timestamped negative 2026-08-20). The free tier here is the Sidekick Volunteer Program — a different thing.
+  application_lifecycle: periodic
+  overview_url: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/recreation-programs-and-camps/inclusion-and-support-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_sidekick_volunteer (Sidekick Volunteer Program — Town of Bradford West Gwillimbury)
+  program_id: prog_bwg_sidekick_volunteer
+  name: Sidekick Volunteer Program — Town of Bradford West Gwillimbury
+  short_name: BWG Sidekick Volunteer Program
+  plain_language_summary: The FREE tier at the BWG Leisure Centre that the paid one-to-one service is not. The Town recruits and trains volunteers to support children with disabilities in any active, arts or education programme, ages 3 to 13, at no additional cost — programme fees still apply. The honest catch: a Sidekick cannot be guaranteed.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Town of Bradford West Gwillimbury — Community Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 3
+  age_max: 13
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'The Town of Bradford West Gwillimbury obtains and trains volunteers to support CHILDREN WITH DISABILITIES to participate in our general registered programming. A Sidekick Volunteer is offered at NO ADDITIONAL COST (program fees still apply). Support is available for CHILDREN 3-13 in any active, arts, or education program based on the resources available.'
+  typical_annual_value_notes: No additional cost for the volunteer; the ordinary programme fee still applies.
+  application_lifecycle: periodic
+  overview_url: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/recreation-programs-and-camps/inclusion-and-support-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_support_person_pass (Support Person Pass — BWG Leisure Centre)
+  program_id: prog_bwg_support_person_pass
+  name: Support Person Pass — BWG Leisure Centre
+  short_name: BWG Support Person Pass
+  plain_language_summary: At the Bradford Leisure Centre a support person gets in free to drop-in programmes. If you come regularly, pick up a free Support Person Pass card at the customer service desk and show it on arrival.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Town of Bradford West Gwillimbury — BWG Leisure Centre
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Support Person Pass — Individuals in need of support to participate in a drop in program may attend with a support person to assist him/her. If the support person's sole purpose for attending is to support and integrate an individual with special needs, access for the support person is free… Present the card upon arrival and the support person will enter at no charge. Forms are available at the customer service desk.'
+  typical_annual_value_notes: Free entry for the support person; the card itself is free.
+  application_lifecycle: one_time
+  overview_url: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/accessibility-inclusion-and-adapted-programs/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_adapted_aquatics (Adapted and special-needs swimming — BWG Leisure Centre)
+  program_id: prog_bwg_adapted_aquatics
+  name: Adapted and special-needs swimming — BWG Leisure Centre
+  short_name: BWG adapted swimming
+  plain_language_summary: Special-needs swim lessons at Bradford's aquatic centre, with a Participants with Special Needs form before the first lesson. The building answers what caregivers ask: a leisure pool at about 86°F, a relaxation pool at 90°F, ramp entry, chair lifts, a water wheelchair, and a family change room with a Hoyer lift and adult change table.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Town of Bradford West Gwillimbury — BWG Leisure Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Swimming Adapted Programs — Specialized instructional programs are available in Aquatics that promote the dignity, independence and potential of persons with disabilities. The special needs swim lessons strive to meet the swimming goals of individuals with identified special needs. All participants are required to complete a Participants with Special Needs form prior to his/her first lesson.'
+  typical_annual_value_notes: Ordinary lesson fees apply.
+  application_lifecycle: periodic
+  overview_url: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/accessibility-inclusion-and-adapted-programs/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_bwg_transit_support_person (BWG Transit — Support Person Pass)
+  program_id: prog_bwg_transit_support_person
+  name: BWG Transit — Support Person Pass
+  short_name: BWG Transit Support Person Pass
+  plain_language_summary: A support person rides free on Bradford West Gwillimbury's on-demand transit once you have a Support Person Pass. You apply on a fillable PDF from the Town's transit accessibility page.
+  jurisdiction: local_on
+  serves_municipalities: Bradford West Gwillimbury
+  administering_tier: single_tier
+  administering_body: Town of Bradford West Gwillimbury — BWG Transit (operated through Argo)
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Support Person Program — If you require a support person to accompany you on BWG Transit, complete a Support Person Pass application. SUPPORT PERSONS TRAVEL FOR FREE to assist you throughout your journey.' A distinction worth keeping straight: Argo buses have 'a Priority Seating area for people with disabilities and a Courtesy Seating area for passengers who may benefit from a seat but do not have a disability, such as support persons'.
+  typical_annual_value_notes: The support person's fare is waived.
+  application_lifecycle: one_time
+  overview_url: https://www.townofbwg.com/living-in-bwg/roads-and-transit/transit/accessibility/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_innisfil_air_camp_inclusion (A.I.R. inclusion counsellors at Town camps — Town of Innisfil)
+  program_id: prog_innisfil_air_camp_inclusion
+  name: A.I.R. inclusion counsellors at Town camps — Town of Innisfil
+  short_name: Innisfil A.I.R. camp inclusion
+  plain_language_summary: Innisfil has inclusion counsellors at its Town camps, but they are not guaranteed — if none is available, the camper may bring their own qualified mediator or support worker instead. Register early, and email activeinnisfil@innisfil.ca for the Accessible Inclusive Recreation information package.
+  jurisdiction: local_on
+  serves_municipalities: Innisfil
+  administering_tier: single_tier
+  administering_body: Town of Innisfil — Community Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'If your child requires assistance, we have inclusion counsellors available to offer support. Please make sure to register early, as we have limited space. IN THE EVENT THAT THERE IS NOT AN INCLUSION FACILITATOR AVAILABLE TO SUPPORT A CAMPER, THEN THE CAMPER DOES HAVE THE OPTION TO PROVIDE THEIR OWN QUALIFIED MEDIATOR OR SUPPORT WORKER.' No diagnosis test is published.
+  typical_annual_value_notes: No separate inclusion fee is published; ordinary camp fees apply. Innisfil's F.A.I.R. fee-assistance programme is a separate row.
+  application_lifecycle: periodic
+  overview_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/camps
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_colltrans_support_person (Colltrans — support person travels free (Town of Collingwood))
+  program_id: prog_colltrans_support_person
+  name: Colltrans — support person travels free (Town of Collingwood)
+  short_name: Colltrans support person free
+  plain_language_summary: A support person is not charged on Collingwood's town buses. There is no application and no card — it is applied at the farebox. A support person is defined as someone who assists with communication, mobility or medical needs.
+  jurisdiction: local_on
+  serves_municipalities: Collingwood
+  administering_tier: single_tier
+  administering_body: Town of Collingwood — Colltrans
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'A support person will not be charged while assisting a rider*' and the footnote '*A support person is defined as a person who assists the rider with communication, mobility or medical needs.'
+  typical_annual_value_notes: The support person's fare is waived. Colltrans fares when read 2026-08-20: adults $2.25, seniors 60+ and students $1.75; monthly adult $41.00, seniors $31.00, BLINK $41.00.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.collingwood.ca/community-access-mobility/public-transit
+  amount_url: https://www.collingwood.ca/community-access-mobility/public-transit
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_newtecumseth_inclusion_support (Inclusion Support Services — Town of New Tecumseth)
+  program_id: prog_newtecumseth_inclusion_support
+  name: Inclusion Support Services — Town of New Tecumseth
+  short_name: New Tecumseth Inclusion Support Services
+  plain_language_summary: New Tecumseth provides a dedicated 1:1 or 1:2 Inclusion Facilitator at its summer day camps — for a MAXIMUM OF TWO WEEKS, RESIDENTS ONLY, and the Town says the service fills quickly. Otherwise the route is your own External Support Person with an agreement to sign. A Support Person Card for everyday facility access is separate.
+  jurisdiction: local_on
+  serves_municipalities: New Tecumseth
+  administering_tier: single_tier
+  administering_body: Town of New Tecumseth — Recreation
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Inclusion Support Services provides: 1:1 and 1:2 Inclusion Facilitator's in our Summer Day Camps, consultation, planning, accommodation strategies… and support for participants attending with their own support person.' And: 'the Town provides RESIDENTS who require Inclusion Support with a dedicated 1:1 or 1:2 Inclusion Facilitator for A MAXIMUM OF TWO WEEKS. THIS SERVICE FILLS QUICKLY.'
+  typical_annual_value_notes: No inclusion fee is published; ordinary camp fees apply.
+  application_lifecycle: periodic
+  overview_url: https://www.newtecumseth.ca/live-here/recreation/registered-programs/inclusion-services/
+  apply_url: https://www.newtecumseth.ca/live-here/recreation/registered-programs/camps/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_wasaga_beach_mobi_mats (Mobi-Mats, Mobi-Decks and Mobi-Chairs — Town of Wasaga Beach)
+  program_id: prog_wasaga_beach_mobi_mats
+  name: Mobi-Mats, Mobi-Decks and Mobi-Chairs — Town of Wasaga Beach
+  short_name: Wasaga Beach Mobi-Mats
+  plain_language_summary: Wasaga Beach has roll-out mats, decks and beach wheelchairs that let a mobility device cross the sand — at Beach Areas 2, 4 and 5 of the eight. They sit on provincial park beachfront in collaboration with Ontario Parks, and the Town publishes no way to borrow a Mobi-chair. Ask on site, and ask the Town at 705.429.3844 first.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach
+  administering_tier: single_tier
+  administering_body: Town of Wasaga Beach (devices purchased by the Town, deployed with Ontario Parks)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: A beach-access device rather than a gated programme — no eligibility test is published. Ontario Parks' framing on the Town page, verbatim: 'Wasaga Beach Provincial Park offers a range of accessible features to help visitors of all abilities enjoy the shoreline. Select beach areas include mobi-mats, accessible washrooms, and nearby parking.'
+  typical_annual_value_notes: No fee is published for the devices themselves. Beach parking is charged separately.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.wasagabeach.com/our-organization/accessibility/
+  eligibility_url: https://www.wasagabeach.com/programs-services/beaches/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_wasaga_transit_accessible_fares (Wasaga Beach Transit — accessible fare provisions)
+  program_id: prog_wasaga_transit_accessible_fares
+  name: Wasaga Beach Transit — accessible fare provisions
+  short_name: Wasaga Beach Transit accessible fares
+  plain_language_summary: Two provisions on Wasaga Beach Transit. A CNIB card rides free, on single fares and monthly passes alike, with nothing to apply for. And a support person can travel free 'with confirmed eligibility' — that one does need an application form.
+  jurisdiction: local_on
+  serves_municipalities: Wasaga Beach
+  administering_tier: single_tier
+  administering_body: Town of Wasaga Beach — Wasaga Beach Transit
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: sensory|any
+  diagnosis_gate_notes: CNIB: both live fare tables carry the row verbatim 2026-08-20 — One-way Transit Fees 'Visually Impaired (CNIB Card) | FREE' and Monthly Transit Pass 'Visually Impaired (CNIB Card) | FREE'. A credential gate with no application. SUPPORT PERSON, verbatim: 'A support person can travel for free with confirmed eligibility. Complete the application form and follow the submission instructions.' Note the difference: the CNIB waiver is automatic, the support-person waiver is not.
+  typical_annual_value_notes: Free travel. For scale, the tables read 2026-08-20 gave one-way adult $2.00, senior 60+ $1.50, student $1.50, youth 6-19 $1.50, child under 5 free; monthly adult $40, senior $30, student $30, youth $5.
+  application_lifecycle: one_time
+  overview_url: https://www.wasagabeach.com/programs-services/transit/
+  amount_url: https://www.wasagabeach.com/programs-services/transit/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_collingwood_aquatic_accessibility (Centennial Aquatic Centre — accessible and adapted aquatics (Collingwood))
+  program_id: prog_collingwood_aquatic_accessibility
+  name: Centennial Aquatic Centre — accessible and adapted aquatics (Collingwood)
+  short_name: Collingwood Centennial Aquatic Centre accessibility
+  plain_language_summary: Collingwood's aquatic centre has accessible change rooms, ramp entry and lift equipment, a universal change room with a hydraulic adult bench, a main pool at 81°F and a warm water pool at 91°F. Low-sensory swim times happen 'when possible' and no schedule is published — call 705-445-1030 ext. 3382 first.
+  jurisdiction: local_on
+  serves_municipalities: Collingwood
+  administering_tier: single_tier
+  administering_body: Town of Collingwood — Parks, Recreation & Culture
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'The Town of Collingwood provides accessible and inclusive aquatic facilities. Features include accessible change rooms, showers, pool access supports such as ramp entry and lift equipment, and LOW SENSORY SWIM TIMES WHEN POSSIBLE. Lesson accommodations are available upon request.' Support- person provision: the Family/Accessible Change Room is intended for 'Individuals with special needs accompanied by an opposite gender support worker.'
+  typical_annual_value_notes: Ordinary admission applies — single admission was $5.50 and a Frequent Swim Card $41.81 on the schedule read 2026-08-20. Collingwood's Affordable Recreation Program (carried separately) can offset it.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.collingwood.ca/recreation/aquatics
+  amount_url: https://www.collingwood.ca/recreation/aquatics
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cads_adaptive_snowsports_simcoe (CADS Ontario adaptive snowsports — Snow Valley, Horseshoe and The Heights)
+  program_id: prog_cads_adaptive_snowsports_simcoe
+  name: CADS Ontario adaptive snowsports — Snow Valley, Horseshoe and The Heights
+  short_name: CADS adaptive snowsports (Simcoe)
+  plain_language_summary: Adaptive ski and snowboard lessons at three Simcoe hills — Snow Valley, Horseshoe and The Heights — for all ages and a wide range of disabilities. Two things before you spend anything: EVERY PROGRAMME HAS A WAITING LIST, and CADS asks you to contact the Program Director BEFORE buying a membership.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Springwater|Oro-Medonte
+  administering_tier: region
+  administering_body: Canadian Adaptive Snowsports (CADS) Ontario
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|autism|intellectual_disability|sensory
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Our students have a range of challenges – PARAPLEGIA, NEURODIVERSITY, AMPUTATION AND OTHERS – and are of ALL AGES. Each student is screened to determine his or her equipment and instructional needs, and then matched with trained volunteer instructors and assistants.' Screening determines equipment and instruction, not admission.
+  typical_annual_value_notes: ⚠ THE WIDELY-QUOTED $50 IS THE VOLUNTEER MEMBERSHIP FEE, NOT A STUDENT FEE, verbatim: 'VOLUNTEERS are required to become a member of the CADS organization to participate – a $50 fee provides you with membership and insurance.' Student fees are unpublished.
+  application_lifecycle: periodic
+  overview_url: https://cadsontario.ca/snow-valley/
+  apply_url: https://cadsontario.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_catulpa_family_resource_program (Family Resource Program and Brief Resource Service — Catulpa)
+  program_id: prog_catulpa_family_resource_program
+  name: Family Resource Program and Brief Resource Service — Catulpa
+  short_name: Catulpa Family Resource Program
+  plain_language_summary: If you are stuck on one or two things — a camp, respite money, working out what your child qualifies for — Catulpa's Brief Resource Service is usually one to three sessions with a worker. The same programme administers enhanced respite funding. The gate: an intellectual disability with a full-scale IQ of 70 or below, up to 18.
+  jurisdiction: local_on
+  serves_municipalities: New Tecumseth|Orillia|Midland|Collingwood
+  administering_tier: region
+  administering_body: Catulpa Community Support Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim: 'The child/youth must have an INTELLECTUAL DISABILITY and may or may not accompany another diagnosis, such as Autism Spectrum Disorder, Fetal Alcohol Spectrum Disorder · ELIGIBILITY IS BASED ON A PSYCHOLOGICAL ASSESSMENT WITH A FULL-SCALE IQ OF 70 OR BELOW · Provides service from school-age children and youth (up to 18 years of age).' The IQ-70 line is a hard documentary gate — no psychological assessment, no entry.
+  typical_annual_value_notes: No fee is published for the service. The enhanced respite funding it administers is a separate, needs-assessed amount.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.catulpa.on.ca/programs/family-resource-services
+  contact_url: https://www.catulpa.on.ca/about-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_catulpa_apsw (Adult Protective Service Worker Program — Catulpa)
+  program_id: prog_catulpa_apsw
+  name: Adult Protective Service Worker Program — Catulpa
+  short_name: Catulpa APSW Program
+  plain_language_summary: If your adult son or daughter has a developmental disability and lives on their own — or wants to — an Adult Protective Service Worker helps with housing, money and getting around. It is FREE, and you or they start it by calling Developmental Services Ontario on 1-855-277-2121; a family member may call with consent.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Midland|Collingwood|New Tecumseth|Bradford West Gwillimbury
+  administering_tier: region
+  administering_body: Catulpa Community Support Services (funded by MCCSS)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20 (sic on the site's own typo): 'ADULTS (18 YEARS OF AGE AND OLDER) WHO HAVE A DEVELOPMENTAL DISABILITY, ARE LIVING INDEPENDENTLY OR HAVE AN IMMEDIATE GOAL TO LIVE INDEPENDENTLY AND HAVE BEEN DEEMED ELIGIBLE BY DEVELOPMENTAL SERVICES OF ONTARIO may be referred to the Adult Protective Servies Worker program.' DSO confirmation is the gate — so the DSO application is the first step, not this one.
+  typical_annual_value_notes: Verbatim: 'Funding for this service is provided by the Ministry of Children, Community, and Social Services. There is no fee for this service.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.catulpa.on.ca/programs/adult-protective-service-worker-program
+  contact_url: https://www.catulpa.on.ca/about-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_catulpa_apsw_resource_days (Adult Protective Service Worker Resource Days — Catulpa)
+  program_id: prog_catulpa_apsw_resource_days
+  name: Adult Protective Service Worker Resource Days — Catulpa
+  short_name: Catulpa APSW Resource Days
+  plain_language_summary: Once a month in Barrie, Alliston, Collingwood, Orillia and Midland, Catulpa holds an appointment-only session where you can ask questions about adult developmental services. Two unusual things: family members and allies may attend, not only the person served — and you can come if you USED to be an APSW client and are not now.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Midland|Collingwood|New Tecumseth
+  administering_tier: region
+  administering_body: Catulpa Community Support Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim, and the second limb is the unusual one: they 'are available to individuals who have been deemed eligible by Developmental Services Ontario OR HAVE FORMERLY RECEIVED SERVICE FROM THE ADULT PROTECTIVE SERVICE WORKER PROGRAM.' Who may attend: 'ADULTS (18 YEARS OF AGE AND OLDER), FAMILY MEMBERS, AND ALLIES ARE WELCOME TO ATTEND… by appointment only.'
+  typical_annual_value_notes: No fee is published.
+  application_lifecycle: periodic
+  overview_url: https://www.catulpa.on.ca/programs/adult-protective-service-worker-program
+  contact_url: https://www.catulpa.on.ca/about-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_supported_employment (Supported Employment Program — CLH DSS (Midland))
+  program_id: prog_clh_supported_employment
+  name: Supported Employment Program — CLH DSS (Midland)
+  short_name: CLH Supported Employment Program
+  plain_language_summary: Job coaching and career exploration for adults 18 and over with developmental support needs in north Simcoe — one-to-one co-ops on real job sites, plus certificate training in workplace health and safety and the AODA. You get in through Developmental Services Ontario on 1-855-277-2121, not by calling CLH directly.
+  jurisdiction: local_on
+  serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
+  administering_tier: region
+  administering_body: CLH Developmental Support Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  gateway_program_id: prog_dso
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Supported Employment Program (SEP) assists INDIVIDUALS 18 YEARS OF AGE AND OLDER WHO HAVE DEVELOPMENTAL SUPPORT NEEDS to explore different careers and develop the necessary skills to be successfully employed.' Route, verbatim: 'THESE SERVICES ARE ACCESSED THROUGH DEVELOPMENTAL SERVICES ONTARIO (1-855-277-2121).'
+  typical_annual_value_notes: Cost is NOT published on the page. Do not assert free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.clhmidland.on.ca/adult-services/supported-employment-program-sep
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_clh_summer_tay_camp (Summer TAY Camp — CLH Developmental Support Services)
+  program_id: prog_clh_summer_tay_camp
+  name: Summer TAY Camp — CLH Developmental Support Services
+  short_name: CLH Summer TAY Camp
+  plain_language_summary: A July-and-August camp for teens and young adults with developmental support needs, ages 14 to 25 — an age band that deliberately carries past 18, where most youth programmes stop. Paid for by the CLH Foundation, so no fee to the family. Their page is not updated for this year's season, so call (705) 526-4253 to check.
+  jurisdiction: local_on
+  serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
+  administering_tier: region
+  administering_body: CLH Developmental Support Services (funded by the CLH Foundation)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 14
+  age_max: 25
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'SUMMER TAY CAMP IS RUN DURING THE MONTHS OF JULY AND AUGUST FOR TEENS WITH DEVELOPMENTAL SUPPORT NEEDS BETWEEN THE AGES OF 14-25.' The 14-to-25 band straddling age 18 is the row's value — the transition years are where most families find the door closes.
+  typical_annual_value_notes: Verbatim: 'fully funded by CLH Foundation through "camp card" donations' — i.e. free to the family, which is a cost structure worth stating plainly.
+  application_lifecycle: periodic
+  overview_url: https://www.clhmidland.on.ca/youth-services/teen-camp
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_class_passages (Passages fee-for-service day programming — CLASS (south Simcoe))
+  program_id: prog_class_passages
+  name: Passages fee-for-service day programming — CLASS (south Simcoe)
+  short_name: CLASS Passages (fee for service)
+  plain_language_summary: The answer in south Simcoe when your adult child has no allocated funding, or when you want to spend Passport money on something structured. CLASS sells day programming for people with an intellectual disability, youth and adults — relationships, internet safety, staying home alone. Prices are settled at the intake meeting.
+  jurisdiction: local_on
+  serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
+  administering_tier: region
+  administering_body: Community Living Association for South Simcoe (CLASS)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim: 'PASSAGES PROGRAM IS A FEE FOR SERVICE PROGRAM THAT SUPPORTS PEOPLE WITH AN INTELLECTUAL DISABILITY to build on strengths and interests by exploring meaningful opportunities in the community.' And: 'Passages (Fee for service programs) are offered for BOTH ADULTS AND YOUTH.' No DSO confirmation is required — which is why it answers the unfunded-family question.
+  typical_annual_value_notes: ⚠ NO PRICE IS PUBLISHED AND THE ABSENCE IS THE FACT, verbatim: 'Fees an Agency charges will vary based on the needs of people supported AT THE TIME OF THEIR INTAKE MEETING… Staff ratios can vary greatly for each person and will also have a bearing on cost.' Do not invent a figure.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.class.on.ca/services/fee-for-service
+  amount_url: https://www.class.on.ca/services/fee-for-service
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_scrcs_resource_consultation (Simcoe County Resource Consultation Services (SCRCS))
+  program_id: prog_scrcs_resource_consultation
+  name: Simcoe County Resource Consultation Services (SCRCS)
+  short_name: Simcoe County Resource Consultation Services
+  plain_language_summary: If your child has extra needs at daycare, before-and-after-school care or a licensed camp, a resource consultant can come in and work with the educators, at no cost to you. Ask your childcare centre to bring them in, or call 1-888-399-8394. The door is your child's LICENSED programme.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: CLH Developmental Support Services, on behalf of the County of Simcoe
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Resource Consultants are a dedicated team of CHILD DEVELOPMENTAL SPECIALISTS WHO WORK ALONGSIDE EDUCATORS TO SUPPORT THE INCLUSION OF CHILDREN WITH SPECIAL NEEDS IN LICENSED CHILD CARE SETTINGS, INCLUDING HOME CHILD CARE, CAMPS AND APPROVED CHILDREN'S RECREATION PROGRAMS.' No diagnosis is required. ⚠ THE ENTRY POINT IS THE CHILD'S LICENSED PROGRAMME, NOT THE FAMILY.
+  typical_annual_value_notes: No cost to the family. The County publishes, verbatim: 'Services are free and funded through the County of Simcoe, Ministry of Education, Children's Treatment Network…' ⚠ That sentence names two ministries that ceased to exist in 2018-19 — current publication, old text.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.clhmidland.on.ca/scrcs/
+  contact_url: https://simcoe.ca/residents/children-services/early-intervention/contacts/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_empower_family_support (Family Support Program including Sibshops — Empower Simcoe)
+  program_id: prog_empower_family_support
+  name: Family Support Program including Sibshops — Empower Simcoe
+  short_name: Empower Simcoe Family Support Program
+  plain_language_summary: SIBSHOPS IS THE FIND HERE, and it is for the sibling who does NOT have a disability — a group where kids can talk about what it is actually like at home. Empower also runs a social-skills group for neurodiverse youth 12-16 with parallel parent support. Five places only: Barrie, Bradford, Innisfil, Angus and Base Borden.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Bradford West Gwillimbury|Innisfil|Essa
+  administering_tier: region
+  administering_body: Empower Simcoe
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'ELIGIBILITY CRITERIA: CHILDREN (UNDER 18 YEARS OLD) DIAGNOSED WITH AN INTELLECTUAL DISABILITY WHO ARE LIVING WITHIN THE FAMILY HOME.' Note that the child with the disability is the eligibility anchor even where the SERVICE is delivered to their sibling.
+  typical_annual_value_notes: Cost is NOT published. Do not assert free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.empowersimcoe.ca/family-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_empower_family_home (Family Home Program — Empower Simcoe)
+  program_id: prog_empower_family_home
+  name: Family Home Program — Empower Simcoe
+  short_name: Empower Simcoe Family Home Program
+  plain_language_summary: An alternative living option for children and adults with intellectual disabilities who cannot, or choose not to, live with their family — as part of an approved Family Home Provider's household. Contact with the natural family is encouraged and a social worker monitors the placement. Children must live in Simcoe County; adults go through DSO.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Empower Simcoe (MCCSS-funded)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'CRITERIA FOR SERVICE: CHILDREN AND YOUTH: MUST BE UNDER 18 YEARS OLD, HAVE A PRIMARY DIAGNOSIS OF AN INTELLECTUAL DISABILITY, AND RESIDE IN SIMCOE COUNTY. ADULTS: MUST BE 18 YEARS OR OLDER WITH A PRIMARY DIAGNOSIS OF AN INTELLECTUAL DISABILITY.' Note the asymmetry: the residency test is stated for children and not for adults, because the adult route runs through DSO.
+  typical_annual_value_notes: Cost is not published. MCCSS-funded.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.empowersimcoe.ca/family-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_waypoint_ccs_dual_diagnosis (Community Consultation Service — Dual Diagnosis (Waypoint, Midland))
+  program_id: prog_waypoint_ccs_dual_diagnosis
+  name: Community Consultation Service — Dual Diagnosis (Waypoint, Midland)
+  short_name: Waypoint CCS Dual Diagnosis
+  plain_language_summary: For someone 16 or over who has BOTH a mental health diagnosis AND a developmental disability or autism, and significant behavioural difficulty, Waypoint runs a specialist consultation service from Midland, also virtual. You cannot refer yourself — it must come from a primary care provider. And it is not a crisis service.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Innisfil|Essa|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Waypoint Centre for Mental Health Care
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|intellectual_disability|developmental_disability|autism
+  diagnosis_gate_notes: Unusually precise, verbatim: 'INDIVIDUALS WHO ARE 16 YEARS OF AGE AND OLDER WHO HAVE A MENTAL HEALTH DIAGNOSIS, IN ADDITION TO A DIAGNOSIS OF INTELLECTUAL/DEVELOPMENTAL DISABILITY AND/OR AUTISM SPECTRUM DISORDER AND WHO ARE EXPERIENCING SIGNIFICANT ADAPTIVE/BEHAVIOURAL CHALLENGES. This program is specifically for individuals with an identified dual diagnosis.' Both diagnoses are required.
+  typical_annual_value_notes: No fee is published; Waypoint is a public hospital.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.waypointcentre.ca/services/community-consultation-service-dual-diagnosis
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_cmha_simcoe_justice_supports (Justice-facing mental health supports — CMHA Simcoe County Branch)
+  program_id: prog_cmha_simcoe_justice_supports
+  name: Justice-facing mental health supports — CMHA Simcoe County Branch
+  short_name: CMHA Simcoe justice supports
+  plain_language_summary: CMHA Simcoe County names intellectual disability, acquired brain injury and FASD explicitly in the eligibility for its Release from Custody programme. Court Support and Diversion covers Simcoe residents 16 and over, with a youth stream for 12-17 in Barrie, Orillia, Midland and Collingwood. Referrals can be made by anyone, INCLUDING YOURSELF, and it is free.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Canadian Mental Health Association — Simcoe County Branch
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|intellectual_disability|developmental_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20, Release from Custody: for people '16 years of age or older… with a mental illness/mental disorder (e.g. psychiatric illness, INTELLECTUAL DISABILITY, ACQUIRED BRAIN INJURY, FASD, etc.)'. Court Support and Diversion: 16+, Simcoe residents, with a 12-17 youth stream 'attending Court in Barrie, Orillia, Midland and Collingwood'.
+  typical_annual_value_notes: Free.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://cmhastarttalking.ca/adult-services/court-support-and-diversion/
+  contact_url: https://cmhastarttalking.ca/adult-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_simcoe_temporary_care_assistance (Temporary Care Assistance — County of Simcoe)
+  program_id: prog_simcoe_temporary_care_assistance
+  name: Temporary Care Assistance — County of Simcoe
+  short_name: Simcoe Temporary Care Assistance
+  plain_language_summary: If you are raising a child who is not your own — a grandchild, a niece, a nephew — and no agency is paying you to do it, the County can issue monthly assistance FOR THE CHILD. Your own income and assets are not looked at; the test is the child's. Call 705-722-3132.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: County of Simcoe — Ontario Works
+  program_type: income_support
+  acquisition_model: entitlement
+  is_gateway: true
+  is_means_tested: true
+  means_tested_on: child_income_and_assets_only
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ A DISABILITY-ADJACENT ROW, NOT A DISABILITY ROW — there is no disability eligibility prose here and the hook is caregiving. What earns it a place: a grandparent raising a disabled grandchild qualifies on the CHILD'S means rather than their own, and receipt of Temporary Care Assistance is independently named by the County's child care page as a qualifying route into fee subsidy.
+  typical_annual_value_notes: Verbatim: 'The maximum amount of assistance… is $274 FOR THE FIRST CHILD AND $224 FOR EACH ADDITIONAL CHILD. The maximum amount of assets a child in temporary care can have is $500 PER CHILD.' Monthly maxima as published 2026-08-20; rates are set provincially and change.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://simcoe.ca/residents/ontario-works/financial-assistance/
+  amount_url: https://simcoe.ca/residents/ontario-works/financial-assistance/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_simcoe_infant_early_childhood_mh_pathway (Simcoe infant and early childhood mental health pathway (0 to 3.8))
+  program_id: prog_simcoe_infant_early_childhood_mh_pathway
+  name: Simcoe infant and early childhood mental health pathway (0 to 3.8)
+  short_name: Simcoe infant/early-childhood mental health pathway
+  plain_language_summary: A mapped pathway of care for babies and toddlers up to about four whose emotional or social development is a worry, built by Simcoe agencies with SickKids. Two front doors and the language decides which: in FRENCH call La Clé at 705 549-3116 ext. 7162; in ENGLISH call Healthy Babies Healthy Children at 705 721-7520 ext. 6850.
+  jurisdiction: local_on
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  administering_tier: region
+  administering_body: Comité de la mise en œuvre du comté de Simcoe (SCIC), co-chaired from Family Connexions of Simcoe Muskoka and EarlyON Child and Family Centre – Simcoe North
+  program_type: service_eligibility_gateway
+  acquisition_model: gateway
+  age_min: 0
+  age_max: 4
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health|developmental_disability
+  diagnosis_gate_notes: No diagnosis required — the pathway exists to identify. Verbatim: 'Les principaux organismes du comté de Simcoe … se sont associés au programme de promotion de la santé mentale des nourrissons et des jeunes enfants du SickKids afin de créer un parcours des soins… de 0 à 3,8 ans.' Screening instruments: ASQ-3 and ASQ:SE-2, leading to a 'Plan de soutien au développement'.
+  typical_annual_value_notes: No fee — the two entry-point services are publicly funded.
+  application_lifecycle: one_time
+  overview_url: https://lacle.ca/enfance-famille/onyva/sante-mentale-infantile/
+  eligibility_url: https://lacle.ca/wp-content/uploads/2025/05/Parcours-en-sante-mentale.pdf
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_special_olympics_south_simcoe (Special Olympics South Simcoe)
+  program_id: prog_special_olympics_south_simcoe
+  name: Special Olympics South Simcoe
+  short_name: Special Olympics South Simcoe
+  plain_language_summary: Year-round sport for children, youth and adults with an intellectual disability across Adjala-Tosorontio, Essa, New Tecumseth, Cookstown and CFB Borden. Softball and bocce run in the summer out of Alliston. Contact Hellaina Rothenburg on 1-888-333-5515 ext. 276. Costs are not published — ask.
+  jurisdiction: local_on
+  serves_municipalities: Adjala-Tosorontio|Essa|New Tecumseth|Innisfil
+  administering_tier: region
+  administering_body: Special Olympics Ontario — South Simcoe District Community
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability
+  diagnosis_gate_notes: Verbatim: 'Dedicated to enriching the lives of individuals in South Simcoe WITH INTELLECTUAL DISABILITIES through the power of sport' and it 'offers sports activities for CHILDREN, YOUTH, AND ADULTS WITH INTELLECTUAL DISABILITIES.' ⚠ DO NOT SHIP 'EIGHT YEARS OF AGE OR OLDER' AS AN ELIGIBILITY RULE — it is not on the community page and could not be located anywhere on Special Olympics Ontario's live site on 2026-08-20.
+  typical_annual_value_notes: Cost is not published anywhere on the community page. Say 'not published; ask' — do not say free. On the phone ledger.
+  application_lifecycle: periodic
+  overview_url: https://southsimcoe.specialolympicsontario.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_special_olympics_orillia (Special Olympics Orillia)
+  program_id: prog_special_olympics_orillia
+  name: Special Olympics Orillia
+  short_name: Special Olympics Orillia
+  plain_language_summary: Sport in Orillia for people with an intellectual disability — 129 community athletes and 58 school-based athletes across 12 sports, accommodating ages 8 to 65 and over. Email the registrar at orillia.registrar@specialolympicsontario.ca, and check which sports are actually running this season before promising a child anything.
+  jurisdiction: local_on
+  serves_municipalities: Orillia
+  administering_tier: region
+  administering_body: Special Olympics Ontario — Orillia Community
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Special Olympics Orillia (SOO) is dedicated for people with AN INTELLECTUAL DISABILITY' and 'We accommodate athletes AGES 8 TO 65 + YEARS. … In Orillia we have 12 sports to offer.' ⚠ READ THE AGE LINE CORRECTLY: 'ages 8 to 65+' is an ACCOMMODATION STATEMENT, not a gate — it says who they serve, not who is excluded. Do not turn it into an eligibility rule.
+  typical_annual_value_notes: Cost is not published. On the phone ledger.
+  application_lifecycle: periodic
+  overview_url: https://orillia.specialolympicsontario.ca/
+  apply_url: https://orillia.specialolympicsontario.ca/registration
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_challenger_baseball_barrie (Challenger Baseball — Barrie Minor Baseball Association)
+  program_id: prog_challenger_baseball_barrie
+  name: Challenger Baseball — Barrie Minor Baseball Association
+  short_name: Challenger Baseball (Barrie)
+  plain_language_summary: Adaptive baseball in Barrie for children and youth aged 5 to 18 living with physical and/or cognitive disabilities, at Painswick C off Ashford Drive. There was no cost to players in 2026 because the Jays Care Foundation covered it — confirm the current season's fee rather than assuming it repeats. Space is limited.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: Barrie Minor Baseball Association (Jays Care Challenger network)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 5
+  age_max: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|intellectual_disability|developmental_disability|autism
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'Challenger Baseball is an adaptive baseball program specifically designed to empower CHILDREN, YOUTH AND ADULTS LIVING WITH PHYSICAL AND/OR COGNITIVE DISABILITIES.' The Barrie programme states ages 5 to 18 and that 'Space is limited.' Catchment grain: NO RESIDENCY RULE IS PUBLISHED — it is venue-scoped, at Painswick C off Ashford Drive in Barrie, not residency-scoped.
+  typical_annual_value_notes: ⚠ PHRASE THE FEE WAIVER WITH ITS YEAR, verbatim: 'There is NO COST TO PLAYERS IN 2026 thanks to the Jays Care Foundation.' Do not ship 'free' unqualified — confirm the current season.
+  application_lifecycle: periodic
+  overview_url: https://barriebaseball.com/challenger-baseball-2/
+  amount_url: https://barriebaseball.com/challenger-baseball-2/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_georgian_college_cice (Community Integration through Co-operative Education (CICE) — Georgian College Barrie)
+  program_id: prog_georgian_college_cice
+  name: Community Integration through Co-operative Education (CICE) — Georgian College Barrie
+  short_name: Georgian College CICE (Barrie)
+  plain_language_summary: A two-year Ontario College certificate for students who need curriculum modification, accommodation and a Learning Facilitator, with three field placements. Within Simcoe it runs at the Barrie campus only. First-year enrolment is limited, and entry needs an Advocate Reference Form and an admissions interview.
+  jurisdiction: local_on
+  serves_municipalities: Barrie
+  administering_tier: single_tier
+  administering_body: Georgian College
+  program_type: education
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|developmental_disability|any
+  diagnosis_gate_notes: ⚠ THE GATE IS FUNCTIONAL, NOT A NAMED DIAGNOSIS. Verbatim: 'designed for STUDENTS WITH DIVERSE LEARNING CHALLENGES WHO REQUIRE ACADEMIC ACCOMMODATIONS AND MODIFICATIONS.' Applicants must 'DEMONSTRATE ACADEMIC NEEDS WHICH REQUIRE CURRICULUM MODIFICATION, ACCOMMODATION, AND LEARNING FACILITATOR SUPPORT IN ORDER TO SUCCEED' and 'DEMONSTRATE A LEVEL OF INDEPENDENCE THAT DOES NOT REQUIRE CONSTANT SUPERVISION'. Entry: OSSD/OSSC, or 19+ on the first day.
+  typical_annual_value_notes: Tuition is not published on the programme page; it links to Georgian's general tuition and fees page, and points to OSAP and to 'awards, scholarships and bursaries'.
+  application_lifecycle: one_time
+  overview_url: https://www.georgiancollege.ca/academics/full-time-programs/community-integration-through-co-operative-education-cice/
+  last_verified_date: 2026-08-20
+  confidence: high
+
 
 ==============================================================================
 LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
@@ -1510,7 +2700,7 @@ LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
 LOCAL MULTI-PROGRAM INTERACTION RULES
 ==============================================================================
 
-# interactions (3 rows)
+# interactions (4 rows)
 
 --- int_simcoe_odsp_ow_discretionary_benefits (ODSP/Ontario Works status opens the County of Simcoe discretionary health benefits)
   interaction_id: int_simcoe_odsp_ow_discretionary_benefits
@@ -1553,12 +2743,26 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
   confidence: high
   notes: 705-722-3132. The month-immediately-before rule is the trap that decides most cases.
 
+--- int_simcoe_inclusion_support_not_equivalent (Municipal inclusion support in Simcoe is not equivalent town to town)
+  interaction_id: int_simcoe_inclusion_support_not_equivalent
+  name: Municipal inclusion support in Simcoe is not equivalent town to town
+  description: Eight municipalities in the Simcoe service area publish something called inclusion support for recreation and camps, and NO TWO ARE THE SAME DEAL. Read at source 2026-08-20, each quote on its own row: BARRIE employs 1:1 inclusion staff for a fee and admits a family's own support person free, but that person must be separately registered into 'Partners in Recreation' for the session. ORILLIA supplies a free one-to-one Buddy at day camp, and otherwise says 'The City of Orillia does not arrange external support workers.' SPRINGWATER'S section is titled 'Inclusion Services' but 'A family member, friend, trained support person or social worker, at least 16 years of age, or older, can provide support' — the Township supplies nobody, and campers must be 'fully potty trained and washroom independent (no pull- ups)'. BRADFORD WEST GWILLIMBURY runs TWO tiers at one Leisure Centre: a PAID 1:1 facilitator where 'Additional one-to-one Inclusion fees are added on top of the general registration fees' and support is 'available for a maximum of 1 week per child', and a FREE Sidekick Volunteer for children 3-13 that 'cannot be guaranteed'. INNISFIL has inclusion counsellors but 'In the event that there is not an Inclusion Facilitator available… the camper does have the option to provide their own qualified mediator or support worker'. NEW TECUMSETH gives residents a facilitator 'for a maximum of two weeks' and warns 'This service fills quickly'.
+  programs_involved: prog_barrie_inclusion_services|prog_barrie_partners_in_recreation|prog_orillia_day_camp_buddy|prog_orillia_external_support_person|prog_springwater_camp_inclusion|prog_bwg_inclusion_support_services|prog_bwg_sidekick_volunteer|prog_innisfil_air_camp_inclusion|prog_newtecumseth_inclusion_support
+  kind: eligibility_rule
+  trigger: A caregiver in the Simcoe service area asks whether their town provides inclusion support for recreation or summer camp.
+  consequence: Answer for the town the family actually lives in, and name the three things that differ: WHO SUPPLIES THE WORKER (the municipality, a volunteer pool, or the family), WHAT IT COSTS (Barrie and Bradford charge for 1:1; Orillia's Buddy and Bradford's Sidekick do not), and HOW LONG IT LASTS (one week in Bradford, two in New Tecumseth, a camp season in Orillia, unstated elsewhere). Where the family must bring their own worker, say so early — a vulnerable-sector check and an agreement form take weeks, and the deadline is usually camp registration day. Never generalise one town's terms to a neighbour.
+  applies_when_other_condition: Municipal recreation and summer camps in the Simcoe service area. Wasaga Beach, Collingwood, Midland, Penetanguishene, Tay, Tiny, Essa, Adjala- Tosorontio, Clearview, Ramara, Severn and Oro-Medonte were not swept for an inclusion provision and are UNKNOWN — twelve named municipalities individually unverified, not 'the rest of the county'.
+  source_url: https://www.townofbwg.com/recreation-culture/bwg-leisure-centre/recreation-programs-and-camps/inclusion-and-support-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+  notes: Each limb is verified verbatim on its own programme row; this interaction exists so the COMPARISON survives, because the failure mode is a confident county-level answer. The same non-equivalence holds on transit: eight municipal systems here carry a support-person provision and the routes differ — Barrie needs an Attendant Card, the County a LINX Support Person Card, Bradford a PDF application, Wasaga Beach 'confirmed eligibility' and a form, and Mid-Pen and Colltrans nothing at all.
+
 
 ==============================================================================
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (28 rows)
+# local_resources (47 rows)
 
 --- loc_karis (Karis Disability Services)
   resource_id: loc_karis
@@ -1574,6 +2778,23 @@ LOCAL RESOURCES
   phone: 416-633-0614
   overview_url: https://karis.org/
   contact_url: https://karis.org/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_kerrys_place (Kerry's Place Autism Services)
+  resource_id: loc_kerrys_place
+  name: Kerry's Place Autism Services
+  short_name: Kerry's Place
+  plain_language_summary: Kerry's Place is Canada's largest autism-services provider — supporting autistic children, youth, and adults with the Ontario Autism Program, ABA, employment help, respite, supported living, and camps. It has a Toronto office and serves families across the region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Toronto (Ontario-wide org)
+  address: 222 Lesmill Road, Toronto, ON M3B 2T5
+  phone: 1-833-775-3779
+  overview_url: https://www.kerrysplace.org/
+  contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1855,6 +3076,24 @@ LOCAL RESOURCES
   last_verified_date: 2026-06-26
   confidence: medium
 
+--- loc_ldays (Learning Disabilities Association of York-Simcoe (LDAYS))
+  resource_id: loc_ldays
+  name: Learning Disabilities Association of York-Simcoe (LDAYS)
+  short_name: LDAYS
+  plain_language_summary: The learning-disabilities association for York Region and Simcoe County. Two things to be straight about: it does NOT fund psychoeducational assessments — it requires one — and its bursary gate is the sharpest here: ADHD alone does not qualify, nor does autism or mild intellectual disability. No Simcoe office; rotating venues. ⛔ Its site is ldays.org, never ldayr.org.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York Region and Simcoe County
+  address: 9030 Leslie Street, Unit 216, Richmond Hill, ON L4B 1G2
+  phone: 905-884-7933
+  overview_url: https://ldays.org/
+  intake_url: https://ldays.org/programs/
+  contact_url: https://ldays.org/about-us/
+  last_verified_date: 2026-08-20
+  confidence: high
+
 --- loc_midland_library (Midland Public Library)
   resource_id: loc_midland_library
   name: Midland Public Library
@@ -2071,5 +3310,315 @@ LOCAL RESOURCES
   overview_url: https://www.dsasc.ca/
   intake_url: https://www.dsasc.ca/join-us.html
   contact_url: https://www.dsasc.ca/contact-us.html
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_barrie_public_library (Barrie Public Library)
+  resource_id: loc_barrie_public_library
+  name: Barrie Public Library
+  short_name: Barrie Public Library
+  plain_language_summary: The library for the largest city in the Simcoe area, and the one running the Visiting Library Service — the rare service written for the caregiver. It also lends Autism Canada sensory kits and DAISY players, and staff will register you for CELA in person or by phone. 705-728-1010.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Barrie|Oro-Medonte
+  administers_programs: prog_barrie_visiting_library_service|prog_barrie_library_sensory_kits
+  parent_org: City of Barrie
+  phone: 705-728-1010
+  overview_url: https://www.barrielibrary.ca/about-bpl/accessibility
+  intake_url: https://www.barrielibrary.ca/about-bpl/get-a-card
+  contact_url: https://www.barrielibrary.ca/about-bpl/accessibility
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_orillia_public_library (Orillia Public Library)
+  resource_id: loc_orillia_public_library
+  name: Orillia Public Library
+  short_name: Orillia Public Library
+  plain_language_summary: Home delivery for people who cannot get in, three borrowable DAISY players, and the one library here whose own words settle the age question about accessible formats: 'Eligible patrons of all ages.' Free membership in Orillia, Oro-Medonte and Severn, and for Chippewas of Rama First Nation. 705-325-2338.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Orillia|Oro-Medonte|Severn|Ramara
+  administers_programs: prog_orillia_visiting_library_service
+  parent_org: City of Orillia
+  address: 36 Mississaga Street West, Orillia, ON L3V 3A6
+  phone: 705-325-2338
+  overview_url: https://www.orilliapubliclibrary.ca/about-us/accessibility/
+  intake_url: https://www.orilliapubliclibrary.ca/about-us/library-memberships/
+  contact_url: https://www.orilliapubliclibrary.ca/about-us/accessibility/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_innisfil_idealab (Innisfil ideaLAB & Library)
+  resource_id: loc_innisfil_idealab
+  name: Innisfil ideaLAB & Library
+  short_name: Innisfil ideaLAB & Library
+  plain_language_summary: Innisfil's library runs the only bookable sensory room in the area, a monthly home delivery service, and the clearest explanation anywhere in this county of who counts as having a print disability — including the boundary that stops a wrong recommendation. 705-431-7410 · accessibility@innisfilidealab.ca.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Innisfil
+  administers_programs: prog_innisfil_library_sensory_room|prog_innisfil_home_library_service
+  parent_org: Town of Innisfil
+  address: 967 Innisfil Beach Road, Innisfil, ON
+  phone: 705-431-7410
+  overview_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
+  intake_url: https://www.innisfilidealab.ca/cela/
+  contact_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_bwg_library (Bradford West Gwillimbury Public Library and Cultural Centre)
+  resource_id: loc_bwg_library
+  name: Bradford West Gwillimbury Public Library and Cultural Centre
+  short_name: Bradford WG Public Library
+  plain_language_summary: Bradford's library lends an Autism Canada sensory kit, reader pens and light therapy lamps, and holds a growing CELA deposit collection of DAISY audiobooks plus two borrowable VictorReader players. Free with a library card. 905-775-3328 ext. 6100.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Bradford West Gwillimbury
+  administers_programs: prog_bwg_library_sensory_kits
+  parent_org: Town of Bradford West Gwillimbury
+  address: 425 Holland Street West, Bradford, ON L3Z 0J2
+  phone: 905-775-3328
+  overview_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
+  contact_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_collingwood_library (Collingwood Public Library)
+  resource_id: loc_collingwood_library
+  name: Collingwood Public Library
+  short_name: Collingwood Public Library
+  plain_language_summary: The only library in the Simcoe area offering NNELS as well as CELA — two national accessible-format services, so a title missing from one may be in the other. Also the largest DAISY fleet around, desktop video magnifiers, and the only infrared assistive listening system in any Simcoe library. 705-445-1571.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Collingwood
+  parent_org: Town of Collingwood
+  phone: 705-445-1571
+  overview_url: https://collingwoodpubliclibrary.ca/about/accessibility
+  contact_url: https://collingwoodpubliclibrary.ca/about/accessibility
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_new_tecumseth_library (New Tecumseth Public Library)
+  resource_id: loc_new_tecumseth_library
+  name: New Tecumseth Public Library
+  short_name: New Tecumseth Public Library
+  plain_language_summary: Three branches — Alliston, Beeton and Tottenham — with CELA registration, two borrowable Victor Reader DAISY players available at any branch on request, BrowseAloud on the website, and a Virtual Membership for people who cannot get in. Membership is free to New Tecumseth and Adjala-Tosorontio residents.
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: New Tecumseth|Adjala-Tosorontio
+  parent_org: Town of New Tecumseth
+  address: 17 Victoria St. E., Alliston, ON L9R 1T3
+  phone: 705-435-5651
+  overview_url: https://ntpl.ca/your-library/accessibility/
+  intake_url: https://ntpl.ca/your-library/library-services/
+  contact_url: https://ntpl.ca/your-library/accessibility/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_dnaagdawenmag_binnoojiiyag (Dnaagdawenmag Binnoojiiyag Child & Family Services)
+  resource_id: loc_dnaagdawenmag_binnoojiiyag
+  name: Dnaagdawenmag Binnoojiiyag Child & Family Services
+  short_name: Dnaagdawenmag Binnoojiiyag
+  plain_language_summary: An Indigenous child-well-being agency with five offices inside the Simcoe area — Barrie, Midland, two on Christian Island and one at Rama. Two things it does are carried nowhere else here: advocating inside the school's special education process, and acting as authorized representative on Jordan's Principle, appeals included.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Barrie|Midland|Tiny|Ramara
+  administers_programs: prog_dbcfs_education_liaison|prog_dbcfs_jordans_principle
+  address: 64 Cedar Pointe Drive, Unit 1405, Barrie, ON L4N 5R7
+  phone: 1-844-523-2237
+  overview_url: https://www.binnoojiiyag.ca/about/communities/
+  intake_url: https://www.binnoojiiyag.ca/contact/
+  contact_url: https://www.binnoojiiyag.ca/contact/local-offices/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_breaking_down_barriers (Breaking Down Barriers Independent Living Resource Centre)
+  resource_id: loc_breaking_down_barriers
+  name: Breaking Down Barriers Independent Living Resource Centre
+  short_name: Breaking Down Barriers
+  plain_language_summary: The independent-living centre for South Georgian Bay — peer support, independent-living skills, resources and referrals across Simcoe, Grey and Bruce, for visible and invisible disabilities alike. They also help you fill in a Direct Funding application and manage the funding afterwards. (705) 445-1543 ext. 301.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Simcoe, Grey and Bruce Counties
+  address: 234 Ste. Marie St., Collingwood, ON L9Y 3K5
+  phone: 705-445-1543
+  overview_url: https://breakingdownbarriers.ca/
+  intake_url: https://breakingdownbarriers.ca/programs-and-services/direct-funding/
+  contact_url: https://breakingdownbarriers.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_community_connection_211 (Community Connection — 211 Central East Ontario)
+  resource_id: loc_community_connection_211
+  name: Community Connection — 211 Central East Ontario
+  short_name: Community Connection (211 Central East)
+  plain_language_summary: Dialling 2-1-1 in Simcoe reaches Community Connection, the local 211 operator, any hour of the day, and you can text it too. If your phone cannot dial three digits — some prepaid and VoIP lines cannot — use 1-877-330-3213.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Central East Ontario (211)
+  address: 199 Campbell Street, Collingwood, ON L9Y 4J9
+  phone: 2-1-1
+  overview_url: https://communityconnection.ca/
+  intake_url: https://cc.search211.ca/
+  contact_url: https://communityconnection.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_sciontario_barrie (Spinal Cord Injury Ontario — Barrie region)
+  resource_id: loc_sciontario_barrie
+  name: Spinal Cord Injury Ontario — Barrie region
+  short_name: SCI Ontario (Barrie region)
+  plain_language_summary: Barrie is a named region on Spinal Cord Injury Ontario's own site, and they serve all of Ontario. You do not necessarily need a spinal cord injury — directory listings describe their reach as people whose physical disability affects their mobility, and their families. Call 1-877-422-1112, or press 1 for service in French.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Barrie region (SCI Ontario)
+  parent_org: Spinal Cord Injury Ontario
+  phone: 1-877-422-1112
+  overview_url: https://www.sciontario.org/
+  intake_url: https://www.sciontario.org/contact-us/
+  contact_url: https://www.sciontario.org/contact-us/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_osmh_childrens_therapy (Children's Therapy Services — Orillia Soldiers' Memorial Hospital)
+  resource_id: loc_osmh_childrens_therapy
+  name: Children's Therapy Services — Orillia Soldiers' Memorial Hospital
+  short_name: OSMH Children's Therapy Services
+  plain_language_summary: For a child from birth to school entry (about six) in the Orillia area with functional limitations, Orillia Soldiers' Memorial has its own children's therapy service, covered by OHIP. All intakes go through the Children's Treatment Network on 1-866-377-0286 — that is the route to use.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Orillia|Midland|Penetanguishene|Tay|Tiny|Severn|Ramara|Oro-Medonte
+  service_system_region: Simcoe North
+  parent_org: Orillia Soldiers' Memorial Hospital
+  address: 170 Colbourne St W, Orillia, ON L3V 2Z3
+  phone: 1-866-377-0286
+  overview_url: https://www.nsmhealthline.ca/displayService.aspx?id=206467
+  intake_url: https://www.ctnsy.ca/
+  contact_url: https://simcoe.ca/residents/children-services/early-intervention/contacts/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_enaahtig_healing_lodge (Enaahtig Healing Lodge and Learning Centre — Simcoe County outreach)
+  resource_id: loc_enaahtig_healing_lodge
+  name: Enaahtig Healing Lodge and Learning Centre — Simcoe County outreach
+  short_name: Enaahtig Healing Lodge (Simcoe)
+  plain_language_summary: Indigenous community mental health and addictions outreach for Simcoe County, run from an Orillia office with its own intake coordinator — (705) 330-4059 ext. 130 or outreachintake@enaahtig.ca. Enaahtig also runs the Miikanaake Justice Program out of Midland.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Simcoe County
+  parent_org: Enaahtig Healing Lodge and Learning Centre
+  address: 334 West Street North, Orillia, ON L3V 5E3
+  phone: 705-330-4059
+  overview_url: https://www.enaahtig.ca/locations
+  intake_url: https://www.enaahtig.ca/locations
+  contact_url: https://www.enaahtig.ca/locations
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_cbhs_barrie (Centre for Behaviour Health Sciences — Barrie site (Mackenzie Health))
+  resource_id: loc_cbhs_barrie
+  name: Centre for Behaviour Health Sciences — Barrie site (Mackenzie Health)
+  short_name: Centre for Behaviour Health Sciences (Barrie)
+  plain_language_summary: Hospital-run behaviour support for children and adults with a developmental disability and significant cognitive delay, autism, or the effects of an acquired brain injury — with a community site in Barrie. 705-728-9143 or 1-888-577-6955, French on request. For ADULTS the way in is DSO on 1-855-277-2121, not the clinic.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York Region and Simcoe County
+  parent_org: Mackenzie Health
+  address: 570 Bryne Drive, Unit H, Barrie, ON L4N 9P6
+  phone: 1-888-577-6955
+  overview_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
+  intake_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
+  contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_york_simcoe_brain_injury (York-Simcoe Brain Injury Services (Barrie office))
+  resource_id: loc_york_simcoe_brain_injury
+  name: York-Simcoe Brain Injury Services (Barrie office)
+  short_name: York-Simcoe Brain Injury Services
+  plain_language_summary: A Mackenzie Health and March of Dimes partnership serving people 16 and over with an acquired brain injury across York Region, Simcoe County and Muskoka. Barrie is the office, not the catchment. The referral form differs by region: York and south Simcoe use Mackenzie Health's, North Simcoe Muskoka uses the NSM ABI Collaborative's.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York Region, Simcoe County and Muskoka
+  parent_org: Mackenzie Health and March of Dimes Canada
+  address: 570 Bryne Dr, Unit H, Barrie, ON L4N 9P6
+  phone: 705-728-9143
+  overview_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
+  intake_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
+  contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_on_solid_ground (On Solid Ground Inc. (Barrie) — OAP Project ImPACT provider)
+  resource_id: loc_on_solid_ground
+  name: On Solid Ground Inc. (Barrie) — OAP Project ImPACT provider
+  short_name: On Solid Ground (Barrie)
+  plain_language_summary: A Barrie clinic named by the province as a Project ImPACT provider for the Ontario Autism Program's caregiver-mediated early years stream — for children 12 to 48 months registered in the OAP. The ministry-funded, no-fee part is Project ImPACT, and you reach it through AccessOAP, not by walking in. (705) 984-4441.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: York and Simcoe (ministry grain for the OAP stream)
+  address: 89 Edgehill Drive, Barrie, ON
+  phone: 705-984-4441
+  overview_url: https://www.osgbehaviour.ca/
+  intake_url: https://www.osgbehaviour.ca/contact
+  contact_url: https://www.osgbehaviour.ca/contact
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_mamaway_wiidokdaadwin (Mamaway Wiidokdaadwin Indigenous Primary Care Team (BANAC))
+  resource_id: loc_mamaway_wiidokdaadwin
+  name: Mamaway Wiidokdaadwin Indigenous Primary Care Team (BANAC)
+  short_name: Mamaway Wiidokdaadwin
+  plain_language_summary: Indigenous primary care with clinics in both Barrie and Orillia, accepting new Indigenous patients, with partnership reach into Rama Health Centre and Beausoleil Family Health Centre. Free culturally based CBT for Indigenous adults — self-referral on 1-877-341-4729 ext. 2883. The clinic publishes its own current wait time.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Barrie|Orillia|Ramara|Tiny
+  parent_org: Barrie Area Native Advisory Circle (BANAC)
+  address: 125 Bell Farm Rd, Suite 200, Barrie, ON
+  phone: 705-721-9554
+  overview_url: https://mamaway.ca/clinic-information/
+  intake_url: https://mamaway.ca/clinic-information/
+  contact_url: https://mamaway.ca/clinic-information/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_employnext (EmployNext — Employment Ontario service system manager (KW-Barrie))
+  resource_id: loc_employnext
+  name: EmployNext — Employment Ontario service system manager (KW-Barrie)
+  short_name: EmployNext (Employment Ontario SSM)
+  plain_language_summary: The body the province put in charge of Employment Ontario services across this catchment. It is routing infrastructure, not a service you receive — the disability supports sit with the providers it contracts. One oddity worth knowing: Barrie is absent from the published municipality list of a catchment named after it.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
+  service_system_region: Kitchener-Waterloo-Barrie (Employment Ontario)
+  parent_org: Serco Canada
+  phone: 1-888-319-7197
+  overview_url: https://employnext.ca/
+  intake_url: https://employnext.ca/service-providers/
+  contact_url: https://employnext.ca/about-us/
   last_verified_date: 2026-08-20
   confidence: high

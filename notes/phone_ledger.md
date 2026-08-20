@@ -604,3 +604,14 @@ Ranked. **Never hedge a row on any of these** — omit the fact or state only wh
 
 **RETIRED (mis-premised, do not call):** the two library-contact items superseded by contacts found
 on the pages themselves — Innisfil Home Library **705-431-7410**, Wasaga Beach **705-429-5481 x2260**.
+
+## R1 (2026-08-20) — Autism Ontario, which region is Hamilton in?
+- **Autism Ontario, 1-800-472-7789.** Ask which REGION serves Hamilton and which regional
+  coordinator's inbox a Hamilton family should use. Their own materials contradict: the event feed
+  publishes "South – Hamilton – …" (five future-dated events, read 2026-08-20) while
+  `autismontario.com/region/south` lists South as Niagara, Brant, Haldimand and Norfolk without
+  Hamilton, and a legacy `hamilton-wentworth-chapter/central-west-region` path still resolves.
+  `loc_autism_ontario`'s served `service_system_region` now records the disagreement instead of
+  asserting a side (`scripts/r1_fix_autism_ontario_served_region.py`). **Why it matters:** a family
+  sent to the wrong regional coordinator's inbox gets silence, not a redirect — and the row carries
+  no Hamilton phone or address, only e-mail, so there is no fallback.

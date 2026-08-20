@@ -44,10 +44,10 @@ GEOGRAPHY CROSSWALK — REGION OF HALTON
   everyday_names: Aldershot|Alton Village|Brant Hills|Headon Forest|Roseland|Tyandaga
   cmsm: Region of Halton (Consolidated Municipal Service Manager / Service System Manager)
   dso_region: Central West Region (DSOCWR)
-  oh_athome_region: Mississauga Halton
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Halton DSB|Halton Catholic DSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-11
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- Milton
@@ -1471,7 +1471,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (37 rows)
+# local_resources (38 rows)
 
 --- loc_oh_athome_hnhb (Ontario Health atHome (Hamilton Niagara Haldimand Brant))
   resource_id: loc_oh_athome_hnhb
@@ -1588,7 +1588,7 @@ LOCAL RESOURCES
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
   service_system_region: Peel, Halton, Dufferin
-  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite
+  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite|prog_erinoak_adrs|prog_erinoak_transitions|prog_erinoak_preschool_speech_language|prog_erinoak_oap_delivery
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
   overview_url: https://www.erinoakkids.ca/
@@ -2110,3 +2110,22 @@ LOCAL RESOURCES
   contact_url: https://www.redcross.ca/
   last_verified_date: 2026-08-17
   confidence: medium
+
+--- loc_oh_athome_peel_halton (Ontario Health atHome — the two branches serving Peel and Halton)
+  resource_id: loc_oh_athome_peel_halton
+  name: Ontario Health atHome — the two branches serving Peel and Halton
+  short_name: OH atHome (Mississauga Halton · Central West)
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Milton|Halton Hills
+  service_system_region: Mississauga Halton · Central West
+  parent_org: Ontario Health atHome
+  address: 2655 North Sheridan Way, Suite 140, Mississauga, ON L5K 2P8 (Mississauga Halton) · 199 County Court Blvd., Brampton, ON L6W 4P3 (Central West)
+  phone: 1-833-515-1234
+  overview_url: https://ontariohealthathome.ca/region/mississauga-halton/
+  intake_url: https://ontariohealthathome.ca/find-my-local-office/
+  contact_url: https://ontariohealthathome.ca/region/central-west/
+  last_verified_date: 2026-08-20
+  confidence: high

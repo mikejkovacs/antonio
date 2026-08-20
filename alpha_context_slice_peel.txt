@@ -43,7 +43,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
   oh_athome_region: Mississauga Halton
   ctc_name: ErinoakKids Centre for Treatment and Development
   school_boards: Peel DSB|Dufferin-Peel CDSB|CS Viamonde|CSC MonAvenir
-  last_verified_date: 2026-06-11
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- Brampton
@@ -78,7 +78,7 @@ GEOGRAPHY CROSSWALK — REGION OF PEEL
 LOCAL PROGRAMS — REGION OF PEEL
 ==============================================================================
 
-# programs (62 rows)
+# programs (78 rows)
 
 --- prog_peel_transhelp (TransHelp)
   program_id: prog_peel_transhelp
@@ -1761,6 +1761,421 @@ LOCAL PROGRAMS — REGION OF PEEL
   last_verified_date: 2026-08-20
   confidence: high
 
+--- prog_mississauga_nstal (Next Step to Active Living (NSTAL) — City of Mississauga)
+  program_id: prog_mississauga_nstal
+  name: Next Step to Active Living (NSTAL) — City of Mississauga
+  short_name: NSTAL adult day program (Mississauga)
+  plain_language_summary: An adult day program for people with an acquired physical disability — Parkinson's, MS, stroke — run by the City of Mississauga at Huron Park Recreation Centre. It runs all year in four sessions and you can join part-way through with fees prorated, so a diagnosis in March does not mean waiting until September. TWO THINGS TO CHECK FIRST: it is not for someone whose primary diagnosis is Alzheimer's or another dementia, and a physician or allied health professional must complete the referral. Halton residents are eligible too. 905-615-4820 ext. 2294.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Recreation and Culture
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Criteria, verbatim: 'Age 21 or older with a primary diagnosis of an acquired physical disability including but not limited to Parkinson's Disease, Multiple Sclerosis, and stroke.' ⚠ EXCLUSION, verbatim: 'This program is not suitable for individuals with a diagnosis of Alzheimer's Disease or other dementias.' ⚠ CATCHMENT IS CROSS-BOUNDARY, verbatim: 'A resident of Mississauga or Halton region' — a Halton family can attend this City of Mississauga programme, and nothing else in Layer 1 says so.
+  typical_annual_value_notes: PHONE for the rate. Verbatim: 'fees calculated on a per activity basis. Activity fees are calculated each session, which varies in length.' No dollar figure is published anywhere. Ask Dawn Pech, 905-615-4820 ext. 2294 what a typical session costs and whether ActiveAssist (prog_mississauga_activeassist) reduces it.
+  application_lifecycle: periodic
+  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
+  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
+  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
+  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
+  action_url: https://www.centralregistry.ca/
+  funding_period_rules: Verbatim: 'The program runs year-round organized into four annual sessions… Sessions vary in length from 8 to 12 weeks.' Mid-session entry is allowed, verbatim: 'Admission to the program can occur at any time throughout a session with fees prorated based on the number of days remaining in the session.'
+  program_mechanics: Referral is the gate, verbatim: 'Completion of the Referral for participation which can be completed by a physician or allied health professional.' Then registration with per-activity fees; scheduled payments available; no drop-in. Apply through centralregistry.ca.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_sauga_stroke_breakers (Sauga Stroke Breakers — City of Mississauga)
+  program_id: prog_mississauga_sauga_stroke_breakers
+  name: Sauga Stroke Breakers — City of Mississauga
+  short_name: Sauga Stroke Breakers
+  plain_language_summary: A City of Mississauga programme for stroke survivors working on mobility and independence, at Mississauga Valley Community Centre. For adults who are medically stable and manage personal care and decisions independently or with minimal help — it sits after rehab, not instead of it. You start with a meet-and-greet, interview and tour, and need a physician or medical professional to sign a referral. Bring your own lunch and arrange your own transport. 905-615-4670 ext. 8282.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Recreation and Culture
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Verbatim: 'a program that gives stroke survivors the chance to work on improving their mobility and independence.' The four criteria, verbatim: '18 years of age or older · Medically stable · Stroke survivor · Independent or requires minimal assistance in personal care and decision-making.' Gated on stroke specifically — not a general physical-disability programme.
+  typical_annual_value_notes: PHONE — no cost is published. Ask on the intake call (905-615-4670 ext. 8282), and ask whether ActiveAssist (prog_mississauga_activeassist) applies.
+  application_lifecycle: periodic
+  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
+  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
+  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
+  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
+  program_mechanics: Live intake, verbatim: 'A meet and greet with an intake interview, facility tour, and opportunity to ask questions will be scheduled with program staff.' Consent and a physician / medical-professional referral form are required. Participants bring their own lunch and arrange their own transport.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_therapeutic_recreation (Therapeutic Recreation programs — City of Mississauga)
+  program_id: prog_mississauga_therapeutic_recreation
+  name: Therapeutic Recreation programs — City of Mississauga
+  short_name: Mississauga Therapeutic Recreation
+  plain_language_summary: Mississauga's land and water therapeutic programs are the middle rung nobody tells you about: gentler than a regular fitness class, open without a disability label. The City's wording is 'anyone who requires gentle fitness, is living with chronic disease, or recovering from an injury or surgery' — arthritis, diabetes, heart conditions, and a Warm Water Fibromyalgia stream by name. It is the parent of two diagnosis-gated programmes: Next Step to Active Living and Sauga Stroke Breakers. If you have extended health coverage, ask your insurer — some plans reimburse these.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — Recreation and Culture
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Our land and water therapeutic programs are designed for anyone who requires gentle fitness, is living with chronic disease, or recovering from an injury or surgery. They are helpful after completing required rehabilitation or after being advised to be physically active by a doctor.' Named conditions, verbatim: 'arthritis, diabetes, heart conditions, and more', plus a Warm Water Fibromyalgia stream. THE HOOK IS A CHRONIC CONDITION, NOT A DISABILITY LABEL — and no referral or assessment is published.
+  typical_annual_value_notes: Registered and drop-in fees are in the City's recreation catalogue. Before you pay, verbatim: 'Coverage varies depending on your insurance, you should check with your provider.' ActiveAssist (prog_mississauga_activeassist) reduces City recreation fees.
+  application_lifecycle: periodic
+  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
+  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
+  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
+  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_multisensory_room (Multi-sensory Room at Paul Palleschi Recreation Centre — City of Brampton)
+  program_id: prog_brampton_multisensory_room
+  name: Multi-sensory Room at Paul Palleschi Recreation Centre — City of Brampton
+  short_name: Brampton Multi-sensory Room
+  plain_language_summary: A calm, low-stimulus room at Paul Palleschi Recreation Centre with light features, sounds and objects, which the City runs both as a drop-in and as a space you can rent. The drop-in runs in two bands — 6 months to 4 years, and age 14 and up — and the City describes it as a personalised sensory experience for people living with a disability. There is one route in for both uses: email inclusionprograms@brampton.ca. Neither the drop-in nor the rental rate is published, so ask when you email.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: City of Brampton — Recreation (Inclusion and Integration)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Sensory needs are met with calming light features, sounds, and objects.' Programmed use, verbatim: 'Multi-Sensory Drop-In (6 months to 4 years, age 14+) — This therapeutic space will provide individuals living with a disability a personalized sensory input experience.' No diagnosis test and no assessment is published. ⚠ THE AGE STRING IS TWO BANDS, NOT A RANGE — 6 months to 4 years, and 14 and over. No drop-in is published for a child between 5 and 13.
+  typical_annual_value_notes: PHONE / EMAIL — neither the drop-in fee nor the rental rate is published anywhere. Ask inclusionprograms@brampton.ca, and ask whether the Accessibility Support Discount (prog_brampton_accessibility_support_discount) applies.
+  application_lifecycle: periodic
+  overview_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusive-Registered-and-Drop-in-Programs.aspx
+  apply_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_caledon_snoezelen_room (Snoezelen Room at the Caledon Centre for Recreation and Wellness)
+  program_id: prog_caledon_snoezelen_room
+  name: Snoezelen Room at the Caledon Centre for Recreation and Wellness
+  short_name: Caledon Snoezelen Room (CCRW)
+  plain_language_summary: A bookable low-stimulus sensory room in Bolton, $5.75 including HST per 30-minute block — the only one of Peel's three municipal sensory spaces with a published price, and no residency restriction is published, so a Brampton or Mississauga family can book it too. READ THIS BEFORE YOU GO: the room is NOT staffed while you use it, the person using it must be accompanied throughout and may never be left alone, and the support person must complete a short orientation before the first visit. Book in person or by phone, 905-584-2272 ext. 7327.
+  jurisdiction: local_on
+  serves_municipalities: Caledon
+  administering_tier: city
+  administering_body: Town of Caledon — Recreation (Support and Inclusion)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'The room is often used by individuals with disabilities, diverse sensory needs, or anyone who benefits from a low-stimulus, controlled setting.' No diagnosis test, no age gate, and NO RESIDENCY RESTRICTION IS PUBLISHED. ⚠ THE ACCESS CONDITION IS A HARD ONE, verbatim: 'The room is not supervised by staff during use. Participants must always be accompanied by a parent, guardian, or support person and may not be left alone in the space.' A one-to-one ratio is recommended, up to four people may attend, and 'Before the first visit, support persons are required to complete a short orientation.' This is not respite — the caregiver stays.
+  typical_annual_value_notes: Verbatim: 'The Snoezelen Room is available for $5.75 (HST included) per 30-minute time blocks.' Confirmed on the Town's own page 2026-08-20 and re-checked the same day for this build. Caledon's recreation fees are set annually by Council, so treat the figure as current-year and confirm on booking.
+  application_lifecycle: periodic
+  overview_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  amount_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  eligibility_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  contact_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_miway_sunflower (Hidden Disabilities Sunflower Program — MiWay (Mississauga))
+  program_id: prog_miway_sunflower
+  name: Hidden Disabilities Sunflower Program — MiWay (Mississauga)
+  short_name: MiWay Sunflower lanyard
+  plain_language_summary: A free lanyard you wear on MiWay to signal, without explaining yourself, that you may need a bit more help or a bit more time. No application, no diagnosis, no assessment — you collect one from the Information Booth inside the City Centre Transit Terminal, or ask at miwayhelps@mississauga.ca. MiWay's wording names the carer: 'You or your carer can use your Sunflower to tell us about the additional help you may need.' Brampton Transit and TransHelp are not participants — theirs is MagnusCards.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: City of Mississauga — MiWay
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate at all — no diagnosis, no application, no assessment. Verbatim: 'The Hidden Disabilities Sunflower lets us know that you may need some additional support. It is a discreet sign to indicate to people around you that you may need additional support, help or a little more time.' ⚠ THE CARER IS NAMED IN THE PROGRAMME'S OWN WORDING, which is rare: 'You or your carer can use your Sunflower to tell us about the additional help you may need.'
+  typical_annual_value_notes: Free. No fee, no application, no proof of diagnosis.
+  application_lifecycle: one_time
+  overview_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  eligibility_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  apply_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_magnuscards_peel (MagnusCards — Brampton Transit and TransHelp)
+  program_id: prog_magnuscards_peel
+  name: MagnusCards — Brampton Transit and TransHelp
+  short_name: MagnusCards (Brampton Transit · TransHelp)
+  plain_language_summary: A free app that turns riding the bus into step-by-step picture cards, built for people with autism or other cognitive differences. Two Peel transit bodies publish their own decks: Brampton Transit has seven, covering fares and PRESTO through to riding with an accessibility device, and TransHelp has six, including buying and using taxi vouchers and travelling beyond Peel's borders. Nothing to apply for and no cost. ⚠ MiWay does NOT publish MagnusCards decks — Mississauga's equivalent is the Sunflower lanyard.
+  jurisdiction: local_on
+  serves_municipalities: Brampton|Mississauga|Caledon
+  administering_tier: region
+  administering_body: City of Brampton (Brampton Transit) and Region of Peel (TransHelp)
+  program_type: education
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|intellectual_disability|developmental_disability
+  diagnosis_gate_notes: No gate — a free public app. Verbatim: 'a free mobile app designed for those with autism or other cognitive special needs. It provides structured, step-by-step guidance with a game design to help teach a variety of life skills through free downloadable card decks.' The Region's own page, verbatim: 'supports new transit riders and passengers with autism and other cognitive special needs.'
+  typical_annual_value_notes: Free app, free decks. No registration, no proof of diagnosis.
+  application_lifecycle: one_time
+  overview_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
+  eligibility_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
+  apply_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
+  contact_url: https://www.peelregion.ca/transhelp/eligibility-categories-application-guidelines/accessible-public-transit-peel
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_adrs (Assistive Device Resource Service (ADRS) — ErinoakKids)
+  program_id: prog_erinoak_adrs
+  name: Assistive Device Resource Service (ADRS) — ErinoakKids
+  short_name: ErinoakKids ADRS
+  plain_language_summary: ErinoakKids assesses children for communication devices, writing aids and adapted switch access, and authorises Assistive Devices Program funding for them — which matters, because Ontario publishes no list of who can. The gates are specific: a full communication assessment expects a child already using at least 20 different symbols in more than one setting, and a child using 2 to 19 gets a workshop instead; writing aids run 7 to 18 and need a long-term PHYSICAL disability, not a primary learning disability. 905-855-2690.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: service_eligibility_gateway
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  gateway_program_id: prog_adp
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability|autism
+  diagnosis_gate_notes: THREE STREAMS, THREE GATES, all verbatim. Face-to-Face Communication, full assessment: 'Client currently uses a minimum of 20 different symbols…to communicate intentionally in more than one environment'; adapted access: 'at least 2 different symbols… and has difficulty pushing buttons'; the Communicating with Pictures workshop covers '2-19 different symbols'. Writing Aids: 'Client is unable to use a pen/pencil and paper to write due to a long-term physical disability' — 7-18 for ADP funding, PHYSICAL rather than primary learning disability, with a separate under-6 pathway. Adapted Access: documented physical disability, complex switch needs at home.
+  typical_annual_value_notes: The service itself is part of ErinoakKids' funded programme. The DEVICE is funded through the provincial Assistive Devices Program (prog_adp), which pays 75% of an approved device's cost — ADRS is the authorizing route, not the money.
+  application_lifecycle: periodic
+  overview_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
+  eligibility_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
+  apply_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  program_mechanics: Referral into ErinoakKids, then a stream-specific assessment, then ADP authorization for the device. The Communicating with Pictures workshop exists for the child who does not yet meet the 20-symbol threshold — a 'no' on the full assessment is not the end.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_transitions (Transitions Services — ErinoakKids)
+  program_id: prog_erinoak_transitions
+  name: Transitions Services — ErinoakKids
+  short_name: ErinoakKids Transitions
+  plain_language_summary: Help planning the two hard handovers: into high school, and out of children's services into the adult system at 19. ⚠ YOU CANNOT REFER YOURSELF. Your child must already be receiving at least one other ErinoakKids service and an ErinoakKids clinician makes the referral — so ask the clinician you already see, the OT, the physio or the speech-language pathologist. If nobody at ErinoakKids sees your child, this door is closed and the adult-side route is Developmental Services Ontario Central West.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 12
+  age_max: 19
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Three referral reasons, verbatim: 'Clients approaching age 19 and preparing to enter the adult service sector or post-secondary education' · 'Clients transitioning to high school with concerns regarding the appropriate setting and program' · 'Clients with complex medical needs, to ensure those needs will be met within the adult service system.' ⚠ THE REAL GATE IS EXISTING ATTACHMENT, NOT A DIAGNOSIS: the youth must already receive at least one other ErinoakKids service and the referral comes from an ErinoakKids clinician.
+  typical_annual_value_notes: Not published, and not decision-blocking — it is a clinician-referred service inside an existing ErinoakKids relationship.
+  application_lifecycle: one_time
+  overview_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
+  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
+  apply_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  program_mechanics: Route: an ErinoakKids clinician already working with the youth submits the referral. There is no public application form and no intake line for families.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_preschool_speech_language (Preschool Speech and Language — ErinoakKids)
+  program_id: prog_erinoak_preschool_speech_language
+  name: Preschool Speech and Language — ErinoakKids
+  short_name: ErinoakKids Preschool Speech and Language
+  plain_language_summary: Speech and language help for children from six months old until the June 30 of the year they are eligible to start junior kindergarten, and a child seen and discharged can be referred back up until April 1 of that year. Free, no diagnosis needed, for families in Peel, Halton or Dufferin. ⚠ ONE PRACTICAL TRAP: the referral form is a password-protected PDF and the password is shown on the thank-you page after you submit the request. Close that page and you cannot open your own form — screenshot it, or call 905-855-2690.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 5
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'Children with speech and/or language problems, aged six months until June 30 of the year they are eligible to enter junior kindergarten (JK).' Re-referral, verbatim: 'the child can be referred to the program again, up until April 1 of the year that they are about to enter JK.' Catchment, verbatim: 'Must live in Peel, Halton or Dufferin.' No diagnosis is required — the gate is an observed speech or language problem. ⚠ DO NOT CALL ERINOAKKIDS THE 'LEAD AGENCY' FOR THIS PROGRAMME. The phrase returns zero hits on the page; it is a plausible claim with no source.
+  typical_annual_value_notes: Free — a provincially funded preschool speech and language service. No fee is published.
+  application_lifecycle: one_time
+  overview_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
+  eligibility_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
+  apply_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  program_mechanics: Request a referral form on the page; it is a password-protected PDF and the password appears on the Thank You page after the request — capture it before you navigate away.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_erinoak_oap_delivery (Ontario Autism Program services delivered by ErinoakKids)
+  program_id: prog_erinoak_oap_delivery
+  name: Ontario Autism Program services delivered by ErinoakKids
+  short_name: OAP delivery — ErinoakKids
+  plain_language_summary: ErinoakKids is one of the agencies that actually delivers Ontario Autism Program services in Peel — where a registered family goes to RECEIVE them, not to apply. It publishes Caregiver-Mediated Early Years (12 months to four years), Entry to School (three to six, entering school for the first time), Urgent Response Services (to 18), Autism/ABA services and free Foundational Family Services. The gate is the province's: 'your child must be registered with the OAP to access these services.' 905-855-2690.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: ErinoakKids Centre for Treatment and Development (an OAP delivery agency)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 18
+  gateway_program_id: prog_oap_core
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Gate, verbatim: 'your child must be registered with the OAP to access these services.' Stream bands, verbatim: Caregiver-Mediated Early Years '12 months to four years'; Entry to School 'three to six years of age', registered and entering school for the first time; Urgent Response Services to 18, 'time-limited services and supports intended to respond rapidly to a specific need'. ⚠ THREE OAP STREAMS, NOT FOUR — 'Core Clinical' returns zero hits on this page.
+  typical_annual_value_notes: The money is the province's — see prog_oap_core for budgets and funding rules. Foundational Family Services are free with no limit on how often a family registers.
+  application_lifecycle: periodic
+  overview_url: https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings
+  eligibility_url: https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings
+  apply_url: https://www.erinoakkids.ca/all-services/services/autism-services
+  contact_url: https://www.erinoakkids.ca/about-us/contact-us
+  program_mechanics: Register with the Ontario Autism Program first (prog_oap_core — the province's AccessOAP route), then choose ErinoakKids as a delivery agency. Foundational Family Services need no catchment match and can be taken from more than one provider at once.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_kerrys_online_safety_gaming (Online Safety and Video Gaming — Kerry's Place)
+  program_id: prog_kerrys_online_safety_gaming
+  name: Online Safety and Video Gaming — Kerry's Place
+  short_name: Kerry's Place Online Safety and Video Gaming
+  plain_language_summary: A ten-week in-person group for autistic young people aged 10 to 17 who want to stay safe on social media, apps and video games — two hours a week, $220 for the ten weeks, autism diagnosis required. It is the online-world rung of the same safety ladder as My Safe Life and Home Safety, and the one covering the risk most families worry about and least often find a programme for. Book through Kerry's Place intake, 1-833-775-3779.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Kerry's Place Autism Services
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 10
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: Verbatim: 'This group session is for Autistic youth and teens ages 10-17 who want to stay safe while using social media, apps and video games.' Who is this for: 'Autistic Children/Youth 10-17'. Additional information: 'ASD diagnosis'. ⚠ DO NOT WIDEN THE AGE BAND ON A DATA REFRESH — this product's wp-json record has degraded to an EMPTY audience array and an age term of 'Any Age' where siblings carry proper bands. The rendered page says 10-17 and that is what is true.
+  typical_annual_value_low: 220
+  typical_annual_value_high: 220
+  typical_annual_value_notes: Cost $220 for the full programme — 2 hours a week for 10 weeks, in person; published on the programme's own page. Passport (prog_passport_baseline) and SSAH (prog_ssah) can both be spent on programmes of this kind; ask the intake team what receipt they issue.
+  application_lifecycle: one_time
+  overview_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
+  amount_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
+  eligibility_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
+  apply_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
+  contact_url: https://www.kerrysplace.org/
+  funding_period_rules: 10 weeks, 2 hours per week, in person. One-off enrolment per cohort.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_pirs (Peel Inclusion Resource Services (PIRS) — Region of Peel)
+  program_id: prog_pirs
+  name: Peel Inclusion Resource Services (PIRS) — Region of Peel
+  short_name: PIRS (Peel Inclusion Resource Services)
+  plain_language_summary: A free Region of Peel service that puts a resource consultant alongside your child's child-care staff to build a plan so your child can take part fully. No diagnosis is needed — the Region says so in as many words. ⚠ BUT A SECOND GATE DECIDES IT: your child must be 12 or younger AND already attending licensed child care in Peel (or have a confirmed start date within two weeks). If your child is at home or waiting for a space, PIRS is closed to you — the Region routes those families to Infant and Child Development Services Peel instead. Referral online; a consultant calls within 20 days.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga|Brampton|Caledon
+  administering_tier: region
+  administering_body: Region of Peel — Early Years and Child Care Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'a free service that helps children who need extra support to participate fully in licensed child care. Some children with cognitive, physical, social, emotional, communication, or behavioural needs may need extra support…' And: 'A diagnosis is not needed.' ⚠ THE SECOND GATE, verbatim and hard: 'PIRS is available to children 12 years and younger who attend licensed child care in Peel.' NOT ENROLLED MEANS NOT ELIGIBLE. The Region redirects those families itself, verbatim: 'If you're not planning to enroll your child in licensed child care and have concerns about your child's development — Contact Infant and Child Development Services Peel.'
+  typical_annual_value_notes: Free. The Region's own first word for it is 'a free service'.
+  application_lifecycle: one_time
+  overview_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
+  eligibility_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
+  apply_url: https://regionofpeel.my.site.com/pirsconsent
+  contact_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
+  action_url: https://regionofpeel.my.site.com/pirsconsent
+  program_mechanics: Two doors. If your child attends a licensed infant, toddler or preschool programme — or has a confirmed start date within the next 2 weeks — you submit the referral yourself at regionofpeel.my.site.com/pirsconsent, and, verbatim, 'A resource consultant will contact you within 20 days of your referral submission.' If your child is in a before- or after-school programme the route is the programme supervisor instead, and the support is short-term.
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_mississauga_library_homebound (Homebound service — Mississauga Library)
+  program_id: prog_mississauga_library_homebound
+  name: Homebound service — Mississauga Library
+  short_name: Mississauga Library Homebound
+  plain_language_summary: Free library delivery to your home or care facility every four weeks if you cannot get to a branch. Mississauga's wording is the widest of Peel's three systems: 'unable to visit the library due to health' OR having 'accessibility concerns or considerations' — no disability label needed. The same accessible-services layer includes the CELA print-disability collection, borrowable DAISY players at Hazel McCallion Central, and sensory kits at every branch except South Common. Homebound.Library@mississauga.ca, 905-615-3500, TTY 905-896-5151.
+  jurisdiction: local_on
+  serves_municipalities: Mississauga
+  administering_tier: city
+  administering_body: Mississauga Library (City of Mississauga)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: 'If you are unable to visit the library due to health, have accessibility concerns or considerations, you can use our homebound services to receive a free monthly delivery.' CELA, verbatim: 'designed for people who have difficulty reading print due to a visual, physical or learning disability.' Sensory kits are for 'Individuals on the autism spectrum, as well as people with anxiety… Available at all locations (exception: South Common Library).'
+  typical_annual_value_notes: Free with a Mississauga library card.
+  application_lifecycle: one_time
+  overview_url: https://www.mississauga.ca/library/using-the-library/accessibility/
+  eligibility_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
+  apply_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
+  contact_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_brampton_library_vls (Visiting Library Service — Brampton Library)
+  program_id: prog_brampton_library_vls
+  name: Visiting Library Service — Brampton Library
+  short_name: Brampton Library VLS
+  plain_language_summary: Volunteers deliver library material to homebound Brampton residents, free. ⚠ READ THE WORDING BEFORE ASSUMING YOU QUALIFY: Brampton names age, a physical or visual disability, or temporary immobilisation from illness or injury — as published it does NOT name intellectual, developmental, psychiatric or hearing disability. If you are not on that list, call and ask rather than ruling yourself out. The CELA collection does cover learning disability. Apply online or at any branch. vls@bramptonlibrary.ca, 905-793-4636 ext. 74228, TTY 1-866-959-9994.
+  jurisdiction: local_on
+  serves_municipalities: Brampton
+  administering_tier: city
+  administering_body: Brampton Library (Brampton Public Library board)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|sensory
+  diagnosis_gate_notes: Verbatim, and quote it rather than broadening it: 'This free service is available to residents who cannot visit the library because of age, a physical or visual disability, or temporary immobilization due to illness or injury.' ⚠ AS PUBLISHED THIS DOES NOT NAME intellectual, developmental, psychiatric or hearing disability — that is the Library's wording, not an assessment, so tell a family what it says and tell them to ask. CELA is wider: 'a learning, physical, or visual disability that prevents a person from reading conventional print.'
+  typical_annual_value_notes: Free with a Brampton Library card.
+  application_lifecycle: one_time
+  overview_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
+  eligibility_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
+  apply_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
+  contact_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- prog_caledon_library_vls (Visiting Library Service — Caledon Public Library)
+  program_id: prog_caledon_library_vls
+  name: Visiting Library Service — Caledon Public Library
+  short_name: Caledon Library VLS
+  plain_language_summary: The widest-open of Peel's three library home-delivery services, and the plainest: for 'members of the community who have difficulty visiting a library branch'. No diagnosis, no age test, no medical wording at all — free with a Caledon Public Library card. ⚠ ONE LIMIT: the contactless doorstep drop-off and pick-up depends on volunteers, and the Library says it is only accepting volunteer applications for the Caledon East area — ask what coverage looks like where you live. 905.857.1400, vls@caledon.library.on.ca.
+  jurisdiction: local_on
+  serves_municipalities: Caledon
+  administering_tier: city
+  administering_body: Caledon Public Library (seven branches)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim, and this is the whole gate: 'Our Visiting Library Service is designed to bring library materials to members of the community who have difficulty visiting a library branch… a contactless drop-off and pick-up service outside your home with the help of volunteers.' PURELY FUNCTIONAL — not diagnostic, not age-gated. Do not narrow it and do not broaden it. Cost, verbatim: 'The service is free to residents with your Caledon Public Library card.'
+  typical_annual_value_notes: Free with a Caledon Public Library card.
+  application_lifecycle: one_time
+  overview_url: https://caledon.library.on.ca/visiting-library-service/
+  eligibility_url: https://caledon.library.on.ca/visiting-library-service/
+  apply_url: https://caledon.library.on.ca/visiting-library-service/
+  contact_url: https://caledon.library.on.ca/visiting-library-service/
+  last_verified_date: 2026-08-20
+  confidence: high
+
 
 ==============================================================================
 LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
@@ -1849,7 +2264,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (19 rows)
+# local_resources (24 rows)
 
 --- loc_karis (Karis Disability Services)
   resource_id: loc_karis
@@ -1916,7 +2331,7 @@ LOCAL RESOURCES
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
   service_system_region: Peel, Halton, Dufferin
-  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite
+  administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite|prog_erinoak_adrs|prog_erinoak_transitions|prog_erinoak_preschool_speech_language|prog_erinoak_oap_delivery
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
   overview_url: https://www.erinoakkids.ca/
@@ -2058,7 +2473,7 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
-  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon
+  serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
@@ -2198,5 +2613,99 @@ LOCAL RESOURCES
   overview_url: https://www.chs.ca/hearing-clinics/mississauga
   intake_url: https://www.chs.ca/hearing-clinics/mississauga
   contact_url: https://www.chs.ca/
+  last_verified_date: 2026-08-20
+  confidence: medium
+
+--- loc_oh_athome_peel_halton (Ontario Health atHome — the two branches serving Peel and Halton)
+  resource_id: loc_oh_athome_peel_halton
+  name: Ontario Health atHome — the two branches serving Peel and Halton
+  short_name: OH atHome (Mississauga Halton · Central West)
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Milton|Halton Hills
+  service_system_region: Mississauga Halton · Central West
+  parent_org: Ontario Health atHome
+  address: 2655 North Sheridan Way, Suite 140, Mississauga, ON L5K 2P8 (Mississauga Halton) · 199 County Court Blvd., Brampton, ON L6W 4P3 (Central West)
+  phone: 1-833-515-1234
+  overview_url: https://ontariohealthathome.ca/region/mississauga-halton/
+  intake_url: https://ontariohealthathome.ca/find-my-local-office/
+  contact_url: https://ontariohealthathome.ca/region/central-west/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_snapso (SNAPSO — Special Needs Adult Program Services Organization)
+  resource_id: loc_snapso
+  name: SNAPSO — Special Needs Adult Program Services Organization
+  short_name: SNAPSO (Brampton day program)
+  plain_language_summary: A Brampton day programme for adults 21+ with a developmental disability, $90 a day, one day a week or five. There IS a waitlist and capacity is 30 a day, so call early. Anyone can refer — no professional gate. 905-458-6217.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Brampton|Caledon
+  service_system_region: Region of Peel
+  address: c/o Ellen Mitchell Recreation Centre, 922 North Park Drive, Brampton, ON L6S 3Y5
+  phone: 905-458-6217
+  overview_url: https://www.snapso.ca/
+  intake_url: https://www.snapso.ca/frequently-asked-questions
+  contact_url: https://www.snapso.ca/contact-us
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_wheretostart (WhereToStart.ca — Peel's coordinated access for child and youth mental health)
+  resource_id: loc_wheretostart
+  name: WhereToStart.ca — Peel's coordinated access for child and youth mental health
+  short_name: WhereToStart.ca
+  plain_language_summary: One number for free, confidential mental-health services for children, youth and families in Peel: 905-451-4655. It is a routing door, not a service — it listens and connects you to the right programme. Operated by EveryMind. Also the intake for the Peel Infant-Parent Program and for PIRS.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  administers_programs: prog_pirs
+  parent_org: EveryMind Mental Health Services
+  address: Peel Region (intake by phone and online)
+  phone: 905-451-4655
+  overview_url: https://wheretostart.ca/
+  intake_url: https://wheretostart.ca/request-an-intake/
+  contact_url: https://wheretostart.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_everymind (EveryMind Mental Health Services)
+  resource_id: loc_everymind
+  name: EveryMind Mental Health Services
+  short_name: EveryMind (formerly Peel Children's Centre)
+  plain_language_summary: Peel's lead agency for child and youth mental health — free, confidential, voluntary, up to age 25. It runs the 24/7 Peel crisis line (905-278-9036, press 1), the WhereToStart intake door and Tangerine single-session counselling. Routine intake is 905-451-4655, NOT the crisis number.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  address: 85A Aventura Court, Mississauga, ON L5T 2Y6
+  phone: 905-795-3500
+  overview_url: https://everymind.ca/
+  intake_url: https://wheretostart.ca/request-an-intake/
+  contact_url: https://everymind.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_icds_peel (Infant and Child Development Services Peel (ICDSP))
+  resource_id: loc_icds_peel
+  name: Infant and Child Development Services Peel (ICDSP)
+  short_name: ICDS Peel
+  plain_language_summary: For children 6 and under with a developmental delay or at risk of one — premature birth, a diagnosed medical condition, prenatal substance exposure, a sibling with autism, or feeding support. PARENTS CAN REFER THEMSELVES: 905-568-3806 ext. 3203, leave a message. This is where the Region sends you if your child is not in licensed child care and so cannot use PIRS.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: region
+  serves_municipalities: Mississauga|Brampton|Caledon
+  service_system_region: Region of Peel
+  parent_org: Trillium Health Partners
+  address: Mississauga, ON (Trillium Health Partners — Women's and Children's Health)
+  phone: 905-568-3806
+  overview_url: https://www.icdspeel.ca/
+  intake_url: https://www.icdspeel.ca/how-to-refer
+  contact_url: https://www.icdspeel.ca/how-to-refer
   last_verified_date: 2026-08-20
   confidence: medium

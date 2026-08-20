@@ -2854,7 +2854,7 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   retroactive_window: N/A
   funding_period_rules: Funded from the CMSM's annual CWELCC/child-care allocation; no per-family funding period — continues while the child is enrolled and needs support.
   program_mechanics: Family enrols child in licensed child care → the program (or family) flags a support need → the program refers to the area's SNR/inclusion agency → a Resource Consultant develops an inclusion plan, coaches educators, and may arrange enhanced staffing/equipment funded by the CMSM. Free to family and program; covers licensed centre-based and home child care.
-  last_verified_date: 2026-06-23
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- prog_child_care_fee_subsidy (Ontario Child Care Fee Subsidy)
@@ -9203,10 +9203,10 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: community_hub
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario (Hamilton = Central West Region)
+  service_system_region: Ontario — province-wide. ⚠ Autism Ontario's own materials DISAGREE about which region Hamilton belongs to: its event feed publishes Hamilton events as "South – Hamilton – …" while autismontario.com/region/south lists the South Region as Niagara, Brant, Haldimand and Norfolk without naming Hamilton, and a legacy hamilton-wentworth chapter path still says Central West. Do not assert a region to a Hamilton family — use the provincial front door. Checked 2026-08-20.
   overview_url: https://www.autismontario.com/
   contact_url: https://www.autismontario.com/
-  last_verified_date: 2026-06-16
+  last_verified_date: 2026-08-20
   confidence: high
 
 --- loc_community_living_ontario (Community Living Ontario)
