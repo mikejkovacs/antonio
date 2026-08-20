@@ -1705,7 +1705,16 @@ category-axis checklist Phase B2 inherits),
 **`notes/dossiers/halton.md`** and **`notes/e0d_results.md`** (the measured modality calibration — read both
 before briefing a single finder agent), and the wave tracker's prior rows.
 Prereqs: **S1, W0 AND R1 shipped** (retrieval before W1 — owner decision 2026-08-20; W1 unblocks when
-R1's full-vs-retrieval diff is green). Inherit from W0: the FIXED symmetry audit (row-exists check), the
+R1's gate is green). **⚠ R1 did NOT build retrieval — read the R1 header before planning this wave.**
+It measured the build, the owner took the other branch, and what shipped instead was a declared budget
+raise (slice 90K/120K, prefix 360K/400K) plus the ~193-item tier-2 shelf. Two things follow for W1:
+**(a) the slice budgets you measure against are the raised ones**, and R1's gate is the evidence they
+are safe — if it came back amber, the numbers moved and this line is stale, so read
+`scripts/validate_data.py` rather than this sentence; **(b) YOUR GATE CANNOT HAVE A FULL ARM.**
+Measured 2026-08-20: the compact artifact is 577K tokens today and lands at **~1,060,000 after this
+wave's five areas — past Sonnet's 1M window** (`notes/retrieval_design.md` §11.5). The control is
+`--context-mode wave` with the areas under test, as step 13 already says. Do not reach for a full arm
+and discover the ceiling by paying for it. Inherit from W0: the FIXED symmetry audit (row-exists check), the
 measured per-area retro costs, the standing category-axis checklist (runbook v1.14 Phase B2), and the
 national/provincial funder register it built — reuse it, don't rebuild it. **Budget verification as work:
 W0 Part 2 measured 32–64% of a curated SHIP pile moving under verification (four areas; the old ~25%
