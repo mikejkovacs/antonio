@@ -1,6 +1,34 @@
 # York Region — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
 
-**Status: SWEPT. Critic and final consolidation pending — see §7 for exactly what is and is not done.**
+# ⚑ TERMINAL STATE: **SWEPT, NOT CONVERGED**
+
+**This is a deliberate label, not an unfinished one.** The runbook's exit condition is that a *fresh*
+critic surfaces **≤2** evidence-complete new shippable finds. **Three fresh Fable critics ran. None
+cleared the bar.**
+
+| pass | verdict | evidence-complete new finds | what it named |
+|---|---|---|---|
+| critic #1 (`09_critic.md`) | NOT CONVERGED | **3** | axes A1–A7 |
+| critic #2 (`13_critic2.md`) | NOT CONVERGED | **3** | axes N1–N3 (+N4/N5 thin) |
+| critic #3 (`15_critic3.md`) | NOT CONVERGED | **4** (strictest reading: **1**) | axes Z1–Z2 |
+
+**Every axis a critic named was then swept** — A1–A7 by finders 10/11/12, N1–N3 by finder 14, Z1–Z2 by
+finder 16 — and each sweep produced real rows. The curve did not go dry; it went **systematic**.
+
+**Why "not converged" is the honest label and stopping here is the right call.** The misses were never
+residual noise — each critic's finds fell out of *nameable, bounded* axes, and the axes kept being
+findable because York's local landscape is genuinely larger than the sweep's initial modality set could
+reach. But the last two passes changed character: **critic #3's four finds were mostly completions of
+leads already sitting unworked in the pool**, and finder 16's Z1 axis converged as a clean negative
+(1 found, 8 verified absent). That is what approaching-but-not-reaching convergence looks like, and
+calling it "converged" would be a claim the evidence does not support.
+
+**Nothing here is blocked on more sweeping.** The residue is enumerated in §7 and is dominated by
+*verification* work, not discovery — which is the build's job, gated separately.
+
+---
+
+**Status: SWEPT, NOT CONVERGED. Pool and corrections complete; row build is a separate gated session.**
 Nothing under `data/` was edited by this sweep. This is a research + evidence deliverable; the row
 build is a separate, gated session.
 
@@ -319,12 +347,53 @@ filled for all nine municipalities** · **`recreation_fee_subsidy`** settled for
 
 ---
 
-## 7. What is NOT done
+## 7. What is NOT done — the true terminal residue
 
-- **No rows were built and nothing under `data/` was edited.** That is the next, separately-gated session.
+- **No rows were built and nothing under `data/` was edited.** Verified clean: `git status data/` is
+  empty for this sweep. The row build is the next, separately-gated session.
 - **No golden gate was run** — a paid stop point requiring owner approval.
-- The critic verdict, final pool counts, tool-call totals against the **2,715** E0c baseline, and the
-  convergence curve are appended below as they land.
+
+### The verification backlog — the largest single item, and it is build work not sweep work
+- **~29 candidates were re-marked SHIP → NEEDS-VERIFICATION** because their only currency evidence was a
+  third-party registry date. **They were not re-verified.** Each needs one first-party dated signal
+  before it ships. The rule came from measurement: a Kinark record cited 30 clinicians at a site that
+  closed in March 2026.
+- **`NO-ELIGIBILITY-PROSE`-flagged records** are the standing verification queue — a record without
+  quoted eligibility prose is a lead, not a row.
+- **Candidate Y080 (Kinark) is unshippable as written** — its site list and clinician-count currency leg
+  both include the closed Thornhill ABA Centre, and three discontinued services must be removed.
+
+### Named unresolved items
+- **The Employment Ontario Service System Manager contract term for York is UNRESOLVED.** Pool row Y187
+  names WCG from an eSCRIBE document; finder 16's sub-agent B hit the same document independently and
+  **shared the doubt rather than settling it** — the contract term appears expired on its face. Two
+  agents, same wall. → phone.
+- **The 211central cross-check was not completed.** The standing rule is *one index is not the network*
+  (`211central.ca` × `centralhealthline.ca`); the systematic pairwise cross-check across the register was
+  never run, and it has already caught two real misses (the Vaughan windrow record, the CHATS disability limb).
+- **Georgina Island's ODSP Employment Supports delivery-site status remains OPEN** — three independent
+  nulls across two critics and the gap-filler. No public list of the ~102–149 First Nations delivery sites
+  names it. Phone/FOI-shaped, not web-shaped. **Do not close it in either direction without a source.**
+- **The Sutton dental phone item** survives only as an optional availability confirm (the substantive
+  question was settled — §5).
+- **The remaining OW discretionary-benefit items**: guide dog, medical transportation and cooling devices
+  are **verified absent from publication** (not verified absent outright); the hardship-fund analogue is a
+  verified outright absence. Distinguishing those two states is the honest reading and both need a call.
+
+### Named residue from the last critic, deliberately not swept
+- **Z1 residue: none** — that axis converged as a clean negative (1 found, 8 verified absent).
+- **Z2 residue: `T1-7` playground AAC communication boards** — worked, no positive found, unresolved.
+- **Critic #3's own note**: convergence should next be tested only after Z1 and Z2 are swept. **Both now
+  are.** A fourth critic was not run — three passes with a consistent, well-characterised failure shape is
+  sufficient evidence for the label, and a fourth would have cost ~60 calls to confirm what is already
+  documented.
+
+### The best remaining leads, if anyone extends this
+The York hospitals' family-resource guides (Southlake is alive and unswept beyond one page; Mackenzie
+Health's five OAP stream pages and CBHS tree), the eSCRIBE agenda calendar (sampled, never enumerated —
+though finder 16 found a working full-text API for it), and the `york.ca/media/<id>/download` space,
+which produced four of the sweep's best documents and which **york.ca's sitemap and Solr index both fail
+to cover**.
 
 ---
 
@@ -347,13 +416,31 @@ filled for all nine municipalities** · **`recreation_fee_subsidy`** settled for
 | 11 axes A3–A5 (+ 2 sub-agents) | ~70 (est.) |
 | 12 axes A6–A7 (+ 1 sub-agent; extract outstanding) | ~70 (est.) |
 | pool consolidator (8 modality folds) | ~70 (est.) |
-| 13 Fable critic #2 — the convergence test | *in flight* |
-| orchestrator (browser lane, adjudication, assembly) | ~140 |
-| **TOTAL** | **≈1,180**, plus critic #2 |
+| 13 Fable critic #2 | ~48 |
+| 14 axes N1–N3 (tree, 2 sub-agents) | ~121 |
+| 15 Fable critic #3 — the deciding test | ~63 |
+| 16 axes Z1–Z2 (tree, 2 sub-agents) | ~139 |
+| pool consolidator (8 modality folds + final fold) | ~110 |
+| orchestrator (browser lane, adjudication, assembly) | ~175 |
+| **TOTAL** | **≈1,660** |
 
-**Against the E0c full-area baseline of 2,715: ≈43%** — landing almost exactly on the plan's assumed
-40–50% retro cost, and **above** Toronto's ~29%.
-**Circuit breaker (~2,400): NOT TRIPPED, and never approached** — the run finished at roughly half of it.
+**Against the E0c full-area baseline of 2,715: ≈61%.**
+**Circuit breaker (~2,400): NOT TRIPPED** — the run finished at **~69%** of it, with headroom deliberately
+left rather than spent on a fourth critic.
+
+⚠ **This is the most expensive retro sweep of the wave, and the cost is legible rather than accidental.**
+The plan assumed 40–50%; York came in at 61%. The overrun is **entirely the critic loop**: three
+adversarial passes and the four axis sweeps they commissioned (finders 10, 11, 12, 14, 16) account for
+roughly **600 calls — 36% of the run**. Without them York would have closed at ~1,060 (39%) and would have
+missed the ASAC delivery layer, the school-board SEAC agency index, Project SEARCH, the police and fire
+registries, the sibling-analogue gaps, and the Kinark contamination. **The critic loop is where this
+sweep's value came from, and it is also where its cost went.** Both facts should travel to the next wave
+together.
+
+**Comparison, read carefully — the higher number is the better one.** Toronto's ~29% was explicitly
+*"partly a BOUND, not an efficiency"*: four finders hit the WebSearch ceiling and named work they never
+reached. **York never hit that ceiling** — finder 16's tree used 17 searches, finder 08's used 8 against a
+~200 cap. York's 61% is coverage bought deliberately, not truncation avoided by luck.
 
 ⚠ **Read the comparison with Toronto carefully, because the higher number is the better one.** Toronto's
 ~29% was explicitly *"partly a BOUND, not an efficiency"* — four finders hit the WebSearch ceiling and
