@@ -15,9 +15,14 @@ not a disability hook), **ADJ-15** (Chigamik ships, *with a condition that is ac
 **Scope of this pass.**
 1. Six-test verification of every proposed SHIP, in four clusters (§1).
 2. **The 17-row catchment fix** — a per-row edit spec, both sides quoted, tiered by how settled it is (§2).
-3. The Empower Simcoe `supportyourway.ca` stale-route correction (§3).
+   **It is 16 after verification, and 15 of the 16 are now settled rather than open.**
+3. The Empower Simcoe `supportyourway.ca` stale-route correction (§3), and the Chigamik spec that
+   discharges ADJ-15's condition (§3b).
 4. Simcoe's five grid disposition lines (§4).
-5. The phone ledger — **PHONE stays PHONE** (§5).
+5. The phone ledger — **PHONE stays PHONE** (§5): the close-out's ranked four, plus 38 cluster
+   additions, each an exact question with a number. **Nothing on it was allowed to hedge a row.**
+6. What this pass changes about the sweep's own conclusions (§6) and the method findings it produced
+   for the runbook (§7).
 
 **The bar.** Six tests, each one quoted from the source: **entity · URLs loaded today · catchment at
 the right grain · in-population match with quoted eligibility prose · contact · current operation.**
@@ -3838,7 +3843,10 @@ conditional on its rows actually being built in the same session.
 
 ## The five lines, CSV-ready
 
-*(⏳ PROVISIONAL where a verifier's live check is still outstanding; each line says which.)*
+**All five are verified as of 2026-08-20 — none is provisional.** Two carry a build dependency rather
+than an evidence gap: line 2's rows do not exist yet, and line 3's row id is new. The audit rejects a
+`row` disposition whose ids do not resolve, so **write each line in the same session that builds its
+rows.**
 
 ### 1. `housing_stability_fund` → **row** — and the row already exists
 **⚠ The sweep filed the Housing Retention Fund as a NEW build. It is already carried**, with the same
