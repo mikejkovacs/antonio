@@ -19,7 +19,7 @@ re-derivable at any time via `build_simcoe_register.py`.
 | Candidates surfaced | **276**, consolidated and committed |
 | Dispositions | 124 SHIP · 59 NEEDS-VERIFICATION · 39 DEPTH · 29 ABSENCE · 15 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE |
 | Verification queue | **72 of 276 flagged `NO-ELIGIBILITY-PROSE` (26%)** — against Toronto's 508 of 731 (**70%**) |
-| Coverage cells settled | **all five that were open**: `housing_stability_fund` · `property_tax_relief_disability` · `low_income_transit_fare` (absence) · `adapted_inclusive_recreation` · `homemaking_support` |
+| Coverage cells **settled with evidence** | **all five that were open** — see §4a. ⚠ Their dispositions are **not yet written**, so `audit_coverage_symmetry.py` still reports all five as UNDISPOSITIONED. That is correct: writing a disposition is a build action, and this sweep is research + critic. §4a is the handoff. |
 | Row corrections proposed | see §2 — including **17 rows that under-claim their catchment** |
 | Critic verdict | **§9** |
 
@@ -159,6 +159,26 @@ owner call**; that the regional-body columns are blank is unambiguously wrong ei
 - **ADJ-08 three conflicts left OPEN rather than resolved either way**: South Georgian Bay
   TransitPLUS companion fares (Collingwood says free, Wasaga Beach says paid) · "Snow Angels" is two
   unrelated things, one a service and one a recognition scheme · Orillia's s.319 by-law unlocated.
+
+---
+
+## 4a. The five open grid cells — evidence gathered, dispositions ready to write
+
+**Nothing here has been written to `data/` or to `notes/coverage_grid_dispositions.csv`**, so the
+symmetry audit still reports all five as UNDISPOSITIONED. This table is the handoff: each cell, what
+settles it, and where the evidence sits.
+
+| cell | how it settles | evidence |
+|---|---|---|
+| `housing_stability_fund` | **ROW** — County of Simcoe **Housing Retention Fund**: $1,500 singles / $3,500 families per 24 months, with an explicit **ODSP-only** first-month's-rent stream | `03_cmsm_extract.md` |
+| `property_tax_relief_disability` | **ROW(S)** — Barrie's deferral (ODSP route, no age floor, annual **Aug 31** deadline) is evidence-complete. **The area needs up to three instruments**: the County (upper tier, 16 members), Barrie and Orillia (single tiers). Finder 01 resolved the County structure; **Orillia's is unlocated** | `00_orchestrator_browser.md` §1 · `03_cmsm_extract.md` · ADJ-04/ADJ-08 |
+| `low_income_transit_fare` | **VERIFIED ABSENCE** — three complete published fare tables, method named | `00_orchestrator_browser.md` §2, §6, §13 |
+| `adapted_inclusive_recreation` | **ROW** — City of Barrie Inclusion Programs & Services, with quoted eligibility and the full operational layer | `00_orchestrator_browser.md` §3 |
+| `homemaking_support` | **ROW + QUALIFIER** — ILS Simcoe's Homemaking Program fills it, but **only for "the Barrie and Area region"**; elsewhere the route is OH atHome. **Not an absence**, despite finder 03's correct finding that the County does not deliver it | `02_211index_extract.md` · ADJ-01 |
+
+**⚠ The one that must not be quietly dropped is `low_income_transit_fare`.** An absence takes work to
+write and produces no row, so it is the disposition most likely to be skipped — and it is the one
+where skipping it lets the model invent a programme (§4.1).
 
 ---
 
