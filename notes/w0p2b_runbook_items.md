@@ -320,3 +320,8 @@
     live). Two rules: agents commit NAMED PATHS, never `-A`, in a shared tree; and the
     coordinator treats a swapped tree as a critical section — no agent commit window may open
     between swap and restore, and the restore is verified with `git diff HEAD` before moving on.
+45. **Enumerated evidence survives; the number summarising it drifts** (measured, Peel build
+    verification: four count errors found in one pass — a late file's record count, a bed
+    arithmetic, a regrade headline whose BASE was halved while its rate was right, and the
+    verifier's own verdict table). Never carry a count forward from a summary; recount from
+    the enumeration at the point of use. (Same family as item 43's by-kind decomposition.)
