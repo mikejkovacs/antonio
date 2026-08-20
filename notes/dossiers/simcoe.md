@@ -1,6 +1,6 @@
 # County of Simcoe — evidence dossier (W0 Part 2 retro sweep, 2026-08-19)
 
-**Status: SWEPT · CRITIC RUN · NOT CONVERGED ON THE FIRST CRITIC PASS · re-swept on the named axes · CRITIC #2 RUNNING.** §9 carries the verdict.
+**Status: SWEPT · THREE ADVERSARIAL CRITIC PASSES · ✅ ACCEPTED FOR BUILD WITH DECLARED RESIDUE** (coordinator's ruling, 2026-08-19 — verbatim at §9h). No rows built, no `data/` edits, no golden gate: this is a research + critic deliverable and the build is a separate, gated session.
 No rows built, no `data/` edits, no golden gate. This is a research + critic deliverable.
 
 Pool: `notes/w0p2_pool/simcoe/` (~1.4 MB, uncurated, with hunt records).
@@ -15,15 +15,15 @@ deliberate in-place corrections (S017's title, S267's disposition).
 
 | | |
 |---|---|
-| Modalities run | **8 + francophone gap-filler + adversarial critic (+ critic #2 running)** |
-| Agents | 9 finders + 9 declared sub-agents (4 more **refused** by a concurrency limiter, 1 **killed** mid-run) + 2 Fable critics |
-| Tool calls (self-reported, comparable to E0c/E0d) | **~790** (see §7 — the number is a BOUND, not an efficiency) |
-| Candidates surfaced | **308**, consolidated and committed |
-| Dispositions | 134 SHIP · 68 NEEDS-VERIFICATION · 41 DEPTH · 38 ABSENCE · 17 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE |
+| Modalities run | **8 measured + francophone gap-filler + library axis + 3 adversarial critics = 12 files** |
+| Agents | 10 finders + 15 declared sub-agents (4 more **refused** by a concurrency limiter, 1 **killed** mid-run) + **3 Fable critics** = **28** |
+| Tool calls (self-reported, comparable to E0c/E0d) | **~1,430** across 28 agents (see §7 — a BOUND, not an efficiency) · **~53% of E0c's 2,715** · circuit breaker (~2,400) **not tripped** |
+| Candidates surfaced | **348** (S001–S348), consolidated and committed; grown append-only across four loops with **0 ids lost, 0 name drift** |
+| Dispositions | **158 SHIP · 71 NEEDS-VERIFICATION · 48 DEPTH · 41 ABSENCE · 20 OUT-OF-SCOPE · 6 ALREADY-SHIPPED · 4 PHONE** |
 | Verification queue | **82 of 308 raw (27%)** vs Toronto's 508 of 731 (**70%**) — but the raw metric over-counts (**ADJ-14**). By kind: resource 22 · provider 18 · **absence 17 (no prose by definition)** · program 14 · correction 11. **The ACTIONABLE queue is 6 records, and only 2 are real gaps** (S095 Temporary Care Assistance, S277 CHIGAMIK); two more need catchment rather than eligibility, and two are income-only recreation subsidies that ADJ-06 rules ship *because* they have no disability gate. |
 | Coverage cells **settled with evidence** | **all five that were open** — see §4a. ⚠ Their dispositions are **not yet written**, so `audit_coverage_symmetry.py` still reports all five as UNDISPOSITIONED. That is correct: writing a disposition is a build action, and this sweep is research + critic. §4a is the handoff. |
 | Row corrections proposed | see §2 — including **17 rows that under-claim their catchment** |
-| Critic verdict | **NOT CONVERGED** — 5 evidence-complete finds against a ≤2 bar, plus 5 named axes. Re-swept; critic #2 pending. **§9** |
+| Critic verdicts | **5 → 3 → 3 finds** against a ≤2 bar. Never met on the letter; **closed on the measured trend** — whole-axis holes → residue finds → institution-tail finds + artefact drift. **§9h** |
 
 **Simcoe carried 27 local rows (12 programs + 15 organisations) against Halton's 83 at the bar.**
 The gap is real and large. But as in Toronto, the most valuable output is not the new rows — it is
@@ -372,10 +372,12 @@ Not rows yet. Listed so a build session starts from evidence rather than a searc
 
 | | |
 |---|---|
-| Tool calls, self-reported across all agents | **~790** |
-| Against E0c's full-area baseline (2,715) | **~29%** |
-| Against the Toronto retro (~800) | **~99%** — near-identical, for a far more complex area |
-| Circuit breaker (~2,400) | **not tripped** |
+| Tool calls, self-reported across all agents | **~1,430** |
+| Against E0c's full-area baseline (2,715) | **~53%** |
+| Against the Toronto retro (~800) | **~1.8×** — for a far more complex area, and three critic passes instead of one |
+| Circuit breaker (~2,400) | **not tripped** (~970 of headroom unspent at the ruling) |
+| Wall clock, sweep start → ruling | **~6 hours**, across a monthly-limit reset and a host wall |
+| Agents | 28 (10 finders · 15 sub-agents · 3 critics) |
 
 Per agent tree: 01 municipal ~112 · 02 index ~29 · 03 CMSM 29 · 04 provlocal ~130 · 05 news ~130
 (sub-agent counts not self-reported; estimated) · 06 snowball ~139 · 07 blindspots ~85 ·
@@ -555,9 +557,104 @@ loaded is not evidence its contents were harvested** → runbook item 17.
   kept** — independent rediscovery is a confidence signal and dedup is where it normally dies.
 - **Register: 315 candidates (S001–S315)**, appended clean — **0 ids lost, 0 name drift.**
 
-### 9g. Critic #3 — the deciding read
-Fresh, same bar, after the library sweep folds in. **If it exceeds ≤2 this stops and reports rather
-than looping past the circuit breaker**, and the coordinator rules with declared residue.
+### 9g. Critic #3 — the deciding read: **NOT CONVERGED by one, for the second loop running**
+
+`13_critic3.md`. Two declared opus sub-agents. **Three counted finds** — COPE Service Dogs (Barrie)
+· SCDSB ASD After-School / Inclusive Recreation (incl. **SIBSHOPs**) · Borden Family Resource Centre
+(CFB Borden). **Three of its sub-agent's five headline finds were re-discoveries of pooled records
+and were discarded before counting — and that re-discovery rate is itself convergence evidence.**
+
+**But the finds stopped being the story.** Critic #3's own diagnosis: *"The third loop's
+characteristic failure is **ARTEFACT-LAYER DRIFT, not missed entities**"* — an adjudication that
+closed an axis its own cited evidence left open (ADJ-16), a ratified condition never actioned
+(ADJ-15/S277), a merge directive with swapped ids (S313), and finder-dispositioned routing notes
+silently promoted to SHIP (S341–S343). **We had started making errors in the bookkeeping faster than
+in the landscape.**
+
+---
+
+## 9h. ⚖️ THE COORDINATOR'S RULING — recorded verbatim
+
+> **Simcoe's sweep is ACCEPTED FOR BUILD with declared residue. The ≤2 bar was NOT met on the letter
+> (three loops, each breaching by one); it is closed on the measured trend** — loop 1 found
+> whole-axis holes, loop 2 residue-grade finds, loop 3 institution-tail finds plus artefact drift,
+> which is a converging series, and critic #3's own diagnosis is that the axis checklist has hit its
+> ceiling. Continuing would spend the breaker on bookkeeping.
+
+**The convergence curve, which is what the ruling rests on:**
+
+| loop | what the critic found | grade |
+|---|---|---|
+| 1 | whole **axes** nobody had assigned — adapted sport, registries, justice | structural |
+| 2 | **residue-grade** entities + a refuted absence | marginal |
+| 3 | **institution-tail** entities (a base, a school board, a charity) + artefact drift | bookkeeping |
+
+**Three critics, 5 → 3 → 3 finds, each breaching by one, with the character of the finds degrading
+at every step.** That is a converging series read honestly rather than a bar met.
+
+### What was applied at close-out (file work only, no web)
+- **3 finds + 2 absences folded as S344–S348.** Register final: **348 candidates**, appended clean
+  across four loops — **0 ids lost, 0 name drift.**
+- **Five register edits**, all no-web: the **O. Reg. 398/93 ¶35.0.2** paragraph pasted verbatim into
+  **S277** (closing ADJ-15's own condition, which had been ratified and then never actioned — *the
+  condition had no owner*) · **S313's swapped ids corrected** (S287 is the francophone-navigator NV,
+  S297 is the justice SHIP) · **Hospice Huronia restored as a PHONE item — it was never OUT**, and
+  ADJ-16's tally corrected to **1 SHIP · 3 OUT · 1 PHONE** · **S341–S343 re-classed from SHIP to
+  routing knowledge** (a reciprocal-membership arrangement is how a family *reaches* a service, not
+  a service; the facts stay, the rows go) with **Severn/Coldwater added as Oro-Medonte's fourth
+  library** and the home-delivery claim **stripped pending the calls** · contacts filled from pages
+  already found (Innisfil 705-431-7410 · Wasaga 705-429-5481 x2260), two mis-premised ledger items
+  retired.
+- **Four ranked phone calls** in `notes/phone_ledger.md`, the library-delivery question flagged top.
+
+### 9i. THE DECLARED RESIDUE — what Simcoe knowingly ships without
+
+**Ranked by what it costs a family.**
+1. **Does Barrie PL's Visiting Library Service actually reach Oro-Medonte addresses?** The site
+   self-contradicts. A homebound family in a no-library township could be promised a delivery that
+   never comes — and this sits directly under the Tiny Township choice (§4c) where we are otherwise
+   telling a family which library to pick. **Phone call 1.**
+2. **Hospice Huronia's admission criteria** — an under-65 palliative family in Penetanguishene
+   otherwise gets an answer built on a document nobody read. **Phone call 2.**
+3. **SCDSB's coordinator email and live registration URL** — we can name a free board-run programme
+   but not yet say how to apply. **Phone call 3.**
+4. **⚑ The GRAIN PROBLEM, unactioned after three loops:** every "county-wide" absence built on
+   `nsmhealthline.ca` still silently excludes the Central-side third (Bradford West Gwillimbury,
+   New Tecumseth, Adjala-Tosorontio). **This is the largest single piece of residue** and it is
+   systematic rather than per-row — see §4b-i.
+5. Currency calls on marginals: Elmvale Bears · BMHA Special Needs · Innisfil Snowdogs · Tetra
+   chapter · JHS S&M · Fair Transit's discount size (unpublished) · CanTRA · CP/SB&H/Tourette/MD
+   chapter directories.
+6. **S201's undispositioned tail** — Blooming Acres · Catholic Family Services of Simcoe County ·
+   Alliance Youth Services · YMCA of Simcoe/Muskoka · Information Barrie/Orillia · **S208 Camphill
+   Communities Ontario** (a real DS residential community in Angus, one verification from a row).
+7. **The French boards as PROVIDERS** (SMCDSB · Viamonde · MonAvenir) — the francophone equivalent of
+   the SCDSB find, one page each, unswept.
+8. **`loc_ysan` refresh flag** — a carried row fronting a site with no published contact and © 2022.
+9. **Midland PL now Cloudflare-blocks all fetch tooling** — a freshness-pass trap; verify in a real
+   browser or by phone, never mark dead.
+
+### 9j. TWO STANDING AXES EXPORTED TO W1/W2
+
+Simcoe's contribution to the accumulating cross-area checklist:
+
+1. **SERVICE-DOG ORGANISATIONS.** On no prior list. Simcoe has exactly one (COPE, mobility-only) and
+   **its exclusion list is the finding** — no autism-assistance, guide, hearing, seizure-alert or
+   psychiatric dog body in the county. Every area needs this asked and answered both ways.
+2. **MILITARY-FAMILY / MFRC SERVICES.** Structurally invisible to every prior area **because none had
+   a base**. **Trenton, Petawawa, Kingston and Meaford are all in or adjacent to W1/W2 areas.** The
+   reason it matters is specific and not obvious: **a posted military family's provincial waitlist
+   positions do not travel**, and the MFRC is the body built to catch that.
+
+**And the method finding underneath both — the reason they were missed:**
+
+> **INSTITUTIONS ARE PROVIDER SURFACES, NOT JUST DIRECTORY ENTRIES.** A military base, a school
+> board, a college and a home-grown local charity each *run services* for our population, and none
+> of them appears in a community index as a service provider. Three of this sweep's last five finds
+> came from that class — SCDSB (a board we had swept only for SEAC *governance*), Georgian College
+> CICE (a college we held only as an employment-delivery site and a transit pass), and CFB Borden (a
+> base two pooled records already pointed at without following). **Sweep the area's institutions as
+> providers, explicitly, alongside the directories.**
 
 ---
 
