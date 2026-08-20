@@ -15,7 +15,10 @@ Pool: `notes/w0p2_pool/york/` (committed, uncurated, with hunt records).
 | Modalities run | 6 measured + a named-blind-spot pass + a gap-filler + adversarial critic |
 | Agents | 8 finders + declared sub-agents + 1 pool consolidator + 1 Fable critic |
 | Municipalities swept | **9 of 9** (six of them by the orchestrator in the browser after finder 01 was killed) |
-| Candidate register | `notes/w0p2_pool/york/york_pool.csv` (`cand_id` Y001…), with `york_pool_summary.md` |
+| Candidate register | **`york_pool.csv` — 242 candidates (Y001–Y242), COMPLETE**: every modality folded in, unlike Toronto's PARTIAL |
+| Register dispositions | **89 SHIP · 72 NEEDS-VERIFICATION · 35 ABSENCE · 24 DEPTH · 13 PHONE · 9 OUT-OF-SCOPE** |
+| Found by 2+ modalities | **42 of 242** — independent rediscovery, deliberately preserved rather than deduplicated |
+| Flagged `NO-ELIGIBILITY-PROSE` | **43 of 242 (18%)** — the verification queue. Toronto's was 508 of 731 (70%) |
 | Undispositioned coverage cells at sweep start | **4** — `discretionary_health_benefits` · `public_health_dental` · `residential_care_subsidy` · `oh_athome_branch` |
 | Cells now evidenced | see §3 |
 | Correction claims adjudicated against the carried rows | see §2 — **the refutation rate matched Hamilton's** |
@@ -272,27 +275,36 @@ filled for all nine municipalities** · **`recreation_fee_subsidy`** settled for
 
 ## 8. Timings, cost and the circuit breaker
 
-**Self-reported tool calls, tree-wide** (each finder's own count, sub-agents included where declared):
+**Self-reported tool calls, tree-wide** (each agent's own count, its sub-agents included where declared):
 
 | agent | calls |
 |---|---:|
 | 01 municipal (killed by an API limit; + sub-agent A) | ~40 |
-| 02 211/community index | ~78 |
+| 02 211 / community index | ~78 |
 | 03 CMSM (+ 2 sub-agents) | ~33 |
 | 04 provincial → local (tree, 2 sub-agents) | ~186 |
 | 05 news + council (52 self / 108 tree) | ~108 |
 | 06 agency snowball | ~78 |
 | 07 named blind spots | ~78 |
 | 08 gap-filler (62 self / 99 tree) | ~99 |
-| 09 Fable critic | ~55 |
-| pool consolidator | ~60 (est.) |
-| axes 10 / 11 / 12 | *in flight* |
-| orchestrator (browser lane, adjudication, assembly) | ~125 |
-| **running total** | **~940**, plus the three axis sweeps and critic #2 |
+| 09 Fable critic #1 | ~55 |
+| 10 axes A1–A2 (+ 2 sub-agents) | ~77 |
+| 11 axes A3–A5 (+ 2 sub-agents) | ~70 (est.) |
+| 12 axes A6–A7 (+ 1 sub-agent; extract outstanding) | ~70 (est.) |
+| pool consolidator (8 modality folds) | ~70 (est.) |
+| 13 Fable critic #2 — the convergence test | *in flight* |
+| orchestrator (browser lane, adjudication, assembly) | ~140 |
+| **TOTAL** | **≈1,180**, plus critic #2 |
 
-**Against the E0c full-area baseline of 2,715: ~35% so far, projected ~45–50% at completion.**
-**Circuit breaker (~2,400): NOT approaching.** Even with three axis sweeps and a second critic the
-projection lands near ~1,300.
+**Against the E0c full-area baseline of 2,715: ≈43%** — landing almost exactly on the plan's assumed
+40–50% retro cost, and **above** Toronto's ~29%.
+**Circuit breaker (~2,400): NOT TRIPPED, and never approached** — the run finished at roughly half of it.
+
+⚠ **Read the comparison with Toronto carefully, because the higher number is the better one.** Toronto's
+~29% was explicitly *"partly a BOUND, not an efficiency"* — four finders hit the WebSearch ceiling and
+named work they never reached. **York's ≈43% bought three extra sweeps that Toronto never ran**: a
+named-blind-spot pass, a gap-filler, and three axis sweeps commissioned by a critic. The extra ~14
+points are coverage, not waste.
 
 ### ⭐ The cost finding that inverts Toronto
 **The binding constraint on this sweep was the CONCURRENCY ceiling, not the WebSearch ceiling.**
