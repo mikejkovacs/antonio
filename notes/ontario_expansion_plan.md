@@ -1351,7 +1351,7 @@ RMHC provincial, 24 resources incl. the two respite doors, Karis re-scoped acros
 |---|---|---|---:|
 | Hamilton | **CONVERGED at the ≤2 bar** (both named axes swept first) | 284 (141 SHIP) | ~880 = 32%, a genuine efficiency — zero search exhaustion |
 | Peel | **ACCEPTED BY COORDINATOR RULING** (breaker grounds; 3 finds declared residue) | 288 (142 SHIP) + late axis-3 file | ~2,150 = 79% incl. two critic loops |
-| York | **SWEPT, NOT CONVERGED — label honest** (3 critics, misses systematic-but-nameable; axes then swept) | 353+ (96 SHIP + 29 registry-currency NV) | ~1,800+ = ~66%+, three critics + five axis sweeps |
+| York | **SWEPT, NOT CONVERGED — label honest** (3 critics, misses systematic-but-nameable; axes then swept) | 353+ (96 SHIP + 29 registry-currency NV) | ~1,660 = 61% — the overrun IS the critic loop (~600 calls, 36% of the run) and is where the value came; never search-bounded |
 | Simcoe | **ACCEPTED BY RULING on the trend** (5→3→3 finds; axis checklist at ceiling) | 348 (158 SHIP) | ~1,430 = 53%, concurrency-bounded |
 
 **The retro-cost question is answered with a RANGE, not a number: 29-79% of a full area,
