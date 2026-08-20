@@ -157,7 +157,24 @@ row (`loc_yssn_passport`), and the **seven zero-coverage axes** that generated m
 
 ---
 
-## Three things to read before trusting the SHIP column
+## Four things to read before trusting the SHIP column
+
+**0. 29 SHIP rows were re-marked NEEDS-VERIFICATION mid-consolidation, by the orchestrator, and that
+is why the SHIP count is 98 rather than 127.** This happened between the modality-12 and
+`09_critic` fold-ins (commit `be0d030`), applying critic #2's S2-1 lesson backward. The reason is
+appended verbatim to each of the 29 rows and is worth restating, because it is a standing rule about
+evidence quality:
+
+> *currency_evidence is a third-party registry date only. A registry is strong for EXISTENCE and
+> CATCHMENT and weak for CURRENCY — it updates on the registry's schedule, not the provider's, and
+> outlives closures by months (measured: a Kinark record listed 30 clinicians at a site that closed
+> March 2026). Needs ONE first-party dated signal before it ships.*
+
+The 29 are concentrated in `02_211index`, which is exactly where registry-only evidence would
+concentrate. **The re-marking is not re-verification** — the rows say so — and a few have since
+gained a first-party signal from later merges (Y081 Community Living Georgina now also sits on a
+school-board SEAC roster dated 2026-08-10). Those were **left as the orchestrator set them**; upgrading
+them is build work, not consolidation work.
 
 **1. Two modalities had no extract file and were derived from raw finder output.** Modality 01 and
 modality 12 (88 rows between them, 25% of the register) were built from candidate and hunt files
