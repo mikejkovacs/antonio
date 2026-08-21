@@ -645,3 +645,80 @@ it ran a selection process in 2026.** Corroborated by two further sitemap entrie
 **Phrasing that survives its date:** "the Region's Accessibility Advisory Committee announced
 the 2026 Accessibility Award recipients on 13 August 2026" — an annual award, so **do not write
 "the current recipients"** without the year.
+
+---
+
+# ⭐⭐⭐ Grandview Anesthesia Procedure (GAP) Clinic — a dated LAUNCH, first of its kind in Canada, and NO prior modality has it
+
+- **What it is:** an outpatient **anesthesia-assisted procedure clinic inside a Children's
+  Treatment Centre** — "the **first-of-its-kind in Canada**, made possible through a pioneering
+  partnership between a Children's Treatment Centre (CTC) and a hospital." It lets children with
+  disabilities receive painful procedures under sedation **in the CTC they already attend**,
+  instead of in a hospital.
+- **Who runs it:** **Grandview Kids** (Durham's CTC) **with Lakeridge Health** — "Grandview Kids
+  physicians and **Lakeridge Health surgical and anesthesia staff**." Funded by "**$1 million in
+  community donations through the Lakeridge Health Foundation**." Tier: charity/CTC + hospital.
+- **Where:** "Located within the **Medical Services area at Grandview Kids' Ajax-based
+  headquarters, The Jerry Coughlan Building**" — 1461 Harwood Ave N, Ajax, ON L1T 0R3.
+  **Municipality: Ajax**; **catchment: all of Durham Region** ("Children and youth with
+  developmental needs in the **Durham Region**"; "Grandview Kids is **Durham Region's only
+  CTC**").
+- **Disability hook — a NAMED CONDITION GATE, quoted:** "Starting on May 6, the GAP Clinic
+  supports children and youth receiving **botulinum toxin (Botox) injections to treat spasticity
+  or dystonia caused by conditions such as cerebral palsy**. Many clients require multiple
+  injections during a single visit. Clients often experience pain, anxiety and distress when
+  receiving this necessary care. Anesthesia reduces discomfort and improves the overall
+  experience during medical procedures."
+  ⚠ **READ FOR EXCLUSIONS TOO:** as launched, the clinic's stated scope is **Botox for
+  spasticity/dystonia**, and appointments are **monthly** for "**qualifying** children and youth"
+  — the qualifying criteria are **not published in the release.** Do not describe it as general
+  sedation-assisted care for any procedure.
+- **Ages:** "children and youth" — **no numeric range published.** Grandview Kids' own age
+  boundary governs.
+- **Cost / value:** not stated; it is care delivered by a CTC and hospital staff, so **OHIP-borne
+  is the obvious inference — but the release does not say so and I am not asserting it.**
+- **How to apply:** **not published.** The route is via Grandview Kids' Medical Services /
+  developmental paediatricians. ⚠ **An unresolved gap: a family cannot self-refer from this
+  release.**
+- **The capacity change, quoted — this is the part a caregiver needs:** Dr. Carolyn Hunt,
+  Developmental Paediatrician and Medical Director at Grandview Kids: "Currently, Grandview Kids'
+  developmental paediatricians and clinical staff collaborate with Lakeridge Health to provide
+  injections to our patients with cerebral palsy **three times a year at their Oshawa hospital
+  site**. However, this program only supports a small percentage of our patients who would
+  benefit from sedation-supported care. **The new partnership will increase access to medical
+  care at Grandview Kids by 4x**, impacting thousands of children and youth in the community."
+- **The lived-experience detail that shows what it replaces**, from a Grandview Kids parent:
+  "My 10-year-old son lives with cerebral palsy and has needed **up to 16 Botox injections in his
+  legs without sedation every four to six months since he was four years old**… The only
+  alternative has been hospital sedation, but for a medically complex child with a long history
+  of hospitalizations, that environment only deepened his 'white coat' anxiety."
+- **URLs:**
+  - `https://grandviewkids.ca/gapclinic-announcement/` — **LOADED-OK** via `wp-json` (200, real
+    prose), post dated **6 May 2026**.
+  - `https://grandviewkids.ca/grandview-kids-and-lakeridge-health-announce-groundbreaking-new-service-for-children-and-youth/` — **LOADED-OK** (200), the original announcement dated
+    **11 April 2025**, since **edited in place** to carry the banner "The Grandview Anesthesia
+    Procedure (GAP) Clinic **is now OPEN!**"
+  - ⚠ **Do not date the opening from the April 2025 post** — it is the *announcement*, edited
+    afterwards. **The opening date is 6 May 2026**, from the post that says "Starting on May 6".
+- **Currency evidence:** a 6 May 2026 first-party launch release, plus the older announcement
+  edited to confirm it opened. Grandview Kids' `wp-json` feed is live **through 31 July 2026**.
+- **Confidence:** **HIGH** on existence, location, partner, funding, opening date and the Botox/
+  spasticity scope. **LOW** on the referral route and the qualifying criteria — **both
+  unpublished.**
+- **Modality + provenance:** `grandviewkids.ca/wp-json/wp/v2/posts?per_page=25&orderby=date` —
+  **the WordPress REST feed, at zero WebSearch cost**, exactly as the brief prescribes. No site
+  search used.
+- **Already carried?** `grep -il 'GAP Clinic'` across all 24 prior Durham findings files →
+  **zero hits.** `grep -ic 'GAP Clinic' data/…` → **0**. **"Jerry Coughlan" appears only in
+  `04_provlocal_sub1.md`** (as the HQ building name). **This service is new to the sweep.**
+- **Phrasing that survives its date:** "the GAP Clinic opened at Grandview Kids' Ajax
+  headquarters on 6 May 2026" — never "will open".
+
+## Herman Kassinger Foundation endowment at Grandview Kids — flagged, NOT worked
+
+`https://grandviewkids.ca/` post dated **15 June 2026**: "**Herman Kassinger Foundation
+Establishes $100,000 Endowment Fund at Grandview Kids**". **I did not read the body.**
+⚠ **Worth one call by whoever picks this up**, because Grandview Kids' **Family Support Fund**
+is already a reported family-facing candidate (`02_211index.md` §3) — if this endowment feeds a
+family-facing fund it is in scope; if it is a general endowment it is not.
+**Zero hits for "Kassinger" in `data/` and in every prior findings file.**
