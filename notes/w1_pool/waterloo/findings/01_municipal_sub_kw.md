@@ -434,3 +434,114 @@ City-of-Waterloo municipal entity is carried.** Everything below is NEW.
 - **Currency evidence:** utility sitemap `lastmod` **2026-07-20**; a July 1 **2026** gas supply rate news post on the same site.
 - **Confidence:** high on the policy text; **the arrears program is NOT a disability benefit** and should be carried, if at all, as routing knowledge plus the POA/guardian access fact.
 - **Already carried?** No.
+
+### Accessibility office and AODA feedback route — City of Kitchener
+- **What it is:** Kitchener's accessibility contact point for accommodations, alternate formats and barrier feedback.
+- **Who runs it:** City of Kitchener, with the **Grand River Accessibility Advisory Committee (GRAAC)** — ⚠ **GRAAC is a SHARED committee: it advises Kitchener AND Waterloo (and other area municipalities), not one city.** Both cities' accessibility pages name it.
+- **Which municipality:** Kitchener (GRAAC itself is multi-municipal).
+- **Disability hook (QUOTED):** "The City of Kitchener is committed to building an inclusive community and providing an accessible environment where all individuals have access to the City's services, facilities open spaces and programs in a way that respects the dignity and independence of people with disabilities."
+- **The concrete offer (QUOTED):** "**Alternate formats, communication supports, and accommodations are available. If you require an accessible document or support to take part in a city meeting or city program, let us know.**" And: "**Service dogs are welcome at all City of Kitchener community centres.**"
+- **Cost / value:** Free.
+- **How to apply / who to call:** "contact **Lolita Paroski at 519-783-8580 (TTY 1-866-969-9994)**." General complaints: info@kitchener.ca or 519-741-2345; the formal complaints process promises acknowledgement within **2 business days**, an initial response within **10 days** and a final resolution within **20 business days**, escalating to the **Ontario Ombudsman (1-800-263-1830)** if unresolved.
+- **URLs:** `https://www.kitchener.ca/accessibility/` LOADED-OK (200, 43,089 bytes) · `https://www.kitchener.ca/council-and-city-administration/feedback-about-city-services/` LOADED-OK (200, 79,760 bytes) · accessibility policy PDF `https://www.kitchener.ca/media/dhjcian2/cor_accessibility_policy.pdf` (link) · GRAAC page `https://www.kitchener.ca/council-and-city-administration/civic-engagement/grand-river-accessibility-advisory-committee/` (in sitemap, not separately fetched).
+- **Contact:** Lolita Paroski, 519-783-8580 · TTY **1-866-969-9994** (the same number as Textnet — confirming Textnet IS the City's TTY line) · info@kitchener.ca · 200 King Street West, Kitchener N2G 4G7.
+- **Currency evidence:** named staff contact; TTY number matches the Textnet page; live accessibility plan and policy links.
+- **Confidence:** high.
+- **Already carried?** No.
+- **⚠ Comparison for the verifier:** Waterloo's equivalent (above) is materially richer — an online barrier-report form with a 1–3 business day follow-up commitment, a dedicated alternate-format line (519-747-8780) naming Braille/large print/audio/captioning/ASL, published hearing-loop locations, and a per-facility assistive-device inventory. **Kitchener's accessibility page is a single short page with one named staff member.** That asymmetry is itself worth carrying: a Kitchener family gets less self-serve information than a Waterloo one.
+
+### Barrier-free ramp building permit — City of Kitchener (⚠ a reduced fee, NOT a waiver)
+- **What it is:** A discrete, named low-cost building permit line for a barrier-free ramp.
+- **Who runs it:** City of Kitchener, Development Services (municipal).
+- **Which municipality:** Kitchener.
+- **Disability hook:** The fee schedule carries a line item reading verbatim **"Barrier free Ramp $64.00"**, sitting among permit fees that run to hundreds or thousands of dollars.
+- **Cost / value:** **$64.00.** ⚠ **This is a reduced flat fee, not a waiver** — the brief asked whether either city waives permit fees for an accessibility retrofit or ramp, and the answer for Kitchener is *no waiver, but a cheap dedicated line*. A row must not say "free".
+- **How to apply:** Normal building-permit route — `https://www.kitchener.ca/development-and-construction/building-permits/apply-for-a-building-permit/`; pay by VISA/Mastercard online, in person, EFT or cheque.
+- **URLs:** page `https://www.kitchener.ca/development-and-construction/building-permits/building-permit-fees/` LOADED-OK (200, 80,345 bytes) · **fee schedule PDF** `https://www.kitchener.ca/media/bb4pv5bd/dsd_2025_fee_schedule.pdf` LOADED-OK (200, 120,470 bytes, 1 page, extracted with pypdf).
+- **⚠ Currency defect:** the page calls this "our **current** building permit fees" but the file is named and dated **`dsd_2025_fee_schedule.pdf`** — a 2025 schedule presented as current in August 2026. The $64.00 should be confirmed before shipping.
+- **Confidence:** medium-high — the line item is unambiguous; the schedule's year is not current.
+- **Already carried?** No.
+- **⚠ VERIFIED ABSENCE, City of Waterloo:** **Waterloo's permit fee table has NO barrier-free / accessibility / ramp line and no accessibility fee exemption.** Grain: the City of Waterloo's own "Check building permit timelines and fees" page including its full inline fee table (Shed $132.00, Deck $132.00, apartment $1.41/m², Special Permit I/II, exterior work at 1% of construction cost, heritage exterior work…). Method: page fetched (200, 102,621 bytes), rendered text read in full, **and the raw HTML grepped** for `accessib|ramp|barrier|exempt|waive` — the only hits are the site-wide footer link to "Find accessibility services". Source: `https://www.waterloo.ca/building-and-renovating/get-a-building-permit/check-building-permit-timelines-and-fees/`.
+
+---
+
+# VERIFIED ABSENCES (grain · method · source)
+
+1. **No vulnerable-persons / special-needs / medical registry at either city or either fire service.**
+   - *Grain:* the complete URL set of both municipal websites — kitchener.ca (2,020 `<loc>` entries) and waterloo.ca (1,538) — plus every Kitchener Fire and Waterloo Fire Rescue page in those sitemaps.
+   - *Method:* full sitemap enumeration (not a keyword search): `grep -i 'registr'` over both URL lists returns only dog licensing, program registration and news posts about recreation registration. Then the fire sections were read directly — Kitchener's "Keep your home safe" tree (Direct Detect, escape plans, fire and CO alarms, public education) and Waterloo's "Safety and prevention" tree (Prevent fires at home, Be prepared in an emergency, fire safety boxes). Then the raw HTML of all 54 downloaded pages was grepped for `vulnerable person|special needs registry|vulnerable persons registry|strobe|deaf|hard-of-hearing` — **zero hits for any registry term on either city's site.**
+   - *Source:* `https://www.kitchener.ca/sitemap.xml`, `https://www.waterloo.ca/sitemap.xml`, and the fire pages listed above.
+   - *What exists instead, and it is not the same thing:* Kitchener Fire sells **Direct Detect**, a paid monitored fire/smoke/CO system wired straight to Kitchener Fire dispatch — "protection as low as $16 a month" if you rent your home (free installation, free repairs) or "as low as $7 a month" if you own; contact directdetect@kitchener.ca for a quote; 5–15% home insurance saving claimed. **It carries no disability eligibility and no subsidy** — it is a commercial service from a fire department, and a family could easily mistake it for a vulnerable-person program. Waterloo's fire pages carry no equivalent and simply link Ontario's *Emergency preparedness guide for people with disabilities* and **Alert Waterloo Region** (alertwr.ca), plus the escape-plan advice to "assign someone to help children, older adults and people with disabilities."
+   - *Not settled by me:* whether **Waterloo Regional Police** or the **Region of Waterloo** runs a vulnerable-person registry. That is out of my modality — a sibling finder should check.
+
+2. **No free smoke/strobe alarm program for Deaf or hard-of-hearing residents at either fire department.**
+   - *Grain:* both fire services' complete page sets in the sitemaps; both alarm pages read in full.
+   - *Method:* sitemap enumeration + full read of `kitchener.ca/…/fire-and-carbon-monoxide-alarms/`-adjacent pages and `waterloo.ca/fire-and-emergency-services/safety-and-prevention/prevent-fires-at-home/` + raw-HTML grep for `strobe|deaf|hard of hearing`. Zero hits.
+   - *Source:* the two fire sections above.
+
+3. **Neither city runs its own home-accessibility, renovation or retrofit GRANT for individuals.**
+   - *Grain:* Kitchener's complete "Grants and incentives" index (12 named programs: affordable housing incentives, Bloomberg Youth Climate Action Fund, brownfield, Community Development Infrastructure Program, community grants, façade, facility grants, heritage funding, LoveMyHood matching grant, RISE Fund, travel assistance, youth summer employment, Missing Middle CIP) and Waterloo's complete grants set (arts grant, community improvement grant, tax increment grant, READI micro-grant, sports and recreation grant, neighbourhood mini-grant / operating grant / neighbourhood fund, ARU grant, affordable housing page).
+   - *Method:* sitemap enumeration of both `/grants-and-incentives/` and `/community-support/grants/` trees, then the index and the plausible children read.
+   - *Source:* `https://www.kitchener.ca/taxes-utilities-and-finance/grants-and-incentives/` and `https://www.waterloo.ca/community-support/grants/` + `https://www.waterloo.ca/community-support/affordable-housing/`.
+   - *Detail:* **every** housing/renovation incentive at both cities is **developer- or organisation-facing** — Waterloo's Affordable Rental Housing Grant ("**is now closed**", and it funded not-for-profits' capital costs), the CIP tax increment grant (needs "at least 10 affordable housing units", 50% rebate on the tax increase for 6–10 years), development-charge deferrals (25-year affordability agreement), the parking-reduction agreement. **None has an individual applicant and none has a disability hook.** Kitchener's community grants fund "organizations", explicitly not individuals, and the 2026 Tier 2 round "**is now closed**."
+   - *Caveat, not an absence:* Waterloo's **ARU (additional residential unit) grant** was fetched (200, 74,261 bytes) and raw-grepped — no accessibility or disability provision. Ontario's Ontario Renovates / regional home-modification funding is a **Region of Waterloo** program and out of my modality; a sibling must cover it, and a family reading only the city sites would conclude nothing exists.
+
+4. **Neither city offers a municipal accessible-parking permit, an on-street disability exemption, or a disability-grounds ticket-appeal route.**
+   - *Grain:* both cities' complete parking sections (Kitchener: `/parking/` plus 10 child pages including the ticket-dispute and overnight-exemption guides; Waterloo: `/parking/` plus 7 child pages plus the Disabled Parking Bylaw).
+   - *Method:* sitemap enumeration + full read of `kitchener.ca/parking/parking-in-kitchener/`, `kitchener.ca/parking/guides/how-to-dispute-a-parking-or-non-parking-ticket/`, `waterloo.ca/parking/accessible-parking/` and `waterloo.ca/bylaws-and-enforcement/bylaw-directory/disabled-parking-bylaw/` (Bylaw **2009-106**, last passed by council **April 8, 2019**).
+   - *Source:* the pages above. **The permit is provincial and both cities say so.** Waterloo: "The Province of Ontario issues accessible parking permits. Get an accessible parking permit on the ServiceOntario website." The bylaw's own recital quotes s.102(1) of the *Municipal Act*: "**the sole manner of identifying vehicles shall be a disabled parking permit issued under… the Highway Traffic Act**" — i.e. a municipal permit is legally impossible.
+   - *What IS a real municipal benefit, and it differs between the two cities:* **Waterloo — free parking.** "If you have an accessible parking permit, you can park for **free in most municipal lots**. Time limits still apply, and you must display your permit," specifically "**all city-owned parking lots, except the Uptown Parkade**", plus accessible spaces at all rec and community centres, City Hall and Service Centre, and many parks. **Kitchener — NOT free.** "Accessible parking is available in all of our parking lots and garages **except for Scott Street**… **The posted parking fees include accessible parking spaces in all parking facilities**" — i.e. you pay the normal rate. **A caregiver driving between the two cities faces opposite rules, and neither page says so.** Both quoted.
+   - *Bylaw detail worth carrying:* Waterloo's Disabled Parking Bylaw sets a minimum designated space of **3.9 m × 5.5 m**, allows impounding at the owner's expense, and reflects the *Municipal Act* s.427 minimum fine of **not less than $300**. It also reproduces the full R.R.O. 1990 Reg. 581 definition of "Person with a Disability" (seven limbs, from mobility aids through FEV1 under one litre, portable oxygen, Class III/IV cardiovascular, arthritic/neurological/musculoskeletal limitation, 20/200 vision or a 20-degree field, to "whose mobility is severely limited by one or more conditions or functional impairments"). Contact for the bylaw: **519-747-8785** / municipalenforcement@waterloo.ca.
+
+5. **Kitchener has no sensory-backpack, sunflower-lanyard or hearing-loop program.**
+   - *Grain:* Kitchener's complete `/recreation-and-sports/accessibility-and-inclusion/` section — all eight child pages (assistive devices, accessible golf carts, Every Kid Counts, inclusion support, Life Made Accessible, PAL, programs for those with disabilities, Textnet) — plus `/accessibility/`, plus a `grep -i 'sunflower'` over the full 2,020-URL sitemap (zero hits).
+   - *Method:* sitemap enumeration + full read of all nine pages.
+   - *Source:* the pages above; corroborated from the other side by Waterloo's own launch release calling itself "**the first municipality in Waterloo Region**" to launch Sunflower.
+
+6. **Neither city offers water or utility bill relief with a disability or income gate.**
+   - *Grain:* Kitchener — the full `kitchenerutilities.ca` sitemap (56 URLs, `lastmod` 2026-07-20) plus `/about/customer-service-practices/` read in full. Waterloo — the full `/water-and-tax-billing/` and `/water-utilities/` trees from the sitemap plus the high-water-bill-credit page read in full.
+   - *Method:* sitemap enumeration on both hosts + full page reads.
+   - *Source:* `https://www.kitchenerutilities.ca/about/customer-service-practices/`, `https://www.waterloo.ca/water-and-tax-billing/water-billing/apply-for-a-high-water-bill-credit/`.
+   - *Detail:* Waterloo's only water-bill relief is a **leak-triggered** credit — "you can apply once every 10 years per property; the credit is capped at **$2,000**; the city covers **50% of the water use above your 12-month average**"; you must "live in a low-density residential home", have had "a water leak inside your property", and show "water use… at least **3 times** your usual 12-month average"; apply **within 90 days** of the bill; contact 519-886-2310. **No income test, no disability test** — and pointedly, high use "from a pool, hot tub, rink, irrigation or other planned use" is excluded. Kitchener's is an arrears-payment-arrangement policy with a LICO+15% low-income definition that routes to the **Region of Waterloo's** emergency financial assistance — regional, not municipal, and not disability-gated. Waterloo also runs a **sewer rebate** and a **stormwater credit**, both property/infrastructure-based with no personal eligibility.
+   - ⚠ *This is a "universal service, not an absence" case:* both cities will make payment arrangements for anyone in arrears. "No disability-keyed utility relief" ≠ "no help available."
+
+7. **No municipal camp subsidy at the City of Waterloo beyond fee assistance — the subsidy is Regional.**
+   - *Grain:* Waterloo's camp information and support page, read in full.
+   - *Method:* full page read.
+   - *Source:* `https://www.waterloo.ca/recreation-and-sports/camps-and-youth-leadership-programs/camp-information-and-support/` (200, 72,511 bytes).
+   - *Detail, and it matters:* the City routes camp subsidy to the **Region of Waterloo** — "Summer Fun Centres – ages 4 to 6 and 5 to 7; Variety Day Camp – ages 7 to 12; Summer Adventure Camp – ages 7 to 12; school break camps", applied for at `regionofwaterloo.ca` or **519-575-4400**, with a caseworker appointment to check eligibility, and "**Remember to contact your caseworker when registering for camp – we may need proof of your subsidy request.**" Regional, so out of my modality, but it is the operational instruction a Waterloo parent needs.
+   - ⚠ **The camp-readiness gate, which belongs on any camp row for either city:** "Your child must be camp ready… A camp ready child can: follow instructions from staff; participate in a way that is safe for themselves and others; **use the bathroom on their own; eat independently**. **If you answered 'no' to any of these, apply for inclusion support.**" The right answer for a disabled child is not "you're excluded" — it is "you go through inclusion support." A family reading the readiness list alone would give up. Camp contact: **camp@waterloo.ca**, 519-886-1177 ext. 27280. Camp leaders "are certified in first aid and CPR C, are trained in High Five Principles of Healthy Child Development, have completed a vulnerable sector police reference check."
+
+---
+
+# TRANSIT CLAIMS ON MUNICIPAL PAGES (flagged per task, not swept)
+Transit here is regional (Grand River Transit / ION / MobilityPLUS / the Region's Affordable Transit Program). I did not sweep it. Every transit claim I tripped over on kitchener.ca or waterloo.ca was checked for staleness and **all four route correctly** — no stale municipal transit page found:
+- Kitchener senior day program → "contact **MobilityPLUS**", linking `grt.ca/…/using-specialized-services.aspx`. Correct.
+- Waterloo Home Support Services rides → "**We are unable to accommodate wheelchairs or rides to day programs. For accessible transportation, contact Mobility Plus**", linking the GRT MobilityPLUS booking page. Correct and usefully explicit about the limit.
+- Kitchener snow FAQ → "**Grand River Transit removes snow from bus stops.** Please call 519-585-7555." Correct division of responsibility.
+- Kitchener PAL partners accordion → lists **Guelph Transit** as a PAL partner (Guelph, not Waterloo Region). Waterloo's accordion says the same. Not stale, but note it is the ONLY transit system in the PAL network — **the PAL card does NOT get a support person onto Grand River Transit.** A family could easily assume otherwise.
+- ⚠ One stale link, non-transit but same class: Waterloo's Home Support Services page links its own snow program as `/en/living/snow-removal.aspx#Apply-for-the-winter-**202425**-program` — a **pre-rebuild CMS path referencing the 2024/25 winter**. The live page is `/home-and-property/snow-removal-and-leaf-collection/apply-for-snow-clearing-help/`.
+
+---
+
+# CROSS-CITY DIFFERENCES A VERIFIER SHOULD NOT FLATTEN
+The two cities look like one system and are not. Quoted from both sides:
+| | **Kitchener** | **City of Waterloo** |
+|---|---|---|
+| Fee assistance credit year | **Nov 1 – Oct 31** | **Dec 1 – Nov 30** |
+| Income limit, family of 4 | **$63,506** (LICO + 30%) | **$50,032** |
+| ODSP/OW as proof of income | **Named explicitly** in the accepted list | **Not named** — "a tax return or benefit statement" |
+| Minor sports covered by the credit | **Excluded** ("minor sport organizations… contact the minor sport organization") | **Included** ("affiliated minor sports") |
+| Paper fee-assistance application | **Yes** — at any community centre, pool, arena, the Kitchener Market or City Hall | **No** — email a named staff member to book an appointment |
+| Snow program front door | **Community Support Connections** (519-772-8787 ext. 213) since fall 2025 | **The City itself** (snowclearingassistance@waterloo.ca, ext. 27248) |
+| Snow income limit | **$46,000** whole household, no size bands | **$32,894** single / **$46,000** two or more |
+| Snow intake status today | Page shows a **stale Sept 8 2025** deadline | **Closed; "will reopen for next winter on September 1"** |
+| Snow: cap published? | No cap stated | "**Space is limited**… does not guarantee a spot"; waitlist |
+| Accessible parking in municipal lots | **You pay** ("posted parking fees include accessible parking spaces") | **Free** in all city lots except the Uptown Parkade |
+| Barrier-free ramp permit fee | **$64.00** named line | **No accessibility line at all** |
+| Sensory backpacks / Sunflower / hearing loops | **None** | **All three** |
+| Camp inclusion cap | "**up to 2 weeks** of summer camp inclusion support each year" | No published weekly cap; "support depends on staff availability" |
+| Inclusion turnaround | **5–10 business days** | **within 2 weeks** |
+| Non-residents may request inclusion support | Not stated (non-resident registration opens one week later) | **Yes** — "you don't need to live in Waterloo to apply" |
+| Adapted camps | YOUth Sense (9–14), It's All About YOUth (13–17), Golf Fore Life (dementia) | Adapted Discovery Camp (10–14), 1:3 ratio |
+| Day program age floor | **Not published** ("older adults") | **55+** |
