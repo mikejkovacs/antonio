@@ -1,0 +1,1493 @@
+{
+  "_generated": "2026-08-21",
+  "_source_files": [
+    "notes/w1_pool/ottawa/00_phase_a.md",
+    "notes/w1_pool/durham/00_phase_a.md",
+    "notes/w1_pool/waterloo/00_phase_a.md",
+    "notes/w1_pool/london/00_phase_a.md",
+    "notes/w1_pool/niagara/00_phase_a.md"
+  ],
+  "areas": {
+    "ottawa": {
+      "service_area": "Ottawa",
+      "uniform": {
+        "cmsm": "City of Ottawa (Consolidated Municipal Service Manager / Service System Manager)",
+        "dso_region": "Eastern Region (DSOER)",
+        "ctc_name": "Children's Hospital of Eastern Ontario (CHEO)",
+        "school_boards": "OCDSB|OCSB|CEPEO|CECCE"
+      },
+      "municipalities": {
+        "Ottawa": {
+          "oh_athome_region": "Champlain",
+          "former_municipalities": [
+            "Ottawa",
+            "Nepean",
+            "Kanata",
+            "Gloucester",
+            "Cumberland",
+            "Vanier",
+            "Rockcliffe Park",
+            "Goulbourn",
+            "Osgoode",
+            "Rideau",
+            "West Carleton"
+          ],
+          "everyday_names": [
+            "Kanata",
+            "Nepean",
+            "Orléans",
+            "Barrhaven",
+            "Stittsville",
+            "Gloucester",
+            "Cumberland",
+            "Vanier",
+            "Rockcliffe Park",
+            "Goulbourn",
+            "Rideau",
+            "West Carleton",
+            "Osgoode",
+            "Manotick",
+            "Greely",
+            "Metcalfe",
+            "Richmond",
+            "Carp",
+            "Dunrobin",
+            "Constance Bay",
+            "North Gower",
+            "Munster",
+            "Navan",
+            "Sarsfield",
+            "Vars",
+            "Vernon",
+            "Kars",
+            "Kenmore",
+            "Kinburn",
+            "Galetta",
+            "Fitzroy Harbour",
+            "Ashton",
+            "Burritt's Rapids",
+            "Carlsbad Springs",
+            "Marionville",
+            "Notre-Dame-des-Champs",
+            "Fallowfield",
+            "Riverside South",
+            "Findlay Creek",
+            "Blackburn Hamlet",
+            "Beacon Hill",
+            "Cyrville",
+            "Alta Vista",
+            "Elmvale Acres",
+            "Greenboro",
+            "Carlingwood",
+            "Bells Corners",
+            "Hazeldean",
+            "Beaverbrook",
+            "Kitchissippi",
+            "Hintonburg",
+            "Westboro",
+            "Somerset",
+            "The Glebe",
+            "Old Ottawa East",
+            "Old Ottawa South",
+            "Sandy Hill",
+            "Carleton Heights",
+            "Heron Park",
+            "Riverside Park",
+            "Knoxdale",
+            "Merivale",
+            "Innes",
+            "March",
+            "Jock",
+            "Centrepointe",
+            "St-Laurent",
+            "Sunnyside",
+            "Marlborough"
+          ],
+          "_flags": [
+            "AMBIGUOUS RENDERING (extractor): the file's column table writes the first former municipality as 'Ottawa (old City)' while its prose verdict writes it bare as 'Ottawa'. Shipped bare; an author may prefer the disambiguated form since the city's own name is also the service area.",
+            "The RMOC / Regional Municipality of Ottawa-Carleton is the dissolved UPPER tier and the file deliberately excludes it from former_municipalities: 'carry it in notes, not in the alias list.' The Archives' '12 former municipalities' count = these 11 + the RMOC.",
+            "FILE-FLAGGED WEAK: 'Westboro and Sandy Hill are in my proposed set on the strength of the OPL Rideau branch address and general Kitchissippi-ward usage, but I did not find either name printed as a community name in a City document I loaded. Treat these two as the weakest members of the set.' Both are shipped.",
+            "AMBIGUOUS RENDERING (extractor): the file writes the everyday name as 'Hintonburg (Rosemount)'. Shipped as 'Hintonburg'. Rosemount is the Ottawa Public Library branch name for that community — an author must decide whether 'Rosemount' is also a separate alias.",
+            "UNDECIDED BY THE FILE: 'Ottawa-Carleton' is NOT in the proposed everyday_names set, but the file says 'It should probably be carried as an alias too — it is still how people and older documents name the area (March of Dimes' own Passport page says it serves \"the communities of Ottawa-Carleton…\"), but it names the dissolved RMOC, not a neighbourhood. I lean yes; flagging it rather than deciding it unilaterally.' NOT shipped — author decision.",
+            "CUE-GATE NAMES (kept, not dropped, per the file): 'Richmond, Osgoode, Vernon, Vars, Kars, Capital, River, Bay, College, Somerset, Innes, March, Jock.'",
+            "INCONSISTENCY (extractor): that cue-gate list names 'Capital', 'River', 'Bay' and 'College', but those four are City ward names that do NOT appear in the file's own proposed everyday_names set. Not shipped. Author must decide whether the cue-gate list or the proposed set is the intended inventory.",
+            "'Marlborough' is a pre-pre-amalgamation municipality name (a predecessor of Rideau Township, with North Gower) and the file places it in everyday_names, not former_municipalities.",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Notre Dame des Champs' in the quoted by-law and 'Notre-Dame-des-Champs' in its own proposed set. Shipped hyphenated, per the proposed set."
+          ]
+        }
+      },
+      "passport_agency": {
+        "name": "March of Dimes Canada — Eastern Region Passport Office",
+        "address": "117 Centrepointe Drive, Suite 250, Ottawa, ON K2G 5X3",
+        "phone": "613-596-3463 · Toll-free 1-877-695-7999",
+        "url": "https://www.marchofdimes.ca/en-ca/programs/ddlsp/passport",
+        "route_note": "NEW agency for our data — not one of the four already carried, and NOT the DSO. Routing is two-hop: apply through DSO Eastern Region (1-855-376-3737) first; 'Once the application/assessment process is complete, the DSO will transfer your application for Passport funding to March of Dimes Canada where it is reviewed and the applicant is placed on a wait list.' March of Dimes cannot take the application directly; the DSO cannot answer allocation questions. Trap: March of Dimes is nationally better known for its own disability programs — a caregiver told 'call March of Dimes' without 'Eastern Region Passport Office' lands in the wrong queue. Catchment verbatim: 'Ottawa-Carleton, Stormont-Dundas-Glengarry, Prescott-Russell, and Renfrew County.'"
+      },
+      "_area_flags": [
+        "ctc_name is a NAMING JUDGEMENT, not a lookup. OCTC amalgamated into CHEO on 2016-10-01 and no longer exists as a separate corporation. File recommendation: 'write ctc_name = \"Children's Hospital of Eastern Ontario (CHEO)\" and keep \"Ottawa Children's Treatment Centre (OCTC)\" as a legacy alias, exactly the Hamilton pattern.' Confidence on ctc_name is MEDIUM only in the sense that the name to display is a judgement call. CHEO is also mid-build on an Integrated Treatment Centre at 401 Smyth Road, so the site list will change before it stabilises.",
+        "OTTAWA BREAKS THE FRENCH-BOARD PATTERN. 'In every area onboarded so far the French pair was CS Viamonde + CSC MonAvenir... Neither serves Ottawa. Ottawa's French pair is CEPEO and CECCE, both headquartered in Ottawa. Any downstream rule, prompt line or default that assumes \"the French boards are Viamonde and MonAvenir\" will be wrong for Ottawa — and will be wrong for every eastern-Ontario area added after it.'",
+        "Delivery has TWO overlays, not one: several City-funded services (Snow Go / Snow Go Assist) route to one of NINE community agencies by FSA zone, and there is a parallel CITY-WIDE FRANCOPHONE channel (Montfort Renaissance – Centre de services Guigues). 'Naming \"the City of Ottawa\" alone is not enough to get someone to the right desk.'",
+        "UNSETTLED: whether the OC Transpo 'Customer Service Centres are closed until further notice starting April 8' banner is current or a stale pandemic artefact. It changes the only in-person channel for setting a Community/EquiPass/Access discount. Phase B should phone OC Transpo.",
+        "UNSETTLED: the exact FLSA designation instrument for Ottawa. Provincial offices owe French service by statute; the City owes it by By-law 2001-170. 'Both are true, but they are different instruments and I would not want a downstream answer to conflate them.'",
+        "UNSETTLED: recreation fee assistance beyond Hand in Hand — hints of an 'Inclusive Recreation / financial options' track and a 'My Rec Pass' initiative, not chased.",
+        "cmsm string is the cleanest CMSM row in the wave: O. Reg. 367/11 Schedule 2 item 24 reads 'City of Ottawa | City of Ottawa' — service manager and service area identical."
+      ]
+    },
+    "durham": {
+      "service_area": "Regional Municipality of Durham",
+      "uniform": {
+        "cmsm": "Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)",
+        "dso_region": "Central East Region (DSO CER, operated by YSSN)",
+        "ctc_name": "Grandview Kids (Grandview Children's Centre)",
+        "school_boards": "Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir"
+      },
+      "municipalities": {
+        "Ajax": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Town of Ajax",
+            "Village of Pickering",
+            "part of the Township of Pickering"
+          ],
+          "everyday_names": [
+            "Applecroft",
+            "Audley North",
+            "Audley South",
+            "Carruthers Creek",
+            "Clover Ridge",
+            "Deer Creek",
+            "Discovery Bay",
+            "Downtown",
+            "Duffins Bay",
+            "Duffins Crossing",
+            "Hermitage",
+            "Lake Vista",
+            "Lakeside",
+            "Meadow Ridge",
+            "Memorial Village",
+            "Midtown",
+            "Nottingham",
+            "Pickering Beach",
+            "Pickering Village",
+            "Riverside",
+            "Salem Heights",
+            "South Greenwood",
+            "Southwood",
+            "Westney Heights"
+          ],
+          "_flags": [
+            "POLICE-VILLAGE RULE CUTS THE OTHER WAY HERE, per the file: 'Pickering Village was a police village from 1900 — but it was incorporated as a Village in 1953, so it counts. Compare Sunderland, which never was. Don't apply the rule mechanically.'",
+            "The file writes set A as 'Town of Ajax (pre-existing) · Village of Pickering (\"Pickering Village\") · part of the Township of Pickering'. Shipped with the designation words as written; '(pre-existing)' dropped as annotation. 'Town of Ajax' is the continuing municipality, not an absorbed one — an author may want it out.",
+            "AMBIGUOUS RENDERING (extractor): the file writes the everyday name as 'Downtown (Ajax)'; shipped as 'Downtown'. As a bare word this needs a downstream cue gate.",
+            "DELIBERATELY EXCLUDED (file): four Ajax GIS rows dropped as employment-land labels, not places people write — Audley Road Business Area, Carruthers Creek Business Area, Central Employment Area, Salem Business Area.",
+            "'Duffins Bay' has no apostrophe — 'the Town writes it that way.'",
+            "CORRECTION TO THE BRIEF (file): the Village of Pickering went to AJAX, not to Pickering. 'This is the single most likely error in the whole area and both halves of it are sourced.'"
+          ]
+        },
+        "Brock": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Township of Brock",
+            "Township of Thorah",
+            "Village of Beaverton",
+            "Village of Cannington"
+          ],
+          "everyday_names": [
+            "Beaverton",
+            "Cannington",
+            "Sunderland",
+            "Gamebridge",
+            "Manilla",
+            "Port Bolster",
+            "Sonya",
+            "Wilfrid",
+            "Blackwater",
+            "Vroomanton",
+            "Victoria Corners",
+            "Wick",
+            "Derryville",
+            "Layton",
+            "Saginaw",
+            "Vallentyne",
+            "Alsops Beach",
+            "Cedar Beach",
+            "Cedarhurst Beach",
+            "Ethel Park",
+            "Maple Beach",
+            "Pinedale",
+            "Thorah Beach"
+          ],
+          "_flags": [
+            "SUNDERLAND EXCLUDED FROM former_municipalities for the police-village reason, and the exclusion is SOURCED not inferred: the Township's own page names 'the former Police Village of Sunderland' in the 1973 amalgamation list. 'A police village was a service district inside a township with no corporate existence.' Sunderland IS carried in everyday_names.",
+            "ROUTER DISAGREEMENT (file): the official Ontario Health atHome postal router returns 'Central' — NOT Central East — for Cannington (L0E 1E0) and Sunderland (L0C 1H0), while Beaverton (L0K 1A0) returns Central East. The file's verdict: 'This is a router data error, not a real boundary… carry Central East for all eight, and carry the caveat that the official lookup contradicts itself for Cannington and Sunderland.' Triangulated against Central East Healthline sub-regions ('Durham North East'), Central Healthline's sub-region list (no Durham), Central's office list (Markham/Newmarket/North York, none near Durham) and the neighbouring Uxbridge-side code L0E 1T0 → Central East.",
+            "EXCLUDED as unsourced (file): 'Thorah Island' — 'UNSOURCED as a place name. Not a NAME in [DR-GIS]; the Brock OP labels only \"Shoreline Residential Areas\". Thorah is solid as a former township and as Thorah Beach.'"
+          ]
+        },
+        "Clarington": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Town of Bowmanville",
+            "Village of Newcastle",
+            "Township of Clarke",
+            "Township of Darlington"
+          ],
+          "everyday_names": [
+            "Bowmanville",
+            "Courtice",
+            "Newcastle",
+            "Newcastle Village",
+            "Orono",
+            "Brownsville",
+            "Brownsdale",
+            "Burketon",
+            "Enfield",
+            "Enniskillen",
+            "Hampton",
+            "Haydon",
+            "Kendal",
+            "Kirby",
+            "Leskard",
+            "Maple Grove",
+            "Mitchell Corners",
+            "Mitchells Corners",
+            "Newtonville",
+            "Solina",
+            "Tyrone",
+            "Bond Head",
+            "Port Darlington",
+            "Port Granby",
+            "Wilmot Creek",
+            "Starkville",
+            "Crooked Creek"
+          ],
+          "_flags": [
+            "CONTESTED SPELLING, FILE SAYS CARRY BOTH: 'Brownsville' (zoning by-law 84-63 schedule index) vs 'Brownsdale' (clarington.net community-halls page, 'Brownsdale Community Centre'). 'Two municipal sources, two spellings — carry both, flag as unresolved.' Both shipped.",
+            "CONTESTED SPELLING, FILE SAYS CARRY BOTH: 'Mitchell Corners' (Clarington GIS + zoning) vs 'Mitchells Corners' ([DR-GIS]). Both shipped.",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Newcastle (Newcastle Village)'. Both forms shipped; an author may want only one.",
+            "The 1974 amalgamation created the TOWN OF NEWCASTLE, 'renamed Clarington in 1993' — the file does NOT list 'Town of Newcastle' in former_municipalities (it is a rename of the continuing corporation, not an absorbed one). CORRECTION TO THE BRIEF: 'The task brief said \"1993/1994\" — the Municipality's own plan says 1993.'",
+            "'Enniskillen' is also the name of a separate Ontario municipality in the crosswalk — see _collision_candidates."
+          ]
+        },
+        "Oshawa": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "City of Oshawa",
+            "Township of East Whitby"
+          ],
+          "everyday_names": [
+            "Beaton",
+            "Cedar Dale",
+            "Central",
+            "Centennial",
+            "Columbus",
+            "Donevan",
+            "Eastdale",
+            "Farewell",
+            "Harmony",
+            "Kedron",
+            "Lakeview",
+            "McLaughlin",
+            "Mount Carmel",
+            "Northglen",
+            "North Oshawa",
+            "Northwood",
+            "O'Neill",
+            "Pinecrest",
+            "Raglan",
+            "Samac",
+            "Stevenson",
+            "Taunton",
+            "Vanier",
+            "Windfields"
+          ],
+          "_flags": [
+            "DROPPED AS WRONG (file, explicit): 'Cedar Valley is WRONG and must not ship. No source carries it. The real Oshawa name is Cedar Dale. The brief's own lead list contained the corruption.' Cedar Dale is shipped; Cedar Valley is not.",
+            "DROPPED (file): the GIS row 'RURAL AREA' — 'not a place name.'",
+            "CORRECTION TO THE BRIEF (file): Oshawa took ALL of East Whitby Township, not 'parts of' it. 'East Whitby had separated from Whitby Township in 1858 and was its own municipality.'",
+            "'Taunton' is sourceable as an OSHAWA community name; note Whitby's bare 'Taunton' was rejected as ambiguous — see the Whitby block.",
+            "'Central' and 'Centennial' are ordinary words and will need a downstream cue gate (extractor observation, not file-flagged)."
+          ]
+        },
+        "Pickering": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Township of Pickering"
+          ],
+          "everyday_names": [
+            "Rosebank",
+            "West Shore",
+            "Bay Ridges",
+            "Brock Industrial",
+            "Rougemount",
+            "Woodlands",
+            "Dunbarton",
+            "City Centre",
+            "Village East",
+            "Highbush",
+            "Amberlea",
+            "Liverpool",
+            "Brock Ridge",
+            "Rouge Park",
+            "Duffin Heights",
+            "Lamoreaux",
+            "Brock-Taunton",
+            "Mount Pleasant",
+            "Wilson Meadows",
+            "Thompson's Corners",
+            "Pickering Innovation Corridor",
+            "Seaton",
+            "Balsam",
+            "Brougham",
+            "Cherrywood",
+            "Claremont",
+            "Green River",
+            "Greenwood",
+            "Kinsale",
+            "Whitevale",
+            "Altona",
+            "Fairport",
+            "Dixie",
+            "Mount Zion",
+            "Clarkes Hollow",
+            "Deckers Hill",
+            "Squires Beach"
+          ],
+          "_flags": [
+            "former_municipalities is 'Township of Pickering only.' The VILLAGE of Pickering went to AJAX — see the Ajax block. 'Pickering's 1974 town was the Township minus the land transferred to Ajax.'",
+            "DELIBERATELY DROPPED per the granularity rule (file): Barclay Estates, Birchwood Estates, Forest Creek Estates, Spring Creek, Staxton Glen — 'the OP itself types these as country-residential subdivisions, not places' — plus the sub-clusters Cherrywood East and Cherrywood West.",
+            "'Altona is in [DR-GIS] as a Pickering neighbourhood but is not an OP rural settlement — keep it as a locality.' Shipped.",
+            "'Seaton' is an urban area, not a neighbourhood (file's own note); shipped in everyday_names."
+          ]
+        },
+        "Scugog": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Township of Cartwright",
+            "Township of Reach",
+            "Township of Scugog",
+            "Port Perry"
+          ],
+          "everyday_names": [
+            "Port Perry",
+            "Blackstock",
+            "Caesarea",
+            "Epsom",
+            "Greenbank",
+            "Manchester",
+            "Nestleton",
+            "Nestleton Station",
+            "Seagrave",
+            "Utica",
+            "Saintfield",
+            "Cadmus",
+            "Prince Albert",
+            "Marsh Hill",
+            "Prospect",
+            "Purple Hill",
+            "Shirley",
+            "Burton",
+            "Viewlake",
+            "Scugog Point",
+            "Scugog Island",
+            "Aldreds Beach",
+            "Carnegie Beach",
+            "Cedar Shores",
+            "Fralicks Beach",
+            "Highland Beach",
+            "Honeys Beach",
+            "Lakeside Beach",
+            "Pine Point",
+            "Port View Beach",
+            "Sunrise Beach",
+            "Sunset View",
+            "Williams Point",
+            "St Christopher"
+          ],
+          "_flags": [
+            "UNRESOLVED DESIGNATION LABEL (file): Port Perry — 'Scugog's Fire Master Plan says \"Town of Port Perry\"; [DR-GIS] types Port Perry as Village; general references say \"Village of Port Perry\". The entity is solid; the designation word is not.' Shipped WITHOUT a designation word.",
+            "The file also records that Scugog's own Downtown Port Perry Heritage Conservation District Plan 'lists only \"Reach Township and Cartwright Township\", omitting both Scugog Township and Port Perry' — a third, thinner municipal account of the same amalgamation.",
+            "'Scugog Island' — MEDIUM confidence, but the file's verdict is explicit: '[DR-GIS] has Scugog Point, not Scugog Island… BUT Scugog's own facility list names a \"Scugog Island Hall\", which the sub-agent did not have — that upgrades it from unsourced to municipally attested. Ship it, confidence medium.' Shipped, even though it is absent from the file's own enumerated everyday_names sentence.",
+            "'Prince Albert is sourced ([DR-GIS] Neighbourhood) and is not an OP hamlet only because it now sits inside the Port Perry Urban Area.'"
+          ]
+        },
+        "Uxbridge": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Town of Uxbridge",
+            "Township of Uxbridge",
+            "Township of Scott"
+          ],
+          "everyday_names": [
+            "Uxbridge",
+            "Coppins Corners",
+            "Glasgow",
+            "Goodwood",
+            "Leaskdale",
+            "Sandford",
+            "Sandy Hook",
+            "Siloam",
+            "Udora",
+            "Zephyr",
+            "Wagner Lake",
+            "Brown Hill",
+            "Glen Major",
+            "Roseville"
+          ],
+          "_flags": [
+            "CORRECTION TO THE BRIEF (file): \"The brief's 'Village of Goodwood(?)' is WRONG — no source shows Goodwood ever incorporated; Uxbridge's own history names only Uxbridge Town and Scott Township, and both [DR-GIS] and the Township's zoning schedules treat Goodwood as a hamlet. Whether Goodwood was ever a police village is unverified either way — and it would not qualify regardless.\" Goodwood is in everyday_names only.",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Uxbridge (urban area)'; shipped bare as 'Uxbridge'.",
+            "The zoning schedule index names 'Coppins Corner Area' (singular) while the shipped name is 'Coppins Corners' (plural, as the file's own list and the Durham Regional Official Plan write it)."
+          ]
+        },
+        "Whitby": {
+          "oh_athome_region": "Central East",
+          "former_municipalities": [
+            "Town of Whitby",
+            "Township of Whitby"
+          ],
+          "everyday_names": [
+            "Brooklin",
+            "Port Whitby",
+            "Downtown Whitby",
+            "West Whitby",
+            "Taunton North",
+            "Brock/Taunton",
+            "Lynde Shores",
+            "Ashburn",
+            "Macedonian Village",
+            "Myrtle",
+            "Myrtle Station",
+            "West Lynde",
+            "Coronation Gardens",
+            "Dagmar"
+          ],
+          "_flags": [
+            "DROPPED AS UNSOURCED (file, explicit): 'Williamsburg — DROP. Absent from the Whitby Official Plan, from [DR-GIS]'s nine Whitby rows, from whitby.ca's sitemap, and from Whitby's ArcGIS service list. It reads as a subdivision/builder brand in north Whitby.' Not shipped.",
+            "DROPPED AS AMBIGUOUS (file, explicit): bare 'Taunton' — 'do not ship unqualified. Whitby sources support only Taunton North and Brock/Taunton; unqualified \"Taunton\" is an Oshawa community name in [DR-GIS] and is also a Regional Road running through several municipalities.' Only the two qualified forms are shipped.",
+            "THREE CORRECTIONS TO THE BRIEF (file): the Town/Township merger date is 1968, not 1974; it was the WHOLE Township of Whitby, not part; and East Whitby Township was separate from 1858 and went to OSHAWA, not to Whitby.",
+            "'Brock/Taunton' contains a slash; the file also writes it 'Brock–Taunton' in the contested-items table. Shipped with the slash, as the everyday_names sentence writes it.",
+            "oh_athome evidence note: the Brooklin probe L1M 1B1 also returned Central East 'but is synthetic and is recorded as unsourced.'"
+          ]
+        }
+      },
+      "passport_agency": {
+        "name": "Canopy Support Services",
+        "address": "150 O'Carroll Avenue, Peterborough, Ontario K9H 4V3",
+        "phone": "705-876-9245 · Toll-free 1-888-616-3456",
+        "url": "https://www.canopysupport.ca/",
+        "route_note": "DURHAM'S PASSPORT AGENCY IS NOT IN DURHAM. Area served, as the province states it: 'Durham, Haliburton, Kawartha Lakes, Northumberland, Peterborough' (ontario.ca Passport Agencies table, Central Eastern Ontario). NEW agency for Layer 1 — the repo carries YSSN (York), Catulpa (Simcoe), CWSDS (Central West), Contact Hamilton (Hamilton-Niagara) and Family Service Toronto; Canopy is the sixth. CRITICAL: 'one DSO, but THREE different Passport agencies (YSSN for York, Catulpa for Simcoe, Canopy for Durham…). A Durham family told \"your Passport agency is YSSN because your DSO is Central East\" is being sent to the wrong place.' Passport page: https://www.canopysupport.ca/passport"
+      },
+      "_area_flags": [
+        "FORMATTING SUPPLIED BY CROSSWALK CONVENTION, NOT BY THE FILE (extractor): the file writes cmsm simply as 'Regional Municipality of Durham'. The '(Consolidated Municipal Service Manager / Service System Manager)' suffix follows the existing crosswalk convention (City of Hamilton, Region of Peel, County of Simcoe rows). Verify before shipping.",
+        "FORMATTING SUPPLIED BY CROSSWALK CONVENTION, NOT BY THE FILE (extractor): the file writes dso_region as 'Developmental Services Ontario Central East Region (DSO Central East / DSO CER)'. Shipped as 'Central East Region (DSO CER, operated by YSSN)' to match the committed York and Simcoe rows, which name the same DSO. The file does confirm the operator: 'operated by Your Support Services Network (YSSN).'",
+        "FORMATTING SUPPLIED BY CROSSWALK CONVENTION, NOT BY THE FILE (extractor): the file writes school_boards as 'Durham DSB · Durham Catholic DSB · Conseil scolaire Viamonde · Conseil scolaire catholique MonAvenir'. Shipped pipe-separated with the crosswalk's short French board names 'CS Viamonde' and 'CSC MonAvenir'.",
+        "ALIAS NAMING CONVENTION (extractor): Durham's former_municipalities are written in the file WITH designation words ('Township of Thorah', 'Village of Beaverton', 'Town of Bowmanville'), whereas the committed crosswalk rows carry bare place names ('Dundas|Ancaster|Stoney Creek'). Copied verbatim from the file; an author must decide whether to strip the designation words before shipping. The same decision applies to Niagara.",
+        "oh_athome_region is Central East for all eight, BUT the official first-party router contradicts itself for two of Brock's three towns (Cannington, Sunderland → 'Central'). See the Brock block. 'A Brock family who checks the website will be told \"Central\" and should be told to call 1-833-515-1234 anyway — the central line routes correctly.'",
+        "ROUTER GAP: L1T 0R3 (Grandview Kids HQ, Ajax) — a real, in-use postal code — returns 404 from the router. 'A 404 from this router is not \"no region\"; it is \"not in my table\".'",
+        "TRAP 2 INVERTS IN DURHAM: the Region runs social services AND ALL OF TRANSIT (conventional, specialized and the income-based fare subsidy). 'None of the eight runs a transit system.' Recreation, property-tax grants and snow assistance diverge sharply municipality by municipality.",
+        "UNSETTLED: Durham's 211 operator was not established. 'Do not assume Durham inherits Simcoe's 211 provider; check it in Phase B.'"
+      ]
+    },
+    "waterloo": {
+      "service_area": "Regional Municipality of Waterloo",
+      "uniform": {
+        "cmsm": "Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)",
+        "dso_region": "Central West Region (DSOCWR)",
+        "ctc_name": "KidsAbility Centre for Child Development",
+        "school_boards": "WRDSB|WCDSB|CS Viamonde|CSC MonAvenir"
+      },
+      "municipalities": {
+        "Cambridge": {
+          "oh_athome_region": "Waterloo Wellington",
+          "former_municipalities": [
+            "City of Galt",
+            "Town of Preston",
+            "Town of Hespeler",
+            "parts of Waterloo Township",
+            "parts of North Dumfries Township"
+          ],
+          "everyday_names": [
+            "Galt",
+            "Preston",
+            "Hespeler",
+            "Blair",
+            "Dickson Hill",
+            "Main Street",
+            "Preston Heights",
+            "Hespeler Village",
+            "Silverheights",
+            "Alison",
+            "Southwood",
+            "Christopher Champlain",
+            "Langs Farm",
+            "Greenway-Chaplin",
+            "Blair Road"
+          ],
+          "_flags": [
+            "CORRECTION (file): 'Blair was NOT a municipality. Cambridge's own page calls it \"the settlement of Blair\" and says it was amalgamated into Preston in 1969 — four years before restructuring. Wikipedia and other secondary sources call it \"the village of Blair\"; the City contradicts them.' Blair is in everyday_names only.",
+            "The file writes set A as 'City of Galt · Town of Preston (village 1852) · Town of Hespeler (village 1859) · parts of Waterloo Township and North Dumfries Township.' Dates dropped as annotation; the two 'parts of…' entries kept as written.",
+            "AMBIGUITY FOUND BY EXTRACTOR: several everyday_names come from Cambridge's community-ASSOCIATIONS page, and read as association or street names rather than places a family would write — 'Main Street', 'Blair Road', 'Christopher Champlain', 'Langs Farm', 'Greenway-Chaplin', 'Silverheights', 'Alison', 'Southwood'. The file does not flag them. Shipped as given; 'Main Street' and 'Blair Road' in particular need a downstream cue gate.",
+            "Cambridge is NOT on the Grand River Accessibility Advisory Committee (GRAAC), which advises the other six municipalities plus the Region; it runs its own accessibility route."
+          ]
+        },
+        "Kitchener": {
+          "oh_athome_region": "Waterloo Wellington",
+          "former_municipalities": [
+            "Bridgeport",
+            "part of Waterloo Township"
+          ],
+          "everyday_names": [
+            "Bridgeport",
+            "Doon",
+            "Lower Doon",
+            "Pioneer Park",
+            "Centreville",
+            "Chicopee",
+            "Stanley Park",
+            "Forest Heights",
+            "Kingsdale",
+            "Rockway",
+            "Victoria Park",
+            "Victoria Hills",
+            "Westmount",
+            "Williamsburg",
+            "Huron",
+            "Alpine",
+            "Cedar Hill",
+            "Central Frederick",
+            "Cherry Park",
+            "Country Hills",
+            "Eastwood",
+            "Highland-Stirling",
+            "Mill-Courtland",
+            "Auditorium",
+            "Laurentian",
+            "Downtown",
+            "Olde Berlin Towne",
+            "Berlin"
+          ],
+          "_flags": [
+            "CAVEAT ON BRIDGEPORT (file): 'A Board of Trustees is police-village governance; a Council is an incorporated village. The record shows Bridgeport later held municipal elections, passed by-laws, ran a Court of Revision and a Planning Board and appeared before the OMB — consistent with an incorporated village by the end. The date it converted from police village to incorporated village is UNSOURCED. Ship it as a former municipality at dissolution; do not assert it was one throughout.' Shipped in set A.",
+            "'Berlin' is in everyday_names, NOT former_municipalities: 'Kitchener was Berlin until 1916 — a rename of a continuing corporation, not an absorption.'",
+            "NOT SHIPPED, UNSOURCED (file, explicit): 'Freeport. A real Kitchener place name (Freeport Bridge, the Freeport hospital site) but absent from every kitchener.ca page reached. Reported unsourced — chase it, do not ship it.'",
+            "AMBIGUOUS RENDERING (extractor): the file writes the last everyday name as 'Downtown / Olde Berlin Towne'. Split into two entries. 'Downtown' as a bare word needs a downstream cue gate.",
+            "Kitchener's everyday_names include 'Williamsburg' — the same name the Durham file explicitly DROPPED for Whitby as an unsourced builder brand. Here it is sourced to kitchener.ca's neighbourhood-associations page. Two areas, two verdicts on the same string; a locale matcher must not treat it as unique."
+          ]
+        },
+        "Waterloo": {
+          "oh_athome_region": "Waterloo Wellington",
+          "former_municipalities": [
+            "part of Waterloo Township"
+          ],
+          "everyday_names": [
+            "Uptown",
+            "Uptown North",
+            "Uptown West",
+            "Beechwood",
+            "Lakeshore North",
+            "Lakeshore South",
+            "Sunnydale",
+            "Westvale",
+            "Laurelwood",
+            "Clair Hills",
+            "Vista Hills",
+            "Eastbridge",
+            "Colonial Acres",
+            "Lincoln Village",
+            "Lincoln Heights",
+            "Northdale",
+            "Mary Allen",
+            "MacGregor-Albert",
+            "Glasgow Heights",
+            "Carriage Crossing",
+            "Conservation Meadows",
+            "Waterloo Park"
+          ],
+          "_flags": [
+            "former_municipalities is 'part of Waterloo Township. That is all.' — the City's own line is 'incorporated as the Village of Waterloo in 1857, became a town in 1876, and achieved city status in 1948', i.e. a continuing corporation that absorbed nobody.",
+            "'Bridgeport was contested between Kitchener and Waterloo and went to KITCHENER.'",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Uptown (Uptown North, Uptown West)' — all three shipped — and 'Lakeshore South (formerly Sunnydale)'. 'Sunnydale' is shipped as a separate everyday name on the strength of that parenthetical; the file neither enumerates it separately nor marks it dropped.",
+            "FILTERED OUT (file): home-association entries 'Beechwood II, Upper Beechwood Phase I, Glasgow II' — 'too granular — correct per the brief.'",
+            "CORRECTION (file): 'Conestogo is in WOOLWICH, not Waterloo. It is §7.20 \"Conestogo Settlement Area\" in the Woolwich Official Plan.'"
+          ]
+        },
+        "North Dumfries": {
+          "oh_athome_region": "Waterloo Wellington",
+          "former_municipalities": [
+            "Village of Ayr",
+            "a portion of Beverly Township"
+          ],
+          "everyday_names": [
+            "Ayr",
+            "Branchton",
+            "Roseville",
+            "Black Horse Corners",
+            "Reidsville",
+            "Clyde"
+          ],
+          "_flags": [
+            "ADDITION TO THE BRIEF (file): 'the Beverly Township transfer was not in the brief. The municipality transferred was Beverly Township; Clyde was a settlement inside it, not a municipality in its own right.' Clyde is therefore in everyday_names only.",
+            "NOT SHIPPED, UNVERIFIED (file, explicit): 'Sheffield. In the former Beverly Township, but apparently the portion that went to Flamborough / now Hamilton, not the portion transferred to North Dumfries. Do not ship Sheffield as a North Dumfries name.'",
+            "NOT SHIPPED (file): 'NOT IN WATERLOO REGION: Plattsville — Blandford-Blenheim, Oxford County.'",
+            "AUTHOR DECISION LEFT OPEN (extractor): the file adds, outside its enumerated everyday_names sentence, 'Historic precursor names absorbed into Ayr: Jedburgh and Nithvale (merged and renamed Ayr, 1840).' Neither is shipped — they sit in the same grammatical position as Ottawa's 'Marlborough', which that file DID enumerate. Decide deliberately."
+          ]
+        },
+        "Wellesley": {
+          "oh_athome_region": "Waterloo Wellington|South West",
+          "former_municipalities": [],
+          "everyday_names": [
+            "Wellesley",
+            "Bamberg",
+            "Dorking",
+            "Kingwood",
+            "Paradise Lake",
+            "Crosshill",
+            "Hawkesville",
+            "Heidelberg",
+            "Linwood",
+            "St. Clements",
+            "Wallenstein",
+            "Macton"
+          ],
+          "_flags": [
+            "former_municipalities IS EMPTY, AND THAT IS A SOURCED FINDING. File: 'CORRECTION, and the most important one in this area: Wellesley village was a POLICE VILLAGE, never an incorporated municipality… established as a police village in 1908 by By-Law 588 of the County of Waterloo… a service district with no corporate existence and no independent tax base. Per the brief's rule this belongs in everyday_names, not former_municipalities.' 'No other place in Wellesley Township was ever separately incorporated, as far as could be sourced.'",
+            "OH ATHOME SPLITS: 'Do not write a single atHome answer for Wellesley.' St. Clements (N0B 2M0) and Wellesley village (N0B 2T0) return Waterloo Wellington; LINWOOD (N0B 2A0, 5279 Ament Line, Region of Waterloo Library branch) returns SOUTH WEST, reproduced twice. Shipped pipe-separated following the committed Toronto row's multi-value convention; the file's instruction is 'Carry both, say the postal code decides, and give the family the number to confirm rather than asserting one branch.'",
+            "'Heidelberg' is a CONFIRMED STRADDLE — a settlement area in BOTH the Woolwich OP §7.14 and the Wellesley OP Map 5.5 / §2.8.1.3. 'Include it under both.' It is shipped under both.",
+            "CORRECTION TO THE FILE'S OWN SUB-BRIEF: 'Wallenstein is in Wellesley ONLY (Wellesley OP Map 5.10); it does NOT appear in the Woolwich OP schedule. Not a Woolwich straddle.'",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Wellesley (village)'; shipped bare as 'Wellesley' — which is also the municipality's own name."
+          ]
+        },
+        "Wilmot": {
+          "oh_athome_region": "Waterloo Wellington|South West",
+          "former_municipalities": [
+            "New Hamburg"
+          ],
+          "everyday_names": [
+            "New Hamburg",
+            "Baden",
+            "St. Agatha",
+            "Petersburg",
+            "Mannheim",
+            "New Dundee",
+            "Philipsburg",
+            "Shingletown",
+            "Wilmot Centre",
+            "Haysville",
+            "Luxemburg",
+            "Lisbon",
+            "Sunfish Lake",
+            "Foxboro Green",
+            "Holland Mills",
+            "Josephsburg",
+            "New Prussia",
+            "Pinehill",
+            "Punkeydoodle's Corners",
+            "Rosebank",
+            "Victoriaburg",
+            "Waldau"
+          ],
+          "_flags": [
+            "CORRECTION (file): 'Baden was NOT incorporated. The same township page gives Baden a founding date (1855) but conspicuously no incorporation language, in contrast to the explicit sentence it gives New Hamburg. Baden belongs in everyday_names only. Its police-village status is unverified.'",
+            "OH ATHOME SPLITS: 'Do not write a single atHome answer for Wilmot.' Baden, New Hamburg and the RWL HQ all return Waterloo Wellington; NEW DUNDEE (N0B 2E0, 1176 Queen St, Region of Waterloo Library branch) returns SOUTH WEST, reproduced twice. Shipped pipe-separated; see the Wellesley flag for the same handling instruction.",
+            "'Shingletown was originally Victoriaburg — near-duplicates, not two places.' Both shipped, as the file enumerates both.",
+            "'Punkeydoodle's Corners' is a three-way straddle — 'shared by Waterloo Region, Perth and Oxford Counties.'",
+            "The last eight names are the signposted 'Wilmot Heritage Communities' from the township history page, a separate source from the verbatim about-Wilmot list."
+          ]
+        },
+        "Woolwich": {
+          "oh_athome_region": "Waterloo Wellington",
+          "former_municipalities": [
+            "Elmira"
+          ],
+          "everyday_names": [
+            "Elmira",
+            "St. Jacobs",
+            "Breslau",
+            "Conestogo",
+            "Bloomingdale",
+            "Winterbourne",
+            "Heidelberg",
+            "West Montrose",
+            "Floradale",
+            "Maryhill",
+            "Mundil",
+            "Weber",
+            "Shantz Station",
+            "Martin Grove",
+            "Crowsfoot Corner",
+            "Stockyards"
+          ],
+          "_flags": [
+            "CORRECTION (file): 'St. Jacobs was NEVER incorporated — an unincorporated community throughout. everyday_names only.'",
+            "GHOST COMMUNITIES NOT SHIPPED (file): \"real names, no longer populated, probably exclude from a live product: Buehler's Corners (aka Wagner's Corners / Wakeford Corners), Colbornesburg, Crowsfoot Corners, Freiburg, Kossuth, Riverbank.\"",
+            "NEAR-DUPLICATE (extractor): the shipped settlement name is 'Crowsfoot Corner' (singular, from the Woolwich OP Chapter 5 land-use schedule) while the ghost-community list writes 'Crowsfoot Corners' (plural). Same place, two spellings, opposite ship/no-ship verdicts in the same file.",
+            "NOT SHIPPED, UNSOURCED (file, explicit): \"'Maryhill formerly New Germany / Rottenburg.' Maryhill is confirmed as a settlement area; the former-name claim is not sourced. Do not ship it.\"",
+            "'Heidelberg' is a confirmed Woolwich/Wellesley straddle and is shipped under both townships.",
+            "Old Order Mennonite reachability: households may have no phone, internet or car, and many children attend private parochial schools rather than a board school — 'do not assume a school board is the entry point.' The PRESENCE is first-party sourced; the service-delivery consequences are the file author's inference, not policy."
+          ]
+        }
+      },
+      "passport_agency": {
+        "name": "Central West Specialized Developmental Services (CWSDS)",
+        "address": "53 Bond Street, Oakville, ON L6K 1L8",
+        "phone": "905-844-8888 / 1-877-993-8885 x 222",
+        "url": "https://cwsds.ca/our-services/central-west-passport-program/",
+        "route_note": "ALREADY CARRIED as loc_cwsds_passport — this is an EDIT to an existing row, not a new row. 'Its stored service area reads \"Central West (Peel, Halton, Dufferin, Wellington)\" and its serves_municipalities lists only Peel + Halton towns. Waterloo is missing from both.' Add Waterloo to the service area and add the seven Waterloo municipalities to serves_municipalities. Registry entry (government Passport agency registry) reads 'Serving: Dufferin, Halton, Peel, Waterloo, Wellington' — https://passportfunding.ca/agencies/dso-central-western-ontario. Also locally relevant but NOT the administering agency: Extend-A-Family Waterloo Region (EAFWR) operates as a Passport broker/service agency; 'Families here often deal with EAFWR day to day while CWSDS holds the funding envelope. Do not conflate the two.'"
+      },
+      "_area_flags": [
+        "FORMATTING SUPPLIED BY CROSSWALK CONVENTION, NOT BY THE FILE (extractor): the file writes cmsm as 'Regional Municipality of Waterloo' and stresses 'Use the provincial form of the name.' The '(Consolidated Municipal Service Manager / Service System Manager)' suffix follows the existing crosswalk convention. Verify before shipping.",
+        "FORMATTING SUPPLIED BY CROSSWALK CONVENTION, NOT BY THE FILE (extractor): the file writes dso_region as 'Developmental Services Ontario Central West Region (DSOCWR)'. Shipped as 'Central West Region (DSOCWR)' to match the committed Peel and Halton rows.",
+        "FORMATTING CHOSEN BY EXTRACTOR — VERIFY: the file names the boards only in long form plus the acronyms WRDSB and WCDSB. The crosswalk is inconsistent here (Hamilton and Toronto use acronyms 'HWDSB|HWCDSB', 'TDSB|TCDSB'; Peel, Halton, York, Simcoe use short names 'Peel DSB|Dufferin-Peel CDSB'). Shipped as 'WRDSB|WCDSB|CS Viamonde|CSC MonAvenir'; 'Waterloo Region DSB|Waterloo Catholic DSB|…' is the equally defensible alternative.",
+        "THE OH ATHOME SPLIT IS REAL AND RURAL: Linwood (Wellesley) and New Dundee (Wilmot) return SOUTH WEST from the first-party router; every neighbouring code in the same townships returns Waterloo Wellington. 'It is per-postal-code, and it lands on exactly the two rural communities nearest the Perth and Oxford county lines.' UNSETTLED whether this is a true service boundary or a postal-centroid artifact — 'I found no first-party boundary document that settles it. Carry both answers; do not resolve this by guessing.'",
+        "SPECIALIZED TRANSIT SPLITS BY MUNICIPALITY: Region (GRT MobilityPLUS) for Kitchener, Waterloo, Cambridge AND North Dumfries; Kiwanis Transit — a separate non-profit, not the Region — for Wellesley, Wilmot and Woolwich. 'A family in Elmira, St. Jacobs, Wellesley, Linwood, Baden or New Hamburg who applies to MobilityPLUS has applied to the wrong body.'",
+        "SIX ALIAS SETS UNSOURCED OR UNVERIFIED — see _unsourced. 'Per the brief these are findings to chase, not sets to ship.'",
+        "The Regional Municipality of Waterloo Act 1972 text itself could not be read — 'CAPTCHA-gated at Osgoode Digital Commons (not bypassed) and 403 at CanLII. All restructuring facts below rest on municipal history pages and Archeion authority records.'"
+      ]
+    },
+    "london": {
+      "service_area": "City of London",
+      "uniform": {
+        "cmsm": "City of London (Consolidated Municipal Service Manager / Service System Manager)",
+        "dso_region": "South West Region (DSO SWR, operated by CSCN)",
+        "ctc_name": "Thames Valley Children's Centre (TVCC)",
+        "school_boards": "Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence"
+      },
+      "municipalities": {
+        "Adelaide-Metcalfe": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Adelaide",
+            "Metcalfe"
+          ],
+          "everyday_names": [
+            "Kerwood",
+            "Adelaide",
+            "Napier",
+            "Walkers",
+            "Cairngorm",
+            "Napperton",
+            "Hickory Corner"
+          ],
+          "_flags": [
+            "former_municipalities: 'verified, unchanged' against the crosswalk's existing committed value.",
+            "WEAKEST everyday_names OF THE NINE (file): 'Its OP names hamlets on a schedule map rather than in an enumerated policy section, so Napperton and Hickory Corner rest partly on a search snippet of that OP rather than on extracted text. A re-read of the AM OP schedules would bring it to parity.' Confidence medium-high.",
+            "NOT SHIPPED — 'LOW tail, not recommended' (file): Crathie, Dejong, Keyser, Mullifarry, Springfield, Wrightmans Corners (Wikipedia only).",
+            "'Cairngorm' is also claimed by Strathroy-Caradoc — a boundary straddler; shipped under both."
+          ]
+        },
+        "London": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "London East",
+            "London West",
+            "Petersville",
+            "Broughdale",
+            "Westminster Township",
+            "Town of Westminster"
+          ],
+          "everyday_names": [
+            "Airport",
+            "Argyle",
+            "Bostwick",
+            "Bradley",
+            "Brockley",
+            "Byron",
+            "Carling",
+            "Central London",
+            "Crumlin",
+            "East London",
+            "Fanshawe",
+            "Fox Hollow",
+            "Glanworth",
+            "Glen Cairn",
+            "Hamilton Road",
+            "Highbury",
+            "Highland",
+            "Huron Heights",
+            "Hyde Park",
+            "Jackson",
+            "Lambeth",
+            "Longwoods",
+            "Masonville",
+            "Medway",
+            "North London",
+            "Oakridge",
+            "Old Victoria",
+            "River Bend",
+            "Sharon Creek",
+            "South London",
+            "Southcrest",
+            "Stoney Creek",
+            "Stoneybrook",
+            "Sunningdale",
+            "Talbot",
+            "Tempo",
+            "Uplands",
+            "West London",
+            "Westminster",
+            "Westmount",
+            "White Oaks",
+            "Woodhull",
+            "Wortley Village",
+            "Pond Mills",
+            "Broughdale",
+            "Whitehills"
+          ],
+          "_flags": [
+            "former_municipalities is NEW — the crosswalk cell was empty.",
+            "THE POLICE-VILLAGE TRAP FIRED HERE (file): 'London annexed \"nearly the entire township of Westminster … including the police village of Lambeth.\" The County history page's looser phrasing — \"the Village of Lambeth\" — is what would have misled us. Lambeth belongs in everyday_names only, never in former_municipalities.' Lambeth is shipped in everyday_names only.",
+            "ALSO EXCLUDED from set A (file): 'London South (Never incorporated)'; Masonville / Westmount / Oakridge / Pond Mills / White Oaks ('communities annexed 1961, not municipalities'); and London Township and West Nissouri Township — 'only parts were annexed in 1993 and both corporations survived into Middlesex Centre and Thames Centre respectively, so those two names must resolve there, not to London.'",
+            "THE ONE GENUINELY UNSOURCED ITEM IN LIST A ACROSS ALL NINE: 'Byron. Annexed 1961-03-07 and universally written \"the Village of Byron\", but no source found states it was an incorporated village rather than another police village in Westminster Township… Left out of List A, carried in everyday_names.' Byron IS shipped in everyday_names (it is one of the 42 Planning Districts).",
+            "AUTHOR DECISION LEFT OPEN (file): 'Judgement call left open: Tempo, Jackson, Bradley, Brockley, Woodhull and Sharon Creek read as planning labels more than spoken names — a matcher-precision decision, not a sourcing one.' All six are shipped.",
+            "COLLISION RISK (extractor): 'Stoney Creek' is a London Planning District AND the name of a former Hamilton municipality already committed in Hamilton's former_municipalities. Neither is a standalone crosswalk municipality, so it does not appear in _collision_candidates, but a locale matcher must not treat it as unique.",
+            "'Broughdale' legitimately appears in BOTH columns — incorporated as a village 1930, annexed 1961, and still a neighbourhood name."
+          ]
+        },
+        "Lucan Biddulph": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Biddulph",
+            "Lucan"
+          ],
+          "everyday_names": [
+            "Lucan",
+            "Granton",
+            "Clandeboye",
+            "Mooresville",
+            "Elginfield",
+            "Whalen Corners",
+            "Prospect Hill"
+          ],
+          "_flags": [
+            "AMBIGUITY (extractor): the file's per-municipality block writes 'everyday_names: Lucan, Granton, Clandeboye (+ MEDIUM: Mooresville, Elginfield, Whalen Corners, Prospect Hill)'. All seven shipped; the last four carry MEDIUM confidence and an author may prefer to hold them.",
+            "NOT SHIPPED (file, explicit): 'Historical only, do not ship as current: Marystown and Wilberforce (former names of Lucan itself).'",
+            "'Clandeboye' is a boundary straddler — 'claimed by both the North Middlesex and Lucan Biddulph OPs'; shipped under both."
+          ]
+        },
+        "Middlesex Centre": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Delaware",
+            "Lobo",
+            "London Township"
+          ],
+          "everyday_names": [
+            "Ilderton",
+            "Komoka",
+            "Kilworth",
+            "Arva",
+            "Delaware",
+            "Ballymote",
+            "Birr",
+            "Bryanston",
+            "Denfield",
+            "Lobo",
+            "Melrose",
+            "Poplar Hill",
+            "Coldstream"
+          ],
+          "_flags": [
+            "CONFIRMED DATA GAP FIXED (file): 'London Township' was MISSING from the crosswalk's committed value (which read 'Delaware | Lobo'). Double-sourced: middlesexcentre.ca — 'formed on January 1, 1998, with the amalgamation of the former Townships of Delaware, Lobo, and London'; and the County history page — 'Delaware Township, Lobo Township and London Township (note that this does not include City of London) were combined to form the Municipality of Middlesex Centre.'",
+            "HIGHEST-CONSEQUENCE ALIAS IN THE AREA (file): 'London Township must be added to Middlesex Centre and must NOT resolve to the City of London.'",
+            "'Delaware and Lobo correctly appear in BOTH lists — former townships and current community names.'",
+            "EXCLUDED per the granularity rule (file): Kilworth Heights, Lansdowne Park, Uplands Subdivision, Oriole Park Resort, Lockwood Park.",
+            "'Delaware' straddles: Middlesex Centre community vs Strathroy-Caradoc's 'Delaware West'."
+          ]
+        },
+        "Newbury": {
+          "oh_athome_region": "Erie St. Clair",
+          "former_municipalities": [],
+          "everyday_names": [
+            "Newbury"
+          ],
+          "_flags": [
+            "former_municipalities EMPTY IS A SOURCED ABSENCE, not a gap (file): 'incorporated as a village 1873, never amalgamated, absorbed nobody: \"The Village of Newbury became its Municipality surrounded by Southwest Middlesex.\"'",
+            "OH ATHOME SPLIT — NEWBURY IS THE ONLY ONE OF THE NINE THAT IS NOT SOUTH WEST. N0L 1Z0 (22910 Hagerty Rd, village office) returns Erie St. Clair. The file swept the FSA: 'N0L 1Z0 is the ONLY N0L code that returns Erie St. Clair… An isolated single-code assignment inside an otherwise-South-West FSA is a deliberate mapping, not a rounding error.'",
+            "BUT THE EVIDENCE PULLS BOTH WAYS (file): 'South West's own form language (\"London Middlesex\") implies it regards all of Middlesex as its own, but it never enumerates municipalities, so it is weaker evidence than the router.' Erie St. Clair has NO office in Middlesex County — a Newbury family's branch would be Chatham. 'Confidence: high that the router returns Erie St. Clair for Newbury's own postal code; medium that Erie St. Clair/Chatham is where a Newbury family is actually served.' One phone call would close it; it was not placed.",
+            "NOT SHIPPED (file, explicit, two traps): \"'Newbury Station' is in Southwest Middlesex, not the village; and the village's own homepage tagline is 'A Full Service Community, in the Heart of Skunks Misery' — Skunk's Misery is a nearby woodland tract, not part of the village. Ship neither.\"",
+            "Population 439; 1.77 km²; 'the single Urban Area in the county OP; it has no sub-communities.'"
+          ]
+        },
+        "North Middlesex": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Ailsa Craig",
+            "East Williams",
+            "McGillivray",
+            "Parkhill",
+            "West Williams"
+          ],
+          "everyday_names": [
+            "Ailsa Craig",
+            "Parkhill",
+            "Nairn",
+            "Brinsley",
+            "Carlisle",
+            "Clandeboye",
+            "Corbett",
+            "Greenway",
+            "Hungry Hollow",
+            "Lieury",
+            "Mount Carmel",
+            "Sylvan",
+            "West McGillivray"
+          ],
+          "_flags": [
+            "former_municipalities: 'verified, unchanged.'",
+            "NOT SHIPPED — 'MEDIUM tail' (file): Beechwood, Bornish, Bowood, Moray, Sable, Springbank.",
+            "'Clandeboye' shared with Lucan Biddulph; shipped under both.",
+            "STALE MUNICIPAL PAGE WARNING (services layer): North Middlesex still carries a Feb-2022 news item describing Huron Shores Area Transit Route 4, which no longer exists. 'Both will mislead a caregiver; neither should become a Layer 1 row.'"
+          ]
+        },
+        "Southwest Middlesex": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Ekfrid",
+            "Glencoe",
+            "Mosa",
+            "Wardsville"
+          ],
+          "everyday_names": [
+            "Glencoe",
+            "Wardsville",
+            "Appin",
+            "Melbourne",
+            "Middlemiss",
+            "Pratt Siding"
+          ],
+          "_flags": [
+            "former_municipalities: 'verified, unchanged.'",
+            "NOT SHIPPED — 'MEDIUM/LOW tail' (file): Ekfrid, North Ekfrid, Strathburn, Tait's Corners, Woodgreen, Newbury Station, Mayfair, Macksville, Lewis Corners, Riverside. NOTE 'Ekfrid' appears in the MEDIUM/LOW everyday tail while also being a solid former municipality — shipped in set A only.",
+            "'Melbourne' shared with Strathroy-Caradoc — Wikipedia writes 'Melbourne (part)'; shipped under both.",
+            "This municipality SURROUNDS Newbury but is South West for home care while Newbury is Erie St. Clair."
+          ]
+        },
+        "Strathroy-Caradoc": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "Caradoc",
+            "Strathroy"
+          ],
+          "everyday_names": [
+            "Strathroy",
+            "Mount Brydges",
+            "Melbourne",
+            "Campbellvale",
+            "Delaware West",
+            "Cairngorm"
+          ],
+          "_flags": [
+            "former_municipalities: 'verified, unchanged.'",
+            "FLAGGED, NOT SHIPPED (file): 'Muncey is real and significant (site of the Mount Elgin Indian Residential School) but sits on Chippewas of the Thames First Nation territory, not a municipal community — flag it, do not treat it as an ordinary locality.'",
+            "RECOMMENDED DROP, NOT SHIPPED (file): 'Falconbridge, Glen Oak, Christina — Wikipedia lists them as communities but the OP has them only as road names, which is the likely origin of the Wikipedia entries.'",
+            "'Melbourne' and 'Cairngorm' are boundary straddlers shipped under two municipalities each.",
+            "DATA HYGIENE (file): 'Do not propagate the County page's \"N7H 2R4\" — not a live postal code.' Strathroy's FSA is N7G."
+          ]
+        },
+        "Thames Centre": {
+          "oh_athome_region": "South West",
+          "former_municipalities": [
+            "North Dorchester",
+            "West Nissouri"
+          ],
+          "everyday_names": [
+            "Dorchester",
+            "Thorndale",
+            "Avon",
+            "Crampton",
+            "Gladstone",
+            "Harrietsville",
+            "Harrietville",
+            "Mossley",
+            "Nilestown",
+            "Putnam",
+            "Waubuno",
+            "Wellburn"
+          ],
+          "_flags": [
+            "former_municipalities: 'double-sourced (own OP §1.2)', verified unchanged.",
+            "MISSPELLING CARRIED DELIBERATELY (file): 'The OP misspells it \"Harrietville\" — the correct form is Harrietsville (county OP and Wikipedia agree). Carry both, since the misspelling is in the municipality's own plan.' Both shipped.",
+            "HIGH-CONSEQUENCE (file): 'West Nissouri must resolve HERE, never to the City of London (only part of it was annexed in 1993).'",
+            "NOT SHIPPED — 'MEDIUM/LOW tail' (file): Belton, Cherry Grove, Cobble Hill, Derwent, Devizes, Evelyn, Friendly Corners, Kelly Station, Oliver, Salmonville, Silvermoon, Three Bridges."
+          ]
+        }
+      },
+      "passport_agency": {
+        "name": "Community Services Coordination Network (CSCN)",
+        "address": "171 Queens Ave, Suite 750, London, Ontario N6A 5J7",
+        "phone": "1-519-438-4783, extension 1",
+        "url": "https://passportfunding.ca/agencies/dso-south-western-ontario-region",
+        "route_note": "CSCN is the same organisation that runs DSO SWR (DSO South West Region is a division of CSCN). 'You do NOT apply to CSCN for Passport directly — you apply through DSO SWR (1-855-437-6797).' First-party: 'As the Passport Agency, we work with recipients and families in the following counties: London-Middlesex, Elgin, Oxford, Huron, Perth, Chatham-Kent, Sarnia-Lambton, Windsor-Essex, Grey and Bruce.' One agency serves all nine municipalities — 'this area adds a single agency, not nine.' Also at https://www.cscn.ca/passport-program-1. Hours Mon–Fri 8:30 a.m.–4:30 p.m.; the Passport line is voicemail — 'one of our Passport Coordinators will contact you.'"
+      },
+      "_area_flags": [
+        "THE cmsm STRING AND THE COUNTER A FAMILY WALKS INTO ARE DIFFERENT BODIES FOR EIGHT OF THE NINE. 'City of London is the designated CMSM / Service System Manager for the City of London AND the County of Middlesex' (double-sourced). But: Ontario Works is delivered by the COUNTY of Middlesex (offices Strathroy, London, Parkhill, Glencoe); the child-care fee subsidy is delivered by the COUNTY (waitlist shared with London via OneHSN); only SOCIAL HOUSING routes to the City of London's Housing Access Centre. 'Telling a Strathroy-Caradoc family to go to the City of London for Ontario Works sends them to the wrong counter.'",
+        "MISLEADING SHARED NUMBER: both OW pages give 1-888-999-1142, but that is the PROVINCIAL Centralized Ontario Works Intake, not evidence of a shared service. 'Intake is provincial and common; the local office that carries the file afterwards is the thing that differs.'",
+        "This one service area holds municipalities of TWO different tiers — the single-tier City of London plus the eight lower-tier municipalities of the County of Middlesex.",
+        "oh_athome_region SPLITS: Newbury is Erie St. Clair, the other eight are South West. See the Newbury block; one residual tension flagged with the phone call that would close it.",
+        "TRAP 2 FIRES BACKWARDS: the upper-tier County of Middlesex delivers inter-community transit (Middlesex County Connect, operated by Voyago) that none of its eight lower tiers could run alone. VERIFIED ABSENCE: four of the eight are touched by no route at all — Adelaide-Metcalfe, Newbury, North Middlesex, Southwest Middlesex. VERIFIED ABSENCE: no municipal or county specialized/para transit exists anywhere in Middlesex. VERIFIED ABSENCE: no income-tested fare concession anywhere in the county; London's Income Related Transit Pass requires proof of address IN London.",
+        "All nine rows already exist in the crosswalk as SPINE ROWS (service_area and every regional-body column empty, last_verified_date 2026-08-12). former_municipalities is already committed for eight of nine (London and Newbury empty); everyday_names is empty for all nine. So set A is a verify-and-extend job, and 'None of the existing committed values turned out to be wrong — the only defect was the one omission' (Middlesex Centre / London Township).",
+        "UNSETTLED: whether the s.319 property-tax relief in Middlesex is a COUNTY by-law that all eight administer (only Middlesex Centre publishes terms) or a Middlesex Centre by-law. 'This matters a lot: if it is a County by-law, the other seven municipalities have the program and simply do not publish it, and the right answer to a Strathroy-Caradoc family is \"phone your office and ask\", not \"you don't have this.\"'",
+        "UNSETTLED: Strathroy-Caradoc's recreation subsidy rate is self-contradictory (web pages say up to 50%; the linked Jan-2020 application PDF says up to 75%, max $500/child/yr and $1,000/family/yr). 'Do not ship a number — ship the phone line.'",
+        "The 'no published recreation subsidy' and 'no snow programme' findings for the smaller municipalities are labelled NOT PUBLISHED, which is weaker than a verified absence — several sites have no server-side search."
+      ]
+    },
+    "niagara": {
+      "service_area": "Regional Municipality of Niagara",
+      "uniform": {
+        "cmsm": "Niagara Region (Consolidated Municipal Service Manager / Service System Manager)",
+        "dso_region": "Hamilton Niagara Region (DSOHNR)",
+        "ctc_name": "Niagara Children's Centre",
+        "school_boards": "DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir"
+      },
+      "municipalities": {
+        "Fort Erie": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Fort Erie",
+            "Village of Crystal Beach",
+            "Township of Bertie"
+          ],
+          "everyday_names": [
+            "Fort Erie (Old Town)",
+            "Crystal Beach",
+            "Ridgeway",
+            "Thunder Bay",
+            "Stevensville",
+            "Douglastown",
+            "Snyder",
+            "Bridgeburg",
+            "Black Creek",
+            "Point Abino",
+            "Crescent Park",
+            "Gilmore",
+            "Bowen",
+            "Kraft"
+          ],
+          "_flags": [
+            "⚠ COLLISION ALREADY CAUGHT BY HAND: 'Thunder Bay' is a Fort Erie urban area (OP §4.7: 'the Crystal Beach, Ridgeway, and Thunder Bay area') AND the name of the City of Thunder Bay, a municipality in the crosswalk. Shipping it unguarded 'would have routed a whole city's families to the wrong slice.' See _collision_candidates.",
+            "'Ridgeway deliberately excluded' from set A — absent from the Region's own table of the 26 pre-1970 municipalities, which the file uses as a negative check as well as a positive one.",
+            "MEDIUM confidence on the last four everyday names (Crescent Park, Gilmore, Bowen, Kraft) — 'neighbourhood-plan names.' Set A high, set B high overall.",
+            "UNVERIFIED (file): 'whether a portion of Willoughby Township came to Fort Erie in 1970 is unverified; left out of set A.'"
+          ]
+        },
+        "Grimsby": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Township of North Grimsby"
+          ],
+          "everyday_names": [
+            "Grimsby Beach",
+            "Grassie",
+            "Kemp and Mountain Road"
+          ],
+          "_flags": [
+            "THE WEAKEST RESULT IN THE AREA (file): 'Grimsby set B — only three names (Grimsby Beach, Grassie, Kemp/Mountain Road). Grimsby's OP enumerates just two hamlets and the Town has no communities/settlement-areas page. Three names is not plausibly the whole answer for a town of ~28,000. Treat as INCOMPLETE, not verified.' It 'deserves a targeted second pass.'",
+            "SET A SOURCED OFF-DOMAIN (file): 'factually solid but sourced to the Region table + The Canadian Encyclopedia, not to grimsby.ca. The Town's own history page stops at \"The Village of Grimsby was incorporated in 1876 and became a town in 1922\" and never mentions North Grimsby.'",
+            "AMBIGUITY (extractor): set A lists only 'Township of North Grimsby'; the file describes it as 'merged into the pre-existing Town of Grimsby', so the Town of Grimsby is the continuing corporation and is not listed. Consistent with the Ajax/Whitby treatment elsewhere, but note Ajax's set A DOES list its own continuing 'Town of Ajax'. The five files are not internally consistent on this point.",
+            "'Grassie' is a hamlet in BOTH Grimsby and West Lincoln — 'Neither can be a unique locale cue on its own.'",
+            "ROUTER GAP: L3M 0J5 (Grimsby Town Hall, 160 Livingston Ave — a NEW building) returns an EMPTY body from the router. 'Silence is \"code not in table\", NOT \"no region\".' Grimsby is answered HNHB by its older codes (L3M 1P3 / 1A1 / 4E8 / 5N9)."
+          ]
+        },
+        "Lincoln": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Beamsville",
+            "Township of Clinton",
+            "Township of Louth"
+          ],
+          "everyday_names": [
+            "Beamsville",
+            "Vineland",
+            "Vineland East",
+            "Vineland Station",
+            "Jordan",
+            "Jordan Station",
+            "Jordan Harbour",
+            "Campden",
+            "Prudhommes",
+            "Tintern",
+            "Rockway",
+            "Bartlett",
+            "Cave Springs"
+          ],
+          "_flags": [
+            "'Louth was SPLIT — its eastern part went to St. Catharines.' Louth Township therefore appears in BOTH Lincoln's and St. Catharines' former_municipalities. Both are shipped.",
+            "ROUTER GAP: 'the whole L3J FSA is missing from the router's table' — L3J 1L3 (Lincoln Town Hall, 4800 South Service Rd, Beamsville) and every other L3J probe return an EMPTY body. 'L3J is a recently-created FSA.' Lincoln is answered HNHB by its L0R codes. 'The router will silently fail for a Lincoln family who types their own new postal code.'",
+            "Set A high, set B high — one of the better-sourced pairs in the area.",
+            "STALE MUNICIPAL PAGES (services layer): Lincoln's transit page still describes 'NRT OnDemand', ridewithvia contacts and 2022-era fares; Lincoln's 'Affordable Access' page still lists ProKids as live, and it is not."
+          ]
+        },
+        "Niagara Falls": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Village of Chippawa",
+            "Township of Willoughby",
+            "part of Township of Crowland",
+            "Township of Stamford",
+            "Village of Elgin",
+            "Village of Clifton"
+          ],
+          "everyday_names": [
+            "Chippawa",
+            "Stamford",
+            "Drummondville",
+            "Clifton Hill",
+            "Fallsview",
+            "Lundy's Lane",
+            "Willoughby",
+            "Montrose",
+            "Elgin",
+            "Crowland"
+          ],
+          "_flags": [
+            "NOT FULLY SOURCED (file): 'Niagara Falls set A — the Village of Chippawa specifically. Willoughby, Stamford, Crowland, Elgin and Clifton are directly sourced; Chippawa rests only on the Region's 26→12 table.'",
+            "The file writes set A as 'Village of Chippawa · Township of Willoughby · part of Township of Crowland; earlier Township of Stamford (1963) and the villages of Elgin and Clifton (1856/1881)' — the last three are pre-1970 amalgamations of a different era. All six shipped; an author may want to separate the 1970 set from the earlier ones.",
+            "Set A medium-high · set B high."
+          ]
+        },
+        "Niagara-on-the-Lake": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Niagara",
+            "Township of Niagara",
+            "easterly portion of the Township of Grantham"
+          ],
+          "everyday_names": [
+            "Old Town (Niagara)",
+            "Virgil",
+            "St. Davids",
+            "Queenston",
+            "Glendale",
+            "Homer",
+            "McNab"
+          ],
+          "_flags": [
+            "'The cleanest pair in the area' — set A high, set B high, both quoted verbatim from the Town OP.",
+            "'Glendale sits in BOTH St. Catharines and Niagara-on-the-Lake. Neither can be a unique locale cue on its own.' Shipped under both.",
+            "AMBIGUOUS RENDERING (extractor): the file writes the everyday name as 'Old Town (Niagara)'. Kept as written because the bare word 'Niagara' is unusable as an alias and 'Old Town' alone is generic; an author may prefer to split or to write 'Old Town of Niagara' as the OP does.",
+            "'Grantham Township' is split between NOTL (easterly portion, 1961) and St. Catharines (1961) — it appears in both set A lists."
+          ]
+        },
+        "Pelham": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Township of Pelham",
+            "Village of Fonthill",
+            "a small part of the Township of Thorold"
+          ],
+          "everyday_names": [
+            "Fonthill",
+            "Fenwick",
+            "Ridgeville",
+            "North Pelham",
+            "Effingham",
+            "Pelham Centre",
+            "Pelham Corners",
+            "Pelham Union",
+            "South Pelham",
+            "St. Johns",
+            "Riceville",
+            "Chantler"
+          ],
+          "_flags": [
+            "THE POLICE-VILLAGE RULE BITES HERE, BOTH WAYS (file): 'Fenwick correctly EXCLUDED from set A — the same source records \"1920 Fenwick became a Police Village\", and a police village had no corporate existence. Fonthill WAS a police village from 1915 but was genuinely incorporated as a village in 1922, so it qualifies. This is the police-village rule applied exactly as the brief specifies, on the one municipality in Niagara where it actually bites.' Fenwick is in everyday_names only.",
+            "DROPPED (file): \"Brown's Bridge, Cook's Corners, Osborne's Corners, Reilly's Bridge and Sanderson's Corners were dropped as historical crossroads nobody types — correct call.\"",
+            "Set A high · set B high."
+          ]
+        },
+        "Port Colborne": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Port Colborne",
+            "Township of Humberstone"
+          ],
+          "everyday_names": [
+            "Humberstone",
+            "Bethel",
+            "Gasline",
+            "Sherkston",
+            "Sherkston Shores"
+          ],
+          "_flags": [
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Sherkston (incl. Sherkston Shores)'. Both shipped.",
+            "Set A high · set B high, quoted from the City OP §3.6 and its Hamlet designation.",
+            "TRAP-5 NOTE: r.jina.ai returned HTTP 200 carrying only an 'iframe currently hidden' warning for the Port Colborne Official Plan. 'A jina 200 is not a read.'"
+          ]
+        },
+        "St. Catharines": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Merritton",
+            "Village of Port Dalhousie",
+            "Grantham Township",
+            "Louth Township"
+          ],
+          "everyday_names": [
+            "Merritton",
+            "Port Dalhousie",
+            "Grantham",
+            "Louth",
+            "Power Glen",
+            "Martindale",
+            "Lakeport",
+            "Vansickle",
+            "Glendale",
+            "St. Andrew's",
+            "St. George's",
+            "St. Patrick's"
+          ],
+          "_flags": [
+            "SET B IS MEDIUM, AND THE FILE SAYS WHY: 'Assembled from a ward table + heritage districts, not a settlement schedule — St. Catharines' OP has none.' Four of the twelve names (St. Andrew's, St. George's, St. Patrick's, Grantham) are WARD names.",
+            "OMITTED RATHER THAN GUESSED (file, explicit): 'Western Hill, Facer and Secord Woods, which residents genuinely use, went unsourced and were OMITTED rather than guessed.' Not shipped.",
+            "'Glendale' shared with Niagara-on-the-Lake; 'Louth' shared with Lincoln (the township was split). Both shipped under two municipalities."
+          ]
+        },
+        "Thorold": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Town of Thorold",
+            "Township of Thorold"
+          ],
+          "everyday_names": [
+            "Thorold",
+            "Thorold Proper",
+            "Thorold South",
+            "Port Robinson",
+            "Port Robinson East",
+            "Port Robinson West",
+            "Allanburg",
+            "Beaverdams",
+            "DeCew Falls"
+          ],
+          "_flags": [
+            "SET A IS INFERRED, NOT QUOTED (file): 'no municipal or statutory document states the Town and Township of Thorold merged with each other. Two slivers of Thorold Township are documented as going elsewhere (to Pelham, and ~300 acres to Welland). The residue-to-Thorold step is inferred from the Region's 26→12 arithmetic, not quoted.' Set A medium.",
+            "AMBIGUOUS RENDERING (extractor): the file writes 'Thorold (Thorold Proper)' and 'Port Robinson (East and West)'. Expanded to five entries. An author may prefer only 'Thorold South', 'Port Robinson East' and 'Port Robinson West'.",
+            "Set B high — quoted from the City OP Nov 2025 and its schedules.",
+            "STALE PAGE (services layer): 'Thorold's specialized page still carries legacy eligibility wording (\"unable to board a regular bus… or walk 175 metres\") though it routes applications correctly.'"
+          ]
+        },
+        "Wainfleet": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [],
+          "everyday_names": [
+            "Wainfleet",
+            "Marshville",
+            "Winger",
+            "Burnaby",
+            "Long Beach",
+            "Morgan's Point",
+            "Sugar Loaf"
+          ],
+          "_flags": [
+            "former_municipalities EMPTY IS A POSITIVE FINDING, NOT A FAILURE (file): 'In 1970, many townships in the Niagara Peninsula lost their township status… Wainfleet, however, retained its township status.' Confirmed by the Region's 26-municipality table ('Wainfleet 5,121', same name, still exists). 'An empty set that is a finding, not a failure — exactly what the brief asks for.'",
+            "'Marshville' is the former name of Wainfleet itself and is shipped in everyday_names: 'The name Marshville was later changed to Wainfleet when the inhabitants discovered that flour sales dropped because prospective buyers refrained from buying from an obviously marshy area.'",
+            "Set A high · set B high.",
+            "STALE PAGE (services layer): \"Wainfleet's transit page still reproduces the January 2023 launch announcement verbatim.\""
+          ]
+        },
+        "Welland": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Township of Crowland",
+            "portions of the Township of Humberstone",
+            "portions of the Township of Thorold"
+          ],
+          "everyday_names": [
+            "Dain City",
+            "Cooks Mills",
+            "Crowland"
+          ],
+          "_flags": [
+            "SET B IS MEDIUM AND THIN (file): 'assembled from an OP passage, a news release and a war-memorial name… Welland's OP has no settlement-area schedule.' Three names only. 'Crowland persists in the Welland-Crowland War Memorial and Crowland Avenue.'",
+            "'Crowland' legitimately appears in both columns; note part of Crowland Township also went to Niagara Falls, so the name is shared between two municipalities' set A.",
+            "'Humberstone' and 'Thorold' townships were each split between municipalities — both names appear in more than one set A across Niagara.",
+            "Set A high."
+          ]
+        },
+        "West Lincoln": {
+          "oh_athome_region": "Hamilton Niagara Haldimand Brant (HNHB)",
+          "former_municipalities": [
+            "Township of South Grimsby",
+            "Township of Caistor",
+            "Township of Gainsborough"
+          ],
+          "everyday_names": [
+            "Smithville",
+            "Grassie",
+            "St. Ann's",
+            "Wellandport",
+            "Caistorville",
+            "Abingdon",
+            "Boyle",
+            "Boyle East",
+            "Silverdale",
+            "Kimbo",
+            "Attercliffe",
+            "Caistor Centre",
+            "Bismark",
+            "Fulton",
+            "Grimsby Centre",
+            "Canborough",
+            "Winslow",
+            "Warner"
+          ],
+          "_flags": [
+            "SET A SOURCED OFF-DOMAIN (file): 'sourced to the Chamber of Commerce, not the Township. The Township's own OP and About page never state the 1970 composition.' Corroborated by the Region's 26-table entries 'Caistor 1,822', 'Gainsborough 2,852', 'Grimsby South 2,669'. Set A medium.",
+            "'Smithville is absent from the 26 → correctly in set B, not set A.'",
+            "DROPPED (file): \"'Regional Road 12' appears in the OP hamlet list but was correctly dropped as a road, not a place.\"",
+            "'Grassie' is shared with Grimsby; 'Grimsby Centre' is a West Lincoln hamlet whose name contains another municipality's name — both need a downstream cue gate.",
+            "Set B high — quoted from Township OP §7.2 'Hamlets'."
+          ]
+        }
+      },
+      "passport_agency": {
+        "name": "Hamilton Niagara Passport Funding Program (\"Passport HN\"), c/o Contact Hamilton",
+        "address": "140 King Street East, Suite 4, Hamilton, ON L8N 1B2",
+        "phone": "Toll-free 1-866-288-9659 · local 905-529-5100 (ext. 380 approval packages · ext. 381 agency-administered client support · ext. 383 self-administered client support)",
+        "url": "https://passporthn.ca/",
+        "route_note": "ALREADY CARRIED as loc_passport_hn — CONFIRMED as Niagara's Passport administrator, and re-verified 2026-08-21 (its stored last_verified_date was 2026-06-02, the oldest of the three shared bodies). The Hamilton office is the ONLY office; first-party pages publish no Niagara street address for Passport. Routing verbatim: 'If you are not currently receiving Passport funding and are interested in applying for Passport Funding, please contact Developmental Services Ontario Hamilton-Niagara Region at 1-877-376-4674 or info@dsohnr.ca.' DSO first (eligibility), Passport HN second (the money) — same as Hamilton. ADD to the existing row: the local line 905-529-5100 and extensions 380 / 381 / 383, none of which are carried."
+      },
+      "_area_flags": [
+        "oh_athome_region DOES NOT SPLIT — and this is a REAL NEGATIVE, not an absence of evidence. 'The three at-risk municipalities (Grimsby, Lincoln, West Lincoln — the Hamilton end of the region) were each probed with 2–4 separate real codes and every one returned HNHB.'",
+        "ROUTER TABLE GAPS: the whole L3J FSA (Beamsville/Lincoln) and L3M 0J5 (Grimsby Town Hall) return an EMPTY body. 'Silence is \"code not in table\", NOT \"no region\".' Nothing downstream is blocked, but the API fails silently for a Lincoln family typing their own new postal code.",
+        "NIAGARA SHARES ITS DSO, ITS PASSPORT AGENCY AND ITS HOME-CARE REGION WITH HAMILTON — but NOT its CTC. 'Niagara is its own CTC catchment — it does NOT use Hamilton's Ron Joyce Children's Health Centre.' Catchment quoted from the Centre's own referrals page: 'The child/youth is a resident of the Regional Municipality of Niagara.' 'A Niagara family's adult-DD door is in Hamilton while their child's treatment door is in St. Catharines.'",
+        "DSOHNR publishes a NIAGARA DIRECT LINE, 289-477-5305 — verified. The office ADDRESS is still Hamilton only (140 King St E). Also new: COAST Niagara mobile crisis line 1-866-550-5205 (distinct from COAST Hamilton).",
+        "ALIAS NAMING CONVENTION (extractor): Niagara's former_municipalities are written in the file WITH designation words ('Township of Bertie', 'Village of Crystal Beach'), whereas the committed crosswalk rows carry bare place names. Copied verbatim; an author must decide whether to strip them. Same decision as Durham.",
+        "A FIFTH SCHOOLING OPTION exists that school_boards cannot express: the Niagara Children's Centre SCHOOL AUTHORITY (a Section 68 school authority with its own trustees and its own line, 905-688-1890; admission/transition via the Special Education Consultant, ext. 232). 'A Niagara family choosing a school has FIVE options, not four.'",
+        "FRENCH BOARD ENTITLEMENT ≠ LOCAL BUILDING: 'the two FRENCH boards are region-wide in ENTITLEMENT but their BUILDINGS sit in only four of the twelve municipalities — St. Catharines, Niagara Falls, Welland and Port Colborne. Do not write the four boards in a way that implies four local buildings.'",
+        "cmsm is the same string for all twelve but THE ACCESS REALITY IS NOT: five Community Service Offices for twelve municipalities, and the phones pair up into effectively three intake catchments. 'Seven of the twelve municipalities have NO Community Service Office at all… The whole west end of the region — Grimsby, Lincoln, West Lincoln — has no OW counter anywhere in it.'",
+        "SPECIALIZED TRANSIT: 'a regional umbrella over twelve municipal deliveries.' SEVEN of twelve cannot travel WITHIN their own municipality (Grimsby, Lincoln, NOTL, Pelham, Port Colborne, Wainfleet, West Lincoln), quoted verbatim from the page. UNRESOLVED what fills the in-town gap — 'do not write \"there is no in-town option\"; write what the pages say.'",
+        "TIME-SENSITIVE: the Voyago specialized-transit contract term ends 31 Aug 2026, ten days after the pass, with no extension or re-award notice found. 'Never name the contractor to a family.'",
+        "TRAP 5, NEW VARIANT: 'niagararegion.ca returns HTTP 200 carrying a body whose <title> is \"Page not Found - 404 Error\" for any wrong path — including /sitemap.xml.' And several municipal sites return a TRUE HTTP 404 while serving full site chrome including the footer address. 'In Niagara the status code is uninformative in BOTH directions.'"
+      ]
+    }
+  },
+  "_collision_candidates": [
+    {
+      "alias": "Carling",
+      "proposed_in": [
+        "london / London / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": false,
+      "note": "CROSS-AREA COLLISION: this alias names a DIFFERENT municipality elsewhere in Ontario. Shipping it unguarded can route that municipality's families to the wrong slice."
+    },
+    {
+      "alias": "Enniskillen",
+      "proposed_in": [
+        "durham / Clarington / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": false,
+      "note": "CROSS-AREA COLLISION: this alias names a DIFFERENT municipality elsewhere in Ontario. Shipping it unguarded can route that municipality's families to the wrong slice."
+    },
+    {
+      "alias": "Newbury",
+      "proposed_in": [
+        "london / Newbury / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    },
+    {
+      "alias": "Ottawa",
+      "proposed_in": [
+        "ottawa / Ottawa / former_municipalities"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    },
+    {
+      "alias": "Thorold",
+      "proposed_in": [
+        "niagara / Thorold / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    },
+    {
+      "alias": "Thunder Bay",
+      "proposed_in": [
+        "niagara / Fort Erie / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": false,
+      "note": "CROSS-AREA COLLISION: this alias names a DIFFERENT municipality elsewhere in Ontario. Shipping it unguarded can route that municipality's families to the wrong slice."
+    },
+    {
+      "alias": "Uxbridge",
+      "proposed_in": [
+        "durham / Uxbridge / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    },
+    {
+      "alias": "Wainfleet",
+      "proposed_in": [
+        "niagara / Wainfleet / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    },
+    {
+      "alias": "Wellesley",
+      "proposed_in": [
+        "waterloo / Wellesley / everyday_names"
+      ],
+      "also_a_municipality_in_crosswalk": true,
+      "self_reference": true,
+      "note": "Self-reference: the alias is the same municipality it is proposed under; harmless, but the loader must not create a duplicate locale key."
+    }
+  ],
+  "_unsourced": {
+    "ottawa": [
+      "\"Two everyday_names (Westboro, Sandy Hill) are the weakest in the set — inferred from a branch address and ward usage rather than printed as community names in a City document I loaded. Every other name traces to a City by-law, ward list, library branch list or the City's own snow-zone descriptions. No alias set is unsourced.\"",
+      "\"Whether everyday_names should carry 'Ottawa-Carleton'. It is the dissolved RMOC, not a neighbourhood, but it is live in current usage… I lean yes; flagging it rather than deciding it unilaterally.\"",
+      "\"Names that are ordinary words and will need the downstream cue gate: Richmond, Osgoode, Vernon, Vars, Kars, Capital, River, Bay, College, Somerset, Innes, March, Jock. Per the brief these are kept, not dropped.\""
+    ],
+    "durham": [
+      "Oshawa 'Cedar Valley' — \"WRONG. No source. Replace with Cedar Dale.\"",
+      "Whitby 'Williamsburg' — \"UNSOURCED. Not in the OP, not in [DR-GIS], not in Whitby's GIS. Drop unless separately evidenced.\"",
+      "Whitby bare 'Taunton' — \"AMBIGUOUS. Sourceable only as Taunton North / Brock–Taunton; also an Oshawa name and a Regional Road.\"",
+      "Brock 'Thorah Island' — \"UNSOURCED as a place name. Not a NAME in [DR-GIS]; the Brock OP labels only 'Shoreline Residential Areas'. Thorah is solid as a former township and as Thorah Beach.\"",
+      "Scugog 'Scugog Island' — \"MEDIUM — [DR-GIS] has Scugog Point, but Scugog's own facility list names a Scugog Island Hall, which carries it.\"",
+      "Scugog 'Port Perry' — Town or Village? \"CONTESTED. Fire Master Plan says Town; [DR-GIS] types it Village. Entity certain, designation not.\"",
+      "Uxbridge 'Goodwood' pre-1974 status — \"NOT a municipality (positively established). Police-village status unverified — and irrelevant, since a police village would not qualify anyway.\"",
+      "Clarington 'Brownsville' vs 'Brownsdale' — \"CONTESTED between two Clarington sources. Zoning schedule 19 = Brownsville; the community-halls page = Brownsdale Community Centre. Carry both.\"",
+      "Clarington 'Mitchell Corners' vs 'Mitchells Corners' — \"Clarington GIS/zoning vs [DR-GIS]. Carry both.\"",
+      "Pickering country-residential subdivisions — \"Barclay Estates, Birchwood Estates, Forest Creek Estates, Spring Creek, Staxton Glen — municipally sourced but deliberately EXCLUDED as sub-hamlet subdivision brands.\"",
+      "Ajax employment areas — \"Audley Road / Carruthers Creek / Central / Salem Business Areas — in the Town's own GIS, deliberately EXCLUDED as employment-land labels.\""
+    ],
+    "waterloo": [
+      "\"Kitchener 'Freeport' — unsourced.\"",
+      "\"Maryhill's former names (New Germany / Rottenburg) — unsourced.\"",
+      "\"Sheffield's municipal lineage — unverified; successor municipality unconfirmed.\"",
+      "\"Police-village status of Baden, St. Jacobs and New Dundee — confirmed unincorporated, but no by-law found establishing or refusing police-village status. Only Wellesley has a sourced police-village designation.\"",
+      "\"Bridgeport's police-village → incorporated-village transition date.\"",
+      "\"The 1972 Act text itself — CAPTCHA-gated and 403.\"",
+      "\"Everything else above carries a source URL.\""
+    ],
+    "london": [
+      "\"Every alias set across all nine municipalities is sourced — this area does not repeat Halton's unsourced-set finding. Three residuals, named plainly:\"",
+      "\"'Byron' (London) — the one genuinely unsourced item. Annexed 1961-03-07, universally written 'the Village of Byron', but nothing found establishes it was an incorporated village rather than a police village in Westminster Township. Kept out of former_municipalities, carried in everyday_names. Given that Lambeth — annexed in the same Westminster sweep — was a police village, the prior should be that Byron was too… Treat as unsourced and do not ship in List A.\"",
+      "\"Adelaide-Metcalfe's everyday_names is the weakest of the nine. Its OP names hamlets on a schedule map rather than in an enumerated policy section, so Napperton and Hickory Corner rest partly on a search snippet of that OP rather than on extracted text.\"",
+      "\"Adelaide-Metcalfe and Southwest Middlesex do not expose their Official Plans at the /documents/official-plan path the other Drupal municipal sites use.\""
+    ],
+    "niagara": [
+      "\"Grimsby set B — THE WEAKEST RESULT IN THE AREA. Only three names (Grimsby Beach, Grassie, Kemp/Mountain Road)… Three names is not plausibly the whole answer for a town of ~28,000. Treat as INCOMPLETE, not verified.\"",
+      "\"Grimsby set A — factually solid but sourced to the Region table + The Canadian Encyclopedia, not to grimsby.ca.\"",
+      "\"Thorold set A — no municipal or statutory document states the Town and Township of Thorold merged with each other… The residue-to-Thorold step is inferred from the Region's 26→12 arithmetic, not quoted.\"",
+      "\"Niagara Falls set A — the Village of Chippawa specifically. Willoughby, Stamford, Crowland, Elgin and Clifton are directly sourced; Chippawa rests only on the Region's 26→12 table.\"",
+      "\"West Lincoln set A — sourced to the Chamber of Commerce, not the Township. The Township's own OP and About page never state the 1970 composition.\"",
+      "\"Welland set B — assembled from an OP passage, a news release and a war-memorial name.\"",
+      "\"St. Catharines set B — from a ward table + heritage districts, no settlement schedule; Western Hill, Facer and Secord Woods omitted as unsourced.\"",
+      "\"Fort Erie — whether a portion of Willoughby Township came to Fort Erie in 1970 is unverified; left out of set A.\""
+    ]
+  }
+}
