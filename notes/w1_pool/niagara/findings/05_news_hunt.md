@@ -295,3 +295,22 @@ Roughly 25 PDFs downloaded and text-extracted, totalling ~200 MB.
 - `notes/w1_pool/niagara/findings/05_news.md` — the findings
 - `notes/w1_pool/niagara/findings/05_news_hunt.md` — this record
 Committed by **named path** on every commit; **never `git add -A`.**
+
+---
+
+## 9. ADDENDUM — a final pass after this record was first written
+Three more documents were pulled and read after §7's count was taken, so the true figure is
+**~85 tool calls**:
+- `pub-forterie` Doc **36633** — Fort Erie AAC minutes, **2 June 2026**. Yielded the accessible-taxi
+  overcharging item (§8 of the findings), the StopGap "ramp #20" count, and the Sunflower programme's
+  population description.
+- `pub-niagararegion` Doc **45985** — PHSSC agenda package, **2 December 2025**. Yielded the Level Up
+  memorandum (ruled OUT of scope — no disability hook stated) and the "seven long-term care homes"
+  line that sits against `03_cmsm.md`'s eight.
+Both hosts LOADED-OK; both PDFs extracted with pypdf. Neither required WebSearch.
+**Final WebSearch count remains 2. I did not run out of search.**
+
+⚠ **Concurrency note for the tree:** `git commit` hit
+`fatal: Unable to create '.git/index.lock': File exists` once, from a sibling agent committing at the
+same moment. Retried with backoff and succeeded on the next attempt. **Worth a retry loop in any
+agent that commits in a tree this wide** — a single failed commit would otherwise lose the work.
