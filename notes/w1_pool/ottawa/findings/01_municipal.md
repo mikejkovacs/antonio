@@ -586,6 +586,17 @@ but eligibility prose was not independently read for the Partial variant).
 
 ---
 
+## French-tree check (task instruction #4) — answered: NO French-only content
+A dedicated sub-agent (Sonnet 5) walked ottawa.ca's French tree against the English tree across
+the accessibility hub (2 levels, all 7 branches), the French Language Services hub (2 levels,
+all 5 branches), and the Family & Social Services / Recreation & Parks hubs (top level). Result:
+**exact 1:1 parity everywhere checked — no page, program, contact or eligibility detail exists
+in French that is absent from English.** ottawa.ca's French tree is a direct, paired translation
+of the English tree (professionally maintained bilingual Drupal CMS), unlike the Snow Go-style
+pattern Phase A found (a francophone-only *delivery channel*, Montfort Renaissance, existing
+off-site rather than as an ottawa.ca page). Full method and evidence in
+`01_municipal_hunt.md` and `_subagent_french_tree.md`.
+
 ## Out of scope, noted per the brief
 - **Play Free initiative** — universal (all children/youth 17-and-under, no disability test).
   Not a row; noted because it sits right next to Hand in Hand in the City's own "Financial

@@ -115,8 +115,30 @@ this as resolved in favour of "open" unless a fourth read turns up the banner ag
    for anything not mirrored. Writing to `findings/_subagent_french_tree.md`.
    **Result: pending — running in background.**
 
-Both sub-agent outputs will be folded into this file and `01_municipal.md` once they report
-back; this hunt file will be re-saved with their findings appended.
+### Sub-agent 2 result: FRENCH TREE — COMPLETE, no French-only content found
+Full report in `findings/_subagent_french_tree.md` (161 lines). **Direct answer to instruction
+#4: No.** The sub-agent walked the accessibility hub 2 levels deep (all 7 branches), the French
+Language Services hub 2 levels deep (all 5 branches, including the complaint-process page), and
+the Family & Social Services + Recreation & Parks hubs at top level (7 and 9 sections
+respectively), always obtaining the French URL by clicking "Français" on the real English page
+rather than guessing — and get_page_text'd both sides of every leaf page, not just titles. Result:
+exact 1:1 structural and content parity everywhere checked; ottawa.ca is a professionally
+maintained bilingual Drupal CMS with paired node translations, NOT the Snow Go-style pattern
+(where a francophone-only *delivery channel* exists off-site, not an ottawa.ca *page*). Two
+apparent asymmetries were chased down and both resolved as a `read_page`-after-`navigate` timing
+artifact (stale DOM snapshot) rather than real gaps — logged as a tooling trap for later agents:
+**a `read_page` immediately after `navigate`, especially across two tabs in one batch, can return
+a stale pre-navigation snapshot even though the tab's URL/title already updated; always
+double-check with a second read if the result looks suspiciously identical to the prior page.**
+A supplementary `search.ottawa.ca` keyword-count comparison (969 EN "disability" vs 660 FR
+"personnes handicapées") was explicitly flagged as inconclusive, not used as evidence either way.
+Verified absence stated at its proper grain (see the sub-agent file for the exact wording) —
+does not cover every leaf page under the large Family & Social Services / Recreation & Parks
+trees, but does cover the accessibility- and French-language-specific hubs most likely to carry
+a French-only disability-relevant page. ~60 tool calls, zero WebSearch, zero further sub-agents,
+did not run out of search.
+
+### Sub-agent 1 result: A-Z SWEEP — pending, will be appended when it reports.
 
 ## Tool-call count (running, primary agent only)
 Approximately 45 tool calls so far: ~2 ToolSearch, ~6 WebSearch, ~30 Chrome MCP (navigate /
