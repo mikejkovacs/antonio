@@ -37,7 +37,7 @@ be recorded as a verified absence, because the status says success and the body 
 is gone rather than saying the *programme* is gone. **The workaround that worked: the site's
 own sitemap.**
 
-## 3. A 403 is not always a policy — on `london.ca` it is transient rate-limiting
+## 3. A 403 is not always a policy — it is often TRANSIENT, and a retry settles it
 
 **Measured: three agents in one tree derived three different wrong rules for london.ca's 403s
 before one retested and found they clear on retry.** The standing rule ("a 403 on a gov host
@@ -45,6 +45,17 @@ is usually bot-blocking, not death") is right but incomplete: it does not distin
 *standing* block from *rate limiting*, and the difference decides whether you route around the
 host or simply wait. **Retry once with a pause before concluding anything about a gov host's
 403**, and record which of the two it was.
+
+**Measured a second time, in a second city, by three more agents.** `ottawa.ca`'s Incapsula
+layer blocks **intermittently and inconsistently BY URL DEPTH AND PATTERN** — bare section
+roots and `?page=` SPA-tab URLs are the worst offenders — and **retrying one to five times
+often clears it with no change of technique**. Two independent agents surfaced this without
+knowing the other had.
+
+So the rule generalises past 403: **an intermittent block is a THIRD category alongside a
+standing block and a dead page, and it is the one most likely to be recorded as an absence**,
+because a single attempt looks exactly like a policy. One retry with a pause is the cheapest
+check in the toolkit and it belongs before any absence is written.
 
 ## 4. The designated Service System Manager is not necessarily who a family deals with
 
