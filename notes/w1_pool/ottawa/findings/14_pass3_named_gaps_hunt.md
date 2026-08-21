@@ -1,15 +1,218 @@
 # Hunt record — `14_pass3_named_gaps` (Ottawa, pass 3)
 
-**Model: Opus (claude-opus-5).** Written early, re-saved as work proceeds.
+**Model: Opus (claude-opus-5).** Written early, re-saved as work proceeds. Started 2026-08-21.
 
 ## Ran out of search?
-NOT YET — stated definitively at close. (Mandatory line.)
+**NO — I have not used WebSearch AT ALL so far.** Every result below came from direct URL
+probing, a discovered AJAX endpoint, or a cached crawl. Restated definitively at close.
 
-## Self-imposed caps / truncations
-_(recorded here as they are set — a self-imposed cap is a TRUNCATION)_
+## Self-imposed caps / truncations (a self-imposed cap is a TRUNCATION and belongs beside the search ceiling)
+1. `crawl3.py` resumed the pass-2 `ottawa.ca` nav crawl with a **visit cap of 700** (pass 2's cap
+   was 260). State + page cache are on disk and resumable. Final visited/queue counts recorded at
+   close — if `queue` is non-zero at close, the enumeration is STILL truncated and says so.
+2. Sub-agents capped at **25 WebSearch calls each** (the ~200 ceiling is per AGENT-TREE).
+3. 211 taxonomy pagination capped at **40 pages per node/mode**; every node terminated naturally
+   well under it (recorded per node below), so this cap did not bind.
 
-## Log
-- Read `00_finder_brief.md` in full; read `ottawa_pool.csv` register header + pass-2 hunt records
-  (`11_pass2_gapfill_hunt.md`, `13_pass2_index_snowball_hunt.md`,
-  `_subagent_p2_catalogue_french*.md`, `_subagent_p2_oac_earlyon_hunt.md`,
-  `_subagent_p13a_corroborate.md`).
+## Prior work read first
+`00_finder_brief.md` in full · `ottawa_pool.csv` (396 rows) · `ottawa_pool_summary.md` ·
+`00_phase_a.md` · every pass-2 findings + hunt file, specifically `11_pass2_gapfill_hunt.md`,
+`12_pass2_angles*`, `13_pass2_index_snowball*`, `_subagent_p2_catalogue_french*`,
+`_subagent_p2_oac_earlyon_hunt.md`, `_subagent_p13a_corroborate.md`, `_subagent_p13b_leadpile*`.
+
+---
+
+# GAP 2 — is `cneo-nceo.ca` a THIRD INDEX or a SKIN? **VERDICT: A SKIN — and skins are NOT interchangeable.**
+
+## 2.1 The block cleared, and which client did it
+| client | result on `https://cneo-nceo.ca/record/68973970/` |
+|---|---|
+| bare `curl --compressed` (pass 1's client) | **403 Cloudflare "Attention Required!"** — reproduced |
+| **`curl --compressed -L` + browser UA + `Accept` + `Accept-Language`** | **200, 12,156 b, full record body** ✅ |
+
+**A UA and two Accept headers are the entire difference.** Pass 1 recorded the host as blocked and
+deprioritised it; it was never blocked, the client was.
+
+## 2.2 The skin test, run as instructed (item 52's test FIRST)
+Record id **68973970** (Odawa Native Friendship Centre) fetched from two hosts and the text diffed:
+
+- `cneo-nceo.ca/record/68973970/` → 200, 12,156 b
+- `211north.ca/record/68973970/` → 200, 10,643 b
+
+**The service bodies are VERBATIM identical** — same Description, same Eligibility
+(*"Primarily for Indigenous people living in Ottawa, but anyone is eligible for most programs."*),
+same Application Process, same phone `613-722-3811`, fax `613-722-4667`, same mailing address
+`815 St. Laurent Blvd`, same Languages `Cree, English, French, Ojibwe`. Only the site chrome and
+the Web-Site rendering differ. **Same 8-digit id space. `cneo-nceo.ca` is a SKIN over the one 211
+dataset, not a third index.** That confirms `_subagent_p13a`'s finding on a second record and with
+a client that actually loaded both sides.
+
+## 2.3 ⚠ BUT — and this is the part that matters — **the skins do NOT serve the same set, and the answer changes which one you ask.**
+Identical query, same shared topic id, same location, four hosts:
+
+`/results/?sa=in&searchLocation=Ottawa&latitude=45.4215296&longitude=-75.69719309999999&topicPath=34&exct=0&sd=0&ss=string`
+
+| host | HTTP | records on page 1 | what came back |
+|---|---|---|---|
+| `cneo-nceo.ca` | 200, 20,4xx b | 20/page, **134 total for the node** | real results |
+| `211north.ca` | 200, 20,452 b | **25/page**, page 1 = 25 | real results, **different set** |
+| `211central.ca` | 200, 11,742 b | **0** | a well-formed empty answer — Ottawa is outside its region |
+| `211ontario.ca` | **200, 757 b** | 0 | **`<title>Verification</title>` — the Cloudflare Turnstile gate** |
+| `211easternontario.ca` | 200 | 0 | **301 → the CNEO homepage** (not a portal of its own) |
+
+**9 of the 25 records `211north` returned on page 1 are absent from `cneo-nceo`'s COMPLETE
+134-record enumeration of the same node** — ids 68973484, 68978157, 68979745, 71788791, 79467639,
+92588291, 94903237, 94933570, 97126217. They are real Ottawa disability programmes (Ottawa-Carleton
+Wheelchair Sports Association · Proset Autism Inclusive Tennis · Catch A Smile! FISF ·
+Sledge Hockey of Eastern Ontario · Abilities Centre Ottawa · the City's Shared Care Program …).
+
+**Mechanism, established rather than guessed:** the topic ids ARE shared across skins (`34` =
+Developmental Disabilities on both), but **the taxonomy TREES differ and the record→topic mapping
+differs**. `cneo-nceo` publishes a node **308 "Sports for People with a Disability"** that
+`211north` does not; `211north` publishes a node **155 "Missing Persons Location Assistance and
+Vulnerable Persons Registries"** that `cneo-nceo` does not. The sports bodies above sit under 308
+on CNEO and under 34 on 211north — so a node-by-node sweep of one skin silently misses them.
+
+**Ruling for the verifier, in one line:** *one dataset, several published subsets.* Two skins are
+still **one witness** for corroboration (p13a is right) — but they are **not one enumeration for
+recall**, and pass 2's 211north sweep did not cover CNEO's set or vice versa.
+
+---
+
+# GAP 1 — `211ontario.ca`'s 12 disability taxonomy nodes: **CLOSED, by the back door, and the recipe is different from the one in the brief**
+
+## 1.1 The Turnstile gate is real for me too, and I did not attempt it
+`211ontario.ca/sitemap.xml` and `/results/?…` both return **HTTP 200 / 757 bytes** carrying
+`<title>Verification</title>` and an iframe to `https://check.search211.ca?token=request` —
+Cloudflare Turnstile. **I did not attempt to solve or circumvent it.** Also recorded: 211ontario's
+`robots.txt` contains `User-agent: ClaudeBot / Disallow: /`.
+
+## 1.2 What I did instead — the same taxonomy, on an ungated skin, with the AJAX endpoint
+The four 211 portals all run the same WordPress **`dataportal`** plugin (`/wp-content/plugins/dataportal/`).
+Reading `dataportal.js` gave the undocumented topic-tree endpoint:
+
+```
+POST https://<skin>/wp-content/plugins/dataportal/ajax-topics.php
+     id=<topic-or-category-id>&dpid=0&lang=&module_map=0
+```
+and the results surface is `GET /results/?sa=in|area&searchLocation=&latitude=&longitude=&topicPath=<id>&exct=0&sd=<km|0>&ss=string&pg=<n>`.
+**`pg=` is confirmed the only working page parameter** (brief's note reproduced). CNEO paginates
+**20/page**; 211north **25/page**.
+
+## 1.3 The disability taxonomy, enumerated — the first time anyone has listed it
+`ajax-topics.php id=4` on `cneo-nceo.ca` returns the **Disabilities** category's **10 leaf nodes**:
+
+| id | node |
+|---|---|
+| 35 | Assistive Devices |
+| 33 | Disabilities Employment Programs |
+| 37 | Disability Associations |
+| 36 | Home and Automobile Barrier Removal |
+| 38 | Ontario Disability Support Program |
+| 41 | Parking Permits for People with Disabilities |
+| 34 | Services for People with Developmental Disabilities |
+| 40 | Services for People with Physical Disabilities |
+| 308 | Sports for People with a Disability |
+| 42 | Transportation for People with Disabilities |
+
+Plus, from `211north`'s tree, **155 Missing Persons Location Assistance and Vulnerable Persons
+Registries** (not present on CNEO). **Union = 11 disability leaves**, and pass 2's 211north sweep
+covered 33–42 only, i.e. **it never touched 155 or 308**.
+
+## 1.4 ⚠ A NEW measured silent-failure mechanism — an invalid topic id degrades into a KEYWORD search
+`topicPath=4` (the *category* id, not a leaf) and `topicPath=360` behave like this:
+- `sa=in` → **0 records**, on a 30,012-byte, perfectly-formed results page. A textbook well-formed
+  empty answer.
+- `sa=area` → **408** and **514** records respectively — plausible-looking, and WRONG. The page
+  echoes back `Searching for "Disabilities"` **in quotation marks**, where a valid node echoes
+  `Searching for Assistive Devices` **without them**. It had silently fallen back to an OR-matched
+  keyword search on the node's NAME; the first result under "Services for Adults Autism" was
+  *Indigenous Services Canada — Post Majority Support Services for First Nations Youth*.
+
+**This is a third mechanism that manufactures a convincing wrong answer, alongside the two the
+brief names.** The tell is free and mechanical: **the quotation marks in the echoed heading.**
+Anyone reusing this endpoint must check the echo before trusting the set.
+
+## 1.5 `Services for Adults Autism` (top-level topic 360) is a LIVE SHELL WITH NO CONTENT
+`ajax-topics.php id=360` on `cneo-nceo.ca` returns a **658-byte** response containing the topic
+header and an **empty `subtopicdata` block — zero subtopics**. The topic is advertised on the
+public `/search/` page of Ottawa's own 211 portal and leads nowhere. **This is NOT an absence of
+adult-autism services in Ottawa** (the register already carries several); it is a navigation
+defect on the portal families are told to use. Grain: one topic node on one skin, 2026-08-21,
+method: the portal's own AJAX endpoint.
+
+## 1.6 Cap testing on this platform — no cap found
+CNEO node sizes across the 10 leaves, `sa=in`: 88, 51, 27, 20, 31, 32, **134**, 93, 34, 64.
+`sa=area`: 32, 29, 31, 10, 10, 8, 65, 35, 19, 16. Nothing round, nothing repeating, every node
+terminated on a short final page. **The 500-result cap the brief attributes to `211ontario.ca`'s
+Findhelp keyword search did not appear on the topic search of either ungated skin.**
+
+## 1.7 What the enumeration yielded
+**468 distinct records across the 10 CNEO disability leaves** (both `sa` modes). Geo-filtered to an
+Ottawa bounding box (lat 44.95–45.55, lng −76.40…−75.20, taken from each record's own
+`var pos = {lat:…, lng:…}` map marker rather than from a place-name grep): **194 in-box + 54 with
+no geocode** (province-wide bodies). Name-normalised diff of those against the **whole** pass-1 +
+pass-2 corpus (register CSV + every `findings/*.md` + `00_phase_a.md`, 2.34 M chars) left **38**
+names unmatched — and on reading them, **most are private vendors, out-of-Ottawa Eastern-Ontario
+bodies pulled in by `sd=0`, or federal programmes already carried.** See the findings file for
+the survivors. **This is a thin yield and that is the finding.**
+
+---
+
+# GAP 4 — the ottawa.ca nav crawl (IN PROGRESS — resumed, not yet closed)
+
+## 4.1 Client test on `ottawa.ca`, mine
+| client | `ottawa.ca/en/family-and-social-services/children-and-families` |
+|---|---|
+| bare `curl --compressed` | **200 / 212 b** — Incapsula `_Incapsula_Resource` stub |
+| full browser-header `curl` | **200 / 1,051 b** — Incapsula interstitial |
+| `r.jina.ai/https://ottawa.ca/…` | **200 / 7,540 b — REAL CONTENT** ✅ |
+
+**Confirms: `ottawa.ca` blocks datacentre egress; `r.jina.ai` is the working client for the crawl.**
+
+## 4.2 ⚠ CORRECTION to the brief's ⭐ tip — `search.ottawa.ca/svc/v1/Search` is CAPPED AT 100 AND IT LIES ABOUT IT
+The endpoint is real and free, exactly as the brief says. But it is **not an enumeration surface**,
+and I measured its ceiling because a round number was suspicious:
+
+- `number=10` → **200**. `number=20 / 25 / 50 / 100` → **HTTP 503**. Page size is hard-capped at 10.
+- `start=0…90` → 200. `start=95, 99, 100, 200, 500, 900, 1000` → **HTTP 503**.
+- So the reachable set is **10 × 10 = 100 results**, while the same response reports
+  `"totalResults": 969` for `keywords=disability` and `141` for `keywords=EarlyON`.
+
+**A caller who reads `totalResults` and pages naively gets a 503 and may read it as "end of
+results".** Per the brief's own rule — *when a query hits the cap, split it* — this endpoint must
+be driven by many narrow queries, never by one broad one. **A capped search is not an enumeration,
+and this one advertises a total it will not serve.**
+
+## 4.3 The path the whole wave has been using for EarlyON is STALE
+The search service returns the live URL as
+`https://ottawa.ca/en/family-and-social-services/**childrens-services/earlyon**/earlyon-child-and-family-centres`
+— **not** `…/children-and-families/earlyon-child-and-family-centres`, which is the path pass 2 and
+this task's brief both name. The site has been reorganised under `childrens-services/`. Loaded via
+`r.jina.ai`: **200 / 7,540 b of real article content.** This was passed to sub-agent B mid-flight.
+
+## 4.4 The crawl itself
+`crawl3.py` resumes pass 2's exact state file (`seen=260`, `queue=276`), reuses its 286-page disk
+cache, adds `childrens-services` to the ALLOW pattern (pass 2's regex could not have followed the
+relocated tree), and raises the cap to 700 visits. Running in the background; **final visited /
+remaining-queue counts, and whether it CONVERGED or was cap-truncated again, are recorded at
+close.** Sitemap ∪ nav-crawl remains the enumeration; neither alone is one.
+
+---
+
+# GAPS 3, 5, 6 — delegated. Sub-agents DECLARED.
+Two, both **Opus (claude-opus-5) named explicitly on the spawn**, both one level deep, both
+forbidden to spawn their own, both instructed to write files EARLY and re-save, both capped at
+25 WebSearch calls.
+
+- **`_subagent_p3a_blocked_hosts`** — GAP 5: the seven hosts that blocked pass 2 (`nrocrc.org`
+  403 · `swchc.on.ca` TLS mismatch · `grandirensemble.ca` redirect loop · `globalchildcare.org`
+  114-byte stub · Centrepointe (no domain) · `centretownchc.org` JS-only ·
+  `raredisorders.ca/membership/affiliate-member-list` JS-only). Briefed with the 9-client ladder
+  and with my own cneo-nceo measurement (a browser-header curl clears a Cloudflare 403).
+- **`_subagent_p3b_earlyon_esante`** — GAP 3 (`find-earlyon-centre`, the operator list) and
+  GAP 6 (`eSanteMentale.ca`). **Explicitly forbidden to attempt, solve or circumvent the CAPTCHA**
+  — its job on gap 6 is the legitimate-access question (published API / open sibling / export /
+  sitemap / robots / Wayback) and then to STOP.
+
+_(returns recorded at close)_
