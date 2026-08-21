@@ -261,3 +261,336 @@ accessibility-modification grant is published by the Region of Durham.** Method 
   no first-party sentence saying "we do not offer one."
 - **Already carried?** the *cell* is carried for Hamilton, Peel, Simcoe and York; **nothing for
   Durham**, and this finding says there is nothing to carry.
+
+### Accessible (modified) community housing — full mechanics, incl. the trap that disqualifies people
+- **What it is:** modified RGI/community-housing units — "wider doorways, roll-in showers, grab
+  bars, and lowered countertops to support independent living."
+- **Disability hook — quoted, and it is a HARD gate:** "applicants must submit **medical
+  documentation confirming the presence of a disability or medical condition** and outlining
+  the **specific modifications required**… completed by a **regulated health practitioner**."
+- ⭐ **The trap, in the Region's own words:** *"Please note that **using a mobility aid such as
+  a walker, scooter, or wheelchair does not automatically qualify** a household for a modified
+  unit. To be considered for a modified unit, a medical professional must confirm that a
+  household member requires specific accessibility features."* This is exactly the
+  read-eligibility-not-the-label case: a wheelchair user is NOT automatically eligible.
+- **How to apply:** BOTH forms together — DASH Waitlist Application
+  `/media/w2lpf2ld/durham-access-to-social-housing-dash-waitlist-application.pdf` **and**
+  Medical Request for Modified Unit Application `/media/i5mhzntx/modified-unit-application-form.pdf`
+  (downloaded, `file`-verified as a real PDF v1.7, 359,697 bytes).
+- **Interaction:** "If you are also eligible for rent-geared-to-income (RGI) assistance, you
+  will begin paying RGI rent once you move into a modified unit."
+- **URLs:** `https://www.durham.ca/living-here/accessibility/accessible-modified-housing/` —
+  LOADED-OK. ⚠ the page carries a **stale legacy link** to the pre-relaunch
+  `https://www.durham.ca/en/living-here/durham-access-to-social-housing-dash.aspx`.
+- **Confidence:** high.
+
+---
+
+## SILO 3 — CHILDREN'S SERVICES
+
+### ⭐⭐ Child Care Fee Subsidy — the SPECIAL/SOCIAL NEED route, which is the disability hook and is not on the front of the page
+- **What it is:** the Region's child-care fee subsidy for licensed child care **and approved
+  full-day recreation programs**.
+- **Disability hook — the qualifying-activity list, quoted:** "you and your spouse (if
+  applicable) must live in Durham Region and meet **one** of the following approved
+  activities: Be working. Be going to school. **Have a special or social need (parent or
+  child).** Receive Ontario Works (with a referral from your Ontario Works worker)."
+- ⭐ **The operative document, pulled and read (PDF, 1 page, 140,157 bytes, HTTP 200):**
+  `/media/owbpepue/2025_09_01_fee_subsidy_page_for_website_special_or_social_need.pdf` —
+  *"If you or your child has a special/social need, contact the office to request a Special and
+  Social Needs Form. This can be completed by a doctor or qualified professional… The doctor or
+  professional must describe the need as it relates to: • **The child's special or social need**,
+  or • **The parent's illness or disability that limits their ability to care for the child**…
+  **Completion of this form does not guarantee eligibility. If you have paperwork that details
+  your child's diagnosis, the form may not be required.**"*
+  **Why this matters:** it is a **parent-disability** route as well as a child-disability route
+  — a disabled parent who is neither working nor in school can still qualify for subsidised
+  child care. The web page shows only the four-word phrase "special or social need"; the actual
+  test lives in a PDF a family will never open. And the form is **request-only** — you must
+  phone to get it; it is not downloadable.
+- **Ages:** as published, licensed child care ages; no age stated on the subsidy page itself.
+- **Cost / value:** parent portion estimated by the Region's own calculator,
+  `http://apps.durham.ca/Applications/Social/SubsidyCalculator`. **"There is no waitlist for
+  Child Care Fee Subsidy in the Region of Durham, however waitlists for licensed child care are
+  growing."**
+- **How to apply:** the four gating questions (need care within 3 months · space already
+  secured · confirmed start date · working/school/special-or-social-need · NOA or CCB notice —
+  "An NOA/CCB is not required if you are a new immigrant"). Online application is on an
+  **external vendor host**: `https://www.missioninc.com/cso/durham/en-ca/`.
+- **Contact:** 905-666-6239 · toll-free 1-800-372-1102 · CCEYD accessible-format line
+  **1-800-387-0642**.
+- **Currency evidence:** supporting PDFs dated **2025-09-01**; Parent Handbook
+  `/media/03oghegp/2025-09-01_fee_subsidy_parent_information_handbook_rev01.pdf` (382,839 b,
+  real PDF).
+- **URLs:** `https://www.durham.ca/living-here/child-care-and-early-years/child-care-fee-help-subsidy/`
+  — LOADED-OK (200, 144,620 b).
+- **Confidence:** **high.**
+- **Already carried?** `grep -i "Special Needs Resourcing" data/` → 3 programme rows + 4 local
+  rows exist for other areas; the **Durham fee-subsidy delivery fact is NEW.**
+
+### ⭐ Special Needs Resourcing (SNR) in Durham — FOUR agencies, and durham.ca hides three of them
+- **What it is:** the funded stream that puts a resource consultant into a licensed child-care
+  setting. Region's words: "The Region of Durham partners with **four agencies**… **All children
+  in licensed child care have the right to access special needs resourcing services, at no cost
+  to families.**"
+- ⚠ **The measured trap, confirmed:** the page renders the first agency and collapses the other
+  three plus the OAP-D paragraph into accordions. **All four ARE in the served HTML** — durham.ca
+  is Umbraco and ships every accordion panel in the raw body, so `curl --compressed` + grep
+  recovers them. A rendered-text or screenshot read would have found one.
+- **The four, with the direct contacts — from the Region's own SNR Caregiver Infographic PDF,
+  `/media/jvlgd3ve/2026-03-27_snr_caregiver_infographic_final.pdf` (real PDF, 1,012,974 b,
+  dated in the filename **2026-03-27**), which the web page does NOT reproduce:**
+  | agency | programme | contact |
+  |---|---|---|
+  | **Resources for Exceptional Children and Youth – Durham (RFECY)** | Early Learning Inclusion Program | **905-427-8862 ext. 357** · info@rfecydurham.com |
+  | **The Regional Municipality of Durham itself** | **Children's Developmental and Behavioural Supports (CDBS)** | **905-668-7711 ext. 2829** (web page gives **1-800-387-0642 ext. 2829**) · behaviouralsupports@durham.ca |
+  | **Grandview Kids** | Preschool Outreach Program (POP) | **905-728-1673 ext. 4** · Service.Navigation@grandviewkids.ca |
+  | **Surrey Place** | Blind-Low Vision Early Intervention Program | **416-925-5141 ext. 2444** |
+- **What each actually does** (from the same PDF — this is the part that lets a family pick):
+  RFECY = onsite consultation, coaching, **Individual Support Plans**, referrals to SNR
+  partners, family resource linkage · CDBS = room or child-specific **behaviour** consultation
+  and educator coaching · Grandview POP = communication, fine/gross motor, **sensory
+  processing**, activities of daily living; **"Referrals in POP can only be initiated by the
+  resource consultant in childcare centres"** (a family cannot self-refer) · Surrey Place =
+  transition from home to child care, **children with a diagnosed visual impairment**.
+- **Catchment:** "SNR agencies support educators in licensed child care programs **across
+  Durham Region**."
+- **Cost:** "**at no cost to families**."
+- **Confidence:** high.
+- **Already carried?** Surrey Place is carried as `loc_surrey_place`, Toronto-scoped — sibling
+  finding `04_provlocal.md` §F4 already flags the catchment edit; this is independent
+  corroboration **from a dated Region PDF**, which is the stronger currency evidence.
+
+### ⭐ Children's Developmental and Behavioural Supports (CDBS) — a REGION-RUN service parents can enter DIRECTLY
+Separating this out, because it is the Region's own programme and the direct-to-parent door is
+easy to miss inside the SNR framing:
+- **Disability hook, quoted:** *"**If you have a child under the age of seven with a
+  developmental disability**, behaviour consultation is offered to support skill development
+  and to reduce challenging behaviours."*
+- **How to apply:** **Parent Caregiver Referral for Consultation**,
+  `https://forms.durham.ca/CSD/CDBS/CDBS-Parent-Caregiver-Referral-for-Consultation` — a
+  parent-initiated form, no child-care centre required. (Educator routes are separate: Child
+  Care Room Consultation and Child Specific Consultation forms, the latter requiring a
+  **Child Specific Consultation Referral Consent Form** uploaded first —
+  `/media/aevnkwjt/2026-08-10-child_specific_consultation_referral_consent_form.pdf`.)
+- **Ages:** **under 7** for the parent/developmental-disability stream.
+- **Cost:** free.
+- **Contact:** 1-800-387-0642 ext. 2829 / 905-668-7711 ext. 2829 · behaviouralsupports@durham.ca
+- **Currency evidence:** the consent form is dated **2026-08-10** in its filename — eleven days
+  before this sweep. Caregiver flyers dated 2025-08.
+- **Also published:** free downloadable behaviour tip sheets (Behaviour Basics, Understanding
+  Behaviour, Pairing, Encouraging Cooperation, Effective Instructions, Visual Supports,
+  First-Then, Tantrums, Aggression, Biting, Reinforcement, Token Boards) and two e-learning
+  modules ("Introduction to Behaviour", "Preventing the Storm") — **"created for child care
+  educators; however, the information is relevant for all parents and caregivers."**
+- **Confidence:** high. **Already carried?** `grep -i "Behavioural Supports" data/` → **0 hits.
+  NEW.**
+
+### The PLAY Project — the Region is itself an OAP-Durham delivery partner
+- **What it is:** "The Regional Municipality of Durham offers **The PLAY Project**" — one of the
+  three caregiver-mediated programmes under the Ontario Autism Program, Durham.
+- **Consortium, quoted:** "**The OAP-D is led by Grandview Kids in partnership with The Regional
+  Municipality of Durham, Lake Ridge Community Support Services and Resources for Exceptional
+  Children and Youth, Durham.**" (This paragraph is HTML-only — inside the collapsed region.)
+- **Ages:** "children **up to 48 months** of age who are communicating at a variety of levels,
+  from no words up to and including sentences."
+- **How to apply:** ⚠ **not self-referral** — "Eligible families are contacted by the Ministry of
+  Children, Community and Social Services **by a written invitation** to join a caregiver-
+  mediated program."
+- **Confidence:** high. Corroborates sibling `04_provlocal.md` §C2 from the Region's side.
+
+---
+
+## SILO 6 — LONG-TERM CARE, ADULT DAY PROGRAMS AND RESPITE
+
+### ⭐ Durham Region Adult Day Programs — $23/day, and the eligibility has NO age bar
+- **What it is:** "three Adult Day Programs that provide **supervised therapeutic, social and
+  recreational programming** in a safe setting"; "part-of-the-day supervised programming in a
+  group setting for **dependent adults**."
+- ⚠ **Read the eligibility, not the label.** The programme sits under a `/long-term-care-and-…/`
+  URL inside the Region's "Long-Term Care and **Services for Seniors** Division" — but the
+  published eligibility names **no age at all**, and one of the three sites is explicitly for
+  "adults living with a wide range of **physical and cognitive abilities**." This is the
+  seniors-URL trap the finder brief warns about, and it points **into** scope, not out of it.
+- **Disability hook, quoted eligibility:** "willing to participate in the program · **able to
+  maintain activities of daily living with support and guidance** (example: control of bowel
+  and bladder, **transfer with help from 1 person**, maintain hygiene, minimal feeding support
+  required) · is able to participate in a group setting **without compromising the safety of
+  themselves or others**." Hillsdale Estates "**specializes in programs for adults living with
+  dementia**"; the two Lakeview Manor programmes "offer integrated programs for adults living
+  with a wide range of physical and cognitive abilities."
+- **Explicit caregiver-respite framing:** "The programs also **offer a break for caregivers and
+  family members**, so they can enjoy personal time while professional and experienced staff
+  care for their loved one."
+- **Cost / value:** **"Daily Fee: $23 (Fee includes a hot lunch and snacks during the day.)"**
+- **Sites, hours and phones (all Region-published):**
+  | site | address | days | phone |
+  |---|---|---|---|
+  | **Lakeridge Health Port Perry** (Scugog) | 451 Paxton Street, Port Perry | **Tue & Thu** 9:00–15:00 | 705-426-7388 ext. 5327 |
+  | **Lakeview Manor** (Beaverton, Brock) | 133 Main Street, Beaverton | **Mon, Wed, Fri** 9:00–15:00 | 705-426-7388 ext. 5327 |
+  | **Hillsdale Estates** (Oshawa) | 590 Oshawa Boulevard North, Oshawa | **Mon–Fri** 9:00–15:00 | 905-579-1777 ext. 6318 |
+  ⭐ **Two of the three are in north Durham** (Port Perry and Beaverton) — the inverse of every
+  other Durham service pattern, where the north is the thinnest-served.
+- **How to apply:** ⚠ **not directly to the Region** — "Contact **Ontario Health atHome**
+  toll-free at **1-800-263-3877**." (So the DARS/atHome route is the gate even for a
+  Region-operated programme.)
+- **Currency evidence:** the Hillsdale Estates activity calendar is
+  `/media/ymgp5qc3/hde-adp-activity-calendar-list-online-aug-2026.pdf` — **August 2026**.
+- **URLs:** `https://www.durham.ca/living-here/long-term-care-and-adult-day-programs/adult-day-programs/`
+  — LOADED-OK (200, 153,149 b).
+- **Confidence:** **high.**
+- **Already carried?** `grep -i "adult day" data/` — no Durham row. **NEW.**
+
+### Region-operated long-term care homes — FOUR today, FIVE from late 2026
+The Region owns and operates its homes (a municipal LTC operator, which most areas are not):
+| home | address | beds | phone | email |
+|---|---|---|---|---|
+| **Hillsdale Estates** | 590 Oshawa Blvd N, Oshawa | **300** | 905-579-1777 | hillsdaleestatesinfo@durham.ca |
+| **Hillsdale Terraces** | 600 Oshawa Blvd N, Oshawa | **200** | 905-579-3313 | hillsdaleterracesinfo@durham.ca |
+| **Fairview Lodge** | Whitby | **198** | 905-668-5851 | fairviewlodgeinfo@durham.ca |
+| **Lakeview Manor** | 133 Main St, Beaverton (Brock) | **149**, incl. **one short-stay bed** | 705-426-7388 | lakeviewmanorinfo@durham.ca |
+| ⭐ **Seaton Village** | **1550 Alexander Knox Road, Pickering** | **200** | — (under construction) | seatonvillageinfo@durham.ca |
+- **Seaton Village, quoted:** "a **new** long-term care home, owned and operated by The Regional
+  Municipality of Durham, that is **projected to open in late 2026**. This 200-bed home is
+  located in the Seaton community, between Brock Road and Whites Road in Pickering. The home
+  has a **dementia-friendly design**, 24/7 nursing care and offers social spaces, a store, hair
+  salon, bank, worship centre and fitness area." Named services include **counselling and
+  psychosocial support to residents AND caregivers through a Social Worker**.
+- **Regulator + accreditation:** "The Ministry's **Fixing Long-Term Care Act (FLTCA), 2021**
+  regulates them"; all four accredited by Accreditation Canada.
+- **Visiting:** "There are **no restricted visiting hours**"; check with staff for 20:00–07:00.
+  An **Essential Caregiver** registration route is named (via each home's receptionist).
+- **Rates:** "basic rooms, semi-private rooms and private rooms. **Subsidized rates may be
+  offered for basic rooms, based on the resident's annual income.** Accommodation rates are set
+  each July by the Ministry of Health and Long-Term Care."
+- **How to apply:** Ontario Health atHome – Central East, **310-2222 (no area code)** or
+  1-800-263-3877.
+- **Currency evidence:** 2026 Continuous Quality Improvement Reports per home
+  (`/media/r0ihetfd/…`, `/media/cmce54kf/…`); 2026 divisional newsletters (Issue 2, June 2026);
+  LTC Strategic Plan 2023–June 2027 revised **Jan 16 2026**; **Caring Connections Durham**, an
+  emotion-based model of care "launching in January 2024 at Lakeview Manor".
+- **URLs:** `.../long-term-care-homes/` — LOADED-OK (200, 195,946 b).
+- **Confidence:** high. **Already carried?** no Durham LTC rows. **NEW.**
+
+### Respite Care — Region-operated short-stay LTC, and there is only ONE bed
+- **What it is:** "The Respite Care program helps families that are caring for elderly relatives
+  by providing them with relief through vacation or rest… **Residents typically stay in the home
+  for one week to two months.** While in the home, short-stay residents have access to the same
+  range of care and services provided to long-stay residents."
+- ⚠ **Capacity:** the LTC-homes page states Lakeview Manor's 149 beds are "**including one
+  short-stay bed**". So the Region's entire in-region LTC respite capacity is **one bed, in
+  Beaverton**. Say that plainly to a family before they plan around it.
+- **Cost:** "Respite Care rates are set each July by the Ministry of Health and Long-Term Care."
+- **How to apply:** Ontario Health atHome – Central East, **905-430-3308** or 1-800-263-3877.
+  (⚠ a third atHome number, distinct from the 310-2222 and 1-833-515-1234 numbers elsewhere.)
+- **Ages:** framed as "elderly relatives", but LTC short-stay eligibility is the provincial LTC
+  eligibility (18+), not 65+. **Recorded as framing, not as an age rule** — do not assert an
+  age bar the Region does not state.
+- **Confidence:** high on the facts; **medium** on whether an under-65 adult is admitted in
+  practice — unsettled, see the open list.
+
+---
+
+## SILO 1 — ONTARIO WORKS / SOCIAL SERVICES (my own leg; a sub-agent went deeper — see `03_cmsm_sub_ow.md`)
+
+### Ontario Works Additional Benefits (Durham) — eight discretionary categories, ZERO published amounts
+- **What it is:** the Service Manager's discretionary/mandatory special-supports layer.
+- **Gate, quoted:** "**To receive additional benefits, you must already be an Ontario Works
+  client.**" ⚠ That sentence, read literally, **excludes ODSP recipients** from this page's
+  benefits — which contradicts the s.59 discretionary-benefits framework everywhere else in
+  Ontario. Flagged, not resolved here; the sub-agent's file carries the deeper hunt.
+- **The eight categories, verbatim from the accordions (all recovered from raw HTML):**
+  1. **Dental** — "Dependent children ages 17 and under are automatically enrolled in the
+     **Healthy Smiles Ontario** dental care program. **Adults more than 18 years of age who are
+     receiving Ontario Works may qualify for assistance with dental coverage.**"
+  2. **Prescription medication** — "coverage for prescription drugs prescribed by an approved
+     health care professional."
+  3. **Vision** — ⭐ the one hard entitlement on the page: "OHIP covers eye examinations for
+     people who are **under 20** or **65 or older**. **If you are between the ages of 20 to 64,
+     Ontario Works will cover the costs for routine eye examinations once every 24 months.**"
+     Plus "assistance to help pay for your vision care expenses, such as **prescription
+     eyeglasses and eyeglass repairs**."
+  4. **Diabetic supplies, surgical supplies or dressings** — "If you have a prescription for
+     these items **and do not have any other coverage** (e.g. from the Canadian Diabetes
+     Association), you may qualify."
+  5. **Education** — "registration fees and college/university application fees."
+  6. **Recreation subsidy programs** — "**Recreation cards** are available to cover funding for
+     recreational activities **through the municipality where you live**." (The Region-side
+     confirmation of the municipal recreation layer the `01_municipal` finders swept.)
+  7. ⭐ **Travel and transportation for medical purposes** — "If you need transportation funds to
+     attend appointments for medical reasons, such as **rehabilitation, routine medical
+     appointments, counselling**, etc., you may qualify."
+  8. ⭐ **Extended health benefits** — "**If you no longer qualify for Ontario Works**, but you
+     require financial support with medical expenses, extended health benefits may be available
+     for you." (The post-exit benefit almost nobody knows about.)
+- **⚠ WHAT IS ABSENT FROM THE PAGE, and it matters:** **no dollar amounts, no eligibility
+  thresholds, no forms, and no route other than "Contact your Ontario Works Caseworker"** —
+  that phrase appears in **seven of the eight** panels. There is **no mention of prosthetics or
+  orthotics, no ADP co-payment top-up, no funeral or burial, no moving costs, and no hearing
+  aids** on this page.
+- **URLs:** `https://www.durham.ca/living-here/ontario-works-social-assistance/additional-benefits/`
+  — LOADED-OK (200, 141,175 b).
+- **Confidence:** **high** that these eight are offered; **the amounts are genuinely
+  unpublished** on the public site.
+
+### ⚠ Funeral and burial — the Region names it as a benefit and then links NOWHERE
+On `https://www.durham.ca/living-here/ontario-works-social-assistance/` (LOADED-OK, 200,
+181,902 b), the "Other government benefits and supports" list contains, as raw HTML:
+`<li …>Funeral and burial</li>` — **a bare list item with no anchor**, while **every other item
+in that same list is a hyperlink**. There is no funeral or burial page anywhere in durham.ca's
+2,407-URL sitemap (`grep -iE 'funeral|burial|bereav|cemeter'` → **zero hits**). A bereaved
+Durham family on social assistance is told the benefit exists and given no route to it. Deeper
+hunt delegated — see `03_cmsm_sub_ow.md`.
+
+### Ontario Works offices — the per-office EMAIL addresses, which Phase A did not have
+| office | address | fax | email | hours |
+|---|---|---|---|---|
+| Ajax | 140 Commercial Ave, L1S 2H5 | 905-428-7401 | **AjaxOW@durham.ca** | Mon–Fri 8:30–16:30 |
+| Oshawa | 200 John St W, Unit C1A, L1J 2B4 | 905-436-7361 | **OshawaOW@durham.ca** | Mon–Fri 8:30–16:30 |
+| Uxbridge | 2 Campbell Dr, Unit 301/305, L9P 1H6 | 905-852-4573 | **UxbridgeOW@durham.ca** | **Mon 8:30–16:00 · Thu 8:30–16:30 only** |
+| Whitby | 605 Rossland Rd E, L1N 6A3 | 905-666-6218 | **WhitbyOW@durham.ca** | Mon–Fri 8:30–16:30 |
+General: 905-666-6239 · toll-free 1-888-721-0622 · **Bell Relay 905-660-6223** · **Interpreter
+Language Line 1-800-523-1786**. Provincial intake 1-888-999-1142 (Mon–Fri 8:30–17:00, "will
+take approximately one hour"). Temporary Care Assistance / 16-17-year-old intake: 905-666-6239,
+toll-free **1-877-678-6333**, Bell Relay **1-800-855-0511**.
+**Also published:** a *Client Guide: Using Microsoft Teams for Virtual Meetings*
+(`/media/dbwpelkd/using-microsoft-teams-for-virtual-meetings-client-guide-accessible.pdf`) —
+Durham OW appointments can be virtual, which matters enormously in Brock/Scugog/Clarington/
+Pickering where there is **no OW office at all**.
+
+### ⭐ Community Support outreach — Region OW staff in five community locations, including the north
+"Staff are available in community locations… Assist with completion of paperwork and/or
+applications where feasible (i.e., referrals to **ID clinics**, online applications, creating
+accounts, etc.)."
+| municipality named | host site | address | when |
+|---|---|---|---|
+| Ajax | **Ajax HUB** | 158 Harwood Ave S, Suite 203, Ajax | Tuesdays 13:30–16:30 |
+| Oshawa | **Back Door Mission** | 66 Simcoe St S, Oshawa | Mon–Fri 10:00–15:00 |
+| **Uxbridge** | The Nourish and Develop Foundation | **16 York Street, Cannington** | 2nd and 4th Monday, 09:00–16:00 (staff rotate) |
+| Brock | The Nourish and Develop Foundation | **16 York Street, Cannington** | 2nd and last Monday, 09:00–16:00 |
+| Scugog | **Scugog Memorial Public Library** | 231 Water St, Port Perry | every Tuesday 10:00–16:00 |
+⚠ **The Uxbridge row gives a CANNINGTON address** — the same site as Brock's, ~35 km from
+Uxbridge, with different Mondays. Either a shared north-Durham site labelled by catchment, or a
+copy error on the Region's page. **Unresolved; do not ship "Uxbridge outreach is in Uxbridge".**
+⭐ Also: this page independently answers `01_municipal_rural_subagent.md`'s open item — **Scugog
+Memorial Public Library is live and hosts a weekly Regional social-services counter.**
+- **URL:** `.../ontario-works-social-assistance/supports-in-the-community/` — LOADED-OK (200,
+  137,292 b). **Confidence:** high.
+
+### Adult Protective Services (APS) — Region-run, and the eligibility is narrower than the name
+- **Who runs it:** **Family Services Durham**, a division of the Region. "The Ministry of
+  Community and Social Services funds this program. **There is no fee for service.**"
+- **Disability hook, quoted:** "These services are for adults who are **age 18 or older with
+  diagnosed developmental disabilities**." (Not "any adult needing protection" — the label
+  invites that reading.)
+- **What you get:** advocacy · help finding resources to meet basic needs · case management ·
+  service co-ordination · healthy-living strategies · individual assessment and goal-setting ·
+  individual and family education · life-skills development · supportive counselling ·
+  information and referral. "We match each person… with an **Adult Protection Service Worker
+  (APSW)**… Appointments take place at the **client's home** or at other locations in the
+  community." Short- or long-term.
+- **How to apply:** ⚠ **not to the Region** — "You must apply with **Developmental Services
+  Ontario**… **Call 1-855-277-2121 to apply.**" Any of: the person, family members, physicians,
+  or other community agencies can start it.
+- **URL:** `https://www.durham.ca/living-here/counselling/adults-with-developmental-disabilities-services/`
+  — LOADED-OK (200, 134,039 b). **Confidence:** high.
