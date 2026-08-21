@@ -853,3 +853,45 @@ adult one, and it is in London.
 | Authorizer, all other classes | **no published register**; clinical route only |
 | Vendor | **London for 11 of 13 classes** — zero in the county |
 | Getting there | VON Strathroy/Dorchester, Four Counties, or LMCSS Network central intake (§F) |
+
+---
+
+## J. ⚠ A DISABILITY EMPLOYMENT OFFICE PHYSICALLY IN MIDDLESEX COUNTY
+
+Found by enumerating a **third** taxonomy node — `listServices.aspx?id=10707` "Employment
+Assistance for People with Disabilities" (**14 in-area + 6 outside-but-serving**) — which returned
+bodies the LRES provider pages do not list as separate sites.
+
+### LEADS Employment Services — **Strathroy Office**
+- **Address: 67 Front St W, Strathroy, ON N7G 1X6** (Frank St and Front St W). **Wheelchair
+  Accessible.** Hours: "**By appointment**."
+- **Contact:** toll-free **1-866-955-3237** · fax **519-245-5065** · **info2@leadsservices.com** ·
+  `www.leadsservices.com`.
+- **Eligibility, verbatim — read it, the title is not the filter:** "**People 15 years and older
+  with disabilities or employment-related barriers, of legal working age and not attending full
+  time school or training; must be resident of Ontario and eligible to work in Canada.**"
+  ⚠ Note the exclusion: **not attending full-time school or training** — a 17-year-old in
+  secondary school does not qualify.
+- **Area Served: "Middlesex County."** Not "London and Middlesex" — **the county specifically.**
+- **Cost: Free.** **Application: "Call for appointment."**
+- **Currency:** last completely updated **November 6, 2025**. Confidence **HIGH**. NEW (0 grep hits).
+- **Why it matters:** the LRES Middlesex page names LEADS as serving the county but gives no county
+  address. **A Strathroy-Caradoc, Southwest Middlesex or Adelaide-Metcalfe family does not have to
+  go to London for disability employment support.** Together with Community Employment Choices'
+  Parkhill/Strathroy/Glencoe storefronts and TVCC's Strathroy site, that is **three separate
+  services with a physical presence inside the eight** — a much better answer than the County's own
+  directory gives.
+
+### The rest of node 10707, in-area (leads for the verifier, not worked here)
+ATN Access for Persons with Disabilities (+ its Supported Employment Services – Integrated stream)
+· **Community Living London – Employment Services** · **Crest Support Services – Connections** ·
+Goodwill Industries Ontario Great Lakes – Goodwill Career Centre (+ Integrated Employment stream) ·
+**Hutton House – Association for Adults with Disabilities – Learning Centre – Integrated…** ·
+LEADS (London) · **The LifeSkills Centre** (+ its Employment Skills stream) · **March of Dimes
+Canada – Southwest Regional Office – Skill Development and Employment…** · VON Middlesex-Elgin
+Passport Program · YMCA of Southwestern Ontario – Wortley Education Centre – Y Opportunities.
+Outside-but-serving: CNIB Come To Work · Community Living South Huron · Community Living St Marys
+and Area · MCCSS ODSP Employment Supports · **Regional Support Associates** · Service Canada.
+⚠ **Regional Support Associates is the specialized-services/dual-diagnosis body — handed to the
+MCCSS sub-agent, not worked here.** ⚠ **Community Living London, Crest Support Services, Hutton
+House and The LifeSkills Centre are MCCSS transfer-payment agencies — same hand-off.**
