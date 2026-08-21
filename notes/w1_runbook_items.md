@@ -1861,3 +1861,65 @@ finding (item 99), and together they are one rule with three faces:
 **Three areas, three independent measurements, one rule.** It belongs in the absence bar as its
 own line, because every instance so far was produced by a diligent agent doing the check
 correctly and recording the answer at the wrong scope.
+
+## 108. ⚠⚠ EVERY VOLUNTEER-DRIVER ROUTE IN ONE REGION EXCLUDES WHEELCHAIRS
+
+**Measured in Waterloo, and it is the finding that most changes what an answer must say.** The
+volunteer-transport layer is the standing answer to "this township has no bus" — and in Waterloo
+**every volunteer-driver route excludes wheelchair users.**
+
+So the honest answer to a wheelchair user in Wellesley or North Dumfries — townships with **no
+conventional transit at all** — is not "there are volunteer drivers." It is that the volunteer
+layer does not serve them, and the specialized service is the only door.
+
+⚠ **This is the third area where the same question needed a second half.** London's residual was
+named identically — *wheelchair-accessible VON service is **NOT-NAMED**, which is not the same as
+absent* — and it is still open there on one phone call. **The rule: whenever a volunteer-transport
+row is written, state the mobility-aid position explicitly.** "Transportation exists" and
+"transportation exists for a wheelchair user" are different facts, and only the second answers the
+question the family asked.
+
+## 109. THREE AXIS GAPS NAMED RATHER THAN FAKED — which is why the area is not done
+
+Waterloo's sweep closed fifteen axes and **named three it did not**: EarlyON specialized streams
+(*"assigned, never swept"*), home-delivered meals (*"the seniors-only-vs-disability test never
+applied"*), and food security (*"never swept; provider set named"*).
+
+**That is the exit condition working exactly as designed.** The rule is that an axis with zero
+finder coverage **gets an assigned sweep and a fresh critic before the area counts done** — and
+an agent that says so plainly is worth more than one that rounds up. Toronto passed its ≤2 bar
+with four axes never swept precisely because nobody said so.
+
+**Consequence: Waterloo does not go to its critic yet.** One targeted sweep closes the three.
+
+## 110. FIVE CARRIED-ROW AND TENSE CORRECTIONS FROM ONE FINISHING RUN
+
+- ⚠ **Both Waterloo service-dog providers have CLOSED INTAKE** — contradicting a carried row's
+  *"no referral required."* Second area to find its service-dog answer is "closed", after
+  London's three providers all closed as of 2026-08-21.
+- ⚠ **`grhosp.on.ca` is DEAD — Grand River Hospital and St. Mary's are now `wrhn.ca`.** Every
+  stored URL on that host needs repointing; the standing relaunch rule applies (a 404 after a
+  relaunch means "URL moved", never "programme ended").
+- ⚠ **Elmira sidewalk clearing is ALREADY discontinued in law** — By-law 39-2026 — **not "will
+  be."** The tense matters: a family reading "will be discontinued" plans for a service that has
+  already stopped.
+- **The 404'd "Ontario Works benefits will be changing" item is from 2012.** A dated non-finding,
+  and worth more than the open thread it closes.
+- **By-law 98-048's thresholds: settled NEGATIVE** — four years of council silence, so they are
+  administered as written. An absence established by enumeration rather than assumed.
+
+⭐ **And an unusual catchment shape worth carrying: Lisaard & Innisfree run two FREE residential
+hospices whose catchment is keyed to THE CAREGIVER'S address**, not the patient's. No other
+catchment in this wave works that way, and a row that assumes patient-address would exclude the
+families it is for.
+
+## 111. TWO MORE INSTRUMENT FAILURES — the sixth `r.jina.ai` mode, and a one-URL sitemap
+
+- ⚠ **Sixth measured `r.jina.ai` failure mode: a 200 whose body is a Cloudflare interstitial
+  rendered as TIDY MARKDOWN.** The output looks like a clean extraction of a real page. This is
+  the worst of the six because the others announce themselves by being small, empty or obviously
+  chrome — this one reads as success.
+- ⚠ **A Drupal sitemap containing EXACTLY ONE URL for an entire police service.** A sitemap that
+  parses, validates and enumerates one page is indistinguishable from a small site. Combined with
+  item 76 (a Drupal sitemap omits the whole document layer), the conclusion is blunt: **a Drupal
+  sitemap is not an enumeration of anything.**
