@@ -142,3 +142,34 @@ on the specialized service. A family reading "the region runs specialized transi
 ride that does not exist. Recreation fee assistance: **3 of 12**. Snow: **4 of 12, clearing
 four different things**, with two municipalities publishing explicit refusals. The regional
 page is never evidence for a municipal cell.
+
+## 13. ⚠ A PARKED DOMAIN FOR SALE serves a clean 200 — the tenth variant, and the worst
+
+**Measured in Waterloo: `viamonde.ca` is a parked domain for sale returning a clean HTTP 200
+with real-looking content.** The actual French public school board is `csviamonde.ca`.
+
+This is worse than the other nine variants because there is nothing anomalous to notice: no
+interstitial, no error text, no empty body, no chrome-only page. A URL check "verifies" and the
+row ships pointing a family at a squatter. **The only defence is the six-test bar's first
+test — the entity must appear on a source that is not itself** — which means a domain reached
+by GUESSING a name is never verified by loading it. Reach org domains from a third-party
+listing or the org's own parent, never from a plausible-looking guess.
+
+(Eleventh, same area: `cscmonavenir.ca/nos-ecoles/` returns 200 carrying "Page non trouvée" —
+variant 5 in French.)
+
+## 14. Check `data/` for the body BEFORE authoring, and check its CATCHMENT too
+
+**Measured in Waterloo.** The Passport agency for Waterloo Region is **CWSDS**, which the
+project already carries as `loc_cwsds_passport` — but its stored `serves_municipalities` omits
+Waterloo entirely. So the correct action is an EDIT to an existing row, not a new row, and the
+defect was invisible to "do we carry this body?" because we do.
+
+v1.14's rule is "before authoring ANY org, check data/ for it under another area". W1 sharpens
+it: **check the catchment as well as the existence.** A body we carry with a catchment that
+stops at the previous area's boundary is exactly the under-claim the cross-surface X3 check now
+catches at commit time — and it is why that check exists.
+
+Also measured there: **Extend-A-Family Waterloo Region is a local broker, not the administering
+agency.** Two bodies sit in the same sentence on the same page and only one of them is the
+Passport agency; conflating them sends a family to the wrong door.
