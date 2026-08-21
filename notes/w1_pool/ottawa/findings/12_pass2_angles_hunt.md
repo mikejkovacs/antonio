@@ -113,3 +113,12 @@ did all further browser work there. A sibling's French-tree fetch may have been 
   requests and 5 PDF extractions totalling 131 pages), 8 WebSearch, 1 WebFetch (refused), 8
   claude-in-chrome, 2 ToolSearch, 2 Agent spawns, ~10 file writes/reads.
 - Wall time: roughly one working session, main agent running concurrently with both sub-agents.
+
+### Late addition — the one item I had left unsettled, settled
+`licensing-law-no-2002-189` defeated `r.jina.ai` twice (240 b, iframe). Reopened in the
+**claude-in-chrome browser** and enumerated its full schedule list (36 classes) via `find`.
+Result recorded as absence #7 in `12_pass2_angles.md`: **Ottawa licenses rooming houses, not group
+homes** — and the by-law's own definition of "rooming house" explicitly carves out group homes,
+retirement homes and converted retirement homes, so the omission is deliberate rather than a gap.
+This is the third client tried on that URL and the first that worked; it is also further evidence
+for the "vary the client before recording a host as blocked" rule.

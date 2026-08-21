@@ -400,3 +400,27 @@ would not appear.
    Read 2026-08-21 from `ottawa.ca/en/business/procurement/contracts-awarded`. Consequence: the
    Para Transpo taxi contract (expiry written as **31 January 2026**) has no published successor,
    and any 2025-H2 / 2026 social-services award is invisible. This is a limit on ANGLE 2, not a finding.
+
+7. **Ottawa's Licensing By-law licenses ROOMING HOUSES but NOT group homes, residential care homes
+   or retirement homes — SETTLED, and it is a clean negative.**
+   GRAIN: **Licensing By-law No. 2002-189**, its complete schedule list. METHOD: the by-law page is
+   **iframe-rendered and defeated `r.jina.ai` twice (240 b)**; enumerated instead in the
+   **claude-in-chrome browser**, which returned the full "Businesses Regulated by Licensing" list —
+   **36 schedules**: Auctioneers (1), Driving School Operators and Driving Instructors (2), Public
+   Garages (3), Snow Plow Contractors (4, By-law 2024-418), Amusement Places (5), All Night Dance
+   Events (6), Food Premises (7, By-law 2026-160), Exotic Animal Entertainment (8), Exotic Animal
+   Rescue (9), Limousine Service (10), Adult Entertainment Parlours (11), Tobacco and Vapour Product
+   Retailers (12, By-law 2024-474), Rickshaws (13), Second-Hand Goods Shops (14), Salvage Yards (15),
+   Exhibitions (16), Flea Markets (17), Temporary Sign Lessors (18), Adult Entertainment Stores (19),
+   Body-rub Parlours (20), … **Rooming Houses (26)**, … Pet Shops (29), Private Parking Enforcement
+   Agencies (30). **No residential-care, group-home, retirement-home, supportive-housing or
+   personal-care-home schedule exists.**
+   The by-law's own definition confirms the exclusion is deliberate: a "rooming house" is defined as
+   a residential unit **other than a group home, retirement home or converted retirement home**.
+   **Consequence for a caregiver:** there is no municipal licence, and therefore no municipal
+   licence register, to check a group home against in Ottawa. Oversight of a supportive-living
+   placement sits provincially (MCCSS / RHRA) and, for domiciliary hostels, in the City's *contract*
+   rather than a licence — pool O144 (Residential Services Homes) is the right door, and pool O146
+   already flags that the current per-diem rate is unpublished. **`Snow Plow Contractors — Schedule
+   No. 4` is worth a verifier's glance**: the City licenses the trade that Snow Go (O011) matches
+   families to, which is a quality signal a caregiver could be told about.
