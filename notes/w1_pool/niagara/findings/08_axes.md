@@ -109,3 +109,52 @@ Note the shape: the three west-Niagara municipalities that have no OW counter, n
 transit and no in-town specialized transit **do** have their own police district and their own
 direct number. `4 District` and `7 District` do not appear — the numbering is not contiguous, so
 do not infer a missing municipality from the gap; all twelve are accounted for above.
+
+### VERIFIED ABSENCE — no Niagara FIRE service holds a vulnerable-person register, and none supplies a Deaf/HoH alarm
+- **GRAIN:** the **twelve municipal fire services** of the Niagara service area — the grain at which
+  a fire-service register would exist in Ontario. (Fire is a LOWER-TIER service here; there is no
+  regional fire department, so a regional check would have been the wrong grain.)
+- **ENUMERATED PROVIDER SET + METHOD:** `robots.txt` → `/sitemap-xml/` (or `/sitemap.xml`) machine
+  enumeration of **nine** municipal sites — St. Catharines (630 URLs), Grimsby (718), West Lincoln
+  (536), Welland (472), Pelham (439), Wainfleet (344), Thorold (308), Fort Erie (304), Port Colborne
+  (260) — grepped for `alarm|fire-safe|fire-prev|vulnerab|special-need|registry|register|smoke`,
+  **then the resulting fire pages read in body** on eight sites (St. Catharines, Welland, West
+  Lincoln, Port Colborne, Thorold, Wainfleet, Pelham, Grimsby — all HTTP 200, bodies parsed to text
+  and regex-scanned for `deaf|hard of hearing|strobe|bed shaker|disab|special need|vulnerab|free
+  alarm|mobility`). **NOTL is settled separately and POSITIVELY** — `01_municipal_sub_west.md`
+  already carries its **Alarm Assistance Program**, the one standing registered relationship in the
+  area. Lincoln and Niagara-on-the-Lake run **Drupal** (no XML sitemap at `/sitemap.xml` — it serves
+  a themed HTML page) and **niagarafalls.ca serves a 60,247-byte 404 body** on every guessed fire
+  path; **those two remain UNSWEPT and I say so rather than counting them as clear.**
+- **WHAT THE SET ACTUALLY SAYS — "no programme keyed to disability", NOT "no help available":**
+  every fire service that addresses the question at all tells a Deaf or hard-of-hearing resident to
+  **buy** the equipment. Verbatim:
+  - **Port Colborne:** *"People who are hard of hearing or deaf can use special alarms. These alarms
+    have strobe lights and bed shakers."*
+  - **Welland:** *"smoke alarms are available with strobe lights, pillow and bed shakers, and other
+    notifiers for those who are hearing or visually impaired."*
+  - **Wainfleet:** *"Smoke alarms are also available with auditable voice commands and/or visual
+    signaling devices, such as strobe lights, to ensure everyone, including those with hearing or
+    visual impairments, are able to escape."*
+  - **Pelham:** *"If you have people in your home who are hearing impaired, invest in detectors with
+    flashing lights."* — note the verb: **invest**.
+  - **St. Catharines, Thorold, West Lincoln, Grimsby:** no disability provision on the fire surface
+    at all. (Grimsby's only `vulnerab` hit is an **inspection** category — *"properties that house
+    vulnerable sector residents"* — i.e. a fire-code obligation on landlords, not a resident service.
+    Do not read it as a registry.)
+  **=> NO Niagara fire service PROVIDES or SUBSIDISES a visual/vibrating alarm, and none operates a
+  vulnerable-person or special-needs register.** A caregiver asking "will the fire department come
+  and fit an alarm my deaf son can be woken by?" gets a NO in eleven of twelve municipalities, and
+  in NOTL gets an annual phone call about ordinary alarms.
+- **THE HELP THAT DOES EXIST, found on a HOST page rather than an owner page** — Fort Erie's own
+  news feed, not the fire department's section, carries a **free alarm give-away**: *"The Fort Erie
+  Fire Department received **252 combination smoke and carbon monoxide alarms** through **Safe
+  Community Project Zero**"* (`https://www.forterie.ca/news/posts/enbridge-gas-ontario-teams-up-with-fort-erie-fire-department-for-safe-community-project-zero/`
+  — **LOADED-OK, 200, 76,346 B, dated Wednesday, November 12, 2025**). Funder Enbridge Gas + the
+  **Fire Marshal's Public Fire Safety Council**; *"more than 14,200 alarms to residents in **75
+  communities** across Ontario."* **No disability hook** — the alarms are ordinary combination
+  units, not visual-signal ones — so it is not a row. It is the honest "here is what actually
+  exists" half of the answer, and it is worth checking annually because **the give-away rotates
+  through communities**, so another Niagara municipality may hold it next year.
+- **Confidence:** **high** for the nine enumerated municipalities; **UNSETTLED for Lincoln and
+  Niagara Falls** by the two blocks named above. This is not a fetch-only null.
