@@ -21,7 +21,7 @@ written was.**
 **Wave 2 (spawned by me, model named explicitly on each spawn, neither permitted to spawn its own):**
 | agent | model | file | asked | returned |
 |---|---|---|---|---|
-| **C — identity part 2** | **`claude-opus-5`** | `08_axes_subC_identity2.md` (60 KB) | finish A's brief: francophone · EarlyON specialized · SEAC (all four boards + school authority) · condition associations · institutions as provider surfaces | **3 of 5 closed** (francophone, SEAC, condition associations); EarlyON + institutions **IN PROGRESS at hand-off and carried at its last on-disk save**. Best: the FLSA designation settled from **O. Reg. 272/25**. |
+| **C — identity part 2** | **`claude-opus-5`** | `08_axes_subC_identity2.md` (**1,150 lines**) | finish A's brief: francophone · EarlyON specialized · SEAC (all four boards + school authority) · condition associations · institutions as provider surfaces | **ALL 5 CLOSED** (2 of them explicitly PARTIAL, naming their remainder). **~132 tool calls, 3 WebSearch. Did NOT run out of search — ran out of CALLS, truncation declared in place. 0 sub-agents.** Counts: HIGH 11 · MEDIUM 4 · LOW/OPEN 6. |
 | **D — daily life part 2** | **`claude-opus-5`** | `08_axes_subD_daily2.md` (99 KB, 1,168 lines) | finish B's brief: volunteer transport · adapted rec · hospice under 65 · food security · **+ the `noht-eson.ca` 24-page sweep** | **ALL 5 CLOSED. ~55 tool calls (its own count), 77 tool uses recorded. ZERO WebSearch calls. Did NOT run out of search.** |
 
 **Both wave-2 files were re-read FROM DISK before I folded them in** — per the rule that delegated
@@ -32,13 +32,15 @@ work outlives the agent waiting for it and "my sub-agent returned nothing" is re
 - **Lead (me), this session: ~48 tool calls**, of which **exactly 2 were WebSearch** (MFRC catchment;
   service dogs) and 1 a WebFetch. Everything else was `curl --compressed`, sitemap/XML enumeration,
   `pypdf`, Wayback CDX, and local greps.
-- **Sub-agent D: 0 WebSearch.** Sub-agent C: not yet reported at the time of writing (its file is
-  complete for 3 of 5 axes on disk).
+- **Sub-agent D: ~55 calls, 0 WebSearch.** **Sub-agent C: ~132 calls, 3 WebSearch.**
+- **Tree total: ~235 tool calls, 5 WebSearch + 1 WebFetch.**
 - **"I RAN OUT OF SEARCH": NO.** The ~200-call per-AGENT-TREE ceiling was never approached — the
   tree spent single-digit WebSearch calls in total. **Every axis above was closed by direct URL
   probing, sitemap enumeration and first-party document reads**, which is what the brief asks for.
-  A truncated sweep would be visible here; this one was not truncated by budget. It was truncated,
-  for axes 3 and 18 only, by sub-agent C still running at hand-off — a different failure, named.
+  A truncated sweep would be visible here; **this one was not truncated by search budget.** It WAS
+  truncated in one place by a different limit: **sub-agent C ran out of tool CALLS**, and its
+  unfinished legs (O. Reg. 398/93's ~250 designated agencies · "Bonjour Niagara" · Niagara College ·
+  Niagara Health · Niagara Parks) **are declared in place rather than absorbed.**
 
 ## ⛔ The 211 recall loss — stated per axis, not absorbed
 
@@ -93,7 +95,19 @@ the owner decision of 2026-08-21. No 211 host was enumerated and no unprotected 
 6. ⚠ **A "SENIORS" TITLE CAN BE IN SCOPE AND A DISABILITY TITLE CAN BE OUT.** Sub-agent A's Ska-Be
    (*"Seniors **&** Those with a Disability"*, eligibility a disjunction) is IN; the axis rule points
    both ways and the eligibility prose is the filter, never the title.
-7. ⛔ **A REFERRAL NOTICE IS NOT A SERVICE CLAIM** — sub-agent A caught NRNC *pointing at* CASON under
+7. ⭐⭐ **NEW, AND IT COST A SUB-AGENT REAL TIME — in `zsh`, `path` is TIED TO `PATH`.** Sub-agent C
+   used `path` as a loop variable and **destroyed its own `PATH` mid-run**, producing
+   `command not found: python3`. **That reads as a broken environment, not as a bug in your own
+   script**, which is what makes it expensive. Never use `path` (or `PATH`) as a shell variable name
+   in zsh. **Export this one to the shared list — it is environment-wide, not site-specific.**
+8. ⭐ **THE BROWSER WAS DECISIVE EXACTLY ONCE, AND IT WAS NOT FOR ME.** `brocku.ca`'s Cloudflare
+   defeated **four** of sub-agent D's clients — `curl`, `r.jina.ai`, `wp-json` and WebFetch — and
+   **cleared with a real browser** for sub-agent C, yielding the Brock Niagara Penguins ParaSport
+   club. ⚠ **Read against my own tab-cap block (`07_browser_hunt.md`): the browser is not
+   interchangeable with a varied client. Where a WAF fingerprints the client it is the only
+   answer**, and this sweep has now measured both directions — a case where only the browser worked,
+   and a case (Drupal XSL sitemaps) where only the shell client worked.
+9. ⛔ **A REFERRAL NOTICE IS NOT A SERVICE CLAIM** — sub-agent A caught NRNC *pointing at* CASON under
    its justice heading, the non-French form of the francophone axis's stated trap. I hit the same
    shape on Lincoln's fire page (*"Visit the Canadian Hearing Service's website"*).
 
@@ -112,7 +126,16 @@ the owner decision of 2026-08-21. No 211 host was enumerated and no unprotected 
   finding about the municipalities — a finding about guessing the vendor (see `07_browser.md` Item 4).
 
 ## What I could not settle, named
-- **Axes 3 and 18** — sub-agent C still running at hand-off; carried at its last on-disk save.
+- **`O. Reg. 398/93`** — the ~250 designated FLSA agencies. e-Laws serves a **React shell (200,
+  54,247 B, ELEVEN extractable characters)**; `canlii.org` 403s; `r.jina.ai` 403s. **Sub-agent C
+  proved the browser route works and ran out of calls before spending it — one call finishes it.
+  This is the single largest unfinished item on the axes leg.**
+- **"Bonjour Niagara"** — a 35+ agency Niagara francophone roster, named but not resolved.
+  **The biggest single 211-replacement available in this area.**
+- **Spina bifida (`sbhao.on.ca` DNS failure) and cerebral palsy (OFCP 404)** — left **OPEN, and
+  deliberately NOT written as absences.** ALS, arthritis and diabetes associations **NOT SWEPT.**
+- **Niagara College · Niagara Health · Niagara Parks · Brock Student Accessibility** — NOT SWEPT;
+  all `robots.txt`-open and **`niagarahealth.on.ca` declares a sitemap (one-call enumeration).**
 - **Axis 11's provider-set absence** — the registry leg was not run (item 3 above).
 - **Axis 16's client catchment** for Autism Dog Services; and Lions Foundation / National Service
   Dogs were never read first-party.
