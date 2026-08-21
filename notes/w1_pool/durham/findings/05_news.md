@@ -410,3 +410,116 @@ release.
 `…/customers-are-advised-of-possible-disruption-to-transit-services/` — **a labour disruption
 does NOT go into rows.** The agency exists; the persistent state of the landscape is unchanged.
 Recorded here only so a later sweep does not mistake it for an unexamined lead.
+
+---
+
+# CURRENCY EVIDENCE — the weakest leg of the six-test bar, closed for several Durham bodies
+
+## Community Care Durham — the whole organisation is demonstrably operating, with a dated service menu
+
+Driving CCD's **WordPress REST API from inside a browser** (the shell gets 403; the browser
+does not) returned a live post feed running **through 4 August 2026**, and a media library of
+**1,417 PDFs, 39 of them fact sheets**. **Nothing in the feed is a closure, merger, dissolution
+or rename.** Dated artifacts worth carrying:
+
+- **21 May 2026 — "Community Care Durham Updates Accessibility Plan (2026–2029)."** A dated
+  AODA multi-year plan refresh. **Refresh trigger**, phrased: "CCD updated its Accessibility
+  Plan for 2026–2029 in May 2026."
+- **1 August 2026 — `Transportation-Fact-Sheet-Aug1-2026.pdf`.** See the Transportation block
+  above. The single freshest first-party artifact in my sweep.
+- **Adult Day Program client newsletters and calendars, all dated 2026**, published **per site**:
+  `Whitby-ADP-Newsletter-Client-Calendar-June-2026.pdf` · `UXADP-Newsletter-June-2026.pdf`
+  (**Uxbridge**) · `ADP-Newsletter-Client-Calendar-Pickering-June-2026.pdf` · `CL-ADP-May-2026.pdf`
+  (**Clarington**). ⭐ **This is per-site, dated proof that CCD's Adult Day Programs were running
+  in Whitby, Uxbridge, Pickering and Clarington as at June 2026** — and Uxbridge is the township
+  Phase A measured as thinnest-served in every other layer.
+- **CCD's full service menu**, read from `…/services/` in a browser (**LOADED-OK**): Adult Day
+  Program · **Assisted Living / Supportive Housing** · Community Food Box · **WeConnect Mental
+  Health and Wellness** · Health and Wellness Program (Exercise & Falls Prevention · Foot Care
+  Clinics · Friendly Visiting · Telephone Reassurance · Luncheon Out) · Meals on Wheels ·
+  **Personal Support, incl. "In-Home Respite (Caregiver Relief)"** · Transportation.
+  Intake Team **Monday–Friday 08:00–16:30**.
+- **Confidence: HIGH** on operation and on the service menu.
+- **Already carried?** CCD itself is reported by `02_211index.md` (14 records) and `data/` has
+  **0 hits**. **The dated currency layer is new.**
+
+## Iain's Art Centre — Clarington Adult Day Program (a dated LAUNCH, small but real)
+
+- **What it is:** a dedicated creative space built inside CCD's **Clarington Adult Day Program**,
+  funded by memorial donations for a client, Iain Tinto. Ribbon-cutting **12 May 2026**.
+- **Disability-relevant detail, quoted:** the space "offers a wide range of materials and tools…
+  including easels, canvases, scrapbook paper, decorative fabrics, watercolours, oil pastels,
+  modelling clay, **adaptive grips**, puzzles, and more… the space also includes **quiet areas**
+  where clients can find comfort and engage in meaningful activities at their own pace." And:
+  "This space was thoughtfully created for **clients who need quiet time, comfort,
+  self-expression, and meaningful recreation**."
+- **URL:** `https://www.communitycaredurham.on.ca/honouring-a-life-through-creativity-iains-art-centre-opens/`
+  — **LOADED-OK in a browser** (403 to `curl` and to `r.jina.ai`), post dated **29 May 2026**.
+- **Scope call:** ⚠ **a ROOM inside an existing programme, not a programme.** It is **not a row.**
+  Its value is (a) **dated currency evidence for the Clarington Adult Day Program**, and (b) a
+  concrete adapted-recreation and sensory-accommodation detail for that site.
+- **Confidence:** HIGH on the event; **explicitly not proposed as a candidate row.**
+
+---
+
+# NORTH-DURHAM LOCAL PRESS — the one find, and an honest currency caveat
+
+## School Bus Café — Uxbridge (a work-skills initiative run by adults with special needs)
+
+- **What it is:** a seasonal café at **7309 Centre Road, Uxbridge**, operating out of a converted
+  school bus, "**run by people with special needs and volunteers**", founded by Uxbridge resident
+  **Rita Van Halteren**.
+- **Who runs it:** a locally-founded community initiative (charity/informal tier — **its legal
+  status is NOT established**).
+- **Which municipality:** **Uxbridge** (Township).
+- **Disability hook (quoted):** the founder "envisioned it as a space to '**create a community
+  for adults with special needs and provide a place where they could find meaningful work and
+  engage with others**.'" And: "Developing workplace skills is essential, as having a job is more
+  than just a way to earn a living."
+- **Ages:** adults ("adults with special needs"); the founder's own daughter is 26. No published
+  age range.
+- **Cost / value:** not published (it sells coffee; whether participants are paid is not stated).
+- **How to apply:** **no intake route published.** Instagram `@schoolbuscafe` is the only handle
+  given.
+- **URL:** `https://www.thecosmos.ca/articles-this-week/school-bus-caf-drives-to-support-special-needs-adults-in-uxbridge` — **LOADED-OK** (200, 3,362 chars, real prose).
+- ⚠⚠ **CURRENCY IS WEAK AND I AM SAYING SO.** The byline reads "**Aug 22**" **with no year**.
+  The body says it "will be open one more Wednesday before it closes for the season - **Aug. 28**".
+  **28 August is a Wednesday in 2024 and a Friday in 2026** — so this article is almost certainly
+  **August 2024, not 2026**. **Do NOT ship this as currently operating.** It is a **LEAD** needing
+  a first-party check (Instagram, or the Cosmos's later issues).
+- ⚠ **Scope flag:** a café that sells to the public sits close to the brief's "private
+  businesses" exclusion. I judge it in-scope-as-a-lead because its stated purpose is a
+  work-skills programme for adults with developmental disabilities, not retail — **but a
+  verifier should make that call, not me.**
+- **Confidence: LOW** (undated byline, no intake route, no legal entity established).
+- **Already carried?** No hits in `data/` or in any prior Durham findings file.
+
+### ⭐ The durable finding inside that article — it corroborates Phase A at the sharpest point
+The article's reporting on the north-Durham gap, quoted:
+> "There is, however, **not much programming in Uxbridge**."
+
+and, on the post-school transition: "While children with special needs often have access to
+resources in school, **the transition after high school - typically around age 20 - can be
+challenging**"; the founder describes "a **real lack of support**" and, of her 26-year-old
+daughter, "it's been really hard to find something where she can have **meaningful days**."
+**This independently corroborates Phase A's measured picture of Uxbridge** — no municipal
+recreation subsidy published, no snow assistance, an OW office open Mondays and Thursdays only.
+⚠ **The article's Community Living Ontario waitlist figures (18,200 → ~28,200 since 2017, from a
+2021 publication) are second-hand and five years old — do NOT carry them.**
+
+---
+
+# WHAT I DELIBERATELY DID NOT CLAIM
+
+- **1635 Dundas Street East Phase 2** (Whitby, $53M+ federal/Region, **104 supportive and
+  transitional housing beds**, announced 22 January 2026, story dated 2 February 2026). I read
+  `durham.ca/news/posts/whitby-shelter-to-expand-into-supportive-transitional-housing/`
+  (**LOADED-OK**) and it **confirms** `03_cmsm`'s own self-correction to 104 beds.
+  **Recorded as corroboration, not claimed as a find.**
+- **`informdurham.com`** — Information Durham, a programme of **United Way Durham Region**
+  (345 Simcoe St S, Oshawa L1H 4J2 · 905-434-4636 · 1-866-463-6910), which publishes a dated
+  transition notice to `durham.211central.ca`. **Already carried by `02_211index`**, which used
+  it to settle Phase A's open question #13. Corroboration only.
+- **Every DRT detour, stop closure and fare-increase notice**, and the **Unifor labour items** —
+  excluded per the owner ruling (permanence, not severity).
+- **Ontario Inclusive Community Grants transit kiosks** — infrastructure, not a family benefit.
