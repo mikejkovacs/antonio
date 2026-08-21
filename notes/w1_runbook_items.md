@@ -173,3 +173,27 @@ catches at commit time — and it is why that check exists.
 Also measured there: **Extend-A-Family Waterloo Region is a local broker, not the administering
 agency.** Two bodies sit in the same sentence on the same page and only one of them is the
 Passport agency; conflating them sends a family to the wrong door.
+
+## 15. ⚠ An `everyday_names` entry can collide with a MUNICIPALITY ELSEWHERE IN THE PROVINCE
+
+**Caught in Niagara before it shipped, by reading the alias list rather than by any check.**
+Fort Erie's sourced neighbourhood list includes **"Thunder Bay"** — a real Fort Erie
+place name, correctly sourced from the Town's own Official Plan.
+
+It is also the name of a city of 108,000 people. Under `served-beats-unserved` (S1) a token
+claimed by one COVERED area and one UNCOVERED one resolves to the covered area — so shipping
+it would silently route every Thunder Bay family to the Niagara slice. The rule is right in
+general (it is what keeps the City of Hamilton its own name against Northumberland's Township
+of Hamilton) and wrong here, because the covered claimant is a neighbourhood and the uncovered
+one is a city.
+
+**The rule to add: before adding an `everyday_names` value, check it against the SPINE, not
+just against the area.** The spine carries all 444 Ontario municipalities precisely so an
+unserved name is recognised; a neighbourhood name that equals one of them is a name to drop,
+not a name to resolve. `served-beats-unserved` should not be asked to arbitrate a
+neighbourhood against a city.
+
+Two intra-area collisions were also flagged and are harmless for the opposite reason —
+**Grassie** (Grimsby and West Lincoln) and **Glendale** (St. Catharines and Niagara-on-the-Lake)
+both resolve to the same slice, so the matcher sees one claimant. Worth recording so the next
+reader does not re-litigate them.
