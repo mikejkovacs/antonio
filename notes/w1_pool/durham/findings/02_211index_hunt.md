@@ -239,3 +239,107 @@ wrong operator.
 
 ⚠ Do **not** extend `loc_community_connection_211` to Durham. Its own index (`cc.search211.ca`) is
 a different portal over the same store; the Durham portal is `211central.ca`.
+
+---
+
+## 3. Queries run — all 704, including the empty ones
+
+The sweep is **88 distinct probes × 8 municipalities = 704 queries** against
+`ajax-results.php` with the mandatory full parameter set (`sa=area&searchLocation=&latitude=&
+longitude=&sd=0&ss=Name&l=&lang=en&dpid=1&topicPath=|searchTerms=&p=<n>`), paged to exhaustion
+each time. **2,034 unique records** returned. **No probe returned zero across all eight
+municipalities** and **no probe hit a cap.**
+
+51 taxonomy nodes (the coverage driver) and 37 need-terms (the supplement). Full per-municipality
+result counts:
+
+| kind | node / term | Ajax | Brock | Clarington | Oshawa | Pickering | Scugog | Uxbridge | Whitby |
+|---|---|---|---|---|---|---|---|---|---|
+| node | Academic upgrading | 67 | 65 | 66 | 67 | 67 | 65 | 65 | 67 |
+| node | Adult literacy | 58 | 57 | 57 | 59 | 58 | 57 | 57 | 58 |
+| node | Camps | 57 | 58 | 59 | 59 | 57 | 58 | 58 | 58 |
+| node | Career counselling | 42 | 41 | 41 | 42 | 42 | 42 | 41 | 43 |
+| node | Child care | 31 | 31 | 31 | 31 | 31 | 31 | 31 | 31 |
+| node | Child mental health | 59 | 58 | 58 | 58 | 59 | 58 | 59 | 58 |
+| node | Community health centres | 8 | 12 | 8 | 8 | 8 | 8 | 10 | 8 |
+| node | Community information | 12 | 14 | 12 | 12 | 12 | 12 | 12 | 12 |
+| node | Community legal services | 119 | 120 | 119 | 119 | 119 | 120 | 120 | 119 |
+| node | Community mental health services | 135 | 134 | 134 | 135 | 135 | 134 | 134 | 134 |
+| node | Community ride programs | 19 | 20 | 20 | 19 | 19 | 20 | 20 | 19 |
+| node | Community/Recreation centres | 120 | 120 | 123 | 121 | 120 | 119 | 120 | 121 |
+| node | Disabilities employment programs | 68 | 68 | 67 | 67 | 68 | 68 | 68 | 68 |
+| node | Distress lines / Warmlines | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 |
+| node | Emergency financial assistance | 46 | 47 | 46 | 46 | 46 | 47 | 47 | 46 |
+| node | Finding a medical professional | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| node | Food access seniors/disab (OA) | 19 | 19 | 19 | 19 | 20 | 19 | 19 | 21 |
+| node | Food access seniors/people w disabilities | 19 | 19 | 19 | 19 | 20 | 19 | 19 | 21 |
+| node | Health and developmental disabilities | 60 | 61 | 59 | 59 | 60 | 61 | 61 | 60 |
+| node | Health and physical disabilities | 42 | 42 | 42 | 42 | 42 | 42 | 43 | 42 |
+| node | Help to find housing | 71 | 72 | 71 | 71 | 72 | 72 | 72 | 71 |
+| node | Home improvement/renovation/accessibility | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| node | Home support programs | 71 | 70 | 70 | 71 | 72 | 70 | 70 | 73 |
+| node | Home support programs (OA) | 71 | 70 | 70 | 71 | 72 | 70 | 70 | 73 |
+| node | Hospice/palliative care | 27 | 27 | 27 | 27 | 27 | 27 | 28 | 27 |
+| node | Human rights | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 |
+| node | In-person crisis services | 48 | 48 | 48 | 48 | 48 | 48 | 49 | 48 |
+| node | Job search support/training | 155 | 156 | 157 | 159 | 155 | 157 | 156 | 156 |
+| node | Justice/mental health programs | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 |
+| node | Legal education/information | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 |
+| node | Long term care homes | 20 | 20 | 20 | 21 | 20 | 20 | 20 | 20 |
+| node | Mental health employment programs | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| node | Other housing related services | 44 | 45 | 44 | 44 | 44 | 45 | 45 | 44 |
+| node | Parent/child programs | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 32 |
+| node | Pregnancy/Postnatal | 57 | 61 | 57 | 57 | 57 | 57 | 60 | 57 |
+| node | Public libraries | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 |
+| node | Public transportation | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
+| node | Recreation for children/families | 45 | 45 | 46 | 47 | 45 | 45 | 45 | 45 |
+| node | Recreation for older adults | 69 | 69 | 70 | 70 | 71 | 69 | 70 | 70 |
+| node | Recreation for youth | 63 | 63 | 66 | 64 | 63 | 63 | 64 | 65 |
+| node | Rental housing | 31 | 30 | 30 | 31 | 30 | 30 | 30 | 30 |
+| node | Social assistance | 44 | 44 | 44 | 44 | 45 | 44 | 44 | 44 |
+| node | Support groups | 238 | 238 | 237 | 239 | 238 | 237 | 237 | 237 |
+| node | Supportive (semi-independent) housing | 83 | 83 | 82 | 82 | 83 | 83 | 83 | 83 |
+| node | Transitional housing | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 |
+| node | Volunteer centres | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| node | Work experience | 50 | 49 | 49 | 51 | 50 | 50 | 49 | 51 |
+| node | Youth advocacy/legal help | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
+| node | Youth health services | 24 | 24 | 24 | 24 | 24 | 24 | 25 | 24 |
+| node | Youth mental health | 106 | 105 | 105 | 106 | 106 | 105 | 106 | 105 |
+| node | Youth with disabilities | 61 | 62 | 60 | 61 | 61 | 62 | 62 | 61 |
+| term | Down syndrome | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| term | ODSP | 38 | 37 | 38 | 39 | 40 | 38 | 40 | 37 |
+| term | Passport | 52 | 51 | 51 | 51 | 52 | 51 | 52 | 51 |
+| term | Special Services at Home | 579 | 577 | 578 | 584 | 577 | 577 | 581 | 583 |
+| term | accessible transportation | 23 | 23 | 23 | 22 | 22 | 23 | 23 | 23 |
+| term | acquired brain injury | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+| term | adult protective | 65 | 63 | 65 | 65 | 65 | 63 | 64 | 66 |
+| term | advocacy | 316 | 317 | 315 | 317 | 317 | 316 | 317 | 316 |
+| term | assistive devices | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 |
+| term | attendant care | 79 | 80 | 77 | 79 | 79 | 78 | 79 | 79 |
+| term | augmentative | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 |
+| term | autism | 32 | 32 | 32 | 32 | 32 | 32 | 33 | 32 |
+| term | behaviour | 107 | 107 | 106 | 106 | 107 | 106 | 107 | 106 |
+| term | blind | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 |
+| term | caregiver | 164 | 167 | 165 | 164 | 164 | 166 | 166 | 165 |
+| term | cerebral palsy | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| term | crisis | 235 | 234 | 234 | 234 | 235 | 234 | 236 | 235 |
+| term | day program | 324 | 325 | 319 | 323 | 321 | 322 | 322 | 321 |
+| term | deaf | 37 | 37 | 37 | 37 | 37 | 37 | 37 | 37 |
+| term | developmental disability | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 |
+| term | dual diagnosis | 10 | 9 | 9 | 9 | 10 | 9 | 9 | 10 |
+| term | epilepsy | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+| term | equipment loan | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| term | group home | 66 | 66 | 66 | 67 | 66 | 66 | 66 | 66 |
+| term | inclusion | 41 | 41 | 41 | 41 | 41 | 41 | 41 | 41 |
+| term | legal clinic | 80 | 79 | 79 | 79 | 81 | 79 | 81 | 79 |
+| term | life skills | 189 | 190 | 188 | 190 | 189 | 188 | 189 | 189 |
+| term | residential | 153 | 153 | 154 | 153 | 152 | 153 | 153 | 152 |
+| term | respite | 69 | 71 | 69 | 69 | 69 | 71 | 71 | 69 |
+| term | sibling | 46 | 45 | 45 | 45 | 46 | 45 | 45 | 45 |
+| term | special needs | 52 | 52 | 52 | 52 | 52 | 52 | 52 | 52 |
+| term | speech language | 69 | 69 | 69 | 69 | 69 | 69 | 69 | 69 |
+| term | summer camp | 65 | 65 | 66 | 67 | 65 | 65 | 66 | 66 |
+| term | supported employment | 159 | 160 | 160 | 162 | 159 | 161 | 160 | 160 |
+| term | supported independent living | 90 | 90 | 89 | 89 | 90 | 90 | 90 | 90 |
+| term | transition to adulthood | 162 | 161 | 161 | 162 | 162 | 161 | 161 | 161 |
+| term | wheelchair | 30 | 31 | 31 | 30 | 30 | 31 | 31 | 30 |

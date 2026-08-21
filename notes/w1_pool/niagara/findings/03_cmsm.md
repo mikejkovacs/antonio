@@ -485,3 +485,177 @@ digit-group apart, is exactly the kind of thing that gets transcribed wrong; car
   use it. In scope on the brief's rule.
 - **URL:** `/housing-homelessness/affordable-housing/housing-allowance-program.aspx` LOADED-OK
   (200, 18,739 B). **Confidence: HIGH. Already carried?** No.
+
+### Supportive Housing Programs (Niagara Region) — HIGH, and one of them names disability outright
+`/housing-homelessness/housing-programs/supportive-housing-programs.aspx` — LOADED-OK (200,
+17,163 B). All five programmes are inside JS accordions; the text below is from the raw HTML.
+
+- **Access rule, verbatim:** "Eligibility for all supportive housing programs is **drawn from a list
+  of all individuals and families experiencing homelessness in Niagara** and is guided by a
+  predetermined list of priorities" — i.e. **coordinated access**, not an application. A family
+  cannot apply directly to any of these; they are referred from the by-name list.
+  (`/housing-homelessness/planning-research/coordinated-access/default.aspx`)
+- **⭐ Permanent supportive housing — the disability hook, verbatim:**
+  > "Permanent supportive housing provides a safer, permanent housing option with individualized
+  > supports for residents in a community building. The program features **direct case management
+  > and onsite supports**, and is designed for individuals experiencing chronic homelessness with
+  > complex needs related to: **Mental or physical health · Substance use · Developmental
+  > disabilities**. The lead agency is **Good Shepherd**."
+  **This is the closest thing Niagara publishes to a supervised-residential placement for a disabled
+  adult, and "Developmental disabilities" is named in the source's own words.**
+  ⚠ **De-duplication flag per the brief:** `grep -i 'Good Shepherd' data/` → **3 hits in
+  `programs.csv`, all Hamilton** (`prog_sam_aphasia`, `prog_good_shepherd_nonprofit_homes`,
+  `prog_barrett_centre_crisis`). Good Shepherd is a **carried body under a different area**. The
+  Niagara permanent-supportive-housing lead-agency designation is a **catchment extension of a
+  carried org, not a new org** — do not author a duplicate row.
+- **Transitional housing** (3–18 month stays). Niagara Region names its four funded providers:
+  **Bethlehem Housing and Support Services** (bethlehemhousing.ca) · **Canadian Mental Health
+  Association – Niagara Branch** (niagara.cmha.ca) · **Matthew House** (matthewhouseforterie.ca,
+  Fort Erie) · **YWCA Niagara Region** (ywcaniagararegion.ca).
+  `grep` → Bethlehem 0 · Matthew House 0 · YWCA Niagara 0 · **CMHA carried only as Halton and
+  Hamilton branches** (`loc_cmha_halton`, `loc_cmha_hamilton`, `loc_coast_halton`, `loc_intac_hamilton`)
+  — **CMHA Niagara Branch is NOT carried and is a new local body.**
+- **Housing First** and **Home for Good** — both funded through **Gateway Residential and Community
+  Support Services** (gatewayofniagara.ca) and **Southridge Community Church** (St. Catharines).
+  Home for Good is for "complex needs… **mental health and substance use**". `grep` → both **0 hits**.
+- **Bridge Housing** — "**Wayne Campbell Bridge Housing, Niagara Falls**" and "**Bridge Housing,
+  St. Catharines (opening in 2026 / 2027)**". The second is a dated forward-looking artifact and is
+  itself currency evidence that this section is maintained.
+- **Confidence: HIGH** for the programme structure and the named providers (first-party, on the
+  funder's own page — and the brief notes the disability hook often exists **only in the funder's
+  record**, which is exactly the case here for Good Shepherd's DD line). **MEDIUM** for each
+  provider's own current operating detail, which I did not verify on the providers' own sites.
+
+---
+
+# SILO 7 — The CMSM's own counters (this is a benefit fact, and Niagara's is bad)
+
+`https://www.niagararegion.ca/social-services/work-locations.aspx?q=Community+Service+Office`
+— LOADED-OK (200, 13,908 B). **Phase A's five-offices/three-phones finding is CONFIRMED**, and I
+then loaded each office's own detail page (`locations.aspx?q=<id>&n=<name>`, all LOADED-OK,
+14,189–14,245 B), which carry **postal codes and per-office fax numbers the summary table does not**.
+
+| office | address | postal | phone | fax | hours | detail page |
+|---|---|---|---|---|---|---|
+| **Administration** (not a walk-in counter) | 1815 Sir Isaac Brock Way, PO Box 344, Thorold | **L2V 3Z3** | 905-984-6900 | — | 8:30–4:30 Mon–Fri | `locations.aspx?q=131` |
+| **Fort Erie** | 1264 Garrison Rd., Unit 12 | **L2A 1P1** | 905-354-3561 | 905-994-7262 | 8:30–4:30 Mon–Fri | `?q=135` |
+| **Niagara Falls** | 5853 Peer St. | **L2G 1X4** | 905-354-3561 | 905-353-1613 | 8:30–4:30 Mon–Fri | `?q=134` |
+| **Port Colborne** | 92 Charlotte St. | **L3K 3E1** | 905-734-7975 | 905-834-4445 | 8:30–4:30 Mon–Fri | `?q=137` |
+| **St. Catharines** | 234 Bunting Rd., PO Box 850 | **L2R 6Z4** | 905-641-9960 | **905-984-8760** | 8:30–4:30 Mon–Fri | `?q=133` |
+| **Welland** | 250 Thorold Rd. West | **L3C 3W2** | 905-734-7975 | 905-735-7307 | 8:30–4:30 Mon–Fri | `?q=136` |
+
+All six pages state the purpose identically and minimally: "Information — **Social assistance and
+employment opportunities**." Every one is closed Saturday, Sunday and holidays.
+
+**Three findings that are worth more than the table:**
+
+1. **⭐ The St. Catharines fax question is SETTLED, and it settles a Phase A discrepancy.** The
+   St. Catharines Community Service Office's own fax is **905-984-8760** — the same number the
+   discretionary-benefit pages give for the Discretionary Benefit Team, at the same address
+   (234 Bunting Rd.). The **905-984-6759** on the transit Benefit Pass page is not the CSO fax.
+   **Publish 905-984-8760.** (Both sides quoted, per the correction rule: the transit page's
+   "fax 905-984-6759" vs the CSO page's "Fax: 905-984-8760".)
+
+2. **⚠⚠ EVERY office detail page carries a STALE COVID CLOSURE NOTICE, in 2026.** Verbatim, on all
+   six pages, read 2026-08-21:
+   > "**Due to the COVID-19 pandemic, most Niagara Region facilities are closed to the public.**
+   > Hours of operation are listed below for phone calls, before leaving, ensure this facility is
+   > open to the public."
+   This is a live-looking page telling a Niagara family in 2026 that the counter is shut. It is the
+   brief's "a page that exists is not evidence a programme runs" in reverse — **a page that exists
+   is not evidence a programme is CLOSED either.** Do not repeat this notice to a family; do not
+   treat it as evidence the offices are closed. It needs a phone check before we publish hours.
+   (The same template also carries an undated "**May 19**: Due to flooding, the Public Health office
+   in Welland is closed until further notice" banner — **no year**, so its currency is unknowable
+   from the page.)
+
+3. **⚠ Two different postal codes for the SAME regional building, both first-party.** The office
+   detail page gives *"1815 Sir Isaac Brock Way, PO Box 344, Thorold, Ontario **L2V 3Z3**"*; the
+   Housing Services application-form PDFs give *"1815 Sir Isaac Brock Way P.O. Box 344, Thorold, ON
+   **L2V 4T7**"*; and the site footer gives *"1815 Sir Isaac Brock Way, Thorold, ON, **L2V 4T7**"*.
+   Both sides quoted. Most likely L2V 3Z3 is the PO-box code and L2V 4T7 the street code, but the
+   Region prints PO Box 344 with *both*. Unresolved — flag, do not guess.
+
+**Confirmed from Phase A and re-verified here:** the phones pair up — Fort Erie + Niagara Falls on
+905-354-3561, Port Colborne + Welland on 905-734-7975, St. Catharines alone on 905-641-9960.
+**Five counters, three phone lines, and seven of the twelve municipalities have no counter at all**
+(Grimsby, Lincoln, West Lincoln, Wainfleet, Pelham, Niagara-on-the-Lake, Thorold — the Thorold
+address is Administration, and its own page describes it as a Community Service Office in the
+summary table while the detail page offers only a phone number). **The entire west end — Grimsby,
+Lincoln, West Lincoln — has no counter**, and it is also in a different local calling area (Phase A).
+And every regional discretionary benefit is intaked at 234 Bunting Rd., St. Catharines.
+
+### Homelessness Prevention Programs — a per-municipality agency map, and a trusteeship — HIGH
+`/housing-homelessness/housing-programs/prevention-programs.aspx` — LOADED-OK (200, 12,967 B).
+- **What it is:** Region-funded eviction-prevention delivered by seven named agencies. Services,
+  verbatim: "Landlord and tenant education supports · **Referral to community legal services when
+  facing eviction** · Problem solving, mediation and conflict resolution · Energy and utility
+  assistance · Coordination with financial and employment supports · **Support with money management
+  (Targeted Voluntary Trusteeship)** · Help finding new housing options"
+  **"Targeted Voluntary Trusteeship"** is the item worth carrying: a Region-funded money-management
+  service is directly relevant to an adult with a cognitive or acquired-brain-injury disability
+  whose caregiver is asking "who can help him manage the rent?"
+- **The agency-by-municipality table, verbatim as published:**
+  | city / town | agency |
+  |---|---|
+  | Fort Erie | Salvation Army – Fort Erie Community and Family Services |
+  | Lincoln | **Community Care West Niagara** |
+  | Niagara Falls | **Project SHARE** |
+  | Port Colborne | **Port Cares** |
+  | St. Catharines | **Community Care of St. Catharines and Thorold** |
+  | St. Catharines | **The RAFT** |
+  | Welland | **The Hope Centre** |
+  ⚠ **Seven entries for twelve municipalities.** The table names *offices*, not catchments — two of
+  the agency NAMES carry a wider catchment than their table row ("Community Care **West Niagara**",
+  "Community Care of St. Catharines **and Thorold**"). **This is NOT evidence that Grimsby, West
+  Lincoln, Niagara-on-the-Lake, Pelham, Thorold and Wainfleet have no prevention agency** — it is
+  evidence the Region publishes offices by town. Each agency's own catchment must be read off its
+  own site before any absence is asserted here. Recorded as an open question, not an absence.
+- **`grep` results:** Project SHARE 0 · Port Cares 0 · The RAFT 0 · The Hope Centre 0 · Community
+  Care West Niagara 0 · Community Care of St. Catharines and Thorold 0. **All new local bodies.**
+- **Confidence: HIGH** for the Region's funding and the agency names (first-party funder page);
+  **catchments unverified** (I did not sweep the agencies' own sites — out of this modality's scope
+  and flagged for the provider-sweep modality).
+
+### Housing-focused emergency shelters — the funded list — HIGH (context, mostly not new rows)
+`/housing-homelessness/housing-programs/emergency-shelters.aspx` — LOADED-OK (200, 16,105 B).
+Access is **"Call 211 to connect with a local shelter"**; there is no direct intake number for the
+system. Published shelters: **Riordon Street Shelter** (29 Riordon St., St. Catharines,
+289-673-5634 — a *temporary* shelter "while a permanent location is established") · Salvation Army
+**Booth Centre** (184 Church St., St. Catharines, 905-684-7813, men) · **Southridge Shelter**
+(201 Glenridge Ave., St. Catharines, 905-682-2477) · **Summer Street Shelter** (5925 Summer St.,
+Niagara Falls, 289-673-5742) · **The Hope Centre** (Welland, 905-788-0744, "Men, women and
+families", private bedrooms) · **The RAFT** (17 Centre St., St. Catharines, 905-984-4365 — youth).
+No disability gate on any of them; carried here as routing context and because The Hope Centre and
+The RAFT recur across other silos.
+
+### Coordinated Access — the mechanism, and it names disability — HIGH (context)
+`/housing-homelessness/planning-research/coordinated-access/default.aspx` — LOADED-OK (200,
+22,293 B). Niagara runs a **By-Name List** under **Built for Zero Canada** (joined 2019), with a
+"**no wrong door**" approach. The Housing and Homelessness Action Plan's own action list includes,
+verbatim:
+> "Increasing access to low-barrier housing and supports for those experiencing chronic
+> homelessness, **especially for those experiencing developmental disability, mental health issues,
+> and / or addictions.**"
+Independent corroboration, from a planning document rather than a service page, that Niagara's
+supportive-housing stack is explicitly aimed at developmental disability. Full guide PDF at
+`/housing-homelessness/pdf/coordinated-access-guide.pdf`.
+
+### Accessibility office of the CMSM — MEDIUM-HIGH (a contact, not a benefit)
+`/living/accessibility/default.aspx` — LOADED-OK (200, 15,437 B).
+- **2024–2029 Multi-Year Accessibility Plan** under AODA/IASR (`/living/accessibility/multi-year-accessibility-plan.aspx`).
+- **Contact:** Accessibility Advisor, **905-980-6000 ext. 3252**, 1-800-263-7215,
+  **Bell relay 1-800-855-0511**. (Named individual on the page; prefer the role + extension, which
+  will outlive the name.)
+- Niagara Region has **adopted the Town of Oakville's Universal Design Standards** for its facilities.
+- **⚠ Live consultation, and a real service gap in it, verbatim:** "We want your input on the
+  availability of **accessible private taxis** in Niagara… **Niagara Region does not offer or provide
+  taxi services directly. We issue business licenses for taxis, including accessible taxis.**"
+  So accessible *taxi* supply in Niagara is a licensing matter, not a service — and the Region is
+  currently consulting because supply is in question. Survey at
+  `surveys.niagararegion.ca/s3/Accessible-Taxi-Use-in-Niagara`, deadline "**Monday, March 16**"
+  (**no year printed** — currency unknowable from the page).
+- **⚠ A typo on the page that will misdirect a caller:** the survey paragraph says "call
+  **905-988-6000** ext. 3252" while the contact block on the same page says "**905-980-6000** ext.
+  3252". Both sides quoted. **905-980-6000 is the Region's published main number** (site footer);
+  publish that one.

@@ -802,3 +802,53 @@ it: **any self-imposed cap — visits, pages, time, concurrency — is a truncat
 the hunt record beside the search ceiling.** A sweep bounded by the agent's own budget is
 indistinguishable from a converged one unless it says so, and "converged" is the word the
 critic's ≤2 bar is measured against.
+
+## 49. ⭐ THREE PROVINCIAL REGISTERS THE WAVE BELIEVED DID NOT EXIST — and the best one is per-county
+
+Three agents in three areas each concluded, correctly at their own grain, that the MCCSS
+provider list is unpublished. **All three were wrong in the same way: they searched for the
+register by the name of the PROGRAMME rather than by what the DATA is.**
+
+| register | grain | what it settles | caveat |
+|---|---|---|---|
+| **`dsontario.ca/funded-services`** | **BY COUNTY** | MCCSS-funded agencies — 19 under `London– Middlesex:` | the grain a wave actually needs, and nobody looked |
+| **`public-accounts-detailed-schedule-of-payments`** (data.ontario.ca; "Formerly Public Accounts: Volume 3") | recipient + **dollar amount** | found an Ottawa agency taking **$17,575,414** with zero mentions across 396 candidates | not named "transfer payment" — every dataset that IS so named returns `res: 0` |
+| licensed children's-residence register | licensee | 423 rows, 28 licences in one area | ⚠ **every expiry date is 2016–2017** — STRONG for corporate name, USELESS for currency |
+
+⚠ **And no single one of them enumerates the provider set.** Cross-referencing the licence
+register against the payments schedule in one area showed **12 licensees holding a licence but no
+direct transfer-payment agreement.** Every one of these is a **seed set, not a census**, and no
+absence may be asserted from any of them alone.
+
+**The rule: a register's absence UNDER THE NAME YOU EXPECT is not the register's absence.** Search
+the publisher's catalogue by what the data IS. And run `dsontario.ca/funded-services` per area —
+it is a province-wide instrument at exactly the right grain and it should be in the standing
+modality list, not rediscovered.
+
+## 50. AN 8% ADMINISTRATIVE FEE ON PASSPORT FUNDING, PUBLISHED NOWHERE THE FAMILY LOOKS
+
+**VON Middlesex-Elgin administers Passport funding at an 8% administrative fee** — stated on
+neither CSCN's site nor `passportfunding.ca`. Eight per cent off an allocation is a fact a family
+plans around, and it is invisible on every surface they would think to check.
+
+This is the policy-contradicts-the-page pattern (item 38) in its fourth shape: not a
+contradiction this time, but a **material term that exists only in the agreement layer**. It
+belongs with the measured sibling from Durham — a Passport broker charging a published **10%**
+fee while a different body is the actual agency, *one word apart, ten per cent of an allocation*.
+
+**The rule: for any programme where a THIRD PARTY administers someone else's money, look for the
+administrative fee explicitly.** It will not be on the programme page, and a family who does not
+know about it will budget wrong.
+
+## 51. A SELF-CORRECTION WORTH KEEPING: the ADP authorizer register exists for ONE class
+
+An agent wrote "no ADP authorizer register is published" — the standing wave-wide belief — and
+then corrected itself: **`communication_aids`'s CKAN CSV carries a `Device` column holding
+`Clinics` (43) and `Individual Authorizers` (45).** So the claim is right for twelve device
+classes and wrong for the thirteenth.
+
+⚠ **And the enumeration produced a compounding-disadvantage finding no search would give**: of
+4,908 vendor rows, **11 of 13 device classes have ZERO vendor anywhere in Middlesex County**, and
+**four municipalities have zero of ANY class — three of which also have no transit route.** That
+is what "enumerate a register; never grep it for the area name" buys: not just presence, but the
+shape of the absence.
