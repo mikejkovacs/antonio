@@ -687,9 +687,55 @@ enumeration exists in `/tmp/p13/` and is reproducible from the node ids in the h
 
 ---
 
+# PART 7 — the last unaccounted record, and it is a good one
+
+I checked my own work: of the **73** Ottawa records with no register name match, all but one are
+accounted for above (individually or inside a named group — the CBI/SE Health/Comfort Keepers
+private-pay block, the CRA/CMHC/VAC federal block, the Residential Services Homes block, the two
+francophone school boards, Carefor, Portia). **One was genuinely unaccounted, and it should not
+have been.**
+
+### The Dementia Society of Ottawa and Renfrew County — Support Groups — **NEW**
+- **What it is:** a published, recurring schedule of **free** dementia support groups, virtual
+  and in person, *"collaborative and led by a Dementia Care Coach and a peer support
+  volunteer."*
+- **Who runs it:** The Dementia Society of Ottawa and Renfrew County (charity).
+- **Which municipality:** City of Ottawa (2327 St Laurent Blvd Unit 500, K1G 4J8), with named
+  in-person sittings in **Kanata**, **Orléans** and at the Dementia Society Centre.
+- **Catchment:** `Area Served`, verbatim: **"Renfrew County ; Ottawa (City of)."**
+- **Disability hook (quoted):** **"Caregivers and persons supporting persons with dementia."**
+  ⚠ Note what that does and does not gate: **it gates on the caring relationship, not on the age
+  or diagnosis of the person cared for** — so it is in scope without needing a young-onset
+  argument, and it is in scope for the *caregiver*, who is this project's user.
+- **Ages:** none published.
+- **Cost:** **"None."**
+- **How to apply:** **"Register online."**
+- **The schedule, because the specificity is the value** — Caregiver Support Groups Tuesdays
+  1–3pm, Wednesdays (2nd and 4th of the month) 6:30–8:30pm, Thursdays 1–2pm · a **Long Term Care
+  and Retirement Home Support Group** 2nd Wednesday 2–3:30pm · a **Young Caregiver Support
+  Group** 3rd Thursday 6:30–8:30pm · a **Francophone Support Group in Orléans** 1st Wednesday
+  1–3pm · in-person monthly groups in Ottawa 10am–12 (Kanata 2nd Friday, Dementia Society Centre
+  3rd Wednesday).
+- **URLs:** `…displayService.aspx?id=192536` (LOADED-OK 200) · `dementiahelp.ca` published.
+- **Contact:** **613-523-4004 / 1-888-411-2067**, `info@dsorc.org`.
+- **Currency evidence:** record last completely updated **May 25, 2026**.
+- **Confidence:** high.
+- **⚠ Already carried? NO — AND NEITHER IS THE WHOLE CLASS.**
+  `grep -i "dementia society\|alzheimer society" data/local_resources.csv data/programs.csv`
+  returns **three hits and not one of them is an Alzheimer/Dementia Society row** — they are
+  `loc_yssn_streamlined_access`, `prog_project_lifesaver_simcoe` and `prog_peel_police_vpr`, all
+  of which merely mention dementia in passing. **The project carries no Alzheimer Society or
+  Dementia Society anywhere in Ontario.** That is a coverage observation well beyond this area
+  and worth handing to the census skill rather than burying in an Ottawa row.
+- **Modality + provenance:** node 10164 (Caregiver Support Services) — a node pass 1 *did* pull,
+  which means this was missed on a read rather than on a fetch. Recorded plainly.
+
+
+---
+
 # TALLY
 
-**NEW candidates surfaced by this modality: 33 bodies** (plus 3 depth additions and ~30
+**NEW candidates surfaced by this modality: 34 bodies** (plus 3 depth additions and ~30
 checked-and-excluded records recorded by name so they are not re-litigated).
 
 | grouping | bodies |
@@ -697,14 +743,14 @@ checked-and-excluded records recorded by name so they are not re-litigated).
 | Day programmes / community participation / supported living | 9 — BEING Studio · Ottawa Foyers Partage · OFP ComputerWise · Ottawa-Carleton Lifeskills · Sonshine Families · Main Street Community Services · Fostering Forever Friendships · Patro d'Ottawa (DD stream) · Journey House |
 | Sport, recreation and arts | 8 — Propeller Dance · SkiAbility Ottawa · Special Hockey Heroes · GleeCeptional · Happy Trails · The School of Dance "Connecting with Dance" · "Catch A Smile!" FISF · Social Network for Youth of Ottawa-Carleton |
 | Equipment, money and statutory rights | 3 — STRIDE G.A.P. · The War Amps CHAMP/JUMPStart *(national grain)* · Residential Placement Advisory Committee |
-| Health / rehab / mental health | 5 — Brain Injury Association of the Ottawa Valley · The Robin Easey Centre (TOH) · The Phoenix Network · Mental Illness Caregivers Association · CMHA Ottawa Dual Diagnosis *(depth)* |
+| Health / rehab / mental health | 6 — Dementia Society of Ottawa and Renfrew County (support groups) · Brain Injury Association of the Ottawa Valley · The Robin Easey Centre (TOH) · The Phoenix Network · Mental Illness Caregivers Association · CMHA Ottawa Dual Diagnosis *(depth)* |
 | Indigenous | 1 body, 3 records — Métis Nation of Ontario Ottawa (CSS · caregiver support · Aboriginal Healing and Wellness) |
 | Sensory / condition-specific | 2 — VOICE for Deaf and Hard of Hearing Children Ottawa Chapter · Canadian Council of the Blind Ottawa National Office |
 | Routing / umbrella | 2 — Coalition of Community Health and Resource Centres of Ottawa · Carefor *(strong LEAD, hook unestablished)* |
 | Education | 2 depth — CECCE Enfance en difficulté · CEPEO besoins particuliers |
 | From the LEAD pile, cleared by me | 1 — **O130 Kiwanis Club of Ottawa AKtion Clubs** |
 
-**Confidence:** high 14 · medium-high 8 · medium 8 · medium-low / LEAD 3.
+**Confidence:** high 15 · medium-high 8 · medium 8 · medium-low / LEAD 3.
 
 **Corroboration on single-witness SHIP proposals:** 34 total; **17 taken by me**, 17 by
 sub-agent A. Of my 17 — **4 CORROBORATED** (O320 TROtt, with a catchment correction · O324 Roger
