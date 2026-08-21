@@ -216,3 +216,63 @@ forbidden to spawn their own, both instructed to write files EARLY and re-save, 
   sitemap / robots / Wayback) and then to STOP.
 
 _(returns recorded at close)_
+
+---
+
+# ⚠ SELF-CORRECTION, caught mid-run and recorded rather than quietly fixed
+
+**Claim I made earlier in this file:** that `sa=area` ("areas served") was a genuine second
+taxonomy leg. **It is not, and I proved it against my own work.**
+
+The portal echoes the query back in a heading. A **valid topic search** renders
+`Searching for Assistive Devices` — **no quotation marks**. Every one of my `sa=area` runs renders
+`Searching for "Assistive Devices"` — **quoted**. Checked on `n35_area`, `n37_area`, `n34_area`,
+and on all ten of the extra leaves I swept afterwards. **`sa=area` does not accept `topicPath` at
+all: it silently degrades to an OR-matched keyword search on the topic's NAME**, which is the same
+failure mode I documented for an invalid topic id in §1.4.
+
+**Consequences, applied honestly:**
+- The **real** taxonomy enumeration is `sa=in` only. CNEO node sizes at `sa=in`: 88, 51, 27, 20,
+  31, 32, 134, 93, 34, 64.
+- The `sa=area` records are still real records and still legitimate finds — but as a **keyword
+  supplement**, never as taxonomy coverage. The brief's own rule applies: *drive the taxonomy for
+  coverage, treat keyword search as a supplement.*
+- **`Family Alliance Ontario`'s provenance line is corrected**: it came from a keyword match on
+  "Disability Associations", not from an areas-served taxonomy leg. The candidate stands (its own
+  record's Service Area(s) list names Ottawa); the route to it does not.
+- **The areas-served leg is therefore STILL UNSWEPT on this platform.** Bodies serving Ottawa from
+  outside it are reachable only by the `sa=area` radio in the real form, and I did not find a
+  parameter combination that carries a topic through it. **Recorded as an open gap, not as done.**
+
+**Second measurement worth carrying forward:** `sd=0` is NOT "any distance" in practice. The echoed
+heading reads **`Distance: 400km`** on `cneo-nceo.ca` and **`Distance: 500km`** on `211north.ca`.
+Both are wide enough to swamp an Ottawa sweep with Kingston/Belleville/Renfrew records — which is
+why every count in this file is geo-filtered from each record's own `var pos = {lat,lng}` marker,
+never from a place-name grep.
+
+---
+
+# The 211 taxonomy in FULL — enumerated for the first time, 22 categories
+
+`ajax-topics.php` was called for every top-level category on `cneo-nceo.ca`. The complete tree is
+**22 categories / ~140 leaves**: Abuse-assault (7) · ACB Communities (3) · Community programs (6) ·
+**Disabilities (10)** · Emergency-crisis (6) · Family services (7) · Financial aid-benefits (6) ·
+Food (9) · Francophone services (1) · Government-legal (7) · Health care (11) · Homelessness (4) ·
+Housing (4) · Indigenous Peoples (2) · Jobs-training (13) · LGBTQ2S+ (2) · Material goods (4) ·
+Mental health-addictions (11) · Newcomers (9) · Older adults (6) · **Services for Adults Autism (0
+— the live shell in §1.5)** · Youth (6).
+
+**Ten disability-adjacent leaves OUTSIDE the Disabilities category were then swept** at
+`sa=in&sd=25` (Ottawa-bounded): 74 Meals for Seniors / **People with Disabilities** · 101
+Supportive Housing (Semi-Independent) · 64 Camps · 361 School Readiness Programs · 67 Parent/Child
+Programs · 92 Transportation to Medical Appointments · 90 Home Support Programs · 116 Diversion
+Programs and Mental Health Related to Justice · 355 Homeless Respite · 68 Child Care.
+**413 distinct records; 81 names absent from the pass-1+2 corpus; ONE new candidate survived
+reading the eligibility prose** (OCHAP, §A of the findings file). Everything else was generic child
+care, retirement/seniors housing, private home-care agencies or homeless meals.
+
+**Node 74 deserves its own line because its NAME contains "People with Disabilities" and no prior
+pass touched it: it produced ZERO new disability candidates for Ottawa** (Aspira Bearbrook,
+Centre 507 Drop-In, Gloucester 50+ Centre — all seniors or homeless-meals bodies already known).
+A never-swept, disability-named node coming back empty of anything new **is convergence evidence**
+and is recorded as such.
