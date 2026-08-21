@@ -243,3 +243,114 @@ for anything shared.
   **EMPTY probes:** `sitemap_index.xml` → **404 / 32,979 b**; `wp-json/...` → **404 / 233,706 b**
   (Squarespace, not WordPress). ⚠ Both are fresh instances of the big-bodied-404 trap on a
   Squarespace host — **four measured in this run alone** (115,906 · 233,706 · 57,119 · 36,732 b).
+
+---
+
+# ══ SUB-AGENT B — RETURN, DECLARED IN FULL ══
+**`08_axes_sub_b.md`, 651 lines. Model named `opus` explicitly on the spawn. One level deep, no
+children (and it spawned none). ~60 tool calls · 83 tool uses reported · 1 WebSearch ·
+"I did NOT run out of search."** Full evidence in its file; this is the audit trail, not a
+substitute for it.
+
+## What I asked, and what came back
+
+### (1) The two unread Community Guides — ANSWER: **NO, for both**, on four independent legs
+**Neither North Middlesex nor Lucan Biddulph runs a "Can I Play Too?"-style recreation fee
+assistance programme. There is no local name because there is no local programme.** Not a
+fetch-and-grep null — four legs:
+- **NM's 2026 guide (32 pp, 75.4 MB)** and **LB's 2026 guide (28 pp)** read **page by page**,
+  including **8 image-only pages read visually.**
+- ⭐ **NM's own Recreation & Facilities Master Plan says it affirmatively:** *"financial assistance
+  programs are provided through the Municipality's **community partners and others such as the
+  YMCA and Canadian Tire Jumpstart**."* ⚠ **Found only via the Drupal media scan — it is NOT in the
+  sitemap.** The brief's ⭐ document-layer rule earned its place again.
+- **The County's own portal** (`familyinfo.ca`, healthline-fed, **not** a 211 host): *"This subsidy
+  is available for residents of **Municipality of Southwest Middlesex and Municipality of
+  Strathroy-Caradoc**."*
+- **The County's media layer, exhaustively enumerated — 2,460 files** — holds a Can I Play Too form
+  for **exactly those two municipalities and no others.**
+
+**⚠⚠ THREE DIFFERENT SETS OF NUMBERS — IT IS NOT ONE UNIFORM COUNTY PROGRAMME.** Correction-class,
+both sides quoted in its file:
+- **Strathroy-Caradoc: its web page says 50%, its own FORM says 75%** — plus **$500/child,
+  $1,000/family caps**, a **second programme ("Play It Forward")**, a **second funder (Dairy
+  Farmers of Ontario)**, and a **drop-out clawback clause.**
+- **Southwest Middlesex: 50% / $300 / $900**, and it **narrows to basketball, hockey and soccer.**
+- ⭐ **The disability hook is in ONE of them and not the other: S-C's form names ODSP as proof of
+  income; SWM's does not.**
+- **Middlesex Centre runs a SEPARATE "Affordable Access to Recreation Program"** — **$300/yr credit,
+  per household member, all ages** — ⚠ **with NO disability hook (LICO only, ODSP not named)**:
+  correctly filed as **routing knowledge, not a row.**
+
+⚠ **"Middlesex Supports Program" AS A NAME IS NOT CORROBORATED ANYWHERE** — 1,567-URL sitemap,
+2,460-file media store, both forms and one WebSearch all return zero. The **mechanism** is
+confirmed (*"with the assistance of the County of Middlesex"*). **Not refuted — the eSCRIBE POST
+leg was unrun** (its parameter names 500'd) **and, correctly, it did NOT record a GET zero as
+evidence**, per the brief's eSCRIBE trap. ⚠ **This bears directly on `05_news.md`'s "Middlesex
+Supports Program Funding Agreement" find, which quotes the name from a County agreement.** Both
+stand: the agreement uses the name; the public surfaces do not.
+
+### (2) ROT13 emails — **25 addresses decoded, and the decoder is PROVEN by the source itself**
+Mechanism: `data-mail-to="<rot13>"` with `/at/`→`@` and `/dot/`→`.`
+⭐ **Ground truth, which is what makes this safe to ship:** one element carries **both**
+`title="mailto:Communitynavigator@middlesex.ca"` **and** the encoded attribute — **the decode
+matches exactly.** That is a positive control, not an assumption.
+**The contacts I asked for, all `@middlesex.ca`:** `humanservices@` · `socialservices@` ·
+⚠ `socialserves@` (**a second, differently-spelled address, as published** — not a typo I should
+silently fix) · `benefits@` · `childcare@` · `outreach@` · `communitynavigator@` ·
+**accessibility: `cfinn@` and `dmakrakos@`** · **transit: `countyconnect@`**. Plus 15 partner
+addresses including **`info@nlslm.com`**.
+⚠ One artefact recorded rather than smoothed: `administration@connexontario.ca&aofc;` — **the
+publisher ROT13'd an `&nbsp;` along with the address.**
+⚠ **Method caveat, declared:** `tabs_create` and `preview_start` both returned **"Tab cap
+reached"** — the nine open browser tabs belong to sibling agents and **it did not hijack one**
+(correct; that is shared state). It decoded locally from served HTML instead, and **the embedded
+ground-truth `title` attribute substitutes for the live-DOM read.** ⚠ **This means every `@email`
+value floating in this area's corpus is now correctable — that is a real defect class closed.**
+
+### (3) Elgin-Oxford Legal Clinic — **CONFIRMED, and the finding is the SPLIT**
+Written up in full in `08_axes.md` above. Headlines: **`eolc.ca`** is the real domain
+(`elginoxfordlegalclinic.ca` is a **DNS failure**); the clinic names **all three Nations** in its
+own catchment sentence **and commits to meeting clients on each reserve by appointment**; it has a
+named **Indigenous Justice Coordinator (Sara George)**; **ODSP receipt = automatic financial
+qualification**; it **excludes criminal, family and refugee** law. **Middlesex/London go to NLSLM
+instead.** ⚠⚠ **LAO's own clinic register OMITS the three Nations from Elgin-Oxford's satellites
+while listing a First Nation satellite for a different clinic — so the schema can express it and
+this is a data gap in the funder's register, not a convention.** ⚠ **None of the three Nations'
+own sites links to the clinic** (all three `wp-json`-searched, all 200 with real bodies) — **the
+relationship is published by the clinic and by nobody else.**
+
+## ⭐⭐ A GENUINELY NEW TRAP CLASS, AND IT BELONGS IN THE WAVE'S SHARED LIST
+**⚠ THE NORTH MIDDLESEX GUIDE LETTER-SPACES ITS BODY TEXT** (a Canva export). The result is a
+**200, a complete body, fully readable by a human — and every keyword grep returns 0, including
+for words plainly visible on the page.** It is **not** a blocked 200, **not** a JS shell, and
+**not** an encoding failure. **A fetch-and-grep agent reports the document as empty and moves on.**
+Two companion traps from the same leg: **image-only PDF pages extract as an empty string**, and
+**Lucan's embedded images are JPEG2000, which `sips -Z` silently passes through under a `.png`
+name.** ⚠ **The countermeasure is the one the brief already implies and nobody had a reason to
+apply: read the pages VISUALLY when the text layer disagrees with what the document obviously is.**
+
+## Bonus corrections this leg produced (not asked for)
+- ⚠ **County Connect: Lucan Biddulph's January-2026 guide is ALREADY STALE** against the County's
+  **`Aug 17 new schedules and routes`** sheet — **Route 3 has DROPPED Southwold**; fares are **$5
+  (Routes 1–3)** and **$5–20 distance-based (Route 4)**; **no service on statutory/civic holidays**;
+  **two booking numbers (1-888-465-0783 for R1–3, 519-787-1055 for R4)**; and the Route 4 card/app
+  is **still "coming soon"** though the guide promised it for early 2026. ⭐ **The support-person
+  free fare is STRENGTHENED to "on all routes"** — which partially answers
+  `01_municipal_sub_transport.md`'s **F3** (no application/card/issuing body published).
+- ⚠ **Lucan Biddulph's LIVE `/community-guide` page still links `lucan-prod.middlesex.ca`, a
+  DNS-dead staging host, and serves the 2023 guide.** The 2026 guide exists **only** on a news
+  article. **Do not store the `/community-guide` URL as the guide.**
+- ⚠ **Community Navigator (County of Middlesex): THREE DIFFERENT PHONE NUMBERS across two
+  first-party pages.** Confidence HIGH on existence, **LOW on the number** — flagged, not resolved.
+
+## Its counts
+**HIGH ×6** — Can I Play Too's two-municipality scope · Middlesex Centre's programme **and its
+absence of a hook** · County Connect's support-person free fare · the North Middlesex verified
+absence · Elgin-Oxford's catchment · the clinic split.
+**MEDIUM ×1** — Community Navigator (the three-phone-number problem).
+**LEADS ×2** — Crest Support Services · Middlesex Family Connections.
+⛔ **Recall loss stated:** *"NM devotes a full guide page to `211southwest.ca`, and Elgin-Oxford
+lists it first on its Links page."* — i.e. **the municipality and the clinic both treat the banned
+index as the primary directory**, which is the sharpest statement of that cost anyone in this area
+has produced.
