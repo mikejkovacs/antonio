@@ -6,7 +6,7 @@ the Toronto retro nearly did the same work twice off a stale "what is left" line
 is updated as things land, and **anything it claims is checked against `data/` before being
 acted on.**
 
-Last updated: 2026-08-21.
+Last updated: 2026-08-21 (Phase A shipped to `data/`; Ottawa pass 1 complete).
 
 ---
 
@@ -17,9 +17,9 @@ Last updated: 2026-08-21.
 | **Step 0 — cross-surface check** | ✅ DONE + committed (`8199bb6`). Four joins in `validate_data.py`, `service_system_role` column, 6 negative probes in `regenerate_artifacts.sh`. Store-only (core + all slices byte-identical). |
 | **Local prep** | ✅ DONE. `ssm_city` area shape + `AREA_NAME_ALIASES` (`c57ecc1`) · Ajax short-name exemption + step-0 findings (`2fa1a1c`) · paired-probe harness guard (`0e15398`) · finder/critic/axis briefs (`43fdad1` and before). |
 | **South Simcoe home-care gap** | ✅ FIXED (`268670f`) — the one real defect step 0 surfaced. |
-| **Phase A — geography** | ✅ RESEARCHED, all five areas, committed under `notes/w1_pool/<area>/00_phase_a.md`. ⏳ **NOT YET WRITTEN TO `data/geography_crosswalk.csv`.** |
-| **Phase B — finders** | ⏳ Ottawa in flight (01 municipal · 02 211index · 04 provlocal · 05 news · 06 snowball, all Sonnet-5). NOT started: Ottawa 03/07/08–10; all of Durham, Waterloo, London, Niagara. |
-| **Phase B2 — critics** | ⏳ not started (brief written) |
+| **Phase A — geography** | ✅ **DONE AND IN `data/`** (`4fce1c8`). 37 municipalities, `covered=true`, five slices rendering, coverage prose updated in three places, 11 aliases dropped with reasons, 9 ambiguous tokens dispositioned (6 resolved by declaration, 3 dropped at source) → **ambiguous drops nine → ZERO**. Fixtures 73 → 109. |
+| **Phase B — finders** | **Ottawa PASS 1 COMPLETE** — all ten modalities landed (01 municipal · 02 211index · 03 cmsm · 04 provlocal · 05 news · 06 snowball · 07 browser · 08/09/10 axes), Sonnet-5 throughout, models named on every spawn. Register being built. **Durham · Waterloo · London · Niagara: `01_municipal` running on OPUS** (the comparison arm); their other nine modalities not started. |
+| **Phase B2 — critics** | ⏳ not started (brief written). Gated on a FROZEN register per area. |
 | **Phases C–H, grid, scenarios, gate, ship** | ⏳ not started |
 
 ## The gate is a STOP POINT and has not been requested
@@ -27,6 +27,27 @@ Last updated: 2026-08-21.
 No paid run has been launched. **W1's gate cannot have a full arm** — compact measured at
 **737,120 tokens** today and lands near 1.06M after five areas, past Sonnet's window. The
 control is `--context-mode wave` with `--wave-areas` re-derived at run time.
+
+## What Ottawa's pass 1 already changed, and must not be re-found
+
+- **The OC Transpo "closed since April 8" banner is DEAD HTML inside an unrendered comment** —
+  settled independently by two modalities, and the Rideau Centre service centre is open. That
+  governed the only in-person channel for setting up a discounted transit pass.
+- **Para Transpo's eligibility APPLICATION is contracted to Lifemark Health Group**, not handled
+  by OC Transpo — a wrong-door the geography pass did not surface.
+- **Ottawa's vulnerable-person registry is PAID** ($129.99/yr, MedicAlert Connect Protect via
+  Ottawa Police) where Toronto, Peel, York, Barrie and Mississauga all run free ones. The cost
+  difference is the whole value of the row.
+- **Two EDIT candidates found, not new rows:** `loc_karis` explicitly defers Ottawa until
+  onboarding; `loc_cwsds_passport`'s catchment omits Waterloo.
+- **`ottawa.cioc.ca` is DEAD** and 211ontario.ca / 211north.ca / cneo-nceo.ca /
+  connectingottawa.com are **skins over ONE backend** (identical 8-digit record ids), while
+  `champlainhealthline.ca` is a genuinely separate platform with a finer taxonomy.
+- **`02_211index` ran out of WebSearch at 200/200** and said so. That modality binds every time.
+- **Ottawa's Residential Services Homes (domiciliary hostels) subsidy is not in Layer 1** even
+  though Hamilton's equivalent is — a standing grid cell.
+- ⚠ **Edgewood Care Centre closes 30 September 2026** — a 100+ resident licensed disability care
+  home. Today is 21 August: it has NOT closed. Anything written must read true in both windows.
 
 ## Facts a resuming session must not re-derive
 
