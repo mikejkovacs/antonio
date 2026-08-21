@@ -177,3 +177,30 @@ Namespaced to `/tmp/p13/` (never bare `/tmp`), per the shared-sibling rule: `fet
 `extract.py` (listing parser, repeater-aware), `rec.py` (record-detail parser), `nodes.json`,
 `recs.json`, `records.json`, `ship34.txt`, `leadpile.txt`, and the raw `n_*.html` / `n2_*.html` /
 `d_*.html` / `s_*.html` captures.
+
+## One named pass-1 budget casualty, re-checked — and it turns out it was ALREADY resolved
+
+`02_211index` named three casualties of hitting the 200/200 ceiling, the third being **Down
+Syndrome Association – National Capital Region**, which it *"could not independently re-verify
+beyond the original index listing, left at medium/lower confidence."* I re-checked it, and then
+checked the register before claiming anything:
+
+- `https://dsancr.com/` **LOADED-OK 200, 14,870b** (curl -L + browser UA). Body carries a live
+  bilingual events calendar: **GO21 Walk, Saturday September 19 2026, Andrew Haydon Park, 3127
+  Carling Ave** and **AGM, Wednesday September 23 2026, at Andrew Fleck Child Care Services** —
+  a dated first-party artifact, and it also names a **Play Group / Groupe de jeu** programme.
+- `https://www.dsancr.ca/` and `https://www.downsyndromeottawa.ca/` — **curl exit 000, neither
+  resolves.** The live domain is the **`.com`**.
+- ⚠ `https://dsancr.com/wp-json/wp/v2/pages` returned **HTTP 200 with 14,871 bytes of HTML**, not
+  JSON — the site is not WordPress and the REST path silently serves the front page. Another
+  variant of the misleading-200 worth logging: a `wp-json` 200 that is simply the site's own
+  index page.
+
+**But the register already had this**, and I checked before writing a claim about it: **O118's
+`urls` field already carries `https://dsancr.com/` with "Sept 2026 events listed live", its
+`currency_evidence` already reads "Live events calendar shows AGM dated 2026-09-23 at a named
+venue", and its `confidence` is already `high` with disposition `SHIP`** — because
+`06_snowball`'s SEAC sub-agent reached it independently and found it on **four** separate
+SEAC/CCES rosters. So `02_211index`'s self-reported casualty was covered by another modality and
+the consolidation captured it. **Recorded as a third-time re-confirmation, not as a new find** —
+the cheap check came first, not last.
