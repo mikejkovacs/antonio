@@ -412,3 +412,30 @@ stands and was not re-run.
 5. **A 403 at a site's apex does not mean the site is blocked** — `ochap.ca/` and `http://ochap.ca/`
    both 403, while `ochap.ca/nanny-goat-hill-nursery/` and three `/web/…` pages all return 200 with
    full prose.
+
+---
+
+# GAP 4 — the sitemap blind spot, QUANTIFIED for the first time
+
+The gap says `ottawa.ca` hides whole sections behind `?page=NNNNNNN` URLs absent from
+`sitemap.xml`, so sitemap ∪ nav-crawl is the enumeration. **Here is the size of that hole.**
+
+From the resumed crawl's own state file (`seen` ∪ `queue`):
+- **771 distinct `ottawa.ca/en/…` URLs** known to the crawl across the six seeded service trees.
+- **105 of them are `?page=NNNNNNN` query-string nodes** — **absent from `sitemap.xml` by
+  construction**, since the sitemap indexes leaf transaction nodes only (pass 2 measured
+  `family-and-social-services` = 23 sitemap URLs against `city-hall` = 729).
+- **All 105 are absent from the entire pass-1 + pass-2 corpus** — not one is mentioned in
+  `ottawa_pool.csv`, any `findings/*.md`, or `00_phase_a.md`.
+- By section: `living-ottawa` **46** · `parking-roads-and-travel` **29** ·
+  `family-and-social-services` **23** · `health-and-public-safety` **7**.
+
+The `family-and-social-services` 23 are the load-bearing ones — they include the whole
+`apply-financial-assistance` sub-tree (**EHSS**, **ODSP**, **ACSD**, Home Support Services,
+Residential Services Homes, LICO estimator, Funerals) reachable **only** by query string, plus the
+Community Safety and Well-Being plan's priority pages and the child-care fee-subsidy tree.
+**Most of those destinations are already in the register via other modalities** (EHSS is at 6
+register hits; the tax deferral at 4) — which is the honest reading: **the sitemap gap is real and
+large, but the other modalities have largely compensated for it.** The one thing it hid that
+nothing else caught is the **Tenant Support Registry** (findings §A2), and that came from
+`living-ottawa`, not from `family-and-social-services`.
