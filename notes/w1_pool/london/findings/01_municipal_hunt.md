@@ -174,3 +174,41 @@ So the correction to Phase A now rests on **two independent measurements, on dif
 *Two mid-task relays I sent it:* (1) a **correction to my own brief** — I had told it the OPP polices all eight, and **Strathroy-Caradoc has its own municipal police service**, so the registry body differs and policing should be verified per municipality rather than assumed; plus the real sitemap-sourced County accessibility paths, including the Accessibility Advisory Committee **Terms of Reference** (note the typo `accessiblity` is in the genuine URL) as the document most likely to enumerate which municipalities are party to the joint plan. (2) The framing fact that **the City of London runs a s.319 deferral programme that appears nowhere on its own 3,570-URL website** — so in this area "not on the website" demonstrably does not mean "does not exist", which raises the value of its council-minutes leg and supports a "phone your office and ask" answer over a "you don't have this" answer.
 
 *Status:* **still running at the time of writing.** Its file at `findings/01_municipal_sub_eight.md` was on disk and growing (43 KB) throughout, so the early-write discipline propagated and its work is recoverable regardless of how it ends. **Per the brief, its output is to be read from disk, not inferred from any final message.**
+
+---
+
+## ⚠ TOOLING FACT 6 — a scanned image PDF on a municipal site can be read with NOTHING INSTALLED, on macOS
+
+The brief covers PDFs that `pypdf` can extract. It does not cover the case that blocked me: **a scanned image PDF, where `pypdf` reports 2 pages and exactly 1 extractable character**, and every text-extraction route returns nothing. `tesseract`, `ocrmypdf` and `pytesseract` are all **absent** on this machine, and installing them was not appropriate.
+
+**macOS ships the Vision framework, and it is reachable from a 13-line Swift script with no dependencies:**
+```
+sips -s format png --out page1.png file.pdf        # renders page 1 only
+swift ocr.swift page1.png                          # VNRecognizeTextRequest, .accurate
+```
+```swift
+import Vision
+import AppKit
+import Foundation
+let args = CommandLine.arguments
+guard args.count > 1, let img = NSImage(contentsOfFile: args[1]),
+      let cg = img.cgImage(forProposedRect: nil, context: nil, hints: nil) else { print("NOIMG"); exit(1) }
+let req = VNRecognizeTextRequest { r, _ in
+  guard let obs = r.results as? [VNRecognizedTextObservation] else { return }
+  for o in obs { if let t = o.topCandidates(1).first { print(t.string) } }
+}
+req.recognitionLevel = .accurate
+req.usesLanguageCorrection = true
+try? VNImageRequestHandler(cgImage: cg, options: [:]).perform([req])
+```
+Two gotchas that cost me a call each:
+- **`import Vision, AppKit, Foundation` on one line does not compile in Swift** — each import needs its own line.
+- **`sips` renders only page 1 of a multi-page PDF.** For later pages, split first with `pypdf` (`PdfWriter().add_page(reader.pages[1])`) and run `sips` on the one-page file. **Page 2 is where the answer was** — page 1 was an unsigned marketing letter and **page 2's consent form carried the business's actual name**.
+- `timeout` is not present on macOS by default (`command not found`); use the Bash tool's own timeout parameter instead.
+
+**Result:** this turned the single blocked artifact on my surfaces into a full finding — and **overturned my own inference about it.** I had reasoned that because the County links it as "Dental Hygiene" immediately beside VON's transportation letter, both filed in the same month, it was *"a **VON** dental hygiene service."* **It is not VON.** It is **CMS Dental Hygiene Services**, an independent Registered Dental Hygienist in private practice. **The adjacency was the whole basis of the inference and the inference was wrong** — a clean illustration of why the brief insists a page that exists is not evidence of what it contains. It survived only because I recorded it as a LEAD with "I could not read it and I am not guessing at its contents" rather than writing the plausible version.
+
+## Updated counts
+- **My own WebSearch count: still 0.** Everything on my three surfaces came from direct URL probing, four sitemap enumerations, PDF extraction and OCR.
+- **My own tool-call count: approximately 60** (up from the ~45 recorded above, after the accordion re-read, the County directory extraction, the OCR work and the corrections).
+- **Whole-tree WebSearch: 8 (sub-agent 1) + sub-agent 2's count as declared in its own file + 0 (me).** **No agent in this tree ran out of search.**
