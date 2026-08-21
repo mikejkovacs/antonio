@@ -333,3 +333,180 @@ different answers and only one of them is true. MMAH announced the allocations o
 and a **2027-28 planning allocation of $9,714,200** is already named.
 ⚠ Note also **"Housing Support Services $230,000 → $0"** with the Region's own gloss *"(alternate
 funding source being used)"* — a zero that is NOT a cut. Do not read the table's zeros as endings.
+
+---
+
+# 4. ⚠⚠ TIME-CRITICAL — NT+ SPECIALIZED TRANSIT IS RE-CERTIFYING ITS ENTIRE USER BASE, DEADLINE 30 AUGUST 2026
+
+**This is nine days away and it is the second time-critical item in this area.** It was found in a
+*lower-tier* municipal committee's minutes, not on any transit page.
+
+**Source:** Town of Fort Erie **Accessibility Advisory Committee, minutes of Tuesday 30 June 2026**,
+item **10.2 Specialized Transit**. `https://pub-forterie.escribemeetings.com/FileStream.ashx?DocumentId=36841`
+— LOADED-OK (11 pages, extracted with pypdf 2026-08-21). The speaker is **Lori Brant, the Committee
+Chair**, reporting on a notice she received as a specialized-transit user. Verbatim:
+
+> "Lori advised that she has received notification that she needs to **reapply for the specialized
+> transit and also to resubmit a doctor's note**. She advised that the form also asked **if she needs
+> help never, sometimes or only in winter** and she has concerns about **how they seem to be pushing
+> people on to the conventional transit/micro transit buses**. **There is only the ability to ask for
+> an appeal once.** It also stated that **you should expect to be on the specialized transit 75
+> minutes ahead of time to guarantee you reach your destination in time** (i.e. if doctor appointment
+> is at 10:00 a.m. you would have to leave at 8:45 a.m.) … **Lori advised that the notification
+> stated that if you do not reapply by August 30, 2026, you are off the program.** Dennis questioned
+> what qualifications someone would have to deny an application. Lori advised that with her electric
+> chair, **she may only qualify for rides in the winter**. … Dey noted that **there is also a charge
+> by the doctor for a letter**, which would be an additional burden if a new letter is required."
+
+## What this means, and why it belongs in a row
+
+1. **Existing NT+ specialized-transit customers across Niagara are being re-certified**, with a fresh
+   physician's letter required, and the notice states that **non-response by 30 August 2026 removes
+   you from the programme**. A caregiver whose relative uses NT+ needs to know this *this week*.
+2. **The eligibility model is changing from a single yes/no to a graded one** — "never, sometimes or
+   only in winter" is *conditional* and *seasonal* eligibility, and the Chair's own reading is that
+   an electric-wheelchair user "may only qualify for rides in the winter." This lines up exactly with
+   the Voyago extension memo's stated purpose: *"the extension period allows staff to refine those
+   standards into requirements that are operationally achievable."*
+3. **"Only the ability to ask for an appeal once"** sits against the appeal right Phase A established
+   first-party from NT+'s own appeal form (free, within 60 calendar days, three-member panel).
+   ⚠ **Both sides quoted, per the correction rule.** *We carry (Phase A, from
+   `niagara-transit-plus-specialized-eligibility-decision-appeal-form.pdf`, published 28 Apr 2026):*
+   an appeal within 60 days of the decision letter on three named grounds. *The source here says:*
+   one appeal only. These are **not necessarily in conflict** — "once per decision" and "within 60
+   days" can both be true — and I am **not** recording this as a correction. It is a **question for
+   Phase B to settle with NT+ directly**, and until then the published 60-day appeal right stands.
+4. **The 75-minute lead time** is an operational number that does not appear on nrtransit.ca. Phase A
+   has "up to 60 minutes travel time" and a "15-minute pick-up window" from the transit page — 60 + 15
+   = 75, so this is most likely the two published numbers added together and presented to customers as
+   one planning rule. Worth carrying **as the customer-facing version**: *plan to be ready 75 minutes
+   before your appointment.*
+
+## ⚠⚠ THE PHRASING THAT SURVIVES ITS DATE
+
+The 30 August 2026 date passes in nine days. **Write:**
+
+> "Niagara Transit Plus is re-certifying its specialized-transit customers: existing riders were sent
+> a re-application form requiring a new letter from their doctor. **The notices went out with a
+> 30 August 2026 return date.** If you use NT+ and have not returned the form, phone
+> **1-833-678-5463, option 1** or email **applications@niagaratransit.ca** straight away — do not
+> assume your account is still active."
+
+**Never write** "the deadline has passed and you are off the programme" — the minutes report what a
+notice said, not what NT+ did to non-responders, and nothing in the record says the service was
+actually withdrawn from anyone. **Refresh trigger: 2026-09-08**, method = phone NT+ on
+1-833-678-5463 option 1 and ask (a) whether the re-certification is complete, (b) what happens to a
+customer who missed the date, and (c) whether "winter-only" conditional eligibility is now being
+issued.
+
+- **Confidence:** **HIGH** that a mass re-certification with a physician's-letter requirement is
+  under way and that customers were told 30 August 2026 — it is a signed, adopted minute of a
+  statutory municipal committee, reported by a named Chair who is herself a user.
+  **MEDIUM** on the exact terms, and the minutes say so themselves: *"Lori will send a copy of the
+  letter she received in order to verify the details."* **The letter itself was not in the record and
+  I could not obtain it.** Say the confidence out loud in any row that carries this.
+- **Already carried?** `grep -i 'recertif\|reapply' data/local_resources.csv data/programs.csv` → 0 hits. **NEW.**
+
+---
+
+# 5. Other finds from the LOWER-TIER councils
+
+### ⭐ StopGap Ramp Foundation programmes — running in NOTL, STARTING in Niagara Falls, and in Fort Erie
+- **What it is:** the StopGap Foundation's free custom-built portable **wheelchair ramps** for
+  single-step storefronts and community buildings, run as a municipal round of applications.
+- **Who runs it:** the StopGap Foundation (charity) delivering through each municipality's
+  Accessibility Advisory Committee / accessibility staff.
+- **Which municipalities — three of the twelve, at three different stages, all in one paragraph:**
+  verbatim, Fort Erie AAC minutes **30 June 2026**, item 9.6 "StopGap Ramp Foundation Wait List":
+  > "**Niagara-on-the-Lake has begun a second round of applications** and have included the ramp for
+  > Ridgeway Osteopathy. Measurements and pictures have been sent to StopGap Foundation for inclusion
+  > in the second round. **Niagara Falls is preparing to begin their program** and have reached out
+  > for use of a ramp for a promotional video. **St. John's Stevensville United Church** is lending
+  > one of their ramps for the video."
+- **Disability hook:** the whole programme is single-step barrier removal for wheelchair and mobility-
+  device users. It benefits disabled residents by making local premises enterable; the *applicant* is
+  the business or building owner, so **it is an access programme, not a benefit a family applies for**
+  — flag it that way rather than as something a caregiver can claim.
+- **Currency evidence:** dated 30 June 2026 minutes, with a live second round in NOTL and a programme
+  in preparation in Niagara Falls.
+- **Confidence:** **medium-high** — the existence and stage of all three are stated first-party in an
+  adopted minute, but no municipal application page was loaded. Phase B should find NOTL's and
+  Niagara Falls' own StopGap pages before this ships.
+- **Already carried?** `grep -i 'stopgap' data/local_resources.csv data/programs.csv` → 0 hits. **NEW.**
+
+### ✅ VERIFIED ABSENCE — Fort Erie declined the Hidden Disabilities Sunflower programme
+- **Grain:** one municipality (Fort Erie), decided by its statutory Accessibility Advisory Committee.
+- **Method:** first-party adopted minutes, not a failed fetch.
+- **Source:** Fort Erie AAC minutes **30 June 2026**, item 9.13. Verbatim: *"Bev advised that the
+  **corporate membership for the program starts at $3,000**. **Committee members agreed that this cost
+  would be too much** for something that may not be widely used **as we do not run the transit
+  program** and suggested that **perhaps it could be a regional initiative**. The AAC will keep an eye
+  on those municipalities that have the program."*
+- **What to say to a family:** there is **no Hidden Disabilities Sunflower scheme in Fort Erie**, and
+  the town has pointed at Niagara Region as the right level for one. ⚠ **Do not generalise this to the
+  other eleven** — the same minutes record Waterloo, Ajax, Burlington, Belleville and Ontario Northland
+  positions, so the programme is spreading in Ontario and another Niagara municipality may well have it.
+- **Refresh trigger:** none dated; re-check if the Region's AAC ever regains quorum.
+
+### The Fort Erie AAC is the most active accessibility body in the area — and the Region's is the least
+- **Fort Erie's AAC meets MONTHLY** and its minutes carry real casework: accessible parking at the
+  Stevensville Post Office (a new space, hashed-out access aisle and drop curb, installed by June 2026),
+  speed-bump and pedestrian-crossing accessibility, accessible portable washrooms at the Grove,
+  a facility-by-facility 2026 remediation workplan (Crystal Beach Waterfront Playground grab bars,
+  Leisureplex soap dispensers, Waverly Beach lever handles, Gibson Centre entrance lip, Stevensville
+  Memorial Hall automatic door, Ott Road Park washroom lips), and escalations to the Hockey Hall of
+  Fame and the Niagara Parks Commission's zipline operator over refused accessible service.
+  2026 meetings: 27 Jan · 24 Feb · 31 Mar · 28 Apr · 2 Jun · 30 Jun · **next 29 Sept 2026**.
+  Staff resource: **Bev Bradnam, Manager of Corporate and Community Initiatives**; Chair **Lori Brant**.
+- **⚠ By contrast the NIAGARA REGION Accessibility Advisory Committee is barely functioning**, and this
+  is corroborated from two independent silos:
+  - Region's own minutes **AAC 1-2026, 24 February 2026**: *"as a quorum for the meeting had not been
+    achieved within thirty (30) minutes after the time set for the meeting … the meeting would stand
+    adjourned."* — **the meeting never happened.**
+  - Region's own minutes **AAC 2-2026, 26 May 2026**: *"Committee Chair Bateman announced that
+    **quorum had been lost**; therefore, the meeting was adjourned."* — **collapsed mid-item.**
+  - And from the other side, Fort Erie AAC minutes 30 June 2026 item 9.1: *"Bev advised that **the last
+    several Regional AAC meetings did not have quorum**."*
+  **Only 2 Regional AAC meetings were held in all of 2026** (24 Feb, 26 May; next 21 Jul 2026) against
+  Fort Erie's six. **Practical consequence for a row:** for an accessibility complaint or an
+  accommodation request in Niagara, the *municipal* committee is the live door, not the regional one.
+
+### Niagara Region Accessible Taxi Survey — an initiative, not yet a programme
+Region AAC, 26 May 2026, verbatim: *"Tammy Dumas, Accessibility Advisor, provided an update respecting
+the **Niagara Region Accessible Taxi Survey conducted from March 3 to March 16, 2026**. She advised
+that, **as a result of the low response rate, the Region would be conducting another survey**."*
+The Region's MYAP names *"accessible taxi use"* as a Transportation priority area, with *"Business
+licencing presentation and discussion with Niagara Region AAC"* as the action.
+⚠ **There is no accessible-taxi subsidy or scrip programme in Niagara to report** — this is
+consultation about *licensing* accessible taxis, and it has stalled on a low survey response. Say so
+plainly rather than leaving a family to infer one exists. **Refresh trigger: 2027-03-01.**
+
+### Region's Accessibility office — the working contact, from the agenda's own header
+`https://pub-niagararegion.escribemeetings.com/FileStream.ashx?DocumentId=49876` (AAC agenda,
+26 May 2026), verbatim header: *"If you require any accommodations for a disability in order to attend
+or participate in meetings or events, please contact the **Accessibility Advisor at 905-980-6000 ext.
+3252 (office), 289-929-8376 (cellphone) or accessibility@niagararegion.ca (email)**."*
+**Tammy Dumas, Accessibility Advisor**, Office of the Deputy CAO, 1815 Sir Isaac Brock Way, Thorold,
+ON L2V 4T7. (03_cmsm already carries an accessibility-office contact at MEDIUM-HIGH; **the cellphone
+289-929-8376 and ext. 3252 are the additions**.)
+
+### ⚠⚠ AN OPS WARNING FOR EVERY NIAGARA REGION URL WE ARE ABOUT TO STORE
+Region AAC memorandum **AAC-C 1-2026**, 24 February 2026, verbatim:
+> "Niagara Region's **2025 AODA compliance report was submitted to the Province on December 19, 2025**.
+> In this report, the Region reported compliance with the requirements of the Customer Service,
+> Employment, Design of Public Spaces and Transportation standards. **Non-compliance was reported on
+> the Information and Communication standard; specifically, non-conformance to the Web Content
+> Accessibility Guidelines (WCAG) 2.0 AA. The Region also reported non-compliance with this standard
+> in 2023.**"
+and, from the MYAP status deck: **"New corporate website in development."**
+
+Two consequences, both practical:
+1. **niagararegion.ca is being replaced.** Every `/<section>/default.aspx` URL this sweep is about to
+   store is on a site with a rebuild in flight — and the finder brief's own rule applies: *after a site
+   relaunch a 404 means "URL moved" until proven otherwise, never "programme ended."* **Schedule a
+   Niagara URL re-verification pass; refresh trigger 2027-01-01.** This is also the likeliest future
+   cause of the fake-200 behaviour Phase A measured on that host.
+2. The Region has now reported **web accessibility non-compliance twice, in 2023 and 2025**. A
+   caregiver using a screen reader on niagararegion.ca is, by the Region's own admission to the
+   province, not getting a conformant page. That is worth knowing before we route anyone there as the
+   only option.

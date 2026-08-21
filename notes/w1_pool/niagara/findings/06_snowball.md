@@ -341,3 +341,252 @@ lead promoted to a candidate, not a re-report.
   are different claims.
 - **Already carried?** 0 hits.
 
+### ⭐⭐ NTEC Regional Respite Program — **it serves only SIX of the twelve municipalities, and the page says so**
+`02_211index.md` found this body through the healthline and marked it **medium**, writing in its
+own words: *"I did not read its full eligibility prose."* **I read it, first-party, and the
+eligibility prose contains a per-municipality catchment that no regional page states.** This is
+the single most valuable thing I found.
+- **What it is:** a **weekend overnight + Saturday day + summer weekday respite centre** for
+  children and youth with disabilities.
+- **Who runs it:** Niagara Training & Employment Agency Inc. (NTEC) — charity; the alliance
+  partner of Niagara Support Services since 1997, sharing one head office
+- **Which municipality/municipalities — QUOTED, and this is the finding:**
+  > *"**Admission Criteria** — Ages 5–17.5 with a diagnosis from a medical professional · **No
+  > other respite supports are being utilized** · **Resides in Fort Erie, Niagara Falls, Pelham,
+  > Port Colborne, Thorold, or Welland**"*
+  ⚠ **SIX of twelve. The other six are EXCLUDED: Grimsby · Lincoln · West Lincoln ·
+  Niagara-on-the-Lake · St. Catharines · Wainfleet.** A St. Catharines family — the largest
+  municipality in the region — cannot use it. **Nothing anywhere else in this sweep says this**,
+  and a row written as "Niagara" would be wrong for half the area's population.
+- ⚠ **And read the SECOND exclusion, which is easy to skim past:** *"**No other respite supports
+  are being utilized.**"* A family already receiving respite through Bethesda, a Community Living
+  agency or Passport-funded respite **does not qualify**. This is the class of trap the brief
+  measures — eligibility prose read only far enough to confirm relevance.
+- **Catchment (the operator's own framing):** *"Located in **Niagara Falls, Ontario**"*; and the
+  footer, *"NTEC has been in Niagara for 50 years… throughout the region."*
+- **Disability hook (quoted):** *"enhancing the lives of children, youth and their families through
+  our unique and inclusive **Respite** program… **Staff are trained to support highly complex
+  needs**"*; admission requires *"a diagnosis from a medical professional."*
+- **Ages (quoted):** **5 – 17.5**
+- **Cost / value — published, which is rare (quoted):** *"**Friday – Sunday $100.00** · **Saturday
+  day support – $50.00** · **Summer camp – $50.00/day**"*
+- **Schedule (quoted):** *"**Friday to Sunday overnight respite & Saturday day support is available
+  throughout the year** · **Monday to Friday summer camp day support is available in July &
+  August**"*
+- **Facility, quoted (this is what a parent actually wants to know):** *"Inclusive, safe space ·
+  **Wheelchair accessible** · Movie/relaxation room · **Sensory room** · Outdoor playground with
+  bikes, basketball nets, swings… · Community outings · **Large indoor gymnasium with swings,
+  trampolines and obstacle courses**"*
+- **How to apply (quoted):** *"**All referrals are processed through our partnership with Contact
+  Niagara** — info@contactniagara.org · **905-684-3407**"*; programme contact *"Dessaree Cope –
+  **Supervisor of Children's Services** · **905-384-3125**"*
+- **URLs:** parent `https://ntec-nss.com/` — **LOADED-OK** (200, 37,377 B);
+  child `https://ntec-nss.com/ntec/children/` — **LOADED-OK** (200, 50,981 B, real body).
+  Enumerated via `https://ntec-nss.com/wp-json/wp/v2/pages?per_page=100` — **LOADED-OK**, 28 pages.
+- **Contact:** programme **905-384-3125**; head office **120 Canby Street, P.O. Box 190, Port
+  Robinson, ON L0S 1K0**, **905-384-1172**, adminservices@ntec-nss.com / nssinfo@ntec-nss.com
+- **Currency evidence:** the page's wp-json `modified` is **2026-06-12**, and every page on the
+  site carries **"Copyright © 2026"**. The site was substantially rewritten in **June 2026** (all
+  28 pages stamped 2026-06-03 → 2026-06-26) — first-party, dated, ten weeks old.
+- **Confidence:** **HIGH.**
+- ⚠ **CONTACT DISCREPANCY, both sides quoted** (brief's rule): `02_211index.md` records, from the
+  healthline, *"Donald L Reilly Centre, 3470 Sinnicks Ave, L2J 2G4 · 905-384-9491."* **NTEC's own
+  page publishes neither** — it gives only "Located in Niagara Falls" and **905-384-3125**. I did
+  **not** find the Sinnicks Avenue address on any first-party NTEC page. **Both numbers may be
+  live (a supervisor line and a site line); do not overwrite one with the other, and do not
+  publish the healthline address as first-party.**
+- **Modality + provenance:** snowball — Community Living Fort Erie's partner list named *"Niagara
+  Training & Employment Agency (N-TEC)"* → `ntec-nss.com` → wp-json enumeration → `/ntec/children/`.
+- **Already carried?** `grep -i 'Regional Respite' data/` → **2 hits, both ErinoakKids in Peel**
+  (`loc_erinoakkids`, `prog_erinoak_respite`, `serves_municipalities = Mississauga|Brampton|Caledon`)
+  — **a different body in a different area. This is NEW.** `grep -i 'NTEC\|Niagara Training'` in
+  `data/` → 0 hits.
+
+### Niagara Support Services — Children's Autism Program (CAP), delivered **with the DSBN**
+- **What it is:** an autism support programme run **jointly with the District School Board of
+  Niagara** — an agency×school-board partnership, which is a shape this project carries almost
+  nowhere.
+- **Who runs it:** Niagara Support Services (charity; MCCSS-funded, **$14,329,945 in FY2024-25**
+  per the public-accounts register pulled by `03_cmsm`)
+- **Which municipality/municipalities:** the DSBN is coextensive with the region, so **all twelve**
+  on the board side; NSS publishes no municipal restriction.
+- **Catchment (quoted):** NSS consultants *"collaborate with colleagues throughout the **Niagara
+  Region**"*; the corporate footer, *"a non-profit organization that has been providing services
+  for people with a developmental disability **since 1953**."*
+- **Disability hook (quoted):** *"**In partnership with the District School Board of Niagara
+  (DSBN), our Children's Autism Program (CAP) offers tailored support and resources for children
+  with autism.** Through this program, we provide: **Individualized Learning Plans** — Customized
+  strategies to meet each child's unique needs. **Collaborative Support** — Coordination with
+  educational and therapeutic professionals."*
+- **Ages:** children and youth (not numerically stated on this page)
+- **Cost / value:** not published
+- **How to apply:** NSS contact form / **905-384-1172**, and the site's own contact routing offers
+  a **"Children's Services"** reason-for-contact option
+- **URLs:** `https://ntec-nss.com/nss/childrens-services/` — **LOADED-OK** (200, 49,109 B)
+- **Contact:** 120 Canby Street, P.O. Box 190, **Port Robinson, ON L0S 1K0** · 905-384-1172 ·
+  adminservices@ntec-nss.com
+- **Currency evidence:** wp-json `modified` **2026-06-12**; footer "Copyright © 2026"
+- **Confidence:** **MEDIUM-HIGH** — existence, partner and disability hook are first-party and
+  dated; **ages, cost and the actual intake door are not published**, so it fails part of test 5
+  as a *programme* even though the *agency* contact is solid.
+- **Already carried?** `grep -i "Children's Autism Program"` → **0 hits** in `data/` and **0 hits**
+  across all findings files.
+- ⚠ **The address is a routing fact worth carrying:** **Port Robinson is in the City of Thorold**
+  (Phase A's alias work lists "Port Robinson (East and West)" under Thorold). So the region's
+  second-largest DD agency is **headquartered in Thorold**, one of the three municipalities with no
+  Community Living body of its own.
+
+### Niagara Support Services — Longhurst Day Program (formerly "Community Skills")
+- **What it is:** NSS's adult **day programme**, run at its own Longhurst building plus virtual and
+  community-based streams.
+- **Disability hook (quoted):** *"We encourage **individuals with developmental disabilities** to
+  embark on new experiences… **Longhurst Day Program**… Formerly known as **Community Skills**"*
+- **What it actually contains, quoted:** *"Virtual Activities: Bingo · Cooking · Yoga · **Music
+  therapy**. In-Person Activities at the NSS Longhurst Building: Crafts · Baking · socials.
+  Community-Based Activities: **Picnics at Firemen's Park** · Bowling · Nature walks · Sporting
+  events."*
+- **Ages:** adults
+- **Cost / value:** not published
+- **How to apply (quoted):** *"Registering for our activities is easy! Individuals and family
+  members interested in our programs can contact us"* — 905-384-1172
+- **URLs:** `https://ntec-nss.com/nss/community-participation-services/` — **LOADED-OK** (200,
+  49,436 B)
+- **Currency evidence:** wp-json `modified` **2026-06-05**
+- **Confidence:** **MEDIUM** — real, current and disability-specific, but **no address for the
+  Longhurst building, no age band and no fee are published**, which is two of the six tests. Under
+  the brief's own rule this sits at the candidate/lead boundary; recorded as a candidate because
+  the operating agency is fully contactable.
+- **Already carried?** 0 hits for "Longhurst" in `data/` and in findings.
+
+### ⭐ Community Living Fort Erie — IPRDO (Individualized Planning, Resource Development and Oversight)
+This is the most obscure thing I found and it is a **provincially-assigned function held by a
+Niagara agency**, invisible everywhere else.
+- **What it is:** the programme that plans and oversees the **transition of a person in an
+  "Outside Paid Resource" (OPR) placement back into the funded adult developmental-services
+  system** — including people in Complex Special Needs funding and youth in the care of a
+  children's aid society.
+- **Who runs it:** Community Living Fort Erie, on MCCSS's ask
+- **Which municipalities:** the page describes **cross-regional** work, not a Fort Erie-only
+  function — *"**Other regions approach our ministry representative and request our
+  involvement**"*. So this is a Niagara agency holding a function that reaches beyond Niagara.
+- **Disability hook + mechanism (quoted at length, because the terms are the point):**
+  > *"The **Individualized Planning, Resource Development and Oversight (IPRDO)** program supports
+  > varying groups to develop transition plans to **MCCSS Transfer Payment Agencies (TPA)**. The
+  > IPRDO program supports the **continuation of an existing residential placement**, while longer
+  > term planning within the Adult Developmental Service (DS) sector occurs. **Residential
+  > placements with Outside Paid Resources (OPRs) are temporary** until resources become available
+  > within the adult DS sector… **MCCSS will reach out to CLFE to see if we have capacity to assume
+  > the Quality Assurance Measures (QAM) oversight and brokerage function.**"*
+- **Who gets referred (quoted):** *"TPAs do not have current capacity to plan for those prioritized
+  for **Multi Year Residential Planning**, such as **inappropriately placed**, those individuals in
+  receipt of **Complex Special Needs funding**, **Youth in Society Care** · **Developmental Service
+  Ontario (DSO) approaches the IPRDO program for collaboration when there is a breakdown in
+  existing arrangements and have exhausted all other options**"*
+- **Ages:** adults, and youth in care transitioning to adult services
+- **Cost:** none — a ministry-funded oversight function
+- **How to apply:** ⚠ **a family cannot self-refer.** The route is DSO or MCCSS. That is itself the
+  useful answer: a caregiver whose adult child's out-of-region placement is breaking down should
+  know this mechanism exists and should ask DSO about it by name.
+- **URLs:** `https://www.clfe.ca/services/complex-needs/` — **LOADED-OK** (200, 26,085 B). ⚠ **The
+  nav label is "IPRDO" but the URL slug is `complex-needs`** — a keyword search for "IPRDO" against
+  the site's URLs would miss it.
+- **Contact:** Community Living Fort Erie, **615 Industrial Drive, Fort Erie, ON L2A 5M4** ·
+  **905-871-6770** · info@clfe.ca
+- **Currency evidence:** wp-json `modified` **2024-10-03** on this page; the agency's site index is
+  stamped **2026-04-23**, contact page **2026-08-07** (two weeks ago), board page **2026-06-11**.
+  **MEDIUM-HIGH on currency** — the agency is plainly live; the IPRDO page itself is ~22 months old.
+- **Confidence:** **MEDIUM-HIGH.** Everything is first-party and specific; the weak leg is that
+  MCCSS does not publish the designation anywhere I could reach to corroborate it (test 1).
+- **Already carried?** `grep -i 'IPRDO\|Outside Paid Resource\|Individualized Planning, Resource'`
+  → **0 hits** in `data/` and **0 hits** in every findings file.
+
+### Community Living Fort Erie — agency-administered Passport supports (Passport Inclusion Facilitators)
+- **What it is:** CLFE acts as a **Passport service PROVIDER**, supplying "Passport Inclusion
+  Facilitators" who accompany a person to community activities — the spend side of Passport, not
+  the money side.
+- **Disability hook (quoted):** *"The Passport program provides **adults with developmental
+  disabilities** with resources to participate in meaningful community activities… Our **Passport
+  Inclusion Facilitator's** work for our agency and will support people attending recreational
+  programs, community classes, life-skills training, sports, volunteer, concerts, **or any activity
+  of their CHOICE**."*
+- **What it covers (quoted):** *"Volunteering in the Community · Recreation and fitness programs ·
+  Participation in music, art, or cultural classes · Exploring new hobbies or social groups ·
+  Attending sports events, concerts, or festivals · **Building life skills such as using public
+  transit**"*
+- **Which municipality:** **Fort Erie**
+- **Ages:** adults
+- **How to apply (quoted):** *"Contact **Chris Wolfe at cwolfe@clfe.ca or 905 871-6770 ext 232**"*.
+  The page also states *"The **Manager of the Passport program meets with each person/family
+  directly** to thoroughly review and assist with any requirements."*
+- **URLs:** `https://www.clfe.ca/services/passport-program/` — **LOADED-OK** (200, 29,034 B)
+- **Currency evidence:** wp-json `modified` **2025-08-27**
+- **Confidence:** **MEDIUM-HIGH**
+- **Why it matters:** Phase A established the split — **Passport HN in Hamilton holds the money,
+  and the Niagara family has to find a provider to spend it on.** `04_provlocal` found Bethesda as
+  one. **CLFE is a second, and it is in the municipality furthest from Hamilton.** This is the
+  layer families cannot find.
+- **Already carried?** `grep -i 'Passport Inclusion Facilitator'` → 0 hits; CLFE itself → 0 hits in
+  `data/`.
+
+### Community Living Fort Erie — Emergency Card
+- **What it is:** a free card carrying **"Emergency Need-to-Know Information"** for a person
+  supported by CLFE.
+- **Disability hook + eligibility (quoted):** *"**Any person supported by Community Living – Fort
+  Erie** who requires an "Emergency Card" (which will contain **Emergency Need-to-Know
+  Information**) can contact Community Living – Fort Erie at **905-871-6770**. **You can also come
+  directly to our office to request one.**"*
+  ⚠ **The exclusion is in the first four words: you must already be supported by CLFE.** It is not
+  open to any Fort Erie resident with a disability.
+- **Cost:** free
+- **URLs:** `https://www.clfe.ca/about/` — **LOADED-OK** (200, 26,869 B)
+- **Currency evidence:** wp-json `modified` **2026-02-12**
+- **Confidence:** **MEDIUM-HIGH** (small, but concrete, dated, contactable and disability-gated)
+- **Already carried?** `grep -i 'Emergency Card'` → **0 hits** in `data/` and findings. (⚠ "Photo
+  Card" DOES hit `data/programs.csv` — that is the **Ontario Photo Card**, a provincial ID we
+  already carry, which the same CLFE page routes to. Not a duplicate.)
+
+### ⚠ A DEFECT ON A LIVE AGENCY PAGE — Community Living Fort Erie publishes the WRONG DSO number
+A correction claim, with **both sides quoted**, per the brief:
+- **What the source says:** `https://www.clfe.ca/services/community-support/` (LOADED-OK, 200,
+  29,487 B) — *"**All referrals will come through Developmental Services Ontario (DSO)
+  1-877-330-3213**"*
+- **What we carry / what the authority says:** `https://www.dsontario.ca/agencies/dso-hamilton-niagara`
+  (LOADED-OK, 200, 9,341 B) publishes **1-877-376-4674** and no other toll-free number.
+  `dsohnr.ca/contact-us/` (Phase A, verified) publishes *"Toll-Free Phone: 1-877-DSO-HNR4 /
+  **1-877-376-4674**"* plus the Niagara direct line 289-477-5305.
+- **Disposition:** **the agency page is wrong; our row is right.** `1-877-330-3213` is **not**
+  DSO Hamilton-Niagara's number. I did **not** establish which DSO region (if any) it belongs to,
+  and I am not asserting that it does. Recorded so that a later pass does not "correct" a correct
+  row from this source, and so that the wrong number is never ingested.
+- ⚠ **This is a live-looking page carrying a wrong routing number** — the failure mode the brief
+  says to aim at. A Fort Erie family dialling it does not reach their DSO.
+
+### The twelfth municipality — ⚠ THE ANSWER IS "THREE, NOT ONE", AND IT IS NOT A COMMUNITY LIVING BODY
+The task asked me to *"find who covers the twelfth."* Walking all five agencies' own sites, the
+catchments are explicit and they cover **NINE**, not eleven:
+| agency | catchment, in its own words | municipalities |
+|---|---|---|
+| Community Living Fort Erie | *"the **Greater Fort Erie** Community"* (about page) | Fort Erie |
+| Community Living Port Colborne-Wainfleet | corporate name; site footer names **Port Colborne** and **Wainfleet** on its resources page | Port Colborne · Wainfleet |
+| Community Living Welland Pelham | *"the community of **Welland and Pelham**"* (services page) | Welland · Pelham |
+| Inclusion West Niagara | *"delivered throughout **West Niagara**"* (CPS page) | Grimsby · Lincoln · West Lincoln |
+| Community Living St. Catharines | *"Community Living **St. Catharines**"* — no wider catchment claimed on any of its 36 sitemap URLs | St. Catharines |
+
+**NIAGARA FALLS, NIAGARA-ON-THE-LAKE and THOROLD have no Community Living agency of their own** —
+three municipalities, not one, and together they hold roughly a fifth of the region's population.
+**The bodies that fill the gap are region-wide, not municipal:**
+- **Niagara Support Services** (HQ **Port Robinson, i.e. in Thorold**), operating *"throughout the
+  Niagara Region"* since 1953 — the second-largest DD agency in the area by provincial funding
+- **Bethesda** (Thorold — already carried as `loc_bethesda`, confirmed by `04_provlocal` as a
+  primary Niagara provider)
+- **Mainstream / Options Niagara** (St. Catharines, catchment *"Niagara Region"* — reported by
+  `02_211index`)
+- **NTEC** for children's respite — but ⚠ **NTEC's catchment includes Niagara Falls and Thorold
+  and EXCLUDES Niagara-on-the-Lake** (see the block above).
+**Confidence: HIGH on the five catchments (all first-party); MEDIUM on the completeness of the
+gap-fillers**, because none of the three region-wide bodies publishes a municipality list and I
+am inferring coverage from a region-wide self-description. ⚠ **I did NOT verify by phone**, and
+per the brief's absence rule this is not a verified absence of a Niagara Falls / NOTL DD agency —
+it is a verified absence *from the DSO funded-services register and from the five agencies' own
+sites*, which is a narrower claim.
+
