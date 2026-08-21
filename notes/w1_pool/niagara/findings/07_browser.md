@@ -367,3 +367,195 @@ that as coverage**; it is very unlikely to be the Niagara Ontario Works one.
   (CASTLE).** METHOD: byte/MD5 fingerprint against an invented control URL · comment-aware parse of
   the live source · Wayback CDX length-series + body reads · three parent-section pages read in body.
   **No WebSearch spent except one on CASTLE.**
+
+---
+
+# ITEM 4 — THE "NO REACHABLE AGENDA SYSTEM" MUNICIPALITIES — **CLOSED: ALL THREE ARE REACHABLE. THE FLAG WAS WRONG.**
+
+The prior note said *"Niagara Falls, Pelham and Wainfleet have no reachable agenda system — CivicWeb
+untried; three of twelve municipalities are unswept for council business as a result."*
+**All three have a working, public agenda system. None needed a workaround.**
+
+| municipality | platform | entry point | result |
+|---|---|---|---|
+| **Niagara Falls** | **CivicWeb** | `https://niagarafalls.civicweb.net/Portal/` | **200, 57,934 B, RENDERS** |
+| **Pelham** | **self-hosted event calendar** (NOT CivicWeb, NOT eSCRIBE) | `https://event.pelham.ca/meetings` | **200, 124,250 B, RENDERS** |
+| **Wainfleet** | **own Drupal site** | `https://www.wainfleet.ca/town-hall/council/agendas-and-minutes` | **200, 15,426 B, RENDERS** |
+
+⚠ **Why it was recorded as unreachable, and the generalisable lesson:** all three were presumably
+probed on the two platforms this wave has been trained on. **`pub-niagarafalls` / `pub-pelham` /
+`pub-wainfleet.escribemeetings.com` all return curl exit 000** (host does not resolve) — and a
+000 on the *expected* platform reads as "no agenda system" rather than as "different platform."
+**Pelham's is on its own subdomain `event.pelham.ca`, discoverable only from its home page's `href`
+set.** ⭐ **The reliable method is to read the municipality's OWN home page for meeting links first,
+and only then guess platform hostnames.** eSCRIBE and CivicWeb are two vendors, not the universe.
+
+## ⭐ WHAT THE NIAGARA FALLS PORTAL IMMEDIATELY SHOWS — a dormant accessibility committee
+`https://niagarafalls.civicweb.net/Portal/MeetingTypeList.aspx` — **200, 73,747 B, RENDERS.**
+Enumerating the meeting types gives 2026 meetings for **City Council** (11 Aug, 28 Jul, Special
+18 Aug), **Anti-Racism Committee** (26 Jan, 16 Mar, 20 Jul 2026), **Environmental Action** (Apr, May,
+Jun 2026), **Recreation Committee** (5 May, 9 Jun, 29 Jul 2026), **Culture Committee**, **Seniors
+Advisory Committee** (9 Apr, 14 May, 11 Jun 2026) and **Committee of Adjustment** (to 25 Aug 2026).
+
+**But `Mayor's Accessibility Advisory Committee` (type=36) shows only THREE meetings, all 2024:
+18 Mar 2024 · 22 Apr 2024 · 13 May 2024.** Requesting the type index (`?type=36`) **302-redirects to
+the single latest meeting, `Id=1677` = 13 May 2024.**
+- ⚠⚠ **Read against its own siblings this is stark: Niagara Falls' SENIORS advisory committee met
+  three times in 2026 and its ACCESSIBILITY advisory committee has not published a meeting since
+  May 2024** — in the region's second-largest municipality, and one that is an AODA-designated
+  municipality obliged to have one. Fort Erie's AAC, by contrast, met 30 June 2026 and produced two
+  of this area's best finds (the NT+ re-certification and the StopGap ramp round).
+- ⚠ **What I have NOT established, and it matters:** whether the committee stopped meeting, was
+  merged into another committee, or simply stopped publishing to the portal. **A portal gap is not
+  proof of a dormant committee** — that is exactly the fetch-only inference the brief forbids.
+  **Disposition: RENDERS; the 2024 cut-off is a real, dated observation and the CAUSE is UNSETTLED.**
+  The check that would settle it: `niagarafalls.ca` accessibility page + a call to the City Clerk.
+- **Why a caregiver cares:** the AAC is where StopGap ramp rounds, transit accessibility and
+  municipal accessibility plans get decided. **If Niagara Falls' has lapsed, west-Niagara families
+  have one fewer door — and Niagara Falls is where NT+ recently EXPANDED.**
+
+**Pelham** (`event.pelham.ca/meetings`) lists forward meetings (Regular Council 2 Sep and 16 Sep
+2026) and per-meeting `View PDF` links — a usable agenda-item surface for a later pass.
+**Wainfleet** exposes `/town-hall/council/agendas-and-minutes`, `/council-information-packages` and a
+per-committee meeting calendar (Committee of Adjustment, Drainage Advisory, Regular Council).
+- **Disposition: RENDERS ×3.** Deep agenda-item enumeration on all three is left as scoped
+  follow-up — the blocking claim is what I was asked to settle, and it is refuted.
+
+---
+
+# ITEM 5 — LINCOLN AND NIAGARA FALLS, THE TWO `08_axes.md` LEFT UNSETTLED — **CLOSED: BOTH SETTLED, AND BOTH BLOCKING CLAIMS WERE WRONG**
+
+`08_axes.md` wrote, honestly: *"Lincoln and Niagara-on-the-Lake run Drupal (no XML sitemap at
+`/sitemap.xml` — it serves a themed HTML page) and `niagarafalls.ca` serves a 60,247-byte 404 body on
+every guessed fire path; those two remain UNSWEPT and I say so rather than counting them as clear."*
+**Both obstacles dissolve on contact, and the reason is instructive.**
+
+## ⚠ THE TWO BLOCKING CLAIMS, REFUTED — with both sides quoted
+1. *"Lincoln… no XML sitemap at `/sitemap.xml`"* → **`https://www.lincoln.ca/sitemap.xml` returns
+   HTTP 200 with 552 bytes of REAL XML** — a **Drupal `simple_sitemap` INDEX** with
+   `lastmod 2026-08-21T18:15:01-04:00` (today), pointing at `?page=1` and `?page=2`. Those two
+   yield **2,615 URLs**. The prior agent saw the XSL stylesheet reference
+   (`<?xml-stylesheet href="/sitemap_generator/default/sitemap.xsl"?>`) render as a themed HTML
+   page **in a browser** and concluded there was no XML. ⭐ **Generalisable: a Drupal sitemap styled
+   with XSL LOOKS like an HTML page to a browser and to a screenshot, while `curl` gets clean XML.
+   For sitemaps, the shell client is the right client and the browser is the misleading one** —
+   the exact inverse of the usual rule, which is why it fooled a competent agent.
+2. *"`niagarafalls.ca` serves a 60,247-byte 404 body on every guessed fire path"* → true of
+   **guessed** paths, and irrelevant: **`https://niagarafalls.ca/sitemap.xml` returns HTTP 200 with
+   143,424 bytes and 576 URLs.** ⭐ **The lesson is the one the brief already teaches and it cost a
+   whole municipality here: when guessed paths 404, stop guessing and enumerate.** 149 of the 576
+   URLs match the accessibility/fire/emergency/recreation pattern.
+   (`robots.txt` 182 B, permissive.)
+
+## THE ANSWER — both municipalities match the other nine. The absence now covers ELEVEN of twelve.
+
+**NIAGARA FALLS** — `…/emergency-services/fire-department/smoke-alarms/` (**200, 112,823 B,
+RENDERS**), verbatim:
+> *"**Consider alarms for specific needs:** There are smoke alarms with **strobe lights and vibration
+> features for those with hearing impairments**, making them more accessible."*
+`…/fire-department/public-education-programs/` (200, 125,575 B, 13,187 chars visible) and
+`…/fire-department/fire-prevention/` (200, 106,255 B, 7,303 chars visible) carry **no disability
+provision at all**. `…/city-government/accessibility/` (200, 127,648 B) is an **AODA information
+policy**, not a service: *"We will help make emergency and public safety information accessible for
+people with disabilities… **This applies only to information that is available to the public.**"*
+**→ Advice to buy. No registry, no subsidy, no fitting service.**
+
+**LINCOLN** — `https://www.lincoln.ca/FirePrevention` (**200, 227,422 B, RENDERS**) is the richest of
+the twelve on this subject and still does not cross the line. Three passages, verbatim:
+> *"**Alarms for the Hearing Impaired** — Smoke alarms that use high volume alarms and flashing
+> lights are available for the deaf or hard-of-hearing. **Visit the Canadian Hearing Service's
+> website at www.chs.ca for information.**"*
+> *"**Alternative alarms** — If you are unable to hear smoke and carbon monoxide alarms, there are
+> alternative alarm devices such as **strobe light alarms and bed shaking alarms**."*
+> *"**Fire and Life Safety for People with a Disability** — If you have a disability, you may have
+> different needs when responding to a fire emergency. **Talk with your family, neighbours or
+> building superintendent** to create an emergency plan that reflects [your needs]."*
+⭐ **Lincoln is the ONLY one of the twelve that names a route to a real body — Canadian Hearing
+Services (`chs.ca`).** It is a referral, not a Lincoln service, and per the axis rule a referral
+notice is not a service claim — **but it is the "help that does exist" half of the answer, and CHS
+is a provincial body worth an own-site check** (flagged: `grep -i 'canadian hearing' data/` was not
+run by me; do it before writing a row).
+**→ Advice to buy plus one named referral. No registry, no subsidy.**
+
+## THE ABSENCE, RESTATED AT ITS PROPER GRAIN
+- **GRAIN:** the twelve municipal fire services of the Niagara service area (fire is lower-tier here;
+  there is no regional fire department). **ELEVEN now read first-party** — the nine in `08_axes.md`
+  plus **Lincoln and Niagara Falls settled here**. **NOTL is settled POSITIVELY** (its Alarm
+  Assistance Program, in `01_municipal_sub_west.md`). **That is twelve of twelve — the axis-13
+  absence is now COMPLETE and no longer carries an "unswept" caveat.**
+- **METHOD:** sitemap enumeration (Drupal `simple_sitemap` index for Lincoln; plain sitemap for
+  Niagara Falls) → pattern-filter → **bodies read and rendered with a comment-aware parser**, not
+  regex-stripped.
+- **FINDING, stated the way the brief requires:** **"no programme keyed to disability" — NOT "no
+  help available."** Every municipality that addresses the question tells a Deaf or hard-of-hearing
+  resident to **buy** the equipment; one (Lincoln) tells them **who to ask**; one (NOTL) makes an
+  annual call about ordinary alarms. **No Niagara municipality supplies, subsidises or fits a
+  visual/vibrating alarm, and none operates a vulnerable-person or special-needs fire register.**
+- ⚠ **A NAV-ECHO FALSE POSITIVE, measured here, worth carrying:** a naive keyword scan of any
+  Lincoln page hits `subsid` — because **every** page's site-wide navigation contains *"Sanitary
+  Backwater Valve Pilot Subsidy Program."* Four Lincoln pages hit on `subsid` and **not one hit was
+  in the article.** This is the nav-only partial render's twin: **the nav can also create a finding
+  that is not there.** Match inside the article body, never the whole document.
+
+---
+
+# ITEM 6 — FEES & CHARGES BY-LAWS, "THE WEAKEST LINK IN THREE ABSENCE BARS" — **OPENED, AND IT PAID**
+
+The brief was right that this was the gap, and right about why: **a subsidised or free adapted rate
+appears in the fee by-law and NOWHERE on the recreation pages.** Two by-laws fetched in full.
+
+## ⭐⭐ LINCOLN — a FREE SUPPORT-PERSON POOL ADMISSION, published only in the by-law
+**By-law 2025-61, "2026 Fees & Charges", Schedule A — 71 pages.**
+`https://www.lincoln.ca/sites/default/files/2025-12/2025-61%202026%20Fees%20%26%20Charges.pdf`
+— **LOADED-OK, HTTP 200, 5,191,338 B, `application/pdf`, `Last-Modified: Tue, 16 Dec 2025`**,
+103,536 chars extracted with `pypdf`.
+**In the aquatics fee table, verbatim:**
+> *"Adult 18 to 64 entrance **$4.50** · Older Adult 55+ entrance **$3.50** · Family all ages entrance
+> **$12.00** · **Group - No fee for Support Person** per person entrance **$3.50** · Heat Alert Swims
+> per person **$1.00** · Toonie Swims per person **$2.00**"* (2026 fees, after tax)
+- **A support person accompanying a swimmer pays nothing at Lincoln pools.** ⚠ The line is
+  compressed and sits inside the *Group* row, so read it carefully: it establishes **no fee for a
+  support person**, alongside a $3.50 group per-person rate. **Confidence HIGH that a support-person
+  exemption exists; MEDIUM on whether it is group-only or applies to all admissions** — the by-law's
+  table layout does not settle it, and a row should say so or be confirmed by phone.
+- **This is the axis-brief's prediction confirmed in the field.** It is in no recreation page, no
+  index, and no finder file. **`grep -i 'support person' data/…` should be run against the Lincoln
+  catchment before authoring.**
+- **The rest of the 71 pages: `disab` 0 · `subsid` 0 · `special need` 0 · `financial assist` 0 ·
+  `inclusion` 0 · `scholarship` 0.** So the same document that yields the support-person find
+  **also closes the fee-subsidy question for Lincoln**: there is no income-tested or
+  disability-tested recreation fee assistance in Lincoln's 2026 by-law.
+- Also referenced in the AMPS penalty schedule: **"Accessible Parking By-law 2024-62"** — Lincoln has
+  a standalone accessible-parking by-law. Not fetched; flagged.
+
+## WAINFLEET — the absence, now properly evidenced, plus a fee that runs the WRONG WAY
+**By-law 044-2025, "2026 Fees and Charges" — 38 pages.**
+`https://www.wainfleet.ca/sites/24/files/2026-01/BL044-2025%20-%202026%20Fees%20and%20Charges_0.pdf`
+— **LOADED-OK, HTTP 200, 368,697 B, `application/pdf`, `Last-Modified: Mon, 05 Jan 2026`**,
+90,120 chars extracted.
+- **`disab` 0 · `subsid` 0 · `inclusion` 0 · `support person` 0 · `exempt` 0 · `special need` 0.**
+  **A verified absence at document grain: Wainfleet's 2026 fee by-law contains no disability or
+  accessibility fee subsidy, exemption or support-person provision of any kind.**
+- ⚠ **Its ONLY accessibility line is a CHARGE, not a break, verbatim:**
+  > *"**Construction of Barrier Free Accessibility Facilities for Existing Dwellings** — Per m²
+  > **$6.19**"* (2026, up 2% from $6.04)
+  **A Wainfleet family retrofitting a home for a wheelchair user pays a building-permit fee by the
+  square metre for doing it.** That is a real cost a caregiver planning a ramp or a barrier-free
+  bathroom needs to know, and it is a *finding*, not an absence.
+
+## ⭐ A PATTERN ACROSS BOTH BY-LAWS — free commissioning of pension documents
+Both municipalities waive the Commissioner of Oaths fee for pension paperwork, verbatim:
+- **Wainfleet:** *"Commissioner Fee - Resident… **fee waived for pension documents** — $27.50"* and
+  *"Commissioner Fee - Non-Resident… **fee waived for pension documents** — $38.00"*
+- **Lincoln:** *"Commissioner Fee - **waived for pension docs** — $27.00"* · *"Commissioner
+  Fee-Non Resident - **waived for pension docs** — $33.00"*
+**Two of two by-laws examined carry the same waiver.** A caregiver having ODSP, CPP-D, DTC or RDSP
+paperwork commissioned can have it done free at the town office where a non-pension document costs
+$27–38. ⚠ **"Pension documents" is the by-law's term and it is NOT defined** — whether ODSP or the
+DTC counts is a question for the clerk, and a row must not assert that it does. **Worth testing
+across the other ten by-laws: if it holds, it is a small, real, area-wide affordance.**
+- **Disposition: OPENED — 2 of 12 by-laws read in full; 1 find, 1 verified absence, 1 adverse fee,
+  1 candidate area-wide pattern.** The remaining ten are scoped, cheap follow-up: the retrieval
+  route is the municipality's `fees-and-charges` page → the PDF in its Drupal `/sites/*/files/` or
+  `/media/` document layer. **I did not run all twelve and I say so rather than generalising from
+  two.**
