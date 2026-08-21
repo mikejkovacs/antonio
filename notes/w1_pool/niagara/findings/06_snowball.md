@@ -812,3 +812,115 @@ partnership says something different, and both are first-party.**
   is **empty** — the contact is the agency switchboard, not a programme line)
 - **Already carried?** `grep -i 'Adult Planning Consultant'` → 0 hits.
 
+## E. Learning Disabilities Association of Niagara Region — ⭐ eight named programmes, published fees, a subsidy, and a page edited TODAY
+
+`02_211index.md` carries LDANR as **one line** ("Learning Disabilities Association of Niagara
+Region"). Its own site publishes **eight named programmes with quoted eligibility, a full fee
+table, and an explicit partial-subsidy route** — none of it anywhere in `data/` or in any findings
+file, and the whole set is current.
+
+### The agency
+- **Learning Disabilities Association of Niagara Region (LDANR)** — **The Branscombe Centre,
+  1338 Fourth Avenue, Unit S215, St. Catharines, Ontario** · **(905) 641-1021** · fax (905)
+  641-2336 · **info@LDANiagara.org** · CanadaHelps charity page `canadahelps.org/en/dn/9332`
+- ⚠ **Office hours are unusually restricted and a caregiver needs to know:** *"Monday: **By
+  Appointment Only** · Tuesday 9:00 am to 12:00 pm · Wednesday 9:00 am to 12:00 pm · Thursday
+  9:00 am to 12:00 pm · Friday: **By Appointment Only** · Saturday: Closed · Sunday: Closed"* —
+  **nine open hours a week, all mornings.**
+- **URLs:** `https://ldaniagara.org/` — **LOADED-OK**; `wp-json/wp/v2/pages?per_page=100` —
+  **LOADED-OK, 25 pages**; `sitemap_index.xml` — **LOADED-OK**, 10 child sitemaps including a
+  **custom `programs-sitemap.xml`**; `wp-json/wp/v2/**programs**?per_page=100` — **LOADED-OK, 8
+  programmes** (the custom post type the page-builder hides); `/contact/` and `/resources/` are
+  **Bricks-builder pages whose `content.rendered` is EMPTY over REST** — rendered **LOADED-OK via
+  `r.jina.ai`**.
+- **Currency evidence — the strongest in my whole leg:** the `ld-student-social` programme record
+  carries `modified` **2026-08-21T11:51:23** — **edited today**. Others: `jump-math` 2026-05-25,
+  `reading-rocks` 2026-05-25, `lets-read` 2026-05-08, `slam-summer-camp` 2026-03-02. The sitemap
+  also lists a **`spring-2026-newsletter`** and a **`summer-2026-newsletter`** and a
+  **`trivia-night-fundraiser-2026`**.
+- **Confidence:** **HIGH** throughout this section.
+
+### ⭐ The eligibility gate that makes the whole set unusually reachable — quoted
+Every one of the eight programmes uses the same formula: **"a diagnosed, identified, or SUSPECTED"
+learning disability.** e.g. *"for students in Grades 2-4 who are performing a minimum of one year
+behind in the area of literacy due to a **diagnosed, identified, or suspected** reading disability
+(Dyslexia)."*
+**A family does NOT need a psycho-educational assessment to get in.** Given that a private psych-ed
+assessment is the single most expensive gate in this landscape, "suspected counts" is a materially
+valuable eligibility fact and it is repeated verbatim across all eight programmes.
+
+### The eight programmes, with the eligibility prose that gates each
+| programme | who it is for, quoted | note |
+|---|---|---|
+| **Reading Rocks** | *"designed for students in **Grades 1 to 8** who are performing a **minimum of one year behind** in the area of literacy due to a diagnosed, identified, or suspected **reading disability (Dyslexia)**… Participants work **one-to-one** with a trained tutor"* | designed by Dr. John McNamara |
+| **Let's R.E.A.D.** (Read, Explore And Discover) | *"small-group literacy support program designed for students in **Grades 2-4**… minimum of one year behind… (Dyslexia)"* | small-group counterpart to Reading Rocks |
+| **JUMP Math®** | *"an individualized tutoring program for students with a diagnosed, identified, or suspected **math-specific learning disability (Dyscalculia)**… Participants… work **one-to-one** with a trained numeracy tutor"* | curriculum by John Mighton |
+| **LD Student Social** | *"for students who are experiencing **secondary characteristics associated with learning difficulties (i.e., low self-esteem, poor social and/or emotional regulation)** due to a diagnosed, identified, or suspected learning disability"* | **`modified` 2026-08-21 — today** |
+| **SOAR to Secondary** | *"small-group **high-school transition** support program for children in **Grades 7 and 8**"* | *"LDANR **partners with local school boards** to offer the SOAR program, **when resources allow**"* ⚠ conditional |
+| **TIPS for Post-Secondary** (Transition Information and Preparation Support) | *"college and university transition support program designed for students in **Grade 11 and 12**… equipping them with the necessary skills to navigate their new environment and **advocate for their needs**"* | same *"when resources allow"* caveat ⚠ |
+| **S.L.A.M. Summer Camp** | *"a vibrant, **full-day summer camp** designed for **children aged 6-11** who are one or more years behind in literacy due to a diagnosed, suspected, or identified reading disability (like dyslexia)"* · staffing quoted: *"**no more than 10 kids per group and at least 2 trained staff members per group**"* | mornings literacy, afternoons social-emotional |
+| **CHAMPS** | *"an after-school program that the LDANR offers **in partnership with United Way Niagara and The RAFT**… runs as an instructional component to United Way's **After School Matters** program… **takes place in Niagara Regional Housing cooperative neighbourhoods throughout the region**… children are able to **drop in and out** of the program as they wish, and are provided with an **after-school snack**"* | ⭐ **free, drop-in, sited in social housing** — the only one of the eight with no fee and no application |
+- ⚠ **Read the two "Please Note" clauses as exclusions:** Reading Rocks, Let's R.E.A.D. and JUMP
+  Math each state *"The program is **not intended as a homework or school work support
+  program**."* A parent asking for homework help is being told no.
+- ⚠ **SOAR and TIPS are the two TRANSITION programmes and both are conditional** — *"when resources
+  allow."* Do not publish them as reliably available.
+
+### ⭐ LDANR fees — PUBLISHED, with a subsidy and a payment plan (this is rare)
+From `https://ldaniagara.org/program-payments/` (**LOADED-OK via wp-json**, `modified`
+**2026-03-16**) — verbatim fee list:
+> *"**LD Student Social $100.00 CAD · JUMP Math $150.00 CAD · Reading Rocks $150.00 CAD · Let's
+> READ $100.00 CAD**"* and *"**S.L.A.M. Camp Week $250.00 CAD** · Extended Care Per Day (8:00-9:00
+> am) **$5.00** · (8:30-9:00 am) **$2.50** · (4:00-5:00 pm) **$5.00** · (4:00-4:30 pm) **$2.50**"*
+
+And from `https://ldaniagara.org/program-payment-accommodations/` (`modified` 2025-05-13), the
+subsidy route, verbatim:
+> *"**If you were approved for partial subsidy, or have arranged a payment plan**, please make your
+> payment(s) below… Please review the confirmation email you would have received from your
+> **Program Coordinator** to verify the correct amount owing."*
+There is a dedicated **`/subsidy-application-form/`** page (`modified` **2025-05-21**).
+- ⚠ **The subsidy AMOUNT and the income test are NOT published** — only the existence of a partial
+  subsidy and a payment plan. That is a real limit on what we can tell a family; say "ask the
+  Program Coordinator", not a number.
+- ⚠ **Refund policy is strict and worth carrying, quoted:** *"**Full refunds will not be provided
+  for any cancellations or withdrawals requested by a client** for any of LDANR's programs…
+  **Refunds are not provided if a participant is sent home from a program due to misconduct** or if
+  a participant is removed due to attendance issues."*
+- **Already carried?** `grep -i 'Reading Rocks\|JUMP Math\|S.L.A.M\|SOAR to Secondary\|TIPS for
+  Post'` → **0 hits each** in `data/local_resources.csv`, `data/programs.csv` **and** in every
+  findings file.
+
+### HOPE — a free ADHD parent support group, 30+ years old, findable ONLY on LDANR's resources page
+This is the purest example of the modality in my whole leg: a small, free, long-running group that
+exists on exactly one bigger agency's page.
+- **What it is:** a parent/professional-led peer support group for parents and caregivers of
+  children and teens with **ADHD**.
+- **Disability hook + eligibility + cost, quoted in full:**
+  > *"**HOPE has been serving Niagara Families for over 30 years!** HOPE is a **parent/professional-led
+  > support group for parents and caregivers of children and teens with ADHD.** At HOPE meetings,
+  > you can receive education, share concerns and suggestions, and learn advocacy skills, in a
+  > nonjudgmental setting with others who are living daily with similar ADHD challenges.
+  > **Meetings are FREE and no registration is required.** All parents, relatives, and friends of a
+  > child or teen with ADHD are welcome."*
+- **Which municipality:** "Niagara Families" — no venue published on this page
+- **Ages:** it serves the **caregiver**; the care receiver is a child or teen with ADHD
+- **Cost:** **free**, no registration
+- **How to apply:** just attend — but ⚠ **no meeting date, time, venue or contact is published on
+  the page.** The only route is through LDANR, **(905) 641-1021 / info@LDANiagara.org**.
+- **URLs:** `https://ldaniagara.org/resources/` — **Bricks-builder page, EMPTY over the REST API**;
+  **rendered LOADED-OK via `r.jina.ai` (200, 3,131 B)**. ⚠ **A wp-json-only sweep would have missed
+  this entirely** — see trap #9 in the hunt record.
+- **Currency evidence:** the hosting page's `modified` is 2024-05-01; the agency is demonstrably
+  live (a programme record edited today). **MEDIUM on currency, HIGH on existence.**
+- **Confidence:** **MEDIUM — it fails test 5 (no verifiable direct contact of its own) and part of
+  test 6.** By the brief's bar this is honestly a **LEAD**, and I am filing it here rather than in
+  §LEADS only because ADHD caregiver support is a named gap and the route through LDANR is real.
+  **One phone call converts it.**
+- **Already carried?** `grep -i` for an ADHD parent support group in `data/` → **no Niagara ADHD
+  caregiver group**. ("HOPE" as a bare string is the ordinary English word and produces noise;
+  the check that matters is that no ADHD parent group in Niagara is carried.)
+- **Also on that page, and both are provincial not local:** **LD@School** (`ldatschool.ca`) and
+  **LD@Home** (`ldathome.ca`) — LDAO's free province-wide resource hubs for educators and families.
+  **0 hits in `data/`.** Not local delivery, so not a Niagara row, but `ldathome.ca` is a genuinely
+  useful free parent resource we do not carry anywhere.
+

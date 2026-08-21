@@ -523,3 +523,55 @@ recreation subsidy published, no snow assistance, an OW office open Mondays and 
 - **Every DRT detour, stop closure and fare-increase notice**, and the **Unifor labour items** —
   excluded per the owner ruling (permanence, not severity).
 - **Ontario Inclusive Community Grants transit kiosks** — infrastructure, not a family benefit.
+
+---
+
+# THE REGION'S OWN GRANT PROGRAMMES — recorded as ROUTING KNOWLEDGE + a programme index
+
+My task's rule: *"the service manager's grant-recipient list is itself a programme index."* Two
+Region-run funds surfaced from the durham.ca sitemap. **Neither is a family-facing row** — both
+are grants to organisations, and the second has **no disability hook at all** — but their
+recipient lists and their landing page are a standing discovery instrument for later sweeps.
+
+## Thriving Communities Fund (Region of Durham) — ⚠ NO disability hook; routing knowledge only
+
+- **What it is:** the Region's grant to non-profits "to help prevent and/or reduce poverty for
+  Durham residents", supporting "operational and/or capacity building activities". Administered
+  by the Region's **Social Services** department (quoted by Stella Danos-Papaconstantinou,
+  Commissioner of Social Services).
+- **Scope call:** ⚠ **the fund's own criteria name food security, mental health and addictions,
+  "vulnerable populations, such as seniors and children", and local employment — DISABILITY IS
+  NOT NAMED.** Under the brief's rule ("generic low-income programs with no disability hook —
+  routing knowledge, not a row"), **this is NOT a row.** Recorded so the next sweep does not
+  re-chase it, and because its recipient list indexes local bodies.
+- **Mechanics, dated:** "**The maximum amount to be awarded is $50,000 per approved
+  application**" (19 Feb 2026). The 2024 round distributed "**almost $500,000**" (10 Jul 2024).
+  The 2026 round's deadline was **26 March 2026, at noon** — **phrase as "the 2026 round closed
+  on 26 March 2026", never as an open call.**
+- **Landing page:** `durham.ca/CSIP` (named in both releases; I did not load it).
+- **URLs:** `…/news/posts/region-of-durham-provides-funding-to-non-profit-organizations-that-prevent-or-reduce-poverty/` (**LOADED-OK**, 10 Jul 2024) · `…/news/posts/building-a-stronger-durham-thriving-communities-fund-now-open-to-non-profits/` (**LOADED-OK**, 19 Feb 2026).
+- **2024 recipient list — a programme index for Durham's non-profit sector:** Blue Door ·
+  Community Development Council Durham · Feed the Need in Durham · Durham Community Action Group
+  · Back Door Mission for the Relief of Poverty · **AIDS Committee of Durham Region** ·
+  Bowmanville Older Adults Association · Girls Inc. Durham · **Brock Community Food Bank** ·
+  Christian Faith Outreach Centre · Redemption House of Recovery · Durham Workforce Authority.
+  - **Already reported elsewhere:** Blue Door (`03_cmsm`), Community Development Council Durham,
+    Feed the Need in Durham (`01_municipal`), AIDS Committee of Durham Region
+    (`06_snowball_sub_inst`), Durham Workforce Authority (`04_provlocal`).
+  - **Named by NO prior findings file:** Durham Community Action Group · Back Door Mission for
+    the Relief of Poverty · Bowmanville Older Adults Association · Girls Inc. Durham ·
+    **Brock Community Food Bank** · Christian Faith Outreach Centre · Redemption House of
+    Recovery. ⚠ **I checked none of them for a disability hook and I am NOT proposing any of
+    them.** On the measured base rate for generic anti-poverty bodies most will not qualify;
+    **Brock Community Food Bank** is the one I would look at first, purely because Brock is the
+    township with the thinnest published service layer in Durham.
+- **Confidence:** HIGH on the fund's mechanics and the recipient list; **the fund is explicitly
+  classed as routing knowledge, not a candidate row.**
+
+## Sustainable Food Security Fund — dated, and also out of scope
+
+Same 19 Feb 2026 release: "Organizations with project ideas focused on food security may wish to
+apply for the **Sustainable Food Security Fund, which will launch on May 4, 2026**." **Phrase as
+"launched 4 May 2026"** — the date has passed. Corroborated by
+`…/news/posts/call-for-applications-to-the-sustainable-food-security-fund/` in the sitemap.
+**No disability hook; organisation-facing. Not a row.**
