@@ -189,3 +189,75 @@ outside Durham (705 area code) whose catchment includes this area — in scope p
   case: record it as **routing knowledge, not a family row**.
 - **Currency evidence:** front-of-page banner, "Currently accepting registrations."
 - **Confidence:** high.
+
+### DASH wait-list reality — the numbers a family needs before applying (Region's own council report)
+Report **#2025-COW-14**, *Housing and Homelessness Service and Financing Strategy 2025-2034*,
+36 pages, read in full this session (see hunt record for the retrieval route — the live URL
+**404s after the durham.ca relaunch**, recovered from Wayback). The Region's own words:
+- "At the end of 2024, there were **10,785 low-income applicants** on the DASH wait list. This
+  number increased from **8,920** applicants at the end of 2023."
+- "In 2024, **182 DASH applicants were housed** from the waitlist… consistent with… 2023 (183)."
+- ⭐ "it is **not uncommon for non-special priority, non-senior applicants to wait for ten years
+  or longer** to be housed as most applicants housed from the DASH wait list are either seniors
+  or provincially legislated **Special Priority** applicants."
+- "Although the RGI wait list has more than tripled since 2006, the number of available RGI
+  units has not meaningfully increased."
+- PiT count Nov 2024: "at least **1,345 individuals** experienced homelessness"; +134% vs 2021.
+  "more than **400 Durham residents on the By-Name List**."
+- Rent supplement programme: "agreements with landlords in private market rental buildings.
+  Tenants pay RGI and the Region bridges the gap." (A **third** affordability instrument
+  alongside RGI and the two portable benefits.)
+- **Confidence: high.** This is the single most decision-relevant housing fact in Durham and it
+  is on none of the public service pages.
+
+### Region-run transitional / supportive housing with on-site supports (from the same report)
+- **Beaverton Heights Transitional Supportive Housing** (Brock Township) — "**47** supported
+  transitional housing units and an associated hub building… residents are provided with
+  **meals prepared on-site**… on-site wrap around supports, skills development and benefits
+  from an **individualized support plan**… health services, life skills training, education and
+  employment opportunities." ⭐ This is in **Beaverton**, the northern-most and thinnest-served
+  part of the region.
+- **Oshawa Micro-Homes Transitional Housing** — 10 modular transitional units on Regional land
+  in central Oshawa (Olive Ave / Drew St / Banting Ave). Launched start of 2022.
+- **1635 Dundas Street East, Whitby** — a former long-term-care home the Region bought in 2023;
+  a **45-bed low-barrier shelter with wraparound supports** opened within six months. Phase 2
+  renovates floors 2–3 into **70 units**, single and double occupancy, construction to begin
+  after the senior-government funding agreement.
+- **Regional Street Outreach Team** — operating since December (year given in the report body);
+  "trauma-informed care, harm reduction… housing as a solution."
+- **Confidence: high** (Region's own council report). Note the shelter/homelessness layer is
+  only in scope where it carries a disability hook; recorded here as the Region-operated
+  supportive-housing set, which is the class an adult with a mental-health or cognitive
+  disability is routed into.
+
+### ⚠ HOME-ACCESSIBILITY RENOVATION GRANT (the standing coverage-grid cell) — Durham appears NOT to run one
+This is the cell the brief flagged. **Finding: no Ontario-Renovates-class homeowner repair or
+accessibility-modification grant is published by the Region of Durham.** Method and grain:
+- **Grain:** the Service Manager (Region of Durham) for all eight municipalities. This is the
+  correct grain — homeowner repair programmes are a Service-Manager instrument everywhere we
+  carry one (`prog_hamilton_ontario_renovates_pwd`, `prog_peel_renovates`,
+  `prog_simcoe_ontario_renovates`, `prog_york_home_repair_program`).
+- **Method 1 — full sitemap enumeration**, not a keyword search: all 2,407 `<loc>` entries from
+  `https://www.durham.ca/sitemap.xml` pulled and scanned; **no page matching
+  renovat|repair|forgivable|homeowner** in the housing tree.
+- **Method 2 — full-text of every housing page fetched** (9 housing pages + the two
+  `doing-business/housing` pages, all HTTP 200 with real bodies): the only "renovation" prose
+  anywhere is **Housing Durham's TENANT-relocation policy** (N13 notices when DRLHC renovates
+  its own buildings) — a landlord obligation, not a homeowner grant.
+- **Method 3 — the Region's own ten-year strategy.** Report **#2025-COW-14** enumerates every
+  housing programme the Region funds (RGI, rent supplement, Durham PHB, COHB, At Home Incentive
+  Program, DRLHC capital, shelters, transitional/supportive housing). **No homeowner repair or
+  accessibility-modification programme appears anywhere in its 36 pages.**
+- **Method 4 — the OPHI subdomain.** `https://ophi.durham.ca/en` (HTTP 200, 5,907 b, real body)
+  is the Region's Ontario Priorities Housing Initiative surface and it is **developer-facing
+  only**: "financial support to non-profit, municipal, and co-operative housing organizations,
+  as well as private sector companies"; "forgivable loan, covering up to **75 per cent of the
+  capital costs** for eligible affordable units"; **"Applications for OPHI have now closed."**
+  In several other Ontario service areas Ontario Renovates is funded out of exactly this
+  envelope — in Durham the envelope goes to developers, not to homeowners.
+- **What would refute this:** a council report authorising a homeowner repair stream, or an
+  intake that only opens seasonally. I did **not** phone the Region. **Confidence: medium-high
+  on absence** — four independent methods, three of them enumerations rather than searches, but
+  no first-party sentence saying "we do not offer one."
+- **Already carried?** the *cell* is carried for Hamilton, Peel, Simcoe and York; **nothing for
+  Durham**, and this finding says there is nothing to carry.
