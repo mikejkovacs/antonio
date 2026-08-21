@@ -344,3 +344,19 @@ stopped on) at `eMentalHealth.ca`. **On finding it I stopped further automated e
 have the verifier confirm each on the operator's own site — which is what the brief's own-site-leg
 rule already prefers. Every 211-sourced candidate in the findings file has an own-site URL attached
 for exactly that reason.
+
+---
+
+# An EIGHTH measured misleading-200 variant, for the register's running list
+
+`https://r.jina.ai/https://ottawa.ca/sitemap.xml` → **HTTP 200, 518 bytes**, body:
+
+> `# Pardon Our Interruption` … *"As you were browsing something about your browser made us think
+> you were a bot."*
+
+A **proxy 200 wrapping an anti-bot interstitial that is not the Incapsula one** — different vendor
+page, different wording, and it arrives through the very proxy that reads `ottawa.ca`'s HTML pages
+fine. The register's list already holds seven variants; this is an eighth, and it matters because
+`r.jina.ai` is this wave's designated workaround for `ottawa.ca`. **`r.jina.ai` works on
+`ottawa.ca`'s HTML pages and fails on its `sitemap.xml`.** Pass 2's 1,906-URL sitemap enumeration
+stands and was not re-run.
