@@ -1,6 +1,6 @@
 # Ottawa W1 pass 2 — sub-agent B: registers (Angle 4) + hospital/post-secondary surfaces (Angle 5)
 
-STATUS: IN PROGRESS (file written early per finder brief; re-saved as work proceeds)
+STATUS: COMPLETE
 Date 2026-08-21. Model named on spawn: opus. No sub-agents spawned (forbidden by task).
 Every candidate below was checked against all 396 names in `ottawa_pool.csv` and is NOT in it.
 
@@ -431,4 +431,66 @@ Everything in this section is a **seed set**. No register I found lists MCCSS tr
 - **Nelson House of Ottawa-Carleton** ($932,439), **Interval House of Ottawa** ($1,268,646), **Ottawa Rape Crisis Centre** ($523,752), **Sexual Assault Support Centre of Ottawa** ($498,929), **Centre francophone d'aide et de lutte contre les agressions à caractère sexuel d'Ottawa** ($482,140), **Immigrant Women Services Ottawa** ($507,586) — VAW/SA sector; in-scope only if they carry a disability stream, which I did not test. The pool's Axis-5 sexuality work (O333–O335) suggests this is worth one pass.
 - **Counselling and Family Service Ottawa / Family Services à la famille Ottawa** ($699,012), **Boys & Girls Club of Ottawa** ($857,480), **EBO Financial Education Centre** ($138,500), **Ottawa Community Housing Corporation** ($5,511,528) — named, not assessed.
 - **Outside Ottawa's catchment, recorded so nobody re-checks them:** Valoris for Children and Adults of Prescott-Russell ($39.0M), United Counties of Prescott & Russell ($11.2M), Community Living Upper Ottawa Valley ($10.1M — "Upper Ottawa Valley" is Renfrew County, **not** the City of Ottawa; a name-token trap), North Eastern Ontario Family and Children's Services ($23.7M), Eastern Ontario Health Unit ($2.8M — SDG/PR, not Ottawa), Centre Novas–CALACS Prescott-Russell, Services aux victimes Prescott-Russell, YMCA of Northeastern Ontario.
+
+
+## Register 3 — Ontario Public Sector Salary Disclosure ("Sunshine List"), 2020 compendium
+
+**Finding about the register itself:** `data.ontario.ca` publishes salary disclosure **only up to 2020** — `package_search "salary disclosure"` returns **25 datasets, 1996–2020, none for 2021–2025**. Later years live on ontario.ca's own Sunshine List application, not as open data. So this register is **6 years stale** and can corroborate existence but never currency.
+**What I did:** downloaded `en-2020-pssd-compendium.csv` (LOADED-OK, **25,710,457 bytes, 205,855 rows**), filtered to `Sector = "Other Public Sector Employers"` (**8,162 rows, 1,226 distinct employers**), and enumerated them — then name-scanned that enumeration for Ottawa tokens → **47 employers**.
+**Value delivered:** it **independently corroborates** both of my biggest Angle-4 finds as real, funded, staffed bodies — "**Ottawa Carleton Lifeskills Inc**" and "**Ottawa Foyers Partage**" each appear with disclosed employees, from a source that is neither their own website nor the Public Accounts. It also gives corporate spellings.
+**New names it surfaced that are in neither the pool nor `data/` (all `grep` → 0), recorded as leads:**
+- **Ottawa Inner City Health Inc** (7 disclosures) — health services for people experiencing homelessness; ABI/mental-health overlap plausible, hook untested.
+- **The Dementia Society of Ottawa and Renfrew County** (1) — **young-onset dementia is under 65**, so this is not automatically out of scope. LEAD.
+- **Équipe de santé familiale communautaire de l'est d'Ottawa** (13) — francophone FHT. LEAD.
+- **Rideau Community Health Services** (12) — third independent hit on this body (Public Accounts + The Royal's OSP partner list + Sunshine List). **Strongest un-worked lead in this file.**
+- **Geriatric Psychiatry Community Services of Ottawa** (1) — 65+, OUT of scope, recorded so it is not re-checked.
+- **Catholic Centre for Immigrants Ottawa** (2), **Ottawa YM/YWCA** (6), **St Patrick's Home of Ottawa** (7, LTC), **Ottawa Jewish Home for the Aged** (3, LTC) — named, not assessed.
+- ⚠ **Name-token trap recorded:** "**Madame Vanier Children's Services**" matched my `vanier` token but is a **London, Ontario** agency, not Ottawa's Vanier. Same class of trap as "Community Living Upper Ottawa Valley" (= Renfrew County).
+
+---
+
+## ANGLE 5 (continued) — Carleton University Athletics ⭐⭐ CORRECTS A PASS-1 ABSENCE
+
+**⚠ CORRECTION, both sides quoted.** Pass 1's institutions sub-agent recorded (pool row **O380**) "**Other Carleton community-facing checks — nothing beyond what the pool already carries**", alongside O379 recording the READ Initiative as "a **VERIFIED ABSENCE** as a family-facing service." The READ finding I do not dispute. **O380 is refuted:** Carleton Athletics runs a whole community-open adaptive-sport programme with published Fall **2026** dates, a two-tier community/student fee, and named charitable funders — and none of it is in the 396-row pool.
+
+### Carleton Athletics — Inclusive / Para Sports and Recreation programme
+- **What it is:** a suite of adaptive sport and fitness programmes run by Carleton University's Athletics department, **open to the general public** at a community rate. Named programmes: **Intro to Para Swim · Adaptive Boccia · Adaptive Strength and Flexibility · Para Personal Training · Junior Ravens Wheelchair Basketball · Ravens Multi Para Sport Camp**, plus documented accessible facilities.
+- **Who runs it:** Carleton University Athletics (public university), 1125 Colonel By Drive.
+- **Which municipality:** City of Ottawa.
+- **Catchment:** not geographically bounded — the fee table's own categories are "Community" and "CU Students," i.e. **membership of the university is not required**. This is the community-access test passed explicitly, in the source's own words.
+- **Disability hook (quoted):** Intro to Para Swim "is designed to provide swimmers with **physical, developmental, or sensory disabilities** the opportunity to develop their swimming skills in a supportive and inclusive environment… **In-water support is available**." Adaptive Boccia: "Boccia can be played by anyone, with or without a disability. Recognized Paralympic sport…"
+- **Ages (published, per programme):** Para Swim Group #1 **9–16**, Group #2 **14+** ("The age overlap allows flexibility based on comfort and skill level. Coaches may move participants between groups after consulting with parents or guardians"). The Para Sports index page shows further bands: "Ages 10+", "Ages 8–18", "Ages 6–17", "Ages 16+", "Ages 9+", "Ages 14+".
+- **Cost (published, and the two-tier structure is the point):**
+  - Intro to Para Swim, Fall Term: **Community $150 · CU Students Free** — Fridays **Sept 18 – Dec 4**, Group #1 6:30–7:15pm, Group #2 7:15–8:00pm; "Each session is 45 mins – 12 sessions total." "**Winter Term: There are currently no dates for this term yet.**" "Summer Term: We do not offer this program during the summer due to the high volume of Children's summer camps."
+  - Adaptive Boccia, Fall 2026: **$75 for Non-Carleton Students · Free for Carleton Students** — Sundays **Sept 20 – Nov 29, 2026**, 12:30–2:00pm, "10 games in the season", "There are no games on October 11, 2026."
+- **Entry requirements, quoted (Para Swim):** "swimmers should: Feel comfortable in the water. Be able to float on their front or back and move around independently in the water. Have an interest in improving their swimming stroke skills." — a real eligibility filter a caregiver needs before registering.
+- **How to apply:** online registration portal; "For **new participants**, before committing you can arrange a **trial session**. Contact the Aquatics Department at **aquatics@cunet.carleton.ca**." Boccia via "Register Now". "Registration is required in advance and space is limited."
+- **Practical access facts published on the Accessible Facilities page** — unusually good, and directly useful to our families:
+  - Pool has "a **gentle-incline ramp and a mechanical PAL chair lift**"; "Swimmers are required to be able to transfer on and off the PAL chair lift independently or with assistance from a support person or caregiver of their choice."
+  - Sensory honesty, quoted: "the pool operates at varying capacity throughout the day, and **there is no consistent low-stimulus or quieter time**." For the Fitness Centre: "For individuals who may benefit from a lower-traffic environment, including those with sensory sensitivities, the Fitness Centre is generally less busy from opening until the start of Women's-Only hours."
+  - **Para Transpo routing, per building:** "For players who take Para Transpo, access to the Icehouse Building is via **Stop #4: Health Services/CTTC**." Designated Para Transpo pick-up/drop-off near the Ice House and Fieldhouse; O-Train Line 2 (Trillium) serves campus. Accessible parking **P3** (Ice House) and **P5** (Alumni Hall). This dovetails with the pool's Para Transpo rows (O008, O030, O040).
+  - Wheelchair-accessible fitness equipment; adaptive personal training; accessible washrooms and change rooms in the Ice House and Fieldhouse; a **Family / Gender-Inclusive Change Room** on the second floor; "**Pool Gallery** (accessible on the 3rd floor) is available for parent/guardians."
+- **Funders named (independent corroboration + subsidy evidence):** "We are thankful to **Canadian Tire Jumpstart Charities** for selecting Carleton University to receive a grant from their **Sport Relief Fund**. With Jumpstart's support, we are able to provide equipment, quality coaching and **subsidized registration fees** for all participants who attend our Adaptive Sport programs." Para Swim "is run in partnership with **Swim Ontario** and with **ParaSport® Ontario** supported by the **Ontario Trillium Foundation**", developed with Swim Ontario's **Darda Sales** (paradevelopment@swimontario.com). Boccia thanks the **Toronto Accessible Sports Council** and the **Ontario Cerebral Palsy Sports Association**. (Pool row O323 flags ParaSport Ontario "Find a Club" Ottawa results as not exhaustively enumerated — this is one of them.)
+- **URLs:** `https://athletics.carleton.ca/community/inclusive/` LOADED-OK (200, 211,602 b — ⚠ **but the parent page's programme slots render as "Loading… No page posts are available" to my client**, a JS/embed failure, NOT a cancellation); child pages all LOADED-OK with full content: `/community/inclusive/para-swimming/` (200, 198,056 b), `/community/inclusive/adaptive-boccia/` (200, 201,296 b), `/community/inclusive/accessible-facilities/` (200, 203,582 b), `/community/inclusive/para-sports-and-recreation/` (200, 184,162 b).
+- **Contact:** aquatics@cunet.carleton.ca (Aquatics Department); Carleton Athletics; locations — Carleton Pool, Alumni Hall (swim); Combatives Studio 2406 / Activity Room 2404 / Multipurpose Room 2409 (boccia).
+- **Currency evidence — first-party and explicitly dated into the future:** "Registration for **Fall 2026** Adaptive Boccia is now open," season **Sept 20 – Nov 29, 2026**, with a named blackout date (Oct 11, 2026). Wayback CDX confirms the child URLs were being archived through **2026-05-15**.
+- **Confidence:** high.
+- **Modality + provenance:** one WebSearch for "Carleton adapted physical activity community Ontario" → the athletics site → **Wayback CDX enumeration of `athletics.carleton.ca/community/inclusive*`** to recover the child URLs the JS parent would not render. The CDX step is what made this work.
+- **Already carried?** `grep -ic` "Carleton Athletics" / "Para Swim" / "Boccia" / "Jumpstart" → **0 in the 396-row pool.** NEW.
+
+### ⚠ Possible quiet ending, DATED, flagged not asserted — Carleton "Adaptive Dance"
+- `https://athletics.carleton.ca/cu-fitness/adaptive-dance/` **404s today** (200, 72,398 b of Carleton's branded 404 page — verified by body, not status). Wayback CDX shows it returning **200 on 2023-02-03, 2023-05-31, 2023-06-03, 2023-12-11, 2024-01-30, 2024-04-16 and most recently 2025-08-18**, with `/embed/` captured 2025-08-20. It does **not** appear among the `/community/inclusive/*` child URLs archived through 2026.
+- **Reading:** either the programme moved during the athletics-site restructure into `/community/inclusive/` under a new name (the brief's "after a relaunch a 404 means URL moved") or it quietly ended between **2025-08-18 and now**. A live search result still points at the dead URL — the exact "still has a live-looking page" shape. **I did not settle it.** Cheapest next step: the Wayback capture of 2025-08-18, then one call to Carleton Athletics.
+
+### Saint Paul University — Counselling and Psychotherapy Centre (CPC) — recorded, scope call needed
+- **What it is:** a low-cost bilingual training clinic offering individual, couple and family therapy to the public, delivered by counselling interns.
+- **Which municipality:** City of Ottawa — Residence, 150 Hazel St, Second Floor, Ottawa ON K1S 5T8.
+- **Catchment:** "people in the **Ottawa-Gatineau** area" — cross-provincial, same shape as pass 1's uOttawa CPSR (O381).
+- **Ages:** "open to the general public **16 years and over**, and **12 years and over in family counselling**."
+- **Cost:** "$80/hour with a sliding scale (**$10 – $80**) available for clients who qualify."
+- **How to apply:** direct booking. **Phone 613-782-3022**, toll-free 1-800-637-6859 ext 3022, **counselling@ustpaul.ca**. Hours published: **Monday–Thursday 9:00 a.m.–8:00 p.m., Friday closed.**
+- **Currency evidence — excellent and rare:** the centre publishes a **live wait-time table** on its own front page: Individual Counselling **English approx. 2–6 months / French approx. 2 weeks**; Couples **English 2–3 months / French 2 weeks**; Family **English 2–3 months / French 2 weeks**. **The French-vs-English wait gap (2 weeks vs up to 6 months) is itself a decision-changing fact for a bilingual Ottawa family** and nothing in the pool carries it.
+- **URLs:** `https://ustpaul.ca/en/counselling-and-psychotherapy-centre/` LOADED-OK (200, 110,326 b); `/contact-us/` LOADED-OK (200, 108,842 b).
+- **⚠ SCOPE CALL for the orchestrator:** this is a **universal** service with **no disability gate** in its eligibility prose. Under the brief that makes it "not a programme keyed to disability" — but the brief also says a universal service is not an absence and is often what the family needs. Pass 1 accepted uOttawa's CPSR (O381) on the same footing, so consistency argues for including this one. **Confidence: high on facts, the include/exclude decision is not mine.**
+- **Already carried?** `grep -ic "Saint Paul"` → **0 in pool, 0 in `data/`.** NEW.
 
