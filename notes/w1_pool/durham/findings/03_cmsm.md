@@ -675,9 +675,15 @@ Ministry of Children, Community and Social Services · Participation House ·
   pages**, where the same service is titled "Adults with Developmental Disabilities - Services"
   and attributed to Family Services Durham. Carry the alias; a family told "call Adult Community
   Support Services" will not find it on durham.ca.
-- ⚠ The register's link for it is the **pre-relaunch legacy URL**
-  `https://www.durham.ca/en/living-here/adults-with-developmental-disabilities---services.aspx`
-  — a stale pointer on a provincial register, not a dead programme.
+- ⚠ **A CORRECTION I made against myself, both sides quoted.** The register's link is the
+  pre-relaunch legacy URL
+  `https://www.durham.ca/en/living-here/adults-with-developmental-disabilities---services.aspx`,
+  and I first wrote it up as a stale dead pointer. **I then loaded it: HTTP 200, 23,920 bytes,
+  and the body really does contain the Adult Protective Services prose (3 matches).** The same
+  is true of `.../en/living-here/durham-access-to-social-housing-dash.aspx` (200, 26,862 b, 10
+  matches). **Durham's legacy `/en/*.aspx` PAGE URLs still resolve after the relaunch; it is the
+  legacy `/en/resources/*.pdf` paths that 404** (measured: the 2025-COW-14 report PDF). Do not
+  record a legacy durham.ca page link as dead without loading it.
 - **Already carried?** "Adult Community Support Services" → **0 hits in `data/`. NEW alias.**
   Community Living Oshawa/Clarington → 0 in `data/` (4 sibling files mention it); Karis (3) and
   Kerry's Place (18) are already carried.
