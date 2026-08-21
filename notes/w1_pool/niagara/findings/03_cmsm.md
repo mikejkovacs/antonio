@@ -659,3 +659,58 @@ supportive-housing stack is explicitly aimed at developmental disability. Full g
   **905-988-6000** ext. 3252" while the contact block on the same page says "**905-980-6000** ext.
   3252". Both sides quoted. **905-980-6000 is the Region's published main number** (site footer);
   publish that one.
+
+---
+
+# ⭐ COORDINATOR-DIRECTED ADDITION — `dsontario.ca/funded-services`, Niagara county list
+
+Pulled on the coordinator's instruction mid-run. `https://www.dsontario.ca/funded-services` —
+LOADED-OK (200, **73,072 B**, `<title>Funded services | DSO</title>`; the bare host
+`https://dsontario.ca/funded-services` returns the same 73,072 bytes with a different md5, i.e. a
+per-request nonce, not a different page). **Verified by the presence of the content I came for** —
+the per-county agency lists — not by status or byte count.
+
+The register publishes MCCSS-funded developmental-services agencies **by county**, under each area
+DSO. Under **DSO Hamilton-Niagara Region → `Niagara:`** it lists **TEN agencies**, verbatim:
+
+| agency | URL as published | already carried? |
+|---|---|---|
+| **Bethesda** | bethesdaservices.com | ✅ `loc_bethesda` — carried (Phase A flagged it is a PRIMARY Niagara provider, not out-of-area) |
+| **Community Living St. Catharines** | clstcatharines.ca | ❌ **0 hits — NEW** |
+| **Community Living Grimsby, Lincoln, West Lincoln** | cl-grimsbylincoln.ca | ❌ **0 hits — NEW** |
+| **Community Living Fort Erie** | clfe.ca | ❌ **0 hits — NEW** |
+| **Community Living Port Colborne – Wainfleet** | portcolbornecommunityliving.com | ❌ **0 hits — NEW** |
+| **Community Living Welland Pelham** | cl-wellandpelham.ca | ❌ **0 hits — NEW** |
+| **Karis Disability Services** | karis.org | ✅ `loc_karis` — carried; Niagara is a catchment extension |
+| **Family Counselling Centre Niagara: Adult Protective Services** | fccniagara.on.ca/adult-protective-service-worker-program/ | ❌ **0 hits — NEW, and see below** |
+| **Mainstream** | mainstreamservices.com | ❌ **0 hits — NEW** (the 6 `grep` hits for "mainstream" are the ordinary English word inside other rows' prose, not this agency) |
+| **Niagara Training and Employment Agency / Niagara Support Services** | ntec-nss.com | ❌ **0 hits — NEW** |
+
+Plus, listed under **`Hamilton-Niagara Region:`** (i.e. serving BOTH counties): **Bethesda** and
+**Willowbridge Community Services** (willowbridge.ca) — Willowbridge **0 hits, NEW**. Note the
+register prints Bethesda's link there as `willowbridge.ca`, which is either a merge or a page
+defect; **do not resolve that from this register alone.**
+
+And under **`Children's Services:`** — "If you are looking for information or services for a
+child/youth under the age of 18, please contact your local children's access centre" —
+**Contact Niagara** (contactniagara.org). **0 hits — NEW, and it is the children's-services access
+door for the whole region**, the structural counterpart to DSOHNR for adults.
+
+**⭐ The single most valuable line in this register for us:** *Family Counselling Centre Niagara:
+**Adult Protective Services***. We carry the Adult Protective Service Worker programme
+(`prog_apsw`) and two local delivery agents elsewhere (`prog_catulpa_apsw` in Simcoe,
+`loc_banyan` in Hamilton, `loc_family_services_peel` in Peel) — **but no Niagara APSW agency.**
+This register names it. An APSW is the person a family with an adult with a developmental
+disability living semi-independently actually needs, and it is invisible on the CMSM's own site.
+
+**⚠ Two cautions on this register, per the brief's registry rule:** it is **STRONG for existence and
+catchment, WEAK for currency** — it carries no dates. And the Ottawa measurement the coordinator
+relayed (12 licensees holding a licence but no transfer-payment agreement) means **neither this
+register nor a public-accounts extract enumerates the provider set on its own.** Treat this as ten
+verified leads for the provider-sweep modality, not as a closed enumeration.
+
+**Six of the twelve municipalities have their own named Community Living body** — St. Catharines;
+Grimsby/Lincoln/West Lincoln (one agency for the three west-end towns that have no OW counter and
+no in-town specialized transit); Fort Erie; Port Colborne–Wainfleet; Welland–Pelham. **Niagara
+Falls, Niagara-on-the-Lake and Thorold have no separately-named Community Living agency in this
+register** — an open question, not an absence, since the register lists agencies not catchments.

@@ -917,3 +917,65 @@ to a do-we-carry-this-body check.
 **The rule: an area sweep is the wrong instrument for a province-wide gap.** Both of these need a
 cross-area pass — the sibling-analogue instrument (`scripts/audit_sibling_analogues.py`) exists
 for exactly this and should be run against the wave's finished registers, not only against `data/`.
+
+## 55. ⚠⚠ A THIRD CIOC FAILURE SHAPE — A LIVE SHELL WITH AN EMPTIED DATABASE
+
+Three regional CIOC instances probed in this wave, three different behaviours, and **the third is
+the dangerous one**:
+
+| shape | behaviour | what a Halton-recipe agent concludes |
+|---|---|---|
+| **alive** (Halton) | real records, cap 145 | correct |
+| **dead-302** (Ottawa, Waterloo) | every path 302s to a generic `cioc.ca`, 143-byte body | "the index is gone" — correct, and obvious |
+| **⚠ LIVE SHELL** (Durham) | root **200 / 6,393 bytes with full CIOC chrome**; `results.asp` and `tresults.asp` both **200**; `tresults.asp` returns CIOC's own **empty-query** string *"There are no records that match your criteria."* | **"this region has no records"** — a FALSE ABSENCE FOR AN ENTIRE REGION |
+
+Nothing about the live shell looks wrong. It answers, it renders, it returns a well-formed empty
+result. **Its own body carries the retirement notice** — Information Durham (United Way Durham
+Region) moved to `durham.211central.ca` — which is the only thing distinguishing it, and only if
+you read the page rather than the result set.
+
+⚠ **Same run, same class:** `ajax-results.php` on the live index **returns 200 with "No
+Resources Found" whenever `sd`, `ss` or `l` is omitted** — a *manufactured* absence on every
+query, and not a cookie problem. **A well-formed empty answer is the hardest absence to doubt,
+and this wave has now measured two mechanisms that produce one on demand.**
+
+## 56. ⚠ THE DETAIL ENDPOINT IS NOT PORTAL-SCOPED — a corroboration trap
+
+Measured in Durham: a record id taken **only** from Simcoe's portal resolves in full on Durham's
+detail endpoint, and a Durham detail URL renders a record whose own eligibility reads *"Residency
+Requirements: Toronto, in a postal code beginning with 'M'"*.
+
+**So a `durham-region-agency-detail-page/?id=…` URL is NOT evidence that the record serves
+Durham.** Combined with item 52 — the four 211 hostnames being one dataset — this is the second
+way a "corroborated in the local index" claim can be worth nothing. **Catchment comes from the
+record's own `Service Area(s)` and eligibility prose, never from the URL it was reached by.**
+
+## 57. THE KEYWORD-BLINDNESS RATE IS AREA-SPECIFIC, AND DURHAM'S IS 76%
+
+Toronto measured **37%** of disability-hooked index records carrying no disability keyword in
+name, classification or tag. **Durham re-measured it at 76% — 203 of 267** — driven by **41% of
+records carrying no `Topic(s)` field at all.**
+
+**A disability-term search finds about a quarter of what is there.** The rule ("read eligibility
+on every record in a full enumeration") is unchanged; what changes is that **37% was not a
+constant, it was one instance**, and an area whose index is poorly tagged is invisible to
+keyword search almost entirely. Over-inclusion was confirmed too — long-term-care homes and MPP
+constituency offices sit under these nodes.
+
+⚠ **And the same agent caught its own truncation**: it first reported "exactly 1200" results
+across four queries — a round number, the classic cap signature — then found it was **its own
+`maxpages=60` ceiling, not the server's.** No probe in the corrected sweep hit a cap at all
+(2,113 and 1,727, non-round). Item 48 firing exactly as intended, self-caught.
+
+## 58. A SUSPENDED SERVICE BEHIND LIVE-LOOKING RECORDS — and three of the five are the rural vans
+
+**Community Care Durham Assisted Transportation** publishes records that look current and read
+as available. Their own text says the service is *"currently closed to new requests as it has
+reached full program capacity… anticipates… **Spring of 2026**"* — **stamped April 2026, and
+still saying closed on 21 August 2026.** Three of the five suspended vans serve **north Durham**,
+the three rural townships that have no municipal recreation subsidy and no snow assistance either.
+
+Two things this is NOT: it is not a labour disruption (the owner ruling says those never touch
+rows), and it is not a dissolution. It is **a live programme that cannot currently be joined** —
+and the honest row says so with its date, because "call this number" is wrong for a family today
+and right again whenever intake reopens. **Not settleable from the index; it goes to the ledger.**
