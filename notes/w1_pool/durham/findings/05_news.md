@@ -722,3 +722,77 @@ Establishes $100,000 Endowment Fund at Grandview Kids**". **I did not read the b
 is already a reported family-facing candidate (`02_211index.md` §3) — if this endowment feeds a
 family-facing fund it is in scope; if it is a general endowment it is not.
 **Zero hits for "Kassinger" in `data/` and in every prior findings file.**
+
+---
+
+# SUB-AGENT 1 (`05_news_sub_lowertier`, model **Opus**) — declared, and what came back
+
+**Asked:** sweep the eight lower-tier councils via eSCRIBE for accessibility-advisory-committee
+business, recreation/snow/tax-relief changes and fees, grant-recipient lists, and anything
+ending / merging / renaming / launching. **Returned: 10 candidates + 5 corrections, 84 tool
+uses, ZERO WebSearch calls** (its full ~10-search allowance returned unspent to the tree).
+**It retracted two candidates before publication** after grepping late and finding Brock Policy
+F25 and the Brock Vacant Unit Rebate already carried in `01_municipal_rural_subagent.md` —
+recorded here because a self-retraction is evidence the de-duplication rule was applied.
+Its full output is in `05_news_sub_lowertier.md` and `05_news_sub_lowertier_hunt.md`.
+
+**Its three best, in its own framing:**
+1. **Whitby Inclusive Futures Program** (Report **CAO-08-26**, Committee of the Whole 23 Feb
+   2026, received by Council **9 March 2026, Resolution 44-26**) — a six-stage municipal
+   disability-employment framework. The row-grade payload is Stage 4, the **Abilities Centre
+   Pathways to Employment Program**: *"for **youth aged 16-29, who have a disability** and are
+   facing barriers to finding or maintaining meaningful employment. **This free program**
+   provides participants with in-class learning and on-the-job experiential learning."*
+   ⚠⚠ **It name-collides with the carried `prog_goodwill_pathways` (Hamilton, ages 15–30, paid)
+   — these MUST NOT be merged.**
+   ⭐ **This also RESOLVES the "Pathways" collision I flagged above** in the DRT block: the
+   Abilities Centre programme DRT ran a session for is **Pathways to Employment**, a 16–29
+   disability-employment programme. My DRT source and its Whitby staff report independently
+   attest the same programme from two different councils.
+2. **X4 — Whitby has NOT adopted the Hidden Disabilities Sunflower Program** (AAC, 5 May 2026):
+   staff were *"reviewing costs, resourcing implications, and training requirements"*, and *"the
+   Town of Ajax and Durham Region have indicated **the program was costly and resource-
+   intensive**."* ⚠ **A verified negative that stops a false inference** — Phase A has Sunflower
+   at DRT, Ajax and Pickering, and the pattern invites "so Whitby too." It does not.
+3. **X3 — Whitby Accessibility Improvement Grant**, two operating rules the pool lacked:
+   **only two Lead grants per year**, and a Lead award is **conditional on the applicant
+   contributing more than $5,000**.
+
+**Its dated facts, in date-surviving phrasing** (reproduced because they must not be re-derived):
+- "Whitby's first two Pathways to Employment placements were **arranged for Spring 2026**."
+- "Ajax announced on **22 July 2026** it had **2,000 complimentary CNE passes** for distribution
+  through community partners for the 2026 CNE (**21 Aug – 7 Sep 2026**); single-season, no
+  renewal stated."
+- "**As at 5 May 2026** Whitby had not adopted the Sunflower programme."
+- "**As at 12 May 2026** Uxbridge intended to repeal its Facility Accessibility Design Standards
+  and pass a replacement before the 2026 election; **whether it passed is unverified**."
+- "Brock Policy F25 was **adopted 24 Nov 2025 (C-2025-434)** and not since revised."
+- "The Region's **June 2026** joint AAC event was **cancelled**; the Region instead partnered
+  with Ontario Tech on a **Disability Employment conference for October 2026**."
+- "**2026 Durham Region Accessibility Awards: nominations closed 5 June 2026, celebration set
+  for 17 September 2026.**" ⭐ **This dovetails exactly with my own find** — the Region announced
+  the eight recipients on **13 August 2026**, between the nomination close and the celebration.
+- "Ajax Council passed a motion in **April 2026** advocating **Durham Family and Cultural Centre
+  (DFCC)** funding certainty; restoration announced **9 June 2026**. DFCC's provincial funding
+  is **not multi-year and has been interrupted once**." ⚠ A textbook ruling-1 case: funding lost
+  then restored is **not** a row edit, but it **is** a dated refresh trigger.
+
+**What it could not settle (carried forward):**
+- ⚠ **Clarington publishes its Accessibility Advisory Committee minutes to Laserfiche WebLink,
+  NOT eSCRIBE** (folder ids **309035** agendas / **29509** minutes, `repoName:"Clarington"`),
+  JS-rendered; four API payload attempts failed. **Needs a browser. This is the single biggest
+  hole in the lower-tier sweep** and the handoff is in its hunt log.
+- **The 2026 amending tax-relief by-laws** for Whitby / Oshawa / Pickering / Scugog — route
+  proven and cheap, budget exhausted.
+- **Scugog's two Community Grants Committee meeting types** — an untouched programme index.
+- **How a resident applies to Inclusive Futures** — the staff report explicitly defers it.
+
+**Method it measured that the rest of the tree should reuse:**
+⭐ **eSCRIBE homepages expose `<option value="<n>*<site-guid>">Committee</option>`; passing that
+value as `filterbyMeetingTypeIds` scopes the full-text POST to ONE committee and enumerates its
+whole history with DocumentIds.** Also: **stale DocumentIds 404 with an HTML body** (2 of 16 —
+`pypdf` reports `invalid pdf header: b'<!DOC'`, which is how you detect it); **Oshawa serves
+HTML agendas rather than FileStream PDFs for 2025–26** and needs
+`Meeting.aspx?Id=…&Minutes=Minutes&lang=English` **with `-L`**; and **`ajax.ca`'s sitemap
+`<lastmod>` is the 2026-07-03 site-migration date, not a publication date** — a trap that would
+make every Ajax page look freshly updated.
