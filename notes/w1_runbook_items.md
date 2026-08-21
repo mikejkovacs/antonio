@@ -92,3 +92,53 @@ And a sharper test surfaced for the ambiguous ones: **`Byron` (London)** was lef
 its cited "incorporated 1804" predates the **Baldwin Act (1849)** by ~45 years, so the claim
 cannot mean municipal incorporation in the sense the rule uses. *An incorporation date before
 1849 is evidence against, not for.* Worth stating in the rule.
+
+## 8. ⚠ FOUR more blocked-200 / false-404 variants, measured this wave — the list is now nine
+
+v1.14 named four. W1 has added five more in a single day across three areas, which is itself
+the finding: **this is not a short list of known hosts, it is a standing class, and the rule
+has to be "verify by the body" rather than "watch out for these sites".**
+
+| # | variant | where measured |
+|---|---|---|
+| 5 | **200 carrying a "Page not found" body** | `middlesex.ca` menu paths (London). Workaround: the site's own sitemap. |
+| 6 | **200 carrying a 212-byte Incapsula bot-block stub** | `ottawa.ca` direct curl. `r.jina.ai` passes through cleanly. |
+| 7 | **200 carrying a 404 body — including a FAKE `sitemap.xml`** | `niagararegion.ca`. The sitemap variant is the dangerous one: it is the fallback the other variants tell you to use. |
+| 8 | **A true 404 carrying 34–157 KB of usable chrome** | Niagara municipal sites. The inverse trap — a body big enough to look like content. |
+| 9 | **`r.jina.ai` 200s carrying only an "iframe hidden" warning, or an empty body** | Niagara. The proxy is not a ground truth either. |
+
+Also measured and worth carrying: **`octranspo.com` 403s BOTH bare curl and `r.jina.ai`, but
+serves a browser User-Agent** — so a double-proxy failure does not establish a datacentre-egress
+block on its own; and **e-Laws is a JS SPA that defeats curl and jina alike.**
+
+## 9. The router's silence means "unknown code", never "no region" — and it costs a false boundary
+
+**Measured in Niagara**: an invented full postal code (`ZZZ 9Z9`, `L2N 9Z9`) returns an **empty
+body**, not a wrong answer. And **Grimsby's town hall (L3M 0J5) and the entire L3J FSA are
+absent from the router's table** — which reads exactly like a boundary and is not one. Probe
+each municipality with **two to four real codes**, and read silence as a gap in the table.
+
+## 10. The French school boards are NOT Viamonde/MonAvenir outside the GTA-and-west
+
+**Measured in Ottawa, and it generalises to every eastern-Ontario area added after this one.**
+All six covered areas pair **CS Viamonde** (French public) with **CSC MonAvenir** (French
+Catholic). Ottawa's are **CEPEO** and **CECCE**; London's French Catholic board is **Csc
+Providence**, not MonAvenir. Any default that carries the GTA pair forward is wrong for three
+of the twelve areas in scope. **Source the four boards per area; never inherit them.**
+
+## 11. A Children's Treatment Centre does not follow the DSO/home-care boundary
+
+**Measured in Niagara**: Niagara shares its DSO region, its Passport agency and its home-care
+region with Hamilton — and has its **own** CTC, Niagara Children's Centre, whose catchment
+quotes *"a resident of the Regional Municipality of Niagara"*. The overlapping-geographies
+principle already says these boundaries are non-coincident; what is new is that **sharing three
+of four is not evidence about the fourth**, and the cheap inference is available and wrong.
+
+## 12. A regional transit umbrella can hide twelve municipal deliveries
+
+**Measured in Niagara.** Niagara Transit is regional and its own page says *"a unique provider
+serves each area"* — and **seven of twelve municipalities cannot travel WITHIN their own town**
+on the specialized service. A family reading "the region runs specialized transit" would book a
+ride that does not exist. Recreation fee assistance: **3 of 12**. Snow: **4 of 12, clearing
+four different things**, with two municipalities publishing explicit refusals. The regional
+page is never evidence for a municipal cell.
