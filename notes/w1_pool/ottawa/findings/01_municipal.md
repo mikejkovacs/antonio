@@ -304,6 +304,23 @@ Phase A did not do. New finds are marked **NEW**.
 
 ---
 
+### Smaller green bin for seniors/people with disabilities — minor accommodation, noted not fully verified
+- **What it is:** A smaller green (organics) bin available on request, sized for a household
+  that doesn't fill a standard bin — reduces the weight/bulk a resident has to move to the curb.
+- **Who runs it:** City of Ottawa, Solid Waste Services.
+- **Disability hook (per WebSearch summary, not independently loaded on a first-party page by
+  me):** "Seniors (65+) and people with a disability can request a smaller green bin by calling
+  3-1-1."
+- **How to apply:** Call 3-1-1.
+- **URLs:** NOT independently loaded — `ottawa.ca/en/garbage-and-recycling/green-bin/get-green-bin`
+  is the likely first-party page (surfaced by WebSearch, title matches) but I did not open it
+  myself; time-boxed out given this is a minor accommodation, not a benefit.
+- **Confidence:** low-medium — real (multiple independent WebSearch corroborations of the same
+  wording) but NOT first-party verified by me directly; flagged for Phase B rather than
+  dropped, per the brief's instruction to surface even minor genuine finds.
+- **Modality + provenance:** 01_municipal, WebSearch only.
+- **Already carried?** No hit.
+
 ### Canada Video Relay Service (VRS) access to the City's general line
 - **What it is:** Not a program but a communication-access channel: the City publishes that
   Deaf, hard-of-hearing or speech-impaired residents can reach the City's general phone line
