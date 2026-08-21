@@ -130,11 +130,12 @@ RDSP, as distinct from an organisation that merely mentions these programs exist
    application-assistance services individually). **Excluded.**
 6. **OCAPDD / Open Hands** (Ottawa-Carleton Association for Persons with Developmental
    Disabilities), 229 Colonnade Rd S — a large local DD service provider (26 sites: 14
-   residences, 7 day programs, 5 community support programs). Checked via WebSearch summary
-   only (site itself timed out on load, `ocapdd.on.ca` — `TimeoutError`); no DTC/RDSP mention
-   surfaced. **Not independently own-site-verified — flag as unresolved rather than a clean
-   absence** (this is the one gap in the provider-set sweep; a future pass should load
-   ocapdd.on.ca directly, ideally via browser rather than the timing-out fetch proxy).
+   residences, 7 day programs, 5 community support programs). `r.jina.ai` timed out on this
+   domain; **independently loaded via Claude Browser instead** (`ocapdd.on.ca/`, LOADED-OK,
+   full "About Us" page text read directly) — no DTC/RDSP mention anywhere on the page; the
+   organisation's own framing is residential/day-program/employment support, not benefits
+   navigation. **Excluded**, now on a clean own-site read (the timeout is resolved — this
+   closes the one gap in the provider-set sweep, so the absence stands on 7/7, not 6/7).
 7. **March of Dimes Canada — Eastern Region Passport Office** and **DSO Eastern Region**
    itself (both already modelled in Phase A, `00_phase_a.md`) — neither's own page material
    loaded in Phase A mentions DTC/RDSP assistance; not re-loaded this pass to avoid
@@ -148,13 +149,15 @@ confirmed by loading McCay Duff's own blog post (LOADED-OK) showing it is a stan
 content-marketing the DTC, not a nonprofit service. Plan Institute, RDSP.com, and the
 Disability Planning Helpline (1-844-311-7526) are national/already-carried per the task brief.
 
-**Confidence in the absence: medium-high.** Six of seven plausible local doors were verified
-own-site and excluded on their own words; the seventh (OCAPDD) is a genuine open flag, not a
-contradiction. **Method:** own-site reads (not WebSearch-summary alone — two hallucinated
-"yes" answers were caught and refuted this way) over an enumerated provider set of legal
-clinics, financial-empowerment/tax-help nonprofits, the DSO/Passport delivery chain, and the
-largest local DD service agency, cross-checked against `data/local_resources.csv` /
-`data/programs.csv` (no hits for any name above).
+**Confidence in the absence: high.** All seven plausible local doors were verified own-site and
+excluded on their own words. **Method:** own-site reads (not WebSearch-summary alone — two
+hallucinated "yes" answers were caught and refuted this way) over an enumerated provider set of
+legal clinics, financial-empowerment/tax-help nonprofits, the DSO/Passport delivery chain, and
+the largest local DD service agency, cross-checked against `data/local_resources.csv` /
+`data/programs.csv` (no hits for any name above). This does not rule out that some Ottawa
+agency somewhere runs DTC/RDSP help without a dedicated web page describing it (a phone-only
+service would not surface this way) — but within the web-surface provider set actually
+enumerated and checked, the absence is clean.
 
 ## Axis 3 — Food security with a disability hook
 

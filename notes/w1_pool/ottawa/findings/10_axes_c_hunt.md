@@ -100,9 +100,13 @@ for and is worth a future finder knowing about these two specific claims if they
 23. `r.jina.ai` on `scsonline.ca/wp-json/wp/v2/pages?per_page=100` → 200, JSON, 100 page
     titles enumerated, none DTC/RDSP-related (contrast: dedicated SSAH/ACSD/Passport-FAQ pages
     exist, so the absence is informative).
-24. `r.jina.ai` on `ocapdd.on.ca/` → **TimeoutError (15000ms)**, could not load. This is the
-    one provider in the enumerated set NOT independently own-site-verified — flagged
-    explicitly in the findings file rather than silently treated as excluded.
+24. `r.jina.ai` on `ocapdd.on.ca/` → **TimeoutError (15000ms)**, could not load via the fetch
+    proxy. **Retried later via Claude Browser** (`preview_start` + navigate) → LOADED-OK, full
+    page text read directly; no DTC/RDSP mention. Attempted `/supports-and-services/` (guessed
+    slug) → 404 (real page, not chased further — About page was sufficient to establish no
+    DTC/RDSP framing on this residential/day-program-focused agency). This closes what had
+    been the one gap in the provider-set sweep — the axis-2 absence now stands on 7/7 own-site
+    reads, not 6/7.
 25. `r.jina.ai` on `mccayduff.com/could-you-or-a-loved-one-qualify-for-the-disability-tax-credit/`
     → 200 LOADED-OK, confirmed as a chartered-accountancy firm's content-marketing post (out
     of scope, private business).
@@ -183,11 +187,13 @@ for and is worth a future finder knowing about these two specific claims if they
 43. Repo grep for "Canadian Guide Dogs" and "Ability Dogs" against `data/` → no hits.
 
 ## Tool-call count and time (my own portion, not counting sub-agents)
-Approximately **70 tool calls**: ~35 Bash (curl/r.jina.ai, mostly single calls), 2 ToolSearch,
-~14 WebSearch, 2 WebFetch (both 403, unsuccessful), ~14 Claude Browser calls (preview_start,
-navigate, get_page_text, read_page, computer/screenshot/click/type), 3 file writes/edits so
-far. Ran over roughly the first half of this session's wall-clock time, concurrently with the
-two background sub-agents.
+Approximately **95 tool calls**: ~38 Bash (curl/r.jina.ai, mostly single calls), 2 ToolSearch,
+~15 WebSearch, 2 WebFetch (both 403, unsuccessful), ~30 Claude Browser calls across two
+sessions (preview_start, navigate, get_page_text, read_page, find, computer
+screenshot/click/type/key, read_network_requests — the Ottawa Food Bank recovery, the OCAPDD
+retry, and the Red Cross locator attempts all went through the browser), several file
+writes/edits. Ran over this session's full wall-clock time, concurrently with the two
+background sub-agents.
 
 **Did not run out of WebSearch.** Used roughly 14 of the shared ~200-call ceiling myself;
 combined with sub-agent A's 3 and sub-agent B's (not yet known), the tree is well under budget.
@@ -206,13 +212,23 @@ combined with sub-agent A's 3 and sub-agent B's (not yet known), the tree is wel
    exist" from "helps complete the paperwork."
 
 ## What I could not settle (this pass, axes 1–4)
-1. OCAPDD/Open Hands' own site would not load (timeout) — not independently verified for a
-   DTC/RDSP mention; the axis-2 absence stands on 6/7 rather than 7/7 providers.
-2. Red Cross Mobile Food Bank's Ottawa-specific availability — disability hook confirmed
-   province-wide, Ottawa delivery NOT confirmed; recorded as a low-confidence lead.
-3. Whether Ability Dogs Canada is still actively operating at full capacity — the only
+1. **Red Cross Mobile Food Bank's Ottawa-specific availability** — disability hook confirmed
+   province-wide (own page, quoted), Ottawa delivery NOT confirmed. Spent real effort on this:
+   tried the "Find Local Services" widget on the program page (typed postal code, clicked
+   submit — no results rendered in extracted text), tried the dedicated "Find A Branch" page
+   the same way (typed "Ottawa", clicked/Enter-submitted — network-request log showed only a
+   `getprovince?id=undefined` call, never a branch-search call, across two attempts), tried
+   guessing the branch API directly via curl (`/api/iyc/getbranches`, `/api/iyc/findbranch` —
+   both Cloudflare-challenged). **Genuinely could not get this locator to return results in
+   this pass** — recorded as a low-confidence lead rather than continuing to force it; Phase B
+   should either call the Red Cross directly or retry with more patience/a different browser
+   session.
+2. Whether Ability Dogs Canada is still actively operating at full capacity — the only
    currency signal found was a 2021 footer copyright year against otherwise-current program
    content and 2022/2023-dated media coverage; not treated as reason to exclude, but flagged.
-4. Whether the Ottawa Food Bank home-delivery finding should ship as one row or be split/noted
+3. Whether the Ottawa Food Bank home-delivery finding should ship as one row or be split/noted
    given its genuinely decentralized (network-of-~90-agencies) current shape — a modelling
    question for the verifier, not a research gap.
+
+(OCAPDD's site, listed as unresolved in an earlier save of this file, was successfully loaded
+on retry via Claude Browser — see item 24 above. No longer an open item.)
