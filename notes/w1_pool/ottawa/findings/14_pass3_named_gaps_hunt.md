@@ -360,3 +360,55 @@ fine. The register's list already holds seven variants; this is an eighth, and i
 `r.jina.ai` is this wave's designated workaround for `ottawa.ca`. **`r.jina.ai` works on
 `ottawa.ca`'s HTML pages and fails on its `sitemap.xml`.** Pass 2's 1,906-URL sitemap enumeration
 stands and was not re-run.
+
+---
+
+# Unresolved threads, handed on rather than closed
+
+1. **`family-alliance.com` is down (HTTP 500, WordPress critical error).** Its **"Affiliated
+   Networks — Find a Family Network Near You!"** page would name the Ottawa family network, which
+   would be a genuinely local candidate. The last healthy Wayback capture (**2026-05-15**,
+   LOADED-OK, 30,497 b) confirms the organisation's substance — *"Family Alliance Ontario (FAO) is
+   a well-respected, family based, non-profit organization … We came together in 1997"* — but the
+   affiliated-networks page (`web.archive.org/web/2026/…/affiliated-networks/`, LOADED-OK,
+   31,170 b) is a **JavaScript map-search widget with no static list**, so the archive cannot yield
+   the network names either. **Route for whoever picks this up: phone 905-723-8111, or ask Durham
+   Family Network directly.** Recorded as a broken web presence, NOT a dissolution.
+2. **The areas-served leg on the 211 platform.** `sa=area` does not accept a topic (see the
+   self-correction above) and I found no parameter that carries one through. **Bodies serving
+   Ottawa from outside it are therefore not enumerable from the 211 skins by taxonomy.**
+   ⚠ **This is NOT an open gap in the pool, though** — `champlainhealthline.ca` renders exactly
+   that population as its `rptOtherServices` run, and pass 2 enumerated it node by node (its "OUT"
+   column). The coverage exists; it is just on the sister index. Recorded so nobody re-opens it.
+3. **`211ontario.ca`'s disability RECORDS** — taxonomy enumerated, records behind Turnstile,
+   deliberately not pursued. See the compliance flag above.
+4. Sub-agent A's three: whether NROCRC is still a *funded* EarlyON operator; whether the City funds
+   an inclusion resource consultant into GCCS / Centrepointe sites (**a different grain — its
+   absences A1/A2 must not be read wider**); `diabetesottawa.ca/foot-care` never loaded.
+5. Sub-agent B's one: **which two EarlyON centres closed** is not settled — leading hypothesis
+   (medium) is OCSB's 8100 Jeanne D'Arc Blvd N and 750 Charlemagne Blvd, both Orléans. Route: the
+   May 2026 EOI record, or 613-580-2424 x24100.
+
+---
+
+# Method notes worth promoting to the runbook
+
+1. **The 211 `dataportal` recipe, complete.** Topic tree:
+   `POST /wp-content/plugins/dataportal/ajax-topics.php` with `id=<n>&dpid=0&lang=&module_map=0`.
+   Results: `GET /results/?sa=in&searchLocation=&latitude=&longitude=&topicPath=<leaf>&exct=0&sd=<km>&ss=string&pg=<n>`.
+   **`pg=` is the only working page parameter** (confirms pass 2). CNEO 20/page, 211north 25/page.
+   ⚠ **Re-derive the topic ids per host** — three portals, three id spaces.
+2. **The quotation-mark tell.** `Searching for X` = a real topic search; `Searching for "X"` = the
+   portal silently fell back to a keyword search. It is the cheapest possible guard against the
+   two ways this endpoint manufactures a plausible wrong answer (an invalid leaf id, and `sa=area`).
+3. **Geo-filter from the record's own map marker, not from a place-name grep.** Every results page
+   embeds `var pos = {lat: …, lng: …}` per record. `sd=0` is *not* "any distance" — it renders as
+   **400km** on CNEO and **500km** on 211north, wide enough to swamp an Ottawa sweep.
+4. **`search.ottawa.ca/svc/v1/Search` caps at 100 (10 × start≤90) and reports a `totalResults` it
+   will not serve; over-paging returns 503, which reads like the end of the list.** Sub-agent B
+   independently saw it 503 across the board during its run — so it is **also intermittently
+   down**. Both readings recorded; I re-tested at close and the deterministic cap reproduced
+   exactly (start 0/50/90 → 200, start 95 → 503).
+5. **A 403 at a site's apex does not mean the site is blocked** — `ochap.ca/` and `http://ochap.ca/`
+   both 403, while `ochap.ca/nanny-goat-hill-nursery/` and three `/web/…` pages all return 200 with
+   full prose.
