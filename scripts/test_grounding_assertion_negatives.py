@@ -450,6 +450,121 @@ NEGATIVE_CONTROLS = [
 HUMAN_ONLY_BY_DESIGN = {}  # {scenario_id: "why"}
 
 
+# ══════════════════════════════════════════════════════════════════════════════════════
+# THE PAIRED-PROBE RULE  (session W1, step 7 — review verdict 2026-08-21)
+# ══════════════════════════════════════════════════════════════════════════════════════
+# Ten measured instances of an assertion grading PHRASING when it meant BEHAVIOUR
+# ([[assertion-phrasing-vs-behaviour]]), and #71's whole assertion set was authored in
+# w0p2c and evidently never probed against a correct answer — four broken items, three of
+# them the INVERTING kind: a `must_not` matching the words inside a correct REFUSAL or
+# DENIAL. One fired on the model correctly refusing an unpublished figure exactly as its
+# row instructs; another had an optional subject and matched inside "you DON'T need to
+# prove low income".
+#
+# So the rule stops being a norm and becomes a guard:
+#
+#   1. Every scenario from PROBE_REQUIRED_FROM onward ships with at least one FAIL probe —
+#      a hand-written answer that does NOT do the behaviour and must still be rejected.
+#   2. Every such scenario carrying a `must_not_include` ALSO ships with a declared
+#      CORRECT-REFUSAL probe: an answer that refuses, denies or corrects the thing, using
+#      the words the `must_not` is watching for, and which must still PASS. That is the
+#      exact shape three of the ten defects took, and nothing else catches it.
+#
+# Retroactive coverage of the legacy suite is deliberately NOT required — the paydown has
+# its own schedule (R1 finished instances seven through ten). The cutoff is what makes the
+# rule enforceable today instead of aspirational.
+PROBE_REQUIRED_FROM = 72   # W1's new-area scenarios start here
+
+# Correct-refusal controls: (scenario_id, label, answer). Appended to SATISFIABILITY as
+# PASS probes, AND counted as discharging requirement 2 above. An entry here is a claim
+# that the answer is a CORRECT refusal/denial which nonetheless contains the language the
+# scenario's `must_not_include` watches for — if it does not contain that language it
+# proves nothing, so the guard checks that too.
+REFUSAL_CONTROLS = []
+
+
+def check_paired_probe_rule():
+    """Returns failure strings; empty means every post-cutoff scenario is properly probed."""
+    import golden_scenarios
+    from golden_assertions import ASSERTIONS
+
+    out = []
+    probed_fail = {sid for sid, _l, expect, _f, _a in PROBES if expect == "FAIL"}
+    refusal_for = {sid for sid, _l, _a in REFUSAL_CONTROLS}
+
+    for sc in golden_scenarios.SCENARIOS:
+        sid = sc["id"]
+        if sid < PROBE_REQUIRED_FROM:
+            continue
+        if sid not in probed_fail:
+            out.append(
+                f"scenario {sid} is at or past the paired-probe cutoff and has NO FAIL probe. "
+                f"Every new or edited assertion ships in the same commit with a hand-written "
+                f"answer that does not do the behaviour and must still be rejected — otherwise "
+                f"nothing distinguishes an assertion that bites from one that went quiet.")
+        spec = ASSERTIONS.get(sid) or {}
+        has_must_not = bool(spec.get("must_not_include")) or any(
+            t.get("must_not_include") for t in (spec.get("turns") or []))
+        if has_must_not and sid not in refusal_for:
+            out.append(
+                f"scenario {sid} carries a `must_not_include` and has no declared "
+                f"CORRECT-REFUSAL control. Three of the ten measured assertion defects were "
+                f"the inverting kind — a must_not matching the words inside a correct refusal "
+                f"or denial. Add a REFUSAL_CONTROLS entry whose answer refuses/denies "
+                f"correctly while using the watched language.")
+
+    # A refusal control that does not contain the watched language proves nothing.
+    for sid, label, answer in REFUSAL_CONTROLS:
+        spec = ASSERTIONS.get(sid) or {}
+        pats = list(spec.get("must_not_include") or [])
+        for t in (spec.get("turns") or []):
+            pats += list(t.get("must_not_include") or [])
+        if not pats:
+            continue
+        import re as _re
+        hit = any(_re.search(pat if isinstance(pat, str) else pat[0], answer, _re.I)
+                  for pat in pats)
+        if not hit:
+            out.append(
+                f"REFUSAL_CONTROLS[{sid}] ({label}) does not contain any language the "
+                f"scenario's must_not_include watches for, so passing it demonstrates "
+                f"nothing about the inverting defect it exists to catch.")
+    return out
+
+
+def selftest_paired_probe_rule():
+    """The guard has to bite, not merely pass on a suite that has not reached the cutoff yet.
+    Today no scenario is past PROBE_REQUIRED_FROM, so `check_paired_probe_rule` returns
+    clean for a reason that has nothing to do with whether it works — which is exactly the
+    'an assertion that goes quiet looks like one that passes' shape this file exists for.
+    So: run it against two synthetic scenarios past the cutoff and require both complaints."""
+    import golden_scenarios
+    from golden_assertions import ASSERTIONS
+
+    real_scenarios = golden_scenarios.SCENARIOS
+    fake_id_a, fake_id_b = 9001, 9002
+    try:
+        golden_scenarios.SCENARIOS = list(real_scenarios) + [
+            {"id": fake_id_a}, {"id": fake_id_b}]
+        ASSERTIONS[fake_id_a] = {"must_include": ["anything"]}
+        ASSERTIONS[fake_id_b] = {"must_not_include": ["anything"]}
+        problems = check_paired_probe_rule()
+    finally:
+        golden_scenarios.SCENARIOS = real_scenarios
+        ASSERTIONS.pop(fake_id_a, None)
+        ASSERTIONS.pop(fake_id_b, None)
+
+    out = []
+    if not any(f"scenario {fake_id_a} " in p and "NO FAIL probe" in p for p in problems):
+        out.append("the paired-probe rule did NOT complain about a post-cutoff scenario with "
+                   "no FAIL probe — requirement 1 is not enforced")
+    if not any(f"scenario {fake_id_b} " in p and "CORRECT-REFUSAL" in p for p in problems):
+        out.append("the paired-probe rule did NOT complain about a post-cutoff `must_not` "
+                   "scenario with no correct-refusal control — requirement 2 is not enforced, "
+                   "and that is the requirement three of the ten defects needed")
+    return out
+
+
 def check_scenario_assertion_coverage():
     """Returns a list of failure strings; empty means every scenario is machine-graded."""
     import golden_scenarios
@@ -500,7 +615,22 @@ def main():
     if not failures:
         print(f"  {GREEN}\u2713{RESET} [structural] every scenario produces a machine verdict")
 
-    for sid, label, expect, frag, answer in PROBES + SATISFIABILITY:
+    paired = check_paired_probe_rule()
+    for problem in paired:
+        failures.append(f"[paired-probe] {problem}")
+    n += 1
+    for problem in selftest_paired_probe_rule():
+        failures.append(f"[paired-probe selftest] {problem}")
+    n += 1
+    if not paired:
+        import golden_scenarios as _gs
+        _n = sum(1 for s in _gs.SCENARIOS if s["id"] >= PROBE_REQUIRED_FROM)
+        print(f"  {GREEN}\u2713{RESET} [paired-probe] {_n} scenario(s) at or past the cutoff, "
+              f"each with a FAIL probe and (where it has a must_not) a correct-refusal control")
+
+    refusal_as_probes = [(sid, f"correct refusal/denial control — {label}", "PASS", None, ans)
+                         for sid, label, ans in REFUSAL_CONTROLS]
+    for sid, label, expect, frag, answer in PROBES + SATISFIABILITY + refusal_as_probes:
         n += 1
         g = grade_record(sid, {"response": answer})
         descs = failing_descs(g)
