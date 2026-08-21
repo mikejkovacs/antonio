@@ -282,3 +282,72 @@ Every "0 hits in `data/`" above is as of that commit, checked on **2026-08-21**.
 5. **The nine Inclusive Community Grant transit kiosk locations** — not named in the release.
 6. **Whether the Oshawa Centre Guest Services TAP counter is affected by the same mall trend**
    that closed Pickering's — flagged as a refresh trigger, asserted as nothing.
+
+---
+
+## ADDENDUM — sources read after the first save of this file
+
+### durham.ca news posts (all `curl --compressed`, all **HTTP 200 with real prose bodies**)
+- `…/news/posts/durham-region-announces-recipients-of-the-2026-accessibility-awards/` — **13 Aug
+  2026**, the freshest artifact in the sweep. ⭐ Produced the eight-name per-municipality index.
+  **It also settles the framing of my eSCRIBE absence**: the Region's Accessibility Advisory
+  Committee is active — its agendas simply are not in eSCRIBE.
+- `…/news/posts/region-of-durham-provides-funding-to-non-profit-organizations-that-prevent-or-reduce-poverty/` — 10 Jul 2024. Thriving Communities Fund, ~$500,000, 12 named recipients.
+- `…/news/posts/building-a-stronger-durham-thriving-communities-fund-now-open-to-non-profits/` —
+  19 Feb 2026. Max **$50,000** per application; **2026 round closed 26 March 2026 at noon**;
+  Sustainable Food Security Fund **launched 4 May 2026**. Landing page `durham.ca/CSIP`
+  (**named in the release; NOT loaded by me**).
+- `…/news/posts/barriers-to-accessing-services-for-people-with-disabilities/` — **read and
+  discarded.** A **CityStudio Durham** student project write-up from **15 September 2020**
+  (Fall 2020). It poses the questions and says the work "resulted in numerous suggestions" but
+  **publishes no findings, no service names and no link to a report.** ⚠ Recorded so the next
+  agent does not spend a call on a promising-looking title. **Not currency evidence for
+  anything.**
+
+### Community Care Durham, via WordPress REST driven from inside a browser
+- `/wp-json/wp/v2/posts?per_page=40&orderby=date` → **200.** Live post feed **through 4 August
+  2026**. **No closure, merger, dissolution or rename anywhere in it.** Notable dated items:
+  21 May 2026 "Community Care Durham Updates Accessibility Plan (2026–2029)"; 29 May 2026
+  "Iain's Art Centre Opens"; 18 Jun 2026 "ADP provides a lifeline for daughter and mother";
+  3 Jun 2026 "…CCD's Day Program"; 4 Aug 2026 fundraising walk.
+- ⚠ **TRAP HIT — `wp-json` returned RAW SHORTCODES.** Fetching the Iain's Art Centre post via
+  `/wp-json/wp/v2/posts?search=…&_fields=content` returned a `content.rendered` full of
+  `[vc_row type='in_container' …]` Visual Composer shortcodes with **no article text**. This is
+  the brief's fourth blocked-200 variant, met exactly. **Fix: navigate to the page and read the
+  rendered DOM.** ⚠ **And a second-order trap:** the first `get_page_text` after navigating
+  returned the **PREVIOUSLY loaded page's** text with the old title and URL — a stale read that
+  looked like a successful one. **A second call returned the correct page.** Do not trust the
+  first extraction immediately after a navigation.
+- `/services/` read in a browser (**LOADED-OK**) — CCD's full service menu, transcribed in the
+  findings file.
+- ⚠ **A sibling agent's navigation stole my browser tab mid-task** (I had reused an existing tab
+  rather than creating my own; it was carrying another area's work and got navigated to
+  `wrfn.info` under me, killing a JS evaluation with *"Inspected target navigated or closed"*).
+  **Create your own tab with `tabs_create_mcp` — do not reuse a tab you did not open.** Mine was
+  closed at the end; the three tabs belonging to other agents were left alone.
+
+### thecosmos.ca (The Uxbridge Cosmos)
+- `/sitemap.xml` → **200, 1,175 URLs**, enumerated and grepped for
+  `disab|accessib|autis|respite|senior|caregiv|inclusi|special-need|wheelchair|dementia|
+  mental-health|precious|windreach|community-care`. **14 hits**, most about the seniors' centre.
+- The one on-modality hit read in full: `…/articles-this-week/school-bus-caf-drives-to-support-special-needs-adults-in-uxbridge` (**200, 3,362 chars**). ⚠ **Its byline carries no year and
+  the internal date arithmetic points to 2024, not 2026** — recorded as a LOW-confidence lead
+  with the reasoning shown, not as a live programme.
+- Also present but not pursued: `…/community-care-durham-seeks-volunteers-for-community-food-box-program` (a volunteer call, not a benefit).
+
+### Additional de-duplication greps run
+`Progressive Life Centre` · `Autism Home Base` · `Beyond 18` · `Snooze Room` · `Port Cheese` ·
+`Lucy Maud Montgomery Society` · `Durham KidsKare` · `Thriving Communities` · `CSIP` ·
+`Blue Door` · `Feed the Need` · `Bowmanville Older Adults` · `Girls Inc` ·
+`Durham Workforce Authority` · `Redemption House` · `AIDS Committee of Durham` ·
+`United Way Durham` · `Information Durham` · `volunteerdurham` · `Pathways` · `Access Pass` ·
+`Guest Services` · `Pickering City Centre` · `Inclusive Community Grant` · `Sport Durham` ·
+`Golf Canada` · `J. Clarke Richardson` · `Fitness Zone` · `Lacrossing` · `Pickleplex`.
+⚠ **`Progressive Life Centre` returned 1 hit in `data/local_resources.csv`** — flagged in the
+findings as a possible duplicate-provider risk, **not** asserted as one. I did not open the row.
+
+### Final WebSearch tally
+**3 searches, all with "Ontario" appended. I did NOT run out of search.**
+The binding recall loss is not the budget — it is that **`durhamregion.com` is unreachable by
+this agent's user agent**, which removes the dominant local-news corpus for all eight
+municipalities from a modality whose entire job is dated local news. **Stated, not absorbed.**
