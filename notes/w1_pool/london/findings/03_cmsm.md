@@ -527,3 +527,204 @@ item. It touches my silo 3, so I took a shot at it. **I have one service, source
   URL; the URL 404'd live; **Wayback CDX** (`web.archive.org/cdx/search/cdx?url=…`) dated and
   recovered it. **This is the brief's "registries settle liveness; domain probes don't" rule
   paying off — a WebSearch snippet named a page that no longer exists, and the archive held it.**
+
+---
+
+# MERGED FROM THE TWO DECLARED SUB-AGENTS
+Full detail lives in `03_cmsm_sub_city.md` and `03_cmsm_sub_county.md`, which are part of this
+modality's output. What follows is the cross-body synthesis — the part neither sub-agent could do,
+because each saw only one of the two surfaces.
+
+## SILO 1 — THE DISCRETIONARY LAYER: TWO POTS, DISJOINT, BOTH OPEN TO ODSP
+
+**The single most useful sentence for a caregiver in this whole area:** *the two discretionary
+benefit pots do not overlap and neither one will serve the other's residents.* Settled from both
+sides, in each body's own words:
+
+| | City of London | County of Middlesex |
+|---|---|---|
+| residency rule | Council policy **CPOL.-202(b)-258 §3**: *"This policy applies to **Londoners** that meet established financial eligibility."* Application asks for *"**Verification of London address**"* | *"Please note that residents of the **City of London are not eligible** for Middlesex County Discretionary Benefits."* |
+| who is in | **three streams** — *"recipients of Ontario Works, **Ontario Disability Support Plan** and **low-income Londoners**"* | **three streams** — *"Ontario Works recipients; **Ontario Disability Support Program (ODSP) recipients**; and **Low-income residents of Middlesex County**"* |
+| income test | **LICO-AT (2023 table)**, published: 1 person **$25,297** · 2 $30,788 · 3 $38,338 · 4 $47,829 · 5 $54,463 · 6 $60,401 · 7 $66,339 | **not published** |
+| the item list | **NOT on any web page** — recovered from a **council committee report** | **NOT PUBLISHED ANYWHERE** — five independent routes, all negative |
+| door | **519-661-5910** / socialservices@london.ca | **519-434-7321, ext. 2 then ext. 4** / **benefits@middlesex.ca** |
+
+⚠ **AND THE ASYMMETRY THAT WILL TRIP EVERY ANSWER IF IT IS NOT CARRIED PRECISELY.** The City's own
+committee report states: *"**The City of London is the Consolidated Municipal Service Manager
+(CMSM) responsible for administering the Ontario Works program for London and Middlesex** on behalf
+of the Ministry of Children, Community and Social Services."* **So the City IS the CMSM for the
+Ontario Works PROGRAM across all nine — while its DISCRETIONARY BENEFITS pot is restricted to
+Londoners, and the County runs the counter for a Middlesex file.** Three things that sound like one
+thing: the *system-manager mandate* (City, all nine), the *local office that carries the file*
+(County, for the eight), and the *discretionary money* (each body, its own residents only).
+
+### ⚠ The City's item list, and why the answer to "does London pay for X?" changes depending on where you look
+The City publishes **no per-item dollar maximum anywhere** — this is a genuine non-publication, and
+its own page says so: *"Financial assistance may also be **subject to funding and frequency limits**
+and may be based on the number of people in the client's family unit."* The fullest enumeration in
+existence is in the **2023 Ontario Works Participant and Service Delivery Profile** (CPSC,
+2024-12-02, eScribe `FileStream.ashx?DocumentId=112924`), verbatim:
+> *"Services include **emergency dental, dentures, eyeglasses, beds, appliances, moving costs, baby
+> needs (cribs/car set/stroller) and utility assistance for those who have exhausted the Housing
+> Stability Bank or other programs**. Discretionary Benefits also aids with the cost of funerals…"*
+and, separately: *"The **top categories for purchase vouchers** include dentures, eyeglasses,
+appliances/beds, and **prosthetics**."*
+
+**Against the task brief's checklist, for the CITY:**
+- **dental** ✅ (2,301 clients / 10,938 procedures in 2023; claims-administered by **Accerta**)
+- **dentures** ✅ (704 full / 583 partial in 2023) · **vision** ✅ · **beds and appliances** ✅
+- **prosthetics** ✅ — **a top-four purchase-voucher category, and it appears on no web page at all**
+- **funerals** ✅ (fully documented) · **moving costs** ✅
+- **utility arrears** ✅ **but SECOND IN LINE** — *"for those who have **exhausted the Housing
+  Stability Bank** or other programs"*. **Sending a family straight to Discretionary Benefits for a
+  hydro arrear is the wrong first call.**
+- **baby needs (crib / car seat / stroller)** ✅ — a category the brief did not even ask about
+- **medical transportation · ADP co-payment top-up · diabetic and surgical supplies · orthotics ·
+  hearing aids · wheelchair repairs · incontinence supplies** — **NOT EVIDENCED** after the council
+  policy, the service page, three application PDFs and the annual profile report. ⚠ **The likely
+  reason is structural and it is the right thing to tell a family: these are PROVINCIAL MANDATORY
+  benefits under O. Reg. 134/98, paid through the OW/ODSP caseworker — not municipal discretionary
+  items. "London doesn't cover it" would be a wrong answer; "ask your caseworker, not the City's
+  discretionary benefits office" is the right one.**
+
+⚠ **THE DELIVERY MECHANIC MATTERS AS MUCH AS THE LIST.** Vision care in London has **no dollar
+cap**, because it is not paid in dollars: *"Purchase Vouchers for glasses are **specifically for
+Vogue Optical**. Prices are contracted so no dollar amount is listed."* The voucher **expires 60
+days from issue**. And **everything requires pre-approval**: *"**all items require pre-approval by
+the discretionary benefits staff**"*, *"when all other resources are exhausted"*.
+**Eligibility, once granted, lasts 12 months**: *"you are eligible for assistance for 12 months from
+the date you are found eligible. You will be required to reapply for assistance every 12 months."*
+
+⚠ **ODSP RECIPIENTS ARE 41% OF THE CAUCUS, NOT A FOOTNOTE.** 2023 purchase vouchers by stream:
+**ODSP 1,893** · Ontario Works 2,263 · non-social-assistance 460. And the funding formula names it:
+*"Discretionary Benefits for social assistance recipients is funded at **$10 per case per month**
+with caseload equaling the sum of the average monthly Ontario Works caseload **and the average
+monthly ODSP caseload** within the delivery partner's geographic area."* **The province funds the
+pot on a base that includes ODSP — which is the structural reason ODSP recipients are in.**
+
+### ⚠ THE HIGHEST-LEVERAGE THING IN THIS ENTIRE MODALITY, AND IT IS ON NO WEB PAGE
+**City of London Ontario Works — psycho-vocational assessment → ODSP pathway.** From the same
+committee report, verbatim:
+> *"In 2023, **230 individuals had a psycho-vocational assessment completed by a qualified
+> Psychologist**… **155 individuals were successfully granted eligibility for the Ontario Disability
+> Support Program (ODSP) as a result of the assessment findings**. Of those granted ODSP, **216 were
+> eligible for Developmental Services Ontario (DSO)** supports… **The average length of time these
+> individuals were in receipt of Ontario Works prior to grant was 13.7 years.**"
+
+**Read that number again: 13.7 years on Ontario Works before anyone assessed them.** A City OW
+caseworker can arrange a **free assessment by a qualified psychologist**, and in 2023 it converted
+to an ODSP grant **67% of the time** and to DSO eligibility more often still. For an undiagnosed
+adult with a learning or developmental disability stuck on OW, **"ask your Ontario Works caseworker
+for a psycho-vocational assessment"** is the single most valuable sentence this area produced.
+Published nowhere but a council committee report. ⚠ **Which body for the eight? UNSETTLED** — the
+report describes the London CMSM, which formally includes Middlesex, but the delivery unit is the
+City's Life Stabilization division. A Middlesex family should ask their **County** caseworker
+whether the same assessment is available to them. **Do not assert it either way.**
+
+### County side — what IS published, and the one thing that is not
+- **Burial Assistance** is documented end to end (see `03_cmsm_sub_county.md`), and it carries the
+  same trap as London's: *"**Social Services must authorize services before a contract is signed**
+  with a funeral home or cemetery. We are unable to reimburse the cost of a funeral, cremation,
+  and/or burial **after a contract is signed**."* — repeated three times on the County's page, and
+  *"applications from funeral homes or third parties are **not accepted**"*. **Both bodies lose the
+  family the whole benefit if they sign first.** The amount is *"up to a prescribed maximum"* per a
+  **Fee Schedule that neither body publishes**.
+- **Reusable Hygiene Product Initiative** — *"**Starting February 2023**, for Ontario Works and ODSP
+  clients… a **reimbursement of up to $50 per eligible person in your household**"*. County only.
+- **⚠ MEDICAL TRANSPORTATION — the highest-value unpublished item, and the honest answer is "phone",
+  not "no".** No County page names it. But medical transportation is a **mandatory** benefit for
+  ODSP recipients under provincial regulation and a standard OW discretionary item, so its absence
+  from the County's website is **a publishing gap, not a policy absence** — and Middlesex is
+  precisely the geography where it decides whether someone reaches an appointment at all (four of
+  the eight have no transit route). **Model as phone-to-confirm; never as absent.**
+
+## SILO 2 — HOUSING: the Ontario Renovates defect is now settled to the page-vs-form level
+
+The County sub-agent ran the decisive test I asked for. **`grep -ci 'forgiv'` on the County page's
+raw HTML = 0 — zero occurrences in the entire document including nav, meta and scripts. The same
+County page's own linked 2026 form uses the word 7 times.** So the defect is not City-vs-County —
+**it is the County's page against the County's own form.**
+
+⚠ **AND IT IS TWO DEFECTS, NOT ONE:**
+1. *"forgivable"* is dropped → the offer reads as a **$25,000 debt**.
+2. **The County page splits the envelope** (*"a one-time 10-year loan up to $25,000 for home
+   repairs"* + *"a one-time grant up to $5,000 for home accessibility modifications"*), while the
+   form describes **one $25,000 forgivable loan covering repairs and/or accessibility**, of which
+   the *first* $5,000 is the grant. **On the County's reading a family concludes accessibility work
+   is capped at $5,000. On the form's reading accessibility work can draw the full $25,000.** For a
+   family costing a bathroom conversion, that is the difference between applying and not.
+
+⚠ **AND IT IS PAGE-SPECIFIC, NOT A HOUSE STYLE — which is what makes it a defect rather than an
+editorial convention.** The County's *Homeownership Down Payment Assistance* page, on the same site,
+**does** say *"interest-free **forgivable** loan over 20 years."* The County can write the word; on
+this one page it did not.
+
+⚠ **THE RDSP EXCLUSION IS NOW DOUBLE-SOURCED INSIDE THE SAME FORM**, and it is the finding most
+likely to change an outcome for our population. Terms clause 10: *"Total household assets
+(**excluding RRSP's, RDSP's, RRIF's, RESP's**, vehicles, and furniture) cannot exceed $30,000."*
+And the asset worksheet's own instruction: *"**Exclude RRSP's, RDSP's, RRIF's, RESP's**, vehicles,
+and furniture from this list."* **Neither the City's page nor the County's page mentions the RDSP.**
+⚠ Note the form is **internally inconsistent** on the label — its eligibility bullet says *"Total
+household **liquid** assets"*, its terms clause says *"Total household **assets** (excluding…)"* —
+but the exclusion list is what operationalises it, and it excludes the RDSP either way.
+
+**The Ministry exclusion — the two sub-agents reached the same reading of scope and I agree with
+it: it bites on the PROJECT, via its funding source, not on the applicant.** The heading is
+*"Projects Ineligible for Ontario Renovates Program Funding"*, the subject of the sentence is
+*"Projects"*, and the test is whether **that project** is receiving ministry capital funding. So:
+same project + both funders → blocked; **different projects, same applicant → not blocked by this
+clause**; and **being on ODSP is not itself a bar**.
+⚠ **ONE DISAGREEMENT I AM NOT SMOOTHING OVER, BOTH SIDES QUOTED.** The County sub-agent wrote that
+HVMP *"is funded by MCCSS (the ministry named here under its former title)"*. **Our own carried row
+says otherwise:** `prog_hvmp` records the administering body as *"Ministry for Seniors and
+Accessibility (administered by March of Dimes Canada)"*. **If our row is right, HVMP is caught only
+by the catch-all *"or other capital support programs"*, not by either named ministry** — which is
+weaker, and leaves genuine room for a family to be told to disclose and let Municipal Housing rule.
+**Do not ship a flat "you cannot stack HVMP and Ontario Renovates."** ADP, by contrast, is Ministry
+of Health and is squarely inside the exclusion.
+
+**Which body a Middlesex family deals with, per housing programme — now settled in each source's
+own words:**
+- **Ontario Renovates → the CITY.** County page, verbatim: *"**Administered by the City of London
+  Municipal Housing**, the program extends support to homeowners in the City of London and Middlesex
+  County."*
+- **Social housing / RGI → the CITY.** County page, verbatim: *"The County of Middlesex works in
+  partnership with the City of London… To apply, visit the **City of London's** Homeless Prevention
+  and Housing webpage… A **City of London staff member** will help… the **Housing Access Centre**
+  will put your name on the appropriate housing provider's waiting lists."* County fallback: the
+  **Community Navigator, 519-930-1012 / communitynavigator@middlesex.ca**.
+  ⚠ **The County page carries NO disability hook at all** — no special-priority category, no
+  accessible/modified-unit route. That is a gap on the County's side, not evidence that none exists.
+- **Homeownership Down Payment Assistance → the CITY.** ⚠ **No disability or accessibility provision
+  published — routing knowledge, not a disability row.**
+- **HPP → the COUNTY.** Verbatim: *"This program is sponsored by the Government of Ontario and
+  **administered by the County of Middlesex**"*, and *"HPP may be available to **OW and ODSP
+  recipients** as well as low-income residents of Middlesex County."* ⚠ **Two different doors:**
+  *"contact Middlesex County Human Services, at **519-930-1012** or email outreach@middlesex.ca"*
+  **but** *"If you are **already on OW or ODSP**, please contact **your caseworker**."* Amounts,
+  caps and windows: **not published**.
+- **Urgent and Immediate Assistance → the COUNTY**, and ⚠ **the same service is given two different
+  numbers on the same page** — **519-930-1012** for urgent housing, **519-434-7321 ext. 4030** for
+  non-urgent. Its referral list names **Strathroy Middlesex General Hospital, 395 Carrie Street,
+  Strathroy N7G 3J4, 519-245-1550 — the only hospital emergency department inside the eight.**
+- **COHB → ⚠ THE COUNTY PUBLISHES NOTHING.** Verified absence at the grain of "the County publishes
+  a COHB route", method: full read of all six County housing pages plus both landing pages plus a
+  `grep -il 'COHB\|Canada-Ontario Housing'` across every captured Middlesex HTML file. **Since COHB
+  is applied for through the service manager, the real route for a Middlesex family is almost
+  certainly the City's Housing Access Centre — but the County never says so, and a family reading
+  its own County's housing pages would not learn the benefit exists.**
+
+## ⚠ A REUSABLE METHOD THE CITY SUB-AGENT FOUND — eScribe has a hidden POST search, and the GET is a SILENT FALSE NEGATIVE
+`GET /SearchResult.aspx?SearchText=…` **404s**, but
+`POST https://pub-london.escribemeetings.com/GetSearchData.asmx/GetSearchMeetingData` (form-encoded)
+runs a full-text search over every council document. **It must be POST — the identical query as GET
+returns `{"iTotalRecords":0}` silently, which reads exactly like a verified absence and is not
+one.** Required params (found by walking its `Missing parameter:` 500s): `searchText ·
+filterbyMeetingTypeIds · filterbyMeetingTypeNames · filterByDate · filterByMeetingDocumentTypes ·
+filterByExtensions · filterByLanguage · includeConflicts · includeComments · sEcho · iDisplayStart ·
+iDisplayLength`. Filters may be empty strings; the two `include*` must be `true`/`false`.
+**Double-quoting gives a phrase search** — `discretionary benefits` → 1,296 OR-matched hits;
+`"discretionary benefits"` → **27**. Results carry `FileStream.ashx?DocumentId=<n>`.
+**This is a new instance of the brief's blocked-200 class — a 200 carrying `iTotalRecords:0` — and
+it is the variant most likely to produce a confident wrong absence.** Every Ontario municipality on
+eScribe is now reachable this way.
