@@ -104,3 +104,106 @@ and diagnosis is a SOAHAC programme, expansion to the Cambridge site is announce
 confirmed live — call 226-476-3672 to confirm" and never as a live local service. Referral route
 as published: FASD@soahac.on.ca. This is exactly the finder brief's "a page that exists is not
 evidence that a program runs" trap, firing on a first-party site.
+
+---
+
+# AXIS 11 — SEXUALITY AND RELATIONSHIPS ⚠ *stigmatised class — the own-site leg is REQUIRED, and it is what found all of this*
+
+## ⭐⭐⭐ THE BEST FIND IN THE PARENT'S SET — Extend-A-Family Waterloo Region's `/training/` layer, and **NOT ONE ITEM OF IT IS IN THE POOL OR THE REPO**
+
+**EAFWR is an organisation the pool already carries in several files. Its entire training programme is unswept.** `grep -ric` for **`Sex Talks` · `Talking About Sexuality` · `Looking Out For Me` · `Inclusion Workshop` · `Mental Health First Aid` · `Training Opportunities` · `Cheryl Fuller`** → **0 in `data/local_resources.csv`, 0 in `data/programs.csv`, and 0 across all 34 files in `notes/w1_pool/waterloo/findings/`.**
+⚑ **This is the finder brief's *"'We carry this body' is not 'we carry what it does'"* rule firing live in Waterloo.** The body was reached repeatedly; its programme list never was.
+
+### ⭐⭐ Sex Talks — Extend-A-Family Waterloo Region, in partnership with SHORE Centre
+- **What it is:** a six-week series of one-hour workshops on sexual health and relationships for people with a disability — consent and boundaries, gender and sexuality, masturbation, staying safe online.
+- **Who runs it:** **Extend-A-Family Waterloo Region** (developmental-services charity), *"delivered in partnership with **SHORE Centre**"* (formerly Planned Parenthood Waterloo Region, charitable number 129795514RR0001).
+- **Which municipality:** **Kitchener** — Board Room, EAFWR, 91 Moore Ave., Kitchener N2H 3S4.
+- **Catchment:** not geographically restricted in the source; *"open to all community members 16 years of age or older."*
+- **Disability hook, quoted:** *"It is designed for **people 16+ who have a developmental and/or physical disability**"*; and *"It is designed for people over 16 years of age who are **living with a disability**, Direct Support People, employees in developmental services, families and community members."*
+- **Ages:** **16+.** *"People under the age of 18 will receive a caregiver/guardian consent form to be signed before the series begins."*
+- **Cost:** **"Cost: Free."**
+- **How to apply — SELF-REFERRAL, no service-coordination gate:** online form on the page; *"In person: please call our office at **519-741-0190** or visit 91 Moore Ave. Kitchener, N2H 3S4."* Read the *Training Information sheet* first.
+- **⭐ CURRENCY EVIDENCE — A DATED FUTURE SERIES, on the live registration form itself:** *"Which series dates would you like to register for? — **Tuesdays from Oct 6th – Nov 10th, 2026: 3:30PM-4:30PM (IN PERSON)**"*. `wp-json` `modified` **2025-08-05**; the parent `/training/` page `modified` **2026-05-29**.
+- **Named humans:** **Cheryl Fuller (she/her)** — Extend-A-Family Waterloo Region; **Mary Ajayi (she/her)** — SHORE Centre.
+- **URLs:** `https://www.eafwr.on.ca/training/sex-talks/` **LOADED-OK** (200, 100,243 b) · parent `https://www.eafwr.on.ca/training/` **LOADED-OK** (200, 75,144 b) · `…/wp-json/wp/v2/pages?per_page=100` **LOADED-OK** (200).
+- **Confidence:** **HIGH** — first-party, free, self-referral, a dated future cohort, named facilitators.
+- **Already carried?** **NO. NEW to the pool and to `data/`.**
+
+### ⚠⚠ AND A CURRENCY CONTRADICTION BETWEEN THE TWO PARTNERS — **the OWNER says paused, the HOST says running, and the HOST is right**
+
+This is the finder brief's *"AN OWN-SITE LEG IS NECESSARY AND NOT SUFFICIENT — sweep the HOSTS as well as the owners"* rule, measured. **Both sides quoted:**
+
+- **SHORE Centre's homepage banner** (`https://www.shorecentre.ca/` **LOADED-OK**): *"**SHORE has temporarily paused our Education, Peer Support, and Counselling programs** while we strengthen the organization's long-term sustainability. **Our clinic remains open**, and all clinical services continue as usual."*
+- **SHORE Centre's own Service Update PDF** (`https://www.shorecentre.ca/wp-content/uploads/SHORE_Centre_Website_Service_Updates.pdf` — **LOADED-OK, 200, 203,848 bytes, 2 pages, `pypdf`**), verbatim: *"After many months of responding to **funding reductions, funding delays, and increasing demand** for our services, SHORE has made the difficult decision to **temporarily pause our Education, Peer Support, and Counselling programs**… **This is a temporary change. Our goal is to begin restoring these programs this fall as our financial position allows.**"* — *"Temporarily paused: • **Education Programs** • Peer Support Programs (including Stork Secrets) • Counselling Services"* — *"**We are not accepting new referrals, registrations, or workshop bookings.** If you are currently connected with one of these programs, a member of our team will contact you directly if your services are affected."* Services **continuing**: medication abortion care, contraception consultations and prescriptions, IUD and Nexplanon, Pap tests, STI testing and treatment, pregnancy testing, pregnancy options counselling, gender-affirming care.
+- **SHORE's `Sexual Health Education` page** (`/sexual-health/sexual-health-education/`, `wp-json` `modified` **2026-07-14**) carries the pause banner **and still lists `Sex-Ability` under "Our Programs"**.
+- **⚠ SHORE's `Sex-Ability` page itself** (`https://www.shorecentre.ca/dd/` — **LOADED-OK**, 200, 35,248 b, `wp-json` `modified` **2025-10-27**) **carries NO pause notice at all** and reads as fully live: *"These **free** workshops are presented in partnership with Extend-A-Family… **Participants can self-refer** for the workshops, and **do not need to be clients of Extend-A-Family**."*
+- **⭐ THE RESOLUTION, and it is good news:** the workshop **runs at EAFWR**, which is publishing a **dated Oct–Nov 2026 cohort** with a **named SHORE facilitator**. **SHORE's pause is about SHORE's own intake, not about this workshop.** *"We are not accepting new referrals, registrations, or workshop bookings"* is SHORE's sentence about SHORE — and the Sex-Ability page already says registration goes through Extend-A-Family.
+- **⚠ HOW TO WRITE THE ROW:** point the family at **EAFWR, 519-741-0190**, not at SHORE. **Do not** tell a family SHORE runs sexual-health education right now; **do not** tell them Sex Talks has stopped. And carry a re-verification trigger: SHORE says it aims *"to begin restoring these programs this fall"*, so the SHORE-side picture should change within months.
+- ⚑ **The reusable lesson for the pool:** *a partnered programme has two surfaces and they can disagree. The one that takes the registration is the operative one.* Had I read only the owner (SHORE) I would have recorded a live, free, self-referral, disability-specific programme as suspended.
+
+### ⭐ Talking About Sexuality — EAFWR with SHORE Centre (**the CAREGIVER-facing half**)
+- **What it is:** a 2-hour workshop for the people who get asked the questions. *"At various points, we all have questions about our bodies, about sex and about love. **So what happens when you are the person being asked for advice?**"*
+- **Who runs it:** EAFWR, *"delivered in partnership with SHORE Centre."*
+- **Which municipality:** Kitchener (EAFWR, 91 Moore Ave.); on-demand, so deliverable elsewhere.
+- **Disability hook, quoted:** *"This 2-hour workshop is geared towards **caregivers/parents/guardians of people with developmental and/or physical disabilities** and Direct Support People, and is open to all community members."* And: *"It is designed for **families who care for and support someone with a disability**, Direct Support People, employees in developmental services, **adults who receive support** and community members."*
+- **Content, quoted:** *"We address how to respond to questions about sex, masturbation, dating and other related topics. There is opportunity to discuss our **fears, concerns, values** and to understand our role as caregivers and support people in the development of healthy sexuality."*
+- **Cost:** **Free.**
+- **How to apply:** ⚠ **on-demand, by named person** — *"This workshop is delivered on-demand. Please reach out to **Cheryl at cheryl.fuller@eafwr.on.ca**"*. Facilitators: Cheryl Fuller (EAFWR), **Jeneka Johnson (she/her) — SHORE Centre**.
+- **URLs:** `https://www.eafwr.on.ca/training/talking-sexuality/` **LOADED-OK** (200, 68,198 b). `modified` **2024-04-05**.
+- **Currency:** ⚠ **MEDIUM** — the page is over two years old and the format is on-demand, so there is no cohort date to anchor it. It is listed on the `/training/` index that was modified **2026-05-29**, which is the currency that stands. **A verifier should email Cheryl Fuller to confirm before shipping.**
+- **Confidence:** **MEDIUM-HIGH.** **NEW.**
+
+---
+
+# AXIS 11b — ABUSE PREVENTION ⚠ *stigmatised class; the category-axes file names it alongside sexuality and justice as structurally under-recalled by every index*
+
+### ⭐ Looking Out For Me — Abuse Prevention and Awareness (Extend-A-Family Waterloo Region)
+- **What it is:** a **private** training on preventing, recognising and reporting abuse, for adults living with a disability and the people around them.
+- **Who runs it:** Extend-A-Family Waterloo Region (charity).
+- **Which municipality:** Kitchener (91 Moore Ave.); delivered privately, so location is arrangeable.
+- **Disability hook, quoted:** *"It is designed for **adults living with a disability**, Direct Support People, employees in developmental services, families and community members."*
+- **What it teaches, quoted:** *"You will learn about **different types of abuse, your rights, who you can talk to if abuse happens, and how to make a safety plan for when you are afraid or feeling unsafe**."*
+- **⭐ A REGULATORY HOOK worth carrying — it tells you WHY it exists and that it is not optional for agencies:** *"This workshop is offered **in compliance with Quality Assurance Measures (QAM) for Adults Served**."* QAM is the MCCSS regulation for developmental-services agencies; a family can use this line to ask their own agency what abuse-prevention training it provides.
+- **Ages:** adults.
+- **Cost:** **Free.**
+- **How to apply:** *"Please speak to your Extend-A-Family Waterloo Region **Support Coordinator** to request a private training session"*, or the online form, or **519-741-0190**. ⚠ **Note the intake asymmetry:** the form's "I am a" options are *Community Member · EAFWR Employee or Volunteer · EAFWR Family or Person who receives support* — **so a non-client CAN request it**, which the "speak to your Support Coordinator" instruction alone would hide.
+- **Facilitator:** **Tristan Fassel (they/them)**, Workshop Facilitator.
+- **Published resources on the page:** *"Brochure: Preventing, Recognizing and Reporting Abuse"* and *"Abuse Prevention – Safety Plan"*.
+- **URLs:** `https://www.eafwr.on.ca/training/looking-out-for-me/` **LOADED-OK** (200, 90,510 b). `modified` **2023-12-21**; listed on the `/training/` index modified **2026-05-29**.
+- **Currency:** ⚠ **MEDIUM** — an older page carried by a current index. Confirm by phone.
+- **Confidence:** **MEDIUM-HIGH.** **NEW to pool and repo.**
+
+### The rest of the EAFWR `/training/` layer — recorded as a batch, none of it in the pool
+From `https://www.eafwr.on.ca/training/` (**LOADED-OK**, `modified` 2026-05-29), the full published list, so nobody has to re-enumerate it: **Inclusion Workshop** (in-person; *"5 ingredients for quality support… facilitators who have lived experience"*) · **Exploring Interests in Community** — ⚠ **explicitly "(ON HOLD)" / "Currently On Hold" on the index itself**, i.e. EAFWR does label its own suspended items, which strengthens the reading that the un-labelled ones are live · **Understanding Conflict and Communication** · **Mental Health First Aid Training** (Opening Minds) · **Emergency First Aid/CPR – Level C** (*"EpiPen training… managing burns and seizures"*) · **Lifts and Transfers** (Ergonomic Safe Handling — *"speak to your Support Coordinator to request a consultation"*) · **Medication Administration** (⚠ **client-gated**: *"only available to people connected to Extend-A-Family Waterloo Region who provide direct support to a person who requires a **Controlled Act**"*) · **Sex Talks** · **Talking About Sexuality** · **Looking Out For Me**.
+⚑ **Lifts and Transfers and Medication Administration are the two a family caregiver would most want and would never find** — they are filed under "Health and Safety" for staff, not under anything family-facing.
+
+---
+
+# AXIS 13 — EMERGENCY-SERVICES REGISTRIES — ⛔ **VERIFIED ABSENCE, and it closes a question a sibling finder explicitly handed forward**
+
+**`01_municipal_sub_kw.md` line 475 reads, verbatim: *"Not settled by me: whether **Waterloo Regional Police** or the **Region of Waterloo** runs a vulnerable-person registry. That is out of my modality — a sibling finder should check."* I am that sibling. The answer is no, and here is the method.**
+
+## The finding
+**No police, fire, paramedic or municipal vulnerable-person / special-needs / medical registry exists anywhere in Waterloo Region.**
+
+- **GRAIN:** all three tiers of emergency service across all seven municipalities — the Waterloo Regional Police Service (the single police service for the whole region), the Region of Waterloo (paramedic services + emergency management), and the seven lower-tier fire services.
+- **METHOD — enumeration, not keyword search, on each of three independent surfaces:**
+  1. **WRPS.** ⚠⚠ **Its Drupal 11 `sitemap.xml` CONTAINS EXACTLY ONE URL — the homepage.** (`https://wrps.ca/sitemap.xml` → 200, 506 bytes, one `<loc>`, `https://wrps.ca/`; `?page=1…5` all return the identical 506 bytes.) **A sitemap-only agent would conclude this police service has one page.** ⚑ Recording it for the pool as a new failure mode: *a Drupal sitemap can hide the entire SITE, not merely the document layer the brief warns about.* Also: `www.wrps.on.ca` is a live alias whose own sitemap points at the canonical `wrps.ca`.
+     I enumerated instead by **scraping every `href` off the rendered home page → 112 distinct paths**, and by **driving Drupal core search at `/search/node?keys=…`**, which answers `curl` at zero WebSearch cost. Results: **`vulnerable person registry` → "Your search yielded no results"** · **`autism` → NO RESULTS** · **`Project Lifesaver` → NO RESULTS** · **`wander` → NO RESULTS** · **`crisis outreach` → NO RESULTS**. `vulnerable` matches only **Vulnerable Sector record checks**; `registry` matches only a **security-camera registry** (news, 29 May 2026) and a **Sex Offender Registry policy PDF**; `special needs` and `developmental` match only a volunteer posting, a sexual-assault page and a staff-training sentence. Then the three pages that could have carried one were read in full: **`/programs-and-initiatives/accessibility`** is **AODA compliance only** (feedback to `edi@wrps.on.ca`, accessible formats on request, WCAG 2.0 AA) with no registry and no programme; **`/about-us/programs-and-initiatives`** enumerates the *complete* list of ten initiatives — Evidence Submission Request, Race and Identity-Based Data Collection Action Plan, Police Auctions, Academic Partnerships, Accessibility, Automated License Plate Recognition, Body-Worn and In-Car Video, CCTV with ALPR, Privacy and Technology, Remotely Piloted Vehicle — **and not one is a disability service**; **`/learn/mental-health-assistance`** is a referral list to CAMH, ConnexOntario, Homewood and the province, i.e. **routing knowledge, not a local programme**.
+  2. **Region of Waterloo.** Full `sitemap.xml` enumeration (1,249 URLs). The **entire** `emergency-services-and-preparedness` branch is eleven pages — Alert WR, Ambulance and Paramedic Services (+6 children), Emergency Preparedness, Emergency Services Training Centre, Fire Services, Hospitals, Police Services — **and none is a registry.** `/emergency-preparedness/` read in full: HIRA, the Emergency Response Plan, the Emergency Social Services programme, emergency kits, a household plan, and **Alert Waterloo Region**. **The only thing named "registry" on the entire Region website is the LOBBYIST registry.**
+  3. **The seven lower tiers.** Sitemaps enumerated: kitchener.ca **2,021** `<loc>`, waterloo.ca **1,539**, cambridge.ca **653**, woolwich.ca **337**, wilmot.ca **252**, northdumfries.ca **225**, wellesley.ca **155**. `grep -iE 'vulnerab|registr|autis|disabilit|special-need|dement|wander'` over all seven returns **only** dog licensing, election/third-party-advertiser registration, recreation-programme registration, a conflict-of-interest registry and accessibility/AODA pages. This **independently reproduces** `01_municipal_sub_kw.md`'s Kitchener/Waterloo result and **extends it to all five remaining municipalities**, which no prior file covered.
+- ⚠ **A UNIVERSAL SERVICE IS NOT AN ABSENCE — what exists instead:**
+  - **Alert Waterloo Region (`alertwr.ca`)** — *"a joint initiative of the Region of Waterloo, City of Cambridge, City of Kitchener, Township of North Dumfries, City of Waterloo, Township of Wellesley, Township of Wilmot, Township of Woolwich, and the **Waterloo Regional Police Service**."* **All eight municipalities plus the police.** It is opt-in emergency notification with **no disability keying** — so it is the honest answer to *"how do I make sure I'm warned?"* but **not** to *"how do I make sure they know my son can't get down the stairs?"*
+  - **Kitchener Fire's Direct Detect** — a **paid** monitored fire/smoke/CO system wired to Kitchener Fire dispatch, ~$16/month renting or ~$7/month owning (recorded by `01_municipal_sub_kw.md`). ⚠ **No disability eligibility and no subsidy** — a commercial service that a family could easily mistake for a vulnerable-person programme.
+  - Waterloo Fire Rescue links Ontario's *Emergency preparedness guide for people with disabilities* and advises households to *"assign someone to help children, older adults and people with disabilities"* — **advice, not a register.**
+- **⚑ SO THE FAMILY-FACING ANSWER IS:** *"There is no vulnerable-person registry with police, fire or paramedics in Waterloo Region. Sign up for Alert Waterloo Region at alertwr.ca so you get emergency notifications, and make a household plan that names who will help — because no emergency service here holds a list."* **That is a real, useful, and currently unanswerable-from-our-data question**, and it is the kind of thing this axis exists to catch.
+- ⚠ **RECALL-LOSS CAVEAT:** a registry of this kind is often *only* documented in a community index record rather than on the service's own site, and **the 211 family — where such a record would most likely sit — is off limits by owner decision.** I therefore replaced that leg with a **three-surface own-site enumeration**, which is the stronger method, but the absence is one leg lighter than it would have been.
+
+---
+
+# AXIS 17 — MILITARY-FAMILY / MFRC — **NOT APPLICABLE, and here is the check**
+
+- **There is no Canadian Armed Forces base, wing or station in Waterloo Region, and therefore no Military Family Resource Centre in it.** The Region's own `sitemap.xml` (1,249 URLs) contains no military, base, CAF, veteran or MFRC page; the seven lower-tier sitemaps (5,182 URLs between them) contain none either.
+- **The Reserve presence is real but is not an MFRC.** The Royal Highland Fusiliers of Canada is an Army Reserve infantry regiment with armouries in **Cambridge and Kitchener** — a unit, not a family-support centre, and Reserve units do not run MFRCs.
+- **The nearest MFRCs are outside the area** — CFB Borden (Simcoe County) and the Hamilton/31 CBG detachment. ⚠ **A Reserve family in Waterloo Region is served at a distance, and the Simcoe area file already carries the military-family axis**, so the cross-area check the finder brief asks for is: *is there an MFRC whose published catchment names Waterloo Region?* **I did not settle that**, and it is the one open thread on this axis — recorded rather than absorbed.
+- **Confidence: HIGH** that no MFRC sits in the area; **MEDIUM** that no external MFRC claims it in catchment.
