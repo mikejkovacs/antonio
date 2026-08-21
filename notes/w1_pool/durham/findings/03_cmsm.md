@@ -776,3 +776,47 @@ Both from `https://www.durham.ca/living-here/housing-and-homelessness/homelessne
 - **The OW/ODSP discretionary rates, the funeral-and-burial rate, and the
   domiciliary-hostel / residential-care class** were delegated to sub-agent 1 and are written up
   in `03_cmsm_sub_ow.md` — not repeated here.
+
+### ⭐ Transitional Support Program (TSP) — Region-run Intensive Case Management, found only in a news release
+Source: `https://www.durham.ca/news/posts/no-one-left-behind-durham-region-s-transitional-support-program-helps-those-in-crisis/`
+— LOADED-OK (200, 15,629 b), **dated 10 October 2025**. There is **no service page for the TSP
+anywhere in durham.ca's 2,407-URL sitemap.**
+- **What it is, Region's words:** "the Region of Durham supports **Intensive Case Management**
+  support across the system. The Region's **Transitional Support Program (TSP)** of dedicated
+  **case co-ordinators** connect individuals with essential **financial, health, wellness and
+  housing resources** through Intensive Case Management."
+- **Four named streams:** case management for the **Oshawa Micro-homes** residents to transition
+  into permanent housing · a **Veterans Homelessness Program** ("case management for confirmed
+  veterans experiencing homelessness in Durham Region") · **By-Name List housing support** ·
+  and email intake — "The TSP team responds to inquiries from community members who email
+  **HomelessHelp@durham.ca**."
+- **How to apply:** the only published route is that email address. No phone, no form, no page.
+- **Currency evidence:** dated release; "There are **more than 1,000 people** on Durham Region's
+  By-Name List **as of August** [2025]"; "This year, **293 individuals** on the By-Name list have
+  moved into housing." (Compare Report #2025-COW-14's "more than 400" — the list roughly
+  doubled between the report and the release. Both sides quoted; do not carry one number alone.)
+- **Role statement worth carrying verbatim:** "As the **Service System Manager** of local
+  homelessness supports, the Region of Durham establishes policies that promote affordable
+  housing development; manages social housing; creates local housing and homelessness plans;
+  contributes and co-ordinates housing funding; develops and administers housing and
+  homelessness programs; and reports on progress."
+- **Disability hook:** ⚠ **none published** for the TSP itself. Recorded because Intensive Case
+  Management is the mechanism an adult with a cognitive or mental-health disability actually
+  reaches housing through in Durham, and because MHOP/PCOP (above) sit alongside it. **Row only
+  if a verifier can find a disability gate; otherwise routing knowledge.**
+- ⚠ **A stale link inside this 2025 release:** it points at
+  `/living-here/ontario-works-social-assistance/homeless-shelters/#abouthomelessness`
+  (the `durham.ca/AboutHomelessness` vanity path), which **now returns HTTP 404** — the content
+  moved to `/living-here/housing-and-homelessness/homelessness-supports/`. Loaded and confirmed.
+- **Confidence:** high on existence and mechanics; medium on current staffing.
+- **Already carried?** `grep -i "Transitional Support Program" data/` → **0 hits. NEW.**
+
+### Poverty Response Program (PRP) — announced, not yet a programme
+`https://www.durham.ca/news/posts/region-of-durham-to-develop-a-poverty-response-program/`
+(LOADED-OK, 200, 14,375 b), **17 October 2024**: "the Regional Municipality of Durham announces
+the **creation of a Poverty Response Program**… being developed by Durham Region Social Services
+and the Health Department, in collaboration with **Davis Pier Consulting**… **There will be
+engagement opportunities… shared publicly when available.**" **No benefit, no intake, no
+eligibility.** Recorded as a **forward signal** only — a family cannot apply for anything today,
+and this is precisely the kind of announcement that later reads like a live programme. Re-check
+at the next freshness pass.
