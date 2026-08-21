@@ -39,3 +39,44 @@ _(in progress — this file is written early and re-saved as the sweep runs)_
 - **Disposition I'd propose:** **routing knowledge, not a row** — but recorded because a verifier would otherwise spend the same hour I did. The 56-page enumeration is the verified absence.
 - **Already carried?** `grep -i 'Basse-Ville\|Lowertown'` → **0 hits** in the register, **0** in `data/`.
 
+### OCAPDD — People Offering Dumpster Diversion (PODD)
+- **What it is:** A federal-government contract that employs adults with developmental disabilities diverting office surplus from landfill.
+- **Who runs it:** OCAPDD / Open Hands (charity), under its Employment Services line
+- **Which municipality:** City of Ottawa
+- **Catchment:** OCAPDD's stated service area, "Ottawa (City of) and Cornwall"
+- **Disability hook:** quoted — "This contract with **Public Services and Procurement Canada** provides employment to a number of **people with developmental disabilities** who successfully divert over 95% of left over office items away from dumpsters."
+- **Ages:** adults (OCAPDD's adult services); not separately stated
+- **Cost / value:** paid employment; MCCSS-funded service ("The Ministry of Children, Community and Social Services fund our employment services")
+- **How to apply:** "Access to our services are made by **referrals by Developmental Services Ontario**" — i.e. via DSOER
+- **URLs:** `https://ocapdd.on.ca/?ID=61&Language=ENG` LOADED-OK; parent `?ID=59` (Employment Services) LOADED-OK
+- **Contact:** 613-569-8993; 229 Colonnade Road South, Ottawa ON K2E 7K3 (first-party, `?ID=5`)
+- **Currency evidence:** live on the current site 2026-08-21; DSO-referral routing consistent with `?ID=58`
+- **Confidence:** high on existence and the hook; medium that it is currently accepting placements (no dated artifact)
+- **Already carried?** `grep -i PODD` → **0** in the register, **0** in `data/`.
+
+### OCAPDD — Horticultural Plant Maintenance Program
+- **What it is:** Community-based paid work maintaining tropical plants in Ottawa offices, plus recyclable pick-up and sorting in federal buildings.
+- **Who runs it:** OCAPDD / Open Hands, Employment Services line
+- **Catchment:** "various locations throughout the **Ottawa area**" plus "several government buildings in **Tunney's Pasture**"
+- **Disability hook:** sits under Employment Services, whose own page states MCCSS funding and DSO referral — the whole line is developmental-disability-gated by OCAPDD's eligibility rule ("must have a developmental disability and be residents of the Province of Ontario", `?ID=58`)
+- **Ages:** adults · **Cost:** paid, full and part time
+- **How to apply:** DSO referral
+- **URLs:** `https://ocapdd.on.ca/?ID=62&Language=ENG` LOADED-OK
+- **Confidence:** high on existence; medium on currency
+- **Already carried?** `grep -i "Plant Maintenance"` → **0** register, **0** `data/`.
+
+### OCAPDD — The Rec Hub (171 Donald Street)
+- **What it is:** A half-day leisure/recreation/learning centre — the fourth OCAPDD recreation site, and the only one gated to OCAPDD residents.
+- **Disability hook + the gate:** quoted — "The Rec Hub offers half day sessions **to people living in OCAPDD residential programs**." That restriction is the finding: a family not already in OCAPDD housing cannot use it, unlike Loeb, CTC and Silver Spring Studio.
+- **What's offered:** "Baking, Spa, Crafts, Board games, **Snoezelen**, Gym, Cooking…"
+- **URLs:** `https://ocapdd.on.ca/?ID=41&Language=ENG` LOADED-OK
+- **Confidence:** high · **Already carried?** `grep -i "Rec Hub"` → **0** register, **0** `data/`.
+
+### OCAPDD — Passport-purchasable Silver Spring Studio sessions, with a named human door
+- **What it is:** OCAPDD sells day-programme sessions that a family can buy **with Passport funds**, and publishes a named staff contact for arranging it.
+- **Disability hook / route:** quoted — "You can use your **Passport funds** to purchase sessions at the Silver Spring Studio… For more information please contact **Sarah Rado, Service Development Consultant at 613-404-9394**."
+- **Cost:** fee-for-service or Passport; Studio "started in **July 2022**"; booking via **MyCommunityHub**
+- **URLs:** `?ID=66` (Passport Services/Fee for service) LOADED-OK; `?ID=38` (Silver Spring Studio) LOADED-OK
+- **Why it matters:** this is the operational layer the depth rubric keeps asking for — a *named person and direct line* for converting Passport dollars into a real placement, not a general switchboard.
+- **Confidence:** high (first-party, both pages) · **Already carried?** the register holds OCAPDD (O088/O169/O348) but `grep -i MyCommunityHub` → **0** register; the Passport-purchase route and Sarah Rado's line are not in it.
+

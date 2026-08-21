@@ -150,3 +150,197 @@ items **15 / 43** francophone child-care centres.
 The consequence is concrete: a francophone Ottawa family can insist, **by statute**, on French
 service from CISS's operator.
 
+## GAP 2 — OCAPDD read IN FULL: **CLOSED**, by enumerating the ID space
+
+OCAPDD does not run WordPress. `wp-json` **404s**, `sitemap.xml` / `sitemap_index.xml` /
+`sitemap-index.xml` all **404**. It is an older ASP-style CMS whose entire content lives at
+`?ID=<n>&Language=ENG`. So the own-site leg here is an **enumeration of the ID space, not a
+crawl** — the brief's "enumerate a register, never grep it", applied to a website.
+
+**Method:** `curl --compressed` with a browser UA over **IDs 1–170**, 25 at a time. All 170
+returned 200. Empty IDs return a **1,147-byte navigation-chrome-only body** — a fifth variant of
+the blocked-200 worth naming: *the site's own empty-page template*. Diffing every body against a
+known-empty one (ID 50) isolates real content: **50 content pages**, IDs 1–5, 14, 15, 17–21,
+23–25, 31–33, 36, 38–41, 55, 56, 58–68, 70, 71, 73, 74, 78, 79, 83, 93, 104–107, 113, 115.
+Saved to `ocapdd_all.txt`. That is the "read IN FULL" the gap asked for, and it is reproducible.
+
+### CORRECTION to O169 — OCAPDD's contact is now FIRST-PARTY, and the 404s were guessed paths
+
+- **What we carry (O169):** urls include "`https://www.ocapdd.on.ca/contact-us/` (404)" and
+  "`https://www.ocapdd.on.ca/contact/` (404)"; contact recorded as "229 Colonnade Rd. S…
+  613-569-8993 (**third-party aggregate listing, NOT first-party-confirmed — contact page
+  404'd**)"; the site called "LOADED-OK but **thin — no address/phone on the page as fetched**".
+- **What the source says:** `https://ocapdd.on.ca/?ID=5&Language=ENG` — LOADED-OK —
+  > "Telephone **(613) 569-8993** · Fax (613) 569-9865 · Mail **229 Colonnade Road South Ottawa
+  > ON K2E 7K3** · E-mail ocapdd@ocapdd.on.ca · **Charity Registration 107 806 010 RR 0001**"
+  plus a **ten-person named director list with direct extensions and emails** (CEO David
+  Ferguson x223; four Directors of Supports and Services; note Josée Poirier's address is
+  `@open-hands.ca`, corroborating the OCAPDD/Open Hands dual identity).
+
+The 404s were real but they were **WordPress-shaped guesses at a non-WordPress site**. Nothing
+was missing; the path convention was. O169's contact can be upgraded to first-party and the
+charity registration number is new.
+
+### O348's justice gap is now a VERIFIED ABSENCE, not a gap
+
+- **What we carry (O348):** "OCAPDD's own site not directly navigated for a justice/court/dual-
+  diagnosis program page this pass — **a gap, not a confirmed absence**… Own-site leg NOT
+  completed."
+- **Now:** own-site leg completed. **GRAIN:** a justice, court-diversion, or dual-diagnosis
+  programme published by OCAPDD on its own site. **METHOD:** full enumeration of ID 1–170, 50
+  content pages diffed and read. **RESULT:** none exists. The complete supports-and-services set
+  is Residential Services (31) · Community Support Services / SIL (32) · Recreational services
+  (33) with four sites — Loeb (40), CTC (39), Silver Spring Studio (38), The Rec Hub (41) — plus
+  Action! (60) · Homeshare / Lifeshare (36) · Employment Services (59) with EmployAbility, PODD
+  (61) and Horticultural Plant Maintenance (62) · Passport/fee-for-service (66) · Silver Spring
+  Farm (63). That is the whole of it.
+
+### A trap this pass walked into and out of — the "Atlas of Resources in ID"
+
+ID 73 is titled **"Atlas of Resources in ID"** and reads like an Ottawa intellectual-disability
+resource directory. Two things went wrong and both are worth recording:
+1. The anchor is **absent from the raw HTML my regex saw but present in the DOM** — the inverse
+   of the measured "commented-out dead code" trap. The browser gave the path in one call:
+   `/Content/Publications/Atlas of Resources in ID/Atlas of Resources in ID.pdf`. My guessed
+   `/Content/…` path 404'd.
+2. Downloaded (LOADED-OK, **5,861,552 b, 108 pp**, extracted with pypdf) it is
+   **"Atlas: global resources for persons with intellectual disabilities: **2007**", © World
+   Health Organization**, a global epidemiology report. **Not an Ottawa resource list, and 19
+   years old.** Recorded so nobody spends the same hour. "A page that exists is not evidence."
+
+## GAP 7 (part) — DSOER's disputed direct line: **RESOLVED. Do not ship 613-748-5899.**
+
+Both sides, quoted:
+- **The disputed source (as O153 records it):** champlainhealthline record for L'Arche Ottawa
+  `displayservice.aspx?id=212436` — **LOADED-OK, 17,204 b** — "Application: **Call Developmental
+  Services Ontario (DSO) at 613-748-5899 to apply**", page footer "**Updated September 24, 2025**".
+- **The operator's own site:** `https://scsonline.ca/services/dsoer/` — **LOADED-OK, 19,901 b,
+  plain curl, no block** — publishes "Email: **admin@dsoer.ca** · Telephone: **1-855-376-3737** ·
+  TTY: Bell TTY Relay service · Fax: 1-855-858-3737", and for the operator "**Service
+  Coordination Support/Soutien (SCS)**, 507 - 1400 boul. St. Laurent Blvd. Ottawa, ON, K1K 4H4 ·
+  Main office phone number: **613-748-1788** · Fax: **613-748-1018** · admin@scsonline.ca".
+
+**613-748-5899 appears nowhere on the operator's own site.** The 613-748 exchange *is* SCS's
+(-1788 main, -1018 fax), which is why the number looks plausible — but it is published only by a
+third-party directory, and a registry is STRONG for existence, **WEAK for currency**.
+
+**Independent corroboration of the toll-free number from a third agency**, found while reading
+OCAPDD: `ocapdd.on.ca/?ID=58` — "register with Developmental Services Ontario Eastern Ontario by
+**calling 1-855-376-3737**".
+
+**Ship 1-855-376-3737 (+ admin@dsoer.ca), with SCS main office 613-748-1788 as the operator
+line. O153's PHONE disposition can be closed without phoning.** Note also: `dsontario.ca/regions/eastern`
+and `dsontario.ca/find-your-dso/eastern-region` both **404** — pass-1 URL guesses, not blocks.
+
+**Bonus, not in the register:** DSOER runs a **Housing Navigation** service — "Housing
+Navigation in Ottawa · Need help finding local housing resources? Contact: admin@dsoer.ca ·
+1-855-376-3737", with a brochure and a "Housing Navigation Video for adults with developmental
+disabilities". `grep -i 'housing navigation'` → **0** in the register.
+
+## GAP 8 — the "2022 threshold" LICO reference: **RESOLVED. The THRESHOLD is stale; the page's REFERENCE to it is CURRENT and accurate.**
+
+Read in a browser (`ottawa.ca` is an Incapsula blocked-200 to curl). The eligibility text is in a
+collapsed wizard step — `document.body.innerText` returns **1,098 chars** and contains no LICO
+string at all, while `main.textContent` returns **4,205 chars** and contains **10** matches. A
+finder reading only rendered text would have concluded the page says nothing about LICO.
+
+Verbatim:
+> "Financial eligibility is based on maximum asset levels and low-income cut-offs (LICOs) …
+> **LICO is an income threshold set by the Government of Canada and changes yearly. Currently,
+> the 2022 threshold is used to determine eligibility.**"
+
+The sentence is **not stale prose left behind on a live page** — it is a correctly-tensed,
+present-tense statement ("Currently") that the City is applying a **2022-vintage LICO in 2026**,
+and it says in the preceding clause that LICO changes yearly. The page distinguishes the two
+things itself.
+
+**So the two candidate findings resolve as: threshold = stale (by ~4 years); reference = accurate.**
+And the consequence points the *unhelpful* way for families: an unindexed 2022 income ceiling
+admits **fewer** households in 2026 than the current LICO would. **Carry it as published — do not
+"correct" the year.** O035's currency flag should be reclassified from a documentation defect to
+a live policy fact. Same template wording appears on EHSS (O033), so the same reading applies there.
+
+Asset table captured while I was in it (Table 1, maximum asset levels): applicant alone $5,000 →
+$8,500 at 7 dependants; applicant + spouse $7,500 → $11,000.
+
+## GAP 10 — spot-check of the four thin `10_axes_c` extractions
+
+The register's own caveat was right about the *shape* of the thinness — of 19 `10_axes_c` rows,
+**13 carry `urls: not stated`**, including six at `SHIP`. But the thinness is **missing
+provenance, not fabricated content**. Two checks, opposite results:
+
+**PASSED — O370 Canadian Guide Dogs for the Blind, Autism Service Dog Program.** All three
+load-bearing quotes reproduce verbatim on the live page (`guidedogs.ca/autism-service-dogs/`,
+**LOADED-OK 36,749 b, plain curl**): "Autism Service Dogs support children **aged 2 to 5 (at time
+of application)** who are on the Autism Spectrum"; "as this is currently a pilot project, we are
+**only accepting applicants from the greater Ottawa area** at this time"; "the Autism Service Dog
+program waitlist is **now open**". The extraction is sound; it just needed its URL.
+
+**FAILED — O394's absence is refuted from inside the register itself.**
+- **What we carry (O394, `ABSENCE`, confidence high):** "**No local nonprofit door in Ottawa that
+  helps a family complete a DTC (T2201) application** or open an RDSP", grain "a local agency in
+  Ottawa that actively helps complete a DTC application… as distinct from an organisation that
+  merely mentions these programs exist", method "an ENUMERATED seven-body provider set".
+- **What the register ALSO carries (O197, same pass):** the **GAIN Program** at Vision Loss
+  Rehabilitation Canada — free, ESDC-funded, DTC and CDB application help **including appeals**,
+  and explicitly not vision-gated.
+- **What I verified this pass:** `visionlossrehab.ca/en/disability-benefits-navigation`
+  **LOADED-OK 14,374 b** — the GAIN page is live, and its FAQ carries the item "**I do not have
+  vision loss; can I still access the GAIN Program?**". And
+  `visionlossrehab.ca/en/locations` **LOADED-OK 10,535 b** — "**Ottawa · 1385 Bank St, Suite 315,
+  Ottawa ON, K1H 8N4 · Telephone: 1-844-887-8572 · Fax: 613-563-1898 · Hours: Services by
+  Appointment, Monday to Friday, 8:30 - 4:30**".
+
+O394's seven-body enumerated set **did not include VLRC**. A physical Ottawa clinic, staffed by
+appointment, doing exactly the thing the absence says nobody does. **O394 must be downgraded**;
+at most it survives at a much narrower grain — "no Ottawa-*headquartered* nonprofit whose
+*primary* purpose is DTC/RDSP completion". As published it would make Antonio tell an Ottawa
+family that no local help exists for the DTC, which is false and is exactly the failure mode the
+proactivity rule exists to prevent.
+
+## The two RULINGS' outstanding conditions
+
+### PPRC (O167) — condition **MET**. It is a genuinely contracted provider.
+- **Independent source (test 1):** `eoworks.ca/about-us/service-providers/` — **LOADED-OK,
+  62,150 b, plain curl** — lists "**Performance Plus Rehabilitative Care Inc. – Ottawa (Head
+  Office)** · Ottawa · Address: **150 Elgin Street, Ottawa, Ontario K2P 1L4**". `eoworks.ca` is
+  **WCG's** site (its own `wp-json` carries a "WCG Disability Inclusion Guide" page), and WCG is
+  the **Employment Ontario Service System Manager for Ottawa** per register row O164 — so this is
+  the *contracting body's own* provider list, not a directory.
+- **First-party corroboration:** `pprc.ca` — **LOADED-OK, 22,889 b** — "**As an approved service
+  provider for the Ministry of Labour, Immigration, Training and Skill Development (MLITSD),
+  Integrated Employment Services Delivery (IESD)**, we've been helping clients in **Ottawa and
+  the surrounding areas** with employment planning…"
+- **The carried condition holds:** the employer-facing side is out of scope. `pprc.ca`'s page
+  enumeration (25 pages via `wp-json`) shows a **WooCommerce shop** (`/shop/`, `/cart/`,
+  `/checkout/`, `/my-account/`) selling Courses, and a "How We Help Employers" tree. Those are
+  fee-based and OUT. The job-seeker side is the in-scope half.
+- **05_news's exclusion argument is answered:** it said "no government contract comparable to
+  Lifemark's Para Transpo assessor role was found tying it to a public program." One was found.
+
+### ANCHOR (O186) — condition **MET, and the register is now out of date on both halves.**
+- **Ward boundary — superseded.** *What we carry:* "Somerset and Kitchissippi wards as of this
+  sweep". *What the source says*, `…/anchor/anchors-boundaries` **LOADED-OK in a browser**:
+  ANCHOR's boundary is published in **streets, not wards** —
+  > "North: Ottawa River, Beechwood Avenue/Hemlock Road · East: **St-Laurent Boulevard** ·
+  > South: Carling Avenue, ON-417, Lees Avenue · West: Island Park Drive"
+  with a live address-lookup map. Any ward-based answer is the wrong shape.
+- **"Expanding east at end of Q2 2026" — IT HAPPENED.** Two dated first-party memos, both
+  reached by same-origin `fetch` from inside the browser after `ottawa.ca` served curl an
+  Incapsula blocked-200 (**1,053 b**) on `/en/node/3044001`:
+  - **March 12, 2026** memo, Clara Freire, GM Community and Social Services: "In December 2025,
+    City Council approved **$700,000** through the 2026 budget process to accelerate the
+    expansion… **The expanded boundaries will go into effect at the end of Q2 2026** with a move
+    eastward to St-Laurent Boulevard (East), Trans-Canada Hwy/ON-417 (South), Rideau Canal
+    (West), and Beechwood Avenue (North). This will cover the areas of Byward Market, Lowertown,
+    Sandy Hill, Lees Towers, Vanier, and Overbrook."
+  - **June 15, 2026** memo — the one that settles it: "**June 15, 2026, ANCHOR will begin
+    providing service eastward to include the Byward Market, Lowertown, Sandy Hill, Lees Towers,
+    Vanier and Overbrook.** The ANCHOR boundaries now include: North: Ottawa River, Beechwood
+    Avenue, and Hemlock Road · East: St-Laurent Boulevard · South: Carling Avenue, Trans-Canada
+    Highway/ON-417, and Lees Avenue · West: Island Park Drive."
+  The June memo's boundary **matches the live boundaries page exactly**, which is the
+  corroboration that the change shipped rather than merely being announced.
+- Register O186's warning "⚠ imminent but NOT confirmed complete as of 2026-08-21" is now
+  **confirmed complete since 2026-06-15** — two months before the sweep, not after it.
+
