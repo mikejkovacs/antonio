@@ -1728,3 +1728,65 @@ a registry record, but **that URL must never ship**.
 school anywhere in Ontario.** Amethyst School and the Robarts School for the Deaf share one
 London campus. Like the missing Alzheimer/Dementia Society row, this is a cross-area finding an
 area sweep would never name.
+
+## 102. ⚠ REPORTED: OUR OWN `grep` CAN MANUFACTURE AN ABSENCE — reported twice, NOT reproduced by the orchestrator
+
+**Two agents in one tree independently hit it**: the system `grep` is **ugrep 7.8.4**, and they
+report it throwing *"exceeds complexity limits"* on `.{0,120}`-style patterns over UTF-8 HTML and
+**returning no matches**. A sub-agent found the fix — `LC_ALL=C`.
+
+**⚠ I tried to reproduce it and could not.** On a small crafted file and on a real 53,911-byte
+municipal page, `grep -oE 'X.{0,120}'` returned correct matches with and without `LC_ALL=C`,
+exit 0 both ways. So the trigger is narrower than "UTF-8 HTML" — probably a specific pattern
+shape, file size or encoding the reproduction did not hit.
+
+**Recorded as REPORTED-AND-UNREPRODUCED rather than as a rule**, because the distinction matters:
+two agents describing a failure they hit is evidence; my failing to reproduce it is not a
+refutation, and neither is it confirmation. **Both halves belong in the record.**
+
+**What to do anyway, because it costs nothing:** prefix `LC_ALL=C` on bounded-repetition greps
+over fetched HTML, and — the general rule this sits under — **treat an empty result from your own
+tooling as a possible TOOL FAILURE, not an absence.** Every silent-failure class this wave has
+measured has been about a source lying about emptiness; this is the first candidate for the
+*instrument* doing it, and the same discipline applies: **verify by finding something you know is
+there before believing you found nothing.**
+
+## 103. ⚠ AN "ODSP PROOF RULE" IS NOT AN AUTO-QUALIFICATION — I relayed this one wrongly
+
+I carried into several briefs that Abilities Centre's Membership Assistance Program accepts *"an
+ODSP statement as proof"*, framed alongside the Whitby MS-410 finding where **ODSP receipt alone
+grants 100% coverage**. **Those are different things and the Durham finisher caught it.**
+
+MAP's ODSP Statement is **one of several alternative INCOME PROOFS**, followed by *"a completed
+application for review."* **Do not write "ODSP recipients qualify."**
+
+The distinction is exactly the one that makes MS-410 valuable — there, ODSP receipt **is** the
+test and the page hides it. Conflating "accepted as proof of income" with "qualifies on receipt"
+would over-claim in the same breath as the finding that under-claiming is the common defect.
+**Per programme, establish which of the two it is, and quote the clause.**
+
+⚠ **And a counter-example from London the same day, where it IS an auto-qualification**: London's
+recreation fee assistance carries an **explicit ODSP auto-qualification**, clause 4.11. Both
+shapes are real; neither may be assumed.
+
+## 104. ⚠ "DO NOT TELL A DURHAM FAMILY THEY CAN TEXT 9-1-1"
+
+Two sources, and they disagree in the direction that matters. **Durham Regional Police's own
+release (2026-06-25)**: *"voice calling is currently the only way to reach 9-1-1"*, real-time text
+*"not yet available."* **The national operator's page (modified 2023)**: Ontario is covered
+province-wide.
+
+⚠ **And the bigger finding is the silence.** Neither DRPS's **886-URL sitemap** nor `durham.ca`
+mentions T9-1-1 **at all**. The only place a Durham family is told anything is a single municipal
+fire page.
+
+**A national rollout page is not evidence about a local PSAP.** Text-to-911 requires the
+answering point to support it, and a deaf or non-speaking family acting on the national page
+would try a channel that does not answer. **The row says what DRPS says, with its date.**
+
+⭐ Two things came out of the same axis: **`centraleasthealthline.ca/alphaListing.aspx` is an
+UNCAPPED FULL ENUMERATION** — 52 fetches, **1,914 names**, zero search cost, and it belongs in the
+standing instrument list. And **three new axes are proposed for the checklist**: a PSAP's
+accessible-communication status · the upper-tier municipality as a **direct clinical provider** ·
+national charities' local chapters **enumerated alphabetically** (which is how Parkinson Canada –
+Durham Region surfaced with **zero hits in `data/` and zero across all 42 prior pool files**).
