@@ -41,17 +41,38 @@ regions. `Central` is right for its populated core (Everett, Colgan, Loretto); R
 Lisle do not follow it. Write the row to the core and say so, rather than asserting a clean
 boundary the province does not have.
 
-**Disposition: fix inside this wave's batch, not asserted here.** Extending
-`loc_oh_athome_york` is a *reclassifying* edit — the row would newly render into the `simcoe`
-slice as well as `york` — so it is full-gate class, and W1's gate is full. It needs the
-own-site leg first (does the Central region page list a South Simcoe office?), per the absence
-bar. **Budget check: the row renders ~1,337 chars ≈ 545 tokens, against Simcoe's estimated
-1,406 tokens of headroom. It fits, and it leaves ~860.**
+**✅ FIXED 2026-08-21 (`268670f`), after the own-site leg the absence bar requires.** Neither
+region page enumerates municipalities, so neither confirms nor denies — stated in the row
+rather than smoothed over. What corroborates the router is office geography, read the same
+day: **Central publishes three offices (Markham, Newmarket, North York) and Newmarket is the
+nearest branch office of ANY region to all three municipalities; North Simcoe Muskoka
+publishes exactly one, Barrie.**
+
+The row's own 2026-08-20 note had already refused a third-party registry's *"York Region,
+South Simcoe County, and parts of North Toronto and Etobicoke"* as 11.5 months old and outside
+any trust window. That refusal was right, and this pass supplies precisely the first-party
+dated evidence it said was missing.
+
+Reclassifying edit → full gate, which W1's is. **Exact cost, measured rather than estimated:
+simcoe 118,436 tokens.**
 
 ## 2. ⚠ Hamilton and Simcoe have almost no headroom, and the budgets are now FIXED
 
-Measured today: hamilton 117,362 / 120,000 · simcoe 118,594 / 120,000 · york 103,810 ·
-peel 91,288. Four standing ambers, as the W1 block predicts.
+The validator's estimate errs high by design (+0/+6%). The EXACT counts, after the south
+Simcoe fix, are what the wave must be planned against:
+
+| slice | exact | validator estimate | real headroom to the 120,000 fail |
+|---|---:|---:|---:|
+| **simcoe** | **118,436** | 119,162 | **1,564** ← the wave's binding constraint |
+| hamilton | 113,668 | 117,362 | 6,332 |
+| york | 97,047 | 103,865 | 22,953 |
+| peel | **86,063** | 91,288 | 33,937 — **exact is BELOW the 90K warn; the amber is an estimator artifact** |
+| halton | 52,923 | — | — |
+| toronto | 50,926 | — | — |
+
+Core 236,197 (79% of its trigger). Deepest served prefix simcoe 354,633 (89% of the 400,000
+fail). Compact **737,120** — which is the plan's number, confirmed, and the reason this wave's
+gate cannot have a full arm.
 
 The R1 review fixed the budgets permanently (2026-08-21): the 737K full arm that validated the
 last raise **expires at W1**, so no future raise can be validated the way that one was. The
