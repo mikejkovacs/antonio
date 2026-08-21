@@ -6,7 +6,7 @@ the Toronto retro nearly did the same work twice off a stale "what is left" line
 is updated as things land, and **anything it claims is checked against `data/` before being
 acted on.**
 
-Last updated: 2026-08-21 (Phase A shipped to `data/`; Ottawa pass 1 complete).
+Last updated: 2026-08-21 (Phase A shipped; Ottawa pass 2 done and NOT dry; 58 method items).
 
 ---
 
@@ -18,7 +18,8 @@ Last updated: 2026-08-21 (Phase A shipped to `data/`; Ottawa pass 1 complete).
 | **Local prep** | ✅ DONE. `ssm_city` area shape + `AREA_NAME_ALIASES` (`c57ecc1`) · Ajax short-name exemption + step-0 findings (`2fa1a1c`) · paired-probe harness guard (`0e15398`) · finder/critic/axis briefs (`43fdad1` and before). |
 | **South Simcoe home-care gap** | ✅ FIXED (`268670f`) — the one real defect step 0 surfaced. |
 | **Phase A — geography** | ✅ **DONE AND IN `data/`** (`4fce1c8`). 37 municipalities, `covered=true`, five slices rendering, coverage prose updated in three places, 11 aliases dropped with reasons, 9 ambiguous tokens dispositioned (6 resolved by declaration, 3 dropped at source) → **ambiguous drops nine → ZERO**. Fixtures 73 → 109. |
-| **Phase B — finders** | **Ottawa PASS 1 COMPLETE** — all ten modalities landed (01 municipal · 02 211index · 03 cmsm · 04 provlocal · 05 news · 06 snowball · 07 browser · 08/09/10 axes), Sonnet-5 throughout, models named on every spawn. Register being built. **Durham · Waterloo · London · Niagara: `01_municipal` running on OPUS** (the comparison arm); their other nine modalities not started. |
+| **Phase B — finders** | ⚠ **Ottawa PASS 2 IS DONE AND WAS NOT DRY — a PASS 3 IS REQUIRED and the register must be REBUILT.** Pass 2 added ~124 new names on top of the frozen 396, closed nine of ten named gaps, resolved the FLSA contradiction, and corrected several register entries. The stopping rule is two consecutive dry passes; this was pass 2 and every angle produced. **Durham · Waterloo · London · Niagara: `01_municipal`, `04_provlocal` and `02_211index` done; `03_cmsm` running.** Still to run per area: `05_news` · `06_snowball` · `07_browser` · `08/09/10_axes`. |
+| *(pass 1, for the record)* | **Ottawa PASS 1 COMPLETE** — all ten modalities landed (01 municipal · 02 211index · 03 cmsm · 04 provlocal · 05 news · 06 snowball · 07 browser · 08/09/10 axes), Sonnet-5 throughout, models named on every spawn. Register being built. **Durham · Waterloo · London · Niagara: `01_municipal` running on OPUS** (the comparison arm); their other nine modalities not started. |
 | **Phase B2 — critics** | ⏳ not started (brief written). Gated on a FROZEN register per area. |
 | **Phases C–H, grid, scenarios, gate, ship** | ⏳ not started |
 
@@ -48,6 +49,24 @@ control is `--context-mode wave` with `--wave-areas` re-derived at run time.
   though Hamilton's equivalent is — a standing grid cell.
 - ⚠ **Edgewood Care Centre closes 30 September 2026** — a 100+ resident licensed disability care
   home. Today is 21 August: it has NOT closed. Anything written must read true in both windows.
+
+## ⚠ THREE THINGS THAT MUST HAPPEN BEFORE ANY REGISTER IS TRUSTED
+
+1. **RE-SCORE EVERY REGISTER'S CORROBORATION.** `211ontario.ca` / `211north.ca` /
+   `211central.ca` / `cneo-nceo.ca` are **skins over ONE dataset** (identical 8-digit record ids),
+   and a detail endpoint is **not portal-scoped** — a Simcoe-only id resolves on Durham's URL.
+   Ottawa's register claims "two-index corroboration" on at least two rows (O075, O076) that have
+   **one witness published twice**. Corroboration is by BACKEND, not hostname; record-id shape is
+   the cheap test (healthline 5–6 digits, 211 skins exactly 8).
+2. **VERIFICATION IS EDITING, NOT TRIAGE.** A corroboration pass took 17 single-witness SHIP
+   proposals and returned **17 corroborated-WITH-CORRECTION and ZERO clean** — none refuted, none
+   right as written. W0's 32–64% "movement" reads as rejection; this says it is mostly
+   COMPLETION. **`SHIP-WITH-CORRECTION` must be a first-class verdict**, and the verifier brief's
+   "what moved" line is the load-bearing field, not the verdict.
+3. **RUN THE SIBLING-ANALOGUE PASS ACROSS THE FINISHED REGISTERS, not just `data/`.** Two
+   province-wide gaps are already visible and neither is an area finding: **no Alzheimer/Dementia
+   Society row exists anywhere in Ontario**, and `prog_mno_community_support_services_simcoe` is
+   carried, correct and **catchment-blind** while MNO runs an Ottawa office.
 
 ## Facts a resuming session must not re-derive
 
