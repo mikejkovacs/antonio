@@ -1083,35 +1083,102 @@ Devices, Home Repairs, Parking Permits and ODSP · **SMILE Canada**, **St Joe's 
 
 # TALLY
 
-**NEW candidates surfaced by this modality: 34 bodies** (plus 3 depth additions and ~30
-checked-and-excluded records recorded by name so they are not re-litigated).
+## Two indexes swept to convergence, both at ZERO WebSearch cost
+
+| index | nodes pulled | distinct records | Ottawa records unmatched in the frozen register |
+|---|---:|---:|---:|
+| `champlainhealthline.ca` (ASP.NET) — 20 disability leaf nodes + 11 from four adjacent categories | **31** | **470** | **73** |
+| `211north.ca` (WordPress/Findhelp) — **all ten** disability nodes, topicPath 33–42 | **10** | **266** | **102** (of which ~80 correctly out of scope) |
+
+Pass 1 pulled **3** of champlainhealthline's 21 leaf nodes and **1** of 211north's 10, and
+exhausted its 200-call WebSearch budget doing so. Neither index needed a single search call.
+
+## New candidates: 34 bodies from the healthline sweep + 12 more from the 211north diff
 
 | grouping | bodies |
 |---|---:|
 | Day programmes / community participation / supported living | 9 — BEING Studio · Ottawa Foyers Partage · OFP ComputerWise · Ottawa-Carleton Lifeskills · Sonshine Families · Main Street Community Services · Fostering Forever Friendships · Patro d'Ottawa (DD stream) · Journey House |
 | Sport, recreation and arts | 8 — Propeller Dance · SkiAbility Ottawa · Special Hockey Heroes · GleeCeptional · Happy Trails · The School of Dance "Connecting with Dance" · "Catch A Smile!" FISF · Social Network for Youth of Ottawa-Carleton |
 | Equipment, money and statutory rights | 3 — STRIDE G.A.P. · The War Amps CHAMP/JUMPStart *(national grain)* · Residential Placement Advisory Committee |
-| Health / rehab / mental health | 6 — Dementia Society of Ottawa and Renfrew County (support groups) · Brain Injury Association of the Ottawa Valley · The Robin Easey Centre (TOH) · The Phoenix Network · Mental Illness Caregivers Association · CMHA Ottawa Dual Diagnosis *(depth)* |
+| Health / rehab / mental health | 6 — Brain Injury Association of the Ottawa Valley · The Robin Easey Centre (TOH) · The Phoenix Network · Mental Illness Caregivers Association · Dementia Society of Ottawa and Renfrew County · CMHA Ottawa Dual Diagnosis *(depth)* |
 | Indigenous | 1 body, 3 records — Métis Nation of Ontario Ottawa (CSS · caregiver support · Aboriginal Healing and Wellness) |
 | Sensory / condition-specific | 2 — VOICE for Deaf and Hard of Hearing Children Ottawa Chapter · Canadian Council of the Blind Ottawa National Office |
 | Routing / umbrella | 2 — Coalition of Community Health and Resource Centres of Ottawa · Carefor *(strong LEAD, hook unestablished)* |
 | Education | 2 depth — CECCE Enfance en difficulté · CEPEO besoins particuliers |
-| From the LEAD pile, cleared by me | 1 — **O130 Kiwanis Club of Ottawa AKtion Clubs** |
+| Cleared from the LEAD pile by me | 1 — **O130 Kiwanis Club of Ottawa AKtion Clubs** |
+| **From the 211north diff (Parts 9–10)** | **12 — City of Ottawa SHARED CARE PROGRAM · ABLE2 Fetal Alcohol Resource Program · Upstream Ottawa · Ottawa Share Community Program · Coeur Ouvert Pour L'Intégration Sociale d'Ottawa · Ancoura · Belong Ottawa (Centre 454) · theSpace · Proset Autism · Family Harmonies Familiales · Ottawa Valley Ambassadors Hockey Club · NEADS** *(national grain)* |
 
-**Confidence:** high 15 · medium-high 8 · medium 8 · medium-low / LEAD 3.
+**46 bodies total.** Confidence: high 22 · medium-high 11 · medium 10 · medium-low / LEAD 3.
+Plus ~55 records checked and **excluded by name with a reason** so they are not re-litigated, and
+two operational **corrections** to rows the register already holds (Para Transpo's Lifemark
+assessment route; Ottawa's four MCCSS/ODSP records).
 
-**Corroboration on single-witness SHIP proposals:** 34 total; **17 taken by me**, 17 by
-sub-agent A. Of my 17 — **4 CORROBORATED** (O320 TROtt, with a catchment correction · O324 Roger
-Neilson · O325 Hospice Care Ottawa, and its 18+/no-65-floor question settled · O370 CGDB, from
-the org's own front page while the index is silent on the programme); **2 COULD-NOT-CORROBORATE
-by index, at a named grain** (O321 SWAM, O102 Miracle League — absent from all 381 disability-node
-records, by scripted name match, not keyword search); **11 NOT ATTEMPTED BY ME and named as such**
-(the six OC Transpo/Passport-routing rows, the two `ottawa.ca` EHSS doors, and the four
-institution-surface rows) — recorded as not-attempted rather than as uncorroborable, because the
-distinction is the whole point of the exercise. **Plus one bonus corroboration outside my
-seventeen: O172 CHEO Access Team**, independently confirmed by healthline record 211244 with the
-Access Team number, the fax-or-mail referral-form route and a wider `Area Served` than we carry.
+## The three I would put in front of the verifier first
 
-**Ran out of search: NO — I made ZERO WebSearch calls.** The whole sweep ran on direct URL
-probing, which is the order the brief prescribes and which is what made a fresh 200-call budget
-unnecessary for the index half of the job.
+1. **City of Ottawa Shared Care Program** — free 1:1 camp integration for children 5–12, rationed
+   to **two weeks per summer**, behind a **separate second registration** most families will miss,
+   with four district coordinator extensions. `grep "Inclusive Recreation"` = 5 register hits and
+   6 rows in `data/`; `grep "Shared Care"` = **0 and 0**.
+2. **ABLE2 Fetal Alcohol Resource Program** — free, self-referral, CHEO partnership, and open to
+   children *"or suspected of having"* FASD. The register reaches ABLE2 only via its legal arm
+   while O240 (FASD/ONE) sits at LEAD.
+3. **Métis Nation of Ontario — Ottawa Community Support Services** — the third `already_carried`
+   value in the flesh: we ship `prog_mno_community_support_services_simcoe`, whose
+   `serves_municipalities` lists eighteen Simcoe municipalities and no Ottawa, and whose own notes
+   already model help *"applying for … ODSP FORMS"*. Invisible to a do-we-carry-this-body check.
+
+Runners-up worth naming: **Brain Injury Association of the Ottawa Valley** (we already ship
+`loc_hbia`, its Hamilton sibling) and the **Residential Placement Advisory Committee** (statutory,
+no website, reachable by no other modality).
+
+## Corroboration on the 34 single-witness SHIP proposals
+
+**17 taken by me, 17 by sub-agent A** (`_subagent_p13a_corroborate.md` is authoritative for its
+half). Of my 17: **4 CORROBORATED** — O320 TROtt *(with a catchment correction: the source says
+"Eastern Ontario ; Québec")* · O324 Roger Neilson *(referral runs through the CHEO Palliative Care
+team, not self-referral)* · O325 Hospice Care Ottawa *(18+, **no 65 floor** — it stays in
+population, and it has two doors on two numbers)* · O370 CGDB *(from the org's own front page —
+**"guide dogs (Nationally) and autism service dogs (Ottawa area)"** — while the index record,
+fresher than most, never mentions autism at all)*. **2 COULD-NOT-CORROBORATE at a named grain**
+(O321 SWAM, O102 Miracle League — absent from all 381 healthline disability-node records by
+scripted name match). **11 NOT ATTEMPTED BY ME and named as such**, not passed off as
+uncorroborable: the six OC Transpo / Passport-routing rows, the two `ottawa.ca` EHSS doors, and
+the four institution-surface rows.
+
+**Bonus corroborations outside my seventeen**, from the two index sweeps: **O172 CHEO Access
+Team** · **O078 Karis East** *(identical address confirmed — what an EDIT to a shipped row needs
+— plus a children's respite stream at 8–18 the register lacks)* · **O118 DSANCR** *(re-confirmed;
+already resolved by another modality)* · **O184 MCCSS** *(healthline side re-read and pinned to
+347 Preston St; **the conflict is NOT resolved** — one side re-read is not a correction)*.
+
+## LEAD-pile disposition
+
+20 bodies delegated to **sub-agent B** (`_subagent_p13b_leadpile.md` is authoritative).
+**Overbrook-Forbes CRC was excluded as already-resolved-dead and not re-opened.** Cleared by me
+from index evidence, independently: **O130 Kiwanis AKtion Clubs** (full record, Area Served
+"Ottawa (City of)", free) · **O087 Causeway** — the eligibility prose pass 1 could not read behind
+a JS shell, verbatim, and it is **both** a disability hook and an economic-disadvantage
+population · **O091 Neil Squire** — an address the register did not have at all (Rideau Community
+Hub, 815 St Laurent Blvd Rm 218), *"15 years and older with disabilities"*, fees None ·
+**O209 CNIB Ottawa Hub** — full record plus two unheld programmes (Lake Joseph Centre, Phone it
+Forward) · **O257 DANEO** — organisation real and named, **but its published domain does not
+resolve**, so it is a phone/registry check, not a clearance.
+
+## Ran out of search?
+
+**NO. I made ZERO WebSearch calls.** Everything above came from direct URL probing, sitemap and
+taxonomy enumeration. My sub-agents were each capped at 40 calls and report their own counts.
+
+## What is still NOT converged, stated plainly
+
+- **211ontario.ca's own 12 disability nodes were never enumerated by anyone** — pass 1 hit the
+  CAPTCHA (O206) and worked around it only in a browser. My 211north recipe is the same backend
+  on a skin that answers header-curl, so this is now cheap, and the two skins demonstrably do not
+  carry identical Ottawa sets.
+- **The 114 non-Ottawa in-region healthline records** (Cornwall, Renfrew, Pembroke, Lanark,
+  Prescott-Russell) are untouched and out of scope for this area, not absent.
+- **~80 of the 102 unmatched 211north records** were dispositioned by class rather than read
+  individually — defensible for national condition associations and private clinics, thinner for
+  the francophone and family-health-team entries.
+- **The four institution-surface singletons** (O374, O377, O381, O383) still have no second
+  witness from any modality.
