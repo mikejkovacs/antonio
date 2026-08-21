@@ -338,3 +338,150 @@ kids-block · horizons-towards-future (transition) · and the OAP-adjacent behav
 ⚠ **`/program/dental-funding` and `/resource/funding-families` / `/resource/funding-guide` /
 `/resource/funding-mobility-equipment` are exactly the "operational tail" this project keeps
 missing** — flagged for the verifier, not opened in full here.
+
+---
+
+## D. ODSP, SSAH/ACSD, Ontario Works — from the province's OWN office register
+
+⚠ **Method note that matters for every line below.** Ontario's Social Assistance Office Finder is a
+JS app at `http://www.officelocator.mcss.gov.on.ca/` (ontario.ca/page/social-assistance-office-
+locations **307-redirects** to it). I found its AJAX endpoint in the page source
+(`jx.load("connector.aspx?lang=en_CA&q=" + _search …)`) and drove it directly. **The search term
+must be LOWER-CASED** — `doSearchTextBox()` calls `.toLowerCase()` before the request, and the
+endpoint returns the "no match" message for `Strathroy` but a full table for `strathroy`. That is a
+seventh silent-failure variant: **a correct query in the wrong case returns a polite, confident
+"no match" that reads exactly like an absence.** I swept **41 terms** across all nine
+municipalities (every settlement name plus the FSAs).
+⚠ **The locator sorts by DISTANCE and returns the nearest few offices; it does not assert an
+exclusive catchment.** That is why `n6a` (downtown London) returns the Windsor ACSD office and why
+`muncey` returns the Sarnia ODSP office. Read it as "these offices exist and this one is closest",
+not as "this is your office" — the residency rules in Phase A are the real filter.
+
+### ODSP — ONE office for all nine municipalities, and it is in London
+- **London Regional Office (ODSP)** — **217 York Street, Box 5217, Suite 203, London, N6A 5R1** ·
+  **(519) 438-5111** · toll-free **1-800-265-4197**.
+- **Which municipalities:** returned as the ODSP office for **every one of the 41 terms swept** —
+  london, all 17 London FSAs, kerwood, napier, lucan, granton, clandeboye, ilderton, komoka, arva,
+  delaware, coldstream, kilworth, newbury, N0L 1Z0, parkhill, ailsa craig, nairn, glencoe,
+  wardsville, appin, strathroy, mount brydges, melbourne, muncey, dorchester, thorndale, putnam,
+  nilestown.
+- ⚠ **VERIFIED ABSENCE: there is NO ODSP office anywhere in Middlesex County.** Grain: the
+  province's own per-address office register. Method: 41-term enumeration of the register's AJAX
+  endpoint, not a name grep. **A Newbury family drives ~55 km to London; a Parkhill family ~45 km.**
+- **The one exception worth naming:** `muncey` returns **both** the London Regional Office and
+  **Sarnia Local Office (ODSP), 162 Lochiel St, Suite 100, Sarnia N7T 8H4, (519) 337-3735 /
+  1-800-663-7633**. Muncey is Chippewas of the Thames First Nation; the second result is a
+  proximity artefact of the sort described above, but a First Nations member may in fact be served
+  differently, and I could not settle which.
+- **Confidence: HIGH** on the office; **high** on the county-wide absence.
+- **Already carried?** the repo carries `loc_odsp_burlington_office` — a DIFFERENT area's office.
+  **No London ODSP office is carried.** NEW.
+
+### ⚠ SSAH and ACSD — the local delivery agent, and it is the SAME BUILDING as ODSP
+This is the piece the task asked for on SSAH, and the register answers it directly.
+- **London (ACSD) Office** — **217 York Street, Suite 203, London N6A 5P9 · PO Box 5217, London
+  N6A 5P9** · **519-438-5111** · Fax **519-672-9510** · toll-free **1-800-265-4197** ·
+  **acsdssah.london@ontario.ca**.
+- **What it is:** the MCCSS regional office that administers **ACSD (Assistance for Children with
+  Severe Disabilities)** and **SSAH (Special Services at Home)** for this area — the email address
+  the province publishes is literally `acsdssah.london@ontario.ca`, which is why one office answers
+  both programmes.
+- **Which municipalities:** returned for **all nine**, including every one of the eight county
+  towns (kerwood, napier, lucan, granton, clandeboye, ilderton, komoka, arva, delaware, coldstream,
+  kilworth, newbury, parkhill, ailsa craig, nairn, glencoe, wardsville, appin, strathroy, mount
+  brydges, melbourne, muncey, dorchester, thorndale, putnam, nilestown). **A family in the eight
+  deals with the London MCCSS office for SSAH — there is no county-tier alternative.**
+- ⚠ **This closes a real gap: neither SSAH nor ACSD has a public "where do I send it" page keyed to
+  a municipality; the office finder is the only place the address and the mailbox appear together.**
+- **Confidence: HIGH** (first-party provincial register, returned consistently across 26 county
+  terms). **Already carried?** `grep` for `acsdssah` / `217 York` → **0 hits.** NEW.
+
+### Ontario Works — the register CORROBORATES Phase A's two-body finding, and adds an address
+The finder returns **two OW offices** for essentially every term in this area, which is exactly
+Phase A's split rendered by the province itself:
+- **County of Middlesex (OW)** — **399 Ridout Street North, London, N6A 2P1** · **519-434-7321
+  ext 2** · **1-833-932-2297** · **humanservices@middlesex.ca**
+- **London Office (OW)** — **355 Wellington St, Suite 248, P.O. Box 5045, London, N6A 4L6** ·
+  **519-661-4520** · **519-661-4889** · **1-833-932-2297**
+- ⚠ **Two things Phase A did not have.** (1) **The County of Middlesex's OW office of record is
+  physically IN THE CITY OF LONDON** at 399 Ridout St N — the same address as County
+  administration — not in Strathroy. Phase A's "offices in Strathroy, London, Parkhill or Glencoe"
+  is the County's own list of *interview* locations; the province registers only the London one.
+  Both are true; a row must not print one as the other. (2) **`1-833-932-2297` is shared by BOTH
+  offices**, so it cannot be used to tell a caller which body holds their file. Phase A attributed
+  it to the City alone.
+- ⚠ **`humanservices@middlesex.ca` is a live, un-obfuscated County email** — worth noting because
+  `middlesex.ca` ROT13-obfuscates its own on-page addresses, so a scrape of the County site records
+  `@email` and misses this. The province's register carries the real one.
+
+---
+
+## E. Employment Ontario — the City of London IS the body for the eight
+
+### London Regional Employment Services (LRES) — the Employment Ontario Service System Manager
+- **What it is:** the SSM for the **London catchment area**, one of Ontario's 15. Under Employment
+  Services Transformation, **Ontario Works Employment Assistance and ODSP Employment Supports are
+  folded into Employment Ontario** — which is the settled point in the task brief (the surviving
+  ODSP-ES directives are scoped "only for First Nations sites"), and LRES is where they land here.
+- **Who runs it:** the **City of London** (municipal, holding a provincial transfer-payment
+  agreement) — so this is the one major provincial programme where **the City genuinely is the body
+  a Middlesex family deals with**, unlike OW and child-care subsidy.
+- **Catchment, first-party and verbatim** (City of London 2024–2027 Business Plan, "London Regional
+  Employment Services", `https://london.ca/sites/default/files/2026-02/London%20Regional%20Employment%20Services%20Secured.pdf`,
+  read via r.jina.ai, LOADED-OK): "**London Regional Employment Services (LRES) is the lead for
+  employment services delivery across the London catchment area that includes the City of London,
+  County of Middlesex, St. Thomas–County of Elgin, and County of Oxford.**"
+- **Confirming the mandate:** "The City of London has entered into a **Transfer Payment Agreement
+  with the Province of Ontario (Ministry of Labour, Immigration, Training and Skills Development)**
+  to lead this service area." Budget **$31,967,000 gross per year, 2024–2027, offset 100% by
+  provincial revenue — "$0.00 … Of the … Net Property Tax Supported Budget"**.
+- **Contact:** **355 Wellington Street, London, ON · 519-661-2525 · LRES@LRESNetwork.ca**
+  (footer of every `london.ca/lresnetwork/*` page).
+- **URLs:** `https://london.ca/lresnetwork` LOADED-OK 35,581 b ·
+  `https://london.ca/lresnetwork/service-providers/county-middlesex` LOADED-OK ·
+  `.../city-london` LOADED-OK · `https://london.ca/newsroom/city-london-selected-service-system-manager-london-catchment-area`
+  LOADED-OK (dated **Thursday, March 9, 2023**).
+  ⚠ **All of these needed a browser User-Agent** — the Phase A "403 is transient, retry it" rule is
+  refuted; with a browser UA every london.ca path returned 200 first time. **`london.ca/sitemap.xml`
+  is a 299-byte INDEX; paginate `?page=1..3` for the full 3,570 URLs.**
+- **Currency evidence:** the Middlesex provider page carries "**Last modified: Wednesday, April 01,
+  2026**".
+- **Confidence: HIGH.** **Already carried?** `grep -i 'London Regional Employment'` → **0 hits.** NEW.
+
+### ⚠ The four EO providers serving the EIGHT — and three of them have a disability stream
+From `https://london.ca/lresnetwork/service-providers/county-middlesex`, whose own opening sentence
+enumerates the area correctly: "**The County of Middlesex encompasses the Township of Adelaide
+Metcalfe, Township of Lucan Biddulph, Municipality of Middlesex Centre, Municipality of Southwest
+Middlesex, Municipality of North Middlesex, Municipality of Strathroy-Caradoc, Municipality of
+Thames Centre, and the Village of Newbury.**"
+
+| provider | disability hook (quoted) | where, in the eight | site |
+|---|---|---|---|
+| **Community Employment Choices** | general — "supports businesses and job seekers in meeting the labour market needs of Middlesex County" | ⚠ **"locations at the Parkhill Library, in Strathroy and the Glencoe Library"** — the only EO storefronts physically inside the county, and two of them are in LIBRARIES | `communityemploymentchoices.ca` |
+| **Employment Solutions** | ✅ "**help individuals with disabilities find work**, and help employers create opportunities … case management, job search programs, candidate development and coaching" | serves the county from London | `empsol.ca` |
+| **LEADS Employment Services** | ✅ "**Since 1986, LEADS has been providing specialized and customized services for people with disabilities and/or employment-related barriers throughout Southwestern Ontario**" | county-wide | `leadsservices.com` |
+| **Youth Opportunities Unlimited (YOU)** | youth-barrier, not disability-specific — "helped lead youth in **London and Middlesex County**… basic needs and housing; access to physical, mental or dental health care" | county-wide | `you.ca` |
+
+⚠ **Community Employment Choices' three county storefronts (Parkhill / Strathroy / Glencoe) are the
+single most useful rural-access fact in this section** — and note **Parkhill (North Middlesex) and
+Glencoe (Southwest Middlesex) are two of the four municipalities with no transit and no ADP
+vendor.** Something real is present in them.
+
+### EO providers in the City of London — five carry an explicit disability mandate
+From `https://london.ca/lresnetwork/service-providers/city-london` (LOADED-OK):
+- ✅ **ATN Access for Persons with Disabilities Inc.** — "serves people with disabilities and all
+  types of barriers" (`atn.ca/find-work`)
+- ✅ **Employment Solutions** (`empsol.ca`) — same as above
+- ✅ **Hutton House** — "**promotes and supports persons with disabilities** through learning and
+  life enhancing programs" (`huttonhouse.com`)
+- ✅ **LEADS Employment Services** (`leadsservices.com`)
+- ✅ **March of Dimes** — "maximize the independence, personal empowerment, and community
+  participation of people with disabilities" (`modcemploymentservices.ca`) — ⚠ **March of Dimes IS
+  already carried in `data/` under other areas; this is the duplicate-risk case the brief names.
+  Verify the catchment field before authoring anything.**
+- General (no disability-specific mandate stated): Collège Boréal (French-language),
+  Fanshawe College – Community Employment Services London, Goodwill Career Centre, London Training
+  Centre, WIL Employment (`willemployment.ca`), Employment Options (`employmentoptions.ca`),
+  Pathways EHC (`pathwaysehc.ca`), Youth Opportunities Unlimited.
+- **Already carried?** `grep -i` for LEADS Employment / leadsservices / Youth Opportunities
+  Unlimited / Community Employment Choices / empsol → **0 hits each.** All NEW.
