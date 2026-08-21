@@ -37,7 +37,7 @@ be recorded as a verified absence, because the status says success and the body 
 is gone rather than saying the *programme* is gone. **The workaround that worked: the site's
 own sitemap.**
 
-## 3. A 403 is not always a policy — it is often TRANSIENT, and a retry settles it
+## 3. A 403 is not always a policy — but ⚠ THIS ITEM WAS PARTLY WRONG AND IS CORRECTED BELOW
 
 **Measured: three agents in one tree derived three different wrong rules for london.ca's 403s
 before one retested and found they clear on retry.** The standing rule ("a 403 on a gov host
@@ -45,6 +45,24 @@ is usually bot-blocking, not death") is right but incomplete: it does not distin
 *standing* block from *rate limiting*, and the difference decides whether you route around the
 host or simply wait. **Retry once with a pause before concluding anything about a gov host's
 403**, and record which of the two it was.
+
+### ⚠ CORRECTION (2026-08-21, same day) — the `london.ca` half of this item is REFUTED
+
+**Both sides quoted, as the rule requires.** This item said: *"london.ca 403s are transient
+rate-limiting that clear on retry."* The London municipal finder tested it properly:
+**15 controlled retries with pauses ALL 403'd, and a browser User-Agent returned 200
+immediately.** Reproduced independently by its transport sub-agent.
+
+So london.ca is **USER-AGENT GATED, not rate-limited**, and the "retry" advice was wrong —
+worse than useless, because fifteen retries look like diligence and produce a confident false
+absence. The original three agents who "derived three different wrong rules" included the one
+whose rule this item recorded.
+
+**What survives, and it is the more important half:** an intermittent block IS a real third
+category — `ottawa.ca` genuinely behaves that way. What does not survive is *treating retry as
+the diagnostic*. **The diagnostic is VARYING THE CLIENT** (item 30): default curl → curl with
+browser headers → `r.jina.ai` → a real browser. Retry only after the client is varied, and
+record which client worked.
 
 **Measured a second time, in a second city, by three more agents.** `ottawa.ca`'s Incapsula
 layer blocks **intermittently and inconsistently BY URL DEPTH AND PATTERN** — bare section
@@ -449,3 +467,67 @@ headers. **The rule is settled: a block is a property of the CLIENT, not of the 
 client — default curl, `curl` with browser headers, `r.jina.ai`, a real browser — before
 recording ANY host as blocked, and record which client worked so the next agent does not repeat
 the probe.
+
+## 31. ⚠ IN A SMALL MUNICIPALITY THE FEE HELP IS AN UNNAMED SENTENCE, NOT A PROGRAMME
+
+**Measured in Niagara, and it refuted the area's own Phase A finding.** "Only 3 of 12
+municipalities have recreation fee assistance" is **wrong**: Grimsby's sits in a **Canva
+flipbook** and Niagara-on-the-Lake's is **a sentence on a camp page**. Waterloo produced the
+same shape twice — Wilmot's subsidy is filed under *budget and finance* rather than recreation,
+and its PAL card sits inside a collapsed accordion on its *swimming* page.
+
+This is a **second failure mode, distinct from the accordion trap**. The accordion hides a
+programme that exists as a programme. This one is a municipality that never had a programme to
+hide — it has a line in a by-law, a sentence in a camp brochure, or a discretion the recreation
+director exercises. **A sweep looking for a named programme finds nothing and writes an absence
+that is false.**
+
+The absence bar already says to distinguish "no programme keyed to disability" from "no help
+available". W1 adds the operational half: **in a municipality under ~30,000, search for the
+HELP, not for a programme name** — read the camp brochure, the fees-and-charges by-law schedule,
+the community guide and the registration page, not the "financial assistance" page.
+
+## 32. Two paid vulnerable-person registries in one wave, where every carried row is free
+
+Ottawa: **MedicAlert Connect Protect via Ottawa Police, $129.99/yr.** Niagara: **NRPS Vulnerable
+Persons Registry, $60/yr** — plus a separate Project Lifesaver. Every sibling row Layer 1
+carries today (Toronto, Peel, York, Barrie, Mississauga) is **free**.
+
+**The cost is the whole value of the row to a family**, and a sweep that records "a
+vulnerable-person registry exists here" flattens exactly the fact that decides whether they use
+it. Also: London's is **autism-specific** (the London Police ASD Registry, run with Autism
+Ontario) — not a general vulnerable-person registry, and flattening those two into one cell
+would be wrong in a third way.
+
+## 33. ⚠ A SECOND SURFACE CAN DROP A WORD THAT CHANGES WHAT A FAMILY OWES
+
+**Measured in London.** Ontario Renovates gives up to $25,000, and **the first $5,000 of
+accessibility work is a GRANT (forgivable)**. The City of London's page says so. **Middlesex
+County's page drops the word "forgivable"** — so a Middlesex family reads the same programme as
+a $25,000 debt and does not apply.
+
+Companion instances the same day: **Grandview Kids' live SSAH page publishes the TORONTO
+region's phone number for Durham families** (the page is six weeks old); **`middlesex.ca`
+ROT13-obfuscates every email address**, so a text scrape silently records `@email`; and
+**Woolwich publishes a reciprocity claim unsupported by the list it cites** (zero occurrences —
+do not ship it).
+
+**The rule: where two surfaces describe one programme, ship the one that is CORRECT and say the
+other misleads** — do not average them, and do not assume the body's own page is authoritative
+about a programme it delivers on someone else's behalf.
+
+## 34. ⚠ `service_system_region` NAMES AN AREA THAT `serves_municipalities` OMITS — audit the pattern
+
+**Found independently by two Durham agents.** `loc_dso_central_east`, `loc_cnsc_central_east`
+and `loc_kinark_central_east` all carry a `service_system_region` naming Durham while
+`serves_municipalities` lists only Simcoe and York towns. Waterloo found the identical shape on
+`loc_dsocwr` and `loc_employnext` — and for EmployNext the evidence was already sitting **inside
+its own `notes` field**.
+
+This is the catchment-stops-short class, and it is now measured at **five rows in one wave**.
+The cross-surface X3 check catches it once an area is `covered`; what this adds is that
+**the row often already knows** — the prose field says the truth and the served filter does not.
+
+**Audit every multi-region row for the pattern before the wave's gate.** It is a one-query
+check: any row whose `service_system_region` names an area not present in its own
+`serves_municipalities`.
