@@ -1069,3 +1069,182 @@ page below is the proof.
 services"** as its first item, above "311". **The Region's own front door for community services
 is the index the owner has withdrawn as OUR discovery instrument.** That does not change the
 ruling — it is a reason to state the recall loss plainly, which `08_axes_hunt.md` does.
+
+---
+# AXIS 5 — EPILEPSY AND OTHER CONDITION ASSOCIATIONS → **4 NEW CANDIDATES + 3 already covered by siblings**
+
+**Epilepsy specifically is DONE, by `06_snowball.md`, and done well:** Epilepsy Durham Region's
+whole programme set enumerated from `wp-json` (82 pages with `modified` dates), with **Client
+Services** (*"whether you are trying to **apply for government financial assistance**…"* — a
+disease charity doing benefits navigation), **Project UPLIFT** (⭐ *"groups of **guardians of
+individuals with epilepsy**"* — caregiver-eligible CBT, but *"The next UPLIFT program date is **to
+be determined**"*, so **answer it as a waitlist, not as running**), **HOBSCOTCH**, and the
+"© 2021 footer vs live `modified` dates" lesson. `06_snowball` also settled **Durham Community
+Health Centre** as publishing no disability stream. **Two more are covered by siblings and I did
+not re-walk them:** **Alzheimer Society of Durham Region — Young Onset Dementia Adult Day Program
++ Reitman CARERS** (`02_211index_ceh_subagent.md`; ⭐ the file makes the right call that the
+organisation *"would be screened OUT as a 65+ body on the name alone"* and the young-onset stream
+is squarely in the 0–65 bound) and **Brain Injury Association of Durham Region** (three siblings:
+its Homelessness Prevention Program with the Region's own *"people who have experienced a
+**cognitive disability**"* wording, its Oshawa address, and its **$2,196,282** Public Accounts
+line — and `01_municipal.md`'s catch that the repo's only "Brain Injury Association" row is
+**`loc_hbia`, Hamilton — the wrong one**).
+
+## ⭐⭐ THE INSTRUMENT — a full, uncapped, zero-search-cost enumeration of the Durham provider set
+The axis needs a **provider set**, and keyword search cannot give one. The Central East Healthline
+exposes `alphaListing.aspx?filter=<A-Z>&region=<slug>` — **a complete alphabetical listing per
+region with no keyword cap at all.** I ran **all 26 letters × both Durham slugs = 52 fetches, all
+HTTP 200 except `filter=X` which is legitimately empty in both** → **1,914 distinct
+organisation/service names**. **Zero WebSearch spent.** This is the enumeration instrument the
+brief keeps asking for ("enumerate a register; never grep it for the area name") and it should be
+inherited by every future area on a healthline.
+⚠ **Its trap, measured today:** on the *service-node* pages (`listServices.aspx?id=…`) the platform
+renders **two alphabetical runs under one heading** and **the restart is the located-in /
+serves-from-outside boundary** — confirmed on node 10719, which runs
+`Good Shepherd → OneChurch.to → Salvation Army – Durham Region – Whitby → Toronto-Teesdale` and
+then **restarts at `Calvin Presbyterian Church`**. Read as one list it inflates the in-area count.
+
+### H1. ⭐ Parkinson Canada — Durham Region  (**the cleanest new find on this axis: 0 in `data/`, 0 in the entire Durham pool**)
+- **What it is:** Locally-held peer support groups for people living with Parkinson's and their
+  care partners, run by Parkinson Canada with local volunteer facilitators.
+- **Who runs it:** Parkinson Canada (national charity), Durham Region grouping.
+- **Which municipalities:** Durham Region (the specific meeting towns are **not published** —
+  see the honest limitation below).
+- **Catchment (source's words):** *"Area Served: **Durham Region**"*, and the record lists the
+  sibling groupings — *"Local support groups are held in: **Durham Region** · Brighton ·
+  Haliburton · Northumberland · Peterborough · Kawartha Lakes."*
+- **Disability hook — verbatim:** *"For people living with **Parkinson's disease** and their
+  **carepartners**"*, and ⭐ **the age-relevant sentence**: *"Some groups are **subject specific
+  (young onset, newly diagnosed and care partners)** while others are more general."*
+  **"Young onset" is explicitly named** — which is what puts a national body usually read as
+  seniors-facing squarely inside the 0–65 bound. Same reasoning the sibling file applied to the
+  Alzheimer Society, applied independently here.
+- **Ages:** not stated; the young-onset stream is the under-65 entry point.
+- **Cost:** *"Fees: **No fees**."*
+- **How to apply:** *"**Call for information or to connect with the current local volunteer contact
+  for the support group**"*; *"Contact Parkinson Canada for both in-person and online support group
+  listings."* ⭐ **That sentence IS the operational fact** — the local contact is a rotating
+  volunteer and is deliberately not published, so a family cannot self-serve; they must call.
+- **URLs:** `https://www.centraleasthealthline.ca/displayService.aspx?id=161028` — **LOADED-OK**
+  (200, 64,758 bytes, full record read) · `https://www.parkinson.ca/support-groups/` —
+  **LOADED-OK, 200, 35,014 bytes, but ⚠ it REDIRECTS to
+  `https://www.parkinson.ca/resources/support-groups/`** — a path move; store the destination.
+- **Contact:** **1-888-664-1974** · `support@parkinson.ca` · admin address *"c/o Parkinson Canada,
+  4211 Yonge St, Suite 316, Toronto, ON M2P 2A9"*, *"Wheelchair Accessible"*, *"Mon-Fri 9am-4pm"* ·
+  **Karen Lee, President and CEO, `ceo@parkinson.ca`** · languages *"English * French * Chinese
+  (Mandarin)"* with *"French reception, programs, and publications"*.
+- **Currency evidence:** ⚠ **the weak leg — the registry record is the only source, and a registry
+  is STRONG for existence and WEAK for currency.** The national site is live and the toll-free line
+  is published, but **I have no dated first-party artifact for the Durham grouping specifically.**
+  **Verifier must confirm the group still meets before this ships.**
+- **Confidence:** **MEDIUM-HIGH** for existence, catchment, cost and route; **LOW-MEDIUM** for
+  currency and for the meeting locations, which are not published anywhere I reached.
+- **Modality + provenance:** the 52-fetch A–Z enumeration above.
+- **Already carried?** `grep -ic 'Parkinson Canada'` → **0 / 0**, and **0 of the 42 Durham pool
+  files mention it.** ⭐ **Completely unswept by six prior modalities. NEW.**
+
+### H2. Oshawa and District Ostomy Association — an in-area, in-person peer group with a named venue
+- **What it is:** A volunteer mutual-aid chapter for people with a colostomy, ileostomy or
+  urostomy, and their families — monthly meetings, plus **trained visitors who come to you**.
+- **Who runs it:** Ostomy Canada Society, Oshawa and District Chapter (charity tier).
+- **Which municipalities:** **Oshawa** (meetings) and **Pickering** (clinic); serves the region.
+- **Catchment:** *"Area Served: **Durham Region**."*
+- **Disability hook — verbatim eligibility, and note how open it is:** *"**Any ostomy patient or
+  family member needing service * not necessary to be a member to attend meetings**."* Service:
+  *"Mutual aid group for ostomy patients and their families * **trained members visit ostomy
+  patients in hospitals and at their homes upon request, with the consent of the physician** *
+  group offers help and support for all 3 types of ostomies colostomy, ileostomy, urostomy."*
+- **Ages:** not stated / not restricted.
+- **Cost:** *"**No fee to attend meetings**."*
+- **How to apply:** just attend — *"Meet the **third Wed of month at 7:30pm** * **no meetings July,
+  Aug and Dec**"* at *"**St. Paul's Presbyterian Church (lower level) in Oshawa**"*. ⚠ **The
+  healthline's own record carries TWO different venues** — the mailing address block says
+  *"Hearth Place Cancer Centre, 86 Colborne St W, Oshawa"* (*"Elevator, accessible parking,
+  washroom and entrance"*) while the meetings line says St. Paul's Presbyterian. **Both quoted;
+  neither picked. A verifier must ask which is current.**
+- ⭐ **A second, separately-located service inside the same record, which is the "we carry the body
+  ≠ what it does" leg:** *"**Ostomy Clinic 3rd Thu of the month at The Medical Supplies Store, 635
+  Kingston Rd, Pickering * 10am-2pm call for appointment 905 839 6200**."*
+- **URLs:** `https://www.centraleasthealthline.ca/displayService.aspx?id=51119` — **LOADED-OK**
+  (200, 66,714 bytes) · `https://www.ostomycanada.ca/chapters/` — ⚠ **HTTP 404 (77,066 bytes — a
+  full-chrome 404 that would clear a byte-floor check; verified by its title, not its size).
+  That path is MY GUESS and its failure is not evidence of anything.** The chapter's own page was
+  **not reached** — recorded as an open leg, not laundered.
+- **Contact:** head office **1-888-969-9698** · **Wayne O'Boyle, Treasurer, `wboboyle@gmail.com`** ·
+  **Donna Bent, Newsletter Editor, 905-243-7552, `donnabingo10@gmail.com`** · mailing
+  *"c/o Oshawa and District Ostomy Chapter, 1000 Simcoe St N, PO Box 96520, Oshawa, ON L1G 4W0"*.
+- **Currency evidence:** ⚠ **registry-only. WEAK.** A live newsletter editor with a named phone is
+  suggestive, not dated. **Verifier: one call.**
+- **Confidence:** **MEDIUM** — existence and structure high, venue contradictory, currency weak,
+  own-site leg not obtained.
+- **Already carried?** `grep -ic 'ostomy'` → `local_resources.csv` **0**; `programs.csv` **5**, and
+  **all five are device/waste rows** (`prog_adp`, `prog_toronto_tess_medical_items`,
+  `prog_halton_healthcare_bag_tags`, `prog_vaughan_medical_waste_exemption`,
+  `prog_enhanced_respite`) — **we carry ostomy SUPPLIES and no ostomy PEER SUPPORT anywhere in the
+  province. NEW.**
+
+### H3. ⭐ March of Dimes Canada — the THREE Durham condition-specific units (we carry the body, and none of these)
+`grep -i 'march of dimes' data/local_resources.csv` returns **Hamilton employment
+(`loc_modc_employment`) and York Region (`loc_mod_york`)** — plus MODC appearing inside
+`loc_york_simcoe_brain_injury`. ⭐ **No Durham unit is carried.** The A–Z enumeration found
+**seven** MODC bodies in the two Durham slugs; three are condition-specific groups and belong here
+(the two supportive-housing ones and Durham Outreach belong to other axes and are flagged, not
+double-authored):
+| unit | verbatim eligibility | where / when | cost | contact | healthline id |
+|---|---|---|---|---|---|
+| **Durham/Ajax Post-Polio Chapter** | *"anyone affected by or has interest in polio"*; service *"For those impacted by polio as a **survivor, relative, caregiver**, health care provider, volunteer or friend"* | **Parkland Ajax, 3 Rossland Rd W, Ajax L1Z 0V1**, Wheelchair Accessible, *"**Fourth Tue of month at 1pm**"* | *"**Free**"* | `polio@marchofdimes.ca` · 1-800-540-6666 | **166682** |
+| **Durham/Oshawa After Stroke Peer Support Group** | *"**Stroke survivors, caregivers** and people interested in stroke"* | **Cedar Croft Place, Oshawa**, Wheelchair Accessible, *"Call for hours"* | *"**Free**"* | `afterstroke@marchofdimes.ca` · 1-800-540-6666 | **178925** |
+| **Whitby — Aphasia and Communication Disabilities Program (ACDP)** | communication disability after stroke/ABI | **Westminster United Church, 1850 Rossland Rd E, Whitby L1N 3P2**, Wheelchair Accessible | not stated | **289-241-0433** · `acdp@marchofdimes.ca` · `marchofdimes.ca/acdp` | **166534** |
+- ⚠⚠ **Read for exclusions, and this one is easy to miss: BOTH peer groups say registration is
+  mandatory.** Post-Polio: *"**registration required, no drop-ins**."* After Stroke: *"registration
+  requires [sic], **not a drop in program**."* **A family cannot just turn up.** (The `[sic]` is in
+  the source.)
+- **Own-site leg — partially obtained, and here is exactly how far it got:**
+  `https://www.marchofdimes.ca/en-ca/programs/afterstroke` — **LOADED-OK via `r.jina.ai`**, and it
+  confirms the programme first-party: *"Our **After Stroke coordinators work one-on-one with stroke
+  survivors and their families** to connect them with: a personalized recovery plan, resources in
+  their community, and a network of support"*, pointing to **`afterstroke.ca`** as the real
+  programme site. `…/programs/aphasia` returned a genuine **"Page not found"** — **my guessed path,
+  not a dead programme**; the healthline gives the real one as `marchofdimes.ca/acdp`.
+- ⚠⚠ **NEW BLOCKED-200 VARIANT, and it is not in the brief's list of four — record it.**
+  `www.marchofdimes.ca` serves **HTTP 200 with a 212-byte body** to `curl --compressed`:
+  `<html><head><META NAME="robots" CONTENT="noindex,nofollow"><script src="/_Incapsula_Resource?SWJIYLWA=…"></script><body></body></html>`
+  — an **Imperva/Incapsula JS challenge with an EMPTY `<body>`**. It clears a status check, clears
+  a block-string check (no "Access Denied", no "Just a moment", no Cloudflare markers), and is not
+  zero bytes. **The site root returns 953 bytes and `sitemap.xml` returns the same 212-byte
+  challenge**, so sitemap enumeration is unavailable here. `r.jina.ai` clears it.
+  **This is the brief's "verify by the presence of the content you came for" rule in its purest
+  form: three different URLs, three identical 200s, zero content.**
+- **Confidence:** **MEDIUM-HIGH** on all three (registry + a confirming national programme page for
+  After Stroke); **currency is registry-grade for the Durham groups specifically.**
+- **Already carried?** **All three NEW.**
+- **Flagged to other axes, not authored here:** *March of Dimes Canada – Whitby Supportive Housing*
+  and *– Oshawa Supportive Housing* (housing) and *– Durham Outreach* (id 151783, general).
+  ⚠ **Both supportive-housing units need the brief's exclusion read** — this wave already measured
+  a supportive-housing programme excluding *"a significant cognitive/intellectual impairment as a
+  primary diagnosis."* **Do not assume they accept developmental disability.**
+
+### H4. Vision Loss Rehabilitation Canada — **Whitby** (a Durham office of a body we carry elsewhere)
+- **What it is:** The clinical arm of vision-loss services — orientation and mobility, independent
+  living skills, low-vision therapy — with a Whitby location.
+- **Which municipality:** **Whitby**; healthline id **224832**, surfaced by the A–Z enumeration.
+- **Already carried? — and this is a CATCHMENT finding, both sides quoted:** `grep -i 'Vision Loss
+  Rehabilitation' data/local_resources.csv` → **2 hits, and neither is Durham**:
+  **`loc_vlro_halton_peel` — "Vision Loss Rehabilitation Ontario — *Halton/Peel office*"**, and
+  `loc_capability_support_services` (Hamilton). **We carry the organisation's Halton/Peel office
+  and not its Whitby one. NEW as a Durham location.**
+- ⚠ **HONEST LIMITATION — I did not open record 224832 or a first-party VLRC Whitby page**, and my
+  guess `vlrehab.ca` **failed DNS** (recorded so nobody reads a failed guess as an absence; the
+  real domain is `visionlossrehab.ca`). **This is a LEAD at the required standard for a lead, not
+  a find.** A verifier needs the address, phone, referral route and whether it is OHIP/CNIB-gated.
+- **Confidence:** **LOW-MEDIUM.** Existence and municipality: good. Everything else: unread.
+
+### Also surfaced by the A–Z enumeration, dispositioned so nobody re-walks them
+- **Bereaved Families of Ontario – Durham Region** — `grep 'Bereaved Families'` → **3 rows already
+  in `data/`**; Durham catchment unchecked. **Handed on, not authored.**
+- **Advanced HEARING Ontario — Ajax · Oshawa · Pickering · Uxbridge · Whitby** (five locations) —
+  **private hearing clinics**, i.e. the **fee-for-service agency layer** (axis 4), not a condition
+  association. `grep` → **0 hits**. Recorded as a lead for that axis.
+- **Durham Elder Abuse Network (DEAN)** — **OUT on the 65+ population bound**, recorded so it is
+  not rediscovered as a gap.
+- **Canadian Mental Health Association – Durham** — already throughout the pool.
