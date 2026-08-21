@@ -201,3 +201,109 @@ therefore *unverified*, not *refuted*, for MSIFN members.
   **Ogemawahj Tribal Council** (`ogemawahj.on.ca`), of which MSIFN is a member — tribal councils
   publish their members' programme delivery. **Do NOT ship "Durham Region delivers OW to everyone
   in Durham" until this is answered.**
+
+---
+# AXIS 4 — THE FEE-FOR-SERVICE AGENCY LAYER → **CANDIDATES (3) + one STALE-SURFACE warning**
+
+**What was already done, so I did not repeat it:** `04_provlocal` had already worked the
+respite-brokerage leg to a high standard — the `respiteservices.com` **shutdown notice (effective
+1 April 2025, Geneva Centre ending its host role)**, Durham's host agency **Durham Family
+Resources / DAFRS** (Sandy Ciarlariello, `sciarlariello@dafrs.com`), the successor
+**`bridges` / bridgesandconnections.com**, **Participation House Durham's published
+Fee-for-Service model**, and **CLAPW's published Passport brokerage fees**. I re-read that file
+first and went to the **SELLERS** instead — the ABA/behaviour/therapy vendors families actually
+buy from, which is the half of the axis nobody had swept.
+
+### B1. Sunshine Learning Centre Inc. — a full private clinical stack, two Durham sites
+- **What it is:** a private ABA/IBI clinic that also sells speech, OT, psychotherapy,
+  psychoeducational assessment, behaviour consultation and a life-skills programme.
+- **Who runs it:** Sunshine Learning Centre Inc. (private clinic tier — the fee-for-service layer
+  this axis exists to catch).
+- **Which municipalities:** **Ajax** and **Whitby** — two published addresses.
+- **Catchment (source's words):** *"Located in Ajax and Whitby."*
+- **Disability hook (quoted):** *"ABA/IBI THERAPY … especially for individuals with autism"* ·
+  *"Our group programs offer **children with autism (ages 7-17)** an opportunity to learn skills
+  related to emotional regulation…"* · *"BEHAVIOUR CONSULTATION … to coach individuals working
+  with **disabilities**"* · *"PSYCHOEDUCATIONAL ASSESSMENTS — in collaboration with **The PsychoEd
+  Clinic** … help identify academic challenges, **learning disabilities, and/or ADHD**"* ·
+  *"LIFE SKILLS … empower **neurodivergent** individuals … bus riding, shopping, cooking,
+  managing schedules, self-advocacy, creating resumes"*.
+- **Ages:** group programmes **7–17**; life skills *"teens and young adults"*; ABA not age-stated.
+- **Cost:** ⚠ **NOT PUBLISHED — no fee schedule, no rate card, and no explicit statement that it
+  bills OAP, Passport or SSAH.** Say so on the row rather than assuming.
+- **How to apply:** a **published waitlist form** (`/waitlist`) — itself the operational fact a
+  family needs.
+- **URLs:** `https://www.sunshinelearningcentre.com/` — **LOADED-OK** (22,459 bytes, real body).
+- **Contact:** **504 Kingston Road West, Ajax, ON L1T 3A3** · **24 Baldwin St, Whitby, ON L1M 1A2**
+  (both printed in the site footer).
+- **Currency evidence:** a live `/waitlist` route and an active `Join Our Team` hiring page.
+  ⚠ **Weakest leg — no date on the page.**
+- **Independently verifiable (test 1):** yes — named by `durham-autism.org`'s services list as
+  *"Sunshine Learning Centre Inc – Durham Region … ABA therapy, respite care, tutoring, and life
+  skills programs"*, i.e. a third party attests **respite** which the clinic's own site no longer
+  advertises. ⚠ **A difference worth a verifier's phone call, not a row claim.**
+- **Confidence:** **MEDIUM-HIGH** for existence and services; **LOW** for cost and funding routes.
+- **Already carried?** `grep -i` on `data/` → no hit. Not in any prior Durham finder file. **NEW.**
+
+### B2. ABA Kids (by KidsClinic) — OAP-approved, and its PARENT is the more valuable half
+- **What it is:** an OAP-approved ABA provider operating out of an Ajax clinic, and an affiliate
+  of **KidsClinic**, a long-standing Durham **developmental-paediatrics** practice.
+- **Which municipalities (source's words):** *"Empowering Your Child's Journey with OAP-Approved
+  ABA Therapy Across **Ajax, Pickering, Whitby, Oshawa, Clarington**, Oakville, Milton &
+  Burlington"* — five of Durham's eight, plus a Halton leg. ⚠ **Brock, Scugog and Uxbridge are
+  NOT named** — the rural three are outside its stated service area, which is the recurring
+  Durham shape and worth recording.
+- **Disability hook (quoted):** *"As an **OAP-approved provider**, our clinical approach is rooted
+  in the latest research"* — OAP approval is itself the disability gate (autism diagnosis).
+- ⭐ **The find inside the find — the parent practice:** *"For over 25 years, families across the
+  Durham Region have trusted **KidsClinic** as their cornerstone of paediatric care. Founded by
+  **Dr. Sohail Khattak**, KidsClinic established the medical foundation that ABA Kids now builds
+  upon. Whether you're seeking **developmental paediatrics**, medical consultations, or our
+  expanded ABA services…"* **A named local developmental-paediatrics practice is a genuinely
+  scarce Durham asset** — developmental-paediatric assessment is the bottleneck in front of OAP,
+  the DTC and school IEPs alike. **Follow-up for a verifier: enumerate `kidsclinic`'s own site
+  (referral route, whether OHIP-billed, waitlist).**
+- **Cost:** not published; *"Book a Consultation"* is the route.
+- **URLs:** `https://abakids.ca/` — **LOADED-OK** (77,898 bytes).
+- **Contact:** **300 Rossland Rd E, Suite 301, Ajax, ON L1Z 0M1** (site footer).
+- **Currency evidence:** site footer **"© 2026 ABA Kids"** — a current-year first-party date.
+- **Confidence:** **MEDIUM-HIGH.** **Already carried?** No hit in `data/` or any prior file. **NEW.**
+
+### B3. Nexus ABA Therapy — the IN-HOME variant, and the only one naming the rural municipalities
+- **What it is:** a home-based OAP service provider selling ABA, speech and OT **in the family's
+  home** rather than in a clinic — the delivery model that matters where there is no clinic.
+- **Which municipalities:** publishes per-municipality Durham pages (`/location-oshawa-ontario/`,
+  `/location-whitby-ontario/`, `/aba-therapy-in-ajax-ontario/`) and its service list names
+  *"Oshawa, Whitby, Pickering, Ajax, **Bowmanville** and **New Castle**"* — i.e. it reaches into
+  **Clarington**, which most clinic-based providers do not.
+- **Disability hook:** *"an Ontario Autism Program (OAP) Service Provider offering home-based ABA
+  therapy, speech therapy, and occupational therapy for children with autism."*
+- **URLs:** `https://nexusabatherapy.com/location-oshawa-ontario/` · `/location-whitby-ontario/` ·
+  `/aba-therapy-in-ajax-ontario/` — ⚠ **NOT INDIVIDUALLY LOADED BY ME.** Surfaced from search
+  result snippets only. **Confidence: LOW-MEDIUM, explicitly a LEAD not a find** — it fails the
+  brief's test 2 (every URL loaded, parent and child) and I am not going to launder a snippet as a
+  read. A verifier should load the three location pages and check for the per-municipality
+  boilerplate-page pattern (a national ABA chain generating a page per town it will *travel* to is
+  not the same as a presence).
+- **Already carried?** No hit. **NEW as a lead.**
+
+### ⚠ B4. A STALE SURFACE that will fool the next sweep — `durham-autism.org`
+- `https://www.durham-autism.org/` and `/autism-services/` → **HTTP 200, 65,948 / 48,063 bytes,
+  full real bodies.** It presents as *"Durham Region Autism Services — Advocate, Educate, Love and
+  Accept"* with a curated **"Autism Services in Durham Region"** directory: 11 named local
+  psychologists/therapists with addresses and phones, plus Kinark, Kerry's Place Oshawa, Sunshine
+  Learning Centre, Precious Minds and Autism Ontario Durham.
+- ⛔ **IT IS STALE, and the giveaways are in the content, not the status code.** Its support-group
+  listings read *"next meeting: **November 28, 2014**"* and *"**November 11th, 2014**"*, it cites
+  a **1-in-68** autism prevalence figure, and it links *"Autism Zeitgeist … Ontario government
+  funded **Intensive Behavior Intervention (IBI)** program"* — **IBI as a standalone funded
+  provincial programme ended with the OAP transition.** Its "Asperger's Syndrome" framing is
+  pre-DSM-5.
+- **Disposition:** **NOT a candidate, and flag it as a NEGATIVE ROW** — this is precisely the
+  brief's *"program that had QUIETLY ENDED but still had a live-looking page."* Its clinician
+  directory must **not** be harvested: eleven practitioner addresses last curated ~2014, three of
+  which are in **Peterborough**, not Durham. **Method: content-date reading, not a status probe.**
+- **The one durable fact it does yield:** **Autism Ontario – Durham Region, 850 King Street West,
+  Unit 20, Oshawa** + `durham@autismontario.com` — which independently corroborates the Durham
+  chapter address `06_snowball_sub_seac` reached from the DDSB SEAC roster. **Two independent
+  sources, one address.**
