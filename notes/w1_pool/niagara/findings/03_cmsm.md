@@ -714,3 +714,123 @@ Grimsby/Lincoln/West Lincoln (one agency for the three west-end towns that have 
 no in-town specialized transit); Fort Erie; Port Colborne–Wainfleet; Welland–Pelham. **Niagara
 Falls, Niagara-on-the-Lake and Thorold have no separately-named Community Living agency in this
 register** — an open question, not an absence, since the register lists agencies not catchments.
+
+# ⭐⭐ COORDINATOR-DIRECTED ADDITION 2 — `public-accounts-detailed-schedule-of-payments`, FY2024-25
+
+This is the highest-yield single artifact of my run, and it is **dated currency evidence for the
+whole Niagara provider set at once** — the thing the brief says a registry cannot give you.
+
+**Method (2 tool calls, 0 WebSearch):**
+`curl` the CKAN metadata `https://data.ontario.ca/api/3/action/package_show?id=public-accounts-detailed-schedule-of-payments`
+→ HTTP 200, 41,325 B, 23 resources, `metadata_modified 2025-11-14`. Latest resource is **"2024-2025"**
+→ `…/resource/1677dc37-00e5-437a-bb39-c918b243f9a9/download/1677dc37-00e5-437a-bb39-c918b243f9a9.csv`
+→ HTTP 200, **1,931,765 B, 15,571 rows**. Columns: `Amount $, Ministry, Category, Payment Detail,
+Recipient, Statutory, Additional Detail`. **`Payment Detail` is the PROGRAMME NAME** — it is what
+makes this a service register and not just an accounting file.
+
+### ⭐ Niagara Region's OWN provincial funding lines — this is the CMSM's actual service portfolio
+| amount (FY2024-25) | ministry | `Payment Detail` |
+|---:|---|---|
+| **$148,494,320** | Children, Community and Social Services | (no detail) — OW + children's + developmental |
+| **$130,837,728** | Education | (no detail) — **child care / EarlyON** |
+| **$102,772,232** | **Long-Term Care** | (no detail) — **confirms the Region operates LTC homes** |
+| **$27,525,989** | Municipal Affairs and Housing | (no detail) — housing / homelessness |
+| **$41,570,740** | Health | Municipal Ambulance Operations |
+| **$28,368,557** | Health | Official Local Health Agencies (public health) |
+| **$6,784,272** | Health | **Community Support Services** |
+| **$6,623,637** | Health | **Community Mental Health** |
+| **$980,991** | Health | **Assisted Living Services In Supportive Housing** |
+| $200,000 | Health | Community Health Programs |
+
+**Three of those lines directly answer silo 6 and were not visible from any Niagara Region web
+page I read:** the Region is a funded provider of **Community Support Services**, **Community
+Mental Health** and **Assisted Living Services in Supportive Housing**, and it takes **$102.8M from
+the Ministry of Long-Term Care**. That is dated (FY2024-25), first-party, provincial confirmation
+that Niagara Region runs municipal LTC homes and an assisted-living/community-support line — the
+class of programme that is most often invisible on a municipal site.
+
+### ⭐ Niagara bodies with FY2024-25 provincial money — dated proof of current operation
+Each of these is a **new local body for this area** unless marked. Amounts are FY2024-25 totals for
+the named line. `grep` against `data/programs.csv` + `data/local_resources.csv` in every case.
+
+**Developmental services (MCCSS):**
+- **Community Living Fort Erie — $24,735,894** · **Community Living Grimsby Lincoln & West Lincoln —
+  $12,639,064** · **Community Living St Catharines — $14,331,386** · **Community Living Welland
+  Pelham — $10,592,634** · **Community Living Port Colborne Wainfleet — $9,345,435** — all five
+  **NEW**, all five with eight-figure or high-seven-figure current funding. These are the largest
+  disability service organisations in the area and we carry none of them.
+- **Bethesda Community Services Inc — $38,641,465** (carried as `loc_bethesda`; the amount is
+  currency evidence and confirms Phase A's call that Bethesda is a PRIMARY Niagara provider).
+- **Karis Disability Services — $188,233,672** (carried as `loc_karis`; province-wide figure).
+- **Niagara Support Services — $14,329,945** and **Niagara Training & Employment Agency Inc —
+  $1,211,907** — the two halves of the `ntec-nss.com` body in the DSO register. Both **NEW**.
+- **Contact Niagara For Children's & Developmental Services — $798,136** — **NEW**; the children's
+  access centre for the region.
+- **Children's Aid Society Of The Niagara Region — $55,051,562** — **NEW** (context).
+- **⚠ Willowbridge Community Services Inc is listed as "(O/A Family Counselling Centre Of BRANT)",
+  $3,190,242.** That **resolves the oddity I flagged in the DSO register** (which prints Bethesda's
+  link as `willowbridge.ca`): Willowbridge is the Brant-side Family Counselling Centre, and it is
+  **NOT** the same body as *Family Counselling Centre Niagara*, which runs Niagara's Adult
+  Protective Services. **Two similarly-named agencies in the same DSO area.** Do not merge them.
+- **⚠ And the reverse warning the coordinator predicted:** **Family Counselling Centre Niagara has
+  NO line in the FY2024-25 public accounts** despite being listed in the DSO funded-services
+  register, while **Community Living St Catharines is in BOTH**. So neither register enumerates the
+  set alone — exactly the Ottawa measurement, reproduced here in Niagara.
+
+**Health-funded disability bodies (MoH) — several are major and none is carried:**
+- **⭐ Brain Injury Community Re-Entry (Niagara) Inc — $7,276,394 under `Payment Detail: Acquired
+  Brain Injury`, plus $131,322 under Community and Priority Services.** **NEW, 0 hits.** This is
+  Niagara's ABI service and it is the second-largest ABI transfer payment in the province after
+  Mind Forward and Dale. A caregiver of an adult with an acquired brain injury in Niagara has a
+  named, funded, current agency and we do not carry it. **One of the three most valuable finds of
+  this run.**
+- **Canadian Mental Health Association – Niagara Branch — $8,183,889 + $1,058,905.** **NEW**
+  (we carry CMHA Halton and CMHA Hamilton only).
+- **Pathstone Mental Health — $10,249,358 (MoH) + $1,041,976 (MCCSS).** **NEW** — corroborates
+  Phase A's flag that Pathstone is Niagara's child/youth mental-health lead.
+- **Community Support Services Of Niagara Region (CSSN) — $2,332,197 under `Community Support
+  Services`.** **NEW** — this is the community-support/adult-day class the task's silo 6 asks for.
+- **Gateway Residential And Community Support Services Of Niagara Inc — $1,811,478 (Community
+  Mental Health) + $579,082 (Community and Priority Services).** **NEW**; already named on the
+  Region's own Housing First / Home for Good page, so two independent sources agree.
+- **⭐ Niagara Centre For Independent Living — $120,606 (MCCSS).** **NEW.** An Independent Living
+  Centre in the area — the peer-run, disability-led body type; small money but a real ILC.
+- **Alzheimer Society Of The Niagara Region — $2,940,342 + $1,105,780.** **NEW.**
+- **Positive Living Niagara — $957,329 + $1,390,725 + $1,141,068.** **NEW** (HIV/AIDS services).
+- **Consumer/Survivor Initiative Of Niagara — $190,045.** **NEW** — peer-run mental health.
+- **Community Addiction Services Of Niagara — $2,969,418.** **NEW.**
+- **Niagara Falls Community Health Centre Inc — $4,960,901** and **Centre de Santé Communautaire
+  Hamilton-Niagara Inc — $6,504,108 + $1,242,999 + $855,623 + $538,842 + $151,174 + $137,754**
+  (the francophone CHC serving both areas). Both **NEW**.
+- **Hospice Niagara — $1,604,137 + $300,000** · **West Niagara Palliative Care Services — $206,116**
+  · **Niagara-on-the-Lake Community Palliative Care — $130,079.** All **NEW**.
+- **Meals on Wheels, three separate corporations:** **Fort Erie Meals On Wheels Inc — $145,649** ·
+  **Meals On Wheels Niagara Falls Ont Inc — $169,761** · **Meals On Wheels Port Colborne Inc —
+  $124,430**. All **NEW**. Note there is **no region-wide Meals on Wheels body** — three municipal
+  corporations, and nine municipalities not named.
+- **2178703 Ontario Inc., O/A Niagara Prosthetics & Orthotics Corp. — $1,552,784 (MoH).** **NEW**,
+  and directly relevant: a funded prosthetics/orthotics provider in the area, which pairs with the
+  Discretionary Health Benefits list ("Orthotics", "Prosthetic appliances") and the ADP top-up.
+
+**Housing bodies (MCCSS/MMAH):**
+- **St Catharines Mainstream Non-Profit Housing Project — $3,791,954** — this is what "Mainstream"
+  in the DSO register actually is: a **non-profit housing project**, not a service agency. **NEW.**
+- **Bethlehem Housing And Support Services — $347,665 (MCCSS) + $141,199 (MMAH)** — **NEW**;
+  independently corroborates the Region's transitional-housing provider list.
+- **Welland District Association For Community Living Non-Profit Housing Corp — $178,573** — **NEW**.
+- **Niagara Housing Corporation — $692,452 (MCCSS)** — **NEW**; note this is a *different* body from
+  Niagara Regional Housing / Housing Services.
+- **Niagara Resource Service For Youth (O/A The RAFT) — $153,240** — **NEW**; confirms The RAFT's
+  legal name.
+
+**Long-term care (Ministry of Long-Term Care), non-Regional homes in the area:**
+**Niagara Ina Grafton Gage Village — $4,045,301** · **Foyer Richelieu Welland Inc — $6,490,910**
+(francophone LTC in Welland) · **Babcock Community Care Centre Inc — $5,684,039** · **Magellan
+Community Care — $10,618,000** · **Niagara Health System — $10,795,182**. Context for silo 6;
+these are non-municipal homes and are 65+-skewed, but Foyer Richelieu is the only francophone LTC
+home in the area and is worth a note.
+
+**Confidence on this whole section: HIGH for existence, legal name, funder, programme category and
+CURRENCY (FY2024-25). LOW for anything operational** — the file carries no address, phone,
+catchment or eligibility. Every one of these is a **verified lead with dated currency**, which is
+precisely the pairing the brief says registries usually cannot deliver.

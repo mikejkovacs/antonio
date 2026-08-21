@@ -1,1 +1,137 @@
-# Niagara — modality 03_cmsm — hunt record (IN PROGRESS, written early per brief)
+# Niagara — modality `03_cmsm` — HUNT RECORD
+**Model: Opus.** Run 2026-08-21. Written early, re-saved throughout.
+
+## Method
+Direct URL probing and link-walking of `niagararegion.ca`, silo by silo, plus PDF extraction and
+two open-data registers. **Zero WebSearch calls by me.** Every page was read for its BODY; nothing
+was recorded from a status code.
+
+### The false-200 detector, established FIRST (before any finding was recorded)
+| probe | code | bytes | md5 | title |
+|---|---|---|---|---|
+| `/zzzz-definitely-not-a-page.aspx` | 200 | 9,913 | `7003258b711c0a9350d5dc76062e88d7` | Page not Found - 404 Error |
+| `/qqqq-also-not-here.aspx` | 200 | 9,913 | `7003258b711c0a9350d5dc76062e88d7` | Page not Found - 404 Error |
+| `/main/ServiceList.aspx` | 200 | 9,913 | `16ebe1e71df0621f168c1b3a25738671` | Page not Found - 404 Error |
+| `/sitemap.aspx`, `/main/sitemap.aspx`, `/sitemap/default.aspx` | 200 | 9,913 | `16ebe1e71df0621f168c1b3a25738671` | Page not Found - 404 Error |
+Two unrelated wrong paths → byte-identical bodies. Every URL in the findings file was checked
+against those two hashes AND read for the content I came for.
+
+### ⚠ The coordinator's NAV-ONLY PARTIAL RENDER check — applied, and how
+Every page I recorded as LOADED-OK is **verified by the presence of the specific content I quoted
+from it**, not by byte count and not by absence of a block string. Concretely: the discretionary
+pages were accepted because the item lists and dollar figures are in them; the Ontario Works page
+because the seven ADP device classes are in it; `dsontario.ca/funded-services` because the ten
+Niagara agency names are in it. A nav-only render of any of those would have failed that test.
+I saw **no** nav-only partial renders on `niagararegion.ca` in ~45 page fetches — this host's
+failure mode is the 404-body-under-200, not the partial render. Recorded as a negative measurement.
+
+### ⚠ The `wp/v2/types`-before-`wp/v2/pages` warning — not applicable, and why
+`niagararegion.ca` is **not WordPress**. It is an ASP.NET/eSolutions CMS: real paths are
+`/<section>/default.aspx` and `/<section>/<sub>/<page>.aspx`, with a query-driven facility browser
+at `/social-services/work-locations.aspx?q=…` and `/social-services/locations.aspx?q=<id>&n=<name>`.
+There is no `wp-json` surface to under-enumerate. **No exact-looking count was relied on anywhere
+in this pass** — I never asserted "the section contains exactly N pages."
+
+## Enumeration surfaces — what worked and what did not
+| surface | result |
+|---|---|
+| `/robots.txt` | **200, 1,106 B, REAL.** Section names harvested. The way in. |
+| `/sitemap.xml` | **FAKE** — 404 body under 200 (Phase A finding, re-confirmed) |
+| `/sitemap.aspx`, `/main/sitemap.aspx`, `/sitemap/default.aspx` | all 404 bodies |
+| `/main/Service.aspx?footer=1` (A-Z Topics) | **200, 23,985 B, but the list is CLIENT-SIDE.** 37 hrefs total, all of them site chrome. Tried `?letter=D`, `?L=D`, `?alpha=D` — **all three returned the byte-identical 23,985 B page** (md5 `bbc064f685b7b8cf489b4829307b9cec`), i.e. the parameter is ignored and the A-Z content never arrives server-side. No JSON endpoint found in the inline JS (the only inline script sets `serverCurrentMO/DD/YYYY/DOW/HH/MM` and `globalDevice`). **The A-Z index is NOT usable as a server-side enumeration.** |
+| `/search/default.aspx?q=disability` | **200, 11,701 B, but zero results server-side** — the body contains only the heading "Search niagararegion.ca" and site chrome. Site search is client-side. `robots.txt` also disallows `/search/`. **No server-side site search is available on this host.** |
+| Link-walking from section landing pages | **This is what worked.** Every finding came from it. |
+
+## Every URL I loaded, with what it returned
+All `niagararegion.ca` unless noted. LOADED-OK = 200, not the 404-body hash, and the expected
+content present.
+
+**Social services / discretionary silo**
+- `/social-services/default.aspx` — LOADED-OK, 15,008 B — CMSM signature, OW line 905-984-6900
+- `/social-services/ontario-works.aspx` — LOADED-OK, 24,129 B — the OW benefit accordions
+- `/social-services/discretionary-benefits/default.aspx` — LOADED-OK, 13,192 B — five children
+- `/social-services/discretionary-benefits/dental-and-dentures.aspx` — LOADED-OK, 11,686 B (⚠ `<title>` is "Emergency Assistance", which does not match the page)
+- `/social-services/discretionary-benefits/funeral-services.aspx` — LOADED-OK, 17,212 B
+- `/social-services/discretionary-benefits/health.aspx` — LOADED-OK, 14,221 B
+- `/social-services/discretionary-benefits/housing.aspx` — LOADED-OK, 13,711 B
+- `/social-services/discretionary-benefits/utilities.aspx` — LOADED-OK, 16,680 B — **carries the dated Niagara Kids Benefit wind-down banner**
+- **`/social-services/emergency-assistance.aspx` — 404 BODY under 200** — and it is **linked as a top task from `/social-services/default.aspx`**. A broken link on the Region's own social-assistance front page.
+- `/social-services/work-locations.aspx?q=Community+Service+Office` — LOADED-OK, 13,908 B
+- `/social-services/work-locations.aspx` (all facilities) — LOADED-OK, 38,523 B
+- `/social-services/locations.aspx?q=131|133|134|135|136|137&n=…` — all six LOADED-OK, 14,189–14,245 B — postal codes + per-office faxes
+
+**Housing silo**
+- `/housing-homelessness/default.aspx` — LOADED-OK, 15,895 B
+- `/housing-homelessness/affordable-housing/default.aspx` — LOADED-OK, 12,077 B
+- `/housing-homelessness/affordable-housing/application.aspx` — LOADED-OK, 22,476 B
+- `/housing-homelessness/affordable-housing/applicant-information.aspx` — LOADED-OK, 17,114 B
+- `/housing-homelessness/affordable-housing/cohb.aspx` — LOADED-OK, 12,124 B
+- `/housing-homelessness/affordable-housing/housing-allowance-program.aspx` — LOADED-OK, 18,739 B
+- `/housing-homelessness/housing-programs/default.aspx` — LOADED-OK, 13,281 B
+- `/housing-homelessness/housing-programs/supportive-housing-programs.aspx` — LOADED-OK, 17,163 B
+- `/housing-homelessness/housing-programs/prevention-programs.aspx` — LOADED-OK, 12,967 B
+- `/housing-homelessness/housing-programs/emergency-shelters.aspx` — LOADED-OK, 16,105 B
+- `/housing-homelessness/housing-programs/resources-funding.aspx` — LOADED-OK, 26,695 B
+- `/housing-homelessness/housing/providers/default.aspx` — LOADED-OK, 15,103 B
+- `/housing-homelessness/housing/tenants/default.aspx` — LOADED-OK, 12,649 B
+- `/housing-homelessness/housing/homeowners/default.aspx` — LOADED-OK, 12,680 B
+- `/housing-homelessness/planning-research/default.aspx` — LOADED-OK, 14,161 B
+- `/housing-homelessness/planning-research/coordinated-access/default.aspx` — LOADED-OK, 22,293 B
+- `/government/incentive-programs/affordable-housing/default.aspx` — LOADED-OK, 19,813 B
+- `/government/incentive-programs/affordable-housing/renovations.aspx` — LOADED-OK, 18,030 B
+- `/government/incentive-programs/affordable-housing/multi-unit-landlord-renovations.aspx` — LOADED-OK, 19,623 B
+- **PDFs, all real `application/pdf`, all 200:** `…/affordable-housing/pdf/special-priority-status-form.pdf` (254,699 B) · `urgent-status-form.pdf` (163,084 B, header dated **October 2023**) · `additional-bedroom-form.pdf` (179,712 B) · `accessible-unit-form.pdf` (180,533 B, header dated **July 2024**). Extracted locally with `pypdf`.
+- `https://niagara.arcori-istcl.com/waitlist` (Housing Services applicant portal) — 200, 13,769 B, live. The Region links it wrapped in a `urldefense.com/v3/__https:/…` proxy; the bare host resolves.
+
+**Accessibility**
+- `/living/accessibility/default.aspx` — LOADED-OK, 15,437 B
+
+**Registers (coordinator-directed)**
+- `https://www.dsontario.ca/funded-services` — LOADED-OK, **73,072 B** — ten Niagara agencies + two Hamilton-Niagara + Contact Niagara. `https://dsontario.ca/funded-services` returns the same 73,072 B with a different md5 (per-request nonce, not a different page — worth knowing, since an md5-only comparison would call it a different document).
+- `https://data.ontario.ca/api/3/action/package_show?id=public-accounts-detailed-schedule-of-payments` — 200, 41,325 B, 23 resources, `metadata_modified 2025-11-14`
+- `…/resource/1677dc37-00e5-437a-bb39-c918b243f9a9/download/…csv` (FY**2024-2025**) — 200, **1,931,765 B, 15,571 data rows**, parsed locally with `csv`. `Payment Detail` carries the programme name.
+
+## Blocks encountered and how I got round them
+- **The 404-body-under-200** — beaten by hashing two known-bad paths first and comparing every fetch against them, plus reading `<title>`.
+- **JavaScript accordions on the highest-value pages** (Ontario Works benefits, Utility Benefits, Supportive Housing Programs, the Renovates "How to apply" steps, the Coordinated Access background). The content **is in the server-rendered HTML** behind `href="javascript:;"` toggles; a regex text extraction recovers it. A rendered-text reader that does not expand them would have seen a near-empty page. **This is the collapsed-accordion trap and it hit the four most important pages in this modality.**
+- **The A-Z index and the site search are both client-side** — no server-side enumeration available (see table above). Worked around by exhaustive link-walking from the five section landing pages.
+- **The Region wraps some outbound links in `urldefense.com`** — the real target must be unwrapped before publishing (hit on the housing applicant portal).
+- No 403s, no TLS failures, no gzip problems. `curl --compressed` used throughout. `r.jina.ai` **was not needed at all** in this modality.
+
+## Verified absences (grain · method · source)
+1. **Niagara Region operates NO region-wide recreation fee subsidy; the Niagara Kids Benefit ended 2026-12-31 → correction: 2023-12-31.**
+   *Grain:* the Region (upper tier), not the twelve municipalities. *Method:* first-party dated statement on a live regional page. *Source:* banner on `/social-services/discretionary-benefits/utilities.aspx`, verbatim **"The Niagara Kids Benefit ends Dec. 31, 2023."** **This upgrades Phase A open item #6 from MEDIUM to HIGH and is a genuine dated wind-down artifact.**
+2. **The Region publishes no server-side site search and no usable sitemap.**
+   *Grain:* the host `niagararegion.ca`. *Method:* four sitemap paths + three A-Z parameter forms + the search endpoint, all fetched and read. *Source:* the fetches themselves (hashes above).
+3. **No overall maximum loan amount is published for Niagara Renovates (homeowner stream).**
+   *Grain:* the programme page. *Method:* full read of the page including the accordions. Only the $5,000 accessibility carve-out is published. Not an absence of the cap — an absence of its publication.
+4. **No per-municipality booking line, and no per-office service description beyond "Social assistance and employment opportunities", is published for the Community Service Offices.**
+   *Grain:* the six office detail pages. *Method:* all six fetched and read in full.
+
+## Things I could NOT settle (flagged, not smoothed)
+1. **⚠ Does an ODSP recipient get the ADP co-payment top-up from Niagara Region?** The discretionary page's ADP sentence names **only Ontario Works**; the eligibility box names OW **and** ODSP; the Ontario Works page lists the ADP balance as a standing OW benefit. Best reading: it is an OW benefit and ODSP recipients get the equivalent provincially — **but no Niagara page says so.** One call to 905-641-9960 ext. 6072 settles it. **Do not answer on this until it is settled.**
+2. **⚠ Is an ODSP recipient really excluded from the $400 emergency dental benefit?** The page says eligibility is "Receiving Ontario Works, **or a dependent adult on the** Ontario Disability Support Program", while the dentures paragraph on the same page says plain "Ontario Works or Ontario Disability Support Program". Quoted both sides. Same phone call.
+3. **The fax discrepancy is resolved but the stray number is not identified.** 905-984-8760 is the St. Catharines CSO fax (confirmed on the office's own detail page); 905-984-6759 appears on the transit Benefit Pass page for the same team. I did not establish what 905-984-6759 is.
+4. **Two first-party postal codes for 1815 Sir Isaac Brock Way** — L2V 3Z3 (office detail page, with PO Box 344) vs L2V 4T7 (site footer AND the Housing Services PDFs, also with PO Box 344).
+5. **Two first-party toll-free numbers** — Housing Services publishes 1-877-263-7215 in its PDFs; the Region publishes 1-800-263-7215 in its footer and on the accessibility page.
+6. **A same-page phone typo on the accessibility page** — "905-988-6000 ext. 3252" in the survey paragraph vs "905-980-6000 ext. 3252" in the contact block.
+7. **The stale COVID banner on all six Community Service Office pages** ("most Niagara Region facilities are closed to the public") and an undated "May 19" Welland Public Health flooding closure. **The offices' real 2026 walk-in status is UNKNOWN from the website.** Needs a phone check before we publish counter hours.
+8. **The homeowner-stream exclusion "Repairs on any detached dwellings"** reads backwards for a homeowner programme; possibly a typo for *detached structures*. Not resolvable from the page.
+9. **The accessible-taxi survey deadline "Monday, March 16" carries no year.**
+10. **The seven-agency homelessness-prevention table covers twelve municipalities.** The table lists offices, not catchments; two agency names ("Community Care **West Niagara**", "Community Care of St. Catharines **and Thorold**") imply wider catchments. **NOT recorded as an absence.**
+11. **Community Living St Catharines appears in BOTH registers; Family Counselling Centre Niagara appears in the DSO register but has NO FY2024-25 public-accounts line.** Reproduces the Ottawa measurement: neither register enumerates the provider set alone.
+12. **`dsontario.ca` prints Bethesda's link as `willowbridge.ca`** under "Hamilton-Niagara Region". Public accounts shows Willowbridge is "O/A Family Counselling Centre Of **Brant**" — a different body from Family Counselling Centre **Niagara**. The register link is probably a page defect; **not resolved from the register alone.**
+
+## Corrections to carried data (both sides quoted, per the brief)
+None proposed. Nothing in this modality contradicts a value we carry — the Niagara CMSM layer is
+absent from `data/` entirely (`grep -i 'Niagara Renovates|Niagara Regional Housing|Niagara Kids
+Benefit|Thorold' data/programs.csv data/local_resources.csv` → 0 hits each). Three carried bodies
+gain **catchment extensions**, not corrections:
+- `loc_bethesda` — confirmed a PRIMARY Niagara developmental-services provider (DSO register + $38.6M FY2024-25).
+- `loc_karis` — Karis Disability Services is in the DSO register's Niagara list.
+- `prog_good_shepherd_nonprofit_homes` / Good Shepherd (carried as Hamilton) — named by Niagara
+  Region as **the lead agency for permanent supportive housing in Niagara**. Extension, not duplicate.
+- `prog_apsw` (Adult Protective Service Worker) — carried as a programme with delivery agents in
+  Simcoe, Hamilton and Peel; **Niagara's agent is Family Counselling Centre Niagara** and was missing.
+`git log --oneline -- data/programs.csv data/local_resources.csv` was not needed: no negative claim
+about a shipped row is made here.
