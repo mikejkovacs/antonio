@@ -93,7 +93,7 @@ Services Network) · Durham (Durham Family Resources) · Sudbury & Manitoulin (C
 Community Network) · Thunder Bay (Wesway) · Kenora (Wesway, Rainy River) · Windsor-Essex
 (Family Respite Services Windsor-Essex).
 
-### ⚠ VERIFIED ABSENCE (high confidence)
+### ⚠ VERIFIED ABSENCE (high confidence) — ⚠⚠ READ THE CORRECTION DIRECTLY BELOW THIS BLOCK BEFORE QUOTING IT. The absence is in the SUCCESSOR list only; a London/Middlesex sub-site DID exist and ran to 2024.
 **Grain:** the province-wide RespiteServices.com host-agency network, at the community grain
 the notice itself uses.
 **Method:** full enumeration of the register (all 16 rows read), not a place-name grep.
@@ -104,8 +104,9 @@ absence is not a coverage gap in the notice, it is a real structural fact: **Lon
 families were never routed through respiteservices.com.**
 
 **Consequence for an answer:** telling a London or Strathroy-Caradoc family "the respite
-registry shut down, contact your local host agency" is WRONG for this area — they never had
-one. The live door has to be found agency-by-agency. See the respite candidates below.
+registry shut down, contact your local host agency" leaves them nowhere — **the notice names no
+host agency for their area.** The live door has to be supplied by us. See the correction and the
+respite candidates below — **we can name the host agency the notice omits.**
 
 ### ⚠ CORRECTION TO MY OWN ABSENCE, made before it left this file
 The absence above is true of the **closure notice's host list**, but it is NOT true that

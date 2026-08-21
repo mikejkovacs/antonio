@@ -934,3 +934,51 @@ and Area · MCCSS ODSP Employment Supports · **Regional Support Associates** ·
 ⚠ **Regional Support Associates is the specialized-services/dual-diagnosis body — handed to the
 MCCSS sub-agent, not worked here.** ⚠ **Community Living London, Crest Support Services, Hutton
 House and The LifeSkills Centre are MCCSS transfer-payment agencies — same hand-off.**
+
+---
+
+## K. Two corrections to my OWN sections, made after first-party checks
+
+### ⚠ K1. Community Employment Choices has **FIVE** county locations, not three
+- **What I wrote in §E, quoting LRES:** "Community Employment Choices has locations at the
+  **Parkhill Library, in Strathroy and the Glencoe Library**." (`london.ca/lresnetwork/service-
+  providers/county-middlesex`, last modified 2026-04-01.)
+- **What the agency's own site says** (`https://communityemploymentchoices.ca/`, LOADED-OK, 13,527
+  bytes, browser UA): its masthead reads "**Strathroy • Parkhill • Lucan • Glencoe • Dorchester**",
+  and its job-board location filter offers exactly those five plus "Middlesex County". Head office
+  and contact: "**16B Second Street, Strathroy, ON • 519.245.4500 • 1.888.478.2111**". Page title:
+  "Community Employment Choices | Employment Services for **Middlesex County** Ontario Canada".
+- **Verdict:** the LRES page is **incomplete, not wrong** — it omits **Lucan (Lucan Biddulph)** and
+  **Dorchester (Thames Centre)**. **Ship the agency's five, not LRES's three.** That takes the
+  count of municipalities with an in-county employment storefront from three to **five of the
+  eight**: Strathroy-Caradoc · North Middlesex · Lucan Biddulph · Southwest Middlesex · Thames
+  Centre. Only **Adelaide-Metcalfe, Middlesex Centre and Newbury** have none.
+- Both services are stated free: "Job Seeker Services are available at no-cost", "Employer Services
+  are available at no-cost."
+- ⚠ Its job board carries live postings from **Chippewas of the Thames First Nation**, which is
+  further evidence the agency operates into the First Nations territory inside Strathroy-Caradoc.
+
+### ⚠ K2. SSAH has TWO local bodies, and §D gave only one of them
+My §D established, from the province's own office register, that **SSAH and ACSD are administered
+by the MCCSS West Region office, 217 York St Suite 203, London** — and that is correct and current
+(record updated **2026-06-02**). But my MCCSS sub-agent, working the respite thread, found the
+**application** side, and it is a different body:
+- **Archived London-Middlesex SSAH page (respiteservices.com/LondonMiddlesex, ArticleID 1411,
+  Wayback capture 2024-04-20), verbatim:** "**How do I apply?** … **Please contact VON
+  Middlesex-Elgin at 519-657-4570 to apply for the Special Services at Home Program.**"
+- **VON's own LIVE page corroborates the role in 2026:** "Our Special Services at Home Program
+  (SSAH) provides personalized support for **children with developmental and/or physical
+  disabilities, up until the age of 18** … funded by Ontario's **Ministry of Children, Community
+  and Social Services** … **We can help you apply for this funding and support you through every
+  step of the process.**"
+- **Reading, stated carefully because the two sources have different currency:** the **ministry
+  office administers and decides**; **VON Middlesex-Elgin is the local agency that takes the
+  application and coordinates the purchased supports.** The ministry side is evidenced live
+  (2026-06-02); the VON-as-intake instruction is evidenced from a **2024 archive plus a live but
+  less specific VON page.** **Do not print "apply to VON" as the only route** — print both, with
+  the ministry's `acsdssah.london@ontario.ca` as the address of record.
+- **And the age split a family needs, sourced from the same VON partner record:** "Children (18 and
+  under) with a developmental or physical disability … may qualify for **SSAH**. **Adults (18 and
+  over) with a developmental disability need to contact Developmental Services Ontario to apply for
+  Passport funding.**" → **Children → SSAH. Adults → Passport via DSO SWR (CSCN administers).**
+  That is the single most-asked question in this whole area and it is now sourced on both sides.
