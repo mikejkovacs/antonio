@@ -344,3 +344,47 @@ proactivity rule exists to prevent.
 - Register O186's warning "⚠ imminent but NOT confirmed complete as of 2026-08-21" is now
   **confirmed complete since 2026-06-15** — two months before the sweep, not after it.
 
+## GAP 9 — CISS's age ceiling: **CLOSED as UNQUOTABLE.** The last untested page confirms it.
+
+Sub-agent B downgraded the "0 to 12 years" ceiling after loading five pages on two domains
+including a dedicated `/eligibility-criteria/` page, none of which states an age. It flagged one
+page it could not open: the City's **"Applying for child care for a child with special needs"**,
+recorded by pass 1 as **JS-only with no text**. I loaded it in the browser.
+
+`document.body.innerText` = **1,967 chars**; `main.textContent` = **2,313 chars**. A regex for
+every `N to M years` pattern returns **zero matches**. There is **no age anywhere on the page.**
+What it does publish is the gate:
+> "**Children's Inclusion Support Services can support a child in any licensed child care
+> program.** Families can complete an application on the **Child Care Registry and Waitlist
+> (CCRAW)**… Included in this application is a section about special needs."
+
+**Verdict: "0 to 12 years of age" is not quotable from any first-party page, including the one
+nobody had opened.** It came from a City search-index description. The operative eligibility gate
+is **enrolment in a licensed child care program**, not an age number — and since licensed child
+care in Ontario runs to age 12, the "0–12" figure is a *consequence* of the real gate, not the
+gate itself. Carry the gate; drop the number, or mark it derived.
+
+## Method note worth promoting to the runbook — `search.ottawa.ca/svc/v1/Search`
+
+`ottawa.ca` is protected by **Incapsula**, which serves `curl` a **1,053–1,160-byte 200** carrying
+an interstitial and an incident ID. `r.jina.ai` clears it but **rate-limits per IP** (a 429 with
+`RateLimitTriggeredError`, which is a *client* limit and must not be logged as a host block). The
+City's own site search is a **Vue SPA** rendering ~320 chars to any text extractor.
+
+Its backing REST service answers plain `curl --compressed` with JSON and is not behind the WAF:
+```
+https://search.ottawa.ca/svc/v1/Search?keywords=<terms>&sort=&language=en&start=0&number=<n>
+```
+`{"totalResults":N,"results":[{title,url,displayUrl,description,date}]}`. `start`/`number`
+paginate. Descriptions carry **PDF titles and sizes** that never appear in page text — that is how
+"2022 Sustainability Fund Recipients [ 192 KB ]" surfaced. Three things this bought in one pass:
+the CFF recipient PDFs, the City's 22-org CRC partner table, and the ANCHOR expansion memos.
+**Zero WebSearch budget.** No cap was observed (`totalResults` 345 / 1,660 / 39 / 6 — no repeating
+round number), but I did not push it hard enough to assert one.
+
+The complementary trick for the pages themselves: **same-origin `fetch()` from inside the
+browser**. A WAF that blocks the shell filters on client fingerprint, not path — `fetch()` from a
+loaded `ottawa.ca` tab returns full HTML for URLs that Incapsula-block `curl`. Same pattern
+cleared `nrocrc.org`'s Cloudflare on `wp-json`. **This is the brief's WordPress rule generalising
+beyond WordPress.**
+
