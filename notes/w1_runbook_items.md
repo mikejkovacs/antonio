@@ -617,3 +617,61 @@ a services index" — which is why two of pass 2's six angles were wholly unrun 
 **The absence bar already requires an own-site leg "including its sitemap".** What this shows is
 that the requirement is being read as optional when the sweep feels thorough. It is the cheapest
 leg in the bar and it was skipped on the largest municipal site in the wave.
+
+## 40. ⚠ 64% OF ONE AREA'S DISABILITY PROVIDERS DECLARE FRENCH SERVICE — AND MOST HAVE ENGLISH NAMES
+
+**Measured, not estimated: 147 of 229 Ottawa disability providers declare French-language
+service, and 68 of those appear nowhere in the 396-candidate pool ten modalities produced.**
+Most of the 68 have **English** names — Carefor, Roberts/Smart Centre, Upstream Ottawa, Camp
+Misquah.
+
+**This retires the framing.** The francophone axis has been treated as a CATEGORY to sweep
+alongside seventeen others. It is not. **It is a second index of the same landscape**, and an
+English-only sweep under-recalls it **structurally, not marginally** — because the bodies are
+not French-named, they are ordinary agencies with a French-service declaration that only a
+language FILTER surfaces.
+
+**The rule: in a designated or substantially bilingual area, run the language filter as a
+DIMENSION over every modality, not as one axis among many.** And a methodology note worth its
+own line, because it failed silently: the SCS index's filter parameter is `l=French` — an
+agent's first sweep used a plausible wrong name (`searchLanguage`) and **returned unfiltered
+results that looked like an answer.** A filter that is ignored rather than rejected is the same
+silent-failure shape as a capped search.
+
+## 41. Three Ottawa surfaces are still UNSWEPT, and each is named rather than assumed empty
+
+- **`eSanteMentale.ca`** — CHEO's bilingual Ottawa directory, **CAPTCHA-gated**. Not bypassed,
+  and it should not be: a CAPTCHA is a stated instruction from the publisher. Recorded as
+  **unswept, not empty**, and it needs a human decision about whether to reach it another way.
+- **`cneo-nceo.ca`** — has live record URLs and is probably a **third index**, un-enumerated.
+  The highest-value unfinished thread in the area.
+- **The City's own special-needs resource page** — a hand-curated directory of ~30 local
+  disability services that pass 1 never opened, because it returns a **blocked-200 through curl
+  AND through `r.jina.ai`, and an EMPTY BODY through WebFetch**. Only a real browser gets it.
+  Three clients failing in three different ways on one page is why "a block is a property of the
+  client" has to be applied by *varying* the client, not by concluding.
+
+## 42. ⚠ `211ontario.ca` IS NOW BEHIND CLOUDFLARE TURNSTILE — and the open sibling is free
+
+**Measured in Waterloo.** `211ontario.ca`'s search returns **200 with a 757-byte body,
+`<title>Verification</title>`, posting to `check.search211.ca`**. It defeats bare curl, curl with
+a Chrome UA, and `r.jina.ai`. **A small 200 from it is the gate, not an empty result set.** Also:
+the live results path is **`/results/`, not `/search/`**, and the cap is **500** (25/page × 20
+pages) measured across seven unrelated queries — never a 21st page.
+
+**And the lesson that would have saved Ottawa's 200/200 exhaustion: PROBE FOR AN OPEN SIBLING
+PLATFORM BEFORE SPENDING BUDGET ON THE GATED ONE.** `wwhealthline.ca` is a genuinely separate
+ASP.NET platform, open to plain curl, whose **taxonomy leaves are UNCAPPED and UNPAGINATED** —
+347 leaves × 2 sub-regions gave **2,082 distinct records for the cost of six Python runs and
+ZERO WebSearch calls.** Ottawa's index finder burned its entire 200 on the gated one.
+
+**Tell the platforms apart by record-id shape**: the healthline family uses 5–6 digit ids, the
+211 skins 8-digit ones. And **run BOTH, because they disagree in ways that decide answers**: the
+healthline's specialized-transit record **omitted a municipality and its description stopped
+mid-sentence** while 211's was correct, and a fare-subsidy programme existed on 211 and **not at
+all** on the healthline.
+
+**A third dead CIOC**: `regionofwaterloo.cioc.ca` 302s every path to a generic `cioc.ca` with a
+143-byte body — the Ottawa shape, not Halton's. Two of three regional CIOC instances probed in
+this wave are dead. **Probe for that shape first**; an agent carrying Halton's working-CIOC
+expectation writes a false absence for a whole region.
