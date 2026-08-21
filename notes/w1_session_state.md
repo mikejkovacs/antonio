@@ -6,9 +6,29 @@ the Toronto retro nearly did the same work twice off a stale "what is left" line
 is updated as things land, and **anything it claims is checked against `data/` before being
 acted on.**
 
-Last updated: 2026-08-21 (Phase A shipped; Ottawa pass 2 done and NOT dry; 58 method items).
+Last updated: 2026-08-21. **Three owner decisions taken — see below. 81 method items.**
 
 ---
+
+## ⚠ THREE OWNER DECISIONS TAKEN THIS SESSION — a resume must not re-litigate these
+
+1. **THE GATE IS TWO RUNS, SPLIT BY AREA (owner, 2026-08-21).** A single control is
+   arithmetically impossible: the standing suite attaches six covered areas, so a whole-suite
+   wave control must hold all eleven = **1,065,260 tokens, past the 1M window**. Split:
+   **gate A = the five new areas + hamilton + simcoe (778,301, 78% of window)**;
+   **gate B = toronto + halton + peel + york (523,156, 52%)**. Every scenario runs in exactly
+   one gate; nothing is dropped. Estimate **~$20–30 total** against the plan's ~$10–15 for one,
+   with a fix re-gate an expected outcome. Reasoning and the rejected options:
+   `notes/w1_gate_scope_fork.md`. Derive each gate's `--wave-areas` with
+   `scripts/w1_derive_wave_areas.py` — never type it.
+2. **`service_system_region` IS NO LONGER SERVED (owner, 2026-08-21).** Removed from
+   `build_alpha_context.COMPACT_FIELDS`; still in the store as `audit_region_vs_catchment.py`'s
+   input. The budget was the weaker half of the reason — the field **disagrees with the served
+   filter on 22 rows**, so serving it is a grounding hazard. Measured recovery: simcoe
+   118,436 → **117,527**, hamilton → 113,162, york → 96,285, peel → 85,585. Pure removal, 35
+   deletions in the simcoe slice, zero additions.
+3. **THE 211 FAMILY IS NOT A DISCOVERY INSTRUMENT (owner, 2026-08-21).** Full record:
+   `notes/w1_robots_compliance.md`; memory: `source-compliance-211`. Binds every future wave.
 
 ## Where the wave is
 
@@ -113,6 +133,22 @@ never "ended on 31 August 2026"), and the gate's hand read must include it.
 close-out. Do not make in-flight runbook edits.
 
 ---
+
+## What is IN FLIGHT right now (session-bound — a NEW session cannot resume these)
+
+Roughly 18 agents were running when this was written. **Their output files are on disk and
+committed, so nothing is lost if they are abandoned** — but their completion notifications and
+their `SendMessage` resume handles belong to THIS session. Several stopped mid-task waiting on
+sub-agents and need a nudge to fold results in; a new session would have to re-read their files
+instead.
+
+In flight, by area: **ottawa** — pass-3 tail. **durham · waterloo · london · niagara** —
+`03_cmsm` landed for all four; `05_news`, `06_snowball`, `07_browser` and the three axis sweeps
+are NOT yet launched for any of them. See `notes/w1_pool/00_launch_queue.md`.
+
+**⚠ The wave is THROUGHPUT-BOUND at 20 concurrent agents** — 5 areas × ~10 modalities plus
+sub-agents against a ceiling of 20. Worth recording for E2's capacity model: W1's wall-clock is
+set by the concurrency limit, not by how much there is to find.
 
 ## Golden scenarios — the shapes are fixed; the `must_include`s wait on the rows
 
