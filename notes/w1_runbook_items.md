@@ -868,3 +868,52 @@ classes and wrong for the thirteenth.
 **four municipalities have zero of ANY class — three of which also have no transit route.** That
 is what "enumerate a register; never grep it for the area name" buys: not just presence, but the
 shape of the absence.
+
+## 52. ⚠⚠ "TWO-INDEX CORROBORATION" CAN BE ONE WITNESS PUBLISHED TWICE — and the register claimed it
+
+**The most consequential correction to the register itself.** `211ontario.ca`, `211north.ca`,
+`211central.ca` and `cneo-nceo.ca` are **skins over ONE dataset** (identical 8-digit record ids).
+So a candidate recorded as corroborated by "two indexes" **has one witness published twice** —
+and Ottawa's register makes that claim explicitly on at least two rows (O075, O076).
+
+This is item 18's finding turning around and biting the artefact built on top of it. The
+corroborating agent then **applied the test to its own diff** and it held, because
+`champlainhealthline.ca` is a genuinely separate platform.
+
+**Two rules:**
+1. **Corroboration is by BACKEND, not by hostname.** Before recording a second witness, establish
+   that the second source is a different dataset — record-id shape is the cheap test (healthline
+   family: 5–6 digits; 211 skins: exactly 8, at `/service/########/slug/`).
+2. **Re-audit any register that counted index hits as independent.** The wave's registers must be
+   re-scored on this basis before their SHIP piles are trusted, because "two witnesses" is exactly
+   the property the single-witness attrition estimate is built on.
+
+## 53. THE SINGLE-WITNESS ROWS ARE SYSTEMATICALLY *INCOMPLETE*, NOT WRONG — 17 of 17
+
+A corroboration sub-agent took 17 single-witness SHIP proposals and returned **17
+corroborated-WITH-CORRECTION and ZERO clean.** Not one was refuted; not one was right as written.
+
+**That is a different failure mode from the one the verification budget assumes.** W0 measured
+32–64% of a curated SHIP pile *moving* under verification, which reads as "a third to two thirds
+get rejected". This says the movement is mostly **completion** — a missing extension, a second
+site, an eligibility clause, a fee — rather than **refutation**.
+
+**What it changes: budget verification as EDITING, not as triage.** A verifier told to sort
+ship-from-reject will mark 17 of 17 as "confirmed" and lose every correction. The verdict
+vocabulary needs `SHIP-WITH-CORRECTION` as a first-class outcome, and the verifier brief's "what
+moved" line is the load-bearing field, not the verdict.
+
+## 54. A PROVINCE-WIDE GAP, visible only because someone looked across areas
+
+**The project carries no Alzheimer/Dementia Society row anywhere in Ontario** — not in any of the
+eleven areas. Surfaced by an Ottawa agent noticing an absence that is not an Ottawa absence.
+
+Related, and the same shape: **`prog_mno_community_support_services_simcoe`** (Métis Nation of
+Ontario) is scoped to eighteen Simcoe municipalities, and its own notes already model help
+*"applying for … ODSP FORMS"* — while MNO runs an Ottawa community-support office. It is the
+third `already_carried` value in the flesh: **carried, correct, and catchment-blind**, invisible
+to a do-we-carry-this-body check.
+
+**The rule: an area sweep is the wrong instrument for a province-wide gap.** Both of these need a
+cross-area pass — the sibling-analogue instrument (`scripts/audit_sibling_analogues.py`) exists
+for exactly this and should be run against the wave's finished registers, not only against `data/`.
