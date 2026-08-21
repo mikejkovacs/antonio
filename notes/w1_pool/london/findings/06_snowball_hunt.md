@@ -212,3 +212,84 @@ almost entirely by sitemap enumeration, direct URL probing, one open-data CSV re
 two Wayback CDX calls. Search was used three times, only to (a) identify a closure, (b) resolve a
 rename chain, (c) confirm a successor body — all three disambiguation, exactly as the brief advises.
 
+### Sub-agent 2 of 2 — `06_snowball_sub_seac.md` (Opus). **COMPLETE.**
+**What I asked:** read the finder brief in full; heading-skim the prior findings; then establish the
+**SEAC member-association roster for all four school boards** (TVDSB · LDCSB · Viamonde · **Csc
+Providence**, explicitly not MonAvenir), on the premise that a SEAC roster **is a directory of small
+local disability associations that appear nowhere else**; then chase every named association to its
+own first-party site against the six-test bar; then pull each board's **transition guide / special
+education plan** appendices as a second snowball surface; and, if budget remained, Merrymount / All
+Kids Belong and Family Service Thames Valley partner pages. Constraints passed through: "Ontario" on
+every search; 211 family banned; verify a 200 by its body; the eSCRIBE `GetSearchData.asmx` tip
+**including its hidden-POST trap**; institutions are provider surfaces but **the test is whether a
+family in the community can access it**; repo-grep before flagging; **write early and re-save**.
+
+**What came back:** ≈78 tool calls, **0 WebSearch calls — it returned its entire share unspent**,
+0 sub-agents, 105 KB written and re-saved. **4 high-confidence, 10 medium(-high), 9 low/leads, and
+5 explicit REJECTS recorded so they are not re-chased.** All four rosters established.
+
+Its three best finds:
+1. ⭐⭐⭐ **London Down Syndrome Association (`ldsa.ca`) runs a therapy BURSARY** — *10 per year, $500
+   max, applications June 1 – Aug 31, board decides in September, applicants notified in October, no
+   age restriction, covers speech / OT / PT / behavioural therapy.* Catchment Elgin, Huron,
+   **Middlesex**, Oxford, Perth + London. **A dated, deadline-bearing, dollar-valued local fund that
+   exists on no other surface**, and the repo already carries three other Down Syndrome associations
+   — London was the gap.
+2. ⭐⭐⭐ **Amethyst School and Robarts School for the Deaf share ONE London campus at 1515 Cheapside
+   St** (519-453-4408 / 519-453-4400) — Ontario's demonstration school for severe learning
+   disabilities and its western school for the deaf. Free; **board-provided transport**; residential
+   five days a week where commuting is unreasonable; **admission via the board, not the parent**;
+   LDCSB reports **9 students in 2026-27**. ⚠ **This project carries no Provincial or Demonstration
+   School anywhere in Ontario (0 grep hits) — that is a landscape-level gap, not a London one.**
+3. ⭐⭐ **LDCSB's "Transitioning out of High School" page** — a curated, live-linked transition
+   directory for London/Middlesex/Oxford/Elgin carrying the **age ladder verbatim (16 DSO · 17.5
+   ODSP · 18 Passport · 18 Canada Disability Benefit)**, day-program/recreation/employment lists
+   split by area, and an apply-for-these checklist (SSAH, ACSD, access 2, DTC, RDSP, Henson trust,
+   OSAP disability bursary). It yielded four bodies absent from all prior findings files — best of
+   which is ⭐ **Diversified Dynamic Care in Arva, an adult day program physically inside Middlesex
+   Centre.** (Note for the verifier: **Arva now has two disability-specific services** — this and
+   SARI Therapeutic Riding, which I found independently on a completely different surface.)
+
+**The four rosters, as it established them:**
+- **TVDSB — established twice** (2021 SEAC handbook *and* the live 2026/2027 Special Education Plan pp.117–119). Local associations: ABC · **Autism Ontario London** · Easter Seals · Inclusion Action Ontario · **LDA London** · **London Down Syndrome Association** · VOICE · Ontario Parents for Visually Impaired Children. Additional members: CAS · Children's Hospital LHSC · **CSCN** · **FASD ELMO** · **London Autism and Disabilities Group** · Vanier.
+- **LDCSB — established and current** (ten dated 2026-27 meetings): ABC · **Autism Ontario Western Region** · Easter Seals London · **LDA London** · **TVCC**.
+- **Viamonde — established, and thin here**: four of five member organisations are out of area; its single contribution is **Epilepsy Southwestern Ontario sitting on a third board's committee**.
+- ⚠ **Csc Providence — established, and it is NOT an association roster.** Its own plan states members are parents of identified students *"non nécessairement affiliés à un organisme ou association"*. **The snowball structurally does not fire there — that is a finding, not a failure**, and it means the French-Catholic board cannot be used as a directory the way the English boards can.
+
+**Corrections it made to MY OWN task brief — I had passed it two wrong facts and it caught both:**
+- ⚠ **LDCSB is NOT JS-rendered** (200, 32,838 b, full mega-menu in markup). The earlier "JS-rendered" verdict came from `robots.txt` 404 + `sitemap.xml` 404 + `/sitemap` 403; the 404 body leaks the CMS (`…edlio`). **I propagated that claim from Phase A and it was wrong.**
+- ⚠ **Viamonde is NOT JS-only either** (`Allow: /`, working sitemap index, every committee pack a linked PDF).
+- ⚠ **No board here uses eSCRIBE or BoardDocs**, so the brief's `GetSearchData.asmx` / hidden-POST tip — which I passed on with emphasis — **was inapplicable**; all agendas are direct PDFs.
+- ⚠ **`familyservicethamesvalley.com` does not resolve; the live domain is `fstv.ca`.** *(I hit the same dead domain independently and recovered the right one from CSCN's resource page. Note one apparent tension worth a verifier's eye: it reports FSTV has no community-partner page after a full 25-of-25 `wp-json` enumeration, while I found `/about-us/crisis-resources/` in the page sitemap. Those are probably the same fact under different labels — a crisis-resource list is not a partner page — but I am flagging rather than merging.)*
+
+**New trap-list entries it contributed:** ⚠ **`tvseac.ca` is a mail-only domain** — no A record, MX
+pointing at Outlook — so `chair@tvseac.ca` is live while the website is not; ⚠ **a `wp-json` bulk
+fetch returning HTTP 000 is a SIZE failure, not a WAF block**; **All Kids Belong has no independent
+domain**; and two agencies' own nav items 404 (`ldsa.ca/pages/bursaries`, `allandevery.ca/education-fund`).
+
+**Its top open items:** ⚠ **TVDSB and LDCSB contradict each other on whether Robarts is day or
+residential** — which is the entire answer for a rural Middlesex family · Youth Centre for Change
+liveness (broken Wix connect; recorded unsettled, **not** defunct) · ESWO's summer camp pages (in
+nav, absent from the wp-json inventory) · **Autism Ontario London vs Western Region** — three board
+documents, three renderings, two postal codes.
+
+## Cross-leg observations (mine, made after reading both sub-agent files)
+- ⭐ **Arva (Middlesex Centre) now has TWO disability-specific services found on two unrelated
+  surfaces** — SARI Therapeutic Riding (my leg, off TVCC's recreation page) and Diversified Dynamic
+  Care (sub-agent 2, off a Catholic board's transition page). Neither appears in any register.
+- ⚠ **Three "quietly ended" findings in one modality, each found a different way:** Craigwood
+  (news + dead domain, mine) · Quad County's day programs (annual-report PDF, sub-agent 1) ·
+  Making Waves/SwimAbility's London chapter (successor's own enumeration, mine). **All three still
+  have live-looking traces.** This is the modality's signature failure mode and it is common here.
+- ⚠ **`r.jina.ai` failed twice in this tree, two different ways** — Cloudflare **403** with a managed
+  challenge (sub-agent 1) and **422** on `lwba.ca` (mine). **The brief presents it as the general
+  403 workaround; it should no longer be relied on as one.**
+- ⭐ **Passport now has FIVE bodies and a SIXTH partial**: CSCN (agency) · VON (8%) · Hutton House ·
+  Alice Saddy · FSTV — and sub-agent 2 separately logged **FSTV Passport coordination** as a lead
+  from the school-board side, reaching the same body from a different direction.
+
+## Final tree budget
+**Me ≈55 tool calls / 3 WebSearch · sub-agent 1 ≈66 calls / 1 WebSearch · sub-agent 2 ≈78 calls /
+0 WebSearch = ≈199 tool calls and 4 WebSearch calls for the whole tree.**
+**NOBODY RAN OUT OF SEARCH. The tree used 4 of ~200.** Two sub-agents — the brief's cap — both
+**Opus (claude-opus-5) named explicitly on the spawn**, both one level deep, neither spawned children.
