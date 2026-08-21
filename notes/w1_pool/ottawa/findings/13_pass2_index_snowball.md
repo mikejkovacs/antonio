@@ -625,3 +625,62 @@ eligibility prose, a contact and a route.
 `grep -i "Enfance en difficult"` → 1 hit in `data/`; `grep -i "besoins particuliers"` → 3 hits —
 so the project already models this *class*, and the Ottawa francophone boards' own doors are the
 part missing. **Depth addition, medium-high confidence.**
+
+---
+
+# PART 6 — the out-of-Ottawa in-region run, and one LEAD cleared from it
+
+The Champlain in-region repeater covers **five counties**, not one city. Of my 470 distinct
+records, **114 sit in the in-region run with a NON-Ottawa address and no name match in the
+register** — Cornwall, Renfrew, Pembroke, Lanark, Prescott-Russell, Akwesasne, Pikwakanagan.
+**Almost all are correctly out of scope for an Ottawa onboarding** (they are the *other*
+counties' local bodies, and this project scopes by municipality). I did not sweep them as
+candidates. I did read the handful whose names or nodes suggested an Ottawa catchment, and two
+of those turned out to matter.
+
+### O130 · Kiwanis Club of Ottawa — AKtion Clubs — **LEAD CLEARED TO CANDIDATE**
+The register's row reads, verbatim: *"Surfaced only as a bare name in the 211north.ca
+cross-check — no further detail captured, not cross-checked against 211ontario.ca or data/ …
+plausible fit, unconfirmed locally."* **It is now confirmed locally, with a full record.**
+
+- **What it is:** a **service club run BY adults with developmental disabilities** — members do
+  the community service (fundraisers, environmental projects, park beautification, food drives,
+  nursing-home visits) and attend sporting events and museums. Leadership and initiative, not
+  recipiency. That inversion is why it is worth a row.
+- **Who runs it:** Kiwanis Club of Ottawa (charity/service club).
+- **Catchment:** `Area Served`, verbatim: **"Ottawa (City of)."**
+- **Disability hook (quoted):** **"Adults and seniors, 18 years and older, with developmental
+  disabilities."**
+- **Cost:** **"None."**
+- **How to apply:** *"Call to apply * referral through shelters or agencies that serve those who
+  are developmentally challenged are accepted"* — self-referral works.
+- **URLs:** `…displayService.aspx?id=212429` (LOADED-OK 200); `www.ottawakiwanis.org` published.
+- **Contact:** **613-233-1900**, `office@ottawakiwanis.org`.
+- **Currency evidence:** record last completely updated **November 3, 2025**.
+- **Confidence:** medium-high. ⚠ **Note against the brief's own out-of-scope rule** — service
+  clubs are excluded at a measured 4-shippable-out-of-33 — **but that rule excludes clubs with no
+  family-facing disability fund, and this is not that.** The eligibility prose gates on
+  developmental disability and the service is delivered to disabled adults, free. It ships on
+  its eligibility, not on its sponsor.
+- **Already carried?** 0 hits in `data/`.
+
+### A Reaching Hand — recorded, EXCLUDED, with the catchment kept
+Hammond, ON (Clarence-Rockland). Bilingual in-home respite, personal care, meal prep, medication
+reminders. `Area Served`: **"Ottawa East ; Prescott Russel"** — so it **does** reach Ottawa. But
+`Fees` is *"Set fees according to service"* with no subsidy named: a **private-pay business**,
+the class the brief excludes. Recorded here rather than dropped **because its catchment reaches
+Ottawa East and a later agent will find it again** — 613-407-9400, `areachinghand.ca`, record
+197239, updated 2026-04-20.
+
+### Groupe Action — Outreach Attendant Care — a textbook eligibility trap, correctly excluded
+Hawkesbury. **Free** attendant care. Eligibility: *"People 16 years and older with a permanent
+physical disability * **must be able to direct their own personal support**."* That second clause
+is the measured trap the brief names — a service whose title reads open and whose prose excludes
+much of our population. And its `Area Served` is **"Prescott and Russell United Counties"**
+only — **it does not serve Ottawa.** Both facts recorded so it is not re-found and re-litigated.
+
+### The grain of what I did NOT sweep, stated plainly
+The 114 non-Ottawa in-region records are **not a verified absence of anything** and I make no
+claim about them. They are the other four counties' local bodies, out of scope for *this* area,
+and they will be the bulk of the work if Champlain is ever onboarded beyond the city. The
+enumeration exists in `/tmp/p13/` and is reproducible from the node ids in the hunt record.
