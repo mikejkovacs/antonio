@@ -590,3 +590,225 @@ per the brief's absence rule this is not a verified absence of a Niagara Falls /
 it is a verified absence *from the DSO funded-services register and from the five agencies' own
 sites*, which is a narrower claim.
 
+## C. Autism Ontario's Niagara delivery — ⭐ the province-wide row we carry has a real local operation and we do not carry any of it
+
+`data/local_resources.csv` carries `loc_autism_ontario` with `geography_type = province`,
+`serves_municipalities = ` (**empty**), and a note that Autism Ontario's own materials disagree
+about which region Hamilton belongs to. **The brief's rule is that only a provincial body's LOCAL
+DELIVERY AGENT is a candidate — Autism Ontario has one in Niagara, with its own building, its own
+staff, its own registration portal and a 25-year-old camp, and none of it is in `data/` or in any
+findings file.**
+
+### ⭐ THE REGION QUESTION IS SETTLED FOR NIAGARA, first-party, from a breadcrumb
+`https://www.autismontario.com/south-region-niagara-brant-haldimand-norfolk/niagara-region-summer-camp`
+renders (via `r.jina.ai`, **200, 27,424 B**) a breadcrumb reading verbatim:
+> *"Autism Ontario › **South Region (Niagara, Brant, Haldimand, Norfolk)** › South Region Summer Camp"*
+
+**Niagara is in Autism Ontario's SOUTH REGION, and the region is Niagara + Brant + Haldimand +
+Norfolk.** The URL slug itself spells it out. This is a clean **EDIT to `loc_autism_ontario`** —
+add Niagara → South, and note that the South region is co-terminous with the DSO Hamilton-Niagara
+*neighbourhood* but is **not** the same set (no Hamilton in South).
+Region contact: **vanessa@autismontario.com**; French-language services **melanie@autismontario.com**;
+programme enquiries **south@autismontario.com**.
+
+### Autism Ontario Niagara Region Summer Camp — 7 weeks, ages 4+, 1:1 or 2:1 support
+- **What it is:** a **seven-week summer camp built exclusively for autistic people**, running for
+  25 years, staffed to give 1:1 or 2:1 support.
+- **Who runs it:** Autism Ontario (charity, #119248789RR0001) — South Region / Niagara
+- **Which municipality:** the programme space is in **Niagara Falls**; the camp is named for and
+  serves the **Niagara Region**
+- **Catchment (quoted):** *"a one-of-a-kind summer camp designed exclusively for autistic
+  individuals **in the Niagara Region**"*
+- **Disability hook + support ratio (quoted — this is the part that matters):**
+  > *"For 25 years, our **7-week-long summer camp** has been a vital support system for **autistic
+  > individuals aged 4 and up**, offering recreational, social, and life skills programming in a
+  > safe, inclusive environment. **Each season, we hire 20 to 30 support staff to ensure we can
+  > provide the 1:1 or 2:1 support many campers require.** This individualized support structure is
+  > what makes our camp experience truly unique."*
+- **Ages (quoted):** *"aged **4 and up**"*
+- **Cost / value:** not published on the page. Funding model quoted: *"**Funded entirely through
+  the generosity of our community** — including long-standing funders, grantors, service clubs, and
+  local donors."*
+- **How to apply:** the region's own registration portal **`https://aoniagara.campbrainregistration.com`**
+  — **LOADED-OK** (200, resolves and serves a live CampBrain application; it is a JavaScript SPA so
+  the session list could not be enumerated from the shell). Questions: **south@autismontario.com**;
+  the camp FAQ page names **jen.guglielmi@autismontario.com**.
+- **URLs:**
+  - `https://www.autismontario.com/south-region-niagara-brant-haldimand-norfolk/niagara-region-summer-camp` — **JS-only** raw (200, 10,716 B of chrome with an empty body); **rendered LOADED-OK via `r.jina.ai` (200, 27,424 B)**
+  - `https://www.autismontario.com/news/celebrating-25-years-impact-milestone-anniversary-niagaras-inclusive-summer-camp-autistic` — **LOADED-OK** (200, 11,429 B, real body)
+  - `https://www.autismontario.com/news/niagara-summer-camp-faqs-parents` — **LOADED-OK** (200, 10,846 B), links `camp_2025_information_package.pdf`
+  - `https://www.autismontario.com/sitemap.xml` — **LOADED-OK** (200, 22,841 B, 846 URLs) — this is how I found all of the above; ⚠ `/chapter/niagara-region` **404s with 54,994 bytes of chrome** (yet another chrome-404)
+- **Contact / address:** **Autism Ontario Program Space, MacBain Community Centre, 7150 Montrose
+  Road, Niagara Falls, ON** (from the 25th-anniversary release). **A physical Autism Ontario
+  presence in Niagara Falls — we carry no address for this body at all.**
+- **Currency evidence — and ⚠ READ THE CAVEAT:** the anniversary release is dated **August 18,
+  2025**; the anniversary event **Friday, August 22, 2025, 4:00–7:00 pm**. ⚠ **The camp page itself
+  is a year stale**: today is 2026-08-21 and it still reads *"Registration is now closed for the
+  **2025** summer season… We look forward to welcoming campers back in the summer of 2026."*
+  **I could not confirm from a first-party page that the 2026 camp ran.** Positive counter-evidence
+  that the region is live *now*: `https://www.autismontario.com/region/south` (rendered via
+  `r.jina.ai`, 200, 25,932 B) lists **South Region events dated August 22, 2026**, and the Niagara
+  registration portal resolves.
+- **Confidence:** **HIGH on existence, address, ages and support model; MEDIUM on the 2026 season.**
+  This is exactly the brief's "live-looking page" case and I am flagging it rather than smoothing.
+- **Modality + provenance:** snowball — Community Living Port Colborne-Wainfleet's community
+  resources page named *"Autism Ontario"* (with only the Toronto head office) → `autismontario.com`
+  sitemap enumeration → the Niagara-specific URLs the head-office listing never points at.
+- **Already carried?** `grep -i 'Autism Ontario' data/` → hits `loc_autism_ontario` **province-wide,
+  empty `serves_municipalities`, no Niagara content**. `grep -i 'MacBain\|Niagara Region Summer
+  Camp'` → **0 hits.** **NEW as local delivery; EDIT to the provincial row.**
+
+### ⭐ F.A.S.T. Club · STARS · Play Pals — Autism Ontario's year-round Niagara social/rec programmes
+- **What they are:** three age-banded **inclusive social and recreational programmes**, all with
+  one-to-one support available.
+- **Who runs them:** Autism Ontario, South Region (Niagara)
+- **Which municipality:** Niagara (the registration portal is `aoniagara.…`); the specific venue is
+  not named on the page
+- **Ages and content (quoted):**
+  - *"**F.A.S.T (Fun, Active, Social Team!) Club:** The FAST Club is an inclusive social and
+    recreational program for **children ages 8-12**. It is open to individuals of all abilities,
+    **with one-to-one support available as needed**… fine and gross motor activities, **sensory
+    play** and group-based activities… Each week participants will work on a different social goal"*
+  - *"**STARS (Social Training & Recreation Skills) Program:** … for **teens and adults aged 13 and
+    up**. It is open to individuals of all abilities, with one-to-one support available as needed…
+    visual arts, fitness, quiet activities and group activities"*
+  - *"**Play Pals:** … for **children ages 5-7**… circle time, fine and gross motor activities,
+    sensory play… Turn-taking, sharing and social interaction will be encouraged"*
+- ⚠⚠ **THE EXCLUSION, QUOTED — and it is the single most important sentence on the page:**
+  > *"**These programs are not transfer of care and caregivers are required to remain on-site for
+  > the duration of the program.**"*
+  **These are NOT respite.** A caregiver told "there's a one-to-one programme for your child"
+  would reasonably expect two hours off; they are required to stay. Publishing these without that
+  sentence would produce exactly the wrong answer.
+- **Cost / value:** not published on the page (set per session in the registration portal)
+- **How to apply (quoted):** *"Click here for more information and to register:
+  **https://aoniagara.campbrainregistration.com**… If you have any questions, please email
+  **south@autismontario.com**"*
+- **URLs:** `https://www.autismontario.com/south-region-niagara-brant-haldimand-norfolk/children-and-youth-programs`
+  — **JS-only** raw; **rendered LOADED-OK via `r.jina.ai` (200, 29,795 B)**.
+  `https://aoniagara.campbrainregistration.com/` — **LOADED-OK** (200) but a **JavaScript SPA**;
+  sessions and fees not enumerable from the shell.
+- **Currency evidence:** the page is live and the registration domain resolves; South Region's
+  event feed carries **August 2026** dates. ⚠ No date on the programmes page itself — **MEDIUM.**
+- **Confidence:** **MEDIUM-HIGH** — hook, ages and the exclusion are first-party and precise;
+  **venue, fee and schedule are not published** (partial fail on tests 3 and 5).
+- **Already carried?** `grep -i 'FAST Club\|Play Pals\|Social Training'` → **0 hits** in `data/`
+  and in every findings file.
+- ⚠⚠ **A NAMING TRAP MEASURED IN THIS AREA — pass it on.** **"F.A.S.T." means two completely
+  different things in Niagara.** Here it is *Fun, Active, Social Team* (an Autism Ontario children's
+  club). In `01_municipal_sub_east.md` and on Community Living Fort Erie's partner list it is
+  ***"F.A.S.T. (Fort Erie Accessible Specialized Transit)"*** — the town's former para-transit
+  service, folded into NT+. Same acronym, same region, two unrelated services, and a keyword search
+  for "FAST Niagara Ontario" returns them interchangeably.
+
+### Niagara ASD Social Club (Autism Ontario "Regional Adult Social Club")
+- **What it is:** a monthly **adult social club** for autistic adults in Niagara.
+- **Disability hook + the exclusion, quoted in full (it is two sentences and both matter):**
+  > *"Our Regional Adult Social Club. **This group is for adults 18+ who do not require 1:1
+  > support.** Monthly events are organized with the goal of having adults with ASD meet fellow
+  > members of their community and have fun taking part in events tailored to their interests."*
+  ⚠ **"who do not require 1:1 support" is an explicit exclusion** and it is the exact mirror image
+  of the camp above. Autism Ontario Niagara supports 1:1 for children and **excludes** 1:1 need for
+  adults. A family reading only "Autism Ontario runs an adult social club" gets this wrong.
+- **Which municipality:** "Niagara Region" (regional; no venue published)
+- **Ages (quoted):** **18+**
+- **Cost:** not published
+- **How to apply (quoted):** *"For more information, please contact
+  **jessica.morrison@autismontario.com**"*
+- **URLs:** `https://www.autismontario.com/adult-supports-niagara-region` — **JS-only** raw (200,
+  10,703 B, empty body); **rendered LOADED-OK via `r.jina.ai` (200, 24,669 B)**
+- **Currency evidence:** ⚠ **WEAK.** The page's only dated artifact is its image path,
+  `/images/**2020-09**/niagara_asd_group.jpg`. No date, no schedule, no venue. South Region as a
+  whole is demonstrably live (August 2026 events), but **this specific club is not evidenced as
+  running.**
+- **Confidence:** **LOW-MEDIUM — this is a LEAD on test 6, reported here only because the
+  eligibility exclusion is valuable in itself.** Do not publish it as a currently-running group
+  without a call.
+- **Already carried?** 0 hits.
+
+## D. Programmes inside the Community Living agencies that bear on findings other modalities already wrote
+
+### ⭐ City of Welland × Community Living Welland Pelham inclusive summer camp — this COMPLICATES a finding in `01_municipal_sub_east.md`
+`01_municipal_sub_east.md` records *"Welland Summer Day Camp — the clearest 1:1-inclusion answer
+found anywhere in this sweep, and it is a **NO** with a workaround."* **The agency side of that
+partnership says something different, and both are first-party.**
+- **What it is:** an **inclusive municipal day camp**, ages 4–12, delivered by the City of Welland
+  in partnership with CLWP.
+- **Quoted, from CLWP:** *"**Summer Camp (4 – 12) City of Welland Summer Camp** — For over 10 years,
+  **Community Living Welland Pelham has partnered with the City of Welland to provide an inclusive
+  camp experience for youth supported by the association.** We would like to thank the **Niagara
+  Community Foundation** for their support of our Summer Camp Program."*
+- ⚠ **The exclusion is "for youth SUPPORTED BY THE ASSOCIATION."** It is not open to any Welland
+  child with a disability — you have to be a CLWP family first (which routes through Contact
+  Niagara). **That reconciles the two findings**: the City runs no open 1:1 inclusion stream, AND a
+  partnered inclusive camp exists for children already connected to CLWP. **Both are true. Write
+  both.**
+- **Which municipalities:** Welland · Pelham
+- **How to apply:** through CLWP Family Support — referral via **Contact Niagara 905-684-3407**;
+  CLWP **905-735-0081**
+- **URLs:** `https://clwp.ca/services/for-children/` — **LOADED-OK** (200, 24,919 B).
+  ⚠ **The City camp link ON that page is DEAD:** `https://wellness.welland.ca/camp.asp` fails TLS
+  entirely (`SSL_ERROR_SYSCALL`, curl exit 35) and the `http://` fallback redirects to
+  `https://www.welland.ca/RecreationEvents.asp/camp.asp` returning a **true HTTP 404 carrying
+  34,612 bytes of full site chrome** — the brief's 34–157 KB chrome-404 pattern, confirmed again.
+  **Do not publish that URL.**
+- **Currency:** the CLWP page is `modified` **2026-01-26** (wp-json)
+- **Confidence:** **HIGH** on the partnership and the exclusion; **MEDIUM** on the 2026 season,
+  because the City's own camp page is gone.
+- **Already carried?** 0 hits for the partnership.
+
+### YES — Youth Experiencing Summer (Community Living Welland Pelham)
+- **What it is:** a **summer work-experience programme for youth with an intellectual disability**
+  — the transition-to-work layer, which this project carries thinly.
+- **Disability hook (quoted):** on a page headed *"Family Support provides services to families
+  with relatives who have an **intellectual disability** and reside at home"*, verbatim:
+  *"**YES (14 – 21)** — What is YES? **Youth Experiencing Summer (YES) provides a summer experience
+  for youth between the ages of 13-21.** The purpose is to explore work options to help each person
+  determine interests, build on skills and to develop an understanding of what it means to work."*
+- ⚠ **THE PAGE CONTRADICTS ITSELF ON THE AGE BAND** — the heading says **14–21**, the body says
+  **13–21**. Do not pick one silently. Publish "13/14 to 21, confirm with the agency."
+- **Work placements, quoted:** *"Retail stores · Automotive · Working with Children · Supporting
+  Seniors"*
+- **Which municipalities:** Welland · Pelham
+- **Funder named:** *"We would like to thank the **Harry Foster Foundation** for their generous
+  support."* (`grep -i 'Harry Foster'` → 0 hits anywhere — a funder lead for the funder modality.)
+- **How to apply:** CLWP **905-735-0081** / communityliving@cl-wellandpelham.ca; children's
+  referrals via **Contact Niagara 905-684-3407**
+- **URLs:** `https://clwp.ca/services/for-children/` — **LOADED-OK**; enumerated from
+  `https://clwp.ca/wp-json/wp/v2/pages?per_page=100` — **LOADED-OK**, 33 pages
+- **Contact / address:** **535 Sutherland Avenue, Welland, Ontario L3B 5A4** · **905-735-0081** ·
+  fax 905-735-9431 · communityliving@cl-wellandpelham.ca (from `clwp.ca/services/`)
+- **Currency:** wp-json `modified` **2026-01-26**
+- **Confidence:** **MEDIUM-HIGH** (the age contradiction is the only defect)
+- **Already carried?** `grep -i 'Youth Experiencing Summer'` → **0 hits** in `data/` and findings.
+
+### Community Living Welland Pelham — Family Support, and the funding list it hands families
+- **Scale, quoted:** *"Community Living Welland Pelham currently provides these supports to
+  **approximately 100 children and their families in the Welland and Pelham area**."*
+- ⭐ **The reason this is worth a row:** the page tells families which funds to chase, by name —
+  *"Explore financial resources available to families such as **Special Services at Home (SSAH)**,
+  **Assistance for Children with Severe Disabilities (ACSD)**, **Medically Fragile Dollars**, and
+  **Ontario Disability Support program (ODSP)**."* All four are carried in `data/` (`grep -i
+  'Medically Fragile'` → hits in **both** `programs.csv` and `local_resources.csv`) — so this is
+  **corroboration of our own rows from a Niagara agency**, plus the local human who does the
+  chasing.
+- **Referral route, quoted:** *"Referrals for Family Support for children **ages 0 and up to 18**
+  are to call **Contact Niagara at 905-684-3407**."*
+- **Confidence:** HIGH. **Already carried?** the agency: 0 hits; the four funds: all carried.
+
+### Community Living St. Catharines — CPSS Adult Planning Consultant (person-directed planning)
+- **What it is:** a named **person-directed planning** service — a consultant who builds a plan and
+  a **support circle** around an adult with an intellectual disability.
+- **Disability hook + age gate (quoted):** *"Person directed planning is a service that aligns a
+  **CPSS – Adult Planning Consultant** with **a person with an intellectual disability (18 years
+  and older)** to develop a person directed plan… One of the objectives of the plan is to develop
+  renewable and sustainable resources, **such as support circles**, that assist the person to
+  become more included in their community."*
+- **Which municipality:** St. Catharines
+- **URLs:** `https://www.clstcatharines.ca/community-participation` — **LOADED-OK** (200, 10,314 B)
+- **Contact:** 79 Welland Avenue, St. Catharines L2R 2M8 · 905-688-5222 ext. 231
+- **Currency:** site sitemap `lastmod` 2026-07-08
+- **Confidence:** **MEDIUM-HIGH** (the page's own "For further information, please contact:" line
+  is **empty** — the contact is the agency switchboard, not a programme line)
+- **Already carried?** `grep -i 'Adult Planning Consultant'` → 0 hits.
+
