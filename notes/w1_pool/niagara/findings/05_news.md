@@ -510,3 +510,109 @@ Two consequences, both practical:
    caregiver using a screen reader on niagararegion.ca is, by the Region's own admission to the
    province, not getting a conformant page. That is worth knowing before we route anyone there as the
    only option.
+
+---
+
+# 6. NIAGARA TRANSIT'S OWN NEWSROOM — four dated changes, one of which CORRECTS section 2 above
+
+Source: `https://www.nrtransit.ca/news/` — LOADED-OK, real body read 2026-08-21 (59,091 bytes,
+78 items over 9 pages). This is a first-party, dated, categorised newsroom and it is the single
+cheapest currency instrument for every transit row in this area. **It costs no WebSearch budget.**
+
+### ⭐⭐ CORRECTION TO MY OWN FINDING — the Niagara Falls coverage hole was CLOSED on 26 April 2026
+I recorded above (section 2) that specialized/microtransit does not reach the non-urban parts of
+Niagara Falls, on the strength of the City's May 2025 resolution. **The Region acted on it.** Both
+sides quoted, per the correction rule:
+
+- **The claim I recorded:** *"Niagara Transit has not yet expanded service to provide microtransit
+  (including specialized) service to areas outside the urban boundary"* — City of Niagara Falls
+  Resolution No. 15, 27 May 2025.
+- **What the source now says**, verbatim from
+  `https://www.nrtransit.ca/news/niagara-transit-launches-new-fort-erie-community-bus-expands-niagara-falls-transit-access/`
+  (LOADED-OK, dated **10 April 2026**):
+  > "**Niagara Transit Plus service will expand in Niagara Falls on Sunday, April 26, 2026, extending
+  > service to areas outside the city's urban boundary that have not had transit access in the past.**
+  > Niagara Transit Plus provides microtransit in areas without regular bus routes, **as well as
+  > specialized transit for customers who are unable to use conventional bus service.** With this
+  > expansion, customers in rural and lower-density areas will be able to travel into the city and
+  > reach transit hubs."
+
+**So: the hole was real from May 2025 and is closed as of 26 April 2026.** Write the *current* state.
+The 2025 resolution is still worth keeping in the record because it is the only source that names the
+hole and it shows the route by which a municipal Accessibility Advisory Committee changed a regional
+service — but **do not publish it as a live gap.**
+
+**⭐ And it yields the first per-municipality NT+ HOURS anyone has published**, verbatim:
+> "Niagara Transit Plus in Niagara Falls will operate: **Monday to Saturday: 6 a.m. to midnight ·
+> Sundays and holidays: 7 a.m. to 9 p.m.**"
+Phase A's specialized page says only *"a unique provider serves each area with varying operating
+hours"* and names none. **These are Niagara Falls' hours, first-party and dated.**
+
+### Route 751 — Fort Erie Community Bus, launched 27 April 2026
+Verbatim: *"**Community bus service will return to Fort Erie on Monday, April 27, 2026**, with the
+launch of **Route 751 – Fort Erie Community Bus**. Route 751 was built using **Niagara Transit Plus
+trip data** … The route extends regional Route 22, supporting local travel within Fort Erie while
+connecting to the broader Niagara Transit network. **Niagara Transit Plus will continue to be
+available for customers who live outside the route area, and for those who need specialized transit
+service.**"* Route map: `https://nrtransit.ca/routes/fort-erie/`.
+**Survivable phrasing:** "Fort Erie has had an hourly community bus, Route 751, **since 27 April
+2026**." The launch is in the past; write it in the past tense.
+
+### ⚠ A CLOSURE — the Morrison Dorchester Hub customer-service counter, 3 May 2026
+Verbatim, same article: *"**Customer service hours at Niagara Transit will change effective May 3,
+2026** … As part of this change, **the customer service counter at the Morrison Dorchester Hub will
+close.** Customer service will continue to be available at Niagara Transit's other locations."*
+**This is a permanent closure, therefore a row correction now, not a refresh trigger.** Do not send a
+Niagara Falls family to a counter at Morrison Dorchester.
+New hours: **Mon–Sat 7 a.m.–7 p.m.; Sundays and holidays 10 a.m.–6 p.m.**; after-hours is an
+answering service with emergency connection.
+⚠ **And a phone-tree detail worth carrying because it is easy to get wrong:** general customer service
+is **1-833-678-5463, option 2**; **specialized transit / NT+ is option 1**. Phase A carried option 1
+only. Both are on first-party pages.
+
+### ⭐ NT+ now permits child car seats — as of 10 February 2026
+From `https://www.nrtransit.ca/specialized-transit/` (LOADED-OK, read 2026-08-21), verbatim:
+> "**As of Tuesday, Feb. 10, 2026, Niagara Transit Plus will permit the use of Child Restraint
+> Systems on its Voyago service.** Customers can book trips for a child requiring a car seat directly
+> through the Niagara Transit Plus app."
+Directly relevant to this project's population — a family travelling with a disabled child, or a
+disabled parent travelling with a young child, previously could not use NT+ with a car seat.
+Note it also names **Voyago** on a public page, independently corroborating the operator.
+
+### ⭐ Extreme Weather Relief — free Niagara Transit rides to warming and cooling centres
+- **What it is:** free transit to designated public facilities during weather advisories.
+- **Verbatim** from `https://www.nrtransit.ca/rider-information/extreme-weather-relief/` (LOADED-OK):
+  > "Niagara Transit offers **free rides to designated public facilities during weather advisories,
+  > including cold-weather advisories and heat warnings.** … **Niagara Region issues a Winter Weather
+  > Advisory when temperatures drop below -10C overnight. Niagara Transit uses this threshold to begin
+  > giving vulnerable people free rides to warming centres.** … During extreme heat days, Niagara
+  > Transit offers free rides to designated public facilities during official Environment and Climate
+  > Change Canada heat warnings."
+  Facility locations are on an interactive map on that page; for questions about warming/cooling
+  centres or homelessness support the page directs you to call 211 and ask for **Niagara Assertive
+  Street Outreach (NASO)**.
+- **⭐ CROSS-CORROBORATED, and this is why it is high confidence.** The **-10 °C** figure is the *new*
+  threshold. PHSSC minutes of **13 January 2026** record Commissioner Henri Koning stating that *"the
+  threshold to implement the cold weather alert for homelessness services has been **adjusted from
+  -15 C to -10 C** for the remainder of the season"* and that *"**Niagara Transit has committed to
+  transitioning to the -10 C threshold as part of their cold weather support plan**."* The transit page
+  and the committee minutes agree, from two different silos, on a number that changed in January 2026.
+- **⚠ Phrasing:** the January minutes say "for the remainder of the season", which is a temporary
+  measure; the transit page states -10 °C flatly with no season limit. **Write the -10 °C threshold as
+  current and add a refresh trigger of 2026-11-15** (before the next winter season) rather than
+  asserting it is permanent.
+- **Confidence:** high. **Already carried?** `grep -i 'warming centre\|extreme weather' data/` → 0 hits. **NEW.**
+
+### Grimsby — first-party confirmation of the gap, and a 2027 plan that is NOT yet a service
+`https://www.nrtransit.ca/news/grimsby-connected-podcast/` — **31 July 2026**, LOADED-OK. Verbatim:
+> "**Grimsby hasn't had fixed bus service before. Riders currently rely on Niagara Transit Plus, a
+> pre-booked service that needs to grow with the demand.**"
+and: *"a planned regional bus line connecting St. Catharines to the Winona crossing in Hamilton. That
+line **would** serve the new GO station directly, giving Grimsby residents a fixed, no-booking-required
+way to reach the train and connect to HSR service in Hamilton … what support Niagara Transit is asking
+from the **Town of Grimsby as it plans for 2027**."
+**⚠ Phrasing that survives:** "**Grimsby has no fixed-route bus service**; residents use the pre-booked
+Niagara Transit Plus. A regional route to the new Grimsby GO station is **being planned for 2027 and is
+not yet running.**" Never write it as though the route exists. **Refresh trigger: 2027-03-01.**
+This is the strongest first-party confirmation of Phase A's west-Niagara finding, in Niagara Transit's
+own words, dated three weeks ago.
