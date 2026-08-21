@@ -142,3 +142,30 @@ would not re-derive what I had already closed.
 - **I did NOT run out of search.** Sitemap enumeration and direct URL probing did nearly all the
   work, exactly as the brief prescribes; search was used twice, both times for disambiguation.
 - Sub-agents' own counts are recorded in their files and merged below.
+
+## Addendum — the TVCC Strathroy probe (bonus, outside my core silos)
+Prompted by the orchestrator's mid-task note that this is the area's highest-value open item and
+that it touches children's services.
+
+| source | result |
+|---|---|
+| `https://www.tvcc.on.ca/sitemap.xml` | 200, **272 URLs**, **zero** containing `strathroy` |
+| `https://www.tvcc.on.ca/wp-json/wp/v2/types` | **404** — tvcc.on.ca is **Drupal, not WordPress**; the `wp/v2/types` caution does not apply to this host |
+| `https://www.tvcc.on.ca/jsonapi` | **404** — Drupal JSON:API not exposed |
+| `https://www.tvcc.on.ca/search?search_api_fulltext=Strathroy` | 200 but **empty** — wrong parameter for this site |
+| `https://www.tvcc.on.ca/search/node?keys=Strathroy` | **200, exactly ONE result** — the "Maps and Directions" page |
+| `https://www.tvcc.on.ca/search/node?keys=London` (**control**) | 200, **eight-plus substantive programme pages**. The control is what makes the Strathroy result a finding rather than a broken query |
+| `https://www.tyketalk.com/` | 200, 7,830 b — it is TVCC's own site under another domain; **raw-HTML grep for `strathroy` = 0** |
+| WebSearch: *Thames Valley Children's Centre Strathroy Ontario "114 Albert" services clinic programs* | **The hit.** Surfaced `familyinfo.ca/en/Services/Display/172662/Thames_Valley_Childrens_Centre_Strathroy_Satellite_Site` naming **tykeTALK** |
+| that URL, live | **404** (247 b). Also 404 on the newer slug `…/TVCC_Strathroy_Satellite_Site`, on the bare id `…/Display/172662`, on `…/PrintServiceDetailsNoTracking/172662`, and through **r.jina.ai** (which faithfully reported the 404 rather than masking it) |
+| `https://www.southwesthealthline.ca/` | 200 — the parent registry is **alive** ("Health Services in London, Middlesex and Oxford, Ontario"), but its record URLs use an ASP.NET postback search I could not drive from curl. **So the record's disappearance from familyinfo.ca is a URL/platform change, not proof the service ended** |
+| **`web.archive.org/cdx/search/cdx?url=familyinfo.ca/en/Services/Display/172662*`** | **The close.** Five snapshots 2023-12-09 → 2025-01-20, plus Map and Print variants to 2025-02-08. Fetched the 2025-02-08 print record with the `id_` raw modifier → **full record, 2,223 b** |
+
+**Method note worth keeping:** the slug on the same record id **changed** between snapshots
+(`Thames_Valley_Childrens_Centre_Strathroy_Satellite_Site` → `TVCC_Strathroy_Satellite_Site`).
+A CDX query with a **trailing wildcard on the id segment** caught both; a query on the exact URL
+from the search result would have found only the older one.
+
+**Verified absence added:** TVCC publishes nothing about what runs at its Strathroy site anywhere
+on its own web estate. *Grain:* tvcc.on.ca + tyketalk.com. *Method:* full-text site search **with
+a control query**, 272-URL sitemap enumeration, raw-HTML grep. *Source:* those hosts.

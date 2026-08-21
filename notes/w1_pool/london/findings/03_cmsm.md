@@ -459,3 +459,71 @@ Silo 1 (the discretionary layer, both bodies), silo 4 (residential-care per-diem
 (Dearness Home / Dearness Adult Day age bound / Strathmere Lodge) are being worked by the two
 declared Opus sub-agents into `03_cmsm_sub_city.md` and `03_cmsm_sub_county.md`. **Those two
 files are part of this modality's output** and are merged in below as they land.
+
+---
+
+## ⚠ BONUS — THE AREA'S HIGHEST-VALUE OPEN ITEM, PARTLY CLOSED: what runs at TVCC's Strathroy site
+
+`04_provlocal.md` found that **TVCC has a site inside Middlesex County — 114 Albert St.,
+Strathroy N7G 1V5, 519.245.0999** — and recorded *"I could not establish which services run at
+the Strathroy site"* on two independent indexes, calling it the area's single highest-value open
+item. It touches my silo 3, so I took a shot at it. **I have one service, sourced.**
+
+### tykeTALK (Thames Valley Preschool Speech and Language Program) — TVCC Strathroy Satellite Site
+- **What it is:** *"Early childhood speech, language and feeding/swallowing assessment and therapy
+  services"* — the preschool speech and language programme, delivered from TVCC's Strathroy site.
+  ⚠ **Feeding and swallowing is in scope and is not what the programme's name suggests** — a
+  caregiver whose child has a dysphagia or feeding-tube issue would not search for "speech".
+- **Who runs it:** **Thames Valley Children's Centre (TVCC)** — provincial programme delivered
+  locally. Site record filed under the parent record "tykeTALK (Thames Valley Preschool Speech and
+  Language Program)".
+- **Which municipality:** **Strathroy-Caradoc** (114 Albert St). **Area Served, verbatim:
+  "Middlesex County."** ⚠ Note that is the COUNTY, i.e. **the eight — not the City of London**,
+  which is served from the London sites. So this is a genuinely Middlesex-facing service point.
+- **Disability hook / eligibility, verbatim:** *"Eligibility / Target Population — **Children from
+  birth to school entry**."*
+- **Cost, verbatim:** *"**Free** * services are covered by the **Ministry of Children, Community
+  and Social Services**."*
+- **How to apply, verbatim:** *"Call or visit TVCC website for referral * **referrals accepted from
+  families or community professionals**."* **A family can self-refer.**
+- **Accessibility, verbatim:** *"**Wheelchair Accessible**."*
+- **Language, verbatim:** *"English ; French"* with *"**French speech-language pathologist** *
+  French resources through the office and website * French link on website called
+  '**petitsPARLEURS**' * Interpretation available upon request."* ⚠ **A French-speaking SLP in
+  Middlesex County is a real and findable-nowhere-else fact** for a Csc Providence / CS Viamonde
+  family.
+- **Hours, verbatim:** *"Administration: Mon-Fri 8am-5pm * TykeTalk sessions by appointment."*
+- **Contact, verbatim:** 114 Albert St, Strathroy, ON N7G 1V5 · **519-245-0999** ·
+  *"For new referrals: **519-663-0273**"* · Toll-Free **1-877-818-8255** · Fax 519-245-9737 ·
+  www.tyketalk.com
+- **URLs:** the live record **404s** —
+  `https://familyinfo.ca/en/Services/Display/172662/Thames_Valley_Childrens_Centre_Strathroy_Satellite_Site`
+  → **404** (also 404 on the newer slug `…/TVCC_Strathroy_Satellite_Site`, on the bare id, and
+  through r.jina.ai). **Recovered from the Wayback CDX API**:
+  `https://web.archive.org/web/20250208072124id_/https://www.familyinfo.ca/en/Services/PrintServiceDetailsNoTracking/172662`
+  — **LOADED-OK**, 200, full record.
+- **⚠ CONFIDENCE: MEDIUM, AND THE REASON MATTERS.** Per the brief, *"a provider registry is not
+  currency evidence… STRONG for existence and catchment, WEAK for currency."* This is exactly
+  that, and worse: it is an **archived** registry record whose live URL now 404s, stamped
+  *"Last Updated: **Feb 2, 2024**"* and *"© 2025, **SouthWesthealthline.ca**"*.
+  **So: HIGH confidence that tykeTALK ran at the Strathroy site as of early 2024 and that its area
+  served is Middlesex County; MEDIUM that it still runs there today.**
+- **⚠ AND IT IS ALMOST CERTAINLY NOT THE ONLY SERVICE THERE.** This record establishes ONE
+  programme at a nine-site organisation's satellite. Treat it as a floor, not a list.
+- **⚠ A VERIFIED ABSENCE THAT SHARPENS THE OPEN ITEM, BY A THIRD METHOD.** `04_provlocal` could
+  not settle this on two indexes; I added **TVCC's own site full-text search**:
+  `https://www.tvcc.on.ca/search/node?keys=Strathroy` returns **exactly ONE result — the "Maps and
+  Directions" page** — while the control `?keys=London` returns eight-plus substantive programme
+  pages. `tvcc.on.ca/sitemap.xml` (272 URLs) contains **no** Strathroy path, and a raw-HTML grep
+  of `tyketalk.com` for "Strathroy" returns **zero**. *Grain:* tvcc.on.ca's own search index and
+  sitemap. *Method:* site full-text search with a control query, sitemap enumeration, raw-HTML
+  grep. **TVCC genuinely does not publish what runs at its own Strathroy site anywhere on its own
+  web estate.** That is a finding about the organisation, not a failure of the sweep.
+- **The one call that closes it:** phone **519-245-0999** and ask what clinics run at 114 Albert
+  St. Five minutes, definitive.
+- **Already carried?** `grep -i 'tvcc\|thames valley children'` — TVCC is being onboarded for this
+  area by `04_provlocal`; **the Strathroy site and tykeTALK's presence there are new**.
+- **Modality + provenance:** WebSearch (with "Ontario" appended) surfaced the familyinfo record
+  URL; the URL 404'd live; **Wayback CDX** (`web.archive.org/cdx/search/cdx?url=…`) dated and
+  recovered it. **This is the brief's "registries settle liveness; domain probes don't" rule
+  paying off — a WebSearch snippet named a page that no longer exists, and the archive held it.**
