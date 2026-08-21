@@ -883,3 +883,50 @@ PDF under **two different media GUIDs** — `/media/l3glfg1g/…` and `/media/w2
 looks like a stale-duplicate risk, so I pulled both: **HTTP 200, 342,032 bytes each, identical
 MD5 `0235b18b30974a92e500b73dbecf0cb6`.** Same file, duplicated upload. **Not a defect** —
 recorded so nobody else spends the calls.
+
+### ⭐⭐ Rent-Geared-to-Income (RGI) in Durham — the full eligibility, and FOUR disability provisions inside it
+`https://www.durham.ca/living-here/housing-and-homelessness/housing-supports/community-housing/rent-geared-to-income-housing-rgi/`
+— LOADED-OK (200, 144,966 b). Everything below is inside collapsed accordions.
+- **What it is:** "Rent-geared-to-income (RGI)… lets you pay about **30 per cent of your income**
+  for rent. There are RGI units at **all** social housing providers in Durham Region. Some
+  private landlords offer RGI."
+- **Basic eligibility, verbatim:** "You are **able to live independently with or without support
+  services**. You are **over 16 years old**. You are a Canadian citizen, a permanent resident…
+  or a refugee claimant, or you are applying to become a permanent resident. You are not under a
+  removal order… You **do not owe money to any social housing provider in Ontario**, or you have
+  an agreement to repay… Your income and assets are within the allowable limits."
+- ⭐ **Asset limits — and the disability-relevant exclusion:** "you cannot have assets of more
+  than **$50,000** if you are a single person or more than **$75,000** if you are a family. Some
+  assets are not considered. These include personal items, such as clothing and furniture,
+  vehicles, RRSPs, Retirement Income Funds, Life Income Funds, life annuities, and **assets as a
+  result of pain and suffering awards**." (That last clause matters enormously to anyone with a
+  personal-injury or accident-benefits settlement — it does **not** disqualify them.)
+- **Income limits:** "**$64,000** for a one bedroom or bachelor · **$67,000** two bedroom ·
+  **$74,000** three bedroom · **$83,500** four or five bedroom. Your income limit applies to the
+  **largest unit that you are allowed to move into**, even if you move to a smaller unit."
+- ⭐⭐ **Occupancy standards, and THREE grounds for an additional bedroom — one of which is not on
+  the DASH page:** "Normally you cannot live in an RGI unit that has more than one bedroom per
+  person; spouses are expected to share a bedroom. You cannot normally live in an RGI unit
+  smaller than one bedroom for every two people. **You can request an additional bedroom if:**
+  you and your spouse are **unable to share a room because of a disability or medical
+  condition** · you need an **extension room to store medical or disability-related equipment** ·
+  ⭐ **you are disabled and looking for a roommate**."
+  The third ground — *disabled and looking for a roommate* — appears **only here**, not on the
+  DASH page's additional-bedroom accordion. Read both pages or you will miss it.
+- ⭐ **How RGI is calculated, and the ODSP/OW rule:** "RGI is normally about 30 per cent of your
+  monthly **adjusted family net income (AFNI)**… the amount on **Line 23600** of your most recent
+  income tax return… **If you receive Ontario Works or ODSP, you will normally pay a SET AMOUNT
+  of RGI based on the size of your family.**" (So an ODSP household pays a scale rent, not 30%
+  of income — a materially different answer.)
+- **Governing rules named:** the **Housing Services Act**, the **Durham Social Housing
+  Directives** (`/doing-business/housing/resources-for-community-housing-providers/`) and the
+  Region's own **RGI Guide** (`/media/ox3jvy0o/rgi-guide.pdf`).
+- **Duties that lose you the subsidy:** "You must tell your housing provider **right away** if
+  your income or assets change or if someone moves in or out… If you do not tell your housing
+  provider right away you could **become ineligible for RGI and have to start paying the full
+  market rent**."
+- **Transfers:** Application for transfer `/media/jpfdkbyk/application-for-transfer.pdf`, given
+  to your housing provider; you go back on the DASH list; "**If you owe arrears for missed rent
+  payments, you will not be eligible for a transfer.**"
+- **Confidence:** **high** — every figure quoted from the Region's own page.
+- **Already carried?** no Durham RGI row in `data/`. **NEW.**
