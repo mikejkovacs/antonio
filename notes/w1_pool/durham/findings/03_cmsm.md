@@ -973,3 +973,61 @@ recorded so nobody else spends the calls.
   Program (**MCOP**)"; the homelessness-support-services page calls it "**MHOP**". Both sides
   quoted; **MHOP** is the expansion-consistent form.
 - **Confidence:** high.
+
+### ⭐ Beaverton Heights — the operator is BLUE DOOR, and the terms are NOT a tenancy
+`https://www.durham.ca/living-here/housing-and-homelessness/new-transitional-and-supportive-housing-projects/`
+— LOADED-OK (200, 160,446 b).
+- **What it is:** "a **47-unit** transitional housing residence that provides accommodation and
+  access to wraparound services to help promote life stabilization. A new **Community Hub** is
+  located at the front of the property to facilitate services and activities for **all residents
+  in north Durham**." (So the hub is open to the wider community, not only to residents.)
+- ⭐ **Operator (not on any page I read earlier): `https://bluedoor.ca/`.** "**Blue Door** is the
+  service operator for the residence. Blue Door provides wraparound supports, including
+  **on-site meals in a dining hall**, rental and tenant support and support with life skills
+  building, employment services, **mental health and addictions**, and other supports."
+  ⚠ **Blue Door is a York-Region-based agency delivering into Durham** — in scope per the brief's
+  "bodies serving it from outside it" rule, and it must be said explicitly.
+- **Priority access, quoted:** "given to **residents of north Durham** experiencing — or at risk
+  of — homelessness, who need extra support to overcome barriers to housing. Barriers… often
+  include limited income, employment-related barriers, **past experiences of trauma and/or
+  health-related barriers**."
+- ⚠⚠ **The terms a family must understand before accepting a place — this is the sharpest thing
+  on the page.** "program participants in transitional housing **don't sign a lease**", they sign
+  three documents:
+  1. **Occupancy Agreement** with the **Durham Regional Local Housing Corporation** — "**up to
+     four years**"; covers housing charges, program participation, and "conditions that would
+     lead to a **termination of occupancy**. Most occupancy terminations include a **72-hour
+     notice**, however, there are terms that would result in an **immediate termination**."
+     Includes the **DRLHC Crime-Free Community Housing Policy**, "used at **all DRLHC sites** in
+     Durham Region."
+  2. **Service Agreement** with Blue Door — "**participation in regular activities such as
+     attending case management meetings** with staff."
+  3. **Good Neighbour Agreement.**
+  "While the program is designed to be supportive… it also **requires participation and holds
+  participants accountable** if they are in violation of the agreements signed."
+  **Why this matters to this population:** no lease means **no Residential Tenancies Act
+  protection** and no Landlord and Tenant Board route — for an adult with a cognitive or
+  mental-health disability, a 72-hour or immediate termination is a materially different risk
+  from an eviction. State it plainly; do not describe this as "housing" without the caveat.
+- **Currency evidence:** Community Liaison Committee minutes dated **Aug 2024, Oct 2024, Jan
+  2025, May 2025**, next meeting **17 November 2025**; design won the **2021 Canadian Architect
+  Award of Excellence**; runs on solar and electric power.
+- **Confidence:** high. **Already carried?** `grep -i "Blue Door\|Beaverton Heights" data/` → no
+  Durham row. **NEW.**
+
+### ⚠ CORRECTION to my own earlier block — 1635 Dundas Phase 2 is 104 BEDS, not 70 units
+**Both sides quoted.** Report **#2025-COW-14** (the Region's 2025 strategy, read above) says
+Phase 2 "will involve renovating the second and third floors of 1635 Dundas into **70 units**,
+including single and double occupancy units." The Region's **current service page** says: "On
+**January 22, 2026**, the federal government announced a **$40 million** investment, through the
+**Affordable Housing Fund**, to support Phase 2… the second and third floors… will become
+supportive, transitional housing units, with a total of **104 beds** and wraparound supports…
+It will include **addictions recovery, palliative care support for homeless seniors, a medical
+clinic**, as well as administrative and service spaces."
+**The page is nine months newer than the report and names a funding announcement the report
+predates — carry 104 beds and the January 2026 date.** 70 units / 104 beds are also different
+units of measure (single and double occupancy), so the two are not necessarily inconsistent.
+**Also updated from the page:** the shelter "welcomed the first occupants… on **March 20, 2024**"
+and "has provided a safe and supportive environment to **more than 300 unique individuals**. The
+occupancy rate has been **at or near capacity since opening**."
+Engagement surface: `https://yourvoice.durham.ca/helpaddresshomelessness`.
