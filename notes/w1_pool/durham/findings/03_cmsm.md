@@ -930,3 +930,46 @@ recorded so nobody else spends the calls.
   payments, you will not be eligible for a transfer.**"
 - **Confidence:** **high** — every figure quoted from the Region's own page.
 - **Already carried?** no Durham RGI row in `data/`. **NEW.**
+
+### Coordinated Access + the By-Name List — the Region's single door, with the full Community Access Point map
+`https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/coordinated-access/`
+— LOADED-OK (200, 181,397 b).
+- **What it is:** "Durham Region's community-wide approach to connecting individuals experiencing
+  or at risk of homelessness with appropriate housing and support services… matched to the right
+  supports at the right time." The **By-Name List (BNL)** is "a real-time, up-to-date list of
+  individuals known to be experiencing homelessness."
+- **How you get on it:** "you can be connected to the following **Community Access Points**, in
+  order to complete a **vulnerability assessment** and be added to the Durham Region By-Name
+  List." **The Region publishes the full set with addresses and phones** — this is the
+  operational map a caregiver actually needs:
+  | area | access points |
+  |---|---|
+  | **Ajax** | Christian Faith Outreach Centre – **Ajax Hub**, 158 Harwood Ave S, 905-619-1918, info.ahub@cfoc.ca · **Durham Youth Services**, 82 Kings Cres, 905-239-9477 · **Community Development Council Durham – Settlement Outreach**, 458 Fairall St Unit 4, 905-686-2661 · **CFOC**, 158 Harwood Ave S, doc@cfoc.ca |
+  | **Clarington** | **John Howard Society**, 132 Church St, Bowmanville, 905-623-6814 |
+  | ⭐ **North Durham** | **North House**, **B-2 Elgin Park Drive, Uxbridge L9P 0B1** — **289-640-1929 (Uxbridge and Scugog)** or **705-432-8654 (Brock)**, info@northhouse.ca |
+  | **Oshawa** | Boys & Girls Club Durham, 433 Eulalie Ave, 905-728-5121 x0 · **Back Door Mission**, 66 Simcoe St S, 905-728-4664 (entrance on **Debwewin Mikan**, formerly Bagot St) · **The Denise House**, 24-hour crisis line **905-728-7311 / 1-800-263-3725** · **The Refuge**, 357 Simcoe St S, 905-404-2420 · **Durham Community Health Centre**, 115 Grassmere Ave, 905-723-0036 · **Cornerstone**, 133 Simcoe St S, 905-433-0254 / 1-844-433-0254 |
+  | **Pickering** | **Dedicated Advocacy Resource Services (DARS)**, 1915 Denmar Rd, 289-314-2261 |
+  | **Whitby** | **1635 Dundas St E**, 365-885-3173, docintake@cfoc.ca · **Muslim Welfare Centre**, 425 Dundas St E, 905-665-0424 |
+  | **Mobile** | PCOP · Durham Region Street Outreach Team · Mental Health Outreach Program |
+  ⚠ A second, shorter Community Access Point list further down the same page adds **Community
+  Living Durham North** — so CLDN is a BNL access point as well as the north-Durham housing
+  outreach agency. Two Region lists, two lengths; carry the union.
+- **Documents:** Coordinated Access Guide `/media/wfmd1cjf/durham-region-coordinated-access-guide-2022.pdf` ·
+  BNL Intake Checklist `/media/anyfrhhm/hifis-bnl-intake-checklist.pdf` ·
+  `/media/hjridvgl/coordinated-access-and-durham-by-name-list.pdf` · a **Built for Zero-Canada**
+  milestone confirmation letter `/media/2gzdign4/bfz-ca-confirmation-letter-durham-region.pdf`
+  ("we are committed to ending chronic homelessness… **by 2025**" — a dated commitment now past;
+  worth re-checking rather than quoting forward).
+- **Disability hook:** ⚠ **not published** on this page; the hook is the mobile access points
+  (MHOP/PCOP, both mental-health-and-disability-facing) and CLDN's presence in the access-point
+  set. Recorded as the intake mechanism, not as a disability programme in itself.
+- ⚠⚠ **A live defect on the Region's own page, quoted exactly.** All three Mobile Access Point
+  links are written as
+  `https://chrome-extension//efaidnbmnnnibpcajpcglclefindmkaj/https:/www.durham.ca/media/di2lkjkp/ss-outreach-teams-handout-revised-002.pdf`
+  — someone pasted URLs out of Adobe Acrobat's Chrome extension into the CMS. **Those three
+  links are broken for every visitor.** The real file is
+  `https://www.durham.ca/media/di2lkjkp/ss-outreach-teams-handout-revised-002.pdf`.
+- ⚠ **Naming inconsistency on the Region's own site:** this page calls it "Mental Health Outreach
+  Program (**MCOP**)"; the homelessness-support-services page calls it "**MHOP**". Both sides
+  quoted; **MHOP** is the expansion-consistent form.
+- **Confidence:** high.
