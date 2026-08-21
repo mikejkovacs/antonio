@@ -1987,3 +1987,54 @@ DEPTH per axis**, not merely that a cell is filled.
 sharpest evidence yet that it costs something real: **North Middlesex devotes a full guide page
 to 211, and Elgin-Oxford Legal Clinic lists it FIRST on its Links page.** The families and the
 agencies both treat it as the front door.
+
+## 116. ⚠⚠ AN INTERNET ARCHIVE OUTAGE FAILS DECEPTIVELY — and it silently corrupts a PDF grep
+
+**Measured mid-run: the CDX index stayed UP the whole time while the replay layer returned `000`
+and then a well-formed 503 body.** The consequence is the dangerous part:
+
+> **`curl -o x.pdf` writes an HTML error page under a `.pdf` filename, and grepping it returns a
+> clean miss.**
+
+**111 of 173 archived PDFs came back as IA error HTML in one run** — and every one of them would
+have read as "the term is not in this document." **Test the BODY for "Temporarily Offline", never
+the status**, and count how many of your downloads are actually the file type you asked for
+before you grep them.
+
+This is the standing "a 200 is verified by its body" rule reaching the one instrument the wave
+uses to settle deaths and recover deleted records — and it means **an absence established from a
+Wayback sweep during an outage is worthless without that check.**
+
+⚠ **Companion, same run: on that site the sitemap AND a one-wave frontier crawl BOTH
+under-enumerated** — a second wave found **36 more pages**. Neither a sitemap nor a single crawl
+pass is an enumeration; the frontier has to be run to exhaustion or declared truncated.
+
+## 117. ⭐ `familyinfo.ca` — a permitted index, and probably the best one for this area
+
+**Established first-party by two agents independently: `familyinfo.ca` is a HEALTHLINE-family
+index** (`author: thehealthline.ca`, sharing `southwesthealthline`'s id space) — **not a 211
+host.** It is **London and Middlesex scoped, carries a full disability taxonomy, and its
+`robots.txt` has no `*` rule and no ClaudeBot rule.**
+
+**That matters directly for the 211 stop.** The owner decision covers the 211 family; it does not
+cover the healthline family, and this instance is scoped to exactly the area whose recall the
+stop hurt most. One agent called it *"probably the best index for this whole W1 area."*
+
+**The rule: establish an index's FAMILY before applying a family-level decision to it.** Two
+directories can look identical and belong to different publishers with different terms — the same
+backend-not-hostname discipline as item 52, applied to permissions rather than to corroboration.
+
+## 118. THE NAMESPACING RULE IS BEING BROKEN REPEATEDLY IN THIS TREE
+
+Third instance: an agent found **a sibling writing to a bare `pages/` directory in the shared
+scratchpad** (`ssm_cc.txt`, `br_*.html`). Earlier: **a sibling overwrote another's helper script**
+— silent empty output, exit 0 — and **two browser-tab hijacks**.
+
+The brief says *namespace every helper file per agent, never bare `/tmp`*, and *always create your
+own tab*. **Four violations in one wave, none of them by the agent that suffered them.** Each was
+caught only because the victim noticed and reported it.
+
+**For the next wave this needs to be structural rather than instructed**: give each agent a
+scratch directory in its prompt (`.../scratchpad/<area>_<modality>/`) rather than telling it to
+invent one. An instruction that four capable agents broke is a design problem, not a compliance
+problem.
