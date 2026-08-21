@@ -430,6 +430,34 @@ Phase A did not do. New finds are marked **NEW**.
   closure-banner open question via the contact-us page's full accessibility-tree read.
 - **Already carried?** No existing "Lifemark" row (`grep -i "Lifemark"` — no hits).
 
+### OC Transpo Priority Seating card (for invisible disabilities) — **NEW**
+- **What it is:** A free ID card a customer with an invisible disability can show to make it
+  easier to ask for a Cooperative Seating spot (the labelled priority-seating area near a bus's
+  front doors / O-Train entrances) without having to explain their condition.
+- **Who runs it:** OC Transpo.
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** OC Transpo network city-wide; card issued only at one physical location.
+- **Disability hook, quoted:** "If you have an invisible disability, you can get a free Priority
+  Seating card. Showing your card can make it easier to ask for Cooperative Seating without
+  explaining further."
+- **Ages:** Not age-gated.
+- **Cost / value:** Free.
+- **How to apply:** In person only — "Visit our Customer Service Centre at the Rideau Centre
+  during regular business hours. Bring valid government-issued photo ID." Photo taken on the
+  spot.
+- **URLs:** `https://www.octranspo.com/en/our-services/accessibility/cooperative-seating/` —
+  LOADED-OK (browser, full page read 2026-08-21).
+- **Contact:** OC Transpo Customer Service, Rideau Centre CSC.
+- **Currency evidence:** Live page, 2026-08-21. **This is the THIRD independent page today
+  describing the Rideau Centre Customer Service Centre as currently open for in-person service**
+  (alongside the a-card support-persons page and the Access Pass "Apply in-person" tab, plus the
+  Contact Us hours table) — see the hunt file's "Open question resolved" section; each new page
+  found strengthens the case that Phase A's closure banner is stale.
+- **Confidence:** high.
+- **Modality + provenance:** 01_municipal. Found via octranspo.com Transit Accessibility nav →
+  Cooperative Seating.
+- **Already carried?** No hit.
+
 ### Rural transportation options — Rural Community Support Services (3 agencies) — **NEW**
 - **What it is:** A scheduled-ride transportation service for seniors and adults with a
   physical disability in rural Ottawa, run jointly by three community-support agencies that
