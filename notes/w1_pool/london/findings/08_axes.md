@@ -1,10 +1,16 @@
 # London (City of London + County of Middlesex's eight) — modality `08_axes`
 # ASSIGNED SWEEP OF ALL EIGHTEEN STANDING CATEGORY AXES
 
-STATUS: IN PROGRESS (written early per the brief; re-saved as work lands).
-Model: **Opus** (lead). Sub-agents: 2, both **Opus**, one level deep, declared in the hunt record.
+STATUS: ⭐ **COMPLETE. All eighteen axes resolved; the table is at `## ══ THE EIGHTEEN-AXIS TABLE ══`
+near the end of this file.**
+This file has **two authors**: the original `08_axes` lead (Opus), killed mid-run by a usage limit
+after producing axes 1 and 5, and a **FINISHER agent (Opus)** who read its work rather than
+restarting it, swept the axes nobody had, and assembled the table. **Part 2 begins at
+`# PART 2 — THE EIGHTEEN-AXIS TABLE`.** Sub-agents across both runs: 4 attempted, 2 refused by the
+harness, **2 ran (both Opus, one level deep, both declared in `08_axes_hunt.md`).**
 
-Axis split:
+Axis split (the ORIGINAL lead's plan — recorded because the two sub-agent legs it names were
+REFUSED by the harness, so the lead ran all eighteen itself and got through two before dying):
 - **Lead (me):** Indigenous · Francophone · Emergency-services registries · Volunteer transport ·
   SEAC rosters · Institutions as provider surfaces
 - **Sub-agent A (`08_axes_sub_a.md`, Opus):** Epilepsy & condition associations · Adapted sport
@@ -380,7 +386,7 @@ clinic's side. It belongs to axis 12 and is named there as unfinished.
 # ══════════════════════════════════════════════════════════════════════
 # PART 2 — THE EIGHTEEN-AXIS TABLE (the critic's exit condition)
 # Written by the FINISHER agent (Opus), 2026-08-21, resuming interrupted work.
-# STATUS: IN PROGRESS — written early per the brief, re-saved as work lands.
+# STATUS: ⭐ COMPLETE — all eighteen axes resolved, both sub-agent returns declared.
 # ══════════════════════════════════════════════════════════════════════
 
 ## How to read this part
