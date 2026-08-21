@@ -1500,3 +1500,69 @@ the kind of thing families search for, and **the three places are already alloca
 real, the model is real, and a family should know Inclusion West Niagara builds this way — but it
 ships **with the allocation stated**, not as a vacancy. Filed alongside the standing rule that a
 row can be factually right and still wrong on the day someone reads it.
+
+## 89. ⚠⚠ A BRANCH NAMED FOR TWO REGIONS WHOSE CHILDREN'S STREAM SERVES ONLY ONE
+
+**"CMHA Waterloo Wellington" does not serve Waterloo children.** Its adult services here are real
+(Cambridge and Kitchener addresses). But `/services/children-youth-families/` says verbatim
+*"Our services are provided in **Guelph and Wellington County**"*; its SSAH/MFTD stream requires
+*"living in Wellington County"*; its short-term crisis stream requires *"Guelph-Wellington"*; and
+its care-and-treatment classes run through the Upper Grand and Wellington Catholic boards.
+
+**A body whose NAME contains the area, and whose children's programmes exclude it, is the most
+mis-writable fact in an area** — and it independently corroborates a separate finding that
+Waterloo's SSAH agent sits in Mississauga.
+
+**The rule: a two-region name is a claim about the ORGANISATION, not about any programme it
+runs.** Check catchment **per programme stream**, not per body — and the streams most likely to
+diverge are exactly the children's ones, because they are funded through school boards and
+ministry envelopes with their own boundaries.
+
+## 90. ⭐ A NEGATIVE EDIT IS A DELIVERABLE — recording a row you must NOT "fix"
+
+`dsontario.ca/funded-services` names Kerry's Place under **Peel, Halton, Wellington and Dufferin
+— and omits it under Waterloo.** So `loc_kerrys_place` must **NOT** gain Waterloo, and the agent
+recorded that as a finding in its own right: *"this absence protects a row someone will otherwise
+fix."*
+
+This is the counterweight to the catchment-under-claim work that has dominated the wave (six rows
+naming an area their filter omits). **The register is now surfacing candidates for EXTENSION so
+consistently that the reflex to extend is itself a hazard** — and a well-evidenced "do not extend
+this one" is worth as much as an extension.
+
+Same shape, differently sourced: **Bob Rumball** appears under "Waterloo Region:" in that register
+while **its own site never says Waterloo** (`wp-json` search across 97 pages returns `[]`). Filed
+as a CANDIDATE with both sides quoted and one phone call named — **not** as a correction.
+
+## 91. TWO POPULATIONS ONE WORD APART, AND MERGING THEM MISROUTES FAMILIES
+
+Phase A flagged the **Old Order Mennonite** community in Woolwich and Wellesley as a structural
+fact. The snowball sweep found a health-centre programme, *Gesundheit für Kinder*, serving **Low
+German Speaking Mennonites from Mexico and Latin America** — **a different population**, with a
+different language, a different migration history and different service needs.
+
+**Both are real, both are in this region, and a row that merges them sends families to the wrong
+door.** Recorded because the distinction is invisible to any keyword sweep: one word, "Mennonite",
+covers two communities that a service designs for separately.
+
+## 92. FOUR MORE CLIENT-SIDE TRAPS, one of which kills an agency outright
+
+- ⚠⚠ **`Community Care Concepts` serves NO WORKING TLS AT ALL** — `curl` exit 35 on https, **200
+  on http**, `r.jina.ai` 422s. **Any https-upgrading tool records this live agency as dead.** It
+  is the volunteer-transport provider for three townships with no conventional transit; a false
+  death here removes the only ride those families have.
+- **A live 200 whose ENTIRE BODY is *"Information on our Autism Services coming soon!"*** — two
+  years stale. A page that exists is not evidence a programme runs, in its purest form.
+- **Second parked-domain trap in one area**: `wcsonline.ca` returns a clean 200 that is a **French
+  e-commerce catalogue**. The real domain (`.org`) was recovered from an `href` on the
+  municipality's own site — which is the reliable route: **reach an org's domain from a
+  third-party link, never from a guess.**
+- **Bot-verification cleared by a browser where `r.jina.ai` returned the interstitial-200** —
+  the client-fingerprint rule again, now measured in five directions.
+
+⚠ **And a whole-axis gap the snowball caught:** the word **"hospice" appeared ZERO times across
+the entire prior Waterloo pool**, while Hospice Waterloo Region provides *"all programs and
+services to residents of the Region of Waterloo at no charge"*, **"regardless of age"**, with
+self-referral and a caregiver-respite Day Away Program in two cities. The hospice-palliative axis
+exists precisely so this does not happen — evidence that assigning an axis is not the same as
+sweeping it.
