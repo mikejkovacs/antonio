@@ -79,3 +79,72 @@ North Durham's only developmental-disability provider scoped to Brock/Scugog/Uxb
 - **Currency evidence:** 2025-26 session dates, a **2026** camp schedule, a **Spring 2026** Fitness Club schedule (April 7 – June 23, 2026).
 - **Confidence:** **high** on every program above (all first-party, all priced, all dated).
 - **Already carried?** `grep -i 'precious' data/*.csv` → **no match**. Org NEW; every program NEW.
+
+---
+
+## BATCH 2 — the ParaSport Ontario club-registry leg (adapted sport in Durham)
+
+**Instrument note (new, and it costs zero WebSearch):** `parasportontario.ca` is a **Joomla** site that returns **HTTP 406 with a complete, readable body on every path** — the memory note had this for the root; it holds site-wide. `wp-json` 404s (wrong CMS). The club directory at `/clubs` returns a **326,527-byte** single unpaginated page from which **231 club URLs** were extracted by regex — a full enumeration, not a keyword search. `/sitemap.xml` was never needed.
+⚠ **Registry strength, stated per the brief:** STRONG for existence and catchment, **WEAK for currency**. Every club below therefore got a first-party leg or is marked as failing it.
+⚠ **A same-province namesake trap, measured here:** the registry's **"Brock Niagara Penguins"** is **Brock University in St. Catharines**, NOT Brock Township in Durham. A place-name scan of this registry would have shipped it.
+
+### ⭐ Durham Region Challenger Baseball (DRCB) — and the ParaSport registry has the NAME AND SCOPE WRONG
+- **What it is:** adaptive baseball for children and youth with physical and/or cognitive disabilities, played with a 1:1 "buddy" on an accessible diamond, scoreless.
+- **Who runs it:** **Durham Region Challenger Baseball (DRCB)**, now constituted as **a Division of the Whitby Minor Baseball Association (WMBA)**, in partnership with Little League Canada, Baseball Canada and Jays Care. Charity/community-sport tier.
+- **Which municipality/municipalities:** based in **Whitby**; catchment is **all of Durham Region**.
+- **Catchment (source's words):** *"Whitby Minor Baseball Association (WMBA) and Durham Region Challenger Baseball (DRCB) are proud to announce that DRCB will be a Division of WMBA… We are very excited to offer Challenger Baseball to **all our young athletes in Durham Region**."*
+- **Disability hook (quoted):** *"Challenger Baseball is an adaptive baseball program… specifically designed to empower **children and youth living with physical and/or cognitive disabilities**."*
+- **Ages:** "children and youth" — **no numeric band published on the Whitby page** (⚠ the carried Barrie sibling row `prog_challenger_baseball_barrie` publishes 5–18; **do not transfer that band to Durham without a source**).
+- **Cost / value:** **not published** on the Challenger page. WMBA runs a separate **WMBA Subsidy Policy** — *"Subsidy shall be recognized as funds used by the WMBA towards a specific player's registration and/or surcharge fees"* — plus signposting to KidSport, Canadian Tire Jumpstart and Their Opportunity. ⚠ The subsidy gate is **financial need, not disability**.
+- **How to apply:** *"For more information or to volunteer to be a Coach or 'Buddy' please do not hesitate to contact **Lynn** at durhamregionchallengerbaseball@gmail.com"* (⚠ the published address contains a stray space — `durhamregionchallenger baseball@gmail.com` — treat the unspaced form as correct and verify by phone).
+- **URLs:** parent https://whitbybaseball.ca/ **LOADED-OK** (200, 18,204 b) · child https://whitbybaseball.ca/content/challenger-baseball **LOADED-OK** (200, 16,240 b) · child https://whitbybaseball.ca/content/financial-assistance **LOADED-OK** (200, 16,419 b) · registry record https://parasportontario.ca/clubs/whitby-challenger-baseball **406-with-full-body** (99,732 b, read).
+- **Contact:** durhamregionchallengerbaseball@gmail.com (Lynn Greco, League Coordinator DRCB) · WMBA, P.O. Box 81, Whitby, ON L1N 5R7 · President Jeff Canning. All from the two pages above.
+- **Currency evidence:** WMBA news items dated **Monday, August 17, 2026** ("2027 Registration is open", "2027 Rep Try Schedule") and **Wednesday, August 12, 2026** — four days before this sweep. Footer *"© 2026 Whitby Minor Baseball Association."*
+- **Confidence:** **high** on existence/catchment/hook/contact; **medium** on ages and cost, both genuinely unpublished.
+- **Modality + provenance:** snowball — DCF Para Sport grantee list → ParaSport Ontario club registry (`/clubs`, full enumeration) → the registry named it *"Whitby Challenger Baseball"* → **first-party leg corrected the entity**.
+- **⚠ CORRECTION TO A THIRD-PARTY REGISTRY (both sides quoted):** ParaSport Ontario's record is titled **"Whitby Challenger Baseball"** and describes only *"Challenger Baseball is an adaptive baseball program designed to empower children and youth with cognitive and/or physical disabilities"* with no operator named. The operator's own site says the entity is **"Durham Region Challenger Baseball (DRCB)"**, a **Division of WMBA**, serving **all of Durham Region**. Carry the first-party name and the regional catchment; a Whitby-only row would wrongly exclude seven municipalities.
+- **Already carried?** `grep -i 'challenger baseball' data/programs.csv` → **one match, `prog_challenger_baseball_barrie` (Barrie only)**. Durham is **NOT** carried. NEW — and the carried Barrie row confirms the project already models this program shape.
+
+### Durham Steelhawks Sledge Hockey — registry-only, FIRST-PARTY LEG FAILED
+- **What it is:** sledge hockey club, Whitby/Durham.
+- **Catchment / hook (registry's words):** *"The Durham/Whitby Steelhawks is dedicated to the great sport of sledge hockey and promoting the participation and development of players of ALL abilities… a not-for-profit organization that benefits from assisting **people with physical disabilities** participate in the sport of sledge hockey."* Disability Specific: Any. Options: Competitive Opportunities. Named expert: Joe Millage.
+- **URLs:** https://parasportontario.ca/clubs/durham-steelhawks-sledge-hockey **406-with-full-body** (90,769 b, read) · `durhamsteelhawks.ca` and `durhamsteelhawks.com` **both fail DNS** (these are my guesses, recorded so nobody reads a failed guess as an absence).
+- **Contact:** the registry's email is spam-obfuscated (*"This email address is being protected from spambots"*) and it directs to *"our Facebook page"*.
+- **Currency evidence:** ⚠ **NONE.** A registry record is not currency evidence. No first-party dated artifact found.
+- **Confidence:** **low.** **LEAD, not a candidate** — it fails test 2 (no live own-URL), test 5 (no verifiable contact) and test 6 (no currency).
+- **Next step for a verifier:** the carried row `loc_islanders_sledge_hockey` shows this project already models sledge clubs; a Durham sledge row needs the club's real surface (likely Facebook-only, which the brief puts out of scope as a source) or a phone call. ⚠ Compare `prog_/loc_` note: **Markham Islanders Sledge Hockey** is also in this registry, and it *is* carried — so the registry is a known-good discovery surface, just not a currency one.
+- **Already carried?** `grep -i 'steelhawks' data/*.csv` → **no match**.
+
+### Pickering Football Club — All Abilities soccer
+- **Hook (registry's words):** *"Pickering Football Club's All Abilities soccer programs offer **children and youth with intellectual and/or physical disabilities** an opportunity to participate in specially designed recreational opportunities."* Registry catchment: *"within **Durham Region and the Greater Toronto Area**."* Disability Specific: **Any, Blind**. Named experts: Dave Sora, Kristen English.
+- **URLs:** https://parasportontario.ca/clubs/pickering-football-club **406-with-full-body** (91,614 b, read) · https://www.pickeringfc.ca/ **LOADED-OK** (200, 12,471 b) — ⚠ **a SportsEngine (sportngin) site whose navigation is JS-built**; the root HTML exposes only `/opentrials`, `/pickleball`, `/rentalinformation` and news article ids. **The All Abilities page was NOT reached from the root markup.**
+- **Confidence:** **medium** — hook and catchment are strong and specific, but **the first-party program page is unlocated**, so currency rests on a registry record.
+- **Status:** **LEAD bordering on candidate.** Needs one browser pass or the SportsEngine page-id route (`/page/show/<id>`) to convert.
+- **Already carried?** no match.
+
+### Durham Rowing Club — adaptive rowing
+- **Hook (registry's words):** *"The Durham Rowing Club is a non-profit sport and recreation club… dedicated to making the sport of rowing available to everyone in the Durham Region. **The goal of the program is to make the sport of rowing accessible to people with a broad range of disabilities and special needs.**"*
+- **URLs:** https://parasportontario.ca/clubs/durham-rowing-club **406-with-full-body** (88,744 b, read) · `durhamrowingclub.ca` **fails DNS** (my guess).
+- **Currency:** none first-party. **Confidence low → LEAD.**
+- **Already carried?** no match.
+
+### ⚠ THREE REGISTRY ENTRIES THAT DO **NOT** CLEAR TEST 4 — disability relevance is INFERRED, not stated
+The brief's measured trap is exactly this shape, so they are recorded as **LEADS, explicitly not candidates**:
+- **Durham Dragons Athletics** — *"The Dragons support an inclusive environment that supports athletes of all backgrounds and abilities."* That is inclusion prose, not an eligibility gate. No adapted stream named.
+- **Pickering Rouge Canoe Club** — *"We encourage paddlers of all ages and abilities… pleased to welcome athletes of all levels of ability!"* Same shape.
+- **Oshawa Kicks Soccer Club** — the registry tags it *Any, CP* but its own description is *"a not-for-profit organization dedicated to providing quality soccer programs to the Oshawa community"* with **no disability sentence at all**. The disability signal exists ONLY in the funder/registry tag — which is precisely the brief's "the hook may exist only in the FUNDER's record" case, and it needs a first-party leg before it can ship.
+- **Durham Attack Volleyball Club** — its registry page rendered **empty of body content** (67,201 b of chrome only). Nothing to assess.
+
+### ⚠ Lacrossing Barriers — a DCF grantee whose Durham footprint DOES NOT EXIST TODAY
+The Durham Community Foundation funded it in **2024** (*"cover equipment rental/lease maintenance"*). Its own site settles the current picture and it points the other way.
+- `lacrossingbarriers.com` **fails DNS**; `lacrossingbarriers.ca` returns **200 but is a Squarespace parking page titled "Coming Soon"** (1,104 b — the brief's blocked-200 family, arriving as a parked-domain variant); the live site is **`https://www.lacrossingbarriers.org/`** (**LOADED-OK**, 200, 25,509 b).
+- It is a **Calgary-headquartered** body (*"the Autism Aspergers Friendship Society Of Calgary (AAFS Calgary)"*; phone 1 (403) 975-2557).
+- Its **`/on` Ontario page** (**LOADED-OK**, 200, 15,479 b) names exactly two Ontario locations: **"Oakville Lacrossing Barriers Programs"** and **"Peterborough Information Session"**. **No Durham programme.** `/camps` (**LOADED-OK**) states *"**All camps in Calgary, AB**."*
+- **Verified absence, at its grain:** *as published on the organisation's own Ontario page*, Lacrossing Barriers runs **no Durham Region programme**. Method: first-party enumeration of its full internal link set (12 paths) and a full read of `/on`, `/what-we-offer` and `/camps`. Grain: this one organisation's own site, today. It does **not** mean the 2024 grant was unspent.
+- **Status: LEAD.** Its programme set (Peer Mentorship Day Program, adaptive lacrosse/dance/boxing/rugby/judo, camps, *"Your first drop-in session is FREE!"*) is worth knowing if it ever enters Durham. Contact liz@lacrossingbarriers.org / registrations@lacrossingbarriers.org.
+- **Already carried?** no match.
+
+### ParaSport Ontario itself — a provincial body with two family-facing instruments, and a named Durham partnership
+Provincial (Toronto: 3701 Danforth Avenue, Toronto, ON M1N 2G2 — **the Variety Village building**, which the project already carries as `loc_variety_village`), charity 129602553RR0001, 416-426-7187. **`/partners/region-of-durham` exists** (**406-with-full-body**, 85,313 b) and states *"The Regional Municipality of Durham is committed to ensuring that people of all ages and abilities enjoy the same opportunities…"* — thin, but it evidences a standing Region-of-Durham partnership.
+Family-facing instruments seen in the site's own nav and worth a verifier's time: **Equipment Rentals** (*"Adaptive equipment for rent. Daily, weekly or monthly basis."*), **Try-It Sessions**, **Play to Podium Fund Grants**, **Find a Venue**, and **free membership** (*"Join Today — Membership is free"*). ⚠ These are **provincial**, not Durham-local, so under the brief only their Durham delivery matters — but **Equipment Rentals and the Play to Podium Fund are money/kit a Durham family can actually reach**, and I did not read either page's eligibility prose to the bottom. **Recorded as a HIGH-VALUE OPEN LEAD for the province-wide layer, not claimed as a Durham find.**
+- **Already carried?** `grep -i 'parasport' data/*.csv` → mentioned inside two carried rows' notes (`loc_variety_village` "Parasport Ontario partner"; `loc_islanders_sledge_hockey` records the 406). **No ParaSport Ontario row of its own.**
