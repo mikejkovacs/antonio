@@ -69,3 +69,38 @@ work list are co-located, which matters for routing a family.
 - **Currency:** ⚠ **the only dates are 2023 and the site named is the Oshawa Main Site, which is no longer HQ.** Flagged for the verifier as a possible ended-programme-with-a-live-looking-artifact. Do NOT ship the $235 figure.
 - **Confidence:** LOW on currency, HIGH that the programme existed in this form.
 - **Already carried?** No.
+
+---
+---
+
+# ⬛ ROUND 2 — the modality RESUMED after a usage limit, and the WORK LIST IS NOW CLOSED
+
+Round 1 (above) closed **item 1 only** (Grandview Kids `/inclusive-recreation/`). The remaining
+five items were finished in round 2. **Full disposition, with the renders / genuinely-gone /
+still-blocked classification for each, is the table in `07_browser_hunt.md`.** Candidates live in:
+
+| where the work is | items it closed |
+|---|---|
+| **`07_browser_sub_lakeridge.md`** (sub-agent, **Opus / claude-opus-5**) | ⚠ **the `lh.ca` relaunch** — `lakeridgehealth.on.ca` 301s to `www.lh.ca` **preserving the path with NO redirect map**, so every legacy `/en/ourservices/*.asp` 404s at the new site. Per the relaunch rule that is **"URL moved", never "programme ended" — and it held in every case: 4 repointed · 0 gone · 0 blocked.** ⭐ `/Intensive-Ambulatory-Program.asp` was **absorbed, not ended.** ⚠ **Its Section 2 (the `durham.ca` document layer) still reads PENDING** — partially superseded by `08_axes`, which enumerated `durham.ca/sitemap.xml` (2,409 `<loc>`) and worked its `/media/<hash>/` layer. |
+| **`07_browser_sub_rec.md`** (sub-agent, **Opus / claude-opus-5**, round 2) | **Oshawa Kicks · Pickering FC · Born This Way Dance · Abilities Centre programme layer — all four CLOSED, all four classified RENDERS.** ~11 candidates and **8 corrections to `06_snowball`, each with both sides quoted**. **59 tool calls, ZERO WebSearch, no browser used.** |
+
+## The three round-2 results this file's own reader most needs
+1. ⛔ **Oshawa Kicks "All Abilities" QUIETLY ENDED.** It ran **May 26 – Aug 15 2025** and is
+   **absent from the 2026 offering**, on three first-party legs — while **`/allabilities` still
+   returns HTTP 200** (a SportsEngine sign-in page). This is the brief's *"a program that had
+   QUIETLY ENDED but still had a live-looking page"*, caught.
+2. ⭐ **The Abilities Centre answers this file's own open item.** Round 1 recorded that
+   *"Grandview Kids delivers out of the Abilities Centre in Whitby"*; round 2 enumerated the
+   Centre's **~25 programmes** — **TR in Summer** (4 blocks, **Jun 29 → Aug 21 2026, M–F 9–3,
+   FREE for DDSB/DCDSB students**), **Thrive** (DSO-gated), Community Connections, camps.
+   ⚠⚠ **The Membership Assistance Program's ODSP rule is NOT an auto-qualification** — an ODSP
+   Statement is **one of several alternative income proofs**, followed by *"a completed application
+   **for review**"*, in person at the Welcome Desk, **re-applied annually**. **Do not write "ODSP
+   recipients qualify."**
+3. ⭐⭐ **The instrument finding retires a blocker recorded by another modality.** `06_snowball_hunt`
+   wrote that Oshawa Kicks and Pickering FC *"NeedS a browser"*. **They do not** — SportsEngine
+   sites are `sitemap.xml`-enumerable to plain `curl`, and **`parasportontario.ca/clubs` is a
+   fully enumerable province-wide adapted-sport club directory** nobody in this wave had used.
+
+⚠ **Both sub-agents are declared with the model named explicitly on the spawn (`claude-opus-5`),
+one level deep, neither permitted to spawn further. At most two were ever live at once.**
