@@ -234,3 +234,97 @@ Two sub-agents, both **Opus (claude-opus-5) named explicitly on the spawn**, one
 `_subagent_p3b_earlyon_esante.md` (gap 3 — the EarlyON operator list; gap 6 — eSanteMentale,
 under an explicit instruction **not** to attempt the CAPTCHA). Their candidates live in their own
 files; the roll-up is at the end of the hunt record.
+
+---
+
+## E. Sub-agent roll-up — what they returned, in one place
+
+Both **Opus (claude-opus-5), named explicitly on the spawn**, one level deep, neither permitted to
+spawn its own. Full candidate blocks live in their own files; this is the index.
+
+### `_subagent_p3a_blocked_hosts` — GAP 5. **7 of 7 hosts resolved. No real browser needed.**
+| host | verdict | the client that worked |
+|---|---|---|
+| `nrocrc.org` | **CRACKED** | **`r.jina.ai`** — including its `wp-json`. Browser-header curl still 403s (Cloudflare JS interstitial) |
+| `swchc.on.ca` | **CRACKED** | **browser-header curl on `www.`** (200 / 211,607 b). The apex is a dead vhost; **`-k` was never the fix** |
+| `grandirensemble.ca` | **CRACKED** | browser-header curl **+ a cookie jar (`-c/-b`)** — the >50 loop was a `PHPSESSID` the client wasn't carrying |
+| `globalchildcare.org` | **NOT A BLOCK — WRONG DOMAIN** | parked/for-sale on GoDaddy; last real Wayback capture 2021 and of an unrelated charity. **The real operator is `gccs.ca`** |
+| Centrepointe | **RESOLVED** | `centrepointechildcareservices.com`, then `wp-json` (6 domain guesses failed first) |
+| `centretownchc.org` | **CRACKED** | browser-header curl, then **`/sitemap.xml` → `dynamic-programs_…-sitemap.xml`** for the JS-walled catalogue |
+| `raredisorders.ca` affiliate list | **CRACKED** | **`r.jina.ai`** — 1,148 b of extractable text becomes 16,703 b carrying all 66 member links |
+
+**Its headline correction — two register absences built on a page nobody had actually read.**
+O250 (Somerset West CHC) and O251 (Centretown CHC) are recorded as `absence` at **confidence
+high**. Both are Wix; both publish their programme catalogues in a **dynamic collection that
+appears only in the sitemap** — **SWCHC 64 programmes, Centretown 48**. It fetched and read all
+112. **Both rows should be downgraded.**
+
+**10 new candidates + 1 corroboration.** Best three: **Complex Respiratory Care Program (SWCHC)** —
+*"medically stable clients with tracheostomy or ventilator-assisted individuals and their
+families"*, Champlain-wide, OHIP-covered, `Status: Active`; **Ottawa Regional Adult Bleeding
+Disorders Program (TOH) + the CHEO MDU Hematology Clinic**, found inside **collapsed modals** on
+Bleeding Disorders Canada's page, with named directors and nurse coordinators; **HAE Canada**,
+343 Preston St — the **only** Ottawa-headquartered body among all 65 CORD affiliates, established
+by probing every affiliate rather than reading the list text.
+
+**Four verified absences**, incl. **A4, which runs the opposite way to the usual pattern:
+NROCRC's relaunched site DROPPED EarlyON from its menu while the playgroup still runs on its
+calendar** — a live programme behind a dead-looking navigation, the mirror image of the
+dead programme behind a live-looking page.
+
+**Method it measured for the wave:** the **nav-only partial render fired on `nrocrc.org` and was
+SIZE-INVERTED** — `/children/`, `/youth/`, `/adult/`, `/seniors-services/` were **7.7–8.0 KB**
+(nav first, article ~2,600 chars down) while the genuinely content-rich pages were **1.8–2.7 KB**.
+A byte-floor check would have kept the empty ones and dropped the full ones. **And the obvious
+fallback is a second trap: `wp/v2/pages?_fields=content` returns length 0 for all four**
+(block-theme templates), so REST was the wrong instrument and the proxy the right one.
+`wp/v2/types`-before-`pages` earned its keep three times — `grandirensemble` hid **42
+`nos_emplacements` + 23 `ressources`** behind an `x-wp-total: 44`.
+
+⚠ Unresolved and handed on: whether NROCRC is still a *funded* EarlyON operator; whether the City
+funds an inclusion resource consultant into GCCS/Centrepointe sites (**a different grain — its
+absences A1/A2 must not be read wider than they are**); `diabetesottawa.ca/foot-care` never loaded.
+
+### `_subagent_p3b_earlyon_esante` — GAPS 3 and 6. **Both closed. ZERO new candidates, stated plainly.**
+
+**GAP 3 — the EarlyON list: ENUMERATED, and the prize was one link further on.**
+⚠ **The path named in my own task and in pass 2 is STALE** — the live one is
+`/childrens-services/earlyon/find-earlyon-centre`. An agent handed the old URL 404s and may write
+a manufactured absence.
+The City's page turns out to be an **operator** list — 20 operators × 7 service areas (+5
+Indigenous on the sibling page = 25) — with **no addresses, no site names, no programme text and
+no date**. For sites it says only "use this map". **Chasing that map link produced the find:** it
+goes to the **Province**, not the City and not the uOttawa ArcGIS layer — through `ontario.ca` to
+**Ontario Treasury Board Secretariat's own feature service** (`services8.arcgis.com/xAjAvcVLYynnNcQ7/…EDU_EarlyON…/FeatureServer/0`):
+**95 Ottawa sites, 25 operators**, with operator, address, postcode, phone + extension, 13 day-slots
+of hours, and francophone/Indigenous flags — **`lastEditDate` 2026-08-21, today.** Plain curl,
+complete, uncapped, zero search budget. **It is the only EarlyON list in play that postdates the
+May 2026 EOI, and it should replace the uOttawa layer as the site-level source of record.**
+Against ArcGIS (24 operators / 104 sites): **one operator added — Makonsag — and none dropped, so
+the closures were SITE-level, not operator-level.** 22 ArcGIS addresses have no live match;
+17 live addresses are absent from ArcGIS. **The two closed centres are NOT settled** — leading
+hypothesis (medium confidence) is OCSB's 8100 Jeanne D'Arc Blvd N and 750 Charlemagne Blvd, both
+Orléans, both `No Change` in ArcGIS and both gone today, with OCSB dropping 6 sites → 3.
+
+**GAP 6 — eSanteMentale: GENUINELY CLOSED TO US, and it stopped.** Beyond the CAPTCHA, the site's
+`robots.txt` (byte-identical on all four hostnames) carries a literal **`User-agent: ClaudeBot` /
+`Disallow: /`**. **Two publisher instructions in agreement.** It honoured both — never pointed a
+browser at the site, and **deliberately did not probe the sitemap / REST / export / Wayback
+routes**, because the `Disallow` resolved the question ahead of them. **UNSWEPT, not empty. Needs
+a human.** Taxonomy node ID=81 preserved for whoever gets consent.
+
+**Its three best returns, none of them a new entity:**
+1. **Ontario's official EarlyON map publishes a DEAD URL for Inuuqatigiit** — `/ilagiinut-kativvik/`
+   → **404**; the live page is `/ilagiinut-kativvik-earlyon-program`. Both sides quoted.
+2. **The City's own "Support your child's development" page omits the City's OWN disability
+   routes** — six generic destinations linked, and neither CISS nor First Words among them.
+3. **O205 / CRCOC upgraded** — corroborated as a currently contracted operator across two live sites.
+
+**And a trap it caught rather than fell into:** its disability-keyword scan of the 95 provincial
+records returned **0 hits** — a clean-looking absence. It checked field entropy before writing it:
+**only 2 distinct `Description` values across all 95 records, 83 of them boilerplate.** The zero
+was a property of the dataset, not of Ottawa. It also caught its own address normaliser scoring a
+false 101-of-104 "changed".
+
+**Its de-dup result is the convergence signal:** every disability hook it hit was already carried —
+Makonsag = **O261**, CISS = **O046**, CHEO playgroups = **O283**, First Words = **O139**.
