@@ -575,3 +575,73 @@ apply for the **Sustainable Food Security Fund, which will launch on May 4, 2026
 "launched 4 May 2026"** — the date has passed. Corroborated by
 `…/news/posts/call-for-applications-to-the-sustainable-food-security-fund/` in the sitemap.
 **No disability hook; organisation-facing. Not a row.**
+
+---
+
+# ⭐⭐ THE 2026 DURHAM REGION ACCESSIBILITY AWARDS — dated **13 August 2026**, and it names ONE disability body PER MUNICIPALITY
+
+This is the freshest artifact in my whole sweep — **eight days old** — and it is exactly the
+shape my modality exists to find: a Region-published list, one entry per lower-tier
+municipality, of bodies the Region's own Accessibility Advisory Committee judged to be
+advancing accessibility locally. **It is a per-municipality index, and four of the eight names
+appear in NO prior Durham findings file and have 0 hits in `data/`.**
+
+- **URL:** `https://www.durham.ca/news/posts/durham-region-announces-recipients-of-the-2026-accessibility-awards/` — **LOADED-OK** (200, 2,650 chars, real prose). Dated **13 August 2026**.
+- **What the awards are, quoted:** "**Durham Region's Accessibility Advisory Committee** is
+  pleased to announce the recipients of the 2026 Durham Region Accessibility Awards. The awards
+  recognize **individuals, businesses and organizations** that have demonstrated an outstanding
+  commitment to advancing accessibility and inclusion in their communities."
+- **Landing page named:** `durham.ca/accessibility`.
+
+## The eight recipients, by municipality
+
+| municipality | 2026 recipient | already in `findings/`? | in `data/`? |
+|---|---|---|---|
+| **Ajax** | **Progressive Life Centre** | only `06_snowball_sub_seac.md` | 1 hit ⚠ check for a duplicate row |
+| **Brock** | Donna Schirle | — | — (an individual; **not a candidate**) |
+| **Clarington** | **Autism Home Base** | yes — 9 files incl. `02_211index.md` | 0 |
+| **Oshawa** | **Beyond 18** | **NO — new** | **0** |
+| **Pickering** | **Snooze Room** | **NO — new** | **0** |
+| **Scugog** | The Port Cheese Co. | **NO — new** | 0 (a business; **low prior**) |
+| **Uxbridge** | **Lucy Maud Montgomery Society of Ontario** | **NO — new** | 0 |
+| **Whitby** | **Durham KidsKare** | **NO — new** | **0** |
+
+## How to treat these — stated honestly
+⚠ **These are LEADS, not finds. I verified NONE of them against the six tests** — I have a name,
+a municipality and a Region-published date, and nothing else. An accessibility *award* attests
+that a body does something well; it does **not** establish a documented catchment, an
+eligibility gate, an intake route, or that it is a disability service at all (The Port Cheese Co.
+is plainly a business, and Donna Schirle is a person).
+
+**Ranked by how likely each is to be a real in-scope row, and why:**
+1. ⭐ **Beyond 18 (Oshawa)** — the name points squarely at the **post-18 transition**, which is a
+   known thin cell in this project's coverage and the exact gap the Uxbridge Cosmos article
+   above describes ("the transition after high school - typically around age 20 - can be
+   challenging"). **Check this one first.**
+2. ⭐ **Durham KidsKare (Whitby)** — a children's body, 0 hits anywhere.
+3. ⭐ **Snooze Room (Pickering)** — the name suggests a **sensory room**, and Pickering is the
+   municipality Phase A found publishes the least about its recreation supports.
+4. **Lucy Maud Montgomery Society of Ontario (Uxbridge)** — a heritage society (Leaskdale is its
+   site); most likely an *accessible-venue* award rather than a disability service. **Low prior,
+   but Uxbridge is the thinnest township, so it is cheap to check.**
+5. **Progressive Life Centre (Ajax)** — ⚠ **1 hit in `data/`.** Before anything is authored,
+   check whether the carried row is this Ajax body or a same-named organisation elsewhere —
+   duplicate-provider authoring is a measured ~18% defect.
+6. **Autism Home Base (Clarington)** — **already reported** by `02_211index.md` as a runner-up
+   ("Autistic adults 18 years and older and their family caregivers", membership **$150/family
+   first year, $100 renewal**, Bowmanville, catchment Durham Region + Peterborough County).
+   ⭐ **My contribution: a 13 August 2026 Region citation is dated CURRENCY EVIDENCE for it** —
+   which was the leg `02_211index` could not close from an index record.
+
+## ⚠ And it corrects my own eSCRIBE absence — read this with the hunt record
+I recorded that **there is no Accessibility Advisory Committee among the Region's eSCRIBE
+meeting types**, and framed it as an absence *of its agendas in that portal*, not of the
+committee. **This release proves the framing was right: the committee exists, it is active, and
+it ran a selection process in 2026.** Corroborated by two further sitemap entries —
+`…/news/posts/apply-to-join-durham-region-s-accessibility-advisory-committee/` and
+`…/news/posts/accessibility-advisory-committee-recognizing-outstanding-accessibility-champions/`.
+**Where it publishes agendas and minutes is still unsettled** — see "what I could not settle."
+
+**Phrasing that survives its date:** "the Region's Accessibility Advisory Committee announced
+the 2026 Accessibility Award recipients on 13 August 2026" — an annual award, so **do not write
+"the current recipients"** without the year.
